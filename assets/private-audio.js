@@ -7,17 +7,17 @@ export function initPrivateAudio(){
   const audio=document.createElement('audio');
   audio.controls=true; audio.preload='none';
   const player=document.createElement('div');
-  player.style.cssText='padding:12px;border:1px solid #e4dac8;border-radius:8px;background:#fffdf8;margin:8px 0';
+  player.className='verse-audio-player';
   const status=document.createElement('div');
-  status.setAttribute('role','status');
+  status.setAttribute('role','status');status.className='verse-audio-status';
   const repeat=document.createElement('label');
   const loop=document.createElement('input');loop.type='checkbox';
-  repeat.append(loop,' Repeat verse');
+  repeat.className='verse-audio-toggle';repeat.append(loop,' Repeat verse');
   loop.onchange=()=>{audio.loop=loop.checked};
-  const next=document.createElement('button');next.type='button';next.textContent='Next verse';
+  const next=document.createElement('button');next.type='button';next.textContent='Next verse →';next.className='verse-audio-next';
   const chapter=document.createElement('label');
   const auto=document.createElement('input');auto.type='checkbox';
-  chapter.append(auto,' Continue through chapter');
+  chapter.className='verse-audio-toggle';chapter.append(auto,' Continue through chapter');
   auto.onchange=()=>{if(auto.checked){loop.checked=false;audio.loop=false}};
   loop.addEventListener('change',()=>{if(loop.checked)auto.checked=false});
   player.append(status,audio,repeat,document.createTextNode(' '),chapter,document.createTextNode(' '),next);
@@ -51,11 +51,11 @@ export function initPrivateAudio(){
   next.onclick=()=>advance(false);
   audio.onended=()=>{if(auto.checked&&!audio.loop)advance(true)};
   for(const block of blocks){
-    const button=document.createElement('button');button.type='button';button.textContent='▶ Play verse';button.hidden=false;
-    button.onclick=()=>play(block);button.hidden=true;originals.set(block,[...block.children]);block.append(button);buttons.set(block,button);
+    const button=document.createElement('button');button.type='button';button.textContent='▶  Play verse';button.className='verse-audio-launch';button.hidden=false;
+    button.onclick=()=>play(block);button.hidden=true;block.replaceChildren();originals.set(block,[]);block.append(button);buttons.set(block,button);
   }
   const panel=document.createElement('section');
-  panel.innerHTML='<h2>Personal audio library</h2><p>Unzip your own recording archive and select all 423 MP3 files. Files stay on this device and are never uploaded. Import separately on each browser or device.</p>';
+  panel.className='personal-audio-panel';panel.innerHTML='<h2>Personal audio library</h2><p>Unzip your own recording archive and select all 423 MP3 files. Files stay on this device and are never uploaded. Import separately on each browser or device.</p>';
   const picker=document.createElement('input');picker.type='file';picker.multiple=true;picker.accept='.mp3,audio/mpeg';
   const notice=document.createElement('p');notice.setAttribute('role','status');
   const erase=document.createElement('button');erase.type='button';erase.textContent='Remove local recordings';
@@ -63,7 +63,7 @@ export function initPrivateAudio(){
   document.querySelector('#home')?.prepend(panel);
   const db=new Promise((resolve,reject)=>{const req=indexedDB.open('ebw-personal-audio',1);req.onupgradeneeded=()=>req.result.createObjectStore('verses');req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error)});
   async function readVerse(n){const d=await db;return new Promise((resolve,reject)=>{const req=d.transaction('verses').objectStore('verses').get(n);req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error)})}
-  async function count(){try{const d=await db;const req=d.transaction('verses').objectStore('verses').getAllKeys();req.onsuccess=()=>{const keys=new Set(req.result);notice.textContent=keys.size+' / 423 recordings stored on this device.';for(const [block,button] of buttons){const available=keys.has(Number(block.dataset.verse));button.hidden=!available;for(const el of originals.get(block))el.hidden=available;}const note=document.querySelector('.audio-notice');if(note){if(keys.size===423)note.innerHTML='<strong>Audio:</strong> All 423 personal recordings are available on this device. Source: Pratham Creations, <a href="https://pariyatti.org/products/4885">Pariyatti</a>.';else note.innerHTML='<strong>Audio:</strong> Import your personal recordings above to enable individual verse playback. Missing recordings retain the original source link.';}}}catch{notice.textContent='Local storage unavailable.'}}
+  async function count(){try{const d=await db;const req=d.transaction('verses').objectStore('verses').getAllKeys();req.onsuccess=()=>{const keys=new Set(req.result);notice.textContent=keys.size+' / 423 recordings stored on this device.';for(const [block,button] of buttons){const available=keys.has(Number(block.dataset.verse));button.hidden=false;button.disabled=!available;button.textContent=available?'▶  Play verse':'Audio not imported';for(const el of originals.get(block))el.hidden=available;}const note=document.querySelector('.audio-notice');if(note){if(keys.size===423)note.innerHTML='<strong>Audio:</strong> All 423 personal recordings are available on this device. Recording: Pratham Creations (Pariyatti).';else note.innerHTML='<strong>Audio:</strong> Import your personal recordings above to enable individual verse playback. Only recordings stored on this device can be played.';}}}catch{notice.textContent='Local storage unavailable.'}}
   picker.onchange=async()=>{try{const files=[...picker.files].map(f=>[Number(f.name.match(/^verse-(\d{3})\.mp3$/i)?.[1]),f]).filter(([n])=>n>=1&&n<=423);if(!files.length){notice.textContent='Choose verse-001.mp3 through verse-423.mp3.';return;}const d=await db;const tx=d.transaction('verses','readwrite');for(const [n,file] of files)tx.objectStore('verses').put(file,n);notice.textContent='Importing recordings…';tx.oncomplete=()=>{picker.value='';count()};tx.onerror=tx.onabort=()=>notice.textContent='Import failed. Check available device storage.'}catch{notice.textContent='Import failed.'}};
   erase.onclick=async()=>{if(!confirm('Remove all recordings from this browser?'))return;clear();const d=await db;const tx=d.transaction('verses','readwrite');tx.objectStore('verses').clear();tx.oncomplete=count};
   count();
