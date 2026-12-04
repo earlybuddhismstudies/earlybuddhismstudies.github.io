@@ -79,7 +79,7 @@ function prepare(html,c){
  root.querySelectorAll('section[id],aside[id],div[id]').forEach(x=>{if(/(?:-synthesis$|^[a-z]{2}-review$)/.test(x.id)&&!x.closest('article')&&!x.closest('nav'))x.classList.add('concept-synthesis')});
  // Keep earlier editorial notes visible without presenting a historical site-wide version as the current one.
  if(c.key==='nibbana'){const old=[...root.children].find(x=>x.tagName==='SMALL'&&/SIX CONCEPTS/.test(x.textContent));if(old){old.textContent='Historical editorial release · '+old.textContent;old.classList.add('pali-note')}}
- wrapper.registerRoot=root;wrapper.registerTOC=toc;wrapper.clearSearch=()=>root.clearSearch();
+ wrapper.registerRoot=root;wrapper.registerTOC=toc;wrapper.clearSearch=root.clearSearch;
  main.append(wrapper);return wrapper;
 }
 async function load(c){
@@ -131,7 +131,7 @@ async function navigate(id){
  let ancestor=target;
  while(ancestor&&ancestor!==view){if(ancestor.tagName==='DETAILS')ancestor.open=true;ancestor=ancestor.parentElement;}
  // On a direct link to a contents group, reveal that group; no unrelated sections are expanded.
- requestAnimationFrame(()=>{if(request===serial)target.scrollIntoView({block:'start',behavior:'instant'})});
+ requestAnimationFrame(()=>{if(request===serial)target.scrollIntoView({block:'start',behavior:'auto'})});
  const scan=()=>{if(!view.hidden)window.wikiConceptDictionary?.scan(view)};
  if('requestIdleCallback' in window)window.requestIdleCallback(scan,{timeout:350});else setTimeout(scan,0);
 }
