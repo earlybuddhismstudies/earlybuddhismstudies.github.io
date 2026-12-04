@@ -62,3 +62,6 @@
 @media(prefers-reduced-motion:reduce){.concepts-page{scroll-behavior:auto}html{scroll-behavior:auto}}
 
 .concepts-page .side-collections{margin:8px 0 0;font:13px/1.5 system-ui}.concepts-page .side-collections>summary{cursor:pointer;color:#55604e;padding:7px 8px;font-weight:600}.concepts-page .side-collections .collection-link{margin-left:8px;font-size:12px}.concepts-page .concept-view article:has(>h2)>h3:first-of-type{font:500 20px/1.4 Georgia,serif;margin:20px 0 8px}.concepts-page .concept-message button{font:14px system-ui;padding:9px 16px;border:1px solid #d5c9b3;background:#fffdf8;border-radius:6px;cursor:pointer;color:#405442}
+
+/* Override the generic reading-aside spacing for the fixed navigation rail. */
+.concepts-page>.wiki-sidebar{margin:0;border-left:0;border-radius:0;box-shadow:none}
