@@ -59,3 +59,14 @@ main:has(.verse-columns){max-width:1120px}
   .verse-columns .translation{padding-left:20px}
   .verse-columns .pali-column{width:fit-content;max-width:100%}
 }
+
+/* Compact reading surface: fit both verse columns rather than stretching cards. */
+@media(min-width:681px){
+ main:has(.verse-columns){max-width:1120px}
+ .chapter section:has(>.verse-columns){width:fit-content;max-width:100%;margin-inline:auto;min-width:min(100%,560px)}
+ .chapter section:has(>.verse-columns) .verse-columns{width:fit-content;max-width:100%;display:flex;gap:12px}
+ .chapter section:has(>.verse-columns) .verse-columns .pali-column{flex:0 1 auto;width:max-content;max-width:48%}
+ .chapter section:has(>.verse-columns) .verse-columns .translation{flex:0 1 auto;width:max-content;max-width:100%;padding-left:12px}
+ .chapter section:has(>.verse-columns) .parallel-note{max-width:0;min-width:100%}
+ .chapter section:has(>.verse-columns) .audio-pending{max-width:0;min-width:100%}
+}
