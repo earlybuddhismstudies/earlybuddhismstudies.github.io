@@ -25,3 +25,7 @@ body .hub{max-width:1000px;box-sizing:border-box;margin:48px auto;padding:40px;b
 
 /* Keep decorative symbols restrained, even with conflicting SVG styles. */
 .home-hero > svg.home-wheel{display:block;width:40px!important;height:40px!important;max-width:40px!important;max-height:40px!important;min-width:0;min-height:0;margin:0 auto 14px;flex:none}.home-card > svg{display:block;width:20px!important;height:20px!important;max-width:20px!important;max-height:20px!important;min-width:0;min-height:0;flex:none;margin-bottom:12px}.brand:before{font-size:20px;line-height:1.2;margin-bottom:8px}.home-hero{padding-top:48px;padding-bottom:42px}@media(max-width:760px){.brand:before{font-size:18px}.home-hero{padding-top:30px;padding-bottom:28px}}
+
+/* Shared editorial navigation and reading pages */
+body>header{font-weight:500;line-height:1.5}body .hub{max-width:900px;padding:40px 48px}body .hub>h1{margin:20px 0 16px}body .hub>h2{margin-top:42px;padding-top:22px;border-top:1px solid var(--line)}body .hub>p{max-width:76ch}body .hub>ul,body .hub>ol{padding-left:24px}body .hub li{margin:8px 0}body .hub>a:not(.tile){font:13px/1.5 system-ui;color:#59674c}body .hub .tile{color:var(--ink)}body .hub .tile h2{color:var(--forest)}.pali-lookup{background:var(--surface);color:var(--ink);border-color:#b99a69;border-radius:8px}.pali-word:hover,.pali-word:focus{background:#e8eadc;outline-color:#a77b3f}
+@media(max-width:760px){body .hub{padding:22px}body .hub>h2{margin-top:28px;padding-top:15px}}
