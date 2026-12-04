@@ -52,3 +52,10 @@ main:has(.verse-columns){max-width:1120px}
 .verse-columns .translation>a{font:11px/1.5 system-ui,sans-serif;color:#6d6659}
 .hidden .verse-columns .translation{display:none}
 @media(max-width:680px){.verse-columns{grid-template-columns:minmax(0,1fr);gap:15px}.verse-columns .translation{border-left:0;border-top:1px solid #e4dac8;padding:15px 0 0}.verse-columns .verse{font-size:21px}.verse-columns .translation>div:not(.verse-language){font-size:18px}}
+
+/* Fit the original text naturally instead of reserving half the card. */
+@media(min-width:681px){
+  .verse-columns{grid-template-columns:fit-content(48%) minmax(0,1fr);gap:20px}
+  .verse-columns .translation{padding-left:20px}
+  .verse-columns .pali-column{width:fit-content;max-width:100%}
+}
