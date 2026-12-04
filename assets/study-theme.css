@@ -40,3 +40,15 @@ nav{border-left:2px solid var(--gold)}nav a,.chapter-nav a{background:var(--surf
 .personal-audio-panel h2{margin:0 0 10px}.personal-audio-panel p{font-size:14px}
 .personal-audio-panel input[type=file]{display:block;max-width:100%;margin:12px 0}
 .personal-audio-panel button{font-size:13px}
+
+/* Parallel Pāli and English reading; keep memorization mode intact. */
+main:has(.verse-columns){max-width:1120px}
+.verse-columns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start;margin:18px 0 22px}
+.verse-columns .pali-column,.verse-columns .translation{min-width:0;margin:0}
+.verse-columns .translation{border-left:1px solid #e4dac8;padding-left:28px;color:#49624e}
+.verse-columns .verse-language{font:600 11px/1.5 system-ui,sans-serif;letter-spacing:.11em;text-transform:uppercase;color:#8a693b;white-space:normal;padding:0 0 10px}
+.verse-columns .verse{margin:0;font:clamp(19px,2.1vw,23px)/1.65 Georgia,serif;overflow-wrap:anywhere}
+.verse-columns .translation>div:not(.verse-language){padding:0 0 10px;white-space:pre-line;font:clamp(17px,1.9vw,21px)/1.8 Georgia,serif;overflow-wrap:anywhere}
+.verse-columns .translation>a{font:11px/1.5 system-ui,sans-serif;color:#6d6659}
+.hidden .verse-columns .translation{display:none}
+@media(max-width:680px){.verse-columns{grid-template-columns:minmax(0,1fr);gap:15px}.verse-columns .translation{border-left:0;border-top:1px solid #e4dac8;padding:15px 0 0}.verse-columns .verse{font-size:21px}.verse-columns .translation>div:not(.verse-language){font-size:18px}}
