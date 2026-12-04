@@ -1,11 +1,9 @@
-import {getStorage,ref,getBlob} from "https://www.gstatic.com/firebasejs/13.4.0/firebase-storage.js";
-import {onAuthStateChanged} from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
 
-export function initPrivateAudio(auth){
+export function initPrivateAudio(){
   const blocks=[...document.querySelectorAll('.audio-pending[data-verse]')];
   if(!blocks.length)return;
-  const storage=getStorage(auth.app);
-  let current=null, generation=0, url=null, session=null;
+
+  let current=null, generation=0, url=null, session=true;
   const audio=document.createElement('audio');
   audio.controls=true; audio.preload='none';
   const player=document.createElement('div');
@@ -30,15 +28,16 @@ export function initPrivateAudio(auth){
   }
   async function play(block){
     if(!session)return;
-    const user=session;clear();const request=generation;current=block;
-    block.append(player);status.textContent='Loading private verse '+block.dataset.verse+'…';
+    clear();const request=generation;current=block;
+    block.append(player);status.textContent='Loading local verse '+block.dataset.verse+'…';
     try{
       const n=Number(block.dataset.verse);
-      const blob=await getBlob(ref(storage,'users/'+user.uid+'/dhammapada/verse-'+String(n).padStart(3,'0')+'.mp3'),15*1024*1024);
-      if(request!==generation||session?.uid!==user.uid)return;
-      url=URL.createObjectURL(blob);audio.src=url;status.textContent='Verse '+n+' · Private audio';
+      const blob=await readVerse(n);
+      if(!blob){status.textContent='Import your recording files first.';return;}
+      if(request!==generation)return;
+      url=URL.createObjectURL(blob);audio.src=url;status.textContent='Verse '+n+' · Local audio';
       try{await audio.play()}catch{status.textContent='Verse '+n+' · Press play to listen'}
-    }catch(e){if(request===generation)status.textContent=e.code==='storage/object-not-found'?'No private recording uploaded for this verse.':'Private audio unavailable. Check storage setup and permissions.'}
+    }catch(e){if(request===generation)status.textContent=e.code==='storage/object-not-found'?'No private recording uploaded for this verse.':'Private audio unavailable. Try importing your files again.'}
   }
   function advance(sameChapter){
     if(!current)return;
@@ -51,11 +50,20 @@ export function initPrivateAudio(auth){
   next.onclick=()=>advance(false);
   audio.onended=()=>{if(auto.checked&&!audio.loop)advance(true)};
   for(const block of blocks){
-    const button=document.createElement('button');button.type='button';button.textContent='Play private recording';button.hidden=true;
+    const button=document.createElement('button');button.type='button';button.textContent='Play private recording';button.hidden=false;
     button.onclick=()=>play(block);block.append(button);buttons.set(block,button);
   }
-  onAuthStateChanged(auth,user=>{
-    clear();session=user;
-    for(const button of buttons.values())button.hidden=!user;
-  },()=>{clear();session=null;for(const button of buttons.values())button.hidden=true});
+  const panel=document.createElement('section');
+  panel.innerHTML='<h2>Personal audio library</h2><p>Unzip your own recording archive and select all 423 MP3 files. Files stay on this device and are never uploaded. Import separately on each browser or device.</p>';
+  const picker=document.createElement('input');picker.type='file';picker.multiple=true;picker.accept='.mp3,audio/mpeg';
+  const notice=document.createElement('p');notice.setAttribute('role','status');
+  const erase=document.createElement('button');erase.type='button';erase.textContent='Remove local recordings';
+  panel.append(picker,notice,erase);
+  document.querySelector('#home')?.prepend(panel);
+  const db=new Promise((resolve,reject)=>{const req=indexedDB.open('ebw-personal-audio',1);req.onupgradeneeded=()=>req.result.createObjectStore('verses');req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error)});
+  async function readVerse(n){const d=await db;return new Promise((resolve,reject)=>{const req=d.transaction('verses').objectStore('verses').get(n);req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error)})}
+  async function count(){try{const d=await db;const req=d.transaction('verses').objectStore('verses').count();req.onsuccess=()=>notice.textContent=req.result+' / 423 recordings stored on this device.'}catch{notice.textContent='Local storage unavailable.'}}
+  picker.onchange=async()=>{try{const files=[...picker.files].map(f=>[Number(f.name.match(/^verse-(\d{3})\.mp3$/i)?.[1]),f]).filter(([n])=>n>=1&&n<=423);if(!files.length){notice.textContent='Choose verse-001.mp3 through verse-423.mp3.';return;}const d=await db;const tx=d.transaction('verses','readwrite');for(const [n,file] of files)tx.objectStore('verses').put(file,n);notice.textContent='Importing recordings…';tx.oncomplete=()=>{picker.value='';count()};tx.onerror=tx.onabort=()=>notice.textContent='Import failed. Check available device storage.'}catch{notice.textContent='Import failed.'}};
+  erase.onclick=async()=>{if(!confirm('Remove all recordings from this browser?'))return;clear();const d=await db;const tx=d.transaction('verses','readwrite');tx.objectStore('verses').clear();tx.oncomplete=count};
+  count();
 }
