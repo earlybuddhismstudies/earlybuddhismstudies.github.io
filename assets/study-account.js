@@ -6,4 +6,4 @@ const status=document.createElement('span');status.setAttribute('role','status')
 onAuthStateChanged(auth,user=>{status.textContent=user?'Signed in · '+user.email:'Guest mode';link.hidden=!!user;button.hidden=!user},()=>{status.textContent='Account service unavailable'});
 button.onclick=async()=>{button.disabled=true;try{const id=auth.currentUser?.uid;await signOut(auth);if(id)try{localStorage.removeItem('dhp-vocab-account-'+id)}catch(e){} }catch(e){status.textContent='Logout failed. Please retry.'}finally{button.disabled=false}};
 
-if(document.querySelector('.audio-pending[data-verse]'))import('./private-audio.js').then(m=>m.initPrivateAudio(auth)).catch(()=>{});
+if(document.querySelector('.audio-pending[data-verse]'))import('./private-audio.js?v=3').then(m=>m.initPrivateAudio(auth)).catch(()=>{});
