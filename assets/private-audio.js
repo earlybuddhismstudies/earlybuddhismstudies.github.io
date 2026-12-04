@@ -22,6 +22,7 @@ export function initPrivateAudio(){
   loop.addEventListener('change',()=>{if(loop.checked)auto.checked=false});
   player.append(status,audio,repeat,document.createTextNode(' '),chapter,document.createTextNode(' '),next);
   const buttons=new Map();
+  const originals=new Map();
   function clear(){
     generation++;audio.pause();audio.removeAttribute('src');audio.load();
     if(url)URL.revokeObjectURL(url);url=null;current=null;player.remove();
@@ -50,8 +51,8 @@ export function initPrivateAudio(){
   next.onclick=()=>advance(false);
   audio.onended=()=>{if(auto.checked&&!audio.loop)advance(true)};
   for(const block of blocks){
-    const button=document.createElement('button');button.type='button';button.textContent='Play private recording';button.hidden=false;
-    button.onclick=()=>play(block);block.append(button);buttons.set(block,button);
+    const button=document.createElement('button');button.type='button';button.textContent='▶ Play verse';button.hidden=false;
+    button.onclick=()=>play(block);button.hidden=true;originals.set(block,[...block.children]);block.append(button);buttons.set(block,button);
   }
   const panel=document.createElement('section');
   panel.innerHTML='<h2>Personal audio library</h2><p>Unzip your own recording archive and select all 423 MP3 files. Files stay on this device and are never uploaded. Import separately on each browser or device.</p>';
@@ -62,7 +63,7 @@ export function initPrivateAudio(){
   document.querySelector('#home')?.prepend(panel);
   const db=new Promise((resolve,reject)=>{const req=indexedDB.open('ebw-personal-audio',1);req.onupgradeneeded=()=>req.result.createObjectStore('verses');req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error)});
   async function readVerse(n){const d=await db;return new Promise((resolve,reject)=>{const req=d.transaction('verses').objectStore('verses').get(n);req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error)})}
-  async function count(){try{const d=await db;const req=d.transaction('verses').objectStore('verses').count();req.onsuccess=()=>notice.textContent=req.result+' / 423 recordings stored on this device.'}catch{notice.textContent='Local storage unavailable.'}}
+  async function count(){try{const d=await db;const req=d.transaction('verses').objectStore('verses').getAllKeys();req.onsuccess=()=>{const keys=new Set(req.result);notice.textContent=keys.size+' / 423 recordings stored on this device.';for(const [block,button] of buttons){const available=keys.has(Number(block.dataset.verse));button.hidden=!available;for(const el of originals.get(block))el.hidden=available;}const note=document.querySelector('.audio-notice');if(note){if(keys.size===423)note.innerHTML='<strong>Audio:</strong> All 423 personal recordings are available on this device. Source: Pratham Creations, <a href="https://pariyatti.org/products/4885">Pariyatti</a>.';else note.innerHTML='<strong>Audio:</strong> Import your personal recordings above to enable individual verse playback. Missing recordings retain the original source link.';}}}catch{notice.textContent='Local storage unavailable.'}}
   picker.onchange=async()=>{try{const files=[...picker.files].map(f=>[Number(f.name.match(/^verse-(\d{3})\.mp3$/i)?.[1]),f]).filter(([n])=>n>=1&&n<=423);if(!files.length){notice.textContent='Choose verse-001.mp3 through verse-423.mp3.';return;}const d=await db;const tx=d.transaction('verses','readwrite');for(const [n,file] of files)tx.objectStore('verses').put(file,n);notice.textContent='Importing recordings…';tx.oncomplete=()=>{picker.value='';count()};tx.onerror=tx.onabort=()=>notice.textContent='Import failed. Check available device storage.'}catch{notice.textContent='Import failed.'}};
   erase.onclick=async()=>{if(!confirm('Remove all recordings from this browser?'))return;clear();const d=await db;const tx=d.transaction('verses','readwrite');tx.objectStore('verses').clear();tx.oncomplete=count};
   count();
