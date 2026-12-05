@@ -16,11 +16,16 @@ function renderStats(){ $('sessionStats').textContent=correct+' / '+attempts+' c
 function match(){const q=plain($('search').value),c=$('category').value;return words.map((w,i)=>[w,i]).filter(([w])=>(c==='all'||w[1]===c)&&(!q||plain([w[0],w[3],w[4],...Object.keys(w[7])].join(' ')).includes(q)))}
 function renderSelection(){
  const found=match(),pages=Math.max(1,Math.ceil(found.length/12));page=Math.min(page,pages-1);$('wordList').replaceChildren();
+ const header=el('div');header.className='word-list-head';header.setAttribute('aria-hidden','true');
+ for(const title of ['', 'Rank', 'Pāli', 'Word class', 'Meaning', ''])header.append(el('span',title));
+ $('wordList').append(header);
  for(const [w,i] of found.slice(page*12,page*12+12)){
-  const row=el('div'),labelEl=el('label'),check=el('input'),content=el('span'),name=el('strong',w[0]),desc=el('small','#'+w[5]+' · '+category[w[1]]+' · '+w[3]),only=el('button','Only');
-  row.className='word-row';check.type='checkbox';check.checked=selected.has(i);check.setAttribute('aria-label','Select '+w[0]+' '+category[w[1]]);
-  check.addEventListener('change',()=>{check.checked?selected.add(i):selected.delete(i);updateCount()});
-  content.append(name,desc);labelEl.append(check,content);only.type='button';only.setAttribute('aria-label','Practise only '+w[0]+' '+category[w[1]]);only.onclick=()=>{selected=new Set([i]);$('lookup').value=i;renderTable();renderSelection();};row.append(labelEl,only);$('wordList').append(row);
+  const row=el('div'),labelEl=el('label'),check=el('input'),rank=el('span','#'+w[5]),name=el('strong',w[0]),kind=el('span',category[w[1]]),meaning=el('span',w[3]),only=el('button','Only');
+  row.className='word-row';labelEl.className='word-row-label';rank.className='word-rank';name.className='word-name';kind.className='word-kind';meaning.className='word-meaning';name.lang='pi-Latn';
+  check.type='checkbox';check.checked=selected.has(i);check.setAttribute('aria-label','Select '+w[0]+' '+category[w[1]]);
+  row.classList.toggle('is-selected',check.checked);
+  check.addEventListener('change',()=>{check.checked?selected.add(i):selected.delete(i);row.classList.toggle('is-selected',check.checked);updateCount()});
+  labelEl.append(check,rank,name,kind,meaning);only.type='button';only.setAttribute('aria-label','Practise only '+w[0]+' '+category[w[1]]);only.onclick=()=>{selected=new Set([i]);$('lookup').value=i;renderTable();renderSelection();};row.append(labelEl,only);$('wordList').append(row);
  }
  $('listCount').textContent=found.length+' matching entries';$('listPage').textContent='Page '+(page+1)+' of '+pages;$('prevList').disabled=page===0;$('nextList').disabled=page>=pages-1;updateCount()
 }
