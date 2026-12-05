@@ -15,6 +15,7 @@
       name: link.firstChild?.nodeType === Node.TEXT_NODE ? link.firstChild.textContent.trim() : '',
       detail: link.querySelector('span')?.textContent.trim() || ''
     }));
+    records.sort((a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }));
     const currentHref = '/study/' + current + '/index.html';
     if (!records.some(({ href }) => href === currentHref) ||
         records.some(({ href, name }) => !name || !/^\/study\/[a-z0-9-]+\/index\.html$/.test(href || '')) ||
@@ -38,6 +39,8 @@
       return link;
     });
     sidebar.replaceChildren(...updated);
+    const count = sidebar.previousElementSibling?.querySelector('span');
+    if (count) count.textContent = String(records.length);
     if (focusedHref) updated.find(link => link.getAttribute('href') === focusedHref)?.focus();
   } catch {
     // Preserve the static links when offline or if the index cannot be parsed.
