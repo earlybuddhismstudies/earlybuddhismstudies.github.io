@@ -97,6 +97,6 @@ function init(){
  words.forEach((w,i)=>{const o=el('option','#'+w[5]+' '+w[0]+' — '+category[w[1]]);o.value=i;$('lookup').append(o)});$('lookup').onchange=renderTable;$('viewTable').onclick=()=>{$('lookup').value=question.i;renderTable();$('table-title').scrollIntoView?.({behavior:'smooth',block:'start'})};
  renderSelection();renderTable();$('loading').hidden=true;$('trainer').hidden=false
 }
-async function load(){try{const res=await fetch('meta.json');if(!res.ok)throw Error('Metadata unavailable');const meta=await res.json();const chunks=await Promise.all(Array.from({length:meta.chunks},(_,i)=>fetch('data/words-'+String(i+1).padStart(2,'0')+'.json').then(r=>{if(!r.ok)throw Error('Missing word data');return r.json()})));words=chunks.flat();if(words.length!==meta.count||words.some(w=>!w[6]?.length))throw Error('Invalid data');init()}catch(e){$('loading').textContent='Could not load the inflection data. Refresh to try again.';console.error(e)}}
+async function load(){try{const res=await fetch('meta.json?v=2');if(!res.ok)throw Error('Metadata unavailable');const meta=await res.json();const chunks=await Promise.all(Array.from({length:meta.chunks},(_,i)=>fetch('data/words-'+String(i+1).padStart(2,'0')+'.json?v=2').then(r=>{if(!r.ok)throw Error('Missing word data');return r.json()})));words=chunks.flat();if(words.length!==meta.count||words.some(w=>!w[6]?.length))throw Error('Invalid data');init()}catch(e){$('loading').textContent='Could not load the inflection data. Refresh to try again.';console.error(e)}}
 load();
 })();

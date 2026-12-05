@@ -23,16 +23,18 @@ for lemma,pos,meaning,pattern,table,ebt in c.execute("select lemma_1,pos,meaning
  categories=groups[pos]
  # prioritize common attested senses and exact dictionary headword, preserve different grammatical paradigms
  candidates[h].append((pos,meaning,pattern,table,ebt,lemma))
-allowed={}
+allowed={}; preferred={}; glosses={}
 for row in ranked:
  tags=set(re.split(r'\s*/\s*',' / '.join(p.replace('.','') for p,g in row[2])))
  allowed[row[0]]=set(groups[t] for t in tags if t in groups)
+ preferred[row[0]]=[t.strip() for p,g in row[2] for t in p.replace('.','').split('/') if t.strip() in groups]
+ glosses[row[0]]=row[2]
  if 'verb' in tags:allowed[row[0]].add('verb')
  if 'numeral' in tags:allowed[row[0]].add('pronoun')
 counts=collections.Counter(); result=[]; labels=collections.Counter()
 for h,r in sorted(rank.items(),key=lambda x:x[1]):
  seen=set()
- for pos,meaning,pattern,table,ebt,lemma in sorted(candidates[h],key=lambda x:(-x[4],x[-1])):
+ for pos,meaning,pattern,table,ebt,lemma in sorted(candidates[h],key=lambda x:(preferred[h].index(x[0]) if x[0] in preferred[h] else 99,-x[4],x[-1])):
   group=groups[pos]
   if group not in allowed[h] or group in seen or counts[group]>=limits[group]:continue
   cells=[]
@@ -47,6 +49,9 @@ for h,r in sorted(rank.items(),key=lambda x:x[1]):
   evidence={f:observed[f] for _,fs in cells for f in fs if f in observed}
   if len(evidence)<2 or sum(any(f in evidence for f in fs) for _,fs in cells)<3:continue
   seen.add(group);counts[group]+=1
+  # Use the existing learning deck's matching grammatical gloss(es), not unrelated homonyms.
+  relevant=[g for p,g in glosses[h] if pos in [t.strip() for t in p.replace('.','').split('/')] or p=='verb' and group=='verb' or p=='numeral' and group=='pronoun']
+  if relevant:meaning='; '.join(dict.fromkeys(relevant))[:500]
   result.append([h,group,pos,meaning,pattern,r,cells,evidence,lemma])
  if counts==limits:break
 result.sort(key=lambda x:(x[5],x[1]))
