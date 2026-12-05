@@ -54,21 +54,21 @@ function next(){
  // Avoid immediate repeats when an alternative is available.
  if(question&&queue.length>1&&queue[0].i===question.i&&queue[0].title===question.title&&queue[0].form===question.form)queue.push(queue.shift());
  question=queue.shift();finished=false;const w=words[question.i],all=w[6],cell=all.find(c=>c[0]===question.title),mode=question.mode;
- $('headword').textContent=w[0];$('gloss').textContent=category[w[1]]+' · '+w[3];$('questionForm').textContent='';$('prompt').textContent='';$('feedback').hidden=true;$('next').hidden=true;$('show').disabled=false;$('typed').value='';$('typed').disabled=false;$('check').disabled=false;$('choices').replaceChildren();$('typeForm').hidden=true;
+ $('headword').textContent=w[0];$('gloss').textContent=category[w[1]]+' · '+w[3];$('questionForm').textContent='';$('prompt').textContent='';$('prompt').hidden=true;$('feedback').hidden=true;$('next').hidden=true;$('show').disabled=false;$('typed').value='';$('typed').disabled=false;$('check').disabled=false;$('choices').replaceChildren();$('typeForm').hidden=true;
  let options=[];
  if(mode==='identify'){
   question.answers=all.filter(([,fs])=>fs.includes(question.form)).map(([t])=>t);
-  $('questionType').textContent='Recognise the form';$('prompt').textContent='Which grammatical description is possible for this form?';$('questionForm').textContent=question.form;
+  $('questionType').textContent='Recognise the form';$('prompt').hidden=false;$('prompt').textContent='Which grammatical description is possible for this form?';$('questionForm').textContent=question.form;
   const distractors=unique(all.map(([t])=>t).filter(t=>!question.answers.includes(t)));
   options=shuffle([question.title,...shuffle(distractors).slice(0,3)]);
  }else{
-  question.answers=cell[1];$('questionType').textContent=mode==='type'?'Produce the form':'Choose the form';$('prompt').textContent='Give the '+label(question.title)+' form.';$('questionForm').textContent=label(question.title);
+  question.answers=cell[1];$('questionType').textContent=mode==='type'?'Produce the form':'Choose the form';$('questionForm').textContent=label(question.title);
   const preferred=question.observed?question.answers.filter(f=>Object.hasOwn(w[7],f)):question.answers;
   const distractors=unique(all.flatMap(([,fs])=>fs).filter(f=>!question.answers.includes(f)));
   options=shuffle([shuffle(preferred)[0],...shuffle(distractors).slice(0,3)]);
  }
  if(mode==='type'){$('typeForm').hidden=false;$('typed').focus()}
- else if(options.length<2){$('questionType').textContent='Recall and reveal';$('prompt').textContent+=' (Recall it before revealing the answer.)'}
+ else if(options.length<2){$('questionType').textContent='Recall and reveal';$('prompt').hidden=false;$('prompt').textContent='Recall it before revealing the answer.'}
  else for(const val of options){const b=el('button',mode==='identify'?label(val):val);b.type='button';b.dataset.answer=val;b.onclick=()=>answer(val);$('choices').append(b)}
  renderStats()
 }
