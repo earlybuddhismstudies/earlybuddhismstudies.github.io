@@ -1,3 +1,10 @@
+/* Keep the renamed section label consistent in study breadcrumbs. */
+for (const link of document.querySelectorAll('.study-breadcrumb a[href="/concepts.html"]')) {
+  if (link.textContent.trim().toLowerCase() === 'pāli concepts') link.textContent = 'Pāli Wiki';
+}
+for (const label of document.querySelectorAll('.concept-eyebrow')) {
+  if (/^Pāli concepts\s*\//i.test(label.textContent)) label.textContent = label.textContent.replace(/^Pāli concepts/i, 'Pāli Wiki');
+}
 
 /* The concept index is the source of truth for every study sidebar.
  * Keep the static HTML as a fallback if the index cannot be loaded. */
