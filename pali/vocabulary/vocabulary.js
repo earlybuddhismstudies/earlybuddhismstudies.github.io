@@ -1,0 +1,121 @@
+(() => {
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const TARGETS = [500, 1000, 2000, 3000, 4000, 5000, 6000];
+  const INTERVALS = [1, 3, 7, 14, 30, 60, 120];
+  const DAY = 86400000, GUEST = 'pali-frequency-v1-guest';
+  const deck = []; let meta, state, key = GUEST, current = null, revealed = false, page = 0, searchIndex = [], saveHook = null, lock = false;
+  const fresh = () => ({version:1, target:500, cards:{}, updated:0});
+  const normal = s => String(s).normalize('NFD').replace(/\p{M}/gu,'').toLowerCase();
+  const valid = input => {
+    if (!input || input.version !== 1 || !TARGETS.includes(input.target) || !input.cards || typeof input.cards!=='object' || Array.isArray(input.cards)) throw Error('Not a valid vocabulary backup');
+    const result = fresh(); result.target = input.target; result.updated = Number(input.updated)||0;
+    for (const [id,x] of Object.entries(input.cards)) {
+      const n=Number(id);
+      if (!Number.isInteger(n) || String(n)!==id || n<0 || n>=6000 || !x || typeof x!=='object') throw Error('Invalid card index');
+      if (typeof x.mastered!=='boolean' || !Number.isFinite(x.points) || x.points<0 || x.points>2 || !Number.isInteger(x.step) || x.step<0 || x.step>=INTERVALS.length || !Number.isFinite(x.due) || x.due<0 || !Number.isFinite(x.last) || x.last<0 || !Number.isInteger(x.attempts) || x.attempts<0) throw Error('Invalid card progress');
+      result.cards[n]={mastered:x.mastered,points:x.points,step:x.step,due:x.due,last:x.last,attempts:x.attempts};
+    }
+    return result;
+  };
+  function read(k) {try{const raw=localStorage.getItem(k);return raw?valid(JSON.parse(raw)):null}catch{return null}}
+  function save(notify=true) {
+    try {localStorage.setItem(key, JSON.stringify(state));$('saveStatus').textContent='Saved on this device';}
+    catch {$('saveStatus').textContent='Could not save locally — export a backup';}
+    if(notify)saveHook?.(JSON.stringify(state));
+  }
+  function changed(){state.updated=Date.now();save()}
+  function profile(next,raw){key=next;try{state=raw?valid(typeof raw==='string'?JSON.parse(raw):raw):(read(key)||fresh())}catch{state=read(key)||fresh()}$('target').value=state.target;current=null;save(false);render();choose();}
+  function dueCards(){const now=Date.now();return Object.entries(state.cards).filter(([,x])=>x.mastered&&x.due<=now).map(([i])=>+i).sort((a,b)=>state.cards[a].due-state.cards[b].due||a-b)}
+  function rankNew(){for(let i=0;i<state.target;i++)if(!state.cards[i])return i;return -1}
+  function pending(){return Object.entries(state.cards).filter(([i,x])=>!x.mastered && +i<state.target).map(([i])=>+i).sort((a,b)=>state.cards[a].last-state.cards[b].last||a-b)}
+  function choose(){
+    if(lock)return;
+    const due=dueCards(),todo=pending(),n=rankNew();
+    // Reviews take priority. New introductions are strictly in rank order.
+    current=due.length?due[0]:todo.length&&(todo.length>=5||n<0)?todo[0]:n>=0?n:todo.length?todo[0]:null;
+    revealed=false;$('answer').hidden=true;$('context').hidden=true;
+    $('grades').querySelectorAll('button').forEach(b=>b.disabled=true);
+    $('complete').hidden=current!==null;$('card').hidden=current===null;$('grades').hidden=current===null;
+    $('nextStage').hidden=state.target===6000;
+    if(current===null){$('rank').textContent='Stage complete';$('mode').textContent='';return}
+    const c=deck[current],p=state.cards[current];
+    $('rank').textContent='Rank #'+(current+1)+' · '+c[1].toLocaleString()+' recorded occurrences';
+    $('mode').textContent=p?.mastered?'Due review':p?'Learning':'New word';
+    $('word').textContent=c[0];$('hint').textContent='Tap to reveal · Space';
+    $('card').setAttribute('aria-label','Reveal answer for '+c[0]);
+  }
+  function reveal(){
+    if(current===null||revealed||lock)return;
+    revealed=true;const c=deck[current];$('answer').replaceChildren();
+    for(const [pos,g] of c[2]){const line=document.createElement('span'),small=document.createElement('small');small.textContent=pos+' · ';line.append(small,document.createTextNode(g));$('answer').append(line)}
+    $('forms').textContent=c[3].join(' · ');$('exampleForm').textContent=c[5];
+    $('source').textContent=c[4].toUpperCase();$('source').href='https://suttacentral.net/'+encodeURIComponent(c[4]);
+    $('dictionary').href='https://dpdict.net/?q='+encodeURIComponent(c[0].replace(' (three)',''));
+    $('definitionSource').textContent=c[6]==='DPD'?'Glosses: Digital Pāḷi Dictionary · selected senses':'Selected editorial learning gloss; see linked dictionary and source.';
+    $('answer').hidden=false;$('context').hidden=false;$('hint').textContent='Rate your recall below';
+    $('card').setAttribute('aria-label','Answer revealed for '+c[0]);
+    $('grades').querySelectorAll('button').forEach(b=>b.disabled=false);
+  }
+  function grade(g){
+    if(!revealed||current===null||lock||!['again','hard','good','easy'].includes(g))return;
+    const now=Date.now(),i=current,old=state.cards[i]||{mastered:false,points:0,step:0,due:0,last:0,attempts:0};
+    const x={...old,last:now,attempts:old.attempts+1};
+    if(g==='again'){x.mastered=false;x.points=0;x.due=0;x.step=0;}
+    else if(x.mastered){
+      x.step= g==='hard'?Math.max(0,x.step-1):Math.min(INTERVALS.length-1,x.step+(g==='easy'?2:1));
+      x.due=now+INTERVALS[x.step]*DAY;
+    }else{
+      x.points=Math.min(2,x.points+({hard:.5,good:1,easy:2})[g]);
+      if(x.points>=2){x.mastered=true;x.step=0;x.due=now+DAY;}
+    }
+    state.cards[i]=x;changed();
+    $('message').textContent=g==='again'?'Keep practising '+deck[i][0]+'.':x.mastered?'Saved '+deck[i][0]+' · next review in '+INTERVALS[x.step]+' day'+(INTERVALS[x.step]===1?'':'s')+'.':'Saved '+deck[i][0]+' · '+x.points+' / 2 mastery points.';
+    render();choose();
+  }
+  function render(){
+    const mastered=Object.entries(state.cards).filter(([,x])=>x.mastered).map(([i])=>+i);
+    const learned=mastered.filter(i=>i<state.target).length;
+    $('stageStats').textContent=learned.toLocaleString()+' / '+state.target.toLocaleString();
+    $('progress').max=state.target;$('progress').value=learned;
+    $('coverage').textContent=(100*mastered.reduce((s,i)=>s+deck[i][1],0)/meta.tokens).toFixed(2)+'%';
+    $('due').textContent=dueCards().length.toLocaleString();const n=rankNew();
+    $('nextRank').textContent=n>=0?'Next new word: #'+(n+1):'All words in this stage introduced';
+    $('stageTable').replaceChildren();
+    for(const target of TARGETS){const tr=document.createElement('tr');for(const val of [target.toLocaleString(),meta.coverage[String(target)].toFixed(2)+'%',mastered.filter(i=>i<target).length.toLocaleString()+' / '+target.toLocaleString()]){const td=document.createElement('td');td.textContent=val;tr.append(td)}$('stageTable').append(tr)}
+    $('overallStats').textContent=mastered.length.toLocaleString()+' mastered · '+Object.keys(state.cards).length.toLocaleString()+' introduced · '+dueCards().length.toLocaleString()+' due for review.';
+    renderList();
+  }
+  function renderList(){
+    const q=normal($('search').value.trim()),ids=q?searchIndex.reduce((a,s,i)=>{if(s.includes(q))a.push(i);return a},[]):deck.map((_,i)=>i);
+    const pages=Math.max(1,Math.ceil(ids.length/25));page=Math.min(page,pages-1);$('results').replaceChildren();
+    for(const i of ids.slice(page*25,page*25+25)){const c=deck[i],s=state.cards[i],r=document.createElement('tr');
+      for(const v of [i+1,c[0],c[2].map(a=>a[1]).join(' · '),c[1].toLocaleString(),s?.mastered?'Mastered':s?'Learning':'New']){const td=document.createElement('td');td.textContent=v;r.append(td)}$('results').append(r)}
+    $('resultCount').textContent=ids.length.toLocaleString()+' matching headwords';$('pageLabel').textContent='Page '+(page+1)+' of '+pages;$('prev').disabled=page===0;$('next').disabled=page===pages-1;
+  }
+  function initialize(){
+    $('target').addEventListener('change',()=>{const n=+($('target').value);if(TARGETS.includes(n)){state.target=n;changed();render();choose()}});
+    $('card').addEventListener('click',reveal);$('grades').addEventListener('click',e=>{const b=e.target.closest('[data-grade]');if(b)grade(b.dataset.grade)});
+    $('nextStage').addEventListener('click',()=>{const n=TARGETS.find(x=>x>state.target);if(n){state.target=n;$('target').value=n;changed();render();choose()}});
+    $('search').addEventListener('input',()=>{page=0;renderList()});$('prev').addEventListener('click',()=>{if(page>0)page--;renderList()});$('next').addEventListener('click',()=>{page++;renderList()});
+    document.addEventListener('keydown',e=>{if(e.defaultPrevented||e.altKey||e.ctrlKey||e.metaKey||e.repeat||e.target.closest('input,select,textarea,button,a,summary'))return;if(e.code==='Space'){e.preventDefault();reveal()}if(revealed&&['1','2','3','4'].includes(e.key)){e.preventDefault();grade(['again','hard','good','easy'][+e.key-1])}});
+    $('export').addEventListener('click',()=>{const blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='pali-vocabulary-progress.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);$('backupStatus').textContent='Backup prepared.'});
+    $('import').addEventListener('change',async e=>{const file=e.target.files[0];if(!file)return;try{if(file.size>3000000)throw Error('Backup is too large');const data=valid(JSON.parse(await file.text()));if(confirm('Replace the progress in your current profile with this backup?')){state=data;$('target').value=state.target;changed();render();choose();$('backupStatus').textContent='Progress restored.'}}catch(err){$('backupStatus').textContent=err.message}finally{e.target.value=''}});
+    state=read(GUEST)||fresh();$('target').value=state.target;$('loading').hidden=true;$('study').hidden=false;render();choose();
+    window.paliVocabBridge={read:k=>read(k),fresh,valid,profile,snapshot:()=>JSON.stringify(state),setHook:fn=>saveHook=fn,setLock:v=>{lock=v;$('target').disabled=v;$('card').disabled=v;$('import').disabled=v;$('nextStage').disabled=v;$('grades').querySelectorAll('button').forEach(b=>b.disabled=v||!revealed);if(!v)choose();}};
+    window.dispatchEvent(new Event('pali-vocab-ready'));
+    // A page left idle can acquire due reviews; refresh only between cards.
+    window.addEventListener('focus',()=>{if(!revealed){render();choose()}});
+  }
+  async function load(){
+    try{
+      const root='/pali/vocabulary/',res=await fetch(root+'meta.json');
+      if(!res.ok)throw Error('Metadata unavailable');meta=await res.json();
+      const batches=await Promise.all(Array.from({length:24},(_,i)=>fetch(root+'data/cards-'+String(i+1).padStart(2,'0')+'.json').then(r=>{if(!r.ok)throw Error('Vocabulary data unavailable');return r.json()})));
+      deck.push(...batches.flat());if(deck.length!==6000||new Set(deck.map(c=>c[0])).size!==6000||deck.some((c,i)=>!Array.isArray(c[2])||!c[2].length||(i&&c[1]>deck[i-1][1])))throw Error('Vocabulary integrity check failed');
+      searchIndex=deck.map(c=>normal([c[0],c[2].flat().join(' '),c[3].join(' ')].join(' ')));
+      initialize();
+    }catch(e){$('loading').textContent='Could not load the vocabulary. Please refresh and try again.';console.error(e)}
+  }
+  load();
+})();
