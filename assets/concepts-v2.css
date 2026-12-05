@@ -65,3 +65,15 @@
 
 /* Override the generic reading-aside spacing for the fixed navigation rail. */
 .concepts-page>.wiki-sidebar{margin:0;border-left:0;border-radius:0;box-shadow:none}
+
+/* Mobile concept studies use the central directory instead of a potentially
+   hundreds-of-terms menu. Preserve current-study quick links in the content. */
+@media(max-width:900px){
+  .concepts-page>.wiki-sidebar:has(nav[aria-label="Pāli concepts"]){display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:10px 18px}
+  .concepts-page>.wiki-sidebar:has(nav[aria-label="Pāli concepts"]) .brand,
+  .concepts-page>.wiki-sidebar:has(nav[aria-label="Pāli concepts"]) .side-sub,
+  .concepts-page>.wiki-sidebar:has(nav[aria-label="Pāli concepts"])>.side-heading,
+  .concepts-page>.wiki-sidebar:has(nav[aria-label="Pāli concepts"])>nav.concept-index,
+  .concepts-page>.wiki-sidebar:has(nav[aria-label="Pāli concepts"])>.side-note{display:none!important}
+  .concepts-page>.wiki-sidebar:has(nav[aria-label="Pāli concepts"])>.side-link{display:block!important;font:14px/1.5 system-ui;padding:5px 0}
+}
