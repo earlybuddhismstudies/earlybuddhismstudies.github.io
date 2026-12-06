@@ -1,3 +1,3 @@
-# Early Buddhism Wiki — modular migration of 1.32
+# Early Buddhism Studies — modular migration of 1.32
 
 Upload `index.html`, `assets/` and `concepts/` to the root of the GitHub Pages repository. The website loads the six HTML fragments in their original order. Serve via HTTP (e.g. `python -m http.server 8000`); opening index.html directly via file:// is not supported. The original styles, navigation and dictionary scripts are unchanged. Each concept fragment can be edited independently; keep the existing IDs and update the corresponding contents navigation when adding entries. The original source includes links to supplementary files not present in the supplied ZIP. These links are preserved, not repaired.
