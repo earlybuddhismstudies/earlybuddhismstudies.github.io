@@ -2,7 +2,7 @@
 import {initializeApp} from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
 import {getAuth,onAuthStateChanged,createUserWithEmailAndPassword,signInWithEmailAndPassword,sendPasswordResetEmail,signOut} from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
 import {getFirestore,doc,getDocFromServer,runTransaction} from "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js";
-const app=initializeApp({apiKey:"AIzaSyCSs7FulDDcRZHBNkJbLg32M0liNkHPglI",authDomain:"early-buddhism-wiki.firebaseapp.com",projectId:"early-buddhism-wiki",storageBucket:"early-buddhism-wiki.firebasestorage.app",messagingSenderId:"964303535912",appId:"1:964303535912:web:16d40c6b0b5b45c8e51a1d"});
+const app=initializeApp({apiKey:"AIzaSyA_xC9EKnjYa5MO1Jr04mOUXPuiyYVbpTM",authDomain:"early-buddhism-studies.firebaseapp.com",projectId:"early-buddhism-studies",storageBucket:"early-buddhism-studies.firebasestorage.app",messagingSenderId:"971498238940",appId:"1:971498238940:web:156fc46f66d00a2e54d519"});
 const auth=getAuth(app),db=getFirestore(app),el=id=>document.getElementById(id),bridge=window.studyBridge;
 let uid=null,revision=0,pending=null,busy=false,ready=false,conflict=false;
 const status=t=>el('cloudstatus').textContent=t;
