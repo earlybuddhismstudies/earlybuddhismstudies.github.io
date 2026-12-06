@@ -76,3 +76,33 @@ body>header,body>header.study-masthead{background:#263b32;color:#f5e8cf;border-b
 body>header>nav,body>header>.ebs-crumb{display:flex;align-items:center;flex-wrap:wrap;gap:.55em;font:inherit;letter-spacing:inherit;text-transform:none!important;color:inherit;border-left:3px solid #b68b4d;padding:0 0 0 17px;margin:0;background:transparent}
 body>header>nav>a,body>header>.ebs-crumb>a{font:inherit;letter-spacing:inherit;color:inherit;background:transparent;border:0;padding:0;margin:0;display:inline;text-decoration:none!important}
 body>header>nav>a:hover,body>header>.ebs-crumb>a:hover{text-decoration:underline!important}
+
+
+/* Dhammapada: center the reading column independently of the settings panel. */
+body:has(>#dhp-reading-settings):has(.chapter:target) main {
+  margin-inline:auto !important;
+  max-width:920px !important;
+}
+@media (min-width:761px) and (max-width:1399px) {
+  body:has(>#dhp-reading-settings):has(.chapter:target) main {
+    max-width:min(920px, calc(100% - 480px)) !important;
+  }
+}
+@media (max-width:1100px) {
+  body:has(>#dhp-reading-settings):has(.chapter:target) main {
+    max-width:920px !important;
+  }
+  body:has(.chapter:target)>#dhp-reading-settings {
+    position:sticky !important;
+    top:0 !important;
+    right:auto !important;
+    width:auto !important;
+    max-width:920px !important;
+    margin:0 auto !important;
+    display:flex !important;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:6px 12px;
+  }
+  body:has(.chapter:target)>#dhp-reading-settings label {margin:0}
+}
