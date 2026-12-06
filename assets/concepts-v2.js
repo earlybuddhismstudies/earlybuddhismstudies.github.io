@@ -103,7 +103,7 @@ function sidebar(c,view){
   const groups=[...view.registerTOC.querySelectorAll('details.toc-group')];
   if(groups.length){const d=el('details','side-collections');d.append(el('summary','','Browse sections'));for(const group of groups){const summary=group.querySelector('summary');if(!summary)continue;const copy=summary.cloneNode(true);copy.querySelectorAll('.toc-count').forEach(x=>x.remove());d.append(link(group.id,copy.textContent.trim(),'side-link collection-link'))}links.append(d)}
  }
- document.title=c.name+' — Early Buddhism Wiki';
+ document.title=c.name+' — Early Buddhism Studies';
 }
 function selectMenu(key){document.querySelectorAll('.concept-index .concept').forEach(a=>{const on=a.getAttribute('href')==='#'+key;a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})}
 function showLoading(c){views.forEach(v=>v.hidden=true);selectMenu(c.key);links.replaceChildren();loading.hidden=false;loading.textContent='Loading '+c.name+'…';}
