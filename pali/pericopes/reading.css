@@ -7,3 +7,6 @@ body>header>nav>a,body>header>.ebs-crumb>a{font:inherit;letter-spacing:inherit;c
 body>header>nav>a:hover,body>header>.ebs-crumb>a:hover{text-decoration:underline!important}
 
 .pc-vocabulary{margin:24px 0;padding:16px 20px;background:#fffdf8;border:1px solid #e4dac8;border-radius:8px;overflow-x:auto}.pc-vocabulary>summary{cursor:pointer;color:#293d34;font:500 22px/1.5 Georgia,serif}.pc-vocabulary>summary span{float:right;font:13px/2.5 system-ui;color:#526455}.pc-vocabulary:not([open]) .pc-vocab-hide,.pc-vocabulary[open] .pc-vocab-show{display:none}.pc-vocabulary[open]>summary{margin-bottom:12px}.pc-vocabulary .vocab{margin-bottom:0}
+
+/* Keep vocabulary cells intact; scroll the table horizontally on narrow screens. */
+.pc-vocabulary{min-width:0;max-width:100%;box-sizing:border-box}.pc-vocabulary table.vocab{display:block;width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;table-layout:auto!important}.pc-vocabulary table.vocab th,.pc-vocabulary table.vocab td{white-space:nowrap!important;overflow-wrap:normal!important;word-break:normal!important;width:auto!important;max-width:none!important}.pc-vocabulary table.vocab th:last-child,.pc-vocabulary table.vocab td:last-child{min-width:6.5em}
