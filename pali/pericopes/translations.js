@@ -467,6 +467,93 @@ window.pericopeTranslationsData={
       "They meditate observing, with respect to the principles, the liability to originate, to vanish, and to originate and vanish."
     ],
     "note": ""
+  },
+  "three-trainings": {
+    "name": "Bhikkhu Sujato",
+    "source": "an3.90",
+    "segments": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "4.2"
+    ],
+    "lines": [
+      "“Mendicants, these are the three trainings.",
+      "What three?",
+      "The training in the higher ethics, the higher mind, and the higher wisdom.",
+      "It’s when a mendicant realizes the undefiled freedom of heart and freedom by wisdom. And they live having realized it with their own insight in this very life due to the ending of defilements."
+    ],
+    "note": ""
+  },
+  "three-characteristics": {
+    "name": "Bhikkhu Sujato",
+    "source": "an3.136",
+    "segments": [
+      "1.5",
+      "1.10",
+      "1.15"
+    ],
+    "lines": [
+      "‘All conditions are impermanent.’",
+      "‘All conditions are suffering.’",
+      "‘All things are not-self.’”"
+    ],
+    "note": ""
+  },
+  "stream-enterer-qualities": {
+    "name": "Bhikkhu Sujato",
+    "source": "sn55.1",
+    "segments": [
+      "2.2",
+      "2.4",
+      "2.6",
+      "2.8"
+    ],
+    "lines": [
+      "It’s when a noble disciple has experiential confidence in the Buddha:",
+      "They have experiential confidence in the teaching:",
+      "They have experiential confidence in the Saṅgha:",
+      "Furthermore, a noble disciple’s ethical conduct is loved by the noble ones, unbroken, impeccable, spotless, and unmarred, liberating, praised by sensible people, not mistaken, and leading to immersion."
+    ],
+    "note": ""
+  },
+  "liberation-formula": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn39",
+    "segments": [
+      "21.4",
+      "21.5",
+      "21.6"
+    ],
+    "lines": [
+      "Knowing and seeing like this, their mind is freed from the defilements of sensuality, desire to be reborn, and ignorance.",
+      "When they’re freed, they know they’re freed.",
+      "They understand: ‘Rebirth is ended, the spiritual journey has been completed, what had to be done has been done, there is nothing further for this place.’"
+    ],
+    "note": ""
+  },
+  "four-truths-definitions": {
+    "name": "Bhikkhu Sujato",
+    "source": "sn56.11",
+    "segments": [
+      "4.1",
+      "4.2",
+      "4.3",
+      "4.4",
+      "4.5",
+      "4.6",
+      "4.7",
+      "4.8",
+      "4.9",
+      "4.10"
+    ],
+    "lines": [
+      "Now this is the noble truth of suffering. Rebirth is suffering; old age is suffering; illness is suffering; death is suffering; being coupled with the disliked is suffering; separation from the liked is suffering; not getting what you wish for is suffering. In brief, the five grasping aggregates are suffering.",
+      "Now this is the noble truth of the origin of suffering. It’s the craving that leads to future lives, mixed up with relishing and greed, taking pleasure there wherever it alights. That is, craving for sensual pleasures, craving for continued existence, and craving for nonexistence.",
+      "Now this is the noble truth of the cessation of suffering. It’s the fading away and cessation of that very same craving no residue left behind; giving it away, letting it go, releasing it, and not clinging to it.",
+      "Now this is the noble truth of the practice that leads to the cessation of suffering. It is simply this noble eightfold path, that is: right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, and right immersion."
+    ],
+    "note": "The Pāli path list is abbreviated in the source; Sujato expands it."
   }
 };
 window.initPericopeTranslations=function(lines){
