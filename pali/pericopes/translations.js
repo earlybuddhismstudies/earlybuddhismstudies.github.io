@@ -199,6 +199,108 @@ window.pericopeTranslationsData={
       "Among people full of the stain of stinginess I live at home with heart rid of the stain of stinginess, freely generous, open-handed, loving to let go, committed to charity, loving to give and to share."
     ],
     "note": ""
+  },
+  "satipatthana": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn10",
+    "segments": [
+      "3.2",
+      "3.3",
+      "3.4",
+      "3.5"
+    ],
+    "lines": [
+      "It’s when a mendicant meditates by observing an aspect of the body—keen, aware, and mindful, rid of covetousness and displeasure for the world.",
+      "They meditate observing an aspect of feelings—keen, aware, and mindful, rid of covetousness and displeasure for the world.",
+      "They meditate observing an aspect of the mind—keen, aware, and mindful, rid of covetousness and displeasure for the world.",
+      "They meditate observing an aspect of principles—keen, aware, and mindful, rid of covetousness and displeasure for the world."
+    ],
+    "note": ""
+  },
+  "anapanasati": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn118",
+    "segments": [
+      "18.1",
+      "18.2",
+      "18.3",
+      "18.4",
+      "19.1",
+      "19.2",
+      "19.3",
+      "19.4",
+      "20.1",
+      "20.2",
+      "20.3",
+      "20.4",
+      "21.1",
+      "21.2",
+      "21.3",
+      "21.4"
+    ],
+    "lines": [
+      "Breathing in heavily they know: ‘I’m breathing in heavily.’ Breathing out heavily they know: ‘I’m breathing out heavily.’",
+      "Breathing in lightly they know: ‘I’m breathing in lightly.’ Breathing out lightly they know: ‘I’m breathing out lightly.’",
+      "They practice like this: ‘I’ll breathe in experiencing the whole body.’ They practice like this: ‘I’ll breathe out experiencing the whole body.’",
+      "They practice like this: ‘I’ll breathe in stilling the physical process.’ They practice like this: ‘I’ll breathe out stilling the physical process.’",
+      "They practice like this: ‘I’ll breathe in experiencing rapture.’ They practice like this: ‘I’ll breathe out experiencing rapture.’",
+      "They practice like this: ‘I’ll breathe in experiencing bliss.’ They practice like this: ‘I’ll breathe out experiencing bliss.’",
+      "They practice like this: ‘I’ll breathe in experiencing the mental process.’ They practice like this: ‘I’ll breathe out experiencing the mental process.’",
+      "They practice like this: ‘I’ll breathe in stilling the mental process.’ They practice like this: ‘I’ll breathe out stilling the mental process.’",
+      "They practice like this: ‘I’ll breathe in experiencing the mind.’ They practice like this: ‘I’ll breathe out experiencing the mind.’",
+      "They practice like this: ‘I’ll breathe in gladdening the mind.’ They practice like this: ‘I’ll breathe out gladdening the mind.’",
+      "They practice like this: ‘I’ll breathe in immersing the mind in samādhi.’ They practice like this: ‘I’ll breathe out immersing the mind in samādhi.’",
+      "They practice like this: ‘I’ll breathe in freeing the mind.’ They practice like this: ‘I’ll breathe out freeing the mind.’",
+      "They practice like this: ‘I’ll breathe in observing impermanence.’ They practice like this: ‘I’ll breathe out observing impermanence.’",
+      "They practice like this: ‘I’ll breathe in observing fading away.’ They practice like this: ‘I’ll breathe out observing fading away.’",
+      "They practice like this: ‘I’ll breathe in observing cessation.’ They practice like this: ‘I’ll breathe out observing cessation.’",
+      "They practice like this: ‘I’ll breathe in observing letting go.’ They practice like this: ‘I’ll breathe out observing letting go.’"
+    ],
+    "note": ""
+  },
+  "wakefulness": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn39",
+    "segments": [
+      "10.2",
+      "10.3",
+      "10.4",
+      "10.5"
+    ],
+    "lines": [
+      "You should train yourselves like this: ‘We will be dedicated to wakefulness. When practicing walking and sitting meditation by day, we will purify our mind from obstacles.",
+      "In the first watch of the night, we will continue to practice walking and sitting meditation.",
+      "In the middle watch, we will lie down in the lion’s posture—on the right side, placing one foot on top of the other—mindful and aware, and focused on the time of getting up.",
+      "In the last watch, we will get up and continue to practice walking and sitting meditation, purifying our mind from obstacles.’"
+    ],
+    "note": ""
+  },
+  "sense-restraint": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn27",
+    "segments": [
+      "15.1",
+      "15.2",
+      "15.3",
+      "15.4",
+      "15.5",
+      "15.6",
+      "15.7",
+      "15.8",
+      "15.9"
+    ],
+    "lines": [
+      "When they see a sight with their eyes, they don’t get caught up in the features and details.",
+      "If the faculty of sight were left unrestrained, bad unskillful qualities of covetousness and displeasure would become overwhelming. For this reason, they practice restraint, protecting the faculty of sight, and achieving its restraint.",
+      "When they hear a sound with their ears …",
+      "When they smell an odor with their nose …",
+      "When they taste a flavor with their tongue …",
+      "When they feel a touch with their body …",
+      "When they know an idea with their mind, they don’t get caught up in the features and details.",
+      "If the faculty of mind were left unrestrained, bad unskillful qualities of covetousness and displeasure would become overwhelming. For this reason, they practice restraint, protecting the faculty of mind, and achieving its restraint.",
+      "When they have this noble sense restraint, they experience an unsullied bliss inside themselves."
+    ],
+    "note": "Repetitions abbreviated in the source."
   }
 };
 window.initPericopeTranslations=function(lines){
