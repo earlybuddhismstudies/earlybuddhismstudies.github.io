@@ -96,8 +96,8 @@ for f in files:
         if pat.search(t):hits[k].append(f.name.removesuffix('_root-pli-ms.json'))
 idx=p/'index.html'
 s=idx.read_text()
-s=re.sub(r'<span class="pcFrequency">.*?</span>','',s)
-cards=dict((re.search(r'/pericopes/([^"/]+)\.html',c)[1],c) for c in re.findall(r'<a class="pcLibraryCard".*?</a>',s,re.S))
+source=re.sub(r'<span class="pcFrequency">.*?</span>','',s)
+cards=dict((re.search(r'/pericopes/([^"/]+)\.html',c)[1],c) for c in re.findall(r'<a class="pcLibraryCard".*?</a>',source,re.S))
 assert set(cards)==set(hits), (set(cards)-set(hits),set(hits)-set(cards))
 ranked=sorted(hits,key=lambda k:(-len(hits[k]),k))
 for k in ranked:print(len(hits[k]),k)
@@ -105,6 +105,9 @@ revision=subprocess.check_output(['git','-C',str(root),'rev-parse','HEAD'],text=
 (p/'frequency.json').write_text(json.dumps({'corpus':'Bilara published Pāli root sutta files','revision':revision,'files':len(files),'method':'Characteristic formula attestation; one hit per file, no expansion of abbreviated repetitions. Counts are lower-bound file attestations, not exact sutta counts.','entries':[{ 'slug':k,'count':len(hits[k]),'pattern':anchors[k],'files':hits[k]} for k in ranked]},ensure_ascii=False,indent=2)+'\n')
 grid=''.join(cards[k].replace('<span class="pcStudyLink">',f'<span class="pcFrequency">{i}. · {len(hits[k])} text file'+('s' if len(hits[k])!=1 else '')+'</span><span class="pcStudyLink">') for i,k in enumerate(ranked,1))
 block='<section class="pcLibraryGroup"><h2>Ranked by frequency</h2><p>Ranked by attested characteristic Pāli formulas in '+str(len(files))+' published SuttaCentral text files (DN, MN, SN, AN, KN). A file containing a numbered range counts once. Abbreviated repetitions are not expanded; wording variants can be missed. Equal counts are sorted by page identifier. <a href="frequency.json">Counts, source IDs and matching patterns</a>.</p><div class="pcLibraryGrid">'+grid+'</div></section>'
-s=re.sub(r'<section class="pcLibraryGroup">.*?</section>(?:<section class="pcLibraryGroup">.*?</section>)*',lambda _:block,s,count=1,flags=re.S)
+if '<div id="pcFrequencyView">' in s:
+    s=re.sub(r'(<div id="pcFrequencyView">).*?(</div><div id="pcThemeView")',lambda m:m[1]+block+m[2],s,count=1,flags=re.S)
+else:
+    s=re.sub(r'<section class="pcLibraryGroup">.*?</section>(?:<section class="pcLibraryGroup">.*?</section>)*',lambda _:block,s,count=1,flags=re.S)
 if ".pcFrequency{" not in s: s=s.replace('</style><link rel="stylesheet" href="/pali/pericopes/reading.css', '.pcFrequency{font:600 13px system-ui;color:#526455;margin:0 0 12px}</style><link rel="stylesheet" href="/pali/pericopes/reading.css')
 idx.write_text(s)
