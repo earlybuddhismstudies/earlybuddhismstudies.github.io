@@ -811,6 +811,117 @@ window.pericopeTranslationsData={
       "There are six kinds of domestic happiness and six kinds of renunciate happiness. There are six kinds of domestic sadness and six kinds of renunciate sadness. There are six kinds of domestic equanimity and six kinds of renunciate equanimity."
     ],
     "note": ""
+  },
+  "six-perceptions": {
+    "name": "Bhikkhu Sujato",
+    "source": "sn22.56",
+    "segments": [
+      "9.1",
+      "9.2",
+      "9.3"
+    ],
+    "lines": [
+      "And what is perception?",
+      "There are these six classes of perception:",
+      "perceptions of sights, sounds, smells, tastes, touches, and ideas."
+    ],
+    "note": ""
+  },
+  "six-intentions": {
+    "name": "Bhikkhu Sujato",
+    "source": "sn22.56",
+    "segments": [
+      "10.1",
+      "10.2",
+      "10.3"
+    ],
+    "lines": [
+      "And what are choices?",
+      "There are these six classes of intention:",
+      "intention regarding sights, sounds, smells, tastes, touches, and ideas."
+    ],
+    "note": ""
+  },
+  "six-cravings": {
+    "name": "Bhikkhu Sujato",
+    "source": "sn12.2",
+    "segments": [
+      "7.3"
+    ],
+    "lines": [
+      "Craving for sights, sounds, smells, tastes, touches, and ideas."
+    ],
+    "note": ""
+  },
+  "unskillful-roots": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn9",
+    "segments": [
+      "5.1",
+      "5.2",
+      "5.3"
+    ],
+    "lines": [
+      "And what is the root of the unskillful?",
+      "Greed, hate, and delusion.",
+      "This is called the root of the unskillful."
+    ],
+    "note": ""
+  },
+  "skillful-roots": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn9",
+    "segments": [
+      "7.1",
+      "7.2",
+      "7.3"
+    ],
+    "lines": [
+      "And what is the root of the skillful?",
+      "Contentment, love, and understanding.",
+      "This is called the root of the skillful."
+    ],
+    "note": ""
+  },
+  "four-nutriments": {
+    "name": "Bhikkhu Sujato",
+    "source": "sn12.11",
+    "segments": [
+      "1.3",
+      "1.4",
+      "1.5",
+      "1.6"
+    ],
+    "lines": [
+      "“Mendicants, these four fuels maintain sentient beings that have been born and help those about to be born.",
+      "What four?",
+      "Edible food, whether solid or subtle; contact is the second, mental intention the third, and consciousness the fourth.",
+      "These are the four fuels that maintain sentient beings that have been born and help those about to be born."
+    ],
+    "note": ""
+  },
+  "name-and-form": {
+    "name": "Bhikkhu Sujato",
+    "source": "sn12.2",
+    "segments": [
+      "11.1",
+      "11.2",
+      "11.3",
+      "11.4",
+      "11.5",
+      "11.6",
+      "11.7"
+    ],
+    "lines": [
+      "And what are name and form?",
+      "Feeling, perception, intention, contact, and application of mind.",
+      "This is called name.",
+      "The four principal states, and form derived from the four principal states.",
+      "This is called form.",
+      "Such is name and such is form.",
+      "These are called name and form."
+    ],
+    "note": ""
   }
 };
 window.initPericopeTranslations=function(lines){
