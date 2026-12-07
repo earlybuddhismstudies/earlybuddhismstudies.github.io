@@ -301,6 +301,101 @@ window.pericopeTranslationsData={
       "When they have this noble sense restraint, they experience an unsullied bliss inside themselves."
     ],
     "note": "Repetitions abbreviated in the source."
+  },
+  "awakening-factors": {
+    "name": "Bhikkhu Sujato",
+    "source": "sn46.1",
+    "segments": [
+      "1.6",
+      "1.7",
+      "1.8",
+      "1.9",
+      "1.10",
+      "1.11",
+      "1.12"
+    ],
+    "lines": [
+      "It’s when a mendicant develops the awakening factor of mindfulness, which relies on seclusion, fading away, and cessation, and ripens as letting go.",
+      "They develop the awakening factor of investigation of principles …",
+      "They develop the awakening factor of energy …",
+      "They develop the awakening factor of rapture …",
+      "They develop the awakening factor of tranquility …",
+      "They develop the awakening factor of immersion …",
+      "They develop the awakening factor of equanimity, which relies on seclusion, fading away, and cessation, and ripens as letting go."
+    ],
+    "note": "Repetitions abbreviated in the source."
+  },
+  "five-faculties": {
+    "name": "Bhikkhu Sujato",
+    "source": "sn48.1",
+    "segments": [
+      "1.3",
+      "1.4",
+      "1.5",
+      "1.6"
+    ],
+    "lines": [
+      "“Mendicants, there are these five faculties.",
+      "What five?",
+      "The faculties of faith, energy, mindfulness, immersion, and wisdom.",
+      "These are the five faculties.”"
+    ],
+    "note": ""
+  },
+  "five-powers": {
+    "name": "Bhikkhu Sujato",
+    "source": "an5.14",
+    "segments": [
+      "1.1",
+      "1.2",
+      "1.3"
+    ],
+    "lines": [
+      "“Mendicants, there are these five powers.",
+      "What five?",
+      "The powers of faith, energy, mindfulness, immersion, and wisdom."
+    ],
+    "note": ""
+  },
+  "iddhipada": {
+    "name": "Bhikkhu Sujato",
+    "source": "sn51.1",
+    "segments": [
+      "1.3",
+      "1.4",
+      "1.5",
+      "1.6"
+    ],
+    "lines": [
+      "It’s when a mendicant develops the basis of psychic power that has immersion due to enthusiasm, and active effort.",
+      "They develop the basis of psychic power that has immersion due to energy, and active effort.",
+      "They develop the basis of psychic power that has immersion due to mental development, and active effort.",
+      "They develop the basis of psychic power that has immersion due to inquiry, and active effort."
+    ],
+    "note": ""
+  },
+  "recollection-deities": {
+    "name": "Bhikkhu Sujato",
+    "source": "an6.10",
+    "segments": [
+      "7.1",
+      "7.2",
+      "7.3",
+      "7.4",
+      "7.5",
+      "7.6",
+      "7.7",
+      "7.8",
+      "7.9"
+    ],
+    "lines": [
+      "Furthermore, a noble disciple recollects the deities:",
+      "‘There are the gods of the four great kings, the gods of the thirty-three, the gods of Yama, the joyful gods, the gods who love to create, the gods who control what is created by others, the gods of the Divinity’s host, and gods even higher than these.",
+      "When those deities passed away from here, they were reborn there because of their faith, ethics, learning, generosity, and wisdom. I, too, have the same kind of faith, ethics, learning, generosity, and wisdom.’",
+      "When a noble disciple recollects the faith, ethics, learning, generosity, and wisdom of both themselves and the deities their mind is not full of greed, hate, and delusion.",
+      "At that time their mind is quite unswerving, based on the deities."
+    ],
+    "note": "Segments 7.3–7.7 are grouped because Sujato translates them together."
   }
 };
 window.initPericopeTranslations=function(lines){
