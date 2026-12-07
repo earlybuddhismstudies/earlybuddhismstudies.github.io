@@ -16,3 +16,11 @@ body>header>nav>a:hover,body>header>.ebs-crumb>a:hover{text-decoration:underline
 .pc-reading-controls label{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;overflow-wrap:normal;word-break:normal;font:14px/1.3 system-ui,sans-serif;letter-spacing:0;margin:0;min-height:32px}
 .pc-reading-controls input[type="checkbox"]{flex:0 0 20px;width:20px;height:20px;min-width:20px;max-width:20px;padding:0;margin:0;accent-color:#687c5c}
 @media(max-width:420px){.pc-reading-controls{gap:12px;padding:8px 10px}.pc-reading-controls label{font-size:13px}}
+
+/* One persistent reading toolbar; keeps existing reading layout. */
+.pc-floating-controls{position:sticky;top:0;z-index:20;display:flex;flex-wrap:wrap;gap:8px 16px;overflow:visible;box-shadow:0 3px 10px #293d3412}
+.pc-floating-controls .pc-translation-label{display:flex;flex-direction:column;align-items:flex-start;flex:1 1 100%;white-space:normal}
+.pc-floating-controls select{font:inherit;width:100%;max-width:100%;padding:8px;background:#fffdf8;color:#293d34;border:1px solid #b9b8ab;border-radius:6px}
+.pc-floating-controls .pc-translation-note{flex:1 1 100%;color:#665f52;line-height:1.35;font:12px/1.4 system-ui}
+#passage .parallel>div+div[data-translation-label]:before{content:attr(data-translation-label)}
+#passage mark.pc-alignment{background:#f4e3a5;color:#293d34;border-radius:3px}
