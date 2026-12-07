@@ -922,6 +922,89 @@ window.pericopeTranslationsData={
       "These are called name and form."
     ],
     "note": ""
+  },
+  "four-great-elements": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn28",
+    "segments": [
+      "5.1",
+      "5.2"
+    ],
+    "lines": [
+      "And what are the four principal states?",
+      "The elements of earth, water, fire, and air."
+    ],
+    "note": ""
+  },
+  "six-elements": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn140",
+    "segments": [
+      "13.2",
+      "13.3"
+    ],
+    "lines": [
+      "There are these six elements:",
+      "the elements of earth, water, fire, air, space, and consciousness."
+    ],
+    "note": ""
+  },
+  "three-becomings": {
+    "name": "Bhikkhu Sujato",
+    "source": "sn12.2",
+    "segments": [
+      "5.3"
+    ],
+    "lines": [
+      "Existence in the sensual realm, the realm of luminous form, and the formless realm."
+    ],
+    "note": ""
+  },
+  "three-influxes": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn9",
+    "segments": [
+      "70.3"
+    ],
+    "lines": [
+      "The defilements of sensuality, desire to be reborn, and ignorance."
+    ],
+    "note": ""
+  },
+  "ignorance-definition": {
+    "name": "Bhikkhu Sujato",
+    "source": "sn12.2",
+    "segments": [
+      "14.2"
+    ],
+    "lines": [
+      "Not knowing about suffering, the origin of suffering, the cessation of suffering, and the practice that leads to the cessation of suffering."
+    ],
+    "note": ""
+  },
+  "knowledge-and-liberation": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn118",
+    "segments": [
+      "15.4"
+    ],
+    "lines": [
+      "And the seven awakening factors, when developed and cultivated, fulfill knowledge and freedom."
+    ],
+    "note": ""
+  },
+  "disenchantment-liberation": {
+    "name": "Bhikkhu Sujato",
+    "source": "sn22.59",
+    "segments": [
+      "11.1",
+      "11.2"
+    ],
+    "lines": [
+      "Seeing this, a learned noble disciple grows disillusioned with form, feeling, perception, choices, and consciousness.",
+      "Being disillusioned, desire fades away. When desire fades away they’re freed. When they’re freed, they know they’re freed."
+    ],
+    "note": ""
   }
 };
 window.initPericopeTranslations=function(lines){
