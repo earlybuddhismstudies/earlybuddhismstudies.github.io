@@ -627,6 +627,106 @@ window.pericopeTranslationsData={
       "In this teaching thus well-explained, for those mendicants who are perfected, who have ended the defilements, completed the spiritual journey, done what had to be done, laid down the burden, achieved their heart’s goal, utterly ended the fetter of continued existence, and are rightly freed through enlightenment, there is no cycle of rebirths to be found. …"
     ],
     "note": ""
+  },
+  "underlying-tendencies": {
+    "name": "Bhikkhu Sujato",
+    "source": "an7.11",
+    "segments": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "1.4"
+    ],
+    "lines": [
+      "“Mendicants, there are these seven underlying tendencies.",
+      "What seven?",
+      "The underlying tendencies of sensual desire, aversion, views, doubt, conceit, desire for continued existence, and ignorance.",
+      "These are the seven underlying tendencies.”"
+    ],
+    "note": ""
+  },
+  "four-clingings": {
+    "name": "Bhikkhu Sujato",
+    "source": "sn12.2",
+    "segments": [
+      "6.1",
+      "6.2",
+      "6.3",
+      "6.4"
+    ],
+    "lines": [
+      "And what is grasping?",
+      "There are these four kinds of grasping.",
+      "Grasping at sensual pleasures, views, precepts and observances, and theories of a self.",
+      "This is called grasping."
+    ],
+    "note": ""
+  },
+  "three-cravings": {
+    "name": "Bhikkhu Sujato",
+    "source": "sn56.11",
+    "segments": [
+      "4.5"
+    ],
+    "lines": [
+      "craving for sensual pleasures, craving for continued existence, and craving for nonexistence."
+    ],
+    "note": ""
+  },
+  "six-sense-bases": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn137",
+    "segments": [
+      "4.1",
+      "4.3"
+    ],
+    "lines": [
+      "‘The six interior sense fields should be understood.’",
+      "There are the sense fields of the eye, ear, nose, tongue, body, and mind."
+    ],
+    "note": ""
+  },
+  "mental-explorations": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn137",
+    "segments": [
+      "8.3",
+      "8.4",
+      "8.5",
+      "8.6",
+      "8.7",
+      "8.8",
+      "8.9"
+    ],
+    "lines": [
+      "Seeing a sight with their eyes, one is preoccupied with a sight that’s a basis for happiness or sadness or equanimity.",
+      "Hearing a sound with their ears …",
+      "Smelling an odor with their nose …",
+      "Tasting a flavor with their tongue …",
+      "Encountering a touch with their body …",
+      "Becoming conscious of an idea with their mind, one is preoccupied with an idea that’s a basis for happiness or sadness or equanimity.",
+      "So there are six preoccupations with happiness, six preoccupations with sadness, and six preoccupations with equanimity. ‘The eighteen mental preoccupations should be understood.’"
+    ],
+    "note": "The four middle sense formulas are abbreviated in the source."
+  },
+  "three-formations": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn44",
+    "segments": [
+      "13.3",
+      "14.2",
+      "15.2",
+      "15.3",
+      "15.4"
+    ],
+    "lines": [
+      "The physical process, the verbal process, and the mental process.”",
+      "“Breathing is a physical process. Placing the mind and keeping it connected are a verbal process. Perception and feeling are a mental process.”",
+      "“Breathing is physical. It’s tied up with the body, that’s why breathing is a physical process.",
+      "First you place the mind and keep it connected, then you break into speech. That’s why placing the mind and keeping it connected are a verbal process.",
+      "Perception and feeling are mental. They’re tied up with the mind, that’s why perception and feeling are a mental process.”"
+    ],
+    "note": ""
   }
 };
 window.initPericopeTranslations=function(lines){
