@@ -1284,6 +1284,110 @@ window.pericopeTranslationsData={
       "Seeing that the hindrances have been given up in them, joy springs up. Being joyful, rapture springs up. When the mind is full of rapture, the body becomes tranquil. When the body is tranquil, they feel bliss. And when blissful, the mind becomes immersed."
     ],
     "note": ""
+  },
+  "going-for-refuge": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn56",
+    "segments": [
+      "15.5",
+      "15.6"
+    ],
+    "lines": [
+      "I go for refuge to the Buddha, to the teaching, and to the mendicant Saṅgha.",
+      "From this day forth, may the Buddha remember me as a lay follower who has gone for refuge for life.”"
+    ],
+    "note": ""
+  },
+  "conduct-and-rebirth": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn41",
+    "segments": [
+      "5.1",
+      "5.2"
+    ],
+    "lines": [
+      "“Unprincipled and immoral conduct is the reason why some sentient beings, when their body breaks up, after death, are reborn in a place of loss, a bad place, the underworld, hell.",
+      "Principled and moral conduct is the reason why some sentient beings, when their body breaks up, after death, are reborn in a good place, a heavenly realm.”"
+    ],
+    "note": ""
+  },
+  "excellent-teaching": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn27",
+    "segments": [
+      "11.3"
+    ],
+    "lines": [
+      "He teaches Dhamma that’s good in the beginning, good in the middle, and good in the end, meaningful and well-phrased. And he reveals a spiritual practice that’s entirely complete and pure."
+    ],
+    "note": ""
+  },
+  "sense-pleasures": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn13",
+    "segments": [
+      "7.4",
+      "7.5",
+      "7.6",
+      "7.7",
+      "7.8"
+    ],
+    "lines": [
+      "Sights known by the eye, which are likable, desirable, agreeable, pleasant, sensual, and arousing.",
+      "Sounds known by the ear …",
+      "Smells known by the nose …",
+      "Tastes known by the tongue …",
+      "Touches known by the body, which are likable, desirable, agreeable, pleasant, sensual, and arousing."
+    ],
+    "note": ""
+  },
+  "fivefold-understanding": {
+    "name": "Bhikkhu Sujato",
+    "source": "sn22.75",
+    "segments": [
+      "1.2"
+    ],
+    "lines": [
+      "“Mendicants, a learned noble disciple truly understands the origin, the disappearance, the gratification, the drawback, and the escape when it comes to form,"
+    ],
+    "note": ""
+  },
+  "clear-comprehension": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn10",
+    "segments": [
+      "8.1"
+    ],
+    "lines": [
+      "Furthermore, a mendicant acts with situational awareness when going out and coming back; when looking ahead and aside; when bending and extending the limbs; when bearing the outer robe, bowl and robes; when eating, drinking, chewing, and tasting; when urinating and defecating; when walking, standing, sitting, sleeping, waking, speaking, and keeping silent."
+    ],
+    "note": ""
+  },
+  "secluded-lodging": {
+    "name": "Bhikkhu Sujato",
+    "source": "dn2",
+    "segments": [
+      "67.2"
+    ],
+    "lines": [
+      "they frequent a secluded lodging—a wilderness, the root of a tree, a hill, a ravine, a mountain cave, a charnel ground, a forest, the open air, a heap of straw."
+    ],
+    "note": ""
+  },
+  "faith-power": {
+    "name": "Bhikkhu Sujato",
+    "source": "an5.2",
+    "segments": [
+      "2.2",
+      "2.3",
+      "2.4"
+    ],
+    "lines": [
+      "It’s when a noble disciple has faith in the Realized One’s awakening:",
+      "‘That Blessed One is perfected, a fully awakened Buddha, accomplished in knowledge and conduct, holy, knower of the world, supreme guide for those fit for training, teacher of gods and humans, awakened, blessed.’",
+      "This is called the power of faith."
+    ],
+    "note": ""
   }
 };
 window.initPericopeTranslations=function(lines){
