@@ -35,3 +35,7 @@ body>header,body>header.study-masthead{background:#263b32;color:#f5e8cf;border-b
 body>header>nav,body>header>.ebs-crumb{display:flex;align-items:center;flex-wrap:wrap;gap:.55em;font:inherit;letter-spacing:inherit;text-transform:none!important;color:inherit;border-left:3px solid #b68b4d;padding:0 0 0 17px;margin:0;background:transparent}
 body>header>nav>a,body>header>.ebs-crumb>a{font:inherit;letter-spacing:inherit;color:inherit;background:transparent;border:0;padding:0;margin:0;display:inline;text-decoration:none!important}
 body>header>nav>a:hover,body>header>.ebs-crumb>a:hover{text-decoration:underline!important}
+
+/* The header breadcrumb is the single navigation trail whenever present. */
+body:has(> header > .ebs-crumb) .study-breadcrumb,
+body:has(> header > nav[aria-label="Breadcrumb"]) .study-breadcrumb{display:none!important}
