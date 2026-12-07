@@ -727,6 +727,90 @@ window.pericopeTranslationsData={
       "Perception and feeling are mental. They’re tied up with the mind, that’s why perception and feeling are a mental process.”"
     ],
     "note": ""
+  },
+  "six-exterior-bases": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn137",
+    "segments": [
+      "5.1",
+      "5.3"
+    ],
+    "lines": [
+      "‘The six exterior sense fields should be understood.’",
+      "There are the sense fields of sights, sounds, smells, tastes, touches, and ideas."
+    ],
+    "note": ""
+  },
+  "six-consciousnesses": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn137",
+    "segments": [
+      "6.1",
+      "6.3"
+    ],
+    "lines": [
+      "‘The six classes of consciousness should be understood.’",
+      "There are eye, ear, nose, tongue, body, and mind consciousness."
+    ],
+    "note": ""
+  },
+  "six-contacts": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn137",
+    "segments": [
+      "7.1",
+      "7.3"
+    ],
+    "lines": [
+      "‘The six classes of contact should be understood.’",
+      "There is contact through the eye, ear, nose, tongue, body, and mind."
+    ],
+    "note": ""
+  },
+  "six-feelings": {
+    "name": "Bhikkhu Sujato",
+    "source": "sn12.2",
+    "segments": [
+      "8.1",
+      "8.2",
+      "8.3",
+      "8.4"
+    ],
+    "lines": [
+      "And what is feeling?",
+      "There are these six classes of feeling.",
+      "Feeling born of contact through the eye, ear, nose, tongue, body, and mind.",
+      "This is called feeling."
+    ],
+    "note": ""
+  },
+  "three-feelings": {
+    "name": "Bhikkhu Sujato",
+    "source": "sn36.1",
+    "segments": [
+      "1.1",
+      "1.3",
+      "1.4"
+    ],
+    "lines": [
+      "“Mendicants, there are these three feelings.",
+      "Pleasant, painful, and neutral feeling.",
+      "These are the three feelings."
+    ],
+    "note": ""
+  },
+  "thirty-six-positions": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn137",
+    "segments": [
+      "9.1",
+      "9.3"
+    ],
+    "lines": [
+      "‘The thirty-six positions of sentient beings should be understood.’",
+      "There are six kinds of domestic happiness and six kinds of renunciate happiness. There are six kinds of domestic sadness and six kinds of renunciate sadness. There are six kinds of domestic equanimity and six kinds of renunciate equanimity."
+    ],
+    "note": ""
   }
 };
 window.initPericopeTranslations=function(lines){
