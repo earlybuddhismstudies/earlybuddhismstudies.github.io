@@ -1190,6 +1190,100 @@ window.pericopeTranslationsData={
       "Mind consciousness arises dependent on the mind and ideas. The meeting of the three is contact."
     ],
     "note": ""
+  },
+  "mind-and-wisdom-liberation": {
+    "name": "Bhikkhu Sujato",
+    "source": "an9.22",
+    "segments": [
+      "12.3"
+    ],
+    "lines": [
+      "It’s a mendicant who realizes the undefiled freedom of heart and freedom by wisdom. And they live having realized it with their own insight in this very life due to the ending of defilements."
+    ],
+    "note": ""
+  },
+  "meditation-posture": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn10",
+    "segments": [
+      "4.2"
+    ],
+    "lines": [
+      "It’s when a mendicant—gone to a wilderness, or to the root of a tree, or to an empty hut—sits down cross-legged, sets their body straight, and brings mindfulness to the present."
+    ],
+    "note": ""
+  },
+  "monastic-ethics": {
+    "name": "Bhikkhu Sujato",
+    "source": "an10.17",
+    "segments": [
+      "1.5"
+    ],
+    "lines": [
+      "Firstly, a mendicant is ethical, restrained in the monastic code, conducting themselves well and resorting for alms in suitable places. Seeing danger in the slightest fault, they keep the rules they’ve undertaken."
+    ],
+    "note": ""
+  },
+  "wisdom-arising-passing": {
+    "name": "Bhikkhu Sujato",
+    "source": "an5.2",
+    "segments": [
+      "6.2"
+    ],
+    "lines": [
+      "It’s when a noble disciple is wise. They have the wisdom of arising and passing away which is noble, penetrative, and leads to the complete ending of suffering."
+    ],
+    "note": ""
+  },
+  "aroused-energy": {
+    "name": "Bhikkhu Sujato",
+    "source": "an5.2",
+    "segments": [
+      "5.2"
+    ],
+    "lines": [
+      "It’s when a noble disciple lives with energy roused up for giving up unskillful qualities and embracing skillful qualities. They’re strong, staunchly vigorous, not slacking off when it comes to developing skillful qualities."
+    ],
+    "note": ""
+  },
+  "aggregates-impermanent": {
+    "name": "Bhikkhu Sujato",
+    "source": "sn22.12",
+    "segments": [
+      "1.4"
+    ],
+    "lines": [
+      "“Mendicants, form, feeling, perception, choices, and consciousness are impermanent."
+    ],
+    "note": ""
+  },
+  "impermanence-suffering-not-self": {
+    "name": "Bhikkhu Sujato",
+    "source": "sn22.15",
+    "segments": [
+      "1.2",
+      "1.3",
+      "1.4",
+      "1.5"
+    ],
+    "lines": [
+      "“Mendicants, form is impermanent.",
+      "What’s impermanent is suffering.",
+      "What’s suffering is not-self.",
+      "And what’s not-self should be truly seen with right understanding like this: ‘This is not mine, I am not this, this is not my self.’"
+    ],
+    "note": ""
+  },
+  "joy-to-concentration": {
+    "name": "Bhikkhu Sujato",
+    "source": "dn2",
+    "segments": [
+      "74.4"
+    ],
+    "lines": [
+      "Seeing that the hindrances have been given up in them, joy springs up. Being joyful, rapture springs up. When the mind is full of rapture, the body becomes tranquil. When the body is tranquil, they feel bliss. And when blissful, the mind becomes immersed."
+    ],
+    "note": ""
   }
 };
 window.initPericopeTranslations=function(lines){

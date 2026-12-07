@@ -15,6 +15,14 @@ def norm(s):
     return ' '+s.strip()+' '
 # Distinctive anchors. Alternations cover common grammatical or abbreviation variants.
 anchors={
+'joy-to-concentration':'pamuditassa pīti jāyati',
+'impermanence-suffering-not-self':'(?:yaṁ aniccaṁ|yadaniccaṁ) taṁ dukkhaṁ',
+'aggregates-impermanent':'rūpaṁ (?:bhikkhave )?aniccaṁ',
+'aroused-energy':'āraddhavīriyo viharati akusalānaṁ dhammānaṁ pahānāya',
+'wisdom-arising-passing':'udayatthagāminiyā paññāya samannāgato',
+'monastic-ethics':'sīlavā hoti pātimokkhasaṁvarasaṁvuto',
+'meditation-posture':'pallaṅkaṁ ābhujitvā ujuṁ kāyaṁ paṇidhāya',
+'mind-and-wisdom-liberation':'āsavānaṁ khayā anāsavaṁ cetovimuttiṁ paññāvimuttiṁ',
 'arising-of-contact':'tiṇṇaṁ saṅgati phasso',
 'cessation-perception-feeling':'nevasaññānāsaññāyatanaṁ samatikkamma saññāvedayitanirodhaṁ',
 'formless-attainments':'rūpasaññānaṁ samatikkamā paṭighasaññānaṁ atthaṅgamā',
