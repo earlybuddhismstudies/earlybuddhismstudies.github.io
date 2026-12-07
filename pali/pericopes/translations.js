@@ -156,6 +156,49 @@ window.pericopeTranslationsData={
       "That is how this entire mass of suffering ceases."
     ],
     "note": "Full repeated formula in SN 12.1; SN 12.2 abbreviates cessation."
+  },
+  "right-efforts": {
+    "name": "Bhikkhu Sujato",
+    "source": "sn48.10",
+    "segments": [
+      "2.3",
+      "2.4",
+      "2.5",
+      "2.6"
+    ],
+    "lines": [
+      "They generate enthusiasm, try, make an effort, exert the mind, and strive so that bad, unskillful qualities don’t arise.",
+      "They generate enthusiasm, try, make an effort, exert the mind, and strive so that bad, unskillful qualities that have arisen are given up.",
+      "They generate enthusiasm, try, make an effort, exert the mind, and strive so that skillful qualities arise.",
+      "They generate enthusiasm, try, make an effort, exert the mind, and strive so that skillful qualities that have arisen remain, are not lost, but increase, mature, and are fully developed."
+    ],
+    "note": ""
+  },
+  "recollection-ethics": {
+    "name": "Bhikkhu Sujato",
+    "source": "an6.10",
+    "segments": [
+      "5.1"
+    ],
+    "lines": [
+      "Furthermore, a noble disciple recollects their own ethical precepts, which are intact, impeccable, spotless, and unmarred, liberating, praised by sensible people, not mistaken, and leading to immersion."
+    ],
+    "note": ""
+  },
+  "recollection-generosity": {
+    "name": "Bhikkhu Sujato",
+    "source": "an6.10",
+    "segments": [
+      "6.1",
+      "6.2",
+      "6.3"
+    ],
+    "lines": [
+      "Furthermore, a noble disciple recollects their generosity:",
+      "I’m so fortunate, so very fortunate!",
+      "Among people full of the stain of stinginess I live at home with heart rid of the stain of stinginess, freely generous, open-handed, loving to let go, committed to charity, loving to give and to share."
+    ],
+    "note": ""
   }
 };
 window.initPericopeTranslations=function(lines){
