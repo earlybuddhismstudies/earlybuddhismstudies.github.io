@@ -15,6 +15,12 @@ def norm(s):
     return ' '+s.strip()+' '
 # Distinctive anchors. Alternations cover common grammatical or abbreviation variants.
 anchors={
+'arising-of-contact':'tiṇṇaṁ saṅgati phasso',
+'cessation-perception-feeling':'nevasaññānāsaññāyatanaṁ samatikkamma saññāvedayitanirodhaṁ',
+'formless-attainments':'rūpasaññānaṁ samatikkamā paṭighasaññānaṁ atthaṅgamā',
+'seven-ways-abandoning-influxes':'āsavā dassanā pahātabbā atthi āsavā saṁvarā pahātabbā',
+'ten-perceptions':'aniccasaññā anattasaññā asubhasaññā ādīnavasaññā pahānasaññā',
+'four-nondistortions':'anicce (?:bhikkhave )?aniccanti nasaññāvipallāso',
 'aggregates-not-self':r'rūpaṁ (?:bhikkhave )?anattā',
 'aggregates-wise-attention':r'aniccato dukkhato rogato gaṇḍato sallato aghato ābādhato parato palokato suññato anattato',
 'anapanasati':r'sabbakāyapaṭisaṁvedī assasissāmīti sikkhati',

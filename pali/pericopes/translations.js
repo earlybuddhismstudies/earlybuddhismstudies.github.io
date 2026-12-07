@@ -1102,6 +1102,94 @@ window.pericopeTranslationsData={
       "When this doesn’t exist, this doesn’t come to be; due to the cessation of this, this ceases. That is:"
     ],
     "note": ""
+  },
+  "four-nondistortions": {
+    "name": "Bhikkhu Sujato",
+    "source": "an4.49",
+    "segments": [
+      "2.3",
+      "2.4",
+      "2.5",
+      "2.6"
+    ],
+    "lines": [
+      "Taking impermanence as impermanence.",
+      "Taking suffering as suffering.",
+      "Taking not-self as not-self.",
+      "Taking ugliness as ugliness."
+    ],
+    "note": ""
+  },
+  "ten-perceptions": {
+    "name": "Bhikkhu Sujato",
+    "source": "an10.60",
+    "segments": [
+      "3.2"
+    ],
+    "lines": [
+      "The perceptions of impermanence, not-self, ugliness, drawbacks, giving up, fading away, cessation, dissatisfaction with the whole world, impermanence of all conditions, and mindfulness of breathing."
+    ],
+    "note": ""
+  },
+  "seven-ways-abandoning-influxes": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn2",
+    "segments": [
+      "4.1"
+    ],
+    "lines": [
+      "Some defilements should be given up by seeing, some by restraint, some by using, some by enduring, some by avoiding, some by dispelling, and some by developing."
+    ],
+    "note": ""
+  },
+  "formless-attainments": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn111",
+    "segments": [
+      "11.1",
+      "13.1",
+      "15.1",
+      "17.1"
+    ],
+    "lines": [
+      "Furthermore, going totally beyond perceptions of form, with the disappearance of perceptions of impingement, not focusing on perceptions of diversity, aware that ‘space is infinite’, he entered and remained in the dimension of infinite space.",
+      "Furthermore, going totally beyond the dimension of infinite space, aware that ‘consciousness is infinite’, he entered and remained in the dimension of infinite consciousness.",
+      "Furthermore, going totally beyond the dimension of infinite consciousness, aware that ‘there is nothing at all’, he entered and remained in the dimension of nothingness.",
+      "Furthermore, going totally beyond the dimension of nothingness, he entered and remained in the dimension of neither perception nor non-perception."
+    ],
+    "note": ""
+  },
+  "cessation-perception-feeling": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn111",
+    "segments": [
+      "19.1"
+    ],
+    "lines": [
+      "Furthermore, going totally beyond the dimension of neither perception nor non-perception, he entered and remained in the cessation of perception and feeling. And, having seen with wisdom, his defilements came to an end."
+    ],
+    "note": ""
+  },
+  "arising-of-contact": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn148",
+    "segments": [
+      "7.3",
+      "7.4",
+      "7.5",
+      "7.6",
+      "7.7",
+      "7.8"
+    ],
+    "lines": [
+      "Eye consciousness arises dependent on the eye and sights. The meeting of the three is contact.",
+      "Ear consciousness arises dependent on the ear and sounds. The meeting of the three is contact.",
+      "Nose consciousness arises dependent on the nose and smells. The meeting of the three is contact.",
+      "Tongue consciousness arises dependent on the tongue and tastes. The meeting of the three is contact.",
+      "Body consciousness arises dependent on the body and touches. The meeting of the three is contact.",
+      "Mind consciousness arises dependent on the mind and ideas. The meeting of the three is contact."
+    ],
+    "note": ""
   }
 };
 window.initPericopeTranslations=function(lines){
