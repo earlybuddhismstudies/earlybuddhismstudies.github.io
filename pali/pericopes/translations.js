@@ -554,6 +554,79 @@ window.pericopeTranslationsData={
       "Now this is the noble truth of the practice that leads to the cessation of suffering. It is simply this noble eightfold path, that is: right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, and right immersion."
     ],
     "note": "The Pāli path list is abbreviated in the source; Sujato expands it."
+  },
+  "dhamma-eye": {
+    "name": "Bhikkhu Sujato",
+    "source": "sn56.11",
+    "segments": [
+      "11.1",
+      "11.2"
+    ],
+    "lines": [
+      "And while this discourse was being spoken, the stainless, immaculate vision of the Dhamma arose in Venerable Koṇḍañña:",
+      "“Everything that is liable to arise is liable to cease.”"
+    ],
+    "note": ""
+  },
+  "three-fetters": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn2",
+    "segments": [
+      "11.3"
+    ],
+    "lines": [
+      "substantialist view, doubt, and misapprehension of precepts and observances."
+    ],
+    "note": ""
+  },
+  "ten-fetters": {
+    "name": "Bhikkhu Sujato",
+    "source": "an10.13",
+    "segments": [
+      "1.3",
+      "1.5",
+      "2.2"
+    ],
+    "lines": [
+      "The five lower fetters and the five higher fetters.",
+      "Substantialist view, doubt, misapprehension of precepts and observances, sensual desire, and ill will.",
+      "Desire for rebirth in the realm of luminous form, desire for rebirth in the formless realm, conceit, restlessness, and ignorance."
+    ],
+    "note": ""
+  },
+  "worldly-conditions": {
+    "name": "Bhikkhu Sujato",
+    "source": "an8.6",
+    "segments": [
+      "1.3",
+      "5.3",
+      "5.4",
+      "6.1"
+    ],
+    "lines": [
+      "Gain and loss, fame and disgrace, blame and praise, pleasure and pain.",
+      "‘I’ve encountered this gain.",
+      "It’s impermanent, suffering, and perishable.’ They truly understand it.",
+      "So gain and loss, fame and disgrace, blame and praise, and pleasure and pain don’t occupy their mind."
+    ],
+    "note": ""
+  },
+  "four-awakening-stages": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn22",
+    "segments": [
+      "45.2",
+      "44.2",
+      "43.2",
+      "42.2"
+    ],
+    "lines": [
+      "In this teaching thus well-explained, those mendicants who have ended three fetters are all stream-enterers, not liable to be reborn in the underworld, assured, destined for awakening. …",
+      "In this teaching thus well-explained, those mendicants who, having given up three fetters, and weakened greed, hate, and delusion, are all once-returners. They come back to this world once only, then make an end of suffering. …",
+      "In this teaching thus well-explained, those mendicants who have given up the five lower fetters are all reborn spontaneously. They are extinguished there, and are not liable to return from that world. …",
+      "In this teaching thus well-explained, for those mendicants who are perfected, who have ended the defilements, completed the spiritual journey, done what had to be done, laid down the burden, achieved their heart’s goal, utterly ended the fetter of continued existence, and are rightly freed through enlightenment, there is no cycle of rebirths to be found. …"
+    ],
+    "note": ""
   }
 };
 window.initPericopeTranslations=function(lines){
