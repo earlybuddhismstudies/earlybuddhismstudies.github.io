@@ -396,6 +396,77 @@ window.pericopeTranslationsData={
       "At that time their mind is quite unswerving, based on the deities."
     ],
     "note": "Segments 7.3–7.7 are grouped because Sujato translates them together."
+  },
+  "ten-action-paths": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn9",
+    "segments": [
+      "4.2",
+      "6.2"
+    ],
+    "lines": [
+      "Killing living creatures, stealing, and sexual misconduct; speech that’s false, divisive, harsh, or nonsensical; covetousness, ill will, and wrong view.",
+      "Refraining from killing living creatures, stealing, and sexual misconduct; refraining from speech that’s false, divisive, harsh, or nonsensical; contentment, good will, and right view."
+    ],
+    "note": ""
+  },
+  "five-precepts": {
+    "name": "Bhikkhu Sujato",
+    "source": "an5.179",
+    "segments": [
+      "2.2"
+    ],
+    "lines": [
+      "It’s when a noble disciple doesn’t kill living creatures, steal, commit sexual misconduct, lie, or consume intoxicants of beer, wine, and liquor."
+    ],
+    "note": ""
+  },
+  "stream-entry-factors": {
+    "name": "Bhikkhu Sujato",
+    "source": "sn55.5",
+    "segments": [
+      "1.6"
+    ],
+    "lines": [
+      "For the factors for stream-entry are associating with true persons, listening to the true teaching, rational application of mind, and practicing in line with the teaching."
+    ],
+    "note": ""
+  },
+  "aggregates-not-self": {
+    "name": "Bhikkhu Sujato",
+    "source": "sn22.59",
+    "segments": [
+      "2.1",
+      "3.1",
+      "4.1",
+      "4.2",
+      "5.1"
+    ],
+    "lines": [
+      "“Mendicants, form is not-self.",
+      "Feeling is not-self …",
+      "Perception is not-self …",
+      "Choices are not-self …",
+      "Consciousness is not-self."
+    ],
+    "note": ""
+  },
+  "arising-and-vanishing": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn10",
+    "segments": [
+      "5.2",
+      "33.2",
+      "35.2",
+      "37.2"
+    ],
+    "lines": [
+      "They meditate observing, with respect to the body, the liability to originate, to vanish, and to originate and vanish.",
+      "With respect to feelings, they meditate observing the liability to originate, to vanish, and to originate and vanish.",
+      "With respect to the mind, they meditate observing the liability to originate, to vanish, and to originate and vanish.",
+      "They meditate observing, with respect to the principles, the liability to originate, to vanish, and to originate and vanish."
+    ],
+    "note": ""
   }
 };
 window.initPericopeTranslations=function(lines){
