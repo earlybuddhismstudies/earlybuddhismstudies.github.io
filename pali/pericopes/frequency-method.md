@@ -1,0 +1,8 @@
+# Frequency audit — ongoing
+Selection is capped at 100 entries. The aim is recurring doctrinal and practice formulas, not introductions, speaker turns, place names or closing narration. A repeated substring is a candidate, not automatically a distinct pericope. Overlapping substrings and grammatical variants must be grouped; distinct meaningful formulas may occur in the same passage.
+
+The catalogue's current counts use characteristic regex anchors over the published Bilara Pāli sutta files. Counts are files, not expanded suttas; these are preliminary rather than a definitive top 100.
+
+A reproducible discovery pass is available in `scripts/scan-pericope-candidates.py`. It counts every contiguous 3–8-word sequence present in at least ten files, on DN, MN, SN, AN and selected early KN collections (Dhp, Snp, Ud, Iti, Thag, Thig, Kp), using normalized Unicode, case and punctuation. The first pass yielded 23,294 sequences, including overlapping sequences, routine narrative language and already indexed formulas. Discovery and the historical catalogue count have different corpus boundaries; a final audit must harmonize them.
+
+Current review: the four one-hit entries five daily reflections, mental explorations, seven ways of abandoning influxes and wise attention to the four truths have been removed from the study catalogue and replaced with feeling conditioned by contact, recollection of former lives, divine eye and mundane right view. They remain accessible in the source discourses. The remaining candidate groups are not fully adjudicated; no claim of a definitive top 100 is made.

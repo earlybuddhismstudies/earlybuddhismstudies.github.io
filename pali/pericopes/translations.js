@@ -92,21 +92,6 @@ window.pericopeTranslationsData={
     ],
     "note": "Same formula in SN 56.11."
   },
-  "five-daily-reflections": {
-    "name": "Bhikkhu Sujato",
-    "source": "an5.57",
-    "segments": [
-      "1.3–1.8"
-    ],
-    "lines": [
-      "I am liable to grow old, I am not exempt from old age.",
-      "I am liable to get sick, I am not exempt from sickness.",
-      "I am liable to die, I am not exempt from death.",
-      "I must be parted and separated from all I hold dear and beloved.",
-      "I am the owner of my deeds and heir to my deeds. Deeds are my womb, my relative, and my refuge. I shall be the heir of whatever deeds I do, whether good or bad."
-    ],
-    "note": ""
-  },
   "brahmaviharas": {
     "name": "Bhikkhu Sujato",
     "source": "dn13",
@@ -686,29 +671,6 @@ window.pericopeTranslationsData={
     ],
     "note": ""
   },
-  "mental-explorations": {
-    "name": "Bhikkhu Sujato",
-    "source": "mn137",
-    "segments": [
-      "8.3",
-      "8.4",
-      "8.5",
-      "8.6",
-      "8.7",
-      "8.8",
-      "8.9"
-    ],
-    "lines": [
-      "Seeing a sight with their eyes, one is preoccupied with a sight that’s a basis for happiness or sadness or equanimity.",
-      "Hearing a sound with their ears …",
-      "Smelling an odor with their nose …",
-      "Tasting a flavor with their tongue …",
-      "Encountering a touch with their body …",
-      "Becoming conscious of an idea with their mind, one is preoccupied with an idea that’s a basis for happiness or sadness or equanimity.",
-      "So there are six preoccupations with happiness, six preoccupations with sadness, and six preoccupations with equanimity. ‘The eighteen mental preoccupations should be understood.’"
-    ],
-    "note": "The four middle sense formulas are abbreviated in the source."
-  },
   "three-formations": {
     "name": "Bhikkhu Sujato",
     "source": "mn44",
@@ -1064,19 +1026,6 @@ window.pericopeTranslationsData={
     ],
     "note": ""
   },
-  "wise-attention-four-truths": {
-    "name": "Bhikkhu Sujato",
-    "source": "mn2",
-    "segments": [
-      "11.1",
-      "11.2"
-    ],
-    "lines": [
-      "They rationally apply the mind: ‘This is suffering’ … ‘This is the origin of suffering’ … ‘This is the cessation of suffering’ … ‘This is the practice that leads to the cessation of suffering’.",
-      "And as they do so, they give up three fetters:"
-    ],
-    "note": ""
-  },
   "aggregates-wise-attention": {
     "name": "Bhikkhu Sujato",
     "source": "sn22.122",
@@ -1128,17 +1077,6 @@ window.pericopeTranslationsData={
     ],
     "lines": [
       "The perceptions of impermanence, not-self, ugliness, drawbacks, giving up, fading away, cessation, dissatisfaction with the whole world, impermanence of all conditions, and mindfulness of breathing."
-    ],
-    "note": ""
-  },
-  "seven-ways-abandoning-influxes": {
-    "name": "Bhikkhu Sujato",
-    "source": "mn2",
-    "segments": [
-      "4.1"
-    ],
-    "lines": [
-      "Some defilements should be given up by seeing, some by restraint, some by using, some by enduring, some by avoiding, some by dispelling, and some by developing."
     ],
     "note": ""
   },
@@ -1386,6 +1324,156 @@ window.pericopeTranslationsData={
       "It’s when a noble disciple has faith in the Realized One’s awakening:",
       "‘That Blessed One is perfected, a fully awakened Buddha, accomplished in knowledge and conduct, holy, knower of the world, supreme guide for those fit for training, teacher of gods and humans, awakened, blessed.’",
       "This is called the power of faith."
+    ],
+    "note": ""
+  },
+  "impermanence-dialogue": {
+    "name": "Bhikkhu Sujato",
+    "source": "sn22.59",
+    "segments": [
+      "6.1",
+      "6.2",
+      "6.3",
+      "6.4",
+      "6.5",
+      "6.6",
+      "6.7",
+      "6.8"
+    ],
+    "lines": [
+      "What do you think, mendicants?",
+      "Is form permanent or impermanent?”",
+      "“Impermanent, sir.”",
+      "“But if it’s impermanent, is it suffering or happiness?”",
+      "“Suffering, sir.”",
+      "“But if it’s impermanent, suffering, and perishable, is it fit to be regarded thus:",
+      "‘This is mine, I am this, this is my self’?”",
+      "“No, sir.”"
+    ],
+    "note": ""
+  },
+  "solitary-striving": {
+    "name": "Bhikkhu Sujato",
+    "source": "sn35.95",
+    "segments": [
+      "1.2"
+    ],
+    "lines": [
+      "“Sir, may the Buddha please teach me Dhamma in brief. When I’ve heard it, I’ll live alone, withdrawn, diligent, keen, and resolute.”"
+    ],
+    "note": ""
+  },
+  "escape-from-desire": {
+    "name": "Bhikkhu Sujato",
+    "source": "sn22.26",
+    "segments": [
+      "1.11"
+    ],
+    "lines": [
+      "Removing and giving up desire and greed for form: this is its escape."
+    ],
+    "note": ""
+  },
+  "law-of-conditionality": {
+    "name": "Bhikkhu Sujato",
+    "source": "sn12.20",
+    "segments": [
+      "2.3"
+    ],
+    "lines": [
+      "Whether Realized Ones arise or not, this law of nature persists, this regularity of natural principles, this surety of natural principles, specific conditionality."
+    ],
+    "note": ""
+  },
+  "kamma-inheritance": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn135",
+    "segments": [
+      "4.1"
+    ],
+    "lines": [
+      "“Student, sentient beings are the owners of their deeds and heir to their deeds. Deeds are their womb, their relative, and their refuge."
+    ],
+    "note": ""
+  },
+  "thought-abandonment": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn2",
+    "segments": [
+      "20.2"
+    ],
+    "lines": [
+      "Take a mendicant who, reflecting rationally, doesn’t tolerate a sensual, malicious, or cruel thought that has arisen, but gives it up, dispels it, eliminates it, and obliterates it. They don’t tolerate any bad, unskillful qualities that have arisen, but give them up, dispel them, eliminate them, and obliterate them."
+    ],
+    "note": ""
+  },
+  "concentrated-mind": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn4",
+    "segments": [
+      "27.1"
+    ],
+    "lines": [
+      "When my mind had become immersed in samādhi like this—purified, bright, flawless, rid of corruptions, pliable, workable, steady, and imperturbable—I extended it toward recollection of past lives. I recollected many kinds of past lives."
+    ],
+    "note": ""
+  },
+  "moderation-in-food": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn39",
+    "segments": [
+      "9.2",
+      "9.3"
+    ],
+    "lines": [
+      "You should train yourselves like this: ‘We will not eat too much. We will only eat after reflecting rationally on our food.",
+      "We will eat not for fun, indulgence, adornment, or decoration, but only to sustain this body, to avoid harm, and to support spiritual practice. In this way, we shall put an end to old discomfort and not give rise to new discomfort, and we will have the means to keep going, blamelessness, and a comfortable abiding.’"
+    ],
+    "note": ""
+  },
+  "feeling-dependent-on-contact": {
+    "name": "Bhikkhu Sujato",
+    "source": "sn35.26",
+    "segments": [
+      "1.7",
+      "2.18"
+    ],
+    "lines": [
+      "painful, pleasant, or neutral feeling that arises dependent on eye contact, without dispassion for it and giving it up, you can’t end suffering.",
+      "painful, pleasant, or neutral feeling that arises dependent on mind contact, having dispassion for it and giving it up, you can end suffering."
+    ],
+    "note": ""
+  },
+  "recollection-past-lives": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn39",
+    "segments": [
+      "19.2"
+    ],
+    "lines": [
+      "They recollect many kinds of past lives, with features and details."
+    ],
+    "note": ""
+  },
+  "divine-eye": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn39",
+    "segments": [
+      "20.2"
+    ],
+    "lines": [
+      "With clairvoyance that is purified and superhuman, they see sentient beings passing away and being reborn—inferior and superior, beautiful and ugly, in a good place or a bad place. They understand how sentient beings pass on according to their deeds."
+    ],
+    "note": ""
+  },
+  "mundane-right-view": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn117",
+    "segments": [
+      "7.2"
+    ],
+    "lines": [
+      "‘There is meaning in giving, sacrifice, and offerings. There are fruits and results of good and bad deeds. There is an afterlife. There are such things as mother and father, and beings that are reborn spontaneously. And there are ascetics and brahmins who are rightly comported and rightly practiced, and who describe the afterlife after realizing it with their own insight.’"
     ],
     "note": ""
   }

@@ -15,6 +15,18 @@ def norm(s):
     return ' '+s.strip()+' '
 # Distinctive anchors. Alternations cover common grammatical or abbreviation variants.
 anchors={
+'mundane-right-view':'atthi dinnaṁ atthi yiṭṭhaṁ atthi hutaṁ',
+'divine-eye':'dibbena cakkhunā visuddhena atikkantamānusakena',
+'recollection-past-lives':'anekavihitaṁ pubbenivāsaṁ anussarati',
+'feeling-dependent-on-contact':'uppajjati vedayitaṁ sukhaṁ vā dukkhaṁ vā adukkhamasukhaṁ vā',
+'moderation-in-food':'neva davāya na madāya na maṇḍanāya',
+'concentrated-mind':'samāhite citte parisuddhe pariyodāte anaṅgaṇe',
+'thought-abandonment':'pajahati vinodeti byantīkaroti anabhāvaṁ gameti',
+'kamma-inheritance':'kammadāyādā kammayon[īi] kammabandh[ūu]',
+'law-of-conditionality':'ṭhitāva sā dhātu dhammaṭṭhitatā dhammaniyāmatā',
+'escape-from-desire':'chandarāgavinayo chandarāgappahānaṁ',
+'solitary-striving':'eko vūpakaṭṭho appamatto ātāpī pahitatto',
+'impermanence-dialogue':'niccaṁ vā aniccaṁ vā',
 'faith-power':'saddho hoti saddahati tathāgatassa bodhiṁ',
 'secluded-lodging':'vivittaṁ senāsanaṁ bhajati',
 'clear-comprehension':'abhikkante paṭikkante sampajānakārī',
@@ -34,7 +46,6 @@ anchors={
 'arising-of-contact':'tiṇṇaṁ saṅgati phasso',
 'cessation-perception-feeling':'nevasaññānāsaññāyatanaṁ samatikkamma saññāvedayitanirodhaṁ',
 'formless-attainments':'rūpasaññānaṁ samatikkamā paṭighasaññānaṁ atthaṅgamā',
-'seven-ways-abandoning-influxes':'āsavā dassanā pahātabbā atthi āsavā saṁvarā pahātabbā',
 'ten-perceptions':'aniccasaññā anattasaññā asubhasaññā ādīnavasaññā pahānasaññā',
 'four-nondistortions':'anicce (?:bhikkhave )?aniccanti nasaññāvipallāso',
 'aggregates-not-self':r'rūpaṁ (?:bhikkhave )?anattā',
@@ -50,7 +61,6 @@ anchors={
 'dhamma':r'svākkhāto bhagavatā dhammo sandiṭṭhiko akāliko ehipassiko',
 'disenchantment-liberation':r'nibbindaṁ virajjati virāgā vimuccati',
 'eightfold-path':r'sammādiṭṭhi (?:pe )?(?:sammāsaṅkappo|sammāsamādhi)',
-'five-daily-reflections':r'jarādhammomhi jaraṁ anatīto',
 'five-faculties':r'saddhindriyaṁ (?:pe )?(?:vīriyindriyaṁ|paññindriyaṁ)',
 'five-hindrances':r'abhijjhaṁ loke pahāya vigatābhijjhena cetasā viharati',
 'five-powers':r'saddhābalaṁ (?:pe )?(?:vīriyabalaṁ|paññābalaṁ)',
@@ -68,7 +78,6 @@ anchors={
 'ignorance-definition':r'dukkhe aññāṇaṁ dukkhasamudaye aññāṇaṁ',
 'knowledge-and-liberation':r'bojjhaṅgā (?:evaṁ )?bhāvitā (?:evaṁ )?bahulīkatā vijjāvimuttiṁ paripūrent',
 'liberation-formula':r'khīṇā jāti vusitaṁ brahmacariyaṁ kataṁ karaṇīyaṁ',
-'mental-explorations':r'somanassaṭṭhānīyaṁ rūpaṁ upavicarati',
 'name-and-form':r'vedanā saññā cetanā phasso manasikāro',
 'not-mine-not-self':r'netaṁ mama nesohamasmi na meso attā',
 'recollection-deities':r'devatānussatiṁ bhāveti|yathārūpāya saddhāya samannāgatā tā devatā',
@@ -105,7 +114,6 @@ anchors={
 'underlying-tendencies':r'kāmarāgānusayo paṭighānusayo diṭṭhānusayo',
 'unskillful-roots':r'lobho (?:akusalamūlaṁ )?doso (?:akusalamūlaṁ )?moho',
 'wakefulness':r'divasaṁ caṅkamena nisajjāya āvaraṇīyehi dhammehi cittaṁ parisodh',
-'wise-attention-four-truths':r'idaṁ dukkhanti yoniso manasi karoti',
 'worldly-conditions':r'lābho ca alābho ca yaso ca ayaso ca nindā ca pasaṁsā',
 }
 # Use word boundaries except at the right edge, allowing case/quotative suffixes.
