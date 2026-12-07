@@ -13,14 +13,14 @@ for (const label of document.querySelectorAll('.concept-eyebrow')) {
   const current = location.pathname.match(/^\/study\/([a-z0-9-]+)(?:\/|$)/)?.[1];
   if (!sidebar || !current) return;
   try {
-    const response = await fetch('/concepts.html');
+    const response = await fetch('/concepts.html', { cache: 'no-cache' });
     if (!response.ok) return;
     const index = new DOMParser().parseFromString(await response.text(), 'text/html');
-    const links = [...index.querySelectorAll('nav.concept-index > a.concept')];
-    const records = links.map(link => ({
-      href: link.getAttribute('href'),
-      name: link.firstChild?.nodeType === Node.TEXT_NODE ? link.firstChild.textContent.trim() : '',
-      detail: link.querySelector('span')?.textContent.trim() || ''
+    const cards = [...index.querySelectorAll('.study-index-grid > a.study-card')];
+    const records = cards.map(card => ({
+      href: card.getAttribute('href'),
+      name: card.querySelector('.study-card-title')?.textContent.trim() || '',
+      detail: card.querySelectorAll('.study-card-meta')[1]?.textContent.trim() || ''
     }));
     records.sort((a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }));
     const currentHref = '/study/' + current + '/index.html';
