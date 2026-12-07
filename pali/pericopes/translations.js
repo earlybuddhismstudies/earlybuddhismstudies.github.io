@@ -1005,6 +1005,103 @@ window.pericopeTranslationsData={
       "Being disillusioned, desire fades away. When desire fades away they’re freed. When they’re freed, they know they’re freed."
     ],
     "note": ""
+  },
+  "not-mine-not-self": {
+    "name": "Bhikkhu Sujato",
+    "source": "sn22.59",
+    "segments": [
+      "7.1",
+      "10.1"
+    ],
+    "lines": [
+      "“So you should truly see any kind of form at all—past, future, or present; internal or external; solid or subtle; inferior or superior; far or near: all form—with right understanding: ‘This is not mine, I am not this, this is not my self.’",
+      "You should truly see any kind of consciousness at all—past, future, or present; internal or external; solid or subtle; inferior or superior; far or near: all consciousness—with right understanding: ‘This is not mine, I am not this, this is not my self.’"
+    ],
+    "note": ""
+  },
+  "gratification-danger-escape": {
+    "name": "Bhikkhu Sujato",
+    "source": "sn22.57",
+    "segments": [
+      "1.5",
+      "1.10"
+    ],
+    "lines": [
+      "They understand form’s gratification, drawback, and escape.",
+      "They understand consciousness’s gratification, drawback, and escape."
+    ],
+    "note": ""
+  },
+  "three-sufferings": {
+    "name": "Bhikkhu Sujato",
+    "source": "sn45.165",
+    "segments": [
+      "1.1",
+      "1.3",
+      "1.4"
+    ],
+    "lines": [
+      "“Mendicants, there are these three forms of suffering.",
+      "The suffering inherent in painful feeling; the suffering inherent in conditions; and the suffering inherent in perishing.",
+      "These are the three forms of suffering."
+    ],
+    "note": ""
+  },
+  "four-perversions": {
+    "name": "Bhikkhu Sujato",
+    "source": "an4.49",
+    "segments": [
+      "1.3",
+      "1.4",
+      "1.5",
+      "1.6"
+    ],
+    "lines": [
+      "Taking impermanence as permanence.",
+      "Taking suffering as happiness.",
+      "Taking not-self as self.",
+      "Taking ugliness as beauty."
+    ],
+    "note": ""
+  },
+  "wise-attention-four-truths": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn2",
+    "segments": [
+      "11.1",
+      "11.2"
+    ],
+    "lines": [
+      "They rationally apply the mind: ‘This is suffering’ … ‘This is the origin of suffering’ … ‘This is the cessation of suffering’ … ‘This is the practice that leads to the cessation of suffering’.",
+      "And as they do so, they give up three fetters:"
+    ],
+    "note": ""
+  },
+  "aggregates-wise-attention": {
+    "name": "Bhikkhu Sujato",
+    "source": "sn22.122",
+    "segments": [
+      "1.4",
+      "1.8"
+    ],
+    "lines": [
+      "“Reverend Koṭṭhita, an ethical mendicant should rationally apply the mind to the five grasping aggregates as impermanent, as suffering, as diseased, as a boil, as a dart, as gloom, as an affliction, as alien, as breaking apart, as empty, as not-self.",
+      "It’s possible that an ethical mendicant who rationally applies the mind to the five grasping aggregates will realize the fruit of stream-entry.”"
+    ],
+    "note": ""
+  },
+  "conditionality-formula": {
+    "name": "Bhikkhu Sujato",
+    "source": "mn38",
+    "segments": [
+      "19.3",
+      "22.3"
+    ],
+    "lines": [
+      "When this exists, this comes to be; due to the arising of this, this arises. That is:",
+      "When this doesn’t exist, this doesn’t come to be; due to the cessation of this, this ceases. That is:"
+    ],
+    "note": ""
   }
 };
 window.initPericopeTranslations=function(lines){
