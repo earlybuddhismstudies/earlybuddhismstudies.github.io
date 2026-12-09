@@ -44,7 +44,7 @@ async function flush(){
 }
 function queue(raw){if(uid)backup(uid,raw);if(!ready||blocked)return;pending=raw;status('Saving to your study account…');clearTimeout(timer);timer=setTimeout(flush,600)}
 async function connect(user){
-  const gen=++epoch;remoteCount=null;ready=false;pending=null;blocked=false;clearTimeout(timer);uid=user?.uid||null;bridge.setHook(null);
+  const gen=++epoch;remoteCount=null;ready=false;pending=null;blocked=false;clearTimeout(timer);uid=user?.uid||null;bridge.setHook(null);const hint=el('vocabAccountHint');if(hint){hint.replaceChildren();const a=document.createElement('a');a.href='/dhammapada-vocabulary.html#accountpanel';a.textContent=uid?'Manage your study account':'Sign in to sync your study progress';hint.append(a,uid?'. You are signed in.':'. Guest progress is kept separate from signed-in progress.');}
   if(!uid){bridge.profile(guest);bridge.setLock(false);status('Guest mode · saved on this device.');recovery();return}
   const id=uid,key=accountKey(id),local=bridge.read(key),sync=marker(id);
   backup(id,local&&JSON.stringify(local));bridge.setLock(true);status('Loading your study account…');
