@@ -77,6 +77,14 @@
   let mnData=[], readingGoal=null;
   function renderReading(){
     if(!mnData.length)return;
+    const select=$('mnSelect'), selected=select.value;
+    if(select.dataset.target!==String(state.target)){
+      const sorted=mnData.slice().sort((a,b)=>b.coverage[String(state.target)]-a.coverage[String(state.target)]||Number(a.id.slice(2))-Number(b.id.slice(2)));
+      select.replaceChildren();
+      for(const d of sorted){const o=document.createElement('option');o.value=d.id;o.textContent=d.id.toUpperCase()+' · '+d.coverage[String(state.target)].toFixed(2)+'% with first '+state.target.toLocaleString('en-US');select.append(o)}
+      if(sorted.some(d=>d.id===selected))select.value=selected;
+      select.dataset.target=String(state.target);
+    }
     const d=mnData.find(x=>x.id===$('mnSelect').value)||mnData[0];
     const known=d.ranks.reduce((n,[r,c])=>n+(state.cards[r-1]?.mastered?c:0),0);
     $('mnKnown').textContent=(100*known/d.tokens).toFixed(2)+'%';
