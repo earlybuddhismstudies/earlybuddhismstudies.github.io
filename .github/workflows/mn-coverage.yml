@@ -15,7 +15,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: pip install pyreadr
+      - run: pip install pyreadr pandas
       - run: |
           git clone --depth 1 https://github.com/dangerzig/tipitaka.critical.git /tmp/tipitaka
           python pali/vocabulary/build-mn-coverage.py /tmp/tipitaka/data/texts.rda
