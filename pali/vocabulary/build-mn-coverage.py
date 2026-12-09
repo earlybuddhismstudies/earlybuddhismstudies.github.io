@@ -28,7 +28,8 @@ merge.update({'assādañca':'assāda','nissaraṇañca':'nissaraṇa','ādīnava
 numti={'tīhi','tisso','tīṇi','tiṇṇaṃ','tissannaṃ','tīsu','tiṇṇannaṃ','tībhi'}
 
 base=Path(__file__).resolve().parent
-cards=json.loads((base/'cards.json').read_text())
+cards=[card for p in sorted((base/'data').glob('cards-*.json')) for card in json.loads(p.read_text())]
+assert len(cards)==6000 and len({c[0] for c in cards})==6000
 rank={c[0]:i+1 for i,c in enumerate(cards)}
 t=pyreadr.read_r(sys.argv[1])['texts']
 groups=collections.defaultdict(Counter)
