@@ -77,6 +77,8 @@
     const mastered=Object.entries(state.cards).filter(([,x])=>x.mastered).map(([i])=>+i);
     const learned=mastered.filter(i=>i<state.target).length;
     $('stageStats').textContent=learned.toLocaleString()+' / '+state.target.toLocaleString();
+    const introduced=Object.keys(state.cards).filter(i=>+i<state.target).length;
+    $('introducedStats').textContent=introduced.toLocaleString()+' studied · '+(introduced-learned).toLocaleString()+' still learning';
     $('progress').max=state.target;$('progress').value=learned;
     $('coverage').textContent=(100*mastered.reduce((s,i)=>s+deck[i][1],0)/meta.tokens).toFixed(2)+'%';
     $('due').textContent=dueCards().length.toLocaleString();const n=rankNew();
