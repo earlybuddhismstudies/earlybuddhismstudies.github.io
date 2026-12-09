@@ -4,7 +4,7 @@
   const TARGETS = [500, 1000, 2000, 3000, 4000, 5000, 6000];
   const INTERVALS = [1, 3, 7, 14, 30, 60, 120];
   const DAY = 86400000, GUEST = 'pali-frequency-v1-guest';
-  const deck = []; let meta, state, key = GUEST, current = null, revealed = false, page = 0, searchIndex = [], saveHook = null, lock = false;
+  const deck = []; let examples={}; let meta, state, key = GUEST, current = null, revealed = false, page = 0, searchIndex = [], saveHook = null, lock = false;
   const fresh = () => ({version:1, target:500, cards:{}, updated:0});
   const normal = s => String(s).normalize('NFD').replace(/\p{M}/gu,'').toLowerCase();
   const valid = input => {
@@ -29,13 +29,19 @@
   function dueCards(){const now=Date.now();return Object.entries(state.cards).filter(([,x])=>x.mastered&&x.due<=now).map(([i])=>+i).sort((a,b)=>state.cards[a].due-state.cards[b].due||a-b)}
   function rankNew(){for(let i=0;i<state.target;i++)if(!state.cards[i])return i;return -1}
   function pending(){return Object.entries(state.cards).filter(([i,x])=>!x.mastered && +i<state.target).map(([i])=>+i).sort((a,b)=>state.cards[a].last-state.cards[b].last||a-b)}
+  function highlight(el, sentence, word){
+    el.replaceChildren();const i=sentence.indexOf(word);
+    if(i<0||!word){el.textContent=sentence;return}
+    const strong=document.createElement('strong');strong.textContent=word;
+    el.append(document.createTextNode(sentence.slice(0,i)),strong,document.createTextNode(sentence.slice(i+word.length)));
+  }
   function choose(){
     if(lock)return;
     const due=dueCards();let todo=pending(),n=rankNew();
     if(readingGoal){const ids=mnData.find(d=>d.id===readingGoal).ranks.slice().sort((a,b)=>b[1]-a[1]||a[0]-b[0]).map(([r])=>r-1);todo=ids.filter(i=>state.cards[i]&&!state.cards[i].mastered).sort((a,b)=>state.cards[a].last-state.cards[b].last);n=ids.find(i=>!state.cards[i])??-1;}
     // Reviews take priority. New introductions are strictly in rank order.
     current=due.length?due[0]:todo.length&&(todo.length>=5||n<0)?todo[0]:n>=0?n:todo.length?todo[0]:null;
-    revealed=false;$('answer').hidden=true;$('context').hidden=true;
+    revealed=false;for(const id of ['examplePi','exampleEn','exampleRef'])$(id).hidden=true;$('answer').hidden=true;$('context').hidden=true;
     $('grades').querySelectorAll('button').forEach(b=>b.disabled=true);
     $('complete').hidden=current!==null;$('card').hidden=current===null;$('grades').hidden=current===null;
     $('nextStage').hidden=!!readingGoal||state.target===6000;
@@ -43,6 +49,8 @@
     const c=deck[current],p=state.cards[current];
     $('rank').textContent='Rank #'+(current+1)+' · '+c[1].toLocaleString()+' recorded occurrences';
     $('mode').textContent=p?.mastered?'Due review':p?'Learning':'New word';
+    const ex=examples[c[0]];
+    if(ex){highlight($('examplePi'),ex.pi,ex.form);$('examplePi').hidden=false;$('exampleRef').textContent=ex.ref.toUpperCase();$('exampleRef').hidden=false;}
     $('word').textContent=c[0];$('hint').textContent='Tap to reveal · Space';
     $('card').setAttribute('aria-label','Reveal answer for '+c[0]);
   }
@@ -54,6 +62,7 @@
     $('source').textContent=c[4].toUpperCase();$('source').href='https://suttacentral.net/'+encodeURIComponent(c[4]);
     $('dictionary').href='https://dpdict.net/?q='+encodeURIComponent(c[0].replace(' (three)',''));
     $('definitionSource').textContent=c[6]==='DPD'?'Glosses: Digital Pāḷi Dictionary · selected senses':'Selected editorial learning gloss; see linked dictionary and source.';
+    const ex=examples[c[0]];if(ex){highlight($('exampleEn'),ex.en,ex.english);$('exampleEn').append(document.createTextNode(' — EBS translation'));$('exampleEn').hidden=false;$('source').textContent=ex.ref.toUpperCase();$('source').href='https://suttacentral.net/'+encodeURIComponent(ex.ref);$('exampleForm').textContent=ex.form;}
     $('answer').hidden=false;$('context').hidden=false;$('hint').textContent='Rate your recall below';
     $('card').setAttribute('aria-label','Answer revealed for '+c[0]);
     $('grades').querySelectorAll('button').forEach(b=>b.disabled=false);
@@ -145,6 +154,7 @@
       const batches=await Promise.all(Array.from({length:24},(_,i)=>fetch(root+'data/cards-'+String(i+1).padStart(2,'0')+'.json').then(r=>{if(!r.ok)throw Error('Vocabulary data unavailable');return r.json()})));
       deck.push(...batches.flat());if(deck.length!==6000||new Set(deck.map(c=>c[0])).size!==6000||deck.some((c,i)=>!Array.isArray(c[2])||!c[2].length||(i&&c[1]>deck[i-1][1])))throw Error('Vocabulary integrity check failed');
       searchIndex=deck.map(c=>normal([c[0],c[2].flat().join(' '),c[3].join(' ')].join(' ')));
+      try{const er=await fetch(root+'examples.json');if(er.ok)examples=await er.json()}catch(e){console.warn('Examples unavailable',e)}
       initialize();
     }catch(e){$('loading').textContent='Could not load the vocabulary. Please refresh and try again.';console.error(e)}
   }
