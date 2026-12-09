@@ -1,0 +1,29 @@
+name: Build MN vocabulary coverage
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/mn-coverage.yml'
+      - 'pali/vocabulary/build-mn-coverage.py'
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pyreadr
+      - run: |
+          git clone --depth 1 https://github.com/dangerzig/tipitaka.critical.git /tmp/tipitaka
+          python pali/vocabulary/build-mn-coverage.py /tmp/tipitaka/data/texts.rda
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pali/vocabulary/mn-coverage.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Generate MN lexical coverage data"
+            git push
+          fi
