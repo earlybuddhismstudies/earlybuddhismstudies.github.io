@@ -81,7 +81,9 @@
     const known=d.ranks.reduce((n,[r,c])=>n+(state.cards[r-1]?.mastered?c:0),0);
     $('mnKnown').textContent=(100*known/d.tokens).toFixed(2)+'%';
     $('mnProgress').value=100*known/d.tokens;
-    $('mnDetails').textContent='First 1,000 words: '+d.coverage['1000']+'% · First 2,000: '+d.coverage['2000']+'% · Maximum with this deck: '+d.coverage['6000']+'%';
+    const projected=d.ranks.reduce((n,[r,c])=>n+(r<=state.target||state.cards[r-1]?.mastered?c:0),0);
+    $('mnTargetCoverage').textContent=(100*projected/d.tokens).toFixed(2)+'%';
+    $('mnDetails').textContent='First '+state.target.toLocaleString()+' words alone: '+d.coverage[String(state.target)]+'% · Maximum with this deck: '+d.coverage['6000']+'%';
     $('mnThreshold').textContent='90% coverage: '+(d.thresholds['90']?d.thresholds['90'].toLocaleString()+' frequency-ranked words':'Not reachable with this deck')+' · 95%: '+(d.thresholds['95']?d.thresholds['95'].toLocaleString()+' words':'Not reachable with this deck');
     $('mnLink').href='https://suttacentral.net/'+d.id+'/pli/ms';
     const missing=d.ranks.filter(([r])=>!state.cards[r-1]?.mastered).sort((a,b)=>b[1]-a[1]||a[0]-b[0]);
@@ -94,7 +96,8 @@
   function render(){
     const mastered=Object.entries(state.cards).filter(([,x])=>x.mastered).map(([i])=>+i);
     const learned=mastered.filter(i=>i<state.target).length;
-    $('stageStats').textContent=learned.toLocaleString()+' / '+state.target.toLocaleString();
+    $('stageStats').textContent=learned.toLocaleString()+' / '+state.target.toLocaleString()+' ('+(100*learned/state.target).toFixed(1)+'%)';
+    $('targetCoverage').textContent=meta.coverage[String(state.target)].toFixed(2)+'% at goal';
     const introduced=Object.keys(state.cards).filter(i=>+i<state.target).length;
     $('introducedStats').textContent=introduced.toLocaleString()+' studied · '+(introduced-learned).toLocaleString()+' still learning';
     $('progress').max=state.target;$('progress').value=learned;
