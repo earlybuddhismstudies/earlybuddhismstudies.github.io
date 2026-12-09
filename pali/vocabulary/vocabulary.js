@@ -25,19 +25,20 @@
     if(notify)saveHook?.(JSON.stringify(state));
   }
   function changed(){state.updated=Date.now();save()}
-  function profile(next,raw){key=next;try{state=raw?valid(typeof raw==='string'?JSON.parse(raw):raw):(read(key)||fresh())}catch{state=read(key)||fresh()}$('target').value=state.target;current=null;save(false);render();choose();}
+  function profile(next,raw){readingGoal=null;key=next;try{state=raw?valid(typeof raw==='string'?JSON.parse(raw):raw):(read(key)||fresh())}catch{state=read(key)||fresh()}$('target').value=state.target;current=null;save(false);render();choose();}
   function dueCards(){const now=Date.now();return Object.entries(state.cards).filter(([,x])=>x.mastered&&x.due<=now).map(([i])=>+i).sort((a,b)=>state.cards[a].due-state.cards[b].due||a-b)}
   function rankNew(){for(let i=0;i<state.target;i++)if(!state.cards[i])return i;return -1}
   function pending(){return Object.entries(state.cards).filter(([i,x])=>!x.mastered && +i<state.target).map(([i])=>+i).sort((a,b)=>state.cards[a].last-state.cards[b].last||a-b)}
   function choose(){
     if(lock)return;
-    const due=dueCards(),todo=pending(),n=rankNew();
+    const due=dueCards();let todo=pending(),n=rankNew();
+    if(readingGoal){const ids=mnData.find(d=>d.id===readingGoal).ranks.slice().sort((a,b)=>b[1]-a[1]||a[0]-b[0]).map(([r])=>r-1);todo=ids.filter(i=>state.cards[i]&&!state.cards[i].mastered).sort((a,b)=>state.cards[a].last-state.cards[b].last);n=ids.find(i=>!state.cards[i])??-1;}
     // Reviews take priority. New introductions are strictly in rank order.
     current=due.length?due[0]:todo.length&&(todo.length>=5||n<0)?todo[0]:n>=0?n:todo.length?todo[0]:null;
     revealed=false;$('answer').hidden=true;$('context').hidden=true;
     $('grades').querySelectorAll('button').forEach(b=>b.disabled=true);
     $('complete').hidden=current!==null;$('card').hidden=current===null;$('grades').hidden=current===null;
-    $('nextStage').hidden=state.target===6000;
+    $('nextStage').hidden=!!readingGoal||state.target===6000;
     if(current===null){$('rank').textContent='Stage complete';$('mode').textContent='';return}
     const c=deck[current],p=state.cards[current];
     $('rank').textContent='Rank #'+(current+1)+' · '+c[1].toLocaleString()+' recorded occurrences';
@@ -73,6 +74,23 @@
     $('message').textContent=g==='again'?'Keep practising '+deck[i][0]+'.':x.mastered?'Saved '+deck[i][0]+' · next review in '+INTERVALS[x.step]+' day'+(INTERVALS[x.step]===1?'':'s')+'.':'Saved '+deck[i][0]+' · '+x.points+' / 2 mastery points.';
     render();choose();
   }
+  let mnData=[], readingGoal=null;
+  function renderReading(){
+    if(!mnData.length)return;
+    const d=mnData.find(x=>x.id===$('mnSelect').value)||mnData[0];
+    const known=d.ranks.reduce((n,[r,c])=>n+(state.cards[r-1]?.mastered?c:0),0);
+    $('mnKnown').textContent=(100*known/d.tokens).toFixed(2)+'%';
+    $('mnProgress').value=100*known/d.tokens;
+    $('mnDetails').textContent='First 1,000 words: '+d.coverage['1000']+'% · First 2,000: '+d.coverage['2000']+'% · Maximum with this deck: '+d.coverage['6000']+'%';
+    $('mnThreshold').textContent='90% coverage: '+(d.thresholds['90']?d.thresholds['90'].toLocaleString()+' frequency-ranked words':'Not reachable with this deck')+' · 95%: '+(d.thresholds['95']?d.thresholds['95'].toLocaleString()+' words':'Not reachable with this deck');
+    $('mnLink').href='https://suttacentral.net/'+d.id+'/pli/ms';
+    const missing=d.ranks.filter(([r])=>!state.cards[r-1]?.mastered).sort((a,b)=>b[1]-a[1]||a[0]-b[0]);
+    let total=known,needed=0;for(const [,c] of missing){if(total>=.9*d.tokens)break;total+=c;needed++}
+    $('mnMissing').textContent=total>=.9*d.tokens?needed+' additional targeted headwords to reach 90% estimated coverage.':'90% is not reachable with the current deck.';
+    $('mnPractice').disabled=lock||!missing.length;
+    $('mnPractice').textContent=readingGoal===d.id?'Return to frequency study':'Study vocabulary for this sutta';
+  }
+  async function loadReading(){try{const res=await fetch('/pali/vocabulary/mn-coverage.json');if(!res.ok)throw Error();mnData=await res.json();if(mnData.length!==152)throw Error();mnData.sort((a,b)=>b.coverage['1000']-a.coverage['1000']);for(const d of mnData){const o=document.createElement('option');o.value=d.id;o.textContent=d.id.toUpperCase()+' · '+d.coverage['1000']+'% with first 1,000';$('mnSelect').append(o)}$('mnSelect').addEventListener('change',()=>{readingGoal=null;renderReading();choose()});$('mnPractice').addEventListener('click',()=>{if(lock)return;readingGoal=readingGoal===$('mnSelect').value?null:$('mnSelect').value;renderReading();choose()});$('mnPanel').hidden=false;renderReading()}catch(e){console.error('MN coverage unavailable',e)}}
   function render(){
     const mastered=Object.entries(state.cards).filter(([,x])=>x.mastered).map(([i])=>+i);
     const learned=mastered.filter(i=>i<state.target).length;
@@ -86,7 +104,7 @@
     $('stageTable').replaceChildren();
     for(const target of TARGETS){const tr=document.createElement('tr');for(const val of [target.toLocaleString(),meta.coverage[String(target)].toFixed(2)+'%',mastered.filter(i=>i<target).length.toLocaleString()+' / '+target.toLocaleString()]){const td=document.createElement('td');td.textContent=val;tr.append(td)}$('stageTable').append(tr)}
     $('overallStats').textContent=mastered.length.toLocaleString()+' mastered · '+Object.keys(state.cards).length.toLocaleString()+' introduced · '+dueCards().length.toLocaleString()+' due for review.';
-    renderList();
+    renderList();renderReading();
   }
   function renderList(){
     const q=normal($('search').value.trim()),ids=q?searchIndex.reduce((a,s,i)=>{if(s.includes(q))a.push(i);return a},[]):deck.map((_,i)=>i);
@@ -103,8 +121,8 @@
     document.addEventListener('keydown',e=>{if(e.defaultPrevented||e.altKey||e.ctrlKey||e.metaKey||e.repeat||e.target.closest('input,select,textarea,button,a,summary'))return;if(e.code==='Space'){e.preventDefault();reveal()}if(revealed&&['1','2','3','4'].includes(e.key)){e.preventDefault();grade(['again','hard','good','easy'][+e.key-1])}});
     $('export').addEventListener('click',()=>{const blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='pali-vocabulary-progress.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);$('backupStatus').textContent='Backup prepared.'});
     $('import').addEventListener('change',async e=>{const file=e.target.files[0];if(!file)return;try{if(file.size>3000000)throw Error('Backup is too large');const data=valid(JSON.parse(await file.text()));if(confirm('Replace the progress in your current profile with this backup?')){state=data;$('target').value=state.target;changed();render();choose();$('backupStatus').textContent='Progress restored.'}}catch(err){$('backupStatus').textContent=err.message}finally{e.target.value=''}});
-    state=read(GUEST)||fresh();$('target').value=state.target;$('loading').hidden=true;$('study').hidden=false;render();choose();
-    window.paliVocabBridge={read:k=>read(k),fresh,valid,profile,snapshot:()=>JSON.stringify(state),setHook:fn=>saveHook=fn,setLock:v=>{lock=v;$('target').disabled=v;$('card').disabled=v;$('import').disabled=v;$('nextStage').disabled=v;$('grades').querySelectorAll('button').forEach(b=>b.disabled=v||!revealed);if(!v)choose();}};
+    state=read(GUEST)||fresh();loadReading();$('target').value=state.target;$('loading').hidden=true;$('study').hidden=false;render();choose();
+    window.paliVocabBridge={read:k=>read(k),fresh,valid,profile,snapshot:()=>JSON.stringify(state),setHook:fn=>saveHook=fn,setLock:v=>{lock=v;renderReading();$('target').disabled=v;$('card').disabled=v;$('import').disabled=v;$('nextStage').disabled=v;$('grades').querySelectorAll('button').forEach(b=>b.disabled=v||!revealed);if(!v)choose();}};
     window.dispatchEvent(new Event('pali-vocab-ready'));
     // A page left idle can acquire due reviews; refresh only between cards.
     window.addEventListener('focus',()=>{if(!revealed){render();choose()}});
