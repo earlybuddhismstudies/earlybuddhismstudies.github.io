@@ -25,7 +25,7 @@
     if(notify)saveHook?.(JSON.stringify(state));
   }
   function changed(){state.updated=Date.now();save()}
-  function profile(next,raw){readingGoal=null;key=next;try{state=raw?valid(typeof raw==='string'?JSON.parse(raw):raw):(read(key)||fresh())}catch{state=read(key)||fresh()}$('target').value=state.target;current=null;save(false);render();choose();}
+  function profile(next,raw){reviewStreak=0;readingGoal=null;key=next;try{state=raw?valid(typeof raw==='string'?JSON.parse(raw):raw):(read(key)||fresh())}catch{state=read(key)||fresh()}$('target').value=state.target;current=null;save(false);render();choose();}
   function dueCards(){const now=Date.now();return Object.entries(state.cards).filter(([,x])=>x.mastered&&x.due<=now).map(([i])=>+i).sort((a,b)=>state.cards[a].due-state.cards[b].due||a-b)}
   function rankNew(){for(let i=0;i<state.target;i++)if(!state.cards[i])return i;return -1}
   function pending(){return Object.entries(state.cards).filter(([i,x])=>!x.mastered && +i<state.target).map(([i])=>+i).sort((a,b)=>state.cards[a].last-state.cards[b].last||a-b)}
@@ -35,12 +35,17 @@
     const strong=document.createElement('strong');strong.textContent=word;
     el.append(document.createTextNode(sentence.slice(0,i)),strong,document.createTextNode(sentence.slice(i+word.length)));
   }
+  let reviewStreak=0;
+  function pickCard(due,todo,n,streak){
+    const learning=todo.length&&(todo.length>=5||n<0)?todo[0]:n>=0?n:todo.length?todo[0]:null;
+    return due.length&&(streak<3||learning===null)?due[0]:learning;
+  }
   function choose(){
     if(lock)return;
     const due=dueCards();let todo=pending(),n=rankNew();
     if(readingGoal){const ids=mnData.find(d=>d.id===readingGoal).ranks.slice().sort((a,b)=>b[1]-a[1]||a[0]-b[0]).map(([r])=>r-1);todo=ids.filter(i=>state.cards[i]&&!state.cards[i].mastered).sort((a,b)=>state.cards[a].last-state.cards[b].last);n=ids.find(i=>!state.cards[i])??-1;}
-    // Reviews take priority. New introductions are strictly in rank order.
-    current=due.length?due[0]:todo.length&&(todo.length>=5||n<0)?todo[0]:n>=0?n:todo.length?todo[0]:null;
+    // Interleave three due reviews with one new or learning card.
+    current=pickCard(due,todo,n,reviewStreak);
     revealed=false;for(const id of ['examplePi','exampleEn','exampleRef'])$(id).hidden=true;$('answer').hidden=true;$('context').hidden=true;
     $('grades').querySelectorAll('button').forEach(b=>b.disabled=true);
     $('complete').hidden=current!==null;$('card').hidden=current===null;$('grades').hidden=current===null;
@@ -79,6 +84,7 @@
       x.points=Math.min(2,x.points+({hard:.5,good:1,easy:2})[g]);
       if(x.points>=2){x.mastered=true;x.step=0;x.due=now+DAY;}
     }
+    reviewStreak=old.mastered?Math.min(3,reviewStreak+1):0;
     state.cards[i]=x;changed();
     $('message').textContent=g==='again'?'Keep practising '+deck[i][0]+'.':x.mastered?'Saved '+deck[i][0]+' · next review in '+INTERVALS[x.step]+' day'+(INTERVALS[x.step]===1?'':'s')+'.':'Saved '+deck[i][0]+' · '+x.points+' / 2 mastery points.';
     render();choose();
