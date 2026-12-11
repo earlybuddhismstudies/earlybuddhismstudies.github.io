@@ -68,6 +68,13 @@
     $('dictionary').href='https://dpdict.net/?q='+encodeURIComponent(c[0].replace(' (three)',''));
     $('definitionSource').textContent=c[6]==='DPD'?'Glosses: Digital Pāḷi Dictionary · selected senses':'Selected editorial learning gloss; see linked dictionary and source.';
     const ex=examples[c[0]];if(ex){highlight($('exampleEn'),ex.en,ex.english);$('exampleEn').append(document.createTextNode(' — EBS translation'));$('exampleEn').hidden=false;$('source').textContent=ex.ref.toUpperCase();$('source').href='https://suttacentral.net/'+encodeURIComponent(ex.ref);$('exampleForm').textContent=ex.form;}
+    let report=$('reportVocabularyIssue');
+    if(!report){
+      report=document.createElement('a');report.id='reportVocabularyIssue';report.target='_blank';report.rel='noopener noreferrer';report.textContent='Report an issue';
+      const p=document.createElement('p');p.append(report,document.createTextNode(' · GitHub account required; reports are public.'));$('context').append(p);
+    }
+    const reportBody=['Please describe the error and suggested correction:','','','---','Headword: '+c[0],'Rank: '+(current+1),'Glosses: '+c[2].map(x=>x.join(': ')).join('; '),'Pāli: '+(ex?.pi||''),'English: '+(ex?.en||''),'Source: '+(ex?ex.ref+(ex.segment?':'+ex.segment:''):c[4]),'Page: https://earlybuddhismstudies.github.io/pali/vocabulary/'].join('\n');
+    report.href='https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/issues/new?'+new URLSearchParams({title:'[Vocabulary] '+c[0],body:reportBody}).toString();
     $('answer').hidden=false;$('context').hidden=false;$('hint').textContent='Rate your recall below';
     $('card').setAttribute('aria-label','Answer revealed for '+c[0]);
     $('grades').querySelectorAll('button').forEach(b=>b.disabled=false);
