@@ -35,6 +35,61 @@
     const strong=document.createElement('strong');strong.textContent=word;
     el.append(document.createTextNode(sentence.slice(0,i)),strong,document.createTextNode(sentence.slice(i+word.length)));
   }
+
+  const morphNorm=s=>String(s).toLowerCase().normalize('NFC').replace(/ṁ/g,'ṃ');
+  let morphData, wordDialog, lookupSerial=0;
+  function loadMorph(){
+    if(!morphData)morphData=fetch('/pali/inflections/meta.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(m=>Promise.all(Array.from({length:m.chunks},(_,i)=>fetch('/pali/inflections/data/words-'+String(i+1).padStart(2,'0')+'.json?v=2').then(r=>{if(!r.ok)throw Error();return r.json()})))).then(a=>a.flat()).catch(e=>{morphData=null;throw e});
+    return morphData;
+  }
+  function node(tag,txt){const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;return n}
+  async function wordLookup(token,headword,ex,isTarget){
+    const serial=++lookupSerial;
+    if(!wordDialog){
+      wordDialog=node('dialog');wordDialog.setAttribute('aria-label','Pāli word information');wordDialog.style.cssText='max-width:min(36rem,90vw);max-height:80vh;overflow:auto;padding:1.2rem;border:1px solid #999;border-radius:12px;background:Canvas;color:CanvasText';
+      document.body.append(wordDialog);
+      wordDialog.addEventListener('click',e=>{if(e.target===wordDialog)wordDialog.close()});
+    }
+    const close=node('button','Close ×');close.type='button';close.onclick=()=>wordDialog.close();
+    const title=node('h2',token),body=node('div');wordDialog.replaceChildren(close,title,body);
+    const q=morphNorm(token),matches=deck.filter(c=>morphNorm(c[0])===q||c[3].some(f=>morphNorm(f)===q));
+    const selected=isTarget?deck.find(c=>c[0]===headword):null;
+    if(isTarget&&ex.english)body.append(node('p','In this example: '+ex.english));
+    for(const c of (selected?[selected]:matches.slice(0,12)))body.append(node('p',c[0]+' — '+c[2].map(x=>x.join(': ')).join('; ')));
+    const link=node('a','Look up in Digital Pāḷi Dictionary');link.href='https://dpdict.net/?q='+encodeURIComponent(token);link.target='_blank';link.rel='noopener';body.append(link);
+    const status=node('p','Loading grammatical forms…');body.append(status);
+    if(!wordDialog.open)wordDialog.showModal();
+    try{
+      const data=await loadMorph();if(serial!==lookupSerial)return;
+      const rows=data.filter(w=>isTarget?morphNorm(w[0])===morphNorm(headword):morphNorm(w[0])===q||w[6].some(([,fs])=>fs.some(f=>morphNorm(f)===q)));
+      status.textContent=rows.length?'Possible grammatical analyses (context may disambiguate):':'No inflection table available in the current dataset. Use the dictionary link above.';
+      for(const w of rows){
+        body.append(node('h3',w[0]+' — '+w[3]));
+        const table=node('table');table.style.cssText='width:100%;font-size:.9rem;border-collapse:collapse';
+        for(const [label,forms] of w[6]){
+          const tr=node('tr'),td=node('td');tr.append(node('th',label));
+          forms.forEach((f,i)=>{if(i)td.append(document.createTextNode(' · '));const n=node(morphNorm(f)===q?'mark':'span',f);td.append(n)});
+          tr.append(td);table.append(tr);
+        }
+        const possible=w[6].filter(([,fs])=>fs.some(f=>morphNorm(f)===q)).map(([label])=>label);
+        if(possible.length)body.append(node('p','Matching form: '+possible.join(' / ')));
+        const details=node('details');details.open=isTarget;details.append(node('summary','Full inflection table'),table);body.append(details);
+      }
+    }catch(e){if(serial===lookupSerial)status.textContent='Inflection data unavailable. Use the dictionary link above.'}
+  }
+  function renderExample(ex,c){
+    const el=$('examplePi');el.replaceChildren();let pos=0;
+    const targetStart=morphNorm(ex.pi).indexOf(morphNorm(ex.form)),targetEnd=targetStart+ex.form.length;
+    for(const m of ex.pi.matchAll(/[\p{L}\p{M}]+/gu)){
+      el.append(document.createTextNode(ex.pi.slice(pos,m.index)));
+      const target=targetStart>=0&&m.index>=targetStart&&m.index<targetEnd;
+      const b=node('button',m[0]);b.type='button';b.style.cssText='font:inherit;color:inherit;background:none;border:0;padding:0;text-decoration:underline dotted;cursor:pointer;'+(target?'font-weight:700;':'');
+      b.setAttribute('aria-label','Word information: '+m[0]);b.onclick=e=>{e.stopPropagation();wordLookup(m[0],c[0],ex,target)};
+      el.append(b);pos=m.index+m[0].length;
+    }
+    el.append(document.createTextNode(ex.pi.slice(pos)));
+  }
+
   let reviewStreak=0;
   function pickCard(due,todo,n,streak){
     const learning=todo.length&&(todo.length>=5||n<0)?todo[0]:n>=0?n:todo.length?todo[0]:null;
@@ -55,7 +110,7 @@
     $('rank').textContent='Rank #'+(current+1)+' · '+c[1].toLocaleString()+' recorded occurrences';
     $('mode').textContent=p?.mastered?'Due review':p?'Learning':'New word';
     const ex=examples[c[0]];
-    if(ex){highlight($('examplePi'),ex.pi,ex.form);$('examplePi').hidden=false;$('exampleRef').textContent=ex.ref.toUpperCase();$('exampleRef').hidden=false;}
+    if(ex){renderExample(ex,c);$('examplePi').hidden=false;$('exampleRef').textContent=ex.ref.toUpperCase();$('exampleRef').hidden=false;}
     $('word').textContent=c[0];$('hint').textContent='Tap to reveal · Space';
     $('card').setAttribute('aria-label','Reveal answer for '+c[0]);
   }
@@ -148,7 +203,7 @@
   }
   function initialize(){
     $('target').addEventListener('change',()=>{const n=+($('target').value);if(TARGETS.includes(n)){state.target=n;changed();render();choose()}});
-    $('card').addEventListener('click',reveal);$('grades').addEventListener('click',e=>{const b=e.target.closest('[data-grade]');if(b)grade(b.dataset.grade)});
+    $('card').addEventListener('click',reveal);$('card').addEventListener('keydown',e=>{if(e.target===$('card')&&(e.key==='Enter'||e.code==='Space')){e.preventDefault();reveal()}});$('grades').addEventListener('click',e=>{const b=e.target.closest('[data-grade]');if(b)grade(b.dataset.grade)});
     $('nextStage').addEventListener('click',()=>{const n=TARGETS.find(x=>x>state.target);if(n){state.target=n;$('target').value=n;changed();render();choose()}});
     $('search').addEventListener('input',()=>{page=0;renderList()});$('prev').addEventListener('click',()=>{if(page>0)page--;renderList()});$('next').addEventListener('click',()=>{page++;renderList()});
     document.addEventListener('keydown',e=>{if(e.defaultPrevented||e.altKey||e.ctrlKey||e.metaKey||e.repeat||e.target.closest('input,select,textarea,button,a,summary'))return;if(e.code==='Space'){e.preventDefault();reveal()}if(revealed&&['1','2','3','4'].includes(e.key)){e.preventDefault();grade(['again','hard','good','easy'][+e.key-1])}});
