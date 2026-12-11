@@ -96,6 +96,25 @@
     const learning=todo.length&&(todo.length>=5||n<0)?todo[0]:n>=0?n:todo.length?todo[0]:null;
     return due.length&&(streak<3||learning===null)?due[0]:learning;
   }
+
+  let exampleIndex=0;
+  function exampleList(c){const ex=examples[c[0]];return ex?[ex,...(ex.alternatives||[])]:[]}
+  function activeExample(c){return exampleList(c)[exampleIndex]}
+  function showExample(c){
+    const list=exampleList(c),ex=list[exampleIndex];
+    let nav=$('exampleNav');
+    if(!nav){nav=document.createElement('div');nav.id='exampleNav';nav.style.cssText='display:flex;align-items:center;justify-content:center;gap:12px;font:12px system-ui;max-width:100%';$('exampleRef').after(nav)}
+    nav.hidden=list.length<2;nav.replaceChildren();
+    if(!ex)return;
+    renderExample(ex,c);$('examplePi').hidden=false;$('exampleRef').textContent=ex.ref.toUpperCase();$('exampleRef').hidden=false;
+    if(list.length>1){
+      for(const delta of [-1,0,1]){
+        if(!delta){nav.append(document.createTextNode((exampleIndex+1)+' / '+list.length));continue}
+        const b=document.createElement('button');b.type='button';b.textContent=delta<0?'‹':'›';b.setAttribute('aria-label',delta<0?'Previous example':'Next example');b.style.cssText='min-height:32px;padding:2px 12px;font-size:20px';b.onclick=e=>{e.stopPropagation();exampleIndex=(exampleIndex+delta+list.length)%list.length;showExample(c);if(revealed){revealed=false;reveal()}};nav.append(b);
+      }
+    }
+  }
+
   function choose(){
     if(lock)return;
     const due=dueCards();let todo=pending(),n=rankNew();
@@ -103,6 +122,7 @@
     // Interleave three due reviews with one new or learning card.
     const requested=requestedLemma?deck.findIndex(c=>c[0]===requestedLemma):-1;
     current=requested>=0?requested:pickCard(due,todo,n,reviewStreak);
+    exampleIndex=0;if($('exampleNav'))$('exampleNav').hidden=true;
     revealed=false;for(const id of ['examplePi','exampleEn','exampleRef'])$(id).hidden=true;$('answer').hidden=true;$('context').hidden=true;
     $('grades').querySelectorAll('button').forEach(b=>b.disabled=true);
     $('complete').hidden=current!==null;$('card').hidden=current===null;$('grades').hidden=current===null;
@@ -111,8 +131,7 @@
     const c=deck[current],p=state.cards[current];
     $('rank').textContent='Rank #'+(current+1)+' · '+c[1].toLocaleString()+' recorded occurrences';
     $('mode').textContent=p?.mastered?'Due review':p?'Learning':'New word';
-    const ex=examples[c[0]];
-    if(ex){renderExample(ex,c);$('examplePi').hidden=false;$('exampleRef').textContent=ex.ref.toUpperCase();$('exampleRef').hidden=false;}
+    showExample(c);
     $('word').textContent=c[0];$('hint').textContent='Tap to reveal · Space';
     $('card').setAttribute('aria-label','Reveal answer for '+c[0]);
   }
@@ -124,7 +143,7 @@
     $('source').textContent=c[4].toUpperCase();$('source').href='https://suttacentral.net/'+encodeURIComponent(c[4]);
     $('dictionary').href='https://dpdict.net/?q='+encodeURIComponent(c[0].replace(' (three)',''));
     $('definitionSource').textContent=c[6]==='DPD'?'Glosses: Digital Pāḷi Dictionary · selected senses':'Selected editorial learning gloss; see linked dictionary and source.';
-    const ex=examples[c[0]];if(ex){highlight($('exampleEn'),ex.en,ex.english);$('exampleEn').append(document.createTextNode(' — EBS translation'));$('exampleEn').hidden=false;$('source').textContent=ex.ref.toUpperCase();$('source').href='https://suttacentral.net/'+encodeURIComponent(ex.ref);$('exampleForm').textContent=ex.form;}
+    const ex=activeExample(c);if(ex){highlight($('exampleEn'),ex.en,ex.english);$('exampleEn').append(document.createTextNode(' — EBS translation'));$('exampleEn').hidden=false;$('source').textContent=ex.ref.toUpperCase();$('source').href='https://suttacentral.net/'+encodeURIComponent(ex.ref);$('exampleForm').textContent=ex.form;}
     let report=$('reportVocabularyIssue');
     if(!report){
       report=document.createElement('a');report.id='reportVocabularyIssue';report.target='_blank';report.rel='noopener noreferrer';report.textContent='Report an issue';
