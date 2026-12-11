@@ -90,6 +90,7 @@
     el.append(document.createTextNode(ex.pi.slice(pos)));
   }
 
+  let requestedLemma=new URLSearchParams(location.search).get('practice');
   let reviewStreak=0;
   function pickCard(due,todo,n,streak){
     const learning=todo.length&&(todo.length>=5||n<0)?todo[0]:n>=0?n:todo.length?todo[0]:null;
@@ -100,7 +101,8 @@
     const due=dueCards();let todo=pending(),n=rankNew();
     if(readingGoal){const ids=mnData.find(d=>d.id===readingGoal).ranks.slice().sort((a,b)=>b[1]-a[1]||a[0]-b[0]).map(([r])=>r-1);todo=ids.filter(i=>state.cards[i]&&!state.cards[i].mastered).sort((a,b)=>state.cards[a].last-state.cards[b].last);n=ids.find(i=>!state.cards[i])??-1;}
     // Interleave three due reviews with one new or learning card.
-    current=pickCard(due,todo,n,reviewStreak);
+    const requested=requestedLemma?deck.findIndex(c=>c[0]===requestedLemma):-1;
+    current=requested>=0?requested:pickCard(due,todo,n,reviewStreak);
     revealed=false;for(const id of ['examplePi','exampleEn','exampleRef'])$(id).hidden=true;$('answer').hidden=true;$('context').hidden=true;
     $('grades').querySelectorAll('button').forEach(b=>b.disabled=true);
     $('complete').hidden=current!==null;$('card').hidden=current===null;$('grades').hidden=current===null;
@@ -147,7 +149,7 @@
       if(x.points>=2){x.mastered=true;x.step=0;x.due=now+DAY;}
     }
     reviewStreak=old.mastered?Math.min(3,reviewStreak+1):0;
-    state.cards[i]=x;changed();
+    state.cards[i]=x;if(requestedLemma===deck[i][0]){requestedLemma=null;const u=new URL(location.href);u.searchParams.delete('practice');history.replaceState(null,'',u)}changed();
     $('message').textContent=g==='again'?'Keep practising '+deck[i][0]+'.':x.mastered?'Saved '+deck[i][0]+' · next review in '+INTERVALS[x.step]+' day'+(INTERVALS[x.step]===1?'':'s')+'.':'Saved '+deck[i][0]+' · '+x.points+' / 2 mastery points.';
     render();choose();
   }
