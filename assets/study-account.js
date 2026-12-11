@@ -26,3 +26,5 @@ onAuthStateChanged(auth,user=>{status.textContent=user?'Signed in · '+user.emai
 button.onclick=async()=>{button.disabled=true;try{const id=auth.currentUser?.uid;await signOut(auth);if(id)try{localStorage.removeItem('dhp-vocab-account-'+id)}catch(e){} }catch(e){status.textContent='Logout failed. Please retry.'}finally{button.disabled=false}};
 
 if(document.querySelector('.audio-pending[data-verse]'))import('./private-audio.js?v=4').then(m=>m.initPrivateAudio(auth)).catch(()=>{});
+
+if(document.querySelector('#passage .word,.word-disclosure'))import('./shared-vocabulary.js?v=1').then(m=>m.initSharedVocabulary(auth)).catch(console.warn);
