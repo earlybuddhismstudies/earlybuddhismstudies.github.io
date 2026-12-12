@@ -1,0 +1,104 @@
+/* Sutta Studies: dedicated editorial treatment, loaded only on discourse studies.
+   Preserve the shared palette, canonical text, Pāli lookup and original reading order. */
+.sutta-study-page .text-studies-shell{max-width:1160px;padding-inline:clamp(18px,3vw,38px)}
+.sutta-study-page .ts-hero{margin-top:14px;padding:clamp(20px,3vw,35px);border:1px solid var(--ebs-line);border-right-color:var(--ebs-edge);border-radius:16px;background:linear-gradient(110deg,#f4eadb 0%,#faf5eb 62%,#fcf9f2 100%);min-width:0}
+.sutta-study-page .ts-hero h1{font-size:clamp(2rem,4.3vw,3.15rem);letter-spacing:-.035em;overflow-wrap:break-word;word-break:normal;hyphens:none;-webkit-hyphens:none;margin:10px 0}
+.sutta-study-page .ts-hero .ts-lead{font:italic clamp(17px,2vw,22px)/1.45 var(--ebs-serif);color:#655344;max-width:65ch;margin-bottom:14px}
+.sutta-study-page .ts-hero .ts-status{max-width:88ch;margin:0;padding-top:12px;border-top:1px solid #e3d5c1;color:#65594d}
+.sutta-study-page .ts-reading-nav{display:flex;align-items:center;gap:5px 15px;padding:12px 0;margin:16px 0 4px;background:transparent;border:0;border-bottom:1px solid var(--ebs-line);border-radius:0}
+.sutta-study-page .ts-reading-nav a{color:#6d523a;font-size:14px;font-weight:600;padding:4px 0;text-decoration:none;border-bottom:1px solid transparent}
+.sutta-study-page .ts-reading-nav a:hover,.sutta-study-page .ts-reading-nav a:focus-visible{border-bottom-color:var(--ebs-ochre);color:var(--ebs-ochre)}
+.sutta-study-page .ts-section{padding:30px 0 24px;scroll-margin-top:65px;min-width:0;container-type:inline-size}
+.sutta-study-page .ts-section>h2{font-size:clamp(24px,3vw,30px);letter-spacing:-.015em;margin:0 0 15px}
+.sutta-study-page .ts-section>h3{font-size:21px;margin:24px 0 9px}
+.sutta-study-page .ts-section>p:not(.ts-status){max-width:79ch;line-height:1.75}
+.sutta-study-page .ts-reading-main,.sutta-study-page .ts-reading-layout>*,.sutta-study-page .ts-visual-pair>*{min-width:0}
+.sutta-study-page .ts-reading-layout{gap:32px;grid-template-columns:minmax(0,1fr) minmax(190px,235px)}
+.sutta-study-page .ts-rail{top:65px;max-height:calc(100vh - 90px);overflow-y:auto}
+.sutta-study-page .ts-rail h2{margin-top:0}
+.sutta-study-page .ts-visual-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start;margin:18px 0}
+.sutta-study-page .ts-visual-pair>div>p:first-child{margin-top:0}
+.sutta-study-page .ts-visual-pair>div>p:last-child{margin-bottom:0}
+.sutta-study-page .ts-visual-pair>div>.ebs-text-list:last-child,.sutta-study-page .ts-visual-pair>figure,.sutta-study-page .ts-visual-pair>aside{margin:0}
+.sutta-study-page .ts-visual-pair>div>.ebs-text-list{margin-top:12px}
+.sutta-study-page .ts-visual-pair>.ts-quote{height:auto}
+.sutta-study-page .ts-section>.ebs-text-list:has(.ts-study-table[data-cols="2"]){max-width:830px}
+.sutta-study-page .ts-section>.ts-quote{max-width:830px}
+.sutta-study-page .ts-quote{margin:18px 0;padding:18px 22px;border:1px solid #dfd0b9;border-left:3px solid #b58e55;border-radius:10px;background:linear-gradient(110deg,#f8f2e6,#fcfaf4)}
+.sutta-study-page .ts-quote [lang="pi"]{font-size:clamp(18px,2vw,21px);line-height:1.6;color:#523d2b}
+.sutta-study-page .ts-quote figcaption{border-top:1px solid #e5d8c5;margin-top:12px;padding-top:10px;font-size:13px;line-height:1.5}
+.sutta-study-page .ts-note{padding:16px 20px;border:1px solid #e2d3be;border-left:3px solid #bd9860;border-radius:10px;background:#faf5eb}
+.sutta-study-page .ts-note h3,.sutta-study-page .ts-note h4{margin:0 0 7px;font-size:19px}
+.sutta-study-page .ebs-model,.sutta-study-page .ebs-text-list{background:linear-gradient(115deg,#f7f0e3,#fcf9f3);border:1px solid #e1d4c0;border-right-color:#d4bfa0;border-radius:12px;min-width:0;max-width:100%;box-sizing:border-box}
+.sutta-study-page .ebs-model{padding:20px 22px}
+.sutta-study-page .ebs-model figcaption{padding-bottom:12px;margin-bottom:8px;border-bottom:1px solid #e3d6c2}
+.sutta-study-page .ebs-model figcaption h3,.sutta-study-page .ebs-text-list h3{font-size:19px;line-height:1.35;margin:4px 0}
+.sutta-study-page .ebs-model .ts-kicker{font-size:11px;letter-spacing:.075em}
+.sutta-study-page .ebs-model .ebs-model-note{margin:12px 0 0;padding-top:10px;border-top:1px solid #dfd1bb;color:#65594d;line-height:1.55}
+.sutta-study-page .ebs-model .ebs-model-flow:not(.horizontal){width:100%;max-width:38rem;margin-inline:auto}
+.sutta-study-page .ebs-model .ebs-model-node{min-width:0;align-items:start}
+.sutta-study-page .ebs-model .ebs-model-label{font-size:15px;line-height:1.45;min-width:0;overflow-wrap:break-word}
+.sutta-study-page .ebs-model .ebs-model-node strong{font-size:15px;color:#78664e}
+.sutta-study-page .ebs-model .ebs-model-number,.sutta-study-page .ebs-paired-circle{background:#fcf9f1;color:#79531e;border-color:#b88f50}
+.sutta-study-page .ebs-text-list{padding:16px 19px;overflow:visible}
+.sutta-study-page .ebs-text-list>p:last-child{margin:12px 0 0;line-height:1.55;color:#65594d}
+.sutta-study-page .ts-study-table-wrap{max-width:100%;min-width:0;overflow-x:auto;border:1px solid #dfd2bd;border-radius:9px;background:#fffdf8;scrollbar-color:#bfa47d #f5eee1}
+.sutta-study-page .ts-study-table-wrap:focus-visible{outline:2px solid var(--ebs-focus);outline-offset:3px}
+.sutta-study-page table.ts-study-table{width:100%;border-collapse:separate;border-spacing:0;table-layout:auto;font:15px/1.5 var(--ebs-sans);margin:0;background:#fffdf8}
+.sutta-study-page table.ts-study-table :is(th,td){padding:11px 13px;text-align:left;vertical-align:top;border:0;border-bottom:1px solid #e8ddcd;overflow-wrap:break-word;word-break:normal;hyphens:none;-webkit-hyphens:none;background:transparent}
+.sutta-study-page table.ts-study-table thead th{background:#efe5d4;color:#59432e;font-size:13px;font-weight:650;line-height:1.4;border-bottom-color:#d3bc99}
+.sutta-study-page table.ts-study-table tbody tr:nth-child(even)>*{background:#faf6ee}
+.sutta-study-page table.ts-study-table tbody tr:last-child>*{border-bottom:0}
+.sutta-study-page table.ts-study-table tr>*+*{border-left:1px solid #e8dece}
+.sutta-study-page table.ts-study-table tbody th[scope="row"],.sutta-study-page table.ts-study-table:not(.ts-contrast-table) tbody tr>td:first-child{color:#584936;font-weight:550}
+.sutta-study-page table.ts-contrast-table[data-cols="2"] thead th{width:50%}
+.sutta-study-page table.ts-study-table:not(.ts-contrast-table)[data-cols="2"] thead th:first-child{width:34%}
+.sutta-study-page table.ts-study-table[data-cols="3"]{min-width:30rem}
+.sutta-study-page table.ts-study-table[data-cols="4"]{min-width:40rem}
+.sutta-study-page table.ts-study-table[data-cols="5"]{min-width:48rem}
+.sutta-study-page table.ts-study-table [lang="pi"]{font-family:var(--ebs-serif);font-style:italic;color:#6d593e}
+.sutta-study-page table.ts-study-table small{font-size:12px;font-weight:400;line-height:1.45}
+.sutta-study-page .ts-table-hint{display:none;margin:7px 0 0;font-size:12px;color:#65594d}
+.sutta-study-page .ts-aligned{border:1px solid #dfd2bd;border-radius:10px;padding:0 14px;background:#fffdf8}
+.sutta-study-page .ts-line{gap:20px;padding:14px 0}
+.sutta-study-page .ts-line:last-child{border-bottom:0}
+.sutta-study-page .ts-line [lang="pi"]{color:#5c4833}
+.sutta-study-page .ts-steps{gap:0;margin:16px 0}
+.sutta-study-page .ts-steps li{background:transparent;border:0;border-bottom:1px solid #e3d6c3;border-radius:0;padding:13px 0;gap:12px;grid-template-columns:32px minmax(0,1fr)}
+.sutta-study-page .ts-steps li>b:first-child{display:grid;place-items:center;border:1px solid #c3a575;border-radius:50%;font:600 14px/1 var(--ebs-sans);width:29px;height:29px;background:#f8f1e4}
+.sutta-study-page .ts-steps li p{font-size:15px;line-height:1.6;color:#65594d}
+.sutta-study-page .ts-card{border-radius:12px;box-shadow:none}
+.sutta-study-page .ts-card h3{font-size:20px}
+.sutta-study-page .ts-card p{line-height:1.55}
+.sutta-study-page .ts-reading-nav a,.sutta-study-page .ts-rail,.sutta-study-page .ts-section{hyphens:none;-webkit-hyphens:none}
+@container (max-width:740px){.sutta-study-page .ts-visual-pair{grid-template-columns:minmax(0,1fr);gap:16px}}
+@container (max-width:650px){.sutta-study-page .ebs-model-split,.sutta-study-page .ebs-study-pair,.sutta-study-page .ebs-model-split--wide-panel{grid-template-columns:minmax(0,1fr);gap:16px}}
+@container (max-width:800px){.sutta-study-page .ts-table-hint[data-cols="5"]{display:block}}
+@container (max-width:670px){.sutta-study-page .ts-table-hint[data-cols="4"]{display:block}}
+@container (max-width:510px){.sutta-study-page .ts-table-hint[data-cols="3"]{display:block}}
+@media(max-width:780px){
+ .sutta-study-page .ts-reading-layout{grid-template-columns:minmax(0,1fr);gap:12px}
+ .sutta-study-page .ts-rail{position:static;max-height:none;overflow:visible;order:-1}
+ .sutta-study-page .ts-section{padding:24px 0 20px}
+ .sutta-study-page .ts-reading-nav{gap:4px 13px}
+ .sutta-study-page .ts-reading-nav a{font-size:13px}
+}
+@media(max-width:540px){
+ .sutta-study-page .ts-hero{padding:18px 16px}
+ .sutta-study-page .ts-hero h1{font-size:clamp(1.75rem,7vw,2.15rem)}
+ .sutta-study-page .ts-hero .ts-status{font-size:12px}
+ .sutta-study-page .ts-section>h2{font-size:25px}
+ .sutta-study-page .ts-quote,.sutta-study-page .ebs-model,.sutta-study-page .ebs-text-list,.sutta-study-page .ts-note{padding:14px 12px}
+ .sutta-study-page .ebs-text-list:has(.ts-study-table){padding:12px 8px}
+ .sutta-study-page table.ts-study-table{font-size:13px;line-height:1.5}
+ .sutta-study-page table.ts-study-table :is(th,td){padding:9px 8px}
+ .sutta-study-page table.ts-study-table thead th{font-size:12px}
+ .sutta-study-page .ts-line{gap:6px;padding:12px 0}
+ .sutta-study-page .ts-aligned{padding:0 10px}
+ .sutta-study-page .ebs-model .ebs-model-label{font-size:14px}
+ .sutta-study-page .ebs-mirror-flow{grid-template-columns:minmax(0,1fr) 25px 25px minmax(0,1fr);gap:4px}
+ .sutta-study-page .ebs-mirror-flow>:nth-child(4n+2),.sutta-study-page .ebs-mirror-flow>:nth-child(4n+3){margin-inline:0}
+ .sutta-study-page .ebs-mirror-label{overflow-wrap:break-word}
+}
+
+@media(max-width:540px){.sutta-study-page table.ts-study-table[data-cols="2"]{table-layout:fixed}.sutta-study-page table.ts-study-table:not(.ts-contrast-table)[data-cols="2"] thead th:first-child{width:42%}}
