@@ -8,6 +8,7 @@ window.wikiConceptDictionary=API;
 const norm=s=>s.normalize('NFC').toLowerCase().replace(/ṁ/g,'ṃ');
 const wordRE=/[a-zA-ZāīūṅñṭḍṇḷṃṁĀĪŪṄÑṬḌṆḶṂṀ]+/g;
 const prose=new Set('anatta anicca dukkha sukha kamma dhamma sati bhava jhana jati kusala akusala nirodha magga citta phassa vedana upadhi lobha dosa moha chanda cetana samatha vipassana samadhi metta mudita upekkha nekkhamma anussati paritta rakkha sotapatti appamada bhikkhu arahant nibbana tanha vitakka vicara nimitta ayatana brahmavihara brahmacariya'.split(' '));
+const ordinaryEnglish=new Set(['that','this','some','more','most','same','such','then','than','what','with','from','into','here','there','does','done','have','very','like','only','name','made','main','form','word','text','read','note','part','path','mind','body','view','real','true','well','will','time','case','life','mean','sense','state']);
 const explicit='[lang="pi"],[lang="pli"],[lang^="pi-"],[data-pali-text],.pali,.pali-line,#passage .parallel > :first-child';
 const excluded='script,style,noscript,template,svg,math,code,pre,textarea,input,select,option,button,nav,header,summary,label,.word-disclosure,.word-popup,.pcGloss,.ebs-word-popup,.ebs-pali-word,.pali-word,.wiki-sidebar,.ebs-global-nav,.ts-reading-nav,.pc-reading-controls,#passage .parallel > :nth-child(2),.demo-pali,.demo-english,.demo-meaning,[data-no-pali-lookup],.flashcard,.pcFlashCard';
 const isPaliLang=el=>{const lang=el.closest('[lang]')?.getAttribute('lang');return !lang||lang==='en'||lang.startsWith('en-')||/^(pi|pli)(-|$)/i.test(lang)};
@@ -32,8 +33,8 @@ function loadChunk(id){
 }
 async function lookup(k){
  await indexPromise;
- const ids=forms?.[k]||[], entries={};
- function item(lemma){return entries[lemma]??=( {g:[],s:[],m:[]} )}
+ const ids=Object.hasOwn(forms||{},k)?forms[k]:[], entries=Object.create(null);
+ function item(lemma){return entries[lemma]??=( {analyses:[],s:[],m:[]} )}
  for(const [id,rows] of await Promise.all(ids.map(async id=>[id,await loadChunk(id)]))){
    if(id>0){
      for(const [lemma,count,senses,examples,ref,example,source] of rows){
@@ -47,8 +48,7 @@ async function lookup(k){
        const grammar=cells.filter(([,spellings])=>spellings.some(form=>norm(form)===k)).map(([g])=>g);
        if(!grammar.length)continue;
        const entry=item(lemma);
-       if(!entry.s.length)entry.s.push([kind,meaning]);
-       for(const g of grammar)if(!entry.g.includes(g))entry.g.push(g);
+       entry.analyses.push({kind,gender,meaning,grammar});
        if(!entry.m.includes('DPD paradigm'))entry.m.push('DPD paradigm');
      }
    }
@@ -68,6 +68,8 @@ function addTokens(node){
    return;
  }
  const explicitPali=!!parent.closest(explicit);
+ const emphasis=parent.closest('i,em');
+ const singleEmphasis=emphasis&&/^[\p{L}\p{M}]+$/u.test(emphasis.textContent.trim());
  const text=node.nodeValue;
  if(!text||!text.trim())return;
  // In ordinary English, mark only known terms. In explicitly marked Pāli,
@@ -75,7 +77,12 @@ function addTokens(node){
  let cursor=0,frag=null;
  for(const m of text.matchAll(wordRE)){
    const token=m[0],key=norm(token);
-   if(!explicitPali&&!knownPali(key))continue;
+   if(!explicitPali){
+     // Text collection abbreviations (MĀ, SĀ, etc.) are not lexical forms.
+     if(/^[A-ZĀĪŪṄÑṬḌṆḶṂṀ]{2,}$/u.test(token))continue;
+     const emphasized=singleEmphasis&&key.length>=4&&Object.hasOwn(forms||{},key)&&!ordinaryEnglish.has(key);
+     if(!knownPali(key)&&!emphasized)continue;
+   }
    if(!frag)frag=document.createDocumentFragment();
    frag.append(document.createTextNode(text.slice(cursor,m.index)));
    const span=document.createElement('span');
@@ -151,17 +158,22 @@ function init(){
    if(c)return;
    lookup(k).then(data=>{
      if(id!==serial)return;
-     const entries=Object.entries(data);
+     const entries=Object.entries(data).sort(([a],[b])=>Number(norm(b)===k)-Number(norm(a)===k));
      area.replaceChildren();
      if(!entries.length){
        area.append(p('No local analysis for this exact form. Consult the dictionary for the meaning and grammar; EBS does not guess an ending.'));
      }else{
-       if(entries.length>1)area.append(p('Possible readings; context determines the appropriate analysis.','ebs-lookup-meta'));
+       if(entries.length>1||entries.some(([,e])=>e.analyses.length>1))area.append(p('Possible readings; context determines the appropriate analysis.','ebs-lookup-meta'));
        for(const [lemma,entry] of entries.slice(0,6)){
          const block=document.createElement('div');block.className='ebs-lookup-item';
          const head=document.createElement('strong');head.textContent='Lemma: '+lemma;block.append(head);
-         for(const [pos,meaning] of entry.s)block.append(p(pos+' · '+meaning));
-         block.append(p(entry.g.length?'Possible grammar: '+entry.g.join(' / '):'Exact inflection not resolved by the local data; the part of speech above describes the headword.','ebs-lookup-meta'));
+         const senses=[...entry.s];
+         if(concepts[k]&&norm(lemma)===k)senses.sort(([a],[b])=>Number(/^(noun|fem|masc|nt|neut)/i.test(b))-Number(/^(noun|fem|masc|nt|neut)/i.test(a)));
+         for(const [pos,meaning] of senses)block.append(p(pos+' · '+meaning));
+         for(const analysis of entry.analyses){
+           block.append(p([analysis.kind,analysis.gender,analysis.meaning].filter(Boolean).join(' · ')),p('Possible grammar: '+analysis.grammar.join(' / '),'ebs-lookup-meta'));
+         }
+         if(!entry.analyses.length)block.append(p('Exact inflection not resolved by the local data; the part of speech above describes the headword.','ebs-lookup-meta'));
          block.append(p('Source: '+entry.m.join(', '),'ebs-lookup-meta'));area.append(block);addConcept(lemma);
        }
        if(entries.length>6)area.append(p('More possible readings in the linked dictionary.','ebs-lookup-meta'));

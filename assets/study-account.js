@@ -30,4 +30,4 @@ if(document.querySelector('.audio-pending[data-verse]'))import('./private-audio.
 if(document.querySelector('#passage .word,.word-disclosure'))import('./shared-vocabulary.js?v=1').then(m=>m.initSharedVocabulary(auth)).catch(console.warn);
 
 /* Mount the shared navigation once; safe when another page script also requests it. */
-import('/assets/site-navigation.js?v=1').catch(()=>{});
+import('/assets/site-navigation.js?v=3').catch(()=>{});

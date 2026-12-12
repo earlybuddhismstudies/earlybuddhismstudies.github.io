@@ -1,7 +1,8 @@
 /* Common navigation, independent of account state; existing breadcrumbs and local TOCs remain. */
 (()=>{'use strict';
   function mount(){
-    if(document.querySelector('body > .ebs-global-nav'))return;
+    const existing=document.querySelector('body > .ebs-global-nav');
+    if(existing){const a=existing.querySelector('a[href="/early-buddhist-texts.html"]');if(a)a.textContent='Text Studies';return;}
     const header=document.querySelector('body > header');if(!header)return;
     if(!document.querySelector('link[data-ebs-global-nav]')){const css=document.createElement('link');css.rel='stylesheet';css.href='/assets/site-navigation.css?v=1';css.dataset.ebsGlobalNav='';document.head.append(css)}
     const path=location.pathname.replace(/index\.html$/,'');
@@ -27,4 +28,4 @@
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount,{once:true});else mount();
 })();
 /* The common lookup is independent of authentication and of local reader tools. */
-import('/assets/pali-lookup.js?v=1').catch(console.warn);
+import('/assets/pali-lookup.js?v=2').catch(console.warn);
