@@ -140,3 +140,11 @@ body.concept-article-page{background:var(--paper);color:var(--ink);font:17px/1.7
 .concept-article-page:has(>div>a[href="/dhammapada-vocabulary.html#accountpanel"]) .evidence-rail{top:56px;max-height:calc(100vh - 74px)}
 @media(max-width:1020px){.concept-article-page .sidebar{display:none}}
 @media(max-width:760px){.concept-article-page .evidence-rail,.concept-article-page:has(>div>a[href="/dhammapada-vocabulary.html#accountpanel"]) .evidence-rail{position:static;max-height:none;margin:0 0 22px}.concept-article-page .evidence-rail nav.rail-desktop{display:none}.concept-article-page .rail-mobile nav{padding-top:6px}.concept-article-page .article-flow .concept-view>article{padding:16px}.concept-article-page .article-flow .concept-view>section>h2{font-size:25px}.concept-article-page .article-heading .legacy-description{font-size:17px}.concept-article-page .brand{font-size:19px}.concept-article-page .research-disclosure{padding:0 13px}}
+
+/* A single palette for both curated articles and enhanced older registers. */
+body.concept-article-page{--paper:#fffdf8;--ink:#302d27;--muted:#72675b;--ochre:#85512c;--line:#e6dac8;--soft:#f6ecde;--accent:#aa763e;--forest:#513b2c;--surface:#fffdf8;--gold:#aa763e}
+html:has(body.concept-article-page>div>a[href="/dhammapada-vocabulary.html#accountpanel"]){scroll-padding-top:64px}
+.concept-article-page .mobile-toc .other{border-top:1px solid var(--line);margin-top:14px;padding-top:12px}
+.concept-article-page .mobile-toc .label{font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+.concept-article-page .mobile-toc a.concept-link{display:flex;justify-content:space-between;align-items:center;padding:7px 10px;margin:0;border:1px solid #e9dcc9;background:#f9f1e4;border-radius:4px;text-decoration:none;color:var(--ochre);font-weight:550;line-height:1.4}
+.concept-article-page .mobile-toc a.concept-link:hover{background:#f1e1c9;border-color:#d2b68f}
