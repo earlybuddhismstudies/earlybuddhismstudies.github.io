@@ -340,3 +340,10 @@ body.concept-article-page{--paper:#fffdf8;--ink:#302d27;--muted:#72675b;--line:#
 .concept-article-page .reader-article .research-disclosure>.concept-view>article{border:0;border-left:1px solid #d6bea0;border-right:1px solid #e7dac8;border-radius:20px 12px 12px 20px;background:linear-gradient(90deg,#faf5ec,#fcf9f2)}
 .concept-article-page .reader-article .related-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
 @media(max-width:540px){.concept-article-page .reader-article .lead{font-size:17px}}
+
+.concept-article-page .reader-article #reader-references a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.concept-article-page .reader-article .reader-article-source>article{border:0;background:transparent;padding:0;margin:0;box-shadow:none}
+.concept-article-page .reader-article .legacy-research-description{font-size:14px;line-height:1.6;color:var(--muted);margin-top:18px}
+.concept-article-page .reader-article .original-research>.concept-view{margin:0;max-width:none;min-width:0}
+.concept-article-page .reader-article .original-research>.concept-view>article{padding:20px 22px}
+@media(max-width:540px){.concept-article-page .reader-article .original-research>.concept-view>article{padding:14px 12px}}
