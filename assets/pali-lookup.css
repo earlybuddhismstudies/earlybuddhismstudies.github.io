@@ -1,0 +1,13 @@
+/* Inline, keyboard- and touch-accessible Pāli explanations without changing
+   the typography or selection/translation behaviour of specialist readers. */
+.ebs-pali-word{cursor:help;text-decoration-line:underline;text-decoration-style:dotted;text-decoration-color:var(--ebs-link-dots,#a17a46);text-decoration-thickness:1px;text-underline-offset:3px}
+.ebs-pali-word:hover,.ebs-pali-word[aria-expanded="true"]{background:var(--ebs-selected,#f1e1c9);color:var(--ebs-hover,#704323)}
+.ebs-pali-word:focus-visible{outline:2px solid var(--ebs-focus,#aa763e);outline-offset:2px;border-radius:2px}
+.ebs-word-popup[hidden]{display:none!important}
+.ebs-word-popup{position:fixed;z-index:30000;width:350px;max-width:calc(100vw - 16px);max-height:min(65vh,470px);overflow:auto;box-sizing:border-box;background:var(--ebs-paper,#fffdf8);color:var(--ebs-ink,#302d27);border:1px solid var(--ebs-edge,#cfb99a);border-radius:12px;padding:16px 18px;box-shadow:0 5px 18px #513b2c18;font:14px/1.5 system-ui,sans-serif;text-align:left}
+.ebs-word-popup h2{margin:0 25px 10px 0;font:600 22px/1.25 Georgia,serif;color:var(--ebs-heading,#513b2c);overflow-wrap:anywhere}
+.ebs-word-popup p{margin:5px 0 8px;font:inherit}
+.ebs-word-popup .ebs-lookup-close{float:right;cursor:pointer;border:1px solid var(--ebs-line,#e1d2bd);border-radius:6px;background:var(--ebs-tint,#faf4e9);color:var(--ebs-heading,#513b2c);font:20px/1 system-ui;width:28px;height:28px;padding:0}
+.ebs-word-popup .ebs-lookup-item{padding:8px 0;border-top:1px solid var(--ebs-line,#e1d2bd);overflow-wrap:anywhere}
+.ebs-word-popup .ebs-lookup-meta{font-size:12px;color:var(--ebs-muted,#65594d)}
+.ebs-word-popup .ebs-lookup-links a{display:inline-block;margin:3px 10px 2px 0;color:var(--ebs-ochre,#85512c);text-decoration:underline dotted}

@@ -8,7 +8,7 @@
     const atlas=/^\/(?:buddhas-world|buddha|people|world-[a-z-]+)\.html$/.test(path);
     const thematic=atlas||/^\/(?:thematic-studies|lay-teachings|women-in-early-buddhism|rejected-views|faq)\.html$/.test(path);
     const current=path.startsWith('/study/')||path.startsWith('/concepts')?'concepts':(path.startsWith('/pali/')||path.startsWith('/dhammapada'))?'language':(path.startsWith('/texts/')||path==='/early-buddhist-texts.html')?'texts':thematic?'themes':path==='/research.html'?'research':path==='/project-guide.html'?'guide':path==='/'?'home':'';
-    const items=[['home','/','Home'],['concepts','/concepts.html','Pāli Concepts'],['texts','/early-buddhist-texts.html','Texts'],['language','/pali/','Pāli Language'],['themes','/thematic-studies.html','Thematic Studies'],['research','/research.html','Research'],['guide','/project-guide.html','Project Guide']];
+    const items=[['home','/','Home'],['concepts','/concepts.html','Pāli Concepts'],['texts','/early-buddhist-texts.html','Text Studies'],['language','/pali/','Pāli Language'],['themes','/thematic-studies.html','Thematic Studies'],['research','/research.html','Research'],['guide','/project-guide.html','Project Guide']];
     const nav=document.createElement('nav');nav.className='ebs-global-nav';nav.setAttribute('aria-label','Main site navigation');
     const inner=document.createElement('div');inner.className='ebs-global-inner';
     const links=document.createElement('div');links.className='ebs-global-links';
@@ -26,3 +26,5 @@
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount,{once:true});else mount();
 })();
+/* The common lookup is independent of authentication and of local reader tools. */
+import('/assets/pali-lookup.js?v=1').catch(console.warn);
