@@ -1,12 +1,12 @@
 /* Dhammapada-inspired parallel reading cards */
-#passage .parallel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:start;background:#fffdf8;border:1px solid #e4dac8;border-radius:8px;padding:20px;margin:12px 0;color:#293d34;box-sizing:border-box}#passage .parallel>div{min-width:0;font:23px/1.65 Georgia,serif;overflow-wrap:anywhere}#passage .parallel>div+div{border-left:1px solid #e4dac8;padding-left:12px;color:#49624e;font:21px/1.8 Georgia,serif}#passage .parallel>div:before{display:block;content:'PĀLI';font:600 11px/1.5 system-ui;letter-spacing:.11em;color:#8a693b;margin-bottom:10px}#passage .parallel>div+div:before{content:'EBS · ENGLISH (DRAFT)'}#passage .word{font:inherit;color:inherit;background:transparent;border:0;border-radius:3px;padding:0;text-decoration:none;display:inline;white-space:normal;box-shadow:none}#passage .word:hover,#passage .word:focus-visible{background:#e5e9d8}#passage.pc-hide-pali .parallel>div:first-child,#passage.pc-hide-english .parallel>div+div{visibility:hidden}.pc-reading-controls{display:flex;flex-wrap:wrap;gap:24px;padding:12px 16px;border:1px solid #e4dac8;border-radius:8px;background:#fffdf8;font:14px system-ui}.pc-reading-controls label{display:flex;align-items:center;gap:7px}.pc-reading-controls input{accent-color:#687c5c}body>header .ebs-crumb{display:flex;align-items:center;flex-wrap:wrap;gap:.55em;color:inherit;font:inherit;letter-spacing:inherit;text-transform:none}body>header .ebs-crumb a{color:inherit;background:transparent;text-decoration:none;padding:0;border:0;display:inline}body>header .ebs-crumb a:hover{text-decoration:underline}@media(max-width:680px){#passage .parallel{grid-template-columns:minmax(0,1fr);gap:15px}#passage .parallel>div{font-size:21px}#passage .parallel>div+div{border-left:0;border-top:1px solid #e4dac8;padding:15px 0 0;font-size:18px}}
+#passage .parallel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:start;background:var(--ebs-paper);border:1px solid var(--ebs-line);border-radius:8px;padding:20px;margin:12px 0;color:var(--ebs-heading);box-sizing:border-box}#passage .parallel>div{min-width:0;font:23px/1.65 Georgia,serif;overflow-wrap:anywhere}#passage .parallel>div+div{border-left:1px solid var(--ebs-line);padding-left:12px;color:var(--ebs-ochre);font:21px/1.8 Georgia,serif}#passage .parallel>div:before{display:block;content:'PĀLI';font:600 11px/1.5 system-ui;letter-spacing:.11em;color:var(--ebs-ochre);margin-bottom:10px}#passage .parallel>div+div:before{content:'EBS · ENGLISH (DRAFT)'}#passage .word{font:inherit;color:inherit;background:transparent;border:0;border-radius:3px;padding:0;text-decoration:none;display:inline;white-space:normal;box-shadow:none}#passage .word:hover,#passage .word:focus-visible{background:var(--ebs-soft)}#passage.pc-hide-pali .parallel>div:first-child,#passage.pc-hide-english .parallel>div+div{visibility:hidden}.pc-reading-controls{display:flex;flex-wrap:wrap;gap:24px;padding:12px 16px;border:1px solid var(--ebs-line);border-radius:8px;background:var(--ebs-paper);font:14px system-ui}.pc-reading-controls label{display:flex;align-items:center;gap:7px}.pc-reading-controls input{accent-color:var(--ebs-accent)}body>header .ebs-crumb{display:flex;align-items:center;flex-wrap:wrap;gap:.55em;color:inherit;font:inherit;letter-spacing:inherit;text-transform:none}body>header .ebs-crumb a{color:inherit;background:transparent;text-decoration:none;padding:0;border:0;display:inline}body>header .ebs-crumb a:hover{text-decoration:underline}@media(max-width:680px){#passage .parallel{grid-template-columns:minmax(0,1fr);gap:15px}#passage .parallel>div{font-size:21px}#passage .parallel>div+div{border-left:0;border-top:1px solid var(--ebs-line);padding:15px 0 0;font-size:18px}}
 /* Site-wide masthead typography */
-body>header,body>header.study-masthead{background:#263b32;color:#f5e8cf;border-bottom:3px solid #b68b4d;font:600 12px/1.5 system-ui,sans-serif;letter-spacing:.13em;text-transform:none}
-body>header>nav,body>header>.ebs-crumb{display:flex;align-items:center;flex-wrap:wrap;gap:.55em;font:inherit;letter-spacing:inherit;text-transform:none!important;color:inherit;border-left:3px solid #b68b4d;padding:0 0 0 17px;margin:0;background:transparent}
+body>header,body>header.study-masthead{background:var(--ebs-heading);color:var(--ebs-soft);border-bottom:3px solid var(--ebs-accent);font:600 12px/1.5 system-ui,sans-serif;letter-spacing:.13em;text-transform:none}
+body>header>nav,body>header>.ebs-crumb{display:flex;align-items:center;flex-wrap:wrap;gap:.55em;font:inherit;letter-spacing:inherit;text-transform:none!important;color:inherit;border-left:3px solid var(--ebs-accent);padding:0 0 0 17px;margin:0;background:transparent}
 body>header>nav>a,body>header>.ebs-crumb>a{font:inherit;letter-spacing:inherit;color:inherit;background:transparent;border:0;padding:0;margin:0;display:inline;text-decoration:none!important}
 body>header>nav>a:hover,body>header>.ebs-crumb>a:hover{text-decoration:underline!important}
 
-.pc-vocabulary{margin:24px 0;padding:16px 20px;background:#fffdf8;border:1px solid #e4dac8;border-radius:8px;overflow-x:auto}.pc-vocabulary>summary{cursor:pointer;color:#293d34;font:500 22px/1.5 Georgia,serif}.pc-vocabulary>summary span{float:right;font:13px/2.5 system-ui;color:#526455}.pc-vocabulary:not([open]) .pc-vocab-hide,.pc-vocabulary[open] .pc-vocab-show{display:none}.pc-vocabulary[open]>summary{margin-bottom:12px}.pc-vocabulary .vocab{margin-bottom:0}
+.pc-vocabulary{margin:24px 0;padding:16px 20px;background:var(--ebs-paper);border:1px solid var(--ebs-line);border-radius:8px;overflow-x:auto}.pc-vocabulary>summary{cursor:pointer;color:var(--ebs-heading);font:500 22px/1.5 Georgia,serif}.pc-vocabulary>summary span{float:right;font:13px/2.5 system-ui;color:var(--ebs-muted)}.pc-vocabulary:not([open]) .pc-vocab-hide,.pc-vocabulary[open] .pc-vocab-show{display:none}.pc-vocabulary[open]>summary{margin-bottom:12px}.pc-vocabulary .vocab{margin-bottom:0}
 
 /* Keep vocabulary cells intact; scroll the table horizontally on narrow screens. */
 .pc-vocabulary{min-width:0;max-width:100%;box-sizing:border-box}.pc-vocabulary table.vocab{display:block;width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;table-layout:auto!important}.pc-vocabulary table.vocab th,.pc-vocabulary table.vocab td{white-space:nowrap!important;overflow-wrap:normal!important;word-break:normal!important;width:auto!important;max-width:none!important}.pc-vocabulary table.vocab th:last-child,.pc-vocabulary table.vocab td:last-child{min-width:6.5em}
@@ -14,13 +14,27 @@ body>header>nav>a:hover,body>header>.ebs-crumb>a:hover{text-decoration:underline
 /* Reading toggles: override form-wide input sizing and keep labels intact. */
 .pc-reading-controls{flex-wrap:nowrap;align-items:center;gap:16px;min-width:0;max-width:100%;box-sizing:border-box;overflow-x:auto;-webkit-overflow-scrolling:touch}
 .pc-reading-controls label{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;overflow-wrap:normal;word-break:normal;font:14px/1.3 system-ui,sans-serif;letter-spacing:0;margin:0;min-height:32px}
-.pc-reading-controls input[type="checkbox"]{flex:0 0 20px;width:20px;height:20px;min-width:20px;max-width:20px;padding:0;margin:0;accent-color:#687c5c}
+.pc-reading-controls input[type="checkbox"]{flex:0 0 20px;width:20px;height:20px;min-width:20px;max-width:20px;padding:0;margin:0;accent-color:var(--ebs-accent)}
 @media(max-width:420px){.pc-reading-controls{gap:12px;padding:8px 10px}.pc-reading-controls label{font-size:13px}}
 
 /* One persistent reading toolbar; keeps existing reading layout. */
-.pc-floating-controls{position:sticky;top:0;z-index:20;display:flex;flex-wrap:wrap;gap:8px 16px;overflow:visible;box-shadow:0 3px 10px #293d3412}
+.pc-floating-controls{position:sticky;top:0;z-index:20;display:flex;flex-wrap:wrap;gap:8px 16px;overflow:visible;box-shadow:0 3px 10px #85512c12}
 .pc-floating-controls .pc-translation-label{display:flex;flex-direction:column;align-items:flex-start;flex:1 1 100%;white-space:normal}
-.pc-floating-controls select{font:inherit;width:100%;max-width:100%;padding:8px;background:#fffdf8;color:#293d34;border:1px solid #b9b8ab;border-radius:6px}
-.pc-floating-controls .pc-translation-note{flex:1 1 100%;color:#665f52;line-height:1.35;font:12px/1.4 system-ui}
+.pc-floating-controls select{font:inherit;width:100%;max-width:100%;padding:8px;background:var(--ebs-paper);color:var(--ebs-heading);border:1px solid var(--ebs-control-edge);border-radius:6px}
+.pc-floating-controls .pc-translation-note{flex:1 1 100%;color:var(--ebs-muted);line-height:1.35;font:12px/1.4 system-ui}
 #passage .parallel>div+div[data-translation-label]:before{content:attr(data-translation-label)}
-#passage mark.pc-alignment{background:#f4e3a5;color:#293d34;border-radius:3px}
+#passage mark.pc-alignment{background:#f4e3a5;color:var(--ebs-heading);border-radius:3px}
+
+/* Parallel texts, vocabulary and persistent controls share the paper, subtle
+   gradient and complete visible edges of article panels. */
+#passage .parallel,.pc-reading-controls,.pc-vocabulary{
+ background:var(--ebs-panel);border:1px solid var(--ebs-line);border-left-color:var(--ebs-left-edge);
+ border-right-color:var(--ebs-edge);border-radius:var(--ebs-radius);box-shadow:none;
+}
+#passage .parallel>div+div{color:var(--ebs-heading)}
+#passage .word:is(:hover,:focus-visible){background:var(--ebs-selected)}
+.pc-vocabulary table.vocab{border:1px solid var(--ebs-line);border-left-color:var(--ebs-left-edge);border-right-color:var(--ebs-edge);border-radius:8px;background:var(--ebs-tint-light)}
+.pc-vocabulary table.vocab :is(th,td){border-bottom-color:var(--ebs-line)}
+.pc-vocabulary table.vocab th{background:var(--ebs-soft);color:var(--ebs-heading)}
+.pc-vocabulary table.vocab tbody tr:last-child>*{border-bottom:0}
+#passage mark.pc-alignment{background:#f3dfb9;color:var(--ebs-heading)}

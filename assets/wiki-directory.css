@@ -11,18 +11,18 @@
 .wiki-directory .directory-register h2{font:500 25px/1.3 Georgia,serif;margin:0 0 14px}
 .wiki-directory .directory-search{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 8px;align-items:center}
 .wiki-directory .directory-search label{grid-column:1/-1;font:600 13px/1.4 system-ui;letter-spacing:0;color:var(--forest)}
-.wiki-directory .directory-search input{min-width:0;font:16px/1.4 system-ui;border-color:#cfc3ad;border-radius:6px;padding:10px 12px}
-.wiki-directory button{font:14px/1.35 system-ui;min-height:42px;padding:8px 12px;border:1px solid #d5c9b3;background:var(--surface);border-radius:5px;color:var(--forest);cursor:pointer}
-.wiki-directory button:hover:not(:disabled){background:#eee7d8}
+.wiki-directory .directory-search input{min-width:0;font:16px/1.4 system-ui;border-color:var(--ebs-control-edge);border-radius:6px;padding:10px 12px}
+.wiki-directory button{font:14px/1.35 system-ui;min-height:42px;padding:8px 12px;border:1px solid var(--ebs-edge);background:var(--surface);border-radius:5px;color:var(--forest);cursor:pointer}
+.wiki-directory button:hover:not(:disabled){background:var(--ebs-soft)}
 .wiki-directory button:disabled{opacity:.45;cursor:default}
 .wiki-directory .directory-letters{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 6px}
 .wiki-directory .directory-letters button{min-width:42px}
-.wiki-directory .directory-letters [aria-pressed="true"]{background:#526d47;color:#fff;border-color:#526d47}
+.wiki-directory .directory-letters [aria-pressed="true"]{background:var(--ebs-ochre);color:#fff;border-color:var(--ebs-ochre)}
 .wiki-directory .directory-results{font:13px/1.5 system-ui;color:var(--muted);margin:12px 0}
 .wiki-directory .study-index-grid{display:block;overflow:hidden;border:1px solid var(--line);border-radius:7px;background:var(--surface)}
 .wiki-directory .study-index-grid .study-card{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:center;min-height:0;margin:0;padding:14px 16px;border:0;border-bottom:1px solid var(--line);border-radius:0;color:var(--forest);text-decoration:none;background:transparent}
 .wiki-directory .study-index-grid .study-card:last-child{border-bottom:0}
-.wiki-directory .study-index-grid .study-card:hover,.wiki-directory .study-index-grid .study-card:focus-visible{background:#f0eadc}
+.wiki-directory .study-index-grid .study-card:hover,.wiki-directory .study-index-grid .study-card:focus-visible{background:var(--ebs-soft)}
 .wiki-directory .study-index-grid .study-card-title{font:500 20px/1.3 Georgia,serif;overflow-wrap:anywhere}
 .wiki-directory .study-index-grid .study-card-meta{font:12px/1.4 system-ui;gap:9px;white-space:normal}
 .wiki-directory .study-index-grid .study-card-meta:last-child{grid-column:1/-1;color:var(--muted)}
@@ -33,3 +33,9 @@
 .wiki-directory #directory-empty{color:var(--muted);font:15px/1.5 system-ui;padding:12px 0}
 @media(max-width:600px){.concepts-page.wiki-directory>main{margin:18px auto 0;padding:0 16px 32px}.wiki-directory .directory-intro{margin-bottom:22px}.wiki-directory .directory-intro p{font-size:16px}.wiki-directory .directory-home{margin-bottom:10px}.wiki-directory .study-index-grid .study-card{padding:12px 13px;gap:4px 10px}.wiki-directory .study-index-grid .study-card-title{font-size:19px}.wiki-directory .directory-letters button{min-height:40px;min-width:40px;padding:8px 10px}}
 .wiki-directory .directory-results:empty{display:none}
+
+body.wiki-directory:not(.concept-article-page) .directory-intro p{font-family:var(--ebs-sans)}
+body.wiki-directory:not(.concept-article-page) .study-index-grid{background:var(--ebs-rail);border:1px solid var(--ebs-line);border-left-color:var(--ebs-left-edge);border-right-color:var(--ebs-edge);border-radius:var(--ebs-radius)}
+body.wiki-directory:not(.concept-article-page) .study-index-grid .study-card{border:0;border-bottom:1px solid var(--ebs-line);border-radius:0;background:transparent;color:var(--ebs-ochre)}
+body.wiki-directory:not(.concept-article-page) .study-index-grid .study-card:hover{background:var(--ebs-soft)}
+body.wiki-directory:not(.concept-article-page) .study-index-grid .study-card:last-child{border-bottom:0}
