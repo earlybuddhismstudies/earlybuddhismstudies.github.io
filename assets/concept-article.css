@@ -148,3 +148,195 @@ html:has(body.concept-article-page>div>a[href="/dhammapada-vocabulary.html#accou
 .concept-article-page .mobile-toc .label{font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
 .concept-article-page .mobile-toc a.concept-link{display:flex;justify-content:space-between;align-items:center;padding:7px 10px;margin:0;border:1px solid #e9dcc9;background:#f9f1e4;border-radius:4px;text-decoration:none;color:var(--ochre);font-weight:550;line-height:1.4}
 .concept-article-page .mobile-toc a.concept-link:hover{background:#f1e1c9;border-color:#d2b68f}
+
+/* Approved organic article design: understated warm gradients and hairline edges. */
+body.concept-article-page{--paper:#fffdf8;--ink:#302d27;--muted:#72675b;--line:#e7dac8;--ochre:#85512c}
+.concept-article-page .sidebar .toc{border-left:1px solid #dbccb7;padding-left:12px}
+.concept-article-page .sidebar .toc li{margin-bottom:10px}
+.concept-article-page .sidebar .toc a{color:#68584a;line-height:1.45}
+.concept-article-page .sidebar .toc a:hover{color:#85512c;text-decoration:none;background:#f8efe2}
+.concept-article-page .sidebar .other,.concept-article-page .mobile-toc .other{margin-top:22px;padding-top:15px;border-top:1px solid #e6d8c5}
+.concept-article-page .sidebar .other .label,.concept-article-page .mobile-toc .other .label{margin-bottom:6px}
+.concept-article-page .concept-nav{gap:0}
+.concept-article-page .sidebar .other a.concept-link,.concept-article-page .mobile-toc a.concept-link{
+  display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:7px;
+  min-height:36px;margin:0;padding:7px 3px 7px 4px;border:0;border-bottom:1px solid #eee5d9;
+  border-radius:0;background:transparent;color:#85512c;line-height:1.4;font-weight:550;
+  text-decoration:none;transition:background-color .15s,color .15s
+}
+.concept-article-page .sidebar .other a.concept-link:last-child,.concept-article-page .mobile-toc a.concept-link:last-child{border-bottom:0}
+.concept-article-page .sidebar .other a.concept-link:hover,.concept-article-page .mobile-toc a.concept-link:hover{background:#f8f0e4;color:#704323;border-color:#e4d7c5}
+.concept-article-page .link-chevron{font-size:18px;color:#b0926a}
+.concept-article-page .evidence-rail{
+ border:0;border-left:1px solid #d6bea0;border-radius:30px 0 0 28px;
+ background:linear-gradient(90deg,#faf5ec 0%,#fdfaf4 32%,#fffdf8 95%);
+ box-shadow:none;scrollbar-color:#dfceba transparent;
+}
+.concept-article-page .evidence-header{
+ position:relative;background:transparent;padding:19px 16px 13px;
+ border:0;border-bottom:1px solid #e5d7c4;margin:0 0 0 0;
+}
+.concept-article-page .evidence-kicker{margin-bottom:8px;letter-spacing:.95px;color:#876647}
+.concept-article-page .evidence-header h2{color:#85512c;margin-bottom:7px}
+.concept-article-page .evidence-number{font-size:40px}
+.concept-article-page .evidence-caption{color:#796653;font-size:12px}
+.concept-article-page .evidence-button,.concept-article-page .research .button{
+ border:1px solid #cfb08b;border-radius:999px;background:#faf1e3;color:#85512c;
+ padding:8px 11px;font-weight:600;text-decoration:none;transition:background-color .15s,border-color .15s;
+}
+.concept-article-page .evidence-button:hover,.concept-article-page .research .button:hover{background:#f2e3cc;color:#704323;border-color:#b08a5b}
+.concept-article-page .synthesis-link{margin:10px 0 0;color:#85512c}
+.concept-article-page .synthesis-link:hover{background:#f8f0e4;text-decoration:none}
+.concept-article-page .evidence-status{color:#7c6a55;margin-top:9px}
+.concept-article-page .evidence-rail nav.rail-desktop{padding:0 16px 13px}
+.concept-article-page .evidence-group{border-bottom:1px solid #eadfce;padding:10px 0 8px}
+.concept-article-page .evidence-group h3{font-weight:650;color:#887056;letter-spacing:.75px}
+.concept-article-page .evidence-group li a{border-radius:0;color:#74563d;padding:4px 2px}
+.concept-article-page .evidence-group li a:hover{background:#f7eddd;text-decoration:none;color:#704323}
+.concept-article-page .entry-count{color:#84705d;font-weight:500}
+.concept-article-page .evidence-group:last-child{border-bottom:0}
+.concept-article-page #research .research{
+ background:linear-gradient(90deg,#faf3e7 0%,#fffdf8 92%);border:0;border-left:1px solid #d6bea0;
+ border-radius:22px 0 0 22px;padding:21px 24px;
+}
+.concept-article-page .research-links{gap:4px 16px;margin-top:15px}
+.concept-article-page .research-links a{background:transparent;border:0;border-bottom:1px solid #dcceb9;border-radius:0;padding:5px 0;color:#85512c}
+.concept-article-page .research-links a:after{content:"›";margin-left:6px;color:#b0926a}
+.concept-article-page .research-links a:hover{background:#f8f0e4;border-color:#b08a5b}
+.concept-article-page .related-grid{gap:11px}
+.concept-article-page .related-tile{
+ display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px;align-items:center;
+ background:transparent;border:0;border-bottom:1px solid #e4d6c2;border-radius:0;
+ min-height:58px;padding:10px 2px 10px 4px;transition:background-color .15s
+}
+.concept-article-page .related-tile strong{font-size:14px}
+.concept-article-page .related-tile:hover{background:#faf2e5;border-color:#cdb18d}
+.concept-article-page .inline-concept{background:transparent;border-radius:0;border-bottom:1px solid #e2ceb1;padding:1px 1px}
+.concept-article-page .inline-concept:hover{background:#faf1e4}
+.concept-article-page #references a{text-decoration:underline}
+.concept-article-page .mobile-toc{border-radius:15px 0 0 15px;border:0;border-left:1px solid #d6bea0;background:#fcf8f1}
+@media(max-width:1190px){.concept-article-page .evidence-header{padding-left:13px;padding-right:13px}.concept-article-page .evidence-rail nav.rail-desktop{padding-left:13px;padding-right:13px}}
+@media(max-width:760px){.concept-article-page .evidence-rail,.concept-article-page:has(>div>a[href="/dhammapada-vocabulary.html#accountpanel"]) .evidence-rail{border-radius:24px 0 0 24px;margin-bottom:24px;background:linear-gradient(90deg,#faf5ec,#fffdf8)}.concept-article-page .evidence-header{padding:16px 15px 12px}.concept-article-page .evidence-number{font-size:34px}.concept-article-page .rail-mobile{padding:10px 15px}.concept-article-page .evidence-group h3{font-size:10px}.concept-article-page .related-grid{grid-template-columns:1fr}.concept-article-page .related-tile{min-height:49px}.concept-article-page #research .research{padding:17px 16px}}
+@media(prefers-reduced-motion:reduce){.concept-article-page *{transition:none!important}}
+
+
+/* Apply the open-edge visual language to the article itself. */
+.concept-article-page .sequence{
+ border:0;border-left:1px solid #d6bea0;border-radius:24px 0 0 24px;
+ background:linear-gradient(90deg,#faf4e8 0%,#fdf9f2 36%,#fffdf8 94%);
+ padding:19px 22px;gap:22px;
+}
+.concept-article-page .topics li{border-bottom:1px solid #e9dfd0;padding:7px 0}
+.concept-article-page .topics li:last-child{border:0}
+.concept-article-page .stages{border-left-color:#e3d4bf;gap:7px}
+.concept-article-page .stage{
+ border:0;border-left:1px solid #d9c1a0;border-radius:14px 0 0 14px;
+ background:linear-gradient(90deg,#f6ecdc 0%,#fcf8f0 65%,#fffdf8 100%);
+ padding:9px 12px;
+}
+.concept-article-page .stage.final{color:#754925;border-left:2px solid #ad8151;background:linear-gradient(90deg,#eddcc4 0%,#f8efe2 62%,#fffdf8 100%)}
+.concept-article-page .stage.final strong{color:#754925}
+.concept-article-page .stage.final small{color:#79583e}
+.concept-article-page .arrow{color:#ad8b63;font-size:15px}
+.concept-article-page blockquote{
+ border:0;border-left:1px solid #b18b57;border-radius:20px 0 0 20px;
+ background:linear-gradient(90deg,#f6ecdc 0%,#fcf8f0 62%,#fffdf8 100%);
+ padding:15px 22px 15px 20px
+}
+.concept-article-page .comparison{
+ border:0;border-collapse:separate;border-spacing:0;table-layout:fixed;
+ background:transparent;border-top:0;border-bottom:1px solid #d7c3a7;
+}
+.concept-article-page .comparison th,.concept-article-page .comparison td{
+ border:0;border-bottom:1px solid #e5d9c9;background:transparent;
+ padding:12px 12px;vertical-align:top;
+}
+.concept-article-page .comparison thead{
+ background:linear-gradient(90deg,#f3e4ce,#fbf5eb 66%,#fffdf8);
+}
+.concept-article-page .comparison thead th{font-weight:650;color:#674b31;border-bottom:1px solid #d8c0a1}
+.concept-article-page .comparison thead th:first-child{border-top-left-radius:13px}
+.concept-article-page .comparison tbody th{
+ font-size:13px;line-height:1.45;color:#78573c;font-weight:600;
+ background:linear-gradient(90deg,#faf4e9 0%,#fffdf8 95%)
+}
+.concept-article-page .comparison tbody tr:last-child th,.concept-article-page .comparison tbody tr:last-child td{border-bottom:0}
+.concept-article-page .note{
+ border:0;border-left:1px solid #cdb594;border-radius:13px 0 0 13px;
+ background:linear-gradient(90deg,#faf4e9 0%,#fffdf8 94%);padding:10px 15px
+}
+.concept-article-page .research-disclosure{
+ border:0;border-left:1px solid #d6bea0;border-radius:19px 0 0 19px;
+ background:linear-gradient(90deg,#faf5ec 0%,#fffdf8 96%);padding:0 18px
+}
+.concept-article-page .research-disclosure>summary{padding:13px 0}
+.concept-article-page .research-disclosure[open]>summary{border-bottom:1px solid #e3d4bf}
+.concept-article-page .research-disclosure .research-note,.concept-article-page .research-disclosure .review-note{
+ border:0;border-left:1px solid #b18b57;border-radius:15px 0 0 15px;
+ background:linear-gradient(90deg,#f7eddf 0%,#fffdf8 95%);padding:12px 16px
+}
+@media(max-width:540px){
+ .concept-article-page .sequence{padding:15px 14px;gap:10px}
+ .concept-article-page .stages{border-left:0;border-top:1px solid #e3d4bf;padding:13px 0 0}
+ .concept-article-page .comparison th,.concept-article-page .comparison td{padding:9px 6px;font-size:12px;overflow-wrap:break-word}
+ .concept-article-page blockquote{padding:12px 14px}
+ .concept-article-page .research-disclosure{padding:0 12px}
+}
+
+
+/* Softly closed article surfaces: retain the organic fade, but not into the paper itself.
+   The intentionally open evidence rail is unchanged. */
+.concept-article-page .article-flow .sequence{
+ border-right:1px solid #e7dac8;border-top-right-radius:13px;border-bottom-right-radius:13px;
+ background:linear-gradient(90deg,#faf4e8 0%,#fdf9f2 36%,#fcf8f0 100%);
+}
+.concept-article-page .article-flow .stage{
+ border-right:1px solid #ecdfcd;border-top-right-radius:10px;border-bottom-right-radius:10px;
+ background:linear-gradient(90deg,#f6ecdc 0%,#fcf8f0 65%,#faf5eb 100%);
+}
+.concept-article-page .article-flow .stage.final{background:linear-gradient(90deg,#eddcc4 0%,#f8efe2 62%,#f9f3e7 100%)}
+.concept-article-page .article-flow blockquote{
+ border-right:1px solid #e7dac8;border-top-right-radius:13px;border-bottom-right-radius:13px;
+ background:linear-gradient(90deg,#f6ecdc 0%,#fcf8f0 62%,#fcf8f0 100%);
+}
+.concept-article-page .article-flow .comparison{
+ border-left:1px solid #d6bea0;border-right:1px solid #e3d4bf;
+ border-bottom:1px solid #d7c3a7;border-radius:15px 12px 12px 15px;
+ background:#fdfaf4;background-clip:padding-box;
+}
+.concept-article-page .comparison thead{background:transparent}
+.concept-article-page .comparison thead tr{
+ background:linear-gradient(90deg,#f3e4ce,#fbf5eb 66%,#f9f3e8)
+}
+.concept-article-page .comparison thead th:last-child{border-top-right-radius:12px}
+.concept-article-page .comparison tbody th{background:linear-gradient(90deg,#faf4e9 0%,#fdfaf4 100%)}
+.concept-article-page .comparison tbody tr:last-child th:first-child{border-bottom-left-radius:15px}
+.concept-article-page .comparison tbody tr:last-child td:last-child{border-bottom-right-radius:12px}
+.concept-article-page .article-flow .note{
+ border-right:1px solid #d7c3a7;border-top-right-radius:10px;border-bottom-right-radius:10px;
+ background:linear-gradient(90deg,#f9f0e3 0%,#fbf5ec 100%);
+}
+.concept-article-page #research .research{
+ border-right:1px solid #e7dac8;border-top-right-radius:13px;border-bottom-right-radius:13px;
+ background:linear-gradient(90deg,#faf3e7 0%,#fcf8f0 100%);
+}
+.concept-article-page .article-flow .research-disclosure{
+ border-right:1px solid #e7dac8;border-top-right-radius:12px;border-bottom-right-radius:12px;
+ background:linear-gradient(90deg,#faf5ec 0%,#fcf9f2 100%);
+}
+.concept-article-page .research-disclosure .research-note,.concept-article-page .research-disclosure .review-note{
+ border-right:1px solid #e9ddcc;border-top-right-radius:10px;border-bottom-right-radius:10px;
+ background:linear-gradient(90deg,#f7eddf 0%,#fcf8f0 100%);
+}
+
+
+/* Reader-oriented, source-linked concept articles. */
+.concept-article-page .reader-article .lead{font-size:18px;line-height:1.68}
+.concept-article-page .reader-article article>section:first-child{margin-top:0}
+.concept-article-page .reader-article #references li{overflow-wrap:anywhere}
+.concept-article-page .reader-article .reader-scope{font-size:14px;color:var(--muted);line-height:1.55}
+.concept-article-page .reader-article .research-disclosure>.concept-view{max-width:none;min-width:0}
+.concept-article-page .reader-article .research-disclosure>.concept-view>section{margin-top:24px}
+.concept-article-page .reader-article .research-disclosure>.concept-view>article{border:0;border-left:1px solid #d6bea0;border-right:1px solid #e7dac8;border-radius:20px 12px 12px 20px;background:linear-gradient(90deg,#faf5ec,#fcf9f2)}
+.concept-article-page .reader-article .related-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
+@media(max-width:540px){.concept-article-page .reader-article .lead{font-size:17px}}
