@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Project Guide — Early Buddhism Studies</title>
 <meta name="description" content="The purpose, scope, research method and study resources of Early Buddhism Studies: a guide to exploring the early Buddhist discourses.">
-<link rel="stylesheet" href="/assets/style.css?v=editorial-1">
+<link rel="stylesheet" href="/assets/style.css?v=editorial-2">
 <style>
 /* Project guide uses the shared editorial design tokens. */
 .guide-page{--paper:var(--ebs-paper);--ink:var(--ebs-ink);--muted:var(--ebs-muted);--ochre:var(--ebs-ochre);--line:var(--ebs-line);--soft:var(--ebs-soft);--accent:var(--ebs-accent);--surface:var(--ebs-paper);--heading:var(--ebs-heading);background:var(--paper);color:var(--ink)}
@@ -35,9 +35,9 @@
 .guide-note{padding:20px 22px}
 .guide-shell a{text-decoration:none;color:var(--ochre);text-underline-offset:0}
 .guide-shell a:focus-visible,.guide-page>header a:focus-visible{outline:2px solid var(--ochre);outline-offset:3px}
-/* In-text links use the same subtle highlight as inline concepts. */
-.guide-shell a.guide-inline{font-weight:600;border-radius:3px;background:var(--soft);padding:1px 4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.guide-shell a.guide-inline:hover{background:#f1e0c6;color:#704323}
+/* Readable inline links: a subtle dotted baseline without a filled badge. */
+.guide-shell a.guide-inline{font-weight:500;background:none;border:0;padding:0;text-decoration:underline dotted var(--ebs-link-dots,#b18b57);text-decoration-thickness:1px;text-underline-offset:3px}
+.guide-shell a.guide-inline:hover{background:none;color:#704323;text-decoration-color:var(--ochre)}
 .guide-inline .guide-chevron{display:inline;font-size:.84em;line-height:1;white-space:nowrap;font-weight:400}
 .guide-chevron{flex:none;font:400 20px/1 Georgia,serif;color:#956a3b}
 .guide-nav a{display:inline-flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 11px;min-height:24px;border-radius:4px;border:1px solid #e9dcc9;background:#f9f1e4;font-weight:550;line-height:1.4}
@@ -58,7 +58,7 @@
 <div class="guide-label">About the project · How to use the site</div>
 <h1 id="guide-title">Project Guide</h1>
 <p class="lead">Early Buddhism Studies (EBS) is an ongoing, AI-developed study project dedicated to exploring the Buddha’s teaching through the early Buddhist texts. It brings textual research, comparative study and Pāli language learning together, with the aim of making the early discourses easier to investigate and understand for oneself.</p>
-<p class="guide-meta">A living description of the project · Last updated: 12 December 2026 · <a class="guide-inline" href="/about.html">About the founder &amp; contact&nbsp;<span class="guide-chevron" aria-hidden="true">›</span></a></p>
+<p class="guide-meta">A living description of the project · Last updated: 12 December 2026 · <a class="guide-inline" href="/about.html">About the founder &amp; contact</a></p>
 <nav class="guide-nav" aria-label="On this page">
 <a href="#purpose"><span>Purpose</span><span class="guide-chevron" aria-hidden="true">›</span></a><a href="#scope"><span>Scope</span><span class="guide-chevron" aria-hidden="true">›</span></a><a href="#concepts"><span>Pāli Concept Studies</span><span class="guide-chevron" aria-hidden="true">›</span></a><a href="#language"><span>Pāli Language</span><span class="guide-chevron" aria-hidden="true">›</span></a><a href="#method"><span>Research method</span><span class="guide-chevron" aria-hidden="true">›</span></a><a href="#navigation"><span>Where to start</span><span class="guide-chevron" aria-hidden="true">›</span></a><a href="#ai"><span>AI &amp; project status</span><span class="guide-chevron" aria-hidden="true">›</span></a>
 </nav>
@@ -87,12 +87,12 @@
 </ul></div>
 </div>
 <p>This boundary is methodological, not a judgement about the value of later traditions. Later material may be identified as a historical contrast when it is relevant and can be accurately sourced; it is not used to settle what an early discourse means. Nor is every passage accepted as equally early simply because it belongs to a canonical collection. Coverage and questions of dating are addressed case by case.</p>
-<p>See the <a class="guide-inline" href="/early-buddhist-texts.html">Early Buddhist Texts&nbsp;<span class="guide-chevron" aria-hidden="true">›</span></a> directory for the collections included and their present coverage.</p>
+<p>See the <a class="guide-inline" href="/early-buddhist-texts.html">Early Buddhist Texts</a> directory for the collections included and their present coverage.</p>
 </section>
 <section class="guide-section" id="concepts">
 <div class="guide-label">The central research area</div>
 <h2>Pāli Concept Studies</h2>
-<p><a class="guide-inline" href="/concepts.html">Pāli Concept Studies&nbsp;<span class="guide-chevron" aria-hidden="true">›</span></a> is the heart of EBS. Rather than beginning with a fixed definition supplied by a dictionary or a later doctrinal system, each study investigates a concept through its actual use in the early sources. It asks what a term means in different contexts, what its recurring formulations reveal, and how its meanings and functions relate to other aspects of the teaching.</p>
+<p><a class="guide-inline" href="/concepts.html">Pāli Concept Studies</a> is the heart of EBS. Rather than beginning with a fixed definition supplied by a dictionary or a later doctrinal system, each study investigates a concept through its actual use in the early sources. It asks what a term means in different contexts, what its recurring formulations reveal, and how its meanings and functions relate to other aspects of the teaching.</p>
 <h3>How to use a concept study</h3>
 <ol>
 <li><strong>Find a term.</strong> Open the concept index and search for a Pāli term or use the alphabetical filter. Each concept is linked to its own study.</li>
@@ -103,21 +103,21 @@
 </ol>
 <div class="guide-example">
 <h3>Try a concept</h3>
-<p><a class="guide-inline" href="/study/anupubbikatha/index.html">Anupubbikathā&nbsp;<span class="guide-chevron" aria-hidden="true">›</span></a> is the editorial reference for the concept article layout: read the accessible, source-linked article or use its research panel to open its full revised synthesis, its <a class="guide-inline" href="/study/anupubbikatha/contents.html">complete contents&nbsp;<span class="guide-chevron" aria-hidden="true">›</span></a>, its separate <a class="guide-inline" href="/study/anupubbikatha/an.html">Aṅguttara Nikāya register&nbsp;<span class="guide-chevron" aria-hidden="true">›</span></a> or the comparative sections. <a class="guide-inline" href="/study/anussati/index.html">Anussati&nbsp;<span class="guide-chevron" aria-hidden="true">›</span></a> illustrates a more compact study in which the overview, register and findings are gathered on one page.</p>
+<p><a class="guide-inline" href="/study/anupubbikatha/index.html">Anupubbikathā</a> is the editorial reference for the concept article layout: read the accessible, source-linked article or use its research panel to open its full revised synthesis, its <a class="guide-inline" href="/study/anupubbikatha/contents.html">complete contents</a>, its separate <a class="guide-inline" href="/study/anupubbikatha/an.html">Aṅguttara Nikāya register</a> or the comparative sections. <a class="guide-inline" href="/study/anussati/index.html">Anussati</a> illustrates a more compact study in which the overview, register and findings are gathered on one page.</p>
 <p>A register is a research aid, not necessarily a complete concordance. The number of entries and the maturity of the review vary across concepts; absence from a register is not proof that a word is absent from the early texts.</p>
 </div>
-<p><a class="guide-inline" href="/concepts.html">Explore the concept index&nbsp;<span class="guide-chevron" aria-hidden="true">›</span></a> · <a class="guide-inline" href="/study/source-context-audit.html">Read about source-context review&nbsp;<span class="guide-chevron" aria-hidden="true">›</span></a></p>
+<p><a class="guide-inline" href="/concepts.html">Explore the concept index</a> · <a class="guide-inline" href="/study/source-context-audit.html">Read about source-context review</a></p>
 </section>
 <section class="guide-section" id="language">
 <div class="guide-label">An integrated part of the project</div>
 <h2>Pāli Language</h2>
 <p>Language learning is not a separate undertaking added to the research: it supports the ability to investigate the texts directly. Studying vocabulary, grammar and familiar formulations can help readers see the choices that translations necessarily make and examine the wording behind a proposed interpretation.</p>
 <ul>
-<li><a class="guide-inline" href="/pali/alphabet.html"><strong>Alphabet &amp; pronunciation</strong>&nbsp;<span class="guide-chevron" aria-hidden="true">›</span></a> — a starting point for reading Pāli in Roman script, including diacritics and pronunciation conventions.</li>
-<li><a class="guide-inline" href="/pali/vocabulary/"><strong>Vocabulary flashcards</strong>&nbsp;<span class="guide-chevron" aria-hidden="true">›</span></a> — practise high-frequency headwords from the four main Nikāyas.</li>
-<li><a class="guide-inline" href="/pali/inflections/"><strong>Inflection practice</strong>&nbsp;<span class="guide-chevron" aria-hidden="true">›</span></a> — develop familiarity with forms of words, declensions and conjugations.</li>
-<li><a class="guide-inline" href="/pali/pericopes/"><strong>Pāli Pericopes</strong>&nbsp;<span class="guide-chevron" aria-hidden="true">›</span></a> — study recurring passages, arranged by theme or estimated frequency, with original Pāli, translations and contextual vocabulary analysis. This connects language practice to formulations encountered repeatedly in the discourses.</li>
-<li><a class="guide-inline" href="/dhammapada.html"><strong>Dhammapada</strong>&nbsp;<span class="guide-chevron" aria-hidden="true">›</span></a> — study individual verses, their vocabulary, grammar and translations, or practise memorising them. Comparative verse research is also in progress.</li>
+<li><a class="guide-inline" href="/pali/alphabet.html"><strong>Alphabet &amp; pronunciation</strong></a> — a starting point for reading Pāli in Roman script, including diacritics and pronunciation conventions.</li>
+<li><a class="guide-inline" href="/pali/vocabulary/"><strong>Vocabulary flashcards</strong></a> — practise high-frequency headwords from the four main Nikāyas.</li>
+<li><a class="guide-inline" href="/pali/inflections/"><strong>Inflection practice</strong></a> — develop familiarity with forms of words, declensions and conjugations.</li>
+<li><a class="guide-inline" href="/pali/pericopes/"><strong>Pāli Pericopes</strong></a> — study recurring passages, arranged by theme or estimated frequency, with original Pāli, translations and contextual vocabulary analysis. This connects language practice to formulations encountered repeatedly in the discourses.</li>
+<li><a class="guide-inline" href="/dhammapada.html"><strong>Dhammapada</strong></a> — study individual verses, their vocabulary, grammar and translations, or practise memorising them. Comparative verse research is also in progress.</li>
 </ul>
 <p>Where the reading tools provide word-level annotations, use them to connect forms in the text to their meanings and grammatical roles. These annotations are learning aids, not infallible definitions. Some analyses and translations remain uncertain or await independent verification.</p>
 </section>
@@ -131,12 +131,12 @@
 <li>Distinguish direct textual evidence, translation and philological analysis from a tentative interpretation or a historical reconstruction. Make the basis of a conclusion traceable to the sources.</li>
 <li>Test hypotheses against counterevidence and revise findings when warranted; identify material that is unverified, inaccessible, selectively reviewed or still to be studied.</li>
 </ul>
-<p><a class="guide-inline" href="/research.html">Research Findings&nbsp;<span class="guide-chevron" aria-hidden="true">›</span></a> brings together the project’s working theses, supporting passages, constraints and assessments. These are interpretations under investigation, not a definitive reconstruction of the Buddha’s teaching. The <a class="guide-inline" href="/study/source-context-audit.html">source-context audit&nbsp;<span class="guide-chevron" aria-hidden="true">›</span></a> records the scope of particular reviews and distinguishes full-discourse readings from screening and excerpt checks.</p>
-<p>EBS aims to complement, rather than duplicate, established resources. For example, <a class="guide-inline" href="https://suttacentral.net/">SuttaCentral&nbsp;<span class="guide-chevron" aria-hidden="true">↗</span></a> provides primary texts, translations and parallel information, while the <a class="guide-inline" href="https://digitalpalidictionary.github.io/">Digital Pāḷi Dictionary&nbsp;<span class="guide-chevron" aria-hidden="true">↗</span></a> is a valuable linguistic resource. Links and attributions enable readers to consult the underlying material; the project's distinctive aim is to connect concept investigation, critical comparison and language learning.</p>
+<p><a class="guide-inline" href="/research.html">Research Findings</a> brings together the project’s working theses, supporting passages, constraints and assessments. These are interpretations under investigation, not a definitive reconstruction of the Buddha’s teaching. The <a class="guide-inline" href="/study/source-context-audit.html">source-context audit</a> records the scope of particular reviews and distinguishes full-discourse readings from screening and excerpt checks.</p>
+<p>EBS aims to complement, rather than duplicate, established resources. For example, <a class="guide-inline" href="https://suttacentral.net/">SuttaCentral</a> provides primary texts, translations and parallel information, while the <a class="guide-inline" href="https://digitalpalidictionary.github.io/">Digital Pāḷi Dictionary</a> is a valuable linguistic resource. Links and attributions enable readers to consult the underlying material; the project's distinctive aim is to connect concept investigation, critical comparison and language learning.</p>
 </section>
 <section class="guide-section" id="navigation">
 <h2>Where to start and how to navigate</h2>
-<p>All main areas are accessible from the <a class="guide-inline" href="/">home page&nbsp;<span class="guide-chevron" aria-hidden="true">›</span></a>. On inner pages, use the breadcrumb at the top to return to a parent section or the home page. Longer concept studies have local navigation or contents lists for their research sections.</p>
+<p>All main areas are accessible from the <a class="guide-inline" href="/">home page</a>. On inner pages, use the breadcrumb at the top to return to a parent section or the home page. Longer concept studies have local navigation or contents lists for their research sections.</p>
 <ul class="guide-map">
 <li><a href="/concepts.html"><span class="guide-map-title"><span>Pāli Concept Studies</span><span class="guide-chevron" aria-hidden="true">›</span></span><span class="guide-map-desc">Investigate a particular term, read its synthesis and trace the evidence across the collections.</span></a></li>
 <li><a href="/pali/index.html"><span class="guide-map-title"><span>Pāli Language</span><span class="guide-chevron" aria-hidden="true">›</span></span><span class="guide-map-desc">Learn Pāli progressively or study recurring passages in the original language.</span></a></li>
@@ -154,10 +154,10 @@
 <h2>An AI-developed, ongoing project</h2>
 <div class="guide-note"><p>Early Buddhism Studies is developed with artificial intelligence, guided by the founder’s questions, interests and research hypotheses. AI contributes to the website itself, its textual investigations, comparisons, language annotations and written syntheses.</p><p>AI can misread context, overlook relevant texts, mistranslate passages or generate incorrect references and interpretations. Much of the material has not been independently reviewed by a qualified human specialist. EBS is therefore neither a peer-reviewed scholarly edition nor an authoritative teaching resource. Readers are encouraged to verify references and consult the original texts.</p></div>
 <p>The project will grow gradually, prioritising the depth and reliability of the concept studies, expanding comparative coverage and connecting language learning more closely to the textual evidence. Studies are at different stages of development. Earlier conclusions may be corrected or withdrawn, and new research questions may change the way material is organised. This guide will be revised as the project’s scope, method and navigational structure evolve.</p>
-<p>If you notice an error, have a question or would like to offer feedback, please use the contact details on the <a class="guide-inline" href="/about.html">About page&nbsp;<span class="guide-chevron" aria-hidden="true">›</span></a>.</p>
+<p>If you notice an error, have a question or would like to offer feedback, please use the contact details on the <a class="guide-inline" href="/about.html">About page</a>.</p>
 </section>
 </div>
-<footer class="home-footer guide-footer"><p><a class="guide-inline" href="/">Home&nbsp;<span class="guide-chevron" aria-hidden="true">›</span></a> &nbsp; · &nbsp; <a class="guide-inline" href="/about.html">About Early Buddhism Studies&nbsp;<span class="guide-chevron" aria-hidden="true">›</span></a></p>EARLY BUDDHISM STUDIES &nbsp; · &nbsp; TEXTUAL STUDY AND RESEARCH</footer>
+<footer class="home-footer guide-footer"><p><a class="guide-inline" href="/">Home</a> &nbsp; · &nbsp; <a class="guide-inline" href="/about.html">About Early Buddhism Studies</a></p>EARLY BUDDHISM STUDIES &nbsp; · &nbsp; TEXTUAL STUDY AND RESEARCH</footer>
 </div>
 <script src="/assets/site-breadcrumb.js"></script>
 </body>

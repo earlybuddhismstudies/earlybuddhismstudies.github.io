@@ -27,4 +27,23 @@
   --ebs-radius: 16px 12px 12px 16px;
   --ebs-small-radius: 8px;
   --ebs-focus: #aa763e;
+  --ebs-link-dots: #b18b57;
 }
+
+/* Links in running text: no filled background or extra box. Navigation keeps
+   its own treatment; bibliographical and primary-source lists remain solid. */
+a {
+  text-decoration-style: dotted;
+  text-decoration-color: var(--ebs-link-dots);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+a:hover { text-decoration-color: var(--ebs-ochre); }
+:is(#references, #reader-references, #bibliography, .references, .reference-list, .bibliography,
+    .research-bibliography, .faq-sources, .world-sources, .entry-sources, .w-sources, .sources,
+    .source-links, .research-quotation figcaption) a {
+  text-decoration-line: underline;
+  text-decoration-style: solid;
+  text-decoration-color: currentColor;
+}
+sup a { text-decoration-style: solid; text-decoration-color: currentColor; }
