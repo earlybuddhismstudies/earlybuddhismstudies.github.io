@@ -11,7 +11,7 @@
 <style>
 
 /* Botanical design proposal only — the production article and its research are untouched. */
-body.concept-article-page.botanical-preview{--paper:#fffdf8;--ink:#302d27;--muted:#72675b;--line:#e7dac8;--ochre:#85512c;--leaf:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2020%2020%22%20fill%3D%22none%22%20stroke%3D%22%23b48c5c%22%20stroke-width%3D%221.15%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M3.1%2016.5C3.9%208.6%208.7%204.5%2017%203.8c-.7%208-5.4%2012.1-13.9%2012.7Z%22%2F%3E%3Cpath%20d%3D%22M3%2017.5%2013.4%207.1%22%2F%3E%3C%2Fsvg%3E");--sprig:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2066%2042%22%20stroke%3D%22%23b89a73%22%20stroke-width%3D%221.05%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%2040C10%2024%2021%2015%2042%208%22%20fill%3D%22none%22%2F%3E%3Cpath%20d%3D%22M13%2026C4%2021%206%2010%2012%205c7%207%209%2014%201%2021Z%22%20fill%3D%22%23f1e4cf%22%2F%3E%3Cpath%20d%3D%22M24%2017C22%207%2029%202%2036%202c0%208-4%2014-12%2015Z%22%20fill%3D%22%23f6ecdc%22%2F%3E%3Cpath%20d%3D%22M33%2012c8-10%2019-10%2027-4-6%207-18%2011-27%204Z%22%20fill%3D%22%23f0dfc8%22%2F%3E%3Cpath%20d%3D%22M14%2026%2012%2011M24%2017%2032%206M34%2012%2054%208%22%20fill%3D%22none%22%2F%3E%3C%2Fsvg%3E")}
+body.concept-article-page.botanical-preview{--paper:#fffdf8;--ink:#302d27;--muted:#72675b;--line:#e7dac8;--ochre:#85512c;--leaf:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2020%2020%22%20fill%3D%22none%22%20stroke%3D%22%23b48c5c%22%20stroke-width%3D%221.15%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M3.1%2016.5C3.9%208.6%208.7%204.5%2017%203.8c-.7%208-5.4%2012.1-13.9%2012.7Z%22%2F%3E%3Cpath%20d%3D%22M3%2017.5%2013.4%207.1%22%2F%3E%3C%2Fsvg%3E")}
 .botanical-preview .botanical-preview-label{font-size:11px;letter-spacing:.025em;font-weight:550;color:#8a745c;text-decoration:none;border-bottom:1px solid #d8c6af;padding:1px 0;white-space:nowrap}
 .botanical-preview .botanical-preview-label:hover{color:#704323;border-color:#aa763e}
 .botanical-preview .sidebar .toc{border-left:1px solid #dbccb7;padding-left:12px}
@@ -39,11 +39,8 @@ body.concept-article-page.botanical-preview{--paper:#fffdf8;--ink:#302d27;--mute
  box-shadow:none;scrollbar-color:#dfceba transparent;
 }
 .botanical-preview .evidence-header{
- position:relative;background:transparent;padding:34px 16px 13px;
+ position:relative;background:transparent;padding:19px 16px 13px;
  border:0;border-bottom:1px solid #e5d7c4;margin:0 0 0 0;
-}
-.botanical-preview .evidence-header:before{
- content:"";position:absolute;width:58px;height:37px;top:1px;left:6px;background:var(--sprig) center/contain no-repeat;pointer-events:none
 }
 .botanical-preview .evidence-kicker{margin-bottom:8px;letter-spacing:.95px;color:#876647}
 .botanical-preview .evidence-header h2{color:#85512c;margin-bottom:7px}
@@ -86,8 +83,72 @@ body.concept-article-page.botanical-preview{--paper:#fffdf8;--ink:#302d27;--mute
 .botanical-preview #references a{text-decoration:underline}
 .botanical-preview .mobile-toc{border-radius:15px 0 0 15px;border:0;border-left:1px solid #d6bea0;background:#fcf8f1}
 @media(max-width:1190px){.botanical-preview .evidence-header{padding-left:13px;padding-right:13px}.botanical-preview .evidence-rail nav.rail-desktop{padding-left:13px;padding-right:13px}}
-@media(max-width:760px){.botanical-preview .evidence-rail,.botanical-preview:has(>div>a[href="/dhammapada-vocabulary.html#accountpanel"]) .evidence-rail{border-radius:24px 0 0 24px;margin-bottom:24px;background:linear-gradient(90deg,#faf5ec,#fffdf8)}.botanical-preview .evidence-header{padding:30px 15px 12px}.botanical-preview .evidence-number{font-size:34px}.botanical-preview .evidence-header:before{width:50px;height:31px}.botanical-preview .rail-mobile{padding:10px 15px}.botanical-preview .evidence-group h3{font-size:10px}.botanical-preview .related-grid{grid-template-columns:1fr}.botanical-preview .related-tile{min-height:49px}.botanical-preview #research .research{padding:17px 16px}}
+@media(max-width:760px){.botanical-preview .evidence-rail,.botanical-preview:has(>div>a[href="/dhammapada-vocabulary.html#accountpanel"]) .evidence-rail{border-radius:24px 0 0 24px;margin-bottom:24px;background:linear-gradient(90deg,#faf5ec,#fffdf8)}.botanical-preview .evidence-header{padding:16px 15px 12px}.botanical-preview .evidence-number{font-size:34px}.botanical-preview .rail-mobile{padding:10px 15px}.botanical-preview .evidence-group h3{font-size:10px}.botanical-preview .related-grid{grid-template-columns:1fr}.botanical-preview .related-tile{min-height:49px}.botanical-preview #research .research{padding:17px 16px}}
 @media(prefers-reduced-motion:reduce){.botanical-preview *{transition:none!important}}
+
+
+/* Apply the open-edge visual language to the article itself. */
+.botanical-preview .sequence{
+ border:0;border-left:1px solid #d6bea0;border-radius:24px 0 0 24px;
+ background:linear-gradient(90deg,#faf4e8 0%,#fdf9f2 36%,#fffdf8 94%);
+ padding:19px 22px;gap:22px;
+}
+.botanical-preview .topics li{border-bottom:1px solid #e9dfd0;padding:7px 0}
+.botanical-preview .topics li:last-child{border:0}
+.botanical-preview .stages{border-left-color:#e3d4bf;gap:7px}
+.botanical-preview .stage{
+ border:0;border-left:1px solid #d9c1a0;border-radius:14px 0 0 14px;
+ background:linear-gradient(90deg,#f6ecdc 0%,#fcf8f0 65%,#fffdf8 100%);
+ padding:9px 12px;
+}
+.botanical-preview .stage.final{color:#754925;border-left:2px solid #ad8151;background:linear-gradient(90deg,#eddcc4 0%,#f8efe2 62%,#fffdf8 100%)}
+.botanical-preview .stage.final strong{color:#754925}
+.botanical-preview .stage.final small{color:#79583e}
+.botanical-preview .arrow{color:#ad8b63;font-size:15px}
+.botanical-preview blockquote{
+ border:0;border-left:1px solid #b18b57;border-radius:20px 0 0 20px;
+ background:linear-gradient(90deg,#f6ecdc 0%,#fcf8f0 62%,#fffdf8 100%);
+ padding:15px 22px 15px 20px
+}
+.botanical-preview .comparison{
+ border:0;border-collapse:separate;border-spacing:0;table-layout:fixed;
+ background:transparent;border-top:0;border-bottom:1px solid #d7c3a7;
+}
+.botanical-preview .comparison th,.botanical-preview .comparison td{
+ border:0;border-bottom:1px solid #e5d9c9;background:transparent;
+ padding:12px 12px;vertical-align:top;
+}
+.botanical-preview .comparison thead{
+ background:linear-gradient(90deg,#f3e4ce,#fbf5eb 66%,#fffdf8);
+}
+.botanical-preview .comparison thead th{font-weight:650;color:#674b31;border-bottom:1px solid #d8c0a1}
+.botanical-preview .comparison thead th:first-child{border-top-left-radius:13px}
+.botanical-preview .comparison tbody th{
+ font-size:13px;line-height:1.45;color:#78573c;font-weight:600;
+ background:linear-gradient(90deg,#faf4e9 0%,#fffdf8 95%)
+}
+.botanical-preview .comparison tbody tr:last-child th,.botanical-preview .comparison tbody tr:last-child td{border-bottom:0}
+.botanical-preview .note{
+ border:0;border-left:1px solid #cdb594;border-radius:13px 0 0 13px;
+ background:linear-gradient(90deg,#faf4e9 0%,#fffdf8 94%);padding:10px 15px
+}
+.botanical-preview .research-disclosure{
+ border:0;border-left:1px solid #d6bea0;border-radius:19px 0 0 19px;
+ background:linear-gradient(90deg,#faf5ec 0%,#fffdf8 96%);padding:0 18px
+}
+.botanical-preview .research-disclosure>summary{padding:13px 0}
+.botanical-preview .research-disclosure[open]>summary{border-bottom:1px solid #e3d4bf}
+.botanical-preview .research-disclosure .research-note,.botanical-preview .research-disclosure .review-note{
+ border:0;border-left:1px solid #b18b57;border-radius:15px 0 0 15px;
+ background:linear-gradient(90deg,#f7eddf 0%,#fffdf8 95%);padding:12px 16px
+}
+@media(max-width:540px){
+ .botanical-preview .sequence{padding:15px 14px;gap:10px}
+ .botanical-preview .stages{border-left:0;border-top:1px solid #e3d4bf;padding:13px 0 0}
+ .botanical-preview .comparison th,.botanical-preview .comparison td{padding:9px 6px;font-size:12px;overflow-wrap:break-word}
+ .botanical-preview blockquote{padding:12px 14px}
+ .botanical-preview .research-disclosure{padding:0 12px}
+}
 
 </style>
 </head>
