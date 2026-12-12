@@ -1,6 +1,9 @@
 /* Common navigation, independent of account state; existing breadcrumbs and local TOCs remain. */
 (()=>{'use strict';
   function mount(){
+    for(const a of document.querySelectorAll('a[href="/pali/"],a[href="/pali/index.html"]')){
+      if(a.textContent.trim()==='Pāli Language')a.textContent='Pāli Language Studies';
+    }
     const existing=document.querySelector('body > .ebs-global-nav');
     if(existing){const a=existing.querySelector('a[href="/early-buddhist-texts.html"]');if(a)a.textContent='Text Studies';return;}
     const header=document.querySelector('body > header');if(!header)return;
@@ -9,7 +12,7 @@
     const atlas=/^\/(?:buddhas-world|buddha|people|world-[a-z-]+)\.html$/.test(path);
     const thematic=atlas||/^\/(?:thematic-studies|lay-teachings|women-in-early-buddhism|rejected-views|faq)\.html$/.test(path);
     const current=path.startsWith('/study/')||path.startsWith('/concepts')?'concepts':(path.startsWith('/pali/')||path.startsWith('/dhammapada'))?'language':(path.startsWith('/texts/')||path==='/early-buddhist-texts.html')?'texts':thematic?'themes':path==='/research.html'?'research':path==='/project-guide.html'?'guide':path==='/'?'home':'';
-    const items=[['home','/','Home'],['concepts','/concepts.html','Pāli Concepts'],['texts','/early-buddhist-texts.html','Text Studies'],['language','/pali/','Pāli Language'],['themes','/thematic-studies.html','Thematic Studies'],['research','/research.html','Research'],['guide','/project-guide.html','Project Guide']];
+    const items=[['home','/','Home'],['concepts','/concepts.html','Pāli Concepts'],['texts','/early-buddhist-texts.html','Text Studies'],['language','/pali/','Pāli Language Studies'],['themes','/thematic-studies.html','Thematic Studies'],['research','/research.html','Research'],['guide','/project-guide.html','Project Guide']];
     const nav=document.createElement('nav');nav.className='ebs-global-nav';nav.setAttribute('aria-label','Main site navigation');
     const inner=document.createElement('div');inner.className='ebs-global-inner';
     const links=document.createElement('div');links.className='ebs-global-links';

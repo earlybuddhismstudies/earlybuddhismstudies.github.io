@@ -42,8 +42,13 @@ for file in sorted(ROOT.rglob("*.html")):
         if not PAT.fullmatch(uid):
             continue
         record = refs.setdefault(uid, {"id": uid, "url": href.split("#")[0], "pages": []})
-        if len(record["pages"]) < 4 and not any(p[0] == "/" + path for p in record["pages"]):
-            record["pages"].append(["/" + path, title])
+        if not any(p[0] == "/" + path for p in record["pages"]):
+            # A dedicated discourse study is the most useful local destination.
+            if path == f"texts/{uid}.html":
+                record["pages"].insert(0, ["/" + path, title])
+                del record["pages"][4:]
+            elif len(record["pages"]) < 4:
+                record["pages"].append(["/" + path, title])
         if "suttacentral.net" not in record["url"] and url.netloc == "suttacentral.net":
             record["url"] = href.split("#")[0]
 (ROOT / "assets/search-references.json").write_text(json.dumps(sorted(refs.values(), key=lambda x: x["id"]), ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
