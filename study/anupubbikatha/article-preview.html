@@ -20,6 +20,45 @@ blockquote{margin:24px 0;padding:14px 22px;border-left:3px solid #729581;backgro
 @media(max-width:820px){.wrap{display:block;max-width:780px;padding:25px 24px 60px}.sidebar{display:none}.bar{padding:14px 24px}.mobile-toc{display:block;border:1px solid var(--line);padding:12px 15px;border-radius:5px;margin:22px 0;font-size:14px}.mobile-toc summary{font-weight:600;color:var(--green);cursor:pointer}.mobile-toc .toc{margin:12px 0 0}.definition{grid-template-columns:minmax(0,1fr) 190px}.crumb{margin-bottom:23px}}
 @media(max-width:540px){body{font-size:16px;line-height:1.73}.wrap{padding:21px 19px 48px}.bar{padding:13px 19px;gap:10px}.brand{font-size:19px}.headnav{gap:11px;flex-wrap:wrap;font-size:12px}.preview{font-size:10px;padding:3px 6px}.lead{font-size:17px}.subtitle{font-size:19px}.definition{display:block}.facts{margin-top:18px;padding:13px 15px}.facts dl{display:grid;grid-template-columns:1fr 1.4fr;gap:5px 12px;align-items:baseline}.facts dt,.facts dd{margin:0}.sequence{grid-template-columns:1fr;padding:16px;gap:10px}.stages{border-left:0;border-top:1px solid var(--line);padding:15px 0 0}.comparison{font-size:12px}.comparison th,.comparison td{padding:8px 6px}section{margin-top:28px}section h2{font-size:25px}.research{padding:16px}blockquote{padding:12px 15px;font-size:19px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Article proposal, second iteration: textual evidence alongside the introduction. */
+.bar{max-width:1480px}
+.wrap{max-width:1460px;grid-template-columns:184px minmax(0,1fr);column-gap:38px;padding:34px 34px 72px}
+.sidebar{margin-top:78px;top:22px}
+main{min-width:0;display:grid;grid-template-columns:minmax(0,1fr) 265px;grid-template-rows:auto 1fr;column-gap:32px;align-items:start}
+.article-heading{grid-column:1;grid-row:1;min-width:0}
+.article-flow{grid-column:1;grid-row:2;min-width:0;max-width:780px}
+.crumb{margin-bottom:22px}
+h1{font-size:clamp(2.5rem,4.8vw,3.7rem)}
+.subtitle{margin-bottom:22px}
+.definition{display:block}
+.lead{font-size:18px;line-height:1.68}
+.divider{margin:22px 0 24px}
+article section:first-child{margin-top:0}
+.evidence-rail{grid-column:2;grid-row:1 / 3;align-self:start;position:sticky;top:18px;max-height:calc(100vh - 36px);overflow-y:auto;overscroll-behavior:contain;border:1px solid #d5e0d5;border-radius:7px;background:#f6f8f3;scrollbar-width:thin;scrollbar-color:#bccbbe transparent;font-size:13px;line-height:1.4}
+.evidence-header{padding:16px 16px 12px;background:#e9f0e7;border-bottom:1px solid #d5e0d5}
+.evidence-kicker{margin:0 0 9px;color:var(--green);font-size:10px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase}
+.evidence-header h2{display:flex;align-items:baseline;gap:8px;color:#2c4e3b;line-height:1.2;font:600 14px/1.3 var(--sans);margin:0 0 7px}
+.evidence-number{font:normal 37px/1 var(--serif);letter-spacing:-1px}
+.evidence-caption{font-size:12px;line-height:1.45;color:#526359;margin:0 0 12px}
+.evidence-button{display:flex;justify-content:space-between;gap:8px;align-items:center;background:var(--green);color:white;padding:9px 10px;font-size:12px;font-weight:650;border-radius:4px;text-decoration:none}
+.evidence-button:hover{background:#244b3c;color:white}
+.synthesis-link{display:flex;justify-content:space-between;gap:8px;color:#315b4b;text-decoration:none;font-size:12px;font-weight:600;margin:9px 0 0}
+.synthesis-link:hover{text-decoration:underline}
+.rail-desktop{padding:4px 14px 12px}
+.evidence-group{padding:10px 0 7px;border-bottom:1px solid #e0e6dc}
+.evidence-group:last-child{border-bottom:0;padding-bottom:0}
+.evidence-group h3{color:#5d7063;text-transform:uppercase;font-size:10px;font-weight:700;letter-spacing:.7px;line-height:1.4;margin:0 0 5px}
+.evidence-group ul{list-style:none;margin:0;padding:0}
+.evidence-group li a{display:flex;align-items:baseline;justify-content:space-between;gap:7px;text-decoration:none;padding:3px 2px;color:#314f40;line-height:1.4;border-radius:3px}
+.evidence-group li a:hover{background:#e8efe5;text-decoration:underline}
+.entry-count{flex:none;color:#6b7c6d;font-size:11px;font-variant-numeric:tabular-nums}
+.rail-mobile{display:none}
+@media(max-width:1190px){.wrap{grid-template-columns:158px minmax(0,1fr);gap:25px;padding:28px 24px 60px}main{grid-template-columns:minmax(0,1fr) 240px;gap:0 23px}.evidence-header{padding:14px}.rail-desktop{padding:4px 12px 10px}}
+@media(max-width:1020px){.wrap{display:block;max-width:1020px;padding:25px 28px 60px}.sidebar{display:none}.mobile-toc{display:block;border:1px solid var(--line);padding:10px 14px;border-radius:5px;margin:18px 0 24px;font-size:14px}.mobile-toc summary{font-weight:600;color:var(--green);cursor:pointer}.mobile-toc .toc{margin:12px 0 0}main{grid-template-columns:minmax(0,1fr) 240px;gap:0 25px}}
+@media(max-width:760px){.wrap{display:block;max-width:680px;padding:22px 22px 54px}main{display:block}.article-flow{max-width:none}.evidence-rail{position:static;max-height:none;overflow:visible;margin:0 0 24px}.evidence-header{padding:13px 15px 12px}.evidence-header h2{margin-bottom:5px}.evidence-number{font-size:32px}.evidence-caption{font-size:12px;line-height:1.4;margin-bottom:9px}.evidence-button{font-size:13px;max-width:none;padding:8px 11px}.synthesis-link{font-size:12px;margin-top:8px}.rail-desktop{display:none}.rail-mobile{display:block;padding:10px 15px}.rail-mobile summary{font-size:13px;font-weight:650;color:var(--green);cursor:pointer}.rail-mobile nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:17px;padding-top:6px}.rail-mobile .evidence-group:nth-last-child(2){border-bottom:0}.lead{font-size:17px;line-height:1.7}.crumb{margin-bottom:18px}.subtitle{margin-bottom:17px}}
+@media(max-width:540px){.wrap{padding:20px 19px 48px}.evidence-group li a{font-size:12px}.rail-mobile nav{column-gap:12px}.evidence-group h3{font-size:9px}.evidence-header{padding:12px 14px 10px}.rail-mobile{padding:9px 14px}.evidence-rail{margin-bottom:20px}.evidence-header h2{font-size:14px}.evidence-number{font-size:31px}h1{font-size:2.6rem}}
+@media(max-width:355px){.rail-mobile nav{grid-template-columns:1fr}.rail-mobile .evidence-group:nth-last-child(2){border-bottom:1px solid #e0e6dc}}
 </style>
 </head>
 <body>
@@ -31,14 +70,27 @@ blockquote{margin:24px 0;padding:14px 22px;border-left:3px solid #729581;backgro
 <div class="other"><p class="label">Related concepts</p><a href="/study/sammaditthi/index.html">Sammādiṭṭhi</a><a href="/study/nirodha/index.html">Nirodha</a><a href="/study/sanna/index.html">Saññā</a></div>
 </aside>
 <main id="top">
+<div class="article-heading">
 <p class="crumb"><a href="/">Home</a> / <a href="/concepts.html">Pāli concepts</a> / Anupubbikathā</p>
 <p class="eyebrow">Pāli concept studies</p>
 <h1 lang="pi">Anupubbikathā</h1>
 <p class="subtitle">Gradual discourse · Step-by-step instruction</p>
+</div>
+<aside class="evidence-rail" aria-labelledby="evidence-title">
+  <div class="evidence-header">
+    <p class="evidence-kicker">Textual evidence &amp; research</p>
+    <h2 id="evidence-title"><span class="evidence-number">144</span><span>register entries</span></h2>
+    <p class="evidence-caption">Textual passages, comparative witnesses and critical studies, not 144 independent attestations.</p>
+    <a class="evidence-button" href="contents.html">Complete research register <span aria-hidden="true">→</span></a>
+    <a class="synthesis-link" href="index.html#anu-final-synthesis">Read the full revised synthesis <span aria-hidden="true">→</span></a>
+  </div>
+  <nav class="rail-desktop" aria-label="Browse research by collection and topic"><div class="evidence-group"><h3>Pāli Nikāyas</h3><ul><li><a href="dn.html"><span>Dīgha Nikāya</span><span class="entry-count" aria-label="1 register entry">1</span></a></li><li><a href="mn.html"><span>Majjhima Nikāya</span><span class="entry-count" aria-label="1 register entry">1</span></a></li><li><a href="sn.html"><span>Saṃyutta Nikāya</span><span class="entry-count">Notes</span></a></li><li><a href="an.html"><span>Aṅguttara Nikāya</span><span class="entry-count" aria-label="3 register entries">3</span></a></li><li><a href="kn.html"><span>Khuddaka Nikāya</span><span class="entry-count" aria-label="1 register entry">1</span></a></li></ul></div><div class="evidence-group"><h3>Chinese Āgamas</h3><ul><li><a href="da.html"><span>Dīrgha Āgama</span><span class="entry-count" aria-label="3 register entries">3</span></a></li><li><a href="ma.html"><span>Madhyama Āgama</span><span class="entry-count" aria-label="3 register entries">3</span></a></li><li><a href="sa.html"><span>Saṃyukta Āgama</span><span class="entry-count" aria-label="2 register entries">2</span></a></li><li><a href="ea.html"><span>Ekottarika Āgama</span><span class="entry-count" aria-label="2 register entries">2</span></a></li></ul></div><div class="evidence-group"><h3>Other textual witnesses</h3><ul><li><a href="vinaya.html"><span>Early Vinaya</span><span class="entry-count" aria-label="9 register entries">9</span></a></li><li><a href="sanskrit.html"><span>Sanskrit witnesses</span><span class="entry-count" aria-label="15 register entries">15</span></a></li></ul></div><div class="evidence-group"><h3>Research & analysis</h3><ul><li><a href="thematic.html"><span>Thematic studies</span><span class="entry-count" aria-label="62 register entries">62</span></a></li><li><a href="philology.html"><span>Philological analysis</span><span class="entry-count" aria-label="16 register entries">16</span></a></li><li><a href="critical.html"><span>Critical hypothesis testing</span><span class="entry-count" aria-label="26 register entries">26</span></a></li><li><a href="research.html"><span>Research coverage &amp; notes</span></a></li></ul></div></nav>
+  <details class="rail-mobile"><summary>Browse collections &amp; research topics</summary><nav aria-label="Browse research by collection and topic"><div class="evidence-group"><h3>Pāli Nikāyas</h3><ul><li><a href="dn.html"><span>Dīgha Nikāya</span><span class="entry-count" aria-label="1 register entry">1</span></a></li><li><a href="mn.html"><span>Majjhima Nikāya</span><span class="entry-count" aria-label="1 register entry">1</span></a></li><li><a href="sn.html"><span>Saṃyutta Nikāya</span><span class="entry-count">Notes</span></a></li><li><a href="an.html"><span>Aṅguttara Nikāya</span><span class="entry-count" aria-label="3 register entries">3</span></a></li><li><a href="kn.html"><span>Khuddaka Nikāya</span><span class="entry-count" aria-label="1 register entry">1</span></a></li></ul></div><div class="evidence-group"><h3>Chinese Āgamas</h3><ul><li><a href="da.html"><span>Dīrgha Āgama</span><span class="entry-count" aria-label="3 register entries">3</span></a></li><li><a href="ma.html"><span>Madhyama Āgama</span><span class="entry-count" aria-label="3 register entries">3</span></a></li><li><a href="sa.html"><span>Saṃyukta Āgama</span><span class="entry-count" aria-label="2 register entries">2</span></a></li><li><a href="ea.html"><span>Ekottarika Āgama</span><span class="entry-count" aria-label="2 register entries">2</span></a></li></ul></div><div class="evidence-group"><h3>Other textual witnesses</h3><ul><li><a href="vinaya.html"><span>Early Vinaya</span><span class="entry-count" aria-label="9 register entries">9</span></a></li><li><a href="sanskrit.html"><span>Sanskrit witnesses</span><span class="entry-count" aria-label="15 register entries">15</span></a></li></ul></div><div class="evidence-group"><h3>Research & analysis</h3><ul><li><a href="thematic.html"><span>Thematic studies</span><span class="entry-count" aria-label="62 register entries">62</span></a></li><li><a href="philology.html"><span>Philological analysis</span><span class="entry-count" aria-label="16 register entries">16</span></a></li><li><a href="critical.html"><span>Critical hypothesis testing</span><span class="entry-count" aria-label="26 register entries">26</span></a></li><li><a href="research.html"><span>Research coverage &amp; notes</span></a></li></ul></div></nav></details>
+</aside>
+<div class="article-flow">
 <div class="definition">
 <div><p class="lead"><strong>Anupubbikathā</strong> is a form of gradual instruction described in the early Buddhist discourses. The Buddha begins by discussing generosity, ethical conduct and heavenly rebirth, then explains the disadvantages of sensual pleasures and the benefits of renunciation. When he recognises that the listener's mind is ready, he teaches the four noble truths.<sup><a href="#ref-1">[1]</a></sup></p>
 <p>In several accounts, the listener gains a direct insight known as the <em>Dhamma eye</em> (<span lang="pi">dhammacakkhu</span>). The accounts describe a way of preparing a person for liberating understanding, rather than establishing that everyone must follow an identical sequence.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-2">[2]</a></sup></p></div>
-<aside class="facts" aria-label="Concept at a glance"><h2>At a glance</h2><dl><dt>Pāli</dt><dd class="pali" lang="pi">Anupubbikathā</dd><dt>Meaning</dt><dd>Gradual discourse</dd><dt>Key sources</dt><dd><a href="#ref-1">MN 56, DN 3</a><br><a href="#ref-3">MĀ 133</a></dd><dt>Related terms</dt><dd><i lang="pi">Nekkhamma</i>, <i lang="pi">dhammacakkhu</i></dd><dt>Outcome in accounts</dt><dd>Arising of the Dhamma eye</dd></dl></aside>
 </div>
 <hr class="divider">
 <details class="mobile-toc"><summary>Contents</summary><nav aria-label="Article contents"><ol class="toc"><li><a href="#meaning">Meaning and formula</a></li><li><a href="#instruction">How the instruction unfolds</a></li><li><a href="#readiness">Mental readiness</a></li><li><a href="#vision">The Dhamma eye</a></li><li><a href="#parallels">Textual parallels</a></li><li><a href="#interpretation">Interpretation and open questions</a></li><li><a href="#research">Further study</a></li><li><a href="#references">References</a></li></ol></nav></details>
@@ -107,5 +159,5 @@ blockquote{margin:24px 0;padding:14px 22px;border-left:3px solid #729581;backgro
 </section>
 </article>
 <footer class="article-end"><p><strong>Design proposal.</strong> This page presents a possible article format based on the existing study. It is not a new research revision and does not replace the <a href="index.html">original overview</a> or its detailed register.</p><a href="#top">Back to top ↑</a></footer>
-</main></div>
+</div></main></div>
 </body></html>
