@@ -150,6 +150,52 @@ body.concept-article-page.botanical-preview{--paper:#fffdf8;--ink:#302d27;--mute
  .botanical-preview .research-disclosure{padding:0 12px}
 }
 
+
+/* Softly closed article surfaces: retain the organic fade, but not into the paper itself.
+   The intentionally open evidence rail is unchanged. */
+.botanical-preview .article-flow .sequence{
+ border-right:1px solid #e7dac8;border-top-right-radius:13px;border-bottom-right-radius:13px;
+ background:linear-gradient(90deg,#faf4e8 0%,#fdf9f2 36%,#fcf8f0 100%);
+}
+.botanical-preview .article-flow .stage{
+ border-right:1px solid #ecdfcd;border-top-right-radius:10px;border-bottom-right-radius:10px;
+ background:linear-gradient(90deg,#f6ecdc 0%,#fcf8f0 65%,#faf5eb 100%);
+}
+.botanical-preview .article-flow .stage.final{background:linear-gradient(90deg,#eddcc4 0%,#f8efe2 62%,#f9f3e7 100%)}
+.botanical-preview .article-flow blockquote{
+ border-right:1px solid #e7dac8;border-top-right-radius:13px;border-bottom-right-radius:13px;
+ background:linear-gradient(90deg,#f6ecdc 0%,#fcf8f0 62%,#fcf8f0 100%);
+}
+.botanical-preview .article-flow .comparison{
+ border-left:1px solid #d6bea0;border-right:1px solid #e3d4bf;
+ border-bottom:1px solid #d7c3a7;border-radius:15px 12px 12px 15px;
+ background:#fdfaf4;background-clip:padding-box;
+}
+.botanical-preview .comparison thead{background:transparent}
+.botanical-preview .comparison thead tr{
+ background:linear-gradient(90deg,#f3e4ce,#fbf5eb 66%,#f9f3e8)
+}
+.botanical-preview .comparison thead th:last-child{border-top-right-radius:12px}
+.botanical-preview .comparison tbody th{background:linear-gradient(90deg,#faf4e9 0%,#fdfaf4 100%)}
+.botanical-preview .comparison tbody tr:last-child th:first-child{border-bottom-left-radius:15px}
+.botanical-preview .comparison tbody tr:last-child td:last-child{border-bottom-right-radius:12px}
+.botanical-preview .article-flow .note{
+ border-right:1px solid #e9ddcc;border-top-right-radius:10px;border-bottom-right-radius:10px;
+ background:linear-gradient(90deg,#faf4e9 0%,#fcf9f2 100%);
+}
+.botanical-preview #research .research{
+ border-right:1px solid #e7dac8;border-top-right-radius:13px;border-bottom-right-radius:13px;
+ background:linear-gradient(90deg,#faf3e7 0%,#fcf8f0 100%);
+}
+.botanical-preview .article-flow .research-disclosure{
+ border-right:1px solid #e7dac8;border-top-right-radius:12px;border-bottom-right-radius:12px;
+ background:linear-gradient(90deg,#faf5ec 0%,#fcf9f2 100%);
+}
+.botanical-preview .research-disclosure .research-note,.botanical-preview .research-disclosure .review-note{
+ border-right:1px solid #e9ddcc;border-top-right-radius:10px;border-bottom-right-radius:10px;
+ background:linear-gradient(90deg,#f7eddf 0%,#fcf8f0 100%);
+}
+
 </style>
 </head>
 <body class="concept-article-page botanical-preview">
