@@ -60,8 +60,9 @@ function enhance() {
   const main=document.querySelector('body > main'), header=document.querySelector('body > header');
   const old=document.querySelector('body > aside.wiki-sidebar'), view=main?.querySelector('.concept-view.study-view');
   const mast=view?.querySelector(':scope > .concept-masthead'), heading=mast?.querySelector('h1');
+  const reading=view?.querySelector(':scope > .reader-article-source');
   if (!main || !header || !old || !view || !heading) return;
-  const name=heading.textContent.trim();
+  const name=reading?.dataset.readerTitle || heading.textContent.trim();
   const direct=[...view.children];
   const gridSection=direct.find(n=>n.querySelector(':scope > .study-grid'));
   const gridCards=gridSection ? [...gridSection.querySelectorAll('.study-card')] : [];
@@ -76,8 +77,9 @@ function enhance() {
   const count=countText.match(/([\d,]+)\s+(?:register\s+)?entries?\b/i)?.[1] || null;
   const quick=[...mast.querySelectorAll('.concept-quick a')];
   const complete=quick.find(a=>/complete contents/i.test(a.textContent));
-  const primarySynth=synthesis[0];
-  const researchHref=complete && !complete.getAttribute('href').startsWith('#') ? complete.getAttribute('href') : (evidenceId ? fragment(evidenceId) : null);
+  const primarySynth=synthesis[0] || (overview && /synthesis/i.test(titleOf(overview)) ? overview : null);
+  const researchHref=document.body.dataset.sharedRegister || (complete && !complete.getAttribute('href').startsWith('#') ? complete.getAttribute('href') : (evidenceId ? fragment(evidenceId) : (gridSection?.id ? fragment(gridSection.id) : null)));
+  const synthesisHref=document.body.dataset.sharedSynthesis || (primarySynth ? fragment(primarySynth.id) : null);
   // Derive collection names/counts from the existing source page. Do not infer attestation counts.
   const collections={pali:[],chinese:[],other:[],analysis:[]};
   for (const card of gridCards) {
@@ -95,7 +97,7 @@ function enhance() {
   const taken=new Set([...gridCards.map(a=>a.getAttribute('href')),researchHref]);
   for (const a of quick) {
     const href=a.getAttribute('href'), label=clean(a.textContent);
-    if (!href || taken.has(href) || /^overview$/i.test(label) || (primarySynth && href===fragment(primarySynth.id))) continue;
+    if (!href || taken.has(href) || /^overview$/i.test(label) || (synthesisHref && href===synthesisHref)) continue;
     if (href.startsWith('#') && !document.getElementById(decodeURIComponent(href.slice(1)))) continue;
     taken.add(href); extra.push({href,label});
   }
@@ -114,14 +116,14 @@ function enhance() {
   const railTitle=el('h2',null); railTitle.id='evidence-title';
   if (count) railTitle.append(el('span','evidence-number',count),el('span',null,'register entries'));
   else railTitle.textContent='Research register';
-  railHead.append(railTitle,el('p','evidence-caption','Counts refer to register entries, not independent textual witnesses. Comparative entries may overlap.'));
+  railHead.append(railTitle,el('p','evidence-caption',document.body.dataset.sharedRegister ? 'Shared Avijjā–Moha research register, not a separate Moha survey. Entries are not independent witnesses.' : 'Counts refer to register entries, not independent textual witnesses. Comparative entries may overlap.'));
   if (researchHref) {
     const a=link(researchHref, entries.length && researchHref.startsWith('#') ? 'Open the textual register' : 'Complete research register','evidence-button');
     const glyph=el('span',null,'→');glyph.setAttribute('aria-hidden','true');a.append(glyph);railHead.append(a);
   }
-  if (primarySynth) {
-    const synthesisLabel = /core findings/i.test(titleOf(primarySynth)) ? 'Read the core findings' : 'Read the full synthesis';
-    const a=link(fragment(primarySynth.id),synthesisLabel,'synthesis-link');
+  if (synthesisHref) {
+    const synthesisLabel = primarySynth && /core findings/i.test(titleOf(primarySynth)) ? 'Read the core findings' : 'Read the full synthesis';
+    const a=link(synthesisHref,synthesisLabel,'synthesis-link');
     a.append(el('span',null,'→'));railHead.append(a);
   }
   if (status) railHead.append(el('p','evidence-status',status));
@@ -138,7 +140,7 @@ function enhance() {
 
   // Related concepts come only from actual links in the study's own overview/synthesis.
   const related=new Map();
-  const relatedSources=[overview,...synthesis].filter(Boolean);
+  const relatedSources=[reading,overview,...synthesis].filter(Boolean);
   for (const section of relatedSources) for (const a of section.querySelectorAll('a[href^="/study/"]')) {
     const href=a.getAttribute('href');
     const other=href.match(/^\/study\/([a-z0-9-]+)\/index\.html(?:#.*)?$/)?.[1];
@@ -162,17 +164,23 @@ function enhance() {
     const anchor=evidence || entries[0];
     for (const section of frontSynthesis) view.insertBefore(section,anchor);
   }
-  for (const node of [...view.children]) {
-    if (node===gridSection || node===mast || node.tagName!=='SECTION') continue;
-    const label=titleOf(node);
-    if (!label) continue;
-    addToc(node,label);
-    if (synthesis.includes(node)) {
-      // A long synthesis remains easy to navigate; include its existing subheadings.
-      for (const h of node.querySelectorAll(':scope > h3[id]')) addToc(h,clean(h.textContent));
+  if (reading) {
+    for (const node of reading.querySelectorAll(':scope > article > section[id]')) {
+      const label=titleOf(node); if (label) addToc(node,label);
     }
+    toc.push({id:'original-study',label:'Full research materials'});
+  } else {
+    for (const node of [...view.children]) {
+      if (node===gridSection || node===mast || node.tagName!=='SECTION') continue;
+      const label=titleOf(node);
+      if (!label) continue;
+      addToc(node,label);
+      if (synthesis.includes(node)) {
+        for (const h of node.querySelectorAll(':scope > h3[id]')) addToc(h,clean(h.textContent));
+      }
+    }
+    if (!evidence && entries.length) addToc(entries[0],'Textual register');
   }
-  if (!evidence && entries.length) addToc(entries[0],'Textual register');
   side.append(makeNav(toc));
   if (related.size) {
     const other=el('div','other');other.append(el('p','label','Related concepts'));
@@ -185,9 +193,13 @@ function enhance() {
   const articleHeader=el('div','article-heading');
   const crumb=el('p','crumb');crumb.append(link('/','Home'),document.createTextNode(' / '),link('/concepts.html','Pāli Concept Studies'),document.createTextNode(' / '+name));articleHeader.append(crumb,el('p','eyebrow','Pāli Concept Studies'));
   // Move the real heading and descriptions (including markup) instead of synthesising new text.
+  const descriptions=[...mast.querySelectorAll('.concept-description')];
   articleHeader.append(heading);
-  for (const p of mast.querySelectorAll('.concept-description')) {p.classList.add('legacy-description');articleHeader.append(p);}
-  const body=el('div','article-flow');
+  if (reading) {
+    heading.textContent=name;
+    if (reading.dataset.readerSubtitle) articleHeader.append(el('p','subtitle',reading.dataset.readerSubtitle));
+  } else for (const p of descriptions) {p.classList.add('legacy-description');articleHeader.append(p);}
+  const body=el('div',reading?'article-flow reader-article':'article-flow');
   const mtoc=el('details','mobile-toc');mtoc.append(el('summary',null,'Contents'),makeNav(toc));
   const relatedNav=side.querySelector('.other');if (relatedNav) mtoc.append(relatedNav.cloneNode(true));
   body.append(mtoc);
@@ -199,7 +211,25 @@ function enhance() {
     const foot=view.querySelector(':scope > footer');view.insertBefore(oldIndex,foot||null);
   }
   const bc=view.querySelector(':scope > .study-breadcrumb');bc?.remove();
-  mast.remove();body.append(view);
+  mast.remove();
+  if (reading) {
+    reading.remove();
+    // Preserve all earlier definitions, sections, syntheses and individual records.
+    // The complete research view remains in the DOM and hash links reveal its disclosure.
+    if (descriptions.length) {
+      const originalIntro=el('div','legacy-research-description');
+      for (const p of descriptions) originalIntro.append(p);
+      view.prepend(originalIntro);
+    }
+    const article=reading.querySelector(':scope > article');
+    if (article) reading.insertBefore(mtoc,article);
+    const full=el('details','research-disclosure original-research');full.id='original-study';
+    full.append(el('summary',null,'Full research materials — original studies, syntheses and register'),view);
+    body.append(reading,full);
+    const end=el('footer','article-end');
+    end.append(el('p',null,'Early Buddhism Studies · Pāli Concept Studies · This article summarizes the linked early textual research and remains open to revision.'),link('#top','Back to top ↑'),document.createTextNode(' · '),link('/concepts.html','All Pāli concepts'));
+    body.append(end);
+  } else body.append(view);
   old.remove();
   header.replaceChildren();
   const bar=el('div','bar');bar.append(link('/','Early Buddhism Studies','brand'));
@@ -214,7 +244,7 @@ function start() {
   if (document.body.classList.contains('concept-article-page')) { revealHash(true); return; }
   if (!/^\/study\/[a-z0-9-]+\/(?:index\.html)?$/.test(location.pathname)) return;
   if (!document.querySelector('body > main .concept-masthead')) return;
-  const css=el('link');css.rel='stylesheet';css.href='/assets/concept-article.css?v=2';
+  const css=el('link');css.rel='stylesheet';css.href='/assets/concept-article.css?v=3';
   css.addEventListener('load',()=>{try{enhance()}catch(e){console.error('Concept reading layout:',e)}},{once:true});
   document.head.append(css);
 }
