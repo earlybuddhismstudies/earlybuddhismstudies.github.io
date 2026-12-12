@@ -59,6 +59,30 @@ article section:first-child{margin-top:0}
 @media(max-width:760px){.wrap{display:block;max-width:680px;padding:22px 22px 54px}main{display:block}.article-flow{max-width:none}.evidence-rail{position:static;max-height:none;overflow:visible;margin:0 0 24px}.evidence-header{padding:13px 15px 12px}.evidence-header h2{margin-bottom:5px}.evidence-number{font-size:32px}.evidence-caption{font-size:12px;line-height:1.4;margin-bottom:9px}.evidence-button{font-size:13px;max-width:none;padding:8px 11px}.synthesis-link{font-size:12px;margin-top:8px}.rail-desktop{display:none}.rail-mobile{display:block;padding:10px 15px}.rail-mobile summary{font-size:13px;font-weight:650;color:var(--green);cursor:pointer}.rail-mobile nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:17px;padding-top:6px}.rail-mobile .evidence-group:nth-last-child(2){border-bottom:0}.lead{font-size:17px;line-height:1.7}.crumb{margin-bottom:18px}.subtitle{margin-bottom:17px}}
 @media(max-width:540px){.wrap{padding:20px 19px 48px}.evidence-group li a{font-size:12px}.rail-mobile nav{column-gap:12px}.evidence-group h3{font-size:9px}.evidence-header{padding:12px 14px 10px}.rail-mobile{padding:9px 14px}.evidence-rail{margin-bottom:20px}.evidence-header h2{font-size:14px}.evidence-number{font-size:31px}h1{font-size:2.6rem}}
 @media(max-width:355px){.rail-mobile nav{grid-template-columns:1fr}.rail-mobile .evidence-group:nth-last-child(2){border-bottom:1px solid #e0e6dc}}
+
+/* Navigation links and related concepts: distinct from academic references. */
+.sidebar .other{margin-top:25px;padding-top:16px}
+.sidebar .other .label{margin-bottom:9px}
+.concept-nav{display:grid;gap:5px}
+.sidebar .other a.concept-link{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0;padding:8px 10px;border-radius:4px;border:1px solid #e0e7dd;background:#f3f6f0;color:#315b4b;text-decoration:none;font-weight:550;line-height:1.4}
+.sidebar .other a.concept-link:hover{background:#e6eee4;border-color:#b7c9ba;color:#244b3c}
+.link-chevron{font-size:19px;font-weight:400;line-height:1;color:#78917e;flex:none}
+.related-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;list-style:none;margin:12px 0 5px;padding:0}
+.related-tile{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:70px;padding:11px 13px;border-radius:5px;border:1px solid #dce5d9;background:#f6f8f3;color:var(--green);text-decoration:none;line-height:1.45}
+.related-tile .tile-copy{min-width:0}
+.related-tile strong{display:block;font-size:15px;font-weight:600}
+.related-tile small{display:block;font-size:12px;color:#64716a;margin-top:2px}
+.related-tile:hover{background:#e8efe5;border-color:#b7c9ba;color:#244b3c}
+.research-links{gap:7px}
+.research-links a{display:inline-flex;align-items:center;padding:6px 10px;border:1px solid #cad9cc;background:#f8faf6;border-radius:4px;text-decoration:none;font-size:12px;font-weight:550;line-height:1.4}
+.research-links a:hover{background:#e1ebdf;border-color:#adbfaf}
+.inline-concept{font-weight:600;color:var(--green);text-decoration:none;border-radius:3px;background:#eef3ed;padding:1px 4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.inline-concept span{font-size:.78em}
+.inline-concept:hover{background:#e0ebdf;color:#244b3c}
+.article-end a{text-decoration:none;color:var(--green);font-weight:600}
+.article-end a:hover{color:#86522f}
+#references a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+@media(max-width:540px){.related-grid{grid-template-columns:1fr;gap:6px}.related-tile{min-height:52px;padding:9px 12px}.related-tile .tile-copy{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.related-tile small{margin-top:0}}
 </style>
 </head>
 <body>
@@ -67,7 +91,7 @@ article section:first-child{margin-top:0}
 <aside class="sidebar"><p class="label">On this page</p>
 <nav aria-label="Article contents"><ol class="toc">
 <li><a href="#meaning">Meaning and formula</a></li><li><a href="#instruction">How the instruction unfolds</a></li><li><a href="#readiness">Mental readiness</a></li><li><a href="#vision">The Dhamma eye</a></li><li><a href="#parallels">Textual parallels</a></li><li><a href="#interpretation">Interpretation and open questions</a></li><li><a href="#research">Further study</a></li><li><a href="#references">References</a></li></ol></nav>
-<div class="other"><p class="label">Related concepts</p><a href="/study/sammaditthi/index.html">Sammādiṭṭhi</a><a href="/study/nirodha/index.html">Nirodha</a><a href="/study/sanna/index.html">Saññā</a></div>
+<div class="other"><p class="label">Related concepts</p><nav class="concept-nav" aria-label="Related Pāli concepts"><a class="concept-link" href="/study/sammaditthi/index.html"><span>Sammādiṭṭhi</span><span class="link-chevron" aria-hidden="true">›</span></a><a class="concept-link" href="/study/nirodha/index.html"><span>Nirodha</span><span class="link-chevron" aria-hidden="true">›</span></a><a class="concept-link" href="/study/sanna/index.html"><span>Saññā</span><span class="link-chevron" aria-hidden="true">›</span></a></nav></div>
 </aside>
 <main id="top">
 <div class="article-heading">
@@ -122,7 +146,7 @@ article section:first-child{margin-top:0}
 <p>After the teaching of the four truths, MN 56 compares the listener to a clean cloth that can receive dye. Upāli then experiences the arising of the Dhamma eye. The insight is expressed in a recurrent Pāli formula:</p>
 <blockquote><p lang="pi">Yaṁ kiñci samudayadhammaṁ sabbaṁ taṁ nirodhadhammaṁ.</p><p class="translation">Whatever is subject to arising is all subject to cessation.</p><footer>MN 56:18 · Pāli text and our working translation<sup><a href="#ref-1">[1]</a></sup></footer></blockquote>
 <p>Ud 5.3 describes a similar episode involving Suppabuddha, who initially approached the gathering in the hope of obtaining food. The discourse later identifies him as a stream-enterer. AN 3.94 associates the Dhamma eye with the abandonment of three fetters: identity view, doubt and grasping at precepts and observances.<sup><a href="#ref-2">[2]</a></sup><sup><a href="#ref-6">[6]</a></sup></p>
-<p>These passages connect the Dhamma eye with stream-entry, rather than with the completion of the entire path.<sup><a href="#ref-2">[2]</a></sup><sup><a href="#ref-6">[6]</a></sup> See also <a href="/study/nirodha/index.html">Nirodha</a> (cessation).</p>
+<p>These passages connect the Dhamma eye with stream-entry, rather than with the completion of the entire path.<sup><a href="#ref-2">[2]</a></sup><sup><a href="#ref-6">[6]</a></sup> See also <a class="inline-concept" href="/study/nirodha/index.html">Nirodha <span aria-hidden="true">↗</span></a> (cessation).</p>
 </section>
 <section id="parallels"><h2>Textual parallels</h2>
 <p>The Chinese Madhyama Āgama preserves a parallel to the Upāli discourse in MĀ 133. The selected formula shares the broad teaching pattern of MN 56, but some details differ. In particular, the Chinese passage names eight qualities of the receptive mind, compared with five in the Pāli account.<sup><a href="#ref-1">[1]</a></sup><sup><a href="#ref-3">[3]</a></sup></p>
@@ -143,7 +167,7 @@ article section:first-child{margin-top:0}
 <a class="button" href="contents.html">Open the complete study register</a>
 <div class="research-links"><a href="index.html#anu-final-synthesis">Full revised synthesis</a><a href="philology.html">Philology</a><a href="thematic.html">Thematic studies</a><a href="critical.html">Critical testing</a><a href="research.html">Research notes &amp; coverage</a></div></div>
 <h3>Related Pāli concepts</h3>
-<ul><li><a href="/study/sammaditthi/index.html">Sammādiṭṭhi</a> — right view</li><li><a href="/study/nirodha/index.html">Nirodha</a> — cessation</li><li><a href="/study/sanna/index.html">Saññā</a> — perception</li></ul>
+<ul class="related-grid"><li><a class="related-tile" href="/study/sammaditthi/index.html"><span class="tile-copy"><strong>Sammādiṭṭhi</strong><small>right view</small></span><span class="link-chevron" aria-hidden="true">›</span></a></li><li><a class="related-tile" href="/study/nirodha/index.html"><span class="tile-copy"><strong>Nirodha</strong><small>cessation</small></span><span class="link-chevron" aria-hidden="true">›</span></a></li><li><a class="related-tile" href="/study/sanna/index.html"><span class="tile-copy"><strong>Saññā</strong><small>perception</small></span><span class="link-chevron" aria-hidden="true">›</span></a></li></ul>
 </section>
 <section id="references"><h2>References</h2>
 <ol class="refs">
