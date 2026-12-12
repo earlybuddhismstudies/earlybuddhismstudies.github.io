@@ -50,3 +50,6 @@ Make each study intelligible without prior familiarity with the discourse. Give 
 
 ## Evidence and interpretation
 Research questions may be motivated by contributor hypotheses, but conclusions must follow the evidence. Actively seek counterevidence and alternative readings, including early parallels. Distinguish explicit textual evidence (what a source actually states), cross-textual interpretation (a supported synthesis not explicitly stated), and proposed hypothesis (a tentative explanation requiring further testing). Apply these distinctions at consequential claims and models, not mechanically to every sentence. Do not equate related concepts solely on functional resemblance; distinguish conditions for development from definitions. State uncertainty and revise or reject hypotheses when evidence warrants it.
+
+## Living path synthesis
+Maintain /texts/dhamma-path.html as an evolving evidence map. After each substantial discourse study, assess whether it adds, qualifies or contradicts a relationship; update the map and its sources accordingly. Do not force every discourse into a linear sequence. Keep unresolved milestones and parallel-review status explicit.
