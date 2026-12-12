@@ -7,7 +7,7 @@
   const collator = new Intl.Collator('en',{sensitivity:'base',numeric:true});
   const entries = [...grid.querySelectorAll('a.study-card')].map(node => {
     const name = node.querySelector('.study-card-title')?.textContent.trim() || node.textContent.trim();
-    return {node,name,key:normalize(name)};
+    return {node,name,key:normalize(name),search:normalize([name,node.querySelector(".study-card-meaning")?.textContent,node.dataset.aliases].join(" ")),themes:(node.dataset.themes||"").split("|").filter(Boolean)};
   }).sort((a,b)=>collator.compare(a.name,b.name));
   entries.forEach(entry=>grid.append(entry.node));
   const count = document.querySelector('.directory-meta strong');
@@ -16,7 +16,10 @@
   const total=document.querySelector('.directory-meta span');
   if(total&&totals.every(Boolean))total.textContent=totals.reduce((sum,m)=>sum+Number(m[1].replace(/,/g,'')),0).toLocaleString('en')+' register entries';
   const letters = [...new Set(entries.map(e=>e.key.charAt(0).toUpperCase()).filter(Boolean))].sort();
-  const size=25;let active='All',page=0;
+  const size=25;let active='All',activeTheme='All themes',page=0;
+  const themeBox=$('directory-themes');
+  const themeNames=['All themes','Ethics & conduct','Mind & meditation','Wisdom & understanding','Dependent arising & experience','Liberation','The gradual path','Protection & recollection'];
+  for(const theme of themeNames){const b=document.createElement('button');b.type='button';b.textContent=theme;b.dataset.theme=theme;b.setAttribute('aria-pressed',String(theme===activeTheme));b.addEventListener('click',()=>{activeTheme=theme;page=0;render()});themeBox?.append(b)}
   for (const letter of ['All',...letters]) {
     const button=document.createElement('button');
     button.type='button';button.textContent=letter;button.dataset.letter=letter;
@@ -26,23 +29,24 @@
   }
   function render() {
     const query=normalize($('directory-query').value);
-    const matches=entries.filter(e=>(active==='All'||e.key.charAt(0).toUpperCase()===active)&&(!query||e.key.includes(query)));
+    const matches=entries.filter(e=>(active==='All'||e.key.charAt(0).toUpperCase()===active)&&(activeTheme==='All themes'||e.themes.includes(activeTheme))&&(!query||query.split(/\s+/).every(word=>e.search.includes(word))));
     const pages=Math.max(1,Math.ceil(matches.length/size));
     page=Math.max(0,Math.min(page,pages-1));
     const visible=new Set(matches.slice(page*size,(page+1)*size).map(e=>e.node));
     for(const e of entries)e.node.hidden=!visible.has(e.node);
     grid.hidden=!matches.length;
     $('directory-empty').hidden=!!matches.length;
-    $('directory-clear').hidden=!query&&active==='All';
+    $('directory-clear').hidden=!query&&active==='All'&&activeTheme==='All themes';
     $('directory-results').textContent=matches.length===entries.length?(pages>1?'Showing '+(page*size+1)+'–'+Math.min((page+1)*size,matches.length)+' of '+entries.length+' concepts':'') :matches.length+' of '+entries.length+' concepts';
     $('directory-pagination').hidden=pages<=1;
     $('directory-page').textContent='Page '+(page+1)+' of '+pages;
     $('directory-prev').disabled=page===0;
     $('directory-next').disabled=page>=pages-1;
     for (const button of $('directory-letters').children) button.setAttribute('aria-pressed',String(button.dataset.letter===active));
+    for(const button of themeBox?.children||[])button.setAttribute('aria-pressed',String(button.dataset.theme===activeTheme));
   }
   $('directory-query').addEventListener('input',()=>{page=0;render()});
-  $('directory-clear').addEventListener('click',()=>{$('directory-query').value='';active='All';page=0;render();$('directory-query').focus()});
+  $('directory-clear').addEventListener('click',()=>{$('directory-query').value='';active='All';activeTheme='All themes';page=0;render();$('directory-query').focus()});
   $('directory-prev').addEventListener('click',()=>{page--;render();$('directory-results').scrollIntoView({block:'nearest'})});
   $('directory-next').addEventListener('click',()=>{page++;render();$('directory-results').scrollIntoView({block:'nearest'})});
   $('directory-controls').hidden=false;render();

@@ -39,3 +39,14 @@ body.wiki-directory:not(.concept-article-page) .study-index-grid{background:var(
 body.wiki-directory:not(.concept-article-page) .study-index-grid .study-card{border:0;border-bottom:1px solid var(--ebs-line);border-radius:0;background:transparent;color:var(--ebs-ochre)}
 body.wiki-directory:not(.concept-article-page) .study-index-grid .study-card:hover{background:var(--ebs-soft)}
 body.wiki-directory:not(.concept-article-page) .study-index-grid .study-card:last-child{border-bottom:0}
+
+.wiki-directory .directory-theme-label{display:flex;align-items:baseline;gap:8px 12px;flex-wrap:wrap;margin:14px 0 6px;color:var(--ebs-heading);font:600 13px/1.5 var(--ebs-sans)}
+.wiki-directory .directory-theme-label small{font:400 12px/1.4 var(--ebs-sans);letter-spacing:0;color:var(--ebs-muted)}
+.wiki-directory .directory-themes{display:flex;flex-wrap:wrap;gap:6px}
+.wiki-directory .directory-themes button{min-height:34px;padding:7px 11px;border-radius:999px;font-size:13px;color:var(--ebs-ochre);background:var(--ebs-tint-light)}
+.wiki-directory .directory-themes [aria-pressed="true"]{background:#86562e;border-color:#86562e;color:white}
+.wiki-directory .directory-letters{margin:6px 0}
+.wiki-directory .study-index-grid .study-card-meaning{grid-column:1/-1;font:15px/1.4 var(--ebs-sans);color:#514338}
+.wiki-directory .study-index-grid .study-card-meta{font-size:13px;color:#625548}
+.wiki-directory .study-index-grid .study-card-meta:nth-child(2){grid-column:2;grid-row:1}
+.wiki-directory .study-card[hidden]{display:none!important}

@@ -1,0 +1,38 @@
+(()=>{'use strict';
+const $=id=>document.getElementById(id), query=new URLSearchParams(location.search), q=(query.get('q')||'').trim().slice(0,150), types=['all','concepts','texts','language','themes'], type=types.includes(query.get('type'))?query.get('type'):'all';
+$('site-query').value=q;$('site-type').value=type;if(!q)return;
+const normal=s=>String(s||'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^\p{L}\p{N}.–-]+/gu,' ').trim();
+const compact=s=>normal(s).replace(/\s+/g,'');
+const text=n=>n?.textContent?.trim().replace(/\s+/g,' ')||'';
+const local=(href,base='/')=>{try{const u=new URL(href,new URL(base,location.origin));return u.origin===location.origin?u.pathname+u.search+u.hash:''}catch{return''}};
+const parse=async path=>{const r=await fetch(path);if(!r.ok)throw Error(path);return new DOMParser().parseFromString(await r.text(),'text/html')};
+const json=async path=>{const r=await fetch(path);if(!r.ok)throw Error(path);return r.json()};
+const groups={concepts:[],texts:[],language:[],themes:[]};const labels={concepts:'Pāli concepts',texts:'Texts & cited sources',language:'Pāli language',themes:'Thematic studies'};
+const errors=[];const safe=async(label,fn)=>{try{await fn()}catch(e){errors.push(label);console.warn('Search index unavailable:',label,e)}};
+function add(group,item){if(item.title&&item.href)groups[group].push(item)}
+function wanted(g){return type==='all'||type===g}
+function referenceLabel(id){return id.replace(/^([a-z]+)(\d)/i,(_,a,b)=>a.toUpperCase()+' '+b)}
+function score(item){const key=normal(item.title),match=normal([item.title,item.description,item.keywords,item.ref].join(' ')),cq=compact(q),nq=normal(q);if(!nq)return 0;if(key===nq||compact(item.ref)===cq)return 100+(item.kind==='Discourse guide'?4:0);if(key.startsWith(nq))return 80;if(item.ref&&compact(item.ref).startsWith(cq))return 70;if(key.includes(nq))return 60;if(match.includes(nq))return 40;if(nq.split(/\s+/).every(t=>match.includes(t)))return 20;return 0}
+function el(tag,cls,content){const node=document.createElement(tag);if(cls)node.className=cls;if(content!=null)node.textContent=content;return node}
+function link(href,label){const a=el('a',null,label);a.href=href;return a}
+function renderItem(item){const box=el('div','ebs-search-result');box.append(el('div','result-kind',item.kind));const a=link(item.href,item.title);if(item.external)a.append(document.createTextNode(' ↗'));box.append(a);if(item.description)box.append(el('p',null,item.description));if(item.related?.length){const p=el('p','result-related','Linked in: ');item.related.forEach(([url,title],i)=>{if(i)p.append(' · ');const href=local(url);if(href)p.append(link(href,title))});box.append(p)}return box}
+function render(){const root=$('search-results');root.replaceChildren();let total=0;
+for(const [group,items] of Object.entries(groups)){if(!wanted(group))continue;const seen=new Set();const matches=items.map(item=>({item,score:score(item)})).filter(x=>x.score>0).sort((a,b)=>b.score-a.score||a.item.title.localeCompare(b.item.title,'en',{sensitivity:'base',numeric:true})).filter(x=>{if(seen.has(x.item.href))return false;seen.add(x.item.href);return true});total+=matches.length;if(!matches.length)continue;
+const section=el('section','ebs-search-group'),h=el('h2',null,labels[group]);h.append(el('small',null,matches.length.toLocaleString('en')+' matches'));section.append(h);let shown=0,step=type==='all'?6:25;const list=el('div');section.append(list);const more=el('button','ebs-search-more');more.type='button';function append(){const stop=Math.min(shown+step,matches.length);for(let i=shown;i<stop;i++)list.append(renderItem(matches[i].item));shown=stop;more.hidden=shown===matches.length;more.textContent='Show '+Math.min(step,matches.length-shown)+' more'}more.addEventListener('click',append);section.append(more);append();root.append(section)}
+$('search-status').textContent=total?total.toLocaleString('en')+' matching results for “'+q+'”':'No results for “'+q+'”. Try an English term, a Pāli spelling without diacritics, or a text ID (e.g. MN 56).';if(errors.length)$('search-status').textContent+=' Some indexes could not be loaded: '+errors.join(', ')+'. Results may be incomplete.';}
+async function run(){
+$('search-status').textContent='Searching the available study indexes…';
+const jobs=[];
+if(wanted('concepts'))jobs.push(safe('concepts',async()=>{const d=await parse('/concepts.html');for(const a of d.querySelectorAll('.study-index-grid > a.study-card'))add('concepts',{title:text(a.querySelector('.study-card-title')),href:local(a.getAttribute('href')),description:text(a.querySelector('.study-card-meaning')),keywords:a.dataset.aliases+' '+a.dataset.themes,kind:'Concept article'})}));
+if(wanted('texts')){
+for(const path of ['/texts/dn.html','/texts/mn.html'])jobs.push(safe(path.includes('dn')?'Dīgha Nikāya':'Majjhima Nikāya',async()=>{const d=await parse(path);for(const a of d.querySelectorAll('article.sutta[id]'))add('texts',{title:referenceLabel(a.id)+' · '+text(a.querySelector('h3')),ref:a.id,href:path+'#'+encodeURIComponent(a.id),description:text(a.querySelector('.subtitle')),kind:'Discourse guide'})}));
+jobs.push(safe('cited sources',async()=>{for(const row of await json('/assets/search-references.json?v=1')){if(!/^https:\/\/(suttacentral\.net\/|canon\.pragmaticdharma\.org\/t\/)/.test(row.url))continue;add('texts',{title:referenceLabel(row.id),ref:row.id,href:row.url,external:true,description:'Early textual source linked in EBS research.',related:row.pages,kind:'Cited primary source'})}}));
+}
+if(wanted('themes'))jobs.push(safe('thematic studies',async()=>{const d=await parse('/thematic-studies.html');for(const a of d.querySelectorAll('.theme-entry,.atlas-links a'))add('themes',{title:text(a.querySelector('h3'))||text(a).replace(/\s*→$/,''),href:local(a.getAttribute('href')),description:text(a.querySelector('p')),kind:a.classList.contains('theme-entry')?'Thematic study':'Textual atlas'});add('themes',{title:'The Buddha’s World',href:'/buddhas-world.html',description:'People, places, beings, cosmology, society and religious traditions.',kind:'Textual atlas'});add('themes',{title:'Research Findings',href:'/research.html',description:'Working hypotheses, textual evidence and open questions.',kind:'Research register'})}));
+if(wanted('language')){
+jobs.push(safe('Pāli pericopes',async()=>{const d=await parse('/pali/pericopes/');for(const a of d.querySelectorAll('a.pcLibraryCard'))add('language',{title:text(a.querySelector('h3')),href:local(a.getAttribute('href')),description:text(a.querySelector('p')),ref:text(a.querySelector('.pcSource')),kind:'Recurring passage'})}));
+jobs.push(safe('Pāli vocabulary',async()=>{const parts=await Promise.allSettled(Array.from({length:24},(_,i)=>json('/pali/vocabulary/data/cards-'+String(i+1).padStart(2,'0')+'.json')));if(parts.some(p=>p.status==='rejected'))errors.push('part of the vocabulary');for(const part of parts){if(part.status!=='fulfilled')continue;for(const c of part.value){if(!Array.isArray(c)||!Array.isArray(c[2]))continue;add('language',{title:c[0],href:'/pali/vocabulary/?practice='+encodeURIComponent(c[0]),description:c[2].map(g=>g[1]).join(' · '),keywords:(c[3]||[]).join(' '),kind:'Vocabulary headword'})}}}));
+add('language',{title:'Dhammapada',href:'/dhammapada.html',description:'Interactive verse study, vocabulary and memorization',kind:'Verse collection'});
+}
+await Promise.all(jobs);render();
+}run();})();

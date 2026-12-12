@@ -28,3 +28,6 @@ button.onclick=async()=>{button.disabled=true;try{const id=auth.currentUser?.uid
 if(document.querySelector('.audio-pending[data-verse]'))import('./private-audio.js?v=4').then(m=>m.initPrivateAudio(auth)).catch(()=>{});
 
 if(document.querySelector('#passage .word,.word-disclosure'))import('./shared-vocabulary.js?v=1').then(m=>m.initSharedVocabulary(auth)).catch(console.warn);
+
+/* Mount the shared navigation once; safe when another page script also requests it. */
+import('/assets/site-navigation.js?v=1').catch(()=>{});

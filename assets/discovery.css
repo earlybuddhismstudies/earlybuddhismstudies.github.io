@@ -1,0 +1,62 @@
+/* Discovery pages use the same editorial paper and type as the research articles. */
+.discovery-home .home-shell{max-width:1160px;margin:0 auto;padding:0 clamp(20px,4vw,46px) 46px}
+.discovery-home .home-hero{padding:32px 0 26px;border-bottom:1px solid var(--ebs-line)}
+.discovery-home .home-wheel{width:32px!important;height:32px!important;margin-bottom:8px}
+.discovery-home h1{font-size:clamp(35px,5.1vw,62px);line-height:1.12;margin:10px 0}
+.discovery-home .home-hero>p:first-of-type{font-size:clamp(18px,2vw,22px);color:var(--ebs-heading);margin:12px 0 5px}
+.discovery-home .home-hero .home-intro{font-size:15px;max-width:69ch;color:var(--ebs-muted);margin:5px auto 13px}
+.discovery-intro-link{font-weight:600;font-size:14px;text-decoration:none;display:inline-block;padding:4px 0;border-bottom:1px dotted var(--ebs-accent)}
+.discovery-primary,.discovery-secondary,.discovery-examples{margin:27px 0 0}
+.discovery-home .discovery-section-label{font-size:22px;margin:0 0 12px}
+.discovery-kicker{font:650 11px/1.5 var(--ebs-sans);text-transform:uppercase;letter-spacing:.095em;color:#775130;display:block}
+.discovery-pillar-grid{display:grid;grid-template-columns:minmax(0,1.13fr) minmax(0,1fr);gap:12px}
+.discovery-pillar{display:flex;flex-flow:column;align-items:flex-start;gap:8px;min-width:0;padding:20px 24px;border:1px solid var(--ebs-edge);border-radius:var(--ebs-radius);background:var(--ebs-panel);text-decoration:none!important;color:var(--ebs-ink)!important;transition:background .15s,border-color .15s}
+.discovery-pillar:hover{background:var(--ebs-soft);border-color:var(--ebs-accent)}
+.pillar-main{grid-row:span 2;background:linear-gradient(115deg,#f3e6d3 0%,#f9f1e6 62%,#fdfaf4 100%);padding:26px 30px;border-left:2px solid var(--ebs-accent)}
+.discovery-pillar h3{font-size:clamp(23px,2.4vw,29px);line-height:1.2;margin:0}
+.discovery-pillar.pillar-main h3{font-size:clamp(30px,3.3vw,43px);letter-spacing:-.032em}
+.discovery-pillar p{font-size:15px;line-height:1.55;color:#5f5143;margin:0}
+.pillar-main p{font-size:17px;max-width:54ch}
+.pillar-main .pillar-detail{font-size:12px;font-weight:600;margin:8px 0;color:#674826}
+.discovery-action{font:650 14px/1.4 var(--ebs-sans);color:var(--ebs-ochre)!important;text-decoration:none!important;margin-top:auto;display:inline-block;padding:7px 0 0}
+.discovery-action:hover{text-decoration:underline dotted!important;text-underline-offset:4px}
+.discovery-secondary-grid,.discovery-examples-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.discovery-secondary-link,.theme-entry{display:flex;align-items:center;justify-content:space-between;gap:16px;text-decoration:none!important;color:var(--ebs-ink)!important;border-top:1px solid var(--ebs-edge);padding:15px 4px}
+.discovery-secondary-link:hover,.theme-entry:hover{background:var(--ebs-tint)}
+.discovery-secondary-link h3,.theme-entry h3{font-size:23px;margin:0 0 4px;line-height:1.3}
+.discovery-secondary-link p,.theme-entry p{margin:0;font:15px/1.55 var(--ebs-sans);color:var(--ebs-muted)}
+.discovery-secondary-link>span,.theme-entry>span{font-size:20px;color:var(--ebs-ochre)}
+.discovery-example{display:flex;flex-direction:column;gap:7px;margin:0!important;padding:20px!important;min-width:0}
+.discovery-example h3{font-size:23px;line-height:1.3;margin:0}
+.discovery-example p{margin:0;font-size:14px;line-height:1.55}
+.mini-comparison{margin:12px 0 4px;padding:12px 0 0;border-top:1px solid var(--ebs-line)}
+.mini-comparison>div{display:grid;grid-template-columns:minmax(100px,126px) minmax(32px,1fr) 20px;align-items:center;gap:9px;margin:9px 0;font:13px/1.5 var(--ebs-sans)}
+.mini-bar{display:block;background:linear-gradient(90deg,#aa763e,#c09a69);height:9px;border-radius:8px;width:var(--extent)}
+.mini-comparison figcaption{font:12px/1.5 var(--ebs-sans);color:var(--ebs-muted);margin-top:12px}
+.discovery-example .example-sources{font-size:12px;color:var(--ebs-muted);margin:7px 0}
+.language-example{padding:14px 0;margin:8px 0;border-top:1px solid var(--ebs-line);border-bottom:1px solid var(--ebs-line)}
+.language-example .demo-pali{font:21px/1.65 var(--ebs-serif);margin:0 0 8px;color:var(--ebs-heading)}
+.demo-pali button{font:inherit;color:inherit;background:none;border:0;padding:0;text-decoration:underline dotted;text-underline-offset:4px;text-decoration-color:#a57b49;cursor:pointer;line-height:1.6}
+.demo-pali button.is-preview{color:#71411e;text-decoration-color:#71411e}
+.demo-english span{border-radius:3px}
+.demo-english .is-matched{background:#f0dfbf;box-shadow:0 1px #bd9462}
+.language-example .demo-meaning{font:12px/1.5 var(--ebs-sans);color:#5f5143;margin-top:10px}
+.discovery-disclosure{margin:32px 0 0;font:13px/1.6 var(--ebs-sans);color:var(--ebs-muted)}
+.themes-shell{max-width:980px;margin:35px auto 0!important;padding:0 clamp(22px,4vw,42px) 48px!important}
+.themes-heading{padding:0 0 18px;border-bottom:1px solid var(--ebs-line)}
+.themes-heading h1{font-size:clamp(37px,5vw,55px);line-height:1.13;margin:8px 0 14px}
+.themes-heading p{max-width:72ch;margin:0 0 12px;font-size:17px}
+.themes-heading .theme-note{font-size:14px;color:var(--ebs-muted);margin:0}
+.themes-shell h2{font-size:28px;margin:27px 0 14px}
+.theme-directory{border-bottom:1px solid var(--ebs-edge)}
+.theme-entry{padding:18px 12px}
+.theme-entry .discovery-kicker{margin-bottom:5px}
+.atlas-section{margin:32px 0;padding:22px 25px;border:1px solid var(--ebs-edge);border-left:2px solid var(--ebs-accent);border-radius:var(--ebs-radius);background:var(--ebs-panel)}
+.atlas-section h2{margin:6px 0 9px}
+.atlas-section h2 a{text-decoration:none}
+.atlas-section>p{font-size:15px;max-width:78ch;margin:0 0 14px}
+.atlas-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px}
+.atlas-links a{display:flex;justify-content:space-between;align-items:center;gap:8px;text-decoration:none;border-bottom:1px solid var(--ebs-line);padding:10px 0;font:500 14px/1.5 var(--ebs-sans)}
+.atlas-links a:hover{background:var(--ebs-soft)}
+.atlas-section>.discovery-action{margin-top:13px}
+@media(max-width:700px){.discovery-pillar-grid,.discovery-secondary-grid,.discovery-examples-grid,.atlas-links{grid-template-columns:1fr}.pillar-main{grid-row:auto}.discovery-pillar{padding:18px 20px}.discovery-home .home-hero{padding:25px 0 22px}.discovery-primary{margin-top:22px}.atlas-section{padding:18px}.theme-entry{padding:15px 3px}}
