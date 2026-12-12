@@ -120,7 +120,8 @@ function enhance() {
     const glyph=el('span',null,'→');glyph.setAttribute('aria-hidden','true');a.append(glyph);railHead.append(a);
   }
   if (primarySynth) {
-    const a=link(fragment(primarySynth.id),'Read the full synthesis','synthesis-link');
+    const synthesisLabel = /core findings/i.test(titleOf(primarySynth)) ? 'Read the core findings' : 'Read the full synthesis';
+    const a=link(fragment(primarySynth.id),synthesisLabel,'synthesis-link');
     a.append(el('span',null,'→'));railHead.append(a);
   }
   if (status) railHead.append(el('p','evidence-status',status));
@@ -187,7 +188,9 @@ function enhance() {
   articleHeader.append(heading);
   for (const p of mast.querySelectorAll('.concept-description')) {p.classList.add('legacy-description');articleHeader.append(p);}
   const body=el('div','article-flow');
-  const mtoc=el('details','mobile-toc');mtoc.append(el('summary',null,'Contents'),makeNav(toc));body.append(mtoc);
+  const mtoc=el('details','mobile-toc');mtoc.append(el('summary',null,'Contents'),makeNav(toc));
+  const relatedNav=side.querySelector('.other');if (relatedNav) mtoc.append(relatedNav.cloneNode(true));
+  body.append(mtoc);
   // Keep the original browse section, but move it behind a labelled disclosure.
   if (gridSection) {
     const oldIndex=el('details','research-disclosure');
@@ -211,7 +214,7 @@ function start() {
   if (document.body.classList.contains('concept-article-page')) { revealHash(true); return; }
   if (!/^\/study\/[a-z0-9-]+\/(?:index\.html)?$/.test(location.pathname)) return;
   if (!document.querySelector('body > main .concept-masthead')) return;
-  const css=el('link');css.rel='stylesheet';css.href='/assets/concept-article.css?v=1';
+  const css=el('link');css.rel='stylesheet';css.href='/assets/concept-article.css?v=2';
   css.addEventListener('load',()=>{try{enhance()}catch(e){console.error('Concept reading layout:',e)}},{once:true});
   document.head.append(css);
 }
