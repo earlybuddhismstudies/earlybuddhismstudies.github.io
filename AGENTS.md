@@ -42,3 +42,5 @@ Pāli words throughout EBS should ordinarily support hover, focus and tap explan
 
 ## Analytical figures
 Analytical figures use a restrained shared visual language: small outlined nodes, thin directional connectors, muted saffron accents, English labels and italic serif Pāli. Use geometry appropriate to the relationship (horizontal, vertical, circular, branching or reciprocal), not a fixed layout. Avoid large cards, shadows and decorative color. Preserve accessible HTML labels and contextual Pāli lookup; cite sources and distinguish interpretive models from canonical sequences. Reuse /assets/analytical-models.css and extend it for new geometries.
+
+Sutta study reading order: place Practice Implications before Connections. Connections is the final substantive section, guiding readers onward after the focal discourse has been studied.
