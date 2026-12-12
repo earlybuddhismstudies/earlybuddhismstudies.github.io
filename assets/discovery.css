@@ -1,9 +1,9 @@
 /* Discovery pages use the same editorial paper and type as the research articles. */
 .discovery-home .home-shell{max-width:1160px;margin:0 auto;padding:0 clamp(20px,4vw,46px) 46px}
-.discovery-home .home-hero{padding:32px 0 26px;border-bottom:1px solid var(--ebs-line)}
+.discovery-home .home-hero{padding:26px 0 23px;border-bottom:1px solid var(--ebs-line)}
 .discovery-home .home-wheel{width:32px!important;height:32px!important;margin-bottom:8px}
 .discovery-home h1{font-size:clamp(35px,5.1vw,62px);line-height:1.12;margin:10px 0}
-.discovery-home .home-hero>p:first-of-type{font-size:clamp(18px,2vw,22px);color:var(--ebs-heading);margin:12px 0 5px}
+.discovery-home .home-hero>p:first-of-type{font-size:clamp(18px,2vw,22px);color:var(--ebs-heading);margin:12px auto 5px;max-width:960px}
 .discovery-home .home-hero .home-intro{font-size:15px;max-width:69ch;color:var(--ebs-muted);margin:5px auto 13px}
 .discovery-intro-link{font-weight:600;font-size:14px;text-decoration:none;display:inline-block;padding:4px 0;border-bottom:1px dotted var(--ebs-accent)}
 .discovery-primary,.discovery-secondary,.discovery-examples{margin:27px 0 0}
@@ -60,3 +60,4 @@
 .atlas-links a:hover{background:var(--ebs-soft)}
 .atlas-section>.discovery-action{margin-top:13px}
 @media(max-width:700px){.discovery-pillar-grid,.discovery-secondary-grid,.discovery-examples-grid,.atlas-links{grid-template-columns:1fr}.pillar-main{grid-row:auto}.discovery-pillar{padding:18px 20px}.discovery-home .home-hero{padding:25px 0 22px}.discovery-primary{margin-top:22px}.atlas-section{padding:18px}.theme-entry{padding:15px 3px}}
+.discovery-example .example-sources a{ text-decoration-line:underline;text-decoration-style:solid;text-decoration-color:currentColor }
