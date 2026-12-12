@@ -110,7 +110,7 @@ body.concept-article-page{background:var(--paper);color:var(--ink);font:17px/1.7
 .concept-article-page .article-heading .legacy-description{font:18px/1.6 var(--sans);color:var(--muted);margin:0 0 16px;max-width:75ch}
 .concept-article-page .article-heading .legacy-description:first-of-type{font-size:19px}
 .concept-article-page .evidence-status{margin:9px 0 0;color:#735d46;font-size:11px}
-.concept-article-page .evidence-group .entry-name{min-width:0;overflow-wrap:anywhere}
+.concept-article-page .evidence-group .entry-name{min-width:0;overflow-wrap:break-word}
 .concept-article-page .evidence-group .entry-source{display:block;font-size:11px;color:#806e5a;line-height:1.35;margin-top:2px}
 .concept-article-page .evidence-group .entry-title{display:block;line-height:1.35}
 .concept-article-page .evidence-group .register-row{padding:6px 2px;border-bottom:1px solid #ebdecd}
@@ -334,7 +334,7 @@ body.concept-article-page{--paper:#fffdf8;--ink:#302d27;--muted:#72675b;--line:#
 /* Reader-oriented, source-linked concept articles. */
 .concept-article-page .reader-article .lead{font-size:18px;line-height:1.68}
 .concept-article-page .reader-article article>section:first-child{margin-top:0}
-.concept-article-page .reader-article #references li{overflow-wrap:anywhere}
+.concept-article-page .reader-article #references li{overflow-wrap:break-word}
 .concept-article-page .reader-article .reader-scope{font-size:14px;color:var(--muted);line-height:1.55}
 .concept-article-page .reader-article .research-disclosure>.concept-view{max-width:none;min-width:0}
 .concept-article-page .reader-article .research-disclosure>.concept-view>section{margin-top:24px}
@@ -376,4 +376,13 @@ body.concept-article-page{--paper:#fffdf8;--ink:#302d27;--muted:#72675b;--line:#
 @media(max-width:600px){
  .concept-article-page .comparison{table-layout:auto}
  .concept-article-page .comparison th,.concept-article-page .comparison td{word-break:normal;overflow-wrap:break-word}
+}
+
+/* Keep a single research group full-width, and preserve reading space on narrow phones. */
+@media(max-width:760px){
+ .concept-article-page .rail-mobile nav>.evidence-group:only-child{grid-column:1/-1}
+}
+@media(max-width:380px){
+ .concept-article-page .article-heading h1{font-size:clamp(2rem,10vw,2.6rem);overflow-wrap:break-word;-webkit-hyphens:none;hyphens:none}
+ .concept-article-page .reader-article-source .ebs-model{padding-inline:12px}
 }
