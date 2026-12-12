@@ -8,3 +8,5 @@
 
 /* Keep inline Pāli lookup tokens inline within canonical list labels. */
 .ebs-text-list li>span{display:block}.ebs-text-list li>span span,.ebs-text-list li>span a{display:inline;white-space:normal}.ebs-text-list li>span[lang=pi]{white-space:normal;overflow-wrap:normal}
+
+.ebs-paired-flow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:18px;row-gap:5px;padding:18px 0 12px;align-items:stretch}.ebs-paired-node{display:flex;flex-direction:column;align-items:center;text-align:center;gap:5px;line-height:1.4;font-size:.92rem;min-width:0}.ebs-paired-circle{display:grid;place-items:center;width:25px;height:25px;border:1px solid #a17a3d;border-radius:50%;color:#76501e;font-size:11px;flex-shrink:0}.ebs-paired-node em{font-family:Georgia,serif;color:#81735e;font-size:.88rem}.ebs-paired-arrow{text-align:center;color:#a17a3d;font-size:19px;line-height:1.2;padding:4px 0}.ebs-paired-node span,.ebs-paired-node em{overflow-wrap:normal}.ebs-paired-node em span{display:inline}
