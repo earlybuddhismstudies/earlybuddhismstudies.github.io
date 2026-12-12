@@ -370,3 +370,10 @@ body.concept-article-page{--paper:#fffdf8;--ink:#302d27;--muted:#72675b;--line:#
 .concept-article-page .relationship-summary{margin:13px 0 5px;font-size:14px;line-height:1.55;color:var(--ebs-ink)}
 .concept-article-page .concept-relationship figcaption{font:12px/1.55 var(--ebs-sans);color:var(--ebs-muted)}
 @media(max-width:650px){.concept-article-page .relationship-items{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* On narrow screens, size comparison columns by their content, not
+   fixed fractions that may be smaller than the longest ordinary word. */
+@media(max-width:600px){
+ .concept-article-page .comparison{table-layout:auto}
+ .concept-article-page .comparison th,.concept-article-page .comparison td{word-break:normal;overflow-wrap:break-word}
+}

@@ -53,3 +53,6 @@ Research questions may be motivated by contributor hypotheses, but conclusions m
 
 ## Living path synthesis
 Maintain /texts/dhamma-path.html as an evolving evidence map. After each substantial discourse study, assess whether it adds, qualifies or contradicts a relationship; update the map and its sources accordingly. Do not force every discourse into a linear sequence. Keep unresolved milestones and parallel-review status explicit.
+
+## Responsive typography and tables
+Keep words intact across the site: use normal word boundaries, disable automatic hyphenation (including WebKit), and use emergency wrapping only where a single token genuinely exceeds its available line. Avoid `overflow-wrap:anywhere` on editorial table cells, as it allows intrinsic columns to collapse to individual letters. Use content-aware column sizing on narrow screens, reduce padding before reducing readability, and contain genuinely wide data tables in their own horizontally scrollable region. Check representative pages and diagrams at narrow mobile widths (320–430px), including long Pāli words and hover/tap glosses. Do not remove real compound hyphens or alter source text.

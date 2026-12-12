@@ -47,3 +47,8 @@ a:hover { text-decoration-color: var(--ebs-ochre); }
   text-decoration-color: currentColor;
 }
 sup a { text-decoration-style: solid; text-decoration-color: currentColor; }
+
+/* Editorial typography: keep words intact unless a token is wider than
+   its available line. Do not insert automatic hyphens (including Safari). */
+html{-webkit-hyphens:none;hyphens:none;word-break:normal}
+:where(th,td){overflow-wrap:break-word}
