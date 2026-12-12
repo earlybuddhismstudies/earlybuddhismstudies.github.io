@@ -1,6 +1,6 @@
 /* Shared concept-reading layout. Original registers and source HTML remain authoritative.
    Only landing pages are enhanced; collection pages, archive and language tools are unchanged. */
-const conceptNames = {"anatta":"Anattā","anicca":"Anicca","anupubbikatha":"Anupubbikathā","anussati":"Anussati","appamada":"Appamāda","avijja":"Avijjā","ayatana":"Āyatana","bhava":"Bhava","bhavana":"Bhāvanā","bojjhanga":"Bojjhaṅga","dhammavicaya":"Dhammavicaya","brahmavihara":"Brahmavihāra","cetana":"Cetanā","cittekaggata":"Cittekaggatā","indriya":"Indriya","manasikara":"Manasikāra","moha":"Moha","nibbana":"Nibbāna","nimitta":"Nimitta","nirodha":"Nirodha","panna":"Paññā","paritta":"Paritta","phassa":"Phassa","rakkha":"Rakkhā","samadhi":"Samādhi","sammaditthi":"Sammādiṭṭhi","sankhara":"Saṅkhāra","sanna":"Saññā","sati":"Sati","satipatthana":"Satipaṭṭhāna","sila":"Sīla","sotapatti":"Sotāpatti","tanha":"Taṇhā","upadana":"Upādāna","vedana":"Vedanā","vicara":"Vicāra","vitakka":"Vitakka","viveka":"Viveka"};
+const conceptNames = {"anatta":"Anattā","anicca":"Anicca","anupubbikatha":"Anupubbikathā","anussati":"Anussati","appamada":"Appamāda","avijja":"Avijjā","ayatana":"Āyatana","bhava":"Bhava","bhavana":"Bhāvanā","bojjhanga":"Bojjhaṅga","dhammavicaya":"Dhammavicaya","brahmavihara":"Brahmavihāra","cetana":"Cetanā","cittekaggata":"Cittekaggatā","indriya":"Indriya","kaya":"Kāya","ajjhatta-bahiddha":"Ajjhatta & Bahiddhā","manasikara":"Manasikāra","moha":"Moha","nibbana":"Nibbāna","nimitta":"Nimitta","nirodha":"Nirodha","panna":"Paññā","paritta":"Paritta","phassa":"Phassa","rakkha":"Rakkhā","samadhi":"Samādhi","sammaditthi":"Sammādiṭṭhi","sankhara":"Saṅkhāra","sanna":"Saññā","sati":"Sati","satipatthana":"Satipaṭṭhāna","sila":"Sīla","sotapatti":"Sotāpatti","tanha":"Taṇhā","upadana":"Upādāna","vedana":"Vedanā","vicara":"Vicāra","vitakka":"Vitakka","viveka":"Viveka"};
 const el = (tag, cls, txt) => {
   const node = document.createElement(tag);
   if (cls) node.className = cls;
@@ -56,12 +56,12 @@ function makeNav(items) {
 function enhance() {
   if (document.body.classList.contains('concept-article-page')) return;
   const slug=location.pathname.match(/^\/study\/([a-z0-9-]+)\/(?:index\.html)?$/)?.[1];
-  if (!slug || !conceptNames[slug]) return;
+  if (!slug) return;
   const main=document.querySelector('body > main'), header=document.querySelector('body > header');
   const old=document.querySelector('body > aside.wiki-sidebar'), view=main?.querySelector('.concept-view.study-view');
   const mast=view?.querySelector(':scope > .concept-masthead'), heading=mast?.querySelector('h1');
   const reading=view?.querySelector(':scope > .reader-article-source');
-  if (!main || !header || !old || !view || !heading) return;
+  if (!main || !header || !old || !view || !heading || (!conceptNames[slug] && !reading)) return;
   const name=reading?.dataset.readerTitle || heading.textContent.trim();
   const direct=[...view.children];
   const gridSection=direct.find(n=>n.querySelector(':scope > .study-grid'));

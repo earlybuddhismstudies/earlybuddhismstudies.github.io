@@ -52,3 +52,9 @@
  .ebs-model-split,.ebs-study-pair{grid-template-columns:1fr;gap:16px}
  .ebs-model-split>.ebs-text-list,.ebs-study-pair>.ebs-text-list{padding:14px 16px}
 }
+
+/* Concept reading columns can be narrower than the viewport; use container width. */
+.concept-article-page .reader-article-source article{container-type:inline-size}
+.concept-article-page .reader-article-source .ebs-model,.concept-article-page .reader-article-source .ebs-text-list{border:1px solid #e7dac8;border-radius:12px;background:linear-gradient(100deg,#f7f0e3,#faf7ef)}
+@container (max-width:650px){.concept-article-page .reader-article-source .ebs-model-split{grid-template-columns:minmax(0,1fr);gap:16px}}
+.concept-article-page .reader-article-source .ebs-model-node{width:100%;min-width:0}.concept-article-page .reader-article-source .ebs-model-label{min-width:0;overflow-wrap:break-word;hyphens:none}
