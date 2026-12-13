@@ -23,7 +23,11 @@
       host.replaceChildren(...sections.filter(([,cards]) => cards.length).map(([title,cards]) => {
         const section = document.createElement('section'); section.className = 'ts-theme-group';
         const heading = document.createElement('h3'); heading.textContent = title;
-        section.append(heading,grid(cards)); return section;
+        const header = document.createElement('div'); header.className = 'ts-theme-heading';
+        const count = document.createElement('span'); count.className = 'ts-theme-count';
+        count.textContent = `${cards.length} ${cards.length === 1 ? 'study' : 'studies'}`;
+        header.append(heading, count);
+        section.append(header, grid(cards)); return section;
       }));
       note.textContent = 'Grouped by a primary research theme; many discourses also contribute to other themes.';
     } else {
