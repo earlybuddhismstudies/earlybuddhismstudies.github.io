@@ -60,16 +60,16 @@
 .vocab-target select {max-width:100%;min-height:36px;background:transparent;color:var(--ebs-heading);border:1px solid var(--ebs-control-edge);border-radius:6px;padding:5px 8px;font:500 14px/1.35 var(--ebs-sans)}
 .vocab-app .vocab-example-toggle {font:13px/1.4 var(--ebs-sans);min-height:40px;gap:9px}
 .vocab-app .vocab-example-toggle input {
- appearance:none;-webkit-appearance:none;width:36px;height:20px;flex:none;
+ appearance:none;-webkit-appearance:none;box-sizing:border-box;width:36px;height:20px;min-height:20px;padding:0;flex:none;
  border:1px solid #bda98e;border-radius:12px;background:#e8ddcd;
  position:relative;transition:background .15s;
 }
 .vocab-app .vocab-example-toggle input::after {
- content:"";width:14px;height:14px;border-radius:50%;background:#fffdf8;
- position:absolute;left:2px;top:2px;transition:transform .15s;
+ content:"";width:16px;height:16px;border-radius:50%;background:#fffdf8;
+ position:absolute;left:1px;top:50%;transform:translateY(-50%);transition:transform .15s;
 }
 .vocab-app .vocab-example-toggle input:checked {background:#ae8954;border-color:#ae8954}
-.vocab-app .vocab-example-toggle input:checked::after {transform:translateX(16px)}
+.vocab-app .vocab-example-toggle input:checked::after {transform:translate(16px,-50%)}
 .vocab-app :is(input,select,button,summary):focus-visible {outline:2px solid var(--ebs-focus);outline-offset:3px}
 .vocab-app-metrics {display:flex;flex-wrap:wrap;gap:5px 22px;padding:12px 0 16px;font:12px/1.6 var(--ebs-sans);color:var(--ebs-muted)}
 .vocab-app-metrics strong {color:var(--ebs-heading);font-weight:600}
