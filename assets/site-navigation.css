@@ -13,3 +13,9 @@ body>nav.ebs-global-nav :is(a,input,button):focus-visible{outline:2px solid var(
 body:has(>nav.ebs-global-nav)>header .headnav{display:none}
 @media(min-width:901px){body:not(.concept-article-page):has(>aside.wiki-sidebar)>nav.ebs-global-nav{margin-left:var(--concept-sidebar,255px)}}
 @media(max-width:700px){body>nav.ebs-global-nav .ebs-global-inner{padding:6px 16px 10px;gap:5px 10px}body>nav.ebs-global-nav .ebs-global-links{font-size:12px;gap:1px 13px}body>nav.ebs-global-nav a{padding:6px 0}body>nav.ebs-global-nav .ebs-global-search{flex:1 1 100%;max-width:500px}}
+
+/* Text Studies: use the same reading measure and gutters as the main article.
+   Keep the full-width navigation rule; only the inner content is aligned. */
+body.text-studies-page>nav.ebs-global-nav .ebs-global-inner{max-width:1080px;padding-inline:32px}
+body.text-studies-page.sutta-study-page>nav.ebs-global-nav .ebs-global-inner{max-width:1160px;padding-inline:clamp(18px,3vw,38px)}
+@media(max-width:720px){body.text-studies-page:not(.sutta-study-page)>nav.ebs-global-nav .ebs-global-inner{padding-inline:18px}}

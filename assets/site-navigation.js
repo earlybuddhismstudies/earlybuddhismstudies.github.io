@@ -7,7 +7,7 @@
     const existing=document.querySelector('body > .ebs-global-nav');
     if(existing){const a=existing.querySelector('a[href="/early-buddhist-texts.html"]');if(a)a.textContent='Text Studies';return;}
     const header=document.querySelector('body > header');if(!header)return;
-    if(!document.querySelector('link[data-ebs-global-nav]')){const css=document.createElement('link');css.rel='stylesheet';css.href='/assets/site-navigation.css?v=1';css.dataset.ebsGlobalNav='';document.head.append(css)}
+    if(!document.querySelector('link[data-ebs-global-nav]')){const css=document.createElement('link');css.rel='stylesheet';css.href='/assets/site-navigation.css?v=2';css.dataset.ebsGlobalNav='';document.head.append(css)}
     const path=location.pathname.replace(/index\.html$/,'');
     const atlas=/^\/(?:buddhas-world|buddha|people|world-[a-z-]+)\.html$/.test(path);
     const thematic=atlas||/^\/(?:thematic-studies|lay-teachings|women-in-early-buddhism|rejected-views|faq)\.html$/.test(path);
