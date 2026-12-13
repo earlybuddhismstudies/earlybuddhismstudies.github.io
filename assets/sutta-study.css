@@ -6,6 +6,12 @@
 .sutta-study-page .ts-hero .ts-lead{font:italic clamp(17px,2vw,22px)/1.45 var(--ebs-serif);color:#655344;max-width:65ch;margin-bottom:14px}
 .sutta-study-page .ts-hero .ts-status{max-width:88ch;margin:0;padding-top:12px;border-top:1px solid #e3d5c1;color:#65594d}
 .sutta-study-page .ts-reading-nav{display:flex;align-items:center;gap:5px 15px;padding:12px 0;margin:16px 0 4px;background:transparent;border:0;border-bottom:1px solid var(--ebs-line);border-radius:0}
+/* The hero's editorial hairline and the navigation's lower hairline frame
+   the links. Put the vertical spacing on the nav, not on the hero + nav
+   margins, so the link group is evenly centred, including when it wraps. */
+body.sutta-study-page:not(.discovery-home) .ts-hero:has(+ .ts-reading-nav){padding-bottom:0!important}
+body.sutta-study-page:not(.discovery-home) .ts-reading-nav{padding-block:20px!important}
+body.sutta-study-page:not(.discovery-home) .ts-hero+.ts-reading-nav{margin-top:0}
 .sutta-study-page .ts-reading-nav a{color:#6d523a;font-size:14px;font-weight:600;padding:4px 0;text-decoration:none;border-bottom:1px solid transparent}
 .sutta-study-page .ts-reading-nav a:hover,.sutta-study-page .ts-reading-nav a:focus-visible{border-bottom-color:var(--ebs-ochre);color:var(--ebs-ochre)}
 .sutta-study-page .ts-section{padding:30px 0 24px;scroll-margin-top:65px;min-width:0;container-type:inline-size}
