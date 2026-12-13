@@ -37,55 +37,37 @@
   }
 
   const morphNorm=s=>String(s).toLowerCase().normalize('NFC').replace(/ṁ/g,'ṃ');
-  let morphData, wordDialog, lookupSerial=0;
-  function loadMorph(){
-    if(!morphData)morphData=fetch('/pali/inflections/meta.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(m=>Promise.all(Array.from({length:m.chunks},(_,i)=>fetch('/pali/inflections/data/words-'+String(i+1).padStart(2,'0')+'.json?v=2').then(r=>{if(!r.ok)throw Error();return r.json()})))).then(a=>a.flat()).catch(e=>{morphData=null;throw e});
-    return morphData;
-  }
-  function node(tag,txt){const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;return n}
-  async function wordLookup(token,headword,ex,isTarget){
-    const serial=++lookupSerial;
-    if(!wordDialog){
-      wordDialog=node('dialog');wordDialog.setAttribute('aria-label','Pāli word information');wordDialog.style.cssText='max-width:min(36rem,90vw);max-height:80vh;overflow:auto;padding:1.2rem;border:1px solid #999;border-radius:12px;background:Canvas;color:CanvasText';
-      document.body.append(wordDialog);
-      wordDialog.addEventListener('click',e=>{if(e.target===wordDialog)wordDialog.close()});
-    }
-    const close=node('button','Close ×');close.type='button';close.onclick=()=>wordDialog.close();
-    const title=node('h2',token),body=node('div');wordDialog.replaceChildren(close,title,body);
-    const q=morphNorm(token),matches=deck.filter(c=>morphNorm(c[0])===q||c[3].some(f=>morphNorm(f)===q));
-    const selected=isTarget?deck.find(c=>c[0]===headword):null;
-    if(isTarget&&ex.english)body.append(node('p','In this example: '+ex.english));
-    for(const c of (selected?[selected]:matches.slice(0,12)))body.append(node('p',c[0]+' — '+c[2].map(x=>x.join(': ')).join('; ')));
-    const link=node('a','Look up in Digital Pāḷi Dictionary');link.href='https://dpdict.net/?q='+encodeURIComponent(token);link.target='_blank';link.rel='noopener';body.append(link);
-    const status=node('p','Loading grammatical forms…');body.append(status);
-    if(!wordDialog.open)wordDialog.showModal();
-    try{
-      const data=await loadMorph();if(serial!==lookupSerial)return;
-      const rows=data.filter(w=>isTarget?morphNorm(w[0])===morphNorm(headword):morphNorm(w[0])===q||w[6].some(([,fs])=>fs.some(f=>morphNorm(f)===q)));
-      status.textContent=rows.length?'Possible grammatical analyses (context may disambiguate):':'No inflection table available in the current dataset. Use the dictionary link above.';
-      for(const w of rows){
-        body.append(node('h3',w[0]+' — '+w[3]));
-        const table=node('table');table.style.cssText='width:100%;font-size:.9rem;border-collapse:collapse';
-        for(const [label,forms] of w[6]){
-          const tr=node('tr'),td=node('td');tr.append(node('th',label));
-          forms.forEach((f,i)=>{if(i)td.append(document.createTextNode(' · '));const n=node(morphNorm(f)===q?'mark':'span',f);td.append(n)});
-          tr.append(td);table.append(tr);
-        }
-        const possible=w[6].filter(([,fs])=>fs.some(f=>morphNorm(f)===q)).map(([label])=>label);
-        if(possible.length)body.append(node('p','Matching form: '+possible.join(' / ')));
-        const details=node('details');details.open=isTarget;details.append(node('summary','Full inflection table'),table);body.append(details);
-      }
-    }catch(e){if(serial===lookupSerial)status.textContent='Inflection data unavailable. Use the dictionary link above.'}
-  }
+  const EXAMPLE_PREF='ebs-vocabulary-show-examples';
+  let examplesEnabled=true;
+  try{examplesEnabled=localStorage.getItem(EXAMPLE_PREF)!=='false'}catch{}
   function renderExample(ex,c){
     const el=$('examplePi');el.replaceChildren();let pos=0;
-    const targetStart=morphNorm(ex.pi).indexOf(morphNorm(ex.form)),targetEnd=targetStart+ex.form.length;
-    for(const m of ex.pi.matchAll(/[\p{L}\p{M}]+/gu)){
+    const tokens=[...ex.pi.matchAll(/[\p{L}\p{M}]+/gu)];
+    const form=morphNorm(ex.form);
+    const protectedForms=new Set([c[0],c[5],ex.form,...c[3]].filter(Boolean).map(morphNorm));
+    // Match exact recorded inflections and all repeated occurrences. For a
+    // source form embedded in a compound or joined particle, protect the
+    // whole token, rather than exposing its answer via an alternative lemma.
+    const joined=!tokens.some(m=>morphNorm(m[0])===form);
+    const ranges=[];
+    if(joined&&form){
+      const text=morphNorm(ex.pi);
+      for(let i=text.indexOf(form);i>=0;i=text.indexOf(form,i+form.length))ranges.push([i,i+form.length]);
+    }
+    for(const m of tokens){
       el.append(document.createTextNode(ex.pi.slice(pos,m.index)));
-      const target=targetStart>=0&&m.index>=targetStart&&m.index<targetEnd;
-      const b=node('button',m[0]);b.type='button';b.style.cssText='font:inherit;color:inherit;background:none;border:0;padding:0;text-decoration:underline dotted;cursor:pointer;'+(target?'font-weight:700;':'');
-      b.setAttribute('aria-label','Word information: '+m[0]);b.onclick=e=>{e.stopPropagation();wordLookup(m[0],c[0],ex,target)};
-      el.append(b);pos=m.index+m[0].length;
+      const target=protectedForms.has(morphNorm(m[0]))||ranges.some(([a,b])=>m.index<b&&m.index+m[0].length>a);
+      const span=document.createElement(target?'strong':'span');span.textContent=m[0];
+      if(target){
+        span.className='vocab-target-word';span.setAttribute('data-no-pali-lookup','');
+      }else{
+        // The common EBS lookup deliberately skips automatic scanning on
+        // practice pages. Explicit opt-in keeps the question word protected.
+        span.className='ebs-pali-word';span.dataset.ebsLookup=m[0];
+        span.tabIndex=0;span.setAttribute('role','button');span.setAttribute('aria-expanded','false');
+        span.setAttribute('aria-label',m[0]+' — Pāli word explanation');
+      }
+      el.append(span);pos=m.index+m[0].length;
     }
     el.append(document.createTextNode(ex.pi.slice(pos)));
   }
@@ -104,15 +86,25 @@
     const list=exampleList(c),ex=list[exampleIndex];
     let nav=$('exampleNav');
     if(!nav){nav=document.createElement('div');nav.id='exampleNav';nav.style.cssText='display:flex;align-items:center;justify-content:center;gap:12px;font:12px system-ui;max-width:100%';$('exampleRef').after(nav)}
-    nav.hidden=list.length<2;nav.replaceChildren();
-    if(!ex)return;
+    nav.hidden=!examplesEnabled||list.length<2;nav.replaceChildren();
+    for(const id of ['examplePi','exampleRef','exampleEn'])$(id).hidden=true;
+    if(!examplesEnabled||!ex){$('examplePi').replaceChildren();$('exampleEn').replaceChildren();return;}
     renderExample(ex,c);$('examplePi').hidden=false;$('exampleRef').textContent=ex.ref.toUpperCase();$('exampleRef').hidden=false;
+    if(revealed)showExampleTranslation(ex);
     if(list.length>1){
       for(const delta of [-1,0,1]){
         if(!delta){nav.append(document.createTextNode((exampleIndex+1)+' / '+list.length));continue}
         const b=document.createElement('button');b.type='button';b.textContent=delta<0?'‹':'›';b.setAttribute('aria-label',delta<0?'Previous example':'Next example');b.style.cssText='min-height:32px;padding:2px 12px;font-size:20px';b.onclick=e=>{e.stopPropagation();exampleIndex=(exampleIndex+delta+list.length)%list.length;showExample(c);if(revealed){revealed=false;reveal()}};nav.append(b);
       }
     }
+  }
+
+  function showExampleTranslation(ex){
+    $('exampleEn').hidden=true;
+    if(!examplesEnabled||!ex)return;
+    highlight($('exampleEn'),ex.en,ex.english);
+    $('exampleEn').append(document.createTextNode(' — EBS translation'));
+    $('exampleEn').hidden=false;
   }
 
   function choose(){
@@ -125,7 +117,7 @@
     exampleIndex=0;if($('exampleNav'))$('exampleNav').hidden=true;
     revealed=false;for(const id of ['examplePi','exampleEn','exampleRef'])$(id).hidden=true;$('answer').hidden=true;$('context').hidden=true;
     $('grades').querySelectorAll('button').forEach(b=>b.disabled=true);
-    $('complete').hidden=current!==null;$('card').hidden=current===null;$('grades').hidden=current===null;
+    $('complete').hidden=current!==null;$('card').hidden=current===null;$('grades').hidden=current===null;$('ratingPrompt').hidden=current===null;
     $('nextStage').hidden=!!readingGoal||state.target===6000;
     if(current===null){$('rank').textContent='Stage complete';$('mode').textContent='';return}
     const c=deck[current],p=state.cards[current];
@@ -143,7 +135,7 @@
     $('source').textContent=c[4].toUpperCase();$('source').href='https://suttacentral.net/'+encodeURIComponent(c[4]);
     $('dictionary').href='https://dpdict.net/?q='+encodeURIComponent(c[0].replace(' (three)',''));
     $('definitionSource').textContent=c[6]==='DPD'?'Glosses: Digital Pāḷi Dictionary · selected senses':'Selected editorial learning gloss; see linked dictionary and source.';
-    const ex=activeExample(c);if(ex){highlight($('exampleEn'),ex.en,ex.english);$('exampleEn').append(document.createTextNode(' — EBS translation'));$('exampleEn').hidden=false;$('source').textContent=ex.ref.toUpperCase();$('source').href='https://suttacentral.net/'+encodeURIComponent(ex.ref);$('exampleForm').textContent=ex.form;}
+    const ex=activeExample(c);showExampleTranslation(ex);if(ex){$('source').textContent=ex.ref.toUpperCase();$('source').href='https://suttacentral.net/'+encodeURIComponent(ex.ref);$('exampleForm').textContent=ex.form;}
     let report=$('reportVocabularyIssue');
     if(!report){
       report=document.createElement('a');report.id='reportVocabularyIssue';report.target='_blank';report.rel='noopener noreferrer';report.textContent='Report an issue';
@@ -224,10 +216,12 @@
   }
   function initialize(){
     $('target').addEventListener('change',()=>{const n=+($('target').value);if(TARGETS.includes(n)){state.target=n;changed();render();choose()}});
-    $('card').addEventListener('click',reveal);$('card').addEventListener('keydown',e=>{if(e.target===$('card')&&(e.key==='Enter'||e.code==='Space')){e.preventDefault();reveal()}});$('grades').addEventListener('click',e=>{const b=e.target.closest('[data-grade]');if(b)grade(b.dataset.grade)});
+    $('showExamples').checked=examplesEnabled;
+    $('showExamples').addEventListener('change',()=>{examplesEnabled=$('showExamples').checked;try{localStorage.setItem(EXAMPLE_PREF,String(examplesEnabled))}catch{}if(current!==null)showExample(deck[current])});
+    $('card').addEventListener('click',e=>{if(!e.target.closest('#examplePi,#exampleNav'))reveal()});$('card').addEventListener('keydown',e=>{if(e.target===$('card')&&(e.key==='Enter'||e.code==='Space')){e.preventDefault();reveal()}});$('grades').addEventListener('click',e=>{const b=e.target.closest('[data-grade]');if(b)grade(b.dataset.grade)});
     $('nextStage').addEventListener('click',()=>{const n=TARGETS.find(x=>x>state.target);if(n){state.target=n;$('target').value=n;changed();render();choose()}});
     $('search').addEventListener('input',()=>{page=0;renderList()});$('prev').addEventListener('click',()=>{if(page>0)page--;renderList()});$('next').addEventListener('click',()=>{page++;renderList()});
-    document.addEventListener('keydown',e=>{if(e.defaultPrevented||e.altKey||e.ctrlKey||e.metaKey||e.repeat||e.target.closest('input,select,textarea,button,a,summary'))return;if(e.code==='Space'){e.preventDefault();reveal()}if(revealed&&['1','2','3','4'].includes(e.key)){e.preventDefault();grade(['again','hard','good','easy'][+e.key-1])}});
+    document.addEventListener('keydown',e=>{if(e.defaultPrevented||e.altKey||e.ctrlKey||e.metaKey||e.repeat||e.target.closest('input,select,textarea,button,a,summary,[role=button],.ebs-word-popup'))return;if(e.code==='Space'){e.preventDefault();reveal()}if(revealed&&['1','2','3','4'].includes(e.key)){e.preventDefault();grade(['again','hard','good','easy'][+e.key-1])}});
     $('export').addEventListener('click',()=>{const blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='pali-vocabulary-progress.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);$('backupStatus').textContent='Backup prepared.'});
     $('import').addEventListener('change',async e=>{const file=e.target.files[0];if(!file)return;try{if(file.size>3000000)throw Error('Backup is too large');const data=valid(JSON.parse(await file.text()));if(confirm('Replace the progress in your current profile with this backup?')){state=data;$('target').value=state.target;changed();render();choose();$('backupStatus').textContent='Progress restored.'}}catch(err){$('backupStatus').textContent=err.message}finally{e.target.value=''}});
     state=read(GUEST)||fresh();loadReading();$('target').value=state.target;$('loading').hidden=true;$('study').hidden=false;render();choose();

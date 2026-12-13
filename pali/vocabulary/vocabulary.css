@@ -25,3 +25,12 @@
 .vocab-shell .vocab-table thead th{background:#efe5d4;color:#59432e}
 .vocab-shell .vocab-table tbody tr:nth-child(even)>td{background:#faf6ee}
 .vocab-shell .vocab-table :is(th,td){hyphens:none;-webkit-hyphens:none;word-break:normal}
+
+/* Explicit, answer-safe example controls within the practice card. */
+.vocab-example-toggle{display:inline-flex;align-items:center;gap:7px;font:inherit;color:var(--ebs-ink);cursor:pointer}
+.vocab-example-toggle input{width:16px;height:16px;accent-color:var(--ebs-accent);margin:0;cursor:pointer}
+.vocab-rating-prompt{font:500 14px/1.5 system-ui;color:var(--ebs-muted);text-align:center;margin:12px 0 8px}
+#examplePi .vocab-target-word{font-weight:700;text-decoration:none;cursor:inherit}
+#examplePi .ebs-pali-word{white-space:normal;overflow-wrap:normal;cursor:help}
+#examplePi,#exampleEn{overflow-wrap:break-word;hyphens:none;-webkit-hyphens:none}
+@media(max-width:380px){.vocab-grades{grid-template-columns:repeat(2,minmax(0,1fr))}}
