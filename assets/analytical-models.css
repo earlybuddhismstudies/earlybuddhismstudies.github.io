@@ -58,3 +58,28 @@
 .concept-article-page .reader-article-source .ebs-model,.concept-article-page .reader-article-source .ebs-text-list{border:1px solid #e7dac8;border-radius:12px;background:linear-gradient(100deg,#f7f0e3,#faf7ef)}
 @container (max-width:650px){.concept-article-page .reader-article-source .ebs-model-split{grid-template-columns:minmax(0,1fr);gap:16px}}
 .concept-article-page .reader-article-source .ebs-model-node{width:100%;min-width:0}.concept-article-page .reader-article-source .ebs-model-label{min-width:0;overflow-wrap:break-word;hyphens:none}
+
+/* Balanced editorial compositions: the wider column goes to the material
+   that actually needs it. Keep narrow-screen source order and stack when a
+   study's available reading column is too narrow, even on a wide viewport. */
+@media(min-width:901px){
+ .ebs-model-split.ebs-prose-wide{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+ .ebs-model-split.ebs-balanced-pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@container (max-width:650px){
+ .ebs-model-split.ebs-prose-wide,.ebs-model-split.ebs-balanced-pair{grid-template-columns:minmax(0,1fr)}
+}
+.ebs-model-prose>:last-child,.ts-visual-pair>div>:last-child{margin-bottom:0}
+.ebs-model-prose>.ebs-model:last-child{margin-top:18px}
+.ebs-model-prose>.ebs-text-list:last-child{margin-top:16px}
+.ebs-model-prose>h3:not(:first-child){margin-top:16px}
+.ebs-model .ebs-model-flow .ebs-model-node{min-height:30px}
+/* Where an uncomplicated translated label and a Pāli equivalent fit, let
+   them flow on one line, with natural wrapping rather than a forced break. */
+@media(min-width:901px){
+ .ebs-model .ebs-model-node>div>br:has(+em[lang="pi"]){display:none}
+ .ebs-model .ebs-model-node>div>br+em[lang="pi"]{margin-inline-start:.38em}
+}
+@media(max-width:540px){
+ .ebs-model-split,.ebs-study-pair,.ts-visual-pair{gap:12px}
+}
