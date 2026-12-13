@@ -50,3 +50,10 @@ body.wiki-directory:not(.concept-article-page) .study-index-grid .study-card:las
 .wiki-directory .study-index-grid .study-card-meta{font-size:13px;color:#625548}
 .wiki-directory .study-index-grid .study-card-meta:nth-child(2){grid-column:2;grid-row:1}
 .wiki-directory .study-card[hidden]{display:none!important}
+
+/* EBS editorial design review — shared, scoped reading layouts. */
+body.wiki-directory:not(.concept-article-page) .directory-intro{border:1px solid var(--ebs-line);border-left-color:var(--ebs-left-edge);border-right-color:var(--ebs-edge);border-radius:12px;background:linear-gradient(110deg,#f4eadb,#faf5eb 62%,#fcf9f2);padding:clamp(18px,3vw,30px);min-width:0;box-sizing:border-box}
+body.wiki-directory:not(.concept-article-page) .study-index-grid{border-right-color:var(--ebs-edge);border-radius:10px}
+body.wiki-directory:not(.concept-article-page) .study-index-grid .study-card:nth-child(even){background:#faf6ee}
+body.wiki-directory:not(.concept-article-page) .study-index-grid .study-card:is(:hover,:focus-visible){background:var(--ebs-selected)}
+body.wiki-directory:not(.concept-article-page) .study-card :is(span,strong){hyphens:none;-webkit-hyphens:none;word-break:normal;overflow-wrap:break-word}

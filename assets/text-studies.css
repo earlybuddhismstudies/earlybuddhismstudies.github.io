@@ -37,3 +37,26 @@
 /* Let content determine column widths rather than squeezing words. */
 .ts-table{table-layout:auto}
 .ts-table th,.ts-table td{word-break:normal;overflow-wrap:break-word}
+
+
+/* EBS editorial design review — shared, scoped reading layouts. */
+.text-studies-page:not(.sutta-study-page) .text-studies-shell .ts-hero{border:1px solid var(--ebs-line);border-left-color:var(--ebs-left-edge);border-right-color:var(--ebs-edge);border-radius:12px;background:linear-gradient(110deg,#f4eadb,#faf5eb 62%,#fcf9f2);padding:clamp(18px,3vw,30px);min-width:0;box-sizing:border-box;margin-top:14px}
+.text-studies-page:not(.sutta-study-page) .ts-section :is(h2,h3,p,li){hyphens:none;-webkit-hyphens:none;word-break:normal}
+.text-studies-page:not(.sutta-study-page) .ts-card{border-radius:12px;box-shadow:none}
+.text-studies-page:not(.sutta-study-page) .ts-table{border-collapse:separate;border-spacing:0;table-layout:auto;background:#fffdf8;border:1px solid #dfd2bd;border-radius:9px}
+.text-studies-page:not(.sutta-study-page) .ts-table :is(th,td){padding:11px 13px;vertical-align:top;text-align:left;border:0;border-bottom:1px solid #e8ddcd;hyphens:none;-webkit-hyphens:none;word-break:normal;overflow-wrap:break-word}
+.text-studies-page:not(.sutta-study-page) .ts-table thead th{background:#efe5d4;color:#59432e;border-bottom-color:#d3bc99;font-weight:650}
+.text-studies-page:not(.sutta-study-page) .ts-table tbody tr:nth-child(even)>td{background:#faf6ee}
+.text-studies-page:not(.sutta-study-page) .ts-table tbody tr:last-child>*{border-bottom:0}
+.text-studies-page:not(.sutta-study-page) .ts-table tr>*+*{border-left:1px solid #e8dece}
+@media(max-width:540px){.text-studies-page:not(.sutta-study-page) .ts-table :is(th,td){padding:9px 8px;font-size:13px}}
+.path-synthesis-page #evidence .ebs-text-list{max-width:100%;padding:13px}
+.path-synthesis-page #evidence table.ts-study-table[data-cols="2"] thead th:first-child{width:clamp(96px,20%,160px)}
+.path-synthesis-page #evidence table.ts-study-table tbody td:first-child a{white-space:nowrap}
+.path-synthesis-page #published-findings details{border:1px solid var(--ebs-line);border-right-color:var(--ebs-edge);background:var(--ebs-panel);border-radius:10px;padding:13px;margin:12px 0;min-width:0}
+.path-synthesis-page #published-findings details>summary{cursor:pointer;padding:3px 1px;line-height:1.5}
+.path-synthesis-page #published-findings details[open]>summary{margin-bottom:12px}
+.path-synthesis-page #published-findings table.ts-study-table[data-cols="2"] thead th:first-child{width:68%}
+.path-synthesis-page #published-findings td:first-child{font-weight:400}
+.path-synthesis-page #published-findings td:first-child>a:first-child{font-weight:650}
+@media(max-width:540px){.path-synthesis-page #evidence .ebs-text-list{padding:8px}.path-synthesis-page #evidence table.ts-study-table[data-cols="2"] thead th:first-child{width:90px}.path-synthesis-page #published-findings details{padding:8px}.path-synthesis-page #published-findings table.ts-study-table[data-cols="2"] thead th:first-child{width:65%}}

@@ -138,3 +138,36 @@ body:not(.concept-article-page) .pcOrder select{background:var(--ebs-paper);colo
 body:not(.concept-article-page) .guide-nav{background:var(--ebs-rail);border-left:1px solid var(--ebs-left-edge);border-radius:var(--ebs-radius)}
 @media (max-width:900px){body:not(.concept-article-page) .wiki-sidebar{border-right:0;border-bottom:1px solid var(--ebs-line)}}
 @media(prefers-reduced-motion:reduce){body:not(.concept-article-page) *{scroll-behavior:auto}}
+
+
+/* EBS editorial design review — shared, scoped reading layouts. */
+/* These rules are deliberately limited to non-homepage sections. */
+body:not(.discovery-home) .text-shell .text-hero,body.guide-page .guide-shell .guide-hero{border:1px solid var(--ebs-line);border-left-color:var(--ebs-left-edge);border-right-color:var(--ebs-edge);border-radius:12px;background:linear-gradient(110deg,#f4eadb,#faf5eb 62%,#fcf9f2);padding:clamp(18px,3vw,30px);min-width:0;box-sizing:border-box;margin:16px 0 20px}
+body.guide-page .guide-shell .guide-panel{background:var(--ebs-panel);border-radius:12px;border-right-color:var(--ebs-edge)}
+body.guide-page .guide-shell :is(.guide-panel,.guide-map,.guide-section){hyphens:none;-webkit-hyphens:none;word-break:normal;overflow-wrap:break-word}
+.text-shell .text-grid>*{min-width:0;hyphens:none;-webkit-hyphens:none;word-break:normal;overflow-wrap:break-word}
+:is(.lay-shell,.women-shell,.views-shell) :is(.lay-compare,.w-table,.coverage){max-width:100%;overflow-x:auto;scrollbar-color:#bfa47d #f5eee1}
+.lay-shell .lay-compare table{border-collapse:separate;border-spacing:0;table-layout:auto;background:#fffdf8;border:1px solid #dfd2bd;border-radius:9px}
+.lay-shell .lay-compare table :is(th,td){padding:11px 13px;vertical-align:top;text-align:left;border:0;border-bottom:1px solid #e8ddcd;hyphens:none;-webkit-hyphens:none;word-break:normal;overflow-wrap:break-word}
+.lay-shell .lay-compare table thead th{background:#efe5d4;color:#59432e;border-bottom-color:#d3bc99;font-weight:650}
+.lay-shell .lay-compare table tbody tr:nth-child(even)>td{background:#faf6ee}
+.lay-shell .lay-compare table tbody tr:last-child>*{border-bottom:0}
+.lay-shell .lay-compare table tr>*+*{border-left:1px solid #e8dece}
+@media(max-width:540px){.lay-shell .lay-compare table :is(th,td){padding:9px 8px;font-size:13px}}
+.women-shell .w-table table{border-collapse:separate;border-spacing:0;table-layout:auto;background:#fffdf8;border:1px solid #dfd2bd;border-radius:9px}
+.women-shell .w-table table :is(th,td){padding:11px 13px;vertical-align:top;text-align:left;border:0;border-bottom:1px solid #e8ddcd;hyphens:none;-webkit-hyphens:none;word-break:normal;overflow-wrap:break-word}
+.women-shell .w-table table thead th{background:#efe5d4;color:#59432e;border-bottom-color:#d3bc99;font-weight:650}
+.women-shell .w-table table tbody tr:nth-child(even)>td{background:#faf6ee}
+.women-shell .w-table table tbody tr:last-child>*{border-bottom:0}
+.women-shell .w-table table tr>*+*{border-left:1px solid #e8dece}
+@media(max-width:540px){.women-shell .w-table table :is(th,td){padding:9px 8px;font-size:13px}}
+.views-shell .coverage table{border-collapse:separate;border-spacing:0;table-layout:auto;background:#fffdf8;border:1px solid #dfd2bd;border-radius:9px}
+.views-shell .coverage table :is(th,td){padding:11px 13px;vertical-align:top;text-align:left;border:0;border-bottom:1px solid #e8ddcd;hyphens:none;-webkit-hyphens:none;word-break:normal;overflow-wrap:break-word}
+.views-shell .coverage table thead th{background:#efe5d4;color:#59432e;border-bottom-color:#d3bc99;font-weight:650}
+.views-shell .coverage table tbody tr:nth-child(even)>td{background:#faf6ee}
+.views-shell .coverage table tbody tr:last-child>*{border-bottom:0}
+.views-shell .coverage table tr>*+*{border-left:1px solid #e8dece}
+@media(max-width:540px){.views-shell .coverage table :is(th,td){padding:9px 8px;font-size:13px}}
+.lay-shell .lay-compare table,.women-shell .w-table table{min-width:32rem}
+.women-shell .w-table table#w-register-table{min-width:42rem}
+:is(.lay-shell,.women-shell,.views-shell) :is(p,li,h1,h2,h3){hyphens:none;-webkit-hyphens:none;word-break:normal}

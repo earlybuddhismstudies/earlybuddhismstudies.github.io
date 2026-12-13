@@ -8,3 +8,11 @@ body:not(.concept-article-page) .faq-item>summary{font-family:var(--ebs-serif);c
 body:not(.concept-article-page) .faq-item>summary:hover,body:not(.concept-article-page) .faq-item[open]>summary{background:var(--ebs-soft)}
 body:not(.concept-article-page) .faq-distinction{border-left:1px solid var(--ebs-accent)}
 body:not(.concept-article-page) .faq-answer .faq-sources a{text-decoration:underline}
+
+
+/* EBS editorial design review — shared, scoped reading layouts. */
+body:not(.concept-article-page) :is(.faq-shell,.lay-shell,.women-shell,.views-shell) .faq-hero{border:1px solid var(--ebs-line);border-left-color:var(--ebs-left-edge);border-right-color:var(--ebs-edge);border-radius:12px;background:linear-gradient(110deg,#f4eadb,#faf5eb 62%,#fcf9f2);padding:clamp(18px,3vw,30px);min-width:0;box-sizing:border-box;margin:14px 0 20px}
+body:not(.concept-article-page) .faq-hero h1, .faq-shell :is(summary,p,li){hyphens:none;-webkit-hyphens:none;word-break:normal;overflow-wrap:break-word}
+.faq-shell .faq-item>summary{gap:12px}
+.faq-shell .faq-toggle{flex:none}
+.faq-shell .faq-answer{min-width:0}

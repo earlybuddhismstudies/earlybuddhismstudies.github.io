@@ -21,3 +21,10 @@
 .ebs-search-more{display:inline-block;margin:12px 0 0;padding:7px 14px;background:var(--ebs-tint);border:1px solid var(--ebs-edge);border-radius:7px;color:var(--ebs-ochre);font:600 13px/1.4 var(--ebs-sans);cursor:pointer}
 .ebs-search-more:hover{background:var(--ebs-soft)}
 @media(max-width:600px){.site-search-form{grid-template-columns:minmax(0,1fr) auto}.site-search-form>div:first-child{grid-column:1/-1}}
+
+
+/* EBS editorial design review — shared, scoped reading layouts. */
+.ebs-search-shell .search-intro{border:1px solid var(--ebs-line);border-left-color:var(--ebs-left-edge);border-right-color:var(--ebs-edge);border-radius:12px;background:linear-gradient(110deg,#f4eadb,#faf5eb 62%,#fcf9f2);padding:clamp(18px,3vw,30px);min-width:0;box-sizing:border-box;margin-bottom:18px}
+.ebs-search-shell .search-intro p:last-child{margin-bottom:0}
+.ebs-search-shell .ebs-search-result{padding:14px 10px;hyphens:none;-webkit-hyphens:none;word-break:normal;overflow-wrap:break-word}
+.ebs-search-shell .ebs-search-result:nth-of-type(even){background:#faf6ee}

@@ -38,3 +38,25 @@ body>header>nav>a:hover,body>header>.ebs-crumb>a:hover{text-decoration:underline
 .pc-vocabulary table.vocab th{background:var(--ebs-soft);color:var(--ebs-heading)}
 .pc-vocabulary table.vocab tbody tr:last-child>*{border-bottom:0}
 #passage mark.pc-alignment{background:#f3dfb9;color:var(--ebs-heading)}
+
+
+/* EBS editorial design review — shared, scoped reading layouts. */
+#passage .parallel>div{hyphens:none;-webkit-hyphens:none;word-break:normal;overflow-wrap:break-word}
+#passage.pc-hide-pali .parallel,#passage.pc-hide-english .parallel{grid-template-columns:minmax(0,1fr)}
+#passage.pc-hide-pali .parallel>div:first-child,#passage.pc-hide-english .parallel>div+div{display:none}
+#passage.pc-hide-pali .parallel>div+div{border:0;padding:0}
+.pc-floating-controls{top:52px;background:var(--ebs-panel);box-shadow:0 3px 10px #85512c12}
+.pc-vocabulary table.vocab :is(th,td):nth-child(3),.pc-vocabulary table.vocab :is(th,td):nth-child(4){white-space:normal!important;min-width:9em;overflow-wrap:break-word!important}
+.pc-vocabulary table.vocab tr>*+*{border-left:1px solid var(--ebs-line)}
+.pc-vocabulary table.vocab tbody tr:nth-child(even)>*{background:#faf6ee}
+@media(min-width:1350px){
+ .pali-language section:has(>.pc-floating-controls):has(>#passage){display:grid;grid-template-columns:minmax(0,1fr) minmax(175px,205px);gap:0 18px;grid-auto-flow:dense;align-items:start}
+ .pali-language section:has(>.pc-floating-controls):has(>#passage)>*{grid-column:1/-1;min-width:0}
+ .pali-language section:has(>.pc-floating-controls):has(>#passage)>.pc-floating-controls{grid-column:2;align-self:start;flex-direction:column;gap:8px;margin:12px 0;padding:12px}
+ .pali-language section:has(>.pc-floating-controls):has(>#passage)>#passage{grid-column:1}
+ .pali-language section:has(>.pc-floating-controls):has(>#passage) #passage .parallel{padding:17px;gap:12px}
+ .pali-language section:has(>.pc-floating-controls):has(>#passage) #passage .parallel>div{font-size:21px}
+ .pali-language section:has(>.pc-floating-controls):has(>#passage) #passage .parallel>div+div{font-size:19px}
+}
+@media(max-width:680px){.pc-floating-controls{top:46px}#passage .parallel{padding:15px}}
+#passage.pc-hide-pali.pc-hide-english .parallel{display:none}

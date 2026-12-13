@@ -2,3 +2,18 @@
 .world-shell .world-nav a[aria-current="page"]{background:var(--ebs-soft);border-color:var(--ebs-control-edge)}
 .world-shell .world-jump a:hover,.world-shell .world-nav a:hover{background:var(--ebs-soft)}
 .world-shell .world-entries .world-entry{background:var(--ebs-panel);border-radius:var(--ebs-radius);border-left-color:var(--ebs-left-edge);border-right-color:var(--ebs-edge)}
+
+
+/* EBS editorial design review — shared, scoped reading layouts. */
+.world-shell .world-hero{border:1px solid var(--ebs-line);border-left-color:var(--ebs-left-edge);border-right-color:var(--ebs-edge);border-radius:12px;background:linear-gradient(110deg,#f4eadb,#faf5eb 62%,#fcf9f2);padding:clamp(18px,3vw,30px);min-width:0;box-sizing:border-box;margin:16px 0 24px}
+.world-shell .world-grid .home-card{min-height:0}
+.world-shell :is(.world-entry,.world-hero,.world-method){hyphens:none;-webkit-hyphens:none;word-break:normal;overflow-wrap:break-word}
+.world-shell .world-entries .world-entry{padding:20px}
+.world-shell .world-coverage table{border-collapse:separate;border-spacing:0;table-layout:auto;background:#fffdf8;border:1px solid #dfd2bd;border-radius:9px}
+.world-shell .world-coverage table :is(th,td){padding:11px 13px;vertical-align:top;text-align:left;border:0;border-bottom:1px solid #e8ddcd;hyphens:none;-webkit-hyphens:none;word-break:normal;overflow-wrap:break-word}
+.world-shell .world-coverage table thead th{background:#efe5d4;color:#59432e;border-bottom-color:#d3bc99;font-weight:650}
+.world-shell .world-coverage table tbody tr:nth-child(even)>td{background:#faf6ee}
+.world-shell .world-coverage table tbody tr:last-child>*{border-bottom:0}
+.world-shell .world-coverage table tr>*+*{border-left:1px solid #e8dece}
+@media(max-width:540px){.world-shell .world-coverage table :is(th,td){padding:9px 8px;font-size:13px}}
+.world-shell .world-coverage{max-width:100%;scrollbar-color:#bfa47d #f5eee1}

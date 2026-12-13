@@ -70,3 +70,11 @@
 .atlas-section>.discovery-action{margin-top:13px}
 @media(max-width:700px){.discovery-pillar-grid,.discovery-secondary-grid,.discovery-examples-grid,.atlas-links{grid-template-columns:1fr}.discovery-pillar-grid .discovery-pillar{padding:20px}.discovery-synthesis{grid-template-columns:1fr;gap:10px;padding:20px}.discovery-home .discovery-secondary-grid{grid-template-columns:1fr}.discovery-bridge{text-align:left}.discovery-home .home-hero{padding:25px 0 22px}.discovery-primary{margin-top:22px}.atlas-section{padding:18px}.theme-entry{padding:15px 3px}}
 .discovery-example .example-sources a{ text-decoration-line:underline;text-decoration-style:solid;text-decoration-color:currentColor }
+
+
+/* EBS editorial design review — shared, scoped reading layouts. */
+body.thematic-page .themes-heading{border:1px solid var(--ebs-line);border-left-color:var(--ebs-left-edge);border-right-color:var(--ebs-edge);border-radius:12px;background:linear-gradient(110deg,#f4eadb,#faf5eb 62%,#fcf9f2);padding:clamp(18px,3vw,30px);min-width:0;box-sizing:border-box;margin:0 0 20px}
+body.thematic-page .theme-directory{border:1px solid var(--ebs-line);border-right-color:var(--ebs-edge);border-radius:10px;overflow:hidden}
+body.thematic-page .theme-directory .theme-entry{padding-inline:clamp(12px,2vw,20px);hyphens:none;-webkit-hyphens:none;word-break:normal;overflow-wrap:break-word}
+body.thematic-page .theme-directory .theme-entry:nth-child(even){background:#faf6ee}
+body.thematic-page .theme-directory .theme-entry:is(:hover,:focus-visible){background:var(--ebs-selected)}

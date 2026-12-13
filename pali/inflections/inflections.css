@@ -21,3 +21,10 @@
 }
 .inflect .word-row.is-selected{background:var(--ebs-soft)}
 .inflect .word-row.is-selected:hover{background:var(--ebs-selected)}
+
+
+/* EBS editorial design review — shared, scoped reading layouts. */
+.inflect .vocab-hero{border:1px solid var(--ebs-line);border-left-color:var(--ebs-left-edge);border-right-color:var(--ebs-edge);border-radius:12px;background:linear-gradient(110deg,#f4eadb,#faf5eb 62%,#fcf9f2);padding:clamp(18px,3vw,30px);min-width:0;box-sizing:border-box;margin:12px 0 18px}
+.inflect :is(.inf-question,.choice-grid button,.inf-feedback,.vocab-table){hyphens:none;-webkit-hyphens:none;word-break:normal;overflow-wrap:break-word}
+.inflect .vocab-table thead th{background:#efe5d4;color:#59432e}
+.inflect .vocab-table tbody tr:nth-child(even)>td{background:#faf6ee}

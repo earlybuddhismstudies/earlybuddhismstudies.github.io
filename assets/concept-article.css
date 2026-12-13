@@ -386,3 +386,16 @@ body.concept-article-page{--paper:#fffdf8;--ink:#302d27;--muted:#72675b;--line:#
  .concept-article-page .article-heading h1{font-size:clamp(2rem,10vw,2.6rem);overflow-wrap:break-word;-webkit-hyphens:none;hyphens:none}
  .concept-article-page .reader-article-source .ebs-model{padding-inline:12px}
 }
+
+
+/* EBS editorial design review — shared, scoped reading layouts. */
+.concept-article-page .article-heading{border:1px solid var(--ebs-line);border-left-color:var(--ebs-left-edge);border-right-color:var(--ebs-edge);border-radius:12px;background:linear-gradient(110deg,#f4eadb,#faf5eb 62%,#fcf9f2);padding:clamp(18px,3vw,30px);min-width:0;box-sizing:border-box;margin-bottom:8px}
+.concept-article-page .article-heading :is(h1,.subtitle,.lead){hyphens:none;-webkit-hyphens:none;word-break:normal;overflow-wrap:break-word}
+.concept-article-page .article-heading>:last-child{margin-bottom:0}
+.concept-article-page .article-flow :is(.comparison,figure,.definition){min-width:0;max-width:100%;box-sizing:border-box}
+.concept-article-page .comparison {table-layout:auto}
+.concept-article-page .comparison tbody tr:nth-child(even)>td{background:#faf6ee}
+.concept-article-page .comparison :is(th,td){hyphens:none;-webkit-hyphens:none;word-break:normal;overflow-wrap:break-word}
+.concept-article-page .comparison tbody th{min-width:5.7em}
+.concept-article-page .article-flow :is(p,li,figcaption,h2,h3){hyphens:none;-webkit-hyphens:none;word-break:normal}
+@media(max-width:540px){.concept-article-page .article-heading{padding:16px 14px}.concept-article-page .article-heading h1{font-size:clamp(1.65rem,7vw,2.25rem)}.concept-article-page .comparison tbody th{min-width:0}}

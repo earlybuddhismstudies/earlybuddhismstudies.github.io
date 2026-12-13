@@ -164,3 +164,11 @@ body #dhp-reading-settings{background:var(--ebs-panel)!important;border:1px soli
 body #dhp-reading-settings select{border-color:var(--ebs-control-edge);background:var(--ebs-paper);color:var(--ebs-heading)}
 body #dhp-reading-settings :is(input[type=checkbox],input[type=radio]){accent-color:var(--ebs-accent)}
 body :is(.word-popup,.glossbox){border-color:var(--ebs-edge);box-shadow:0 6px 24px #513b2c1a}
+
+
+/* EBS editorial design review — shared, scoped reading layouts. */
+body:has(.verse-columns) .verse-columns :is(.verse,.translation>div:not(.verse-language)){hyphens:none;-webkit-hyphens:none;word-break:normal;overflow-wrap:break-word}
+body:has(.verse-columns) .chapter section:has(>.verse-columns){border-right-color:var(--ebs-edge);border-radius:10px}
+body:has(.verse-columns) .dhp-vocab-scroll{scrollbar-color:#bfa47d #f5eee1}
+body:has(.verse-columns) .dhp-vocab-scroll table thead th{background:#efe5d4;color:#59432e}
+body:has(.verse-columns) .dhp-vocab-scroll table tbody tr:nth-child(even)>td{background:#faf6ee}

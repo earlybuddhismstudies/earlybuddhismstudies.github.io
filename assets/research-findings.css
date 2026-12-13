@@ -7,3 +7,21 @@
  border-right-color:var(--ebs-edge);border-radius:var(--ebs-radius);
 }
 .research-shell .thesis-conclusion{border-left:1px solid var(--ebs-accent);border-right:1px solid var(--ebs-edge);border-radius:var(--ebs-radius);background:var(--ebs-note);padding:12px 16px}
+
+
+/* EBS editorial design review — shared, scoped reading layouts. */
+.faq-shell.research-shell{max-width:1120px}
+.research-shell .research-quotation{margin:18px 0;padding:18px 20px;hyphens:none;-webkit-hyphens:none;word-break:normal;overflow-wrap:break-word}
+.research-shell .research-quotation blockquote{min-width:0;hyphens:none;-webkit-hyphens:none;word-break:normal;overflow-wrap:break-word}
+.research-shell .research-quotation figcaption{padding-bottom:9px;border-bottom:1px solid var(--ebs-line)}
+.research-shell .research-quotation small{padding-top:9px;border-top:1px solid var(--ebs-line)}
+.research-shell .thesis-section>p{max-width:84ch}
+.research-shell .thesis-section a{overflow-wrap:break-word;hyphens:none}
+.research-shell .status-grid{gap:12px}
+@media(min-width:900px){
+ .research-shell .status-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .research-shell .research-quotation:has(>.original-quotation):has(>.english-quotation){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 18px;align-items:start}
+ .research-shell .research-quotation>figcaption,.research-shell .research-quotation>small{grid-column:1/-1}
+ .research-shell .research-quotation:has(>.original-quotation)>.english-quotation{border-left:1px solid var(--ebs-line);padding-left:18px}
+}
+@media(max-width:600px){.research-shell .research-quotation{padding:13px 14px}.research-shell .research-quotation>.english-quotation{padding-top:10px;border-top:1px solid var(--ebs-line)}}
