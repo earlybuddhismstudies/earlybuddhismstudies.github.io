@@ -112,8 +112,12 @@
  content:"";
  position:absolute;
  pointer-events:none;
- top:21px;
- bottom:-13px;
+ /* Fix the shaft's height independently of its aspect ratio and width cap.
+    The arrowhead starts 13px below the node's bottom, even with wrapped labels. */
+ --ebs-arc-origin:21px;
+ top:var(--ebs-arc-origin);
+ bottom:auto;
+ height:calc(100% + 13px - var(--ebs-arc-origin));
  right:calc(100% - 4.8px);
  left:auto;
  width:auto;
@@ -153,7 +157,7 @@
  align-self:start;
 }
 .ebs-model-flow:not(.horizontal)>.ebs-model-node:has(>.ebs-paired-circle):has(+.ebs-model-arrow)::before {
- top:23px;
+ --ebs-arc-origin:23px;
 }
 .ebs-model-flow:not(.horizontal)>.ebs-model-arrow {
  height:20px;
