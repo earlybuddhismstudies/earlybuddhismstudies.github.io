@@ -93,3 +93,42 @@
  .ebs-model.ebs-model--roomy .ebs-model-node{min-height:36px}
 }
 @container (max-width:740px){body .ts-visual-pair.ebs-prose-wide{grid-template-columns:minmax(0,1fr)}}
+
+/* Sequential chains: alternating shallow arcs, attached to the numbered
+   nodes. The curve can grow with wrapped labels; its small arrowhead keeps
+   a fixed size and meets the upright end of the curve at its centre.
+   Leave paired/mirrored, horizontal and non-directional lists unchanged. */
+.ebs-model-flow:not(.horizontal):has(>.ebs-model-arrow)>.ebs-model-node {
+ position:relative;
+ align-items:start;
+}
+.ebs-model-flow:not(.horizontal):has(>.ebs-model-arrow)>.ebs-model-node>.ebs-model-number {
+ box-sizing:border-box;
+ width:24px;
+ height:24px;
+ margin-inline:1px;
+ align-self:start;
+}
+.ebs-model-flow:not(.horizontal)>.ebs-model-node:has(+.ebs-model-arrow)::after {
+ content:"";
+ position:absolute;
+ pointer-events:none;
+ inset-inline-start:0;
+ top:24px;
+ bottom:-18px;
+ width:26px;
+ background-image:
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 7'%3E%3Cpath d='M9.5 2 L13 6 L16.5 2' fill='none' stroke='%23ad884c' stroke-width='1.15' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"),
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 40' preserveAspectRatio='none'%3E%3Cpath d='M13 0 C13 5 4 10 4 20 C4 30 13 34 13 40' fill='none' stroke='%23ad884c' stroke-width='1.15' vector-effect='non-scaling-stroke' stroke-linecap='round'/%3E%3C/svg%3E");
+ background-position:center bottom,center top;
+ background-size:26px 7px,26px calc(100% - 1px);
+ background-repeat:no-repeat;
+}
+.ebs-model-flow:not(.horizontal)>.ebs-model-node:nth-child(4n+3):has(+.ebs-model-arrow)::after {
+ transform:scaleX(-1);
+}
+.ebs-model-flow:not(.horizontal)>.ebs-model-arrow {
+ height:20px;
+ flex:none;
+ font-size:0;
+}
