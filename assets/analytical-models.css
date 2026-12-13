@@ -127,6 +127,18 @@
 .ebs-model-flow:not(.horizontal)>.ebs-model-node:nth-child(4n+3):has(+.ebs-model-arrow)::after {
  transform:scaleX(-1);
 }
+/* Some source diagrams use the paired-circle element within a single chain.
+   Keep its slightly larger diameter and attach at its actual lower edge. */
+.ebs-model-flow:not(.horizontal):has(>.ebs-model-arrow)>.ebs-model-node>.ebs-paired-circle {
+ box-sizing:border-box;
+ width:26px;
+ height:26px;
+ margin:0;
+ align-self:start;
+}
+.ebs-model-flow:not(.horizontal)>.ebs-model-node:has(>.ebs-paired-circle):has(+.ebs-model-arrow)::after {
+ top:26px;
+}
 .ebs-model-flow:not(.horizontal)>.ebs-model-arrow {
  height:20px;
  flex:none;
