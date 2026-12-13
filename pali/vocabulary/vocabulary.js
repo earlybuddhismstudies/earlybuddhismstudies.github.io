@@ -85,7 +85,7 @@
   function showExample(c){
     const list=exampleList(c),ex=list[exampleIndex];
     let nav=$('exampleNav');
-    if(!nav){nav=document.createElement('div');nav.id='exampleNav';nav.style.cssText='display:flex;align-items:center;justify-content:center;gap:12px;font:12px system-ui;max-width:100%';$('exampleRef').after(nav)}
+    if(!nav){nav=document.createElement('div');nav.id='exampleNav';$('exampleRef').after(nav)}
     nav.hidden=!examplesEnabled||list.length<2;nav.replaceChildren();
     for(const id of ['examplePi','exampleRef','exampleEn'])$(id).hidden=true;
     if(!examplesEnabled||!ex){$('examplePi').replaceChildren();$('exampleEn').replaceChildren();return;}
@@ -94,7 +94,7 @@
     if(list.length>1){
       for(const delta of [-1,0,1]){
         if(!delta){nav.append(document.createTextNode((exampleIndex+1)+' / '+list.length));continue}
-        const b=document.createElement('button');b.type='button';b.textContent=delta<0?'‹':'›';b.setAttribute('aria-label',delta<0?'Previous example':'Next example');b.style.cssText='min-height:32px;padding:2px 12px;font-size:20px';b.onclick=e=>{e.stopPropagation();exampleIndex=(exampleIndex+delta+list.length)%list.length;showExample(c);if(revealed){revealed=false;reveal()}};nav.append(b);
+        const b=document.createElement('button');b.type='button';b.textContent=delta<0?'‹':'›';b.setAttribute('aria-label',delta<0?'Previous example':'Next example');b.onclick=e=>{e.stopPropagation();exampleIndex=(exampleIndex+delta+list.length)%list.length;showExample(c);if(revealed){revealed=false;reveal()}};nav.append(b);
       }
     }
   }
@@ -122,9 +122,9 @@
     if(current===null){$('rank').textContent='Stage complete';$('mode').textContent='';return}
     const c=deck[current],p=state.cards[current];
     $('rank').textContent='Rank #'+(current+1)+' · '+c[1].toLocaleString()+' recorded occurrences';
-    $('mode').textContent=p?.mastered?'Due review':p?'Learning':'New word';
+    $('mode').textContent=(readingGoal?readingGoal.toUpperCase()+' · ':'')+(p?.mastered?'Due review':p?'Learning':'New word');
     showExample(c);
-    $('word').textContent=c[0];$('hint').textContent='Tap to reveal · Space';
+    $('word').textContent=c[0];$('hint').hidden=false;$('hint').textContent='Tap to reveal · Space';
     $('card').setAttribute('aria-label','Reveal answer for '+c[0]);
   }
   function reveal(){
@@ -143,7 +143,7 @@
     }
     const reportBody=['Please describe the error and suggested correction:','','','---','Headword: '+c[0],'Rank: '+(current+1),'Glosses: '+c[2].map(x=>x.join(': ')).join('; '),'Pāli: '+(ex?.pi||''),'English: '+(ex?.en||''),'Source: '+(ex?ex.ref+(ex.segment?':'+ex.segment:''):c[4]),'Page: https://earlybuddhismstudies.github.io/pali/vocabulary/'].join('\n');
     report.href='https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/issues/new?'+new URLSearchParams({title:'[Vocabulary] '+c[0],body:reportBody}).toString();
-    $('answer').hidden=false;$('context').hidden=false;$('hint').textContent='Rate your recall below';
+    $('answer').hidden=false;$('context').hidden=false;$('hint').hidden=true;
     $('card').setAttribute('aria-label','Answer revealed for '+c[0]);
     $('grades').querySelectorAll('button').forEach(b=>b.disabled=false);
   }
@@ -190,7 +190,7 @@
     $('mnPractice').disabled=lock||!missing.length;
     $('mnPractice').textContent=readingGoal===d.id?'Return to frequency study':'Study vocabulary for this sutta';
   }
-  async function loadReading(){try{const res=await fetch('/pali/vocabulary/mn-coverage.json');if(!res.ok)throw Error();mnData=await res.json();if(mnData.length!==152)throw Error();mnData.sort((a,b)=>b.coverage['1000']-a.coverage['1000']);for(const d of mnData){const o=document.createElement('option');o.value=d.id;o.textContent=d.id.toUpperCase()+' · '+d.coverage['1000']+'% with first 1,000';$('mnSelect').append(o)}$('mnSelect').addEventListener('change',()=>{readingGoal=null;renderReading();choose()});$('mnPractice').addEventListener('click',()=>{if(lock)return;readingGoal=readingGoal===$('mnSelect').value?null:$('mnSelect').value;renderReading();choose()});$('mnPanel').hidden=false;renderReading()}catch(e){console.error('MN coverage unavailable',e)}}
+  async function loadReading(){try{const res=await fetch('/pali/vocabulary/mn-coverage.json');if(!res.ok)throw Error();mnData=await res.json();if(mnData.length!==152)throw Error();mnData.sort((a,b)=>b.coverage['1000']-a.coverage['1000']);for(const d of mnData){const o=document.createElement('option');o.value=d.id;o.textContent=d.id.toUpperCase()+' · '+d.coverage['1000']+'% with first 1,000';$('mnSelect').append(o)}$('mnSelect').addEventListener('change',()=>{readingGoal=null;renderReading();choose()});$('mnPractice').addEventListener('click',()=>{if(lock)return;readingGoal=readingGoal===$('mnSelect').value?null:$('mnSelect').value;renderReading();choose();$('vocabApp').scrollIntoView({block:'start',behavior:'auto'})});$('mnPanel').hidden=false;renderReading()}catch(e){console.error('MN coverage unavailable',e)}}
   function render(){
     const mastered=Object.entries(state.cards).filter(([,x])=>x.mastered).map(([i])=>+i);
     const learned=mastered.filter(i=>i<state.target).length;
