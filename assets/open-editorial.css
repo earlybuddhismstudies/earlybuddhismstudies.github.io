@@ -1,0 +1,161 @@
+/* Open editorial design — approved 2026-12-13.
+   The old page-specific styles intentionally remain for layout, accessibility
+   and interaction. The declarations below override only their decorative
+   surfaces. The locked homepage hero and masthead are not targeted. */
+:root{
+ --ebs-editorial-rule:#e2d6c4;
+ --ebs-editorial-strong-rule:#c8ae89;
+ --ebs-editorial-fade:linear-gradient(90deg,#c8ae89 0%,#e3d7c4 65%,transparent 100%);
+}
+
+/* Article and section introductions: typography, not a surrounding card. */
+body:not(.discovery-home) :is(.article-heading,.directory-intro,.ts-hero,.faq-hero,.world-hero,.themes-heading,.guide-hero,.text-hero,.vocab-hero,.search-intro,.concept-masthead){
+ background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;
+ padding:clamp(18px,3vw,30px) 0 23px!important;min-width:0;
+}
+body:not(.discovery-home) :is(.article-heading,.directory-intro,.ts-hero,.faq-hero,.world-hero,.themes-heading,.guide-hero,.text-hero,.vocab-hero,.search-intro,.concept-masthead)::after{
+ content:"";display:block;height:1px;background:var(--ebs-editorial-fade);margin-top:19px;
+}
+body.concept-article-page .article-heading{padding-top:0!important;margin-bottom:0!important}
+body.concept-article-page .article-heading::after{display:none}
+body.concept-article-page .article-heading .crumb{margin-bottom:22px}
+body:not(.discovery-home) :is(.ts-hero,.faq-hero,.world-hero,.themes-heading,.text-hero,.vocab-hero,.search-intro) h1{margin-top:8px}
+body:not(.discovery-home) :is(.ts-section,.guide-section,.world-group,.faq-group)>h2{
+ margin-top:0;
+}
+body:not(.discovery-home) :is(.ts-section,.guide-section){border-bottom:0!important;border-top:1px solid var(--ebs-editorial-rule);padding-block:clamp(23px,3vw,34px)!important}
+body:not(.discovery-home) .ts-section:first-of-type{border-top:0}
+body:not(.discovery-home) .ts-reading-nav{background:none!important;border:0!important;border-bottom:1px solid var(--ebs-editorial-rule)!important;border-radius:0!important;padding:11px 0!important}
+body:not(.discovery-home) .ts-hero .ts-status{border:0!important;padding-top:0!important}
+
+/* Quiet open margins and annotations. Only a left hairline indicates a note.
+   Controls, popup dialogs and answer/research-status colours remain distinct. */
+body:not(.discovery-home) :is(.ebs-model,.ebs-text-list,.ts-quote,.ts-note,.ts-rail,.faq-note,.research-quotation,.thesis-conclusion,.about-note,.text-note,.lay-section-note,.w-note,.w-caution,.w-quote,.lay-quote,.guide-example,.guide-note,.guide-panel,.pali-tip,.vocab-note,.pc-vocabulary,.concept-relationship,.facts,.sequence,.stage,.note,.research-disclosure,.research-note,.review-note,.mobile-toc,.evidence-rail,.collection-synthesis,.atlas-section){
+ background:transparent!important;border:0!important;border-left:1px solid var(--ebs-editorial-strong-rule)!important;border-radius:0!important;box-shadow:none!important;
+ padding:9px 0 9px clamp(13px,2vw,22px)!important;min-width:0;max-width:100%;
+}
+body:not(.discovery-home) :is(.ts-quote,.research-quotation,.w-quote,.lay-quote){border-left-width:2px!important}
+body:not(.discovery-home) :is(.ebs-model,.ebs-text-list):has(table){
+ border:0!important;padding-inline:0!important;
+}
+body:not(.discovery-home) :is(.ebs-model,.ebs-text-list) figcaption,
+body:not(.discovery-home) .ebs-model .ebs-model-note{
+ border:0!important;padding-top:0!important;
+}
+body:not(.discovery-home) .ebs-model .ebs-model-note{margin-top:13px!important}
+body:not(.discovery-home) :is(.ebs-model-number,.ebs-paired-circle){background:transparent!important}
+body:not(.discovery-home) .ebs-model .ebs-model-node{min-width:0}
+body:not(.discovery-home) .ebs-model .ebs-model-node strong{color:#78664e}
+body:not(.discovery-home) .ebs-model figcaption h3,
+body:not(.discovery-home) .ebs-text-list h3{font-family:var(--ebs-serif);font-weight:500;font-size:20px;line-height:1.35}
+body.concept-article-page :is(blockquote,#research .research,.research-disclosure>.concept-view>article,.original-research>.concept-view>article){
+ background:none!important;box-shadow:none!important;border:0!important;border-left:1px solid var(--ebs-editorial-strong-rule)!important;border-radius:0!important;padding:10px 0 10px 18px!important;
+}
+body.concept-article-page blockquote{border-left-width:2px!important}
+body.concept-article-page .research-quotation blockquote{border:0!important;padding:0!important}
+body.concept-article-page .stage.final{border-left-width:2px!important;color:var(--ebs-ochre)}
+body.concept-article-page .evidence-rail{padding:0 0 0 5px!important;border-left-color:var(--ebs-editorial-rule)!important}
+body.concept-article-page .evidence-header{background:none!important}
+body.concept-article-page .article-flow .concept-view>article,
+body.concept-article-page .article-flow .reader-article-source>article{
+ background:transparent!important;box-shadow:none!important;border:0!important;border-bottom:1px solid var(--ebs-editorial-rule)!important;border-radius:0!important;padding-inline:0!important;
+}
+
+/* Study directories, the home content below its locked hero, and atlas entries:
+   open rows or columns separated by light rules rather than filled tiles. */
+body :is(.discovery-pillar,.discovery-synthesis,.discovery-example),
+body:not(.discovery-home) :is(.study-card,.ts-card,.home-card,.hub .tile,.world-entry,.pcLibraryCard,.guide-map>a,.view-entry,.lay-entry){
+ background:none!important;box-shadow:none!important;border:0!important;border-top:1px solid var(--ebs-editorial-rule)!important;border-radius:0!important;
+ padding:18px 4px 16px!important;min-height:0!important;min-width:0;
+}
+body :is(.discovery-pillar,.discovery-synthesis){border-top-color:var(--ebs-editorial-strong-rule)!important;padding-block:23px!important}
+body :is(.discovery-pillar,.discovery-synthesis,.discovery-example):is(:hover,:focus-visible),
+body:not(.discovery-home) :is(.study-card,.ts-card,.home-card,.hub .tile,.pcLibraryCard):is(:hover,:focus-visible){
+ background:linear-gradient(90deg,#f5ecdf,transparent)!important;
+}
+body.discovery-home .discovery-pillar-grid{gap:clamp(18px,4vw,46px)}
+body.discovery-home .discovery-synthesis{border-bottom:1px solid var(--ebs-editorial-rule)!important}
+body:not(.discovery-home) :is(.study-grid,.ts-grid,.world-entries){gap:14px 28px}
+body:not(.discovery-home) :is(.theme-directory,.study-index-grid){background:none!important;border:0!important;border-radius:0!important;overflow:visible!important}
+body:not(.discovery-home) :is(.theme-directory .theme-entry,.study-index-grid .study-card){
+ background:none!important;border:0!important;border-top:1px solid var(--ebs-editorial-rule)!important;border-radius:0!important;padding-inline:3px!important
+}
+body:not(.discovery-home) :is(.theme-directory .theme-entry,.study-index-grid .study-card):is(:hover,:focus-visible){background:linear-gradient(90deg,#f5ecdf,transparent)!important}
+body:not(.discovery-home) :is(.lay-index a,.w-index a,.view-index a,.world-jump a,.world-nav a,.faq-topics a,.text-index a){
+ background:none!important;border:0!important;border-bottom:1px solid var(--ebs-editorial-rule)!important;border-radius:0!important;padding:6px 2px!important
+}
+body:not(.discovery-home) :is(.world-jump a,.world-nav a,.faq-topics a):hover,
+body:not(.discovery-home) .world-nav a[aria-current=page]{border-bottom-color:var(--ebs-accent)!important;color:var(--ebs-ochre)!important}
+body:not(.discovery-home) :is(.wiki-sidebar,.guide-nav){background:none!important;border-radius:0!important;box-shadow:none!important}
+body:not(.discovery-home) .hub{border:0!important;border-radius:0!important;background:none!important;box-shadow:none!important}
+
+/* Research and FAQ disclosures retain a recognizable clickable row and
+   status styling, with one rule between entries rather than card frames. */
+body:not(.discovery-home) :is(.faq-item,.research-log,.research-bibliography,.path-synthesis-page #published-findings details){
+ background:none!important;border:0!important;border-top:1px solid var(--ebs-editorial-rule)!important;border-radius:0!important;box-shadow:none!important;
+ margin:0!important;padding:0!important;
+}
+body:not(.discovery-home) .faq-item>summary{padding:16px 3px!important;background:none!important;border:0!important}
+body:not(.discovery-home) .faq-item>summary:is(:hover,:focus-visible){background:linear-gradient(90deg,#f5ecdf,transparent)!important}
+body:not(.discovery-home) .faq-item[open]>summary{border-bottom:1px solid var(--ebs-editorial-rule)!important}
+body:not(.discovery-home) .faq-answer{padding:5px 3px 20px!important}
+body:not(.discovery-home) .status-grid>div{background:none!important;border:0!important;border-top:1px solid var(--ebs-editorial-rule)!important;border-radius:0!important;padding:13px 5px!important}
+body:not(.discovery-home) .path-synthesis-page #published-findings details>summary,
+body.path-synthesis-page #published-findings details>summary{padding:14px 3px!important}
+body.path-synthesis-page #published-findings details{background:none!important;border:0!important;border-top:1px solid var(--ebs-editorial-rule)!important;border-radius:0!important;box-shadow:none!important;margin:0!important;padding:0!important}
+body:not(.discovery-home) .research-quotation figcaption{border-bottom:0!important}
+body:not(.discovery-home) .research-quotation small{border-top:0!important}
+body:not(.discovery-home) .research-quotation .english-quotation{background:transparent!important}
+
+/* Tables: no outer boxes, no zebra bands or heavy vertical grids. Keep native
+   table semantics, existing width rules, overflow wrappers and headers. */
+body:not(.discovery-home) :is(.ts-study-table-wrap,.pali-table-wrap,.w-table,.lay-compare,.world-coverage,.vocab-table-scroll,.dhp-vocab-scroll){
+ background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;
+}
+body:not(.discovery-home) :is(table.comparison,table.ts-table,table.ts-study-table,table.pali-table,table.vocab,table.vocab-table,.ebs-text-list table,.lay-compare table,.w-table table,.coverage table,.world-coverage table,.dhp-vocab-scroll table){
+ background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;border-spacing:0;
+}
+body:not(.discovery-home) :is(table.comparison,table.ts-table,table.ts-study-table,table.pali-table,table.vocab,table.vocab-table,.ebs-text-list table,.lay-compare table,.w-table table,.coverage table,.world-coverage table,.dhp-vocab-scroll table) :is(th,td){
+ background:transparent!important;border:0!important;border-bottom:1px solid var(--ebs-editorial-rule)!important;
+ border-radius:0!important;padding:10px 8px!important;vertical-align:top;hyphens:none!important;-webkit-hyphens:none!important;word-break:normal!important;overflow-wrap:break-word;
+}
+body:not(.discovery-home) :is(table.comparison,table.ts-table,table.ts-study-table,table.pali-table,table.vocab,table.vocab-table,.ebs-text-list table,.lay-compare table,.w-table table,.coverage table,.world-coverage table,.dhp-vocab-scroll table) :is(thead,tr){
+ background:transparent!important;
+}
+body:not(.discovery-home) :is(table.comparison,table.ts-table,table.ts-study-table,table.pali-table,table.vocab,table.vocab-table,.ebs-text-list table,.lay-compare table,.w-table table,.coverage table,.world-coverage table,.dhp-vocab-scroll table) thead th{
+ color:#855c35!important;font-weight:650!important;border-bottom-color:var(--ebs-editorial-strong-rule)!important;
+}
+body.path-synthesis-page #evidence table.ts-study-table[data-cols="2"] thead th:first-child{width:clamp(90px,19%,145px)!important}
+body.path-synthesis-page #evidence table.ts-study-table td:first-child a{white-space:nowrap}
+
+/* Language and parallel reading: separate passages by rules. Exercises,
+   sticky controls, glossary popovers and focus/selection feedback stay intact. */
+body:not(.discovery-home) :is(#passage .parallel,.ts-aligned,.chapter section:has(>.verse-columns),.pali-alphabet>div){
+ background:none!important;border:0!important;border-bottom:1px solid var(--ebs-editorial-rule)!important;border-radius:0!important;box-shadow:none!important;
+ padding:17px 0!important;
+}
+body:not(.discovery-home) :is(.pc-reading-controls,.site-search-form,.faq-search,.lay-tools,.view-tools,.w-tools,.pcOrder){
+ background:transparent!important;border:0!important;border-top:1px solid var(--ebs-editorial-rule)!important;border-bottom:1px solid var(--ebs-editorial-rule)!important;border-radius:0!important;box-shadow:none!important;
+ padding:12px 4px!important;
+}
+body:not(.discovery-home) .pc-floating-controls{background:var(--ebs-paper)!important}
+body:not(.discovery-home) .vocab-panel:not(:has(.flashcard)):not(:has(.inf-question)){background:none!important;border:0!important;border-top:1px solid var(--ebs-editorial-rule)!important;border-radius:0!important;box-shadow:none!important;padding-inline:0!important}
+body:not(.discovery-home) .ebs-search-result{background:none!important;padding-inline:3px!important}
+body:not(.discovery-home) .guide-map{gap:12px 24px}
+@media(max-width:540px){
+ body:not(.discovery-home) :is(.article-heading,.directory-intro,.ts-hero,.faq-hero,.world-hero,.themes-heading,.guide-hero,.text-hero,.vocab-hero,.search-intro,.concept-masthead){padding:15px 0 18px!important}
+ body:not(.discovery-home) :is(.ebs-model,.ebs-text-list,.ts-quote,.ts-note,.research-quotation,.faq-note,.facts,.sequence,.note,.research-disclosure,.evidence-rail){padding-left:12px!important}
+ body:not(.discovery-home) :is(.ebs-model,.ebs-text-list):has(table){padding-inline:0!important}
+ body:not(.discovery-home) :is(table.comparison,table.ts-table,table.ts-study-table,table.pali-table,table.vocab,table.vocab-table,.ebs-text-list table,.lay-compare table,.w-table table,.coverage table,.world-coverage table,.dhp-vocab-scroll table) :is(th,td){padding:9px 6px!important}
+ body.path-synthesis-page #evidence table.ts-study-table[data-cols="2"] thead th:first-child{width:88px!important}
+}
+
+/* Legacy evidence registers and project reference sections—not their controls. */
+body:not(.discovery-home) :is(.coverage,.concepts-page .concept-view .concept-synthesis,.concepts-page .concept-view .concept-toc,.study-view>.collection-synthesis,.study-view>section[id*="synthesis"],.study-view>section[id$="-overall"]){
+ border:0!important;border-left:1px solid var(--ebs-editorial-rule)!important;border-radius:0!important;background:none!important;box-shadow:none!important;padding-inline:16px 0!important
+}
+body:not(.discovery-home) .concept-view>article{background:none!important;border:0!important;border-top:1px solid var(--ebs-editorial-rule)!important;border-radius:0!important;box-shadow:none!important;padding-inline:0!important}
+body:not(.discovery-home) .concept-view article aside{background:none!important;border:0!important;border-left:1px solid var(--ebs-editorial-rule)!important;border-radius:0!important;padding-inline:16px 0!important}
+body:not(.discovery-home) .concept-view table:not(.vocab) :is(td,th){background:transparent!important;border-inline:0!important;border-bottom:1px solid var(--ebs-editorial-rule)!important;hyphens:none!important}
+body:not(.discovery-home) .concept-view table:not(.vocab){border:0!important;border-radius:0!important;background:none!important}
+body:not(.discovery-home) :is(.research-log,.research-bibliography){margin-top:28px!important;padding-top:14px!important}
