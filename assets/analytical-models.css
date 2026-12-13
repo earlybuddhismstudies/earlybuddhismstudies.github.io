@@ -83,3 +83,13 @@
 @media(max-width:540px){
  .ebs-model-split,.ebs-study-pair,.ts-visual-pair{gap:12px}
 }
+
+/* A long quotation needs more reading width than its short companion model.
+   Keep deliberate taller diagrams tall when they parallel a long stage list. */
+@media(min-width:901px){
+ body .ts-visual-pair.ebs-prose-wide{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}
+ .ebs-model.ebs-model--roomy .ebs-model-node>div>br:has(+em[lang="pi"]){display:revert}
+ .ebs-model.ebs-model--roomy .ebs-model-node>div>br+em[lang="pi"]{margin-inline-start:0}
+ .ebs-model.ebs-model--roomy .ebs-model-node{min-height:36px}
+}
+@container (max-width:740px){body .ts-visual-pair.ebs-prose-wide{grid-template-columns:minmax(0,1fr)}}
