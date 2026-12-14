@@ -37,6 +37,8 @@ for c in json.loads((ROOT/'study/manifest.json').read_text())['concepts']:
 for href,title in re.findall(r'<a[^>]*href="(/study/[a-z-]+/index.html)"[^>]*>.*?<[^>]*class="study-card-title"[^>]*>([^<]+)',(ROOT/'concepts.html').read_text(),re.S):
     k=norm(title.strip())
     if valid(k):concepts[k]=href;terms.append(k)
+for term in ('cāga','dāna','cāgānussati'):
+    concepts[term]='/study/caga/index.html';terms.append(term)
 for p in OUT.glob('*.json'):p.unlink()
 (OUT/'index.json').write_text(json.dumps({'forms':{k:sorted(v) for k,v in sorted(forms.items())},'terms':sorted(set(terms)),'concepts':concepts},ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
 (OUT/'DATA-LICENSE.txt').write_text('Derived form index from the existing EBS vocabulary and inflection data, licensed CC BY-NC-SA 4.0. See /pali/vocabulary/DATA-LICENSE.txt and /pali/inflections/DATA-LICENSE.txt. Original lexical and paradigmatic data: Digital Pāḷi Dictionary, Bodhirasa Bhikkhu and contributors, v0.4.20261124 (https://github.com/digitalpalidictionary/dpd-db). Changes: index exact spellings into existing EBS data chunks; add selected editorial terms. The derived index is distributed under CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/).\n',encoding='utf-8')
