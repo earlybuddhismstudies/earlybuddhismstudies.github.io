@@ -106,6 +106,9 @@ overrides={
 # DPD may still have alternative spelling e.g. root normalization aliases
 aliases={'āyasmant':'āyasmā','raja':'rāja','araha':'arahant','cetas':'cetas','manas':'manas','samaṇabrāhmaṇa':'samaṇabrāhmaṇā'}
 def defs(lemma):
+ # MN 141: jhānaṁ upasampajja viharati — an attested non-ordination sense.
+ if lemma=='upasampajjati':
+  return [['pr','enters; attains (a state)'],['pr','becomes fully ordained; takes higher ordination (monastic context)']],'editorial'
  if lemma in overrides:return [overrides[lemma]],'editorial'
  candidates=dictionary.get(lemma) or dictionary.get(aliases.get(lemma,''),[])
  if not candidates: return [],''

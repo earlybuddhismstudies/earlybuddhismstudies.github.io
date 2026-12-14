@@ -234,7 +234,7 @@
     try{
       const root='/pali/vocabulary/',res=await fetch(root+'meta.json');
       if(!res.ok)throw Error('Metadata unavailable');meta=await res.json();
-      const batches=await Promise.all(Array.from({length:24},(_,i)=>fetch(root+'data/cards-'+String(i+1).padStart(2,'0')+'.json').then(r=>{if(!r.ok)throw Error('Vocabulary data unavailable');return r.json()})));
+      const batches=await Promise.all(Array.from({length:24},(_,i)=>fetch(root+'data/cards-'+String(i+1).padStart(2,'0')+'.json?v=2').then(r=>{if(!r.ok)throw Error('Vocabulary data unavailable');return r.json()})));
       deck.push(...batches.flat());if(deck.length!==6000||new Set(deck.map(c=>c[0])).size!==6000||deck.some((c,i)=>!Array.isArray(c[2])||!c[2].length||(i&&c[1]>deck[i-1][1])))throw Error('Vocabulary integrity check failed');
       searchIndex=deck.map(c=>normal([c[0],c[2].flat().join(' '),c[3].join(' ')].join(' ')));
       try{const er=await fetch(root+'examples.json');if(er.ok)examples=await er.json()}catch(e){console.warn('Examples unavailable',e)}

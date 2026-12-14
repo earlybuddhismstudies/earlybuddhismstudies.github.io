@@ -26,7 +26,7 @@ const indexPromise=json(dictionaryPath+'index.json').then(data=>{
 function loadChunk(id){
  if(!chunks.has(id)){
    const number=String(Math.abs(id)).padStart(2,'0');
-   const url=id>0?'/pali/vocabulary/data/cards-'+number+'.json':'/pali/inflections/data/words-'+number+'.json';
+   const url=id>0?'/pali/vocabulary/data/cards-'+number+'.json?v=2':'/pali/inflections/data/words-'+number+'.json';
    chunks.set(id,json(url).catch(()=>{chunks.delete(id);return []}));
  }
  return chunks.get(id);

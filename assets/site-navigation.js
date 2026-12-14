@@ -31,4 +31,4 @@
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount,{once:true});else mount();
 })();
 /* The common lookup is independent of authentication and of local reader tools. */
-import('/assets/pali-lookup.js?v=2').catch(console.warn);
+import('/assets/pali-lookup.js?v=3').catch(console.warn);
