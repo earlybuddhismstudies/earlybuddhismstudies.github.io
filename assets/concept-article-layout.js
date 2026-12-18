@@ -1,6 +1,6 @@
 /* Shared concept-reading layout. Original registers and source HTML remain authoritative.
    Only landing pages are enhanced; collection pages, archive and language tools are unchanged. */
-const conceptNames = {"anatta":"Anattā","anicca":"Anicca","anupubbikatha":"Anupubbikathā","anussati":"Anussati","appamada":"Appamāda","avijja":"Avijjā","ayatana":"Āyatana","bhava":"Bhava","bhavana":"Bhāvanā","bojjhanga":"Bojjhaṅga","dhammavicaya":"Dhammavicaya","brahmavihara":"Brahmavihāra","caga":"Cāga & Dāna","cetana":"Cetanā","cittekaggata":"Cittekaggatā","indriya":"Indriya","jhana":"Jhāna","sammasamadhi":"Sammāsamādhi","kaya":"Kāya","ajjhatta-bahiddha":"Ajjhatta & Bahiddhā","manasikara":"Manasikāra","moha":"Moha","nibbana":"Nibbāna","nimitta":"Nimitta","nirodha":"Nirodha","panna":"Paññā","paritta":"Paritta","phassa":"Phassa","rakkha":"Rakkhā","samadhi":"Samādhi","sammaditthi":"Sammādiṭṭhi","sankhara":"Saṅkhāra","sanna":"Saññā","sati":"Sati","satipatthana":"Satipaṭṭhāna","sila":"Sīla","sotapatti":"Sotāpatti","tanha":"Taṇhā","upadana":"Upādāna","vedana":"Vedanā","vicara":"Vicāra","vitakka":"Vitakka","viveka":"Viveka"};
+const conceptNames = {"dukkha":"Dukkha","anusaya":"Anusaya","nivarana":"Nīvaraṇa","sammavayama":"Sammāvāyāma","upekkha":"Upekkhā","viraga":"Virāga","anatta":"Anattā","anicca":"Anicca","anupubbikatha":"Anupubbikathā","anussati":"Anussati","appamada":"Appamāda","avijja":"Avijjā","ayatana":"Āyatana","bhava":"Bhava","bhavana":"Bhāvanā","bojjhanga":"Bojjhaṅga","dhammavicaya":"Dhammavicaya","brahmavihara":"Brahmavihāra","caga":"Cāga & Dāna","cetana":"Cetanā","cittekaggata":"Cittekaggatā","indriya":"Indriya","jhana":"Jhāna","sammasamadhi":"Sammāsamādhi","kaya":"Kāya","ajjhatta-bahiddha":"Ajjhatta & Bahiddhā","manasikara":"Manasikāra","moha":"Moha","nibbana":"Nibbāna","nimitta":"Nimitta","nirodha":"Nirodha","panna":"Paññā","paritta":"Paritta","phassa":"Phassa","rakkha":"Rakkhā","samadhi":"Samādhi","sammaditthi":"Sammādiṭṭhi","sankhara":"Saṅkhāra","sanna":"Saññā","sati":"Sati","satipatthana":"Satipaṭṭhāna","sila":"Sīla","sotapatti":"Sotāpatti","tanha":"Taṇhā","upadana":"Upādāna","vedana":"Vedanā","vicara":"Vicāra","vitakka":"Vitakka","viveka":"Viveka"};
 const el = (tag, cls, txt) => {
   const node = document.createElement(tag);
   if (cls) node.className = cls;
@@ -168,6 +168,7 @@ function enhance() {
     for (const node of reading.querySelectorAll(':scope > article > section[id]')) {
       const label=titleOf(node); if (label) addToc(node,label);
     }
+    for (const node of direct.filter(n=>n.tagName==='SECTION' && /^(attention-nourishment|nourishment-satipatthana|four-contemplations-functions)$/.test(n.id))) { const label=titleOf(node); if(label) { addToc(node,label); reading.querySelector(':scope > article')?.append(node); } }
     toc.push({id:'original-study',label:'Full research materials'});
   } else {
     for (const node of [...view.children]) {
@@ -241,10 +242,12 @@ function enhance() {
   revealHash(true);
 }
 function start() {
+  if (document.documentElement.dataset.ebsConceptLayout) return;
+  document.documentElement.dataset.ebsConceptLayout='1';
   if (document.body.classList.contains('concept-article-page')) { revealHash(true); return; }
   if (!/^\/study\/[a-z0-9-]+\/(?:index\.html)?$/.test(location.pathname)) return;
   if (!document.querySelector('body > main .concept-masthead')) return;
-  const css=el('link');css.rel='stylesheet';css.href='/assets/concept-article.css?v=3';
+  const css=el('link');css.rel='stylesheet';css.href='/assets/concept-article.css?v=editorial-3';
   css.addEventListener('load',()=>{try{enhance()}catch(e){console.error('Concept reading layout:',e)}},{once:true});
   document.head.append(css);
 }
