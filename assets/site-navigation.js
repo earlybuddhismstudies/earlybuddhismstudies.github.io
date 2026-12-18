@@ -32,3 +32,8 @@
 })();
 /* The common lookup is independent of authentication and of local reader tools. */
 import('/assets/pali-lookup.js?v=3').catch(console.warn);
+
+/* Use the common reader on concept landing pages, preserving original registers. */
+if (/^\/study\/[a-z0-9-]+\/(?:index\.html)?$/.test(location.pathname) && !document.body.classList.contains('concept-article-page') && !document.querySelector('script[src*="concept-article-layout.js"]')) {
+  import('/assets/concept-article-layout.js?v=6').catch(console.warn);
+}
