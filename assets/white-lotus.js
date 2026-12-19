@@ -1,8 +1,9 @@
 export const flower='<svg class="flower" viewBox="0 0 62 48" stroke-width="1.25" aria-hidden="true"><path d="M31 38Q12 26 31 3Q50 26 31 38Z M31 38Q10 38 9 12Q18 14 22 21 M31 38Q52 38 53 12Q44 14 40 21 M31 38Q13 45 2 24L12 26 M31 38Q49 45 60 24L50 26 M19 43Q31 46 43 43 M31 38V21"/></svg>';
 export const siteSections=[
- ['Explore',['/','Home','book'],['/concepts.html','Pāli Concepts'],['/texts/sutta-studies.html','Sutta Studies'],['/texts/dhamma-path.html','The Dhamma Path']],
- ['Research',['/thematic-studies.html','Thematic Studies','layers'],['/research.html','Research Findings'],['/early-buddhist-texts.html','Early Buddhist Texts']],
- ['Language',['/pali/','Pāli Studies','alpha'],['/pali/study/#studio','Sutta Studio']],
+ ['', ['/','Home']],
+ ['Study the Dhamma',['/texts/sutta-studies.html','Sutta Studies','book'],['/concepts.html','Pāli Concept Studies'],['/thematic-studies.html','Thematic Studies'],['/pali/','Pāli Language Studies']],
+ ['Practice & study',['/texts/dhamma-path.html','The Dhamma Path','alpha'],['/pali/study/#studio','Sutta Studio']],
+ ['Sources & findings',['/early-buddhist-texts.html','Early Buddhist Texts','layers'],['/research.html','Research Findings']],
  ['Project',['/project-guide.html','Project Guide','pages'],['/about.html','About EBS']]
 ];
 export function siteCurrent(p){
@@ -44,6 +45,38 @@ function concept(){
  const top=make('div','wl-context');top.append(artwork('bodhi'));
  disclosure(top,side,'Article navigation');rail.prepend(top);
 }
+const quotes=[
+['For never is hatred laid to rest by hate, it’s laid to rest by love: this is an ancient teaching.','Dhp 5 · Bhikkhu Sujato','https://suttacentral.net/dhp1-20/en/sujato#5:1'],
+['Whatever a mendicant repeatedly thinks about and considers, in that direction the mind inclines.','MN 19:6.1 · EBS','/texts/mn19.html'],
+['By hard work and diligence, by restraint and by self-control, a smart person would build an island that the floods cannot overflow.','Dhp 25 · Bhikkhu Sujato','https://suttacentral.net/dhp21-32/en/sujato#25:1'],
+['The mind quivers and shakes, hard to guard, hard to curb. The discerning straighten it out, like a fletcher straightens an arrow.','Dhp 33 · Bhikkhu Sujato','https://suttacentral.net/dhp33-43/en/sujato#33:1']];
+
+function homeQuote(){
+ const box=make('div','wl-quote'),button=make('button','wl-next-quote'),source=make('a');
+ button.type='button';
+ button.title='Show next quotation';
+ button.setAttribute('aria-describedby','wl-quote-action');
+ const hint=make('span','wl-sr','Show next quotation');
+ hint.id='wl-quote-action';
+ box.setAttribute('aria-live','polite');
+ box.setAttribute('aria-atomic','true');
+ box.append(button,source,hint);
+ const key='ebs-home-quote';
+ let index=0;
+ try{index=Number(sessionStorage.getItem(key))||0}catch{index=Number(history.state?.ebsQuote)||0}
+ function next(){
+  const [text,credit,url]=quotes[index]||quotes[0];
+  button.textContent='“'+text+'”';
+  source.textContent=credit;
+  source.href=url;
+  index=(index+1)%quotes.length;
+  try{sessionStorage.setItem(key,String(index))}
+  catch{try{history.replaceState({...history.state,ebsQuote:index},'')}catch{}}
+ }
+ button.addEventListener('click',next);
+ next();
+ return box;
+}
 export function decorate(path,language){
  const body=document.body,section=siteCurrent(path);
  const home=path==='/',study=section==='/concepts.html',text=path.startsWith('/texts/');
@@ -60,13 +93,9 @@ export function decorate(path,language){
  rail.append(artwork(art));
  const guide=link('/project-guide.html','Read the project guide →');
  if(home){
-  const quote=make('div','wl-quote','“Whatever a mendicant repeatedly thinks about and considers, in that direction the mind inclines.”');
-  quote.append(link('/texts/mn19.html','MN 19 · Two Kinds of Thought'));rail.append(quote);
+  rail.append(homeQuote());
   group(rail,'New to EBS?',make('h3','','Where to begin'),make('p','','Find out how the studies connect and how to check the sources.'),guide);
-  const intro=document.querySelector('.home-intro'),bridge=document.querySelector('.discovery-bridge');
   document.querySelector('.home-hero>p')?.after(artwork(art));
-  const secondary=document.querySelector('.discovery-secondary');
-  if(secondary&&intro&&bridge)secondary.append(intro,bridge);
  }else{
   const links=new Map();
   const curated=document.querySelector('main .ts-reading-layout > .ts-rail');
@@ -101,5 +130,14 @@ export function decorate(path,language){
   }
  }
  group(rail,'Study Pāli',link('/pali/study/#course','Guided course →'),link('/pali/study/#studio','Sutta Studio →'),link('/pali/vocabulary/','Flashcards →'));
- body.append(rail)
+ if(home){
+  const narrow=matchMedia('(max-width:980px)');
+  const place=()=>{
+   const disclosure=document.querySelector('.discovery-disclosure');
+   if(narrow.matches&&disclosure)disclosure.before(rail);
+   else body.append(rail);
+  };
+  narrow.addEventListener('change',place);
+  place();
+ }else body.append(rail)
 }

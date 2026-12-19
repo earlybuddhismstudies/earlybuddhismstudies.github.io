@@ -1,5 +1,5 @@
 // One shared masthead; keep the studio's task-specific navigation and panels.
-import {decorate,siteSections,siteCurrent,flower} from './white-lotus.js?v=2';
+import {decorate,siteSections,siteCurrent,flower} from './white-lotus.js?v=3';
 const paths={
  home:'M3 10 12 3 21 10V21H15V14H9V21H3Z',
  layers:'M2 7 12 2 22 7 12 12ZM2 12 12 17 22 12M2 17 12 22 22 17',
@@ -48,7 +48,7 @@ function mount(){
  const style=document.createElement('link');style.rel='stylesheet';style.href='/assets/pali-shell.css?v=lotus1';
  if(!document.querySelector('link[href*="pali-shell.css"]'))document.head.append(style);
  body.classList.add('ps-shell',language?'wl-language':'wl-site');
- const theme=document.createElement('link');theme.rel='stylesheet';theme.href='/assets/white-lotus.css?v=2';document.head.append(theme);
+ const theme=document.createElement('link');theme.rel='stylesheet';theme.href='/assets/white-lotus.css?v=3';document.head.append(theme);
  if(path.startsWith('/dhammapada'))body.classList.add('ps-dhp');
  // The chapter replaces the index after fragment navigation. Start at its heading.
  if(path==='/dhammapada-study.html'){
@@ -77,7 +77,9 @@ function mount(){
  }
  toggle('');veil.onclick=()=>toggle('');
  for(const [title,...items] of (language?sections:siteSections)){
-   const h=document.createElement('div');h.className='ps-label';h.append(icon(items[0][2]),title);nav.append(h);
+   if(title){
+     const h=document.createElement('div');h.className='ps-label';h.append(icon(items[0][2]),title);nav.append(h);
+   }
    for(const [id,title,img] of items){
      const link=document.createElement('a');link.href=id.startsWith('/')?id:(path===base?'':base)+'#'+id;
      link.dataset.page=id;link.append(title);nav.append(link);
