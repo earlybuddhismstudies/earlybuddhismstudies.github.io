@@ -1,0 +1,263 @@
+import {openStudy,lookup,verses,norm,words} from '/assets/pali-db.js';
+const $=id=>document.getElementById(id),app=$('app'),source=$('source');
+const params=new URLSearchParams(location.search);
+const tools={home:'Overview',read:'Reading trainer',words:'Personal vocabulary',ready:'Reading readiness',grammar:'Grammar',build:'Sentence builder',translate:'Translation',listen:'Listening'};
+function node(tag,text='',cls=''){const e=document.createElement(tag);e.className=cls;e.textContent=text;return e}
+const a=(name,url)=>Object.assign(node('a',name),{href:url});
+const btn=(name,fn,cls='')=>Object.assign(node('button',name,cls),{onclick:fn});
+const add=(...items)=>app.append(...items);
+const p=s=>node('p',s),small=s=>node('small',s);
+function select(title,options,value,fn){
+ const s=node('select');s.setAttribute('aria-label',title);
+ for(const [id,label] of options)s.add(new Option(label,id));
+ s.value=value;s.onchange=()=>fn(s.value);return s;
+}
+function read(key){try{return JSON.parse(localStorage.getItem(key))||{}}catch{return {}}}
+let db,lines,line,dhp,uid='guest',state,frequency,tab,track,request=0,search=params.get('word')||'';
+function save(){try{localStorage.setItem('ebs-pali-study-v1-'+uid,JSON.stringify(state))}catch{$('error').textContent='Storage unavailable. Changes last only until reload.'}}
+const list=()=>Object.entries(state.items);
+const due=()=>list().filter(([,x])=>x.due<=Date.now()).sort((a,b)=>a[1].due-b[1].due);
+const known=r=>!!r&&(frequency[r-1]?.mastered||state.items['r'+r]?.step>=2);
+const status=t=>{const r=db.rank(t),item=state.items['w:'+norm(t.text)];
+ return known(r)||item?.step>=2?'known':item||state.items['r'+r]||frequency[r-1]?'learning':r?'new':'unknown'};
+function store(t,r=db.rank(t),l=line,persist=true){
+ const id=r?'r'+r:'w:'+norm(t.text);
+ state.items[id]??={r,text:r?db.deck[r-1][0]:t.text,gloss:r?db.deck[r-1][2].map(x=>x.join(' ')).join(' · '):t.context.map(c=>c.meaning).join(' / '),line:l?.id,due:Date.now(),step:0};
+ if(persist)save();
+}
+function goal(d){
+ const missing=d.ranks.filter(([r])=>!known(r)).sort((a,b)=>b[1]-a[1]);
+ const count=d.ranks.reduce((v,[r,n])=>v+(known(r)?n:0),0);
+ return {...d,missing,pct:100*count/d.tokens};
+}
+function home(){
+ const mastered=db.deck.reduce((n,_,i)=>n+Number(known(i+1)),0);
+ const stats=node('div','','stats');
+ for(const [v,k] of [[mastered,'known headwords'],[list().length,'saved words'],[due().length,'personal reviews due'],[db.mn.map(goal).filter(x=>x.pct>=90).length,'MN texts at 90%'],[Object.keys(state.done).length,'lessons completed']]){
+ const box=node('div');box.append(node('span',v,'stat'),small(k));stats.append(box)}
+ add(stats,node('h2','Continue reading'),p(label(line)),a('Open passage →','#read'),p(line.pi),node('h2','Today’s practice'),a('Review saved words →','#words'),p('Choose a passage in the reading trainer. The same selection follows you into grammar, sentence building, translation and listening.'),a('Choose a discourse goal →','#ready'));
+ if(state.goal)add(p('Reading goal · '+state.goal.toUpperCase()));
+ add(node('h2','Study sources'),p(db.deck.length.toLocaleString()+' ranked headwords · '+db.pc.length+' recurring passages · '+db.exampleCount+' headwords with linked examples. Verse study uses the separate Dhammapada reader. Local analyses may be incomplete.'),a('Read about the method','/project-guide.html'));
+}
+function label(l){return l.id.startsWith('dhp')?'Dhammapada '+l.ref.slice(3):l.ref.toUpperCase()+' · '+db.pc.find(x=>l.id.startsWith(x.id+':'))?.title+' · '+(Number(l.id.split(':')[1])+1)}
+function choose(l){line=l;state.line=l.id;save();render()}
+async function loadVerses(){
+ if(!dhp)dhp=await verses();
+ lines=[...db.lines,...dhp];
+}
+function controls(){
+ const verse=line.id.startsWith('dhp'),group=verse?'dhp':line.id.split(':')[0];
+ const groups=db.pc.map(x=>[x.id,x.title]);groups.unshift(['dhp','Dhammapada · 423 verses']);
+ const subset=verse?dhp:db.lines.filter(x=>x.id.startsWith(group+':'));
+ const bar=node('div','','bar');
+ bar.append(select('Text',groups,group,async id=>{
+   if(id==='dhp'){try{await loadVerses();choose(dhp[0])}catch{$('error').textContent='Could not open the verse reader.'}}
+   else choose(db.lines.find(x=>x.id.startsWith(id+':')));
+ }),select('Passage',subset.map((x,i)=>[x.id,(verse?'Verse ':'Part ')+(i+1)]),line.id,id=>choose(lines.find(x=>x.id===id))),
+ btn('Next →',()=>choose(lines[(lines.indexOf(line)+1)%lines.length])));
+ source.append(bar,a(label(line),line.url),' · ',small(verse?'Bhikkhu Sujato · CC0':'EBS study text'));
+}
+async function inspect(t,box){
+ const turn=++request;
+ box.replaceChildren(node('h3',t.text));
+ for(const c of t.context)box.append(p([c.lemma,c.meaning,c.grammar].filter(Boolean).join(' · ')));
+ const ids=db.ranks(t);
+ if(!ids.length)box.append(btn('Save this form',()=>{store(t,null);render()}));
+ for(const r of ids){
+   const [lemma,count,senses]=db.deck[r-1];
+   const row=node('div','','row');
+   row.append(node('b',lemma+' · #'+r),small(' · '+count.toLocaleString()+' occurrences'),p(senses.map(x=>x.join(' ')).join(' · ')),
+   btn(state.items['r'+r]?'Saved':'Save for review',()=>{store(t,r);render()}),a('Practise card','/pali/vocabulary/?practice='+encodeURIComponent(lemma)));
+   if(db.concepts[norm(lemma)])row.append(' · ',a('Concept study',db.concepts[norm(lemma)]));
+   const examples=db.samples.get(norm(lemma))||[];
+   if(examples.length){const d=node('details');d.append(node('summary','Examples ('+examples.length+')'));
+   for(const e of examples)d.append(p(e.pi),p(e.en),a(e.ref.toUpperCase(),e.url||'https://suttacentral.net/'+e.ref));row.append(d)}
+   box.append(row);
+ }
+ box.append(a('Digital Pāḷi Dictionary ↗','https://dpdict.net/search_html?q='+encodeURIComponent(t.text)));
+ try{const parsed=await lookup(t.text);if(turn!==request)return;
+ for(const [lemma,e] of Object.entries(parsed))for(const analysis of e.analyses)box.append(p('Possible form · '+lemma+' · '+analysis.grammar.join(' / ')));
+ if(!ids.length&&!t.context.length)box.append(p('No confirmed local headword for this spelling.'))}catch{box.append(p('Dictionary temporarily unavailable.'))}
+}
+// Zero-based English word positions, scoped to a single translation.
+const alignment={
+ 'five-daily-reflections:0':[[0,1,2,3,4],[7],[5,6]],
+ 'five-daily-reflections:1':[[0,1,2,3,4],[7],[5,6]],
+ 'five-daily-reflections:2':[[0,1,2,3,4],[7],[5,6]],
+ dhp1:{manasā:[12,14],ce:[11],paduṭṭhena:[13]}
+};
+function reader(){
+ const pi=node('div','','pi'),en=p(''),box=node('aside'),group=node('div');
+ const spans=[];let end=0;
+ for(const m of line.en.matchAll(/[\p{L}\p{M}]+/gu)){
+   const span=node('span',m[0]);spans.push(span);en.append(line.en.slice(end,m.index),span);end=m.index+m[0].length;
+ }
+ en.append(line.en.slice(end));
+ end=0;
+ for(const t of line.tokens){
+   const b=btn(t.text,show,status(t));
+   b.title=status(t);b.setAttribute('aria-label',t.text+' · '+status(t));
+   function show(){
+     for(const x of pi.children)x.classList.toggle('active',x===b);
+     const map=alignment[line.id],indices=map?.[t.j]||map?.[norm(t.text)]||[];
+     spans.forEach((s,i)=>s.style.background=indices.includes(i)?'#ffdf98':'');
+     inspect(t,box);
+     if(!indices.length)box.prepend(small('No verified alignment for this token.'));
+   }
+   b.onfocus=show;b.onpointerenter=e=>{if(e.pointerType==='mouse')show()};
+   const at=line.pi.indexOf(t.text,end);
+   if(at<0)continue;
+   pi.append(line.pi.slice(end,at),b);end=at+t.text.length;
+ }
+ pi.append(line.pi.slice(end));
+ const missing=line.tokens.filter(t=>!['known','learning'].includes(status(t)));
+ const learn=btn('Save new words ('+new Set(missing.map(t=>db.rank(t)||norm(t.text))).size+')',()=>{missing.forEach(t=>store(t));location.hash='words'});
+ learn.disabled=!missing.length;
+ for(const k of ['known','learning','new','unknown'])group.append(node('span',k==='unknown'?'unresolved':k,k),'  ');
+ add(group,pi,en,btn('Toggle English',()=>en.hidden=!en.hidden),btn('Toggle Pāli',()=>pi.hidden=!pi.hidden),learn,box);
+ box.append(p('Select a word for its analysis and examples.'));
+}
+function vocabulary(){
+ const form=node('form'),input=node('input'),box=node('aside');
+ input.placeholder='Pāli form or headword';input.value=search;input.required=true;input.setAttribute('aria-label','Look up a Pāli word');
+ const run=()=>{
+   search=input.value.trim();
+   const token=line.tokens.find(t=>norm(t.text)===norm(search))||{text:search,context:[]};
+   if(search)inspect(token,box);
+ };
+ form.onsubmit=e=>{e.preventDefault();run()};form.append(input,node('button','Look up'));
+ add(form,box);if(search)run();
+ add(node('h2','Personal review · '+due().length+' due'));
+ const next=due()[0];
+ if(next){
+   const [id,x]=next,answer=node('div'),l=lines.find(l=>l.id===x.line);
+   const reveal=btn('Show answer',()=>{answer.hidden=false;reveal.hidden=true});
+   answer.hidden=true;answer.append(p(x.gloss||'Check the dictionary before grading.'),a('Dictionary','https://dpdict.net/search_html?q='+encodeURIComponent(x.text)));
+   if(l)answer.append(p(l.pi),p(l.en),a(label(l),l.url));
+   function grade(ok){x.step=ok?Math.min(7,x.step+1):0;x.due=Date.now()+(ok?[0,1,3,7,14,30,60,120][x.step]*86400000:60000);save();render()}
+   answer.append(p(''),btn('Again · 1 min',()=>grade(false)),btn('Remembered',()=>grade(true),'primary'));
+   add(node('div',x.text,'pi'),reveal,answer);
+ }else add(p('No reviews due. Save words from a passage or a reading goal.'));
+ add(node('h2','My list · '+list().length),small('Two successful personal reviews count as known here. Frequency flashcards keep their own history.'));
+ for(const [id,x] of list()){
+   const row=node('div','','row');row.append(btn(x.text,()=>{input.value=x.text;run();input.focus()}),small(' Next · '+new Date(x.due).toLocaleString()),btn('Remove',()=>{delete state.items[id];save();render()}));add(row);
+ }
+}
+function readiness(){
+ add(p('Share of word occurrences covered by known headwords. Unmatched occurrences stay in the denominator. The 90% marker is a study target, not a comprehension test.'));
+ const goals=db.mn.map(goal).sort((a,b)=>b.pct-a.pct||Number(a.id.slice(2))-Number(b.id.slice(2)));
+ const selected=goals.find(d=>d.id===state.goal)||goals[0];
+ add(select('Majjhima Nikāya goal',goals.map(d=>[d.id,d.id.toUpperCase()+' · '+d.pct.toFixed(1)+'%']),selected.id,id=>{state.goal=id;save();render()}),
+ node('h3',selected.id.toUpperCase()+' · '+selected.pct.toFixed(1)+'%'),
+ p(selected.missing.length+' missing ranked headwords · '+selected.tokens+' occurrences in the text.'));
+ const pack=btn('Save all missing words',()=>{for(const [r] of selected.missing)store({},r,null,false);state.goal=selected.id;save();location.hash='words'});
+ pack.disabled=!selected.missing.length;
+ add(pack,a('Study in frequency deck','/pali/vocabulary/?mn='+selected.id+'#mnPanel'),' · ',a('Read on SuttaCentral','https://suttacentral.net/'+selected.id+'/pli/ms'));
+ for(const [r,n] of selected.missing){
+   const row=node('div','','row');row.append(btn(db.deck[r-1][0],()=>{search=db.deck[r-1][0];location.hash='words'}),small(n+' occurrences'),btn(state.items['r'+r]?'Saved':'Save',()=>{store({},r,null);render()}));add(row);
+ }
+}
+const shuffle=items=>{const out=items.slice();for(let i=out.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[out[i],out[j]]=[out[j],out[i]]}return out};
+function grammar(){
+ const lessons=[
+ ['Nouns and case','Case endings help identify a word’s role. Compare the nominative (often the subject) with the accusative (often the object).',/nom\b|acc\b|gen\b|voc\b|loc\b|instr\b|abl\b|dat\b|nominative|accusative/i],
+ ['Pronouns','A pronoun can stand in for a noun. Look for its person, number and case.',/pronoun|pron\b|demonstrative/i],
+ ['Verbs','Look for person and number, then tense or mood. A first-person ending can supply the subject “I” or “we”.',/present|future|imperative|aorist|optative/i],
+ ['Participles','Participles carry verbal meaning and can agree with a noun. Look for case, number and gender.',/participle|pp\b/i],
+ ['Compounds','Read the components together. The final member often determines how the whole expression inflects.',/compound/i],
+ ['Sandhi','Sounds may change where words meet. Compare the joined form with the separate components.',/sandhi|contraction|elision/i],
+ ['Word order','Use grammatical endings and the source passage to reconstruct the attested order.',null]];
+ const i=state.lesson||0,[name,tip,re]=lessons[i];
+ add(select('Grammar lesson',lessons.map(([n],j)=>[j,(state.done[j]?'✓ ':'')+n]),i,j=>{state.lesson=+j;save();render()}),p(tip));
+ if(!re){builder(i);return}
+ const candidates=[line,...db.lines].flatMap(l=>l.tokens.filter(t=>t.context.length===1&&re.test(t.context[0].grammar)).map(t=>[l,t]));
+ if(!candidates.length){add(a('Explore forms','/pali/inflections/'));return}
+ const [l,t]=candidates[(state.q?.[i]||0)%candidates.length],c=t.context[0];
+ add(a(label(l),l.url),node('div',l.pi,'pi'),p('Which analysis is given for “'+t.text+'” in this passage?'));
+ const answers=node('div'),feedback=p('');feedback.role='status';
+ const options=[...new Set(candidates.map(([,x])=>x.context[0].grammar))].filter(x=>x!==c.grammar);
+ for(const answer of shuffle([c.grammar,...shuffle(options).slice(0,2)]))answers.append(btn(answer,()=>{
+ if(answer!==c.grammar){feedback.textContent='Try another reading in this context.';return}
+ state.done[i]=true;save();answers.replaceChildren(p(c.lemma+' · '+c.meaning+' · '+c.grammar),btn('Another example',()=>{state.q??={};state.q[i]=(state.q[i]||0)+1;save();render()}));feedback.textContent='Correct.'}));
+ add(answers,feedback);
+}
+function builder(lesson){
+ const target=line.tokens.map(t=>t.text),tray=node('div'),output=node('div','','pi'),result=p(''),chosen=[];
+ add(p(line.en),p('Reconstruct the word order in the source. Tap a chosen word to return it.'),output,tray,result);
+ const tiles=shuffle(target).map(w=>btn(w,()=>{}));
+ function redraw(){
+   output.replaceChildren();result.textContent='';
+   for(const tile of chosen)output.append(btn(tile.textContent,()=>{tile.disabled=false;chosen.splice(chosen.indexOf(tile),1);redraw()}));
+   if(chosen.length===target.length){
+     const ok=chosen.every((x,j)=>x.textContent===target[j]);
+     result.textContent=ok?'Correct · '+line.pi:'The order differs from the source. Try again.';
+     if(ok&&lesson!=null){state.done[lesson]=true;save()}
+   }
+ }
+ for(const tile of tiles){tile.onclick=()=>{tile.disabled=true;chosen.push(tile);redraw()};tray.append(tile)}
+ add(btn('Reset',()=>render()),btn('Show source',()=>result.textContent=line.pi));
+}
+function translation(listen=false){
+ const input=node('textarea'),result=p(''),controls=node('div'),target=state.reverse||listen?line.pi:line.en;
+ input.rows=3;input.setAttribute('aria-label','Your answer');
+ if(listen){
+   const audio=node('audio');audio.controls=true;
+   const file=node('input');file.type='file';file.accept='audio/*';file.setAttribute('aria-label','Recording for this passage');
+   file.onchange=()=>{if(file.files[0]){if(track)URL.revokeObjectURL(track);track=URL.createObjectURL(file.files[0]);audio.src=track}};
+   add(p('Choose a recording of this passage from your device. It stays local. Listen and write down what you hear.'),file,audio);
+   if(window.speechSynthesis){
+     const speak=()=>{
+       speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(line.pi);
+       u.lang='pi';u.rate=.75;
+       u.onboundary=e=>{if(!live.hidden){const start=e.charIndex,end=start+(e.charLength||line.pi.slice(start).match(/^\S+/)?.[0]?.length||1);live.replaceChildren(line.pi.slice(0,start),node('mark',line.pi.slice(start,end)),line.pi.slice(end))}};
+       u.onerror=()=>{if(tab==='listen')result.textContent='Speech stopped or unavailable. Try a local recording.'};
+       speechSynthesis.speak(u);
+     };
+     const live=node('div',line.pi,'pi');live.hidden=true;
+     add(p('Optional device speech may mispronounce Pāli. Highlighting depends on the voice.'),btn('Play slowly',speak),btn('Stop',()=>speechSynthesis.cancel()),btn('Follow text',()=>live.hidden=!live.hidden),live);
+   }
+ }else{
+   add(btn(state.reverse?'Switch to Pāli → English':'Switch to English → Pāli',()=>{state.reverse=!state.reverse;save();render()}),node('div',state.reverse?line.en:line.pi,'pi'));
+   const choices=shuffle([target,...shuffle(db.lines.map(l=>state.reverse?l.pi:l.en).filter(s=>s!==target)).slice(0,2)]);
+   const pick=node('details');pick.append(node('summary','Multiple choice'));
+   for(const c of choices)pick.append(btn(c,()=>result.textContent=c===target?'Matches the study text.':'Try another option.'));
+   controls.append(pick);
+ }
+ add(input,btn('Compare',()=>{
+ const clean=s=>norm(words(s).join(' '));
+ result.textContent=(clean(input.value)===clean(target)?'Matches the study text. ':'Compare with this rendering. Other translations may be valid. ')+target;
+ }),controls,result);
+}
+function render(){
+ window.speechSynthesis?.cancel();if(track){URL.revokeObjectURL(track);track=null}
+ tab=location.hash.slice(1);if(!Object.hasOwn(tools,tab))tab='home';
+ app.replaceChildren();source.replaceChildren();$('nav').replaceChildren();
+ for(const [id,title] of Object.entries(tools)){const link=a(title,'#'+id);if(tab===id)link.setAttribute('aria-current','page');$('nav').append(link)}
+ if(!['home','ready','words'].includes(tab))controls();
+ add(node('h2',tools[tab]));
+ ({home,words:vocabulary,read:reader,ready:readiness,grammar,build:()=>builder(),translate:()=>translation(),listen:()=>translation(true)})[tab]();
+}
+async function start(id){
+ uid=id;state={items:{},done:{},...read('ebs-pali-study-v1-'+uid)};
+ frequency=read('pali-frequency-v1-'+uid).cards||{};
+ if(params.has('verse')||state.line?.startsWith('dhp'))try{await loadVerses()}catch{$('error').textContent='Verse data unavailable.'}
+ const passage=params.get('passage');
+ line=lines.find(l=>l.id==='dhp'+params.get('verse'))||lines.find(l=>passage&&l.id.startsWith(passage+':')&&l.tokens.some(t=>norm(t.text)===norm(search)))||lines.find(l=>l.id===state.line)||lines.find(l=>l.id==='five-daily-reflections:0');
+ $('profile').textContent=(uid==='guest'?'Guest':'Account')+' · Personal reviews and goals stay in this browser. Frequency progress is read from the local flashcard copy.';
+ render();
+}
+try{
+ db=await openStudy();lines=db.lines;
+ await start('guest');
+ window.addEventListener('hashchange',render);
+ window.addEventListener('pageshow',e=>{if(e.persisted)start(uid)});
+ import('/assets/study-account.js').then(()=>import('https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js')).then(m=>m.onAuthStateChanged(m.getAuth(),u=>{const key=u?'account-'+u.uid:'guest';if(uid!==key)start(key);
+ if(u)Promise.all([import('/assets/frequency-progress.js'),import('https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js')]).then(async ([bridge,f])=>{
+ const result=await bridge.frequencyProfile(u.uid,()=>f.getDocFromServer(f.doc(f.getFirestore(),'users',u.uid,'study','pali-vocabulary')));
+ if(uid===key&&result.profile&&!result.local){
+   frequency=result.profile.cards;
+   $('profile').textContent='Account · Personal reviews stay in this browser. Frequency progress from your account.';
+   if(['home','ready','read'].includes(tab))render();
+ }
+ }).catch(()=>{})})).catch(()=>{});
+}catch(e){console.error(e);app.replaceChildren(p('The study database could not be opened.'),btn('Retry',()=>location.reload()))}

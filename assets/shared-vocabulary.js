@@ -18,7 +18,14 @@ export function initSharedVocabulary(auth){
  }
  function attach(p,lemma){if(!lemma)return;let n=p.querySelector(':scope > .shared-vocab-status');if(!n){n=document.createElement('div');n.className='shared-vocab-status';n.style.cssText='font:12px/1.5 system-ui;margin-top:8px;border-top:1px solid #ccc;padding-top:6px';p.append(n)}n.dataset.lemma=lemma;data.then(render)}
  document.addEventListener('ebs-pericope-lemma',e=>{const p=document.querySelector('.pcGloss');if(p)attach(p,e.detail)});
- document.addEventListener('toggle',e=>{const d=e.target;if(!d.matches?.('.word-disclosure')||!d.open)return;const p=d.querySelector(':scope > .word-popup'),g=p?.querySelector('.grammar');if(!g)return;const raw=g.textContent.replace(/^Lemma \/ components:\s*/i,'').trim();const lemma=raw.split(/[·;,\n]/)[0].trim();attach(p,lemma)},true);
+ document.addEventListener('toggle',e=>{const d=e.target;if(!d.matches?.('.word-disclosure')||!d.open)return;const p=d.querySelector(':scope > .word-popup'),g=p?.querySelector('.grammar');if(!g)return;const raw=g.textContent.replace(/^Lemma \/ components:\s*/i,'').trim();const lemma=raw.split('Grammar:')[0].split(/[·;,\n]/)[0].trim();attach(p,lemma);
+ const word=d.querySelector('summary').textContent.trim();
+ if(!p.querySelector('.personal-link')){
+   const link=document.createElement('a');link.className='personal-link';link.textContent='Study this word';
+   const n=d.closest('section')?.querySelector('[data-verse]')?.dataset.verse;
+   link.href='/pali/study/?word='+encodeURIComponent(word)+(n?'&verse='+encodeURIComponent(n):'')+'#words';p.append(link)
+ }
+ },true);
  onAuthStateChanged(auth,async user=>{
   const gen=++epoch;ready=false;profile=null;render();
   const value=await frequencyProfile(user?.uid,()=>getDocFromServer(doc(getFirestore(auth.app),'users',user.uid,'study','pali-vocabulary')));

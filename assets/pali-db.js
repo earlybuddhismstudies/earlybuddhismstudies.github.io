@@ -85,28 +85,18 @@ export async function openStudy(){
  }
  for(const [lemma,e] of Object.entries(ex))for(const x of [e,...e.alternatives||[]])sample(lemma,x);
  const lines=pc.flatMap(annotate);
- for(const l of lines)for(const t of l.tokens)if(rank(t))sample(deck[rank(t)-1][0],{pi:l.pi,en:l.en,form:t.text,ref:l.ref,url:l.url});
- return {deck,lemmas,forms,ranks,rank,samples,lines,pc,mn,meta,concepts:idx.concepts};
+ for(const l of [...lines,...await verses()])for(const t of l.tokens)if(rank(t))sample(deck[rank(t)-1][0],{pi:l.pi,en:l.en,form:t.text,ref:l.ref,url:l.url});
+ const exampleCount=deck.filter(([lemma])=>samples.has(norm(lemma))).length;
+ return {exampleCount,deck,lemmas,forms,ranks,rank,samples,lines,pc,mn,meta,concepts:idx.concepts};
 }
-// Preserve the actual verse reader as the source of the text and its per-token glosses.
+// Bhikkhu Sujato, CC0. Context is attached by occurrence rather than surface.
 export async function verses(){
- const response=await fetch('/dhammapada-study.html');
- if(!response.ok)throw Error('Verse reader unavailable');
- const doc=new DOMParser().parseFromString(await response.text(),'text/html');
- return [...doc.querySelectorAll('.verse-columns')].map((v,i)=>{
-   const n=i+1,url='/dhammapada-study.html#'+v.closest('[id]').id;
-   const tokens=[];
-   const pi=[...v.querySelectorAll('.pali-line')].map(line=>{
-     for(const d of line.querySelectorAll('details')){
-       const text=d.querySelector('summary').textContent.trim();
-       const meaning=d.querySelector('.word-popup span')?.textContent;
-       const [lemma,grammar]=(d.querySelector('.grammar')?.textContent||'').replace(/^Lemma \/ components:/,'').split('Grammar:').map(x=>x.trim());
-       tokens.push({text,j:tokens.length,context:lemma?[{lemma,grammar,meaning,parts:lemma.split(/\s*\+\s*/),source:url}]:[]});
-       d.replaceWith(text);
-     }
-     return line.textContent.trim();
-   }).join(' ');
-   const en=[...v.querySelectorAll('.english-line')].map(e=>e.textContent).join(' ');
-   return {id:'dhp'+n,ref:'dhp'+n,url,pi,en,tokens};
+ const records=await data('/pali/study/verses.json');
+ return records.map(([chapter,pi,en,annotations],i)=>{
+   const url='/dhammapada-study.html#'+chapter,ref='dhp'+(i+1);
+   const tokens=annotations.map(([text,lemma,meaning,grammar],j)=>({
+     text,j,context:lemma?[{lemma,grammar,meaning,parts:lemma.split(/\s*\+\s*/),source:url}]:[]
+   }));
+   return {id:ref,ref,url,pi,en,tokens};
  });
 }

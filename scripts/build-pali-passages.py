@@ -16,3 +16,24 @@ for path in sorted((root/'pali/pericopes').glob('*.html')):
 assert records
 (out/'passages.json').write_text(json.dumps(records,ensure_ascii=False,separators=(',',':')))
 print(len(records),sum(len(p['lines']) for p in records),sum(len(p['rows']) for p in records))
+# Keep verse annotations tied to the exact occurrence, including repeated words.
+text=(root/'dhammapada-study.html').read_text()
+verses=[]
+for chapter in re.finditer(r'<article class="chapter" id="(kap\d+)">(.*?)</article>',text,re.S):
+    for pi,en in re.findall(r'<div class="verse">(.*?)</div></div><div class="translation">(.*?)</div></div>',chapter[2],re.S):
+        def clean(t):
+            return html.unescape(re.sub('<[^>]+>','',t)).strip()
+        annotations=[]
+        def token(m):
+            d=m[0]
+            surface=clean(re.search('<summary>(.*?)</summary>',d,re.S)[1])
+            parts=re.search(r'<b>.*?</b><span>(.*?)</span>.*?Lemma / components:</strong>(.*?)<br/?>.*?Grammar:</strong>(.*?)</small>',d,re.S)
+            annotations.append([surface,clean(parts[2]),clean(parts[1]),clean(parts[3])] if parts else [surface,'','',''])
+            return surface
+        line=clean(re.sub('<details.*?</details>',token,pi,flags=re.S).replace('<span class="pali-line">',' '))
+        english=' '.join(map(clean,re.findall('<span class="english-line">(.*?)</span>',en,re.S)))
+        assert line and english and annotations
+        verses.append([chapter[1],line,english,annotations])
+assert len(verses)==423,len(verses)
+(out/'verses.json').write_text(json.dumps(verses,ensure_ascii=False,separators=(',',':')))
+print(len(verses),sum(len(v[3]) for v in verses),sum(not a[1] for v in verses for a in v[3]))

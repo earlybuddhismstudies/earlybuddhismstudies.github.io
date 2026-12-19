@@ -6,10 +6,7 @@ export const frequencyKey = s => {
 };
 let indexPromise;
 export function frequencyIndex(){
-  return indexPromise ||= Promise.all(Array.from({length:24},(_,i)=>
-    fetch('/pali/vocabulary/data/cards-'+String(i+1).padStart(2,'0')+'.json?v=2')
-      .then(r=>{if(!r.ok)throw Error('Vocabulary data unavailable');return r.json()})
-  )).then(batches=>{
+  return indexPromise ||= import('/assets/pali-db.js').then(db=>db.batches(24)).then(batches=>{
     const index=new Map();
     batches.flat().forEach((c,i)=>{
       const k=frequencyKey(c[0]);

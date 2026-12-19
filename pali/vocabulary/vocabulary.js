@@ -190,7 +190,9 @@
     $('mnPractice').disabled=lock||!missing.length;
     $('mnPractice').textContent=readingGoal===d.id?'Return to frequency study':'Study vocabulary for this sutta';
   }
-  async function loadReading(){try{const res=await fetch('/pali/vocabulary/mn-coverage.json');if(!res.ok)throw Error();mnData=await res.json();if(mnData.length!==152)throw Error();mnData.sort((a,b)=>b.coverage['1000']-a.coverage['1000']);for(const d of mnData){const o=document.createElement('option');o.value=d.id;o.textContent=d.id.toUpperCase()+' · '+d.coverage['1000']+'% with first 1,000';$('mnSelect').append(o)}$('mnSelect').addEventListener('change',()=>{readingGoal=null;renderReading();choose()});$('mnPractice').addEventListener('click',()=>{if(lock)return;readingGoal=readingGoal===$('mnSelect').value?null:$('mnSelect').value;renderReading();choose();$('vocabApp').scrollIntoView({block:'start',behavior:'auto'})});$('mnPanel').hidden=false;renderReading()}catch(e){console.error('MN coverage unavailable',e)}}
+  async function loadReading(){try{mnData=structuredClone(await (await import('/assets/pali-db.js')).coverage());if(mnData.length!==152)throw Error();mnData.sort((a,b)=>b.coverage['1000']-a.coverage['1000']);for(const d of mnData){const o=document.createElement('option');o.value=d.id;o.textContent=d.id.toUpperCase()+' · '+d.coverage['1000']+'% with first 1,000';$('mnSelect').append(o)}$('mnSelect').addEventListener('change',()=>{readingGoal=null;renderReading();choose()});$('mnPractice').addEventListener('click',()=>{if(lock)return;readingGoal=readingGoal===$('mnSelect').value?null:$('mnSelect').value;renderReading();choose();$('vocabApp').scrollIntoView({block:'start',behavior:'auto'})});const goal=new URLSearchParams(location.search).get('mn');
+    if(mnData.some(d=>d.id===goal))$('mnSelect').value=goal;
+    $('mnPanel').hidden=false;renderReading()}catch(e){console.error('MN coverage unavailable',e)}}
   function render(){
     const mastered=Object.entries(state.cards).filter(([,x])=>x.mastered).map(([i])=>+i);
     const learned=mastered.filter(i=>i<state.target).length;
@@ -234,10 +236,19 @@
     try{
       const root='/pali/vocabulary/',res=await fetch(root+'meta.json');
       if(!res.ok)throw Error('Metadata unavailable');meta=await res.json();
-      const batches=await Promise.all(Array.from({length:24},(_,i)=>fetch(root+'data/cards-'+String(i+1).padStart(2,'0')+'.json?v=2').then(r=>{if(!r.ok)throw Error('Vocabulary data unavailable');return r.json()})));
+      const db=await import('/assets/pali-db.js');
+      const batches=await db.batches(24);
+
       deck.push(...batches.flat());if(deck.length!==6000||new Set(deck.map(c=>c[0])).size!==6000||deck.some((c,i)=>!Array.isArray(c[2])||!c[2].length||(i&&c[1]>deck[i-1][1])))throw Error('Vocabulary integrity check failed');
       searchIndex=deck.map(c=>normal([c[0],c[2].flat().join(' '),c[3].join(' ')].join(' ')));
-      try{const er=await fetch(root+'examples.json');if(er.ok)examples=await er.json()}catch(e){console.warn('Examples unavailable',e)}
+      try{examples=structuredClone(await db.examples());
+        const study=await db.openStudy();
+        for(const [lemma] of deck){
+          if(examples[lemma])continue;
+          const list=study.samples.get(db.norm(lemma));
+          if(list?.length)examples[lemma]={...list[0],alternatives:list.slice(1)};
+        }
+      }catch(e){console.warn('Examples unavailable',e)}
       initialize();
     }catch(e){$('loading').textContent='Could not load the vocabulary. Please refresh and try again.';console.error(e)}
   }

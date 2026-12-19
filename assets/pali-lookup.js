@@ -14,47 +14,14 @@ const excluded='script,style,noscript,template,svg,math,code,pre,textarea,input,
 const isPaliLang=el=>{const lang=el.closest('[lang]')?.getAttribute('lang');return !lang||lang==='en'||lang.startsWith('en-')||/^(pi|pli)(-|$)/i.test(lang)};
 const linked=el=>el.closest('a[href]');
 const studyLink=a=>a&&/^\/study\/[a-z-]+\/(?:index\.html)?$/.test(a.getAttribute('href')||'');
-const dictionaryPath='/assets/pali-lookup-data/';
-const chunks=new Map();
+const database=import('/assets/pali-db.js');
 let concepts={},context={},forms=null,observer,scanPending=new Set(),queued=false;
-function json(url){return fetch(url).then(r=>{if(!r.ok)throw Error('Lookup data unavailable');return r.json()})}
-const indexPromise=json(dictionaryPath+'index.json').then(data=>{
-  forms=data.forms;concepts=data.concepts;
-  for(const w of data.terms)prose.add(w);
-  return data;
+const indexPromise=database.then(db=>db.index()).then(data=>{
+ forms=data.forms;concepts=data.concepts;
+ for(const w of data.terms)prose.add(w);
+ return data;
 }).catch(()=>null);
-function loadChunk(id){
- if(!chunks.has(id)){
-   const number=String(Math.abs(id)).padStart(2,'0');
-   const url=id>0?'/pali/vocabulary/data/cards-'+number+'.json?v=2':'/pali/inflections/data/words-'+number+'.json';
-   chunks.set(id,json(url).catch(()=>{chunks.delete(id);return []}));
- }
- return chunks.get(id);
-}
-async function lookup(k){
- await indexPromise;
- const ids=Object.hasOwn(forms||{},k)?forms[k]:[], entries=Object.create(null);
- function item(lemma){return entries[lemma]??=( {analyses:[],s:[],m:[]} )}
- for(const [id,rows] of await Promise.all(ids.map(async id=>[id,await loadChunk(id)]))){
-   if(id>0){
-     for(const [lemma,count,senses,examples,ref,example,source] of rows){
-       if(![lemma,example,...examples].some(form=>norm(form)===k))continue;
-       const entry=item(lemma);
-       for(const [pos,meaning] of senses)if(!entry.s.some(s=>s[0]===pos&&s[1]===meaning))entry.s.push([pos,meaning]);
-       if(!entry.m.includes(source))entry.m.push(source);
-     }
-   }else{
-     for(const [lemma,kind,gender,meaning,paradigm,rank,cells] of rows){
-       const grammar=cells.filter(([,spellings])=>spellings.some(form=>norm(form)===k)).map(([g])=>g);
-       if(!grammar.length)continue;
-       const entry=item(lemma);
-       entry.analyses.push({kind,gender,meaning,grammar});
-       if(!entry.m.includes('DPD paradigm'))entry.m.push('DPD paradigm');
-     }
-   }
- }
- return entries;
-}
+const lookup=k=>database.then(db=>db.lookup(k)).catch(()=>({}));
 function knownPali(k){return prose.has(k)||(/[āīūṅñṭḍṇḷṃ]/u.test(k)&&!!forms?.[k])}
 function isExcluded(el){return !el||el.closest(excluded)||!isPaliLang(el)}
 function addTokens(node){
@@ -150,7 +117,7 @@ function init(){
    if(c){contextualLemma=c[0];area.append(p(c[1]),p('Lemma / components: '+c[0]+' · Grammar: '+c[2]),p('EBS contextual analysis · '+(c[3]||'study passage'),'ebs-lookup-meta'))}
    else area.append(p('Looking up this form…','ebs-lookup-meta'));
    const links=document.createElement('div');links.className='ebs-lookup-links';
-   links.append(link('https://www.dpdict.net/search_html?q='+encodeURIComponent(w),'Digital Pāḷi Dictionary ↗',true),link('/assets/pali-lookup-data/DATA-LICENSE.txt','Dictionary data & licence'));
+   links.append(link('/pali/study/?word='+encodeURIComponent(w)+'#words','Study this word'),link('https://www.dpdict.net/search_html?q='+encodeURIComponent(w),'Digital Pāḷi Dictionary ↗',true),link('/assets/pali-lookup-data/DATA-LICENSE.txt','Dictionary data & licence'));
    panel.append(links,p(pin?'Pinned · press Esc or tap again to close':'Click or tap the word to pin the explanation','ebs-lookup-meta'));
    const addConcept=lemma=>{const url=concepts[norm(lemma)];if(url&&url!==location.pathname&&!Array.from(links.querySelectorAll('a')).some(a=>a.getAttribute('href')===url))links.prepend(link(url,'Concept study: '+lemma))};
    addConcept(k);if(contextualLemma)addConcept(contextualLemma);
