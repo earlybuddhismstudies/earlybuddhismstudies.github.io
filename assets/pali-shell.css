@@ -55,31 +55,31 @@ body.ps-shell.ps-focus{--ps-left:0px}
 .ps-shell.ps-focus #ps-nav{display:none}
 body.ps-shell.ps-focus .ps-head .ps-mobile-focus{display:inline-flex!important}
 body.ps-shell.ps-focus .ps-head .ps-menu{display:none!important}
-body.ps-shell>:is(main,article.hub){box-sizing:border-box;max-width:1120px;width:100%;margin:0 auto;padding:32px var(--ps-pad) 72px;min-width:0}
-body.ps-shell.concepts-page>main,body.ps-shell.ps-dhp>main,body.ps-shell>article.hub{margin:0 auto!important;width:100%!important;max-width:1110px!important;padding:32px var(--ps-pad) 72px!important;border:0!important;background:none!important;box-shadow:none!important}
-body.ps-shell.concepts-page>main>.pali-language{width:auto!important;max-width:none!important;margin:0!important;padding:0!important}
-body.ps-shell main h1,body.ps-shell .hub h1{font:600 clamp(2.15rem,3.8vw,3.6rem)/1.1 var(--ps-serif)!important;color:var(--ps-fg)!important;letter-spacing:-.035em!important;overflow-wrap:break-word}
-body.ps-shell main :is(h2,h3){font-family:var(--ps-serif);color:var(--ps-fg)}
-body.ps-shell main :is(.vocab-breadcrumb,.study-breadcrumb,.home-kicker,.concept-eyebrow,.vocab-note,.vocab-method){color:var(--ps-soft)}
-body.ps-shell main :is(.vocab-app,.vocab-panel,.study-card,.pcLibraryCard,.vocab-hero,.vocab-note,.concept-masthead,.pc-vocabulary),body.ps-shell.ps-dhp main article.chapter{
+body.ps-shell.wl-language>:is(main,article.hub){box-sizing:border-box;max-width:1120px;width:100%;margin:0 auto;padding:32px var(--ps-pad) 72px;min-width:0}
+body.ps-shell.wl-language.concepts-page>main,body.ps-shell.wl-language.ps-dhp>main,body.ps-shell.wl-language>article.hub{margin:0 auto!important;width:100%!important;max-width:1110px!important;padding:32px var(--ps-pad) 72px!important;border:0!important;background:none!important;box-shadow:none!important}
+body.ps-shell.wl-language.concepts-page>main>.pali-language{width:auto!important;max-width:none!important;margin:0!important;padding:0!important}
+body.ps-shell.wl-language main h1,body.ps-shell.wl-language .hub h1{font:600 clamp(2.15rem,3.8vw,3.6rem)/1.1 var(--ps-serif)!important;color:var(--ps-fg)!important;letter-spacing:-.035em!important;overflow-wrap:break-word}
+body.ps-shell.wl-language main :is(h2,h3){font-family:var(--ps-serif);color:var(--ps-fg)}
+body.ps-shell.wl-language main :is(.vocab-breadcrumb,.study-breadcrumb,.home-kicker,.concept-eyebrow,.vocab-note,.vocab-method){color:var(--ps-soft)}
+body.ps-shell.wl-language main :is(.vocab-app,.vocab-panel,.study-card,.pcLibraryCard,.vocab-hero,.vocab-note,.concept-masthead,.pc-vocabulary),body.ps-shell.wl-language.ps-dhp main article.chapter{
  background:none!important;box-shadow:none!important;border:0!important;border-radius:0!important;border-bottom:1px solid var(--ps-rule)!important}
-body.ps-shell .vocab-shell .vocab-app{padding-inline:0!important}
-body.ps-shell main button:not(.word,.ebs-pali-word,.flashcard,.ps-action,.pcFlashCard,.vp-slot,.correct,.wrong,.ps-word,.ps-text,.ps-choice):not(.vocab-grades button){
+body.ps-shell.wl-language .vocab-shell .vocab-app{padding-inline:0!important}
+body.ps-shell.wl-language main button:not(.word,.ebs-pali-word,.flashcard,.ps-action,.pcFlashCard,.vp-slot,.correct,.wrong,.ps-word,.ps-text,.ps-choice):not(.vocab-grades button){
  font:500 .92rem/1.38 var(--ps-sans);border-radius:6px;min-height:34px;padding:6px 12px;max-width:100%;cursor:pointer;box-shadow:none}
-body.ps-shell main :is(.vocab-shell,.pali-language) button:not(.word,.ebs-pali-word,.flashcard,.pcFlashCard,.correct,.wrong){border-radius:6px}
-body.ps-shell main .vocab-grades button{border-radius:6px;min-height:40px}
-body.ps-shell main button:disabled{opacity:.52;cursor:default}
-body.ps-shell .pali-table-wrap{border-radius:0;border:none}
+body.ps-shell.wl-language main :is(.vocab-shell,.pali-language) button:not(.word,.ebs-pali-word,.flashcard,.pcFlashCard,.correct,.wrong){border-radius:6px}
+body.ps-shell.wl-language main .vocab-grades button{border-radius:6px;min-height:40px}
+body.ps-shell.wl-language main button:disabled{opacity:.52;cursor:default}
+body.ps-shell.wl-language .pali-table-wrap{border-radius:0;border:none}
 .ps-shell :is(input,textarea,select){max-width:100%;min-width:0;box-sizing:border-box}
-body.ps-shell .pcLibraryCard,.ps-shell .study-card{padding:18px 0!important}
-body.ps-shell .pcLibraryGrid,body.ps-shell .study-grid{gap:0 30px!important}
-body.ps-shell #passage .parallel{background:none;border:0;border-bottom:1px solid var(--ps-rule);border-radius:0;padding:20px 0}
-body.ps-shell #passage .parallel>div{color:var(--ps-fg);line-height:1.6}
-body.ps-shell #passage .parallel>div+div{color:var(--ps-soft)}
-body.ps-shell .pcGloss{border-radius:10px;box-shadow:0 4px 24px #40210014}
-body.ps-shell.ps-dhp.dhp-reading>main{padding-right:258px!important}
-body.ps-shell.ps-dhp #dhp-reading-settings{background:var(--ps-bg);border-radius:6px;box-shadow:none}
-@media(min-width:1050px){body.ps-shell.ps-dhp #dhp-reading-settings{top:calc(var(--ps-top) + 32px);right:calc(var(--ps-out) + 18px)}}
+body.ps-shell.wl-language .pcLibraryCard,.ps-shell .study-card{padding:18px 0!important}
+body.ps-shell.wl-language .pcLibraryGrid,body.ps-shell.wl-language .study-grid{gap:0 30px!important}
+body.ps-shell.wl-language #passage .parallel{background:none;border:0;border-bottom:1px solid var(--ps-rule);border-radius:0;padding:20px 0}
+body.ps-shell.wl-language #passage .parallel>div{color:var(--ps-fg);line-height:1.6}
+body.ps-shell.wl-language #passage .parallel>div+div{color:var(--ps-soft)}
+body.ps-shell.wl-language .pcGloss{border-radius:10px;box-shadow:0 4px 24px #40210014}
+body.ps-shell.wl-language.ps-dhp.dhp-reading>main{padding-right:258px!important}
+body.ps-shell.wl-language.ps-dhp #dhp-reading-settings{background:var(--ps-bg);border-radius:6px;box-shadow:none}
+@media(min-width:1050px){body.ps-shell.wl-language.ps-dhp #dhp-reading-settings{top:calc(var(--ps-top) + 32px);right:calc(var(--ps-out) + 18px)}}
 @media(max-width:1049px){body.ps-shell.ps-dhp.dhp-reading>main{padding:24px var(--ps-pad) 148px!important}}
 @media(max-width:980px){
  body.ps-shell{--ps-top:58px;--ps-left:0px;--ps-pad:clamp(18px,4.7vw,34px)}

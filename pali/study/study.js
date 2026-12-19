@@ -1,4 +1,4 @@
-import {action,icon,focusMode} from '/assets/pali-shell.js?v=1';
+import {action,icon,focusMode} from '/assets/pali-shell.js?v=lotus1';
 import {curriculum,suttaPaths,segments,guidedLines,label as grammarLabel} from './curriculum.js?v=3';
 import {record,historyFor,wordId,grammarId,stage,nextGap} from '/assets/pali-learning.js';
 import {data,openStudy,lookup,verses,norm,words} from '/assets/pali-db.js';
@@ -404,7 +404,12 @@ function reader(){
   const at=line.pi.indexOf(t.text,end);if(at<0)continue;
   pi.append(line.pi.slice(end,at),b);end=at+t.text.length;buttons.push([t,show])
  }
- pi.append(line.pi.slice(end));
+ // Keep punctuation beside the final word even when buttons wrap on small screens.
+ const tail=line.pi.slice(end);
+ if(pi.lastElementChild && /^[.,!?…’”"।]+$/u.test(tail)){
+  const word=pi.lastElementChild,group=node('span','','wl-tail');
+  word.replaceWith(group);group.append(word,tail);
+ }else pi.append(tail);
  const bar=node('div','','reader-tools'),settings=node('details','','reading-settings'),opts=node('div','','bar');
  const listen=action('speaker','Listen',()=>{location.hash='listen'},'Listen');
  const translation=action('translate','Toggle English',()=>{en.hidden=!en.hidden;translation.setAttribute('aria-pressed',String(!en.hidden))},'Translation');

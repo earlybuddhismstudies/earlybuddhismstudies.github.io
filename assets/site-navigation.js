@@ -38,5 +38,5 @@ if (/^\/study\/[a-z0-9-]+\/(?:index\.html)?$/.test(location.pathname) && !docume
   import('/assets/concept-article-layout.js?v=6').catch(console.warn);
 }
 
-// Load the language layout for legacy readers as well as dedicated learning pages.
-if(/^\/(?:pali\/|dhammapada(?:-|\.))/.test(location.pathname))import('/assets/pali-shell.js?v=1').catch(console.warn);
+// Shared across research pages, collections and the language studio.
+import('/assets/pali-shell.js?v=lotus1').catch(console.warn);
