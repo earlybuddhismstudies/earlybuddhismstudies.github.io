@@ -1,3 +1,4 @@
+import {notes,annotateSegment,combineSegments} from './reading-notes.js';
 import {normalize,wordId,formId,grammarId} from '../../assets/pali-learning.js';
 import {batches,data,words} from '../../assets/pali-db.js';
 const alphabet=[
@@ -9,8 +10,9 @@ for(const [group,place] of [['k kh g gh ṅ','velar'],['c ch j jh ñ','palatal']
 }
 alphabet.push(['y','like y in yes'],['r','tongue-tip tap or trill'],['l','ordinary l'],['v','light lip and teeth sound'],['s','unvoiced s'],['h','audible breath'],['ḷ','retroflex l'],['ṃ','nasal sign, also written ṁ']);
 const labels={masc:'masculine',fem:'feminine',nt:'neuter',nom:'nominative',acc:'accusative',instr:'instrumental',dat:'dative',abl:'ablative',gen:'genitive',loc:'locative',voc:'vocative',pr:'present',imp:'imperative',opt:'optative',fut:'future',aor:'aorist (past)',cond:'conditional',imperf:'imperfect',perf:'perfect',sg:'singular',pl:'plural',reflx:'middle voice','1st':'1st person','2nd':'2nd person','3rd':'3rd person'};
-const label=s=>s.split(' ').map(x=>labels[x]||x).join(' · ');
+export const label=s=>s.split(' ').map(x=>labels[x]||x).join(' · ');
 export async function curriculum(db,lines){
+ lines=[...lines,...guidedLines()];
  const groups=[],byId=new Map(),byRank=new Map();
  function group(name){const g={name,items:[]};groups.push(g);return x=>{
    if(byId.has(x.id))return;
@@ -47,6 +49,11 @@ export async function curriculum(db,lines){
  }
  const order=group('Sentence structure');
  for(const l of lines)order({id:'order:'+l.id,kind:'order',text:l.ref.toUpperCase()+' · '+l.pi,l});
+ function formsOf(t){
+  const c=t.context[0],r=db.rank(t);
+  if(!r||c?.tag===null)return [];
+  return (byRank.get(r)||[]).filter(x=>(!c?.tag||c.tag===x.tag)&&x.variants.some(v=>normalize(v)===normalize(c?.variant||t.text)));
+ }
  function forText(ls){
    const items=new Map();
    function include(x){if(x)items.set(x.id,x)}
@@ -55,7 +62,7 @@ export async function curriculum(db,lines){
      const r=db.rank(t);
      if(r){
       include(byId.get(wordId(r)));
-      const forms=byRank.get(r)?.filter(x=>x.variants.some(v=>normalize(v)===normalize(t.text)))||[];
+      const forms=formsOf(t);
       if(forms.length===1)include(forms[0]);
      }
      if(t.context.length===1)include(byId.get(grammarId(t)));
@@ -77,7 +84,7 @@ export async function curriculum(db,lines){
   }
  }
  all.push(...forms.slice(fi),...grammar.slice(gi),...orderItems.slice(oi));
- return {groups,byId,forText,all};
+ return {groups,byId,forText,formsOf,all};
 }
 export function suttaPaths(input){
  const ref=input.toLowerCase().replace(/\s/g,'');
@@ -88,8 +95,12 @@ export function suttaPaths(input){
  return {ref,pi:base+'root/pli/ms/sutta/'+folder+'/'+ref+'_root-pli-ms.json',en:base+'translation/en/sujato/sutta/'+folder+'/'+ref+'_translation-en-sujato.json'};
 }
 export function segments(ref,pi,en={}){
+ ({pi,en}=combineSegments(ref,pi,en));
  return Object.entries(pi).filter(([id,s])=>id.startsWith(ref+':')&&!id.startsWith(ref+':0.')&&words(s).length).map(([id,s])=>({
-   id:'sc/'+id,ref,pi:s.trim(),en:en[id]?.trim()||'',url:'https://suttacentral.net/'+ref+'/pli/ms#'+id.split(':')[1],
+   id:'sc/'+id,ref,pi:s.trim(),en:en[id]?.trim()||'',url:'https://suttacentral.net/'+ref+'/pli/ms#'+id.split(':')[1].split('-')[0],
    tokens:words(s).map((text,j)=>({text,j,context:[]}))
- }));
+  })).map(annotateSegment);
+}
+export function guidedLines(ref){
+ return Object.entries(notes).filter(([id])=>!ref||id.startsWith(ref+':')).flatMap(([id,n])=>segments(id.split(':')[0],{[id]:n.pi},{[id]:n.en}));
 }
