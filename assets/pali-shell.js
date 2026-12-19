@@ -48,8 +48,12 @@ function mount(){
  const style=document.createElement('link');style.rel='stylesheet';style.href='/assets/pali-shell.css?v=lotus1';
  if(!document.querySelector('link[href*="pali-shell.css"]'))document.head.append(style);
  body.classList.add('ps-shell',language?'wl-language':'wl-site');
- if(!document.querySelector('link[href^="/assets/branches-v1.css"]')){
-   const divider=document.createElement('link');divider.rel='stylesheet';divider.href='/assets/branches-v1.css?v=plain-line-1';document.head.append(divider);
+ const dividerVersion='/assets/branches-v1.css?v=plain-line-1';
+ const divider=document.querySelector('link[href^="/assets/branches-v1.css"]');
+ if(divider){
+   if(divider.getAttribute('href')!==dividerVersion)divider.href=dividerVersion;
+ }else{
+   const link=document.createElement('link');link.rel='stylesheet';link.href=dividerVersion;document.head.append(link);
  }
  const theme=document.createElement('link');theme.rel='stylesheet';theme.href='/assets/white-lotus.css?v=6';document.head.append(theme);
  if(path.startsWith('/dhammapada'))body.classList.add('ps-dhp');

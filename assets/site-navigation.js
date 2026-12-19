@@ -52,7 +52,7 @@ if (/^\/study\/[a-z0-9-]+\/(?:index\.html)?$/.test(location.pathname) && !docume
 }
 
 // Shared across research pages, collections and the language studio.
-import('/assets/pali-shell.js?v=lotus7').catch(console.warn);
+import('/assets/pali-shell.js?v=plain-line-1').catch(console.warn);
 
 /* Source quotations: keep citation and translation credit together below the text. */
 function ebsSourceQuoteFooters(){
