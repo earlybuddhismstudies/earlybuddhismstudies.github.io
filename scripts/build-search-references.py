@@ -7,7 +7,7 @@ from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parents[1]
-PAT = re.compile(r"^(?:dn|mn|sn|an|snp|dhp|ud|iti|thag|thig|da|ma|sa|ea)\d+(?:[.\-–]\d+[a-z]?)*[a-z]?$", re.I)
+PAT = re.compile(r"^(?:dn|mn|sn|an|snp|dhp|ud|iti|kp|thag|thig|da|ma|sa|ea)\d+(?:[.\-–]\d+[a-z]?)*[a-z]?$", re.I)
 class Links(HTMLParser):
     def __init__(self):
         super().__init__()

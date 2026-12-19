@@ -45,11 +45,24 @@ function concept(){
  const top=make('div','wl-context');top.append(artwork('bodhi'));
  disclosure(top,side,'Article navigation');rail.prepend(top);
 }
-const quotes=[
-['For never is hatred laid to rest by hate, it’s laid to rest by love: this is an ancient teaching.','Dhp 5 · Bhikkhu Sujato','https://suttacentral.net/dhp1-20/en/sujato#5:1'],
-['Whatever a mendicant repeatedly thinks about and considers, in that direction the mind inclines.','MN 19:6.1 · EBS','/texts/mn19.html'],
-['By hard work and diligence, by restraint and by self-control, a smart person would build an island that the floods cannot overflow.','Dhp 25 · Bhikkhu Sujato','https://suttacentral.net/dhp21-32/en/sujato#25:1'],
-['The mind quivers and shakes, hard to guard, hard to curb. The discerning straighten it out, like a fletcher straightens an arrow.','Dhp 33 · Bhikkhu Sujato','https://suttacentral.net/dhp33-43/en/sujato#33:1']];
+// The public anthology is also the source of the homepage rotation.
+// Keep a small fallback for offline visits and a failed anthology request.
+const fallback=[
+ ['In this teaching thus well-explained, those who have a degree of faith and love for me are all bound for heaven.','MN 22:47.2 · Bhikkhu Sujato','https://suttacentral.net/mn22/en/sujato#47.2'],
+ ['My faith and joy and intent and mindfulness never stray from Gotama’s teaching. I bow to whatever direction the one of vast wisdom heads.','Snp 5.19:13.1 · Bhikkhu Sujato','https://suttacentral.net/snp5.19/en/sujato#13.1'],
+ ['Whatever a mendicant repeatedly thinks about and considers, in that direction the mind inclines.','MN 19:6.1 · EBS','/texts/mn19.html#inclination']
+];
+async function quotations(){
+ const response=await fetch('/quotations.html');
+ if(!response.ok)throw Error('Quotation list unavailable');
+ const doc=new DOMParser().parseFromString(await response.text(),'text/html');
+ const entries=[...doc.querySelectorAll('.quotes figure[data-order]')].sort((a,b)=>a.dataset.order-b.dataset.order);
+ if(!entries.length)throw Error('Empty quotation list');
+ return entries.map(item=>{
+  const a=item.querySelector('figcaption a');
+  return [item.querySelector('blockquote').textContent,a.textContent,a.getAttribute('href')];
+ });
+}
 
 function homeQuote(){
  const box=make('div','wl-quote'),button=make('button','wl-next-quote'),source=make('a');
@@ -58,23 +71,31 @@ function homeQuote(){
  button.setAttribute('aria-describedby','wl-quote-action');
  const hint=make('span','wl-sr','Show next quotation');
  hint.id='wl-quote-action';
- box.setAttribute('aria-live','polite');
- box.setAttribute('aria-atomic','true');
- box.append(button,source,hint);
- const key='ebs-home-quote';
+ const current=make('div');
+ current.setAttribute('aria-live','polite');
+ current.setAttribute('aria-atomic','true');
+ current.append(button,source,hint);
+ box.append(current,link('/quotations.html','Browse quotations →'));
+ const key='ebs-sutta-quote-v1';
  let index=0;
- try{index=Number(sessionStorage.getItem(key))||0}catch{index=Number(history.state?.ebsQuote)||0}
- function next(){
-  const [text,credit,url]=quotes[index]||quotes[0];
+ try{index=Number(sessionStorage.getItem(key))}catch{index=Number(history.state?.ebsQuote)}
+ if(!Number.isSafeInteger(index)||index<0)index=0;
+ let entries=fallback;
+ function render(){
+  const [text,credit,url]=entries[index%entries.length];
   button.textContent='“'+text+'”';
   source.textContent=credit;
   source.href=url;
-  index=(index+1)%quotes.length;
-  try{sessionStorage.setItem(key,String(index))}
-  catch{try{history.replaceState({...history.state,ebsQuote:index},'')}catch{}}
+  try{sessionStorage.setItem(key,String(index+1))}
+  catch{try{history.replaceState({...history.state,ebsQuote:index+1},'')}catch{}}
  }
- button.addEventListener('click',next);
- next();
+ button.addEventListener('click',()=>{index++;render()});
+ if(index===0)render();
+ else button.disabled=true;
+ quotations().then(list=>{entries=list}).catch(()=>{}).finally(()=>{
+  button.disabled=false;
+  render();
+ });
  return box;
 }
 export function decorate(path,language){
