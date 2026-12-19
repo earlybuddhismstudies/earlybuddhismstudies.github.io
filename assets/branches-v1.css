@@ -1,8 +1,7 @@
 /* Each illustration occupies a 1774 × 150 window in the 1774 × 887 sheet. */
 body[data-branch="bodhi"]{--twig:5.02%}
-body[data-branch="grove"]{--twig:5.02%;--twig-direction:-1}
-body[data-branch="willow"]{--twig:96.88%;--twig-direction:-1}
-body[data-branch="lotus"]{--twig:73.13%}
+/* Legacy scripts can still assign the older names. Use the homepage sprig for all three. */
+html body:is([data-branch="grove"],[data-branch="willow"],[data-branch="lotus"]){--twig:73.13%;--twig-direction:1}
 body[data-branch="blossom"]{--twig:96.88%}
 
 html body[data-branch]:not([hidden]) :is(.article-heading,.directory-intro,.ts-hero,.faq-hero,.world-hero,.themes-heading,.guide-hero,.text-hero,.vocab-hero,.search-intro,.concept-masthead,.home-hero):not(.discovery-home .home-hero):not(details .ts-hero){
