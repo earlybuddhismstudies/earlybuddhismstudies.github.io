@@ -159,3 +159,32 @@ body:not(.discovery-home) .concept-view article aside{background:none!important;
 body:not(.discovery-home) .concept-view table:not(.vocab) :is(td,th){background:transparent!important;border-inline:0!important;border-bottom:1px solid var(--ebs-editorial-rule)!important;hyphens:none!important}
 body:not(.discovery-home) .concept-view table:not(.vocab){border:0!important;border-radius:0!important;background:none!important}
 body:not(.discovery-home) :is(.research-log,.research-bibliography){margin-top:28px!important;padding-top:14px!important}
+
+/* Editorial text tables and source passages: shared by reading articles,
+   thematic comparisons and collection registers. Language drills keep their
+   own vocabulary tables, interaction and alignment. */
+body:not(.discovery-home) .ebs-editorial-table-wrap{max-width:100%;min-width:0;overflow-x:auto;margin:18px 0;scrollbar-color:#bfa47d #f5eee1}
+.ebs-editorial-table-wrap:focus-visible{outline:2px solid var(--ebs-focus);outline-offset:3px}
+body:not(.discovery-home) :is(table.ebs-editorial-table,.concept-view table:not(.vocab,.vocab-table),.text-studies-shell table:not(.vocab,.vocab-table)){width:100%;table-layout:auto;border-collapse:collapse;border-spacing:0;border:0!important;background:none!important;box-shadow:none!important;border-radius:0!important;font:15px/1.55 var(--ebs-sans)}
+body:not(.discovery-home) :is(table.ebs-editorial-table,.concept-view table:not(.vocab,.vocab-table),.text-studies-shell table:not(.vocab,.vocab-table)) :is(th,td){text-align:left!important;vertical-align:top;padding:11px 12px!important;border:0!important;border-bottom:1px solid var(--ebs-editorial-rule)!important;background:none!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:none!important;-webkit-hyphens:none!important}
+body:not(.discovery-home) :is(table.ebs-editorial-table,.concept-view table:not(.vocab,.vocab-table),.text-studies-shell table:not(.vocab,.vocab-table)) thead th{font-weight:650;color:var(--ebs-ochre)!important;border-bottom-color:var(--ebs-editorial-strong-rule)!important;line-height:1.4}
+body:not(.discovery-home) :is(table.ebs-editorial-table,.concept-view table:not(.vocab,.vocab-table),.text-studies-shell table:not(.vocab,.vocab-table)) tbody th[scope="row"]{font-weight:550}
+body:not(.discovery-home) table.ebs-editorial-table:has(thead tr th:nth-child(3)){min-width:28rem}
+body:not(.discovery-home) table.ebs-editorial-table:has(thead tr th:nth-child(4)){min-width:38rem}
+
+/* A quote is typographically separate from analysis, not a decorative card.
+   Retain existing source captions, languages and translation attributions. */
+body:not(.discovery-home) :is(.ebs-source-passage,.ts-quote,.ts-source-quote,.research-quotation,.lay-quote,.w-quote){box-sizing:border-box;min-width:0;max-width:100%;margin:20px 0;border:0!important;border-left:2px solid var(--ebs-editorial-strong-rule)!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;padding:9px 0 9px clamp(13px,2vw,22px)!important}
+body:not(.discovery-home) :is(.ebs-source-passage,.ts-quote,.ts-source-quote,.research-quotation,.lay-quote,.w-quote) :is(p[lang="pi"],p[lang="pli"],p[lang^="zh"],blockquote[lang="pi"],blockquote[lang="pli"],blockquote[lang^="zh"],.original-quotation){font:20px/1.65 var(--ebs-serif);color:var(--ebs-heading);margin:0 0 10px;overflow-wrap:break-word;word-break:normal}
+body:not(.discovery-home) :is(.ebs-source-passage,.ts-quote,.lay-quote,.w-quote) > :is(p:not([lang]),.translation),body:not(.discovery-home) .research-quotation .english-quotation{font:17px/1.65 var(--ebs-serif);margin:9px 0;color:var(--ebs-ink)}
+body:not(.discovery-home) :is(.ebs-source-passage,.ts-quote,.research-quotation,.lay-quote,.w-quote) > :is(figcaption,cite,footer,small,p:has(>small:only-child)){display:block;margin:10px 0 0;padding:0;border:0;background:none;font:13px/1.5 var(--ebs-sans);color:var(--ebs-muted)}
+body:not(.discovery-home) :is(.ebs-source-passage,.ts-quote,.research-quotation,.lay-quote,.w-quote) > :is(figcaption,cite,footer,small,p:has(>small)) a,
+body:not(.discovery-home) .ts-source-quote figcaption a{text-decoration-line:underline;text-decoration-style:solid;text-underline-offset:3px}
+body:not(.discovery-home) .research-quotation blockquote{margin:8px 0;padding:0!important;border:0!important;background:none!important}
+body:not(.discovery-home) .ts-source-quote blockquote[lang="pi"]{border:0!important;padding:0!important;background:none!important}
+@media(max-width:540px){
+ body:not(.discovery-home) :is(table.ebs-editorial-table,.concept-view table:not(.vocab,.vocab-table),.text-studies-shell table:not(.vocab,.vocab-table)) :is(th,td){padding:9px 7px!important}
+ body:not(.discovery-home) :is(.ebs-source-passage,.ts-quote,.ts-source-quote,.research-quotation,.lay-quote,.w-quote) :is(p[lang="pi"],p[lang="pli"],p[lang^="zh"],blockquote[lang="pi"],blockquote[lang^="zh"],.original-quotation){font-size:18px}
+}
+
+body.wl-site:not(.discovery-home) :is(.ebs-source-passage,.ts-quote,.research-quotation,.lay-quote,.w-quote) :is(p[lang="pi"],p[lang="pli"],p[lang^="zh"],blockquote[lang="pi"],blockquote[lang^="zh"],.original-quotation){font-size:clamp(18px,2vw,20px)!important;line-height:1.65!important}
