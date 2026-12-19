@@ -37,3 +37,6 @@ import('/assets/pali-lookup.js?v=4').catch(console.warn);
 if (/^\/study\/[a-z0-9-]+\/(?:index\.html)?$/.test(location.pathname) && !document.body.classList.contains('concept-article-page') && !document.querySelector('script[src*="concept-article-layout.js"]')) {
   import('/assets/concept-article-layout.js?v=6').catch(console.warn);
 }
+
+// Load the language layout for legacy readers as well as dedicated learning pages.
+if(/^\/(?:pali\/|dhammapada(?:-|\.))/.test(location.pathname))import('/assets/pali-shell.js?v=1').catch(console.warn);
