@@ -1,7 +1,7 @@
 /* Pāli Language Studies landing page only — White Lotus editorial layout. */
 .pali-overview-page .pl-overview{container-type:inline-size;min-width:0;max-width:100%;overflow-wrap:break-word}
 .pali-overview-page .pl-masthead{text-align:center;background:none!important;border:0!important;box-shadow:none!important;padding:8px 0 0!important;margin:0 0 20px!important}
-.pali-overview-page .pl-masthead h1{margin:0 0 9px!important;text-align:center}
+.pali-overview-page .pl-masthead h1{margin:0 0 9px!important;text-align:center!important}
 .pali-overview-page .pl-masthead .concept-description{margin:0;text-align:center;font:italic clamp(18px,2.1vw,25px)/1.4 var(--wl-face,Georgia,serif);color:var(--ebs-muted)}
 .pali-overview-page .pl-section{padding:24px 0!important;margin:0!important;border:0!important;border-top:1px solid var(--ebs-line)!important;background:none!important;box-shadow:none!important;min-width:0}
 .pali-overview-page .pl-section.pl-start{border-top:0!important;padding-top:5px!important}
@@ -41,7 +41,7 @@
 .pali-overview-page .pl-library-link{display:flex;flex-direction:column;min-width:0;color:inherit;text-decoration:none!important}
 .pali-overview-page .pl-library-art{display:flex;align-items:center;justify-content:center;aspect-ratio:16/8;overflow:hidden;background:transparent}
 .pali-overview-page .pl-library-art img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;mask-image:radial-gradient(ellipse 75% 74%,black 61%,transparent 100%)}
-.pali-overview-page .pl-library-copy{padding:8px 0 12px;border-bottom:1px solid var(--ebs-line)}
+.pali-overview-page .pl-library-copy{flex:1;padding:8px 0 12px;border-bottom:1px solid var(--ebs-line)}
 .pali-overview-page .pl-library-copy h3{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font:400 clamp(23px,2.3vw,29px)/1.2 var(--wl-face,Georgia,serif)!important;color:var(--ebs-heading);margin:0 0 6px}
 .pali-overview-page .pl-library-copy h3 span{color:var(--ebs-ochre);font:20px Georgia,serif}
 .pali-overview-page .pl-library-copy p{font:16px/1.5 Georgia,serif;margin:0;color:var(--ebs-muted)}
