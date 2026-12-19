@@ -6,7 +6,7 @@
 .pali-overview-page .pl-section{padding:24px 0!important;margin:0!important;border:0!important;border-top:1px solid var(--ebs-line)!important;background:none!important;box-shadow:none!important;min-width:0}
 .pali-overview-page .pl-section.pl-start{border-top:0!important;padding-top:5px!important}
 .pali-overview-page .pl-section h2{font:400 clamp(25px,3vw,34px)/1.18 var(--wl-face,Georgia,serif)!important;letter-spacing:-.02em;color:var(--ebs-heading);margin:0 0 16px}
-.pali-overview-page .pl-start>h2{text-align:center}
+.pali-overview-page .pl-start>h2{text-align:left!important}
 .pali-overview-page .pl-routes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .pali-overview-page .pl-route{min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:22px 19px;border:1px solid var(--ebs-line);border-radius:8px;background:linear-gradient(135deg,#faf5e9 0%,#fffdf8 82%);box-sizing:border-box}
 .pali-overview-page .pl-route h3{font:400 clamp(25px,2.5vw,32px)/1.15 var(--wl-face,Georgia,serif)!important;margin:0;color:var(--ebs-heading);letter-spacing:-.02em}
@@ -17,8 +17,9 @@
 .pali-overview-page .pl-route>.pl-icon{width:37px;height:37px}
 .pali-overview-page .pl-action{box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;min-height:44px;margin-top:auto;padding:10px 13px;border:1px solid #c9ab7f;border-radius:4px;background:#fcf8ed;color:var(--ebs-ochre);text-decoration:none!important;font:600 14px/1.45 var(--ebs-sans)}
 .pali-overview-page .pl-action:hover,.pali-overview-page .pl-action:focus-visible{background:#f0e2c9;color:#704323}
-.pali-overview-page .pl-shared{display:flex;align-items:flex-start;justify-content:center;gap:12px;padding:18px 4px 0}
-.pali-overview-page .pl-shared .pl-icon{width:27px;height:27px;margin-top:1px}
+.pali-overview-page .pl-shared{display:grid;grid-template-columns:minmax(0,1fr) 27px;align-items:start;gap:12px;padding:18px 0 0;text-align:left!important}
+.pali-overview-page .pl-shared .pl-icon{grid-column:2;grid-row:1;width:27px;height:27px;margin-top:1px;justify-self:end}
+.pali-overview-page .pl-shared>div{grid-column:1;grid-row:1;min-width:0;text-align:left!important}
 .pali-overview-page .pl-shared strong{font:600 15px/1.5 var(--ebs-sans);display:block;color:var(--ebs-heading)}
 .pali-overview-page .pl-shared p{font:15px/1.5 Georgia,serif;color:var(--ebs-muted);margin:4px 0 0;max-width:52ch}
 .pali-overview-page .pl-personal-main,.pali-overview-page .pl-reading-link{display:flex;align-items:center;gap:15px;min-width:0;color:inherit;text-decoration:none!important}

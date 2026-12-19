@@ -188,3 +188,21 @@ body:not(.discovery-home) .ts-source-quote blockquote[lang="pi"]{border:0!import
 }
 
 body.wl-site:not(.discovery-home) :is(.ebs-source-passage,.ts-quote,.research-quotation,.lay-quote,.w-quote) :is(p[lang="pi"],p[lang="pli"],p[lang^="zh"],blockquote[lang="pi"],blockquote[lang^="zh"],.original-quotation){font-size:clamp(18px,2vw,20px)!important;line-height:1.65!important}
+
+/* Study heading alignment — one common left edge for title and subtitle.
+   Keep the separately approved discovery-home hero unchanged. */
+html body:not(.discovery-home) :is(.article-heading,.directory-intro,.ts-hero,.faq-hero,.world-hero,.themes-heading,.guide-hero,.text-hero,.vocab-hero,.search-intro,.concept-masthead,.pg-hero>div:first-child,.chapter>header,#vagga-practice>header){
+ text-align:left!important;
+}
+html body:not(.discovery-home) :is(
+ .article-heading,.directory-intro,.ts-hero,.faq-hero,.world-hero,.themes-heading,.guide-hero,.text-hero,.vocab-hero,.search-intro,.concept-masthead,.pg-hero>div:first-child,.chapter>header,#vagga-practice>header
+)>:is(h1,p,.subtitle,.article-subtitle,.guide-subtitle,.concept-description,.lead,.ts-lead,.legacy-description),
+html body:not(.discovery-home) :is(main,.hub,.guide-shell,.world-shell,.text-shell,.concept-view,.quotes,.pali-language,#paper,#home) :is(h1,.article-subtitle,.guide-subtitle,.concept-description,.faq-subtitle,.ts-lead,#subtitle),
+html body:not(.discovery-home) :is(main,.hub,.guide-shell,.world-shell,.text-shell,.concept-view,.quotes,.pali-language,#paper,#home) h1+p{
+ text-align:left!important;
+ margin-inline-start:0!important;
+ margin-inline-end:0!important;
+ padding-inline-start:0!important;
+ align-self:stretch;
+ justify-self:stretch;
+}
