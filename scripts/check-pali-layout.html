@@ -1,9 +1,9 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pāli layout checks</title>
-<style>body{background:#eee;margin:10px;font:14px system-ui}iframe{display:block;border:0;background:#fff;margin-top:8px}select{font:inherit}</style>
+<style>body{background:#eee;margin:10px;font:14px system-ui}iframe{display:block;border:0;background:#fff;margin-top:8px}select{font:inherit;max-width:100%}</style>
 <label>Viewport <select id="size"><option>390</option><option>320</option><option>430</option><option>768</option><option>1024</option><option>1440</option></select></label>
 <label>Page <select id="page"><option value="/pali/study/?reading=mn19:1.2&amp;term=viharati#read">Reader</option><option value="/pali/study/#home">Overview</option><option value="/pali/study/#studio">Studio</option><option value="/pali/study/#course">Course</option><option value="/pali/study/#knowledge">Knowledge</option><option value="/pali/study/#ready">Readiness</option><option value="/pali/">Language</option><option value="/pali/alphabet.html">Alphabet</option><option value="/pali/vocabulary/">Flashcards</option><option value="/pali/inflections/">Inflections</option><option value="/pali/pericopes/">Pericopes</option><option value="/pali/pericopes/five-daily-reflections.html">Reflections</option><option value="/dhammapada.html">Dhammapada</option><option value="/dhammapada-study.html#kap1">Verse study</option></select></label>
-<output></output><iframe title="Test viewport" height="844"></iframe>
+<output></output><div style="overflow:auto"><iframe title="Test viewport" height="844"></iframe></div>
 <script>
 const frame=document.querySelector('iframe'),sizeSelect=document.querySelector('#size'),pages=document.querySelector('#page');
 function resize(){frame.width=sizeSelect.value}

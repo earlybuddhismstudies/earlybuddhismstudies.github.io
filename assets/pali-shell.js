@@ -1,5 +1,5 @@
 // One shared masthead; keep the studio's task-specific navigation and panels.
-import {decorate,siteSections,siteCurrent,flower} from './white-lotus.js?v=1';
+import {decorate,siteSections,siteCurrent,flower} from './white-lotus.js?v=2';
 const paths={
  home:'M3 10 12 3 21 10V21H15V14H9V21H3Z',
  layers:'M2 7 12 2 22 7 12 12ZM2 12 12 17 22 12M2 17 12 22 22 17',
@@ -48,8 +48,16 @@ function mount(){
  const style=document.createElement('link');style.rel='stylesheet';style.href='/assets/pali-shell.css?v=lotus1';
  if(!document.querySelector('link[href*="pali-shell.css"]'))document.head.append(style);
  body.classList.add('ps-shell',language?'wl-language':'wl-site');
- const theme=document.createElement('link');theme.rel='stylesheet';theme.href='/assets/white-lotus.css?v=1';document.head.append(theme);
+ const theme=document.createElement('link');theme.rel='stylesheet';theme.href='/assets/white-lotus.css?v=2';document.head.append(theme);
  if(path.startsWith('/dhammapada'))body.classList.add('ps-dhp');
+ // The chapter replaces the index after fragment navigation. Start at its heading.
+ if(path==='/dhammapada-study.html'){
+  const startChapter=()=>{
+   if(document.querySelector('.chapter:target,#vagga-practice:target'))window.scrollTo({top:0,behavior:'instant'});
+  };
+  theme.addEventListener('load',()=>requestAnimationFrame(startChapter),{once:true});
+  window.addEventListener('hashchange',startChapter);
+ }
  const nav=document.createElement('nav');nav.id='ps-nav';nav.setAttribute('aria-label',language?'Pāli studies':'Explore EBS');nav.setAttribute('data-no-pali-lookup','');
  const veil=document.createElement('div');veil.id='ps-veil';
  const logo=document.createElement('a');logo.href='/';logo.textContent='Early Buddhism Studies';logo.className='ps-logo';logo.insertAdjacentHTML('afterbegin',flower);

@@ -131,7 +131,7 @@ async function navigate(id){
  let ancestor=target;
  while(ancestor&&ancestor!==view){if(ancestor.tagName==='DETAILS')ancestor.open=true;ancestor=ancestor.parentElement;}
  // On a direct link to a contents group, reveal that group; no unrelated sections are expanded.
- requestAnimationFrame(()=>{if(request===serial)target.scrollIntoView({block:'start',behavior:'auto'})});
+ requestAnimationFrame(()=>{if(request!==serial)return;if(id===c.key||target===view.registerRoot)window.scrollTo({top:0,behavior:'instant'});else target.scrollIntoView({block:'start',behavior:'instant'})});
  const scan=()=>{if(!view.hidden)window.wikiConceptDictionary?.scan(view)};
  if('requestIdleCallback' in window)window.requestIdleCallback(scan,{timeout:350});else setTimeout(scan,0);
 }
