@@ -1,0 +1,78 @@
+/* Pāli Language Studies landing page only — White Lotus editorial layout. */
+.pali-overview-page .pl-overview{container-type:inline-size;min-width:0;max-width:100%;overflow-wrap:break-word}
+.pali-overview-page .pl-masthead{text-align:center;background:none!important;border:0!important;box-shadow:none!important;padding:8px 0 0!important;margin:0 0 20px!important}
+.pali-overview-page .pl-masthead h1{margin:0 0 9px!important;text-align:center}
+.pali-overview-page .pl-masthead .concept-description{margin:0;text-align:center;font:italic clamp(18px,2.1vw,25px)/1.4 var(--wl-face,Georgia,serif);color:var(--ebs-muted)}
+.pali-overview-page .pl-section{padding:24px 0!important;margin:0!important;border:0!important;border-top:1px solid var(--ebs-line)!important;background:none!important;box-shadow:none!important;min-width:0}
+.pali-overview-page .pl-section.pl-start{border-top:0!important;padding-top:5px!important}
+.pali-overview-page .pl-section h2{font:400 clamp(25px,3vw,34px)/1.18 var(--wl-face,Georgia,serif)!important;letter-spacing:-.02em;color:var(--ebs-heading);margin:0 0 16px}
+.pali-overview-page .pl-start>h2{text-align:center}
+.pali-overview-page .pl-routes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.pali-overview-page .pl-route{min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:22px 19px;border:1px solid var(--ebs-line);border-radius:8px;background:linear-gradient(135deg,#faf5e9 0%,#fffdf8 82%);box-sizing:border-box}
+.pali-overview-page .pl-route h3{font:400 clamp(25px,2.5vw,32px)/1.15 var(--wl-face,Georgia,serif)!important;margin:0;color:var(--ebs-heading);letter-spacing:-.02em}
+.pali-overview-page .pl-route p{font:17px/1.53 Georgia,serif;margin:0;color:var(--ebs-ink)}
+.pali-overview-page .pl-route .pl-route-detail{font:13px/1.6 var(--ebs-sans);color:var(--ebs-muted);margin:0 0 9px}
+.pali-overview-page .pl-icon{display:inline-flex;flex-shrink:0;align-items:center;justify-content:center;color:#a4773e;width:32px;height:32px}
+.pali-overview-page .pl-icon svg{width:100%;height:100%;stroke:currentColor;fill:none;stroke-width:1.35;stroke-linecap:round;stroke-linejoin:round}
+.pali-overview-page .pl-route>.pl-icon{width:37px;height:37px}
+.pali-overview-page .pl-action{box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;min-height:44px;margin-top:auto;padding:10px 13px;border:1px solid #c9ab7f;border-radius:4px;background:#fcf8ed;color:var(--ebs-ochre);text-decoration:none!important;font:600 14px/1.45 var(--ebs-sans)}
+.pali-overview-page .pl-action:hover,.pali-overview-page .pl-action:focus-visible{background:#f0e2c9;color:#704323}
+.pali-overview-page .pl-shared{display:flex;align-items:flex-start;justify-content:center;gap:12px;padding:18px 4px 0}
+.pali-overview-page .pl-shared .pl-icon{width:27px;height:27px;margin-top:1px}
+.pali-overview-page .pl-shared strong{font:600 15px/1.5 var(--ebs-sans);display:block;color:var(--ebs-heading)}
+.pali-overview-page .pl-shared p{font:15px/1.5 Georgia,serif;color:var(--ebs-muted);margin:4px 0 0;max-width:52ch}
+.pali-overview-page .pl-personal-main,.pali-overview-page .pl-reading-link{display:flex;align-items:center;gap:15px;min-width:0;color:inherit;text-decoration:none!important}
+.pali-overview-page .pl-personal-main>div,.pali-overview-page .pl-reading-link>span:nth-child(2){flex:1;min-width:0}
+.pali-overview-page .pl-personal-main h2{margin:0 0 3px}
+.pali-overview-page .pl-personal-main p{font:16px/1.5 Georgia,serif;color:var(--ebs-muted);margin:0}
+.pali-overview-page .pl-chevron{flex:none;color:var(--ebs-ochre);font:22px/1 Georgia,serif}
+.pali-overview-page .pl-personal-main:hover h2,.pali-overview-page .pl-library-link:hover h3,.pali-overview-page .pl-skill-main:hover strong,.pali-overview-page .pl-reading-link:hover strong{color:var(--ebs-ochre);text-decoration:underline;text-underline-offset:3px}
+.pali-overview-page .pl-personal-links{display:flex;flex-wrap:wrap;gap:8px 19px;margin:12px 0 0 47px;font:14px/1.5 var(--ebs-sans)}
+.pali-overview-page .pl-personal-links a,.pali-overview-page .pl-related-link{display:inline-block;padding:5px 0;color:var(--ebs-ochre)}
+.pali-overview-page .pl-skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 14px}
+.pali-overview-page .pl-skill{min-width:0;padding:13px 0;border-top:1px solid var(--ebs-line)}
+.pali-overview-page .pl-skill-main{display:flex;align-items:flex-start;gap:9px;color:inherit;text-decoration:none!important;min-height:44px}
+.pali-overview-page .pl-skill-main>.pl-icon{width:25px;height:25px;margin-top:2px}
+.pali-overview-page .pl-skill-main>span:last-child{min-width:0}
+.pali-overview-page .pl-skill-main strong,.pali-overview-page .pl-reading-link strong{display:block;font:600 15px/1.4 var(--ebs-sans);color:var(--ebs-heading)}
+.pali-overview-page .pl-skill-main>span:last-child>span,.pali-overview-page .pl-reading-link small{display:block;font:14px/1.5 Georgia,serif;color:var(--ebs-muted);margin-top:4px}
+.pali-overview-page .pl-related-link{font:12px/1.5 var(--ebs-sans);margin:3px 0 0 34px}
+.pali-overview-page .pl-library{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.pali-overview-page .pl-library-link{display:flex;flex-direction:column;min-width:0;color:inherit;text-decoration:none!important}
+.pali-overview-page .pl-library-art{display:flex;align-items:center;justify-content:center;aspect-ratio:16/8;overflow:hidden;background:transparent}
+.pali-overview-page .pl-library-art img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;mask-image:radial-gradient(ellipse 75% 74%,black 61%,transparent 100%)}
+.pali-overview-page .pl-library-copy{padding:8px 0 12px;border-bottom:1px solid var(--ebs-line)}
+.pali-overview-page .pl-library-copy h3{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font:400 clamp(23px,2.3vw,29px)/1.2 var(--wl-face,Georgia,serif)!important;color:var(--ebs-heading);margin:0 0 6px}
+.pali-overview-page .pl-library-copy h3 span{color:var(--ebs-ochre);font:20px Georgia,serif}
+.pali-overview-page .pl-library-copy p{font:16px/1.5 Georgia,serif;margin:0;color:var(--ebs-muted)}
+.pali-overview-page .pl-reading-link{margin-top:14px;padding:10px 0}
+.pali-overview-page .pl-approach h2{font-size:24px!important}
+.pali-overview-page .pl-approach p{font:15px/1.6 Georgia,serif;color:var(--ebs-muted);margin:0 0 10px}
+.pali-overview-page .pl-overview a:focus-visible{outline:2px solid var(--ebs-focus);outline-offset:3px}
+.pali-overview-page .pl-overview [id]{scroll-margin-top:calc(var(--ps-top,68px) + 10px)}
+/* Fit the central reading column rather than assuming a desktop viewport width. */
+@container(max-width:560px){
+ .pali-overview-page .pl-routes{grid-template-columns:1fr;gap:12px}
+ .pali-overview-page .pl-route{padding:18px;gap:9px}
+ .pali-overview-page .pl-skills{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .pali-overview-page .pl-library{gap:15px}
+}
+@container(max-width:370px){
+ .pali-overview-page .pl-library{grid-template-columns:1fr}
+ .pali-overview-page .pl-library-link{display:grid;grid-template-columns:minmax(0,110px) minmax(0,1fr);align-items:center;gap:12px}
+ .pali-overview-page .pl-library-copy{border:0}
+ .pali-overview-page .pl-library-art{aspect-ratio:1}
+ .pali-overview-page .pl-personal-links{margin-left:0}
+ .pali-overview-page .pl-skills{gap:0 10px}
+ .pali-overview-page .pl-skill-main{gap:6px}
+ .pali-overview-page .pl-related-link{margin-left:0}
+ .pali-overview-page .pl-skill-main strong{font-size:14px}
+}
+@media(max-width:600px){
+ .pali-overview-page .pl-routes{grid-template-columns:1fr;gap:12px}
+ .pali-overview-page .pl-skills{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .pali-overview-page .pl-section{padding:20px 0!important}
+ .pali-overview-page .pl-route{padding:17px}
+ .pali-overview-page .pl-action{min-height:46px}
+}
+@media(max-width:360px){.pali-overview-page .pl-library{grid-template-columns:1fr}.pali-overview-page .pl-personal-main{gap:10px}}
