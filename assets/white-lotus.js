@@ -3,12 +3,12 @@ export const siteSections=[
  ['', ['/','Home']],
  ['Study the Dhamma',['/texts/sutta-studies.html','Sutta Studies','book'],['/concepts.html','Pāli Concept Studies'],['/thematic-studies.html','Thematic Studies'],['/pali/','Pāli Language Studies']],
  ['Practice & study',['/texts/dhamma-path.html','The Dhamma Path','alpha'],['/pali/study/#studio','Sutta Studio']],
- ['Sources & findings',['/early-buddhist-texts.html','Early Buddhist Texts','layers'],['/research.html','Research Findings']],
+ ['Research & inspiration',['/research.html','Research Findings','layers'],['/quotations.html','Sutta Quotations']],
  ['Project',['/project-guide.html','Project Guide','pages'],['/about.html','About EBS']]
 ];
 export function siteCurrent(p){
  if(p.startsWith('/study/')||p==='/concepts-archive.html')return '/concepts.html';
- if(/^\/texts\/(?:mn|sn|an|dn|snp|dhp|ud|iti)\d/.test(p))return '/texts/sutta-studies.html';
+ if(p.startsWith('/texts/') && p!=='/texts/dhamma-path.html')return '/texts/sutta-studies.html';
  if(/^\/(buddha|people|world-|rejected-|women-|lay-|faq)/.test(p))return '/thematic-studies.html';
  return p;
 }
@@ -101,7 +101,7 @@ function homeQuote(){
 export function decorate(path,language){
  const body=document.body,section=siteCurrent(path);
  const home=path==='/',study=section==='/concepts.html',text=path.startsWith('/texts/');
- const art=home?'lotus':study?'bodhi':language||section==='/early-buddhist-texts.html'||section==='/research.html'?'manuscript':'grove';
+ const art=home?'lotus':study?'bodhi':language||section==='/research.html'?'manuscript':'grove';
  if(language&&path!=='/pali/'){
    const head=document.querySelector('#rail-head');
    if(head)head.after(artwork(art));

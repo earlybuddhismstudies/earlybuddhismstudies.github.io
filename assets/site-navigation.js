@@ -5,14 +5,14 @@
       if(a.textContent.trim()==='Pāli Language')a.textContent='Pāli Language Studies';
     }
     const existing=document.querySelector('body > .ebs-global-nav');
-    if(existing){const a=existing.querySelector('a[href="/early-buddhist-texts.html"]');if(a)a.textContent='Text Studies';return;}
+    if(existing)return;
     const header=document.querySelector('body > header');if(!header)return;
     if(!document.querySelector('link[data-ebs-global-nav]')){const css=document.createElement('link');css.rel='stylesheet';css.href='/assets/site-navigation.css?v=2';css.dataset.ebsGlobalNav='';document.head.append(css)}
     const path=location.pathname.replace(/index\.html$/,'');
     const atlas=/^\/(?:buddhas-world|buddha|people|world-[a-z-]+)\.html$/.test(path);
     const thematic=atlas||/^\/(?:thematic-studies|lay-teachings|women-in-early-buddhism|rejected-views|faq)\.html$/.test(path);
-    const current=path==='/texts/sutta-studies.html'?'suttas':path.startsWith('/study/')||path.startsWith('/concepts')?'concepts':(path.startsWith('/pali/')||path.startsWith('/dhammapada'))?'language':(path.startsWith('/texts/')||path==='/early-buddhist-texts.html')?'texts':thematic?'themes':path==='/research.html'?'research':path==='/project-guide.html'?'guide':path==='/'?'home':'';
-    const items=[['home','/','Home'],['suttas','/texts/sutta-studies.html','Sutta Studies'],['concepts','/concepts.html','Pāli Concept Studies'],['themes','/thematic-studies.html','Thematic Studies'],['language','/pali/','Pāli Language Studies'],['texts','/early-buddhist-texts.html','Early Buddhist Texts'],['research','/research.html','Research'],['guide','/project-guide.html','Project Guide']];
+    const current=path.startsWith('/texts/')?'suttas':path.startsWith('/study/')||path.startsWith('/concepts')?'concepts':(path.startsWith('/pali/')||path.startsWith('/dhammapada'))?'language':path==='/quotations.html'?'quotes':thematic?'themes':path==='/research.html'?'research':path==='/project-guide.html'?'guide':path==='/'?'home':'';
+    const items=[['home','/','Home'],['suttas','/texts/sutta-studies.html','Sutta Studies'],['concepts','/concepts.html','Pāli Concept Studies'],['themes','/thematic-studies.html','Thematic Studies'],['language','/pali/','Pāli Language Studies'],['research','/research.html','Research Findings'],['quotes','/quotations.html','Sutta Quotations'],['guide','/project-guide.html','Project Guide']];
     const nav=document.createElement('nav');nav.className='ebs-global-nav';nav.setAttribute('aria-label','Main site navigation');
     const inner=document.createElement('div');inner.className='ebs-global-inner';
     const links=document.createElement('div');links.className='ebs-global-links';
@@ -39,4 +39,4 @@ if (/^\/study\/[a-z0-9-]+\/(?:index\.html)?$/.test(location.pathname) && !docume
 }
 
 // Shared across research pages, collections and the language studio.
-import('/assets/pali-shell.js?v=lotus3').catch(console.warn);
+import('/assets/pali-shell.js?v=lotus4').catch(console.warn);

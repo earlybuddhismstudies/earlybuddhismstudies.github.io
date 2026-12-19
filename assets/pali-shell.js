@@ -1,5 +1,5 @@
 // One shared masthead; keep the studio's task-specific navigation and panels.
-import {decorate,siteSections,siteCurrent,flower} from './white-lotus.js?v=4';
+import {decorate,siteSections,siteCurrent,flower} from './white-lotus.js?v=5';
 const paths={
  home:'M3 10 12 3 21 10V21H15V14H9V21H3Z',
  layers:'M2 7 12 2 22 7 12 12ZM2 12 12 17 22 12M2 17 12 22 22 17',
@@ -34,7 +34,7 @@ const base='/pali/study/',path=location.pathname.replace(/index\.html$/,'');
 const language=/^\/(?:pali\/|dhammapada(?:-|\.))/.test(path);
 const sections=[
  ['My studies',['home','Overview','home'],['course','Guided course','layers'],['knowledge','My knowledge','cap'],['ready','Reading readiness','chart']],
- ['Read & study',['studio','Sutta Studio','book'],['read','Reading trainer','pages'],['/dhammapada.html','Dhammapada','book'],['/pali/pericopes/','Pericopes','list']],
+ ['Read & study',['studio','Sutta Studio','book'],['read','Reading trainer','pages'],['/dhammapada.html','Dhammapada','book'],['/pali/pericopes/','Pericopes & Formulas','list']],
  ['Language',['/pali/alphabet.html','Alphabet','alpha'],['words','Vocabulary','words'],['grammar','Grammar','book'],['/pali/inflections/','Inflections','inflect']],
  ['Practice',['/pali/vocabulary/','Flashcards','cards'],['build','Sentence builder','pen'],['translate','Translation','translate'],['listen','Listening','phones']]
 ];
