@@ -53,3 +53,17 @@ if (/^\/study\/[a-z0-9-]+\/(?:index\.html)?$/.test(location.pathname) && !docume
 
 // Shared across research pages, collections and the language studio.
 import('/assets/pali-shell.js?v=lotus7').catch(console.warn);
+
+/* Source quotations: keep citation and translation credit together below the text. */
+function ebsSourceQuoteFooters(){
+ document.querySelectorAll('.ts-source-quote').forEach(figure=>{
+  const top=figure.querySelector('figcaption.ts-source-label');
+  const link=top?.querySelector('a');
+  const credit=figure.querySelector('.ts-source-translation .ts-source-label');
+  if(!link||!credit||credit.querySelector('a'))return;
+  const separator=document.createElement('span');separator.textContent=' • ';separator.setAttribute('aria-hidden','true');
+  credit.prepend(link,separator);credit.style.display='block';
+  top.style.justifyContent='flex-end';
+ });
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ebsSourceQuoteFooters,{once:true});else ebsSourceQuoteFooters();
