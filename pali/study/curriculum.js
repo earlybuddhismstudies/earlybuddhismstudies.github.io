@@ -1,0 +1,95 @@
+import {normalize,wordId,formId,grammarId} from '../../assets/pali-learning.js';
+import {batches,data,words} from '../../assets/pali-db.js';
+const alphabet=[
+ ['a','short a'],['ā','long a'],['i','short i'],['ī','long i'],['u','short u'],['ū','long u'],
+ ['e','e vowel'],['o','o vowel']
+];
+for(const [group,place] of [['k kh g gh ṅ','velar'],['c ch j jh ñ','palatal'],['ṭ ṭh ḍ ḍh ṇ','retroflex'],['t th d dh n','dental'],['p ph b bh m','labial']]){
+ group.split(' ').forEach((letter,i)=>alphabet.push([letter,place+' · '+['voiceless unaspirated','voiceless aspirated','voiced unaspirated','voiced aspirated','nasal'][i]]));
+}
+alphabet.push(['y','like y in yes'],['r','tongue-tip tap or trill'],['l','ordinary l'],['v','light lip and teeth sound'],['s','unvoiced s'],['h','audible breath'],['ḷ','retroflex l'],['ṃ','nasal sign, also written ṁ']);
+const labels={masc:'masculine',fem:'feminine',nt:'neuter',nom:'nominative',acc:'accusative',instr:'instrumental',dat:'dative',abl:'ablative',gen:'genitive',loc:'locative',voc:'vocative',pr:'present',imp:'imperative',opt:'optative',fut:'future',aor:'aorist (past)',cond:'conditional',imperf:'imperfect',perf:'perfect',sg:'singular',pl:'plural',reflx:'middle voice','1st':'1st person','2nd':'2nd person','3rd':'3rd person'};
+const label=s=>s.split(' ').map(x=>labels[x]||x).join(' · ');
+export async function curriculum(db,lines){
+ const groups=[],byId=new Map(),byRank=new Map();
+ function group(name){const g={name,items:[]};groups.push(g);return x=>{
+   if(byId.has(x.id))return;
+   x.group=g;g.items.push(x);byId.set(x.id,x);
+ }}
+ const letters=group('Alphabet & pronunciation');
+ for(const [text,answer] of alphabet)letters({id:'letter:'+text,text,answer,kind:'letter'});
+ const inf=(await batches((await data('/pali/inflections/meta.json')).chunks,-1)).flat();
+ const boundaries=[20,100,250,500,1000,2000,3000,4000,5000,6000];
+ let lo=1;
+ for(const hi of boundaries){
+  const vocab=group('Vocabulary · '+lo+'–'+hi);
+  for(let r=lo;r<=hi;r++){
+   const [text,,senses]=db.deck[r-1];
+   vocab({id:wordId(r),r,text,kind:'word',answer:senses.map(x=>x.join(' ')).join(' · ')});
+  }
+  const rows=inf.filter(w=>w[5]>=lo&&w[5]<=hi);
+  if(rows.length){
+   const forms=group('Inflections · '+lo+'–'+hi);
+   for(const [lemma,,,,,r,cells] of rows){
+    for(const [tag,variants] of cells){
+     const x={id:formId(r,tag),kind:'form',text:lemma+' · '+label(tag),answer:variants[0],variants,cells,tag,r};
+     forms(x);
+     if(!byRank.has(r))byRank.set(r,[]);
+     byRank.get(r).push(x);
+    }
+   }
+  }
+  lo=hi+1;
+ }
+ const context=group('Grammar in context');
+ for(const l of lines)for(const t of l.tokens)if(t.context.length===1&&t.context[0].grammar){
+  context({id:grammarId(t),kind:'grammar',text:t.text,answer:t.context[0].grammar,l,t});
+ }
+ const order=group('Sentence structure');
+ for(const l of lines)order({id:'order:'+l.id,kind:'order',text:l.ref.toUpperCase()+' · '+l.pi,l});
+ function forText(ls){
+   const items=new Map();
+   function include(x){if(x)items.set(x.id,x)}
+   for(const l of ls){
+    for(const t of l.tokens){
+     const r=db.rank(t);
+     if(r){
+      include(byId.get(wordId(r)));
+      const forms=byRank.get(r)?.filter(x=>x.variants.some(v=>normalize(v)===normalize(t.text)))||[];
+      if(forms.length===1)include(forms[0]);
+     }
+     if(t.context.length===1)include(byId.get(grammarId(t)));
+    }
+    include(byId.get('order:'+l.id));
+   }
+   return [...items.values()];
+ }
+ // Mix a small amount of grammar into vocabulary study, then revisit the remaining cells.
+ const all=[...groups[0].items],grammar=groups.at(-2).items,orderItems=groups.at(-1).items;
+ const forms=[...byId.values()].filter(x=>x.kind==='form').sort((a,b)=>a.r-b.r);
+ let fi=0,gi=0,oi=0;
+ for(let r=1;r<=db.deck.length;r++){
+  all.push(byId.get(wordId(r)));
+  if(r%5===0){
+   for(let j=0;j<2&&forms[fi]?.r<=r;j++)all.push(forms[fi++]);
+   if(grammar[gi])all.push(grammar[gi++]);
+   if(r%20===0&&orderItems[oi])all.push(orderItems[oi++]);
+  }
+ }
+ all.push(...forms.slice(fi),...grammar.slice(gi),...orderItems.slice(oi));
+ return {groups,byId,forText,all};
+}
+export function suttaPaths(input){
+ const ref=input.toLowerCase().replace(/\s/g,'');
+ const m=ref.match(/^(?:(dn|mn)([1-9]\d{0,2})|(an|sn)([1-9]\d?)\.[1-9]\d{0,3}(?:-\d{1,4})?)$/);
+ if(!m)throw Error('Use a reference such as MN 19, DN 1, AN 5.57 or SN 22.59.');
+ const folder=m[1]||m[3]+'/'+m[3]+m[4];
+ const base='https://raw.githubusercontent.com/suttacentral/bilara-data/published/';
+ return {ref,pi:base+'root/pli/ms/sutta/'+folder+'/'+ref+'_root-pli-ms.json',en:base+'translation/en/sujato/sutta/'+folder+'/'+ref+'_translation-en-sujato.json'};
+}
+export function segments(ref,pi,en={}){
+ return Object.entries(pi).filter(([id,s])=>id.startsWith(ref+':')&&!id.startsWith(ref+':0.')&&words(s).length).map(([id,s])=>({
+   id:'sc/'+id,ref,pi:s.trim(),en:en[id]?.trim()||'',url:'https://suttacentral.net/'+ref+'/pli/ms#'+id.split(':')[1],
+   tokens:words(s).map((text,j)=>({text,j,context:[]}))
+ }));
+}

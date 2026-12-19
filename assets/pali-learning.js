@@ -1,0 +1,37 @@
+// Independent evidence per skill. Local, profile-scoped, never write legacy decks.
+export const normalize=s=>String(s).trim().normalize('NFC').toLowerCase().replace(/ṁ/g,'ṃ');
+export const formId=(rank,tag,mode='choose')=>'form:'+rank+':'+tag+':'+mode;
+export const wordId=r=>'word:'+r;
+export const grammarId=t=>'grammar:'+normalize(t.text)+':'+t.context[0].lemma+':'+t.context[0].grammar;
+const prefix=uid=>'ebs-skills-v1/'+uid+'/';
+export function record(uid,id,event,source,now=Date.now()){
+ if(!uid||!id)return;
+ try{
+  const k=prefix(uid)+id, x=JSON.parse(localStorage.getItem(k)||'{}');
+  if(event==='seen'&&x.seen)return x;
+  x.seen=true;x.source=source;x.last=now;
+  if(event==='pass'||event==='miss'){
+   x.attempts=(x.attempts||0)+1;
+   x.streak=event==='pass'?(x.streak||0)+1:0;
+   x.due=now+[0,0,3,7,14,30,60,120][Math.min(7,x.streak)]*86400000;
+  }
+  if(event==='study')x.studied=true;
+  localStorage.setItem(k,JSON.stringify(x));return x;
+ }catch{globalThis.dispatchEvent?.(new Event('ebs-study-storage-error'))}
+}
+export function historyFor(uid){
+ const out=new Map(),pre=prefix(uid);
+ try{for(const k of Object.keys(localStorage))if(k.startsWith(pre))out.set(k.slice(pre.length),JSON.parse(localStorage.getItem(k)))}catch{}
+ return out;
+}
+export function stage(x,prior=false,now=Date.now()){
+ if(x?.streak>=2)return x.due<=now?'Review due':'Mastered';
+ if(x?.attempts)return x.streak?'Recognised':'Practising';
+ return prior?'Mastered':x?.studied?'Studied':x?.seen?'Encountered':'Unseen';
+}
+export function nextGap(items,status,skip){
+ const gaps=items.filter(x=>status(x)!=='Mastered');
+ return gaps.find(x=>x.id!==skip&&status(x)==='Review due')||
+ gaps.find(x=>x.id!==skip&&status(x)==='Recognised')||
+ gaps.find(x=>x.id!==skip)||gaps[0];
+}

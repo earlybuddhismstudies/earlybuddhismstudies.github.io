@@ -16,7 +16,10 @@ export function initSharedVocabulary(auth){
    }
   }
  }
- function attach(p,lemma){if(!lemma)return;let n=p.querySelector(':scope > .shared-vocab-status');if(!n){n=document.createElement('div');n.className='shared-vocab-status';n.style.cssText='font:12px/1.5 system-ui;margin-top:8px;border-top:1px solid #ccc;padding-top:6px';p.append(n)}n.dataset.lemma=lemma;data.then(render)}
+ function attach(p,lemma){if(!lemma)return;
+  const uid=window.ebsLearningProfile;
+  if(uid)data.then(()=>{const hits=index?.get(frequencyKey(lemma));if(hits?.length===1)import('./pali-learning.js').then(m=>m.record(uid,m.wordId(hits[0].i+1),'seen',location.pathname)).catch(()=>{})});
+let n=p.querySelector(':scope > .shared-vocab-status');if(!n){n=document.createElement('div');n.className='shared-vocab-status';n.style.cssText='font:12px/1.5 system-ui;margin-top:8px;border-top:1px solid #ccc;padding-top:6px';p.append(n)}n.dataset.lemma=lemma;data.then(render)}
  document.addEventListener('ebs-pericope-lemma',e=>{const p=document.querySelector('.pcGloss');if(p)attach(p,e.detail)});
  document.addEventListener('toggle',e=>{const d=e.target;if(!d.matches?.('.word-disclosure')||!d.open)return;const p=d.querySelector(':scope > .word-popup'),g=p?.querySelector('.grammar');if(!g)return;const raw=g.textContent.replace(/^Lemma \/ components:\s*/i,'').trim();const lemma=raw.split('Grammar:')[0].split(/[·;,\n]/)[0].trim();attach(p,lemma);
  const word=d.querySelector('summary').textContent.trim();

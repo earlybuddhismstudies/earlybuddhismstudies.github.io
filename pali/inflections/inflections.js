@@ -74,6 +74,15 @@ function next(){
 }
 function answer(value){
  if(!question||finished)return;finished=true;const w=words[question.i],isId=question.mode==='identify',right=value!==null&&question.answers.includes(isId?value:norm(value));
+ const learner=window.ebsLearningProfile||'guest';
+ const tag=isId&&right?value:question.title;
+ import('/assets/pali-learning.js').then(m=>{
+   const mode=isId?'identify':value===null?'choose':exerciseMode;
+   const event=value===null?'study':right?'pass':'miss';
+   m.record(learner,m.formId(w[5],tag,mode),event,'Inflection practice');
+   if(mode==='type'&&right)m.record(learner,m.formId(w[5],tag),'pass','Typed inflection');
+ }).catch(()=>{});
+ const exerciseMode=question.mode;
  attempts++;stats.attempts++;if(right){correct++;stats.correct++}else{queue.splice(Math.min(3,queue.length),0,{i:question.i,title:question.title,form:question.form,mode:question.mode,observed:question.observed})}
  const id=w[0]+'|'+w[1];stats.words[id]=(Number(stats.words[id])||0)+1;persist();
  for(const b of $('choices').children){b.disabled=true;if(question.answers.includes(b.dataset.answer))b.classList.add('correct');else if(b.dataset.answer===value)b.classList.add('wrong')}

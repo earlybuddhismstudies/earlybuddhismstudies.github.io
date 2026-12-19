@@ -113,6 +113,10 @@ function init(){
    const heading=document.createElement('h2');heading.lang='pi';heading.textContent=w;panel.append(heading);
    const area=document.createElement('div');panel.append(area);
    const c=context[k];
+   if(pin&&window.ebsLearningProfile){
+    const uid=window.ebsLearningProfile;
+    import('./pali-learning.js').then(m=>m.record(uid,'surface:'+k,'seen',location.pathname)).catch(()=>{});
+   }
    let contextualLemma=null;
    if(c){contextualLemma=c[0];area.append(p(c[1]),p('Lemma / components: '+c[0]+' · Grammar: '+c[2]),p('EBS contextual analysis · '+(c[3]||'study passage'),'ebs-lookup-meta'))}
    else area.append(p('Looking up this form…','ebs-lookup-meta'));

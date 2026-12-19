@@ -160,6 +160,8 @@
       if(x.points>=2){x.mastered=true;x.step=0;x.due=now+DAY;}
     }
     reviewStreak=old.mastered?Math.min(3,reviewStreak+1):0;
+    const profileId=key.replace(/^pali-frequency-v1-/,'');
+    import('/assets/pali-learning.js').then(m=>m.record(profileId,m.wordId(i+1),g==='again'?'miss':g==='hard'?'study':'pass','Frequency flashcards')).catch(()=>{});
     state.cards[i]=x;if(requestedLemma===deck[i][0]){requestedLemma=null;const u=new URL(location.href);u.searchParams.delete('practice');history.replaceState(null,'',u)}changed();
     $('message').textContent=g==='again'?'Keep practising '+deck[i][0]+'.':x.mastered?'Saved '+deck[i][0]+' · next review in '+INTERVALS[x.step]+' day'+(INTERVALS[x.step]===1?'':'s')+'.':'Saved '+deck[i][0]+' · '+x.points+' / 2 mastery points.';
     render();choose();
