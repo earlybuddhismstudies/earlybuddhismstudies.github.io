@@ -1,5 +1,5 @@
 // One shared masthead; keep the studio's task-specific navigation and panels.
-import {decorate,siteSections,siteCurrent,flower} from './white-lotus.js?v=6';
+import {decorate,siteSections,siteCurrent,flower} from './white-lotus.js?v=7';
 const paths={
  home:'M3 10 12 3 21 10V21H15V14H9V21H3Z',
  layers:'M2 7 12 2 22 7 12 12ZM2 12 12 17 22 12M2 17 12 22 22 17',
@@ -48,7 +48,7 @@ function mount(){
  const style=document.createElement('link');style.rel='stylesheet';style.href='/assets/pali-shell.css?v=lotus1';
  if(!document.querySelector('link[href*="pali-shell.css"]'))document.head.append(style);
  body.classList.add('ps-shell',language?'wl-language':'wl-site');
- const theme=document.createElement('link');theme.rel='stylesheet';theme.href='/assets/white-lotus.css?v=4';document.head.append(theme);
+ const theme=document.createElement('link');theme.rel='stylesheet';theme.href='/assets/white-lotus.css?v=5';document.head.append(theme);
  if(path.startsWith('/dhammapada'))body.classList.add('ps-dhp');
  // The chapter replaces the index after fragment navigation. Start at its heading.
  if(path==='/dhammapada-study.html'){

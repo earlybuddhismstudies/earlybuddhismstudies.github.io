@@ -102,6 +102,7 @@ function homeQuote(){
 export function decorate(path,language){
  const body=document.body,section=siteCurrent(path);
  const home=path==='/',study=section==='/concepts.html',text=path.startsWith('/texts/');
+ body.dataset.branch=study?'bodhi':language?'willow':text&&path!=='/texts/dhamma-path.html'?'grove':home||section==='/thematic-studies.html'||path==='/texts/dhamma-path.html'?'lotus':'blossom';
  const art=home?'lotus':study?'bodhi':language||section==='/research.html'?'manuscript':'grove';
  if(language&&path!=='/pali/'){
    const head=document.querySelector('#rail-head');
