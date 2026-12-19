@@ -232,3 +232,28 @@ body.ps-shell.ps-dhp:has(.chapter:target)>#dhp-reading-settings{
 /* The disclosure controls visibility on small screens. */
 body.ps-shell .wl-details[open] .wiki-sidebar #page-links{display:block}
 body.ps-shell .wl-details #page-links a[aria-current]{font-weight:bold;text-decoration:underline;text-underline-offset:.2em}
+
+/* Shared Pāli section, with the two starting points always in view. */
+body.ps-shell #ps-nav [role="group"] > .ps-label {
+  margin:20px 10px 6px var(--ps-pad);
+  letter-spacing:1px;
+}
+body.ps-shell #ps-nav details.ps-pali-tools {
+  display:block;margin:0;padding:0;border:0;background:none;box-shadow:none;
+}
+body.ps-shell #ps-nav .ps-pali-tools > summary {
+  display:flex;align-items:center;gap:10px;list-style:none;cursor:pointer;
+  font:16px/1.45 Georgia,serif;color:var(--ps-gold);background:none;
+  margin:0;padding:8px 10px 8px var(--ps-pad);border:0;
+}
+#ps-nav .ps-pali-tools > summary::-webkit-details-marker{display:none}
+#ps-nav .ps-pali-tools > summary::after {
+  content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1px 1px 0;transform:rotate(45deg);margin-bottom:4px;
+}
+#ps-nav .ps-pali-tools[open] > summary::after{transform:rotate(225deg);margin:4px 0 0}
+#ps-nav .ps-pali-tools > summary:focus-visible{outline:2px solid currentColor;outline-offset:-3px}
+#ps-nav .ps-subheading{font:600 11px/1.5 Georgia,serif;letter-spacing:1.2px;text-transform:uppercase;color:var(--ps-soft);margin:13px 0 4px var(--ps-pad)}
+body.ps-shell #ps-nav .ps-pali-tools a[data-page]{font-size:16px;padding-block:5px}
+@media(max-width:980px){
+ body.ps-shell #ps-nav .ps-pali-tools > summary{min-height:44px;box-sizing:border-box}
+}

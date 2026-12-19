@@ -15,13 +15,13 @@
     const inner=document.createElement('div');inner.className='ebs-global-inner';
     const links=document.createElement('div');links.className='ebs-global-links';
     // Keep the search panel and the main menu in the same order.
-    import('/assets/white-lotus.js?v=8').then(({siteSections,siteCurrent})=>{
+    import('/assets/white-lotus.js?v=pali-menu1').then(({siteSections,siteCurrent})=>{
       for(const [, ...entries] of siteSections)for(const [href,label] of entries){
-        const a=document.createElement('a');a.href=href;a.textContent=label;
+        const a=document.createElement('a');a.href=href;a.textContent=href==='/pali/'?'Pāli Language Studies':label;
         links.append(a);
       }
       function highlight(){
-        const current=path==='/pali/study/'&&location.hash==='#studio'?path+location.hash:siteCurrent(path);
+        const current=path==='/pali/study/'&&['#studio','#course'].includes(location.hash)?path+location.hash:siteCurrent(path);
         for(const a of links.children){
           if(a.getAttribute('href')===current)a.setAttribute('aria-current',path===a.pathname?'page':'location');
           else a.removeAttribute('aria-current');
@@ -52,7 +52,7 @@ if (/^\/study\/[a-z0-9-]+\/(?:index\.html)?$/.test(location.pathname) && !docume
 }
 
 // Shared across research pages, collections and the language studio.
-import('/assets/pali-shell.js?v=plain-line-1').catch(console.warn);
+import('/assets/pali-shell.js?v=pali-menu1').catch(console.warn);
 
 /* Source quotations: keep citation and translation credit together below the text. */
 function ebsSourceQuoteFooters(){
