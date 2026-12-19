@@ -139,9 +139,10 @@ async function loadText(input){
  custom=result;lines=[...db.lines,...dhp,...custom];
  return result;
 }
+const mn19Title='Two kinds of thought';
 function studio(){
  add(node('h3','Guided readings'),p('Begin with the opening of a discourse. Select a word for its role in the sentence, then practise a meaning or form.'));
- for(const [id,title] of [['mn19','MN 19 · Who is speaking?'],['an5.57','AN 5.57 · Five reflections']]){
+ for(const [id,title] of [['mn19','MN 19 · '+mn19Title],['an5.57','AN 5.57 · Five reflections']]){
    const ls=guidedLines(id);
    add(btn(title,()=>{custom=ls;state.guided=true;lines=[...db.lines,...dhp,...custom];line=ls[0];state.line=line.id;save();location.hash='read'},'ps-choice'));
  }
@@ -187,7 +188,7 @@ function closeAnalysis(returnFocus=false){
  details.replaceChildren(p('Select a Pāli word to see its meaning and grammatical form.'));
 }
 function titleFor(l){
- const names={mn19:['Two Kinds of Thought','MN 19 · Dvedhāvitakkasutta'], 'an5.57':['Subjects for Regular Reviewing','AN 5.57 · Abhiṇhapaccavekkhitabbaṭhānasutta']};
+ const names={mn19:[mn19Title,'MN 19 · Dvedhāvitakkasutta'], 'an5.57':['Subjects for Regular Reviewing','AN 5.57 · Abhiṇhapaccavekkhitabbaṭhānasutta']};
  if(l.id.startsWith('sc/'))return names[l.ref]||[l.ref.toUpperCase(),'Pāli text · SuttaCentral'];
  if(l.id.startsWith('dhp'))return ['Dhammapada','Verse '+l.ref.slice(3)];
  return [db.pc.find(p=>l.id.startsWith(p.id+':'))?.title||'Pericopes',l.ref.toUpperCase()];
