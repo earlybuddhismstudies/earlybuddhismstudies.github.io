@@ -2,7 +2,7 @@ export const flower='<svg class="flower" viewBox="0 0 62 48" stroke-width="1.25"
 export const siteSections=[
  ['', ['/','Home']],
  ['Study the Dhamma',['/texts/sutta-studies.html','Sutta Studies','book'],['/concepts.html','Pāli Concept Studies'],['/thematic-studies.html','Thematic Studies'],['/pali/','Pāli Language Studies']],
- ['Practice & study',['/texts/dhamma-path.html','The Dhamma Path','alpha'],['/pali/study/#studio','Sutta Studio']],
+ ['Practice & study',['/texts/dhamma-path.html','The Dhamma Path','alpha'],['/pali/study/#studio','Sutta Reading']],
  ['Research & inspiration',['/research.html','Research Findings','layers'],['/quotations.html','Sutta Quotations']],
  ['Project',['/project-guide.html','Project Guide','pages'],['/about.html','About EBS']]
 ];
@@ -158,7 +158,7 @@ export function decorate(path,language){
    }
   }
  }
- if(!language)group(rail,'Study Pāli',link('/pali/study/#course','Guided course →'),link('/pali/study/#studio','Sutta Studio →'),link('/pali/vocabulary/','Flashcards →'));
+ if(!language)group(rail,'Study Pāli',link('/pali/study/#course','Guided course →'),link('/pali/study/#studio','Sutta Reading →'),link('/pali/vocabulary/','Flashcards →'));
  if(home){
   const narrow=matchMedia('(max-width:980px)');
   const place=()=>{

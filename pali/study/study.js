@@ -1,10 +1,10 @@
-import {action,icon,focusMode} from '/assets/pali-shell.js?v=lotus1';
+import {action,icon,focusMode} from '/assets/pali-shell.js?v=lotus7';
 import {curriculum,suttaPaths,segments,guidedLines,label as grammarLabel} from './curriculum.js?v=3';
 import {record,historyFor,wordId,grammarId,stage,nextGap} from '/assets/pali-learning.js';
 import {data,openStudy,lookup,verses,norm,words} from '/assets/pali-db.js';
 const $=id=>document.getElementById(id),app=$('app'),source=$('source');
 const params=new URLSearchParams(location.search);
-const tools={home:'Overview',course:'Guided course',studio:'Sutta Studio',knowledge:'My knowledge',read:'Reading trainer',words:'Personal vocabulary',ready:'Reading readiness',grammar:'Grammar',build:'Sentence builder',translate:'Translation',listen:'Listening'};
+const tools={home:'Overview',course:'Guided course',studio:'Sutta Reading',knowledge:'My knowledge',read:'Reading trainer',words:'Personal vocabulary',ready:'Reading readiness',grammar:'Grammar',build:'Sentence builder',translate:'Translation',listen:'Listening'};
 function node(tag,text='',cls=''){const e=document.createElement(tag);e.className=cls;e.textContent=text;return e}
 const a=(name,url)=>Object.assign(node('a',name),{href:url});
 const btn=(name,fn,cls='')=>Object.assign(node('button',name,cls),{onclick:fn});
@@ -204,7 +204,7 @@ function setupPage(){
  const [title,sub]=isRead?titleFor(line):[tab==='home'?'My Pāli Studies':tools[tab],''];
  headline.textContent=title;$('subtitle').textContent=sub;document.title=title+' — Early Buddhism Studies';
  const names={mn:'Majjhima Nikāya',dn:'Dīgha Nikāya',an:'Aṅguttara Nikāya',sn:'Saṁyutta Nikāya'};
- trail.replaceChildren(a(isRead?'Sutta Studio':'Pāli Studies',isRead?'#studio':'/pali/'),node('span','/'),isRead?(names[line.ref.slice(0,2)]||'Reading trainer'):tools[tab]);
+ trail.replaceChildren(a(isRead?'Sutta Reading':'Pāli Studies',isRead?'#studio':'/pali/'),node('span','/'),isRead?(names[line.ref.slice(0,2)]||'Reading trainer'):tools[tab]);
  railTitle(isRead?'Word analysis':'My studies');
  if(isRead){closeAnalysis();return}
  const counts=progress(plan.all);
@@ -222,7 +222,7 @@ function setupPage(){
 function home(){
  const start=node('section','','intro');
  start.append(node('h2','Continue learning'),p('Begin with the alphabet, or pick up the first skill you still need to practise.'),a('Guided course →','#course'));
- const text=node('section','','intro');text.append(node('h2','Explore a text'),p('Read a discourse at your own pace. Practise its words, inflections and sentence structure as you go.'),a('Open Sutta Studio →','#studio'));
+ const text=node('section','','intro');text.append(node('h2','Explore a text'),p('Read a discourse at your own pace. Practise its words, inflections and sentence structure as you go.'),a('Open Sutta Reading →','#studio'));
  const daily=node('section','','intro');daily.append(node('h2','Today’s reviews'),p(due().length?due().length+' words are ready for review.':'Your personal review queue is clear.'),a('Personal vocabulary →','#words'));
  add(start,text,daily);
  const stats=node('div','','stats');
