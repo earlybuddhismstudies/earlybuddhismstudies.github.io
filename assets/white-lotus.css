@@ -228,3 +228,7 @@ body.ps-shell.ps-dhp:has(.chapter:target)>#dhp-reading-settings{
  body.ps-shell.ps-dhp #dhp-reading-settings select{max-width:100%;box-sizing:border-box}
  body.ps-shell.ps-dhp .chapter:target{scroll-margin-top:185px}
 }
+
+/* The disclosure controls visibility on small screens. */
+body.ps-shell .wl-details[open] .wiki-sidebar #page-links{display:block}
+body.ps-shell .wl-details #page-links a[aria-current]{font-weight:bold;text-decoration:underline;text-underline-offset:.2em}

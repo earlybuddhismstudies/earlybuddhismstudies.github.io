@@ -7,7 +7,7 @@ const text=n=>n?.textContent?.trim().replace(/\s+/g,' ')||'';
 const local=(href,base='/')=>{try{const u=new URL(href,new URL(base,location.origin));return u.origin===location.origin?u.pathname+u.search+u.hash:''}catch{return''}};
 const parse=async path=>{const r=await fetch(path);if(!r.ok)throw Error(path);return new DOMParser().parseFromString(await r.text(),'text/html')};
 const json=async path=>{const r=await fetch(path);if(!r.ok)throw Error(path);return r.json()};
-const groups={concepts:[],texts:[],language:[],themes:[]};const labels={concepts:'Pāli concepts',texts:'Texts & cited sources',language:'Pāli Language Studies',themes:'Thematic studies'};
+const groups={concepts:[],texts:[],language:[],themes:[]};const labels={concepts:'Pāli Concept Studies',texts:'Texts & cited sources',language:'Pāli Language Studies',themes:'Thematic Studies'};
 const errors=[];const safe=async(label,fn)=>{try{await fn()}catch(e){errors.push(label);console.warn('Search index unavailable:',label,e)}};
 function add(group,item){if(item.title&&item.href)groups[group].push(item)}
 function wanted(g){return type==='all'||type===g}
@@ -25,6 +25,23 @@ $('search-status').textContent='Searching the available study indexes…';
 const jobs=[];
 if(wanted('concepts'))jobs.push(safe('concepts',async()=>{const d=await parse('/concepts.html');for(const a of d.querySelectorAll('.study-index-grid > a.study-card'))add('concepts',{title:text(a.querySelector('.study-card-title')),href:local(a.getAttribute('href')),description:text(a.querySelector('.study-card-meaning')),keywords:a.dataset.aliases+' '+a.dataset.themes,kind:'Concept article'})}));
 if(wanted('texts')){
+// Preserve hand-picked aliases while indexing every entry in the live directory.
+jobs.push(safe('Sutta Studies',async()=>{
+ const directory='/texts/sutta-studies.html';
+ const d=await parse(directory);
+ for(const a of d.querySelectorAll('a[data-discourse]')){
+  const href=local(a.getAttribute('href'),directory);
+  const title=text(a.querySelector('.ts-kicker'))||referenceLabel(a.dataset.discourse);
+  const heading=text(a.querySelector('h3'));
+  const existing=groups.texts.find(item=>item.href===href);
+  if(existing){
+   existing.keywords=[existing.keywords,title,heading].join(' ');
+   continue;
+  }
+  add('texts',{title,ref:a.dataset.discourse,href,description:heading,keywords:text(a.querySelector('p')),kind:'Discourse guide'});
+ }
+}));
+
 add('texts',{title:'MN 39 · Mahāassapurasutta',ref:'mn39',href:'/texts/mn39.html',description:'Purification, five hindrances, joy of freedom, collectedness and liberation in MN 39, MĀ 182 and EĀ 49.8.',keywords:'ma182 ea49.8 assapura sila hiri ottappa indriya nimitta nivarana jhana viveka pitisukha hindrances gladness purity Analayo',kind:'Discourse guide'});
 add('texts',{title:'MN 78 · Samaṇamaṇḍikāsutta',ref:'mn78',href:'/texts/mn78.html',description:'From ethical cultivation to liberation: perception, intention, conduct, jhāna and MĀ 179.',keywords:'ma179 samanamandika samanamundika pancakanga carpenter sila sanna sankappa right effort satipatthana cessation ethical cultivation Analayo',kind:'Discourse guide'});
 add('texts',{title:'MN 117 · Mahācattārīsakasutta',ref:'mn117',href:'/texts/mn117.html',description:'The integration of the noble path: seven supports, right view, effort, mindfulness and the twofold path-factor definitions; comparison with MĀ 189.',keywords:'ma189 sa785 sa789 mahacattarisaka great forty right view right effort mindfulness sammasamadhi lokuttara mundane supramundane Analayo',kind:'Discourse guide'});
@@ -42,6 +59,8 @@ jobs.push(safe('cited sources',async()=>{for(const row of await json('/assets/se
 }
 if(wanted('themes'))jobs.push(safe('thematic studies',async()=>{const d=await parse('/thematic-studies.html');for(const a of d.querySelectorAll('.theme-entry,.atlas-links a'))add('themes',{title:text(a.querySelector('h3'))||text(a).replace(/\s*→$/,''),href:local(a.getAttribute('href')),description:text(a.querySelector('p')),kind:a.classList.contains('theme-entry')?'Thematic study':'Textual atlas'});add('themes',{title:'The Buddha’s World',href:'/buddhas-world.html',description:'People, places, beings, cosmology, society and religious traditions.',kind:'Textual atlas'});add('themes',{title:'Research Findings',href:'/research.html',description:'Working hypotheses, textual evidence and open questions.',kind:'Research register'})}));
 if(wanted('language')){
+add('language',{title:'Pericopes & Formulas',href:'/pali/pericopes/',description:'Recurring passages in Pāli and English',kind:'Study directory'});
+
 jobs.push(safe('Pāli pericopes',async()=>{const d=await parse('/pali/pericopes/');for(const a of d.querySelectorAll('a.pcLibraryCard'))add('language',{title:text(a.querySelector('h3')),href:local(a.getAttribute('href')),description:text(a.querySelector('p')),ref:text(a.querySelector('.pcSource')),kind:'Recurring passage'})}));
 jobs.push(safe('Pāli vocabulary',async()=>{const parts=await Promise.allSettled(Array.from({length:24},(_,i)=>json('/pali/vocabulary/data/cards-'+String(i+1).padStart(2,'0')+'.json')));if(parts.some(p=>p.status==='rejected'))errors.push('part of the vocabulary');for(const part of parts){if(part.status!=='fulfilled')continue;for(const c of part.value){if(!Array.isArray(c)||!Array.isArray(c[2]))continue;add('language',{title:c[0],href:'/pali/vocabulary/?practice='+encodeURIComponent(c[0]),description:c[2].map(g=>g[1]).join(' · '),keywords:(c[3]||[]).join(' '),kind:'Vocabulary headword'})}}}));
 add('language',{title:'Dhammapada',href:'/dhammapada.html',description:'Interactive verse study, vocabulary and memorization',kind:'Verse collection'});

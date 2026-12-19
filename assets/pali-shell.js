@@ -1,5 +1,5 @@
 // One shared masthead; keep the studio's task-specific navigation and panels.
-import {decorate,siteSections,siteCurrent,flower} from './white-lotus.js?v=5';
+import {decorate,siteSections,siteCurrent,flower} from './white-lotus.js?v=6';
 const paths={
  home:'M3 10 12 3 21 10V21H15V14H9V21H3Z',
  layers:'M2 7 12 2 22 7 12 12ZM2 12 12 17 22 12M2 17 12 22 22 17',
@@ -33,7 +33,7 @@ export function action(id,title,handle,text=''){
 const base='/pali/study/',path=location.pathname.replace(/index\.html$/,'');
 const language=/^\/(?:pali\/|dhammapada(?:-|\.))/.test(path);
 const sections=[
- ['My studies',['home','Overview','home'],['course','Guided course','layers'],['knowledge','My knowledge','cap'],['ready','Reading readiness','chart']],
+ ['My studies',['home','My Pāli Studies','home'],['course','Guided course','layers'],['knowledge','My knowledge','cap'],['ready','Reading readiness','chart']],
  ['Read & study',['studio','Sutta Studio','book'],['read','Reading trainer','pages'],['/dhammapada.html','Dhammapada','book'],['/pali/pericopes/','Pericopes & Formulas','list']],
  ['Language',['/pali/alphabet.html','Alphabet','alpha'],['words','Vocabulary','words'],['grammar','Grammar','book'],['/pali/inflections/','Inflections','inflect']],
  ['Practice',['/pali/vocabulary/','Flashcards','cards'],['build','Sentence builder','pen'],['translate','Translation','translate'],['listen','Listening','phones']]
@@ -48,7 +48,7 @@ function mount(){
  const style=document.createElement('link');style.rel='stylesheet';style.href='/assets/pali-shell.css?v=lotus1';
  if(!document.querySelector('link[href*="pali-shell.css"]'))document.head.append(style);
  body.classList.add('ps-shell',language?'wl-language':'wl-site');
- const theme=document.createElement('link');theme.rel='stylesheet';theme.href='/assets/white-lotus.css?v=3';document.head.append(theme);
+ const theme=document.createElement('link');theme.rel='stylesheet';theme.href='/assets/white-lotus.css?v=4';document.head.append(theme);
  if(path.startsWith('/dhammapada'))body.classList.add('ps-dhp');
  // The chapter replaces the index after fragment navigation. Start at its heading.
  if(path==='/dhammapada-study.html'){
@@ -87,7 +87,7 @@ function mount(){
  }
  const secondary=document.createElement('div');secondary.className='ps-icons';
  secondary.append(action('search','Search and navigation',()=>toggle('search')),action('user','Study account menu',()=>toggle('account')));nav.prepend(secondary);
- const overview=document.createElement('a');overview.href='/pali/';overview.textContent='Pāli Language Studies';overview.className='ps-back';if(language){nav.append(overview);const home=overview.cloneNode();home.href='/';home.textContent='← Early Buddhism Studies';nav.append(home)}
+ const overview=document.createElement('a');overview.href='/pali/';overview.textContent='Pāli Language Studies';overview.className='ps-back';if(language){overview.dataset.page='/pali/';nav.insertBefore(overview,nav.querySelector('.ps-label'));const home=document.createElement('a');home.className='ps-back';home.href='/';home.textContent='← Early Buddhism Studies';nav.append(home)}
  const account=document.createElement('div');account.id='ps-account';
  const login=document.createElement('a');login.href='/dhammapada-vocabulary.html#accountpanel';login.textContent='Study account';account.append(login);
  function receive(){const bar=document.querySelector('[data-ps-account]');if(bar)account.replaceChildren(bar)}
@@ -96,7 +96,7 @@ function mount(){
  function sync(){
   const id=!language?siteCurrent(path):path===base?(location.hash.slice(1)||'home'):path.startsWith('/dhammapada')?'/dhammapada.html':path.startsWith('/pali/pericopes/')?'/pali/pericopes/':path;
   for(const a of nav.querySelectorAll('a[data-page]')){
-    if(a.dataset.page===id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')
+    if(a.dataset.page===id)a.setAttribute('aria-current',a.pathname===path||!id.startsWith('/')?'page':'location');else a.removeAttribute('aria-current')
   }
   toggle('');
  }

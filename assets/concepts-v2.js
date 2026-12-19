@@ -45,7 +45,7 @@ function prepare(html,c){
  const desc=title.nextElementSibling?.tagName==='P'?title.nextElementSibling:null;
  const articles=[...root.querySelectorAll('article')];
  const mast=el('div','concept-masthead');
- mast.append(el('div','concept-eyebrow','Pāli concepts  /  '+String(concepts.indexOf(c)+1).padStart(2,'0')+' of '+concepts.length),title);
+ mast.append(el('div','concept-eyebrow','Archived registers  /  '+String(concepts.indexOf(c)+1).padStart(2,'0')+' of '+concepts.length),title);
  if(desc){desc.classList.add('concept-description');mast.append(desc);}
  const meta=el('div','concept-meta'), status=el('strong','',c.status);
  meta.append(status,el('span','',articles.length+' register entries'));mast.append(meta);

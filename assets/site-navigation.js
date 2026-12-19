@@ -11,12 +11,25 @@
     const path=location.pathname.replace(/index\.html$/,'');
     const atlas=/^\/(?:buddhas-world|buddha|people|world-[a-z-]+)\.html$/.test(path);
     const thematic=atlas||/^\/(?:thematic-studies|lay-teachings|women-in-early-buddhism|rejected-views|faq)\.html$/.test(path);
-    const current=path.startsWith('/texts/')?'suttas':path.startsWith('/study/')||path.startsWith('/concepts')?'concepts':(path.startsWith('/pali/')||path.startsWith('/dhammapada'))?'language':path==='/quotations.html'?'quotes':thematic?'themes':path==='/research.html'?'research':path==='/project-guide.html'?'guide':path==='/'?'home':'';
-    const items=[['home','/','Home'],['suttas','/texts/sutta-studies.html','Sutta Studies'],['concepts','/concepts.html','Pāli Concept Studies'],['themes','/thematic-studies.html','Thematic Studies'],['language','/pali/','Pāli Language Studies'],['research','/research.html','Research Findings'],['quotes','/quotations.html','Sutta Quotations'],['guide','/project-guide.html','Project Guide']];
     const nav=document.createElement('nav');nav.className='ebs-global-nav';nav.setAttribute('aria-label','Main site navigation');
     const inner=document.createElement('div');inner.className='ebs-global-inner';
     const links=document.createElement('div');links.className='ebs-global-links';
-    for(const [key,href,label] of items){const a=document.createElement('a');a.href=href;a.textContent=label;if(key===current)a.setAttribute('aria-current',path===href||path===href.replace(/index\.html$/,'')?'page':'location');links.append(a)}
+    // Keep the search panel and the main menu in the same order.
+    import('/assets/white-lotus.js?v=6').then(({siteSections,siteCurrent})=>{
+      for(const [, ...entries] of siteSections)for(const [href,label] of entries){
+        const a=document.createElement('a');a.href=href;a.textContent=label;
+        links.append(a);
+      }
+      function highlight(){
+        const current=path==='/pali/study/'&&location.hash==='#studio'?path+location.hash:siteCurrent(path);
+        for(const a of links.children){
+          if(a.getAttribute('href')===current)a.setAttribute('aria-current',path===a.pathname?'page':'location');
+          else a.removeAttribute('aria-current');
+        }
+      }
+      highlight();
+      window.addEventListener('hashchange',highlight);
+    }).catch(console.warn);
     const form=document.createElement('form');form.className='ebs-global-search';form.action='/search.html';form.method='get';form.setAttribute('role','search');form.setAttribute('aria-label','Search Early Buddhism Studies');
     const input=document.createElement('input');input.type='search';input.name='q';input.placeholder='Search the site';input.setAttribute('aria-label','Search concepts, suttas and Pāli words');input.autocomplete='off';input.maxLength=150;if(path==='/search.html')input.value=new URLSearchParams(location.search).get('q')||'';
     const button=document.createElement('button');button.type='submit';button.textContent='Search';
@@ -39,4 +52,4 @@ if (/^\/study\/[a-z0-9-]+\/(?:index\.html)?$/.test(location.pathname) && !docume
 }
 
 // Shared across research pages, collections and the language studio.
-import('/assets/pali-shell.js?v=lotus4').catch(console.warn);
+import('/assets/pali-shell.js?v=lotus5').catch(console.warn);

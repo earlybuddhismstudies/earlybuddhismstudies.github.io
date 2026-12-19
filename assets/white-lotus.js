@@ -7,6 +7,7 @@ export const siteSections=[
  ['Project',['/project-guide.html','Project Guide','pages'],['/about.html','About EBS']]
 ];
 export function siteCurrent(p){
+ if(p.startsWith('/pali/')||p.startsWith('/dhammapada'))return '/pali/';
  if(p.startsWith('/study/')||p==='/concepts-archive.html')return '/concepts.html';
  if(p.startsWith('/texts/') && p!=='/texts/dhamma-path.html')return '/texts/sutta-studies.html';
  if(/^\/(buddha|people|world-|rejected-|women-|lay-|faq)/.test(p))return '/thematic-studies.html';
@@ -139,7 +140,13 @@ export function decorate(path,language){
    if(items.length)group(rail,'On this page',...items);
   }
   if(curated)rail.append(curated);
-  if(!links.size&&!curated)group(rail,'Further study',link('/concepts.html','Pāli Concept Studies →'),link('/texts/sutta-studies.html','Sutta Studies →'),link('/texts/dhamma-path.html','The Dhamma Path →'));
+  if(!links.size&&!curated){
+   const related=['/concepts.html','/texts/sutta-studies.html','/texts/dhamma-path.html'];
+   const destinations=siteSections.flatMap(([, ...entries])=>entries)
+     .filter(([url])=>related.includes(url)&&url!==path)
+     .map(([url,label])=>link(url,label+' →'));
+   group(rail,'Further study',...destinations);
+  }
   if(study){
    const legacy=document.querySelector('body>.wiki-sidebar');
    if(legacy){
@@ -150,7 +157,7 @@ export function decorate(path,language){
    }
   }
  }
- group(rail,'Study Pāli',link('/pali/study/#course','Guided course →'),link('/pali/study/#studio','Sutta Studio →'),link('/pali/vocabulary/','Flashcards →'));
+ if(!language)group(rail,'Study Pāli',link('/pali/study/#course','Guided course →'),link('/pali/study/#studio','Sutta Studio →'),link('/pali/vocabulary/','Flashcards →'));
  if(home){
   const narrow=matchMedia('(max-width:980px)');
   const place=()=>{

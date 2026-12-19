@@ -228,7 +228,7 @@ function enhance() {
     full.append(el('summary',null,'Full research materials — original studies, syntheses and register'),view);
     body.append(reading,full);
     const end=el('footer','article-end');
-    end.append(el('p',null,'Early Buddhism Studies · Pāli Concept Studies · This article summarizes the linked early textual research and remains open to revision.'),link('#top','Back to top ↑'),document.createTextNode(' · '),link('/concepts.html','All Pāli concepts'));
+    end.append(el('p',null,'Early Buddhism Studies · Pāli Concept Studies · This article summarizes the linked early textual research and remains open to revision.'),link('#top','Back to top ↑'),document.createTextNode(' · '),link('/concepts.html','Pāli Concept Studies'));
     body.append(end);
   } else body.append(view);
   old.remove();
