@@ -215,6 +215,7 @@ const themeArt = new Map([
  ['/buddhas-world.html', 'A ferry, a village and a bodhi tree evoke the landscape of the discourses']
 ]);
 const suttaArt = new Map([
+ ['dn1', 'A fine-meshed net lies across a small pond with fish, illustrating the net of views in DN 1'],
  ['sn42.8', 'A man blows a conch shell across an open plain towards a village'],
  ['an10.219', 'A laywoman looks over a wide river valley, symbolising goodwill extending in every direction'],
  ['an3.100', 'A hand holds a lump of salt above a small cup beside the broad Ganges'],
