@@ -1,3 +1,4 @@
+import {mnForms,occurrences} from '/assets/mn-forms.js';
 import {concordance} from '/assets/pali-concordance.js';
 import {action,icon,focusMode} from '/assets/pali-shell.js?v=lotus7';
 import {curriculum,suttaPaths,segments,guidedLines,grammarEligible,orderEligible,vocabularyEligible,sourceAbbreviated,label as grammarLabel} from './curriculum.js?v=an557-5';
@@ -53,6 +54,75 @@ function progress(items){
 function go(x,items=null){
  focusItem=x;scope=items;
  if(tab==='course')render();else location.hash='course';
+}
+function mnPanel(text){
+ const key=norm(text.trim()),panel=node('details','','more-word examples-in-context mn-search');
+ const summary=node('summary','Find “'+text+'” in all 152 MN discourses');
+ const results=node('div');
+ panel.append(summary,results);
+ async function lookupForm(){
+  panel.ontoggle=null;
+  results.replaceChildren(small('Looking up this spelling…'));
+  try{
+   const rows=await mnForms(key);
+   const total=rows.reduce((n,x)=>n+x.count,0);
+   summary.textContent='MN · '+key+' · '+total+' matches in '+rows.length+' discourses';
+   results.replaceChildren(small('Exact spelling in the Mahāsaṅgīti Pāli text. ṁ and ṃ count alike. A match does not establish a meaning.'));
+   if(!rows.length){results.append(p('No exact match. Try a form from the text.'));return}
+   const filter=node('input'),list=node('div');
+   filter.type='search';filter.placeholder='MN number or title';filter.setAttribute('aria-label',filter.placeholder);
+   if(rows.length>6)results.append(filter);
+   results.append(list);
+   function display(){
+    const query=norm(filter.value.trim()).replace(/^mn\s*(?=\d)/,'');
+    const selected=rows.filter(x=>/^\d+$/.test(query)?String(x.n)===query:norm(x.title).includes(query));
+    list.replaceChildren();
+    if(!selected.length)list.append(small('No matching title or number.'));
+    let i=0;
+    const more=btn('More discourses',page,'ps-text');
+    function page(){
+     more.remove();
+     for(const row of selected.slice(i,i+8))list.append(mnExamples(row,key));
+     i+=8;if(i<selected.length)list.append(more);
+    }
+    page();
+   }
+   filter.oninput=display;display();
+  }catch{results.replaceChildren(btn('Retry search',lookupForm))}
+ }
+ panel.ontoggle=()=>{if(panel.open)lookupForm()};
+ return panel;
+}
+function mnExamples({n,title,count},key){
+ const section=node('details'),list=node('div'),ref='mn'+n;
+ section.append(node('summary','MN '+n+' · '+title+' ('+count+')'),list);
+ async function load(){
+  section.ontoggle=null;list.replaceChildren(small('Loading passages…'));
+  const source=a('SuttaCentral · Pāli ↗','https://suttacentral.net/'+ref+'/pli/ms');
+  try{
+   const paths=suttaPaths(ref);
+   const [pi,en]=await Promise.all([data(paths.pi),data(paths.en).catch(()=>({}))]);
+   const hits=occurrences(segments(ref,pi,en),key);
+   list.replaceChildren(source,small(' · English by Bhikkhu Sujato where available.'));
+   if(hits.length!==count)list.append(p('The current edition has '+hits.length+' matches.'));
+   let i=0;
+   const more=btn('More passages',page,'ps-text');
+   function page(){
+    more.remove();
+    for(const {l,t} of hits.slice(i,i+3)){
+     const row=node('div','','passage-hit');
+     const url='?'+new URLSearchParams({mn:n,segment:l.id.slice(3),at:t.j,form:key})+'#read';
+     row.append(a(label(l)+' · word '+(t.j+1)+' →',url),markedSentence(l,t));
+     if(l.en)row.append(p(l.en));
+     list.append(row);
+    }
+    i+=3;if(i<hits.length)list.append(more);
+   }
+   page();
+  }catch{list.replaceChildren(source,btn('Retry passages',load))}
+ }
+ section.ontoggle=()=>{if(section.open)load()};
+ return section;
 }
 function comparisons(t,origin){
  const groups=examples.find(t,origin);
@@ -462,6 +532,7 @@ function analysis(t,indices,recordVisit=true){
  if(!indices.length)box.append(small(line.alignment?'No separate English words for this expression.':'No verified alignment for this token.'));
  const matches=comparisons(t,line);
  if(matches)box.append(matches);
+ if(vocabularyEligible(t))box.append(mnPanel(t.text));
  box.append(deep);rail.scrollTop=0;
  inspect(t,inner,recordVisit)
 }
@@ -570,9 +641,10 @@ function reader(){
  else note.append(a('Build this sentence →','#build'));
  add(note);
  const term=norm(params.get('term')||'');
- const example=params.get('example')===line.id&&params.has('at')?Number(params.get('at')):-1;
+ const fromMN=line.id==='sc/'+params.get('segment')&&line.ref==='mn'+params.get('mn');
+ const example=(fromMN||params.get('example')===line.id)&&params.has('at')?Number(params.get('at')):-1;
  const occurrence=buttons.find(([t])=>t.j===example);
- if(occurrence){occurrence[1]('individual');return}
+ if(occurrence&&(!fromMN||norm(occurrence[0].text)===params.get('form'))){occurrence[1]('individual');return}
  const target=buttons.find(([t])=>norm(t.text)===term||norm(groups.get(t.j)?.text||'')===term);
  if(target)target[1]('preview');
  else if(!mini.matches&&buttons.length)(buttons.find(([t])=>t.context?.[0]?.tag?.startsWith('pr '))||buttons[0])[1]('preview');
@@ -587,6 +659,7 @@ function vocabulary(){
     inspect(token,box,false);
     const matches=comparisons(token,null);
     if(matches)box.insertBefore(matches,box.firstChild.nextSibling);
+    if(words(search)[0]===search&&norm(search)!=='pe')box.insertBefore(mnPanel(search),box.firstChild.nextSibling);
    }
  };
  form.onsubmit=e=>{e.preventDefault();run()};form.append(input,node('button','Look up'));
@@ -722,6 +795,22 @@ function render(){
 async function start(id){
  uid=id;ledger=historyFor(uid);focusItem=scope=null;state={items:{},done:{},...read('ebs-pali-study-v1-'+uid)};
  frequency=read('pali-frequency-v1-'+uid).cards||{};
+ const number=params.get('mn');
+ if(location.hash==='#read'&&/^[1-9]\d{0,2}$/.test(number)&&Number(number)<=152){
+  const ref='mn'+number;
+  try{
+   const ls=await loadText(ref);
+   if(uid!==id)return;
+   const selected=ls.find(l=>l.id==='sc/'+params.get('segment'));
+   line=selected||ls[0];
+   if(!selected||norm(line.tokens[Number(params.get('at'))]?.text||'')!==params.get('form'))
+    $('error').textContent='The selected occurrence has changed. Check the current passage.';
+   $('profile').textContent=(uid==='guest'?'Guest':'Account')+' · Personal reviews and goals stay in this browser.';
+   render();return
+  }catch{
+   $('error').textContent='Could not load this discourse. Retry the link or check the source on SuttaCentral.';
+  }
+ }
  const linked=location.hash==='#read'&&examples.byId.get(params.get('example'));
  if(linked){
   custom=linked.id.startsWith('sc/')?guidedLines(linked.ref):[];
