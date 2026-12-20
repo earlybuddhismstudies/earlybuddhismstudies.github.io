@@ -20,17 +20,38 @@ def directory(raw):
     return {slug:tokens(html.unescape(title)) for slug,title in cards}
 
 
-def lexicon(cards,aliases,forms):
+def lexical_sources(root):
+    for path in sorted((root/'pali/vocabulary/data').glob('cards-*.json')):
+        for lemma,_,_,examples,_,example,*rest in json.loads(path.read_text()):
+            for form in [example,*examples]:
+                if form:
+                    yield norm(form),lemma,'card'
+    for path in sorted((root/'assets/dpd-fallback').glob('*.json')):
+        for word,entries in json.loads(path.read_text()).items():
+            for entry in entries:
+                yield norm(word),entry['lemma'],'dpd-fallback'
+
+
+def lexicon(cards,aliases,forms,additional=(),audit=None):
     keys = defaultdict(set)
     for slug,terms in cards.items():
         for term in terms + tuple(map(norm,aliases.get(slug,[]))):
             keys[term].add(slug)
-    result = {k:set(v) for k,v in keys.items()}
+    result = {}
+    def include(word,label,source):
+        # Remove only the dictionary homonym index. Retain the full reading for review.
+        term = re.sub(r' \d+(?:\.\d+)*$', '', norm(label))
+        if term in keys:
+            result.setdefault(word,set()).update(keys[term])
+            if audit is not None:
+                audit[word].add((label,source))
+    for word in keys:
+        include(word,word,'title-or-alias')
     for word,entries in forms.items():
         for entry in entries:
-            lemma = norm(entry[0])
-            if lemma in keys:
-                result.setdefault(word,set()).update(keys[lemma])
+            include(word,entry[0],'paradigm')
+    for word,lemma,source in additional:
+        include(word,lemma,source)
     return result
 
 
@@ -92,7 +113,8 @@ def candidates(db,cards,config):
     wanted = {w for seq in list(seeds)+list(cards.values()) for w in seq}
     wanted.update(norm(w) for words in config['aliases'].values() for w in words)
     forms = paradigms(wanted)
-    lookup = lexicon(cards,config['aliases'],forms)
+    audit = defaultdict(set)
+    lookup = lexicon(cards,config['aliases'],forms,lexical_sources(ROOT),audit)
     groups = defaultdict(list)
     matches = []
     stats = Counter()
@@ -109,7 +131,7 @@ def candidates(db,cards,config):
             if origins:
                 matches.append(dict(sources=origins,ref=ref,start=i,end=end,
                                     embedded=i>0 or end<len(seq),**e))
-    return groups,matches,stats,lookup
+    return groups,matches,stats,lookup,audit
 
 
 def summarize(groups,cards,lookup):
@@ -136,7 +158,7 @@ def main(path,out):
     cards = directory((ROOT/'concepts.html').read_text())
     with sqlite3.connect(path.resolve().as_uri()+'?mode=ro',uri=True) as db:
         meta = dict(db.execute('SELECT key,value FROM metadata'))
-        groups,matches,stats,lookup = candidates(db,cards,config)
+        groups,matches,stats,lookup,audit = candidates(db,cards,config)
     summary,repeated = summarize(groups,cards,lookup)
     out.mkdir(exist_ok=True)
     stats.update(concepts=len(cards),groups=len(repeated),
@@ -154,11 +176,13 @@ def main(path,out):
         found=[(p['concept'],r['start'],r['end']) for r in matches for p in r['sources']
                if p['ref']==source and r['ref']==target and r['embedded'] and r['kind']=='exact']
         print('Embedded check',source,target,found)
-        if not found:
+        if (source=='mn18:16.1' and sorted(found)!=[('phassa',6,11),('sanna',11,19)]) or (source=='mn118:21.1' and found!=[('anapanasati',4,12)]):
             raise ValueError('Missing embedded phrase '+target)
     report = dict(source=meta,status='unreviewed candidates',width=WIDTH,config=config,
                   mn118_refs=SEEDS,summary=summary,stats=stats,
                   offsets='zero-based token indices, exclusive end; windows store [ref,start]',
+                  lexical_candidates={w:dict(concepts=sorted(lookup[w]),evidence=sorted(audit[w])) for w in sorted(lookup)},
+                  attribution='Digital Pali Dictionary v0.4.20261124 by Bodhirasa Bhikkhu and contributors, CC BY-NC-SA 4.0, https://github.com/digitalpalidictionary/dpd-db . EBS selection and normalized candidate links',
                   phrases=matches,windows=repeated)
     (out/'concept-candidates.json').write_text(json.dumps(report,ensure_ascii=False)+'\n')
 
