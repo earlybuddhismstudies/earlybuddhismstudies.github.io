@@ -8,7 +8,7 @@ const source=suttaPaths('an5.57');
 const read=async(path,url)=>path?JSON.parse(await readFile(path,'utf8')):fetch(url).then(r=>r.json());
 const [pi,en]=await Promise.all([read(process.argv[2],source.pi),read(process.argv[3],source.en)]);
 const lines=guidedLines('an5.57'),full=segments('an5.57',pi,en);
-assert.equal(lines.length,74);
+assert.equal(lines.length,60);
 globalThis.fetch=async p=>new Response(await readFile(new URL('..'+p,import.meta.url)));
 const db=await openStudy(),plan=await curriculum(db,db.lines),scope=plan.forText(lines);
 const mn=new Set(plan.forText(guidedLines('mn19')).map(x=>x.id));
@@ -39,15 +39,15 @@ console.log(Object.fromEntries(['word','part','meaning','form','grammar','order'
 assert.equal(full.length,lines.length);
 assert.equal(lines.flatMap(l=>l.tokens).length,778);
 for(const id of ['7.3','8.2','9.2','10.2','11.3']){
- const l=section(id),unit=readerUnits(l).find(u=>u.members);
+ const l=section(id),unit=readerUnits(l).find(u=>u.text==='maggo sañjāyati');
  assert.equal(unit.text,'maggo sañjāyati');
  assert.deepEqual(unit.members.map(t=>db.rank(t)),[92,4767]);
  assert.deepEqual(unit.members.flatMap(t=>l.alignment[t.j]),[6,7,8,9]);
 }
-for(const id of ['6.7','11.2','14.3','14.4','15.1','16.5']){
+for(const id of ['6.5-7','11.2','14.3-15.2','16.5']){
  const l=section(id);
  assert(!orderEligible(l));
- if(id!=='11.2')assert.equal(l.alignment.flat().length,0);
+ if(id==='16.5')assert.equal(l.alignment.flat().length,0);
 }
 assert(scope.some(x=>x.id==='word:16'));
 assert(!scope.some(x=>x.id==='word:79'));

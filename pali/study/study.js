@@ -1,3 +1,4 @@
+import {concordance} from '/assets/pali-concordance.js';
 import {action,icon,focusMode} from '/assets/pali-shell.js?v=lotus7';
 import {curriculum,suttaPaths,segments,guidedLines,grammarEligible,orderEligible,vocabularyEligible,sourceAbbreviated,label as grammarLabel} from './curriculum.js?v=an557-4';
 import {readingKey,readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=an557-4';
@@ -17,7 +18,7 @@ function select(title,options,value,fn){
  s.value=value;s.onchange=()=>fn(s.value);return s;
 }
 function read(key){try{return JSON.parse(localStorage.getItem(key))||{}}catch{return {}}}
-let db,lines,line,dhp,uid='guest',state,frequency,tab,track,request=0,search=params.get('word')||'';
+let examples,db,lines,line,dhp,uid='guest',state,frequency,tab,track,request=0,search=params.get('word')||'';
 function save(){try{localStorage.setItem('ebs-pali-study-v1-'+uid,JSON.stringify(state))}catch{$('error').textContent='Storage unavailable. Changes last only until reload.'}}
 const list=()=>Object.entries(state.items);
 const due=()=>list().filter(([,x])=>x.due<=Date.now()).sort((a,b)=>a[1].due-b[1].due);
@@ -52,6 +53,44 @@ function progress(items){
 function go(x,items=null){
  focusItem=x;scope=items;
  if(tab==='course')render();else location.hash='course';
+}
+function comparisons(t,origin){
+ const groups=examples.find(t,origin);
+ if(!groups.length)return null;
+ const panel=node('details','','more-word examples-in-context');
+ panel.append(node('summary','Compare passages · '+groups.reduce((n,g)=>n+g.hits.length,0)));
+ panel.ontoggle=()=>{
+  if(!panel.open)return;
+  panel.ontoggle=null;
+  panel.append(small('Compare each passage in context. The same spelling can have different meanings.'));
+  for(const {name,key,hits} of groups){
+   const section=node('details'),list=node('div');
+   section.append(node('summary',name+' · '+key+' ('+hits.length+')'),list);
+   const more=btn('Show more',page,'ps-text');
+   let offset=0;
+   function page(){
+    more.remove();
+    for(const {l,t,c,gloss} of hits.slice(offset,offset+4)){
+     const row=node('div','','passage-hit');
+     const url='?'+new URLSearchParams({example:l.id,at:String(t.j)})+'#read';
+     const link=a(label(l)+' · '+t.text+' ↗',url);
+     link.setAttribute('aria-label',label(l)+', word '+(t.j+1)+', '+t.text);
+     row.append(link,markedSentence(l,t));
+     if(gloss)row.append(small(gloss));
+     else if(c)row.append(small([c.lemma,c.meaning,c.review?.status==='open'?'Analysis under review':''].filter(Boolean).join(' · ')));
+     else if(t.context.length>1)row.append(small('Several possible readings'));
+     if(l.en)row.append(p(l.en));
+     list.append(row);
+    }
+    offset+=4;
+    if(offset<hits.length)list.append(more);
+   }
+   section.ontoggle=()=>{if(section.open&&!offset)page()};
+   panel.append(section);
+  }
+  if(groups.length===1)panel.querySelector('details').open=true;
+ };
+ return panel;
 }
 function markedSentence(l,t){
  const el=node('div','','pi');let offset=0;
@@ -411,6 +450,8 @@ function analysis(t,indices,recordVisit=true){
  }
  compactTable(t,box,item);
  if(!indices.length)box.append(small(line.alignment?'No separate English words for this expression.':'No verified alignment for this token.'));
+ const matches=comparisons(t,line);
+ if(matches)box.append(matches);
  box.append(deep);rail.scrollTop=0;
  inspect(t,inner,recordVisit)
 }
@@ -518,6 +559,9 @@ function reader(){
  else note.append(a('Build this sentence →','#build'));
  add(note);
  const term=norm(params.get('term')||'');
+ const example=params.get('example')===line.id&&params.has('at')?Number(params.get('at')):-1;
+ const occurrence=buttons.find(([t])=>t.j===example);
+ if(occurrence){occurrence[1]('individual');return}
  const target=buttons.find(([t])=>norm(t.text)===term||norm(groups.get(t.j)?.text||'')===term);
  if(target)target[1]('preview');
  else if(!mini.matches&&buttons.length)(buttons.find(([t])=>t.context?.[0]?.tag?.startsWith('pr '))||buttons[0])[1]('preview');
@@ -527,8 +571,12 @@ function vocabulary(){
  input.placeholder='Pāli form or headword';input.value=search;input.required=true;input.setAttribute('aria-label','Look up a Pāli word');
  const run=()=>{
    search=input.value.trim();
-   const token=line.tokens.find(t=>norm(t.text)===norm(search))||{text:search,context:[]};
-   if(search)inspect(token,box);
+   const token={text:search,context:[]};
+   if(search){
+    inspect(token,box,false);
+    const matches=comparisons(token,null);
+    if(matches)box.insertBefore(matches,box.firstChild.nextSibling);
+   }
  };
  form.onsubmit=e=>{e.preventDefault();run()};form.append(input,node('button','Look up'));
  add(form,box);if(search)run();
@@ -663,6 +711,14 @@ function render(){
 async function start(id){
  uid=id;ledger=historyFor(uid);focusItem=scope=null;state={items:{},done:{},...read('ebs-pali-study-v1-'+uid)};
  frequency=read('pali-frequency-v1-'+uid).cards||{};
+ const linked=location.hash==='#read'&&examples.byId.get(params.get('example'));
+ if(linked){
+  custom=linked.id.startsWith('sc/')?guidedLines(linked.ref):[];
+  lines=[...db.lines,...dhp,...custom];
+  line=lines.find(l=>l.id===linked.id);
+  $('profile').textContent=(uid==='guest'?'Guest':'Account')+' · Personal reviews and goals stay in this browser.';
+  render();return
+ }
  if(state.line?.startsWith('sc/')){
    // Preserve saved positions when adjacent source segments form a single reading unit.
    const savedLine=state.line;
@@ -685,6 +741,7 @@ async function start(id){
 }
 try{
  db=await openStudy();await loadVerses();plan=await curriculum(db,lines);
+ examples=concordance([...guidedLines(),...lines],plan.componentsOf);
  window.addEventListener('ebs-study-storage-error',()=>$('error').textContent='Learning record could not be saved in this browser.');
  window.addEventListener('storage',e=>{if(e.key?.startsWith('ebs-skills-v1/'))ledger=historyFor(uid)});
  await start('guest');

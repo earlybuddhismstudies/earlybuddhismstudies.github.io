@@ -143,3 +143,12 @@ body.ps-focus #paper{max-width:890px}
  #paper .reader-tools .ps-action{gap:4px;min-width:24px!important}
  #paper .reader-tools .ps-icon{width:1.15em}
 }
+
+/* Context examples in the reading rail and vocabulary search. */
+.examples-in-context{min-width:0;overflow-wrap:anywhere}
+.examples-in-context details{margin:.65rem 0}
+.examples-in-context summary{cursor:pointer;line-height:1.55}
+.passage-hit{border-top:1px solid var(--ps-rule);padding:.8rem 0}
+.passage-hit a{display:inline-block;padding:.35rem 0}
+:is(#rail,#paper) .passage-hit .pi{margin:.4rem 0;font:1.15rem/1.5 var(--ps-serif);overflow-wrap:anywhere}
+:is(#rail,#paper) .passage-hit p{font-size:.95rem;line-height:1.5;margin:.45rem 0}
