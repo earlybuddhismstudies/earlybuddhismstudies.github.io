@@ -10,12 +10,17 @@
 // The Pāli excerpt preserves the inner quotation's words and source spelling;
 // explanatory component splits below do not replace the attested wording.
 
+import {illnessLesson,deathLesson} from './guided-lessons-illness-death.js?v=1';
+import {separationLesson,deedsLesson} from './guided-lessons-separation-deeds.js?v=1';
+
 const sourceSegment = 'an5.57:1.3';
 
 export const guidedLessons = [{
  id: 'an557-aging',
  version: 1,
  title: 'Read the reflection on aging',
+ shortTitle: 'Aging',
+ completionText: 'You have worked through the reflection on aging.',
  reference: 'AN 5.57 · 1.3',
  sourceUrl: 'https://suttacentral.net/an5.57/en/sujato#1.3',
  readerUrl: '?reading=an5.57:1.3#read',
@@ -118,4 +123,4 @@ export const guidedLessons = [{
   explanation: 'Jarādhammomhi says “I am liable to grow old”; jaraṁ anatīto says “I am not exempt from old age”. Both parts describe the same speaker.',
   sourceSegment
  }]
-}];
+},illnessLesson,deathLesson,separationLesson,deedsLesson];

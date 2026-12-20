@@ -407,6 +407,10 @@ body[data-view=course] #paper .pi.ps-lesson-passage{
  border-left:2px solid #c8ae89;font-size:clamp(1.5rem,2.2vw,1.9rem);line-height:1.5;
  color:var(--ps-fg);overflow-wrap:anywhere;
 }
+body[data-view=course] #paper .ps-lesson-passage>p{
+ margin:0;font:inherit;color:inherit;
+}
+body[data-view=course] #paper .ps-lesson-passage>p+p{margin-top:.65rem}
 body[data-view=course] #paper .ps-lesson-source{
  margin:.65rem 0 1rem;font:.875rem/1.6 var(--ps-sans);color:var(--ps-soft);
 }
@@ -483,6 +487,40 @@ body[data-view=course] #workspace .ps-lesson-footer>button{
 body[data-view=course] #workspace .ps-lesson-footer>button:hover{
  background:none;color:var(--ps-gold);
 }
+/* A small, freely selectable course part; completion and the current attempt
+   are displayed separately when a completed lesson is practised again. */
+body[data-view=course] #workspace .ps-lesson-course>.ps-lesson-progress{margin:1rem 0 1.5rem}
+body[data-view=course] #workspace .ps-lesson-recommended{
+ margin:0 0 1.8rem;padding:1.15rem 0 1.35rem;border-block:1px solid var(--ps-rule);
+}
+body[data-view=course] #paper .ps-lesson-recommended>h3{
+ margin:.35rem 0 .6rem;font-size:1.6rem;line-height:1.25;
+}
+body[data-view=course] #paper .ps-lesson-recommended>p:not(.ps-course-label,.ps-lesson-meta){
+ margin:.5rem 0;font:1rem/1.6 var(--ps-sans);
+}
+body[data-view=course] #paper .ps-lesson-course>h3{margin:1rem 0 .5rem;font-size:1.45rem}
+body[data-view=course] #workspace .ps-lesson-list{list-style:none;padding:0;margin:.5rem 0 1rem}
+body[data-view=course] #workspace .ps-lesson-list>li{margin:0;padding:0}
+body[data-view=course] #workspace button.ps-lesson-choice{
+ display:grid;grid-template-columns:1.5rem minmax(0,1fr);align-items:start;gap:.6rem;
+ width:100%;margin:0;padding:.85rem .3rem;border:0;border-bottom:1px solid var(--ps-rule);
+ border-radius:0;background:transparent;color:var(--ps-fg);text-align:left;white-space:normal;
+ font:1rem/1.5 var(--ps-sans);
+}
+body[data-view=course] #workspace button.ps-lesson-choice:hover{background:#f8f2e7}
+body[data-view=course] #workspace button.ps-lesson-choice:focus-visible{
+ outline:2px solid var(--ps-gold);outline-offset:2px;
+}
+body[data-view=course] #workspace .ps-lesson-number{color:var(--ps-gold);font-weight:600}
+body[data-view=course] #workspace .ps-lesson-choice-copy{display:grid;gap:.2rem;min-width:0}
+body[data-view=course] #workspace .ps-lesson-choice-title{font-weight:600}
+body[data-view=course] #workspace .ps-lesson-choice-status{font-size:.875rem;color:var(--ps-soft)}
+body[data-view=course] #workspace .ps-lesson-navigation{
+ display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem 1rem;
+ margin:0 0 1rem;font:.875rem/1.5 var(--ps-sans);color:var(--ps-soft);
+}
+body[data-view=course] #workspace .ps-lesson-navigation>a{display:inline-flex;align-items:center;min-height:2.75rem;text-decoration:underline;text-underline-offset:.2em}
 @media(max-width:540px){
  body[data-view=course] #workspace .ps-lesson-actions{
   display:grid;grid-template-columns:minmax(0,1fr);gap:.5rem;

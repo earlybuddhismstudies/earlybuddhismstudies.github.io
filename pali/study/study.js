@@ -9,9 +9,10 @@ import {record,historyFor,wordId,grammarId,stage,nextGap,setManualMastery,isManu
 import {data,openStudy,lookup,verses,norm,words} from '/assets/pali-db.js';
 import {createAnswerExercise} from './course-exercise.js?v=lesson-1';
 import {nextCourseItem,postponeCourseItems,resumeCourseItems,deferredCourseItems} from './course-queue.js?v=controls-1';
-import {guidedLessons} from './guided-lessons.js?v=1';
+import {guidedLessons} from './guided-lessons.js?v=reflections-1';
 import {normalizeLessonSession,startLessonSession} from './lesson-session.js?v=1';
-import {createLessonOverview,createGuidedLesson} from './guided-lesson-ui.js?v=1';
+import {lessonCourseProgress,recommendedLesson,followingLesson} from './lesson-course.js?v=1';
+import {createCourseOverview,createLessonOverview,createGuidedLesson} from './guided-lesson-ui.js?v=reflections-1';
 const $=id=>document.getElementById(id),app=$('app'),source=$('source');
 const params=new URLSearchParams(location.search);
 const tools={home:'Overview',course:'Guided course',lesson:'Guided lesson',practice:'Skill practice',studio:'Sutta Reading',knowledge:'My knowledge',read:'Reading trainer',words:'Personal vocabulary',ready:'Reading readiness',grammar:'Grammar',build:'Sentence builder',translate:'Translation',listen:'Listening'};
@@ -411,29 +412,46 @@ function practice(){
   }
  }),footer);
 }
-function currentLesson(){return guidedLessons.find(item=>item.id===state.lessonId)||guidedLessons[0]}
-function currentLessonSession(){const lesson=currentLesson();return normalizeLessonSession(lesson,state.lessonSessions?.[lesson.id])}
-function saveLessonSession(session){
- const lesson=currentLesson();state.lessonId=lesson.id;state.lessonSessions??={};state.lessonSessions[lesson.id]=session;return save();
+function courseRecommendation(){return recommendedLesson(guidedLessons,state.lessonSessions,state.lessonHistory,state.lessonId)}
+function courseProgress(){return lessonCourseProgress(guidedLessons,state.lessonSessions,state.lessonHistory)}
+function currentLesson(){return guidedLessons.find(item=>item.id===state.lessonId)||courseRecommendation()}
+function currentLessonSession(lesson=currentLesson()){return normalizeLessonSession(lesson,state.lessonSessions?.[lesson.id])}
+function saveLessonSession(session,id=currentLesson().id){
+ state.lessonId=id;state.lessonSessions??={};state.lessonSessions[id]=session;return save();
 }
 function renderLesson(){
  render();const target=$('lesson-heading')||$('course-question')||headline;target.tabIndex=-1;target.focus({preventScroll:true});
 }
-function beginLesson(){
- const lesson=currentLesson(),previous=state.lessonSessions?.[lesson.id];
+function beginLesson(id=currentLesson().id){
+ const lesson=guidedLessons.find(item=>item.id===id);if(!lesson)return;
+ const previous=currentLessonSession(lesson);
  if(previous){state.lessonHistory??={};state.lessonHistory[lesson.id]??=[];state.lessonHistory[lesson.id].push(previous)}
- saveLessonSession(startLessonSession(lesson));
+ saveLessonSession(startLessonSession(lesson),lesson.id);
+ if(tab==='lesson')renderLesson();else location.hash='lesson';
+}
+// Internal lesson navigation keeps the live profile in memory if storage is
+// unavailable; save() leaves its visible warning in place. Save and leave,
+// which explicitly promises persistence, only exits after a successful save.
+function openLesson(id,start=false){
+ const lesson=guidedLessons.find(item=>item.id===id);if(!lesson)return;
+ if(start&&!currentLessonSession(lesson)){beginLesson(id);return}
+ state.lessonId=id;save();
  if(tab==='lesson')renderLesson();else location.hash='lesson';
 }
 function course(){
- const lesson=currentLesson(),session=currentLessonSession();
- const history=(state.lessonHistory?.[lesson.id]||[]).map(entry=>normalizeLessonSession(lesson,entry)).filter(Boolean);
- add(createLessonOverview({lesson,session,history,onStart:beginLesson,onResume:()=>{location.hash='lesson'}}));
+ const lesson=courseRecommendation();
+ add(createCourseOverview({progress:courseProgress(),lesson,onChoose:id=>openLesson(id),onContinue:()=>openLesson(lesson.id,true)}));
 }
 function lesson(){
  const current=currentLesson(),session=currentLessonSession();
- if(!session){course();return}
- add(createGuidedLesson({lesson:current,session,onSession:saveLessonSession,onRender:renderLesson,onPause:()=>{if(save())location.hash='course'},onRestart:beginLesson}));
+ const history=(state.lessonHistory?.[current.id]||[]).map(entry=>normalizeLessonSession(current,entry)).filter(Boolean);
+ if(!session){
+  add(createLessonOverview({lesson:current,session,history,onStart:()=>beginLesson(current.id),onResume:()=>openLesson(current.id)}));return
+ }
+ const next=followingLesson(guidedLessons,current.id);
+ add(createGuidedLesson({lesson:current,session,history,courseProgress:courseProgress(),nextLesson:next,
+  onSession:nextSession=>saveLessonSession(nextSession,current.id),onRender:renderLesson,
+  onPause:()=>{if(save())location.hash='course'},onRestart:()=>beginLesson(current.id),onNext:()=>{if(next)openLesson(next.id,true)}}));
 }
 function knowledge(){
  add(progress(plan.all),p('Select a section to see individual gaps. Search all sections by spelling, meaning or grammatical label.'));
@@ -564,7 +582,7 @@ function setupPage(){
  railTitle(isRead?'Word analysis':'My studies');
  if(isRead){closeAnalysis();return}
  if(tab==='course'||tab==='lesson'){
-  const lesson=currentLesson();railTitle('Lesson support');
+  const lesson=tab==='course'?courseRecommendation():currentLesson();railTitle('Lesson support');
   details.append(node('h3','Your reading goal'),p(lesson.goal),a(lesson.reference,lesson.sourceUrl));
   const method=node('details');method.append(node('summary','About this lesson'),p('Six questions, with a short explanation before each one. You can leave and return to the same point.'),p('Lesson answers record guided practice. They do not automatically mark vocabulary or grammar as mastered.'),p('Your lesson and skill records are saved for the current profile in this browser.'));
   const resources=node('details');resources.append(node('summary','More practice'),a('Skill practice','#practice'),node('br'),a('My knowledge','#knowledge'),node('br'),a('Sutta Reading','#studio'));
@@ -593,8 +611,10 @@ function setupPage(){
 }
 function home(){
  const start=node('section','','intro');
- const session=currentLessonSession(),continuing=session&&session.phase!=='complete';
- start.append(node('h2','Continue learning'),p(continuing?'Continue your saved lesson, one short explanation and question at a time.':'Learn to read a short early Buddhist passage, with a clear goal and six questions.'),a(continuing?'Continue lesson':'Guided course',continuing?'#lesson':'#course'));
+ const next=courseRecommendation(),session=currentLessonSession(next),continuing=session&&session.phase!=='complete';
+ const courseLink=a(continuing?'Continue lesson':'Guided course',continuing?'#lesson':'#course');
+ if(continuing)courseLink.onclick=()=>{state.lessonId=next.id;save()};
+ start.append(node('h2','Continue learning'),p(continuing?'Continue “'+next.shortTitle+'” at question '+(session.step+1)+' of '+next.steps.length+'.':'Read the five reflections in AN 5.57, in five short lessons. Choose any lesson and return to it later.'),courseLink);
  const text=node('section','','intro');text.append(node('h2','Explore a text'),p('Read a discourse at your own pace. Practise its words, inflections and sentence structure as you go.'),a('Open Sutta Reading →','#studio'));
  const daily=node('section','','intro');daily.append(node('h2','Today’s reviews'),p(due().length?due().length+' words are ready for review.':'Your personal review queue is clear.'),a('Personal vocabulary →','#words'));
  add(start,text,daily);
