@@ -8,6 +8,8 @@ on:
       - 'scripts/*concept_quality.py'
       - 'scripts/*concept_parallels.py'
       - 'scripts/*parallel_gaps.py'
+      - 'scripts/*research_status.py'
+      - 'scripts/concept-reviews.json'
       - 'scripts/build-parallel-index.py'
       - 'scripts/*concept_sources.py'
       - 'scripts/*concept_quotes.py'
@@ -62,6 +64,13 @@ jobs:
         with:
           name: parallel-gaps
           path: parallel-gaps.json
+          if-no-files-found: error
+      - run: python3 -m unittest discover -s scripts -p test_research_status.py
+      - run: python3 scripts/check_research_status.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: research-status
+          path: research-status.json
           if-no-files-found: error
   sources:
     runs-on: ubuntu-latest

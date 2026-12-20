@@ -1,0 +1,102 @@
+"""Report explicit editorial evidence independently of citation proximity."""
+from collections import Counter
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+
+ROOT = Path(__file__).resolve().parents[1]
+STAGES = ('identified', 'originals', 'comparison', 'finding')
+EDITIONS = {'ma': 'T01/T01n0026', 'sa': 'T02/T02n0099',
+            'ea': 'T02/T02n0125', 'da': 'T01/T01n0001'}
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def block(page, section, spec, pattern):
+    key = spec['id']
+    require(page.count(f'id="{key}"') == 1, 'Missing or duplicate anchor ' + key)
+    body = page.partition(f'<section id="{section}">')[2].partition('</section>')[0]
+    match = re.search(pattern.replace('KEY', re.escape(key)), body, re.S)
+    require(match and hashlib.sha256(match[0].encode()).hexdigest() == spec['sha256'],
+            'Recheck changed passage ' + key)
+    return match[0]
+
+
+def stage(record, page):
+    if record is None:
+        return 'identified'
+    sources = record['originals']
+    uid = record['base']
+    witness = record['witness']
+    edition = EDITIONS[re.match('[a-z]+', witness)[0]]
+    require(re.fullmatch('[a-f0-9]{40}', sources['bilara']) and
+            re.fullmatch(r'https://suttacentral\.net/'+re.escape(uid)+r'/pli/ms#\d+(?:\.\d+)+',
+                         sources['pali']), 'Check Pāli identifier or revision')
+    chinese = sources['chinese']
+    require(isinstance(chinese, list) and chinese and all(re.fullmatch(
+        r'https://github\.com/cbeta-org/xml-p5/blob/[a-f0-9]{40}/T/'+edition+r'\.xml#L\d+-L\d+', u)
+        for u in chinese), 'Check CBETA edition, revision and lines')
+    if 'comparison' not in record:
+        require('finding' not in record, 'Finding without comparison')
+        return 'originals'
+    comparison = block(page, 'comparative-studies', record['comparison'],
+                       r'<h3 id="KEY">[^<]+</h3>\s*<p>.*?</p>')
+    require(all(f'href="{u}"' in comparison for u in [sources['pali'], *chinese]),
+            'Missing source link')
+    label = witness[0].upper() + 'Ā ' + witness[2:]
+    require(re.search(re.escape(label)+r'\b(?!\.\d)', comparison), 'Wrong witness label')
+    if 'finding' not in record:
+        return 'comparison'
+    finding = block(page, 'research-findings', record['finding'], r'<p id="KEY">.*?</p>')
+    require('href="#' + record['comparison']['id'] + '"' in finding, 'Missing comparison link')
+    return 'finding'
+
+
+def audit(data, reviews, read):
+    ledger = {}
+    for item in reviews:
+        key = item['concept'], item['base'], item['witness']
+        require(key not in ledger, 'Duplicate review ' + str(key))
+        ledger[key] = item
+    report = {}
+    for slug, group in data['concepts'].items():
+        rows = []
+        page = read(slug)
+        for pair in group['pairs']:
+            key = slug, pair['base'], pair['witness']
+            item = ledger.pop(key, None)
+            rows.append(dict(base=key[1], witness=key[2], citation=pair['status'],
+                             stage=stage(item, page), evidence=item))
+        report[slug] = rows
+    require(not ledger, 'Review absent from current index ' + str(list(ledger)))
+    return report
+
+
+def main():
+    data = json.loads(Path('parallel-gaps.json').read_text())
+    reviews = json.loads((ROOT/'scripts/concept-reviews.json').read_text())
+    require(reviews and data['concepts'], 'Empty review inventory or concept index')
+    report = audit(data, reviews, lambda slug: (ROOT/'study'/slug/'index.html').read_text())
+    lines = ['## Highest recorded stage per direct Āgama pair', '',
+             'An unrecorded review may exist elsewhere.', '',
+             '| Concept | Identified only | Originals | Comparison | Finding |',
+             '|---|---:|---:|---:|---:|']
+    for slug, rows in report.items():
+        counts = Counter(r['stage'] for r in rows)
+        lines.append('| '+slug+' | '+' | '.join(str(counts[k]) for k in STAGES)+' |')
+    print('Research stages', len(report), Counter(r['stage'] for rows in report.values() for r in rows))
+    out = dict(revision=data['revision'], source=data['source'], concepts=report,
+               scope='Editorial records for direct Āgama pairs only. No automatic judgment of meaning.')
+    Path('research-status.json').write_text(json.dumps(out, ensure_ascii=False)+'\n')
+    if os.getenv('GITHUB_STEP_SUMMARY'):
+        with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as f:
+            f.write('\n'.join(lines)+'\n')
+
+
+if __name__ == '__main__':
+    main()
