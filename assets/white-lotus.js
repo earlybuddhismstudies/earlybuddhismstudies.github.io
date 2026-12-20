@@ -190,6 +190,7 @@ function homeQuote(){
 }
 // Individual Sutta Studies. Other text pages retain the grove.
 const suttaArt = new Map([
+ ['an3.100', 'A hand holds a lump of salt above a small cup beside the broad Ganges'],
  ['mn86', 'Aṅgulimāla kneels before the Buddha beside his discarded sword, bow and arrows'],
  ['sn55.21', 'Oil rising through water as the fragments of a broken clay jar sink'],
  ['an10.2', 'A boat and a distant shore symbolize the crossing'],

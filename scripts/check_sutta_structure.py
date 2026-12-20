@@ -8,12 +8,22 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 TITLES = ["Context", "Core Teaching", "Textual Analysis", "Comparative Study",
-          "Interpretations", "Connections", "Practice Implications"]
+          "Interpretations", "Practice Implications", "Connections"]
+
+# Studies published before the reading order changed may retain their original
+# last two sections. All new studies close with Connections.
+LEGACY_IDS = frozenset("""
+an10.2 an11.12 an3.65 an3.87 an5.57 an6.10 an6.63 an9.41 mn113 mn117 mn135 mn137
+mn14 mn140 mn151 mn19 mn20 mn39 mn44 mn56 mn60 mn74 mn78 mn86 sn35.95 sn36.7
+sn47.10 sn48.10 sn55.21
+""".split())
+LEGACY_TITLES = TITLES[:-2] + ["Connections", "Practice Implications"]
 
 
 class Study(HTMLParser):
     def __init__(self, path):
         super().__init__()
+        self.study_id = path.stem
         self.headings = []
         self.ids = []
         self.nav = []
@@ -73,7 +83,7 @@ class Study(HTMLParser):
             yield "Missing discourse title"
         sections = [h for h in self.headings if h[0] == "h2"]
         names = [" ".join(h[2].split()) for h in sections]
-        if names != TITLES:
+        if names != TITLES and not (self.study_id in LEGACY_IDS and names == LEGACY_TITLES):
             yield f"Wrong names or order. Found {names}, expected {TITLES}"
         for _, anchor, title, body in sections:
             if not anchor or self.ids.count(anchor) != 1:
