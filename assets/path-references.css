@@ -1,0 +1,37 @@
+/* Reading options for references on The Early Buddhist Path. */
+.path-synthesis-page main a.path-choice:not(.ts-card)::after,
+.path-synthesis-page main a.ts-card.path-choice h3::after {
+  content: "";
+  display: inline-block;
+  vertical-align: .2em;
+  width: .32em;
+  height: .32em;
+  margin: 0 .18em 0 .38em;
+  border: solid #906331;
+  border-width: 0 1.4px 1.4px 0;
+  transform: rotate(45deg);
+}
+.path-synthesis-page a.path-choice[aria-expanded=true] {text-decoration:underline}
+#path-reference {
+  position:fixed; inset:0; margin:auto; box-sizing:border-box;
+  width:min(340px, calc(100vw - 32px)); max-height:85dvh;
+  background:#fffdf8; color:#382b1f; border:1px solid #d6c6ab;
+  padding:10px 20px 14px; border-radius:8px;
+  box-shadow:0 10px 42px #36231024; font:17px/1.35 Georgia,serif;
+}
+#path-reference::backdrop {background:#30221040}
+#path-reference>div {display:flex; align-items:center; justify-content:space-between}
+#path-reference strong {font:normal 25px/1.2 Lotus,Georgia,serif}
+#path-reference button {
+  cursor:pointer; font:24px/1 Georgia,serif; background:transparent;
+  border:0; color:#77522a; width:44px; height:44px; margin-right:-12px;
+}
+#path-reference nav {border:0!important;display:block; position:static; margin:4px 0 0; padding:0}
+#path-reference nav a {
+  display:flex; align-items:center; min-height:46px; gap:8px; justify-content:space-between;
+  color:#67451e; text-decoration:none; border:0; border-top:1px solid #e6dccb;
+  font:17px/1.4 Georgia,serif; background:transparent;
+}
+#path-reference nav a::after {content:"→";color:#926226}
+#path-reference nav a:hover {color:#352415; text-decoration:underline}
+#path-reference :focus-visible {outline:2px solid #966322; outline-offset:1px}
