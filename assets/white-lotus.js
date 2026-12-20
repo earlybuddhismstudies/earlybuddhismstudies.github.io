@@ -17,7 +17,7 @@ function make(tag,cls,txt){
 }
 function link(url,title){const a=make('a','',title);a.href=url;return a}
 function artwork(name){
- const img=make('img','wl-art');img.alt='';img.src='/assets/lotus/'+name+'.webp';return img
+ const img=make('img','wl-art');img.alt='';img.src='/assets/lotus/'+name+'.webp'+(name.startsWith('suttas/')?'?v=open-1':'');return img
 }
 function group(parent,title,...items){
  const section=make('div','wl-group');section.append(make('div','ps-label',title),...items);parent.append(section);
@@ -101,33 +101,33 @@ function homeQuote(){
 // Individual Sutta Studies. Other text pages retain the grove.
 const suttaArt = new Map([
  ['sn55.21', 'Oil rising through water as the fragments of a broken clay jar sink'],
- ['an10.2', 'A boat facing the farther shore, a symbolic image of the crossing'],
- ['an3.87', 'Three steps leading to an open gate'],
- ['mn74', 'A palm fan at the entrance to a mountain cave'],
- ['mn151', 'A monk walking through bamboo on his alms round'],
- ['an6.10', 'A mat beneath a spreading banyan tree'],
- ['mn113', 'Two matching alms bowls and a folded robe'],
- ['mn14', 'A monk sitting on a hillside overlooking a distant palace'],
- ['sn48.10', 'Ripening grain bending in the breeze'],
- ['mn19', 'Deer at a branching woodland path'],
- ['mn20', 'A carpenter’s pegs and wooden mallet'],
- ['mn39', 'Lotus buds in a pond'],
- ['mn44', 'A nun and a layman in conversation among bamboo'],
- ['mn56', 'A householder offering food at his gate'],
- ['mn60', 'A path dividing between sunlight and thorns'],
- ['mn78', 'An adze and a plank with wood shavings'],
- ['mn117', 'A wheel with eight spokes'],
- ['mn135', 'Hands offering a bowl of rice'],
- ['mn137', 'A trainer leading a horse'],
- ['mn140', 'Earthenware vessels in a potter’s workshop'],
- ['sn35.95', 'An elderly monk listening to a bird'],
- ['sn36.7', 'A bed and water jar in a woodland sick ward'],
- ['sn47.10', 'Nuns in conversation beneath a tree'],
- ['an3.65', 'A teacher addressing villagers beneath a tree'],
- ['an5.57', 'A young plant, a flower in bloom and a drooping flower'],
- ['an6.63', 'A butterfly visiting fragrant blossoms'],
- ['an9.41', 'A precipice overlooking a wide valley'],
- ['an11.12', 'A folded robe, needle and thread beside a path'],
+ ['an10.2', 'A boat and a distant shore symbolize the crossing'],
+ ['an3.87', 'Three steps and an open gate symbolize the three trainings'],
+ ['mn74', 'A palm fan rests at the entrance to a cave'],
+ ['mn151', 'A monk walks on his alms round near a village'],
+ ['an6.10', 'A seated layman and a garlanded deva on a cloud symbolize recollection of the devas'],
+ ['mn113', 'Two matching bowls on a folded robe symbolize freedom from comparison'],
+ ['mn14', 'A meditating monk and a distant palace symbolize the contrast between renunciation and sensual pleasure'],
+ ['sn48.10', 'Ripening rice symbolizes the cultivation of the faculties'],
+ ['mn19', 'A cowherd watches over two grazing cattle'],
+ ['mn20', 'A wooden mallet and pegs illustrate the simile of replacing a peg'],
+ ['mn39', 'Three lotus buds rise above ripples in a pond'],
+ ['mn44', 'The nun Dhammadinnā explains the teaching to Visākha'],
+ ['mn56', 'A householder spoons food into a monk’s bowl'],
+ ['mn60', 'A forked path with thorns on one side and flowers on the other symbolizes a choice between views'],
+ ['mn78', 'A woodworking adze rests on a plank among curled shavings'],
+ ['mn117', 'A wooden wheel with eight straight spokes symbolizes the noble eightfold path'],
+ ['mn135', 'Two hands offer a bowl of rice'],
+ ['mn137', 'A horse trainer leads a horse'],
+ ['mn140', 'Earthenware vessels recall the setting in a potter’s workshop'],
+ ['sn35.95', 'An elderly monk and a singing bird illustrate the experience of hearing'],
+ ['sn36.7', 'A woven bed, a water jar and a cup evoke the sick ward'],
+ ['sn47.10', 'Two nuns in conversation'],
+ ['an3.65', 'The Buddha speaks to the Kālāmas'],
+ ['an5.57', 'A lotus bud, an open flower and a wilting bloom symbolize the changes of life'],
+ ['an6.63', 'A butterfly approaches fragrant blossoms, a symbol of sensory attraction'],
+ ['an9.41', 'A figure looks across a precipice, illustrating how renunciation can appear to Tapussa'],
+ ['an11.12', 'A monk sews a robe beside a stack of folded cloth'],
 ]);
 export function decorate(path,language){
  const body=document.body,section=siteCurrent(path);
