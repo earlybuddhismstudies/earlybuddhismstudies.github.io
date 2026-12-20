@@ -5,6 +5,7 @@ on:
       - 'scripts/build-parallel-index.py'
       - 'scripts/query-parallel-index.py'
       - 'scripts/enrich-parallel-packets.py'
+      - 'scripts/enrich-legacy-parallels.py'
       - '.github/workflows/parallel-index.yml'
   workflow_dispatch:
 permissions:
@@ -29,6 +30,10 @@ jobs:
         run: |
           git clone --depth 1 https://github.com/suttacentral/bilara-data.git /tmp/bilara
           python3 scripts/enrich-parallel-packets.py /tmp/bilara parallel-packets enriched-packets
+      - name: Attach legacy text candidates
+        run: |
+          git -C /tmp/sc-data sparse-checkout add html_text
+          python3 scripts/enrich-legacy-parallels.py /tmp/sc-data enriched-packets legacy-packets
       - uses: actions/upload-artifact@v4
         with:
           name: parallel-index
@@ -36,3 +41,4 @@ jobs:
             parallel-index.json
             parallel-packets/
             enriched-packets/
+            legacy-packets/
