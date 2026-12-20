@@ -48,7 +48,7 @@ for file in sorted(ROOT.rglob("*.html")):
         record = refs.setdefault(uid, {"id": uid, "url": href.split("#")[0], "pages": []})
         if not any(p[0] == "/" + path for p in record["pages"]):
             # A dedicated discourse study is the most useful local destination.
-            if path == f"texts/{uid}.html" or (uid == "sn36.8" and path == "texts/sn36.7.html") or (uid == "ma133" and path == "texts/mn56.html") or (uid in ("da21", "t21") and path == "texts/dn1.html"):
+            if path == f"texts/{uid}.html" or (uid == "sn36.8" and path == "texts/sn36.7.html") or (uid == "ma133" and path == "texts/mn56.html") or (uid in ("da21", "t21") and path == "texts/dn1.html") or (uid in ("da27", "t22", "ea43.7") and path == "texts/dn2.html"):
                 record["pages"].insert(0, ["/" + path, title])
                 del record["pages"][4:]
             elif len(record["pages"]) < 4:
