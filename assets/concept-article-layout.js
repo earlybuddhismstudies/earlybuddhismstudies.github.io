@@ -241,11 +241,32 @@ function enhance() {
   document.body.classList.add('concept-article-page');
   revealHash(true);
 }
+function adaptPreliminaryConcept() {
+  const main=document.querySelector('body > main.text-studies-shell');
+  const hero=main?.querySelector(':scope > .ts-hero');
+  const content=main?.querySelector(':scope > .ts-section');
+  if(!hero||!content||!content.querySelector('#unique-formulations'))return;
+  const view=el('div','concept-view study-view');
+  const mast=el('div','concept-masthead');
+  const h=hero.querySelector('h1'), lead=hero.querySelector('.ts-lead');
+  if(!h)return;
+  mast.append(h);
+  if(lead){lead.className='concept-description';mast.append(lead);}
+  const reading=el('div','reader-article-source');
+  reading.dataset.readerTitle=h.textContent.trim();
+  reading.dataset.readerSubtitle=lead?.textContent.trim()||'';
+  const article=el('article');
+  article.append(...content.childNodes);
+  reading.append(article);view.append(mast,reading);
+  const old=el('aside','wiki-sidebar');main.before(old);
+  main.classList.remove('text-studies-shell');main.replaceChildren(view);
+}
 function start() {
   if (document.documentElement.dataset.ebsConceptLayout) return;
   document.documentElement.dataset.ebsConceptLayout='1';
   if (document.body.classList.contains('concept-article-page')) { revealHash(true); return; }
   if (!/^\/study\/[a-z0-9-]+\/(?:index\.html)?$/.test(location.pathname)) return;
+  adaptPreliminaryConcept();
   if (!document.querySelector('body > main .concept-masthead')) return;
   const css=el('link');css.rel='stylesheet';css.href='/assets/concept-article.css?v=editorial-3';
   css.addEventListener('load',()=>{try{enhance()}catch(e){console.error('Concept reading layout:',e)}},{once:true});
