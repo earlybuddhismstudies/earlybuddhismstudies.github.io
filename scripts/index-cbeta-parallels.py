@@ -44,6 +44,7 @@ def divisions(raw, collection):
         if node.tag == CB+'mulu':
             chapters[node] = chapter
         positions[node] = line
+    accepted = set()
     records = []
     markers = {m for m in chapters if m.get('type') == '經'}
     for div in body.iter(CB+'div'):
@@ -64,10 +65,14 @@ def divisions(raw, collection):
             continue
         stem = prefix + (chapters[m]+'.' if collection=='ea' else '')
         members = [stem+str(i) for i in range(first,last+1)]
+        accepted.add(m)
         records.append(dict(source_id=source+':'+start+':'+ids[0], members=members,
                             start=start,end=end,paragraph_ids=ids,mulu_n=m.get('n'),
                             scope='single' if first==last else 'combined'))
-    return records, len(markers)-len(records)
+    missing = sorted((positions[m] or '?',m.get('n') or '?') for m in markers-accepted)
+    if missing:
+        print(collection,'excluded markers (line, sequence)',missing)
+    return records, len(missing)
 
 
 def build(folder):
@@ -113,6 +118,11 @@ def link(lookup, uids, required):
 def main(folder,out,packets=None):
     meta, counts, lookup = build(folder)
     out.mkdir(exist_ok=True)
+    index = dict(source_commit=meta['commit'],repository=meta['repository'],
+                 sources=meta['records'],counts=counts,status='candidate-locations-only',
+                 locations={row['source_id']:row for rows in lookup.values() for row in rows},
+                 by_uid={uid:[r['source_id'] for r in rows] for uid,rows in lookup.items()})
+    (out/'locations.json').write_text(json.dumps(index,sort_keys=True)+'\n')
     for name, required in PILOT.items():
         info = dict(source_commit=meta['commit'],repository=meta['repository'],
                     sources=meta['records'],counts=counts,status='candidate-locations-only')
