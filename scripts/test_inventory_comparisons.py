@@ -1,5 +1,5 @@
 import unittest
-from inventory_comparisons import inventory
+from inventory_comparisons import inventory, resembling
 
 
 class Inventory(unittest.TestCase):
@@ -33,3 +33,9 @@ class Inventory(unittest.TestCase):
 
     def test_different_pair(self):
         self.assertEqual(self.screen(self.note.replace('MĀ 211','MĀ 212'))[0]['signal'], 'no-match')
+
+    def test_resemblance(self):
+        edges = [['ma211','resembling','mn43#9.1'], ['mn43','resembling','ma211'],
+                 ['ma210','mentions','mn44'], ['mn43','resembling','mn44']]
+        self.assertEqual(resembling({'excluded':edges}, []), {('mn43','ma211'):edges[:2]})
+        self.assertFalse(resembling({'excluded':edges}, [dict(base='mn43',witness='ma211')]))
