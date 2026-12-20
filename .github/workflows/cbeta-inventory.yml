@@ -10,6 +10,8 @@ on:
       - 'scripts/test_pericope_pilot.py'
       - 'scripts/cbeta_corpus.py'
       - 'scripts/test_cbeta_corpus.py'
+      - 'scripts/compare_breathing.py'
+      - 'scripts/test_compare_breathing.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -34,6 +36,15 @@ jobs:
         run: |
           python3 scripts/test_pericope_pilot.py
           python3 scripts/pericope_pilot.py cbeta-sources cbeta-locations pericope-metadata.json
+      - name: Compare ordered Pāli and Chinese cues without expanding abbreviations
+        run: |
+          python3 scripts/test_compare_breathing.py
+          git init -q /tmp/pli
+          git -C /tmp/pli remote add origin https://github.com/suttacentral/bilara-data.git
+          git -C /tmp/pli fetch --depth 1 --filter=blob:none origin f77b67d6433076bbde3649d0a7c733ca8ed5b49c
+          git -C /tmp/pli sparse-checkout set --no-cone /root/pli/ms/sutta/mn/mn118_root-pli-ms.json
+          git -C /tmp/pli checkout -q --detach FETCH_HEAD
+          python3 scripts/compare_breathing.py /tmp/pli cbeta-sources cbeta-locations mn118-comparison.json
       - uses: actions/upload-artifact@v4
         with:
           name: cbeta-source-manifest
@@ -41,3 +52,4 @@ jobs:
             cbeta-sources/manifest.json
             pericope-metadata.json
             cbeta-coverage.json
+            mn118-comparison.json
