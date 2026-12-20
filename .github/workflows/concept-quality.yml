@@ -9,6 +9,13 @@ on:
       - 'scripts/*concept_sources.py'
       - 'scripts/*concept_quotes.py'
       - 'scripts/*concept_registers.py'
+      - 'scripts/*all_registers.py'
+      - 'scripts/concept_pericopes.py'
+      - 'scripts/pali_pericopes.py'
+      - 'scripts/concept-phrases.json'
+      - 'pali/inflections/data/**'
+      - 'pali/vocabulary/data/**'
+      - 'assets/dpd-fallback/**'
       - 'scripts/build-corpus-index.py'
       - '.github/workflows/concept-quality.yml'
       - 'assets/concept-phrase-reader.js'
@@ -39,6 +46,7 @@ jobs:
       - run: python3 -m unittest discover -s scripts -p test_concept_sources.py
       - run: python3 -m unittest discover -s scripts -p test_concept_quotes.py
       - run: python3 -m unittest discover -s scripts -p test_concept_registers.py
+      - run: python3 -m unittest discover -s scripts -p test_all_registers.py
       - name: Build shared Pali index from pinned Bilara
         run: |
           git init -q bilara
@@ -54,6 +62,13 @@ jobs:
         with:
           name: concept-registers
           path: concept-registers.json
+          if-no-files-found: warn
+      - run: python3 scripts/check_all_registers.py corpus.sqlite
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: all-registers
+          path: all-registers.json
           if-no-files-found: warn
       - run: python3 scripts/check_concept_quotes.py corpus.sqlite
       - uses: actions/upload-artifact@v4
