@@ -131,6 +131,95 @@ def quotations(page):
             yield m.start(), ref, shown, plain(blocks[0])
 
 
+def triage(db, page, offset, text):
+    """Classify previously unpaired blocks without guessing a source from wording alone."""
+    prefix = page[max(0, offset - 400):offset]
+    before = re.search(r'<label>([^<]*)</label>\s*
+    meta = dict(db.execute('SELECT * FROM metadata'))
+    if meta['commit'] != inventory['corpus']['commit']:
+        raise ValueError('Corpus revision mismatch')
+    totals = Counter()
+    rows = []
+    for path in sorted(inventory['pages']):
+        page = (ROOT / path).read_text(encoding='utf-8')
+        for offset, ref, shown, text in quotations(page):
+            source = source_text(db, ref) if ref else None
+            status = compare(text, source) if ref else 'unpaired'
+            if status == 'missing-source' and '–' in ref:
+                status = 'range-review'
+            row = dict(path=path, offset=offset, ref=ref, status=status)
+            if status == 'unpaired':
+                row.update(triage(db, page, offset, text))
+                status = row['status']
+            if shown and shown != ref and shown.split('–')[0] != ref.split('–')[0] and not ref.startswith(shown + '.'):
+                row['label_conflict'] = shown
+            totals[status] += 1
+            rows.append(row)
+    conflicts = sum('label_conflict' in row for row in rows)
+    print('Quote audit', len(rows), dict(totals), 'conflicting labels', conflicts)
+    outside = Counter(re.match(r'[a-z-]+', row['ref'])[0] for row in rows if row['status']=='outside-core')
+    report = dict(outside_collections=outside, revision=inventory['revision'], corpus=meta, totals=totals, conflicts=conflicts,
+                  scope='Marked Pali paragraphs and single Pali blockquote figures. Review flags are not emendations.',
+                  rows=rows)
+    Path('concept-quotes.json').write_text(json.dumps(report, indent=1) + '\n')
+    if conflicts or totals['missing-source']:
+        raise ValueError('Check conflicting citation labels or missing source segments')
+    if not totals['exact']:
+        raise ValueError('No paired quotations')
+
+
+if __name__ == '__main__':
+    with sqlite3.connect(Path(sys.argv[1]).resolve().as_uri() + '?mode=ro', uri=True) as db:
+        audit(db, json.loads(Path('concept-sources.json').read_text()))
+, prefix)
+    label_text = before[1] if before else ''
+    block = page[offset:offset+16000]
+    inline = re.match(r'<p\b[^>]*>\s*<small>([^<]+)</small>', block)
+    if inline:
+        label_text = inline[1]
+    explicit = re.search(r'\b([a-z][a-z-]*\d[\w.-]*:[\d.-]+[a-z]?)\b', label_text, re.I)
+    if explicit:
+        ref = explicit[1].lower()
+        if ref.startswith('pli-tv-'):
+            return dict(status='vinaya-outside-index', ref=ref)
+        scope = db.execute('SELECT scope FROM segments WHERE ref=?', (ref,)).fetchone()
+        if scope and scope[0] == 'scope-review':
+            return dict(status='outside-core', ref=ref)
+    dhp = re.fullmatch(r'PĀLI · Bilara root text · Dhp (\d+)', label_text, re.I)
+    if dhp:
+        uid = 'dhp' + dhp[1]
+        rows = db.execute("SELECT ref,original FROM segments WHERE ref>=? AND ref<? AND scope='core' ORDER BY id",
+                          (uid + ':', uid + ';')).fetchall()
+        verse = [(k, v) for k, v in rows if re.fullmatch(r'[1-9]\d*', k.split(':')[1])]
+        if verse and norm(' '.join(t for _, t in verse)) == norm(text):
+            return dict(status='verse-match', refs=[k for k, _ in verse])
+    if block.startswith('<figure'):
+        area = block.split('</figure>', 1)[0]
+    else:
+        area = re.split(r'</article>|</details>|<figure\b|<p\b[^>]*class=["\']pali["\']|<h[1-6]\b',
+                        block[1:], maxsplit=1)[0]
+    candidates = set()
+    for link in LINK.finditer(area):
+        ref, shown = linked(link[0])
+        if not ref:
+            continue
+        if shown and shown.startswith(ref + '–'):
+            ref = shown
+        candidates.add(ref)
+    matches = []
+    for ref in sorted(candidates):
+        source = source_text(db, ref)
+        if source and norm(text) and norm(source) == norm(text):
+            matches.append(ref)
+    if matches:
+        return dict(status='linked-match' if len(matches) == 1 else 'multiple-matches', refs=matches)
+    if 'selected phrase' in label_text.lower():
+        return dict(status='phrase-review', candidates=sorted(candidates))
+    if candidates:
+        return dict(status='linked-review', candidates=sorted(candidates))
+    return dict(status='unresolved')
+
+
 def audit(db, inventory):
     meta = dict(db.execute('SELECT * FROM metadata'))
     if meta['commit'] != inventory['corpus']['commit']:

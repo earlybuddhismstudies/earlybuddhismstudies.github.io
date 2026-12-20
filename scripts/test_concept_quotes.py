@@ -1,5 +1,5 @@
 import unittest
-from check_concept_quotes import compare, quotations, source_text, label
+from check_concept_quotes import compare, quotations, source_text, label, triage
 import sqlite3
 
 
@@ -55,4 +55,21 @@ class Quotes(unittest.TestCase):
                        [('snp1.1:1.1', 'A'), ('snp1.1:1.2', 'B'), ('snp1.1:10.1', 'C')])
         self.assertEqual(source_text(db, 'snp1.1:1–1'), 'A B')
         self.assertIsNone(source_text(db, 'snp1.1:1–2'))
+        db.close()
+
+    def test_triage(self):
+        db = sqlite3.connect(':memory:')
+        db.execute('create table segments(id integer primary key, ref text, original text, scope text)')
+        db.executemany("insert into segments(ref, original, scope) values (?, ?, ?)",
+                       [('mn1:1.1', 'A', 'core'), ('mn2:1.1', 'A', 'core'), ('ps1:1.1', 'A', 'scope-review')])
+        def check(prefix, after, status):
+            row = triage(db, prefix + '<p class="pali">A</p>' + after, len(prefix), 'A')
+            self.assertEqual(row['status'], status)
+        first = '<a href="https://suttacentral.net/mn1#1.1">MN1</a>'
+        check('', first, 'linked-match')
+        check('', first + first.replace('mn1', 'mn2'), 'multiple-matches')
+        check('', '</article>' + first, 'unresolved')
+        check('<label>PĀLI · ps1:1.1</label>', first, 'outside-core')
+        check('<label>PĀLI · pli-tv-kd1:1.2.1</label>', '', 'vinaya-outside-index')
+        check('<label>PĀLI · Selected phrase</label>', '', 'phrase-review')
         db.close()
