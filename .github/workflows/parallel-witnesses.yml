@@ -22,12 +22,21 @@ jobs:
             git -C "$1" remote add origin "https://github.com/suttacentral/$1.git"
             git -C "$1" fetch --filter=blob:none --depth 1 origin "$2"
             git -C "$1" ls-tree -r --name-only FETCH_HEAD > "$1.paths"
-            grep -Ei '(^|/)(sf(72|109|97|281|286)|up(3.059|4.096)|sht-sutta(17|71|84))([._]|$)' "$1.paths" | head -40 || true
-            grep -E '^html_text/(san|bo|xct|bod)/|^root/(san|bo|xct|bod)/' "$1.paths" | cut -d/ -f1-5 | sort | uniq -c | head -40 || true
           }
           inventory sc-data c36ef7d039acb7ec7b17ad0c0293b5a7755817c5
           inventory bilara-data 8105c9fa86e604e7aa7399fc3b2453faceac9686
+          git -C sc-data sparse-checkout set --no-cone /relationship/new_parallels.json /html_text/san/sutta/sf/ /html_text/xct/sutta/up.html /html_text/xct/sutta/d/
+          git -C bilara-data sparse-checkout set --no-cone /root/san/sutta/sf/
+          for repo in sc-data bilara-data; do
+            git -C "$repo" checkout -q --detach FETCH_HEAD
+          done
+      - name: Check document identities and audit MN relations
+        run: |
+          python3 scripts/build-parallel-index.py sc-data parallel-index.json
+          python3 -m unittest discover -s scripts -p test_witness_audit.py
+          python3 scripts/witness_audit.py
       - uses: actions/upload-artifact@v4
         with:
-          name: witness-paths
-          path: '*.paths'
+          name: witness-audit
+          path: witness-audit.json
+          if-no-files-found: error
