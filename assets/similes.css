@@ -17,7 +17,7 @@
 #simile-list[data-view=grid]{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem 1.15rem;align-items:start}
 #simile-list[data-view=grid] .simile-row{display:block;min-width:0;text-align:center;padding:0 0 .85rem;border:0;background:transparent;box-shadow:none}
 #simile-list[data-view=grid] .simile-title{display:flex;flex-direction:column;align-items:center;gap:.55rem;font-weight:500;line-height:1.35;overflow-wrap:anywhere}
-#simile-list[data-view=grid] .simile-illustration{display:block;width:100%;aspect-ratio:3/2;object-fit:contain;mix-blend-mode:multiply;border:0;border-radius:0}
+#simile-list[data-view=grid] .simile-illustration{display:block;width:100%;height:auto;max-height:none;aspect-ratio:3/2;object-fit:contain;mix-blend-mode:multiply;border:0;border-radius:0}
 #simile-list[data-view=grid] .simile-index-ref{display:none}
 @container(max-width:600px){#simile-list[data-view=grid]{grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem .75rem}}
 @container(max-width:245px){#simile-list[data-view=grid]{grid-template-columns:minmax(0,1fr)}}
