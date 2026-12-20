@@ -28,6 +28,8 @@ class Leads(HTMLParser):
             self.skip += 1
         if self.skip:
             return
+        if tag in ('td', 'th', 'br') and self.stack:
+            self.stack[-1][2].append(' ')
         if tag in BLOCK:
             self.stack.append((tag, self.getpos(), [], []))
         if tag == 'a':
