@@ -6,6 +6,7 @@ on:
       - 'scripts/build-corpus-index.py'
       - 'scripts/query-corpus-index.py'
       - 'scripts/export-corpus-vocabulary.py'
+      - 'scripts/audit-corpus-vocabulary.py'
       - 'scripts/corpus-profiles/**'
       - '.github/workflows/corpus-profiles.yml'
   workflow_dispatch:
@@ -23,6 +24,7 @@ jobs:
         run: |
           python3 scripts/export-corpus-vocabulary.py /tmp/corpus.sqlite > vocabulary.tsv
           wc -l vocabulary.tsv
+          python3 scripts/audit-corpus-vocabulary.py vocabulary.tsv
       - name: Run profiles
         run: |
           mkdir -p corpus-results
@@ -44,4 +46,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: corpus-vocabulary-inventory
-          path: vocabulary.tsv
+          path: |
+            vocabulary.tsv
+            vocabulary-coverage.json
+            vocabulary-missing.tsv
