@@ -3,7 +3,7 @@
 // If local files are omitted, retrieve the CC0 Mahāsaṅgīti/Sujato source segments.
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
-import {notes,readerUnits,unitAlignment} from '../pali/study/reading-notes.js';
+import {notes,readerUnits,unitAlignment,selectReadingUnit} from '../pali/study/reading-notes.js';
 import {segments,guidedLines,suttaPaths} from '../pali/study/curriculum.js';
 import {words} from '../assets/pali-db.js';
 const source=suttaPaths('mn19');
@@ -18,7 +18,7 @@ for(const line of guided){
   const original=all.find(l=>l.id===line.id);
   assert.ok(original, key);
   assert.equal(note.pi,pi[key].trim(),key+' Pāli');
-  assert.equal(note.en,en[key].trim(),key+' English');
+  assert.equal(note.en,(en[key]||'').trim(),key+' English');
   assert.deepEqual(note.rows.map(r=>r[0]),words(note.pi),key+' token order');
   assert.equal(note.align.length,note.rows.length,key+' alignment length');
   assert.ok(note.lesson.trim().length>0,key+' sentence lesson');
@@ -32,15 +32,23 @@ for(const line of guided){
   assert.ok(original.tokens.every(t=>t.context.length===1),key+' context applied');
 }
 assert.equal(all.filter(l=>l.lesson).length,guided.length);
+assert.equal(guided.length,all.length);
+assert.equal(guided.filter(l=>l.en).length,120);
+for(const line of guided){
+ const units=readerUnits(line);
+ assert.deepEqual(units.flatMap(t=>t.members||[t]),line.tokens,line.id+' original tokens');
+ assert.equal(units.filter(u=>u.phrase).length,(line.phrases||[]).length,line.id+' all group definitions validated');
+ for(const unit of units.filter(u=>u.phrase))assert.ok(unit.phrase.meaning&&unit.phrase.grammar,line.id+' phrase analysis');
+}
 console.log('MN 19:',guided.length,'guided segments,',guided.reduce((n,l)=>n+l.tokens.length,0),'Pāli token occurrences;',all.filter(l=>l.en).length,'bilingual and',all.length,'Pāli segments.');
 console.log('Next:',sourceIds[noteIds.length]||'complete');
 
 const six=guided.find(l=>l.id==='sc/mn19:6.1');
-const units=readerUnits(six),phrase=units.find(t=>t.phrase);
+const units=readerUnits(six),phrase=units.find(t=>t.text==='tathā tathā');
 assert.equal(phrase.text,'tathā tathā');
 assert.deepEqual(phrase.members.map(t=>t.j),[5,6]);
 assert.deepEqual(units.flatMap(t=>t.members||[t]),six.tokens);
-assert.equal(units.length,six.tokens.length-1);
+assert.equal(units.length,six.tokens.length-six.phrases.reduce((count,p)=>count+p.indices.length-1,0));
 assert.deepEqual(unitAlignment(phrase,six.alignment),[]);
 assert.match(phrase.phrase.translationNote,/without translating/);
 assert.deepEqual(unitAlignment(phrase,{5:[3,4],6:[4,7]}),[3,4,7]);
@@ -50,3 +58,14 @@ assert.ok(readerUnits(alternative).find(t=>t.phrase));
 assert.equal(alternative.phrases[0].translationNote,undefined);
 assert.equal(alternative.alignment,undefined);
 console.log('Reviewed phrase grouping and translation-specific alignment: passed');
+
+let a=selectReadingUnit(null,5,5,'preview');
+assert.equal(a.mode,'phrase');assert.equal(a.clicked,false);
+a=selectReadingUnit(a,5,5,'click');assert.equal(a.mode,'phrase');
+a=selectReadingUnit(a,5,5,'click');assert.equal(a.mode,'word');
+a=selectReadingUnit(a,5,5,'click');assert.equal(a.mode,'phrase');
+a=selectReadingUnit(a,6,5,'click');assert.equal(a.mode,'phrase');
+a=selectReadingUnit(a,6,5,'click');assert.equal(a.mode,'word');
+a=selectReadingUnit(a,7,null,'click');assert.equal(a.mode,'word');
+a=selectReadingUnit(a,5,5,'click');assert.equal(a.mode,'phrase');
+console.log('First activation selects phrase, second selects individual word, third restores phrase: passed');

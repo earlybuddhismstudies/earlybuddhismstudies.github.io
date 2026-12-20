@@ -1,6 +1,6 @@
 import {action,icon,focusMode} from '/assets/pali-shell.js?v=lotus7';
-import {curriculum,suttaPaths,segments,guidedLines,label as grammarLabel} from './curriculum.js?v=mn19-2';
-import {readerUnits,unitAlignment} from './reading-notes.js?v=mn19-2';
+import {curriculum,suttaPaths,segments,guidedLines,label as grammarLabel} from './curriculum.js?v=mn19-3';
+import {readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=mn19-3';
 import {record,historyFor,wordId,grammarId,stage,nextGap} from '/assets/pali-learning.js';
 import {data,openStudy,lookup,verses,norm,words} from '/assets/pali-db.js';
 const $=id=>document.getElementById(id),app=$('app'),source=$('source');
@@ -146,7 +146,7 @@ function studio(){
  for(const [id,title] of [['mn19','MN 19 · '+mn19Title],['an5.57','AN 5.57 · Five reflections']]){
    const ls=guidedLines(id);
    add(btn(title,()=>{custom=ls;state.guided=true;lines=[...db.lines,...dhp,...custom];line=ls[0];state.line=line.id;save();location.hash='read'},'ps-choice'));
-   if(id==='mn19')add(small(ls.length+' of 120 bilingual segments with contextual reading notes · Working edition; the full discourse is available below.'));
+   if(id==='mn19')add(small(ls.filter(l=>l.en).length+' of 120 bilingual segments with contextual reading notes · Pāli colophon included · Working edition.'));
  }
  add(node('h3','Full discourses'),p('Open a discourse by reference or choose a passage already on EBS. You can start here without taking the course.'));
  const form=node('form'),input=node('input'),submit=node('button','Open discourse','primary'),msg=p('');
@@ -179,10 +179,13 @@ const mini=matchMedia('(max-width:980px)');
 const paper=$('paper'),rail=$('rail'),details=$('details'),headline=$('page-title');
 let active=null,closing=false;
 const cut=(s,n)=>s.length>n?s.slice(0,n)+'…':s;
+function clearActiveWords(){
+ document.querySelectorAll('.ps-word.active').forEach(b=>{b.classList.remove('active');b.setAttribute('aria-pressed','false')});
+}
 function closeAnalysis(returnFocus=false){
  document.body.classList.remove('ps-selected');
  if(active){
-  active.classList.remove('active');active.setAttribute('aria-pressed','false');
+  clearActiveWords();
   if(returnFocus){closing=true;active.focus({preventScroll:true});closing=false}
  }
  active=null;
@@ -413,19 +416,39 @@ function reader(){
   const s=node('span',m[0]);spans.push(s);en.append(line.en.slice(end,m.index),s);end=m.index+m[0].length
  }
  en.append(line.en.slice(end));end=0;
- const buttons=[];
- for(const t of readerUnits(line)){
-  const statuses=(t.members||[t]).map(status),wordStatus=statuses.every(s=>s===statuses[0])?statuses[0]:'new';
-  const b=btn(t.text,()=>show(),'ps-word '+wordStatus);
-  b.setAttribute('aria-label',t.text+(t.phrase?' · expression':' · '+wordStatus));b.setAttribute('aria-pressed','false');b.setAttribute('aria-controls','rail');
-  function show(visit=true){
+ const buttons=[],byIndex=new Map(),groups=new Map();
+ let selection=null;
+ for(const unit of readerUnits(line))if(unit.phrase)for(const member of unit.members)groups.set(member.j,unit);
+ for(const t of line.tokens){
+  const group=groups.get(t.j),wordStatus=status(t);
+  const b=btn(t.text,()=>show('click'),'ps-word '+wordStatus);
+  b.setAttribute('aria-label',t.text+(group?' · part of '+group.text:' · '+wordStatus));
+  b.setAttribute('aria-pressed','false');b.setAttribute('aria-controls','rail');
+  byIndex.set(t.j,b);
+  function show(kind='preview'){
    if(closing)return;
-   if(active===b&&visit){if(!t.phrase)log(db.rank(t)?wordId(db.rank(t)):'surface:'+norm(t.text),'seen',line.ref);return}
-   if(active){active.classList.remove('active');active.setAttribute('aria-pressed','false')}
-   active=b;b.classList.add('active');b.setAttribute('aria-pressed','true');
-   const map=line.alignment||alignment[line.id],indices=unitAlignment(t,map);
+   if(!active)selection=null;
+   const next=selectReadingUnit(selection,t.j,group?.j??null,kind);
+   // Moving within an already selected expression must not turn a hover into a click.
+   if(next===selection&&active)return;
+   selection=next;
+   const unit=next.mode==='phrase'?group:t;
+   clearActiveWords();active=b;
+   for(const member of unit.members||[unit]){
+    const el=byIndex.get(member.j);el?.classList.add('active');el?.setAttribute('aria-pressed','true');
+   }
+   const map=line.alignment||alignment[line.id],indices=unitAlignment(unit,map);
    spans.forEach((s,i)=>s.classList.toggle('matched',indices.includes(i)));
-   document.body.classList.add('ps-selected');if(t.phrase)phraseAnalysis(t,indices,visit);else analysis(t,indices,visit);
+   document.body.classList.add('ps-selected');
+   if(unit.phrase){
+    phraseAnalysis(unit,indices,kind==='click');
+    details.insertBefore(small('Click or tap the same word again to switch between the expression and the individual word.'),details.lastElementChild);
+    const toggle=btn('Study '+t.text+' alone',()=>show('individual'),'ps-text');
+    details.insertBefore(toggle,details.lastElementChild);
+   }else{
+    analysis(t,indices,kind==='click');
+    if(group)details.insertBefore(btn('Show expression: '+group.text,()=>show('phrase'),'ps-text'),details.lastElementChild);
+   }
    if(mini.matches&&b.getBoundingClientRect().bottom>rail.getBoundingClientRect().top-10){
     window.scrollBy(0,b.getBoundingClientRect().bottom-rail.getBoundingClientRect().top+24)
    }
@@ -464,9 +487,9 @@ function reader(){
  else note.append(a('Build this sentence →','#build'));
  add(note);
  const term=norm(params.get('term')||'');
- const target=buttons.find(([t])=>norm(t.text)===term||t.members?.some(m=>norm(m.text)===term));
- if(target)target[1](false);
- else if(!mini.matches&&buttons.length)(buttons.find(([t])=>t.context?.[0]?.tag?.startsWith('pr '))||buttons[0])[1](false);
+ const target=buttons.find(([t])=>norm(t.text)===term||norm(groups.get(t.j)?.text||'')===term);
+ if(target)target[1]('preview');
+ else if(!mini.matches&&buttons.length)(buttons.find(([t])=>t.context?.[0]?.tag?.startsWith('pr '))||buttons[0])[1]('preview');
 }
 function vocabulary(){
  const form=node('form'),input=node('input'),box=node('aside');
