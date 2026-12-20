@@ -4,6 +4,8 @@ Does not infer individual sutra boundaries; source-level staging only.
 import pathlib,sys,json,hashlib,subprocess
 root=pathlib.Path(sys.argv[1]);out=pathlib.Path(sys.argv[2]);out.mkdir(exist_ok=True)
 sources={'ma':'T/T01/T01n0026.xml','sa':'T/T02/T02n0099.xml','sa-2':'T/T02/T02n0100.xml','ea':'T/T02/T02n0125.xml'}
+if (root/'T/T02/T02n0101.xml').is_file():
+ sources['sa-3']='T/T02/T02n0101.xml'
 records=[]
 for collection,path in sources.items():
  f=root/path
