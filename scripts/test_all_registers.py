@@ -15,15 +15,15 @@ class Coverage(unittest.TestCase):
         self.assertEqual(r['secondary_only'], ['mn5:1.2'])
 
     def test_duplicates(self):
-        r = assess({}, set(), ['mn1','mn1'], [], [('a','A-01'),('b','A-01')])
-        self.assertEqual(r['repeated_record_ids'], {'A-01':['a','b']})
+        r = assess({}, set(), ['mn1','mn1'], [], [('a','A-01','same'),('b','A-01','same')])
+        self.assertEqual(r['identical_copies'], {'A-01':['a','b']})
         self.assertEqual(r['repeated_register_targets'], {'mn1':2})
 
     def test_boundaries(self):
         raw = '<article id="SAN-R001"><section id="occurrence-register"><section></section><a href="https://suttacentral.net/mn1">A</a></section><a href="https://suttacentral.net/mn2">B</a></article>'
         p = Register(raw)
         self.assertEqual(p.rows, ['mn1'])
-        self.assertEqual(p.records, ['SAN-R001'])
+        self.assertEqual([k for k,_ in p.records], ['SAN-R001'])
 
     def test_repeated_word_and_heading(self):
         db = sqlite3.connect(':memory:')
@@ -33,3 +33,12 @@ class Coverage(unittest.TestCase):
         hits,_ = scan(db, {'sati': {'sati'}}, {'sati': ('sati',)})
         self.assertEqual(hits['sati'], {'mn1:1.1':{'sati'}, 'mn2:2.1':{'sati'}})
         db.close()
+
+    def test_conflicting_links_and_duplicate_on_one_page(self):
+        def article(href):
+            return Register('\n<article id="B-01"><a href="'+href+'">MN</a></article>').records[0]
+        a, b = article('mn1'), article('mn2')
+        for path, other in [('a', a), ('b', b)]:
+            r = assess({}, set(), [], [], [('a', *a), (path, *other)])
+            self.assertIn('B-01', r['conflicting_records'])
+            self.assertFalse(r['identical_copies'])

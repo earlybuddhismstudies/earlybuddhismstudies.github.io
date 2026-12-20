@@ -1,6 +1,7 @@
 """Read-only lexical coverage screen across the current EBS concept directory."""
 from collections import Counter, defaultdict
 from html.parser import HTMLParser
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -21,6 +22,9 @@ class Register(HTMLParser):
         self.sections = []
         self.rows = []
         self.records = []
+        self.stack = []
+        self.raw = raw
+        self.offsets = [0] + [n.end() for n in re.finditer(r'\n', raw)]
         self.feed(raw)
         self.close()
 
@@ -29,8 +33,9 @@ class Register(HTMLParser):
         ident = a.get('id') or ''
         if tag == 'section':
             self.sections.append(ident)
-        if tag == 'article' and RECORD.fullmatch(ident):
-            self.records.append(ident)
+        if tag == 'article':
+            line, col = self.getpos()
+            self.stack.append((ident, self.offsets[line-1] + col))
         if tag == 'a' and 'occurrence-register' in self.sections:
             url = urlsplit(a.get('href') or '')
             if url.hostname == 'suttacentral.net':
@@ -39,6 +44,12 @@ class Register(HTMLParser):
                     self.rows.append(uid)
 
     def handle_endtag(self, tag):
+        if tag == 'article' and self.stack:
+            ident, start = self.stack.pop()
+            if RECORD.fullmatch(ident):
+                line, col = self.getpos()
+                body = self.raw[start:self.offsets[line-1]+col]
+                self.records.append((ident, hashlib.sha256(body.encode()).hexdigest()))
         if tag == 'section' and self.sections:
             self.sections.pop()
 
@@ -85,8 +96,18 @@ def assess(hits, secondary, rows, links, records):
     cited, exact = citations(links)
     entries = Counter(rows)
     groups = defaultdict(list)
-    for path, key in records:
-        groups[key].append(path)
+    for path, key, fingerprint in records:
+        groups[key].append((path, fingerprint))
+    identical = {}
+    differences = {}
+    for key, group in groups.items():
+        if len(group) < 2:
+            continue
+        paths = [p for p, _ in group]
+        if len(set(paths)) == len(paths) and len({digest for _,digest in group}) == 1:
+            identical[key] = paths
+        else:
+            differences[key] = paths
     return dict(candidate_segments={r: sorted(words) for r,words in sorted(hits.items())},
                 candidate_uids=len(candidates),
                 by_collection=dict(sorted(Counter(re.match('[a-z]+', u)[0] for u in candidates).items())),
@@ -97,7 +118,7 @@ def assess(hits, secondary, rows, links, records):
                 exact_segment_links=sorted(set(hits) & exact),
                 repeated_register_targets={u:n for u,n in entries.items() if n>1},
                 record_ids=len(groups),
-                repeated_record_ids={k:v for k,v in groups.items() if len(v)>1})
+                identical_copies=identical, conflicting_records=differences)
 
 
 def audit(db, sources):
@@ -114,7 +135,7 @@ def audit(db, sources):
     results = {}
     lines = ['## Pāli candidate coverage', '',
              'Counts are screening leads. Direct links do not establish editorial review.',
-             '', '| Concept | Candidate IDs | Register | Elsewhere | No direct link | Repeated article IDs |',
+             '', '| Concept | Candidate IDs | Register | Elsewhere | No direct link | Identical copies (IDs) | Check article IDs |',
              '|---|---:|---:|---:|---:|---:|']
     for slug in sorted(cards):
         folder = 'study/' + slug + '/'
@@ -122,7 +143,7 @@ def audit(db, sources):
         records, rows = [], []
         for path in pages:
             page = Register((ROOT/path).read_text())
-            records.extend((path, key) for key in page.records)
+            records.extend((path, key, digest) for key, digest in page.records)
             if path == folder+'index.html':
                 rows = page.rows
         r = assess(hits[slug], extra[slug], rows, [sources['pages'][p] for p in pages], records)
@@ -132,7 +153,7 @@ def audit(db, sources):
         partition = [len(r[k]) for k in ('register_matches','cited_elsewhere','no_direct_citation')]
         if sum(partition) != r['candidate_uids']:
             raise ValueError(slug)
-        lines.append('| '+' | '.join(map(str,[slug, r['candidate_uids'], *partition, len(r['repeated_record_ids'])]))+' |')
+        lines.append('| '+' | '.join(map(str,[slug, r['candidate_uids'], *partition, len(r['identical_copies']), len(r['conflicting_records'])]))+' |')
     report = dict(revision=os.getenv('GITHUB_SHA'), corpus=meta, concepts=results,
                   scope='Candidate screen only. Headings excluded. Secondary forms separate. No claim of semantic completeness.')
     Path('all-registers.json').write_text(json.dumps(report, ensure_ascii=False, sort_keys=True)+'\n')
@@ -140,8 +161,11 @@ def audit(db, sources):
         with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as out:
             out.write('\n'.join(lines)+'\n')
     print('All concepts', len(results), 'no token hits', [k for k,r in results.items() if not r['candidate_uids']])
-    print('Repeated IDs', {k: len(r['repeated_record_ids']) for k,r in results.items() if r['repeated_record_ids']})
+    print('Identical IDs', sum(len(r['identical_copies']) for r in results.values()))
+    print('Check IDs', {k: list(r['conflicting_records']) for k,r in results.items() if r['conflicting_records']})
     print('Repeated targets', {k: len(r['repeated_register_targets']) for k,r in results.items() if r['repeated_register_targets']})
+    if any(not r['candidate_segments'] and not r['secondary_only'] for r in results.values()):
+        raise ValueError('No candidate evidence. Check title, aliases and search scope before relying on coverage.')
     if not results or not any(hits.values()):
         raise ValueError('Empty directory or lexical index')
 
