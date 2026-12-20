@@ -1,0 +1,32 @@
+name: Pali pericope pilot
+on:
+  push:
+    paths:
+      - 'scripts/pali_pericopes.py'
+      - 'scripts/test_pali_pericopes.py'
+      - 'scripts/build-corpus-index.py'
+      - 'pali/inflections/data/words-*.json'
+      - '.github/workflows/pali-pericopes.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/test_pali_pericopes.py
+      - name: Build EBS corpus from pinned Bilara
+        run: |
+          git init -q /tmp/bilara
+          git -C /tmp/bilara remote add origin https://github.com/suttacentral/bilara-data.git
+          git -C /tmp/bilara fetch --depth 1 --filter=blob:none origin f77b67d6433076bbde3649d0a7c733ca8ed5b49c
+          git -C /tmp/bilara sparse-checkout set root/pli/ms/sutta
+          git -C /tmp/bilara checkout -q --detach FETCH_HEAD
+          python3 scripts/build-corpus-index.py /tmp/bilara /tmp/corpus.sqlite
+      - run: python3 scripts/pali_pericopes.py /tmp/corpus.sqlite mn118-pali.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mn118-pali-candidates
+          path: mn118-pali.json
