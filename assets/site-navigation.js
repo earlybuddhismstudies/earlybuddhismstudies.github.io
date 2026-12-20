@@ -83,3 +83,6 @@ if (/^\/study\/[a-z0-9-]+\/(?:index\.html)?$/.test(location.pathname) && documen
 
 // The two entry points share one browser module instance.
 import('/assets/path-references.js?v=site1').catch(console.warn);
+
+// Site-wide community contribution panel, shared across the shell and legacy readers.
+import('/assets/research-feedback.mjs?v=1').catch(console.warn);

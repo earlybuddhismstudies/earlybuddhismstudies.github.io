@@ -1,0 +1,20 @@
+/* Scoped to the shared research feedback launcher and native dialog. */
+#ebs-feedback{font-family:Georgia,"Times New Roman",serif;color:#44382e}
+#ebs-feedback-launch{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:9000;display:flex;align-items:center;gap:.45rem;background:#fffdf8;color:#655747;border:1px solid #c8bca9;border-radius:999px;padding:.62rem .85rem;font:inherit;font-size:.86rem;box-shadow:0 2px 9px #43372520;cursor:pointer}
+#ebs-feedback-launch span:first-child{font-size:1.15rem;line-height:1}
+#ebs-feedback-dialog{box-sizing:border-box;width:min(410px,calc(100vw - 1.5rem));max-height:calc(100dvh - 2rem);margin:auto 1rem 1rem auto;padding:1.2rem;background:#fffdf8;color:#44382e;border:1px solid #c8bca9;border-radius:.9rem;box-shadow:0 12px 40px #33271930;overflow:auto;font:inherit;line-height:1.45}
+#ebs-feedback-dialog::backdrop{background:#33271925}
+#ebs-feedback-dialog form{display:grid;gap:.75rem;margin:0}
+#ebs-feedback-dialog .ef-header{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+#ebs-feedback-dialog h2{font:600 1.22rem Georgia,serif;margin:0;color:inherit}
+#ebs-feedback-dialog p{margin:0;font-size:.9rem}
+#ebs-feedback-dialog label{display:grid;gap:.25rem;font-size:.88rem;font-weight:600}
+#ebs-feedback-dialog textarea,#ebs-feedback-dialog select{box-sizing:border-box;width:100%;padding:.55rem;border:1px solid #c8bca9;border-radius:.35rem;background:#fff;color:#44382e;font:400 .94rem/1.35 system-ui,sans-serif}
+#ebs-feedback-dialog textarea{resize:vertical}
+#ebs-feedback-dialog .ef-context{display:grid;gap:.4rem;padding:.65rem;background:#f5f1e8;border-radius:.35rem;font-size:.82rem;overflow-wrap:anywhere}
+#ebs-feedback-dialog .ef-note{font-size:.78rem;color:#6b5c4c}
+#ebs-feedback-dialog .ef-close{border:0;background:transparent;color:inherit;font:inherit;font-size:1.5rem;cursor:pointer;padding:.2rem .5rem}
+#ebs-feedback-dialog .ef-submit{background:#75634d;color:white;border:1px solid #75634d;border-radius:.45rem;padding:.65rem;font:600 .9rem system-ui,sans-serif;cursor:pointer}
+#ebs-feedback-dialog #ef-status:empty{display:none}
+#ebs-feedback-dialog :focus-visible,#ebs-feedback-launch:focus-visible{outline:2px solid #886d43;outline-offset:3px}
+@media(max-width:600px){#ebs-feedback-dialog{margin:auto;max-height:calc(100dvh - 1.5rem)}#ebs-feedback-launch{right:.65rem;bottom:max(.65rem,env(safe-area-inset-bottom));padding:.55rem .7rem}}

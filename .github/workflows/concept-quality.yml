@@ -26,6 +26,9 @@ on:
       - '.github/workflows/concept-quality.yml'
       - 'assets/concept-phrase-reader.js'
       - 'assets/site-navigation.js'
+      - 'assets/research-feedback.mjs'
+      - 'assets/research-feedback.css'
+      - 'scripts/test_research_feedback.mjs'
       - 'assets/concepts-v2.js'
       - 'concepts-archive.html'
 permissions:
@@ -36,6 +39,7 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
+      - run: node --test scripts/test_research_feedback.mjs
       - run: python3 -m unittest discover -s scripts -p test_concept_quality.py
       - run: python3 scripts/check_concept_quality.py
       - run: python3 -m unittest discover -s scripts -p test_concept_parallels.py
