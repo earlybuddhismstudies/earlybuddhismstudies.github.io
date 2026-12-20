@@ -1,4 +1,5 @@
-"""Validate study pages using only the Python standard library."""
+"""Validate study pages and illustrations. Install Pillow with WebP support."""
+from PIL import Image
 from html.parser import HTMLParser
 from pathlib import Path
 import hashlib
@@ -83,6 +84,29 @@ class Study(HTMLParser):
             yield "Study navigation must link to the seven headings in order"
 
 
+def illustration_errors(path):
+    try:
+        with Image.open(path, formats=["WEBP"]) as img:
+            if img.size != (540, 360):
+                yield f"expected 540 × 360 WebP, got {img.width} × {img.height}"
+            # White is neutral under multiply. Composite alpha before testing
+            # so the hidden RGB values of transparent pixels do not matter.
+            paper = Image.new("RGBA", img.size, "white")
+            paper.alpha_composite(img.convert("RGBA"))
+            w, h = img.size
+            for edge, box in {
+                "top": (0, 0, w, 4), "bottom": (0, h-4, w, h),
+                "left": (0, 0, 4, h), "right": (w-4, 0, w, h)
+            }.items():
+                band = paper.crop(box).convert("RGB")
+                # Allow a few compression artefacts or isolated pen strokes.
+                if any(sum(channel.histogram()[:250]) > .02 * band.width * band.height
+                       for channel in band.split()):
+                    yield f"{edge} edge needs a transparent or neutral white margin"
+    except (OSError, ValueError, Image.DecompressionBombError) as exc:
+        yield f"cannot decode WebP: {exc}"
+
+
 def main():
     directory = ROOT / "texts"
     entries = Study(directory / "sutta-studies.html").entries
@@ -123,6 +147,8 @@ def main():
             if (len(data) < 30 or data[:4] != b"RIFF" or data[8:12] != b"WEBP"
                     or int.from_bytes(data[4:8], "little") + 8 != len(data)):
                 errors.append(f"{path.name} — invalid or truncated WebP illustration")
+            else:
+                errors.extend(f"{path.name} — {msg}" for msg in illustration_errors(image))
             digest = hashlib.sha256(data).digest()
             if digest in seen_images:
                 errors.append(f"{path.name} — same illustration as {seen_images[digest]}")

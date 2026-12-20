@@ -17,7 +17,7 @@ function make(tag,cls,txt){
 }
 function link(url,title){const a=make('a','',title);a.href=url;return a}
 function artwork(name){
- const img=make('img','wl-art');img.alt='';img.src='/assets/lotus/'+name+'.webp'+(name.startsWith('suttas/')?'?v=open-2':'');return img
+ const img=make('img','wl-art');img.alt='';img.src='/assets/lotus/'+name+'.webp'+(name.startsWith('suttas/')?'?v=open-3':'');return img
 }
 function group(parent,title,...items){
  const section=make('div','wl-group');section.append(make('div','ps-label',title),...items);parent.append(section);
@@ -100,7 +100,7 @@ function homeQuote(){
 }
 // Individual Sutta Studies. Other text pages retain the grove.
 const suttaArt = new Map([
- ['mn86', 'Aṅgulimāla kneels before the Buddha with his weapons abandoned on the forest path'],
+ ['mn86', 'Aṅgulimāla kneels before the Buddha beside his discarded sword, bow and arrows'],
  ['sn55.21', 'Oil rising through water as the fragments of a broken clay jar sink'],
  ['an10.2', 'A boat and a distant shore symbolize the crossing'],
  ['an3.87', 'Three steps and an open gate symbolize the three trainings'],
