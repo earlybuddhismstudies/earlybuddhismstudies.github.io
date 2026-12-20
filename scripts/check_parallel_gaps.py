@@ -37,13 +37,24 @@ def citations(body, links):
 class References(Leads):
     def __init__(self, raw):
         self.refs = defaultdict(set)
+        self.article_depth = 0
+        self.label = None
         super().__init__(raw)
 
     def handle_starttag(self, tag, attrs):
         super().handle_starttag(tag, attrs)
+        if not self.skip and tag == 'article':
+            self.article_depth += 1
+        if not self.skip and self.article_depth and tag in ('small', 'h2') and not self.stack:
+            self.label = (tag, self.getpos(), [])
         if not self.skip and tag == 'a':
             pos = self.stack[-1][1] if self.stack else self.getpos()
             self.record(pos, '', [dict(attrs).get('href') or ''])
+
+    def handle_data(self, data):
+        if not self.skip and self.label:
+            self.label[2].append(data)
+        super().handle_data(data)
 
     def record(self, pos, body, links):
         for uid in citations(body, links):
@@ -51,6 +62,12 @@ class References(Leads):
                 self.refs[uid].add(pos)
 
     def handle_endtag(self, tag):
+        if not self.skip and self.label and self.label[0] == tag:
+            self.record(self.label[1], ''.join(self.label[2]), [])
+            self.label = None
+        if not self.skip and tag == 'article':
+            self.article_depth = max(0, self.article_depth-1)
+            self.label = None
         if not self.skip and self.stack and self.stack[-1][0] == tag:
             _, pos, parts, _ = self.stack[-1]
             self.record(pos, ''.join(parts), [])

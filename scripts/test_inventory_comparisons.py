@@ -39,3 +39,7 @@ class Inventory(unittest.TestCase):
                  ['ma210','mentions','mn44'], ['mn43','resembling','mn44']]
         self.assertEqual(resembling({'excluded':edges}, []), {('mn43','ma211'):edges[:2]})
         self.assertFalse(resembling({'excluded':edges}, [dict(base='mn43',witness='ma211')]))
+
+    def test_unverified_original(self):
+        html = self.note.replace('Both', 'Chinese original not independently collated. Both')
+        self.assertEqual(self.screen(html)[0]['signal'], 'caution')

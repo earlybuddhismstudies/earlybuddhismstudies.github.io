@@ -15,7 +15,7 @@ AGAMA = re.compile(r'(?:ma|sa|ea|da)\d+(?:\.\d+)?[a-z]?')
 CUE = re.compile(r'\b(?:both|whereas|unlike|parallel|versions?|agreement|agree[s]?|'
                  r'differ(?:s|ence|ent)?|omit[s]?|add[s]?|instead|contrast|corresponds?|'
                  r'retains?|shares?|preserves?|reads?|compares?|comparison)\b', re.I)
-CAUTION = re.compile(r'\b(?:pending|unchecked|unverified|unreviewed|not yet|not checked|'
+CAUTION = re.compile(r'\b(?:pending|unchecked|unverified|unreviewed|not yet|not checked|paraphrase only|not independently (?:verified|collated|checked)|'
                      r'not compared|requires? (?:review|verification)|remain[s]? to be)\b', re.I)
 
 

@@ -38,3 +38,7 @@ class Gaps(unittest.TestCase):
         self.assertEqual(r['pairs'][0]['scopes'], ['section'])
         self.assertEqual(r['other_for_review'][0]['witness'], 't1537.15')
         self.assertEqual(self.row('<p>MN 78</p>')['pairs'][0]['scopes'], ['section','unanchored'])
+
+    def test_article_labels(self):
+        html = '<nav><small>MN 1</small></nav><article><small>NIB-352 · SĀ 40 / SN22.53</small><h2>MĀ 210 and MN 44</h2></article><h2>DN 1</h2>'
+        self.assertEqual(set(References(html).refs), {'sa40','sn22.53','ma210','mn44'})
