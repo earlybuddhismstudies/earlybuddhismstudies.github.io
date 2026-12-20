@@ -1,0 +1,28 @@
+name: Sukha corpus review
+on:
+  push:
+    branches: [research/sukha-corpus]
+permissions:
+  contents: read
+jobs:
+  corpus:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          git init -q bilara
+          git -C bilara remote add origin https://github.com/suttacentral/bilara-data.git
+          git -C bilara fetch --depth 1 --filter=blob:none origin f77b67d6433076bbde3649d0a7c733ca8ed5b49c
+          git -C bilara sparse-checkout set root/pli/ms/sutta
+          git -C bilara checkout -q --detach FETCH_HEAD
+          python3 scripts/build-corpus-index.py bilara corpus.sqlite
+          python3 - <<'PY'
+          import sqlite3,json,base64,zlib
+          db=sqlite3.connect('corpus.sqlite')
+          rows=db.execute("select ref,heading,original from segments where scope='core' and normalized like '%sukh%' order by id").fetchall()
+          for n in range(0,len(rows),80):print('SKDATA',base64.b64encode(zlib.compress(json.dumps(rows[n:n+80],ensure_ascii=False).encode())).decode())
+          print('COUNT',len(rows))
+          PY
