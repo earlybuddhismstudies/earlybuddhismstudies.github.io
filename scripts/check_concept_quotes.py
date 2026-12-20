@@ -1,4 +1,4 @@
-"""Compare explicitly marked single-segment quotations. Export locations, never source text."""
+"""Compare explicitly marked quotations and explicit ranges. Export locations, never source text."""
 from collections import Counter
 import html
 import json
@@ -11,7 +11,7 @@ from urllib.parse import unquote, urlsplit
 
 from check_concept_quality import ROOT
 
-REF = re.compile(r'\b((?:dn|mn|sn|an|dhp|snp|kp|iti|ud|thag|thig)\s*\d[\d.-]*:\d[\d.]*[a-z]?)\b', re.I)
+REF = re.compile(r'\b((?:dn|mn|sn|an|dhp|snp|kp|iti|ud|thag|thig)\s*\d[\d.-]*:\d[\d.-]*[a-z]?)\b', re.I)
 PARA = re.compile(r'<p\b[^>]*\bclass=["\']pali["\'][^>]*>(.*?)</p>', re.S | re.I)
 LINK = re.compile(r'<a\b[^>]*\bhref=["\']([^"\']+)["\'][^>]*>(.*?)</a>', re.S | re.I)
 FIG = re.compile(r'<figure\b[^>]*>(.*?)</figure>', re.S | re.I)
@@ -47,7 +47,10 @@ def compare(text, source):
 def label(s):
     matches = REF.findall(plain(s))
     if len(matches) == 1:
-        return re.sub(r'\s+', '', matches[0].lower())
+        ref = re.sub(r'\s+', '', matches[0].lower())
+        tail = plain(s).split(matches[0], 1)[1]
+        span = re.match(r'–(\d+(?:\.\d+)*)(?:–\1)?(?![\d.–])', tail)
+        return ref + '–' + span[1] if span else ref
 
 
 def linked(s):
@@ -63,6 +66,23 @@ def linked(s):
     return None, None
 
 
+def source_text(db, ref):
+    start, _, end = ref.partition('–')
+    uid, anchor = start.split(':')
+    if not end:
+        row = db.execute("SELECT original FROM segments WHERE ref=? AND scope='core'", (ref,)).fetchone()
+        return row[0] if row else None
+    if '.' in anchor and '.' not in end:
+        end = anchor.rsplit('.', 1)[0] + '.' + end
+    stop = uid + ':' + end
+    rows = db.execute("""SELECT ref,original FROM segments WHERE scope='core'
+        AND id BETWEEN (SELECT id FROM segments WHERE ref=?) AND (SELECT id FROM segments WHERE ref=?)
+        ORDER BY id LIMIT 301""", (start, stop)).fetchall()
+    if not rows or rows[-1][0] != stop or any(not r.startswith(uid + ':') for r, _ in rows):
+        return None
+    return ' '.join(s.strip() for _, s in rows)
+
+
 def quotations(page):
     for m in PARA.finditer(page):
         body = m[1]
@@ -70,7 +90,7 @@ def quotations(page):
         after = page[m.end():m.end()+3000]
         inline = re.match(r'\s*<small>([^<]+)</small>', body)
         preceding = re.search(r'<(label|summary)>([^<]*(?:<a\b[^>]*>[^<]*</a>[^<]*)?)</\1>\s*$', before)
-        following = re.match(r'\s*(?:<label>[^<]*</label>\s*)?<p>[^<]*</p>\s*(?:<small>|<p>)?\s*(<a\b[^>]*>[^<]*</a>)', after)
+        following = re.match(r'\s*(?:<label>[^<]*</label>\s*)?<p>[^<]*</p>\s*(?:<small>|<p>)?\s*(<a\b[^>]*>[^<]*</a>)\s*</(?:small|p)>', after)
         ref = shown = None
         if inline:
             ref = label(inline[1])
@@ -83,13 +103,18 @@ def quotations(page):
             if following:
                 dest, visible = linked(following[1])
                 if dest and (ref or '<small>' in following[0]):
-                    shown = ref if ref and ref != dest else visible
-                    ref = dest
+                    if ref and ref.split('–')[0] != dest:
+                        shown = dest
+                    else:
+                        shown = visible
+                        ref = ref or dest
         yield m.start(), ref, shown, plain(body)
     for m in FIG.finditer(page):
         blocks = re.findall(r'<blockquote\b[^>]*lang=["\']pi["\'][^>]*>(.*?)</blockquote>', m[1], re.S)
         if len(blocks) == 1 and not PARA.search(blocks[0]):
             ref, shown = linked(m[1])
+            if ref and shown and shown.startswith(ref + '–'):
+                ref = shown
             yield m.start(), ref, shown, plain(blocks[0])
 
 
@@ -102,10 +127,12 @@ def audit(db, inventory):
     for path in sorted(inventory['pages']):
         page = (ROOT / path).read_text(encoding='utf-8')
         for offset, ref, shown, text in quotations(page):
-            source = db.execute("SELECT original FROM segments WHERE ref=? AND scope='core'", (ref,)).fetchone() if ref else None
-            status = compare(text, source[0] if source else None) if ref else 'unpaired'
+            source = source_text(db, ref) if ref else None
+            status = compare(text, source) if ref else 'unpaired'
+            if status == 'missing-source' and '–' in ref:
+                status = 'range-review'
             row = dict(path=path, offset=offset, ref=ref, status=status)
-            if shown and shown != ref:
+            if shown and shown != ref and shown.split('–')[0] != ref.split('–')[0] and not ref.startswith(shown + '.'):
                 row['label_conflict'] = shown
             totals[status] += 1
             rows.append(row)

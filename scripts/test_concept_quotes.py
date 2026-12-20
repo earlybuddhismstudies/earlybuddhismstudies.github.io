@@ -1,5 +1,6 @@
 import unittest
-from check_concept_quotes import compare, quotations
+from check_concept_quotes import compare, quotations, source_text, label
+import sqlite3
 
 
 class Quotes(unittest.TestCase):
@@ -30,3 +31,19 @@ class Quotes(unittest.TestCase):
     def test_figure(self):
         page = '<figure><blockquote lang="pi"><p>a</p></blockquote><a href="https://suttacentral.net/mn1/pli/ms#1.1">MN 1</a></figure>'
         self.assertEqual(list(quotations(page))[0][1], 'mn1:1.1')
+
+    def test_grouped_and_ranges(self):
+        self.assertEqual(label('mn152:11-15.3'), 'mn152:11-15.3')
+        self.assertEqual(label('AN5.159:1.1–1.6–1.6'), 'an5.159:1.1–1.6')
+        db = sqlite3.connect(':memory:')
+        db.execute('create table segments(id integer primary key, ref text, original text, scope text)')
+        db.executemany("insert into segments(ref, original, scope) values (?, ?, 'core')",
+                       [('mn1:1.1', 'A '), ('mn1:1.2', 'B'), ('mn1:1.3', 'C')])
+        self.assertEqual(source_text(db, 'mn1:1.1–3'), 'A B C')
+        self.assertIsNone(source_text(db, 'mn1:1.3–1.1'))
+        self.assertIsNone(source_text(db, 'mn1:1.1–1.4'))
+        db.close()
+
+    def test_multiple_links(self):
+        page = '<label>PĀLI · mn2:1.1</label><p class="pali">a</p><p>b</p><p><a href="https://suttacentral.net/mn1#1.1">MN1</a> · <a href="https://suttacentral.net/mn2#1.1">MN2</a></p>'
+        self.assertEqual(list(quotations(page))[0][1:3], ('mn2:1.1', None))
