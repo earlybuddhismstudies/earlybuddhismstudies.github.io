@@ -6,6 +6,8 @@ on:
       - 'study/**'
       - 'concepts.html'
       - 'scripts/*concept_quality.py'
+      - 'scripts/*concept_sources.py'
+      - 'scripts/build-corpus-index.py'
       - '.github/workflows/concept-quality.yml'
       - 'assets/concept-phrase-reader.js'
       - 'assets/site-navigation.js'
@@ -27,3 +29,23 @@ jobs:
           name: concept-quality
           path: concept-quality.json
           if-no-files-found: warn
+  sources:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover -s scripts -p test_concept_sources.py
+      - name: Build shared Pali index from pinned Bilara
+        run: |
+          git init -q bilara
+          git -C bilara remote add origin https://github.com/suttacentral/bilara-data.git
+          git -C bilara fetch --depth 1 --filter=blob:none origin f77b67d6433076bbde3649d0a7c733ca8ed5b49c
+          git -C bilara sparse-checkout set root/pli/ms/sutta
+          git -C bilara checkout -q --detach FETCH_HEAD
+          python3 scripts/build-corpus-index.py bilara corpus.sqlite
+      - run: python3 scripts/check_concept_sources.py corpus.sqlite
+      - uses: actions/upload-artifact@v4
+        with:
+          name: concept-sources
+          path: concept-sources.json
+          if-no-files-found: error
