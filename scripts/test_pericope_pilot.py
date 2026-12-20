@@ -1,6 +1,6 @@
 import unittest
 from cbeta_pilot import ET,reading
-from pericope_pilot import compare
+from pericope_pilot import compare,audit
 
 
 class TestPilot(unittest.TestCase):
@@ -28,6 +28,18 @@ class TestPilot(unittest.TestCase):
     def test_tei(self):
         node=ET.fromstring('<p>abc<note>hidden</note>def<lb/>ghi<g ref="#x"/>jkl</p>')
         self.assertEqual(reading(node),'abcdefghi\ufffcjkl')
+
+    def test_layout(self):
+        docs = {'a':[('p','abcdef，ghijkl')],'b':[('q','abc，defghijkl')]}
+        exact,_ = compare(docs)
+        check, = audit(docs,exact).values()
+        self.assertTrue(check['punctuation_differs'])
+        self.assertEqual(check['punctuation_offsets'],[[6],[3]])
+        docs['b'] = [('q','abcdef，ghijkl')]
+        self.assertFalse(next(iter(audit(docs,exact).values()))['punctuation_differs'])
+        docs['b'] = [('q','abcdef，ghijkZ')]
+        with self.assertRaises(ValueError):
+            audit(docs,exact)
 
     def test_short(self):
         self.assertEqual(self.pair('abcdefghijk','abcdefghijk'),({},[]))
