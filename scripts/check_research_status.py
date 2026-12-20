@@ -35,7 +35,7 @@ def stage(record, page):
     witness = record['witness']
     edition = EDITIONS[re.match('[a-z]+', witness)[0]]
     require(re.fullmatch('[a-f0-9]{40}', sources['bilara']) and
-            re.fullmatch(r'https://suttacentral\.net/'+re.escape(uid)+r'/pli/ms#\d+(?:\.\d+)+',
+            re.fullmatch(r'https://suttacentral\.net/'+re.escape(uid)+r'/pli/ms#\d+(?:-\d+)?(?:\.\d+)+',
                          sources['pali']), 'Check Pāli identifier or revision')
     chinese = sources['chinese']
     require(isinstance(chinese, list) and chinese and all(re.fullmatch(
