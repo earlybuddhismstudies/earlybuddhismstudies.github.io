@@ -31,6 +31,8 @@ export function issueLink({category,message,path,title,selection,receipt}){
   return url;
 }
 function mount(){
+  const existing=document.getElementById('ebs-feedback');
+  if(existing){if(existing.querySelector('#ef-tracking')||existing.querySelector('dialog[open]'))return;existing.remove();}
   if(document.getElementById('ebs-feedback-launch'))return;
   const sheet=document.createElement('link');sheet.rel='stylesheet';sheet.href='/assets/research-feedback.css?v=2';document.head.append(sheet);
   const wrap=document.createElement('div');wrap.id='ebs-feedback';wrap.dataset.noPaliLookup='';
