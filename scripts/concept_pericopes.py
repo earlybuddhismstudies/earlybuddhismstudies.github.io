@@ -105,6 +105,40 @@ def inside(seq,first,forms):
                 yield a,i,end,e
 
 
+# Substrings for manual review only. Never feed these into the lexical counts.
+FRAGMENTS = {'anupubbikatha':('anupubbikath','anupubbīkath'),
+             'anussati':('anussati','anussatī'),
+             'dhammavicaya':('dhammavicay',),'mannana':('maññan',),
+             'sotapatti':('sotāpatti',),'vossagga':('vossagg',)}
+
+
+def secondary(db,cards):
+    if FRAGMENTS.keys()-cards.keys():
+        raise ValueError('Review fragment profiles')
+    lookup = defaultdict(set)
+    for word, in db.execute('SELECT DISTINCT token FROM tokens'):
+        for slug,parts in FRAGMENTS.items():
+            if any(part in word for part in parts):
+                lookup[word].add(slug)
+    groups=defaultdict(list)
+    refs=defaultdict(list)
+    for ref,raw in db.execute("SELECT ref,original FROM segments WHERE scope='core' AND heading=0 ORDER BY id"):
+        seq=tokens(raw)
+        if 'pe' in seq or '…' in raw:
+            continue
+        for i,w in enumerate(seq):
+            if w in lookup:
+                for slug in lookup[w]:
+                    refs[slug].append((ref,i,w))
+        for phrase,i in windows(seq,lookup):
+            groups[phrase].append((ref,i))
+    summary,rows=summarize(groups,FRAGMENTS,lookup)
+    for slug in FRAGMENTS:
+        print('Fragment',slug,dict(summary[slug]),len(refs[slug]),refs[slug][:2])
+    return dict(status='substring candidates only',patterns=FRAGMENTS,
+                token_hits=refs,summary=summary,windows=rows)
+
+
 def candidates(db,cards,config):
     seeds = sources(db,cards,config)
     first = defaultdict(list)
@@ -159,6 +193,7 @@ def main(path,out):
     with sqlite3.connect(path.resolve().as_uri()+'?mode=ro',uri=True) as db:
         meta = dict(db.execute('SELECT key,value FROM metadata'))
         groups,matches,stats,lookup,audit = candidates(db,cards,config)
+        secondary_review = secondary(db,cards)
     summary,repeated = summarize(groups,cards,lookup)
     out.mkdir(exist_ok=True)
     stats.update(concepts=len(cards),groups=len(repeated),
@@ -183,7 +218,7 @@ def main(path,out):
                   offsets='zero-based token indices, exclusive end; windows store [ref,start]',
                   lexical_candidates={w:dict(concepts=sorted(lookup[w]),evidence=sorted(audit[w])) for w in sorted(lookup)},
                   attribution='Digital Pali Dictionary v0.4.20261124 by Bodhirasa Bhikkhu and contributors, CC BY-NC-SA 4.0, https://github.com/digitalpalidictionary/dpd-db . EBS selection and normalized candidate links',
-                  phrases=matches,windows=repeated)
+                  phrases=matches,windows=repeated,secondary_review=secondary_review)
     (out/'concept-candidates.json').write_text(json.dumps(report,ensure_ascii=False)+'\n')
 
 
