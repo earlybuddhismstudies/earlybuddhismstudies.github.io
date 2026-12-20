@@ -11,7 +11,7 @@
     "comparative": {
       "citation": "Anālayo (2011), A Comparative Study of the Majjhima-nikāya, vols. I–II",
       "url": "https://www.buddhismuskunde.uni-hamburg.de/en/personen/analayo.htm",
-      "review": "Project-supplied PDF, selected passages including vol. I pp. 355–358 and vol. II pp. 657–661 checked."
+      "review": "Project-supplied PDF, selected passages including vol. I pp. 355–358 and vol. II pp. 657–661 checked. Vol. II pp. 783–784 and n. 138 checked for MN 137/MĀ 163."
     },
     "history": {
       "citation": "Sujato, A History of Mindfulness, chs. 12–16",
@@ -1515,6 +1515,57 @@
       "linked_cases": [
         "TC-002",
         "TC-017"
+      ]
+    },
+    {
+      "id": "TC-021",
+      "title": "Reversal of renunciation joy and sadness in MN 137 and MĀ 163",
+      "passage": "MN III 217–220; MĀ 163 T I 692c–693b, notably 693b18",
+      "category": "control",
+      "stage": "comparison",
+      "phenomenon": "functional-shift",
+      "direction": "Reversed transition between two affective categories. No historical direction or scholastic derivation established.",
+      "independence": "Direct Pāli and MĀ recensions; related Tibetan discourse quotation reported by Anālayo but has not been independently checked here.",
+      "hypothesis": "Compare whether the two recensions preserve alternative training arrangements or a transmission reversal. Do not equate renunciation-based somanassa with pīti or numbered jhāna.",
+      "witnesses": [
+        {
+          "uid": "mn137",
+          "locator": "MN III 217–220",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/pi/mn137.html",
+          "review": "original-excerpt-checked",
+          "reading": "Joy through insight into impermanence and cessation; sadness through longing for release. Renunciation joy overcomes renunciation sadness, followed by equanimity overcoming joy.",
+          "relation": "target",
+          "tradition": "Pāli"
+        },
+        {
+          "uid": "ma163",
+          "locator": "T I 692c–693b, esp. 693b18",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/lzh/ma163.html",
+          "review": "original-excerpt-checked",
+          "reading": "Joy, sadness and equanimity dependent on absence of desire. Uses sadness to overcome joy, then equanimity to overcome sadness, reversing the intermediate Pāli transition.",
+          "relation": "direct-parallel",
+          "tradition": "MĀ"
+        }
+      ],
+      "scholarship": [
+        {
+          "source": "comparative",
+          "locator": "vol. II pp. 783–784, n. 138",
+          "claim": "Anālayo documents the reversal and interprets the Pāli instruction as using insight joy to transcend yearning for liberation and the Chinese instruction as using yearning to transcend insight joy."
+        }
+      ],
+      "alternatives": [
+        "Oral or scribal transposition within a repetitive formula.",
+        "Different pedagogical arrangements retained intentionally."
+      ],
+      "counterevidence": [
+        "Both directly examined recensions agree on insight-related joy, aspiration-related sadness, and equanimity as culmination.",
+        "Neither passage describes numbered jhānas in this sequence; no direction of interpolation or derivation from Abhidhamma is established."
+      ],
+      "next": "Check Sanskrit SHT 72 for surviving relevant clauses, verify Tibetan quotation D 4094 independently and compare editions of MN 137/MĀ 163.",
+      "linked_cases": [
+        "TC-020",
+        "TC-004"
       ]
     }
   ]
