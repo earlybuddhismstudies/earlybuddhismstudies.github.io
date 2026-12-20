@@ -7,6 +7,10 @@ on:
       - 'scripts/build-corpus-index.py'
       - 'pali/inflections/data/words-*.json'
       - '.github/workflows/pali-pericopes.yml'
+      - 'scripts/concept_pericopes.py'
+      - 'scripts/test_concept_pericopes.py'
+      - 'scripts/concept-phrases.json'
+      - 'concepts.html'
   workflow_dispatch:
 permissions:
   contents: read
@@ -17,6 +21,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/test_pali_pericopes.py
+      - run: python3 scripts/test_concept_pericopes.py
       - name: Build EBS corpus from pinned Bilara
         run: |
           git init -q /tmp/bilara
@@ -26,6 +31,12 @@ jobs:
           git -C /tmp/bilara checkout -q --detach FETCH_HEAD
           python3 scripts/build-corpus-index.py /tmp/bilara /tmp/corpus.sqlite
       - run: python3 scripts/pali_pericopes.py /tmp/corpus.sqlite mn118-pali.json
+      - name: Discover repeated concept windows and check embedded phrases
+        run: python3 scripts/concept_pericopes.py /tmp/corpus.sqlite concept-results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: concept-pericope-candidates
+          path: concept-results/concept-candidates.json
       - uses: actions/upload-artifact@v4
         with:
           name: mn118-pali-candidates
