@@ -11,4 +11,4 @@
 9. Related concepts and studies — link to EBS concept, sutta and thematic studies and Path where warranted.
 10. References — primary texts first, secondary source leads with printed page; review date, coverage/exclusions and separate source-context audit.
 
-Illustrations follow Project Guide's White Lotus standard when commissioned. A preliminary simile page is not a full Sutta Study or completed corpus collation.
+A unique illustration is required for every new published motif, including a preliminary study. Use assets/lotus/lotus.webp as the direct White Lotus style reference; depict the cited motif or a clearly illustrative symbol. Publish the 540 × 360 WebP at assets/lotus/similes/<slug>.webp, add its slug to the illustrated set in assets/similes.js, and check its Grid placement and study link in the same update. Do not publish a new visible motif without an illustration. Additional occurrences of an existing motif reuse that image. A preliminary simile page is not a full Sutta Study or completed corpus collation.
