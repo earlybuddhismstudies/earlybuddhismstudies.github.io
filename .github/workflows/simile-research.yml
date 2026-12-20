@@ -1,0 +1,26 @@
+name: Simile Research Engine
+on:
+  push:
+    paths:
+      - 'scripts/simile-research-engine.py'
+      - 'scripts/test_simile_engine.py'
+      - 'scripts/corpus-profiles/similes.json'
+      - 'assets/similes/register.json'
+      - '.github/workflows/simile-research.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/test_simile_engine.py
+      - run: python3 scripts/simile-research-engine.py validate assets/similes/register.json
+      - run: git clone --depth 1 https://github.com/suttacentral/bilara-data.git /tmp/bilara
+      - run: python3 scripts/build-corpus-index.py /tmp/bilara /tmp/corpus.sqlite
+      - run: python3 scripts/simile-research-engine.py scan /tmp/corpus.sqlite --collection mn > mn-simile-candidates.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mn-simile-candidates
+          path: mn-simile-candidates.json
