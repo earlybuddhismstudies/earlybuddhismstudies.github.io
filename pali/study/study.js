@@ -1,8 +1,8 @@
 import {mnForms,occurrences} from '/assets/mn-forms.js';
 import {concordance} from '/assets/pali-concordance.js';
 import {action,icon,focusMode} from '/assets/pali-shell.js?v=lotus7';
-import {curriculum,suttaPaths,segments,guidedLines,grammarEligible,orderEligible,vocabularyEligible,sourceAbbreviated,label as grammarLabel} from './curriculum.js?v=an557-5';
-import {readingKey,readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=an557-5';
+import {curriculum,suttaPaths,segments,guidedLines,grammarEligible,orderEligible,vocabularyEligible,sourceAbbreviated,label as grammarLabel} from './curriculum.js?v=an557-6';
+import {notes,translationHint,readingKey,readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=an557-6';
 import {record,historyFor,wordId,grammarId,stage,nextGap} from '/assets/pali-learning.js';
 import {data,openStudy,lookup,verses,norm,words} from '/assets/pali-db.js';
 const $=id=>document.getElementById(id),app=$('app'),source=$('source');
@@ -479,6 +479,23 @@ function compactTable(t,box,item){
  const section=node('details','','tense');section.open=!mini.matches;
  section.append(node('summary',tag[1]==='pr'?'Present tense':tag[1]==='fut'?'Future tense':grammarLabel(tag[1])),table);box.append(section)
 }
+function explainRendering(box,unit,indices){
+ const hint=translationHint(line,unit);
+ if(!hint){
+  if(!indices.length)box.append(small(line.alignment?'No separate English words for this expression.':'No verified alignment for this '+(unit.phrase?'expression':'token')+'.'));
+  return;
+ }
+ box.append(p(hint.note));
+ const passage=notes[hint.compare];
+ if(!passage)return;
+ const panel=node('details','','more-word'),pi=node('p',passage.pi);
+ pi.lang='pi';
+ const label=hint.compare.replace('an5.57:', 'AN 5.57:');
+ panel.append(node('summary','Compare '+label),pi,p(passage.en),
+  small('Bhikkhu Sujato · SuttaCentral'),p(''));
+ panel.lastElementChild.append(a('Read '+label,'?reading='+hint.compare+'#read'));
+ box.append(panel);
+}
 function analysis(t,indices,recordVisit=true){
  const box=details,c=t.context[0],r=db.rank(t),row=r&&db.deck[r-1],items=plan.formsOf(t),item=items.length===1?items[0]:null;
  const deep=node('details','','more-word'),inner=node('div');
@@ -529,7 +546,7 @@ function analysis(t,indices,recordVisit=true){
   box.append(panel);
  }
  compactTable(t,box,item);
- if(!indices.length)box.append(small(line.alignment?'No separate English words for this expression.':'No verified alignment for this token.'));
+ explainRendering(box,t,indices);
  const matches=comparisons(t,line);
  if(matches)box.append(matches);
  if(vocabularyEligible(t))box.append(mnPanel(t.text));
@@ -547,8 +564,7 @@ function phraseAnalysis(unit,indices,visit){
  const dl=node('dl');
  dl.append(node('dt','Grammar'),node('dd',phrase.grammar));
  box.append(dl);
- if(phrase.translationNote)box.append(p(phrase.translationNote));
- else if(!indices.length)box.append(small(line.alignment?'No separate English words for this expression.':'No verified alignment for this expression.'));
+ explainRendering(box,unit,indices);
  for(const t of members)appendComparison(box,t.context[0]?.review);
  const components=node('details','','more-word'),inner=node('div');
  components.append(node('summary','Individual words'),inner);

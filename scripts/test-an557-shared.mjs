@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {openStudy} from '../assets/pali-db.js';
 import {guidedLines,curriculum,orderEligible,segments} from '../pali/study/curriculum.js';
-import {readerUnits,readingKey} from '../pali/study/reading-notes.js';
+import {readerUnits,readingKey,unitAlignment,translationHint,notes} from '../pali/study/reading-notes.js';
 globalThis.fetch=async url=>({ok:true,json:async()=>JSON.parse(await readFile(new URL('..'+url.split('?')[0],import.meta.url),'utf8'))});
 const db=await openStudy(),plan=await curriculum(db,db.lines),ls=guidedLines('an5.57');
 assert.equal(ls.length,60);
@@ -45,7 +45,37 @@ for(const t of reviewed){
  assert.equal(items.some(x=>x.kind==='grammar'&&x.text===t.text),scored);
 }
 assert.ok(items.some(x=>x.kind==='meaning'&&x.id.includes('abhibhū + asmi')));
- // Optional source audit: pass the Bilara Pāli and Sujato JSON paths in that order.
+ // A shared rendering is never evidence for a one-to-one translation.
+for(const l of ls){
+ const units=readerUnits(l),words=l.en.match(/[\p{L}\p{M}]+/gu)||[];
+ const touched=new Set();
+ for(const h of l.translationHints||[])for(const j of h.ids){
+  assert.ok(l.tokens[j]&&!touched.has(j),l.id);
+  touched.add(j);
+  assert.equal(translationHint(l,l.tokens[j]),h);
+  if(h.compare)assert.ok(notes[h.compare]?.en);
+ }
+ for(const u of units.filter(u=>u.phrase)){
+  const hint=translationHint(l,u);
+  if(hint?.compare)assert.ok(notes[hint.compare]?.en);
+  if(!u.phrase.english)continue;
+  const phrase=unitAlignment(u,l.alignment).map(i=>words[i]).join(' ');
+  assert.equal(phrase,u.text==='taṁ maggaṁ'?'it':'By doing so');
+  for(const t of u.members){
+   assert.deepEqual(unitAlignment(t,l.alignment),[]);
+   assert.ok(translationHint(l,t).compare);
+  }
+  const key=l.id.slice(3);
+  const changed=segments('an5.57',{[key]:l.pi},{[key]:'Different rendering'})[0];
+  const other=readerUnits(changed).find(x=>x.text===u.text);
+  assert.ok(other);
+  assert.equal(translationHint(changed,other),undefined);
+  assert.deepEqual(unitAlignment(other,changed.alignment),[]);
+  assert.equal(other.phrase.english,undefined);
+ }
+}
+assert.equal(ls.flatMap(l=>readerUnits(l)).filter(u=>u.phrase?.english).length,10);
+// Optional source audit: pass the Bilara Pāli and Sujato JSON paths in that order.
 if(process.argv.length===4){
  const [pi,en]=await Promise.all(process.argv.slice(2).map(async p=>JSON.parse(await readFile(p,'utf8'))));
  assert.deepEqual(segments('an5.57',pi,en),ls);
