@@ -59,9 +59,36 @@ def compare(documents):
     return {h:sorted(v) for h,v in sorted(groups.items())}, sorted(variants)
 
 
+def audit(documents,exact):
+    """Check all spans against the input and retain punctuation positions separately."""
+    blocks = {sid:dict(rows) for sid,rows in documents.items()}
+    result = {}
+    for key,spans_found in exact.items():
+        cuts = []
+        layouts = set()
+        for sid,bid,start,end in spans_found:
+            raw = blocks[sid][bid][start:end]
+            compact = ''.join(c for c in raw if not c.isspace())
+            plain = []
+            boundaries = []
+            for c in compact:
+                if unicodedata.category(c).startswith('P'):
+                    boundaries.append(len(plain))
+                else:
+                    plain.append(c)
+            if digest(''.join(plain).encode()) != key or '\ufffc' in plain:
+                raise ValueError('Span mismatch '+bid)
+            layouts.add(digest(compact.encode()))
+            cuts.append(boundaries)
+        result[key] = dict(length=len(plain),punctuation_offsets=cuts,
+                           punctuation_differs=len(layouts)>1)
+    return result
+
+
 def main(folder,maps,out):
     meta,packets,documents = extract(folder,maps)
     exact,variants = compare(documents)
+    review = audit(documents,exact)
     summary = {sid:dict(block_ids=[k for k,_ in blocks],
                         barriers=sum(t.count('\ufffc') for _,t in blocks))
                for sid,blocks in documents.items()}
@@ -70,12 +97,15 @@ def main(folder,maps,out):
                   minimum=MIN,minimum_flank=FLANK,
                   offsets='[start,end) Unicode code points in extracted block before punctuation removal',
                   variants_format='left span, right span, normalized substitution index',
-                  exact=exact,substitutions=variants)
+                  exact=exact,layout=review,substitutions=variants)
     if len(documents)!=10 or sum(map(len,packets.values()))!=14:
         raise ValueError('Pilot scope changed')
     print('Pilot counts',len(documents),'divisions',sum(map(len,documents.values())),
           'blocks',len(exact),'exact groups',len(variants),'substitution pairs')
     print('Pilot block counts',[(k,len(v),summary[k]['barriers']) for k,v in documents.items()])
+    for key,hits in exact.items():
+        print('Candidate',key[:12],review[key]['length'],'punctuation_differs',
+              review[key]['punctuation_differs'],[(h[1],h[2],h[3]) for h in hits])
     out.write_text(json.dumps(report,indent=2)+'\n')
 
 
