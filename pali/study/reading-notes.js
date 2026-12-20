@@ -320,7 +320,7 @@ export function unitAlignment(unit,map){
 export function selectReadingUnit(previous,index,group,kind){
  const same=previous&&previous.group===group&&(group!==null||previous.index===index);
  if(kind==='preview'&&same)return previous;
- if(group===null)return {index,group,mode:'word',clicked:kind==='click'};
+ if(group===null)return {index,group,mode:'word',clicked:kind==='click'||kind==='individual'};
  if(kind==='individual')return {index,group,mode:'word',clicked:true};
  if(kind==='phrase')return {index,group,mode:'phrase',clicked:true};
  if(kind==='click'){

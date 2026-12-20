@@ -3,8 +3,8 @@ import {nikayaForms,resolveRef,matchesRef,containsRef} from '/assets/nikaya-form
 import {occurrences} from '/assets/mn-forms.js';
 import {concordance} from '/assets/pali-concordance.js';
 import {action,icon,focusMode} from '/assets/pali-shell.js?v=lotus7';
-import {curriculum,suttaPaths,segments,guidedLines,grammarEligible,orderEligible,vocabularyEligible,sourceAbbreviated,label as grammarLabel} from './curriculum.js?v=observed-1';
-import {notes,translationHint,readingKey,readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=an557-6';
+import {curriculum,suttaPaths,segments,guidedLines,grammarEligible,orderEligible,vocabularyEligible,sourceAbbreviated,label as grammarLabel} from './curriculum.js?v=resume-1';
+import {notes,translationHint,readingKey,readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=resume-1';
 import {record,historyFor,wordId,grammarId,stage,nextGap} from '/assets/pali-learning.js';
 import {data,openStudy,lookup,verses,norm,words} from '/assets/pali-db.js';
 const $=id=>document.getElementById(id),app=$('app'),source=$('source');
@@ -53,7 +53,11 @@ function progress(items){
  const wrap=node('div','','bar');wrap.append(bar,small(n.toLocaleString()+' / '+total.toLocaleString()+' mastered'));
  return wrap;
 }
+// Preserve the exact reading position during a focused round, without logging another visit.
+let captureReading=null,readingReturn=null;
 function go(x,items=null){
+ if(tab==='read'&&items)readingReturn=captureReading?.()||null;
+ else if(!items||tab!=='course')readingReturn=null;
  focusItem=x;scope=items;
  if(tab==='course')render();else location.hash='course';
 }
@@ -293,7 +297,10 @@ function course(){
   log(x.id,helped||info.open||!wrong.length?'study':ok?'pass':'miss',scope?'Focused practice':'Guided course');
   answers.replaceChildren();info.ontoggle=null;info.open=true;
   const next=nextGap(pool,skill,x.id);
-  response.replaceChildren(p((ok?'Correct. ':'Review the answer above. ')+skill(x)),btn(next?'Continue →':'Finish',()=>go(next,scope),'primary'));
+  response.replaceChildren(p((ok?'Correct. ':'Review the answer above. ')+skill(x)),btn(next?'Continue →':readingReturn?'Finish and return to reading':'Finish',()=>{
+   if(!next&&readingReturn)location.hash='read';
+   else go(next,scope);
+  },'primary'));
  }
  for(const v of shuffle([...wrong,x.answer]))answers.append(btn(v,()=>submit(v===x.answer)));
  add(info,answers,response,p(''),small('Two unassisted successes count as mastery. Opening the explanation makes this a study round.'),p(''),a('My knowledge →','#knowledge'));
@@ -743,6 +750,28 @@ function reader(){
  if(items.length)note.append(btn('Practise this sentence →',()=>go(null,items),'ps-text'));
  else note.append(a('Build this sentence →','#build'));
  add(note);
+ captureReading=()=>({
+  line,selection:active&&selection?{...selection}:null,
+  hideEnglish:en.hidden,hidePali:pi.hidden
+ });
+ const resume=readingReturn;
+ readingReturn=null;
+ if(resume?.line===line){
+  pi.hidden=resume.hidePali;
+  en.hidden=resume.hideEnglish;
+  translation.setAttribute('aria-pressed',String(!en.hidden));
+  const chosen=resume.selection;
+  if(chosen&&!pi.hidden){
+   const hit=buttons.find(([t])=>t.j===chosen.index);
+   if(hit){
+    hit[1](chosen.mode==='phrase'?'phrase':'individual');
+    const button=byIndex.get(chosen.index);
+    button.focus({preventScroll:true});
+    button.scrollIntoView({block:'nearest'});
+   }
+  }
+  return;
+ }
  const term=norm(params.get('term')||'');
  const fromIndex=line.id==='sc/'+params.get('segment')&&line.ref===(params.get('nikaya')||'mn'+params.get('mn'));
  const example=(fromIndex||params.get('example')===line.id)&&params.has('at')?Number(params.get('at')):-1;
@@ -890,6 +919,8 @@ function translation(listen=false){
 function render(){
  window.speechSynthesis?.cancel();if(track){URL.revokeObjectURL(track);track=null}
  tab=location.hash.slice(1);if(!Object.hasOwn(tools,tab))tab='home';
+ captureReading=null;
+ if(tab!=='read'&&tab!=='course')readingReturn=null;
  app.replaceChildren();source.replaceChildren();setupPage();
  window.scrollTo(0,0);
  if(tab!=='course'&&tab!=='build'){scope=null;focusItem=null}
@@ -898,6 +929,7 @@ function render(){
  ({home,course,studio,knowledge,words:vocabulary,read:reader,ready:readiness,grammar,build:()=>builder(),translate:()=>translation(),listen:()=>translation(true)})[tab]();
 }
 async function start(id){
+ readingReturn=captureReading=null;
  uid=id;ledger=historyFor(uid);focusItem=scope=null;state={items:{},done:{},...read('ebs-pali-study-v1-'+uid)};
  frequency=read('pali-frequency-v1-'+uid).cards||{};
  const ref=params.get('nikaya')||(params.has('mn')?'mn'+params.get('mn'):'');

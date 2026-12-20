@@ -32,6 +32,7 @@ const assert=require('node:assert/strict');
   }
   for(const [id,word,index,expected] of [['11.3','maggo',0,'Tassa taṁ ṭhānaṁ abhiṇhaṁ paccavekkhato maggo sañjāyati.'],['5.2','caranti',2,null]]){
    await read(id);
+   if(index===2)await tap(page.getByRole('button',{name:'Toggle English'}));
    const button=page.getByRole('button',{name:new RegExp('^'+word+' ·')}).nth(index);
    await tap(button);await tap(button);
    await check(new RegExp('^'+word+'$'),1);
@@ -44,9 +45,50 @@ const assert=require('node:assert/strict');
    assert.equal(await mark.innerText(),word);
    assert.equal(await mark.locator('..').textContent(),pi);
    assert.equal(await mark.evaluate(m=>m.previousSibling.textContent.split(m.textContent).length-1),index);
-   await tap(page.getByRole('link',{name:'Return to reading',exact:true}));
+   if(word==='maggo'){
+    const answer=page.locator('.ps-answers').getByText('masculine nominative singular',{exact:true});
+    await tap(answer);
+    await tap(page.getByText('Continue →',{exact:true}));
+    await tap(answer);
+    await tap(page.getByText('Finish and return to reading',{exact:true}));
+   }else await tap(page.getByRole('link',{name:'Return to reading',exact:true}));
    await page.locator('.passage').waitFor();
    assert.equal(await page.locator('.passage').textContent(),pi);
+   await check(new RegExp('^'+word+'$'),1);
+   assert.equal(await button.getAttribute('aria-pressed'),'true');
+   assert.equal(await page.locator('.rendering').isHidden(),index===2);
+   assert.equal(await button.evaluate(b=>document.activeElement===b),true);
+   if(word==='maggo'){
+    const key='ebs-skills-v1/guest/grammar:maggo:magga:masculine nominative singular';
+    const record=await page.evaluate(k=>JSON.parse(localStorage.getItem(k)),key);
+    assert.equal(record.attempts,2);
+    assert.equal(record.streak,2);
+    assert.equal((await page.locator('.rendering .matched').allTextContents()).join(' '),'the path');
+   }
+   await tap(button);
+   assert.equal(await active.count(),2);
+  }
+  {
+  await read('7.5');
+  const verb=page.getByRole('button',{name:/^bhāvayato ·/});
+  await tap(verb);
+  await check(/^āsevato bhāvayato bahulīkaroto$/,3);
+  const study=page.getByText('Practise this sentence →',{exact:true});
+  await study.press('Enter');
+  const back=page.getByRole('link',{name:'Return to reading',exact:true});
+  await back.waitFor({timeout:5000});
+  await page.goBack();
+  await verb.waitFor({timeout:5000});
+  await check(/^āsevato bhāvayato bahulīkaroto$/,3);
+  assert.equal(await verb.evaluate(b=>b===document.activeElement),true);
+  await tap(verb);await check(/^bhāvayato$/,1);
+  await tap(page.getByRole('button',{name:'Close word analysis'}));
+  await tap(page.getByRole('button',{name:'Reading settings'}));
+  await tap(page.getByText('Toggle Pāli',{exact:true}));
+  await tap(study);await tap(back);
+  await page.locator('.passage').waitFor({state:'attached'});
+  assert.ok(await page.locator('.passage').isHidden());
+  assert.equal(await active.count(),0);
   }
   console.log(width,'passed');
   assert.deepEqual(errors,[]);
