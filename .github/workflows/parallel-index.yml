@@ -10,6 +10,7 @@ on:
       - '.github/workflows/parallel-index.yml'
       - 'scripts/locate-cbeta-mn118.py'
       - 'scripts/stage-cbeta-sources.py'
+      - 'scripts/index-cbeta-parallels.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -39,19 +40,21 @@ jobs:
           python3 scripts/enrich-legacy-parallels.py /tmp/sc-data enriched-packets legacy-packets
       - name: Expand simple reference ranges
         run: python3 scripts/expand-parallel-ranges.py /tmp/bilara legacy-packets expanded-packets
-      - name: Link MN 118 to pinned CBETA locations (metadata only)
+      - name: Link four MN packets to pinned CBETA locations (metadata only)
         run: |
           git init -q /tmp/cbeta
           git -C /tmp/cbeta remote add origin https://github.com/cbeta-org/xml-p5.git
           git -C /tmp/cbeta fetch --depth 1 --filter=blob:none origin 7a838f655fbcc8232caccf9c155857e658452779
-          git -C /tmp/cbeta sparse-checkout set --no-cone /T/T01/T01n0026.xml /T/T02/T02n0099.xml /T/T02/T02n0100.xml /T/T02/T02n0125.xml
+          git -C /tmp/cbeta sparse-checkout set --no-cone /T/T01/T01n0026.xml /T/T02/T02n0099.xml /T/T02/T02n0100.xml /T/T02/T02n0101.xml /T/T02/T02n0125.xml
           git -C /tmp/cbeta checkout -q --detach FETCH_HEAD
           python3 scripts/stage-cbeta-sources.py /tmp/cbeta cbeta-sources
+          python3 scripts/index-cbeta-parallels.py cbeta-sources cbeta-locations expanded-packets
           python3 scripts/locate-cbeta-mn118.py cbeta-sources mn118-cbeta.json expanded-packets/mn118.json
       - uses: actions/upload-artifact@v4
         with:
           name: parallel-index
           path: |
+            cbeta-locations/
             mn118-cbeta.json
             parallel-index.json
             parallel-packets/
