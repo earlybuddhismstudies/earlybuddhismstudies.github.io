@@ -13,10 +13,21 @@ jobs:
         with:
           persist-credentials: false
       - run: |
-          git init -q sc-data
-          git -C sc-data remote add origin https://github.com/suttacentral/sc-data.git
-          git -C sc-data fetch --depth 1 --filter=blob:none origin c36ef7d039acb7ec7b17ad0c0293b5a7755817c5
-          git -C sc-data sparse-checkout set relationship html_text/lzh/sutta html_text/san/sutta html_text/pgd/sutta html_text/xct/sutta
-          git -C sc-data checkout -q --detach FETCH_HEAD
-          python3 scripts/build-parallel-index.py sc-data parallel-index.json
-          python3 scripts/sukha_witnesses.py sc-data parallel-index.json
+          git init -q bilara
+          git -C bilara remote add origin https://github.com/suttacentral/bilara-data.git
+          git -C bilara fetch --depth 1 --filter=blob:none origin f77b67d6433076bbde3649d0a7c733ca8ed5b49c
+          git -C bilara sparse-checkout set root/pli/ms/sutta
+          git -C bilara checkout -q --detach FETCH_HEAD
+          python3 scripts/build-corpus-index.py bilara corpus.sqlite
+          python3 - <<'PY'
+          import sqlite3,json,base64,zlib,re
+          db=sqlite3.connect('corpus.sqlite')
+          rows=[];prev=[];last=None
+          for ref,t,n,h in db.execute("select ref,original,normalized,heading from segments where scope='core' order by id"):
+              uid=ref.split(':')[0]
+              if uid!=last:prev=[];last=uid
+              if 'sukh' in n and any('uddāna' in w.lower() or re.search('vaggo |nipāto |samatto|samattā|niṭṭhit',w.lower()) for w in prev[-25:]):rows.append([ref,t])
+              prev.append(t)
+          for n in range(0,len(rows),80):print('SKDATA',base64.b64encode(zlib.compress(json.dumps(rows[n:n+80],ensure_ascii=False).encode())).decode())
+          print('COUNT',len(rows))
+          PY
