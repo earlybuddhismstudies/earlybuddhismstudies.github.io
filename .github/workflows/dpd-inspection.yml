@@ -5,6 +5,7 @@ on:
       - 'scripts/inspect-dpd-schema.py'
       - 'scripts/audit-dpd-coverage.py'
       - 'scripts/resolve-dpd-candidates.py'
+      - 'scripts/build-dpd-fallback.py'
       - '.github/workflows/dpd-inspection.yml'
   workflow_dispatch:
 permissions:
@@ -36,6 +37,8 @@ jobs:
           python3 scripts/audit-corpus-vocabulary.py vocabulary.tsv
           python3 scripts/audit-dpd-coverage.py /tmp/dpd/dpd.db vocabulary-missing.tsv
           python3 scripts/resolve-dpd-candidates.py /tmp/dpd/dpd.db dpd-matched-candidates.json
+      - name: Stage browser fallback data
+        run: python3 scripts/build-dpd-fallback.py dpd-resolved-candidates.json dpd-fallback
       - uses: actions/upload-artifact@v4
         with:
           name: dpd-schema
@@ -44,3 +47,4 @@ jobs:
             dpd-coverage.json
             dpd-matched-candidates.json
             dpd-resolved-candidates.json
+            dpd-fallback/
