@@ -1,5 +1,5 @@
-import {componentLinks} from './component-links.js?v=mn19-10';
-import {notes,annotateSegment,combineSegments} from './reading-notes.js?v=mn19-10';
+import {componentLinks} from './component-links.js?v=an557-1';
+import {notes,annotateSegment,combineSegments} from './reading-notes.js?v=an557-1';
 import {normalize,wordId,formId,grammarId} from '../../assets/pali-learning.js';
 import {batches,data,words} from '../../assets/pali-db.js';
 const alphabet=[
@@ -26,7 +26,8 @@ export function sourceAbbreviated(l){
  return l.tokens.some(t=>!vocabularyEligible(t));
 }
 export function orderEligible(l){
- // This curated audit is scoped to MN 19; do not infer coverage elsewhere.
+ // Sujato abbreviates repeated lists or renders three clauses with one verb.
+ if(l.ref==='an5.57'&&l.id.startsWith('sc/'))return !!l.en&&!l.en.includes('…')&&!/^sc\/an5\.57:(?:[234]\.2|[34]\.[14])$/.test(l.id);
  return l.ref!=='mn19'||(!!l.en&&!sourceAbbreviated(l)&&!/(?:…|\.{3})/u.test(l.en)&&!compressedMN19.has(l.id));
 }
 export async function curriculum(db,lines){
@@ -66,7 +67,7 @@ export async function curriculum(db,lines){
  const meanings=group('Meanings in context'),meaningItems=[];
  function meaningOf(l,t){
   const c=t.context.length===1&&t.context[0];
-  if(l.ref!=='mn19'||!l.lesson||!c?.meaning||!vocabularyEligible(t)||(db.rank(t)&&!c.review?.skillLemma))return;
+  if((l.ref!=='mn19'&&l.ref!=='an5.57')||!l.lesson||!c?.meaning||!vocabularyEligible(t)||(db.rank(t)&&!c.review?.skillLemma))return;
   const id='meaning:'+JSON.stringify([t.text,c.review?.skillLemma||c.lemma,c.meaning].map(normalize));
   return {id,kind:'meaning',text:t.text,answer:c.meaning,l,t};
  }
