@@ -1,0 +1,33 @@
+name: Sanskrit and Tibetan witness audit
+on:
+  push:
+    paths:
+      - '.github/workflows/parallel-witnesses.yml'
+      - 'scripts/witness_audit.py'
+      - 'scripts/test_witness_audit.py'
+      - 'scripts/build-parallel-index.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Inventory pinned source paths
+        run: |
+          inventory() {
+            git init -q "$1"
+            git -C "$1" remote add origin "https://github.com/suttacentral/$1.git"
+            git -C "$1" fetch --filter=blob:none --depth 1 origin "$2"
+            git -C "$1" ls-tree -r --name-only FETCH_HEAD > "$1.paths"
+            grep -Ei '(^|/)(sf(72|109|97|281|286)|up(3.059|4.096)|sht-sutta(17|71|84))([._]|$)' "$1.paths" | head -40 || true
+            grep -E '^html_text/(san|bo|xct|bod)/|^root/(san|bo|xct|bod)/' "$1.paths" | cut -d/ -f1-5 | sort | uniq -c | head -40 || true
+          }
+          inventory sc-data c36ef7d039acb7ec7b17ad0c0293b5a7755817c5
+          inventory bilara-data 8105c9fa86e604e7aa7399fc3b2453faceac9686
+      - uses: actions/upload-artifact@v4
+        with:
+          name: witness-paths
+          path: '*.paths'
