@@ -1,6 +1,6 @@
 import sqlite3
 import unittest
-from check_concept_registers import scan, diff, sanna, problems, breathing, formulation_count
+from check_concept_registers import scan, diff, sanna, problems, breathing, formulation_count, witness_id
 
 
 class Registers(unittest.TestCase):
@@ -54,3 +54,10 @@ class Registers(unittest.TestCase):
             self.assertEqual(formulation_count(label), 82)
             with self.assertRaises(ValueError):
                 formulation_count(label + ' ' + label)
+
+    def test_cbeta_identifiers(self):
+        names = [witness_id(f'https://github.com/cbeta-org/xml-p5/blob/rev/T/T04/T04n0{i}.xml#L12')
+                 for i in [210,212,213]]
+        self.assertEqual(names, ['t210','t212','t213'])
+        names.append(witness_id('https://suttacentral.net/t210/lzh/taisho'))
+        self.assertEqual(diff([], names)['duplicates'], {'t210':2})
