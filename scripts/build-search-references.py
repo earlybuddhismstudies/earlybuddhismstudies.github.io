@@ -18,8 +18,12 @@ class Links(HTMLParser):
             if href:
                 self.hrefs.append(href)
 refs = {}
+register = json.loads((ROOT / 'assets/similes/register.json').read_text(encoding='utf-8'))
+archived_similes = {f"similes/{m['id']}.html" for m in register['motifs'] if m.get('selection', {}).get('status') == 'archive'}
 for file in sorted(ROOT.rglob("*.html")):
     path = file.relative_to(ROOT).as_posix()
+    if path in archived_similes:
+        continue
     if path.startswith("concepts/") or "article-preview" in path or path in ("dhammapada-study.html", "dhammapada-vocabulary.html"):
         continue
     content = file.read_text(encoding="utf-8")

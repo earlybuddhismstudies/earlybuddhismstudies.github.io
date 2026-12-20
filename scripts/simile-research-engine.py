@@ -63,11 +63,21 @@ def witnesses(data):
                 candidates=result,limits="Exploratory language markers, not semantic or comparative validation.")
 def validate(data):
     motif_ids, occurrence_ids, witness_keys = set(),set(),set()
+    included_motifs = included_occurrences = 0
     for m in data["motifs"]:
         mid=m["id"]
         if not re.fullmatch(r"[a-z0-9-]+",mid) or mid in motif_ids:
             raise ValueError("Invalid/duplicate motif ID: "+mid)
         motif_ids.add(mid)
+        selection = m.get("selection", {})
+        status, form = selection.get("status"), selection.get("type")
+        if not selection.get("reason") or (status, form) not in {("included", "parable"), ("included", "worked-example"), ("archive", "epithet"), ("archive", "lexical"), ("archive", "rhetorical"), ("archive", "descriptive")}:
+            raise ValueError("Missing or invalid editorial selection: "+mid)
+        if status == "included":
+            if not m.get("retelling", "").strip():
+                raise ValueError("Missing source-linked retelling: "+mid)
+            included_motifs += 1
+            included_occurrences += len(m["occurrences"])
         if not m["topics"] or not m["occurrences"]:
             raise ValueError("Missing topic or occurrence: "+mid)
         for o in m["occurrences"]:
@@ -87,7 +97,9 @@ def validate(data):
                 raise ValueError("Missing canonical reference")
             if bool(o["original"])!=bool(o["translation"]):
                 raise ValueError("Unpaired source/translation")
-    return dict(motifs=len(motif_ids),occurrences=len(occurrence_ids))
+    return dict(motifs=len(motif_ids),occurrences=len(occurrence_ids),
+                included_motifs=included_motifs,included_occurrences=included_occurrences,
+                archived_motifs=len(motif_ids)-included_motifs,archived_occurrences=len(occurrence_ids)-included_occurrences)
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     sp=parser.add_subparsers(dest="action",required=True)
