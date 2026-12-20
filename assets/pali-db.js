@@ -40,6 +40,17 @@ export async function lookup(surface){
      }
    }
  }
+ if(!Object.keys(entries).length && /^[a-zāīūṅñṭḍṇḷṃ]+$/u.test(k)){
+   const shard=k.codePointAt(0).toString(16);
+   const fallback=await data('/assets/dpd-fallback/'+shard+'.json').catch(()=>null);
+   const matches=fallback&&Object.hasOwn(fallback,k)?fallback[k]:[];
+   for(const h of matches){
+     const entry=item(h.lemma);
+     for(const meaning of [h.meaning_1,h.meaning_2].filter(Boolean))if(!entry.s.some(s=>s[0]===h.pos&&s[1]===meaning))entry.s.push([h.pos||'Headword',meaning]);
+     const source='DPD v0.4.20261124 · headword '+h.id+' · CC BY-NC-SA 4.0';
+     if(!entry.m.includes(source))entry.m.push(source);
+   }
+ }
  return entries;
 }
 // Context rows are scoped to a passage. Keep alternatives instead of choosing by frequency.
