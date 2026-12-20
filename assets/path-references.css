@@ -1,6 +1,5 @@
 /* Reading options for references throughout EBS. */
-a.path-choice:not(.ts-card)::after,
-a.ts-card.path-choice h3::after {
+a.path-choice::after {
   content: "";
   display: inline-block;
   vertical-align: .2em;

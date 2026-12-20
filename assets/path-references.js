@@ -63,6 +63,13 @@
   const studyFor = id => studies.has(id) ? id : companions[id];
   const ignored = 'a,button,summary,select,textarea,script,style,noscript,svg,math,code,pre,template,[contenteditable],[role=button],[role=link],label[for],.home-hero,[data-no-sutta-menu],#path-reference';
 
+  // Directory cards, menus and other destinations always follow their own href.
+  // Use the same rule for new text, existing links and click handling.
+  function inProse(el) {
+    if (!el || el.closest('nav,header,footer,aside.wl-rail,.ts-rail,.evidence-rail,.ts-card,[data-discourse],.ts-grid,.ts-reading-nav,.pg-nav,.pg-source,.backlinks,.ts-status,.ts-kicker,.home-hero,.ebs-search-group,[role=navigation],[role=menu],[role=listbox],[data-no-sutta-menu],#path-reference,summary,button,h1,h2,h3,h4,h5,h6')) return false;
+    return !!el.closest('p,blockquote,figcaption,dd,li');
+  }
+
   function linkText(node) {
     const text = node.data;
     if (!studies.size || !/\d/.test(text)) return;
@@ -73,7 +80,7 @@
       if (/https?:\/\/\S*$/i.test(text.slice(0,match.index))) continue;
       if (!fragment) {
         const parent = node.parentElement;
-        if (!parent || parent.closest(ignored) || parent.closest('label')?.control) return;
+        if (!inProse(parent) || parent.closest(ignored) || parent.closest('label')?.control) return;
         fragment = document.createDocumentFragment();
       }
       fragment.append(text.slice(end,match.index));
@@ -81,7 +88,6 @@
       a.textContent = match[0];
       const segment = match[3] && /^(mn|dn|sn|an)/.test(id) ? '/en/sujato#'+match[3] : '';
       a.href = 'https://suttacentral.net/'+id+segment;
-      mark(a);
       fragment.append(a);
       end = match.index+match[0].length;
       // Preserve the second member of abbreviated pairs such as SN 36.7–8.
@@ -93,7 +99,6 @@
           b.href = 'https://suttacentral.net/'+second;
           b.textContent = pair[2];
           b.setAttribute('aria-label',label(second));
-          mark(b);
           fragment.append(pair[1],b);
           end += pair[0].length;
         }
@@ -101,20 +106,22 @@
     }
     if (fragment) {
       fragment.append(text.slice(end));
+      const links = [...fragment.querySelectorAll("a")];
       node.replaceWith(fragment);
+      links.forEach(mark);
     }
   }
 
   function identify(a) {
-    if (!(a instanceof HTMLAnchorElement) || a.closest('#path-reference,[data-no-sutta-menu],[contenteditable=true]') ||
+    if (!(a instanceof HTMLAnchorElement) || !inProse(a) || a.closest('#path-reference,[data-no-sutta-menu],[contenteditable=true]') ||
         a.hasAttribute('download') || !a.getAttribute('href')) return;
     const fragment = a.getAttribute('href').trim().startsWith('#');
-    if (fragment && a.closest('nav,[role=navigation],.toc-body,.mobile-toc')) return;
+    if (fragment) return;
     let url;
     try { url = new URL(a.href); } catch { return; }
     if (!/^https?:$/.test(url.protocol)) return;
     const host = url.hostname.replace(/^www\./,'');
-    const local = !fragment && url.origin === location.origin && url.pathname.match(/^\/texts\/([a-z]+\d[\da-z.-]*)\.html$/i);
+    const local = url.origin === location.origin && url.pathname.match(/^\/texts\/([a-z]+\d[\da-z.-]*)\.html$/i);
     if (local && url.pathname === location.pathname && url.hash && !a.textContent.match(citationPattern)) return;
     let uid = local?.[1], extra;
     if (host === 'suttacentral.net') uid = url.pathname.split('/')[1];
@@ -131,7 +138,7 @@
       extra = 'Dhammatalks';
     }
     // A fascicle or PDF may contain many discourses. Only trust an explicit citation.
-    const related = url.origin === location.origin && (fragment || /^\/(study\/|research\.html)/.test(url.pathname))
+    const related = url.origin === location.origin && /^\/(study\/|research\.html)/.test(url.pathname)
       && !a.closest('nav,[role=navigation],.toc-body,.mobile-toc,summary') && !a.hasAttribute('role');
     if (!uid && (editions.has(host) || related)) {
       const match = Array.from(a.textContent.matchAll(citationPattern)).find(m=>studies.has(studyFor(citationId(m))));
@@ -150,7 +157,7 @@
   function readingOptions(a, record) {
     const {uid,study,local,source,extra,related} = record;
     const texts = new Set([uid]);
-    const citation = (a.querySelector('.ts-kicker') || a.querySelector('h3') || a).textContent;
+    const citation = a.textContent;
     if (related) {
       for (const m of a.textContent.matchAll(citationPattern)) {
         const id = citationId(m);
