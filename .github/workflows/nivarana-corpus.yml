@@ -26,9 +26,10 @@ jobs:
               if not col:continue
               nums={}
               for i,l in enumerate(f.read_text().splitlines()):
+                  if '<back' in l:break
                   for tag in re.findall(r'<lb [^>]+>',l):
                       m=re.search(r'n="([0-9]{4}[a-c][0-9]{2})"',tag)
-                      if m and 'ed="T"' in tag:nums[m[1]]=i+1
+                      if m and 'ed="T"' in tag:nums.setdefault(m[1],i+1)
               for w,lo,hi in pairs:
                   if w.startswith(col):
                       print('NIVDATA lines',json.dumps([w,str(f.relative_to('cbeta')),nums.get(lo),nums.get(hi)]))
