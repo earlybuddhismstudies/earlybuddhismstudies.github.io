@@ -4,7 +4,7 @@
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {notes,readerUnits,unitAlignment,selectReadingUnit} from '../pali/study/reading-notes.js';
-import {segments,guidedLines,suttaPaths} from '../pali/study/curriculum.js';
+import {segments,guidedLines,suttaPaths,grammarEligible,orderEligible} from '../pali/study/curriculum.js';
 import {words} from '../assets/pali-db.js';
 const source=suttaPaths('mn19');
 const read=async(path,url)=>path?JSON.parse(await readFile(path,'utf8')):await fetch(url).then(r=>{if(!r.ok)throw Error('Source unavailable: '+url);return r.json()});
@@ -83,3 +83,12 @@ assert.match(notes['mn19:24.1'].lesson,/pacchime.*Tatiyā/);
 assert.match(notes['mn19:11.2'].lesson,/nekkhammavitakkaṃ/);
 assert.match(notes['mn19:3.9'].rows.find(r=>r[0]==='pajahameva')[3],/uncertain/);
 console.log('Contextual components and lesson regression checks: passed');
+
+const flagged=guided.flatMap(l=>l.tokens).filter(t=>t.context[0]?.review?.status==='open');
+assert.equal(flagged.length,7);assert.ok(flagged.every(t=>!grammarEligible(t)));
+const abbrev=guided.flatMap(l=>l.tokens).filter(t=>t.context[0]?.review?.status==='abbreviation');
+assert.equal(abbrev.length,7);assert.ok(abbrev.every(t=>!grammarEligible(t)));
+assert.equal(guided.filter(l=>!orderEligible(l)).length,7);
+const garaha=guided.find(l=>l.id==='sc/mn19:7.4').tokens.find(t=>t.text==='garahaṁ');
+assert.equal(garaha.context[0].tag,'fem acc sg');assert.equal(garaha.context[0].review.skillLemma,'garaha / garahā');assert.ok(grammarEligible(garaha));
+console.log('Source review and assessment eligibility: passed');

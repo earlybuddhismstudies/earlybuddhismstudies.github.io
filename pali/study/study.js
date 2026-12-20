@@ -1,6 +1,6 @@
 import {action,icon,focusMode} from '/assets/pali-shell.js?v=lotus7';
-import {curriculum,suttaPaths,segments,guidedLines,label as grammarLabel} from './curriculum.js?v=mn19-7';
-import {readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=mn19-5';
+import {curriculum,suttaPaths,segments,guidedLines,grammarEligible,orderEligible,label as grammarLabel} from './curriculum.js?v=mn19-8';
+import {readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=mn19-8';
 import {record,historyFor,wordId,grammarId,stage,nextGap} from '/assets/pali-learning.js';
 import {data,openStudy,lookup,verses,norm,words} from '/assets/pali-db.js';
 const $=id=>document.getElementById(id),app=$('app'),source=$('source');
@@ -297,20 +297,25 @@ async function inspect(t,box,visit=true){
  const turn=++request;
  const exact=db.rank(t);
  if(visit)log(exact?wordId(exact):'surface:'+norm(t.text),'seen',line.ref);
- if(visit&&t.context.length===1&&t.context[0].grammar)log(grammarId(t),'seen',line.ref);
+ if(visit&&grammarEligible(t))log(grammarId(t),'seen',line.ref);
  box.replaceChildren(node('h3',t.text));
  for(const c of t.context){
   box.append(p([c.lemma,c.meaning,c.grammar].filter(Boolean).join(' · ')));
   if(!c.componentGlosses?.length&&c.parts?.length>1&&c.parts.join(' + ')!==c.lemma)box.append(p('Components · '+c.parts.join(' + ')));
   if(c.tag&&!plan.formsOf(t).length)box.append(small('Contextual analysis only. The local inflection table does not cover this reading.'));
   if(c.variant)box.append(p('Before the quotation marker · '+c.variant));
+  if(c.review){
+   if(c.review.status==='open')box.append(small('Morphology unresolved. Read and practise the meaning, but do not treat a single parse as established.'));
+   if(c.review.status==='abbreviation')box.append(small('Editorial abbreviation, not a vocabulary item.'));
+   for(const [name,url] of c.review.sources||[]){const citation=p('');citation.append(a(name,url));box.append(citation)}
+  }
  }
  showForms(t,box);
  const ids=db.ranks(t);
  if(t.context.length===1&&plan.byId.has(grammarId(t))){
   const item=plan.byId.get(grammarId(t));box.append(btn('Practise this analysis',()=>go(item,[item])));
  }
- if(!ids.length)box.append(btn('Save this form',()=>{store(t,null);render()}));
+ if(!ids.length&&t.context[0]?.review?.status!=='abbreviation')box.append(btn('Save this form',()=>{store(t,null);render()}));
  for(const r of ids){
    const [lemma,count,senses]=db.deck[r-1];
    const row=node('div','','row');
@@ -376,10 +381,12 @@ function analysis(t,indices,recordVisit=true){
  else if(items.length>1)field('Possible forms',items.length+' readings');
  if(!c&&!row)field('Reading','No unique match. See word details.');
  if(dl.children.length)box.append(dl);
+ if(c?.review?.status==='open')box.append(small('Morphology open · not a scored grammar question.'));
+ if(c?.review?.status==='abbreviation')box.append(small('Abbreviated source wording · not a vocabulary item.'));
  const actions=node('div','','word-actions'),id=r?'r'+r:'w:'+norm(t.text);
  const saveWord=btn('',()=>{store(t,r);saved()},'primary');
  function saved(){saveWord.textContent=state.items[id]?'Saved':'Save word';saveWord.disabled=!!state.items[id];if(!saveWord.disabled)saveWord.prepend(icon('plus'))}
- saved();actions.append(saveWord);
+ saved();if(c?.review?.status!=='abbreviation')actions.append(saveWord);
  const meaningItem=plan.contextualItem(line,t);
  if(meaningItem&&recordVisit)log(meaningItem.id,'seen',line.ref);
  const exercise=meaningItem||(r?plan.byId.get(wordId(r)):c&&plan.byId.get(grammarId(t)));
@@ -564,7 +571,7 @@ function grammar(){
  const i=state.lesson||0,[name,tip,re]=lessons[i];
  add(select('Grammar lesson',lessons.map(([n],j)=>[j,(state.done[j]?'✓ ':'')+n]),i,j=>{state.lesson=+j;save();render()}),p(tip));
  if(!re){builder(i);return}
- const candidates=[line,...(line.id.startsWith('sc/')?custom:[]).filter(l=>l.id!==line.id),...db.lines.filter(l=>l.id!==line.id)].flatMap(l=>l.tokens.filter(t=>t.context.length===1&&re.test(t.context[0].grammar)).map(t=>[l,t]));
+ const candidates=[line,...(line.id.startsWith('sc/')?custom:[]).filter(l=>l.id!==line.id),...db.lines.filter(l=>l.id!==line.id)].flatMap(l=>l.tokens.filter(t=>grammarEligible(t)&&re.test(t.context[0].grammar)).map(t=>[l,t]));
  if(!candidates.length){add(a('Explore forms','/pali/inflections/'));return}
  const key=line.id+':'+i;const [l,t]=candidates[(state.q?.[key]||0)%candidates.length],c=t.context[0];
  add(a(label(l),l.url),markedSentence(l,t),p('Which analysis is given for “'+t.text+'” in this passage?'));
@@ -579,6 +586,7 @@ function grammar(){
  add(answers,feedback);
 }
 function builder(lesson){
+ if(!orderEligible(line)){add(p('This source segment is abbreviated or has no separate English rendering. Read the original text instead of treating it as a scored sentence reconstruction.'),p(line.pi),p(line.en),a('Return to reading','#read'));return}
  let attempted=false;
  const target=line.tokens.map(t=>t.text),tray=node('div','','tiles'),output=node('div','','pi tiles'),result=p(''),chosen=[];
  add(p(line.en),p('Reconstruct the word order in the source. Tap a chosen word to return it.'),output,tray,result);

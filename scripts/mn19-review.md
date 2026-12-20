@@ -148,3 +148,12 @@ links *bhāgaṃ* to *bhāga* and *akāsiṃ* to *karoti*. The unresolved *assa*
 in *yvāssa* is not linked to the unrelated frequency card for “horse”.
 Opening a component list awards no credit. Headword exercises use the existing
 word IDs and cannot mark an entire expression or grammatical analysis mastered.
+
+## Targeted follow-up and assessment rules — 2026-12-20
+
+- **garahaṃ (MN 19:7.4):** the [PTS dictionary entry for garahā](https://www.discoveringbuddha.org/wp-content/uploads/2016/06/TWRD-1921-25-Pali-English-Dictionary-PTS.pdf#page=701) supports feminine accusative singular; the coordinated accusative objects in MN 19 fit this reading. Earlier contextual meaning retained, previous meaning-skill key retained.
+- **pajahameva and vinodameva (MN 19:3.9, 4-5.10):** [Bilara's apparatus](https://github.com/suttacentral/bilara-data/blob/published/variant/pli/ms/sutta/mn/mn19_variant-pli-ms.json) records alternative spellings; the [DPD paradigm for pajahanta](https://dpdict.net/?q=pajahato) attests a nominative participial pajahaṃ. The exact verbal morphology remains open rather than imposing a single choice. No source spelling silently altered.
+- **yvāssa (MN 19:25.4, 25.7):** [MN 22:22.1–5](https://suttacentral.net/mn22/pli/ms#22.1) provides a close relative-correlative construction with yvāssa and supports the optative reading. The pronominal reading remains possible in the deer-herd context. 
+- **tassaṃ (MN 19:11.2)**: retain the Mahāsaṅgīti reading; compare tassa in 6.2 and 11.4 and the [Thai Pāli edition](https://84000.org/tipitaka/read/roman_item_s.php?book=12&item=251&items=14). This is an additional source-reading question, separate from the 109-form queue.
+- Source abbreviation pe (7 occurrences) remains readable with its explanation, but is not a vocabulary save or scored grammar item. The 6 abbreviated segments and untranslated colophon are excluded from scored sentence reconstruction; all original source segments and prior progress remain available.
+- Desktop live check: word components nibbāna + saṃvattanika displayed correctly in MN 19:8.4. Mobile viewport and independent whole-discourse validation remain open.

@@ -1,5 +1,5 @@
 import {componentLinks} from './component-links.js';
-import {notes,annotateSegment,combineSegments} from './reading-notes.js?v=mn19-5';
+import {notes,annotateSegment,combineSegments} from './reading-notes.js?v=mn19-8';
 import {normalize,wordId,formId,grammarId} from '../../assets/pali-learning.js';
 import {batches,data,words} from '../../assets/pali-db.js';
 const alphabet=[
@@ -12,6 +12,15 @@ for(const [group,place] of [['k kh g gh ṅ','velar'],['c ch j jh ñ','palatal']
 alphabet.push(['y','like y in yes'],['r','tongue-tip tap or trill'],['l','ordinary l'],['v','light lip and teeth sound'],['s','unvoiced s'],['h','audible breath'],['ḷ','retroflex l'],['ṃ','nasal sign, also written ṁ']);
 const labels={masc:'masculine',fem:'feminine',nt:'neuter',nom:'nominative',acc:'accusative',instr:'instrumental',dat:'dative',abl:'ablative',gen:'genitive',loc:'locative',voc:'vocative',pr:'present',imp:'imperative',opt:'optative',fut:'future',aor:'aorist (past)',cond:'conditional',imperf:'imperfect',perf:'perfect',sg:'singular',pl:'plural',reflx:'middle voice','1st':'1st person','2nd':'2nd person','3rd':'3rd person'};
 export const label=s=>s.split(' ').map(x=>labels[x]||x).join(' · ');
+// Uncertain morphology remains visible in reading mode, but is not a scored fact.
+export function grammarEligible(t){
+ const c=t.context?.length===1&&t.context[0];
+ return !!(c?.grammar&&c.review?.status!=='open'&&c.review?.status!=='abbreviation'&&normalize(t.text)!=='pe');
+}
+export function orderEligible(l){
+ // Source abbreviations and the unpaired colophon are readable, not graded reconstructions.
+ return l.ref!=='mn19'||(!!l.en&&!l.tokens.some(t=>t.context[0]?.review?.status==='abbreviation'));
+}
 export async function curriculum(db,lines){
  lines=[...lines,...guidedLines()];
  const groups=[],byId=new Map(),byRank=new Map();
@@ -50,7 +59,7 @@ export async function curriculum(db,lines){
  function meaningOf(l,t){
   const c=t.context.length===1&&t.context[0];
   if(l.ref!=='mn19'||!l.lesson||!c?.meaning||normalize(t.text)==='pe'||db.rank(t))return;
-  const id='meaning:'+JSON.stringify([t.text,c.lemma,c.meaning].map(normalize));
+  const id='meaning:'+JSON.stringify([t.text,c.review?.skillLemma||c.lemma,c.meaning].map(normalize));
   return {id,kind:'meaning',text:t.text,answer:c.meaning,l,t};
  }
  for(const l of lines)for(const t of l.tokens){
@@ -63,14 +72,14 @@ export async function curriculum(db,lines){
   if(item)return {...item,l,t,text:t.text,answer:x.answer};
  }
  const context=group('Grammar in context');
- for(const l of lines)for(const t of l.tokens)if(t.context.length===1&&t.context[0].grammar){
+ for(const l of lines)for(const t of l.tokens)if(grammarEligible(t)){
   context({id:grammarId(t),kind:'grammar',text:t.text,answer:t.context[0].grammar,l,t});
  }
  const order=group('Sentence structure');
- for(const l of lines)order({id:'order:'+l.id,kind:'order',text:l.ref.toUpperCase()+' · '+l.pi,l});
+ for(const l of lines)if(orderEligible(l))order({id:'order:'+l.id,kind:'order',text:l.ref.toUpperCase()+' · '+l.pi,l});
  function formsOf(t){
   const c=t.context[0],r=db.rank(t);
-  if(!r||c?.tag===null)return [];
+  if(!r||c?.tag===null||c?.review?.status==='open'||c?.review?.status==='abbreviation')return [];
   return (byRank.get(r)||[]).filter(x=>(!c?.tag||c.tag===x.tag)&&x.variants.some(v=>normalize(v)===normalize(c?.variant||t.text)));
  }
  function componentsOf(l,t){
@@ -89,7 +98,7 @@ export async function curriculum(db,lines){
      }
      if(!r)include(contextualItem(l,t));
      for(const {item} of componentsOf(l,t))include(item);
-     if(t.context.length===1)include(byId.get(grammarId(t)));
+     if(grammarEligible(t))include(byId.get(grammarId(t)));
     }
     include(byId.get('order:'+l.id));
    }
