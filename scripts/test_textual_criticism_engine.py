@@ -52,6 +52,20 @@ class Tests(unittest.TestCase):
         self.assertEqual(ma168["relation"],"related-comparator")
         skt=next(w for w in cases["TC-015"]["witnesses"] if w["uid"]=="skt-mps")
         self.assertEqual(skt["review"],"scholar-reported")
+    def test_two_targets_do_not_substitute_for_parallel(self):
+        e=next(e for e in self.d["entries"] if e["id"]=="TC-001")
+        for w in e["witnesses"]:
+            if w["relation"]=="direct-parallel": w["relation"]="target"
+        with self.assertRaises(ValueError): tc.validate(self.d)
+    def test_path_and_jhana_coverage(self):
+        cases={e["id"]:e for e in self.d["entries"]}
+        witnesses={w["uid"]:w for w in cases["TC-001"]["witnesses"]}
+        self.assertEqual(witnesses["sa785"]["relation"],"related-comparator")
+        self.assertEqual(witnesses["sa785"]["review"],"original-excerpt-checked")
+        self.assertEqual(witnesses["up6.080"]["review"],"scholar-reported")
+        self.assertEqual(cases["TC-017"]["category"],"possible-elaboration")
+        self.assertEqual(cases["TC-017"]["stage"],"comparison")
+        self.assertEqual({w["uid"] for w in cases["TC-017"]["witnesses"] if w["relation"]=="direct-parallel"},{"ma205"})
     def test_scan(self):
         with tempfile.TemporaryDirectory() as t:
             p=pathlib.Path(t)/"test.sqlite"

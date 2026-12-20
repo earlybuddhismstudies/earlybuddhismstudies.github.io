@@ -68,11 +68,12 @@ def validate(data):
                     i + ": incomplete collation")
         if e["category"].startswith("probable"):
             if explicit_relations:
-                require(len({w["tradition"] for w in e["witnesses"] if w["review"] in CHECKED
-                             and w["relation"] in {"target", "direct-parallel"}}) >= 2,
-                        i + ": probable needs checked target/parallel in distinct transmission groups")
-                require(any(w["relation"] == "target" and w["review"] in CHECKED for w in e["witnesses"]),
-                        i + ": probable needs checked target")
+                targets = {w["tradition"] for w in e["witnesses"] if w["review"] in CHECKED
+                           and w["relation"] == "target"}
+                parallels = {w["tradition"] for w in e["witnesses"] if w["review"] in CHECKED
+                             and w["relation"] == "direct-parallel"}
+                require(any(a != b for a in targets for b in parallels),
+                        i + ": probable needs checked target and direct parallel in distinct transmission groups")
             require(e["stage"] != "identified" and len({w["uid"] for w in e["witnesses"]
                     if w["review"] in CHECKED}) >= 2, i + ": probable needs two checked texts")
     return dict(entries=len(seen), stages=dict(collections.Counter(e["stage"] for e in data["entries"])),

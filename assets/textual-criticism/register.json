@@ -11,7 +11,7 @@
     "comparative": {
       "citation": "Anālayo (2011), A Comparative Study of the Majjhima-nikāya, vols. I–II",
       "url": "https://www.buddhismuskunde.uni-hamburg.de/en/personen/analayo.htm",
-      "review": "Project-supplied PDF, selected passages"
+      "review": "Project-supplied PDF, selected passages including vol. I pp. 355–358 and vol. II pp. 657–661 checked."
     },
     "history": {
       "citation": "Sujato, A History of Mindfulness, chs. 12–16",
@@ -86,35 +86,43 @@
       "passage": "MN III 72–75; MN 117, definitions of right view through livelihood",
       "category": "probable-scholastic-influence",
       "stage": "comparison",
-      "hypothesis": "An exegetical layer may have attached event-oriented definitions to an exposition of the supporting factors of right samādhi.",
+      "hypothesis": "An exegetical layer may have attached dual definitions to a gradual exposition of right samādhi and its supports; do not identify the noble definitions automatically with a momentary path.",
       "witnesses": [
         {
           "uid": "mn117",
           "locator": "MN III 72–75",
-          "url": "https://origin.dhammatalks.org/suttas/MN/MN117.html",
-          "review": "translation-checked",
-          "reading": "Dual definitions, including lokuttara maggaṅga; seven supports and corrective functions."
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/pi/mn117.html",
+          "review": "original-excerpt-checked",
+          "reading": "Dual definitions of right view, intention, speech, action and livelihood: meritorious with influxes versus noble, influx-free, supramundane path-factors. Right view, effort and mindfulness work together in correction; sequence from view to liberation remains.",
+          "relation": "target",
+          "tradition": "Pāli"
         },
         {
           "uid": "ma189",
           "locator": "T I 735b–736",
-          "url": "https://www.buddhaspace.org/main/modules/dokuwiki/agama2%3A%E4%B8%AD%E9%98%BF%E5%90%AB%E7%B6%93%E5%8D%B7%E7%AC%AC%E5%9B%9B%E5%8D%81%E4%B9%9D",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/lzh/ma189.html",
           "review": "original-excerpt-checked",
-          "reading": "Seven supporting factors; right view generates right intention etc.; no corresponding dual definition in the collated account."
+          "reading": "Seven supports; one paired wrong/right definition for each of first five factors, four efforts, four mindfulness establishments, four jhānas as right concentration. No counterpart to MN dual definitions in these excerpts. Right view generates succeeding factors; eight factors for trainee, ten for arahant.",
+          "relation": "direct-parallel",
+          "tradition": "MĀ"
         },
         {
           "uid": "up6.080",
-          "locator": "D 4094 nyu 43b7 ff.",
+          "locator": "D 4094 nyu 43b7–47b4; Q 5595 thu 83a7–87b2",
           "url": "https://suttacentral.net/up6.080",
           "review": "scholar-reported",
-          "reading": "No matching supramundane factor definitions, reported by Anālayo."
+          "reading": "No matching supramundane factor definitions, reported by Anālayo.",
+          "relation": "direct-parallel",
+          "tradition": "Tibetan Upāyikā"
         },
         {
           "uid": "sa785",
           "locator": "T II 203–204",
-          "url": "https://suttacentral.net/sa785",
-          "review": "scholar-reported",
-          "reading": "Related dual path exposition, not a direct parallel; independent collation pending."
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/lzh/sa785.html",
+          "review": "original-excerpt-checked",
+          "reading": "Dual definitions across all eight factors. Noble variants involve contemplation of the four truths, right effort is sustained, right mindfulness includes remembering, and right concentration has stability terminology in both variants. No explicit pair of jhāna formulas.",
+          "relation": "related-comparator",
+          "tradition": "SĀ"
         }
       ],
       "scholarship": [
@@ -125,8 +133,8 @@
         },
         {
           "source": "comparative",
-          "locator": "pp. 660–661",
-          "claim": "Possible incorporation of oral exegesis; comparable SĀ teaching is not a direct parallel."
+          "locator": "pp. 657–661, esp. p. 659 n. 103",
+          "claim": "Anālayo considers incorporation of oral exegesis; SĀ teaching is related rather than a direct parallel. He also identifies a formula error in MĀ, and notes a different formula confusion in Tibetan, so the shorter recension is not uniformly pristine."
         },
         {
           "source": "harvey",
@@ -136,17 +144,20 @@
       ],
       "alternatives": [
         "Loss or deliberate abbreviation in the other recensions.",
-        "An early shared exegetical distinction may coexist with a gradual training model; occurrence in another collection prevents treating it as exclusively Theravāda."
+        "An early shared exegetical distinction may coexist with a gradual training model; occurrence in another collection prevents treating it as exclusively Theravāda.",
+        "Related dual definitions could derive from shared earlier exegesis, parallel editorial developments, or redistribution between discourse collections."
       ],
       "counterevidence": [
         "The early path framework is shared; do not extend suspicion to the opening definition of sammāsamādhi or to the whole discourse.",
         "SĀ 785 and 789 attest related distinctions in another transmission.",
-        "TC-012: SN 25.1, SN 55.5, SN 48.18 and MN 142 constrain an exclusively momentary interpretation, but do not invalidate every distinction between ordinary and noble factors."
+        "TC-012: SN 25.1, SN 55.5, SN 48.18 and MN 142 constrain an exclusively momentary interpretation, but do not invalidate every distinction between ordinary and noble factors.",
+        "SĀ 785 applies dual definitions to all eight factors and describes sustained effort even in the noble version. The dichotomy does not entail two distinct jhāna techniques or an instantaneous path.",
+        "MĀ 189 explicitly includes four jhānas in noble right concentration and ties the path to removing unwholesome states and cultivating wholesome ones; it does not settle whether jhāna outside that path exists."
       ],
-      "next": "Check the entire original MĀ 189, Tibetan quotation, SĀ 785 and SĀ 789 in pinned editions; map each definition separately.",
+      "next": "Audit Tibetan original, SĀ 789, DĀ 12 and Sanskrit fragments; pin editions and align each definition. Do not treat fragmentary absence as omission.",
       "phenomenon": "functional-shift",
-      "direction": "See working assessment and alternatives; no additional direction established in this revision.",
-      "independence": "Witness relationships and genealogical independence require explicit audit; distinct UIDs are not necessarily independent."
+      "direction": "Possible expansion of a shared gradual-path discourse by scholastic dual definitions; shared dual distinctions elsewhere mean neither sectarian exclusivity nor historical direction is demonstrated.",
+      "independence": "MN and MĀ are distinct transmission groups for this discourse. Tibetan quotation and MĀ may share Sarvāstivāda-related ancestry; SĀ 785 is related teaching, not an independent direct parallel."
     },
     {
       "id": "TC-002",
@@ -1070,6 +1081,65 @@
         "No lexical marker, securely dated insertion, or direct independent parallel demonstrates Abhidhamma influence in the contested clauses."
       ],
       "next": "Compare MN 117/MĀ 189, MN 26/MĀ 204 and MN 64/MĀ 205, distinguish jhāna from sammāsamādhi, and inspect Polak's wider argument and counterarguments."
+    },
+    {
+      "id": "TC-017",
+      "title": "Jhāna and aggregate analysis in MN 64 and MĀ 205",
+      "passage": "MN I 435–437; MĀ 205 T I 779b–780a, path for abandoning the five lower fetters",
+      "category": "possible-elaboration",
+      "stage": "comparison",
+      "phenomenon": "textual-expansion",
+      "direction": "MN has a more extensive aggregate/predicate formula; this is a candidate expansion, not established chronology or demonstrated Abhidhamma influence.",
+      "independence": "MN and MĀ are distinct discourse recensions. Tibetan and Sanskrit partial witnesses reported by Anālayo do not cover the critical jhāna passage; related Pāli formulas are not independent witnesses.",
+      "hypothesis": "The repeated five-aggregate analysis with eleven predicates in MN 64 may be an expansion of a less enumerative insight formula. Both recensions nevertheless connect the attainments to liberating discernment and abandonment of fetters; the case concerns the analysis formula rather than the authenticity of jhāna or insight.",
+      "witnesses": [
+        {
+          "uid": "mn64",
+          "locator": "MN I 435–437, jhāna and immaterial attainment passages",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/pi/mn64.html",
+          "review": "original-excerpt-checked",
+          "relation": "target",
+          "tradition": "Pāli",
+          "reading": "Early passage describes understanding escape from arisen fetters and abandoning them with underlying tendencies. First jhāna follows seclusion, abandoning unwholesome states and calming bodily disturbance; analysis of five aggregates with eleven predicates and turning toward deathless; arahantship or non-returning. Four mental aggregates in immaterial attainments."
+        },
+        {
+          "uid": "ma205",
+          "locator": "T I 779b–780a, path response and attainment sequence",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/lzh/ma205.html",
+          "review": "original-excerpt-checked",
+          "relation": "direct-parallel",
+          "tradition": "MĀ",
+          "reading": "Explicit path answer: not overwhelmed by fetters and knowing how to abandon arisen fetters. Jhānas followed by contemplation of arising and passing of feeling/experience; if influxes not ended, progress to next attainment. At nothingness, fuller contemplation of feeling and non-clinging leads to liberation."
+        },
+        {
+          "uid": "an4.124",
+          "locator": "AN II 128",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/pi/an4.124.html",
+          "review": "original-excerpt-checked",
+          "relation": "related-comparator",
+          "tradition": "Pāli",
+          "reading": "Comparable aggregate/predicate formula with a different outcome; see TC-016."
+        }
+      ],
+      "scholarship": [
+        {
+          "source": "comparative",
+          "locator": "vol. I, pp. 355–358",
+          "claim": "Anālayo describes different presentations of the path, insight practice and outcomes in the two recensions. Partial Tibetan and Sanskrit parallels do not establish the disputed attainment formula. The specific expansion hypothesis is EBS's, not attributed to Anālayo."
+        }
+      ],
+      "alternatives": [
+        "MĀ could abbreviate an older analytic formula, or both recensions could have independently edited shared material.",
+        "A longer formula can be mnemonic or pedagogical rather than scholastic; formula reuse alone does not demonstrate Abhidhamma influence.",
+        "The two versions may emphasize different aspects of insight and progression without doctrinal incompatibility."
+      ],
+      "counterevidence": [
+        "Both directly checked recensions connect jhāna to insight and emancipation; this is not evidence that the whole insight or jhāna sequence is late.",
+        "MĀ contains a fuller contemplation formula at the sphere of nothingness, so its presentation is not uniformly shorter.",
+        "Neither recension settles whether insight is concurrent with jhāna, occurs immediately afterward, or uses recollection; do not infer timing from the formula alone.",
+        "No independently collated third witness or dated textual insertion establishes direction."
+      ],
+      "next": "Pin Pāli and Chinese editions and segment ranges; compare AN 9.36 and related formulas, and investigate Tibetan and Sanskrit coverage separately."
     }
   ]
 }
