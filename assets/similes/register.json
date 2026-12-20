@@ -2,7 +2,7 @@
   "schema": 1,
   "updated": "2026-12-20",
   "coverage": {
-    "phase": "MN 12 selected later passages and T 757 comparative review; MN 1–10 continuing parallel audit",
+    "phase": "MN 13–16 selected explanatory imagery and parallel checking; previous MN context audit remains pending",
     "corpus_scan": "Pāli MN automated marker screening succeeded; manual contextual review pending",
     "scope": [
       "DN",
@@ -18,7 +18,7 @@
       "early Tibetan",
       "other independently assessed early witnesses"
     ],
-    "limitations": "Selected passages in MN 3, 5–12, 20, 22, 25, 39, 119, DN 22, AN 5.28, MĀ 87, 91, 93, 98, 103, 178, EĀ 12.1, 27.2 and Sanskrit SF 172. No exhaustive discourse or corpus inventory claimed. Most occurrences remain excerpt-checked. Added destination, austerity and archer imagery in MN 12, T 757, MN 36 and MN 85. T 757 is included as a comparative witness, with recensional differences and dating not established. Illustrations for this batch remain pending.",
+    "limitations": "Selected passages in MN 3, 5–12, 20, 22, 25, 39, 119, DN 22, AN 5.28, MĀ 87, 91, 93, 98, 103, 178, EĀ 12.1, 27.2 and Sanskrit SF 172. No exhaustive discourse or corpus inventory claimed. Most occurrences remain excerpt-checked. Added destination, austerity and archer imagery in MN 12, T 757, MN 36 and MN 85. T 757 is included as a comparative witness, with recensional differences and dating not established. Illustrations for this batch remain pending. New selected passages in MN 13, 15, 16, 53, 129; MĀ 89, 99, 100, 206; EĀ 21.9, 51.4; T 50, 53, 55; SN 22.101, AN 7.71 and SĀ 263. MN 14 reviewed for pedagogical comparison at passage level; its mountain-shadow parallels are registered separately. Further parallel and source-context work remains.",
     "run": "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/50654759748",
     "selection": "Reader collection prioritizes teaching parables and self-contained worked explanatory examples. Brief descriptions, figurative titles, lexical metaphors and subsidiary images are retained in the research archive only. Classification is editorial, distinct from textual review."
   },
@@ -4302,6 +4302,566 @@
         "type": "descriptive",
         "reason": "A brief comparison of the disciples’ speed and skill, rather than a developed explanation of a Dhamma teaching."
       }
+    },
+    {
+      "id": "beauty-and-aging",
+      "title": "The changing appearance",
+      "kind": "Illustrative example",
+      "aliases": [
+        "aging",
+        "old age",
+        "illness",
+        "death",
+        "form",
+        "rūpa",
+        "ādīnava",
+        "impermanence",
+        "beauty"
+      ],
+      "topics": [
+        "Impermanence",
+        "Body contemplation",
+        "Sensual pleasures",
+        "Renunciation"
+      ],
+      "summary": "The changing appearance of the same person illustrates the allure and drawbacks of form.",
+      "retelling": "Imagine seeing a person in youth, and then encountering that same person many years later, now aged and frail. Imagine seeing the person again during illness, and finally observing the changes that follow death. At each point the Buddha asks whether the earlier appearance has remained. The monastics recognize that it has changed.",
+      "meaning": "MN 13 explicitly uses a hypothetical sequence, not a figurative title. It distinguishes the enjoyment derived from appearance (assāda), the vulnerability of form to aging, illness and death (ādīnava), and abandoning desire and passion for form (nissaraṇa). The example concerns the instability of form itself, not the worth of the person depicted.",
+      "practice": "Notice that attraction does not remove change. The discourse invites understanding allure, drawbacks and escape together, rather than contempt for the body or for aging people.",
+      "comparison": "MĀ 99, T 53 and EĀ 21.9 preserve the same sequence of youthful appearance, aging, illness and death. Details and decomposition stages differ. This example is not merged with the charnel-ground meditation in MN 10: the immediate teaching application is the drawback of form, not the explicit repeated comparison with one's own body.",
+      "related": [
+        "/similes/charnel-ground-body.html",
+        "/similes/dyed-cloth.html"
+      ],
+      "occurrences": [
+        {
+          "id": "beauty-and-aging-mn13-1",
+          "uid": "mn13",
+          "label": "MN 13 · Mahādukkhakkhandhasutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Allure and drawback of form; continuous sequence",
+          "url": "https://suttacentral.net/mn13",
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN13.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked; full original-language collation pending.",
+          "variant": "The discourse describes the same person across youth, aging, illness and death."
+        },
+        {
+          "id": "beauty-and-aging-ma99-1",
+          "uid": "ma99",
+          "label": "MĀ 99 · 苦陰經",
+          "language": "lzh",
+          "edition": "Taishō T 26",
+          "locator": "Form: allure and drawback",
+          "url": "https://suttacentral.net/ma99",
+          "reading": "https://canon.pragmaticdharma.org/t/ma99",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": "若見彼姝而於後時極大衰老",
+          "translation": "If one later sees that same woman grown very old.",
+          "credit": "EBS rendering of a short checked source excerpt; full passage collation pending.",
+          "variant": "Similar progression, with details of burial or burning."
+        },
+        {
+          "id": "beauty-and-aging-t53-1",
+          "uid": "t53",
+          "label": "T 53 · 佛說苦陰經",
+          "language": "lzh",
+          "edition": "Taishō T 53",
+          "locator": "Form: enjoyment and deterioration",
+          "url": "https://suttacentral.net/t53",
+          "reading": "https://canon.pragmaticdharma.org/t/t53",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked; full original-language collation pending.",
+          "variant": "Parallel succession of old age, illness, death and decomposition."
+        },
+        {
+          "id": "beauty-and-aging-ea21-9-1",
+          "uid": "ea21.9",
+          "label": "EĀ 21.9",
+          "language": "lzh",
+          "edition": "Taishō T 125",
+          "locator": "Form: allure and great danger",
+          "url": "https://suttacentral.net/ea21.9",
+          "reading": "https://canon.pragmaticdharma.org/t/ea21.9",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked; full original-language collation pending.",
+          "variant": "The same sequence; includes comparison of the aging body to an old cart within the description, not counted independently."
+        }
+      ],
+      "parallelLeads": [],
+      "selection": {
+        "status": "included",
+        "type": "worked-example",
+        "reason": "A concrete explanatory example, with explicit teaching application."
+      },
+      "references": []
+    },
+    {
+      "id": "mountain-shadow",
+      "title": "The mountain’s evening shadow",
+      "aliases": [
+        "mountain",
+        "shadow",
+        "sunset",
+        "remorse",
+        "good deeds",
+        "kamma",
+        "chāyā"
+      ],
+      "topics": [
+        "Ethical conduct",
+        "Kamma",
+        "Study & understanding"
+      ],
+      "summary": "Past actions bear upon the mind as a mountain’s evening shadow extends across the ground.",
+      "retelling": "As the sun sinks, a mountain casts its shadow over the land. In the Chinese discourses on the dangers of sensual desire, a person nearing death recalls harmful actions of body, speech and mind; those deeds overshadow the person in the same way, bringing regret. MN 129 uses the image also for the recollection of good conduct, which brings reassurance.",
+      "meaning": "The four Chinese passages connect harmful conduct rooted in sensual desire with remorse near death. MN 129 gives a related independent use of the image in two contrasting teachings: the fool is distressed by prior misconduct, while the discerning person is reassured by good conduct. The comparison illustrates present experience of one's past actions and their implications in the discourse.",
+      "practice": "The image gives a concrete reason to abandon harmful conduct and cultivate good actions now. The two uses in MN 129 prevent treating the shadow itself as an exclusively negative symbol.",
+      "comparison": "MĀ 99, MĀ 100, T 53 and T 55 preserve the deathbed image in the discussion of the drawbacks of sensuality. It is not present in the corresponding checked Pāli MN 13–14 passages. MN 129 is a related application, not a discourse parallel to MN 13–14, and repeats the image in positive and negative contexts.",
+      "related": [
+        "/similes/cool-pond-and-liberation.html"
+      ],
+      "occurrences": [
+        {
+          "id": "mountain-shadow-ma99-1",
+          "uid": "ma99",
+          "label": "MĀ 99 · 苦陰經",
+          "language": "lzh",
+          "edition": "Taishō T 26",
+          "locator": "Drawbacks of sensual pleasure · deathbed remorse",
+          "url": "https://suttacentral.net/ma99",
+          "reading": "https://canon.pragmaticdharma.org/t/ma99",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": "猶日將沒大山崗側，影障覆地",
+          "translation": "Like the sun about to set beside a mountain, its shadow covering the ground.",
+          "credit": "EBS rendering of a short checked source excerpt; full passage collation pending.",
+          "variant": "Setting sun behind a mountain casts a covering shadow."
+        },
+        {
+          "id": "mountain-shadow-ma100-1",
+          "uid": "ma100",
+          "label": "MĀ 100 · 苦陰經",
+          "language": "lzh",
+          "edition": "Taishō T 26",
+          "locator": "Drawbacks of sensual pleasure · deathbed remorse",
+          "url": "https://suttacentral.net/ma100",
+          "reading": "https://canon.pragmaticdharma.org/t/ma100",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked; full original-language collation pending.",
+          "variant": "Same image, addressed to Mahānāma."
+        },
+        {
+          "id": "mountain-shadow-t53-1",
+          "uid": "t53",
+          "label": "T 53 · 佛說苦陰經",
+          "language": "lzh",
+          "edition": "Taishō T 53",
+          "locator": "Drawbacks of sensual pleasure · deathbed remorse",
+          "url": "https://suttacentral.net/t53",
+          "reading": "https://canon.pragmaticdharma.org/t/t53",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked; full original-language collation pending.",
+          "variant": "Shadow of mountains as the sun sets; harmful deeds weigh upon the dying person."
+        },
+        {
+          "id": "mountain-shadow-t55-1",
+          "uid": "t55",
+          "label": "T 55 · 佛說苦陰因事經",
+          "language": "lzh",
+          "edition": "Taishō T 55",
+          "locator": "Drawbacks of sensual pleasure · deathbed remorse",
+          "url": "https://suttacentral.net/t55",
+          "reading": "https://canon.pragmaticdharma.org/t/t55",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked; full original-language collation pending.",
+          "variant": "Same image in a discourse addressed to Mahānāma."
+        },
+        {
+          "id": "mountain-shadow-mn129-1",
+          "uid": "mn129",
+          "label": "MN 129 · Bālapaṇḍitasutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Fool · third experience of suffering",
+          "url": "https://suttacentral.net/mn129",
+          "reading": "https://frankksutta.github.io/lucid24.github.io/mn/main/mn129/index.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": "mahataṃ pabbatakūṭānaṃ chāyā sāyanhasamayaṃ pathaviyā olambanti",
+          "translation": "The shadows of great mountain peaks fall upon the ground in the evening.",
+          "credit": "EBS rendering of a short checked source excerpt; full passage collation pending.",
+          "variant": "Remorse over past misconduct; evening shadow falls across earth."
+        },
+        {
+          "id": "mountain-shadow-mn129-2",
+          "uid": "mn129",
+          "label": "MN 129 · Bālapaṇḍitasutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Wise person · third experience of happiness",
+          "url": "https://suttacentral.net/mn129",
+          "reading": "https://frankksutta.github.io/lucid24.github.io/mn/main/mn129/index.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked; full original-language collation pending.",
+          "variant": "Same image explicitly reapplied to good actions and reassurance."
+        }
+      ],
+      "parallelLeads": [],
+      "kind": "Simile",
+      "selection": {
+        "status": "included",
+        "type": "worked-example",
+        "reason": "A concrete explanatory example, with explicit teaching application."
+      },
+      "references": []
+    },
+    {
+      "id": "mirror-and-self-review",
+      "title": "The mirror and self-examination",
+      "aliases": [
+        "mirror",
+        "reflection",
+        "water",
+        "self-review",
+        "paccavekkhati",
+        "ādāsa",
+        "joy",
+        "purity",
+        "pāpiccha"
+      ],
+      "topics": [
+        "Ethical conduct",
+        "Purification",
+        "Right effort",
+        "Jhāna & samādhi",
+        "Study & understanding"
+      ],
+      "summary": "Looking into a mirror illustrates honest ethical self-review and joy in the absence of faults.",
+      "retelling": "A person checks their reflection in a bright mirror or a vessel of clear water. If they discover a mark on their face, they try to remove it. If there is no mark, they are pleased that their face is clean. Mahāmoggallāna asks practitioners to examine their own qualities in the same manner: abandon faults where they are present, and rejoice and continue cultivating wholesome qualities when those faults are absent.",
+      "meaning": "MN 15 is spoken by Mahāmoggallāna, not the Buddha. It begins with the qualities that make a person difficult to admonish, then reverses the perspective: examine those same qualities in oneself. The mirror illustrates a double response: effort to abandon what is unskillful and glad, joyful development of what is skillful where a fault has been abandoned. MĀ 89 and T 50 extend this second response from gladness through further meditative development and liberation.",
+      "practice": "Examine a particular quality honestly, rather than simply assuming purity or condemning oneself. If a fault is present, work to abandon it; if absent, recognize its absence with joy and continue the training. The Chinese sequence supplies direct textual support for an ethical starting point for samādhi, without by itself resolving all questions about jhāna.",
+      "comparison": "MN 15 uses the mirror or clear water once at the end of the review. MĀ 89 and T 50 use the mirror twice, first with bad desires and then with ingratitude at the end of the review; both extend the sequence to calm, happiness, samādhi, knowledge and liberation. The lists of faults differ. A Tibetan parallel is listed but its mirror passage has not been checked. MN 61 has a related mirror image to review later.",
+      "related": [
+        "/similes/polishing-bronze-bowl.html",
+        "/similes/dyed-cloth.html",
+        "/similes/peg-displaces-peg.html"
+      ],
+      "occurrences": [
+        {
+          "id": "mirror-and-self-review-mn15-1",
+          "uid": "mn15",
+          "label": "MN 15 · Anumānasutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Closing self-review",
+          "url": "https://suttacentral.net/mn15",
+          "reading": "https://dhammaquelle.ch/en/bibliothek/mn/mn15",
+          "status": "excerpt-checked",
+          "speaker": "Mahāmoggallāna",
+          "role": "affirmed teaching",
+          "original": "ādāse vā parisuddhe pariyodāte, acche vā udakapatte, sakaṁ mukhanimittaṁ paccavekkhamāno",
+          "translation": "Examining the reflection of one’s own face in a clean, bright mirror or clear vessel of water.",
+          "credit": "EBS rendering of a short checked source excerpt; full passage collation pending.",
+          "variant": "Mirror or clear water; effort when blemishes are present, joy and wholesome training when absent."
+        },
+        {
+          "id": "mirror-and-self-review-ma89-1",
+          "uid": "ma89",
+          "label": "MĀ 89 · 比丘請經",
+          "language": "lzh",
+          "edition": "Taishō T 26",
+          "locator": "Self-review · bad desires",
+          "url": "https://suttacentral.net/ma89",
+          "reading": "https://canon.pragmaticdharma.org/t/ma89",
+          "status": "excerpt-checked",
+          "speaker": "Mahāmoggallāna",
+          "role": "affirmed teaching",
+          "original": "猶有目人以鏡自照，則見其面淨及不淨",
+          "translation": "Like a person with sight looking in a mirror, seeing whether the face is clean or not.",
+          "credit": "EBS rendering of a short checked source excerpt; full passage collation pending.",
+          "variant": "First explicit mirror comparison; cleanliness brings gladness."
+        },
+        {
+          "id": "mirror-and-self-review-ma89-2",
+          "uid": "ma89",
+          "label": "MĀ 89 · 比丘請經",
+          "language": "lzh",
+          "edition": "Taishō T 26",
+          "locator": "Self-review · ingratitude",
+          "url": "https://suttacentral.net/ma89",
+          "reading": "https://canon.pragmaticdharma.org/t/ma89",
+          "status": "excerpt-checked",
+          "speaker": "Mahāmoggallāna",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked; full original-language collation pending.",
+          "variant": "Second explicit mirror comparison; followed by the progression through joy, calm, samādhi and liberation."
+        },
+        {
+          "id": "mirror-and-self-review-t50-1",
+          "uid": "t50",
+          "label": "T 50 · 受歲經",
+          "language": "lzh",
+          "edition": "Taishō T 50",
+          "locator": "Self-review · bad desires",
+          "url": "https://suttacentral.net/t50",
+          "reading": "https://deerpark.app/cbeta/T0050",
+          "status": "excerpt-checked",
+          "speaker": "Mahāmoggallāna",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked; full original-language collation pending.",
+          "variant": "First mirror comparison, directed at bad desires."
+        },
+        {
+          "id": "mirror-and-self-review-t50-2",
+          "uid": "t50",
+          "label": "T 50 · 受歲經",
+          "language": "lzh",
+          "edition": "Taishō T 50",
+          "locator": "Self-review · ingratitude",
+          "url": "https://suttacentral.net/t50",
+          "reading": "https://deerpark.app/cbeta/T0050",
+          "status": "excerpt-checked",
+          "speaker": "Mahāmoggallāna",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked; full original-language collation pending.",
+          "variant": "Second mirror comparison; the passage continues through meditation and liberation."
+        }
+      ],
+      "parallelLeads": [
+        {
+          "uid": "up4.081",
+          "url": "https://suttacentral.net/up4.081",
+          "relation": "Listed Tibetan discourse parallel; image not checked"
+        },
+        {
+          "uid": "mn61",
+          "url": "https://suttacentral.net/mn61",
+          "relation": "Related mirror image; separate teaching application to review"
+        }
+      ],
+      "kind": "Simile",
+      "selection": {
+        "status": "included",
+        "type": "parable",
+        "reason": "A developed illustrative situation with explicit application to spiritual training."
+      },
+      "references": []
+    },
+    {
+      "id": "hen-and-eggs",
+      "title": "The hen and her eggs",
+      "aliases": [
+        "hen",
+        "eggs",
+        "incubation",
+        "chicks",
+        "hatching",
+        "conditions",
+        "development",
+        "bhāvanā",
+        "kukkuṭī"
+      ],
+      "topics": [
+        "Training",
+        "Right effort",
+        "Liberation",
+        "Jhāna & samādhi"
+      ],
+      "summary": "Awakening becomes possible through developing the conditions, just as chicks can hatch when their eggs are properly cared for.",
+      "retelling": "A hen has laid a clutch of eggs. She sits on them, keeps them warm and tends them until they are ready to hatch. Even if she never forms the wish that the chicks should emerge, they can break through their shells. In the versions that contrast both cases, a hen who neglects her eggs cannot make them hatch merely by wishing for it.",
+      "meaning": "MN 16 applies this image to abandoning five obstacles and five bonds of the mind, developing four bases of spiritual power and exertion: the practitioner is capable of awakening. MĀ 206 also concludes with fifteen factors, while EĀ 51.4 explicitly contrasts neglect and care and applies them to the decrease or growth of wholesome qualities. MN 53 uses the image for the trainee's developed practice, including virtue, sense restraint and jhāna. SN 22.101, AN 7.71 and SĀ 263 apply the contrast to developing the awakening-related qualities rather than merely wishing for release.",
+      "practice": "The story does not dismiss wholesome aspiration; it distinguishes aspiration alone from actually developing the conditions the discourses specify. Each text supplies its own account of those conditions.",
+      "comparison": "MN 16 and MĀ 206 have the positive image; EĀ 51.4 gives both failed and successful incubation (including a negative wish in the successful case). MN 53, SN 22.101, AN 7.71 and SĀ 263 are related deployments of the same motif, not additional recensions of MN 16. Count each uninterrupted positive/negative comparison as one occurrence per discourse. Other listed partial parallels to MN 16 require review.",
+      "related": [
+        "/similes/polishing-bronze-bowl.html",
+        "/similes/mirror-and-self-review.html",
+        "/similes/bath-powder-first-jhana.html"
+      ],
+      "occurrences": [
+        {
+          "id": "hen-and-eggs-mn16-1",
+          "uid": "mn16",
+          "label": "MN 16 · Cetokhilasutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Conclusion · fifteen factors",
+          "url": "https://suttacentral.net/mn16",
+          "reading": "https://www.thebuddhaswords.net/mn/mn16.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": "Seyyathāpi, bhikkhave, kukkuṭiyā aṇḍāni aṭṭha vā dasa vā dvādasa vā.",
+          "translation": "Suppose, mendicants, a hen had eight, ten or twelve eggs.",
+          "credit": "EBS rendering of a short checked source excerpt; full passage collation pending.",
+          "variant": "Hen cares for eggs; chicks can emerge without an explicit wish."
+        },
+        {
+          "id": "hen-and-eggs-ma206-1",
+          "uid": "ma206",
+          "label": "MĀ 206 · 心穢經",
+          "language": "lzh",
+          "edition": "Taishō T 26",
+          "locator": "Conclusion · fifteen factors",
+          "url": "https://suttacentral.net/ma206",
+          "reading": "https://canon.pragmaticdharma.org/t/ma206",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": "猶如雞生十卵，或十二，隨時覆蓋，隨時溫暖，隨時看視",
+          "translation": "Like a hen laying ten or twelve eggs, covering, warming and tending them at the right times.",
+          "credit": "EBS rendering of a short checked source excerpt; full passage collation pending.",
+          "variant": "Hen covers, warms and watches eggs at appropriate times; chick breaks out."
+        },
+        {
+          "id": "hen-and-eggs-ea51-4-1",
+          "uid": "ea51.4",
+          "label": "EĀ 51.4",
+          "language": "lzh",
+          "edition": "Taishō T 125",
+          "locator": "Contrast · five obstructions and five bonds",
+          "url": "https://suttacentral.net/ea51.4",
+          "reading": "https://canon.pragmaticdharma.org/t/ea51.4",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked; full original-language collation pending.",
+          "variant": "Two paired cases; poor care prevents hatching despite a wish, proper care succeeds despite a negative wish."
+        },
+        {
+          "id": "hen-and-eggs-mn53-1",
+          "uid": "mn53",
+          "label": "MN 53 · Sekhasutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Practice of the trainee",
+          "url": "https://suttacentral.net/mn53",
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN53.html",
+          "status": "excerpt-checked",
+          "speaker": "Ānanda",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked; full original-language collation pending.",
+          "variant": "Positive incubation applied to virtue, restraint, other training qualities and jhāna."
+        },
+        {
+          "id": "hen-and-eggs-sn22-101-1",
+          "uid": "sn22.101",
+          "label": "SN 22.101 · Vāsijaṭasutta",
+          "language": "pi",
+          "edition": "Pāli SN",
+          "locator": "Development · paired incubation",
+          "url": "https://suttacentral.net/sn22.101",
+          "reading": "https://www.dhammatalks.org/suttas/SN/SN22_101.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked; full original-language collation pending.",
+          "variant": "Seven sets of awakening-related qualities; wishes alone do not release."
+        },
+        {
+          "id": "hen-and-eggs-an7-71-1",
+          "uid": "an7.71",
+          "label": "AN 7.71 · Bhāvanāsutta",
+          "language": "pi",
+          "edition": "Pāli AN",
+          "locator": "Development · paired incubation",
+          "url": "https://suttacentral.net/an7.71",
+          "reading": "https://uposatha.org/be/suttas/an7.71/en",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked; full original-language collation pending.",
+          "variant": "Similar paired comparison, applied to the seven sets."
+        },
+        {
+          "id": "hen-and-eggs-sa263-1",
+          "uid": "sa263",
+          "label": "SĀ 263 · 應說",
+          "language": "lzh",
+          "edition": "Taishō T 99",
+          "locator": "Development · paired incubation",
+          "url": "https://suttacentral.net/sa263",
+          "reading": "https://canon.pragmaticdharma.org/t/sa263",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked; full original-language collation pending.",
+          "variant": "Development of the awakening-related qualities makes liberation possible; contrast of poor and proper care."
+        }
+      ],
+      "parallelLeads": [
+        {
+          "uid": "an10.14",
+          "url": "https://suttacentral.net/an10.14",
+          "relation": "Related partial discourse parallel; hen image not established"
+        },
+        {
+          "uid": "an5.205",
+          "url": "https://suttacentral.net/an5.205",
+          "relation": "Related mental obstacles passage; image not checked"
+        },
+        {
+          "uid": "an5.206",
+          "url": "https://suttacentral.net/an5.206",
+          "relation": "Related mental bonds passage; image not checked"
+        }
+      ],
+      "kind": "Simile",
+      "selection": {
+        "status": "included",
+        "type": "parable",
+        "reason": "A developed illustrative situation with explicit application to spiritual training."
+      },
+      "references": []
     }
   ]
 }
