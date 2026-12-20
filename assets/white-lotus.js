@@ -9,7 +9,7 @@ export function siteCurrent(p){
  if(p.startsWith('/pali/')||p.startsWith('/dhammapada'))return '/pali/';
  if(p.startsWith('/study/')||p==='/concepts-archive.html')return '/concepts.html';
  if(p.startsWith('/texts/') && p!=='/texts/dhamma-path.html')return '/texts/sutta-studies.html';
- if(/^\/(buddha|people|world-|rejected-|women-|lay-|faq)/.test(p))return '/thematic-studies.html';
+ if(/^\/(ethical-purification-to-jhana|buddha|people|world-|rejected-|women-|lay-|faq)/.test(p))return '/thematic-studies.html';
  return p;
 }
 function make(tag,cls,txt){
