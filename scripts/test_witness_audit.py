@@ -1,5 +1,5 @@
 import unittest
-from witness_audit import Body, inspect, locate, folios
+from witness_audit import Body, inspect, locate, folios, review_link
 
 
 class Audit(unittest.TestCase):
@@ -40,3 +40,14 @@ class Audit(unittest.TestCase):
         part = "<p><a class='acip-vp' id='acip-vp146.1B'></a>ཀ</p>"
         with self.assertRaises(ValueError):
             folios("<article id='up' lang='xct'>" + part * 2 + "</article>")
+
+    def test_same_mn_distinct_sources(self):
+        pages = {'165a': ['ཀ'] * 7}
+        self.assertEqual(review_link('up3.064', 'mn43', pages)['start'], '165a4')
+        other = review_link('up9.008', 'mn43', pages)
+        self.assertEqual(other['status'], 'ambiguous')
+        self.assertNotIn('start', other)
+
+    def test_no_anchor_inheritance(self):
+        self.assertEqual(review_link('up6.005', 'mn35#9.6', {}), {})
+        self.assertEqual(review_link('up3.059', 'mn18#16.1-#18.1', {}), {})

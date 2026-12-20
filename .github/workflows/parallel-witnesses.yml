@@ -25,8 +25,8 @@ jobs:
           }
           inventory sc-data c36ef7d039acb7ec7b17ad0c0293b5a7755817c5
           inventory bilara-data 8105c9fa86e604e7aa7399fc3b2453faceac9686
-          git -C sc-data sparse-checkout set --no-cone /relationship/new_parallels.json /html_text/san/sutta/sf/ /html_text/xct/sutta/up.html /html_text/xct/sutta/d/
-          git -C bilara-data sparse-checkout set --no-cone /root/san/sutta/sf/
+          git -C sc-data sparse-checkout set --no-cone /relationship/new_parallels.json /html_text/san/sutta/sf/ /html_text/xct/sutta/up.html /html_text/xct/sutta/d/ /html_text/en/xct/sutta/up/up4.081.html /html_text/en/xct/sutta/up/up6.005.html
+          git -C bilara-data sparse-checkout set --no-cone /root/san/sutta/sf/ /root/pli/ms/sutta/mn/mn15_root-pli-ms.json /root/pli/ms/sutta/mn/mn35_root-pli-ms.json
           for repo in sc-data bilara-data; do
             git -C "$repo" checkout -q --detach FETCH_HEAD
           done

@@ -145,6 +145,47 @@ def locate(pages, start, end):
                 status='range-candidate' if end else 'start-only')
 
 
+def translation_check(uid, mn, cues, english):
+    """Check editorial review inputs. Never promote a translation to a Tibetan reading."""
+    path = Path(f'sc-data/html_text/en/xct/sutta/up/{uid}.html')
+    raw = path.read_bytes()
+    body = Body(uid, 'en')
+    body.feed(raw.decode())
+    body.close()
+    if body.articles != [[uid, 'en']] or 'sc1' not in body.markers:
+        raise ValueError('Translation identity mismatch ' + uid)
+    if english not in raw.decode().split("id='sc1'", 1)[1].split('</p>', 1)[0]:
+        raise ValueError('Recheck translation ' + uid)
+    root = Path(f'bilara-data/root/pli/ms/sutta/mn/{mn}_root-pli-ms.json')
+    segments = json.loads(root.read_bytes())
+    for segment, cue in cues.items():
+        if cue not in segments[mn + ':' + segment]:
+            raise ValueError('Recheck ' + mn + ':' + segment)
+    return dict(translation=str(path), translation_sha256=hashlib.sha256(raw).hexdigest(),
+                language='en', translation_anchor='sc1', pali_segments=[mn + ':' + s for s in cues])
+
+
+def review_link(uid, mn, pages):
+    if (uid, mn) == ('up3.064', 'mn43'):
+        return dict(**locate(pages, '165a4', None), volume='D 4094 ju', analayo_page=271,
+                    pali_reference='MN I 293,22')
+    if (uid, mn) == ('up8.029', 'mn22'):
+        return dict(status='other-volume', volume='D 4094 nyu', analayo_page=152,
+                    candidate='74b6', pali_reference='MN I 134,30')
+    if (uid, mn) == ('up9.008', 'mn43'):
+        return dict(status='ambiguous', volume='D 4094 nyu', candidates=[
+            dict(folio='95a3', analayo_page=269), dict(folio='81a3', analayo_page=270)])
+    if (uid, mn) == ('up4.081', 'mn15'):
+        return dict(status='identity-conflict', analayo_page=124,
+                    **translation_check(uid, mn, {'1.6': 'mahāmoggallāno', '2.2': 'dubbaco'},
+                                        'actions that have been done and accumulated'))
+    if (uid, mn) == ('up6.005', 'mn35#9.1'):
+        return dict(status='translation-only', comparison='mn35:9.6-9.7',
+                    **translation_check(uid, 'mn35', {'9.1': 'saccako', '9.6': 'aniccaṁ',
+                                                      '9.7': 'anattā'}, 'bodily form is impermanent'))
+    return {}
+
+
 def up_locations(edges):
     pages = folios(Path('sc-data/html_text/xct/sutta/up.html').read_text())
     out = {}
@@ -158,9 +199,13 @@ def up_locations(edges):
         elif (uid, mn) in {('up6.080', 'mn117'), ('up7.006', 'mn109')}:
             row.update(status='other-volume', volume='D 4094 nyu',
                        analayo_page=657 if mn == 'mn117' else 630)
+        elif target == uid:
+            row.update(review_link(uid, mn, pages))
         out.setdefault(uid, {})[mn] = row
-    if sum('start' in row for group in out.values() for row in group.values()) != len(JU):
+    if sum('start' in row for group in out.values() for row in group.values()) != len(JU) + 1:
         raise ValueError('Check MN to UP catalogue links')
+    if out['up4.081']['mn15']['status'] != 'identity-conflict' or out['up6.005']['mn35#9.1']['status'] != 'translation-only':
+        raise ValueError('Review translation classifications')
     print('UP locations', len(out), dict(Counter(row['status'] for group in out.values() for row in group.values())))
     return out
 
