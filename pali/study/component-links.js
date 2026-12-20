@@ -104,6 +104,7 @@ const localReadings=new Set([
 // AN 5.57 uses the same frequency IDs as the rest of the site. Keep
 // readings without a matching sense in the deck separate from those cards.
 const reflectionCards=new Map([
+ ['ahaṃ — I','ahaṃ'],['eko — alone','eka'],['ca — and','ca'],['ce — if','ce'],['na — not','na'],
  ['chanda — desire','chanda'],['rāga — passion','rāga'],
  ['ariya — noble','ariya'],['sāvaka — disciple','sāvaka'],
  ['kāya — body','kāya'],['mano — mind','manas'],['duccarita — misconduct','duccarita'],

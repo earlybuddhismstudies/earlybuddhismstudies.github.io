@@ -1,6 +1,6 @@
 import {action,icon,focusMode} from '/assets/pali-shell.js?v=lotus7';
-import {curriculum,suttaPaths,segments,guidedLines,grammarEligible,orderEligible,vocabularyEligible,sourceAbbreviated,label as grammarLabel} from './curriculum.js?v=an557-3';
-import {readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=an557-3';
+import {curriculum,suttaPaths,segments,guidedLines,grammarEligible,orderEligible,vocabularyEligible,sourceAbbreviated,label as grammarLabel} from './curriculum.js?v=an557-4';
+import {readingKey,readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=an557-4';
 import {record,historyFor,wordId,grammarId,stage,nextGap} from '/assets/pali-learning.js';
 import {data,openStudy,lookup,verses,norm,words} from '/assets/pali-db.js';
 const $=id=>document.getElementById(id),app=$('app'),source=$('source');
@@ -153,7 +153,7 @@ function studio(){
  for(const [id,title] of [['mn19','MN 19 · '+mn19Title],['an5.57','AN 5.57 · Five reflections']]){
    const ls=guidedLines(id);
    add(btn(title,()=>{custom=ls;state.guided=true;lines=[...db.lines,...dhp,...custom];line=ls[0];state.line=line.id;save();location.hash='read'},'ps-choice'));
-   if(id==='an5.57')add(small(ls.length+' guided passages · All five reflections, the arising of the path and the closing verses · Working edition.'));
+   if(id==='an5.57')add(small(ls.length+' reading units · All five reflections, the arising of the path and the closing verses. Includes the Pāli colophon. Working edition.'));
    if(id==='mn19')add(small(ls.filter(l=>l.en).length+' of 120 bilingual segments with contextual reading notes · Pāli colophon included · Working edition.'));
  }
  add(node('h3','Full discourses'),p('Open a discourse by reference or choose a passage already on EBS. You can start here without taking the course.'));
@@ -590,7 +590,7 @@ function grammar(){
  add(answers,feedback);
 }
 function builder(lesson){
- if(!orderEligible(line)){add(p('The source or its English rendering is abbreviated, or no English rendering is available. Study the original passage without a scored reconstruction.'),p(line.pi),p(line.en),a('Return to reading','#read'));return}
+ if(!orderEligible(line)){add(p('This passage has no verified full English prompt for scored reconstruction. You can still study the original wording.'),p(line.pi),p(line.en),a('Return to reading','#read'));return}
  let attempted=false;
  const target=line.tokens.map(t=>t.text),tray=node('div','','tiles'),output=node('div','','pi tiles'),result=p(''),chosen=[];
  add(p(line.en),p('Reconstruct the word order in the source. Tap a chosen word to return it.'),output,tray,result);
@@ -614,7 +614,7 @@ function translation(listen=false){
  if(!line.en&&!listen){add(p('No English rendering available for this segment.'));return}
  let checked=false;
  const scored=listen?!sourceAbbreviated(line):orderEligible(line);
- if(!scored)add(p('The source or translation is abbreviated. Compare your reading with the reference; this passage is not scored as a complete translation.'));
+ if(!scored)add(p('Compare your reading with the reference. This passage is available for practice without a translation score.'));
  const task=(listen?'listen:':state.reverse?'to-pali:':'to-english:')+line.id;
  const input=node('textarea'),result=p(''),controls=node('div'),target=state.reverse||listen?line.pi:line.en;
  input.rows=3;input.setAttribute('aria-label','Your answer');
@@ -664,14 +664,18 @@ async function start(id){
  uid=id;ledger=historyFor(uid);focusItem=scope=null;state={items:{},done:{},...read('ebs-pali-study-v1-'+uid)};
  frequency=read('pali-frequency-v1-'+uid).cards||{};
  if(state.line?.startsWith('sc/')){
+   // Preserve saved positions when adjacent source segments form a single reading unit.
+   const savedLine=state.line;
+   state.line='sc/'+readingKey(savedLine.slice(3));
    const ref=state.line.slice(3).split(':')[0],prepared=guidedLines(ref);
    if(prepared.some(l=>l.id===state.line)&&state.guided){custom=prepared;lines=[...db.lines,...dhp,...custom]}
    else try{await loadText(ref)}catch{custom=prepared;lines=[...db.lines,...dhp,...custom];$('error').textContent='Full discourse unavailable. Showing a saved EBS passage.'}
+   if(!custom.some(l=>l.id===state.line))state.line=savedLine;
  }
  if(id!==uid)return;
  if(params.get('reading')&&location.hash==='#read'){
   const ls=guidedLines(params.get('reading').split(':')[0]);
-  const chosen=ls.find(l=>l.id==='sc/'+params.get('reading'));
+  const chosen=ls.find(l=>l.id==='sc/'+readingKey(params.get('reading')));
   if(chosen){custom=ls;lines=[...db.lines,...dhp,...ls];line=chosen;render();return}
  }
  const passage=params.get('passage');
