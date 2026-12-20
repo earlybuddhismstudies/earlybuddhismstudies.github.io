@@ -1,4 +1,4 @@
-import {notes,annotateSegment,combineSegments} from './reading-notes.js';
+import {notes,annotateSegment,combineSegments} from './reading-notes.js?v=mn19-1';
 import {normalize,wordId,formId,grammarId} from '../../assets/pali-learning.js';
 import {batches,data,words} from '../../assets/pali-db.js';
 const alphabet=[

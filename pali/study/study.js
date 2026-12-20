@@ -1,5 +1,5 @@
 import {action,icon,focusMode} from '/assets/pali-shell.js?v=lotus7';
-import {curriculum,suttaPaths,segments,guidedLines,label as grammarLabel} from './curriculum.js?v=3';
+import {curriculum,suttaPaths,segments,guidedLines,label as grammarLabel} from './curriculum.js?v=mn19-1';
 import {record,historyFor,wordId,grammarId,stage,nextGap} from '/assets/pali-learning.js';
 import {data,openStudy,lookup,verses,norm,words} from '/assets/pali-db.js';
 const $=id=>document.getElementById(id),app=$('app'),source=$('source');
@@ -145,6 +145,7 @@ function studio(){
  for(const [id,title] of [['mn19','MN 19 · '+mn19Title],['an5.57','AN 5.57 · Five reflections']]){
    const ls=guidedLines(id);
    add(btn(title,()=>{custom=ls;state.guided=true;lines=[...db.lines,...dhp,...custom];line=ls[0];state.line=line.id;save();location.hash='read'},'ps-choice'));
+   if(id==='mn19')add(small(ls.length+' of 120 bilingual segments with contextual reading notes · Working edition; the full discourse is available below.'));
  }
  add(node('h3','Full discourses'),p('Open a discourse by reference or choose a passage already on EBS. You can start here without taking the course.'));
  const form=node('form'),input=node('input'),submit=node('button','Open discourse','primary'),msg=p('');
@@ -351,14 +352,15 @@ function analysis(t,indices,recordVisit=true){
  const meaning=c?.meaning||gloss;
  if(meaning)box.append(node('p',meaning,'gloss'));
  const dl=node('dl'),field=(k,v)=>{if(v)dl.append(node('dt',k),node('dd',v))};
- if(row&&norm(row[0])!==norm(t.text))field('Lemma',row[0]);
- else if(c?.lemma&&norm(c.lemma)!==norm(t.text))field('Lemma',c.lemma);
+ if(c?.lemma&&norm(c.lemma)!==norm(t.text))field('Lemma',c.lemma);
+ else if(!c&&row&&norm(row[0])!==norm(t.text))field('Lemma',row[0]);
  if(c?.tag){
   const labels={masc:'Gender',fem:'Gender',nt:'Gender',sg:'Number',pl:'Number','1st':'Person','2nd':'Person','3rd':'Person',pr:'Tense',fut:'Tense',aor:'Tense',imp:'Mood',opt:'Mood'};
   for(const k of c.tag.split(' ')){
    const v=({'1st':'First','2nd':'Second','3rd':'Third'})[k]||grammarLabel(k);
    field(labels[k]||'Case',v.charAt(0).toUpperCase()+v.slice(1))
   }
+  field('Grammar in context',c.grammar);
  }else if(c)field('Grammar',c.grammar);
  else if(item)field('Possible form',grammarLabel(item.tag));
  else if(items.length>1)field('Possible forms',items.length+' readings');
