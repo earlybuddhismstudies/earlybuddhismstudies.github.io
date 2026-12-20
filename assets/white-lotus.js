@@ -17,7 +17,9 @@ function make(tag,cls,txt){
 }
 function link(url,title){const a=make('a','',title);a.href=url;return a}
 function artwork(name){
- const img=make('img','wl-art');img.alt='';img.src='/assets/lotus/'+name+'.webp'+(name.startsWith('suttas/')?'?v=open-3':'');return img
+ const img=make('img','wl-art');img.alt='';img.src='/assets/lotus/'+name+'.webp'+(name.includes('/')?'?v=lotus-pen1':'');
+ if(name.includes('/'))img.dataset.lotusInk='native';
+ return img
 }
 function group(parent,title,...items){
  const section=make('div','wl-group');section.append(make('div','ps-label',title),...items);parent.append(section);
@@ -189,6 +191,14 @@ function homeQuote(){
  return box;
 }
 // Individual Sutta Studies. Other text pages retain the grove.
+const themeArt = new Map([
+ ['/ethical-purification-to-jhana.html', 'A meditating monk and an opening lotus symbolize joy as ill will subsides'],
+ ['/lay-teachings.html', 'Two lay practitioners offer food together'],
+ ['/women-in-early-buddhism.html', 'A Buddhist nun teaches a laywoman'],
+ ['/rejected-views.html', 'Two wandering teachers exchange views'],
+ ['/faq.html', 'A layman asks an elder a question'],
+ ['/buddhas-world.html', 'A ferry, a village and a bodhi tree evoke the landscape of the discourses']
+]);
 const suttaArt = new Map([
  ['sn42.8', 'A man blows a conch shell across an open plain towards a village'],
  ['an10.219', 'A laywoman looks over a wide river valley, symbolising goodwill extending in every direction'],
@@ -239,10 +249,12 @@ export function decorate(path,language){
  if(language)body.classList.add('wl-hub');
  const rail=make('aside','wl-rail');rail.setAttribute('aria-label','Study resources');rail.setAttribute('data-no-pali-lookup','');
  const id=path.match(/^\/texts\/([a-z0-9._-]+)\.html$/)?.[1];
- const hero=suttaArt.has(id)&&document.querySelector('main .ts-hero');
+ const thematic=themeArt.has(path);
+ const hero=thematic ? document.querySelector('main .ts-hero,main .faq-hero,.world-shell .world-hero')
+   : suttaArt.has(id)&&document.querySelector('main .ts-hero');
  if(hero){
-  const illustration=artwork('suttas/'+id);
-  illustration.alt=suttaArt.get(id);
+  const illustration=artwork(thematic?'themes/'+path.slice(1,-5):'suttas/'+id);
+  illustration.alt=thematic?themeArt.get(path):suttaArt.get(id);
   illustration.width=540;
   illustration.height=360;
   illustration.style.maskImage='none';
