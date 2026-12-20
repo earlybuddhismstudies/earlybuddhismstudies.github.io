@@ -21,6 +21,27 @@ class Tests(unittest.TestCase):
         with self.assertRaises(ValueError): tc.validate(self.d)
     def test_page(self):
         self.assertEqual(tc.PAGE.read_text(encoding="utf-8"),tc.render(self.d))
+    def test_phenomenon_and_direction(self):
+        for field in ("phenomenon", "direction", "independence"):
+            d=copy.deepcopy(self.d)
+            d["entries"][-1][field]=""
+            with self.assertRaises(ValueError): tc.validate(d)
+    def test_distinct_transmissions(self):
+        e=next(e for e in self.d["entries"] if e["id"]=="TC-011")
+        for w in e["witnesses"]:
+            if w["relation"]!="related-comparator": w["tradition"]="same tradition"
+        with self.assertRaises(ValueError): tc.validate(self.d)
+    def test_related_comparator_cannot_promote(self):
+        e=next(e for e in self.d["entries"] if e["id"]=="TC-011")
+        for w in e["witnesses"]:
+            if w["relation"]=="direct-parallel": w["review"]="identified"
+        with self.assertRaises(ValueError): tc.validate(self.d)
+    def test_tc011_witness_review(self):
+        e=next(e for e in self.d["entries"] if e["id"]=="TC-011")
+        self.assertEqual({w["uid"] for w in e["witnesses"] if w["relation"]!="related-comparator" and w["review"]=="original-excerpt-checked"},
+                         {"ma98","mn10","dn22","ea12.1"})
+        self.assertEqual(e["category"],"probable-elaboration")
+        self.assertEqual(e["stage"],"comparison")
     def test_scan(self):
         with tempfile.TemporaryDirectory() as t:
             p=pathlib.Path(t)/"test.sqlite"

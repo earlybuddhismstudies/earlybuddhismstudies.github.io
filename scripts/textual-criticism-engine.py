@@ -11,6 +11,9 @@ CATEGORIES = {"possible-elaboration", "probable-elaboration", "possible-scholast
               "probable-scholastic-influence", "counterevidence", "control", "undetermined"}
 REVIEWS = {"identified", "scholar-reported", "translation-checked", "original-excerpt-checked",
            "original-collated"}
+PHENOMENA = {"textual-expansion", "semantic-reinterpretation", "functional-shift",
+             "narrative-variation", "methodological-control", "undetermined"}
+RELATIONS = {"target", "direct-parallel", "related-comparator"}
 CHECKED = REVIEWS - {"identified", "scholar-reported"}
 PATTERNS = {
     "supramundane": r"\blokuttar\w*",
@@ -26,7 +29,7 @@ def nonempty(x):
 def url(x):
     return nonempty(x) and x.startswith("https://")
 def validate(data):
-    require(data["schema"] == 1 and nonempty(data["scope"]), "schema/scope")
+    require(data["schema"] == 2 and nonempty(data["scope"]), "schema/scope")
     require(data["entries"] and data["sources"], "empty register")
     for key, source in data["sources"].items():
         require(all(nonempty(source.get(k)) for k in ("citation", "review")) and
@@ -38,15 +41,20 @@ def validate(data):
         seen.add(i)
         require(e["category"] in CATEGORIES and e["stage"] in {"identified", "comparison", "collated"}, i)
         require(all(nonempty(e.get(k)) for k in ("title", "passage", "hypothesis", "next")), i)
+        require(e.get("phenomenon") in PHENOMENA, i + ": invalid phenomenon")
+        require(all(nonempty(e.get(k)) for k in ("direction", "independence")), i + ": direction/independence")
         for k in ("alternatives", "counterevidence"):
             require(isinstance(e[k], list) and e[k] and all(map(nonempty, e[k])), i + ": missing " + k)
         require(e["witnesses"] and e["scholarship"], i + ": missing evidence")
         pairs = set()
+        explicit_relations = any("relation" in w or "tradition" in w for w in e["witnesses"])
         for w in e["witnesses"]:
             key = (w["uid"], w["locator"])
             require(key not in pairs and all(map(nonempty, key)), i + ": duplicated witness")
             pairs.add(key)
             require(url(w["url"]) and w["review"] in REVIEWS and nonempty(w["reading"]), i + ": witness")
+            if explicit_relations:
+                require(w.get("relation") in RELATIONS and nonempty(w.get("tradition")), i + ": witness relationship/tradition")
             if w["review"] == "original-collated":
                 require(nonempty(w.get("edition_revision")) and nonempty(w.get("segment_range")),
                         i + ": full collation requires edition revision and range")
@@ -59,10 +67,17 @@ def validate(data):
             require(all(w["review"] == "original-collated" for w in e["witnesses"]),
                     i + ": incomplete collation")
         if e["category"].startswith("probable"):
+            if explicit_relations:
+                require(len({w["tradition"] for w in e["witnesses"] if w["review"] in CHECKED
+                             and w["relation"] in {"target", "direct-parallel"}}) >= 2,
+                        i + ": probable needs checked target/parallel in distinct transmission groups")
+                require(any(w["relation"] == "target" and w["review"] in CHECKED for w in e["witnesses"]),
+                        i + ": probable needs checked target")
             require(e["stage"] != "identified" and len({w["uid"] for w in e["witnesses"]
                     if w["review"] in CHECKED}) >= 2, i + ": probable needs two checked texts")
     return dict(entries=len(seen), stages=dict(collections.Counter(e["stage"] for e in data["entries"])),
-                categories=dict(collections.Counter(e["category"] for e in data["entries"])))
+                categories=dict(collections.Counter(e["category"] for e in data["entries"])),
+                phenomena=dict(collections.Counter(e["phenomenon"] for e in data["entries"])))
 def scan(index, collection):
     db = sqlite3.connect(pathlib.Path(index).resolve().as_uri() + "?mode=ro", uri=True)
     metadata = dict(db.execute("SELECT key,value FROM metadata"))
@@ -91,9 +106,9 @@ def render(d):
     items = lambda vals: '<ul>' + ''.join('<li>'+esc(v)+'</li>' for v in vals) + '</ul>'
     out = ['<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Textual Criticism — Early Buddhism Studies</title><link rel="stylesheet" href="/assets/style.css?v=editorial-3"><link rel="stylesheet" href="/assets/faq.css?v=editorial-1"><link rel="stylesheet" href="/assets/branches-v1.css?v=plain-line-1"><style>.faq-shell article{padding:1.2rem 0;border-bottom:1px solid var(--ebs-line,#ded4c5)}.faq-shell h3{margin:1rem 0 .4rem}.faq-shell li{margin:.4rem 0}.faq-shell p{max-width:76ch}</style></head><body data-branch="blossom"><header>EARLY BUDDHISM STUDIES</header><main class="faq-shell"><a class="faq-back" href="/research.html">Research Findings</a><div class="faq-hero"><h1>Textual Criticism</h1><p>Abhidhamma influence and textual stratification</p></div><p>'+esc(d["scope"])+'</p><p>Assessments apply only to the named passage. A comparison may still be provisional; only a pinned original-language collation qualifies as collated. See <a href="/project-guide.html#textual-criticism">Project Guide</a>.</p><nav aria-label="Cases"><ul>'+''.join('<li><a href="#'+e["id"]+'">'+esc(e["title"])+'</a></li>' for e in d["entries"])+'</ul></nav>']
     for e in d["entries"]:
-        out.append('<article id="'+e["id"]+'"><h2>'+esc(e["title"])+'</h2><p><strong>'+esc(e["id"]+' · '+e["category"].replace("-"," ")+' · '+e["stage"])+'</strong></p><p>'+esc(e["passage"])+'</p><h3>Primary-text evidence and verification status</h3><ul>')
+        out.append('<article id="'+e["id"]+'"><h2>'+esc(e["title"])+'</h2><p><strong>'+esc(e["id"]+' · '+e["category"].replace("-"," ")+' · '+e["stage"])+'</strong></p><p>'+esc(e["passage"])+'</p><p><strong>Phenomenon:</strong> '+esc(e["phenomenon"].replace("-"," "))+'<br><strong>Historical direction:</strong> '+esc(e["direction"])+'<br><strong>Witness independence:</strong> '+esc(e["independence"])+'</p><h3>Primary-text evidence and verification status</h3><ul>')
         for w in e["witnesses"]:
-            out.append('<li>'+link(w["url"],w["uid"]+' · '+w["locator"])+' — '+esc(w["review"]+': '+w["reading"])+'</li>')
+            out.append('<li>'+link(w["url"],w["uid"]+' · '+w["locator"])+' — '+esc(w["review"]+(' · '+w["relation"]+' / '+w["tradition"] if "relation" in w else ' · relationship audit pending')+': '+w["reading"])+'</li>')
         out.append('</ul><h3>Published scholarship</h3><ul>')
         for s in e["scholarship"]:
             src=d["sources"][s["source"]]

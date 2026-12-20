@@ -1,12 +1,12 @@
 {
-  "schema": 1,
+  "schema": 2,
   "reviewed": "2026-12-20",
-  "scope": "Selected passage pilot; no complete book or corpus collation claimed. Scholarly statements and witnesses are distinct. No direct source from later systems is a Dhamma authority.",
+  "scope": "Passage-level research register; full main-text review of Anālayo (2014), selective footnotes and original excerpts. No complete primary corpus collation claimed. Scholarship, primary witnesses and EBS inference are distinct. Later systems are historical comparators only.",
   "sources": {
     "dawn": {
       "citation": "Anālayo (2014), The Dawn of Abhidharma",
       "url": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/dawn-abhidharma.pdf",
-      "review": "Introduction, selected passages across chapters 1–4 and conclusion; continuous full-text read remains pending."
+      "review": "Main text across introduction, chapters 1–4 and conclusion (pp. 11–171) reviewed in successive batches; footnotes selectively consulted, bibliography and cited editions not independently audited."
     },
     "comparative": {
       "citation": "Anālayo (2011), A Comparative Study of the Majjhima-nikāya, vols. I–II",
@@ -32,6 +32,21 @@
       "citation": "Polak (2016), How Was Liberating Insight Related to the Development of the Four Jhānas in Early Buddhism?",
       "url": "https://jocbs.org/index.php/jocbs/article/view/136",
       "review": "Abstract and selected conclusion excerpt checked; independent analysis pending"
+    },
+    "harvey": {
+      "citation": "Peter Harvey (2014), The Nature of the Eight-factored Ariya, Lokuttara Magga in the Suttas Compared to the Pali Commentarial Idea of it as Momentary",
+      "url": "https://doi.org/10.1558/rosa.v8i1.31",
+      "review": "Abstract and selected discussion pp. 35–37, 46–47 examined; full article collation pending."
+    },
+    "gethin": {
+      "citation": "Rupert Gethin (2004), He Who Sees Dhamma Sees Dhammas: Dhamma in Early Buddhism",
+      "url": "https://doi.org/10.1007/s10781-004-8633-6",
+      "review": "Opening and conclusion pp. 536–537 checked; full article review pending."
+    },
+    "external": {
+      "citation": "Anālayo (2020), External Mindfulness",
+      "url": "https://doi.org/10.1007/s12671-020-01377-8",
+      "review": "Element-comparison discussion checked."
     }
   },
   "entries": [
@@ -82,6 +97,11 @@
           "source": "comparative",
           "locator": "pp. 660–661",
           "claim": "Possible incorporation of oral exegesis; comparable SĀ teaching is not a direct parallel."
+        },
+        {
+          "source": "harvey",
+          "locator": "pp. 35–37; abstract",
+          "claim": "Harvey considers the later momentary model alongside an alternative reading of the sutta path as a coordinated approach developed before fruit. See TC-012."
         }
       ],
       "alternatives": [
@@ -90,9 +110,13 @@
       ],
       "counterevidence": [
         "The early path framework is shared; do not extend suspicion to the opening definition of sammāsamādhi or to the whole discourse.",
-        "SĀ 785 and 789 attest related distinctions in another transmission."
+        "SĀ 785 and 789 attest related distinctions in another transmission.",
+        "TC-012: SN 25.1, SN 55.5, SN 48.18 and MN 142 constrain an exclusively momentary interpretation, but do not invalidate every distinction between ordinary and noble factors."
       ],
-      "next": "Check the entire original MĀ 189, Tibetan quotation, SĀ 785 and SĀ 789 in pinned editions; map each definition separately."
+      "next": "Check the entire original MĀ 189, Tibetan quotation, SĀ 785 and SĀ 789 in pinned editions; map each definition separately.",
+      "phenomenon": "functional-shift",
+      "direction": "See working assessment and alternatives; no additional direction established in this revision.",
+      "independence": "Witness relationships and genealogical independence require explicit audit; distinct UIDs are not necessarily independent."
     },
     {
       "id": "TC-002",
@@ -142,7 +166,10 @@
         "Standard attainment formulas are not the suspected material.",
         "No known direct parallel does not establish a date or interpolation."
       ],
-      "next": "Check current parallel index, all factor repetitions, and MN 43/MĀ 211 before narrowing the passage assessment."
+      "next": "Check current parallel index, all factor repetitions, and MN 43/MĀ 211 before narrowing the passage assessment.",
+      "phenomenon": "textual-expansion",
+      "direction": "See working assessment and alternatives; no additional direction established in this revision.",
+      "independence": "Witness relationships and genealogical independence require explicit audit; distinct UIDs are not necessarily independent."
     },
     {
       "id": "TC-003",
@@ -205,7 +232,10 @@
       "counterevidence": [
         "SN 56.11 and MN 141 teach the truths independently; their antiquity is not challenged by this register entry."
       ],
-      "next": "Collate MN 10, DN 22, MĀ 98, EĀ 12.1 and MN 141 component by component."
+      "next": "Collate MN 10, DN 22, MĀ 98, EĀ 12.1 and MN 141 component by component.",
+      "phenomenon": "textual-expansion",
+      "direction": "See working assessment and alternatives; no additional direction established in this revision.",
+      "independence": "Witness relationships and genealogical independence require explicit audit; distinct UIDs are not necessarily independent."
     },
     {
       "id": "TC-004",
@@ -264,7 +294,10 @@
       "counterevidence": [
         "Both Chinese and Pāli explicitly distinguish the intermediate type; this does not establish the precise meaning of either term or absolute chronology."
       ],
-      "next": "Check AN 8.63/MĀ 76 relation, DN 33 parallels and SN 43; contrast MN 19 and MN 44 without assuming a fixed translation."
+      "next": "Check AN 8.63/MĀ 76 relation, DN 33 parallels and SN 43; contrast MN 19 and MN 44 without assuming a fixed translation.",
+      "phenomenon": "methodological-control",
+      "direction": "See working assessment and alternatives; no additional direction established in this revision.",
+      "independence": "Witness relationships and genealogical independence require explicit audit; distinct UIDs are not necessarily independent."
     },
     {
       "id": "TC-005",
@@ -314,7 +347,10 @@
       "counterevidence": [
         "Classification is not sufficient evidence of Abhidharma thought."
       ],
-      "next": "Check current parallel index including individual Chinese translation, then collate group inventories."
+      "next": "Check current parallel index including individual Chinese translation, then collate group inventories.",
+      "phenomenon": "textual-expansion",
+      "direction": "See working assessment and alternatives; no additional direction established in this revision.",
+      "independence": "Witness relationships and genealogical independence require explicit audit; distinct UIDs are not necessarily independent."
     },
     {
       "id": "TC-006",
@@ -352,7 +388,10 @@
       "counterevidence": [
         "A long or systematic list alone cannot justify a suspicion label."
       ],
-      "next": "Retrieve parallels using Parallel Engine; compare each proposed expanded unit separately."
+      "next": "Retrieve parallels using Parallel Engine; compare each proposed expanded unit separately.",
+      "phenomenon": "methodological-control",
+      "direction": "See working assessment and alternatives; no additional direction established in this revision.",
+      "independence": "Witness relationships and genealogical independence require explicit audit; distinct UIDs are not necessarily independent."
     },
     {
       "id": "TC-007",
@@ -395,7 +434,10 @@
       "counterevidence": [
         "A plausible loss mechanism must be considered in all suspected additions."
       ],
-      "next": "Independently count sections and map the omitted purity."
+      "next": "Independently count sections and map the omitted purity.",
+      "phenomenon": "methodological-control",
+      "direction": "See working assessment and alternatives; no additional direction established in this revision.",
+      "independence": "Witness relationships and genealogical independence require explicit audit; distinct UIDs are not necessarily independent."
     },
     {
       "id": "TC-008",
@@ -445,7 +487,10 @@
       "counterevidence": [
         "An interpretive change is distinct from a later insertion into a discourse."
       ],
-      "next": "Check MĀ 212 and Tibetan witness, then compare AN 4.23/MĀ 137 and MN 26 separately."
+      "next": "Check MĀ 212 and Tibetan witness, then compare AN 4.23/MĀ 137 and MN 26 separately.",
+      "phenomenon": "semantic-reinterpretation",
+      "direction": "See working assessment and alternatives; no additional direction established in this revision.",
+      "independence": "Witness relationships and genealogical independence require explicit audit; distinct UIDs are not necessarily independent."
     },
     {
       "id": "TC-009",
@@ -500,7 +545,10 @@
       "counterevidence": [
         "The teaching verses and a deva appearing are separate from the disputed setting; no claim about the historicity of devas is made."
       ],
-      "next": "Collate full original passages including T 77; compare verse versions independently."
+      "next": "Collate full original passages including T 77; compare verse versions independently.",
+      "phenomenon": "narrative-variation",
+      "direction": "See working assessment and alternatives; no additional direction established in this revision.",
+      "independence": "Witness relationships and genealogical independence require explicit audit; distinct UIDs are not necessarily independent."
     },
     {
       "id": "TC-010",
@@ -538,7 +586,220 @@
       "counterevidence": [
         "A word match in the corpus is a candidate, not an inference about date or doctrine."
       ],
-      "next": "Compare MN 32 and its parallel, AN 6.60/MĀ 82, and abhidhamma–abhivinaya collocations."
+      "next": "Compare MN 32 and its parallel, AN 6.60/MĀ 82, and abhidhamma–abhivinaya collocations.",
+      "phenomenon": "semantic-reinterpretation",
+      "direction": "See working assessment and alternatives; no additional direction established in this revision.",
+      "independence": "Witness relationships and genealogical independence require explicit audit; distinct UIDs are not necessarily independent."
+    },
+    {
+      "id": "TC-011",
+      "title": "Six elements in MĀ 98 body contemplation",
+      "passage": "MĀ 98 T I 583b18–21; compare MN I 57, DN II 294 and EĀ 12.1 T II 568a25 ff.",
+      "category": "probable-elaboration",
+      "stage": "comparison",
+      "phenomenon": "textual-expansion",
+      "direction": "Likely local expansion from four to six; borrowing from a finalized Abhidharma text not demonstrated.",
+      "independence": "MN 10 and DN 22 share the Pāli transmission. MĀ and EĀ are distinct collections, but genealogical independence of the particular formula is not established.",
+      "hypothesis": "An existing six-element classification may have been imported into body contemplation; the adaptation of the butcher simile to six portions is consistent with deliberate local harmonization.",
+      "witnesses": [
+        {
+          "uid": "ma98",
+          "locator": "T I 583b18–21",
+          "url": "https://suttacentral.net/ma98/en/patton?highlight=false&lang=en&layout=linebyline&notes=sidenotes&reference=main&script=latin",
+          "review": "original-excerpt-checked",
+          "reading": "我此身中有地界水界火界風界空界識界; 分作六段 (six portions).",
+          "relation": "target",
+          "tradition": "MĀ"
+        },
+        {
+          "uid": "mn10",
+          "locator": "MN I 57, element exercise",
+          "url": "https://www.thebuddhaswords.net/mn/mn10.html",
+          "review": "original-excerpt-checked",
+          "reading": "Four: pathavīdhātu, āpodhātu, tejodhātu, vāyodhātu; butcher simile does not specify six portions.",
+          "relation": "direct-parallel",
+          "tradition": "Pāli"
+        },
+        {
+          "uid": "dn22",
+          "locator": "DN II 294, element exercise",
+          "url": "https://audtip.org/dn/main/dn22/index.html",
+          "review": "original-excerpt-checked",
+          "reading": "Same four-element formula; the butcher sits at crossroads with portions.",
+          "relation": "direct-parallel",
+          "tradition": "Pāli"
+        },
+        {
+          "uid": "ea12.1",
+          "locator": "T II 568a25 ff.",
+          "url": "https://www.audtip.org/agama/ea/ea12/ea12-01/index.html",
+          "review": "original-excerpt-checked",
+          "reading": "此身有四種; earth, water, fire and wind; simile identifies body parts rather than specifying six portions.",
+          "relation": "direct-parallel",
+          "tradition": "EĀ"
+        },
+        {
+          "uid": "mn140",
+          "locator": "MN III 240, six-element analysis",
+          "url": "https://frankksutta.github.io/lucid24.github.io/mn/main/mn140/index.html",
+          "review": "original-excerpt-checked",
+          "reading": "Six elements including space and consciousness, in a different teaching context.",
+          "relation": "related-comparator",
+          "tradition": "Pāli"
+        },
+        {
+          "uid": "ma162",
+          "locator": "MĀ 162, §21 in Pramāṇa edition",
+          "url": "https://indike.org/pramana/in.bauddha.sanskrit.agama.madhyama.madhyamagama.162",
+          "review": "original-excerpt-checked",
+          "reading": "謂地界、水界、火界、風界、空界、識界; parallel to MN 140, not MĀ 98.",
+          "relation": "related-comparator",
+          "tradition": "MĀ"
+        }
+      ],
+      "scholarship": [
+        {
+          "source": "dawn",
+          "locator": "p. 56 n. 8",
+          "claim": "Anālayo identifies the extra elements in MĀ 98 as a likely expansion."
+        },
+        {
+          "source": "external",
+          "locator": "discussion of element contemplation",
+          "claim": "Anālayo considers space and consciousness additions to the four-element exercise."
+        }
+      ],
+      "alternatives": [
+        "The shorter form may have arisen by omission or didactic simplification.",
+        "The sixfold analysis may have been adopted for pedagogical reasons independent of a separate Abhidharma corpus."
+      ],
+      "counterevidence": [
+        "MN 140 and MĀ 162 agree on six elements elsewhere; the classification itself is not evidence of late dating.",
+        "Four witness excerpts are verified, not full parallel collation; two Pāli versions are not independent recensions."
+      ],
+      "next": "Pin Pāli and Chinese editions and align the complete exercise and simile, including translation variants and adjacent body exercises."
+    },
+    {
+      "id": "TC-012",
+      "title": "The path as process rather than an exclusively momentary event",
+      "passage": "SN 25.1; SN 55.5; SN 48.18; MN 142 (related controls to TC-001)",
+      "category": "counterevidence",
+      "stage": "comparison",
+      "phenomenon": "functional-shift",
+      "direction": "A momentary interpretation is not entailed by the early evidence; no claim that an awakening breakthrough is non-momentary.",
+      "independence": "Pāli comparators only at excerpt level; Āgama parallels for the path-to-fruit inventory remain to be checked.",
+      "hypothesis": "Distinguish ongoing cultivation, a specific mature path configuration, and breakthrough. The suttas do not require identifying all three with a single mental instant.",
+      "witnesses": [
+        {
+          "uid": "sn25.1",
+          "locator": "SN III 225",
+          "url": "https://tipitaka.ai/library/works/cakkhu-vagga-cakkhu-sutta?text=original",
+          "review": "original-excerpt-checked",
+          "reading": "Faith- and Dhamma-followers cannot die before realizing stream-entry fruit.",
+          "relation": "related-comparator",
+          "tradition": "Pāli"
+        },
+        {
+          "uid": "sn55.5",
+          "locator": "SN V 348",
+          "url": "https://suttacentral.net/sn55.5/pli/ms",
+          "review": "original-excerpt-checked",
+          "reading": "The stream is the noble eightfold path; one endowed with it is called a stream-enterer.",
+          "relation": "related-comparator",
+          "tradition": "Pāli"
+        },
+        {
+          "uid": "sn48.18",
+          "locator": "SN 48.18, gradation of faculties",
+          "url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/sn48.18.html",
+          "review": "original-excerpt-checked",
+          "reading": "Distinguishes persons practising for the fruit from those attaining it by strength of faculties.",
+          "relation": "related-comparator",
+          "tradition": "Pāli"
+        },
+        {
+          "uid": "mn142",
+          "locator": "MN 142 §7, gift recipients",
+          "url": "https://obo.genaud.net/dhamma-vinaya/pali/mn/mn.142.pali.bd.htm",
+          "review": "original-excerpt-checked",
+          "reading": "Includes both those practising for realization of stream-entry fruit and stream-enterers as distinct recipients.",
+          "relation": "related-comparator",
+          "tradition": "Pāli"
+        }
+      ],
+      "scholarship": [
+        {
+          "source": "dawn",
+          "locator": "pp. 142–147",
+          "claim": "Anālayo treats the transition from path as process to a momentary path as a major conceptual development."
+        },
+        {
+          "source": "harvey",
+          "locator": "abstract; pp. 35–37, 46–47",
+          "claim": "Harvey distinguishes the noble path as a specific coordinated method from both generic preliminary practice and a single moment; he argues it develops before fruit."
+        }
+      ],
+      "alternatives": [
+        "A distinct moment of breakthrough may coexist with ongoing prior cultivation.",
+        "The path-to-fruit language alone does not quantify duration, and SN 55.5 associates possession of the path with stream-entry."
+      ],
+      "counterevidence": [
+        "SN 55.5 and MN 117 require distinguishing senses of path rather than denying every event-oriented interpretation.",
+        "The checked Pāli passages do not by themselves establish the historical priority of any exact model."
+      ],
+      "next": "Collate MN 142/MĀ 180 and Āgama counterparts to the other controls, and read Harvey in full."
+    },
+    {
+      "id": "TC-013",
+      "title": "Dhamma as qualities and conditionality, not automatically ontology",
+      "passage": "MN I 190–191 (MN 28), related to dhamma contemplation in MN 10",
+      "category": "control",
+      "stage": "comparison",
+      "phenomenon": "semantic-reinterpretation",
+      "direction": "No textual insertion inferred; distinguish contextual usage from later technical ontological interpretation.",
+      "independence": "One Pāli passage checked; Chinese parallel identified, not yet checked.",
+      "hypothesis": "EBS should not assume that plural dhammas in an early discourse denotes irreducible entities; contextual function and conditional relationships must be evaluated before any historical allegation.",
+      "witnesses": [
+        {
+          "uid": "mn28",
+          "locator": "MN I 190–191",
+          "url": "https://lucid24.org/mn/main/mn028/",
+          "review": "original-excerpt-checked",
+          "reading": "Reciprocal relationship of seeing dependent arising and dhamma; five clung-to aggregates are dependently arisen.",
+          "relation": "target",
+          "tradition": "Pāli"
+        },
+        {
+          "uid": "ma30",
+          "locator": "MĀ 30",
+          "url": "https://suttacentral.net/ma30",
+          "review": "identified",
+          "reading": "Direct parallel to MN 28; original wording awaiting review.",
+          "relation": "direct-parallel",
+          "tradition": "MĀ"
+        }
+      ],
+      "scholarship": [
+        {
+          "source": "gethin",
+          "locator": "pp. 536–537",
+          "claim": "Gethin relates the senses of dhamma and dhammas through conditionality and explicitly rejects reading an irreducible-element ontology into early usage."
+        },
+        {
+          "source": "dawn",
+          "locator": "pp. 91–94, 167–171",
+          "claim": "Anālayo relates expansion of analytical coverage to changing perspectives on dharma, not merely list structure."
+        }
+      ],
+      "alternatives": [
+        "Multiple meanings can coexist without chronological change.",
+        "Later technical definitions may extend rather than replace older contextual senses."
+      ],
+      "counterevidence": [
+        "MN 28 supports relational analysis, not a universal definition of dhamma.",
+        "Analytical terms alone are insufficient to establish textual interpolation."
+      ],
+      "next": "Compare MĀ 30, MN 10 and the Chinese mindfulness parallels; complete Gethin article review."
     }
   ]
 }
