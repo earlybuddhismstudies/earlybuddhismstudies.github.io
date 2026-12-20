@@ -1,7 +1,7 @@
 import {mnForms,occurrences} from '/assets/mn-forms.js';
 import {concordance} from '/assets/pali-concordance.js';
 import {action,icon,focusMode} from '/assets/pali-shell.js?v=lotus7';
-import {curriculum,suttaPaths,segments,guidedLines,grammarEligible,orderEligible,vocabularyEligible,sourceAbbreviated,label as grammarLabel} from './curriculum.js?v=an557-6';
+import {curriculum,suttaPaths,segments,guidedLines,grammarEligible,orderEligible,vocabularyEligible,sourceAbbreviated,label as grammarLabel} from './curriculum.js?v=occurrence-1';
 import {notes,translationHint,readingKey,readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=an557-6';
 import {record,historyFor,wordId,grammarId,stage,nextGap} from '/assets/pali-learning.js';
 import {data,openStudy,lookup,verses,norm,words} from '/assets/pali-db.js';
@@ -433,9 +433,8 @@ async function inspect(t,box,visit=true){
  }
  showForms(t,box);
  const ids=db.ranks(t);
- if(grammarEligible(t)&&plan.byId.has(grammarId(t))){
-  const item=plan.byId.get(grammarId(t));box.append(btn('Practise this analysis',()=>go(item,[item])));
- }
+ const analysisItem=plan.grammarItem(line,t);
+ if(analysisItem)box.append(btn('Practise this analysis',()=>go(analysisItem,[analysisItem])));
  if(!ids.length&&vocabularyEligible(t))box.append(btn('Save this form',()=>{store(t,null);render()}));
  for(const r of ids){
    const [lemma,count,senses]=db.deck[r-1];
@@ -527,7 +526,7 @@ function analysis(t,indices,recordVisit=true){
  saved();if(vocabularyEligible(t))actions.append(saveWord);
  const meaningItem=plan.contextualItem(line,t);
  if(meaningItem&&recordVisit)log(meaningItem.id,'seen',line.ref);
- const exercise=meaningItem||(r?plan.byId.get(wordId(r)):grammarEligible(t)&&plan.byId.get(grammarId(t)));
+ const exercise=meaningItem||(r?plan.byId.get(wordId(r)):plan.grammarItem(line,t));
  if(exercise)actions.append(btn(meaningItem?'Practise meaning →':'Practise →',()=>go(exercise,[exercise]),'ps-text'));
  if(!r&&db.ranks(t).length>1)actions.append(btn('Compare readings',()=>{deep.open=true;deep.scrollIntoView({block:'nearest'})},'ps-text'));
  box.append(actions);
@@ -624,7 +623,10 @@ function reader(){
    }
   }
   b.onfocus=()=>{if(b.matches(':focus-visible'))show()};
-  b.onpointerenter=e=>{if(e.pointerType==='mouse'&&!mini.matches)show()};
+  // Crossing another word en route to the rail must not replace a click.
+  b.onpointerenter=e=>{
+   if(e.pointerType==='mouse'&&!mini.matches&&!(active&&selection?.clicked))show();
+  };
   const at=line.pi.indexOf(t.text,end);if(at<0)continue;
   pi.append(line.pi.slice(end,at),b);end=at+t.text.length;buttons.push([t,show])
  }
@@ -661,7 +663,7 @@ function reader(){
  const example=(fromMN||params.get('example')===line.id)&&params.has('at')?Number(params.get('at')):-1;
  const occurrence=buttons.find(([t])=>t.j===example);
  if(occurrence&&(!fromMN||norm(occurrence[0].text)===params.get('form'))){occurrence[1]('individual');return}
- const target=buttons.find(([t])=>norm(t.text)===term||norm(groups.get(t.j)?.text||'')===term);
+ const target=term&&buttons.find(([t])=>norm(t.text)===term||norm(groups.get(t.j)?.text||'')===term);
  if(target)target[1]('preview');
  else if(!mini.matches&&buttons.length)(buttons.find(([t])=>t.context?.[0]?.tag?.startsWith('pr '))||buttons[0])[1]('preview');
 }
@@ -866,7 +868,7 @@ try{
  let startY;
  rail.addEventListener('touchstart',e=>{startY=rail.scrollTop===0?e.touches[0].clientY:null},{passive:true});
  rail.addEventListener('touchend',e=>{if(mini.matches&&startY!==null&&e.changedTouches[0].clientY-startY>80)closeAnalysis()},{passive:true});
- document.addEventListener('click',e=>{if(mini.matches&&active&&!rail.contains(e.target)&&!e.target.closest('.ps-word')&&e.target.isConnected)closeAnalysis()});
+ document.addEventListener('click',e=>{if(active&&!rail.contains(e.target)&&!e.target.closest('.ps-word')&&e.target.isConnected&&(mini.matches||e.target.closest('.passage,.rendering')))closeAnalysis()});
 
  window.addEventListener('pageshow',e=>{if(e.persisted)start(uid)});
  import('/assets/study-account.js').then(()=>import('https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js')).then(m=>m.onAuthStateChanged(m.getAuth(),u=>{const key=u?'account-'+u.uid:'guest';if(uid!==key)start(key);

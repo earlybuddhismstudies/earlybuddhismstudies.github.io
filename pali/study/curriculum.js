@@ -91,6 +91,12 @@ export async function curriculum(db,lines){
  }
  const order=group('Sentence structure');
  for(const l of lines)if(orderEligible(l))order({id:'order:'+l.id,kind:'order',text:l.ref.toUpperCase()+' · '+l.pi,l});
+ // Share the progress key, but always show the occurrence the reader chose.
+ function grammarItem(l,t){
+  if(!grammarEligible(t))return;
+  const item=byId.get(grammarId(t));
+  if(item)return {...item,l,t,text:t.text,answer:t.context[0].grammar};
+ }
  function formsOf(t){
   const c=t.context[0],r=db.rank(t);
   if(!r||c?.tag===null||c?.review?.status==='open'||c?.review?.status==='abbreviation')return [];
@@ -116,7 +122,7 @@ export async function curriculum(db,lines){
      }
      include(contextualItem(l,t));
      for(const {item,practice} of componentsOf(l,t)){include(item);include(practice)}
-     if(grammarEligible(t))include(byId.get(grammarId(t)));
+     include(grammarItem(l,t));
     }
     include(byId.get('order:'+l.id));
    }
@@ -137,7 +143,7 @@ export async function curriculum(db,lines){
   }
  }
  all.push(...partItems.slice(pi),...meaningItems.slice(mi),...forms.slice(fi),...grammar.slice(gi),...orderItems.slice(oi));
- return {groups,byId,forText,formsOf,contextualItem,componentsOf,all};
+ return {groups,byId,forText,formsOf,grammarItem,contextualItem,componentsOf,all};
 }
 export function suttaPaths(input){
  const ref=input.toLowerCase().replace(/\s/g,'');
