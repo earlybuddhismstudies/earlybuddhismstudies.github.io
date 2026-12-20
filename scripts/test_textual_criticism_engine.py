@@ -66,6 +66,18 @@ class Tests(unittest.TestCase):
         self.assertEqual(cases["TC-017"]["category"],"possible-elaboration")
         self.assertEqual(cases["TC-017"]["stage"],"comparison")
         self.assertEqual({w["uid"] for w in cases["TC-017"]["witnesses"] if w["relation"]=="direct-parallel"},{"ma205"})
+    def test_related_case_links(self):
+        for invalid in (["TC-999"], ["TC-001"], ["TC-018", "TC-018"]):
+            d=copy.deepcopy(self.d)
+            next(e for e in d["entries"] if e["id"]=="TC-001")["linked_cases"]=invalid
+            with self.assertRaises(ValueError): tc.validate(d)
+    def test_da12_comparison(self):
+        cases={e["id"]:e for e in self.d["entries"]}
+        e=cases["TC-018"]
+        self.assertEqual(e["category"],"possible-scholastic-influence")
+        self.assertFalse(any(w["relation"]=="direct-parallel" for w in e["witnesses"]))
+        self.assertEqual({w["uid"] for w in e["witnesses"] if w["review"]=="original-excerpt-checked"},{"sa789","da12","da10","dn34"})
+        self.assertIn("TC-018",cases["TC-001"]["linked_cases"])
     def test_scan(self):
         with tempfile.TemporaryDirectory() as t:
             p=pathlib.Path(t)/"test.sqlite"

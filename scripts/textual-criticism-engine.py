@@ -76,6 +76,12 @@ def validate(data):
                         i + ": probable needs checked target and direct parallel in distinct transmission groups")
             require(e["stage"] != "identified" and len({w["uid"] for w in e["witnesses"]
                     if w["review"] in CHECKED}) >= 2, i + ": probable needs two checked texts")
+    for e in data["entries"]:
+        linked = e.get("linked_cases", [])
+        require(isinstance(linked, list) and all(nonempty(x) for x in linked),
+                e["id"] + ": invalid case links")
+        require(len(linked) == len(set(linked)) and all(x in seen and x != e["id"] for x in linked),
+                e["id"] + ": broken, duplicate or self case link")
     return dict(entries=len(seen), stages=dict(collections.Counter(e["stage"] for e in data["entries"])),
                 categories=dict(collections.Counter(e["category"] for e in data["entries"])),
                 phenomena=dict(collections.Counter(e["phenomenon"] for e in data["entries"])))
@@ -114,7 +120,10 @@ def render(d):
         for s in e["scholarship"]:
             src=d["sources"][s["source"]]
             out.append('<li>'+link(src["url"],src["citation"])+' ('+esc(s["locator"])+'): '+esc(s["claim"])+'</li>')
-        out.append('</ul><h3>EBS working assessment</h3><p>'+esc(e["hypothesis"])+'</p><h3>Alternative explanations</h3>'+items(e["alternatives"])+'<h3>Counterevidence and limits</h3>'+items(e["counterevidence"])+'<h3>Next review</h3><p>'+esc(e["next"])+'</p></article>')
+        out.append('</ul>')
+        if e.get("linked_cases"):
+            out.append('<p><strong>Related research cases:</strong> '+', '.join(link('#'+x,x) for x in e["linked_cases"])+'</p>')
+        out.append('<h3>EBS working assessment</h3><p>'+esc(e["hypothesis"])+'</p><h3>Alternative explanations</h3>'+items(e["alternatives"])+'<h3>Counterevidence and limits</h3>'+items(e["counterevidence"])+'<h3>Next review</h3><p>'+esc(e["next"])+'</p></article>')
     out.append('<h2>Source review coverage</h2><ul>'+''.join('<li>'+link(s["url"],s["citation"])+': '+esc(s["review"])+'</li>' for s in d["sources"].values())+'</ul></main></body></html>')
     return "\n".join(out)+"\n"
 def main():
