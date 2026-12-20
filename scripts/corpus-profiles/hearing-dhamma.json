@@ -1,0 +1,13 @@
+{
+  "id": "hearing-dhamma-selected-six-v1",
+  "scope_note": "This publication replays the profile against the selected six Pali discourses MN56, MN95, SN55.5, SN25.1, AN5.26 and AN5.151 only. It is not a full-corpus search or a semantic completeness claim.",
+  "patterns": {
+    "hearing": "saddhammassavana|dhammaṁ suṇāti|dhammaṁ deseti",
+    "readiness": "(?:kalla|mudu|vinīvaraṇa|udagga|pasanna)citta",
+    "dhamma_eye": "dhammacakkhu",
+    "collectedness": "samādhiy|samādhi|ekaggacitt|avikkhittacitt",
+    "following_and_seeing": "saddhānusār|dhammānusār|sotāpann|sotāpatti|nijjhāna|pajānāti.*passati",
+    "arising_and_ceasing": "samudayadhamma|nirodhadhamma"
+  },
+  "required_segments": ["mn56:18.3", "mn56:18.6", "mn56:18.7", "sn55.5:1.4", "sn25.1:2.4", "an5.26:2.8", "an5.151:2.3", "mn95:20.2"]
+}
