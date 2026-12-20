@@ -1,6 +1,6 @@
 import {action,icon,focusMode} from '/assets/pali-shell.js?v=lotus7';
-import {curriculum,suttaPaths,segments,guidedLines,grammarEligible,orderEligible,label as grammarLabel} from './curriculum.js?v=mn19-9';
-import {readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=mn19-8';
+import {curriculum,suttaPaths,segments,guidedLines,grammarEligible,orderEligible,vocabularyEligible,sourceAbbreviated,label as grammarLabel} from './curriculum.js?v=mn19-10';
+import {readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=mn19-10';
 import {record,historyFor,wordId,grammarId,stage,nextGap} from '/assets/pali-learning.js';
 import {data,openStudy,lookup,verses,norm,words} from '/assets/pali-db.js';
 const $=id=>document.getElementById(id),app=$('app'),source=$('source');
@@ -25,6 +25,7 @@ const known=r=>!!r&&stage(ledger.get(wordId(r)),legacy(r))==='Mastered';
 const status=t=>{const r=db.rank(t),item=state.items['w:'+norm(t.text)];
  return known(r)||item?.step>=2?'known':item||state.items['r'+r]||frequency[r-1]?'learning':r?'new':'unknown'};
 function store(t,r=db.rank(t),l=line,persist=true){
+ if(!vocabularyEligible(t))return;
  const id=r?'r'+r:'w:'+norm(t.text);
  state.items[id]??={r,text:r?db.deck[r-1][0]:t.text,gloss:r?db.deck[r-1][2].map(x=>x.join(' ')).join(' · '):t.context.map(c=>c.meaning).join(' / '),line:l?.id,due:Date.now(),step:0};
  if(persist){log(r?wordId(r):'surface:'+norm(t.text),'study');save()}
@@ -166,7 +167,7 @@ function studio(){
  };
  add(form,msg,small('DN, MN, SN and AN · Pāli from the Mahāsaṅgīti edition, English by Bhikkhu Sujato where available. '),a('SuttaCentral Bilara data','https://github.com/suttacentral/bilara-data'),node('h3',label(line)),p(line.pi));
  const ls=line.id.startsWith('sc/')?custom:line.id.startsWith('dhp')?[line]:db.lines.filter(l=>l.id.split(':')[0]===line.id.split(':')[0]);
- const items=plan.forText(ls),unresolved=new Set(ls.flatMap(l=>l.tokens.filter(t=>!db.rank(t)).map(t=>norm(t.text))));
+ const items=plan.forText(ls),unresolved=new Set(ls.flatMap(l=>l.tokens.filter(t=>vocabularyEligible(t)&&!db.rank(t)).map(t=>norm(t.text))));
  add(progress(items),p(ls.length+' segments · '+items.filter(x=>x.kind==='word').length+' linked headwords · '+unresolved.size+' distinct forms without a unique frequency card. Coverage counts linked skills only.'));
  if(line.id.startsWith('sc/'))add(small(ls.filter(l=>l.lesson).length+' segments with EBS reading notes. Other segments use dictionary candidates. A single match does not establish a contextual meaning.'));
  const parts=new Set(ls.flatMap(l=>l.tokens.flatMap(t=>plan.componentsOf(l,t).map(c=>c.item?.id))).filter(Boolean));
@@ -297,7 +298,7 @@ function showForms(t,box){
 async function inspect(t,box,visit=true){
  const turn=++request;
  const exact=db.rank(t);
- if(visit)log(exact?wordId(exact):'surface:'+norm(t.text),'seen',line.ref);
+ if(visit&&vocabularyEligible(t))log(exact?wordId(exact):'surface:'+norm(t.text),'seen',line.ref);
  if(visit&&grammarEligible(t))log(grammarId(t),'seen',line.ref);
  box.replaceChildren(node('h3',t.text));
  for(const c of t.context){
@@ -316,7 +317,7 @@ async function inspect(t,box,visit=true){
  if(t.context.length===1&&plan.byId.has(grammarId(t))){
   const item=plan.byId.get(grammarId(t));box.append(btn('Practise this analysis',()=>go(item,[item])));
  }
- if(!ids.length&&t.context[0]?.review?.status!=='abbreviation')box.append(btn('Save this form',()=>{store(t,null);render()}));
+ if(!ids.length&&vocabularyEligible(t))box.append(btn('Save this form',()=>{store(t,null);render()}));
  for(const r of ids){
    const [lemma,count,senses]=db.deck[r-1];
    const row=node('div','','row');
@@ -387,7 +388,7 @@ function analysis(t,indices,recordVisit=true){
  const actions=node('div','','word-actions'),id=r?'r'+r:'w:'+norm(t.text);
  const saveWord=btn('',()=>{store(t,r);saved()},'primary');
  function saved(){saveWord.textContent=state.items[id]?'Saved':'Save word';saveWord.disabled=!!state.items[id];if(!saveWord.disabled)saveWord.prepend(icon('plus'))}
- saved();if(c?.review?.status!=='abbreviation')actions.append(saveWord);
+ saved();if(vocabularyEligible(t))actions.append(saveWord);
  const meaningItem=plan.contextualItem(line,t);
  if(meaningItem&&recordVisit)log(meaningItem.id,'seen',line.ref);
  const exercise=meaningItem||(r?plan.byId.get(wordId(r)):c&&plan.byId.get(grammarId(t)));
@@ -416,7 +417,7 @@ function phraseAnalysis(unit,indices,visit){
  const {phrase,members}=unit,box=details;
  ++request;
  if(visit){
-  const seen=new Set(members.map(t=>db.rank(t)?wordId(db.rank(t)):'surface:'+norm(t.text)));
+  const seen=new Set(members.filter(vocabularyEligible).map(t=>db.rank(t)?wordId(db.rank(t)):'surface:'+norm(t.text)));
   for(const id of seen)log(id,'seen',line.ref);
  }
  box.replaceChildren(node('h2',unit.text,'selected-word'),node('p',phrase.meaning,'gloss'));
@@ -434,7 +435,7 @@ function phraseAnalysis(unit,indices,visit){
   inner.append(a('Digital Pāḷi Dictionary ↗','https://dpdict.net/search_html?q='+encodeURIComponent(t.text)));
   const savePart=btn('Save individual word',()=>{store(t,r);savePart.textContent='Saved';savePart.disabled=true});
   if(state.items[r?'r'+r:'w:'+norm(t.text)]){savePart.textContent='Saved';savePart.disabled=true}
-  inner.append(savePart);
+  if(vocabularyEligible(t))inner.append(savePart);
  }
  box.append(components);rail.scrollTop=0;
 }
@@ -499,7 +500,7 @@ function reader(){
  const focus=action('focus','Focus mode',focusMode,'Focus');focus.dataset.focusMode='';focus.setAttribute('aria-pressed',String(document.body.classList.contains('ps-focus')));
  const menu=action('options','Reading settings',()=>{settings.open=!settings.open;menu.setAttribute('aria-expanded',String(settings.open))});
  bar.append(listen,translation,focus,menu);
- const missing=line.tokens.filter(t=>!['known','learning'].includes(status(t)));
+ const missing=line.tokens.filter(t=>vocabularyEligible(t)&&!['known','learning'].includes(status(t)));
  const learn=btn('Save new words ('+new Set(missing.map(t=>db.rank(t)||norm(t.text))).size+')',()=>{missing.forEach(t=>store(t));location.hash='words'});
  learn.disabled=!missing.length;
  pi.classList.toggle('show-status',!!state.colours);
@@ -588,7 +589,7 @@ function grammar(){
  add(answers,feedback);
 }
 function builder(lesson){
- if(!orderEligible(line)){add(p('This source segment is abbreviated or has no separate English rendering. Read the original text instead of treating it as a scored sentence reconstruction.'),p(line.pi),p(line.en),a('Return to reading','#read'));return}
+ if(!orderEligible(line)){add(p('The source or its English rendering is abbreviated, or no English rendering is available. Study the original passage without a scored reconstruction.'),p(line.pi),p(line.en),a('Return to reading','#read'));return}
  let attempted=false;
  const target=line.tokens.map(t=>t.text),tray=node('div','','tiles'),output=node('div','','pi tiles'),result=p(''),chosen=[];
  add(p(line.en),p('Reconstruct the word order in the source. Tap a chosen word to return it.'),output,tray,result);
@@ -611,6 +612,8 @@ function builder(lesson){
 function translation(listen=false){
  if(!line.en&&!listen){add(p('No English rendering available for this segment.'));return}
  let checked=false;
+ const scored=listen?!sourceAbbreviated(line):orderEligible(line);
+ if(!scored)add(p('The source or translation is abbreviated. Compare your reading with the reference; this passage is not scored as a complete translation.'));
  const task=(listen?'listen:':state.reverse?'to-pali:':'to-english:')+line.id;
  const input=node('textarea'),result=p(''),controls=node('div'),target=state.reverse||listen?line.pi:line.en;
  input.rows=3;input.setAttribute('aria-label','Your answer');
@@ -632,14 +635,16 @@ function translation(listen=false){
    }
  }else{
    add(btn(state.reverse?'Switch to Pāli → English':'Switch to English → Pāli',()=>{state.reverse=!state.reverse;save();render()}),node('div',state.reverse?line.en:line.pi,'pi'));
+   if(scored){
    const choices=shuffle([target,...shuffle(db.lines.map(l=>state.reverse?l.pi:l.en).filter(s=>s!==target)).slice(0,2)]);
    const pick=node('details');pick.append(node('summary','Multiple choice'));
    for(const c of choices)pick.append(btn(c,()=>{if(!checked)log('choice:'+task,c===target?'pass':'miss');checked=true;result.textContent=c===target?'Matches the study text.':'Try another option.'}));
    controls.append(pick);
+   }
  }
  add(input,btn('Compare',()=>{
  const clean=s=>norm(words(s).join(' '));
- if(!checked)log(task,clean(input.value)===clean(target)?'pass':'study');
+ if(!checked)log(task,scored&&clean(input.value)===clean(target)?'pass':'study');
  checked=true;
  result.textContent=(clean(input.value)===clean(target)?'Matches the study text. ':'Compare with this rendering. Other translations may be valid. ')+target;
  }),controls,result);

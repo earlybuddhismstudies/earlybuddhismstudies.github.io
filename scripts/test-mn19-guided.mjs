@@ -4,7 +4,7 @@
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {notes,readerUnits,unitAlignment,selectReadingUnit} from '../pali/study/reading-notes.js';
-import {segments,guidedLines,suttaPaths,grammarEligible,orderEligible} from '../pali/study/curriculum.js';
+import {segments,guidedLines,suttaPaths,grammarEligible,orderEligible,vocabularyEligible,sourceAbbreviated} from '../pali/study/curriculum.js';
 import {words} from '../assets/pali-db.js';
 const source=suttaPaths('mn19');
 const read=async(path,url)=>path?JSON.parse(await readFile(path,'utf8')):await fetch(url).then(r=>{if(!r.ok)throw Error('Source unavailable: '+url);return r.json()});
@@ -88,7 +88,11 @@ const flagged=guided.flatMap(l=>l.tokens).filter(t=>t.context[0]?.review?.status
 assert.equal(flagged.length,7);assert.ok(flagged.every(t=>!grammarEligible(t)));
 const abbrev=guided.flatMap(l=>l.tokens).filter(t=>t.context[0]?.review?.status==='abbreviation');
 assert.equal(abbrev.length,7);assert.ok(abbrev.every(t=>!grammarEligible(t)));
-assert.equal(guided.filter(l=>!orderEligible(l)).length,7);
+assert.equal(guided.filter(l=>!orderEligible(l)).length,23);
+assert.ok(abbrev.every(t=>!vocabularyEligible(t)));
+assert.equal(guided.filter(sourceAbbreviated).length,6);
+assert.ok(orderEligible(guided.find(l=>l.id==='sc/mn19:8.4')));
+assert.ok(!orderEligible(guided.find(l=>l.id==='sc/mn19:23.2')));
 const garaha=guided.find(l=>l.id==='sc/mn19:7.4').tokens.find(t=>t.text==='garahaṁ');
 assert.equal(garaha.context[0].tag,'fem acc sg');assert.equal(garaha.context[0].review.skillLemma,'garaha / garahā');assert.ok(grammarEligible(garaha));
 console.log('Source review and assessment eligibility: passed');

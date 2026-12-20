@@ -110,11 +110,11 @@ body.ps-focus #paper{max-width:890px}
  #paper{padding:23px var(--ps-pad) 30px}
  #rail{position:static;height:auto;border:0;border-top:1px solid var(--ps-rule);padding:24px var(--ps-pad)}
  body[data-view=read] #rail{display:none}
- body[data-view=read].ps-selected:not(.ps-focus) #rail{
+ body[data-view=read].ps-selected #rail{
  display:block;position:fixed;inset:auto 0 0;z-index:5000;background:#fffcf8;
  max-height:50dvh;height:auto;border-radius:20px 20px 0 0;box-shadow:0 -4px 24px #38200615;
  padding:0 var(--ps-pad) calc(20px + env(safe-area-inset-bottom))}
- body[data-view=read].ps-selected:not(.ps-focus) #paper{padding-bottom:52dvh}
+ body[data-view=read].ps-selected #paper{padding-bottom:52dvh}
  body[data-view=read] #rail-head{position:sticky;top:0;z-index:1;background:#fffcf8;margin:0;padding:16px 0 0}
  body[data-view=read] #rail-head:before{content:'';position:absolute;top:9px;width:44px;height:4px;background:#daccbd;border-radius:6px;left:calc(50% - 22px)}
  #rail #details .selected-word{font-size:2.1rem;margin:5px 0}

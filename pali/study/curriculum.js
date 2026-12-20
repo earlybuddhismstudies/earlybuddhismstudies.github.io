@@ -1,5 +1,5 @@
-import {componentLinks} from './component-links.js?v=mn19-9';
-import {notes,annotateSegment,combineSegments} from './reading-notes.js?v=mn19-8';
+import {componentLinks} from './component-links.js?v=mn19-10';
+import {notes,annotateSegment,combineSegments} from './reading-notes.js?v=mn19-10';
 import {normalize,wordId,formId,grammarId} from '../../assets/pali-learning.js';
 import {batches,data,words} from '../../assets/pali-db.js';
 const alphabet=[
@@ -17,9 +17,17 @@ export function grammarEligible(t){
  const c=t.context?.length===1&&t.context[0];
  return !!(c?.grammar&&c.review?.status!=='open'&&c.review?.status!=='abbreviation'&&normalize(t.text)!=='pe');
 }
+export function vocabularyEligible(t){
+ return t.context?.[0]?.review?.status!=='abbreviation'&&normalize(t.text)!=='pe';
+}
+// Segments with a compressed English cue (even without literal ellipses).
+const compressedMN19=new Set(["sc/mn19:4-5.8","sc/mn19:8.7","sc/mn19:9-10.8","sc/mn19:20.1","sc/mn19:22.1","sc/mn19:23.2"]);
+export function sourceAbbreviated(l){
+ return l.tokens.some(t=>!vocabularyEligible(t));
+}
 export function orderEligible(l){
- // Source abbreviations and the unpaired colophon are readable, not graded reconstructions.
- return l.ref!=='mn19'||(!!l.en&&!l.tokens.some(t=>t.context[0]?.review?.status==='abbreviation'));
+ // This curated audit is scoped to MN 19; do not infer coverage elsewhere.
+ return l.ref!=='mn19'||(!!l.en&&!sourceAbbreviated(l)&&!/(?:…|\.{3})/u.test(l.en)&&!compressedMN19.has(l.id));
 }
 export async function curriculum(db,lines){
  lines=[...lines,...guidedLines()];
@@ -58,7 +66,7 @@ export async function curriculum(db,lines){
  const meanings=group('Meanings in context'),meaningItems=[];
  function meaningOf(l,t){
   const c=t.context.length===1&&t.context[0];
-  if(l.ref!=='mn19'||!l.lesson||!c?.meaning||normalize(t.text)==='pe'||(db.rank(t)&&!c.review?.skillLemma))return;
+  if(l.ref!=='mn19'||!l.lesson||!c?.meaning||!vocabularyEligible(t)||(db.rank(t)&&!c.review?.skillLemma))return;
   const id='meaning:'+JSON.stringify([t.text,c.review?.skillLemma||c.lemma,c.meaning].map(normalize));
   return {id,kind:'meaning',text:t.text,answer:c.meaning,l,t};
  }
@@ -97,6 +105,7 @@ export async function curriculum(db,lines){
    function include(x){if(x)items.set(x.id,x)}
    for(const l of ls){
     for(const t of l.tokens){
+     if(!vocabularyEligible(t))continue;
      const r=db.rank(t);
      if(r){
       include(byId.get(wordId(r)));

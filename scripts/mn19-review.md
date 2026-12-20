@@ -177,3 +177,9 @@ is still accessible separately from card 4497. The offline checks in
 `scripts/test-mn19-meanings.mjs` cover both IDs. Desktop and mobile
 viewport tests (1440 and 390 CSS pixels) checked component selection,
 focused practice, course progress after reload and the 24-item set.
+
+## Fair assessment and reader usability — 2026-12-20
+
+The full English cue is absent in several MN 19 segments even when the source Pāli is not abbreviated. The course now excludes 23 segments from scored reconstruction / translation (the prior 7, plus 16 with compressed English), including 4-5.8, 8.7, 9-10.8, 20.1, 22.1 and 23.2, whose English compresses material without printing an ellipsis. All remain readable and translation comparison is available without a score. A source abbreviation is excluded from vocabulary saving both individually and in bulk and from passage vocabulary eligibility. Mobile focus mode permits a word analysis sheet while keeping other distractions hidden. The changes do not delete stored learning records.
+
+Full local-data integration test: `node scripts/test-mn19-course.mjs` passed using the checked-out 6,000-card frequency deck, all 500 paradigm records, source passage and verse data. 1,168 unique MN 19 skills: 282 headwords (including linked components), 149 contextual meanings, 24 word-part skills, 94 inflection skills, 521 contextual grammar skills, 98 eligible reconstruction segments. Counts represent registered practice items, not independent linguistic facts or a learner's mastery. All global queue items are present once; the seven source abbreviation tokens and seven unresolved grammar occurrences are excluded from their respective scored categories. The local browser could not launch (Chromium executable absent), so the supplied `scripts/test-mn19-mobile.cjs` is a prospective smoke test, not a passed result. A real narrow-viewport interaction test remains required.
