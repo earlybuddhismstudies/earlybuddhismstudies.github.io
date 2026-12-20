@@ -98,6 +98,35 @@ function homeQuote(){
  });
  return box;
 }
+// Individual Sutta Studies. Other text pages retain the grove.
+const suttaArt = new Map([
+ ['an3.87', 'Three steps leading to an open gate'],
+ ['mn74', 'A palm fan at the entrance to a mountain cave'],
+ ['mn151', 'A monk walking through bamboo on his alms round'],
+ ['an6.10', 'A mat beneath a spreading banyan tree'],
+ ['mn113', 'Two matching alms bowls and a folded robe'],
+ ['mn14', 'A monk sitting on a hillside overlooking a distant palace'],
+ ['sn48.10', 'Ripening grain bending in the breeze'],
+ ['mn19', 'Deer at a branching woodland path'],
+ ['mn20', 'A carpenter’s pegs and wooden mallet'],
+ ['mn39', 'Lotus buds in a pond'],
+ ['mn44', 'A nun and a layman in conversation among bamboo'],
+ ['mn56', 'A householder offering food at his gate'],
+ ['mn60', 'A path dividing between sunlight and thorns'],
+ ['mn78', 'An adze and a plank with wood shavings'],
+ ['mn117', 'A wheel with eight spokes'],
+ ['mn135', 'Hands offering a bowl of rice'],
+ ['mn137', 'A trainer leading a horse'],
+ ['mn140', 'Earthenware vessels in a potter’s workshop'],
+ ['sn35.95', 'An elderly monk listening to a bird'],
+ ['sn36.7', 'A bed and water jar in a woodland sick ward'],
+ ['sn47.10', 'Nuns in conversation beneath a tree'],
+ ['an3.65', 'A teacher addressing villagers beneath a tree'],
+ ['an5.57', 'A young plant, a flower in bloom and a drooping flower'],
+ ['an6.63', 'A butterfly visiting fragrant blossoms'],
+ ['an9.41', 'A precipice overlooking a wide valley'],
+ ['an11.12', 'A folded robe, needle and thread beside a path'],
+]);
 export function decorate(path,language){
  const body=document.body,section=siteCurrent(path);
  const home=path==='/',study=section==='/concepts.html',text=path.startsWith('/texts/');
@@ -112,7 +141,23 @@ export function decorate(path,language){
  if(body.classList.contains('concept-article-page')){concept();return}
  if(language)body.classList.add('wl-hub');
  const rail=make('aside','wl-rail');rail.setAttribute('aria-label','Study resources');rail.setAttribute('data-no-pali-lookup','');
- rail.append(artwork(art));
+ const id=path.match(/^\/texts\/([a-z]+[0-9.]+)\.html$/)?.[1];
+ const hero=suttaArt.has(id)&&document.querySelector('main .ts-hero');
+ if(hero){
+  const illustration=artwork('suttas/'+id);
+  illustration.alt=suttaArt.get(id);
+  illustration.width=540;
+  illustration.height=360;
+  illustration.style.maskImage='none';
+  const narrow=matchMedia('(max-width:980px)');
+  const placeArt=()=>{
+   illustration.style.maxWidth=narrow.matches?'215px':'';
+   if(narrow.matches)hero.append(illustration);
+   else rail.prepend(illustration);
+  };
+  narrow.addEventListener('change',placeArt);
+  placeArt();
+ }else rail.append(artwork(art));
  const guide=link('/project-guide.html','Read the project guide →');
  if(home){
   rail.append(homeQuote());
