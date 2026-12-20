@@ -125,7 +125,7 @@ function mount(){
  const secondary=document.createElement('div');secondary.className='ps-icons';
  secondary.append(action('search','Search and navigation',()=>toggle('search')),action('user','Study account menu',()=>toggle('account')));nav.prepend(secondary);
  const account=document.createElement('div');account.id='ps-account';
- const login=document.createElement('a');login.href='/dhammapada-vocabulary.html#accountpanel';login.textContent='Study account';account.append(login);
+ const login=document.createElement('a');login.href='/account.html';login.textContent='Study account';account.append(login);
  function receive(){const bar=document.querySelector('[data-ps-account]');if(bar)account.replaceChildren(bar)}
  window.addEventListener('ps-account-ready',receive);receive();
  body.append(veil,nav,account);decorate(path,language);
