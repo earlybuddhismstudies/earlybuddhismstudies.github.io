@@ -54,11 +54,22 @@ def sanna(expected, landing, register):
     return result
 
 
+def declared_count(text, pattern):
+    values = re.findall(pattern, text)
+    if len(values) != 1:
+        raise ValueError('Missing or ambiguous register count: ' + pattern)
+    return int(values[0])
+
+
+def formulation_count(page):
+    return declared_count(page, r'(\d+) provisional formulation(?: posts|s)\b')
+
+
 def breathing(expected, landing):
     body = section(landing)
     links = re.findall(r'<tr><td><a href="([^"]+)">', body)
     ids = [urlsplit(h).path.strip('/').split('/')[0] for h in links]
-    claimed = int(re.search(r'id="register-count">(\d+)', body)[1])
+    claimed = declared_count(body, r'id="register-count">\s*(?:The register has )?(\d+)\b')
     if len(links) != claimed or len(links) != body.count('<tr><td>'):
         raise ValueError('Check breathing register row count or markup')
     result = diff(expected, ids)
@@ -82,7 +93,7 @@ def records(read, landing, breathing_page):
             audit[part]['count'] = [claimed, len(ids)]
     count = int(re.search(r'(\d+) existing research records', section_coverage(landing))[1])
     formulations = re.findall(r'id="(ANA-F\d+)"', breathing_page)
-    expected = int(re.search(r'(\d+) provisional formulation posts', breathing_page)[1])
+    expected = formulation_count(breathing_page)
     audit['articles'] = diff([f'SAN-R{i:03}' for i in range(1, count+1)], actual)
     audit['contents'] = diff(actual, [key for _,key in targets])
     audit['formulations'] = diff([f'ANA-F{i:03}' for i in range(1, expected+1)], formulations)

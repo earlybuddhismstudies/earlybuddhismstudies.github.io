@@ -1,6 +1,6 @@
 import sqlite3
 import unittest
-from check_concept_registers import scan, diff, sanna, problems
+from check_concept_registers import scan, diff, sanna, problems, breathing, formulation_count
 
 
 class Registers(unittest.TestCase):
@@ -39,3 +39,18 @@ class Registers(unittest.TestCase):
                        '<li><a href="https://suttacentral.net/dn9/pli/ms#6.0">dn9 · 2 matching segments</a></li>')
         self.assertEqual(result['heading_candidates'], ['dn9:6.0'])
         self.assertEqual(result['anchors'], {'dn9':'dn9:6.0'})
+
+    def test_row_wording(self):
+        template = ('<section id="occurrence-register"><tr><td><a href="https://suttacentral.net/mn1">'
+                    'MN 1</a></td></tr><p id="register-count">{}</p></section>')
+        for label in ('1 row', 'The register has 1 row'):
+            self.assertEqual(breathing({'mn1':[]}, template.format(label))['rows'], 1)
+        for label in ('The register has 2 rows', 'Unknown'):
+            with self.assertRaises(ValueError):
+                breathing({}, template.format(label))
+
+    def test_formulation_wording(self):
+        for label in ('82 provisional formulation posts', '82 provisional formulations'):
+            self.assertEqual(formulation_count(label), 82)
+            with self.assertRaises(ValueError):
+                formulation_count(label + ' ' + label)
