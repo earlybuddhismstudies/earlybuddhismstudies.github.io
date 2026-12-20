@@ -4,6 +4,20 @@ export const formId=(rank,tag,mode='choose')=>'form:'+rank+':'+tag+':'+mode;
 export const wordId=r=>'word:'+r;
 export const grammarId=t=>'grammar:'+normalize(t.text)+':'+t.context[0].lemma+':'+t.context[0].grammar;
 const prefix=uid=>'ebs-skills-v1/'+uid+'/';
+// Self-assessment is a reversible overlay, separate from assessed attempts.
+export const isManuallyMastered=x=>Number.isFinite(x?.manualMastery?.at);
+export function setManualMastery(uid,id,mastered,source='Self-assessment',now=Date.now()){
+ if(!uid||!id)return;
+ try{
+  const k=prefix(uid)+id, x=JSON.parse(localStorage.getItem(k)||'{}');
+  if(mastered){
+   if(!Number.isFinite(now))return;
+   if(isManuallyMastered(x))return x;
+   x.manualMastery={at:now,source};
+  }else delete x.manualMastery;
+  localStorage.setItem(k,JSON.stringify(x));return x;
+ }catch{globalThis.dispatchEvent?.(new Event('ebs-study-storage-error'))}
+}
 export function record(uid,id,event,source,now=Date.now()){
  if(!uid||!id)return;
  try{
@@ -11,6 +25,7 @@ export function record(uid,id,event,source,now=Date.now()){
   if(event==='seen'&&x.seen)return x;
   x.seen=true;x.source=source;x.last=now;
   if(event==='pass'||event==='miss'){
+   delete x.manualMastery;
    x.attempts=(x.attempts||0)+1;
    x.streak=event==='pass'?(x.streak||0)+1:0;
    x.due=now+[0,0,3,7,14,30,60,120][Math.min(7,x.streak)]*86400000;
@@ -25,6 +40,7 @@ export function historyFor(uid){
  return out;
 }
 export function stage(x,prior=false,now=Date.now()){
+ if(isManuallyMastered(x))return 'Mastered';
  if(x?.streak>=2)return x.due<=now?'Review due':'Mastered';
  if(x?.attempts)return x.streak?'Recognised':'Practising';
  return prior?'Mastered':x?.studied?'Studied':x?.seen?'Encountered':'Unseen';

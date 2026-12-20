@@ -5,9 +5,10 @@ import {concordance} from '/assets/pali-concordance.js';
 import {action,icon,focusMode} from '/assets/pali-shell.js?v=lotus7';
 import {curriculum,suttaPaths,segments,guidedLines,grammarEligible,orderEligible,vocabularyEligible,sourceAbbreviated,label as grammarLabel} from './curriculum.js?v=resume-1';
 import {notes,translationHint,readingKey,readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=resume-1';
-import {record,historyFor,wordId,grammarId,stage,nextGap} from '/assets/pali-learning.js';
+import {record,historyFor,wordId,grammarId,stage,nextGap,setManualMastery,isManuallyMastered} from '/assets/pali-learning.js?v=course-controls-1';
 import {data,openStudy,lookup,verses,norm,words} from '/assets/pali-db.js';
 import {createAnswerExercise} from './course-exercise.js?v=clear-1';
+import {nextCourseItem,postponeCourseItems,resumeCourseItems,deferredCourseItems} from './course-queue.js?v=controls-1';
 const $=id=>document.getElementById(id),app=$('app'),source=$('source');
 const params=new URLSearchParams(location.search);
 const tools={home:'Overview',course:'Guided course',studio:'Sutta Reading',knowledge:'My knowledge',read:'Reading trainer',words:'Personal vocabulary',ready:'Reading readiness',grammar:'Grammar',build:'Sentence builder',translate:'Translation',listen:'Listening'};
@@ -23,7 +24,7 @@ function select(title,options,value,fn){
 }
 function read(key){try{return JSON.parse(localStorage.getItem(key))||{}}catch{return {}}}
 let examples,db,lines,line,dhp,uid='guest',state,frequency,tab,track,request=0,search=params.get('word')||'';
-function save(){try{localStorage.setItem('ebs-pali-study-v1-'+uid,JSON.stringify(state))}catch{$('error').textContent='Storage unavailable. Changes last only until reload.'}}
+function save(){try{localStorage.setItem('ebs-pali-study-v1-'+uid,JSON.stringify(state));return true}catch{$('error').textContent='Storage unavailable. Changes last only until reload.';return false}}
 const list=()=>Object.entries(state.items);
 const due=()=>list().filter(([,x])=>x.due<=Date.now()).sort((a,b)=>a[1].due-b[1].due);
 const known=r=>!!r&&stage(ledger.get(wordId(r)),legacy(r))==='Mastered';
@@ -41,8 +42,10 @@ function goal(d){
  return {...d,missing,pct:100*count/d.tokens};
 }
 let plan,ledger,focusItem=null,scope=null,custom=[],selectedGroup=0,filter='',page=0,onlyMissing=true;
+let courseNotice=null,profileLoadRequest=0;
 const legacy=r=>!!r&&(frequency[r-1]?.mastered||state.items['r'+r]?.step>=2);
 function skill(x){return stage(ledger.get(x.id),x.kind==='word'&&legacy(x.r))}
+function skillLabel(x){return skill(x)+(isManuallyMastered(ledger.get(x.id))?' · Self-assessed':'')}
 function log(id,event,from=tab){
  const x=record(uid,id,event,from);
  if(x)ledger.set(id,x);
@@ -254,17 +257,94 @@ function markedSentence(l,t){
  }
  return node('div',l.pi,'pi');
 }
+function focusCourseTask(){
+ const target=$('course-question')||headline;target.tabIndex=-1;target.focus({preventScroll:true});
+}
+function continueCourse(pool,skip){
+ const next=nextCourseItem(pool,skill,state.courseDeferred,skip);
+ // Keep a completion notice and its Undo action visible before returning to reading.
+ go(next,scope);focusCourseTask();
+}
+function removeMasteryMarks(items,stamp){
+ let removed=0;
+ for(const x of items){
+  const previous=ledger.get(x.id);
+  if(!isManuallyMastered(previous)||(stamp!==undefined&&previous.manualMastery.at!==stamp))continue;
+  const saved=setManualMastery(uid,x.id,false);
+  if(!saved)break;
+  ledger.set(x.id,saved);removed++;
+ }
+ return removed;
+}
+function resumeCourse(items){
+ state.courseDeferred=resumeCourseItems(state.courseDeferred,items);return save();
+}
+function courseOptions(x,pool){
+ const panel=node('details','','ps-course-options');
+ panel.append(node('summary','Skip or mark as mastered'));
+ const sectionItems=pool.filter(item=>item.group===x.group);
+ const choices=sectionItems.length>1?[['section','This section ('+sectionItems.length+' skills)'],['exercise','This exercise']]:[['exercise','This exercise']];
+ const note=node('p','','ps-course-options-note'),label=node('label','','ps-course-scope-label');
+ const selectScope=select('Apply progress action to',choices,choices[0][0],describe);
+ label.append(node('span','Apply to'),selectScope);
+ const selected=()=>selectScope.value==='section'?sectionItems:[x];
+ const title=()=>selectScope.value==='section'?x.group.name:'This exercise';
+ function describe(){
+  note.textContent=selectScope.value==='section'?x.group.name+' · '+sectionItems.length+' skills'+(scope?' in this practice set.':'.'):'Only the exercise currently on screen.';
+ }
+ const actions=node('div','','ps-course-options-actions');
+ actions.append(btn('Continue later',()=>{
+  const items=selected().filter(item=>skill(item)!=='Mastered'),name=title();
+  if(!items.length){courseNotice={text:'These skills are already marked as mastered.'};continueCourse(pool,x.id);return}
+  const previous={...state.courseDeferred},stamp=Date.now();
+  state.courseDeferred=postponeCourseItems(state.courseDeferred,items,stamp);
+  const saved=save();
+  courseNotice={text:name+' set aside '+(saved?'for 24 hours.':'for this session.'),undo:()=>{
+   // Restore only this pause, leaving later changes to other skills intact.
+   const restored={...state.courseDeferred};
+   for(const item of items)if(restored[item.id]===stamp+86400000){
+    if(Object.hasOwn(previous,item.id))restored[item.id]=previous[item.id];else delete restored[item.id];
+   }
+   state.courseDeferred=restored;save();
+  }};
+  continueCourse(pool,x.id);
+ }),btn('Mark as mastered',()=>{
+  const items=selected().filter(item=>skill(item)!=='Mastered'),name=title(),stamp=Date.now(),changed=[];
+  if(!items.length){courseNotice={text:'These skills are already marked as mastered.'};continueCourse(pool,x.id);return}
+  for(const item of items){
+   const saved=setManualMastery(uid,item.id,true,'Guided course self-assessment',stamp);
+   if(!saved)break;
+   ledger.set(item.id,saved);changed.push(item);
+  }
+  courseNotice={text:changed.length===items.length?name+' marked as mastered by you.':changed.length+' of '+items.length+' skills marked as mastered.',undo:changed.length?()=>removeMasteryMarks(changed,stamp):null};
+  continueCourse(pool,x.id);
+ }));
+ panel.append(label,note,actions,node('p','Continue later sets these skills aside for 24 hours. You can resume them at any time in My knowledge.','ps-course-options-note'),node('p','Mark as mastered records your own assessment. Your previous answers stay in your learning record.','ps-course-options-note'));
+ describe();return panel;
+}
 function course(){
- const pool=scope||plan.all,x=focusItem||gap(pool);
+ const pool=scope||plan.all,x=focusItem||nextCourseItem(pool,skill,state.courseDeferred);
  if(x?.kind==='order')focusItem=null;
  const section=node('section','','ps-course');add(section);
+ if(courseNotice){
+  const notice=node('div','','ps-course-notice'),message=p(courseNotice.text);message.role='status';notice.append(message);
+  if(courseNotice.undo)notice.append(btn('Undo',()=>{courseNotice.undo();courseNotice=null;go(null,scope);focusCourseTask()}));
+  notice.append(btn('Dismiss',()=>{courseNotice=null;notice.remove()}));section.append(notice);
+ }
  const footer=node('div','','ps-course-footer');
  if(scope)footer.append(btn('Return to full course',()=>go(null)),a('Return to reading','#read'));
- if(!x){section.append(p('No gaps in this selection. Choose another text or check your knowledge map.'),a('My knowledge','#knowledge'),footer);return}
+ if(!x){
+  const paused=deferredCourseItems(pool.filter(item=>skill(item)!=='Mastered'),state.courseDeferred),empty=node('div','','ps-course-paused');
+  empty.append(node('h2',paused.length?'Saved for later':'You’re up to date'));
+  if(paused.length)empty.append(p(paused.length+' skills are set aside. They return when their 24-hour pause ends, or you can resume now.'),btn('Resume now',()=>{resumeCourse(paused);courseNotice=null;go(null,scope);focusCourseTask()},'primary'));
+  else empty.append(p('No skills are due in this selection. You can choose another section in My knowledge.'));
+  if(readingReturn)empty.append(btn('Return to reading',()=>{courseNotice=null;location.hash='read'},'primary'));
+  empty.append(a('My knowledge','#knowledge'));section.append(empty,footer);return
+ }
  const topic=node('span',(scope?'Focused practice · ':'')+x.group.name,'ps-course-topic');
- const status=node('small','This skill: '+skill(x),'ps-course-state');
+ const status=node('small','This skill: '+skillLabel(x),'ps-course-state');
  const meta=node('div','','ps-course-meta'),topicProgress=node('div');
- topicProgress.append(progress(scope||x.group.items));meta.append(topic,status,topicProgress);section.append(meta);
+ topicProgress.append(progress(scope||x.group.items));meta.append(topic,status,topicProgress);section.append(meta,courseOptions(x,pool));
  const questions={part:'What does this part contribute to the highlighted word?',meaning:'What does the highlighted word mean in this passage?',letter:'Which sound does this letter represent?',word:'What does this word mean?',form:'Which spelling matches this grammatical form?',grammar:'Which grammatical analysis fits the highlighted word?',order:'Build the Pāli sentence'};
  const task=node('section','','ps-course-task'),question=node('h2',questions[x.kind],'ps-course-question');
  question.id='course-question';question.tabIndex=-1;task.setAttribute('aria-labelledby',question.id);
@@ -313,17 +393,17 @@ function course(){
  let next;
  section.append(createAnswerExercise({
   choices:shuffle([...wrong,x.answer]),answer:x.answer,explanation:info,answerLanguage:x.kind==='form'?'pi':undefined,
-  onStudy:()=>{log(x.id,'study',scope?'Focused practice':'Guided course');status.textContent='This skill: '+skill(x)},
+  onStudy:()=>{log(x.id,'study',scope?'Focused practice':'Guided course');status.textContent='This skill: '+skillLabel(x)},
   onSubmit:({correct,assisted})=>{
    log(x.id,assisted?'study':correct?'pass':'miss',scope?'Focused practice':'Guided course');
-   status.textContent='This skill: '+skill(x);topicProgress.replaceChildren(progress(scope||x.group.items));
+   status.textContent='This skill: '+skillLabel(x);topicProgress.replaceChildren(progress(scope||x.group.items));
    details.querySelector('.bar')?.replaceWith(progress(plan.all));
-   next=nextGap(pool,skill,x.id);
+   next=nextCourseItem(pool,skill,state.courseDeferred,x.id);
    return {message:assisted?'Recorded as study. Practise again without help to build mastery.':correct?'Unaided answer recorded. This skill: '+skill(x)+'.':'The correct answer is marked above. Review the explanation, then continue.',nextLabel:next?'Next exercise':readingReturn?'Finish and return to reading':'Finish'};
   },
   onContinue:()=>{
    if(!next&&readingReturn)location.hash='read';
-   else{go(next,scope);const target=$('course-question')||headline;target.tabIndex=-1;target.focus({preventScroll:true})}
+   else{go(next,scope);focusCourseTask()}
   }
  }),footer);
 }
@@ -339,10 +419,23 @@ function knowledge(){
   const base=filter?plan.all.filter(x=>norm(x.text+' '+(x.answer||'')).includes(norm(filter))):plan.groups[selectedGroup].items;
   const items=onlyMissing?base.filter(x=>skill(x)!=='Mastered'):base;
   list.replaceChildren(progress(base),small(items.length+' results'));
+  const marked=base.filter(x=>isManuallyMastered(ledger.get(x.id))),paused=deferredCourseItems(base,state.courseDeferred);
+  if(marked.length||paused.length){
+   const manage=node('details','','ps-knowledge-controls');
+   manage.append(node('summary','Manage progress · '+marked.length+' self-assessed · '+paused.length+' postponed'),p('Applies to '+(filter?'the current search results.':plan.groups[selectedGroup].name+'.')));
+   if(marked.length)manage.append(btn('Remove my mastery marks',()=>{removeMasteryMarks(marked);courseNotice=null;render()}));
+   if(paused.length)manage.append(btn('Resume postponed skills',()=>{resumeCourse(paused);courseNotice=null;render()}));
+   manage.append(p('Removing your own marks reveals the previous learning record. Earned results are kept.'));list.append(manage);
+  }
   if(gap(items))list.append(btn('Practise gaps',()=>go(null,items)));
   for(const x of items.slice(page*25,page*25+25)){
     const row=node('div','','row'),history=ledger.get(x.id);
-    row.append(btn(x.text,()=>go(x,base)),small(skill(x)+(history?' · '+history.source+' · '+(history.attempts||0)+' attempts':'')));list.append(row);
+    const pausedItem=deferredCourseItems([x],state.courseDeferred).length;
+    const historyText=[skillLabel(x),history?.source,history?.attempts?history.attempts+' assessed attempts':'',pausedItem?'Postponed':''].filter(Boolean).join(' · ');
+    row.append(btn(x.text,()=>go(x,base)),small(historyText));
+    if(isManuallyMastered(history))row.append(btn('Remove mastery mark',()=>{removeMasteryMarks([x]);courseNotice=null;render()}));
+    if(pausedItem)row.append(btn('Resume',()=>{resumeCourse([x]);go(x,[x])}));
+    list.append(row);
   }
   for(const [name,delta] of [['Previous',-1],['Next',1]])if((page+delta)*25>=0&&(page+delta)*25<items.length)list.append(btn(name,()=>{page+=delta;display();bar.scrollIntoView()}));
  }
@@ -445,6 +538,7 @@ function setupPage(){
   railTitle('Course support');
   details.append(node('h3','Course progress'),progress(plan.all),a('My knowledge','#knowledge'));
   const method=node('details');method.append(node('summary','How progress works'),p('The course revisits due items and fills individual gaps in order. Two unaided successes mark a skill as mastered until review.'),p('Choosing an option does not record an answer. Use Check answer when you are ready. Opening the answer and explanation makes that exercise a study round.'),p('Focused practice and the full course share the same learning record.'));
+  method.append(p('Use Skip or mark as mastered to move past one exercise or the current section. Continue later pauses it for 24 hours. A mastery mark is your own assessment, separate from tested answers; it lasts until removed or replaced by an assessed attempt. Manage either choice in My knowledge.'));
   const resources=node('details');resources.append(node('summary','Study tools'));
   for(const [name,url] of [['Alphabet & pronunciation','/pali/alphabet.html'],['Inflection practice','/pali/inflections/'],['Frequency flashcards','/pali/vocabulary/'],['Personal vocabulary','#words'],['Continue reading','#read']])resources.append(a(name,url),node('br'));
   details.append(method,resources);return
@@ -899,7 +993,7 @@ function builder(lesson){
      result.textContent=ok?'Correct · '+line.pi:'The order differs from the source. Try again.';
      if(!attempted)log('order:'+line.id,ok?'pass':'miss','Sentence builder');
      attempted=true;
-     if(ok)add(btn('Continue course',()=>go(nextGap(scope||plan.all,skill,'order:'+line.id),scope)));
+     if(ok)add(btn('Continue course',()=>go(nextCourseItem(scope||plan.all,skill,state.courseDeferred,'order:'+line.id),scope)));
      if(ok&&lesson!=null){state.done[lesson]=true;save()}
    }
  }
@@ -959,14 +1053,19 @@ function render(){
  ({home,course,studio,knowledge,words:vocabulary,read:reader,ready:readiness,grammar,build:()=>builder(),translate:()=>translation(),listen:()=>translation(true)})[tab]();
 }
 async function start(id){
- readingReturn=captureReading=null;
+ const loading=++profileLoadRequest,current=()=>loading===profileLoadRequest&&uid===id;
+ // Keep the previous profile's controls inactive while its replacement loads.
+ app.inert=source.inert=rail.inert=true;
+ try{
+ readingReturn=captureReading=courseNotice=null;
  uid=id;ledger=historyFor(uid);focusItem=scope=null;state={items:{},done:{},...read('ebs-pali-study-v1-'+uid)};
+ if(!state.courseDeferred||typeof state.courseDeferred!=='object'||Array.isArray(state.courseDeferred))state.courseDeferred={};
  frequency=read('pali-frequency-v1-'+uid).cards||{};
  const ref=params.get('nikaya')||(params.has('mn')?'mn'+params.get('mn'):'');
  if(location.hash==='#read'&&ref){
   try{
    const ls=await loadText(ref);
-   if(uid!==id)return;
+   if(!current())return;
    const selected=ls.find(l=>l.id==='sc/'+params.get('segment'));
    line=selected||ls[0];
    if(!selected||norm(line.tokens[Number(params.get('at'))]?.text||'')!==params.get('form'))
@@ -974,6 +1073,7 @@ async function start(id){
    $('profile').textContent=(uid==='guest'?'Guest':'Account')+' · Personal reviews and goals stay in this browser.';
    render();return
   }catch{
+   if(!current())return;
    $('error').textContent='Could not load this discourse. Retry the link or check the source on SuttaCentral.';
   }
  }
@@ -991,10 +1091,11 @@ async function start(id){
    state.line='sc/'+readingKey(savedLine.slice(3));
    const ref=state.line.slice(3).split(':')[0],prepared=guidedLines(ref);
    if(prepared.some(l=>l.id===state.line)&&state.guided){custom=prepared;lines=[...db.lines,...dhp,...custom]}
-   else try{await loadText(ref)}catch{custom=prepared;lines=[...db.lines,...dhp,...custom];$('error').textContent='Full discourse unavailable. Showing a saved EBS passage.'}
+   else try{await loadText(ref)}catch{if(!current())return;custom=prepared;lines=[...db.lines,...dhp,...custom];$('error').textContent='Full discourse unavailable. Showing a saved EBS passage.'}
+   if(!current())return;
    if(!custom.some(l=>l.id===state.line))state.line=savedLine;
  }
- if(id!==uid)return;
+ if(!current())return;
  if(params.get('reading')&&location.hash==='#read'){
   const ls=guidedLines(params.get('reading').split(':')[0]);
   const chosen=ls.find(l=>l.id==='sc/'+readingKey(params.get('reading')));
@@ -1004,6 +1105,10 @@ async function start(id){
  line=lines.find(l=>l.id==='dhp'+params.get('verse'))||lines.find(l=>passage&&l.id.startsWith(passage+':')&&l.tokens.some(t=>norm(t.text)===norm(search)))||lines.find(l=>l.id===state.line)||lines.find(l=>l.id==='five-daily-reflections:0');
  $('profile').textContent=(uid==='guest'?'Guest':'Account')+' · Personal reviews and goals stay in this browser. Frequency progress is read from the local flashcard copy.';
  render();
+ }finally{
+  // An older request must not unlock a newer profile that is still loading.
+  if(loading===profileLoadRequest)app.inert=source.inert=rail.inert=false;
+ }
 }
 try{
  db=await openStudy();await loadVerses();plan=await curriculum(db,lines);
