@@ -8,7 +8,7 @@ from pathlib import Path
 import re
 import sqlite3
 import sys
-from urllib.parse import unquote, urlsplit
+from urllib.parse import unquote, urlsplit, urljoin
 
 from concept_pericopes import directory, lexicon, lexical_sources, FRAGMENTS, split_title
 from pali_pericopes import ROOT, norm, paradigms, tokens
@@ -17,7 +17,8 @@ RECORD = re.compile(r'[A-Z][A-Z0-9]*-(?:R)?\d+[a-z]?', re.I)
 
 
 class Register(HTMLParser):
-    def __init__(self, raw):
+    def __init__(self, raw, path="index.html"):
+        self.path = path
         super().__init__()
         self.sections = []
         self.rows = []
@@ -49,6 +50,13 @@ class Register(HTMLParser):
             if RECORD.fullmatch(ident):
                 line, col = self.getpos()
                 body = self.raw[start:self.offsets[line-1]+col]
+                # Resolve local references in the page where the article actually appears.
+                def resolve(m):
+                    href = m[2]
+                    if not href or urlsplit(href).scheme or href.startswith('//'):
+                        return m[0]
+                    return m[1] + urljoin('/' + self.path, href) + m[3]
+                body = re.sub(r"""(\shref=["'])([^"']+)(["'])""", resolve, body)
                 self.records.append((ident, hashlib.sha256(body.encode()).hexdigest()))
         if tag == 'section' and self.sections:
             self.sections.pop()
@@ -142,7 +150,7 @@ def audit(db, sources):
         pages = [p for p in sources['pages'] if p.startswith(folder)]
         records, rows = [], []
         for path in pages:
-            page = Register((ROOT/path).read_text())
+            page = Register((ROOT/path).read_text(), path)
             records.extend((path, key, digest) for key, digest in page.records)
             if path == folder+'index.html':
                 rows = page.rows
@@ -166,6 +174,8 @@ def audit(db, sources):
     print('Repeated targets', {k: len(r['repeated_register_targets']) for k,r in results.items() if r['repeated_register_targets']})
     if any(not r['candidate_segments'] and not r['secondary_only'] for r in results.values()):
         raise ValueError('No candidate evidence. Check title, aliases and search scope before relying on coverage.')
+    if any(r['conflicting_records'] for r in results.values()):
+        raise ValueError('Check inconsistent article copies in all-registers.json')
     if not results or not any(hits.values()):
         raise ValueError('Empty directory or lexical index')
 

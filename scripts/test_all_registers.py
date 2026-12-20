@@ -42,3 +42,10 @@ class Coverage(unittest.TestCase):
             r = assess({}, set(), [], [], [('a', *a), (path, *other)])
             self.assertIn('B-01', r['conflicting_records'])
             self.assertFalse(r['identical_copies'])
+
+    def test_equivalent_local_link(self):
+        def fingerprint(path, href):
+            return Register('<article id="B-01"><a href="'+href+'">A</a></article>', path).records[0]
+        a = fingerprint('study/a/index.html', '#B-02')
+        self.assertEqual(a, fingerprint('study/a/mn.html', '/study/a/index.html#B-02'))
+        self.assertNotEqual(a, fingerprint('study/a/mn.html', '#B-02'))
