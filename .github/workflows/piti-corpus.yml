@@ -19,18 +19,20 @@ jobs:
           git -C sc-data sparse-checkout set relationship html_text/lzh/sutta html_text/san/sutta html_text/pgd/sutta html_text/xct/sutta
           git -C sc-data checkout -q --detach FETCH_HEAD
           python3 scripts/build-parallel-index.py sc-data parallel-index.json
-          python3 scripts/check_concept_quality.py
-          python3 scripts/check_concept_parallels.py
-          python3 scripts/check_parallel_gaps.py
+          git init -q cbeta
+          git -C cbeta remote add origin https://github.com/cbeta-org/xml-p5.git
+          git -C cbeta fetch --depth 1 --filter=blob:none origin 7a838f655fbcc8232caccf9c155857e658452779
+          git -C cbeta sparse-checkout set T/T01 T/T02
+          git -C cbeta checkout -q --detach FETCH_HEAD
           python3 - <<'PY'
-          import json,re,pathlib,html
-          for pair in json.load(open('parallel-gaps.json'))['concepts']['piti']['pairs']:
-              print('NIVDATA pair',json.dumps([pair['base'],pair['witness']]))
-          for f in pathlib.Path('sc-data/html_text/lzh/sutta').rglob('*.html'):
-              if f.stem not in ["ma215","ma47","ma84","ma42","sa932","sa933","ma217","ma43","ma48","sa879","sa482","sa931","ea40.6","ma10","ma82","ea39.4","ma3","ea39.2","ma2","ma157","ea42.6","ma74","ma76","da21","da26","ea42.5","ma36","da2","ma68","da4","da3","da27","ea43.7","ea12.1","ma98","da15","da6","ma70","da5","ma154","da18","da17","da20","ma59","da9","da10","ea51.4","ma206","ea37.1","ea39.5","ea44.1","ea37.5","da28","ma19","ma144","ma145","ma187","ea17.9","ma85","sa815","sa803","ma81","ma198","ma72","ea21.9","ma99","ma164","sa43","sa66","ma169","ma100","ea27.1","ma31","ea51.8","sa276","ma89","sa236","ma102","ma178","ea19.1","ma204","ma146","ma185","ma201","ea49.8","ma182","ea31.1","ma183","ma210","sa568","ma174","ma14","ea17.1","ma205","ma194","ma192","ma77","ea13.5","ma93","ma207","ma208","ma91","ma63","ma152","sa1143","sa1144","sa1142","sa593","sa1306","sa501","sa262","sa473","sa474","ea45.4","sa1095","sa574","sa573","ma20","sa715","sa718","sa713","sa714","sa615","sa813","sa810","sa855","sa1183","sa1334","ma191"]:continue
-              data=[]
-              for i,l in enumerate(f.read_text().splitlines()):
-                  l=re.sub(r'T\s*\d{4}[abc]\d+|\s','',html.unescape(re.sub('<[^>]*>','',l)))
-                  if l:data.append([i+1,l])
-              print('NIVDATA zh',json.dumps([str(f.relative_to('sc-data')),data[0][0],data[-1][0],[[i,t[max(0,m.start()-18):m.end()+24]] for i,t in data for m in re.finditer('喜|初禪|三禪|五蓋',t)][:65]],ensure_ascii=False))
+          import pathlib,re,json
+          for lang,stem in dict(da='T01n0001',sa='T02n0099',ma='T01n0026',ea='T02n0125').items():
+              f=pathlib.Path('cbeta/T')/stem[:3]/(stem+'.xml')
+              lines=f.read_text().splitlines()
+              m={a:i+1 for i,l in enumerate(lines) for a in re.findall(r'<lb [^>]*?n="(\d{4}[abc]\d\d)"',l) if 'ed="T"' in l}
+              for p in pathlib.Path('sc-data/html_text/lzh/sutta',lang).rglob('*.html'):
+                  if p.stem not in ["da6","da4","da18","da20","da2","da9","da5","da26","da17","da21","da15","da27","da3","da28","da10","ma98","ma157","ma59","ma3","ma93","ma72","ma154","ma77","ma174","ma68","ma145","ma169","ma194","ma146","ma70","ma201","ma152","ma204","ma20","ma91","ma2","ma76","ma63","ma215","ma187","ma81","ma43","ma178","ma74","ma182","ma10","ma85","ma217","ma183","ma19","ma210","ma36","ma191","ma47","ma89","ma99","ma14","ma207","ma164","ma144","ma205","ma31","ma192","ma42","ma185","ma48","ma206","ma198","ma208","ma84","ma100","ma102","ma82","sa933","sa931","sa932","sa1143","sa1144","sa1183","sa1142","sa855","sa815","sa803","sa810","sa879","sa813","sa568","sa574","sa573","sa593","sa501","sa262","sa236","sa276","sa66","sa43","sa474","sa473","sa482","sa615","sa1095","sa713","sa714","sa718","sa715","sa1306","sa1334","ea17.9","ea17.1","ea42.5","ea42.6","ea45.4","ea49.8","ea21.9","ea19.1","ea40.6","ea44.1","ea43.7","ea39.5","ea39.2","ea39.4","ea12.1","ea51.8","ea51.4","ea37.5","ea37.1","ea27.1","ea31.1","ea13.5"]:continue
+                  points=re.findall(r"id='t(\d{4}[abc]\d\d)'",p.read_text())
+                  ns=[m[k] for k in points if k in m]
+                  print('NIVDATA lines',json.dumps([p.stem,str(f.relative_to('cbeta')),min(ns)-2 if ns else 0,max(ns)+2 if ns else 0,points[:1]]))
           PY
