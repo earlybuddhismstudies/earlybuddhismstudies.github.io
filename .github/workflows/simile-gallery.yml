@@ -1,0 +1,27 @@
+name: Simile gallery illustrations
+on:
+  push:
+    paths:
+      - 'similes.html'
+      - 'assets/similes.js'
+      - 'assets/similes/register.json'
+      - 'assets/lotus/similes/**'
+      - 'scripts/check_simile_gallery.py'
+      - '.github/workflows/simile-gallery.yml'
+  pull_request:
+    paths:
+      - 'similes.html'
+      - 'assets/similes.js'
+      - 'assets/similes/register.json'
+      - 'assets/lotus/similes/**'
+      - 'scripts/check_simile_gallery.py'
+      - '.github/workflows/simile-gallery.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  gallery:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/check_simile_gallery.py
