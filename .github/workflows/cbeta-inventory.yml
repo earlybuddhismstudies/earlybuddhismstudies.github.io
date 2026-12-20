@@ -1,0 +1,22 @@
+name: CBETA source inventory
+on:
+  push:
+    paths:
+      - 'scripts/stage-cbeta-sources.py'
+      - '.github/workflows/cbeta-inventory.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git clone --depth 1 --filter=blob:none --sparse https://github.com/cbeta-org/xml-p5.git /tmp/cbeta
+          git -C /tmp/cbeta sparse-checkout set --no-cone /T/T01/T01n0026.xml /T/T02/T02n0099.xml /T/T02/T02n0100.xml /T/T02/T02n0125.xml
+          python3 scripts/stage-cbeta-sources.py /tmp/cbeta cbeta-sources
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cbeta-source-manifest
+          path: cbeta-sources/manifest.json
