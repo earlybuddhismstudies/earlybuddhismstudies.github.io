@@ -72,3 +72,8 @@ class Coverage(unittest.TestCase):
         self.assertEqual([x[3] for x in profile(seq)], [4,5])
         self.assertEqual(list(profile(('taṁ','kiṁ','maññasi')))[0][1], 'question')
         self.assertFalse(list(profile(('maññati',)))[0][-1])
+
+    def test_negated_context(self):
+        rows = list(profile(('maññati','mā','maññi','na','maññati')))
+        self.assertEqual([x[1] for x in rows], ['verb-review','mā-verb','na-verb'])
+        self.assertTrue(all(not x[-1] for x in rows))

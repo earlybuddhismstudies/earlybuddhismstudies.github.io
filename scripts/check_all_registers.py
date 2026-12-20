@@ -81,7 +81,7 @@ FORMS = {
     },
 }
 RELATED = {'maññati', 'maññanti', 'maññantī', 'maññantīti', 'maññanto',
-           'maññasi', 'maññatha', 'maññāmi', 'maññāma', 'maññantu', 'maññeyya'}
+           'maññasi', 'maññatha', 'maññāmi', 'maññāma', 'maññi', 'maññantu', 'maññeyya'}
 CHECKS = {'anupubbikatha': {'mn56:18.1','an5.159:2.4'},
           'dhammavicaya': {'sn46.51:7.1','sn46.51:19.1'},
           'mannana': {'mn140:31.1','mn140:31.2','mn140:31.3'}}
@@ -96,8 +96,12 @@ def profile(seq):
             slug, group = PROFILE[word]
             yield slug, group, word, i+1, True
         if word in RELATED:
-            question = i >= 2 and seq[i-2:i] == ('taṁ','kiṁ')
-            yield 'mannana', 'question' if question else 'verb-review', word, i+1, False
+            group = 'verb-review'
+            if i >= 2 and seq[i-2:i] == ('taṁ','kiṁ'):
+                group = 'question'
+            elif i and seq[i-1] in ('mā', 'na'):
+                group = seq[i-1] + '-verb'
+            yield 'mannana', group, word, i+1, False
     for i in split_title(seq):
         yield 'anupubbikatha', 'two-word-expression', 'anupubbiṁ kathaṁ', i+1, True
 
@@ -192,6 +196,10 @@ def audit(db, sources):
         if not refs <= hits[slug].keys():
             raise ValueError('Missing source anchor for ' + slug)
         print('Profile', slug, len(hits[slug]), {k: len(v) for k,v in evidence[slug].items()})
+    for group, ref in [('verb-review','mn1:3.3'), ('mā-verb','mn1:27.2'),
+                       ('na-verb','mn1:51.2'), ('question','mn56:11.1')]:
+        if ref not in evidence['mannana'][group]:
+            raise ValueError('Check verb context ' + ref)
     results = {}
     lines = ['## Pāli candidate coverage', '',
              'Counts are screening leads. Direct links do not establish editorial review.',
