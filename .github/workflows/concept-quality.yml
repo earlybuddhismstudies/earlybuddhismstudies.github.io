@@ -108,3 +108,22 @@ jobs:
           name: concept-sources
           path: concept-sources.json
           if-no-files-found: error
+  priorities:
+    needs: [quality, sources]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover -s scripts -p test_prioritize_parallel_gaps.py
+      - uses: actions/download-artifact@v4
+        with:
+          name: parallel-gaps
+      - uses: actions/download-artifact@v4
+        with:
+          name: all-registers
+      - run: python3 scripts/prioritize_parallel_gaps.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: parallel-priorities
+          path: parallel-priorities.json
+          if-no-files-found: error
