@@ -1,6 +1,6 @@
 import sqlite3
 import unittest
-from check_concept_registers import scan, diff, sanna, problems, breathing, formulation_count, witness_id
+from check_concept_registers import scan, diff, sanna, problems, breathing, formulation_count, witness_id, sanna_counts
 
 
 class Registers(unittest.TestCase):
@@ -61,3 +61,12 @@ class Registers(unittest.TestCase):
         self.assertEqual(names, ['t210','t212','t213'])
         names.append(witness_id('https://suttacentral.net/t210/lzh/taisho'))
         self.assertEqual(diff([], names)['duplicates'], {'t210':2})
+
+    def test_sanna_summary_ignores_discourse_references(self):
+        page = ('<section id="research-coverage"><p>AN 6.63 and MN 1</p>'
+                '<p>149 existing research records: DN 12, MN 55, SN 57, AN 14, KN 11.</p></section>')
+        total, counts = sanna_counts(page)
+        self.assertEqual((total, counts['an'], counts['mn']), (149, 14, 55))
+        for bad in ('AN 14, AN 6', 'AN 6.63', 'missing'):
+            with self.assertRaises(ValueError):
+                sanna_counts(page.replace('AN 14', bad))

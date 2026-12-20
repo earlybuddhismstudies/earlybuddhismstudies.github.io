@@ -90,8 +90,21 @@ def breathing(expected, landing):
     return result
 
 
+def sanna_counts(landing):
+    # Limit counts to the register summary. Prose can cite AN 6.63 or MN 1.
+    summaries = re.findall(r'(\d+) existing research records:\s*([^.<]+)(?=\.(?!\d))',
+                           section_coverage(landing))
+    if len(summaries) != 1:
+        raise ValueError('Missing or ambiguous Saññā register summary')
+    total, summary = summaries[0]
+    parts = {part: declared_count(summary, r'\b' + part.upper() + r'\s+(\d+)\b')
+             for part in ('dn', 'mn', 'sn', 'an', 'kn')}
+    return int(total), parts
+
+
 def records(read, landing, breathing_page):
     # Count stable editorial IDs, never merge articles by shared wording.
+    count, claimed_parts = sanna_counts(landing)
     catalog = read('sanna/contents.html')
     targets = re.findall(r'href="/study/sanna/([a-z]+)\.html#(SAN-R\d+)"', catalog)
     actual = []
@@ -100,10 +113,9 @@ def records(read, landing, breathing_page):
         ids = re.findall(r'<article id="(SAN-R\d+)"', read('sanna/' + part + '.html'))
         actual.extend(ids)
         audit[part] = diff(ids, [key for name, key in targets if name == part])
-        claimed = int(re.search(r'\b' + part.upper() + r' (\d+)\b', section_coverage(landing))[1])
+        claimed = claimed_parts[part]
         if claimed != len(ids):
             audit[part]['count'] = [claimed, len(ids)]
-    count = int(re.search(r'(\d+) existing research records', section_coverage(landing))[1])
     formulations = re.findall(r'id="(ANA-F\d+)"', breathing_page)
     expected = formulation_count(breathing_page)
     audit['articles'] = diff([f'SAN-R{i:03}' for i in range(1, count+1)], actual)
