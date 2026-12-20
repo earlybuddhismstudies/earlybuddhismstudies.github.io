@@ -12,6 +12,12 @@ class Concepts(unittest.TestCase):
                        {'saññaṁ':{('saññā','noun'):set()}})
         self.assertEqual(set(lookup),{'saññā','sañjānāti','saññaṁ'})
 
+    def test_card_and_homonyms(self):
+        forms=lexicon({'vitakka':('vitakka',)}, {}, {}, [
+            ('vitakko','vitakka','card'),('vitakke','vitakka 1.1','dpd-fallback'),
+            ('vitakkavicārā','vitakkavicāra','card')])
+        self.assertEqual(set(forms),{'vitakka','vitakko','vitakke'})
+
     def test_windows(self):
         seq=tokens('a b c d e a b c d e')
         result=list(windows(seq,{'a':{'a'},'b':{'b'}}))
