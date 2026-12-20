@@ -4,6 +4,7 @@ on:
     paths:
       - 'scripts/scan-anapanasati.py'
       - '.github/workflows/anapanasati-scan.yml'
+      - 'scripts/summarize-anapanasati.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -18,7 +19,13 @@ jobs:
         run: |
           python3 scripts/scan-anapanasati.py /tmp/bilara > candidates.json
           python3 -c 'import json; d=json.load(open("candidates.json")); print(d["commit"], d["files_scanned"], len(d["records"])); assert any(r["segment"]=="mn118:17.2" for r in d["records"]); assert any(r["segment"]=="iti85:3.2" for r in d["records"])'
+      - name: Group candidates
+        run: |
+          python3 scripts/summarize-anapanasati.py candidates.json > summary.json
+          python3 -c 'import json; d=json.load(open("summary.json")); print([(g["scope"],g["category"],g["segments"],g["files"]) for g in d["groups"]])'
       - uses: actions/upload-artifact@v4
         with:
           name: anapanasati-candidates
-          path: candidates.json
+          path: |
+            candidates.json
+            summary.json
