@@ -3,7 +3,7 @@
 // If local files are omitted, retrieve the CC0 Mahāsaṅgīti/Sujato source segments.
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
-import {notes} from '../pali/study/reading-notes.js';
+import {notes,readerUnits,unitAlignment} from '../pali/study/reading-notes.js';
 import {segments,guidedLines,suttaPaths} from '../pali/study/curriculum.js';
 import {words} from '../assets/pali-db.js';
 const source=suttaPaths('mn19');
@@ -34,3 +34,19 @@ for(const line of guided){
 assert.equal(all.filter(l=>l.lesson).length,guided.length);
 console.log('MN 19:',guided.length,'guided segments,',guided.reduce((n,l)=>n+l.tokens.length,0),'Pāli token occurrences;',all.filter(l=>l.en).length,'bilingual and',all.length,'Pāli segments.');
 console.log('Next:',sourceIds[noteIds.length]||'complete');
+
+const six=guided.find(l=>l.id==='sc/mn19:6.1');
+const units=readerUnits(six),phrase=units.find(t=>t.phrase);
+assert.equal(phrase.text,'tathā tathā');
+assert.deepEqual(phrase.members.map(t=>t.j),[5,6]);
+assert.deepEqual(units.flatMap(t=>t.members||[t]),six.tokens);
+assert.equal(units.length,six.tokens.length-1);
+assert.deepEqual(unitAlignment(phrase,six.alignment),[]);
+assert.match(phrase.phrase.translationNote,/without translating/);
+assert.deepEqual(unitAlignment(phrase,{5:[3,4],6:[4,7]}),[3,4,7]);
+assert.equal(readerUnits({...six,phrases:[]}).length,six.tokens.length);
+const alternative=segments('mn19',{'mn19:6.1':six.pi},{'mn19:6.1':'A different rendering.'})[0];
+assert.ok(readerUnits(alternative).find(t=>t.phrase));
+assert.equal(alternative.phrases[0].translationNote,undefined);
+assert.equal(alternative.alignment,undefined);
+console.log('Reviewed phrase grouping and translation-specific alignment: passed');

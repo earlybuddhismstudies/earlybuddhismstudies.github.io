@@ -1,5 +1,6 @@
 import {action,icon,focusMode} from '/assets/pali-shell.js?v=lotus7';
-import {curriculum,suttaPaths,segments,guidedLines,label as grammarLabel} from './curriculum.js?v=mn19-1';
+import {curriculum,suttaPaths,segments,guidedLines,label as grammarLabel} from './curriculum.js?v=mn19-2';
+import {readerUnits,unitAlignment} from './reading-notes.js?v=mn19-2';
 import {record,historyFor,wordId,grammarId,stage,nextGap} from '/assets/pali-learning.js';
 import {data,openStudy,lookup,verses,norm,words} from '/assets/pali-db.js';
 const $=id=>document.getElementById(id),app=$('app'),source=$('source');
@@ -379,6 +380,32 @@ function analysis(t,indices,recordVisit=true){
  box.append(deep);rail.scrollTop=0;
  inspect(t,inner,recordVisit)
 }
+function phraseAnalysis(unit,indices,visit){
+ const {phrase,members}=unit,box=details;
+ ++request;
+ if(visit){
+  const seen=new Set(members.map(t=>db.rank(t)?wordId(db.rank(t)):'surface:'+norm(t.text)));
+  for(const id of seen)log(id,'seen',line.ref);
+ }
+ box.replaceChildren(node('h2',unit.text,'selected-word'),node('p',phrase.meaning,'gloss'));
+ const dl=node('dl');
+ dl.append(node('dt','Grammar'),node('dd',phrase.grammar));
+ box.append(dl);
+ if(phrase.translationNote)box.append(p(phrase.translationNote));
+ else if(!indices.length)box.append(small(line.alignment?'No separate English words for this expression.':'No verified alignment for this expression.'));
+ const components=node('details','','more-word'),inner=node('div');
+ components.append(node('summary','Individual words'),inner);
+ const unique=[...new Map(members.map(t=>[norm(t.text),t])).values()];
+ for(const t of unique){
+  const c=t.context[0],r=db.rank(t);
+  inner.append(node('h3',t.text),p([c?.lemma,c?.meaning,c?.grammar].filter(Boolean).join(' · ')));
+  inner.append(a('Digital Pāḷi Dictionary ↗','https://dpdict.net/search_html?q='+encodeURIComponent(t.text)));
+  const savePart=btn('Save individual word',()=>{store(t,r);savePart.textContent='Saved';savePart.disabled=true});
+  if(state.items[r?'r'+r:'w:'+norm(t.text)]){savePart.textContent='Saved';savePart.disabled=true}
+  inner.append(savePart);
+ }
+ box.append(components);rail.scrollTop=0;
+}
 function reader(){
  const pi=node('div','','pi passage'),en=node('p','','rendering'),spans=[];
  pi.lang='pi';let end=0;
@@ -387,17 +414,18 @@ function reader(){
  }
  en.append(line.en.slice(end));end=0;
  const buttons=[];
- for(const t of line.tokens){
-  const b=btn(t.text,()=>show(),'ps-word '+status(t));
-  b.setAttribute('aria-label',t.text+' · '+status(t));b.setAttribute('aria-pressed','false');b.setAttribute('aria-controls','rail');
+ for(const t of readerUnits(line)){
+  const statuses=(t.members||[t]).map(status),wordStatus=statuses.every(s=>s===statuses[0])?statuses[0]:'new';
+  const b=btn(t.text,()=>show(),'ps-word '+wordStatus);
+  b.setAttribute('aria-label',t.text+(t.phrase?' · expression':' · '+wordStatus));b.setAttribute('aria-pressed','false');b.setAttribute('aria-controls','rail');
   function show(visit=true){
    if(closing)return;
-   if(active===b&&visit){log(db.rank(t)?wordId(db.rank(t)):'surface:'+norm(t.text),'seen',line.ref);return}
+   if(active===b&&visit){if(!t.phrase)log(db.rank(t)?wordId(db.rank(t)):'surface:'+norm(t.text),'seen',line.ref);return}
    if(active){active.classList.remove('active');active.setAttribute('aria-pressed','false')}
    active=b;b.classList.add('active');b.setAttribute('aria-pressed','true');
-   const map=line.alignment||alignment[line.id],indices=map?.[t.j]||map?.[norm(t.text)]||[];
+   const map=line.alignment||alignment[line.id],indices=unitAlignment(t,map);
    spans.forEach((s,i)=>s.classList.toggle('matched',indices.includes(i)));
-   document.body.classList.add('ps-selected');analysis(t,indices,visit);
+   document.body.classList.add('ps-selected');if(t.phrase)phraseAnalysis(t,indices,visit);else analysis(t,indices,visit);
    if(mini.matches&&b.getBoundingClientRect().bottom>rail.getBoundingClientRect().top-10){
     window.scrollBy(0,b.getBoundingClientRect().bottom-rail.getBoundingClientRect().top+24)
    }
@@ -435,9 +463,10 @@ function reader(){
  if(items.length)note.append(btn('Practise this sentence →',()=>go(null,items),'ps-text'));
  else note.append(a('Build this sentence →','#build'));
  add(note);
- const target=buttons.find(([t])=>norm(t.text)===norm(params.get('term')||''));
+ const term=norm(params.get('term')||'');
+ const target=buttons.find(([t])=>norm(t.text)===term||t.members?.some(m=>norm(m.text)===term));
  if(target)target[1](false);
- else if(!mini.matches&&buttons.length)(buttons.find(([t])=>t.context[0]?.tag?.startsWith('pr '))||buttons[0])[1](false);
+ else if(!mini.matches&&buttons.length)(buttons.find(([t])=>t.context?.[0]?.tag?.startsWith('pr '))||buttons[0])[1](false);
 }
 function vocabulary(){
  const form=node('form'),input=node('input'),box=node('aside');
