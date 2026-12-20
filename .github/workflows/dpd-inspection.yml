@@ -1,0 +1,32 @@
+name: DPD source inspection
+on:
+  push:
+    paths:
+      - 'scripts/inspect-dpd-schema.py'
+      - '.github/workflows/dpd-inspection.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch pinned dictionary
+        run: |
+          curl --fail --location --retry 2 -o /tmp/dpd.tar.xz https://github.com/digitalpalidictionary/dpd-db/releases/download/v0.4.20261124/dpd.db.tar.xz
+          sha256sum /tmp/dpd.tar.xz
+          mkdir /tmp/dpd
+          tar -xJf /tmp/dpd.tar.xz -C /tmp/dpd
+          find /tmp/dpd -type f
+      - name: Inspect schema
+        run: |
+          db=$(find /tmp/dpd -type f -name 'dpd.db' -print -quit)
+          test -n "$db"
+          python3 scripts/inspect-dpd-schema.py "$db" > dpd-schema.json
+          cat dpd-schema.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dpd-schema
+          path: dpd-schema.json
