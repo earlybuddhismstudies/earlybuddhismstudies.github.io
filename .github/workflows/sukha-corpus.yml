@@ -13,21 +13,39 @@ jobs:
         with:
           persist-credentials: false
       - run: |
-          git init -q bilara
-          git -C bilara remote add origin https://github.com/suttacentral/bilara-data.git
-          git -C bilara fetch --depth 1 --filter=blob:none origin f77b67d6433076bbde3649d0a7c733ca8ed5b49c
-          git -C bilara sparse-checkout set root/pli/ms/sutta
-          git -C bilara checkout -q --detach FETCH_HEAD
-          python3 scripts/build-corpus-index.py bilara corpus.sqlite
+          git init -q sc-data
+          git -C sc-data remote add origin https://github.com/suttacentral/sc-data.git
+          git -C sc-data fetch --depth 1 --filter=blob:none origin c36ef7d039acb7ec7b17ad0c0293b5a7755817c5
+          git -C sc-data sparse-checkout set relationship html_text/lzh/sutta html_text/san/sutta html_text/pgd/sutta html_text/xct/sutta
+          git -C sc-data checkout -q --detach FETCH_HEAD
+          python3 scripts/build-parallel-index.py sc-data parallel-index.json
+          git init -q cbeta
+          git -C cbeta remote add origin https://github.com/cbeta-org/xml-p5.git
+          git -C cbeta fetch --depth 1 --filter=blob:none origin 7a838f655fbcc8232caccf9c155857e658452779
+          git -C cbeta sparse-checkout set T/T01 T/T02
+          git -C cbeta checkout -q --detach FETCH_HEAD
           python3 - <<'PY'
-          import sqlite3,json,base64,zlib,re
-          db=sqlite3.connect('corpus.sqlite')
-          rows=[];prev=[];last=None
-          for ref,t,n,h in db.execute("select ref,original,normalized,heading from segments where scope='core' order by id"):
-              uid=ref.split(':')[0]
-              if uid!=last:prev=[];last=uid
-              if 'sukh' in n and any('uddāna' in w.lower() or re.search('vaggo |nipāto |samatto|samattā|niṭṭhit',w.lower()) for w in prev[-25:]):rows.append([ref,t])
-              prev.append(t)
-          for n in range(0,len(rows),80):print('SKDATA',base64.b64encode(zlib.compress(json.dumps(rows[n:n+80],ensure_ascii=False).encode())).decode())
+          import json,base64,zlib,pathlib,re,html
+          ids=["da1", "da10", "da13", "da14", "da16", "da17", "da18", "da2", "da20", "da21", "da23", "da25", "da26", "da27", "da28", "da29", "da3", "da4", "da5", "da6", "da7", "da8", "da9", "ea10.7", "ea11.6", "ea12.1", "ea12.6", "ea13.4", "ea13.5", "ea17.1", "ea17.6", "ea17.9", "ea19.1", "ea19.3", "ea21.1", "ea21.5", "ea21.9", "ea23.4", "ea25.4", "ea26.10", "ea27.1", "ea28.3", "ea31.1", "ea31.6", "ea31.8", "ea31.9", "ea32.11", "ea32.4", "ea37.1", "ea37.10", "ea37.5", "ea38.10", "ea38.6", "ea39.2", "ea39.4", "ea39.5", "ea41.5", "ea42.5", "ea42.6", "ea42.9", "ea43.3", "ea43.6", "ea43.7", "ea43.8", "ea44.1", "ea45.2", "ea45.4", "ea46.2", "ea46.4", "ea48.4", "ea49.10", "ea49.8", "ea51.4", "ea52.6", "ea8.2", "gdhp224-242", "ma100", "ma102", "ma104", "ma105", "ma111", "ma112", "ma120", "ma125", "ma126", "ma128", "ma129", "ma13", "ma132", "ma133", "ma134", "ma135", "ma138", "ma14", "ma144", "ma145", "ma146", "ma153", "ma154", "ma157", "ma16", "ma161", "ma162", "ma163", "ma164", "ma169", "ma170", "ma171", "ma174", "ma175", "ma178", "ma181", "ma182", "ma183", "ma185", "ma187", "ma19", "ma191", "ma192", "ma193", "ma194", "ma195", "ma196", "ma198", "ma199", "ma2", "ma20", "ma200", "ma201", "ma202", "ma203", "ma204", "ma205", "ma206", "ma207", "ma208", "ma209", "ma210", "ma212", "ma213", "ma214", "ma215", "ma217", "ma22", "ma23", "ma29", "ma3", "ma31", "ma32", "ma36", "ma42", "ma43", "ma47", "ma48", "ma59", "ma63", "ma64", "ma68", "ma70", "ma71", "ma72", "ma73", "ma74", "ma77", "ma78", "ma81", "ma82", "ma83", "ma85", "ma89", "ma91", "ma93", "ma97", "ma98", "ma99", "sa1001", "sa1013", "sa1024", "sa1025", "sa1026", "sa1028", "sa1029", "sa1033", "sa1039", "sa104", "sa1042", "sa1043", "sa1044", "sa1046", "sa106", "sa107", "sa1070", "sa1077", "sa108", "sa1081", "sa1092", "sa1095", "sa1096", "sa110", "sa1114", "sa1116", "sa1121", "sa1127", "sa1131", "sa114", "sa1140", "sa1141", "sa1142", "sa1143", "sa1144", "sa1158", "sa1164", "sa1172", "sa1173", "sa1174", "sa1176", "sa1179", "sa1197", "sa1209", "sa1216", "sa1217", "sa1228", "sa1232", "sa1235", "sa1236", "sa1246", "sa1248", "sa1250", "sa1265", "sa1278", "sa1285", "sa1286", "sa1304", "sa1309", "sa1313", "sa1319", "sa1322", "sa1326", "sa1333", "sa1334", "sa1336", "sa1342", "sa1343", "sa142", "sa146", "sa149", "sa152", "sa161", "sa163", "sa164", "sa197", "sa202", "sa206", "sa207", "sa219", "sa224", "sa231", "sa232", "sa235", "sa241", "sa253", "sa255", "sa272", "sa274", "sa276", "sa279", "sa290", "sa291", "sa292", "sa294", "sa30", "sa303", "sa304", "sa305", "sa308", "sa34", "sa347", "sa348", "sa373", "sa39", "sa401", "sa42", "sa43", "sa449", "sa46", "sa460", "sa466", "sa467", "sa468", "sa470", "sa472", "sa473", "sa474", "sa475", "sa476", "sa478", "sa482", "sa483", "sa484", "sa485", "sa486", "sa487", "sa488", "sa489", "sa501", "sa505", "sa506", "sa549", "sa551", "sa553", "sa568", "sa573", "sa574", "sa576", "sa58", "sa583", "sa592", "sa603", "sa615", "sa616", "sa623", "sa66", "sa684", "sa688", "sa689", "sa690", "sa691", "sa701", "sa714", "sa73", "sa759", "sa803", "sa807", "sa808", "sa809", "sa81", "sa810", "sa813", "sa815", "sa833", "sa838", "sa840", "sa855", "sa860", "sa875", "sa876", "sa90", "sa91", "sa912", "sa915", "sa925", "sa93", "sa931", "sa932", "sa933", "sa942", "sa956", "sa964", "sa969", "sa977", "sa99", "sa991", "sa998", "sf107", "sf253", "t13", "t21", "t22", "t28", "t46", "t50", "t53", "t55", "uv-kg30", "uv28", "uv30", "uv32"]
+          rows=[]
+          for lang,stem in dict(da='T01n0001',sa='T02n0099',ma='T01n0026',ea='T02n0125').items():
+              f=pathlib.Path('cbeta/T')/stem[:3]/(stem+'.xml')
+              m={}
+              for i,l in enumerate(f.read_text().splitlines()):
+                  for lb in re.findall(r'<lb [^>]+>',l):
+                      if 'ed="T"' in lb and 'type="old"' not in lb:
+                          k=re.search(r'n="(\d{4}[abc]\d\d)"',lb)
+                          if k:m.setdefault(k[1],i+1)
+              for p in pathlib.Path('sc-data/html_text/lzh/sutta',lang).rglob('*.html'):
+                  if p.stem not in ids:continue
+                  s=p.read_text()
+                  ns=[m[k] for k in re.findall(r"id='t(\d{4}[abc]\d\d)'",s) if k in m]
+                  hits=[]
+                  for i,l in enumerate(s.splitlines(),1):
+                      t=re.sub(r'T\s*\d{4}[abc]\d+|\s','',html.unescape(re.sub('<[^>]*>','',l)))
+                      for match in re.finditer(r'樂|安隱|安穩|快哉|安快',t):
+                          hits.append([i,t[max(0,match.start()-16):match.end()+15]])
+                  rows.append([p.stem,str(f.relative_to('cbeta')),ns[0]-2 if ns else 0,ns[-1]+2 if ns else 0,hits])
+          for n in range(0,len(rows),5):print('SKDATA',base64.b64encode(zlib.compress(json.dumps(rows[n:n+5],ensure_ascii=False).encode())).decode())
           print('COUNT',len(rows))
           PY
