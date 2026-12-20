@@ -17,8 +17,9 @@ RECORD = re.compile(r'[A-Z][A-Z0-9]*-(?:R)?\d+[a-z]?', re.I)
 
 
 class Register(HTMLParser):
-    def __init__(self, raw, path="index.html"):
+    def __init__(self, raw, path="index.html", targets=None):
         self.path = path
+        self.targets = targets or {}
         super().__init__()
         self.sections = []
         self.rows = []
@@ -55,7 +56,12 @@ class Register(HTMLParser):
                     href = m[2]
                     if not href or urlsplit(href).scheme or href.startswith('//'):
                         return m[0]
-                    return m[1] + urljoin('/' + self.path, href) + m[3]
+                    resolved = urljoin('/' + self.path, href)
+                    path, _, key = resolved.partition('#')
+                    # The target article itself is compared independently across every copy.
+                    if key and key in self.targets.get(path, set()):
+                        resolved = 'record:' + key
+                    return m[1] + resolved + m[3]
                 body = re.sub(r"""(\shref=["'])([^"']+)(["'])""", resolve, body)
                 self.records.append((ident, hashlib.sha256(body.encode()).hexdigest()))
         if tag == 'section' and self.sections:
@@ -149,8 +155,10 @@ def audit(db, sources):
         folder = 'study/' + slug + '/'
         pages = [p for p in sources['pages'] if p.startswith(folder)]
         records, rows = [], []
+        raw = {p: (ROOT/p).read_text() for p in pages}
+        targets = {'/'+p: {key for key, _ in Register(body, p).records} for p,body in raw.items()}
         for path in pages:
-            page = Register((ROOT/path).read_text(), path)
+            page = Register(raw[path], path, targets)
             records.extend((path, key, digest) for key, digest in page.records)
             if path == folder+'index.html':
                 rows = page.rows

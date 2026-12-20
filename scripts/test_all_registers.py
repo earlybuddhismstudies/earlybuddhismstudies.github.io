@@ -49,3 +49,10 @@ class Coverage(unittest.TestCase):
         a = fingerprint('study/a/index.html', '#B-02')
         self.assertEqual(a, fingerprint('study/a/mn.html', '/study/a/index.html#B-02'))
         self.assertNotEqual(a, fingerprint('study/a/mn.html', '#B-02'))
+
+    def test_existing_mirror(self):
+        targets = {'/study/a/index.html': {'A-01'}, '/study/a/mn.html': {'A-01'}}
+        raw = '<article id="B-01"><a href="#A-01">A</a></article>'
+        a, b, c = [Register(raw, 'study/a/'+p+'.html', targets).records for p in ('index','mn','sn')]
+        self.assertEqual(a,b)
+        self.assertNotEqual(a,c)
