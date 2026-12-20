@@ -40,7 +40,13 @@ def extract(folder, maps):
         for sid,row in data['records'].items():
             if wanted.setdefault(sid,row) != row:
                 raise ValueError('Conflicting witness '+sid)
-    documents = {}
+    documents = dict(iter_documents(folder,manifest,wanted))
+    return manifest,packets,documents
+
+
+def iter_documents(folder,manifest,wanted):
+    """Stream distinct source divisions, validating every paragraph against the index."""
+    seen = set()
     for src in manifest['records']:
         filename = Path(src['path']).name
         targets = {row['paragraph_ids'][0]:sid for sid,row in wanted.items()
@@ -50,7 +56,10 @@ def extract(folder, maps):
         raw = (folder/filename).read_bytes()
         if digest(raw) != src['sha256']:
             raise ValueError('Checksum mismatch '+filename)
-        body = ET.fromstring(raw).find('.//'+TEI+'body')
+        root = ET.fromstring(raw)
+        if root.get(ID) != Path(filename).stem:
+            raise ValueError('Wrong XML identity '+filename)
+        body = root.find('.//'+TEI+'body')
         for div in body.iter(CB+'div'):
             if not any(m.get('type')=='經' for m in div.findall(CB+'mulu')):
                 continue
@@ -58,7 +67,7 @@ def extract(folder, maps):
             if not ids or ids[0] not in targets:
                 continue
             sid = targets[ids[0]]
-            if sid in documents or ids != wanted[sid]['paragraph_ids']:
+            if sid in seen or ids != wanted[sid]['paragraph_ids']:
                 raise ValueError('Changed boundaries '+sid)
             segments = [(b.get(ID),reading(b)) for b in blocks(div)]
             keys = [k for k,_ in segments]
@@ -66,7 +75,7 @@ def extract(folder, maps):
                 raise ValueError('Missing or duplicated block IDs '+sid)
             if not any(t.strip() for _,t in segments):
                 raise ValueError('Empty witness '+sid)
-            documents[sid] = segments
-    if documents.keys() != wanted.keys():
-        raise ValueError('Missing pilot sources')
-    return manifest,packets,documents
+            seen.add(sid)
+            yield sid,segments
+    if seen != wanted.keys():
+        raise ValueError('Missing source divisions '+str(sorted(wanted.keys()-seen)[:3]))

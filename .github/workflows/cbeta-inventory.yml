@@ -8,6 +8,8 @@ on:
       - 'scripts/cbeta_pilot.py'
       - 'scripts/pericope_pilot.py'
       - 'scripts/test_pericope_pilot.py'
+      - 'scripts/cbeta_corpus.py'
+      - 'scripts/test_cbeta_corpus.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -24,6 +26,10 @@ jobs:
           git -C /tmp/cbeta checkout -q --detach FETCH_HEAD
           python3 scripts/stage-cbeta-sources.py /tmp/cbeta cbeta-sources
           python3 scripts/index-cbeta-parallels.py cbeta-sources cbeta-locations
+      - name: Validate indexed Chinese divisions and export metadata only
+        run: |
+          python3 scripts/test_cbeta_corpus.py
+          python3 scripts/cbeta_corpus.py cbeta-sources cbeta-locations cbeta-coverage.json
       - name: Test and compare pilot witnesses in memory
         run: |
           python3 scripts/test_pericope_pilot.py
@@ -34,3 +40,4 @@ jobs:
           path: |
             cbeta-sources/manifest.json
             pericope-metadata.json
+            cbeta-coverage.json
