@@ -41,7 +41,20 @@ export async function curriculum(db,lines){
  }}
  const letters=group('Alphabet & pronunciation');
  for(const [text,answer] of alphabet)letters({id:'letter:'+text,text,answer,kind:'letter'});
- const inf=(await batches((await data('/pali/inflections/meta.json')).chunks,-1)).flat();
+ const tables=(await batches((await data('/pali/inflections/meta.json')).chunks,-1)).flat();
+ // Multiple source paradigms can describe one course skill. Preserve the
+ // original ID and preferred spelling while accepting every listed variant.
+ const paradigms=new Map();
+ for(const [lemma,,,,,r,cells] of tables){
+  if(!paradigms.has(r))paradigms.set(r,{lemma,r,slots:new Map()});
+  const entry=paradigms.get(r);
+  if(entry.lemma!==lemma)throw Error('Different headwords for rank '+r);
+  for(const [tag,variants] of cells){
+   if(!entry.slots.has(tag))entry.slots.set(tag,new Set());
+   for(const v of variants)entry.slots.get(tag).add(v);
+  }
+ }
+ const inf=[...paradigms.values()];
  const boundaries=[20,100,250,500,1000,2000,3000,4000,5000,6000];
  let lo=1;
  for(const hi of boundaries){
@@ -50,10 +63,11 @@ export async function curriculum(db,lines){
    const [text,,senses]=db.deck[r-1];
    vocab({id:wordId(r),r,text,kind:'word',answer:senses.map(x=>x.join(' ')).join(' · ')});
   }
-  const rows=inf.filter(w=>w[5]>=lo&&w[5]<=hi);
+  const rows=inf.filter(w=>w.r>=lo&&w.r<=hi);
   if(rows.length){
    const forms=group('Inflections · '+lo+'–'+hi);
-   for(const [lemma,,,,,r,cells] of rows){
+   for(const {lemma,r,slots} of rows){
+    const cells=Array.from(slots,([tag,variants])=>[tag,[...variants]]);
     for(const [tag,variants] of cells){
      const x={id:formId(r,tag),kind:'form',text:lemma+' · '+label(tag),answer:variants[0],variants,cells,tag,r};
      forms(x);

@@ -1,8 +1,9 @@
+import {observedForms,candidateRanks} from '/assets/pali-observed.js';
 import {nikayaForms,resolveRef,matchesRef,containsRef} from '/assets/nikaya-forms.js';
 import {occurrences} from '/assets/mn-forms.js';
 import {concordance} from '/assets/pali-concordance.js';
 import {action,icon,focusMode} from '/assets/pali-shell.js?v=lotus7';
-import {curriculum,suttaPaths,segments,guidedLines,grammarEligible,orderEligible,vocabularyEligible,sourceAbbreviated,label as grammarLabel} from './curriculum.js?v=four-1';
+import {curriculum,suttaPaths,segments,guidedLines,grammarEligible,orderEligible,vocabularyEligible,sourceAbbreviated,label as grammarLabel} from './curriculum.js?v=observed-1';
 import {notes,translationHint,readingKey,readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=an557-6';
 import {record,historyFor,wordId,grammarId,stage,nextGap} from '/assets/pali-learning.js';
 import {data,openStudy,lookup,verses,norm,words} from '/assets/pali-db.js';
@@ -56,9 +57,75 @@ function go(x,items=null){
  focusItem=x;scope=items;
  if(tab==='course')render();else location.hash='course';
 }
-function nikayaPanel(text){
+function observedPanel(t){
+ const ranks=candidateRanks(db,t);
+ if(!ranks.length)return null;
+ const panel=node('details','','more-word observed-forms'),body=node('div');
+ const lemma=r=>db.deck[r-1][0];
+ panel.append(node('summary',ranks.length===1?'Forms of '+lemma(ranks[0])+' in the Nikāyas':'Compare possible headwords · '+ranks.length),body);
+ function appendForms(parent,r){
+  const table=node('div');
+  parent.append(table);
+  async function load(){
+   table.replaceChildren(small('Loading forms…'));
+   try{
+    const rows=await observedForms(db,plan,r);
+    if(!rows.length){table.replaceChildren(p('No indexed spelling for this card in DN, MN, SN or AN.'));return}
+    const list=node('div'),choices=[['all','All four Nikāyas'],...['DN','MN','SN','AN'].map((name,i)=>[String(i),name])];
+    const filter=select('Filter forms by collection',choices,'all',display);
+    table.replaceChildren(filter,list);
+    function display(){
+     const count=row=>filter.value==='all'?row.total:row.counts[Number(filter.value)];
+     const shown=rows.filter(count).sort((a,b)=>count(b)-count(a));
+     list.replaceChildren(small(shown.length+' spellings · counts include all uses of each spelling.'));
+     let i=0;
+     const more=btn('More forms',page,'ps-text');
+     function page(){
+      more.remove();
+      for(const row of shown.slice(i,i+6)){
+       const block=node('div','','passage-hit');
+       block.append(node(norm(t.text)===row.text?'mark':'b',row.text),small(' · '+count(row).toLocaleString('en')+' occurrences'));
+       if(row.alternatives.length)block.append(p('Also matches '+row.alternatives.join(', ')+'.'));
+       if(row.items.length){
+        const tags=node('details');
+        tags.append(node('summary',row.items.length===1?'Possible inflection · '+grammarLabel(row.items[0].tag):'Possible inflections · '+row.items.length));
+        for(const x of row.items){
+         const entry=node('div');
+         entry.append(small(grammarLabel(x.tag)+' · '+skill(x)),node('br'),btn('Practise '+lemma(r)+' →',()=>go(x,[x]),'ps-text'));
+         tags.append(entry);
+        }
+        block.append(tags);
+       }
+       block.append(nikayaPanel(row.text,filter.value==='all'?'':['dn','mn','sn','an'][Number(filter.value)]));
+       list.append(block);
+      }
+      i+=6;if(i<shown.length)list.append(more);
+     }
+     page();
+    }
+    display();
+   }catch{table.replaceChildren(btn('Retry loading forms',load))}
+  }
+  load();
+ }
+ panel.ontoggle=()=>{
+  if(!panel.open)return;
+  panel.ontoggle=null;
+  body.append(small('Spellings from the vocabulary deck and inflection tables. Check each reading in its sentence.'));
+  for(const r of ranks){
+   if(ranks.length===1){appendForms(body,r);break}
+   const group=node('details');
+   group.append(node('summary',lemma(r)+' · #'+r));
+   group.ontoggle=()=>{if(group.open){group.ontoggle=null;appendForms(group,r)}};
+   body.append(group);
+  }
+  body.append(a('Data and licence','/assets/observed-forms/DATA-LICENSE.txt'));
+ };
+ return panel;
+}
+function nikayaPanel(text,initial=''){
  const key=norm(text.trim()),panel=node('details','','more-word examples-in-context mn-search');
- const summary=node('summary','Find “'+text+'” in DN, MN, SN and AN');
+ const summary=node('summary','Find “'+text+'” in '+(initial?initial.toUpperCase():'DN, MN, SN and AN'));
  const results=node('div');
  panel.append(summary,results);
  async function lookupForm(){
@@ -77,7 +144,7 @@ function nikayaPanel(text){
     const count=rows.reduce((sum,r)=>sum+(r.ref.startsWith(id)?r.count:0),0);
     if(count)options.push([id,id.toUpperCase()+' · '+count.toLocaleString('en')]);
    }
-   const collection=select('Filter by Nikāya',options,'',display);
+   const collection=select('Filter by Nikāya',options,initial,display);
    results.append(collection,filter);
    results.append(list);
    function display(){
@@ -562,7 +629,11 @@ function analysis(t,indices,recordVisit=true){
  explainRendering(box,t,indices);
  const matches=comparisons(t,line);
  if(matches)box.append(matches);
- if(vocabularyEligible(t))box.append(nikayaPanel(t.text));
+ if(vocabularyEligible(t)){
+  box.append(nikayaPanel(t.text));
+  const forms=observedPanel(t);
+  if(forms)box.append(forms);
+ }
  box.append(deep);rail.scrollTop=0;
  inspect(t,inner,recordVisit)
 }
@@ -689,6 +760,8 @@ function vocabulary(){
    const token={text:search,context:[]};
    if(search){
     inspect(token,box,false);
+    const forms=observedPanel(token);
+    if(forms)box.insertBefore(forms,box.firstChild.nextSibling);
     const matches=comparisons(token,null);
     if(matches)box.insertBefore(matches,box.firstChild.nextSibling);
     if(words(search)[0]===search&&norm(search)!=='pe')box.insertBefore(nikayaPanel(search),box.firstChild.nextSibling);
