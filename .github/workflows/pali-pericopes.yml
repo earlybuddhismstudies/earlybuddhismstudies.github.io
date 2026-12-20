@@ -13,6 +13,8 @@ on:
       - 'concepts.html'
       - 'scripts/extend_concept_phrases.py'
       - 'scripts/test_extend_concept_phrases.py'
+      - 'scripts/boundary_pericopes.py'
+      - 'scripts/test_boundary_pericopes.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -25,6 +27,7 @@ jobs:
       - run: python3 scripts/test_pali_pericopes.py
       - run: python3 scripts/test_concept_pericopes.py
       - run: python3 scripts/test_extend_concept_phrases.py
+      - run: python3 scripts/test_boundary_pericopes.py
       - name: Build EBS corpus from pinned Bilara
         run: |
           git init -q /tmp/bilara
@@ -46,3 +49,10 @@ jobs:
         with:
           name: mn118-pali-candidates
           path: mn118-pali.json
+      - name: Check concept windows across consecutive Bilara segments
+        run: python3 scripts/boundary_pericopes.py /tmp/corpus.sqlite concept-results/concept-candidates.json boundary-pericopes.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: boundary-pericopes
+          path: boundary-pericopes.json
+          if-no-files-found: error
