@@ -14,6 +14,26 @@ CORE = re.compile(r'(dn|mn|sn|an|dhp|snp|ud|iti|thag|thig|kp)\d')
 SEGMENT = re.compile(r'\d+(?:\.\d+)*[a-z]?')
 
 
+def contiguous(uid, members):
+    """Cover the filename interval exactly once, retaining abbreviated subranges."""
+    m = re.fullmatch(r'([a-z]+(?:\d+\.)?)(\d+)-(\d+)', uid)
+    if not m or not members:
+        return False
+    prefix, first, last = m.groups()
+    cursor = int(first)
+    intervals = []
+    for member in members:
+        part = re.fullmatch(re.escape(prefix) + r'(\d+)(?:-(\d+))?', member)
+        if not part:
+            return False
+        intervals.append((int(part[1]), int(part[2] or part[1])))
+    for start, end in sorted(intervals):
+        if start != cursor or end < start:
+            return False
+        cursor = end + 1
+    return cursor == int(last) + 1
+
+
 def classify(href, refs, files):
     url = urlsplit(href)
     uid, _, edition = unquote(url.path).strip('/').partition('/')
@@ -24,7 +44,9 @@ def classify(href, refs, files):
         return 'other-edition'
     if uid not in refs:
         if uid in files:
-            return 'group-review'
+            if not contiguous(uid, files[uid]):
+                return 'invalid-group'
+            return 'group-anchor-review' if anchor else 'group-file'
         return 'range-review' if '-' in uid else 'missing-uid'
     if not anchor:
         return 'discourse'
@@ -36,11 +58,11 @@ def classify(href, refs, files):
 
 
 def index(db):
-    refs, files = defaultdict(dict), set()
+    refs, files = defaultdict(dict), defaultdict(set)
     for ref, file, heading, present in db.execute(
             "SELECT ref,file,heading,length(trim(original)) FROM segments WHERE scope='core'"):
         uid, anchor = ref.split(':', 1)
-        files.add(Path(file).name.split('_')[0])
+        files[Path(file).name.split('_')[0]].add(uid)
         refs[uid][anchor] = 'empty' if not present else 'heading' if heading or anchor.endswith('.0') or anchor == '0' else 'segment'
     return refs, files
 
@@ -54,6 +76,7 @@ def audit(db):
     pages = {}
     totals = Counter()
     coverage = {}
+    groups = {}
     for path in sorted(paths):
         folder = (ROOT / path).parent
         if not (ROOT / path).is_file():
@@ -65,6 +88,9 @@ def audit(db):
             pages[key] = {}
             for href, n in sorted(links.items()):
                 status = classify(href, refs, files)
+                if status in ('group-file', 'invalid-group', 'group-anchor-review'):
+                    uid = unquote(urlsplit(href).path).strip('/').split('/')[0]
+                    groups[uid] = sorted(files[uid])
                 pages[key][href] = [status, n]
                 counts[status] += 1
         coverage[path] = dict(counts)
@@ -72,9 +98,11 @@ def audit(db):
     report = dict(revision=os.getenv('GITHUB_SHA'), corpus=dict(db.execute('SELECT * FROM metadata')),
                   unit='Unique URL per HTML file. Values are [status, link count].',
                   scope='Static links in indexed study folders. Core Pali only. No wording check.',
-                  totals=dict(totals), concepts=coverage, pages=pages)
+                  totals=dict(totals), concepts=coverage, pages=pages, grouped_members=groups)
     Path('concept-sources.json').write_text(json.dumps(report, ensure_ascii=False, indent=1) + '\n')
     print('Source audit', len(paths), len(pages), dict(totals))
+    if totals['invalid-group'] or totals['group-anchor-review'] or totals['range-review']:
+        raise SystemExit('Check grouped sources and ambiguous anchors in concept-sources.json')
     if totals['missing-uid'] or totals['missing-segment']:
         raise SystemExit('Unresolved Pali source references. Inspect concept-sources.json')
     if not totals['segment']:
