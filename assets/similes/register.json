@@ -2,7 +2,7 @@
   "schema": 1,
   "updated": "2026-12-20",
   "coverage": {
-    "phase": "MN 13–16 selected explanatory imagery and parallel checking; previous MN context audit remains pending; related mirror applications in AN 10.51–54; MN 17–19 selected instructional comparisons",
+    "phase": "MN 13–16 selected explanatory imagery and parallel checking; previous MN context audit remains pending; related mirror applications in AN 10.51–54; MN 17–20 selected instructional comparisons",
     "corpus_scan": "Pāli MN automated marker screening succeeded; manual contextual review pending",
     "scope": [
       "DN",
@@ -18,7 +18,7 @@
       "early Tibetan",
       "other independently assessed early witnesses"
     ],
-    "limitations": "Selected passages in MN 3, 5–12, 20, 22, 25, 39, 119, DN 22, AN 5.28, MĀ 87, 91, 93, 98, 103, 178, EĀ 12.1, 27.2 and Sanskrit SF 172. No exhaustive discourse or corpus inventory claimed. Most occurrences remain excerpt-checked. Added destination, austerity and archer imagery in MN 12, T 757, MN 36 and MN 85. T 757 is included as a comparative witness, with recensional differences and dating not established. Illustrations for all selected motifs in these batches are registered. New selected passages in MN 13, 15, 16, 53, 129; MĀ 89, 99, 100, 206; EĀ 21.9, 51.4; T 50, 53, 55; SN 22.101, AN 7.71 and SĀ 263. MN 14 reviewed for pedagogical comparison at passage level; its mountain-shadow parallels are registered separately. Further parallel and source-context work remains. AN 10.51–54 mirror passages checked; no separate discourse-parallel audit claimed. MN 17 screened in Pāli for distinct worked comparisons, MN 18–19 and MĀ 115, EĀ 40.10, MĀ 102 selected passages recorded; MN 20 remaining comparisons pending. No exhaustive collation claimed.",
+    "limitations": "Selected passages in MN 3, 5–12, 20, 22, 25, 39, 119, DN 22, AN 5.28, MĀ 87, 91, 93, 98, 103, 178, EĀ 12.1, 27.2 and Sanskrit SF 172. No exhaustive discourse or corpus inventory claimed. Most occurrences remain excerpt-checked. Added destination, austerity and archer imagery in MN 12, T 757, MN 36 and MN 85. T 757 is included as a comparative witness, with recensional differences and dating not established. Illustrations for all selected motifs in these batches are registered. New selected passages in MN 13, 15, 16, 53, 129; MĀ 89, 99, 100, 206; EĀ 21.9, 51.4; T 50, 53, 55; SN 22.101, AN 7.71 and SĀ 263. MN 14 reviewed for pedagogical comparison at passage level; its mountain-shadow parallels are registered separately. Further parallel and source-context work remains. AN 10.51–54 mirror passages checked; no separate discourse-parallel audit claimed. MN 17 screened in Pāli for distinct worked comparisons, MN 18–19 and MĀ 115, EĀ 40.10, MĀ 102 selected passages recorded; MN 20 and MĀ 101 five-method sequence checked; all five explicitly applied comparisons in each are registered, with distinct carpenter variants and the two-strong-men comparison also in MĀ 98. No exhaustive collation claimed.",
     "run": "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/50654759748",
     "selection": "Reader collection prioritizes teaching parables and self-contained worked explanatory examples. Brief descriptions, figurative titles, lexical metaphors and subsidiary images are retained in the research archive only. Classification is editorial, distinct from textual review."
   },
@@ -2547,11 +2547,15 @@
         "Mindfulness"
       ],
       "summary": "Unskillful thoughts are brought to an end by wholesome recollection, like wood made straight by a carpenter.",
-      "meaning": "MĀ 98 pairs recollection of wholesome qualities with the carpenter marking a straight line and removing irregularities. MN 20 uses a different carpenter image for directing attention to a skillful theme.",
+      "meaning": "MĀ 98 pairs recollection of wholesome qualities with the carpenter marking a straight line and removing irregularities. MN 20 uses a different carpenter image for directing attention to a skillful theme. MĀ 101 preserves the same carpenter image as the first of five methods, explicitly directing attention toward another skillful theme.",
       "practice": "The text explicitly describes the abandonment of unskillful thoughts through skillful recollection, rather than suppression of all thought.",
-      "comparison": "MĀ 98 and MN 20 share the instructional function but not the image details; they are separate motifs linked as related.",
+      "comparison": "MĀ 98 and MĀ 101 preserve the inked-cord and straightening comparison. MN 20 shares the instructional function but substitutes the image of a smaller peg driving out a larger one. The two motifs are linked but retain separate records.",
       "related": [
-        "/similes/peg-displaces-peg.html"
+        "/similes/peg-displaces-peg.html",
+        "/similes/carcass-around-neck.html",
+        "/similes/turning-away-from-sight.html",
+        "/similes/gradually-resting.html",
+        "/similes/strong-person-restrains-weaker.html"
       ],
       "occurrences": [
         {
@@ -2570,6 +2574,23 @@
           "translation": "Like a carpenter or apprentice who marks wood with an inked cord, then cuts it straight with a sharp tool.",
           "credit": "EBS rendering of a short source-language excerpt; passage-level check.",
           "variant": "Inked cord marks wood before trimming."
+        },
+        {
+          "id": "carpenter-straightens-wood-ma101-1",
+          "uid": "ma101",
+          "label": "MĀ 101 · 增上心經",
+          "language": "lzh",
+          "edition": "Taishō T 26",
+          "locator": "First thought-removal method",
+          "url": "https://suttacentral.net/ma101",
+          "reading": "https://canon.pragmaticdharma.org/t/ma101",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": "彼持墨繩，用拼於木",
+          "translation": "They hold an inked cord and mark the wood.",
+          "credit": "EBS rendering of a short checked Chinese excerpt; passage-level check.",
+          "variant": "Carpenter or apprentice marks wood with an inked cord, then cuts it straight."
         }
       ],
       "parallelLeads": [],
@@ -2598,9 +2619,13 @@
       "summary": "A wholesome subject displaces unskillful thoughts as a small peg dislodges a large one.",
       "meaning": "MN 20 identifies the first of five methods: turn attention to another subject connected with what is skillful when thoughts connected with desire, aversion or delusion arise. The image describes substitution.",
       "practice": "The instruction is to replace unskillful thoughts with something skillful, not to eliminate all thinking.",
-      "comparison": "MĀ 98 uses a carpenter straightening wood for closely related instructions; record it separately because the operation and objects differ.",
+      "comparison": "MĀ 101, the discourse parallel to MN 20, uses a carpenter marking and straightening wood for the first method, as does MĀ 98 in its body contemplation section. The image is registered separately because the operation and objects differ.",
       "related": [
-        "/similes/carpenter-straightens-wood.html"
+        "/similes/carpenter-straightens-wood.html",
+        "/similes/carcass-around-neck.html",
+        "/similes/turning-away-from-sight.html",
+        "/similes/gradually-resting.html",
+        "/similes/strong-person-restrains-weaker.html"
       ],
       "occurrences": [
         {
@@ -2647,10 +2672,16 @@
         "Mindfulness"
       ],
       "summary": "Forceful restraint of unskillful thoughts is likened to a stronger person restraining a weaker one.",
-      "meaning": "MN 20 gives the image as the fifth method, after the preceding four methods prove insufficient. MĀ 98 includes a similar image in its body contemplation section alongside the wholesome recollection exercise. Both describe the mind acting upon the mind, not physical violence towards others.",
+      "meaning": "MN 20 gives the image as the fifth method, after the preceding four methods prove insufficient. MĀ 98 includes a similar image in its body contemplation section alongside the wholesome recollection exercise. Both describe the mind acting upon the mind, not physical violence towards others. MĀ 101 also places the two-strong-men image in the fifth method after the previous four.",
       "practice": "The imagery represents the forcefulness of the textual method; note its position as a fallback in MN 20 rather than reading it as the sole or preferred method.",
-      "comparison": "MN 20 has one strong person; MĀ 98 depicts two strong men. The placement differs.",
-      "related": [],
+      "comparison": "MN 20 has one strong person; MĀ 98 and MĀ 101 depict two strong men. MN 20 and MĀ 101 both place the comparison fifth, whereas MĀ 98 places it in body contemplation.",
+      "related": [
+        "/similes/peg-displaces-peg.html",
+        "/similes/carpenter-straightens-wood.html",
+        "/similes/carcass-around-neck.html",
+        "/similes/turning-away-from-sight.html",
+        "/similes/gradually-resting.html"
+      ],
       "occurrences": [
         {
           "id": "strong-person-restrains-weaker-mn20-1",
@@ -2685,6 +2716,23 @@
           "translation": "Like two strong men seizing a weak man.",
           "credit": "EBS rendering of a short source-language excerpt; passage-level check.",
           "variant": "Two strong men seize a weak man."
+        },
+        {
+          "id": "strong-person-restrains-weaker-ma101-1",
+          "uid": "ma101",
+          "label": "MĀ 101 · 增上心經",
+          "language": "lzh",
+          "edition": "Taishō T 26",
+          "locator": "Fifth thought-removal method",
+          "url": "https://suttacentral.net/ma101",
+          "reading": "https://canon.pragmaticdharma.org/t/ma101",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": "猶二力士捉一羸人",
+          "translation": "Like two strong men seizing a weak person.",
+          "credit": "EBS rendering of a short checked Chinese excerpt; passage-level check.",
+          "variant": "Two strong men seize and restrain a weak person."
         }
       ],
       "parallelLeads": [],
@@ -5289,6 +5337,229 @@
           "translation": "Open the straight and safe path, close the harmful path.",
           "credit": "EBS rendering of a short checked source excerpt; full passage collation pending.",
           "variant": "Spring, dangerous path, pit and guard; the paths also correspond to the contrasting three kinds of thoughts."
+        }
+      ],
+      "parallelLeads": [],
+      "references": []
+    },
+    {
+      "id": "carcass-around-neck",
+      "title": "The carcass around the neck",
+      "aliases": [
+        "carcass",
+        "snake",
+        "dog",
+        "disgust",
+        "kuṇapa",
+        "ādīnava",
+        "死蛇"
+      ],
+      "topics": [
+        "Right effort",
+        "Purification",
+        "Discernment"
+      ],
+      "summary": "An unwanted carcass worn as an ornament illustrates recognizing the drawbacks of unskillful thoughts.",
+      "retelling": "Imagine a young person who takes care over their appearance. Someone hangs a dead snake, dog or human corpse around their neck. They recoil from the unwanted burden. The Buddha compares this response to seeing the disadvantages of unskillful thoughts.",
+      "meaning": "MN 20 and MĀ 101 present this as the second of five methods, when redirecting attention to a skillful theme has not removed unskillful thoughts. The practitioner considers these thoughts harmful and unsuitable, rather than relishing them. In MN 20 the recognition concerns their unskillfulness, blameworthiness and painful consequences; MĀ 101 additionally describes their obstruction of higher knowledge, awakening and nirvāṇa. The image is directed at the qualities of thoughts, not at the worth of a person or at bodily appearance.",
+      "comparison": "Both versions use the same contrast between a person who values adornment and a repulsive burden at the neck. MĀ 101 elaborates the person's preparation and the condition of the carcass. MN 5 uses related carcass imagery in a different comparison, of a polished bowl concealing its contents; that remains a separate motif.",
+      "practice": "Editorial reflection: examine an unskillful thought in terms of its consequences rather than treating it as attractive or identifying with it. The comparison is one of several responses rather than an instruction to cultivate hatred of oneself.",
+      "related": [
+        "/similes/covered-bronze-bowl.html",
+        "/similes/peg-displaces-peg.html",
+        "/similes/turning-away-from-sight.html",
+        "/similes/gradually-resting.html",
+        "/similes/carpenter-straightens-wood.html",
+        "/similes/strong-person-restrains-weaker.html"
+      ],
+      "kind": "Simile",
+      "selection": {
+        "status": "included",
+        "type": "worked-example",
+        "reason": "A self-contained explicitly applied example explaining the abandonment of unskillful thoughts."
+      },
+      "occurrences": [
+        {
+          "id": "carcass-around-neck-mn20-1",
+          "uid": "mn20",
+          "label": "MN 20 · Vitakkasaṇṭhānasutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Second thought-removal method",
+          "url": "https://suttacentral.net/mn20",
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN20.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": "kaṇṭhe āsattena aṭṭīyeyya harāyeyya jiguccheyya",
+          "translation": "Repelled, ashamed and disgusted by what is attached to the neck.",
+          "credit": "EBS rendering from the checked Pāli edition (https://buddhadust.net/dhamma-vinaya/pali/mn/mn.020.pali.bd.htm); passage-level check.",
+          "variant": "A young person is repelled when a carcass is hung around the neck."
+        },
+        {
+          "id": "carcass-around-neck-ma101-1",
+          "uid": "ma101",
+          "label": "MĀ 101 · 增上心經",
+          "language": "lzh",
+          "edition": "Taishō T 26",
+          "locator": "Second thought-removal method",
+          "url": "https://suttacentral.net/ma101",
+          "reading": "https://canon.pragmaticdharma.org/t/ma101",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": "繫著彼頸，彼便惡穢，不喜不樂",
+          "translation": "It is fastened around their neck, and they recoil from it without pleasure.",
+          "credit": "EBS rendering of a short checked Chinese excerpt; passage-level check.",
+          "variant": "Detailed description of a well-groomed person and unwanted carcass."
+        }
+      ],
+      "parallelLeads": [],
+      "references": []
+    },
+    {
+      "id": "turning-away-from-sight",
+      "title": "Turning away from an unwanted sight",
+      "aliases": [
+        "eyes",
+        "look away",
+        "attention",
+        "asati",
+        "amanasikāra",
+        "閉目"
+      ],
+      "topics": [
+        "Right effort",
+        "Mindfulness",
+        "Purification"
+      ],
+      "summary": "Closing the eyes or looking elsewhere illustrates withdrawing attention from persistent unskillful thoughts.",
+      "retelling": "A person with good eyesight does not wish to see something that comes into view. They can close their eyes or turn away. The Buddha compares this to ceasing to attend to unskillful thoughts that persist despite earlier efforts.",
+      "meaning": "In MN 20 the third method follows the attempted substitution of a skillful theme and the examination of drawbacks. If the unskillful thoughts persist, the practitioner stops attending to those thoughts. The distinction matters: the visual example illustrates selective withdrawal of attention, not a general rejection of awareness or an instruction to close one's physical eyes during meditation. The text describes calming and unification following the abandonment.",
+      "comparison": "MĀ 101 preserves the same image, explicitly placing the visible form in the light and adding a question and answer: the person who shuts their eyes or turns away does not take in the visual image. The Pāli mentions closing the eyes or looking in another direction. Both place the comparison in the third method.",
+      "practice": "Editorial reflection: recognize when continued mental engagement with an unskillful line of thought is unhelpful, and cease attending to that particular thought. This is not a prescription to ignore all experiences or practical responsibilities.",
+      "related": [
+        "/similes/carcass-around-neck.html",
+        "/similes/peg-displaces-peg.html",
+        "/similes/gradually-resting.html",
+        "/similes/carpenter-straightens-wood.html",
+        "/similes/strong-person-restrains-weaker.html"
+      ],
+      "kind": "Simile",
+      "selection": {
+        "status": "included",
+        "type": "worked-example",
+        "reason": "A self-contained explicitly applied example explaining the abandonment of unskillful thoughts."
+      },
+      "occurrences": [
+        {
+          "id": "turning-away-from-sight-mn20-1",
+          "uid": "mn20",
+          "label": "MN 20 · Vitakkasaṇṭhānasutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Third thought-removal method",
+          "url": "https://suttacentral.net/mn20",
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN20.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": "so nimīleyya vā aññena vā apalokeyya",
+          "translation": "They might close their eyes or look elsewhere.",
+          "credit": "EBS rendering from the checked Pāli edition (https://buddhadust.net/dhamma-vinaya/pali/mn/mn.020.pali.bd.htm); passage-level check.",
+          "variant": "A sighted person closes the eyes or looks elsewhere."
+        },
+        {
+          "id": "turning-away-from-sight-ma101-1",
+          "uid": "ma101",
+          "label": "MĀ 101 · 增上心經",
+          "language": "lzh",
+          "edition": "Taishō T 26",
+          "locator": "Third thought-removal method",
+          "url": "https://suttacentral.net/ma101",
+          "reading": "https://canon.pragmaticdharma.org/t/ma101",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": "彼或閉目，或身避去",
+          "translation": "They either close their eyes or turn their body away.",
+          "credit": "EBS rendering of a short checked Chinese excerpt; passage-level check.",
+          "variant": "Explicit question about whether the visible form is apprehended when the person turns away."
+        }
+      ],
+      "parallelLeads": [],
+      "references": []
+    },
+    {
+      "id": "gradually-resting",
+      "title": "From hurried walking to rest",
+      "aliases": [
+        "walking",
+        "standing",
+        "sitting",
+        "lying",
+        "posture",
+        "vitakkasaṅkhārasaṇṭhāna",
+        "思行"
+      ],
+      "topics": [
+        "Right effort",
+        "Purification",
+        "Jhāna & samādhi"
+      ],
+      "summary": "A person gradually gives up more active postures, illustrating the gradual quieting of persistent unskillful thoughts.",
+      "retelling": "A person walking quickly decides to slow down. They then decide to stand still, sit down and finally lie down. Each change relinquishes a more active posture in favor of a quieter one. The Buddha uses this sequence to illustrate the fourth method for dealing with persistent unskillful thoughts.",
+      "meaning": "MN 20 directs attention to vitakkasaṅkhārasaṇṭhāna in relation to those thoughts that remain despite the first three methods. Its image is a graded transition from coarse to more refined bodily activity. MĀ 101 describes gradually diminishing the thoughts through thought-activity (思行漸減其念). Both versions link abandonment of unskillful thoughts to settling and unifying the mind. The image does not by itself establish the precise technique or identify the postures with the four jhānas.",
+      "comparison": "Both texts give the same five bodily stages: brisk walking, slower walking, standing, sitting and lying down. MĀ 101 explicitly emphasizes gradual reduction of coarse bodily activity and of the unwanted thoughts; the Pāli contrasts coarser and finer postures and uses the compound vitakkasaṅkhārasaṇṭhāna. The precise analysis of that compound remains an interpretive question.",
+      "practice": "Editorial reflection: when other approaches have not worked, consider the processes sustaining the unwanted thought and allow the more active processes to become quieter. This is an interpretation of the comparison, not a separate canonical technique.",
+      "related": [
+        "/similes/turning-away-from-sight.html",
+        "/similes/strong-person-restrains-weaker.html",
+        "/similes/cowherd-and-crops.html",
+        "/similes/peg-displaces-peg.html",
+        "/similes/carpenter-straightens-wood.html",
+        "/similes/carcass-around-neck.html"
+      ],
+      "kind": "Simile",
+      "selection": {
+        "status": "included",
+        "type": "worked-example",
+        "reason": "A self-contained explicitly applied example explaining the abandonment of unskillful thoughts."
+      },
+      "occurrences": [
+        {
+          "id": "gradually-resting-mn20-1",
+          "uid": "mn20",
+          "label": "MN 20 · Vitakkasaṇṭhānasutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Fourth thought-removal method",
+          "url": "https://suttacentral.net/mn20",
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN20.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": "sukhumaṃ sukhumaṃ iriyāpathaṃ kappeyya",
+          "translation": "They adopt progressively finer postures.",
+          "credit": "EBS rendering from the checked Pāli edition (https://buddhadust.net/dhamma-vinaya/pali/mn/mn.020.pali.bd.htm); passage-level check.",
+          "variant": "Brisk walking becomes slow walking, standing, sitting, then lying down."
+        },
+        {
+          "id": "gradually-resting-ma101-1",
+          "uid": "ma101",
+          "label": "MĀ 101 · 增上心經",
+          "language": "lzh",
+          "edition": "Taishō T 26",
+          "locator": "Fourth thought-removal method",
+          "url": "https://suttacentral.net/ma101",
+          "reading": "https://canon.pragmaticdharma.org/t/ma101",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": "漸漸息身麤行",
+          "translation": "Gradually stilling coarse bodily activity.",
+          "credit": "EBS rendering of a short checked Chinese excerpt; passage-level check.",
+          "variant": "Same progression; explicit gradual calming of coarse bodily activity."
         }
       ],
       "parallelLeads": [],
