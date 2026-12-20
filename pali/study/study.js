@@ -1,5 +1,5 @@
 import {action,icon,focusMode} from '/assets/pali-shell.js?v=lotus7';
-import {curriculum,suttaPaths,segments,guidedLines,grammarEligible,orderEligible,label as grammarLabel} from './curriculum.js?v=mn19-8';
+import {curriculum,suttaPaths,segments,guidedLines,grammarEligible,orderEligible,label as grammarLabel} from './curriculum.js?v=mn19-9';
 import {readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=mn19-8';
 import {record,historyFor,wordId,grammarId,stage,nextGap} from '/assets/pali-learning.js';
 import {data,openStudy,lookup,verses,norm,words} from '/assets/pali-db.js';
@@ -69,13 +69,13 @@ function course(){
  if(x?.kind==='order')focusItem=null;
  if(!x){add(p('No gaps in this selection. Choose another text or check your knowledge map.'));return}
  add(node('h3',x.group.name+' · '+skill(x)));
- const tip={meaning:'What does the marked word mean in this passage?',letter:'Match the written sign to its sound description. A line above a, i or u marks a long vowel. An h after a stop marks a release of breath.',word:'Choose the meaning given in the frequency deck.',form:'Choose a spelling that fits this grammatical description. More than one spelling may be possible.',grammar:'Choose the analysis recorded for this word in this passage.'};
+ const tip={part:'What does this part contribute to the highlighted word?',meaning:'What does the marked word mean in this passage?',letter:'Match the written sign to its sound description. A line above a, i or u marks a long vowel. An h after a stop marks a release of breath.',word:'Choose the meaning given in the frequency deck.',form:'Choose a spelling that fits this grammatical description. More than one spelling may be possible.',grammar:'Choose the analysis recorded for this word in this passage.'};
  if(x.kind==='order'){
    add(p(x.l.en),btn('Build this sentence',()=>{if(x.l.id.startsWith('sc/')&&!custom.some(l=>l.id===x.l.id)){custom=guidedLines(x.l.ref);lines=[...db.lines,...dhp,...custom]}
    line=x.l;state.line=line.id;save();location.hash='build'}));return
  }
  const info=node('details'),answers=node('div','','ps-answers'),response=node('div');response.role='status';
- if(x.kind==='grammar'||x.kind==='meaning')add(markedSentence(x.l,x.t),a(label(x.l),x.l.url));
+ if(x.kind==='grammar'||x.kind==='meaning'||x.kind==='part')add(markedSentence(x.l,x.t),a(label(x.l),x.l.url));
  add(p(tip[x.kind]),node('div',x.text,'pi'));
  info.append(node('summary','Study before answering'),p(x.variants?.join(' / ')||x.answer));
  if(x.kind==='letter')info.append(a('Alphabet & pronunciation guide','/pali/alphabet.html'));
@@ -87,6 +87,7 @@ function course(){
   info.append(p(formHelp(x.tag)));
   for(const [tag,forms] of x.cells)info.append(p(grammarLabel(tag)+' · '+forms.join(', ')));
  }
+ if(x.kind==='part')info.append(p(x.gloss),p(x.t.text+' · '+x.t.context[0].meaning),p(x.l.en));
  if(x.kind==='meaning')info.append(p(x.t.context[0].lemma+' · '+x.t.context[0].grammar),p(x.l.en));
  if(x.kind==='grammar'){
    info.append(p(x.t.context[0].lemma+' · '+x.t.context[0].meaning),p(x.l.en));
@@ -169,7 +170,7 @@ function studio(){
  add(progress(items),p(ls.length+' segments · '+items.filter(x=>x.kind==='word').length+' linked headwords · '+unresolved.size+' distinct forms without a unique frequency card. Coverage counts linked skills only.'));
  if(line.id.startsWith('sc/'))add(small(ls.filter(l=>l.lesson).length+' segments with EBS reading notes. Other segments use dictionary candidates. A single match does not establish a contextual meaning.'));
  const parts=new Set(ls.flatMap(l=>l.tokens.flatMap(t=>plan.componentsOf(l,t).map(c=>c.item?.id))).filter(Boolean));
- const sets=[['Headwords','word'],['Component words','component'],['Meanings in context','meaning'],['Inflections','form'],['Grammar in context','grammar'],['Word order','order']];
+ const sets=[['Headwords','word'],['Component words','component'],['Word parts in context','part'],['Meanings in context','meaning'],['Inflections','form'],['Grammar in context','grammar'],['Word order','order']];
  const bar=node('div','','bar');
  for(const [title,kind] of sets){
   const subset=items.filter(x=>kind==='component'?parts.has(x.id):x.kind===kind);
@@ -397,12 +398,13 @@ function analysis(t,indices,recordVisit=true){
  if(parts.length){
   const panel=node('details','','more-word'),list=node('ul');
   panel.append(node('summary','Word components'),list);
-  for(const {gloss,item} of parts){
+  for(const {gloss,item,practice} of parts){
    const li=node('li',gloss);
+   if(practice)li.append(node('br'),btn('Practise '+practice.text+' in context →',()=>go(practice,[practice]),'ps-text'),small(' · '+skill(practice)));
    if(item)li.append(node('br'),btn('Practise '+item.text+' →',()=>go(item,[item]),'ps-text'),small(' · '+skill(item)));
    list.append(li);
   }
-  if(parts.some(p=>p.item))panel.append(small('Each button practises the general headword in your course. The whole expression is tracked separately.'));
+  panel.append(small('Headwords, parts in context and the whole expression have separate learning records.'));
   box.append(panel);
  }
  compactTable(t,box,item);

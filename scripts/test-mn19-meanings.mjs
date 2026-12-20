@@ -16,7 +16,7 @@ for(const l of lines){
  const passage=plan.forText([l]);
  for(const t of l.tokens){
   const x=plan.contextualItem(l,t);
-  if(db.rank(t)){assert(!x);continue}
+  if(db.rank(t)&&!t.context[0].review?.skillLemma){assert(!x);continue}
   if(norm(t.text)==='pe'){assert(!x);ellipsis++;continue}
   assert.equal(x.answer,t.context[0].meaning);
   assert.equal(x.l,l);
@@ -59,3 +59,20 @@ assert.deepEqual(plan.componentsOf({...sentence,lesson:null},joined),[]);
 const ambiguous=links.flat().filter(c=>c.gloss.startsWith('assa —'));
 assert(ambiguous.length&&ambiguous.every(c=>!c.item));
 console.log('MN 19 component links:',linked.length,'links to',pieces.size,'cards, including',extra.length,'additional headwords.');
+const local=links.flat().filter(c=>c.practice);
+assert.equal(local.length,95);
+assert.equal(new Set(local.map(c=>c.practice.id)).size,24);
+const remaining=links.flat().filter(c=>!c.item&&!c.practice);
+assert.equal(remaining.length,6);
+assert(remaining.every(c=>/^(pajahaṃ|vinodaṃ|assa) — /.test(c.gloss)));
+for(const {practice:x,item} of local){
+ assert(!item);
+ assert.equal(plan.byId.get(x.id).answer,x.answer);
+ assert.equal(x.kind,'part');
+ assert(plan.forText([x.l]).some(y=>y.id===x.id&&y.l.id===x.l.id));
+ assert(x.t.context[0].componentGlosses.includes(x.gloss));
+}
+const censure=plan.forText(lines.filter(l=>l.id==='sc/mn19:7.4'));
+assert(censure.some(x=>x.id==='meaning:["garahaṃ","garaha / garahā","censure"]'));
+assert(censure.some(x=>x.id===wordId(4497)));
+console.log('Additional component readings:',local.length,'occurrences,',remaining.length,'unscored.',direct.size,'direct headwords.');

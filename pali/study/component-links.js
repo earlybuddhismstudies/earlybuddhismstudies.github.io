@@ -73,11 +73,42 @@ const readings=new Map([
  ['sutta — discourse','sutta'],
 ]);
 
+// Local readings only. Require the precise reviewed sense and keep uncertain
+// verbal forms and assa out of scored component practice.
+const localReadings=new Set([
+ "eva — emphasis; only",
+ "byābādha — harm; affliction",
+ "ika — adjectival suffix",
+ "a — not; without",
+ "saṃvattanika — leading to",
+ "byantaṃ — ended; brought to an end (accusative)",
+ "bahulaṃ — frequently",
+ "vihiṃsā — harming; cruelty",
+ "kiṭṭha — crop",
+ "vodāna — cleansing",
+ "vuddhika — increasing; promoting growth",
+ "pakkhika — belonging to the side of",
+ "divaṃ — day (accusative of duration)",
+ "gāmanta — village vicinity",
+ "āsavā — from the influx (ablative)",
+ "iti — quotation marker",
+ "miga — deer",
+ "an — not; without",
+ "ku — bad; wrong",
+ "pallalaṃ — marsh (nominative)",
+ "okacaro — male decoy deer (nominative)",
+ "nandī — relishing",
+ "okacārikā — female decoy deer (nominative)",
+ "dvedhā — in two ways"
+]);
 export function componentLinks(db,l,t){
  if(l.ref!=='mn19'||!l.lesson||t.context.length!==1)return [];
  return (t.context[0].componentGlosses||[]).map(gloss=>{
   const lemma=readings.get(gloss),ids=lemma&&db.lemmas.get(lemma);
   const rank=ids?.size===1?[...ids][0]:null;
-  return {gloss,rank};
+  if(!localReadings.has(gloss))return {gloss,rank};
+  const [text,sense]=gloss.split(' — ');
+  const answer=sense.replace(/ \([^)]*\)$/,'');
+  return {gloss,rank,part:{id:'part:mn19:'+text,kind:'part',text,answer,l,t,gloss}};
  });
 }

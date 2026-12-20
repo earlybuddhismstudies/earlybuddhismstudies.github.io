@@ -157,3 +157,23 @@ word IDs and cannot mark an entire expression or grammatical analysis mastered.
 - **tassaṃ (MN 19:11.2)**: retain the Mahāsaṅgīti reading; compare tassa in 6.2 and 11.4 and the [Thai Pāli edition](https://84000.org/tipitaka/read/roman_item_s.php?book=12&item=251&items=14). This is an additional source-reading question, separate from the 109-form queue.
 - Source abbreviation pe (7 occurrences) remains readable with its explanation, but is not a vocabulary save or scored grammar item. The 6 abbreviated segments and untranslated colophon are excluded from scored sentence reconstruction; all original source segments and prior progress remain available.
 - Desktop live check: word components nibbāna + saṃvattanika displayed correctly in MN 19:8.4. Mobile viewport and independent whole-discourse validation remain open.
+
+## Word parts in context
+
+Of the 101 component occurrences without a general card, 95 now have a
+context exercise based on the existing MN 19 reading notes. These 24
+skills test the component's contribution to the marked word, including
+prefixes and suffixes. They do not grade morphology or add headwords to
+the 6,000-card frequency deck. For example, *saṃvattanika* in
+[MN 19:8.4](https://suttacentral.net/mn19/pli/ms#8.4) shares a record with
+the same reading in [MN 19:3.4](https://suttacentral.net/mn19/pli/ms#3.4).
+The six instances of *pajahaṃ*, *vinodaṃ* and *assa* as components retain
+notes only. Of 323 component notes, 222 link to frequency cards and 95
+to these passage-based exercises.
+
+The preferred *garahā* reading in MN 19:7.4 brings direct headwords to
+244 (282 including components). The original *garahaṃ* contextual skill
+is still accessible separately from card 4497. The offline checks in
+`scripts/test-mn19-meanings.mjs` cover both IDs. Desktop and mobile
+viewport tests (1440 and 390 CSS pixels) checked component selection,
+focused practice, course progress after reload and the 24-item set.

@@ -1,4 +1,4 @@
-import {componentLinks} from './component-links.js';
+import {componentLinks} from './component-links.js?v=mn19-9';
 import {notes,annotateSegment,combineSegments} from './reading-notes.js?v=mn19-8';
 import {normalize,wordId,formId,grammarId} from '../../assets/pali-learning.js';
 import {batches,data,words} from '../../assets/pali-db.js';
@@ -58,7 +58,7 @@ export async function curriculum(db,lines){
  const meanings=group('Meanings in context'),meaningItems=[];
  function meaningOf(l,t){
   const c=t.context.length===1&&t.context[0];
-  if(l.ref!=='mn19'||!l.lesson||!c?.meaning||normalize(t.text)==='pe'||db.rank(t))return;
+  if(l.ref!=='mn19'||!l.lesson||!c?.meaning||normalize(t.text)==='pe'||(db.rank(t)&&!c.review?.skillLemma))return;
   const id='meaning:'+JSON.stringify([t.text,c.review?.skillLemma||c.lemma,c.meaning].map(normalize));
   return {id,kind:'meaning',text:t.text,answer:c.meaning,l,t};
  }
@@ -70,6 +70,10 @@ export async function curriculum(db,lines){
   const x=meaningOf(l,t),item=x&&byId.get(x.id);
   // Practise the actual passage selected, even when a skill recurs.
   if(item)return {...item,l,t,text:t.text,answer:x.answer};
+ }
+ const addPart=group('Word parts in context'),partItems=[];
+ for(const l of lines)for(const t of l.tokens)for(const {part} of componentLinks(db,l,t)){
+  if(part&&!byId.has(part.id)){addPart(part);partItems.push(part)}
  }
  const context=group('Grammar in context');
  for(const l of lines)for(const t of l.tokens)if(grammarEligible(t)){
@@ -83,7 +87,10 @@ export async function curriculum(db,lines){
   return (byRank.get(r)||[]).filter(x=>(!c?.tag||c.tag===x.tag)&&x.variants.some(v=>normalize(v)===normalize(c?.variant||t.text)));
  }
  function componentsOf(l,t){
-  return componentLinks(db,l,t).map(({gloss,rank})=>({gloss,item:rank?byId.get(wordId(rank)):null}));
+  return componentLinks(db,l,t).map(({gloss,rank,part})=>{
+   const skill=part&&byId.get(part.id);
+   return {gloss,item:rank?byId.get(wordId(rank)):null,practice:skill?{...skill,l,t}:null};
+  });
  }
  function forText(ls){
    const items=new Map();
@@ -96,8 +103,8 @@ export async function curriculum(db,lines){
       const forms=formsOf(t);
       if(forms.length===1)include(forms[0]);
      }
-     if(!r)include(contextualItem(l,t));
-     for(const {item} of componentsOf(l,t))include(item);
+     include(contextualItem(l,t));
+     for(const {item,practice} of componentsOf(l,t)){include(item);include(practice)}
      if(grammarEligible(t))include(byId.get(grammarId(t)));
     }
     include(byId.get('order:'+l.id));
@@ -107,9 +114,10 @@ export async function curriculum(db,lines){
  // Mix a small amount of grammar into vocabulary study, then revisit the remaining cells.
  const all=[...groups[0].items],grammar=groups.at(-2).items,orderItems=groups.at(-1).items;
  const forms=[...byId.values()].filter(x=>x.kind==='form').sort((a,b)=>a.r-b.r);
- let mi=0,fi=0,gi=0,oi=0;
+ let pi=0,mi=0,fi=0,gi=0,oi=0;
  for(let r=1;r<=db.deck.length;r++){
   all.push(byId.get(wordId(r)));
+  if(r%25===0&&partItems[pi])all.push(partItems[pi++]);
   if(r%10===0&&meaningItems[mi])all.push(meaningItems[mi++]);
   if(r%5===0){
    for(let j=0;j<2&&forms[fi]?.r<=r;j++)all.push(forms[fi++]);
@@ -117,7 +125,7 @@ export async function curriculum(db,lines){
    if(r%20===0&&orderItems[oi])all.push(orderItems[oi++]);
   }
  }
- all.push(...meaningItems.slice(mi),...forms.slice(fi),...grammar.slice(gi),...orderItems.slice(oi));
+ all.push(...partItems.slice(pi),...meaningItems.slice(mi),...forms.slice(fi),...grammar.slice(gi),...orderItems.slice(oi));
  return {groups,byId,forText,formsOf,contextualItem,componentsOf,all};
 }
 export function suttaPaths(input){
