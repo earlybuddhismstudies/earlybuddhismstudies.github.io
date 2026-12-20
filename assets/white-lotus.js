@@ -146,10 +146,10 @@ const fallback=[
  ['Whatever a mendicant repeatedly thinks about and considers, in that direction the mind inclines.','MN 19:6.1 · EBS','/texts/mn19.html#inclination']
 ];
 async function quotations(){
- const response=await fetch('/quotations.html');
+ const response=await fetch('/quotations.html',{signal:window.AbortSignal?.timeout?.(10000)});
  if(!response.ok)throw Error('Quotation list unavailable');
  const doc=new DOMParser().parseFromString(await response.text(),'text/html');
- const entries=[...doc.querySelectorAll('.quotes figure[data-order]')].sort((a,b)=>a.dataset.order-b.dataset.order);
+ const entries=[...doc.querySelectorAll('.quotes figure')];
  if(!entries.length)throw Error('Empty quotation list');
  return entries.map(item=>{
   const a=item.querySelector('figcaption a');
@@ -169,26 +169,40 @@ function homeQuote(){
  current.setAttribute('aria-atomic','true');
  current.append(button,source,hint);
  box.append(current,link('/quotations.html','Browse quotations →'));
- const key='ebs-sutta-quote-v1';
- let index=0;
- try{index=Number(sessionStorage.getItem(key))}catch{index=Number(history.state?.ebsQuote)}
- if(!Number.isSafeInteger(index)||index<0)index=0;
- let entries=fallback;
+ // Draw uniformly from the remaining sources. New anthology entries join
+ // the current round automatically, even if its display order changes.
+ const key='ebs-sutta-quote-round-v2';
+ let round={seen:[],last:null};
+ let entries;
  function render(){
-  const [text,credit,url]=entries[index%entries.length];
+  try{
+   const saved=JSON.parse(localStorage.getItem(key));
+   if(Array.isArray(saved?.seen))round=saved;
+  }catch{} // In private browsing the in-memory round still works.
+  const seen=new Set(round.seen);
+  let choices=entries.filter(([, ,url])=>!seen.has(url));
+  if(!choices.length){
+   // A failed request must not erase progress through the full anthology.
+   if(entries!==fallback)round.seen=[];
+   choices=entries;
+  }
+  if(choices.length>1)choices=choices.filter(([, ,url])=>url!==round.last);
+  const [text,credit,url]=choices[Math.floor(Math.random()*choices.length)];
+  round.last=url;
+  if(!round.seen.includes(url))round.seen.push(url);
+  try{localStorage.setItem(key,JSON.stringify(round))}catch{}
   button.textContent='“'+text+'”';
   source.textContent=credit;
   source.href=url;
-  try{sessionStorage.setItem(key,String(index+1))}
-  catch{try{history.replaceState({...history.state,ebsQuote:index+1},'')}catch{}}
  }
- button.addEventListener('click',()=>{index++;render()});
- if(index===0)render();
- else button.disabled=true;
- quotations().then(list=>{entries=list}).catch(()=>{}).finally(()=>{
-  button.disabled=false;
+ async function load(){
+  button.disabled=true;
+  try{entries=await quotations()}catch{entries=fallback}
   render();
- });
+  button.disabled=false;
+ }
+ button.addEventListener('click',()=>entries===fallback?load():render());
+ load();
  return box;
 }
 // Individual Sutta Studies. Other text pages retain the grove.
