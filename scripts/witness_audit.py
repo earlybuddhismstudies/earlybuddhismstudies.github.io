@@ -91,6 +91,80 @@ def inspect(uid):
     return result
 
 
+# Anālayo, A Comparative Study of the Majjhima-nikāya, printed pages.
+# Candidate joins through a specific MN edge, never through UP numbering alone.
+JU = {
+    'up1.005': ('mn44', 276, '6b2', '11a5'),
+    'up1.032': ('mn115', 645, '28b2', '33b4'),
+    'up1.041': ('mn140', 797, '34b6', '43a3'),
+    'up2.033': ('mn129', 741, '66b5', '67b6'),
+    'up2.050': ('mn83', 466, '76b2', '77b4'),
+    'up2.069': ('mn2', 28, '91b5', '94b4'),
+    'up3.057': ('mn72', 389, '156b7', '158b4'),
+    'up3.059': ('mn148', 838, '159a4', '161a6'),
+    'up3.101': ('mn49', 296, '188b6', '189a7'),
+    'up4.096': ('mn56', 323, '246a5', None),
+    'up4.103': ('mn142', 811, '254a1', '257a6'),
+    'up5.003': ('mn136', 775, '262b1', '268a6'),
+}
+
+
+def folios(html):
+    article, = re.findall(r"<article id='up' lang='xct'>(.*?)</article>", html, re.S)
+    pages = {}
+    for match in re.finditer(r"<p><a class='acip-vp' id='acip-vp146\.(\d+[AB])'[^>]*></a>(.*?)</p>", article, re.S):
+        key = match[1].lower()
+        if key in pages:
+            raise ValueError('Duplicate folio ' + key)
+        pages[key] = match[2].split('<br>')
+    return pages
+
+
+def locate(pages, start, end):
+    def index(ref):
+        if not re.fullmatch(r'[1-9]\d*[ab][1-7]', ref):
+            raise ValueError(ref)
+        return (2 * int(ref[:-2]) + int(ref[-2] == 'b')) * 7 + int(ref[-1]) - 1
+
+    first, last = index(start), index(end or start)
+    if first > last:
+        raise ValueError('Reversed range')
+    keys = list(pages)
+    previous = None
+    for i in range(first, last + 1):
+        side, line = divmod(i, 7)
+        key = str(side // 2) + 'ab'[side % 2]
+        if previous and key != previous and keys.index(key) != keys.index(previous) + 1:
+            raise ValueError('Nonconsecutive folio ' + key)
+        rows = pages.get(key, [])
+        if len(rows) != 7 or not count(re.sub('<[^>]*>', '', rows[line]), 'xct'):
+            raise ValueError(f'Check {key} line {line + 1}, rows={len(rows)}')
+        previous = key
+    return dict(start=start, end=end, lines_checked=last-first+1,
+                anchors=['acip-vp146.' + ref[:-1].upper() for ref in (start, end) if ref],
+                status='range-candidate' if end else 'start-only')
+
+
+def up_locations(edges):
+    pages = folios(Path('sc-data/html_text/xct/sutta/up.html').read_text())
+    out = {}
+    for uid, mn, kind, target in sorted(edges):
+        if not uid.startswith('up') or not mn.startswith('mn'):
+            continue
+        row = dict(relation=kind, status='unmapped')
+        if uid in JU and mn == JU[uid][0] and target == uid:
+            _, page, start, end = JU[uid]
+            row.update(locate(pages, start, end), analayo_page=page, volume='D 4094 ju')
+        elif (uid, mn) in {('up6.080', 'mn117'), ('up7.006', 'mn109')}:
+            row.update(status='other-volume', volume='D 4094 nyu',
+                       analayo_page=657 if mn == 'mn117' else 630)
+        out.setdefault(uid, {})[mn] = row
+    if sum('start' in row for group in out.values() for row in group.values()) != len(JU):
+        raise ValueError('Check MN to UP catalogue links')
+    print('UP locations', len(out), dict(Counter(row['status'] for group in out.values() for row in group.values())))
+    return out
+
+
 def main():
     source = json.loads(Path('parallel-index.json').read_text())
     edges = set()
@@ -119,7 +193,7 @@ def main():
         ['git', '-C', 'bilara-data', 'rev-parse', 'HEAD'], text=True).strip(),
         scope='MN directed catalogue candidates only. SHT unresolved by design. No passage verification.',
         columns=['witness', 'source', 'relation', 'target'], edges=sorted(edges),
-        documents=docs, totals=totals)
+        documents=docs, totals=totals, up_locations=up_locations(edges))
     Path('witness-audit.json').write_text(json.dumps(report, indent=2) + '\n')
 
 

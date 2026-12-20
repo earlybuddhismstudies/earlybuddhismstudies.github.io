@@ -1,5 +1,5 @@
 import unittest
-from witness_audit import Body, inspect
+from witness_audit import Body, inspect, locate, folios
 
 
 class Audit(unittest.TestCase):
@@ -23,3 +23,20 @@ class Audit(unittest.TestCase):
 
     def test_sht(self):
         self.assertEqual(inspect('sht-sutta84')['status'], 'unresolved')
+
+    def test_cross_folio(self):
+        pages = {'1b': ['ཀ'] * 7, '2a': ['ཁ'] * 7}
+        self.assertEqual(locate(pages, '1b7', '2a1')['lines_checked'], 2)
+        self.assertIsNone(locate(pages, '1b7', None)['end'])
+        with self.assertRaises(ValueError):
+            locate(pages, '2a1', '1b7')
+
+    def test_incomplete(self):
+        for rows in (['ཀ'] * 6, [''] * 7):
+            with self.assertRaises(ValueError):
+                locate({'1b': rows}, '1b1', None)
+
+    def test_duplicate(self):
+        part = "<p><a class='acip-vp' id='acip-vp146.1B'></a>ཀ</p>"
+        with self.assertRaises(ValueError):
+            folios("<article id='up' lang='xct'>" + part * 2 + "</article>")
