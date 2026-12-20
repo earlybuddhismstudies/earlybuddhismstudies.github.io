@@ -13,12 +13,29 @@ jobs:
         with:
           persist-credentials: false
       - run: |
-          cp assets/search-references.json /tmp/old.json
-          python3 scripts/build-search-references.py
+          git init -q sc-data
+          git -C sc-data remote add origin https://github.com/suttacentral/sc-data.git
+          git -C sc-data fetch --depth 1 --filter=blob:none origin c36ef7d039acb7ec7b17ad0c0293b5a7755817c5
+          git -C sc-data sparse-checkout set relationship
+          git -C sc-data checkout -q --detach FETCH_HEAD
+          python3 scripts/build-parallel-index.py sc-data parallel-index.json
+          python3 scripts/check_parallel_gaps.py
           python3 - <<'PY'
-          import json
-          old={r['id']:r for r in json.load(open('/tmp/old.json'))}
-          for r in json.load(open('assets/search-references.json')):
-              if r!=old.get(r['id']):print('NIVDATA ref',json.dumps(r,ensure_ascii=False))
+          import json,re,pathlib
+          for pair in json.load(open('parallel-gaps.json'))['concepts']['nivarana']['pairs']:
+              emit=[pair['base'],pair['witness'],pair['status']]
+              print('NIVDATA pair',json.dumps(emit))
           PY
-          python3 scripts/check_concept_quality.py
+          git init -q cbeta
+          git -C cbeta remote add origin https://github.com/cbeta-org/xml-p5.git
+          git -C cbeta fetch --depth 1 --filter=blob:none origin 7a838f655fbcc8232caccf9c155857e658452779
+          git -C cbeta sparse-checkout set T/T01 T/T02
+          git -C cbeta checkout -q --detach FETCH_HEAD
+          python3 - <<'PY'
+          import pathlib,re,json
+          for f in pathlib.Path('cbeta/T').glob('T0[12]/*.xml'):
+              if f.stem not in ['T01n0001','T01n0026','T02n0099','T02n0125']:continue
+              for i,l in enumerate(f.read_text().splitlines()):
+                  m=re.search(r'<lb n="([0-9]{4}[a-c][0-9]{2})" ed="T"',l)
+                  if m:print('NIVDATA coord',json.dumps([f.stem,m[1],i+1]))
+          PY
