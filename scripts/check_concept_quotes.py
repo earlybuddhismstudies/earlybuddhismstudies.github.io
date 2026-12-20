@@ -72,6 +72,19 @@ def source_text(db, ref):
     if not end:
         row = db.execute("SELECT original FROM segments WHERE ref=? AND scope='core'", (ref,)).fetchone()
         return row[0] if row else None
+    if uid.startswith('snp') and anchor.isdigit() and end.isdigit():
+        # A verse label can stand for several lines. Require every verse.
+        if not 0 <= int(end) - int(anchor) < 100:
+            return None
+        lines = []
+        for verse in range(int(anchor), int(end) + 1):
+            prefix = f'{uid}:{verse}.'
+            parts = db.execute("SELECT ref,original FROM segments WHERE scope='core' AND ref>=? AND ref<? ORDER BY id",
+                               (prefix, prefix[:-1] + '/')).fetchall()
+            if not parts or parts[0][0] != prefix + '1':
+                return None
+            lines.extend(v.strip() for _, v in parts)
+        return ' '.join(lines)
     if '.' in anchor and '.' not in end:
         end = anchor.rsplit('.', 1)[0] + '.' + end
     stop = uid + ':' + end
@@ -142,6 +155,8 @@ def audit(db, inventory):
                   scope='Marked Pali paragraphs and single Pali blockquote figures. Review flags are not emendations.',
                   rows=rows)
     Path('concept-quotes.json').write_text(json.dumps(report, indent=1) + '\n')
+    if conflicts or totals['missing-source']:
+        raise ValueError('Check conflicting citation labels or missing source segments')
     if not totals['exact']:
         raise ValueError('No paired quotations')
 

@@ -47,3 +47,12 @@ class Quotes(unittest.TestCase):
     def test_multiple_links(self):
         page = '<label>PĀLI · mn2:1.1</label><p class="pali">a</p><p>b</p><p><a href="https://suttacentral.net/mn1#1.1">MN1</a> · <a href="https://suttacentral.net/mn2#1.1">MN2</a></p>'
         self.assertEqual(list(quotations(page))[0][1:3], ('mn2:1.1', None))
+
+    def test_snp_verse(self):
+        db = sqlite3.connect(':memory:')
+        db.execute('create table segments(id integer primary key, ref text, original text, scope text)')
+        db.executemany("insert into segments(ref, original, scope) values (?, ?, 'core')",
+                       [('snp1.1:1.1', 'A'), ('snp1.1:1.2', 'B'), ('snp1.1:10.1', 'C')])
+        self.assertEqual(source_text(db, 'snp1.1:1–1'), 'A B')
+        self.assertIsNone(source_text(db, 'snp1.1:1–2'))
+        db.close()
