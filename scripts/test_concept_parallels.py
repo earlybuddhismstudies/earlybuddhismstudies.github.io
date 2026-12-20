@@ -18,6 +18,7 @@ class Audit(unittest.TestCase):
     def test_same_block(self):
         r = self.screen('<tr><td>MN 78</td><td>MĀ 179</td></tr>')
         self.assertEqual(r['paired_blocks'], 1)
+        self.assertEqual(r['numbered_blocks'], 1)
 
     def test_scope(self):
         body = '<section id="comparative-studies"><h2>Comparative Studies</h2><p>Full independent parallel coverage remains pending.</p></section>'
@@ -29,3 +30,9 @@ class Audit(unittest.TestCase):
     def test_qualified(self):
         r = self.screen('<p>SN 1.1 and SĀ 1 comparison pending.</p>')
         self.assertTrue(r['evidence']['index.html'][0]['caution'])
+
+    def test_pending_variants(self):
+        for phrase in ('Parallel coverage pending', 'Independent parallel collation remains pending'):
+            r = self.screen(f'<section><h2>Comparative Studies</h2><p>{phrase}</p></section>')
+            self.assertTrue(r['pending'])
+        self.assertEqual(self.screen('<p>MN 1 Chinese</p>')['numbered_blocks'], 0)

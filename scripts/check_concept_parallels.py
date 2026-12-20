@@ -62,11 +62,14 @@ def assess(raw, files):
     page = Page(raw)
     sections = {k:' '.join(' '.join(page.content[k]).split())
                 for k in ('comparative studies','research coverage')}
-    pending = 'parallel coverage remains pending' in sections['comparative studies'].lower()
+    pending = bool(re.search(r'\bparallel (?:coverage|collation) (?:remains )?pending\b',
+                             sections['comparative studies'], re.I))
     rows = {path: hits for path, html in files if (hits := Leads(html).rows)}
     paired = sum(r['paired'] for hits in rows.values() for r in hits)
     status = 'co-mention' if paired else 'lead only' if rows else 'no signal'
-    return dict(signal=status, pending=pending, paired_blocks=paired, evidence=rows,
+    numbered = sum(r['paired'] and any(re.search(r'\d', m) for m in r['markers'])
+                   for hits in rows.values() for r in hits)
+    return dict(numbered_blocks=numbered, signal=status, pending=pending, paired_blocks=paired, evidence=rows,
                 coverage_caution=bool(PARTIAL.search(sections['research coverage'])),
                 section_starts={k:v[:240] for k,v in sections.items()})
 
@@ -75,13 +78,13 @@ def main():
     directory = json.loads(Path('concept-quality.json').read_text())
     pages = {}
     lines = ['## Comparative research leads', '', 'Static signals only. No automatic verification.',
-             '', '| Concept | Signal | Paired blocks | Pending template |', '|---|---|---:|---|']
+             '', '| Concept | Signal | Paired blocks | Numbered co-mentions | Pending template |', '|---|---|---:|---:|---|']
     for path in sorted(directory['pages']):
         folder = (ROOT/path).parent
         files = ((str(f.relative_to(ROOT)), f.read_text()) for f in sorted(folder.rglob('*.html')))
         row = assess((ROOT/path).read_text(), files)
         pages[folder.name] = row
-        lines.append(f"| {folder.name} | {row['signal']} | {row['paired_blocks']} | {row['pending']} |")
+        lines.append(f"| {folder.name} | {row['signal']} | {row['paired_blocks']} | {row['numbered_blocks']} | {row['pending']} |")
     if not pages or len(pages) != len(directory['pages']):
         raise ValueError('Check directory membership')
     counts = Counter((r['signal'], r['pending']) for r in pages.values())
