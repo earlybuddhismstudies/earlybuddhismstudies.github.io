@@ -10,6 +10,7 @@
   const companions = {
     da21:'dn1', t21:'dn1',
     da27:'dn2', t22:'dn2', 'ea43.7':'dn2',
+    da20:'dn3', t20:'dn3',
     sa916:'sn42.8', 'sa-2.131':'sn42.8',
     ma15:'an10.219',
     ma11:'an3.100',
