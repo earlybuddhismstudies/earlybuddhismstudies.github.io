@@ -1,0 +1,24 @@
+name: Breathing corpus candidate scan
+on:
+  push:
+    paths:
+      - 'scripts/scan-anapanasati.py'
+      - '.github/workflows/anapanasati-scan.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch public Bilara corpus
+        run: git clone --depth 1 https://github.com/suttacentral/bilara-data.git /tmp/bilara
+      - name: Scan
+        run: |
+          python3 scripts/scan-anapanasati.py /tmp/bilara > candidates.json
+          python3 -c 'import json; d=json.load(open("candidates.json")); print(d["commit"], d["files_scanned"], len(d["records"])); assert any(r["segment"]=="mn118:17.2" for r in d["records"]); assert any(r["segment"]=="iti85:3.2" for r in d["records"])'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: anapanasati-candidates
+          path: candidates.json
