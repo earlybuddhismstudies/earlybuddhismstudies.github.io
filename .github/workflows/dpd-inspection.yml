@@ -14,6 +14,8 @@ jobs:
   inspect:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - name: Fetch pinned dictionary
@@ -39,6 +41,23 @@ jobs:
           python3 scripts/resolve-dpd-candidates.py /tmp/dpd/dpd.db dpd-matched-candidates.json
       - name: Stage browser fallback data
         run: python3 scripts/build-dpd-fallback.py dpd-resolved-candidates.json dpd-fallback
+      - name: Validate staged fallback
+        run: |
+          python3 - <<'PY'
+          import json,pathlib
+          p=pathlib.Path('dpd-fallback')
+          d=json.load(open('dpd-resolved-candidates.json'))
+          expected={r['surface_form'].replace('ṁ','ṃ'):r['entries'] for r in d['records'] if r['category']!='unresolved'}
+          actual={}
+          for f in p.glob('*.json'):
+              for k,v in json.loads(f.read_text()).items():
+                  assert k not in actual and f.stem==format(ord(k[0]),'x')
+                  assert v and all(e['meaning_1'] or e['meaning_2'] for e in v)
+                  actual[k]=v
+          assert actual==expected and len(actual)>0
+          assert (p/'DATA-LICENSE.txt').is_file()
+          print('Validated fallback forms:',len(actual))
+          PY
       - uses: actions/upload-artifact@v4
         with:
           name: dpd-schema
@@ -48,3 +67,14 @@ jobs:
             dpd-matched-candidates.json
             dpd-resolved-candidates.json
             dpd-fallback/
+      - name: Publish validated fallback only
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p assets/dpd-fallback
+          cp dpd-fallback/* assets/dpd-fallback/
+          git add assets/dpd-fallback/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Publish validated DPD fallback dictionary data"
+          git push origin HEAD:main
