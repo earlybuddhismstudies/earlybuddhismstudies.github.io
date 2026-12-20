@@ -190,6 +190,7 @@ function homeQuote(){
 }
 // Individual Sutta Studies. Other text pages retain the grove.
 const suttaArt = new Map([
+ ['sn42.8', 'A man blows a conch shell across an open plain towards a village'],
  ['an10.219', 'A laywoman looks over a wide river valley, symbolising goodwill extending in every direction'],
  ['an3.100', 'A hand holds a lump of salt above a small cup beside the broad Ganges'],
  ['mn86', 'Aṅgulimāla kneels before the Buddha beside his discarded sword, bow and arrows'],
