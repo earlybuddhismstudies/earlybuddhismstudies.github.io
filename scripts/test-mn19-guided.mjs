@@ -74,3 +74,12 @@ assert.equal(notes['mn19:6.1'].rows.find(r=>r[0]==='cetaso')[4],'masc gen sg');
 assert.equal(notes['mn19:3.5'].rows.find(r=>r[0]==='abbhatthaṁ')[4],'nt acc sg');
 assert.deepEqual(notes['mn19:11.2'].align[5],[12,13]);
 console.log('Editorial regression checks: passed');
+
+const glossed=guided.flatMap(l=>l.tokens).filter(t=>t.context[0]?.componentGlosses?.length);
+assert.equal(glossed.length,131);
+for(const t of glossed) assert.equal(t.context[0].componentGlosses.length,t.context[0].parts.length);
+assert.match(notes['mn19:21.1'].lesson,/majjhime.*Dutiyā/);
+assert.match(notes['mn19:24.1'].lesson,/pacchime.*Tatiyā/);
+assert.match(notes['mn19:11.2'].lesson,/nekkhammavitakkaṃ/);
+assert.match(notes['mn19:3.9'].rows.find(r=>r[0]==='pajahameva')[3],/uncertain/);
+console.log('Contextual components and lesson regression checks: passed');

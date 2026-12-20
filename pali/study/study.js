@@ -1,6 +1,6 @@
 import {action,icon,focusMode} from '/assets/pali-shell.js?v=lotus7';
-import {curriculum,suttaPaths,segments,guidedLines,label as grammarLabel} from './curriculum.js?v=mn19-4';
-import {readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=mn19-4';
+import {curriculum,suttaPaths,segments,guidedLines,label as grammarLabel} from './curriculum.js?v=mn19-5';
+import {readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=mn19-5';
 import {record,historyFor,wordId,grammarId,stage,nextGap} from '/assets/pali-learning.js';
 import {data,openStudy,lookup,verses,norm,words} from '/assets/pali-db.js';
 const $=id=>document.getElementById(id),app=$('app'),source=$('source');
@@ -295,7 +295,10 @@ async function inspect(t,box,visit=true){
  box.replaceChildren(node('h3',t.text));
  for(const c of t.context){
   box.append(p([c.lemma,c.meaning,c.grammar].filter(Boolean).join(' · ')));
-  if(c.parts?.length>1&&c.parts.join(' + ')!==c.lemma)box.append(p('Components · '+c.parts.join(' + ')));
+  if(c.componentGlosses?.length){
+   const detail=node('details');detail.append(node('summary','Word components'));
+   const ul=node('ul');for(const gloss of c.componentGlosses)ul.append(node('li',gloss));detail.append(ul);box.append(detail);
+  }else if(c.parts?.length>1&&c.parts.join(' + ')!==c.lemma)box.append(p('Components · '+c.parts.join(' + ')));
   if(c.tag&&!plan.formsOf(t).length)box.append(small('Contextual analysis only. The local inflection table does not cover this reading.'));
   if(c.variant)box.append(p('Before the quotation marker · '+c.variant));
  }

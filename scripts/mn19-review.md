@@ -6,114 +6,120 @@ Reviewed the English alignment spans for all 120 bilingual segments. Screened 45
 
 Six paradigm-tag differences were examined: corrected cetaso to masculine genitive; retained contextual readings of āmantesi (narrative aorist), sato (mindful), passato (participle), mahato (mahant), arahato (arahant), rather than incompatible homographs. Clarified these in notes. Desktop live click cycle verified on MN 19:3.5. Mobile and independent philological review remain open.
 
-## Surface forms without an exact local candidate
+## Contextual review of the 109 forms — 2026-12-20
 
-- abbhokāsagatassa
-- abhinandunti
-- abyāpādavitakkañce
-- abyāpādavitakko
-- ahitakāmo
-- ajjhattameva
-- anatthakāmo
-- anibbānasaṃvattaniko
-- anuvicārayato
-- anuvitakkayato
-- ariyassetaṃ
-- aticiraṃ
-- attabyābādhāya
-- attabyābādhāyapi
-- avighātapakkhiko
-- avihiṃsāvitakkañce
-- avijjāsavāpi
-- avijjāyetaṃ
-- ayogakkhemakāmo
-- ayogakkhemakāmoti
-- aṭṭhaṅgikassetaṃ
-- bahulamanuvitakketi
-- bhavāsavāpi
-- bhāgamakāsiṃ
-- bodhisattasseva
-- byantameva
-- byāpādavitakkañce
-- cevettha
-- divasañcepi
-- dvedhāvitakkasuttaṃ
-- dvidhā
-- garahaṃ
-- gāmantasambhatesu
-- hitakāmo
-- itthattāyā
-- kiṭṭhasambādhe
-- kummaggaṃ
-- kummaggo
-- kummaggoti
-- kāmavitakkañce
-- kāmavitakkāya
-- kāmānametaṃ
-- kāmāsavāpi
-- mahāmigasaṅgho
-- mahāmigasaṅghoti
-- majjhime
-- micchāmaggassa
-- migasaṅghassa
-- mārassetaṃ
-- nandīrāgassetaṃ
-- nati
-- nekkhammavitakkañce
-- nevattabyābādhāya
-- nibbānasaṃvattaniko
-- nāsitā
-- okacaraṃ
-- okacaro
-- okacaroti
-- okacārikaṃ
-- okacārikā
-- okacārikāti
-- pahāsi
-- pajahameva
-- pallalanti
-- pallalaṃ
-- parabyābādhāya
-- parabyābādhāyapi
-- pavane
-- paññānirodhiko
-- paññāvuddhiko
-- paṭikoṭeyya
-- paṭisaṃvedesiṃ
-- pe
-- pidaheyya
-- pītigamanīyo
-- pītigamanīyoti
-- rattindivañcepi
-- rattiñcepi
-- sabbasassesu
-- sammāvācāya
-- samādahāmi
-- samādhimhāti
-- sannirundheyya
-- sannisādemi
-- sannivāreyya
-- satikaraṇīyameva
-- sattānametaṃ
-- sovatthiko
-- tathāgatassetaṃ
-- tipi
-- ubhayabyābādhāya
-- ubhayabyābādhāyapi
-- vighātapakkhiko
-- vihareyyan
-- vihiṃsāvitakkañce
-- vihiṃsāvitakkāya
-- vimuttamiti
-- vinodameva
-- vodānapakkhaṃ
-- yogakkhemakāmo
-- yogakkhemakāmoti
-- yvāssa
-- ārā
-- ūhaneyya
-- ūhate
-- ūhato
-- ūhaññeyya
-- ūhaññī
-- ṭhapeyya
+All 109 forms without an exact local candidate have been reviewed in the existing MN 19 teaching data against their local sentence and repeated formulas. 105 have a usable contextual analysis; four remain explicitly open in morphology (garahaṃ, pajahameva, vinodameva, yvāssa). This is an EBS editorial assessment, not an independent dictionary or philological verification. Added contextual glosses of components at 131 token occurrences. The local dictionary database is unchanged; these are passage-specific annotations. Source spellings, including tassaṃ in 11.2, remain unchanged. The source abbreviations pe remain explicitly marked; do not generate missing Pāli or align it as though present. Some source forms with exact candidates also still require independent review.
+
+All references below are MN 19 segment identifiers, e.g. [MN 19:3.9](https://suttacentral.net/mn19/pli/ms#3.9).
+
+| Surface form | MN 19 segments | Editorial status |
+|---|---|---|
+| abbhokāsagatassa | 12.1 | context reviewed |
+| abhinandunti | 27.4 | context reviewed |
+| abyāpādavitakkañce | 11.3 | context reviewed |
+| abyāpādavitakko | 2.5, 9-10.1 | context reviewed |
+| ahitakāmo | 25.3, 26.5 | context reviewed |
+| ajjhattameva | 8.11, 9-10.12 | context reviewed |
+| anatthakāmo | 25.3, 26.5 | context reviewed |
+| anibbānasaṃvattaniko | 3.4, 3.8, 4-5.5, 4-5.9 | context reviewed |
+| anuvicārayato | 8.8, 9-10.9 | context reviewed |
+| anuvitakkayato | 8.8, 9-10.9 | context reviewed |
+| ariyassetaṃ | 26.11 | context reviewed |
+| aticiraṃ | 8.8, 9-10.9 | context reviewed |
+| attabyābādhāya | 3.5, 4-5.6 | context reviewed |
+| attabyābādhāyapi | 3.4, 4-5.5 | context reviewed |
+| avighātapakkhiko | 8.4, 9-10.5 | context reviewed |
+| avihiṃsāvitakkañce | 11.4 | context reviewed |
+| avijjāsavāpi | 23.2 | context reviewed |
+| avijjāyetaṃ | 26.9 | context reviewed |
+| ayogakkhemakāmo | 25.3 | context reviewed |
+| ayogakkhemakāmoti | 26.5 | context reviewed |
+| aṭṭhaṅgikassetaṃ | 26.6 | context reviewed |
+| bahulamanuvitakketi | 6.1, 6.2, 6.4, 11.1, 11.2, 11.4 | context reviewed |
+| bhavāsavāpi | 23.2 | context reviewed |
+| bhāgamakāsiṃ | 2.4, 2.6 | context reviewed |
+| bodhisattasseva | 2.1 | context reviewed |
+| byantameva | 3.9, 4-5.10 | context reviewed |
+| byāpādavitakkañce | 6.3 | context reviewed |
+| cevettha | 26.2 | context reviewed |
+| divasañcepi | 8.6, 9-10.7 | context reviewed |
+| dvedhāvitakkasuttaṃ | 27.5 | context reviewed |
+| dvidhā | 2.2 | context reviewed |
+| garahaṃ | 7.4 | morphology open |
+| gāmantasambhatesu | 12.1 | context reviewed |
+| hitakāmo | 25.6, 26.10 | context reviewed |
+| itthattāyā | 23.3 | context reviewed |
+| kiṭṭhasambādhe | 7.1 | context reviewed |
+| kummaggaṃ | 25.4, 25.7 | context reviewed |
+| kummaggo | 26.13 | context reviewed |
+| kummaggoti | 26.6 | context reviewed |
+| kāmavitakkañce | 6.2 | context reviewed |
+| kāmavitakkāya | 6.2 | context reviewed |
+| kāmānametaṃ | 26.3 | context reviewed |
+| kāmāsavāpi | 23.2 | context reviewed |
+| mahāmigasaṅgho | 25.2, 25.5, 25.8 | context reviewed |
+| mahāmigasaṅghoti | 26.4 | context reviewed |
+| majjhime | 21.1 | context reviewed |
+| micchāmaggassa | 26.6 | context reviewed |
+| migasaṅghassa | 25.6 | context reviewed |
+| mārassetaṃ | 26.5 | context reviewed |
+| nandīrāgassetaṃ | 26.8 | context reviewed |
+| nati | 6.1, 11.1 | context reviewed |
+| nekkhammavitakkañce | 11.2 | context reviewed |
+| nevattabyābādhāya | 8.4, 9-10.5 | context reviewed |
+| nibbānasaṃvattaniko | 8.4, 9-10.5 | context reviewed |
+| nāsitā | 26.13 | context reviewed |
+| okacaraṃ | 25.4, 25.7 | context reviewed |
+| okacaro | 26.13 | context reviewed |
+| okacaroti | 26.8 | context reviewed |
+| okacārikaṃ | 25.4, 25.7 | context reviewed |
+| okacārikā | 26.13 | context reviewed |
+| okacārikāti | 26.9 | context reviewed |
+| pahāsi | 6.2, 6.4, 11.2, 11.4 | context reviewed |
+| pajahameva | 3.9, 4-5.10 | morphology open |
+| pallalanti | 26.3 | context reviewed |
+| pallalaṃ | 25.1 | context reviewed |
+| parabyābādhāya | 3.6, 4-5.7, 8.4, 9-10.5 | context reviewed |
+| parabyābādhāyapi | 3.4, 4-5.5 | context reviewed |
+| pavane | 25.1 | context reviewed |
+| paññānirodhiko | 3.4, 3.8, 4-5.5, 4-5.9 | context reviewed |
+| paññāvuddhiko | 8.4, 9-10.5 | context reviewed |
+| paṭikoṭeyya | 7.2 | context reviewed |
+| paṭisaṃvedesiṃ | 16.1 | context reviewed |
+| pe | 4-5.1, 6.3, 9-10.1, 11.3, 18.2, 20.2 | context reviewed |
+| pidaheyya | 25.4, 25.7 | context reviewed |
+| pītigamanīyo | 25.4, 25.7, 26.13 | context reviewed |
+| pītigamanīyoti | 26.11 | context reviewed |
+| rattindivañcepi | 8.7, 9-10.8 | context reviewed |
+| rattiñcepi | 8.5, 9-10.6 | context reviewed |
+| sabbasassesu | 12.1 | context reviewed |
+| sammāvācāya | 26.12 | context reviewed |
+| samādahāmi | 8.11, 9-10.12 | context reviewed |
+| samādhimhāti | 8.10, 9-10.11 | context reviewed |
+| sannirundheyya | 7.2 | context reviewed |
+| sannisādemi | 8.11, 9-10.12 | context reviewed |
+| sannivāreyya | 7.2 | context reviewed |
+| satikaraṇīyameva | 12.1, 12.3 | context reviewed |
+| sattānametaṃ | 26.4 | context reviewed |
+| sovatthiko | 25.4, 25.7, 26.11, 26.13 | context reviewed |
+| tathāgatassetaṃ | 26.10 | context reviewed |
+| tipi | 3.5, 3.6, 3.7, 3.8, 4-5.6, 4-5.7, 4-5.8, 4-5.9 | context reviewed |
+| ubhayabyābādhāya | 3.7, 4-5.8, 8.4, 9-10.5 | context reviewed |
+| ubhayabyābādhāyapi | 3.4, 4-5.5 | context reviewed |
+| vighātapakkhiko | 3.4, 3.8, 4-5.5, 4-5.9 | context reviewed |
+| vihareyyan | 2.2 | context reviewed |
+| vihiṃsāvitakkañce | 6.4 | context reviewed |
+| vihiṃsāvitakkāya | 6.4 | context reviewed |
+| vimuttamiti | 23.2 | context reviewed |
+| vinodameva | 3.9, 4-5.10 | morphology open |
+| vodānapakkhaṃ | 7.5 | context reviewed |
+| yogakkhemakāmo | 25.6 | context reviewed |
+| yogakkhemakāmoti | 26.10 | context reviewed |
+| yvāssa | 25.4, 25.7 | morphology open |
+| ārā | 8.10, 9-10.11 | context reviewed |
+| ūhaneyya | 25.7 | context reviewed |
+| ūhate | 8.10, 9-10.11 | context reviewed |
+| ūhato | 26.13 | context reviewed |
+| ūhaññeyya | 8.9, 9-10.10 | context reviewed |
+| ūhaññī | 8.13, 9-10.14 | context reviewed |
+| ṭhapeyya | 25.4 | context reviewed |
