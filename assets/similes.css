@@ -21,3 +21,18 @@
 #simile-list[data-view=grid] .simile-index-ref{display:none}
 @container(max-width:600px){#simile-list[data-view=grid]{grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem .75rem}}
 @container(max-width:245px){#simile-list[data-view=grid]{grid-template-columns:minmax(0,1fr)}}
+
+/* A long list of parallels must also fit a narrow desktop reading column. */
+#simile-list:not([data-view="grid"]) .simile-row {
+  flex-wrap: wrap;
+  row-gap: .1rem;
+}
+#simile-list .simile-index-ref {
+  min-width: 0;
+  max-width: 100%;
+  white-space: normal;
+  text-wrap: pretty;
+}
+@container (max-width: 600px) {
+  #simile-list .simile-index-ref { text-align: left; }
+}
