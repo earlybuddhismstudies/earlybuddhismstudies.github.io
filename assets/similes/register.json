@@ -2,7 +2,7 @@
   "schema": 1,
   "updated": "2026-12-20",
   "coverage": {
-    "phase": "MN 13–16 selected explanatory imagery and parallel checking; previous MN context audit remains pending; related mirror applications in AN 10.51–54",
+    "phase": "MN 13–16 selected explanatory imagery and parallel checking; previous MN context audit remains pending; related mirror applications in AN 10.51–54; MN 17–19 selected instructional comparisons",
     "corpus_scan": "Pāli MN automated marker screening succeeded; manual contextual review pending",
     "scope": [
       "DN",
@@ -18,7 +18,7 @@
       "early Tibetan",
       "other independently assessed early witnesses"
     ],
-    "limitations": "Selected passages in MN 3, 5–12, 20, 22, 25, 39, 119, DN 22, AN 5.28, MĀ 87, 91, 93, 98, 103, 178, EĀ 12.1, 27.2 and Sanskrit SF 172. No exhaustive discourse or corpus inventory claimed. Most occurrences remain excerpt-checked. Added destination, austerity and archer imagery in MN 12, T 757, MN 36 and MN 85. T 757 is included as a comparative witness, with recensional differences and dating not established. Illustrations for all selected motifs in these batches are registered. New selected passages in MN 13, 15, 16, 53, 129; MĀ 89, 99, 100, 206; EĀ 21.9, 51.4; T 50, 53, 55; SN 22.101, AN 7.71 and SĀ 263. MN 14 reviewed for pedagogical comparison at passage level; its mountain-shadow parallels are registered separately. Further parallel and source-context work remains. AN 10.51–54 mirror passages checked; no separate discourse-parallel audit claimed.",
+    "limitations": "Selected passages in MN 3, 5–12, 20, 22, 25, 39, 119, DN 22, AN 5.28, MĀ 87, 91, 93, 98, 103, 178, EĀ 12.1, 27.2 and Sanskrit SF 172. No exhaustive discourse or corpus inventory claimed. Most occurrences remain excerpt-checked. Added destination, austerity and archer imagery in MN 12, T 757, MN 36 and MN 85. T 757 is included as a comparative witness, with recensional differences and dating not established. Illustrations for all selected motifs in these batches are registered. New selected passages in MN 13, 15, 16, 53, 129; MĀ 89, 99, 100, 206; EĀ 21.9, 51.4; T 50, 53, 55; SN 22.101, AN 7.71 and SĀ 263. MN 14 reviewed for pedagogical comparison at passage level; its mountain-shadow parallels are registered separately. Further parallel and source-context work remains. AN 10.51–54 mirror passages checked; no separate discourse-parallel audit claimed. MN 17 screened in Pāli for distinct worked comparisons, MN 18–19 and MĀ 115, EĀ 40.10, MĀ 102 selected passages recorded; MN 20 remaining comparisons pending. No exhaustive collation claimed.",
     "run": "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/50654759748",
     "selection": "Reader collection prioritizes teaching parables and self-contained worked explanatory examples. Brief descriptions, figurative titles, lexical metaphors and subsidiary images are retained in the research archive only. Classification is editorial, distinct from textual review."
   },
@@ -4934,6 +4934,364 @@
         "type": "parable",
         "reason": "A developed illustrative situation with explicit application to spiritual training."
       },
+      "references": []
+    },
+    {
+      "id": "honey-ball",
+      "title": "The honey-ball",
+      "aliases": [
+        "honey",
+        "sweetness",
+        "taste",
+        "madhupiṇḍika",
+        "蜜丸",
+        "甘露"
+      ],
+      "topics": [
+        "Discernment",
+        "Study & understanding"
+      ],
+      "summary": "The sweetness of a honey-ball illustrates the satisfaction and confidence gained by investigating a discourse.",
+      "retelling": "A weary and hungry traveler finds a honey-ball. No matter which part is tasted, it tastes sweet. Ānanda compares this to a discerning practitioner examining the discourse from any angle and finding satisfaction and confidence.",
+      "meaning": "MN 18 begins with Daṇḍapāṇi’s question and the Buddha’s brief teaching about non-contention, then records Mahākaccāna’s explanation of the development of conflict from sense experience. The Buddha endorses that explanation. Ānanda’s closing comparison praises investigating this particular discourse with discernment; it is not a claim that every pleasant experience is liberating.",
+      "comparison": "MĀ 115 has the Buddha himself speak the honey-ball comparison, explicitly applying the taste to contemplating each sense faculty. EĀ 40.10 attributes the image to Ānanda but describes a traveler finding nectar (甘露) and an audience never tiring of hearing the teaching. This is a related edible-sweetness image rather than identical wording.",
+      "practice": "Editorial reflection: examine the discourse carefully from more than one aspect, rather than judging it by its title or an isolated passage.",
+      "related": [
+        "/similes/heartwood-and-branches.html",
+        "/similes/water-snake.html",
+        "/similes/mirror-and-self-review.html"
+      ],
+      "kind": "Simile",
+      "selection": {
+        "status": "included",
+        "type": "worked-example",
+        "reason": "A self-contained source-attested instructional comparison with explicit application."
+      },
+      "occurrences": [
+        {
+          "id": "honey-ball-mn18-1",
+          "uid": "mn18",
+          "label": "MN 18 · Madhupiṇḍikasutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Closing comparison",
+          "url": "https://suttacentral.net/mn18",
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN18.html",
+          "status": "excerpt-checked",
+          "speaker": "Ānanda",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked; full original-language collation pending.",
+          "variant": "Honey-ball found by a hungry, thirsty person; discernment brings satisfaction and confidence."
+        },
+        {
+          "id": "honey-ball-ma115-1",
+          "uid": "ma115",
+          "label": "MĀ 115 · 蜜丸喻經",
+          "language": "lzh",
+          "edition": "Taishō T 26",
+          "locator": "Closing comparison",
+          "url": "https://suttacentral.net/ma115",
+          "reading": "https://canon.pragmaticdharma.org/t/ma115",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": "忽得蜜丸，隨彼所食而得其味",
+          "translation": "Suddenly finding a honey-ball, tasting its flavor wherever one eats.",
+          "credit": "EBS rendering of a short checked source excerpt; full passage collation pending.",
+          "variant": "Honey-ball found in a forest; taste compared explicitly with investigating the six sense faculties."
+        },
+        {
+          "id": "honey-ball-ea40-10-1",
+          "uid": "ea40.10",
+          "label": "EĀ 40.10",
+          "language": "lzh",
+          "edition": "Taishō T 125",
+          "locator": "Closing comparison",
+          "url": "https://suttacentral.net/ea40.10",
+          "reading": "https://canon.pragmaticdharma.org/t/ea40.10",
+          "status": "excerpt-checked",
+          "speaker": "Ānanda",
+          "role": "affirmed teaching",
+          "original": "猶如有人行路而遇甘露",
+          "translation": "Like someone traveling on a road who encounters nectar.",
+          "credit": "EBS rendering of a short checked source excerpt; full passage collation pending.",
+          "variant": "Traveler encounters nectar; hearing the discourse is never tiresome."
+        }
+      ],
+      "parallelLeads": [],
+      "references": []
+    },
+    {
+      "id": "heartwood-and-branches",
+      "title": "The heartwood and the branches",
+      "aliases": [
+        "heartwood",
+        "tree",
+        "root",
+        "trunk",
+        "branches",
+        "leaves",
+        "sāra",
+        "求實"
+      ],
+      "topics": [
+        "Study & understanding",
+        "Discernment"
+      ],
+      "summary": "Seeking heartwood among leaves and branches illustrates passing over the primary source of instruction.",
+      "retelling": "Someone looking for a tree’s heartwood overlooks its trunk and roots and searches among the leaves and branches. Mahākaccāna compares the monks who ask him to explain the Buddha’s brief discourse, after they have overlooked the opportunity to ask the Buddha himself.",
+      "meaning": "In MN 18, Mahākaccāna first reminds his companions that the Buddha is the primary teacher. They acknowledge this but request help. He then explains the teaching and invites them to check it with the Buddha, who approves his explanation. The image therefore emphasizes appropriate authority and verification, not rejection of all instruction from disciples.",
+      "comparison": "MĀ 115 gives the wood-seeker an axe and a tree with roots, stem, joints, branches, leaves, flowers and fruit. EĀ 40.10 describes a person cutting a tree, taking its branches and leaves and departing: Mahākaccāna explicitly contrasts seeking the real from the branches with asking the Tathāgata. All three are framed by the disciple’s subsequent explanation and the Buddha’s confirmation.",
+      "practice": "Editorial reflection: trace a teaching to its source, seek clarification from knowledgeable teachers, and distinguish an explanation from the source it explains.",
+      "related": [
+        "/similes/honey-ball.html",
+        "/similes/water-snake.html",
+        "/similes/heirs-of-dhamma.html"
+      ],
+      "kind": "Simile",
+      "selection": {
+        "status": "included",
+        "type": "worked-example",
+        "reason": "A self-contained source-attested instructional comparison with explicit application."
+      },
+      "occurrences": [
+        {
+          "id": "heartwood-and-branches-mn18-1",
+          "uid": "mn18",
+          "label": "MN 18 · Madhupiṇḍikasutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Mahākaccāna’s response to the monks",
+          "url": "https://suttacentral.net/mn18",
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN18.html",
+          "status": "excerpt-checked",
+          "speaker": "Mahākaccāna",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked; full original-language collation pending.",
+          "variant": "Seeker overlooks roots and trunk and searches for heartwood in branches and leaves."
+        },
+        {
+          "id": "heartwood-and-branches-ma115-1",
+          "uid": "ma115",
+          "label": "MĀ 115 · 蜜丸喻經",
+          "language": "lzh",
+          "edition": "Taishō T 26",
+          "locator": "Mahākaccāna’s response to the monks",
+          "url": "https://suttacentral.net/ma115",
+          "reading": "https://canon.pragmaticdharma.org/t/ma115",
+          "status": "excerpt-checked",
+          "speaker": "Mahākaccāna",
+          "role": "affirmed teaching",
+          "original": "但觸枝、葉",
+          "translation": "Touches only the branches and leaves.",
+          "credit": "EBS rendering of a short checked source excerpt; full passage collation pending.",
+          "variant": "Seeker with an axe touches only branches and leaves."
+        },
+        {
+          "id": "heartwood-and-branches-ea40-10-1",
+          "uid": "ea40.10",
+          "label": "EĀ 40.10",
+          "language": "lzh",
+          "edition": "Taishō T 125",
+          "locator": "Mahākaccāna’s response to the monks",
+          "url": "https://suttacentral.net/ea40.10",
+          "reading": "https://canon.pragmaticdharma.org/t/ea40.10",
+          "status": "excerpt-checked",
+          "speaker": "Mahākaccāna",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked; full original-language collation pending.",
+          "variant": "Seeker cuts a tree and leaves with branches and leaves."
+        }
+      ],
+      "parallelLeads": [],
+      "references": []
+    },
+    {
+      "id": "cowherd-and-crops",
+      "title": "The cowherd and the crops",
+      "aliases": [
+        "cowherd",
+        "cows",
+        "harvest",
+        "crops",
+        "gopālaka",
+        "牧牛兒"
+      ],
+      "topics": [
+        "Mindfulness",
+        "Right effort",
+        "Renunciation",
+        "Purification",
+        "Jhāna & samādhi"
+      ],
+      "summary": "Before and after the harvest, a cowherd illustrates the different effort needed toward unskillful and skillful thoughts.",
+      "retelling": "While crops are standing, a cowherd has to steer the cattle away from them to prevent damage and punishment. After the harvest, the danger has passed. The cowherd can rest and simply keep track of the cattle. The Buddha compares the first situation to seeing danger in unskillful states and the second to remaining mindful of skillful states.",
+      "meaning": "The two comparisons occur in the Buddha’s account of dividing thoughts into sensuality, ill will and harm on the one hand, and renunciation, non-ill will and harmlessness on the other. The first requires active abandonment; the second does not carry the same moral danger. MN 19 also distinguishes the harmlessness of skillful thinking from bodily fatigue caused by prolonged thinking; the mind is subsequently steadied. The contrast is not a prescription for passivity in every practice.",
+      "comparison": "MN 19 places the first scene in the ripening season and the second after crops have been gathered. MĀ 102 sets the first near spring’s end, with limited pasture and cattle entering others’ fields, and the second after the autumn harvest, stressing that the cowherd no longer foresees punishment. MĀ 102 explicitly describes further Dhamma-oriented mindfulness following the wholesome thoughts. The two versions preserve both scenes; the seasonal details and wording differ.",
+      "practice": "Editorial reflection: recognize when restraint is needed and when wholesome qualities can be maintained with less intervention. The comparison does not imply abandoning discernment.",
+      "related": [
+        "/similes/mirror-and-self-review.html",
+        "/similes/peg-displaces-peg.html",
+        "/similes/deer-and-safe-path.html"
+      ],
+      "kind": "Simile",
+      "selection": {
+        "status": "included",
+        "type": "parable",
+        "reason": "A self-contained source-attested instructional comparison with explicit application."
+      },
+      "occurrences": [
+        {
+          "id": "cowherd-and-crops-mn19-1",
+          "uid": "mn19",
+          "label": "MN 19 · Dvedhāvitakkasutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "First cowherd comparison · standing crops",
+          "url": "https://suttacentral.net/mn19",
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN19.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked; full original-language collation pending.",
+          "variant": "Cowherd actively guards crops; danger in unskillful qualities."
+        },
+        {
+          "id": "cowherd-and-crops-mn19-2",
+          "uid": "mn19",
+          "label": "MN 19 · Dvedhāvitakkasutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Second cowherd comparison · after harvest",
+          "url": "https://suttacentral.net/mn19",
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN19.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked; full original-language collation pending.",
+          "variant": "Cowherd keeps the cows in mind while resting; mindfulness of wholesome qualities."
+        },
+        {
+          "id": "cowherd-and-crops-ma102-1",
+          "uid": "ma102",
+          "label": "MĀ 102 · 念經",
+          "language": "lzh",
+          "edition": "Taishō T 26",
+          "locator": "First cowherd comparison · limited pasture",
+          "url": "https://suttacentral.net/ma102",
+          "reading": "https://canon.pragmaticdharma.org/t/ma102",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked; full original-language collation pending.",
+          "variant": "Cattle enter others’ fields; the cowherd prevents damage and punishment."
+        },
+        {
+          "id": "cowherd-and-crops-ma102-2",
+          "uid": "ma102",
+          "label": "MĀ 102 · 念經",
+          "language": "lzh",
+          "edition": "Taishō T 26",
+          "locator": "Second cowherd comparison · after harvest",
+          "url": "https://suttacentral.net/ma102",
+          "reading": "https://canon.pragmaticdharma.org/t/ma102",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": "我牛在群中",
+          "translation": "My cattle are among the herd.",
+          "credit": "EBS rendering of a short checked source excerpt; full passage collation pending.",
+          "variant": "After harvest the cowherd remembers the cows are among the herd."
+        }
+      ],
+      "parallelLeads": [],
+      "references": []
+    },
+    {
+      "id": "deer-and-safe-path",
+      "title": "The deer and the safe path",
+      "aliases": [
+        "deer",
+        "herd",
+        "path",
+        "marsh",
+        "decoy",
+        "trap",
+        "Māra",
+        "群鹿",
+        "八正道"
+      ],
+      "topics": [
+        "Right view",
+        "Sensual pleasures",
+        "Renunciation",
+        "Liberation"
+      ],
+      "summary": "A harmful guide and a helpful guide for a herd of deer illustrate the wrong and noble eightfold paths.",
+      "retelling": "A herd of deer lives near a body of water in a wilderness. A person intent on harming them blocks their safe route and opens a dangerous path, enticing the deer into danger. Another person concerned for their welfare restores the safe path and closes the dangerous one, so the herd can thrive.",
+      "meaning": "MN 19 provides its own interpretation: the marsh represents sensual pleasures, the deer represent beings, the harmful person is Māra and the benevolent person the Tathāgata. The dangerous and safe paths are respectively the wrong and noble eightfold paths; the decoys represent passion-and-delight and ignorance. The discourse concludes with the teacher’s work completed and an exhortation to practice. This is distinct from the four herds and bait narrative in MN 25.",
+      "comparison": "MĀ 102 describes a spring, a pit and a guard instead of the two decoys. Its explicit interpretation identifies the deer as renunciants and brahmins, the pit as ignorance and guard as Māra’s followers. In addition to the wrong and right eightfold paths, it identifies the harmful and safe paths with the three unskillful and skillful thoughts respectively. The comparison preserves the same basic moral contrast while differing in specific mappings.",
+      "practice": "Editorial reflection: consider the direction of the path in terms of actual mental qualities and conduct, rather than the attractiveness of a sensory prospect. The discourse itself asks practitioners to follow the safe path and practice diligently.",
+      "related": [
+        "/similes/deer-and-bait.html",
+        "/similes/cowherd-and-crops.html",
+        "/similes/smooth-road-and-ford.html"
+      ],
+      "kind": "Simile",
+      "selection": {
+        "status": "included",
+        "type": "parable",
+        "reason": "A self-contained source-attested instructional comparison with explicit application."
+      },
+      "occurrences": [
+        {
+          "id": "deer-and-safe-path-mn19-1",
+          "uid": "mn19",
+          "label": "MN 19 · Dvedhāvitakkasutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Closing deer parable and explicit interpretation",
+          "url": "https://suttacentral.net/mn19",
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN19.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked; full original-language collation pending.",
+          "variant": "Marsh, two guides, safe and false paths, male and female decoys; explicit eightfold-path mapping."
+        },
+        {
+          "id": "deer-and-safe-path-ma102-1",
+          "uid": "ma102",
+          "label": "MĀ 102 · 念經",
+          "language": "lzh",
+          "edition": "Taishō T 26",
+          "locator": "Closing deer parable and explicit interpretation",
+          "url": "https://suttacentral.net/ma102",
+          "reading": "https://canon.pragmaticdharma.org/t/ma102",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": "開平正路，閉塞惡道",
+          "translation": "Open the straight and safe path, close the harmful path.",
+          "credit": "EBS rendering of a short checked source excerpt; full passage collation pending.",
+          "variant": "Spring, dangerous path, pit and guard; the paths also correspond to the contrasting three kinds of thoughts."
+        }
+      ],
+      "parallelLeads": [],
       "references": []
     }
   ]
