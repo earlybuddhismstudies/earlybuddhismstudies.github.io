@@ -19,6 +19,8 @@ jobs:
           git -C sc-data sparse-checkout set relationship
           git -C sc-data checkout -q --detach FETCH_HEAD
           python3 scripts/build-parallel-index.py sc-data parallel-index.json
+          python3 scripts/check_concept_quality.py
+          python3 scripts/check_concept_parallels.py
           python3 scripts/check_parallel_gaps.py
           python3 - <<'PY'
           import json,re,pathlib
@@ -37,5 +39,5 @@ jobs:
               if f.stem not in ['T01n0001','T01n0026','T02n0099','T02n0125']:continue
               for i,l in enumerate(f.read_text().splitlines()):
                   m=re.search(r'<lb n="([0-9]{4}[a-c][0-9]{2})" ed="T"',l)
-                  if m:print('NIVDATA coord',json.dumps([f.stem,m[1],i+1]))
+                  if m and (m[1].endswith('01') or '蓋' in l or '葢' in l or '善根' in l):print('NIVDATA coord',json.dumps([f.stem,m[1],i+1]))
           PY
