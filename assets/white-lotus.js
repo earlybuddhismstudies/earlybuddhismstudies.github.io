@@ -141,7 +141,7 @@ export function decorate(path,language){
  if(body.classList.contains('concept-article-page')){concept();return}
  if(language)body.classList.add('wl-hub');
  const rail=make('aside','wl-rail');rail.setAttribute('aria-label','Study resources');rail.setAttribute('data-no-pali-lookup','');
- const id=path.match(/^\/texts\/([a-z]+[0-9.]+)\.html$/)?.[1];
+ const id=path.match(/^\/texts\/([a-z0-9._-]+)\.html$/)?.[1];
  const hero=suttaArt.has(id)&&document.querySelector('main .ts-hero');
  if(hero){
   const illustration=artwork('suttas/'+id);

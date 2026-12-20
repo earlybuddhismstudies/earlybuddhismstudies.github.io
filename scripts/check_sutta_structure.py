@@ -1,6 +1,7 @@
 """Validate study pages using only the Python standard library."""
 from html.parser import HTMLParser
 from pathlib import Path
+import hashlib
 import re
 import sys
 
@@ -19,11 +20,14 @@ class Study(HTMLParser):
         self.mode = self.heading = None
         self.hidden = 0
         self.in_part = False
+        self.has_hero = False
         self.feed(path.read_text(encoding="utf-8"))
         self.close()
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
+        if "ts-hero" in a.get("class", "").split():
+            self.has_hero = True
         if tag == "section" and "study-part" in a.get("class", "").split():
             self.in_part = True
         if "id" in a:
@@ -60,6 +64,8 @@ class Study(HTMLParser):
             self.in_part = False
 
     def errors(self):
+        if not self.has_hero:
+            yield "Missing ts-hero for the study illustration"
         if [h[0] for h in self.headings] != ["h1"] + ["h2"] * 7:
             yield "Expected one h1 followed by seven h2 headings"
         if not self.headings or not self.headings[0][2].strip():
@@ -93,7 +99,34 @@ def main():
         if re.fullmatch(r"(?:mn|sn|an|dn|kn|ud|iti|snp|dhp)[0-9]+(?:[.-][0-9]+)*", path.stem) and path not in paths:
             errors.append(f"{path.name} missing from directory")
             paths.add(path)
+    shell = (ROOT / "assets/white-lotus.js").read_text(encoding="utf-8")
+    block = re.search(r"const\s+suttaArt\s*=\s*new Map\(\[(.*?)\]\)", shell, re.S)
+    if not block:
+        errors.append("Missing suttaArt map in assets/white-lotus.js")
+    descriptions = {}
+    for entry, alt in re.findall(
+        r"""\[\s*['"]([a-z0-9._-]+)['"]\s*,\s*['"](.*?)['"]\s*\]""",
+        block[1] if block else "",
+    ):
+        if entry in descriptions:
+            errors.append(f"{entry} — duplicate suttaArt entry")
+        descriptions[entry] = alt.strip()
+    seen_images = {}
     for path in sorted(paths):
+        if not descriptions.get(path.stem):
+            errors.append(f"{path.name} — add descriptive alt text to suttaArt in assets/white-lotus.js")
+        image = ROOT / "assets/lotus/suttas" / (path.stem + ".webp")
+        if not image.is_file():
+            errors.append(f"{path.name} — missing {image.relative_to(ROOT)}")
+        else:
+            data = image.read_bytes()
+            if (len(data) < 30 or data[:4] != b"RIFF" or data[8:12] != b"WEBP"
+                    or int.from_bytes(data[4:8], "little") + 8 != len(data)):
+                errors.append(f"{path.name} — invalid or truncated WebP illustration")
+            digest = hashlib.sha256(data).digest()
+            if digest in seen_images:
+                errors.append(f"{path.name} — same illustration as {seen_images[digest]}")
+            seen_images[digest] = path.name
         if not path.is_file():
             errors.append(f"{path.name} missing")
             continue
