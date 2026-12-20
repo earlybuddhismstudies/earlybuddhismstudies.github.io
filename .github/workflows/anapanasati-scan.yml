@@ -3,6 +3,8 @@ on:
   push:
     paths:
       - 'scripts/scan-anapanasati.py'
+      - 'scripts/corpus-engine.py'
+      - 'scripts/corpus-profiles/anapanasati.json'
       - '.github/workflows/anapanasati-scan.yml'
       - 'scripts/summarize-anapanasati.py'
   workflow_dispatch:
@@ -17,7 +19,9 @@ jobs:
         run: git clone --depth 1 https://github.com/suttacentral/bilara-data.git /tmp/bilara
       - name: Scan
         run: |
-          python3 scripts/scan-anapanasati.py /tmp/bilara > candidates.json
+          python3 scripts/scan-anapanasati.py /tmp/bilara > legacy.json
+          python3 scripts/corpus-engine.py /tmp/bilara scripts/corpus-profiles/anapanasati.json > candidates.json
+          python3 -c 'import json; a=json.load(open("legacy.json")); b=json.load(open("candidates.json")); assert all(a[k]==b[k] for k in ("commit","files_scanned","records")); print("Shared engine matches legacy scan exactly")'
           python3 -c 'import json; d=json.load(open("candidates.json")); print(d["commit"], d["files_scanned"], len(d["records"])); assert any(r["segment"]=="mn118:17.2" for r in d["records"]); assert any(r["segment"]=="iti85:3.2" for r in d["records"])'
       - name: Group candidates
         run: |
