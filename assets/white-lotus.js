@@ -243,6 +243,7 @@ const suttaArt = new Map([
  ['sn36.7', 'A woven bed, a water jar and a cup evoke the sick ward'],
  ['sn47.10', 'Two nuns in conversation'],
  ['an3.65', 'The Buddha speaks to the Kālāmas'],
+ ['an5.176', 'A bowl of rice, folded robes and a medicinal herb represent the householder’s gifts'],
  ['an5.57', 'A lotus bud, an open flower and a wilting bloom symbolize the changes of life'],
  ['an6.63', 'A butterfly approaches fragrant blossoms, a symbol of sensory attraction'],
  ['an9.41', 'A figure looks across a precipice, illustrating how renunciation can appear to Tapussa'],
