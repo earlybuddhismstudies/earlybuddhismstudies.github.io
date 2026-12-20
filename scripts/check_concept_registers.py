@@ -43,11 +43,13 @@ def sanna(expected, landing, register):
     rows = re.findall(r'<li><a href="https://suttacentral.net/([^/]+)/pli/ms#([^"]+)">([^ ]+) · (\d+) matching segments?', register)
     result = dict(landing=diff(expected, links), register=diff(expected, [r[2] for r in rows]),
                   counts={}, anchors={}, segments=expected)
+    result['heading_candidates'] = [r for refs in expected.values() for r in refs
+                                    if r.endswith(('.0', ':0'))]
     for uid, part, file, n in rows:
         refs = expected.get(file, [])
         if len(refs) != int(n):
             result['counts'][file] = [int(n), len(refs)]
-        if uid + ':' + part not in refs:
+        if uid + ':' + part not in refs or uid + ':' + part in result['heading_candidates']:
             result['anchors'][file] = uid + ':' + part
     return result
 
@@ -65,6 +67,39 @@ def breathing(expected, landing):
     return result
 
 
+def records(read, landing, breathing_page):
+    # Count stable editorial IDs, never merge articles by shared wording.
+    catalog = read('sanna/contents.html')
+    targets = re.findall(r'href="/study/sanna/([a-z]+)\.html#(SAN-R\d+)"', catalog)
+    actual = []
+    audit = {}
+    for part in ('dn', 'mn', 'sn', 'an', 'kn'):
+        ids = re.findall(r'<article id="(SAN-R\d+)"', read('sanna/' + part + '.html'))
+        actual.extend(ids)
+        audit[part] = diff(ids, [key for name, key in targets if name == part])
+        claimed = int(re.search(r'\b' + part.upper() + r' (\d+)\b', section_coverage(landing))[1])
+        if claimed != len(ids):
+            audit[part]['count'] = [claimed, len(ids)]
+    count = int(re.search(r'(\d+) existing research records', section_coverage(landing))[1])
+    formulations = re.findall(r'id="(ANA-F\d+)"', breathing_page)
+    expected = int(re.search(r'(\d+) provisional formulation posts', breathing_page)[1])
+    audit['articles'] = diff([f'SAN-R{i:03}' for i in range(1, count+1)], actual)
+    audit['contents'] = diff(actual, [key for _,key in targets])
+    audit['formulations'] = diff([f'ANA-F{i:03}' for i in range(1, expected+1)], formulations)
+    print('Record audit', len(actual), len(targets), len(formulations))
+    return audit
+
+
+def section_coverage(page):
+    return page.split('id="research-coverage">', 1)[1].split('</section>', 1)[0]
+
+
+def problems(san, ana, records):
+    checks = [san['landing'], san['register'], *records.values()]
+    return bool(any(any(check.values()) for check in checks) or san['counts'] or san['anchors']
+                or ana['missing'] or ana['duplicates'])
+
+
 def main():
     with sqlite3.connect(Path(sys.argv[1]).resolve().as_uri()+'?mode=ro', uri=True) as db:
         meta = dict(db.execute('SELECT * FROM metadata'))
@@ -72,15 +107,16 @@ def main():
     read = lambda p: (ROOT/'study'/p).read_text(encoding='utf-8')
     san = sanna(files, read('sanna/index.html'), read('sanna/occurrences.html'))
     ana = breathing(uids, read('anapanasati/index.html'))
-    report = dict(revision=os.getenv('GITHUB_SHA'), corpus=meta, sanna=san, anapanasati=ana,
+    record_checks = records(read, read('sanna/index.html'), read('anapanasati/index.html'))
+    report = dict(records=record_checks, revision=os.getenv('GITHUB_SHA'), corpus=meta, sanna=san, anapanasati=ana,
                   patterns=[SAN.pattern, SKIP.pattern, ANA.pattern],
                   scope='Candidate screen. Exclude 0.* headings. Saññā excludes Kp. No semantic completeness claim.')
     Path('concept-registers.json').write_text(json.dumps(report, indent=1, ensure_ascii=False)+'\n')
     print('Sanna audit', len(files), sum(map(len, files.values())), san['landing'], san['register'],
           'counts', len(san['counts']), 'anchors', len(san['anchors']))
     print('Breathing audit', len(uids), sum(map(len, uids.values())), ana['rows'], ana['missing'], ana['duplicates'])
-    if not files or not uids or san['landing']['duplicates'] or san['register']['duplicates'] or ana['duplicates']:
-        raise ValueError('Empty scan or repeated register keys')
+    if not files or not uids or problems(san, ana, record_checks):
+        raise ValueError('Register coverage, counts, anchor or duplicate error. Inspect concept-registers.json')
 
 
 if __name__ == '__main__':

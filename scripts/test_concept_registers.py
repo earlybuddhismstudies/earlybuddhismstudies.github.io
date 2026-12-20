@@ -1,6 +1,6 @@
 import sqlite3
 import unittest
-from check_concept_registers import scan, diff, sanna
+from check_concept_registers import scan, diff, sanna, problems
 
 
 class Registers(unittest.TestCase):
@@ -25,3 +25,17 @@ class Registers(unittest.TestCase):
                        '<li><a href="https://suttacentral.net/mn2/pli/ms#1.1">mn1 · 2 matching segments</a></li>')
         self.assertEqual(result['counts'], {'mn1':[2,1]})
         self.assertEqual(result['anchors'], {'mn1':'mn2:1.1'})
+
+    def test_partial_formula_is_allowed_but_missing_lexical_row_fails(self):
+        san = dict(register=diff(['a'], ['a']), landing=diff(['a'], ['a']), counts={}, anchors={})
+        ana = dict(missing=[], duplicates={}, other_rows=['mn10'])
+        self.assertFalse(problems(san, ana, {}))
+        self.assertTrue(problems(san, ana, {'dn':diff(['SAN-R001'], ['SAN-R002'])}))
+        ana['missing'] = ['mn118']
+        self.assertTrue(problems(san, ana, {}))
+
+    def test_heading_link(self):
+        result = sanna({'dn9':['dn9:6.0','dn9:6.4']}, '<section id="occurrence-register"></section>',
+                       '<li><a href="https://suttacentral.net/dn9/pli/ms#6.0">dn9 · 2 matching segments</a></li>')
+        self.assertEqual(result['heading_candidates'], ['dn9:6.0'])
+        self.assertEqual(result['anchors'], {'dn9':'dn9:6.0'})
