@@ -53,6 +53,9 @@ def divisions(raw, collection):
             continue
         m = direct[0]
         label = ''.join(m.itertext()).strip()
+        # T99 short endings are attested here only. Do not repair arbitrary reversals.
+        label = {('sa','0199b03','755-7'):'755-757',
+                 ('sa','0201b11','772-4'):'772-774'}.get((collection,positions[m],label),label)
         match = re.fullmatch(r'([0-9]+)(?:-([0-9]+))?(?:\s+.+)?',label)
         if not match or (collection == 'ea' and not chapters[m]):
             continue
@@ -93,6 +96,12 @@ def build(folder):
                 lookup.setdefault(uid,[]).append(row)
     if counts.keys() != SOURCES.keys():
         raise ValueError('Incomplete inventory')
+    for first, line in ((755,'0199b03'),(772,'0201b11')):
+        ids = ['sa'+str(n) for n in range(first,first+3)]
+        for uid in ids:
+            row, = lookup[uid]
+            if row['members'] != ids or row['start'] != line:
+                raise ValueError('Unexpected abbreviated range '+uid)
     print('CBETA divisions',counts,'ambiguous UIDs',sum(len(v)>1 for v in lookup.values()))
     return meta,counts,lookup
 
@@ -122,6 +131,8 @@ def main(folder,out,packets=None):
                  sources=meta['records'],counts=counts,status='candidate-locations-only',
                  locations={row['source_id']:row for rows in lookup.values() for row in rows},
                  by_uid={uid:[r['source_id'] for r in rows] for uid,rows in lookup.items()})
+    if len(index['locations']) != sum(c['indexed'] for c in counts.values()):
+        raise ValueError('Source ID collision')
     (out/'locations.json').write_text(json.dumps(index,sort_keys=True)+'\n')
     for name, required in PILOT.items():
         info = dict(source_commit=meta['commit'],repository=meta['repository'],
