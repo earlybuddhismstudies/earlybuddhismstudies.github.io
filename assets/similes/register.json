@@ -2,7 +2,7 @@
   "schema": 1,
   "updated": "2026-12-20",
   "coverage": {
-    "phase": "MN 1–10 selected motif and parallel expansion",
+    "phase": "MN 1–10 continuing parallel audit; selected MN 11–12 and linked motifs",
     "corpus_scan": "Pāli MN automated marker screening succeeded; manual contextual review pending",
     "scope": [
       "DN",
@@ -18,7 +18,7 @@
       "early Tibetan",
       "other independently assessed early witnesses"
     ],
-    "limitations": "Selected passages in MN 3, 5–10, 22 and 25, DN 22, MĀ 87, 91, 93, 98, 178 and Sanskrit SF 172. MN 1–10 has not yet been exhaustively audited, especially conventional metaphors and other early witnesses. New records are excerpt-checked.",
+    "limitations": "Selected passages in MN 3, 5–12, 20, 22, 25, 39, 119, DN 22, AN 5.28, MĀ 87, 91, 93, 98, 103, 178, EĀ 12.1, 27.2 and Sanskrit SF 172. No exhaustive discourse or corpus inventory claimed. Most occurrences remain excerpt-checked.",
     "run": "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/50654759748"
   },
   "motifs": [
@@ -704,7 +704,7 @@
       "summary": "A craftsperson recognizes the length of each turn, as a practitioner recognizes the breath.",
       "meaning": "The Buddha compares a skilled turner or apprentice recognizing a long or short turn with recognition of long and short breathing. The breathing passage also includes training in experiencing the whole body and calming bodily activity. The image directly illustrates discrimination of length, not a theory about a special breath technique.",
       "practice": "Read the comparison alongside the complete breathing instructions, without importing an unmentioned mechanical exercise.",
-      "comparison": "The listed discourse parallels are research leads; their use of this image is not yet independently reviewed. DN 22 independently checked at passage level and preserves the corresponding MN 10 image.",
+      "comparison": "The listed discourse parallels are research leads; their use of this image is not yet independently reviewed. DN 22 independently checked at passage level and preserves the corresponding MN 10 image. MĀ 98 and MN 119 preserve the breathing exercise without the turner comparison in the checked passages. EĀ 12.1 contains no corresponding breathing exercise in the checked body contemplation section.",
       "related": [],
       "occurrences": [
         {
@@ -742,18 +742,7 @@
           "variant": "Long and short turns."
         }
       ],
-      "parallelLeads": [
-        {
-          "uid": "ma98",
-          "url": "https://suttacentral.net/ma98",
-          "relation": "discourse parallel; image review pending"
-        },
-        {
-          "uid": "ea12.1",
-          "url": "https://suttacentral.net/ea12.1",
-          "relation": "discourse parallel; image review pending"
-        }
-      ],
+      "parallelLeads": [],
       "references": []
     },
     {
@@ -776,7 +765,7 @@
       "summary": "The body's parts are distinguished as one distinguishes different grains.",
       "meaning": "The Buddha compares examination of bodily constituents to recognition of the different grains in a container. MN 10 specifies a sack open at both ends; MĀ 98 uses a vessel and different kinds of seeds.",
       "practice": "The image invites examination of the body by its constituent parts rather than as an undifferentiated whole.",
-      "comparison": "The image is attested in both MN 10 and MĀ 98. The Chinese witness uses a vessel of seeds rather than explicitly a double-ended sack. Lists differ; the shared instructional comparison is clear in the checked passages. Full independent collation is pending. DN 22 independently checked at passage level and preserves the corresponding MN 10 image.",
+      "comparison": "The image is attested in both MN 10 and MĀ 98. The Chinese witness uses a vessel of seeds rather than explicitly a double-ended sack. Lists differ; the shared instructional comparison is clear in the checked passages. Full independent collation is pending. DN 22 independently checked at passage level and preserves the corresponding MN 10 image. MN 119 preserves the same image within mindfulness directed to the body. EĀ 12.1 enumerates body parts without the vessel comparison.",
       "related": [],
       "occurrences": [
         {
@@ -829,15 +818,26 @@
           "translation": null,
           "credit": "Passage checked in linked text; original-language collation pending.",
           "variant": "Double-ended sack of grains."
-        }
-      ],
-      "parallelLeads": [
+        },
         {
-          "uid": "ea12.1",
-          "url": "https://suttacentral.net/ea12.1",
-          "relation": "discourse parallel; image review pending"
+          "id": "vessel-of-grains-mn119-1",
+          "uid": "mn119",
+          "label": "MN 119 · Kāyagatāsatisutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Body parts",
+          "url": "https://suttacentral.net/mn119",
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN119.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked in linked text; original-language collation pending.",
+          "variant": "Double-ended sack of grains."
         }
       ],
+      "parallelLeads": [],
       "references": []
     },
     {
@@ -859,7 +859,7 @@
       "summary": "The body can be examined in terms of its elements.",
       "meaning": "The Buddha compares analysis of the body into elements with a butcher dividing a cow. MN 10 enumerates four elements; MĀ 98 specifies six, including space and consciousness, and describes division into six portions.",
       "practice": "The comparison concerns recognizing constituents; it is not an instruction to harm animals.",
-      "comparison": "MN 10 and MĀ 98 both use the butcher image, but MN 10 lists four elements and MĀ 98 lists six. The latter explicitly relates six portions to six elements. This is a material passage-level variation, not proof of which version is earlier. Full discourse collation is pending. DN 22 independently checked at passage level and preserves the corresponding MN 10 image.",
+      "comparison": "MN 10 and MĀ 98 both use the butcher image, but MN 10 lists four elements and MĀ 98 lists six. The latter explicitly relates six portions to six elements. This is a material passage-level variation, not proof of which version is earlier. Full discourse collation is pending. DN 22 independently checked at passage level and preserves the corresponding MN 10 image. EĀ 12.1 also preserves the butcher image and four elements; its list of the parts includes legs, heart, joints and head. MN 119 preserves the same image within mindfulness directed to the body.",
       "related": [],
       "occurrences": [
         {
@@ -912,15 +912,43 @@
           "translation": null,
           "credit": "Passage checked in linked text; original-language collation pending.",
           "variant": "Butcher and four elements."
-        }
-      ],
-      "parallelLeads": [
+        },
         {
+          "id": "butcher-and-elements-ea12.1-1",
           "uid": "ea12.1",
+          "label": "EĀ 12.1 · 壹入道品",
+          "language": "lzh",
+          "edition": "Taishō T 125",
+          "locator": "Body contemplation, four elements",
           "url": "https://suttacentral.net/ea12.1",
-          "relation": "discourse parallel; image review pending"
+          "reading": "https://www.dhammatalks.net/suttacentral/sc2016/sc/lzh/ea12.1.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": "猶如巧能屠牛之士、若屠牛弟子",
+          "translation": "Like a skilled cattle butcher or a butcher’s apprentice.",
+          "credit": "EBS rendering of a short source-language excerpt; passage-level check.",
+          "variant": "A skilled butcher or apprentice identifies anatomical parts after dismembering a cow; four elements."
+        },
+        {
+          "id": "butcher-and-elements-mn119-1",
+          "uid": "mn119",
+          "label": "MN 119 · Kāyagatāsatisutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Four elements",
+          "url": "https://suttacentral.net/mn119",
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN119.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked in linked text; original-language collation pending.",
+          "variant": "Butcher at a crossroads and four elements."
         }
       ],
+      "parallelLeads": [],
       "references": []
     },
     {
@@ -1111,7 +1139,7 @@
       "summary": "Movement through solid barriers is compared to movement through unobstructed space.",
       "meaning": "Movement through solid barriers is compared to movement through unobstructed space. In MN 6 the comparison is part of a hypothetical aspiration for psychic abilities; the Buddha frames the aspiration with ethical training, tranquility, jhāna, insight and seclusion. The passage is textual evidence of the image, not independent evidence that the ability is physically possible.",
       "practice": "Read the image in its instructional context rather than treating it as a technique or a promise.",
-      "comparison": "MĀ 105 mentions psychic powers in abbreviated form (如意足) but does not state this image. It is not counted as a motif occurrence.",
+      "comparison": "MĀ 105 mentions psychic powers in abbreviated form (如意足) but does not state this image. It is not counted as a motif occurrence. MN 12 repeats the comparison in a statement about powers ascribed to the Buddha, rather than the aspiration formulation in MN 6.",
       "related": [],
       "occurrences": [
         {
@@ -1130,6 +1158,23 @@
           "translation": "as if through space",
           "credit": "EBS rendering of a short source-language excerpt; passage-level check.",
           "variant": "Movement through solid barriers is compared to movement through unobstructed space."
+        },
+        {
+          "id": "unobstructed-space-mn12-1",
+          "uid": "mn12",
+          "label": "MN 12 · Mahāsīhanādasutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Reply to Sunakkhatta's criticism, psychic powers",
+          "url": "https://suttacentral.net/mn12",
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN12.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked in linked text; original-language collation pending.",
+          "variant": "Going through solid barriers as through space."
         }
       ],
       "parallelLeads": [
@@ -1156,7 +1201,7 @@
       "summary": "Entering and emerging from earth is compared to immersion in water.",
       "meaning": "Entering and emerging from earth is compared to immersion in water. In MN 6 the comparison is part of a hypothetical aspiration for psychic abilities; the Buddha frames the aspiration with ethical training, tranquility, jhāna, insight and seclusion. The passage is textual evidence of the image, not independent evidence that the ability is physically possible.",
       "practice": "Read the image in its instructional context rather than treating it as a technique or a promise.",
-      "comparison": "MĀ 105 mentions psychic powers in abbreviated form (如意足) but does not state this image. It is not counted as a motif occurrence.",
+      "comparison": "MĀ 105 mentions psychic powers in abbreviated form (如意足) but does not state this image. It is not counted as a motif occurrence. MN 12 repeats the comparison in a statement about powers ascribed to the Buddha, rather than the aspiration formulation in MN 6.",
       "related": [],
       "occurrences": [
         {
@@ -1175,6 +1220,23 @@
           "translation": "as if in water",
           "credit": "EBS rendering of a short source-language excerpt; passage-level check.",
           "variant": "Entering and emerging from earth is compared to immersion in water."
+        },
+        {
+          "id": "earth-as-water-mn12-1",
+          "uid": "mn12",
+          "label": "MN 12 · Mahāsīhanādasutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Reply to Sunakkhatta's criticism, psychic powers",
+          "url": "https://suttacentral.net/mn12",
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN12.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked in linked text; original-language collation pending.",
+          "variant": "Entering earth as water."
         }
       ],
       "parallelLeads": [
@@ -1201,7 +1263,7 @@
       "summary": "Movement on water is compared to walking on solid ground.",
       "meaning": "Movement on water is compared to walking on solid ground. In MN 6 the comparison is part of a hypothetical aspiration for psychic abilities; the Buddha frames the aspiration with ethical training, tranquility, jhāna, insight and seclusion. The passage is textual evidence of the image, not independent evidence that the ability is physically possible.",
       "practice": "Read the image in its instructional context rather than treating it as a technique or a promise.",
-      "comparison": "MĀ 105 mentions psychic powers in abbreviated form (如意足) but does not state this image. It is not counted as a motif occurrence.",
+      "comparison": "MĀ 105 mentions psychic powers in abbreviated form (如意足) but does not state this image. It is not counted as a motif occurrence. MN 12 repeats the comparison in a statement about powers ascribed to the Buddha, rather than the aspiration formulation in MN 6.",
       "related": [],
       "occurrences": [
         {
@@ -1220,6 +1282,23 @@
           "translation": "as if on earth",
           "credit": "EBS rendering of a short source-language excerpt; passage-level check.",
           "variant": "Movement on water is compared to walking on solid ground."
+        },
+        {
+          "id": "water-as-earth-mn12-1",
+          "uid": "mn12",
+          "label": "MN 12 · Mahāsīhanādasutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Reply to Sunakkhatta's criticism, psychic powers",
+          "url": "https://suttacentral.net/mn12",
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN12.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked in linked text; original-language collation pending.",
+          "variant": "Walking on water as solid earth."
         }
       ],
       "parallelLeads": [
@@ -1246,7 +1325,7 @@
       "summary": "Flight through the air while seated is compared to a bird's flight.",
       "meaning": "Flight through the air while seated is compared to a bird's flight. In MN 6 the comparison is part of a hypothetical aspiration for psychic abilities; the Buddha frames the aspiration with ethical training, tranquility, jhāna, insight and seclusion. The passage is textual evidence of the image, not independent evidence that the ability is physically possible.",
       "practice": "Read the image in its instructional context rather than treating it as a technique or a promise.",
-      "comparison": "MĀ 105 mentions psychic powers in abbreviated form (如意足) but does not state this image. It is not counted as a motif occurrence.",
+      "comparison": "MĀ 105 mentions psychic powers in abbreviated form (如意足) but does not state this image. It is not counted as a motif occurrence. MN 12 repeats the comparison in a statement about powers ascribed to the Buddha, rather than the aspiration formulation in MN 6.",
       "related": [],
       "occurrences": [
         {
@@ -1265,6 +1344,23 @@
           "translation": "like a winged bird",
           "credit": "EBS rendering of a short source-language excerpt; passage-level check.",
           "variant": "Flight through the air while seated is compared to a bird's flight."
+        },
+        {
+          "id": "flight-like-a-bird-mn12-1",
+          "uid": "mn12",
+          "label": "MN 12 · Mahāsīhanādasutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Reply to Sunakkhatta's criticism, psychic powers",
+          "url": "https://suttacentral.net/mn12",
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN12.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked in linked text; original-language collation pending.",
+          "variant": "Flight like a bird."
         }
       ],
       "parallelLeads": [
@@ -1437,7 +1533,7 @@
       "summary": "The living body is understood to share the fate of bodily remains.",
       "meaning": "MN 10 and DN 22 present a series of nine comparisons, from recent death to decay into dust, repeatedly applying the same fate to this body. MĀ 98 uses a related five-unit series, including disposal by burning or burial. The shared point is the body's nature and unavoidable mortality.",
       "practice": "The text directs recognition of the body's mortality rather than merely observing another person's remains.",
-      "comparison": "Record one continuous series per witness, with the number and order of cases visible in its variant; the nested shell-colour comparison has a separate motif. This editorial grouping avoids treating nine states as nine unrelated similes.",
+      "comparison": "Record one continuous series per witness, with the number and order of cases visible in its variant; the nested shell-colour comparison has a separate motif. This editorial grouping avoids treating nine states as nine unrelated similes. EĀ 12.1 likewise applies the condition of remains to oneself; its division of the series is distinct. MN 119 preserves the same image within mindfulness directed to the body.",
       "related": [],
       "occurrences": [
         {
@@ -1490,20 +1586,43 @@
           "translation": "This body of mine is also like this, shares this nature, and in the end cannot escape it.",
           "credit": "EBS rendering of a short source-language excerpt; passage-level check.",
           "variant": "Five units: dead body with multiple fates; partly eaten remains; skeleton without flesh or blood; scattered bones; colours and disintegration."
-        }
-      ],
-      "parallelLeads": [
-        {
-          "uid": "ea12.1",
-          "url": "https://suttacentral.net/ea12.1",
-          "relation": "discourse parallel or related witness; image review pending"
         },
         {
+          "id": "charnel-ground-body-ea12.1-1",
+          "uid": "ea12.1",
+          "label": "EĀ 12.1 · 壹入道品",
+          "language": "lzh",
+          "edition": "Taishō T 125",
+          "locator": "Body contemplation, contiguous charnel series",
+          "url": "https://suttacentral.net/ea12.1",
+          "reading": "https://www.dhammatalks.net/suttacentral/sc2016/sc/lzh/ea12.1.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": "復自觀身與彼無異，吾身不免此患。",
+          "translation": "Again one examines one's own body as no different from that one: my body cannot escape this plight.",
+          "credit": "EBS rendering of a short source-language excerpt; passage-level check.",
+          "variant": "Recent death, consumption by animals, partial remains, blood-stained bones, sinews, scattered bones, white and discoloured remains, ash/earth."
+        },
+        {
+          "id": "charnel-ground-body-mn119-1",
           "uid": "mn119",
+          "label": "MN 119 · Kāyagatāsatisutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Charnel-ground sequence",
           "url": "https://suttacentral.net/mn119",
-          "relation": "discourse parallel or related witness; image review pending"
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN119.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked in linked text; original-language collation pending.",
+          "variant": "Same ninefold series applied to the living body."
         }
       ],
+      "parallelLeads": [],
       "references": []
     },
     {
@@ -1525,7 +1644,7 @@
       "summary": "White bones are compared with the colour of shells.",
       "meaning": "This is a nested visual comparison within the charnel-ground series, not an independent training instruction. It specifies the appearance of remains to which the practitioner compares the fate of the living body.",
       "practice": "Read the colour comparison in its setting of mortality contemplation.",
-      "comparison": "MN 10 and DN 22 use the shell image; MĀ 98 also preserves it and adds pigeon-like blue and blood-like red colours.",
+      "comparison": "MN 10 and DN 22 use the shell image; MĀ 98 also preserves it and adds pigeon-like blue and blood-like red colours. EĀ 12.1 also compares white remains to the colour of white shell. MN 119 preserves the same image within mindfulness directed to the body.",
       "related": [],
       "occurrences": [
         {
@@ -1578,20 +1697,43 @@
           "translation": "Bones white like shells.",
           "credit": "EBS rendering of a short source-language excerpt; passage-level check.",
           "variant": "White like shells alongside two other colours."
-        }
-      ],
-      "parallelLeads": [
-        {
-          "uid": "ea12.1",
-          "url": "https://suttacentral.net/ea12.1",
-          "relation": "discourse parallel or related witness; image review pending"
         },
         {
+          "id": "bones-white-as-shells-ea12.1-1",
+          "uid": "ea12.1",
+          "label": "EĀ 12.1 · 壹入道品",
+          "language": "lzh",
+          "edition": "Taishō T 125",
+          "locator": "Body contemplation, white remains",
+          "url": "https://suttacentral.net/ea12.1",
+          "reading": "https://www.dhammatalks.net/suttacentral/sc2016/sc/lzh/ea12.1.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": "觀死屍白色、白珂色。",
+          "translation": "Contemplates the white remains, of the colour of white shell.",
+          "credit": "EBS rendering of a short source-language excerpt; passage-level check.",
+          "variant": "White, the colour of white shell (白珂)."
+        },
+        {
+          "id": "bones-white-as-shells-mn119-1",
           "uid": "mn119",
+          "label": "MN 119 · Kāyagatāsatisutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Charnel-ground series",
           "url": "https://suttacentral.net/mn119",
-          "relation": "discourse parallel or related witness; image review pending"
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN119.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked in linked text; original-language collation pending.",
+          "variant": "White bones compared to shells."
         }
       ],
+      "parallelLeads": [],
       "references": []
     },
     {
@@ -1674,6 +1816,1038 @@
         }
       ],
       "parallelLeads": [],
+      "references": []
+    },
+    {
+      "id": "bamboo-and-reeds",
+      "title": "The bamboo grove and reeds",
+      "kind": "Simile",
+      "aliases": [
+        "bamboo",
+        "reeds",
+        "body",
+        "openings",
+        "竹",
+        "葦"
+      ],
+      "topics": [
+        "Mindfulness",
+        "Body contemplation"
+      ],
+      "summary": "The body's openings and secretions are compared with a bamboo grove or reed thicket.",
+      "meaning": "EĀ 12.1 instructs the practitioner to observe bodily openings from which impure substances flow, with the comparison to a bamboo grove or reeds. The text does not spell out a correspondence for each plant feature.",
+      "practice": "Distinguish the comparison's explicit application from conjectures about its precise physical mapping.",
+      "comparison": "This particular image is present in EĀ 12.1, not in the corresponding body-parts passage of MN 10 or MĀ 98.",
+      "related": [],
+      "occurrences": [
+        {
+          "id": "bamboo-and-reeds-ea12.1-1",
+          "uid": "ea12.1",
+          "label": "EĀ 12.1 · 壹入道品",
+          "language": "lzh",
+          "edition": "Taishō T 125",
+          "locator": "Body contemplation, openings of the body",
+          "url": "https://suttacentral.net/ea12.1",
+          "reading": "https://www.dhammatalks.net/suttacentral/sc2016/sc/lzh/ea12.1.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": "猶如彼人觀竹園，若觀葦叢。",
+          "translation": "Just as a person looks at a bamboo grove or at a thicket of reeds.",
+          "credit": "EBS rendering of a short source-language excerpt; passage-level check.",
+          "variant": "Bamboo grove and reed thicket juxtaposed."
+        }
+      ],
+      "parallelLeads": [],
+      "references": []
+    },
+    {
+      "id": "remains-like-ash-and-earth",
+      "title": "Remains like ash and earth",
+      "kind": "Simile",
+      "aliases": [
+        "ash",
+        "earth",
+        "dust",
+        "bones",
+        "灰土"
+      ],
+      "topics": [
+        "Mindfulness",
+        "Impermanence",
+        "Body contemplation"
+      ],
+      "summary": "Decomposed remains are compared in colour to ash and earth.",
+      "meaning": "The final charnel passage in EĀ 12.1 describes remains with a colour indistinguishable from ash and earth and applies the body's impermanence and dispersal to oneself.",
+      "practice": "Read this nested description as part of the larger contemplation of bodily mortality.",
+      "comparison": "MN 10 and MĀ 98 describe decomposition into powder; EĀ 12.1 has this specific colour comparison. Do not equate every mention of dust with this simile.",
+      "related": [],
+      "occurrences": [
+        {
+          "id": "remains-like-ash-and-earth-ea12.1-1",
+          "uid": "ea12.1",
+          "label": "EĀ 12.1 · 壹入道品",
+          "language": "lzh",
+          "edition": "Taishō T 125",
+          "locator": "Final charnel-ground passage",
+          "url": "https://suttacentral.net/ea12.1",
+          "reading": "https://www.dhammatalks.net/suttacentral/sc2016/sc/lzh/ea12.1.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": "或與灰土同色不可分別。",
+          "translation": "Or of the same colour as ash and earth, indistinguishable.",
+          "credit": "EBS rendering of a short source-language excerpt; passage-level check.",
+          "variant": "Colour compared to ash and soil."
+        }
+      ],
+      "parallelLeads": [],
+      "references": []
+    },
+    {
+      "id": "bath-powder-first-jhana",
+      "title": "The moistened bath powder",
+      "kind": "Simile",
+      "aliases": [
+        "bath",
+        "powder",
+        "water",
+        "bathing",
+        "first",
+        "jhāna"
+      ],
+      "topics": [
+        "Jhāna & samādhi",
+        "Mindfulness",
+        "Body contemplation"
+      ],
+      "summary": "Joy and pleasure born of seclusion pervade the body as water permeates kneaded bath powder.",
+      "meaning": "Joy and pleasure born of seclusion pervade the body as water permeates kneaded bath powder. In MN 39 the image follows the abandonment of hindrances and the jhāna formula; MN 119 integrates the same image into mindfulness directed to the body; AN 5.28 identifies it as one development of five-factored noble right concentration. MĀ 98 gives the corresponding pervasion exercise under contemplation of the body, without the full Pāli jhāna formula.",
+      "practice": "The image illustrates the quality and extent of pervasion. It does not by itself establish a separate physical technique or settle the meaning of vitakka and vicāra.",
+      "comparison": "The Pāli versions include the detail that the saturated mass does not drip; MĀ 98 emphasizes complete pervasion without that explicit detail. MN 10 and DN 22 do not contain this jhāna image in their body contemplation sections.",
+      "related": [
+        "/similes/spring-fed-lake-second-jhana.html",
+        "/similes/submerged-lotuses-third-jhana.html",
+        "/similes/white-cloth-fourth-jhana.html"
+      ],
+      "occurrences": [
+        {
+          "id": "bath-powder-first-jhana-ma98-1",
+          "uid": "ma98",
+          "label": "MĀ 98 · 念處經",
+          "language": "lzh",
+          "edition": "Taishō T 26",
+          "locator": "First pervasion image in body contemplation",
+          "url": "https://suttacentral.net/ma98",
+          "reading": "https://www.audtip.org/agama/ma/ma098/index.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": "猶工浴人器盛澡豆，水和成摶",
+          "translation": "Like a bath attendant who mixes bathing powder in a vessel with water and kneads it into a mass.",
+          "credit": "EBS rendering of a short source-language excerpt; passage-level check.",
+          "variant": "The Pāli versions include the detail that the saturated mass does not drip; MĀ 98 emphasizes complete pervasion without that explicit detail."
+        },
+        {
+          "id": "bath-powder-first-jhana-mn39-1",
+          "uid": "mn39",
+          "label": "MN 39 · Mahāassapurasutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "First jhāna",
+          "url": "https://suttacentral.net/mn39",
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN39.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked in linked text; original-language collation pending.",
+          "variant": "Joy and pleasure born of seclusion pervade the body as water permeates kneaded bath powder."
+        },
+        {
+          "id": "bath-powder-first-jhana-mn119-1",
+          "uid": "mn119",
+          "label": "MN 119 · Kāyagatāsatisutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "First jhāna",
+          "url": "https://suttacentral.net/mn119",
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN119.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked in linked text; original-language collation pending.",
+          "variant": "Joy and pleasure born of seclusion pervade the body as water permeates kneaded bath powder."
+        },
+        {
+          "id": "bath-powder-first-jhana-an5.28-1",
+          "uid": "an5.28",
+          "label": "AN 5.28 · Samādhaṅgasutta",
+          "language": "pi",
+          "edition": "Pāli AN",
+          "locator": "First jhāna",
+          "url": "https://suttacentral.net/an5.28",
+          "reading": "https://www.dhammatalks.org/suttas/AN/AN5_28.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked in linked text; original-language collation pending.",
+          "variant": "Joy and pleasure born of seclusion pervade the body as water permeates kneaded bath powder."
+        }
+      ],
+      "parallelLeads": [
+        {
+          "uid": "dn2",
+          "url": "https://suttacentral.net/dn2",
+          "relation": "related witness; image review pending"
+        },
+        {
+          "uid": "mn77",
+          "url": "https://suttacentral.net/mn77",
+          "relation": "related witness; image review pending"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "spring-fed-lake-second-jhana",
+      "title": "The spring-fed lake",
+      "kind": "Simile",
+      "aliases": [
+        "spring",
+        "lake",
+        "water",
+        "second",
+        "jhāna"
+      ],
+      "topics": [
+        "Jhāna & samādhi",
+        "Mindfulness",
+        "Body contemplation"
+      ],
+      "summary": "Joy and pleasure born of concentration pervade the body like water welling up from within a spring-fed lake.",
+      "meaning": "Joy and pleasure born of concentration pervade the body like water welling up from within a spring-fed lake. In MN 39 the image follows the abandonment of hindrances and the jhāna formula; MN 119 integrates the same image into mindfulness directed to the body; AN 5.28 identifies it as one development of five-factored noble right concentration. MĀ 98 gives the corresponding pervasion exercise under contemplation of the body, without the full Pāli jhāna formula.",
+      "practice": "The image illustrates the quality and extent of pervasion. It does not by itself establish a separate physical technique or settle the meaning of vitakka and vicāra.",
+      "comparison": "MĀ 98 depicts a mountain spring overflowing and watering the mountain; Pāli versions depict a lake with an internal spring and mention rain. The common point is pervasive joy and pleasure born of concentration. MN 10 and DN 22 do not contain this jhāna image in their body contemplation sections.",
+      "related": [
+        "/similes/bath-powder-first-jhana.html",
+        "/similes/submerged-lotuses-third-jhana.html",
+        "/similes/white-cloth-fourth-jhana.html"
+      ],
+      "occurrences": [
+        {
+          "id": "spring-fed-lake-second-jhana-ma98-1",
+          "uid": "ma98",
+          "label": "MĀ 98 · 念處經",
+          "language": "lzh",
+          "edition": "Taishō T 26",
+          "locator": "Second pervasion image in body contemplation",
+          "url": "https://suttacentral.net/ma98",
+          "reading": "https://www.audtip.org/agama/ma/ma098/index.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": "即彼泉底，水自涌出",
+          "translation": "From the very bottom of the spring, water wells up on its own.",
+          "credit": "EBS rendering of a short source-language excerpt; passage-level check.",
+          "variant": "MĀ 98 depicts a mountain spring overflowing and watering the mountain; Pāli versions depict a lake with an internal spring and mention rain. The common point is pervasive joy and pleasure born of concentration."
+        },
+        {
+          "id": "spring-fed-lake-second-jhana-mn39-1",
+          "uid": "mn39",
+          "label": "MN 39 · Mahāassapurasutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Second jhāna",
+          "url": "https://suttacentral.net/mn39",
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN39.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked in linked text; original-language collation pending.",
+          "variant": "Joy and pleasure born of concentration pervade the body like water welling up from within a spring-fed lake."
+        },
+        {
+          "id": "spring-fed-lake-second-jhana-mn119-1",
+          "uid": "mn119",
+          "label": "MN 119 · Kāyagatāsatisutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Second jhāna",
+          "url": "https://suttacentral.net/mn119",
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN119.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked in linked text; original-language collation pending.",
+          "variant": "Joy and pleasure born of concentration pervade the body like water welling up from within a spring-fed lake."
+        },
+        {
+          "id": "spring-fed-lake-second-jhana-an5.28-1",
+          "uid": "an5.28",
+          "label": "AN 5.28 · Samādhaṅgasutta",
+          "language": "pi",
+          "edition": "Pāli AN",
+          "locator": "Second jhāna",
+          "url": "https://suttacentral.net/an5.28",
+          "reading": "https://www.dhammatalks.org/suttas/AN/AN5_28.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked in linked text; original-language collation pending.",
+          "variant": "Joy and pleasure born of concentration pervade the body like water welling up from within a spring-fed lake."
+        }
+      ],
+      "parallelLeads": [
+        {
+          "uid": "dn2",
+          "url": "https://suttacentral.net/dn2",
+          "relation": "related witness; image review pending"
+        },
+        {
+          "uid": "mn77",
+          "url": "https://suttacentral.net/mn77",
+          "relation": "related witness; image review pending"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "submerged-lotuses-third-jhana",
+      "title": "The submerged lotuses",
+      "kind": "Simile",
+      "aliases": [
+        "lotus",
+        "water",
+        "pond",
+        "third",
+        "jhāna"
+      ],
+      "topics": [
+        "Jhāna & samādhi",
+        "Mindfulness",
+        "Body contemplation"
+      ],
+      "summary": "Pleasure free from rapture pervades the body like water permeating submerged lotuses.",
+      "meaning": "Pleasure free from rapture pervades the body like water permeating submerged lotuses. In MN 39 the image follows the abandonment of hindrances and the jhāna formula; MN 119 integrates the same image into mindfulness directed to the body; AN 5.28 identifies it as one development of five-factored noble right concentration. MĀ 98 gives the corresponding pervasion exercise under contemplation of the body, without the full Pāli jhāna formula.",
+      "practice": "The image illustrates the quality and extent of pervasion. It does not by itself establish a separate physical technique or settle the meaning of vitakka and vicāra.",
+      "comparison": "MĀ 98 and Pāli versions share submerged lotuses and complete pervasion, with details of colours and plant parts varying. MN 10 and DN 22 do not contain this jhāna image in their body contemplation sections.",
+      "related": [
+        "/similes/bath-powder-first-jhana.html",
+        "/similes/spring-fed-lake-second-jhana.html",
+        "/similes/white-cloth-fourth-jhana.html"
+      ],
+      "occurrences": [
+        {
+          "id": "submerged-lotuses-third-jhana-ma98-1",
+          "uid": "ma98",
+          "label": "MĀ 98 · 念處經",
+          "language": "lzh",
+          "edition": "Taishō T 26",
+          "locator": "Third pervasion image in body contemplation",
+          "url": "https://suttacentral.net/ma98",
+          "reading": "https://www.audtip.org/agama/ma/ma098/index.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": "彼根莖華葉悉漬潤澤",
+          "translation": "Their roots, stems, flowers and leaves are all thoroughly moistened.",
+          "credit": "EBS rendering of a short source-language excerpt; passage-level check.",
+          "variant": "MĀ 98 and Pāli versions share submerged lotuses and complete pervasion, with details of colours and plant parts varying."
+        },
+        {
+          "id": "submerged-lotuses-third-jhana-mn39-1",
+          "uid": "mn39",
+          "label": "MN 39 · Mahāassapurasutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Third jhāna",
+          "url": "https://suttacentral.net/mn39",
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN39.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked in linked text; original-language collation pending.",
+          "variant": "Pleasure free from rapture pervades the body like water permeating submerged lotuses."
+        },
+        {
+          "id": "submerged-lotuses-third-jhana-mn119-1",
+          "uid": "mn119",
+          "label": "MN 119 · Kāyagatāsatisutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Third jhāna",
+          "url": "https://suttacentral.net/mn119",
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN119.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked in linked text; original-language collation pending.",
+          "variant": "Pleasure free from rapture pervades the body like water permeating submerged lotuses."
+        },
+        {
+          "id": "submerged-lotuses-third-jhana-an5.28-1",
+          "uid": "an5.28",
+          "label": "AN 5.28 · Samādhaṅgasutta",
+          "language": "pi",
+          "edition": "Pāli AN",
+          "locator": "Third jhāna",
+          "url": "https://suttacentral.net/an5.28",
+          "reading": "https://www.dhammatalks.org/suttas/AN/AN5_28.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked in linked text; original-language collation pending.",
+          "variant": "Pleasure free from rapture pervades the body like water permeating submerged lotuses."
+        }
+      ],
+      "parallelLeads": [
+        {
+          "uid": "dn2",
+          "url": "https://suttacentral.net/dn2",
+          "relation": "related witness; image review pending"
+        },
+        {
+          "uid": "mn77",
+          "url": "https://suttacentral.net/mn77",
+          "relation": "related witness; image review pending"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "white-cloth-fourth-jhana",
+      "title": "The covering cloth",
+      "kind": "Simile",
+      "aliases": [
+        "white",
+        "cloth",
+        "fourth",
+        "jhāna",
+        "purity"
+      ],
+      "topics": [
+        "Jhāna & samādhi",
+        "Mindfulness",
+        "Body contemplation"
+      ],
+      "summary": "Pure awareness pervades the body like a covering cloth.",
+      "meaning": "Pure awareness pervades the body like a covering cloth. In MN 39 the image follows the abandonment of hindrances and the jhāna formula; MN 119 integrates the same image into mindfulness directed to the body; AN 5.28 identifies it as one development of five-factored noble right concentration. MĀ 98 gives the corresponding pervasion exercise under contemplation of the body, without the full Pāli jhāna formula.",
+      "practice": "The image illustrates the quality and extent of pervasion. It does not by itself establish a separate physical technique or settle the meaning of vitakka and vicāra.",
+      "comparison": "Pāli versions specify white cloth and pure, bright awareness; MĀ 98 specifies a cloth seven or eight cubits long and purity of mind, without explicitly calling the cloth white. MN 10 and DN 22 do not contain this jhāna image in their body contemplation sections.",
+      "related": [
+        "/similes/bath-powder-first-jhana.html",
+        "/similes/spring-fed-lake-second-jhana.html",
+        "/similes/submerged-lotuses-third-jhana.html"
+      ],
+      "occurrences": [
+        {
+          "id": "white-cloth-fourth-jhana-ma98-1",
+          "uid": "ma98",
+          "label": "MĀ 98 · 念處經",
+          "language": "lzh",
+          "edition": "Taishō T 26",
+          "locator": "Fourth pervasion image in body contemplation",
+          "url": "https://suttacentral.net/ma98",
+          "reading": "https://www.audtip.org/agama/ma/ma098/index.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": "從頭至足，於其身體無處不覆",
+          "translation": "From head to foot, no part of the body is left uncovered.",
+          "credit": "EBS rendering of a short source-language excerpt; passage-level check.",
+          "variant": "Pāli versions specify white cloth and pure, bright awareness; MĀ 98 specifies a cloth seven or eight cubits long and purity of mind, without explicitly calling the cloth white."
+        },
+        {
+          "id": "white-cloth-fourth-jhana-mn39-1",
+          "uid": "mn39",
+          "label": "MN 39 · Mahāassapurasutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Fourth jhāna",
+          "url": "https://suttacentral.net/mn39",
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN39.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked in linked text; original-language collation pending.",
+          "variant": "Pure awareness pervades the body like a covering cloth."
+        },
+        {
+          "id": "white-cloth-fourth-jhana-mn119-1",
+          "uid": "mn119",
+          "label": "MN 119 · Kāyagatāsatisutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Fourth jhāna",
+          "url": "https://suttacentral.net/mn119",
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN119.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked in linked text; original-language collation pending.",
+          "variant": "Pure awareness pervades the body like a covering cloth."
+        },
+        {
+          "id": "white-cloth-fourth-jhana-an5.28-1",
+          "uid": "an5.28",
+          "label": "AN 5.28 · Samādhaṅgasutta",
+          "language": "pi",
+          "edition": "Pāli AN",
+          "locator": "Fourth jhāna",
+          "url": "https://suttacentral.net/an5.28",
+          "reading": "https://www.dhammatalks.org/suttas/AN/AN5_28.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked in linked text; original-language collation pending.",
+          "variant": "Pure awareness pervades the body like a covering cloth."
+        }
+      ],
+      "parallelLeads": [
+        {
+          "uid": "dn2",
+          "url": "https://suttacentral.net/dn2",
+          "relation": "related witness; image review pending"
+        },
+        {
+          "uid": "mn77",
+          "url": "https://suttacentral.net/mn77",
+          "relation": "related witness; image review pending"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "carpenter-straightens-wood",
+      "title": "The carpenter straightening wood",
+      "kind": "Simile",
+      "aliases": [
+        "carpenter",
+        "inked string",
+        "adze",
+        "wood"
+      ],
+      "topics": [
+        "Right effort",
+        "Purification",
+        "Mindfulness"
+      ],
+      "summary": "Unskillful thoughts are brought to an end by wholesome recollection, like wood made straight by a carpenter.",
+      "meaning": "MĀ 98 pairs recollection of wholesome qualities with the carpenter marking a straight line and removing irregularities. MN 20 uses a different carpenter image for directing attention to a skillful theme.",
+      "practice": "The text explicitly describes the abandonment of unskillful thoughts through skillful recollection, rather than suppression of all thought.",
+      "comparison": "MĀ 98 and MN 20 share the instructional function but not the image details; they are separate motifs linked as related.",
+      "related": [
+        "/similes/peg-displaces-peg.html"
+      ],
+      "occurrences": [
+        {
+          "id": "carpenter-straightens-wood-ma98-1",
+          "uid": "ma98",
+          "label": "MĀ 98 · 念處經",
+          "language": "lzh",
+          "edition": "Taishō T 26",
+          "locator": "Body contemplation, first thought-removal exercise",
+          "url": "https://suttacentral.net/ma98",
+          "reading": "https://www.audtip.org/agama/ma/ma098/index.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": "猶木工師、木工弟子，彼持墨繩，用拼於木，則以利斧斫治令直。",
+          "translation": "Like a carpenter or apprentice who marks wood with an inked cord, then cuts it straight with a sharp tool.",
+          "credit": "EBS rendering of a short source-language excerpt; passage-level check.",
+          "variant": "Inked cord marks wood before trimming."
+        }
+      ],
+      "parallelLeads": [],
+      "references": []
+    },
+    {
+      "id": "peg-displaces-peg",
+      "title": "The small peg driving out a large peg",
+      "kind": "Simile",
+      "aliases": [
+        "carpenter",
+        "peg",
+        "thought",
+        "vitakka"
+      ],
+      "topics": [
+        "Right effort",
+        "Purification"
+      ],
+      "summary": "A wholesome subject displaces unskillful thoughts as a small peg dislodges a large one.",
+      "meaning": "MN 20 identifies the first of five methods: turn attention to another subject connected with what is skillful when thoughts connected with desire, aversion or delusion arise. The image describes substitution.",
+      "practice": "The instruction is to replace unskillful thoughts with something skillful, not to eliminate all thinking.",
+      "comparison": "MĀ 98 uses a carpenter straightening wood for closely related instructions; record it separately because the operation and objects differ.",
+      "related": [
+        "/similes/carpenter-straightens-wood.html"
+      ],
+      "occurrences": [
+        {
+          "id": "peg-displaces-peg-mn20-1",
+          "uid": "mn20",
+          "label": "MN 20 · Vitakkasaṇṭhānasutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "First thought-removal method",
+          "url": "https://suttacentral.net/mn20",
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN20.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked in linked text; original-language collation pending.",
+          "variant": "Small peg displaces larger peg."
+        }
+      ],
+      "parallelLeads": [],
+      "references": []
+    },
+    {
+      "id": "strong-person-restrains-weaker",
+      "title": "The strong person restraining the weaker",
+      "kind": "Simile",
+      "aliases": [
+        "strong",
+        "weak",
+        "mind",
+        "thought",
+        "力士"
+      ],
+      "topics": [
+        "Right effort",
+        "Purification",
+        "Mindfulness"
+      ],
+      "summary": "Forceful restraint of unskillful thoughts is likened to a stronger person restraining a weaker one.",
+      "meaning": "MN 20 gives the image as the fifth method, after the preceding four methods prove insufficient. MĀ 98 includes a similar image in its body contemplation section alongside the wholesome recollection exercise. Both describe the mind acting upon the mind, not physical violence towards others.",
+      "practice": "The imagery represents the forcefulness of the textual method; note its position as a fallback in MN 20 rather than reading it as the sole or preferred method.",
+      "comparison": "MN 20 has one strong person; MĀ 98 depicts two strong men. The placement differs.",
+      "related": [],
+      "occurrences": [
+        {
+          "id": "strong-person-restrains-weaker-mn20-1",
+          "uid": "mn20",
+          "label": "MN 20 · Vitakkasaṇṭhānasutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Fifth thought-removal method",
+          "url": "https://suttacentral.net/mn20",
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN20.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked in linked text; original-language collation pending.",
+          "variant": "One strong person restrains a weaker one."
+        },
+        {
+          "id": "strong-person-restrains-weaker-ma98-1",
+          "uid": "ma98",
+          "label": "MĀ 98 · 念處經",
+          "language": "lzh",
+          "edition": "Taishō T 26",
+          "locator": "Body contemplation, second thought-removal exercise",
+          "url": "https://suttacentral.net/ma98",
+          "reading": "https://www.audtip.org/agama/ma/ma098/index.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": "猶二力士捉一羸人",
+          "translation": "Like two strong men seizing a weak man.",
+          "credit": "EBS rendering of a short source-language excerpt; passage-level check.",
+          "variant": "Two strong men seize a weak man."
+        }
+      ],
+      "parallelLeads": [],
+      "references": []
+    },
+    {
+      "id": "reviewing-another-person",
+      "title": "One person observing another",
+      "kind": "Simile",
+      "aliases": [
+        "reviewing",
+        "reflection",
+        "sitting",
+        "standing",
+        "lying",
+        "sign"
+      ],
+      "topics": [
+        "Jhāna & samādhi",
+        "Mindfulness",
+        "Discernment"
+      ],
+      "summary": "The reviewing theme is clearly held like a person observing another person.",
+      "meaning": "AN 5.28 describes a well-held theme of reflection penetrated through discernment; it compares one person reflecting on another in different postures. MĀ 98 describes retaining and recalling the reviewing sign within body contemplation.",
+      "practice": "Do not infer a particular visual object from the comparison; the texts establish attentive review and retention.",
+      "comparison": "AN 5.28 uses standing and sitting observers; MĀ 98 uses sitting and lying observers. Both preserve the same structural comparison.",
+      "related": [],
+      "occurrences": [
+        {
+          "id": "reviewing-another-person-ma98-1",
+          "uid": "ma98",
+          "label": "MĀ 98 · 念處經",
+          "language": "lzh",
+          "edition": "Taishō T 26",
+          "locator": "Body contemplation, reviewing sign",
+          "url": "https://suttacentral.net/ma98",
+          "reading": "https://www.audtip.org/agama/ma/ma098/index.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": "猶如有人，坐觀臥人，臥觀坐人。",
+          "translation": "Like someone sitting who observes a person lying down, or lying down who observes one sitting.",
+          "credit": "EBS rendering of a short source-language excerpt; passage-level check.",
+          "variant": "Sitting observing lying and lying observing sitting."
+        },
+        {
+          "id": "reviewing-another-person-an5.28-1",
+          "uid": "an5.28",
+          "label": "AN 5.28 · Samādhaṅgasutta",
+          "language": "pi",
+          "edition": "Pāli AN",
+          "locator": "Fifth development of noble right concentration",
+          "url": "https://suttacentral.net/an5.28",
+          "reading": "https://www.dhammatalks.org/suttas/AN/AN5_28.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked in linked text; original-language collation pending.",
+          "variant": "One person reflects on another, standing on sitting, sitting on lying."
+        }
+      ],
+      "parallelLeads": [],
+      "references": []
+    },
+    {
+      "id": "mind-uncovered-by-darkness",
+      "title": "A mind not covered by darkness",
+      "kind": "Metaphor",
+      "aliases": [
+        "light",
+        "darkness",
+        "perception of light",
+        "光明"
+      ],
+      "topics": [
+        "Mindfulness",
+        "Jhāna & samādhi"
+      ],
+      "summary": "A clear mind is described through light unoccluded by darkness.",
+      "meaning": "MĀ 98 associates recollection of the perception of light with an undistorted, unobstructed mind, comparing day and night, above and below, front and back. The endpoint is a bright mind not covered by darkness.",
+      "practice": "The passage is evidence for cultivating clear perception, but does not define whether the image should be understood visually, figuratively or both.",
+      "comparison": "This is a conventional light-and-darkness image; related formulas elsewhere await separate review.",
+      "related": [],
+      "occurrences": [
+        {
+          "id": "mind-uncovered-by-darkness-ma98-1",
+          "uid": "ma98",
+          "label": "MĀ 98 · 念處經",
+          "language": "lzh",
+          "edition": "Taishō T 26",
+          "locator": "Body contemplation, perception of light",
+          "url": "https://suttacentral.net/ma98",
+          "reading": "https://www.audtip.org/agama/ma/ma098/index.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": "修光明心，心終不為闇之所覆。",
+          "translation": "Cultivates a bright mind; the mind is never covered by darkness.",
+          "credit": "EBS rendering of a short source-language excerpt; passage-level check.",
+          "variant": "A bright mind unobscured by darkness."
+        }
+      ],
+      "parallelLeads": [],
+      "references": []
+    },
+    {
+      "id": "lions-roar",
+      "title": "The lion's roar",
+      "kind": "Metaphor",
+      "aliases": [
+        "lion",
+        "sīhanāda",
+        "roar",
+        "師子吼"
+      ],
+      "topics": [
+        "Right view",
+        "Study & understanding",
+        "Liberation"
+      ],
+      "summary": "A lion's roar represents confident proclamation of the teaching.",
+      "meaning": "MN 11 instructs the disciples to make a justified declaration about the four kinds of contemplatives, then examines the basis for this through the dialogue about goals, views and clinging. MN 12 associates the Tathāgata's lion's roar with ten powers and four grounds of confidence.",
+      "practice": "The textual metaphor concerns confidence grounded in the teaching and its stated knowledge, not loudness or hostility.",
+      "comparison": "MĀ 103 repeats the lion's roar in the opening instruction, while EĀ 27.2 places it in the conclusion. MN 12 uses it in a different formula alongside the bull and Brahmā-wheel. Related occurrences still require review.",
+      "related": [],
+      "occurrences": [
+        {
+          "id": "lions-roar-mn11-1",
+          "uid": "mn11",
+          "label": "MN 11 · Cūḷasīhanādasutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Opening exhortation",
+          "url": "https://suttacentral.net/mn11",
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN11.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": "Evametaṃ, bhikkhave, sammā sīhanādaṃ nadatha.",
+          "translation": "Thus, mendicants, rightly roar the lion's roar.",
+          "credit": "EBS rendering of a short source-language excerpt; passage-level check.",
+          "variant": "Disciples are told to utter the lion's roar."
+        },
+        {
+          "id": "lions-roar-ma103-1",
+          "uid": "ma103",
+          "label": "MĀ 103 · 師子吼經",
+          "language": "lzh",
+          "edition": "Taishō T 26",
+          "locator": "Opening exhortation and nested dialogue",
+          "url": "https://suttacentral.net/ma103",
+          "reading": "https://www.dhammatalks.net/suttacentral/sc2016/sc/lzh/ma103.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": "汝等隨在眾中，作如是正師子吼。",
+          "translation": "In any assembly, make this proper lion's roar.",
+          "credit": "EBS rendering of a short source-language excerpt; passage-level check.",
+          "variant": "The proper lion's roar in assemblies."
+        },
+        {
+          "id": "lions-roar-ea27.2-1",
+          "uid": "ea27.2",
+          "label": "EĀ 27.2",
+          "language": "lzh",
+          "edition": "Taishō T 125",
+          "locator": "Concluding declaration",
+          "url": "https://suttacentral.net/ea27.2",
+          "reading": "https://www.dhammatalks.net/suttacentral/sc2016/sc/lzh/ea27.2.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": "作如是師子之吼。",
+          "translation": "Make such a lion's roar.",
+          "credit": "EBS rendering of a short source-language excerpt; passage-level check.",
+          "variant": "Lion's roar at the end of the discourse."
+        },
+        {
+          "id": "lions-roar-mn12-1",
+          "uid": "mn12",
+          "label": "MN 12 · Mahāsīhanādasutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Ten Tathāgata powers, formula",
+          "url": "https://suttacentral.net/mn12",
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN12.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked in linked text; original-language collation pending.",
+          "variant": "Lion's roar in assembly as one of three linked images."
+        },
+        {
+          "id": "lions-roar-mn12-2",
+          "uid": "mn12",
+          "label": "MN 12 · Mahāsīhanādasutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Four grounds of fearlessness, formula",
+          "url": "https://suttacentral.net/mn12",
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN12.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked in linked text; original-language collation pending.",
+          "variant": "Lion's roar again linked to confidence in assembly."
+        }
+      ],
+      "parallelLeads": [
+        {
+          "uid": "sa684",
+          "url": "https://suttacentral.net/sa684",
+          "relation": "related witness; image review pending"
+        },
+        {
+          "uid": "ea46.4",
+          "url": "https://suttacentral.net/ea46.4",
+          "relation": "related witness; image review pending"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tathagata-as-bull",
+      "title": "The Tathāgata as a bull",
+      "kind": "Metaphor",
+      "aliases": [
+        "tathagata",
+        "as",
+        "bull"
+      ],
+      "topics": [
+        "Study & understanding",
+        "Liberation"
+      ],
+      "summary": "The Tathāgata’s preeminence is expressed by the image of a bull.",
+      "meaning": "The Tathāgata’s preeminence is expressed by the image of a bull. In MN 12 it is coupled with the lion's roar when the Buddha describes his ten powers and four grounds of fearlessness.",
+      "practice": "Interpret within the named powers and grounds of fearlessness rather than treating the metaphor as a separate doctrinal proof.",
+      "comparison": "Partial parallels to MN 12 await passage-level checking.",
+      "related": [
+        "/similes/lions-roar.html"
+      ],
+      "occurrences": [
+        {
+          "id": "tathagata-as-bull-mn12-1",
+          "uid": "mn12",
+          "label": "MN 12 · Mahāsīhanādasutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Ten Tathāgata powers, formula",
+          "url": "https://suttacentral.net/mn12",
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN12.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked in linked text; original-language collation pending.",
+          "variant": "Repeated formula within the ten powers."
+        },
+        {
+          "id": "tathagata-as-bull-mn12-2",
+          "uid": "mn12",
+          "label": "MN 12 · Mahāsīhanādasutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Four grounds of fearlessness, formula",
+          "url": "https://suttacentral.net/mn12",
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN12.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked in linked text; original-language collation pending.",
+          "variant": "Same image in a distinct later section."
+        }
+      ],
+      "parallelLeads": [
+        {
+          "uid": "sa684",
+          "url": "https://suttacentral.net/sa684",
+          "relation": "related witness; image review pending"
+        },
+        {
+          "uid": "ea46.4",
+          "url": "https://suttacentral.net/ea46.4",
+          "relation": "related witness; image review pending"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "brahma-wheel",
+      "title": "Setting the Brahmā-wheel in motion",
+      "kind": "Metaphor",
+      "aliases": [
+        "brahma",
+        "wheel"
+      ],
+      "topics": [
+        "Study & understanding",
+        "Liberation"
+      ],
+      "summary": "The exercise of the Tathāgata’s authority is expressed as setting the Brahmā-wheel in motion.",
+      "meaning": "The exercise of the Tathāgata’s authority is expressed as setting the Brahmā-wheel in motion. In MN 12 it is coupled with the lion's roar when the Buddha describes his ten powers and four grounds of fearlessness.",
+      "practice": "Interpret within the named powers and grounds of fearlessness rather than treating the metaphor as a separate doctrinal proof.",
+      "comparison": "Partial parallels to MN 12 await passage-level checking.",
+      "related": [
+        "/similes/lions-roar.html"
+      ],
+      "occurrences": [
+        {
+          "id": "brahma-wheel-mn12-1",
+          "uid": "mn12",
+          "label": "MN 12 · Mahāsīhanādasutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Ten Tathāgata powers, formula",
+          "url": "https://suttacentral.net/mn12",
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN12.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked in linked text; original-language collation pending.",
+          "variant": "Repeated formula within the ten powers."
+        },
+        {
+          "id": "brahma-wheel-mn12-2",
+          "uid": "mn12",
+          "label": "MN 12 · Mahāsīhanādasutta",
+          "language": "pi",
+          "edition": "Pāli MN",
+          "locator": "Four grounds of fearlessness, formula",
+          "url": "https://suttacentral.net/mn12",
+          "reading": "https://www.dhammatalks.org/suttas/MN/MN12.html",
+          "status": "excerpt-checked",
+          "speaker": "Buddha",
+          "role": "affirmed teaching",
+          "original": null,
+          "translation": null,
+          "credit": "Passage checked in linked text; original-language collation pending.",
+          "variant": "Same image in a distinct later section."
+        }
+      ],
+      "parallelLeads": [
+        {
+          "uid": "sa684",
+          "url": "https://suttacentral.net/sa684",
+          "relation": "related witness; image review pending"
+        },
+        {
+          "uid": "ea46.4",
+          "url": "https://suttacentral.net/ea46.4",
+          "relation": "related witness; image review pending"
+        }
+      ],
       "references": []
     }
   ]
