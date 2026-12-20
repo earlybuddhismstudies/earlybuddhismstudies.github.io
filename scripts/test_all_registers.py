@@ -1,6 +1,6 @@
 import unittest
 import sqlite3
-from check_all_registers import assess, scan, Register
+from check_all_registers import assess, scan, Register, profile
 
 
 class Coverage(unittest.TestCase):
@@ -56,3 +56,19 @@ class Coverage(unittest.TestCase):
         a, b, c = [Register(raw, 'study/a/'+p+'.html', targets).records for p in ('index','mn','sn')]
         self.assertEqual(a,b)
         self.assertNotEqual(a,c)
+
+    def test_direction_and_boundaries(self):
+        self.assertEqual(list(profile(('anupubbiṁ','kathaṁ')))[0][3], 1)
+        for seq in [('kathaṁ','anupubbiṁ'), ('anupubbiṁ','pe','kathaṁ'), ('anupubbiṁ',)]:
+            self.assertFalse(list(profile(seq)))
+
+    def test_compound(self):
+        hits = list(profile(('dhammavicayasambojjhaṅgassa','dhammavicayasambojjhaṅgo')))
+        self.assertEqual([x[3] for x in hits], [1,2])
+        self.assertFalse(list(profile(('adhammavicayasambojjhaṅgo',))))
+
+    def test_mannana(self):
+        seq = ('moghamaññan','brahmaññan','atimaññanti','maññitametaṁ','sabbamaññitānaṁ')
+        self.assertEqual([x[3] for x in profile(seq)], [4,5])
+        self.assertEqual(list(profile(('taṁ','kiṁ','maññasi')))[0][1], 'question')
+        self.assertFalse(list(profile(('maññati',)))[0][-1])

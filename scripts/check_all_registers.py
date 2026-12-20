@@ -68,7 +68,41 @@ class Register(HTMLParser):
             self.sections.pop()
 
 
-def scan(db, lookup, cards):
+# Exact surface forms only. The profile names are editorial search labels.
+# Never infer a specific meaning from an occurrence of the verb maññati.
+FORMS = {
+    'dhammavicaya': {
+        'awakening-factor': {'dhammavicayasambojjhaṅgo', 'dhammavicayasambojjhaṅgaṁ',
+                             'dhammavicayasambojjhaṅgassa'},
+    },
+    'mannana': {
+        'mannita': {'maññitaṁ', 'maññitametaṁ', 'maññitāni', 'maññitānaṁ', 'sabbamaññitānaṁ'},
+        'mannassava': {'maññassavā', 'maññassave'},
+    },
+}
+RELATED = {'maññati', 'maññanti', 'maññantī', 'maññantīti', 'maññanto',
+           'maññasi', 'maññatha', 'maññāmi', 'maññāma', 'maññantu', 'maññeyya'}
+CHECKS = {'anupubbikatha': {'mn56:18.1','an5.159:2.4'},
+          'dhammavicaya': {'sn46.51:7.1','sn46.51:19.1'},
+          'mannana': {'mn140:31.1','mn140:31.2','mn140:31.3'}}
+PROFILE = {word:(slug, group) for slug, groups in FORMS.items()
+           for group, words in groups.items() for word in words}
+
+
+def profile(seq):
+    # Return word positions (one-based) without duplicating segment counts.
+    for i, word in enumerate(seq):
+        if word in PROFILE:
+            slug, group = PROFILE[word]
+            yield slug, group, word, i+1, True
+        if word in RELATED:
+            question = i >= 2 and seq[i-2:i] == ('taṁ','kiṁ')
+            yield 'mannana', 'question' if question else 'verb-review', word, i+1, False
+    for i in split_title(seq):
+        yield 'anupubbikatha', 'two-word-expression', 'anupubbiṁ kathaṁ', i+1, True
+
+
+def scan(db, lookup, cards, evidence=None):
     hits = {slug: defaultdict(set) for slug in cards}
     extra = {slug: set() for slug in cards}
     fragments = defaultdict(set)
@@ -85,8 +119,15 @@ def scan(db, lookup, cards):
                 hits[slug][ref].add(word)
             for slug in fragments.get(word, ()):
                 extra[slug].add(ref)
-        if 'anupubbikatha' in cards and split_title(seq):
-            extra['anupubbikatha'].add(ref)
+        for slug, group, form, pos, primary in profile(seq):
+            if slug not in cards:
+                continue
+            if evidence is not None:
+                evidence[slug][group][ref].append((pos, form))
+            if primary:
+                hits[slug][ref].add(form)
+            else:
+                extra[slug].add(ref)
     return hits, extra
 
 
@@ -145,7 +186,12 @@ def audit(db, sources):
     wanted = {w for terms in cards.values() for w in terms}
     wanted.update(norm(w) for values in aliases.values() for w in values)
     lookup = lexicon(cards, aliases, paradigms(wanted), lexical_sources(ROOT))
-    hits, extra = scan(db, lookup, cards)
+    evidence = defaultdict(lambda: defaultdict(lambda: defaultdict(list)))
+    hits, extra = scan(db, lookup, cards, evidence)
+    for slug, refs in CHECKS.items():
+        if not refs <= hits[slug].keys():
+            raise ValueError('Missing source anchor for ' + slug)
+        print('Profile', slug, len(hits[slug]), {k: len(v) for k,v in evidence[slug].items()})
     results = {}
     lines = ['## Pāli candidate coverage', '',
              'Counts are screening leads. Direct links do not establish editorial review.',
@@ -163,7 +209,7 @@ def audit(db, sources):
             if path == folder+'index.html':
                 rows = page.rows
         r = assess(hits[slug], extra[slug], rows, [sources['pages'][p] for p in pages], records)
-        r.update(terms=cards[slug], aliases=aliases.get(slug, []), pages=len(pages),
+        r.update(profile_evidence=evidence.get(slug, {}), terms=cards[slug], aliases=aliases.get(slug, []), pages=len(pages),
                  pilot=slug in ('sanna','anapanasati'))
         results[slug] = r
         partition = [len(r[k]) for k in ('register_matches','cited_elsewhere','no_direct_citation')]
