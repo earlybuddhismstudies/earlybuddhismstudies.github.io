@@ -1,0 +1,13 @@
+#phrase-candidates{margin:1rem 0;max-width:100%;overflow-wrap:anywhere}
+#phrase-candidates summary{cursor:pointer;line-height:1.55;white-space:normal;overflow-wrap:anywhere}
+#phrase-candidates>summary{font-weight:bold;color:var(--ink,#503b26)}
+#phrase-candidates .pr-controls,#phrase-candidates .pr-links{display:flex;flex-wrap:wrap;gap:.55rem 1rem;margin:.75rem 0}
+#phrase-candidates :is(input,select,button){min-width:0;max-width:100%;box-sizing:border-box;font:inherit;color:inherit;background:var(--paper,#fffdf7);border:1px solid #aa926e;border-radius:4px;padding:.5rem .65rem;min-height:44px}
+#phrase-candidates input{flex:1 1 17rem}
+#phrase-candidates select{flex:1 1 12rem}
+#phrase-candidates button{cursor:pointer}
+#phrase-candidates button[hidden]{display:none}
+#phrase-candidates details{margin:0;padding:.75rem 0;border:0;border-top:1px solid #daccb5;background:transparent}
+#phrase-candidates small{display:block;color:#705633;margin-top:.25rem;font:normal .9rem/1.5 Georgia,serif}
+#phrase-candidates .pr-links a{font-size:.93rem}
+#phrase-candidates :focus-visible{outline:2px solid #886126;outline-offset:3px}

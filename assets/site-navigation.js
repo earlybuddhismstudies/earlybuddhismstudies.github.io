@@ -67,3 +67,8 @@ function ebsSourceQuoteFooters(){
  });
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ebsSourceQuoteFooters,{once:true});else ebsSourceQuoteFooters();
+
+// Candidate register, loaded only on concept pages with a research register.
+if (/^\/study\/[a-z0-9-]+\/(?:index\.html)?$/.test(location.pathname) && document.getElementById('occurrence-register')) {
+  import('/assets/concept-phrase-reader.js').catch(console.warn);
+}
