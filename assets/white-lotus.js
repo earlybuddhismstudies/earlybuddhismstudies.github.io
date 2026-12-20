@@ -100,6 +100,7 @@ function homeQuote(){
 }
 // Individual Sutta Studies. Other text pages retain the grove.
 const suttaArt = new Map([
+ ['an10.2', 'A boat facing the farther shore, a symbolic image of the crossing'],
  ['an3.87', 'Three steps leading to an open gate'],
  ['mn74', 'A palm fan at the entrance to a mountain cave'],
  ['mn151', 'A monk walking through bamboo on his alms round'],
