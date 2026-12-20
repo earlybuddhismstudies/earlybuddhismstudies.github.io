@@ -1,3 +1,11 @@
+// Several entry points can mount the shell. Load illustration styling once per document.
+if (!document.querySelector('link[data-lotus-ink]')) {
+  const ink = document.createElement('link');
+  ink.rel = 'stylesheet';
+  ink.href = '/assets/lotus-ink.css?v=1';
+  ink.dataset.lotusInk = '';
+  document.head.append(ink);
+}
 /* Common navigation, independent of account state; existing breadcrumbs and local TOCs remain. */
 (()=>{'use strict';
   function mount(){

@@ -1,0 +1,11 @@
+
+/* Study engravings and Path scenes. Shared directory art, lotus and wheel
+   already use the reference ink. Keep icons, photos and diagrams independent. */
+img:is([src*="lotus/concepts/"], [src*="lotus/suttas/"], [src*="lotus/path/"]):not([data-lotus-ink="native"]) {
+  filter: url("/assets/lotus-ink.svg#lotus");
+  mask-image: none;
+}
+/* Keep the fine, distant outlines legible in the two pale panoramas. */
+img.pg-panorama[src*="lotus/path/"]:not([data-lotus-ink="native"]) {
+  filter: brightness(.85) contrast(1.43) url("/assets/lotus-ink.svg#lotus");
+}
