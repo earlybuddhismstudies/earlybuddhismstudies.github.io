@@ -17,7 +17,7 @@ function make(tag,cls,txt){
 }
 function link(url,title){const a=make('a','',title);a.href=url;return a}
 function artwork(name){
- const img=make('img','wl-art');img.alt='';img.src='/assets/lotus/'+name+'.webp'+(name.startsWith('suttas/')?'?v=open-1':'');return img
+ const img=make('img','wl-art');img.alt='';img.src='/assets/lotus/'+name+'.webp'+(name.startsWith('suttas/')?'?v=open-2':'');return img
 }
 function group(parent,title,...items){
  const section=make('div','wl-group');section.append(make('div','ps-label',title),...items);parent.append(section);
@@ -107,14 +107,14 @@ const suttaArt = new Map([
  ['mn151', 'A monk walks on his alms round near a village'],
  ['an6.10', 'A seated layman and a garlanded deva on a cloud symbolize recollection of the devas'],
  ['mn113', 'Two matching bowls on a folded robe symbolize freedom from comparison'],
- ['mn14', 'A meditating monk and a distant palace symbolize the contrast between renunciation and sensual pleasure'],
+ ['mn14', 'Mahānāma asks the Buddha why desire still arises'],
  ['sn48.10', 'Ripening rice symbolizes the cultivation of the faculties'],
  ['mn19', 'A cowherd watches over two grazing cattle'],
  ['mn20', 'A wooden mallet and pegs illustrate the simile of replacing a peg'],
  ['mn39', 'Three lotus buds rise above ripples in a pond'],
  ['mn44', 'The nun Dhammadinnā explains the teaching to Visākha'],
  ['mn56', 'A householder spoons food into a monk’s bowl'],
- ['mn60', 'A forked path with thorns on one side and flowers on the other symbolizes a choice between views'],
+ ['mn60', 'A thorny twig and a flowering sprig symbolize a choice between views'],
  ['mn78', 'A woodworking adze rests on a plank among curled shavings'],
  ['mn117', 'A wooden wheel with eight straight spokes symbolizes the noble eightfold path'],
  ['mn135', 'Two hands offer a bowl of rice'],
