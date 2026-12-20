@@ -1,0 +1,154 @@
+"""Read-only concept audit. Passing structure never establishes research completeness."""
+from collections import Counter
+from functools import lru_cache
+from html.parser import HTMLParser
+import json
+import os
+from pathlib import Path
+import re
+from urllib.parse import urljoin, urlsplit, unquote
+
+ROOT = Path(__file__).resolve().parents[1]
+SECTIONS = ('overview', 'lexical analysis', 'unique formulations',
+            'complete occurrence register', 'comparative studies',
+            'research findings', 'research coverage', 'related concepts')
+PILOTS = {'study/sanna/index.html', 'study/anapanasati/index.html'}
+PARTIAL = re.compile(r'\b(candidate[s]?|preliminary|initial|partial|pending|unreviewed|incomplete|unverified|provisional|not exhaustive|not complete|ongoing|outstanding)\b', re.I)
+
+
+class Page(HTMLParser):
+    def __init__(self, html):
+        super().__init__()
+        self.ids = Counter()
+        self.links, self.headings, self.scripts = [], [], []
+        self.content = {s: [] for s in SECTIONS}
+        self.active = self.heading = None
+        self.hidden = self.depth = self.level = 0
+        self.feed(html)
+        self.close()
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag in ('script', 'style', 'template'):
+            self.hidden += 1
+            if tag == 'script':
+                self.scripts.append(a.get('src') or '')
+        if self.hidden:
+            return
+        if a.get('id'):
+            self.ids[a['id']] += 1
+        if tag == 'section':
+            self.depth += 1
+        if tag == 'h2':
+            self.heading = []
+        if tag == 'a' and a.get('href'):
+            self.links.append((self.active, a['href']))
+
+    def handle_endtag(self, tag):
+        if tag in ('script', 'style', 'template'):
+            self.hidden -= 1
+            return
+        if self.hidden:
+            return
+        if tag == 'h2' and self.heading is not None:
+            title = ' '.join(''.join(self.heading).lower().split())
+            self.heading = None
+            if title in SECTIONS:
+                self.headings.append(title)
+                self.active, self.level = title, self.depth
+        if tag == 'section':
+            if self.depth == self.level:
+                self.active = None
+            self.depth -= 1
+
+    def handle_data(self, text):
+        if self.hidden:
+            return
+        if self.heading is not None:
+            self.heading.append(text)
+        elif self.active:
+            self.content[self.active].append(text)
+
+
+@lru_cache(maxsize=256)
+def read(path):
+    return Page((ROOT / path).read_text(encoding='utf-8'))
+
+
+def local(base, href):
+    url = urlsplit(urljoin('/' + base, href))
+    if url.scheme or url.netloc:
+        return None
+    path = unquote(url.path).lstrip('/')
+    if '..' in Path(path).parts:
+        return None
+    if not path or path.endswith('/'):
+        path += 'index.html'
+    return path, unquote(url.fragment)
+
+
+def inspect(path, page):
+    errors, review, dynamic = [], [], []
+    for title in SECTIONS:
+        if page.headings.count(title) != 1:
+            errors.append('heading count %d - %s' % (page.headings.count(title), title))
+        elif not ''.join(page.content[title]).strip():
+            errors.append('empty section - ' + title)
+    if set(page.headings) == set(SECTIONS) and tuple(page.headings) != SECTIONS:
+        errors.append('section order or repetition')
+    errors.extend('duplicate ID - ' + i for i, n in page.ids.items() if n > 1)
+    sources = set()
+    for section, href in page.links:
+        url = urlsplit(href)
+        if url.hostname == 'suttacentral.net' and url.path.strip('/'):
+            sources.add(href)
+        target = local(path, href)
+        if not target:
+            continue
+        dest, anchor = target
+        if not dest.endswith('.html'):
+            continue
+        if not (ROOT / dest).is_file():
+            errors.append('missing file - ' + href)
+        elif anchor:
+            other = page if dest == path else read(dest)
+            if anchor in other.ids:
+                continue
+            if (anchor == 'phrase-candidates' and 'occurrence-register' in other.ids
+                    and any('site-navigation.js' in s or 'concept-phrase-reader.js' in s for s in other.scripts)
+                    and (ROOT / 'assets/concept-phrase-reader.js').is_file()):
+                dynamic.append(href)
+            else:
+                errors.append('missing fragment - ' + href)
+    if not sources:
+        review.append('no direct SuttaCentral link')
+    if not PARTIAL.search(' '.join(page.content[SECTIONS[3]] + page.content[SECTIONS[6]])):
+        review.append('verify register scope and completion language')
+    return dict(errors=sorted(set(errors)), review=review, dynamic=sorted(set(dynamic)),
+                direct_links=len(sources), segment_links=sum('#' in s for s in sources),
+                headings=page.headings)
+
+
+def main():
+    paths = {t[0] for _, href in read('concepts.html').links
+             if (t := local('concepts.html', href)) and re.fullmatch('study/[^/]+/index.html', t[0])}
+    pages = {}
+    for path in sorted(paths):
+        if (ROOT / path).is_file():
+            pages[path] = inspect(path, read(path))
+        else:
+            pages[path] = dict(errors=['missing landing page'], review=[], dynamic=[])
+    totals = {k: sum(bool(row[k]) for row in pages.values()) for k in ('errors','review','dynamic')}
+    print('Quality pages', len(paths), totals)
+    for path, row in pages.items():
+        if row['errors'] or row['review']:
+            print('Check', path, row['errors'][:3], row['review'])
+    report = dict(revision=os.getenv('GITHUB_SHA'), pages=pages, page_counts=totals,
+                  scope='Indexed concept landing pages. Static HTML only. No textual validation.')
+    Path('concept-quality.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n')
+    if not PILOTS <= paths or any(pages[p]['errors'] for p in PILOTS):
+        raise SystemExit('Pilot structure or local links need repair')
+
+
+if __name__ == '__main__':
+    main()
