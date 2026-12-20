@@ -33,10 +33,19 @@ assert.equal(items.length,new Set(items.map(x=>x.id)).size);
 console.log({parts,groups,tokens:ls.flatMap(l=>l.tokens).length,skills:items.length,shared:shared.length,overlap:shared.map(x=>x.text)});
 
 assert.equal(ls.flatMap(l=>l.tokens).length,778);
-assert.equal(groups,159);
+assert.equal(groups,161);
 assert.equal(ls.filter(l=>l.en).length,59);
-assert.equal(ls.flatMap(l=>l.tokens).filter(t=>t.context[0].review?.status==='open').length,6);
-// Optional source audit: pass the Bilara Pāli and Sujato JSON paths in that order.
+assert.equal(ls.flatMap(l=>l.tokens).filter(t=>t.context[0].review?.status==='open').length,3);
+const reviewed=ls.flatMap(l=>l.tokens).filter(t=>t.context[0].review?.comparison);
+assert.deepEqual(reviewed.map(t=>t.text),['dhammā','dhammesu','patirūpassa','abhibhosmi','daṭṭhu','Anivatti']);
+for(const t of reviewed){
+ const c=t.context[0],scored=['dhammesu','patirūpassa','daṭṭhu'].includes(t.text);
+ assert.equal(c.review.status,scored?'supported':'open');
+ assert.ok(c.review.sources.length>=2);
+ assert.equal(items.some(x=>x.kind==='grammar'&&x.text===t.text),scored);
+}
+assert.ok(items.some(x=>x.kind==='meaning'&&x.id.includes('abhibhū + asmi')));
+ // Optional source audit: pass the Bilara Pāli and Sujato JSON paths in that order.
 if(process.argv.length===4){
  const [pi,en]=await Promise.all(process.argv.slice(2).map(async p=>JSON.parse(await readFile(p,'utf8'))));
  assert.deepEqual(segments('an5.57',pi,en),ls);

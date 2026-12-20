@@ -1,5 +1,5 @@
-import {componentLinks} from './component-links.js?v=an557-4';
-import {notes,annotateSegment,combineSegments} from './reading-notes.js?v=an557-4';
+import {componentLinks} from './component-links.js?v=an557-5';
+import {notes,annotateSegment,combineSegments} from './reading-notes.js?v=an557-5';
 import {normalize,wordId,formId,grammarId} from '../../assets/pali-learning.js';
 import {batches,data,words} from '../../assets/pali-db.js';
 const alphabet=[

@@ -1,7 +1,7 @@
 import {concordance} from '/assets/pali-concordance.js';
 import {action,icon,focusMode} from '/assets/pali-shell.js?v=lotus7';
-import {curriculum,suttaPaths,segments,guidedLines,grammarEligible,orderEligible,vocabularyEligible,sourceAbbreviated,label as grammarLabel} from './curriculum.js?v=an557-4';
-import {readingKey,readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=an557-4';
+import {curriculum,suttaPaths,segments,guidedLines,grammarEligible,orderEligible,vocabularyEligible,sourceAbbreviated,label as grammarLabel} from './curriculum.js?v=an557-5';
+import {readingKey,readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=an557-5';
 import {record,historyFor,wordId,grammarId,stage,nextGap} from '/assets/pali-learning.js';
 import {data,openStudy,lookup,verses,norm,words} from '/assets/pali-db.js';
 const $=id=>document.getElementById(id),app=$('app'),source=$('source');
@@ -335,6 +335,15 @@ function showForms(t,box){
  }
  detail.append(table);box.append(detail);
 }
+function appendComparison(box,review){
+ if(!review?.comparison)return;
+ const panel=node('details','','more-word');
+ panel.append(node('summary','Compare early texts'),p(review.comparison));
+ for(const [name,url] of review.sources){
+  const citation=p('');citation.append(a(name,url));panel.append(citation);
+ }
+ box.append(panel);
+}
 async function inspect(t,box,visit=true){
  const turn=++request;
  const exact=db.rank(t);
@@ -349,12 +358,12 @@ async function inspect(t,box,visit=true){
   if(c.review){
    if(c.review.status==='open')box.append(small('Morphology unresolved. Read and practise the meaning, but do not treat a single parse as established.'));
    if(c.review.status==='abbreviation')box.append(small('Editorial abbreviation, not a vocabulary item.'));
-   for(const [name,url] of c.review.sources||[]){const citation=p('');citation.append(a(name,url));box.append(citation)}
+   if(!c.review.comparison)for(const [name,url] of c.review.sources||[]){const citation=p('');citation.append(a(name,url));box.append(citation)}
   }
  }
  showForms(t,box);
  const ids=db.ranks(t);
- if(t.context.length===1&&plan.byId.has(grammarId(t))){
+ if(grammarEligible(t)&&plan.byId.has(grammarId(t))){
   const item=plan.byId.get(grammarId(t));box.append(btn('Practise this analysis',()=>go(item,[item])));
  }
  if(!ids.length&&vocabularyEligible(t))box.append(btn('Save this form',()=>{store(t,null);render()}));
@@ -431,10 +440,11 @@ function analysis(t,indices,recordVisit=true){
  saved();if(vocabularyEligible(t))actions.append(saveWord);
  const meaningItem=plan.contextualItem(line,t);
  if(meaningItem&&recordVisit)log(meaningItem.id,'seen',line.ref);
- const exercise=meaningItem||(r?plan.byId.get(wordId(r)):c&&plan.byId.get(grammarId(t)));
+ const exercise=meaningItem||(r?plan.byId.get(wordId(r)):grammarEligible(t)&&plan.byId.get(grammarId(t)));
  if(exercise)actions.append(btn(meaningItem?'Practise meaning →':'Practise →',()=>go(exercise,[exercise]),'ps-text'));
  if(!r&&db.ranks(t).length>1)actions.append(btn('Compare readings',()=>{deep.open=true;deep.scrollIntoView({block:'nearest'})},'ps-text'));
  box.append(actions);
+ appendComparison(box,c?.review);
  const parts=plan.componentsOf(line,t);
  if(parts.length){
   const panel=node('details','','more-word'),list=node('ul');
@@ -468,6 +478,7 @@ function phraseAnalysis(unit,indices,visit){
  box.append(dl);
  if(phrase.translationNote)box.append(p(phrase.translationNote));
  else if(!indices.length)box.append(small(line.alignment?'No separate English words for this expression.':'No verified alignment for this expression.'));
+ for(const t of members)appendComparison(box,t.context[0]?.review);
  const components=node('details','','more-word'),inner=node('div');
  components.append(node('summary','Individual words'),inner);
  const unique=[...new Map(members.map(t=>[norm(t.text),t])).values()];
