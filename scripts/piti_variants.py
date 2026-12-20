@@ -1,7 +1,7 @@
 """Pīti candidate audit from pinned EBS indices. Run with corpus.sqlite, parallel-index.json and sc-data."""
 import json,re,sqlite3,sys,pathlib,html,unicodedata,collections
 db=sqlite3.connect(sys.argv[1])
-rel=json.load(open(sys.argv[2]))['index']
+
 def emit(k,x):print('NIVDATA',k,json.dumps(x,ensure_ascii=False,separators=(',',':')))
 emit('meta',dict(db.execute('select * from metadata')))
 emit('scope',db.execute("select scope,count(distinct file),count(*) from segments group by scope").fetchall())
