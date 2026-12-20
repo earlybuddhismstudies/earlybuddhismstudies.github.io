@@ -104,6 +104,9 @@ const localReadings=new Set([
 // AN 5.57 uses the same frequency IDs as the rest of the site. Keep
 // readings without a matching sense in the deck separate from those cards.
 const reflectionCards=new Map([
+ ['chanda — desire','chanda'],['rāga — passion','rāga'],
+ ['ariya — noble','ariya'],['sāvaka — disciple','sāvaka'],
+ ['kāya — body','kāya'],['mano — mind','manas'],['duccarita — misconduct','duccarita'],
  ['atīta — gone beyond','atīta'],
  ['pañca — five','pañca'],['imāni — these','ima'],
  ['jarādhammo — subject to aging','jarādhamma'],
@@ -113,7 +116,7 @@ const reflectionCards=new Map([
  ['dāyādo — heir','dāyāda'],['yoni — womb','yoni'],['paṭisaraṇa — refuge','paṭisaraṇa'],
  ['mada — vanity','mada'],['yobbana — youth','yobbana'],['ārogya — health','ārogya'],['jīvita — life','jīvita']
 ]);
-const reflectionParts=new Set(['amhi — I am','bandhu — relative']);
+const reflectionParts=new Set(['vacī — speech','amhi — I am','bandhu — relative']);
 export function componentLinks(db,l,t){
  const an=l.ref==='an5.57';
  if((!an&&l.ref!=='mn19')||!l.lesson||t.context.length!==1)return [];

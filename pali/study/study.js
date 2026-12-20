@@ -1,6 +1,6 @@
 import {action,icon,focusMode} from '/assets/pali-shell.js?v=lotus7';
-import {curriculum,suttaPaths,segments,guidedLines,grammarEligible,orderEligible,vocabularyEligible,sourceAbbreviated,label as grammarLabel} from './curriculum.js?v=an557-2';
-import {readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=an557-2';
+import {curriculum,suttaPaths,segments,guidedLines,grammarEligible,orderEligible,vocabularyEligible,sourceAbbreviated,label as grammarLabel} from './curriculum.js?v=an557-3';
+import {readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=an557-3';
 import {record,historyFor,wordId,grammarId,stage,nextGap} from '/assets/pali-learning.js';
 import {data,openStudy,lookup,verses,norm,words} from '/assets/pali-db.js';
 const $=id=>document.getElementById(id),app=$('app'),source=$('source');
@@ -153,7 +153,7 @@ function studio(){
  for(const [id,title] of [['mn19','MN 19 · '+mn19Title],['an5.57','AN 5.57 · Five reflections']]){
    const ls=guidedLines(id);
    add(btn(title,()=>{custom=ls;state.guided=true;lines=[...db.lines,...dhp,...custom];line=ls[0];state.line=line.id;save();location.hash='read'},'ps-choice'));
-   if(id==='an5.57')add(small(ls.length+' guided passages · The five reflections and the effects of reflecting on aging, illness and death (1.1–4.4).'));
+   if(id==='an5.57')add(small(ls.length+' guided passages · All five reflections, the arising of the path and the closing verses · Working edition.'));
    if(id==='mn19')add(small(ls.filter(l=>l.en).length+' of 120 bilingual segments with contextual reading notes · Pāli colophon included · Working edition.'));
  }
  add(node('h3','Full discourses'),p('Open a discourse by reference or choose a passage already on EBS. You can start here without taking the course.'));
