@@ -134,44 +134,7 @@ def quotations(page):
 def triage(db, page, offset, text):
     """Classify previously unpaired blocks without guessing a source from wording alone."""
     prefix = page[max(0, offset - 400):offset]
-    before = re.search(r'<label>([^<]*)</label>\s*
-    meta = dict(db.execute('SELECT * FROM metadata'))
-    if meta['commit'] != inventory['corpus']['commit']:
-        raise ValueError('Corpus revision mismatch')
-    totals = Counter()
-    rows = []
-    for path in sorted(inventory['pages']):
-        page = (ROOT / path).read_text(encoding='utf-8')
-        for offset, ref, shown, text in quotations(page):
-            source = source_text(db, ref) if ref else None
-            status = compare(text, source) if ref else 'unpaired'
-            if status == 'missing-source' and '–' in ref:
-                status = 'range-review'
-            row = dict(path=path, offset=offset, ref=ref, status=status)
-            if status == 'unpaired':
-                row.update(triage(db, page, offset, text))
-                status = row['status']
-            if shown and shown != ref and shown.split('–')[0] != ref.split('–')[0] and not ref.startswith(shown + '.'):
-                row['label_conflict'] = shown
-            totals[status] += 1
-            rows.append(row)
-    conflicts = sum('label_conflict' in row for row in rows)
-    print('Quote audit', len(rows), dict(totals), 'conflicting labels', conflicts)
-    outside = Counter(re.match(r'[a-z-]+', row['ref'])[0] for row in rows if row['status']=='outside-core')
-    report = dict(outside_collections=outside, revision=inventory['revision'], corpus=meta, totals=totals, conflicts=conflicts,
-                  scope='Marked Pali paragraphs and single Pali blockquote figures. Review flags are not emendations.',
-                  rows=rows)
-    Path('concept-quotes.json').write_text(json.dumps(report, indent=1) + '\n')
-    if conflicts or totals['missing-source']:
-        raise ValueError('Check conflicting citation labels or missing source segments')
-    if not totals['exact']:
-        raise ValueError('No paired quotations')
-
-
-if __name__ == '__main__':
-    with sqlite3.connect(Path(sys.argv[1]).resolve().as_uri() + '?mode=ro', uri=True) as db:
-        audit(db, json.loads(Path('concept-sources.json').read_text()))
-, prefix)
+    before = re.search(r'<label>([^<]*)</label>\s*$', prefix)
     label_text = before[1] if before else ''
     block = page[offset:offset+16000]
     inline = re.match(r'<p\b[^>]*>\s*<small>([^<]+)</small>', block)
@@ -234,13 +197,17 @@ def audit(db, inventory):
             if status == 'missing-source' and '–' in ref:
                 status = 'range-review'
             row = dict(path=path, offset=offset, ref=ref, status=status)
+            if status == 'unpaired':
+                row.update(triage(db, page, offset, text))
+                status = row['status']
             if shown and shown != ref and shown.split('–')[0] != ref.split('–')[0] and not ref.startswith(shown + '.'):
                 row['label_conflict'] = shown
             totals[status] += 1
             rows.append(row)
     conflicts = sum('label_conflict' in row for row in rows)
     print('Quote audit', len(rows), dict(totals), 'conflicting labels', conflicts)
-    report = dict(revision=inventory['revision'], corpus=meta, totals=totals, conflicts=conflicts,
+    outside = Counter(re.match(r'[a-z-]+', row['ref'])[0] for row in rows if row['status']=='outside-core')
+    report = dict(outside_collections=outside, revision=inventory['revision'], corpus=meta, totals=totals, conflicts=conflicts,
                   scope='Marked Pali paragraphs and single Pali blockquote figures. Review flags are not emendations.',
                   rows=rows)
     Path('concept-quotes.json').write_text(json.dumps(report, indent=1) + '\n')
