@@ -1,0 +1,327 @@
+/* Guided Course: keep the current task, choices and feedback distinct.
+   Every rule is view-scoped; the readers and other language tools keep their
+   existing layout. Exercise controls intentionally retain visible boundaries. */
+body[data-view=course] #workspace .ps-course{
+ max-width:42rem;
+ min-width:0;
+ color:var(--ps-fg);
+}
+body[data-view=course] #paper #page-title{
+ margin-bottom:.45rem;
+ padding-bottom:1rem;
+}
+body[data-view=course] #workspace .ps-course-meta{
+ display:flex;
+ flex-wrap:wrap;
+ align-items:baseline;
+ gap:.2rem .7rem;
+ margin:0 0 1.35rem;
+ font:1rem/1.45 var(--ps-sans);
+}
+body[data-view=course] #workspace .ps-course-topic{
+ font-weight:600;
+}
+body[data-view=course] #workspace .ps-course-state{
+ font-size:.875rem;
+ color:var(--ps-soft);
+}
+body[data-view=course] #workspace .ps-course-meta .bar{
+ flex-basis:100%;
+ margin:.35rem 0 0;
+ gap:.3rem .65rem;
+}
+body[data-view=course] #workspace .ps-course-meta progress{
+ width:8rem;
+ height:.35rem;
+}
+body[data-view=course] #paper .ps-course-label{
+ margin:0 0 .25rem;
+ color:var(--ps-gold);
+ font:600 .875rem/1.45 var(--ps-sans);
+ letter-spacing:.04em;
+}
+body[data-view=course] #paper .ps-course-question{
+ margin:0 0 .85rem;
+ font-size:clamp(1.55rem,2.1vw,1.9rem);
+ line-height:1.25;
+}
+body[data-view=course] #workspace .ps-course-task{
+ margin:0 0 1.25rem;
+ min-width:0;
+}
+body[data-view=course] #workspace .ps-course-stimulus{
+ margin:.75rem 0 0;
+ padding:.7rem 1rem;
+ border:1px solid var(--ps-rule);
+ border-radius:.4rem;
+ background:#fffefa;
+ overflow-wrap:anywhere;
+}
+body[data-view=course] #paper .ps-course-stimulus .pi{
+ margin:0;
+ font-size:clamp(1.8rem,3vw,2.3rem);
+ line-height:1.4;
+}
+body[data-view=course] #paper .ps-course-form-description{
+ margin:.4rem 0 0;
+ color:var(--ps-fg);
+ font:1rem/1.55 var(--ps-sans);
+}
+body[data-view=course] #workspace .ps-course-context{
+ margin:1rem 0 0;
+ padding:.15rem 0 .15rem .9rem;
+ border-left:2px solid var(--ps-rule);
+ overflow-wrap:anywhere;
+}
+body[data-view=course] #paper .ps-course-context .pi{
+ margin:.35rem 0 .5rem;
+ font-size:clamp(1.2rem,1.8vw,1.45rem);
+ line-height:1.6;
+}
+body[data-view=course] #workspace .ps-course-context>a{
+ font: .875rem/1.55 var(--ps-sans);
+ text-decoration:underline;
+ text-underline-offset:.2em;
+}
+body[data-view=course] #paper .ps-course-form{
+ display:block;
+ margin:0;
+}
+body[data-view=course] #workspace .ps-course-answers{
+ display:block;
+ min-inline-size:0;
+ width:100%;
+ margin:0;
+ padding:0;
+ border:0;
+}
+body[data-view=course] #workspace .ps-course-answers>legend{
+ display:block;
+ width:100%;
+ padding:0;
+ color:var(--ps-fg);
+ font:600 1rem/1.5 var(--ps-sans);
+}
+body[data-view=course] #paper .ps-course-choice-help{
+ margin:.15rem 0 .65rem;
+ font:.875rem/1.5 var(--ps-sans);
+ color:var(--ps-soft);
+}
+body[data-view=course] #workspace .ps-course-option{
+ display:grid;
+ grid-template-columns:1.25rem minmax(0,1fr);
+ align-items:start;
+ gap:.15rem .7rem;
+ min-height:3.1rem;
+ width:100%;
+ margin:0 0 .5rem;
+ padding:.7rem .85rem;
+ border:1px solid #c9b99d;
+ border-radius:.4rem;
+ background:#fffefa;
+ color:var(--ps-fg);
+ font:1rem/1.5 var(--ps-sans);
+ cursor:pointer;
+ overflow-wrap:anywhere;
+}
+body[data-view=course] #workspace .ps-course-option>input[type=radio]{
+ appearance:auto;
+ -webkit-appearance:radio;
+ display:block;
+ flex:none;
+ width:1.15rem;
+ min-width:1.15rem;
+ height:1.15rem;
+ margin:.18rem 0 0;
+ padding:0;
+ border:0;
+ border-radius:50%;
+ background:transparent;
+ accent-color:var(--ps-gold);
+ cursor:inherit;
+}
+body[data-view=course] #workspace .ps-course-option-text{
+ min-width:0;
+}
+body[data-view=course] #workspace .ps-course-option-state{
+ grid-column:2;
+ color:var(--ps-gold);
+ font:600 .875rem/1.45 var(--ps-sans);
+}
+body[data-view=course] #workspace .ps-course-option:has(>input:not(:disabled)):hover{
+ border-color:var(--ps-gold);
+ background:#fcf5e8;
+}
+body[data-view=course] #workspace .ps-course-option:has(>input:focus-visible){
+ outline:2px solid var(--ps-gold);
+ outline-offset:3px;
+}
+body[data-view=course] #workspace .ps-course-option.is-selected{
+ border-color:var(--ps-gold);
+ background:#fcf3e1;
+ box-shadow:inset 0 0 0 1px var(--ps-gold);
+}
+body[data-view=course] #workspace .ps-course-option.is-correct{
+ border-color:#547753;
+ background:#f2f7ee;
+ box-shadow:none;
+}
+body[data-view=course] #workspace .ps-course-option.is-incorrect{
+ border-color:#a45b48;
+ background:#fff4ef;
+ box-shadow:none;
+}
+body[data-view=course] #workspace .ps-course-option.is-correct .ps-course-option-state{
+ color:#355d35;
+}
+body[data-view=course] #workspace .ps-course-option.is-incorrect .ps-course-option-state{
+ color:#8d3e2e;
+}
+body[data-view=course] #workspace .ps-course-option:has(>input:disabled){
+ cursor:default;
+ opacity:1;
+}
+body[data-view=course] #workspace .ps-course-option>input:disabled{
+ opacity:1;
+}
+body[data-view=course] #workspace .ps-course-actions,
+body[data-view=course] #workspace .ps-course-next{
+ display:flex;
+ flex-wrap:wrap;
+ gap:.65rem;
+ margin:1rem 0 0;
+}
+body[data-view=course] #workspace .ps-course button.primary{
+ min-height:2.75rem;
+ margin:0;
+ padding:.65rem 1.15rem;
+ font:600 1rem/1.4 var(--ps-sans);
+ white-space:normal;
+}
+body[data-view=course] #workspace .ps-course button.primary:disabled{
+ border-color:#c9b99d;
+ background:#eee7da;
+ color:#6b6255;
+ opacity:1;
+ cursor:default;
+ filter:none;
+}
+body[data-view=course] #workspace .ps-course-feedback{
+ margin:1.25rem 0 0;
+ padding:.85rem 1rem;
+ border:1px solid #c9b99d;
+ border-left:3px solid var(--ps-gold);
+ border-radius:.35rem;
+ background:#fffaf0;
+ scroll-margin-top:calc(var(--ps-top) + 1rem);
+}
+body[data-view=course] #workspace .ps-course-feedback[data-tone=success]{
+ border-color:#c5d6be;
+ border-left-color:#547753;
+ background:#f2f7ee;
+}
+body[data-view=course] #workspace .ps-course-feedback[data-tone=review]{
+ border-color:#dfc7ba;
+ border-left-color:#a45b48;
+ background:#fff4ef;
+}
+body[data-view=course] #paper .ps-course-feedback-title{
+ margin:0 0 .3rem;
+ font-size:1.5rem;
+ line-height:1.25;
+}
+body[data-view=course] #paper .ps-course-feedback p{
+ margin:0;
+ color:var(--ps-fg);
+ font:1rem/1.55 var(--ps-sans);
+}
+body[data-view=course] #workspace details.ps-course-help{
+ margin:1.25rem 0 0;
+ padding:0;
+ border-top:1px solid var(--ps-rule);
+}
+body[data-view=course] #workspace .ps-course-help>summary,
+body[data-view=course] #workspace .ps-course-support details>summary{
+ min-height:2.75rem;
+ padding:.65rem .15rem;
+ font:1rem/1.5 var(--ps-sans);
+}
+body[data-view=course] #workspace .ps-course-help[open]>summary{
+ margin-bottom:.25rem;
+}
+body[data-view=course] #paper .ps-course-help p{
+ font:1rem/1.6 var(--ps-sans);
+ margin:.5rem 0 .85rem;
+ overflow-wrap:anywhere;
+}
+body[data-view=course] #workspace .ps-course-footer{
+ display:flex;
+ flex-wrap:wrap;
+ gap:.5rem 1.2rem;
+ margin-top:1.4rem;
+ padding-top:.7rem;
+ border-top:1px solid var(--ps-rule);
+ font:.875rem/1.55 var(--ps-sans);
+}
+body[data-view=course] #workspace .ps-course-footer>a{
+ display:inline-flex;
+ align-items:center;
+ min-height:2.75rem;
+}
+body[data-view=course] #workspace .ps-course-footer:empty{display:none}
+body[data-view=course] #workspace #details.ps-course-support>h3{
+ margin-top:.5rem;
+}
+body[data-view=course] #workspace .ps-course-support details{
+ margin:1rem 0 0;
+ padding:0;
+}
+body[data-view=course] #workspace .ps-course-support details p{
+ font:1rem/1.55 var(--ps-sans);
+}
+body[data-view=course] #workspace .ps-course-support details a{
+ display:block;
+ padding:.5rem 0;
+ font:1rem/1.5 var(--ps-sans);
+}
+/* Author display rules must never reveal an inactive control or empty state. */
+body[data-view=course] #workspace .ps-course [hidden]{
+ display:none!important;
+}
+/* Keep the shared feedback action reachable without covering an exercise. */
+@media(max-width:980px){
+ body[data-view=course] #ebs-feedback{margin:0 var(--ps-pad) 1.5rem}
+ body[data-view=course] #ebs-feedback-launch{position:static;width:fit-content}
+}
+@media(max-width:540px){
+ body[data-view=course] #paper #page-title{
+  margin-bottom:.35rem;
+  padding-bottom:.65rem;
+ }
+ body[data-view=course] #workspace .ps-course-meta{
+  margin-bottom:1rem;
+ }
+ body[data-view=course] #paper .ps-course-question{
+  font-size:1.55rem;
+ }
+ body[data-view=course] #workspace .ps-course-stimulus{
+  padding:.55rem .8rem;
+ }
+ body[data-view=course] #workspace .ps-course-option{
+  padding:.65rem .7rem;
+ }
+ body[data-view=course] #workspace .ps-course-actions>button,
+ body[data-view=course] #workspace .ps-course-next>button{
+  width:100%;
+ }
+}
+@media(forced-colors:active){
+ body[data-view=course] #workspace .ps-course-option.is-selected{
+  outline:2px solid Highlight;
+  outline-offset:-3px;
+ }
+ body[data-view=course] #workspace .ps-course-option.is-correct,
+ body[data-view=course] #workspace .ps-course-option.is-incorrect{
+  border-width:2px;
+ }
+}
