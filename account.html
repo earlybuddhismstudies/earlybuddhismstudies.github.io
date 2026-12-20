@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Study account — Early Buddhism Studies</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/assets/style.css?v=open-editorial-1">
+<style>
+#study-login{max-width:29rem;margin:2rem auto;padding:1rem;color:#49392a}
+#study-login [hidden]{display:none!important}
+#study-login input{display:block;width:100%;box-sizing:border-box;font:inherit;padding:.6rem;margin:.3rem 0 1rem;border:1px solid #cdb594;border-radius:.4rem}
+#study-login button{font:inherit;border:1px solid #cdb594;background:#faf4e9;color:#75421d;padding:.5rem .9rem;border-radius:2rem;cursor:pointer;margin:0 .4rem .6rem 0}
+#study-login button[type=submit]{background:#804d24;color:white}
+</style>
+<script defer src="/assets/site-navigation.js"></script>
+</head><body><header>EARLY BUDDHISM STUDIES</header>
+<main><section id="study-login" data-no-pali-lookup>
+<h1>Study account</h1>
+<p id="account-state" role="status">Connecting to account service…</p>
+<form hidden method="post">
+<label>Email<input type="email" name="email" autocomplete="email" required></label>
+<label>Password<input type="password" name="password" autocomplete="current-password" minlength="6" required></label>
+<button type="submit">Log in</button>
+<button type="button" id="register">Create account</button>
+<button type="button" id="reset-password">Reset password</button>
+</form>
+<button hidden id="logout">Log out</button>
+<p><a id="return-study" href="/">Return to Early Buddhism Studies</a></p>
+</section></main>
+<script type="module">
+const state=document.querySelector('#account-state');
+const form=document.querySelector('#study-login form');
+const logout=document.querySelector('#logout');
+const back=document.querySelector('#return-study');
+if(document.referrer){
+  const from=new URL(document.referrer);
+  if(from.origin===location.origin && from.pathname!==location.pathname){
+    back.href=from.href;
+    back.textContent='Return to previous page';
+  }
+}
+try {
+  const {logoutStudyAccount}=await import('/assets/study-account.js?v=account1');
+  const {getAuth,onAuthStateChanged,signInWithEmailAndPassword,createUserWithEmailAndPassword,sendPasswordResetEmail}=await import('https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js');
+  const auth=getAuth();
+  const {email,password}=form.elements;
+  onAuthStateChanged(auth,user=>{
+    form.hidden=!!user;
+    logout.hidden=!user;
+    state.textContent=user?'Signed in · '+user.email:'Use your study account across Early Buddhism Studies.';
+  },()=>{state.textContent='Account service unavailable. Please reload the page.'});
+  async function submit(action,reset=false){
+    if(!(reset?email:form).reportValidity())return;
+    const buttons=form.querySelectorAll('button');
+    buttons.forEach(b=>b.disabled=true);
+    try {
+      if(reset){
+        await action(auth,email.value.trim());
+        state.textContent='If the account exists, a reset email will be sent.';
+      }else await action(auth,email.value.trim(),password.value);
+    }catch(error){
+      state.textContent='Account action failed. Please try again. '+(error.code||'');
+    }finally{
+      password.value='';
+      buttons.forEach(b=>b.disabled=false);
+    }
+  }
+  form.onsubmit=e=>{e.preventDefault();submit(signInWithEmailAndPassword)};
+  document.querySelector('#register').onclick=()=>submit(createUserWithEmailAndPassword);
+  document.querySelector('#reset-password').onclick=()=>submit(sendPasswordResetEmail,true);
+  logout.onclick=async()=>{
+    logout.disabled=true;
+    await logoutStudyAccount();
+    if(auth.currentUser)state.textContent='Logout failed. Please retry.';
+    logout.disabled=false;
+  };
+}catch{state.textContent='Account service unavailable. Please reload the page.'}
+</script></body></html>
