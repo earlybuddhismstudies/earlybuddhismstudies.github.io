@@ -7,11 +7,14 @@ import {curriculum,suttaPaths,segments,guidedLines,grammarEligible,orderEligible
 import {notes,translationHint,readingKey,readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=resume-1';
 import {record,historyFor,wordId,grammarId,stage,nextGap,setManualMastery,isManuallyMastered} from '/assets/pali-learning.js?v=course-controls-1';
 import {data,openStudy,lookup,verses,norm,words} from '/assets/pali-db.js';
-import {createAnswerExercise} from './course-exercise.js?v=clear-1';
+import {createAnswerExercise} from './course-exercise.js?v=lesson-1';
 import {nextCourseItem,postponeCourseItems,resumeCourseItems,deferredCourseItems} from './course-queue.js?v=controls-1';
+import {guidedLessons} from './guided-lessons.js?v=1';
+import {normalizeLessonSession,startLessonSession} from './lesson-session.js?v=1';
+import {createLessonOverview,createGuidedLesson} from './guided-lesson-ui.js?v=1';
 const $=id=>document.getElementById(id),app=$('app'),source=$('source');
 const params=new URLSearchParams(location.search);
-const tools={home:'Overview',course:'Guided course',studio:'Sutta Reading',knowledge:'My knowledge',read:'Reading trainer',words:'Personal vocabulary',ready:'Reading readiness',grammar:'Grammar',build:'Sentence builder',translate:'Translation',listen:'Listening'};
+const tools={home:'Overview',course:'Guided course',lesson:'Guided lesson',practice:'Skill practice',studio:'Sutta Reading',knowledge:'My knowledge',read:'Reading trainer',words:'Personal vocabulary',ready:'Reading readiness',grammar:'Grammar',build:'Sentence builder',translate:'Translation',listen:'Listening'};
 function node(tag,text='',cls=''){const e=document.createElement(tag);e.className=cls;e.textContent=text;return e}
 const a=(name,url)=>Object.assign(node('a',name),{href:url});
 const btn=(name,fn,cls='')=>Object.assign(node('button',name,cls),{onclick:fn});
@@ -61,9 +64,9 @@ function progress(items){
 let captureReading=null,readingReturn=null;
 function go(x,items=null){
  if(tab==='read'&&items)readingReturn=captureReading?.()||null;
- else if(!items||tab!=='course')readingReturn=null;
+ else if(!items||!['practice','build'].includes(tab))readingReturn=null;
  focusItem=x;scope=items;
- if(tab==='course')render();else location.hash='course';
+ if(tab==='practice')render();else location.hash='practice';
 }
 function observedPanel(t){
  const ranks=candidateRanks(db,t);
@@ -322,7 +325,7 @@ function courseOptions(x,pool){
  panel.append(label,note,actions,node('p','Continue later sets these skills aside for 24 hours. You can resume them at any time in My knowledge.','ps-course-options-note'),node('p','Mark as mastered records your own assessment. Your previous answers stay in your learning record.','ps-course-options-note'));
  describe();return panel;
 }
-function course(){
+function practice(){
  const pool=scope||plan.all,x=focusItem||nextCourseItem(pool,skill,state.courseDeferred);
  if(x?.kind==='order')focusItem=null;
  const section=node('section','','ps-course');add(section);
@@ -332,7 +335,8 @@ function course(){
   notice.append(btn('Dismiss',()=>{courseNotice=null;notice.remove()}));section.append(notice);
  }
  const footer=node('div','','ps-course-footer');
- if(scope)footer.append(btn('Return to full course',()=>go(null)),a('Return to reading','#read'));
+ if(scope)footer.append(btn('Practise all skills',()=>go(null)),a('Return to reading','#read'));
+ footer.append(a('Guided lessons','#course'));
  if(!x){
   const paused=deferredCourseItems(pool.filter(item=>skill(item)!=='Mastered'),state.courseDeferred),empty=node('div','','ps-course-paused');
   empty.append(node('h2',paused.length?'Saved for later':'You’re up to date'));
@@ -406,6 +410,30 @@ function course(){
    else{go(next,scope);focusCourseTask()}
   }
  }),footer);
+}
+function currentLesson(){return guidedLessons.find(item=>item.id===state.lessonId)||guidedLessons[0]}
+function currentLessonSession(){const lesson=currentLesson();return normalizeLessonSession(lesson,state.lessonSessions?.[lesson.id])}
+function saveLessonSession(session){
+ const lesson=currentLesson();state.lessonId=lesson.id;state.lessonSessions??={};state.lessonSessions[lesson.id]=session;return save();
+}
+function renderLesson(){
+ render();const target=$('lesson-heading')||$('course-question')||headline;target.tabIndex=-1;target.focus({preventScroll:true});
+}
+function beginLesson(){
+ const lesson=currentLesson(),previous=state.lessonSessions?.[lesson.id];
+ if(previous){state.lessonHistory??={};state.lessonHistory[lesson.id]??=[];state.lessonHistory[lesson.id].push(previous)}
+ saveLessonSession(startLessonSession(lesson));
+ if(tab==='lesson')renderLesson();else location.hash='lesson';
+}
+function course(){
+ const lesson=currentLesson(),session=currentLessonSession();
+ const history=(state.lessonHistory?.[lesson.id]||[]).map(entry=>normalizeLessonSession(lesson,entry)).filter(Boolean);
+ add(createLessonOverview({lesson,session,history,onStart:beginLesson,onResume:()=>{location.hash='lesson'}}));
+}
+function lesson(){
+ const current=currentLesson(),session=currentLessonSession();
+ if(!session){course();return}
+ add(createGuidedLesson({lesson:current,session,onSession:saveLessonSession,onRender:renderLesson,onPause:()=>{if(save())location.hash='course'},onRestart:beginLesson}));
 }
 function knowledge(){
  add(progress(plan.all),p('Select a section to see individual gaps. Search all sections by spelling, meaning or grammatical label.'));
@@ -525,16 +553,24 @@ function railTitle(text){
 }
 function setupPage(){
  const isRead=tab==='read',trail=$('trail');
- document.body.dataset.view=tab;
+ document.body.dataset.view=['lesson','practice'].includes(tab)?'course':tab;
+ document.body.dataset.courseView=tab;
  document.body.classList.remove('ps-selected');
- active=null;details.replaceChildren();details.classList.toggle('ps-course-support',tab==='course');rail.scrollTop=0;
- const [title,sub]=isRead?titleFor(line):[tab==='home'?'My Pāli Studies':tools[tab],''];
+ active=null;details.replaceChildren();details.classList.toggle('ps-course-support',['course','lesson','practice'].includes(tab));rail.scrollTop=0;
+ const [title,sub]=isRead?titleFor(line):[tab==='home'?'My Pāli Studies':tab==='lesson'?currentLesson().title:tools[tab],''];
  headline.textContent=title;$('subtitle').textContent=sub;document.title=title+' — Early Buddhism Studies';
  const names={mn:'Majjhima Nikāya',dn:'Dīgha Nikāya',an:'Aṅguttara Nikāya',sn:'Saṁyutta Nikāya'};
  trail.replaceChildren(a(isRead?'Sutta Reading':'Pāli Studies',isRead?'#studio':'/pali/'),node('span','/'),isRead?(names[line.ref.slice(0,2)]||'Reading trainer'):tools[tab]);
  railTitle(isRead?'Word analysis':'My studies');
  if(isRead){closeAnalysis();return}
- if(tab==='course'){
+ if(tab==='course'||tab==='lesson'){
+  const lesson=currentLesson();railTitle('Lesson support');
+  details.append(node('h3','Your reading goal'),p(lesson.goal),a(lesson.reference,lesson.sourceUrl));
+  const method=node('details');method.append(node('summary','About this lesson'),p('Six questions, with a short explanation before each one. You can leave and return to the same point.'),p('Lesson answers record guided practice. They do not automatically mark vocabulary or grammar as mastered.'),p('Your lesson and skill records are saved for the current profile in this browser.'));
+  const resources=node('details');resources.append(node('summary','More practice'),a('Skill practice','#practice'),node('br'),a('My knowledge','#knowledge'),node('br'),a('Sutta Reading','#studio'));
+  details.append(method,resources);return
+ }
+ if(tab==='practice'){
   railTitle('Course support');
   details.append(node('h3','Course progress'),progress(plan.all),a('My knowledge','#knowledge'));
   const method=node('details');method.append(node('summary','How progress works'),p('The course revisits due items and fills individual gaps in order. Two unaided successes mark a skill as mastered until review.'),p('Choosing an option does not record an answer. Use Check answer when you are ready. Opening the answer and explanation makes that exercise a study round.'),p('Focused practice and the full course share the same learning record.'));
@@ -557,7 +593,8 @@ function setupPage(){
 }
 function home(){
  const start=node('section','','intro');
- start.append(node('h2','Continue learning'),p('Begin with the alphabet, or pick up the first skill you still need to practise.'),a('Guided course →','#course'));
+ const session=currentLessonSession(),continuing=session&&session.phase!=='complete';
+ start.append(node('h2','Continue learning'),p(continuing?'Continue your saved lesson, one short explanation and question at a time.':'Learn to read a short early Buddhist passage, with a clear goal and six questions.'),a(continuing?'Continue lesson':'Guided course',continuing?'#lesson':'#course'));
  const text=node('section','','intro');text.append(node('h2','Explore a text'),p('Read a discourse at your own pace. Practise its words, inflections and sentence structure as you go.'),a('Open Sutta Reading →','#studio'));
  const daily=node('section','','intro');daily.append(node('h2','Today’s reviews'),p(due().length?due().length+' words are ready for review.':'Your personal review queue is clear.'),a('Personal vocabulary →','#words'));
  add(start,text,daily);
@@ -1044,13 +1081,13 @@ function render(){
  window.speechSynthesis?.cancel();if(track){URL.revokeObjectURL(track);track=null}
  tab=location.hash.slice(1);if(!Object.hasOwn(tools,tab))tab='home';
  captureReading=null;
- if(tab!=='read'&&tab!=='course')readingReturn=null;
+ if(!['read','practice','build'].includes(tab))readingReturn=null;
  app.replaceChildren();source.replaceChildren();setupPage();
  window.scrollTo(0,0);
- if(tab!=='course'&&tab!=='build'){scope=null;focusItem=null}
- if(!['home','ready','words','course','studio','knowledge'].includes(tab))controls();
+ if(tab!=='practice'&&tab!=='build'){scope=null;focusItem=null}
+ if(!['home','ready','words','course','lesson','practice','studio','knowledge'].includes(tab))controls();
 
- ({home,course,studio,knowledge,words:vocabulary,read:reader,ready:readiness,grammar,build:()=>builder(),translate:()=>translation(),listen:()=>translation(true)})[tab]();
+ ({home,course,lesson,practice,studio,knowledge,words:vocabulary,read:reader,ready:readiness,grammar,build:()=>builder(),translate:()=>translation(),listen:()=>translation(true)})[tab]();
 }
 async function start(id){
  const loading=++profileLoadRequest,current=()=>loading===profileLoadRequest&&uid===id;
@@ -1060,6 +1097,8 @@ async function start(id){
  readingReturn=captureReading=courseNotice=null;
  uid=id;ledger=historyFor(uid);focusItem=scope=null;state={items:{},done:{},...read('ebs-pali-study-v1-'+uid)};
  if(!state.courseDeferred||typeof state.courseDeferred!=='object'||Array.isArray(state.courseDeferred))state.courseDeferred={};
+ for(const field of ['lessonSessions','lessonHistory'])if(!state[field]||typeof state[field]!=='object'||Array.isArray(state[field]))state[field]={};
+ for(const id of Object.keys(state.lessonHistory))if(!Array.isArray(state.lessonHistory[id]))state.lessonHistory[id]=[];
  frequency=read('pali-frequency-v1-'+uid).cards||{};
  const ref=params.get('nikaya')||(params.has('mn')?'mn'+params.get('mn'):'');
  if(location.hash==='#read'&&ref){

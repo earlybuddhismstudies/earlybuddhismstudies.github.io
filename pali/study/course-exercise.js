@@ -3,7 +3,7 @@ const el=(tag,text='',className='')=>{
  const node=document.createElement(tag);node.textContent=text;node.className=className;return node;
 };
 
-export function createAnswerExercise({choices,answer,explanation,onStudy,onSubmit,onContinue,answerLanguage}){
+export function createAnswerExercise({choices,answer,explanation,onStudy,onSubmit,onContinue,answerLanguage,initialChoice,initialAssisted=false,initialAttempt,initialFeedback,onSelect}){
  const fragment=document.createDocumentFragment();
  const form=el('form','','ps-course-form'),answers=el('fieldset','','ps-course-answers');
  const studyOnly=choices.length===1;
@@ -25,7 +25,11 @@ export function createAnswerExercise({choices,answer,explanation,onStudy,onSubmi
  const navigation=el('div','','ps-course-next');navigation.hidden=true;
  const next=el('button','Next exercise','primary');next.type='button';next.onclick=()=>onContinue();
  navigation.append(next);
- let selected=studyOnly?answer:null,submitted=false,assisted=false;
+ const validChoice=value=>typeof value==='string'&&choices.includes(value);
+ const restoredAttempt=validChoice(initialAttempt?.selected)?initialAttempt:null;
+ let selected=restoredAttempt?restoredAttempt.selected:validChoice(initialChoice)?initialChoice:studyOnly?answer:null;
+ let submitted=!!restoredAttempt,assisted=initialAssisted===true||restoredAttempt?.assisted===true;
+ check.disabled=selected===null;
  const options=[];
  for(const [index,value] of choices.entries()){
   const option=el('label','','ps-course-option');
@@ -33,11 +37,12 @@ export function createAnswerExercise({choices,answer,explanation,onStudy,onSubmi
   const text=el('span',value,'ps-course-option-text');if(answerLanguage)text.lang=answerLanguage;
   const state=el('small','','ps-course-option-state');state.hidden=true;
   option.append(input,text,state);answers.append(option);options.push({option,input,state,value});
-  input.checked=studyOnly;option.classList.toggle('is-selected',studyOnly);
+  input.checked=value===selected;option.classList.toggle('is-selected',input.checked);
   input.onchange=()=>{
-   if(submitted)return;
+   if(submitted||!input.checked)return;
    selected=value;check.disabled=false;
    for(const item of options)item.option.classList.toggle('is-selected',item.input.checked);
+   onSelect?.(value);
   };
  }
  function revealHelp(){
@@ -47,14 +52,10 @@ export function createAnswerExercise({choices,answer,explanation,onStudy,onSubmi
  // Capture the user's opening action before a later close can coalesce toggle events.
  summary.addEventListener('click',()=>{if(!help.open)revealHelp()});
  help.addEventListener('toggle',()=>{if(help.open)revealHelp()});
- form.onsubmit=event=>{
-  event.preventDefault();
-  if(submitted||selected===null)return;
-  submitted=true;
-  const correct=selected===answer,withHelp=assisted||help.open||studyOnly;
-  const result=onSubmit({correct,assisted:withHelp})||{};
+ function renderResult(correct,withHelp,result={},moveFocus=false){
   for(const item of options){
    const chosen=item.value===selected,right=item.value===answer;
+   item.input.checked=chosen;
    item.input.disabled=true;
    item.option.classList.toggle('is-selected',chosen);
    item.option.classList.toggle('is-correct',right);
@@ -69,8 +70,18 @@ export function createAnswerExercise({choices,answer,explanation,onStudy,onSubmi
   feedback.hidden=false;
   helpNote.hidden=true;summary.textContent='Answer and explanation';help.open=true;
   next.textContent=result.nextLabel||'Next exercise';navigation.hidden=false;
-  heading.focus({preventScroll:true});feedback.scrollIntoView?.({block:'nearest'});
+  if(moveFocus){heading.focus({preventScroll:true});feedback.scrollIntoView?.({block:'nearest'})}
+ }
+ form.onsubmit=event=>{
+  event.preventDefault();
+  if(submitted||selected===null)return;
+  submitted=true;
+  const correct=selected===answer,withHelp=assisted||help.open||studyOnly;
+  const result=onSubmit({correct,assisted:withHelp})||{};
+  renderResult(correct,withHelp,result,true);
  };
  fragment.append(form,feedback,help,navigation);
+ // Reconstruct saved feedback without replaying assessment, help or focus effects.
+ if(restoredAttempt)renderResult(selected===answer,assisted||studyOnly,initialFeedback||{});
  return fragment;
 }

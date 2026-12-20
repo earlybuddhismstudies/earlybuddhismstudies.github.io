@@ -6,6 +6,7 @@
 <output></output><div style="overflow:auto"><iframe title="Test viewport" height="844"></iframe></div>
 <script>
 const frame=document.querySelector('iframe'),sizeSelect=document.querySelector('#size'),pages=document.querySelector('#page');
+pages.add(new Option('Guided lesson','/pali/study/#lesson'));pages.add(new Option('Skill practice','/pali/study/#practice'));
 function resize(){frame.width=sizeSelect.value}
 function openPage(){frame.src=pages.value}
 function check(){const d=frame.contentDocument?.documentElement;if(d)document.querySelector('output').value=d.clientWidth+'px · '+(d.scrollWidth>d.clientWidth?'overflow '+(d.scrollWidth-d.clientWidth)+'px':'fits')}

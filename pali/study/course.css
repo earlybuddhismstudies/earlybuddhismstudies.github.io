@@ -387,3 +387,107 @@ body[data-view=course] #paper .ps-course-paused p{
   display:block;width:100%;margin:.5rem 0;
  }
 }
+
+/* A short reading lesson uses the same exercise controls and open page. */
+body[data-view=course] #workspace :is(.ps-lesson-home,.ps-lesson){
+ min-width:0;overflow-wrap:break-word;
+}
+body[data-view=course] #paper :is(.ps-lesson-home,.ps-lesson,.ps-lesson-teaching,.ps-lesson-readback)>h2{
+ margin:.25rem 0 .65rem;font-size:clamp(1.7rem,2.4vw,2.1rem);line-height:1.2;
+ overflow-wrap:anywhere;
+}
+body[data-view=course] #paper .ps-lesson-goal{
+ margin:.5rem 0;font:1.125rem/1.55 var(--ps-serif);color:var(--ps-fg);
+}
+body[data-view=course] #paper .ps-lesson-meta{
+ margin:.4rem 0 .85rem;font:.875rem/1.55 var(--ps-sans);color:var(--ps-soft);
+}
+body[data-view=course] #paper .pi.ps-lesson-passage{
+ margin:1.1rem 0 .65rem;padding:.35rem 0 .35rem .85rem;
+ border-left:2px solid #c8ae89;font-size:clamp(1.5rem,2.2vw,1.9rem);line-height:1.5;
+ color:var(--ps-fg);overflow-wrap:anywhere;
+}
+body[data-view=course] #paper .ps-lesson-source{
+ margin:.65rem 0 1rem;font:.875rem/1.6 var(--ps-sans);color:var(--ps-soft);
+}
+body[data-view=course] #workspace .ps-lesson-source a{
+ text-decoration:underline;text-underline-offset:.2em;
+}
+body[data-view=course] #workspace .ps-lesson-actions{
+ display:flex;align-items:center;flex-wrap:wrap;gap:.65rem 1rem;margin:1.15rem 0 0;
+}
+body[data-view=course] #workspace .ps-lesson-actions>button{
+ min-height:2.75rem;margin:0;padding:.65rem 1rem;font:500 1rem/1.4 var(--ps-sans);
+ white-space:normal;
+}
+body[data-view=course] #workspace .ps-lesson-actions>a,
+body[data-view=course] #workspace .ps-lesson-other>a{
+ display:inline-flex;align-items:center;min-height:2.75rem;
+ font:1rem/1.5 var(--ps-sans);text-decoration:underline;text-underline-offset:.2em;
+}
+body[data-view=course] #paper :is(.ps-lesson-saved,.ps-lesson-result){
+ margin:.75rem 0 .5rem;font:600 1rem/1.55 var(--ps-sans);color:var(--ps-fg);
+}
+body[data-view=course] #workspace details.ps-lesson-history{
+ margin:1.25rem 0 0;padding:0;
+}
+body[data-view=course] #workspace .ps-lesson-history>summary,
+body[data-view=course] #workspace .ps-lesson details>summary{
+ min-height:2.75rem;padding:.65rem .15rem;font:1rem/1.5 var(--ps-sans);
+}
+body[data-view=course] #paper .ps-lesson-history p{
+ margin:.45rem 0;font:1rem/1.5 var(--ps-sans);
+}
+body[data-view=course] #workspace .ps-lesson-other{
+ margin-top:2rem;padding-top:1.15rem;border-top:1px solid var(--ps-rule);
+}
+body[data-view=course] #paper .ps-lesson-other>h3{
+ margin:0 0 .5rem;font-size:1.5rem;
+}
+body[data-view=course] #workspace .ps-lesson-other>a{
+ display:flex;width:fit-content;max-width:100%;
+}
+body[data-view=course] #workspace .ps-lesson-progress{
+ display:flex;align-items:center;flex-wrap:wrap;gap:.6rem 1rem;margin-bottom:1.3rem;
+}
+body[data-view=course] #paper .ps-lesson-progress>p{margin:0}
+body[data-view=course] #workspace .ps-lesson-progress>progress{width:8rem;height:.35rem}
+body[data-view=course] #paper .ps-lesson-teaching>p:not(.ps-lesson-meta){
+ margin:.65rem 0;font:1.125rem/1.6 var(--ps-serif);color:var(--ps-fg);
+}
+body[data-view=course] #workspace .ps-lesson-teaching>button.primary{margin-top:1rem}
+body[data-view=course] #paper .ps-lesson-recap{
+ margin:1rem 0 1.5rem;padding-left:1.25rem;color:var(--ps-fg);
+ font:1rem/1.6 var(--ps-sans);
+}
+body[data-view=course] #paper .ps-lesson-recap>li{margin:.5rem 0}
+body[data-view=course] #workspace .ps-lesson-readback{
+ margin-top:1.5rem;padding-top:1.25rem;border-top:1px solid var(--ps-rule);
+}
+body[data-view=course] #paper .ps-lesson-translation{
+ margin:.6rem 0;font:1.125rem/1.6 var(--ps-serif);color:var(--ps-fg);
+}
+body[data-view=course] #paper :is(.ps-lesson-other,.ps-lesson-readback)>p:not(.ps-lesson-source,.ps-lesson-passage),
+body[data-view=course] #paper .ps-lesson>p:not(.ps-course-label,.ps-lesson-source,.ps-lesson-result){
+ font:1rem/1.6 var(--ps-sans);
+}
+body[data-view=course] #paper .ps-lesson-note{margin-top:1rem;color:var(--ps-soft)}
+body[data-view=course] #workspace .ps-lesson-footer{
+ margin-top:1.5rem;padding-top:.45rem;border-top:1px solid var(--ps-rule);
+}
+body[data-view=course] #workspace .ps-lesson-footer>button{
+ min-height:2.75rem;margin:0;padding:.65rem 0;border:0;background:none;
+ font:1rem/1.5 var(--ps-sans);color:var(--ps-soft);text-align:left;
+ text-decoration:underline;text-underline-offset:.2em;
+}
+body[data-view=course] #workspace .ps-lesson-footer>button:hover{
+ background:none;color:var(--ps-gold);
+}
+@media(max-width:540px){
+ body[data-view=course] #workspace .ps-lesson-actions{
+  display:grid;grid-template-columns:minmax(0,1fr);gap:.5rem;
+ }
+ body[data-view=course] #workspace .ps-lesson-actions>button,
+ body[data-view=course] #workspace .ps-lesson-teaching>button.primary{width:100%}
+ body[data-view=course] #workspace .ps-lesson-actions>a{padding:.35rem 0}
+}
