@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - 'scripts/inspect-dpd-schema.py'
+      - 'scripts/audit-dpd-coverage.py'
       - '.github/workflows/dpd-inspection.yml'
   workflow_dispatch:
 permissions:
@@ -26,7 +27,17 @@ jobs:
           test -n "$db"
           python3 scripts/inspect-dpd-schema.py "$db" > dpd-schema.json
           cat dpd-schema.json
+      - name: Compare corpus vocabulary with DPD
+        run: |
+          git clone --depth 1 https://github.com/suttacentral/bilara-data.git /tmp/bilara
+          python3 scripts/build-corpus-index.py /tmp/bilara /tmp/corpus.sqlite
+          python3 scripts/export-corpus-vocabulary.py /tmp/corpus.sqlite > vocabulary.tsv
+          python3 scripts/audit-corpus-vocabulary.py vocabulary.tsv
+          python3 scripts/audit-dpd-coverage.py /tmp/dpd/dpd.db vocabulary-missing.tsv
       - uses: actions/upload-artifact@v4
         with:
           name: dpd-schema
-          path: dpd-schema.json
+          path: |
+            dpd-schema.json
+            dpd-coverage.json
+            dpd-matched-candidates.json
