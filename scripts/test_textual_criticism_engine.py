@@ -78,6 +78,14 @@ class Tests(unittest.TestCase):
         self.assertFalse(any(w["relation"]=="direct-parallel" for w in e["witnesses"]))
         self.assertEqual({w["uid"] for w in e["witnesses"] if w["review"]=="original-excerpt-checked"},{"sa789","da12","da10","dn34"})
         self.assertIn("TC-018",cases["TC-001"]["linked_cases"])
+    def test_jhana_formula_relationships(self):
+        cases={e["id"]:e for e in self.d["entries"]}
+        self.assertEqual(cases["TC-004"]["category"],"counterevidence")
+        self.assertEqual({w["uid"] for w in cases["TC-004"]["witnesses"] if w["relation"]=="direct-parallel"},{"ma72"})
+        self.assertTrue(all(w["review"]=="scholar-reported" for w in cases["TC-004"]["witnesses"] if w["uid"].startswith("skt-")))
+        self.assertFalse(any(w["relation"]=="direct-parallel" for w in cases["TC-002"]["witnesses"]))
+        self.assertEqual(cases["TC-019"]["category"],"possible-elaboration")
+        self.assertEqual(cases["TC-020"]["category"],"control")
     def test_scan(self):
         with tempfile.TemporaryDirectory() as t:
             p=pathlib.Path(t)/"test.sqlite"

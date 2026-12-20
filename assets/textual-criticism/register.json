@@ -87,6 +87,11 @@
       "citation": "Noa Ronkin, Abhidharma, Stanford Encyclopedia of Philosophy, section 2",
       "url": "https://plato.stanford.edu/entries/abhidharma/",
       "review": "Selected discussion of Cox (2004), Gethin and dharma categorization checked; secondary report only, not a substitute for reading Cox."
+    },
+    "mindfulness2019": {
+      "citation": "Anālayo (2019), The Role of Mindfulness in the Cultivation of Absorption, Mindfulness 10, 2341–2351",
+      "url": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/rolemindfulnessabsorption.pdf",
+      "review": "Pre-copyedit PDF pp. 6 and 10 (three samādhi types, five factors, Bucknell disagreement) checked; Sanskrit quotations secondary, editions not independently inspected. MĀ 74 citation on PDF p. 6 is a numbering error for MĀ 72, verified against Chinese and Dawn p. 110 n. 48."
     }
   },
   "entries": [
@@ -208,23 +213,45 @@
         {
           "uid": "mn111",
           "locator": "MN III 25–28",
-          "url": "https://suttacentral.net/mn111/en/sujato?highlight=false&lang=en&layout=linebyline&notes=none&reference=none&script=latin",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/pi/mn111.html",
           "review": "original-excerpt-checked",
-          "reading": "Fourth jhāna list repeats upekkhā; third repeats sati in translation; generic items recur across attainments."
+          "reading": "In first three jhāna lists the specific factors use ca through cittekaggatā; recurrent generic inventory begins with phasso without ca. In this edition sati occurs twice in third list; upekkhā twice and vedanā as specific plus generic in fourth; specific and generic saññā recur in immaterial spheres. Last two attainments explicitly describe emergence and retrospect.",
+          "relation": "target",
+          "tradition": "Pāli"
         },
         {
           "uid": "mn43",
           "locator": "MN I 294–295",
-          "url": "https://suttacentral.net/mn43",
-          "review": "identified",
-          "reading": "Comparator for five factors; not a direct discourse parallel."
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/pi/mn43.html",
+          "review": "original-excerpt-checked",
+          "reading": "Five factors of first jhāna and five abandoned hindrances, no one-to-one pairing and no added general mental-factor inventory.",
+          "relation": "related-comparator",
+          "tradition": "Pāli"
+        },
+        {
+          "uid": "ma210",
+          "locator": "T I 788c20",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/lzh/ma210.html",
+          "review": "original-excerpt-checked",
+          "reading": "Five first-jhāna factors correspond to MN 43; this passage is in a parallel to MN 44 rather than the direct parallel to MN 43.",
+          "relation": "related-comparator",
+          "tradition": "MĀ"
+        },
+        {
+          "uid": "ma211",
+          "locator": "T I 791a–b",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/lzh/ma211.html",
+          "review": "original-excerpt-checked",
+          "reading": "Direct parallel to MN 43, not MN 111. First-jhāna question absent from this section according to Anālayo and checked surrounding passage; absence not proof of lateness.",
+          "relation": "related-comparator",
+          "tradition": "MĀ"
         }
       ],
       "scholarship": [
         {
           "source": "dawn",
           "locator": "pp. 100–109",
-          "claim": "Anālayo points to anomalous conjunctions, duplication and rare terminology."
+          "claim": "Anālayo identifies conjunction change, redundant items, rare terminology and edition variation (third jhāna duplicates not in every edition); proposes merging separate lists."
         },
         {
           "source": "comparative",
@@ -235,6 +262,11 @@
           "source": "polak",
           "locator": "abstract; pp. 85–112",
           "claim": "Polak proposes an intrinsic relationship between jhāna and insight; this is a competing model, not proof of interpolation in MN 111."
+        },
+        {
+          "source": "comparative",
+          "locator": "vol. I pp. 272–273 n. 42–43",
+          "claim": "MN 43 five-factor list also occurs in MĀ 210 and Tibetan parallel to MN 44; its absence from MĀ 211 does not necessarily mean late development."
         }
       ],
       "alternatives": [
@@ -243,12 +275,18 @@
       ],
       "counterevidence": [
         "Standard attainment formulas are not the suspected material.",
-        "No known direct parallel does not establish a date or interpolation."
+        "No known direct parallel does not establish a date or interpolation.",
+        "MĀ 210 supports basic five-factor analysis. The duplication in third jhāna varies by edition; fourth includes sati-pārisuddhi versus sati, which may distinguish function. No single diagnostic term proves dating."
       ],
-      "next": "Check current parallel index, all factor repetitions, and MN 43/MĀ 211 before narrowing the passage assessment.",
+      "next": "Pin variant Pāli editions and compare Tibetan quotation (D 4094 ju 8a1 / Q 5595 tu 8b8); investigate other short factor lists and the current parallel index.",
       "phenomenon": "textual-expansion",
-      "direction": "See working assessment and alternatives; no additional direction established in this revision.",
-      "independence": "Witness relationships and genealogical independence require explicit audit; distinct UIDs are not necessarily independent."
+      "direction": "Combination of a generic factor list with attainment-specific lists is plausible; grammatical and repetition evidence supports the proposal but cannot establish a date or direction of borrowing.",
+      "independence": "No known direct parallel to MN 111; MĀ 210 and MN 43 are formula comparators in differently placed dialogues, not independent witnesses to MN 111 itself.",
+      "linked_cases": [
+        "TC-004",
+        "TC-019",
+        "TC-020"
+      ]
     },
     {
       "id": "TC-003",
@@ -319,7 +357,7 @@
     {
       "id": "TC-004",
       "title": "Vicāra without vitakka — counterexample",
-      "passage": "MN III 162; MĀ 72 T I 538c5–6",
+      "passage": "MN III 162; MĀ 72 T I 539b2–4 (also earlier discussions); AN 8.63/MĀ 76",
       "category": "counterevidence",
       "stage": "comparison",
       "hypothesis": "The hypothesis that vicāra without vitakka originated exclusively in later Theravāda Abhidhamma is not supported by the presently checked cross-tradition evidence.",
@@ -327,30 +365,74 @@
         {
           "uid": "mn128",
           "locator": "MN III 162",
-          "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/mn128.html",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/pi/mn128.html",
           "review": "original-excerpt-checked",
-          "reading": "Explicit avitakkampi vicāramattaṃ samādhiṃ bhāvesiṃ in threefold samādhi practice."
+          "reading": "Triple samādhi follows abandoned obstructions; subsequently four additional types, see TC-019.",
+          "relation": "target",
+          "tradition": "Pāli"
         },
         {
           "uid": "ma72",
-          "locator": "T I 538c5–6",
-          "url": "https://www.shidianguji.com/zh/book/FZZ0662/chapter/1ku1tgnv1euq7",
+          "locator": "T I 539b2–4",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/lzh/ma72.html",
           "review": "original-excerpt-checked",
-          "reading": "無覺少觀定 between 有覺有觀定 and 無覺無觀定."
-        },
-        {
-          "uid": "ma76",
-          "locator": "T I 543c20–21",
-          "url": "https://cbetaonline.dila.edu.tw/zh-tw/T0026_018",
-          "review": "original-excerpt-checked",
-          "reading": "Same three expressions in a training discourse; related comparator."
+          "reading": "Chinese triple ending in no vitakka/vicāra, middle 無覺少觀定; later categories differ and earlier discourse discusses inclining between types.",
+          "relation": "direct-parallel",
+          "tradition": "MĀ"
         },
         {
           "uid": "an8.63",
-          "locator": "AN IV 300",
-          "url": "https://suttacentral.net/an8.63",
+          "locator": "AN IV 299–301",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/pi/an8.63.html",
+          "review": "original-excerpt-checked",
+          "reading": "Triple plus other samādhi types developed with liberations of mind and four mindfulness establishments.",
+          "relation": "related-comparator",
+          "tradition": "Pāli"
+        },
+        {
+          "uid": "ma76",
+          "locator": "T I 543c20 ff.",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/lzh/ma76.html",
+          "review": "original-excerpt-checked",
+          "reading": "Parallel of AN 8.63, not MN 128. Triple repeatedly applied to each mindfulness establishment; brahmavihāras follow.",
+          "relation": "related-comparator",
+          "tradition": "MĀ"
+        },
+        {
+          "uid": "dn33",
+          "locator": "DN III 219",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/pi/dn33.html",
+          "review": "original-excerpt-checked",
+          "reading": "Three samādhis listed in the Threes.",
+          "relation": "related-comparator",
+          "tradition": "Pāli"
+        },
+        {
+          "uid": "dn34",
+          "locator": "DN III 274",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/pi/dn34.html",
+          "review": "original-excerpt-checked",
+          "reading": "Three samādhis to be cultivated.",
+          "relation": "related-comparator",
+          "tradition": "Pāli"
+        },
+        {
+          "uid": "skt-sangiti",
+          "locator": "Stache-Rosen 1968 p. 88",
+          "url": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/rolemindfulnessabsorption.pdf",
           "review": "scholar-reported",
-          "reading": "Related threefold concentration series; verify original in next batch."
+          "reading": "Anālayo quotes matching reconstructed Sanskrit list; original edition and fragment not inspected.",
+          "relation": "related-comparator",
+          "tradition": "Sanskrit Sarvāstivāda-related"
+        },
+        {
+          "uid": "skt-dasottara",
+          "locator": "Mittal 1957 p. 58",
+          "url": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/rolemindfulnessabsorption.pdf",
+          "review": "scholar-reported",
+          "reading": "Matching Sanskrit list quoted by Anālayo; original edition and fragment not inspected.",
+          "relation": "related-comparator",
+          "tradition": "Sanskrit Sarvāstivāda-related"
         }
       ],
       "scholarship": [
@@ -363,20 +445,31 @@
           "source": "comparative",
           "locator": "pp. 740–741",
           "claim": "The threefold core is shared, unlike several subsequent classifications."
+        },
+        {
+          "source": "mindfulness2019",
+          "locator": "PDF p. 6",
+          "claim": "Anālayo disputes Bucknell's claim of only one cross-tradition case and cites four pairs: two Pāli/Chinese and two Pāli/Sanskrit. His MĀ 74 reference is a numbering slip; MĀ 72 is the actual witness confirmed in Dawn p. 110 n. 48."
         }
       ],
       "alternatives": [
         "Early shared formulation may nevertheless represent an earlier pre-sectarian development.",
         "A classification of samādhi need not be an additional numbered jhāna.",
-        "Chinese 少 may reflect a different construal of matta; examine translation usage."
+        "Chinese 少 may reflect a different construal of matta; examine translation usage.",
+        "Anālayo Dawn p. 111 interprets the intermediate samādhi as a refinement within the experiential scope of first jhāna, not a fifth numbered jhāna. This remains an interpretation."
       ],
       "counterevidence": [
-        "Both Chinese and Pāli explicitly distinguish the intermediate type; this does not establish the precise meaning of either term or absolute chronology."
+        "Both Chinese and Pāli explicitly distinguish the intermediate type; this does not establish the precise meaning of either term or absolute chronology.",
+        "AN 8.63/MĀ 76 directly checked, further supporting the intermediate samādhi while differing in placement. The Sanskrit evidence is secondary until editions are audited."
       ],
-      "next": "Check AN 8.63/MĀ 76 relation, DN 33 parallels and SN 43; contrast MN 19 and MN 44 without assuming a fixed translation.",
+      "next": "Inspect Sanskrit editions and DN 33/34 Chinese counterparts; test non-linear transitions in MĀ 72 and compare vitakka/vicāra with MN 19 and MN 44.",
       "phenomenon": "methodological-control",
-      "direction": "See working assessment and alternatives; no additional direction established in this revision.",
-      "independence": "Witness relationships and genealogical independence require explicit audit; distinct UIDs are not necessarily independent."
+      "direction": "Shared triple formulation is not exclusively a later Theravāda innovation. Earlier cross-school scholastic development, shared oral formula or transmission borrowing remain possibilities.",
+      "independence": "MN 128/MĀ 72 and AN 8.63/MĀ 76 are two discourse pairs, not four genealogically independent witnesses; DN 33/34 Sanskrit comparators are reported through scholarship.",
+      "linked_cases": [
+        "TC-002",
+        "TC-019"
+      ]
     },
     {
       "id": "TC-005",
@@ -1211,9 +1304,10 @@
         "No independently collated third witness or dated textual insertion establishes direction.",
         "AN 9.36 shares the eleven-predicate formula and deathless orientation with MN 64; it is evidence of formula distribution, not an independent transmission group. Its explicit emergence language is confined to the final two attainments and cannot settle timing for the earlier attainments."
       ],
-      "next": "Pin Pāli and Chinese editions and segment ranges; compare MN 52/MĀ 217 and related formulas, and investigate Tibetan and Sanskrit coverage separately.",
+      "next": "Pin editions and align MN 64/MĀ 205, including Tibetan and Sanskrit coverage; compare TC-020, MN 52/MĀ 217/T 92.",
       "linked_cases": [
-        "TC-016"
+        "TC-016",
+        "TC-020"
       ]
     },
     {
@@ -1291,6 +1385,136 @@
       "linked_cases": [
         "TC-001",
         "TC-012"
+      ]
+    },
+    {
+      "id": "TC-019",
+      "title": "Divergent additional samādhi categories in MN 128 and MĀ 72",
+      "passage": "MN III 162; MĀ 72 T I 539b2–4",
+      "category": "possible-elaboration",
+      "stage": "comparison",
+      "phenomenon": "textual-expansion",
+      "direction": "Anālayo proposes the common triple as older relative to different subsequent categories; exact direction remains uncertain.",
+      "independence": "MN 128 and MĀ 72 direct discourse recensions; AN 8.63/MĀ 76 related pair shows formula distribution, not an independent direct parallel to MN 128.",
+      "hypothesis": "The two recensions may each have supplemented a shared triple with a distinct classification. This is a more specific suspect layer than the middle type without vitakka.",
+      "witnesses": [
+        {
+          "uid": "mn128",
+          "locator": "MN III 162",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/pi/mn128.html",
+          "review": "original-excerpt-checked",
+          "reading": "Announcement of threefold samādhi followed by common triple then with/without pīti, with enjoyment and with equanimity.",
+          "relation": "target",
+          "tradition": "Pāli"
+        },
+        {
+          "uid": "ma72",
+          "locator": "T I 539b2–4",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/lzh/ma72.html",
+          "review": "original-excerpt-checked",
+          "reading": "Common triple then one-sided, varied, limited and immeasurable samādhi; links attainment to cultivation of awakening requisites.",
+          "relation": "direct-parallel",
+          "tradition": "MĀ"
+        },
+        {
+          "uid": "an8.63",
+          "locator": "AN IV 300",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/pi/an8.63.html",
+          "review": "original-excerpt-checked",
+          "reading": "Pāli additional categories recur within a different training discourse.",
+          "relation": "related-comparator",
+          "tradition": "Pāli"
+        },
+        {
+          "uid": "ma76",
+          "locator": "T I 543c20 ff.",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/lzh/ma76.html",
+          "review": "original-excerpt-checked",
+          "reading": "Triple followed by affect-related categories including joy, pleasure and equanimity; additional schema also occurs outside Pāli.",
+          "relation": "related-comparator",
+          "tradition": "MĀ"
+        }
+      ],
+      "scholarship": [
+        {
+          "source": "comparative",
+          "locator": "vol. II pp. 740–741 nn. 267–270",
+          "claim": "Anālayo suggests shared triple is earlier in this context because MN 128 announces three types, with subsequent non-corresponding categories possibly later additions."
+        }
+      ],
+      "alternatives": [
+        "Either recension may have selected categories from a broader pre-existing oral inventory.",
+        "The triple announcement could designate a subset rather than all following categories; differences may be pedagogical."
+      ],
+      "counterevidence": [
+        "MĀ 76 includes additional categories akin to those in MN 128, so these are not intrinsically late or exclusively Theravāda.",
+        "No dated insertion or demonstrated derivation from an Abhidhamma work. Shared triple remains counterevidence to a purely late origin."
+      ],
+      "next": "Check variant editions and Chinese/Sanskrit formula witnesses; compare all occurrences of the affect and extent categories separately.",
+      "linked_cases": [
+        "TC-004",
+        "TC-002"
+      ]
+    },
+    {
+      "id": "TC-020",
+      "title": "Insight descriptions and the eleven or twelve doors in MN 52",
+      "passage": "MN I 349–352; MĀ 217 T I 802b ff.; T 92 T I 916b–c",
+      "category": "control",
+      "stage": "comparison",
+      "phenomenon": "functional-shift",
+      "direction": "Recensions have differing insight formula and scope; neither historical direction nor Abhidhamma attribution established.",
+      "independence": "MN 52 and MĀ 217 direct recensions; T 92 independent translation but possible shared relationship with MĀ; degree of genealogical independence unestablished.",
+      "hypothesis": "Compare less enumerative insight formulations against MN 111 and MN 64. Shared liberation through discernment of attainment need not presuppose exhaustive mental-factor analysis.",
+      "witnesses": [
+        {
+          "uid": "mn52",
+          "locator": "MN I 350–352",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/pi/mn52.html",
+          "review": "original-excerpt-checked",
+          "reading": "Four jhānas, four liberations of mind and first three immaterial attainments: each considered conditioned, intentionally formed, impermanent and subject to cessation; liberation or non-returning; eleven doors.",
+          "relation": "target",
+          "tradition": "Pāli"
+        },
+        {
+          "uid": "ma217",
+          "locator": "T I 802b–c",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/lzh/ma217.html",
+          "review": "original-excerpt-checked",
+          "reading": "Contemplates dharmas as dharmas in relation to four jhānas, four brahmavihāras and all four immaterial attainments; liberation or non-return and twelve doors.",
+          "relation": "direct-parallel",
+          "tradition": "MĀ"
+        },
+        {
+          "uid": "t92",
+          "locator": "T I 916b–c",
+          "url": "https://dharmamitra.org/bo/db/zh/ZH_T01_0092/text",
+          "review": "scholar-reported",
+          "reading": "Scholarly report of similar contemplation and twelve doors; retrieved search excerpt supports the jhāna/contemplation clause; full original still to check.",
+          "relation": "direct-parallel",
+          "tradition": "Chinese separate translation"
+        }
+      ],
+      "scholarship": [
+        {
+          "source": "comparative",
+          "locator": "vol. I pp. 310–312 nn. 7–14",
+          "claim": "Anālayo compares eleven versus twelve doors and conditioned/impermanent versus dharmas-as-dharmas; cautions against assuming the latter necessarily specifies rise and fall given MĀ 98."
+        }
+      ],
+      "alternatives": [
+        "The generic Chinese formula may summarize a more explicit insight instruction, or Pāli may make its content explicit.",
+        "Different scope of immaterial attainments could reflect conflicting practice assumptions or formula expansion."
+      ],
+      "counterevidence": [
+        "Both directly checked versions connect attainments and discernment with liberation or non-returning. Neither establishes that insight must be a separate technique, nor that it is always concurrent.",
+        "MĀ 217 includes neither-perception-nor-non-perception, qualifying any universal claim that this attainment cannot be used as basis for insight.",
+        "Shared reference to jhāna and brahmavihāras does not establish their identity."
+      ],
+      "next": "Verify T 92 full original and Aṅguttara parallel under correct edition-specific numbering; compare SĀ 870 and MN 64.",
+      "linked_cases": [
+        "TC-002",
+        "TC-017"
       ]
     }
   ]
