@@ -6,6 +6,7 @@ on:
       - 'scripts/query-parallel-index.py'
       - 'scripts/enrich-parallel-packets.py'
       - 'scripts/enrich-legacy-parallels.py'
+      - 'scripts/expand-parallel-ranges.py'
       - '.github/workflows/parallel-index.yml'
   workflow_dispatch:
 permissions:
@@ -34,6 +35,8 @@ jobs:
         run: |
           git -C /tmp/sc-data sparse-checkout add html_text
           python3 scripts/enrich-legacy-parallels.py /tmp/sc-data enriched-packets legacy-packets
+      - name: Expand simple reference ranges
+        run: python3 scripts/expand-parallel-ranges.py /tmp/bilara legacy-packets expanded-packets
       - uses: actions/upload-artifact@v4
         with:
           name: parallel-index
@@ -42,3 +45,4 @@ jobs:
             parallel-packets/
             enriched-packets/
             legacy-packets/
+            expanded-packets/
