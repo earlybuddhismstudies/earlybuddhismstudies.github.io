@@ -19,25 +19,20 @@ jobs:
           git -C sc-data sparse-checkout set relationship html_text/lzh/sutta html_text/san/sutta html_text/pgd/sutta html_text/xct/sutta
           git -C sc-data checkout -q --detach FETCH_HEAD
           python3 scripts/build-parallel-index.py sc-data parallel-index.json
-          git init -q cbeta
-          git -C cbeta remote add origin https://github.com/cbeta-org/xml-p5.git
-          git -C cbeta fetch --depth 1 --filter=blob:none origin 7a838f655fbcc8232caccf9c155857e658452779
-          git -C cbeta sparse-checkout set T/T01 T/T02
-          git -C cbeta checkout -q --detach FETCH_HEAD
+          python3 scripts/check_concept_quality.py
+          python3 scripts/check_concept_parallels.py
+          python3 scripts/check_parallel_gaps.py
           python3 - <<'PY'
-          import pathlib,re,json
-          for lang,stem in dict(da='T01n0001',sa='T02n0099',ma='T01n0026',ea='T02n0125').items():
-              f=pathlib.Path('cbeta/T')/stem[:3]/(stem+'.xml')
-              lines=f.read_text().splitlines()
-              m={}
-              for i,l in enumerate(lines):
-                  for lb in re.findall(r'<lb [^>]+>',l):
-                      if 'ed="T"' in lb and 'type="old"' not in lb:
-                          k=re.search(r'n="(\d{4}[abc]\d\d)"',lb)
-                          if k:m.setdefault(k[1],i+1)
-              for p in pathlib.Path('sc-data/html_text/lzh/sutta',lang).rglob('*.html'):
-                  if p.stem not in ["da6","da4","da18","da20","da2","da9","da5","da26","da17","da21","da15","da27","da3","da28","da10","ma98","ma157","ma59","ma3","ma93","ma72","ma154","ma77","ma174","ma68","ma145","ma169","ma194","ma146","ma70","ma201","ma152","ma204","ma20","ma91","ma2","ma76","ma63","ma215","ma187","ma81","ma43","ma178","ma74","ma182","ma10","ma85","ma217","ma183","ma19","ma210","ma36","ma191","ma47","ma89","ma99","ma14","ma207","ma164","ma144","ma205","ma31","ma192","ma42","ma185","ma48","ma206","ma198","ma208","ma84","ma100","ma102","ma82","sa933","sa931","sa932","sa1143","sa1144","sa1183","sa1142","sa855","sa815","sa803","sa810","sa879","sa813","sa568","sa574","sa573","sa593","sa501","sa262","sa236","sa276","sa66","sa43","sa474","sa473","sa482","sa615","sa1095","sa713","sa714","sa718","sa715","sa1306","sa1334","ea17.9","ea17.1","ea42.5","ea42.6","ea45.4","ea49.8","ea21.9","ea19.1","ea40.6","ea44.1","ea43.7","ea39.5","ea39.2","ea39.4","ea12.1","ea51.8","ea51.4","ea37.5","ea37.1","ea27.1","ea31.1","ea13.5"]:continue
-                  points=re.findall(r"id='t(\d{4}[abc]\d\d)'",p.read_text())
-                  ns=[m[k] for k in points if k in m]
-                  print('NIVDATA lines',json.dumps([p.stem,str(f.relative_to('cbeta')),ns[0]-2 if ns else 0,ns[-1]+2 if ns else 0,points[:1]]))
+          import json
+          for pair in json.load(open('parallel-gaps.json'))['concepts']['piti']['pairs']:
+              print('NIVDATA pair',json.dumps([pair['base'],pair['witness']]))
           PY
+          cp assets/search-references.json /tmp/old.json
+          python3 scripts/build-search-references.py
+          python3 - <<'PY'
+          import json
+          old={r['id']:r for r in json.load(open('/tmp/old.json'))}
+          for r in json.load(open('assets/search-references.json')):
+              if r!=old.get(r['id']):print('NIVDATA ref',json.dumps(r,ensure_ascii=False))
+          PY
+          python3 scripts/check_research_status.py
