@@ -24,6 +24,7 @@ class Page(HTMLParser):
         self.content = {s: [] for s in SECTIONS}
         self.active = self.heading = None
         self.hidden = self.depth = self.level = 0
+        self.sections = []
         self.feed(html)
         self.close()
 
@@ -39,6 +40,7 @@ class Page(HTMLParser):
             self.ids[a['id']] += 1
         if tag == 'section':
             self.depth += 1
+            self.sections.append([a.get('id', ''), False])
         if tag == 'h2':
             self.heading = []
         if tag == 'a' and a.get('href'):
@@ -53,13 +55,20 @@ class Page(HTMLParser):
         if tag == 'h2' and self.heading is not None:
             title = ' '.join(''.join(self.heading).lower().split())
             self.heading = None
-            if title in SECTIONS:
+            section, used = self.sections[-1] if self.sections else ('', False)
+            if self.sections:
+                self.sections[-1][1] = True
+            primary = not used and (not section or section in (
+                title.replace(' ', '-'), 'concept-overview', 'occurrence-register', 'related-concepts-new'))
+            if title in SECTIONS and primary:
                 self.headings.append(title)
                 self.active, self.level = title, self.depth
         if tag == 'section':
             if self.depth == self.level:
                 self.active = None
             self.depth -= 1
+            if self.sections:
+                self.sections.pop()
 
     def handle_data(self, text):
         if self.hidden:
@@ -114,7 +123,12 @@ def inspect(path, page):
             other = page if dest == path else read(dest)
             if anchor in other.ids:
                 continue
-            if (anchor == 'phrase-candidates' and 'occurrence-register' in other.ids
+            if (dest == 'concepts-archive.html' and re.fullmatch('[a-z0-9-]+', anchor)
+                    and any('concepts-v2.js' in s for s in other.scripts)
+                    and (ROOT / 'assets/concepts-v2.js').is_file()
+                    and "key:'" + anchor + "'" in (ROOT / 'assets/concepts-v2.js').read_text()):
+                dynamic.append(href)
+            elif (anchor == 'phrase-candidates' and 'occurrence-register' in other.ids
                     and any('site-navigation.js' in s or 'concept-phrase-reader.js' in s for s in other.scripts)
                     and (ROOT / 'assets/concept-phrase-reader.js').is_file()):
                 dynamic.append(href)
@@ -122,6 +136,8 @@ def inspect(path, page):
                 errors.append('missing fragment - ' + href)
     if not sources:
         review.append('no direct SuttaCentral link')
+    elif not any('#' in s for s in sources):
+        review.append('check segment references in linked registers')
     if not PARTIAL.search(' '.join(page.content[SECTIONS[3]] + page.content[SECTIONS[6]])):
         review.append('verify register scope and completion language')
     return dict(errors=sorted(set(errors)), review=review, dynamic=sorted(set(dynamic)),
@@ -146,8 +162,8 @@ def main():
     report = dict(revision=os.getenv('GITHUB_SHA'), pages=pages, page_counts=totals,
                   scope='Indexed concept landing pages. Static HTML only. No textual validation.')
     Path('concept-quality.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n')
-    if not PILOTS <= paths or any(pages[p]['errors'] for p in PILOTS):
-        raise SystemExit('Pilot structure or local links need repair')
+    if not PILOTS <= paths or totals['errors']:
+        raise SystemExit('Indexed structure or local links need repair')
 
 
 if __name__ == '__main__':

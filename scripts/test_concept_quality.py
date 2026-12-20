@@ -31,3 +31,17 @@ class Quality(unittest.TestCase):
     def test_source_links(self):
         row = self.check(extra='<a href="https://suttacentral.net/mn43/pli/ms#9.1">MN 43</a>')
         self.assertEqual(row['segment_links'], 1)
+
+    def test_supplementary_overview(self):
+        row = self.check(extra='<section id="legacy-overview"><h2>Overview</h2>More</section>')
+        self.assertEqual(row['errors'], [])
+
+    def test_nested_heading(self):
+        page = Page('<section id="research-findings"><h2>Research findings</h2><h2>Related concepts</h2></section>')
+        self.assertEqual(page.headings, ['research findings'])
+
+    def test_static_link(self):
+        page = Page('<a href="#missing">Missing</a><p id="here"><a href="#here">OK</a></p>')
+        errors = inspect('concepts.html', page)['errors']
+        self.assertIn('missing fragment - #missing', errors)
+        self.assertNotIn('missing fragment - #here', errors)
