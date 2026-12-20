@@ -4,6 +4,7 @@ on:
     paths:
       - 'scripts/build-parallel-index.py'
       - 'scripts/query-parallel-index.py'
+      - 'scripts/enrich-parallel-packets.py'
       - '.github/workflows/parallel-index.yml'
   workflow_dispatch:
 permissions:
@@ -24,9 +25,14 @@ jobs:
             python3 scripts/query-parallel-index.py parallel-index.json "$uid" > "parallel-packets/$uid.json"
           done
           python3 -c 'import json,pathlib; print([(p.stem,len(json.loads(p.read_text())["candidates"])) for p in sorted(pathlib.Path("parallel-packets").glob("*.json"))])'
+      - name: Attach original texts
+        run: |
+          git clone --depth 1 https://github.com/suttacentral/bilara-data.git /tmp/bilara
+          python3 scripts/enrich-parallel-packets.py /tmp/bilara parallel-packets enriched-packets
       - uses: actions/upload-artifact@v4
         with:
           name: parallel-index
           path: |
             parallel-index.json
             parallel-packets/
+            enriched-packets/
