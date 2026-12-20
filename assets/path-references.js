@@ -21,7 +21,8 @@
   const label = id => id.replace(/^[a-z]+/, code => (names[code] || code.toUpperCase())+' ');
   const studies = new Set();
   const editions = new Set(['cbetaonline.dila.edu.tw','deerpark.app','canon.dharmapearls.net',
-    'bdkamerica.org','accesstoinsight.org','palikanon.com','buddha-vacana.org','bhantesuddhaso.com']);
+    'bdkamerica.org','accesstoinsight.org','palikanon.com','buddha-vacana.org','bhantesuddhaso.com',
+    'agama.buddhason.org','buddhaspace.org','zensoul.org','shidianguji.com']);
   const dialog = document.createElement('dialog');
   dialog.id = 'path-reference';
   dialog.setAttribute('aria-labelledby','path-reference-title');
@@ -55,15 +56,65 @@
     nav.append(a);
   }
 
+  // Match a whole discourse number, never a prefix (MN 19 vs MN 190).
+  const citationPattern = /(?<![\p{L}\p{N}_])((?:MN|DN|AN|SN|MĀ|SĀ|EĀ|DĀ|Snp|Dhp|Iti|Ud))\s*(\d+(?:\.\d+)?)(?![\p{L}\p{N}_]|\.\d)(?::(\d+(?:\.\d+)?))?/giu;
+  const citationId = m => m[1].toLowerCase().replace('ā','a')+m[2];
+  const studyFor = id => studies.has(id) ? id : companions[id];
+  const ignored = 'a,button,summary,select,textarea,script,style,noscript,svg,math,code,pre,template,[contenteditable],[role=button],[role=link],label[for],.home-hero,[data-no-sutta-menu],#path-reference';
+
+  function linkText(node) {
+    const text = node.data;
+    if (!studies.size || !/\d/.test(text)) return;
+    let end = 0, fragment;
+    for (const match of text.matchAll(citationPattern)) {
+      const id = citationId(match);
+      if (!studies.has(studyFor(id))) continue;
+      if (/https?:\/\/\S*$/i.test(text.slice(0,match.index))) continue;
+      if (!fragment) {
+        const parent = node.parentElement;
+        if (!parent || parent.closest(ignored) || parent.closest('label')?.control) return;
+        fragment = document.createDocumentFragment();
+      }
+      fragment.append(text.slice(end,match.index));
+      const a = document.createElement('a');
+      a.textContent = match[0];
+      const segment = match[3] && /^(mn|dn|sn|an)/.test(id) ? '/en/sujato#'+match[3] : '';
+      a.href = 'https://suttacentral.net/'+id+segment;
+      mark(a);
+      fragment.append(a);
+      end = match.index+match[0].length;
+      // Preserve the second member of abbreviated pairs such as SN 36.7–8.
+      const pair = text.slice(end).match(/^([–-])(\d+)(?!\d|\.\d)/);
+      if (pair && !match[3]) {
+        const second = id.replace(/\d+$/,pair[2]);
+        if (studies.has(studyFor(second))) {
+          const b = document.createElement('a');
+          b.href = 'https://suttacentral.net/'+second;
+          b.textContent = pair[2];
+          b.setAttribute('aria-label',label(second));
+          mark(b);
+          fragment.append(pair[1],b);
+          end += pair[0].length;
+        }
+      }
+    }
+    if (fragment) {
+      fragment.append(text.slice(end));
+      node.replaceWith(fragment);
+    }
+  }
+
   function identify(a) {
     if (!(a instanceof HTMLAnchorElement) || a.closest('#path-reference,[data-no-sutta-menu],[contenteditable=true]') ||
-        a.hasAttribute('download') || !a.getAttribute('href') || a.getAttribute('href').trim().startsWith('#')) return;
+        a.hasAttribute('download') || !a.getAttribute('href')) return;
+    const fragment = a.getAttribute('href').trim().startsWith('#');
+    if (fragment && a.closest('nav,[role=navigation],.toc-body,.mobile-toc')) return;
     let url;
     try { url = new URL(a.href); } catch { return; }
     if (!/^https?:$/.test(url.protocol)) return;
     const host = url.hostname.replace(/^www\./,'');
-    const local = url.origin === location.origin && url.pathname.match(/^\/texts\/([a-z]+\d[\da-z.-]*)\.html$/i);
-    if (local && url.pathname === location.pathname && url.hash) return;
+    const local = !fragment && url.origin === location.origin && url.pathname.match(/^\/texts\/([a-z]+\d[\da-z.-]*)\.html$/i);
+    if (local && url.pathname === location.pathname && url.hash && !a.textContent.match(citationPattern)) return;
     let uid = local?.[1], extra;
     if (host === 'suttacentral.net') uid = url.pathname.split('/')[1];
     if (host === 'dhammatalks.org') {
@@ -79,25 +130,33 @@
       extra = 'Dhammatalks';
     }
     // A fascicle or PDF may contain many discourses. Only trust an explicit citation.
-    if (!uid && editions.has(host)) {
-      const match = a.textContent.trim().match(/^(MN|AN|SN|DN|MĀ|SĀ|EĀ|DĀ)\s*(\d+(?:\.\d+)?)(?![\d.–-])/u);
+    const related = url.origin === location.origin && (fragment || /^\/(study\/|research\.html)/.test(url.pathname))
+      && !a.closest('nav,[role=navigation],.toc-body,.mobile-toc,summary') && !a.hasAttribute('role');
+    if (!uid && (editions.has(host) || related)) {
+      const match = Array.from(a.textContent.matchAll(citationPattern)).find(m=>studies.has(studyFor(citationId(m))));
       if (match) {
-        uid = match[1].replace('Ā','A')+match[2];
-        extra = host;
+        uid = citationId(match);
+        extra = related ? 'Original EBS link' : host;
       }
     }
     if (!uid) return;
     uid = uid.toLowerCase();
     const study = (local || studies.has(uid)) ? uid : companions[uid];
     if (!local && !studies.has(study)) return;
-    return {uid, study, local, extra, source:host === 'suttacentral.net'};
+    return {uid, study, local, extra, related, source:host === 'suttacentral.net'};
   }
 
   function readingOptions(a, record) {
-    const {uid,study,local,source,extra} = record;
+    const {uid,study,local,source,extra,related} = record;
     const texts = new Set([uid]);
     const citation = (a.querySelector('.ts-kicker') || a.querySelector('h3') || a).textContent;
-    if (local) {
+    if (related) {
+      for (const m of a.textContent.matchAll(citationPattern)) {
+        const id = citationId(m);
+        if (studies.has(studyFor(id))) texts.add(id);
+      }
+    }
+    if (local || related) {
       for (const match of citation.matchAll(/\b(MĀ|SĀ|EĀ|DĀ)\s*(\d+(?:\.\d+)?)/gu)) {
         texts.add(match[1][0].toLowerCase()+'a'+match[2]);
       }
@@ -109,12 +168,18 @@
     title.textContent = label(uid);
     nav.replaceChildren();
     option('EBS · '+label(study)+' study',local ? a.href : '/texts/'+study+'.html',a);
+    const offered = new Set([study]);
     for (const id of texts) {
+      const other = studyFor(id);
+      if (studies.has(other) && !offered.has(other)) {
+        option('EBS · '+label(other)+' study','/texts/'+other+'.html',a);
+        offered.add(other);
+      }
       const segment = local && id === uid && citation.match(/:(\d+\.\d+)/)?.[1];
       const href = source ? a.href : 'https://suttacentral.net/'+id+(segment ? '/en/sujato#'+segment : '');
       option('SuttaCentral · '+label(id),href,a);
     }
-    if (extra) option(extra+' · '+label(uid),a.href,a);
+    if (extra) option(related ? extra : extra+' · '+label(uid),a.href,a);
   }
 
   const original = new WeakMap();
@@ -137,17 +202,29 @@
     }
   }
   function scan(node) {
-    if (node.nodeType !== 1 || dialog.contains(node)) return;
+    if (dialog.contains(node)) return;
+    if (node.nodeType === Node.TEXT_NODE) return linkText(node);
+    if (node.nodeType !== 1) return;
     if (node.matches('a')) mark(node);
     node.querySelectorAll('a[href]').forEach(mark);
+    if (!studies.size || node.closest(ignored)) return;
+    const walker = document.createTreeWalker(node,NodeFilter.SHOW_TEXT);
+    const pending = [];
+    while (walker.nextNode()) {
+      if (/\d/.test(walker.currentNode.data)) pending.push(walker.currentNode);
+    }
+    pending.forEach(linkText);
   }
   // Registers, quotations, study tools and search results can change after load.
   new MutationObserver(changes => {
     for (const change of changes) {
-      if (change.type === 'attributes') mark(change.target);
+      const anchor = (change.target.parentElement && change.type === 'characterData' ? change.target.parentElement : change.target).closest?.('a');
+      if (anchor) mark(anchor);
+      else if (change.type === 'attributes') mark(change.target);
+      else if (change.type === 'characterData') scan(change.target);
       else change.addedNodes.forEach(scan);
     }
-  }).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['href']});
+  }).observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['href']});
 
   document.addEventListener('click', event => {
     if (event.defaultPrevented || event.button || event.metaKey || event.ctrlKey ||
