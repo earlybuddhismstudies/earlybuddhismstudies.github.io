@@ -9,6 +9,14 @@ class Evidence(unittest.TestCase):
                          if r['concept']=='anapanasati' and r['base']=='an9.1' and r['witness']=='ma57')
         self.page = (ROOT/'study/anapanasati/index.html').read_text()
 
+    def test_grouped_segments(self):
+        del self.item['comparison'], self.item['finding']
+        self.item['originals']['pali'] = 'https://suttacentral.net/an9.1/pli/ms#22-26.2'
+        self.assertEqual(stage(self.item, self.page), 'originals')
+        self.item['originals']['pali'] = 'https://suttacentral.net/an9.1/pli/ms#22-.2'
+        with self.assertRaises(ValueError):
+            stage(self.item, self.page)
+
     def test_levels(self):
         self.assertEqual(stage(None, self.page), 'identified')
         self.assertEqual(stage(self.item, self.page), 'finding')
