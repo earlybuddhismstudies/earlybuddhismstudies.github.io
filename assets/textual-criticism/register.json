@@ -6,7 +6,7 @@
     "dawn": {
       "citation": "Anālayo (2014), The Dawn of Abhidharma",
       "url": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/dawn-abhidharma.pdf",
-      "review": "Selected sections and introduction/conclusion, not continuous full-text read"
+      "review": "Introduction, selected passages across chapters 1–4 and conclusion; continuous full-text read remains pending."
     },
     "comparative": {
       "citation": "Anālayo (2011), A Comparative Study of the Majjhima-nikāya, vols. I–II",
@@ -22,6 +22,16 @@
       "citation": "Sujato & Brahmali, The Authenticity of the Early Buddhist Texts, pp. 70–71",
       "url": "https://ocbs.org/wp-content/uploads/2015/09/authenticity.pdf",
       "review": "Project-supplied PDF, comparison of formula stages reviewed"
+    },
+    "oral": {
+      "citation": "Anālayo (2020), Early Buddhist Oral Transmission and the Problem of Accurate Source Monitoring",
+      "url": "https://doi.org/10.1007/s12671-020-01499-z",
+      "review": "Abstract and introductory Udāna comparison inspected"
+    },
+    "polak": {
+      "citation": "Polak (2016), How Was Liberating Insight Related to the Development of the Four Jhānas in Early Buddhism?",
+      "url": "https://jocbs.org/index.php/jocbs/article/view/136",
+      "review": "Abstract and selected conclusion excerpt checked; independent analysis pending"
     }
   },
   "entries": [
@@ -117,6 +127,11 @@
           "source": "comparative",
           "locator": "p. 635",
           "claim": "No parallel identified in 2011."
+        },
+        {
+          "source": "polak",
+          "locator": "abstract; pp. 85–112",
+          "claim": "Polak proposes an intrinsic relationship between jhāna and insight; this is a competing model, not proof of interpolation in MN 111."
         }
       ],
       "alternatives": [
@@ -381,6 +396,149 @@
         "A plausible loss mechanism must be considered in all suspected additions."
       ],
       "next": "Independently count sections and map the omitted purity."
+    },
+    {
+      "id": "TC-008",
+      "title": "The scope of knowledge — simultaneous omniscience",
+      "passage": "MN II 126–128, MN 90, exchange with Pasenadi",
+      "category": "control",
+      "stage": "comparison",
+      "hypothesis": "Do not infer unlimited factual omniscience from a claim to liberating knowledge of all experience.",
+      "witnesses": [
+        {
+          "uid": "mn90",
+          "locator": "MN II 127–128",
+          "url": "https://suttacentral.net/mn90/en/sujato?highlight=false&lang=en&layout=sidebyside&notes=asterisk&reference=none&script=latin",
+          "review": "original-excerpt-checked",
+          "reading": "sakideva sabbaṁ ñassati, sabbaṁ dakkhiti is explicitly denied."
+        },
+        {
+          "uid": "ma212",
+          "locator": "T I 792c–795b",
+          "url": "https://suttacentral.net/ma212",
+          "review": "scholar-reported",
+          "reading": "Direct Chinese parallel identified; compare qualifier in original."
+        },
+        {
+          "uid": "mn71",
+          "locator": "MN I 482",
+          "url": "https://suttacentral.net/mn71",
+          "review": "scholar-reported",
+          "reading": "Separate discourse rejecting an attributed claim."
+        }
+      ],
+      "scholarship": [
+        {
+          "source": "dawn",
+          "locator": "pp. 117–129",
+          "claim": "Anālayo investigates interpretive broadening of knowledge claims."
+        },
+        {
+          "source": "comparative",
+          "locator": "pp. 389, 519 ff.",
+          "claim": "MN 71 and MN 90 witness survey."
+        }
+      ],
+      "alternatives": [
+        "The qualification simultaneously leaves open claims about sequential knowledge; the discourse is not a denial of every possible meaning of omniscience."
+      ],
+      "counterevidence": [
+        "An interpretive change is distinct from a later insertion into a discourse."
+      ],
+      "next": "Check MĀ 212 and Tibetan witness, then compare AN 4.23/MĀ 137 and MN 26 separately."
+    },
+    {
+      "id": "TC-009",
+      "title": "Setting of the teaching of the Bhaddekaratta verses",
+      "passage": "MN III 200; MĀ 166 T I 698c20; T 77 T I 886b12",
+      "category": "undetermined",
+      "stage": "comparison",
+      "hypothesis": "The heavenly setting is a candidate narrative variation relevant to attribution, not proof of Abhidhamma influence.",
+      "witnesses": [
+        {
+          "uid": "mn134",
+          "locator": "MN III 200",
+          "url": "https://suttacentral.net/mn134",
+          "review": "scholar-reported",
+          "reading": "Teaching reported in the Heaven of the Thirty-three."
+        },
+        {
+          "uid": "ma166",
+          "locator": "T I 698c20",
+          "url": "https://suttacentral.net/ma166/lzh/taisho",
+          "review": "original-excerpt-checked",
+          "reading": "The deva reports that the teaching took place at Rājagṛha in the Bamboo Grove."
+        },
+        {
+          "uid": "t77",
+          "locator": "T I 886b12",
+          "url": "https://suttacentral.net/t77",
+          "review": "scholar-reported",
+          "reading": "Reported to agree on the terrestrial location."
+        }
+      ],
+      "scholarship": [
+        {
+          "source": "dawn",
+          "locator": "p. 156",
+          "claim": "Anālayo notes the location difference when discussing attribution."
+        },
+        {
+          "source": "comparative",
+          "locator": "p. 763",
+          "claim": "Chinese parallel locations agree."
+        },
+        {
+          "source": "oral",
+          "locator": "pp. 2715–2716",
+          "claim": "Narrative or exegetical material can accrete to earlier verse collections; methodology only."
+        }
+      ],
+      "alternatives": [
+        "The terrestrial setting may reflect harmonization or a different narrative tradition; the direction of change is not established by agreement alone."
+      ],
+      "counterevidence": [
+        "The teaching verses and a deva appearing are separate from the disputed setting; no claim about the historicity of devas is made."
+      ],
+      "next": "Collate full original passages including T 77; compare verse versions independently."
+    },
+    {
+      "id": "TC-010",
+      "title": "Abhidhamma as a word versus a distinct textual system",
+      "passage": "AN III 392; AN 6.60 and MĀ 82 T I 557c21",
+      "category": "control",
+      "stage": "identified",
+      "hypothesis": "The occurrence of the word abhidhamma is not by itself evidence that a developed Abhidhamma collection was already authoritative.",
+      "witnesses": [
+        {
+          "uid": "an6.60",
+          "locator": "AN III 392",
+          "url": "https://suttacentral.net/an6.60",
+          "review": "scholar-reported",
+          "reading": "Discussion termed abhidhammakathā."
+        },
+        {
+          "uid": "ma82",
+          "locator": "T I 557c21",
+          "url": "https://suttacentral.net/ma82",
+          "review": "scholar-reported",
+          "reading": "Anālayo associates the counterpart with discussion of teaching and discipline."
+        }
+      ],
+      "scholarship": [
+        {
+          "source": "dawn",
+          "locator": "pp. 69–79",
+          "claim": "Anālayo distinguishes an early referential usage from the later distinct genre."
+        }
+      ],
+      "alternatives": [
+        "Different translation conventions or a change in terminology without a change of content."
+      ],
+      "counterevidence": [
+        "A word match in the corpus is a candidate, not an inference about date or doctrine."
+      ],
+      "next": "Compare MN 32 and its parallel, AN 6.60/MĀ 82, and abhidhamma–abhivinaya collocations."
     }
   ]
 }
