@@ -14,6 +14,8 @@ class Audit(unittest.TestCase):
             b.feed(f'<article id="{uid}" lang="{lang}"><p>example text</p></article>')
         self.assertEqual(b.letters, 0)
 
+        self.assertEqual(b.articles, [['sf11', 'san'], ['sf1', 'en']])
+
     def test_tibetan(self):
         b = Body('d290', 'xct')
         b.feed('<article id="d290" lang="xct"><p>label ཀཁ</p></article>')

@@ -16,10 +16,12 @@ class Body(HTMLParser):
         self.skip = []
         self.letters = 0
         self.markers = set()
+        self.articles = []
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         if tag == 'article':
+            self.articles.append([a.get('id'), a.get('lang')])
             self.active = a.get('id') == self.uid and a.get('lang') == self.lang
         if not self.active:
             return
@@ -75,6 +77,10 @@ def inspect(uid):
                 meta['exact_id'] = uid in body.markers
                 result['status'] = 'collection-only'
                 continue
+            meta['articles'] = body.articles
+            if body.articles != [[uid, lang]]:
+                result['status'] = 'identity-review'
+                continue
             letters = body.letters
         else:
             letters = sum(count(v, lang) for k, v in json.loads(data).items()
@@ -102,6 +108,9 @@ def main():
             raise ValueError(uid)
     if docs['up4.096']['status'] != 'collection-only':
         raise ValueError('Check UP collection')
+    for uid in ('sf81', 'sf259', 'sf279'):
+        if docs[uid]['status'] != 'identity-review':
+            raise ValueError('Recheck changed catalogue identity ' + uid)
     totals = Counter(d['status'] for d in docs.values())
     print('Witness totals', len(docs), len(edges), dict(totals))
     print('Detected', [u for u, d in docs.items() if d['status'] == 'body-detected'])
