@@ -1,5 +1,5 @@
-import {componentLinks} from './component-links.js?v=an557-1';
-import {notes,annotateSegment,combineSegments} from './reading-notes.js?v=an557-1';
+import {componentLinks} from './component-links.js?v=an557-2';
+import {notes,annotateSegment,combineSegments} from './reading-notes.js?v=an557-2';
 import {normalize,wordId,formId,grammarId} from '../../assets/pali-learning.js';
 import {batches,data,words} from '../../assets/pali-db.js';
 const alphabet=[
@@ -27,7 +27,8 @@ export function sourceAbbreviated(l){
 }
 export function orderEligible(l){
  // Sujato abbreviates repeated lists or renders three clauses with one verb.
- if(l.ref==='an5.57'&&l.id.startsWith('sc/'))return !!l.en&&!l.en.includes('…')&&!/^sc\/an5\.57:(?:[234]\.2|[34]\.[14])$/.test(l.id);
+ if(l.ref==='an5.57'&&l.id.startsWith('sc/'))return !!l.lesson&&!!l.alignment&&!sourceAbbreviated(l)&&
+   /^sc\/an5\.57:(1\.(1|2|3|7|8-9)|2\.[134]|[34]\.3)$/.test(l.id);
  return l.ref!=='mn19'||(!!l.en&&!sourceAbbreviated(l)&&!/(?:…|\.{3})/u.test(l.en)&&!compressedMN19.has(l.id));
 }
 export async function curriculum(db,lines){

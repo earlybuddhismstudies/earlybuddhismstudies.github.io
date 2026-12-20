@@ -104,6 +104,7 @@ const localReadings=new Set([
 // AN 5.57 uses the same frequency IDs as the rest of the site. Keep
 // readings without a matching sense in the deck separate from those cards.
 const reflectionCards=new Map([
+ ['atīta — gone beyond','atīta'],
  ['pañca — five','pañca'],['imāni — these','ima'],
  ['jarādhammo — subject to aging','jarādhamma'],
  ['byādhidhammo — subject to illness','byādhidhamma'],
@@ -119,9 +120,9 @@ export function componentLinks(db,l,t){
  return (t.context[0].componentGlosses||[]).map(gloss=>{
   const lemma=(an?reflectionCards:readings).get(gloss),ids=lemma&&db.lemmas.get(lemma);
   const rank=ids?.size===1?[...ids][0]:null;
-  if(!(an?reflectionParts:localReadings).has(gloss))return {gloss,rank};
+  if(!localReadings.has(gloss)&&!(an&&reflectionParts.has(gloss)))return {gloss,rank};
   const [text,sense]=gloss.split(' — ');
   const answer=sense.replace(/ \([^)]*\)$/,'');
-  return {gloss,rank,part:{id:'part:'+l.ref+':'+text,kind:'part',text,answer,l,t,gloss}};
+  return {gloss,rank,part:{id:'part:'+(localReadings.has(gloss)?'mn19':l.ref)+':'+text,kind:'part',text,answer,l,t,gloss}};
  });
 }
