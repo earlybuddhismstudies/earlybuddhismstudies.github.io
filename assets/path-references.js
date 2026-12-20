@@ -8,6 +8,7 @@
 
   // The key is the text to read. The value is the study that discusses it.
   const companions = {
+    ma15:'an10.219',
     ma11:'an3.100',
     sa1077:'mn86', 'sa-2.16':'mn86', 'ea38.6':'mn86', t118:'mn86', t119:'mn86',
     sa930:'sn55.21', 'sn55.22':'sn55.21',
