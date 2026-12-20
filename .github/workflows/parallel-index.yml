@@ -1,0 +1,22 @@
+name: Parallel corpus index
+on:
+  push:
+    paths:
+      - 'scripts/build-parallel-index.py'
+      - '.github/workflows/parallel-index.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git clone --depth 1 --filter=blob:none --sparse https://github.com/suttacentral/sc-data.git /tmp/sc-data
+          git -C /tmp/sc-data sparse-checkout set relationship
+          python3 scripts/build-parallel-index.py /tmp/sc-data parallel-index.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: parallel-index
+          path: parallel-index.json
