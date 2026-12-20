@@ -73,35 +73,39 @@ def assess(files, index):
                 pairs[base, other].add((src, kind, dst))
             else:
                 excluded.add((src, kind, dst))
-    rows = []
+    rows, review = [], []
     for (base, other), edges in sorted(pairs.items()):
         together = refs[base] & refs.get(other, set())
         state = 'same-block' if together else 'elsewhere' if other in refs else 'not-detected'
-        rows.append(dict(base=base, witness=other, status=state, relations=sorted(edges),
-                         shared_blocks=sorted(together)))
+        scopes = sorted({'section' if '#' in src or '#' in dst or kind == 'partial'
+                         else 'unanchored' for src, kind, dst in edges})
+        bucket = rows if other.startswith(('ma','sa','ea','da')) else review
+        bucket.append(dict(base=base, witness=other, status=state, relations=sorted(edges),
+                           scopes=scopes, shared_blocks=sorted(together)))
     return dict(locations={k:sorted(v) for k,v in sorted(refs.items())},
                 bases=bases, unindexed=[k for k in bases if k not in index],
-                excluded=sorted(excluded), pairs=rows)
+                excluded=sorted(excluded), other_for_review=review, pairs=rows)
 
 
 def main():
     data = json.loads(Path('parallel-index.json').read_text())
     pages = json.loads(Path('concept-quality.json').read_text())['pages']
     report = {}
-    lines = ['## Direct parallel candidates', '', 'Check passages manually before drawing conclusions.',
-             '', '| Concept | Cited DN/MN/SN/AN | Same block | Elsewhere | Not detected |',
-             '|---|---:|---:|---:|---:|']
+    lines = ['## Direct Āgama candidates', '', 'Check passages manually before drawing conclusions.',
+             '', '| Concept | Cited DN/MN/SN/AN | Same block | Elsewhere | Not detected | Of these, section only |',
+             '|---|---:|---:|---:|---:|---:|']
     for path in sorted(pages):
         folder = (ROOT/path).parent
         files = ((str(f.relative_to(ROOT)), f.read_text()) for f in sorted(folder.rglob('*.html')))
         row = report[folder.name] = assess(files, data['index'])
         c = Counter(p['status'] for p in row['pairs'])
-        lines.append(f"| {folder.name} | {len(row['bases'])} | {c['same-block']} | {c['elsewhere']} | {c['not-detected']} |")
+        sections = sum(p['status']=='not-detected' and p['scopes']==['section'] for p in row['pairs'])
+        lines.append(f"| {folder.name} | {len(row['bases'])} | {c['same-block']} | {c['elsewhere']} | {c['not-detected']} | {sections} |")
     if not report or not any(p['base']=='mn78' and p['witness']=='ma179'
                              and p['status']=='same-block' for p in report['sila']['pairs']):
         raise ValueError('Check directory, relation types and SIL-R002')
     out = dict(revision=os.getenv('GITHUB_SHA'), source={k:v for k,v in data.items() if k!='index'},
-               scope='Explicit citations only. Locations are file, line, zero-based column. Direct candidates only. No textual validation.',
+               scope='Explicit DN/MN/SN/AN citations to MA/SA/EA/DA. Other materials require separate eligibility review. Locations are file, line, zero-based column. Direct candidates only. No textual validation.',
                concepts=report)
     Path('parallel-gaps.json').write_text(json.dumps(out, ensure_ascii=False)+'\n')
     print('Parallel gaps', len(report), Counter(p['status'] for r in report.values() for p in r['pairs']))

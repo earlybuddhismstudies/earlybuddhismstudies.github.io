@@ -30,3 +30,11 @@ class Gaps(unittest.TestCase):
         self.assertEqual(set(References('<p>SN 22.56–57 SĀ 41–42</p>').refs),
                          {'sn22.56','sn22.57','sa41','sa42'})
         self.assertFalse(References('<p>SN 1.1–2.4</p>').refs)
+
+    def test_scope_and_other_sources(self):
+        r = assess([('page','<p>MN 44</p>')], {'mn44': [
+            ('mn44#14.1-#21.2','full','sa568'), ('mn44','full','t1537.15')]})
+        self.assertEqual(len(r['pairs']), 1)
+        self.assertEqual(r['pairs'][0]['scopes'], ['section'])
+        self.assertEqual(r['other_for_review'][0]['witness'], 't1537.15')
+        self.assertEqual(self.row('<p>MN 78</p>')['pairs'][0]['scopes'], ['section','unanchored'])
