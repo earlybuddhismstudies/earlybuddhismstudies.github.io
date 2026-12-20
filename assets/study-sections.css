@@ -1,0 +1,12 @@
+.study-part > h2[id], .study-topic[id] { scroll-margin-top: 85px; }
+.study-topic + .study-topic { margin-top: 1.8rem; }
+.study-topic > p:not(.ts-status) { max-width: 79ch; line-height: 1.75; }
+.study-topic > h3 { font-size: 1.32rem; margin: 1em 0 .45em; }
+.study-topic > h3:first-child { margin-top: 0; }
+.study-topic h4, .sutta-study-page .ts-rail h3 {
+  font: 600 1.1rem/1.35 var(--ebs-serif);
+  color: var(--ebs-heading);
+  margin: 1.1em 0 .45em;
+}
+.study-topic .ts-card h4 { margin-top: 0; }
+.ts-reading-nav a { scroll-margin-top: 85px; }
