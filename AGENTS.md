@@ -31,7 +31,7 @@ Each concept landing page has a source-cited reader article with a clear introdu
 
 ## Illustration standard across EBS
 
-Use assets/lotus/lotus.webp above the homepage quotations as the primary visual reference for every new or revised illustration. Inspect it and provide it as the style reference when generating art. Match the fine warm grey-brown pen lines, curved hatching, sparse shadows and clean white highlights. Avoid orange, gold or strongly brown washes. Compare at desktop and mobile display sizes. The shared white-lotus.css and lotus-ink.svg adjust older study and Path drawings on screen. For an illustration already matching the lotus, set data-lotus-ink="native" on its img after checking the rendering to avoid lightening it twice. Preserve the reference image.
+Use assets/lotus/lotus.webp above the homepage quotations as the primary visual reference for every new or revised illustration. Inspect it and provide it as the style reference when generating art. Match the fine warm grey-brown pen lines, curved hatching, sparse shadows and clean white highlights. Avoid orange, gold or strongly brown washes. Compare at desktop and mobile display sizes. The shared lotus-ink.css and lotus-ink.svg adjust older study and Path drawings on screen. For an illustration already matching the lotus, set data-lotus-ink="native" on its img after checking the rendering to avoid lightening it twice. Preserve the reference image.
 
 ## Site-wide editorial design standard
 
