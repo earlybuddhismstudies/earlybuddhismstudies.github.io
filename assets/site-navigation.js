@@ -15,7 +15,7 @@
     const inner=document.createElement('div');inner.className='ebs-global-inner';
     const links=document.createElement('div');links.className='ebs-global-links';
     // Keep the search panel and the main menu in the same order.
-    import('/assets/white-lotus.js?v=dhamma-menu3-art3').then(({siteSections,siteCurrent})=>{
+    import('/assets/white-lotus.js?v=concept-art1').then(({siteSections,siteCurrent})=>{
       for(const [, ...entries] of siteSections)for(const [href,label] of entries){
         const a=document.createElement('a');a.href=href;a.textContent=href==='/pali/'?'Pāli Language Studies':label;
         links.append(a);
@@ -52,7 +52,7 @@ if (/^\/study\/[a-z0-9-]+\/(?:index\.html)?$/.test(location.pathname) && !docume
 }
 
 // Shared across research pages, collections and the language studio.
-import('/assets/pali-shell.js?v=dhamma-menu3-art3').catch(console.warn);
+import('/assets/pali-shell.js?v=concept-art1').catch(console.warn);
 
 /* Source quotations: keep citation and translation credit together below the text. */
 function ebsSourceQuoteFooters(){

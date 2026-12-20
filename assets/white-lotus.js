@@ -38,12 +38,102 @@ function collection(rail,legacy,title){
  menu.addEventListener('click',e=>{if(mobile.matches&&e.target.closest('a'))menu.open=false});
  place();
 }
-function concept(){
+const conceptArt = new Map([["sallekha","A carpenter smoothing rough wood symbolizes ethical refinement"],
+ ["chanda","A woman planting a seed symbolizes the wish to act"],
+ ["dhatu","Stone, water, flame and windblown grass symbolize the elements"],
+ ["nekkhamma","A monk with an alms bowl and a distant palace symbolize renunciation"],
+ ["sankappa","Two geese flying together symbolize a shared direction of thought"],
+ ["kammapatha","Footprints at a fork symbolize the choice of a course of action"],
+ ["atammayata","Water resting on a lotus leaf symbolizes non-identification"],
+ ["ajjhatta-bahiddha","A woman and her reflection symbolize inward and outward perspectives"],
+ ["akusala","An uprooted thorny weed symbolizes abandoning unskillful qualities"],
+ ["anapanasati","A nun sits upright, mindful of breathing"],
+ ["anatta","A plantain stem peeled apart in layers illustrates the search for a core"],
+ ["anicca","Fresh, cut and dried fruit symbolize impermanence"],
+ ["anusaya","A shoot growing from a stump symbolizes a latent tendency"],
+ ["anupubbikatha","Steps ascending to a heavenly pavilion symbolize an early part of the gradual teaching"],
+ ["anussati","A woman and a garlanded deva symbolize recollection of the devas"],
+ ["appamada","A man carefully carrying a full bowl of oil symbolizes heedfulness"],
+ ["avijja","Clouds obscuring the sun symbolize ignorance"],
+ ["ayatana","A lute, fruit and flowers suggest objects of the senses"],
+ ["bhava","A germinating seed symbolizes becoming"],
+ ["bhavana","A monk watering a sapling symbolizes cultivation"],
+ ["bojjhanga","An open lotus symbolizes the flowering of the awakening factors"],
+ ["brahmavihara","A woman caring for a bird and a deer symbolizes boundless goodwill"],
+ ["caga","A woman offers a basket of fruit to an older man"],
+ ["cetana","A potter shaping clay symbolizes intention"],
+ ["citta","A polished mirror symbolizes clarity of mind"],
+ ["cittekaggata","Three streams meeting in one bowl symbolize unification of mind"],
+ ["dhammavicaya","A man examining a flowering plant symbolizes investigation"],
+ ["dukkha","A man bent under a heavy bundle symbolizes the burden of suffering"],
+ ["indriya","Five peacock feathers bound together symbolize the five faculties"],
+ ["jhana","A monk meditating beside a spring evokes the joy of collectedness"],
+ ["kaya","A monk takes a deliberate step"],
+ ["mannana","A man measuring his shadow symbolizes self-related conceiving"],
+ ["kusala","A man removing a thorn from a foot symbolizes skillful action"],
+ ["manasikara","A woman examining the roots of rice plants symbolizes careful attention"],
+ ["moha","A rope taking the shape of a cobra symbolizes delusion"],
+ ["nibbana","An extinguished lamp symbolizes the going out of a fire"],
+ ["nimitta","Tracks in the earth illustrate a sign left by a passing animal"],
+ ["nirodha","The last drop from a tipped jar symbolizes cessation"],
+ ["nivarana","Weeds covering the surface of water illustrate an obstacle to clear seeing"],
+ ["panna","An elder holding up a lamp symbolizes discernment"],
+ ["paritta","Three monks reciting together evoke protective recitation"],
+ ["paticcasamuppada","Two bundles of reeds stand by leaning against each other"],
+ ["phassa","A bee touching a blossom symbolizes contact"],
+ ["piti","A joyful woman with hands on her heart symbolizes rapture"],
+ ["rakkha","A bird sheltering its chicks symbolizes protection"],
+ ["samadhi","A mountain reflected in still water symbolizes collectedness"],
+ ["sammaditthi","A traveller seeing the path from a ridge symbolizes right view"],
+ ["sammavayama","A farmer tending seedlings symbolizes right effort"],
+ ["sammasamadhi","A meditator on a supported platform symbolizes collectedness sustained by the path"],
+ ["sankhara","A weaver forming cloth from threads symbolizes formative activity"],
+ ["sanna","Three distinctive leaves illustrate recognition by shape"],
+ ["sati","A watchful gatekeeper symbolizes mindfulness"],
+ ["satipatthana","Four lamps on a tray symbolize the four establishments of mindfulness"],
+ ["sila","A man releasing a bird symbolizes harmless conduct"],
+ ["sotapatti","A woman stepping into flowing water symbolizes stream-entry"],
+ ["sukha","A deva resting among lotuses illustrates heavenly happiness"],
+ ["tanha","A thirsty traveller drinking from a dwindling pool symbolizes craving"],
+ ["upadana","A hand tightly gripping firewood symbolizes clinging"],
+ ["upekkha","Level scales symbolize equanimity"],
+ ["vedana","Soft petals and sharp thorns evoke pleasant and painful feeling"],
+ ["vicara","A man examining a carving symbolizes sustained consideration"],
+ ["vitakka","A craftsman sighting along an arrow symbolizes directed thought"],
+ ["viraga","A necklace set aside beside an empty box symbolizes fading desire"],
+ ["viveka","A solitary monk sits near a secluded hillside hut"],
+ ["vossagga","An open hand letting a bodhi leaf fall symbolizes relinquishment"]]);
+function conceptImage(path){
+ const slug=path.match(/^\/study\/([a-z0-9-]+)\/(?:index\.html)?$/)?.[1];
+ if(!conceptArt.has(slug))return null;
+ const image=artwork('concepts/'+slug);
+ image.alt=conceptArt.get(slug);
+ image.width=540;
+ image.height=360;
+ image.style.maskImage='none';
+ image.dataset.conceptArt=slug;
+ return image;
+}
+function concept(image){
  const rail=document.querySelector('.wrap .evidence-rail');
- if(!rail||rail.querySelector('.wl-art'))return;
+ if(!rail||rail.querySelector('.wl-context'))return;
  const side=document.querySelector('.wrap>.sidebar');
- const top=make('div','wl-context');top.append(artwork('bodhi'));
+ const top=make('div','wl-context');
  disclosure(top,side,'Article navigation');rail.prepend(top);
+ if(!image){top.prepend(artwork('bodhi'));return}
+ const heading=document.querySelector('main .article-heading h1');
+ const narrow=matchMedia('(max-width:980px)');
+ const place=()=>{
+  if(heading&&narrow.matches){
+   image.style.maxWidth='215px';
+   heading.after(image);
+  }else{
+   image.style.maxWidth='';
+   top.prepend(image);
+  }
+ };
+ narrow.addEventListener('change',place);
+ place();
 }
 // The public anthology is also the source of the homepage rotation.
 // Keep a small fallback for offline visits and a failed anthology request.
@@ -141,7 +231,8 @@ export function decorate(path,language){
    else document.querySelector('main h1,.hub h1')?.before(artwork(art));
    return;
  }
- if(body.classList.contains('concept-article-page')){concept();return}
+ const conceptIllustration=study?conceptImage(path):null;
+ if(body.classList.contains('concept-article-page')){concept(conceptIllustration);return}
  if(language)body.classList.add('wl-hub');
  const rail=make('aside','wl-rail');rail.setAttribute('aria-label','Study resources');rail.setAttribute('data-no-pali-lookup','');
  const id=path.match(/^\/texts\/([a-z0-9._-]+)\.html$/)?.[1];
@@ -160,7 +251,7 @@ export function decorate(path,language){
   };
   narrow.addEventListener('change',placeArt);
   placeArt();
- }else rail.append(artwork(art));
+ }else rail.append(conceptIllustration||artwork(art));
  const guide=link('/project-guide.html','Read the project guide →');
  if(home){
   rail.append(homeQuote());
@@ -197,11 +288,11 @@ export function decorate(path,language){
   }
   if(study){
    const legacy=document.querySelector('body>.wiki-sidebar');
-   if(legacy){
-    const attach=()=>{if(body.classList.contains('concept-article-page')){rail.remove();concept();return true}};
+   if(legacy||conceptIllustration){
+    const attach=()=>{if(body.classList.contains('concept-article-page')){rail.remove();concept(conceptIllustration);return true}};
     const observer=new MutationObserver(()=>{if(attach())observer.disconnect()});
     observer.observe(body,{attributes:true,attributeFilter:['class']});
-    if(archive||path==='/study/vitakka-vicara/'||!/^\/study\/[^/]+\/$/.test(path))collection(rail,legacy,archive?'Archive navigation':'Collection navigation');
+    if(legacy&&(archive||path==='/study/vitakka-vicara/'||!/^\/study\/[^/]+\/$/.test(path)))collection(rail,legacy,archive?'Archive navigation':'Collection navigation');
    }
   }
  }
