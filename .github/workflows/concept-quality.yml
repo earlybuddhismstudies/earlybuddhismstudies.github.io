@@ -9,6 +9,12 @@ on:
       - 'scripts/*concept_parallels.py'
       - 'scripts/*parallel_gaps.py'
       - 'scripts/*research_status.py'
+      - 'scripts/*concept_final_review.py'
+      - 'scripts/concept-final-reviews.json'
+      - 'research.html'
+      - 'texts/dhamma-path.html'
+      - 'texts/an11.12.html'
+      - 'ethical-purification-to-jhana.html'
       - 'scripts/*inventory_comparisons.py'
       - 'scripts/concept-reviews.json'
       - 'scripts/build-parallel-index.py'
@@ -101,6 +107,8 @@ jobs:
           git -C bilara sparse-checkout set root/pli/ms/sutta
           git -C bilara checkout -q --detach FETCH_HEAD
           python3 scripts/build-corpus-index.py bilara corpus.sqlite
+      - run: python3 -m unittest discover -s scripts -p test_concept_final_review.py
+      - run: python3 scripts/check_concept_final_review.py corpus.sqlite
       - run: python3 scripts/check_concept_sources.py corpus.sqlite
       - run: python3 scripts/check_concept_registers.py corpus.sqlite
       - uses: actions/upload-artifact@v4
