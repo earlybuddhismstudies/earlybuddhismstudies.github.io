@@ -69,3 +69,8 @@ a=selectReadingUnit(a,6,5,'click');assert.equal(a.mode,'word');
 a=selectReadingUnit(a,7,null,'click');assert.equal(a.mode,'word');
 a=selectReadingUnit(a,5,5,'click');assert.equal(a.mode,'phrase');
 console.log('First activation selects phrase, second selects individual word, third restores phrase: passed');
+
+assert.equal(notes['mn19:6.1'].rows.find(r=>r[0]==='cetaso')[4],'masc gen sg');
+assert.equal(notes['mn19:3.5'].rows.find(r=>r[0]==='abbhatthaṁ')[4],'nt acc sg');
+assert.deepEqual(notes['mn19:11.2'].align[5],[12,13]);
+console.log('Editorial regression checks: passed');

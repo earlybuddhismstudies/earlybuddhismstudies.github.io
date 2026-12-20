@@ -1,6 +1,6 @@
 import {action,icon,focusMode} from '/assets/pali-shell.js?v=lotus7';
-import {curriculum,suttaPaths,segments,guidedLines,label as grammarLabel} from './curriculum.js?v=mn19-3';
-import {readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=mn19-3';
+import {curriculum,suttaPaths,segments,guidedLines,label as grammarLabel} from './curriculum.js?v=mn19-4';
+import {readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=mn19-4';
 import {record,historyFor,wordId,grammarId,stage,nextGap} from '/assets/pali-learning.js';
 import {data,openStudy,lookup,verses,norm,words} from '/assets/pali-db.js';
 const $=id=>document.getElementById(id),app=$('app'),source=$('source');
