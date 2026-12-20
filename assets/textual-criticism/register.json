@@ -47,6 +47,36 @@
       "citation": "Anālayo (2020), External Mindfulness",
       "url": "https://doi.org/10.1007/s12671-020-01377-8",
       "review": "Element-comparison discussion checked."
+    },
+    "choong": {
+      "citation": "Mun-keat Choong (2000), The Fundamental Teachings of Early Buddhism",
+      "url": "https://wiswo.org/books/_resources/zotero-attach/Choong_2000_The%20Fundamental%20Teachings%20of%20Early%20Buddhism%2C%20A%20Comparative%20Study%20Based%20on%20the.pdf",
+      "review": "Selected comparative passage on the fourth aggregate, PDF p. 43, inspected."
+    },
+    "bodhi": {
+      "citation": "Bhikkhu Bodhi (2000), The Connected Discourses of the Buddha",
+      "url": "https://www.dhammatalks.net/Books16/Bhikkhu_Bodhi-Samyutta_Nikaya.pdf",
+      "review": "General introduction p. 45 and SN 22.56 n. 85 (online reproduction) inspected; later commentary is historical evidence only."
+    },
+    "polak2011": {
+      "citation": "Grzegorz Polak (2011), Reexamining Jhāna: Towards a Critical Reconstruction of Early Buddhist Soteriology",
+      "url": "https://phavi.umcs.pl/at/attachments/2017/0808/045404-reexamining-jhana-towards-a-critical-reconstruction-of-early-buddhist-soteriology.pdf",
+      "review": "pp. 168–169 checked for AN 4.123–124; no full book review claimed here."
+    },
+    "analayo2017": {
+      "citation": "Anālayo (2017), Early Buddhist Meditation Studies",
+      "url": "https://wiswo.org/books/_resources/zotero-attach/Analayo_2017_Early%20Buddhist%20Meditation%20Studies.pdf",
+      "review": "Note 72 on correlation of jhāna with rebirth, PDF p. 55, checked."
+    },
+    "analayo2022": {
+      "citation": "Anālayo (2022), Developments in Buddhist Meditation Traditions: The Interplay between Theory and Practice",
+      "url": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/developmentsbuddhistmeditationtraditions.pdf",
+      "review": "p. 91 n. 71 checked for AN 4.123 and MĀ 168 relationship."
+    },
+    "cox": {
+      "citation": "Collett Cox (2004), From Category to Ontology: The Changing Role of Dharma in Sarvāstivāda Abhidharma, Journal of Indian Philosophy 32, 543–597",
+      "url": "https://www.jstor.org/stable/23497152",
+      "review": "Bibliographic record identified; article argument not yet reviewed or cited as evidence."
     }
   },
   "entries": [
@@ -758,7 +788,7 @@
       "stage": "comparison",
       "phenomenon": "semantic-reinterpretation",
       "direction": "No textual insertion inferred; distinguish contextual usage from later technical ontological interpretation.",
-      "independence": "One Pāli passage checked; Chinese parallel identified, not yet checked.",
+      "independence": "Pāli MN 28 and Chinese MĀ 30 inspected in the relevant original excerpts; distinct transmission groups, no genealogical independence assumed.",
       "hypothesis": "EBS should not assume that plural dhammas in an early discourse denotes irreducible entities; contextual function and conditional relationships must be evaluated before any historical allegation.",
       "witnesses": [
         {
@@ -772,10 +802,10 @@
         },
         {
           "uid": "ma30",
-          "locator": "MĀ 30",
-          "url": "https://suttacentral.net/ma30",
-          "review": "identified",
-          "reading": "Direct parallel to MN 28; original wording awaiting review.",
+          "locator": "T I 467a9 ff.",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/lzh/ma30.html",
+          "review": "original-excerpt-checked",
+          "reading": "若見緣起便見法，若見法便見緣起; both directions affirmed, followed by five clinging aggregates arising through conditions; preceding aggregate enumeration uses 思陰 (volition aggregate).",
           "relation": "direct-parallel",
           "tradition": "MĀ"
         }
@@ -801,7 +831,245 @@
         "Analytical terms alone are insufficient to establish textual interpolation.",
         "Gethin (pp. 529–530) challenges Gombrich's proposed semantic history: the hindrances, aggregates and sense fields are objects taught about, not teachings as such. This is a counterargument to the EBS interpretation of dhammas as teachings alone; the alternative must be tested against the primary parallels."
       ],
-      "next": "Compare MĀ 30, MN 10 and the Chinese mindfulness parallels; compare Gombrich directly (not merely Gethin's account) and complete Gethin article review."
+      "next": "Compare MN 10 and Chinese mindfulness parallels; compare Gombrich directly and complete Gethin article review."
+    },
+    {
+      "id": "TC-014",
+      "title": "The fourth aggregate: volition versus residual mental-factor classification",
+      "passage": "SN 22.56–57 (SN III 60–61 ff.); SĀ 41–42 (T II 9b ff.); MĀ 30 T I 467a; MN 44 as a contextual control",
+      "category": "control",
+      "stage": "comparison",
+      "phenomenon": "semantic-reinterpretation",
+      "direction": "Early cross-tradition definitions concentrate on volition; later broader classification reported by scholarship. No interpolation demonstrated in the checked discourses.",
+      "independence": "Two paired Pāli and SĀ accounts reuse formula material; four UIDs are not four independent recensions. MĀ 30 is a related comparator.",
+      "hypothesis": "Do not import a residual mental-factor taxonomy into every occurrence of the fourth aggregate. Interpret the six volitions and their dependence on contact in the immediate context of clinging and its cessation.",
+      "witnesses": [
+        {
+          "uid": "sn22.56",
+          "locator": "SN III 60, definition of formations",
+          "url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/sn22.56.html",
+          "review": "original-excerpt-checked",
+          "reading": "Six cetanākāyā oriented to six object domains; arising and cessation of contact condition formations.",
+          "relation": "target",
+          "tradition": "Pāli"
+        },
+        {
+          "uid": "sa41",
+          "locator": "T II 9b ff., definition of 行",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/lzh/sa41.html",
+          "review": "original-excerpt-checked",
+          "reading": "Six volitional classes (六思身) born of contact, from eye to mind; also gratification, danger and escape.",
+          "relation": "direct-parallel",
+          "tradition": "SĀ"
+        },
+        {
+          "uid": "sn22.57",
+          "locator": "SN III 61 ff., definition of formations",
+          "url": "https://a-buddha-ujja.hu/sn-22.57/pli/tipitaka",
+          "review": "original-excerpt-checked",
+          "reading": "Six classes of volition; escape consists in abandoning desire and passion for formations.",
+          "relation": "related-comparator",
+          "tradition": "Pāli"
+        },
+        {
+          "uid": "sa42",
+          "locator": "SĀ 42, fourth aggregate; Taishō vol. 2, fascicle 2",
+          "url": "https://zh.wikisource.org/zh/雜阿含經（五十卷）/卷第_02",
+          "review": "original-excerpt-checked",
+          "reading": "Six volitions born of contact; eightfold path is route to cessation; suppression and abandonment of desire and passion for formations.",
+          "relation": "related-comparator",
+          "tradition": "SĀ"
+        },
+        {
+          "uid": "ma30",
+          "locator": "T I 467a, sensory analysis",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/lzh/ma30.html",
+          "review": "original-excerpt-checked",
+          "reading": "思 (volition) grouped as 思陰, alongside feeling, perception and consciousness.",
+          "relation": "related-comparator",
+          "tradition": "MĀ"
+        },
+        {
+          "uid": "mn44",
+          "locator": "MN 44, three formations",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/pi/mn44.html",
+          "review": "original-excerpt-checked",
+          "reading": "Breathing, vitakka-vicāra, perception and feeling each serve as formations in another classification; not a definition of the fourth aggregate.",
+          "relation": "related-comparator",
+          "tradition": "Pāli"
+        }
+      ],
+      "scholarship": [
+        {
+          "source": "dawn",
+          "locator": "pp. 67–68 nn. 40–43",
+          "claim": "Anālayo contrasts primarily volitional early formations with the later umbrella classification and proposes a corresponding change in practical emphasis."
+        },
+        {
+          "source": "choong",
+          "locator": "PDF p. 43",
+          "claim": "Comparative account identifies the six volitional classes in both traditions."
+        },
+        {
+          "source": "bodhi",
+          "locator": "p. 45; SN 22.56 n. 85",
+          "claim": "Bodhi allows the aggregate to have wider scope than its defining term, with volition central but not necessarily exclusive; contrasts dependent-origination usage."
+        }
+      ],
+      "alternatives": [
+        "A concise functional definition need not be exhaustive.",
+        "The same word has several context-dependent senses rather than one linear semantic history."
+      ],
+      "counterevidence": [
+        "MN 44 explicitly uses formations for activities and qualities outside the aggregate definition.",
+        "SN 22.79 describes a constructive activity, not just a list of six volitions; further comparative analysis needed.",
+        "No checked early passage shows insertion of the later residual taxonomy."
+      ],
+      "next": "Compare SN 22.79 and parallels, SN 12.2, and the MĀ parallels to MN 44; separate aggregate, dependent-origination and other senses."
+    },
+    {
+      "id": "TC-015",
+      "title": "Abhidharma as an explicit authenticity criterion in EĀ 28.5",
+      "passage": "EĀ 28.5 T II 652b15–c; DN 16 DN II 123–126; AN 4.180 AN II 167–170; DĀ 2 T I 17c6",
+      "category": "possible-scholastic-influence",
+      "stage": "comparison",
+      "phenomenon": "functional-shift",
+      "direction": "A developed authenticity formula in EĀ may reflect increased authority of Abhidharma; exact sequence of changes remains unproved.",
+      "independence": "DN 16 and AN 4.180 share Pāli formula; DĀ 2 is a direct parallel to DN 16 but EĀ 28.5 is a structurally divergent related recension. Sanskrit witness only scholar-reported.",
+      "hypothesis": "The EĀ wording may reflect a changed institutional standard for authenticating teachings rather than merely an extra word; the four directions and four categories differ from the Pāli four reported sources.",
+      "witnesses": [
+        {
+          "uid": "ea28.5",
+          "locator": "T II 652b15–c, four standards",
+          "url": "https://dhammatalks.net/suttacentral/sc2016/sc/lzh/ea28.5.html",
+          "review": "original-excerpt-checked",
+          "reading": "Lists sūtra, Vinaya, Abhidharma and precepts (契經、律、阿毘曇、戒); the first test alternates Dharma and Abhidharma. Four cases are visitors from four directions with different tests.",
+          "relation": "target",
+          "tradition": "EĀ"
+        },
+        {
+          "uid": "dn16",
+          "locator": "DN II 123–126, four mahāpadesa",
+          "url": "https://obo.genaud.net/dhamma-vinaya/pali/dn/dn.16.pali.bd.htm",
+          "review": "original-excerpt-checked",
+          "reading": "Four claimed sources; compare words against sutta and Vinaya, neither automatically accept nor reject.",
+          "relation": "related-comparator",
+          "tradition": "Pāli"
+        },
+        {
+          "uid": "an4.180",
+          "locator": "AN II 167–170",
+          "url": "https://84000.org/tipitaka/pali/roman_item_s.php?book=21&item=180&items=1",
+          "review": "original-excerpt-checked",
+          "reading": "Same sutta/Vinaya checking formula; no explicit Abhidharma in this formula.",
+          "relation": "related-comparator",
+          "tradition": "Pāli"
+        },
+        {
+          "uid": "da2",
+          "locator": "T I 17c5–18a",
+          "url": "https://video.lwdh.org.tw/download/pdf/lwdh/zahj/zahj_B03.pdf#page=21",
+          "review": "original-excerpt-checked",
+          "reading": "Four reported sources; sūtra, Vinaya and Dharma (非經、非律、非法); no explicit Abhidharma.",
+          "relation": "related-comparator",
+          "tradition": "DĀ"
+        },
+        {
+          "uid": "skt-mps",
+          "locator": "Waldschmidt 1951 §24.6 p. 238, cited by Anālayo",
+          "url": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/dawn-abhidharma.pdf",
+          "review": "scholar-reported",
+          "reading": "Sūtra, Vinaya and dharmatā; Sanskrit edition not independently inspected.",
+          "relation": "related-comparator",
+          "tradition": "Sanskrit MPS"
+        }
+      ],
+      "scholarship": [
+        {
+          "source": "dawn",
+          "locator": "pp. 73–74 nn. 66–69",
+          "claim": "Anālayo notes that some Chinese discourses use Abhidharma in a developed sense; the Dharma/dharmatā third member could have become a reference to Abhidharma."
+        }
+      ],
+      "alternatives": [
+        "Independent adaptation of an authenticity-testing theme rather than a verbatim insertion.",
+        "Translation convention or a meaning of Abhidharma as detailed doctrinal exposition rather than an already closed basket.",
+        "Third criterion of Dharma/dharmatā may be early; shorter Pāli formula could represent omission."
+      ],
+      "counterevidence": [
+        "EĀ 28.5 retains Dharma/meaning and conduct as tests in addition to Abhidharma; does not establish a three-basket canon in a fixed historical form.",
+        "Pāli pair is not two independent recensions; Sanskrit and DĀ formulations do have a third criterion.",
+        "Four directions and distinct tests mean no one-to-one formula alignment has been established."
+      ],
+      "next": "Independently inspect Waldschmidt §24.6 and Chinese T 6/T 7, align whole passages, and investigate EĀ use of 阿毘曇 elsewhere."
+    },
+    {
+      "id": "TC-016",
+      "title": "Jhāna, attachment and differing destinations in AN 4.123–124",
+      "passage": "AN II 126–128, AN 4.123–124; MĀ 168 T I 700c2 ff. (related rebirth account)",
+      "category": "undetermined",
+      "stage": "comparison",
+      "phenomenon": "functional-shift",
+      "direction": "No direction or Abhidhamma attribution established; the juxtaposition is a hypothesis-testing problem, not an interpolation verdict.",
+      "independence": "Two adjacent Pāli discourses; MĀ 168 supports the attainment-to-rebirth correlation but is not a direct parallel of the distinction in AN 4.123.",
+      "hypothesis": "Test whether the differentiation between absorption pursued for rebirth and absorption within the liberating path arose through later systematization. The early path hypothesis must account for the ordinary person explicitly described in AN 4.123 rather than discard the text.",
+      "witnesses": [
+        {
+          "uid": "an4.123",
+          "locator": "AN II 126–127, four jhānas",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/pi/an4.123.html",
+          "review": "original-excerpt-checked",
+          "reading": "Same jhāna formula; enjoys, desires and delights in it; ordinary person can fall to lower realms after celestial rebirth, whereas disciple finally attains nibbāna there.",
+          "relation": "target",
+          "tradition": "Pāli"
+        },
+        {
+          "uid": "an4.124",
+          "locator": "AN II 128, four jhānas",
+          "url": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/an4.124.html",
+          "review": "original-excerpt-checked",
+          "reading": "Contemplates phenomena associated with five aggregates as impermanent, suffering and not-self among other aspects; rebirth in pure abodes, not shared by ordinary persons.",
+          "relation": "related-comparator",
+          "tradition": "Pāli"
+        },
+        {
+          "uid": "ma168",
+          "locator": "T I 700c2 ff., first four attainments",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/lzh/ma168.html",
+          "review": "original-excerpt-checked",
+          "reading": "Same four attainments correlated with corresponding heavens; a monk delights in staying in concentration. Does not distinguish eventual ordinary-person and disciple destinies.",
+          "relation": "related-comparator",
+          "tradition": "MĀ"
+        }
+      ],
+      "scholarship": [
+        {
+          "source": "polak2011",
+          "locator": "pp. 168–169",
+          "claim": "Polak argues the adjacent discourses are incompatible and treats the first as an intermediate historical stage; this is a reconstruction, not an established textual sequence."
+        },
+        {
+          "source": "analayo2017",
+          "locator": "PDF p. 55 n. 72",
+          "claim": "Cites both AN 4.123 and MĀ 168 for jhāna and corresponding rebirth realms."
+        },
+        {
+          "source": "analayo2022",
+          "locator": "p. 91 n. 71",
+          "claim": "Clarifies MĀ 168 is only distantly related to AN 4.123, lacking its subsequent rebirth distinction."
+        }
+      ],
+      "alternatives": [
+        "Conditional outcomes differ because one discourse emphasizes enjoyment/attachment and the other insight; this can be complementary rather than inconsistent.",
+        "The word jhāna may name a shared attainment while sammāsamādhi within the path depends on further factors.",
+        "Later rearrangement, omission or differing teaching context remain possible."
+      ],
+      "counterevidence": [
+        "MĀ 168 independently supports jhāna leading to rebirth when relished; this theme cannot be dismissed as exclusively late Theravāda.",
+        "AN 4.123 includes seclusion from unwholesome states and an ordinary person; this is direct counterevidence to a claim that jhāna is necessarily exclusive to noble disciples.",
+        "No lexical marker, securely dated insertion, or direct independent parallel demonstrates Abhidhamma influence in the contested clauses."
+      ],
+      "next": "Compare MN 117/MĀ 189, MN 26/MĀ 204 and MN 64/MĀ 205, distinguish jhāna from sammāsamādhi, and inspect Polak's wider argument and counterarguments."
     }
   ]
 }

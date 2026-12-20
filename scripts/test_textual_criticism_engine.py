@@ -42,6 +42,16 @@ class Tests(unittest.TestCase):
                          {"ma98","mn10","dn22","ea12.1"})
         self.assertEqual(e["category"],"probable-elaboration")
         self.assertEqual(e["stage"],"comparison")
+    def test_new_comparisons_and_limits(self):
+        cases={e["id"]:e for e in self.d["entries"]}
+        for uid in ("TC-014","TC-015","TC-016"):
+            self.assertEqual(cases[uid]["stage"],"comparison")
+            self.assertFalse(cases[uid]["category"].startswith("probable"))
+        self.assertEqual(cases["TC-016"]["category"],"undetermined")
+        ma168=next(w for w in cases["TC-016"]["witnesses"] if w["uid"]=="ma168")
+        self.assertEqual(ma168["relation"],"related-comparator")
+        skt=next(w for w in cases["TC-015"]["witnesses"] if w["uid"]=="skt-mps")
+        self.assertEqual(skt["review"],"scholar-reported")
     def test_scan(self):
         with tempfile.TemporaryDirectory() as t:
             p=pathlib.Path(t)/"test.sqlite"
