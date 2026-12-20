@@ -7,8 +7,8 @@ root=pathlib.Path(sys.argv[1])
 base=root/'root/pli/ms/sutta'
 early_kn={'dhp','snp','ud','iti','thag','thig','kp'}
 patterns={
- 'lexical':r'ānāpān(?:a|ā|e)[\w]*',
- 'breath':r'\b(?:assās|passās|assas|passas)[\w]*',
+ 'lexical':r'ānāpān[\w]*',
+ 'breath':r'(?:assās|passās|assas|passas)[\w]*',
  'whole_body':r'sabbakāyap{1,2}aṭisaṁved',
  'calming':r'passambhay\w*\s+kāyasaṅkhār',
 }
