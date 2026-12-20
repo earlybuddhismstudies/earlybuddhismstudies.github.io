@@ -1,5 +1,5 @@
 import unittest
-from check_concept_quotes import compare, quotations, source_text, label, triage
+from check_concept_quotes import compare, quotations, source_text, label, triage, continuation
 import sqlite3
 
 
@@ -72,4 +72,15 @@ class Quotes(unittest.TestCase):
         check('<label>PĀLI · ps1:1.1</label>', first, 'outside-core')
         check('<label>PĀLI · pli-tv-kd1:1.2.1</label>', '', 'vinaya-outside-index')
         check('<label>PĀLI · Selected phrase</label>', '', 'phrase-review')
+        db.close()
+
+    def test_contiguous_words(self):
+        db = sqlite3.connect(':memory:')
+        db.execute('create table segments(id integer primary key, ref text, original text, scope text)')
+        db.executemany("insert into segments(ref, original, scope) values (?, ?, 'core')",
+                       [('mn1:1.1', 'A'), ('mn1:1.2', 'B'), ('mn1:1.3', 'C'), ('mn2:1.1', 'D')])
+        self.assertEqual(continuation(db, 'mn1:1.1', 'A B C'), 'mn1:1.3')
+        for quote in ('A C', 'A B C D', 'A b', 'A … C'):
+            self.assertIsNone(continuation(db, 'mn1:1.1', quote))
+        self.assertIsNone(continuation(db, 'mn1:1.1–1.2', 'A B C'))
         db.close()

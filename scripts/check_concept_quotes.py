@@ -131,6 +131,26 @@ def quotations(page):
             yield m.start(), ref, shown, plain(blocks[0])
 
 
+def continuation(db, start, text):
+    """Match complete consecutive segments from a linked start, within one discourse."""
+    if '–' in start or not norm(text):
+        return None
+    target = norm(text)
+    uid = start.split(':')[0]
+    rows = db.execute("""SELECT ref,original,scope FROM segments WHERE id >=
+        (SELECT id FROM segments WHERE ref=?) ORDER BY id LIMIT 64""", (start,))
+    parts = []
+    for ref, original, scope in rows:
+        if scope != 'core' or not ref.startswith(uid + ':') or not norm(original):
+            return None
+        parts.append(norm(original))
+        candidate = ' '.join(parts)
+        if candidate == target:
+            return ref
+        if not target.startswith(candidate + ' '):
+            return None
+
+
 def triage(db, page, offset, text):
     """Classify previously unpaired blocks without guessing a source from wording alone."""
     prefix = page[max(0, offset - 400):offset]
@@ -174,8 +194,17 @@ def triage(db, page, offset, text):
         source = source_text(db, ref)
         if source and norm(text) and norm(source) == norm(text):
             matches.append(ref)
+    spans = {}
+    for ref in sorted(candidates.difference(matches)):
+        end = continuation(db, ref, text)
+        if end and end != ref:
+            spans[ref] = end
+    if len(matches) + len(spans) > 1:
+        return dict(status='multiple-matches', refs=matches, spans=spans)
     if matches:
-        return dict(status='linked-match' if len(matches) == 1 else 'multiple-matches', refs=matches)
+        return dict(status='linked-match', refs=matches)
+    if spans:
+        return dict(status='span-match', spans=spans)
     if 'selected phrase' in label_text.lower():
         return dict(status='phrase-review', candidates=sorted(candidates))
     if candidates:
