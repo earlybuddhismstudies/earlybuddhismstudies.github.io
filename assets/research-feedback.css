@@ -18,3 +18,5 @@
 #ebs-feedback-dialog #ef-status:empty{display:none}
 #ebs-feedback-dialog :focus-visible,#ebs-feedback-launch:focus-visible{outline:2px solid #886d43;outline-offset:3px}
 @media(max-width:600px){#ebs-feedback-dialog{margin:auto;max-height:calc(100dvh - 1.5rem)}#ebs-feedback-launch{right:.65rem;bottom:max(.65rem,env(safe-area-inset-bottom));padding:.55rem .7rem}}
+
+#ef-tracking{font-size:.82rem;display:grid;gap:.3rem}#ef-tracking a{color:#795a38;text-decoration:underline}#ef-track-label:not([hidden]){display:flex;align-items:flex-start;gap:.4rem;font-weight:400}#ef-track-label[hidden]{display:none!important}#ef-track-label input{width:auto;margin:.2rem 0 0}

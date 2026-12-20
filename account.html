@@ -4,6 +4,7 @@
 <title>Study account — Early Buddhism Studies</title>
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="/assets/style.css?v=open-editorial-1">
+<link rel="stylesheet" href="/assets/community-dashboard.css?v=1">
 <style>
 #study-login{max-width:29rem;margin:2rem auto;padding:1rem;color:#49392a}
 #study-login [hidden]{display:none!important}
@@ -25,7 +26,7 @@
 </form>
 <button hidden id="logout">Log out</button>
 <p><a id="return-study" href="/">Return to Early Buddhism Studies</a></p>
-</section></main>
+</section><section id="my-contributions" data-no-pali-lookup hidden></section></main>
 <script type="module">
 const state=document.querySelector('#account-state');
 const form=document.querySelector('#study-login form');
@@ -42,6 +43,7 @@ try {
   const {logoutStudyAccount}=await import('/assets/study-account.js?v=account1');
   const {getAuth,onAuthStateChanged,signInWithEmailAndPassword,createUserWithEmailAndPassword,sendPasswordResetEmail}=await import('https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js');
   const auth=getAuth();
+  import('/assets/community-dashboard.mjs?v=1').then(({mountContributions})=>mountContributions(document.querySelector('#my-contributions'),auth,onAuthStateChanged)).catch(console.warn);
   const {email,password}=form.elements;
   onAuthStateChanged(auth,user=>{
     form.hidden=!!user;

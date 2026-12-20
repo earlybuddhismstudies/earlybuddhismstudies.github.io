@@ -1,0 +1,20 @@
+#my-contributions{max-width:760px;margin:1.5rem auto 3rem;padding:1rem;color:#49392a}
+#my-contributions[hidden]{display:none!important}
+#my-contributions h2{margin:0 0 .45rem;font:600 1.65rem Georgia,serif}
+#my-contributions .mc-intro,#my-contributions #mc-status,#my-contributions .mc-meta{color:#786b5d;font-size:.88rem}
+#my-contributions .mc-actions,#my-contributions .mc-add-row,#my-contributions .mc-card-top{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+#my-contributions .mc-card-top{justify-content:space-between}
+#my-contributions .mc-card{padding:1rem;border:1px solid #e0d5c6;border-radius:.65rem;background:#fffdf8;margin:.75rem 0}
+#my-contributions h3{margin:0;font:600 1.06rem Georgia,serif;overflow-wrap:anywhere}
+#my-contributions .mc-badge{font:500 .78rem system-ui,sans-serif;background:#f0ece3;color:#605242;border-radius:999px;padding:.3rem .6rem}
+#my-contributions button{border:1px solid #c8bca9;background:#fffdf8;border-radius:999px;padding:.45rem .8rem;font:inherit;cursor:pointer;color:#655747}
+#my-contributions button:disabled{opacity:.55;cursor:default}
+#my-contributions input{font:inherit;border:1px solid #c8bca9;border-radius:.4rem;padding:.5rem;min-width:0;flex:1}
+#my-contributions #mc-add{margin:1rem 0}
+#my-contributions #mc-add label{display:block;margin-bottom:.3rem;font-size:.87rem;font-weight:bold}
+#my-contributions .mc-reply{background:#f5f1e8;padding:.75rem;border-radius:.4rem;margin:.75rem 0}
+#my-contributions .mc-reply h4{margin:0 0 .35rem;font-size:.95rem}
+#my-contributions .mc-reply-text{white-space:pre-wrap;overflow-wrap:anywhere}
+#my-contributions .mc-empty{color:#786b5d}
+#my-contributions a{color:#795a38;text-decoration:underline}
+#my-contributions :focus-visible{outline:2px solid #886d43;outline-offset:3px}

@@ -7,6 +7,7 @@ on:
       - '**.js'
       - '**.mjs'
       - 'assets/research-feedback.css'
+      - 'assets/community-dashboard.css'
       - 'scripts/*feedback_coverage.py'
       - '.github/workflows/community-feedback.yml'
 permissions:
@@ -17,7 +18,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - run: node --test scripts/test_research_feedback.mjs
+      - run: node --test scripts/test_research_feedback.mjs scripts/test_community_contributions.mjs
       - run: python3 -m unittest discover -s scripts -p test_feedback_coverage.py
       - run: python3 scripts/check_feedback_coverage.py
       - uses: actions/upload-artifact@v4
