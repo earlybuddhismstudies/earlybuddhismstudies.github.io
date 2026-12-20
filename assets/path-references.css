@@ -1,6 +1,6 @@
-/* Reading options for references on The Early Buddhist Path. */
-.path-synthesis-page main a.path-choice:not(.ts-card)::after,
-.path-synthesis-page main a.ts-card.path-choice h3::after {
+/* Reading options for references throughout EBS. */
+a.path-choice:not(.ts-card)::after,
+a.ts-card.path-choice h3::after {
   content: "";
   display: inline-block;
   vertical-align: .2em;
@@ -11,7 +11,7 @@
   border-width: 0 1.4px 1.4px 0;
   transform: rotate(45deg);
 }
-.path-synthesis-page a.path-choice[aria-expanded=true] {text-decoration:underline}
+a.path-choice[aria-expanded=true] {text-decoration:underline}
 #path-reference {
   position:fixed; inset:0; margin:auto; box-sizing:border-box;
   width:min(340px, calc(100vw - 32px)); max-height:85dvh;
@@ -35,3 +35,4 @@
 #path-reference nav a::after {content:"→";color:#926226}
 #path-reference nav a:hover {color:#352415; text-decoration:underline}
 #path-reference :focus-visible {outline:2px solid #966322; outline-offset:1px}
+

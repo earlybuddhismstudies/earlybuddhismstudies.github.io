@@ -72,3 +72,6 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 if (/^\/study\/[a-z0-9-]+\/(?:index\.html)?$/.test(location.pathname) && document.getElementById('occurrence-register')) {
   import('/assets/concept-phrase-reader.js').catch(console.warn);
 }
+
+// The two entry points share one browser module instance.
+import('/assets/path-references.js?v=site1').catch(console.warn);

@@ -149,3 +149,6 @@ function mount(){
  });
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();
+
+// The two entry points share one browser module instance.
+import('/assets/path-references.js?v=site1').catch(console.warn);
