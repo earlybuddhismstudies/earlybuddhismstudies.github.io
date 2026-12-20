@@ -1,5 +1,62 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Early Buddhist Path — A Practical Guide</title><link rel="stylesheet" href="/assets/branches-v1.css?v=plain-line-1"><link rel="stylesheet" href="/assets/style.css?v=open-editorial-1"><link rel="stylesheet" href="/assets/text-studies.css?v=1"><link rel="stylesheet" href="/assets/analytical-models.css?v=curved-chains-5"><link rel="stylesheet" href="/assets/sutta-study.css?v=2"></head><body data-branch="lotus" class="text-studies-page sutta-study-page path-synthesis-page"><header>EARLY BUDDHISM STUDIES</header><main class="text-studies-shell"><a class="ts-back" href="/">← Home</a><style>
 .path-guide{max-width:900px;margin:auto;color:inherit;line-height:1.75}.path-guide h1{font-size:clamp(2.5rem,6vw,4.4rem);line-height:1.05;margin:.4em 0}.path-guide h2{font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.25;margin:0 0 .7em}.path-guide section{padding:2.5rem 0;border-bottom:1px solid #a9a69b55;scroll-margin-top:5rem}.path-guide p{max-width:72ch}.path-guide .lead{font-size:1.25rem}.path-guide img.pg-illustration{display:block;width:min(100%,460px);height:auto;margin:1.4rem auto 1.6rem;mix-blend-mode:multiply}.path-guide .pg-hero img.pg-illustration{width:min(100%,600px);margin-top:1rem}.pg-kicker{font-size:.75rem;letter-spacing:.13em;text-transform:uppercase;color:#807c6d}.pg-nav{display:flex;flex-wrap:wrap;gap:.6rem 1.3rem;padding:1rem 0 1rem 16px;box-sizing:border-box}.pg-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem}.pg-card{border:1px solid #a9a69b66;border-radius:12px;padding:1.2rem}.pg-card h3{margin:0 0 .5rem;font-size:1.15rem}.pg-source{font-size:.85rem;opacity:.85}.pg-flow{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin:1.4rem 0}.pg-flow span{border:1px solid #a9a69b88;border-radius:8px;padding:.65rem .85rem;flex:1;min-width:105px;text-align:center}.pg-flow b{color:#8c876f}.pg-note{border-left:3px solid #9a957c;padding:.6rem 1rem;margin:1.2rem 0}.pg-archive{margin:2rem 0}.pg-archive>summary{cursor:pointer;padding:1rem;border:1px solid #a9a69b66;border-radius:8px}.pg-steps{padding-left:1.4rem}.pg-steps li{padding:.35rem 0}@media(max-width:650px){.pg-flow{flex-direction:column;align-items:stretch}.pg-flow b{text-align:center;transform:rotate(90deg)}}
+
+/* Let the paper show through around the contour of each scene. */
+.path-guide img.pg-illustration{
+  -webkit-mask-image:var(--scene-edge,none);
+  mask-image:var(--scene-edge,none);
+  -webkit-mask-repeat:no-repeat;
+  mask-repeat:no-repeat;
+}
+.path-guide img.pg-illustration[src$="/garden.webp"]{
+  --scene-edge:radial-gradient(ellipse 49% 49% at 50% 51%, #000 67%, rgba(0,0,0,.52) 83.5%, transparent 100%),
+    radial-gradient(ellipse 26% 47% at 26% 47%, #000 59%, rgba(0,0,0,.52) 79.5%, transparent 100%),
+    radial-gradient(ellipse 26% 45% at 74% 47%, #000 65%, rgba(0,0,0,.52) 82.5%, transparent 100%),
+    radial-gradient(ellipse 33% 28% at 38% 72%, #000 44%, rgba(0,0,0,.52) 72%, transparent 100%);
+}
+.path-guide img.pg-illustration[src$="/himalayas.webp"]{
+  --scene-edge:radial-gradient(ellipse 50% 48% at 50% 49%, #000 57%, rgba(0,0,0,.52) 78.5%, transparent 100%),
+    radial-gradient(ellipse 31% 30% at 51% 30%, #000 54%, rgba(0,0,0,.52) 77%, transparent 100%),
+    radial-gradient(ellipse 35% 36% at 65% 64%, #000 55%, rgba(0,0,0,.52) 77.5%, transparent 100%),
+    radial-gradient(ellipse 26% 37% at 26% 60%, #000 44%, rgba(0,0,0,.52) 72%, transparent 100%);
+}
+.path-guide img.pg-illustration[src$="/giving.webp"]{
+  --scene-edge:radial-gradient(ellipse 48% 48% at 50% 50%, #000 59%, rgba(0,0,0,.52) 79.5%, transparent 100%),
+    radial-gradient(ellipse 29% 41% at 32% 41%, #000 63%, rgba(0,0,0,.52) 81.5%, transparent 100%),
+    radial-gradient(ellipse 29% 44% at 71% 54%, #000 58%, rgba(0,0,0,.52) 79%, transparent 100%),
+    radial-gradient(ellipse 30% 30% at 38% 70%, #000 50%, rgba(0,0,0,.52) 75%, transparent 100%);
+}
+.path-guide img.pg-illustration[src$="/garland.webp"]{
+  --scene-edge:radial-gradient(ellipse 50% 48% at 50% 51%, #000 55%, rgba(0,0,0,.52) 77.5%, transparent 100%),
+    radial-gradient(ellipse 28% 32% at 70% 32%, #000 71%, rgba(0,0,0,.52) 85.5%, transparent 100%),
+    radial-gradient(ellipse 27% 41% at 73% 59%, #000 59%, rgba(0,0,0,.52) 79.5%, transparent 100%),
+    radial-gradient(ellipse 26% 38% at 37% 38%, #000 59%, rgba(0,0,0,.52) 79.5%, transparent 100%);
+}
+.path-guide img.pg-illustration[src$="/upali.webp"]{
+  --scene-edge:radial-gradient(ellipse 49% 48% at 50% 52%, #000 65%, rgba(0,0,0,.52) 82.5%, transparent 100%),
+    radial-gradient(ellipse 28% 44% at 28% 44%, #000 61%, rgba(0,0,0,.52) 80.5%, transparent 100%),
+    radial-gradient(ellipse 24% 43% at 76% 43%, #000 58%, rgba(0,0,0,.52) 79%, transparent 100%),
+    radial-gradient(ellipse 30% 28% at 67% 72%, #000 49%, rgba(0,0,0,.52) 74.5%, transparent 100%);
+}
+.path-guide img.pg-illustration[src$="/harmlessness.webp"]{
+  --scene-edge:radial-gradient(ellipse 49% 46% at 49% 54%, #000 66%, rgba(0,0,0,.52) 83%, transparent 100%),
+    radial-gradient(ellipse 28% 43% at 28% 43%, #000 57%, rgba(0,0,0,.52) 78.5%, transparent 100%),
+    radial-gradient(ellipse 27% 45% at 73% 50%, #000 69%, rgba(0,0,0,.52) 84.5%, transparent 100%),
+    radial-gradient(ellipse 32% 38% at 55% 38%, #000 45%, rgba(0,0,0,.52) 72.5%, transparent 100%);
+}
+.path-guide img.pg-illustration[src$="/renunciation.webp"]{
+  --scene-edge:radial-gradient(ellipse 49% 49% at 49% 51%, #000 58%, rgba(0,0,0,.52) 79%, transparent 100%),
+    radial-gradient(ellipse 26% 33% at 38% 33%, #000 66%, rgba(0,0,0,.52) 83%, transparent 100%),
+    radial-gradient(ellipse 33% 34% at 35% 66%, #000 59%, rgba(0,0,0,.52) 79.5%, transparent 100%),
+    radial-gradient(ellipse 28% 33% at 72% 62%, #000 43%, rgba(0,0,0,.52) 71.5%, transparent 100%);
+}
+.path-guide img.pg-illustration[src$="/stream.webp"]{
+  --scene-edge:radial-gradient(ellipse 49% 49% at 50% 51%, #000 57%, rgba(0,0,0,.52) 78.5%, transparent 100%),
+    radial-gradient(ellipse 27% 38% at 27% 38%, #000 49%, rgba(0,0,0,.52) 74.5%, transparent 100%),
+    radial-gradient(ellipse 23% 26% at 77% 74%, #000 61%, rgba(0,0,0,.52) 80.5%, transparent 100%),
+    radial-gradient(ellipse 29% 41% at 71% 43%, #000 42%, rgba(0,0,0,.52) 71%, transparent 100%),
+    radial-gradient(ellipse 32% 31% at 33% 69%, #000 42%, rgba(0,0,0,.52) 71%, transparent 100%);
+}
 </style><article class="path-guide"><section class="pg-hero" id="guide"><div><div class="pg-kicker">A practical introduction · Early Buddhist discourses</div><h1>The Early Buddhist Path</h1><p class="lead">How happy is it possible to be?</p><img class="pg-illustration" src="/assets/lotus/path/garden.webp" width="660" height="440" alt="Devas listening to a harp among flowering trees and lotuses in a heavenly garden." fetchpriority="high"><p>Think of the happiest moment of your life. Then imagine having every pleasure a human being could wish for. The Buddha speaks of heavenly worlds where the happiness of the devas is so great that even the most fortunate human being has barely tasted its like.</p><p class="pg-source"><a href="https://suttacentral.net/mn129">MN 129</a> · <a href="https://suttacentral.net/an8.42">AN 8.42</a></p><p class="pg-source">Choose EBS or SuttaCentral wherever you see a down arrow.</p></div></section><nav class="pg-nav" aria-label="Guide contents"><a href="#worlds">Heavenly worlds</a><a href="#adinava">Beyond heaven</a><a href="#purpose">The four truths</a><a href="#orientation">Begin</a><a href="#eightfold">Eightfold path</a><a href="#conduct">Kamma and conduct</a><a href="#cultivate">Train the mind</a><a href="#peace">Jhāna</a><a href="#release">Release</a><a href="#daily">Daily practice</a><a href="#breakthrough">Stream-entry</a></nav>
 <section id="worlds"><h2>A stone in the palm of your hand</h2><img class="pg-illustration" src="/assets/lotus/path/himalayas.webp" width="660" height="440" alt="A pebble in an open palm against the vast Himalayan peaks." loading="lazy" decoding="async">
 <p>How could the Buddha convey the happiness of heaven to his listeners? He asked his listeners to picture a king who ruled the whole earth. They considered the treasures he possessed, his good fortune and the joy all this brought him. Then the Buddha picked up a small stone. Which was greater, the stone in his hand or the Himalayas?</p>
