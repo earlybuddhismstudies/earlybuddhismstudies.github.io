@@ -124,7 +124,7 @@ def render(d):
         if e.get("linked_cases"):
             out.append('<p><strong>Related research cases:</strong> '+', '.join(link('#'+x,x) for x in e["linked_cases"])+'</p>')
         out.append('<h3>EBS working assessment</h3><p>'+esc(e["hypothesis"])+'</p><h3>Alternative explanations</h3>'+items(e["alternatives"])+'<h3>Counterevidence and limits</h3>'+items(e["counterevidence"])+'<h3>Next review</h3><p>'+esc(e["next"])+'</p></article>')
-    out.append('<h2>Source review coverage</h2><ul>'+''.join('<li>'+link(s["url"],s["citation"])+': '+esc(s["review"])+'</li>' for s in d["sources"].values())+'</ul></main></body></html>')
+    out.append('<h2>Source review coverage</h2><ul>'+''.join('<li>'+link(s["url"],s["citation"])+': '+esc(s["review"])+'</li>' for s in d["sources"].values())+'</ul></main><script type="module" src="/assets/research-feedback.mjs?v=1"></script></body></html>')
     return "\n".join(out)+"\n"
 def main():
     p=argparse.ArgumentParser()
