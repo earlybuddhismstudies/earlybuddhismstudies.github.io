@@ -23,9 +23,9 @@ def classify(href, refs, files):
     if edition not in ('', 'pli/ms'):
         return 'other-edition'
     if uid not in refs:
-        if uid in files or '-' in uid:
+        if uid in files:
             return 'group-review'
-        return 'missing-uid'
+        return 'range-review' if '-' in uid else 'missing-uid'
     if not anchor:
         return 'discourse'
     if anchor in refs[uid]:
@@ -41,7 +41,7 @@ def index(db):
             "SELECT ref,file,heading,length(trim(original)) FROM segments WHERE scope='core'"):
         uid, anchor = ref.split(':', 1)
         files.add(Path(file).name.split('_')[0])
-        refs[uid][anchor] = 'empty' if not present else 'heading' if heading else 'segment'
+        refs[uid][anchor] = 'empty' if not present else 'heading' if heading or anchor.endswith('.0') or anchor == '0' else 'segment'
     return refs, files
 
 
@@ -75,6 +75,8 @@ def audit(db):
                   totals=dict(totals), concepts=coverage, pages=pages)
     Path('concept-sources.json').write_text(json.dumps(report, ensure_ascii=False, indent=1) + '\n')
     print('Source audit', len(paths), len(pages), dict(totals))
+    if totals['missing-uid'] or totals['missing-segment']:
+        raise SystemExit('Unresolved Pali source references. Inspect concept-sources.json')
     if not totals['segment']:
         raise ValueError('No matching segment links')
 
