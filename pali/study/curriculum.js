@@ -1,3 +1,4 @@
+import {componentLinks} from './component-links.js';
 import {notes,annotateSegment,combineSegments} from './reading-notes.js?v=mn19-5';
 import {normalize,wordId,formId,grammarId} from '../../assets/pali-learning.js';
 import {batches,data,words} from '../../assets/pali-db.js';
@@ -72,6 +73,9 @@ export async function curriculum(db,lines){
   if(!r||c?.tag===null)return [];
   return (byRank.get(r)||[]).filter(x=>(!c?.tag||c.tag===x.tag)&&x.variants.some(v=>normalize(v)===normalize(c?.variant||t.text)));
  }
+ function componentsOf(l,t){
+  return componentLinks(db,l,t).map(({gloss,rank})=>({gloss,item:rank?byId.get(wordId(rank)):null}));
+ }
  function forText(ls){
    const items=new Map();
    function include(x){if(x)items.set(x.id,x)}
@@ -84,6 +88,7 @@ export async function curriculum(db,lines){
       if(forms.length===1)include(forms[0]);
      }
      if(!r)include(contextualItem(l,t));
+     for(const {item} of componentsOf(l,t))include(item);
      if(t.context.length===1)include(byId.get(grammarId(t)));
     }
     include(byId.get('order:'+l.id));
@@ -104,7 +109,7 @@ export async function curriculum(db,lines){
   }
  }
  all.push(...meaningItems.slice(mi),...forms.slice(fi),...grammar.slice(gi),...orderItems.slice(oi));
- return {groups,byId,forText,formsOf,contextualItem,all};
+ return {groups,byId,forText,formsOf,contextualItem,componentsOf,all};
 }
 export function suttaPaths(input){
  const ref=input.toLowerCase().replace(/\s/g,'');

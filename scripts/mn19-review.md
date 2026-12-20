@@ -134,3 +134,17 @@ by normalized form, lemma and gloss. Repeated readings share a record while
 retaining the selected sentence in the reader. These exercises test the EBS
 gloss only. They do not certify morphology, component knowledge or a headword.
 Run `node scripts/test-mn19-meanings.mjs` to check the links offline.
+
+## Components and frequency cards
+
+Of 323 component notes across 131 token occurrences, 222 notes in 125
+occurrences now link to 60 existing vocabulary cards. Of these, 38 add
+headwords beyond the 243 linked directly, for 281 unique cards in the
+passage practice set. The component selection is a subset of that set.
+The remaining 101 notes retain the contextual gloss without a card link.
+The mapping in `pali/study/component-links.js` requires a matching annotated
+sense and a unique deck lemma. For example, [MN 19:2.4](https://suttacentral.net/mn19/pli/ms#2.4)
+links *bhāgaṃ* to *bhāga* and *akāsiṃ* to *karoti*. The unresolved *assa*
+in *yvāssa* is not linked to the unrelated frequency card for “horse”.
+Opening a component list awards no credit. Headword exercises use the existing
+word IDs and cannot mark an entire expression or grammatical analysis mastered.

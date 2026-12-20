@@ -34,3 +34,28 @@ for(const lemma of ['viharati','gacchati']){
  assert.equal(next.text,lemma);gaps.delete(next.id);
 }
 console.log({forms:forms.size,skills:skills.size,occurrences,ellipsis});
+
+const links=lines.flatMap(l=>l.tokens.map(t=>plan.componentsOf(l,t))).filter(a=>a.length);
+const linked=links.flat().filter(c=>c.item);
+const pieces=new Set(linked.map(c=>c.item.id));
+const direct=new Set(lines.flatMap(l=>l.tokens.map(t=>db.rank(t))).filter(Boolean));
+const extra=[...pieces].filter(id=>!direct.has(plan.byId.get(id).r));
+assert.deepEqual([links.length,links.filter(a=>a.some(c=>c.item)).length,linked.length,links.flat().length,pieces.size,extra.length],
+ [131,125,222,323,60,38]);
+const passageWords=plan.forText(lines).filter(x=>x.kind==='word');
+assert.equal(passageWords.length,direct.size+extra.length);
+for(const {item} of linked){
+ assert.equal(item,plan.byId.get(wordId(item.r)));
+ assert(passageWords.includes(item));
+}
+const sentence=lines.find(l=>l.id==='sc/mn19:2.4');
+const joined=sentence.tokens.find(t=>norm(t.text)==='bhāgamakāsiṃ');
+const cards=plan.componentsOf(sentence,joined).map(c=>c.item);
+assert.deepEqual(cards.map(x=>x.text),['bhāga','karoti']);
+assert(cards.every(x=>plan.forText([sentence]).includes(x)));
+assert(!db.rank(joined));
+assert(!cards.includes(plan.contextualItem(sentence,joined)));
+assert.deepEqual(plan.componentsOf({...sentence,lesson:null},joined),[]);
+const ambiguous=links.flat().filter(c=>c.gloss.startsWith('assa —'));
+assert(ambiguous.length&&ambiguous.every(c=>!c.item));
+console.log('MN 19 component links:',linked.length,'links to',pieces.size,'cards, including',extra.length,'additional headwords.');

@@ -1,5 +1,5 @@
 import {action,icon,focusMode} from '/assets/pali-shell.js?v=lotus7';
-import {curriculum,suttaPaths,segments,guidedLines,label as grammarLabel} from './curriculum.js?v=mn19-6';
+import {curriculum,suttaPaths,segments,guidedLines,label as grammarLabel} from './curriculum.js?v=mn19-7';
 import {readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=mn19-5';
 import {record,historyFor,wordId,grammarId,stage,nextGap} from '/assets/pali-learning.js';
 import {data,openStudy,lookup,verses,norm,words} from '/assets/pali-db.js';
@@ -168,10 +168,11 @@ function studio(){
  const items=plan.forText(ls),unresolved=new Set(ls.flatMap(l=>l.tokens.filter(t=>!db.rank(t)).map(t=>norm(t.text))));
  add(progress(items),p(ls.length+' segments · '+items.filter(x=>x.kind==='word').length+' linked headwords · '+unresolved.size+' distinct forms without a unique frequency card. Coverage counts linked skills only.'));
  if(line.id.startsWith('sc/'))add(small(ls.filter(l=>l.lesson).length+' segments with EBS reading notes. Other segments use dictionary candidates. A single match does not establish a contextual meaning.'));
- const sets=[['Headwords','word'],['Meanings in context','meaning'],['Inflections','form'],['Grammar in context','grammar'],['Word order','order']];
+ const parts=new Set(ls.flatMap(l=>l.tokens.flatMap(t=>plan.componentsOf(l,t).map(c=>c.item?.id))).filter(Boolean));
+ const sets=[['Headwords','word'],['Component words','component'],['Meanings in context','meaning'],['Inflections','form'],['Grammar in context','grammar'],['Word order','order']];
  const bar=node('div','','bar');
  for(const [title,kind] of sets){
-  const subset=items.filter(x=>x.kind===kind);
+  const subset=items.filter(x=>kind==='component'?parts.has(x.id):x.kind===kind);
   if(subset.length)bar.append(btn(title+' · '+subset.length,()=>go(null,subset)));
  }
  add(bar);
@@ -300,10 +301,7 @@ async function inspect(t,box,visit=true){
  box.replaceChildren(node('h3',t.text));
  for(const c of t.context){
   box.append(p([c.lemma,c.meaning,c.grammar].filter(Boolean).join(' · ')));
-  if(c.componentGlosses?.length){
-   const detail=node('details');detail.append(node('summary','Word components'));
-   const ul=node('ul');for(const gloss of c.componentGlosses)ul.append(node('li',gloss));detail.append(ul);box.append(detail);
-  }else if(c.parts?.length>1&&c.parts.join(' + ')!==c.lemma)box.append(p('Components · '+c.parts.join(' + ')));
+  if(!c.componentGlosses?.length&&c.parts?.length>1&&c.parts.join(' + ')!==c.lemma)box.append(p('Components · '+c.parts.join(' + ')));
   if(c.tag&&!plan.formsOf(t).length)box.append(small('Contextual analysis only. The local inflection table does not cover this reading.'));
   if(c.variant)box.append(p('Before the quotation marker · '+c.variant));
  }
@@ -388,6 +386,18 @@ function analysis(t,indices,recordVisit=true){
  if(exercise)actions.append(btn(meaningItem?'Practise meaning →':'Practise →',()=>go(exercise,[exercise]),'ps-text'));
  if(!r&&db.ranks(t).length>1)actions.append(btn('Compare readings',()=>{deep.open=true;deep.scrollIntoView({block:'nearest'})},'ps-text'));
  box.append(actions);
+ const parts=plan.componentsOf(line,t);
+ if(parts.length){
+  const panel=node('details','','more-word'),list=node('ul');
+  panel.append(node('summary','Word components'),list);
+  for(const {gloss,item} of parts){
+   const li=node('li',gloss);
+   if(item)li.append(node('br'),btn('Practise '+item.text+' →',()=>go(item,[item]),'ps-text'),small(' · '+skill(item)));
+   list.append(li);
+  }
+  if(parts.some(p=>p.item))panel.append(small('Each button practises the general headword in your course. The whole expression is tracked separately.'));
+  box.append(panel);
+ }
  compactTable(t,box,item);
  if(!indices.length)box.append(small(line.alignment?'No separate English words for this expression.':'No verified alignment for this token.'));
  box.append(deep);rail.scrollTop=0;
