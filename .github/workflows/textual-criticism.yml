@@ -1,0 +1,26 @@
+name: Textual Criticism Engine
+on:
+  push:
+    paths:
+      - 'scripts/textual-criticism-engine.py'
+      - 'scripts/test_textual_criticism_engine.py'
+      - 'assets/textual-criticism/register.json'
+      - 'textual-criticism.html'
+      - '.github/workflows/textual-criticism.yml'
+  pull_request:
+    paths:
+      - 'scripts/textual-criticism-engine.py'
+      - 'scripts/test_textual_criticism_engine.py'
+      - 'assets/textual-criticism/register.json'
+      - 'textual-criticism.html'
+      - '.github/workflows/textual-criticism.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/test_textual_criticism_engine.py
+      - run: python3 scripts/textual-criticism-engine.py check-page

@@ -1,0 +1,35 @@
+import copy, importlib.util, json, pathlib, sqlite3, tempfile, unittest
+P=pathlib.Path(__file__).with_name("textual-criticism-engine.py")
+spec=importlib.util.spec_from_file_location("tc",P)
+tc=importlib.util.module_from_spec(spec); spec.loader.exec_module(tc)
+class Tests(unittest.TestCase):
+    def setUp(self):
+        self.d=json.loads(tc.REGISTER.read_text(encoding="utf-8"))
+    def test_valid(self):
+        self.assertEqual(tc.validate(self.d)["entries"],len(self.d["entries"]))
+    def test_duplicate(self):
+        self.d["entries"].append(copy.deepcopy(self.d["entries"][0]))
+        with self.assertRaises(ValueError): tc.validate(self.d)
+    def test_counterevidence(self):
+        self.d["entries"][0]["counterevidence"]=[]
+        with self.assertRaises(ValueError): tc.validate(self.d)
+    def test_unchecked_probable(self):
+        for w in self.d["entries"][0]["witnesses"]: w["review"]="scholar-reported"
+        with self.assertRaises(ValueError): tc.validate(self.d)
+    def test_no_false_collated(self):
+        self.d["entries"][0]["stage"]="collated"
+        with self.assertRaises(ValueError): tc.validate(self.d)
+    def test_page(self):
+        self.assertEqual(tc.PAGE.read_text(encoding="utf-8"),tc.render(self.d))
+    def test_scan(self):
+        with tempfile.TemporaryDirectory() as t:
+            p=pathlib.Path(t)/"test.sqlite"
+            with sqlite3.connect(p) as db:
+                db.executescript("CREATE TABLE metadata(key,value); CREATE TABLE segments(id,ref,file,heading,original,scope);")
+                db.execute("INSERT INTO metadata VALUES('commit',?)",("a"*40,))
+                db.executemany("INSERT INTO segments VALUES(?,?,?,?,?,?)",[(1,"mn128:1.1","mn/x",0,"avitakkampi vicāramattaṃ","core"),(2,"mn128:0.1","mn/x",1,"lokuttara","core"),(3,"mn1:1.1","mn/y",0,"dhamma","core")])
+            result=tc.scan(p,"mn")
+            self.assertEqual(result["segments_scanned"],3)
+            self.assertEqual([x["segment"] for x in result["candidates"]],["mn128:1.1"])
+            self.assertEqual(result["candidates"][0]["status"],"candidate")
+if __name__=="__main__": unittest.main()

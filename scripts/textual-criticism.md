@@ -1,0 +1,23 @@
+# Textual Criticism Engine — initial research checkpoint (2026-12-20)
+
+This is a pilot, not a full historical reconstruction. The register keeps secondary historical claims, primary-text observations and EBS inference separate. Later literature is used only to trace development, not as normative evidence for Dhamma. Sources are linked, and exact original edition pinning and independent full collation are required before marking a case collated.
+
+## Reading programme
+
+Anālayo, *The Dawn of Abhidharma* (2014): introduction, selected sections 2.1, 3.1–3.3, 4.1–4.2 and conclusion consulted. Continuous read of all 16 subsections remains open. Review ch. 1 (15–54) for mnemonic forms and comparative list structure; ch. 2 (55–90) for elements, the term abhidharma and relationships between commentary and discourse; ch. 3 (91–128) for truth and attainment analysis and awakening/omniscience; ch. 4 (129–166) for dual path definitions and attribution/authentication; conclusion (167–172). Extract exact passage-level propositions and locate source originals for each. The book is itself selective, not a complete catalogue.
+
+Anālayo (2011), *Comparative Study*, vol. II pp. 635, 660–661, 740–741 consulted directly from project PDFs; Sujato *History of Mindfulness*, pp. 252–254 and Sujato & Brahmali *Authenticity*, pp. 70–71 consulted. Later chapters of History remain pending. Complementary research queue: Schmithausen (1981) on liberating insight, Gombrich *How Buddhism Began* ch. 4, Polak (2011) on jhāna, Cox on smṛti, Frauwallner's *Studies in Abhidharma Literature*, Gethin's Abhidharma overview, von Rospatt on momentariness. These are leads, not reviewed evidence in this release.
+
+## Operation
+
+- python3 scripts/textual-criticism-engine.py validate
+- python3 scripts/textual-criticism-engine.py render
+- python3 scripts/test_textual_criticism_engine.py
+- python3 scripts/textual-criticism-engine.py check-page
+- Build the normal shared corpus index with scripts/build-corpus-index.py at a pinned Bilara revision.
+- python3 scripts/textual-criticism-engine.py scan INDEX.sqlite --collection mn > mn-text-critical-candidates.json
+- Use scripts/query-parallel-index.py and scripts/witness_audit.py to locate and verify witnesses; no automatic promotion from lexical candidates or mere citation presence.
+
+The validator checks evidence structure, not truth. The scan is exploratory and can miss inflections, implicit developments and non-Pāli parallels. No bulk corpus scan has been completed in this release; the scanner passed a synthetic SQLite test. The next batch should complete independent originals for TC-001 through TC-004, then review DN 33/34, MN 115, MN 43/44, MN 64, AN 4.123 and related parallel evidence. Distinguish later textual expansion from later interpretation and from historical influence in either direction. A shorter witness is not automatically older (TC-007).
+
+The generated public page derives from assets/textual-criticism/register.json. Keep it synchronized and link individual stable IDs when a study actually depends on a passage. Do not modify the primary text or suppress evidence.
