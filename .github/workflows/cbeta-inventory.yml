@@ -5,6 +5,9 @@ on:
       - 'scripts/stage-cbeta-sources.py'
       - '.github/workflows/cbeta-inventory.yml'
       - 'scripts/index-cbeta-parallels.py'
+      - 'scripts/cbeta_pilot.py'
+      - 'scripts/pericope_pilot.py'
+      - 'scripts/test_pericope_pilot.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -21,7 +24,13 @@ jobs:
           git -C /tmp/cbeta checkout -q --detach FETCH_HEAD
           python3 scripts/stage-cbeta-sources.py /tmp/cbeta cbeta-sources
           python3 scripts/index-cbeta-parallels.py cbeta-sources cbeta-locations
+      - name: Test and compare pilot witnesses in memory
+        run: |
+          python3 scripts/test_pericope_pilot.py
+          python3 scripts/pericope_pilot.py cbeta-sources cbeta-locations pericope-metadata.json
       - uses: actions/upload-artifact@v4
         with:
           name: cbeta-source-manifest
-          path: cbeta-sources/manifest.json
+          path: |
+            cbeta-sources/manifest.json
+            pericope-metadata.json
