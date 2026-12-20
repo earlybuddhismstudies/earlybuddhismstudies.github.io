@@ -4,6 +4,7 @@ on:
     paths:
       - 'scripts/corpus-engine.py'
       - 'scripts/build-corpus-index.py'
+      - 'scripts/query-corpus-index.py'
       - 'scripts/corpus-profiles/**'
       - '.github/workflows/corpus-profiles.yml'
   workflow_dispatch:
@@ -22,7 +23,9 @@ jobs:
           mkdir -p corpus-results
           for profile in scripts/corpus-profiles/*.json; do
             name=$(basename "$profile" .json)
-            python3 scripts/corpus-engine.py /tmp/bilara "$profile" > "corpus-results/$name.json"
+            python3 scripts/query-corpus-index.py /tmp/corpus.sqlite "$profile" > "corpus-results/$name.json"
+            python3 scripts/corpus-engine.py /tmp/bilara "$profile" > /tmp/legacy.json
+            python3 -c 'import json,sys; a=json.load(open("/tmp/legacy.json")); b=json.load(open(sys.argv[1])); assert a==b, "Index differs from raw scan"; print("Exact match:",b["profile"])' "corpus-results/$name.json"
           done
           python3 -c 'import json,pathlib; print([(p.stem,len(json.loads(p.read_text())["records"])) for p in sorted(pathlib.Path("corpus-results").glob("*.json"))])'
       - uses: actions/upload-artifact@v4
