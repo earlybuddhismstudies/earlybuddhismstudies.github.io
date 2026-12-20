@@ -7,6 +7,7 @@ on:
       - 'concepts.html'
       - 'scripts/*concept_quality.py'
       - 'scripts/*concept_sources.py'
+      - 'scripts/*concept_quotes.py'
       - 'scripts/build-corpus-index.py'
       - '.github/workflows/concept-quality.yml'
       - 'assets/concept-phrase-reader.js'
@@ -35,6 +36,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 -m unittest discover -s scripts -p test_concept_sources.py
+      - run: python3 -m unittest discover -s scripts -p test_concept_quotes.py
       - name: Build shared Pali index from pinned Bilara
         run: |
           git init -q bilara
@@ -44,6 +46,13 @@ jobs:
           git -C bilara checkout -q --detach FETCH_HEAD
           python3 scripts/build-corpus-index.py bilara corpus.sqlite
       - run: python3 scripts/check_concept_sources.py corpus.sqlite
+      - run: python3 scripts/check_concept_quotes.py corpus.sqlite
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: concept-quotes
+          path: concept-quotes.json
+          if-no-files-found: warn
       - uses: actions/upload-artifact@v4
         if: always()
         with:
