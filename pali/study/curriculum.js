@@ -43,6 +43,24 @@ export async function curriculum(db,lines){
   }
   lo=hi+1;
  }
+ // Keep contextual readings separate from headword mastery. Only use notes
+ // matched to the exact Pāli segment, never an inferred dictionary candidate.
+ const meanings=group('Meanings in context'),meaningItems=[];
+ function meaningOf(l,t){
+  const c=t.context.length===1&&t.context[0];
+  if(l.ref!=='mn19'||!l.lesson||!c?.meaning||normalize(t.text)==='pe'||db.rank(t))return;
+  const id='meaning:'+JSON.stringify([t.text,c.lemma,c.meaning].map(normalize));
+  return {id,kind:'meaning',text:t.text,answer:c.meaning,l,t};
+ }
+ for(const l of lines)for(const t of l.tokens){
+  const x=meaningOf(l,t);
+  if(x&&!byId.has(x.id)){meanings(x);meaningItems.push(x)}
+ }
+ function contextualItem(l,t){
+  const x=meaningOf(l,t),item=x&&byId.get(x.id);
+  // Practise the actual passage selected, even when a skill recurs.
+  if(item)return {...item,l,t,text:t.text,answer:x.answer};
+ }
  const context=group('Grammar in context');
  for(const l of lines)for(const t of l.tokens)if(t.context.length===1&&t.context[0].grammar){
   context({id:grammarId(t),kind:'grammar',text:t.text,answer:t.context[0].grammar,l,t});
@@ -65,6 +83,7 @@ export async function curriculum(db,lines){
       const forms=formsOf(t);
       if(forms.length===1)include(forms[0]);
      }
+     if(!r)include(contextualItem(l,t));
      if(t.context.length===1)include(byId.get(grammarId(t)));
     }
     include(byId.get('order:'+l.id));
@@ -74,17 +93,18 @@ export async function curriculum(db,lines){
  // Mix a small amount of grammar into vocabulary study, then revisit the remaining cells.
  const all=[...groups[0].items],grammar=groups.at(-2).items,orderItems=groups.at(-1).items;
  const forms=[...byId.values()].filter(x=>x.kind==='form').sort((a,b)=>a.r-b.r);
- let fi=0,gi=0,oi=0;
+ let mi=0,fi=0,gi=0,oi=0;
  for(let r=1;r<=db.deck.length;r++){
   all.push(byId.get(wordId(r)));
+  if(r%10===0&&meaningItems[mi])all.push(meaningItems[mi++]);
   if(r%5===0){
    for(let j=0;j<2&&forms[fi]?.r<=r;j++)all.push(forms[fi++]);
    if(grammar[gi])all.push(grammar[gi++]);
    if(r%20===0&&orderItems[oi])all.push(orderItems[oi++]);
   }
  }
- all.push(...forms.slice(fi),...grammar.slice(gi),...orderItems.slice(oi));
- return {groups,byId,forText,formsOf,all};
+ all.push(...meaningItems.slice(mi),...forms.slice(fi),...grammar.slice(gi),...orderItems.slice(oi));
+ return {groups,byId,forText,formsOf,contextualItem,all};
 }
 export function suttaPaths(input){
  const ref=input.toLowerCase().replace(/\s/g,'');

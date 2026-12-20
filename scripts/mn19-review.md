@@ -123,3 +123,14 @@ All references below are MN 19 segment identifiers, e.g. [MN 19:3.9](https://sut
 | ūhaññeyya | 8.9, 9-10.10 | context reviewed |
 | ūhaññī | 8.13, 9-10.14 | context reviewed |
 | ṭhapeyya | 25.4 | context reviewed |
+
+## Course coverage for MN 19
+
+Frequency-card matching and exact dictionary lookup answer different questions.
+Of 1,126 occurrences, 862 link to 243 distinct frequency cards. The remaining
+264 occurrences include seven abbreviation markers (*pe*). For the other 257
+occurrences, 143 distinct spellings yield 149 contextual meaning skills keyed
+by normalized form, lemma and gloss. Repeated readings share a record while
+retaining the selected sentence in the reader. These exercises test the EBS
+gloss only. They do not certify morphology, component knowledge or a headword.
+Run `node scripts/test-mn19-meanings.mjs` to check the links offline.

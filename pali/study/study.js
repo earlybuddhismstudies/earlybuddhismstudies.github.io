@@ -1,5 +1,5 @@
 import {action,icon,focusMode} from '/assets/pali-shell.js?v=lotus7';
-import {curriculum,suttaPaths,segments,guidedLines,label as grammarLabel} from './curriculum.js?v=mn19-5';
+import {curriculum,suttaPaths,segments,guidedLines,label as grammarLabel} from './curriculum.js?v=mn19-6';
 import {readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=mn19-5';
 import {record,historyFor,wordId,grammarId,stage,nextGap} from '/assets/pali-learning.js';
 import {data,openStudy,lookup,verses,norm,words} from '/assets/pali-db.js';
@@ -69,13 +69,13 @@ function course(){
  if(x?.kind==='order')focusItem=null;
  if(!x){add(p('No gaps in this selection. Choose another text or check your knowledge map.'));return}
  add(node('h3',x.group.name+' · '+skill(x)));
- const tip={letter:'Match the written sign to its sound description. A line above a, i or u marks a long vowel. An h after a stop marks a release of breath.',word:'Choose the meaning given in the frequency deck.',form:'Choose a spelling that fits this grammatical description. More than one spelling may be possible.',grammar:'Choose the analysis recorded for this word in this passage.'};
+ const tip={meaning:'What does the marked word mean in this passage?',letter:'Match the written sign to its sound description. A line above a, i or u marks a long vowel. An h after a stop marks a release of breath.',word:'Choose the meaning given in the frequency deck.',form:'Choose a spelling that fits this grammatical description. More than one spelling may be possible.',grammar:'Choose the analysis recorded for this word in this passage.'};
  if(x.kind==='order'){
    add(p(x.l.en),btn('Build this sentence',()=>{if(x.l.id.startsWith('sc/')&&!custom.some(l=>l.id===x.l.id)){custom=guidedLines(x.l.ref);lines=[...db.lines,...dhp,...custom]}
    line=x.l;state.line=line.id;save();location.hash='build'}));return
  }
  const info=node('details'),answers=node('div','','ps-answers'),response=node('div');response.role='status';
- if(x.kind==='grammar')add(markedSentence(x.l,x.t),a(label(x.l),x.l.url));
+ if(x.kind==='grammar'||x.kind==='meaning')add(markedSentence(x.l,x.t),a(label(x.l),x.l.url));
  add(p(tip[x.kind]),node('div',x.text,'pi'));
  info.append(node('summary','Study before answering'),p(x.variants?.join(' / ')||x.answer));
  if(x.kind==='letter')info.append(a('Alphabet & pronunciation guide','/pali/alphabet.html'));
@@ -87,6 +87,7 @@ function course(){
   info.append(p(formHelp(x.tag)));
   for(const [tag,forms] of x.cells)info.append(p(grammarLabel(tag)+' · '+forms.join(', ')));
  }
+ if(x.kind==='meaning')info.append(p(x.t.context[0].lemma+' · '+x.t.context[0].grammar),p(x.l.en));
  if(x.kind==='grammar'){
    info.append(p(x.t.context[0].lemma+' · '+x.t.context[0].meaning),p(x.l.en));
    if(x.l.lesson)info.append(p(x.l.lesson));
@@ -94,6 +95,10 @@ function course(){
  let helped=false;
  info.ontoggle=()=>{if(info.open){helped=true;log(x.id,'study')}};
  let wrong=x.kind==='form'?x.cells.flatMap(c=>c[1]).filter(v=>!x.variants.includes(v)):x.group.items.map(v=>v.answer).filter(v=>v!==x.answer);
+ if(x.kind==='meaning'){
+  const sameForm=new Set(x.group.items.filter(v=>norm(v.text)===norm(x.text)).map(v=>norm(v.answer)));
+  wrong=wrong.filter(v=>!sameForm.has(norm(v)));
+ }
  wrong=shuffle([...new Set(wrong)]).slice(0,3);
  function submit(ok){
   if(!answers.childElementCount)return;
@@ -161,9 +166,9 @@ function studio(){
  add(form,msg,small('DN, MN, SN and AN · Pāli from the Mahāsaṅgīti edition, English by Bhikkhu Sujato where available. '),a('SuttaCentral Bilara data','https://github.com/suttacentral/bilara-data'),node('h3',label(line)),p(line.pi));
  const ls=line.id.startsWith('sc/')?custom:line.id.startsWith('dhp')?[line]:db.lines.filter(l=>l.id.split(':')[0]===line.id.split(':')[0]);
  const items=plan.forText(ls),unresolved=new Set(ls.flatMap(l=>l.tokens.filter(t=>!db.rank(t)).map(t=>norm(t.text))));
- add(progress(items),p(ls.length+' segments · '+items.filter(x=>x.kind==='word').length+' linked headwords · '+unresolved.size+' distinct forms without a unique card. Coverage counts linked skills only.'));
+ add(progress(items),p(ls.length+' segments · '+items.filter(x=>x.kind==='word').length+' linked headwords · '+unresolved.size+' distinct forms without a unique frequency card. Coverage counts linked skills only.'));
  if(line.id.startsWith('sc/'))add(small(ls.filter(l=>l.lesson).length+' segments with EBS reading notes. Other segments use dictionary candidates. A single match does not establish a contextual meaning.'));
- const sets=[['Meanings','word'],['Inflections','form'],['Grammar in context','grammar'],['Word order','order']];
+ const sets=[['Headwords','word'],['Meanings in context','meaning'],['Inflections','form'],['Grammar in context','grammar'],['Word order','order']];
  const bar=node('div','','bar');
  for(const [title,kind] of sets){
   const subset=items.filter(x=>x.kind===kind);
@@ -377,8 +382,10 @@ function analysis(t,indices,recordVisit=true){
  const saveWord=btn('',()=>{store(t,r);saved()},'primary');
  function saved(){saveWord.textContent=state.items[id]?'Saved':'Save word';saveWord.disabled=!!state.items[id];if(!saveWord.disabled)saveWord.prepend(icon('plus'))}
  saved();actions.append(saveWord);
- const exercise=r?plan.byId.get(wordId(r)):c&&plan.byId.get(grammarId(t));
- if(exercise)actions.append(btn('Practise →',()=>go(exercise,[exercise]),'ps-text'));
+ const meaningItem=plan.contextualItem(line,t);
+ if(meaningItem&&recordVisit)log(meaningItem.id,'seen',line.ref);
+ const exercise=meaningItem||(r?plan.byId.get(wordId(r)):c&&plan.byId.get(grammarId(t)));
+ if(exercise)actions.append(btn(meaningItem?'Practise meaning →':'Practise →',()=>go(exercise,[exercise]),'ps-text'));
  if(!r&&db.ranks(t).length>1)actions.append(btn('Compare readings',()=>{deep.open=true;deep.scrollIntoView({block:'nearest'})},'ps-text'));
  box.append(actions);
  compactTable(t,box,item);
