@@ -4,6 +4,7 @@ on:
     paths:
       - 'scripts/stage-cbeta-sources.py'
       - '.github/workflows/cbeta-inventory.yml'
+      - 'scripts/index-cbeta-parallels.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -13,9 +14,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          git clone --depth 1 --filter=blob:none --sparse https://github.com/cbeta-org/xml-p5.git /tmp/cbeta
-          git -C /tmp/cbeta sparse-checkout set --no-cone /T/T01/T01n0026.xml /T/T02/T02n0099.xml /T/T02/T02n0100.xml /T/T02/T02n0125.xml
+          git init -q /tmp/cbeta
+          git -C /tmp/cbeta remote add origin https://github.com/cbeta-org/xml-p5.git
+          git -C /tmp/cbeta fetch --depth 1 --filter=blob:none origin 7a838f655fbcc8232caccf9c155857e658452779
+          git -C /tmp/cbeta sparse-checkout set --no-cone /T/T01/T01n0026.xml /T/T02/T02n0099.xml /T/T02/T02n0100.xml /T/T02/T02n0101.xml /T/T02/T02n0125.xml
+          git -C /tmp/cbeta checkout -q --detach FETCH_HEAD
           python3 scripts/stage-cbeta-sources.py /tmp/cbeta cbeta-sources
+          python3 scripts/index-cbeta-parallels.py cbeta-sources cbeta-locations
       - uses: actions/upload-artifact@v4
         with:
           name: cbeta-source-manifest
