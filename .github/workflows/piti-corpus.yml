@@ -19,6 +19,8 @@ jobs:
           git -C sc-data sparse-checkout set relationship html_text/lzh/sutta html_text/san/sutta html_text/pgd/sutta html_text/xct/sutta
           git -C sc-data checkout -q --detach FETCH_HEAD
           python3 scripts/build-parallel-index.py sc-data parallel-index.json
+          python3 scripts/check_concept_quality.py
+          python3 scripts/check_concept_parallels.py
           python3 scripts/check_parallel_gaps.py
           python3 - <<'PY'
           import json,re,pathlib,html
