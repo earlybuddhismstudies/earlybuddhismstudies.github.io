@@ -56,7 +56,7 @@ function mount(){
  }else{
    const link=document.createElement('link');link.rel='stylesheet';link.href=dividerVersion;document.head.append(link);
  }
- const theme=document.createElement('link');theme.rel='stylesheet';theme.href='/assets/white-lotus.css?v=pali-menu1';document.head.append(theme);
+ const theme=document.createElement('link');theme.rel='stylesheet';theme.href='/assets/white-lotus.css?v=lotus-ink1';document.head.append(theme);
  if(path.startsWith('/dhammapada'))body.classList.add('ps-dhp');
  // The chapter replaces the index after fragment navigation. Start at its heading.
  if(path==='/dhammapada-study.html'){

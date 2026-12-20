@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <!-- Match the homepage lotus ink at successive lightness levels.
+       Preserve paper white, fine strokes, transparency and image bounds. -->
+  <filter id="lotus" color-interpolation-filters="sRGB" x="0%" y="0%" width="100%" height="100%">
+    <feColorMatrix type="saturate" values="0"/>
+    <feComponentTransfer>
+      <feFuncR type="table" tableValues=".29 .38 .47 .55 .63 .71 .78 .85 .91 .96 1"/>
+      <feFuncG type="table" tableValues=".24 .33 .42 .50 .585 .67 .745 .82 .89 .95 1"/>
+      <feFuncB type="table" tableValues=".18 .27 .35 .435 .525 .62 .70 .78 .86 .93 1"/>
+    </feComponentTransfer>
+  </filter>
+</svg>
