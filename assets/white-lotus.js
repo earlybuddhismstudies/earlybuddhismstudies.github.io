@@ -100,6 +100,7 @@ function homeQuote(){
 }
 // Individual Sutta Studies. Other text pages retain the grove.
 const suttaArt = new Map([
+ ['mn86', 'Aṅgulimāla kneels before the Buddha with his weapons abandoned on the forest path'],
  ['sn55.21', 'Oil rising through water as the fragments of a broken clay jar sink'],
  ['an10.2', 'A boat and a distant shore symbolize the crossing'],
  ['an3.87', 'Three steps and an open gate symbolize the three trainings'],

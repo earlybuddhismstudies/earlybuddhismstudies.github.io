@@ -8,6 +8,7 @@
 
   // The key is the text to read. The value is the study that discusses it.
   const companions = {
+    sa1077:'mn86', 'sa-2.16':'mn86', 'ea38.6':'mn86', t118:'mn86', t119:'mn86',
     sa930:'sn55.21', 'sn55.22':'sn55.21',
     'sn36.8':'sn36.7', ma102:'mn19', ma101:'mn20', ma182:'mn39',
     'ea49.8':'mn39', ma210:'mn44', ma133:'mn56', ma179:'mn78',
@@ -19,7 +20,7 @@
     'an11.11':'an11.12', ma111:'an6.63', 'an11.2':'an10.2'
   };
   const names = {ma:'MĀ',sa:'SĀ',ea:'EĀ',da:'DĀ',snp:'Snp',dhp:'Dhp',iti:'Iti',ud:'Ud'};
-  const label = id => id.replace(/^[a-z]+/, code => (names[code] || code.toUpperCase())+' ');
+  const label = id => id === 'sa-2.16' ? 'SĀ² 16' : id.replace(/^[a-z]+/, code => (names[code] || code.toUpperCase())+' ');
   const studies = new Set();
   const editions = new Set(['cbetaonline.dila.edu.tw','deerpark.app','canon.dharmapearls.net',
     'bdkamerica.org','accesstoinsight.org','palikanon.com','buddha-vacana.org','bhantesuddhaso.com',
