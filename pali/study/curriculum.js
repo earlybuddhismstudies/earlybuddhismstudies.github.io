@@ -1,3 +1,4 @@
+import {containsRef} from '../../assets/nikaya-forms.js';
 import {componentLinks} from './component-links.js?v=an557-6';
 import {notes,annotateSegment,combineSegments} from './reading-notes.js?v=an557-6';
 import {normalize,wordId,formId,grammarId} from '../../assets/pali-learning.js';
@@ -146,7 +147,7 @@ export async function curriculum(db,lines){
  return {groups,byId,forText,formsOf,grammarItem,contextualItem,componentsOf,all};
 }
 export function suttaPaths(input){
- const ref=input.toLowerCase().replace(/\s/g,'');
+ const ref=input.toLowerCase().replace(/\s/g,'').replace(/[–—]/g,'-');
  const m=ref.match(/^(?:(dn|mn)([1-9]\d{0,2})|(an|sn)([1-9]\d?)\.[1-9]\d{0,3}(?:-\d{1,4})?)$/);
  if(!m)throw Error('Use a reference such as MN 19, DN 1, AN 5.57 or SN 22.59.');
  const folder=m[1]||m[3]+'/'+m[3]+m[4];
@@ -155,7 +156,7 @@ export function suttaPaths(input){
 }
 export function segments(ref,pi,en={}){
  ({pi,en}=combineSegments(ref,pi,en));
- return Object.entries(pi).filter(([id,s])=>id.startsWith(ref+':')&&!id.startsWith(ref+':0.')&&words(s).length).map(([id,s])=>({
+ return Object.entries(pi).filter(([id,s])=>containsRef(ref,id.split(':')[0])&&!id.includes(':0.')&&words(s).length).map(([id,s])=>({
    id:'sc/'+id,ref,pi:s.trim(),en:en[id]?.trim()||'',url:'https://suttacentral.net/'+ref+'/pli/ms#'+id.split(':')[1].split('-')[0],
    tokens:words(s).map((text,j)=>({text,j,context:[]}))
   })).map(annotateSegment);

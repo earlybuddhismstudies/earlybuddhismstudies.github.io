@@ -1,7 +1,8 @@
-import {mnForms,occurrences} from '/assets/mn-forms.js';
+import {nikayaForms,resolveRef,matchesRef,containsRef} from '/assets/nikaya-forms.js';
+import {occurrences} from '/assets/mn-forms.js';
 import {concordance} from '/assets/pali-concordance.js';
 import {action,icon,focusMode} from '/assets/pali-shell.js?v=lotus7';
-import {curriculum,suttaPaths,segments,guidedLines,grammarEligible,orderEligible,vocabularyEligible,sourceAbbreviated,label as grammarLabel} from './curriculum.js?v=occurrence-1';
+import {curriculum,suttaPaths,segments,guidedLines,grammarEligible,orderEligible,vocabularyEligible,sourceAbbreviated,label as grammarLabel} from './curriculum.js?v=four-1';
 import {notes,translationHint,readingKey,readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=an557-6';
 import {record,historyFor,wordId,grammarId,stage,nextGap} from '/assets/pali-learning.js';
 import {data,openStudy,lookup,verses,norm,words} from '/assets/pali-db.js';
@@ -55,34 +56,40 @@ function go(x,items=null){
  focusItem=x;scope=items;
  if(tab==='course')render();else location.hash='course';
 }
-function mnPanel(text){
+function nikayaPanel(text){
  const key=norm(text.trim()),panel=node('details','','more-word examples-in-context mn-search');
- const summary=node('summary','Find “'+text+'” in all 152 MN discourses');
+ const summary=node('summary','Find “'+text+'” in DN, MN, SN and AN');
  const results=node('div');
  panel.append(summary,results);
  async function lookupForm(){
   panel.ontoggle=null;
   results.replaceChildren(small('Looking up this spelling…'));
   try{
-   const rows=await mnForms(key);
+   const rows=await nikayaForms(key);
    const total=rows.reduce((n,x)=>n+x.count,0);
-   summary.textContent='MN · '+key+' · '+total+' matches in '+rows.length+' discourses';
-   results.replaceChildren(small('Exact spelling in the Mahāsaṅgīti Pāli text. ṁ and ṃ count alike. A match does not establish a meaning.'));
+   summary.textContent=key+' · '+total.toLocaleString('en')+' matches across the four Nikāyas';
+   results.replaceChildren(small('Exact spelling in the Mahāsaṅgīti Pāli text. ṁ and ṃ count alike. Number ranges are grouped as in the source. A match does not establish a meaning.'));
    if(!rows.length){results.append(p('No exact match. Try a form from the text.'));return}
    const filter=node('input'),list=node('div');
-   filter.type='search';filter.placeholder='MN number or title';filter.setAttribute('aria-label',filter.placeholder);
-   if(rows.length>6)results.append(filter);
+   filter.type='search';filter.placeholder='Reference or title, e.g. AN 5.57';filter.setAttribute('aria-label',filter.placeholder);
+   const options=[['','All collections']];
+   for(const id of ['dn','mn','sn','an']){
+    const count=rows.reduce((sum,r)=>sum+(r.ref.startsWith(id)?r.count:0),0);
+    if(count)options.push([id,id.toUpperCase()+' · '+count.toLocaleString('en')]);
+   }
+   const collection=select('Filter by Nikāya',options,'',display);
+   results.append(collection,filter);
    results.append(list);
    function display(){
-    const query=norm(filter.value.trim()).replace(/^mn\s*(?=\d)/,'');
-    const selected=rows.filter(x=>/^\d+$/.test(query)?String(x.n)===query:norm(x.title).includes(query));
+    const query=norm(filter.value.trim());
+    const selected=rows.filter(x=>x.ref.startsWith(collection.value)&&(matchesRef(x.ref,query)||norm(x.title).includes(query)||x.ref===query));
     list.replaceChildren();
     if(!selected.length)list.append(small('No matching title or number.'));
     let i=0;
     const more=btn('More discourses',page,'ps-text');
     function page(){
      more.remove();
-     for(const row of selected.slice(i,i+8))list.append(mnExamples(row,key));
+     for(const row of selected.slice(i,i+8))list.append(nikayaExamples(row,key,query));
      i+=8;if(i<selected.length)list.append(more);
     }
     page();
@@ -93,25 +100,28 @@ function mnPanel(text){
  panel.ontoggle=()=>{if(panel.open)lookupForm()};
  return panel;
 }
-function mnExamples({n,title,count},key){
- const section=node('details'),list=node('div'),ref='mn'+n;
- section.append(node('summary','MN '+n+' · '+title+' ('+count+')'),list);
+function nikayaExamples({ref,title,count},key,query){
+ const scoped=ref.includes('-')&&matchesRef(ref,query)&&!query.replace(/[–—]/g,'-').includes('-');
+ const section=node('details'),list=node('div');
+ section.append(node('summary',ref.slice(0,2).toUpperCase()+' '+ref.slice(2)+' · '+title+' ('+count+(scoped?' in group':'')+')'),list);
  async function load(){
   section.ontoggle=null;list.replaceChildren(small('Loading passages…'));
   const source=a('SuttaCentral · Pāli ↗','https://suttacentral.net/'+ref+'/pli/ms');
   try{
    const paths=suttaPaths(ref);
    const [pi,en]=await Promise.all([data(paths.pi),data(paths.en).catch(()=>({}))]);
-   const hits=occurrences(segments(ref,pi,en),key);
+   const allHits=occurrences(segments(ref,pi,en),key);
+   const hits=scoped?allHits.filter(({l})=>matchesRef(l.id.slice(3).split(':')[0],query)):allHits;
    list.replaceChildren(source,small(' · English by Bhikkhu Sujato where available.'));
-   if(hits.length!==count)list.append(p('The current edition has '+hits.length+' matches.'));
+   if(scoped)list.append(p(hits.length+' matches for '+query.toUpperCase()+'. A shared range is shown where the source combines texts.'));
+   else if(hits.length!==count)list.append(p('The current edition has '+hits.length+' matches.'));
    let i=0;
    const more=btn('More passages',page,'ps-text');
    function page(){
     more.remove();
     for(const {l,t} of hits.slice(i,i+3)){
      const row=node('div','','passage-hit');
-     const url='?'+new URLSearchParams({mn:n,segment:l.id.slice(3),at:t.j,form:key})+'#read';
+     const url='?'+new URLSearchParams({nikaya:ref,segment:l.id.slice(3),at:t.j,form:key})+'#read';
      row.append(a(label(l)+' · word '+(t.j+1)+' →',url),markedSentence(l,t));
      if(l.en)row.append(p(l.en));
      list.append(row);
@@ -249,7 +259,8 @@ function knowledge(){
  }
 }
 async function loadText(input){
- const {ref,pi,en}=suttaPaths(input);
+ const requested=suttaPaths(input).ref;
+ const {ref,pi,en}=suttaPaths(await resolveRef(requested).catch(()=>requested));
  const [root,translation]=await Promise.all([data(pi),data(en).catch(()=>({}))]);
  const result=segments(ref,root,translation);
  if(!result.length)throw Error('No numbered segments.');
@@ -271,8 +282,11 @@ function studio(){
  form.append(input,submit);msg.role='status';
  form.onsubmit=async e=>{
   e.preventDefault();submit.disabled=true;msg.textContent='Fetching the text…';
-  try{const ls=await loadText(input.value);if(tab==='studio'){state.guided=false;choose(ls[0])}}
-  catch{msg.textContent='Could not load this reference. Check the number and connection. Grouped discourses may require a range. The EBS passages remain available.'}
+  try{const ls=await loadText(input.value);if(tab==='studio'){state.guided=false;
+   const wanted=suttaPaths(input.value).ref;
+   choose(ls.find(l=>containsRef(l.id.slice(3).split(':')[0],wanted))||ls[0]);
+   location.hash='read'}}
+  catch{msg.textContent=input.value.toLowerCase().replace(/\s/g,'')==='an4.106'?'AN 4.106 has no Pāli body text in this edition.':'Could not load this reference. Check the number and connection.'}
   finally{submit.disabled=false}
  };
  add(form,msg,small('DN, MN, SN and AN · Pāli from the Mahāsaṅgīti edition, English by Bhikkhu Sujato where available. '),a('SuttaCentral Bilara data','https://github.com/suttacentral/bilara-data'),node('h3',label(line)),p(line.pi));
@@ -548,7 +562,7 @@ function analysis(t,indices,recordVisit=true){
  explainRendering(box,t,indices);
  const matches=comparisons(t,line);
  if(matches)box.append(matches);
- if(vocabularyEligible(t))box.append(mnPanel(t.text));
+ if(vocabularyEligible(t))box.append(nikayaPanel(t.text));
  box.append(deep);rail.scrollTop=0;
  inspect(t,inner,recordVisit)
 }
@@ -659,10 +673,10 @@ function reader(){
  else note.append(a('Build this sentence →','#build'));
  add(note);
  const term=norm(params.get('term')||'');
- const fromMN=line.id==='sc/'+params.get('segment')&&line.ref==='mn'+params.get('mn');
- const example=(fromMN||params.get('example')===line.id)&&params.has('at')?Number(params.get('at')):-1;
+ const fromIndex=line.id==='sc/'+params.get('segment')&&line.ref===(params.get('nikaya')||'mn'+params.get('mn'));
+ const example=(fromIndex||params.get('example')===line.id)&&params.has('at')?Number(params.get('at')):-1;
  const occurrence=buttons.find(([t])=>t.j===example);
- if(occurrence&&(!fromMN||norm(occurrence[0].text)===params.get('form'))){occurrence[1]('individual');return}
+ if(occurrence&&(!fromIndex||norm(occurrence[0].text)===params.get('form'))){occurrence[1]('individual');return}
  const target=term&&buttons.find(([t])=>norm(t.text)===term||norm(groups.get(t.j)?.text||'')===term);
  if(target)target[1]('preview');
  else if(!mini.matches&&buttons.length)(buttons.find(([t])=>t.context?.[0]?.tag?.startsWith('pr '))||buttons[0])[1]('preview');
@@ -677,7 +691,7 @@ function vocabulary(){
     inspect(token,box,false);
     const matches=comparisons(token,null);
     if(matches)box.insertBefore(matches,box.firstChild.nextSibling);
-    if(words(search)[0]===search&&norm(search)!=='pe')box.insertBefore(mnPanel(search),box.firstChild.nextSibling);
+    if(words(search)[0]===search&&norm(search)!=='pe')box.insertBefore(nikayaPanel(search),box.firstChild.nextSibling);
    }
  };
  form.onsubmit=e=>{e.preventDefault();run()};form.append(input,node('button','Look up'));
@@ -813,9 +827,8 @@ function render(){
 async function start(id){
  uid=id;ledger=historyFor(uid);focusItem=scope=null;state={items:{},done:{},...read('ebs-pali-study-v1-'+uid)};
  frequency=read('pali-frequency-v1-'+uid).cards||{};
- const number=params.get('mn');
- if(location.hash==='#read'&&/^[1-9]\d{0,2}$/.test(number)&&Number(number)<=152){
-  const ref='mn'+number;
+ const ref=params.get('nikaya')||(params.has('mn')?'mn'+params.get('mn'):'');
+ if(location.hash==='#read'&&ref){
   try{
    const ls=await loadText(ref);
    if(uid!==id)return;
