@@ -112,6 +112,11 @@ FRAGMENTS = {'anupubbikatha':('anupubbikath','anupubbīkath'),
              'sotapatti':('sotāpatti',),'vossagga':('vossagg',)}
 
 
+def split_title(seq):
+    # MN 56:18.1 has two words. Require both in order within one segment.
+    return [i for i in range(len(seq)-1) if seq[i:i+2]==('anupubbiṁ','kathaṁ')]
+
+
 def secondary(db,cards):
     if FRAGMENTS.keys()-cards.keys():
         raise ValueError('Review fragment profiles')
@@ -122,10 +127,13 @@ def secondary(db,cards):
                 lookup[word].add(slug)
     groups=defaultdict(list)
     refs=defaultdict(list)
+    split_hits=[]
     for ref,raw in db.execute("SELECT ref,original FROM segments WHERE scope='core' AND heading=0 ORDER BY id"):
         seq=tokens(raw)
         if 'pe' in seq or '…' in raw:
             continue
+        for i in split_title(seq):
+            split_hits.append((ref,i,i+2))
         for i,w in enumerate(seq):
             if w in lookup:
                 for slug in lookup[w]:
@@ -135,7 +143,11 @@ def secondary(db,cards):
     summary,rows=summarize(groups,FRAGMENTS,lookup)
     for slug in FRAGMENTS:
         print('Fragment',slug,dict(summary[slug]),len(refs[slug]),refs[slug][:2])
-    return dict(status='substring candidates only',patterns=FRAGMENTS,
+    print('Split title pattern',len(split_hits),split_hits[:4])
+    if ('mn56:18.1',5,7) not in split_hits:
+        raise ValueError('Check MN 56:18.1')
+    return dict(status='unreviewed fragments and separate two-token pattern',patterns=FRAGMENTS,
+                split_title=dict(concept='anupubbikatha',source='mn56:18.1',hits=split_hits),
                 token_hits=refs,summary=summary,windows=rows)
 
 
