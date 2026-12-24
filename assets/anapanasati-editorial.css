@@ -304,3 +304,16 @@ body.ana-editorial-pilot .toc .ana-chapter-item > a[aria-current="location"] {
   body.ana-editorial-pilot .ana-main-article .ana-subchapter > h3 {font-size:1.47rem!important}
   body.ana-editorial-pilot .ana-main-article .ana-reading-note {padding:.78rem .75rem .8rem .85rem}
 }
+
+/* The shared White Lotus typography is injected later. Keep the pilot's
+   question headings visibly stronger than the surrounding reading prose. */
+body.ana-editorial-pilot.ps-shell.wl-site .wrap main .ana-main-article .ana-subtopic > h3 {
+  font-family: Georgia,serif !important;
+  font-size: 19px !important;
+  font-weight: 600 !important;
+  line-height: 1.42 !important;
+  -webkit-text-stroke: 0 !important;
+}
+body.ana-editorial-pilot .ana-main-article .ana-definition > h4 {
+  font-size: 18px !important;
+}

@@ -17,7 +17,7 @@
   let scheduled=false, selectedChapter=null, selectedSub=null;
   function update() {
     scheduled=false;
-    const line=Math.min(175,window.innerHeight*.26);
+    const line=Math.min(240,window.innerHeight*.30);
     let chapter=chapters[0];
     for(const c of chapters) if(c.node.getBoundingClientRect().top<=line) chapter=c;
     if(!chapter)return;
