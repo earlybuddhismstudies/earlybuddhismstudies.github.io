@@ -77,3 +77,11 @@
  .pali-overview-page .pl-action{min-height:46px}
 }
 @media(max-width:360px){.pali-overview-page .pl-library{grid-template-columns:1fr}.pali-overview-page .pl-personal-main{gap:10px}}
+
+/* Background articles stay outside the exercise and progress routes. */
+.pali-overview-page .pl-background-articles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:18px}
+.pali-overview-page .pl-background-articles article{min-width:0;padding:0!important;margin:0!important;border:0!important;border-radius:0!important;background:none!important;box-shadow:none!important}
+.pali-overview-page .pl-background-articles h3{font:400 25px/1.2 var(--wl-face,Georgia,serif);margin:0 0 8px}
+.pali-overview-page .pl-background-articles p{font:16px/1.6 Georgia,serif;color:var(--ebs-muted);margin:0}
+@container(max-width:560px){.pali-overview-page .pl-background-articles{grid-template-columns:1fr;gap:20px}}
+@media(max-width:600px){.pali-overview-page .pl-background-articles{grid-template-columns:1fr;gap:20px}}

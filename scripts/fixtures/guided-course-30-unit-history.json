@@ -1,0 +1,3930 @@
+{
+  "sourceBaselineCommit": "18008a78117b03295879905e025c5d020953a98b",
+  "note": "Compatibility snapshot of the published 30-unit curriculum, taken before historical units were moved into reading-only articles. The baseline commit is the local snapshot of those published contents.",
+  "lessons": [
+    {
+      "id": "pali-background",
+      "version": 1,
+      "steps": [
+        {
+          "id": "meet-the-texts",
+          "question": "What is Pāli in this course?",
+          "choices": [
+            "The Indian language of the source passages.",
+            "The English translation of the source passages.",
+            "The name of one individual discourse."
+          ],
+          "answer": "The Indian language of the source passages."
+        },
+        {
+          "id": "transmitted-language",
+          "question": "What does “shared literary form” mean here?",
+          "choices": [
+            "One handwriting style used in every manuscript.",
+            "A form of the language used to transmit texts.",
+            "An English summary of each discourse."
+          ],
+          "answer": "A form of the language used to transmit texts."
+        },
+        {
+          "id": "historical-language-question",
+          "question": "What is the reading goal of this course?",
+          "choices": [
+            "Reconstruct the Buddha’s exact speaking voice.",
+            "Read only modern English summaries.",
+            "Understand the Pāli wording preserved in the texts."
+          ],
+          "answer": "Understand the Pāli wording preserved in the texts."
+        }
+      ],
+      "completed": {
+        "version": 1,
+        "phase": "complete",
+        "step": 2,
+        "answers": {
+          "meet-the-texts": {
+            "selected": "The Indian language of the source passages.",
+            "correct": true,
+            "assisted": false,
+            "at": 10010
+          },
+          "transmitted-language": {
+            "selected": "A form of the language used to transmit texts.",
+            "correct": true,
+            "assisted": false,
+            "at": 10012
+          },
+          "historical-language-question": {
+            "selected": "Understand the Pāli wording preserved in the texts.",
+            "correct": true,
+            "assisted": false,
+            "at": 10014
+          }
+        },
+        "selection": null,
+        "assisted": false,
+        "startedAt": 10000,
+        "updatedAt": 10015,
+        "completedAt": 10015
+      },
+      "paused": {
+        "version": 1,
+        "phase": "question",
+        "step": 1,
+        "answers": {
+          "meet-the-texts": {
+            "selected": "The Indian language of the source passages.",
+            "correct": true,
+            "assisted": true,
+            "at": 10101
+          }
+        },
+        "selection": "One handwriting style used in every manuscript.",
+        "assisted": true,
+        "startedAt": 10100,
+        "updatedAt": 10102
+      },
+      "feedback": {
+        "version": 1,
+        "phase": "feedback",
+        "step": 1,
+        "answers": {
+          "meet-the-texts": {
+            "selected": "The Indian language of the source passages.",
+            "correct": true,
+            "assisted": true,
+            "at": 10101
+          },
+          "transmitted-language": {
+            "selected": "One handwriting style used in every manuscript.",
+            "correct": false,
+            "assisted": true,
+            "at": 10103
+          }
+        },
+        "selection": "One handwriting style used in every manuscript.",
+        "assisted": true,
+        "startedAt": 10100,
+        "updatedAt": 10103
+      },
+      "skipped": {
+        "version": 1,
+        "at": 10200
+      }
+    },
+    {
+      "id": "pali-language-history",
+      "version": 1,
+      "steps": [
+        {
+          "id": "history-discourse-collection",
+          "question": "What does MN 19 identify?",
+          "choices": [
+            "Discourse 19 in the Majjhima-nikāya.",
+            "The whole Majjhima-nikāya collection.",
+            "A modern grammar book about Pāli."
+          ],
+          "answer": "Discourse 19 in the Majjhima-nikāya."
+        },
+        {
+          "id": "history-oral-patterns",
+          "question": "Why do stable phrases and recurring sounds matter for oral transmission?",
+          "choices": [
+            "They require every reciter to invent new wording.",
+            "They help people remember and recite shared wording.",
+            "They prove the text was originally composed in writing."
+          ],
+          "answer": "They help people remember and recite shared wording."
+        },
+        {
+          "id": "history-language-and-speech",
+          "question": "Which statement keeps that distinction clear?",
+          "choices": [
+            "Every surviving Pāli form must reproduce one speaker’s dialect exactly.",
+            "The age of a language form gives the exact date of every teaching in it.",
+            "We can study the transmitted wording without claiming it exactly reproduces the Buddha’s speech."
+          ],
+          "answer": "We can study the transmitted wording without claiming it exactly reproduces the Buddha’s speech."
+        },
+        {
+          "id": "history-narration-and-speech",
+          "question": "What is the function of this line?",
+          "choices": [
+            "The narrator introduces what the Buddha says.",
+            "The mendicants give their reply.",
+            "The Buddha addresses the mendicants with their name."
+          ],
+          "answer": "The narrator introduces what the Buddha says."
+        }
+      ],
+      "completed": {
+        "version": 1,
+        "phase": "complete",
+        "step": 3,
+        "answers": {
+          "history-discourse-collection": {
+            "selected": "Discourse 19 in the Majjhima-nikāya.",
+            "correct": true,
+            "assisted": false,
+            "at": 11010
+          },
+          "history-oral-patterns": {
+            "selected": "They help people remember and recite shared wording.",
+            "correct": true,
+            "assisted": false,
+            "at": 11012
+          },
+          "history-language-and-speech": {
+            "selected": "We can study the transmitted wording without claiming it exactly reproduces the Buddha’s speech.",
+            "correct": true,
+            "assisted": false,
+            "at": 11014
+          },
+          "history-narration-and-speech": {
+            "selected": "The narrator introduces what the Buddha says.",
+            "correct": true,
+            "assisted": false,
+            "at": 11016
+          }
+        },
+        "selection": null,
+        "assisted": false,
+        "startedAt": 11000,
+        "updatedAt": 11017,
+        "completedAt": 11017
+      },
+      "paused": {
+        "version": 1,
+        "phase": "question",
+        "step": 1,
+        "answers": {
+          "history-discourse-collection": {
+            "selected": "Discourse 19 in the Majjhima-nikāya.",
+            "correct": true,
+            "assisted": true,
+            "at": 11101
+          }
+        },
+        "selection": "They require every reciter to invent new wording.",
+        "assisted": true,
+        "startedAt": 11100,
+        "updatedAt": 11102
+      },
+      "feedback": {
+        "version": 1,
+        "phase": "feedback",
+        "step": 1,
+        "answers": {
+          "history-discourse-collection": {
+            "selected": "Discourse 19 in the Majjhima-nikāya.",
+            "correct": true,
+            "assisted": true,
+            "at": 11101
+          },
+          "history-oral-patterns": {
+            "selected": "They require every reciter to invent new wording.",
+            "correct": false,
+            "assisted": true,
+            "at": 11103
+          }
+        },
+        "selection": "They require every reciter to invent new wording.",
+        "assisted": true,
+        "startedAt": 11100,
+        "updatedAt": 11103
+      },
+      "skipped": {
+        "version": 1,
+        "at": 11200
+      }
+    },
+    {
+      "id": "pali-transmission",
+      "version": 1,
+      "steps": [
+        {
+          "id": "oral-transmission",
+          "question": "What does oral transmission mean here?",
+          "choices": [
+            "Learning and passing on texts through recitation.",
+            "Translating every phrase into written Chinese.",
+            "Composing a new teaching at every performance."
+          ],
+          "answer": "Learning and passing on texts through recitation."
+        },
+        {
+          "id": "repeated-frameworks",
+          "question": "You meet a familiar phrase with one changed word. What should you do?",
+          "choices": [
+            "Skip the whole phrase because it looks familiar.",
+            "Read the repeated framework and check the changed word.",
+            "Replace the changed word with the one you remember."
+          ],
+          "answer": "Read the repeated framework and check the changed word."
+        },
+        {
+          "id": "textual-witnesses",
+          "question": "What does this opening refer to?",
+          "choices": [
+            "Something the speaker is about to write.",
+            "Something the speaker has forgotten.",
+            "Something the speaker has heard."
+          ],
+          "answer": "Something the speaker has heard."
+        },
+        {
+          "id": "compare-before-judging",
+          "question": "Which study sequence fits this practice?",
+          "choices": [
+            "Read with the translation, return to the Pāli, then check the meaning.",
+            "Skip repeated phrases and learn only isolated new words.",
+            "Recite from memory without checking the wording or meaning."
+          ],
+          "answer": "Read with the translation, return to the Pāli, then check the meaning."
+        }
+      ],
+      "completed": {
+        "version": 1,
+        "phase": "complete",
+        "step": 3,
+        "answers": {
+          "oral-transmission": {
+            "selected": "Learning and passing on texts through recitation.",
+            "correct": true,
+            "assisted": false,
+            "at": 12010
+          },
+          "repeated-frameworks": {
+            "selected": "Read the repeated framework and check the changed word.",
+            "correct": true,
+            "assisted": false,
+            "at": 12012
+          },
+          "textual-witnesses": {
+            "selected": "Something the speaker has heard.",
+            "correct": true,
+            "assisted": false,
+            "at": 12014
+          },
+          "compare-before-judging": {
+            "selected": "Read with the translation, return to the Pāli, then check the meaning.",
+            "correct": true,
+            "assisted": false,
+            "at": 12016
+          }
+        },
+        "selection": null,
+        "assisted": false,
+        "startedAt": 12000,
+        "updatedAt": 12017,
+        "completedAt": 12017
+      },
+      "paused": {
+        "version": 1,
+        "phase": "question",
+        "step": 1,
+        "answers": {
+          "oral-transmission": {
+            "selected": "Learning and passing on texts through recitation.",
+            "correct": true,
+            "assisted": true,
+            "at": 12101
+          }
+        },
+        "selection": "Skip the whole phrase because it looks familiar.",
+        "assisted": true,
+        "startedAt": 12100,
+        "updatedAt": 12102
+      },
+      "feedback": {
+        "version": 1,
+        "phase": "feedback",
+        "step": 1,
+        "answers": {
+          "oral-transmission": {
+            "selected": "Learning and passing on texts through recitation.",
+            "correct": true,
+            "assisted": true,
+            "at": 12101
+          },
+          "repeated-frameworks": {
+            "selected": "Skip the whole phrase because it looks familiar.",
+            "correct": false,
+            "assisted": true,
+            "at": 12103
+          }
+        },
+        "selection": "Skip the whole phrase because it looks familiar.",
+        "assisted": true,
+        "startedAt": 12100,
+        "updatedAt": 12103
+      },
+      "skipped": {
+        "version": 1,
+        "at": 12200
+      }
+    },
+    {
+      "id": "pali-language-map",
+      "version": 1,
+      "steps": [
+        {
+          "id": "map-base-and-form",
+          "question": "What does identifying the base magga- help you do?",
+          "choices": [
+            "Replace every form in the source with magga-.",
+            "Recognise the same word across different forms.",
+            "Treat the two forms as unrelated vocabulary."
+          ],
+          "answer": "Recognise the same word across different forms."
+        },
+        {
+          "id": "map-inflection-and-role",
+          "question": "Which form names what is being cultivated in this sentence?",
+          "choices": [
+            "maggo",
+            "sañjāyati",
+            "maggaṁ"
+          ],
+          "answer": "maggaṁ"
+        },
+        {
+          "id": "map-small-connecting-words",
+          "question": "What would be lost if you ignored the two vā in this phrase?",
+          "choices": [
+            "The relationship of alternatives: good or bad.",
+            "The first-person meaning “I”.",
+            "The verb’s future meaning “will do”."
+          ],
+          "answer": "The relationship of alternatives: good or bad."
+        },
+        {
+          "id": "map-compound-meaning",
+          "question": "Why can this one Pāli word need several words in an English explanation?",
+          "choices": [
+            "A separate Pāli word meaning “to” has been lost.",
+            "Its compound members express a relationship within one word.",
+            "It contains the future verb meaning “I shall be”."
+          ],
+          "answer": "Its compound members express a relationship within one word."
+        }
+      ],
+      "completed": {
+        "version": 1,
+        "phase": "complete",
+        "step": 3,
+        "answers": {
+          "map-base-and-form": {
+            "selected": "Recognise the same word across different forms.",
+            "correct": true,
+            "assisted": false,
+            "at": 13010
+          },
+          "map-inflection-and-role": {
+            "selected": "maggaṁ",
+            "correct": true,
+            "assisted": false,
+            "at": 13012
+          },
+          "map-small-connecting-words": {
+            "selected": "The relationship of alternatives: good or bad.",
+            "correct": true,
+            "assisted": false,
+            "at": 13014
+          },
+          "map-compound-meaning": {
+            "selected": "Its compound members express a relationship within one word.",
+            "correct": true,
+            "assisted": false,
+            "at": 13016
+          }
+        },
+        "selection": null,
+        "assisted": false,
+        "startedAt": 13000,
+        "updatedAt": 13017,
+        "completedAt": 13017
+      },
+      "paused": {
+        "version": 1,
+        "phase": "question",
+        "step": 1,
+        "answers": {
+          "map-base-and-form": {
+            "selected": "Recognise the same word across different forms.",
+            "correct": true,
+            "assisted": true,
+            "at": 13101
+          }
+        },
+        "selection": "maggo",
+        "assisted": true,
+        "startedAt": 13100,
+        "updatedAt": 13102
+      },
+      "feedback": {
+        "version": 1,
+        "phase": "feedback",
+        "step": 1,
+        "answers": {
+          "map-base-and-form": {
+            "selected": "Recognise the same word across different forms.",
+            "correct": true,
+            "assisted": true,
+            "at": 13101
+          },
+          "map-inflection-and-role": {
+            "selected": "maggo",
+            "correct": false,
+            "assisted": true,
+            "at": 13103
+          }
+        },
+        "selection": "maggo",
+        "assisted": true,
+        "startedAt": 13100,
+        "updatedAt": 13103
+      },
+      "skipped": {
+        "version": 1,
+        "at": 13200
+      }
+    },
+    {
+      "id": "pali-sounds",
+      "version": 1,
+      "steps": [
+        {
+          "id": "sounds-long-vowel",
+          "question": "Which vowel is marked as long?",
+          "choices": [
+            "The final ā",
+            "The first a",
+            "The middle a"
+          ],
+          "answer": "The final ā"
+        },
+        {
+          "id": "sounds-nasal-sign",
+          "question": "Which part of Evaṁ is the nasal sign?",
+          "choices": [
+            "The final ṁ",
+            "The initial E",
+            "The letter v"
+          ],
+          "answer": "The final ṁ"
+        },
+        {
+          "id": "sounds-aspiration",
+          "question": "What does the opening bh represent?",
+          "choices": [
+            "B with a breathy release",
+            "Two separate syllables",
+            "An ordinary b with a silent h"
+          ],
+          "answer": "B with a breathy release"
+        },
+        {
+          "id": "sounds-double-consonant",
+          "question": "Which consonant is doubled in the middle?",
+          "choices": [
+            "mm",
+            "kk",
+            "ṁṁ"
+          ],
+          "answer": "mm"
+        }
+      ],
+      "completed": {
+        "version": 1,
+        "phase": "complete",
+        "step": 3,
+        "answers": {
+          "sounds-long-vowel": {
+            "selected": "The final ā",
+            "correct": true,
+            "assisted": false,
+            "at": 14010
+          },
+          "sounds-nasal-sign": {
+            "selected": "The final ṁ",
+            "correct": true,
+            "assisted": false,
+            "at": 14012
+          },
+          "sounds-aspiration": {
+            "selected": "B with a breathy release",
+            "correct": true,
+            "assisted": false,
+            "at": 14014
+          },
+          "sounds-double-consonant": {
+            "selected": "mm",
+            "correct": true,
+            "assisted": false,
+            "at": 14016
+          }
+        },
+        "selection": null,
+        "assisted": false,
+        "startedAt": 14000,
+        "updatedAt": 14017,
+        "completedAt": 14017
+      },
+      "paused": {
+        "version": 1,
+        "phase": "question",
+        "step": 1,
+        "answers": {
+          "sounds-long-vowel": {
+            "selected": "The final ā",
+            "correct": true,
+            "assisted": true,
+            "at": 14101
+          }
+        },
+        "selection": "The initial E",
+        "assisted": true,
+        "startedAt": 14100,
+        "updatedAt": 14102
+      },
+      "feedback": {
+        "version": 1,
+        "phase": "feedback",
+        "step": 1,
+        "answers": {
+          "sounds-long-vowel": {
+            "selected": "The final ā",
+            "correct": true,
+            "assisted": true,
+            "at": 14101
+          },
+          "sounds-nasal-sign": {
+            "selected": "The initial E",
+            "correct": false,
+            "assisted": true,
+            "at": 14103
+          }
+        },
+        "selection": "The initial E",
+        "assisted": true,
+        "startedAt": 14100,
+        "updatedAt": 14103
+      },
+      "skipped": {
+        "version": 1,
+        "at": 14200
+      }
+    },
+    {
+      "id": "pali-sentence",
+      "version": 1,
+      "steps": [
+        {
+          "id": "sentence-find-verb",
+          "question": "What job does viharati do?",
+          "choices": [
+            "It tells us about staying",
+            "It names a person",
+            "It names a city"
+          ],
+          "answer": "It tells us about staying"
+        },
+        {
+          "id": "sentence-find-subject",
+          "question": "Who is staying?",
+          "choices": [
+            "The Buddha",
+            "Sāvatthī",
+            "The monastery"
+          ],
+          "answer": "The Buddha"
+        },
+        {
+          "id": "sentence-find-place",
+          "question": "What does sāvatthiyaṁ add to the clause?",
+          "choices": [
+            "Where the Buddha was staying",
+            "Who was staying",
+            "When the Buddha will leave"
+          ],
+          "answer": "Where the Buddha was staying"
+        },
+        {
+          "id": "sentence-read-clause",
+          "question": "Which reading fits this clause?",
+          "choices": [
+            "the Buddha was staying near Sāvatthī",
+            "the Buddha was leaving Sāvatthī",
+            "Sāvatthī was visiting the Buddha"
+          ],
+          "answer": "the Buddha was staying near Sāvatthī"
+        }
+      ],
+      "completed": {
+        "version": 1,
+        "phase": "complete",
+        "step": 3,
+        "answers": {
+          "sentence-find-verb": {
+            "selected": "It tells us about staying",
+            "correct": true,
+            "assisted": false,
+            "at": 15010
+          },
+          "sentence-find-subject": {
+            "selected": "The Buddha",
+            "correct": true,
+            "assisted": false,
+            "at": 15012
+          },
+          "sentence-find-place": {
+            "selected": "Where the Buddha was staying",
+            "correct": true,
+            "assisted": false,
+            "at": 15014
+          },
+          "sentence-read-clause": {
+            "selected": "the Buddha was staying near Sāvatthī",
+            "correct": true,
+            "assisted": false,
+            "at": 15016
+          }
+        },
+        "selection": null,
+        "assisted": false,
+        "startedAt": 15000,
+        "updatedAt": 15017,
+        "completedAt": 15017
+      },
+      "paused": {
+        "version": 1,
+        "phase": "question",
+        "step": 1,
+        "answers": {
+          "sentence-find-verb": {
+            "selected": "It tells us about staying",
+            "correct": true,
+            "assisted": true,
+            "at": 15101
+          }
+        },
+        "selection": "Sāvatthī",
+        "assisted": true,
+        "startedAt": 15100,
+        "updatedAt": 15102
+      },
+      "feedback": {
+        "version": 1,
+        "phase": "feedback",
+        "step": 1,
+        "answers": {
+          "sentence-find-verb": {
+            "selected": "It tells us about staying",
+            "correct": true,
+            "assisted": true,
+            "at": 15101
+          },
+          "sentence-find-subject": {
+            "selected": "Sāvatthī",
+            "correct": false,
+            "assisted": true,
+            "at": 15103
+          }
+        },
+        "selection": "Sāvatthī",
+        "assisted": true,
+        "startedAt": 15100,
+        "updatedAt": 15103
+      },
+      "skipped": {
+        "version": 1,
+        "at": 15200
+      }
+    },
+    {
+      "id": "pali-noun-roles",
+      "version": 1,
+      "steps": [
+        {
+          "id": "noun-subject-number",
+          "question": "Which description fits bhagavā here?",
+          "choices": [
+            "One subject: the Buddha",
+            "Several people being addressed",
+            "The place of the conversation"
+          ],
+          "answer": "One subject: the Buddha"
+        },
+        {
+          "id": "noun-object-number",
+          "question": "What role does bhikkhū have in this clause?",
+          "choices": [
+            "Plural object: the people addressed",
+            "Singular subject: the speaker",
+            "A location: where they stayed"
+          ],
+          "answer": "Plural object: the people addressed"
+        },
+        {
+          "id": "noun-same-spelling",
+          "question": "What role do the mendicants have in this reply?",
+          "choices": [
+            "They are the plural subject",
+            "They are still the object of “addressed”",
+            "They name the location"
+          ],
+          "answer": "They are the plural subject"
+        },
+        {
+          "id": "noun-location",
+          "question": "What does jetavane express here?",
+          "choices": [
+            "A location: in Jeta’s Grove",
+            "A person being addressed",
+            "Several people replying"
+          ],
+          "answer": "A location: in Jeta’s Grove"
+        }
+      ],
+      "completed": {
+        "version": 1,
+        "phase": "complete",
+        "step": 3,
+        "answers": {
+          "noun-subject-number": {
+            "selected": "One subject: the Buddha",
+            "correct": true,
+            "assisted": false,
+            "at": 16010
+          },
+          "noun-object-number": {
+            "selected": "Plural object: the people addressed",
+            "correct": true,
+            "assisted": false,
+            "at": 16012
+          },
+          "noun-same-spelling": {
+            "selected": "They are the plural subject",
+            "correct": true,
+            "assisted": false,
+            "at": 16014
+          },
+          "noun-location": {
+            "selected": "A location: in Jeta’s Grove",
+            "correct": true,
+            "assisted": false,
+            "at": 16016
+          }
+        },
+        "selection": null,
+        "assisted": false,
+        "startedAt": 16000,
+        "updatedAt": 16017,
+        "completedAt": 16017
+      },
+      "paused": {
+        "version": 1,
+        "phase": "question",
+        "step": 1,
+        "answers": {
+          "noun-subject-number": {
+            "selected": "One subject: the Buddha",
+            "correct": true,
+            "assisted": true,
+            "at": 16101
+          }
+        },
+        "selection": "Singular subject: the speaker",
+        "assisted": true,
+        "startedAt": 16100,
+        "updatedAt": 16102
+      },
+      "feedback": {
+        "version": 1,
+        "phase": "feedback",
+        "step": 1,
+        "answers": {
+          "noun-subject-number": {
+            "selected": "One subject: the Buddha",
+            "correct": true,
+            "assisted": true,
+            "at": 16101
+          },
+          "noun-object-number": {
+            "selected": "Singular subject: the speaker",
+            "correct": false,
+            "assisted": true,
+            "at": 16103
+          }
+        },
+        "selection": "Singular subject: the speaker",
+        "assisted": true,
+        "startedAt": 16100,
+        "updatedAt": 16103
+      },
+      "skipped": {
+        "version": 1,
+        "at": 16200
+      }
+    },
+    {
+      "id": "pali-agreement",
+      "version": 1,
+      "steps": [
+        {
+          "id": "agreement-link-noun",
+          "question": "Which noun is described by samāhitaṁ and ekaggaṁ?",
+          "choices": [
+            "cittaṁ — mind",
+            "kāyo — body",
+            "sati — mindfulness"
+          ],
+          "answer": "cittaṁ — mind"
+        },
+        {
+          "id": "agreement-plural",
+          "question": "Which reading fits this agreement group?",
+          "choices": [
+            "Neuter plural: these empty huts",
+            "Feminine singular: this empty hut",
+            "Masculine singular: this person"
+          ],
+          "answer": "Neuter plural: these empty huts"
+        },
+        {
+          "id": "agreement-different-endings",
+          "question": "How do the three words fit together here?",
+          "choices": [
+            "Both descriptions agree with feminine singular sati",
+            "Sati is separate because it does not end in -ā",
+            "The two descriptions make sati plural"
+          ],
+          "answer": "Both descriptions agree with feminine singular sati"
+        },
+        {
+          "id": "agreement-object-boundary",
+          "question": "Which word is outside the plural agreement group?",
+          "choices": [
+            "jaraṁ — old age",
+            "jarādhammā — subject to aging",
+            "anatītā — not gone beyond"
+          ],
+          "answer": "jaraṁ — old age"
+        }
+      ],
+      "completed": {
+        "version": 1,
+        "phase": "complete",
+        "step": 3,
+        "answers": {
+          "agreement-link-noun": {
+            "selected": "cittaṁ — mind",
+            "correct": true,
+            "assisted": false,
+            "at": 17010
+          },
+          "agreement-plural": {
+            "selected": "Neuter plural: these empty huts",
+            "correct": true,
+            "assisted": false,
+            "at": 17012
+          },
+          "agreement-different-endings": {
+            "selected": "Both descriptions agree with feminine singular sati",
+            "correct": true,
+            "assisted": false,
+            "at": 17014
+          },
+          "agreement-object-boundary": {
+            "selected": "jaraṁ — old age",
+            "correct": true,
+            "assisted": false,
+            "at": 17016
+          }
+        },
+        "selection": null,
+        "assisted": false,
+        "startedAt": 17000,
+        "updatedAt": 17017,
+        "completedAt": 17017
+      },
+      "paused": {
+        "version": 1,
+        "phase": "question",
+        "step": 1,
+        "answers": {
+          "agreement-link-noun": {
+            "selected": "cittaṁ — mind",
+            "correct": true,
+            "assisted": true,
+            "at": 17101
+          }
+        },
+        "selection": "Feminine singular: this empty hut",
+        "assisted": true,
+        "startedAt": 17100,
+        "updatedAt": 17102
+      },
+      "feedback": {
+        "version": 1,
+        "phase": "feedback",
+        "step": 1,
+        "answers": {
+          "agreement-link-noun": {
+            "selected": "cittaṁ — mind",
+            "correct": true,
+            "assisted": true,
+            "at": 17101
+          },
+          "agreement-plural": {
+            "selected": "Feminine singular: this empty hut",
+            "correct": false,
+            "assisted": true,
+            "at": 17103
+          }
+        },
+        "selection": "Feminine singular: this empty hut",
+        "assisted": true,
+        "startedAt": 17100,
+        "updatedAt": 17103
+      },
+      "skipped": {
+        "version": 1,
+        "at": 17200
+      }
+    },
+    {
+      "id": "pali-negation",
+      "version": 1,
+      "steps": [
+        {
+          "id": "negation-statement",
+          "question": "Which reading preserves the negative?",
+          "choices": [
+            "It does not lead to harming others",
+            "It leads to harming others",
+            "Others do not exist"
+          ],
+          "answer": "It does not lead to harming others"
+        },
+        {
+          "id": "negation-word",
+          "question": "Which reading fits the phrase?",
+          "choices": [
+            "Not exempt from sickness",
+            "Exempt from sickness",
+            "Sickness does not exist"
+          ],
+          "answer": "Not exempt from sickness"
+        },
+        {
+          "id": "negation-instruction",
+          "question": "What is the force of the next clause?",
+          "choices": [
+            "Don’t regret it later!",
+            "They did not regret it yesterday.",
+            "The speaker remembers past regret."
+          ],
+          "answer": "Don’t regret it later!"
+        },
+        {
+          "id": "negation-scope",
+          "question": "What claim does the opening negative reject?",
+          "choices": [
+            "That only I am subject to aging",
+            "That I am subject to aging at all",
+            "That anyone else can grow old"
+          ],
+          "answer": "That only I am subject to aging"
+        }
+      ],
+      "completed": {
+        "version": 1,
+        "phase": "complete",
+        "step": 3,
+        "answers": {
+          "negation-statement": {
+            "selected": "It does not lead to harming others",
+            "correct": true,
+            "assisted": false,
+            "at": 18010
+          },
+          "negation-word": {
+            "selected": "Not exempt from sickness",
+            "correct": true,
+            "assisted": false,
+            "at": 18012
+          },
+          "negation-instruction": {
+            "selected": "Don’t regret it later!",
+            "correct": true,
+            "assisted": false,
+            "at": 18014
+          },
+          "negation-scope": {
+            "selected": "That only I am subject to aging",
+            "correct": true,
+            "assisted": false,
+            "at": 18016
+          }
+        },
+        "selection": null,
+        "assisted": false,
+        "startedAt": 18000,
+        "updatedAt": 18017,
+        "completedAt": 18017
+      },
+      "paused": {
+        "version": 1,
+        "phase": "question",
+        "step": 1,
+        "answers": {
+          "negation-statement": {
+            "selected": "It does not lead to harming others",
+            "correct": true,
+            "assisted": true,
+            "at": 18101
+          }
+        },
+        "selection": "Exempt from sickness",
+        "assisted": true,
+        "startedAt": 18100,
+        "updatedAt": 18102
+      },
+      "feedback": {
+        "version": 1,
+        "phase": "feedback",
+        "step": 1,
+        "answers": {
+          "negation-statement": {
+            "selected": "It does not lead to harming others",
+            "correct": true,
+            "assisted": true,
+            "at": 18101
+          },
+          "negation-word": {
+            "selected": "Exempt from sickness",
+            "correct": false,
+            "assisted": true,
+            "at": 18103
+          }
+        },
+        "selection": "Exempt from sickness",
+        "assisted": true,
+        "startedAt": 18100,
+        "updatedAt": 18103
+      },
+      "skipped": {
+        "version": 1,
+        "at": 18200
+      }
+    },
+    {
+      "id": "pali-pronouns",
+      "version": 1,
+      "steps": [
+        {
+          "id": "pronoun-subject-reference",
+          "question": "Who does So refer to at the start of the next sentence?",
+          "choices": [
+            "The cowherd",
+            "The cattle as a group",
+            "The staff"
+          ],
+          "answer": "The cowherd"
+        },
+        {
+          "id": "pronoun-demonstrative",
+          "question": "What does ayaṁ point to here?",
+          "choices": [
+            "The sensual thought that has arisen",
+            "The mendicants being addressed",
+            "The cowherd’s staff"
+          ],
+          "answer": "The sensual thought that has arisen"
+        },
+        {
+          "id": "pronoun-first-person-context",
+          "question": "Which reading fits this phrase in the sentence?",
+          "choices": [
+            "My mind",
+            "The mind addresses me",
+            "Our several minds"
+          ],
+          "answer": "My mind"
+        },
+        {
+          "id": "pronoun-addressee",
+          "question": "Who receives the instruction marked by vo?",
+          "choices": [
+            "The mendicants addressed as “you”",
+            "Only the speaker himself",
+            "The cattle in the simile"
+          ],
+          "answer": "The mendicants addressed as “you”"
+        }
+      ],
+      "completed": {
+        "version": 1,
+        "phase": "complete",
+        "step": 3,
+        "answers": {
+          "pronoun-subject-reference": {
+            "selected": "The cowherd",
+            "correct": true,
+            "assisted": false,
+            "at": 19010
+          },
+          "pronoun-demonstrative": {
+            "selected": "The sensual thought that has arisen",
+            "correct": true,
+            "assisted": false,
+            "at": 19012
+          },
+          "pronoun-first-person-context": {
+            "selected": "My mind",
+            "correct": true,
+            "assisted": false,
+            "at": 19014
+          },
+          "pronoun-addressee": {
+            "selected": "The mendicants addressed as “you”",
+            "correct": true,
+            "assisted": false,
+            "at": 19016
+          }
+        },
+        "selection": null,
+        "assisted": false,
+        "startedAt": 19000,
+        "updatedAt": 19017,
+        "completedAt": 19017
+      },
+      "paused": {
+        "version": 1,
+        "phase": "question",
+        "step": 1,
+        "answers": {
+          "pronoun-subject-reference": {
+            "selected": "The cowherd",
+            "correct": true,
+            "assisted": true,
+            "at": 19101
+          }
+        },
+        "selection": "The mendicants being addressed",
+        "assisted": true,
+        "startedAt": 19100,
+        "updatedAt": 19102
+      },
+      "feedback": {
+        "version": 1,
+        "phase": "feedback",
+        "step": 1,
+        "answers": {
+          "pronoun-subject-reference": {
+            "selected": "The cowherd",
+            "correct": true,
+            "assisted": true,
+            "at": 19101
+          },
+          "pronoun-demonstrative": {
+            "selected": "The mendicants being addressed",
+            "correct": false,
+            "assisted": true,
+            "at": 19103
+          }
+        },
+        "selection": "The mendicants being addressed",
+        "assisted": true,
+        "startedAt": 19100,
+        "updatedAt": 19103
+      },
+      "skipped": {
+        "version": 1,
+        "at": 19200
+      }
+    },
+    {
+      "id": "pali-instrumental",
+      "version": 1,
+      "steps": [
+        {
+          "id": "instrumental-means",
+          "question": "Which expression names the means used?",
+          "choices": [
+            "daṇḍena — with a staff",
+            "So — the cowherd",
+            "tā gāvo — those cattle"
+          ],
+          "answer": "daṇḍena — with a staff"
+        },
+        {
+          "id": "instrumental-agent",
+          "question": "Which reading gives mayā the right role?",
+          "choices": [
+            "The speaker opened the safe path",
+            "The path opened the speaker",
+            "A staff opened the speaker"
+          ],
+          "answer": "The speaker opened the safe path"
+        },
+        {
+          "id": "instrumental-reviewers",
+          "question": "How do these people fit the reviewing instruction?",
+          "choices": [
+            "Reviewed by a layperson or a renunciate",
+            "Two subjects that should be reviewed",
+            "The place where reviewing happens"
+          ],
+          "answer": "Reviewed by a layperson or a renunciate"
+        },
+        {
+          "id": "instrumental-different-stems",
+          "question": "What do vācāya and manasā contribute to these clauses?",
+          "choices": [
+            "Two channels of conduct: speech and mind",
+            "Two people who perform the action",
+            "Two times when the action happened"
+          ],
+          "answer": "Two channels of conduct: speech and mind"
+        }
+      ],
+      "completed": {
+        "version": 1,
+        "phase": "complete",
+        "step": 3,
+        "answers": {
+          "instrumental-means": {
+            "selected": "daṇḍena — with a staff",
+            "correct": true,
+            "assisted": false,
+            "at": 20010
+          },
+          "instrumental-agent": {
+            "selected": "The speaker opened the safe path",
+            "correct": true,
+            "assisted": false,
+            "at": 20012
+          },
+          "instrumental-reviewers": {
+            "selected": "Reviewed by a layperson or a renunciate",
+            "correct": true,
+            "assisted": false,
+            "at": 20014
+          },
+          "instrumental-different-stems": {
+            "selected": "Two channels of conduct: speech and mind",
+            "correct": true,
+            "assisted": false,
+            "at": 20016
+          }
+        },
+        "selection": null,
+        "assisted": false,
+        "startedAt": 20000,
+        "updatedAt": 20017,
+        "completedAt": 20017
+      },
+      "paused": {
+        "version": 1,
+        "phase": "question",
+        "step": 1,
+        "answers": {
+          "instrumental-means": {
+            "selected": "daṇḍena — with a staff",
+            "correct": true,
+            "assisted": true,
+            "at": 20101
+          }
+        },
+        "selection": "The path opened the speaker",
+        "assisted": true,
+        "startedAt": 20100,
+        "updatedAt": 20102
+      },
+      "feedback": {
+        "version": 1,
+        "phase": "feedback",
+        "step": 1,
+        "answers": {
+          "instrumental-means": {
+            "selected": "daṇḍena — with a staff",
+            "correct": true,
+            "assisted": true,
+            "at": 20101
+          },
+          "instrumental-agent": {
+            "selected": "The path opened the speaker",
+            "correct": false,
+            "assisted": true,
+            "at": 20103
+          }
+        },
+        "selection": "The path opened the speaker",
+        "assisted": true,
+        "startedAt": 20100,
+        "updatedAt": 20103
+      },
+      "skipped": {
+        "version": 1,
+        "at": 20200
+      }
+    },
+    {
+      "id": "pali-genitive",
+      "version": 1,
+      "steps": [
+        {
+          "id": "genitive-place-phrase",
+          "question": "Which reading preserves both relationships?",
+          "choices": [
+            "In Anāthapiṇḍika’s monastery",
+            "Anāthapiṇḍika is the person staying",
+            "The monastery addresses Anāthapiṇḍika"
+          ],
+          "answer": "In Anāthapiṇḍika’s monastery"
+        },
+        {
+          "id": "genitive-abstract-relation",
+          "question": "What is related to the mind in this phrase?",
+          "choices": [
+            "Its inclination",
+            "The location of a monastery",
+            "The people being addressed"
+          ],
+          "answer": "Its inclination"
+        },
+        {
+          "id": "genitive-plural-group",
+          "question": "What does the drawback concern?",
+          "choices": [
+            "Unskillful qualities",
+            "One cowherd",
+            "The place where a thought arose"
+          ],
+          "answer": "Unskillful qualities"
+        },
+        {
+          "id": "genitive-verbal-noun",
+          "question": "What relationship does atthassa supply here?",
+          "choices": [
+            "The point that is made known",
+            "The person who made the simile",
+            "The place where the simile was spoken"
+          ],
+          "answer": "The point that is made known"
+        }
+      ],
+      "completed": {
+        "version": 1,
+        "phase": "complete",
+        "step": 3,
+        "answers": {
+          "genitive-place-phrase": {
+            "selected": "In Anāthapiṇḍika’s monastery",
+            "correct": true,
+            "assisted": false,
+            "at": 21010
+          },
+          "genitive-abstract-relation": {
+            "selected": "Its inclination",
+            "correct": true,
+            "assisted": false,
+            "at": 21012
+          },
+          "genitive-plural-group": {
+            "selected": "Unskillful qualities",
+            "correct": true,
+            "assisted": false,
+            "at": 21014
+          },
+          "genitive-verbal-noun": {
+            "selected": "The point that is made known",
+            "correct": true,
+            "assisted": false,
+            "at": 21016
+          }
+        },
+        "selection": null,
+        "assisted": false,
+        "startedAt": 21000,
+        "updatedAt": 21017,
+        "completedAt": 21017
+      },
+      "paused": {
+        "version": 1,
+        "phase": "question",
+        "step": 1,
+        "answers": {
+          "genitive-place-phrase": {
+            "selected": "In Anāthapiṇḍika’s monastery",
+            "correct": true,
+            "assisted": true,
+            "at": 21101
+          }
+        },
+        "selection": "The location of a monastery",
+        "assisted": true,
+        "startedAt": 21100,
+        "updatedAt": 21102
+      },
+      "feedback": {
+        "version": 1,
+        "phase": "feedback",
+        "step": 1,
+        "answers": {
+          "genitive-place-phrase": {
+            "selected": "In Anāthapiṇḍika’s monastery",
+            "correct": true,
+            "assisted": true,
+            "at": 21101
+          },
+          "genitive-abstract-relation": {
+            "selected": "The location of a monastery",
+            "correct": false,
+            "assisted": true,
+            "at": 21103
+          }
+        },
+        "selection": "The location of a monastery",
+        "assisted": true,
+        "startedAt": 21100,
+        "updatedAt": 21103
+      },
+      "skipped": {
+        "version": 1,
+        "at": 21200
+      }
+    },
+    {
+      "id": "pali-person-tense",
+      "version": 1,
+      "steps": [
+        {
+          "id": "verb-present-person",
+          "question": "Which grammatical description fits viharati here?",
+          "choices": [
+            "Present · third person singular",
+            "Future · first person singular",
+            "Past · third person plural"
+          ],
+          "answer": "Present · third person singular"
+        },
+        {
+          "id": "verb-past-plural",
+          "question": "Which reading keeps both the time and the person?",
+          "choices": [
+            "Past · they replied",
+            "Future · I will reply",
+            "Present · he replies"
+          ],
+          "answer": "Past · they replied"
+        },
+        {
+          "id": "verb-future-do",
+          "question": "Which reading fits this verb form?",
+          "choices": [
+            "Future · I will do",
+            "Past · they did",
+            "Present · he does"
+          ],
+          "answer": "Future · I will do"
+        },
+        {
+          "id": "verb-future-be",
+          "question": "Which reading fits bhavissāmī here?",
+          "choices": [
+            "Future · I shall be",
+            "Past · they were",
+            "Present · she is"
+          ],
+          "answer": "Future · I shall be"
+        }
+      ],
+      "completed": {
+        "version": 1,
+        "phase": "complete",
+        "step": 3,
+        "answers": {
+          "verb-present-person": {
+            "selected": "Present · third person singular",
+            "correct": true,
+            "assisted": false,
+            "at": 22010
+          },
+          "verb-past-plural": {
+            "selected": "Past · they replied",
+            "correct": true,
+            "assisted": false,
+            "at": 22012
+          },
+          "verb-future-do": {
+            "selected": "Future · I will do",
+            "correct": true,
+            "assisted": false,
+            "at": 22014
+          },
+          "verb-future-be": {
+            "selected": "Future · I shall be",
+            "correct": true,
+            "assisted": false,
+            "at": 22016
+          }
+        },
+        "selection": null,
+        "assisted": false,
+        "startedAt": 22000,
+        "updatedAt": 22017,
+        "completedAt": 22017
+      },
+      "paused": {
+        "version": 1,
+        "phase": "question",
+        "step": 1,
+        "answers": {
+          "verb-present-person": {
+            "selected": "Present · third person singular",
+            "correct": true,
+            "assisted": true,
+            "at": 22101
+          }
+        },
+        "selection": "Future · I will reply",
+        "assisted": true,
+        "startedAt": 22100,
+        "updatedAt": 22102
+      },
+      "feedback": {
+        "version": 1,
+        "phase": "feedback",
+        "step": 1,
+        "answers": {
+          "verb-present-person": {
+            "selected": "Present · third person singular",
+            "correct": true,
+            "assisted": true,
+            "at": 22101
+          },
+          "verb-past-plural": {
+            "selected": "Future · I will reply",
+            "correct": false,
+            "assisted": true,
+            "at": 22103
+          }
+        },
+        "selection": "Future · I will reply",
+        "assisted": true,
+        "startedAt": 22100,
+        "updatedAt": 22103
+      },
+      "skipped": {
+        "version": 1,
+        "at": 22200
+      }
+    },
+    {
+      "id": "pali-infinitives",
+      "version": 1,
+      "steps": [
+        {
+          "id": "infinitive-completion",
+          "question": "Which completion does the phrase supply after bhabbo?",
+          "choices": [
+            "To indulge in sensual pleasures",
+            "At the present time",
+            "The pleasures themselves are capable"
+          ],
+          "answer": "To indulge in sensual pleasures"
+        },
+        {
+          "id": "infinitive-object",
+          "question": "What is the role of Kāmāni in this phrase?",
+          "choices": [
+            "The object of the infinitive",
+            "The subject that is capable",
+            "The time when the action happens"
+          ],
+          "answer": "The object of the infinitive"
+        },
+        {
+          "id": "infinitive-sentence",
+          "question": "Which reading preserves the complete statement?",
+          "choices": [
+            "Now I’m unable to indulge in sensual pleasures;",
+            "Now sensual pleasures are unable to indulge in me;",
+            "I have already indulged in sensual pleasures;"
+          ],
+          "answer": "Now I’m unable to indulge in sensual pleasures;"
+        },
+        {
+          "id": "infinitive-purpose-comparison",
+          "question": "What does the phrase after katā explain?",
+          "choices": [
+            "Why the simile was made",
+            "Who made the simile",
+            "How many similes were made"
+          ],
+          "answer": "Why the simile was made"
+        }
+      ],
+      "completed": {
+        "version": 1,
+        "phase": "complete",
+        "step": 3,
+        "answers": {
+          "infinitive-completion": {
+            "selected": "To indulge in sensual pleasures",
+            "correct": true,
+            "assisted": false,
+            "at": 23010
+          },
+          "infinitive-object": {
+            "selected": "The object of the infinitive",
+            "correct": true,
+            "assisted": false,
+            "at": 23012
+          },
+          "infinitive-sentence": {
+            "selected": "Now I’m unable to indulge in sensual pleasures;",
+            "correct": true,
+            "assisted": false,
+            "at": 23014
+          },
+          "infinitive-purpose-comparison": {
+            "selected": "Why the simile was made",
+            "correct": true,
+            "assisted": false,
+            "at": 23016
+          }
+        },
+        "selection": null,
+        "assisted": false,
+        "startedAt": 23000,
+        "updatedAt": 23017,
+        "completedAt": 23017
+      },
+      "paused": {
+        "version": 1,
+        "phase": "question",
+        "step": 1,
+        "answers": {
+          "infinitive-completion": {
+            "selected": "To indulge in sensual pleasures",
+            "correct": true,
+            "assisted": true,
+            "at": 23101
+          }
+        },
+        "selection": "The subject that is capable",
+        "assisted": true,
+        "startedAt": 23100,
+        "updatedAt": 23102
+      },
+      "feedback": {
+        "version": 1,
+        "phase": "feedback",
+        "step": 1,
+        "answers": {
+          "infinitive-completion": {
+            "selected": "To indulge in sensual pleasures",
+            "correct": true,
+            "assisted": true,
+            "at": 23101
+          },
+          "infinitive-object": {
+            "selected": "The subject that is capable",
+            "correct": false,
+            "assisted": true,
+            "at": 23103
+          }
+        },
+        "selection": "The subject that is capable",
+        "assisted": true,
+        "startedAt": 23100,
+        "updatedAt": 23103
+      },
+      "skipped": {
+        "version": 1,
+        "at": 23200
+      }
+    },
+    {
+      "id": "pali-sandhi-compounds",
+      "version": 1,
+      "steps": [
+        {
+          "id": "joining-these-five",
+          "question": "Which two meanings come together here?",
+          "choices": [
+            "Five + these",
+            "I + am",
+            "Deeds + heir"
+          ],
+          "answer": "Five + these"
+        },
+        {
+          "id": "joining-first-person",
+          "question": "What does the joined amhi contribute?",
+          "choices": [
+            "I am",
+            "They were",
+            "You will be"
+          ],
+          "answer": "I am"
+        },
+        {
+          "id": "joining-compound-members",
+          "question": "Which relationship does the compound express?",
+          "choices": [
+            "Heir to deeds",
+            "A deed without an heir",
+            "Someone who has no deeds"
+          ],
+          "answer": "Heir to deeds"
+        },
+        {
+          "id": "joining-both-features",
+          "question": "Which description accounts for the whole word?",
+          "choices": [
+            "A compound joined to “I am”",
+            "Only a verb meaning “I age”",
+            "Two unrelated words with no join"
+          ],
+          "answer": "A compound joined to “I am”"
+        }
+      ],
+      "completed": {
+        "version": 1,
+        "phase": "complete",
+        "step": 3,
+        "answers": {
+          "joining-these-five": {
+            "selected": "Five + these",
+            "correct": true,
+            "assisted": false,
+            "at": 24010
+          },
+          "joining-first-person": {
+            "selected": "I am",
+            "correct": true,
+            "assisted": false,
+            "at": 24012
+          },
+          "joining-compound-members": {
+            "selected": "Heir to deeds",
+            "correct": true,
+            "assisted": false,
+            "at": 24014
+          },
+          "joining-both-features": {
+            "selected": "A compound joined to “I am”",
+            "correct": true,
+            "assisted": false,
+            "at": 24016
+          }
+        },
+        "selection": null,
+        "assisted": false,
+        "startedAt": 24000,
+        "updatedAt": 24017,
+        "completedAt": 24017
+      },
+      "paused": {
+        "version": 1,
+        "phase": "question",
+        "step": 1,
+        "answers": {
+          "joining-these-five": {
+            "selected": "Five + these",
+            "correct": true,
+            "assisted": true,
+            "at": 24101
+          }
+        },
+        "selection": "They were",
+        "assisted": true,
+        "startedAt": 24100,
+        "updatedAt": 24102
+      },
+      "feedback": {
+        "version": 1,
+        "phase": "feedback",
+        "step": 1,
+        "answers": {
+          "joining-these-five": {
+            "selected": "Five + these",
+            "correct": true,
+            "assisted": true,
+            "at": 24101
+          },
+          "joining-first-person": {
+            "selected": "They were",
+            "correct": false,
+            "assisted": true,
+            "at": 24103
+          }
+        },
+        "selection": "They were",
+        "assisted": true,
+        "startedAt": 24100,
+        "updatedAt": 24103
+      },
+      "skipped": {
+        "version": 1,
+        "at": 24200
+      }
+    },
+    {
+      "id": "pali-connectives",
+      "version": 1,
+      "steps": [
+        {
+          "id": "connective-noun-alternatives",
+          "question": "Which reading keeps the connection made by vā?",
+          "choices": [
+            "By a layperson or a renunciate",
+            "A layperson becoming a renunciate",
+            "A layperson belonging to a renunciate"
+          ],
+          "answer": "By a layperson or a renunciate"
+        },
+        {
+          "id": "connective-clause-alternatives",
+          "question": "What are the two alternatives in this phrase?",
+          "choices": [
+            "Being given up entirely, or becoming weaker",
+            "Becoming weaker and then being given up entirely",
+            "Neither being given up nor becoming weaker"
+          ],
+          "answer": "Being given up entirely, or becoming weaker"
+        },
+        {
+          "id": "connective-coordination",
+          "question": "What relationship does ca express between these items?",
+          "choices": [
+            "Both kinds are added to the same list",
+            "One kind is offered instead of the other",
+            "The second kind is denied"
+          ],
+          "answer": "Both kinds are added to the same list"
+        },
+        {
+          "id": "connective-qualification",
+          "question": "How does this sentence connect to the preceding statement?",
+          "choices": [
+            "It adds a qualification about becoming tired",
+            "It says the earlier statement was false",
+            "It offers a choice between two people"
+          ],
+          "answer": "It adds a qualification about becoming tired"
+        }
+      ],
+      "completed": {
+        "version": 1,
+        "phase": "complete",
+        "step": 3,
+        "answers": {
+          "connective-noun-alternatives": {
+            "selected": "By a layperson or a renunciate",
+            "correct": true,
+            "assisted": false,
+            "at": 25010
+          },
+          "connective-clause-alternatives": {
+            "selected": "Being given up entirely, or becoming weaker",
+            "correct": true,
+            "assisted": false,
+            "at": 25012
+          },
+          "connective-coordination": {
+            "selected": "Both kinds are added to the same list",
+            "correct": true,
+            "assisted": false,
+            "at": 25014
+          },
+          "connective-qualification": {
+            "selected": "It adds a qualification about becoming tired",
+            "correct": true,
+            "assisted": false,
+            "at": 25016
+          }
+        },
+        "selection": null,
+        "assisted": false,
+        "startedAt": 25000,
+        "updatedAt": 25017,
+        "completedAt": 25017
+      },
+      "paused": {
+        "version": 1,
+        "phase": "question",
+        "step": 1,
+        "answers": {
+          "connective-noun-alternatives": {
+            "selected": "By a layperson or a renunciate",
+            "correct": true,
+            "assisted": true,
+            "at": 25101
+          }
+        },
+        "selection": "Becoming weaker and then being given up entirely",
+        "assisted": true,
+        "startedAt": 25100,
+        "updatedAt": 25102
+      },
+      "feedback": {
+        "version": 1,
+        "phase": "feedback",
+        "step": 1,
+        "answers": {
+          "connective-noun-alternatives": {
+            "selected": "By a layperson or a renunciate",
+            "correct": true,
+            "assisted": true,
+            "at": 25101
+          },
+          "connective-clause-alternatives": {
+            "selected": "Becoming weaker and then being given up entirely",
+            "correct": false,
+            "assisted": true,
+            "at": 25103
+          }
+        },
+        "selection": "Becoming weaker and then being given up entirely",
+        "assisted": true,
+        "startedAt": 25100,
+        "updatedAt": 25103
+      },
+      "skipped": {
+        "version": 1,
+        "at": 25200
+      }
+    },
+    {
+      "id": "pali-quotation",
+      "version": 1,
+      "steps": [
+        {
+          "id": "quotation-address-boundary",
+          "question": "What does ti do after bhikkhavo?",
+          "choices": [
+            "It marks the end of the quoted address",
+            "It names a second group of listeners",
+            "It makes bhikkhavo a future verb"
+          ],
+          "answer": "It marks the end of the quoted address"
+        },
+        {
+          "id": "quotation-reply-speaker",
+          "question": "Who says Bhadante in this sentence?",
+          "choices": [
+            "The Buddha, addressing himself",
+            "The mendicants, replying to the Buddha",
+            "A new narrator whose identity is unstated"
+          ],
+          "answer": "The mendicants, replying to the Buddha"
+        },
+        {
+          "id": "quotation-inner-thought",
+          "question": "Which boundary does the final ti mark here?",
+          "choices": [
+            "The end of the entire discourse",
+            "A change to the mendicants as narrators",
+            "The end of the quoted proposal within the Buddha’s account"
+          ],
+          "answer": "The end of the quoted proposal within the Buddha’s account"
+        },
+        {
+          "id": "quotation-full-iti",
+          "question": "What does iti mark within vimuttamiti?",
+          "choices": [
+            "The boundary of the reported content “freed”",
+            "A plural ending belonging to ñāṇaṁ",
+            "A future tense ending belonging to ahosi"
+          ],
+          "answer": "The boundary of the reported content “freed”"
+        }
+      ],
+      "completed": {
+        "version": 1,
+        "phase": "complete",
+        "step": 3,
+        "answers": {
+          "quotation-address-boundary": {
+            "selected": "It marks the end of the quoted address",
+            "correct": true,
+            "assisted": false,
+            "at": 26010
+          },
+          "quotation-reply-speaker": {
+            "selected": "The mendicants, replying to the Buddha",
+            "correct": true,
+            "assisted": false,
+            "at": 26012
+          },
+          "quotation-inner-thought": {
+            "selected": "The end of the quoted proposal within the Buddha’s account",
+            "correct": true,
+            "assisted": false,
+            "at": 26014
+          },
+          "quotation-full-iti": {
+            "selected": "The boundary of the reported content “freed”",
+            "correct": true,
+            "assisted": false,
+            "at": 26016
+          }
+        },
+        "selection": null,
+        "assisted": false,
+        "startedAt": 26000,
+        "updatedAt": 26017,
+        "completedAt": 26017
+      },
+      "paused": {
+        "version": 1,
+        "phase": "question",
+        "step": 1,
+        "answers": {
+          "quotation-address-boundary": {
+            "selected": "It marks the end of the quoted address",
+            "correct": true,
+            "assisted": true,
+            "at": 26101
+          }
+        },
+        "selection": "The Buddha, addressing himself",
+        "assisted": true,
+        "startedAt": 26100,
+        "updatedAt": 26102
+      },
+      "feedback": {
+        "version": 1,
+        "phase": "feedback",
+        "step": 1,
+        "answers": {
+          "quotation-address-boundary": {
+            "selected": "It marks the end of the quoted address",
+            "correct": true,
+            "assisted": true,
+            "at": 26101
+          },
+          "quotation-reply-speaker": {
+            "selected": "The Buddha, addressing himself",
+            "correct": false,
+            "assisted": true,
+            "at": 26103
+          }
+        },
+        "selection": "The Buddha, addressing himself",
+        "assisted": true,
+        "startedAt": 26100,
+        "updatedAt": 26103
+      },
+      "skipped": {
+        "version": 1,
+        "at": 26200
+      }
+    },
+    {
+      "id": "an557-aging",
+      "version": 1,
+      "steps": [
+        {
+          "id": "aging-meaning",
+          "question": "What does jaraṁ refer to here?",
+          "choices": [
+            "Old age",
+            "Illness",
+            "Death"
+          ],
+          "answer": "Old age"
+        },
+        {
+          "id": "first-person",
+          "question": "Who does this word describe?",
+          "choices": [
+            "I",
+            "We",
+            "They"
+          ],
+          "answer": "I"
+        },
+        {
+          "id": "opening-meaning",
+          "question": "Which reading fits Jarādhammomhi?",
+          "choices": [
+            "I am subject to aging.",
+            "I am already old.",
+            "I am free from aging."
+          ],
+          "answer": "I am subject to aging."
+        },
+        {
+          "id": "negative",
+          "question": "Which meaning keeps the negative?",
+          "choices": [
+            "Not gone beyond",
+            "Gone beyond",
+            "About to go beyond"
+          ],
+          "answer": "Not gone beyond"
+        },
+        {
+          "id": "second-clause",
+          "question": "Which reading fits this phrase?",
+          "choices": [
+            "I am not exempt from old age.",
+            "I have not yet grown old.",
+            "I will never grow old."
+          ],
+          "answer": "I am not exempt from old age."
+        },
+        {
+          "id": "whole-reflection",
+          "question": "Which translation expresses both parts of the reflection?",
+          "choices": [
+            "I am liable to grow old, I am not exempt from old age.",
+            "I am liable to grow old, but I am exempt from old age.",
+            "They are liable to grow old, they are not exempt from old age."
+          ],
+          "answer": "I am liable to grow old, I am not exempt from old age."
+        }
+      ],
+      "completed": {
+        "version": 1,
+        "phase": "complete",
+        "step": 5,
+        "answers": {
+          "aging-meaning": {
+            "selected": "Old age",
+            "correct": true,
+            "assisted": false,
+            "at": 27010
+          },
+          "first-person": {
+            "selected": "I",
+            "correct": true,
+            "assisted": false,
+            "at": 27012
+          },
+          "opening-meaning": {
+            "selected": "I am subject to aging.",
+            "correct": true,
+            "assisted": false,
+            "at": 27014
+          },
+          "negative": {
+            "selected": "Not gone beyond",
+            "correct": true,
+            "assisted": false,
+            "at": 27016
+          },
+          "second-clause": {
+            "selected": "I am not exempt from old age.",
+            "correct": true,
+            "assisted": false,
+            "at": 27018
+          },
+          "whole-reflection": {
+            "selected": "I am liable to grow old, I am not exempt from old age.",
+            "correct": true,
+            "assisted": false,
+            "at": 27020
+          }
+        },
+        "selection": null,
+        "assisted": false,
+        "startedAt": 27000,
+        "updatedAt": 27021,
+        "completedAt": 27021
+      },
+      "paused": {
+        "version": 1,
+        "phase": "question",
+        "step": 1,
+        "answers": {
+          "aging-meaning": {
+            "selected": "Old age",
+            "correct": true,
+            "assisted": true,
+            "at": 27101
+          }
+        },
+        "selection": "We",
+        "assisted": true,
+        "startedAt": 27100,
+        "updatedAt": 27102
+      },
+      "feedback": {
+        "version": 1,
+        "phase": "feedback",
+        "step": 1,
+        "answers": {
+          "aging-meaning": {
+            "selected": "Old age",
+            "correct": true,
+            "assisted": true,
+            "at": 27101
+          },
+          "first-person": {
+            "selected": "We",
+            "correct": false,
+            "assisted": true,
+            "at": 27103
+          }
+        },
+        "selection": "We",
+        "assisted": true,
+        "startedAt": 27100,
+        "updatedAt": 27103
+      },
+      "skipped": {
+        "version": 1,
+        "at": 27200
+      }
+    },
+    {
+      "id": "an557-illness",
+      "version": 1,
+      "steps": [
+        {
+          "id": "illness-word",
+          "question": "What does byādhiṁ name?",
+          "choices": [
+            "Sickness",
+            "Old age",
+            "Death"
+          ],
+          "answer": "Sickness"
+        },
+        {
+          "id": "illness-opening",
+          "question": "Which reading fits this opening?",
+          "choices": [
+            "I am subject to illness.",
+            "I am subject to aging.",
+            "I am subject to death."
+          ],
+          "answer": "I am subject to illness."
+        },
+        {
+          "id": "illness-susceptibility",
+          "question": "What does this wording describe?",
+          "choices": [
+            "Being subject to illness.",
+            "Being ill at this moment.",
+            "Having recovered from illness."
+          ],
+          "answer": "Being subject to illness."
+        },
+        {
+          "id": "illness-second-clause",
+          "question": "Which reading keeps both words?",
+          "choices": [
+            "Not exempt from sickness.",
+            "Free from sickness.",
+            "Not exempt from old age."
+          ],
+          "answer": "Not exempt from sickness."
+        },
+        {
+          "id": "illness-repeated-word",
+          "question": "What do the two parts concern?",
+          "choices": [
+            "Both parts concern sickness.",
+            "The first concerns sickness; the second aging.",
+            "The first concerns aging; the second sickness."
+          ],
+          "answer": "Both parts concern sickness."
+        },
+        {
+          "id": "illness-whole-reflection",
+          "question": "Which translation fits the whole reflection?",
+          "choices": [
+            "I am liable to get sick, I am not exempt from sickness.",
+            "I am liable to grow old, I am not exempt from old age.",
+            "I am liable to get sick, but I am exempt from sickness."
+          ],
+          "answer": "I am liable to get sick, I am not exempt from sickness."
+        }
+      ],
+      "completed": {
+        "version": 1,
+        "phase": "complete",
+        "step": 5,
+        "answers": {
+          "illness-word": {
+            "selected": "Sickness",
+            "correct": true,
+            "assisted": false,
+            "at": 28010
+          },
+          "illness-opening": {
+            "selected": "I am subject to illness.",
+            "correct": true,
+            "assisted": false,
+            "at": 28012
+          },
+          "illness-susceptibility": {
+            "selected": "Being subject to illness.",
+            "correct": true,
+            "assisted": false,
+            "at": 28014
+          },
+          "illness-second-clause": {
+            "selected": "Not exempt from sickness.",
+            "correct": true,
+            "assisted": false,
+            "at": 28016
+          },
+          "illness-repeated-word": {
+            "selected": "Both parts concern sickness.",
+            "correct": true,
+            "assisted": false,
+            "at": 28018
+          },
+          "illness-whole-reflection": {
+            "selected": "I am liable to get sick, I am not exempt from sickness.",
+            "correct": true,
+            "assisted": false,
+            "at": 28020
+          }
+        },
+        "selection": null,
+        "assisted": false,
+        "startedAt": 28000,
+        "updatedAt": 28021,
+        "completedAt": 28021
+      },
+      "paused": {
+        "version": 1,
+        "phase": "question",
+        "step": 1,
+        "answers": {
+          "illness-word": {
+            "selected": "Sickness",
+            "correct": true,
+            "assisted": true,
+            "at": 28101
+          }
+        },
+        "selection": "I am subject to aging.",
+        "assisted": true,
+        "startedAt": 28100,
+        "updatedAt": 28102
+      },
+      "feedback": {
+        "version": 1,
+        "phase": "feedback",
+        "step": 1,
+        "answers": {
+          "illness-word": {
+            "selected": "Sickness",
+            "correct": true,
+            "assisted": true,
+            "at": 28101
+          },
+          "illness-opening": {
+            "selected": "I am subject to aging.",
+            "correct": false,
+            "assisted": true,
+            "at": 28103
+          }
+        },
+        "selection": "I am subject to aging.",
+        "assisted": true,
+        "startedAt": 28100,
+        "updatedAt": 28103
+      },
+      "skipped": {
+        "version": 1,
+        "at": 28200
+      }
+    },
+    {
+      "id": "an557-death",
+      "version": 1,
+      "steps": [
+        {
+          "id": "death-word",
+          "question": "What does maraṇaṁ name?",
+          "choices": [
+            "Death",
+            "Sickness",
+            "Old age"
+          ],
+          "answer": "Death"
+        },
+        {
+          "id": "death-opening",
+          "question": "Which reading fits Maraṇadhammomhi?",
+          "choices": [
+            "I am liable to die.",
+            "I have died.",
+            "I will never die."
+          ],
+          "answer": "I am liable to die."
+        },
+        {
+          "id": "death-second-clause",
+          "question": "Which reading fits the second part?",
+          "choices": [
+            "I am not exempt from death.",
+            "I have gone beyond death.",
+            "I am not exempt from sickness."
+          ],
+          "answer": "I am not exempt from death."
+        },
+        {
+          "id": "death-same-speaker",
+          "question": "Who is the second part still about?",
+          "choices": [
+            "The same speaker: I.",
+            "A different person: he.",
+            "A group: we."
+          ],
+          "answer": "The same speaker: I."
+        },
+        {
+          "id": "death-timing",
+          "question": "What does the wording say about timing?",
+          "choices": [
+            "No time is specified.",
+            "It says “today”.",
+            "It says “tomorrow”."
+          ],
+          "answer": "No time is specified."
+        },
+        {
+          "id": "death-whole-reflection",
+          "question": "Which translation fits the whole reflection?",
+          "choices": [
+            "I am liable to die, I am not exempt from death.",
+            "I am liable to get sick, I am not exempt from sickness.",
+            "I am liable to die, but I am exempt from death."
+          ],
+          "answer": "I am liable to die, I am not exempt from death."
+        }
+      ],
+      "completed": {
+        "version": 1,
+        "phase": "complete",
+        "step": 5,
+        "answers": {
+          "death-word": {
+            "selected": "Death",
+            "correct": true,
+            "assisted": false,
+            "at": 29010
+          },
+          "death-opening": {
+            "selected": "I am liable to die.",
+            "correct": true,
+            "assisted": false,
+            "at": 29012
+          },
+          "death-second-clause": {
+            "selected": "I am not exempt from death.",
+            "correct": true,
+            "assisted": false,
+            "at": 29014
+          },
+          "death-same-speaker": {
+            "selected": "The same speaker: I.",
+            "correct": true,
+            "assisted": false,
+            "at": 29016
+          },
+          "death-timing": {
+            "selected": "No time is specified.",
+            "correct": true,
+            "assisted": false,
+            "at": 29018
+          },
+          "death-whole-reflection": {
+            "selected": "I am liable to die, I am not exempt from death.",
+            "correct": true,
+            "assisted": false,
+            "at": 29020
+          }
+        },
+        "selection": null,
+        "assisted": false,
+        "startedAt": 29000,
+        "updatedAt": 29021,
+        "completedAt": 29021
+      },
+      "paused": {
+        "version": 1,
+        "phase": "question",
+        "step": 1,
+        "answers": {
+          "death-word": {
+            "selected": "Death",
+            "correct": true,
+            "assisted": true,
+            "at": 29101
+          }
+        },
+        "selection": "I have died.",
+        "assisted": true,
+        "startedAt": 29100,
+        "updatedAt": 29102
+      },
+      "feedback": {
+        "version": 1,
+        "phase": "feedback",
+        "step": 1,
+        "answers": {
+          "death-word": {
+            "selected": "Death",
+            "correct": true,
+            "assisted": true,
+            "at": 29101
+          },
+          "death-opening": {
+            "selected": "I have died.",
+            "correct": false,
+            "assisted": true,
+            "at": 29103
+          }
+        },
+        "selection": "I have died.",
+        "assisted": true,
+        "startedAt": 29100,
+        "updatedAt": 29103
+      },
+      "skipped": {
+        "version": 1,
+        "at": 29200
+      }
+    },
+    {
+      "id": "an557-separation",
+      "version": 1,
+      "steps": [
+        {
+          "id": "separation-dear",
+          "question": "What do these two words describe here?",
+          "choices": [
+            "What is dear and beloved",
+            "What is good and bad",
+            "What is old and young"
+          ],
+          "answer": "What is dear and beloved"
+        },
+        {
+          "id": "separation-all",
+          "question": "Which reading fits Sabbehi here?",
+          "choices": [
+            "From all",
+            "From only some",
+            "From none"
+          ],
+          "answer": "From all"
+        },
+        {
+          "id": "separation-speaker",
+          "question": "Whose perspective does me express here?",
+          "choices": [
+            "The speaker’s own",
+            "Another person’s",
+            "A group speaking as “we”"
+          ],
+          "answer": "The speaker’s own"
+        },
+        {
+          "id": "separation-pair",
+          "question": "What does this pair name?",
+          "choices": [
+            "Parting and separation",
+            "Meeting and staying together",
+            "Giving and receiving"
+          ],
+          "answer": "Parting and separation"
+        },
+        {
+          "id": "separation-phrase",
+          "question": "Which reading keeps both “all” and the speaker’s own perspective?",
+          "choices": [
+            "From all I hold dear and beloved",
+            "From only some I hold dear and beloved",
+            "From all that someone else holds dear and beloved"
+          ],
+          "answer": "From all I hold dear and beloved"
+        },
+        {
+          "id": "separation-whole-reflection",
+          "question": "Which translation expresses the whole reflection?",
+          "choices": [
+            "I must be parted and separated from all I hold dear and beloved.",
+            "I must remain with all I hold dear and beloved.",
+            "I must be parted and separated only from what I dislike."
+          ],
+          "answer": "I must be parted and separated from all I hold dear and beloved."
+        }
+      ],
+      "completed": {
+        "version": 1,
+        "phase": "complete",
+        "step": 5,
+        "answers": {
+          "separation-dear": {
+            "selected": "What is dear and beloved",
+            "correct": true,
+            "assisted": false,
+            "at": 30010
+          },
+          "separation-all": {
+            "selected": "From all",
+            "correct": true,
+            "assisted": false,
+            "at": 30012
+          },
+          "separation-speaker": {
+            "selected": "The speaker’s own",
+            "correct": true,
+            "assisted": false,
+            "at": 30014
+          },
+          "separation-pair": {
+            "selected": "Parting and separation",
+            "correct": true,
+            "assisted": false,
+            "at": 30016
+          },
+          "separation-phrase": {
+            "selected": "From all I hold dear and beloved",
+            "correct": true,
+            "assisted": false,
+            "at": 30018
+          },
+          "separation-whole-reflection": {
+            "selected": "I must be parted and separated from all I hold dear and beloved.",
+            "correct": true,
+            "assisted": false,
+            "at": 30020
+          }
+        },
+        "selection": null,
+        "assisted": false,
+        "startedAt": 30000,
+        "updatedAt": 30021,
+        "completedAt": 30021
+      },
+      "paused": {
+        "version": 1,
+        "phase": "question",
+        "step": 1,
+        "answers": {
+          "separation-dear": {
+            "selected": "What is dear and beloved",
+            "correct": true,
+            "assisted": true,
+            "at": 30101
+          }
+        },
+        "selection": "From only some",
+        "assisted": true,
+        "startedAt": 30100,
+        "updatedAt": 30102
+      },
+      "feedback": {
+        "version": 1,
+        "phase": "feedback",
+        "step": 1,
+        "answers": {
+          "separation-dear": {
+            "selected": "What is dear and beloved",
+            "correct": true,
+            "assisted": true,
+            "at": 30101
+          },
+          "separation-all": {
+            "selected": "From only some",
+            "correct": false,
+            "assisted": true,
+            "at": 30103
+          }
+        },
+        "selection": "From only some",
+        "assisted": true,
+        "startedAt": 30100,
+        "updatedAt": 30103
+      },
+      "skipped": {
+        "version": 1,
+        "at": 30200
+      }
+    },
+    {
+      "id": "an557-deeds",
+      "version": 1,
+      "steps": [
+        {
+          "id": "deeds-owner",
+          "question": "Which reading fits the opening word?",
+          "choices": [
+            "I am the owner of my deeds.",
+            "Someone else owns my deeds.",
+            "I have no deeds of my own."
+          ],
+          "answer": "I am the owner of my deeds."
+        },
+        {
+          "id": "deeds-heir",
+          "question": "What does kammadāyādo add to the reflection?",
+          "choices": [
+            "I am the heir to my deeds.",
+            "My deeds are my womb.",
+            "My deeds are my refuge."
+          ],
+          "answer": "I am the heir to my deeds."
+        },
+        {
+          "id": "deeds-three-descriptions",
+          "question": "Which translation follows these three words in order?",
+          "choices": [
+            "Deeds are my womb, my relative, and my refuge.",
+            "Deeds are my womb, my refuge, and my relative.",
+            "Deeds are my relative, my womb, and my refuge."
+          ],
+          "answer": "Deeds are my womb, my relative, and my refuge."
+        },
+        {
+          "id": "deeds-future-action",
+          "question": "Which reading identifies both the person and the future form?",
+          "choices": [
+            "I will do",
+            "I already did",
+            "They will do"
+          ],
+          "answer": "I will do"
+        },
+        {
+          "id": "deeds-good-or-bad",
+          "question": "Which alternatives are included here?",
+          "choices": [
+            "Whether good or bad",
+            "Only good",
+            "Only bad"
+          ],
+          "answer": "Whether good or bad"
+        },
+        {
+          "id": "deeds-whole-reflection",
+          "question": "How does the final sentence complete the reflection?",
+          "choices": [
+            "I shall be the heir of whatever deeds I do, whether good or bad.",
+            "I shall be the heir only of my good deeds.",
+            "Someone else shall be the heir of all the deeds I do."
+          ],
+          "answer": "I shall be the heir of whatever deeds I do, whether good or bad."
+        }
+      ],
+      "completed": {
+        "version": 1,
+        "phase": "complete",
+        "step": 5,
+        "answers": {
+          "deeds-owner": {
+            "selected": "I am the owner of my deeds.",
+            "correct": true,
+            "assisted": false,
+            "at": 31010
+          },
+          "deeds-heir": {
+            "selected": "I am the heir to my deeds.",
+            "correct": true,
+            "assisted": false,
+            "at": 31012
+          },
+          "deeds-three-descriptions": {
+            "selected": "Deeds are my womb, my relative, and my refuge.",
+            "correct": true,
+            "assisted": false,
+            "at": 31014
+          },
+          "deeds-future-action": {
+            "selected": "I will do",
+            "correct": true,
+            "assisted": false,
+            "at": 31016
+          },
+          "deeds-good-or-bad": {
+            "selected": "Whether good or bad",
+            "correct": true,
+            "assisted": false,
+            "at": 31018
+          },
+          "deeds-whole-reflection": {
+            "selected": "I shall be the heir of whatever deeds I do, whether good or bad.",
+            "correct": true,
+            "assisted": false,
+            "at": 31020
+          }
+        },
+        "selection": null,
+        "assisted": false,
+        "startedAt": 31000,
+        "updatedAt": 31021,
+        "completedAt": 31021
+      },
+      "paused": {
+        "version": 1,
+        "phase": "question",
+        "step": 1,
+        "answers": {
+          "deeds-owner": {
+            "selected": "I am the owner of my deeds.",
+            "correct": true,
+            "assisted": true,
+            "at": 31101
+          }
+        },
+        "selection": "My deeds are my womb.",
+        "assisted": true,
+        "startedAt": 31100,
+        "updatedAt": 31102
+      },
+      "feedback": {
+        "version": 1,
+        "phase": "feedback",
+        "step": 1,
+        "answers": {
+          "deeds-owner": {
+            "selected": "I am the owner of my deeds.",
+            "correct": true,
+            "assisted": true,
+            "at": 31101
+          },
+          "deeds-heir": {
+            "selected": "My deeds are my womb.",
+            "correct": false,
+            "assisted": true,
+            "at": 31103
+          }
+        },
+        "selection": "My deeds are my womb.",
+        "assisted": true,
+        "startedAt": 31100,
+        "updatedAt": 31103
+      },
+      "skipped": {
+        "version": 1,
+        "at": 31200
+      }
+    },
+    {
+      "id": "pali-relative-clauses",
+      "version": 1,
+      "steps": [
+        {
+          "id": "relative-opening",
+          "question": "What does this opening introduce?",
+          "choices": [
+            "Whatever deed I will do",
+            "Only a deed already completed",
+            "The person who receives a deed"
+          ],
+          "answer": "Whatever deed I will do"
+        },
+        {
+          "id": "relative-return",
+          "question": "What does tassa refer back to?",
+          "choices": [
+            "The deed introduced by yaṁ kammaṁ",
+            "A different person introduced later",
+            "Only the word for “good”"
+          ],
+          "answer": "The deed introduced by yaṁ kammaṁ"
+        },
+        {
+          "id": "relative-middle",
+          "question": "What does this middle phrase add?",
+          "choices": [
+            "Whether the deed is good or bad",
+            "Whether the speaker is alone",
+            "Whether the deed has no result"
+          ],
+          "answer": "Whether the deed is good or bad"
+        },
+        {
+          "id": "relative-whole-sentence",
+          "question": "Which translation preserves the link between the clauses?",
+          "choices": [
+            "I shall be the heir of whatever deeds I do, whether good or bad.",
+            "I shall do whatever deeds I inherit, whether good or bad.",
+            "I shall be the heir of good deeds only."
+          ],
+          "answer": "I shall be the heir of whatever deeds I do, whether good or bad."
+        }
+      ],
+      "completed": {
+        "version": 1,
+        "phase": "complete",
+        "step": 3,
+        "answers": {
+          "relative-opening": {
+            "selected": "Whatever deed I will do",
+            "correct": true,
+            "assisted": false,
+            "at": 32010
+          },
+          "relative-return": {
+            "selected": "The deed introduced by yaṁ kammaṁ",
+            "correct": true,
+            "assisted": false,
+            "at": 32012
+          },
+          "relative-middle": {
+            "selected": "Whether the deed is good or bad",
+            "correct": true,
+            "assisted": false,
+            "at": 32014
+          },
+          "relative-whole-sentence": {
+            "selected": "I shall be the heir of whatever deeds I do, whether good or bad.",
+            "correct": true,
+            "assisted": false,
+            "at": 32016
+          }
+        },
+        "selection": null,
+        "assisted": false,
+        "startedAt": 32000,
+        "updatedAt": 32017,
+        "completedAt": 32017
+      },
+      "paused": {
+        "version": 1,
+        "phase": "question",
+        "step": 1,
+        "answers": {
+          "relative-opening": {
+            "selected": "Whatever deed I will do",
+            "correct": true,
+            "assisted": true,
+            "at": 32101
+          }
+        },
+        "selection": "A different person introduced later",
+        "assisted": true,
+        "startedAt": 32100,
+        "updatedAt": 32102
+      },
+      "feedback": {
+        "version": 1,
+        "phase": "feedback",
+        "step": 1,
+        "answers": {
+          "relative-opening": {
+            "selected": "Whatever deed I will do",
+            "correct": true,
+            "assisted": true,
+            "at": 32101
+          },
+          "relative-return": {
+            "selected": "A different person introduced later",
+            "correct": false,
+            "assisted": true,
+            "at": 32103
+          }
+        },
+        "selection": "A different person introduced later",
+        "assisted": true,
+        "startedAt": 32100,
+        "updatedAt": 32103
+      },
+      "skipped": {
+        "version": 1,
+        "at": 32200
+      }
+    },
+    {
+      "id": "pali-conditionals",
+      "version": 1,
+      "steps": [
+        {
+          "id": "conditional-joined-if",
+          "question": "What does ce contribute within Ahañce?",
+          "choices": [
+            "An address to several listeners",
+            "An if-condition",
+            "The end of a quotation"
+          ],
+          "answer": "An if-condition"
+        },
+        {
+          "id": "conditional-optative-person",
+          "question": "Which description fits jiguccheyyaṁ here?",
+          "choices": [
+            "A completed past action by several people",
+            "A certain future event about someone else",
+            "A hypothetical reaction by the speaker"
+          ],
+          "answer": "A hypothetical reaction by the speaker"
+        },
+        {
+          "id": "conditional-consequence",
+          "question": "How does this passage relate to the preceding if-clause?",
+          "choices": [
+            "It judges that reaction inappropriate for the speaker",
+            "It reports that the reaction certainly happened",
+            "It changes the subject to a different person’s future action"
+          ],
+          "answer": "It judges that reaction inappropriate for the speaker"
+        },
+        {
+          "id": "conditional-supposed-scene",
+          "question": "What does rakkheyya express in this scene?",
+          "choices": [
+            "The Buddha’s report that he already guarded these cattle",
+            "What a cowherd would do in the supposed situation",
+            "A statement that all the cattle are speaking"
+          ],
+          "answer": "What a cowherd would do in the supposed situation"
+        }
+      ],
+      "completed": {
+        "version": 1,
+        "phase": "complete",
+        "step": 3,
+        "answers": {
+          "conditional-joined-if": {
+            "selected": "An if-condition",
+            "correct": true,
+            "assisted": false,
+            "at": 33010
+          },
+          "conditional-optative-person": {
+            "selected": "A hypothetical reaction by the speaker",
+            "correct": true,
+            "assisted": false,
+            "at": 33012
+          },
+          "conditional-consequence": {
+            "selected": "It judges that reaction inappropriate for the speaker",
+            "correct": true,
+            "assisted": false,
+            "at": 33014
+          },
+          "conditional-supposed-scene": {
+            "selected": "What a cowherd would do in the supposed situation",
+            "correct": true,
+            "assisted": false,
+            "at": 33016
+          }
+        },
+        "selection": null,
+        "assisted": false,
+        "startedAt": 33000,
+        "updatedAt": 33017,
+        "completedAt": 33017
+      },
+      "paused": {
+        "version": 1,
+        "phase": "question",
+        "step": 1,
+        "answers": {
+          "conditional-joined-if": {
+            "selected": "An if-condition",
+            "correct": true,
+            "assisted": true,
+            "at": 33101
+          }
+        },
+        "selection": "A completed past action by several people",
+        "assisted": true,
+        "startedAt": 33100,
+        "updatedAt": 33102
+      },
+      "feedback": {
+        "version": 1,
+        "phase": "feedback",
+        "step": 1,
+        "answers": {
+          "conditional-joined-if": {
+            "selected": "An if-condition",
+            "correct": true,
+            "assisted": true,
+            "at": 33101
+          },
+          "conditional-optative-person": {
+            "selected": "A completed past action by several people",
+            "correct": false,
+            "assisted": true,
+            "at": 33103
+          }
+        },
+        "selection": "A completed past action by several people",
+        "assisted": true,
+        "startedAt": 33100,
+        "updatedAt": 33103
+      },
+      "skipped": {
+        "version": 1,
+        "at": 33200
+      }
+    },
+    {
+      "id": "pali-participles",
+      "version": 1,
+      "steps": [
+        {
+          "id": "participle-main-event",
+          "question": "What is the main event in this sentence?",
+          "choices": [
+            "A sensual thought arose",
+            "The mendicants replied",
+            "The speaker will leave"
+          ],
+          "answer": "A sensual thought arose"
+        },
+        {
+          "id": "participle-form",
+          "question": "What does viharato contribute here?",
+          "choices": [
+            "The circumstance: as I meditated",
+            "The main event: a thought arose",
+            "A future promise: I will meditate"
+          ],
+          "answer": "The circumstance: as I meditated"
+        },
+        {
+          "id": "participle-agreement",
+          "question": "Who do these descriptions belong to?",
+          "choices": [
+            "The speaker who was meditating",
+            "The sensual thought that arose",
+            "The mendicants being addressed"
+          ],
+          "answer": "The speaker who was meditating"
+        },
+        {
+          "id": "participle-whole-sentence",
+          "question": "Which reading connects each phrase to the right subject?",
+          "choices": [
+            "Then, as I meditated—diligent, keen, and resolute—a sensual thought arose.",
+            "Then, as the mendicants meditated, a sensual thought arose.",
+            "Then I will meditate—diligent, keen, and resolute—after a sensual thought arises."
+          ],
+          "answer": "Then, as I meditated—diligent, keen, and resolute—a sensual thought arose."
+        }
+      ],
+      "completed": {
+        "version": 1,
+        "phase": "complete",
+        "step": 3,
+        "answers": {
+          "participle-main-event": {
+            "selected": "A sensual thought arose",
+            "correct": true,
+            "assisted": false,
+            "at": 34010
+          },
+          "participle-form": {
+            "selected": "The circumstance: as I meditated",
+            "correct": true,
+            "assisted": false,
+            "at": 34012
+          },
+          "participle-agreement": {
+            "selected": "The speaker who was meditating",
+            "correct": true,
+            "assisted": false,
+            "at": 34014
+          },
+          "participle-whole-sentence": {
+            "selected": "Then, as I meditated—diligent, keen, and resolute—a sensual thought arose.",
+            "correct": true,
+            "assisted": false,
+            "at": 34016
+          }
+        },
+        "selection": null,
+        "assisted": false,
+        "startedAt": 34000,
+        "updatedAt": 34017,
+        "completedAt": 34017
+      },
+      "paused": {
+        "version": 1,
+        "phase": "question",
+        "step": 1,
+        "answers": {
+          "participle-main-event": {
+            "selected": "A sensual thought arose",
+            "correct": true,
+            "assisted": true,
+            "at": 34101
+          }
+        },
+        "selection": "The main event: a thought arose",
+        "assisted": true,
+        "startedAt": 34100,
+        "updatedAt": 34102
+      },
+      "feedback": {
+        "version": 1,
+        "phase": "feedback",
+        "step": 1,
+        "answers": {
+          "participle-main-event": {
+            "selected": "A sensual thought arose",
+            "correct": true,
+            "assisted": true,
+            "at": 34101
+          },
+          "participle-form": {
+            "selected": "The main event: a thought arose",
+            "correct": false,
+            "assisted": true,
+            "at": 34103
+          }
+        },
+        "selection": "The main event: a thought arose",
+        "assisted": true,
+        "startedAt": 34100,
+        "updatedAt": 34103
+      },
+      "skipped": {
+        "version": 1,
+        "at": 34200
+      }
+    },
+    {
+      "id": "pali-absolutives",
+      "version": 1,
+      "steps": [
+        {
+          "id": "absolutive-accomplished-action",
+          "question": "Which description fits ñatvā in this verse?",
+          "choices": [
+            "A future promise to understand",
+            "An address to someone called Understanding",
+            "Understanding presented as accomplished"
+          ],
+          "answer": "Understanding presented as accomplished"
+        },
+        {
+          "id": "absolutive-object",
+          "question": "What is the object of ñatvā here?",
+          "choices": [
+            "Dhammaṁ, qualified by nirūpadhiṁ",
+            "The speaker, named by Sohaṁ",
+            "Viharanto, the person being addressed"
+          ],
+          "answer": "Dhammaṁ, qualified by nirūpadhiṁ"
+        },
+        {
+          "id": "absolutive-participle-contrast",
+          "question": "Which form agrees with the speaker as a nominative singular participle?",
+          "choices": [
+            "ñatvā",
+            "viharanto",
+            "dhammaṁ"
+          ],
+          "answer": "viharanto"
+        },
+        {
+          "id": "absolutive-repeated-method",
+          "question": "What does the repeated dvidhā katvā contribute here?",
+          "choices": [
+            "A report that two different people are meditating",
+            "A command for the listeners to stop thinking",
+            "Continual dividing as the method under consideration"
+          ],
+          "answer": "Continual dividing as the method under consideration"
+        }
+      ],
+      "completed": {
+        "version": 1,
+        "phase": "complete",
+        "step": 3,
+        "answers": {
+          "absolutive-accomplished-action": {
+            "selected": "Understanding presented as accomplished",
+            "correct": true,
+            "assisted": false,
+            "at": 35010
+          },
+          "absolutive-object": {
+            "selected": "Dhammaṁ, qualified by nirūpadhiṁ",
+            "correct": true,
+            "assisted": false,
+            "at": 35012
+          },
+          "absolutive-participle-contrast": {
+            "selected": "viharanto",
+            "correct": true,
+            "assisted": false,
+            "at": 35014
+          },
+          "absolutive-repeated-method": {
+            "selected": "Continual dividing as the method under consideration",
+            "correct": true,
+            "assisted": false,
+            "at": 35016
+          }
+        },
+        "selection": null,
+        "assisted": false,
+        "startedAt": 35000,
+        "updatedAt": 35017,
+        "completedAt": 35017
+      },
+      "paused": {
+        "version": 1,
+        "phase": "question",
+        "step": 1,
+        "answers": {
+          "absolutive-accomplished-action": {
+            "selected": "Understanding presented as accomplished",
+            "correct": true,
+            "assisted": true,
+            "at": 35101
+          }
+        },
+        "selection": "The speaker, named by Sohaṁ",
+        "assisted": true,
+        "startedAt": 35100,
+        "updatedAt": 35102
+      },
+      "feedback": {
+        "version": 1,
+        "phase": "feedback",
+        "step": 1,
+        "answers": {
+          "absolutive-accomplished-action": {
+            "selected": "Understanding presented as accomplished",
+            "correct": true,
+            "assisted": true,
+            "at": 35101
+          },
+          "absolutive-object": {
+            "selected": "The speaker, named by Sohaṁ",
+            "correct": false,
+            "assisted": true,
+            "at": 35103
+          }
+        },
+        "selection": "The speaker, named by Sohaṁ",
+        "assisted": true,
+        "startedAt": 35100,
+        "updatedAt": 35103
+      },
+      "skipped": {
+        "version": 1,
+        "at": 35200
+      }
+    },
+    {
+      "id": "pali-passive",
+      "version": 1,
+      "steps": [
+        {
+          "id": "passive-affected-subject",
+          "question": "What is the grammatical subject of ūhaññeyya?",
+          "choices": [
+            "Cittaṁ—the mind that would be stressed",
+            "Kāye—the body as the object being acted upon",
+            "An unstated plural group of speakers"
+          ],
+          "answer": "Cittaṁ—the mind that would be stressed"
+        },
+        {
+          "id": "passive-active-comparison",
+          "question": "How does cittaṁ function in this sentence?",
+          "choices": [
+            "It is the person who speaks to the mendicants",
+            "It is the shared object of the speaker’s actions",
+            "It is a locative phrase meaning “in the mind”"
+          ],
+          "answer": "It is the shared object of the speaker’s actions"
+        },
+        {
+          "id": "passive-plural-subject",
+          "question": "What is the subject of pahīyanti in this clause?",
+          "choices": [
+            "The path as an object being cultivated",
+            "The practitioner as an explicitly named agent",
+            "The fetters as the things being given up"
+          ],
+          "answer": "The fetters as the things being given up"
+        },
+        {
+          "id": "passive-separate-clauses",
+          "question": "Which reading keeps the two main clauses distinct?",
+          "choices": [
+            "The fetters are given up; the underlying tendencies come to an end",
+            "The fetters give up the underlying tendencies",
+            "The path is the plural subject of both main verbs"
+          ],
+          "answer": "The fetters are given up; the underlying tendencies come to an end"
+        }
+      ],
+      "completed": {
+        "version": 1,
+        "phase": "complete",
+        "step": 3,
+        "answers": {
+          "passive-affected-subject": {
+            "selected": "Cittaṁ—the mind that would be stressed",
+            "correct": true,
+            "assisted": false,
+            "at": 36010
+          },
+          "passive-active-comparison": {
+            "selected": "It is the shared object of the speaker’s actions",
+            "correct": true,
+            "assisted": false,
+            "at": 36012
+          },
+          "passive-plural-subject": {
+            "selected": "The fetters as the things being given up",
+            "correct": true,
+            "assisted": false,
+            "at": 36014
+          },
+          "passive-separate-clauses": {
+            "selected": "The fetters are given up; the underlying tendencies come to an end",
+            "correct": true,
+            "assisted": false,
+            "at": 36016
+          }
+        },
+        "selection": null,
+        "assisted": false,
+        "startedAt": 36000,
+        "updatedAt": 36017,
+        "completedAt": 36017
+      },
+      "paused": {
+        "version": 1,
+        "phase": "question",
+        "step": 1,
+        "answers": {
+          "passive-affected-subject": {
+            "selected": "Cittaṁ—the mind that would be stressed",
+            "correct": true,
+            "assisted": true,
+            "at": 36101
+          }
+        },
+        "selection": "It is the person who speaks to the mendicants",
+        "assisted": true,
+        "startedAt": 36100,
+        "updatedAt": 36102
+      },
+      "feedback": {
+        "version": 1,
+        "phase": "feedback",
+        "step": 1,
+        "answers": {
+          "passive-affected-subject": {
+            "selected": "Cittaṁ—the mind that would be stressed",
+            "correct": true,
+            "assisted": true,
+            "at": 36101
+          },
+          "passive-active-comparison": {
+            "selected": "It is the person who speaks to the mendicants",
+            "correct": false,
+            "assisted": true,
+            "at": 36103
+          }
+        },
+        "selection": "It is the person who speaks to the mendicants",
+        "assisted": true,
+        "startedAt": 36100,
+        "updatedAt": 36103
+      },
+      "skipped": {
+        "version": 1,
+        "at": 36200
+      }
+    },
+    {
+      "id": "pali-clause-workshop",
+      "version": 1,
+      "steps": [
+        {
+          "id": "workshop-clause-condition",
+          "question": "What job does the opening through anuvicāreti perform?",
+          "choices": [
+            "It gives the final result and ends the sentence",
+            "It states the condition of frequent thinking and considering",
+            "It quotes a reply by the mendicants"
+          ],
+          "answer": "It states the condition of frequent thinking and considering"
+        },
+        {
+          "id": "workshop-clause-actor",
+          "question": "Who performs the thinking and considering described here?",
+          "choices": [
+            "The thought itself",
+            "The audience simply because it is being addressed",
+            "The mendicant expressed by bhikkhu"
+          ],
+          "answer": "The mendicant expressed by bhikkhu"
+        },
+        {
+          "id": "workshop-clause-contrasting-actions",
+          "question": "Which pairing preserves the objects of the two actions?",
+          "choices": [
+            "Giving up the thought of renunciation and cultivating sensual thought",
+            "Giving up sensual thought and cultivating the thought of renunciation",
+            "Giving up both kinds of thought without cultivating either"
+          ],
+          "answer": "Giving up the thought of renunciation and cultivating sensual thought"
+        },
+        {
+          "id": "workshop-clause-subject-change",
+          "question": "What is the subject of the final verb namati?",
+          "choices": [
+            "Kāmavitakkāya, because it names the direction",
+            "Cittaṁ, the person’s mind",
+            "Bhikkhave, the people being addressed"
+          ],
+          "answer": "Cittaṁ, the person’s mind"
+        }
+      ],
+      "completed": {
+        "version": 1,
+        "phase": "complete",
+        "step": 3,
+        "answers": {
+          "workshop-clause-condition": {
+            "selected": "It states the condition of frequent thinking and considering",
+            "correct": true,
+            "assisted": false,
+            "at": 37010
+          },
+          "workshop-clause-actor": {
+            "selected": "The mendicant expressed by bhikkhu",
+            "correct": true,
+            "assisted": false,
+            "at": 37012
+          },
+          "workshop-clause-contrasting-actions": {
+            "selected": "Giving up the thought of renunciation and cultivating sensual thought",
+            "correct": true,
+            "assisted": false,
+            "at": 37014
+          },
+          "workshop-clause-subject-change": {
+            "selected": "Cittaṁ, the person’s mind",
+            "correct": true,
+            "assisted": false,
+            "at": 37016
+          }
+        },
+        "selection": null,
+        "assisted": false,
+        "startedAt": 37000,
+        "updatedAt": 37017,
+        "completedAt": 37017
+      },
+      "paused": {
+        "version": 1,
+        "phase": "question",
+        "step": 1,
+        "answers": {
+          "workshop-clause-condition": {
+            "selected": "It states the condition of frequent thinking and considering",
+            "correct": true,
+            "assisted": true,
+            "at": 37101
+          }
+        },
+        "selection": "The thought itself",
+        "assisted": true,
+        "startedAt": 37100,
+        "updatedAt": 37102
+      },
+      "feedback": {
+        "version": 1,
+        "phase": "feedback",
+        "step": 1,
+        "answers": {
+          "workshop-clause-condition": {
+            "selected": "It states the condition of frequent thinking and considering",
+            "correct": true,
+            "assisted": true,
+            "at": 37101
+          },
+          "workshop-clause-actor": {
+            "selected": "The thought itself",
+            "correct": false,
+            "assisted": true,
+            "at": 37103
+          }
+        },
+        "selection": "The thought itself",
+        "assisted": true,
+        "startedAt": 37100,
+        "updatedAt": 37103
+      },
+      "skipped": {
+        "version": 1,
+        "at": 37200
+      }
+    },
+    {
+      "id": "pali-translation-workshop",
+      "version": 1,
+      "steps": [
+        {
+          "id": "workshop-translation-order",
+          "question": "Which comparison correctly identifies the change of order?",
+          "choices": [
+            "The Buddha changes from subject in Pāli to object in English",
+            "The English omits the act of speaking entirely",
+            "The “this” component precedes “said” in Pāli but follows it in English"
+          ],
+          "answer": "The “this” component precedes “said” in Pāli but follows it in English"
+        },
+        {
+          "id": "workshop-translation-recipient",
+          "question": "Which relationship is explicit in the Pāli but implicit in this English reply?",
+          "choices": [
+            "The reply is directed to the Buddha",
+            "The reply takes place in the future",
+            "The speaker is a single unnamed person"
+          ],
+          "answer": "The reply is directed to the Buddha"
+        },
+        {
+          "id": "workshop-translation-pronoun",
+          "question": "What does the English “it” represent in this sentence?",
+          "choices": [
+            "Only the verb bahulīkaroti",
+            "Taṁ maggaṁ, the object shared by the three verbs",
+            "So, the person performing the actions"
+          ],
+          "answer": "Taṁ maggaṁ, the object shared by the three verbs"
+        },
+        {
+          "id": "workshop-translation-compression",
+          "question": "What should you do before aligning the rest of the Pāli at 8.5?",
+          "choices": [
+            "Delete the repeated Pāli clauses",
+            "Treat the ellipsis as a translation of each remaining word",
+            "Read 8.6–8.7 and locate the English continuation"
+          ],
+          "answer": "Read 8.6–8.7 and locate the English continuation"
+        }
+      ],
+      "completed": {
+        "version": 1,
+        "phase": "complete",
+        "step": 3,
+        "answers": {
+          "workshop-translation-order": {
+            "selected": "The “this” component precedes “said” in Pāli but follows it in English",
+            "correct": true,
+            "assisted": false,
+            "at": 38010
+          },
+          "workshop-translation-recipient": {
+            "selected": "The reply is directed to the Buddha",
+            "correct": true,
+            "assisted": false,
+            "at": 38012
+          },
+          "workshop-translation-pronoun": {
+            "selected": "Taṁ maggaṁ, the object shared by the three verbs",
+            "correct": true,
+            "assisted": false,
+            "at": 38014
+          },
+          "workshop-translation-compression": {
+            "selected": "Read 8.6–8.7 and locate the English continuation",
+            "correct": true,
+            "assisted": false,
+            "at": 38016
+          }
+        },
+        "selection": null,
+        "assisted": false,
+        "startedAt": 38000,
+        "updatedAt": 38017,
+        "completedAt": 38017
+      },
+      "paused": {
+        "version": 1,
+        "phase": "question",
+        "step": 1,
+        "answers": {
+          "workshop-translation-order": {
+            "selected": "The “this” component precedes “said” in Pāli but follows it in English",
+            "correct": true,
+            "assisted": true,
+            "at": 38101
+          }
+        },
+        "selection": "The reply takes place in the future",
+        "assisted": true,
+        "startedAt": 38100,
+        "updatedAt": 38102
+      },
+      "feedback": {
+        "version": 1,
+        "phase": "feedback",
+        "step": 1,
+        "answers": {
+          "workshop-translation-order": {
+            "selected": "The “this” component precedes “said” in Pāli but follows it in English",
+            "correct": true,
+            "assisted": true,
+            "at": 38101
+          },
+          "workshop-translation-recipient": {
+            "selected": "The reply takes place in the future",
+            "correct": false,
+            "assisted": true,
+            "at": 38103
+          }
+        },
+        "selection": "The reply takes place in the future",
+        "assisted": true,
+        "startedAt": 38100,
+        "updatedAt": 38103
+      },
+      "skipped": {
+        "version": 1,
+        "at": 38200
+      }
+    },
+    {
+      "id": "pali-reading-checkpoint",
+      "version": 1,
+      "steps": [
+        {
+          "id": "checkpoint-main-subject",
+          "question": "Which word is the grammatical subject of ahu here?",
+          "choices": [
+            "ussāho — zeal",
+            "me — for me",
+            "Nibbānaṁ — extinguishment"
+          ],
+          "answer": "ussāho — zeal"
+        },
+        {
+          "id": "checkpoint-finite-verb",
+          "question": "Which word is the finite verb of this sentence?",
+          "choices": [
+            "upanissāya",
+            "vihareyya",
+            "mahāmigasaṅgho"
+          ],
+          "answer": "vihareyya"
+        },
+        {
+          "id": "checkpoint-relative-number",
+          "question": "How does this wording differ from the earlier first-person reflection?",
+          "choices": [
+            "The deeds become the plural speakers",
+            "The future verbs become reports of completed past actions",
+            "The actors and heirs are plural; the deed remains the shared reference"
+          ],
+          "answer": "The actors and heirs are plural; the deed remains the shared reference"
+        },
+        {
+          "id": "checkpoint-passive-transfer",
+          "question": "What role does cittaṁ have in this excerpt?",
+          "choices": [
+            "Subject: the mind was freed",
+            "Object of an active verb: the speaker freed the mind",
+            "Location: in the mind"
+          ],
+          "answer": "Subject: the mind was freed"
+        }
+      ],
+      "completed": {
+        "version": 1,
+        "phase": "complete",
+        "step": 3,
+        "answers": {
+          "checkpoint-main-subject": {
+            "selected": "ussāho — zeal",
+            "correct": true,
+            "assisted": false,
+            "at": 39010
+          },
+          "checkpoint-finite-verb": {
+            "selected": "vihareyya",
+            "correct": true,
+            "assisted": false,
+            "at": 39012
+          },
+          "checkpoint-relative-number": {
+            "selected": "The actors and heirs are plural; the deed remains the shared reference",
+            "correct": true,
+            "assisted": false,
+            "at": 39014
+          },
+          "checkpoint-passive-transfer": {
+            "selected": "Subject: the mind was freed",
+            "correct": true,
+            "assisted": false,
+            "at": 39016
+          }
+        },
+        "selection": null,
+        "assisted": false,
+        "startedAt": 39000,
+        "updatedAt": 39017,
+        "completedAt": 39017
+      },
+      "paused": {
+        "version": 1,
+        "phase": "question",
+        "step": 1,
+        "answers": {
+          "checkpoint-main-subject": {
+            "selected": "ussāho — zeal",
+            "correct": true,
+            "assisted": true,
+            "at": 39101
+          }
+        },
+        "selection": "upanissāya",
+        "assisted": true,
+        "startedAt": 39100,
+        "updatedAt": 39102
+      },
+      "feedback": {
+        "version": 1,
+        "phase": "feedback",
+        "step": 1,
+        "answers": {
+          "checkpoint-main-subject": {
+            "selected": "ussāho — zeal",
+            "correct": true,
+            "assisted": true,
+            "at": 39101
+          },
+          "checkpoint-finite-verb": {
+            "selected": "upanissāya",
+            "correct": false,
+            "assisted": true,
+            "at": 39103
+          }
+        },
+        "selection": "upanissāya",
+        "assisted": true,
+        "startedAt": 39100,
+        "updatedAt": 39103
+      },
+      "skipped": {
+        "version": 1,
+        "at": 39200
+      }
+    }
+  ]
+}

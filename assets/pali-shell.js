@@ -1,5 +1,5 @@
 // One shared masthead; keep the studio's task-specific navigation and panels.
-import {decorate,siteSections,siteCurrent,flower} from './white-lotus.js?v=menu-heading-2';
+import {decorate,siteSections,siteCurrent,flower} from './white-lotus.js?v=pali-background-1';
 const paths={
  wheel:'M12 2a10 10 0 1 1 0 20 10 10 0 1 1 0-20M12 9.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 1 1 0-5M12 2v7.5M12 14.5V22M2 12h7.5M14.5 12H22M5 5l5.2 5.2M13.8 13.8 19 19M5 19l5.2-5.2M13.8 10.2 19 5',
  home:'M3 10 12 3 21 10V21H15V14H9V21H3Z',
@@ -186,7 +186,8 @@ function mount(){
  window.addEventListener('ps-account-ready',receive);receive();
  body.append(veil,nav,account);decorate(path,language);
  function sync(){
-  const id=!language?siteCurrent(path):path===base?base+(location.hash||'#home'):path.startsWith('/dhammapada')?'/dhammapada.html':path.startsWith('/pali/pericopes/')?'/pali/pericopes/':path;
+  const background=siteCurrent(path)==='/pali/#background-reading'||path==='/pali/'&&location.hash==='#background-reading';
+  const id=background?'/pali/#background-reading':!language?siteCurrent(path):path===base?base+(location.hash||'#home'):path.startsWith('/dhammapada')?'/dhammapada.html':path.startsWith('/pali/pericopes/')?'/pali/pericopes/':path;
   for(const a of nav.querySelectorAll('a[data-page]')){
     if(a.dataset.page===id){
       a.setAttribute('aria-current',a.pathname===path?'page':'location');

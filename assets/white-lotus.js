@@ -3,10 +3,11 @@ export const siteSections=[
  ['', ['/','Home']],
  ['Early Buddhism Studies',['/texts/dhamma-path.html','The Early Buddhist Path','book'],['/texts/sutta-studies.html','Textual Studies'],['/concepts.html','Concept Studies'],['/thematic-studies.html','Thematic Studies'],['/similes.html','Similes & Metaphors'],['/research.html','Research Findings']],
  ['Comparative Studies',['/comparative-buddhist-studies.html','Overview & Methodology','pages'],['/comparative/early-buddhism-and-theravada.html','Early Buddhism and Theravāda']],
- ['Pāli Language Studies',['/pali/','Overview','alpha'],['/pali/study/#course','Guided Course'],['/pali/study/#studio','Sutta Reading']],
+ ['Pāli Language Studies',['/pali/','Overview','alpha'],['/pali/study/#course','Guided Course'],['/pali/study/#studio','Sutta Reading'],['/pali/#background-reading','About Pāli']],
  ['Project',['/project-guide.html','Project Guide','pages'],['/about.html','About EBS']]
 ];
 export function siteCurrent(p){
+ if(p==='/pali/pali-and-its-texts.html'||p==='/pali/oral-transmission.html')return '/pali/#background-reading';
  if(p.startsWith('/themes/vinaya/'))return '/thematic-studies.html';
  if(p.startsWith('/similes/'))return '/similes.html';
  if(p.startsWith('/pali/')||p.startsWith('/dhammapada'))return '/pali/';

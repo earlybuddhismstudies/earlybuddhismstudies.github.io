@@ -1,8 +1,7 @@
 // A language-learning progression. Texts provide examples inside the course;
 // choosing a whole discourse remains the separate Sutta Reading route.
 export const courseStages=[
- {id:'introduction',title:'Meet Pāli',description:'Meet the language, its transmission and the building blocks you will learn to read.',lessonIds:['pali-background','pali-language-history','pali-transmission','pali-language-map']},
- {id:'sounds',title:'Sounds and spelling',description:'Get comfortable with the written forms used in this course. Skip this stage if you already know them.',lessonIds:['pali-sounds']},
+ {id:'sounds',title:'Sounds, spelling and word forms',description:'Start with the written sounds, then see how word forms, endings and small connecting words build meaning.',lessonIds:['pali-sounds','pali-language-map']},
  {id:'sentences',title:'Build a simple sentence',description:'Find the verb, connect the noun forms and read what a negative changes.',lessonIds:['pali-sentence','pali-noun-roles','pali-agreement','pali-negation']},
  {id:'roles',title:'Follow nouns and pronouns',description:'Track who or what a word refers to and how case endings express relationships.',lessonIds:['pali-pronouns','pali-instrumental','pali-genitive']},
  {id:'forms',title:'Read verb forms',description:'Recognise person and tense, then see how an infinitive completes an expression.',lessonIds:['pali-person-tense','pali-infinitives']},

@@ -1,6 +1,6 @@
 import {createAnswerExercise} from './course-exercise.js?v=lesson-1';
 import {lessonQuestion,selectLessonAnswer,revealLessonHelp,submitLessonAnswer,continueLessonSession,lessonSessionSummary} from './lesson-session.js?v=1';
-import {courseStages,stageForLesson} from './course-outline.js?v=2';
+import {courseStages,stageForLesson} from './course-outline.js?v=language-only-1';
 import {createStepDepth} from './lesson-material.js?v=1';
 
 const el=(tag,text='',className='')=>{
@@ -68,7 +68,7 @@ export function createCourseOverview({progress,lesson,onChoose,onContinue,onSkip
  const section=el('section','','ps-course ps-lesson-home ps-lesson-course');
  const completed=progress.filter(row=>row.completed).length,skipped=progress.filter(row=>row.skipped).length,row=progress.find(row=>row.lesson.id===lesson?.id);
  const continuing=row?.session&&row.session.phase!=='complete',allComplete=completed===progress.length;
- section.append(el('p','From the first steps to closer reading','ps-course-label'),el('h2','Learn Pāli step by step'),el('p','Meet the language, learn how its words and sentences work, then read early Buddhist passages with increasing independence.','ps-lesson-goal'));
+ section.append(el('p','From words and forms to closer reading','ps-course-label'),el('h2','Learn Pāli step by step'),el('p','Practise sounds, vocabulary and grammar, then read early Buddhist passages with increasing independence.','ps-lesson-goal'));
  const summary=el('div','','ps-lesson-progress');
  const bar=el('progress');bar.max=progress.length;bar.value=completed;bar.setAttribute('aria-label',completed+' of '+progress.length+' units completed');
  summary.append(el('p',completed+' of '+progress.length+' units completed'+(skipped?' · '+skipped+' skipped':''),'ps-lesson-saved'),bar);section.append(summary);

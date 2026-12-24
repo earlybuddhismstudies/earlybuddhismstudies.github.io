@@ -2,17 +2,17 @@ import {observedForms,candidateRanks} from '/assets/pali-observed.js';
 import {nikayaForms,resolveRef,matchesRef,containsRef} from '/assets/nikaya-forms.js';
 import {occurrences} from '/assets/mn-forms.js';
 import {concordance} from '/assets/pali-concordance.js';
-import {action,icon,focusMode} from '/assets/pali-shell.js?v=menu-heading-2';
+import {action,icon,focusMode} from '/assets/pali-shell.js?v=pali-background-1';
 import {curriculum,suttaPaths,segments,guidedLines,grammarEligible,orderEligible,vocabularyEligible,sourceAbbreviated,label as grammarLabel} from './curriculum.js?v=resume-1';
 import {notes,translationHint,readingKey,readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=resume-1';
 import {record,historyFor,wordId,grammarId,stage,nextGap,setManualMastery,isManuallyMastered} from '/assets/pali-learning.js?v=course-controls-1';
 import {data,openStudy,lookup,verses,norm,words} from '/assets/pali-db.js';
 import {createAnswerExercise} from './course-exercise.js?v=lesson-1';
 import {nextCourseItem,postponeCourseItems,resumeCourseItems,deferredCourseItems} from './course-queue.js?v=controls-1';
-import {guidedLessons} from './guided-lessons.js?v=deeper-1';
+import {guidedLessons} from './guided-lessons.js?v=language-only-1';
 import {normalizeLessonSession,startLessonSession} from './lesson-session.js?v=1';
 import {lessonCourseProgress,recommendedLesson,followingLesson,skipLesson,restoreLesson} from './lesson-course.js?v=skip-1';
-import {createCourseOverview,createLessonOverview,createGuidedLesson,lessonSources} from './guided-lesson-ui.js?v=deeper-1';
+import {createCourseOverview,createLessonOverview,createGuidedLesson,lessonSources} from './guided-lesson-ui.js?v=language-only-1';
 const $=id=>document.getElementById(id),app=$('app'),source=$('source');
 const params=new URLSearchParams(location.search);
 const tools={home:'Overview',course:'Guided course',lesson:'Course unit',practice:'Skill practice',studio:'Sutta Reading',knowledge:'My knowledge',read:'Reading trainer',words:'Personal vocabulary',ready:'Reading readiness',grammar:'Grammar',build:'Sentence builder',translate:'Translation',listen:'Listening'};
@@ -609,7 +609,7 @@ function setupPage(){
   const lesson=tab==='course'?courseRecommendation():currentLesson();railTitle('Course support');
   details.append(node('h3','Your learning goal'),p(lesson?.goal||'Choose a unit from the course path to continue.'));
   if(lesson){const refs=node('details');refs.append(node('summary','Sources for this unit'));for(const item of lessonSources(lesson)){refs.append(a(item.label,item.url));if(item.note)refs.append(p(item.note));else refs.append(node('br'))}details.append(refs)}
-  const method=node('details');method.append(node('summary','How the course works'),p('Begin with the language and build up through sentences, forms and closer reading. Each unit has a short explanation before each question.'),p('Open Go deeper for worked examples and grammar notes. After completing a unit, Review the explanations lets you study its teaching again.'),p('Skip any unfinished unit and return to it later. Skipping keeps its answers and does not count as completion.'),p('Guided answers do not automatically mark vocabulary or grammar as mastered.'),p('Your course and skill records are saved for the current profile in this browser.'));
+  const method=node('details');method.append(node('summary','How the course works'),p('Practise sounds, words and grammar, building up to connected reading. Each unit has a short explanation before each question.'),p('Open Go deeper for worked examples and grammar notes. After completing a unit, Review the explanations lets you study its teaching again.'),p('Skip any unfinished unit and return to it later. Skipping keeps its answers and does not count as completion.'),p('Guided answers do not automatically mark vocabulary or grammar as mastered.'),p('Your course and skill records are saved for the current profile in this browser.'));
   const resources=node('details');resources.append(node('summary','More practice'),a('Skill practice','#practice'),node('br'),a('My knowledge','#knowledge'),node('br'),a('Sutta Reading','#studio'));
   details.append(method,resources);return
  }
