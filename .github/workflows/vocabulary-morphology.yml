@@ -7,6 +7,13 @@ on:
       - 'scripts/test_vocabulary_morphology.py'
       - 'scripts/build-corpus-index.py'
       - 'scripts/pali_pericopes.py'
+      - 'scripts/definition_evidence.py'
+      - 'scripts/test_definition_evidence.py'
+      - 'scripts/check_concept_sources.py'
+      - 'scripts/check_concept_quality.py'
+      - 'scripts/check_concept_definitions.py'
+      - 'scripts/concept-definitions/*.json'
+      - 'concepts.html'
   workflow_dispatch:
 permissions:
   contents: read
@@ -37,4 +44,16 @@ jobs:
         with:
           name: vocabulary-morphology
           path: morphology.json
+          if-no-files-found: error
+      - name: Trace definition evidence and identify open reviews
+        run: |
+          python3 -m unittest discover -s scripts -p test_definition_evidence.py
+          python3 scripts/check_concept_definitions.py
+          python3 scripts/definition_evidence.py /tmp/corpus.sqlite morphology.json concept-definitions.json definition-evidence.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: definition-evidence
+          path: |
+            definition-evidence.json
+            concept-definitions.json
           if-no-files-found: error
