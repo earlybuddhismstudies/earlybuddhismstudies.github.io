@@ -15,6 +15,8 @@ on:
       - 'scripts/*concept_final_review.py'
       - 'scripts/concept-final-reviews.json'
       - 'research.html'
+      - 'scripts/*hypothesis_evidence.py'
+      - 'scripts/hypothesis-evidence.json'
       - 'texts/dhamma-path.html'
       - 'texts/an11.12.html'
       - 'ethical-purification-to-jhana.html'
@@ -118,6 +120,16 @@ jobs:
           git -C bilara sparse-checkout set root/pli/ms/sutta
           git -C bilara checkout -q --detach FETCH_HEAD
           python3 scripts/build-corpus-index.py bilara corpus.sqlite
+      - name: Trace published hypotheses to evidence
+        run: |
+          python3 -m unittest discover -s scripts -p test_hypothesis_evidence.py
+          python3 scripts/hypothesis_evidence.py corpus.sqlite
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hypothesis-evidence
+          path: hypothesis-evidence.json
+          if-no-files-found: warn
       - run: python3 -m unittest discover -s scripts -p test_concept_final_review.py
       - run: python3 scripts/check_concept_final_review.py corpus.sqlite
       - run: python3 scripts/check_concept_sources.py corpus.sqlite

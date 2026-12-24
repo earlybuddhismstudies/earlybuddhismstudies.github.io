@@ -1,0 +1,34 @@
+import unittest
+from hypothesis_evidence import cards, digest, quotations, trace
+
+
+class Tests(unittest.TestCase):
+    def setUp(self):
+        self.card = '<details class="faq-item thesis" id="A" data-status="revised"><a href="https://suttacentral.net/mn1">Review</a></details>'
+        self.record = dict(card_sha256=digest(self.card),status='revised',assessment='Review',open_question='Scope?',
+                           evidence=[dict(role=role, reason='test',segments={f'mn1:1.{i}':digest('text')})
+                                     for i,role in enumerate(['context','counterevidence'],1)])
+
+    def test_revised(self):
+        self.assertEqual(trace(self.card,self.record,lambda ref:'text'),2)
+
+    def test_missing_counterexample(self):
+        self.record['evidence'].pop()
+        with self.assertRaises(ValueError):
+            trace(self.card,self.record,lambda ref:'text')
+
+    def test_changed_text(self):
+        with self.assertRaises(ValueError):
+            trace(self.card,self.record,lambda ref:'changed')
+
+    def test_changed_argument(self):
+        with self.assertRaises(ValueError):
+            trace(self.card.replace('Review','Other'),self.record,lambda ref:'text')
+
+    def test_duplicate(self):
+        with self.assertRaises(ValueError):
+            cards(self.card*2)
+
+    def test_label_mismatch(self):
+        f = '<figure class="research-quotation"><a href="https://suttacentral.net/mn1">MN 2:1.1</a>Pāli · Bilara segment<blockquote lang="pi">a</blockquote></figure>'
+        self.assertEqual(quotations(f,lambda ref:'a')[0]['status'],'check-label')
