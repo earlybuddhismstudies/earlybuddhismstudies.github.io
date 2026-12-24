@@ -6,6 +6,8 @@ on:
       - 'scripts/witness_audit.py'
       - 'scripts/test_witness_audit.py'
       - 'scripts/build-parallel-index.py'
+      - 'scripts/nikaya_witnesses.py'
+      - 'scripts/test_nikaya_witnesses.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -39,4 +41,13 @@ jobs:
         with:
           name: witness-audit
           path: witness-audit.json
+          if-no-files-found: error
+      - name: Audit four Nikāyas and index edition references
+        run: |
+          python3 -m unittest discover -s scripts -p test_nikaya_witnesses.py
+          python3 scripts/nikaya_witnesses.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nikaya-witnesses
+          path: nikaya-witnesses.json
           if-no-files-found: error
