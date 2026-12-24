@@ -17,11 +17,25 @@ def require(condition, message):
         raise ValueError(message)
 
 
-def block(page, section, spec, pattern):
+ANAPANASATI_PILOT_CHAPTERS = (
+    'reader-training', 'preparation', 'reader-research', 'breathing-and-jhana',
+    'liberation', 'textual-traditions', 'research-findings', 'comparative-studies')
+
+
+def block(page, section, spec, pattern, editorial_pilot=False):
     key = spec['id']
     require(page.count(f'id="{key}"') == 1, 'Missing or duplicate anchor ' + key)
-    body = page.partition(f'<section id="{section}">')[2].partition('</section>')[0]
-    match = re.search(pattern.replace('KEY', re.escape(key)), body, re.S)
+    # In the reading-first pilot, comparisons and findings are distributed
+    # among topical chapters. Continue to verify unique anchors and the exact
+    # previously reviewed passage hash; only its editorial location changes.
+    sections = ANAPANASATI_PILOT_CHAPTERS if editorial_pilot else (section,)
+    match = None
+    for name in sections:
+        part = re.search(r'<section\b[^>]*\bid="' + re.escape(name) + r'"[^>]*>(.*?)</section>', page, re.S)
+        if part:
+            match = re.search(pattern.replace('KEY', re.escape(key)), part[1], re.S)
+            if match:
+                break
     require(match and hashlib.sha256(match[0].encode()).hexdigest() == spec['sha256'],
             'Recheck changed passage ' + key)
     return match[0]
@@ -44,15 +58,17 @@ def stage(record, page):
     if 'comparison' not in record:
         require('finding' not in record, 'Finding without comparison')
         return 'originals'
+    pilot = (record.get('concept') == 'anapanasati' and
+             'class="concept-article-page ana-editorial-pilot"' in page)
     comparison = block(page, 'comparative-studies', record['comparison'],
-                       r'<h3 id="KEY">[^<]+</h3>\s*<p>.*?</p>')
+                       r'<h3 id="KEY">[^<]+</h3>\s*<p>.*?</p>', pilot)
     require(all(f'href="{u}"' in comparison for u in [sources['pali'], *chinese]),
             'Missing source link')
     label = witness[0].upper() + 'Ā ' + witness[2:]
     require(re.search(re.escape(label)+r'\b(?!\.\d)', comparison), 'Wrong witness label')
     if 'finding' not in record:
         return 'comparison'
-    finding = block(page, 'research-findings', record['finding'], r'<p id="KEY">.*?</p>')
+    finding = block(page, 'research-findings', record['finding'], r'<p id="KEY">.*?</p>', pilot)
     require('href="#' + record['comparison']['id'] + '"' in finding, 'Missing comparison link')
     return 'finding'
 
@@ -100,3 +116,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+
