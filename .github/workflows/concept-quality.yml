@@ -17,6 +17,7 @@ on:
       - 'scripts/*parallel_gaps.py'
       - 'scripts/*research_status.py'
       - 'scripts/*research_overview.py'
+      - 'scripts/*concept_briefs.py'
       - 'scripts/*review_brief.py'
       - 'scripts/*concept_final_review.py'
       - 'scripts/concept-final-reviews.json'
@@ -169,6 +170,16 @@ jobs:
           name: all-registers
           path: all-registers.json
           if-no-files-found: warn
+      - name: Select cited and candidate Pāli segments
+        run: |
+          python3 -m unittest discover -s scripts -p test_concept_briefs.py
+          python3 scripts/concept_briefs.py corpus.sqlite
+      - uses: actions/upload-artifact@v4
+        with:
+          name: concept-passages
+          path: concept-passages.json
+          retention-days: 1
+          if-no-files-found: error
       - run: python3 scripts/check_concept_quotes.py corpus.sqlite
       - uses: actions/upload-artifact@v4
         if: always()
@@ -218,4 +229,14 @@ jobs:
             research-overview.json
             research-overview.csv
             research-overview.md
+          if-no-files-found: error
+      - uses: actions/download-artifact@v4
+        with:
+          name: concept-passages
+      - name: Assemble per-study research packets
+        run: python3 scripts/concept_briefs.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: concept-briefs
+          path: concept-briefs/
           if-no-files-found: error
