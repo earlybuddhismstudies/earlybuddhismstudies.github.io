@@ -105,3 +105,6 @@ function mount(){
 if(typeof document!=='undefined'){
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount,{once:true});else mount();
 }
+
+// Every published page already loads this shared entrypoint (coverage checked in CI).
+if(typeof document!=='undefined') import('/assets/back-to-top.mjs?v=1').catch(console.warn);
