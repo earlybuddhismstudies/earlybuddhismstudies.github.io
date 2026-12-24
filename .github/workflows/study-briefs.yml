@@ -1,0 +1,48 @@
+name: Textual and thematic research packets
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'texts/**'
+      - '*.html'
+      - '!project-guide.html'
+      - 'scripts/*study_briefs.py'
+      - 'scripts/concept_briefs.py'
+      - 'scripts/research_overview.py'
+      - 'scripts/check_research_status.py'
+      - 'scripts/check_concept_sources.py'
+      - 'scripts/check_concept_quality.py'
+      - 'scripts/check_concept_parallels.py'
+      - 'scripts/check_parallel_gaps.py'
+      - 'scripts/build-corpus-index.py'
+      - 'scripts/build-parallel-index.py'
+      - '.github/workflows/study-briefs.yml'
+permissions:
+  contents: read
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover -s scripts -p test_study_briefs.py
+      - name: Load pinned Pāli texts and parallel relationships
+        run: |
+          git init -q sc-data
+          git -C sc-data remote add origin https://github.com/suttacentral/sc-data.git
+          git -C sc-data fetch --depth 1 --filter=blob:none origin c36ef7d039acb7ec7b17ad0c0293b5a7755817c5
+          git -C sc-data sparse-checkout set relationship
+          git -C sc-data checkout -q --detach FETCH_HEAD
+          python3 scripts/build-parallel-index.py sc-data parallel-index.json
+          git init -q bilara
+          git -C bilara remote add origin https://github.com/suttacentral/bilara-data.git
+          git -C bilara fetch --depth 1 --filter=blob:none origin f77b67d6433076bbde3649d0a7c733ca8ed5b49c
+          git -C bilara sparse-checkout set root/pli/ms/sutta
+          git -C bilara checkout -q --detach FETCH_HEAD
+          python3 scripts/build-corpus-index.py bilara corpus.sqlite
+      - run: python3 scripts/study_briefs.py corpus.sqlite parallel-index.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: study-briefs
+          path: study-briefs/
+          if-no-files-found: error
