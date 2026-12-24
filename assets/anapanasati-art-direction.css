@@ -1,0 +1,184 @@
+/* Ānāpānasati art-direction trial. Load after the three existing pilot files.
+   This file changes editorial composition only; shared paper-to-ink rendering,
+   source-link conventions and the definition overview table remain untouched. */
+
+/* A slightly stronger chapter hierarchy gives the long article clear landmarks.
+   Keep the shared section hairlines; no extra ornaments or heading panels. */
+body.ana-editorial-pilot #ana-main-article > section > h2 {
+  font-family: var(--wl-face, var(--ebs-serif, Georgia, serif));
+  font-size: clamp(1.8rem, 2.3vw, 2.15rem);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -.018em;
+  color: #513d2e;
+  margin-bottom: 1.05rem;
+}
+
+/* Opening: the existing lead and sourced illustration share one reading view.
+   The lead precedes the figure in the DOM and remains first when stacked. */
+body.ana-editorial-pilot #ana-main-article .ana-opening {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.25rem, 2.2vw, 2rem);
+  align-items: center;
+  margin: .2rem 0 1.65rem;
+  min-width: 0;
+}
+body.ana-editorial-pilot #ana-main-article .ana-opening > .ana-chapter-lead {
+  font: normal 18px/1.65 Georgia, serif !important;
+  color: #533c25;
+  margin: 0 !important;
+  min-width: 0;
+}
+body.ana-editorial-pilot #ana-main-article .ana-opening > .ana-visual-illustration {
+  width: 100%;
+  max-width: 28rem;
+  margin: 0;
+  justify-self: center;
+}
+body.ana-editorial-pilot #ana-main-article .ana-opening > .ana-visual-illustration > img {
+  max-height: 320px;
+}
+
+/* Family numbers are editorial catalogue markers supplied on the existing
+   .ana-definition elements. No extra wrappers interrupt source-review blocks. */
+body.ana-editorial-pilot #ana-main-article .ana-catalogue-numbering {
+  display: block;
+  margin: -.65rem 0 1.5rem;
+  font: .81rem/1.5 var(--ebs-sans, system-ui, sans-serif);
+  color: var(--ebs-muted, #75634e);
+}
+body.ana-editorial-pilot #ana-main-article .ana-definition[data-family-number] {
+  --ana-family-inset: .18rem;
+  position: relative;
+  padding-inline-start: 3.05rem;
+}
+body.ana-editorial-pilot #ana-main-article .ana-definition[data-family-number] + .ana-definition[data-family-number] {
+  --ana-family-inset: 1.2rem;
+}
+body.ana-editorial-pilot #ana-main-article .ana-definition[data-family-number]::before {
+  content: attr(data-family-number);
+  position: absolute;
+  inset-inline-start: 0;
+  top: var(--ana-family-inset);
+  width: 2.2rem;
+  color: #99784e;
+  font: 400 1.75rem/1.05 var(--wl-face, var(--ebs-serif, Georgia, serif));
+  font-variant-numeric: lining-nums tabular-nums;
+  letter-spacing: -.025em;
+}
+
+/* Reserve larger quotation type for a few short source passages. Attribution
+   and context keep their existing scale and the figure retains its single rule. */
+body.ana-editorial-pilot #ana-main-article .ana-featured-quote {
+  margin-block: 1.65rem 1.85rem;
+}
+body.ana-editorial-pilot #ana-main-article .ana-reading-quote.ana-featured-quote blockquote {
+  font: normal 19px/1.6 Georgia, serif !important;
+}
+
+/* The existing fulfilment heading and paragraph remain adjacent. A near-balanced
+   split keeps the four linked nodes readable in the actual ~667px article column;
+   a 2:1 split here would make the model much taller than its companion paragraph. */
+body.ana-editorial-pilot #ana-main-article .ana-fulfilment-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  column-gap: clamp(1.25rem, 2.2vw, 1.8rem);
+  row-gap: .85rem;
+  align-items: start;
+  min-width: 0;
+  margin-block: 1.25rem 1.6rem;
+}
+body.ana-editorial-pilot #ana-main-article .ana-fulfilment-pair > h3 {
+  grid-column: 1 / -1;
+  margin-bottom: 0;
+}
+body.ana-editorial-pilot #ana-main-article .ana-fulfilment-pair > p {
+  grid-column: 1;
+  grid-row: 2;
+  min-width: 0;
+  margin-bottom: 0;
+}
+body.ana-editorial-pilot #ana-main-article .ana-fulfilment-pair > .ana-path-diagram {
+  grid-column: 2;
+  grid-row: 2;
+  min-width: 0;
+  margin: 0;
+  padding-block: 0;
+}
+body.ana-editorial-pilot #ana-main-article .ana-fulfilment-pair > .ana-path-diagram ol {
+  grid-template-columns: minmax(0, 1fr);
+  gap: .75rem;
+}
+body.ana-editorial-pilot #ana-main-article .ana-fulfilment-pair .ana-path-diagram li {
+  justify-content: center;
+  min-height: 44px;
+  padding: .5rem .65rem;
+  font-size: .9rem;
+  line-height: 1.4;
+}
+body.ana-editorial-pilot #ana-main-article .ana-fulfilment-pair .ana-path-diagram li + li::before {
+  content: "↓";
+  inset-inline-start: calc(50% - .3rem);
+  top: -.94rem;
+  font-size: .95rem;
+  line-height: 1;
+  background: var(--ebs-paper, #fffdf8);
+}
+body.ana-editorial-pilot #ana-main-article .ana-fulfilment-pair > .ana-reading-quote {
+  grid-column: 1 / -1;
+}
+
+/* These are group numerals, not illustrative pictograms. They accompany the
+   existing four headings while the sixteen linked steps retain their numbering. */
+body.ana-editorial-pilot #ana-main-article .ts-training-group:has(> .ana-tetrad-number) {
+  display: grid;
+  grid-template-columns: 2.1rem minmax(0, 1fr);
+  column-gap: .55rem;
+  align-items: baseline;
+}
+body.ana-editorial-pilot #ana-main-article .ts-training-group > .ana-tetrad-number {
+  grid-column: 1;
+  grid-row: 1;
+  color: #99784e;
+  font: 400 1.5rem/1 var(--wl-face, var(--ebs-serif, Georgia, serif));
+  margin: 0 0 .75rem;
+}
+body.ana-editorial-pilot #ana-main-article .ts-training-group:has(> .ana-tetrad-number) > h3 {
+  grid-column: 2;
+  grid-row: 1;
+  margin: 0 0 .75rem;
+}
+body.ana-editorial-pilot #ana-main-article .ts-training-group:has(> .ana-tetrad-number) > ol {
+  grid-column: 1 / -1;
+}
+
+/* Respond to the available article width, including split desktop layouts.
+   The existing sections/subchapters establish these inline-size containers. */
+@container (max-width: 650px) {
+  body.ana-editorial-pilot #ana-main-article :is(.ana-opening, .ana-fulfilment-pair) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+  body.ana-editorial-pilot #ana-main-article .ana-opening > .ana-visual-illustration {
+    max-width: 25rem;
+  }
+  body.ana-editorial-pilot #ana-main-article .ana-fulfilment-pair > :is(p, .ana-path-diagram) {
+    grid-column: 1;
+    grid-row: auto;
+  }
+  body.ana-editorial-pilot #ana-main-article .ana-fulfilment-pair > .ana-path-diagram {
+    width: 100%;
+    max-width: 28rem;
+    justify-self: center;
+  }
+}
+@container (max-width: 430px) {
+  body.ana-editorial-pilot #ana-main-article .ana-definition[data-family-number] {
+    padding-inline-start: 2.2rem;
+  }
+  body.ana-editorial-pilot #ana-main-article .ana-definition[data-family-number]::before {
+    width: 1.65rem;
+    font-size: 1.4rem;
+  }
+}
