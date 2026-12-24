@@ -65,8 +65,14 @@ extant SHT V 1117 edition with its notes, SHT IX corrections, and photographs of
 1117 V/R. This is separate from the six initial reports and their publication.
 
 Keep the five textual items distinct from a count of independent traditions.
-The Tibetan reading uses the pinned digital Degé edition; blockprint and Peking
-collation are still outstanding. SHT V 1117 is a fragmentary Madhyamāgama discourse
+The initial Tibetan reading used the pinned digital Degé edition. Its subsequent
+printed-witness review is recorded in `research/rahula-tibetan-collation.json`
+and `/study/source-context-audit.html#rahula-tibetan-collation-dec24`. It checks
+all twelve LoC/Rockhill Degé images and all ten Peking/Otani episode images,
+plus the following Peking narrative boundary on 204b, retaining local unreadable wording in the latter. The two
+joy formulas and three positive mental conclusions are directly verified in both
+prints. Keep this targeted comparison distinct from a new diplomatic edition
+or a count of independent traditions. SHT V 1117 is a fragmentary Madhyamāgama discourse
 parallel, and its full joy expression is a proposed editorial restoration from
 Pāli. MĀ 14's Taishō wording and CBETA's modern corrections must remain distinct.
 The expanded discussion is in `content/recognition-and-joy.html`, with coverage

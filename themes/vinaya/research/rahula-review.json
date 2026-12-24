@@ -60,15 +60,33 @@
       "path": "text/006_འདུལ་བ།_ཆ.txt",
       "blob_sha": "ceff1cb03cfd36e4c4b8ec83f864b602e6b533a2",
       "reading_scope": "D 3, ’dul ba, cha 215a.5–220b.5 and transition at 220b.5–6.",
-      "status": "complete-digital-primary-episode-read",
+      "status": "complete-digital-episode-read-and-followup-printed-witness-check",
       "positive_refrain": [
         "cha 218a.3–4",
         "cha 219a.3"
       ],
       "mental_scope": "cha 219a.3–220a.3; past/future/present formations, abandon/develop instructions, no repeated joy/mindfulness refrain.",
       "limits": [
-        "No independent blockprint collation.",
-        "Q 1032, je 199b–204a identified through Anālayo, not directly read."
+        "Targeted comparison across the episode, not a new diplomatic edition.",
+        "Local unreadable Peking wording remains unresolved; its two joy formulas and three positive mental conclusions are legible.",
+        "Agreement between two Tibetan prints does not establish independent translations or historical priority."
+      ],
+      "initial_review_status": "complete-digital-primary-episode-read",
+      "followup": "/study/source-context-audit.html#rahula-tibetan-collation-dec24",
+      "printed_witnesses": [
+        {
+          "catalogue_id": "D 3",
+          "image_instance": "W4CZ5369",
+          "scope": "cha 215a.5–220b.5",
+          "status": "full-episode-image-read-with-targeted-collation"
+        },
+        {
+          "catalogue_id": "Q 1032",
+          "image_instance": "W3CN1094",
+          "scope": "je 199b–204a",
+          "boundary_scope": "je 204a.8–204b.1; beginning of the following Śrāvastī/Jetavana narrative checked.",
+          "status": "full-interval-image-inspection-with-local-legibility-gaps"
+        }
       ]
     },
     {
@@ -110,7 +128,9 @@
   },
   "secondary_identification": "Anālayo, A Comparative Study of the Majjhima-nikāya, vol. 1, p. 341 nn. 3, 5; pp. 345–346.",
   "outstanding": [
-    "Independent Tibetan blockprint and Peking collation.",
+    "Local unreadable wording in the Peking/Otani images and a full diplomatic variant inventory.",
     "Transmission relationships and chronological priority remain unresolved."
-  ]
+  ],
+  "followup_context_record": "/study/source-context-audit.html#rahula-tibetan-collation-dec24",
+  "followup_source_record": "/themes/vinaya/research/rahula-tibetan-collation.json"
 }
