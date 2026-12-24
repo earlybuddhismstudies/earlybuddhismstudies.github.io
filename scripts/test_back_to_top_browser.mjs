@@ -62,7 +62,7 @@ try{
     let s;
     try{
       await call('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile,screenWidth:width,screenHeight:height});
-      await call('Emulation.setTouchEmulationEnabled',{enabled:mobile,maxTouchPoints:mobile?1:0});
+      await call('Emulation.setTouchEmulationEnabled',mobile?{enabled:true,maxTouchPoints:1}:{enabled:false});
       await call('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});
       await call('Page.navigate',{url:base+path});
       const target=new URL(base+path);
