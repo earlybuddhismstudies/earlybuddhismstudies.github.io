@@ -1,0 +1,117 @@
+/* Ānāpānasati reading-first pilot; deliberately excludes other concept pages. */
+.ana-editorial-pilot .ana-main-article,
+.ana-editorial-pilot .ana-documentation {
+  min-width: 0;
+  max-width: 100%;
+}
+.ana-editorial-pilot .ana-main-article > section {
+  margin: 3.2rem 0 0;
+  scroll-margin-top: 1.5rem;
+}
+.ana-editorial-pilot .ana-main-article > section:first-child {
+  margin-top: 1.35rem;
+}
+.ana-editorial-pilot .ana-main-article > section > h2,
+.ana-editorial-pilot .ana-documentation > h2 {
+  font: normal clamp(1.7rem, 2.4vw, 2.1rem)/1.22 var(--serif);
+  color: #513d2e;
+  letter-spacing: -.025em;
+  padding-bottom: .6rem;
+  margin: 0 0 1.2rem;
+  border-bottom: 1px solid var(--ebs-line, #e6dac8);
+}
+.ana-editorial-pilot .ana-main-article > section > h3 {
+  color: #66472f;
+  font: 600 clamp(1.12rem, 1.6vw, 1.38rem)/1.38 var(--serif);
+  margin: 2rem 0 .65rem;
+  scroll-margin-top: 1.5rem;
+}
+.ana-editorial-pilot .ana-main-article > section > p {
+  line-height: 1.78;
+  margin: 0 0 1.05rem;
+}
+.ana-editorial-pilot #definitions > p > strong:first-child {
+  display: block;
+  font-size: 1.04em;
+  color: #624630;
+  margin-bottom: .22rem;
+}
+.ana-editorial-pilot #definitions .ts-source-label {
+  display: block;
+  font-size: .79em;
+  line-height: 1.55;
+  color: #655344;
+  margin: .55rem 0 1.45rem;
+}
+.ana-editorial-pilot #definitions .ts-source-label a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+.ana-editorial-pilot .ana-main-article .ana-table-scroll,
+.ana-editorial-pilot .ana-documentation .ana-table-scroll {
+  overflow-x: auto;
+  max-width: 100%;
+  margin: 1.25rem 0 1.75rem;
+}
+.ana-editorial-pilot .ana-table-scroll > table { width: 100%; margin: 0; }
+.ana-editorial-pilot .ana-documentation {
+  margin-top: 3.6rem;
+}
+.ana-editorial-pilot .ana-documentation > p {
+  color: #655344;
+  font-size: .94em;
+  line-height: 1.66;
+}
+.ana-editorial-pilot .ana-documentation > .ana-appendix {
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  border-bottom: 1px solid var(--ebs-line, #e6dac8);
+  background: transparent;
+  padding: 0;
+}
+.ana-editorial-pilot .ana-appendix > summary {
+  position: relative;
+  padding: .95rem 1.75rem .95rem .15rem;
+  list-style: none;
+  cursor: pointer;
+  display: block;
+}
+.ana-editorial-pilot .ana-appendix > summary::-webkit-details-marker { display:none; }
+.ana-editorial-pilot .ana-appendix > summary::after {
+  content: '+';
+  position: absolute;
+  right: .3rem;
+  top: 1rem;
+  font: 500 1.22rem/1.1 var(--sans);
+  color: #85512c;
+}
+.ana-editorial-pilot .ana-appendix[open] > summary::after { content: '−'; }
+.ana-editorial-pilot .ana-appendix-title {
+  color: #704323;
+  font: 600 1.07rem/1.45 var(--sans);
+  display: block;
+}
+.ana-editorial-pilot .ana-appendix-description {
+  display: block;
+  margin: .23rem 0 0;
+  color: #655344;
+  font: 400 .86rem/1.5 var(--sans);
+}
+.ana-editorial-pilot .ana-appendix > summary:hover { background: var(--ebs-soft, #faf4e9); }
+.ana-editorial-pilot .ana-appendix > section { margin: 1.6rem 0 2.4rem; }
+.ana-editorial-pilot .ana-appendix > section > table { max-width:100%; }
+.ana-editorial-pilot :is(.sidebar,.mobile-toc) .toc a[aria-current="location"] {
+  font-weight: 650;
+  color: #85512c;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.ana-editorial-pilot .sidebar .toc li { margin-bottom: .65rem; }
+.ana-editorial-pilot .sidebar { max-height: calc(100dvh - 45px); overflow-y: auto; scrollbar-width: thin; }
+@media (max-width: 760px) {
+  .ana-editorial-pilot .ana-main-article > section {margin-top: 2.65rem;}
+  .ana-editorial-pilot .ana-main-article > section > p {line-height: 1.72;}
+  .ana-editorial-pilot .mobile-toc .toc li {margin-bottom: .5rem;}
+}

@@ -12,6 +12,13 @@ ROOT = Path(__file__).resolve().parents[1]
 SECTIONS = ('overview', 'lexical analysis', 'unique formulations',
             'complete occurrence register', 'comparative studies',
             'research findings', 'research coverage', 'related concepts')
+# Daniel-approved pilot: synthesis is no longer hidden in a single disclosure.
+# All original research sections remain present, but narrative sections precede
+# individually expandable source registers; all other pages retain the standard.
+ANAPANASATI_EDITORIAL_ORDER = (
+    'overview', 'research findings', 'related concepts', 'lexical analysis',
+    'unique formulations', 'complete occurrence register', 'comparative studies',
+    'research coverage')
 PILOTS = {'study/sanna/index.html', 'study/anapanasati/index.html'}
 PARTIAL = re.compile(r'\b(candidate[s]?|preliminary|initial|partial|pending|unreviewed|incomplete|unverified|provisional|not exhaustive|not complete|ongoing|outstanding)\b', re.I)
 
@@ -20,6 +27,7 @@ class Page(HTMLParser):
     def __init__(self, html):
         super().__init__()
         self.ids = Counter()
+        self.concealed_ids, self.disclosures = set(), []
         self.links, self.headings, self.scripts = [], [], []
         self.content = {s: [] for s in SECTIONS}
         self.active = self.heading = None
@@ -36,8 +44,12 @@ class Page(HTMLParser):
                 self.scripts.append(a.get('src') or '')
         if self.hidden:
             return
+        if tag == 'details':
+            self.disclosures.append('open' not in a)
         if a.get('id'):
             self.ids[a['id']] += 1
+            if any(self.disclosures):
+                self.concealed_ids.add(a['id'])
         if tag == 'section':
             self.depth += 1
             self.sections.append([a.get('id', ''), False])
@@ -52,6 +64,8 @@ class Page(HTMLParser):
             return
         if self.hidden:
             return
+        if tag == 'details' and self.disclosures:
+            self.disclosures.pop()
         if tag == 'h2' and self.heading is not None:
             title = ' '.join(''.join(self.heading).lower().split())
             self.heading = None
@@ -103,8 +117,23 @@ def inspect(path, page):
             errors.append('heading count %d - %s' % (page.headings.count(title), title))
         elif not ''.join(page.content[title]).strip():
             errors.append('empty section - ' + title)
-    if set(page.headings) == set(SECTIONS) and tuple(page.headings) != SECTIONS:
+    expected_order = (ANAPANASATI_EDITORIAL_ORDER
+                      if path == 'study/anapanasati/index.html' else SECTIONS)
+    if set(page.headings) == set(SECTIONS) and tuple(page.headings) != expected_order:
         errors.append('section order or repetition')
+    if path == 'study/anapanasati/index.html':
+        # The pilot must not quietly revert to hiding the narrative.
+        narrative = ('reader-overview', 'definitions', 'reader-training', 'preparation',
+                     'reader-research', 'breathing-and-jhana', 'liberation',
+                     'textual-traditions', 'research-findings', 'reader-related',
+                     'original-study')
+        for ident in narrative:
+            if ident not in page.ids or ident in page.concealed_ids:
+                errors.append('missing or concealed narrative chapter - ' + ident)
+        for ident in ('definition-catalogue', 'lexical-analysis', 'unique-formulations',
+                      'occurrence-register', 'comparative-studies', 'research-coverage'):
+            if ident not in page.concealed_ids:
+                errors.append('missing or uncollapsed research document - ' + ident)
     errors.extend('duplicate ID - ' + i for i, n in page.ids.items() if n > 1)
     sources = set()
     for section, href in page.links:

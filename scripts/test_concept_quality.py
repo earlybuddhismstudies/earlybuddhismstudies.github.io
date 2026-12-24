@@ -40,6 +40,13 @@ class Quality(unittest.TestCase):
         page = Page('<section id="research-findings"><h2>Research findings</h2><h2>Related concepts</h2></section>')
         self.assertEqual(page.headings, ['research findings'])
 
+    def test_nested_disclosure_visibility(self):
+        page = Page('<details><summary>Sources</summary><details open>'
+                    '<p id="hidden">Source</p></details></details>'
+                    '<details open><p id="shown">Visible</p></details>'
+                    '<p id="main">Main text</p>')
+        self.assertEqual(page.concealed_ids, {'hidden'})
+
     def test_static_link(self):
         page = Page('<a href="#missing">Missing</a><p id="here"><a href="#here">OK</a></p>')
         errors = inspect('concepts.html', page)['errors']
