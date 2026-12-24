@@ -75,7 +75,28 @@ function revealLayout(styles,conceptReady){
   new Promise(resolve=>setTimeout(resolve,3000))
  ]).then(()=>requestAnimationFrame(()=>{root.dataset.ebsLayoutReady='1'}));
 }
+// Use the same lotus icon when adding any EBS reading page to a home screen.
+function setSiteIconMetadata(){
+ const head=document.head;
+ for(const [rel,href,attrs] of [
+  ['apple-touch-icon','/assets/app-icons/lotus-180.png',{sizes:'180x180'}],
+  ['icon','/assets/app-icons/lotus-192.png',{type:'image/png',sizes:'192x192'}],
+  ['manifest','/manifest.webmanifest',{}]
+ ]){
+  let link=head.querySelector('link[rel="'+rel+'"]');
+  if(!link){link=document.createElement('link');link.rel=rel;}
+  if(link.getAttribute('href')!==href)link.setAttribute('href',href);
+  for(const [name,value] of Object.entries(attrs))link.setAttribute(name,value);
+  if(!link.isConnected)head.append(link);
+ }
+ for(const name of ['apple-mobile-web-app-title','application-name']){
+  let meta=head.querySelector('meta[name="'+name+'"]');
+  if(!meta){meta=document.createElement('meta');meta.name=name;head.append(meta);}
+  meta.content='EBS';
+ }
+}
 function mount(){
+ setSiteIconMetadata();
  const body=document.body,header=body.querySelector(':scope > header');
  if(!header){document.documentElement.dataset.ebsLayoutReady='1';return}
  if(body.classList.contains('ps-shell'))return;
