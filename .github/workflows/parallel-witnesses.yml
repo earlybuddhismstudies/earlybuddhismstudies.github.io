@@ -8,6 +8,8 @@ on:
       - 'scripts/build-parallel-index.py'
       - 'scripts/nikaya_witnesses.py'
       - 'scripts/test_nikaya_witnesses.py'
+      - 'scripts/sanskrit_review.py'
+      - 'scripts/test_sanskrit_review.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -27,8 +29,8 @@ jobs:
           }
           inventory sc-data c36ef7d039acb7ec7b17ad0c0293b5a7755817c5
           inventory bilara-data 8105c9fa86e604e7aa7399fc3b2453faceac9686
-          git -C sc-data sparse-checkout set --no-cone /relationship/new_parallels.json /html_text/san/sutta/sf/ /html_text/xct/sutta/up.html /html_text/xct/sutta/d/ /html_text/en/xct/sutta/up/up4.081.html /html_text/en/xct/sutta/up/up6.005.html
-          git -C bilara-data sparse-checkout set --no-cone /root/san/sutta/sf/ /root/pli/ms/sutta/mn/mn15_root-pli-ms.json /root/pli/ms/sutta/mn/mn35_root-pli-ms.json
+          git -C sc-data sparse-checkout set --no-cone /structure/tree/sutta/sht-tree.json /relationship/new_parallels.json /html_text/san/sutta/sf/ /html_text/xct/sutta/up.html /html_text/xct/sutta/d/ /html_text/en/xct/sutta/up/up4.081.html /html_text/en/xct/sutta/up/up6.005.html
+          git -C bilara-data sparse-checkout set --no-cone /root/misc/site/name/sutta/sf-name_root-misc-site.json /root/misc/site/name/sutta/sht-name_root-misc-site.json /root/san/sutta/sf/ /root/pli/ms/sutta/mn/mn15_root-pli-ms.json /root/pli/ms/sutta/mn/mn35_root-pli-ms.json
           for repo in sc-data bilara-data; do
             git -C "$repo" checkout -q --detach FETCH_HEAD
           done
@@ -50,4 +52,13 @@ jobs:
         with:
           name: nikaya-witnesses
           path: nikaya-witnesses.json
+          if-no-files-found: error
+      - name: Review conflicting Sanskrit identifiers and locate SHT volumes
+        run: |
+          python3 -m unittest discover -s scripts -p test_sanskrit_review.py
+          python3 scripts/sanskrit_review.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sanskrit-review
+          path: sanskrit-review.json
           if-no-files-found: error
