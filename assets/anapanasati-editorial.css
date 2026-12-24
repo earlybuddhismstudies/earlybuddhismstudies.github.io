@@ -1,17 +1,25 @@
-/* Ānāpānasati reading-first pilot; deliberately excludes other concept pages. */
+/* Ānāpānasati reader: shared Textual Studies composition, scoped pilot only. */
 .ana-editorial-pilot .ana-main-article,
 .ana-editorial-pilot .ana-documentation {
   min-width: 0;
   max-width: 100%;
 }
-.ana-editorial-pilot .ana-main-article > section {
-  margin: 3.2rem 0 0;
-  scroll-margin-top: 1.5rem;
+body.ana-editorial-pilot .ana-main-article {
+  font: 17px/1.75 Georgia, serif;
 }
-.ana-editorial-pilot .ana-main-article > section:first-child {
-  margin-top: 1.35rem;
+body.ana-editorial-pilot .ana-main-article > section {
+  margin: 0;
+  scroll-margin-top: 85px;
+  container-type: inline-size;
 }
-.ana-editorial-pilot .ana-main-article > section > h2,
+body.ana-editorial-pilot .ana-main-article > section > h2 {
+  color: #513d2e;
+  letter-spacing: -.015em;
+  margin: 0 0 .95rem;
+  padding: 0;
+  border: 0;
+  scroll-margin-top: 85px;
+}
 .ana-editorial-pilot .ana-documentation > h2 {
   font: normal clamp(1.7rem, 2.4vw, 2.1rem)/1.22 var(--serif);
   color: #513d2e;
@@ -19,16 +27,6 @@
   padding-bottom: .6rem;
   margin: 0 0 1.2rem;
   border-bottom: 1px solid var(--ebs-line, #e6dac8);
-}
-.ana-editorial-pilot .ana-main-article > section > h3 {
-  color: #66472f;
-  font: 600 clamp(1.12rem, 1.6vw, 1.38rem)/1.38 var(--serif);
-  margin: 2rem 0 .65rem;
-  scroll-margin-top: 1.5rem;
-}
-.ana-editorial-pilot .ana-main-article > section > p {
-  line-height: 1.78;
-  margin: 0 0 1.05rem;
 }
 .ana-editorial-pilot #definitions > p > strong:first-child {
   display: block;
@@ -111,51 +109,45 @@
 .ana-editorial-pilot .sidebar .toc li { margin-bottom: .65rem; }
 .ana-editorial-pilot .sidebar { max-height: calc(100dvh - 45px); overflow-y: auto; scrollbar-width: thin; }
 @media (max-width: 760px) {
-  .ana-editorial-pilot .ana-main-article > section {margin-top: 2.65rem;}
-  .ana-editorial-pilot .ana-main-article > section > p {line-height: 1.72;}
   .ana-editorial-pilot .mobile-toc .toc li {margin-bottom: .5rem;}
 }
 
-/* Pilot 2 — a book-like reading hierarchy. The scholarly archive is unchanged. */
-body.ana-editorial-pilot .ana-main-article > section {
-  margin-top: 4.1rem;
-}
-body.ana-editorial-pilot .ana-main-article > section:first-child {margin-top: 1.35rem}
-body.ana-editorial-pilot .ana-main-article > section > h2 {
-  margin-bottom: 1.5rem;
-  padding-bottom: .7rem;
-}
+/* Topic hierarchy follows the shared study-topic rhythm. */
 body.ana-editorial-pilot .ana-main-article .ana-subchapter {
   min-width: 0;
-  margin: 2.45rem 0 0;
+  margin: 1.8rem 0 0;
+  container-type: inline-size;
 }
 body.ana-editorial-pilot .ana-main-article .ana-subchapter > h3 {
-  font-size: clamp(1.43rem, 2.1vw, 1.7rem) !important;
-  font-weight: 500 !important;
-  line-height: 1.25;
+  font: 400 1.32rem/1.3 var(--wl-face, var(--ebs-serif, Georgia, serif)) !important;
   color: #73502d;
-  border-bottom: 1px solid var(--ebs-line,#e6dac8);
-  padding: 0 0 .45rem;
-  margin: 0 0 1.03rem;
-  scroll-margin-top: 1.4rem;
+  border: 0;
+  padding: 0;
+  margin: 0 0 .65rem;
+  scroll-margin-top: 85px;
 }
 body.ana-editorial-pilot .ana-main-article .ana-subtopic {
-  margin: 1.35rem 0 1.8rem;
+  margin: 1.1rem 0 1.35rem;
   min-width: 0;
+  container-type: inline-size;
 }
-body.ana-editorial-pilot .ana-main-article .ana-subtopic > h3,
+/* These original h3 elements have logical level 4, assigned by the reader script. */
+body.ana-editorial-pilot .ana-main-article .ana-subchapter .ana-subtopic > h3,
 body.ana-editorial-pilot .ana-main-article .ana-definition > h4 {
-  font: 600 1.07rem/1.45 Georgia,serif !important;
+  font: 600 17px/1.42 Georgia, serif !important;
   letter-spacing: 0;
   color: #563d2a;
-  margin: 0 0 .52rem;
-  scroll-margin-top: 1.4rem;
-  -webkit-text-stroke: 0;
+  margin: 0 0 .5rem;
+  scroll-margin-top: 85px;
+  -webkit-text-stroke: 0 !important;
 }
-body.ana-editorial-pilot .ana-main-article :is(.ana-subchapter, .ana-subtopic, .ana-definition) > p,
-body.ana-editorial-pilot .ana-main-article > section > p {
-  line-height: 1.76;
-  margin: 0 0 1.02rem;
+body.ana-editorial-pilot .ana-main-article :is(.ana-subchapter,.ana-subtopic,.ana-definition,.ebs-model-prose) > p:not([class],[lang]),
+body.ana-editorial-pilot .ana-main-article > section > p:not([class],[lang]) {
+  font: 17px/1.75 Georgia, serif;
+  margin: 0 0 1rem;
+}
+body.ana-editorial-pilot .ana-main-article :is(.ana-subchapter,.ana-subtopic,.ana-definition) > :is(ul,ol) > li {
+  font: 17px/1.7 Georgia, serif;
 }
 body.ana-editorial-pilot .ana-main-article .ana-definition {
   padding: .18rem 0 .95rem;
@@ -169,18 +161,9 @@ body.ana-editorial-pilot .ana-definition .ts-source-label {
   margin: .55rem 0 .15rem;
   font: .81rem/1.6 var(--sans);
 }
+/* ts-note provides the common open annotation surface. */
 body.ana-editorial-pilot .ana-main-article .ana-reading-note {
-  margin: 1.5rem 0 1.8rem;
-  padding: .85rem 1rem .85rem 1.15rem;
-  border: 0;
-  border-left: 2px solid #b5986c;
-  border-radius: 0;
-  background: linear-gradient(90deg, #f3eadc, transparent 98%);
-  box-shadow: none;
-}
-body.ana-editorial-pilot .ana-main-article .ana-note-limit {
-  border-left-color: #9c8068;
-  background: linear-gradient(90deg,#f3eee6,transparent 98%);
+  margin: 1.2rem 0 1.5rem;
 }
 body.ana-editorial-pilot .ana-main-article .ana-reading-note > .ana-note-label {
   font: 650 .77rem/1.45 var(--sans);
@@ -190,8 +173,7 @@ body.ana-editorial-pilot .ana-main-article .ana-reading-note > .ana-note-label {
 }
 body.ana-editorial-pilot .ana-main-article .ana-reading-note > p:last-child {
   margin: 0;
-  line-height: 1.65;
-  font-size: .96em;
+  font: 17px/1.65 Georgia, serif;
 }
 body.ana-editorial-pilot .ana-main-article .ana-findings-list {
   list-style: none;
@@ -205,7 +187,7 @@ body.ana-editorial-pilot .ana-main-article .ana-findings-list > li {
 }
 body.ana-editorial-pilot .ana-main-article .ana-findings-list > li:first-child {padding-top:0}
 body.ana-editorial-pilot .ana-main-article .ana-findings-list > li:last-child {border-bottom:0}
-body.ana-editorial-pilot .ana-main-article .ana-findings-list p {margin:0;line-height:1.72}
+body.ana-editorial-pilot .ana-main-article .ana-findings-list > li p {margin:0;font:17px/1.72 Georgia,serif}
 body.ana-editorial-pilot .ana-main-article .ana-findings-list :is(b,strong):first-child {
   display:block;
   color:#563d2a;
@@ -220,11 +202,9 @@ body.ana-editorial-pilot .ana-main-article .ana-related-reading > p {
   font: .85rem/1.65 var(--sans);
   color: #655344;
 }
+/* The fulfilment model uses the shared open ebs-model surface. */
 body.ana-editorial-pilot .ana-main-article .ana-path-diagram {
-  margin: 1.65rem 0 2rem;
-  border-left: 1px solid #c6ad8c;
-  padding: .9rem 1rem;
-  background: linear-gradient(90deg,#f6eee2,transparent);
+  margin: 1.4rem 0 1.8rem;
 }
 body.ana-editorial-pilot .ana-path-diagram figcaption {
   font: 600 .95rem/1.45 var(--sans);
@@ -259,12 +239,16 @@ body.ana-editorial-pilot .ana-path-diagram ol > li + li::before {
   font-weight: 400;
 }
 body.ana-editorial-pilot .ana-path-diagram ol a {
-  display:block;
-  width:100%;
-  color:inherit;
-  text-decoration: none;
+  display: block;
+  width: 100%;
+  color: inherit;
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
+  text-decoration-color: var(--ebs-link-dots, #a17a46);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
 }
-body.ana-editorial-pilot .ana-path-diagram ol a:hover {text-decoration:underline}
+body.ana-editorial-pilot .ana-path-diagram ol a:hover {color:var(--ebs-ochre)}
 body.ana-editorial-pilot .ana-path-diagram .ana-figure-sources {
   font: .76rem/1.45 var(--sans);
   margin: .75rem 0 0;
@@ -298,22 +282,4 @@ body.ana-editorial-pilot .toc .ana-chapter-item > a[aria-current="location"] {
   body.ana-editorial-pilot .ana-path-diagram ol > li {justify-content:center;min-height:44px}
   body.ana-editorial-pilot .ana-path-diagram ol > li + li::before{content:"↓";top:-.72rem;left:calc(50% - .3rem);background:var(--ebs-paper,#fffdf8)}
 }
-@media(max-width:760px){
-  body.ana-editorial-pilot .ana-main-article > section {margin-top: 3.2rem}
-  body.ana-editorial-pilot .ana-main-article .ana-subchapter {margin-top:2rem}
-  body.ana-editorial-pilot .ana-main-article .ana-subchapter > h3 {font-size:1.47rem!important}
-  body.ana-editorial-pilot .ana-main-article .ana-reading-note {padding:.78rem .75rem .8rem .85rem}
-}
 
-/* The shared White Lotus typography is injected later. Keep the pilot's
-   question headings visibly stronger than the surrounding reading prose. */
-body.ana-editorial-pilot.ps-shell.wl-site .wrap main .ana-main-article .ana-subtopic > h3 {
-  font-family: Georgia,serif !important;
-  font-size: 19px !important;
-  font-weight: 600 !important;
-  line-height: 1.42 !important;
-  -webkit-text-stroke: 0 !important;
-}
-body.ana-editorial-pilot .ana-main-article .ana-definition > h4 {
-  font-size: 18px !important;
-}

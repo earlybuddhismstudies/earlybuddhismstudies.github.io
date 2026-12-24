@@ -22,11 +22,15 @@ body.ana-editorial-pilot .ana-main-article .ana-visual-figure a {
   text-underline-offset: .15em;
   text-decoration-thickness: 1px;
 }
+body.ana-editorial-pilot .ana-main-article .ana-visual-illustration {
+  width: min(100%, 30rem);
+  margin-inline: auto;
+}
 body.ana-editorial-pilot .ana-main-article .ana-visual-illustration > img {
   display: block;
   width: 100%;
   height: auto;
-  max-height: 480px;
+  max-height: 360px;
   object-fit: contain;
   border: none;
   border-radius: 0;
@@ -45,7 +49,7 @@ body.ana-editorial-pilot .ana-main-article .ana-visual-table table {
   min-width: 0 !important;
   table-layout: fixed;
   border-collapse: collapse;
-  border: 1px solid #e1d3bd;
+  border: 0;
   margin: 0;
   font: .94rem/1.5 var(--sans, system-ui);
   text-align: left;
@@ -59,7 +63,6 @@ body.ana-editorial-pilot .ana-main-article .ana-visual-table caption {
 }
 body.ana-editorial-pilot .ana-main-article .ana-visual-table thead th {
   color: #503a24;
-  background: #e9dcc6;
   font-weight: 650;
   width: 53%;
 }
@@ -68,7 +71,10 @@ body.ana-editorial-pilot .ana-main-article .ana-visual-table :is(th,td) {
   text-align: left;
   vertical-align: top;
   min-width: 0;
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
+  word-break: normal;
+  hyphens: none;
+  -webkit-hyphens: none;
   padding: .6rem .75rem;
   border: 0;
   border-bottom: 1px solid #e6dac8;
@@ -82,9 +88,7 @@ body.ana-editorial-pilot .ana-main-article .ana-visual-table tbody td {
   background: transparent;
   color: #3e3125;
 }
-body.ana-editorial-pilot .ana-main-article .ana-visual-table tbody tr:not(.ana-visual-group):nth-child(odd) { background: #faf6ed; }
 body.ana-editorial-pilot .ana-main-article .ana-visual-table .ana-visual-group th {
-  background: #f0e5d3;
   color: #64492e;
   font-size: .88rem;
   font-weight: 700;
@@ -136,7 +140,7 @@ body.ana-editorial-pilot .ana-main-article .ana-visual-sequence ol {
   display: grid;
   gap: .95rem;
 }
-body.ana-editorial-pilot .ana-main-article .ana-visual-sequence li {
+body.ana-editorial-pilot .ana-main-article .ana-visual-paths .ana-visual-sequence li {
   list-style: none;
   position: relative;
   min-height: 3.15rem;
@@ -145,15 +149,16 @@ body.ana-editorial-pilot .ana-main-article .ana-visual-sequence li {
   padding: .5rem .65rem;
   text-align: center;
   margin: 0;
-  background: #faf6ed;
-  border: 1px solid #e2d4bf;
-  border-radius: 5px;
-  font: .89rem/1.35 var(--sans, system-ui);
+  background: none;
+  border: 0;
+  border-block: 1px solid var(--ebs-editorial-rule, #e2d6c4);
+  border-radius: 0;
+  font: .94rem/1.45 var(--sans, system-ui);
   color: #3d3125;
 }
 body.ana-editorial-pilot .ana-main-article .ana-visual-sequence li:first-child {min-height: 4.9rem;}
-body.ana-editorial-pilot .ana-main-article .ana-visual-sequence li.ana-seq-common {
-  background: #eee0c4;
+body.ana-editorial-pilot .ana-main-article .ana-visual-paths .ana-visual-sequence li.ana-seq-common {
+  background: #f5eddf;
   border-color: #c9b18a;
 }
 body.ana-editorial-pilot .ana-main-article .ana-visual-sequence li:not(:last-child)::after {
@@ -172,7 +177,7 @@ body.ana-editorial-pilot .ana-main-article .ana-visual-key {
 }
 body.ana-editorial-pilot .ana-main-article .ana-visual-key span {
   display: inline-block;
-  background: #eee0c4;
+  background: #f5eddf;
   border: 1px solid #c9b18a;
   border-radius: 2px;
   width: .9em;
@@ -187,7 +192,7 @@ body.ana-editorial-pilot .ana-main-article .ana-definition h4[id] { scroll-margi
   body.ana-editorial-pilot .ana-main-article .ana-visual-table .ana-visual-group th {padding: .5rem .48rem;}
   body.ana-editorial-pilot .ana-main-article .ana-visual-path-grid {gap: .55rem;}
   body.ana-editorial-pilot .ana-main-article .ana-visual-sequence h4 {font-size: .87rem !important;}
-  body.ana-editorial-pilot .ana-main-article .ana-visual-sequence li {font-size: .78rem; min-height: 3.3rem; padding: .45rem .33rem;}
+  body.ana-editorial-pilot .ana-main-article .ana-visual-paths .ana-visual-sequence li {font-size: .87rem; min-height: 3.3rem; padding: .45rem .33rem;}
   body.ana-editorial-pilot .ana-main-article .ana-visual-sequence li:first-child {min-height: 5.3rem;}
 }
 
@@ -195,6 +200,37 @@ body.ana-editorial-pilot .ana-main-article .ana-visual-figure figcaption a {
   text-decoration-style: solid;
   text-decoration-color: currentColor;
 }
+/* The shared split handles the composition; its available reading width
+   determines when text and illustration return to one column. */
+body.ana-editorial-pilot .ana-main-article .ana-illustrated-pair {
+  margin: 1.15rem 0 1.5rem;
+  align-items: start;
+}
+body.ana-editorial-pilot .ana-main-article .ana-illustrated-pair > .ana-visual-figure {
+  width: 100%;
+  max-width: 30rem;
+  margin: 0;
+  justify-self: center;
+}
+body.ana-editorial-pilot .ana-main-article .ana-illustrated-pair > .ebs-model-prose {
+  min-width: 0;
+}
+body.ana-editorial-pilot .ana-main-article .ana-illustrated-pair > .ebs-model-prose > p:last-child {
+  margin-bottom: 0;
+}
+@container (max-width: 650px) {
+  body.ana-editorial-pilot .ana-main-article .ana-illustrated-pair {
+    grid-template-columns: minmax(0,1fr);
+    gap: 1rem;
+  }
+  body.ana-editorial-pilot .ana-main-article .ana-illustrated-pair > .ana-visual-figure {
+    max-width: 26rem;
+  }
+  body.ana-editorial-pilot .ana-main-article .ana-illustrated-pair .ana-visual-illustration > img {
+    max-height: 300px;
+  }
+}
+
 /* Open catalogue overview; retain the semantic table and every source row. */
 body.ana-editorial-pilot .ana-main-article .ana-visual-table.ana-definition-map table {
   font: .96rem/1.5 var(--sans, system-ui);
@@ -265,3 +301,4 @@ body.ana-editorial-pilot .ana-main-article .ana-visual-table.ana-definition-map 
     padding-left: .85rem !important;
   }
 }
+
