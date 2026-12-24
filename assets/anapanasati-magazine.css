@@ -48,7 +48,6 @@ body.ana-editorial-pilot:has(#ana-main-article.ana-magazine) .ana-magazine-masth
    measure. Language passages, source captions and tables keep their own styles. */
 body.ana-editorial-pilot #ana-main-article.ana-magazine {
   font: 18px/1.75 Georgia, serif;
-  counter-reset: ana-chapter;
 }
 body.ana-editorial-pilot #ana-main-article.ana-magazine > section > p:not([class], [lang]),
 body.ana-editorial-pilot #ana-main-article.ana-magazine :is(.ana-subchapter, .ana-subtopic, .ana-definition, .ebs-model-prose) > p:not([class], [lang]),
@@ -64,7 +63,18 @@ body.ana-editorial-pilot #ana-main-article.ana-magazine > section:first-child {
 }
 
 /* Folios identify the article's ten editorial chapters, not canonical stages.
+   Section containers isolate CSS counters, so folios use inherited properties.
    Keep the required research headings intact; numbering is presentation only. */
+#ana-main-article.ana-magazine > section:nth-of-type(1) { --ana-chapter-folio: "01"; }
+#ana-main-article.ana-magazine > section:nth-of-type(2) { --ana-chapter-folio: "02"; }
+#ana-main-article.ana-magazine > section:nth-of-type(3) { --ana-chapter-folio: "03"; }
+#ana-main-article.ana-magazine > section:nth-of-type(4) { --ana-chapter-folio: "04"; }
+#ana-main-article.ana-magazine > section:nth-of-type(5) { --ana-chapter-folio: "05"; }
+#ana-main-article.ana-magazine > section:nth-of-type(6) { --ana-chapter-folio: "06"; }
+#ana-main-article.ana-magazine > section:nth-of-type(7) { --ana-chapter-folio: "07"; }
+#ana-main-article.ana-magazine > section:nth-of-type(8) { --ana-chapter-folio: "08"; }
+#ana-main-article.ana-magazine > section:nth-of-type(9) { --ana-chapter-folio: "09"; }
+#ana-main-article.ana-magazine > section:nth-of-type(10) { --ana-chapter-folio: "10"; }
 body.ana-editorial-pilot #ana-main-article.ana-magazine > section > h2 {
   font: 400 clamp(2rem, 3.8vw, 3.15rem)/1.08 var(--wl-face, Georgia, serif) !important;
   letter-spacing: -.02em;
@@ -74,8 +84,7 @@ body.ana-editorial-pilot #ana-main-article.ana-magazine > section > h2 {
   margin: 0 0 1.25rem;
 }
 body.ana-editorial-pilot #ana-main-article.ana-magazine > section > h2::before {
-  counter-increment: ana-chapter;
-  content: counter(ana-chapter, decimal-leading-zero);
+  content: var(--ana-chapter-folio);
   display: block;
   font: 500 .75rem/1.4 var(--ebs-sans, system-ui, sans-serif);
   color: #99784e;
