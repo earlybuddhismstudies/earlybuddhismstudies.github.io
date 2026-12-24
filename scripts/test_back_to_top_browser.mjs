@@ -45,7 +45,7 @@ try{
     return {path:location.pathname, hash:location.hash, ready:document.readyState, y:scrollY, max:document.scrollingElement?.scrollHeight-innerHeight,
       vw:innerWidth,vh:innerHeight,mobile:matchMedia('(max-width:600px)').matches, bodyVisible:getComputedStyle(document.body).visibility==='visible',
       found:!!b, feedbackReady:!!f&&getComputedStyle(f).position==='fixed',count:document.querySelectorAll('#ebs-back-to-top').length,
-      hidden:b?.hidden, position:b&&getComputedStyle(b).position, rect:r?.toJSON(),feedbackTop:q?.top,hit:!!hit&&b.contains(hit),active:document.activeElement?.id};
+      hidden:b?.hidden, position:b&&getComputedStyle(b).position, rect:r?.toJSON(),feedbackTop:q?.top,feedbackLeft:q?.left,railLeft:document.querySelector('body > .wl-rail, .wrap .evidence-rail')?.getBoundingClientRect().left,rootWidth:document.documentElement.clientWidth,hit:!!hit&&b.contains(hit),active:document.activeElement?.id};
   })()`);
   const cases=[
     ['Home','/',390,844,true],
@@ -54,7 +54,10 @@ try{
     ['Thematic study','/from-the-gross-to-the-subtle.html',390,844,true],
     ['Language study','/pali/study/#course',320,640,true],
     ['Project guide','/project-guide.html',390,844,true],
-    ['Desktop Textual study','/texts/dn4.html',1280,720,false]
+    ['Desktop Textual study','/texts/dn4.html',1280,720,false],
+    ['Desktop Concept study','/study/anapanasati/index.html',1440,900,false],
+    ['Desktop Project guide','/project-guide.html',1920,900,false],
+    ['Desktop Language study','/pali/study/#course',1280,720,false]
   ];
   let failures=0;
   let scrollTests=0;
@@ -107,7 +110,16 @@ try{
       assert.equal(s.position,'fixed',name+' position');
       const r=s.rect;assert.ok(r.width>=44&&r.height>=44,name+' tap-target size');
       assert.ok(r.left>=0&&r.right<=s.vw+1&&r.top>=0&&r.bottom<=s.vh+1,name+' outside viewport');
-      assert.ok(r.bottom<=s.feedbackTop,name+' overlaps Feedback');assert.ok(s.hit,name+' occluded');
+      if(mobile){
+        assert.ok(r.bottom<=s.feedbackTop,name+' overlaps Feedback');
+      }else{
+        assert.ok(r.right<=s.feedbackLeft,name+' overlaps Feedback');
+        assert.ok(Math.abs((s.vh-r.bottom)-16)<=3,name+' desktop bottom inset');
+        if(s.railLeft>0){
+          assert.ok(Math.abs(s.railLeft-r.right-16)<=3,name+' not aligned to central column, gap '+(s.railLeft-r.right));
+        }
+      }
+      assert.ok(s.hit,name+' occluded');
       const x=r.x+r.width/2,y=r.y+r.height/2;
       if(mobile){
         await call('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x,y}]});
@@ -119,7 +131,7 @@ try{
       await waitFor(async()=>{s=await state();return s.y<1&&s.hidden},name+' returned to top after tap/click');
       assert.equal(await evaluate('location.href'),url,name+' changed path or hash');
       scrollTests++;
-      console.log(name+' '+width+'px PASS: shown, unobstructed, '+Math.round(r.width)+'x'+Math.round(r.height)+', restored top and hidden');
+      console.log(name+' '+width+'px PASS: shown, unobstructed, '+Math.round(r.width)+'x'+Math.round(r.height)+', restored top and hidden'+(mobile?'':'; desktop column alignment checked'));
     }catch(error){failures++;console.error(name+' '+width+'px FAIL: '+error.message+' | '+JSON.stringify(s))}
   }
   assert.ok(scrollTests>=5,'Not enough long-page scroll tests');
