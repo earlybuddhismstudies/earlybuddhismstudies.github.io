@@ -91,8 +91,8 @@ def coverage(page, profiles):
     missing = sorted(page.keys() - profiles.keys())
     if not profiles or profiles.keys() - page.keys():
         raise ValueError('Missing thesis')
-    if any(key.startswith('JH-') for key in missing):
-        raise ValueError('Missing jhāna profile')
+    if any(key.startswith(('JH-', 'RV-')) for key in missing):
+        raise ValueError('Missing jhāna or right-view profile')
     refs = [ref for p in profiles.values() for e in p['evidence'] for ref in e['segments']]
     return dict(pending=missing, checks=len(refs), distinct_segments=len(set(refs)),
                 statuses=Counter(p['status'] for p in profiles.values()))

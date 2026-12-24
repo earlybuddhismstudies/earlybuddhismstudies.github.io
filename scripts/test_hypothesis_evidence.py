@@ -49,3 +49,7 @@ class Tests(unittest.TestCase):
         report = coverage({'A':1,'B':1,'C':1},{'A':self.record,'B':self.record})
         self.assertEqual(report['pending'], ['C'])
         self.assertEqual((report['checks'],report['distinct_segments']), (4,2))
+
+    def test_missing_right_view(self):
+        with self.assertRaises(ValueError):
+            coverage({'RV-06':1,'A':1},{'A':self.record})
