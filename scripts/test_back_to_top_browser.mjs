@@ -70,6 +70,33 @@ try{
       assert.equal(s.vw,width,name+' viewport');assert.equal(s.mobile,mobile,name+' mobile media query');
       // Let dynamic article layout finish before establishing the start position.
       await sleep(350);
+      // The title is shared by the desktop sidebar and the responsive study menu.
+      await waitFor(()=>evaluate("!!document.querySelector('#ps-nav [role=group][aria-label=\\\"Early Buddhism Studies\\\"] .ps-label')"),name+' renamed study group');
+      const heading=await evaluate(`document.querySelector('#ps-nav [role=group][aria-label="Early Buddhism Studies"] .ps-label').textContent.trim()`);
+      assert.equal(heading,'Early Buddhism Studies',name+' study-group label');
+      if(mobile){
+        const openRect=await evaluate(`document.querySelector('header button[aria-label="Study menu"]').getBoundingClientRect().toJSON()`);
+        assert.ok(openRect.width>0&&openRect.height>0,name+' mobile menu trigger');
+        const touch=async r=>{
+          await call('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x:r.x+r.width/2,y:r.y+r.height/2}]});
+          await call('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
+        };
+        await touch(openRect);
+        await waitFor(()=>evaluate(`document.body.dataset.panel==='menu' && getComputedStyle(document.getElementById('ps-nav')).display!=='none'`),name+' mobile menu opened');
+        await evaluate("document.getElementById('ps-nav').scrollTop=0");
+        await waitFor(()=>evaluate(`(()=>{
+          const label=document.querySelector('#ps-nav [role=group][aria-label="Early Buddhism Studies"] .ps-label');
+          const r=label.getBoundingClientRect();
+          return r.width>0&&r.height>0&&r.y>=0&&r.y+r.height<=innerHeight+1&&label.contains(document.elementFromPoint(r.x+r.width/2,r.y+r.height/2));
+        })()`),name+' renamed heading visible in mobile menu');
+        const closeRect=await evaluate(`document.querySelector('#ps-nav button[aria-label="Close menu"]').getBoundingClientRect().toJSON()`);
+        await touch(closeRect);
+        await waitFor(()=>evaluate("document.body.dataset.panel!=='menu'"),name+' mobile menu closed');
+        console.log(name+' '+width+'px PASS: Early Buddhism Studies visible after opening mobile menu');
+      }else{
+        assert.ok(await evaluate(`document.querySelector('#ps-nav [role=group][aria-label="Early Buddhism Studies"] .ps-label').getBoundingClientRect().height>0`),name+' desktop study group visible');
+        console.log(name+' '+width+'px PASS: Early Buddhism Studies visible in desktop menu');
+      }
       await evaluate("window.scrollTo({top:0,behavior:'instant'})");
       await waitFor(async()=>{s=await state();return s.y<1&&s.hidden},name+' initially hidden');
       assert.equal(s.count,1,name+' duplicate');
