@@ -120,10 +120,10 @@ try{
               return r.left>=-1&&r.right<=innerWidth+1&&f.scrollWidth<=f.clientWidth+2;
             }),
             diagramColumns:document.querySelectorAll('.ana-visual-sequence').length,
-            stepLinks:document.querySelectorAll('.ana-visual-table a[lang="pi"]').length};
+            stepLinks:document.querySelectorAll('tr[id^="ana-step-"] a[lang="pi"]').length};
         })()`);
-        assert.equal(visual.figures,7,name+' seven new reading aids');
-        assert.equal(visual.tables,3,name+' three new evidence tables');
+        assert.equal(visual.figures,8,name+' eight visual reading aids');
+        assert.equal(visual.tables,4,name+' four evidence and glossary tables');
         assert.equal(visual.images.length,3,name+' three illustrations');
         assert.ok(visual.images.every(([w,h])=>w===1536&&h===1024),name+' images decoded');
         assert.equal(visual.definitionLinks,17,name+' definition map entries');
@@ -131,7 +131,35 @@ try{
         assert.equal(visual.stepLinks,16,name+' source-linked Pāli steps');
         assert.equal(visual.diagramColumns,2,name+' both distinct development sequences');
         console.log(name+' '+width+'px PASS: all illustrations decoded, source links correct, reading aids fit viewport');
+        const pedagogy=await evaluate(`(()=>{
+          const leads=[...document.querySelectorAll('.ana-chapter-lead')];
+          const quotes=[...document.querySelectorAll('.ana-reading-quote')];
+          const map=[...document.querySelectorAll('.ana-step-map-link')];
+          const discussions=[...document.querySelectorAll('.ana-step-discussion')];
+          const glossary=[...document.querySelectorAll('.ana-glossary tbody tr')];
+          return {leads:leads.length,quotes:quotes.length,
+            quoteSources:quotes.every(q=>q.querySelector('blockquote')&&q.querySelector('figcaption a[href]')),
+            allFit:[...leads,...quotes].every(f=>{let r=f.getBoundingClientRect();return r.left>=-1&&r.right<=innerWidth+1&&f.scrollWidth<=f.clientWidth+2}),
+            map:map.length,discussions:discussions.length,
+            localLinks:[...map,...discussions].every(a=>document.querySelector(a.hash)),
+            faq:document.querySelectorAll('.ana-practice-questions h4').length,glossary:glossary.length};
+        })()`);
+        assert.equal(pedagogy.leads,10,name+' ten chapter leads');
+        assert.equal(pedagogy.quotes,9,name+' nine reviewed quotations');
+        assert.ok(pedagogy.quoteSources&&pedagogy.allFit,name+' quotations have references and fit viewport');
+        assert.equal(pedagogy.map,16,name+' interactive steps');
+        assert.equal(pedagogy.discussions,16,name+' step discussion links');
+        assert.ok(pedagogy.localLinks,name+' all step links resolve');
+        assert.equal(pedagogy.faq,4,name+' four text-based practice questions');
+        assert.equal(pedagogy.glossary,12,name+' glossary terms');
         const readingUrl=await evaluate('location.href');
+        await evaluate("document.querySelector('.ana-step-map-link[href=\"#ana-step-10\"]').click()");
+        await waitFor(()=>evaluate(`location.hash==='#ana-step-10'&&document.getElementById('ana-step-10').getBoundingClientRect().top>=0&&document.getElementById('ana-step-10').getBoundingClientRect().top<innerHeight`),name+' interactive step jumps to its source row');
+        await evaluate("document.querySelector('#ana-step-10 .ana-step-discussion').click()");
+        await waitFor(()=>evaluate(`location.hash==='#gladness-example'&&document.getElementById('gladness-example').getBoundingClientRect().top<innerHeight`),name+' step discussion opens matching analysis');
+        await evaluate(`history.replaceState(null,'',${JSON.stringify(readingUrl)})`);
+        console.log(name+' '+width+'px PASS: chapter leads, reviewed quotations, glossary and clickable source-to-discussion steps');
+
         await evaluate("document.getElementById('ana-mind-body').scrollIntoView({block:'start',behavior:'instant'})");
         await waitFor(()=>evaluate(`(()=>{
           const nav=[...document.querySelectorAll('nav[aria-label="Article contents"]')];

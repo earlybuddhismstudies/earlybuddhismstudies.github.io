@@ -1,0 +1,130 @@
+/* Reading-first trial: only loaded on the Ānāpānasati concept study. */
+body.ana-editorial-pilot .ana-main-article .ana-chapter-lead {
+  font: normal clamp(1.05rem,1.35vw,1.18rem)/1.7 Georgia,serif !important;
+  color: #533c25;
+  margin: 0 0 1.3rem !important;
+  padding: .12rem 0 .1rem;
+}
+body.ana-editorial-pilot .ana-main-article .ana-chapter-lead a,
+body.ana-editorial-pilot .ana-reading-quote figcaption a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .15em;
+}
+body.ana-editorial-pilot .ana-main-article .ana-reading-quote {
+  border: 0;
+  border-left: 3px solid #bf9b65;
+  border-radius: 0;
+  background: #f7efe0;
+  margin: 1.35rem 0 1.9rem;
+  padding: .95rem 1.25rem 1rem;
+  max-width: 100%;
+  min-width: 0;
+  color: #443426;
+}
+body.ana-editorial-pilot .ana-reading-quote .ana-quote-kicker {
+  color: #765531;
+  font: 650 .77rem/1.45 system-ui,sans-serif;
+  letter-spacing: .035em;
+  margin-bottom: .6rem;
+}
+body.ana-editorial-pilot .ana-reading-quote .ana-quote-context {
+  color: #634f3b;
+  font: .9rem/1.55 system-ui,sans-serif;
+  margin: 0 0 .6rem !important;
+}
+body.ana-editorial-pilot .ana-reading-quote blockquote {
+  font: normal 1.08rem/1.65 Georgia,serif !important;
+  color: #45301f;
+  border: 0;
+  background: none;
+  padding: 0;
+  margin: 0;
+}
+body.ana-editorial-pilot .ana-reading-quote blockquote p {
+  font: inherit !important;
+  color: inherit;
+  margin: 0 !important;
+}
+body.ana-editorial-pilot .ana-reading-quote figcaption {
+  font: .78rem/1.55 system-ui,sans-serif;
+  color: #66503a;
+  margin: .65rem 0 0;
+  padding: 0;
+  text-align: left;
+}
+body.ana-editorial-pilot .ana-main-article .ana-note-finding {
+  background: #eef0e5;
+  border-left-color: #83916a;
+}
+body.ana-editorial-pilot .ana-main-article .ana-note-limit {
+  background: #f5ede6;
+  border-left-color: #b4937e;
+}
+body.ana-editorial-pilot .ana-main-article .ana-note-finding .ana-note-label {
+  color: #4c5d3b;
+}
+body.ana-editorial-pilot .ana-main-article .ana-note-limit .ana-note-label {
+  color: #75513f;
+}
+body.ana-editorial-pilot .ana-main-article .ana-step-map-link {
+  display: inline-block;
+  max-width: 100%;
+  text-decoration: underline !important;
+  text-decoration-thickness: 1px !important;
+  text-underline-offset: .18em;
+  color: #75502b;
+}
+body.ana-editorial-pilot .ana-main-article .ana-step-map-link:focus-visible,
+body.ana-editorial-pilot .ana-main-article .ana-step-discussion:focus-visible {
+  outline: 2px solid #997742;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+body.ana-editorial-pilot .ana-main-article .ana-step-guide {
+  font: .85rem/1.55 system-ui,sans-serif;
+  color: #655742;
+  margin: .65rem 0 1rem;
+}
+body.ana-editorial-pilot .ana-main-article .ana-step-discussion {
+  display: block;
+  font-size: .79rem;
+  color: #765735;
+  line-height: 1.45;
+  margin-top: .25rem;
+}
+body.ana-editorial-pilot .ana-main-article tr[id^="ana-step-"] {
+  scroll-margin-top: 6rem;
+}
+body.ana-editorial-pilot .ana-main-article tr[id^="ana-step-"]:target {
+  background: #efe0bb !important;
+  outline: 2px solid #c39b57;
+  outline-offset: -2px;
+}
+body.ana-editorial-pilot .ana-main-article .ana-practice-questions h4 {
+  font: 600 1.08rem/1.45 Georgia,serif !important;
+  color: #563d2a;
+  margin: 1.15rem 0 .35rem;
+}
+body.ana-editorial-pilot .ana-main-article .ana-practice-questions > p {
+  margin-bottom: 1.4rem;
+}
+body.ana-editorial-pilot .ana-main-article .ana-glossary thead th:first-child {
+  width: 30%;
+}
+body.ana-editorial-pilot .ana-main-article .ana-glossary thead th + th {
+  width: 70%;
+}
+body.ana-editorial-pilot .ana-main-article .ana-glossary-source {
+  display: block;
+  font-size: .79rem;
+  color: #69543c;
+  line-height: 1.45;
+  margin-top: .22rem;
+}
+@media (max-width: 490px) {
+  body.ana-editorial-pilot .ana-main-article .ana-reading-quote {padding: .8rem .85rem;}
+  body.ana-editorial-pilot .ana-main-article .ana-reading-quote blockquote {font-size: 1.03rem !important;}
+  body.ana-editorial-pilot .ana-main-article .ana-glossary thead th:first-child {width: 34%;}
+  body.ana-editorial-pilot .ana-main-article .ana-glossary thead th + th {width: 66%;}
+}
