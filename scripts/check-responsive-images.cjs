@@ -20,6 +20,7 @@ async function local(route){
 // Look up expected subjects independently of the client-side illustration map.
 // A generic fallback can load successfully while still being the wrong picture.
 function expectedArt(file) {
+ if (/^themes\/vinaya\/[^/]+\.html$/.test(file)) return 'themes/vinaya-ethical-purification';
  const study = file.match(/^study\/([^/]+)\/index\.html$/);
  const discourse = file.match(/^texts\/([a-z]+\d[\d.-]*)\.html$/);
  if (study && directory.includes('href="/'+file+'"')) return 'concepts/'+study[1];

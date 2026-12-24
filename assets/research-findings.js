@@ -12,9 +12,9 @@ input.addEventListener('input',filter);select.addEventListener('change',filter);
 document.getElementById('research-clear').addEventListener('click',()=>{input.value='';select.value='';filter();input.focus()});
 document.getElementById('research-expand').addEventListener('click',()=>{items.filter(x=>!x.hidden).forEach(x=>x.open=true)});
 document.getElementById('research-collapse').addEventListener('click',()=>{items.filter(x=>!x.hidden).forEach(x=>x.open=false)});
-function reveal(){let id;try{id=decodeURIComponent(location.hash.slice(1))}catch{return}const item=document.getElementById(id);if(!item?.classList.contains('thesis'))return;if(item.hidden){input.value='';select.value='';filter()}item.open=true;const hash=location.hash;
+function reveal(){let id;try{id=decodeURIComponent(location.hash.slice(1))}catch{return}const target=document.getElementById(id),item=target?.closest('.thesis');if(!item)return;if(item.hidden){input.value='';select.value='';filter()}item.open=true;const hash=location.hash;
   const align=()=>{if(hash===location.hash && item.open && !item.hidden)
-    item.scrollIntoView({block:'start',behavior:'instant'})};
+    target.scrollIntoView({block:'start',behavior:'instant'})};
   requestAnimationFrame(align);
   if(document.readyState!=='complete'){
     const stop=new AbortController();

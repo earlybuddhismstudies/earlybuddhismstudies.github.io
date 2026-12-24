@@ -7,11 +7,12 @@ export const siteSections=[
  ['Project',['/project-guide.html','Project Guide','pages'],['/about.html','About EBS']]
 ];
 export function siteCurrent(p){
+ if(p.startsWith('/themes/vinaya/'))return '/thematic-studies.html';
  if(p.startsWith('/similes/'))return '/similes.html';
  if(p.startsWith('/pali/')||p.startsWith('/dhammapada'))return '/pali/';
  if(p.startsWith('/study/')||p==='/concepts-archive.html')return '/concepts.html';
  if(p.startsWith('/texts/') && p!=='/texts/dhamma-path.html')return '/texts/sutta-studies.html';
- if(/^\/(ethical-purification-to-jhana|hearing-dhamma-stream-entry|from-the-gross-to-the-subtle|buddha|people|world-|rejected-|women-|lay-|faq)/.test(p))return '/thematic-studies.html';
+ if(/^\/(vinaya-ethical-purification|from-the-gross-to-the-subtle|ethical-purification-to-jhana|hearing-dhamma-stream-entry|buddha|people|world-|rejected-|women-|lay-|faq)/.test(p))return '/thematic-studies.html';
  return p;
 }
 function make(tag,cls,txt){
@@ -209,6 +210,7 @@ function homeQuote(){
 // Individual Sutta Studies. Other text pages retain the grove.
 const themeArt = new Map([
  ['/from-the-gross-to-the-subtle.html', 'A gold washer carefully separates stones and finer sediment from gold in a shallow pan beside a stream; inspired by AN 3.101'],
+ ['/vinaya-ethical-purification.html', 'Two monks sit respectfully in conversation, symbolizing acknowledgment of a fault and guidance in continued training'],
  ['/hearing-dhamma-stream-entry.html', 'An illustration inspired by MN 56: Upāli sits respectfully before the Buddha, listening to the Dhamma'],
  ['/ethical-purification-to-jhana.html', 'A meditating monk and an opening lotus symbolize joy as ill will subsides'],
  ['/lay-teachings.html', 'Two lay practitioners offer food together'],
@@ -272,12 +274,13 @@ export function decorate(path,language){
  if(language)body.classList.add('wl-hub');
  const rail=make('aside','wl-rail');rail.setAttribute('aria-label','Study resources');rail.setAttribute('data-no-pali-lookup','');
  const id=path.match(/^\/texts\/([a-z0-9._-]+)\.html$/)?.[1];
- const thematic=themeArt.has(path);
+ const themePath=body.dataset.themeStudy||path;
+ const thematic=themeArt.has(themePath);
  const hero=thematic ? document.querySelector('main .ts-hero,main .faq-hero,.world-shell .world-hero')
    : suttaArt.has(id)&&document.querySelector('main .ts-hero');
  if(hero){
-  const illustration=artwork(thematic?'themes/'+path.slice(1,-5):'suttas/'+id);
-  illustration.alt=thematic?themeArt.get(path):suttaArt.get(id);
+  const illustration=artwork(thematic?'themes/'+themePath.slice(1,-5):'suttas/'+id);
+  illustration.alt=thematic?themeArt.get(themePath):suttaArt.get(id);
   illustration.width=540;
   illustration.height=360;
   illustration.style.maskImage='none';
