@@ -27,6 +27,16 @@ function artwork(name){
 function group(parent,title,...items){
  const section=make('div','wl-group');section.append(make('div','ps-label',title),...items);parent.append(section);
 }
+// Study contents use the same open-by-default disclosure as concept articles.
+function studyContents(parent,expandable,...items){
+ if(!expandable){group(parent,'On this page',...items);return}
+ const section=make('details','wl-group wl-details wl-study-contents');
+ section.open=true;
+ const links=make('div','wl-contents-links');
+ links.setAttribute('role','navigation');links.setAttribute('aria-label','Study contents');
+ links.append(...items);
+ section.append(make('summary','ps-label','On this page'),links);parent.append(section);
+}
 function disclosure(parent,item,title,openByDefault=false){
  if(!item)return;
  const d=make('details','wl-details');d.open=openByDefault;d.append(make('summary','',title),item);parent.append(d)
@@ -308,8 +318,9 @@ export function decorate(path,language){
    if(links.size===5)break;
   }
   if(links.size)group(rail,'Source texts',...links.values());
+  const expandableContents=section==='/texts/sutta-studies.html'||section==='/thematic-studies.html'||thematic||body.classList.contains('sutta-study-page');
   const nav=document.querySelector('main .ts-reading-nav');
-  if(nav&&nav.querySelector('a'))group(rail,'On this page',...Array.from(nav.querySelectorAll('a'),a=>a.cloneNode(true)));
+  if(nav&&nav.querySelector('a'))studyContents(rail,expandableContents,...Array.from(nav.querySelectorAll('a'),a=>a.cloneNode(true)));
   else if(!archive){
    const items=[];
    for(const h of document.querySelectorAll('main h2,.guide-shell h2,.text-shell h2,.world-shell h2,.home-shell h2')){
@@ -317,7 +328,7 @@ export function decorate(path,language){
     if(id&&h.textContent.trim()&&!items.some(a=>a.hash==='#'+id))items.push(link('#'+id,h.textContent.trim()));
     if(items.length===8)break;
    }
-   if(items.length)group(rail,'On this page',...items);
+   if(items.length)studyContents(rail,expandableContents,...items);
   }
   if(curated)rail.append(curated);
   if(!links.size&&!curated){
