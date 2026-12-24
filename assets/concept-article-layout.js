@@ -185,14 +185,14 @@ function enhance() {
   side.append(makeNav(toc));
   if (related.size) {
     const other=el('div','other');other.append(el('p','label','Related concepts'));
-    const rnav=el('nav','concept-nav');rnav.setAttribute('aria-label','Related Pāli concepts');
+    const rnav=el('nav','concept-nav');rnav.setAttribute('aria-label','Related concepts');
     for (const item of [...related.values()].slice(0,5)) {
       const a=link(item.href,null,'concept-link');a.append(el('span',null,item.label),arrow());rnav.append(a);
     }
     other.append(rnav);side.append(other);
   }
   const articleHeader=el('div','article-heading');
-  const crumb=el('p','crumb');crumb.append(link('/','Home'),document.createTextNode(' / '),link('/concepts.html','Pāli Concept Studies'),document.createTextNode(' / '+name));articleHeader.append(crumb,el('p','eyebrow','Pāli Concept Studies'));
+  const crumb=el('p','crumb');crumb.append(link('/','Home'),document.createTextNode(' / '),link('/concepts.html','Concept Studies'),document.createTextNode(' / '+name));articleHeader.append(crumb,el('p','eyebrow','Concept Studies'));
   // Move the real heading and descriptions (including markup) instead of synthesising new text.
   const descriptions=[...mast.querySelectorAll('.concept-description')];
   articleHeader.append(heading);
@@ -228,14 +228,14 @@ function enhance() {
     full.append(el('summary',null,'Full research materials — original studies, syntheses and register'),view);
     body.append(reading,full);
     const end=el('footer','article-end');
-    end.append(el('p',null,'Early Buddhism Studies · Pāli Concept Studies · This article summarizes the linked early textual research and remains open to revision.'),link('#top','Back to top ↑'),document.createTextNode(' · '),link('/concepts.html','Pāli Concept Studies'));
+    end.append(el('p',null,'Early Buddhism Studies · Concept Studies · This article summarizes the linked early textual research and remains open to revision.'),link('#top','Back to top ↑'),document.createTextNode(' · '),link('/concepts.html','Concept Studies'));
     body.append(end);
   } else body.append(view);
   old.remove();
   header.replaceChildren();
   const bar=el('div','bar');bar.append(link('/','Early Buddhism Studies','brand'));
   const nav=el('nav','headnav');nav.setAttribute('aria-label','Site navigation');
-  nav.append(link('/concepts.html','Pāli Concept Studies'),link('/research.html','Research Findings'));bar.append(nav);header.append(bar);
+  nav.append(link('/concepts.html','Concept Studies'),link('/research.html','Research Findings'));bar.append(nav);header.append(bar);
   const wrap=el('div','wrap');main.before(wrap);
   wrap.append(side,main);main.replaceChildren(articleHeader,rail,body);
   document.body.classList.add('concept-article-page');

@@ -12,7 +12,7 @@ const studyBranding = value => value
   .replace(/EARLY BUDDHISM WIKI\s*\/\s*EARLY BUDDHISM STUDIES/gi, 'EARLY BUDDHISM STUDIES')
   .replace(/EARLY BUDDHISM WIKI/g, 'EARLY BUDDHISM STUDIES')
   .replace(/Early Buddhism Wiki/g, 'Early Buddhism Studies')
-  .replace(/Pāli Wiki|Pāli Concepts(?! Studies)/gi, 'Pāli Concept Studies')
+  .replace(/Pāli Wiki|Pāli Concepts(?! Studies)/gi, 'Concept Studies')
   .replace(/Wiki home/gi, 'Home');
 document.title = studyBranding(document.title);
 for (const el of document.querySelectorAll('header, .brand, .side-link, .study-breadcrumb, .concept-eyebrow, footer, h1')) {
@@ -31,4 +31,4 @@ if(document.querySelector('.audio-pending[data-verse]'))import('./private-audio.
 if(document.querySelector('#passage .word,.word-disclosure'))import('./shared-vocabulary.js?v=2').then(m=>m.initSharedVocabulary(auth)).catch(console.warn);
 
 /* Mount the shared navigation once; safe when another page script also requests it. */
-import('/assets/site-navigation.js?v=lotus-ink2').catch(()=>{});
+import('/assets/site-navigation.js?v=section-names-1').catch(()=>{});

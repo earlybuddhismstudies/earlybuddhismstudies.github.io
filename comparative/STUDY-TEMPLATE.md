@@ -1,4 +1,4 @@
-# Comparative Buddhist Studies — study template
+# Comparative Studies — study template
 Approved 24 December 2026. A separate historical-comparative programme within EBS. Later sources may document their own historical traditions but are not evidence of early doctrinal meaning merely by virtue of their authority or antiquity.
 
 ## Reader article
@@ -21,4 +21,4 @@ For each stable comparison ID:
 - Related EBS studies, research findings affected, change log.
 
 ## Publication gates
-The introduction and methodology may be published as a clearly labelled research plan. Do not mark the study or any conclusion complete without contextual review of the early and later passages, independent review of relevant early parallels, documented limitations and a critical final review. Never use later authority to settle the early baseline. No entire school is classified as a single proposition. Keep the early-text-only Comparative Studies directory distinct. Cite all factual claims and maintain existing site navigation and research-feedback coverage.
+The introduction and methodology may be published as a clearly labelled research plan. Do not mark the study or any conclusion complete without contextual review of the early and later passages, independent review of relevant early parallels, documented limitations and a critical final review. Never use later authority to settle the early baseline. No entire school is classified as a single proposition. Keep the Early Text Comparisons directory distinct. Cite all factual claims and maintain existing site navigation and research-feedback coverage.

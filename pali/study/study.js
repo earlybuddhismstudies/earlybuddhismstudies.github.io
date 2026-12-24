@@ -2,7 +2,7 @@ import {observedForms,candidateRanks} from '/assets/pali-observed.js';
 import {nikayaForms,resolveRef,matchesRef,containsRef} from '/assets/nikaya-forms.js';
 import {occurrences} from '/assets/mn-forms.js';
 import {concordance} from '/assets/pali-concordance.js';
-import {action,icon,focusMode} from '/assets/pali-shell.js?v=lotus7';
+import {action,icon,focusMode} from '/assets/pali-shell.js?v=section-names-1';
 import {curriculum,suttaPaths,segments,guidedLines,grammarEligible,orderEligible,vocabularyEligible,sourceAbbreviated,label as grammarLabel} from './curriculum.js?v=resume-1';
 import {notes,translationHint,readingKey,readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=resume-1';
 import {record,historyFor,wordId,grammarId,stage,nextGap,setManualMastery,isManuallyMastered} from '/assets/pali-learning.js?v=course-controls-1';
@@ -1183,7 +1183,7 @@ try{
  document.addEventListener('click',e=>{if(active&&!rail.contains(e.target)&&!e.target.closest('.ps-word')&&e.target.isConnected&&(mini.matches||e.target.closest('.passage,.rendering')))closeAnalysis()});
 
  window.addEventListener('pageshow',e=>{if(e.persisted)start(uid)});
- import('/assets/study-account.js').then(()=>import('https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js')).then(m=>m.onAuthStateChanged(m.getAuth(),u=>{const key=u?'account-'+u.uid:'guest';if(uid!==key)start(key);
+ import('/assets/study-account.js?v=section-names-1').then(()=>import('https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js')).then(m=>m.onAuthStateChanged(m.getAuth(),u=>{const key=u?'account-'+u.uid:'guest';if(uid!==key)start(key);
  if(u)Promise.all([import('/assets/frequency-progress.js'),import('https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js')]).then(async ([bridge,f])=>{
  const result=await bridge.frequencyProfile(u.uid,()=>f.getDocFromServer(f.doc(f.getFirestore(),'users',u.uid,'study','pali-vocabulary')));
  if(uid===key&&result.profile&&!result.local){

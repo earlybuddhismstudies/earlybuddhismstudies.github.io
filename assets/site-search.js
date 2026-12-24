@@ -1,5 +1,5 @@
 (()=>{'use strict';
-const $=id=>document.getElementById(id), query=new URLSearchParams(location.search), q=(query.get('q')||'').trim().slice(0,150), types=['all','concepts','texts','language','themes'], type=types.includes(query.get('type'))?query.get('type'):'all';
+const $=id=>document.getElementById(id), query=new URLSearchParams(location.search), q=(query.get('q')||'').trim().slice(0,150), types=['all','concepts','texts','language','themes','comparative'], type=types.includes(query.get('type'))?query.get('type'):'all';
 $('site-query').value=q;$('site-type').value=type;if(!q)return;
 const normal=s=>String(s||'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^\p{L}\p{N}.–-]+/gu,' ').trim();
 const compact=s=>normal(s).replace(/\s+/g,'');
@@ -7,7 +7,7 @@ const text=n=>n?.textContent?.trim().replace(/\s+/g,' ')||'';
 const local=(href,base='/')=>{try{const u=new URL(href,new URL(base,location.origin));return u.origin===location.origin?u.pathname+u.search+u.hash:''}catch{return''}};
 const parse=async path=>{const r=await fetch(path);if(!r.ok)throw Error(path);return new DOMParser().parseFromString(await r.text(),'text/html')};
 const json=async path=>{const r=await fetch(path);if(!r.ok)throw Error(path);return r.json()};
-const groups={concepts:[],texts:[],language:[],themes:[]};const labels={concepts:'Pāli Concept Studies',texts:'Texts & cited sources',language:'Pāli Language Studies',themes:'Thematic Studies'};
+const groups={concepts:[],texts:[],themes:[],comparative:[],language:[]};const labels={concepts:'Concept Studies',texts:'Textual Studies & cited sources',language:'Pāli Language Studies',themes:'Thematic Studies',comparative:'Comparative Studies'};
 const errors=[];const safe=async(label,fn)=>{try{await fn()}catch(e){errors.push(label);console.warn('Search index unavailable:',label,e)}};
 function add(group,item){if(item.title&&item.href)groups[group].push(item)}
 function wanted(g){return type==='all'||type===g}
@@ -26,7 +26,7 @@ const jobs=[];
 if(wanted('concepts'))jobs.push(safe('concepts',async()=>{const d=await parse('/concepts.html');for(const a of d.querySelectorAll('.study-index-grid > a.study-card'))add('concepts',{title:text(a.querySelector('.study-card-title')),href:local(a.getAttribute('href')),description:text(a.querySelector('.study-card-meaning')),keywords:a.dataset.aliases+' '+a.dataset.themes,kind:'Concept article'})}));
 if(wanted('texts')){
 // Preserve hand-picked aliases while indexing every entry in the live directory.
-jobs.push(safe('Sutta Studies',async()=>{
+jobs.push(safe('Textual Studies',async()=>{
  const directory='/texts/sutta-studies.html';
  const d=await parse(directory);
  for(const a of d.querySelectorAll('a[data-discourse]')){
@@ -53,11 +53,15 @@ add('texts',{title:'MN 19 · Dvedhāvitakkasutta',ref:'mn19',href:'/texts/mn19.h
 add('texts',{title:'MN 135 · Cūḷakammavibhaṅgasutta',ref:'mn135',href:'/texts/mn135.html',description:'The shorter analysis of deeds: heirs of actions, seven contrasts of conduct, AN 5.57 and MĀ 170.',keywords:'karma kamma inheritance heir deeds conduct consequences Subha wisdom ethical inquiry',kind:'Discourse guide'});
 add('texts',{title:'AN 11.12 · Dutiyamahānāmasutta',ref:'an11.12',href:'/texts/an11.12.html',description:'Six recollections, ethical joy and collectedness in everyday life; comparison with SĀ 933.',keywords:'mahanama anussati recollection sila caga generosity confidence joy samadhi sa933',kind:'Discourse guide'});
 add('texts',{title:'AN 5.57 · Abhiṇhapaccavekkhitabbaṭhānasutta',ref:'an5.57',href:'/texts/an5.57.html',description:'Five frequent reflections, ethical conduct and the arising of the path.',keywords:'Upajjhaṭṭhāna five daily reflections ageing death actions kamma',kind:'Discourse guide'});
-for(const [title,href,description] of [['Sutta Studies','/texts/sutta-studies.html','Individual discourses, comparisons and source collections'],['Sutta Quotations','/quotations.html','Search passages on faith, refuge, joy and practice'],['Comparative Studies','/texts/comparative-studies.html','Early textual witnesses and existing comparative research'],['Sutta Connections','/texts/connections.html','Shared wording, related discourses and sources'],['Text Library','/texts/library.html','Original collections and local guides']])add('texts',{title,href,description,kind:'Text study directory'});
+for(const [title,href,description] of [['Textual Studies','/texts/sutta-studies.html','Individual discourses, comparisons and source collections'],['Sutta Quotations','/quotations.html','Search passages on faith, refuge, joy and practice'],['Early Text Comparisons','/texts/comparative-studies.html','Early textual witnesses and existing comparative research'],['Sutta Connections','/texts/connections.html','Shared wording, related discourses and sources'],['Text Library','/texts/library.html','Original collections and local guides']])add('texts',{title,href,description,kind:'Text study directory'});
 for(const path of ['/texts/dn.html','/texts/mn.html'])jobs.push(safe(path.includes('dn')?'Dīgha Nikāya':'Majjhima Nikāya',async()=>{const d=await parse(path);for(const a of d.querySelectorAll('article.sutta[id]'))add('texts',{title:referenceLabel(a.id)+' · '+text(a.querySelector('h3')),ref:a.id,href:path+'#'+encodeURIComponent(a.id),description:text(a.querySelector('.subtitle')),kind:'Discourse guide'})}));
 jobs.push(safe('cited sources',async()=>{for(const row of await json('/assets/search-references.json?v=5')){if(!/^https:\/\/(suttacentral\.net\/|canon\.pragmaticdharma\.org\/t\/)/.test(row.url))continue;add('texts',{title:referenceLabel(row.id),ref:row.id,href:row.url,external:true,description:'Early textual source linked in EBS research.',related:row.pages,kind:'Cited primary source'})}}));
 }
 if(wanted('themes'))jobs.push(safe('thematic studies',async()=>{const d=await parse('/thematic-studies.html');for(const a of d.querySelectorAll('.theme-entry,.atlas-links a'))add('themes',{title:text(a.querySelector('h3'))||text(a).replace(/\s*→$/,''),href:local(a.getAttribute('href')),description:text(a.querySelector('p')),kind:a.classList.contains('theme-entry')?'Thematic study':'Textual atlas'});add('themes',{title:'The Buddha’s World',href:'/buddhas-world.html',description:'People, places, beings, cosmology, society and religious traditions.',kind:'Textual atlas'});add('themes',{title:'Research Findings',href:'/research.html',description:'Working hypotheses, textual evidence and open questions.',kind:'Research register'})}));
+if(wanted('comparative')){
+add('comparative',{title:'Comparative Studies',href:'/comparative-buddhist-studies.html',description:'Historical comparisons between early and later Buddhist traditions.',kind:'Study directory'});
+jobs.push(safe('comparative studies',async()=>{const d=await parse('/comparative-buddhist-studies.html');for(const a of d.querySelectorAll('a[href^="/comparative/"][href$=".html"]'))add('comparative',{title:text(a.querySelector('h2,h3'))||text(a).replace(/\s*→$/,''),href:local(a.getAttribute('href')),kind:'Comparative study'})}));
+}
 if(wanted('language')){
 add('language',{title:'Pericopes & Formulas',href:'/pali/pericopes/',description:'Recurring passages in Pāli and English',kind:'Study directory'});
 

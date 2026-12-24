@@ -49,12 +49,12 @@ try{
   })()`);
   const cases=[
     ['Home','/',390,844,true],
-    ['Sutta study','/texts/dn4.html',320,640,true],
+    ['Textual study','/texts/dn4.html',320,640,true],
     ['Concept study','/study/anapanasati/index.html',390,844,true],
     ['Thematic study','/from-the-gross-to-the-subtle.html',390,844,true],
     ['Language study','/pali/study/#course',320,640,true],
     ['Project guide','/project-guide.html',390,844,true],
-    ['Desktop Sutta study','/texts/dn4.html',1280,720,false]
+    ['Desktop Textual study','/texts/dn4.html',1280,720,false]
   ];
   let failures=0;
   let scrollTests=0;

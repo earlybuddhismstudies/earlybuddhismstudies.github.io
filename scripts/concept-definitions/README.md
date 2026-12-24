@@ -1,4 +1,4 @@
-# Pāli Concept Studies: definition standard
+# Concept Studies: definition standard
 
 For every new or migrated concept, publish the English reader's **Overview** followed by a semantic `<section id="definitions"><h2>Definitions in the Early Buddhist Texts</h2>`. Summarize all identified definition families with direct source links, clearly separating explicit statements, variants, classifications, functions and context. Each family links to a stable `def-...` record in `<section id="definition-catalogue"><h2>Full Definition Catalogue</h2>`. Use `<article id="def-..." data-definition-kind="explicit|variant|classification|functional|context">` with a description, direct sources, links to original-language evidence and attributed translation (existing records may be reused), variants and limitations. Add `id="definition-coverage"`. Keep the prior eight sections and all occurrence-register identifiers.
 
