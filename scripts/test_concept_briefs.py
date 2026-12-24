@@ -46,3 +46,8 @@ class PacketTests(unittest.TestCase):
         row=dict(revision='a',concepts={'x':{}})
         with self.assertRaisesRegex(ValueError,'inventory'):
             validate(row,row,row,row,row,dict(row,concepts={}),'a')
+
+    def test_registered_finding_in_topic_chapter(self):
+        parser=Findings({'knowledge-perceptions-finding'})
+        parser.feed('<section id="topic"><p>skip</p><p id="knowledge-perceptions-finding">Keep this.</p></section>')
+        self.assertEqual([r['text'] for r in parser.rows],['Keep this.'])

@@ -58,8 +58,9 @@ def collect(db, registers, sources, reviews):
 
 class Findings(HTMLParser):
     """Retain published findings as editorial prose with their original anchors."""
-    def __init__(self):
+    def __init__(self, required=()):
         super().__init__()
+        self.required = set(required)
         self.sections = []
         self.rows = []
         self.current = None
@@ -68,7 +69,7 @@ class Findings(HTMLParser):
         a = dict(attrs)
         if tag == 'section':
             self.sections.append(a.get('id'))
-        if tag == 'p' and ('research-findings' in self.sections or a.get('id','').startswith('finding-')):
+        if tag == 'p' and ('research-findings' in self.sections or a.get('id') in self.required or a.get('id','').startswith('finding-')):
             self.current = dict(anchor=a.get('id') or 'research-findings', text=[], links=[])
         if self.current and tag == 'a' and a.get('href'):
             self.current['links'].append(a['href'])
@@ -162,9 +163,14 @@ Source repositories are https://github.com/suttacentral/bilara-data and https://
         dest = out/slug
         dest.mkdir(exist_ok=True)
         page = ROOT/'study'/slug/'index.html'
-        parser = Findings()
+        required = {r['evidence']['finding']['id'] for r in stages['concepts'][slug]
+                    if r['stage']=='finding'}
+        parser = Findings(required)
         parser.feed(page.read_text())
         parser.close()
+        missing = required - {r['anchor'] for r in parser.rows}
+        if missing:
+            raise ValueError(f'Missing published assessments in {slug} {sorted(missing)}')
         reg = registers['concepts'][slug]
         group = gaps['concepts'][slug]
         refs = list(passages(reg, set(pool['cited'][slug]),pool['segments']))
@@ -198,6 +204,15 @@ Source repositories are https://github.com/suttacentral/bilara-data and https://
             summary.append(f'- P{q["priority"]} · {hits[0] if hits else q["base"]} / {q["witness"]} · {q["reason"]}')
         if not priorities['concepts'][slug]:
             summary.append('No outstanding citation leads in this queue. Check review.json for remaining work.')
+        if required:
+            first = next(row for row in parser.rows if row['anchor'] in required)
+            summary.extend(['', '## Recorded assessment', '',
+                            f"[Read the finding in context]({article}#{first['anchor']})"])
+        if refs:
+            example = next((r for r in refs if r['linked'] and r['category']=='primary'),
+                           next((r for r in refs if r['linked']),refs[0]))
+            summary.extend(['', '## Example passage', '',
+                            f"[{example['ref']}]({example['url']}) · {example['category']}"])
         summary.extend(['', 'Use pali.jsonl for original passages and parallels.jsonl for evidence and source links. See findings.json for editorial assessments. Read the surrounding text before drawing conclusions.',
                         '', 'Revision '+overview['revision']+' · Bilara '+pool['corpus']['commit']+' · SC Data '+gaps['source']['commit']])
         (dest/'brief.md').write_text('\n'.join(summary)+'\n')
