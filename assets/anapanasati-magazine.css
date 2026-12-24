@@ -1,0 +1,209 @@
+/* Ānāpānasati magazine trial. Load after the existing four pilot stylesheets.
+   All source passages, pictures, tables and navigation remain in their normal
+   document order. This stylesheet is opt-in to this one article. */
+
+/* A little more of a wide screen belongs to the feature. Retain useful rails,
+   and leave Focus mode's zero-width navigation and existing limits untouched. */
+@media (min-width: 1280px) {
+  body.ana-editorial-pilot:not(.ps-focus):has(#ana-main-article.ana-magazine) {
+    --ps-left: clamp(220px, 17vw, 270px);
+    --wl-side: clamp(260px, 19vw, 310px);
+  }
+}
+
+/* The existing title and subtitle form the cover typography. The shared shell
+   sets these properties with !important, so these scoped overrides must too. */
+body.ana-editorial-pilot:has(#ana-main-article.ana-magazine) .ana-magazine-masthead {
+  padding-bottom: 1.55rem !important;
+  margin-bottom: 1.7rem !important;
+}
+body.ana-editorial-pilot:has(#ana-main-article.ana-magazine) .ana-magazine-masthead .crumb {
+  font: .78rem/1.5 var(--ebs-sans, system-ui, sans-serif);
+  color: var(--ebs-muted, #75634e);
+  margin-bottom: 1.65rem;
+}
+body.ana-editorial-pilot:has(#ana-main-article.ana-magazine) .ana-magazine-masthead .eyebrow {
+  font: 600 .72rem/1.4 var(--ebs-sans, system-ui, sans-serif);
+  letter-spacing: .13em;
+  margin-bottom: .7rem;
+}
+body.ana-editorial-pilot:has(#ana-main-article.ana-magazine) .ana-magazine-masthead h1 {
+  font: 400 clamp(2.6rem, 6.1vw, 5.25rem)/1.04 var(--wl-face, Georgia, serif) !important;
+  letter-spacing: -.035em !important;
+  -webkit-text-stroke: 0 !important;
+  color: var(--ebs-ink, #372e22) !important;
+  text-align: left;
+  margin: 0 0 .7rem;
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+body.ana-editorial-pilot:has(#ana-main-article.ana-magazine) .ana-magazine-masthead .subtitle {
+  font: 400 clamp(1.35rem, 2.1vw, 1.85rem)/1.28 var(--wl-face, Georgia, serif) !important;
+  color: var(--ebs-muted, #75634e);
+  max-width: 31ch;
+  margin: 0;
+}
+
+/* Wider compositions can use the whole column; ordinary prose keeps a readable
+   measure. Language passages, source captions and tables keep their own styles. */
+body.ana-editorial-pilot #ana-main-article.ana-magazine {
+  font: 18px/1.75 Georgia, serif;
+}
+body.ana-editorial-pilot #ana-main-article.ana-magazine > section > p:not([class], [lang]),
+body.ana-editorial-pilot #ana-main-article.ana-magazine :is(.ana-subchapter, .ana-subtopic, .ana-definition, .ebs-model-prose) > p:not([class], [lang]),
+body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-findings-list p {
+  font: 18px/1.75 Georgia, serif;
+  max-width: 70ch;
+}
+body.ana-editorial-pilot #ana-main-article.ana-magazine > section {
+  padding-block: 2.6rem 1.35rem;
+}
+body.ana-editorial-pilot #ana-main-article.ana-magazine > section:first-child {
+  padding-top: 0;
+}
+
+/* Folios identify the article's ten editorial chapters, not canonical stages.
+   Definitions lacks .ana-chapter in the source; select all numbered headings. */
+body.ana-editorial-pilot #ana-main-article.ana-magazine > section > h2[data-chapter-number] {
+  font: 400 clamp(2rem, 3.8vw, 3.15rem)/1.08 var(--wl-face, Georgia, serif) !important;
+  letter-spacing: -.02em;
+  -webkit-text-stroke: 0 !important;
+  color: #513d2e;
+  max-width: 27ch;
+  margin: 0 0 1.25rem;
+}
+body.ana-editorial-pilot #ana-main-article.ana-magazine > section > h2[data-chapter-number]::before {
+  content: attr(data-chapter-number);
+  display: block;
+  font: 500 .75rem/1.4 var(--ebs-sans, system-ui, sans-serif);
+  color: #99784e;
+  letter-spacing: .12em;
+  margin-bottom: .6rem;
+}
+body.ana-editorial-pilot #ana-main-article.ana-magazine #overview > h2[data-chapter-number] {
+  font: 600 .78rem/1.4 var(--ebs-sans, system-ui, sans-serif) !important;
+  text-transform: uppercase;
+  letter-spacing: .11em;
+  color: #765531;
+  max-width: none;
+  margin-bottom: 1.1rem;
+}
+body.ana-editorial-pilot #ana-main-article.ana-magazine #overview > h2[data-chapter-number]::before {
+  display: inline;
+  margin: 0 .75rem 0 0;
+}
+body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-chapter-lead {
+  font: normal 19px/1.65 Georgia, serif !important;
+  max-width: 66ch;
+  color: #533c25;
+  margin: 0 0 1.35rem !important;
+}
+
+/* The sourced opening picture retains its full silhouette and its caption.
+   The next two existing paragraphs are independent, balanced editorial columns. */
+body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-opening {
+  gap: clamp(1.4rem, 2.4vw, 2.25rem);
+  margin-bottom: 1.8rem;
+}
+body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-opening > .ana-chapter-lead {
+  font: normal 19px/1.65 Georgia, serif !important;
+  margin: 0 !important;
+}
+body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-magazine-deck {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(1.5rem, 2.5vw, 2.25rem);
+  align-items: start;
+  margin: 1.3rem 0 2.1rem;
+  min-width: 0;
+}
+body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-magazine-deck > p {
+  font: 18px/1.72 Georgia, serif;
+  min-width: 0;
+  max-width: 70ch;
+  margin: 0;
+}
+
+/* Three short, already attributed passages become full editorial pauses.
+   Their words occur once. Keep the existing single rule and quiet source credit. */
+body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-reading-quote.ana-magazine-pullquote {
+  max-width: 38rem;
+  margin: 2.15rem 1.75rem 2.4rem;
+  padding-inline-start: 1.35rem;
+}
+body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-reading-quote.ana-magazine-pullquote blockquote {
+  font: 400 clamp(1.5rem, 2.3vw, 1.9rem)/1.3 var(--wl-face, Georgia, serif) !important;
+  color: #5b3e25;
+  -webkit-text-stroke: 0;
+}
+body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-magazine-pullquote .ana-quote-context {
+  max-width: 54ch;
+}
+body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-magazine-pullquote .ana-quote-kicker {
+  letter-spacing: .08em;
+  font-size: .71rem;
+  margin-bottom: .85rem;
+}
+
+/* A catalogue group gets its own clear heading. At wider reading widths that
+   heading occupies a modest margin column; complete entries remain one column.
+   No paragraph is split into newspaper columns and no heading is made sticky. */
+body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-magazine-catalogue {
+  margin-top: 2.5rem;
+}
+body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-magazine-catalogue > h3 {
+  font: 400 clamp(1.45rem, 2.2vw, 1.75rem)/1.17 var(--wl-face, Georgia, serif) !important;
+  color: #73502d;
+  margin: 0 0 1.15rem;
+  -webkit-text-stroke: 0 !important;
+}
+@container (min-width: 760px) {
+  body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-magazine-catalogue {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+    column-gap: 2rem;
+    align-items: start;
+  }
+  body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-magazine-catalogue > h3 {
+    grid-column: 1;
+    grid-row: 1;
+    margin: .18rem 0 0;
+    font-size: 1.55rem !important;
+  }
+  body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-magazine-catalogue > .ana-definition {
+    grid-column: 2;
+  }
+}
+
+/* Use the actual reading column, including Focus mode and split-screen tablets.
+   Collapsing navigation is handled by the existing details control, not by CSS. */
+@container (max-width: 650px) {
+  body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-magazine-deck {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+    margin-bottom: 1.7rem;
+  }
+  body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-reading-quote.ana-magazine-pullquote {
+    margin-inline: 0;
+    padding-inline-start: 1rem;
+  }
+}
+@media (max-width: 980px) {
+  body.ana-editorial-pilot:has(#ana-main-article.ana-magazine) .ana-magazine-masthead .crumb {
+    margin-bottom: 1.2rem;
+  }
+  body.ana-editorial-pilot:has(#ana-main-article.ana-magazine) .mobile-toc {
+    margin-block: 0 1.6rem;
+  }
+}
+@container (max-width: 430px) {
+  body.ana-editorial-pilot #ana-main-article.ana-magazine > section {
+    padding-block: 2.2rem 1.1rem;
+  }
+  body.ana-editorial-pilot #ana-main-article.ana-magazine > section:first-child {
+    padding-top: 0;
+  }
+  body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-magazine-catalogue {
+    margin-top: 2rem;
+  }
+}
