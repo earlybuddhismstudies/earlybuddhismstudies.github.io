@@ -1,0 +1,33 @@
+name: Anapanasati multilingual discovery audit
+on:
+  push:
+    paths:
+      - 'scripts/anapanasati-multilingual-audit.py'
+      - '.github/workflows/anapanasati-multilingual.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch source data (record exact revisions)
+        run: |
+          git clone --depth 1 --filter=blob:none --sparse https://github.com/suttacentral/bilara-data.git /tmp/bilara
+          git -C /tmp/bilara sparse-checkout set root
+          git clone --depth 1 --filter=blob:none --sparse https://github.com/suttacentral/sc-data.git /tmp/sc-data
+          git -C /tmp/sc-data sparse-checkout set html_text/san html_text/xct html_text/pgd html_text/gdh html_text/pra html_text/lzh relationship
+          git init -q /tmp/cbeta
+          git -C /tmp/cbeta remote add origin https://github.com/cbeta-org/xml-p5.git
+          git -C /tmp/cbeta fetch --filter=blob:none --depth 1 origin 7a838f655fbcc8232caccf9c155857e658452779
+          git -C /tmp/cbeta sparse-checkout set --no-cone /T/T01/ /T/T02/ '/T/T15/T15n0602*' '/T/T15/T15n0606*' '/T/T15/T15n0614*' '/T/T22/T22n1425*' '/T/T23/T23n1435*' '/T/T24/T24n1448*'
+          git -C /tmp/cbeta checkout -q --detach FETCH_HEAD
+      - name: Inventory candidates and exact parallel relations
+        run: python3 scripts/anapanasati-multilingual-audit.py /tmp/bilara /tmp/sc-data /tmp/cbeta audit.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: anapanasati-multilingual-audit
+          path: audit.json
