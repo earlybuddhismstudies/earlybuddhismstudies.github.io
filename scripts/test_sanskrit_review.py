@@ -1,5 +1,5 @@
 import unittest
-from sanskrit_review import examine, volumes, title, name_uid
+from sanskrit_review import examine, volumes, title, name_uid, split_files
 
 
 class ReviewTests(unittest.TestCase):
@@ -10,6 +10,11 @@ class ReviewTests(unittest.TestCase):
     def test_section_uid(self):
         self.assertEqual(name_uid('sf-name:208.sf210.61'), 'sf210.61')
         self.assertEqual(name_uid('sf-name:179.sf177.2-3'), 'sf177.2-3')
+
+    def test_companion(self):
+        html, other = split_files([{'path':'sf276.json'}, {'path':'sf276.html'}])
+        self.assertEqual(html['path'], 'sf276.html')
+        self.assertEqual(other, [{'path':'sf276.json'}])
 
     def test_duplicates(self):
         row = self.check_heading('<h1><span>Abcsūtra (1st)</span></h1>', {'sf1':'Abc','sf2':'Def','sf3':'Abc (2nd)'})

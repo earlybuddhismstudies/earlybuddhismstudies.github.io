@@ -92,6 +92,11 @@ def inventory():
     return paths
 
 
+def split_files(files):
+    html, = [f for f in files if f['path'].endswith('.html')]
+    return html, [f for f in files if f != html]
+
+
 def main():
     audit = json.loads(Path('nikaya-witnesses.json').read_text())
     sf, sht = names('sf'), names('sht')
@@ -102,12 +107,12 @@ def main():
         if doc['language'] != 'san':
             continue
         if doc['status'] == 'identity-review':
-            meta, = doc['files']
+            meta, companions = split_files(doc['files'])
             raw = Path(meta['path']).read_bytes()
             if hashlib.sha256(raw).hexdigest() != meta['sha256']:
                 raise ValueError('Changed source '+uid)
             row = examine(uid, meta['articles'][0][0], raw.decode(), sf)
-            row.update(path=meta['path'], sha256=meta['sha256'])
+            row.update(path=meta['path'], sha256=meta['sha256'], separate_files=companions)
             conflicts[uid] = row
         elif doc['status'] == 'unresolved':
             vol = tree.get(uid)
