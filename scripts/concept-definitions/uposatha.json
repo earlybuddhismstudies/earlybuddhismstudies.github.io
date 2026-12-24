@@ -2,7 +2,7 @@
   "concept": "uposatha",
   "reviewed": "2026-12-24",
   "status": "partial",
-  "scope": "Fifteen source-based semantic families with 59 numbered Pāli/Chinese extracts. Separately: 346 automated candidate rows in 5764 Pāli source files, including 199 core observance candidate segments across 49 source IDs after explicit heading, summary and proper-name exclusions. The candidate screen is not complete contextual or semantic review; non-Pāli corpus coverage remains partial or unsurveyed.",
+  "scope": "16 source-based semantic families with 76 numbered Pāli/Chinese extracts. Separately: 346 automated candidate rows, including 198 core observance candidate segments across 49 source IDs after explicit heading, summary and proper-name exclusions. All 49 eligible core source contexts have a recorded reading; complete semantic classification, original-language philology and non-Pāli corpus coverage remain unfinished.",
   "families": [
     {
       "id": "def-types",
@@ -209,12 +209,17 @@
       "id": "def-calendar",
       "kind": "context",
       "title": "A recurring date and a day-and-night undertaking",
-      "summary": "Sn 2.14 names the eighth, fourteenth and fifteenth of a fortnight; T88 gives six monthly dates. In royal narratives, too, uposatha names a recurring observance. These are temporal and narrative uses, not additional precept lists.",
-      "limits": "The meaning of pāṭihāriyapakkha remains unresolved here. The data do not establish one modern Gregorian calendar. MN 79 and MN 80 use the date in a moon-brightness comparison rather than prescribing observance. DN 26’s wheel-treasure narrative also includes the king’s righteous duties.",
+      "summary": "Sn 2.14 names the eighth, fourteenth and fifteenth of a fortnight; T88 gives six monthly dates. Royal narratives and divine assemblies also use the date. AN 3.37 joins observance with vigilance and wider good conduct. MN 146 uses the fourteenth and fifteenth inside moon similes.",
+      "limits": "Pāṭihāriyapakkha remains unresolved; no single modern calendar is established. MN 79, MN 80 and MN 146 use comparison imagery, not an observance prescription or a date for the teaching itself. DN 18 says entry into the rains; DN 19 says pavāraṇā. Preserve these differences and the speakers reporting each divine assembly.",
       "records": [
         "UPO-P023",
         "UPO-P040",
         "UPO-P042",
+        "UPO-P043",
+        "UPO-P044",
+        "UPO-P047",
+        "UPO-P050",
+        "UPO-P051",
         "UPO-C009",
         "UPO-C016"
       ],
@@ -238,10 +243,27 @@
         {
           "label": "DN 26",
           "url": "https://suttacentral.net/dn26/pli/ms#5.11"
+        },
+        {
+          "label": "AN 3.37",
+          "url": "https://suttacentral.net/an3.37/pli/ms#1.5"
+        },
+        {
+          "label": "DN 18",
+          "url": "https://suttacentral.net/dn18/pli/ms#12.1"
+        },
+        {
+          "label": "DN 19",
+          "url": "https://suttacentral.net/dn19/pli/ms#2.1"
+        },
+        {
+          "label": "MN 146",
+          "url": "https://suttacentral.net/mn146/pli/ms#15.2"
         }
       ],
       "details": [
-        "lunar-dates"
+        "lunar-dates",
+        "calendar-contexts"
       ]
     },
     {
@@ -272,18 +294,23 @@
       "id": "def-community",
       "kind": "context",
       "title": "A monastic communal act",
-      "summary": "MN 108 connects uposatha with assembling, reciting the Pātimokkha and addressing offences. Ud 5.5 assigns recitation to the monks. AN 8.51 has a fortnightly bhikkhunī inquiry and instructional procedure.",
-      "limits": "This institutional meaning is distinct from the lay eight-factor undertaking. Ud 5.8’s separate observance is Devadatta’s schismatic announcement, not the Buddha’s prescription. The historical development of each procedure and a full Vinaya parallel comparison remain open.",
+      "summary": "MN 108 connects uposatha with assembling, reciting the Pātimokkha and addressing offences. AN 8.20 and Ud 5.5 assign recitation to the monks. SN 8.7 describes the pavāraṇā invitation to criticism; AN 8.51 has a fortnightly bhikkhunī inquiry and instructional procedure.",
+      "limits": "The invitation in SN 8.7 must not be silently identified with Pātimokkha recitation. Its assembly already consists of arahants. These institutional uses differ from the lay eight-factor undertaking. Ud 5.8’s separate observance is Devadatta’s schismatic announcement. Historical development and a full Vinaya comparison remain open.",
       "records": [
         "UPO-P027",
         "UPO-P028",
         "UPO-P037",
-        "UPO-P041"
+        "UPO-P041",
+        "UPO-P055"
       ],
       "sources": [
         {
           "label": "MN 108:10",
           "url": "https://suttacentral.net/mn108/pli/ms#10.14"
+        },
+        {
+          "label": "AN 8.20",
+          "url": "https://suttacentral.net/an8.20/pli/ms#6.2"
         },
         {
           "label": "Ud 5.5:8",
@@ -296,6 +323,10 @@
         {
           "label": "AN 8.51:13",
           "url": "https://suttacentral.net/an8.51/pli/ms#13.1"
+        },
+        {
+          "label": "SN 8.7",
+          "url": "https://suttacentral.net/sn8.7/pli/ms#1.2"
         }
       ],
       "details": [
@@ -359,14 +390,17 @@
     {
       "id": "def-fruit",
       "kind": "functional",
-      "title": "Gladness, generosity and heavenly aspirations",
-      "summary": "Sn 2.14 describes glad giving after observance; T88 describes next-day gladness. AN 8.42 states the possibility of heavenly rebirth. SN 29.3–6 attribute a better-rebirth motivation to nāgas, while Mittā’s verses distinguish her former heavenly aspiration from her present renunciation.",
-      "limits": "These are stated results, motivations and follow-up practices, not additional defining factors. Heavenly rebirth is an explicit religious claim, not merely a mood metaphor. The different speakers and narrative settings must remain distinct.",
+      "title": "Stated results, aspirations and cumulative karmic contexts",
+      "summary": "Sn 2.14 and T88 describe gladness and giving; AN 8.42 describes possible heavenly rebirth. Nāga narratives and Mittā’s verses preserve different aspirations. AN 3.37 and DN 30 include observance within larger clusters of good conduct, with divine, bodily or social consequences in their respective narratives.",
+      "limits": "Results and motivations are not extra defining factors. DN 30 distinguishes firm personal undertaking from leading others, within its account of the marks of a great man. Its consequences belong to the whole action cluster, not observance alone. Heavenly rebirth and divine assemblies remain the texts’ explicit religious claims, with different speakers and contexts.",
       "records": [
         "UPO-P024",
         "UPO-P025",
         "UPO-P035",
         "UPO-P036",
+        "UPO-P045",
+        "UPO-P046",
+        "UPO-P048",
         "UPO-C011"
       ],
       "sources": [
@@ -389,27 +423,41 @@
         {
           "label": "Thig 2.7",
           "url": "https://suttacentral.net/thig2.7"
+        },
+        {
+          "label": "AN 3.37",
+          "url": "https://suttacentral.net/an3.37/pli/ms#3.1"
+        },
+        {
+          "label": "DN 30",
+          "url": "https://suttacentral.net/dn30/pli/ms#1.4.1"
         }
       ],
       "details": [
-        "heavenly-results"
+        "heavenly-results",
+        "cumulative-conduct"
       ]
     },
     {
       "id": "def-path",
       "kind": "functional",
       "title": "The liberating path and its qualifications",
-      "summary": "AN 10.46 connects diligent practice as instructed, in a conversation about uposatha, with noble attainments. AN 3.38 and SĀ1117 place the arahant’s freedom above Sakka’s still-conditioned status.",
+      "summary": "AN 10.46 connects diligent practice as instructed, in a conversation about uposatha, with noble attainments. AN 3.37, AN 3.38 and SĀ1117 place the arahant’s freedom above Sakka’s still-conditioned status, with different explanations of what Sakka has not overcome.",
       "limits": "The AN 10.46 result includes heedfulness, ardency, resolution and practice as instructed; it is not an automatic eight-rule guarantee. MN 83’s limit concerns its whole former royal practice, not every Buddhist observance. These are relationships to the path, not a lexical definition of uposatha as stream-entry.",
       "records": [
         "UPO-P026",
         "UPO-P031",
+        "UPO-P049",
         "UPO-C015"
       ],
       "sources": [
         {
           "label": "AN 10.46",
           "url": "https://suttacentral.net/an10.46/pli/ms#12.9"
+        },
+        {
+          "label": "AN 3.37",
+          "url": "https://suttacentral.net/an3.37/pli/ms#6.1"
         },
         {
           "label": "AN 3.38",
@@ -430,14 +478,47 @@
       ]
     },
     {
+      "id": "def-protection",
+      "kind": "functional",
+      "title": "A protective claim tied to observance and conduct",
+      "summary": "In SN 10.5, Sānu’s mother reports that yakkhas do not trouble those maintaining the eightfold observance and the celibate life, then laments that yakkhas are troubling her son. The reply reaffirms the claim and warns against evil action. SĀ 1325 and SĀ²324 preserve related narratives and make a preceding breach of the observance explicit.",
+      "limits": "This is a reported and reaffirmed protective claim within a narrative, not a direct new sermon by the Buddha or an unconditional guarantee. The mother cites arahants in Pāli and SĀ²324, but the Buddha in SĀ1325. Only the Chinese versions explicitly narrate the breach, release and later attainment after ordination and renewed diligence. Do not add these details to SN 10.5.",
+      "records": [
+        "UPO-P052",
+        "UPO-P053",
+        "UPO-P054",
+        "UPO-C020",
+        "UPO-C021"
+      ],
+      "sources": [
+        {
+          "label": "SN 10.5",
+          "url": "https://suttacentral.net/sn10.5/pli/ms#2.1"
+        },
+        {
+          "label": "SĀ 1325",
+          "url": "https://suttacentral.net/sa1325"
+        },
+        {
+          "label": "SĀ²324",
+          "url": "https://suttacentral.net/sa-2.324"
+        }
+      ],
+      "details": [
+        "protection-and-conduct"
+      ]
+    },
+    {
       "id": "def-rite-context",
       "kind": "context",
       "title": "Reported ritual and the Buddha’s distinct response",
-      "summary": "AN 10.119 and AN 10.167 place Jāṇussoṇi’s fire rite on uposatha. The Buddha responds with a different meaning of “descent”: abandoning wrong path factors in the former and unwholesome courses of action in the latter.",
-      "limits": "The word uposatha occurs in the setting and the reported brahmin ceremony. The term directly redefined in the Buddha’s reply is paccorohaṇī. These discourses must not be presented as a ten-factor uposatha definition or as prescribing the fire rite.",
+      "summary": "AN 10.119 and AN 10.167 place Jāṇussoṇi’s fire rite on uposatha. The Buddha answers through abandoning wrong path factors in the former and unwholesome courses of action in the latter. SĀ 1040 has an unnamed brahmin’s observance with giving and merit, followed by an ethical response closer to AN 10.167.",
+      "limits": "SĀ 1040 has no fire rite or refuge declaration. Observance vocabulary occurs in the reported practice; the term directly reinterpreted is paccorohaṇī in Pāli and 捨行 in Chinese. None of these texts defines a ten-factor lay uposatha. Retain the Chinese abbreviations and its differing sexual-conduct wording.",
       "records": [
         "UPO-P033",
-        "UPO-P034"
+        "UPO-P034",
+        "UPO-C018",
+        "UPO-C019"
       ],
       "sources": [
         {
@@ -447,6 +528,10 @@
         {
           "label": "AN 10.167",
           "url": "https://suttacentral.net/an10.167"
+        },
+        {
+          "label": "SĀ 1040",
+          "url": "https://suttacentral.net/sa1040"
         }
       ],
       "details": [
@@ -457,31 +542,31 @@
   "coverage": [
     {
       "tradition": "Pāli Nikāyas and early Khuddaka",
-      "edition": "SuttaCentral Bilara root-pli-ms, 608381e63a2bfbcdaa81e2624ab7fa5fc39a8eb6; licensed Sujato comparisons separately identified in review notes",
+      "edition": "SuttaCentral Bilara root-pli-ms, 608381e63a2bfbcdaa81e2624ab7fa5fc39a8eb6; 49/49 eligible source contexts read, with actual reading languages recorded",
       "status": "partial",
       "evidence": "#coverage-pali",
-      "gaps": "Full-context and semantic review is still pending for some corpus candidates; all materially distinct formulations and repeated attestation mappings have not yet been exhaustively classified."
+      "gaps": "Complete semantic deduplication, mappings for every repeated occurrence and independent original-language philology remain unfinished. Complete-context reading is a separate achieved milestone, not certification of every formulation or every early witness."
     },
     {
       "tradition": "Chinese Āgamas",
-      "edition": "SuttaCentral/CBETA Taishō Chinese texts, including independently read MĀ93, MĀ202, EĀ24.6, SĀ1117 and SĀ²46",
+      "edition": "SuttaCentral/CBETA Taishō Chinese texts. New original readings: SĀ862, SĀ863, SĀ1040, SĀ1325 and SĀ²324; official XML-P5 file revision 7a838f655fbcc8232caccf9c155857e658452779",
       "status": "partial",
       "evidence": "#coverage-chinese",
-      "gaps": "No collection-wide equivalent-term census; SĀ862, SĀ863 and SĀ1040 remain unread; not all related passages or abbreviations independently compared."
+      "gaps": "The five former or newly identified leads are reviewed; SĀ862–863 supply only cosmological context. No collection-wide equivalent-term census or exhaustive independent parallel collation has been completed."
     },
     {
       "tradition": "Sanskrit",
-      "edition": "SuttaCentral relationship catalogue lead SHT Sutta55 / manuscript SHT1161; source text not inspected",
+      "edition": "SHT Sutta55 / manuscript SHT1161 remains a catalogue lead",
       "status": "not-surveyed",
       "evidence": "#coverage-sanskrit",
-      "gaps": "Catalogue identification only; no direct Sanskrit passage review, corpus census or translation."
+      "gaps": "Direct fragment reading and early-discourse provenance remain unverified. It is not counted as an independently read Sanskrit witness. Broader corpus discovery and comparison remain open."
     },
     {
       "tradition": "Tibetan",
-      "edition": "No directly inspected Tibetan uposatha witness in this study",
-      "status": "not-surveyed",
+      "edition": "Toh333 read in English (84000); original Tibetan not independently collated",
+      "status": "partial",
       "evidence": "#coverage-tibetan",
-      "gaps": "Witness identification, corpus access, lexical equivalents and complete-context comparison remain open."
+      "gaps": "Original wording, historical strata and broader Tibetan corpus coverage remain unreviewed."
     },
     {
       "tradition": "Other early witnesses",

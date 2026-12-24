@@ -26,19 +26,19 @@ The exporter retains the exact source text, matching expressions, segment links,
 - 346 discovery rows across the two indexed scopes, of which 342 match the lexical expression.
 - 214 core non-heading lexical segments across 54 source IDs.
 - Eleven explicit proper-name exclusions: ten elephant-name segments and the paccekabuddha name in MN116:6.32.
-- Four explicit closing-summary exclusions.
-- 199 remaining core observance candidate segments across 49 source IDs.
+- Five explicit closing-summary exclusions, including AN8.20:10.4 after full-context review.
+- 198 remaining core observance candidate segments across 49 source IDs.
 - Two additional core related-form-only leads, including DN19:47.24, kept distinct from lexical occurrences.
 
 The unmodified outputs of both shared discovery engines agree on the same 346 segment IDs and revision. Their bounded definitional cues are a review aid, not a classifier of doctrine or a completeness certificate.
 
 ## Editorial outputs and actual checks
 
-`formulations.json` and `formulations.csv` preserve 59 selected source extracts with labelled EBS renderings and contextual qualifications. The definition profile at `scripts/concept-definitions/uposatha.json` maps every extract to exactly one of fifteen semantic families. The article and source register distinguish these extracts from repeated lexical occurrences.
+`formulations.json` and `formulations.csv` preserve 76 selected source extracts with labelled EBS renderings and contextual qualifications. The definition profile at `scripts/concept-definitions/uposatha.json` maps every extract to exactly one of sixteen semantic families. The article and source register distinguish these extracts from repeated lexical occurrences.
 
-`context-reviews.json` records 42 unique complete-discourse context readings, including independently examined Chinese texts and some contextual sources outside the lexical census. Thirty-three of the 49 eligible core Pāli source IDs overlap this log; sixteen still await a complete-context reading. English reading with selected Pāli checks is not represented as a full sentence-by-sentence philological review.
+`context-reviews.json` records 64 unique complete-discourse context readings, including independently examined Chinese texts and some contextual sources outside the lexical census. All 49 eligible core Pāli source IDs overlap this log; none remains in the context-reading queue for this pinned screen. One additional record is explicitly an English translation-level review of Toh333, not Tibetan philological verification. English reading with selected Pāli checks is not represented as a full sentence-by-sentence philological review.
 
-The Pāli quotation check verifies the 41 full-segment extracts as contiguous exact source ranges; UPO-P039 is an explicitly selected exact substring of AN7.74:11.1. All seventeen Chinese extracts match the separate source-review dataset. Morphological verification, full bilingual token alignment, remaining context readings, complete deduplication and multilingual corpus coverage remain open.
+The Pāli quotation check covers 54 full-segment extracts and UPO-P039, an explicitly selected exact substring of AN7.74:11.1. The original seventeen Chinese extracts and four new Chinese excerpts have separately documented source checks. Morphological verification, full bilingual token alignment, complete deduplication and multilingual corpus coverage remain open.
 
 Applicable repository checks include:
 
@@ -57,3 +57,9 @@ Passing these checks verifies the stated structural or data property, not the tr
 ## Rendering the article
 
 The reviewed source extracts in `formulations.json`, the separate `context-reviews.json`, and the preserved discovery CSV files are the inputs to `scripts/render_uposatha.py`. Its definition-family decisions are explicit and source-linked. The reader prose is maintained in `scripts/uposatha-reader.html`. Run `python3 scripts/render_uposatha.py` to regenerate the article, source register and definition profile. This rendering step does not translate or approve new candidates. Keep the directory card and shared review counts synchronized when the reviewed scope changes.
+
+## Follow-up source provenance
+
+`followup-provenance.json` records the new reading sources, pinned revisions and hashes. The newly read Chinese witnesses use official CBETA XML-P5, file revision `7a838f655fbcc8232caccf9c155857e658452779`. SĀ862–863 are retained as context-only exclusions, not observance attestations. No later doctrinal system supplies a missing early definition. See `review-notes.md` for the precise scope and editorial consequences.
+
+`source-mappings.json` is a bounded supplement for sixteen newly context-reviewed Pāli IDs, with 45 exact rows (34 observance uses, eight names, one summary, one heading and one unresolved related-form lead). Source-level and occurrence-level family assignments, direct quotations and contextual grouping are distinct fields. This is not a complete semantic inventory for all 49 IDs.

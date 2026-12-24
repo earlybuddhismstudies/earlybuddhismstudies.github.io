@@ -1,0 +1,1212 @@
+{
+  "concept": "uposatha",
+  "date": "2026-12-24",
+  "status": "bounded-source-level-supplement",
+  "scope": "Only the sixteen newly context-reviewed Pāli source IDs listed below. This supplement maps their listed exact lexical matches, exclusions and one related-form lead to existing semantic families and permanent formulation IDs. It is not a complete semantic register for the 49-ID core queue, and not a complete or fully deduplicated formulation inventory even within these sources. Full-context reading, lexical mapping, philological verification and independent parallel review remain distinct statuses.",
+  "source_edition": {
+    "repository": "https://github.com/suttacentral/bilara-data",
+    "commit": "608381e63a2bfbcdaa81e2624ab7fa5fc39a8eb6",
+    "root": "root-pli-ms"
+  },
+  "input_provenance": [
+    {
+      "file": "core-review.json",
+      "sha256": "4d48869ff20a450da56ce7bd1e31d2a6ea793bfc22db9949aff3e5d4d3397219"
+    },
+    {
+      "file": "digha-review.json",
+      "sha256": "a13c3e0593bff8325bfb0b422c8d20bf2214d071ff94f5bf072553494e756a54"
+    },
+    {
+      "file": "new-id-map.json",
+      "sha256": "7205c46e2ccbfcef702c499cd9c06357bcb16799132eb83042b99763d68aa214"
+    }
+  ],
+  "family_links": {
+    "def-calendar": "index.html#def-calendar",
+    "def-community": "index.html#def-community",
+    "def-eight": "index.html#def-eight",
+    "def-fruit": "index.html#def-fruit",
+    "def-path": "index.html#def-path",
+    "def-protection": "index.html#def-protection",
+    "def-teaching": "index.html#def-teaching"
+  },
+  "formulation_links": {
+    "UPO-P023": "index.html#UPO-P023",
+    "UPO-P028": "index.html#UPO-P028",
+    "UPO-P029": "index.html#UPO-P029",
+    "UPO-P030": "index.html#UPO-P030",
+    "UPO-P031": "index.html#UPO-P031",
+    "UPO-P038": "index.html#UPO-P038",
+    "UPO-P042": "index.html#UPO-P042",
+    "UPO-P043": "index.html#UPO-P043",
+    "UPO-P044": "index.html#UPO-P044",
+    "UPO-P045": "index.html#UPO-P045",
+    "UPO-P046": "index.html#UPO-P046",
+    "UPO-P047": "index.html#UPO-P047",
+    "UPO-P048": "index.html#UPO-P048",
+    "UPO-P049": "index.html#UPO-P049",
+    "UPO-P050": "index.html#UPO-P050",
+    "UPO-P051": "index.html#UPO-P051",
+    "UPO-P052": "index.html#UPO-P052",
+    "UPO-P053": "index.html#UPO-P053",
+    "UPO-P054": "index.html#UPO-P054",
+    "UPO-P055": "index.html#UPO-P055"
+  },
+  "field_notes": {
+    "family_ids": "Editorial family assignments after the documented context review. An empty list means no affirmative semantic assignment, not a missing or deleted occurrence.",
+    "quoted_in": "Permanent formulation IDs whose exact source-reference list includes this segment.",
+    "grouped_with": "Related formulation records; read grouping_relation and source grouping_note. This field does not assert identical wording or a full-discourse parallel.",
+    "formulation_ids": "Source-level direct extracts and representative related records. Some contextual extracts contain no lexical hit and therefore appear here without a quoted_in row.",
+    "original": "Exact complete segment text from the pinned Pāli, with outer whitespace trimmed only. Abbreviations and incomplete segment clauses are not reconstructed."
+  },
+  "counts": {
+    "source_ids": 16,
+    "listed_segments": 45,
+    "lexical_segments": 44,
+    "observance_segments": 34,
+    "excluded_names": 8,
+    "excluded_summaries": 1,
+    "excluded_headings": 1,
+    "related_form_leads": 1
+  },
+  "sources": [
+    {
+      "uid": "dn2",
+      "label": "DN 2 — Sāmaññaphala",
+      "url": "https://suttacentral.net/dn2/pli/ms",
+      "review_source": "digha-review.json",
+      "context_review": "complete displayed English discourse read, including received abbreviations; all concept hits and selected context checked in Pāli",
+      "review_language": "en (Sujato, complete displayed text) + selected pi",
+      "mapping_status": "bounded lexical-source mapping; full semantic inventory not certified",
+      "family_ids": [
+        "def-calendar",
+        "def-teaching"
+      ],
+      "formulation_ids": [],
+      "grouping_note": "Retain the two seasonal/calendar attestations without forcing them into a new numbered formulation.",
+      "limits": "The Komudī fourth-month full-moon setting does not establish an eight-factor undertaking. The king’s reports of other teachers are not endorsed teachings. The closing counterfactual about the Dhamma-eye concerns his killing of his father; it is not evidence that a stated eight-factor observance failed.",
+      "occurrences": [
+        {
+          "ref": "dn2:1.3",
+          "url": "https://suttacentral.net/dn2/pli/ms#1.3",
+          "original": "Tena kho pana samayena rājā māgadho ajātasattu vedehiputto tadahuposathe pannarase komudiyā cātumāsiniyā puṇṇāya puṇṇamāya rattiyā rājāmaccaparivuto uparipāsādavaragato nisinno hoti.",
+          "classification": "observance",
+          "use": "calendar-setting",
+          "speaker": "Narrator",
+          "family_ids": [
+            "def-calendar",
+            "def-teaching"
+          ],
+          "quoted_in": [],
+          "grouped_with": [],
+          "grouping_relation": null,
+          "context": "Komudī full-moon night of the fourth month; Ajātasattu sits with ministers. Retain the seasonal wording; it does not supply an eight-factor undertaking.",
+          "limits": "The Komudī fourth-month full-moon setting does not establish an eight-factor undertaking. The king’s reports of other teachers are not endorsed teachings. The closing counterfactual about the Dhamma-eye concerns his killing of his father; it is not evidence that a stated eight-factor observance failed."
+        },
+        {
+          "ref": "dn2:1.4",
+          "url": "https://suttacentral.net/dn2/pli/ms#1.4",
+          "original": "Atha kho rājā māgadho ajātasattu vedehiputto tadahuposathe udānaṁ udānesi:",
+          "classification": "observance",
+          "use": "calendar-setting",
+          "speaker": "Narrator introducing Ajātasattu’s words",
+          "family_ids": [
+            "def-calendar",
+            "def-teaching"
+          ],
+          "quoted_in": [],
+          "grouped_with": [],
+          "grouping_relation": null,
+          "context": "The same observance day repeated as the king asks which ascetic or brahmin he should visit.",
+          "limits": "The Komudī fourth-month full-moon setting does not establish an eight-factor undertaking. The king’s reports of other teachers are not endorsed teachings. The closing counterfactual about the Dhamma-eye concerns his killing of his father; it is not evidence that a stated eight-factor observance failed."
+        }
+      ]
+    },
+    {
+      "uid": "dn17",
+      "label": "DN 17 — Mahāsudassana",
+      "url": "https://suttacentral.net/dn17/pli/ms",
+      "review_source": "digha-review.json",
+      "context_review": "complete displayed English discourse read, including received abbreviations; all concept hits and selected context checked in Pāli",
+      "review_language": "en (Sujato, complete displayed text) + selected pi",
+      "mapping_status": "bounded lexical-source mapping; full semantic inventory not certified",
+      "family_ids": [
+        "def-calendar"
+      ],
+      "formulation_ids": [
+        "UPO-P042"
+      ],
+      "grouping_note": "Royal wheel-setting correspondence with DN 26 / UPO-P042; retain the distinct Mahāsudassana narrative and the king’s nested recollection.",
+      "limits": "Royal observance and the wheel-treasure belong to a larger past-life narrative of conduct, generosity, meditation and relinquishment. Do not isolate uposatha as the cause of the wheel or Brahmā rebirth. Seven elephant-name occurrences are excluded individually. The queen’s initial appeal to attachment is corrected in the narrative.",
+      "occurrences": [
+        {
+          "ref": "dn17:1.7.3",
+          "url": "https://suttacentral.net/dn17/pli/ms#1.7.3",
+          "original": "Idhānanda, rañño mahāsudassanassa tadahuposathe pannarase sīsaṁnhātassa uposathikassa uparipāsādavaragatassa",
+          "classification": "observance",
+          "use": "royal-observance",
+          "speaker": "Buddha narrating to Ānanda",
+          "family_ids": [
+            "def-calendar"
+          ],
+          "quoted_in": [],
+          "grouped_with": [
+            "UPO-P042"
+          ],
+          "grouping_relation": "royal observance/wheel-setting variant",
+          "context": "The king has washed his head, is observing uposatha and has gone upstairs; the next segment describes the wheel’s appearance.",
+          "limits": "This segment’s clause continues with the wheel’s appearance in the next segment. Preserve the king’s larger conduct/meditation narrative; no sufficient-cause claim about observance alone."
+        },
+        {
+          "ref": "dn17:1.7.6",
+          "url": "https://suttacentral.net/dn17/pli/ms#1.7.6",
+          "original": "‘sutaṁ kho pana metaṁ: “yassa rañño khattiyassa muddhāvasittassa tadahuposathe pannarase sīsaṁnhātassa uposathikassa uparipāsādavaragatassa dibbaṁ cakkaratanaṁ pātubhavati sahassāraṁ sanemikaṁ sanābhikaṁ sabbākāraparipūraṁ, so hoti rājā cakkavattī”ti.",
+          "classification": "observance",
+          "use": "royal-observance",
+          "speaker": "King Mahāsudassana’s thought, quoted by the Buddha",
+          "family_ids": [
+            "def-calendar"
+          ],
+          "quoted_in": [],
+          "grouped_with": [
+            "UPO-P042"
+          ],
+          "grouping_relation": "royal observance/wheel-setting variant",
+          "context": "The king recalls having heard the rule associating this setting and wheel-treasure with a wheel-turning ruler.",
+          "limits": "Nested recollection of what the king has heard, quoted by the Buddha; retain it separately from the narrative at 1.7.3."
+        },
+        {
+          "ref": "dn17:1.12.2",
+          "url": "https://suttacentral.net/dn17/pli/ms#1.12.2",
+          "original": "sabbaseto sattappatiṭṭho iddhimā vehāsaṅgamo uposatho nāma nāgarājā.",
+          "classification": "excluded-name",
+          "use": "proper-name-elephant",
+          "speaker": "Buddha’s narrative",
+          "family_ids": [],
+          "quoted_in": [],
+          "grouped_with": [],
+          "grouping_relation": null,
+          "context": "Uposatha is explicitly the name of the elephant-treasure; hatthiratana context confirms the referent.",
+          "limits": "Uposatha is the named elephant; this occurrence is excluded from observance evidence and has no observance family."
+        },
+        {
+          "ref": "dn17:2.5.5",
+          "url": "https://suttacentral.net/dn17/pli/ms#2.5.5",
+          "original": "caturāsīti nāgasahassāni ahesuṁ sovaṇṇālaṅkārāni sovaṇṇadhajāni hemajālapaṭicchannāni uposathanāgarājappamukhāni;",
+          "classification": "excluded-name",
+          "use": "proper-name-elephant",
+          "speaker": "Buddha’s narrative",
+          "family_ids": [],
+          "quoted_in": [],
+          "grouped_with": [],
+          "grouping_relation": null,
+          "context": "Uposatha leads the elephants in the inventory of possessions.",
+          "limits": "Uposatha is the named elephant; this occurrence is excluded from observance evidence and has no observance family."
+        },
+        {
+          "ref": "dn17:2.10.11",
+          "url": "https://suttacentral.net/dn17/pli/ms#2.10.11",
+          "original": "Imāni te, deva, caturāsīti nāgasahassāni sovaṇṇālaṅkārāni sovaṇṇadhajāni hemajālapaṭicchannāni uposathanāgarājappamukhāni.",
+          "classification": "excluded-name",
+          "use": "proper-name-elephant",
+          "speaker": "Queen Subhaddā quoted by the Buddha",
+          "family_ids": [],
+          "quoted_in": [],
+          "grouped_with": [],
+          "grouping_relation": null,
+          "context": "The queen initially encourages desire for the king’s possessions and life.",
+          "limits": "Uposatha is the named elephant; this occurrence is excluded from observance evidence and has no observance family."
+        },
+        {
+          "ref": "dn17:2.11.15",
+          "url": "https://suttacentral.net/dn17/pli/ms#2.11.15",
+          "original": "Imāni te, deva, caturāsīti nāgasahassāni sovaṇṇālaṅkārāni sovaṇṇadhajāni hemajālapaṭicchannāni uposathanāgarājappamukhāni.",
+          "classification": "excluded-name",
+          "use": "proper-name-elephant",
+          "speaker": "King Mahāsudassana instructing the queen, quoted by the Buddha",
+          "family_ids": [],
+          "quoted_in": [],
+          "grouped_with": [],
+          "grouping_relation": null,
+          "context": "The king supplies a corrected speech encouraging relinquishment of the same possessions.",
+          "limits": "Uposatha is the named elephant; this occurrence is excluded from observance evidence and has no observance family."
+        },
+        {
+          "ref": "dn17:2.12.12",
+          "url": "https://suttacentral.net/dn17/pli/ms#2.12.12",
+          "original": "Imāni te, deva, caturāsīti nāgasahassāni sovaṇṇālaṅkārāni sovaṇṇadhajāni hemajālapaṭicchannāni uposathanāgarājappamukhāni.",
+          "classification": "excluded-name",
+          "use": "proper-name-elephant",
+          "speaker": "Queen Subhaddā repeating the correction, quoted by the Buddha",
+          "family_ids": [],
+          "quoted_in": [],
+          "grouped_with": [],
+          "grouping_relation": null,
+          "context": "The queen adopts the correction and urges relinquishment.",
+          "limits": "Uposatha is the named elephant; this occurrence is excluded from observance evidence and has no observance family."
+        },
+        {
+          "ref": "dn17:2.14.4",
+          "url": "https://suttacentral.net/dn17/pli/ms#2.14.4",
+          "original": "Mama tāni caturāsīti nagarasahassāni kusāvatīrājadhānippamukhāni, mama tāni caturāsīti pāsādasahassāni dhammapāsādappamukhāni, mama tāni caturāsīti kūṭāgārasahassāni mahāviyūhakūṭāgārappamukhāni, mama tāni caturāsīti pallaṅkasahassāni sovaṇṇamayāni rūpiyamayāni dantamayāni sāramayāni gonakatthatāni paṭikatthatāni paṭalikatthatāni kadalimigapavarapaccattharaṇāni sauttaracchadāni ubhatolohitakūpadhānāni, mama tāni caturāsīti nāgasahassāni sovaṇṇālaṅkārāni sovaṇṇadhajāni hemajālapaṭicchannāni uposathanāgarājappamukhāni, mama tāni caturāsīti assasahassāni sovaṇṇālaṅkārāni sovaṇṇadhajāni hemajālapaṭicchannāni valāhakaassarājappamukhāni, mama tāni caturāsīti rathasahassāni sīhacammaparivārāni byagghacammaparivārāni dīpicammaparivārāni paṇḍukambalaparivārāni sovaṇṇālaṅkārāni sovaṇṇadhajāni hemajālapaṭicchannāni vejayantarathappamukhāni, mama tāni caturāsīti maṇisahassāni maṇiratanappamukhāni, mama tāni caturāsīti itthisahassāni subhaddādevippamukhāni, mama tāni caturāsīti gahapatisahassāni gahapatiratanappamukhāni, mama tāni caturāsīti khattiyasahassāni anuyantāni pariṇāyakaratanappamukhāni, mama tāni caturāsīti dhenusahassāni duhasandanāni kaṁsūpadhāraṇāni, mama tāni caturāsīti vatthakoṭisahassāni khomasukhumānaṁ kappāsikasukhumānaṁ koseyyasukhumānaṁ kambalasukhumānaṁ, mama tāni caturāsīti thālipākasahassāni sāyaṁ pātaṁ bhattābhihāro abhihariyittha.",
+          "classification": "excluded-name",
+          "use": "proper-name-elephant",
+          "speaker": "Buddha identifying his former possessions",
+          "family_ids": [],
+          "quoted_in": [],
+          "grouped_with": [],
+          "grouping_relation": null,
+          "context": "The elephant is in the list of former possessions after identification with Mahāsudassana.",
+          "limits": "Uposatha is the named elephant; this occurrence is excluded from observance evidence and has no observance family."
+        },
+        {
+          "ref": "dn17:2.15.5",
+          "url": "https://suttacentral.net/dn17/pli/ms#2.15.5",
+          "original": "Tesaṁ kho panānanda, caturāsīti nāgasahassānaṁ ekoyeva so nāgo hoti, yaṁ tena samayena abhiruhāmi yadidaṁ uposatho nāgarājā.",
+          "classification": "excluded-name",
+          "use": "proper-name-elephant",
+          "speaker": "Buddha reflecting on former possessions",
+          "family_ids": [],
+          "quoted_in": [],
+          "grouped_with": [],
+          "grouping_relation": null,
+          "context": "Of the many elephants, only Uposatha was ridden at a time; the context concerns relinquishment and impermanence.",
+          "limits": "Uposatha is the named elephant; this occurrence is excluded from observance evidence and has no observance family."
+        }
+      ]
+    },
+    {
+      "uid": "dn18",
+      "label": "DN 18 — Janavasabha",
+      "url": "https://suttacentral.net/dn18/pli/ms",
+      "review_source": "digha-review.json",
+      "context_review": "complete displayed English discourse read, including received abbreviations; all concept hits and selected context checked in Pāli",
+      "review_language": "en (Sujato, complete displayed text) + selected pi",
+      "mapping_status": "bounded lexical-source mapping; full semantic inventory not certified",
+      "family_ids": [
+        "def-calendar",
+        "def-teaching"
+      ],
+      "formulation_ids": [
+        "UPO-P043"
+      ],
+      "grouping_note": "UPO-P043 preserves the rains-entry divine-council frame, with its reporting speaker.",
+      "limits": "The full-moon rains-entry date locates a divine council. It does not describe the gods undertaking eight factors or reciting a monastic code. Keep Janavasabha’s report, its nested speakers and the closing statement of the Buddha’s direct knowledge distinct.",
+      "occurrences": [
+        {
+          "ref": "dn18:12.1",
+          "url": "https://suttacentral.net/dn18/pli/ms#12.1",
+          "original": "Purimāni, bhante, divasāni purimatarāni tadahuposathe pannarase vassūpanāyikāya puṇṇāya puṇṇamāya rattiyā kevalakappā ca devā tāvatiṁsā sudhammāyaṁ sabhāyaṁ sannisinnā honti sannipatitā.",
+          "classification": "observance",
+          "use": "divine-assembly-calendar",
+          "speaker": "Janavasabha’s report as narrated by the Buddha to Ānanda",
+          "family_ids": [
+            "def-calendar",
+            "def-teaching"
+          ],
+          "quoted_in": [
+            "UPO-P043"
+          ],
+          "grouped_with": [],
+          "grouping_relation": null,
+          "context": "Divine council on the fifteenth full-moon observance at entry into the rains. See 29 for the transmission chain and the Buddha’s direct knowledge.",
+          "limits": "The full-moon rains-entry date locates a divine council. It does not describe the gods undertaking eight factors or reciting a monastic code. Keep Janavasabha’s report, its nested speakers and the closing statement of the Buddha’s direct knowledge distinct."
+        }
+      ]
+    },
+    {
+      "uid": "dn19",
+      "label": "DN 19 — Mahāgovinda",
+      "url": "https://suttacentral.net/dn19/pli/ms",
+      "review_source": "digha-review.json",
+      "context_review": "complete displayed English discourse read, including received abbreviations; all concept hits and selected context checked in Pāli",
+      "review_language": "en (Sujato, complete displayed text) + selected pi",
+      "mapping_status": "bounded lexical-source mapping; full semantic inventory not certified",
+      "family_ids": [
+        "def-calendar",
+        "def-teaching"
+      ],
+      "formulation_ids": [
+        "UPO-P044"
+      ],
+      "grouping_note": "UPO-P044 preserves the distinct pavāraṇā divine-council frame. It does not classify the separate upavutthassa lead.",
+      "limits": "The pavāraṇā date locates the reported divine council without describing that procedure being performed by gods. Keep Pañcasikha’s report distinct from its nested Mahāgovinda story. The final limit applies to the former brahmacariya as a whole; the separate upavutthassa verse remains unresolved.",
+      "occurrences": [
+        {
+          "ref": "dn19:2.1",
+          "url": "https://suttacentral.net/dn19/pli/ms#2.1",
+          "original": "“Purimāni, bhante, divasāni purimatarāni tadahuposathe pannarase pavāraṇāya puṇṇāya puṇṇamāya rattiyā kevalakappā ca devā tāvatiṁsā sudhammāyaṁ sabhāyaṁ sannisinnā honti sannipatitā;",
+          "classification": "observance",
+          "use": "divine-assembly-calendar",
+          "speaker": "Pañcasikha reporting to the Buddha",
+          "family_ids": [
+            "def-calendar",
+            "def-teaching"
+          ],
+          "quoted_in": [
+            "UPO-P044"
+          ],
+          "grouped_with": [],
+          "grouping_relation": null,
+          "context": "Divine council on the fifteenth full-moon observance of pavāraṇā. Preserve the difference from DN18’s vassūpanāyikā.",
+          "limits": "The pavāraṇā date locates the reported divine council without describing that procedure being performed by gods. Keep Pañcasikha’s report distinct from its nested Mahāgovinda story. The final limit applies to the former brahmacariya as a whole; the separate upavutthassa verse remains unresolved."
+        },
+        {
+          "ref": "dn19:47.24",
+          "url": "https://suttacentral.net/dn19/pli/ms#47.24",
+          "original": "“Upavutthassa me pubbe,",
+          "classification": "related-form-lead",
+          "use": "related-form-unresolved",
+          "speaker": "Mahāgovinda addressing Reṇu inside Sanaṅkumāra’s story reported by Pañcasikha",
+          "family_ids": [],
+          "quoted_in": [],
+          "grouped_with": [],
+          "grouping_relation": null,
+          "context": "The verse recalls the sacrificial fire before Brahmā appeared. The broader narrative has a four-month compassion retreat with a meal-bearer (38.8–9; 39.7–8; 43.1–6). Sujato renders the line in terms of retreat. Whether a distinct fasting/observance sense should be entered here needs lexical review.",
+          "limits": "No semantic family assigned. Upavutthassa occurs in a sacrificial/retreat recollection. Do not infer a monthly observance, eight factors or four-month fast. The broader retreat includes a meal-bearer."
+        }
+      ]
+    },
+    {
+      "uid": "dn30",
+      "label": "DN 30 — Lakkhaṇa",
+      "url": "https://suttacentral.net/dn30/pli/ms",
+      "review_source": "digha-review.json",
+      "context_review": "complete displayed English discourse read, including received abbreviations; all concept hits and selected context checked in Pāli",
+      "review_language": "en (Sujato, complete displayed text) + selected pi",
+      "mapping_status": "bounded lexical-source mapping; full semantic inventory not certified",
+      "family_ids": [
+        "def-fruit"
+      ],
+      "formulation_ids": [
+        "UPO-P045",
+        "UPO-P046"
+      ],
+      "grouping_note": "UPO-P045 and UPO-P046 retain firmness and leadership separately. The verse at 1.6.3 is grouped contextually with UPO-P045, not independently translated or treated as identical wording.",
+      "limits": "Uposatha is one member of a whole accumulated wholesome-conduct cluster. Firm undertaking and leadership are distinct variants. The bodily, heavenly and social results are not promised by isolated observance alone. The internal segmentation of the verse compound remains open.",
+      "occurrences": [
+        {
+          "ref": "dn30:1.4.1",
+          "url": "https://suttacentral.net/dn30/pli/ms#1.4.1",
+          "original": "Yampi, bhikkhave, tathāgato purimaṁ jātiṁ purimaṁ bhavaṁ purimaṁ niketaṁ pubbe manussabhūto samāno daḷhasamādāno ahosi kusalesu dhammesu, avatthitasamādāno kāyasucarite vacīsucarite manosucarite dānasaṁvibhāge sīlasamādāne uposathupavāse matteyyatāya petteyyatāya sāmaññatāya brahmaññatāya kule jeṭṭhāpacāyitāya aññataraññataresu ca adhikusalesu dhammesu.",
+          "classification": "observance",
+          "use": "wholesome-conduct-cluster",
+          "speaker": "Buddha addressing monks",
+          "family_ids": [
+            "def-fruit"
+          ],
+          "quoted_in": [
+            "UPO-P045"
+          ],
+          "grouped_with": [],
+          "grouping_relation": null,
+          "context": "Firm and steady undertaking in former human lives, with uposathupavāsa among the practices. Following lines link the accumulated action cluster with heaven and well-planted feet.",
+          "limits": "Uposatha is one member of a whole accumulated wholesome-conduct cluster. Firm undertaking and leadership are distinct variants. The bodily, heavenly and social results are not promised by isolated observance alone. The internal segmentation of the verse compound remains open."
+        },
+        {
+          "ref": "dn30:1.6.3",
+          "url": "https://suttacentral.net/dn30/pli/ms#1.6.3",
+          "original": "Soceyyasīlālayuposathesu ca;",
+          "classification": "observance",
+          "use": "verse-conduct-cluster",
+          "speaker": "Verse introduced by Tatthetaṁ vuccati after the Buddha’s prose",
+          "family_ids": [
+            "def-fruit"
+          ],
+          "quoted_in": [],
+          "grouped_with": [
+            "UPO-P045"
+          ],
+          "grouping_relation": "contextual verse grouping only, not an independently translated or identical formulation",
+          "context": "Verse echoes the broad ethical cluster. Preserve soceyyasīlālayuposathesu verbatim; segmentation involving ālaya is not independently resolved here.",
+          "limits": "The compound soceyyasīlālayuposathesu is preserved exactly; internal segmentation, including ālaya, remains unresolved. No standalone EBS verse translation is implied."
+        },
+        {
+          "ref": "dn30:2.13.2",
+          "url": "https://suttacentral.net/dn30/pli/ms#2.13.2",
+          "original": "bahujanapubbaṅgamo ahosi kusalesu dhammesu bahujanapāmokkho kāyasucarite vacīsucarite manosucarite dānasaṁvibhāge sīlasamādāne uposathupavāse matteyyatāya petteyyatāya sāmaññatāya brahmaññatāya kule jeṭṭhāpacāyitāya aññataraññataresu ca adhikusalesu dhammesu.",
+          "classification": "observance",
+          "use": "wholesome-leadership-cluster",
+          "speaker": "Buddha addressing monks",
+          "family_ids": [
+            "def-fruit"
+          ],
+          "quoted_in": [
+            "UPO-P046"
+          ],
+          "grouped_with": [],
+          "grouping_relation": null,
+          "context": "A forerunner and leader among many in the same practices; the cluster is associated with a turban-like head and a following in royal/Buddha alternatives.",
+          "limits": "Uposatha is one member of a whole accumulated wholesome-conduct cluster. Firm undertaking and leadership are distinct variants. The bodily, heavenly and social results are not promised by isolated observance alone. The internal segmentation of the verse compound remains open."
+        }
+      ]
+    },
+    {
+      "uid": "mn110",
+      "label": "MN 110 — Cūḷapuṇṇama",
+      "url": "https://suttacentral.net/mn110/pli/ms",
+      "review_source": "core-review.json",
+      "context_review": "complete available discourse context read, including received abbreviations",
+      "review_language": "en + selected pi",
+      "mapping_status": "bounded lexical-source mapping; full semantic inventory not certified",
+      "family_ids": [
+        "def-calendar",
+        "def-teaching"
+      ],
+      "formulation_ids": [
+        "UPO-P029"
+      ],
+      "grouping_note": "The exact full-moon setting formula recurs; the discourse’s distinct ethical teaching is not thereby a new uposatha definition.",
+      "limits": "The full-moon frame dates teaching on true and untrue persons. It supplies no new uposatha factor list or automatic attainment claim. Reported nihilistic views are attributed to the untrue person and are not endorsed.",
+      "occurrences": [
+        {
+          "ref": "mn110:2.1",
+          "url": "https://suttacentral.net/mn110/pli/ms#2.1",
+          "original": "Tena kho pana samayena bhagavā tadahuposathe pannarase puṇṇāya puṇṇamāya rattiyā bhikkhusaṅghaparivuto abbhokāse nisinno hoti.",
+          "classification": "observance",
+          "use": "Narrator’s full-moon teaching setting",
+          "speaker": "Narrator",
+          "family_ids": [
+            "def-calendar",
+            "def-teaching"
+          ],
+          "quoted_in": [],
+          "grouped_with": [
+            "UPO-P029"
+          ],
+          "grouping_relation": "shared full-moon teaching frame",
+          "limits": "The full-moon frame dates teaching on true and untrue persons. It supplies no new uposatha factor list or automatic attainment claim. Reported nihilistic views are attributed to the untrue person and are not endorsed."
+        }
+      ]
+    },
+    {
+      "uid": "mn129",
+      "label": "MN 129 — Bālapaṇḍita",
+      "url": "https://suttacentral.net/mn129/pli/ms",
+      "review_source": "core-review.json",
+      "context_review": "complete available discourse context read, including received abbreviations",
+      "review_language": "en + selected pi",
+      "mapping_status": "bounded lexical-source mapping; full semantic inventory not certified",
+      "family_ids": [
+        "def-calendar"
+      ],
+      "formulation_ids": [
+        "UPO-P042"
+      ],
+      "grouping_note": "Royal observance/wheel-setting variant; the context is a comparison of pleasures. Retain both narrative and quoted-recollection occurrences.",
+      "limits": "The royal observance occurs inside the Buddha’s comparison of royal and heavenly pleasure. The elephant Uposatha is a proper name. Neither the royal formula nor the name establishes observance alone as the cause of treasures or heavenly rebirth.",
+      "occurrences": [
+        {
+          "ref": "mn129:34.2",
+          "url": "https://suttacentral.net/mn129/pli/ms#34.2",
+          "original": "Idha, bhikkhave, rañño khattiyassa muddhāvasittassa tadahuposathe pannarase sīsaṁnhātassa uposathikassa uparipāsādavaragatassa dibbaṁ cakkaratanaṁ pātubhavati sahassāraṁ sanemikaṁ sanābhikaṁ sabbākāraparipūraṁ.",
+          "classification": "observance",
+          "use": "Buddha’s wheel-turning-king comparison",
+          "speaker": "Buddha’s wheel-turning-king comparison",
+          "family_ids": [
+            "def-calendar"
+          ],
+          "quoted_in": [],
+          "grouped_with": [
+            "UPO-P042"
+          ],
+          "grouping_relation": "royal observance/wheel-setting variant",
+          "limits": "The whole comparison contrasts royal and heavenly pleasure; no universal causal promise follows from the setting."
+        },
+        {
+          "ref": "mn129:34.4",
+          "url": "https://suttacentral.net/mn129/pli/ms#34.4",
+          "original": "‘sutaṁ kho pana metaṁ yassa rañño khattiyassa muddhāvasittassa tadahuposathe pannarase sīsaṁnhātassa uposathikassa uparipāsādavaragatassa dibbaṁ cakkaratanaṁ pātubhavati sahassāraṁ sanemikaṁ sanābhikaṁ sabbākāraparipūraṁ, so hoti rājā cakkavattīti.",
+          "classification": "observance",
+          "use": "The king’s quoted recollection inside the Buddha’s comparison",
+          "speaker": "King’s recollection quoted inside the Buddha’s comparison",
+          "family_ids": [
+            "def-calendar"
+          ],
+          "quoted_in": [],
+          "grouped_with": [
+            "UPO-P042"
+          ],
+          "grouping_relation": "royal observance/wheel-setting variant",
+          "limits": "The whole comparison contrasts royal and heavenly pleasure; no universal causal promise follows from the setting."
+        },
+        {
+          "ref": "mn129:36.2",
+          "url": "https://suttacentral.net/mn129/pli/ms#36.2",
+          "original": "sabbaseto sattappatiṭṭho iddhimā vehāsaṅgamo uposatho nāma nāgarājā.",
+          "classification": "excluded-name",
+          "use": "Elephant-treasure named Uposatha; not an observance",
+          "speaker": "Buddha’s wheel-turning-king comparison",
+          "family_ids": [],
+          "quoted_in": [],
+          "grouped_with": [],
+          "grouping_relation": null,
+          "limits": "Explicit name of the elephant-treasure, not an observance. Retained as lexical evidence with no assigned observance family."
+        }
+      ]
+    },
+    {
+      "uid": "mn146",
+      "label": "MN 146 — Nandakovāda",
+      "url": "https://suttacentral.net/mn146/pli/ms",
+      "review_source": "core-review.json",
+      "context_review": "complete available discourse context read, including received abbreviations",
+      "review_language": "en + selected pi",
+      "mapping_status": "bounded lexical-source mapping; full semantic inventory not certified",
+      "family_ids": [
+        "def-calendar",
+        "def-path"
+      ],
+      "formulation_ids": [
+        "UPO-P050",
+        "UPO-P051"
+      ],
+      "grouping_note": "UPO-P050 and UPO-P051 are paired moon similes. Do not group their dates as actual meeting dates under the generic full-moon frame.",
+      "limits": "Both observance dates occur inside moon similes introduced by seyyathāpi; neither explicitly dates the actual meeting. The final stream-entry report follows repeated Nandaka instruction, without an eight-factor observance being stated as its cause.",
+      "occurrences": [
+        {
+          "ref": "mn146:15.2",
+          "url": "https://suttacentral.net/mn146/pli/ms#15.2",
+          "original": "“seyyathāpi, bhikkhave, tadahuposathe cātuddase na hoti bahuno janassa kaṅkhā vā vimati vā:",
+          "classification": "observance",
+          "use": "Buddha’s moon comparison; no actual meeting date is asserted",
+          "speaker": "Buddha addressing the monks after the nuns leave",
+          "family_ids": [
+            "def-calendar"
+          ],
+          "quoted_in": [
+            "UPO-P050"
+          ],
+          "grouped_with": [],
+          "grouping_relation": null,
+          "limits": "Date inside a moon simile, not a narrated meeting date. Fulfilment and the final reported attainment must not be attributed to an unstated eight-factor observance."
+        },
+        {
+          "ref": "mn146:27.2",
+          "url": "https://suttacentral.net/mn146/pli/ms#27.2",
+          "original": "“seyyathāpi, bhikkhave, tadahuposathe pannarase na hoti bahuno janassa kaṅkhā vā vimati vā:",
+          "classification": "observance",
+          "use": "Buddha’s moon comparison; no actual meeting date is asserted",
+          "speaker": "Buddha addressing the monks after the nuns leave",
+          "family_ids": [
+            "def-calendar",
+            "def-path"
+          ],
+          "quoted_in": [
+            "UPO-P051"
+          ],
+          "grouped_with": [],
+          "grouping_relation": null,
+          "limits": "Date inside a moon simile, not a narrated meeting date. Fulfilment and the final reported attainment must not be attributed to an unstated eight-factor observance."
+        }
+      ]
+    },
+    {
+      "uid": "sn2.25",
+      "label": "SN 2.25 — Jantu",
+      "url": "https://suttacentral.net/sn2.25/pli/ms",
+      "review_source": "core-review.json",
+      "context_review": "complete available discourse context read, including received abbreviations",
+      "review_language": "pi/en",
+      "mapping_status": "bounded lexical-source mapping; full semantic inventory not certified",
+      "family_ids": [
+        "def-calendar",
+        "def-teaching"
+      ],
+      "formulation_ids": [
+        "UPO-P029",
+        "UPO-P038"
+      ],
+      "grouping_note": "Same broad dated-teaching/admonition family only; not repeated wording or the same speaker as the representative extracts.",
+      "limits": "Jantu, not the Buddha, speaks the admonition. His criticism is explicitly limited to negligent individuals and is followed by homage to the diligent. The date does not prescribe an eight-factor observance.",
+      "occurrences": [
+        {
+          "ref": "sn2.25:2.1",
+          "url": "https://suttacentral.net/sn2.25/pli/ms#2.1",
+          "original": "Atha kho jantu devaputto tadahuposathe pannarase yena te bhikkhū tenupasaṅkami; upasaṅkamitvā te bhikkhū gāthāhi ajjhabhāsi:",
+          "classification": "observance",
+          "use": "Narrator dates Jantu’s admonition to negligent monks",
+          "speaker": "Narrator introducing Jantu’s verses",
+          "family_ids": [
+            "def-calendar",
+            "def-teaching"
+          ],
+          "quoted_in": [],
+          "grouped_with": [
+            "UPO-P029",
+            "UPO-P038"
+          ],
+          "grouping_relation": "same broad dated teaching/admonition family only, not shared wording",
+          "limits": "Jantu criticizes selected negligent monks, not the whole Saṅgha; no Buddha speech or special observance rule is present."
+        }
+      ]
+    },
+    {
+      "uid": "sn8.7",
+      "label": "SN 8.7 — Pavāraṇā",
+      "url": "https://suttacentral.net/sn8.7/pli/ms",
+      "review_source": "core-review.json",
+      "context_review": "complete available discourse context read, including received abbreviations",
+      "review_language": "pi/en",
+      "mapping_status": "bounded lexical-source mapping; full semantic inventory not certified",
+      "family_ids": [
+        "def-calendar",
+        "def-community",
+        "def-teaching"
+      ],
+      "formulation_ids": [
+        "UPO-P030",
+        "UPO-P055"
+      ],
+      "grouping_note": "Related pavāraṇā frame; UPO-P055 retains the invitation to criticism. Preserve the absence of the full-moon-night phrase in SN 8.7.",
+      "limits": "The frame explicitly says pavāraṇāya but lacks puṇṇāya puṇṇamāya rattiyā. About five hundred monks are already called arahants at the opening. The invitation to criticism is not identified here with Pātimokkha recitation or with the different teaching in Sn 3.12.",
+      "occurrences": [
+        {
+          "ref": "sn8.7:1.2",
+          "url": "https://suttacentral.net/sn8.7/pli/ms#1.2",
+          "original": "Tena kho pana samayena bhagavā tadahuposathe pannarase pavāraṇāya bhikkhusaṅghaparivuto abbhokāse nisinno hoti.",
+          "classification": "observance",
+          "use": "Narrator dates a pavāraṇā invitation in an assembly already described as arahants",
+          "speaker": "Narrator",
+          "family_ids": [
+            "def-calendar",
+            "def-community"
+          ],
+          "quoted_in": [
+            "UPO-P055"
+          ],
+          "grouped_with": [
+            "UPO-P030"
+          ],
+          "grouping_relation": "related pavāraṇā frame; distinct invitation wording is quoted in UPO-P055",
+          "limits": "Pavāraṇā is explicit; the full-moon-night phrase is absent. The assembly is already described as arahants; do not identify this procedure with Pātimokkha recitation or Sn 3.12."
+        }
+      ]
+    },
+    {
+      "uid": "sn10.5",
+      "label": "SN 10.5 — Sānu",
+      "url": "https://suttacentral.net/sn10.5/pli/ms",
+      "review_source": "core-review.json",
+      "context_review": "complete available discourse context read, including received abbreviations",
+      "review_language": "pi/en",
+      "mapping_status": "bounded lexical-source mapping; full semantic inventory not certified",
+      "family_ids": [
+        "def-calendar",
+        "def-eight",
+        "def-protection"
+      ],
+      "formulation_ids": [
+        "UPO-P023",
+        "UPO-P052",
+        "UPO-P053",
+        "UPO-P054"
+      ],
+      "grouping_note": "The calendar/eight-factor wording is grouped with the existing calendar formulation, while UPO-P052–054 preserve the distinct reported protection, challenge and moral ending. Pāṭihāriyapakkha remains unexpanded.",
+      "limits": "The reported protection specifies both eight-factor observance and brahmacariya. Preserve the mother’s apparent counterexample, the answering warning against evil and the ending about returning to sensuality. The reply’s yakkha attribution is contextual: no new prose speaker tag occurs. Do not import an unmentioned offence, biography or later attainment.",
+      "occurrences": [
+        {
+          "ref": "sn10.5:3.1",
+          "url": "https://suttacentral.net/sn10.5/pli/ms#3.1",
+          "original": "Uposathaṁ upavasanti,",
+          "classification": "observance",
+          "use": "Mother’s report and challenge",
+          "speaker": "Sānu’s mother",
+          "family_ids": [
+            "def-protection",
+            "def-calendar",
+            "def-eight"
+          ],
+          "quoted_in": [
+            "UPO-P052"
+          ],
+          "grouped_with": [
+            "UPO-P023"
+          ],
+          "grouping_relation": "shared calendar/eight-factor wording only; protective claim preserved in its own records",
+          "limits": "Both eight-factor observance and brahmacariya are specified. Preserve the mother’s challenge, reply against evil and closing warning; no unmentioned offence or later attainment may be supplied."
+        },
+        {
+          "ref": "sn10.5:5.1",
+          "url": "https://suttacentral.net/sn10.5/pli/ms#5.1",
+          "original": "Uposathaṁ upavasanti,",
+          "classification": "observance",
+          "use": "Reply contextualized as the yakkhas’ message",
+          "speaker": "Answering voice, contextualized as the yakkhas’ message",
+          "family_ids": [
+            "def-protection",
+            "def-calendar",
+            "def-eight"
+          ],
+          "quoted_in": [
+            "UPO-P053"
+          ],
+          "grouped_with": [
+            "UPO-P023"
+          ],
+          "grouping_relation": "shared calendar/eight-factor wording only; protective claim preserved in its own records",
+          "limits": "Both eight-factor observance and brahmacariya are specified. Preserve the mother’s challenge, reply against evil and closing warning; no unmentioned offence or later attainment may be supplied."
+        }
+      ]
+    },
+    {
+      "uid": "sn22.82",
+      "label": "SN 22.82 — Puṇṇama",
+      "url": "https://suttacentral.net/sn22.82/pli/ms",
+      "review_source": "core-review.json",
+      "context_review": "complete available discourse context read, including received abbreviations",
+      "review_language": "en + selected pi",
+      "mapping_status": "bounded lexical-source mapping; full semantic inventory not certified",
+      "family_ids": [
+        "def-calendar",
+        "def-teaching"
+      ],
+      "formulation_ids": [
+        "UPO-P029"
+      ],
+      "grouping_note": "Full-moon teaching-frame correspondence; the source has ajjhokāse where UPO-P029 has abbhokāse. Keep the different discourse and abbreviated outcome separate.",
+      "limits": "Uposatha dates aggregate inquiry. The thought about not-self deeds affecting a self is corrected rather than endorsed. The abbreviated instructional liberation ending is not itself a report that sixty audience members attained release.",
+      "occurrences": [
+        {
+          "ref": "sn22.82:1.2",
+          "url": "https://suttacentral.net/sn22.82/pli/ms#1.2",
+          "original": "Tena kho pana samayena bhagavā tadahuposathe pannarase puṇṇāya puṇṇamāya rattiyā bhikkhusaṅghaparivuto ajjhokāse nisinno hoti.",
+          "classification": "observance",
+          "use": "Narrator’s full-moon teaching setting",
+          "speaker": "Narrator",
+          "family_ids": [
+            "def-calendar",
+            "def-teaching"
+          ],
+          "quoted_in": [],
+          "grouped_with": [
+            "UPO-P029"
+          ],
+          "grouping_relation": "full-moon frame variant: ajjhokāse rather than abbhokāse",
+          "limits": "Uposatha dates aggregate inquiry. The thought about not-self deeds affecting a self is corrected rather than endorsed. The abbreviated instructional liberation ending is not itself a report that sixty audience members attained release."
+        }
+      ]
+    },
+    {
+      "uid": "an3.37",
+      "label": "AN 3.37 — Catumahārāja",
+      "url": "https://suttacentral.net/an3.37/pli/ms",
+      "review_source": "core-review.json",
+      "context_review": "complete available discourse context read, including received abbreviations",
+      "review_language": "pi/en",
+      "mapping_status": "bounded lexical-source mapping; full semantic inventory not certified",
+      "family_ids": [
+        "def-calendar",
+        "def-eight",
+        "def-fruit",
+        "def-path"
+      ],
+      "formulation_ids": [
+        "UPO-P023",
+        "UPO-P031",
+        "UPO-P047",
+        "UPO-P048",
+        "UPO-P049"
+      ],
+      "grouping_note": "The calendar/eight-factor verse is grouped with existing calendar wording. UPO-P049 retains the greed/hatred/delusion rationale as a variant of the birth/ageing/death rationale represented by UPO-P031.",
+      "limits": "Guardian reports concern respect, observance, vigilance and merit as a cluster. Paṭijāgaronti is not defined as a ninth factor. The Sakka verse is criticized because of remaining greed, hatred and delusion; the same wording is allowed for an arahant. Preserve this rationale separately from AN 3.38.",
+      "occurrences": [
+        {
+          "ref": "an3.37:1.2",
+          "url": "https://suttacentral.net/an3.37/pli/ms#1.2",
+          "original": "‘kacci bahū manussā manussesu matteyyā petteyyā sāmaññā brahmaññā kule jeṭṭhāpacāyino uposathaṁ upavasanti paṭijāgaronti puññāni karontī’ti.",
+          "classification": "observance",
+          "use": "Buddha’s account of guardian inspections, observance, vigilance and merit",
+          "speaker": "Buddha reporting the guardian inspections",
+          "family_ids": [
+            "def-calendar"
+          ],
+          "quoted_in": [],
+          "grouped_with": [
+            "UPO-P047"
+          ],
+          "grouping_relation": "repeated guardian-report wording with different inspecting figures/dates",
+          "limits": "The report combines uposatha with respect, vigilance and merit. It does not enumerate eight factors or create a ninth vigilance factor."
+        },
+        {
+          "ref": "an3.37:1.4",
+          "url": "https://suttacentral.net/an3.37/pli/ms#1.4",
+          "original": "‘kacci bahū manussā manussesu matteyyā petteyyā sāmaññā brahmaññā kule jeṭṭhāpacāyino uposathaṁ upavasanti paṭijāgaronti puññāni karontī’ti.",
+          "classification": "observance",
+          "use": "Buddha’s account of guardian inspections, observance, vigilance and merit",
+          "speaker": "Buddha reporting the guardian inspections",
+          "family_ids": [
+            "def-calendar"
+          ],
+          "quoted_in": [],
+          "grouped_with": [
+            "UPO-P047"
+          ],
+          "grouping_relation": "repeated guardian-report wording with different inspecting figures/dates",
+          "limits": "The report combines uposatha with respect, vigilance and merit. It does not enumerate eight factors or create a ninth vigilance factor."
+        },
+        {
+          "ref": "an3.37:1.5",
+          "url": "https://suttacentral.net/an3.37/pli/ms#1.5",
+          "original": "Tadahu, bhikkhave, uposathe pannarase cattāro mahārājāno sāmaññeva imaṁ lokaṁ anuvicaranti:",
+          "classification": "observance",
+          "use": "Buddha’s account of guardian inspections, observance, vigilance and merit",
+          "speaker": "Buddha reporting the guardian inspections",
+          "family_ids": [
+            "def-calendar"
+          ],
+          "quoted_in": [
+            "UPO-P047"
+          ],
+          "grouped_with": [],
+          "grouping_relation": "repeated guardian-report wording with different inspecting figures/dates",
+          "limits": "The report combines uposatha with respect, vigilance and merit. It does not enumerate eight factors or create a ninth vigilance factor."
+        },
+        {
+          "ref": "an3.37:1.6",
+          "url": "https://suttacentral.net/an3.37/pli/ms#1.6",
+          "original": "‘kacci bahū manussā manussesu matteyyā petteyyā sāmaññā brahmaññā kule jeṭṭhāpacāyino uposathaṁ upavasanti paṭijāgaronti puññāni karontī’ti.",
+          "classification": "observance",
+          "use": "Buddha’s account of guardian inspections, observance, vigilance and merit",
+          "speaker": "Buddha reporting the guardian inspections",
+          "family_ids": [
+            "def-calendar"
+          ],
+          "quoted_in": [
+            "UPO-P047"
+          ],
+          "grouped_with": [],
+          "grouping_relation": "repeated guardian-report wording with different inspecting figures/dates",
+          "limits": "The report combines uposatha with respect, vigilance and merit. It does not enumerate eight factors or create a ninth vigilance factor."
+        },
+        {
+          "ref": "an3.37:2.1",
+          "url": "https://suttacentral.net/an3.37/pli/ms#2.1",
+          "original": "Sace, bhikkhave, appakā honti manussā manussesu matteyyā petteyyā sāmaññā brahmaññā kule jeṭṭhāpacāyino uposathaṁ upavasanti paṭijāgaronti puññāni karonti.",
+          "classification": "observance",
+          "use": "Buddha’s account of the whole conduct cluster and the four kings’ report to the Thirty-three",
+          "speaker": "Buddha’s narrative report",
+          "family_ids": [
+            "def-fruit",
+            "def-calendar"
+          ],
+          "quoted_in": [],
+          "grouped_with": [
+            "UPO-P048"
+          ],
+          "grouping_relation": "same conduct/report context; the negative and positive reports remain distinct",
+          "limits": "The divine response concerns the entire stated conduct cluster, not uposatha alone."
+        },
+        {
+          "ref": "an3.37:2.3",
+          "url": "https://suttacentral.net/an3.37/pli/ms#2.3",
+          "original": "‘appakā kho, mārisā, manussā manussesu matteyyā petteyyā sāmaññā brahmaññā kule jeṭṭhāpacāyino uposathaṁ upavasanti paṭijāgaronti puññāni karontī’ti.",
+          "classification": "observance",
+          "use": "Buddha’s account of the whole conduct cluster and the four kings’ report to the Thirty-three",
+          "speaker": "Four great kings, quoted by the Buddha",
+          "family_ids": [
+            "def-fruit",
+            "def-calendar"
+          ],
+          "quoted_in": [],
+          "grouped_with": [
+            "UPO-P048"
+          ],
+          "grouping_relation": "same conduct/report context; the negative and positive reports remain distinct",
+          "limits": "The divine response concerns the entire stated conduct cluster, not uposatha alone."
+        },
+        {
+          "ref": "an3.37:3.1",
+          "url": "https://suttacentral.net/an3.37/pli/ms#3.1",
+          "original": "Sace pana, bhikkhave, bahū honti manussā manussesu matteyyā petteyyā sāmaññā brahmaññā kule jeṭṭhāpacāyino uposathaṁ upavasanti paṭijāgaronti puññāni karonti.",
+          "classification": "observance",
+          "use": "Buddha’s account of the whole conduct cluster and the four kings’ report to the Thirty-three",
+          "speaker": "Buddha’s narrative report",
+          "family_ids": [
+            "def-fruit",
+            "def-calendar"
+          ],
+          "quoted_in": [
+            "UPO-P048"
+          ],
+          "grouped_with": [],
+          "grouping_relation": "same conduct/report context; the negative and positive reports remain distinct",
+          "limits": "The divine response concerns the entire stated conduct cluster, not uposatha alone."
+        },
+        {
+          "ref": "an3.37:3.3",
+          "url": "https://suttacentral.net/an3.37/pli/ms#3.3",
+          "original": "‘bahū kho, mārisā, manussā manussesu matteyyā petteyyā sāmaññā brahmaññā kule jeṭṭhāpacāyino uposathaṁ upavasanti paṭijāgaronti puññāni karontī’ti.",
+          "classification": "observance",
+          "use": "Buddha’s account of the whole conduct cluster and the four kings’ report to the Thirty-three",
+          "speaker": "Four great kings, quoted by the Buddha",
+          "family_ids": [
+            "def-fruit",
+            "def-calendar"
+          ],
+          "quoted_in": [
+            "UPO-P048"
+          ],
+          "grouped_with": [],
+          "grouping_relation": "same conduct/report context; the negative and positive reports remain distinct",
+          "limits": "The divine response concerns the entire stated conduct cluster, not uposatha alone."
+        },
+        {
+          "ref": "an3.37:5.5",
+          "url": "https://suttacentral.net/an3.37/pli/ms#5.5",
+          "original": "Uposathaṁ upavaseyya,",
+          "classification": "observance",
+          "use": "Sakka’s quoted verse; the Buddha criticizes the speaker’s suitability as final model",
+          "speaker": "Sakka, quoted by the Buddha",
+          "family_ids": [
+            "def-calendar",
+            "def-eight",
+            "def-path"
+          ],
+          "quoted_in": [],
+          "grouped_with": [
+            "UPO-P023",
+            "UPO-P049"
+          ],
+          "grouping_relation": "shared calendar wording and its contextual correction, not identical excerpts",
+          "limits": "The Buddha criticizes Sakka’s suitability to use this self-comparison because greed, hatred and delusion remain; the calendar/eight factors themselves are not rejected."
+        },
+        {
+          "ref": "an3.37:8.5",
+          "url": "https://suttacentral.net/an3.37/pli/ms#8.5",
+          "original": "Uposathaṁ upavaseyya,",
+          "classification": "observance",
+          "use": "Buddha’s quotation of the same verse as fitting an arahant",
+          "speaker": "Buddha quoting the verse as appropriate for an arahant",
+          "family_ids": [
+            "def-calendar",
+            "def-eight",
+            "def-path"
+          ],
+          "quoted_in": [],
+          "grouped_with": [
+            "UPO-P023",
+            "UPO-P049"
+          ],
+          "grouping_relation": "shared calendar wording and corrected model",
+          "limits": "The same verse is suitable for the freed arahant. This does not claim that anyone repeating the verse or observing one day is already an arahant."
+        }
+      ]
+    },
+    {
+      "uid": "an8.20",
+      "label": "AN 8.20 — Uposatha",
+      "url": "https://suttacentral.net/an8.20/pli/ms",
+      "review_source": "core-review.json",
+      "context_review": "complete available discourse context read, including received abbreviations",
+      "review_language": "pi/en",
+      "mapping_status": "bounded lexical-source mapping; full semantic inventory not certified",
+      "family_ids": [
+        "def-community",
+        "def-teaching"
+      ],
+      "formulation_ids": [
+        "UPO-P028"
+      ],
+      "grouping_note": "Same delegation function as Ud 5.5 / UPO-P028. AN 8.20 puts the monks’ instruction before the Buddha’s withdrawal, uses ajjatagge rather than ito paraṁ, and its final impossibility clause mentions only Pātimokkha, omitting Ud 5.5’s uposathaṁ kareyya. The ocean sequence is explicitly abbreviated and has no corresponding concluding udāna.",
+      "limits": "The narrative concerns a corrupt false practitioner and the delegation of communal uposatha/Pātimokkha; purity is not defined as universal arahantship. Received ocean-comparison abbreviations remain unexpanded. The final uddāna title occurrence is excluded.",
+      "occurrences": [
+        {
+          "ref": "an8.20:0.3",
+          "url": "https://suttacentral.net/an8.20/pli/ms#0.3",
+          "original": "Uposathasutta",
+          "classification": "excluded-heading",
+          "use": "Discourse title",
+          "speaker": "Discourse heading; no discourse speaker",
+          "family_ids": [],
+          "quoted_in": [],
+          "grouped_with": [],
+          "grouping_relation": null,
+          "limits": "Discourse heading only; not a doctrinal or narrative observance occurrence."
+        },
+        {
+          "ref": "an8.20:1.2",
+          "url": "https://suttacentral.net/an8.20/pli/ms#1.2",
+          "original": "Tena kho pana samayena bhagavā tadahuposathe bhikkhusaṅghaparivuto nisinno hoti.",
+          "classification": "observance",
+          "use": "Narrator’s monastic assembly setting",
+          "speaker": "Narrator",
+          "family_ids": [
+            "def-community"
+          ],
+          "quoted_in": [],
+          "grouped_with": [
+            "UPO-P028"
+          ],
+          "grouping_relation": "same monastic delegation account/function; see source grouping note for wording differences",
+          "limits": "The frame belongs to the impure-assembly and Pātimokkha account; it is not a lay eight-factor formula."
+        },
+        {
+          "ref": "an8.20:6.2",
+          "url": "https://suttacentral.net/an8.20/pli/ms#6.2",
+          "original": "“tumheva dāni, bhikkhave, uposathaṁ kareyyātha, pātimokkhaṁ uddiseyyātha.",
+          "classification": "observance",
+          "use": "Buddha’s delegation of uposatha and Pātimokkha recitation",
+          "speaker": "Buddha addressing the monks",
+          "family_ids": [
+            "def-community"
+          ],
+          "quoted_in": [],
+          "grouped_with": [
+            "UPO-P028"
+          ],
+          "grouping_relation": "same monastic delegation account/function; see source grouping note for wording differences",
+          "limits": "Preserve the exact AN wording and clause order; group with UPO-P028 without representing it as the Ud 5.5 quotation."
+        },
+        {
+          "ref": "an8.20:6.3",
+          "url": "https://suttacentral.net/an8.20/pli/ms#6.3",
+          "original": "Na dānāhaṁ, bhikkhave, ajjatagge uposathaṁ karissāmi, pātimokkhaṁ uddisissāmi.",
+          "classification": "observance",
+          "use": "Buddha’s delegation of uposatha and Pātimokkha recitation",
+          "speaker": "Buddha addressing the monks",
+          "family_ids": [
+            "def-community"
+          ],
+          "quoted_in": [],
+          "grouped_with": [
+            "UPO-P028"
+          ],
+          "grouping_relation": "same monastic delegation account/function; see source grouping note for wording differences",
+          "limits": "Preserve the exact AN wording and clause order; group with UPO-P028 without representing it as the Ud 5.5 quotation."
+        },
+        {
+          "ref": "an8.20:10.4",
+          "url": "https://suttacentral.net/an8.20/pli/ms#10.4",
+          "original": "pahārādo uposathoti.",
+          "classification": "excluded-summary",
+          "use": "Collection uddāna names Pahārāda and Uposatha; not a body occurrence",
+          "speaker": "Collection summary (uddāna); no discourse speaker",
+          "family_ids": [],
+          "quoted_in": [],
+          "grouped_with": [],
+          "grouping_relation": null,
+          "limits": "Tassuddānaṁ at 10.0 introduces the collection title list; the discourse ends at 9.11. Retained as a summary, not an observance body occurrence."
+        }
+      ],
+      "wording_variants_against_UPO_P028": [
+        {
+          "refs": [
+            "an8.20:6.2",
+            "an8.20:6.3"
+          ],
+          "comparison_refs": [
+            "ud5.5:8.2",
+            "ud5.5:8.3"
+          ],
+          "note": "Instruction to the monks precedes the Buddha’s withdrawal in AN 8.20; the order is reversed in Ud 5.5."
+        },
+        {
+          "refs": [
+            "an8.20:6.3"
+          ],
+          "comparison_refs": [
+            "ud5.5:8.2"
+          ],
+          "note": "AN 8.20 has ajjatagge; Ud 5.5 has ito paraṁ."
+        },
+        {
+          "refs": [
+            "an8.20:6.4"
+          ],
+          "comparison_refs": [
+            "ud5.5:8.4"
+          ],
+          "note": "AN 8.20’s impossibility clause has only pātimokkhaṁ uddiseyya; Ud 5.5 additionally has uposathaṁ kareyya."
+        }
+      ]
+    },
+    {
+      "uid": "snp1.9",
+      "label": "Sn 1.9 — Hemavata",
+      "url": "https://suttacentral.net/snp1.9/pli/ms",
+      "review_source": "core-review.json",
+      "context_review": "complete available discourse context read, including received abbreviations",
+      "review_language": "pi/en",
+      "mapping_status": "bounded lexical-source mapping; full semantic inventory not certified",
+      "family_ids": [
+        "def-calendar",
+        "def-teaching"
+      ],
+      "formulation_ids": [
+        "UPO-P029",
+        "UPO-P038"
+      ],
+      "grouping_note": "Same broad observance-encounter/invitation families only, not repeated wording. The opening speaker is Sātāgira the yakkha.",
+      "limits": "Sātāgira’s announcement dates the invitation and encounter. The later yakkha refuge does not state that they undertook eight factors or attained stream-entry. Keep the yakkhas’ dialogue and the Buddha’s later replies distinct.",
+      "occurrences": [
+        {
+          "ref": "snp1.9:1.1",
+          "url": "https://suttacentral.net/snp1.9/pli/ms#1.1",
+          "original": "“Ajja pannaraso uposatho,",
+          "classification": "observance",
+          "use": "Sātāgira’s announcement and invitation to visit the Buddha",
+          "speaker": "Sātāgira the yakkha",
+          "family_ids": [
+            "def-calendar",
+            "def-teaching"
+          ],
+          "quoted_in": [],
+          "grouped_with": [
+            "UPO-P029",
+            "UPO-P038"
+          ],
+          "grouping_relation": "same broad encounter/invitation families only, not shared wording",
+          "limits": "The date and invitation do not state a yakkha undertaking of eight factors or a stream-entry result."
+        }
+      ]
+    },
+    {
+      "uid": "snp3.12",
+      "label": "Sn 3.12 — Dvayatānupassanā",
+      "url": "https://suttacentral.net/snp3.12/pli/ms",
+      "review_source": "core-review.json",
+      "context_review": "complete available discourse context read, including received abbreviations",
+      "review_language": "en + selected pi",
+      "mapping_status": "bounded lexical-source mapping; full semantic inventory not certified",
+      "family_ids": [
+        "def-calendar",
+        "def-path",
+        "def-teaching"
+      ],
+      "formulation_ids": [
+        "UPO-P029"
+      ],
+      "grouping_note": "The full-moon frame recurs, but the paired-contemplation teaching and about-sixty-monks result are separately reported; not a full parallel to SN 8.7.",
+      "limits": "The full-moon frame does not say pavāraṇā or that all listeners were already arahants. The expectation of final knowledge or non-return requires correct paired contemplation with heedfulness, ardour and resolve. The release of about sixty monks during the teaching is not attributed to calendar observance alone.",
+      "occurrences": [
+        {
+          "ref": "snp3.12:1.3",
+          "url": "https://suttacentral.net/snp3.12/pli/ms#1.3",
+          "original": "Tena kho pana samayena bhagavā tadahuposathe pannarase puṇṇāya puṇṇamāya rattiyā bhikkhusaṅghaparivuto abbhokāse nisinno hoti.",
+          "classification": "observance",
+          "use": "Narrator’s full-moon teaching setting",
+          "speaker": "Narrator",
+          "family_ids": [
+            "def-calendar",
+            "def-teaching"
+          ],
+          "quoted_in": [],
+          "grouped_with": [
+            "UPO-P029"
+          ],
+          "grouping_relation": "shared full-moon teaching frame",
+          "limits": "The full-moon frame does not say pavāraṇā or that all listeners were already arahants. The expectation of final knowledge or non-return requires correct paired contemplation with heedfulness, ardour and resolve. The release of about sixty monks during the teaching is not attributed to calendar observance alone."
+        }
+      ]
+    }
+  ],
+  "remaining_limits": [
+    "The rest of the 49-ID core queue is not semantically mapped by this supplement, regardless of its separately completed context-read status.",
+    "DN 19:47.24 has no assigned semantic family; its related form remains unresolved in the sacrificial/retreat context.",
+    "DN 30:1.6.3 is a contextual verse grouping; internal compound segmentation and standalone translation remain open.",
+    "All non-Pāli comparison judgments must be taken from their separately documented independent reviews, not inferred from these Pāli assignments.",
+    "No complete census of semantic paraphrases or fully deduplicated formulation inventory is claimed."
+  ]
+}

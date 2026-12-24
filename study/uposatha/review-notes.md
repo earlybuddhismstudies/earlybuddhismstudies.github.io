@@ -1,6 +1,53 @@
 # Uposatha: source and editorial review record
 
-Published 24 December 2026. This is a bounded review, not certification of exhaustive early-corpus completion. The current article records 42 distinct complete-context readings, 59 selected source extracts and 15 semantic families; those counts describe different units. Complete-discourse reading does not mean every original-language sentence received independent philological verification.
+Published and expanded 24 December 2026. This is a bounded review, not certification of exhaustive early-corpus completion. The current article records 64 distinct complete-context readings, 76 selected source extracts and 16 semantic families; those counts describe different units. All 49 eligible core Pāli source IDs have a documented context reading. Complete-discourse reading does not mean every original-language sentence received independent philological verification. The latest supplement below supersedes the older pending-source lists preserved in the historical research notes.
+
+
+## Follow-up: core context queue closed, comparative work expanded
+
+### Actual reading scope
+
+The remaining sixteen Pāli contexts were read in the complete displayed Sujato English text at Bilara revision `608381e63a2bfbcdaa81e2624ab7fa5fc39a8eb6`, including received abbreviations. All concept matches and selected surrounding Pāli were checked: DN 2, DN 17, DN 18, DN 19, DN 30, AN 3.37, AN 8.20, MN 110, MN 129, MN 146, SN 10.5, SN 2.25, SN 22.82, SN 8.7, Sn 1.9 and Sn 3.12. This closes the full-context queue for the current 49-source lexical screen; it does not certify complete Pāli philology or semantic deduplication.
+
+Five Chinese originals were independently read in full from official CBETA XML-P5 revision `7a838f655fbcc8232caccf9c155857e658452779`: SĀ 862 (T02.99.219b11–17), SĀ 863 (219b18–27), SĀ 1040 (272a10–b07), SĀ 1325 (364a08–b20), and SĀ²324 (T02.100.482a16–c07). The first two contain no observance vocabulary or instruction. Their cosmological relevance does not make them lexical attestations or complete parallels of AN 3.70. Repeated supporting readings of already logged witnesses are not counted again.
+
+Toh333 was read in the complete 84000 English translation, with no independent Tibetan collation. It adds one explicitly labelled translation-level context record, no Tibetan original-language extract.
+
+This gives 42 previous + 16 Pāli + 5 Chinese + 1 translation-level context = 64 unique records. The formulation reader adds thirteen Pāli and four Chinese extracts, yielding 55 Pāli + 21 Chinese = 76. The new protective function brings the catalogue to sixteen families. Counts remain distinct from the 198 core candidate segments.
+
+### Findings and qualifications
+
+1. **Protection, speakers and conduct.** [SN 10.5](https://suttacentral.net/sn10.5) preserves the mother's report from arahants, her apparent counterexample, the answering reaffirmation and warning against evil, and her closing opposition to returning to sensuality. [SĀ 1325](https://suttacentral.net/sa1325) attributes the report to the Buddha; [SĀ²324](https://suttacentral.net/sa-2.324) attributes it to arahants. Both Chinese openings explicitly narrate a precept breach and both endings narrate a later renunciant path to arahantship. These explanatory episodes are not silently supplied to the Pāli. The protective assertion remains conditional on the conduct described, not an unconditional guarantee or a newly prescribed chant. New primary family: `def-protection`.
+
+2. **Similes do not date a meeting.** [MN 146:15–16 and 27](https://suttacentral.net/mn146/pli/ms#15.2) compares the nuns' development with the fourteenth- and fifteenth-day moons. Their teaching occurs on successive days, but the similes do not expressly identify those days with the depicted observance dates. The final attainment report follows Nandaka's instruction, not a narrated undertaking of eight factors. Anālayo, uploaded volume II, p. 835 n. 82, independently notes the dating limitation. The MN146 parallels listed on p. 831 are leads only in this study, not additional direct reviews.
+
+3. **Cumulative conduct and distinct corrections.** [AN 3.37](https://suttacentral.net/an3.37) joins observance and vigilance with a wider cluster of good conduct; its final correction of Sakka names greed, hatred and delusion. [AN 3.38](https://suttacentral.net/an3.38) instead names birth, ageing, death and suffering. [DN 30:1.4 and 2.13](https://suttacentral.net/dn30/pli/ms#1.4.1) distinguishes firm personal undertaking from leadership in wholesome practice. Its bodily and social results belong to the whole action cluster within the great-man-marks account. They are not effects assigned to observance alone. The internal segmentation of DN30:1.6.3 remains a lexical question.
+
+4. **Institutional acts and shared frames.** [SN 8.7](https://suttacentral.net/sn8.7) narrates an invitation to criticism in an assembly already described as arahants. [Sn 3.12](https://suttacentral.net/snp3.12) has a related outdoor observance frame but different instruction and an attainment report. The shared frame is not proof of one event or a full-discourse parallel. [AN 8.20:6](https://suttacentral.net/an8.20/pli/ms#6.2) and [Ud 5.5:8](https://suttacentral.net/ud5.5/pli/ms#8.2) closely correspond in the recitation instruction, with clause-order, wording and abbreviation differences retained.
+
+5. **Chinese reported rite.** [SĀ 1040](https://suttacentral.net/sa1040) has an unnamed brahmin, observance with giving and merit, no fire rite, and no refuge declaration. Its ethical reply is closer to [AN 10.167](https://suttacentral.net/an10.167) than [AN 10.119](https://suttacentral.net/an10.119). The term directly reinterpreted is 捨行, not a ten-factor lay uposatha. Received 髮 versus the apparatus reading 鬘, the sexual-conduct wording and expansion instructions remain visible in the source review.
+
+6. **Calendar and exclusions.** DN2, DN17, DN18 and DN19 supply different human, royal and divine settings. DN18:12.1 says entry into the rains; DN19:2.1 says pavāraṇā. DN19:47.24, `upavutthassa`, remains a related-form lead in a retreat context. [AN 8.20:10.4](https://suttacentral.net/an8.20/pli/ms#10.4) belongs to the collection summary introduced by `Tassuddānaṁ`. Reclassifying it as `summary` gives five summary exclusions and 198 body candidates, with 49 eligible source IDs unchanged. All 346 raw discovery rows remain traceable.
+
+### Consequences for related EBS studies
+
+The new protective comparison is linked from the Paritta and Rakkhā reader articles as a thematic connection, without treating their terms as synonyms for uposatha or counting a new lexical attestation for either concept. Research Findings RV-01 and the existing Path synthesis were reviewed. Their conclusion and qualifications remain supported: ethical cultivation belongs to mental development, and no mechanical eight-rule guarantee follows. DN30's cumulative results and MN146's teaching outcome do not require a stronger attainment claim. No thesis status or evidence fingerprint was silently refreshed.
+
+### Separate editorial and data review before publication
+
+A separate critical pass reread the changed synthesis and all seventeen new extracts, with fresh context readings of SN10.5, SN8.7, AN3.37, MN146 and the relevant Chinese bodies. It found no substantive doctrinal blocker. P055 was made clearer as an invitation about conduct, with the negatively framed Pāli syntax disclosed. The SĀ1325 request for release at T02.99.364a20 was added as a distinct Chinese narrative detail.
+
+A separate data pass checked 76 unique extract IDs, sixteen primary families with one assignment per extract, 54 exact contiguous full-segment Pāli quotations and one labelled exact substring. All four new Chinese excerpts match the pinned official originals; the seventeen earlier Chinese records match the earlier reviewed dataset. JSON, CSV and rendered quotations were checked together. The log has 64 unique contexts and covers 49/49 eligible core Pāli IDs. These checks do not certify every English translation, morphology, source-language sentence or multilingual corpus.
+
+The structural, definition, source-reference, quotation-label and community-feedback checks passed locally. The definition-candidate engine's existing tests also passed. Broad legacy review flags outside this update remain distinct from errors. The source index was regenerated. Live publication and browser checks are reported separately after deployment.
+
+### Remaining work and reproducibility
+
+Complete mapping and deduplication of all materially distinct formulations, independent Pāli philology and bilingual alignment, collection-wide Chinese equivalent searches and remaining parallel witnesses stay open. Sanskrit SHT Sutta55/manuscript1161 remains a direct-text and early-discourse-provenance task, not a counted primary review. Bibliographic metadata and texts quoted in later collections are not automatically adopted as independent early witnesses. Tibetan original-language work remains open.
+
+The latest successful Concept quality run inspected before this edit was `51679090873` at `4eb0e53`; its change brief covered the preceding Ānāpānasati edit only. A direct Git comparison from the last reviewed Uposatha revision `a44788e` to the integration base `87ebcf3` found no intervening changes in the Uposatha data, renderer, reader or definition profile. The RV-01 brief and current relevant source section were inspected; this continuation does not alter its conclusion.
+
+Source snapshots, hashes and reading bounds are recorded in [followup-provenance.json](followup-provenance.json). Current status belongs to [context-reviews.json](context-reviews.json); discovery files retain their original unreviewed-candidate role. The historical notes below document the earlier research stages and must not be used as current pending-source counts.
 
 
 ---
