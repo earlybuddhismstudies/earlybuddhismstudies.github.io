@@ -566,3 +566,43 @@ body[data-view=course] #workspace .ps-lesson-notice>button{min-height:2.75rem;ma
  body[data-view=course] #workspace .ps-lesson-teaching>button.primary{width:100%}
  body[data-view=course] #workspace .ps-lesson-actions>a{padding:.35rem 0}
 }
+
+/* Optional depth uses the same open editorial style as the short lesson. */
+body[data-view=course] #workspace .ps-lesson-depth,
+body[data-view=course] #workspace .ps-lesson-reference{
+ margin:1.15rem 0;padding:0;border:0;border-top:1px solid var(--ps-rule);
+ background:transparent;box-shadow:none;
+}
+body[data-view=course] #workspace .ps-lesson-depth>summary,
+body[data-view=course] #workspace .ps-lesson-reference>summary{
+ min-height:2.75rem;padding:.65rem .15rem;cursor:pointer;
+ font:600 .9375rem/1.5 var(--ps-sans);color:var(--ps-gold);
+}
+body[data-view=course] #workspace .ps-lesson-depth-content{min-width:0;padding:.1rem 0 .7rem}
+body[data-view=course] #workspace .ps-lesson-depth-content h3{margin:1rem 0 .5rem;font-size:1.25rem}
+body[data-view=course] #workspace .ps-lesson-examples{margin:1rem 0}
+body[data-view=course] #workspace .ps-lesson-examples dt{margin:1rem 0 .3rem;overflow-wrap:anywhere}
+body[data-view=course] #workspace .ps-lesson-examples dd{margin:0;padding:0 0 .7rem;border-bottom:1px solid var(--ps-rule)}
+body[data-view=course] #paper .ps-lesson-examples dd p{margin:.25rem 0}
+body[data-view=course] #paper .ps-lesson-example-note{font:.875rem/1.6 var(--ps-sans);color:var(--ps-soft)}
+body[data-view=course] #workspace .ps-lesson-comparison{
+ width:100%;min-width:0;max-width:100%;table-layout:fixed;border-collapse:collapse;
+ margin:1.1rem 0;border:0;background:transparent;font:.9375rem/1.55 var(--ps-sans);
+}
+body[data-view=course] #workspace .ps-lesson-comparison caption{
+ padding:0 0 .65rem;text-align:left;font-weight:600;color:var(--ps-fg);
+}
+body[data-view=course] #workspace .ps-lesson-comparison th,
+body[data-view=course] #workspace .ps-lesson-comparison td{
+ padding:.6rem .45rem;border:0;border-bottom:1px solid var(--ps-rule);
+ background:transparent;text-align:left;vertical-align:top;overflow-wrap:anywhere;
+}
+body[data-view=course] #workspace .ps-lesson-comparison th[scope=row]{font-weight:400}
+body[data-view=course] #workspace .ps-lesson-comparison .pi{font:400 1rem/1.6 Georgia,"Times New Roman",serif}
+body[data-view=course] #workspace .ps-lesson-examples dt.pi{font:400 1.125rem/1.65 Georgia,"Times New Roman",serif}
+body[data-view=course] #workspace .ps-lesson-reference-step{margin:1rem 0 1.8rem}
+@media(max-width:540px){
+ body[data-view=course] #workspace .ps-lesson-comparison{font-size:.875rem}
+ body[data-view=course] #workspace .ps-lesson-comparison th,
+ body[data-view=course] #workspace .ps-lesson-comparison td{padding:.5rem .3rem}
+}

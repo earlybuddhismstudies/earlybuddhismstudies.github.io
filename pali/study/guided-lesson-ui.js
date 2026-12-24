@@ -1,6 +1,7 @@
 import {createAnswerExercise} from './course-exercise.js?v=lesson-1';
 import {lessonQuestion,selectLessonAnswer,revealLessonHelp,submitLessonAnswer,continueLessonSession,lessonSessionSummary} from './lesson-session.js?v=1';
-import {courseStages,stageForLesson} from './course-outline.js?v=1';
+import {courseStages,stageForLesson} from './course-outline.js?v=2';
+import {createStepDepth} from './lesson-material.js?v=1';
 
 const el=(tag,text='',className='')=>{
  const node=document.createElement(tag);node.textContent=text;node.className=className;return node;
@@ -46,6 +47,16 @@ function previousSessions(lesson,history){
   record.append(el('p',(entry.phase==='complete'?'Completed':'Paused')+' · '+result.completed+'/'+result.total+' questions · '+result.correct+' correct'));
  }
  return record;
+}
+function studyReference(lesson){
+ const notes=el('details','','ps-lesson-reference');notes.append(el('summary','Review the explanations'));
+ for(const step of lesson.steps){
+  const part=el('section','','ps-lesson-reference-step');part.append(el('h3',step.title));
+  for(const text of step.teaching)part.append(el('p',text));
+  const depth=createStepDepth(step);if(depth)part.append(depth);
+  part.append(source(lesson,false,step));notes.append(part);
+ }
+ return notes;
 }
 function otherPractice(){
  const section=el('section','','ps-lesson-other');
@@ -139,7 +150,7 @@ export function createGuidedLesson({lesson,session,history=[],courseProgress=[],
    for(const id of summary.needsPractice){const step=lesson.steps.find(x=>x.id===id);if(step)review.append(el('h3',step.title),el('p',step.explanation))}
    section.append(review);
   }
-  section.append(lesson.pali?readback(lesson):source(lesson,true));
+  section.append(studyReference(lesson),lesson.pali?readback(lesson):source(lesson,true));
   const replay=el('div','','ps-lesson-actions');replay.append(button('Practise again',onRestart));
   section.append(replay);
   if(history.length)section.append(previousSessions(lesson,history));
@@ -154,6 +165,7 @@ export function createGuidedLesson({lesson,session,history=[],courseProgress=[],
   const teaching=el('section','','ps-lesson-teaching'),heading=el('h2',step.title);heading.id='lesson-heading';heading.tabIndex=-1;
   teaching.append(el('p','First, notice this','ps-lesson-meta'),heading);
   for(const text of step.teaching)teaching.append(el('p',text));
+  const depth=createStepDepth(step);if(depth)teaching.append(depth);
   teaching.append(button('Try the question',()=>{persist(lessonQuestion(session));onRender()},true));section.append(teaching);
  }else{
   const task=el('section','','ps-course-task'),heading=el('h2',step.question,'ps-course-question');heading.id='course-question';heading.tabIndex=-1;task.setAttribute('aria-labelledby',heading.id);
@@ -161,6 +173,7 @@ export function createGuidedLesson({lesson,session,history=[],courseProgress=[],
   if(step.prompt){const stimulus=el('div','','ps-course-stimulus'),prompt=el('div',step.prompt,step.promptLanguage==='pi'?'pi':'');prompt.lang=step.promptLanguage||'en';stimulus.setAttribute('data-no-pali-lookup','');stimulus.append(prompt);task.append(stimulus)}
   section.append(task);
   const explanation=el('div','','ps-course-explanation');explanation.append(el('p',step.explanation));
+  const depth=createStepDepth(step);if(depth)explanation.append(depth);
   const feedback=attempt=>({
    message:attempt.assisted?'You used the explanation. This answer is recorded as guided practice with help.':attempt.correct?'Your answer is recorded in this unit.':'Review the explanation below. You can still continue.',
    nextLabel:session.step===lesson.steps.length-1?'Finish unit':'Continue unit'
