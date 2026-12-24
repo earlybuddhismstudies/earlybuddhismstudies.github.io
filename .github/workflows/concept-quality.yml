@@ -14,6 +14,7 @@ on:
       - '*.html'
       - '!project-guide.html'
       - 'scripts/*research_database.py'
+      - 'scripts/*research_impact.py'
       - 'scripts/*study_briefs.py'
       - 'scripts/*concept_quality.py'
       - 'scripts/*concept_definitions.py'
@@ -280,4 +281,18 @@ jobs:
         with:
           name: research-database
           path: research-database/
+          if-no-files-found: error
+      - name: Trace cross-study changes to shared passages
+        env:
+          REVIEW_BASE: ${{ inputs.review_base || github.event.before }}
+        run: |
+          python3 -m unittest discover -s scripts -p test_research_impact.py
+          if [[ "$REVIEW_BASE" =~ ^[0-9a-f]{40}$ && "$REVIEW_BASE" != 0000000000000000000000000000000000000000 ]]; then
+            git fetch --no-tags --depth=1 origin "$REVIEW_BASE" || echo "Baseline unavailable"
+          fi
+          python3 scripts/research_impact.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: research-impact
+          path: research-impact/
           if-no-files-found: error
