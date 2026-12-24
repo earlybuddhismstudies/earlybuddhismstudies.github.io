@@ -56,9 +56,9 @@ def local_path(root, source, href):
         return None
     return result
 
-def audit(root):
+def audit(root, target_path=TARGET):
     root = root.resolve()
-    target = root / TARGET
+    target = root / target_path
     graph = {}
     def reaches(start):
         pending = list(start)
@@ -97,12 +97,13 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
     parser.add_argument("--output", type=Path, default=Path("community-feedback-coverage.json"))
+    parser.add_argument("--target", default=TARGET, help="Local script whose coverage is checked")
     args = parser.parse_args()
-    report = audit(args.root)
+    report = audit(args.root, args.target)
     args.output.write_text(json.dumps(report, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
     print(" | ".join(f"{key}: {len(value)}" for key,value in report.items()))
     if report["missing"]:
-        print("Missing shared feedback entrypoint:")
+        print(f"Missing shared entrypoint {args.target}:")
         for page in report["missing"]:
             print("  "+page)
         return 1
