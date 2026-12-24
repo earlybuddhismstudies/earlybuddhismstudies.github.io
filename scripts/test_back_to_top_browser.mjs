@@ -105,6 +105,32 @@ try{
         assert.ok(await evaluate(`document.querySelector('.ana-main-article')&&
           document.querySelectorAll('#definitions .ana-definition h4').length===17&&
           document.querySelectorAll('.ana-appendix[open]').length===0`),name+' pilot content');
+        // The illustration pilot adds only source-linked, responsive reading aids.
+        const visual=await evaluate(`(async()=>{
+          const figs=[...document.querySelectorAll('.ana-visual-figure')];
+          const imgs=[...document.querySelectorAll('.ana-visual-illustration img')];
+          imgs.forEach(img=>img.loading='eager');
+          await Promise.all(imgs.map(img=>img.decode()));
+          const defs=[...document.querySelectorAll('.ana-visual-table a[href^="#ana-definition-family-"]')];
+          return {figures:figs.length, tables:document.querySelectorAll('.ana-visual-table table').length,
+            images:imgs.map(img=>[img.naturalWidth,img.naturalHeight]),
+            definitionLinks:defs.length, linked:defs.every(a=>document.querySelector(a.hash)?.tagName==='H4'),
+            allFit:figs.every(f=>{
+              const r=f.getBoundingClientRect();
+              return r.left>=-1&&r.right<=innerWidth+1&&f.scrollWidth<=f.clientWidth+2;
+            }),
+            diagramColumns:document.querySelectorAll('.ana-visual-sequence').length,
+            stepLinks:document.querySelectorAll('.ana-visual-table a[lang="pi"]').length};
+        })()`);
+        assert.equal(visual.figures,7,name+' seven new reading aids');
+        assert.equal(visual.tables,3,name+' three new evidence tables');
+        assert.equal(visual.images.length,3,name+' three illustrations');
+        assert.ok(visual.images.every(([w,h])=>w===1536&&h===1024),name+' images decoded');
+        assert.equal(visual.definitionLinks,17,name+' definition map entries');
+        assert.ok(visual.linked&&visual.allFit,name+' definition targets and responsive figures');
+        assert.equal(visual.stepLinks,16,name+' source-linked Pāli steps');
+        assert.equal(visual.diagramColumns,2,name+' both distinct development sequences');
+        console.log(name+' '+width+'px PASS: all illustrations decoded, source links correct, reading aids fit viewport');
         const readingUrl=await evaluate('location.href');
         await evaluate("document.getElementById('ana-mind-body').scrollIntoView({block:'start',behavior:'instant'})");
         await waitFor(()=>evaluate(`(()=>{
