@@ -1,0 +1,40 @@
+name: Vocabulary morphology
+on:
+  push:
+    paths:
+      - '.github/workflows/vocabulary-morphology.yml'
+      - 'scripts/vocabulary_morphology.py'
+      - 'scripts/test_vocabulary_morphology.py'
+      - 'scripts/build-corpus-index.py'
+      - 'scripts/pali_pericopes.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/test_vocabulary_morphology.py
+      - name: Build EBS corpus from pinned Bilara
+        run: |
+          git init -q /tmp/bilara
+          git -C /tmp/bilara remote add origin https://github.com/suttacentral/bilara-data.git
+          git -C /tmp/bilara fetch --depth 1 --filter=blob:none origin f77b67d6433076bbde3649d0a7c733ca8ed5b49c
+          git -C /tmp/bilara sparse-checkout set root/pli/ms/sutta
+          git -C /tmp/bilara checkout -q --detach FETCH_HEAD
+          python3 scripts/build-corpus-index.py /tmp/bilara /tmp/corpus.sqlite
+      - name: Verify and extract DPD release
+        run: |
+          curl -fsSL --retry 2 -o /tmp/dpd.tar.xz https://github.com/digitalpalidictionary/dpd-db/releases/download/v0.4.20261124/dpd.db.tar.xz
+          echo '2dc01e40edd32e61a0ce3236169de15e972275aee9fa032b2e40a1076eaaa267  /tmp/dpd.tar.xz' | sha256sum -c -
+          mkdir /tmp/dpd
+          tar -xJf /tmp/dpd.tar.xz -C /tmp/dpd
+      - name: Index morphology and compare token counts
+        run: python3 scripts/vocabulary_morphology.py /tmp/corpus.sqlite /tmp/dpd/dpd.db /tmp/dpd.tar.xz morphology.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vocabulary-morphology
+          path: morphology.json
+          if-no-files-found: error
