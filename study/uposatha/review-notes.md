@@ -1,0 +1,411 @@
+# Uposatha: source and editorial review record
+
+Published 24 December 2026. This is a bounded review, not certification of exhaustive early-corpus completion. The current article records 42 distinct complete-context readings, 59 selected source extracts and 15 semantic families; those counts describe different units. Complete-discourse reading does not mean every original-language sentence received independent philological verification.
+
+
+---
+
+# Uposatha: independent source audit
+
+Audit date: 2026-12-24. Research notes for the EBS concept page, not an exhaustive corpus register. Original-language extracts below have new, labelled EBS renderings. Modern English translations were consulted, not reproduced at length.
+
+## Reviewed scope
+
+Read the complete displayed text (including received abbreviations) of AN 3.70; AN 8.41–45; AN 9.18; AN 10.46; Sn 2.14; MĀ 202; T87; T88; EĀ 24.6; AN 4.190; SĀ 861; SĀ 1117; T89; and SĀ²46. AN 10.46 and Sn 2.14 were reviewed in Ṭhānissaro's English; the others in Pāli or Chinese. This is 18 individually reviewed discourses, of which SĀ 861 supplies cosmological context rather than an uposatha attestation. Sanskrit/Tibetan texts were not directly reviewed. SĀ 862 and 863 could not be retrieved and remain unreviewed.
+
+## Definition and formulation catalog: strongest witnesses
+
+### AN 3.70 — types, purification, and named recollection observances
+
+[Pāli source](https://dhammatalks.net/suttacentral/sc2016/sc/pi/an3.70.html)
+
+The three explicitly distinguished observances are gopālakuposatha, nigaṇṭhuposatha, and ariyuposatha. The first is criticized for food-centered desire; the second is a Buddhist polemical portrayal, not neutral evidence for historical Jain practice.
+
+`upakkiliṭṭhassa … cittassa upakkamena pariyodapanā` — EBS rendering: “the cleansing of a defiled mind by an effective means.” This is the explanatory opening of noble uposatha, subsequently developed through five recollections and eight factors.
+
+The named recollection observances are brahmuposatha (here recollecting the Buddha), dhammuposatha, saṅghuposatha, sīluposatha, and devatuposatha. Do not equate the first with loving-kindness solely because it contains *brahma*. The five objects are Buddha, Dhamma, Saṅgha, one's own ethical conduct, and deities. Generosity is included among the five qualities recalled in the deity contemplation, not as a sixth independent recollection.
+
+The discourse describes clarification/confidence of mind, joy, and abandonment of mental defilements; it does not explicitly identify every such episode with jhāna or irreversible liberation. Recollections precede the eight factors in this version. All five cleansing similes and heavenly rewards belong to the received text.
+
+### AN 8.41 — eight factors, following arahants in the relevant respect
+
+[Pāli source](https://dhammatalks.net/suttacentral/sc2016/sc/pi/an8.41.html)
+
+`Imināpaṅgena arahataṃ anukaromi` — EBS rendering: “In this respect I follow the example of the arahants.”
+
+Eight factors: refraining from killing, taking the ungiven, sexual intercourse, false speech, intoxicating drinks, untimely food, entertainment/adornment, and high/luxurious beds. Killing is explicitly replaced by care for all living beings; truthful reliability is positive content in the speech factor. Celibacy, not merely avoidance of sexual misconduct, is the third factor. Each undertaking is framed for the present day and night; the model arahants maintain these qualities for life.
+
+`ekabhattiko rattūparato virato vikālabhojanā` — EBS rendering: “eating in one meal period, abstaining at night, refraining from eating at the wrong time.” The interpretation of *ekabhattika* should remain transparent rather than silently settling the one-meal/one-part-of-day translation issue.
+
+The final factor expressly allows simple bedding, a small bed or grass spread. AN 8.41 does not itself impose an all-night vigil. This is a bounded claim about this witness; T87 has a stronger wakefulness exhortation.
+
+### AN 8.42–45 — rewards and scope of beneficiaries
+
+[AN 8.42](https://dhammatalks.net/suttacentral/sc2016/sc/pi/an8.42.html), [AN 8.43](https://dhammatalks.net/suttacentral/sc2016/sc/pi/an8.43.html), [AN 8.44](https://dhammatalks.net/suttacentral/sc2016/sc/pi/an8.44.html), [AN 8.45](https://dhammatalks.net/suttacentral/sc2016/sc/pi/an8.45.html).
+
+AN 8.42 develops the eight-factor exposition into heavenly rewards, comparing royal dominion over sixteen countries with the observance's worth. AN 8.43 addresses Visākhā and AN 8.45 Bojjhā, with related eight-factor and reward material. The received Pāli abbreviates repeated factors and sometimes heavenly descriptions; distinguish those abbreviations from verbatim expanded quotation.
+
+The reward passages explicitly envisage either a woman or a man reborn among the deities after bodily death. Present this as the discourse's religious claim. Reducing it to a metaphor for present emotional wellbeing changes the content.
+
+AN 8.44 affirms benefits across all four social classes and imagines even sal trees benefiting *if* they could observe. It does not assert that trees actually undertake precepts. These are extensions of applicability, not additional factors or a new definition of ethical conduct.
+
+### AN 9.18 — nine-factor observance
+
+[Pāli source](https://dhammatalks.net/suttacentral/sc2016/sc/pi/an9.18.html)
+
+This explicitly defines a nine-factor uposatha. The ninth is boundless loving-kindness pervading all directions, above, below, and across, without hostility or harmful intent. It is not a ninth prohibition. The first eight remain the arahant-emulation pattern. Parts of the received text are abbreviated and should not be silently presented as full manuscript wording.
+
+`Iminā navamena aṅgena samannāgato hoti` — EBS rendering: “One is endowed with this ninth factor.”
+
+### AN 10.46 — diligence and attainment, not an automatic eight-rule guarantee
+
+[English source](https://www.dhammatalks.org/suttas/AN/AN10_46.html)
+
+The Buddha asks whether the Sakyans observe the eight-factor uposatha; they answer that they do so inconsistently. The discourse contrasts accumulating money with following his instruction diligently. The duration is progressively shortened from ten years to one day and night. The promised results include, at minimum, stream-entry, within a statement qualified by heedfulness, ardency, resolution, and practising as instructed.
+
+It therefore supports a serious relationship between observance and the liberating path. It does not say that merely ticking eight external rules for twenty-four hours automatically establishes stream-entry. Conversely, do not erase its strong attainment claim by saying the text offers only temporary relaxation.
+
+### Sn 2.14 — lay observance, calendar, and generosity
+
+[English source](https://www.dhammatalks.org/suttas/KN/StNp/StNp2_14.html)
+
+The setting is Dhammika's request for the conduct of both monastic and household disciples. After monastic instruction, household ethics culminate in an explicitly eightfold uposatha and observance on the eighth, fourteenth, and fifteenth, with the additional *pāṭihāriyapakkha* expression. The precise designation of the latter should remain open if relying only on early-text wording.
+
+The morning after observance, the practitioner gives food and drink to monks with confidence and gladness. The closing instruction includes supporting parents and proper livelihood. Thus the observance is embedded in an ongoing ethical and generous household life, rather than replacing that life. The verse formulation does not enumerate every detail of the expanded AN prose list; preserve that distinction.
+
+## Independently reviewed Chinese differences
+
+### MĀ 202 持齋經
+
+[Chinese source](https://dhammatalks.net/suttacentral/sc2016/sc/lzh/ma202.html)
+
+The close Visākhā parallel preserves three observances, eight factors, five recollections, cleansing imagery, and heavenly rewards. Its order is eight factors first, then five recollections: `彼住此聖八支齋已，於上當復修習五法` — EBS rendering: “Having established oneself in this noble eight-factor observance, one should further cultivate five practices.” This prevents a mandatory universal temporal sequence being inferred solely from AN 3.70's literary order.
+
+`憶念自戒` — EBS rendering: “recollect one's own ethical conduct.” This is explicit support for affirmative contemplation of one's conduct.
+
+The self-undertakings concerning killing, stealing, falsehood, and alcohol say “for life,” while celibacy and the additional restraints use the day/night formulation. Do not flatten every sentence into the identical temporary-vow wording of AN 8.41. The last three factors occur as bedding, adornment/entertainment, food. Order differs from the Pāli exposition without changing the general set.
+
+### T87 佛說齋經
+
+[Chinese source](https://dhammatalks.net/suttacentral/sc2016/sc/lzh/t87.html)
+
+The discourse calls the positive third type the Buddha-Dhamma observance; eight factors precede five recollections. Six monthly observance days are specified, without listing the six dates here. The food factor explicitly says `過日中後不復食` — EBS rendering: “After midday, do not eat again.” This does not itself establish a modern civil-clock rule.
+
+The bedding factor adds `捐除睡臥，思念經道` — EBS rendering: “relinquish sleeping and lying down; reflect on the teaching and path.” This is stronger than AN 8.41's simple-bedding wording; do not make a blanket claim that early witnesses never encourage wakefulness.
+
+The deity-recollection cleansing image is a jewel rather than AN/MĀ's gold. Its recollection of Dhamma explicitly mentions thirty-seven factors. Such variations belong in the comparison and formulation records, not in an assertion of verbatim identity across recensions.
+
+### T88 優陂夷墮舍迦經
+
+[Chinese source](https://dhammatalks.net/suttacentral/sc2016/sc/lzh/t88.html)
+
+This related independent discourse explicitly lists monthly days 8, 14, 15, 23, 29, and 30. It permits more frequent observance, including fifteen or twenty days per month. It tells the household to avoid alcohol, quarrelling, and talk of money on the observance day.
+
+`日中已後至明不得復食，得飲蜜漿` — EBS rendering: “After midday until dawn one may not eat again; one may drink honey-water.” The honey-water allowance is a feature of this witness, not a basis for attributing an identical drinks code to all early sources.
+
+Its subsequent cleansing reflections and promises are substantially recast relative to AN 3.70/MĀ 202. It ties observance to aspirations for awakening and heavenly birth. Do not call it a verbatim five-recollection counterpart or assume each distinctive feature belongs to the earliest common layer.
+
+### EĀ 24.6 齋戒
+
+[Chinese source](https://dhammatalks.net/suttacentral/sc2016/sc/lzh/ea24.6.html)
+
+This combines three observance days in a fifteen-day period, guardian-kings narratives, instruction from the fourfold assembly, confession, eight undertakings, and expanded promises. `到四部眾中` — EBS rendering: “approach the fourfold assembly.” It does not restrict the instructional setting in this sentence to monks alone. `至明日清旦` — EBS rendering: “until dawn tomorrow.”
+
+The ceremony gives the participant's name and acknowledges bodily, verbal, and mental wrongdoing. Consequently, an unqualified assertion that early texts contain no formal taking of precepts is contradicted by this witness. It equally does not establish that every valid observance universally requires this exact ceremony.
+
+The received discourse includes three-vehicle aspirations and extended rebirth promises. Its presence in an Āgama is not proof that all those features are equally early. Distinguish the common ethical pattern from developments in this received witness. Factor order and individual lifetime/day-length formulations also vary.
+
+### T89 佛說八關齋經
+
+[Chinese source](https://dhammatalks.net/suttacentral/sc2016/sc/lzh/t89.html)
+
+An independent concise eight-factor instruction. The participant states their name and follows the arahants' example. Several factors explicitly prohibit inducing others to transgress. Day/night wording appears particularly for the food, bedding, and entertainment/adornment factors, whereas other undertakings use different duration language. The concluding comparison is the immeasurable water of five rivers, used for immeasurable merit. This is an independently preserved formulation, not a copy of the complete Visākhā recollection discourse.
+
+### SĀ 1117 and SĀ²46
+
+[SĀ 1117](https://dhammatalks.net/suttacentral/sc2016/sc/lzh/sa1117.html); [SĀ²46](https://dhammatalks.net/suttacentral/sc2016/sc/lzh/sa-2.46.html).
+
+Both independently preserve the guardian-kings calendar narrative and the correction of Sakka's verse. SĀ 1117 explicitly calls it an eight-factor observance; SĀ²46 speaks of pure precepts. Both name the eighth, fourteenth, and fifteenth, with special-period language. They do not reproduce the full eight-factor/five-recollection Visākhā instruction. Classify them as partial parallels or related calendar witnesses, not full parallels merely because the catalog groups them together.
+
+SĀ 1117 explains why Sakka is an inadequate final model: he is not free from greed, hate, delusion, and the sufferings of birth and death. The corrected attribution to an arahant maintains the liberation-oriented ideal alongside heavenly reward.
+
+### AN 4.190 — uposatha as setting
+
+[Pāli source](https://www.dhammatalks.net/suttacentral/sc2016/sc/pi/an4.190.html)
+
+The Buddha addresses a silent monastic assembly on uposatha. He distinguishes monks practising jhānas, brahmavihāras, immaterial attainments, and understanding the four noble truths. This is a lexical/calendar setting for a teaching, not a definition imposing all these attainments on every lay observance. Include it in occurrence work while distinguishing semantic function.
+
+## Leads and exclusions
+
+[SĀ 861](https://dhammatalks.net/suttacentral/sc2016/sc/lzh/sa861.html) is a short Tusita lifespan discourse contrasting the destinies of an ordinary person and a learned noble disciple. Its body contains no uposatha teaching. A catalog link supplies cosmological correspondence, not lexical attestation. SĀ 862/863 remain unreviewed because retrieval failed.
+
+[SuttaCentral's AN 3.37–38 parallel table](https://www.dhammatalks.net/suttacentral/sc2016/sc/an3.37-38.html) identifies Sanskrit SHT Sutta 55 with manuscript SHT 1161. This is a verified catalog lead only: no Sanskrit text or edition was read in this audit. No Tibetan uposatha parallel was directly read. Preserve those gaps explicitly; do not infer absence from incomplete access.
+
+Corpus-wide search, exact segment alignment, morphological verification, and a complete deduplicated formulation inventory have not been performed by this audit. Its 18-discourse scope must not be relabelled exhaustive.
+
+---
+
+# Uposatha: follow-up context and counterevidence review
+
+2026-12-24. This follow-up adds ten independently reviewed discourses to the initial eighteen. The consolidated witness list and actual counts are in `uposatha-chinese-records.json`: 17 selected Chinese extracts, 28 reviewed discourses. These counts do not claim exhaustive coverage. SĀ 861 is contextual rather than a lexical uposatha witness; MĀ 93 preserves a qualified Chinese counterpart, not identical Pāli wording.
+
+Pāli original segments were read from the shared corpus pinned to commit `608381e63a2bfbcdaa81e2624ab7fa5fc39a8eb6`. Full English translations were additionally read for MN 7, AN 10.119, AN 10.167, SN 29.3 and Thig 2.7. MĀ 93 was independently read in Chinese. Original abbreviations in SN 29.4–5 were not reconstructed as verbatim text.
+
+## MN 7: an ethical or figurative use beyond the calendar
+
+**Exact source:** `mn7:20.13`: `Suddhassuposatho sadā;`
+
+**EBS rendering:** “For the pure, it is always uposatha.”
+
+[Whole discourse](https://www.dhammatalks.org/suttas/MN/MN7.html); [Pāli witness](https://suttacentral.net/mn7/pli/ms).
+
+The Buddha speaks this verse to Sundarika Bhāradvāja after the brahmin proposes purification by bathing in a river. The discourse has already explained abandoning mental defilements, confidence in the three refuges, joy and collectedness, brahmavihāras, and release. In the immediate verse context, ethical purity replaces the supposed cleansing of bad deeds by water. The following lines commend truthfulness, non-harm, not taking the ungiven, confidence and freedom from stinginess (`mn7:20.18–20.23`).
+
+**Consequence:** include an explicitly ethical/figurative “always uposatha” formulation in the definitions catalog. A calendar-only definition is too narrow. The verse does not explicitly abolish scheduled observances or say that other texts' eight factors are unnecessary. This is a rhetorical extension of observance language within an argument about purification.
+
+## AN 10.119: ten wrong path factors, not ten kammapatha
+
+[Pāli and Sujato translation](https://canon.pragmaticdharma.org/t/an10.119); [stable source](https://suttacentral.net/an10.119).
+
+The uposatha words occur in the narrative frame and Jāṇussoṇi's account of a brahmin ceremony (`an10.119:1.1`, `2.1`, `2.3`, `3.2`). Jāṇussoṇi, not the Buddha, describes bathing, new clothing, grass bedding, rising three times to worship fire, offerings into the fire, and feeding brahmins. The Buddha distinguishes that ceremony from the noble discipline (`4.1`) and explains relinquishing ten **wrong path factors** (`6–15`): view, intention, speech, action, livelihood, effort, mindfulness, concentration, knowledge and liberation. The brahmin approves and takes refuge at the end.
+
+**Exact example:** `an10.119:6.5`: `micchādiṭṭhiyā paccorohati.` — EBS rendering: “One descends from wrong view.”
+
+**Consequence:** this is evidence for uposatha language in a non-Buddhist ritual setting and for ethical reinterpretation. The term explicitly redefined in the Buddha's reply is *paccorohaṇī*, “descent.” Do not manufacture a separate ten-precept uposatha definition or mistake the quoted fire rite for a Buddhist instruction.
+
+## AN 10.167: a shared frame with a different ethical enumeration
+
+[Pāli and Sujato translation](https://canon.pragmaticdharma.org/t/an10.167); [stable source](https://suttacentral.net/an10.167).
+
+The frame, dialogue and speaker distinction parallel AN 10.119. The Buddha's reply, however, relinquishes the ten unwholesome courses (`an10.167:6–15`): killing, taking the ungiven, sexual misconduct, false speech, divisive speech, harsh speech, idle speech, covetousness, ill will and wrong view. Reflection on bad consequences in this life and afterwards leads to abandoning each. In particular, the sexual item is sexual misconduct, not AN 8.41's all-sex celibacy.
+
+**Exact example:** `an10.167:6.4`: `pāṇātipātā paccorohati.` — EBS rendering: “One descends from killing living beings.”
+
+**Consequence:** retain AN 10.119 and AN 10.167 as distinct formulations despite their shared setting. Both redirect a ritual explanation toward abandoning wrongdoing, but their ten-item lists are not interchangeable. Neither directly announces a replacement ten-factor lay uposatha list.
+
+**Parallel gap:** SĀ 1040 is identified in the source catalog for these discourses, but attempted Chinese retrieval failed. No substantive claim about its contents has been made.
+
+## SN 29.3–6: non-human observance and a heavenly aim
+
+[SN 29.3, Pāli with Sujato translation](https://canon.pragmaticdharma.org/t/sn29.3); [SN 29.4](https://suttacentral.net/sn29.4); [SN 29.5](https://suttacentral.net/sn29.5); [SN 29.6](https://suttacentral.net/sn29.6).
+
+The monk asks the Buddha why certain nāgas observe uposatha. The Buddha describes their own reflection: earlier mixed bodily, verbal and mental conduct led to nāga rebirth; good conduct now may lead to a heavenly rebirth (`sn29.3:2.2–2.5`; `sn29.6:2.2–2.5`). The four versions concern egg-born, womb-born, moisture-born and spontaneously born nāgas. SN 29.4–5 preserve an instruction to expand the repeated material, not full verbatim repetition in the reviewed edition.
+
+**Exact short clause:** `sn29.3:2.5`: `Handa mayaṁ etarahi kāyena sucaritaṁ carāma, vācāya sucaritaṁ carāma, manasā sucaritaṁ carāmā’ti.` — EBS rendering: “Come, let us now practise good conduct by body, speech and mind.”
+
+**Consequence:** avoid a definition restricting the texts' use to human householders or to people already free of every rebirth aspiration. These are cosmological narratives, not empirical zoological claims. Their distinctive bodily-transformation wording should not be made into a universal observance requirement.
+
+## Thig 2.7: Mittā's changing aspiration
+
+[Pāli and Sujato translation](https://canon.pragmaticdharma.org/t/thig2.7); [stable source](https://suttacentral.net/thig2.7).
+
+Mittā recalls eight-factor observance on the eighth, fourteenth and fifteenth and during the *pāṭihāriyapakkha*, delighting in the prospect of deva-company (`thig2.7:1.1–2.2`). She contrasts that with her present shaved, robed life and no longer wishing for deva-company, having removed distress from the heart (`2.3–2.6`).
+
+**Exact clause:** `thig2.7:2.5`: `Devakāyaṁ na patthehaṁ,` — EBS rendering: “I do not wish for the company of deities.”
+
+**Consequence:** this supports a distinction between an earlier heavenly motivation and the poem's present renunciant perspective. It does **not** narrate instruction by another nun, explicitly date stream-entry, or say that previous observance was worthless. Do not add any of those claims.
+
+## Ud 5.8: identify the speaker of separate uposatha
+
+[Pāli source](https://suttacentral.net/ud5.8/pli/ms).
+
+Devadatta announces separate uposatha and Saṅgha acts to Ānanda (`ud5.8:2.3`). Ānanda repeats the announcement to the Buddha (`4.4`) and identifies it as an impending schism (`4.5`). The Buddha's concluding verse contrasts good and bad conduct (`6.1–6.4`).
+
+**Consequence:** this is a monastic/institutional use of *uposatha*. The separate ceremony is the reported intention of Devadatta, not a practice recommended by the Buddha. Identical repeated phrases belong to distinct speech/report contexts in an occurrence register. The text is not an eight-factor lay observance definition.
+
+## MĀ 93: a qualified counterpart to MN 7
+
+[Complete Chinese source](https://dhammatalks.net/suttacentral/sc2016/sc/lzh/ma93.html); [stable source](https://suttacentral.net/ma93/lzh/taisho).
+
+The purification verse has `淨者常說戒` — EBS rendering: “The pure person constantly recites the precepts.” The surrounding discourse rejects purification of bad deeds through river bathing and commends ethical purity; the corresponding Pāli verse says “always uposatha.”
+
+The Chinese wording should remain visible. Calling this a counterpart is a comparative judgment; it does not mean the Chinese literally contains the same lexical expression. MĀ 93 has twenty-one defilements, a shorter account of mental cultivation, and a lay-refuge ending, unlike MN 7's ordination and arahantship conclusion. These differences prevent treating the two discourses as interchangeable verbatim witnesses.
+
+Exact quotation, EBS translation and detailed limits are now stored as **UPO-C017** in the Chinese dataset. The complete Chinese text was independently read.
+
+## Consolidated actual review count
+
+Twenty-eight discourses: AN 3.70; AN 4.190; AN 8.41–45; AN 9.18; AN 10.46; AN 10.119; AN 10.167; MN 7; Sn 2.14; SN 29.3–6; Thig 2.7; Ud 5.8; MĀ 93; MĀ 202; EĀ 24.6; SĀ 861; SĀ 1117; SĀ²46; T87; T88; T89.
+
+Remaining unreviewed leads include SĀ 862, SĀ 863, SĀ 1040 and Sanskrit SHT Sutta 55 / manuscript 1161. No Tibetan uposatha witness was directly reviewed. None of these gaps establishes that a relevant passage is absent.
+
+---
+
+# Uposatha: additional Pāli full-context review
+
+Reviewed 2026-12-24 for the EBS Uposatha Concept Study. This is a bounded editorial review, not a claim that the entire corpus or all parallels have been independently read.
+
+## Sources and actual review scope
+
+Original text: pinned SuttaCentral Bilara Pāli in `uposatha-audit-materials/corpus.sqlite`, `segments` table. English comparison: Bhikkhu Sujato's complete available segmented translations at Bilara commit `f77b67d6433076bbde3649d0a7c733ca8ed5b49c`, paths `translation/en/sujato/sutta/{mn,dn,an/...}/..._translation-en-sujato.json`.
+
+- **Complete discourse context read in Sujato's English, including the edition's abbreviations:** MN 79, MN 80, MN 83, DN 26, AN 7.52, AN 7.74, AN 8.51, AN 10.67, AN 10.68.
+- **Complete available Pāli read as well:** AN 7.52 and AN 7.74.
+- **Pāli checked at every Uposatha lexical hit and immediately relevant context:** all other seven above; MN 83's concluding qualification (21.1–20) also read in Pāli. This does **not** mean every Pāli sentence of these longer discourses received an independent philological audit.
+- **Independent non-Pāli parallel review:** none in this bounded task.
+- **Ud 5.8:** deliberately skipped here because the other source reviewer completed it; do not count as an additional independent read by this reviewer.
+- Lexical counts below are exact hit-bearing **segments**, not a count of individual word tokens, doctrines, or independent witnesses. Expanded abbreviations must not be silently inferred as separate checked text.
+
+## Findings and classification decisions
+
+### MN 79, Cūḷasakuludāyi: calendar imagery, not an observance definition
+
+Three hit segments: [MN 79:16.2](https://suttacentral.net/mn79/pli/ms#16.2), [16.3](https://suttacentral.net/mn79/pli/ms#16.3), [17.2](https://suttacentral.net/mn79/pli/ms#17.2).
+
+The Buddha is examining Sakuludāyī's claim about incomparable splendor. A sequence of comparisons moves through a gem, firefly, lamp, fire, morning star, full moon, and sun; the Buddha then mentions gods surpassing sun and moon without making the same absolute claim. Uposatha occurs in the description of the moon at midnight on the fifteenth. The subsequent debate about a wholly happy world, jhāna, and liberation does not define Uposatha or make the eight lay factors its subject. Retain the three lexical occurrences in a **calendar/comparison context** group; do not classify them as three Uposatha doctrines or as a description of a monastery meeting.
+
+### MN 80, Vekhanasa: repeated brightness comparison
+
+Three hit segments: [MN 80:9.2](https://suttacentral.net/mn80/pli/ms#9.2), [9.3](https://suttacentral.net/mn80/pli/ms#9.3), [10.2](https://suttacentral.net/mn80/pli/ms#10.2).
+
+The same moon-and-sun comparison challenges Vekhanasa's ungrounded claim about ultimate splendor. The later teaching concerns sensual pleasure, pleasure beyond sensuality, and release from ignorance. These are Uposatha calendar references within an analogy, not a fasting prescription or definition. Group the near-identical wording with MN 79 while preserving each source link and speaker turn.
+
+### MN 83, Maghadeva: royal observance and a consequential qualification
+
+Eight hit segments: [3.3](https://suttacentral.net/mn83/pli/ms#3.3), [12.3](https://suttacentral.net/mn83/pli/ms#12.3), [13.5](https://suttacentral.net/mn83/pli/ms#13.5), [13.9](https://suttacentral.net/mn83/pli/ms#13.9), [13.17](https://suttacentral.net/mn83/pli/ms#13.17), [15.10](https://suttacentral.net/mn83/pli/ms#15.10), [15.15](https://suttacentral.net/mn83/pli/ms#15.15), [16.4](https://suttacentral.net/mn83/pli/ms#16.4).
+
+Maghadeva and Nimi observe on the fourteenth, fifteenth and eighth of the fortnight. The narrative connects observance with righteous rule. Nimi, freshly bathed and observing on the fifteenth upstairs in his palace, receives Sakka; he later chooses to return to Mithilā to continue righteous rule and observance rather than remain enjoying heavenly splendor. These are **royal lay-observance contexts**, not a new numbered factor list.
+
+The conclusion matters: the Buddha identifies himself as Maghadeva and says that the former good practice went only as far as Brahmā-world rebirth, whereas the good practice he now establishes—the noble eightfold path—leads to disenchantment, dispassion, cessation and nibbāna. See [MN 83:21.7–12](https://suttacentral.net/mn83/pli/ms#21.7). **Scope caution:** “that good practice” denotes the whole narrated royal tradition, including renunciation and the four brahmavihāras. It is not a statement that all possible Buddhist Uposatha observance is incapable of supporting liberation, nor a statement that Uposatha alone produces Brahmā rebirth. Use it as counterevidence to a blanket equation of a virtuous observance tradition with the fully liberating path.
+
+### DN 26, Cakkavatti: the wheel-treasure appears during royal observance
+
+Three hit segments: [DN 26:4.9](https://suttacentral.net/dn26/pli/ms#4.9), [5.11](https://suttacentral.net/dn26/pli/ms#5.11), [5.14](https://suttacentral.net/dn26/pli/ms#5.14). Each contains both the calendrical phrase and the observant person's description; token counts therefore differ from segment counts.
+
+The retired royal seer instructs his successor to follow a righteous ruler's duties: protect people and animals, prevent injustice, provide for the poor, and seek ethical guidance. The wheel-treasure may appear while the king observes the fifteenth-day Uposatha, freshly bathed, upstairs in the palace; the story says it does. Later ethical decline and recovery, Metteyya, and monastic cultivation are the larger discourse context. Classify as **royal/narrative observance**, not a definition of eight factors. Do not isolate Uposatha as a sufficient cause of miraculous sovereignty: the righteous duties are explicitly part of the described conditions.
+
+### AN 7.52, Dānamahapphala: a planned occasion for hearing Dhamma
+
+Two hit segments: [AN 7.52:1.5](https://suttacentral.net/an7.52/pli/ms#1.5), [2.1](https://suttacentral.net/an7.52/pli/ms#2.1). Lay followers wish to hear the Buddha. Sāriputta tells them to return on Uposatha, and on that day takes them to the Buddha. The teaching distinguishes intentions behind giving and their results. This is direct **functional/contextual** evidence that the day can be used to hear teaching. It does not redefine Uposatha as generosity alone or supply eight factors. The exact source edition abbreviates some repeated gift-intention results; do not fill them from memory in an original-text register.
+
+### AN 7.74, Araka: observance as an interruption to meals
+
+One hit segment: [AN 7.74:11.1](https://suttacentral.net/an7.74/pli/ms#11.1). The discourse first quotes Araka's impermanence teaching, then the Buddha contrasts the ancient long lifespan with the much shorter present one. In counting the limited meals in a human life, he lists reasons for not eating, including Uposatha observance. This is **descriptive fasting/meal-omission evidence**. It is not a standalone prescription of a universal 24-hour total fast; “not eating a meal” is the immediate counting context. Retain it when explaining why translating Uposatha merely as a calendar gathering also loses part of the attested usage.
+
+### AN 8.51, Gotamī: a distinct fortnightly monastic procedure
+
+One hit segment: [AN 8.51:13.2](https://suttacentral.net/an8.51/pli/ms#13.2), read with [13.1–3](https://suttacentral.net/an8.51/pli/ms#13.1).
+
+In the received account of Mahāpajāpati's admission, one of the eight garudhammas directs bhikkhunīs to look to the bhikkhu Saṅgha each fortnight for inquiry about Uposatha and attendance for instruction. This contributes a **monastic procedural** function and demonstrates why a concept article must include nuns as well as monks and lay followers. The passage is not the eight lay-observance factors. It should be reported as this text's received prescription, without treating this bounded reading as proof of the historical age of every rule or a complete Vinaya comparison. The surrounding account explicitly acknowledges women's capacity for the four fruits (9.5–7); it also contains hierarchy and decline predictions. Neither omit that literary setting from the audit nor turn an Uposatha article into an unsupported resolution of its historical problems.
+
+### AN 10.67 and AN 10.68, Naḷakapāna: extended night teaching and mindful rest
+
+One hit segment each: [AN 10.67:1.3](https://suttacentral.net/an10.67/pli/ms#1.3); [AN 10.68:1.2](https://suttacentral.net/an10.68/pli/ms#1.2).
+
+Both begin with the Buddha surrounded by monks on Uposatha. After teaching for much of the night, he asks Sāriputta to continue because his back hurts; he lies on his right side mindfully, attending to getting up. Sāriputta teaches qualities of decline and growth, illustrated by the waning and waxing moon. AN 10.68 particularly includes listening, remembering, examining meaning, practicing accordingly and heedfulness. The Buddha rises and approves the teaching. This is **monastic teaching context**, not an additional canonical list of Uposatha factors. It also qualifies claims that the day necessarily excludes any lying down: these Pāli accounts expressly include mindful rest. They do not say he slept, and they do not prove that no other early witness recommends a vigil.
+
+## Six source-language excerpt records with EBS working renderings
+
+All English below is a short EBS working rendering made for this review, not a quotation attributed to Sujato. Source words preserve the supplied Bilara spelling. Bracketed explanations are editorial.
+
+### 1. Calendar wording in a comparison
+
+Source: [MN 80:9.2](https://suttacentral.net/mn80/pli/ms#9.2); compare MN 79:16.2. Extract only:
+
+> tadahuposathe pannarase viddhe vigatavalāhake deve abhido aḍḍharattasamayaṁ cando
+
+EBS: “the moon at about midnight on that fifteenth-day Uposatha, in a clear, cloudless sky”.
+
+Qualification: a clause within the comparative question, not a standalone instruction or whole-sentence quotation.
+
+### 2. Royal observance and its larger limit
+
+Source: [MN 83:3.3](https://suttacentral.net/mn83/pli/ms#3.3):
+
+> uposathañca upavasati cātuddasiṁ pañcadasiṁ aṭṭhamiñca pakkhassa.
+
+EBS: “And he observes Uposatha on the fourteenth, fifteenth and eighth of the fortnight.”
+
+Qualification linked to [MN 83:21.7](https://suttacentral.net/mn83/pli/ms#21.7): `yāvadeva brahmalokūpapattiyā` — EBS: “only as far as rebirth in the Brahmā world.” This phrase qualifies the old **whole practice** in the conclusion, not solely the preceding calendar clause.
+
+### 3. Coming to hear the teaching
+
+Source: [AN 7.52:1.5–6](https://suttacentral.net/an7.52/pli/ms#1.5):
+
+> “Tenahāvuso, tadahuposathe āgaccheyyātha, appeva nāma labheyyātha bhagavato sammukhā dhammiṁ kathaṁ savanāyā”ti.
+
+EBS: “Then, friends, come on the Uposatha day; perhaps you may get to hear a Dhamma talk in the Blessed One's presence.”
+
+Qualification: joined adjacent segments; Sāriputta is the speaker. The text subsequently narrates their return.
+
+### 4. Meal omission
+
+Source: [AN 7.74:11.1](https://suttacentral.net/an7.74/pli/ms#11.1), extract:
+
+> uposathikopi bhattaṁ na bhuñjati
+
+EBS: “One observing Uposatha, too, does not eat [a meal].”
+
+Qualification: one item in a list of interruptions to eating, not an exhaustive food rule.
+
+### 5. Fortnightly inquiry and instruction
+
+Source: [AN 8.51:13.1–2](https://suttacentral.net/an8.51/pli/ms#13.1):
+
+> Anvaḍḍhamāsaṁ bhikkhuniyā bhikkhusaṅghato dve dhammā paccāsīsitabbā—uposathapucchakañca, ovādūpasaṅkamanañca.
+
+EBS: “Each fortnight, a nun is to look to the community of monks for two things: inquiry about Uposatha and coming for instruction.”
+
+Qualification: Sujato explicates the first as “the date of the sabbath”; the original compound says inquiry about Uposatha. This is a received monastic rule, not a requirement for every lay observance.
+
+### 6. Royal narrative conditions
+
+Source: [DN 26:5.11–12](https://suttacentral.net/dn26/pli/ms#5.11):
+
+> Tassa ariye cakkavattivatte vattamānassa tadahuposathe pannarase sīsaṁnhātassa uposathikassa uparipāsādavaragatassa dibbaṁ cakkaratanaṁ pāturahosi sahassāraṁ sanemikaṁ sanābhikaṁ sabbākāraparipūraṁ.
+
+EBS: “While he was following the noble duty of a wheel-turning ruler, on that fifteenth-day Uposatha—having bathed his head, observing Uposatha, and gone upstairs in his palace—the divine wheel-treasure appeared, with a thousand spokes, a rim and a hub, complete in every respect.”
+
+Qualification: keeps the ruler's ethical duties in the sentence. The narrative does not state that anyone who observes Uposatha must receive such a wheel.
+
+## Register recommendations
+
+- Preserve MN 79/MN 80 as lexical attestations with a calendar/comparison classification; do not invent extra definitions from them.
+- Add a functional family or subgroup for hearing/teaching Dhamma, witnessed by AN 7.52 and AN 10.67–68. Keep lay invitation and monastic night teaching distinguishable.
+- Retain AN 7.74 as a food-observance context with a limit on inference.
+- Include AN 8.51 in the monastic procedure/context group, with received-text qualification and independent Vinaya/parallel review pending.
+- Keep royal Uposatha in DN 26 and MN 83 as narrative/classificatory contexts. Use MN 83's final contrast as carefully scoped counterevidence to automatic liberation claims.
+- Exact total for this bounded set: **9 discourses, 23 hit-bearing segments**. This is not a new whole-corpus count and not a count of distinct formulations.
+
+
+## Integration context checks
+
+MN 108, MN 109, MN 118 and Ud 5.5 were examined in the initial Uposatha research; their key originals were checked against the pinned Bilara index during integration. AN 3.38 was also read in full in the original. Secondary comparisons of MĀ145 and SĀ58 are attributed to the uploaded Anālayo volume II, pp. 625–626 and p. 630 n. 214; these are not counted as independently read Chinese witnesses. See context-reviews.json for exact membership. The original automated candidate queues retain pending review fields, with the separate log providing the later editorial status.
+
+
+---
+
+# Uposatha: distinct critical editorial review
+
+Date: 2026-12-24. Read-only review of the drafted `study/uposatha/index.html`, `formulations.json`, and `register.html`, after the source-research passes. This is a bounded editorial review, not certification of exhaustive corpus or parallel completion.
+
+## 1. UPO-P005 — the same brahma expression receives incompatible levels of interpretation
+
+**Current translation:** “The noble disciple observes the brahma observance, dwells together with Brahmā, and, taking the sublime as the basis, the mind becomes clear and confident …”
+
+**Problem:** the repeated source term is successively left untranslated, rendered as the specific deity-name **Brahmā**, and rendered **the sublime**. This silently changes the apparent referent within one sentence. The note says that the resonances are retained, but this combination does not transparently preserve uncertainty. In particular, “dwells together with Brahmā” can be read as an established assertion of companionship with a distinct deity, even though the immediately preceding practice is recollection of the Buddha.
+
+**Source:** AN 3.70:6.6; context AN 3.70:4–6. Pāli: `brahmuposathaṁ … brahmunā … brahmañcassa`.
+
+**Correction:** use one treatment consistently through the three clauses. The most conservative option for this study is: “The noble disciple observes the *brahma* observance, dwells in company with *brahma*, and, taking *brahma* as the basis, the mind becomes clear and confident, gladness arises, and the mind’s defilements are abandoned.” Add a note that *brahma* is left untranslated here because its precise English treatment remains open in this study; the practice explicitly under discussion is Buddha-recollection. A consistently attributed **Brahmā** interpretation is also possible, but it should be identified as the adopted interpretive rendering rather than mixed silently with **the sublime**.
+
+Apply the chosen rendering to the JSON and its displayed article copy together. The main prose's distinction from AN 9.18's loving-kindness exercise should remain.
+
+## 2. UPO-P035 — “let their bodies be” introduces an unintended modern sense
+
+**Current translation ending:** “… some egg-born nāgas observe uposatha and let their bodies be.”
+
+**Current note:** “Vossaṭṭhakāyā is retained cautiously as ‘let their bodies be’; it should not be turned into a modern physiological claim.”
+
+**Problem:** “let their bodies be” naturally suggests bodily relaxation, acceptance, or non-interference. That is not established by this narrative. Calling the rendering cautious does not make its specific English implication transparent. The source's *vossaṭṭhakāyā* requires a genuine translation qualification. The inspected Sujato version instead uses bodily transformation language, demonstrating why the present English needs an explicit editorial decision.
+
+**Source:** SN 29.3:2.6, with the same expression in 1.3. The heavenly-rebirth motivation itself is correctly represented in 2.4–2.5.
+
+**Correction:** either retain the unresolved expression explicitly — “… observe uposatha and are *vossaṭṭhakāyā* [literally, ‘with the body relinquished’]” — with a note that its precise narrative sense is left open, or adopt and attribute a clearly identified translation choice. An alternative is to end the selected quotation at 2.5, retain only refs 2.4–2.5 for that extract, and explain the uposatha framing and unresolved bodily expression in the context note. Do not retain “let their bodies be” as though it settled the term.
+
+Apply any change consistently to the JSON and displayed source passage. This issue does not affect the correctly qualified conclusion that the nāgas' observance is directed towards a better rebirth.
+
+
+### Resolution before publication
+
+Both identified translation issues were corrected in the HTML, JSON and CSV. UPO-P005 now retains brahma consistently and explicitly leaves its English interpretation open. UPO-P035 retains vossaṭṭhakāyā with a qualified literal gloss and an unresolved-context note. Independent data review verified all 42 Pāli extracts against the pinned source: 41 contiguous full-segment quotations and one labelled exact substring. All 17 Chinese quotations and translations match the separately reviewed dataset. DN19’s additional related-form lead is explicitly labelled in the source register.

@@ -1,0 +1,11 @@
+{
+  "id": "uposatha",
+  "patterns": {
+    "lexical": "[^\\W\\d_]*posath[^\\W\\d_]*",
+    "related_observance": "\\b(?:upavas|upavās|upavutth)[^\\W\\d_]*"
+  },
+  "required_segments": [
+    "an3.70:2.1",
+    "an8.41:2.1"
+  ]
+}

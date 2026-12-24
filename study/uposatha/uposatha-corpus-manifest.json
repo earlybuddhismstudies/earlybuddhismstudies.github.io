@@ -1,0 +1,99 @@
+{
+  "concept": "uposatha",
+  "status": "automated-candidate-screen",
+  "created": "2026-12-24",
+  "source": {
+    "repository": "https://github.com/suttacentral/bilara-data",
+    "commit": "608381e63a2bfbcdaa81e2624ab7fa5fc39a8eb6",
+    "artifact_repository": "earlybuddhismstudies/earlybuddhismstudies.github.io",
+    "artifact_id": 17796784710,
+    "workflow_run": 51657183939,
+    "schema": {
+      "commit": "608381e63a2bfbcdaa81e2624ab7fa5fc39a8eb6",
+      "files": "5764",
+      "normalization": "NFC lower ṃ→ṁ",
+      "schema": "1"
+    },
+    "snapshot_description": "Existing shared EBS corpus SQLite artifact, generated from Bilara original Pāli source files."
+  },
+  "scope": {
+    "core": "DN, MN, SN, AN; early Khuddaka Dhammapada, Suttanipāta, Udāna, Itivuttaka, Theragāthā, Therīgāthā and Khuddakapāṭha as indexed by scripts/build-corpus-index.py. Source files can contain bundled discourse IDs.",
+    "scope-review": "Other indexed Pāli sutta files are retained as a separate review queue; no inclusion as early evidence is implied.",
+    "excluded": "Vinaya, all non-Pāli witnesses and unindexed editions are not screened by this index.",
+    "scanned": [
+      {
+        "scope": "core",
+        "files": 4050,
+        "segments": 152301
+      },
+      {
+        "scope": "scope-review",
+        "files": 1714,
+        "segments": 132407
+      }
+    ]
+  },
+  "patterns": {
+    "lexical": "[^\\W\\d_]*posath[^\\W\\d_]*",
+    "related_observance": "\\b(?:upavas|upavās|upavutth)[^\\W\\d_]*"
+  },
+  "normalization": "NFC lower ṃ→ṁ",
+  "pattern_limits": "The broad posath substring retains compounds, ūposatha sandhi and elided-u forms such as ahaṁposathaṁ. Related upavas/upavās/upavutth forms are discovery leads; neither matches nor absence establish doctrinal meaning or semantic exhaustiveness.",
+  "counts": {
+    "all_candidates": 346,
+    "lexical_candidates": 342,
+    "core_lexical_nonheading_segments": 214,
+    "core_lexical_nonheading_discourse_ids": 54,
+    "proper_name_excluded_segments": 11,
+    "summary_excluded_segments": 4,
+    "remaining_core_lexical_candidate_segments": 199,
+    "remaining_core_lexical_candidate_discourse_ids": 49,
+    "core_related_only_nonheading_segments": 2,
+    "by_scope_and_kind": {
+      "core / lexical-candidate": 199,
+      "core / related-form-candidate": 2,
+      "core / heading": 22,
+      "core / summary": 4,
+      "core / proper-name": 11,
+      "scope-review / lexical-candidate": 91,
+      "scope-review / heading": 15,
+      "scope-review / related-form-candidate": 2
+    }
+  },
+  "editorial_review": {
+    "full_context_review": "not established by this export",
+    "independent_parallel_review": "not established by this export",
+    "proper_names": "Ten exact source segments identify Uposatha as a named elephant; MN116:6.32 names a paccekabuddha. All remain traceable but are excluded from observance candidates. Four closing collection summaries are also distinguished. This does not certify full-discourse review.",
+    "proper_name_segments": [
+      "dn17:1.12.2",
+      "dn17:2.10.11",
+      "dn17:2.11.15",
+      "dn17:2.12.12",
+      "dn17:2.14.4",
+      "dn17:2.15.5",
+      "dn17:2.5.5",
+      "mn116:6.32",
+      "mn129:36.2",
+      "sn22.96:3.6",
+      "sn22.96:4.5"
+    ],
+    "summary_segments": [
+      "an4.190:8.4",
+      "an8.50:14.6",
+      "sn29.21-50:4.2",
+      "ud5.10:5.2"
+    ]
+  },
+  "outputs": {
+    "uposatha-screen.csv": "All matching lexical and related-form rows, with exact source text, segment and source URL.",
+    "uposatha-lexical-candidates.csv": "Broad lexical matches, preserving headings and out-of-scope records.",
+    "uposatha-discourse-candidates.csv": "Core non-heading lexical source IDs; includes named-entity-only SN22.96 with explicit excluded count.",
+    "uposatha-candidates.json": "Unmodified output of scripts/query-corpus-index.py.",
+    "uposatha-definition-candidates.json": "Unmodified bounded-context discovery queue from scripts/definition-candidates.py."
+  },
+  "reproduce": [
+    "python3 scripts/query-corpus-index.py corpus.sqlite uposatha-profile.json > uposatha-candidates.json",
+    "python3 scripts/definition-candidates.py corpus.sqlite uposatha-profile.json > uposatha-definition-candidates.json",
+    "python3 export_uposatha_candidates.py"
+  ]
+}

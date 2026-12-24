@@ -110,6 +110,7 @@ const conceptArt = new Map([["sallekha","A carpenter smoothing rough wood symbol
  ["sotapatti","A woman stepping into flowing water symbolizes stream-entry"],
  ["sukha","A deva resting among lotuses illustrates heavenly happiness"],
  ["tanha","A thirsty traveller drinking from a dwindling pool symbolizes craving"],
+ ["uposatha","A laywoman listens to a seated monk beneath a full moon, symbolizing Uposatha observance"],
  ["upadana","A hand tightly gripping firewood symbolizes clinging"],
  ["upekkha","Level scales symbolize equanimity"],
  ["vedana","Soft petals and sharp thorns evoke pleasant and painful feeling"],

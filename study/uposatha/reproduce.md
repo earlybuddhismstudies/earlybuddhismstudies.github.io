@@ -1,0 +1,59 @@
+# Reproducing the Uposatha discovery screen
+
+## Scope and edition
+
+The article uses the SuttaCentral Bilara Pāli original-text snapshot at commit `608381e63a2bfbcdaa81e2624ab7fa5fc39a8eb6`. The existing EBS corpus artifact supplied the SQLite index: repository `earlybuddhismstudies/earlybuddhismstudies.github.io`, workflow run `51657183939`, artifact `17796784710`, downloaded on 24 December 2026.
+
+The shared index records 5,764 source files. Its early-discourse core comprises DN, MN, SN, AN, Dhammapada, Suttanipāta, Udāna, Itivuttaka, Theragāthā, Therīgāthā and Khuddakapāṭha: 4,050 files and 152,301 segments. Other Pāli files remain a separately labelled scope-review queue. Their inclusion in a discovery output does not adopt them as early doctrinal evidence.
+
+The Pāli search does not cover Vinaya, Chinese, Sanskrit or Tibetan. Chinese witnesses were located and reviewed separately; their inspection is documented in `context-reviews.json` and `review-notes.md`.
+
+## Shared engine commands
+
+Starting from a Bilara checkout at the exact recorded revision, create a fresh database and output directory. Commands below run from the EBS repository root; replace the example paths with local scratch paths.
+
+```bash
+python3 scripts/build-corpus-index.py /path/to/bilara /path/to/corpus.sqlite
+python3 scripts/query-corpus-index.py /path/to/corpus.sqlite scripts/corpus-profiles/uposatha.json > /path/to/output/uposatha-candidates.json
+python3 scripts/definition-candidates.py /path/to/corpus.sqlite scripts/corpus-profiles/uposatha.json > /path/to/output/uposatha-definition-candidates.json
+python3 scripts/export_uposatha_candidates.py /path/to/corpus.sqlite scripts/corpus-profiles/uposatha.json /path/to/output
+```
+
+The exporter retains the exact source text, matching expressions, segment links, edition and explicit exclusions. Its proper-name and closing-summary decisions are editorial additions to the shared automated results. It does not declare any candidate a verified definition. When using a later corpus revision, review the differences and record the actual revision; do not overwrite the published snapshot’s interpretation automatically.
+
+## What should reproduce
+
+- 346 discovery rows across the two indexed scopes, of which 342 match the lexical expression.
+- 214 core non-heading lexical segments across 54 source IDs.
+- Eleven explicit proper-name exclusions: ten elephant-name segments and the paccekabuddha name in MN116:6.32.
+- Four explicit closing-summary exclusions.
+- 199 remaining core observance candidate segments across 49 source IDs.
+- Two additional core related-form-only leads, including DN19:47.24, kept distinct from lexical occurrences.
+
+The unmodified outputs of both shared discovery engines agree on the same 346 segment IDs and revision. Their bounded definitional cues are a review aid, not a classifier of doctrine or a completeness certificate.
+
+## Editorial outputs and actual checks
+
+`formulations.json` and `formulations.csv` preserve 59 selected source extracts with labelled EBS renderings and contextual qualifications. The definition profile at `scripts/concept-definitions/uposatha.json` maps every extract to exactly one of fifteen semantic families. The article and source register distinguish these extracts from repeated lexical occurrences.
+
+`context-reviews.json` records 42 unique complete-discourse context readings, including independently examined Chinese texts and some contextual sources outside the lexical census. Thirty-three of the 49 eligible core Pāli source IDs overlap this log; sixteen still await a complete-context reading. English reading with selected Pāli checks is not represented as a full sentence-by-sentence philological review.
+
+The Pāli quotation check verifies the 41 full-segment extracts as contiguous exact source ranges; UPO-P039 is an explicitly selected exact substring of AN7.74:11.1. All seventeen Chinese extracts match the separate source-review dataset. Morphological verification, full bilingual token alignment, remaining context readings, complete deduplication and multilingual corpus coverage remain open.
+
+Applicable repository checks include:
+
+```bash
+python3 scripts/check_concept_quality.py
+python3 scripts/check_concept_definitions.py
+python3 scripts/check_concept_sources.py /path/to/corpus.sqlite
+python3 scripts/check_concept_quotes.py /path/to/corpus.sqlite
+python3 scripts/check_feedback_coverage.py
+python3 scripts/build-search-references.py
+python3 -m unittest discover -s scripts -p test_definition_candidates.py
+```
+
+Passing these checks verifies the stated structural or data property, not the truth of every interpretation or completion of all available early witnesses. No all-corpus completion claim is made.
+
+## Rendering the article
+
+The reviewed source extracts in `formulations.json`, the separate `context-reviews.json`, and the preserved discovery CSV files are the inputs to `scripts/render_uposatha.py`. Its definition-family decisions are explicit and source-linked. The reader prose is maintained in `scripts/uposatha-reader.html`. Run `python3 scripts/render_uposatha.py` to regenerate the article, source register and definition profile. This rendering step does not translate or approve new candidates. Keep the directory card and shared review counts synchronized when the reviewed scope changes.
