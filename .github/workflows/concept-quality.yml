@@ -11,6 +11,7 @@ on:
       - 'scripts/*concept_parallels.py'
       - 'scripts/*parallel_gaps.py'
       - 'scripts/*research_status.py'
+      - 'scripts/*research_overview.py'
       - 'scripts/*concept_final_review.py'
       - 'scripts/concept-final-reviews.json'
       - 'research.html'
@@ -165,4 +166,22 @@ jobs:
         with:
           name: parallel-priorities
           path: parallel-priorities.json
+          if-no-files-found: error
+      - uses: actions/download-artifact@v4
+        with:
+          name: research-status
+      - uses: actions/download-artifact@v4
+        with:
+          name: concept-definitions
+      - name: Assemble concept research overview
+        run: |
+          python3 -m unittest discover -s scripts -p test_research_overview.py
+          python3 scripts/research_overview.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: research-overview
+          path: |
+            research-overview.json
+            research-overview.csv
+            research-overview.md
           if-no-files-found: error
