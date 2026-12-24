@@ -3,6 +3,8 @@ on:
   push:
     paths:
       - 'scripts/corpus-engine.py'
+      - 'scripts/definition-candidates.py'
+      - 'scripts/test_definition_candidates.py'
       - 'scripts/build-corpus-index.py'
       - 'scripts/query-corpus-index.py'
       - 'scripts/export-corpus-vocabulary.py'
@@ -27,12 +29,14 @@ jobs:
           wc -l vocabulary.tsv
           python3 scripts/audit-corpus-vocabulary.py vocabulary.tsv
           python3 scripts/prioritize-vocabulary.py vocabulary-missing.tsv vocabulary-coverage.json
+      - run: python3 -m unittest discover -s scripts -p test_definition_candidates.py
       - name: Run profiles
         run: |
-          mkdir -p corpus-results
+          mkdir -p corpus-results definition-candidates
           for profile in scripts/corpus-profiles/*.json; do
             name=$(basename "$profile" .json)
             python3 scripts/query-corpus-index.py /tmp/corpus.sqlite "$profile" > "corpus-results/$name.json"
+            python3 scripts/definition-candidates.py /tmp/corpus.sqlite "$profile" > "definition-candidates/$name.json"
             python3 scripts/corpus-engine.py /tmp/bilara "$profile" > /tmp/legacy.json
             python3 -c 'import json,sys; a=json.load(open("/tmp/legacy.json")); b=json.load(open(sys.argv[1])); assert a==b, "Index differs from raw scan"; print("Exact match:",b["profile"])' "corpus-results/$name.json"
           done
@@ -41,6 +45,10 @@ jobs:
         with:
           name: corpus-profile-candidates
           path: corpus-results/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: definition-candidates
+          path: definition-candidates/
       - uses: actions/upload-artifact@v4
         with:
           name: corpus-sqlite-index
