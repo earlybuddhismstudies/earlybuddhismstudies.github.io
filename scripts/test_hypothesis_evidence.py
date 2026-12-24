@@ -1,5 +1,5 @@
 import unittest
-from hypothesis_evidence import cards, digest, quotations, trace
+from hypothesis_evidence import coverage, cards, digest, quotations, trace
 
 
 class Tests(unittest.TestCase):
@@ -40,3 +40,12 @@ class Tests(unittest.TestCase):
         self.assertEqual(show('a b a b')['status'],'ambiguous-excerpt')
         self.assertEqual(show('a x b')['status'],'check-text')
         self.assertEqual(show('a b')['status'],'exact')
+
+    def test_missing_jhana(self):
+        with self.assertRaises(ValueError):
+            coverage({'JH-01':1,'A':1},{'A':self.record})
+
+    def test_shared_refs_count_once(self):
+        report = coverage({'A':1,'B':1,'C':1},{'A':self.record,'B':self.record})
+        self.assertEqual(report['pending'], ['C'])
+        self.assertEqual((report['checks'],report['distinct_segments']), (4,2))

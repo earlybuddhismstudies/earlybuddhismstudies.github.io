@@ -87,12 +87,22 @@ def trace(card, record, get):
     return len(seen)
 
 
+def coverage(page, profiles):
+    missing = sorted(page.keys() - profiles.keys())
+    if not profiles or profiles.keys() - page.keys():
+        raise ValueError('Missing thesis')
+    if any(key.startswith('JH-') for key in missing):
+        raise ValueError('Missing jhāna profile')
+    refs = [ref for p in profiles.values() for e in p['evidence'] for ref in e['segments']]
+    return dict(pending=missing, checks=len(refs), distinct_segments=len(set(refs)),
+                statuses=Counter(p['status'] for p in profiles.values()))
+
+
 def main(database):
     data = json.loads((ROOT/'scripts/hypothesis-evidence.json').read_text())
     page = cards((ROOT/'research.html').read_text())
     profiles = data['profiles']
-    if not profiles or profiles.keys()-page.keys():
-        raise ValueError('Missing thesis')
+    inventory = coverage(page, profiles)
     summary = Counter()
     results = {}
     errors = []
@@ -115,9 +125,19 @@ def main(database):
                     summary['segment_checks'] += trace(card, profiles[key], get)
                 except ValueError as exc:
                     errors.append(key+' '+str(exc))
-    report = dict(revision=os.getenv('GITHUB_SHA'),source=source,theses=results,errors=errors,
+    report = dict(revision=os.getenv('GITHUB_SHA'),source=source,coverage=inventory,theses=results,errors=errors,
                   scope='Labelled Bilara figures only. Zero-based character offsets, exclusive end, NFC and whitespace normalized. Argument records require editorial review. No automatic judgment of meaning.')
     Path('hypothesis-evidence.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+    if os.getenv('GITHUB_STEP_SUMMARY'):
+        with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as out:
+            print('## Hypothesis evidence', file=out)
+            print(f"{len(profiles)} tracked entries · {len(inventory['pending'])} pending · "
+                  f"{inventory['checks']} segment checks · {inventory['distinct_segments']} distinct segments", file=out)
+            print('\n| Entry | Published assessment | Segments | Open question |\n|---|---|---:|---|', file=out)
+            for key, profile in sorted(profiles.items()):
+                n = sum(len(e['segments']) for e in profile['evidence'])
+                print(f"| [{key}](https://earlybuddhismstudies.github.io/research.html#{key}) | "
+                      f"{profile['status']} | {n} | {profile['open_question']} |", file=out)
     print('Hypothesis audit',len(page),len(profiles),dict(summary),errors)
     if errors or not summary['exact']:
         raise ValueError('Check hypothesis evidence')
