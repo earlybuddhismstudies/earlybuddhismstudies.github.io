@@ -10,7 +10,7 @@ export function siteCurrent(p){
  if(p.startsWith('/pali/')||p.startsWith('/dhammapada'))return '/pali/';
  if(p.startsWith('/study/')||p==='/concepts-archive.html')return '/concepts.html';
  if(p.startsWith('/texts/') && p!=='/texts/dhamma-path.html')return '/texts/sutta-studies.html';
- if(/^\/(ethical-purification-to-jhana|hearing-dhamma-stream-entry|buddha|people|world-|rejected-|women-|lay-|faq)/.test(p))return '/thematic-studies.html';
+ if(/^\/(ethical-purification-to-jhana|hearing-dhamma-stream-entry|from-the-gross-to-the-subtle|buddha|people|world-|rejected-|women-|lay-|faq)/.test(p))return '/thematic-studies.html';
  return p;
 }
 function make(tag,cls,txt){
@@ -207,6 +207,7 @@ function homeQuote(){
 }
 // Individual Sutta Studies. Other text pages retain the grove.
 const themeArt = new Map([
+ ['/from-the-gross-to-the-subtle.html', 'A gold washer carefully separates stones and finer sediment from gold in a shallow pan beside a stream; inspired by AN 3.101'],
  ['/hearing-dhamma-stream-entry.html', 'An illustration inspired by MN 56: Upāli sits respectfully before the Buddha, listening to the Dhamma'],
  ['/ethical-purification-to-jhana.html', 'A meditating monk and an opening lotus symbolize joy as ill will subsides'],
  ['/lay-teachings.html', 'Two lay practitioners offer food together'],
