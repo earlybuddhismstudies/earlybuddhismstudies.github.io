@@ -37,13 +37,17 @@ const cardGroup = (label, rows) => {
   group.append(ul); return group;
 };
 function revealHash(scroll=false) {
-  if (!location.hash) return;
+  const hash=location.hash;
+  if (!hash) return;
   let id;
-  try { id=decodeURIComponent(location.hash.slice(1)); } catch { return; }
+  try { id=decodeURIComponent(hash.slice(1)); } catch { return; }
   const target=document.getElementById(id);
   if (!target) return;
   for (let p=target; p; p=p.parentElement) if (p.tagName==='DETAILS') p.open=true;
-  if (scroll) requestAnimationFrame(()=>target.scrollIntoView({block:'start'}));
+  if (scroll) requestAnimationFrame(()=>{
+    // A newer navigation may have replaced this fragment while layout settled.
+    if (location.hash===hash) target.scrollIntoView({block:'start'});
+  });
 }
 function makeNav(items) {
   const nav=el('nav'); nav.setAttribute('aria-label','Article contents');

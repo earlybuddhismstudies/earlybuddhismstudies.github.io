@@ -48,6 +48,7 @@ body.ana-editorial-pilot:has(#ana-main-article.ana-magazine) .ana-magazine-masth
    measure. Language passages, source captions and tables keep their own styles. */
 body.ana-editorial-pilot #ana-main-article.ana-magazine {
   font: 18px/1.75 Georgia, serif;
+  counter-reset: ana-chapter;
 }
 body.ana-editorial-pilot #ana-main-article.ana-magazine > section > p:not([class], [lang]),
 body.ana-editorial-pilot #ana-main-article.ana-magazine :is(.ana-subchapter, .ana-subtopic, .ana-definition, .ebs-model-prose) > p:not([class], [lang]),
@@ -63,8 +64,8 @@ body.ana-editorial-pilot #ana-main-article.ana-magazine > section:first-child {
 }
 
 /* Folios identify the article's ten editorial chapters, not canonical stages.
-   Definitions lacks .ana-chapter in the source; select all numbered headings. */
-body.ana-editorial-pilot #ana-main-article.ana-magazine > section > h2[data-chapter-number] {
+   Keep the required research headings intact; numbering is presentation only. */
+body.ana-editorial-pilot #ana-main-article.ana-magazine > section > h2 {
   font: 400 clamp(2rem, 3.8vw, 3.15rem)/1.08 var(--wl-face, Georgia, serif) !important;
   letter-spacing: -.02em;
   -webkit-text-stroke: 0 !important;
@@ -72,15 +73,16 @@ body.ana-editorial-pilot #ana-main-article.ana-magazine > section > h2[data-chap
   max-width: 27ch;
   margin: 0 0 1.25rem;
 }
-body.ana-editorial-pilot #ana-main-article.ana-magazine > section > h2[data-chapter-number]::before {
-  content: attr(data-chapter-number);
+body.ana-editorial-pilot #ana-main-article.ana-magazine > section > h2::before {
+  counter-increment: ana-chapter;
+  content: counter(ana-chapter, decimal-leading-zero);
   display: block;
   font: 500 .75rem/1.4 var(--ebs-sans, system-ui, sans-serif);
   color: #99784e;
   letter-spacing: .12em;
   margin-bottom: .6rem;
 }
-body.ana-editorial-pilot #ana-main-article.ana-magazine #overview > h2[data-chapter-number] {
+body.ana-editorial-pilot #ana-main-article.ana-magazine #overview > h2 {
   font: 600 .78rem/1.4 var(--ebs-sans, system-ui, sans-serif) !important;
   text-transform: uppercase;
   letter-spacing: .11em;
@@ -88,7 +90,7 @@ body.ana-editorial-pilot #ana-main-article.ana-magazine #overview > h2[data-chap
   max-width: none;
   margin-bottom: 1.1rem;
 }
-body.ana-editorial-pilot #ana-main-article.ana-magazine #overview > h2[data-chapter-number]::before {
+body.ana-editorial-pilot #ana-main-article.ana-magazine #overview > h2::before {
   display: inline;
   margin: 0 .75rem 0 0;
 }
