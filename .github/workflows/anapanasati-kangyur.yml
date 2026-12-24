@@ -1,0 +1,28 @@
+name: Anapanasati Dergé Kangyur discovery
+on:
+  push:
+    paths:
+      - 'scripts/anapanasati-kangyur-audit.py'
+      - '.github/workflows/anapanasati-kangyur.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch pinned Dergé Kangyur transcription
+        run: |
+          git init -q /tmp/kangyur
+          git -C /tmp/kangyur remote add origin https://github.com/Esukhia/derge-kangyur.git
+          git -C /tmp/kangyur fetch --depth 1 origin a582cf471b7c85a101035071078032f106a8e536
+          git -C /tmp/kangyur checkout -q --detach FETCH_HEAD
+      - name: Discover Tibetan breath expressions
+        run: python3 scripts/anapanasati-kangyur-audit.py /tmp/kangyur kangyur-audit.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kangyur-audit
+          path: kangyur-audit.json
