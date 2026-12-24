@@ -32,3 +32,11 @@ class Tests(unittest.TestCase):
     def test_label_mismatch(self):
         f = '<figure class="research-quotation"><a href="https://suttacentral.net/mn1">MN 2:1.1</a>Pāli · Bilara segment<blockquote lang="pi">a</blockquote></figure>'
         self.assertEqual(quotations(f,lambda ref:'a')[0]['status'],'check-label')
+
+    def test_excerpt_offsets(self):
+        f = '<figure class="research-quotation"><a href="https://suttacentral.net/mn1">MN 1:1.1</a>Pāli · Bilara segment<blockquote lang="pi">a b</blockquote></figure>'
+        show = lambda text: quotations(f,lambda ref:text)[0]
+        self.assertEqual(show('x a   b c'),dict(ref='mn1:1.1',status='excerpt',start=2,end=5))
+        self.assertEqual(show('a b a b')['status'],'ambiguous-excerpt')
+        self.assertEqual(show('a x b')['status'],'check-text')
+        self.assertEqual(show('a b')['status'],'exact')

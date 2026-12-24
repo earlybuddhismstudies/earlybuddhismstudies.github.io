@@ -46,8 +46,16 @@ def quotations(card, get):
         ref = label[1]+':'+label[4]
         original = get(ref)
         shown = clean(re.sub('<[^>]*>', '', block[1]))
-        match = original and clean(original) == shown
-        rows.append(dict(ref=ref, status='exact' if match else 'check-text'))
+        source = clean(original or '')
+        row = dict(ref=ref, status='check-text')
+        if shown and shown in source:
+            start = source.index(shown)
+            if source.find(shown, start+1) >= 0:
+                row['status'] = 'ambiguous-excerpt'
+            else:
+                row.update(status='exact' if shown == source else 'excerpt',
+                           start=start, end=start+len(shown))
+        rows.append(row)
     return rows
 
 
@@ -108,7 +116,7 @@ def main(database):
                 except ValueError as exc:
                     errors.append(key+' '+str(exc))
     report = dict(revision=os.getenv('GITHUB_SHA'),source=source,theses=results,errors=errors,
-                  scope='Labelled Bilara figures only. Argument records require editorial review. No automatic judgment of meaning.')
+                  scope='Labelled Bilara figures only. Zero-based character offsets, exclusive end, NFC and whitespace normalized. Argument records require editorial review. No automatic judgment of meaning.')
     Path('hypothesis-evidence.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
     print('Hypothesis audit',len(page),len(profiles),dict(summary),errors)
     if errors or not summary['exact']:
