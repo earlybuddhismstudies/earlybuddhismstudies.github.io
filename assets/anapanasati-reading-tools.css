@@ -5,9 +5,18 @@ body.ana-editorial-pilot .ana-main-article .ana-chapter-lead {
   margin: 0 0 1.3rem !important;
   padding: .12rem 0 .1rem;
 }
-body.ana-editorial-pilot .ana-main-article .ana-chapter-lead a,
+body.ana-editorial-pilot .ana-main-article .ana-chapter-lead a {
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
+  text-decoration-color: var(--ebs-link-dots, #a17a46);
+  text-decoration-thickness: 1px;
+  text-underline-offset: .15em;
+}
+/* Attribution links retain the shared source-reference treatment. */
 body.ana-editorial-pilot .ana-reading-quote figcaption a {
-  text-decoration: underline;
+  text-decoration-line: underline;
+  text-decoration-style: solid;
+  text-decoration-color: currentColor;
   text-decoration-thickness: 1px;
   text-underline-offset: .15em;
 }
@@ -70,7 +79,9 @@ body.ana-editorial-pilot .ana-main-article .ana-note-limit .ana-note-label {
 body.ana-editorial-pilot .ana-main-article .ana-step-map-link {
   display: inline-block;
   max-width: 100%;
-  text-decoration: underline !important;
+  text-decoration-line: underline !important;
+  text-decoration-style: dotted !important;
+  text-decoration-color: var(--ebs-link-dots, #a17a46) !important;
   text-decoration-thickness: 1px !important;
   text-underline-offset: .18em;
   color: #75502b;
