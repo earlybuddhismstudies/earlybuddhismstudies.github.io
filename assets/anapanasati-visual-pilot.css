@@ -205,6 +205,7 @@ body.ana-editorial-pilot .ana-main-article .ana-visual-figure figcaption a {
 body.ana-editorial-pilot .ana-main-article .ana-illustrated-pair {
   margin: 1.15rem 0 1.5rem;
   align-items: start;
+  row-gap: .65rem;
 }
 body.ana-editorial-pilot .ana-main-article .ana-illustrated-pair > .ana-visual-figure {
   width: 100%;
@@ -212,10 +213,12 @@ body.ana-editorial-pilot .ana-main-article .ana-illustrated-pair > .ana-visual-f
   margin: 0;
   justify-self: center;
 }
-body.ana-editorial-pilot .ana-main-article .ana-illustrated-pair > .ebs-model-prose {
-  min-width: 0;
+body.ana-editorial-pilot #ana-main-article .ana-illustrated-pair > h3 {
+  grid-column: 1 / -1;
+  margin-bottom: 0;
 }
-body.ana-editorial-pilot .ana-main-article .ana-illustrated-pair > .ebs-model-prose > p:last-child {
+body.ana-editorial-pilot #ana-main-article .ana-illustrated-pair > p {
+  min-width: 0;
   margin-bottom: 0;
 }
 @container (max-width: 650px) {
