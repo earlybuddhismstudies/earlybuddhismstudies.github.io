@@ -36,3 +36,10 @@ class BriefTests(unittest.TestCase):
 
     def test_incomplete_card(self):
         self.assertTrue(packet('CP-01','<div/>',dict(tracked=False,quotations=[]))['inspect_full_entry'])
+
+    def test_assessment_variants(self):
+        for suffix in ('remaining questions','remaining work','further questions'):
+            card = f'<span class="faq-question">Q</span><h3>Assessment and {suffix}</h3><p>First <i>reading</i>.</p>'
+            item = packet('CP-11',card,dict(tracked=False,quotations=[]))
+            self.assertFalse(item['inspect_full_entry'])
+            self.assertIn('reading',item['assessment_excerpt'])

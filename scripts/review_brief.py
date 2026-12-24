@@ -54,12 +54,12 @@ def compare(paths, old, current, prior, ledger):
 
 def extract(pattern, card):
     found = re.search(pattern,card,re.S)
-    return clean(re.sub('<[^>]*>', ' ', found[1])) if found else None
+    return clean(re.sub('<[^>]*>', '', found[1])) if found else None
 
 
 def packet(key, card, row):
     question = extract(r'class="faq-question">(.*?)</span>', card)
-    assessment = extract(r'Assessment and remaining questions</h3>\s*<p>(.*?)</p>',card)
+    assessment = extract(r'Assessment and (?:remaining questions|remaining work|further questions)</h3>\s*<p>(.*?)</p>',card)
     profile = row.get('argument', {})
     links = sorted(set(re.findall(r'href="(https://suttacentral\.net/[^"]+)"',card)))
     return dict(id=key, page=PAGE+'#'+key, card_sha256=digest(card),
