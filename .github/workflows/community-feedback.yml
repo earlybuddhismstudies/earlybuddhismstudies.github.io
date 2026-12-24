@@ -38,11 +38,9 @@ jobs:
           python3 -m http.server 8765 > /tmp/ebs-scroll-server.log 2>&1 &
           server=$!
           trap 'kill "$server" 2>/dev/null || true' EXIT
-          curl --retry 5 --retry-connrefused --retry-delay 1 -fsS http://127.0.0.1:8765/.github/fixtures/back-to-top-smoke.html >/dev/null
+          curl --retry 5 --retry-connrefused --retry-delay 1 -fsS http://127.0.0.1:8765/ >/dev/null
           chrome=$(command -v google-chrome || command -v chromium)
-          "$chrome" --headless --no-sandbox --disable-gpu --disable-dev-shm-usage --force-prefers-reduced-motion --window-size=1440,1000 --virtual-time-budget=70000 --dump-dom http://127.0.0.1:8765/.github/fixtures/back-to-top-smoke.html > /tmp/ebs-scroll-smoke.html
-          grep -A8 'id="results"' /tmp/ebs-scroll-smoke.html | head -9
-          grep -F '<body data-result="pass"' /tmp/ebs-scroll-smoke.html || { cat /tmp/ebs-scroll-smoke.html; exit 1; }
+          node scripts/test_back_to_top_browser.mjs http://127.0.0.1:8765 "$chrome"
 
       - uses: actions/upload-artifact@v4
         if: always()
