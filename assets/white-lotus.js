@@ -27,9 +27,9 @@ function artwork(name){
 function group(parent,title,...items){
  const section=make('div','wl-group');section.append(make('div','ps-label',title),...items);parent.append(section);
 }
-function disclosure(parent,item,title){
+function disclosure(parent,item,title,openByDefault=false){
  if(!item)return;
- const d=make('details','wl-details');d.append(make('summary','',title),item);parent.append(d)
+ const d=make('details','wl-details');d.open=openByDefault;d.append(make('summary','',title),item);parent.append(d)
 }
 function collection(rail,legacy,title){
  const mobile=matchMedia('(max-width:980px)');
@@ -124,7 +124,7 @@ function concept(image){
  if(!rail||rail.querySelector('.wl-context'))return;
  const side=document.querySelector('.wrap>.sidebar');
  const top=make('div','wl-context');
- disclosure(top,side,'Article navigation');rail.prepend(top);
+ disclosure(top,side,'Article navigation',true);rail.prepend(top);
  if(!image){top.prepend(artwork('bodhi'));return}
  const heading=document.querySelector('main .article-heading h1');
  const narrow=matchMedia('(max-width:980px)');
