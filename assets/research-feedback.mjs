@@ -4,7 +4,7 @@ export const ISSUE_ENDPOINT = 'https://github.com/earlybuddhismstudies/earlybudd
 export const categories = Object.freeze({
   error:'Report an error', improvement:'Suggest an improvement',
   hypothesis:'Share or challenge a research hypothesis', evidence:'Contribute textual evidence',
-  pali:'Pāli or translation correction', technical:'Report a technical issue', other:'Other feedback'
+  pali:'Pāli or translation correction', technical:'Report a technical issue', other:'Other contribution'
 });
 const clean = (value, limit) => String(value ?? '').replace(/[\x00-\x08\x0b-\x1f\x7f]/g,'').trim().slice(0,limit);
 const block = value => String(value).split('\n').map(line => '    '+line).join('\n');
@@ -37,16 +37,16 @@ function mount(){
   const sheet=document.createElement('link');sheet.rel='stylesheet';sheet.href='/assets/research-feedback.css?v=2';document.head.append(sheet);
   const wrap=document.createElement('div');wrap.id='ebs-feedback';wrap.dataset.noPaliLookup='';
   // All HTML below is fixed application markup, never visitor content.
-  wrap.innerHTML=`<button id="ebs-feedback-launch" type="button" aria-haspopup="dialog" aria-controls="ebs-feedback-dialog" title="Research &amp; Feedback"><span aria-hidden="true">✎</span><span>Feedback</span></button>
+  wrap.innerHTML=`<button id="ebs-feedback-launch" type="button" aria-haspopup="dialog" aria-controls="ebs-feedback-dialog" title="Participate in EBS"><span aria-hidden="true">✎</span><span>Participate</span></button>
 <dialog id="ebs-feedback-dialog" aria-labelledby="ebs-feedback-heading">
 <form id="ebs-feedback-form">
-<div class="ef-header"><h2 id="ebs-feedback-heading">Research &amp; Feedback</h2><button class="ef-close" type="button" aria-label="Close feedback">×</button></div>
-<p>Share a correction, observation or research idea.</p>
+<div class="ef-header"><h2 id="ebs-feedback-heading">Participate</h2><button class="ef-close" type="button" aria-label="Close participation form">×</button></div>
+<p>Ask a question, share an interpretation or contribute textual evidence.</p>
 <label>Category<select name="category" required><option value="">Choose a category</option></select></label>
 <label>Your contribution<textarea name="message" rows="5" minlength="12" maxlength="1800" required placeholder="Include sutta references where possible."></textarea></label>
 <div class="ef-context"><strong>Current page</strong><span id="ef-page"></span><label>Selected text (optional)<textarea name="selection" maxlength="400" rows="2"></textarea></label></div>
 <div hidden aria-hidden="true"><label>Leave blank<input name="website" tabindex="-1" autocomplete="off"></label></div>
-<p class="ef-note">Contributions are public on GitHub. Do not include personal or confidential information. A GitHub account is required; you will review and submit the report there.</p>
+<p class="ef-note">Contributions are public on GitHub. Do not include personal or confidential information. A GitHub account is required; you will review and submit your contribution there.</p>
 <div id="ef-tracking"><a href="/account.html#my-contributions">My Contributions &amp; study account</a><p id="ef-account-state" class="ef-note"></p><label hidden id="ef-track-label"><input type="checkbox" name="track" checked> Track this contribution in My Contributions (this device)</label></div>
 <button class="ef-submit" type="submit">Continue to GitHub</button>
 <p id="ef-status" role="status" aria-live="polite"></p>
@@ -87,7 +87,7 @@ function mount(){
   form.addEventListener('submit',event=>{
     event.preventDefault();
     if(website.value||Date.now()-openedAt<1200){status.textContent='Please review your contribution and try again.';return;}
-    if(Date.now()-lastPrepared<10000){status.textContent='Please wait before preparing another report.';return;}
+    if(Date.now()-lastPrepared<10000){status.textContent='Please wait before preparing another contribution.';return;}
     try{
       const uid=accountReady&&track.checked?account?.currentUser?.uid:null;
       const receipt=uid&&typeof crypto.randomUUID==='function'?crypto.randomUUID():null;
@@ -98,7 +98,7 @@ function mount(){
       // User explicitly chooses to open GitHub. Only GitHub can confirm receipt.
       const link=document.createElement('a');link.href=url;link.target='_blank';link.rel='noopener noreferrer';
       link.click();lastPrepared=Date.now();
-      status.textContent='Thank you for preparing your contribution. Please select Submit new issue on GitHub to send it for review. Your report has not yet been submitted here.'+tracking;
+      status.textContent='Thank you for preparing your contribution. Please select Submit new issue on GitHub to send it for review. Your contribution has not yet been submitted here.'+tracking;
     }catch(error){status.textContent=error.message;}
   });
 }

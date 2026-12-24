@@ -14,7 +14,7 @@ export function mountContributions(section,auth,onAuthStateChanged){
   function key(e){return e.receipt||'issue-'+e.number}
   function render(){
     list.replaceChildren();
-    if(!entries.length){list.append(make('p','No tracked contributions yet. Use Feedback on any EBS page while signed in, or follow an existing public issue.','mc-empty'));return}
+    if(!entries.length){list.append(make('p','No tracked contributions yet. Use Participate on any EBS page while signed in, or follow an existing public issue.','mc-empty'));return}
     for(const entry of entries){
       const k=key(entry),card=make('article','','mc-card'),data=cache.get(k),issue=data?.issue,replies=data?.replies??[];
       const top=make('div','','mc-card-top'),heading=make('h3',issue?.title||entry.title||'Contribution');

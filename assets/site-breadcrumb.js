@@ -3,4 +3,4 @@
 import('/assets/site-navigation.js?v=menu-heading-2').catch(()=>{});
 
 // Site-wide community contribution panel, shared across the shell and legacy readers.
-import('/assets/research-feedback.mjs?v=2').catch(console.warn);
+import('/assets/research-feedback.mjs?v=3').catch(console.warn);

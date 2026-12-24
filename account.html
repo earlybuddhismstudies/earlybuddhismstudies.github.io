@@ -13,7 +13,7 @@
 #study-login button[type=submit]{background:#804d24;color:white}
 </style>
 <script defer src="/assets/site-navigation.js?v=section-names-1"></script>
-<script type="module" src="/assets/research-feedback.mjs?v=2"></script></head><body><header>EARLY BUDDHISM STUDIES</header>
+<script type="module" src="/assets/research-feedback.mjs?v=3"></script></head><body><header>EARLY BUDDHISM STUDIES</header>
 <main><section id="study-login" data-no-pali-lookup>
 <h1>Study account</h1>
 <p id="account-state" role="status">Connecting to account service…</p>
@@ -43,7 +43,7 @@ try {
   const {logoutStudyAccount}=await import('/assets/study-account.js?v=section-names-1');
   const {getAuth,onAuthStateChanged,signInWithEmailAndPassword,createUserWithEmailAndPassword,sendPasswordResetEmail}=await import('https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js');
   const auth=getAuth();
-  import('/assets/community-dashboard.mjs?v=1').then(({mountContributions})=>mountContributions(document.querySelector('#my-contributions'),auth,onAuthStateChanged)).catch(console.warn);
+  import('/assets/community-dashboard.mjs?v=2').then(({mountContributions})=>mountContributions(document.querySelector('#my-contributions'),auth,onAuthStateChanged)).catch(console.warn);
   const {email,password}=form.elements;
   onAuthStateChanged(auth,user=>{
     form.hidden=!!user;
