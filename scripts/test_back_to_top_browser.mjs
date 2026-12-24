@@ -100,6 +100,30 @@ try{
         assert.ok(await evaluate(`document.querySelector('#ps-nav [role=group][aria-label="Early Buddhism Studies"] .ps-label').getBoundingClientRect().height>0`),name+' desktop study group visible');
         console.log(name+' '+width+'px PASS: Early Buddhism Studies visible in desktop menu');
       }
+      if(path.includes('/study/anapanasati/')){
+        // Only the opt-in Ānāpānasati reading pilot uses nested chapter navigation.
+        assert.ok(await evaluate(`document.querySelector('.ana-main-article')&&
+          document.querySelectorAll('#definitions .ana-definition h4').length===17&&
+          document.querySelectorAll('.ana-appendix[open]').length===0`),name+' pilot content');
+        const readingUrl=await evaluate('location.href');
+        await evaluate("document.getElementById('ana-mind-body').scrollIntoView({block:'start',behavior:'instant'})");
+        await waitFor(()=>evaluate(`(()=>{
+          const nav=[...document.querySelectorAll('nav[aria-label="Article contents"]')];
+          return nav.length===2&&nav.every(n=>{
+            const active=n.querySelector('.ana-chapter-item > a[aria-current="location"]');
+            const sub=n.querySelector('.ana-subtoc:not([hidden]) a[aria-current="location"]');
+            return active?.hash==='#reader-research'&&sub?.hash==='#ana-mind-body'&&
+              n.querySelectorAll('.ana-subtoc:not([hidden])').length===1;
+          });
+        })()`),name+' active chapter and nested heading');
+        assert.ok(await evaluate(`document.documentElement.scrollWidth <= innerWidth+1`),name+' horizontal page overflow');
+        await evaluate("location.hash='#ANA-F106'");
+        await waitFor(()=>evaluate(`document.getElementById('ANA-F106').getClientRects().length>0&&
+          document.querySelectorAll('.ana-appendix[open]').length===1`),name+' direct source link opens only its appendix');
+        await evaluate(`document.querySelectorAll('.ana-appendix[open]').forEach(n=>n.open=false);
+          history.replaceState(null,'',${JSON.stringify(readingUrl)})`);
+        console.log(name+' '+width+'px PASS: visible definitions, nested navigation, no page overflow, and source deep link');
+      }
       await evaluate("window.scrollTo({top:0,behavior:'instant'})");
       await waitFor(async()=>{s=await state();return s.y<1&&s.hidden},name+' initially hidden');
       assert.equal(s.count,1,name+' duplicate');
@@ -141,3 +165,4 @@ try{
   await new Promise(resolve=>{if(chrome.exitCode!==null||chrome.signalCode!==null)resolve();else chrome.once('exit',resolve)});
   await rm(profile,{recursive:true,force:true,maxRetries:3});
 }
+
