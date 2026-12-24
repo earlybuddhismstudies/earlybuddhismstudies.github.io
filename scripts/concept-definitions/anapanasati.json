@@ -2,7 +2,7 @@
   "concept": "anapanasati",
   "reviewed": "2026-12-24",
   "status": "partial",
-  "scope": "Audit updated 24 December 2026: 101 separately numbered source extracts or source-context records (82 previous, 19 added), organized in 17 families. The earlier 65-row occurrence register and the supplementary witness register are separate from the 819 broad-search candidate records in 9,607 corpus files and the 276 directed relation entries. These are different units, not counts of distinct definitions or discourses. The new corpus audit covers multiple editions and overlaps. Primary passages, contextual comparisons and unverified fragment leads are distinguished; the catalogue remains open because uncatalogued, fragmentary, untranslated or unindexed texts and unresolved candidate contexts cannot be certified exhaustive.",
+  "scope": "Audit updated 24 December 2026: 106 separately numbered source extracts or source-context records (82 previous, 24 added), organized in 17 families. The earlier 65-row occurrence register and the supplementary witness register are separate from the 819 broad-search candidate records in 9,607 corpus files and the 276 directed relation entries. These are different units, not counts of distinct definitions or discourses. A second Unicode discovery audit searched all 103 Dergé Kangyur volume files and yielded 247 candidate rows. The audits cover overlapping editions, not distinct discourses. Primary passages, contextual comparisons and unverified fragment leads are distinguished; the catalogue remains open because uncatalogued, fragmentary, untranslated or unindexed texts and unresolved candidate contexts cannot be certified exhaustive.",
   "families": [
     {
       "id": "def-practice",
@@ -176,7 +176,7 @@
       "id": "def-contemplations",
       "title": "Four establishments of mindfulness",
       "kind": "classification",
-      "summary": "MN 118 and SN 54.10 identify the four groups with contemplation of body, feelings, mind and dhammas. The texts call the in- and out-breaths a body among bodies and deny breathing mindfulness to one who is forgetful and lacks clear comprehension. SĀ 813 gives a compressed account, with greed and distress ended in its explanation of dhamma contemplation.",
+      "summary": "MN 118 and SN 54.10 identify the four groups with contemplation of body, feelings, mind and dhammas. The texts call the in- and out-breaths a body among bodies and deny breathing mindfulness to one who is forgetful and lacks clear comprehension. SĀ 813 gives a compressed account, with greed and distress ended in its explanation of dhamma contemplation. The Tibetan Mūlasarvāstivāda Vinaya at kha 97a6–98a7 and 99b6–100b7 also explicitly relates breathing to the four establishments, including the mind group and the crossroads dust-heap simile.",
       "sources": [
         {
           "label": "MN 118:24.6",
@@ -197,13 +197,23 @@
         {
           "label": "SĀ 813",
           "url": "https://suttacentral.net/sa813"
+        },
+        {
+          "label": "D 1 · kha 97a6–98a7",
+          "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/002_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BC%8D_%E0%BD%81.txt#L1534-L1552"
+        },
+        {
+          "label": "D 1 · kha 99b6–100b7",
+          "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/002_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BC%8D_%E0%BD%81.txt#L1574-L1591"
         }
       ],
       "records": [
         "ANA-F016",
         "ANA-F034",
         "ANA-F069",
-        "ANA-F078"
+        "ANA-F078",
+        "ANA-F104",
+        "ANA-F105"
       ],
       "details": [
         "seeing-abandonment",
@@ -321,7 +331,7 @@
       "id": "def-awakening",
       "title": "Awakening factors and liberating understanding",
       "kind": "functional",
-      "summary": "MN 118 and SN 54.13–16 connect developed mindfulness of breathing (or collectedness through it) with fulfilling the four establishments, seven awakening factors and knowledge and release. SN 54.2 cultivates the awakening factors accompanied by mindfulness of breathing, relying on seclusion, dispassion and cessation, ripening in relinquishment. SĀ 810 describes mutual nourishment and adds ending greed and distress before equanimity.",
+      "summary": "MN 118 and SN 54.13–16 connect developed mindfulness of breathing (or collectedness through it) with fulfilling the four establishments, seven awakening factors and knowledge and release. SN 54.2 cultivates the awakening factors accompanied by mindfulness of breathing, relying on seclusion, dispassion and cessation, ripening in relinquishment. SĀ 810 describes mutual nourishment and adds ending greed and distress before equanimity. SĀ 746 explicitly answers how breathing mindfulness yields great benefit: develop the awakening factors with a mind accompanied by mindfulness of breathing, reliant on seclusion, dispassion and cessation, tending to relinquishment.",
       "sources": [
         {
           "label": "MN 118:15.2",
@@ -338,6 +348,10 @@
         {
           "label": "SĀ 810",
           "url": "https://suttacentral.net/sa810"
+        },
+        {
+          "label": "SĀ 746 · T II 198a04–11",
+          "url": "https://suttacentral.net/sa746"
         }
       ],
       "records": [
@@ -353,7 +367,8 @@
         "ANA-F047",
         "ANA-F055",
         "ANA-F056",
-        "ANA-F079"
+        "ANA-F079",
+        "ANA-F103"
       ],
       "details": [
         "full-sequence",
@@ -425,7 +440,7 @@
       "id": "def-supports",
       "title": "Preparation, supports and wider practice",
       "kind": "context",
-      "summary": "SĀ 801 sets out five supportive conditions, including discipline, modest needs, food moderation, wakefulness and forest seclusion; AN 5.96–98 name supports including reviewing the released mind. MN 62 places several other contemplations before breathing. MN 118 names practitioners devoted to breathing and AN 1.491 includes its development in an abbreviated list. Additional Chinese texts name counting breaths (EĀ 28.6), the practice among twenty supports (T97), a disciple’s practice (EĀ 4.6), and its place within ten recollections (EĀ 40.5, 46.8, 46.10, 47.1). T96 is a disputed contextual comparison, not a distinct formula.",
+      "summary": "SĀ 801 sets out five supportive conditions, including discipline, modest needs, food moderation, wakefulness and forest seclusion; AN 5.96–98 name supports including reviewing the released mind. MN 62 places several other contemplations before breathing. MN 118 names practitioners devoted to breathing and AN 1.491 includes its development in an abbreviated list. Additional Chinese texts name counting breaths (EĀ 28.6), the practice among twenty supports (T97), a disciple’s practice (EĀ 4.6), and its place within ten recollections (EĀ 40.5, 46.8, 46.10, 47.1). T96 is a disputed contextual comparison, not a distinct formula. The Tibetan Arthavistara discourse (D 318 sa 193a) names the quickly established mind cultivating breath mindfulness; it is a contextual witness, not a distinct procedural formula.",
       "sources": [
         {
           "label": "SĀ 801",
@@ -478,6 +493,10 @@
         {
           "label": "EĀ 47.1",
           "url": "https://suttacentral.net/ea47.1"
+        },
+        {
+          "label": "D 318 · sa 193a1–4",
+          "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt#L3064-L3068"
         }
       ],
       "records": [
@@ -489,7 +508,8 @@
         "ANA-F091",
         "ANA-F093",
         "ANA-F094",
-        "ANA-F101"
+        "ANA-F101",
+        "ANA-F106"
       ],
       "details": [
         "sa801-802-808",
@@ -580,6 +600,10 @@
         {
           "label": "D 38 relation index",
           "url": "https://suttacentral.net/d38"
+        },
+        {
+          "label": "D 38 · sher phyin 277b7–278b5",
+          "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/034_%E0%BD%A4%E0%BD%BA%E0%BD%A6%E0%BC%8B%E0%BD%A2%E0%BD%96%E0%BC%8B%E0%BD%A6%E0%BE%A3%E0%BC%8B%E0%BD%9A%E0%BD%BC%E0%BD%82%E0%BD%A6%E0%BC%8D.txt#L4423-L4437"
         }
       ],
       "records": [
@@ -592,7 +616,7 @@
       "id": "def-vinaya-parallels",
       "title": "Embedded discourse parallels in early Vinaya transmissions",
       "kind": "variant",
-      "summary": "Six Vinaya witnesses preserve breathing instructions or their calming function. Pāli gives the standard formula; T1425 has an SĀ-like final sequence; T1435 adds alteration or decay as a fifth concluding contemplation; T1448 has a different retreat sequence. T1421 and T1428 give shorter functional accounts.",
+      "summary": "Seven Vinaya witnesses preserve breathing instructions or their calming function. Pāli gives the standard formula; T1425 has an SĀ-like final sequence; T1435 adds alteration or decay as a fifth concluding contemplation; T1448 has a different retreat sequence. T1421 and T1428 give shorter functional accounts. The Dergé Tibetan Mūlasarvāstivāda parallel directly attests the abbreviated retreat formula, whole-body experience, cessation contemplation and a three-month rather than two-month retreat.",
       "sources": [
         {
           "label": "Pāli Vinaya Pārājika 3 · 1.3.1–23",
@@ -617,6 +641,10 @@
         {
           "label": "T1428 · T XXII 576b7–15",
           "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T22/T22n1428.xml#L2320-L2330"
+        },
+        {
+          "label": "D 1 · kha 62b5–63b1",
+          "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/002_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BC%8D_%E0%BD%81.txt#L977-L993"
         }
       ],
       "records": [
@@ -625,10 +653,11 @@
         "ANA-F097",
         "ANA-F098",
         "ANA-F099",
-        "ANA-F100"
+        "ANA-F100",
+        "ANA-F102"
       ],
       "details": [],
-      "limits": "Only the embedded discourse passages are compared, independently of later Vinaya legislation. No date or independent recension is inferred merely from transmission in a Vinaya. The Tibetan counterpart of T1448 is not directly verified."
+      "limits": "Only the embedded discourse passages are compared, independently of later Vinaya legislation. No date or independent recension is inferred merely from transmission in a Vinaya. D 1 is directly checked; the Q 1030 edition remains to be verified. No missing intermediate words are supplied."
     },
     {
       "id": "def-breath-death",
@@ -672,10 +701,10 @@
     },
     {
       "tradition": "Tibetan",
-      "edition": "sc-data 76d4b1236c93c4d9c4ac5280a92fc58555d3df29; Tibetan D 38/Q 754 electronic text",
+      "edition": "sc-data 76d4b1236c93c4d9c4ac5280a92fc58555d3df29; Tibetan D 38/Q 754 electronic text; Esukhia Dergé Kangyur a582cf471b7c85a101035071078032f106a8e536",
       "status": "partial",
       "evidence": "#multilingual-audit",
-      "gaps": "51 Tibetan files scanned; D 38 directly checked; Tibetan Mūlasarvāstivāda counterpart still a retrieval lead. The complete Tibetan Kangyur and manuscript sources were not searched."
+      "gaps": "51 Tibetan files scanned; D 38 directly checked; D 1 Tibetan Mūlasarvāstivāda counterpart directly checked; Q 1030 edition not checked. A separate completed 103-volume Dergé Unicode screen found 247 candidate rows. D 1 further passages and D 318 inspected; the scan includes later literature and unreviewed candidates. Other Kangyur editions, Tengyur discourse quotations, and manuscript sources remain open."
     },
     {
       "tradition": "Other early witnesses",
@@ -686,5 +715,5 @@
     }
   ],
   "formulation_prefix": "ANA-F",
-  "formulation_count": 101
+  "formulation_count": 106
 }
