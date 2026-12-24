@@ -264,13 +264,17 @@ function adaptPreliminaryConcept() {
 function start() {
   if (document.documentElement.dataset.ebsConceptLayout) return;
   document.documentElement.dataset.ebsConceptLayout='1';
-  if (document.body.classList.contains('concept-article-page')) { revealHash(true); return; }
-  if (!/^\/study\/[a-z0-9-]+\/(?:index\.html)?$/.test(location.pathname)) return;
-  adaptPreliminaryConcept();
-  if (!document.querySelector('body > main .concept-masthead')) return;
-  const css=el('link');css.rel='stylesheet';css.href='/assets/concept-article.css?v=editorial-3';
-  css.addEventListener('load',()=>{try{enhance()}catch(e){console.error('Concept reading layout:',e)}},{once:true});
-  document.head.append(css);
+  const ready=()=>{document.documentElement.dataset.ebsConceptLayoutReady='1'};
+  if (document.body.classList.contains('concept-article-page')) { revealHash(true); ready(); return; }
+  if (!/^\/study\/[a-z0-9-]+\/(?:index\.html)?$/.test(location.pathname)) { ready(); return; }
+  try {
+    adaptPreliminaryConcept();
+    if (!document.querySelector('body > main .concept-masthead')) { ready(); return; }
+    const css=el('link');css.rel='stylesheet';css.href='/assets/concept-article.css?v=editorial-3';
+    css.addEventListener('load',()=>{try{enhance()}catch(e){console.error('Concept reading layout:',e)}finally{ready()}},{once:true});
+    css.addEventListener('error',ready,{once:true});
+    document.head.append(css);
+  } catch(e) { console.error('Concept reading layout:',e); ready(); }
 }
 window.addEventListener('hashchange',()=>revealHash(true));
 document.addEventListener('click',event=>{const a=event.target.closest('a[href^="#"]');if(!a)return;try{const target=document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)));if(target)for(let p=target;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;}catch{}});

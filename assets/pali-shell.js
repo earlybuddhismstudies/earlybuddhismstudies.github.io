@@ -43,11 +43,46 @@ export function focusMode(){
  const on=document.body.classList.toggle('ps-focus');
  for(const b of document.querySelectorAll('[data-focus-mode]'))b.setAttribute('aria-pressed',String(on));
 }
+// A stylesheet already loaded by the HTML may be reused. Dynamically added
+// links must finish (or fail) before the final reading layout is revealed.
+function stylesheetReady(link){
+ if(!link||link.sheet)return Promise.resolve();
+ return new Promise(resolve=>{
+  link.addEventListener('load',resolve,{once:true});
+  link.addEventListener('error',resolve,{once:true});
+ });
+}
+function conceptLayoutReady(){
+ if(!/^\/study\/[a-z0-9-]+\/$/.test(path)||document.body.classList.contains('concept-article-page')||document.documentElement.dataset.ebsConceptLayoutReady)return Promise.resolve();
+ return new Promise(resolve=>{
+  const root=document.documentElement;
+  const finish=()=>{observer.disconnect();resolve()};
+  const observer=new MutationObserver(()=>{
+   if(root.dataset.ebsConceptLayoutReady||document.body.classList.contains('concept-article-page'))finish();
+  });
+  observer.observe(root,{attributes:true,attributeFilter:['data-ebs-concept-layout-ready']});
+  observer.observe(document.body,{attributes:true,attributeFilter:['class']});
+  // The navigation entry point usually loads this already; importing the
+  // same module also covers a concept page with a direct shell entry point.
+  import('/assets/concept-article-layout.js?v=6').catch(finish);
+  setTimeout(finish,3000);
+ });
+}
+function revealLayout(styles,conceptReady){
+ const root=document.documentElement;
+ Promise.race([
+  Promise.all([...styles.map(stylesheetReady),conceptReady]),
+  new Promise(resolve=>setTimeout(resolve,3000))
+ ]).then(()=>requestAnimationFrame(()=>{root.dataset.ebsLayoutReady='1'}));
+}
 function mount(){
  const body=document.body,header=body.querySelector(':scope > header');
- if(!header||body.classList.contains('ps-shell'))return;
+ if(!header){document.documentElement.dataset.ebsLayoutReady='1';return}
+ if(body.classList.contains('ps-shell'))return;
+ const conceptReady=conceptLayoutReady();
  const style=document.createElement('link');style.rel='stylesheet';style.href='/assets/pali-shell.css?v=lotus1';
- if(!document.querySelector('link[href*="pali-shell.css"]'))document.head.append(style);
+ const existingStyle=document.querySelector('link[rel="stylesheet"][href*="pali-shell.css"]');
+ if(!existingStyle)document.head.append(style);
  body.classList.add('ps-shell',language?'wl-language':'wl-site');
  const dividerVersion='/assets/branches-v1.css?v=plain-line-1';
  const divider=document.querySelector('link[href^="/assets/branches-v1.css"]');
@@ -141,6 +176,7 @@ function mount(){
   requestAnimationFrame(revealCurrent);
  }
  sync();theme.addEventListener('load',revealCurrent,{once:true});requestAnimationFrame(revealCurrent);window.addEventListener('hashchange',sync);
+ revealLayout([existingStyle||style,theme,document.querySelector('link[rel="stylesheet"][href^="/assets/branches-v1.css"]')],conceptReady);
  nav.addEventListener('click',e=>{if(e.target.closest('a'))toggle('')});
  document.addEventListener('keydown',e=>{
    if(e.key!=='Escape')return;

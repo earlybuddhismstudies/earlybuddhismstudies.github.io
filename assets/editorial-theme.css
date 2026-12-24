@@ -53,3 +53,18 @@ sup a { text-decoration-style: solid; text-decoration-color: currentColor; }
    its available line. Do not insert automatic hyphens (including Safari). */
 html{-webkit-hyphens:none;hyphens:none;word-break:normal}
 :where(th,td){overflow-wrap:break-word}
+
+
+/* Publish the shared reading layout only after its critical CSS and navigation
+   are ready. Keep the original HTML readable when scripting is disabled or
+   startup fails; the animation is a fail-open deadline, not a loading effect. */
+@media (scripting: enabled) {
+  html:not([data-ebs-layout-ready]) body:has(> header) {
+    opacity: 0;
+    visibility: hidden;
+    animation: ebs-layout-fail-open 0s 3.5s forwards;
+  }
+  @keyframes ebs-layout-fail-open {
+    to { opacity: 1; visibility: visible; }
+  }
+}
