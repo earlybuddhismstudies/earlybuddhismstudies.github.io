@@ -521,6 +521,43 @@ body[data-view=course] #workspace .ps-lesson-navigation{
  margin:0 0 1rem;font:.875rem/1.5 var(--ps-sans);color:var(--ps-soft);
 }
 body[data-view=course] #workspace .ps-lesson-navigation>a{display:inline-flex;align-items:center;min-height:2.75rem;text-decoration:underline;text-underline-offset:.2em}
+body[data-view=course] #workspace .ps-course-stage{
+ margin:0;padding:.1rem 0;border-top:1px solid var(--ps-rule);
+}
+body[data-view=course] #workspace .ps-course-stage>summary{
+ min-height:2.75rem;padding:.9rem .2rem;cursor:pointer;
+ font:600 1.125rem/1.5 var(--ps-sans);color:var(--ps-fg);
+}
+body[data-view=course] #workspace .ps-course-stage-progress{
+ display:block;margin:.2rem 0 0 1.1rem;font:400 .875rem/1.5 var(--ps-sans);color:var(--ps-soft);
+}
+body[data-view=course] #workspace .ps-course-stage>.ps-lesson-list{margin:.5rem 0 1rem}
+body[data-view=course] #workspace .ps-lesson-list>.ps-course-unit-row{
+ display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:.45rem;
+ border-bottom:1px solid var(--ps-rule);
+}
+body[data-view=course] #workspace .ps-course-stage button.ps-lesson-choice{
+ display:block;min-width:0;border-bottom:0;
+}
+body[data-view=course] #workspace button.ps-unit-skip{
+ min-height:2.75rem;max-width:7rem;margin:0;padding:.5rem .3rem;border:0;
+ background:transparent;color:var(--ps-soft);white-space:normal;
+ font:400 .875rem/1.45 var(--ps-sans);text-align:left;text-decoration:underline;text-underline-offset:.2em;
+}
+body[data-view=course] #workspace button.ps-unit-skip:hover{color:var(--ps-gold);background:#f8f2e7}
+body[data-view=course] #workspace .ps-lesson-sources{margin:1rem 0 0;padding:0}
+body[data-view=course] #workspace .ps-lesson-sources>summary{
+ min-height:2.75rem;padding:.65rem .15rem;font:.875rem/1.5 var(--ps-sans);
+}
+body[data-view=course] #paper .ps-lesson-sources p{
+ margin:.65rem 0;font:.875rem/1.6 var(--ps-sans);color:var(--ps-soft);overflow-wrap:break-word;
+}
+body[data-view=course] #workspace .ps-lesson-notice{
+ max-width:42rem;display:flex;align-items:center;flex-wrap:wrap;gap:.35rem 1rem;
+ margin:0 0 1.25rem;padding:.35rem .8rem;border-left:2px solid var(--ps-gold);
+}
+body[data-view=course] #paper .ps-lesson-notice>p{margin:0;font:1rem/1.6 var(--ps-sans)}
+body[data-view=course] #workspace .ps-lesson-notice>button{min-height:2.75rem;margin:0}
 @media(max-width:540px){
  body[data-view=course] #workspace .ps-lesson-actions{
   display:grid;grid-template-columns:minmax(0,1fr);gap:.5rem;

@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict';
 import {test} from 'node:test';
 import {guidedLessons} from '../pali/study/guided-lessons.js';
-import {lessonCourseProgress,recommendedLesson,followingLesson} from '../pali/study/lesson-course.js';
-import {startLessonSession,lessonQuestion,selectLessonAnswer,submitLessonAnswer,continueLessonSession} from '../pali/study/lesson-session.js';
+import {lessonCourseProgress,recommendedLesson,followingLesson,skipLesson,restoreLesson} from '../pali/study/lesson-course.js';
+import {startLessonSession,lessonQuestion,selectLessonAnswer,revealLessonHelp,submitLessonAnswer,continueLessonSession} from '../pali/study/lesson-session.js';
 
 const NOW=1800000000000;
 const aging=guidedLessons.find(lesson=>lesson.id==='an557-aging');
@@ -34,6 +34,10 @@ test('the published aging session continues unchanged when a course gains more l
  assert.deepEqual({completed:progress[0].completed,submitted:progress[0].submitted,total:progress[0].total},{completed:false,submitted:2,total:6});
  assert.equal(recommendedLesson(lessons,stored.lessonSessions,stored.lessonHistory,stored.lessonId),aging);
  assert.ok(progress.slice(1).every(row=>row.session===null&&!row.completed&&row.submitted===0));
+ // New introductory moments can precede aging without moving its saved answers.
+ const migrated=lessonCourseProgress(guidedLessons,stored.lessonSessions,stored.lessonHistory).find(row=>row.lesson.id===aging.id);
+ assert.deepEqual(migrated.session,oldSession);assert.equal(migrated.skipped,false);
+ assert.equal(recommendedLesson(guidedLessons,stored.lessonSessions,stored.lessonHistory,stored.lessonId),aging);
  assert.deepEqual(stored,before);
 });
 
@@ -119,4 +123,125 @@ test('malformed maps and history entries are ignored without leaking inherited s
  assert.equal(lessonCourseProgress(lessons,inherited,inheritedHistory)[0].completed,false);
  const foreign=freeze({otherProfile:{[aging.id]:complete},[aging.id]:null});
  assert.equal(lessonCourseProgress(lessons,foreign,foreign)[0].completed,false);
+});
+
+test('skipping adds only a versioned marker and restoring removes only that marker',()=>{
+ const previous=freeze({unrelated:{version:7,at:NOW-10}}),before=copy(previous);
+ const skipped=skipLesson(lessons,previous,aging.id,NOW);
+ assert.notEqual(skipped,previous);assert.deepEqual(skipped,{...before,[aging.id]:{version:1,at:NOW}});
+ const row=lessonCourseProgress(lessons,{}, {},skipped)[0];
+ assert.equal(row.skipped,true);assert.equal(row.completed,false);assert.equal(row.session,null);assert.equal(row.submitted,0);
+ const restored=restoreLesson(freeze(skipped),aging.id);
+ assert.notEqual(restored,skipped);assert.deepEqual(restored,before);assert.deepEqual(previous,before);
+ for(const id of ['missing','',null,42,{},Symbol('id')]){
+  const unchanged=skipLesson(lessons,previous,id,NOW);
+  assert.notEqual(unchanged,previous);assert.deepEqual(unchanged,before);
+  assert.deepEqual(restoreLesson(previous,id),before);
+ }
+ for(const at of [NaN,Infinity,-Infinity,-1,null,'1800000000000'])assert.deepEqual(skipLesson(lessons,previous,aging.id,at),before);
+ assert.equal(lessonCourseProgress(lessons,{}, {},skipLesson(lessons,{},aging.id,0))[0].skipped,true);
+});
+
+test('skip then restore preserves selected answers, help and feedback across reload',()=>{
+ let question=selectLessonAnswer(aging,lessonQuestion(answered(aging,2)),aging.steps[2].choices.at(-1));
+ question=revealLessonHelp(question);
+ const feedback=submitLessonAnswer(aging,question,question.selection,NOW+10);
+ for(const session of [question,feedback]){
+  const state=freeze({lessonSessions:{[aging.id]:session},lessonHistory:{[aging.id]:[answered(aging,1)]}}),before=copy(state);
+  const skipped=copy(skipLesson(lessons,{[lessons[4].id]:{version:1,at:NOW-1}},aging.id,NOW));
+  const paused=lessonCourseProgress(lessons,state.lessonSessions,state.lessonHistory,skipped)[0];
+  assert.equal(paused.skipped,true);assert.equal(paused.completed,false);assert.deepEqual(paused.session,session);
+  assert.equal(recommendedLesson(lessons,state.lessonSessions,state.lessonHistory,aging.id,skipped),lessons[1]);
+  const restored=restoreLesson(skipped,aging.id);
+  const resumed=lessonCourseProgress(lessons,state.lessonSessions,state.lessonHistory,restored)[0];
+  assert.equal(resumed.skipped,false);assert.deepEqual(resumed.session,session);
+  assert.equal(recommendedLesson(lessons,state.lessonSessions,state.lessonHistory,aging.id,restored),aging);
+  assert.deepEqual(restored[lessons[4].id],skipped[lessons[4].id]);assert.deepEqual(state,before);
+ }
+});
+
+test('recommendation excludes skipped work while retaining resume-first and new-first precedence',()=>{
+ const sessions=freeze({[lessons[2].id]:answered(lessons[2],1),[lessons[4].id]:startLessonSession(lessons[4],NOW)});
+ let skipped=skipLesson(lessons,{},lessons[4].id,NOW);
+ assert.equal(recommendedLesson(lessons,sessions,{},lessons[4].id,skipped),lessons[2]);
+ skipped=skipLesson(lessons,skipped,lessons[2].id,NOW);
+ assert.equal(recommendedLesson(lessons,sessions,{},lessons[4].id,skipped),aging);
+ skipped=skipLesson(lessons,skipped,aging.id,NOW);
+ assert.equal(recommendedLesson(lessons,sessions,{},aging.id,skipped),lessons[1]);
+ const otherProfile={};
+ assert.equal(recommendedLesson(lessons,sessions,{},lessons[4].id,otherProfile),lessons[4]);
+ assert.deepEqual(otherProfile,{});
+});
+
+test('following traverses multiple skipped moments and never wraps or restarts sessions',()=>{
+ const sessions=freeze({[lessons[3].id]:answered(lessons[3],1)}),before=copy(sessions);
+ let skipped=skipLesson(lessons,{},lessons[1].id,NOW);
+ skipped=skipLesson(lessons,skipped,lessons[2].id,NOW);
+ assert.equal(followingLesson(lessons,aging.id,skipped),lessons[3]);
+ assert.equal(followingLesson(lessons,lessons[1].id,skipped),lessons[3]);
+ assert.deepEqual(lessonCourseProgress(lessons,sessions,{},skipped)[3].session,sessions[lessons[3].id]);
+ skipped=skipLesson(lessons,skipped,lessons[4].id,NOW);
+ assert.equal(followingLesson(lessons,lessons[3].id,skipped),null);
+ assert.equal(followingLesson(lessons,lessons[4].id,skipped),null);
+ assert.equal(followingLesson(lessons,'missing',skipped),null);
+ assert.equal(followingLesson(lessons,aging.id,{[lessons[1].id]:{version:2,at:NOW}}),lessons[1]);
+ assert.deepEqual(sessions,before);
+});
+
+test('all skipped moments have no recommendation and remain distinct from completion',()=>{
+ const sessions=freeze({[aging.id]:answered(aging,1)});
+ const skipped=freeze(lessons.reduce((map,lesson)=>skipLesson(lessons,map,lesson.id,NOW),{}));
+ const progress=lessonCourseProgress(lessons,sessions,{},skipped);
+ assert.ok(progress.every(row=>row.skipped&&!row.completed));assert.equal(progress[0].submitted,1);
+ assert.equal(recommendedLesson(lessons,sessions,{},aging.id,skipped),null);
+ assert.equal(followingLesson(lessons,aging.id,skipped),null);
+ assert.equal(recommendedLesson(lessons,sessions,{},aging.id,restoreLesson(skipped,lessons[3].id)),lessons[3]);
+});
+
+test('existing completion takes precedence over skip markers in current and archived sessions',()=>{
+ const completed=answered(aging),skipped=lessons.reduce((map,lesson)=>skipLesson(lessons,map,lesson.id,NOW),{});
+ for(const [sessions,history] of [[{[aging.id]:completed},{}],[{[aging.id]:answered(aging,1)},{[aging.id]:[completed]}]]){
+  const row=lessonCourseProgress(lessons,sessions,history,skipped)[0];
+  assert.equal(row.completed,true);assert.equal(row.skipped,false);
+  assert.equal(recommendedLesson(lessons,sessions,history,lessons[4].id,skipped),aging);
+ }
+ const migrated=lessonCourseProgress(guidedLessons,{[aging.id]:completed},{},skipped).find(row=>row.lesson.id===aging.id);
+ assert.equal(migrated.completed,true);assert.equal(migrated.skipped,false);assert.equal(migrated.submitted,6);
+ const staleComplete={...completed,version:aging.version+1};
+ const row=lessonCourseProgress(lessons,{[aging.id]:staleComplete},{[aging.id]:[staleComplete]},skipped)[0];
+ assert.equal(row.completed,false);assert.equal(row.skipped,true);
+});
+
+test('only compatible own skip records with finite nonnegative timestamps affect navigation',()=>{
+ const valid={version:aging.version,at:NOW};
+ const malformed=[undefined,null,false,42,'skipped',[],{},
+  {version:aging.version},{at:NOW},{version:aging.version+1,at:NOW},{version:String(aging.version),at:NOW},
+  ...[NaN,Infinity,-Infinity,-1,null,'1800000000000'].map(at=>({version:aging.version,at})),
+  Object.create(valid),Object.assign(Object.create({version:aging.version}),{at:NOW}),Object.assign(Object.create({at:NOW}),{version:aging.version})];
+ for(const marker of malformed){
+  const skipped={[aging.id]:marker};
+  assert.equal(lessonCourseProgress(lessons,{}, {},skipped)[0].skipped,false);
+  assert.equal(recommendedLesson(lessons,{}, {},undefined,skipped),aging);
+  assert.equal(followingLesson([lessons[1],aging],lessons[1].id,skipped),aging);
+ }
+ for(const map of [undefined,null,false,42,'saved',[],Object.create({[aging.id]:valid})]){
+  assert.equal(lessonCourseProgress(lessons,{}, {},map)[0].skipped,false);
+  assert.deepEqual(restoreLesson(map,aging.id),{});
+ }
+ const own=Object.assign(Object.create(null),{[aging.id]:Object.assign(Object.create(null),valid)});
+ assert.equal(lessonCourseProgress(lessons,{}, {},own)[0].skipped,true);
+});
+
+test('hostile map keys stay own data properties and do not alter prototypes',()=>{
+ const skipped=freeze(JSON.parse('{"__proto__":{"polluted":true},"constructor":{"version":1,"at":123}}'));
+ const added=skipLesson(lessons,skipped,aging.id,NOW);
+ assert.equal(Object.getPrototypeOf(added),Object.prototype);assert.equal({}.polluted,undefined);
+ assert.equal(Object.hasOwn(added,'__proto__'),true);assert.deepEqual(added.__proto__,{polluted:true});
+ assert.deepEqual(restoreLesson(added,aging.id),skipped);
+ const removed=restoreLesson(added,'__proto__');
+ assert.equal(Object.hasOwn(removed,'__proto__'),false);assert.equal(Object.getPrototypeOf(removed),Object.prototype);
+ assert.deepEqual(removed.constructor,skipped.constructor);
+ const specialLesson={...aging,id:'__proto__'},special=skipLesson([specialLesson],{},specialLesson.id,NOW);
+ assert.equal(Object.hasOwn(special,'__proto__'),true);assert.equal(Object.getPrototypeOf(special),Object.prototype);
+ assert.equal(lessonCourseProgress([specialLesson],{}, {},special)[0].skipped,true);
 });

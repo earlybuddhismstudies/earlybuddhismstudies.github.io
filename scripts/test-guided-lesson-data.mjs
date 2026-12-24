@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {test} from 'node:test';
-import {guidedLessons} from '../pali/study/guided-lessons.js';
+import {reflectionLessons as guidedLessons} from '../pali/study/guided-lessons.js';
 import {notes,combineSegments,readingKey} from '../pali/study/reading-notes.js';
 
 const courseSources = [
@@ -62,7 +62,7 @@ function nonemptyText(value,label){
  assert.ok(value.trim(),label+' must not be empty');
 }
 
-test('the first module exposes all five reflections in order and 30 distinct questions',()=>{
+test('the reading stage preserves all five reflections in order and 30 distinct questions',()=>{
  assert.deepEqual(guidedLessons.map(lesson=>lesson.id),courseSources.map(([id])=>id));
  const steps=guidedLessons.flatMap(lesson=>lesson.steps);
  assert.equal(steps.length,30);

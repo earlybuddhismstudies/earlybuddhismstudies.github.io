@@ -2,20 +2,20 @@ import {observedForms,candidateRanks} from '/assets/pali-observed.js';
 import {nikayaForms,resolveRef,matchesRef,containsRef} from '/assets/nikaya-forms.js';
 import {occurrences} from '/assets/mn-forms.js';
 import {concordance} from '/assets/pali-concordance.js';
-import {action,icon,focusMode} from '/assets/pali-shell.js?v=section-names-1';
+import {action,icon,focusMode} from '/assets/pali-shell.js?v=menu-heading-2';
 import {curriculum,suttaPaths,segments,guidedLines,grammarEligible,orderEligible,vocabularyEligible,sourceAbbreviated,label as grammarLabel} from './curriculum.js?v=resume-1';
 import {notes,translationHint,readingKey,readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=resume-1';
 import {record,historyFor,wordId,grammarId,stage,nextGap,setManualMastery,isManuallyMastered} from '/assets/pali-learning.js?v=course-controls-1';
 import {data,openStudy,lookup,verses,norm,words} from '/assets/pali-db.js';
 import {createAnswerExercise} from './course-exercise.js?v=lesson-1';
 import {nextCourseItem,postponeCourseItems,resumeCourseItems,deferredCourseItems} from './course-queue.js?v=controls-1';
-import {guidedLessons} from './guided-lessons.js?v=reflections-1';
+import {guidedLessons} from './guided-lessons.js?v=progressive-1';
 import {normalizeLessonSession,startLessonSession} from './lesson-session.js?v=1';
-import {lessonCourseProgress,recommendedLesson,followingLesson} from './lesson-course.js?v=1';
-import {createCourseOverview,createLessonOverview,createGuidedLesson} from './guided-lesson-ui.js?v=reflections-1';
+import {lessonCourseProgress,recommendedLesson,followingLesson,skipLesson,restoreLesson} from './lesson-course.js?v=skip-1';
+import {createCourseOverview,createLessonOverview,createGuidedLesson,lessonSources} from './guided-lesson-ui.js?v=progressive-1';
 const $=id=>document.getElementById(id),app=$('app'),source=$('source');
 const params=new URLSearchParams(location.search);
-const tools={home:'Overview',course:'Guided course',lesson:'Guided lesson',practice:'Skill practice',studio:'Sutta Reading',knowledge:'My knowledge',read:'Reading trainer',words:'Personal vocabulary',ready:'Reading readiness',grammar:'Grammar',build:'Sentence builder',translate:'Translation',listen:'Listening'};
+const tools={home:'Overview',course:'Guided course',lesson:'Course unit',practice:'Skill practice',studio:'Sutta Reading',knowledge:'My knowledge',read:'Reading trainer',words:'Personal vocabulary',ready:'Reading readiness',grammar:'Grammar',build:'Sentence builder',translate:'Translation',listen:'Listening'};
 function node(tag,text='',cls=''){const e=document.createElement(tag);e.className=cls;e.textContent=text;return e}
 const a=(name,url)=>Object.assign(node('a',name),{href:url});
 const btn=(name,fn,cls='')=>Object.assign(node('button',name,cls),{onclick:fn});
@@ -46,7 +46,7 @@ function goal(d){
  return {...d,missing,pct:100*count/d.tokens};
 }
 let plan,ledger,focusItem=null,scope=null,custom=[],selectedGroup=0,filter='',page=0,onlyMissing=true;
-let courseNotice=null,profileLoadRequest=0;
+let courseNotice=null,lessonNotice=null,profileLoadRequest=0;
 const legacy=r=>!!r&&(frequency[r-1]?.mastered||state.items['r'+r]?.step>=2);
 function skill(x){return stage(ledger.get(x.id),x.kind==='word'&&legacy(x.r))}
 function skillLabel(x){return skill(x)+(isManuallyMastered(ledger.get(x.id))?' · Self-assessed':'')}
@@ -412,11 +412,13 @@ function practice(){
   }
  }),footer);
 }
-function courseRecommendation(){return recommendedLesson(guidedLessons,state.lessonSessions,state.lessonHistory,state.lessonId)}
-function courseProgress(){return lessonCourseProgress(guidedLessons,state.lessonSessions,state.lessonHistory)}
-function currentLesson(){return guidedLessons.find(item=>item.id===state.lessonId)||courseRecommendation()}
-function currentLessonSession(lesson=currentLesson()){return normalizeLessonSession(lesson,state.lessonSessions?.[lesson.id])}
+function courseRecommendation(){return recommendedLesson(guidedLessons,state.lessonSessions,state.lessonHistory,state.lessonId,state.lessonSkipped)}
+function courseProgress(){return lessonCourseProgress(guidedLessons,state.lessonSessions,state.lessonHistory,state.lessonSkipped)}
+function currentLesson(){return guidedLessons.find(item=>item.id===state.lessonId)||courseRecommendation()||guidedLessons[0]}
+function currentLessonSession(lesson=currentLesson()){return lesson?normalizeLessonSession(lesson,state.lessonSessions?.[lesson.id]):null}
 function saveLessonSession(session,id=currentLesson().id){
+ state.lessonSkipped=restoreLesson(state.lessonSkipped,id);
+ if(lessonNotice?.id===id)lessonNotice=null;
  state.lessonId=id;state.lessonSessions??={};state.lessonSessions[id]=session;return save();
 }
 function renderLesson(){
@@ -424,6 +426,7 @@ function renderLesson(){
 }
 function beginLesson(id=currentLesson().id){
  const lesson=guidedLessons.find(item=>item.id===id);if(!lesson)return;
+ state.lessonSkipped=restoreLesson(state.lessonSkipped,id);
  const previous=currentLessonSession(lesson);
  if(previous){state.lessonHistory??={};state.lessonHistory[lesson.id]??=[];state.lessonHistory[lesson.id].push(previous)}
  saveLessonSession(startLessonSession(lesson),lesson.id);
@@ -434,24 +437,45 @@ function beginLesson(id=currentLesson().id){
 // which explicitly promises persistence, only exits after a successful save.
 function openLesson(id,start=false){
  const lesson=guidedLessons.find(item=>item.id===id);if(!lesson)return;
+ state.lessonSkipped=restoreLesson(state.lessonSkipped,id);
  if(start&&!currentLessonSession(lesson)){beginLesson(id);return}
  state.lessonId=id;save();
  if(tab==='lesson')renderLesson();else location.hash='lesson';
 }
+function restoreCourseUnit(id,open=false){
+ state.lessonSkipped=restoreLesson(state.lessonSkipped,id);lessonNotice=null;state.lessonId=id;save();
+ if(open)openLesson(id);else render();
+}
+function skipCourseUnit(id){
+ const row=courseProgress().find(item=>item.lesson.id===id);if(!row||row.completed)return;
+ state.lessonSkipped=skipLesson(guidedLessons,state.lessonSkipped,id);lessonNotice={id,title:row.lesson.shortTitle};save();
+ if(tab==='lesson'){
+  const next=followingLesson(guidedLessons,id,state.lessonSkipped);
+  if(next){state.lessonId=next.id;save();renderLesson()}else location.hash='course';
+ }else render();
+}
+function showLessonNotice(){
+ if(!lessonNotice)return;
+ const notice=node('div','','ps-lesson-notice'),id=lessonNotice.id;notice.role='status';
+ notice.append(p('Skipped “'+lessonNotice.title+'”. Your answers are kept.'),btn('Undo',()=>restoreCourseUnit(id,tab==='lesson')));add(notice);
+}
 function course(){
  const lesson=courseRecommendation();
- add(createCourseOverview({progress:courseProgress(),lesson,onChoose:id=>openLesson(id),onContinue:()=>openLesson(lesson.id,true)}));
+ showLessonNotice();
+ add(createCourseOverview({progress:courseProgress(),lesson,onChoose:id=>{lessonNotice=null;openLesson(id)},onContinue:()=>{if(lesson)openLesson(lesson.id,true)},onSkip:skipCourseUnit,onRestore:restoreCourseUnit}));
 }
 function lesson(){
  const current=currentLesson(),session=currentLessonSession();
  const history=(state.lessonHistory?.[current.id]||[]).map(entry=>normalizeLessonSession(current,entry)).filter(Boolean);
+ showLessonNotice();
+ const canSkip=!courseProgress().find(item=>item.lesson.id===current.id)?.completed;
  if(!session){
-  add(createLessonOverview({lesson:current,session,history,onStart:()=>beginLesson(current.id),onResume:()=>openLesson(current.id)}));return
+  add(createLessonOverview({lesson:current,session,history,onStart:()=>beginLesson(current.id),onResume:()=>openLesson(current.id),onSkip:canSkip?()=>skipCourseUnit(current.id):null}));return
  }
- const next=followingLesson(guidedLessons,current.id);
+ const next=followingLesson(guidedLessons,current.id,state.lessonSkipped);
  add(createGuidedLesson({lesson:current,session,history,courseProgress:courseProgress(),nextLesson:next,
   onSession:nextSession=>saveLessonSession(nextSession,current.id),onRender:renderLesson,
-  onPause:()=>{if(save())location.hash='course'},onRestart:()=>beginLesson(current.id),onNext:()=>{if(next)openLesson(next.id,true)}}));
+  onPause:()=>{if(save())location.hash='course'},onRestart:()=>beginLesson(current.id),onNext:()=>{if(next)openLesson(next.id,true)},onSkip:canSkip?()=>skipCourseUnit(current.id):null}));
 }
 function knowledge(){
  add(progress(plan.all),p('Select a section to see individual gaps. Search all sections by spelling, meaning or grammatical label.'));
@@ -582,9 +606,10 @@ function setupPage(){
  railTitle(isRead?'Word analysis':'My studies');
  if(isRead){closeAnalysis();return}
  if(tab==='course'||tab==='lesson'){
-  const lesson=tab==='course'?courseRecommendation():currentLesson();railTitle('Lesson support');
-  details.append(node('h3','Your reading goal'),p(lesson.goal),a(lesson.reference,lesson.sourceUrl));
-  const method=node('details');method.append(node('summary','About this lesson'),p('Six questions, with a short explanation before each one. You can leave and return to the same point.'),p('Lesson answers record guided practice. They do not automatically mark vocabulary or grammar as mastered.'),p('Your lesson and skill records are saved for the current profile in this browser.'));
+  const lesson=tab==='course'?courseRecommendation():currentLesson();railTitle('Course support');
+  details.append(node('h3','Your learning goal'),p(lesson?.goal||'Choose a unit from the course path to continue.'));
+  if(lesson){const refs=node('details');refs.append(node('summary','Sources for this unit'));for(const item of lessonSources(lesson)){refs.append(a(item.label,item.url));if(item.note)refs.append(p(item.note));else refs.append(node('br'))}details.append(refs)}
+  const method=node('details');method.append(node('summary','How the course works'),p('Begin with the language and build up through sentences, forms and closer reading. Each unit has a short explanation before each question.'),p('Skip any unfinished unit and return to it later. Skipping keeps its answers and does not count as completion.'),p('Guided answers do not automatically mark vocabulary or grammar as mastered.'),p('Your course and skill records are saved for the current profile in this browser.'));
   const resources=node('details');resources.append(node('summary','More practice'),a('Skill practice','#practice'),node('br'),a('My knowledge','#knowledge'),node('br'),a('Sutta Reading','#studio'));
   details.append(method,resources);return
  }
@@ -614,7 +639,7 @@ function home(){
  const next=courseRecommendation(),session=currentLessonSession(next),continuing=session&&session.phase!=='complete';
  const courseLink=a(continuing?'Continue lesson':'Guided course',continuing?'#lesson':'#course');
  if(continuing)courseLink.onclick=()=>{state.lessonId=next.id;save()};
- start.append(node('h2','Continue learning'),p(continuing?'Continue “'+next.shortTitle+'” at question '+(session.step+1)+' of '+next.steps.length+'.':'Read the five reflections in AN 5.57, in five short lessons. Choose any lesson and return to it later.'),courseLink);
+ start.append(node('h2','Continue learning'),p(continuing?'Continue “'+next.shortTitle+'” at question '+(session.step+1)+' of '+next.steps.length+'.':'Meet Pāli, build up its sounds and grammar, then read longer passages. Choose your level and skip familiar units.'),courseLink);
  const text=node('section','','intro');text.append(node('h2','Explore a text'),p('Read a discourse at your own pace. Practise its words, inflections and sentence structure as you go.'),a('Open Sutta Reading →','#studio'));
  const daily=node('section','','intro');daily.append(node('h2','Today’s reviews'),p(due().length?due().length+' words are ready for review.':'Your personal review queue is clear.'),a('Personal vocabulary →','#words'));
  add(start,text,daily);
@@ -1114,10 +1139,10 @@ async function start(id){
  // Keep the previous profile's controls inactive while its replacement loads.
  app.inert=source.inert=rail.inert=true;
  try{
- readingReturn=captureReading=courseNotice=null;
+ readingReturn=captureReading=courseNotice=lessonNotice=null;
  uid=id;ledger=historyFor(uid);focusItem=scope=null;state={items:{},done:{},...read('ebs-pali-study-v1-'+uid)};
  if(!state.courseDeferred||typeof state.courseDeferred!=='object'||Array.isArray(state.courseDeferred))state.courseDeferred={};
- for(const field of ['lessonSessions','lessonHistory'])if(!state[field]||typeof state[field]!=='object'||Array.isArray(state[field]))state[field]={};
+ for(const field of ['lessonSessions','lessonHistory','lessonSkipped'])if(!state[field]||typeof state[field]!=='object'||Array.isArray(state[field]))state[field]={};
  for(const id of Object.keys(state.lessonHistory))if(!Array.isArray(state.lessonHistory[id]))state.lessonHistory[id]=[];
  frequency=read('pali-frequency-v1-'+uid).cards||{};
  const ref=params.get('nikaya')||(params.has('mn')?'mn'+params.get('mn'):'');

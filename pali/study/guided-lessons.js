@@ -12,10 +12,13 @@
 
 import {illnessLesson,deathLesson} from './guided-lessons-illness-death.js?v=1';
 import {separationLesson,deedsLesson} from './guided-lessons-separation-deeds.js?v=1';
+import {orientationLessons} from './guided-lessons-orientation.js?v=1';
+import {languageLessons} from './guided-lessons-language.js?v=1';
+import {courseLessonIds} from './course-outline.js?v=1';
 
 const sourceSegment = 'an5.57:1.3';
 
-export const guidedLessons = [{
+export const reflectionLessons = [{
  id: 'an557-aging',
  version: 1,
  title: 'Read the reflection on aging',
@@ -124,3 +127,10 @@ export const guidedLessons = [{
   sourceSegment
  }]
 },illnessLesson,deathLesson,separationLesson,deedsLesson];
+
+const lessonsById=new Map([...orientationLessons,...languageLessons,...reflectionLessons].map(lesson=>[lesson.id,lesson]));
+export const guidedLessons=courseLessonIds.map(id=>{
+ const lesson=lessonsById.get(id);
+ if(!lesson)throw Error('Missing course unit: '+id);
+ return lesson;
+});
