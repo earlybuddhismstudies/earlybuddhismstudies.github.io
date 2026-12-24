@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>EBS return-to-top responsive smoke test</title><style>body{margin:0}iframe{display:block;border:0;position:fixed;inset:0 auto auto 0}#results{white-space:pre-wrap}</style></head>
+<body data-result="running"><pre id="results"></pre>
+<script type="module">
+const cases=[
+  ['Home','/',390,844],
+  ['Sutta study','/texts/dn4.html',320,640],
+  ['Concept study','/study/anapanasati/index.html',390,844],
+  ['Thematic study','/from-the-gross-to-the-subtle.html',390,844],
+  ['Language study','/pali/study/#course',320,640],
+  ['Project guide','/project-guide.html',390,844],
+  ['Desktop Sutta study','/texts/dn4.html',1280,720]
+];
+const log=message=>document.querySelector('#results').textContent+=message+'\n';
+const assert=(condition,message)=>{if(!condition)throw Error(message)};
+const pause=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+async function waitFor(test, label) {
+  for(let i=0;i<100;i++){if(test())return;await pause(80)}
+  throw Error('Timed out: '+label);
+}
+async function run([name,path,width,height]) {
+  const frame=document.createElement('iframe');
+  frame.title=name;frame.width=width;frame.height=height;frame.src=path;
+  document.body.append(frame);
+  try{
+    const w=frame.contentWindow;
+    const d=()=>w.document;
+    const b=()=>d().querySelector('#ebs-back-to-top');
+    const f=()=>d().querySelector('#ebs-feedback-launch');
+    await waitFor(()=>b()&&f()&&w.getComputedStyle(d().body).visibility==='visible'&&w.getComputedStyle(f()).position==='fixed',name+' shared layout');
+    assert(w.innerWidth===width,name+' viewport width '+w.innerWidth);
+    w.scrollTo({top:0,behavior:'instant'});
+    await waitFor(()=>w.scrollY<1&&b().hidden,name+' initially hidden');
+    assert(d().querySelectorAll('#ebs-back-to-top').length===1,name+' duplicate');
+    const maxScroll=d().scrollingElement.scrollHeight-w.innerHeight;
+    if(maxScroll<240){log(name+' '+width+'px PASS (short page: button correctly hidden)');return}
+    const url=w.location.href;
+    w.scrollTo({top:Math.min(700,maxScroll),behavior:'instant'});
+    await waitFor(()=>w.scrollY>=240&&!b().hidden,name+' visible when scrolled');
+    const rect=b().getBoundingClientRect(),feedback=f().getBoundingClientRect();
+    assert(w.getComputedStyle(b()).position==='fixed',name+' position');
+    assert(rect.width>=44&&rect.height>=44,name+' tap-target size');
+    assert(rect.left>=0&&rect.right<=w.innerWidth&&rect.top>=0&&rect.bottom<=w.innerHeight,name+' outside viewport');
+    assert(rect.bottom<=feedback.top,name+' Feedback overlap');
+    const hit=d().elementFromPoint(rect.x+rect.width/2,rect.y+rect.height/2);
+    assert(b().contains(hit),name+' button occluded by '+(hit?.id||hit?.className));
+    b().click();
+    await waitFor(()=>w.scrollY<1&&b().hidden,name+' back to top after click');
+    assert(w.location.href===url,name+' changed path or hash');
+    log(name+' '+width+'px PASS: shown, unobstructed, '+Math.round(rect.width)+'x'+Math.round(rect.height)+', restored top and hidden');
+  }finally{frame.remove()}
+}
+for(const c of cases){try{await run(c)}catch(error){log(c[0]+' '+c[2]+'px FAIL: '+error.message);document.body.dataset.result='fail';}}
+if(document.body.dataset.result==='running')document.body.dataset.result='pass';
+</script></body></html>
