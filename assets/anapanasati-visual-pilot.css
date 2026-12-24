@@ -196,23 +196,23 @@ body.ana-editorial-pilot .ana-main-article .ana-visual-figure figcaption a {
   text-decoration-color: currentColor;
 }
 /* Open catalogue overview; retain the semantic table and every source row. */
-body.ana-editorial-pilot .ana-main-article .ana-definition-map table {
+body.ana-editorial-pilot .ana-main-article .ana-visual-table.ana-definition-map table {
   font: .96rem/1.5 var(--sans, system-ui);
 }
-body.ana-editorial-pilot .ana-main-article .ana-definition-map :is(thead,tr) {
+body.ana-editorial-pilot .ana-main-article .ana-visual-table.ana-definition-map :is(thead,tr) {
   background: none !important;
 }
-body.ana-editorial-pilot .ana-main-article .ana-definition-map caption {
+body.ana-editorial-pilot .ana-main-article .ana-visual-table.ana-definition-map caption {
   padding-bottom: 1.05rem;
 }
-body.ana-editorial-pilot .ana-main-article .ana-definition-map :is(th,td) {
+body.ana-editorial-pilot .ana-main-article .ana-visual-table.ana-definition-map :is(th,td) {
   padding: .65rem 0 !important;
   overflow-wrap: break-word !important;
   word-break: normal;
   hyphens: none;
   -webkit-hyphens: none;
 }
-body.ana-editorial-pilot .ana-main-article .ana-definition-map thead th {
+body.ana-editorial-pilot .ana-main-article .ana-visual-table.ana-definition-map thead th {
   width: 58%;
   font-size: .82em;
   font-weight: 500;
@@ -220,48 +220,48 @@ body.ana-editorial-pilot .ana-main-article .ana-definition-map thead th {
   padding-top: 0 !important;
   padding-bottom: .65rem !important;
 }
-body.ana-editorial-pilot .ana-main-article .ana-definition-map thead th + th {
+body.ana-editorial-pilot .ana-main-article .ana-visual-table.ana-definition-map thead th + th {
   width: 42%;
 }
-body.ana-editorial-pilot .ana-main-article .ana-definition-map tr > :nth-child(2) {
+body.ana-editorial-pilot .ana-main-article .ana-visual-table.ana-definition-map tr > :nth-child(2) {
   padding-left: 1.35rem !important;
 }
-body.ana-editorial-pilot .ana-main-article .ana-definition-map tbody th[scope="row"] {
+body.ana-editorial-pilot .ana-main-article .ana-visual-table.ana-definition-map tbody th[scope="row"] {
   font: 400 1.04em/1.5 Georgia, serif;
 }
-body.ana-editorial-pilot .ana-main-article .ana-definition-map tbody td {
+body.ana-editorial-pilot .ana-main-article .ana-visual-table.ana-definition-map tbody td {
   font-size: .91em;
   line-height: 1.65;
   color: #695846;
 }
-body.ana-editorial-pilot .ana-main-article .ana-definition-map .ana-visual-group th {
+body.ana-editorial-pilot .ana-main-article .ana-visual-table.ana-definition-map .ana-visual-group th {
   font: 600 1.02em/1.45 Georgia, serif;
   letter-spacing: 0;
   color: #65492f;
   padding: 1.55rem 0 .4rem !important;
   border-bottom: 0 !important;
 }
-body.ana-editorial-pilot .ana-main-article .ana-definition-map tbody:first-of-type .ana-visual-group th {
+body.ana-editorial-pilot .ana-main-article .ana-visual-table.ana-definition-map tbody:first-of-type .ana-visual-group th {
   padding-top: 1.05rem !important;
 }
-body.ana-editorial-pilot .ana-main-article .ana-definition-map tbody tr:last-child > * {
+body.ana-editorial-pilot .ana-main-article .ana-visual-table.ana-definition-map tbody tr:last-child > * {
   border-bottom-color: var(--ebs-editorial-strong-rule, #d9c7aa) !important;
 }
-body.ana-editorial-pilot .ana-main-article .ana-definition-map a:focus-visible {
+body.ana-editorial-pilot .ana-main-article .ana-visual-table.ana-definition-map a:focus-visible {
   outline: 2px solid var(--ebs-focus, #997742);
   outline-offset: 3px;
 }
 @media (max-width: 490px) {
-  body.ana-editorial-pilot .ana-main-article .ana-definition-map table {
+  body.ana-editorial-pilot .ana-main-article .ana-visual-table.ana-definition-map table {
     font-size: .94rem;
   }
-  body.ana-editorial-pilot .ana-main-article .ana-definition-map thead th {
+  body.ana-editorial-pilot .ana-main-article .ana-visual-table.ana-definition-map thead th {
     width: 55%;
   }
-  body.ana-editorial-pilot .ana-main-article .ana-definition-map thead th + th {
+  body.ana-editorial-pilot .ana-main-article .ana-visual-table.ana-definition-map thead th + th {
     width: 45%;
   }
-  body.ana-editorial-pilot .ana-main-article .ana-definition-map tr > :nth-child(2) {
+  body.ana-editorial-pilot .ana-main-article .ana-visual-table.ana-definition-map tr > :nth-child(2) {
     padding-left: .85rem !important;
   }
 }
