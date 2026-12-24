@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg"><defs>
+<!-- Expose the local page color through the paper pixels. Subtract the white
+     contribution in premultiplied sRGB, retaining the color of the original ink. -->
+<filter id="paper-to-ink" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+<feComponentTransfer in="SourceGraphic" result="normalized"><feFuncR type="linear" slope="1.003937"/><feFuncG type="linear" slope="1.003937"/><feFuncB type="linear" slope="1.003937"/></feComponentTransfer>
+<feColorMatrix in="normalized" values="1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 1" result="red"/>
+<feColorMatrix in="normalized" values="0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 1" result="green"/>
+<feColorMatrix in="normalized" values="0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 1" result="blue"/>
+<feBlend in="red" in2="green" mode="darken" result="rgMin"/>
+<feBlend in="rgMin" in2="blue" mode="darken" result="rgbMin"/>
+<feColorMatrix in="rgbMin" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 1 0 0 0 0" result="paper"/>
+<feComposite in="paper" in2="normalized" operator="in" result="paperContribution"/>
+<feComposite in="normalized" in2="paperContribution" operator="arithmetic" k2="1" k3="-1"/>
+</filter>
+</defs></svg>

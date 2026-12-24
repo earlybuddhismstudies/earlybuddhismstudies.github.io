@@ -31,6 +31,8 @@ Each concept landing page has a source-cited reader article with a clear introdu
 
 ## Illustration standard across EBS
 
+On every EBS page, pen illustrations must visually use the actual surrounding paper colour, without a rectangular white or tinted background. Keep source artwork unchanged; use the shared paper-to-ink rendering in `assets/lotus-ink.css` and `assets/lotus-paper.svg` for all illustrations under `assets/lotus/`, including galleries, rails and mobile title images. Check the visible result against the local surface; do not blur the edges or replace the original drawing to conceal a background mismatch.
+
 Use assets/lotus/lotus.webp above the homepage quotations as the primary visual reference for every new or revised illustration. Inspect it and provide it as the style reference when generating art. Match the fine warm grey-brown pen lines, curved hatching, sparse shadows and clean white highlights. Avoid orange, gold or strongly brown washes. Compare at desktop and mobile display sizes. Preserve the reference image. Redraw any inconsistent work with the lotus as a direct reference. Match the hand, contour weight, white space and direction of the pen strokes in the artwork itself. Never substitute a colour filter for drawing. Show seated monks and nuns upright and respectfully cross-legged with knees lowered, unless seated on a chair. Check this visually before publication. Give every Thematic Study a unique 540 × 360 WebP in assets/lotus/themes/ and an entry in themeArt in assets/white-lotus.js. Check the right rail and the mobile title area.
 
 ## Site-wide editorial design standard

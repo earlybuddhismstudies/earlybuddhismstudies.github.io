@@ -1,3 +1,11 @@
+/* The original pen drawings remain untouched. Remove only the white/near-white
+   paper contribution when they are rendered, even inside sticky or fixed rails.
+   Multiplication also gives a graceful fallback on browsers without SVG filters. */
+:is(img.wl-art, img[data-lotus-ink="native"], img[src*="assets/lotus/"], img.simile-illustration, img.pg-illustration) {
+  background: transparent !important;
+  mix-blend-mode: multiply;
+  filter: url("/assets/lotus-paper.svg#paper-to-ink");
+}
 /* The pen drawings use their own ink and open margins. */
 img[data-lotus-ink="native"] {
   mask-image: none;

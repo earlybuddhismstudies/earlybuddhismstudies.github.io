@@ -2,7 +2,7 @@
 if (!document.querySelector('link[data-lotus-ink]')) {
   const ink = document.createElement('link');
   ink.rel = 'stylesheet';
-  ink.href = '/assets/lotus-ink.css?v=2';
+  ink.href = '/assets/lotus-ink.css?v=paper-1';
   ink.dataset.lotusInk = '';
   document.head.append(ink);
 }
