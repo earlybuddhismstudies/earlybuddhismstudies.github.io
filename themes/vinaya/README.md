@@ -1,0 +1,56 @@
+# Vinaya and Ethical Purification
+
+The seven complete study pages are generated from `study.json` and the editable
+HTML fragments in `content/`. These files are the canonical content and metadata.
+Edit them rather than the generated pages, then run from the repository root:
+
+```sh
+python3 scripts/build-vinaya-study.py
+python3 scripts/build-vinaya-study.py --check
+```
+
+The generator uses only the Python standard library. The first command rebuilds
+the overview and six chapters and checks local targets, local fragments, unique
+IDs, page headings, and table-header scopes. The second checks that the committed
+pages match the generator without writing files. During a coordinated integration,
+`--skip-links` can temporarily build before related pages receive their new
+anchors; the final check should always run without this flag.
+
+## Content and navigation
+
+- `content/overview.html` contains the overview and its source-coverage and
+  Connections sections. Keep its `<!-- VINAYA_CHAPTERS -->` marker: the generator
+  inserts the visible chapter directory there.
+- The six chapter fragments contain their complete articles, with explicit,
+  stable heading IDs. Their final Sources and scope and Connections sections are
+  supplied by `study.json`.
+- The manifest controls page titles, descriptions, leads, reading order, summaries,
+  publication and underlying-review dates, scope notes, and onward links.
+- The local contents uses every `h2` anchor. Preserve IDs when revising a heading.
+  Chapter navigation uses native `details` and works without JavaScript.
+- Each full page loads the existing shared EBS styles and entry points and declares
+  `data-theme-study="/vinaya-ethical-purification.html"`. The shared White Lotus
+  script owns the illustration and site navigation.
+- Local additions in `assets/vinaya-study.css` are scoped to `.vinaya-study`.
+  Comparison tables use `ebs-editorial-table`, scoped headers, and their own
+  keyboard-focusable scrolling regions. No global table styles are changed.
+
+## Initial import and editorial scope
+
+The initial full Markdown chapters and overview were converted with the installed
+`marked` package, resolved through `require.resolve` with
+`NODE_PATH=$CODEX_PRIMARY_RUNTIME_NODE_MODULES`. Heading levels were normalized,
+the page title was moved into metadata, and the resulting fragments were organized
+as semantic sections. Actual Pāli and Chinese expressions have explicit language
+attributes; English book titles are not marked as Pāli. The extra source notes on
+Rāhula and Sujato/Brahmāli are retained in `content/sources.html`.
+
+Rebuilding the published pages does **not** require Node, `marked`, the original
+Markdown drafts, network access, or an external Python package. Subsequent content
+revisions belong in the HTML fragments and manifest so that every rebuild retains
+them.
+
+Publication is dated 24 December 2026. The underlying comparative reports were
+reviewed on 20 December 2026. This web reorganization does not claim a new exhaustive
+corpus review. The live publication, shared navigation, illustration registry,
+research findings, and source-context record are maintained separately.

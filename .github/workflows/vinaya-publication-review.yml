@@ -1,0 +1,45 @@
+name: Vinaya publication review
+on:
+  push:
+    branches:
+      - review/vinaya-ethical-purification-20261224
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser test dependencies
+        run: |
+          npm install --prefix "$RUNNER_TEMP/ebs-browser" --no-audit --no-fund playwright@1.55.1
+          "$RUNNER_TEMP/ebs-browser/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Verify generated pages and shared feedback coverage
+        run: |
+          python3 scripts/build-vinaya-study.py --check
+          python3 scripts/check_feedback_coverage.py
+          git diff --exit-code -- vinaya-ethical-purification.html themes/vinaya
+      - name: Check study navigation, mobile layout and search
+        env:
+          NODE_PATH: ${{ runner.temp }}/ebs-browser/node_modules
+        run: node scripts/check-vinaya-publication.cjs "$GITHUB_WORKSPACE" "$RUNNER_TEMP/vinaya-review" | tee "$RUNNER_TEMP/vinaya-interaction.json"
+      - name: Check illustrations on every public page at all required widths
+        env:
+          NODE_PATH: ${{ runner.temp }}/ebs-browser/node_modules
+        run: node scripts/check-responsive-images.cjs > "$RUNNER_TEMP/responsive-images.jsonl" 2> "$RUNNER_TEMP/responsive-summary.txt"
+      - name: Preserve review results and screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: vinaya-publication-review
+          if-no-files-found: warn
+          path: |
+            ${{ runner.temp }}/vinaya-review/
+            ${{ runner.temp }}/vinaya-interaction.json
+            ${{ runner.temp }}/responsive-images.jsonl
+            ${{ runner.temp }}/responsive-summary.txt
+            community-feedback-coverage.json

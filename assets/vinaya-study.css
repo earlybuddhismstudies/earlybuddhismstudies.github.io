@@ -1,0 +1,253 @@
+/* Local additions to the shared White Lotus editorial layout. */
+.vinaya-study .text-studies-shell {
+  min-width: 0;
+}
+
+.vinaya-study .ts-hero,
+.vinaya-study .vinaya-introduction,
+.vinaya-study .vinaya-chapters,
+.vinaya-study .vinaya-chapter-list,
+.vinaya-study .vinaya-pagination {
+  background: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.vinaya-study .ts-hero h1,
+.vinaya-study .ts-hero .ts-lead {
+  text-align: left;
+  margin-left: 0;
+}
+
+.vinaya-study .vinaya-introduction {
+  padding: 22px 0 10px;
+  border: 0;
+}
+
+.vinaya-study .vinaya-introduction p,
+.vinaya-study .ts-section p,
+.vinaya-study .ts-section li {
+  font-size: 17px;
+  line-height: 1.75;
+  hyphens: none;
+  -webkit-hyphens: none;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+.vinaya-study .vinaya-introduction p,
+.vinaya-study .ts-section > p {
+  max-width: 79ch;
+}
+
+.vinaya-study .vinaya-introduction p + p,
+.vinaya-study .ts-section p + p {
+  margin-top: 15px;
+}
+
+.vinaya-study .ts-section :is(h2, h3, h4) {
+  scroll-margin-top: 80px;
+}
+
+.vinaya-study .ts-section > ul,
+.vinaya-study .ts-section > ol {
+  padding-left: 1.4em;
+}
+
+.vinaya-study .ts-section li + li {
+  margin-top: 8px;
+}
+
+.vinaya-study [lang="lzh"] {
+  font-style: normal;
+  line-height: inherit;
+}
+
+.vinaya-study .vinaya-chapters {
+  border: 0;
+  border-block: 1px solid var(--ebs-line);
+  margin: 20px 0 8px;
+  padding: 0;
+}
+
+.vinaya-study .vinaya-chapters > summary {
+  cursor: pointer;
+  padding: 15px 0;
+  color: var(--ebs-heading);
+  font: 600 16px/1.5 var(--ebs-sans);
+}
+
+.vinaya-study .vinaya-position {
+  color: var(--ebs-muted);
+  font-size: 14px;
+  font-weight: 400;
+  margin-left: 12px;
+  white-space: nowrap;
+}
+
+.vinaya-study .vinaya-chapters nav {
+  padding: 0 0 14px;
+}
+
+.vinaya-study .vinaya-chapters nav p {
+  margin: 0 0 8px;
+}
+
+.vinaya-study .vinaya-chapters ol {
+  padding-left: 1.7em;
+  margin: 0;
+}
+
+.vinaya-study .vinaya-chapters li {
+  padding: 3px 0 3px 4px;
+  font: 16px/1.6 var(--ebs-serif);
+}
+
+.vinaya-study .vinaya-chapters a[aria-current="page"] {
+  color: var(--ebs-heading);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: var(--ebs-accent);
+  text-underline-offset: 4px;
+}
+
+.vinaya-study .vinaya-chapter-list {
+  list-style: decimal;
+  padding-left: 1.7em;
+  margin: 22px 0 0;
+}
+
+.vinaya-study .vinaya-chapter-list > li {
+  padding: 18px 0 18px 9px;
+  border-bottom: 1px solid var(--ebs-line);
+  margin: 0;
+}
+
+.vinaya-study .vinaya-chapter-list > li::marker {
+  font: 600 16px var(--ebs-sans);
+  color: var(--ebs-ochre);
+}
+
+.vinaya-study .vinaya-chapter-list h3 {
+  font-size: 24px;
+  line-height: 1.3;
+  margin: 0 0 7px;
+}
+
+.vinaya-study .vinaya-chapter-list p {
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--ebs-muted);
+  margin: 0;
+}
+
+.vinaya-study .ebs-editorial-table-wrap {
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  margin: 22px 0;
+  border: 0;
+  background: none;
+}
+
+.vinaya-study .text-studies-shell table.ebs-editorial-table {
+  font-size: 16px;
+  line-height: 1.6;
+  table-layout: auto;
+  margin: 0;
+}
+
+.vinaya-study .text-studies-shell table.ebs-editorial-table :is(th, td) {
+  font-size: inherit;
+  word-break: normal;
+  overflow-wrap: break-word;
+  hyphens: none;
+  -webkit-hyphens: none;
+}
+
+.vinaya-study .vinaya-connections ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.vinaya-study .vinaya-connections li {
+  padding: 11px 0;
+  border-bottom: 1px solid var(--ebs-line);
+  margin: 0;
+}
+
+.vinaya-study .vinaya-pagination {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 28px;
+  border-top: 1px solid var(--ebs-line);
+  padding: 25px 0 10px;
+  margin-top: 26px;
+}
+
+.vinaya-study .vinaya-pagination a {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font: 17px/1.5 var(--ebs-serif);
+  min-width: 0;
+  text-decoration: none;
+}
+
+.vinaya-study .vinaya-pagination .vinaya-next {
+  grid-column: 2;
+}
+
+.vinaya-study .vinaya-direction {
+  font: 600 12px/1.5 var(--ebs-sans);
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--ebs-muted);
+}
+
+.vinaya-study .vinaya-skip-link {
+  position: absolute;
+  left: -10000px;
+  top: 8px;
+  padding: 10px 14px;
+  z-index: 10000;
+  background: var(--ebs-paper, #fffdf8);
+  color: var(--ebs-ink);
+}
+
+.vinaya-study .vinaya-skip-link:focus {
+  left: 12px;
+}
+
+.vinaya-study :is(summary, .vinaya-pagination a, .ebs-editorial-table-wrap):focus-visible {
+  outline: 2px solid var(--ebs-focus);
+  outline-offset: 4px;
+}
+
+@media (max-width: 540px) {
+  .vinaya-study .vinaya-introduction p,
+  .vinaya-study .ts-section p,
+  .vinaya-study .ts-section li {
+    font-size: 16px;
+  }
+
+  .vinaya-study .vinaya-position {
+    display: block;
+    margin-left: 0;
+    padding-left: 18px;
+  }
+
+  .vinaya-study .vinaya-chapter-list > li {
+    padding-left: 5px;
+  }
+
+  .vinaya-study .vinaya-pagination {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .vinaya-study .vinaya-pagination .vinaya-next {
+    grid-column: 1;
+  }
+}
