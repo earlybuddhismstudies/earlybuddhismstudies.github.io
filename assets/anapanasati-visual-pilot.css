@@ -138,9 +138,8 @@ body.ana-editorial-pilot .ana-main-article .ana-visual-sequence li {
   list-style: none;
   position: relative;
   min-height: 3.15rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  display: block;
+  align-content: center;
   padding: .5rem .65rem;
   text-align: center;
   margin: 0;
@@ -150,7 +149,7 @@ body.ana-editorial-pilot .ana-main-article .ana-visual-sequence li {
   font: .89rem/1.35 var(--sans, system-ui);
   color: #3d3125;
 }
-body.ana-editorial-pilot .ana-main-article .ana-visual-sequence li:first-child {min-height: 4.4rem;}
+body.ana-editorial-pilot .ana-main-article .ana-visual-sequence li:first-child {min-height: 4.9rem;}
 body.ana-editorial-pilot .ana-main-article .ana-visual-sequence li.ana-seq-common {
   background: #eee0c4;
   border-color: #c9b18a;
