@@ -15,11 +15,15 @@ def title(value):
     return re.sub(r' \(\d+(?:st|nd|rd|th)\)$', '', value).removesuffix('sūtra')
 
 
+def name_uid(key):
+    return key.split('.', 1)[1]
+
+
 def names(kind):
     path = Path(f'bilara-data/root/misc/site/name/sutta/{kind}-name_root-misc-site.json')
     result = {}
     for key, value in json.loads(path.read_text()).items():
-        uid = key.rsplit('.', 1)[-1]
+        uid = name_uid(key)
         if uid in result:
             raise ValueError('Duplicate name key '+uid)
         result[uid] = value

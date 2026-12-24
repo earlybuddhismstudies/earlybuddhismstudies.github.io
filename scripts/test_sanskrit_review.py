@@ -1,11 +1,15 @@
 import unittest
-from sanskrit_review import examine, volumes, title
+from sanskrit_review import examine, volumes, title, name_uid
 
 
 class ReviewTests(unittest.TestCase):
     def check_heading(self, heading, catalogue):
         html = f'<article id="sf2" lang="san"><header>{heading}</header><p>abcdefgh</p></article>'
         return examine('sf1', 'sf2', html, catalogue)
+
+    def test_section_uid(self):
+        self.assertEqual(name_uid('sf-name:208.sf210.61'), 'sf210.61')
+        self.assertEqual(name_uid('sf-name:179.sf177.2-3'), 'sf177.2-3')
 
     def test_duplicates(self):
         row = self.check_heading('<h1><span>Abcsūtra (1st)</span></h1>', {'sf1':'Abc','sf2':'Def','sf3':'Abc (2nd)'})
