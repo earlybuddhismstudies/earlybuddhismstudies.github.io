@@ -54,3 +54,20 @@ Publication is dated 24 December 2026. The underlying comparative reports were
 reviewed on 20 December 2026. This web reorganization does not claim a new exhaustive
 corpus review. The live publication, shared navigation, illustration registry,
 research findings, and source-context record are maintained separately.
+
+## Rāhula primary-text review, 24 December 2026
+
+The subsequent bounded comparison is recorded in
+`research/rahula-review.json` and the public source-context record
+`/study/source-context-audit.html#rahula-vinaya-dec24`. It covers complete readings
+of MN 61, MĀ 14, and the Chinese and Tibetan Vinayavibhaṅga episodes, plus the
+extant SHT V 1117 edition with its notes, SHT IX corrections, and photographs of
+1117 V/R. This is separate from the six initial reports and their publication.
+
+Keep the five textual items distinct from a count of independent traditions.
+The Tibetan reading uses the pinned digital Degé edition; blockprint and Peking
+collation are still outstanding. SHT V 1117 is a fragmentary Madhyamāgama discourse
+parallel, and its full joy expression is a proposed editorial restoration from
+Pāli. MĀ 14's Taishō wording and CBETA's modern corrections must remain distinct.
+The expanded discussion is in `content/recognition-and-joy.html`, with coverage
+and conclusions in the source, overview, and findings fragments.
