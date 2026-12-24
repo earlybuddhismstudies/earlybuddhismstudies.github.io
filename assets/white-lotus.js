@@ -1,7 +1,7 @@
 export const flower='<svg class="flower" width="53" height="45" viewBox="0 0 62 48" fill="none" stroke="#aa7927" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M31 38Q12 26 31 3Q50 26 31 38Z M31 38Q10 38 9 12Q18 14 22 21 M31 38Q52 38 53 12Q44 14 40 21 M31 38Q13 45 2 24L12 26 M31 38Q49 45 60 24L50 26 M19 43Q31 46 43 43 M31 38V21"/></svg>';
 export const siteSections=[
  ['', ['/','Home']],
- ['Study Early Buddhism',['/texts/dhamma-path.html','The Early Buddhist Path','book'],['/texts/sutta-studies.html','Textual Studies'],['/concepts.html','Concept Studies'],['/thematic-studies.html','Thematic Studies'],['/similes.html','Similes & Metaphors'],['/research.html','Research Findings']],
+ ['Early Buddhism Studies',['/texts/dhamma-path.html','The Early Buddhist Path','book'],['/texts/sutta-studies.html','Textual Studies'],['/concepts.html','Concept Studies'],['/thematic-studies.html','Thematic Studies'],['/similes.html','Similes & Metaphors'],['/research.html','Research Findings']],
  ['Comparative Studies',['/comparative-buddhist-studies.html','Overview & Methodology','pages'],['/comparative/early-buddhism-and-theravada.html','Early Buddhism and Theravāda']],
  ['Pāli Language Studies',['/pali/','Overview','alpha'],['/pali/study/#course','Guided Course'],['/pali/study/#studio','Sutta Reading']],
  ['Project',['/project-guide.html','Project Guide','pages'],['/about.html','About EBS']]
