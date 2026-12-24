@@ -2,6 +2,7 @@ export const flower='<svg class="flower" width="53" height="45" viewBox="0 0 62 
 export const siteSections=[
  ['', ['/','Home']],
  ['Study the Dhamma',['/texts/dhamma-path.html','The Early Buddhist Path','book'],['/texts/sutta-studies.html','Sutta Studies'],['/concepts.html','Pāli Concept Studies'],['/thematic-studies.html','Thematic Studies'],['/similes.html','Similes & Metaphors'],['/research.html','Research Findings']],
+ ['Comparative Buddhist Studies',['/comparative-buddhist-studies.html','Overview & Methodology','pages'],['/comparative/early-buddhism-and-theravada.html','Early Buddhism and Theravāda']],
  ['Pāli Language Studies',['/pali/','Overview','alpha'],['/pali/study/#course','Guided Course'],['/pali/study/#studio','Sutta Reading']],
  ['Project',['/project-guide.html','Project Guide','pages'],['/about.html','About EBS']]
 ];
