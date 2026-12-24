@@ -9,7 +9,12 @@ on:
   push:
     paths:
       - 'study/**'
-      - 'concepts.html'
+      - 'texts/**'
+      - 'themes/**'
+      - '*.html'
+      - '!project-guide.html'
+      - 'scripts/*research_database.py'
+      - 'scripts/*study_briefs.py'
       - 'scripts/*concept_quality.py'
       - 'scripts/*concept_definitions.py'
       - 'scripts/concept-definitions/**'
@@ -93,6 +98,12 @@ jobs:
           python3 scripts/check_parallel_gaps.py
       - uses: actions/upload-artifact@v4
         with:
+          name: research-relations
+          path: parallel-index.json
+          retention-days: 1
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
           name: parallel-gaps
           path: parallel-gaps.json
           if-no-files-found: error
@@ -127,6 +138,20 @@ jobs:
           git -C bilara sparse-checkout set root/pli/ms/sutta
           git -C bilara checkout -q --detach FETCH_HEAD
           python3 scripts/build-corpus-index.py bilara corpus.sqlite
+      - name: Export only core text and metadata for study indexing
+        shell: python
+        run: |
+          import sqlite3
+          with sqlite3.connect("core.sqlite") as db:
+              db.execute("ATTACH 'corpus.sqlite' AS source")
+              db.execute("CREATE TABLE metadata AS SELECT * FROM source.metadata")
+              db.execute("CREATE TABLE segments AS SELECT id,ref,file,scope,heading,original FROM source.segments WHERE scope='core'")
+      - uses: actions/upload-artifact@v4
+        with:
+          name: research-core
+          path: core.sqlite
+          retention-days: 1
+          if-no-files-found: error
       - run: python3 -m unittest discover -s scripts -p test_review_brief.py
       - name: Trace published hypotheses to evidence
         run: |
@@ -196,7 +221,7 @@ jobs:
   priorities:
     needs: [quality, sources]
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 9
     steps:
       - uses: actions/checkout@v4
       - run: python3 -m unittest discover -s scripts -p test_prioritize_parallel_gaps.py
@@ -239,4 +264,20 @@ jobs:
         with:
           name: concept-briefs
           path: concept-briefs/
+          if-no-files-found: error
+      - uses: actions/download-artifact@v4
+        with:
+          name: research-relations
+      - uses: actions/download-artifact@v4
+        with:
+          name: research-core
+      - name: Index shared passages and earlier discussion
+        run: |
+          python3 -m unittest discover -s scripts -p test_research_database.py
+          python3 scripts/study_briefs.py core.sqlite parallel-index.json
+          python3 scripts/research_database.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: research-database
+          path: research-database/
           if-no-files-found: error
