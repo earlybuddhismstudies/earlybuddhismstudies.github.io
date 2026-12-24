@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'texts/**'
+      - 'themes/**'
       - '*.html'
       - '!project-guide.html'
       - 'scripts/*study_briefs.py'

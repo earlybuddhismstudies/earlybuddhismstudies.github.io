@@ -128,11 +128,36 @@ def select(path, article, primary, group, refs, files):
     return selected, exact, urls
 
 
+def chapters(slug, links):
+    if slug != 'vinaya-ethical-purification':
+        return []
+    return sorted({urlsplit(href).path[1:] for href in links
+                   if re.fullmatch(r'/themes/vinaya/[a-z0-9-]+\.html',urlsplit(href).path)
+                   and not urlsplit(href).netloc})
+
+
+def focus(pair, primary):
+    if not primary:
+        return 'theme-citation'
+    return 'base' if pair['base']==primary else 'supporting-citation'
+
+
 def compile_study(out, kind, slug, path, relations, refs, files, corpus, edition, sc):
     raw = (ROOT/path).read_text()
     article = Article(raw)
     primary = slug if kind=='textual' else None
-    group = assess([(path,raw)],relations)
+    pages = [(path,raw)]
+    for row in article.rows:
+        row['page'] = path
+    for extra in chapters(slug, article.links):
+        source = (ROOT/extra).read_text()
+        pages.append((extra,source))
+        child = Article(source)
+        article.links.update(child.links)
+        article.rows.extend(dict(row,page=extra) for row in child.rows)
+    group = assess(pages,relations)
+    for pair in group['pairs']+group['other_for_review']:
+        pair['focus'] = focus(pair,primary)
     if primary and BASE.fullmatch(primary) and primary not in group['bases']:
         raise ValueError('No base citation '+slug)
     selected, exact, sources = select(path,article,primary,group,refs,files)
@@ -151,6 +176,9 @@ def compile_study(out, kind, slug, path, relations, refs, files, corpus, edition
         raise ValueError('Missing editorial material '+slug)
     lines(dest/'pali.jsonl',records)
     lines(dest/'editorial.jsonl',article.rows)
+    sections = Counter((r['page'],r['section']) for r in article.rows if r['section'])
+    lines(dest/'sections.jsonl',[dict(page=p,section=s,blocks=n) for (p,s),n in sections.items()])
+    lines(dest/'related.jsonl',[dict(source=a,relation=k,target=b) for a,k,b in group['excluded']])
     lines(dest/'sources.jsonl',sources)
     lines(dest/'parallels.jsonl',group['pairs'])
     lines(dest/'other-leads.jsonl',group['other_for_review'])
@@ -165,16 +193,19 @@ def compile_study(out, kind, slug, path, relations, refs, files, corpus, edition
         actions.append('Check source address '+missing[0]['url'])
     if not exact:
         actions.append('Locate precise Pāli anchors where relevant. Check the original edition of other witnesses.')
+    if primary and not any(p['focus']=='base' for p in group['pairs']):
+        actions.append('Check related.jsonl and the published comparisons for '+primary+'. No direct Āgama pair was indexed for the base.')
     for pair in leads[:2]:
         actions.append(f"Check relevance and previous discussion of {pair['base']} / {pair['witness']}")
     if not actions:
         actions.append('Recheck the published interpretation against the complete passages and contrary evidence.')
-    review = dict(page=path, title=article.title or slug, primary=primary, bilara=edition, sc_data=sc,
+    review = dict(page=path, pages=[p for p,_ in pages], title=article.title or slug, primary=primary, bilara=edition, sc_data=sc,
                   actions=actions, addresses_to_check=missing, unindexed_bases=group['unindexed'],
                   citation_locations=group['locations'], exact_anchors=sorted(exact),
                   context_files={u:'pali/'+u+'.jsonl' for u in sorted(selected)})
     save(dest/'review.json',review)
-    metrics = dict(article=path, passages=len(records), anchors=len(exact), context_texts=len(selected),
+    direct = sum(p["focus"]=="base" for p in group["pairs"])
+    metrics = dict(article=path,base_pairs=direct, passages=len(records), anchors=len(exact), context_texts=len(selected),
                    pairs=len(group['pairs']),other_leads=len(group['other_for_review']),
                    editorial_blocks=len(article.rows), address_checks=len(missing),next_action=actions[0])
     brief = [f'# [{review["title"]}]({SITE}{path})', '', '## Suggested checks','',
@@ -184,6 +215,8 @@ def compile_study(out, kind, slug, path, relations, refs, files, corpus, edition
              f'- {len(group["other_for_review"])} other leads. Citation proximity cannot establish agreement or review status.',
              '', 'Filter editorial.jsonl by section for prior discussion. Read review.json for source paths and unresolved addresses. Consult original witnesses before interpretation.',
              '', f'Bilara {edition} · SC Data {sc}']
+    if primary:
+        brief.insert(brief.index('## Sources')+2,f'- {direct} direct Āgama pairs for {primary}. Other pairs concern supporting citations.')
     (dest/'brief.md').write_text('\n'.join(brief)+'\n')
     return metrics,selected
 
@@ -195,10 +228,10 @@ def main(database, relation_path):
 
 Open index.json to find the article and revisions, then read the corresponding brief.md. The atlas is a separate companion. Use the exact article revision when following HTML section IDs and source positions.
 
-- pali.jsonl includes the base discourse of each individual textual study and precise core Pāli citations. Thematic studies have no assumed base discourse. If there are no exact anchors, follow review.json to the shared pali folder. These context files preserve the original Bilara order and omit headings. A discourse citation or translation link is a lead only.
-- editorial.jsonl preserves selected page blocks, including discussion and interpretations. Links are relative to the article. Positions are HTML line and zero-based column. Check the original article for attribution, tables, omissions, and surrounding arguments. No automatic judgment is made about prior review.
+- pali.jsonl includes the base discourse of each individual textual study and precise core Pāli citations. Thematic studies have no assumed base discourse. If there are no exact anchors, this file can be empty. Follow review.json to the shared pali folder. These context files preserve the original Bilara order and omit headings. A discourse citation or translation link is a lead only.
+- editorial.jsonl preserves selected page blocks, including discussion and interpretations. Use sections.jsonl to select a section and follow links relative to the recorded page. The Vinaya study includes its linked chapters. Positions are HTML line and zero-based column. Check the original article for attribution, tables, omissions, and surrounding arguments. No automatic judgment is made about prior review.
 - sources.jsonl records external links. Check addresses flagged in review.json before relying on them. Non-Pāli sources and translations remain at their original links.
-- parallels.jsonl lists direct full or partial Āgama candidates from DN, MN, SN and AN references. other-leads.jsonl is a separate eligibility queue for additional witness families. Resemblance and mention records are outside this screen. Nearby citations do not establish an editorial comparison. The first proposed checks prioritize the base discourse and use stable identifier order.
+- parallels.jsonl lists direct full or partial Āgama candidates from DN, MN, SN and AN references. other-leads.jsonl is a separate eligibility queue for additional witness families. related.jsonl preserves the other directed catalogue records separately, including resemblances and mentions. These are unassessed and may be outside the study scope. Nearby citations do not establish an editorial comparison. The first proposed checks prioritize the base discourse and use stable identifier order.
 - review.json lists suggested checks, source locations and paths relative to this packet root. Keep evidence gaps distinct from evidence against a claim.
 
 Pāli sources from https://github.com/suttacentral/bilara-data and catalogue relations from https://github.com/suttacentral/sc-data at the revisions in index.json. Editorial material from the corresponding EBS pages. This is a working research inventory.

@@ -1,6 +1,6 @@
 import unittest
 
-from study_briefs import Article, Directory, select
+from study_briefs import Article, Directory, select, chapters, focus
 
 
 class PacketTests(unittest.TestCase):
@@ -38,3 +38,15 @@ class PacketTests(unittest.TestCase):
         self.assertEqual(article.rows[-1]['section'],'Assessment')
         self.assertEqual(article.rows[-1]['text'],'Read this.')
         self.assertEqual(len(article.rows),2)
+
+    def test_chapter_scope(self):
+        links=['/themes/vinaya/findings.html#evidence','/themes/vinaya/findings.html',
+               '/themes/vinaya/../other.html','https://example.org/themes/vinaya/test.html']
+        self.assertEqual(chapters('vinaya-ethical-purification',links),['themes/vinaya/findings.html'])
+        self.assertEqual(chapters('other',links),[])
+
+    def test_pair_scope(self):
+        pair={'base':'an3.39'}
+        self.assertEqual(focus(pair,'an3.39'),'base')
+        self.assertEqual(focus(pair,'an5.57'),'supporting-citation')
+        self.assertEqual(focus(pair,None),'theme-citation')
