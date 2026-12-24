@@ -53,16 +53,21 @@ try {
    await detail.locator('summary').click();
    await detail.locator('a[href="/themes/vinaya/acknowledging-faults.html"]').click();
    await page.waitForURL('**/themes/vinaya/acknowledging-faults.html');
+   await page.waitForFunction(()=>document.documentElement.dataset.ebsLayoutReady==='1');
+   await page.locator('h1').waitFor({state:'visible'});
    assert.match(await page.locator('h1').innerText(),/Acknowledg/i);
    await page.locator('.vinaya-pagination a[rel="prev"]').click();
    await page.waitForURL('**/themes/vinaya/sources.html');
   }
   results.push({path:p,heading:true,navigation:true,mobileWidth:true});
  }
+ await page.goto(origin+'/research.html#JH-12-vinaya',{waitUntil:'load'});
+ await page.waitForSelector('#JH-12-vinaya',{state:'visible'});
+ assert.equal(await page.locator('#JH-12').evaluate(el=>el.open),true);
  await page.goto(origin+'/search.html?q=vinaya&type=themes',{waitUntil:'load'});
  await page.waitForSelector('#search-results a[href="/vinaya-ethical-purification.html"]');
  assert.ok(!(await page.locator('#search-status').innerText()).includes('could not be loaded'));
  assert.equal(errors.length,0,'page JavaScript errors: '+errors.join('; '));
- console.log(JSON.stringify({pages:results,themeSearch:true,pageErrors:errors,screenshots:out},null,2));
+ console.log(JSON.stringify({pages:results,themeSearch:true,researchSubsectionLink:true,pageErrors:errors,screenshots:out},null,2));
 } finally {await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

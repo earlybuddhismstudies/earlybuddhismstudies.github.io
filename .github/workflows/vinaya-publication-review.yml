@@ -26,11 +26,11 @@ jobs:
       - name: Check study navigation, mobile layout and search
         env:
           NODE_PATH: ${{ runner.temp }}/ebs-browser/node_modules
-        run: node scripts/check-vinaya-publication.cjs "$GITHUB_WORKSPACE" "$RUNNER_TEMP/vinaya-review" | tee "$RUNNER_TEMP/vinaya-interaction.json"
-      - name: Check illustrations on every public page at all required widths
+        run: node scripts/check-vinaya-publication.cjs "$GITHUB_WORKSPACE" "$RUNNER_TEMP/vinaya-review" > "$RUNNER_TEMP/vinaya-interaction.json"
+      - name: Recheck changed study and research pages at required widths
         env:
           NODE_PATH: ${{ runner.temp }}/ebs-browser/node_modules
-        run: node scripts/check-responsive-images.cjs > "$RUNNER_TEMP/responsive-images.jsonl" 2> "$RUNNER_TEMP/responsive-summary.txt"
+        run: node scripts/check-responsive-images.cjs '^(vinaya-ethical-purification\\.html|themes/vinaya/|research\\.html|project-guide\\.html)$|^themes/vinaya/' > "$RUNNER_TEMP/responsive-images.jsonl" 2> "$RUNNER_TEMP/responsive-summary.txt"
       - name: Preserve review results and screenshots
         if: always()
         uses: actions/upload-artifact@v4

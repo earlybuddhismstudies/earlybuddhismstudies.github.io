@@ -19,6 +19,14 @@
   margin-left: 0;
 }
 
+.vinaya-study .vinaya-introduction p {
+  font-family: var(--ebs-serif);
+}
+
+.vinaya-study .vinaya-table-hint {
+  display: none;
+}
+
 .vinaya-study .vinaya-introduction {
   padding: 22px 0 10px;
   border: 0;
@@ -227,6 +235,14 @@
 }
 
 @media (max-width: 540px) {
+  .vinaya-study .vinaya-introduction .vinaya-table-hint,
+  .vinaya-study .ts-section .vinaya-table-hint {
+    display: block;
+    color: var(--ebs-muted);
+    font: 13px/1.5 var(--ebs-sans);
+    margin-bottom: -10px;
+  }
+
   .vinaya-study .vinaya-introduction p,
   .vinaya-study .ts-section p,
   .vinaya-study .ts-section li {
