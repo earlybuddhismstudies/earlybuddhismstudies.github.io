@@ -31,4 +31,4 @@ if(document.querySelector('.audio-pending[data-verse]'))import('./private-audio.
 if(document.querySelector('#passage .word,.word-disclosure'))import('./shared-vocabulary.js?v=2').then(m=>m.initSharedVocabulary(auth)).catch(console.warn);
 
 /* Mount the shared navigation once; safe when another page script also requests it. */
-import('/assets/site-navigation.js?v=menu-heading-2').catch(()=>{});
+import('/assets/site-navigation.js?v=concept-magazine-2').catch(()=>{});

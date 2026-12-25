@@ -1,11 +1,48 @@
 /* Present existing Concept Studies with the approved magazine reading rhythm.
    This module moves existing DOM nodes only. Research text, source pairs,
    stable IDs, review records and the full research disclosure stay intact. */
-import {conceptImage} from '/assets/white-lotus.js?v=concept-magazine-1';
+import {conceptImage} from '/assets/white-lotus.js?v=concept-magazine-2';
 
 const sourcePassages = '.ebs-source-passage, .ts-source-quote, .ts-quote, .source-passage, .source-original, .source-translation';
 const words = node => (node?.textContent.trim().match(/\S+/gu) || []).length;
 let enhancement;
+
+function readerLayout() {
+  if (!document.body?.classList.contains('concept-article-page')) return null;
+  const article = document.querySelector('.article-flow .reader-article-source > article, .article-flow > article');
+  const masthead = document.querySelector('main .article-heading');
+  return article && masthead ? {article, masthead} : null;
+}
+
+function readerLayoutReady() {
+  const current = readerLayout();
+  if (current) return Promise.resolve(current);
+  return new Promise(resolve => {
+    const observer = new MutationObserver(() => {
+      const current = readerLayout();
+      if (!current) return;
+      observer.disconnect();
+      resolve(current);
+    });
+    observer.observe(document.documentElement, {
+      childList:true, subtree:true, attributes:true, attributeFilter:['class']
+    });
+  });
+}
+
+function preserveArtworkPlacement(figure, image) {
+  const place = () => {
+    if (!figure.isConnected) return;
+    image.classList.remove('wl-art');
+    image.classList.add('concept-magazine-art');
+    image.style.maxWidth = '';
+    if (image.parentElement !== figure) figure.append(image);
+  };
+  // Cached shell versions may still have an older synchronous image handler.
+  // Reassert ownership after every handler has run, using the same image node.
+  matchMedia('(max-width:980px)').addEventListener('change', () => requestAnimationFrame(place));
+  place();
+}
 
 function stylesheet() {
   let link = document.querySelector('link[data-concept-magazine-style], link[href^="/assets/concept-magazine.css"]');
@@ -47,6 +84,7 @@ function paragraphsBesideArtwork(article, overview) {
       lead.before(opening);
       opening.append(lead, figure);
     } else lead.after(figure);
+    preserveArtworkPlacement(figure, image);
   }
   // Only consecutive, independently readable introduction paragraphs qualify.
   // Keep the text nodes between them so punctuation and whitespace are retained.
@@ -166,8 +204,8 @@ function contents(article, sections) {
       if (!link) continue;
       const row = link.parentElement;
       row.classList.add('concept-magazine-nav-item');
-      let list;
-      if (subs.length) {
+      let list = row.querySelector(':scope > .concept-magazine-subtoc');
+      if (subs.length && !list) {
         list = document.createElement('ul');
         list.className = 'concept-magazine-subtoc';
         list.hidden = true;
@@ -189,7 +227,9 @@ function contents(article, sections) {
   let queued = false;
   function update() {
     queued = false;
-    const line = Math.min(240, innerHeight * .3);
+    // Follow the same reading edge as native anchor navigation. A fixed line
+    // farther down the screen can skip over a short reference section.
+    const line = (parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0) + 2;
     let active = targets[0];
     for (const target of targets) if (target.node.getBoundingClientRect().top <= line) active = target;
     let sub;
@@ -218,18 +258,30 @@ function contents(article, sections) {
 
 async function enhance() {
   const root = document.documentElement;
-  if (document.body.classList.contains('ana-editorial-pilot')) {
+  if (!/^\/study\/[a-z0-9-]+\/(?:index\.html)?$/.test(location.pathname)) {
+    root.dataset.ebsConceptMagazineReady = 'not-applicable';
+    return;
+  }
+  if (document.body?.classList.contains('ana-editorial-pilot')) {
     root.dataset.ebsConceptMagazineMode = 'pilot';
     root.dataset.ebsConceptMagazineReady = '1';
     return;
   }
-  const article = document.querySelector('.article-flow .reader-article-source > article, .article-flow > article');
-  const masthead = document.querySelector('main .article-heading');
-  if (!document.body.classList.contains('concept-article-page') || !article || !masthead) {
-    root.dataset.ebsConceptMagazineReady = 'not-applicable';
+  // Start independently of which version built the base reader. An early call
+  // waits for the real DOM instead of permanently caching "not applicable".
+  const {article, masthead} = await readerLayoutReady();
+  await stylesheet();
+  if (document.body.classList.contains('concept-magazine-page')) {
+    // A previous module version may already have completed the presentation.
+    // Reuse it and protect its existing artwork without duplicating any nodes.
+    for (const figure of document.querySelectorAll('.concept-magazine-illustration')) {
+      const image = figure.querySelector('img[data-concept-art]');
+      if (image) preserveArtworkPlacement(figure, image);
+    }
+    // Reuse earlier subnav lists, but install the current reading-line update.
+    contents(article);
     return;
   }
-  await stylesheet();
   document.body.classList.add('concept-magazine-page');
   article.classList.add('concept-magazine-article');
   masthead.classList.add('concept-magazine-masthead');
