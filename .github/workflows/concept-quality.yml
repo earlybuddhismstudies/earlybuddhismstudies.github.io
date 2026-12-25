@@ -16,6 +16,7 @@ on:
       - 'scripts/*research_database.py'
       - 'scripts/*research_impact.py'
       - 'scripts/*research_queue.py'
+      - 'scripts/*task_packets.py'
       - 'scripts/*parallel_library.py'
       - 'scripts/queue-reviews.json'
       - 'scripts/*study_briefs.py'
@@ -333,4 +334,13 @@ jobs:
         with:
           name: research-queue
           path: research-queue/
+          if-no-files-found: error
+      - name: Assemble one scoped packet per research task
+        run: |
+          python3 -m unittest discover -s scripts -p test_task_packets.py
+          python3 scripts/task_packets.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: task-packets
+          path: task-packets/
           if-no-files-found: error

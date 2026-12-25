@@ -173,6 +173,7 @@ def build(db,impact,quality,quotes,brief,ledger):
     pairs(db,add)
     rows = order(list(active.values()))
     for row in rows:
+        row['packet'] = 'tasks/'+row['id']+'.json'
         if row['category']=='parallel':
             row['library'] = pair_path(row['detail']['base'],row['detail']['witness'])
     return dict(revision=head,bilara=bilara,sc_data=sc,baseline=impact['base'],
@@ -197,7 +198,7 @@ def write(out,data,impact):
     lines.extend(['','### First 15 tasks',''])
     for n,r in enumerate(data['queue'][:15],1):
         lines.append(f"{n}. P{r['priority']} · {r['study']} · {r['action']} · {r['id'][:12]}")
-    lines.extend(['','For parallel tasks open the library path in the same-run parallel-library artifact first. Filter index.json by study, category or full ID. For impacts, match source fingerprints in impact.json to inspect the two revisions. Use the same-run database and the relevant research packet. Check Project Guide #research-queue for review rules.'])
+    lines.extend(['','Open the packet path in task-packets from this run first. For more context use the parallel-library path. Filter index.json by study, category or full ID. For impacts, match source fingerprints in impact.json to inspect the two revisions. Use the same-run database and the relevant research packet. Check Project Guide #research-queue for review rules.'])
     summary = '\n'.join(lines)+'\n'
     (out/'start.md').write_text(summary)
     if os.getenv('GITHUB_STEP_SUMMARY'):
