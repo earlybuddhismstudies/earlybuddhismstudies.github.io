@@ -1,0 +1,189 @@
+/* Check generated study layouts against real shared assets in Chromium.
+   Preview files overlay the repository only inside a loopback HTTP server;
+   neither source requests nor generated drafts are copied into the public site. */
+import assert from 'node:assert/strict';
+import { spawn } from 'node:child_process';
+import { createServer } from 'node:http';
+import { mkdtemp, readFile, readdir, lstat, mkdir, writeFile, rm } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { resolve, relative, join, extname, sep } from 'node:path';
+
+const [repoArg, previewArg, executable = 'google-chrome', outputArg] = process.argv.slice(2);
+assert.ok(repoArg && previewArg && outputArg,
+  'Usage: node test_page_factory_browser.mjs REPO_ROOT PREVIEWS_DIR CHROME OUTPUT_DIR');
+const root = resolve(repoArg), previews = resolve(previewArg), output = resolve(outputArg);
+const inside = (parent, child) => child === parent || child.startsWith(parent + sep);
+assert.ok(!inside(root, previews) && !inside(root, output), 'Reports and previews must stay outside the repository');
+await mkdir(output, { recursive: true });
+const results = [];
+const mime = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8',
+  '.mjs': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8',
+  '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.webp': 'image/webp',
+  '.png': 'image/png', '.woff': 'font/woff', '.woff2': 'font/woff2' };
+
+async function regularFile(path, parent) {
+  if (!inside(parent, path)) return false;
+  let cursor = parent;
+  for (const component of relative(parent, path).split(sep).filter(Boolean)) {
+    cursor = join(cursor, component);
+    try { if ((await lstat(cursor)).isSymbolicLink()) return false; }
+    catch (error) { if (error.code === 'ENOENT') return false; throw error; }
+  }
+  try { return (await lstat(path)).isFile(); }
+  catch (error) { if (error.code === 'ENOENT') return false; throw error; }
+}
+
+async function htmlFiles(directory) {
+  const paths = [];
+  for (const entry of await readdir(directory, { withFileTypes: true })) {
+    const path = join(directory, entry.name);
+    assert.ok(!entry.isSymbolicLink(), 'Preview symlinks are not supported');
+    if (entry.isDirectory()) paths.push(...await htmlFiles(path));
+    else if (entry.isFile() && entry.name.endsWith('.html')) paths.push(path);
+  }
+  return paths.sort();
+}
+
+const files = await htmlFiles(previews);
+assert.ok(files.length > 0 && files.length <= 30, 'Expected one to thirty generated preview pages');
+const server = createServer(async (request, response) => {
+  try {
+    let path = decodeURIComponent(new URL(request.url, 'http://127.0.0.1').pathname);
+    if (path.endsWith('/')) path += 'index.html';
+    const parts = path.slice(1).split('/');
+    if (parts.some(part => !part || part === '..' || part.startsWith('.') || part.startsWith('_'))) {
+      response.writeHead(404); response.end(); return;
+    }
+    const candidate = resolve(previews, ...parts), fallback = resolve(root, ...parts);
+    const selected = await regularFile(candidate, previews) ? candidate :
+      await regularFile(fallback, root) ? fallback : null;
+    if (!selected) { response.writeHead(404); response.end(); return; }
+    const data = await readFile(selected);
+    response.writeHead(200, { 'Content-Type': mime[extname(selected)] || 'application/octet-stream',
+      'Cache-Control': 'no-store' });
+    response.end(data);
+  } catch (error) { response.writeHead(500); response.end('Preview could not be served'); }
+});
+await new Promise((resolveListen, reject) => {
+  server.once('error', reject); server.listen(0, '127.0.0.1', resolveListen);
+});
+const base = 'http://127.0.0.1:' + server.address().port;
+const profile = await mkdtemp(join(tmpdir(), 'ebs-page-factory-browser-'));
+const chrome = spawn(executable, ['--headless', '--no-sandbox', '--disable-gpu',
+  '--disable-dev-shm-usage', '--remote-debugging-port=0', '--user-data-dir=' + profile, 'about:blank'],
+  { stdio: ['ignore', 'ignore', 'pipe'] });
+let launchError;
+let chromeError = '';
+chrome.stderr.on('data', data => { chromeError = (chromeError + data.toString()).slice(-4000); });
+chrome.on('error', error => { launchError = error; });
+chrome.on('exit', code => {
+  if (code) launchError = new Error('Chromium exited with code ' + code + ': ' + chromeError);
+});
+const sleep = ms => new Promise(resolveWait => setTimeout(resolveWait, ms));
+async function waitFor(fn, label, timeout = 15000) {
+  const until = Date.now() + timeout;
+  let last;
+  while (Date.now() < until) {
+    if (launchError) throw launchError;
+    try { if (await fn()) return; } catch (error) { last = error; }
+    await sleep(100);
+  }
+  throw new Error('Timed out: ' + label + (last ? ' (' + last.message + ')' : ''));
+}
+let socket, failed;
+try {
+  let port;
+  await waitFor(async () => {
+    port = (await readFile(join(profile, 'DevToolsActivePort'), 'utf8')).split('\n')[0];
+    return !!port;
+  }, 'Chromium startup');
+  const pages = await (await fetch('http://127.0.0.1:' + port + '/json/list')).json();
+  socket = new WebSocket(pages.find(page => page.type === 'page').webSocketDebuggerUrl);
+  await new Promise((resolveOpen, reject) => {
+    socket.addEventListener('open', resolveOpen, { once: true });
+    socket.addEventListener('error', reject, { once: true });
+  });
+  let serial = 0;
+  const pending = new Map();
+  socket.addEventListener('message', event => {
+    const data = JSON.parse(event.data), task = pending.get(data.id);
+    if (!task) return;
+    pending.delete(data.id); clearTimeout(task.timer);
+    if (data.error) task.reject(new Error(data.error.message)); else task.resolve(data.result);
+  });
+  const call = (method, params = {}) => new Promise((resolveCall, reject) => {
+    const id = ++serial;
+    const timer = setTimeout(() => { pending.delete(id); reject(new Error(method + ' timeout')); }, 15000);
+    pending.set(id, { resolve: resolveCall, reject, timer });
+    socket.send(JSON.stringify({ id, method, params }));
+  });
+  const evaluate = async expression => {
+    const result = await call('Runtime.evaluate', { expression, returnByValue: true, awaitPromise: true });
+    if (result.exceptionDetails) throw new Error(result.exceptionDetails.text);
+    return result.result.value;
+  };
+  await call('Page.enable');
+  for (const file of files) {
+    const path = '/' + relative(previews, file).split(sep).join('/');
+    const source = await readFile(file, 'utf8');
+    for (const width of [390, 1280]) {
+      const height = width < 600 ? 844 : 900;
+      await call('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 1, mobile: false });
+      await call('Page.navigate', { url: base + path });
+      await waitFor(() => evaluate(`location.pathname===${JSON.stringify(path)} &&
+        document.readyState==='complete' && getComputedStyle(document.body).visibility==='visible' &&
+        !!document.getElementById('ebs-feedback-launch') && !!document.getElementById('ebs-back-to-top')`),
+      path + ' shared layout and controls');
+      await evaluate('document.fonts.ready.then(()=>true)');
+      if (path.startsWith('/study/')) {
+        await waitFor(() => evaluate("document.documentElement.dataset.ebsConceptMagazineReady==='1'"),
+          'Concept magazine enhancement');
+      }
+      const metrics = await evaluate(`(() => {
+        const source = new DOMParser().parseFromString(${JSON.stringify(source)}, 'text/html');
+        const ids = [...source.querySelectorAll('[id]')].map(element => element.id);
+        const live = [...document.querySelectorAll('[id]')];
+        const h1 = document.querySelector('main h1') || document.querySelector('h1');
+        const rect = h1?.getBoundingClientRect();
+        const navs = [...document.querySelectorAll('nav[data-page-factory-contents]')];
+        const links = navs.flatMap(nav => [...nav.querySelectorAll('a[href^="#"]')]);
+        const target = href => document.getElementById(decodeURIComponent(href.slice(1)));
+        return {kind:document.body.dataset.pageFactoryKind, title:h1?.textContent.trim(),
+          titles:document.querySelectorAll('h1').length, width:innerWidth,
+          overflow:document.documentElement.scrollWidth>innerWidth+2,
+          titleFits:!!rect && rect.width>0 && rect.left>=-1 && rect.right<=innerWidth+1,
+          missingIds:ids.filter(id=>!document.getElementById(id)),
+          repeatedSourceIds:ids.filter(id=>live.filter(element=>element.id===id).length!==1),
+          contentsLinks:links.length, missingTargets:links.map(link=>link.getAttribute('href')).filter(href=>!target(href)),
+          feedbackCount:document.querySelectorAll('#ebs-feedback-launch').length,
+          returnCount:document.querySelectorAll('#ebs-back-to-top').length,
+          draft:document.querySelector('meta[name="robots"]')?.content.includes('noindex') || false};
+      })()`);
+      const filename = path.slice(1).replace(/[^a-zA-Z0-9._-]+/g, '-') + '-' + width + '.png';
+      const screenshot = await call('Page.captureScreenshot', { format: 'png', captureBeyondViewport: false });
+      await writeFile(join(output, filename), Buffer.from(screenshot.data, 'base64'));
+      const row = { path, width, ...metrics, screenshot: filename };
+      results.push(row);
+      assert.equal(metrics.titles, 1, path + ' has one title');
+      assert.ok(metrics.title && metrics.titleFits && !metrics.overflow,
+        path + ' fits its viewport: ' + JSON.stringify(metrics));
+      assert.deepEqual(metrics.missingIds, [], path + ' keeps source anchors');
+      assert.deepEqual(metrics.repeatedSourceIds, [], path + ' has unique source anchors');
+      assert.ok(metrics.contentsLinks > 0, path + ' has generated contents');
+      assert.deepEqual(metrics.missingTargets, [], path + ' contents destinations resolve');
+      assert.equal(metrics.feedbackCount, 1, path + ' keeps Participate');
+      assert.equal(metrics.returnCount, 1, path + ' keeps return-to-top');
+      console.log(path + ' ' + width + 'px PASS');
+    }
+  }
+} catch (error) {
+  failed = error; console.error(error.stack || String(error)); process.exitCode = 1;
+} finally {
+  await writeFile(join(output, 'browser-report.json'), JSON.stringify({
+    schema_version: 1, scope: 'Generated preview layouts at 390 and 1280 CSS pixels; no editorial or artwork certification.',
+    passed: !failed, error: failed?.message || null, results,
+  }, null, 2) + '\n');
+  socket?.close(); chrome.kill('SIGTERM');
+  server.closeAllConnections(); await new Promise(resolveClose => server.close(resolveClose));
+  await rm(profile, { recursive: true, force: true, maxRetries: 3, retryDelay: 100 });
+}

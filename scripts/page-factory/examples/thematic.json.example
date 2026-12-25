@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "example_only": true,
+  "family": "thematic",
+  "id": "theme-sample",
+  "title": "Thematic template authoring example",
+  "subtitle": "Replace all sample metadata with a specifically requested study",
+  "summary": "This is an authoring template, not a selected theme or a researched study.",
+  "publication": "draft",
+  "illustration": {"alt": "Replace with the reviewed illustration description"},
+  "research": {
+    "status": "partial",
+    "scope": "Replace with the exact source editions and reviewed scope.",
+    "limitations": "Replace with actual gaps, uncertainty and unavailable witnesses.",
+    "primary_sources": []
+  },
+  "directory": {"label": "Replace with the reviewed thematic grouping", "aliases": []},
+  "sections": [
+    {"id": "overview", "title": "Overview", "source": "_page_requests/thematic-sample/overview.fragment"},
+    {"id": "evidence", "title": "Replace with a subject-specific heading", "source": "_page_requests/thematic-sample/evidence.fragment"},
+    {"id": "coverage", "title": "Research coverage", "source": "_page_requests/thematic-sample/coverage.fragment"},
+    {"id": "connections", "title": "Connections", "source": "_page_requests/thematic-sample/connections.fragment"}
+  ]
+}

@@ -1,0 +1,260 @@
+name: New study page factory
+
+on:
+  workflow_dispatch:
+  # This is a local, inexpensive audit. Running on every push gives a ready
+  # request a fresh successor if an unrelated main commit supersedes its writer.
+  push:
+  pull_request:
+    paths:
+      - '_page_requests/**'
+      - 'scripts/page_factory.py'
+      - 'scripts/page_factory_publish.py'
+      - 'scripts/test_page_factory.py'
+      - 'scripts/test_page_factory_publish.py'
+      - 'scripts/test_page_factory_browser.mjs'
+      - 'scripts/page-factory/**'
+      - 'scripts/build-search-references.py'
+      - 'scripts/test_search_references.py'
+      - 'scripts/template_sync.py'
+      - 'scripts/template-rules.json'
+      - 'scripts/request_template_pages_build.py'
+      - 'scripts/*concept_quality.py'
+      - 'scripts/*concept_definitions.py'
+      - 'scripts/*sutta_structure.py'
+      - 'scripts/*feedback_coverage.py'
+      - 'assets/lotus/**'
+      - 'assets/concept-article*'
+      - 'assets/concept-magazine*'
+      - 'assets/white-lotus*'
+      - 'assets/site-navigation.js'
+      - 'assets/pali-shell*'
+      - 'assets/text-studies.css'
+      - 'assets/sutta-study.css'
+      - 'assets/study-sections.css'
+      - 'concepts.html'
+      - 'texts/sutta-studies.html'
+      - 'thematic-studies.html'
+      - '.github/workflows/page-factory.yml'
+
+permissions:
+  contents: read
+concurrency:
+  group: page-factory-${{ github.ref }}
+  cancel-in-progress: false
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    outputs:
+      changed: ${{ steps.result.outputs.changed }}
+      plan_digest: ${{ steps.result.outputs.plan_digest }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install the existing illustration validator dependency
+        run: python3 -m pip install Pillow
+      - name: Test page creation and bounded publication
+        run: |
+          test -s scripts/test_page_factory.py
+          test -s scripts/test_page_factory_publish.py
+          test -s scripts/test_search_references.py
+          test -s scripts/test_template_pages_build.py
+          python3 -m unittest discover -s scripts -p test_page_factory.py
+          python3 -m unittest discover -s scripts -p test_page_factory_publish.py
+          python3 -m unittest discover -s scripts -p test_search_references.py
+          python3 -m unittest discover -s scripts -p test_template_pages_build.py
+      - name: Select focused visual checks
+        id: scope
+        env:
+          BEFORE_SHA: ${{ github.event.before }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          python3 - <<'PY'
+          import os, re, subprocess
+          before = os.environ.get('BEFORE_SHA', '')
+          demo = os.environ['EVENT_NAME'] in {'workflow_dispatch', 'pull_request'}
+          prefixes = (
+              '_page_requests/', 'scripts/page_factory', 'scripts/test_page_factory',
+              'scripts/page-factory/', 'scripts/build-search-references.py',
+              'scripts/test_search_references.py', 'scripts/template_sync.py',
+              'scripts/template-rules.json', '.github/workflows/page-factory.yml',
+              'assets/concept-article', 'assets/concept-magazine', 'assets/white-lotus',
+              'assets/site-navigation.js', 'assets/pali-shell', 'assets/text-studies.css',
+              'assets/sutta-study.css', 'assets/study-sections.css', 'assets/open-editorial.css',
+              'assets/editorial-theme.css', 'assets/style.css', 'assets/branches-v1.css',
+          )
+          if not demo:
+              if re.fullmatch(r'[0-9a-f]{40}', before) and before != '0' * 40:
+                  fetched = subprocess.run(['git', 'fetch', '--no-tags', '--depth=1', 'origin', before],
+                                           stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+                  if fetched.returncode == 0:
+                      paths = subprocess.check_output(['git', 'diff', '--name-only', before, 'HEAD'], text=True).splitlines()
+                      demo = any(path.startswith(prefixes) for path in paths)
+                  else:
+                      demo = True
+              else:
+                  demo = True
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
+              output.write('demo=' + str(demo).lower() + '\n')
+          PY
+      - name: Build previews and apply the approved plan in the audit checkout
+        run: python3 scripts/page_factory.py apply --report-dir "$RUNNER_TEMP/page-factory/applied"
+      - name: Verify the exact tracked and new output files
+        id: result
+        run: >-
+          python3 scripts/page_factory_publish.py inspect
+          --report "$RUNNER_TEMP/page-factory/applied/report.json"
+          --expected-revision "$GITHUB_SHA"
+      - name: Confirm that a second build preserves the created pages
+        run: python3 scripts/page_factory.py verify --report-dir "$RUNNER_TEMP/page-factory/replayed"
+      - name: Check existing page and research structures after actual additions
+        if: steps.result.outputs.changed == 'true'
+        run: |
+          mkdir -p "$RUNNER_TEMP/page-factory/validation"
+          cd "$RUNNER_TEMP/page-factory/validation"
+          python3 "$GITHUB_WORKSPACE/scripts/check_sutta_structure.py"
+          python3 "$GITHUB_WORKSPACE/scripts/check_concept_quality.py"
+          python3 "$GITHUB_WORKSPACE/scripts/check_concept_definitions.py"
+          python3 "$GITHUB_WORKSPACE/scripts/check_feedback_coverage.py"
+          python3 "$GITHUB_WORKSPACE/scripts/template_sync.py" --check --report-dir "$RUNNER_TEMP/page-factory/template-check"
+      - uses: actions/setup-node@v4
+        if: steps.scope.outputs.demo == 'true' || steps.result.outputs.changed == 'true'
+        with:
+          node-version: '22'
+      - name: Build technical examples of all three page families
+        if: steps.scope.outputs.demo == 'true'
+        run: python3 scripts/page_factory.py demo --report-dir "$RUNNER_TEMP/page-factory/demo"
+      - name: Check the three preview templates on desktop and mobile
+        if: steps.scope.outputs.demo == 'true'
+        run: |
+          chrome=$(command -v google-chrome || command -v chromium)
+          node scripts/test_page_factory_browser.mjs "$GITHUB_WORKSPACE" \
+            "$RUNNER_TEMP/page-factory/demo/previews" "$chrome" \
+            "$RUNNER_TEMP/page-factory/demo-browser"
+      - name: Check the actual new pages on desktop and mobile
+        if: steps.result.outputs.changed == 'true'
+        run: |
+          chrome=$(command -v google-chrome || command -v chromium)
+          node scripts/test_page_factory_browser.mjs "$GITHUB_WORKSPACE" \
+            "$RUNNER_TEMP/page-factory/applied/previews" "$chrome" \
+            "$RUNNER_TEMP/page-factory/publication-browser"
+      - name: Recheck the bounded patch after validation
+        run: >-
+          python3 scripts/page_factory_publish.py inspect
+          --report "$RUNNER_TEMP/page-factory/applied/report.json"
+          --expected-revision "$GITHUB_SHA"
+          --expected-plan-digest "${{ steps.result.outputs.plan_digest }}"
+      - name: Present the concise preparation report
+        if: always()
+        run: |
+          if [ -f "$RUNNER_TEMP/page-factory/applied/summary.md" ]; then
+            cat "$RUNNER_TEMP/page-factory/applied/summary.md" >> "$GITHUB_STEP_SUMMARY"
+          else
+            printf '%s\n' 'Page preparation did not finish. Inspect the failed step; no automatic publication is permitted.' >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: page-factory
+          path: ${{ runner.temp }}/page-factory/
+          if-no-files-found: warn
+          retention-days: 7
+
+  publish:
+    needs: audit
+    if: >-
+      needs.audit.outputs.changed == 'true' &&
+      github.repository == 'earlybuddhismstudies/earlybuddhismstudies.github.io' &&
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+      pages: write
+      actions: write
+    env:
+      EXPECTED_SHA: ${{ github.sha }}
+      AUDIT_PLAN_DIGEST: ${{ needs.audit.outputs.plan_digest }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: true
+      - name: Check that the audited main revision is still current
+        id: current
+        run: |
+          git fetch --no-tags --depth=1 origin main
+          if [ "$(git rev-parse FETCH_HEAD)" = "$EXPECTED_SHA" ]; then
+            echo 'current=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'current=false' >> "$GITHUB_OUTPUT"
+            printf '%s\n' 'A newer main revision superseded this audit. No page was committed; the newer revision must pass its own page-factory audit.' >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Install the existing illustration validator dependency
+        if: steps.current.outputs.current == 'true'
+        run: python3 -m pip install Pillow
+      - name: Check the existing Pages and research publication routes
+        if: steps.current.outputs.current == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/request_template_pages_build.py check \
+            --repository "$GITHUB_REPOSITORY" --branch main \
+            --output "$RUNNER_TEMP/page-factory-publish/pages-preflight.json"
+          python3 scripts/page_factory_publish.py check-quality \
+            --repository "$GITHUB_REPOSITORY" --commit "$EXPECTED_SHA" \
+            --output "$RUNNER_TEMP/page-factory-publish/research-preflight.json"
+      - name: Reproduce only the successfully audited plan
+        if: steps.current.outputs.current == 'true'
+        run: |
+          python3 scripts/page_factory.py apply \
+            --report-dir "$RUNNER_TEMP/page-factory-publish/applied" \
+            --expected-plan-sha256 "$AUDIT_PLAN_DIGEST"
+          python3 scripts/page_factory.py verify --report-dir "$RUNNER_TEMP/page-factory-publish/replayed"
+          python3 scripts/page_factory_publish.py stage \
+            --report "$RUNNER_TEMP/page-factory-publish/applied/report.json" \
+            --expected-revision "$EXPECTED_SHA" --expected-plan-digest "$AUDIT_PLAN_DIGEST"
+      - name: Commit and fast-forward main
+        if: steps.current.outputs.current == 'true'
+        id: commit
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Create approved EBS study pages from source requests'
+          git push origin HEAD:refs/heads/main
+          published_sha="$(git rev-parse HEAD)"
+          echo "sha=$published_sha" >> "$GITHUB_OUTPUT"
+          printf 'Created the audited study pages in commit %s.\n' "$published_sha" >> "$GITHUB_STEP_SUMMARY"
+      - name: Request fresh research artifacts for the bot publication
+        if: always() && steps.commit.outputs.sha != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PUBLISHED_SHA: ${{ steps.commit.outputs.sha }}
+        run: |
+          python3 scripts/page_factory_publish.py request-quality \
+            --repository "$GITHUB_REPOSITORY" --commit "$PUBLISHED_SHA" --parent "$EXPECTED_SHA" \
+            --output "$RUNNER_TEMP/page-factory-publish/research-request.json"
+          printf '%s\n' 'The research workflow was requested. Verify its actual revision, conclusion and artifacts before using the refreshed queue.' >> "$GITHUB_STEP_SUMMARY"
+      - name: Request the existing Pages build independently
+        if: always() && steps.commit.outputs.sha != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PUBLISHED_SHA: ${{ steps.commit.outputs.sha }}
+        run: |
+          python3 scripts/request_template_pages_build.py request \
+            --repository "$GITHUB_REPOSITORY" --branch main --commit "$PUBLISHED_SHA" \
+            --output "$RUNNER_TEMP/page-factory-publish/pages-request.json"
+          printf '%s\n' 'The existing Pages build was requested. Its separate deployment run records live publication success or failure.' >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: page-factory-publication
+          path: ${{ runner.temp }}/page-factory-publish/
+          if-no-files-found: warn
+          retention-days: 7

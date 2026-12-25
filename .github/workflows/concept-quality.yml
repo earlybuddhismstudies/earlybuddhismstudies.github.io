@@ -308,6 +308,12 @@ jobs:
           python3 -m unittest discover -s scripts -p test_research_database.py
           python3 scripts/study_briefs.py core.sqlite parallel-index.json
           python3 scripts/research_database.py
+      - name: Share the existing Textual and Thematic packets
+        uses: actions/upload-artifact@v4
+        with:
+          name: study-briefs
+          path: study-briefs/
+          if-no-files-found: error
       - uses: actions/upload-artifact@v4
         with:
           name: research-database

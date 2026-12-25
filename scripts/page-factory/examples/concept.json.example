@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "example_only": true,
+  "family": "concept",
+  "id": "concept-sample",
+  "title": "Concept template authoring example",
+  "subtitle": "Replace all sample metadata with a specifically requested study",
+  "summary": "This is an authoring template, not a selected concept or a researched study.",
+  "publication": "draft",
+  "illustration": {"alt": "Replace with the reviewed illustration description"},
+  "research": {
+    "status": "partial",
+    "scope": "Replace with the exact source editions and reviewed scope.",
+    "limitations": "Replace with actual gaps, uncertainty and unavailable witnesses.",
+    "primary_sources": []
+  },
+  "directory": {"themes": ["Ethics & conduct", "Mind & meditation"], "aliases": []},
+  "concept_inputs": {
+    "definitions": "_page_requests/concept-sample/definitions.json",
+    "agama_terms": [],
+    "indic_terms": {"san": [], "pgd": [], "xct": []}
+  },
+  "sections": [
+    {"id": "concept-overview", "source": "_page_requests/concept-sample/overview.fragment"},
+    {"id": "definitions", "source": "_page_requests/concept-sample/definitions.fragment"},
+    {"id": "lexical-analysis", "source": "_page_requests/concept-sample/lexical-analysis.fragment"},
+    {"id": "definition-catalogue", "source": "_page_requests/concept-sample/definition-catalogue.fragment"},
+    {"id": "unique-formulations", "source": "_page_requests/concept-sample/unique-formulations.fragment"},
+    {"id": "complete-occurrence-register", "source": "_page_requests/concept-sample/occurrences.fragment"},
+    {"id": "comparative-studies", "source": "_page_requests/concept-sample/comparative-studies.fragment"},
+    {"id": "research-findings", "source": "_page_requests/concept-sample/research-findings.fragment"},
+    {"id": "research-coverage", "source": "_page_requests/concept-sample/research-coverage.fragment"},
+    {"id": "definition-coverage", "source": "_page_requests/concept-sample/definition-coverage.fragment"},
+    {"id": "related-concepts", "source": "_page_requests/concept-sample/related-concepts.fragment"}
+  ]
+}
