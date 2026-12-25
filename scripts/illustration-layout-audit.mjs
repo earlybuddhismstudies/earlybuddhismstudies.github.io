@@ -17,6 +17,7 @@ export async function auditIllustrationLayout(options = {}) {
   await document.fonts.ready;
   const figures = [...scope.querySelectorAll('figure.ebs-illustrated-passage')];
   const flows = [...scope.querySelectorAll('.ana-prose-illustrated, .ebs-prose-illustrated')];
+  const legacyFlows = [];
   const editorialImages = [...scope.querySelectorAll(
     '#ana-main-article img, .concept-magazine-article img, .reader-article-source article img, .ts-section img'
   )].filter(img => /\/assets\/lotus\//.test(img.getAttribute('src') || '') &&
@@ -37,12 +38,31 @@ export async function auditIllustrationLayout(options = {}) {
           const value = getComputedStyle(node).getPropertyValue('float');
           return value === 'left' || value === 'right';
         });
-        if (floating || beside) result.errors.push('Unmanaged side-by-side article illustration: ' +
-          img.getAttribute('src') + '. Use a supported illustrated-passage or contained prose-float pattern.');
+        if (floating || beside) {
+          // Existing semantic prose floats can be checked without converting
+          // their pages. Recognize only a simple figure in its own flow-root,
+          // followed by consecutive narrative paragraphs. A cleared credit or
+          // later topic must not conceal a vacant region beside the figure.
+          const paragraphs = [];
+          for (let next = figure.nextElementSibling; next?.tagName === 'P'; next = next.nextElementSibling) {
+            if (!['', 'none'].includes(getComputedStyle(next).getPropertyValue('clear'))) break;
+            if (next.textContent.trim()) paragraphs.push(next);
+          }
+          const simpleFigure = figure.tagName === 'FIGURE' && img.parentElement === figure &&
+            figure.querySelectorAll('img').length === 1 &&
+            [...figure.children].every(child => child === img || child.tagName === 'FIGCAPTION');
+          const contained = getComputedStyle(parent).display === 'flow-root' &&
+            ['left', 'right'].includes(getComputedStyle(figure).getPropertyValue('float'));
+          if (simpleFigure && contained && paragraphs.length) {
+            legacyFlows.push({ flow: parent, figure, paragraphs, mode: 'contained figure float' });
+          } else result.errors.push('Unmanaged side-by-side article illustration: ' +
+            img.getAttribute('src') + '. Use a supported illustrated-passage or contained prose-float pattern.');
+        }
       }
     }
   }
-  const images = [...new Set([...figures, ...flows].flatMap(node => [...node.querySelectorAll('img')]))];
+  const images = [...new Set([...figures, ...flows, ...legacyFlows.map(item => item.figure)]
+    .flatMap(node => [...node.querySelectorAll('img')]))];
   for (const img of images) img.loading = 'eager';
   await Promise.all(images.map(img => img.decode().catch(() => {
     result.errors.push('Illustration failed to decode: ' + img.getAttribute('src'));
@@ -131,9 +151,9 @@ export async function auditIllustrationLayout(options = {}) {
     if (floated) balance(figure, img, paragraphs, 'image/prose row');
     else result.figures.push({ id: label(figure), mode: 'stacked', readingWidth: Math.round(bodyRect.width) });
   }
-  for (const flow of flows) {
-    const figure = flow.querySelector(':scope > figure');
-    const paragraphs = [...flow.querySelectorAll(':scope > p')];
+  const proseFloats = flows.map(flow => ({ flow, figure: flow.querySelector(':scope > figure'),
+    paragraphs: [...flow.querySelectorAll(':scope > p')], mode: 'whole-figure float' })).concat(legacyFlows);
+  for (const { flow, figure, paragraphs, mode } of proseFloats) {
     if (!figure?.querySelector('img') || !paragraphs.length) {
       error(flow, 'A prose float needs its own figure and adjacent paragraphs');
       continue;
@@ -144,7 +164,7 @@ export async function auditIllustrationLayout(options = {}) {
       error(flow, 'Floated illustration or caption overflows its reading width');
     }
     if (['left', 'right'].includes(getComputedStyle(figure).getPropertyValue('float'))) {
-      balance(flow, figure, paragraphs, 'whole-figure float');
+      balance(flow, figure, paragraphs, mode);
       if (rect(flow).bottom < rect(figure).bottom - 2) error(flow, 'Float escapes into the following topic');
     } else result.figures.push({ id: label(flow), mode: 'stacked', readingWidth: Math.round(rect(flow).width) });
   }
