@@ -29,7 +29,9 @@ assert "/"+HUB in home.hrefs
 assert {"/"+GUIDE, "/going-forth/"} <= hub.hrefs
 assert "/"+HUB in guide.hrefs
 assert set(LEGACY_IDS) <= guide.ids, "Original guide anchor lost"
-assert all(x.startswith("path-hub-") for x in hub.ids)
+assert all(x.startswith("path-hub-") or x in LEGACY_IDS for x in hub.ids)
+assert set(LEGACY_IDS) <= hub.ids, "Missing no-script legacy destination"
+assert all("/"+GUIDE+"#"+x in hub.hrefs for x in LEGACY_IDS), "Missing no-script guide link"
 assert "location.replace('/"+GUIDE+"'+location.search+location.hash)" in hub.source
 assert "<h1>The Path to Liberation</h1>" in guide.source
 assert "<h1>The Early Buddhist Path</h1>" in hub.source
