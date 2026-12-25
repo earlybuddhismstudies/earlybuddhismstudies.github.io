@@ -7,11 +7,14 @@ import { createServer } from 'node:http';
 import { mkdtemp, readFile, readdir, lstat, mkdir, writeFile, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { resolve, relative, join, extname, sep } from 'node:path';
+import { illustrationAuditExpression } from './illustration-layout-audit.mjs';
 
-const [repoArg, previewArg, executable = 'google-chrome', outputArg] = process.argv.slice(2);
+const [repoArg, previewArg, executable = 'google-chrome', outputArg, fixtureMode] = process.argv.slice(2);
 assert.ok(repoArg && previewArg && outputArg,
   'Usage: node test_page_factory_browser.mjs REPO_ROOT PREVIEWS_DIR CHROME OUTPUT_DIR');
 const root = resolve(repoArg), previews = resolve(previewArg), output = resolve(outputArg);
+assert.ok(!fixtureMode || fixtureMode === '--illustration-fixture', 'Unknown factory browser option');
+const illustrationFixture = fixtureMode ? await readFile(join(root, '.github/fixtures/illustration-layout-smoke.html'), 'utf8') : null;
 const inside = (parent, child) => child === parent || child.startsWith(parent + sep);
 assert.ok(!inside(root, previews) && !inside(root, output), 'Reports and previews must stay outside the repository');
 await mkdir(output, { recursive: true });
@@ -133,7 +136,10 @@ try {
   for (const file of files) {
     const path = '/' + relative(previews, file).split(sep).join('/');
     const source = await readFile(file, 'utf8');
-    for (const width of [390, 1280]) {
+    // Wide readings are where a short explanation beside a tall figure can
+    // leave the largest blank area. Only illustrated inputs need this extra visit.
+    const widths = illustrationFixture || /ebs-illustrated-passage|prose-illustrated|<img\b/.test(source) ? [390, 1280, 1920] : [390, 1280];
+    for (const width of widths) {
       activeCase = { path, width };
       const height = width < 600 ? 844 : 900;
       await call('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 1, mobile: false });
@@ -167,10 +173,22 @@ try {
           returnCount:document.querySelectorAll('#ebs-back-to-top').length,
           draft:document.querySelector('meta[name="robots"]')?.content.includes('noindex') || false};
       })()`);
+      if (illustrationFixture) {
+        // Only the explicitly unpublished demo run receives this test fixture.
+        // Actual request previews are inspected exactly as generated.
+        const inserted = await evaluate('(()=>{ const source=new DOMParser().parseFromString(' +
+          JSON.stringify(illustrationFixture) + ',"text/html"); const sample=source.querySelector("#fixture-compact > figure");' +
+          'const section=document.querySelector(".concept-magazine-article > section, .ts-section");' +
+          'if(!section||!sample)return false; section.append(sample); return true; })()');
+        assert.ok(inserted, path + ' technical demo contains its illustrated fixture');
+      }
+      const illustrations = await evaluate(illustrationAuditExpression());
+      if (illustrationFixture) assert.equal(illustrations.compact, 1, path + ' fixture is actually audited');
+      assert.deepEqual(illustrations.errors, [], path + ' illustrated explanation: ' + JSON.stringify(illustrations));
       const filename = path.slice(1).replace(/[^a-zA-Z0-9._-]+/g, '-') + '-' + width + '.png';
       const screenshot = await call('Page.captureScreenshot', { format: 'png', captureBeyondViewport: false });
       await writeFile(join(output, filename), Buffer.from(screenshot.data, 'base64'));
-      const row = { path, width, ...metrics, screenshot: filename };
+      const row = { path, width, ...metrics, illustrations, screenshot: filename };
       results.push(row);
       assert.equal(metrics.titles, 1, path + ' has one title');
       assert.ok(metrics.title && metrics.titleFits && !metrics.overflow,
@@ -190,7 +208,7 @@ try {
   catch (captureError) { console.error('Failure screenshot unavailable: ' + captureError.message); }
 } finally {
   await writeFile(join(output, 'browser-report.json'), JSON.stringify({
-    schema_version: 1, scope: 'Generated preview layouts at 390 and 1280 CSS pixels; no editorial or artwork certification.',
+    schema_version: 1, scope: 'Generated preview layouts at 390 and 1280 CSS pixels, plus 1920 for illustrated inputs; includes prose/illustration balance, not editorial or artwork certification.',
     passed: !failed, error: failed?.message || null, results,
   }, null, 2) + '\n');
   socket?.close(); chrome.kill('SIGTERM');

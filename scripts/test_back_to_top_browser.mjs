@@ -1,13 +1,26 @@
 /* Real-time Chromium smoke test using only Node's built-in CDP transport.
    Runs against the local CI copy of the site; no accounts or external services required. */
 import { spawn } from 'node:child_process';
-import { mkdtemp, readFile, rm } from 'node:fs/promises';
+import { mkdtemp, readFile, rm, mkdir, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import assert from 'node:assert/strict';
+import { illustrationAuditExpression, illustratedArticlePaths } from './illustration-layout-audit.mjs';
 
 const base = process.argv[2] || 'http://127.0.0.1:8765';
 const executable = process.argv[3] || 'google-chrome';
+const options = process.argv.slice(4);
+const option = key => options.find(value => value.startsWith(key + '='))?.slice(key.length + 1);
+const illustrationsOnly = options.includes('--illustrations-only');
+const illustrationOutput = option('--illustration-output');
+const illustrationWidths = (option('--illustration-widths') || '390,1280,1920').split(',').map(Number);
+assert.ok(illustrationWidths.every(width => Number.isInteger(width) && width >= 320 && width <= 2560));
+const illustrationReports = [], illustrationVisits = new Set();
+const extraPages = option('--illustration-path') ? [option('--illustration-path')] : await illustratedArticlePaths();
+if (illustrationsOnly && !extraPages.length) {
+  console.log('No changed illustrated articles require a browser check.');
+  process.exit(0);
+}
 const profile = await mkdtemp(join(tmpdir(),'ebs-scroll-'));
 const chrome = spawn(executable,['--headless','--no-sandbox','--disable-gpu','--disable-dev-shm-usage','--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'],{stdio:'ignore'});
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
@@ -16,7 +29,7 @@ async function waitFor(fn,label,ms=12000){
   while(Date.now()<end){try{if(await fn())return}catch(error){last=error}await sleep(100)}
   throw Error('Timed out: '+label+(last?' ('+last.message+')':''));
 }
-let socket;
+let socket, browserFailure, captureCurrent;
 try{
   let port;
   await waitFor(async()=>{port=(await readFile(join(profile,'DevToolsActivePort'),'utf8')).split('\n')[0];return !!port},'Chromium startup');
@@ -38,6 +51,12 @@ try{
     if(r.exceptionDetails)throw Error(r.exceptionDetails.text);
     return r.result.value;
   };
+  captureCurrent = async filename => {
+    if (!illustrationOutput) return;
+    await mkdir(illustrationOutput, { recursive: true });
+    const screenshot = await call('Page.captureScreenshot', { format: 'png', captureBeyondViewport: false });
+    await writeFile(join(illustrationOutput, filename), Buffer.from(screenshot.data, 'base64'));
+  };
   const state=()=>evaluate(`(()=>{
     const b=document.getElementById('ebs-back-to-top'), f=document.getElementById('ebs-feedback-launch');
     const r=b?.getBoundingClientRect(), q=f?.getBoundingClientRect();
@@ -50,6 +69,35 @@ try{
       magazine:document.body.classList.contains('concept-magazine-page'),
       activeChapter:document.querySelector('.concept-magazine-nav-item > a[aria-current="location"], .ana-chapter-item > a[aria-current="location"]')?.getAttribute('href')};
   })()`);
+  async function checkIllustrations(label, strict = true) {
+    const report = await evaluate(illustrationAuditExpression({ strict }));
+    illustrationReports.push({ path: await evaluate('location.pathname'), focus: await evaluate('document.body.classList.contains("ps-focus")'), ...report });
+    if (report.errors.length && illustrationOutput) {
+      await evaluate('document.getElementById(' + JSON.stringify(report.errors[0].split(':')[0]) + ')?.scrollIntoView({block:"center",behavior:"instant"})');
+      await captureCurrent('failure-' + label.replace(/[^a-zA-Z0-9._-]+/g, '-') + '.png');
+    }
+    assert.deepEqual(report.errors, [], label + ' illustration geometry: ' + JSON.stringify(report));
+    if (report.checked) console.log(label + ' PASS: illustration balance and full-width captions ' + JSON.stringify(report.figures));
+    return report;
+  }
+  // A deliberately bad whole-figure float must fail even though it fits the
+  // viewport. This prevents a future no-op or overflow-only audit from passing.
+  for (const width of [390, 1440]) {
+    await call('Emulation.setDeviceMetricsOverride', { width, height: 900, deviceScaleFactor: 1, mobile: false });
+    await call('Page.navigate', { url: base + '/.github/fixtures/illustration-layout-smoke.html' });
+    await waitFor(() => evaluate('document.readyState==="complete" && !!document.getElementById("fixture-compact")'), 'illustration regression fixture');
+    const good = await evaluate(illustrationAuditExpression({ selector: '#fixture-compact' }));
+    illustrationReports.push({ fixture: 'compact', ...good });
+    assert.equal(good.compact, 1, 'Illustrated fixture actually exercises the shared component');
+    assert.deepEqual(good.errors, [], 'Compact illustration fixture at ' + width + 'px: ' + JSON.stringify(good));
+    if (width === 1440) {
+      const bad = await evaluate(illustrationAuditExpression({ selector: '#fixture-old' }));
+      illustrationReports.push({ fixture: 'old-short-float', expectedRejection: true, ...bad });
+      assert.ok(bad.errors.some(message => message.includes('Unbalanced whole-figure float')),
+        'Geometry gate must reject the old short-prose/tall-caption float: ' + JSON.stringify(bad));
+      console.log('Illustration regression PASS: compact mobile/desktop accepted; short whole-figure float rejected');
+    }
+  }
   async function checkMagazine(name,path,width,mobile,initialAnchor=false){
     await waitFor(()=>evaluate(`document.documentElement.dataset.ebsConceptMagazineReady==='1'&&
       document.body.classList.contains('concept-magazine-page')`),name+' shared magazine ready');
@@ -170,7 +218,7 @@ try{
       (preserved.pairedQuotations?', '+preserved.pairedQuotations+' paired source quotations':'')+
       ', chapter navigation, central illustration and Focus mode');
   }
-  const cases=[
+  const cases=illustrationsOnly ? [] : [
     // Run before other pages so the initial deep link also starts with a fresh font cache.
     ['Magazine initial source link','/study/uposatha/index.html#unique-formulations',1440,900,false,true,true],
     ['Home','/',390,844,true],
@@ -243,8 +291,8 @@ try{
           document.querySelectorAll('.ana-appendix[open]').length===0`),name+' pilot content');
         // The illustration pilot adds only source-linked, responsive reading aids.
         const visual=await evaluate(`(async()=>{
-          const figs=[...document.querySelectorAll('.ana-visual-figure')];
-          const imgs=[...document.querySelectorAll('.ana-visual-illustration img')];
+          const figs=[...document.querySelectorAll('.ana-visual-figure, figure.ebs-illustrated-passage')];
+          const imgs=[...document.querySelectorAll('.ana-visual-illustration img, .ebs-illustrated-passage__image')];
           imgs.forEach(img=>img.loading='eager');
           await Promise.all(imgs.map(img=>img.decode()));
           const defs=[...document.querySelectorAll('.ana-visual-table a[href^="#ana-definition-family-"]')];
@@ -315,6 +363,8 @@ try{
         console.log(name+' '+width+'px PASS: visible definitions, nested navigation, no page overflow, and source deep link');
       }
       if(magazine)await checkMagazine(name,path,width,mobile,initialAnchor);
+      await checkIllustrations(name + ' ' + width + 'px', false);
+      illustrationVisits.add(new URL(path,base).pathname + '|' + width);
       await evaluate("window.scrollTo({top:0,behavior:'instant'})");
       await waitFor(async()=>{s=await state();return s.y<1&&s.hidden},name+' initially hidden');
       assert.equal(s.count,1,name+' duplicate');
@@ -353,9 +403,63 @@ try{
       console.error(name+' '+width+'px FAIL: '+error.message+' | '+JSON.stringify(s));
     }
   }
-  assert.ok(scrollTests>=5,'Not enough long-page scroll tests');
+  // New and remodeled illustrated articles are selected independently of the
+  // fixed navigation matrix and independently of template metadata changes.
+  for (const path of extraPages) for (const width of illustrationWidths) {
+    if (!illustrationOutput && illustrationVisits.has(path + '|' + width)) continue;
+    try {
+      await call('Emulation.setDeviceMetricsOverride', { width, height: 900, deviceScaleFactor: 1, mobile: width < 600 });
+      await call('Page.navigate', { url: base + path });
+      await waitFor(() => evaluate('location.pathname===' + JSON.stringify(path) +
+        ' && document.readyState==="complete" && getComputedStyle(document.body).visibility==="visible" && !!document.getElementById("ebs-back-to-top")'), path + ' illustration layout');
+      if (path.startsWith('/study/')) {
+        await waitFor(() => evaluate('document.documentElement.dataset.ebsConceptMagazineReady==="1"'), path + ' magazine ready');
+      }
+      const modes = options.includes('--illustration-focus') && width >= 1280 ? [false, true] : [false];
+      for (const focus of modes) {
+        if (focus) {
+          await evaluate('document.querySelector("header button[aria-label=\\"Focus mode\\"]").click()');
+          await waitFor(() => evaluate('document.body.classList.contains("ps-focus")'), path + ' illustration Focus mode');
+        }
+        await checkIllustrations(path + ' ' + width + 'px' + (focus ? ' Focus' : ''));
+        if (illustrationOutput) {
+          await mkdir(illustrationOutput, { recursive: true });
+          const count = await evaluate('document.querySelectorAll("figure.ebs-illustrated-passage").length');
+          for (let index = 0; index < count; index++) {
+            await evaluate('(async()=>{const f=document.querySelectorAll("figure.ebs-illustrated-passage")[' + index +
+              ']; const n=f.closest(".ana-subtopic")||f; window.scrollTo({top:scrollY+n.getBoundingClientRect().top-85,behavior:"instant"}); await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));})()');
+            const screenshot = await call('Page.captureScreenshot', { format: 'png', captureBeyondViewport: false });
+            const filename = path.replace(/[^a-zA-Z0-9._-]+/g, '-') + '-' + width +
+              (focus ? '-focus' : '') + '-figure-' + (index + 1) + '.png';
+            await writeFile(join(illustrationOutput, filename), Buffer.from(screenshot.data, 'base64'));
+          }
+        }
+        if (focus) {
+          await evaluate('document.querySelector("header button[aria-label=\\"Focus mode\\"]").click()');
+          await waitFor(() => evaluate('!document.body.classList.contains("ps-focus")'), path + ' illustration Focus restored');
+        }
+      }
+    } catch (error) {
+      failures++;
+      console.error(path + ' ' + width + 'px FAIL: ' + error.message);
+    }
+  }
+  if (!illustrationsOnly) assert.ok(scrollTests>=5,'Not enough long-page scroll tests');
   if(failures)process.exitCode=1;
+}catch(error){
+  browserFailure = error;
+  process.exitCode = 1;
+  console.error(error.stack || String(error));
+  try { await captureCurrent?.('failure-current.png'); } catch {}
 }finally{
+  if (illustrationOutput) {
+    await mkdir(illustrationOutput, { recursive: true });
+    await writeFile(join(illustrationOutput, 'illustration-report.json'), JSON.stringify({
+      passed: !browserFailure && !process.exitCode, error: browserFailure?.message || null,
+      scope: 'Actual reading-column geometry at requested mobile/desktop widths; visual editorial review remains separate.',
+      results: illustrationReports,
+    }, null, 2) + '\n');
+  }
   socket?.close();chrome.kill();
   await new Promise(resolve=>{if(chrome.exitCode!==null||chrome.signalCode!==null)resolve();else chrome.once('exit',resolve)});
   await rm(profile,{recursive:true,force:true,maxRetries:3});

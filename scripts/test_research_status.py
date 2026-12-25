@@ -1,4 +1,6 @@
+import hashlib
 import json
+import re
 import unittest
 from check_research_status import ROOT, stage, audit
 
@@ -25,16 +27,106 @@ class Evidence(unittest.TestCase):
         del self.item['comparison']
         self.assertEqual(stage(self.item, self.page), 'originals')
 
-    def test_floating_illustrations(self):
+    def illustration(self, anchor):
         rows = json.loads((ROOT/'scripts/concept-reviews.json').read_text())
+        item = next(r for r in rows if r.get('comparison',{}).get('id')==anchor)
+        match = re.search(r'(?P<heading><h3 id="'+re.escape(anchor)+r'">[^<]+</h3>)\s*'
+                          r'(?P<figure><figure class="ebs-illustrated-passage">.*?</figure>)',
+                          self.page, re.S)
+        self.assertIsNotNone(match, 'Missing compact illustration fixture '+anchor)
+        parts = dict(match.groupdict(), block=match[0])
+        for key, pattern in (('paragraph', r'<p>.*?</p>'),
+                             ('image', r'<img\b[^>]*>'),
+                             ('caption', r'<figcaption>.*?</figcaption>')):
+            found = re.findall(pattern, parts['figure'], re.S)
+            self.assertEqual(len(found), 1, 'Expected one '+key+' in '+anchor)
+            parts[key] = found[0]
+        return item, parts
+
+    def test_compact_illustrations_preserve_reviewed_bytes(self):
         for anchor in ('four-approaches','rain-on-dust'):
-            item = next(r for r in rows if r.get('comparison',{}).get('id')==anchor)
-            captured = {}
-            self.assertEqual(stage(item,self.page,captured),'finding')
-            self.assertNotIn('<figure',captured['comparison'])
-            start = self.page.index('<p>',self.page.index('<h3 id="'+anchor+'">'))
-            with self.assertRaises(ValueError):
-                stage(item,self.page[:start]+'<p>New wording</p>'+self.page[start:])
+            with self.subTest(anchor=anchor):
+                item, parts = self.illustration(anchor)
+                captured = {}
+                self.assertEqual(stage(item,self.page,captured),'finding')
+                original = parts['heading'] + parts['paragraph']
+                self.assertEqual(captured['comparison'], original)
+                self.assertEqual(hashlib.sha256(original.encode()).hexdigest(),
+                                 item['comparison']['sha256'])
+                self.assertNotIn('<figure', captured['comparison'])
+                self.assertNotIn(parts['caption'], captured['comparison'])
+                for source in [item['originals']['pali'], *item['originals']['chinese']]:
+                    self.assertIn('href="'+source+'"', captured['comparison'])
+
+    def test_floating_illustrations(self):
+        for anchor in ('four-approaches','rain-on-dust'):
+            with self.subTest(anchor=anchor):
+                item, parts = self.illustration(anchor)
+                image = parts['image'].replace(' class="ebs-illustrated-passage__image"', '', 1)
+                legacy = (parts['heading']+'\n'
+                          '<figure class="ana-visual-figure ana-visual-illustration">\n'+
+                          image+'\n'+parts['caption']+'\n</figure>\n'+parts['paragraph'])
+                page = self.page.replace(parts['block'], legacy, 1)
+                captured = {}
+                self.assertEqual(stage(item,page,captured),'finding')
+                self.assertEqual(captured['comparison'], parts['heading']+parts['paragraph'])
+                changed = page.replace(parts['paragraph'], '<p>New wording</p>'+parts['paragraph'], 1)
+                with self.assertRaisesRegex(ValueError, 'Recheck changed passage '+anchor):
+                    stage(item,changed)
+
+    def test_compact_stacked_variant(self):
+        item, parts = self.illustration('rain-on-dust')
+        stacked = parts['block'].replace('class="ebs-illustrated-passage"',
+                                        'class="ebs-illustrated-passage ebs-illustrated-passage--stacked"', 1)
+        self.assertEqual(stage(item,self.page.replace(parts['block'], stacked, 1)), 'finding')
+
+    def test_compact_changes_require_review(self):
+        for anchor in ('four-approaches','rain-on-dust'):
+            item, parts = self.illustration(anchor)
+            changes = {
+                'wording': parts['paragraph'].replace('<p>', '<p>New wording. ', 1),
+                'paragraph_source': parts['paragraph'].replace(item['originals']['pali'],
+                                                               'https://example.invalid/changed', 1),
+            }
+            for name, paragraph in changes.items():
+                with self.subTest(anchor=anchor, change=name):
+                    # The original source link still exists in the caption; it
+                    # cannot substitute for the changed reviewed paragraph.
+                    changed = parts['block'].replace(parts['paragraph'], paragraph, 1)
+                    self.assertIn(parts['caption'], changed)
+                    with self.assertRaisesRegex(ValueError, 'Recheck changed passage '+anchor):
+                        stage(item,self.page.replace(parts['block'], changed, 1))
+
+    def test_compact_malformed_structure_is_not_skipped(self):
+        item, parts = self.illustration('rain-on-dust')
+        cases = {
+            'extra_paragraph': parts['block'].replace(parts['paragraph'],
+                                                     parts['paragraph']+'<p>Unreviewed addition.</p>', 1),
+            'extra_heading': parts['block'].replace(parts['paragraph'],
+                                                   '<h3>Another topic</h3>'+parts['paragraph'], 1),
+            'missing_image': parts['block'].replace(parts['image'], '', 1),
+            'wrong_body': parts['block'].replace('ebs-illustrated-passage__body', 'unrelated-body', 1),
+            'missing_body_close': parts['block'].replace('</div>', '', 1),
+            'missing_caption_close': parts['block'].replace('</figcaption>', '', 1),
+            'paragraph_only_in_caption': parts['block'].replace(parts['paragraph'], '', 1).replace(
+                parts['caption'], '<figcaption>'+parts['paragraph']+'</figcaption>', 1),
+        }
+        for name, changed in cases.items():
+            with self.subTest(structure=name):
+                with self.assertRaisesRegex(ValueError, 'Recheck changed passage rain-on-dust'):
+                    stage(item,self.page.replace(parts['block'], changed, 1))
+
+    def test_compact_recognition_does_not_consume_next_topic(self):
+        first, parts = self.illustration('rain-on-dust')
+        following, following_parts = self.illustration('four-approaches')
+        page = self.page.replace(parts['block'],
+                                 parts['block']+'\n<h3 id="intervening-topic">Intervening topic</h3>'
+                                 '<p>Independent prose must remain outside the reviewed passage.</p>', 1)
+        for item, expected in ((first, parts), (following, following_parts)):
+            with self.subTest(anchor=item['comparison']['id']):
+                captured = {}
+                self.assertEqual(stage(item,page,captured), 'finding')
+                self.assertEqual(captured['comparison'], expected['heading']+expected['paragraph'])
 
     def test_stale(self):
         with self.assertRaises(ValueError):

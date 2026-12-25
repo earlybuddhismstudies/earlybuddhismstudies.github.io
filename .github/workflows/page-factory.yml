@@ -13,6 +13,8 @@ on:
       - 'scripts/test_page_factory.py'
       - 'scripts/test_page_factory_publish.py'
       - 'scripts/test_page_factory_browser.mjs'
+      - 'scripts/illustration-layout-audit.mjs'
+      - '.github/fixtures/illustration-layout-smoke.html'
       - 'scripts/page-factory/**'
       - 'scripts/build-search-references.py'
       - 'scripts/test_search_references.py'
@@ -32,6 +34,9 @@ on:
       - 'assets/text-studies.css'
       - 'assets/sutta-study.css'
       - 'assets/study-sections.css'
+      - 'assets/illustrated-passage.css'
+      - 'assets/editorial-theme.css'
+      - 'assets/open-editorial.css'
       - 'concepts.html'
       - 'texts/sutta-studies.html'
       - 'thematic-studies.html'
@@ -87,6 +92,8 @@ jobs:
               'assets/site-navigation.js', 'assets/pali-shell', 'assets/text-studies.css',
               'assets/sutta-study.css', 'assets/study-sections.css', 'assets/open-editorial.css',
               'assets/editorial-theme.css', 'assets/style.css', 'assets/branches-v1.css',
+              'assets/illustrated-passage.css', 'scripts/illustration-layout-audit.mjs',
+              '.github/fixtures/illustration-layout-smoke.html',
           )
           if not demo:
               if re.fullmatch(r'[0-9a-f]{40}', before) and before != '0' * 40:
@@ -135,7 +142,7 @@ jobs:
           chrome=$(command -v google-chrome || command -v chromium)
           node scripts/test_page_factory_browser.mjs "$GITHUB_WORKSPACE" \
             "$RUNNER_TEMP/page-factory/demo/previews" "$chrome" \
-            "$RUNNER_TEMP/page-factory/demo-browser"
+            "$RUNNER_TEMP/page-factory/demo-browser" --illustration-fixture
       - name: Check the actual new pages on desktop and mobile
         if: steps.result.outputs.changed == 'true'
         run: |

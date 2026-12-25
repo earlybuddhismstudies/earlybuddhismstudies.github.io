@@ -13,6 +13,9 @@ on:
       - 'assets/concept-article*'
       - 'assets/concept-magazine*'
       - 'assets/anapanasati-*'
+      - 'assets/illustrated-passage.css'
+      - 'assets/editorial-theme.css'
+      - 'assets/open-editorial.css'
       - 'assets/site-navigation.js'
       - 'assets/white-lotus.js'
       - 'assets/pali-shell.js'
@@ -25,6 +28,8 @@ on:
       - 'scripts/test_template_sync.py'
       - 'scripts/test_template_pages_build.py'
       - 'scripts/test_back_to_top_browser.mjs'
+      - 'scripts/illustration-layout-audit.mjs'
+      - '.github/fixtures/illustration-layout-smoke.html'
       - 'scripts/request_template_pages_build.py'
       - 'scripts/*page_factory_publish.py'
       - 'scripts/*concept_quality.py'
@@ -55,6 +60,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+          fetch-depth: 2
       - name: Test bounded template changes
         run: |
           test -s scripts/test_template_sync.py
@@ -111,7 +117,9 @@ jobs:
               out.write('patch_sha256=' + hashlib.sha256(patch).hexdigest() + '\n')
           PY
       - name: Browser smoke test of affected shared layouts
-        if: steps.result.outputs.changed == 'true'
+        env:
+          TEMPLATE_CHANGED: ${{ steps.result.outputs.changed }}
+          EBS_ILLUSTRATION_BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
         shell: bash
         run: |
           set -o pipefail
@@ -120,7 +128,14 @@ jobs:
           trap 'kill "$server" 2>/dev/null || true' EXIT
           curl --retry 5 --retry-connrefused --retry-delay 1 -fsS http://127.0.0.1:8765/ >/dev/null
           chrome=$(command -v google-chrome || command -v chromium)
-          node scripts/test_back_to_top_browser.mjs http://127.0.0.1:8765 "$chrome" 2>&1 | tee "$RUNNER_TEMP/template-sync/browser.log"
+          # A content/CSS remodel may leave template metadata unchanged. Its
+          # focused illustration gate still runs, without repeating the full
+          # navigation suite. No changed illustrated pages means a cheap no-op.
+          if [ "$TEMPLATE_CHANGED" = "true" ]; then
+            node scripts/test_back_to_top_browser.mjs http://127.0.0.1:8765 "$chrome" 2>&1 | tee "$RUNNER_TEMP/template-sync/browser.log"
+          else
+            node scripts/test_back_to_top_browser.mjs http://127.0.0.1:8765 "$chrome" --illustrations-only 2>&1 | tee "$RUNNER_TEMP/template-sync/browser.log"
+          fi
       - name: Present the concise template report
         if: always()
         run: |

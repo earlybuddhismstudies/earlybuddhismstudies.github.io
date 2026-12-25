@@ -9,6 +9,10 @@ on:
       - 'assets/research-feedback.css'
       - 'assets/community-dashboard.css'
       - 'assets/concept-magazine.css'
+      - 'assets/anapanasati-*.css'
+      - 'assets/illustrated-passage.css'
+      - 'assets/editorial-theme.css'
+      - 'assets/open-editorial.css'
       - 'scripts/*feedback_coverage.py'
       - '.github/workflows/community-feedback.yml'
 permissions:
@@ -19,6 +23,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - run: node --test scripts/test_research_feedback.mjs scripts/test_community_contributions.mjs
       - run: python3 -m unittest discover -s scripts -p test_feedback_coverage.py
       - run: python3 scripts/check_feedback_coverage.py
@@ -34,14 +40,18 @@ jobs:
           "$chrome" --headless --no-sandbox --disable-gpu --disable-dev-shm-usage --virtual-time-budget=5000 --dump-dom http://127.0.0.1:8765/.github/fixtures/community-dashboard-smoke.html > /tmp/ebs-dashboard-smoke.html
           grep -F '<body data-result="pass"' /tmp/ebs-dashboard-smoke.html || { cat /tmp/ebs-dashboard-smoke.html; exit 1; }
 
-      - name: Browser smoke test of responsive return-to-top button
+      - name: Check responsive reading controls and illustrated passages
+        env:
+          EBS_ILLUSTRATION_BASE: ${{ github.event.before }}
         run: |
           python3 -m http.server 8765 > /tmp/ebs-scroll-server.log 2>&1 &
           server=$!
           trap 'kill "$server" 2>/dev/null || true' EXIT
           curl --retry 5 --retry-connrefused --retry-delay 1 -fsS http://127.0.0.1:8765/ >/dev/null
           chrome=$(command -v google-chrome || command -v chromium)
-          node scripts/test_back_to_top_browser.mjs http://127.0.0.1:8765 "$chrome"
+          node scripts/test_back_to_top_browser.mjs http://127.0.0.1:8765 "$chrome" \
+            --illustration-widths=390,768,1280,1920 --illustration-focus \
+            --illustration-output="$RUNNER_TEMP/illustration-layout"
 
       - uses: actions/upload-artifact@v4
         if: always()
@@ -50,4 +60,5 @@ jobs:
           path: |
             community-feedback-coverage.json
             back-to-top-coverage.json
+            ${{ runner.temp }}/illustration-layout/
           if-no-files-found: warn

@@ -41,6 +41,20 @@ def block(page, section, spec, pattern, editorial_pilot=False):
                     r'(</h3>)\s*<figure class="ana-visual-figure ana-visual-illustration">'
                     r'\s*<img\b[^>]*>\s*<figcaption>(?:[^<]|</?a\b[^>]*>)*</figcaption>'
                     r'\s*</figure>\s*(?=<p>)', r'\1', body)
+                # The compact component places that same reviewed paragraph
+                # beside an image, with its caption below both. Accept only the
+                # exact one-paragraph structure; no headings, extra paragraphs
+                # or other block content may disappear into the illustration.
+                # Retain the heading, paragraph and inline links byte for byte.
+                body = re.sub(
+                    r'(?P<heading><h3 id="[^"]+">[^<]+</h3>)\s*'
+                    r'<figure class="ebs-illustrated-passage(?: ebs-illustrated-passage--stacked)?">\s*'
+                    r'<div class="ebs-illustrated-passage__body">\s*'
+                    r'<img class="ebs-illustrated-passage__image"(?:\s+[^<>]+)?>\s*'
+                    r'(?P<paragraph><p>(?:[^<]|</?a\b[^<>]*>)*</p>)\s*'
+                    r'</div>\s*<figcaption>(?:[^<]|</?a\b[^<>]*>)*</figcaption>\s*'
+                    r'</figure>',
+                    lambda m: m['heading'] + m['paragraph'], body)
             match = re.search(pattern.replace('KEY', re.escape(key)), body, re.S)
             if match:
                 break

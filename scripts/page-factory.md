@@ -71,6 +71,15 @@ related semantic structures. Table headings need scopes; additional images need
 local source paths and alternative text. Links into unpublished source folders
 are rejected. Passing the markup checks does not verify its assertions.
 
+For short illustrated explanations, use the shared `ebs-illustrated-passage`
+structure in [illustrated-passages.md](illustrated-passages.md). Keep a modest
+right-hand drawing beside the prose and the caption below both; narrow reading
+columns stack them. Use its stacked variant if there is too little prose for
+a balanced row. The browser check measures this balance in generated previews
+as well as checking fit and controls. A long narrow caption must not leave a
+large empty area beside a short paragraph. Preserve the supplied text and
+citations when choosing a composition.
+
 Textual requests use these seven section IDs, in the established reading order:
 
 1. `study-context` — Context.

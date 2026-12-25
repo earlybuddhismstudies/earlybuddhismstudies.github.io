@@ -30,11 +30,15 @@ Keep the opening paragraph aligned to the top of its illustration, so that a tal
 
 ### Illustrations within article prose
 
-The three editorial illustrations in Ānāpānasati use `ana-prose-illustrated` groups (25 December 2026). At reading-column widths above 650px, the complete figure floats right, uses at most 38% of the column and is capped at 20rem; a 1.5rem gap separates it from the prose. Text continues beside and below the picture. The opening lead and its two following paragraphs form one continuous introduction.
+Revised 25 December 2026 after the rain and crossroads illustrations exposed a weakness in the earlier full-figure float: a short paragraph ended long before the picture and its narrow caption, leaving a large empty area beside them.
 
-Each group contains its own float so the next topic begins below it. On narrower reading columns the text and figure stack, with the opening lead or topic paragraph before the image. Keep the image, alternative text, caption and cited source together. Use the actual reading width, including Focus mode, rather than assuming that a desktop viewport always has a wide article column.
+For short illustrated passages, use the shared `ebs-illustrated-passage` figure, loaded through `assets/editorial-theme.css`. Its body contains a modest right-hand picture and the related prose. The caption follows the whole body and uses its available width. Keep the heading outside the figure. The component aligns with the normal prose measure and switches according to its own available width, including Focus mode and split-screen tablets. Narrow compositions put the text before the picture. For exceptionally brief prose use the shared `ebs-illustrated-passage--stacked` variant; do not enlarge or pad the text to make a layout pass.
 
-Apply this treatment only to editorial illustrations with related prose. Tables, source quotations, analytical diagrams and the navigation-rail illustration retain their own layouts. Preserve source wording, IDs and citation targets when rearranging the composition.
+The longer Ānāpānasati introduction retains its `ana-prose-illustrated` group: the opening lead and two following paragraphs provide enough continuous prose to wrap beside and below a complete image-and-caption figure. Each group contains its own float so the next topic begins below it. Do not copy this full-figure float into a short subsection without checking the actual resulting text/image balance.
+
+Reuse this treatment for related article illustrations, with semantic captions, meaningful alternative text and source citations. Tables, source quotations, analytical diagrams and the navigation-rail illustration retain their own layouts. Preserve source wording, IDs and citation targets when rearranging the composition.
+
+The shared browser audit in `scripts/illustration-layout-audit.mjs` measures the last visible prose line and the adjacent picture or complete floated figure, checks caption placement, and rejects substantial unfilled space below the prose. The existing browser workflows apply it to generated previews and changed illustrated pages, including CSS/layout changes; they must not depend on a template-metadata patch to exercise the check. The technical sample includes both a valid compact passage and the old unbalanced float as a negative control. Review the report and representative screenshots at narrow and wide reading widths. These checks detect this class of regression; they do not certify every visual decision or research claim. See `scripts/illustrated-passages.md` for the reusable markup and maintenance commands.
 
 ## Reference sections
 

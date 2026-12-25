@@ -1,3 +1,4 @@
+@import url("/assets/illustrated-passage.css?v=1");
 /* Ānāpānasati magazine trial. Load after the existing four pilot stylesheets.
    All source passages, pictures, tables and navigation remain in their normal
    document order. This stylesheet is opt-in to this one article. */
@@ -111,7 +112,7 @@ body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-chapter-lead {
 }
 
 /* The sourced opening picture retains its full silhouette and its caption.
-   The next two existing paragraphs are independent, balanced editorial columns. */
+   Its three introductory paragraphs form one continuous reading passage. */
 body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-opening {
   align-items: start;
   gap: clamp(1.4rem, 2.4vw, 2.25rem);
@@ -220,9 +221,9 @@ body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-magazine-catalogue 
   }
 }
 
-/* Editorial illustrations belong to their prose, with the caption kept intact.
-   Narrow reading columns retain text-before-picture presentation. The source
-   places the figure before the prose so wide columns can wrap around it. */
+/* The long opening has enough prose to wrap around the complete figure.
+   Short illustrated passages use the shared ebs-illustrated-passage component
+   instead, with their caption below both prose and image. */
 body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-prose-illustrated {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -240,16 +241,6 @@ body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-opening.ana-prose-i
 }
 body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-opening.ana-prose-illustrated > .ana-visual-illustration {
   grid-row: 2;
-}
-body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-illustrated-pair.ana-prose-illustrated > h3 {
-  grid-row: 1;
-  margin: 0;
-}
-body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-illustrated-pair.ana-prose-illustrated > p {
-  grid-row: 2;
-}
-body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-illustrated-pair.ana-prose-illustrated > .ana-visual-illustration {
-  grid-row: 3;
 }
 body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-prose-illustrated > p {
   min-width: 0;
@@ -269,9 +260,6 @@ body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-prose-illustrated >
   }
   body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-prose-illustrated > :is(h3, p) {
     margin: 0 0 1rem;
-  }
-  body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-illustrated-pair.ana-prose-illustrated > h3 {
-    margin-bottom: 1rem;
   }
   body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-opening.ana-prose-illustrated > .ana-chapter-lead {
     margin: 0 0 1rem !important;

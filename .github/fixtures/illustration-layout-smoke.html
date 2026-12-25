@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Illustration geometry regression fixture</title>
+<link rel="stylesheet" href="/assets/editorial-theme.css">
+<style>
+body { margin: 0; background: #fffdf8; font: 18px/1.75 Georgia, serif; }
+main { max-width: 760px; margin: 30px auto; padding: 0 20px; }
+section { margin-bottom: 30px; }
+.fixture-flow { display: flow-root; }
+.fixture-flow > figure { width: min(100%, 290px); margin: 0 auto 20px; }
+.fixture-flow img { display: block; width: 100%; height: auto; }
+.fixture-flow figcaption { font: 14px/1.6 system-ui, sans-serif; }
+@media (min-width: 1000px) {
+  .fixture-flow > figure { float: right; width: 38%; margin: 0 0 20px 24px; }
+}
+</style>
+</head>
+<body>
+<main>
+<section id="fixture-compact" class="ts-section">
+<figure class="ebs-illustrated-passage">
+<div class="ebs-illustrated-passage__body">
+<img class="ebs-illustrated-passage__image" src="/assets/lotus/anapanasati/rain.webp" width="1536" height="1024" alt="Rain illustration used only to test layout">
+<p>This technical sample checks a compact illustration beside a short explanation. The image stays within the reading column. Its caption belongs underneath the complete composition, where it can use the available width without creating an empty column beside the paragraph. On a narrow screen, the same material stacks in a readable order.</p>
+</div>
+<figcaption>This deliberately longer caption tests the full reading measure. It describes a layout fixture, not a research claim. Its length must not increase the height of the image column or create a large vacant region below the explanation. The same image and text remain available at mobile and desktop sizes.</figcaption>
+</figure>
+</section>
+<section id="fixture-old">
+<div class="fixture-flow ana-prose-illustrated">
+<figure>
+<img src="/assets/lotus/anapanasati/rain.webp" width="1536" height="1024" alt="Rain illustration used only to test layout">
+<figcaption>This deliberately longer caption reproduces the rejected composition: a complete image and its caption float beside one short paragraph. The narrow caption becomes tall, leaving a large empty area beneath the prose. The geometry gate must reject this case, even though no element extends beyond the viewport and the image has loaded correctly. This is technical test material and makes no research claim.</figcaption>
+</figure>
+<p>A short explanation should not leave a large empty column beside a tall image and caption.</p>
+</div>
+</section>
+</main>
+</body>
+</html>
