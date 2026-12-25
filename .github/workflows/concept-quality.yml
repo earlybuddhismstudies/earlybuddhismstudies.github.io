@@ -6,6 +6,18 @@ on:
         description: Optional full commit SHA for the last reviewed revision
         required: false
         type: string
+      context_study:
+        description: Optional exact study for an additional reading packet, such as concept/sanna
+        required: false
+        type: string
+      context_category:
+        description: Optional task category within that study, such as register or definitions
+        required: false
+        type: string
+      context_uids:
+        description: Optional comma-separated source IDs already linked to that task (at most eight)
+        required: false
+        type: string
   push:
     paths:
       - 'study/**'
@@ -18,6 +30,7 @@ on:
       - 'scripts/*research_queue.py'
       - 'scripts/*research_dependencies.py'
       - 'scripts/*research_work.py'
+      - 'scripts/*research_context.py'
       - 'scripts/*task_packets.py'
       - 'scripts/*evidence_extraction.py'
       - 'scripts/*parallel_library.py'
@@ -404,6 +417,56 @@ jobs:
           name: research-work-sanna
           path: research-work-sanna/
           if-no-files-found: error
+      - name: Assemble complete context for the selected research tasks
+        env:
+          CONTEXT_STUDY: ${{ inputs.context_study }}
+          CONTEXT_CATEGORY: ${{ inputs.context_category }}
+          CONTEXT_UIDS: ${{ inputs.context_uids }}
+        run: |
+          python3 -m unittest discover -s scripts -p test_research_context.py
+          python3 scripts/research_context.py --out "$RUNNER_TEMP/research-context"
+          python3 scripts/research_context.py --study concept/sanna --category register --out "$RUNNER_TEMP/research-context-sanna"
+          python3 - <<'PY'
+          import os, subprocess, sys
+          study = os.environ.get('CONTEXT_STUDY', '').strip()
+          category = os.environ.get('CONTEXT_CATEGORY', '').strip()
+          uids = os.environ.get('CONTEXT_UIDS', '').strip()
+          if study or category or uids:
+              if uids and not study:
+                  raise SystemExit('Explicit source selection requires context_study.')
+              args = [sys.executable, 'scripts/research_context.py', '--out',
+                      os.path.join(os.environ['RUNNER_TEMP'], 'research-context-selected')]
+              if study:
+                  args.extend(['--study', study])
+              if category:
+                  args.extend(['--category', category])
+              if uids:
+                  selected = [uid.strip() for uid in uids.split(',')]
+                  if not all(selected) or len(selected) > 8:
+                      raise SystemExit('Supply one to eight comma-separated source IDs.')
+                  args.extend(['--max-sources', str(len(selected))])
+                  for uid in selected:
+                      args.extend(['--uid', uid])
+              subprocess.run(args, check=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: research-context
+          path: ${{ runner.temp }}/research-context/
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: research-context-sanna
+          path: ${{ runner.temp }}/research-context-sanna/
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always() && (inputs.context_study || inputs.context_category || inputs.context_uids)
+        with:
+          name: research-context-selected
+          path: ${{ runner.temp }}/research-context-selected/
+          if-no-files-found: warn
   agama:
     needs: priorities
     runs-on: ubuntu-latest
