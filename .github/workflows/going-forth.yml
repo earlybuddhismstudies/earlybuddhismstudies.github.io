@@ -6,6 +6,9 @@ on:
       - 'going-forth/**'
       - 'assets/going-forth*'
       - 'scripts/build-going-forth.mjs'
+      - 'texts/dhamma-path*.html'
+      - 'assets/early-buddhist-path.css'
+      - 'scripts/check_path_hub.py'
       - '.github/workflows/going-forth.yml'
   pull_request:
     paths:
@@ -13,6 +16,9 @@ on:
       - 'going-forth/**'
       - 'assets/going-forth*'
       - 'scripts/build-going-forth.mjs'
+      - 'texts/dhamma-path*.html'
+      - 'assets/early-buddhist-path.css'
+      - 'scripts/check_path_hub.py'
       - '.github/workflows/going-forth.yml'
   workflow_dispatch:
 permissions:
@@ -26,4 +32,5 @@ jobs:
         with:
           node-version: '22'
       - run: node scripts/build-going-forth.mjs --check
+      - run: python3 scripts/check_path_hub.py
       - run: python3 scripts/check_feedback_coverage.py

@@ -7,7 +7,7 @@ export const siteSections=[
  ['Project',['/project-guide.html','Project Guide','pages'],['/about.html','About EBS']]
 ];
 export function siteCurrent(p){
- if(p.startsWith('/going-forth/'))return '/texts/dhamma-path.html';
+ if(p.startsWith('/going-forth/')||p==='/texts/dhamma-path-guide.html')return '/texts/dhamma-path.html';
  if(p.startsWith('/history/'))return '/history/';
  if(p==='/pali/pali-and-its-texts.html'||p==='/pali/oral-transmission.html')return '/pali/#background-reading';
  if(p.startsWith('/themes/vinaya/'))return '/thematic-studies.html';
@@ -305,7 +305,7 @@ export function decorate(path,language){
   };
   narrow.addEventListener('change',placeArt);
   placeArt();
- }else if(!conceptLanding)rail.append(artwork(art));
+ }else if(!conceptLanding&&!body.classList.contains('early-path-hub'))rail.append(artwork(art));
  const guide=link('/project-guide.html','Read the project guide →');
  if(home){
   rail.append(homeQuote());

@@ -42,7 +42,7 @@ def keys(url):
 def name(path):
     if re.fullmatch(r'study/[^/]+/index.html',path):
         return 'concept/'+path.split('/')[1]
-    if path.startswith('texts/') and path!='texts/dhamma-path.html':
+    if path.startswith('texts/') and path not in ('texts/dhamma-path.html','texts/dhamma-path-guide.html'):
         return 'textual/'+path[6:-5]
     if path=='buddhas-world.html':
         return 'atlas/buddhas-world'
