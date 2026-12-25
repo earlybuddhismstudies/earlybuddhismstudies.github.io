@@ -22,7 +22,8 @@ function make(tag,cls,txt){
 }
 function link(url,title){const a=make('a','',title);a.href=url;return a}
 function artwork(name){
- const img=make('img','wl-art');img.alt='';img.src='/assets/lotus/'+name+'.webp'+(name.includes('/')?'?v=lotus-pen1':'');
+ const img=make('img','wl-art');img.alt='';img.src='/assets/lotus/'+name+'.webp'+(name==='grove'?'?v=grove-bdbf1eb1':name.includes('/')?'?v=lotus-pen1':'');
+ if(name==='grove')img.style.maskImage='none';
  if(name.includes('/'))img.dataset.lotusInk='native';
  return img
 }
