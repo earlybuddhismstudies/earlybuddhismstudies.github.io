@@ -33,7 +33,15 @@ def block(page, section, spec, pattern, editorial_pilot=False):
     for name in sections:
         part = re.search(r'<section\b[^>]*\bid="' + re.escape(name) + r'"[^>]*>(.*?)</section>', page, re.S)
         if part:
-            match = re.search(pattern.replace('KEY', re.escape(key)), part[1], re.S)
+            body = part[1]
+            if editorial_pilot and section == 'comparative-studies':
+                # A floating illustration can sit between the two reviewed nodes.
+                # Never consume a paragraph or another heading. Hash both nodes unchanged.
+                body = re.sub(
+                    r'(</h3>)\s*<figure class="ana-visual-figure ana-visual-illustration">'
+                    r'\s*<img\b[^>]*>\s*<figcaption>(?:[^<]|</?a\b[^>]*>)*</figcaption>'
+                    r'\s*</figure>\s*(?=<p>)', r'\1', body)
+            match = re.search(pattern.replace('KEY', re.escape(key)), body, re.S)
             if match:
                 break
     require(match and hashlib.sha256(match[0].encode()).hexdigest() == spec['sha256'],

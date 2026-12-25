@@ -25,6 +25,17 @@ class Evidence(unittest.TestCase):
         del self.item['comparison']
         self.assertEqual(stage(self.item, self.page), 'originals')
 
+    def test_floating_illustrations(self):
+        rows = json.loads((ROOT/'scripts/concept-reviews.json').read_text())
+        for anchor in ('four-approaches','rain-on-dust'):
+            item = next(r for r in rows if r.get('comparison',{}).get('id')==anchor)
+            captured = {}
+            self.assertEqual(stage(item,self.page,captured),'finding')
+            self.assertNotIn('<figure',captured['comparison'])
+            start = self.page.index('<p>',self.page.index('<h3 id="'+anchor+'">'))
+            with self.assertRaises(ValueError):
+                stage(item,self.page[:start]+'<p>New wording</p>'+self.page[start:])
+
     def test_stale(self):
         with self.assertRaises(ValueError):
             stage(self.item, self.page.replace(self.item['originals']['pali'], 'changed'))
