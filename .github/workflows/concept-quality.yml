@@ -17,6 +17,7 @@ on:
       - 'scripts/*research_impact.py'
       - 'scripts/*research_queue.py'
       - 'scripts/*task_packets.py'
+      - 'scripts/*evidence_extraction.py'
       - 'scripts/*parallel_library.py'
       - 'scripts/queue-reviews.json'
       - 'scripts/*study_briefs.py'
@@ -338,6 +339,7 @@ jobs:
       - name: Assemble one scoped packet per research task
         run: |
           python3 -m unittest discover -s scripts -p test_task_packets.py
+          python3 -m unittest discover -s scripts -p test_evidence_extraction.py
           python3 scripts/task_packets.py
       - uses: actions/upload-artifact@v4
         with:

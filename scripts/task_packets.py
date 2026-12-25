@@ -8,6 +8,7 @@ import re
 import sqlite3
 
 from check_concept_quotes import quotations
+from evidence_extraction import Locator, enrich
 from parallel_library import pair_path, save
 from research_database import reference
 
@@ -64,7 +65,7 @@ class Packets:
     def __init__(self,db,core,impact,quotes):
         self.head,self.bilara,self.sc = db.execute('SELECT * FROM editions').fetchone()
         self.studies = {s:json.loads(r) for s,r in db.execute('SELECT study,review FROM studies')}
-        self.originals = dict(core.execute("SELECT ref,original FROM segments WHERE scope='core' AND heading=0"))
+        self.originals = dict(core.execute("SELECT ref,original FROM segments WHERE scope='core' AND heading=0 ORDER BY id"))
         self.uses = defaultdict(list)
         self.by_uid = defaultdict(list)
         for study,ref,role,linked in db.execute('SELECT study,ref,role,linked FROM uses ORDER BY linked DESC,ref'):
@@ -236,16 +237,26 @@ def build(out):
         editions = db.execute('SELECT * FROM editions').fetchone()
         validate(queue,impact,library,brief,quotes,editions,dict(core.execute('SELECT * FROM metadata'))['commit'])
         packets = Packets(db,core,impact,quotes)
+        locator = Locator(db,packets.originals)
     studies = defaultdict(list)
+    searches = []
     counts = Counter()
     sizes = []
     lines = ['## Research task packets','',queue['revision'],'',
         'Open tasks/<full queue ID>.json or find the study in studies.json. Rank and priority follow the same-run research-queue. The first 15 tasks are listed below.',
         'Pāli excerpts use the current Bilara revision even for edition checks. Check flagged earlier editions separately. Chinese references point to original lines where recorded. Other references can be discourse-level leads.',
+        'For parallel gaps, search.candidates gives unverified leads in the base text only. Review the method and original address. A range start is a locator. No result validates a parallel or closes a task.',
         'Review every excerpt in context. A sample or prior finding does not decide a task. Open the full queue detail by ID for omitted locations and the same-run parallel-library for complete records.',
         '','### First tasks','']
     for n,row in enumerate(queue['queue'],1):
         packet = packets.packet(n,row)
+        enrich(packet,row,locator,packets.pair)
+        if 'search' in packet:
+            result = packet['search']
+            counts['_search_'+result['status']] += 1
+            searches.append(dict(id=row['id'],study=row['study'],base=row['detail']['base'],
+                                 witness=row['detail']['witness'],status=result['status'],
+                                 leads=[[h['ref'],h['method']] for h in result['candidates']]))
         relative = 'tasks/'+row['id']+'.json'
         if row['packet']!=relative:
             raise ValueError('Task path mismatch')
@@ -263,6 +274,9 @@ def build(out):
         raise ValueError('Packet count mismatch')
     stats = dict(total=len(sizes),median_bytes=sorted(sizes)[len(sizes)//2] if sizes else 0,
                  max_bytes=max(sizes,default=0),counts=counts,revision=queue['revision'])
+    save(out/'search.json',dict(revision=queue['revision'],bilara=queue['bilara'],sc_data=queue['sc_data'],tasks=searches))
+    lines.extend(['','### Automatic evidence extraction','',
+        f"Screened {len(searches)} parallel gaps. {counts['_search_review']} tasks have candidates to check. See search.json for methods and unresolved tasks."])
     save(out/'stats.json',stats)
     save(out/'studies.json',studies)
     (out/'start.md').write_text('\n'.join(lines)+'\n')
