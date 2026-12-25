@@ -7,6 +7,7 @@ export const siteSections=[
  ['Project',['/project-guide.html','Project Guide','pages'],['/about.html','About EBS']]
 ];
 export function siteCurrent(p){
+ if(p.startsWith('/going-forth/'))return '/texts/dhamma-path.html';
  if(p.startsWith('/history/'))return '/history/';
  if(p==='/pali/pali-and-its-texts.html'||p==='/pali/oral-transmission.html')return '/pali/#background-reading';
  if(p.startsWith('/themes/vinaya/'))return '/thematic-studies.html';
@@ -298,7 +299,7 @@ export function decorate(path,language){
  const id=path.match(/^\/texts\/([a-z0-9._-]+)\.html$/)?.[1];
  const themePath=body.dataset.themeStudy||path;
  const thematic=themeArt.has(themePath);
- const historyFigure=section==='/history/'&&document.querySelector('main .history-hero .history-illustration');
+ const historyFigure=(section==='/history/'||path.startsWith('/going-forth/'))&&document.querySelector('main .history-hero .history-illustration');
  const hero=thematic ? document.querySelector('main .ts-hero,main .faq-hero,.world-shell .world-hero')
    : suttaArt.has(id)&&document.querySelector('main .ts-hero');
  if(historyFigure){
@@ -340,7 +341,7 @@ export function decorate(path,language){
    if(links.size===5)break;
   }
   if(links.size)group(rail,'Source texts',...links.values());
-  const expandableContents=section==='/texts/sutta-studies.html'||section==='/thematic-studies.html'||section==='/history/'||thematic||body.classList.contains('sutta-study-page');
+  const expandableContents=section==='/texts/sutta-studies.html'||section==='/thematic-studies.html'||section==='/history/'||path.startsWith('/going-forth/')||thematic||body.classList.contains('sutta-study-page');
   const nav=document.querySelector('main .ts-reading-nav,main .history-contents nav');
   if(nav&&nav.querySelector('a'))studyContents(rail,expandableContents,...Array.from(nav.querySelectorAll('a'),a=>a.cloneNode(true)));
   else if(!archive){

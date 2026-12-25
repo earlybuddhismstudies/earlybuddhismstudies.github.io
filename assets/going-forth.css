@@ -1,0 +1,12 @@
+/* Narrative pages share the history/White Lotus layout. */
+.going-forth-page .gf-narrative>p:not(.gf-scene-source){font-family:Georgia,serif;font-size:1.07rem;line-height:1.85;max-width:70ch}
+.going-forth-page .gf-narrative h2:not(:first-child){margin-top:2rem}
+.going-forth-page .gf-scene-source{font:italic .86rem/1.5 Georgia,serif;color:var(--ebs-muted,#78674c);margin:1rem 0 2rem}
+.going-forth-page .gf-evidence{border-block:1px solid var(--history-line);padding:1rem 0;margin:1.5rem 0}
+.going-forth-page .gf-evidence summary{cursor:pointer;font:600 1.15rem/1.5 Georgia,serif;color:var(--ebs-link,#886123)}
+.going-forth-page .gf-evidence section{padding-top:1.4rem;scroll-margin-top:6rem}
+.going-forth-page .gf-evidence a{text-decoration:underline;text-decoration-style:solid;border-bottom:none;overflow-wrap:anywhere}
+.going-forth-page .gf-chapters{padding-left:1.8rem;margin:0 0 1.6rem}
+.going-forth-page .gf-chapters li{padding:.45rem 0;border-bottom:1px solid var(--history-line)}
+.going-forth-page .gf-status{display:block;color:var(--ebs-muted,#78674c);font:italic .82rem/1.5 Georgia,serif}
+@media(max-width:680px){.going-forth-page .gf-narrative>p:not(.gf-scene-source){font-size:1rem;line-height:1.8}}

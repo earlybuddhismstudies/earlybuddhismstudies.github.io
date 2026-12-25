@@ -1,0 +1,1 @@
+(()=>{const d=document.querySelector('#historical-foundations');if(!d)return;function reveal(){let id;try{id=decodeURIComponent(location.hash.slice(1))}catch{return}const target=document.getElementById(id);if(target&&(target===d||d.contains(target))){d.open=true;target.scrollIntoView({block:'start'});}}window.addEventListener('hashchange',reveal);reveal();})();
