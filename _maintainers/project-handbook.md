@@ -466,6 +466,18 @@ The [Concept template application workflow](https://github.com/earlybuddhismstud
 This pipeline makes no AI calls. Its successful technical check confirms the supported template connections and preservation checks for that revision. Browser results cover the tested pages and viewports; contextual research and wider visual review remain separate tasks. Open the corresponding workflow and Pages deployment for the actual execution and publication outcomes.
 
 
+<a id="concept-remodeling"></a>
+
+### Remodeling existing Concept Studies
+
+The [existing-concept renderer](https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/blob/main/scripts/concept_remodel.py) complements shared template application and new-page creation. It rearranges complete, previously reviewed source blocks into reading chapters while retaining all other material in a navigable source-reference section. The [maintenance guide](https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/blob/main/scripts/concept-remodel.md) documents request files, supported roots, source pins, exact selectors, draft previews, review records and the optional additive-fragment mode.
+
+An arrangement request is prepared once under `_concept_remodels/`. Software copies the selected spans and checks original IDs, href/src values, quotation markup, research status, source-text conservation and the eight research headings. Draft previews and diffs stay outside the repository. Readiness records an actual editorial and desktop/mobile review against the precise inputs. Missing definitions, disputed readings and unfinished parallel work remain in the established research workflow; remodeling neither creates findings nor changes their verification status. Pīti is the first pilot, using only existing passages; Ānāpānasati remains the protected presentation reference.
+
+The [Existing concept remodeling workflow](https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/workflows/concept-remodel.yml) audits requests, produces review artifacts and checks the exact previews at narrow, desktop and wide reading sizes. A successful current-main audit may pass its exact plan to a bounded writer, which accepts only the reported existing concepts, immutable applied-request receipts and the existing source-search index. Ordinary pushes and fresh before/after hashes protect concurrent work. The workflow separately requests the existing Pages build and the research audit after its bot commit; their actual outcomes remain distinct from the request receipts.
+
+An applied request becomes a no-op and preserves subsequent editorial changes. The first release does not automatically adopt an already remodeled reference wrapper for another restructuring. All research memory, task packets, source-context preparation, new-page guards and shared illustration ownership retain their established roles. The pipeline makes no AI calls and reports reproducible file/block checks rather than estimated token savings. Visual and scholarly judgment still require review.
+
 <a id="vocabulary-morphology"></a>
 
 ### Vocabulary Engine · Pāli morphology and compounds

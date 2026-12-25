@@ -14,8 +14,9 @@ const [repoArg, previewArg, executable = 'google-chrome', outputArg, fixtureMode
 assert.ok(repoArg && previewArg && outputArg,
   'Usage: node test_page_factory_browser.mjs REPO_ROOT PREVIEWS_DIR CHROME OUTPUT_DIR');
 const root = resolve(repoArg), previews = resolve(previewArg), output = resolve(outputArg);
-assert.ok(!fixtureMode || fixtureMode === '--illustration-fixture', 'Unknown factory browser option');
-const illustrationFixture = fixtureMode ? await readFile(join(root, '.github/fixtures/illustration-layout-smoke.html'), 'utf8') : null;
+assert.ok(!fixtureMode || ['--illustration-fixture', '--concept-remodel'].includes(fixtureMode), 'Unknown preview browser option');
+const remodeling = fixtureMode === '--concept-remodel';
+const illustrationFixture = fixtureMode === '--illustration-fixture' ? await readFile(join(root, '.github/fixtures/illustration-layout-smoke.html'), 'utf8') : null;
 const customOpeningSource = '/assets/lotus/lotus.webp';
 function withCustomOpening(source) {
   // An explicitly unpublished demo variant exercises an authored opening
@@ -156,7 +157,7 @@ try {
     const source = await readFile(file, 'utf8');
     // Wide readings are where a short explanation beside a tall figure can
     // leave the largest blank area. Only illustrated inputs need this extra visit.
-    const widths = illustrationFixture || /ebs-illustrated-passage|prose-illustrated|<img\b/.test(source) ? [390, 1280, 1920] : [390, 1280];
+    const widths = remodeling || illustrationFixture || /ebs-illustrated-passage|prose-illustrated|<img\b/.test(source) ? [390, 1280, 1920] : [390, 1280];
     const variants = illustrationFixture && source.includes('data-page-factory-kind="concept"') ? ['', 'custom-opening'] : [''];
     for (const variant of variants) for (const width of (variant ? [390, 1280] : widths)) {
       activeCase = { path, width, variant };
@@ -179,10 +180,10 @@ try {
         const live = [...document.querySelectorAll('[id]')];
         const h1 = document.querySelector('main h1') || document.querySelector('h1');
         const rect = h1?.getBoundingClientRect();
-        const navs = [...document.querySelectorAll('nav[data-page-factory-contents]')];
+        const navs = [...document.querySelectorAll(${JSON.stringify(remodeling ? 'nav[aria-label="Article contents"]' : 'nav[data-page-factory-contents]')})];
         const links = navs.flatMap(nav => [...nav.querySelectorAll('a[href^="#"]')]);
         const target = href => document.getElementById(decodeURIComponent(href.slice(1)));
-        return {kind:document.body.dataset.pageFactoryKind, title:h1?.textContent.trim(),
+        return {kind:${remodeling ? "'concept'" : 'document.body.dataset.pageFactoryKind'}, title:h1?.textContent.trim(),
           titles:document.querySelectorAll('h1').length, width:innerWidth,
           overflow:document.documentElement.scrollWidth>innerWidth+2,
           titleFits:!!rect && rect.width>0 && rect.left>=-1 && rect.right<=innerWidth+1,
@@ -223,6 +224,42 @@ try {
       assert.deepEqual(metrics.missingTargets, [], path + ' contents destinations resolve');
       assert.equal(metrics.feedbackCount, 1, path + ' keeps Participate');
       assert.equal(metrics.returnCount, 1, path + ' keeps return-to-top');
+      if (remodeling) {
+        const reading = await evaluate(`(() => {
+          const article=document.querySelector('.concept-magazine-article');
+          const chapters=[...(article?.querySelectorAll(':scope > section[data-concept-remodel-chapter], :scope > section[id^="reader-"]')||[])]
+            .filter(section=>section.id!=='reader-research');
+          const heading=chapters[0]?.querySelector(':scope > h2');
+          const research=document.getElementById('reader-research-materials');
+          const target=[...(research?.querySelectorAll('h3[id]')||[])][0] || research?.querySelector('[id]');
+          const link=chapters[0]?.querySelector('a[href]');
+          return {chapterCount:chapters.length, firstChapter:chapters[0]?.id,
+            headingId:heading?.id, sourceId:target?.id, researchClosed:!!research&&!research.open,
+            decoration:link?getComputedStyle(link).textDecorationStyle:null};
+        })()`);
+        assert.ok(reading.chapterCount > 0 && reading.researchClosed && reading.sourceId,
+          path + ' exposes reading chapters and retains its separate source material');
+        if (reading.decoration) assert.equal(reading.decoration, 'dotted', path + ' prose links retain dotted underlines');
+        await evaluate(`document.getElementById(${JSON.stringify(reading.firstChapter)}).scrollIntoView({block:'start',behavior:'instant'})`);
+        const chapterShot = await call('Page.captureScreenshot', { format:'png', captureBeyondViewport:false });
+        const chapterFile = filename.replace('.png', '-chapter.png');
+        await writeFile(join(output,chapterFile),Buffer.from(chapterShot.data,'base64'));
+        await evaluate(`location.hash=${JSON.stringify('#'+reading.sourceId)}`);
+        await waitFor(()=>evaluate(`(()=>{
+          const target=document.getElementById(${JSON.stringify(reading.sourceId)});
+          const rect=target?.getBoundingClientRect();
+          return document.getElementById('reader-research-materials').open&&rect?.top>=0&&rect.top<innerHeight;
+        })()`), path + ' old research anchor reveals its new disclosure');
+        const referenceShot = await call('Page.captureScreenshot', { format:'png', captureBeyondViewport:false });
+        const referenceFile = filename.replace('.png','-reference.png');
+        await writeFile(join(output,referenceFile),Buffer.from(referenceShot.data,'base64'));
+        await evaluate(`document.querySelector('header button[aria-label="Focus mode"]').click()`);
+        await waitFor(()=>evaluate("document.body.classList.contains('ps-focus')"), path + ' Focus mode');
+        const focusArtwork = await evaluate(conceptArtAuditExpression());
+        assert.deepEqual(focusArtwork.errors, [], path + ' opening artwork also fits Focus mode');
+        await evaluate(`document.querySelector('header button[aria-label="Focus mode"]').click()`);
+        row.remodeling = {...reading, chapterScreenshot:chapterFile, referenceScreenshot:referenceFile, focusArtwork};
+      }
       console.log(path + ' ' + width + 'px' + (variant ? ' ' + variant : '') + ' PASS');
     }
   }
@@ -232,7 +269,7 @@ try {
   catch (captureError) { console.error('Failure screenshot unavailable: ' + captureError.message); }
 } finally {
   await writeFile(join(output, 'browser-report.json'), JSON.stringify({
-    schema_version: 1, scope: 'Generated preview layouts at 390 and 1280 CSS pixels, plus 1920 for illustrated inputs; includes prose/illustration balance, not editorial or artwork certification.',
+    schema_version: 1, scope: 'Generated previews at 390 and 1280 CSS pixels, plus 1920 for illustrated inputs and concept remodeling; includes source anchors, opening art and prose/illustration balance. Screenshots require separate visual review; these checks do not certify scholarship.',
     passed: !failed, error: failed?.message || null, results,
   }, null, 2) + '\n');
   socket?.close(); chrome.kill('SIGTERM');
