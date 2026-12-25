@@ -33,6 +33,11 @@ class TestSignal(unittest.TestCase):
         with self.assertRaises(ValueError):
             concept_key(q,{},dict(m,revision='b'),None)
 
+    @patch('ebs_signal.work.report')
+    def test_empty_queue(self,report):
+        report.return_value=dict(next=None,outcome='no_matching_queue_items')
+        self.assertIsNone(concept_key(dict(revision='a'),{},dict(revision='a',comparison='compared'),None))
+
     def test_pending(self):
         r=dict(scan={'complete':True},decision='review',issues=[
             dict(status='pending',number=6,fingerprint='abc'),

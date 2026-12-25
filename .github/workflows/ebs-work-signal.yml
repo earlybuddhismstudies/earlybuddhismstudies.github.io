@@ -32,5 +32,5 @@ jobs:
       - name: Check work and update only the dedicated draft when due
         env:
           GH_TOKEN: ${{ github.token }}
-          SIGNAL_ENABLED: 'false'
+          SIGNAL_ENABLED: 'true'
         run: python3 scripts/ebs_signal.py

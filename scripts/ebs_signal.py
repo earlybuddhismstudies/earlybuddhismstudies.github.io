@@ -46,14 +46,21 @@ def community_key(report):
 
 
 def concept(rev,now):
+    push=os.environ['GITHUB_EVENT_NAME']=='push'
+    query='actions/workflows/concept-quality.yml/runs?branch=main&per_page=20'
+    if push:
+        query+='&head_sha='+rev
+    run=None
     for attempt in range(32):
-        runs=api('actions/workflows/concept-quality.yml/runs?branch=main&per_page=20')['workflow_runs']
-        run=next(r for r in runs if r['event'] in ('push','workflow_dispatch'))
-        if run['status']=='completed' and (run['head_sha']==rev or os.environ['GITHUB_EVENT_NAME']!='push'):
+        runs=api(query)['workflow_runs']
+        run=next((r for r in runs if r['event'] in ('push','workflow_dispatch') and
+                  (not push or r['head_sha']==rev)),None)
+        if run and run['status']=='completed':
             break
         time.sleep(15)
-    if run['status']!='completed' or run['conclusion']!='success':
+    if not run or run['status']!='completed' or run['conclusion']!='success':
         raise ValueError('Latest quality audit is not ready')
+    print('Audit revision',run['head_sha'],flush=True)
     work.compatible_revision(run['head_sha'],rev)
     with tempfile.TemporaryDirectory() as tmp:
         for artifact in ('research-queue','ai-work-minimizer'):
@@ -113,10 +120,15 @@ def main():
             print(kind,'pending' if candidates[kind] else 'no eligible work')
         except Exception as exc:
             print(kind,'check blocked',type(exc).__name__)
+            if isinstance(exc,work.WorkError):
+                print('Work guard',str(exc)[:180])
             failed.append(kind)
     send,recent=plan(old,candidates,local)
     print('live' if live else 'dry run',send)
     if live and send:
+        checks=api('actions/workflows/ebs-work-signal.yml/runs?branch=main&event=push&per_page=1')['workflow_runs']
+        if not checks or checks[0]['conclusion']!='success':
+            raise ValueError('Latest dispatch dry run must pass')
         if api('commits/main')['sha']!=rev or api('pulls/6')['head']['sha']!=pr['head']['sha']:
             raise ValueError('Refresh main and draft before sending')
         data=dict(version=1,mode='work',kinds=send,source=rev,run=os.environ['GITHUB_RUN_ID'],
