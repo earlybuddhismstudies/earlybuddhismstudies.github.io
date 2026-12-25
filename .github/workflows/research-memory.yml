@@ -23,6 +23,10 @@ jobs:
           python3 -m unittest discover -s scripts -p test_research_memory.py
           python3 scripts/research_memory.py
           python3 research-memory/lookup.py JH-02
+          python3 -m unittest discover -s scripts -p test_research_reuse.py
+          python3 scripts/research_reuse.py
+          python3 research-memory/reuse.py 'research.html#JH-02'
+          python3 research-memory/reuse.py study/jhana/index.html
       - uses: actions/upload-artifact@v4
         with:
           name: research-memory

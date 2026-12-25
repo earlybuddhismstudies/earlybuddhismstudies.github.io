@@ -17,3 +17,14 @@ The helper derives revision and blobs from Git. Verify the resulting record and 
 ## Reuse
 
 Lookup accepts a page, study ID, exact SuttaCentral reference or record ID. Use --all when checking full coverage. Match the exact task snapshot before reusing a queue decision. Event flags are conservative file-level checks. Recheck external sources, versions, context and publication status independently. Review prose outside structured records is available through the cited pages and their Git history. Do not infer a review from a link, a checkpoint, or absence of a flag.
+
+## Automatic reuse
+
+After building the memory, run python3 scripts/research_reuse.py. The main workflow runs both scripts. From the extracted research-memory folder run
+
+    python3 reuse.py study/jhana/index.html
+    python3 reuse.py 'research.html#JH-02' --all
+
+Supply a listed ID instead of --all to retrieve the full record, limits, citation keys and source paths. An exact study page key also works when there is no queue task. The first three entries per category are in each brief. All IDs are in the adjacent JSON file. The revision is in reuse/index.json. Use lookup.py for historical decisions.
+
+The script checks recorded comparison and finding hashes with the existing source audit and checks definition catalogue structure. Changed or incomplete records go to recheck. Open questions and coverage limitations are separate. A shared precise Pāli segment can retrieve a previous interpretation or definition. Confirm that the occurrence, topic, speaker and scope correspond and inspect contrary evidence. A thesis remains an editorial proposition. Shared discourse references alone only suggest reading. A blank list can reflect missing links or a study without a structured record. Review the underlying sources as needed. Nothing here changes published prose, verifies doctrine, or closes a research task.
