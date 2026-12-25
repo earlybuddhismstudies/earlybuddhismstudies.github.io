@@ -1,0 +1,110 @@
+"""Request a build of EBS's existing branch-based Pages site after a bot commit.
+
+This never creates a site, changes Pages settings or publishes an artifact. The
+normal Pages build remains responsible for deployment. GITHUB_TOKEN pushes do
+not start that build, so the template workflow requests it explicitly.
+"""
+import argparse
+import json
+import os
+from pathlib import Path
+import re
+import subprocess
+from urllib.parse import quote, urlsplit
+
+
+API_VERSION = "2022-11-28"
+
+
+def api(repository, suffix="", method="GET"):
+    endpoint = "repos/" + repository + suffix
+    result = subprocess.run(
+        ["gh", "api", "--method", method,
+         "-H", "Accept: application/vnd.github+json",
+         "-H", "X-GitHub-Api-Version: " + API_VERSION, endpoint],
+        capture_output=True, text=True, check=False,
+    )
+    if result.returncode:
+        raise RuntimeError(f"GitHub API request failed: {method} {endpoint}")
+    return json.loads(result.stdout)
+
+
+def validate_site(repository_data, site, branch="main"):
+    """Fail before committing if the existing publishing route has changed."""
+    if not isinstance(repository_data, dict) or not isinstance(site, dict):
+        raise ValueError("GitHub returned an invalid Pages configuration")
+    if repository_data.get("default_branch") != branch:
+        raise ValueError("The template branch must still be the default branch")
+    if site.get("build_type") != "legacy":
+        raise ValueError("Pages must use the existing legacy branch build; settings were not changed")
+    source = site.get("source") or {}
+    if not isinstance(source, dict) or source.get("branch") != branch or source.get("path") != "/":
+        raise ValueError("Pages must publish the repository root on the template branch")
+
+
+def validate_request(repository, response):
+    if not isinstance(response, dict):
+        raise ValueError("Pages returned an invalid build response")
+    if response.get("status") not in {"queued", "building", "built"}:
+        raise ValueError("Pages did not acknowledge a build request")
+    url = urlsplit(response.get("url", ""))
+    expected = r"/repos/" + re.escape(repository) + r"/pages/builds/(?:latest|[0-9]+)"
+    if (url.scheme != "https" or url.netloc != "api.github.com"
+            or not re.fullmatch(expected, url.path) or url.query or url.fragment):
+        raise ValueError("Pages returned an unexpected build URL")
+    error = response.get("error") or {}
+    if not isinstance(error, dict) or error.get("message"):
+        raise ValueError("Pages reported a build error")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("mode", choices=("check", "request"))
+    parser.add_argument("--repository", default=os.getenv("GITHUB_REPOSITORY"))
+    parser.add_argument("--branch", default="main")
+    parser.add_argument("--commit", help="Exact pushed commit; required when requesting a build")
+    parser.add_argument("--output", type=Path, required=True)
+    args = parser.parse_args()
+    if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", args.repository or ""):
+        parser.error("A valid owner/repository is required")
+    if not re.fullmatch(r"[A-Za-z0-9_/-]+", args.branch):
+        parser.error("Invalid branch")
+    if args.mode == "request" and not re.fullmatch(r"[0-9a-f]{40}", args.commit or ""):
+        parser.error("--commit must be the full pushed commit SHA")
+    if not os.getenv("GH_TOKEN"):
+        parser.error("GH_TOKEN is required; this helper does not request credentials")
+
+    record = {"repository": args.repository, "branch": args.branch,
+              "mode": args.mode, "requested_commit": args.commit,
+              "status": "not-requested", "deployment_verified": False}
+    try:
+        repository_data = api(args.repository)
+        site = api(args.repository, "/pages")
+        if isinstance(repository_data, dict) and isinstance(site, dict):
+            record["observed_source"] = {
+                "default_branch": repository_data.get("default_branch"),
+                "build_type": site.get("build_type"), "source": site.get("source"),
+            }
+        validate_site(repository_data, site, args.branch)
+        record["publishing_source"] = {"build_type": "legacy", "branch": args.branch, "path": "/"}
+        if args.mode == "request":
+            head = api(args.repository, "/git/ref/heads/" + quote(args.branch, safe=""))
+            if (head.get("object") or {}).get("sha") != args.commit:
+                raise ValueError("The branch advanced after the template commit; no build was requested")
+            response = api(args.repository, "/pages/builds", method="POST")
+            validate_request(args.repository, response)
+            record.update(status="accepted", build_status=response["status"], build_url=response["url"])
+            print("GitHub Pages build request accepted; deployment is tracked by the Pages workflow.")
+        else:
+            record["status"] = "source-checked"
+            print("Existing GitHub Pages publishing source checked.")
+    except (RuntimeError, ValueError, TypeError, KeyError) as error:
+        record.update(status="error", error=str(error))
+        raise SystemExit(str(error)) from error
+    finally:
+        args.output.parent.mkdir(parents=True, exist_ok=True)
+        args.output.write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()

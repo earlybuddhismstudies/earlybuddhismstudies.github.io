@@ -31,4 +31,8 @@ if(document.querySelector('.audio-pending[data-verse]'))import('./private-audio.
 if(document.querySelector('#passage .word,.word-disclosure'))import('./shared-vocabulary.js?v=2').then(m=>m.initSharedVocabulary(auth)).catch(console.warn);
 
 /* Mount the shared navigation once; safe when another page script also requests it. */
-import('/assets/site-navigation.js?v=concept-magazine-2').catch(()=>{});
+(() => {
+  const declared = document.querySelector('meta[name="ebs-template-version"]')?.content;
+  const version = /^[A-Za-z0-9][A-Za-z0-9._-]{0,100}$/.test(declared || '') ? declared : 'concept-magazine-2';
+  import('/assets/site-navigation.js?v=' + version).catch(()=>{});
+})();

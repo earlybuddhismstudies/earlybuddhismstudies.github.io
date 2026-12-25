@@ -64,7 +64,9 @@ function conceptLayoutReady(){
   observer.observe(document.body,{attributes:true,attributeFilter:['class']});
   // The navigation entry point usually loads this already; importing the
   // same module also covers a concept page with a direct shell entry point.
-  import('/assets/concept-article-layout.js?v=concept-magazine-2').catch(finish);
+  const declared = document.querySelector('meta[name="ebs-template-version"]')?.content;
+  const version = /^[A-Za-z0-9][A-Za-z0-9._-]{0,100}$/.test(declared || '') ? declared : 'concept-magazine-2';
+  import('/assets/concept-article-layout.js?v=' + version).catch(finish);
   setTimeout(finish,3000);
  });
 }

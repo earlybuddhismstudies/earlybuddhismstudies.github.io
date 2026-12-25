@@ -1,3 +1,11 @@
+// Classic script tags and module imports can share this entry point.
+// The document guard also covers their separate JavaScript loading caches.
+if (!window.__ebsSiteNavigationStarted) {
+window.__ebsSiteNavigationStarted = true;
+const ebsConceptPage = /^\/study\/[a-z0-9-]+\/(?:index\.html)?$/.test(location.pathname);
+const ebsDeclaredTemplateVersion = document.querySelector('meta[name="ebs-template-version"]')?.content;
+const ebsTemplateAssetVersion = /^[A-Za-z0-9][A-Za-z0-9._-]{0,100}$/.test(ebsDeclaredTemplateVersion || '') ? ebsDeclaredTemplateVersion : 'concept-magazine-3';
+
 // Several entry points can mount the shell. Load illustration styling once per document.
 if (!document.querySelector('link[data-lotus-ink]')) {
   const ink = document.createElement('link');
@@ -54,21 +62,19 @@ if (!document.querySelector('link[data-lotus-ink]')) {
 /* The common lookup is independent of authentication and of local reader tools. */
 import('/assets/pali-lookup.js?v=4').catch(console.warn);
 
-/* Use the common reader on concept landing pages, preserving original registers. */
-if (/^\/study\/[a-z0-9-]+\/(?:index\.html)?$/.test(location.pathname) && !document.body.classList.contains('concept-article-page') && !document.querySelector('script[src*="concept-article-layout.js"]')) {
-  import('/assets/concept-article-layout.js?v=concept-magazine-2').catch(console.warn);
-}
-
-/* A cached reader may already own the base-layout guard. Start presentation
-   independently; it waits for the real reader and remains idempotent. */
-if (/^\/study\/[a-z0-9-]+\/(?:index\.html)?$/.test(location.pathname)) {
-  import('/assets/concept-magazine.js?v=3')
+/* One template entry point for register, preliminary, prebuilt and pilot readers.
+   GitHub derives this version from the shared assets; content is not regenerated. */
+if (ebsConceptPage) {
+  import('/assets/concept-article-layout.js?v=' + ebsTemplateAssetVersion).catch(console.warn);
+  // Both entry points use the same module and its existing promise guard.
+  // This also completes presentation when an older cached reader built the base.
+  import('/assets/concept-magazine.js?v=' + ebsTemplateAssetVersion)
     .then(({enhanceConceptMagazine})=>enhanceConceptMagazine())
     .catch(error=>console.error('Concept magazine:',error));
 }
 
 // Shared across research pages, collections and the language studio.
-import('/assets/pali-shell.js?v=concept-magazine-2').catch(console.warn);
+import('/assets/pali-shell.js?v=' + (ebsConceptPage ? ebsTemplateAssetVersion : 'concept-magazine-2')).catch(console.warn);
 
 /* Source quotations: keep citation and translation credit together below the text. */
 function ebsSourceQuoteFooters(){
@@ -94,4 +100,6 @@ import('/assets/path-references.js?v=dn4-study-1').catch(console.warn);
 
 // Site-wide community contribution panel, shared across the shell and legacy readers.
 import('/assets/research-feedback.mjs?v=3').catch(console.warn);
+
+}
 
