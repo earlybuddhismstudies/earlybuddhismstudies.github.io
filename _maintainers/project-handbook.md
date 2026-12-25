@@ -28,6 +28,14 @@ Refined 25 December 2026: let the subtitle use the available reading-column widt
 
 Keep the opening paragraph aligned to the top of its illustration, so that a taller picture or caption does not push the text away from Overview. Avoid stacking masthead padding, masthead margin and first-section padding below the separator. These refinements belong to the approved Ānāpānasati pilot in `assets/anapanasati-magazine.css`; preserve its chapter hierarchy, later section spacing and source material.
 
+### Illustrations within article prose
+
+The three editorial illustrations in Ānāpānasati use `ana-prose-illustrated` groups (25 December 2026). At reading-column widths above 650px, the complete figure floats right, uses at most 38% of the column and is capped at 20rem; a 1.5rem gap separates it from the prose. Text continues beside and below the picture. The opening lead and its two following paragraphs form one continuous introduction.
+
+Each group contains its own float so the next topic begins below it. On narrower reading columns the text and figure stack, with the opening lead or topic paragraph before the image. Keep the image, alternative text, caption and cited source together. Use the actual reading width, including Focus mode, rather than assuming that a desktop viewport always has a wide article column.
+
+Apply this treatment only to editorial illustrations with related prose. Tables, source quotations, analytical diagrams and the navigation-rail illustration retain their own layouts. Preserve source wording, IDs and citation targets when rearranging the composition.
+
 ## Reference sections
 
 - [Illustration style](#illustration-style) and [responsive checks](#responsive-image-check)

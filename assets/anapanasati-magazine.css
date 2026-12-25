@@ -219,3 +219,64 @@ body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-magazine-catalogue 
     margin-top: 2rem;
   }
 }
+
+/* Editorial illustrations belong to their prose, with the caption kept intact.
+   Narrow reading columns retain text-before-picture presentation. The source
+   places the figure before the prose so wide columns can wrap around it. */
+body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-prose-illustrated {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  min-width: 0;
+}
+body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-prose-illustrated > .ana-visual-illustration {
+  float: none;
+  width: min(100%, 26rem);
+  max-width: 100%;
+  margin: 0 auto;
+}
+body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-opening.ana-prose-illustrated > .ana-chapter-lead {
+  grid-row: 1;
+}
+body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-opening.ana-prose-illustrated > .ana-visual-illustration {
+  grid-row: 2;
+}
+body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-illustrated-pair.ana-prose-illustrated > h3 {
+  grid-row: 1;
+  margin: 0;
+}
+body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-illustrated-pair.ana-prose-illustrated > p {
+  grid-row: 2;
+}
+body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-illustrated-pair.ana-prose-illustrated > .ana-visual-illustration {
+  grid-row: 3;
+}
+body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-prose-illustrated > p {
+  min-width: 0;
+  margin: 0;
+}
+body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-prose-illustrated > p:not(.ana-chapter-lead) {
+  max-width: 70ch;
+}
+@container (min-width: 651px) {
+  body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-prose-illustrated {
+    display: flow-root;
+  }
+  body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-prose-illustrated > .ana-visual-illustration {
+    float: right;
+    width: min(38%, 20rem);
+    margin: .2rem 0 .8rem 1.5rem;
+  }
+  body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-prose-illustrated > :is(h3, p) {
+    margin: 0 0 1rem;
+  }
+  body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-illustrated-pair.ana-prose-illustrated > h3 {
+    margin-bottom: 1rem;
+  }
+  body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-opening.ana-prose-illustrated > .ana-chapter-lead {
+    margin: 0 0 1rem !important;
+  }
+  body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-prose-illustrated > p:last-child {
+    margin-bottom: 0;
+  }
+}
