@@ -16,6 +16,7 @@ on:
       - 'scripts/*research_database.py'
       - 'scripts/*research_impact.py'
       - 'scripts/*research_queue.py'
+      - 'scripts/*parallel_library.py'
       - 'scripts/queue-reviews.json'
       - 'scripts/*study_briefs.py'
       - 'scripts/*concept_quality.py'
@@ -316,6 +317,18 @@ jobs:
             git fetch --no-tags --depth=1 origin "$BASE" || echo "Queue baseline unavailable"
           fi
           python3 scripts/research_queue.py
+      - uses: actions/download-artifact@v4
+        with:
+          name: comparison-inventory
+      - name: Assemble a single packet per direct pair
+        run: |
+          python3 -m unittest discover -s scripts -p test_parallel_library.py
+          python3 scripts/parallel_library.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: parallel-library
+          path: parallel-library/
+          if-no-files-found: error
       - uses: actions/upload-artifact@v4
         with:
           name: research-queue

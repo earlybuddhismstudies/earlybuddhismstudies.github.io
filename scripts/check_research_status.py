@@ -41,7 +41,7 @@ def block(page, section, spec, pattern, editorial_pilot=False):
     return match[0]
 
 
-def stage(record, page):
+def stage(record, page, captured=None):
     if record is None:
         return 'identified'
     sources = record['originals']
@@ -66,10 +66,14 @@ def stage(record, page):
             'Missing source link')
     label = witness[0].upper() + 'Ā ' + witness[2:]
     require(re.search(re.escape(label)+r'\b(?!\.\d)', comparison), 'Wrong witness label')
+    if captured is not None:
+        captured['comparison'] = comparison
     if 'finding' not in record:
         return 'comparison'
     finding = block(page, 'research-findings', record['finding'], r'<p id="KEY">.*?</p>', pilot)
     require('href="#' + record['comparison']['id'] + '"' in finding, 'Missing comparison link')
+    if captured is not None:
+        captured['finding'] = finding
     return 'finding'
 
 

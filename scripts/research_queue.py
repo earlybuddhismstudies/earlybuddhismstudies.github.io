@@ -7,6 +7,7 @@ import re
 import sqlite3
 
 from research_impact import compare, digest, git
+from parallel_library import pair_path
 
 POLICY = {
     0:'Restore missing comparisons or investigate audit errors',
@@ -171,6 +172,9 @@ def build(db,impact,quality,quotes,brief,ledger):
     studies(db,add)
     pairs(db,add)
     rows = order(list(active.values()))
+    for row in rows:
+        if row['category']=='parallel':
+            row['library'] = pair_path(row['detail']['base'],row['detail']['witness'])
     return dict(revision=head,bilara=bilara,sc_data=sc,baseline=impact['base'],
                 comparison=impact['status'],policy=POLICY,reviewed=sorted(closed),
                 unmatched_decisions=sorted(set(reviewed)-closed),total=len(rows),
@@ -193,7 +197,7 @@ def write(out,data,impact):
     lines.extend(['','### First 15 tasks',''])
     for n,r in enumerate(data['queue'][:15],1):
         lines.append(f"{n}. P{r['priority']} · {r['study']} · {r['action']} · {r['id'][:12]}")
-    lines.extend(['','Filter index.json by study, category or full ID. For impacts, match source fingerprints in impact.json to inspect the two revisions. Use the same-run database and the relevant research packet. Check Project Guide #research-queue for review rules.'])
+    lines.extend(['','For parallel tasks open the library path in the same-run parallel-library artifact first. Filter index.json by study, category or full ID. For impacts, match source fingerprints in impact.json to inspect the two revisions. Use the same-run database and the relevant research packet. Check Project Guide #research-queue for review rules.'])
     summary = '\n'.join(lines)+'\n'
     (out/'start.md').write_text(summary)
     if os.getenv('GITHUB_STEP_SUMMARY'):
