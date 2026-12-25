@@ -41,7 +41,7 @@ function render(manifest, read){
 </main><script type="module" src="/assets/study-account.js?v=history-1"></script><script src="/assets/site-breadcrumb.js?v=history-1"></script><script type="module" src="/assets/research-feedback.mjs?v=3"></script><script defer src="/assets/going-forth.js?v=1"></script></body></html>
 `;
   }
-  result["assets/going-forth-index.json"]=JSON.stringify([null,...ready].map(c=>({title:c?c.title:"Going Forth — "+manifest.subtitle,href:route(c),description:c?`Chapter ${c.number}: ${c.part}. Historical fiction with source notes.`:"A fictional life in the time of the Buddha; Vinaya training, community and awakening.",keywords:"Sumana going forth Vinaya ordination Buddhism Dhamma monastic life Saṅgha "+(c?"AN 8.54 MN 82 household livelihood family":""),kind:c?"Story chapter":"Reading series"})),null,2)+"\n";
+  result["assets/going-forth-index.json"]=JSON.stringify([null,...ready].map(c=>({title:c?c.title:"Going Forth — "+manifest.subtitle,href:route(c),description:c?`Chapter ${c.number}: ${c.part}. Historical fiction with source notes.`:"A fictional life in the time of the Buddha; Vinaya training, community and awakening.",keywords:"Sumana going forth Vinaya ordination Buddhism Dhamma monastic life Saṅgha "+(c?(c.keywords||""):""),kind:c?"Story chapter":"Reading series"})),null,2)+"\n";
   return result;
 }
 const manifest=JSON.parse(fs.readFileSync(path.join(root,'_going-forth/manifest.json'),'utf8'));
