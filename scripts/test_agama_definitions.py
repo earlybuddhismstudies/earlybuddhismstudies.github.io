@@ -24,12 +24,27 @@ class Agama(unittest.TestCase):
         self.assertFalse(list(a.scan('云何'+'。'*25+'心',self.owners)))
         self.assertFalse(list(a.scan('心乃至',self.owners)))
 
+    def test_whitespace_and_ordered_topics(self):
+        owners = a.term_index({'anupubbikatha':['施論']})
+        self.assertIn(('anupubbikatha','施論',{'ordered-topics'}),
+                      list(a.scan('施論、戒\n論、生天之論',owners)))
+        self.assertFalse(list(a.scan('施論、戒論、\ufffc生天之論',owners)))
+        self.assertFalse(list(a.scan('戒論、施論、生天之論',owners)))
+        self.assertTrue(list(a.scan('云\n何一\n心',self.owners)))
+
     def test_one_block_per_concept(self):
         found,stats = a.search([('T01n0001:x:p',[('p','云何一心？是謂一心。')])],
                                self.owners,{'T01n0001':{'p':4}})
         self.assertEqual(stats['blocks'],1)
         self.assertEqual(len(found['mind']),1)
         self.assertTrue(found['mind'][0]['broad'])
+
+    def test_context_is_separate(self):
+        context = a.defaultdict(lambda:a.defaultdict(dict))
+        found,_ = a.search([('T01n0001:x:p',[('p','一心'),('q','云何一心')])],
+                           self.owners,{'T01n0001':{'p':4,'q':6}},context)
+        self.assertEqual(context['mind']['T01n0001:x:p'],{'p':4})
+        self.assertEqual([r['block'] for r in found['mind']],['q'])
 
     def test_scope_and_unresolved(self):
         info = {'lookup':{'sa1':'T02n0099:x:p'},'divisions':{'T02n0099:x:p':

@@ -25,6 +25,7 @@ PRIMARY = {'question','designation','classification','function'}
 RX = re.compile('|'.join(re.escape(s) for terms in CUES.values() for s in terms))
 LABEL = {s:k for k,v in CUES.items() for s in v}
 RADIUS = 24
+PROGRESSIVE = re.compile(r'施論.{0,10}?戒論.{0,10}?(?:生天之論|生天論|生天)')
 
 
 def read(path):
@@ -83,6 +84,12 @@ def term_index(profiles):
 def scan(text,owners):
     # Never match across an unresolved glyph, suppressed variant or paragraph boundary.
     for part in text.split('\ufffc'):
+        part = re.sub(r'\s+','',part)
+        # A list of teaching topics can be present without an introductory question.
+        # Keep the ordered formula distinct from lexical definition cues.
+        for formula in PROGRESSIVE.finditer(part):
+            if 'anupubbikatha' in owners.get('施論',set()):
+                yield 'anupubbikatha','施論',{'ordered-topics'}
         cues = [(m.start(),m.end(),LABEL[m[0]]) for m in RX.finditer(part)]
         if not cues:
             continue
@@ -98,7 +105,7 @@ def scan(text,owners):
                 pos = part.find(term,pos+1)
 
 
-def search(documents,owners,lines):
+def search(documents,owners,lines,context=None):
     found = defaultdict(list)
     totals = Counter()
     for sid,blocks in documents:
@@ -111,6 +118,13 @@ def search(documents,owners,lines):
                 terms,signals = by_study.setdefault(slug,(set(),set()))
                 terms.add(term)
                 signals.update(kinds)
+            if context is not None:
+                plain = re.sub(r'\s+','',text)
+                for term,slugs in owners.items():
+                    if term in plain:
+                        for slug in slugs:
+                            if slug not in by_study:
+                                context[slug][sid][key] = line
             for slug,(terms,signals) in by_study.items():
                 found[slug].append(dict(source=sid,block=key,line=line,terms=sorted(terms),
                     cues=sorted(signals),broad=all(len(t)==1 or len(owners[t])>1 for t in terms)))
@@ -157,9 +171,10 @@ def compile_study(slug,folder,profile,info,lines,rows,revision):
                 terms=profile,metrics=metrics,pairs=routed),rows
 
 
-def publish(dest,report,hits,info):
+def publish(dest,report,hits,info,context):
     dest.mkdir()
     save(dest/'pairs.json',report)
+    save(dest/'context.json',context)
     md = ['# '+report['concept']+' · Chinese Āgama review','',
           'Search hypotheses · '+' · '.join(report['terms']),'',
           'Each link opens the pinned XML. These prompts do not establish meaning, speaker, agreement or scope. Inspect the complete division. See start.md for the reader.','',
@@ -182,6 +197,8 @@ def publish(dest,report,hits,info):
             labels = ', '.join(info['divisions'][h['source']]['members'])
             md.append(f"- [{labels} · {h['block']}]({link(h['source'],h['line'])}) · "+
                       ' / '.join(h['terms'])+' · '+', '.join(h['cues'])+(' · broad' if h['broad'] else ''))
+    md.extend(['','## Further context','',
+               'context.json maps additional term-only occurrences by source division and block to XML line. These lack a definition signal. Check wording and relevance directly.'])
     (dest/'summary.md').write_text('\n'.join(md)+'\n')
 
 
@@ -191,10 +208,11 @@ def main(repo,briefs,out):
     if set(profiles)!=set(base['concepts']) or base['revision']!=os.environ['GITHUB_SHA']:
         raise ValueError('Update the Chinese search profiles or revision')
     owners = term_index(profiles)
+    context = defaultdict(lambda:defaultdict(dict))
     with tempfile.TemporaryDirectory() as name:
         stage = Path(name)
         manifest,info,lines = inventory(repo,stage)
-        found,stats = search(iter_documents(stage,manifest,info['divisions']),owners,lines)
+        found,stats = search(iter_documents(stage,manifest,info['divisions']),owners,lines,context)
     out.mkdir(exist_ok=True)
     save(out/'sources.json',info)
     for name in ('agama_reader.py','cbeta_pilot.py','index-cbeta-parallels.py'):
@@ -205,14 +223,15 @@ def main(repo,briefs,out):
           'CBETA · Taishō T 1, 26, 99, 100, 101 and 125 · '+PIN,
           'Each pairs.json retains the direct SC Data relations including anchors. A combined division can cover several numbers. Its hits cannot be assigned to an individual member automatically.',
           'Filter candidates.jsonl by source, term or cue. Join source to sources.json divisions. The line number points to the XML block opening. Broad marks blocks matched only by single characters or terms shared across profiles. Treat all terms as provisional search prompts.',
-          'Search radius is 24 characters within one block, excluding unresolved readings. A question, designation, classification or function cue is required. Check negations, reported views and abbreviations. No automatic findings. Other collections and unindexed material require separate searches.','']
+          'Search radius is 24 characters in one block after removing whitespace, excluding unresolved readings. A question, designation, classification or function cue is required except for the separately labelled ordered giving, ethics and heaven formula. Check negations, reported views and abbreviations. No automatic findings. Other collections and unindexed material require separate searches.','']
     for slug in sorted(profiles):
         report,hits = compile_study(slug,briefs/slug,profiles[slug],info,lines,found[slug],base['revision'])
-        publish(out/slug,report,hits,info)
+        report['metrics']['context_only'] = sum(map(len,context[slug].values()))
+        publish(out/slug,report,hits,info,context[slug])
         studies[slug] = report['metrics']
         stats.update(report['metrics'])
         md.append(f"- [{slug}]({slug}/summary.md) · {len(hits)} candidate blocks")
-    save(out/'index.json',dict(revision=base['revision'],cbeta=PIN,profiles=profiles,cues=CUES,
+    save(out/'index.json',dict(revision=base['revision'],cbeta=PIN,profiles=profiles,cues=CUES,ordered_topics=PROGRESSIVE.pattern,
                                 radius=RADIUS,studies=studies,totals=stats))
     (out/'start.md').write_text('\n'.join(md)+'\n')
     print(len(studies),stats)
