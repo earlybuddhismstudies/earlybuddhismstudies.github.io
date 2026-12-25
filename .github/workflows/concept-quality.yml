@@ -32,6 +32,8 @@ on:
       - 'scripts/*research_work.py'
       - 'scripts/*research_context.py'
       - 'scripts/*task_packets.py'
+      - 'scripts/*ai_work_minimizer.py'
+      - 'scripts/minimal_reader.py'
       - 'scripts/*evidence_extraction.py'
       - 'scripts/*parallel_library.py'
       - 'scripts/queue-reviews.json'
@@ -593,3 +595,62 @@ jobs:
           name: recurring-formulations
           path: recurring-formulations/
           if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: minimizer-memory
+          path: research-memory/reuse/
+          retention-days: 1
+          if-no-files-found: error
+  minimize:
+    needs: [priorities, formulations, comparisons]
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: task-packets
+          path: task-packets
+      - uses: actions/download-artifact@v4
+        with:
+          name: research-queue
+          path: research-queue
+      - uses: actions/download-artifact@v4
+        with:
+          name: research-work
+          path: research-work
+      - uses: actions/download-artifact@v4
+        with:
+          name: parallel-library
+          path: parallel-library
+      - uses: actions/download-artifact@v4
+        with:
+          name: recurring-formulations
+          path: recurring-formulations
+      - uses: actions/download-artifact@v4
+        with:
+          name: definition-comparisons
+          path: definition-comparisons
+      - uses: actions/download-artifact@v4
+        with:
+          name: minimizer-memory
+          path: research-memory/reuse
+      - uses: actions/cache/restore@v4
+        with:
+          path: .minimizer-cache/snapshot.json
+          key: ai-work-v1-${{ github.ref_name }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            ai-work-v1-${{ github.ref_name }}-
+      - name: Minimize repeated reading and isolate open decisions
+        run: |
+          python3 -m unittest discover -s scripts -p test_ai_work_minimizer.py
+          python3 scripts/ai_work_minimizer.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ai-work-minimizer
+          path: ai-work-minimizer/
+          if-no-files-found: error
+      - uses: actions/cache/save@v4
+        with:
+          path: .minimizer-cache/snapshot.json
+          key: ai-work-v1-${{ github.ref_name }}-${{ github.run_id }}-${{ github.run_attempt }}

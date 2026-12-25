@@ -270,6 +270,8 @@ def build(out):
         '','### First tasks','']
     for n,row in enumerate(queue['queue'],1):
         packet = packets.packet(n,row)
+        packet['minimizer'] = dict(artifact='ai-work-minimizer',page='pages/'+row['page']+'.md',
+                                   key=row['task_key'],status='Check same-run minimize job and current work state')
         packet['formulations'] = dict(artifact='recurring-formulations',path='pages/'+row['page']+'.md',
                                       revision=queue['revision'],status='Check same-run formulations job. Verify contexts.')
         packet['memory'] = dict(workflow='EBS research memory',artifact='research-memory',

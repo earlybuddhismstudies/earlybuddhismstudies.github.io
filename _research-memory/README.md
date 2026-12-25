@@ -36,3 +36,16 @@ The formulations job reuses the same run's core Bilara index and builds revision
 A segment match requires at least two study keys and two discourse IDs linked by precise references. Concept subpages count as one study and Vinaya chapters share their parent. The Research Findings hub aggregates its individual thesis lists. Other page paths are separate keys. A broad reference can only suggest reading. Where a page has any precise citation to a discourse it receives no additional broad matches for that discourse. Unlinked occurrences of retained wording are supplied for context.
 
 The search covers the Pāli core without headings. Five-token complete segments and eight-token windows use the existing pericope tokenizer. Each seed extends while every occurrence agrees, with complete segments retained separately when necessary. The result is a candidate index, not an exhaustive list of variants. It does not span segment boundaries, reconstruct abbreviations, align translations or establish doctrinal identity. Check the original before quoting. Never transfer an interpretation without checking the speakers, surrounding argument, exclusions and contrary readings.
+
+## AI Work Minimizer
+
+Use the ai-work-minimizer artifact of a successful Concept quality audit. Match stats.json to the requested revision and refresh the live shared work report and lease before acting. No model is called by this job.
+
+    python3 read.py concept/sanna register
+    python3 read.py texts/an11.12.html --changes --all
+
+Pass a task key to inspect a single question. The default retains outstanding tasks. Page briefs are available under pages/ even without a queue entry. Expand only the relevant task, memory card, parallel-library source unit and full discourse in the corresponding artifacts. Treat previous interpretations as scoped to their original question. Technical preparation never verifies doctrine.
+
+GitHub checks task and source versions, groups shared parallel retrieval, checks previous finding anchors and editions, and records the work state at build time. The source-unit totals measure grouping potential. They are not measurements of token use, billing or eliminated reviews. Inspect source-units.json for all task keys per pair. changes.json preserves the queue's snapshot decisions and removed keys. Unmatched and legacy decisions remain subject to review.
+
+Use gates.json only for routine scans. automated-only means the technical scan found no queue row or open/recheck signal. no-new-trigger means outstanding tasks have unchanged fingerprints. inspect-flags and check-baseline need investigation. wait reflects an active lease at build time. inspect-delta includes new or changed tasks. A missing cache yields a full baseline. The cached snapshot is the last available build, not a human review. Respect explicit study requests and scheduled backlog work regardless of gate. No schedules, publications, lease or review decisions are modified by this job.
