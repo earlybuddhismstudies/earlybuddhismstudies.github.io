@@ -43,6 +43,7 @@ on:
       - 'scripts/build-parallel-index.py'
       - 'scripts/*concept_sources.py'
       - 'scripts/*concept_quotes.py'
+      - 'scripts/*source_verification.py'
       - 'scripts/*concept_registers.py'
       - 'scripts/*all_registers.py'
       - 'scripts/concept_pericopes.py'
@@ -211,7 +212,18 @@ jobs:
           path: concept-passages.json
           retention-days: 1
           if-no-files-found: error
+      - run: python3 -m unittest discover -s scripts -p test_source_verification.py
       - run: python3 scripts/check_concept_quotes.py corpus.sqlite
+      - name: Compare earlier Bilara sources and verify marked passages
+        run: |
+          PREVIOUS=608381e63a2bfbcdaa81e2624ab7fa5fc39a8eb6
+          git -C bilara fetch --no-tags --depth=1 --filter=blob:none origin "$PREVIOUS"
+          python3 scripts/source_verification.py "$PREVIOUS"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: source-verification
+          path: source-verification.json
+          if-no-files-found: error
       - uses: actions/upload-artifact@v4
         if: always()
         with:

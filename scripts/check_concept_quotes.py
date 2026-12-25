@@ -10,6 +10,7 @@ import unicodedata
 from urllib.parse import unquote, urlsplit
 
 from check_concept_quality import ROOT
+from source_verification import declared, editorial
 
 REF = re.compile(r'\b((?:dn|mn|sn|an|dhp|snp|kp|iti|ud|thag|thig)\s*\d[\d.-]*:\d[\d.-]*[a-z]?)\b', re.I)
 PARA = re.compile(r'<p\b[^>]*\bclass=["\']pali["\'][^>]*>(.*?)</p>', re.S | re.I)
@@ -229,6 +230,18 @@ def audit(db, inventory):
             if status == 'unpaired':
                 row.update(triage(db, page, offset, text))
                 status = row['status']
+            explicit = re.match(r'<p\b[^>]*\bdata-bilara="([^"]*)"[^>]*>',page[offset:offset+1500])
+            if explicit:
+                check = declared(db,explicit[1],text)
+                if ref and ref.split('–')[0]!=check['refs'][0]:
+                    raise ValueError('Conflicting declared citation '+path)
+                row = dict(path=path,offset=offset,ref=ref,**check)
+                status = row['status']
+            elif status=='unresolved':
+                check = editorial(db,page,offset,text)
+                if check:
+                    row.update(check)
+                    status = row['status']
             if shown and shown != ref and shown.split('–')[0] != ref.split('–')[0] and not ref.startswith(shown + '.'):
                 row['label_conflict'] = shown
             totals[status] += 1
