@@ -6,19 +6,23 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import assert from 'node:assert/strict';
 import { illustrationAuditExpression, illustratedArticlePaths } from './illustration-layout-audit.mjs';
+import { conceptArtAuditExpression, conceptArticlePaths } from './concept-art-audit.mjs';
 
 const base = process.argv[2] || 'http://127.0.0.1:8765';
 const executable = process.argv[3] || 'google-chrome';
 const options = process.argv.slice(4);
 const option = key => options.find(value => value.startsWith(key + '='))?.slice(key.length + 1);
 const illustrationsOnly = options.includes('--illustrations-only');
+const conceptsOnly = options.includes('--concept-art-only');
 const illustrationOutput = option('--illustration-output');
 const illustrationWidths = (option('--illustration-widths') || '390,1280,1920').split(',').map(Number);
 assert.ok(illustrationWidths.every(width => Number.isInteger(width) && width >= 320 && width <= 2560));
 const illustrationReports = [], illustrationVisits = new Set();
-const extraPages = option('--illustration-path') ? [option('--illustration-path')] : await illustratedArticlePaths();
-if (illustrationsOnly && !extraPages.length) {
-  console.log('No changed illustrated articles require a browser check.');
+const conceptReports = [];
+const conceptPages = option('--illustration-path') && !conceptsOnly ? [] : await conceptArticlePaths();
+const extraPages = conceptsOnly ? [] : option('--illustration-path') ? [option('--illustration-path')] : await illustratedArticlePaths();
+if ((illustrationsOnly || conceptsOnly) && !extraPages.length && !conceptPages.length) {
+  console.log('No changed illustrated articles or concept openings require a browser check.');
   process.exit(0);
 }
 const profile = await mkdtemp(join(tmpdir(),'ebs-scroll-'));
@@ -82,7 +86,7 @@ try{
   }
   // A deliberately bad whole-figure float must fail even though it fits the
   // viewport. This prevents a future no-op or overflow-only audit from passing.
-  for (const width of [390, 1440]) {
+  for (const width of conceptsOnly ? [] : [390, 1440]) {
     await call('Emulation.setDeviceMetricsOverride', { width, height: 900, deviceScaleFactor: 1, mobile: false });
     await call('Page.navigate', { url: base + '/.github/fixtures/illustration-layout-smoke.html' });
     await waitFor(() => evaluate('document.readyState==="complete" && !!document.getElementById("fixture-compact")'), 'illustration regression fixture');
@@ -178,6 +182,8 @@ try{
     assert.ok(visual.links>0&&visual.targets,name+' contents destinations resolve');
     assert.ok(visual.compactContents,name+' contents starts compact');
     assert.ok(visual.titleFits&&!visual.overflow,name+' title and reading page fit the viewport');
+    const opening = await evaluate(conceptArtAuditExpression());
+    assert.deepEqual(opening.errors, [], name + ' article opening illustration: ' + JSON.stringify(opening));
     const chapter=await evaluate(`(()=>{
       const article=document.querySelector('.concept-magazine-article');
       const compact=document.querySelector('.mobile-toc');
@@ -218,7 +224,7 @@ try{
       (preserved.pairedQuotations?', '+preserved.pairedQuotations+' paired source quotations':'')+
       ', chapter navigation, central illustration and Focus mode');
   }
-  const cases=illustrationsOnly ? [] : [
+  const cases=illustrationsOnly || conceptsOnly ? [] : [
     // Run before other pages so the initial deep link also starts with a fresh font cache.
     ['Magazine initial source link','/study/uposatha/index.html#unique-formulations',1440,900,false,true,true],
     ['Home','/',390,844,true],
@@ -310,6 +316,8 @@ try{
         assert.equal(visual.tables,4,name+' four evidence and glossary tables');
         assert.equal(visual.images.length,3,name+' three illustrations');
         assert.ok(visual.images.every(([w,h])=>w===1536&&h===1024),name+' images decoded');
+        const opening = await evaluate(conceptArtAuditExpression({ expectedSource: '/assets/lotus/anapanasati/training.webp' }));
+        assert.deepEqual(opening.errors, [], name + ' existing article opening artwork: ' + JSON.stringify(opening));
         assert.equal(visual.definitionLinks,17,name+' definition map entries');
         assert.ok(visual.linked&&visual.allFit,name+' definition targets and responsive figures');
         assert.equal(visual.stepLinks,16,name+' source-linked Pāli steps');
@@ -403,6 +411,38 @@ try{
       console.error(name+' '+width+'px FAIL: '+error.message+' | '+JSON.stringify(s));
     }
   }
+  // The directory, rather than a hard-coded sample, defines this coverage.
+  // One load per concept then both resize directions exercise the old rail/
+  // mobile-title relocation failure without repeating the full interaction suite.
+  for (const path of conceptPages) {
+    try {
+      await call('Emulation.setDeviceMetricsOverride', { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false });
+      await call('Page.navigate', { url: base + path });
+      await waitFor(() => evaluate('location.pathname===' + JSON.stringify(path) +
+        ' && document.documentElement.dataset.ebsConceptMagazineReady==="1" && document.documentElement.dataset.ebsLayoutReady==="1" && getComputedStyle(document.body).visibility==="visible"'),
+      path + ' concept opening ready');
+      const expectedSource = path === '/study/anapanasati/index.html' ? '/assets/lotus/anapanasati/training.webp' : undefined;
+      const rows = [];
+      for (const width of [1440, 390, 1440]) {
+        await call('Emulation.setDeviceMetricsOverride', { width, height: width < 600 ? 844 : 900, deviceScaleFactor: 1, mobile: width < 600 });
+        const report = await evaluate(conceptArtAuditExpression({ expectedSource }));
+        rows.push(report);
+        conceptReports.push({ path, visit: rows.length, ...report });
+        assert.deepEqual(report.errors, [], path + ' ' + width + 'px concept artwork: ' + JSON.stringify(report));
+        assert.equal(report.opening.source, rows[0].opening.source, path + ' same opening artwork after resizing');
+        if (rows.length < 3 && illustrationOutput && ['/study/anapanasati/index.html', '/study/avijja/index.html', '/study/sukha/index.html'].includes(path)) {
+          await evaluate('(()=>{const section=document.querySelector("img[data-concept-opening-art]").closest("section"); window.scrollTo({top:scrollY+section.getBoundingClientRect().top-85,behavior:"instant"});})()');
+          await captureCurrent('concept-opening-' + path.split('/')[2] + '-' + width + '.png');
+        }
+      }
+      console.log(path + ' PASS: one article opening image, no rail/title image; desktop → mobile → desktop');
+    } catch (error) {
+      failures++;
+      console.error(path + ' FAIL: ' + error.message);
+      await captureCurrent('failure-concept-opening-' + path.split('/')[2] + '.png');
+    }
+  }
+  if (conceptPages.length) console.log('Concept opening artwork coverage: ' + conceptPages.length + ' indexed pages; two viewport widths and return resize.');
   // New and remodeled illustrated articles are selected independently of the
   // fixed navigation matrix and independently of template metadata changes.
   for (const path of extraPages) for (const width of illustrationWidths) {
@@ -444,7 +484,7 @@ try{
       console.error(path + ' ' + width + 'px FAIL: ' + error.message);
     }
   }
-  if (!illustrationsOnly) assert.ok(scrollTests>=5,'Not enough long-page scroll tests');
+  if (!illustrationsOnly && !conceptsOnly) assert.ok(scrollTests>=5,'Not enough long-page scroll tests');
   if(failures)process.exitCode=1;
 }catch(error){
   browserFailure = error;
@@ -458,6 +498,11 @@ try{
       passed: !browserFailure && !process.exitCode, error: browserFailure?.message || null,
       scope: 'Actual reading-column geometry at requested mobile/desktop widths; visual editorial review remains separate.',
       results: illustrationReports,
+    }, null, 2) + '\n');
+    await writeFile(join(illustrationOutput, 'concept-art-report.json'), JSON.stringify({
+      passed: !browserFailure && !process.exitCode,
+      scope: 'Indexed concept article openings on desktop and mobile, including return resize; drawing style is reviewed separately.',
+      selectedPages: conceptPages, results: conceptReports,
     }, null, 2) + '\n');
   }
   socket?.close();chrome.kill();

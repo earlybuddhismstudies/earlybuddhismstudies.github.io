@@ -1,7 +1,7 @@
 /* Present existing Concept Studies with the approved magazine reading rhythm.
    This module moves existing DOM nodes only. Research text, source pairs,
    stable IDs, review records and the full research disclosure stay intact. */
-import {conceptImage} from '/assets/white-lotus.js?v=concept-magazine-2';
+import {conceptImage} from '/assets/white-lotus.js?v=concept-opening-art-1';
 const declaredTemplateVersion = document.querySelector('meta[name="ebs-template-version"]')?.content;
 const templateAssetVersion = /^[A-Za-z0-9][A-Za-z0-9._-]{0,100}$/.test(declaredTemplateVersion || '') ? declaredTemplateVersion : 'concept-magazine-3';
 
@@ -45,18 +45,31 @@ function readerShellReady() {
   });
 }
 
-function preserveArtworkPlacement(figure, image) {
+function preserveArtworkPlacement(image, figure = null) {
+  image.dataset.conceptOpeningArt = figure ? 'shared' : 'custom';
+  image.loading = 'eager';
+  image.decoding = 'async';
   const place = () => {
-    if (!figure.isConnected) return;
-    image.classList.remove('wl-art');
-    image.classList.add('concept-magazine-art');
-    image.style.maxWidth = '';
-    if (image.parentElement !== figure) figure.append(image);
+    if (figure?.isConnected) {
+      image.classList.remove('wl-art');
+      image.classList.add('concept-magazine-art');
+      image.style.maxWidth = '';
+      if (image.parentElement !== figure) figure.append(image);
+    }
+    // Older cached shells may have made a second registry image. Preserve the
+    // authored opening and discard only shell-owned rail/title illustrations.
+    for (const duplicate of document.querySelectorAll(
+      '.evidence-rail .wl-context > img, .article-heading > img[data-concept-art], body > .wl-rail img[data-concept-art]'
+    )) if (duplicate !== image) duplicate.remove();
   };
   // Cached shell versions may still have an older synchronous image handler.
   // Reassert ownership after every handler has run, using the same image node.
   matchMedia('(max-width:980px)').addEventListener('change', () => requestAnimationFrame(place));
   place();
+}
+
+function openingImage(overview) {
+  return overview?.querySelector('img[data-concept-opening-art], .concept-magazine-illustration img, figure img, img[src*="/assets/lotus/"]');
 }
 
 function stylesheet() {
@@ -79,11 +92,19 @@ function stylesheet() {
 
 function paragraphsBesideArtwork(article, overview) {
   if (!overview) return;
+  const existing = openingImage(overview);
+  if (existing) {
+    // A composed opening (for example Ānāpānasati) already fulfils the image
+    // requirement. Keep its figure, caption and surrounding prose together.
+    preserveArtworkPlacement(existing, existing.closest('.concept-magazine-illustration'));
+    return;
+  }
   const lead = [...overview.children].find(node => node.tagName === 'P' &&
     !node.matches('[lang], .reader-scope, .scope-note, .meta, .kicker') && words(node) >= 20);
-  if (!lead) return;
-  lead.classList.add('concept-magazine-lead');
-  const image = document.querySelector('img[data-concept-art]') || conceptImage(location.pathname);
+  lead?.classList.add('concept-magazine-lead');
+  const image = document.querySelector(
+    '.article-heading img[data-concept-art], .evidence-rail img[data-concept-art], body > .wl-rail img[data-concept-art]'
+  ) || conceptImage(location.pathname);
   if (image) {
     const figure = document.createElement('figure');
     figure.className = 'concept-magazine-illustration';
@@ -93,14 +114,22 @@ function paragraphsBesideArtwork(article, overview) {
     image.loading = 'eager';
     image.decoding = 'async';
     figure.append(image);
-    if (words(lead) <= 140) {
+    if (lead && words(lead) <= 140) {
       const opening = document.createElement('div');
       opening.className = 'concept-magazine-opening';
       lead.before(opening);
       opening.append(lead, figure);
-    } else lead.after(figure);
-    preserveArtworkPlacement(figure, image);
+    } else if (lead) lead.after(figure);
+    else {
+      // Short and newly generated introductions still receive their picture;
+      // image placement must not depend on a paragraph reaching a word count.
+      const start = overview.querySelector(':scope > h2');
+      if (start) start.after(figure);
+      else overview.prepend(figure);
+    }
+    preserveArtworkPlacement(image, figure);
   }
+  if (!lead) return;
   // Only consecutive, independently readable introduction paragraphs qualify.
   // Keep the text nodes between them so punctuation and whitespace are retained.
   const first = (lead.closest('.concept-magazine-opening') || lead).nextElementSibling;
@@ -277,22 +306,26 @@ async function enhance() {
     root.dataset.ebsConceptMagazineReady = 'not-applicable';
     return;
   }
-  if (document.body?.classList.contains('ana-editorial-pilot')) {
+  // Start independently of which version built the base reader. An early call
+  // waits for the real DOM instead of permanently caching "not applicable".
+  const {article, masthead} = await readerLayoutReady();
+  if (document.body.classList.contains('ana-editorial-pilot')) {
+    const overview = [...article.children].find(node => node.tagName === 'SECTION');
+    paragraphsBesideArtwork(article, overview);
     root.dataset.ebsConceptMagazineMode = 'pilot';
     root.dataset.ebsConceptMagazineReady = '1';
     return;
   }
-  // Start independently of which version built the base reader. An early call
-  // waits for the real DOM instead of permanently caching "not applicable".
-  const {article, masthead} = await readerLayoutReady();
   await stylesheet();
   if (document.body.classList.contains('concept-magazine-page')) {
     // A previous module version may already have completed the presentation.
     // Reuse it and protect its existing artwork without duplicating any nodes.
     for (const figure of document.querySelectorAll('.concept-magazine-illustration')) {
       const image = figure.querySelector('img[data-concept-art]');
-      if (image) preserveArtworkPlacement(figure, image);
+      if (image) preserveArtworkPlacement(image, figure);
     }
+    const overview = [...article.children].find(node => node.tagName === 'SECTION');
+    paragraphsBesideArtwork(article, overview);
     // Reuse earlier subnav lists, but install the current reading-line update.
     contents(article);
   } else {

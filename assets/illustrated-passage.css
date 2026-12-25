@@ -75,7 +75,7 @@ body figure.ebs-illustrated-passage > figcaption a {
 }
 
 /* Query this figure's own reading measure, not the viewport or a wider rail
-   layout. At 560px, the 28% image and 20px gap leave about 383px for prose.
+   layout. At 560px, the 38% image and 20px gap leave about 327px for prose.
    The body encloses the float, so the caption and next topic always clear it. */
 @container ebs-illustrated-passage (min-width: 560px) {
   body figure.ebs-illustrated-passage:not(.ebs-illustrated-passage--stacked) > .ebs-illustrated-passage__body {
@@ -83,7 +83,7 @@ body figure.ebs-illustrated-passage > figcaption a {
   }
   body figure.ebs-illustrated-passage:not(.ebs-illustrated-passage--stacked) > .ebs-illustrated-passage__body > .ebs-illustrated-passage__image {
     float: right;
-    width: min(28%, 15rem);
+    width: min(38%, 18rem);
     margin: .15rem 0 .5rem 1.25rem;
   }
   body figure.ebs-illustrated-passage:not(.ebs-illustrated-passage--stacked) > .ebs-illustrated-passage__body > p {
