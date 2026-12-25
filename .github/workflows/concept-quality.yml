@@ -24,6 +24,8 @@ on:
       - 'scripts/*concept_quality.py'
       - 'scripts/*concept_definitions.py'
       - 'scripts/*definition_summaries.py'
+      - 'scripts/*indic_definitions.py'
+      - 'scripts/indic-terms.tsv'
       - 'scripts/*agama_definitions.py'
       - 'scripts/agama_reader.py'
       - 'scripts/agama-terms.json'
@@ -403,4 +405,32 @@ jobs:
         with:
           name: agama-definitions
           path: agama-definitions/
+          if-no-files-found: error
+  witnesses:
+    needs: priorities
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: definition-summaries
+          path: definition-summaries
+      - uses: actions/download-artifact@v4
+        with:
+          name: research-relations
+          path: research-relations
+      - name: Check fragment boundaries and search pinned discourse files
+        run: |
+          python3 -m unittest discover -s scripts -p test_indic_definitions.py
+          git init -q sc-data
+          git -C sc-data remote add origin https://github.com/suttacentral/sc-data.git
+          git -C sc-data fetch --depth 1 --filter=blob:none origin c36ef7d039acb7ec7b17ad0c0293b5a7755817c5
+          git -C sc-data sparse-checkout set --no-cone /html_text/san/sutta/sf/ /html_text/san/sutta/uv/ /html_text/san/sutta/uvs/ /html_text/xct/sutta/d/ /html_text/xct/sutta/uv-kg/ /html_text/pgd/sutta/
+          git -C sc-data checkout -q --detach FETCH_HEAD
+          python3 scripts/indic_definitions.py sc-data definition-summaries research-relations/parallel-index.json indic-tibetan-definitions
+      - uses: actions/upload-artifact@v4
+        with:
+          name: indic-tibetan-definitions
+          path: indic-tibetan-definitions/
           if-no-files-found: error
