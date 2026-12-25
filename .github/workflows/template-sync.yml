@@ -23,6 +23,7 @@ on:
       - 'scripts/template-rules.json'
       - 'scripts/template_sync.py'
       - 'scripts/test_template_sync.py'
+      - 'scripts/test_template_pages_build.py'
       - 'scripts/test_back_to_top_browser.mjs'
       - 'scripts/request_template_pages_build.py'
       - 'scripts/*concept_quality.py'
@@ -56,6 +57,8 @@ jobs:
         run: |
           test -s scripts/test_template_sync.py
           python3 -m unittest discover -s scripts -p test_template_sync.py
+          test -s scripts/test_template_pages_build.py
+          python3 -m unittest discover -s scripts -p test_template_pages_build.py
       - name: Apply the rules in the audit workspace
         run: python3 scripts/template_sync.py --apply --report-dir "$RUNNER_TEMP/template-sync/applied"
       - name: Verify that reapplying makes no changes

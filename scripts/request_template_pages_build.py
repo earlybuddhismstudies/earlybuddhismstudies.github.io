@@ -10,7 +10,7 @@ import os
 from pathlib import Path
 import re
 import subprocess
-from urllib.parse import quote, urlsplit
+from urllib.parse import quote
 
 
 API_VERSION = "2022-11-28"
@@ -42,19 +42,22 @@ def validate_site(repository_data, site, branch="main"):
         raise ValueError("Pages must publish the repository root on the template branch")
 
 
-def validate_request(repository, response):
+def validate_request(response):
     if not isinstance(response, dict):
         raise ValueError("Pages returned an invalid build response")
-    if response.get("status") not in {"queued", "building", "built"}:
+    status = response.get("status")
+    if not isinstance(status, str) or status not in {"queued", "building", "built"}:
         raise ValueError("Pages did not acknowledge a build request")
-    url = urlsplit(response.get("url", ""))
-    expected = r"/repos/" + re.escape(repository) + r"/pages/builds/(?:latest|[0-9]+)"
-    if (url.scheme != "https" or url.netloc != "api.github.com"
-            or not re.fullmatch(expected, url.path) or url.query or url.fragment):
-        raise ValueError("Pages returned an unexpected build URL")
-    error = response.get("error") or {}
-    if not isinstance(error, dict) or error.get("message"):
+    error = response.get("error")
+    if error is not None and (not isinstance(error, dict) or error.get("message")):
         raise ValueError("Pages reported a build error")
+    # The authenticated, fixed POST endpoint establishes the request's origin.
+    # Its optional URL is opaque receipt metadata, never a request destination.
+
+
+def save_record(path, record):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
 def main():
@@ -76,7 +79,9 @@ def main():
 
     record = {"repository": args.repository, "branch": args.branch,
               "mode": args.mode, "requested_commit": args.commit,
-              "status": "not-requested", "deployment_verified": False}
+              "status": "not-requested", "request_attempted": False,
+              "request_http_success": None, "request_accepted": False,
+              "deployment_verified": False}
     try:
         repository_data = api(args.repository)
         site = api(args.repository, "/pages")
@@ -91,19 +96,31 @@ def main():
             head = api(args.repository, "/git/ref/heads/" + quote(args.branch, safe=""))
             if (head.get("object") or {}).get("sha") != args.commit:
                 raise ValueError("The branch advanced after the template commit; no build was requested")
+            record.update(status="requesting", request_attempted=True)
+            save_record(args.output, record)
             response = api(args.repository, "/pages/builds", method="POST")
-            validate_request(args.repository, response)
-            record.update(status="accepted", build_status=response["status"], build_url=response["url"])
+            record.update(status="response-received", request_http_success=True, build_receipt=response)
+            if isinstance(response, dict):
+                record.update(build_status=response.get("status"), build_url=response.get("url"))
+            # Persist the complete acknowledgement before interpreting it. An
+            # interpretation error must not hide a successful request or invite
+            # a blind retry of a build already queued by GitHub.
+            save_record(args.output, record)
+            print(json.dumps({"event": "pages-build-response", "status": record.get("build_status"),
+                              "url": record.get("build_url"), "request_http_success": True}, ensure_ascii=False))
+            validate_request(response)
+            record.update(status="accepted", request_accepted=True)
             print("GitHub Pages build request accepted; deployment is tracked by the Pages workflow.")
         else:
             record["status"] = "source-checked"
             print("Existing GitHub Pages publishing source checked.")
     except (RuntimeError, ValueError, TypeError, KeyError) as error:
         record.update(status="error", error=str(error))
+        if record["request_attempted"]:
+            record["retry_note"] = "A build request was attempted. Inspect its stored receipt and existing Pages runs before retrying."
         raise SystemExit(str(error)) from error
     finally:
-        args.output.parent.mkdir(parents=True, exist_ok=True)
-        args.output.write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        save_record(args.output, record)
 
 
 if __name__ == "__main__":
