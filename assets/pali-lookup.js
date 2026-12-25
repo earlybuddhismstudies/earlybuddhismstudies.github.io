@@ -6,7 +6,8 @@ if(window.EBSPaliLookup)return;
 const API=window.EBSPaliLookup={scan:()=>{}};
 window.wikiConceptDictionary=API;
 const norm=s=>s.normalize('NFC').toLowerCase().replace(/ṁ/g,'ṃ');
-const wordRE=/[a-zA-ZāīūṅñṭḍṇḷṃṁĀĪŪṄÑṬḌṆḶṂṀ]+/g;
+// Match complete Unicode words so names such as Mahīśāsaka cannot yield a Pāli fragment.
+const wordRE=/\p{L}[\p{L}\p{M}]*/gu;
 const prose=new Set('anatta anicca dukkha sukha kamma dhamma sati bhava jhana jati kusala akusala nirodha magga citta phassa vedana upadhi lobha dosa moha chanda cetana samatha vipassana samadhi metta mudita upekkha nekkhamma anussati paritta rakkha sotapatti appamada bhikkhu arahant nibbana tanha vitakka vicara nimitta ayatana brahmavihara brahmacariya'.split(' '));
 const ordinaryEnglish=new Set(['that','this','some','more','most','same','such','then','than','what','with','from','into','here','there','does','done','have','very','like','only','name','made','main','form','word','text','read','note','part','path','mind','body','view','real','true','well','will','time','case','life','mean','sense','state']);
 const explicit='[lang="pi"],[lang="pli"],[lang^="pi-"],[data-pali-text],.pali,.pali-line,#passage .parallel > :first-child';
