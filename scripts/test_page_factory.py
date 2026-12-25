@@ -571,11 +571,20 @@ class PageFactoryTests(unittest.TestCase):
         self.assertEqual(self.execute('verify')['errors'], [])
 
     def test_demo_renders_three_unpublished_templates_only(self):
+        source_art = self.root / 'assets/lotus/concepts/anapanasati.webp'
+        source_art.parent.mkdir(parents=True)
+        Image.new('RGB', (540, 360), 'white').save(source_art, format='WEBP')
+        original_registry = (self.root / 'assets/white-lotus.js').read_bytes()
         report = factory.demo(self.root, self.out)
         self.assertEqual(report['summary']['draft'], 3)
         self.assertEqual(len(list((self.out / 'previews').rglob('*.html'))), 3)
         self.assertEqual(report['changes'], [])
         self.assertFalse((self.root / '_page_requests').exists())
+        preview = self.out / 'previews'
+        self.assertIn('["page-factory-demo",', (preview / 'assets/white-lotus.js').read_text())
+        self.assertEqual((preview / 'assets/lotus/concepts/page-factory-demo.webp').read_bytes(), source_art.read_bytes())
+        self.assertEqual((self.root / 'assets/white-lotus.js').read_bytes(), original_registry)
+        self.assertFalse((self.root / 'assets/lotus/concepts/page-factory-demo.webp').exists())
         for path in (self.out / 'previews').rglob('*.html'):
             html = path.read_text()
             self.assertIn('noindex,nofollow', html)

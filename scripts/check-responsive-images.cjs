@@ -21,6 +21,8 @@ async function local(route){
 // A generic fallback can load successfully while still being the wrong picture.
 function expectedArt(file) {
  if (/^themes\/vinaya\/[^/]+\.html$/.test(file)) return 'themes/vinaya-ethical-purification';
+ // The editorial pilot supplies its own source-cited opening composition.
+ if (file==='study/anapanasati/index.html') return 'anapanasati/training';
  const study = file.match(/^study\/([^/]+)\/index\.html$/);
  const discourse = file.match(/^texts\/([a-z]+\d[\d.-]*)\.html$/);
  if (study && directory.includes('href="/'+file+'"')) return 'concepts/'+study[1];
@@ -48,19 +50,22 @@ function review(file,grid,c) {
   if(paths.length<10||new Set(paths.map(im=>im.src)).size!==paths.length) issues.push('path illustrations');
  }
  if(grid && (!c.rows||visible.filter(im=>im.src.includes('/similes/')).length!==c.rows)) issues.push('gallery count');
+ if(c.conceptArt) issues.push(...c.conceptArt.errors);
  for(const im of c.images) if(im.issues.length) issues.push(im.src+' '+im.issues.join(', '));
  return issues;
 }
 
 async function inspect(page,file,grid){
  const url=origin+'/'+file.replace(/index\.html$/,'');
+ const concept=/^study\/[^/]+\/index\.html$/.test(file)&&directory.includes('href="/'+file+'"');
+ const conceptAudit=concept?(await import('./concept-art-audit.mjs')).auditConceptArtwork:null;
  await page.setViewportSize({width:390,height:844});
 
  await page.goto(url,{waitUntil:'load',timeout:120000});
- await page.waitForFunction(()=>document.querySelector('.wl-art'),null,{timeout:120000});
- if(/^study\/[^/]+\/index.html$/.test(file)&&directory.includes('href="/'+file+'"')){
-  await page.waitForSelector('body.concept-article-page',{timeout:120000});
- }
+ if(concept){
+  await page.waitForFunction(()=>document.documentElement.dataset.ebsConceptMagazineReady==='1'&&
+    document.querySelector('.article-flow img[data-concept-opening-art]'),null,{timeout:120000});
+ }else await page.waitForFunction(()=>document.querySelector('.wl-art'),null,{timeout:120000});
  if(file==='similes.html'){
   const mode=grid?'grid':'list';
   if(await page.locator('#simile-list').getAttribute('data-view')!==mode)await page.locator('button[data-view="'+mode+'"]').click({timeout:120000});
@@ -93,7 +98,9 @@ async function inspect(page,file,grid){
     const rail=!!img.closest('.wl-rail,.evidence-rail');
     if(/\/lotus\/(themes|suttas|concepts)\//.test(src)){
      if(!visible||!img.alt||css.maskImage!=='none')issues.push('study art');
-     if(innerWidth>980?!rail:img.dataset.conceptArt?img.previousElementSibling?.tagName!=='H1':!img.closest('.ts-hero,.faq-hero,.world-hero'))issues.push('placement');
+     // Concept openings are checked by the shared article audit below.
+     if(!document.body.classList.contains('concept-article-page')&&
+       (innerWidth>980?!rail:img.dataset.conceptArt?img.previousElementSibling?.tagName!=='H1':!img.closest('.ts-hero,.faq-hero,.world-hero')))issues.push('placement');
     }
     if(img.matches('.pg-illustration')&&(!visible||!img.alt||!img.closest('.path-guide')))issues.push('path placement');
     if(img.matches('.simile-illustration')&&(!visible||!img.closest('a')?.textContent.trim()||!img.closest('a')?.pathname.endsWith('/'+src.split('/').pop().replace('.webp','.html'))))issues.push('gallery');
@@ -101,6 +108,7 @@ async function inspect(page,file,grid){
    });
    return {images,reading:document.body.dataset.view==='read',win:innerWidth,scroll:document.documentElement.scrollWidth,rows:document.querySelectorAll('.simile-title').length};
   });
+  if(conceptAudit)data.conceptArt=await page.evaluate(conceptAudit,{expectedSource:'/assets/lotus/'+expectedArt(file)+'.webp'});
   if(checks.length===widths.length){
    const back=review(file,grid,{width,...data});
    if(back.length)throw Error('Return to mobile: '+back.join(', '));

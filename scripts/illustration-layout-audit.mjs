@@ -99,7 +99,7 @@ export async function auditIllustrationLayout(options = {}) {
     const gap = Math.max(0, imageRect.bottom - bottom);
     const limit = Math.max(96, 3 * lineHeight);
     const metric = { id: label(owner), mode, readingWidth: Math.round(rect(owner).width),
-      illustrationHeight: Math.round(imageRect.height), emptyBelowProse: Math.round(gap),
+      illustrationWidth: Math.round(imageRect.width), illustrationHeight: Math.round(imageRect.height), emptyBelowProse: Math.round(gap),
       allowedGap: Math.round(limit) };
     result.figures.push(metric);
     // Both an absolute and proportional excess must be present. Small natural

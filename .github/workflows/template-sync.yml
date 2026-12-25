@@ -29,6 +29,7 @@ on:
       - 'scripts/test_template_pages_build.py'
       - 'scripts/test_back_to_top_browser.mjs'
       - 'scripts/illustration-layout-audit.mjs'
+      - 'scripts/concept-art-audit.mjs'
       - '.github/fixtures/illustration-layout-smoke.html'
       - 'scripts/request_template_pages_build.py'
       - 'scripts/*page_factory_publish.py'
@@ -129,8 +130,8 @@ jobs:
           curl --retry 5 --retry-connrefused --retry-delay 1 -fsS http://127.0.0.1:8765/ >/dev/null
           chrome=$(command -v google-chrome || command -v chromium)
           # A content/CSS remodel may leave template metadata unchanged. Its
-          # focused illustration gate still runs, without repeating the full
-          # navigation suite. No changed illustrated pages means a cheap no-op.
+          # focused illustration and concept-opening gates still run without
+          # repeating the full navigation suite. Unrelated edits are a no-op.
           if [ "$TEMPLATE_CHANGED" = "true" ]; then
             node scripts/test_back_to_top_browser.mjs http://127.0.0.1:8765 "$chrome" 2>&1 | tee "$RUNNER_TEMP/template-sync/browser.log"
           else

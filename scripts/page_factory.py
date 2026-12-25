@@ -343,8 +343,8 @@ def render_request(root, request, bodies, *, draft=False):
     limitations = escape(str(research.get('limitations', 'Coverage and source review remain open.')))
     status = escape(str(research.get('status', 'preliminary')))
     banner = '<p class="ts-status" role="note"><strong>Unpublished template preview.</strong> This page is not a reviewed study or part of the public directory.</p>' if draft else ''
-    # Both public and preview illustrations use the existing rail/mobile
-    # placement. Plan writes an artifact-only registry overlay for draft art.
+    # Public and preview images use the shared placement for their page family:
+    # concept openings belong in the article. Draft art has a registry overlay.
     preview_art = ''
     styles = ['branches-v1.css', 'style.css', 'text-studies.css', 'analytical-models.css', 'sutta-study.css', 'study-sections.css']
     if family == 'concept':
@@ -356,7 +356,7 @@ def render_request(root, request, bodies, *, draft=False):
     if family == 'concept':
         # Prebuilt Concept pages bypass concept-article-layout.js. Supply its
         # actual shell contract so magazine chapters, responsive contents and
-        # the shared illustration rail work without rebuilding the article.
+        # the shared opening artwork work without rebuilding the article.
         common_header = '<header><div class="bar"><a class="brand" href="/index.html">Early Buddhism Studies</a><nav class="headnav" aria-label="Site navigation"><a href="/concepts.html">Concept Studies</a></nav></div></header>'
         toc = '<ol class="toc">' + ''.join(
             f'<li><a href="#{anchor}">{escape(name)}</a></li>'
@@ -872,6 +872,7 @@ def write_report(root, report_dir, report, previews):
 def demo(root, report_dir):
     """Technical previews only; no real subject is selected or registered."""
     report, previews = empty_report(root), {}
+    demo_artwork = None
     for family, ident in [('textual', 'mn999'), ('concept', 'page-factory-demo'), ('thematic', 'page-factory-theme-demo')]:
         request = {'schema_version': 1, 'family': family, 'id': ident, 'publication': 'draft',
                    'title': FAMILY_LABELS[family] + ' template demonstration',
@@ -880,6 +881,15 @@ def demo(root, report_dir):
                    'research': {'status': 'preliminary', 'scope': 'Renderer demonstration only.',
                                 'limitations': 'No source review or study content is represented.'},
                    'sections': []}
+        if family == 'concept':
+            # Exercise the same registry-based opening as real new pages.
+            # This borrowed picture and registry exist only in the unpublished
+            # artifact overlay; they are not a new approved study illustration.
+            request['illustration'] = {
+                'alt': 'Unpublished placement fixture using an existing Concept Studies illustration'}
+            previews['assets/white-lotus.js'] = insert_art_registry(
+                read_bytes(root, 'assets/white-lotus.js').decode('utf-8'), request)
+            demo_artwork = (artwork_path(request), read_bytes(root, 'assets/lotus/concepts/anapanasati.webp'))
         if family == 'thematic':
             request['sections'] = [{'id': 'overview', 'title': 'Overview'}, {'id': 'coverage', 'title': 'Research coverage'},
                                    {'id': 'connections', 'title': 'Connections'}]
@@ -894,6 +904,11 @@ def demo(root, report_dir):
     report['summary']['draft'] = 3
     report['plan_digest'] = change_digest([])
     write_report(root, report_dir, report, previews)
+    if demo_artwork:
+        relative, content = demo_artwork
+        destination = checked_path(Path(report_dir).resolve(), 'previews/' + relative)
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        destination.write_bytes(content)
     return report
 
 

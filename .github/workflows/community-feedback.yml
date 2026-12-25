@@ -9,6 +9,12 @@ on:
       - 'assets/research-feedback.css'
       - 'assets/community-dashboard.css'
       - 'assets/concept-magazine.css'
+      - 'assets/concept-article.css'
+      - 'assets/white-lotus.css'
+      - 'assets/pali-shell.css'
+      - 'assets/lotus-ink.css'
+      - 'assets/lotus/concepts/*.webp'
+      - 'assets/lotus/anapanasati/*.webp'
       - 'assets/anapanasati-*.css'
       - 'assets/illustrated-passage.css'
       - 'assets/editorial-theme.css'
@@ -20,7 +26,7 @@ permissions:
 jobs:
   feedback-coverage:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
         with:
@@ -40,7 +46,7 @@ jobs:
           "$chrome" --headless --no-sandbox --disable-gpu --disable-dev-shm-usage --virtual-time-budget=5000 --dump-dom http://127.0.0.1:8765/.github/fixtures/community-dashboard-smoke.html > /tmp/ebs-dashboard-smoke.html
           grep -F '<body data-result="pass"' /tmp/ebs-dashboard-smoke.html || { cat /tmp/ebs-dashboard-smoke.html; exit 1; }
 
-      - name: Check responsive reading controls and illustrated passages
+      - name: Check responsive reading controls, concept openings and illustrated passages
         env:
           EBS_ILLUSTRATION_BASE: ${{ github.event.before }}
         run: |

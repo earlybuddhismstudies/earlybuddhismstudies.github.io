@@ -36,13 +36,13 @@ The new-page factory accepts this semantic structure in reviewed fragments.
 
 - The complete figure aligns with the ordinary 70ch prose measure. Paragraphs
   inside use its available width, so the picture meets the actual reading edge.
-- At 560px of available figure width, the image floats right at 28% of the
-  measure, capped at 15rem, with 1.25rem of separation. The body contains the
+- At 560px of available figure width, the image floats right at 38% of the
+  measure, capped at 18rem, with 1.25rem of separation. The body contains the
   float, and the next topic cannot rise alongside it.
 - The caption always follows both the image and the prose. It uses their full
   available width instead of forming a tall narrow column under the picture.
-- Narrow columns stack all related paragraphs, the picture and then the
-  caption. Add `ebs-illustrated-passage--stacked` to the figure when an unusually
+- Narrow columns stack all related paragraphs, the picture (up to 15rem) and
+  then the caption. Add `ebs-illustrated-passage--stacked` to the figure when an unusually
   short explanation cannot balance even the compact image at a wide width.
 - Preserve aspect ratio, source links, meaningful alt text and section IDs.
   Do not combine this component with legacy split-grid or full-figure float
@@ -65,7 +65,9 @@ other semantic structures.
 new-page browser checks. It measures actual text lines and adjacent figures,
 checks that captions follow the complete body, and detects the unfilled area
 that appeared in the former rain and crossroads layout. It also checks the
-component's structure, image proportions and narrow-width fit.
+component's structure, image proportions and narrow-width fit. Its report
+records rendered illustration width and height so changes to picture size can
+be reviewed alongside the remaining space and caption placement.
 
 The existing workflow integrations select changed illustrated articles and
 shared layout changes as well as newly generated previews. A metadata-only
@@ -97,7 +99,11 @@ node scripts/test_back_to_top_browser.mjs http://127.0.0.1:8765 /path/to/chrome 
 
 Omit `--illustration-path` to use the changed-page selection. Without a usable
 comparison revision it falls back to the bounded inventory of illustrated
-articles. The Community feedback workflow runs these checks in its existing
+articles. The same browser runner also checks affected concept openings through
+`scripts/concept-art-audit.mjs`; shared presentation changes check the full
+concept directory on desktop and mobile, including the return resize. These
+checks require one opening illustration in the article and none in the rail or
+title heading. The Community feedback workflow runs these checks in its existing
 Chromium session and saves the screenshots and geometry report as workflow
 artifacts, including when a check fails. The factory's explicit technical-demo
 run inserts the same compact fixture in each of its three unpublished page
