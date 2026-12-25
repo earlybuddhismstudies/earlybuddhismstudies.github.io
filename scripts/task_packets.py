@@ -255,6 +255,8 @@ def build(out):
             summary = read(Path('definition-summaries')/slug/'summary.json')
             if summary['revision']!=queue['revision'] or summary['concept']!=slug:
                 raise ValueError('Wrong definition summary')
+            packet['chinese_search'] = dict(artifact='agama-definitions',path=slug+'/summary.md',
+                                            status='Check same-run agama job before use')
             packet['definitions'] = dict(path=slug+'/summary.md',artifact='definition-summaries',
                                          metrics=summary['metrics'],review_refs=summary['suggested_refs'])
         enrich(packet,row,locator,packets.pair)

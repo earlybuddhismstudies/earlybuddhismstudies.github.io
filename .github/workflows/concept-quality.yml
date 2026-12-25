@@ -24,6 +24,12 @@ on:
       - 'scripts/*concept_quality.py'
       - 'scripts/*concept_definitions.py'
       - 'scripts/*definition_summaries.py'
+      - 'scripts/*agama_definitions.py'
+      - 'scripts/agama_reader.py'
+      - 'scripts/agama-terms.json'
+      - 'scripts/cbeta_pilot.py'
+      - 'scripts/index-cbeta-parallels.py'
+      - 'scripts/*cbeta_corpus.py'
       - 'scripts/definition-candidates.py'
       - 'scripts/test_definition_candidates.py'
       - 'scripts/concept-definitions/**'
@@ -370,4 +376,31 @@ jobs:
         with:
           name: task-packets
           path: task-packets/
+          if-no-files-found: error
+  agama:
+    needs: priorities
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: definition-summaries
+          path: definition-summaries
+      - name: Test Chinese boundaries and definition search
+        run: |
+          python3 scripts/test_cbeta_corpus.py
+          python3 -m unittest discover -s scripts -p test_agama_definitions.py
+      - name: Search pinned Chinese Āgama XML in memory
+        run: |
+          git init -q /tmp/cbeta
+          git -C /tmp/cbeta remote add origin https://github.com/cbeta-org/xml-p5.git
+          git -C /tmp/cbeta fetch --depth 1 --filter=blob:none origin 7a838f655fbcc8232caccf9c155857e658452779
+          git -C /tmp/cbeta sparse-checkout set --no-cone /T/T01/T01n0001.xml /T/T01/T01n0026.xml /T/T02/T02n0099.xml /T/T02/T02n0100.xml /T/T02/T02n0101.xml /T/T02/T02n0125.xml
+          git -C /tmp/cbeta checkout -q --detach FETCH_HEAD
+          python3 scripts/agama_definitions.py /tmp/cbeta definition-summaries agama-definitions
+      - uses: actions/upload-artifact@v4
+        with:
+          name: agama-definitions
+          path: agama-definitions/
           if-no-files-found: error
