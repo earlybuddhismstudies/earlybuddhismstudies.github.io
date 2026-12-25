@@ -14,6 +14,7 @@ on:
       - 'scripts/test_page_factory_publish.py'
       - 'scripts/test_page_factory_browser.mjs'
       - 'scripts/illustration-layout-audit.mjs'
+      - 'scripts/concept-art-audit.mjs'
       - '.github/fixtures/illustration-layout-smoke.html'
       - 'scripts/page-factory/**'
       - 'scripts/build-search-references.py'
@@ -93,6 +94,7 @@ jobs:
               'assets/sutta-study.css', 'assets/study-sections.css', 'assets/open-editorial.css',
               'assets/editorial-theme.css', 'assets/style.css', 'assets/branches-v1.css',
               'assets/illustrated-passage.css', 'scripts/illustration-layout-audit.mjs',
+              'scripts/concept-art-audit.mjs',
               '.github/fixtures/illustration-layout-smoke.html',
           )
           if not demo:

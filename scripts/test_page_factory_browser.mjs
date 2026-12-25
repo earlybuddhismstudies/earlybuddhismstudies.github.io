@@ -8,6 +8,7 @@ import { mkdtemp, readFile, readdir, lstat, mkdir, writeFile, rm } from 'node:fs
 import { tmpdir } from 'node:os';
 import { resolve, relative, join, extname, sep } from 'node:path';
 import { illustrationAuditExpression } from './illustration-layout-audit.mjs';
+import { conceptArtAuditExpression } from './concept-art-audit.mjs';
 
 const [repoArg, previewArg, executable = 'google-chrome', outputArg, fixtureMode] = process.argv.slice(2);
 assert.ok(repoArg && previewArg && outputArg,
@@ -15,6 +16,18 @@ assert.ok(repoArg && previewArg && outputArg,
 const root = resolve(repoArg), previews = resolve(previewArg), output = resolve(outputArg);
 assert.ok(!fixtureMode || fixtureMode === '--illustration-fixture', 'Unknown factory browser option');
 const illustrationFixture = fixtureMode ? await readFile(join(root, '.github/fixtures/illustration-layout-smoke.html'), 'utf8') : null;
+const customOpeningSource = '/assets/lotus/lotus.webp';
+function withCustomOpening(source) {
+  // An explicitly unpublished demo variant exercises an authored opening
+  // image on the ordinary template, independently of the Ana pilot exception.
+  const image = '<figure style="max-width:16rem;margin:1rem 0">' +
+    '<img src="' + customOpeningSource + '" alt="Technical fixture: the existing White Lotus drawing" ' +
+    'style="display:block;width:100%;height:auto">' +
+    '<figcaption>Unpublished custom-opening placement fixture.</figcaption></figure>';
+  const result = source.replace(/(<section id="concept-overview"><h2>[^<]*<\/h2>)/, '$1' + image);
+  assert.notEqual(result, source, 'Concept demo has its expected overview section');
+  return result;
+}
 const inside = (parent, child) => child === parent || child.startsWith(parent + sep);
 assert.ok(!inside(root, previews) && !inside(root, output), 'Reports and previews must stay outside the repository');
 await mkdir(output, { recursive: true });
@@ -51,7 +64,8 @@ const files = await htmlFiles(previews);
 assert.ok(files.length > 0 && files.length <= 30, 'Expected one to thirty generated preview pages');
 const server = createServer(async (request, response) => {
   try {
-    let path = decodeURIComponent(new URL(request.url, 'http://127.0.0.1').pathname);
+    const url = new URL(request.url, 'http://127.0.0.1');
+    let path = decodeURIComponent(url.pathname);
     if (path.endsWith('/')) path += 'index.html';
     const parts = path.slice(1).split('/');
     if (parts.some(part => !part || part === '..' || part.startsWith('.') || part.startsWith('_'))) {
@@ -61,7 +75,11 @@ const server = createServer(async (request, response) => {
     const selected = await regularFile(candidate, previews) ? candidate :
       await regularFile(fallback, root) ? fallback : null;
     if (!selected) { response.writeHead(404); response.end(); return; }
-    const data = await readFile(selected);
+    let data = await readFile(selected);
+    if (illustrationFixture && url.searchParams.has('concept-opening-fixture') &&
+        extname(selected) === '.html' && data.includes('data-page-factory-kind="concept"')) {
+      data = Buffer.from(withCustomOpening(data.toString('utf8')));
+    }
     response.writeHead(200, { 'Content-Type': mime[extname(selected)] || 'application/octet-stream',
       'Cache-Control': 'no-store' });
     response.end(data);
@@ -139,12 +157,14 @@ try {
     // Wide readings are where a short explanation beside a tall figure can
     // leave the largest blank area. Only illustrated inputs need this extra visit.
     const widths = illustrationFixture || /ebs-illustrated-passage|prose-illustrated|<img\b/.test(source) ? [390, 1280, 1920] : [390, 1280];
-    for (const width of widths) {
-      activeCase = { path, width };
+    const variants = illustrationFixture && source.includes('data-page-factory-kind="concept"') ? ['', 'custom-opening'] : [''];
+    for (const variant of variants) for (const width of (variant ? [390, 1280] : widths)) {
+      activeCase = { path, width, variant };
+      const query = variant ? '?concept-opening-fixture=1' : '';
       const height = width < 600 ? 844 : 900;
       await call('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 1, mobile: false });
-      await call('Page.navigate', { url: base + path });
-      await waitFor(() => evaluate(`location.pathname===${JSON.stringify(path)} &&
+      await call('Page.navigate', { url: base + path + query });
+      await waitFor(() => evaluate(`location.pathname===${JSON.stringify(path)} && location.search===${JSON.stringify(query)} &&
         document.readyState==='complete' && getComputedStyle(document.body).visibility==='visible' &&
         !!document.getElementById('ebs-feedback-launch') && !!document.getElementById('ebs-back-to-top')`),
       path + ' shared layout and controls');
@@ -173,6 +193,10 @@ try {
           returnCount:document.querySelectorAll('#ebs-back-to-top').length,
           draft:document.querySelector('meta[name="robots"]')?.content.includes('noindex') || false};
       })()`);
+      const conceptArtwork = metrics.kind === 'concept' ? await evaluate(conceptArtAuditExpression(
+        variant ? { expectedSource: customOpeningSource } : {})) : null;
+      if (conceptArtwork) assert.deepEqual(conceptArtwork.errors, [],
+        path + ' ' + variant + ' concept artwork: ' + JSON.stringify(conceptArtwork));
       if (illustrationFixture) {
         // Only the explicitly unpublished demo run receives this test fixture.
         // Actual request previews are inspected exactly as generated.
@@ -185,10 +209,10 @@ try {
       const illustrations = await evaluate(illustrationAuditExpression());
       if (illustrationFixture) assert.equal(illustrations.compact, 1, path + ' fixture is actually audited');
       assert.deepEqual(illustrations.errors, [], path + ' illustrated explanation: ' + JSON.stringify(illustrations));
-      const filename = path.slice(1).replace(/[^a-zA-Z0-9._-]+/g, '-') + '-' + width + '.png';
+      const filename = path.slice(1).replace(/[^a-zA-Z0-9._-]+/g, '-') + '-' + width + (variant ? '-' + variant : '') + '.png';
       const screenshot = await call('Page.captureScreenshot', { format: 'png', captureBeyondViewport: false });
       await writeFile(join(output, filename), Buffer.from(screenshot.data, 'base64'));
-      const row = { path, width, ...metrics, illustrations, screenshot: filename };
+      const row = { path, width, variant, ...metrics, illustrations, conceptArtwork, screenshot: filename };
       results.push(row);
       assert.equal(metrics.titles, 1, path + ' has one title');
       assert.ok(metrics.title && metrics.titleFits && !metrics.overflow,
@@ -199,7 +223,7 @@ try {
       assert.deepEqual(metrics.missingTargets, [], path + ' contents destinations resolve');
       assert.equal(metrics.feedbackCount, 1, path + ' keeps Participate');
       assert.equal(metrics.returnCount, 1, path + ' keeps return-to-top');
-      console.log(path + ' ' + width + 'px PASS');
+      console.log(path + ' ' + width + 'px' + (variant ? ' ' + variant : '') + ' PASS');
     }
   }
 } catch (error) {

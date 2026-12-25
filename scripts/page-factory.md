@@ -128,7 +128,10 @@ missing requirements and the exact proposed changes. Previews are under
 `previews/` at their intended canonical paths. A missing section may appear as
 an explicitly labelled gap in a draft preview; it cannot become a public study.
 The preview may include an artifact-only illustration-registry overlay so the
-supplied picture can be inspected in its normal rail/mobile placement.
+supplied picture can be inspected in its page family's normal placement. Concept
+art appears high in the visible reader article at every width, reusing an existing
+opening picture where present; it must not also appear in the navigation rail or
+mobile title. Textual and Thematic Studies retain their established placement.
 
 After the actual checks, record `approval` with:
 

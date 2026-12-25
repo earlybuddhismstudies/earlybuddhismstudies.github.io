@@ -134,34 +134,14 @@ export function conceptImage(path){
  image.dataset.conceptArt=slug;
  return image;
 }
-function concept(image){
+function concept(){
  const rail=document.querySelector('.wrap .evidence-rail');
  if(!rail||rail.querySelector('.wl-context'))return;
  const side=document.querySelector('.wrap>.sidebar');
  const top=make('div','wl-context');
  disclosure(top,side,'Article navigation',true);rail.prepend(top);
- if(!image){top.prepend(artwork('bodhi'));return}
- const heading=document.querySelector('main .article-heading h1');
- const narrow=matchMedia('(max-width:980px)');
- const place=()=>{
-  const opening=document.querySelector('.concept-magazine-illustration');
-  if(opening&&document.body.classList.contains('concept-magazine-page')){
-   image.classList.remove('wl-art');
-   image.classList.add('concept-magazine-art');
-   image.style.maxWidth='';
-   if(image.parentElement!==opening)opening.append(image);
-   return;
-  }
-  if(heading&&narrow.matches){
-   image.style.maxWidth='215px';
-   heading.after(image);
-  }else{
-   image.style.maxWidth='';
-   top.prepend(image);
-  }
- };
- narrow.addEventListener('change',place);
- place();
+ // The reader owns its opening illustration. Keep this rail for navigation
+ // and research only, including the independently composed editorial pilot.
 }
 // The public anthology is also the source of the homepage rotation.
 // Keep a small fallback for offline visits and a failed anthology request.
@@ -292,8 +272,8 @@ export function decorate(path,language){
    else document.querySelector('main h1,.hub h1')?.before(artwork(art));
    return;
  }
- const conceptIllustration=study?(document.querySelector('.concept-magazine-illustration img[data-concept-art]')||conceptImage(path)):null;
- if(body.classList.contains('concept-article-page')){concept(conceptIllustration);return}
+ const conceptLanding=study&&conceptArt.has(path.match(/^\/study\/([a-z0-9-]+)\/(?:index\.html)?$/)?.[1]);
+ if(body.classList.contains('concept-article-page')){concept();return}
  if(language)body.classList.add('wl-hub');
  const rail=make('aside','wl-rail');rail.setAttribute('aria-label','Study resources');rail.setAttribute('data-no-pali-lookup','');
  const id=path.match(/^\/texts\/([a-z0-9._-]+)\.html$/)?.[1];
@@ -325,7 +305,7 @@ export function decorate(path,language){
   };
   narrow.addEventListener('change',placeArt);
   placeArt();
- }else rail.append(conceptIllustration||artwork(art));
+ }else if(!conceptLanding)rail.append(artwork(art));
  const guide=link('/project-guide.html','Read the project guide →');
  if(home){
   rail.append(homeQuote());
@@ -363,8 +343,8 @@ export function decorate(path,language){
   }
   if(study){
    const legacy=document.querySelector('body>.wiki-sidebar');
-   if(legacy||conceptIllustration){
-    const attach=()=>{if(body.classList.contains('concept-article-page')){rail.remove();concept(conceptIllustration);return true}};
+   if(legacy||conceptLanding){
+    const attach=()=>{if(body.classList.contains('concept-article-page')){rail.remove();concept();return true}};
     const observer=new MutationObserver(()=>{if(attach())observer.disconnect()});
     observer.observe(body,{attributes:true,attributeFilter:['class']});
     if(legacy&&(archive||path==='/study/vitakka-vicara/'||!/^\/study\/[^/]+\/$/.test(path)))collection(rail,legacy,archive?'Archive navigation':'Collection navigation');

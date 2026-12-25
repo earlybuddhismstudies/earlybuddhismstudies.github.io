@@ -343,8 +343,8 @@ def render_request(root, request, bodies, *, draft=False):
     limitations = escape(str(research.get('limitations', 'Coverage and source review remain open.')))
     status = escape(str(research.get('status', 'preliminary')))
     banner = '<p class="ts-status" role="note"><strong>Unpublished template preview.</strong> This page is not a reviewed study or part of the public directory.</p>' if draft else ''
-    # Both public and preview illustrations use the existing rail/mobile
-    # placement. Plan writes an artifact-only registry overlay for draft art.
+    # Public and preview images use the shared placement for their page family:
+    # concept openings belong in the article. Draft art has a registry overlay.
     preview_art = ''
     styles = ['branches-v1.css', 'style.css', 'text-studies.css', 'analytical-models.css', 'sutta-study.css', 'study-sections.css']
     if family == 'concept':
@@ -356,7 +356,7 @@ def render_request(root, request, bodies, *, draft=False):
     if family == 'concept':
         # Prebuilt Concept pages bypass concept-article-layout.js. Supply its
         # actual shell contract so magazine chapters, responsive contents and
-        # the shared illustration rail work without rebuilding the article.
+        # the shared opening artwork work without rebuilding the article.
         common_header = '<header><div class="bar"><a class="brand" href="/index.html">Early Buddhism Studies</a><nav class="headnav" aria-label="Site navigation"><a href="/concepts.html">Concept Studies</a></nav></div></header>'
         toc = '<ol class="toc">' + ''.join(
             f'<li><a href="#{anchor}">{escape(name)}</a></li>'
