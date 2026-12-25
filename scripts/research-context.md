@@ -27,6 +27,12 @@ available files and gaps. Open only the relevant source or editorial files.
 The user's chosen subject and actual checkpoint still take precedence over a
 general queue ranking or a packet's sample order.
 
+Both the page-creation writer and the template writer explicitly request a
+fresh quality audit after their bot commit, because that push does not start
+ordinary push workflows. Each also requests the Pages build independently.
+Check the separate run and its revision; an accepted refresh request alone is
+not a completed audit or a usable new context.
+
 ## What the folder contains
 
 - `manifest.json`: task identity, revisions, source selection, upstream limits

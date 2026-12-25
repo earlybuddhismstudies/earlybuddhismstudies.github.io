@@ -26,6 +26,7 @@ on:
       - 'scripts/test_template_pages_build.py'
       - 'scripts/test_back_to_top_browser.mjs'
       - 'scripts/request_template_pages_build.py'
+      - 'scripts/*page_factory_publish.py'
       - 'scripts/*concept_quality.py'
       - 'scripts/*concept_definitions.py'
       - 'scripts/*feedback_coverage.py'
@@ -33,7 +34,8 @@ on:
       - '.github/workflows/template-sync.yml'
 
 # Keep the audit read-only. Only the guarded writer can update main and request
-# the existing Pages build. Do not interrupt between its push and build request.
+# the existing Pages build and research refresh. Do not interrupt their requests
+# after the guarded writer has pushed its audited changes.
 permissions:
   contents: read
 concurrency:
@@ -59,6 +61,8 @@ jobs:
           python3 -m unittest discover -s scripts -p test_template_sync.py
           test -s scripts/test_template_pages_build.py
           python3 -m unittest discover -s scripts -p test_template_pages_build.py
+          test -s scripts/test_page_factory_publish.py
+          python3 -m unittest discover -s scripts -p test_page_factory_publish.py
       - name: Apply the rules in the audit workspace
         run: python3 scripts/template_sync.py --apply --report-dir "$RUNNER_TEMP/template-sync/applied"
       - name: Verify that reapplying makes no changes
@@ -145,6 +149,7 @@ jobs:
     permissions:
       contents: write
       pages: write
+      actions: write
     env:
       EXPECTED_SHA: ${{ github.sha }}
       AUDIT_PATCH_SHA: ${{ needs.audit.outputs.patch_sha256 }}
@@ -164,14 +169,17 @@ jobs:
             echo 'current=false' >> "$GITHUB_OUTPUT"
             echo 'A newer main revision superseded this audit. No files were committed. The current main revision must pass its own template audit before automatic application.' >> "$GITHUB_STEP_SUMMARY"
           fi
-      - name: Check the existing Pages publishing route before committing
+      - name: Check the existing Pages and research routes before committing
         if: steps.current.outputs.current == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: >-
-          python3 scripts/request_template_pages_build.py check
-          --repository "$GITHUB_REPOSITORY" --branch main
-          --output "$RUNNER_TEMP/template-publish/pages-preflight.json"
+        run: |
+          python3 scripts/request_template_pages_build.py check \
+            --repository "$GITHUB_REPOSITORY" --branch main \
+            --output "$RUNNER_TEMP/template-publish/pages-preflight.json"
+          python3 scripts/page_factory_publish.py check-quality \
+            --repository "$GITHUB_REPOSITORY" --commit "$EXPECTED_SHA" \
+            --output "$RUNNER_TEMP/template-publish/research-preflight.json"
       - name: Reproduce and stage only the audited page changes
         if: steps.current.outputs.current == 'true'
         run: |
@@ -207,8 +215,18 @@ jobs:
           published_sha="$(git rev-parse HEAD)"
           echo "sha=$published_sha" >> "$GITHUB_OUTPUT"
           echo "Applied the audited template changes in commit $published_sha." >> "$GITHUB_STEP_SUMMARY"
-      - name: Request the normal Pages build for the bot commit
-        if: steps.current.outputs.current == 'true'
+      - name: Request fresh research artifacts for the template bot commit
+        if: always() && steps.commit.outputs.sha != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TEMPLATE_COMMIT: ${{ steps.commit.outputs.sha }}
+        run: |
+          python3 scripts/page_factory_publish.py request-quality \
+            --repository "$GITHUB_REPOSITORY" --commit "$TEMPLATE_COMMIT" --parent "$EXPECTED_SHA" \
+            --output "$RUNNER_TEMP/template-publish/research-request.json"
+          echo 'The research workflow was requested. Verify its actual revision, conclusion and artifacts before using the refreshed queue or reading packets.' >> "$GITHUB_STEP_SUMMARY"
+      - name: Request the normal Pages build independently
+        if: always() && steps.commit.outputs.sha != ''
         env:
           GH_TOKEN: ${{ github.token }}
           TEMPLATE_COMMIT: ${{ steps.commit.outputs.sha }}
