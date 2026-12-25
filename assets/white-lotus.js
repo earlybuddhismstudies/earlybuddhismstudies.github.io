@@ -120,7 +120,7 @@ const conceptArt = new Map([["sallekha","A carpenter smoothing rough wood symbol
  ["viraga","A necklace set aside beside an empty box symbolizes fading desire"],
  ["viveka","A solitary monk sits near a secluded hillside hut"],
  ["vossagga","An open hand letting a bodhi leaf fall symbolizes relinquishment"]]);
-function conceptImage(path){
+export function conceptImage(path){
  const slug=path.match(/^\/study\/([a-z0-9-]+)\/(?:index\.html)?$/)?.[1];
  if(!conceptArt.has(slug))return null;
  const image=artwork('concepts/'+slug);
@@ -141,6 +141,14 @@ function concept(image){
  const heading=document.querySelector('main .article-heading h1');
  const narrow=matchMedia('(max-width:980px)');
  const place=()=>{
+  const opening=document.querySelector('.concept-magazine-illustration');
+  if(opening&&document.body.classList.contains('concept-magazine-page')){
+   image.classList.remove('wl-art');
+   image.classList.add('concept-magazine-art');
+   image.style.maxWidth='';
+   if(image.parentElement!==opening)opening.append(image);
+   return;
+  }
   if(heading&&narrow.matches){
    image.style.maxWidth='215px';
    heading.after(image);
@@ -281,7 +289,7 @@ export function decorate(path,language){
    else document.querySelector('main h1,.hub h1')?.before(artwork(art));
    return;
  }
- const conceptIllustration=study?conceptImage(path):null;
+ const conceptIllustration=study?(document.querySelector('.concept-magazine-illustration img[data-concept-art]')||conceptImage(path)):null;
  if(body.classList.contains('concept-article-page')){concept(conceptIllustration);return}
  if(language)body.classList.add('wl-hub');
  const rail=make('aside','wl-rail');rail.setAttribute('aria-label','Study resources');rail.setAttribute('data-no-pali-lookup','');

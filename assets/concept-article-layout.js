@@ -268,7 +268,12 @@ function adaptPreliminaryConcept() {
 function start() {
   if (document.documentElement.dataset.ebsConceptLayout) return;
   document.documentElement.dataset.ebsConceptLayout='1';
-  const ready=()=>{document.documentElement.dataset.ebsConceptLayoutReady='1'};
+  const ready=()=>{
+    document.documentElement.dataset.ebsConceptLayoutReady='1';
+    import('/assets/concept-magazine.js?v=1')
+      .then(({enhanceConceptMagazine})=>enhanceConceptMagazine())
+      .catch(error=>console.error('Concept magazine:',error));
+  };
   if (document.body.classList.contains('concept-article-page')) { revealHash(true); ready(); return; }
   if (!/^\/study\/[a-z0-9-]+\/(?:index\.html)?$/.test(location.pathname)) { ready(); return; }
   try {

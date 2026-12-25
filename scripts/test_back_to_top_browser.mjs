@@ -45,8 +45,114 @@ try{
     return {path:location.pathname, hash:location.hash, ready:document.readyState, y:scrollY, max:document.scrollingElement?.scrollHeight-innerHeight,
       vw:innerWidth,vh:innerHeight,mobile:matchMedia('(max-width:600px)').matches, bodyVisible:getComputedStyle(document.body).visibility==='visible',
       found:!!b, feedbackReady:!!f&&getComputedStyle(f).position==='fixed',count:document.querySelectorAll('#ebs-back-to-top').length,
-      hidden:b?.hidden, position:b&&getComputedStyle(b).position, rect:r?.toJSON(),feedbackTop:q?.top,feedbackLeft:q?.left,railLeft:document.querySelector('body > .wl-rail, .wrap .evidence-rail')?.getBoundingClientRect().left,rootWidth:document.documentElement.clientWidth,hit:!!hit&&b.contains(hit),active:document.activeElement?.id};
+      hidden:b?.hidden, position:b&&getComputedStyle(b).position, rect:r?.toJSON(),feedbackTop:q?.top,feedbackLeft:q?.left,railLeft:document.querySelector('body > .wl-rail, .wrap .evidence-rail')?.getBoundingClientRect().left,rootWidth:document.documentElement.clientWidth,hit:!!hit&&b.contains(hit),active:document.activeElement?.id,
+      magazineReady:document.documentElement.dataset.ebsConceptMagazineReady,
+      magazine:document.body.classList.contains('concept-magazine-page'),
+      activeChapter:document.querySelector('.concept-magazine-nav-item > a[aria-current="location"], .ana-chapter-item > a[aria-current="location"]')?.getAttribute('href')};
   })()`);
+  async function checkMagazine(name,path,width,mobile){
+    await waitFor(()=>evaluate(`document.documentElement.dataset.ebsConceptMagazineReady==='1'&&
+      document.body.classList.contains('concept-magazine-page')`),name+' shared magazine ready');
+    const readingUrl=await evaluate('location.href');
+    const source=await readFile(new URL('..'+path,import.meta.url),'utf8');
+    // Compare the rendered page with its own source, not a doctrinal fixture.
+    // Raw research IDs and external references must survive the enhancement.
+    const preserved=await evaluate(`(()=>{
+      const original=new DOMParser().parseFromString(${JSON.stringify(source)},'text/html').querySelector('main');
+      if(!original)return {hasOriginal:false};
+      const ids=[...original.querySelectorAll('[id]')].map(e=>e.id);
+      const external=[...new Set([...original.querySelectorAll('a[href]')].map(a=>a.getAttribute('href')).filter(h=>/^https?:/.test(h)))];
+      const liveLinks=new Set([...document.querySelectorAll('a[href]')].map(a=>a.getAttribute('href')));
+      const sourceSelector='.ebs-source-passage, .ts-source-quote, .ts-quote';
+      const passages=root=>[...root.querySelectorAll(sourceSelector)];
+      const signature=root=>passages(root).flatMap(p=>[...p.querySelectorAll('blockquote[lang]')].map(q=>
+        q.getAttribute('lang')+'|'+q.textContent.replace(/\\s+/g,' ').trim())).sort();
+      const before=signature(original), after=signature(document);
+      return {hasOriginal:true,ids:ids.length,references:external.length,
+        missingIds:ids.filter(id=>!document.getElementById(id)),
+        missingReferences:external.filter(h=>!liveLinks.has(h)),
+        sourcePassages:passages(original).length,livePassages:passages(document).length,
+        pairedQuotations:before.length,pairedTextPreserved:JSON.stringify(before)===JSON.stringify(after),
+        specializedRestyled:[...document.querySelectorAll('.concept-magazine-pullquote')].some(q=>q.closest(sourceSelector))};
+    })()`);
+    assert.ok(preserved.hasOriginal,name+' source main exists');
+    assert.deepEqual(preserved.missingIds,[],name+' original research IDs retained');
+    assert.deepEqual(preserved.missingReferences,[],name+' original external references retained');
+    assert.equal(preserved.livePassages,preserved.sourcePassages,name+' specialized source passages retained');
+    assert.ok(preserved.pairedTextPreserved&&!preserved.specializedRestyled,name+' source-language pairs remain intact and distinct from pull quotes');
+    const visual=await evaluate(`(async()=>{
+      const articles=[...document.querySelectorAll('.concept-magazine-article')], article=articles[0];
+      const figures=[...document.querySelectorAll('figure.concept-magazine-illustration')];
+      const images=figures.map(f=>f.querySelector(':scope > img')).filter(Boolean);
+      images.forEach(img=>img.loading='eager');
+      await Promise.all(images.map(img=>img.decode()));
+      const chapters=[...(article?.querySelectorAll('.concept-magazine-chapter > h2')||[])];
+      const narrative=chapters.filter(h=>!h.closest('.concept-magazine-reference'));
+      const references=[...(article?.querySelectorAll('h2.concept-magazine-reference, .concept-magazine-reference > h2')||[])];
+      const navs=[...document.querySelectorAll('nav[aria-label="Article contents"]')];
+      const links=navs.flatMap(n=>[...n.querySelectorAll('a[href^="#"]')]);
+      const fits=e=>{const r=e.getBoundingClientRect();return r.width>0&&r.left>=-1&&r.right<=innerWidth+1};
+      return {articles:articles.length,figures:figures.length,images:images.length,
+        decoded:images.every(i=>i.complete&&i.naturalWidth>0&&i.naturalHeight>0),
+        visible:images.every(i=>fits(i)&&getComputedStyle(i).visibility==='visible'&&getComputedStyle(i).display!=='none'),
+        folios:narrative.map(h=>getComputedStyle(h,'::before').content),
+        referenceFolios:references.map(h=>getComputedStyle(h,'::before').content),
+        navs:navs.length,links:links.length,targets:links.every(a=>document.getElementById(decodeURIComponent(a.hash.slice(1)))),
+        compactContents:!!document.querySelector('.mobile-toc')&&!document.querySelector('.mobile-toc').open,
+        overflow:document.documentElement.scrollWidth>innerWidth+1,
+        titleFits:!!document.querySelector('.article-heading h1')&&fits(document.querySelector('.article-heading h1'))};
+    })()`);
+    assert.equal(visual.articles,1,name+' one central reader article');
+    assert.equal(visual.figures,1,name+' one central study illustration');
+    assert.equal(visual.images,1,name+' illustration uses its existing image');
+    assert.ok(visual.decoded&&visual.visible,name+' illustration decoded and fits reading width');
+    assert.ok(visual.folios.length>0,name+' narrative chapters are present');
+    assert.deepEqual(visual.folios,visual.folios.map((_,i)=>JSON.stringify(String(i+1).padStart(2,'0'))),name+' consecutive visible chapter folios');
+    assert.ok(visual.referenceFolios.every(s=>['none','normal','""',''].includes(s)),name+' reference sections are unnumbered');
+    assert.equal(visual.navs,2,name+' desktop and mobile contents retained');
+    assert.ok(visual.links>0&&visual.targets,name+' contents destinations resolve');
+    assert.ok(visual.compactContents,name+' contents starts compact');
+    assert.ok(visual.titleFits&&!visual.overflow,name+' title and reading page fit the viewport');
+    const chapter=await evaluate(`(()=>{
+      const article=document.querySelector('.concept-magazine-article');
+      const compact=document.querySelector('.mobile-toc');
+      if(${mobile}&&!compact.open)compact.querySelector('summary').click();
+      const nav=${mobile} ? compact.querySelector('nav[aria-label="Article contents"]') :
+        [...document.querySelectorAll('nav[aria-label="Article contents"]')].find(n=>!n.closest('.mobile-toc')&&n.getBoundingClientRect().width>0);
+      const choices=[...nav.querySelectorAll('.concept-magazine-nav-item > a[href^="#"]')].filter(a=>{
+        const target=document.getElementById(decodeURIComponent(a.hash.slice(1)));return target&&article.contains(target);
+      });
+      const a=choices[1]||choices[0];
+      if(!a)return null;
+      a.click();return a.getAttribute('href');
+    })()`);
+    assert.ok(chapter,name+' a narrative contents link is available');
+    await waitFor(()=>evaluate(`(()=>{
+      const hash=${JSON.stringify(chapter)}, target=document.getElementById(decodeURIComponent(hash.slice(1)));
+      const r=target?.getBoundingClientRect();
+      return location.hash===hash&&r?.top>=0&&r.top<innerHeight;
+    })()`),name+' contents link reaches its chapter');
+    await waitFor(()=>evaluate(`(()=>{
+      const navs=[...document.querySelectorAll('nav[aria-label="Article contents"]')];
+      return navs.length===2&&navs.every(n=>n.querySelector('.concept-magazine-nav-item > a[aria-current="location"]')?.getAttribute('href')===${JSON.stringify(chapter)});
+    })()`),name+' current chapter follows reading position');
+    await evaluate(`document.querySelector('.mobile-toc').open=false;
+      document.querySelector('header button[aria-label="Focus mode"]').click()`);
+    await waitFor(()=>evaluate("document.body.classList.contains('ps-focus')"),name+' Focus mode enabled');
+    await evaluate(`document.querySelector('figure.concept-magazine-illustration > img').scrollIntoView({block:'center',behavior:'instant'})`);
+    await waitFor(()=>evaluate(`(()=>{
+      const img=document.querySelector('figure.concept-magazine-illustration > img'), r=img.getBoundingClientRect();
+      return img.complete&&img.naturalWidth>0&&getComputedStyle(img).visibility==='visible'&&
+        r.width>0&&r.height>0&&r.left>=-1&&r.right<=innerWidth+1&&r.top>=0&&r.bottom<=innerHeight+1&&
+        document.documentElement.scrollWidth<=innerWidth+1;
+    })()`),name+' illustration remains visible in Focus mode');
+    await evaluate(`document.querySelector('header button[aria-label="Focus mode"]').click()`);
+    await waitFor(()=>evaluate("!document.body.classList.contains('ps-focus')"),name+' Focus mode restored');
+    await evaluate(`history.replaceState(null,'',${JSON.stringify(readingUrl)})`);
+    console.log(name+' '+width+'px PASS: shared magazine, preserved source IDs/references'+
+      (preserved.pairedQuotations?', '+preserved.pairedQuotations+' paired source quotations':'')+
+      ', chapter navigation, central illustration and Focus mode');
+  }
   const cases=[
     ['Home','/',390,844,true],
     ['Textual study','/texts/dn4.html',320,640,true],
@@ -57,11 +163,22 @@ try{
     ['Desktop Textual study','/texts/dn4.html',1280,720,false],
     ['Desktop Concept study','/study/anapanasati/index.html',1440,900,false],
     ['Desktop Project guide','/project-guide.html',1920,900,false],
-    ['Desktop Language study','/pali/study/#course',1280,720,false]
+    ['Desktop Language study','/pali/study/#course',1280,720,false],
+    // Cover the three source-markup families without treating one study's
+    // doctrinal content or research maturity as a template for the others.
+    ['Magazine static article','/study/anupubbikatha/index.html',390,844,true,true],
+    ['Desktop magazine static article','/study/anupubbikatha/index.html',1440,900,false,true],
+    ['Magazine shared-register reader','/study/avijja/index.html',390,844,true,true],
+    ['Desktop magazine shared-register reader','/study/avijja/index.html',1440,900,false,true],
+    ['Magazine adapted article','/study/piti/index.html',390,844,true,true],
+    ['Desktop magazine adapted article','/study/piti/index.html',1440,900,false,true],
+    ['Magazine paired source passages','/study/uposatha/index.html',390,844,true,true],
+    ['Magazine nested subject navigation','/study/kaya/index.html',390,844,true,true],
+    ['Magazine long heading','/study/ajjhatta-bahiddha/index.html',320,640,true,true]
   ];
   let failures=0;
   let scrollTests=0;
-  for(const [name,path,width,height,mobile] of cases){
+  for(const [name,path,width,height,mobile,magazine=false] of cases){
     let s;
     try{
       await call('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile,screenWidth:width,screenHeight:height});
@@ -178,6 +295,7 @@ try{
           history.replaceState(null,'',${JSON.stringify(readingUrl)})`);
         console.log(name+' '+width+'px PASS: visible definitions, nested navigation, no page overflow, and source deep link');
       }
+      if(magazine)await checkMagazine(name,path,width,mobile);
       await evaluate("window.scrollTo({top:0,behavior:'instant'})");
       await waitFor(async()=>{s=await state();return s.y<1&&s.hidden},name+' initially hidden');
       assert.equal(s.count,1,name+' duplicate');
@@ -210,7 +328,11 @@ try{
       assert.equal(await evaluate('location.href'),url,name+' changed path or hash');
       scrollTests++;
       console.log(name+' '+width+'px PASS: shown, unobstructed, '+Math.round(r.width)+'x'+Math.round(r.height)+', restored top and hidden'+(mobile?'':'; desktop column alignment checked'));
-    }catch(error){failures++;console.error(name+' '+width+'px FAIL: '+error.message+' | '+JSON.stringify(s))}
+    }catch(error){
+      failures++;
+      try{s=await state()}catch{}
+      console.error(name+' '+width+'px FAIL: '+error.message+' | '+JSON.stringify(s));
+    }
   }
   assert.ok(scrollTests>=5,'Not enough long-page scroll tests');
   if(failures)process.exitCode=1;

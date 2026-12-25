@@ -1,0 +1,387 @@
+/* The approved Ānāpānasati magazine language, applied to existing concept readers.
+   Enhancement hooks identify reading prose; original research registers, controls
+   and the independently approved Ānāpānasati pilot keep their own presentation. */
+
+@media (min-width: 1280px) {
+  body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot, .ps-focus) {
+    --ps-left: clamp(220px, 17vw, 270px);
+    --wl-side: clamp(260px, 19vw, 310px);
+  }
+}
+
+/* Cover typography. The shared shell uses important heading declarations. */
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-masthead {
+  padding-bottom: 1.55rem !important;
+  margin-bottom: 1.7rem !important;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-masthead .crumb {
+  font: .78rem/1.5 var(--ebs-sans, system-ui, sans-serif);
+  color: var(--ebs-muted, #75634e);
+  margin-bottom: 1.65rem;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-masthead .eyebrow {
+  font: 600 .72rem/1.4 var(--ebs-sans, system-ui, sans-serif);
+  letter-spacing: .13em;
+  margin-bottom: .7rem;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-masthead h1 {
+  font: 400 clamp(2.6rem, 6.1vw, 5.25rem)/1.04 var(--wl-face, Georgia, serif) !important;
+  letter-spacing: -.035em !important;
+  -webkit-text-stroke: 0 !important;
+  color: var(--ebs-ink, #372e22) !important;
+  text-align: left;
+  margin: 0 0 .7rem;
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-masthead .subtitle {
+  font: 400 clamp(1.35rem, 2.1vw, 1.85rem)/1.28 var(--wl-face, Georgia, serif) !important;
+  color: var(--ebs-muted, #75634e);
+  max-width: 31ch;
+  margin: 0;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-masthead .legacy-description {
+  font: 19px/1.65 Georgia, serif;
+  color: var(--ebs-muted, #75634e);
+  max-width: 70ch;
+}
+
+/* Compose against the real reading width, including tablets and Focus mode.
+   Inherited folio properties are deliberate: size containers isolate counters. */
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-article {
+  container: concept-magazine-reading / inline-size;
+  font: 18px/1.75 Georgia, serif;
+  min-width: 0;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-chapter {
+  margin-block: 0 !important;
+  padding-block: 2.6rem 1.35rem !important;
+  border: 0;
+  border-top: 1px solid var(--ebs-editorial-rule, #e2d6c4);
+  background: transparent;
+  min-width: 0;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-chapter:first-child,
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-overview {
+  padding-top: 0 !important;
+  border-top: 0;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-chapter > h2 {
+  font: 400 clamp(2rem, 3.8vw, 3.15rem)/1.08 var(--wl-face, Georgia, serif) !important;
+  letter-spacing: -.02em;
+  -webkit-text-stroke: 0 !important;
+  color: #513d2e;
+  max-width: 27ch;
+  margin: 0 0 1.25rem;
+  padding: 0;
+  border: 0;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-chapter > h2::before {
+  content: var(--concept-chapter-folio, none);
+  display: block;
+  font: 500 .75rem/1.4 var(--ebs-sans, system-ui, sans-serif);
+  color: #99784e;
+  letter-spacing: .12em;
+  margin-bottom: .6rem;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-overview > h2 {
+  font: 600 .78rem/1.4 var(--ebs-sans, system-ui, sans-serif) !important;
+  text-transform: uppercase;
+  letter-spacing: .11em;
+  color: #765531;
+  max-width: none;
+  margin-bottom: 1.1rem;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-overview > h2::before {
+  display: inline;
+  margin: 0 .75rem 0 0;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-chapter > p:not([class], [lang]) {
+  font: 18px/1.75 Georgia, serif;
+  max-width: 70ch;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-chapter:not(.concept-magazine-reference) h3:not(:where(figure, blockquote, .ebs-source-passage, .ts-source-quote, .ts-quote, .research-quotation) *) {
+  font: 400 1.55rem/1.25 var(--wl-face, Georgia, serif) !important;
+  -webkit-text-stroke: 0 !important;
+  color: #674b31;
+  letter-spacing: -.01em;
+  margin: 1.75rem 0 .7rem;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-chapter:not(.concept-magazine-reference) h4:not(:where(figure, blockquote, .ebs-source-passage, .ts-source-quote, .ts-quote, .research-quotation) *) {
+  font: 600 18px/1.45 Georgia, serif !important;
+  color: #5a4536;
+  margin: 1.5rem 0 .5rem;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-lead {
+  font: normal 19px/1.65 Georgia, serif !important;
+  max-width: 66ch;
+  color: #533c25;
+  margin: 0 0 1.35rem !important;
+}
+
+/* Short register pointers stay compact. Their original order, labels and scope
+   remain visible; only substantial narrative sections need a large chapter. */
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-reference {
+  padding-block: 1.15rem 1rem !important;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-reference > h2 {
+  font: 400 clamp(1.35rem, 2.2vw, 1.65rem)/1.22 var(--wl-face, Georgia, serif) !important;
+  max-width: none;
+  margin: 0 0 .6rem;
+  letter-spacing: -.015em;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-reference > h2::before {
+  display: none;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-reference > p {
+  margin: 0 0 .5rem;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-reference > :last-child {
+  margin-bottom: 0;
+}
+
+/* The opening reuses the concept's approved artwork and existing lead. */
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-opening {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: start;
+  margin: .35rem 0 1.8rem;
+  min-width: 0;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-opening > .concept-magazine-lead {
+  margin: 0 !important;
+  min-width: 0;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-illustration {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  min-width: 0;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-illustration:empty {
+  display: none;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-opening:has(> .concept-magazine-illustration:empty) {
+  display: block;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-illustration img {
+  display: block;
+  width: 100%;
+  max-width: 30rem;
+  height: auto;
+  margin: 0 auto;
+  float: none;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-illustration figcaption {
+  font: 13px/1.5 var(--ebs-sans, system-ui, sans-serif);
+  color: var(--ebs-muted, #75634e);
+  margin: .75rem 0 0;
+  padding-left: .75rem;
+  border-left: 1px solid var(--ebs-editorial-strong-rule, #c8ae89);
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-deck {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  margin: 1.3rem 0 2.1rem;
+  min-width: 0;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-deck > p {
+  font: 18px/1.72 Georgia, serif;
+  min-width: 0;
+  max-width: 70ch;
+  margin: 0;
+}
+
+/* Existing attributed quotations become occasional pauses, never duplicate text. */
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-pullquote {
+  max-width: 38rem;
+  margin: 2.15rem 1.75rem 2.4rem;
+  padding: .2rem 0 .2rem 1.35rem !important;
+  border: 0 !important;
+  border-left: 1px solid var(--ebs-editorial-strong-rule, #c8ae89) !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) blockquote.concept-magazine-pullquote,
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-pullquote blockquote {
+  font: 400 clamp(1.5rem, 2.3vw, 1.9rem)/1.3 var(--wl-face, Georgia, serif) !important;
+  color: #5b3e25;
+  -webkit-text-stroke: 0;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) figure.concept-magazine-pullquote blockquote {
+  margin: 0;
+  padding: 0 !important;
+  border: 0 !important;
+  background: none !important;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-pullquote blockquote > p:not([class], [lang]),
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) blockquote.concept-magazine-pullquote > p:not([class], [lang]) {
+  font: inherit;
+  margin-bottom: .5em;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-pullquote > :is(figcaption, footer, cite) {
+  display: block;
+  font: 13px/1.55 var(--ebs-sans, system-ui, sans-serif);
+  color: var(--ebs-muted, #75634e);
+  margin: .85rem 0 0;
+}
+
+/* Reader comparisons retain native table semantics and every column. */
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-table-scroll {
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  margin: 1.2rem 0 1.6rem;
+  scrollbar-color: #bfa47d #f5eee1;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-table-scroll:focus-visible {
+  outline: 2px solid var(--ebs-focus, #aa763e);
+  outline-offset: 3px;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) table.concept-magazine-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: auto;
+  margin: 0;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  font: 15px/1.55 var(--ebs-sans, system-ui, sans-serif);
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-table :is(th, td) {
+  padding: .85rem .75rem !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--ebs-editorial-rule, #e2d6c4) !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  text-align: left;
+  vertical-align: top;
+  font-size: inherit;
+  line-height: inherit;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-table thead th {
+  font-weight: 600;
+  color: var(--ebs-muted, #75634e);
+  border-bottom-color: var(--ebs-editorial-strong-rule, #c8ae89) !important;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-table tbody th {
+  font-family: Georgia, serif;
+  font-weight: 600;
+  color: #674b31;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-table :is(th, td):first-child {
+  padding-left: 0 !important;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-table :is(th, td):last-child {
+  padding-right: 0 !important;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-table-scroll .concept-magazine-table:has(thead tr > :nth-child(3)) {
+  min-width: 28rem;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-table-scroll .concept-magazine-table:has(thead tr > :nth-child(4)) {
+  min-width: 38rem;
+}
+
+/* Preserve the shared dotted prose links and solid academic source lists. */
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-article a {
+  text-decoration-style: dotted;
+  text-decoration-thickness: 1px;
+  text-decoration-color: var(--ebs-link-dots, #a17a46);
+  text-underline-offset: 3px;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-article :is(#references, #reader-references, #bibliography, .refs, .references, .reference-list, .bibliography, .research-bibliography, .sources, .source-links, figcaption, cite, footer, sup) a {
+  text-decoration-style: solid;
+  text-decoration-color: currentColor;
+}
+
+@container concept-magazine-reading (min-width: 650px) {
+  body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-opening,
+  body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-deck {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: clamp(1.5rem, 2.5vw, 2.25rem);
+  }
+}
+@container concept-magazine-reading (min-width: 760px) {
+  body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-reference {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2.7fr);
+    column-gap: 2rem;
+    align-items: start;
+  }
+  body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-reference > h2 {
+    grid-column: 1;
+    grid-row: 1;
+    margin: .1rem 0 0;
+    font-size: 1.45rem !important;
+  }
+  body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-reference > :not(h2) {
+    grid-column: 2;
+    min-width: 0;
+  }
+}
+@container concept-magazine-reading (max-width: 650px) {
+  body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-pullquote {
+    margin-inline: 0;
+    padding-left: 1rem !important;
+  }
+}
+@container concept-magazine-reading (max-width: 430px) {
+  body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-chapter {
+    padding-block: 2.2rem 1.1rem !important;
+  }
+  body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-overview {
+    padding-top: 0 !important;
+  }
+  body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-reference {
+    padding-block: 1.1rem .9rem !important;
+  }
+  body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-table :is(th, td) {
+    padding: .7rem .45rem !important;
+  }
+}
+body.concept-article-page.concept-magazine-page.ps-focus:not(.ana-editorial-pilot) .mobile-toc {
+  display: block;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .mobile-toc {
+  margin-block: 0 1.6rem;
+}
+/* A single open chapter in the contents keeps long essays easy to navigate. */
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-subtoc {
+  list-style: none;
+  margin: .5rem 0 .85rem .2rem;
+  padding: 0 0 0 .8rem;
+  border-left: 1px solid var(--ebs-editorial-rule, #e2d6c4);
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-subtoc[hidden] {
+  display: none !important;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-subtoc > li {
+  margin: 0 0 .35rem;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-subtoc > li > a {
+  font: .84rem/1.45 Georgia, serif;
+  color: var(--ebs-muted, #75634e);
+  margin: .2rem 0;
+  text-decoration: none;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-nav-item > a[aria-current="location"],
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-subtoc > li > a[aria-current="location"] {
+  font-weight: 600;
+  color: #674b31;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+@media (max-width: 980px) {
+  body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-masthead .crumb {
+    margin-bottom: 1.2rem;
+  }
+}
