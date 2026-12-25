@@ -7,6 +7,12 @@
 .discovery-home .home-hero .home-intro{font-size:15px;max-width:69ch;color:var(--ebs-muted);margin:5px auto 13px}
 .discovery-intro-link{font-weight:600;font-size:14px;text-decoration:none;display:inline-block;padding:4px 0;border-bottom:1px dotted var(--ebs-accent)}
 .discovery-primary,.discovery-secondary,.discovery-examples{margin:27px 0 0}
+
+/* Adjacent homepage subprojects share the following section's hairline.
+   Avoid pairing its ::before divider with the preceding bottom border. */
+html body.discovery-home[data-branch] .home-shell > .discovery-primary:has(+ .discovery-primary){
+ border-bottom:0!important
+}
 .discovery-home .discovery-section-label{font-size:22px;margin:0 0 12px}
 .discovery-kicker{font:650 11px/1.5 var(--ebs-sans);text-transform:uppercase;letter-spacing:.095em;color:#775130;display:block}
 .discovery-pillar-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}

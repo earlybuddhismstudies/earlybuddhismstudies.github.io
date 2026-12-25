@@ -10,6 +10,16 @@ This reference was separated from the visitor-facing Project Guide on 25 Decembe
 - [Project Guide](https://earlybuddhismstudies.github.io/project-guide.html) explains EBS and its use to visitors. It may describe research methods and limitations in ordinary language, but must not accumulate production instructions, commands, technical run logs, image specifications or agent task lists.
 - This underscore-prefixed source directory is outside the public site and search indexes. It remains readable in the public GitHub repository; it is not confidential storage.
 
+## Homepage subprojects and dividers
+
+Approved 25 December 2026: show one fine horizontal separator between neighbouring homepage subprojects.
+
+Add each new subproject as a sibling `section.discovery-primary` directly inside `.home-shell`, following the existing History and Comparative Studies entries. Reuse the shared layout and its existing heading, link and description structure. Do not insert a manual `<hr>` or add per-project separator borders.
+
+`assets/branches-v1.css` supplies the incoming section’s `::before` hairline. The homepage rule in `assets/discovery.css` removes the preceding section’s bottom border whenever another `.discovery-primary` follows, so the two sections share that one line. The final section keeps its bottom border before the research and quotation links. This rule applies to any number of consecutive subproject sections on mobile and desktop.
+
+After adding or rearranging sections, visually check both boundaries around the new entry at a narrow mobile width and a desktop width, and confirm the last separator remains. Preserve the approved homepage hero and the study areas’ internal separators. Keep this production guidance in maintainer documentation; it does not belong in the visitor-facing Project Guide.
+
 ## Reference sections
 
 - [Illustration style](#illustration-style) and [responsive checks](#responsive-image-check)
