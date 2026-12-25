@@ -250,6 +250,13 @@ def build(out):
         '','### First tasks','']
     for n,row in enumerate(queue['queue'],1):
         packet = packets.packet(n,row)
+        if row['category']=='definitions':
+            slug = row['study'].split('/')[1]
+            summary = read(Path('definition-summaries')/slug/'summary.json')
+            if summary['revision']!=queue['revision'] or summary['concept']!=slug:
+                raise ValueError('Wrong definition summary')
+            packet['definitions'] = dict(path=slug+'/summary.md',artifact='definition-summaries',
+                                         metrics=summary['metrics'],review_refs=summary['suggested_refs'])
         enrich(packet,row,locator,packets.pair)
         if 'search' in packet:
             result = packet['search']

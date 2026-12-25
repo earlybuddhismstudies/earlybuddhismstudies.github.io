@@ -23,6 +23,9 @@ on:
       - 'scripts/*study_briefs.py'
       - 'scripts/*concept_quality.py'
       - 'scripts/*concept_definitions.py'
+      - 'scripts/*definition_summaries.py'
+      - 'scripts/definition-candidates.py'
+      - 'scripts/test_definition_candidates.py'
       - 'scripts/concept-definitions/**'
       - 'scripts/*concept_parallels.py'
       - 'scripts/*parallel_gaps.py'
@@ -323,6 +326,16 @@ jobs:
         with:
           name: review-brief
           path: review-brief
+      - name: Assemble source-linked definition summaries for all indexed concepts
+        run: |
+          python3 -m unittest discover -s scripts -p test_definition_candidates.py
+          python3 -m unittest discover -s scripts -p test_definition_summaries.py
+          python3 scripts/definition_summaries.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: definition-summaries
+          path: definition-summaries/
+          if-no-files-found: error
       - name: Prioritize research across studies
         run: |
           python3 -m unittest discover -s scripts -p test_research_queue.py
