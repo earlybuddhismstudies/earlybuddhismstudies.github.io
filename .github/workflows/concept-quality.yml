@@ -24,6 +24,7 @@ on:
       - 'scripts/*concept_quality.py'
       - 'scripts/*concept_definitions.py'
       - 'scripts/*definition_summaries.py'
+      - 'scripts/*compare_definitions.py'
       - 'scripts/*indic_definitions.py'
       - 'scripts/indic-terms.tsv'
       - 'scripts/*agama_definitions.py'
@@ -434,3 +435,40 @@ jobs:
           name: indic-tibetan-definitions
           path: indic-tibetan-definitions/
           if-no-files-found: error
+  comparisons:
+    needs: [agama, witnesses]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: definition-summaries
+          path: definition-summaries
+      - uses: actions/download-artifact@v4
+        with:
+          name: agama-definitions
+          path: agama-definitions
+      - uses: actions/download-artifact@v4
+        with:
+          name: indic-tibetan-definitions
+          path: indic-tibetan-definitions
+      - uses: actions/cache/restore@v4
+        with:
+          path: .comparison-cache/manifest.json
+          key: comparison-v1-${{ github.ref_name }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            comparison-v1-${{ github.ref_name }}-
+      - name: Compare full parallel relations and isolate changes
+        run: |
+          python3 -m unittest discover -s scripts -p test_compare_definitions.py
+          python3 scripts/compare_definitions.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: definition-comparisons
+          path: definition-comparisons/
+          if-no-files-found: error
+      - uses: actions/cache/save@v4
+        with:
+          path: .comparison-cache/manifest.json
+          key: comparison-v1-${{ github.ref_name }}-${{ github.run_id }}-${{ github.run_attempt }}
