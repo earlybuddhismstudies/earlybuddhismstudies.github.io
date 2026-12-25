@@ -16,6 +16,8 @@ on:
       - 'scripts/*research_database.py'
       - 'scripts/*research_impact.py'
       - 'scripts/*research_queue.py'
+      - 'scripts/*research_dependencies.py'
+      - 'scripts/*research_work.py'
       - 'scripts/*task_packets.py'
       - 'scripts/*evidence_extraction.py'
       - 'scripts/*parallel_library.py'
@@ -347,6 +349,7 @@ jobs:
           if-no-files-found: error
       - name: Prioritize research across studies
         run: |
+          python3 -m unittest discover -s scripts -p test_research_dependencies.py
           python3 -m unittest discover -s scripts -p test_research_queue.py
           BASE=$(python3 -c "import json; print(json.load(open('scripts/queue-reviews.json'))['baseline'])")
           if [[ "$BASE" =~ ^[0-9a-f]{40}$ ]] && ! git cat-file -e "$BASE^{commit}" 2>/dev/null; then
@@ -379,6 +382,21 @@ jobs:
         with:
           name: task-packets
           path: task-packets/
+          if-no-files-found: error
+      - name: Prepare compact continuation and work status
+        run: |
+          python3 -m unittest discover -s scripts -p test_research_work.py
+          python3 scripts/research_work.py build --queue research-queue/index.json --state scripts/research-work.json --out research-work --expected-queue-revision "$GITHUB_SHA"
+          python3 scripts/research_work.py build --queue research-queue/index.json --state scripts/research-work.json --out research-work-sanna --study concept/sanna --category register --expected-queue-revision "$GITHUB_SHA"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: research-work
+          path: research-work/
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: research-work-sanna
+          path: research-work-sanna/
           if-no-files-found: error
   agama:
     needs: priorities

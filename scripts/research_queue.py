@@ -7,6 +7,7 @@ import re
 import sqlite3
 
 from research_impact import compare, digest, git
+from research_dependencies import Dependencies, SCHEMA_VERSION, task_identity
 from parallel_library import pair_path
 
 POLICY = {
@@ -137,7 +138,7 @@ def order(rows):
     return sorted(rows,key=lambda x:(x['priority'],x['round'],x['category'],x['study'],x['id']))
 
 
-def build(db,impact,quality,quotes,brief,ledger):
+def build(db,impact,quality,quotes,brief,ledger,source_reader=None,resource_reader=None):
     head,bilara,sc = db.execute('SELECT * FROM editions').fetchone()
     if (impact['head']!=head or impact['base']!=ledger['baseline'] or
             any(r['revision']!=head for r in [quality,quotes,brief]) or
@@ -145,28 +146,68 @@ def build(db,impact,quality,quotes,brief,ledger):
         raise ValueError('Inconsistent queue inputs')
     reviewed = ledger['reviewed']
     for key,decision in reviewed.items():
-        if (not re.fullmatch('[a-f0-9]{64}',key) or not decision['reason'].strip()
-                or not decision['source'].strip()):
+        if (not isinstance(key,str) or not re.fullmatch('[a-f0-9]{64}',key) or not isinstance(decision,dict)
+                or not isinstance(decision.get('reason'),str) or not decision['reason'].strip()
+                or not isinstance(decision.get('source'),str) or not decision['source'].strip()):
             raise ValueError('Each reviewed snapshot needs a reason and source')
+        if ('task_key' in decision or 'dependency_hash' in decision) and any(
+                not isinstance(decision.get(field),str) or not re.fullmatch('[a-f0-9]{64}',decision[field])
+                for field in ('task_key','dependency_hash')):
+            raise ValueError('Reviewed task metadata needs both task_key and dependency_hash')
+        if 'migrated_from' in decision and (not isinstance(decision['migrated_from'],str)
+                or not re.fullmatch('[a-f0-9]{64}',decision['migrated_from'])
+                or decision['migrated_from'] not in reviewed or decision['migrated_from']==key
+                or 'task_key' not in decision or 'dependency_hash' not in decision):
+            raise ValueError('An explicit migration needs the retained old decision and current task metadata')
     pages = dict(db.execute('SELECT study,article FROM studies'))
     snapshots = {}
     for study,body,links in db.execute('SELECT study,body,links FROM notes ORDER BY id'):
         snapshots.setdefault(study,[]).append((body,links))
     versions = {s:digest(rows) for s,rows in snapshots.items()}
+    profiles = {}
     for key in brief.get('pending',[]):
-        versions['research/'+key] = digest(load('review-brief/'+key+'.json'))
+        profile = load('review-brief/'+key+'.json')
+        versions['research/'+key] = digest(profile)
+        profiles['research/'+key] = profile
+    for key in brief.get('review',{}):
+        if 'research/'+key not in profiles:
+            path = Path('review-brief/'+key+'.json')
+            profiles['research/'+key] = load(path) if path.is_file() else None
+    dependencies = Dependencies(db,source_reader,profiles,resource_reader)
     active = {}
     closed = set()
+    legacy_candidates = []
+    protected = set()
+    identities = {}
     def add(rank,study,category,action,detail):
         page = pages.get(study)
         if study.startswith('research/'):
             page = 'research.html#'+study.split('/')[1]
-        key = digest([study,category,action,detail,versions.get(study),bilara,sc])
+        # Preserve the exact old algorithm for an auditable, read-only migration
+        # candidate report. An old ID never closes a newly computed snapshot.
+        legacy = digest([study,category,action,detail,versions.get(study),bilara,sc])
+        task_key = task_identity(study,category,action,detail)
+        dependency = dependencies.build(rank,study,category,action,detail)
+        key = digest(['research-queue-snapshot-v2',task_key,dependency['dependency_hash']])
+        if task_key in identities and identities[task_key]!=key:
+            raise ValueError('Ambiguous stable task identity in current queue')
+        identities[task_key] = key
+        row = dict(id=key,task_key=task_key,legacy_snapshot_id=legacy,**dependency,
+                   priority=rank,study=study,page=page,category=category,action=action,detail=detail)
+        if legacy in reviewed:
+            legacy_candidates.append(dict(legacy_snapshot_id=legacy,id=key,task_key=task_key,
+                dependency_hash=dependency['dependency_hash'],dependency_scope=dependency['dependency_scope'],
+                study=study,category=category,requires_full_context_check=True,
+                match_basis='Exact legacy task, study-note and edition snapshot; no automatic migration'))
+        if key in reviewed and 'task_key' in reviewed[key] and (
+                reviewed[key]['task_key']!=task_key or reviewed[key]['dependency_hash']!=dependency['dependency_hash']):
+            raise ValueError('Reviewed snapshot metadata does not match current task')
         if key in reviewed and (rank>=2 or category in ('impact-direct','quotation','edition','impact-edition')):
             closed.add(key)
             return
-        active[key] = dict(id=key,priority=rank,study=study,page=page,category=category,
-                           action=action,detail=detail)
+        if key in reviewed:
+            protected.add(key)
+        active[key] = row
     impact_items(add,impact)
     audits(add,quality,quotes,brief)
     studies(db,add)
@@ -176,9 +217,26 @@ def build(db,impact,quality,quotes,brief,ledger):
         row['packet'] = 'tasks/'+row['id']+'.json'
         if row['category']=='parallel':
             row['library'] = pair_path(row['detail']['base'],row['detail']['witness'])
-    return dict(revision=head,bilara=bilara,sc_data=sc,baseline=impact['base'],
+    migrations = defaultdict(list)
+    for key in sorted(closed):
+        if 'migrated_from' in reviewed[key]:
+            migrations[reviewed[key]['migrated_from']].append(key)
+    # This records an explicit, grounded new decision. It does not use a stable
+    # key, an old hash or migration metadata to close any other snapshot.
+    legacy_candidates = [r for r in legacy_candidates if r['id'] not in closed]
+    candidates = {r['legacy_snapshot_id'] for r in legacy_candidates}
+    decisions = [dict(id=key,reason=reviewed[key]['reason'],source=reviewed[key]['source'],
+                      status='reused' if key in closed else 'protected-task' if key in protected else
+                      'migrated-legacy' if key in migrations else
+                      'legacy-candidate' if key in candidates else 'unmatched',
+                      decision=reviewed[key],migrated_to=migrations.get(key,[])) for key in sorted(reviewed)]
+    return dict(schema_version=2,dependency_schema_version=SCHEMA_VERSION,
+                revision=head,bilara=bilara,sc_data=sc,baseline=impact['base'],
                 comparison=impact['status'],policy=POLICY,reviewed=sorted(closed),
-                unmatched_decisions=sorted(set(reviewed)-closed),total=len(rows),
+                unmatched_decisions=sorted(set(reviewed)-closed-set(migrations)),total=len(rows),
+                migrated_decisions=sorted(migrations),
+                review_decisions=decisions,legacy_review_candidates=sorted(legacy_candidates,key=lambda r:r['id']),
+                legacy_decisions=sorted(key for key in reviewed if key not in closed and 'task_key' not in reviewed[key]),
                 priorities=dict(sorted(Counter(x['priority'] for x in rows).items())),
                 categories=dict(sorted(Counter(x['category'] for x in rows).items())),
                 indexed_studies=len(pages),pending_by_study=dict(sorted(Counter(x['study'] for x in rows).items())),
@@ -193,11 +251,21 @@ def write(out,data,impact):
              f"Revision {data['revision']}. Cumulative comparison from {data['baseline']} ({data['comparison']}).",
              f"{data['total']} open tasks. Review candidates only. Check earlier work before starting a comparison.",
              '','### Priority counts','']
+    lines[4:4] = [f"{len(data.get('reviewed',[]))} exact snapshots reused; "
+                   f"{len(data.get('unmatched_decisions',[]))} earlier decisions retained but not applied.",
+                   f"{len(data.get('migrated_decisions',[]))} legacy decisions retained with explicit migration provenance.",
+                   'Stable task keys track continuity. Dependency hashes cover complete relevant editorial sections, '
+                   'uncertain context and pinned source editions; missing context uses a conservative fallback.']
     for rank,label in POLICY.items():
         lines.append(f"- P{rank} · {data['priorities'].get(rank,0)} · {label}")
     lines.extend(['','### First 15 tasks',''])
     for n,r in enumerate(data['queue'][:15],1):
         lines.append(f"{n}. P{r['priority']} · {r['study']} · {r['action']} · {r['id'][:12]}")
+    if data.get('legacy_review_candidates'):
+        lines.extend(['','### Earlier snapshot decisions','',
+            f"{len(data['legacy_review_candidates'])} exact legacy snapshots have migration candidates in index.json. "
+            'They remain open. Check the original decision and full source context before explicitly recording a new snapshot; '
+            'retain the old decision and migration provenance.'])
     lines.extend(['','Open the packet path in task-packets from this run first. For more context use the parallel-library path. Filter index.json by study, category or full ID. For impacts, match source fingerprints in impact.json to inspect the two revisions. Use the same-run database and the relevant research packet. Check Project Guide #research-queue for review rules.'])
     summary = '\n'.join(lines)+'\n'
     (out/'start.md').write_text(summary)

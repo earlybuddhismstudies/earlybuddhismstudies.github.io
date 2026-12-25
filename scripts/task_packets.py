@@ -41,6 +41,17 @@ def source(uid):
     return 'https://suttacentral.net/'+uid
 
 
+def continuation(row, required=False):
+    keys = ('task_key', 'dependency_hash', 'dependency_scope')
+    if not required and not any(key in row for key in keys):
+        return {}
+    if (not all(re.fullmatch('[a-f0-9]{64}', row.get(key, ''))
+                for key in keys[:2]) or row.get('dependency_scope') not in
+            ('linked-sections', 'study-fallback', 'project-fallback')):
+        raise ValueError('Missing or invalid continuation identity')
+    return {**{key: row[key] for key in keys}, 'work_state': 'scripts/research-work.json'}
+
+
 def validate(queue,impact,library,brief,quotes,editions,corpus):
     head,bilara,sc = editions
     if (any(data['revision']!=head for data in (queue,library,brief,quotes))
@@ -52,6 +63,13 @@ def validate(queue,impact,library,brief,quotes,editions,corpus):
     if (len(ids)!=len(queue['queue']) or len(ids)!=queue['total']
             or not all(re.fullmatch('[a-f0-9]{64}',key) for key in ids)):
         raise ValueError('Invalid or duplicate queue ID')
+    if queue.get('schema_version', 1) == 2:
+        for row in queue['queue']:
+            continuation(row, required=True)
+        if len({row['task_key'] for row in queue['queue']}) != len(ids):
+            raise ValueError('Duplicate stable task identity')
+    elif queue.get('schema_version', 1) != 1:
+        raise ValueError('Unsupported queue schema')
 
 
 @lru_cache(maxsize=3)
@@ -100,6 +118,7 @@ class Packets:
         out = dict(id=row['id'],rank=n,priority=row['priority'],study=study,page=row['page'],
                    category=cat,action=row['action'],question=question,revision=self.head,
                    bilara=self.bilara,sc_data=self.sc,queue='research-queue/index.json')
+        out.update(continuation(row))
         refs = {}
         def add(ref,reason):
             if ref:
@@ -243,6 +262,7 @@ def build(out):
     counts = Counter()
     sizes = []
     lines = ['## Research task packets','',queue['revision'],'',
+        'For ongoing work, read the matching research-work report and the fresh scripts/research-work.json state first. A local claim becomes shared only after a successful expected-head GitHub commit. Match task_key and dependency_hash before continuing; a stale checkpoint is a prompt to revalidate, not permission to skip evidence.',
         'Open tasks/<full queue ID>.json or find the study in studies.json. Rank and priority follow the same-run research-queue. The first 15 tasks are listed below.',
         'Pāli excerpts use the current Bilara revision even for edition checks. Check flagged earlier editions separately. Chinese references point to original lines where recorded. Other references can be discourse-level leads.',
         'For parallel gaps, search.candidates gives unverified leads in the base text only. Review the method and original address. A range start is a locator. No result validates a parallel or closes a task.',
@@ -280,13 +300,14 @@ def build(out):
         counts['_with_pali'] += int(any('pali' in p for p in packet['passages']))
         counts['_with_records'] += int(bool(packet.get('prior_work')))
         studies[row['study']].append(dict(rank=n,priority=row['priority'],category=row['category'],
-                                          action=row['action'],path=relative))
+                                          action=row['action'],path=relative,**continuation(row)))
         if n<=15:
             lines.append(f"{n}. P{row['priority']} · [{row['study']} · {row['action']}]({relative})")
     if len(list((out/'tasks').glob('*.json')))!=queue['total']:
         raise ValueError('Packet count mismatch')
     stats = dict(total=len(sizes),median_bytes=sorted(sizes)[len(sizes)//2] if sizes else 0,
-                 max_bytes=max(sizes,default=0),counts=counts,revision=queue['revision'])
+                 max_bytes=max(sizes,default=0),total_bytes=sum(sizes),counts=counts,revision=queue['revision'],
+                 dependency_scopes=dict(Counter(row.get('dependency_scope', 'legacy') for row in queue['queue'])))
     save(out/'search.json',dict(revision=queue['revision'],bilara=queue['bilara'],sc_data=queue['sc_data'],tasks=searches))
     lines.extend(['','### Automatic evidence extraction','',
         f"Screened {len(searches)} parallel gaps. {counts['_search_review']} tasks have candidates to check. See search.json for methods and unresolved tasks."])

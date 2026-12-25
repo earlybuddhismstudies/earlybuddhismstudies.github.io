@@ -23,6 +23,30 @@ class TaskPackets(unittest.TestCase):
         self.assertIn('gap',data)
         self.assertEqual(data['passages'],[])
 
+    def test_continuation_metadata_preserves_packet_scope(self):
+        self.row.update(task_key='b'*64, dependency_hash='c'*64, dependency_scope='linked-sections')
+        data = self.p.packet(1,self.row)
+        self.assertEqual(data['task_key'], 'b'*64)
+        self.assertEqual(data['dependency_hash'], 'c'*64)
+        self.assertEqual(data['work_state'], 'scripts/research-work.json')
+        self.assertEqual(data['passages'], [])
+        self.assertIn('gap', data)
+
+    def test_partial_continuation_metadata_is_invalid(self):
+        self.row['task_key'] = 'b'*64
+        with self.assertRaises(ValueError):
+            self.p.packet(1,self.row)
+
+    def test_version_two_requires_continuation_identity(self):
+        q = dict(schema_version=2,total=1,revision='h',bilara='b',sc_data='s',baseline='x',queue=[self.row])
+        def check():
+            t.validate(q,dict(head='h',base='x'),dict(revision='h'),dict(revision='h',edition='b'),
+                       dict(revision='h',corpus=dict(commit='b')),('h','b','s'),'b')
+        with self.assertRaises(ValueError):
+            check()
+        self.row.update(task_key='b'*64,dependency_hash='c'*64,dependency_scope='study-fallback')
+        check()
+
     def test_wrong_task(self):
         with self.assertRaises(ValueError):
             self.p.packet(2,self.row)

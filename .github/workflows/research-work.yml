@@ -1,0 +1,32 @@
+name: Research continuation state
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/research-work.json'
+      - 'scripts/research_work.py'
+      - 'scripts/test_research_work.py'
+      - '.github/workflows/research-work.yml'
+  pull_request:
+    paths:
+      - 'scripts/research-work.json'
+      - 'scripts/research_work.py'
+      - 'scripts/test_research_work.py'
+      - '.github/workflows/research-work.yml'
+permissions:
+  contents: read
+concurrency:
+  group: research-work-validation-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test reservations, resumption and stale-state guards
+        run: python3 -m unittest discover -s scripts -p test_research_work.py
+      - name: Validate the recorded work state
+        run: python3 scripts/research_work.py validate-state --state scripts/research-work.json
