@@ -69,8 +69,10 @@ paths may differ without a new queue:
 - `scripts/community-reviews.json`
 - `AGENTS.md`
 - `project-guide.html`
+- `_maintainers/project-handbook.md`
 
-Fresh instruction files still have to be read. The report lists them under
+Fresh `AGENTS.md` and maintainer-handbook instructions still have to be read.
+The Project Guide is visitor documentation, not an instruction file. The report lists changed instruction files under
 `revision_compatibility.instructions_to_reread`. The check fails for source,
 code or unrecognized file changes, missing Git history, or another checkout
 revision. Untracked sources also block reuse, even if ignored by Git. Named

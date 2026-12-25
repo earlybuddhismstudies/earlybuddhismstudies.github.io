@@ -266,7 +266,7 @@ def write(out,data,impact):
             f"{len(data['legacy_review_candidates'])} exact legacy snapshots have migration candidates in index.json. "
             'They remain open. Check the original decision and full source context before explicitly recording a new snapshot; '
             'retain the old decision and migration provenance.'])
-    lines.extend(['','Open the packet path in task-packets from this run first. For more context use the parallel-library path. Filter index.json by study, category or full ID. For impacts, match source fingerprints in impact.json to inspect the two revisions. Use the same-run database and the relevant research packet. Check Project Guide #research-queue for review rules.'])
+    lines.extend(['','Open the packet path in task-packets from this run first. For more context use the parallel-library path. Filter index.json by study, category or full ID. For impacts, match source fingerprints in impact.json to inspect the two revisions. Use the same-run database and the relevant research packet. Check _maintainers/project-handbook.md#research-queue for review rules.'])
     summary = '\n'.join(lines)+'\n'
     (out/'start.md').write_text(summary)
     if os.getenv('GITHUB_STEP_SUMMARY'):

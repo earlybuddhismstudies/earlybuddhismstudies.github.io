@@ -419,10 +419,13 @@ class RevisionGuard(unittest.TestCase):
     def test_only_named_state_and_instruction_paths_can_cross_queue_revision(self):
         (self.root / 'scripts/research-work.json').write_text('{"fixture":true}')
         (self.root / 'AGENTS.md').write_text('Fixture instructions must be read afresh.')
+        (self.root / '_maintainers').mkdir()
+        (self.root / '_maintainers/project-handbook.md').write_text('Moved maintainer instructions must be read afresh.')
+        (self.root / 'project-guide.html').write_text('Visitor orientation only.')
         head = self.commit()
         proof = work.compatible_revision(self.base, head, self.root)
-        self.assertEqual(proof['allowed_changes'], ['AGENTS.md', 'scripts/research-work.json'])
-        self.assertEqual(proof['instructions_to_reread'], ['AGENTS.md'])
+        self.assertEqual(proof['allowed_changes'], ['AGENTS.md', '_maintainers/project-handbook.md', 'project-guide.html', 'scripts/research-work.json'])
+        self.assertEqual(proof['instructions_to_reread'], ['AGENTS.md', '_maintainers/project-handbook.md'])
         (self.root / 'source.html').write_text('changed fixture source')
         with self.assertRaises(work.Conflict):
             work.compatible_revision(self.base, head, self.root)

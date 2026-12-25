@@ -28,7 +28,7 @@ SCOPES = {'linked-sections', 'study-fallback', 'project-fallback'}
 OPERATIONS = {'claim', 'renew', 'checkpoint', 'release', 'complete', 'revalidate'}
 STATE_ONLY_PATHS = {
     'scripts/research-work.json', 'scripts/community-reviews.json',
-    'AGENTS.md', 'project-guide.html',
+    'AGENTS.md', 'project-guide.html', '_maintainers/project-handbook.md',
 }
 ARTIFACT_DIRECTORIES = {
     'agama-definitions', 'bilara', 'concept-briefs', 'definition-summaries',
@@ -653,7 +653,7 @@ def compatible_revision(queue_revision, current_revision, repo=None):
     return dict(queue_revision=queue_revision, current_revision=current_revision,
                 allowed_changes=sorted(changed), local_state_changes=sorted(local),
                 untracked_artifacts=sorted(untracked),
-                instructions_to_reread=sorted((changed | local) & {'AGENTS.md', 'project-guide.html'}))
+                instructions_to_reread=sorted((changed | local) & {'AGENTS.md', '_maintainers/project-handbook.md'}))
 
 
 def committed_state(current_revision, repo=None):
