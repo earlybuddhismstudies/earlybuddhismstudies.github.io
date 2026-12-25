@@ -1,6 +1,6 @@
-# Pīti magazine remodeling — draft review scope
+# Pīti magazine remodeling — arrangement and preservation review
 
-**Status: draft.** This document describes the proposed editorial arrangement and the checks required before the request can be marked ready. It records no publication approval, completed visual review, or new canonical review.
+**Status: reviewed for arrangement and preservation, 25 December 2026.** The exact draft was inspected in source and browser screenshots before readiness. This review covers the reading arrangement and preservation of previously published material. It adds no new canonical verification or completeness assessment.
 
 ## Scope and source
 
@@ -10,11 +10,11 @@ The request concerns the existing `study/piti/index.html` landing page. It selec
 - Source revision: `de9cef936d690c3f30e47a7b288046b23d30e38a`.
 - [Pinned Pīti source](https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/blob/de9cef936d690c3f30e47a7b288046b23d30e38a/study/piti/index.html).
 - Source SHA-256 after the shared template-resource exclusions: `03c1dc55e4bfa1272ca5b60387f551c2f3b5efa0a1022adb7eabe194b12ed619`.
-- Draft request-input SHA-256: `095aa4284ed904c94b5933af943a0a7bab23aec06f81c34436adec2f179a05e2`. This identifies the proposed arrangement; it is not an approval record.
+- Reviewed request-input SHA-256: `095aa4284ed904c94b5933af943a0a7bab23aec06f81c34436adec2f179a05e2`. This identifies the exact reviewed arrangement, independently of publication status.
 
-This is an arrangement of already-published material. Existing statements about earlier reviews remain historical statements in the source page. This draft creates no additional source, context, translation, parallel, definition or coverage assessment. Missing definitions and catalogues remain part of the separate research backlog.
+This is an arrangement of already-published material. Existing statements about earlier reviews remain historical statements in the source page. This arrangement review creates no additional source, context, translation, parallel, definition or coverage assessment. Missing definitions and catalogues remain part of the separate research backlog.
 
-## Proposed reading order
+## Reviewed reading order
 
 Each selected heading travels with its complete following block. The shorter blocks are kept together with their existing qualifications and references.
 
@@ -41,23 +41,24 @@ The remainder must retain the entire lexical analysis, formulation and occurrenc
 
 The original review dates, scope counts, stated limitations and open-review qualifications are carried forward unchanged. Register counts keep their original meaning. Heading promotion and chapter numbers describe the editorial reading order.
 
-## Required review before readiness
+## Completed checks and evidence
 
-All items below are pending criteria. A subsequent review record must identify the exact request digest and the evidence for each completed check.
+The [draft audit on d9c1704f84fffd2c27285519e6afd210d546f628](https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/51802248572) rendered the exact request before publication. Its `concept-remodel` artifact contains the diff, preservation report, preview HTML, browser report and screenshots. The downloaded artifact was checked against its reported SHA-256 `d4b9f9b9ce365e854116bcfef73a7645930cfed6997f24727e123b33884c450c` before inspection. Artifacts expire; the recipe, source pin, review record and applied receipt remain in Git.
 
-- [ ] Confirm the request is still based on the expected source fingerprint and that every selector has exactly one intended target within its stated parent.
-- [ ] Inspect the deterministic preview and diff. Confirm every selected block is complete, the practical paragraph ends before the bibliography disclosure, and `related-concepts` follows the retained reference remainder.
-- [ ] Confirm source preservation: all existing claims, quotations, attributed translations, qualifications, links, IDs, research-status text and technical records remain present exactly once. Check the original wrapper IDs as well as the promoted heading IDs.
-- [ ] Confirm the renderer retains every unselected source block and adds no substantive summary, definition, source reference or research certification.
-- [ ] Verify deterministic output and repeat application behavior, the shared template checks, local fragment links and disclosure opening from legacy deep links.
-- [ ] Inspect desktop and mobile reading layouts, including Focus mode, the opening illustration, chapter hierarchy, readable line lengths, research navigation and the reference disclosures. Record actual viewports and observations.
-- [ ] Exercise the relevant shared reading interactions, source links, contents navigation and return-to-top control. Record the checks actually performed.
-- [ ] Compare the final preview with this arrangement scope. Record the completed editorial and visual checks against the exact inputs before changing publication status from draft.
+| Check | Work completed and observed result |
+| --- | --- |
+| Arrangement | Read the complete 14 selected heading blocks in their proposed order. Directional references still resolve: the comparisons remain below their introduction; the attainment synthesis follows the mirror, teaching and giving examples. Qualifications remain attached to their claims. Overview and Related Concepts are moved as complete sections. |
+| Preservation | The source partition retains all 117,746 bytes of the article root across 16 selections and the remainder. All existing source text, five protected quotations and the complete research-coverage markup survive. The only heading changes promote the first existing h3 in each of seven chapters to h2. No passage is duplicated or shortened. |
+| Citations | All 686 existing href/src values survive with their original multiplicity. Source attribution and qualifications were checked in the selected passages. This is citation preservation, not a new verification of every external source. |
+| Anchors | All 311 original IDs remain once. The browser reported no missing or repeated original IDs and no missing contents destinations at any tested width. Navigating to the old `pairs` anchor opens the retained reference disclosure. The eight primary research headings and their order remain unchanged. |
+| Desktop and mobile | Inspected opening, first-chapter and reference screenshots at 390 × 844 and 1280 × 900 CSS pixels, plus opening and first-chapter screenshots at 1920 × 900. The opening art, chapter hierarchy, line lengths and reference controls fit those widths. Browser checks also verified no horizontal overflow, one opening image in the article, no rail/title duplicates, dotted prose links, and opening-art placement in Focus mode at all three widths. |
 
-Existing unresolved scholarly work remains unresolved. If review requires a substantive change to a claim or comparison, carry out that source-based work separately and update the affected research records through their established process.
+The 56 engine and publication tests passed in this audit, including stale-source rejection, reviewed-input matching, exact-span conservation, later-edit preservation and bounded Git staging. The audit was draft-only: its successful result did not change Pīti or certify a deployment. The ready publication must still reproduce the exact plan on current main, run the existing structural checks, and verify the actual research refresh and Pages deployment separately.
 
-## Proposed public note after preservation review
+Two minor observations do not block this arrangement: the existing Overview quick-link list is an alternative reading map rather than the chapter order; the verse-evidence block broadens from seeing change to drinking and nourishment imagery, retaining its original source distinctions. These passages were preserved rather than rewritten during a layout task.
 
-The following wording is a draft for use only after the preservation review is completed:
+Existing unresolved scholarly work remains unresolved. Source dates, scope counts, variant qualifications and missing definition work are not promoted to completion by this review.
+
+## Scope of the published change
 
 > Editorial reorganization. The previously published Pīti study is arranged into subject chapters. Existing passages, quotations, source links, qualifying language and fragment identifiers are retained. The register, comparative records, bibliography and research-coverage statement remain available as reference materials. Review scope for this change is arrangement and preservation of the existing content. Research status, including the open-review qualifications, is carried forward from Research Coverage.

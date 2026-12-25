@@ -3,7 +3,7 @@
   "id": "piti-magazine-v1",
   "page": "study/piti/index.html",
   "source_sha256": "03c1dc55e4bfa1272ca5b60387f551c2f3b5efa0a1022adb7eabe194b12ed619",
-  "publication": "draft",
+  "publication": "ready",
   "mode": "reorganize",
   "front": [
     {
@@ -110,5 +110,17 @@
     {
       "id": "related-concepts"
     }
-  ]
+  ],
+  "approval": {
+    "input_sha256": "095aa4284ed904c94b5933af943a0a7bab23aec06f81c34436adec2f179a05e2",
+    "reviewed": "2026-12-25",
+    "reference": "_maintainers/reviews/piti-magazine-v1.md",
+    "checks": [
+      "anchors",
+      "arrangement",
+      "citations",
+      "desktop-mobile",
+      "preservation"
+    ]
+  }
 }
