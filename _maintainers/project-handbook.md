@@ -1217,3 +1217,10 @@ Editorial replies begin with the exact line `EBS review status: under-investigat
 **Site coverage.** The [Community feedback coverage](https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/workflows/community-feedback.yml) check scans complete site HTML documents and follows local script imports to the shared panel. It reports covered and missing documents, separately counts redirects, fragments and non-site files, and fails if a complete page is missing the entrypoint. This static check runs on site changes and does not replace browser or mobile interaction testing.
 
 
+
+
+### Reusing the 2023 Āgama and Vinaya source review
+
+The [source-context record](https://earlybuddhismstudies.github.io/study/source-context-audit.html#analayo-savl-2023-dec25) documents the review of Anālayo’s *Studies in Āgama and Vinaya Literature*. Its findings are integrated by subject, not published as a separate book-by-book department. Reuse the structured textual-criticism records and research-memory events, while preserving their distinctions between attributed scholarship, original text checked by EBS, and open historical inference.
+
+For abbreviated witnesses record the marker, location of the supplied text and alternatives to abbreviation. Keep no-known-parallel and school-affiliation claims separate from chronology and genealogical independence. Consult the corresponding `AGENTS.md` controls before reusing the MN 111 timing argument, the MĀ 102 missing first formula, the mental-formation variants, or the Vinaya communion distinction. No reading of the book completes the still-pending full primary-witness comparisons.

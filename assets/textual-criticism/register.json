@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "reviewed": "2026-12-20",
+  "reviewed": "2026-12-25",
   "scope": "Passage-level research register; full main-text review of Anālayo (2014), selective footnotes and original excerpts. No complete primary corpus collation claimed. Scholarship, primary witnesses and EBS inference are distinct. Later systems are historical comparators only.",
   "sources": {
     "dawn": {
@@ -92,6 +92,11 @@
       "citation": "Anālayo (2019), The Role of Mindfulness in the Cultivation of Absorption, Mindfulness 10, 2341–2351",
       "url": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/rolemindfulnessabsorption.pdf",
       "review": "Pre-copyedit PDF pp. 6 and 10 (three samādhi types, five factors, Bucknell disagreement) checked; Sanskrit quotations secondary, editions not independently inspected. MĀ 74 citation on PDF p. 6 is a numbering error for MĀ 72, verified against Chinese and Dawn p. 110 n. 48."
+    },
+    "savl2023": {
+      "citation": "Bhikkhu Anālayo, Studies in Āgama and Vinaya Literature (2023)",
+      "url": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/savl.pdf",
+      "review": "Supplied book reviewed, printed pp. 1–496. Entries cite bounded passages and distinguish the author’s comparisons and reconstructions from independently checked primary witnesses. No primary-review status is advanced by this book review."
     }
   },
   "entries": [
@@ -267,16 +272,23 @@
           "source": "comparative",
           "locator": "vol. I pp. 272–273 n. 42–43",
           "claim": "MN 43 five-factor list also occurs in MĀ 210 and Tibetan parallel to MN 44; its absence from MĀ 211 does not necessarily mean late development."
+        },
+        {
+          "source": "savl2023",
+          "locator": "pp. 375–381, especially pp. 376–379 and 381",
+          "claim": "Anālayo argues cumulatively from conjunction patterns and duplicated factors for relative development, while rejecting absence of a parallel as sufficient dating evidence and rejecting wholesale dismissal. Separately, he argues that observation of constitutive factors arising/disappearing concerns entry or emergence, not uninterrupted immersion. That timing argument is interpretive, not an explicit emergence instruction for every attainment."
         }
       ],
       "alternatives": [
         "Purposeful repetition or distinct functions of apparently identical words.",
-        "Ancient detailed analysis could be the source of subsequent scholastic systems rather than a borrowing from a finalized Abhidhamma."
+        "Ancient detailed analysis could be the source of subsequent scholastic systems rather than a borrowing from a finalized Abhidhamma.",
+        "An entry/emergence reading and a reading placing insight within the attainment must be assessed separately from the relative date of the mental-factor lists; a layering argument alone does not settle the timing question."
       ],
       "counterevidence": [
         "Standard attainment formulas are not the suspected material.",
         "No known direct parallel does not establish a date or interpolation.",
-        "MĀ 210 supports basic five-factor analysis. The duplication in third jhāna varies by edition; fourth includes sati-pārisuddhi versus sati, which may distinguish function. No single diagnostic term proves dating."
+        "MĀ 210 supports basic five-factor analysis. The duplication in third jhāna varies by edition; fourth includes sati-pārisuddhi versus sati, which may distinguish function. No single diagnostic term proves dating.",
+        "The 2023 book-mediated review supplies a competing interpretation, not a new independent full collation or a consensus on the timing of insight."
       ],
       "next": "Pin variant Pāli editions and compare Tibetan quotation (D 4094 ju 8a1 / Q 5595 tu 8b8); investigate other short factor lists and the current parallel index.",
       "phenomenon": "textual-expansion",
@@ -613,8 +625,8 @@
     },
     {
       "id": "TC-008",
-      "title": "The scope of knowledge — simultaneous omniscience",
-      "passage": "MN II 126–128, MN 90, exchange with Pasenadi",
+      "title": "The scope of knowledge — continuous and simultaneous omniscience",
+      "passage": "MN I 482,14 (MN 71); MN II 127,28 (MN 90); MĀ 212 T I 793c6",
       "category": "control",
       "stage": "comparison",
       "hypothesis": "Do not infer unlimited factual omniscience from a claim to liberating knowledge of all experience.",
@@ -628,17 +640,17 @@
         },
         {
           "uid": "ma212",
-          "locator": "T I 792c–795b",
+          "locator": "T I 793c6, within T I 792c–795b",
           "url": "https://suttacentral.net/ma212",
           "review": "scholar-reported",
-          "reading": "Direct Chinese parallel identified; compare qualifier in original."
+          "reading": "Anālayo 2023 identifies this as the direct parallel on simultaneous knowing; original qualifier and complete context remain to be independently checked."
         },
         {
           "uid": "mn71",
           "locator": "MN I 482",
           "url": "https://suttacentral.net/mn71",
           "review": "scholar-reported",
-          "reading": "Separate discourse rejecting an attributed claim."
+          "reading": "Separate discourse: according to Anālayo 2023 pp. 369–374, rejects continuously operative all-knowing vision and replaces that attribution with three knowledges; not the same qualifier as MN 90’s simultaneously."
         }
       ],
       "scholarship": [
@@ -651,13 +663,19 @@
           "source": "comparative",
           "locator": "pp. 389, 519 ff.",
           "claim": "MN 71 and MN 90 witness survey."
+        },
+        {
+          "source": "savl2023",
+          "locator": "pp. 369–374, especially p. 373",
+          "claim": "Anālayo distinguishes MN 71’s rejection of continuously operative all-knowing vision from MN 90’s denial of knowing everything simultaneously. MN 71 instead describes three knowledges. A proposed historical expansion of knowledge claims remains the author’s inference."
         }
       ],
       "alternatives": [
         "The qualification simultaneously leaves open claims about sequential knowledge; the discourse is not a denial of every possible meaning of omniscience."
       ],
       "counterevidence": [
-        "An interpretive change is distinct from a later insertion into a discourse."
+        "An interpretive change is distinct from a later insertion into a discourse.",
+        "Continuous and simultaneous knowledge are different claims. Rejection of either does not warrant erasing the exceptional knowledges positively affirmed in a discourse."
       ],
       "next": "Check MĀ 212 and Tibetan witness, then compare AN 4.23/MĀ 137 and MN 26 separately.",
       "phenomenon": "semantic-reinterpretation",
@@ -1074,6 +1092,11 @@
           "source": "bodhi",
           "locator": "p. 45; SN 22.56 n. 85",
           "claim": "Bodhi allows the aggregate to have wider scope than its defining term, with volition central but not necessarily exclusive; contrasts dependent-origination usage."
+        },
+        {
+          "source": "savl2023",
+          "locator": "pp. 98–101; pp. 49–52 for the different MN 44 scheme",
+          "claim": "Anālayo contrasts the six-volition definition in SĀ 41 (T II 9c8) and SN 22.56 (SN III 60,25) with a residual mental-factor taxonomy. This does not turn every usage of saṅkhāra into the fourth aggregate or establish a coarse-to-subtle order among feeling, perception and volition."
         }
       ],
       "alternatives": [
@@ -1645,6 +1668,57 @@
       "linked_cases": [
         "TC-011",
         "TC-021"
+      ]
+    },
+    {
+      "id": "TC-023",
+      "title": "EĀ 31.1: an awakening description is not automatically an abbreviation",
+      "passage": "EĀ 31.1, T II 666c14; MN 4, MN I 23–24, destruction of the influxes",
+      "category": "undetermined",
+      "stage": "identified",
+      "phenomenon": "methodological-control",
+      "hypothesis": "Preserve the Chinese description’s explicit reference to suffering without silently supplying the other three truths. Distinguish the received wording, an abbreviation hypothesis, possible loss, and the historical development of descriptions of awakening.",
+      "direction": "Anālayo retracts his 2011 abbreviation assessment and proposes possible development toward fuller awakening-content formulas; EBS has not independently established a direction of change.",
+      "independence": "MN 4 and EĀ 31.1 are the discourse pair reported by the cited study. MN 19’s related awakening formula is not a separate direct parallel or independent confirmation of this passage.",
+      "witnesses": [
+        {
+          "uid": "ea31.1",
+          "locator": "T II 666c14",
+          "url": "https://suttacentral.net/ea31.1",
+          "review": "scholar-reported",
+          "relation": "target",
+          "tradition": "EĀ",
+          "reading": "Anālayo quotes the influx-ending account with explicit knowledge of suffering, without the other three truths or a clear abbreviation marker. No fresh full Chinese reading is claimed here."
+        },
+        {
+          "uid": "mn4",
+          "locator": "MN I 23–24, influx-ending account",
+          "url": "https://suttacentral.net/mn4",
+          "review": "scholar-reported",
+          "relation": "direct-parallel",
+          "tradition": "Pāli",
+          "reading": "The comparison reports the full four-truth formula in the Pāli awakening account. This record has not independently collated its entire argument and manuscript variants."
+        }
+      ],
+      "scholarship": [
+        {
+          "source": "savl2023",
+          "locator": "pp. 169–171, especially p. 170 and p. 169 n. 33; p. 241 for the MN 4/EĀ 31.1 pairing",
+          "claim": "Anālayo explicitly withdraws his earlier assumption of abbreviation and considers development in accounts of awakening content. He explicitly distinguishes that proposal from claiming that the four-truth teaching itself is late."
+        }
+      ],
+      "alternatives": [
+        "An abbreviation marker or text might have been lost, but this requires evidence beyond the mere existence of a fuller Pāli version.",
+        "The witnesses may preserve differently selected accounts; narrative difference alone does not establish chronological priority."
+      ],
+      "counterevidence": [
+        "The four-truth teaching and its explicit use in accounts of the Buddha’s awakening are different historical questions.",
+        "Anālayo notes awareness of the four-truth scheme elsewhere in EĀ; this passage cannot date or exclude the scheme across that collection."
+      ],
+      "next": "Independently read MN 4 and EĀ 31.1 in full, inspect the Chinese edition and abbreviation practices, and keep the author’s retraction distinct from any demonstrated manuscript history.",
+      "linked_cases": [
+        "TC-003",
+        "TC-007"
       ]
     }
   ]
