@@ -42,7 +42,7 @@ ARTIFACT_FILES = {
     'concept-quotes.json', 'concept-registers.json', 'concept-sources.json',
     'core.sqlite', 'corpus.sqlite', 'hypothesis-evidence.json', 'parallel-gaps.json',
     'parallel-index.json', 'parallel-priorities.json', 'research-overview.json',
-    'research-overview.md', 'research-status.json', 'source-verification.json',
+    'research-overview.md', 'research-overview.csv', 'research-status.json', 'source-verification.json',
     'scripts/.research-work.json.lock',
 }
 SNAPSHOT_FIELDS = {

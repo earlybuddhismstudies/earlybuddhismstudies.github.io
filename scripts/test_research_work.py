@@ -451,6 +451,21 @@ class RevisionGuard(unittest.TestCase):
         with self.assertRaises(work.Conflict):
             work.compatible_revision(self.base, self.base, self.root)
 
+    def test_quality_overview_csv_is_allowed_only_as_an_untracked_artifact(self):
+        artifact = self.root / 'research-overview.csv'
+        artifact.write_text('concept,status\nfixture,pending\n')
+        proof = work.compatible_revision(self.base, self.base, self.root)
+        self.assertIn('research-overview.csv', proof['untracked_artifacts'])
+        self.git('add', 'research-overview.csv')
+        with self.assertRaises(work.Conflict):
+            work.compatible_revision(self.base, self.base, self.root)
+        head = self.commit()
+        with self.assertRaises(work.Conflict):
+            work.compatible_revision(self.base, head, self.root)
+        artifact.write_text('concept,status\nfixture,changed\n')
+        with self.assertRaises(work.Conflict):
+            work.compatible_revision(head, head, self.root)
+
     def test_staged_source_cannot_hide_behind_restored_worktree(self):
         source = self.root / 'source.html'
         source.write_text('staged changed source')
