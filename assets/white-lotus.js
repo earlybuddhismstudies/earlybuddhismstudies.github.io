@@ -1,12 +1,13 @@
 export const flower='<svg class="flower" width="53" height="45" viewBox="0 0 62 48" fill="none" stroke="#aa7927" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M31 38Q12 26 31 3Q50 26 31 38Z M31 38Q10 38 9 12Q18 14 22 21 M31 38Q52 38 53 12Q44 14 40 21 M31 38Q13 45 2 24L12 26 M31 38Q49 45 60 24L50 26 M19 43Q31 46 43 43 M31 38V21"/></svg>';
 export const siteSections=[
  ['', ['/','Home']],
- ['Early Buddhism Studies',['/texts/dhamma-path.html','The Early Buddhist Path','book'],['/texts/sutta-studies.html','Textual Studies'],['/concepts.html','Concept Studies'],['/thematic-studies.html','Thematic Studies'],['/similes.html','Similes & Metaphors'],['/research.html','Research Findings']],
+ ['Early Buddhism Studies',['/texts/dhamma-path.html','The Early Buddhist Path','book'],['/texts/sutta-studies.html','Textual Studies'],['/concepts.html','Concept Studies'],['/thematic-studies.html','Thematic Studies'],['/history/','History of Early Buddhism'],['/similes.html','Similes & Metaphors'],['/research.html','Research Findings']],
  ['Comparative Studies',['/comparative-buddhist-studies.html','Overview & Methodology','pages'],['/comparative/early-buddhism-and-theravada.html','Early Buddhism and Theravāda']],
  ['Pāli Language Studies',['/pali/','Overview','alpha'],['/pali/study/#course','Guided Course'],['/pali/study/#studio','Sutta Reading'],['/pali/#background-reading','About Pāli']],
  ['Project',['/project-guide.html','Project Guide','pages'],['/about.html','About EBS']]
 ];
 export function siteCurrent(p){
+ if(p.startsWith('/history/'))return '/history/';
  if(p==='/pali/pali-and-its-texts.html'||p==='/pali/oral-transmission.html')return '/pali/#background-reading';
  if(p.startsWith('/themes/vinaya/'))return '/thematic-studies.html';
  if(p.startsWith('/similes/'))return '/similes.html';
@@ -296,9 +297,19 @@ export function decorate(path,language){
  const id=path.match(/^\/texts\/([a-z0-9._-]+)\.html$/)?.[1];
  const themePath=body.dataset.themeStudy||path;
  const thematic=themeArt.has(themePath);
+ const historyFigure=section==='/history/'&&document.querySelector('main .history-hero .history-illustration');
  const hero=thematic ? document.querySelector('main .ts-hero,main .faq-hero,.world-shell .world-hero')
    : suttaArt.has(id)&&document.querySelector('main .ts-hero');
- if(hero){
+ if(historyFigure){
+  const historyHero=document.querySelector('main .history-hero');
+  const narrow=matchMedia('(max-width:980px)');
+  const placeHistoryArt=()=>{
+   if(narrow.matches)historyHero.append(historyFigure);
+   else rail.prepend(historyFigure);
+  };
+  narrow.addEventListener('change',placeHistoryArt);
+  placeHistoryArt();
+ }else if(hero){
   const illustration=artwork(thematic?'themes/'+themePath.slice(1,-5):'suttas/'+id);
   illustration.alt=thematic?themeArt.get(themePath):suttaArt.get(id);
   illustration.width=540;
@@ -328,8 +339,8 @@ export function decorate(path,language){
    if(links.size===5)break;
   }
   if(links.size)group(rail,'Source texts',...links.values());
-  const expandableContents=section==='/texts/sutta-studies.html'||section==='/thematic-studies.html'||thematic||body.classList.contains('sutta-study-page');
-  const nav=document.querySelector('main .ts-reading-nav');
+  const expandableContents=section==='/texts/sutta-studies.html'||section==='/thematic-studies.html'||section==='/history/'||thematic||body.classList.contains('sutta-study-page');
+  const nav=document.querySelector('main .ts-reading-nav,main .history-contents nav');
   if(nav&&nav.querySelector('a'))studyContents(rail,expandableContents,...Array.from(nav.querySelectorAll('a'),a=>a.cloneNode(true)));
   else if(!archive){
    const items=[];

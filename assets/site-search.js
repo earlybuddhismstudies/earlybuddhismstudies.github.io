@@ -1,5 +1,5 @@
 (()=>{'use strict';
-const $=id=>document.getElementById(id), query=new URLSearchParams(location.search), q=(query.get('q')||'').trim().slice(0,150), types=['all','concepts','texts','language','themes','comparative'], type=types.includes(query.get('type'))?query.get('type'):'all';
+const $=id=>document.getElementById(id), query=new URLSearchParams(location.search), q=(query.get('q')||'').trim().slice(0,150), types=['all','concepts','texts','language','themes','history','comparative'], type=types.includes(query.get('type'))?query.get('type'):'all';
 $('site-query').value=q;$('site-type').value=type;if(!q)return;
 const normal=s=>String(s||'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^\p{L}\p{N}.–-]+/gu,' ').trim();
 const compact=s=>normal(s).replace(/\s+/g,'');
@@ -7,7 +7,7 @@ const text=n=>n?.textContent?.trim().replace(/\s+/g,' ')||'';
 const local=(href,base='/')=>{try{const u=new URL(href,new URL(base,location.origin));return u.origin===location.origin?u.pathname+u.search+u.hash:''}catch{return''}};
 const parse=async path=>{const r=await fetch(path);if(!r.ok)throw Error(path);return new DOMParser().parseFromString(await r.text(),'text/html')};
 const json=async path=>{const r=await fetch(path);if(!r.ok)throw Error(path);return r.json()};
-const groups={concepts:[],texts:[],themes:[],comparative:[],language:[]};const labels={concepts:'Concept Studies',texts:'Textual Studies & cited sources',language:'Pāli Language Studies',themes:'Thematic Studies',comparative:'Comparative Studies'};
+const groups={concepts:[],texts:[],themes:[],history:[],comparative:[],language:[]};const labels={concepts:'Concept Studies',texts:'Textual Studies & cited sources',language:'Pāli Language Studies',themes:'Thematic Studies',history:'History of Early Buddhism',comparative:'Comparative Studies'};
 const errors=[];const safe=async(label,fn)=>{try{await fn()}catch(e){errors.push(label);console.warn('Search index unavailable:',label,e)}};
 function add(group,item){if(item.title&&item.href)groups[group].push(item)}
 function wanted(g){return type==='all'||type===g}
@@ -58,6 +58,10 @@ for(const path of ['/texts/dn.html','/texts/mn.html'])jobs.push(safe(path.includ
 jobs.push(safe('cited sources',async()=>{for(const row of await json('/assets/search-references.json?v=5')){if(!/^https:\/\/(suttacentral\.net\/|canon\.pragmaticdharma\.org\/t\/)/.test(row.url))continue;add('texts',{title:referenceLabel(row.id),ref:row.id,href:row.url,external:true,description:'Early textual source linked in EBS research.',related:row.pages,kind:'Cited primary source'})}}));
 }
 if(wanted('themes'))jobs.push(safe('thematic studies',async()=>{const d=await parse('/thematic-studies.html');for(const a of d.querySelectorAll('.theme-entry,.atlas-links a'))add('themes',{title:text(a.querySelector('h3'))||text(a).replace(/\s*→$/,''),href:local(a.getAttribute('href')),description:text(a.querySelector('p')),kind:a.classList.contains('theme-entry')?'Thematic study':'Textual atlas'});add('themes',{title:'The Buddha’s World',href:'/buddhas-world.html',description:'People, places, beings, cosmology, society and religious traditions.',kind:'Textual atlas'});add('themes',{title:'Research Findings',href:'/research.html',description:'Working hypotheses, textual evidence and open questions.',kind:'Research register'})}));
+if(wanted('history'))jobs.push(safe('history readings',async()=>{
+ const entries=await json('/assets/history-index.json');
+ for(const item of entries){const href=local(item.href);if(href&&href.startsWith('/history/'))add('history',{...item,href});}
+}));
 if(wanted('comparative')){
 add('comparative',{title:'Comparative Studies',href:'/comparative-buddhist-studies.html',description:'Historical comparisons between early and later Buddhist traditions.',kind:'Study directory'});
 jobs.push(safe('comparative studies',async()=>{const d=await parse('/comparative-buddhist-studies.html');for(const a of d.querySelectorAll('a[href^="/comparative/"][href$=".html"]'))add('comparative',{title:text(a.querySelector('h2,h3'))||text(a).replace(/\s*→$/,''),href:local(a.getAttribute('href')),kind:'Comparative study'})}));
