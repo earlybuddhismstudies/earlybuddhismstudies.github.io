@@ -86,6 +86,31 @@ def check_append(before,after):
         raise ValueError('Preserve event history. Append a superseding record.')
 
 
+def prepare(row,rev,blobs,raw):
+    if any(k in row for k in ('revision','blobs')):
+        raise ValueError('Submit a fresh event without revision or blobs')
+    paths = {v.split('#')[0] for v in row['pages']+row['sources'] if not v.startswith('https://')}
+    event = dict(row,revision=rev,blobs={p:blobs[p] for p in paths})
+    result = raw+('' if not raw or raw.endswith('\n') else '\n')+encode(event)+'\n'
+    events(result,blobs)
+    return result
+
+
+def append():
+    if git('status','--porcelain','--untracked-files=no'):
+        raise ValueError('Start from a clean checkout of the reviewed version')
+    rev = git('rev-parse','HEAD').strip()
+    blobs = {line.split('\t',1)[1]:line.split()[2] for line in git('ls-tree','-r','-z',rev).split('\0') if line.startswith('100')}
+    row = json.load(sys.stdin)
+    path = Path(LEDGER)
+    raw = git('show',rev+':'+LEDGER)
+    result = prepare(row,rev,blobs,raw)
+    if git('rev-parse','HEAD').strip()!=rev or path.read_text()!=raw:
+        raise ValueError('Refresh and retry')
+    with path.open('a') as out:
+        out.write(result[len(raw):])
+
+
 def build():
     rev = git('rev-parse','HEAD').strip()
     if rev!=os.environ.get('GITHUB_SHA',rev):
@@ -184,7 +209,7 @@ def build():
     shutil.copyfile(__file__,OUT/'lookup.py')
     (OUT/'start.md').write_text('# EBS research memory\n\n'+rev+
         '\n\nRun python3 lookup.py concept/anapanasati or python3 lookup.py mn61:11.10. '
-        'Append --all to expand the first ten rows of each list. Use a page path from pages.json or a record ID for detail. Citation lists are leads only. '
+        'Append --all to expand the first ten rows of each list and show repeated queue reasons. Use a page path from pages.json or a record ID for detail. Citation lists are leads only. '
         'Inspect original pages at this revision and check source editions, scope and contrary evidence. '
         'Never treat a checkpoint or a matching fingerprint as scholarly approval.\n')
     print(encode(stats))
@@ -206,10 +231,19 @@ def lookup(k):
     related = load(root/'related.json')
     print('Local record types',dict(Counter(data[x]['type'] for x in ids)))
     limit = None if '--all' in sys.argv else 10
-    for key in sorted(ids,key=lambda x:(data[x]['type'] not in ('event','checkpoint','coverage'),x))[:limit]:
+    shown = 0
+    reasons = set()
+    for key in sorted(ids,key=lambda x:(data[x]['type'] not in ('event','checkpoint','coverage'),x)):
         r = data[key]['data']
         if r.get('retired') or r.get('status')=='withdrawn':
             continue
+        reason = r.get('reason') if data[key]['type']=='queue-decision' else None
+        if limit and reason and reason in reasons:
+            continue
+        if limit and shown>=limit:
+            break
+        reasons.add(reason)
+        shown += 1
         print(key,'RECHECK' if r.get('recheck') else '',r.get('status',''),
               str(r.get('note') or r.get('title') or r.get('gaps') or r.get('reason') or r.get('family',{}).get('title',''))[:150])
     for path in paths:
@@ -224,7 +258,9 @@ def lookup(k):
 
 
 if __name__=='__main__':
-    if len(sys.argv)>=2:
+    if sys.argv[1:]==['--append'] and Path(__file__).name=='research_memory.py':
+        append()
+    elif len(sys.argv)>=2:
         lookup(sys.argv[1])
     else:
         build()

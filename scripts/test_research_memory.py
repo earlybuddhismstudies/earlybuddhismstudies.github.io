@@ -1,5 +1,5 @@
 import unittest,json
-from research_memory import events, keys, check_append, name
+from research_memory import events, keys, check_append, name, prepare
 
 class Memory(unittest.TestCase):
     def setUp(self):
@@ -26,3 +26,10 @@ class Memory(unittest.TestCase):
         self.assertEqual(keys('https://example.com/mn61'),[])
         self.assertEqual(name('study/sati/index.html'),'concept/sati')
         self.assertEqual(name('texts/dn1.html'),'textual/dn1')
+
+    def test_prepare(self):
+        row = {k:v for k,v in self.row.items() if k not in ('revision','blobs')}
+        raw = prepare(row,'a'*40,self.row['blobs'],'')
+        self.assertEqual(json.loads(raw),self.row)
+        with self.assertRaises(ValueError): prepare(row,'a'*40,self.row['blobs'],raw)
+        with self.assertRaises(KeyError): prepare(row,'a'*40,{},'')
