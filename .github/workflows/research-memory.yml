@@ -1,0 +1,30 @@
+name: EBS research memory
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  memory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Check ledger history and index the current edition
+        env:
+          MEMORY_BEFORE: ${{ github.event.before }}
+        run: |
+          if [[ "$MEMORY_BEFORE" =~ ^[0-9a-f]{40}$ && "$MEMORY_BEFORE" != 0000000000000000000000000000000000000000 ]]; then
+            git cat-file -e "$MEMORY_BEFORE^{commit}" || git fetch --no-tags --depth=1 origin "$MEMORY_BEFORE"
+          fi
+          python3 -m unittest discover -s scripts -p test_research_memory.py
+          python3 scripts/research_memory.py
+          python3 research-memory/lookup.py JH-02
+      - uses: actions/upload-artifact@v4
+        with:
+          name: research-memory
+          path: research-memory/
+          if-no-files-found: error

@@ -1,0 +1,230 @@
+"""Rebuild the EBS memory from a Git checkout. Search without network access."""
+from collections import Counter, defaultdict
+from html import unescape
+import json, os, re, shutil, subprocess, sys
+from pathlib import Path
+from urllib.parse import urlsplit, unquote
+
+LEDGER = '_research-memory/events.jsonl'
+OUT = Path('research-memory')
+HEX = re.compile('[0-9a-f]{40}')
+SC = re.compile(r"""https://suttacentral\.net/[^"'<>\s]+""")
+KINDS = {'question','definition','parallel','conclusion','counterevidence','decision'}
+
+
+def git(*args):
+    return subprocess.check_output(['git',*args]).decode()
+
+
+def load(path):
+    return json.loads(Path(path).read_text())
+
+
+def encode(x):
+    return json.dumps(x,ensure_ascii=False,sort_keys=True,separators=(',',':'))
+
+
+def plain(html):
+    return ' '.join(unescape(re.sub('<[^>]*>',' ',html)).split())
+
+
+def keys(url):
+    u = urlsplit(unescape(url))
+    parts = u.path.strip('/').split('/')
+    if u.hostname!='suttacentral.net' or not re.fullmatch(r'[a-z][a-z0-9.-]*\d[a-z0-9.-]*',parts[0]):
+        return []
+    out = [parts[0]]
+    if u.fragment and parts[1:] in ([],['pli','ms']):
+        out.append(parts[0]+':'+unquote(u.fragment))
+    return out
+
+
+def name(path):
+    if re.fullmatch(r'study/[^/]+/index.html',path):
+        return 'concept/'+path.split('/')[1]
+    if path.startswith('texts/') and path!='texts/dhamma-path.html':
+        return 'textual/'+path[6:-5]
+    if path=='buddhas-world.html':
+        return 'atlas/buddhas-world'
+    if '/' not in path and path not in ('research.html','index.html'):
+        return 'thematic/'+path[:-5]
+    return path[:-5]
+
+
+def events(raw,blobs):
+    seen, retired = {}, set()
+    for line in raw.splitlines():
+        r = json.loads(line)
+        key = r['id']
+        if not re.fullmatch('[a-z0-9-]+',key) or key in seen or r['kind'] not in KINDS:
+            raise ValueError('Invalid or duplicate event '+key)
+        if r['status'] not in ('open','reviewed','withdrawn') or not HEX.fullmatch(r['revision']):
+            raise ValueError(key)
+        if not all(isinstance(r[k],str) and r[k].strip() for k in ('note','limits')):
+            raise ValueError('Missing scope '+key)
+        if not all(isinstance(r[k],list) and r[k] and all(isinstance(s,str) and s.strip() for s in r[k])
+                   for k in ('pages','sources')):
+            raise ValueError('Missing evidence '+key)
+        paths = {s.split('#')[0] for s in r['pages']+r['sources'] if not s.startswith('https://')}
+        if any(not p.split('#')[0].endswith('.html') for p in r['pages']) or not paths:
+            raise ValueError(key)
+        if paths!=set(r['blobs']) or not all(HEX.fullmatch(v) for v in r['blobs'].values()):
+            raise ValueError('Missing source fingerprint '+key)
+        if r['status']=='reviewed' and not any(s.startswith('https://') for s in r['sources']):
+            raise ValueError('Reviewed records need original source links')
+        parent = r.get('supersedes')
+        if parent or r['status']=='withdrawn':
+            if parent not in seen or parent in retired:
+                raise ValueError('Unknown or retired event')
+            retired.add(parent)
+        seen[key] = dict(r,recheck=sorted(p for p in paths if blobs.get(p)!=r['blobs'][p]))
+    return [dict(v,retired=k in retired) for k,v in seen.items()]
+
+
+def check_append(before,after):
+    if not after.startswith(before):
+        raise ValueError('Preserve event history. Append a superseding record.')
+
+
+def build():
+    rev = git('rev-parse','HEAD').strip()
+    if rev!=os.environ.get('GITHUB_SHA',rev):
+        raise ValueError('Wrong checkout')
+    blobs = {}
+    for entry in git('ls-tree','-r','-z','HEAD').split('\0'):
+        if entry:
+            meta,p = entry.split('\t',1)
+            if meta.startswith('100'):
+                blobs[p] = meta.split()[-1]
+    raw = Path(LEDGER).read_text()
+    before = os.getenv('MEMORY_BEFORE','')
+    if HEX.fullmatch(before) and before!='0'*40:
+        if git('ls-tree',before,'--',LEDGER):
+            check_append(git('show',before+':'+LEDGER),raw)
+    pages, citations, ids = {},defaultdict(set),{}
+    index,records = defaultdict(set),{}
+    def add(key,kind,paths,refs,data):
+        if key in records:
+            raise ValueError('Duplicate '+key)
+        records[key] = dict(type=kind,pages=paths,data=data)
+        for tag in [key,*refs,*paths,*(p.split('#')[0] for p in paths)]:
+            if tag:
+                index[tag].add(key)
+
+    for path in sorted(blobs):
+        if not path.endswith('.html') or path.startswith(('_','.','scripts/','tests/','node_modules/')):
+            continue
+        html = Path(path).read_text(errors='replace')
+        title = re.search(r'<title\b[^>]*>(.*?)</title>',html,re.I|re.S)
+        pages[path] = dict(title=plain(title[1]) if title else path,blob=blobs[path])
+        ids[path] = set(re.findall(r"""\bid=["']([^"']+)["']""",html))
+        for url in set(SC.findall(html)):
+            for ref in keys(url):
+                citations[ref].add(path)
+        if path=='research.html':
+            for m in re.finditer(r'<details\b([^>]*)>(.*?)</details>',html,re.S):
+                t = re.search(r'id="([^"]+)"',m[1])
+                state = re.search(r'data-status="([^"]+)"',m[1])
+                if t and state:
+                    refs = {k for u in SC.findall(m[2]) for k in keys(u)}
+                    add(t[1],'thesis',[path+'#'+t[1]],refs,dict(status=state[1],title=plain(m[2].split('</summary>')[0])))
+    if not pages:
+        raise ValueError('No pages')
+    for r in events(raw,blobs):
+        refs = {k for u in r['sources'] for k in keys(u)}
+        add(r['id'],'event',r['pages'],refs,r)
+    wf = Path('.github/workflows/concept-quality.yml').read_text()
+    for r in load('scripts/concept-reviews.json'):
+        path = 'study/'+r['concept']+'/index.html'
+        origin = r.get('originals',{})
+        refs = [r['base'],r['witness'],*keys(origin.get('pali',''))]
+        anchors = [r[k]['id'] for k in ('finding','comparison') if k in r]
+        flags = [x for x in anchors if x not in ids.get(path,set())]
+        if origin.get('bilara') and origin['bilara'] not in wf:
+            flags.append('bilara')
+        for u in origin.get('chinese',[]):
+            if '/blob/' in u and u.split('/blob/')[1].split('/')[0] not in wf:
+                flags.append('cbeta')
+        add('/'.join(('pair',r['concept'],r['base'],r['witness'])),'parallel',
+            [path+'#'+a for a in anchors] or [path],refs,dict(record=r,recheck=flags))
+    for f in sorted(Path('scripts/concept-definitions').glob('*.json')):
+        spec = load(f)
+        if not isinstance(spec,dict) or not spec.get('families'):
+            continue
+        path = 'study/'+f.stem+'/index.html'
+        for family in spec['families']:
+            add('definition/'+f.stem+'/'+family['id'],'definition',[path+'#'+family['id']],
+                [k for u in family['sources'] for k in keys(u['url'])],
+                dict(family=family,profile=spec['status'],source=str(f)))
+        for i,row in enumerate(spec['coverage']):
+            add('coverage/'+f.stem+'/'+str(i),'coverage',[path+row['evidence']],[],row)
+    for k,r in load('scripts/queue-reviews.json')['reviewed'].items():
+        paths = re.findall(r'[\w./-]+\.html(?:#[\w.-]+)?',r['source'])
+        add('snapshot/'+k,'queue-decision',paths,[x for u in SC.findall(r['source']) for x in keys(u)],r)
+    for k,r in load('scripts/research-work.json')['tasks'].items():
+        add('work/'+k,'checkpoint',[],[r['study']],{a:b for a,b in r.items() if a!='history'})
+    related = defaultdict(Counter)
+    for ref,paths in citations.items():
+        for key in index.get(ref,()):
+            if records[key]['type'] not in ('event','definition','parallel','thesis'):
+                continue
+            own = {v.split('#')[0] for v in records[key]['pages']}
+            for p in paths-own:
+                related[p][key] += 5 if ':' in ref else 1
+    for p in pages:
+        index[name(p)].update(index[p])
+    OUT.mkdir(exist_ok=True)
+    stats = dict(revision=rev,pages=len(pages),types=Counter(v['type'] for v in records.values()),
+                 citation_keys=len(citations),records=len(records))
+    for n,obj in [('pages',pages),('records',records),('stats',stats),('index',index),('citations',citations)]:
+        if n in ('index','citations'):
+            obj = {k:sorted(v) for k,v in obj.items()}
+        (OUT/(n+'.json')).write_text(encode(obj)+'\n')
+    (OUT/'related.json').write_text(encode({p:sorted(d,key=lambda k:(-d[k],k)) for p,d in related.items()})+'\n')
+    shutil.copyfile(__file__,OUT/'lookup.py')
+    (OUT/'start.md').write_text('# EBS research memory\n\n'+rev+
+        '\n\nRun python3 lookup.py concept/anapanasati or python3 lookup.py mn61:11.10. '
+        'Append --all to expand the first ten rows of each list. Use a page path from pages.json or a record ID for detail. Citation lists are leads only. '
+        'Inspect original pages at this revision and check source editions, scope and contrary evidence. '
+        'Never treat a checkpoint or a matching fingerprint as scholarly approval.\n')
+    print(encode(stats))
+
+
+def lookup(k):
+    root = Path(__file__).parent if Path(__file__).name=='lookup.py' else OUT
+    stats = load(root/'stats.json')
+    print(stats['revision'])
+    data = load(root/'records.json')
+    if k in data:
+        print(json.dumps(data[k],indent=2,ensure_ascii=False))
+        return
+    ids = load(root/'index.json').get(k,[])
+    pages = load(root/'citations.json').get(k,[])
+    print(len(ids),'records and',len(pages),'pages citing this reference')
+    files = load(root/'pages.json')
+    paths = [p for p in files if p==k or name(p)==k]
+    related = load(root/'related.json')
+    print('Local record types',dict(Counter(data[x]['type'] for x in ids)))
+    limit = None if '--all' in sys.argv else 10
+    for key in sorted(ids,key=lambda x:(data[x]['type'] not in ('event','checkpoint','coverage'),x))[:limit]:
+        r = data[key]['data']
+        if r.get('retired') or r.get('status')=='withdrawn':
+            continue
+        print(key,'RECHECK' if r.get('recheck') else '',r.get('status',''),
+              str(r.get('note') or r.get('title') or r.get('gaps') or r.get('reason') or r.get('family',{}).get('title',''))[:150])
+    for path in paths:
+        print(path,files[path]['title'])
+        candidates = [i for i in related.get(path,[]) if not data[i]['data'].get('retired')
+                      and data[i]['data'].get('status')!='withdrawn']
+        print(len(candidates),'other records sharing citation keys. Check scope and versions.')
+        for i in candidates[:limit]:
+            print('related',i,'RECHECK' if data[i]['data'].get('recheck') else '')
+    for page in pages[:limit]:
+        print('citation',page)
+
+
+if __name__=='__main__':
+    if len(sys.argv)>=2:
+        lookup(sys.argv[1])
+    else:
+        build()

@@ -270,6 +270,9 @@ def build(out):
         '','### First tasks','']
     for n,row in enumerate(queue['queue'],1):
         packet = packets.packet(n,row)
+        packet['memory'] = dict(workflow='EBS research memory',artifact='research-memory',
+                                revision=queue['revision'],lookup=row['page'],study=row['study'],
+                                instructions='Check the current revision. Shared citations are leads only.')
         if row['category']=='definitions':
             slug = row['study'].split('/')[1]
             summary = read(Path('definition-summaries')/slug/'summary.json')
