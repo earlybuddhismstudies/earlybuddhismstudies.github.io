@@ -1,5 +1,7 @@
 /* Shared concept-reading layout. Original registers and source HTML remain authoritative.
    Only landing pages are enhanced; collection pages, archive and language tools are unchanged. */
+const declaredTemplateVersion = document.querySelector('meta[name="ebs-template-version"]')?.content;
+const templateAssetVersion = /^[A-Za-z0-9][A-Za-z0-9._-]{0,100}$/.test(declaredTemplateVersion || '') ? declaredTemplateVersion : 'concept-magazine-3';
 const conceptNames = {"dukkha":"Dukkha","anusaya":"Anusaya","nivarana":"Nīvaraṇa","sammavayama":"Sammāvāyāma","upekkha":"Upekkhā","viraga":"Virāga","anatta":"Anattā","anicca":"Anicca","anupubbikatha":"Anupubbikathā","anussati":"Anussati","appamada":"Appamāda","avijja":"Avijjā","ayatana":"Āyatana","bhava":"Bhava","bhavana":"Bhāvanā","bojjhanga":"Bojjhaṅga","dhammavicaya":"Dhammavicaya","brahmavihara":"Brahmavihāra","caga":"Cāga & Dāna","cetana":"Cetanā","cittekaggata":"Cittekaggatā","indriya":"Indriya","jhana":"Jhāna","sammasamadhi":"Sammāsamādhi","kaya":"Kāya","ajjhatta-bahiddha":"Ajjhatta & Bahiddhā","manasikara":"Manasikāra","moha":"Moha","nibbana":"Nibbāna","nimitta":"Nimitta","nirodha":"Nirodha","panna":"Paññā","paritta":"Paritta","phassa":"Phassa","rakkha":"Rakkhā","samadhi":"Samādhi","sammaditthi":"Sammādiṭṭhi","sankhara":"Saṅkhāra","sanna":"Saññā","sati":"Sati","satipatthana":"Satipaṭṭhāna","sila":"Sīla","sotapatti":"Sotāpatti","tanha":"Taṇhā","upadana":"Upādāna","vedana":"Vedanā","vicara":"Vicāra","vitakka":"Vitakka","viveka":"Viveka"};
 const el = (tag, cls, txt) => {
   const node = document.createElement(tag);
@@ -270,7 +272,7 @@ function start() {
   document.documentElement.dataset.ebsConceptLayout='1';
   const ready=()=>{
     document.documentElement.dataset.ebsConceptLayoutReady='1';
-    import('/assets/concept-magazine.js?v=3')
+    import('/assets/concept-magazine.js?v=' + templateAssetVersion)
       .then(({enhanceConceptMagazine})=>enhanceConceptMagazine())
       .catch(error=>console.error('Concept magazine:',error));
   };
@@ -279,12 +281,15 @@ function start() {
   try {
     adaptPreliminaryConcept();
     if (!document.querySelector('body > main .concept-masthead')) { ready(); return; }
-    const css=el('link');css.rel='stylesheet';css.href='/assets/concept-article.css?v=editorial-3';
+    const css=el('link');css.rel='stylesheet';css.href=`/assets/concept-article.css?v=${templateAssetVersion}`;
     css.addEventListener('load',()=>{try{enhance()}catch(e){console.error('Concept reading layout:',e)}finally{ready()}},{once:true});
     css.addEventListener('error',ready,{once:true});
     document.head.append(css);
   } catch(e) { console.error('Concept reading layout:',e); ready(); }
 }
-window.addEventListener('hashchange',()=>revealHash(true));
-document.addEventListener('click',event=>{const a=event.target.closest('a[href^="#"]');if(!a)return;try{const target=document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)));if(target)for(let p=target;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;}catch{}});
+if (!document.documentElement.dataset.ebsConceptHashListeners) {
+  document.documentElement.dataset.ebsConceptHashListeners='1';
+  window.addEventListener('hashchange',()=>revealHash(true));
+  document.addEventListener('click',event=>{const a=event.target.closest('a[href^="#"]');if(!a)return;try{const target=document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)));if(target)for(let p=target;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;}catch{}});
+}
 if (document.readyState==='loading') document.addEventListener('DOMContentLoaded',start,{once:true}); else start();

@@ -1,0 +1,223 @@
+name: Concept template application
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    # Every main push gets this inexpensive local audit. Otherwise an unrelated
+    # concurrent commit could supersede a writer without starting its successor.
+  pull_request:
+    paths:
+      - 'concepts.html'
+      - 'study/*/index.html'
+      - 'assets/concept-article*'
+      - 'assets/concept-magazine*'
+      - 'assets/anapanasati-*'
+      - 'assets/site-navigation.js'
+      - 'assets/white-lotus.js'
+      - 'assets/pali-shell.js'
+      - 'assets/site-breadcrumb.js'
+      - 'assets/study-concept-nav.js'
+      - 'assets/study-pages-v3.js'
+      - 'assets/study-account.js'
+      - 'scripts/template-rules.json'
+      - 'scripts/template_sync.py'
+      - 'scripts/test_template_sync.py'
+      - 'scripts/test_back_to_top_browser.mjs'
+      - 'scripts/request_template_pages_build.py'
+      - 'scripts/*concept_quality.py'
+      - 'scripts/*concept_definitions.py'
+      - 'scripts/*feedback_coverage.py'
+      - 'scripts/concept-definitions/**'
+      - '.github/workflows/template-sync.yml'
+
+# Keep the audit read-only. Only the guarded writer can update main and request
+# the existing Pages build. Do not interrupt between its push and build request.
+permissions:
+  contents: read
+concurrency:
+  group: concept-template-${{ github.ref }}
+  cancel-in-progress: false
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    outputs:
+      changed: ${{ steps.result.outputs.changed }}
+      patch_sha256: ${{ steps.result.outputs.patch_sha256 }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Test bounded template changes
+        run: |
+          test -s scripts/test_template_sync.py
+          python3 -m unittest discover -s scripts -p test_template_sync.py
+      - name: Apply the rules in the audit workspace
+        run: python3 scripts/template_sync.py --apply --report-dir "$RUNNER_TEMP/template-sync/applied"
+      - name: Verify that reapplying makes no changes
+        run: |
+          git diff --binary > "$RUNNER_TEMP/template-sync/first.patch"
+          python3 scripts/template_sync.py --apply --report-dir "$RUNNER_TEMP/template-sync/replayed"
+          git diff --binary > "$RUNNER_TEMP/template-sync/replayed.patch"
+          cmp "$RUNNER_TEMP/template-sync/first.patch" "$RUNNER_TEMP/template-sync/replayed.patch"
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          report = json.loads((Path(os.environ['RUNNER_TEMP']) / 'template-sync/replayed/report.json').read_text())
+          assert report['summary']['changed'] == 0, 'Reapplying the template must be a no-op'
+          assert report['summary']['exceptions'] == 0, 'Template exceptions remain'
+          assert not report.get('errors'), 'Global template errors remain'
+          PY
+          python3 scripts/template_sync.py --check --report-dir "$RUNNER_TEMP/template-sync/checked"
+      - name: Check existing content structures and site functionality coverage
+        working-directory: ${{ runner.temp }}/template-sync
+        run: |
+          python3 "$GITHUB_WORKSPACE/scripts/check_concept_quality.py"
+          python3 "$GITHUB_WORKSPACE/scripts/check_concept_definitions.py"
+          python3 "$GITHUB_WORKSPACE/scripts/check_feedback_coverage.py"
+      - name: Record the exact bounded patch
+        id: result
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, re, subprocess
+          from pathlib import Path
+          report_dir = Path(os.environ['RUNNER_TEMP']) / 'template-sync/applied'
+          report = json.loads((report_dir / 'report.json').read_text())
+          paths = (report_dir / 'changed-paths.txt').read_text().splitlines()
+          actual = subprocess.check_output(['git', 'diff', '--name-only', '-z']).decode().split('\0')
+          actual = [path for path in actual if path]
+          assert len(paths) == len(set(paths)), 'Duplicate reported paths'
+          assert set(paths) == set(actual), 'Reported paths differ from the actual patch'
+          assert all(re.fullmatch(r'study/[a-z0-9-]+/index\.html', path) for path in paths), 'Out-of-scope change'
+          assert all(Path(path).is_file() and not Path(path).is_symlink() for path in paths), 'Non-file change'
+          assert report['summary']['changed'] == len(paths), 'Wrong changed-page count'
+          assert report['summary']['exceptions'] == 0, 'Unresolved template exceptions'
+          assert not report.get('errors'), 'Global template errors remain'
+          subprocess.run(['git', 'diff', '--cached', '--quiet'], check=True)
+          patch = subprocess.check_output(['git', 'diff', '--binary'])
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
+              out.write('changed=' + ('true' if paths else 'false') + '\n')
+              out.write('patch_sha256=' + hashlib.sha256(patch).hexdigest() + '\n')
+          PY
+      - name: Browser smoke test of affected shared layouts
+        if: steps.result.outputs.changed == 'true'
+        shell: bash
+        run: |
+          set -o pipefail
+          python3 -m http.server 8765 > "$RUNNER_TEMP/template-sync/browser-server.log" 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          curl --retry 5 --retry-connrefused --retry-delay 1 -fsS http://127.0.0.1:8765/ >/dev/null
+          chrome=$(command -v google-chrome || command -v chromium)
+          node scripts/test_back_to_top_browser.mjs http://127.0.0.1:8765 "$chrome" 2>&1 | tee "$RUNNER_TEMP/template-sync/browser.log"
+      - name: Present the concise template report
+        if: always()
+        run: |
+          if [ -f "$RUNNER_TEMP/template-sync/applied/summary.md" ]; then
+            cat "$RUNNER_TEMP/template-sync/applied/summary.md" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo 'Template audit did not finish. Check the failed step; no automatic commit is permitted.' >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: template-sync-${{ github.run_id }}
+          path: ${{ runner.temp }}/template-sync/
+          if-no-files-found: warn
+          retention-days: 7
+
+  apply:
+    needs: audit
+    if: >-
+      needs.audit.outputs.changed == 'true' &&
+      github.repository == 'earlybuddhismstudies/earlybuddhismstudies.github.io' &&
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+      pages: write
+    env:
+      EXPECTED_SHA: ${{ github.sha }}
+      AUDIT_PATCH_SHA: ${{ needs.audit.outputs.patch_sha256 }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: true
+      - name: Check that the audited main revision is still current
+        id: current
+        run: |
+          git fetch --no-tags --depth=1 origin main
+          current_sha="$(git rev-parse FETCH_HEAD)"
+          if [ "$current_sha" = "$EXPECTED_SHA" ]; then
+            echo 'current=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'current=false' >> "$GITHUB_OUTPUT"
+            echo 'A newer main revision superseded this audit. No files were committed. The current main revision must pass its own template audit before automatic application.' >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Check the existing Pages publishing route before committing
+        if: steps.current.outputs.current == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >-
+          python3 scripts/request_template_pages_build.py check
+          --repository "$GITHUB_REPOSITORY" --branch main
+          --output "$RUNNER_TEMP/template-publish/pages-preflight.json"
+      - name: Reproduce and stage only the audited page changes
+        if: steps.current.outputs.current == 'true'
+        run: |
+          python3 scripts/template_sync.py --apply --report-dir "$RUNNER_TEMP/template-publish/applied"
+          python3 scripts/template_sync.py --check --report-dir "$RUNNER_TEMP/template-publish/checked"
+          python3 - <<'PY'
+          import hashlib, json, os, re, subprocess
+          from pathlib import Path
+          report_dir = Path(os.environ['RUNNER_TEMP']) / 'template-publish/applied'
+          report = json.loads((report_dir / 'report.json').read_text())
+          paths = (report_dir / 'changed-paths.txt').read_text().splitlines()
+          assert paths and len(paths) == len(set(paths)), 'Expected a non-empty, unique page list'
+          assert all(re.fullmatch(r'study/[a-z0-9-]+/index\.html', path) for path in paths), 'Out-of-scope change'
+          assert all(Path(path).is_file() and not Path(path).is_symlink() for path in paths), 'Non-file change'
+          actual = subprocess.check_output(['git', 'diff', '--name-only', '-z']).decode().split('\0')
+          assert set(paths) == {path for path in actual if path}, 'Unexpected changed files'
+          assert report['summary']['changed'] == len(paths) and report['summary']['exceptions'] == 0, 'Invalid application report'
+          assert not report.get('errors'), 'Global template errors remain'
+          subprocess.run(['git', 'diff', '--cached', '--quiet'], check=True)
+          patch = subprocess.check_output(['git', 'diff', '--binary'])
+          assert hashlib.sha256(patch).hexdigest() == os.environ['AUDIT_PATCH_SHA'], 'Patch differs from the successful audit'
+          subprocess.run(['git', 'ls-files', '--error-unmatch', '--', *paths], check=True, stdout=subprocess.DEVNULL)
+          subprocess.run(['git', 'add', '--', *paths], check=True)
+          PY
+      - name: Commit and fast-forward main
+        if: steps.current.outputs.current == 'true'
+        id: commit
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Apply shared Concept Studies template rules'
+          git push origin HEAD:refs/heads/main
+          published_sha="$(git rev-parse HEAD)"
+          echo "sha=$published_sha" >> "$GITHUB_OUTPUT"
+          echo "Applied the audited template changes in commit $published_sha." >> "$GITHUB_STEP_SUMMARY"
+      - name: Request the normal Pages build for the bot commit
+        if: steps.current.outputs.current == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TEMPLATE_COMMIT: ${{ steps.commit.outputs.sha }}
+        run: |
+          python3 scripts/request_template_pages_build.py request \
+            --repository "$GITHUB_REPOSITORY" --branch main --commit "$TEMPLATE_COMMIT" \
+            --output "$RUNNER_TEMP/template-publish/pages-request.json"
+          echo 'The existing Pages build was requested. Its separate build and deployment run records publication success or failure.' >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: template-publish-${{ github.run_id }}
+          path: ${{ runner.temp }}/template-publish/
+          if-no-files-found: warn
+          retention-days: 7

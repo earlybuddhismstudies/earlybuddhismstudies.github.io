@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "templates": [
+    {
+      "id": "concept-magazine",
+      "version": "1.0",
+      "directory": "concepts.html",
+      "path_pattern": "study/[a-z0-9-]+/index\\.html",
+      "assets": [
+        "assets/site-navigation.js",
+        "assets/concept-article-layout.js",
+        "assets/concept-magazine.js",
+        "assets/concept-article.css",
+        "assets/concept-magazine.css",
+        "assets/pali-shell.js",
+        "assets/site-breadcrumb.js",
+        "assets/study-concept-nav.js",
+        "assets/study-pages-v3.js",
+        "assets/study-account.js"
+      ],
+      "exceptions": {
+        "study/anapanasati/index.html": {
+          "mode": "pilot",
+          "reason": "Approved editorial reference. Preserve its existing chapter compositions and dedicated pilot styles."
+        }
+      },
+      "editorial_requirements": [
+        {
+          "id": "definitions",
+          "label": "Source-reviewed Definitions in the Early Buddhist Texts",
+          "review": "scripts/check_concept_definitions.py"
+        },
+        {
+          "id": "definition-catalogue",
+          "label": "Full Definition Catalogue with source and coverage records",
+          "review": "scripts/check_concept_definitions.py"
+        }
+      ]
+    }
+  ]
+}
