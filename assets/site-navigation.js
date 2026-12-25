@@ -60,7 +60,7 @@ if (!document.querySelector('link[data-lotus-ink]')) {
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount,{once:true});else mount();
 })();
 /* The common lookup is independent of authentication and of local reader tools. */
-import('/assets/pali-lookup.js?v=4').catch(console.warn);
+import('/assets/pali-lookup.js?v=5').catch(console.warn);
 
 /* One template entry point for register, preliminary, prebuilt and pilot readers.
    GitHub derives this version from the shared assets; content is not regenerated. */
