@@ -1,5 +1,104 @@
 {
+  "revision": 2,
   "schema_version": 1,
-  "revision": 0,
-  "tasks": {}
+  "tasks": {
+    "aa137ce6507906f4054efcf2ac4716a8f934891a57a14eb5718530547ca8d21a": {
+      "action": "Check uncited lexical candidates in context",
+      "blockers": [],
+      "category": "register",
+      "completion": null,
+      "dependency_hash": "7e9d539dde95ccdc8d5033015bb10ca5ae5d2c0306d8b001e4764383d42cc2cd",
+      "dependency_scope": "study-fallback",
+      "history": [
+        {
+          "checkpoint": {
+            "action": "Check uncited lexical candidates in context",
+            "blockers": [],
+            "category": "register",
+            "completion": null,
+            "dependency_hash": "7e9d539dde95ccdc8d5033015bb10ca5ae5d2c0306d8b001e4764383d42cc2cd",
+            "dependency_scope": "study-fallback",
+            "last_verified": null,
+            "next_step": "Check uncited lexical candidates in context",
+            "queue_revision": "257f7489bb031b3c37113319d05aed545d3e9012",
+            "snapshot_id": "35d2761a0fc3b2fa9c4d6d93ae8353f78bb97e242750ff0dc3f0f2444d482e36",
+            "status": "in_progress",
+            "study": "concept/sanna",
+            "unreviewed_notes": [],
+            "updated_at": "2026-12-25T01:31:39Z"
+          },
+          "lease": {
+            "acquired_at": "2026-12-25T01:31:39Z",
+            "expires_at": "2026-12-25T01:46:39Z",
+            "owner": "published-checkpoint-import",
+            "token": "6f2b9aea89a12ba3aa6c7af45b1392f0"
+          },
+          "operation": "claim",
+          "owner": "published-checkpoint-import",
+          "reason": "",
+          "references": [],
+          "revision": 1
+        },
+        {
+          "checkpoint": {
+            "action": "Check uncited lexical candidates in context",
+            "blockers": [],
+            "category": "register",
+            "completion": null,
+            "dependency_hash": "7e9d539dde95ccdc8d5033015bb10ca5ae5d2c0306d8b001e4764383d42cc2cd",
+            "dependency_scope": "study-fallback",
+            "last_verified": {
+              "at": "2026-12-25T01:31:40Z",
+              "dependency_hash": "7e9d539dde95ccdc8d5033015bb10ca5ae5d2c0306d8b001e4764383d42cc2cd",
+              "queue_revision": "257f7489bb031b3c37113319d05aed545d3e9012",
+              "references": [
+                "study/sanna/research.html#sanna-sn6-attestations"
+              ],
+              "snapshot_id": "35d2761a0fc3b2fa9c4d6d93ae8353f78bb97e242750ff0dc3f0f2444d482e36",
+              "summary": "Imported the existing published continuation point from study/sanna/research.html#sanna-sn6-attestations at commit 257f7489bb031b3c37113319d05aed545d3e9012. Verification was limited to that log entry; no new source review, independent witness check or completed research is recorded."
+            },
+            "next_step": "SN 8.4:3.1 (Pāli root and Chinese parallels SĀ 1214, SĀ² 230, EĀ 35.9 were inspected preliminarily; register and comparative formulation work remain), then SN 11.9:3.5. Skip SN 7.6 and the three newly recorded reply-verse segments during later backfill. Earlier SN 1–4 gaps, wider morphological screening, the rest of the DN/MN/SN 22 segment-level backfill and additional non-Pāli witnesses remain open.",
+            "queue_revision": "257f7489bb031b3c37113319d05aed545d3e9012",
+            "snapshot_id": "35d2761a0fc3b2fa9c4d6d93ae8353f78bb97e242750ff0dc3f0f2444d482e36",
+            "status": "paused",
+            "study": "concept/sanna",
+            "unreviewed_notes": [
+              "The log reports preliminary inspection of the Pāli root and SĀ 1214, SĀ² 230 and EĀ 35.9 for SN 8.4:3.1. Register and comparative formulation work remain open; this import does not independently verify those witnesses.",
+              "Open work retained from the log: earlier SN 1–4 gaps, wider morphological screening, the rest of the DN/MN/SN 22 segment-level backfill and additional non-Pāli witnesses. Preserve the instruction to skip SN 7.6 and the three newly recorded reply-verse segments during later backfill."
+            ],
+            "updated_at": "2026-12-25T01:31:40Z"
+          },
+          "lease": null,
+          "operation": "checkpoint",
+          "owner": "published-checkpoint-import",
+          "reason": "Import the existing public continuation checkpoint; no new source review performed.",
+          "references": [
+            "study/sanna/research.html#sanna-sn6-attestations"
+          ],
+          "revision": 2
+        }
+      ],
+      "last_verified": {
+        "at": "2026-12-25T01:31:40Z",
+        "dependency_hash": "7e9d539dde95ccdc8d5033015bb10ca5ae5d2c0306d8b001e4764383d42cc2cd",
+        "queue_revision": "257f7489bb031b3c37113319d05aed545d3e9012",
+        "references": [
+          "study/sanna/research.html#sanna-sn6-attestations"
+        ],
+        "snapshot_id": "35d2761a0fc3b2fa9c4d6d93ae8353f78bb97e242750ff0dc3f0f2444d482e36",
+        "summary": "Imported the existing published continuation point from study/sanna/research.html#sanna-sn6-attestations at commit 257f7489bb031b3c37113319d05aed545d3e9012. Verification was limited to that log entry; no new source review, independent witness check or completed research is recorded."
+      },
+      "lease": null,
+      "next_step": "SN 8.4:3.1 (Pāli root and Chinese parallels SĀ 1214, SĀ² 230, EĀ 35.9 were inspected preliminarily; register and comparative formulation work remain), then SN 11.9:3.5. Skip SN 7.6 and the three newly recorded reply-verse segments during later backfill. Earlier SN 1–4 gaps, wider morphological screening, the rest of the DN/MN/SN 22 segment-level backfill and additional non-Pāli witnesses remain open.",
+      "queue_revision": "257f7489bb031b3c37113319d05aed545d3e9012",
+      "snapshot_id": "35d2761a0fc3b2fa9c4d6d93ae8353f78bb97e242750ff0dc3f0f2444d482e36",
+      "status": "paused",
+      "study": "concept/sanna",
+      "unreviewed_notes": [
+        "The log reports preliminary inspection of the Pāli root and SĀ 1214, SĀ² 230 and EĀ 35.9 for SN 8.4:3.1. Register and comparative formulation work remain open; this import does not independently verify those witnesses.",
+        "Open work retained from the log: earlier SN 1–4 gaps, wider morphological screening, the rest of the DN/MN/SN 22 segment-level backfill and additional non-Pāli witnesses. Preserve the instruction to skip SN 7.6 and the three newly recorded reply-verse segments during later backfill."
+      ],
+      "updated_at": "2026-12-25T01:31:40Z"
+    }
+  }
 }
