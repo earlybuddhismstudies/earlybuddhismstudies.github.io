@@ -1,0 +1,31 @@
+name: EBS work signal
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/ebs-work-signal.yml']
+permissions:
+  contents: write
+  pull-requests: read
+concurrency:
+  group: ebs-work-signal
+  cancel-in-progress: false
+jobs:
+  probe:
+    if: github.ref == 'refs/heads/main' && github.repository == 'earlybuddhismstudies/earlybuddhismstudies.github.io'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Send one isolated delivery probe to the draft
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          branch=automation/ebs-work-signal
+          test "$(gh api repos/$GITHUB_REPOSITORY/pulls/6 --jq '.head.repo.full_name + ":" + .head.ref + ":" + .state + ":" + (.draft|tostring)')" = "$GITHUB_REPOSITORY:$branch:open:true"
+          file="repos/$GITHUB_REPOSITORY/contents/_automation/ebs-work-signal.json"
+          old=$(gh api "$file?ref=$branch")
+          test "$(jq -r .content <<<"$old" | base64 -d | jq -r .mode)" = idle || exit 0
+          data=$(printf '{"version":1,"mode":"probe","code":"EBS-%s","source":"%s"}\n' "$GITHUB_RUN_ID" "$GITHUB_SHA" | base64 -w0)
+          gh api --method PUT "$file" -f branch="$branch" -f sha="$(jq -r .sha <<<"$old")" -f message="EBS signal probe $GITHUB_RUN_ID" -f content="$data" --jq .commit.sha
