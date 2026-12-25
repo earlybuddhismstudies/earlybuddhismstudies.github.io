@@ -18,7 +18,15 @@ Add each new subproject as a sibling `section.discovery-primary` directly inside
 
 `assets/branches-v1.css` supplies the incoming section’s `::before` hairline. The homepage rule in `assets/discovery.css` removes the preceding section’s bottom border whenever another `.discovery-primary` follows, so the two sections share that one line. The final section keeps its bottom border before the research and quotation links. This rule applies to any number of consecutive subproject sections on mobile and desktop.
 
+Match the compact spacing of the Textual, Concept, Thematic and Pāli Language study links: retain their shared 18px top and 20px bottom link padding. Incoming separators between subprojects occupy only their 1px line height, with no aspect-ratio spacer or extra margin. The first study section’s divider and the locked hero keep their existing presentation.
+
 After adding or rearranging sections, visually check both boundaries around the new entry at a narrow mobile width and a desktop width, and confirm the last separator remains. Preserve the approved homepage hero and the study areas’ internal separators. Keep this production guidance in maintainer documentation; it does not belong in the visitor-facing Project Guide.
+
+## Ānāpānasati opening typography and spacing
+
+Refined 25 December 2026: let the subtitle use the available reading-column width, with ordinary wrapping when it does not fit on one line. Do not force a narrow character measure, manual line break or unwrappable subtitle. Preserve the existing type size and mobile readability.
+
+Keep the opening paragraph aligned to the top of its illustration, so that a taller picture or caption does not push the text away from Overview. Avoid stacking masthead padding, masthead margin and first-section padding below the separator. These refinements belong to the approved Ānāpānasati pilot in `assets/anapanasati-magazine.css`; preserve its chapter hierarchy, later section spacing and source material.
 
 ## Reference sections
 

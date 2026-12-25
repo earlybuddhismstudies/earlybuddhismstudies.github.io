@@ -14,8 +14,8 @@
 /* The existing title and subtitle form the cover typography. The shared shell
    sets these properties with !important, so these scoped overrides must too. */
 body.ana-editorial-pilot:has(#ana-main-article.ana-magazine) .ana-magazine-masthead {
-  padding-bottom: 1.55rem !important;
-  margin-bottom: 1.7rem !important;
+  padding-bottom: 0 !important;
+  margin-bottom: .75rem !important;
 }
 body.ana-editorial-pilot:has(#ana-main-article.ana-magazine) .ana-magazine-masthead .crumb {
   font: .78rem/1.5 var(--ebs-sans, system-ui, sans-serif);
@@ -40,7 +40,7 @@ body.ana-editorial-pilot:has(#ana-main-article.ana-magazine) .ana-magazine-masth
 body.ana-editorial-pilot:has(#ana-main-article.ana-magazine) .ana-magazine-masthead .subtitle {
   font: 400 clamp(1.35rem, 2.1vw, 1.85rem)/1.28 var(--wl-face, Georgia, serif) !important;
   color: var(--ebs-muted, #75634e);
-  max-width: 31ch;
+  max-width: none;
   margin: 0;
 }
 
@@ -59,7 +59,7 @@ body.ana-editorial-pilot #ana-main-article.ana-magazine > section {
   padding-block: 2.6rem 1.35rem;
 }
 body.ana-editorial-pilot #ana-main-article.ana-magazine > section:first-child {
-  padding-top: 0;
+  padding-top: 0 !important;
 }
 
 /* Folios identify the article's ten editorial chapters, not canonical stages.
@@ -113,6 +113,7 @@ body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-chapter-lead {
 /* The sourced opening picture retains its full silhouette and its caption.
    The next two existing paragraphs are independent, balanced editorial columns. */
 body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-opening {
+  align-items: start;
   gap: clamp(1.4rem, 2.4vw, 2.25rem);
   margin-bottom: 1.8rem;
 }

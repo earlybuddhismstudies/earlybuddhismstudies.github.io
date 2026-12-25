@@ -13,6 +13,11 @@
 html body.discovery-home[data-branch] .home-shell > .discovery-primary:has(+ .discovery-primary){
  border-bottom:0!important
 }
+/* Subproject links use the same compact spacing as the core study links.
+   A one-pixel divider needs no extra aspect-ratio box around it. */
+html body.discovery-home[data-branch] .home-shell > .discovery-primary + .discovery-primary::before{
+ height:1px!important;aspect-ratio:auto;margin:0 auto!important
+}
 .discovery-home .discovery-section-label{font-size:22px;margin:0 0 12px}
 .discovery-kicker{font:650 11px/1.5 var(--ebs-sans);text-transform:uppercase;letter-spacing:.095em;color:#775130;display:block}
 .discovery-pillar-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
