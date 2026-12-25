@@ -15,6 +15,8 @@ on:
       - '!project-guide.html'
       - 'scripts/*research_database.py'
       - 'scripts/*research_impact.py'
+      - 'scripts/*research_queue.py'
+      - 'scripts/queue-reviews.json'
       - 'scripts/*study_briefs.py'
       - 'scripts/*concept_quality.py'
       - 'scripts/*concept_definitions.py'
@@ -295,4 +297,27 @@ jobs:
         with:
           name: research-impact
           path: research-impact/
+          if-no-files-found: error
+      - uses: actions/download-artifact@v4
+        with:
+          name: concept-quality
+      - uses: actions/download-artifact@v4
+        with:
+          name: concept-quotes
+      - uses: actions/download-artifact@v4
+        with:
+          name: review-brief
+          path: review-brief
+      - name: Prioritize research across studies
+        run: |
+          python3 -m unittest discover -s scripts -p test_research_queue.py
+          BASE=$(python3 -c "import json; print(json.load(open('scripts/queue-reviews.json'))['baseline'])")
+          if [[ "$BASE" =~ ^[0-9a-f]{40}$ ]] && ! git cat-file -e "$BASE^{commit}" 2>/dev/null; then
+            git fetch --no-tags --depth=1 origin "$BASE" || echo "Queue baseline unavailable"
+          fi
+          python3 scripts/research_queue.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: research-queue
+          path: research-queue/
           if-no-files-found: error
