@@ -270,7 +270,7 @@ function start() {
   document.documentElement.dataset.ebsConceptLayout='1';
   const ready=()=>{
     document.documentElement.dataset.ebsConceptLayoutReady='1';
-    import('/assets/concept-magazine.js?v=2')
+    import('/assets/concept-magazine.js?v=3')
       .then(({enhanceConceptMagazine})=>enhanceConceptMagazine())
       .catch(error=>console.error('Concept magazine:',error));
   };

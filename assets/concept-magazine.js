@@ -30,6 +30,19 @@ function readerLayoutReady() {
   });
 }
 
+function readerShellReady() {
+  const root = document.documentElement;
+  if (root.dataset.ebsLayoutReady === '1') return Promise.resolve();
+  return new Promise(resolve => {
+    const observer = new MutationObserver(() => {
+      if (root.dataset.ebsLayoutReady !== '1') return;
+      observer.disconnect();
+      resolve();
+    });
+    observer.observe(root, {attributes:true, attributeFilter:['data-ebs-layout-ready']});
+  });
+}
+
 function preserveArtworkPlacement(figure, image) {
   const place = () => {
     if (!figure.isConnected) return;
@@ -280,17 +293,23 @@ async function enhance() {
     }
     // Reuse earlier subnav lists, but install the current reading-line update.
     contents(article);
-    return;
+  } else {
+    document.body.classList.add('concept-magazine-page');
+    article.classList.add('concept-magazine-article');
+    masthead.classList.add('concept-magazine-masthead');
+    for (const toc of document.querySelectorAll('details.mobile-toc')) toc.open = false;
+    const sections = chapters(article);
+    quotations(article);
+    tables(article);
+    contents(article, sections);
   }
-  document.body.classList.add('concept-magazine-page');
-  article.classList.add('concept-magazine-article');
-  masthead.classList.add('concept-magazine-masthead');
-  for (const toc of document.querySelectorAll('details.mobile-toc')) toc.open = false;
-  const sections = chapters(article);
-  quotations(article);
-  tables(article);
-  contents(article, sections);
   const hash = location.hash;
+  if (hash) {
+    // The shell can still change the reading width after the article exists.
+    // Align deep links only after that width and its fonts have settled.
+    await readerShellReady();
+    await document.fonts?.ready;
+  }
   await new Promise(resolve => requestAnimationFrame(() => {
     if (hash && location.hash === hash) {
       let target;

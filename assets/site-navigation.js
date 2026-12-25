@@ -62,7 +62,7 @@ if (/^\/study\/[a-z0-9-]+\/(?:index\.html)?$/.test(location.pathname) && !docume
 /* A cached reader may already own the base-layout guard. Start presentation
    independently; it waits for the real reader and remains idempotent. */
 if (/^\/study\/[a-z0-9-]+\/(?:index\.html)?$/.test(location.pathname)) {
-  import('/assets/concept-magazine.js?v=2')
+  import('/assets/concept-magazine.js?v=3')
     .then(({enhanceConceptMagazine})=>enhanceConceptMagazine())
     .catch(error=>console.error('Concept magazine:',error));
 }

@@ -50,11 +50,28 @@ try{
       magazine:document.body.classList.contains('concept-magazine-page'),
       activeChapter:document.querySelector('.concept-magazine-nav-item > a[aria-current="location"], .ana-chapter-item > a[aria-current="location"]')?.getAttribute('href')};
   })()`);
-  async function checkMagazine(name,path,width,mobile){
+  async function checkMagazine(name,path,width,mobile,initialAnchor=false){
     await waitFor(()=>evaluate(`document.documentElement.dataset.ebsConceptMagazineReady==='1'&&
       document.body.classList.contains('concept-magazine-page')`),name+' shared magazine ready');
     const readingUrl=await evaluate('location.href');
-    const source=await readFile(new URL('..'+path,import.meta.url),'utf8');
+    const requested=new URL(path,base);
+    if(initialAnchor){
+      assert.ok(requested.hash,name+' initial source fragment supplied');
+      await waitFor(()=>evaluate("document.fonts.status==='loaded'"),name+' initial source fonts loaded');
+      const position=await evaluate(`(()=>{
+        const target=document.getElementById(decodeURIComponent(${JSON.stringify(requested.hash)}.slice(1)));
+        return {hash:location.hash,top:target?.getBoundingClientRect().top,
+          padding:parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop)||0,
+          magazineReady:document.documentElement.dataset.ebsConceptMagazineReady,
+          fonts:document.fonts.status};
+      })()`);
+      assert.equal(position.hash,requested.hash,name+' initial source fragment retained');
+      assert.ok(position.magazineReady==='1'&&position.fonts==='loaded'&&
+        typeof position.top==='number'&&Math.abs(position.top-position.padding)<=4,
+        name+' initial source target aligned after layout and fonts: '+JSON.stringify(position));
+      console.log(name+' '+width+'px PASS: initial source fragment aligned after layout and fonts');
+    }
+    const source=await readFile(new URL('..'+requested.pathname,import.meta.url),'utf8');
     // Compare the rendered page with its own source, not a doctrinal fixture.
     // Raw research IDs and external references must survive the enhancement.
     const preserved=await evaluate(`(()=>{
@@ -154,6 +171,8 @@ try{
       ', chapter navigation, central illustration and Focus mode');
   }
   const cases=[
+    // Run before other pages so the initial deep link also starts with a fresh font cache.
+    ['Magazine initial source link','/study/uposatha/index.html#unique-formulations',1440,900,false,true,true],
     ['Home','/',390,844,true],
     ['Textual study','/texts/dn4.html',320,640,true],
     ['Concept study','/study/anapanasati/index.html',390,844,true],
@@ -178,7 +197,7 @@ try{
   ];
   let failures=0;
   let scrollTests=0;
-  for(const [name,path,width,height,mobile,magazine=false] of cases){
+  for(const [name,path,width,height,mobile,magazine=false,initialAnchor=false] of cases){
     let s;
     try{
       await call('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile,screenWidth:width,screenHeight:height});
@@ -295,7 +314,7 @@ try{
           history.replaceState(null,'',${JSON.stringify(readingUrl)})`);
         console.log(name+' '+width+'px PASS: visible definitions, nested navigation, no page overflow, and source deep link');
       }
-      if(magazine)await checkMagazine(name,path,width,mobile);
+      if(magazine)await checkMagazine(name,path,width,mobile,initialAnchor);
       await evaluate("window.scrollTo({top:0,behavior:'instant'})");
       await waitFor(async()=>{s=await state();return s.y<1&&s.hidden},name+' initially hidden');
       assert.equal(s.count,1,name+' duplicate');
