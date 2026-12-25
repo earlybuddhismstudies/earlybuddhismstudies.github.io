@@ -21,6 +21,8 @@ on:
   push:
     paths:
       - 'study/**'
+      - 'scripts/*ebs_signal.py'
+      - '.github/workflows/ebs-work-signal.yml'
       - 'texts/**'
       - 'themes/**'
       - '*.html'

@@ -3,29 +3,34 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/ebs-work-signal.yml']
+    paths:
+      - '.github/workflows/ebs-work-signal.yml'
+      - 'scripts/ebs_signal.py'
+      - 'scripts/test_ebs_signal.py'
+  schedule:
+    # Both CET and CEST. Filter by actual Stockholm hour before selecting work.
+    - cron: '7 5,6,7,8,11,12,13,17,18 * * *'
 permissions:
   contents: write
+  actions: read
+  issues: read
   pull-requests: read
 concurrency:
   group: ebs-work-signal
   cancel-in-progress: false
 jobs:
-  probe:
+  dispatch:
     if: github.ref == 'refs/heads/main' && github.repository == 'earlybuddhismstudies/earlybuddhismstudies.github.io'
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 12
     steps:
-      - name: Send one isolated delivery probe to the draft
-        shell: bash
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - run: python3 -m unittest discover -s scripts -p test_ebs_signal.py
+      - name: Check work and update only the dedicated draft when due
         env:
           GH_TOKEN: ${{ github.token }}
-        run: |
-          set -euo pipefail
-          branch=automation/ebs-work-signal
-          test "$(gh api repos/$GITHUB_REPOSITORY/pulls/6 --jq '.head.repo.full_name + ":" + .head.ref + ":" + .state + ":" + (.draft|tostring)')" = "$GITHUB_REPOSITORY:$branch:open:true"
-          file="repos/$GITHUB_REPOSITORY/contents/_automation/ebs-work-signal.json"
-          old=$(gh api "$file?ref=$branch")
-          test "$(jq -r .content <<<"$old" | base64 -d | jq -r .mode)" = idle || exit 0
-          data=$(printf '{"version":1,"mode":"probe","code":"EBS-%s","source":"%s"}\n' "$GITHUB_RUN_ID" "$GITHUB_SHA" | base64 -w0)
-          gh api --method PUT "$file" -f branch="$branch" -f sha="$(jq -r .sha <<<"$old")" -f message="EBS signal probe $GITHUB_RUN_ID" -f content="$data" --jq .commit.sha
+          SIGNAL_ENABLED: 'false'
+        run: python3 scripts/ebs_signal.py
