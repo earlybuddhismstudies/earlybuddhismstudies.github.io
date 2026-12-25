@@ -73,6 +73,16 @@ on:
       - 'scripts/*source_verification.py'
       - 'scripts/*concept_registers.py'
       - 'scripts/*all_registers.py'
+      - 'scripts/*recurring_formulations.py'
+      - 'scripts/formulation_reader.py'
+      - '_research-memory/events.jsonl'
+      - 'scripts/research_reuse.py'
+      - 'scripts/research_memory.py'
+      - 'scripts/reuse_reader.py'
+      - 'pali/**/*.html'
+      - 'comparative/**'
+      - 'history/**'
+      - 'similes/**'
       - 'scripts/concept_pericopes.py'
       - 'scripts/pali_pericopes.py'
       - 'scripts/concept-phrases.json'
@@ -560,3 +570,26 @@ jobs:
         with:
           path: .comparison-cache/manifest.json
           key: comparison-v1-${{ github.ref_name }}-${{ github.run_id }}-${{ github.run_attempt }}
+  formulations:
+    needs: sources
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: research-core
+      - name: Identify repeated Pāli wording and retrieve earlier analyses
+        env:
+          BILARA_PIN: f77b67d6433076bbde3649d0a7c733ca8ed5b49c
+        run: |
+          python3 -m unittest discover -s scripts -p test_recurring_formulations.py
+          python3 scripts/research_memory.py
+          python3 scripts/research_reuse.py
+          python3 scripts/recurring_formulations.py core.sqlite recurring-formulations
+          python3 recurring-formulations/read.py study/jhana/index.html
+      - uses: actions/upload-artifact@v4
+        with:
+          name: recurring-formulations
+          path: recurring-formulations/
+          if-no-files-found: error
