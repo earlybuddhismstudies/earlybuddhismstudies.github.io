@@ -185,6 +185,50 @@ class PageFactoryTests(unittest.TestCase):
         self.assertEqual(terms['fixture-concept'], ['測試'])
         self.assertEqual((self.root / 'scripts/indic-terms.tsv').read_text().splitlines()[0], 'existing\told-san\told-pgd\told-xct')
 
+    def test_concept_shell_matches_shared_magazine_and_illustration_contract(self):
+        request, filename = self.request('concept')
+        bodies = factory.request_inputs(self.root, filename)[1]
+        for draft in (False, True):
+            with self.subTest(draft=draft):
+                html = factory.render_request(self.root, request, bodies, draft=draft)
+                doc = factory.Document(html)
+
+                def styled(name):
+                    return next(node for node in doc.nodes
+                                if name in node['attrs'].get('class', '').split())
+
+                def parent(node):
+                    return doc.nodes[node['ancestors'][-1]]
+
+                main = next(node for node in doc.nodes if node['tag'] == 'main')
+                flow = styled('article-flow')
+                self.assertIs(parent(main), styled('wrap'))
+                self.assertIs(parent(styled('sidebar')), styled('wrap'))
+                self.assertIs(parent(styled('article-heading')), main)
+                self.assertIs(parent(styled('evidence-rail')), main)
+                self.assertIs(parent(flow), main)
+                # This is the selector used by concept-magazine.readerLayout;
+                # sections directly inside the flow never complete enhancement.
+                article = next(node for node in doc.nodes
+                               if node['tag'] == 'article' and parent(node) is flow)
+                sections = [node for node in doc.nodes if node['tag'] == 'section'
+                            and parent(node) is article]
+                self.assertEqual([node['attrs']['id'] for node in sections],
+                                 [anchor for anchor, _ in factory.CONCEPT_SECTIONS])
+                navs = [node for node in doc.nodes if node['tag'] == 'nav'
+                        and 'data-page-factory-contents' in node['attrs']]
+                self.assertEqual(len(navs), 2)
+                self.assertEqual({parent(nav)['attrs']['class'] for nav in navs},
+                                 {'sidebar', 'mobile-toc'})
+                for nav in navs:
+                    self.assertEqual(nav['attrs']['aria-label'], 'Article contents')
+                    toc = next(node for node in doc.nodes if node['tag'] == 'ol'
+                               and parent(node) is nav)
+                    self.assertEqual(toc['attrs']['class'], 'toc')
+                self.assertEqual(len(doc.ids), len(set(doc.ids)))
+                for body in bodies.values():
+                    self.assertIn(body, html)
+
     def test_multiple_concept_themes_match_the_existing_filter_contract(self):
         request, filename = self.request('concept')
         request['directory']['themes'] = ['Ethics & conduct', 'Mind & meditation']

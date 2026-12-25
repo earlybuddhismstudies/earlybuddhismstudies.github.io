@@ -90,7 +90,7 @@ async function waitFor(fn, label, timeout = 15000) {
   }
   throw new Error('Timed out: ' + label + (last ? ' (' + last.message + ')' : ''));
 }
-let socket, failed;
+let socket, failed, captureFailure, activeCase;
 try {
   let port;
   await waitFor(async () => {
@@ -122,11 +122,19 @@ try {
     if (result.exceptionDetails) throw new Error(result.exceptionDetails.text);
     return result.result.value;
   };
+  captureFailure = async () => {
+    if (!activeCase) return;
+    const filename = 'failure-' + activeCase.path.slice(1).replace(/[^a-zA-Z0-9._-]+/g, '-') + '-' + activeCase.width + '.png';
+    const screenshot = await call('Page.captureScreenshot', { format: 'png', captureBeyondViewport: false });
+    await writeFile(join(output, filename), Buffer.from(screenshot.data, 'base64'));
+    results.push({ ...activeCase, passed: false, screenshot: filename, error: failed.message });
+  };
   await call('Page.enable');
   for (const file of files) {
     const path = '/' + relative(previews, file).split(sep).join('/');
     const source = await readFile(file, 'utf8');
     for (const width of [390, 1280]) {
+      activeCase = { path, width };
       const height = width < 600 ? 844 : 900;
       await call('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 1, mobile: false });
       await call('Page.navigate', { url: base + path });
@@ -178,6 +186,8 @@ try {
   }
 } catch (error) {
   failed = error; console.error(error.stack || String(error)); process.exitCode = 1;
+  try { await captureFailure?.(); }
+  catch (captureError) { console.error('Failure screenshot unavailable: ' + captureError.message); }
 } finally {
   await writeFile(join(output, 'browser-report.json'), JSON.stringify({
     schema_version: 1, scope: 'Generated preview layouts at 390 and 1280 CSS pixels; no editorial or artwork certification.',

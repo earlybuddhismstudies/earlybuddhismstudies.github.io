@@ -354,7 +354,35 @@ def render_request(root, request, bodies, *, draft=False):
     common_header = '<header><a href="/index.html">Early Buddhism Studies</a></header>'
     footer = f'<footer class="study-footer"><p><strong>Research status: {status}.</strong> {scope}</p><p>{limitations}</p><a href="/{DIRECTORIES[family]}">All {label}</a></footer>'
     if family == 'concept':
-        body = f'<main id="top"><article class="concept-article"><header class="article-heading"><p>{label}</p><h1>{title}</h1><p>{subtitle}</p></header>{banner}{preview_art}<nav class="article-reading-map" data-page-factory-contents aria-label="Contents">{nav}</nav><div class="article-flow">' + '\n'.join(sections) + '</div>' + footer + '</article></main>'
+        # Prebuilt Concept pages bypass concept-article-layout.js. Supply its
+        # actual shell contract so magazine chapters, responsive contents and
+        # the shared illustration rail work without rebuilding the article.
+        common_header = '<header><div class="bar"><a class="brand" href="/index.html">Early Buddhism Studies</a><nav class="headnav" aria-label="Site navigation"><a href="/concepts.html">Concept Studies</a></nav></div></header>'
+        toc = '<ol class="toc">' + ''.join(
+            f'<li><a href="#{anchor}">{escape(name)}</a></li>'
+            for anchor, name in section_specs(request)) + '</ol>'
+        contents = f'<nav data-page-factory-contents aria-label="Article contents">{toc}</nav>'
+        research_links = ''.join(
+            f'<li><a href="#{anchor}">{escape(name)}</a></li>'
+            for anchor, name in section_specs(request)
+            if anchor in {'definition-catalogue', 'complete-occurrence-register',
+                          'comparative-studies', 'research-findings', 'research-coverage'})
+        research_group = f'<div class="evidence-group"><h3>Registers &amp; review</h3><ul>{research_links}</ul></div>'
+        rail = (
+            '<aside id="page-links" class="evidence-rail" aria-labelledby="evidence-title">'
+            '<div class="evidence-header"><p class="evidence-kicker">Textual evidence &amp; research</p>'
+            '<h2 id="evidence-title">Research materials</h2>'
+            f'<p class="evidence-status">Research status: {status}.</p></div>'
+            f'<nav class="rail-desktop" aria-label="Research materials">{research_group}</nav>'
+            '<details class="rail-mobile"><summary>Browse research materials</summary>'
+            f'<nav aria-label="Research materials">{research_group}</nav></details></aside>')
+        body = (
+            '<div class="wrap"><aside class="sidebar"><p class="label">On this page</p>'
+            f'{contents}</aside><main id="top"><div class="article-heading">'
+            f'<p class="eyebrow">{label}</p><h1>{title}</h1><p class="subtitle">{subtitle}</p>'
+            f'{banner}{preview_art}</div>{rail}<div class="article-flow study-view">'
+            f'<details class="mobile-toc"><summary>Contents</summary>{contents}</details><article>'
+            + '\n'.join(sections) + '</article>' + footer + '</div></main></div>')
         body_class = 'concept-article-page'
     else:
         body = f'<main class="text-studies-shell"><section class="ts-hero"><p class="ts-kicker">{label}</p><h1>{title}</h1><p>{subtitle}</p>{banner}{preview_art}</section><nav class="ts-reading-nav" data-page-factory-contents aria-label="Study contents">{nav}</nav>' + '\n'.join(sections) + footer + '</main>'
