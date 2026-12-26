@@ -357,8 +357,8 @@ export function decorate(path,language){
  if(home){
   const narrow=matchMedia('(max-width:980px)');
   const place=()=>{
-   const disclosure=document.querySelector('.discovery-disclosure');
-   if(narrow.matches&&disclosure)disclosure.before(rail);
+   const footer=document.querySelector('.home-footer');
+   if(narrow.matches&&footer)footer.before(rail);
    else body.append(rail);
   };
   narrow.addEventListener('change',place);

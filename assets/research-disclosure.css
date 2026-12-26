@@ -1,0 +1,31 @@
+/* Small, readable disclosure; scoped to its own line, never to the page title. */
+p.ebs-research-note {
+  margin: .55rem 0 0 !important;
+  padding: 0 !important;
+  max-width: none !important;
+  border: 0 !important;
+  background: none !important;
+  box-shadow: none !important;
+  color: var(--ebs-muted, #65594d) !important;
+  font: 400 .875rem/1.5 var(--ebs-sans, system-ui, sans-serif) !important;
+  letter-spacing: normal !important;
+  text-transform: none !important;
+  white-space: normal !important;
+}
+p.ebs-research-note a {
+  color: inherit !important;
+  font: inherit !important;
+  background: none !important;
+  border: 0 !important;
+  padding: 0 !important;
+  white-space: normal !important;
+  text-decoration: underline dotted var(--ebs-link-dots, #a17a46) !important;
+  text-decoration-thickness: 1px !important;
+  text-underline-offset: 3px !important;
+}
+p.ebs-research-note a:hover { color: var(--ebs-ochre, #85512c) !important; }
+p.ebs-research-note a:focus-visible {
+  outline: 2px solid var(--ebs-focus, #aa763e);
+  outline-offset: 3px;
+}
+.home-shell > p.ebs-research-note { text-align: center; }

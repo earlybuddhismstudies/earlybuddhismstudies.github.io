@@ -1,5 +1,6 @@
 // One shared masthead; keep the studio's task-specific navigation and panels.
 import {decorate,siteSections,siteCurrent,flower} from './white-lotus.js?v=path-hub-1';
+import {mountResearchDisclosure} from './research-disclosure.js?v=1';
 const paths={
  wheel:'M12 2a10 10 0 1 1 0 20 10 10 0 1 1 0-20M12 9.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 1 1 0-5M12 2v7.5M12 14.5V22M2 12h7.5M14.5 12H22M5 5l5.2 5.2M13.8 13.8 19 19M5 19l5.2-5.2M13.8 10.2 19 5',
  home:'M3 10 12 3 21 10V21H15V14H9V21H3Z',
@@ -75,7 +76,7 @@ function revealLayout(styles,conceptReady){
  Promise.race([
   Promise.all([...styles.map(stylesheetReady),conceptReady]),
   new Promise(resolve=>setTimeout(resolve,3000))
- ]).then(()=>requestAnimationFrame(()=>{root.dataset.ebsLayoutReady='1'}));
+ ]).then(()=>requestAnimationFrame(()=>{mountResearchDisclosure();root.dataset.ebsLayoutReady='1'}));
 }
 // Use the same lotus icon when adding any EBS reading page to a home screen.
 function setSiteIconMetadata(){
