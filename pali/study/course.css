@@ -677,3 +677,19 @@ body[data-view=course] #workspace .ps-extended-solution{border-left:2px solid #c
 .ps-cloze-row input{width:100%;min-width:0;box-sizing:border-box}
 .ps-cloze-feedback{padding-inline-start:1.35rem}
 .ps-cloze-feedback li{margin-block:.3rem}
+
+/* Contextual word banks reuse the course reading layout and shared practice. */
+#workspace .ps-course-reviews{border-block:1px solid var(--ps-rule);padding:1rem 0;margin:1.35rem 0}
+#workspace .ps-course-reviews progress{width:100%;max-width:100%;accent-color:var(--ps-gold);height:.55rem}
+#workspace .ps-lesson-wordbank .ps-wordbank-table td p{margin:.25rem 0}
+#workspace .ps-lesson-wordbank .ps-wordbank-table td small{display:block;color:var(--ps-soft);line-height:1.4}
+#workspace .ps-wordbank-action{font-size:.86rem;text-align:left;white-space:normal;line-height:1.35;display:block;margin:.2rem 0;min-height:36px;width:100%}
+#workspace .ps-wordbank-table th,#workspace .ps-wordbank-table td{overflow-wrap:anywhere;vertical-align:top}
+#workspace .ps-paradigm-detail{margin:.65rem 0;border-bottom:1px solid var(--ps-rule);padding:.45rem 0}
+#workspace .ps-paradigm-detail>summary{cursor:pointer;font-weight:600;min-height:32px}
+body[data-course-view=practice] #workspace .ps-typed-inflection .ps-extended-form{display:grid;gap:1rem;margin:1rem 0}
+body[data-course-view=practice] #workspace .ps-typed-inflection .ps-extended-controls{display:grid;gap:.65rem;min-width:0}
+body[data-course-view=practice] #workspace .ps-typed-inflection input{box-sizing:border-box;width:100%;min-width:0;font:1.1rem/1.5 var(--ps-serif);padding:.7rem;border:1px solid var(--ps-rule);border-radius:.35rem;color:var(--ps-fg);background:#fff;min-height:44px}
+body[data-course-view=practice] #workspace .ps-typed-inflection .ps-diacritic-keyboard{display:flex;flex-wrap:wrap;gap:.4rem}
+body[data-course-view=practice] #workspace .ps-typed-inflection .ps-diacritic-keyboard button{min-width:42px;min-height:42px;padding:.4rem}
+@media(max-width:600px){#workspace .ps-wordbank-table{min-width:420px}}

@@ -12,7 +12,10 @@ import {nextCourseItem,postponeCourseItems,resumeCourseItems,deferredCourseItems
 import {guidedLessons} from './guided-lessons.js?v=language-only-1';
 import {normalizeLessonSession,startLessonSession,lessonQuestion} from './lesson-session.js?v=coursebook-3';
 import {lessonCourseProgress,recommendedLesson,followingLesson,skipLesson,restoreLesson} from './lesson-course.js?v=coursebook-3';
-import {createCourseOverview,createLessonOverview,createGuidedLesson,lessonSources} from './guided-lesson-ui.js?v=coursebook-3';
+import {createCourseOverview,createLessonOverview,createGuidedLesson,lessonSources} from './guided-lesson-ui.js?v=coursebook-4';
+import {buildGuidedBanks,introducedSkills,guidedReviewSummary,uniqueSkills,skillAssessmentEvents} from './lesson-skill-map.js?v=1';
+import {createGuidedReviewPanel,createLessonWordBank} from './lesson-skill-ui.js?v=1';
+import {createTypedInflectionExercise} from './typed-inflection-ui.js?v=1';
 const $=id=>document.getElementById(id),app=$('app'),source=$('source');
 const params=new URLSearchParams(location.search);
 const tools={home:'Overview',course:'Guided course',lesson:'Course unit',practice:'Skill practice',studio:'Sutta Reading',knowledge:'My knowledge',read:'Reading trainer',words:'Personal vocabulary',ready:'Reading readiness',grammar:'Grammar',build:'Sentence builder',translate:'Translation',listen:'Listening'};
@@ -45,7 +48,7 @@ function goal(d){
  const count=d.ranks.reduce((v,[r,n])=>v+(known(r)?n:0),0);
  return {...d,missing,pct:100*count/d.tokens};
 }
-let plan,ledger,focusItem=null,scope=null,custom=[],selectedGroup=0,filter='',page=0,onlyMissing=true;
+let plan,guidedBanks,ledger,focusItem=null,scope=null,custom=[],selectedGroup=0,filter='',page=0,onlyMissing=true;
 let courseNotice=null,lessonNotice=null,profileLoadRequest=0;
 const legacy=r=>!!r&&(frequency[r-1]?.mastered||state.items['r'+r]?.step>=2);
 function skill(x){return stage(ledger.get(x.id),x.kind==='word'&&legacy(x.r))}
@@ -62,8 +65,9 @@ function progress(items){
  return wrap;
 }
 // Preserve the exact reading position during a focused round, without logging another visit.
-let captureReading=null,readingReturn=null;
+let captureReading=null,readingReturn=null,guidedPracticeReturn=null;
 function go(x,items=null){
+ if(!items)guidedPracticeReturn=null;
  if(tab==='read'&&items)readingReturn=captureReading?.()||null;
  else if(!items||!['practice','build'].includes(tab))readingReturn=null;
  focusItem=x;scope=items;
@@ -336,7 +340,7 @@ function practice(){
   notice.append(btn('Dismiss',()=>{courseNotice=null;notice.remove()}));section.append(notice);
  }
  const footer=node('div','','ps-course-footer');
- if(scope)footer.append(btn('Practise all skills',()=>go(null)),a('Return to reading','#read'));
+ if(scope){footer.append(btn('Practise all skills',()=>go(null)));if(guidedPracticeReturn)footer.append(a(guidedPracticeReturn==='lesson'?'Return to chapter':'Return to course','#'+guidedPracticeReturn));else footer.append(a('Return to reading','#read'));}
  footer.append(a('Guided lessons','#course'));
  if(!x){
   const paused=deferredCourseItems(pool.filter(item=>skill(item)!=='Mastered'),state.courseDeferred),empty=node('div','','ps-course-paused');
@@ -344,6 +348,7 @@ function practice(){
   if(paused.length)empty.append(p(paused.length+' skills are set aside. They return when their 24-hour pause ends, or you can resume now.'),btn('Resume now',()=>{resumeCourse(paused);courseNotice=null;go(null,scope);focusCourseTask()},'primary'));
   else empty.append(p('No skills are due in this selection. You can choose another section in My knowledge.'));
   if(readingReturn)empty.append(btn('Return to reading',()=>{courseNotice=null;location.hash='read'},'primary'));
+  else if(guidedPracticeReturn)empty.append(btn(guidedPracticeReturn==='lesson'?'Return to chapter':'Return to course',()=>{courseNotice=null;location.hash=guidedPracticeReturn},'primary'));
   empty.append(a('My knowledge','#knowledge'));section.append(empty,footer);return
  }
  const topic=node('span',(scope?'Focused practice · ':'')+x.group.name,'ps-course-topic');
@@ -351,7 +356,7 @@ function practice(){
  const meta=node('div','','ps-course-meta'),topicProgress=node('div');
  topicProgress.append(progress(scope||x.group.items));meta.append(topic,status,topicProgress);section.append(meta,courseOptions(x,pool));
  const questions={part:'What does this part contribute to the highlighted word?',meaning:'What does the highlighted word mean in this passage?',letter:'Which sound does this letter represent?',word:'What does this word mean?',form:'Which spelling matches this grammatical form?',grammar:'Which grammatical analysis fits the highlighted word?',order:'Build the Pāli sentence'};
- const task=node('section','','ps-course-task'),question=node('h2',questions[x.kind],'ps-course-question');
+ const task=node('section','','ps-course-task'),question=node('h2',x.mode==='type'?'Write the grammatical form':questions[x.kind],'ps-course-question');
  question.id='course-question';question.tabIndex=-1;task.setAttribute('aria-labelledby',question.id);
  task.append(node('p','Your task','ps-course-label'),question);section.append(task);
  if(x.kind==='order'){
@@ -374,11 +379,13 @@ function practice(){
  info.append(p(x.variants?.join(' / ')||x.answer));
  if(x.kind==='letter')info.append(p('A line above a, i or u marks a long vowel. An h after a stop marks a release of breath.'),a('Alphabet & pronunciation guide','/pali/alphabet.html'));
  if(x.kind==='word'){
-  const ex=scope&&line.tokens.some(t=>db.rank(t)===x.r)?line:db.samples.get(norm(x.text))?.[0];
+  const ex=x.guideContext&&x.l?x.l:scope&&line?.tokens.some(t=>db.rank(t)===x.r)?line:db.samples.get(norm(x.text))?.[0];
+  if(x.guideContext)info.append(p(x.t.text+' · '+x.guideContext+' in this passage'));
   if(ex)info.append(p(ex.pi),p(ex.en),a(ex.ref.toUpperCase(),ex.url||'https://suttacentral.net/'+ex.ref));
  }
  if(x.kind==='form'){
-  info.append(p(formHelp(x.tag)),p('More than one spelling may be possible. Accepted forms are listed above.'));
+  info.append(p(formHelp(x.tag)),p('More than one spelling may be possible. Accepted forms are listed above.'),a('Inflection dataset and licence','/pali/inflections/DATA-LICENSE.txt'));
+  if(x.l&&x.t)info.append(markedSentence(x.l,x.t),a(label(x.l),x.l.url));
   const table=node('details');table.append(node('summary','Compare other forms'));
   for(const [tag,forms] of x.cells)table.append(p(grammarLabel(tag)+' · '+forms.join(', ')));
   info.append(table);
@@ -389,28 +396,34 @@ function practice(){
    info.append(p(x.t.context[0].lemma+' · '+x.t.context[0].meaning),p(x.l.en));
    if(x.l.lesson)info.append(p(x.l.lesson));
  }
+ let next;
+ const callbacks={
+  onStudy:()=>{log(x.id,'study',guidedPracticeReturn?'Course word bank':scope?'Focused practice':'Guided course');status.textContent='This skill: '+skillLabel(x)},
+  onSubmit:({correct,assisted})=>{
+   const sourceName=guidedPracticeReturn?'Course word bank':scope?'Focused practice':'Guided course';
+   // Production success also records recognition, as in Inflection Practice.
+   for(const event of skillAssessmentEvents(x,{correct,assisted}))log(event.id,event.event,event.source||sourceName);
+   status.textContent='This skill: '+skillLabel(x);topicProgress.replaceChildren(progress(scope||x.group.items));
+   details.querySelector('.bar')?.replaceWith(progress(plan.all));
+   next=nextCourseItem(pool,skill,state.courseDeferred,x.id);
+   return {message:assisted?'Recorded as study. Practise again without help to build mastery.':correct?'Unaided answer recorded. This skill: '+skillLabel(x)+'.':'Review the accepted answer, then try again.',nextLabel:next?'Next exercise':readingReturn?'Finish and return to reading':guidedPracticeReturn==='lesson'?'Return to chapter':guidedPracticeReturn==='course'?'Return to course':'Finish'};
+  },
+  onContinue:()=>{
+   if(!next&&readingReturn)location.hash='read';
+   else if(!next&&guidedPracticeReturn)location.hash=guidedPracticeReturn;
+   else{go(next,scope);focusCourseTask()}
+  }
+ };
+ if(x.kind==='form'&&x.mode==='type'){
+  section.append(createTypedInflectionExercise({item:x,explanation:info,...callbacks}),footer);return;
+ }
  let wrong=x.kind==='form'?x.cells.flatMap(c=>c[1]).filter(v=>!x.variants.includes(v)):x.group.items.map(v=>v.answer).filter(v=>v!==x.answer);
  if(x.kind==='meaning'){
   const sameForm=new Set(x.group.items.filter(v=>norm(v.text)===norm(x.text)).map(v=>norm(v.answer)));
   wrong=wrong.filter(v=>!sameForm.has(norm(v)));
  }
  wrong=shuffle([...new Set(wrong)]).slice(0,3);
- let next;
- section.append(createAnswerExercise({
-  choices:shuffle([...wrong,x.answer]),answer:x.answer,explanation:info,answerLanguage:x.kind==='form'?'pi':undefined,
-  onStudy:()=>{log(x.id,'study',scope?'Focused practice':'Guided course');status.textContent='This skill: '+skillLabel(x)},
-  onSubmit:({correct,assisted})=>{
-   log(x.id,assisted?'study':correct?'pass':'miss',scope?'Focused practice':'Guided course');
-   status.textContent='This skill: '+skillLabel(x);topicProgress.replaceChildren(progress(scope||x.group.items));
-   details.querySelector('.bar')?.replaceWith(progress(plan.all));
-   next=nextCourseItem(pool,skill,state.courseDeferred,x.id);
-   return {message:assisted?'Recorded as study. Practise again without help to build mastery.':correct?'Unaided answer recorded. This skill: '+skill(x)+'.':'The correct answer is marked above. Review the explanation, then continue.',nextLabel:next?'Next exercise':readingReturn?'Finish and return to reading':'Finish'};
-  },
-  onContinue:()=>{
-   if(!next&&readingReturn)location.hash='read';
-   else{go(next,scope);focusCourseTask()}
-  }
- }),footer);
+ section.append(createAnswerExercise({choices:shuffle([...wrong,x.answer]),answer:x.answer,explanation:info,answerLanguage:x.kind==='form'?'pi':undefined,...callbacks}),footer);
 }
 function courseRecommendation(){return recommendedLesson(guidedLessons,state.lessonSessions,state.lessonHistory,state.lessonId,state.lessonSkipped)}
 function courseProgress(){return lessonCourseProgress(guidedLessons,state.lessonSessions,state.lessonHistory,state.lessonSkipped)}
@@ -460,10 +473,22 @@ function showLessonNotice(){
  const notice=node('div','','ps-lesson-notice'),id=lessonNotice.id;notice.role='status';
  notice.append(p('Skipped “'+lessonNotice.title+'”. Your answers are kept.'),btn('Undo',()=>restoreCourseUnit(id,tab==='lesson')));add(notice);
 }
+function launchGuidedSkills(items,origin,preferred){
+ items=uniqueSkills(items);if(!items.length)return;
+ if(origin==='lesson'&&!currentLessonSession())saveLessonSession(startLessonSession(currentLesson()),currentLesson().id);
+ if(preferred)resumeCourse([preferred]);
+ const next=preferred||nextCourseItem(items,skill,state.courseDeferred);
+ guidedPracticeReturn=origin;courseNotice=null;go(next,items);
+}
+function wordBankFor(lesson){
+ return createLessonWordBank({bank:guidedBanks.get(lesson.id),status:skill,statusLabel:skillLabel,grammarLabel,deferred:state.courseDeferred,isManual:item=>isManuallyMastered(ledger.get(item.id)),onUnmark:item=>{removeMasteryMarks([item]);renderLesson()},onPractice:(items,preferred)=>launchGuidedSkills(items,'lesson',preferred)});
+}
+function courseReviewItems(progress=courseProgress()){return introducedSkills(progress,guidedBanks,item=>ledger.has(item.id)||Object.hasOwn(state.courseDeferred,item.id))}
 function course(){
- const lesson=courseRecommendation();
+ const lesson=courseRecommendation(),progress=courseProgress();
+ const reviewPanel=createGuidedReviewPanel({items:courseReviewItems(progress),status:skill,deferred:state.courseDeferred,onPractice:items=>launchGuidedSkills(items,'course')});
  showLessonNotice();
- add(createCourseOverview({progress:courseProgress(),lesson,onChoose:id=>{lessonNotice=null;openLesson(id)},onContinue:()=>{if(lesson)openLesson(lesson.id,true)},onSkip:skipCourseUnit,onRestore:restoreCourseUnit}));
+ add(createCourseOverview({progress,lesson,reviewPanel,onChoose:id=>{lessonNotice=null;openLesson(id)},onContinue:()=>{if(lesson)openLesson(lesson.id,true)},onSkip:skipCourseUnit,onRestore:restoreCourseUnit}));
 }
 function lesson(){
  const current=currentLesson(),session=currentLessonSession();
@@ -471,10 +496,10 @@ function lesson(){
  showLessonNotice();
  const canSkip=!courseProgress().find(item=>item.lesson.id===current.id)?.completed;
  if(!session){
-  add(createLessonOverview({lesson:current,session,history,onStart:()=>beginLesson(current.id,true),onResume:()=>openLesson(current.id),onSkip:canSkip?()=>skipCourseUnit(current.id):null}));return
+  add(createLessonOverview({lesson:current,session,history,wordBank:wordBankFor(current),onStart:()=>beginLesson(current.id,true),onResume:()=>openLesson(current.id),onSkip:canSkip?()=>skipCourseUnit(current.id):null}));return
  }
  const next=followingLesson(guidedLessons,current.id,state.lessonSkipped);
- add(createGuidedLesson({lesson:current,session,history,courseProgress:courseProgress(),nextLesson:next,
+ add(createGuidedLesson({lesson:current,session,history,courseProgress:courseProgress(),nextLesson:next,wordBank:session.phase==='teach'||session.phase==='complete'&&!session.review?.active&&!session.extended?.active?wordBankFor(current):null,
   onSession:nextSession=>saveLessonSession(nextSession,current.id),onRender:renderLesson,
   onPause:()=>{if(save())location.hash='course'},onRestart:()=>beginLesson(current.id),onNext:()=>{if(next)openLesson(next.id,true)},onSkip:canSkip?()=>skipCourseUnit(current.id):null}));
 }
@@ -610,15 +635,15 @@ function setupPage(){
   const lesson=tab==='course'?courseRecommendation():currentLesson();railTitle('Course support');
   details.append(node('h3','Your learning goal'),p(lesson?.goal||'Choose a unit from the course path to continue.'));
   if(lesson){const refs=node('details');refs.append(node('summary','Sources for this unit'));for(const item of lessonSources(lesson)){refs.append(a(item.label,item.url));if(item.note)refs.append(p(item.note));else refs.append(node('br'))}details.append(refs)}
-  const method=node('details');method.append(node('summary','How the course works'),p('Read a complete chapter on sounds, vocabulary or grammar, then start interactive practice using early Buddhist texts.'),p('After core questions, practise writing Pāli, short English glosses, grammar matching, source-text reconstruction and translation comparison. Missed or assisted assessed items recur; longer translations are self-reviewed. Read the chapter again whenever you need it, or move on whenever you choose.'),p('Skip any unfinished unit and return to it later. Skipping keeps its answers and does not count as completion.'),p('Guided answers do not automatically mark vocabulary or grammar as mastered.'),p('Your course and skill records are saved for the current profile in this browser.'));
+  const method=node('details');method.append(node('summary','How the course works'),p('Read a complete chapter on sounds, vocabulary or grammar, then start interactive practice using early Buddhist texts.'),p('After core questions, practise writing Pāli, short English glosses, grammar matching, source-text reconstruction and translation comparison. Missed or assisted assessed items recur; longer translations are self-reviewed. Read the chapter again whenever you need it, or move on whenever you choose.'),p('Skip any unfinished unit and return to it later. Skipping keeps its answers and does not count as completion.'),p('Chapter answers do not automatically mark vocabulary or grammar as mastered. The word bank explicitly practises shared vocabulary and written inflection skills; the course review uses their existing schedule.'),p('Your course and skill records are saved for the current profile in this browser.'));
   const resources=node('details');resources.append(node('summary','More practice'),a('Skill practice','#practice'),node('br'),a('My knowledge','#knowledge'),node('br'),a('Sutta Reading','#studio'));
   details.append(method,resources);return
  }
  if(tab==='practice'){
   railTitle('Course support');
   details.append(node('h3','Course progress'),progress(plan.all),a('My knowledge','#knowledge'));
-  const method=node('details');method.append(node('summary','How progress works'),p('The course revisits due items and fills individual gaps in order. Two unaided successes mark a skill as mastered until review.'),p('Choosing an option does not record an answer. Use Check answer when you are ready. Opening the answer and explanation makes that exercise a study round.'),p('Focused practice and the full course share the same learning record.'));
-  method.append(p('Use Skip or mark as mastered to move past one exercise or the current section. Continue later pauses it for 24 hours. A mastery mark is your own assessment, separate from tested answers; it lasts until removed or replaced by an assessed attempt. Manage either choice in My knowledge.'));
+  const method=node('details');method.append(node('summary','How progress works'),p('The course revisits due items and fills individual gaps in order. Two unaided successes mark a skill as mastered until review.'),p('Choosing an option does not record an answer. Use Check answer when you are ready. Opening the answer and explanation makes that exercise a study round.'),p('Focused practice, chapter word banks and the full course share the same learning record. Writing a form correctly also records recognition; choosing a form does not certify written production.'));
+  method.append(p('Use Skip or mark as mastered to move past one exercise or the current section. Continue later pauses it for 24 hours. A mastery mark is your own assessment, separate from tested answers; it lasts until removed or replaced by an assessed attempt. Manage recognition and vocabulary choices in My knowledge. Written form marks can also be removed in the chapter’s inflection table.'));
   const resources=node('details');resources.append(node('summary','Study tools'));
   for(const [name,url] of [['Alphabet & pronunciation','/pali/alphabet.html'],['Inflection practice','/pali/inflections/'],['Frequency flashcards','/pali/vocabulary/'],['Personal vocabulary','#words'],['Continue reading','#read']])resources.append(a(name,url),node('br'));
   details.append(method,resources);return
@@ -643,6 +668,7 @@ function home(){
  start.append(node('h2','Continue learning'),p(continuing?'Continue “'+next.shortTitle+'”'+(session.extended?.active?' in varied practice.':session.review?.active?' in focused practice.':session.phase==='teach'&&session.step===0?' with the chapter.':' at question '+(session.step+1)+' of '+next.steps.length+'.'):'Meet Pāli, build up its sounds and grammar, then read longer passages. Choose your level and skip familiar units.'),courseLink);
  const text=node('section','','intro');text.append(node('h2','Explore a text'),p('Read a discourse at your own pace. Practise its words, inflections and sentence structure as you go.'),a('Open Sutta Reading →','#studio'));
  const daily=node('section','','intro');daily.append(node('h2','Today’s reviews'),p(due().length?due().length+' words are ready for review.':'Your personal review queue is clear.'),a('Personal vocabulary →','#words'));
+ const guided=guidedReviewSummary(courseReviewItems(),skill,state.courseDeferred);if(guided.review.length)daily.append(p(guided.review.length+' guided-course skills to revisit.'),a('Guided course review →','#course'));
  add(start,text,daily);
  const stats=node('div','','stats');
  for(const [v,k] of [[db.deck.filter((_,i)=>known(i+1)).length,'known headwords'],[db.mn.map(goal).filter(x=>x.pct>=90).length,'MN texts at 90%'],[Object.keys(state.done).length,'grammar topics tried']]){
@@ -1128,6 +1154,7 @@ function render(){
  tab=location.hash.slice(1);if(!Object.hasOwn(tools,tab))tab='home';
  captureReading=null;
  if(!['read','practice','build'].includes(tab))readingReturn=null;
+ if(tab!=='practice')guidedPracticeReturn=null;
  app.replaceChildren();source.replaceChildren();setupPage();
  window.scrollTo(0,0);
  if(tab!=='practice'&&tab!=='build'){scope=null;focusItem=null}
@@ -1140,7 +1167,7 @@ async function start(id){
  // Keep the previous profile's controls inactive while its replacement loads.
  app.inert=source.inert=rail.inert=true;
  try{
- readingReturn=captureReading=courseNotice=lessonNotice=null;
+ readingReturn=captureReading=courseNotice=lessonNotice=guidedPracticeReturn=null;
  uid=id;ledger=historyFor(uid);focusItem=scope=null;state={items:{},done:{},...read('ebs-pali-study-v1-'+uid)};
  if(!state.courseDeferred||typeof state.courseDeferred!=='object'||Array.isArray(state.courseDeferred))state.courseDeferred={};
  for(const field of ['lessonSessions','lessonHistory','lessonSkipped'])if(!state[field]||typeof state[field]!=='object'||Array.isArray(state[field]))state[field]={};
@@ -1197,7 +1224,8 @@ async function start(id){
 }
 try{
  db=await openStudy();await loadVerses();plan=await curriculum(db,lines);
- examples=concordance([...guidedLines(),...lines],plan.componentsOf);
+ const reviewed=guidedLines();guidedBanks=buildGuidedBanks(db,plan,reviewed);
+ examples=concordance([...reviewed,...lines],plan.componentsOf);
  window.addEventListener('ebs-study-storage-error',()=>$('error').textContent='Learning record could not be saved in this browser.');
  window.addEventListener('storage',e=>{if(e.key?.startsWith('ebs-skills-v1/'))ledger=historyFor(uid)});
  await start('guest');
