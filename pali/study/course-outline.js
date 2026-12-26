@@ -12,7 +12,7 @@ export const courseStages=[
 ];
 
 export const courseLessonIds=courseStages.flatMap(stage=>stage.lessonIds);
-export const stageForLesson=id=>[...courseStages,...intermediateStages].find(stage=>stage.lessonIds.includes(id))||null;
+export const stageForLesson=id=>[...courseStages,...intermediateStages,...advancedReadingStages].find(stage=>stage.lessonIds.includes(id))||null;
 
 // The original foundation ordering and IDs remain stable for saved profiles.
 export const intermediateStages=[
@@ -21,8 +21,14 @@ export const intermediateStages=[
  {id:'intermediate-reading',title:'From dialogue to independent reading',description:'Read extended advice and apply several constructions to parallel sentences.',lessonIds:['intermediate-discourse','intermediate-independent-reading']}
 ];
 export const intermediateLessonIds=intermediateStages.flatMap(stage=>stage.lessonIds);
+export const advancedReadingStages=[
+ {id:'advanced-supported',title:'Complete discourses with light support',description:'Read AN 4.170 and SN 12.15 from beginning to end, then analyse and translate each section with optional cues.',lessonIds:['advanced-conjunction','advanced-right-view']},
+ {id:'advanced-independent',title:'Independent discourse translation',description:'Work without pre-answer grammatical cues through SN 45.8 and the full prose and verses of AN 5.57.',lessonIds:['advanced-path-analysis','advanced-five-reflections']}
+];
+export const advancedReadingLessonIds=advancedReadingStages.flatMap(stage=>stage.lessonIds);
 export const courseTracks=[
  {id:'foundation',title:'Foundation course',stages:courseStages,lessonIds:courseLessonIds},
- {id:'intermediate',title:'Intermediate course',stages:intermediateStages,lessonIds:intermediateLessonIds}
+ {id:'intermediate',title:'Intermediate course',stages:intermediateStages,lessonIds:intermediateLessonIds},
+ {id:'advanced',title:'Advanced course',stages:advancedReadingStages,lessonIds:advancedReadingLessonIds}
 ];
 export const trackForLesson=id=>courseTracks.find(track=>track.lessonIds.includes(id))||null;

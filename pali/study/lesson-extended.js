@@ -1,4 +1,4 @@
-import {exercisesFor} from './lesson-exercise-bank.js?v=workshop-1';
+import {exercisesFor} from './lesson-exercise-bank.js?v=advanced-1';
 // Additional exercises use their own record. They never alter old chapter answers,
 // historic completion, or the independent vocabulary/grammar skill record.
 export const EXTENDED_VERSION=1;
@@ -8,9 +8,9 @@ const text=v=>typeof v==='string'&&v.length<=2000?v:'';
 // Accept canonical Unicode, case, punctuation at the edges, spacing and the
 // two Roman nasal-sign spellings. Do not strip phonemic diacritics (ā, ṇ, etc.).
 export const normalizeTyped=(v,language='pi')=>String(v??'').normalize('NFC').toLowerCase().replace(/ṃ/g,'ṁ').replace(/[‘’“”]/g,"'").replace(/^\s*['"\p{P}]+|['"\p{P}]+\s*$/gu,'').replace(/\s+/gu,' ').trim();
-// Both free directions are self-reviewed. Slot production reuses the
+// Free translation, composition and grammatical analysis are self-reviewed. Slot production reuses the
 // validated array response format without changing the saved schema.
-export const selfReviewedExercise=e=>e.kind==='compare'||e.kind==='compose';
+export const selfReviewedExercise=e=>e.kind==='compare'||e.kind==='compose'||e.kind==='analysis';
 export const slottedExercise=e=>e.kind==='cloze'||e.kind==='build';
 const checkedIndices=(v,n)=>Array.isArray(v)&&v.length<=n&&v.every(x=>Number.isInteger(x)&&x>=0&&x<n)&&new Set(v).size===v.length?v.slice():[];
 export function normalizeExerciseResponse(exercise,value){
@@ -68,6 +68,15 @@ export function nextExtended(lesson,session){
  const id=[...candidates].sort((a,b)=>(extended.results[a]?.attempts||0)-(extended.results[b]?.attempts||0))[0];
  const e=exercisesFor(lesson).find(e=>e.id===id);
  return {...session,extended:{...extended,active:e?{id,phase:'question',response:normalizeExerciseResponse(e,null),assisted:false}:null}};
+}
+// Open a particular unfinished task without resetting the existing record.
+export function chooseExtendedExercise(lesson,session,id){
+ if(session?.phase!=='complete'||session.review?.active)return session;
+ const ext=normalizeExtended(lesson,session.extended)||{version:EXTENDED_VERSION,results:{},active:null};
+ if(ext.active)return session;
+ const e=exercisesFor(lesson).find(x=>x.id===id);
+ if(!e||!extendedProgress(lesson,session).remaining.includes(id))return session;
+ return {...session,extended:{...ext,active:{id,phase:'question',response:normalizeExerciseResponse(e,null),assisted:false}}};
 }
 export function selectExtended(lesson,session,value){
  const ext=normalizeExtended(lesson,session?.extended),a=ext?.active,e=exercisesFor(lesson).find(e=>e.id===a?.id);

@@ -2,6 +2,8 @@
 // segment are validated against the pinned excerpts. Only uniquely identified
 // existing ranked headwords enter shared review; no synthetic skill IDs.
 import {intermediateSources} from './intermediate-source-excerpts.js?v=2';
+import {advancedWordAnchors} from './advanced-course-data.js?v=1';
+import {advancedSourceSegments} from './advanced-source-texts.js?v=1';
 import {workshopWordAnchors} from './intermediate-workshops.js?v=1';
 import {normalize,wordId} from '../../assets/pali-learning.js';
 import {uniqueSkills,typedFormItem} from './lesson-skill-map.js?v=1';
@@ -75,18 +77,20 @@ export const reviewedIntermediateTags={
  'mn140:19.4|phassaṁ':'masc acc sg','mn140:19.4|vedanā':'fem nom sg','mn140:19.6|nirodhā':'masc abl sg',
  'mn140:19.10|adukkhamasukhā':'fem nom sg','mn140:19.12|phassassa':'masc gen sg','mn140:19.12|uppannā':'fem nom sg','mn140:19.12|nirujjhati':'pr 3rd sg'
 };
-export function buildIntermediateBanks(db,plan){
+export function buildIntermediateBanks(db,plan){return buildContextBanks(db,plan,intermediateWordAnchors,intermediateSources,reviewedIntermediateTags)}
+export function buildAdvancedBanks(db,plan){return buildContextBanks(db,plan,advancedWordAnchors,advancedSourceSegments,{})}
+function buildContextBanks(db,plan,anchors,sources,tags){
  const banks=new Map(),byRank=new Map();
  for(const x of plan.byId.values())if(x.kind==='form'){
   if(!byRank.has(x.r))byRank.set(x.r,[]);byRank.get(x.r).push(x);
  }
- for(const [id,entries] of Object.entries(intermediateWordAnchors)){
+ for(const [id,entries] of Object.entries(anchors)){
   const rows=[],missing=[];
-  for(const [ref,surface,lemma,meaning,grammar,readOnly] of entries){
-   const src=intermediateSources[ref];const words=src.pi.match(/[\p{L}\p{M}]+/gu)||[];
+  for(const [ref,surface,lemma,meaning,grammar,readOnly,explicitTag] of entries){
+   const src=sources[ref];const words=src.pi.match(/[\p{L}\p{M}]+/gu)||[];
    const j=words.findIndex(w=>normalize(w)===normalize(surface));
    if(j<0){missing.push({ref,surface});continue}
-   const tag=reviewedIntermediateTags[ref+'|'+surface]||null;
+   const tag=explicitTag||tags[ref+'|'+surface]||null;
    const context={lemma,meaning,grammar,tag};
    const tokens=words.map((text,i)=>({text,j:i,context:i===j?[context]:[]}));
    const l={id:'sc/'+ref,ref:ref.split(':')[0],pi:src.pi,en:src.en,url:'https://suttacentral.net/'+ref.replace(':','/pli/ms#'),tokens},t=tokens[j];

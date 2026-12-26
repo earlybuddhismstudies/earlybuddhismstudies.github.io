@@ -707,3 +707,12 @@ body[data-course-view=practice] #workspace .ps-typed-inflection .ps-diacritic-ke
 body[data-view=course] #workspace .ps-passage-practice{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.75}
 body[data-view=course] #workspace .ps-exercise-sources{display:flex;flex-wrap:wrap;gap:.3rem .9rem;margin-top:.7rem;font-size:.88rem}
 body[data-view=course] #workspace .ps-extended-solution .ps-chapter-example{white-space:pre-wrap}
+
+body[data-view=course] #workspace .ps-full-reading-section{padding:1.15rem 0;border-top:1px solid var(--ps-rule)}
+body[data-view=course] #workspace .ps-full-reading-section h4{margin:0 0 .4rem}
+body[data-view=course] #workspace .ps-full-reading-pali{line-height:1.75;overflow-wrap:anywhere}
+body[data-view=course] #workspace .ps-full-reading-pali p{margin:.5rem 0}
+body[data-view=course] #workspace .ps-full-reading-section details{margin:.7rem 0}
+body[data-view=course] #workspace .ps-full-reading-translation{padding:.5rem .85rem;border-left:2px solid var(--ps-rule)}
+body[data-view=course] #workspace .ps-full-reading-tasks ol{display:grid;gap:.45rem;margin-top:.7rem;padding-left:1.55rem}
+body[data-view=course] #workspace .ps-full-reading-tasks button{text-align:left}

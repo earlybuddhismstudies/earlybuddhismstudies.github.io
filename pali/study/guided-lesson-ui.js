@@ -1,14 +1,15 @@
 import {createAnswerExercise} from './course-exercise.js?v=lesson-1';
-import {lessonQuestion,selectLessonAnswer,revealLessonHelp,submitLessonAnswer,continueLessonSession,lessonSessionSummary} from './lesson-session.js?v=workshop-1';
-import {courseStages,stageForLesson} from './course-outline.js?v=intermediate-1';
+import {lessonQuestion,selectLessonAnswer,revealLessonHelp,submitLessonAnswer,continueLessonSession,lessonSessionSummary} from './lesson-session.js?v=advanced-1';
+import {courseStages,stageForLesson} from './course-outline.js?v=advanced-1';
 import {createStepDepth} from './lesson-material.js?v=coursebook-1';
 
 import {foundationChapters} from './lesson-chapter-foundations.js?v=1';
 import {advancedChapters} from './lesson-chapter-advanced.js?v=1';
-import {exercisesFor,exerciseSourceUrl} from './lesson-exercise-bank.js?v=workshop-1';
-import {extendedProgress,nextExtended,selectExtended,assistExtended,submitExtended,advanceExtended,reviseExtended,pauseExtended} from './lesson-extended.js?v=workshop-1';
-import {createExtendedExercise} from './lesson-extended-ui.js?v=workshop-1';
+import {exercisesFor,exerciseSourceUrl} from './lesson-exercise-bank.js?v=advanced-1';
+import {extendedProgress,nextExtended,chooseExtendedExercise,selectExtended,assistExtended,submitExtended,advanceExtended,reviseExtended,pauseExtended} from './lesson-extended.js?v=advanced-1';
+import {createExtendedExercise} from './lesson-extended-ui.js?v=advanced-1';
 import {intermediateChapters} from './intermediate-course-data.js?v=2';
+import {fullReadingChapters} from './advanced-course-data.js?v=1';
 import {workshopChapters} from './intermediate-workshops.js?v=1';
 import {chapterText} from './lesson-chapter-text.js?v=1';
 import {chapterPracticeProgress,nextChapterReview,selectChapterReview,assistChapterReview,submitChapterReview} from './lesson-mastery.js?v=1';
@@ -50,6 +51,28 @@ function readback(lesson){
  }
  section.append(source(lesson,true));return section;
 }
+function fullReading(lesson){
+ const reader=el('section','','ps-full-reading ps-chapter-section');
+ reader.append(el('h3','Read the complete discourse'),el('p','Read the Pāli in order. Each section corresponds to a translation task. Open a translation or reading cue only when you need it.'),el('p',lesson.sourceNote,'ps-lesson-meta'));
+ const sections=fullReadingChapters[lesson.id]||[];
+ for(const [index,part] of sections.entries()){
+  const block=el('section','','ps-full-reading-section');
+  const label=el('h4',part.title);block.append(label);
+  const links=el('p','','ps-lesson-meta');links.append(String(index+1)+' of '+sections.length+' · ',link(part.refs[0].replace(/^an/,'AN ').replace(/^sn/,'SN ').replace(':',' · ')+(part.refs.length>1?'–'+part.refs.at(-1).split(':')[1]:''),exerciseSourceUrl(part.refs[0])));block.append(links);
+  const pi=el('div','','pi ps-full-reading-pali');pi.lang='pi';
+  for(const row of part.rows)pi.append(el('p',row.pi));block.append(pi);
+  if(part.aids?.length){const hints=el('details');hints.append(el('summary','Optional reading cues'));const list=el('ul');for(const aid of part.aids)list.append(el('li',aid));hints.append(list);block.append(hints)}
+  const translation=el('details','','ps-full-reading-translation');translation.append(el('summary','Show English translation'));
+  for(const row of part.rows)if(row.en)translation.append(el('p',row.en,'ps-lesson-translation'));
+  if(part.joined)translation.append(el('p','The published English joins adjacent source segments here.','ps-lesson-meta'));
+  translation.append(el('small',lesson.translationCredit));block.append(translation);reader.append(block);
+ }
+ return reader;
+}
+function fullReadingProgress(lesson,session){
+ const all=exercisesFor(lesson).filter(e=>e.stage==='full-reading'),remaining=new Set(extendedProgress(lesson,session).remaining);
+ return {total:all.length,reviewed:all.filter(e=>!remaining.has(e.id)).length};
+}
 function previousSessions(lesson,history){
  const record=el('details','','ps-lesson-history');record.append(el('summary','Previous sessions'));
  for(const entry of history.slice().reverse()){
@@ -78,7 +101,8 @@ function chapter(lesson,focus=false,wordBank){
  const heading=el('h2','Study the lesson');if(focus){heading.id='lesson-heading';heading.tabIndex=-1}
  article.append(heading);
  for(const text of chapterText[lesson.id]||lesson.introduction||[])article.append(el('p',text));
- if(lesson.pali){
+ if(lesson.independentReading)article.append(fullReading(lesson));
+ else if(lesson.pali){
   const example=el('section','','ps-chapter-reading');
   example.append(el('h3','Read the source passage'),passage(lesson));
   if(lesson.translation){
@@ -162,12 +186,13 @@ export function createCourseOverview({progress,lesson,onChoose,onContinue,onSkip
    const b=button(entry.track.title+' · '+entry.completed+'/'+entry.track.lessonIds.length,()=>onTrack(entry.track.id),entry.track.id===track.id);
    b.setAttribute('aria-pressed',String(entry.track.id===track.id));level.append(b);
   }
-  section.append(level,el('p',track.id==='intermediate'?'Build on the foundation course with longer passages, complex grammar and independent reading. No prerequisite lock: choose any unit.':'Begin here if you are new to Pāli, or switch to the intermediate course whenever you feel ready.','ps-lesson-meta'));
+  section.append(level,el('p',track.id==='advanced'?'Read whole discourses independently, from shorter recurring patterns to longer prose and verse. Open source models only when you need them. No prerequisite lock.':track.id==='intermediate'?'Build on the foundation course with longer passages, complex grammar and independent reading. No prerequisite lock: choose any unit.':'Begin here if you are new to Pāli, or switch to a higher course level whenever you feel ready.','ps-lesson-meta'));
  }
  const summary=el('div','','ps-lesson-progress');
  const bar=el('progress');bar.max=progress.length;bar.value=completed;bar.setAttribute('aria-label',completed+' of '+progress.length+' first practice rounds completed');
  summary.append(el('p',completed+' of '+progress.length+' first practice rounds completed'+(skipped?' · '+skipped+' skipped':''),'ps-lesson-saved'),bar);section.append(summary);
- if(totalVaried)section.append(el('p',passedVaried+'/'+totalVaried+' additional assessed exercises passed · '+reviewedTranslations+'/'+totalTranslations+' translations and compositions self-reviewed','ps-lesson-meta'));
+ if(totalVaried)section.append(el('p',passedVaried+'/'+totalVaried+' additional assessed exercises passed · '+reviewedTranslations+'/'+totalTranslations+' free responses self-reviewed','ps-lesson-meta'));
+ if(track?.id==='advanced'){const p=progress.map(row=>fullReadingProgress(row.lesson,row.session));section.append(el('p',p.reduce((n,x)=>n+x.reviewed,0)+'/'+p.reduce((n,x)=>n+x.total,0)+' full-discourse passage translations reviewed','ps-lesson-result'))}
  if(reviewPanel)section.append(reviewPanel);
  const next=el('section','','ps-lesson-recommended');
  if(lesson){
@@ -237,6 +262,16 @@ export function createGuidedLesson({lesson,session,history=[],courseProgress=[],
   const heading=el('h2',practice.remaining.length?'First practice round complete':varied.remaining.length?'Core practice complete':'Chapter practice complete');heading.id='lesson-heading';heading.tabIndex=-1;
   section.append(el('p',summary.completed+' of '+summary.total+' questions practised','ps-course-label'),heading,el('p',lesson.completionText),el('p',reviewStatus(lesson,session),'ps-lesson-result'));
   if(varied.total)section.append(el('p',variedStatus(lesson,session),'ps-lesson-result'));
+  if(lesson.independentReading){
+   const p=fullReadingProgress(lesson,session);section.append(el('p',p.reviewed+'/'+p.total+' complete-discourse passage translations reviewed','ps-lesson-result'));
+   const taskList=el('details','','ps-full-reading-tasks');taskList.append(el('summary','Choose a passage to translate'));const tasks=exercisesFor(lesson).filter(e=>e.stage==='full-reading'),list=el('ol');
+   for(const [i,e] of tasks.entries()){
+    const item=el('li');const title=fullReadingChapters[lesson.id][i].title;
+    if(varied.remaining.includes(e.id))item.append(button(title,()=>{persist(chooseExtendedExercise(lesson,session,e.id));onRender()}));
+    else item.append(el('span',title+' · Reviewed'));
+    list.append(item);
+   }taskList.append(list);section.append(taskList);
+  }
   if(varied.remaining.length&&!practice.remaining.length)section.append(el('p','Apply the chapter through writing, grammatical analysis, text reconstruction, translation and sentence composition. Choose varied practice or move on when you wish.','ps-lesson-note'));
   if(practice.remaining.length)section.append(el('p','Keep practising the questions you missed or answered with help. You may move on instead and return later.','ps-lesson-note'));
   const actions=el('div','','ps-lesson-actions');
@@ -257,7 +292,7 @@ export function createGuidedLesson({lesson,session,history=[],courseProgress=[],
    for(const id of practice.remaining){const step=lesson.steps.find(x=>x.id===id);if(step)review.append(el('h3',step.title),el('p',step.explanation))}
    section.append(review);
   }
-  section.append(studyReference(lesson),lesson.pali?readback(lesson):source(lesson,true));
+  section.append(studyReference(lesson));if(!lesson.independentReading)section.append(lesson.pali?readback(lesson):source(lesson,true));
   const replay=el('div','','ps-lesson-actions');replay.append(button('Practise again',onRestart));
   section.append(replay);
   if(history.length)section.append(previousSessions(lesson,history));
@@ -303,6 +338,7 @@ export function createGuidedLesson({lesson,session,history=[],courseProgress=[],
   section.append(studyReference(lesson,()=>persist(assistExtended(lesson,session))));
   const actions=el('div','','ps-lesson-actions');
   if(nextLesson)actions.append(button('Move on anyway',()=>{persist(pauseExtended(session));onNext()}));
+  if(lesson.independentReading)actions.append(button('Return to passage list',()=>{persist(pauseExtended(session));onRender()}));
   actions.append(button('Save and leave',onPause));section.append(actions);
  }
  const step=lesson.steps[session.step],summary=lessonSessionSummary(lesson,session);

@@ -10,14 +10,15 @@ import {data,openStudy,lookup,verses,norm,words} from '/assets/pali-db.js';
 import {createAnswerExercise} from './course-exercise.js?v=lesson-1';
 import {nextCourseItem,postponeCourseItems,resumeCourseItems,deferredCourseItems} from './course-queue.js?v=controls-1';
 import {guidedLessons} from './guided-lessons.js?v=language-only-1';
+import {fullReadingLessons} from './advanced-course-data.js?v=1';
 import {intermediateLessons} from './intermediate-course-data.js?v=2';
-import {activeTrack,trackLessons,initializeCourseTrack,selectCourseTrack} from './course-track.js?v=1';
-import {buildIntermediateBanks} from './intermediate-word-banks.js?v=2';
-import {courseTracks} from './course-outline.js?v=intermediate-1';
-const allGuidedLessons=[...guidedLessons,...intermediateLessons];
-import {normalizeLessonSession,startLessonSession,lessonQuestion} from './lesson-session.js?v=workshop-1';
-import {lessonCourseProgress,recommendedLesson,followingLesson,skipLesson,restoreLesson} from './lesson-course.js?v=workshop-1';
-import {createCourseOverview,createLessonOverview,createGuidedLesson,lessonSources} from './guided-lesson-ui.js?v=workshop-1';
+import {activeTrack,trackLessons,initializeCourseTrack,selectCourseTrack} from './course-track.js?v=2';
+import {buildIntermediateBanks,buildAdvancedBanks} from './intermediate-word-banks.js?v=3';
+import {courseTracks} from './course-outline.js?v=advanced-1';
+const allGuidedLessons=[...guidedLessons,...intermediateLessons,...fullReadingLessons];
+import {normalizeLessonSession,startLessonSession,lessonQuestion} from './lesson-session.js?v=advanced-1';
+import {lessonCourseProgress,recommendedLesson,followingLesson,skipLesson,restoreLesson} from './lesson-course.js?v=advanced-1';
+import {createCourseOverview,createLessonOverview,createGuidedLesson,lessonSources} from './guided-lesson-ui.js?v=advanced-1';
 import {buildGuidedBanks,introducedSkills,guidedReviewSummary,uniqueSkills,skillAssessmentEvents} from './lesson-skill-map.js?v=1';
 import {createGuidedReviewPanel,createLessonWordBank} from './lesson-skill-ui.js?v=intermediate-1';
 import {createTypedInflectionExercise} from './typed-inflection-ui.js?v=1';
@@ -1231,7 +1232,7 @@ async function start(id){
 }
 try{
  db=await openStudy();await loadVerses();plan=await curriculum(db,lines);
- const reviewed=guidedLines();guidedBanks=new Map([...buildGuidedBanks(db,plan,reviewed),...buildIntermediateBanks(db,plan)]);
+ const reviewed=guidedLines();guidedBanks=new Map([...buildGuidedBanks(db,plan,reviewed),...buildIntermediateBanks(db,plan),...buildAdvancedBanks(db,plan)]);
  examples=concordance([...reviewed,...lines],plan.componentsOf);
  window.addEventListener('ebs-study-storage-error',()=>$('error').textContent='Learning record could not be saved in this browser.');
  window.addEventListener('storage',e=>{if(e.key?.startsWith('ebs-skills-v1/'))ledger=historyFor(uid)});

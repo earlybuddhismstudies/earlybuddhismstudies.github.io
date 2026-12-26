@@ -1,5 +1,5 @@
-import {normalizeExerciseResponse,readyToSubmit,exerciseOrder,normalizeTyped,selfReviewedExercise,slottedExercise} from './lesson-extended.js?v=workshop-1';
-import {exerciseSourceUrl} from './lesson-exercise-bank.js?v=workshop-1';
+import {normalizeExerciseResponse,readyToSubmit,exerciseOrder,normalizeTyped,selfReviewedExercise,slottedExercise} from './lesson-extended.js?v=advanced-1';
+import {exerciseSourceUrl} from './lesson-exercise-bank.js?v=advanced-1';
 const el=(tag,text='',cls='')=>{const n=document.createElement(tag);n.className=cls;n.textContent=text;return n};
 const button=(text,action,cls='')=>{const b=el('button',text,cls);b.type='button';b.onclick=action;return b};
 const sourceLabel=ref=>ref.replace('mn','MN ').replace('an','AN ').replace('sn','SN ').replace(':',' · ');
@@ -11,7 +11,7 @@ function answerValue(e,r){
  return r;
 }
 function solution(e){
- if(e.kind==='compare')return e.model;
+ if(e.kind==='compare'||e.kind==='analysis')return e.model;
  if(e.kind==='compose')return e.quote;
  if(slottedExercise(e))return e.blanks.map((b,i)=>(i+1)+'. '+b.answer+' — '+b.cue).join('\n');
  if(e.kind==='order')return e.parts.join(' ');
@@ -21,9 +21,9 @@ function solution(e){
 function solutionBlock(e){
  const block=el('div','','ps-extended-solution');
  const answer=el('p',solution(e),'ps-extended-answer'+(e.kind==='compose'?' pi':''));if(e.kind==='compose')answer.lang='pi';
- block.append(el('h3',e.kind==='compare'?'Study translation':e.kind==='compose'?'An attested Pāli model':e.kind==='build'?'Expected forms for this pattern':'Expected answer'),answer);
+ block.append(el('h3',e.kind==='analysis'?'Study grammatical analysis':e.kind==='compare'?'Study translation':e.kind==='compose'?'An attested Pāli model':e.kind==='build'?'Expected forms for this pattern':'Expected answer'),answer);
  if(selfReviewedExercise(e)){
-  block.append(el('p',e.kind==='compare'?(e.modelCredit||'EBS study rendering')+'; other translations may express the same meaning.':'The cited passage is one model, not the only possible grammatical Pāli expression.','ps-lesson-meta'));
+  block.append(el('p',e.kind==='analysis'?'EBS grammatical analysis · compare your argument and evidence, not just the wording.':e.kind==='compare'?(e.modelCredit||'EBS study rendering')+'; other translations may express the same meaning.':'The cited passage is one model, not the only possible grammatical Pāli expression.','ps-lesson-meta'));
   const list=el('ul');for(const check of e.checks)list.append(el('li',check));block.append(list);
  }else if(e.kind==='type'&&e.language==='en'){
   block.append(el('p','This short-answer exercise checks the listed glosses only; another wording may also be valid.','ps-lesson-meta'));
@@ -42,7 +42,7 @@ export function createExtendedExercise({exercise:e,active,record,progress,seed=0
  section.append(el('p',e.label,'ps-course-label'),title);
  if(e.stimulus){const lang=e.stimulusLanguage||'pi',stimulus=el('p',e.stimulus,(lang==='pi'?'pi ':'')+'ps-course-stimulus');stimulus.lang=lang;if(e.refs?.length>1)stimulus.classList.add('ps-passage-practice');section.append(stimulus);}
  if(active.phase==='question'&&e.support?.length){
-  const aids=el('div','','ps-production-aids');aids.append(el('p','Headword cues','ps-lesson-meta'));const list=el('ul');for(const cue of e.support)list.append(el('li',cue));aids.append(list);section.append(aids);
+  const optional=e.stage==='full-reading',aids=el(optional?'details':'div','','ps-production-aids');aids.append(el(optional?'summary':'p',optional?'Optional reading cues':'Headword cues','ps-lesson-meta'));const list=el('ul');for(const cue of e.support)list.append(el('li',cue));aids.append(list);if(optional)aids.addEventListener('toggle',()=>{if(aids.open)onAssist()});section.append(aids);
  }
  if(active.phase==='feedback'){
   const feedback=el('div','','ps-extended-feedback');feedback.setAttribute('role','status');
@@ -61,7 +61,7 @@ export function createExtendedExercise({exercise:e,active,record,progress,seed=0
  }
  let response=normalizeExerciseResponse(e,active.response);
  const form=el('form','','ps-extended-form'),controls=el('div','','ps-extended-controls');
- const check=button(e.kind==='compare'?'Compare my translation':e.kind==='compose'?'Compare with source':'Check answer',()=>{},'primary');check.type='submit';check.disabled=!readyToSubmit(e,response);check.onclick=null;
+ const check=button(e.kind==='analysis'?'Compare my analysis':e.kind==='compare'?'Compare my translation':e.kind==='compose'?'Compare with source':'Check answer',()=>{},'primary');check.type='submit';check.disabled=!readyToSubmit(e,response);check.onclick=null;
  function change(value){response=normalizeExerciseResponse(e,value);onChange(response);check.disabled=!readyToSubmit(e,response)}
  function diacriticKeyboard(getInput){
   const keyboard=el('div','','ps-diacritic-keyboard');keyboard.setAttribute('aria-label','Pāli characters');
@@ -89,7 +89,7 @@ export function createExtendedExercise({exercise:e,active,record,progress,seed=0
   if(production)controls.append(el('p','Your assembled sentence','ps-lesson-meta'),preview,el('p','Use the grammatical pattern shown for this exercise. Other Pāli word orders may be valid.','ps-lesson-meta'));
   controls.append(el('p','Select a field before using the Pāli keyboard. Every form must be correct in the same attempt.','ps-lesson-meta'),diacriticKeyboard(()=>target));
  }else if(e.kind==='type'||selfReviewedExercise(e)){
-  const id='extended-answer',label=el('label',e.kind==='compare'?'Your English translation':e.kind==='compose'?'Your Pāli sentence':e.language==='pi'?'Your Pāli answer':'Your English gloss');label.htmlFor=id;
+  const id='extended-answer',label=el('label',e.kind==='analysis'?'Your grammatical analysis':e.kind==='compare'?'Your English translation':e.kind==='compose'?'Your Pāli sentence':e.language==='pi'?'Your Pāli answer':'Your English gloss');label.htmlFor=id;
   const input=el(selfReviewedExercise(e)?'textarea':'input');input.id=id;input.name='extended-answer';input.value=response;input.maxLength=2000;input.autocomplete='off';input.spellcheck=e.language!=='pi';if(selfReviewedExercise(e))input.rows=e.kind==='compose'?5:e.refs?.length>1?9:4;
   if(e.kind==='type')input.type='text';
   input.addEventListener('input',()=>change(input.value));
@@ -123,7 +123,7 @@ export function createExtendedExercise({exercise:e,active,record,progress,seed=0
  form.append(controls,check);
  form.onsubmit=event=>{event.preventDefault();if(readyToSubmit(e,response))onSubmit()};
  section.append(form);
- const help=el('details','','ps-extended-help');help.append(el('summary',e.kind==='compare'?'Show study rendering':e.kind==='compose'?'Show source model':'Show answer and explanation'),el('p','Opening this counts as using help for this attempt.','ps-lesson-meta'),solutionBlock(e));
+ const help=el('details','','ps-extended-help');help.append(el('summary',e.kind==='analysis'?'Show study analysis':e.kind==='compare'?'Show study rendering':e.kind==='compose'?'Show source model':'Show answer and explanation'),el('p','Opening this counts as using help for this attempt.','ps-lesson-meta'),solutionBlock(e));
  const assist=()=>{if(help.open)onAssist()};
  help.querySelector('summary').addEventListener('click',()=>{if(!help.open)onAssist()});help.addEventListener('toggle',assist);
  section.append(help);return section;
