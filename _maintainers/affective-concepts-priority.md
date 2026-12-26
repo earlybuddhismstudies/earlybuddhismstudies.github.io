@@ -12,3 +12,10 @@ Approved by Daniel, 26 December 2026. Preserve the existing concept inventory an
 8. Revisit From Ethical Purification to Jhāna and The Early Buddhist Path; include the research finding IDs, evidence, qualifications and status.
 
 Passaddhi, Pāmojja and Avippaṭisāra were not independently indexed as Concept Study landing pages on the reviewed main revision. Use the existing page factory with the required definition catalogue, source register and unique approved illustration when each is ready. Do not create unreviewed placeholders. The current report makes no automatic publication or completeness promises.
+
+
+## Checkpoint: 26 December 2026 — Passaddhi and next two terms
+
+Passaddhi: prepared a partial page-factory draft with 9 definition/functional families and 24 individually sourced formulation records. Three-witness comparison added to Bojjhaṅga, JH-12 and ethical purification; Tibetan readings bounded, Sanskrit SF 216 direct compound versus SF 107 supplied words. Draft not published: unique art, desktop/mobile inspection, remaining corpus validation and direct Gāndhārī search profile unresolved.
+
+Pāmojja and Avippaṭisāra: first source reviews recorded with exact references and contrary evidence. See [the checkpoint and candidate queues](affective-concepts/next-source-reviews.md). Next continue validation of Passaddhi and then the two subsequent concepts; do not mark any of the three complete.
