@@ -1,4 +1,4 @@
-import {exercisesFor} from './lesson-exercise-bank.js?v=1';
+import {exercisesFor} from './lesson-exercise-bank.js?v=2';
 // Additional exercises use their own record. They never alter old chapter answers,
 // historic completion, or the independent vocabulary/grammar skill record.
 export const EXTENDED_VERSION=1;
@@ -10,6 +10,7 @@ const text=v=>typeof v==='string'&&v.length<=2000?v:'';
 export const normalizeTyped=(v,language='pi')=>String(v??'').normalize('NFC').toLowerCase().replace(/ṃ/g,'ṁ').replace(/[‘’“”]/g,"'").replace(/^\s*['"\p{P}]+|['"\p{P}]+\s*$/gu,'').replace(/\s+/gu,' ').trim();
 const checkedIndices=(v,n)=>Array.isArray(v)&&v.length<=n&&v.every(x=>Number.isInteger(x)&&x>=0&&x<n)&&new Set(v).size===v.length?v.slice():[];
 export function normalizeExerciseResponse(exercise,value){
+ if(exercise.kind==='cloze')return exercise.blanks.map((_,i)=>text(Array.isArray(value)?value[i]:null));
  if(exercise.kind==='order')return checkedIndices(value,exercise.parts.length);
  if(exercise.kind==='match'){
   const n=exercise.pairs.length;return Array.from({length:n},(_,i)=>Array.isArray(value)&&Number.isInteger(value?.[i])&&value[i]>=0&&value[i]<n?value[i]:null);
@@ -18,6 +19,7 @@ export function normalizeExerciseResponse(exercise,value){
 }
 export function readyToSubmit(exercise,response){
  const r=normalizeExerciseResponse(exercise,response);
+ if(exercise.kind==='cloze')return r.every(x=>!!x.trim());
  if(exercise.kind==='order')return r.length===exercise.parts.length;
  if(exercise.kind==='match')return r.every(x=>x!==null)&&new Set(r).size===exercise.pairs.length;
  return !!r.trim();
@@ -25,6 +27,7 @@ export function readyToSubmit(exercise,response){
 export function gradeExercise(exercise,response){
  const r=normalizeExerciseResponse(exercise,response);
  if(!readyToSubmit(exercise,r)||exercise.kind==='compare')return null;
+ if(exercise.kind==='cloze')return r.every((x,i)=>normalizeTyped(x)===normalizeTyped(exercise.blanks[i].answer));
  if(exercise.kind==='order')return r.every((x,i)=>exercise.parts[x]===exercise.parts[i]);
  if(exercise.kind==='match')return r.every((x,i)=>x===i);
  return exercise.answers.some(a=>normalizeTyped(a,exercise.language)===normalizeTyped(r,exercise.language));

@@ -1,15 +1,17 @@
-import {normalizeExerciseResponse,readyToSubmit,exerciseOrder} from './lesson-extended.js?v=1';
-import {exerciseSourceUrl} from './lesson-exercise-bank.js?v=1';
+import {normalizeExerciseResponse,readyToSubmit,exerciseOrder,normalizeTyped} from './lesson-extended.js?v=2';
+import {exerciseSourceUrl} from './lesson-exercise-bank.js?v=2';
 const el=(tag,text='',cls='')=>{const n=document.createElement(tag);n.className=cls;n.textContent=text;return n};
 const button=(text,action,cls='')=>{const b=el('button',text,cls);b.type='button';b.onclick=action;return b};
 const sourceLabel=ref=>ref.replace('mn','MN ').replace('an','AN ').replace(':',' · ');
 function answerValue(e,r){
+ if(e.kind==='cloze')return r.map((v,i)=>(i+1)+'. '+v).join('\n');
  if(e.kind==='order')return r.map(i=>e.parts[i]).join(' ');
  if(e.kind==='match')return r.map((i,j)=>e.pairs[j][0]+' — '+(i===null?'—':e.pairs[i][1])).join('\n');
  return r;
 }
 function solution(e){
  if(e.kind==='compare')return e.model;
+ if(e.kind==='cloze')return e.blanks.map((b,i)=>(i+1)+'. '+b.answer+' — '+b.cue).join('\n');
  if(e.kind==='order')return e.parts.join(' ');
  if(e.kind==='match')return e.pairs.map(row=>row.join(' — ')).join('\n');
  return e.answers.join(' / ');
@@ -39,6 +41,12 @@ export function createExtendedExercise({exercise:e,active,record,progress,seed=0
   const self=e.kind==='compare',pass=record.correct===true&&!record.assisted;
   feedback.append(el('h3',self?'Self-review':pass?'Correct — without help':record.assisted?'Studied with help':'Not quite yet',pass?'ps-extended-pass':'ps-extended-review'));
   const yours=el('p',answerValue(e,record.response),'ps-extended-answer');feedback.append(el('h4','Your answer'),yours);
+  if(e.kind==='cloze'){
+   const list=el('ul','','ps-cloze-feedback');for(const [i,b] of e.blanks.entries()){
+    const correct=normalizeTyped(record.response[i])===normalizeTyped(b.answer);
+    list.append(el('li',(i+1)+'. '+(correct?'Correct':'Review')+' — '+b.cue,correct?'ps-extended-pass':'ps-extended-review'));
+   }feedback.append(list);
+  }
   feedback.append(solutionBlock(e),el('p',self?'Compare your meaning with the points above. Your translation is recorded as reviewed, not marked right or wrong.':pass?'This exercise is now passed.':'This exercise will return in a later round until you answer correctly without help.','ps-lesson-meta'));
   section.append(feedback,button(self?'Reviewed — continue':progress.remaining.length?'Continue practice':'See practice results',onContinue,'primary'));
   return section;
@@ -47,19 +55,33 @@ export function createExtendedExercise({exercise:e,active,record,progress,seed=0
  const form=el('form','','ps-extended-form'),controls=el('div','','ps-extended-controls');
  const check=button(e.kind==='compare'?'Compare my translation':'Check answer',()=>{},'primary');check.type='submit';check.disabled=!readyToSubmit(e,response);check.onclick=null;
  function change(value){response=normalizeExerciseResponse(e,value);onChange(response);check.disabled=!readyToSubmit(e,response)}
- if(e.kind==='type'||e.kind==='compare'){
+ function diacriticKeyboard(getInput){
+  const keyboard=el('div','','ps-diacritic-keyboard');keyboard.setAttribute('aria-label','Pāli characters');
+  for(const c of ['ā','ī','ū','ṅ','ñ','ṭ','ḍ','ṇ','ḷ','ṁ']){
+   const b=button(c,()=>{const input=getInput();if(!input)return;const a=input.selectionStart??input.value.length,z=input.selectionEnd??a;const value=input.value.slice(0,a)+c+input.value.slice(z);if(value.length>input.maxLength)return;input.value=value;input.dispatchEvent(new Event('input',{bubbles:true}));input.focus();input.setSelectionRange(a+c.length,a+c.length)});
+   b.setAttribute('aria-label','Insert '+c);keyboard.append(b);
+  }return keyboard;
+ }
+ if(e.kind==='cloze'){
+  const group=el('fieldset','','ps-cloze-fields');group.append(el('legend','Complete every numbered blank.'));
+  let target=null;
+  for(const [i,blank] of e.blanks.entries()){
+   const row=el('div','','ps-cloze-row'),id='extended-blank-'+i,label=el('label',(i+1)+'. '+blank.cue);label.htmlFor=id;
+   const input=el('input');input.id=id;input.name=id;input.type='text';input.value=response[i];input.maxLength=2000;input.autocomplete='off';input.spellcheck=false;input.lang='pi';
+   if(target===null)target=input;
+   input.addEventListener('focus',()=>{target=input});
+   input.addEventListener('input',()=>{const next=[...response];next[i]=input.value;change(next)});
+   row.append(label,input);group.append(row);
+  }
+  controls.append(group,el('p','Select a blank before using the Pāli keyboard. Every form must be correct in the same attempt.','ps-lesson-meta'),diacriticKeyboard(()=>target));
+ }else if(e.kind==='type'||e.kind==='compare'){
   const id='extended-answer',label=el('label',e.kind==='compare'?'Your English translation':e.language==='pi'?'Your Pāli answer':'Your English gloss');label.htmlFor=id;
   const input=el(e.kind==='compare'?'textarea':'input');input.id=id;input.name='extended-answer';input.value=response;input.maxLength=2000;input.autocomplete='off';input.spellcheck=e.language!=='pi';if(e.kind==='compare')input.rows=4;
   if(e.kind==='type')input.type='text';
   input.addEventListener('input',()=>change(input.value));
   controls.append(label,input);
   if(e.language==='pi'){
-   const keyboard=el('div','','ps-diacritic-keyboard');keyboard.setAttribute('aria-label','Pāli characters');
-   for(const c of ['ā','ī','ū','ṅ','ñ','ṭ','ḍ','ṇ','ḷ','ṁ']){
-    const b=button(c,()=>{const a=input.selectionStart??input.value.length,z=input.selectionEnd??a;const value=input.value.slice(0,a)+c+input.value.slice(z);if(value.length>input.maxLength)return;input.value=value;change(value);input.focus();input.setSelectionRange(a+c.length,a+c.length)});
-    b.setAttribute('aria-label','Insert '+c);keyboard.append(b);
-   }
-   controls.append(keyboard,el('p','Long vowels and other diacritics matter. Both ṁ and ṃ are accepted.','ps-lesson-meta'));
+   controls.append(diacriticKeyboard(()=>input),el('p','Long vowels and other diacritics matter. Both ṁ and ṃ are accepted.','ps-lesson-meta'));
   }
   if(e.kind==='compare')controls.append(el('p','No exact wording is required. Compare your reading with the model rather than guessing a single answer.','ps-lesson-meta'));
  }else if(e.kind==='order'){

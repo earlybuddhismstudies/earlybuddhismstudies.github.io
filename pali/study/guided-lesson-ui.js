@@ -1,12 +1,13 @@
 import {createAnswerExercise} from './course-exercise.js?v=lesson-1';
-import {lessonQuestion,selectLessonAnswer,revealLessonHelp,submitLessonAnswer,continueLessonSession,lessonSessionSummary} from './lesson-session.js?v=coursebook-2';
+import {lessonQuestion,selectLessonAnswer,revealLessonHelp,submitLessonAnswer,continueLessonSession,lessonSessionSummary} from './lesson-session.js?v=coursebook-3';
 import {courseStages,stageForLesson} from './course-outline.js?v=language-only-1';
 import {createStepDepth} from './lesson-material.js?v=coursebook-1';
 
 import {foundationChapters} from './lesson-chapter-foundations.js?v=1';
-import {exercisesFor,exerciseSourceUrl} from './lesson-exercise-bank.js?v=1';
-import {extendedProgress,nextExtended,selectExtended,assistExtended,submitExtended,advanceExtended,pauseExtended} from './lesson-extended.js?v=1';
-import {createExtendedExercise} from './lesson-extended-ui.js?v=1';
+import {advancedChapters} from './lesson-chapter-advanced.js?v=1';
+import {exercisesFor,exerciseSourceUrl} from './lesson-exercise-bank.js?v=2';
+import {extendedProgress,nextExtended,selectExtended,assistExtended,submitExtended,advanceExtended,pauseExtended} from './lesson-extended.js?v=2';
+import {createExtendedExercise} from './lesson-extended-ui.js?v=2';
 import {chapterText} from './lesson-chapter-text.js?v=1';
 import {chapterPracticeProgress,nextChapterReview,selectChapterReview,assistChapterReview,submitChapterReview} from './lesson-mastery.js?v=1';
 
@@ -55,8 +56,8 @@ function previousSessions(lesson,history){
  }
  return record;
 }
-function foundationSupplement(lesson){
- const data=foundationChapters[lesson.id];if(!data)return null;
+function chapterSupplement(lesson){
+ const data=foundationChapters[lesson.id]||advancedChapters[lesson.id];if(!data)return null;
  const section=el('section','','ps-chapter-section ps-foundation-study');
  section.append(el('h3',data.title));
  for(const paragraph of data.paragraphs)section.append(el('p',paragraph));
@@ -84,7 +85,7 @@ function chapter(lesson,focus=false){
   }
   example.append(source(lesson,true));article.append(example);
  }
- const supplement=foundationSupplement(lesson);if(supplement)article.append(supplement);
+ const supplement=chapterSupplement(lesson);if(supplement)article.append(supplement);
  for(const step of lesson.steps){
   const part=el('section','','ps-chapter-section');part.append(el('h3',step.title));
   for(const text of step.teaching)part.append(el('p',text));
@@ -135,7 +136,7 @@ export function createCourseOverview({progress,lesson,onChoose,onContinue,onSkip
  const completed=progress.filter(row=>row.completed).length,skipped=progress.filter(row=>row.skipped).length,row=progress.find(row=>row.lesson.id===lesson?.id);
  const continuing=row?.session&&(row.session.phase!=='complete'||hasActive(row.session)),allComplete=completed===progress.length;
  const varied=progress.map(row=>extendedProgress(row.lesson,row.session));const totalVaried=varied.reduce((n,p)=>n+p.assessed,0),passedVaried=varied.reduce((n,p)=>n+p.correct,0),totalTranslations=varied.reduce((n,p)=>n+p.comparisons,0),reviewedTranslations=varied.reduce((n,p)=>n+p.reviewed,0);
- section.append(el('p','From words and forms to closer reading','ps-course-label'),el('h2','Learn Pāli step by step'),el('p','Read a complete lesson on sounds, vocabulary or grammar, then practise interactively using early Buddhist texts. Then apply the material in writing, text reconstruction, grammar matching and translation. Repeat exercises that need more work or move on when you choose.','ps-lesson-goal'));
+ section.append(el('p','From words and forms to closer reading','ps-course-label'),el('h2','Learn Pāli step by step'),el('p','Read a complete lesson on sounds, vocabulary or grammar, then practise interactively using early Buddhist texts. Then apply the material in writing, text reconstruction, grammar matching and translation. At the ends of major sections, use several skills together in longer authentic passages. Repeat exercises that need more work or move on when you choose.','ps-lesson-goal'));
  const summary=el('div','','ps-lesson-progress');
  const bar=el('progress');bar.max=progress.length;bar.value=completed;bar.setAttribute('aria-label',completed+' of '+progress.length+' first practice rounds completed');
  summary.append(el('p',completed+' of '+progress.length+' first practice rounds completed'+(skipped?' · '+skipped+' skipped':''),'ps-lesson-saved'),bar);section.append(summary);

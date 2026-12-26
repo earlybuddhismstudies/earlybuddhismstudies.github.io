@@ -669,3 +669,11 @@ body[data-view=course] #workspace .ps-extended-solution{border-left:2px solid #c
  body[data-view=course] #workspace .ps-match-row{grid-template-columns:minmax(0,1fr);gap:.4rem}
  body[data-view=course] #workspace .ps-extended-form>button{width:100%;justify-self:stretch}
 }
+
+/* Cumulative, contextual completion. One keyboard follows the focused blank. */
+.ps-cloze-fields{min-width:0;border:0;margin:0;padding:0;display:grid;gap:.85rem}
+.ps-cloze-fields legend{font-weight:600;margin-bottom:.6rem;padding:0}
+.ps-cloze-row{display:grid;gap:.35rem;min-width:0}
+.ps-cloze-row input{width:100%;min-width:0;box-sizing:border-box}
+.ps-cloze-feedback{padding-inline-start:1.35rem}
+.ps-cloze-feedback li{margin-block:.3rem}

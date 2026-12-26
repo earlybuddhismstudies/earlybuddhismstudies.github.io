@@ -2,6 +2,8 @@ import assert from 'node:assert/strict';
 import {test} from 'node:test';
 import {guidedLessons} from '../pali/study/guided-lessons.js';
 import {foundationChapters} from '../pali/study/lesson-chapter-foundations.js';
+import {advancedChapters} from '../pali/study/lesson-chapter-advanced.js';
+import {cumulativeExercises} from '../pali/study/lesson-exercise-cumulative.js';
 import {exerciseBank,exercisesFor,exerciseSourceUrl} from '../pali/study/lesson-exercise-bank.js';
 import {normalizeTyped,normalizeExerciseResponse,readyToSubmit,gradeExercise,normalizeExtended,extendedProgress,nextExtended,selectExtended,assistExtended,submitExtended,advanceExtended,pauseExtended,exerciseOrder} from '../pali/study/lesson-extended.js';
 import {startLessonSession,lessonQuestion,submitLessonAnswer,continueLessonSession,normalizeLessonSession} from '../pali/study/lesson-session.js';
@@ -11,9 +13,14 @@ import {notes} from '../pali/study/reading-notes.js';
 const lesson=id=>guidedLessons.find(l=>l.id===id);
 const complete=l=>l.steps.reduce((s,q)=>continueLessonSession(l,submitLessonAnswer(l,lessonQuestion(s),q.answer,20),30),startLessonSession(l,10));
 const reload=(l,s)=>normalizeLessonSession(l,JSON.parse(JSON.stringify(s)));
-const response=e=>e.kind==='type'?e.answers[0]:e.kind==='compare'?'My independently written attempt':Array.from({length:e.kind==='order'?e.parts.length:e.pairs.length},(_,i)=>i);
+const response=e=>e.kind==='cloze'?e.blanks.map(b=>b.answer):e.kind==='type'?e.answers[0]:e.kind==='compare'?'My independently written attempt':Array.from({length:e.kind==='order'?e.parts.length:e.pairs.length},(_,i)=>i);
 const normalizeQuote=s=>s.normalize('NFC').toLowerCase().replace(/[^\p{L}\p{M}]+/gu,' ').trim();
+// The selected reader does not yet include every verse line. This exact
+// primary-text line was checked against Bilara MS AN 5.57 published blob
+// 3168502b2f9d1f0ce7a6d6249b4396f4bce51191 (not generated lesson data).
+const additionalAttestations={'an5.57:15.2':'Nekkhammaṁ daṭṭhu khemato;'};
 function findSource(ref){
+ if(Object.hasOwn(additionalAttestations,ref))return additionalAttestations[ref];
  const exact=notes[ref.replace('–','-')];if(exact?.pi)return exact.pi;
  const [id,part]=ref.split(':'),[startRef,endRef=startRef]=part.split('–'),[chapter,start]=startRef.split('.'),end=endRef.split('.').at(-1);
  // A reviewed reader entry can join adjacent canonical segments.
@@ -42,11 +49,13 @@ test('all 27 units have stable varied exercises with source references and valid
    if(e.kind==='match'){assert.equal(new Set(e.pairs.map(row=>row[1])).size,e.pairs.length,e.id)}
   }
  }
- assert.equal(ids.size,102);assert.deepEqual([...kinds].sort(),['compare','match','order','type']);
+ assert.equal(ids.size,127);assert.deepEqual([...kinds].sort(),['cloze','compare','match','order','type']);
 });
-test('fourteen foundational supplements use cited attested examples, checked against reviewed source notes',()=>{
- assert.equal(Object.keys(foundationChapters).length,14);
- for(const [id,c] of Object.entries(foundationChapters)){
+test('all twenty-seven supplements use cited attested examples, checked against reviewed source notes',()=>{
+ assert.equal(Object.keys(foundationChapters).length,14);assert.equal(Object.keys(advancedChapters).length,13);
+ const chapters={...foundationChapters,...advancedChapters};
+ assert.deepEqual(Object.keys(chapters).sort(),guidedLessons.map(l=>l.id).sort());
+ for(const [id,c] of Object.entries(chapters)){
   assert.ok(lesson(id));assert.ok(c.paragraphs.join(' ').split(/\s+/).length>130,id);
   for(const row of c.table[3])assert.ok(normalizeQuote(findSource(row[3])).includes(normalizeQuote(row[0])),id+' '+row[0]+' '+row[3]);
  }
@@ -117,4 +126,44 @@ test('resuming a paused active exercise does not invalidate historic completion;
  const forged=normalizeExtended(l,{version:1,results:{[exercisesFor(l)[0].id]:{response:'wrong',correct:true,attempts:1,assisted:false}},active:{id:'unknown',phase:'question'}});
  assert.equal(Object.values(forged.results)[0].correct,false);assert.equal(forged.active,null);
  assert.equal(normalizeExtended(l,{version:100}),null);
+});
+
+test('cumulative checkpoints combine skills, include long passages and retain stable IDs',()=>{
+ const groups=['pali-quotation','an557-deeds','pali-passive','pali-reading-checkpoint'];
+ for(const id of groups){
+  const es=cumulativeExercises[id].filter(e=>e.label.startsWith('Cumulative review'));
+  assert.ok(es.length>=3,id);
+  assert.ok(es.some(e=>e.kind==='cloze'&&e.blanks.length>=4),id);
+  assert.ok(es.some(e=>e.kind==='compare'&&e.quote.split(/\s+/).length>=20),id);
+ }
+ assert.equal(Object.values(cumulativeExercises).flat().length,25);
+ for(const e of Object.values(cumulativeExercises).flat().filter(e=>e.kind==='cloze')){
+  let reconstructed=e.stimulus;
+  for(const [i,b] of e.blanks.entries())reconstructed=reconstructed.replace('['+(i+1)+']',b.answer);
+  assert.equal(reconstructed,e.quote,e.id);
+  assert.equal(gradeExercise(e,response(e)),true);
+  assert.equal(readyToSubmit(e,[]),false);
+  assert.equal(readyToSubmit(e,response(e).slice(1)),false);
+  const wrong=response(e);wrong[1]='wrong';
+  assert.equal(gradeExercise(e,wrong),false);
+ }
+});
+test('multi-blank practice saves partial work, retries inaccurate responses and does not erase existing results',()=>{
+ const l=lesson('pali-quotation'),base=complete(l);
+ const e=exercisesFor(l).find(e=>e.kind==='cloze');
+ const es=exercisesFor(l),prior=es.filter(x=>x.id!==e.id);
+ const results=Object.fromEntries(prior.map(x=>[x.id,{response:response(x),correct:x.kind==='compare'?null:true,assisted:false,attempts:1,...(x.kind==='compare'?{reviewed:true}:{})}]));
+ let s=reload(l,{...base,extended:{version:1,results,active:{id:e.id,phase:'question',response:[],assisted:false}}});
+ s=selectExtended(l,s,[e.blanks[0].answer]);s=reload(l,s);
+ assert.equal(s.extended.active.response[0],e.blanks[0].answer);
+ assert.equal(s.extended.active.response[1],'');
+ assert.equal(submitExtended(l,s),s);
+ let wrong=response(e);wrong[2]='wrong';
+ s=submitExtended(l,selectExtended(l,s,wrong));assert.equal(s.extended.results[e.id].correct,false);
+ s=advanceExtended(l,reload(l,s));assert.equal(s.extended.active.id,e.id);
+ s=submitExtended(l,selectExtended(l,s,response(e)));s=advanceExtended(l,reload(l,s));
+ assert.equal(extendedProgress(l,s).remaining.length,0);
+ assert.equal(s.extended.results[e.id].attempts,2);
+ for(const x of prior)assert.equal(s.extended.results[x.id].attempts,1);
+ assert.deepEqual(s.answers,base.answers);
 });
