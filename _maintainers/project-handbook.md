@@ -1,6 +1,6 @@
 # EBS maintainer handbook
 
-This reference was separated from the visitor-facing Project Guide on 25 December 2026, following Daniel’s clarification of that page’s purpose. It preserves the former guide’s editorial standards, implementation procedures and dated research records from commit `38f74fc88dd910642152b9081936cfdbf20a680d`.
+This reference was separated from the visitor-facing Project Guide on 25 December 2026, following the founder’s clarification of that page’s purpose. It preserves the former guide’s editorial standards, implementation procedures and dated research records from commit `38f74fc88dd910642152b9081936cfdbf20a680d`.
 
 ## How to use this reference
 
