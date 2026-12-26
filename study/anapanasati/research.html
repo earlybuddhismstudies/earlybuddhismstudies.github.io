@@ -345,4 +345,25 @@
 <p><a href="/study/piti/index.html#timing">Pīti · Feeling joy and developing joy</a> Breathing while experiencing joy and developing joy as an awakening factor answer different questions. The second account names energy as a condition and follows the calming of both body and mind.</p>
 <p><a href="/study/sankhara/index.html">Saṅkhāra</a> · <a href="/study/satipatthana/index.html">Satipaṭṭhāna</a> · <a href="/study/samadhi/index.html">Samādhi</a> · <a href="/study/jhana/index.html">Jhāna</a> · <a href="/study/viraga/index.html">Virāga</a> · <a href="/texts/mn44.html">MN 44 study</a></p>
 </section>
-</article><section class="ts-section"><h2>Original sources and registers</h2><p>Continue to the <a href="sources.html">complete research documentation</a> or return to the <a href="article.html">main article</a>.</p></section><footer class="article-end"><p>Early Buddhism Studies · Concept Studies · Source-based research in development, not independently specialist-reviewed. <a href="/project-guide.html#ai">About the research process</a>.</p><a href="article.html">Main article</a> · <a href="#top">Back to top</a> · <a href="/concepts.html">Concept Studies</a></footer></div></main></div><script src="/assets/site-breadcrumb.js?v=1.0.1-8f23eba14a45029a"></script><script defer src="/assets/site-navigation.js?v=1.0.1-8f23eba14a45029a"></script><script type="module" src="/assets/concept-article-layout.js?v=1.0.1-8f23eba14a45029a"></script><script defer src="/assets/anapanasati-editorial.js?v=3"></script></body></html>
+</article><section class="ts-section"><h2>Original sources and registers</h2><p>Continue to the <a href="sources.html">complete research documentation</a> or return to the <a href="article.html">main article</a>.</p></section><footer class="article-end"><p>Early Buddhism Studies · Concept Studies · Source-based research in development, not independently specialist-reviewed. <a href="/project-guide.html#ai">About the research process</a>.</p><a href="article.html">Main article</a> · <a href="#top">Back to top</a> · <a href="/concepts.html">Concept Studies</a></footer></div></main></div><script src="/assets/site-breadcrumb.js?v=1.0.1-8f23eba14a45029a"></script><script defer src="/assets/site-navigation.js?v=1.0.1-8f23eba14a45029a"></script><script type="module" src="/assets/concept-article-layout.js?v=1.0.1-8f23eba14a45029a"></script><script defer src="/assets/anapanasati-editorial.js?v=3"></script><script type="module">
+const initialHash=location.hash;
+if(initialHash){
+  const align=async()=>{
+    if(location.hash!==initialHash)return;
+    let target;try{target=document.getElementById(decodeURIComponent(initialHash.slice(1)))}catch{return}
+    if(!target)return;
+    for(let node=target;node;node=node.parentElement)if(node.tagName==="DETAILS")node.open=true;
+    await document.fonts?.ready;
+    await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
+    if(location.hash===initialHash)target.scrollIntoView({block:"start",behavior:"instant"});
+  };
+  if(document.documentElement.dataset.ebsLayoutReady==="1")align();
+  else{
+    const observer=new MutationObserver(()=>{
+      if(document.documentElement.dataset.ebsLayoutReady==="1"){observer.disconnect();align()}
+    });
+    observer.observe(document.documentElement,{attributes:true,attributeFilter:["data-ebs-layout-ready"]});
+    window.addEventListener("load",align,{once:true});
+  }
+}
+</script></body></html>

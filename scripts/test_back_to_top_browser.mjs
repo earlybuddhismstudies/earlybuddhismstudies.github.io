@@ -1,6 +1,7 @@
 /* Real-time Chromium smoke test using only Node's built-in CDP transport.
    Runs against the local CI copy of the site; no accounts or external services required. */
-import { spawn } from 'node:child_process';
+import { spawn, execFileSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
 import { mkdtemp, readFile, rm, mkdir, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -444,7 +445,8 @@ try{
   }
   // The reader is a prebuilt magazine page; keep the archive-specific checks above,
   // and verify the actual public entry and article illustration independently.
-  if (conceptPages.includes('/study/anapanasati/index.html') || (!illustrationsOnly && !conceptsOnly)) {
+  if (conceptPages.includes('/study/anapanasati/index.html') || extraPages.some(path=>path.startsWith('/study/anapanasati/')) || (!illustrationsOnly && !conceptsOnly)) {
+    execFileSync(process.execPath,[fileURLToPath(new URL('./split-anapanasati-research.mjs',import.meta.url)),'--check'],{stdio:'inherit'});
     for (const width of [1440,390]) {
       try {
         await call('Emulation.setDeviceMetricsOverride', {width,height:900,deviceScaleFactor:1,mobile:width<600});
@@ -453,6 +455,8 @@ try{
         const opening=await evaluate(conceptArtAuditExpression({expectedSource:'/assets/lotus/anapanasati/training.webp'}));
         assert.deepEqual(opening.errors,[], 'long-form opening '+width+'px');
         assert.ok(await evaluate(`!!document.querySelector('#explore-research a[href^="sources.html"]') && !!document.querySelector('.evidence-rail a[href^="research.html"]') && !document.getElementById("original-study")`), 'main article links out to the research without embedding the archive');
+        await call('Page.navigate',{url:base+'/study/anapanasati/sources.html#definition-catalogue'});
+        await waitFor(()=>evaluate(`(()=>{const target=document.getElementById('definition-catalogue');if(!target||document.documentElement.dataset.ebsLayoutReady!=='1'||document.fonts.status!=='loaded')return false;const top=target.getBoundingClientRect().top;return target.closest('details').open&&top>=-5&&top<innerHeight*0.7})()`),'long-form source deep link settled');
       } catch(error) {failures++;console.error('Long-form reading article FAIL: '+error.message);await captureCurrent('failure-anapanasati-reader-'+width+'.png');}
     }
   }
