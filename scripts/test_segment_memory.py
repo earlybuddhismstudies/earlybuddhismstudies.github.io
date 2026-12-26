@@ -65,3 +65,23 @@ class SegmentTests(unittest.TestCase):
             m.build(root,core,root/'out','a','p')
             s=m.read(root/'out/summary.json')
             self.assertEqual((s['addresses'],s['linked_evidence']),(2,1))
+
+    def test_scoped_lookup(self):
+        from read_segments import select
+        rev,pin='b'*40,'a'*40
+        cards={r:m.segment(r,t,pin,[],['shared'],[],[]) for r,t in
+               [('mn1:1','first'),('mn1:2','second'),('mn1:3',None)]}
+        data={'summary.json':dict(revision=rev,bilara=pin,addresses=3),
+              'segments.json':cards,'memory-links.json':{'shared':{},'other':{}}}
+        get=data.__getitem__
+        r=select(get,rev,pin,['mn1:1','mn1:2','mn1:1','mn1:4'],True)
+        self.assertEqual(list(r['segments']),['mn1:1','mn1:2'])
+        self.assertEqual(r['missing'],['mn1:4'])
+        self.assertEqual(list(r['memory']),['shared'])
+        self.assertEqual(select(get,rev,pin,['mn1:3'])['unresolved'],['mn1:3'])
+        for a,b,c in [(pin,pin,'mn1:1'),(rev,rev,'mn1:1'),(rev,pin,'mn1:*')]:
+            with self.assertRaises(ValueError):
+                select(get,a,b,[c])
+        cards['mn1:1']['original']='changed'
+        with self.assertRaises(ValueError):
+            select(get,rev,pin,['mn1:1'])

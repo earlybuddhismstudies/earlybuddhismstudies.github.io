@@ -152,6 +152,7 @@ def build(root, core, out, rev, pin):
     save(out/'memory-links.json',{k:cards[k] for k in sorted({k for r in library.values()
                                  for k in r['memory'] if k in cards})})
     save(out/'summary.json',summary)
+    (out/'read_segments.py').write_bytes(Path(__file__).with_name('read_segments.py').read_bytes())
     save(out/'pending-supplements.json',notes['supplements'])
     save(memory/'reuse/segment-summary.json',dict(summary,hashes=hashes))
     (out/'drafts').mkdir(exist_ok=True)

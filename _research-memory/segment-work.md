@@ -34,3 +34,19 @@ procedures, updating notes with the substantive source edit.
 The supplements list records additions to previously tracked arguments.
 The original assessment and recorded evidence were retained. No validation of
 a supplemental interpretation follows from a passing structural check.
+
+## Narrow lookups after reservation
+
+Use the trusted reader from the matching audit revision. Pass the verified
+audit and Bilara commits independently. Read only the addresses selected
+from the current work packet. For example, with the relevant references selected
+
+```sh
+python3 scripts/read_segments.py segment-memory.zip "$AUDIT_SHA" "$BILARA_PIN" an10.72:6.3 an6.63:24.1
+```
+
+An extracted artifact folder also works. Add --links when the associated
+memory is needed. Each record appears once. Exit 1 returns a partial selection
+with gaps listed explicitly. Exit 2 means the input failed validation.
+Check recheck flags and open the full sources independently. Missing addresses
+do not demonstrate absence. The report cannot authorize a task or a conclusion.
