@@ -45,3 +45,40 @@ class TestWitnesses(unittest.TestCase):
         self.ctx.pop('selection')
         self.ctx['context_prepared']=False
         self.assertFalse(self.result()['pairs'])
+
+    def test_batch_deduplicates_shared_division_without_losing_pairs(self):
+        from checkpoint_witnesses import reading_plan
+        result=self.result()
+        result['pairs'].append(dict(result['pairs'][0],witness='sa-2.231'))
+        plan=reading_plan(result)
+        self.assertEqual(plan,dict(divisions=1,files=1,batches=[['sa-2.230']]))
+        self.assertEqual(len(result['pairs']),3)
+        result['pairs'][-1]['location']=dict(result['pairs'][0]['location'],end='z')
+        with self.assertRaises(ValueError):
+            reading_plan(result)
+
+    def test_batch_boundaries_and_empty_selection(self):
+        from checkpoint_witnesses import reading_plan
+        self.assertEqual(reading_plan({'pairs':[]})['batches'],[])
+        rows=[dict(witness='sa'+str(i),location=dict(source='T:'+str(i),members=['sa'+str(i)]))
+              for i in range(33)]
+        plan=reading_plan(dict(pairs=rows))
+        self.assertEqual([len(batch) for batch in plan['batches']],[16,16,1])
+        self.assertEqual(plan['files'],1)
+        rows[0]['witness']='--batch'
+        with self.assertRaises(ValueError):
+            reading_plan(dict(pairs=rows))
+
+    def test_reuse_inventory_without_xml(self):
+        import json,tempfile
+        from pathlib import Path
+        from checkpoint_witnesses import from_inventory
+        with tempfile.TemporaryDirectory() as name:
+            folder=Path(name)
+            (folder/'manifest.json').write_text(json.dumps(self.ctx))
+            (folder/'index.json').write_text(json.dumps(self.index))
+            from_inventory(folder,folder/'index.json',self.pairs,self.sources,
+                           {'T':{'p1':11,'p2':12}},'r',folder/'report')
+            report=json.loads((folder/'report/witnesses.json').read_text())
+            self.assertEqual(report['reading_plan']['batches'],[['sa-2.230']])
+            self.assertEqual(report['pairs'][0]['location']['blocks'],[['p1',11],['p2',12]])

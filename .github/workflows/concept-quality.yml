@@ -500,19 +500,7 @@ jobs:
         run: |
           python3 scripts/test_cbeta_corpus.py
           python3 -m unittest discover -s scripts -p test_agama_definitions.py
-      - name: Search pinned Chinese Āgama XML in memory
-        run: |
-          git init -q /tmp/cbeta
-          git -C /tmp/cbeta remote add origin https://github.com/cbeta-org/xml-p5.git
-          git -C /tmp/cbeta fetch --depth 1 --filter=blob:none origin 7a838f655fbcc8232caccf9c155857e658452779
-          git -C /tmp/cbeta sparse-checkout set --no-cone /T/T01/T01n0001.xml /T/T01/T01n0026.xml /T/T02/T02n0099.xml /T/T02/T02n0100.xml /T/T02/T02n0101.xml /T/T02/T02n0125.xml
-          git -C /tmp/cbeta checkout -q --detach FETCH_HEAD
-          python3 scripts/agama_definitions.py /tmp/cbeta definition-summaries agama-definitions
-      - uses: actions/upload-artifact@v4
-        with:
-          name: agama-definitions
-          path: agama-definitions/
-          if-no-files-found: error
+          python3 -m unittest discover -s scripts -p test_checkpoint_witnesses.py
       - uses: actions/download-artifact@v4
         with:
           name: research-context-sanna
@@ -521,10 +509,19 @@ jobs:
         with:
           name: research-relations
           path: relations
-      - name: Locate witnesses for the saved register selection
+      - name: Search pinned Chinese Āgama XML and reuse the index for checkpoint witnesses
         run: |
-          python3 -m unittest discover -s scripts -p test_checkpoint_witnesses.py
-          python3 scripts/checkpoint_witnesses.py context-sanna relations/parallel-index.json agama-definitions /tmp/cbeta checkpoint-witnesses
+          git init -q /tmp/cbeta
+          git -C /tmp/cbeta remote add origin https://github.com/cbeta-org/xml-p5.git
+          git -C /tmp/cbeta fetch --depth 1 --filter=blob:none origin 7a838f655fbcc8232caccf9c155857e658452779
+          git -C /tmp/cbeta sparse-checkout set --no-cone /T/T01/T01n0001.xml /T/T01/T01n0026.xml /T/T02/T02n0099.xml /T/T02/T02n0100.xml /T/T02/T02n0101.xml /T/T02/T02n0125.xml
+          git -C /tmp/cbeta checkout -q --detach FETCH_HEAD
+          python3 scripts/agama_definitions.py /tmp/cbeta definition-summaries agama-definitions context-sanna relations/parallel-index.json checkpoint-witnesses
+      - uses: actions/upload-artifact@v4
+        with:
+          name: agama-definitions
+          path: agama-definitions/
+          if-no-files-found: error
       - uses: actions/upload-artifact@v4
         with:
           name: checkpoint-witnesses

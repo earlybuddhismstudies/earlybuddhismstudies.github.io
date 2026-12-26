@@ -202,7 +202,7 @@ def publish(dest,report,hits,info,context):
     (dest/'summary.md').write_text('\n'.join(md)+'\n')
 
 
-def main(repo,briefs,out):
+def main(repo,briefs,out,context_dir=None,relations=None,witness_out=None):
     base = read(briefs/'index.json')
     profiles = read(HERE/'agama-terms.json')
     if set(profiles)!=set(base['concepts']) or base['revision']!=os.environ['GITHUB_SHA']:
@@ -234,6 +234,10 @@ def main(repo,briefs,out):
     save(out/'index.json',dict(revision=base['revision'],cbeta=PIN,profiles=profiles,cues=CUES,ordered_topics=PROGRESSIVE.pattern,
                                 radius=RADIUS,studies=studies,totals=stats))
     (out/'start.md').write_text('\n'.join(md)+'\n')
+    if context_dir is not None:
+        from checkpoint_witnesses import from_inventory
+        from_inventory(context_dir,relations,read(out/'sanna/pairs.json'),
+                       info,lines,base['revision'],witness_out)
     print(len(studies),stats)
     if os.getenv('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:

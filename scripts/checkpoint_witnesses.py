@@ -86,6 +86,38 @@ def main(context, index, agama, xml, out):
 
     data = build(read(context/'manifest.json'),read(index),read(agama/'sanna/pairs.json'),
                  sources,os.environ['GITHUB_SHA'],line)
+    publish(data,out)
+
+
+def reading_plan(data):
+    """One representative UID per shared division. Keep all pair records above."""
+    groups = {}
+    for pair in data['pairs']:
+        loc = pair['location']
+        if not loc:
+            continue
+        uid = pair['witness']
+        if uid not in loc['members'] or not re.fullmatch(r'(?:[a-z]+|sa-[23]\.)[0-9]+(?:\.[0-9]+)*',uid):
+            raise ValueError('Invalid reading identifier')
+        sid = loc['source']
+        previous = groups.setdefault(sid,(uid,loc))
+        if previous[1] != loc:
+            raise ValueError('Conflicting witness locators')
+    ordered = sorted(groups, key=lambda sid:(sid.split(':')[0],sid))
+    ids = [groups[sid][0] for sid in ordered]
+    return dict(divisions=len(ids), files=len({sid.split(':')[0] for sid in ordered}),
+                batches=[ids[i:i+16] for i in range(0,len(ids),16)])
+
+
+def from_inventory(context,index,pairs,sources,lines,revision,out):
+    """Use only the checked same-run inventory, without reopening CBETA XML."""
+    data = build(read(context/'manifest.json'),read(index),pairs,sources,revision,
+                 lambda code,block: lines[code][block])
+    publish(data,out)
+
+
+def publish(data,out):
+    data['reading_plan'] = reading_plan(data)
     out.mkdir()
     (out/'witnesses.json').write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
     lines = ['# Saññā · checkpoint witnesses','',data['revision'],'',data['scope'],'',
@@ -94,6 +126,13 @@ def main(context, index, agama, xml, out):
              'cannot be attributed to an individual member automatically.','']
     if not data['prepared']:
         lines.append(data['reason'])
+    if data['reading_plan']['batches']:
+        lines += ['## Reading batches', '',
+                  'One ID per shared division. Confirm the scope of each member separately. '
+                  'Use only relevant IDs from the same audit with the pinned Āgama reader.', '']
+        for batch in data['reading_plan']['batches']:
+            lines.append('- ' + ', '.join(batch))
+        lines.append('')
     for base in data['bases']:
         lines += ['## '+base,'']
         matches = [p for p in data['pairs'] if p['base']==base]
