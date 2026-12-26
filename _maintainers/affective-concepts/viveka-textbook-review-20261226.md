@@ -56,6 +56,30 @@ The final local definition audit and concept-structure audit pass. Shared templa
 
 ## Responsive and publication verification
 
-The local browser wrapper lacks its underlying Chromium executable, so no local screenshot pass is claimed. Desktop/mobile verification is assigned to the existing GitHub browser job, with bounded reader screenshots and geometry checks added to its existing helper. The resulting screenshots require actual visual review before publication; an opening-illustration check alone is insufficient for this reader's tables and diagrams.
+The local browser wrapper lacks its underlying Chromium executable, so no local screenshot pass is claimed. The existing GitHub browser job supplied the review images and checks; no new workflow or scheduled AI job was added.
 
-The exact review run, visual findings and final publication outcome will be recorded after they occur. The canonical research work register is not relabelled or completed for this presentation task: no matching presentation item exists in its current queue. Remaining source work continues from the existing checkpoint.
+The initial PR review at `a2d3ebb` exposed two issues. Its desktop geometry assertion counted the shared diagram's intentional connector as overflowing content. Separately, actual mobile image inspection showed the bold diagram terms running directly into their explanations. The repair uses the existing block label/term classes and whitespace, and checks each flow step's actual child and text-line bounds while retaining step, figure and page geometry checks. No content-overflow gate was simply disabled.
+
+Repaired content revision: [e632480](https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/commit/e6324801298a763c5d59ca4141f82b27eae3c224), merged through [PR 7](https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/pull/7). Prepublication template run [52003191359](https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/52003191359), full quality run [52003187210](https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/52003187210) and feedback run [52003187203](https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/52003187203) succeeded. The PR template checkout was the synthetic merge `e7f3a8501b531fb20979601061e3552619edfccf`.
+
+The reader report passes at **390, 1440 and 1920 CSS pixels**, in ordinary and Focus modes: 15 chapters, 27 linked families, six tables, two figures, preserved identifiers, source disclosure and no measured page/text overflow. Its 24 screenshot captures were delivered in artifact `17932839528`, whose SHA-256 was verified as `cfd46afa53f17b4f1b7aae1c492020cb350827f8bb264e604a6854d22d7f2a70`.
+
+Separate visual inspection covered the mobile opening, definition and bodily/mental-withdrawal tables, both mobile teaching figures, desktop overview and definition table, both desktop figures, source disclosure and Focus mode. The repaired phase labels, bold terms and italic explanations remain distinct. The horizontal connectors fit the reading column. Table references wrap without clipping; original Pāli and English source passages remain distinguishable. Selected captures establish the inspected presentation, not every possible viewport or scholarly completeness.
+
+### Exact published revision
+
+All of these automatic runs succeeded at the published `e632480` revision:
+
+| Check | Successful run |
+| --- | --- |
+| Pages build and deployment | [52003667751](https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/52003667751) |
+| Concept template application | [52003670117](https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/52003670117) |
+| Concept quality audit | [52003670132](https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/52003670132) |
+| Community feedback coverage | [52003670138](https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/52003670138) |
+| EBS research memory | [52003670116](https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/52003670116) |
+
+The [published reader](https://earlybuddhismstudies.github.io/study/viveka/index.html) was inspected in a live browser at 1363 CSS pixels. Its opening and all 15 chapters were present, with no horizontal page overflow. The terminology and definitions destinations settled below the fixed header; the definitions table linked all 27 families. Keyboard activation of the diagram's “Full context and Chinese comparisons” link opened the research disclosure at `#VIV-R002`, showing the original Pāli, English editorial rendering and Chinese comparison. Returning to the unfragmented page restored the reader with the archive closed.
+
+The live interaction check used keyboard activation after two browser-tool pointer activations of the definitions link did not change the fragment. No HTTP or site error was shown, and keyboard navigation worked. This session therefore does not independently certify physical pointer behavior; no shared navigation implementation was changed on the basis of that ambiguous observation.
+
+The canonical research work register is not relabelled or completed for this presentation task: no matching presentation item exists in its current queue. The page now satisfies the latest textbook composition within the reviewed editorial scope. Candidate adjudication, independent parallel review and the final complete research review remain open; continue from the existing research checkpoint.
