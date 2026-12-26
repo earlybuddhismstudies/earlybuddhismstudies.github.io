@@ -1,15 +1,16 @@
 import {createAnswerExercise} from './course-exercise.js?v=lesson-1';
-import {lessonQuestion,selectLessonAnswer,revealLessonHelp,submitLessonAnswer,continueLessonSession,lessonSessionSummary} from './lesson-session.js?v=advanced-1';
-import {courseStages,stageForLesson} from './course-outline.js?v=advanced-1';
+import {lessonQuestion,selectLessonAnswer,revealLessonHelp,submitLessonAnswer,continueLessonSession,lessonSessionSummary} from './lesson-session.js?v=verse-1';
+import {courseStages,stageForLesson} from './course-outline.js?v=verse-1';
 import {createStepDepth} from './lesson-material.js?v=coursebook-1';
 
 import {foundationChapters} from './lesson-chapter-foundations.js?v=1';
 import {advancedChapters} from './lesson-chapter-advanced.js?v=1';
-import {exercisesFor,exerciseSourceUrl} from './lesson-exercise-bank.js?v=advanced-1';
-import {extendedProgress,nextExtended,chooseExtendedExercise,selectExtended,assistExtended,submitExtended,advanceExtended,reviseExtended,pauseExtended} from './lesson-extended.js?v=advanced-1';
-import {createExtendedExercise} from './lesson-extended-ui.js?v=advanced-1';
+import {exercisesFor,exerciseSourceUrl} from './lesson-exercise-bank.js?v=verse-1';
+import {extendedProgress,nextExtended,chooseExtendedExercise,selectExtended,assistExtended,submitExtended,advanceExtended,reviseExtended,pauseExtended} from './lesson-extended.js?v=verse-1';
+import {createExtendedExercise} from './lesson-extended-ui.js?v=verse-1';
 import {intermediateChapters} from './intermediate-course-data.js?v=2';
-import {fullReadingChapters} from './advanced-course-data.js?v=1';
+import {advancedTranslation} from './advanced-source-texts.js?v=verse-1';
+import {fullReadingChapters} from './advanced-course-data.js?v=verse-1';
 import {workshopChapters} from './intermediate-workshops.js?v=1';
 import {chapterText} from './lesson-chapter-text.js?v=1';
 import {chapterPracticeProgress,nextChapterReview,selectChapterReview,assistChapterReview,submitChapterReview} from './lesson-mastery.js?v=1';
@@ -51,6 +52,20 @@ function readback(lesson){
  }
  section.append(source(lesson,true));return section;
 }
+function appendReadingRows(target,rows,english=false){
+ let stanza=null,key=null;
+ for(const row of rows){
+  const text=english?advancedTranslation(row):row.pi;
+  if(!text)continue;
+  if(row.verse){
+   const next=row.ref.slice(0,row.ref.lastIndexOf('.'));
+   if(key!==next){stanza=el('div','','ps-verse-stanza');target.append(stanza);key=next;}
+   stanza.append(el('div',text,english?'ps-lesson-translation':''));
+  }else{
+   stanza=null;key=null;target.append(el('p',text,english?'ps-lesson-translation':''));
+  }
+ }
+}
 function fullReading(lesson){
  const reader=el('section','','ps-full-reading ps-chapter-section');
  reader.append(el('h3','Read the complete discourse'),el('p','Read the Pāli in order. Each section corresponds to a translation task. Open a translation or reading cue only when you need it.'),el('p',lesson.sourceNote,'ps-lesson-meta'));
@@ -58,12 +73,13 @@ function fullReading(lesson){
  for(const [index,part] of sections.entries()){
   const block=el('section','','ps-full-reading-section');
   const label=el('h4',part.title);block.append(label);
-  const links=el('p','','ps-lesson-meta');links.append(String(index+1)+' of '+sections.length+' · ',link(part.refs[0].replace(/^an/,'AN ').replace(/^sn/,'SN ').replace(':',' · ')+(part.refs.length>1?'–'+part.refs.at(-1).split(':')[1]:''),exerciseSourceUrl(part.refs[0])));block.append(links);
+  const links=el('p','','ps-lesson-meta');links.append(String(index+1)+' of '+sections.length+' · ',link(part.refs[0].replace(/^snp/,'Snp ').replace(/^mn/,'MN ').replace(/^an/,'AN ').replace(/^sn/,'SN ').replace(':',' · ')+(part.refs.length>1?'–'+part.refs.at(-1).split(':')[1]:''),exerciseSourceUrl(part.refs[0])));block.append(links);
   const pi=el('div','','pi ps-full-reading-pali');pi.lang='pi';
-  for(const row of part.rows)pi.append(el('p',row.pi));block.append(pi);
+  appendReadingRows(pi,part.rows);block.append(pi);
   if(part.aids?.length){const hints=el('details');hints.append(el('summary','Optional reading cues'));const list=el('ul');for(const aid of part.aids)list.append(el('li',aid));hints.append(list);block.append(hints)}
   const translation=el('details','','ps-full-reading-translation');translation.append(el('summary','Show English translation'));
-  for(const row of part.rows)if(row.en)translation.append(el('p',row.en,'ps-lesson-translation'));
+  appendReadingRows(translation,part.rows,true);
+  for(const [ref,prior] of part.repeats||[]){const note=el('p','','ps-lesson-meta');note.append('Repeated Pāli: ',link(ref,exerciseSourceUrl(ref)),' uses the identical published translation at ',link(prior,exerciseSourceUrl(prior)),'.');translation.append(note);}
   if(part.joined)translation.append(el('p','The published English joins adjacent source segments here.','ps-lesson-meta'));
   translation.append(el('small',lesson.translationCredit));block.append(translation);reader.append(block);
  }
@@ -91,7 +107,7 @@ function chapterSupplement(lesson,data=foundationChapters[lesson.id]||advancedCh
  const head=el('thead'),headRow=el('tr');for(const title of [a,b,c,'Source']){const th=el('th',title);th.scope='col';headRow.append(th)}head.append(headRow);table.append(head);
  const body=el('tbody');for(const [form,features,gloss,ref] of rows){
   const row=el('tr'),word=el('th',form,'pi');word.scope='row';word.lang='pi';
-  row.append(word,el('td',features),el('td',gloss));const cell=el('td'),source=link(ref.replace('mn','MN ').replace('an','AN ').replace('sn','SN ').replace(':',' · '),exerciseSourceUrl(ref));cell.append(source);row.append(cell);body.append(row);
+  row.append(word,el('td',features),el('td',gloss));const cell=el('td'),source=link(ref.replace(/^snp/,'Snp ').replace(/^mn/,'MN ').replace(/^an/,'AN ').replace(/^sn/,'SN ').replace(':',' · '),exerciseSourceUrl(ref));cell.append(source);row.append(cell);body.append(row);
  }table.append(body);const tableWrap=el('div','','ps-foundation-table-wrap');tableWrap.tabIndex=0;tableWrap.setAttribute('role','region');tableWrap.setAttribute('aria-label','Attested forms and their sources');tableWrap.append(table);section.append(tableWrap);
  if(data.links){const list=el('ul');for(const item of data.links){const li=el('li');li.append(link(item.label,item.url));list.append(li)}section.append(list)}
  const takeaway=el('aside','','ps-foundation-takeaway');takeaway.append(el('h4','Reading method'),el('p',data.takeaway));section.append(takeaway);return section;

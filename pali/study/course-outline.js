@@ -23,7 +23,9 @@ export const intermediateStages=[
 export const intermediateLessonIds=intermediateStages.flatMap(stage=>stage.lessonIds);
 export const advancedReadingStages=[
  {id:'advanced-supported',title:'Complete discourses with light support',description:'Read AN 4.170 and SN 12.15 from beginning to end, then analyse and translate each section with optional cues.',lessonIds:['advanced-conjunction','advanced-right-view']},
- {id:'advanced-independent',title:'Independent discourse translation',description:'Work without pre-answer grammatical cues through SN 45.8 and the full prose and verses of AN 5.57.',lessonIds:['advanced-path-analysis','advanced-five-reflections']}
+ {id:'advanced-independent',title:'Independent discourse translation',description:'Work without pre-answer grammatical cues through SN 45.8 and the full prose and verses of AN 5.57.',lessonIds:['advanced-path-analysis','advanced-five-reflections']},
+ {id:'advanced-long-prose',title:'Extended prose and prose-to-verse reading',description:'Read the complete MN 20 and SN 36.6, compare recurring structures and tackle longer dependent clauses.',lessonIds:['advanced-thought-prose','advanced-feeling-prose-verse']},
+ {id:'advanced-verse',title:'Reading Pāli verse',description:'Learn to read across verse lines in Snp 1.8, then translate all twenty stanzas of Snp 3.8 independently.',lessonIds:['advanced-metta-verse','advanced-salla-verse']}
 ];
 export const advancedReadingLessonIds=advancedReadingStages.flatMap(stage=>stage.lessonIds);
 export const courseTracks=[

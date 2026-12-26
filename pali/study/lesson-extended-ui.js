@@ -1,8 +1,8 @@
-import {normalizeExerciseResponse,readyToSubmit,exerciseOrder,normalizeTyped,selfReviewedExercise,slottedExercise} from './lesson-extended.js?v=advanced-1';
-import {exerciseSourceUrl} from './lesson-exercise-bank.js?v=advanced-1';
+import {normalizeExerciseResponse,readyToSubmit,exerciseOrder,normalizeTyped,selfReviewedExercise,slottedExercise} from './lesson-extended.js?v=verse-1';
+import {exerciseSourceUrl} from './lesson-exercise-bank.js?v=verse-1';
 const el=(tag,text='',cls='')=>{const n=document.createElement(tag);n.className=cls;n.textContent=text;return n};
 const button=(text,action,cls='')=>{const b=el('button',text,cls);b.type='button';b.onclick=action;return b};
-const sourceLabel=ref=>ref.replace('mn','MN ').replace('an','AN ').replace('sn','SN ').replace(':',' · ');
+const sourceLabel=ref=>ref.replace(/^snp/,'Snp ').replace(/^mn/,'MN ').replace(/^an/,'AN ').replace(/^sn/,'SN ').replace(':',' · ');
 function answerValue(e,r){
  if(e.kind==='build')return r.join(' ');
  if(e.kind==='cloze')return r.map((v,i)=>(i+1)+'. '+v).join('\n');

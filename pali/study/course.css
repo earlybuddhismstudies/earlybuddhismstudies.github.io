@@ -716,3 +716,6 @@ body[data-view=course] #workspace .ps-full-reading-section details{margin:.7rem 
 body[data-view=course] #workspace .ps-full-reading-translation{padding:.5rem .85rem;border-left:2px solid var(--ps-rule)}
 body[data-view=course] #workspace .ps-full-reading-tasks ol{display:grid;gap:.45rem;margin-top:.7rem;padding-left:1.55rem}
 body[data-view=course] #workspace .ps-full-reading-tasks button{text-align:left}
+
+/* Preserve verse lineation, with a little breathing room between stanzas. */
+.ps-verse-stanza{margin:0 0 1.15em;line-height:1.75}.ps-verse-stanza:last-child{margin-bottom:0}.ps-verse-stanza .ps-lesson-translation{margin:0}

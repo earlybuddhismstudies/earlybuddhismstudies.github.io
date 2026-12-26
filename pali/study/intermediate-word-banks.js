@@ -2,8 +2,8 @@
 // segment are validated against the pinned excerpts. Only uniquely identified
 // existing ranked headwords enter shared review; no synthetic skill IDs.
 import {intermediateSources} from './intermediate-source-excerpts.js?v=2';
-import {advancedWordAnchors} from './advanced-course-data.js?v=1';
-import {advancedSourceSegments} from './advanced-source-texts.js?v=1';
+import {advancedWordAnchors} from './advanced-course-data.js?v=verse-1';
+import {advancedSourceSegments} from './advanced-source-texts.js?v=verse-1';
 import {workshopWordAnchors} from './intermediate-workshops.js?v=1';
 import {normalize,wordId} from '../../assets/pali-learning.js';
 import {uniqueSkills,typedFormItem} from './lesson-skill-map.js?v=1';

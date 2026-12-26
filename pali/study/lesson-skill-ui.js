@@ -2,7 +2,7 @@ import {guidedReviewSummary,uniqueSkills} from './lesson-skill-map.js?v=1';
 const el=(tag,text='',cls='')=>{const n=document.createElement(tag);n.textContent=text;n.className=cls;return n};
 const button=(text,action,cls='')=>{const b=el('button',text,cls);b.type='button';b.onclick=action;return b};
 const link=(text,href)=>Object.assign(el('a',text),{href});
-const sourceLabel=ref=>ref.replace('mn','MN ').replace('an','AN ').replace('sn','SN ').replace(':',' · ');
+const sourceLabel=ref=>ref.replace(/^snp/,'Snp ').replace(/^mn/,'MN ').replace(/^an/,'AN ').replace(/^sn/,'SN ').replace(':',' · ');
 function statusText(summary){
  return summary.mastered+' of '+summary.total+' skills currently mastered'+(summary.paused?' · '+summary.paused+' paused':'');
 }

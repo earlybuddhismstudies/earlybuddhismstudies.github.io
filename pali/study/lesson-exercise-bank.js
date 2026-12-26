@@ -5,7 +5,7 @@
 // published translations. Only longer translation comparisons are self-reviewed.
 import {cumulativeExercises} from './lesson-exercise-cumulative.js?v=1';
 import {intermediateExercises} from './intermediate-course-data.js?v=2';
-import {advancedReadingExercises} from './advanced-course-data.js?v=1';
+import {advancedReadingExercises} from './advanced-course-data.js?v=verse-1';
 import {workshopExercises} from './intermediate-workshops.js?v=1';
 import {productionExercises} from './lesson-exercise-production.js?v=1';
 const fill=(id,ref,quote,answer,prompt,note)=>({id,kind:'type',label:'Complete the Pāli',ref,quote,stimulus:quote.replace(answer,'[…]'),prompt,language:'pi',answers:[answer],note});

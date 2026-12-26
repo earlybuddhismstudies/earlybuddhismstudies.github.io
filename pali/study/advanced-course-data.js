@@ -1,8 +1,9 @@
 // Advanced reading projects; these progress from guided full-text analysis
 // to independent translation. All actual Pāli models are attested.
-import {advancedSourceTexts,advancedSourceSegments as segment} from './advanced-source-texts.js?v=1';
+import {advancedSourceTexts,advancedSourceSegments as segment,advancedTranslation} from './advanced-source-texts.js?v=verse-1';
+import {extensionConfigs} from './advanced-reading-extension.js?v=1';
 const credit='English translation by Bhikkhu Sujato · SuttaCentral · CC0.';
-const citation=ref=>({label:ref.replace(/^an/,'AN ').replace(/^sn/,'SN ').replace(':',' · '),url:'https://suttacentral.net/'+ref.replace(':','/pli/ms#')});
+const citation=ref=>({label:ref.replace(/^snp/,'Snp ').replace(/^mn/,'MN ').replace(/^an/,'AN ').replace(/^sn/,'SN ').replace(':',' · '),url:'https://suttacentral.net/'+ref.replace(':','/pli/ms#')});
 const configs=[
  {
   id:'advanced-conjunction',sutta:'an4.170',short:'AN 4.170 · Reading in conjunction',title:'Read an entire discourse: four approaches',
@@ -134,7 +135,8 @@ const configs=[
    ['15.3','ussāho','ussāha','zeal','nominative singular','masc nom sg'],
    ['16.2','paṭisevituṁ','paṭisevituṁ','to indulge in','infinitive']
   ]
- }
+ },
+ ...extensionConfigs
 ];
 function select(sutta,from,to=from){
  const list=advancedSourceTexts[sutta].segments;
@@ -142,13 +144,13 @@ function select(sutta,from,to=from){
  if(a<0||b<a)throw Error('Invalid full-text range '+sutta+' '+from+'–'+to);
  return list.slice(a,b+1);
 }
-function range(c,s){const rows=select(c.sutta,s.from,s.to);return {...s,rows,refs:rows.map(r=>r.ref),pi:rows.map(r=>r.pi).join('\n'),model:rows.map(r=>r.en).filter(Boolean).join('\n'),joined:rows.some(r=>!r.en)}}
+function range(c,s){const rows=select(c.sutta,s.from,s.to);return {...s,rows,refs:rows.map(r=>r.ref),pi:rows.map(r=>r.pi).join('\n'),model:rows.map(advancedTranslation).filter(Boolean).join('\n'),joined:rows.some(r=>!r.en&&!r.translationFrom),repeats:rows.filter(r=>r.translationFrom).map(r=>[r.ref,r.translationFrom])}}
 const prepared=configs.map(c=>({...c,sections:c.sections.map(s=>range(c,s))}));
 export const fullReadingChapters=Object.fromEntries(prepared.map(c=>[c.id,c.sections]));
 export const fullReadingLessons=prepared.map(c=>{
  const rows=advancedSourceTexts[c.sutta].segments;
  const refs=c.sections.map(s=>citation(s.refs[0]));
- return {id:c.id,version:1,kind:'language',title:c.title,shortTitle:c.short,goal:c.goal,reference:citation(rows[0].ref).label,sourceSegment:rows[0].ref,sourceUrl:citation(rows[0].ref).url,pali:rows[0].pi,paliParts:rows.map(r=>r.pi),translation:rows[0].en,translationParts:rows.map(r=>r.en).filter(Boolean),translationCredit:credit,sourceNote:'Complete discourse body in the pinned MS edition; collection headings, end ordinals and chapter summaries are outside the body. Printed abbreviations are retained.',sources:refs,introduction:c.intro,independentReading:true,
+ return {id:c.id,version:1,kind:'language',title:c.title,shortTitle:c.short,goal:c.goal,reference:citation(rows[0].ref).label,sourceSegment:rows[0].ref,sourceUrl:citation(rows[0].ref).url,pali:rows[0].pi,paliParts:rows.map(r=>r.pi),translation:advancedTranslation(rows[0]),translationParts:rows.map(advancedTranslation).filter(Boolean),translationCredit:credit,sourceNote:'Complete discourse body in the pinned MS edition; collection headings, end ordinals and chapter summaries are outside the body. Printed abbreviations are retained.'+(c.sutta==='mn20'?' Identical repeated source segments with blank English reuse the earlier published translation, with the original reference indicated.':c.sutta.startsWith('snp')?' The original verse lines are grouped by stanza.':''),sources:refs,introduction:c.intro,independentReading:true,
   recap:['Read the entire discourse in order; each translation task covers one complete section.', 'Analyse subjects, verbs, dependent constructions and quotation boundaries before refining the English.','A self-reviewed translation is your own checked attempt, not an automatic certificate of correctness.'],
   completionText:'Core reading questions completed. Translate and review every section of the discourse, and work through the independent grammatical analysis before moving on.',
   steps:c.questions.map(([part,question,answer,w1,w2,explanation],i)=>{const ref=c.sutta+':'+part,choices=[answer,w1,w2],offset=i%3;return {id:c.id+'-q'+(i+1),title:'Reading check '+(i+1),teaching:[explanation],question,prompt:segment[ref].pi,promptLanguage:'pi',choices:choices.slice(offset).concat(choices.slice(0,offset)),answer,explanation,sourceSegment:ref,sources:[citation(ref)]}})};
@@ -160,7 +162,12 @@ export const advancedReadingExercises=Object.fromEntries(prepared.map(c=>{
   {id:c.id+'-analysis',kind:'analysis',label:'Independent grammatical analysis',ref:refs[0],refs,quote,stimulus:quote,prompt:'Write your own grammatical analysis. Identify subjects, predicates, key dependent forms and clause boundaries before revealing the model.',model:c.grammar.analysis,checks:c.grammar.checks,note:'Compare your grammatical reasoning with this EBS analysis. Alternative defensible analyses may be possible; the response is self-reviewed.'},
   {id:c.id+'-order',kind:'order',label:'Reconstruct the attested clause',ref:c.sutta+':'+c.reconstruct.ref,quote:c.reconstruct.parts.join(' '),parts:c.reconstruct.parts,prompt:'Arrange the pieces in the order of this particular source clause.',note:'This tests the printed source order, not the only possible Pāli word order.'}
  ];
- const translation=c.sections.map((s,i)=>({id:c.id+'-passage-'+(i+1),kind:'compare',label:'Full-discourse translation · '+(i+1)+'/'+c.sections.length,ref:s.refs[0],refs:s.refs,quote:s.pi,stimulus:s.pi,prompt:'Translate: '+s.title+'. Read the whole section and write your own connected English translation.',model:s.model,modelCredit:credit,checks:s.checks,support:s.aids||[],stage:'full-reading',note:(s.joined?'The source translation joins adjacent segments; compare the entire section. ':'')+'Retain any printed textual abbreviation. Self-review the translation; it is not automatically graded.'}));
+ if(c.versePractice){
+  const v=c.versePractice,rows=select(c.sutta,v.from,v.to),refs=rows.map(r=>r.ref),quote=rows.map(r=>r.pi).join('\n');
+  extra.push({id:c.id+'-verse-syntax',kind:'match',label:'Grammar across verse lines',ref:refs[0],refs,quote,stimulus:quote,prompt:'Match each form to its grammatical role across the stanza.',pairs:v.pairs,note:'Read the entire stanza before assigning grammatical roles.'},
+   {id:c.id+'-verse-analysis',kind:'analysis',label:'Analyse an entire stanza',ref:refs[0],refs,quote,stimulus:quote,prompt:'Write your own analysis of how the lines form a connected construction before revealing the model.',model:v.analysis,checks:v.checks,note:'Self-review your grammatical analysis against the cited source.'});
+ }
+ const translation=c.sections.map((s,i)=>({id:c.id+'-passage-'+(i+1),kind:'compare',label:(s.rows.every(r=>r.verse)?'Verse translation · ':'Full-discourse translation · ')+(i+1)+'/'+c.sections.length,ref:s.refs[0],refs:s.refs,quote:s.pi,stimulus:s.pi,prompt:'Translate: '+s.title+'. Read the whole section and write your own connected English translation.',model:s.model,modelCredit:credit,checks:s.checks,support:s.aids||[],stage:'full-reading',note:(s.joined?'The source translation joins adjacent segments; compare the entire section. ':'')+(s.repeats.length?'English repeats identical earlier Pāli segments: '+s.repeats.map(([a,b])=>a+' ← '+b).join('; ')+'. ':'')+'Retain any printed textual abbreviation. Self-review the translation; it is not automatically graded.'}));
  return [c.id,[...extra,...translation]];
 }));
 export const advancedWordAnchors=Object.fromEntries(prepared.map(c=>[c.id,c.words.map(([part,form,lemma,meaning,grammar,tag])=>[c.sutta+':'+part,form,lemma,meaning,grammar,false,tag||null])]));

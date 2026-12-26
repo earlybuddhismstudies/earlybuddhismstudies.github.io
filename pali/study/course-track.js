@@ -1,4 +1,4 @@
-import {courseTracks,trackForLesson} from './course-outline.js?v=advanced-1';
+import {courseTracks,trackForLesson} from './course-outline.js?v=verse-1';
 export const activeTrack=state=>courseTracks.find(t=>t.id===state?.courseTrack)||trackForLesson(state?.lessonId)||courseTracks[0];
 export const trackLessons=(lessons,track)=>track.lessonIds.map(id=>lessons.find(l=>l.id===id)).filter(Boolean);
 export function initializeCourseTrack(state){
