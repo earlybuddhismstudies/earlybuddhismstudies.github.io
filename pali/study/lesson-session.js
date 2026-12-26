@@ -1,3 +1,4 @@
+import {normalizeExtended} from './lesson-extended.js?v=1';
 import {normalizeLessonReview} from './lesson-mastery.js?v=1';
 // A guided lesson is a local session, not evidence of global skill mastery.
 const time=(value,fallback=0)=>Number.isFinite(value)&&value>=0?value:fallback;
@@ -26,6 +27,7 @@ export function normalizeLessonSession(lesson,raw){
  if(phase==='complete'){
   session.completedAt=Math.max(updatedAt,time(raw.completedAt,updatedAt));
   const review=normalizeLessonReview(lesson,answers,raw.review);if(review)session.review=review;
+  const extended=normalizeExtended(lesson,raw.extended);if(extended)session.extended=extended;
  }
  return session;
 }

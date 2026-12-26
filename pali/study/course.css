@@ -636,3 +636,36 @@ body[data-view=course] #paper .ps-lesson-reference .ps-lesson-chapter{margin:1re
 @media(max-width:600px){
  body[data-view=course] #paper .ps-lesson-chapter :is(.ps-chapter-section>p,.ps-lesson-chapter>p,.ps-lesson-depth-content>p):not(.ps-lesson-source,.ps-chapter-example){font-size:1.05rem}
 }
+
+/* Extended coursebook tables and varied exercises. */
+body[data-view=course] #paper .ps-foundation-table-wrap{max-width:100%;overflow-x:auto;margin:1.2rem 0}
+body[data-view=course] #paper .ps-foundation-table{min-width:470px;table-layout:auto;margin:.2rem 0}
+body[data-view=course] #paper .ps-foundation-table th:last-child,body[data-view=course] #paper .ps-foundation-table td:last-child{min-width:5.5rem;font-size:.81rem}
+body[data-view=course] #paper .ps-foundation-takeaway{border-left:2px solid #c8ae89;padding:.25rem 0 .25rem .9rem;margin:1.5rem 0}
+body[data-view=course] #paper .ps-foundation-takeaway h4{margin:0 0 .4rem}
+body[data-view=course] #paper .ps-foundation-takeaway p{margin:0;font:1.05rem/1.65 var(--ps-serif)}
+body[data-view=course] #workspace .ps-extended-task{min-width:0}
+body[data-view=course] #workspace .ps-extended-form{display:grid;gap:1.05rem;min-width:0;margin:1.25rem 0}
+body[data-view=course] #workspace .ps-extended-form>button{justify-self:start;min-height:44px}
+body[data-view=course] #workspace .ps-extended-controls{display:grid;gap:.7rem;min-width:0}
+body[data-view=course] #workspace .ps-extended-controls>label{font-weight:600}
+body[data-view=course] #workspace .ps-extended-controls :is(input,textarea,select){width:100%;min-width:0;box-sizing:border-box;font:1.05rem/1.5 var(--ps-serif);padding:.7rem;border:1px solid var(--ps-rule);border-radius:.35rem;color:var(--ps-fg);background:#fff;min-height:44px}
+body[data-view=course] #workspace .ps-extended-controls select{font:1rem/1.5 var(--ps-sans)}
+body[data-view=course] #workspace .ps-extended-controls textarea{resize:vertical}
+body[data-view=course] #workspace .ps-diacritic-keyboard,body[data-view=course] #workspace .ps-token-row{display:flex;flex-wrap:wrap;gap:.4rem;min-width:0}
+body[data-view=course] #workspace .ps-diacritic-keyboard>button,body[data-view=course] #workspace .ps-token-row>button{min-height:38px;min-width:38px;max-width:100%;padding:.4rem .65rem;font:1.1rem/1.4 var(--ps-serif);white-space:normal;overflow-wrap:anywhere}
+body[data-view=course] #workspace .ps-token-selected{min-height:3.25rem;padding:.65rem;border:1px solid var(--ps-rule);border-radius:.35rem}
+body[data-view=course] #workspace .ps-token-selected>button{background:#f6eee2;border-color:#c8ae89}
+body[data-view=course] #workspace .ps-match-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:.6rem 1rem;align-items:center;border-bottom:1px solid var(--ps-rule);padding:.65rem 0}
+body[data-view=course] #workspace .ps-match-row label{overflow-wrap:anywhere}
+body[data-view=course] #workspace .ps-extended-help{margin:1rem 0 0}
+body[data-view=course] #workspace .ps-extended-feedback{margin:1rem 0;padding:1.1rem 0;border-top:1px solid var(--ps-rule);border-bottom:1px solid var(--ps-rule)}
+body[data-view=course] #workspace .ps-extended-feedback h3{margin:0 0 1rem}
+body[data-view=course] #workspace .ps-extended-pass{color:#405c43}
+body[data-view=course] #workspace .ps-extended-review{color:#805b39}
+body[data-view=course] #workspace .ps-extended-answer{white-space:pre-wrap;overflow-wrap:anywhere;margin:.45rem 0 1rem;font:1.12rem/1.6 var(--ps-serif)}
+body[data-view=course] #workspace .ps-extended-solution{border-left:2px solid #c8ae89;padding:.15rem 0 .15rem 1rem;margin:1rem 0}
+@media(max-width:540px){
+ body[data-view=course] #workspace .ps-match-row{grid-template-columns:minmax(0,1fr);gap:.4rem}
+ body[data-view=course] #workspace .ps-extended-form>button{width:100%;justify-self:stretch}
+}

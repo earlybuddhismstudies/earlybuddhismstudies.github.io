@@ -10,9 +10,9 @@ import {data,openStudy,lookup,verses,norm,words} from '/assets/pali-db.js';
 import {createAnswerExercise} from './course-exercise.js?v=lesson-1';
 import {nextCourseItem,postponeCourseItems,resumeCourseItems,deferredCourseItems} from './course-queue.js?v=controls-1';
 import {guidedLessons} from './guided-lessons.js?v=language-only-1';
-import {normalizeLessonSession,startLessonSession,lessonQuestion} from './lesson-session.js?v=coursebook-1';
-import {lessonCourseProgress,recommendedLesson,followingLesson,skipLesson,restoreLesson} from './lesson-course.js?v=coursebook-1';
-import {createCourseOverview,createLessonOverview,createGuidedLesson,lessonSources} from './guided-lesson-ui.js?v=coursebook-1';
+import {normalizeLessonSession,startLessonSession,lessonQuestion} from './lesson-session.js?v=coursebook-2';
+import {lessonCourseProgress,recommendedLesson,followingLesson,skipLesson,restoreLesson} from './lesson-course.js?v=coursebook-2';
+import {createCourseOverview,createLessonOverview,createGuidedLesson,lessonSources} from './guided-lesson-ui.js?v=coursebook-2';
 const $=id=>document.getElementById(id),app=$('app'),source=$('source');
 const params=new URLSearchParams(location.search);
 const tools={home:'Overview',course:'Guided course',lesson:'Course unit',practice:'Skill practice',studio:'Sutta Reading',knowledge:'My knowledge',read:'Reading trainer',words:'Personal vocabulary',ready:'Reading readiness',grammar:'Grammar',build:'Sentence builder',translate:'Translation',listen:'Listening'};
@@ -610,7 +610,7 @@ function setupPage(){
   const lesson=tab==='course'?courseRecommendation():currentLesson();railTitle('Course support');
   details.append(node('h3','Your learning goal'),p(lesson?.goal||'Choose a unit from the course path to continue.'));
   if(lesson){const refs=node('details');refs.append(node('summary','Sources for this unit'));for(const item of lessonSources(lesson)){refs.append(a(item.label,item.url));if(item.note)refs.append(p(item.note));else refs.append(node('br'))}details.append(refs)}
-  const method=node('details');method.append(node('summary','How the course works'),p('Read a complete chapter on sounds, vocabulary or grammar, then start interactive practice using early Buddhist texts.'),p('After the first round, questions you missed or answered with help recur in focused practice. Read the chapter again whenever you need it; doing so during a question makes it a study round. Move on whenever you choose.'),p('Skip any unfinished unit and return to it later. Skipping keeps its answers and does not count as completion.'),p('Guided answers do not automatically mark vocabulary or grammar as mastered.'),p('Your course and skill records are saved for the current profile in this browser.'));
+  const method=node('details');method.append(node('summary','How the course works'),p('Read a complete chapter on sounds, vocabulary or grammar, then start interactive practice using early Buddhist texts.'),p('After core questions, practise writing Pāli, short English glosses, grammar matching, source-text reconstruction and translation comparison. Missed or assisted assessed items recur; longer translations are self-reviewed. Read the chapter again whenever you need it, or move on whenever you choose.'),p('Skip any unfinished unit and return to it later. Skipping keeps its answers and does not count as completion.'),p('Guided answers do not automatically mark vocabulary or grammar as mastered.'),p('Your course and skill records are saved for the current profile in this browser.'));
   const resources=node('details');resources.append(node('summary','More practice'),a('Skill practice','#practice'),node('br'),a('My knowledge','#knowledge'),node('br'),a('Sutta Reading','#studio'));
   details.append(method,resources);return
  }
@@ -637,10 +637,10 @@ function setupPage(){
 }
 function home(){
  const start=node('section','','intro');
- const next=courseRecommendation(),session=currentLessonSession(next),continuing=session&&(session.phase!=='complete'||!!session.review?.active);
+ const next=courseRecommendation(),session=currentLessonSession(next),continuing=session&&(session.phase!=='complete'||!!session.review?.active||!!session.extended?.active);
  const courseLink=a(continuing?'Continue lesson':'Guided course',continuing?'#lesson':'#course');
  if(continuing)courseLink.onclick=()=>{state.lessonId=next.id;save()};
- start.append(node('h2','Continue learning'),p(continuing?'Continue “'+next.shortTitle+'”'+(session.review?.active?' in focused practice.':session.phase==='teach'&&session.step===0?' with the chapter.':' at question '+(session.step+1)+' of '+next.steps.length+'.'):'Meet Pāli, build up its sounds and grammar, then read longer passages. Choose your level and skip familiar units.'),courseLink);
+ start.append(node('h2','Continue learning'),p(continuing?'Continue “'+next.shortTitle+'”'+(session.extended?.active?' in varied practice.':session.review?.active?' in focused practice.':session.phase==='teach'&&session.step===0?' with the chapter.':' at question '+(session.step+1)+' of '+next.steps.length+'.'):'Meet Pāli, build up its sounds and grammar, then read longer passages. Choose your level and skip familiar units.'),courseLink);
  const text=node('section','','intro');text.append(node('h2','Explore a text'),p('Read a discourse at your own pace. Practise its words, inflections and sentence structure as you go.'),a('Open Sutta Reading →','#studio'));
  const daily=node('section','','intro');daily.append(node('h2','Today’s reviews'),p(due().length?due().length+' words are ready for review.':'Your personal review queue is clear.'),a('Personal vocabulary →','#words'));
  add(start,text,daily);
