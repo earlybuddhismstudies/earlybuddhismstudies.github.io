@@ -1,7 +1,115 @@
 {
-  "revision": 19,
+  "revision": 23,
   "schema_version": 1,
   "tasks": {
+    "00658382262a826550d92c9e12e397d6b5f9acba5f04fe248bcaf757afc349bf": {
+      "action": "Check uncited lexical candidates in context",
+      "blockers": [],
+      "category": "register",
+      "completion": null,
+      "dependency_hash": "cb2ac73c830ac1e036a47cb092e09f0b28692695b292869a18a9a1ddf1e44644",
+      "dependency_scope": "study-fallback",
+      "history": [
+        {
+          "checkpoint": {
+            "action": "Check uncited lexical candidates in context",
+            "blockers": [],
+            "category": "register",
+            "completion": null,
+            "dependency_hash": "cb2ac73c830ac1e036a47cb092e09f0b28692695b292869a18a9a1ddf1e44644",
+            "dependency_scope": "study-fallback",
+            "last_verified": null,
+            "next_step": "Check uncited lexical candidates in context",
+            "queue_revision": "44bcd110c40d6d763205a132e7112a2c3b1f57e6",
+            "snapshot_id": "01c770fc442ed99eba2aa134b8398e0cdd431a6ddccf1e8dae5dffec2071adea",
+            "status": "in_progress",
+            "study": "concept/dhammavicaya",
+            "unreviewed_notes": [],
+            "updated_at": "2026-12-26T23:04:50Z"
+          },
+          "lease": {
+            "acquired_at": "2026-12-26T23:04:50Z",
+            "expires_at": "2026-12-26T23:34:50Z",
+            "owner": "concept-dhammavicaya-review",
+            "token": "05b02f79001d35949cc64141d2b9eb59"
+          },
+          "operation": "claim",
+          "owner": "concept-dhammavicaya-review",
+          "reason": "",
+          "references": [],
+          "revision": 22
+        },
+        {
+          "checkpoint": {
+            "action": "Check uncited lexical candidates in context",
+            "blockers": [],
+            "category": "register",
+            "completion": null,
+            "dependency_hash": "cb2ac73c830ac1e036a47cb092e09f0b28692695b292869a18a9a1ddf1e44644",
+            "dependency_scope": "study-fallback",
+            "last_verified": {
+              "at": "2026-12-26T23:04:57Z",
+              "dependency_hash": "cb2ac73c830ac1e036a47cb092e09f0b28692695b292869a18a9a1ddf1e44644",
+              "queue_revision": "44bcd110c40d6d763205a132e7112a2c3b1f57e6",
+              "references": [
+                "study/dhammavicaya/index.html#evidence",
+                "study/source-context-audit.html",
+                "research.html#CP-10"
+              ],
+              "snapshot_id": "01c770fc442ed99eba2aa134b8398e0cdd431a6ddccf1e8dae5dffec2071adea",
+              "summary": "Imported published starting point, not a new source review: the existing Dhammavicaya page has six focused comparative groups and a 12 December full-context review record. It has no structured definition catalogue/profile and explicitly leaves corpus-wide occurrence and formulation coverage incomplete. Existing CP-10 remains a qualified functional interpretation."
+            },
+            "next_step": "Reuse the pinned EBS corpus for the complete declared-scope dhammavicaya lexical census, distinguish candidate discovery from full-context decisions, and publish traceable occurrences and materially distinct formulations. Examine the selected uncited candidates and retain unreviewed parallel and corpus gaps.",
+            "queue_revision": "44bcd110c40d6d763205a132e7112a2c3b1f57e6",
+            "snapshot_id": "01c770fc442ed99eba2aa134b8398e0cdd431a6ddccf1e8dae5dffec2071adea",
+            "status": "in_progress",
+            "study": "concept/dhammavicaya",
+            "unreviewed_notes": [],
+            "updated_at": "2026-12-26T23:04:57Z"
+          },
+          "lease": {
+            "acquired_at": "2026-12-26T23:04:50Z",
+            "expires_at": "2026-12-26T23:34:50Z",
+            "owner": "concept-dhammavicaya-review",
+            "token": "05b02f79001d35949cc64141d2b9eb59"
+          },
+          "operation": "checkpoint",
+          "owner": "concept-dhammavicaya-review",
+          "reason": "",
+          "references": [
+            "study/dhammavicaya/index.html#evidence",
+            "study/source-context-audit.html",
+            "research.html#CP-10"
+          ],
+          "revision": 23
+        }
+      ],
+      "last_verified": {
+        "at": "2026-12-26T23:04:57Z",
+        "dependency_hash": "cb2ac73c830ac1e036a47cb092e09f0b28692695b292869a18a9a1ddf1e44644",
+        "queue_revision": "44bcd110c40d6d763205a132e7112a2c3b1f57e6",
+        "references": [
+          "study/dhammavicaya/index.html#evidence",
+          "study/source-context-audit.html",
+          "research.html#CP-10"
+        ],
+        "snapshot_id": "01c770fc442ed99eba2aa134b8398e0cdd431a6ddccf1e8dae5dffec2071adea",
+        "summary": "Imported published starting point, not a new source review: the existing Dhammavicaya page has six focused comparative groups and a 12 December full-context review record. It has no structured definition catalogue/profile and explicitly leaves corpus-wide occurrence and formulation coverage incomplete. Existing CP-10 remains a qualified functional interpretation."
+      },
+      "lease": {
+        "acquired_at": "2026-12-26T23:04:50Z",
+        "expires_at": "2026-12-26T23:34:50Z",
+        "owner": "concept-dhammavicaya-review",
+        "token": "05b02f79001d35949cc64141d2b9eb59"
+      },
+      "next_step": "Reuse the pinned EBS corpus for the complete declared-scope dhammavicaya lexical census, distinguish candidate discovery from full-context decisions, and publish traceable occurrences and materially distinct formulations. Examine the selected uncited candidates and retain unreviewed parallel and corpus gaps.",
+      "queue_revision": "44bcd110c40d6d763205a132e7112a2c3b1f57e6",
+      "snapshot_id": "01c770fc442ed99eba2aa134b8398e0cdd431a6ddccf1e8dae5dffec2071adea",
+      "status": "in_progress",
+      "study": "concept/dhammavicaya",
+      "unreviewed_notes": [],
+      "updated_at": "2026-12-26T23:04:57Z"
+    },
     "0d8e41db520e5780c907884f60ef610f44f0fd7a9fde4e2a9b0b55a3ce7cc7b0": {
       "action": "Build or review the structured definition catalogue",
       "blockers": [],
@@ -519,6 +627,114 @@
       "study": "concept/avippatisara",
       "unreviewed_notes": [],
       "updated_at": "2026-12-26T18:52:03Z"
+    },
+    "8ff24bfe29dd7c12096c85b92296e7b39949e30dbf1013e443fa17faade6aa63": {
+      "action": "Build or review the structured definition catalogue",
+      "blockers": [],
+      "category": "definitions",
+      "completion": null,
+      "dependency_hash": "51a830d1e9c8b626d8cb09275ef752a2ac674ce93fbb7955e68a685acbd4d2e6",
+      "dependency_scope": "study-fallback",
+      "history": [
+        {
+          "checkpoint": {
+            "action": "Build or review the structured definition catalogue",
+            "blockers": [],
+            "category": "definitions",
+            "completion": null,
+            "dependency_hash": "51a830d1e9c8b626d8cb09275ef752a2ac674ce93fbb7955e68a685acbd4d2e6",
+            "dependency_scope": "study-fallback",
+            "last_verified": null,
+            "next_step": "Build or review the structured definition catalogue",
+            "queue_revision": "44bcd110c40d6d763205a132e7112a2c3b1f57e6",
+            "snapshot_id": "6f8df5581dcf96c770874b78f3673fdccf2eaa3cd7c4ca5af71335a4572acdb9",
+            "status": "in_progress",
+            "study": "concept/dhammavicaya",
+            "unreviewed_notes": [],
+            "updated_at": "2026-12-26T23:04:34Z"
+          },
+          "lease": {
+            "acquired_at": "2026-12-26T23:04:34Z",
+            "expires_at": "2026-12-26T23:34:34Z",
+            "owner": "concept-dhammavicaya-review",
+            "token": "005990136659a17148b04c4732c00971"
+          },
+          "operation": "claim",
+          "owner": "concept-dhammavicaya-review",
+          "reason": "",
+          "references": [],
+          "revision": 20
+        },
+        {
+          "checkpoint": {
+            "action": "Build or review the structured definition catalogue",
+            "blockers": [],
+            "category": "definitions",
+            "completion": null,
+            "dependency_hash": "51a830d1e9c8b626d8cb09275ef752a2ac674ce93fbb7955e68a685acbd4d2e6",
+            "dependency_scope": "study-fallback",
+            "last_verified": {
+              "at": "2026-12-26T23:04:42Z",
+              "dependency_hash": "51a830d1e9c8b626d8cb09275ef752a2ac674ce93fbb7955e68a685acbd4d2e6",
+              "queue_revision": "44bcd110c40d6d763205a132e7112a2c3b1f57e6",
+              "references": [
+                "study/dhammavicaya/index.html#evidence",
+                "study/source-context-audit.html",
+                "research.html#CP-10"
+              ],
+              "snapshot_id": "6f8df5581dcf96c770874b78f3673fdccf2eaa3cd7c4ca5af71335a4572acdb9",
+              "summary": "Imported published starting point, not a new source review: the existing Dhammavicaya page has six focused comparative groups and a 12 December full-context review record. It has no structured definition catalogue/profile and explicitly leaves corpus-wide occurrence and formulation coverage incomplete. Existing CP-10 remains a qualified functional interpretation."
+            },
+            "next_step": "Review the complete early source contexts and recorded parallel differences, build the source-linked definition catalogue and five-tradition coverage profile, and bring the whole Dhammavicaya reader into the latest encyclopedic textbook style. Preserve existing source records, stable links and partial research limits.",
+            "queue_revision": "44bcd110c40d6d763205a132e7112a2c3b1f57e6",
+            "snapshot_id": "6f8df5581dcf96c770874b78f3673fdccf2eaa3cd7c4ca5af71335a4572acdb9",
+            "status": "in_progress",
+            "study": "concept/dhammavicaya",
+            "unreviewed_notes": [],
+            "updated_at": "2026-12-26T23:04:42Z"
+          },
+          "lease": {
+            "acquired_at": "2026-12-26T23:04:34Z",
+            "expires_at": "2026-12-26T23:34:34Z",
+            "owner": "concept-dhammavicaya-review",
+            "token": "005990136659a17148b04c4732c00971"
+          },
+          "operation": "checkpoint",
+          "owner": "concept-dhammavicaya-review",
+          "reason": "",
+          "references": [
+            "study/dhammavicaya/index.html#evidence",
+            "study/source-context-audit.html",
+            "research.html#CP-10"
+          ],
+          "revision": 21
+        }
+      ],
+      "last_verified": {
+        "at": "2026-12-26T23:04:42Z",
+        "dependency_hash": "51a830d1e9c8b626d8cb09275ef752a2ac674ce93fbb7955e68a685acbd4d2e6",
+        "queue_revision": "44bcd110c40d6d763205a132e7112a2c3b1f57e6",
+        "references": [
+          "study/dhammavicaya/index.html#evidence",
+          "study/source-context-audit.html",
+          "research.html#CP-10"
+        ],
+        "snapshot_id": "6f8df5581dcf96c770874b78f3673fdccf2eaa3cd7c4ca5af71335a4572acdb9",
+        "summary": "Imported published starting point, not a new source review: the existing Dhammavicaya page has six focused comparative groups and a 12 December full-context review record. It has no structured definition catalogue/profile and explicitly leaves corpus-wide occurrence and formulation coverage incomplete. Existing CP-10 remains a qualified functional interpretation."
+      },
+      "lease": {
+        "acquired_at": "2026-12-26T23:04:34Z",
+        "expires_at": "2026-12-26T23:34:34Z",
+        "owner": "concept-dhammavicaya-review",
+        "token": "005990136659a17148b04c4732c00971"
+      },
+      "next_step": "Review the complete early source contexts and recorded parallel differences, build the source-linked definition catalogue and five-tradition coverage profile, and bring the whole Dhammavicaya reader into the latest encyclopedic textbook style. Preserve existing source records, stable links and partial research limits.",
+      "queue_revision": "44bcd110c40d6d763205a132e7112a2c3b1f57e6",
+      "snapshot_id": "6f8df5581dcf96c770874b78f3673fdccf2eaa3cd7c4ca5af71335a4572acdb9",
+      "status": "in_progress",
+      "study": "concept/dhammavicaya",
+      "unreviewed_notes": [],
+      "updated_at": "2026-12-26T23:04:42Z"
     },
     "aa137ce6507906f4054efcf2ac4716a8f934891a57a14eb5718530547ca8d21a": {
       "action": "Check uncited lexical candidates in context",
