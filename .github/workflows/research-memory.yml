@@ -2,6 +2,26 @@ name: EBS research memory
 on:
   push:
     branches: [main]
+    # Research memory is expensive; design, image and unrelated maintenance
+    # commits do not invalidate the research ledger or source indexes.
+    paths:
+      - 'study/**'
+      - 'texts/**'
+      - 'themes/**'
+      - '_research-memory/**'
+      - '_page_requests/**'
+      - '_concept_remodels/**'
+      - '_going-forth/**'
+      - 'research.html'
+      - 'scripts/*research*.py'
+      - 'scripts/*parallel*.py'
+      - 'scripts/*definition*.py'
+      - 'scripts/*evidence*.py'
+      - 'scripts/primary_text_corpus.py'
+      - 'scripts/build-corpus-index.py'
+      - 'scripts/recurring_formulations.py'
+      - 'scripts/segment_memory.py'
+      - '.github/workflows/research-memory.yml'
   workflow_dispatch:
     inputs:
       gateway_ref:
