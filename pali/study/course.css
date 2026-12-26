@@ -693,3 +693,9 @@ body[data-course-view=practice] #workspace .ps-typed-inflection input{box-sizing
 body[data-course-view=practice] #workspace .ps-typed-inflection .ps-diacritic-keyboard{display:flex;flex-wrap:wrap;gap:.4rem}
 body[data-course-view=practice] #workspace .ps-typed-inflection .ps-diacritic-keyboard button{min-width:42px;min-height:42px;padding:.4rem}
 @media(max-width:600px){#workspace .ps-wordbank-table{min-width:420px}}
+
+/* Productive writing: grammatical slots assemble a sentence from the
+   learner's own input, not from a visible source-text word bank. */
+#workspace .ps-production-preview{min-height:3rem;padding:.7rem .85rem;border:1px solid var(--ps-rule);border-radius:.35rem;background:#fff;overflow-wrap:anywhere;white-space:pre-wrap;margin:0;font:1.13rem/1.6 var(--ps-serif)}
+#workspace .ps-production-aids{padding:.75rem 1rem;border-left:2px solid #c8ae89;margin:.8rem 0}
+#workspace .ps-production-aids ul{margin:.4rem 0;padding-inline-start:1.2rem;line-height:1.5}

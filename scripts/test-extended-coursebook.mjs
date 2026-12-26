@@ -4,8 +4,9 @@ import {guidedLessons} from '../pali/study/guided-lessons.js';
 import {foundationChapters} from '../pali/study/lesson-chapter-foundations.js';
 import {advancedChapters} from '../pali/study/lesson-chapter-advanced.js';
 import {cumulativeExercises} from '../pali/study/lesson-exercise-cumulative.js';
+import {productionExercises} from '../pali/study/lesson-exercise-production.js';
 import {exerciseBank,exercisesFor,exerciseSourceUrl} from '../pali/study/lesson-exercise-bank.js';
-import {normalizeTyped,normalizeExerciseResponse,readyToSubmit,gradeExercise,normalizeExtended,extendedProgress,nextExtended,selectExtended,assistExtended,submitExtended,advanceExtended,pauseExtended,exerciseOrder} from '../pali/study/lesson-extended.js';
+import {normalizeTyped,normalizeExerciseResponse,readyToSubmit,gradeExercise,normalizeExtended,extendedProgress,nextExtended,selectExtended,assistExtended,submitExtended,advanceExtended,reviseExtended,pauseExtended,exerciseOrder,selfReviewedExercise,slottedExercise} from '../pali/study/lesson-extended.js';
 import {startLessonSession,lessonQuestion,submitLessonAnswer,continueLessonSession,normalizeLessonSession} from '../pali/study/lesson-session.js';
 import {recommendedLesson} from '../pali/study/lesson-course.js';
 import {notes} from '../pali/study/reading-notes.js';
@@ -13,7 +14,7 @@ import {notes} from '../pali/study/reading-notes.js';
 const lesson=id=>guidedLessons.find(l=>l.id===id);
 const complete=l=>l.steps.reduce((s,q)=>continueLessonSession(l,submitLessonAnswer(l,lessonQuestion(s),q.answer,20),30),startLessonSession(l,10));
 const reload=(l,s)=>normalizeLessonSession(l,JSON.parse(JSON.stringify(s)));
-const response=e=>e.kind==='cloze'?e.blanks.map(b=>b.answer):e.kind==='type'?e.answers[0]:e.kind==='compare'?'My independently written attempt':Array.from({length:e.kind==='order'?e.parts.length:e.pairs.length},(_,i)=>i);
+const response=e=>slottedExercise(e)?e.blanks.map(b=>b.answer):e.kind==='type'?e.answers[0]:selfReviewedExercise(e)?'My independently written attempt':Array.from({length:e.kind==='order'?e.parts.length:e.pairs.length},(_,i)=>i);
 const normalizeQuote=s=>s.normalize('NFC').toLowerCase().replace(/[^\p{L}\p{M}]+/gu,' ').trim();
 // The selected reader does not yet include every verse line. This exact
 // primary-text line was checked against Bilara MS AN 5.57 published blob
@@ -43,13 +44,13 @@ test('all 27 units have stable varied exercises with source references and valid
    assert.ok(e.note&&e.prompt&&e.quote);
    assert.match(exerciseSourceUrl(e.ref),/^https:\/\/suttacentral\.net\/(mn19|an5\.57)\/pli\/ms#/);
    assert.ok(readyToSubmit(e,response(e)),e.id);
-   assert.equal(gradeExercise(e,response(e)),e.kind==='compare'?null:true,e.id);
+   assert.equal(gradeExercise(e,response(e)),selfReviewedExercise(e)?null:true,e.id);
    if(e.kind==='type'&&e.language==='pi')assert.ok(normalizeQuote(e.quote).includes(normalizeQuote(e.answers[0])),e.id);
    if(e.kind==='order')assert.equal(normalizeQuote(e.parts.join(' ')),normalizeQuote(e.quote),e.id);
    if(e.kind==='match'){assert.equal(new Set(e.pairs.map(row=>row[1])).size,e.pairs.length,e.id)}
   }
  }
- assert.equal(ids.size,127);assert.deepEqual([...kinds].sort(),['cloze','compare','match','order','type']);
+ assert.equal(ids.size,171);assert.deepEqual([...kinds].sort(),['build','cloze','compare','compose','match','order','type']);
 });
 test('all twenty-seven supplements use cited attested examples, checked against reviewed source notes',()=>{
  assert.equal(Object.keys(foundationChapters).length,14);assert.equal(Object.keys(advancedChapters).length,13);
@@ -116,7 +117,7 @@ test('free translation is self-reviewed only after explicit comparison confirmat
  assert.equal(extendedProgress(l,s).reviewed,0);
  s=reload(l,s);assert.equal(s.extended.active.phase,'feedback');
  s=advanceExtended(l,s);assert.equal(extendedProgress(l,s).reviewed,1);
- assert.equal(extendedProgress(l,s).correct,exercisesFor(l).length-1);
+ assert.equal(extendedProgress(l,s).correct,exercisesFor(l).slice(0,exercisesFor(l).indexOf(e)).filter(x=>!selfReviewedExercise(x)).length);
 });
 test('resuming a paused active exercise does not invalidate historic completion; moving on clears only the active item',()=>{
  const l=guidedLessons[0],s=nextExtended(l,complete(l));
@@ -152,7 +153,7 @@ test('multi-blank practice saves partial work, retries inaccurate responses and 
  const l=lesson('pali-quotation'),base=complete(l);
  const e=exercisesFor(l).find(e=>e.kind==='cloze');
  const es=exercisesFor(l),prior=es.filter(x=>x.id!==e.id);
- const results=Object.fromEntries(prior.map(x=>[x.id,{response:response(x),correct:x.kind==='compare'?null:true,assisted:false,attempts:1,...(x.kind==='compare'?{reviewed:true}:{})}]));
+ const results=Object.fromEntries(prior.map(x=>[x.id,{response:response(x),correct:selfReviewedExercise(x)?null:true,assisted:false,attempts:1,...(selfReviewedExercise(x)?{reviewed:true}:{})}]));
  let s=reload(l,{...base,extended:{version:1,results,active:{id:e.id,phase:'question',response:[],assisted:false}}});
  s=selectExtended(l,s,[e.blanks[0].answer]);s=reload(l,s);
  assert.equal(s.extended.active.response[0],e.blanks[0].answer);
@@ -166,4 +167,59 @@ test('multi-blank practice saves partial work, retries inaccurate responses and 
  assert.equal(s.extended.results[e.id].attempts,2);
  for(const x of prior)assert.equal(s.extended.results[x.id].attempts,1);
  assert.deepEqual(s.answers,base.answers);
+});
+
+test('26 units progress into active Pāli writing; English prompts do not reveal the source answer',()=>{
+ const ids=guidedLessons.slice(1).map(l=>l.id);
+ assert.deepEqual(Object.keys(productionExercises).sort(),ids.sort());
+ const all=Object.values(productionExercises).flat();
+ assert.equal(all.filter(e=>e.kind==='build').length,26);
+ assert.equal(all.filter(e=>e.kind==='compose').length,18);
+ for(const e of all){
+  assert.equal(e.stimulusLanguage,'en',e.id);assert.equal(e.language,'pi',e.id);
+  assert.notEqual(normalizeQuote(e.stimulus),normalizeQuote(e.quote),e.id);
+  if(e.kind==='build'){
+   assert.equal(normalizeQuote(e.blanks.map(b=>b.answer).join(' ')),normalizeQuote(e.quote),e.id);
+   assert.ok(e.blanks.length>=2,e.id);assert.ok(e.blanks.every(b=>b.cue&&b.answer),e.id);
+   assert.equal(gradeExercise(e,response(e)),true,e.id);
+   const wrong=response(e);wrong[0]='incorrect';
+   assert.equal(gradeExercise(e,wrong),false,e.id);
+   assert.equal(readyToSubmit(e,response(e).slice(1)),false,e.id);
+  }else{
+   assert.ok(e.checks.length>=2,e.id);
+   assert.equal(gradeExercise(e,e.quote),null,e.id);
+   assert.equal(gradeExercise(e,'A different response'),null,e.id);
+  }
+ }
+});
+function atExercise(l,e,priorExercises=[]){
+ const base=complete(l),results=Object.fromEntries(priorExercises.map(x=>[x.id,{response:response(x),correct:selfReviewedExercise(x)?null:true,assisted:false,attempts:1,...(selfReviewedExercise(x)?{reviewed:true}:{})}]));
+ return reload(l,{...base,extended:{version:1,results,active:{id:e.id,phase:'question',response:normalizeExerciseResponse(e,null),assisted:false}}});
+}
+test('slot production preserves partial input on reload and requires unaided success',()=>{
+ const l=lesson('pali-sentence'),e=exercisesFor(l).find(e=>e.kind==='build'),prior=exercisesFor(l).filter(x=>x.id!==e.id);
+ let s=atExercise(l,e,prior),old=structuredClone(s.answers);
+ s=reload(l,selectExtended(l,s,['bhagavā']));assert.deepEqual(s.extended.active.response,['bhagavā','','']);
+ assert.equal(submitExtended(l,s),s);
+ s=submitExtended(l,assistExtended(l,selectExtended(l,s,response(e))));
+ assert.equal(s.extended.results[e.id].correct,true);assert.equal(s.extended.results[e.id].assisted,true);
+ assert.ok(extendedProgress(l,s).remaining.includes(e.id));
+ s=advanceExtended(l,reload(l,s));assert.equal(s.extended.active.id,e.id);
+ s=submitExtended(l,selectExtended(l,s,response(e)));s=advanceExtended(l,reload(l,s));
+ assert.equal(extendedProgress(l,s).remaining.length,0);assert.deepEqual(s.answers,old);
+ assert.ok(prior.every(x=>s.extended.results[x.id].attempts===1));
+});
+test('independent Pāli may be revised after comparison without receiving a correctness score',()=>{
+ const l=lesson('pali-sentence'),e=exercisesFor(l).find(e=>e.kind==='compose'),prior=exercisesFor(l).filter(x=>x.id!==e.id);
+ let s=atExercise(l,e,prior);const before=extendedProgress(l,s);
+ s=submitExtended(l,selectExtended(l,s,'bhikkhū bhagavā āmantesi'));
+ assert.equal(s.extended.results[e.id].correct,null);
+ assert.equal(extendedProgress(l,s).reviewed,before.reviewed);
+ s=reload(l,reviseExtended(l,s));
+ assert.equal(s.extended.active.phase,'question');assert.equal(s.extended.active.assisted,true);assert.equal(s.extended.active.response,'bhikkhū bhagavā āmantesi');
+ s=submitExtended(l,selectExtended(l,s,e.quote));assert.equal(s.extended.results[e.id].correct,null);assert.equal(s.extended.results[e.id].attempts,2);
+ assert.equal(extendedProgress(l,s).reviewed,before.reviewed);
+ s=advanceExtended(l,reload(l,s));
+ assert.equal(extendedProgress(l,s).reviewed,before.reviewed+1);assert.equal(extendedProgress(l,s).correct,before.correct);
+ assert.equal(extendedProgress(l,s).remaining.length,0);
 });

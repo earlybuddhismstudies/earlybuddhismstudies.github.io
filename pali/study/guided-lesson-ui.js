@@ -1,13 +1,13 @@
 import {createAnswerExercise} from './course-exercise.js?v=lesson-1';
-import {lessonQuestion,selectLessonAnswer,revealLessonHelp,submitLessonAnswer,continueLessonSession,lessonSessionSummary} from './lesson-session.js?v=coursebook-3';
+import {lessonQuestion,selectLessonAnswer,revealLessonHelp,submitLessonAnswer,continueLessonSession,lessonSessionSummary} from './lesson-session.js?v=coursebook-4';
 import {courseStages,stageForLesson} from './course-outline.js?v=language-only-1';
 import {createStepDepth} from './lesson-material.js?v=coursebook-1';
 
 import {foundationChapters} from './lesson-chapter-foundations.js?v=1';
 import {advancedChapters} from './lesson-chapter-advanced.js?v=1';
-import {exercisesFor,exerciseSourceUrl} from './lesson-exercise-bank.js?v=2';
-import {extendedProgress,nextExtended,selectExtended,assistExtended,submitExtended,advanceExtended,pauseExtended} from './lesson-extended.js?v=2';
-import {createExtendedExercise} from './lesson-extended-ui.js?v=2';
+import {exercisesFor,exerciseSourceUrl} from './lesson-exercise-bank.js?v=3';
+import {extendedProgress,nextExtended,selectExtended,assistExtended,submitExtended,advanceExtended,reviseExtended,pauseExtended} from './lesson-extended.js?v=3';
+import {createExtendedExercise} from './lesson-extended-ui.js?v=3';
 import {chapterText} from './lesson-chapter-text.js?v=1';
 import {chapterPracticeProgress,nextChapterReview,selectChapterReview,assistChapterReview,submitChapterReview} from './lesson-mastery.js?v=1';
 
@@ -96,6 +96,22 @@ function chapter(lesson,focus=false,wordBank){
   const depth=createStepDepth(step,true);if(depth)part.append(depth);
   const cite=source(lesson,false,step);if(cite.tagName==='DETAILS')cite.open=true;part.append(cite);article.append(part);
  }
+ if(exercisesFor(lesson).some(e=>e.kind==='build')){
+  const methods={
+   sounds:'Start by recovering the noun and verb from headword cues. Check long vowels, the ending of the subject and the precise printed spelling.',
+   sentences:'Identify the subject and predicate of the English cue, then decide which noun is the object or location. Inflect a headword for its role instead of simply copying the dictionary form.',
+   roles:'Work through person, number and case before writing. Keep agreement within a noun group; a word describing the subject must not be inflected as though it described the object.',
+   forms:'Decide which action is finite and who performs it. Choose person, number, tense or mood, and make any non-finite form depend on the appropriate finite predicate.',
+   joins:'Build each grammatical group before joining it. Check the boundary of compounds, particles and quotations; re-read the assembled clauses to see what the connecting words do.',
+   reading:'Use the recurring reflection as a grammatical pattern. When changing the vocabulary or the number of the subject, identify the forms that must change and those that stay the same.',
+   deeper:'Start from the main finite predicates and their subjects. Then add the relative reference, condition or participial circumstance; make sure each part keeps its own grammatical relationships.',
+   independent:'Make a structural draft of the intended meaning. Write the Pāli clause by clause, check agreement and verb forms, and only then compare the complete expression with the cited passage.'
+  };
+  const practice=el('section','','ps-chapter-section ps-production-method');
+  practice.append(el('h3','Writing Pāli yourself'),el('p',methods[stageForLesson(lesson.id)?.id]||methods.sentences),
+   el('p','In guided production, you supply the forms for a specified grammatical pattern without seeing the source sentence. In independent composition, you write a whole expression and compare it with an attested model; revise it if needed. The model is not a claim that only that word order is grammatical.'));
+  article.append(practice);
+ }
  const recap=el('section','','ps-chapter-section');recap.append(el('h3','Key points to remember'));
  const list=el('ul','','ps-lesson-recap');for(const text of lesson.recap||[])list.append(el('li',text));recap.append(list);
  article.append(recap);if(wordBank)article.append(wordBank);return article;
@@ -118,7 +134,7 @@ function reviewStatus(lesson,session){
 function variedStatus(lesson,session){
  const p=extendedProgress(lesson,session);
  if(!p.total)return '';
- return p.correct+'/'+p.assessed+' additional exercises passed'+(p.comparisons?' · '+p.reviewed+'/'+p.comparisons+' translations reviewed':'');
+ return p.correct+'/'+p.assessed+' additional exercises passed'+(p.comparisons?' · '+p.reviewed+'/'+p.comparisons+' free responses reviewed':'');
 }
 function hasActive(session){return !!(session?.review?.active||session?.extended?.active)}
 function afterCore(lesson,session){
@@ -136,11 +152,11 @@ export function createCourseOverview({progress,lesson,onChoose,onContinue,onSkip
  const completed=progress.filter(row=>row.completed).length,skipped=progress.filter(row=>row.skipped).length,row=progress.find(row=>row.lesson.id===lesson?.id);
  const continuing=row?.session&&(row.session.phase!=='complete'||hasActive(row.session)),allComplete=completed===progress.length;
  const varied=progress.map(row=>extendedProgress(row.lesson,row.session));const totalVaried=varied.reduce((n,p)=>n+p.assessed,0),passedVaried=varied.reduce((n,p)=>n+p.correct,0),totalTranslations=varied.reduce((n,p)=>n+p.comparisons,0),reviewedTranslations=varied.reduce((n,p)=>n+p.reviewed,0);
- section.append(el('p','From words and forms to closer reading','ps-course-label'),el('h2','Learn Pāli step by step'),el('p','Read a complete lesson on sounds, vocabulary or grammar, then practise interactively using early Buddhist texts. Then apply the material in writing, text reconstruction, grammar matching and translation. At the ends of major sections, use several skills together in longer authentic passages. Repeat exercises that need more work or move on when you choose.','ps-lesson-goal'));
+ section.append(el('p','From words and forms to closer reading','ps-course-label'),el('h2','Learn Pāli step by step'),el('p','Read a complete lesson on sounds, vocabulary or grammar, then practise interactively using early Buddhist texts. Then apply the material in writing, text reconstruction, grammar matching, guided sentence production and independent composition. At the ends of major sections, use several skills together in longer authentic passages. Repeat exercises that need more work or move on when you choose.','ps-lesson-goal'));
  const summary=el('div','','ps-lesson-progress');
  const bar=el('progress');bar.max=progress.length;bar.value=completed;bar.setAttribute('aria-label',completed+' of '+progress.length+' first practice rounds completed');
  summary.append(el('p',completed+' of '+progress.length+' first practice rounds completed'+(skipped?' · '+skipped+' skipped':''),'ps-lesson-saved'),bar);section.append(summary);
- if(totalVaried)section.append(el('p',passedVaried+'/'+totalVaried+' additional assessed exercises passed · '+reviewedTranslations+'/'+totalTranslations+' translations self-reviewed','ps-lesson-meta'));
+ if(totalVaried)section.append(el('p',passedVaried+'/'+totalVaried+' additional assessed exercises passed · '+reviewedTranslations+'/'+totalTranslations+' translations and compositions self-reviewed','ps-lesson-meta'));
  if(reviewPanel)section.append(reviewPanel);
  const next=el('section','','ps-lesson-recommended');
  if(lesson){
@@ -210,7 +226,7 @@ export function createGuidedLesson({lesson,session,history=[],courseProgress=[],
   const heading=el('h2',practice.remaining.length?'First practice round complete':varied.remaining.length?'Core practice complete':'Chapter practice complete');heading.id='lesson-heading';heading.tabIndex=-1;
   section.append(el('p',summary.completed+' of '+summary.total+' questions practised','ps-course-label'),heading,el('p',lesson.completionText),el('p',reviewStatus(lesson,session),'ps-lesson-result'));
   if(varied.total)section.append(el('p',variedStatus(lesson,session),'ps-lesson-result'));
-  if(varied.remaining.length&&!practice.remaining.length)section.append(el('p','Apply the chapter through writing, grammatical analysis, text reconstruction and translation. Choose varied practice or move on when you wish.','ps-lesson-note'));
+  if(varied.remaining.length&&!practice.remaining.length)section.append(el('p','Apply the chapter through writing, grammatical analysis, text reconstruction, translation and sentence composition. Choose varied practice or move on when you wish.','ps-lesson-note'));
   if(practice.remaining.length)section.append(el('p','Keep practising the questions you missed or answered with help. You may move on instead and return later.','ps-lesson-note'));
   const actions=el('div','','ps-lesson-actions');
   if(practice.remaining.length)actions.append(button('Practise the remaining core questions',()=>{persist(nextChapterReview(lesson,session));onRender()},true));
@@ -270,7 +286,8 @@ export function createGuidedLesson({lesson,session,history=[],courseProgress=[],
    onChange:value=>persist(selectExtended(lesson,session,value)),
    onAssist:()=>persist(assistExtended(lesson,session)),
    onSubmit:()=>{persist(submitExtended(lesson,session));onRender()},
-   onContinue:()=>{persist(advanceExtended(lesson,session));onRender()}
+   onContinue:()=>{persist(advanceExtended(lesson,session));onRender()},
+   onRevise:()=>{persist(reviseExtended(lesson,session));onRender()}
   }));
   section.append(studyReference(lesson,()=>persist(assistExtended(lesson,session))));
   const actions=el('div','','ps-lesson-actions');

@@ -10,9 +10,9 @@ import {data,openStudy,lookup,verses,norm,words} from '/assets/pali-db.js';
 import {createAnswerExercise} from './course-exercise.js?v=lesson-1';
 import {nextCourseItem,postponeCourseItems,resumeCourseItems,deferredCourseItems} from './course-queue.js?v=controls-1';
 import {guidedLessons} from './guided-lessons.js?v=language-only-1';
-import {normalizeLessonSession,startLessonSession,lessonQuestion} from './lesson-session.js?v=coursebook-3';
-import {lessonCourseProgress,recommendedLesson,followingLesson,skipLesson,restoreLesson} from './lesson-course.js?v=coursebook-3';
-import {createCourseOverview,createLessonOverview,createGuidedLesson,lessonSources} from './guided-lesson-ui.js?v=coursebook-4';
+import {normalizeLessonSession,startLessonSession,lessonQuestion} from './lesson-session.js?v=coursebook-4';
+import {lessonCourseProgress,recommendedLesson,followingLesson,skipLesson,restoreLesson} from './lesson-course.js?v=coursebook-4';
+import {createCourseOverview,createLessonOverview,createGuidedLesson,lessonSources} from './guided-lesson-ui.js?v=coursebook-5';
 import {buildGuidedBanks,introducedSkills,guidedReviewSummary,uniqueSkills,skillAssessmentEvents} from './lesson-skill-map.js?v=1';
 import {createGuidedReviewPanel,createLessonWordBank} from './lesson-skill-ui.js?v=1';
 import {createTypedInflectionExercise} from './typed-inflection-ui.js?v=1';
@@ -635,7 +635,7 @@ function setupPage(){
   const lesson=tab==='course'?courseRecommendation():currentLesson();railTitle('Course support');
   details.append(node('h3','Your learning goal'),p(lesson?.goal||'Choose a unit from the course path to continue.'));
   if(lesson){const refs=node('details');refs.append(node('summary','Sources for this unit'));for(const item of lessonSources(lesson)){refs.append(a(item.label,item.url));if(item.note)refs.append(p(item.note));else refs.append(node('br'))}details.append(refs)}
-  const method=node('details');method.append(node('summary','How the course works'),p('Read a complete chapter on sounds, vocabulary or grammar, then start interactive practice using early Buddhist texts.'),p('After core questions, practise writing Pāli, short English glosses, grammar matching, source-text reconstruction and translation comparison. Missed or assisted assessed items recur; longer translations are self-reviewed. Read the chapter again whenever you need it, or move on whenever you choose.'),p('Skip any unfinished unit and return to it later. Skipping keeps its answers and does not count as completion.'),p('Chapter answers do not automatically mark vocabulary or grammar as mastered. The word bank explicitly practises shared vocabulary and written inflection skills; the course review uses their existing schedule.'),p('Your course and skill records are saved for the current profile in this browser.'));
+  const method=node('details');method.append(node('summary','How the course works'),p('Read a complete chapter on sounds, vocabulary or grammar, then start interactive practice using early Buddhist texts.'),p('After core questions, practise writing Pāli, short English glosses, grammar matching, source-text reconstruction, translation and Pāli sentence production. Missed or assisted assessed items recur; free translations and original Pāli responses are self-reviewed against source models. Read the chapter again whenever you need it, or move on whenever you choose.'),p('Skip any unfinished unit and return to it later. Skipping keeps its answers and does not count as completion.'),p('Chapter answers do not automatically mark vocabulary or grammar as mastered. The word bank explicitly practises shared vocabulary and written inflection skills; the course review uses their existing schedule.'),p('Your course and skill records are saved for the current profile in this browser.'));
   const resources=node('details');resources.append(node('summary','More practice'),a('Skill practice','#practice'),node('br'),a('My knowledge','#knowledge'),node('br'),a('Sutta Reading','#studio'));
   details.append(method,resources);return
  }
