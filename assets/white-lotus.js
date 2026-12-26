@@ -57,7 +57,8 @@ function collection(rail,legacy,title){
  menu.addEventListener('click',e=>{if(mobile.matches&&e.target.closest('a'))menu.open=false});
  place();
 }
-const conceptArt = new Map([["sallekha","A carpenter smoothing rough wood symbolizes ethical refinement"],
+const conceptArt = new Map([
+ ["passaddhi","Symbolic drawing of a calm cross-legged Buddhist monk beneath a mature tree, in fine warm grey-brown pen strokes."],["sallekha","A carpenter smoothing rough wood symbolizes ethical refinement"],
  ["chanda","A woman planting a seed symbolizes the wish to act"],
  ["dhatu","Stone, water, flame and windblown grass symbolize the elements"],
  ["nekkhamma","A monk with an alms bowl and a distant palace symbolize renunciation"],
