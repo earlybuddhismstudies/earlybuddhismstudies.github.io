@@ -474,18 +474,11 @@ jobs:
         run: |
           python3 -m unittest discover -s scripts -p test_research_work.py
           python3 scripts/research_work.py build --queue research-queue/index.json --state scripts/research-work.json --out research-work --expected-queue-revision "$GITHUB_SHA"
-          python3 scripts/research_work.py build --queue research-queue/index.json --state scripts/research-work.json --out research-work-sanna --study concept/sanna --category register --expected-queue-revision "$GITHUB_SHA"
       - uses: actions/upload-artifact@v4
         with:
           retention-days: 1
           name: research-work
           path: research-work/
-          if-no-files-found: error
-      - uses: actions/upload-artifact@v4
-        with:
-          retention-days: 1
-          name: research-work-sanna
-          path: research-work-sanna/
           if-no-files-found: error
       - name: Assemble complete context for the selected research tasks
         env:
@@ -495,7 +488,6 @@ jobs:
         run: |
           python3 -m unittest discover -s scripts -p test_research_context.py
           python3 scripts/research_context.py --out "$RUNNER_TEMP/research-context"
-          python3 scripts/research_context.py --study concept/sanna --category register --out "$RUNNER_TEMP/research-context-sanna"
           python3 - <<'PY'
           import os, subprocess, sys
           study = os.environ.get('CONTEXT_STUDY', '').strip()
@@ -527,13 +519,6 @@ jobs:
           path: ${{ runner.temp }}/research-context/
           if-no-files-found: warn
       - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          retention-days: 1
-          name: research-context-sanna
-          path: ${{ runner.temp }}/research-context-sanna/
-          if-no-files-found: warn
-      - uses: actions/upload-artifact@v4
         if: always() && (inputs.context_study || inputs.context_category || inputs.context_uids)
         with:
           retention-days: 1
@@ -557,10 +542,6 @@ jobs:
           python3 -m unittest discover -s scripts -p test_checkpoint_witnesses.py
       - uses: actions/download-artifact@v4
         with:
-          name: research-context-sanna
-          path: context-sanna
-      - uses: actions/download-artifact@v4
-        with:
           name: research-relations
           path: relations
       - name: Search pinned Chinese Āgama XML and reuse the index for checkpoint witnesses
@@ -570,18 +551,12 @@ jobs:
           git -C /tmp/cbeta fetch --depth 1 --filter=blob:none origin 7a838f655fbcc8232caccf9c155857e658452779
           git -C /tmp/cbeta sparse-checkout set --no-cone /T/T01/T01n0001.xml /T/T01/T01n0026.xml /T/T02/T02n0099.xml /T/T02/T02n0100.xml /T/T02/T02n0101.xml /T/T02/T02n0125.xml
           git -C /tmp/cbeta checkout -q --detach FETCH_HEAD
-          python3 scripts/agama_definitions.py /tmp/cbeta definition-summaries agama-definitions context-sanna relations/parallel-index.json checkpoint-witnesses
+          python3 scripts/agama_definitions.py /tmp/cbeta definition-summaries agama-definitions
       - uses: actions/upload-artifact@v4
         with:
           retention-days: 1
           name: agama-definitions
           path: agama-definitions/
-          if-no-files-found: error
-      - uses: actions/upload-artifact@v4
-        with:
-          retention-days: 1
-          name: checkpoint-witnesses
-          path: checkpoint-witnesses/
           if-no-files-found: error
   witnesses:
     needs: priorities
