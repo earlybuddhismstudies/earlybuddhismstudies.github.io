@@ -51,6 +51,21 @@ def select(load, revision, pin, refs, links=False):
     return result
 
 
+def compact(result):
+    """Share only exact source text. Never inherit another witness's assessment."""
+    first, rows = {}, {}
+    for ref, card in result['segments'].items():
+        row = {k:v for k,v in card.items()
+               if k not in ('studies','memory','notes','evidence') or v != []}
+        if card['original'] and card['sha256']:
+            source = first.setdefault((card['sha256'],card['original']),ref)
+            if source != ref:
+                del row['original'],row['sha256']
+                row['same_text_as'] = source
+        rows[ref] = row
+    return dict(result, segments=rows)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('artifact', type=Path, help='ZIP or extracted artifact directory')
@@ -58,6 +73,8 @@ def main():
     parser.add_argument('pin', help='Verified Bilara commit')
     parser.add_argument('refs', nargs='+')
     parser.add_argument('--links', action='store_true', help='Include each linked record once')
+    parser.add_argument('--compact', action='store_true',
+                        help='Omit empty lists on cards and share only identical originals and hashes')
     args = parser.parse_args()
     def read(get):
         return select(lambda name: json.loads(get(name)), args.revision, args.pin, args.refs, args.links)
@@ -69,7 +86,8 @@ def main():
                 result = read(archive.read)
     except (ValueError, KeyError, TypeError, AttributeError, OSError, BadZipFile) as exc:
         parser.error(str(exc))
-    sys.stdout.buffer.write(json.dumps(result,ensure_ascii=False,separators=(',',':')).encode()+b'\n')
+    output = compact(result) if args.compact else result
+    sys.stdout.buffer.write(json.dumps(output,ensure_ascii=False,separators=(',',':')).encode()+b'\n')
     return int(bool(result['missing'] or result['unresolved'] or result.get('missing_memory')))
 
 

@@ -85,3 +85,26 @@ class SegmentTests(unittest.TestCase):
         cards['mn1:1']['original']='changed'
         with self.assertRaises(ValueError):
             select(get,rev,pin,['mn1:1'])
+
+    def test_compact_keeps_witness_context(self):
+        from read_segments import compact
+        rows = {r:m.segment(r,t,'a',[],[],[],[]) for r,t in
+                [('sn1:1','same'),('sn2:1','same'),('sn3:1','same '),
+                 ('sn4:1',None),('sn5:1',None)]}
+        rows['sn1:1']['notes'] = [{'status':'provisional'}]
+        rows['sn2:1']['evidence'] = [{'role':'contrary'}]
+        result = compact(dict(segments=rows,unresolved=['sn4:1','sn5:1']))
+        self.assertEqual(result['unresolved'],['sn4:1','sn5:1'])
+        out = result['segments']
+        self.assertEqual(out['sn2:1']['same_text_as'],'sn1:1')
+        self.assertNotIn('notes',out['sn2:1'])
+        for key,row in out.items():
+            restored = dict(notes=[],evidence=[],memory=[],studies=[])
+            restored.update(row)
+            if 'same_text_as' in restored:
+                source = out[restored.pop('same_text_as')]
+                for field in ('original','sha256'):
+                    restored[field] = source[field]
+            self.assertEqual(restored,rows[key])
+        self.assertIn('original',out['sn3:1'])
+        self.assertIn('original',out['sn5:1'])

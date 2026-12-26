@@ -50,3 +50,10 @@ memory is needed. Each record appears once. Exit 1 returns a partial selection
 with gaps listed explicitly. Exit 2 means the input failed validation.
 Check recheck flags and open the full sources independently. Missing addresses
 do not demonstrate absence. The report cannot authorize a task or a conclusion.
+
+For repeated passages use --compact. On each card an absent studies, memory,
+notes or evidence list means an empty list. A same_text_as pointer supplies
+only the exact original and its SHA-256 from the first matching address in
+this selection. Never transfer speaker, context, translation, evidence or
+review status. Each address retains its own link. Unresolved addresses
+stay separate. Omit --compact for the full standalone cards.
