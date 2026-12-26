@@ -21,15 +21,6 @@ on:
           - thematic
           - page
           - pali
-  push:
-    paths:
-      - 'scripts/research_orchestrator.py'
-      - 'scripts/research-orchestrator.md'
-      - '.github/workflows/research-orchestrator.yml'
-      - 'scripts/research-work.json'
-      - '_research-memory/events.jsonl'
-      - '_page_requests/**'
-
 permissions:
   contents: read
 
