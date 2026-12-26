@@ -27,32 +27,55 @@ def fetch(code,sha):
     return raw
 
 
-def display(folder,uid,focus=None):
-    info = json.loads((folder/'sources.json').read_text())
-    if info['commit']!=PIN or uid not in info['lookup']:
-        raise ValueError('Check revision or discourse identifier')
-    sid = info['lookup'][uid]
-    row = info['divisions'][sid]
-    code = sid.split(':')[0]
-    if uid not in row['members'] or row['source_id']!=sid:
-        raise ValueError('Wrong discourse membership')
-    record = info['files'][code]
-    if record['path']!=path_for(code):
-        raise ValueError('Wrong file')
+def display_many(folder,uids,focus=None):
+    """Read a bounded batch once per pinned XML file and per shared division."""
+    uids=list(uids)
+    if not 1<=len(uids)<=16 or (focus is not None and len(uids)!=1):
+        raise ValueError('Choose 1–16 witnesses or a single focused witness')
+    info=json.loads((folder/'sources.json').read_text())
+    if info['commit']!=PIN:
+        raise ValueError('Check revision')
+    wanted,records={},{}
+    for uid in uids:
+        if uid not in info['lookup']:
+            raise ValueError('Unknown discourse identifier')
+        sid=info['lookup'][uid]
+        row=info['divisions'][sid]
+        code=sid.split(':')[0]
+        if uid not in row['members'] or row['source_id']!=sid:
+            raise ValueError('Wrong discourse membership')
+        record=info['files'][code]
+        if record['path']!=path_for(code) or FILES.get(record['collection'])!=code:
+            raise ValueError('Wrong file')
+        records[code]=record
+        wanted[sid]=row
     with tempfile.TemporaryDirectory() as name:
-        target = Path(name)
-        (target/(code+'.xml')).write_bytes(fetch(code,record['sha256']))
-        (_,blocks), = iter_documents(target,{'records':[record]},{sid:row})
-    print('CBETA · Taishō ·',PIN,record['path'],row['start'],row['end'])
-    print('Source division:',', '.join(row['members']))
-    if focus:
-        i = [k for k,_ in blocks].index(focus)
-        blocks = blocks[max(i-1,0):i+2]
-    for key,text in blocks:
-        print(key,text.replace('\ufffc','[XML barrier]'))
+        target=Path(name)
+        for code,record in records.items():
+            (target/(code+'.xml')).write_bytes(fetch(code,record['sha256']))
+        documents=dict(iter_documents(target,{'records':list(records.values())},wanted))
+    # No partial display if an edition or boundary check fails.
+    for sid,row in wanted.items():
+        record=records[sid.split(':')[0]]
+        blocks=documents[sid]
+        if focus:
+            i=[k for k,_ in blocks].index(focus)
+            blocks=blocks[max(i-1,0):i+2]
+        print('CBETA · Taishō ·',PIN,record['path'],row['start'],row['end'])
+        print('Source division:',', '.join(row['members']))
+        for key,text in blocks:
+            print(key,text.replace('\ufffc','[XML barrier]'))
+
+
+def display(folder,uid,focus=None):
+    display_many(folder,[uid],focus)
 
 
 if __name__=='__main__':
-    if len(sys.argv) not in (2,3):
-        raise SystemExit('python3 agama_reader.py ma102 [block-id]')
-    display(Path(__file__).resolve().parent,*sys.argv[1:])
+    folder=Path(__file__).resolve().parent
+    if sys.argv[1:2]==['--batch']:
+        display_many(folder,sys.argv[2:])
+    elif len(sys.argv) in (2,3):
+        display(folder,*sys.argv[1:])
+    else:
+        raise SystemExit('python3 agama_reader.py ma102 [block-id] | --batch UID [UID ...]')

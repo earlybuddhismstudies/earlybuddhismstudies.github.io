@@ -72,3 +72,56 @@ class Agama(unittest.TestCase):
         raw = '<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:cb="http://www.cbeta.org/ns/1.0" xml:id="T01n0001"><text><body><lb n="0001a01" ed="T"/><cb:div type="jing"><cb:mulu type="經">2 名</cb:mulu><p xml:id="p">文</p></cb:div></body></text></TEI>'
         rows,skipped = a.index['divisions'](raw.encode(),'da')
         self.assertEqual((rows[0]['members'],skipped),(['da2'],0))
+
+
+class BatchReader(unittest.TestCase):
+    def setUp(self):
+        import agama_reader as reader
+        from unittest.mock import patch
+        from contextlib import redirect_stdout
+        import io
+        self.reader=reader
+        self.root=Path(self.enterContext(tempfile.TemporaryDirectory()))
+        code='T02n0099'
+        xml=('<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:cb="http://www.cbeta.org/ns/1.0" '
+             'xml:id="T02n0099"><text><body>'
+             '<cb:div><cb:mulu type="經">1</cb:mulu><p xml:id="p1">甲</p></cb:div>'
+             '<cb:div><cb:mulu type="經">3</cb:mulu><p xml:id="p3">乙</p></cb:div>'
+             '</body></text></TEI>').encode()
+        self.fetch=self.enterContext(patch.object(reader,'fetch',return_value=xml))
+        self.output=self.enterContext(redirect_stdout(io.StringIO()))
+        self.info=dict(commit=reader.PIN,files={code:dict(path=reader.path_for(code),
+                       collection='sa',sha256=reader.digest(xml))},lookup={},divisions={})
+        for n,members in [('1',['sa1','sa2']),('3',['sa3'])]:
+            sid=code+':'+n
+            self.info['lookup'].update({u:sid for u in members})
+            self.info['divisions'][sid]=dict(source_id=sid,members=members,
+                                             paragraph_ids=['p'+n],start=n,end=n)
+        self.save()
+
+    def save(self):
+        a.save(self.root/'sources.json',self.info)
+
+    def test_one_fetch_shared_divisions_and_requested_order(self):
+        self.reader.display_many(self.root,['sa3','sa2','sa1','sa3'])
+        self.fetch.assert_called_once()
+        s=self.output.getvalue()
+        self.assertEqual(s.count('Source division:'),2)
+        self.assertLess(s.index('p3 乙'),s.index('p1 甲'))
+
+    def test_invalid_batch_before_fetch(self):
+        for uids in ([],['sa1']*17,['sa1','missing']):
+            with self.assertRaises(ValueError):
+                self.reader.display_many(self.root,uids)
+        self.fetch.assert_not_called()
+
+    def test_no_partial_output(self):
+        self.info['divisions']['T02n0099:3']['paragraph_ids']=['wrong']
+        self.save()
+        with self.assertRaises(ValueError):
+            self.reader.display_many(self.root,['sa1','sa3'])
+        self.assertEqual(self.output.getvalue(),'')
+
+    def test_single_focus(self):
+        self.reader.display(self.root,'sa1','p1')
+        self.assertIn('p1 甲',self.output.getvalue())

@@ -219,7 +219,7 @@ def main(repo,briefs,out):
         shutil.copyfile(HERE/name,out/name)
     studies = {}
     md = ['# Chinese Āgama definition searches','',base['revision'],'',
-          'Open one summary.md first. To read a full division run python3 agama_reader.py ma102 from this directory. Add a block ID for adjacent context. The reader retrieves CBETA XML from GitHub on demand and validates the pinned file. It requires internet access. Check apparatus and omitted readings in the linked original.',
+          'Open one summary.md first. To read a full division run python3 agama_reader.py ma102 from this directory. Add a block ID for adjacent context. For up to 16 complete witnesses together use python3 agama_reader.py --batch sa1214 sa-2.230 ea35.9. Each pinned XML file is fetched once per batch and shared divisions appear once. The reader retrieves CBETA XML from GitHub on demand and validates the pinned file. It requires internet access. Check apparatus and omitted readings in the linked original.',
           'CBETA · Taishō T 1, 26, 99, 100, 101 and 125 · '+PIN,
           'Each pairs.json retains the direct SC Data relations including anchors. A combined division can cover several numbers. Its hits cannot be assigned to an individual member automatically.',
           'Filter candidates.jsonl by source, term or cue. Join source to sources.json divisions. The line number points to the XML block opening. Broad marks blocks matched only by single characters or terms shared across profiles. Treat all terms as provisional search prompts.',
