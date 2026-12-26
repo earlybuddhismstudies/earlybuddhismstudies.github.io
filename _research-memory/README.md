@@ -52,6 +52,8 @@ Use gates.json only for routine scans. automated-only means the technical scan f
 
 ## Primary-text retrieval and source dependencies
 
+Start with [EBS Research Gateway](research-gateway.md), which orchestrates the existing revision-matched indexes, local witness locations and technical retrieval gap logging.
+
 See [Primary Text Corpus](primary-text-corpus.md) and [version-pinned source registry](primary-sources.json). Reuse published or local-only source indexes as appropriate. The optional graph lookup links exact original-text references and broader discourse leads to the current propagation graph. It does not create, revise, or approve findings; use the existing queue, findings and review ledger and retain opposing evidence. No new schedule or AI call is required.
 
 For expanded parallel locations, variant apparatus and a revision-matched historical source review, see [Parallel corpus](parallel-corpus.md). Reuse its metadata-only archive and source-unit leads without creating duplicate review decisions.

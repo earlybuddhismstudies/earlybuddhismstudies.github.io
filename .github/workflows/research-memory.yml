@@ -3,6 +3,12 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      gateway_ref:
+        description: Optional public canonical UID or segment for an EBS-first retrieval packet
+        required: false
+        type: string
+        default: ""
 permissions:
   contents: read
 jobs:
@@ -30,9 +36,28 @@ jobs:
           python3 -m unittest discover -s scripts -p test_research_propagation.py
           python3 scripts/research_propagation.py
           python3 research-memory/propagation/lookup.py --stats
+          python3 -m unittest discover -s scripts -p test_research_gateway.py
       - uses: actions/upload-artifact@v4
         with:
           name: research-memory
           path: research-memory/
           if-no-files-found: error
 
+      - name: Optional EBS Research Gateway query
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.gateway_ref != '' }}
+        env:
+          GATEWAY_REF: ${{ inputs.gateway_ref }}
+        run: |
+          set -euo pipefail
+          # Ref input is parsed as a literal, never a shell expression or private question.
+          python3 -c 'import sys; sys.path.insert(0,"scripts"); from research_gateway import normalize_ref; normalize_ref(sys.argv[1])' "$GATEWAY_REF"
+          python3 scripts/research_gateway.py --cache "$RUNNER_TEMP/ebs-gateway" prepare
+          python3 scripts/research_gateway.py --cache "$RUNNER_TEMP/ebs-gateway" query --ref "$GATEWAY_REF" --memory research-memory --limit 12 --no-gap-log > research-gateway-query.json
+          python3 -c 'import json; d=json.load(open("research-gateway-query.json")); assert all(k in d["layers"] for k in ("primary","parallel","research_memory")), d["gaps"]'
+      - uses: actions/upload-artifact@v4
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.gateway_ref != '' }}
+        with:
+          name: research-gateway-query
+          path: research-gateway-query.json
+          if-no-files-found: error
+          retention-days: 7
