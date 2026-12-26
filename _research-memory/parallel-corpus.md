@@ -44,3 +44,7 @@ Check the EBS revision and source versions. Review high-impact exact apparatus a
 ### Unresolved candidate triage (2026-12-26)
 
 `unresolved-triage-20261226.json` groups 319 findings into 465 distinct target IDs; 26 are priority-1 catalogue full relations on an evidence reference, 260 require full-relation context checks, 113 are resembling/identity leads and 66 are provisionally classified outside early-sutta evidence. The classification is mechanical triage, not a review result. Check witnesses with the existing corpus and task packets, verify fragment identity and passage overlap before using evidence, preserve mismatches and never substitute later Abhidhamma references for early sutta evidence. Recompute against the next graph snapshot; do not silently close outstanding tasks.
+
+### Priority-1 manual witness review (2026-12-26)
+
+`priority-parallel-review-20261226.json` records the first 26 target IDs from the previously frozen triage: seven bounded primary-passage readings, sixteen SHT bibliographic group/fragment locations, and three unretrieved original bodies. The public [review](../study/source-context-audit.html#priority-parallel-review-20261226) links exact source locations and affected theses. Retain all unresolved candidates until the precise evidence passage is read; bibliographic location is not scholastic completion. Reuse scoped findings only against checked source revisions, never a catalogue relation alone. No evidence grades or schedules changed.
