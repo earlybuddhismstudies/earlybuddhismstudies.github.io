@@ -124,6 +124,7 @@ jobs:
     permissions:
       contents: write
     steps:
+      - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with:
           name: parallel-corpus-metadata
@@ -144,4 +145,59 @@ jobs:
             gh release create "$tag" --target "$GITHUB_SHA" --draft --latest=false --title "Parallel Corpus metadata — $tag" --notes "Version-pinned direct relations, source locations and apparatus metadata only. No raw restricted texts, inferred alignment or automatic evidence judgment. See stats.json and the EBS source registry."
           fi
           gh release upload "$tag" parallel-release/parallel-corpus.tar.gz parallel-release/stats.json --clobber
+          gh release edit "$tag" --draft=false --latest=false
+
+  witness-audit-archive:
+    needs: audit
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: witness-audit-archive
+      cancel-in-progress: false
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: witness-audit
+          path: witness-release
+      - uses: actions/download-artifact@v4
+        with:
+          name: nikaya-witnesses
+          path: witness-release
+      - uses: actions/download-artifact@v4
+        with:
+          name: sanskrit-review
+          path: witness-release
+      - name: Package metadata-only witness audit
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, pathlib
+          required = ('witness-audit.json', 'nikaya-witnesses.json', 'sanskrit-review.json')
+          for name in required:
+              data = json.loads(pathlib.Path('witness-release', name).read_text())
+              if not isinstance(data, dict) or not data.get('scope'):
+                  raise SystemExit('invalid metadata report: '+name)
+          PY
+          tar -czf witness-release/witness-audit-metadata.tar.gz -C witness-release witness-audit.json nikaya-witnesses.json sanskrit-review.json
+          fingerprint=$(sha256sum witness-release/witness-audit.json witness-release/nikaya-witnesses.json witness-release/sanskrit-review.json scripts/witness_audit.py scripts/nikaya_witnesses.py scripts/sanskrit_review.py | sha256sum | cut -c1-20)
+          echo "witness-audit-v1-$fingerprint" > witness-release/tag.txt
+      - name: Publish durable metadata archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          tag=$(cat witness-release/tag.txt)
+          if state=$(gh release view "$tag" --json isDraft --jq .isDraft 2>/dev/null); then
+            if [ "$state" = false ]; then
+              echo "An immutable witness-audit archive for these inputs already exists."
+              exit 0
+            fi
+          else
+            gh release create "$tag" --target "$GITHUB_SHA" --draft --latest=false --title "Witness audit metadata — $tag" --notes "Version-pinned Sanskrit, Tibetan and Nikāya witness-audit metadata only. No raw restricted texts, passage alignment or automatic evidence judgment."
+          fi
+          gh release upload "$tag" witness-release/witness-audit-metadata.tar.gz --clobber
           gh release edit "$tag" --draft=false --latest=false

@@ -30,6 +30,8 @@ If current EBS checkout and compatible data cannot be accessed, explicitly state
 
 ## Chinese, Tibetan, Sanskrit and other local-only witnesses
 
+The Sanskrit/Tibetan witness-audit workflow now also publishes a versioned **metadata-only** release (`witness-audit-v1-*`) containing the witness audit, Nikāya witness coverage and Sanskrit review reports. The archive contains no raw restricted text and does not convert a catalogue candidate into a verified parallel. It is an additional durable input for gap triage; the direct-parallel archive remains the source for exact relation and location metadata.
+
 The versioned [source registry](primary-sources.json) and [parallel corpus](parallel-corpus.md) already cover exact file candidates, source revisions, direct relations, combined divisions and many apparatus locations; their coverage is incomplete. An exact UID can retrieve a source location without searching other websites. Use the following when raw material is not in the published Pāli/Indic corpus:
 
 ```sh
