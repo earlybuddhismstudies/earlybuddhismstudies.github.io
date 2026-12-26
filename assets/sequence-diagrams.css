@@ -1,6 +1,22 @@
 /* Shared open sequence diagrams, approved 26 December 2026.
    Opt in only for attested or explicitly qualified directional relationships.
    Ordinary tables, numbered questions and branching diagrams keep their form. */
+/* A cached legacy editorial sheet can still contain important note-box rules.
+   This scoped layer gives the approved figure surface priority in mixed caches. */
+@layer ebs-flow-surface {
+  body .ebs-flow-figure {
+    padding: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: none !important;
+    box-shadow: none !important;
+  }
+  body .ebs-flow-figure > :is(.ebs-flow-footer, .ebs-model-note) {
+    border-top: 1px solid var(--ebs-flow-rule, #d7c8b2) !important;
+    padding-top: 14px !important;
+    margin-top: 17px !important;
+  }
+}
 body .ebs-flow-figure {
   --ebs-flow-rule: #d7c8b2;
   --ebs-flow-node: #ae9876;

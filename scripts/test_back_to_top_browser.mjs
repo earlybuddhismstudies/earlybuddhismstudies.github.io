@@ -298,7 +298,7 @@ try{
           document.querySelectorAll('.ana-appendix[open]').length===0`),name+' pilot content');
         // The illustration pilot adds only source-linked, responsive reading aids.
         const visual=await evaluate(`(async()=>{
-          const figs=[...document.querySelectorAll('.ana-visual-figure, figure.ebs-illustrated-passage')];
+          const figs=[...document.querySelectorAll('.ana-visual-figure, figure.ebs-illustrated-passage, #breathing-and-jhana .ebs-flow-figure:has(> .ebs-flow-compare)')];
           const imgs=[...document.querySelectorAll('.ana-visual-illustration img, .ebs-illustrated-passage__image')];
           imgs.forEach(img=>img.loading='eager');
           await Promise.all(imgs.map(img=>img.decode()));
