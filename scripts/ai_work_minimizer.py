@@ -270,7 +270,8 @@ def build():
     removed = sorted(set(previous or {})-set(snapshot))
     routes = Counter(t['route'] for t in tasks.values())
     changes = Counter(t['change'] for t in tasks.values())
-    stats = dict(revision=rev,as_of=work.stamp(now),work_digest=report['state_digest'],
+    stats = dict(revision=rev,bilara=q['bilara'],sc_data=q['sc_data'],
+                 as_of=work.stamp(now),work_digest=report['state_digest'],
                  previous=old.get('revision'),tasks=len(tasks),pages=len(pages),queued_studies=len(studies),
                  comparison=q['comparison'],routes=routes,changes=changes,removed=len(removed),
                  source_units=len(units),parallel_tasks=sum(len(v['tasks']) for v in units.values()),
@@ -329,6 +330,9 @@ Use an exact task key for its decision, source pointers and checkpoint. Append -
 After a verified reservation use read_segments.py with --compact for indexed addresses only.
 Unindexed samples require direct source checks. Additional addresses are outside this sample.
 Unverified base leads are navigation only. Check both witnesses separately in full.
+After verified reservation, extract indexed Pāli once per base with
+python3 read.py --sources core.sqlite AUDIT_SHA PARALLEL_KEY [PARALLEL_KEY ...]
+Use the same audit's research-core. Keep the output local and select only the source needed.
 Indexed means a card exists. Always check missing text, full sources and contrary evidence.
 Use --changes to select only baseline, added or changed tasks. The default retains outstanding tasks.
 For routine scanning see gates.json. Automated-only means no queue row or open/recheck flag here.

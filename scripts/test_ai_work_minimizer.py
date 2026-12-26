@@ -150,3 +150,43 @@ class PairLeadTest(unittest.TestCase):
         self.assertFalse(tasks['z']['unverified_base_leads']['refs'])
         self.assertFalse(tasks['d']['unverified_base_leads']['refs'])
         self.assertEqual(tasks['c']['lookup'],dict(indexed=[],unindexed=[]))
+
+class SourceBatchTest(unittest.TestCase):
+    def test_scoped_retrieval(self):
+        import tempfile,sqlite3
+        from pathlib import Path
+        from minimal_reader import source_batch
+        with tempfile.TemporaryDirectory() as d:
+            core=Path(d)/'core.sqlite'
+            rev='a'*40
+            stats=dict(revision=rev,bilara='b'*40,sc_data='c'*40)
+            db=sqlite3.connect(core)
+            db.executescript("""CREATE TABLE metadata(key,value);
+                CREATE TABLE segments(id,ref,original,heading,file,scope);
+                INSERT INTO segments VALUES(2,'an2.3:1.2','…',0,'group','core'),
+                (1,'an2.3:1.1','text ',1,'group','core'),
+                (3,'an2.30:1.1','other',0,'group','core');""")
+            db.execute("INSERT INTO metadata VALUES('commit',?)",(stats['bilara'],))
+            db.commit()
+            tasks={k:dict(task_key=k,unit=k,category='parallel',study=k,packet=k) for k in 'xyz'}
+            units={k:dict(library=k,tasks=[k],base='an2.3' if k!='z' else 'mn1',
+                          witness=k,catalogue=['base',k]) for k in tasks}
+            def run(keys):
+                return source_batch(core,rev,keys,stats,tasks,units)
+            batch=run('xxy')
+            self.assertEqual(list(batch['tasks']),['x','y'])
+            self.assertEqual(batch['bases'],{'an2.3':[['an2.3:1.1','text ',1,0],['an2.3:1.2','…',0,0]]})
+            self.assertEqual(batch['files'],['group'])
+            self.assertEqual(run('xz')['missing'],['mn1'])
+            with self.assertRaises(ValueError):
+                source_batch(core,'d'*40,['x'],stats,tasks,units)
+            with self.assertRaises(ValueError):
+                source_batch(core,rev,['x'],dict(stats,bilara='e'*40),tasks,units)
+            db.execute("INSERT INTO segments SELECT * FROM segments WHERE id=1")
+            db.commit()
+            db.close()
+            with self.assertRaises(ValueError):
+                run('x')
+            units['x']['tasks']=[]
+            with self.assertRaises(ValueError):
+                run('x')

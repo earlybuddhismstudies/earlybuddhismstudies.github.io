@@ -73,3 +73,21 @@ for provenance. These pointers do not identify a corresponding passage in
 the other witness or transfer a finding. Locate both passages independently
 and check their full contexts. Manual location means no eligible lead here.
 Task priority, dependency checks, reservations and review status are unchanged.
+
+## Shared Pāli retrieval
+
+After checking each reservation, use the matching successful audit's minimizer
+and research-core. Select only exact parallel keys within the current work.
+Save the extract locally and open one base at a time.
+
+```sh
+python3 read.py --sources core.sqlite "$AUDIT_SHA" "$PARALLEL_KEY" > selected.json
+```
+
+Additional verified keys may follow the first. Each exact base appears once.
+Row order follows the index. file_index addresses the zero-based files list.
+Exit 1 may indicate a partial result. Inspect missing and discard output on
+validation errors. If the artifact expired, use the pinned original sources.
+A catalogue link identifies a witness to retrieve independently. It supplies
+neither its text nor an edition pin. Check abbreviations, grouped files and
+missing context against the original. Never merge study-specific assessments.

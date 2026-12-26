@@ -1,13 +1,66 @@
 """Filter the offline report by study, page, or exact task key."""
 from pathlib import Path
-import json,sys
+import json,sys,re,sqlite3
 
 root = Path(__file__).parent
 def read(n):
     return json.loads((root/(n+'.json')).read_text())
 
 
+def source_batch(core, revision, keys, stats, tasks, units):
+    """Return all indexed rows per exact selected base. Never infer completeness."""
+    pin = stats['bilara']
+    if not keys or revision!=stats['revision'] or not all(
+            re.fullmatch('[a-f0-9]{40}',v) for v in (revision,pin,stats['sc_data'])):
+        raise ValueError('Check audit, editions and selection')
+    bases, witnesses, selected = {}, {}, {}
+    for key in dict.fromkeys(keys):
+        task = tasks[key]
+        if task['category']!='parallel' or task['task_key']!=key:
+            raise ValueError('Expected an exact parallel task key')
+        unit = units[task['unit']]
+        if key not in unit['tasks'] or unit['library']!=task['unit']:
+            raise ValueError('Pair membership mismatch')
+        base,witness = unit['base'],unit['witness']
+        bases.setdefault(base,[])
+        witnesses[witness] = unit['catalogue'][1]
+        selected[key] = dict(base=base,witness=witness,packet=task['packet'],study=task['study'])
+    db = sqlite3.connect(Path(core).resolve().as_uri()+'?mode=ro',uri=True)
+    try:
+        db.execute('PRAGMA trusted_schema=OFF')
+        if db.execute("SELECT value FROM metadata WHERE key='commit'").fetchall()!=[(pin,)]:
+            raise ValueError('Wrong Bilara edition')
+        seen, files = set(), {}
+        for ref,original,heading,file in db.execute(
+                "SELECT ref,original,heading,file FROM segments WHERE scope='core' ORDER BY id"):
+            uid = ref.partition(':')[0]
+            if uid in bases:
+                if ref in seen or ':' not in ref or not isinstance(original,str):
+                    raise ValueError('Ambiguous or invalid source row')
+                seen.add(ref)
+                files.setdefault(file,len(files))
+                bases[uid].append([ref,original,heading,files[file]])
+    finally:
+        db.close()
+    return dict(revision=revision,bilara=pin,relation_index=stats['sc_data'],
+                tasks=selected,witness_catalogue=witnesses,
+                columns=['ref','original','heading','file_index'],files=list(files),bases=bases,
+                missing=[uid for uid,rows in bases.items() if not rows],
+                scope='Indexed rows only. Check omissions, grouped files and full contexts. Read each witness independently.')
+
+
 def main(args):
+    if args[:1]==['--sources']:
+        if len(args)<4:
+            raise SystemExit('Pass --sources CORE.sqlite AUDIT_SHA PARALLEL_KEY [PARALLEL_KEY ...]')
+        try:
+            batch=source_batch(args[1],args[2],args[3:],read('stats'),read('tasks'),read('source-units'))
+        except (KeyError,ValueError,OSError,sqlite3.Error) as exc:
+            raise SystemExit('Cannot extract sources: '+str(exc)) from exc
+        print(json.dumps(batch,ensure_ascii=False,separators=(',',':')))
+        if batch['missing']:
+            raise SystemExit(1)
+        return
     full = '--all' in args
     changes = '--changes' in args
     args = [a for a in args if a not in ('--all','--changes')]
