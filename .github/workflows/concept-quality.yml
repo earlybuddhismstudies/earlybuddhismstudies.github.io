@@ -670,6 +670,11 @@ jobs:
           name: ai-work-minimizer
           path: ai-work-minimizer/
           if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: signal-input-sanna
+          path: signal-input-sanna/input.json
+          if-no-files-found: error
       - uses: actions/cache/save@v4
         with:
           path: .minimizer-cache/snapshot.json

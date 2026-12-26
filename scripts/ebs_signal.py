@@ -49,6 +49,23 @@ def community_key(report):
     return work.digest(pending) if pending else None
 
 
+def checked_input(data,revision):
+    """Selection only. Claims and edits still require the full, fresh work checks."""
+    scope=dict(study='concept/sanna',category='register')
+    if type(data.get('schema_version')) is not int or data['schema_version']!=1 or data.get('scope')!=scope:
+        raise ValueError('Wrong signal projection')
+    queue,mini=data['queue'],data['stats']
+    work.validate_queue(queue)
+    if (queue['revision']!=revision or mini['revision']!=revision or
+            queue['comparison']!='compared' or mini['comparison']!='compared' or
+            data['projection_digest']!=work.digest(queue) or
+            type(data['matching_rows']) is not int or data['matching_rows']!=queue['total'] or
+            type(mini['tasks']) is not int or mini['tasks']<queue['total'] or
+            any(r[k]!=v for r in queue['queue'] for k,v in scope.items())):
+        raise ValueError('Incomplete or mixed signal projection')
+    return queue,mini
+
+
 def concept(rev,now,packet):
     push=os.environ['GITHUB_EVENT_NAME']=='push'
     query='actions/workflows/concept-quality.yml/runs?branch=main&per_page=20'
@@ -67,13 +84,10 @@ def concept(rev,now,packet):
     print('Audit revision',run['head_sha'],flush=True)
     work.compatible_revision(run['head_sha'],rev)
     with tempfile.TemporaryDirectory() as tmp:
-        for artifact in ('research-queue','ai-work-minimizer'):
-            subprocess.run(['gh','run','download',str(run['id']),'--repo',REPO,'-n',artifact,
-                            '-D',str(Path(tmp)/artifact)],check=True)
-        queue=work.read_json(Path(tmp)/'research-queue/index.json')
-        mini=work.read_json(Path(tmp)/'ai-work-minimizer/stats.json')
-        if queue['revision']!=run['head_sha']:
-            raise ValueError('Mismatched queue')
+        subprocess.run(['gh','run','download',str(run['id']),'--repo',REPO,
+                        '-n','signal-input-sanna','-D',tmp],check=True)
+        queue,mini=checked_input(work.read_json(Path(tmp)/'input.json'),run['head_sha'])
+        print('Validated register selection',queue['total'],'of',mini['tasks'],flush=True)
         packet.update(audit=run['id'],revision=run['head_sha'])
         return concept_key(queue,work.read_json(Path('scripts/research-work.json')),mini,now,packet)
 

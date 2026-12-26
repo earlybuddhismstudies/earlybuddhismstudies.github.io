@@ -36,3 +36,64 @@ class MinimizerTest(unittest.TestCase):
     def test_mixed_revision(self):
         with self.assertRaises(ValueError):
             validate_packet({'revision':'a'},{},{'revision':'b'})
+
+
+class SignalInput(unittest.TestCase):
+    def setUp(self):
+        import research_work as w
+        self.w=w
+        self.now=w.utc_now()
+        self.state=w.initial_state()
+        pins=dict(bilara='a'*40,sc_data='b'*40)
+        deps=dict(schema_version=1,editions=pins)
+        dep=w.digest(deps)
+        rows=[]
+        for i,study in enumerate(['concept/other','concept/sanna','concept/sanna']):
+            key=w.digest(i)
+            snapshot=w.digest(['research-queue-snapshot-v2',key,dep])
+            rows.append(dict(task_key=key,id=snapshot,dependency_hash=dep,dependencies=deps,
+                             dependency_scope='linked-sections',study=study,category='register',
+                             action='Read',priority=3-i,page='study/x/index.html',packet='tasks/'+snapshot+'.json'))
+        self.q=dict(schema_version=2,dependency_schema_version=1,revision='c'*40,**pins,
+                    baseline='d'*40,comparison='compared',total=len(rows),queue=rows)
+        self.stats=dict(revision=self.q['revision'],tasks=len(rows),comparison='compared',
+                        work_digest=w.digest(self.state))
+
+    def make(self):
+        from ai_work_minimizer import signal_input
+        return signal_input(self.q,self.state,self.stats,self.now)
+
+    def test_equivalent_decision(self):
+        from ebs_signal import checked_input,concept_key
+        q,mini=checked_input(self.make(),self.q['revision'])
+        self.assertEqual(q['queue'],self.q['queue'][1:])
+        self.assertEqual(concept_key(q,self.state,mini,self.now),
+                         concept_key(self.q,self.state,mini,self.now))
+
+    def test_invalid_unselected_row(self):
+        self.q['queue'][0]['dependency_hash']='f'*64
+        with self.assertRaises(ValueError):
+            self.make()
+
+    def test_partial_or_mixed_input(self):
+        from ebs_signal import checked_input
+        data=self.make()
+        with self.assertRaises(ValueError):
+            checked_input(data,'e'*40)
+        data['queue']['queue'].pop()
+        data['queue']['total']-=1
+        with self.assertRaises(ValueError):
+            checked_input(data,self.q['revision'])
+        data=self.make()
+        data['queue']['queue'][0]['study']='concept/other'
+        data['projection_digest']=self.w.digest(data['queue'])
+        with self.assertRaises(ValueError):
+            checked_input(data,self.q['revision'])
+
+    def test_missing_comparison_is_not_empty(self):
+        from ebs_signal import checked_input
+        self.q['comparison']='baseline'
+        data=self.make()
+        self.assertIn('blocked',data)
+        with self.assertRaises(ValueError):
+            checked_input(data,self.q['revision'])

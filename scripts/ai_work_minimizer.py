@@ -101,6 +101,29 @@ def focus(p,status):
     return p['question']
 
 
+def signal_input(q, state, stats, now):
+    """Produce a read-only projection of an already checked full queue."""
+    scope = dict(study='concept/sanna', category='register')
+    options = dict(expected_queue_revision=q['revision'], now=now, **scope)
+    full = work.report(q, state, **options)
+    if full['outcome']=='queue_comparison_required':
+        return dict(schema_version=1, blocked=full['outcome'], revision=q['revision'])
+    check(not full['diagnostics'], 'Cannot project an invalid or unconfirmed queue')
+    check(stats['revision']==q['revision'] and stats['tasks']==q['total'] and
+          stats['comparison']==q['comparison'] and stats['work_digest']==full['state_digest'],
+          'Mixed signal inputs')
+    rows = [r for r in q['queue'] if all(r[k]==v for k,v in scope.items())]
+    subset = {k:q[k] for k in ('schema_version','dependency_schema_version','revision',
+                                'bilara','sc_data','baseline','comparison')}
+    subset.update(queue=rows, total=len(rows))
+    scoped = work.report(subset, state, **options)
+    # The number of rows in the unrestricted input is the only expected difference.
+    scoped['metrics']['queue_rows'] = q['total']
+    check(full==scoped, 'Signal projection changed the work decision')
+    return dict(schema_version=1, scope=scope, queue=subset, stats=stats,
+                matching_rows=full['metrics']['matching_rows'], projection_digest=work.digest(subset))
+
+
 def build():
     q = read('research-queue/index.json')
     state = read('scripts/research-work.json')
@@ -187,6 +210,7 @@ def build():
     save(OUT/'gates.json',gates)
     save(OUT/'prior.json',{k:cards[k] for unit in units.values() for k in unit['prior']})
     save(OUT/'stats.json',stats)
+    save(Path('signal-input-sanna/input.json'), signal_input(q,state,stats,now))
     save(OUT/'index.json',dict(studies=studies,pages={p:by_page[p] for p in pages}))
     save(OUT/'tasks.json',tasks)
     save(OUT/'pages.json',pages)
