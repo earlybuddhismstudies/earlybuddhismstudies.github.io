@@ -23,10 +23,24 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Restore pinned shared Pāli index
+        id: corpus-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: /tmp/corpus.sqlite
+          key: ebs-bilara-corpus-f77b67d6433076bbde3649d0a7c733ca8ed5b49c-${{ hashFiles('scripts/build-corpus-index.py') }}
       - name: Fetch pinned Bilara source
+        if: steps.corpus-cache.outputs.cache-hit != 'true'
         run: python3 scripts/primary_text_corpus.py stage /tmp/primary-sources
-      - name: Build shared index
+      - name: Build shared index when cache is cold
+        if: steps.corpus-cache.outputs.cache-hit != 'true'
         run: python3 scripts/build-corpus-index.py /tmp/primary-sources/bilara /tmp/corpus.sqlite
+      - name: Save pinned shared Pāli index
+        if: steps.corpus-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: /tmp/corpus.sqlite
+          key: ebs-bilara-corpus-f77b67d6433076bbde3649d0a7c733ca8ed5b49c-${{ hashFiles('scripts/build-corpus-index.py') }}
       - name: Export vocabulary inventory
         run: |
           python3 scripts/export-corpus-vocabulary.py /tmp/corpus.sqlite > vocabulary.tsv
