@@ -293,3 +293,7 @@ regnav='<nav aria-label="Register contents"><ol class="toc"><li><a href="index.h
 regpage=reghead+f'<div class="wrap"><aside class="sidebar">{regnav}</aside><main id="top"><div class="article-heading"><p class="crumb"><a href="/concepts.html">Concept Studies</a> / <a href="index.html">Uposatha</a> / Source register</p><h1>Uposatha source register</h1><p class="subtitle">Occurrences, exclusions and actual reading scope</p></div><aside class="evidence-rail"><div class="evidence-header"><h2>Research status</h2><p>Corpus search complete for its stated snapshot and patterns. Core context-reading queue closed; semantic and comparative work remains open.</p><a href="index.html">Return to the study →</a></div></aside><div class="article-flow study-view"><article>'+regbody+'</article>'+footer+'</div></main></div></body></html>\n'
 (OUT/'register.html').write_text(regpage)
 print(json.dumps({'families':len(families),'source_extracts':len(records),'context_reviews':len(reviewed),'eligible_core_ids':len(eligible),'context_read_core_ids':len(checked_core),'pending_core_ids':len(pending_core),'article_bytes':len(page.encode())},indent=2))
+
+# Maintain deterministic public views from the newly rendered canonical archive.
+from split_uposatha_research import main as split_research_views
+split_research_views()

@@ -418,7 +418,7 @@ try{
   for (const path of conceptPages) {
     try {
       await call('Emulation.setDeviceMetricsOverride', { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false });
-      await call('Page.navigate', { url: base + path + (path==='/study/anapanasati/index.html'?'?view=research':'') });
+      await call('Page.navigate', { url: base + path + (['/study/anapanasati/index.html','/study/uposatha/index.html'].includes(path)?'?view=research':'') });
       await waitFor(() => evaluate('location.pathname===' + JSON.stringify(path) +
         ' && document.documentElement.dataset.ebsConceptMagazineReady==="1" && document.documentElement.dataset.ebsLayoutReady==="1" && getComputedStyle(document.body).visibility==="visible"'),
       path + ' concept opening ready');
@@ -463,6 +463,19 @@ try{
       } catch(error) {failures++;console.error('Long-form reading article FAIL: '+error.message);await captureCurrent('failure-anapanasati-reader-'+width+'.png');}
     }
   }
+  if (conceptPages.includes('/study/uposatha/index.html') || (!illustrationsOnly && !conceptsOnly)) {
+    execFileSync('python3',[fileURLToPath(new URL('./split_uposatha_research.py',import.meta.url)),'--check'],{stdio:'inherit'});
+    for (const width of [1440,390]) {
+      try {
+        await call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<600});
+        await call('Page.navigate',{url:base+'/study/uposatha/index.html'});
+        await waitFor(()=>evaluate('location.pathname==="/study/uposatha/article.html" && document.documentElement.dataset.ebsLayoutReady==="1" && getComputedStyle(document.body).visibility==="visible"'),'Uposatha reference entry');
+        assert.ok(await evaluate(`!!document.querySelector('#overview img[data-concept-opening-art]') && document.querySelectorAll('#definitions tbody tr').length>=16 && document.querySelectorAll('#eight-factors tbody tr').length===8 && !!document.querySelector('#explore-research a[href^="sources.html"]')`),'Uposatha reference content and links');
+        await call('Page.navigate',{url:base+'/study/uposatha/sources.html#UPO-P003'});
+        await waitFor(()=>evaluate(`document.documentElement.dataset.ebsLayoutReady==="1" && document.getElementById('UPO-P003')?.open`),'Uposatha source deep link');
+      } catch(error) {failures++;console.error('Uposatha reference FAIL: '+error.message);await captureCurrent('failure-uposatha-reader-'+width+'.png');}
+    }
+  }
   if (conceptPages.length) console.log('Concept opening artwork coverage: ' + conceptPages.length + ' indexed pages; two viewport widths and return resize.');
   // New and remodeled illustrated articles are selected independently of the
   // fixed navigation matrix and independently of template metadata changes.
@@ -470,10 +483,10 @@ try{
     if (!illustrationOutput && illustrationVisits.has(path + '|' + width)) continue;
     try {
       await call('Emulation.setDeviceMetricsOverride', { width, height: 900, deviceScaleFactor: 1, mobile: width < 600 });
-      await call('Page.navigate', { url: base + path + (path==='/study/anapanasati/index.html'?'?view=research':'') });
+      await call('Page.navigate', { url: base + path + (['/study/anapanasati/index.html','/study/uposatha/index.html'].includes(path)?'?view=research':'') });
       await waitFor(() => evaluate('location.pathname===' + JSON.stringify(path) +
         ' && document.readyState==="complete" && getComputedStyle(document.body).visibility==="visible" && !!document.getElementById("ebs-back-to-top")'), path + ' illustration layout');
-      if (path.startsWith('/study/') && !/\/study\/anapanasati\/(article|research|sources)\.html$/.test(path)) {
+      if (path.startsWith('/study/') && !/\/study\/(anapanasati|uposatha)\/(article|research|sources)\.html$/.test(path)) {
         await waitFor(() => evaluate('document.documentElement.dataset.ebsConceptMagazineReady==="1"'), path + ' magazine ready');
       }
       const modes = options.includes('--illustration-focus') && width >= 1280 ? [false, true] : [false];
