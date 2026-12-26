@@ -36,3 +36,7 @@ To refresh against the current checkout without rebuilding the source corpus:
     python3 scripts/parallel_corpus.py review parallel-corpus --graph research-memory/propagation --output historical-source-review.json
 
 Check the EBS revision and source versions. Review high-impact exact apparatus and unresolved direct witnesses first, then broader leads. Use the existing propagation review ledger and research-memory procedures to record only actually examined conclusions, with conflicting evidence and limitations. A missing source, no candidate, or an empty apparatus is never evidence of absence. Do not mark historical reviews completed automatically.
+
+### Bounded manual apparatus review (2026-12-26)
+
+`variant-review-20261226.json` records 78 exact source references against 83 findings, with base/variant hashes, prior finding fingerprints and review dispositions. See [source-context audit](../study/source-context-audit.html#pali-apparatus-20261226). A matching source/finding fingerprint permits reuse of this assessment only at its recorded scope; changed fingerprints or unresolved edition readings require renewed review. Do not equate this register with fully reviewed catalogue parallels or change grades automatically.
