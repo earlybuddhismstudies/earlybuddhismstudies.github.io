@@ -99,6 +99,48 @@ def packet_lookup(packet, hashes):
                 additional_addresses=packet['additional_addresses'])
 
 
+def pair_refs(packet, unit):
+    """Keep local search hits separate from other studies' base-text leads."""
+    check(packet['pair']['library']==unit['library'], 'Wrong packet library')
+    def refs(rows):
+        return list(dict.fromkeys(r['ref'] for r in rows if r.get('pali')
+                                  and r['ref'].partition(':')[0]==unit['base']
+                                  and ':' in r['ref'] and not r.get('gap')))
+    return refs(packet['passages']),refs(packet.get('search',{}).get('candidates',[]))
+
+
+def locate_pairs(tasks, units, candidates):
+    counts = Counter()
+    for path,unit in units.items():
+        donors = {}
+        for key in unit['tasks']:
+            check(tasks[key]['unit']==path, 'Wrong pair membership')
+            for ref in candidates[key][0]:
+                donors.setdefault(ref,[]).append(key)
+        for key in unit['tasks']:
+            t = tasks[key]
+            if t['lookup']['indexed'] or t['lookup']['unindexed']:
+                continue
+            local = candidates[key][1]
+            if local:
+                hint = dict(origin='packet search',refs=local[:3],total=len(local))
+            else:
+                leads = []
+                for ref,keys in donors.items():
+                    other = next((k for k in keys if tasks[k]['study']!=t['study']),None)
+                    if other is not None:
+                        leads.append((ref,other))
+                if leads:
+                    hint = dict(origin='other study, same pair',total=len(leads),
+                                refs=[dict(ref=ref,study=tasks[k]['study'],packet=tasks[k]['packet'])
+                                      for ref,k in leads[:3]])
+                else:
+                    hint = dict(origin='manual location',refs=[],total=0)
+            t['unverified_base_leads'] = hint
+            counts[hint['origin']] += 1
+    return dict(counts)
+
+
 def focus(p,status):
     if status['operation']!='claim':
         return status['instruction']
@@ -185,6 +227,7 @@ def build():
                           formulations=top[:3],precise_groups=len(top),
                           evidence=work.digest([matches,{k:cards[k] for k in ids},words]))
     check(len(pages)==forms['pages'],'Missing page coverage')
+    pair_candidates = {}
     for rank,row in enumerate(q['queue'],1):
         p = read(Path('task-packets')/row['packet'])
         validate_packet(q,row,p)
@@ -201,6 +244,7 @@ def build():
                   'Shared library mismatch')
             prior = unit['prior']
             unit['tasks'].append(key)
+            pair_candidates[key] = pair_refs(p,unit)
             extra = dict(prior=[cards[k] for k in prior],inspect=unit['inspect'])
         if row['category']=='definitions':
             slug = study.split('/')[1]
@@ -233,6 +277,7 @@ def build():
                  reused_snapshots=len(q['reviewed']),pages_without_tasks=len(pages)-len(by_page),
                  tasks_with_prior=sum(bool(t['prior']) for t in tasks.values()))
     stats['shared_lookups']=stats['parallel_tasks']-len(units)
+    stats['empty_parallel_samples'] = locate_pairs(tasks,units,pair_candidates)
     stats['unindexed_samples'] = sum(bool(t['lookup']['unindexed']) and not t['lookup']['indexed']
                                       for t in tasks.values())
     gates = {p:gate(by_page[p],tasks,m,q['comparison']=='compared') for p,m in pages.items()}
@@ -283,6 +328,7 @@ Use python3 read.py concept/sanna register or python3 read.py study/jhana/index.
 Use an exact task key for its decision, source pointers and checkpoint. Append --all to list all selected keys.
 After a verified reservation use read_segments.py with --compact for indexed addresses only.
 Unindexed samples require direct source checks. Additional addresses are outside this sample.
+Unverified base leads are navigation only. Check both witnesses separately in full.
 Indexed means a card exists. Always check missing text, full sources and contrary evidence.
 Use --changes to select only baseline, added or changed tasks. The default retains outstanding tasks.
 For routine scanning see gates.json. Automated-only means no queue row or open/recheck flag here.

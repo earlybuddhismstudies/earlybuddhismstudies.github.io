@@ -41,6 +41,10 @@ def main(args):
     print(len(keys),'matching queue entries. First by priority. Use --all for other IDs.')
     compact = {k:v for k,v in t.items() if k not in ('checkpoint','id','dependency_hash','study','page','task_key','prior')}
     lookup = t.get('lookup')
+    if 'unverified_base_leads' in t:
+        compact.pop('sources',None)
+        if lookup == dict(indexed=[],unindexed=[],additional_addresses=0):
+            compact.pop('lookup',None)
     if lookup and (lookup['indexed'] or lookup['unindexed']):
         compact.pop('sources',None)  # Original URLs remain in the required packet.
     if t.get('checkpoint',{}).get('instruction') == t.get('question'):
@@ -58,7 +62,7 @@ def main(args):
     if t['unit']:
         unit = read('source-units')[t['unit']]
         unit['task_count']=len(unit.pop('tasks'))
-        print('Shared retrieval only. Check the original pair in parallel-library.')
+        print('Shared retrieval only. Check both full witnesses independently. Leads do not establish correspondence.')
         print(json.dumps(unit,ensure_ascii=False))
         if t['prior']:
             card=read('prior')[t['prior'][0]]

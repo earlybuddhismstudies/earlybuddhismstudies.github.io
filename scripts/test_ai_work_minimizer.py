@@ -119,3 +119,34 @@ class PacketLookupTest(unittest.TestCase):
         from ai_work_minimizer import packet_lookup
         self.assertEqual(packet_lookup(dict(passages=[],additional_addresses=4),{}),
                          dict(indexed=[],unindexed=[],additional_addresses=4))
+
+class PairLeadTest(unittest.TestCase):
+    def test_base_and_library(self):
+        from ai_work_minimizer import pair_refs
+        packet=dict(pair=dict(library='a'),passages=[dict(ref='mn1:1',pali='one'),
+                    dict(ref='mn11:1',pali='other'),dict(ref='mn1:2',gap='gap')],
+                    search=dict(candidates=[dict(ref='mn1:4',pali='four')]))
+        self.assertEqual(pair_refs(packet,dict(library='a',base='mn1')),(['mn1:1'],['mn1:4']))
+        with self.assertRaises(ValueError):
+            pair_refs(packet,dict(library='b',base='mn1'))
+
+    def test_pair_isolation_priority_and_provenance(self):
+        from ai_work_minimizer import locate_pairs
+        tasks={k:dict(study=k,unit='a' if k!='z' else 'b',packet=k+'.json',
+                      lookup=dict(indexed=[],unindexed=[])) for k in 'abcdz'}
+        units={'a':dict(tasks=list('abcd')),'b':dict(tasks=['z'])}
+        tasks['a']['lookup']['indexed']=['mn1:1']
+        tasks['d']['study']='a'
+        candidates={k:([],[]) for k in tasks}
+        candidates['a']=(['mn1:1','mn1:2','mn1:3','mn1:4'],[])
+        candidates['b']=([],['mn1:8'])
+        counts=locate_pairs(tasks,units,candidates)
+        self.assertEqual(counts,{'manual location':2,'packet search':1,'other study, same pair':1})
+        self.assertNotIn('unverified_base_leads',tasks['a'])
+        self.assertEqual(tasks['b']['unverified_base_leads']['refs'],['mn1:8'])
+        hint=tasks['c']['unverified_base_leads']
+        self.assertEqual((hint['total'],len(hint['refs'])),(4,3))
+        self.assertEqual(hint['refs'][0],dict(ref='mn1:1',study='a',packet='a.json'))
+        self.assertFalse(tasks['z']['unverified_base_leads']['refs'])
+        self.assertFalse(tasks['d']['unverified_base_leads']['refs'])
+        self.assertEqual(tasks['c']['lookup'],dict(indexed=[],unindexed=[]))

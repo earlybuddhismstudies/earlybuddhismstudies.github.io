@@ -64,3 +64,12 @@ An index hit may lack the original. For unindexed addresses use the packet's
 source links and full witnesses directly. additional_addresses counts omitted
 addresses, which still require separate attention. A sample with no indexed
 references says nothing about open work or full discourse coverage.
+
+When a parallel packet has no sampled passages, the reader displays up to
+three unverified base-text leads. Local search candidates take precedence.
+Otherwise the reader can point to another study's sampled Pāli passage in
+the same audit for the identical base and witness. Check the named packet
+for provenance. These pointers do not identify a corresponding passage in
+the other witness or transfer a finding. Locate both passages independently
+and check their full contexts. Manual location means no eligible lead here.
+Task priority, dependency checks, reservations and review status are unchanged.
