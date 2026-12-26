@@ -22,6 +22,10 @@ Match the compact spacing of the Textual, Concept, Thematic and Pāli Language s
 
 After adding or rearranging sections, visually check both boundaries around the new entry at a narrow mobile width and a desktop width, and confirm the last separator remains. Preserve the approved homepage hero and the study areas’ internal separators. Keep this production guidance in maintainer documentation; it does not belong in the visitor-facing Project Guide.
 
+## Concept article subtitle width
+
+Approved 26 December 2026 after the Sukha subtitle appeared in a narrow block despite spare space in its masthead. The shared `assets/concept-magazine.css` subtitle rule now uses the entire available reading-column width, matching the Ānāpānasati pilot. Preserve the existing font size, left alignment and ordinary wrapping at every screen size, including Focus mode. Use one line whenever the text fits; allow natural word-boundary wrapping on narrower layouts. Do not add a fixed character measure, manual line breaks or `white-space: nowrap`. New pages and remodeled concepts inherit this shared rule through the existing template application workflow.
+
 ## Ānāpānasati opening typography and spacing
 
 Refined 25 December 2026: let the subtitle use the available reading-column width, with ordinary wrapping when it does not fit on one line. Do not force a narrow character measure, manual line break or unwrappable subtitle. Preserve the existing type size and mobile readability.
