@@ -2,7 +2,7 @@
   "concept": "avippatisara",
   "reviewed": "2026-12-26",
   "status": "partial",
-  "scope": "15 contextual or definition families (including contrasting regret); 50 individually referenced translated records; 188 matched Pāli segments lexically reviewed (150 exact strings, 45 source IDs). Selected Pāli and Chinese discourse contexts; broader full-context and parallel coverage remains open.",
+  "scope": "18 contextual or definition families (including contrasting regret); 64 individually referenced translated records; 188 matched Pāli segments lexically reviewed (150 exact strings, 45 source IDs). Selected complete Pāli and Chinese discourse contexts; broader full-context and parallel coverage remains open.",
   "families": [
     {
       "id": "def-virtue",
@@ -45,7 +45,8 @@
       "records": [
         "AVI-F005",
         "AVI-F006",
-        "AVI-F007"
+        "AVI-F007",
+        "AVI-F051"
       ],
       "sources": [
         {
@@ -59,6 +60,96 @@
         {
           "label": "MĀ 43 · T I 485b23–25",
           "url": "https://suttacentral.net/ma43/lzh/taisho"
+        },
+        {
+          "label": "AN 11.2:1.1–3",
+          "url": "https://suttacentral.net/an11.2/pli/ms#1.1"
+        }
+      ],
+      "details": []
+    },
+    {
+      "id": "def-supporting-conditions",
+      "kind": "functional",
+      "title": "Non-regret as a supporting condition: the tree comparison",
+      "summary": "AN 10.3–5 and AN 11.3–5 contrast destroyed and fulfilled supporting conditions: deficient virtue undermines non-regret, and deficient non-regret undermines gladness; accomplished virtue supports the corresponding chain. The Buddha teaches the first texts, Sāriputta the second and Ānanda the third. MĀ 47 and 48 independently preserve the two directions with holding or breaking the training rules and 不悔. MĀ 48 depicts the roots rather than the Pāli branches and foliage as the condition for the tree’s development.",
+      "limits": "The comparison supports dependency within this gradual path, not a claim that every person reporting no regret is morally pure. The Pāli tree simile is not present in the brief MĀ 47; MĀ 48 retains a different tree image and ends with nirvāṇa. Repeated Pāli recensions are not independent linguistic witnesses.",
+      "records": [
+        "AVI-F052",
+        "AVI-F053",
+        "AVI-F054",
+        "AVI-F055",
+        "AVI-F056",
+        "AVI-F057",
+        "AVI-F058"
+      ],
+      "sources": [
+        {
+          "label": "AN 10.3:1.1–2",
+          "url": "https://suttacentral.net/an10.3/pli/ms#1.1"
+        },
+        {
+          "label": "AN 10.3:2.1–2",
+          "url": "https://suttacentral.net/an10.3/pli/ms#2.1"
+        },
+        {
+          "label": "AN 11.3:3.1–2",
+          "url": "https://suttacentral.net/an11.3/pli/ms#3.1"
+        },
+        {
+          "label": "AN 11.4:2.1–2",
+          "url": "https://suttacentral.net/an11.4/pli/ms#2.1"
+        },
+        {
+          "label": "MĀ 47 · T I 486b25–27",
+          "url": "https://suttacentral.net/ma47/lzh/taisho"
+        },
+        {
+          "label": "MĀ 47 · T I 486b27–29",
+          "url": "https://suttacentral.net/ma47/lzh/taisho"
+        },
+        {
+          "label": "MĀ 48 · T I 486c14–15",
+          "url": "https://suttacentral.net/ma48/lzh/taisho"
+        },
+        {
+          "label": "AN 10.4",
+          "url": "https://suttacentral.net/an10.4/pli/ms"
+        },
+        {
+          "label": "AN 10.5",
+          "url": "https://suttacentral.net/an10.5/pli/ms"
+        },
+        {
+          "label": "AN 11.5",
+          "url": "https://suttacentral.net/an11.5/pli/ms"
+        }
+      ],
+      "details": []
+    },
+    {
+      "id": "def-upstream-training",
+      "kind": "context",
+      "title": "The upstream conditions of non-regret in MĀ 44–46",
+      "summary": "MĀ 44–46 place guarding the faculties and keeping the training rules before non-regret. MĀ 44 extends the sequence back to mindfulness and clear comprehension. MĀ 45 and 46 extend it further to moral conscience and scruples, respectful regard, confidence and right thought. MĀ 46, taught by Sāriputta, uses a tree whose outer and inner bark support its development.",
+      "limits": "The Chinese sequence uses 習 (fostering/developing) and 害 (undermining); it does not identify a unique meditation object or prescribe a wish for the result. These are associated early Chinese formulations, not identical word-for-word Pāli parallels, and the clustered tail does not specify a separately timed transition at every link.",
+      "records": [
+        "AVI-F059",
+        "AVI-F060",
+        "AVI-F061"
+      ],
+      "sources": [
+        {
+          "label": "MĀ 44 · T I 485c28–486a02",
+          "url": "https://suttacentral.net/ma44/lzh/taisho"
+        },
+        {
+          "label": "MĀ 45 · T I 486a13–18",
+          "url": "https://suttacentral.net/ma45/lzh/taisho"
+        },
+        {
+          "label": "MĀ 46 · T I 486b13–15",
+          "url": "https://suttacentral.net/ma46/lzh/taisho"
         }
       ],
       "details": []
@@ -239,13 +330,14 @@
       "id": "def-nonethical-regret",
       "kind": "context",
       "title": "Regret when conduct is not at fault",
-      "summary": "SN 22.88 describes Assaji distressed at loss of previous collectedness while not reproaching his virtue. SN 35.74 describes an ill junior monk similarly acknowledging regret despite not reproaching his ethical conduct; the Buddha leads him into examination of impermanence.",
+      "summary": "SN 22.88 describes Assaji distressed at loss of previous collectedness while not reproaching his virtue. SN 35.74 describes an ill junior monk similarly acknowledging regret despite not reproaching his ethical conduct; the Buddha leads him into examination of impermanence. In SN 22.87 Vakkali’s concern is his physical inability to visit the Buddha, not loss of collectedness or a moral fault; the Buddha redirects him from seeing the body to seeing Dhamma and the aggregates.",
       "limits": "These cases qualify the claim that all regret is a sign of actual misconduct. SĀ 1024 has a related independent Assaji account, reviewed previously; the text does not deny the ethical chain but widens the context.",
       "records": [
         "AVI-F028",
         "AVI-F029",
         "AVI-F030",
-        "AVI-F031"
+        "AVI-F031",
+        "AVI-F064"
       ],
       "sources": [
         {
@@ -263,6 +355,10 @@
         {
           "label": "sn35.74:8.1",
           "url": "https://suttacentral.net/sn35.74/pli/ms#8.1"
+        },
+        {
+          "label": "SN 22.87:2.9–14",
+          "url": "https://suttacentral.net/sn22.87/pli/ms#2.9"
         }
       ],
       "details": []
@@ -433,6 +529,28 @@
         }
       ],
       "details": []
+    },
+    {
+      "id": "def-sacrifice-regret",
+      "kind": "context",
+      "title": "Preventing regret before, during and after a nonviolent offering",
+      "summary": "DN 5 recounts the former chaplain’s advice to King Mahāvijita: do not regret the expense before, during or after the offering; dispel concern about recipients by directing attention to those who refrain from misconduct. The narrative explicitly states that no animals were harmed and work was not coerced; later the Buddha ranks regular giving, virtue and the path above the great offering.",
+      "limits": "This is speech by the chaplain in the Buddha’s narrated past-life account, not endorsement of sacrificing animals or of every expenditure. The recipient passage does not eliminate the need for ethical judgment. The DĀ 23 parallel is a lead for independent reading, not yet a comparison.",
+      "records": [
+        "AVI-F062",
+        "AVI-F063"
+      ],
+      "sources": [
+        {
+          "label": "DN 5:15.2–7",
+          "url": "https://suttacentral.net/dn5/pli/ms#15.2"
+        },
+        {
+          "label": "DN 5:16.1–4",
+          "url": "https://suttacentral.net/dn5/pli/ms#16.1"
+        }
+      ],
+      "details": []
     }
   ],
   "coverage": [
@@ -441,14 +559,14 @@
       "status": "partial",
       "edition": "Bilara MS f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
       "evidence": "#coverage-pali",
-      "gaps": "All 188 matched segments classified; 150 exact strings retained; selected contexts read in full. Additional discourse contexts and editions remain to review."
+      "gaps": "All 188 matched segments classified; 150 exact strings retained; added complete AN 10.3–5, AN 11.2–5, DN 5 and SN 22.87 contexts. Remaining recurrent/poetic contexts and other editions are not all reviewed."
     },
     {
       "tradition": "Chinese Āgamas",
       "status": "partial",
       "edition": "Taishō T 26 and T 99 via SuttaCentral",
       "evidence": "#coverage-chinese",
-      "gaps": "Full MĀ 42, 43 and 194 and EĀ 49.7 independently read; previous SĀ 1024, SĀ 916 and SĀ-2 131 textual studies reused, not counted as new collation. Broad search for other expressions of regret and other parallels still open."
+      "gaps": "Full MĀ 42–48 and 194 and EĀ 49.7 independently read; previous SĀ 1024, SĀ 916 and SĀ-2 131 textual studies reused, not counted as new collation. DĀ 23, SĀ 1265 and EĀ 26.10 remain leads; wider lexical search still open."
     },
     {
       "tradition": "Sanskrit",
@@ -473,5 +591,5 @@
     }
   ],
   "formulation_prefix": "AVI-F",
-  "formulation_count": 50
+  "formulation_count": 64
 }

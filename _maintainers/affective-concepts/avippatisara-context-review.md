@@ -1,6 +1,6 @@
 # Avippaṭisāra — contextual review checkpoint (2026-12-26)
 
-**Status:** partial, unpublished. This is a research memory for the article request, not editorial approval or evidence of complete corpus coverage. The updated draft has 15 contextual families and 50 individually referenced records. Pinned root Pāli Bilara f77b67d6433076bbde3649d0a7c733ca8ed5b49c: 188 lexically adjudicated matching segments, 150 exact strings in 45 unique source IDs; 87 positive nominal/related avippaṭisāra, 6 syntactic negations of vippaṭisāra, 95 contrasting/related forms. Counts include repetition and contrast, not 188 definitions. See the request's register and distinct-family catalogue.
+**Status:** partial, unpublished. This is a research memory for the article request, not editorial approval or evidence of complete corpus coverage. The updated draft has 18 contextual families and 64 individually referenced records. Pinned root Pāli Bilara f77b67d6433076bbde3649d0a7c733ca8ed5b49c: 188 lexically adjudicated matching segments, 150 exact strings in 45 unique source IDs; 87 positive nominal/related avippaṭisāra, 6 syntactic negations of vippaṭisāra, 95 contrasting/related forms. Counts include repetition and contrast, not 188 definitions. See the request's register and distinct-family catalogue.
 
 ## Independent original-context review
 
@@ -14,3 +14,9 @@
 ## Next review
 
 Check the remaining families against the bounded lexical register, including DN 5 (expense/recipients in the relevant sacrifice episode), poetic and other unmatched contextual families. Extend early Chinese witness search and distinguish genuinely preserved wording from candidate parallels. Direct Sanskrit, Tibetan and Gāndhārī lexical attestations remain unconfirmed; technical absence of a match is not absence from early literature. Repeat source, editorial and desktop/mobile review with the final inputs before approving publication.
+
+## Resumed context review — 26 December 2026
+
+- Complete AN 10.3–5 and AN 11.2–5, plus independently complete Chinese MĀ 44–48. The negative and positive conditional links and different tree comparisons now have a separate functional family. MĀ 44–46 supply earlier conditions. Exact Chinese wording and source renderings in the request, AVI-F052–061; AN 11.2 added as AVI-F051. See [source-context audit](/study/source-context-audit.html#avippatisara-dependency-dec26).
+- Complete DN 5 adds concern about expense before/during/after and recipient conduct (AVI-F062–063), spoken by the chaplain in the Buddha’s past-life account; the nonviolent offering and progressively superior practices constrain interpretation. Complete SN 22.87 provides another reason for regret despite blameless conduct (AVI-F064): Vakkali’s inability to visit the Buddha. DĀ 23, SĀ 1265 and EĀ 26.10 remain independent-reading leads.
+- Added three families and 14 selected formulation records, retaining 188 matched Pāli segments and 150 exact strings. Draft remains partial and unpublished; no approval gate run. Next verify DĀ 23 and the Vakkali parallels, recurrent Pāli occurrences and poetic context (Thag 21.1; compare SN 8.3), then targeted Sanskrit/Tibetan/Gāndhārī search and the strict page factory plus desktop/mobile review. JH-12 and the ethical-purification theme revised; wider propagation candidates remain to be considered.
