@@ -1,5 +1,5 @@
 {
-  "revision": 3,
+  "revision": 8,
   "schema_version": 1,
   "tasks": {
     "0d8e41db520e5780c907884f60ef610f44f0fd7a9fde4e2a9b0b55a3ce7cc7b0": {
@@ -55,12 +55,155 @@
       "unreviewed_notes": [],
       "updated_at": "2026-12-26T18:03:12Z"
     },
+    "80cc1e957fa4e20543c4cfa6e34321d8af8e1bddfb939fe40ffcb07093515386": {
+      "action": "Check definition coverage for Pāli Nikāyas and early Khuddaka",
+      "blockers": [],
+      "category": "definitions",
+      "completion": null,
+      "dependency_hash": "ed8d7f8bc048c3eea6df1547bef6975fbc2cf5bafd24e4371698252ca0862724",
+      "dependency_scope": "study-fallback",
+      "history": [
+        {
+          "checkpoint": {
+            "action": "Check definition coverage for Pāli Nikāyas and early Khuddaka",
+            "blockers": [],
+            "category": "definitions",
+            "completion": null,
+            "dependency_hash": "998f1f74c1ff53b92685eb1c0b1b315b9da509a1177d4e72141736f96ad43bfb",
+            "dependency_scope": "study-fallback",
+            "last_verified": null,
+            "next_step": "Check definition coverage for Pāli Nikāyas and early Khuddaka",
+            "queue_revision": "aab15e9110acccc176f8dbfefad9d5cb54e937ee",
+            "snapshot_id": "a76638bad95313816b821bd4fd0f518ef1bfc4ec189c1376b703e3b3751b878c",
+            "status": "in_progress",
+            "study": "concept/avippatisara",
+            "unreviewed_notes": [],
+            "updated_at": "2026-12-26T18:37:26Z"
+          },
+          "lease": {
+            "acquired_at": "2026-12-26T18:37:26Z",
+            "expires_at": "2026-12-26T19:07:26Z",
+            "owner": "avippatisara-editorial",
+            "token": "6bea4f4ce2d3a760200f03b286eb6c8f"
+          },
+          "operation": "claim",
+          "owner": "avippatisara-editorial",
+          "reason": "",
+          "references": [],
+          "revision": 4
+        },
+        {
+          "checkpoint": {
+            "action": "Check definition coverage for Pāli Nikāyas and early Khuddaka",
+            "blockers": [],
+            "category": "definitions",
+            "completion": null,
+            "dependency_hash": "ed8d7f8bc048c3eea6df1547bef6975fbc2cf5bafd24e4371698252ca0862724",
+            "dependency_scope": "study-fallback",
+            "last_verified": null,
+            "next_step": "Record the published bounded editorial review and the specific remaining coverage work, then release this reservation.",
+            "queue_revision": "94c4158eabb8e6ba8b778ca4adc269a886ab3b19",
+            "snapshot_id": "7202b2754fc430e4c27473e7c46e5cc22c3198cb184a6e0062b6610cbfd93ab0",
+            "status": "in_progress",
+            "study": "concept/avippatisara",
+            "unreviewed_notes": [],
+            "updated_at": "2026-12-26T18:51:48Z"
+          },
+          "lease": {
+            "acquired_at": "2026-12-26T18:51:48Z",
+            "expires_at": "2026-12-26T19:06:48Z",
+            "owner": "avippatisara-editorial",
+            "token": "efe8f67f1c04c66ed933a112651f8b77"
+          },
+          "operation": "revalidate",
+          "owner": "avippatisara-editorial",
+          "reason": "Revalidated the published Avippatisara editorial review: all 45 Pali source contexts now have explicit provenance, five further comparative passage records are integrated, and the SN42.8 object of abandonment is corrected. Exact source and descendant quality audits succeeded; current changes since the queue are state-only. Multilingual coverage remains partial.",
+          "references": [
+            "study/avippatisara/index.html#critical-review",
+            "study/source-context-audit.html#avippatisara-pali-provenance-20261226",
+            "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/commit/f0d633e541d3826089f30ec3a4b41651b3241ade"
+          ],
+          "revision": 7
+        },
+        {
+          "checkpoint": {
+            "action": "Check definition coverage for Pāli Nikāyas and early Khuddaka",
+            "blockers": [],
+            "category": "definitions",
+            "completion": null,
+            "dependency_hash": "ed8d7f8bc048c3eea6df1547bef6975fbc2cf5bafd24e4371698252ca0862724",
+            "dependency_scope": "study-fallback",
+            "last_verified": {
+              "at": "2026-12-26T18:52:03Z",
+              "dependency_hash": "ed8d7f8bc048c3eea6df1547bef6975fbc2cf5bafd24e4371698252ca0862724",
+              "queue_revision": "94c4158eabb8e6ba8b778ca4adc269a886ab3b19",
+              "references": [
+                "_maintainers/affective-concepts/avippatisara-context-provenance.json",
+                "_maintainers/affective-concepts/avippatisara-final-critical-review-20261226.md",
+                "study/avippatisara/index.html#critical-review",
+                "research.html#JH-12-corrective-regret",
+                "ethical-purification-to-jhana.html#corrective-regret",
+                "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/51991959079",
+                "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/51992014260"
+              ],
+              "snapshot_id": "7202b2754fc430e4c27473e7c46e5cc22c3198cb184a6e0062b6610cbfd93ab0",
+              "summary": "Published and verified the bounded Avippatisara editorial review: 19 families, 101 referenced passage records and all 188 lexical matches preserved. Context provenance covers 45 sources: 34 complete received Pali contexts and 11 complete translation contexts with exact Pali checks. Added independently read SA916, SA-2.131, SA495, AN5.168 and SA1024 comparisons; corrected SN42.8 and synchronized JH-12 and the ethical-purification study. Exact content quality, template and community checks passed, and the unchanged content is live through the successful descendant Pages deployment. Five-tradition research coverage remains partial."
+            },
+            "next_step": "The current article is published and this bounded critical pass is finished. Before advancing Pali coverage, distinguish the 11 translation-led contexts from full-original readings, collate relevant passages against another edition, and assess nonlexical definition candidates within an explicitly bounded scope. Broader Chinese, Sanskrit, Tibetan and Gandhari work remains in its separate coverage items. Continue the requested Viveka research from its published 22-family catalogue and 46-of-529 candidate checkpoint.",
+            "queue_revision": "94c4158eabb8e6ba8b778ca4adc269a886ab3b19",
+            "snapshot_id": "7202b2754fc430e4c27473e7c46e5cc22c3198cb184a6e0062b6610cbfd93ab0",
+            "status": "paused",
+            "study": "concept/avippatisara",
+            "unreviewed_notes": [],
+            "updated_at": "2026-12-26T18:52:03Z"
+          },
+          "lease": null,
+          "operation": "checkpoint",
+          "owner": "avippatisara-editorial",
+          "reason": "",
+          "references": [
+            "_maintainers/affective-concepts/avippatisara-context-provenance.json",
+            "_maintainers/affective-concepts/avippatisara-final-critical-review-20261226.md",
+            "study/avippatisara/index.html#critical-review",
+            "research.html#JH-12-corrective-regret",
+            "ethical-purification-to-jhana.html#corrective-regret",
+            "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/51991959079",
+            "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/51992014260"
+          ],
+          "revision": 8
+        }
+      ],
+      "last_verified": {
+        "at": "2026-12-26T18:52:03Z",
+        "dependency_hash": "ed8d7f8bc048c3eea6df1547bef6975fbc2cf5bafd24e4371698252ca0862724",
+        "queue_revision": "94c4158eabb8e6ba8b778ca4adc269a886ab3b19",
+        "references": [
+          "_maintainers/affective-concepts/avippatisara-context-provenance.json",
+          "_maintainers/affective-concepts/avippatisara-final-critical-review-20261226.md",
+          "study/avippatisara/index.html#critical-review",
+          "research.html#JH-12-corrective-regret",
+          "ethical-purification-to-jhana.html#corrective-regret",
+          "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/51991959079",
+          "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/51992014260"
+        ],
+        "snapshot_id": "7202b2754fc430e4c27473e7c46e5cc22c3198cb184a6e0062b6610cbfd93ab0",
+        "summary": "Published and verified the bounded Avippatisara editorial review: 19 families, 101 referenced passage records and all 188 lexical matches preserved. Context provenance covers 45 sources: 34 complete received Pali contexts and 11 complete translation contexts with exact Pali checks. Added independently read SA916, SA-2.131, SA495, AN5.168 and SA1024 comparisons; corrected SN42.8 and synchronized JH-12 and the ethical-purification study. Exact content quality, template and community checks passed, and the unchanged content is live through the successful descendant Pages deployment. Five-tradition research coverage remains partial."
+      },
+      "lease": null,
+      "next_step": "The current article is published and this bounded critical pass is finished. Before advancing Pali coverage, distinguish the 11 translation-led contexts from full-original readings, collate relevant passages against another edition, and assess nonlexical definition candidates within an explicitly bounded scope. Broader Chinese, Sanskrit, Tibetan and Gandhari work remains in its separate coverage items. Continue the requested Viveka research from its published 22-family catalogue and 46-of-529 candidate checkpoint.",
+      "queue_revision": "94c4158eabb8e6ba8b778ca4adc269a886ab3b19",
+      "snapshot_id": "7202b2754fc430e4c27473e7c46e5cc22c3198cb184a6e0062b6610cbfd93ab0",
+      "status": "paused",
+      "study": "concept/avippatisara",
+      "unreviewed_notes": [],
+      "updated_at": "2026-12-26T18:52:03Z"
+    },
     "aa137ce6507906f4054efcf2ac4716a8f934891a57a14eb5718530547ca8d21a": {
       "action": "Check uncited lexical candidates in context",
       "blockers": [],
       "category": "register",
       "completion": null,
-      "dependency_hash": "7e9d539dde95ccdc8d5033015bb10ca5ae5d2c0306d8b001e4764383d42cc2cd",
+      "dependency_hash": "85cca9155dc436db52f26ebb6b7c803a473de6ec26d18b1c46e198267ffbd9f0",
       "dependency_scope": "study-fallback",
       "history": [
         {
@@ -129,29 +272,128 @@
             "study/sanna/research.html#sanna-sn6-attestations"
           ],
           "revision": 2
+        },
+        {
+          "checkpoint": {
+            "action": "Check uncited lexical candidates in context",
+            "blockers": [],
+            "category": "register",
+            "completion": null,
+            "dependency_hash": "85cca9155dc436db52f26ebb6b7c803a473de6ec26d18b1c46e198267ffbd9f0",
+            "dependency_scope": "study-fallback",
+            "last_verified": {
+              "at": "2026-12-25T01:31:40Z",
+              "dependency_hash": "7e9d539dde95ccdc8d5033015bb10ca5ae5d2c0306d8b001e4764383d42cc2cd",
+              "queue_revision": "257f7489bb031b3c37113319d05aed545d3e9012",
+              "references": [
+                "study/sanna/research.html#sanna-sn6-attestations"
+              ],
+              "snapshot_id": "35d2761a0fc3b2fa9c4d6d93ae8353f78bb97e242750ff0dc3f0f2444d482e36",
+              "summary": "Imported the existing published continuation point from study/sanna/research.html#sanna-sn6-attestations at commit 257f7489bb031b3c37113319d05aed545d3e9012. Verification was limited to that log entry; no new source review, independent witness check or completed research is recorded."
+            },
+            "next_step": "SN 8.4:3.1 (Pāli root and Chinese parallels SĀ 1214, SĀ² 230, EĀ 35.9 were inspected preliminarily; register and comparative formulation work remain), then SN 11.9:3.5. Skip SN 7.6 and the three newly recorded reply-verse segments during later backfill. Earlier SN 1–4 gaps, wider morphological screening, the rest of the DN/MN/SN 22 segment-level backfill and additional non-Pāli witnesses remain open.",
+            "queue_revision": "aab15e9110acccc176f8dbfefad9d5cb54e937ee",
+            "snapshot_id": "6c74ec8935522cd9a2a007c248aefacafd61c7ae2338798adeca2637f14f5355",
+            "status": "in_progress",
+            "study": "concept/sanna",
+            "unreviewed_notes": [
+              "The log reports preliminary inspection of the Pāli root and SĀ 1214, SĀ² 230 and EĀ 35.9 for SN 8.4:3.1. Register and comparative formulation work remain open; this import does not independently verify those witnesses.",
+              "Open work retained from the log: earlier SN 1–4 gaps, wider morphological screening, the rest of the DN/MN/SN 22 segment-level backfill and additional non-Pāli witnesses. Preserve the instruction to skip SN 7.6 and the three newly recorded reply-verse segments during later backfill."
+            ],
+            "updated_at": "2026-12-26T18:40:57Z"
+          },
+          "lease": {
+            "acquired_at": "2026-12-26T18:40:57Z",
+            "expires_at": "2026-12-26T19:00:57Z",
+            "owner": "scheduled-concepts",
+            "token": "53fd7084d6306a6f4abd27f92ce71c1a"
+          },
+          "operation": "revalidate",
+          "owner": "scheduled-concepts",
+          "reason": "Compared the study-wide fallback with 257f7489. The overview changed, including the SN 14.12, SN 36.11 and MN 78 material. The published log, occurrence register and formulation reader are byte-identical. SN 8.4 still has an index entry only. Resume at the recorded verse, with comparative work open.",
+          "references": [
+            "study/sanna/research.html#sanna-sn6-attestations",
+            "study/sanna/occurrences.html",
+            "study/sanna/index.html"
+          ],
+          "revision": 5
+        },
+        {
+          "checkpoint": {
+            "action": "Check uncited lexical candidates in context",
+            "blockers": [],
+            "category": "register",
+            "completion": null,
+            "dependency_hash": "85cca9155dc436db52f26ebb6b7c803a473de6ec26d18b1c46e198267ffbd9f0",
+            "dependency_scope": "study-fallback",
+            "last_verified": {
+              "at": "2026-12-26T18:50:25Z",
+              "dependency_hash": "85cca9155dc436db52f26ebb6b7c803a473de6ec26d18b1c46e198267ffbd9f0",
+              "queue_revision": "94c4158eabb8e6ba8b778ca4adc269a886ab3b19",
+              "references": [
+                "sn8.4:3.1",
+                "study/sanna/research.html#sanna-sn8-attestations",
+                "study/sanna/occurrences.html#SAN-A035",
+                "study/sanna/formulations.html#SAN-F027",
+                "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T02/T02n0125.xml#L14661",
+                "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T02/T02n0100.xml#L8162",
+                "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T02/T02n0099.xml#L30433"
+              ],
+              "snapshot_id": "6c74ec8935522cd9a2a007c248aefacafd61c7ae2338798adeca2637f14f5355",
+              "summary": "At 94c4158eabb8e6ba8b778ca4adc269a886ab3b19 read SN 8.4 and the three full CBETA divisions SĀ 1214, SĀ² 230 and EĀ 35.9. Verified ten linked passage records and ten reader entries, including the distinction between nimitta in SN 8.4:3.3 and 淨想 in the two Saṃyukta replies. EĀ wording and its later similes are recorded independently. Structural and source checks passed."
+            },
+            "next_step": "SN 11.9:3.5 (paṭikūlasaññino). Read the entire pinned discourse, establish voice and verse context, check the exact bounds and eligibility of the ja522 lead, then link the attestation and formulation. Retain the SN 1–4 gaps, wider morphological screening, DN/MN/SN 22 backfill and further non-Pāli witnesses. Skip the previously recorded SN 7.6 and three reply-verse segments.",
+            "queue_revision": "94c4158eabb8e6ba8b778ca4adc269a886ab3b19",
+            "snapshot_id": "6c74ec8935522cd9a2a007c248aefacafd61c7ae2338798adeca2637f14f5355",
+            "status": "paused",
+            "study": "concept/sanna",
+            "unreviewed_notes": [
+              "sag 3.1–3.5 is a relation lead without a mapped witness here. Check independently. The EĀ expressions 想像念, 想念, 亂想 and 思想 remain lexical questions. Earlier backfill and witness gaps remain open."
+            ],
+            "updated_at": "2026-12-26T18:50:25Z"
+          },
+          "lease": null,
+          "operation": "checkpoint",
+          "owner": "scheduled-concepts",
+          "reason": "",
+          "references": [
+            "sn8.4:3.1",
+            "study/sanna/research.html#sanna-sn8-attestations",
+            "study/sanna/occurrences.html#SAN-A035",
+            "study/sanna/formulations.html#SAN-F027",
+            "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T02/T02n0125.xml#L14661",
+            "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T02/T02n0100.xml#L8162",
+            "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T02/T02n0099.xml#L30433"
+          ],
+          "revision": 6
         }
       ],
       "last_verified": {
-        "at": "2026-12-25T01:31:40Z",
-        "dependency_hash": "7e9d539dde95ccdc8d5033015bb10ca5ae5d2c0306d8b001e4764383d42cc2cd",
-        "queue_revision": "257f7489bb031b3c37113319d05aed545d3e9012",
+        "at": "2026-12-26T18:50:25Z",
+        "dependency_hash": "85cca9155dc436db52f26ebb6b7c803a473de6ec26d18b1c46e198267ffbd9f0",
+        "queue_revision": "94c4158eabb8e6ba8b778ca4adc269a886ab3b19",
         "references": [
-          "study/sanna/research.html#sanna-sn6-attestations"
+          "sn8.4:3.1",
+          "study/sanna/research.html#sanna-sn8-attestations",
+          "study/sanna/occurrences.html#SAN-A035",
+          "study/sanna/formulations.html#SAN-F027",
+          "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T02/T02n0125.xml#L14661",
+          "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T02/T02n0100.xml#L8162",
+          "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T02/T02n0099.xml#L30433"
         ],
-        "snapshot_id": "35d2761a0fc3b2fa9c4d6d93ae8353f78bb97e242750ff0dc3f0f2444d482e36",
-        "summary": "Imported the existing published continuation point from study/sanna/research.html#sanna-sn6-attestations at commit 257f7489bb031b3c37113319d05aed545d3e9012. Verification was limited to that log entry; no new source review, independent witness check or completed research is recorded."
+        "snapshot_id": "6c74ec8935522cd9a2a007c248aefacafd61c7ae2338798adeca2637f14f5355",
+        "summary": "At 94c4158eabb8e6ba8b778ca4adc269a886ab3b19 read SN 8.4 and the three full CBETA divisions SĀ 1214, SĀ² 230 and EĀ 35.9. Verified ten linked passage records and ten reader entries, including the distinction between nimitta in SN 8.4:3.3 and 淨想 in the two Saṃyukta replies. EĀ wording and its later similes are recorded independently. Structural and source checks passed."
       },
       "lease": null,
-      "next_step": "SN 8.4:3.1 (Pāli root and Chinese parallels SĀ 1214, SĀ² 230, EĀ 35.9 were inspected preliminarily; register and comparative formulation work remain), then SN 11.9:3.5. Skip SN 7.6 and the three newly recorded reply-verse segments during later backfill. Earlier SN 1–4 gaps, wider morphological screening, the rest of the DN/MN/SN 22 segment-level backfill and additional non-Pāli witnesses remain open.",
-      "queue_revision": "257f7489bb031b3c37113319d05aed545d3e9012",
-      "snapshot_id": "35d2761a0fc3b2fa9c4d6d93ae8353f78bb97e242750ff0dc3f0f2444d482e36",
+      "next_step": "SN 11.9:3.5 (paṭikūlasaññino). Read the entire pinned discourse, establish voice and verse context, check the exact bounds and eligibility of the ja522 lead, then link the attestation and formulation. Retain the SN 1–4 gaps, wider morphological screening, DN/MN/SN 22 backfill and further non-Pāli witnesses. Skip the previously recorded SN 7.6 and three reply-verse segments.",
+      "queue_revision": "94c4158eabb8e6ba8b778ca4adc269a886ab3b19",
+      "snapshot_id": "6c74ec8935522cd9a2a007c248aefacafd61c7ae2338798adeca2637f14f5355",
       "status": "paused",
       "study": "concept/sanna",
       "unreviewed_notes": [
-        "The log reports preliminary inspection of the Pāli root and SĀ 1214, SĀ² 230 and EĀ 35.9 for SN 8.4:3.1. Register and comparative formulation work remain open; this import does not independently verify those witnesses.",
-        "Open work retained from the log: earlier SN 1–4 gaps, wider morphological screening, the rest of the DN/MN/SN 22 segment-level backfill and additional non-Pāli witnesses. Preserve the instruction to skip SN 7.6 and the three newly recorded reply-verse segments during later backfill."
+        "sag 3.1–3.5 is a relation lead without a mapped witness here. Check independently. The EĀ expressions 想像念, 想念, 亂想 and 思想 remain lexical questions. Earlier backfill and witness gaps remain open."
       ],
-      "updated_at": "2026-12-25T01:31:40Z"
+      "updated_at": "2026-12-26T18:50:25Z"
     }
   }
 }

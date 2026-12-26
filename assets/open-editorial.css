@@ -29,19 +29,19 @@ body:not(.discovery-home) .ts-hero .ts-status{border:0!important;padding-top:0!i
 
 /* Quiet open margins and annotations. Only a left hairline indicates a note.
    Controls, popup dialogs and answer/research-status colours remain distinct. */
-body:not(.discovery-home) :is(.ebs-model,.ebs-text-list,.ts-quote,.ts-note,.ts-rail,.faq-note,.research-quotation,.thesis-conclusion,.about-note,.text-note,.lay-section-note,.w-note,.w-caution,.w-quote,.lay-quote,.guide-example,.guide-note,.guide-panel,.pali-tip,.vocab-note,.pc-vocabulary,.concept-relationship,.facts,.sequence,.stage,.note,.research-disclosure,.research-note,.review-note,.mobile-toc,.evidence-rail,.collection-synthesis,.atlas-section){
+body:not(.discovery-home) :is(.ebs-model:not(.ebs-flow-figure),.ebs-text-list,.ts-quote,.ts-note,.ts-rail,.faq-note,.research-quotation,.thesis-conclusion,.about-note,.text-note,.lay-section-note,.w-note,.w-caution,.w-quote,.lay-quote,.guide-example,.guide-note,.guide-panel,.pali-tip,.vocab-note,.pc-vocabulary,.concept-relationship,.facts,.sequence,.stage,.note,.research-disclosure,.research-note,.review-note,.mobile-toc,.evidence-rail,.collection-synthesis,.atlas-section){
  background:transparent!important;border:0!important;border-left:1px solid var(--ebs-editorial-strong-rule)!important;border-radius:0!important;box-shadow:none!important;
  padding:9px 0 9px clamp(13px,2vw,22px)!important;min-width:0;max-width:100%;
 }
 body:not(.discovery-home) :is(.ts-quote,.research-quotation,.w-quote,.lay-quote){border-left-width:2px!important}
-body:not(.discovery-home) :is(.ebs-model,.ebs-text-list):has(table){
+body:not(.discovery-home) :is(.ebs-model:not(.ebs-flow-figure),.ebs-text-list):has(table){
  border:0!important;padding-inline:0!important;
 }
-body:not(.discovery-home) :is(.ebs-model,.ebs-text-list) figcaption,
-body:not(.discovery-home) .ebs-model .ebs-model-note{
+body:not(.discovery-home) :is(.ebs-model:not(.ebs-flow-figure),.ebs-text-list) figcaption,
+body:not(.discovery-home) .ebs-model:not(.ebs-flow-figure) .ebs-model-note{
  border:0!important;padding-top:0!important;
 }
-body:not(.discovery-home) .ebs-model .ebs-model-note{margin-top:13px!important}
+body:not(.discovery-home) .ebs-model:not(.ebs-flow-figure) .ebs-model-note{margin-top:13px!important}
 body:not(.discovery-home) :is(.ebs-model-number,.ebs-paired-circle){background:transparent!important}
 body:not(.discovery-home) .ebs-model .ebs-model-node{min-width:0}
 body:not(.discovery-home) .ebs-model .ebs-model-node strong{color:#78664e}
@@ -211,8 +211,8 @@ body:not(.discovery-home) .ebs-search-result{background:none!important;padding-i
 body:not(.discovery-home) .guide-map{gap:12px 24px}
 @media(max-width:540px){
  body:not(.discovery-home) :is(.article-heading,.directory-intro,.ts-hero,.faq-hero,.world-hero,.themes-heading,.guide-hero,.text-hero,.vocab-hero,.search-intro,.concept-masthead){padding:15px 0 18px!important}
- body:not(.discovery-home) :is(.ebs-model,.ebs-text-list,.ts-quote,.ts-note,.research-quotation,.faq-note,.facts,.sequence,.note,.research-disclosure,.evidence-rail){padding-left:12px!important}
- body:not(.discovery-home) :is(.ebs-model,.ebs-text-list):has(table){padding-inline:0!important}
+ body:not(.discovery-home) :is(.ebs-model:not(.ebs-flow-figure),.ebs-text-list,.ts-quote,.ts-note,.research-quotation,.faq-note,.facts,.sequence,.note,.research-disclosure,.evidence-rail){padding-left:12px!important}
+ body:not(.discovery-home) :is(.ebs-model:not(.ebs-flow-figure),.ebs-text-list):has(table){padding-inline:0!important}
  body:not(.discovery-home) :is(table.comparison,table.ts-table,table.ts-study-table,table.pali-table,table.vocab,table.vocab-table,.ebs-text-list table,.lay-compare table,.w-table table,.coverage table,.world-coverage table,.dhp-vocab-scroll table) :is(th,td){padding:9px 6px!important}
  body.path-synthesis-page #evidence table.ts-study-table[data-cols="2"] thead th:first-child{width:88px!important}
 }
