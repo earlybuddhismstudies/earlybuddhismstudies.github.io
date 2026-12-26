@@ -40,3 +40,16 @@ A further ten lexical candidate segments across seven Aṅguttara discourses wer
 - **AN 10.30:9.1–2, AN 10.69:4.1–5.2 and AN 10.70:2.1–4.2**: *pavivekakathā* is a valued subject of Dhamma discussion. AN 10.70 pairs a monk's own secluded conduct with encouraging such discussion. This is a lexical compound and a teaching function, not a formal definition of *viveka*.
 
 The seven complete Pāli texts were checked at the pinned source. No independent Chinese parallel was established in this pass; this is an unresolved comparison task, not evidence that no parallel exists. The new family groupings are VIV-F032–VIV-F035. The study remains partial.
+
+
+## Further full-context adjudication — 26 December 2026
+
+Nine further candidate segments were checked in their complete Pāli discourse contexts at the pinned Bilara revision f77b67d6433076bbde3649d0a7c733ca8ed5b49c. The documented broad-scan dispositions now total **65 of 529**; repeated segments are not counted as independent witnesses.
+
+- **AN 2.44:1.5, 1.7, 2.2, 2.4** contrasts an assembly whose elders put down the burden of seclusion and fail to arouse energy with one whose elders are foremost in seclusion and pursue unattained goals. The junior members follow their elders. This supports a distinct communal-priority function, not a simplistic equation of seclusion with living alone.
+- **AN 10.72:6.3** calls delight in company a thorn for one who delights in seclusion. Its opening narrative explains the practical setting: senior monks seek a quiet grove when noisy visitors arrive, because sound is a thorn to jhāna.
+- **AN 11.16:4.2** and **AN 3.58:4.1** use the standard first-jhāna formula in different larger contexts: contemplation of conditioned attainments in AN 11.16, and the three knowledges in AN 3.58. These belong with the existing first-jhāna family.
+- **AN 10.70:4.2** repeats the evaluative statement following 4.1; it is not an independent witness.
+- **AN 3.102:5.1** (*accāyikaṁ pavivekaṁ*) occurs in the uddāna/collection-summary verse only, not in the discourse body. It is explicitly excluded from substantive definition counts.
+
+A new family, VIV-F036, records seclusion as a communal priority in AN 2.44. AN 10.72 is linked to the existing seclusion/company family; the first-jhāna examples are linked to the existing jhāna family. No new Chinese parallel was established in this pass; the comparison remains open.
