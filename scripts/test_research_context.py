@@ -429,5 +429,26 @@ class ResearchContext(unittest.TestCase):
         self.assertFalse((out / 'editorial').exists())
 
 
+class PreviewTests(unittest.TestCase):
+    def test_exact_groups_scope_and_escape(self):
+        manifest=dict(selected=dict(study='concept/sanna',category='register'),
+                      queue_revision='a'*40,bilara='b'*40,selection={'precise_packet_refs':['mn1:1']},
+                      sources=[dict(path='sources/01.json')],diagnostics=[])
+        segments=[dict(ref='mn1:'+str(i), heading=i==0, original=t,
+                       url='https://suttacentral.net/mn1/pli/ms#'+str(i))
+                  for i,t in enumerate(['saññā','saññā<x>','saññā<x>','Saññā<x>','other','saññ'+'a'*4000])]
+        files={'sources/01.json':context.encoded(dict(segments=segments))}
+        context.register_preview(files, manifest)
+        packet=json.loads(files['register-candidates.json'])
+        self.assertEqual((packet['matched'],packet['omitted'],len(packet['groups'])),(4,1,2))
+        self.assertEqual([x['packet_locator'] for x in packet['groups'][0]['attestations']],[True,False])
+        self.assertNotIn(b'<x>',files['register-preview.html'])
+        self.assertIn(b'&lt;x&gt;',files['register-preview.html'])
+        manifest['selected']['study']='concept/other'
+        untouched={}
+        context.register_preview(untouched,manifest)
+        self.assertFalse(untouched)
+
+
 if __name__ == '__main__':
     unittest.main()

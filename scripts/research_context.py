@@ -225,6 +225,61 @@ def source_context(core, queue, selection, files, manifest, seen, maximum):
         selection['declared_uids_not_selected'] = len(set(selection['declared_uids']) - set(selection['selected_uids']))
 
 
+def register_preview(files, manifest):
+    """Bounded, offline locator table. No classification or publication."""
+    from html import escape
+    selected = manifest['selected']
+    if (selected['study'], selected['category']) != ('concept/sanna', 'register'):
+        return
+    exact = set(manifest['selection']['precise_packet_refs'])
+    groups = {}
+    seen = set()
+    count = 0
+    size = 0
+    for source in manifest['sources']:
+        for segment in json.loads(files[source['path']])['segments']:
+            text = segment['original']
+            ref = segment['ref']
+            if segment['heading'] or 'saññ' not in text.casefold():
+                continue
+            if ref in seen:
+                raise ContextError('invalid_core', 'Duplicate candidate reference: ' + ref)
+            seen.add(ref)
+            count += 1
+            if count > 500 or len(text) > 4000 or size + len(text) > 150000:
+                continue
+            size += len(text)
+            groups.setdefault(text, []).append(dict(ref=ref, url=segment['url'],
+                packet_locator=ref in exact, source=source['path']))
+    rows = []
+    entries = []
+    for original, hits in groups.items():
+        key = hashlib.sha256(original.encode()).hexdigest()
+        entries.append(dict(sha256=key, original=original, attestations=hits))
+        links = ' '.join('<a href="' + escape(hit['url'], quote=True) + '">' +
+                         escape(hit['ref']) + '</a>' for hit in hits)
+        rows.append('<tr id="g-' + key + '"><td lang="pi">' + escape(original) +
+                    '</td><td>' + links + '</td></tr>')
+    included = sum(len(hits) for hits in groups.values())
+    note = ('Unreviewed candidates in selected source files only. Literal case-insensitive saññ substring, '
+            'excluding headings. Identical original segments grouped without normalization. '
+            'Check full contexts, meaning, variants and independent witnesses before use. '
+            'No coverage or equivalence claim. Displayed ' + str(included) + ' of ' + str(count) + ' hits.')
+    preview = dict(scope=note, revision=manifest['queue_revision'], bilara=manifest['bilara'],
+                   selected=selected, matched=count, omitted=count-included, groups=entries)
+    data = encoded(preview)
+    page = ('<!doctype html><html lang="en"><meta charset="utf-8"><title>Saññā candidates</title>'
+            '<h1>Saññā · review only</h1><p>' + note +
+            '</p><table><thead><tr><th>Exact segment</th><th>Locations</th></tr></thead><tbody>'
+            + ''.join(rows) + '</tbody></table></html>').encode()
+    if sum(map(len, files.values())) + len(page) + len(data) > MAX_BYTES - 1024*1024:
+        manifest['diagnostics'].append('Optional register preview omitted to preserve full source files.')
+        return
+    add_file(files, 'register-candidates.json', data)
+    add_file(files, 'register-preview.html', page)
+    manifest['register_preview'] = dict(matched=count, omitted=count-included, groups=len(entries))
+
+
 def summary(manifest):
     lines = ['# Research context preparation', '', POLICY, '',
              f"Status: `{manifest['status']}`. Outcome: `{manifest['outcome']}`.",
@@ -251,6 +306,9 @@ def summary(manifest):
                          + str(source['segments']) + ' indexed segments, including '
                          + str(source['headings']) + ' headings; complete available file.')
         lines += ['', 'Full editorial section locations and source-file scope: [manifest.json](manifest.json).', '']
+    if 'register_preview' in manifest:
+        lines += ['[Unreviewed Saññā locators](register-preview.html) · [exact groups](register-candidates.json). '
+                  'Selected files only. Check omitted hits and full sources.', '']
     for issue in manifest['diagnostics']:
         lines.append('- ' + issue)
     lines += ['', 'This preparation does not establish a completed reading, independent witness comparison, '
@@ -348,6 +406,7 @@ def build(*, repo, out, queue='research-queue/index.json', state='scripts/resear
                     manifest['outcome'] = 'upstream_context_unavailable'
                     manifest['diagnostics'].append('The current queue records no available full editorial sections; source availability does not fill that gap.')
                 elif manifest['sources']:
+                    register_preview(files, manifest)
                     manifest.update(status='prepared', outcome='context_prepared', context_prepared=True)
                     if reasons or manifest['upstream_missing'] or selection['unresolved_packet_refs'] or selection['unavailable']:
                         manifest.update(status='prepared_with_limits', outcome='context_prepared_with_limits')

@@ -1,4 +1,5 @@
 """One draft PR as a bounded wake-up channel. Only trusted main code runs."""
+import re
 import base64, json, os, subprocess, time, tempfile
 from pathlib import Path
 from datetime import datetime, timezone
@@ -16,7 +17,7 @@ def api(path,*args):
     return json.loads(subprocess.check_output(['gh','api','repos/'+REPO+'/'+path,*args]))
 
 
-def concept_key(queue,state,mini,now):
+def concept_key(queue,state,mini,now,packet=None):
     if mini['revision']!=queue['revision'] or mini['comparison']!='compared':
         raise ValueError('Mismatched or incomplete audit')
     result=work.report(queue,state,expected_queue_revision=queue['revision'],
@@ -30,6 +31,9 @@ def concept_key(queue,state,mini,now):
         return None
     if item['operation'] not in ('claim','revalidate','review-queue','resolve-blocker','locate-task'):
         raise ValueError('Unknown state')
+    if packet is not None:
+        packet.update({k:item.get(k) for k in ('task_key','snapshot_id','dependency_hash','operation')})
+        packet.update(bilara=queue['bilara'],sc_data=queue['sc_data'])
     saved=state['tasks'].get(item['task_key'],{})
     # A lease renewal alone is not research progress.
     progress={k:saved.get(k) for k in ('next_step','last_verified','blockers','completion','unreviewed_notes')}
@@ -45,7 +49,7 @@ def community_key(report):
     return work.digest(pending) if pending else None
 
 
-def concept(rev,now):
+def concept(rev,now,packet):
     push=os.environ['GITHUB_EVENT_NAME']=='push'
     query='actions/workflows/concept-quality.yml/runs?branch=main&per_page=20'
     if push:
@@ -70,12 +74,17 @@ def concept(rev,now):
         mini=work.read_json(Path(tmp)/'ai-work-minimizer/stats.json')
         if queue['revision']!=run['head_sha']:
             raise ValueError('Mismatched queue')
-        return concept_key(queue,work.read_json(Path('scripts/research-work.json')),mini,now)
+        packet.update(audit=run['id'],revision=run['head_sha'])
+        return concept_key(queue,work.read_json(Path('scripts/research-work.json')),mini,now,packet)
 
 
-def community(rev,now):
+def community(rev,now,packet):
     report=intake.build_report(intake.GitHubSource(os.environ['GH_TOKEN']),rev,intake.LEDGER)
-    return community_key(intake.validate_report(report,rev))
+    checked=intake.validate_report(report,rev)
+    key=community_key(checked)
+    numbers=sorted(r['number'] for r in checked['issues'] if r['status']=='pending')
+    packet.update(count=len(numbers),pending=numbers[:50],truncated=len(numbers)>50)
+    return key
 
 
 def plan(old,candidates,local):
@@ -93,6 +102,48 @@ def plan(old,candidates,local):
         history[kind]=dict(key=key,day=day,slot=slot)
         send.append(kind)
     return send,history
+
+
+def package(rev,run,now,send,recent,packets):
+    # Small routing hints only. Never transfer visitor text or research instructions.
+    return dict(version=1,mode='work',kinds=send,source=rev,run=run,
+                sent=now.isoformat(),recent=recent,
+                packets={kind:packets[kind] for kind in send})
+
+
+def verify_delivery(pr,head,data,run,log,now,claimed=False):
+    """Pure check for a receiver with fresh independent GitHub API responses."""
+    if (claimed or pr['number']!=6 or pr['state']!='open' or pr['draft'] is not True
+            or pr['base']['ref']!='main' or pr['base']['repo']['full_name']!=REPO
+            or pr['head']['ref']!=BRANCH or pr['head']['repo']['full_name']!=REPO
+            or not re.fullmatch('[a-f0-9]{40}',head) or pr['head']['sha']!=head):
+        return []
+    if type(data.get('version')) is not int or data['version']!=1 or data.get('mode')!='work':
+        return []
+    sent=datetime.fromisoformat(data['sent'])
+    age=(now-sent).total_seconds()
+    if not 0<=age<=5400:
+        return []
+    kinds=data['kinds']
+    if (not isinstance(kinds,list) or not kinds or not set(kinds)<=set(SLOTS)
+            or len(set(kinds))!=len(kinds) or set(data['packets'])!=set(kinds)):
+        raise ValueError('Invalid work packet')
+    if (run['repository']['full_name']!=REPO or run['head_repository']['full_name']!=REPO
+            or run['event']!='schedule' or run['head_branch']!='main'
+            or run['path']!='.github/workflows/ebs-work-signal.yml'
+            or run['status']!='completed' or run['run_attempt']!=1
+            or run['conclusion'] not in ('success','failure')
+            or str(run['id'])!=data['run'] or run['head_sha']!=data['source']
+            or not re.fullmatch('[a-f0-9]{40}',data['source'])
+            or not datetime.fromisoformat(run['run_started_at'].replace('Z','+00:00'))<=sent<=
+                   datetime.fromisoformat(run['updated_at'].replace('Z','+00:00'))):
+        raise ValueError('Untrusted run')
+    # One kind can fail after the other was sent. Require both exact receipt lines.
+    lines=[re.sub(r'^\d{4}-\d\d-\d\dT[0-9:.]+Z ', '',line) for line in log.splitlines()]
+    marks=[line for line in lines if line.startswith(('Sent ','Packet '))]
+    if marks!=['Packet '+work.digest(data),'Sent '+head]:
+        raise ValueError('Missing or conflicting receipt')
+    return kinds
 
 
 def main():
@@ -113,10 +164,11 @@ def main():
     if old.get('version')!=1 or old.get('mode') not in ('probe','work'):
         raise ValueError('Unexpected signal format')
     candidates={}
+    packets={kind:{} for kind in selected}
     failed=[]
     for kind in selected:
         try:
-            candidates[kind]={'community':community,'concept':concept}[kind](rev,now)
+            candidates[kind]={'community':community,'concept':concept}[kind](rev,now,packets[kind])
             print(kind,'pending' if candidates[kind] else 'no eligible work')
         except Exception as exc:
             print(kind,'check blocked',type(exc).__name__)
@@ -131,8 +183,8 @@ def main():
             raise ValueError('Latest dispatch dry run must pass')
         if api('commits/main')['sha']!=rev or api('pulls/6')['head']['sha']!=pr['head']['sha']:
             raise ValueError('Refresh main and draft before sending')
-        data=dict(version=1,mode='work',kinds=send,source=rev,run=os.environ['GITHUB_RUN_ID'],
-                  sent=now.isoformat(),recent=recent)
+        data=package(rev,os.environ['GITHUB_RUN_ID'],now,send,recent,packets)
+        print('Packet',work.digest(data),flush=True)
         content=base64.b64encode((json.dumps(data,sort_keys=True)+'\n').encode()).decode()
         result=api(FILE,'--method','PUT','-f','branch='+BRANCH,'-f','sha='+original['sha'],
                    '-f','message=EBS signal '+data['run'],'-f','content='+content)
