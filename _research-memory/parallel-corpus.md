@@ -40,3 +40,7 @@ Check the EBS revision and source versions. Review high-impact exact apparatus a
 ### Bounded manual apparatus review (2026-12-26)
 
 `variant-review-20261226.json` records 78 exact source references against 83 findings, with base/variant hashes, prior finding fingerprints and review dispositions. See [source-context audit](../study/source-context-audit.html#pali-apparatus-20261226). A matching source/finding fingerprint permits reuse of this assessment only at its recorded scope; changed fingerprints or unresolved edition readings require renewed review. Do not equate this register with fully reviewed catalogue parallels or change grades automatically.
+
+### Unresolved candidate triage (2026-12-26)
+
+`unresolved-triage-20261226.json` groups 319 findings into 465 distinct target IDs; 26 are priority-1 catalogue full relations on an evidence reference, 260 require full-relation context checks, 113 are resembling/identity leads and 66 are provisionally classified outside early-sutta evidence. The classification is mechanical triage, not a review result. Check witnesses with the existing corpus and task packets, verify fragment identity and passage overlap before using evidence, preserve mismatches and never substitute later Abhidhamma references for early sutta evidence. Recompute against the next graph snapshot; do not silently close outstanding tasks.
