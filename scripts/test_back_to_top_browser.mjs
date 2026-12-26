@@ -457,8 +457,23 @@ try{
     const box=article?.getBoundingClientRect(), geometry=[];
     for(const n of article?.querySelectorAll('p,li,h2,h3,h4,dt,dd,figcaption,.ebs-flow-figure,.concept-magazine-table-scroll')||[]) {
       const r=n.getBoundingClientRect(); if(!r.width||!r.height||n.closest('table'))continue;
-      const scrollTable=n.matches('.concept-magazine-table-scroll');
-      if(r.left<box.left-3||r.right>box.right+3||(!scrollTable&&n.scrollWidth>n.clientWidth+3))geometry.push({tag:n.tagName,id:n.id,text:n.textContent.trim().slice(0,90)});
+      const bounds=b=>({left:+b.left.toFixed(2),right:+b.right.toFixed(2),width:+b.width.toFixed(2)});
+      const detail={tag:n.tagName,id:n.id,figure:n.closest('figure')?.id,text:n.textContent.trim().slice(0,90),node:bounds(r),column:bounds(box),scrollWidth:n.scrollWidth,clientWidth:n.clientWidth};
+      const scrollTable=n.matches('.concept-magazine-table-scroll'), flowStep=n.matches('.ebs-flow-step');
+      if(r.left<box.left-3||r.right>box.right+3)geometry.push({...detail,kind:'column-placement'});
+      // Horizontal step connectors deliberately extend to the next node. Test
+      // real children and text lines instead of counting those pseudo-elements.
+      if(flowStep) {
+        const content=[...n.children].filter(c=>!c.matches('.ebs-flow-connector')).flatMap(c=>[...c.getClientRects()].map(rect=>({kind:'child',rect})));
+        const walker=document.createTreeWalker(n,NodeFilter.SHOW_TEXT);let text;
+        while((text=walker.nextNode())) {
+          if(!text.textContent.trim()||text.parentElement.closest('.ebs-flow-connector'))continue;
+          const range=document.createRange();range.selectNodeContents(text);
+          content.push(...[...range.getClientRects()].map(rect=>({kind:'text-line',rect})));
+        }
+        const outside=content.find(({rect})=>rect.width&&rect.height&&(rect.left<r.left-3||rect.right>r.right+3));
+        if(outside)geometry.push({...detail,kind:'flow-content',contentKind:outside.kind,content:bounds(outside.rect)});
+      }else if(!scrollTable&&n.scrollWidth>n.clientWidth+3)geometry.push({...detail,kind:'internal-overflow'});
     }
     const tables=[...(article?.querySelectorAll('table')||[])], flows=[...(article?.querySelectorAll('.ebs-flow-figure')||[])];
     const eligible=tables.filter(t=>!t.closest('.ebs-source-passage,.ts-source-quote,.ts-quote,.source-passage,.source-original,.source-translation,.vocabulary,.aligned-reader,[data-reader],[data-pali-align]')&&!t.querySelector('input,select,textarea'));
@@ -531,7 +546,16 @@ try{
         await evaluate('document.querySelector("header button[aria-label=\\"Focus mode\\"]").click()');
         await waitFor(()=>evaluate('!document.body.classList.contains("ps-focus")'),label+' Focus restored');
         row.passed=true;console.log(label+' PASS: chapters, definitions, source links, geometry and Focus mode');
-      }catch(error){failures++;row.error=error.message;console.error(label+' FAIL: '+error.message);await captureCurrent(prefix+'-failure.png');}
+      }catch(error){
+        failures++;row.error=error.message;console.error(label+' FAIL: '+error.message);
+        try {
+          await captureCurrent(prefix+'-failure.png');
+          for(const target of (row.focus?.targets||row.reading?.targets||[]).filter(t=>t.kind==='flow').slice(0,2)) {
+            await scrollReaderTarget(target);
+            if(illustrationOutput){const filename=prefix+'-failure-flow-'+(target.index+1)+'.png';await captureCurrent(filename);row.screenshots.push({filename,target,failure:true});}
+          }
+        }catch(captureError){row.captureError=captureError.message;}
+      }
     }
   }
 
