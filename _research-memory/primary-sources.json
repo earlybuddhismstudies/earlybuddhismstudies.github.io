@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "purpose": "Read-only primary-text retrieval and research evidence verification; not training data.",
+  "sources": {
+    "bilara": {
+      "repository": "https://github.com/suttacentral/bilara-data",
+      "commit": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "licensing": "https://suttacentral.net/licensing",
+      "translation_license": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/LICENSE.md",
+      "collections": [
+        {"id":"pali-sutta","path":"root/pli/ms/sutta","language":"pli","kind":"original","access":"release","scope":"existing core and scope-review classifications"},
+        {"id":"pali-vinaya","path":"root/pli/ms/vinaya","language":"pli","kind":"original","access":"release","scope":"scope-review"},
+        {"id":"sanskrit-bilara","path":"root/san/sutta","language":"san","kind":"original","access":"release","scope":"scope-review"},
+        {"id":"prakrit-bilara","path":"root/pra/pts/sutta","language":"pra","kind":"original","access":"release","scope":"scope-review"},
+        {"id":"sujato-sutta","path":"translation/en/sujato/sutta","language":"en","kind":"translation","access":"release","scope":"scope-review","translator":"Bhikkhu Sujato"},
+        {"id":"brahmali-vinaya","path":"translation/en/brahmali/vinaya","language":"en","kind":"translation","access":"release","scope":"scope-review","translator":"Bhikkhu Brahmāli"},
+        {"id":"chinese-bilara","path":"root/lzh/sct/sutta","language":"lzh","kind":"original","access":"local-only","scope":"scope-review"}
+      ]
+    },
+    "sc-data": {
+      "repository":"https://github.com/suttacentral/sc-data",
+      "commit":"9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "licensing":"https://suttacentral.net/licensing",
+      "collections":[
+        {"id":"legacy-chinese","path":"html_text/lzh/sutta","language":"lzh","kind":"original-candidate","access":"local-only","scope":"scope-review"},
+        {"id":"legacy-sanskrit","path":"html_text/san/sutta","language":"san","kind":"original-candidate","access":"local-only","scope":"scope-review"},
+        {"id":"legacy-tibetan","path":"html_text/xct/sutta","language":"xct","kind":"original-candidate","access":"local-only","scope":"scope-review"},
+        {"id":"legacy-gandhari","path":"html_text/pgd/sutta","language":"pgd","kind":"original-candidate","access":"local-only","scope":"scope-review"},
+        {"id":"legacy-chinese-vinaya","path":"html_text/lzh/vinaya","language":"lzh","kind":"original-candidate","access":"local-only","scope":"scope-review"},
+        {"id":"legacy-sanskrit-vinaya","path":"html_text/san/vinaya","language":"san","kind":"original-candidate","access":"local-only","scope":"scope-review"},
+        {"id":"legacy-tibetan-vinaya","path":"html_text/xct/vinaya","language":"xct","kind":"original-candidate","access":"local-only","scope":"scope-review"}
+      ],
+      "parallel_relationships":"relationship"
+    },
+    "cbeta": {
+      "repository":"https://github.com/cbeta-org/xml-p5",
+      "commit":"7a838f655fbcc8232caccf9c155857e658452779",
+      "licensing":"https://www.cbeta.org/copyright",
+      "access":"local-only",
+      "collections":[
+        {"id":"da","path":"T/T01/T01n0001.xml","status":"source-only; discourse boundary review pending"},
+        {"id":"ma","path":"T/T01/T01n0026.xml","status":"existing CBETA location index"},
+        {"id":"sa","path":"T/T02/T02n0099.xml","status":"existing CBETA location index"},
+        {"id":"sa-2","path":"T/T02/T02n0100.xml","status":"existing CBETA location index"},
+        {"id":"sa-3","path":"T/T02/T02n0101.xml","status":"existing CBETA location index"},
+        {"id":"ea","path":"T/T02/T02n0125.xml","status":"existing CBETA location index"}
+      ]
+    }
+  },
+  "limits":["No Abhidhamma collection is imported. Scope-review means historicity and textual relevance have not been adjudicated.","Other translations, other editions, variants and unindexed witnesses remain gaps.","No harmonization of parallel witnesses or attribution of shared segment IDs across different editions.","Local-only sources are not published in the release or Actions artifact; follow their source terms."]
+}

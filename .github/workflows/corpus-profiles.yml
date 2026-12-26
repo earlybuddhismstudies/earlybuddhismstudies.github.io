@@ -11,6 +11,9 @@ on:
       - 'scripts/audit-corpus-vocabulary.py'
       - 'scripts/prioritize-vocabulary.py'
       - 'scripts/corpus-profiles/**'
+      - 'scripts/primary_text_corpus.py'
+      - 'scripts/test_primary_text_corpus.py'
+      - '_research-memory/primary-sources.json'
       - '.github/workflows/corpus-profiles.yml'
   workflow_dispatch:
 permissions:
@@ -20,9 +23,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: git clone --depth 1 https://github.com/suttacentral/bilara-data.git /tmp/bilara
+      - name: Fetch pinned Bilara source
+        run: python3 scripts/primary_text_corpus.py stage /tmp/primary-sources
       - name: Build shared index
-        run: python3 scripts/build-corpus-index.py /tmp/bilara /tmp/corpus.sqlite
+        run: python3 scripts/build-corpus-index.py /tmp/primary-sources/bilara /tmp/corpus.sqlite
       - name: Export vocabulary inventory
         run: |
           python3 scripts/export-corpus-vocabulary.py /tmp/corpus.sqlite > vocabulary.tsv
@@ -37,7 +41,7 @@ jobs:
             name=$(basename "$profile" .json)
             python3 scripts/query-corpus-index.py /tmp/corpus.sqlite "$profile" > "corpus-results/$name.json"
             python3 scripts/definition-candidates.py /tmp/corpus.sqlite "$profile" > "definition-candidates/$name.json"
-            python3 scripts/corpus-engine.py /tmp/bilara "$profile" > /tmp/legacy.json
+            python3 scripts/corpus-engine.py /tmp/primary-sources/bilara "$profile" > /tmp/legacy.json
             python3 -c 'import json,sys; a=json.load(open("/tmp/legacy.json")); b=json.load(open(sys.argv[1])); assert a==b, "Index differs from raw scan"; print("Exact match:",b["profile"])' "corpus-results/$name.json"
           done
           python3 -c 'import json,pathlib; print([(p.stem,len(json.loads(p.read_text())["records"])) for p in sorted(pathlib.Path("corpus-results").glob("*.json"))])'
@@ -61,3 +65,51 @@ jobs:
             vocabulary-coverage.json
             vocabulary-missing.tsv
             vocabulary-priorities.json
+      - name: Test and assemble reusable Primary Text Corpus
+        run: |
+          python3 -m unittest discover -s scripts -p test_primary_text_corpus.py
+          mkdir -p primary-corpus primary-release
+          cp /tmp/corpus.sqlite primary-corpus/corpus.sqlite
+          python3 scripts/primary_text_corpus.py build --bilara /tmp/primary-sources/bilara --output primary-corpus
+          python3 scripts/primary_text_corpus.py search primary-corpus --ref mn118:17.2 --lang pli > /tmp/primary-smoke.json
+          python3 -c 'import json; x=json.load(open("/tmp/primary-smoke.json")); assert any(h["ref"]=="mn118:17.2" and h["collection"]=="pali-sutta" for h in x["hits"])'
+          cp primary-corpus/manifest.json primary-release/
+          tar -czf primary-release/primary-corpus.tar.gz -C primary-corpus corpus.sqlite witnesses.sqlite manifest.json
+          fingerprint=$(sha256sum _research-memory/primary-sources.json scripts/primary_text_corpus.py scripts/build-corpus-index.py | sha256sum | cut -c1-20)
+          echo "primary-corpus-v1-$fingerprint" > primary-release/tag.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: primary-text-corpus
+          path: primary-release/
+          retention-days: 90
+  archive:
+    needs: scan
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: primary-corpus-archive
+      cancel-in-progress: false
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: primary-text-corpus
+          path: primary-release
+      - name: Publish durable versioned corpus archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          tag=$(cat primary-release/tag.txt)
+          if state=$(gh release view "$tag" --json isDraft --jq .isDraft 2>/dev/null); then
+            if [ "$state" = false ]; then
+              echo "An immutable archive for these inputs already exists."
+              exit 0
+            fi
+          else
+            gh release create "$tag" --target "$GITHUB_SHA" --draft --latest=false --title "Primary Text Corpus — $tag" --notes "Version-pinned original Pāli, selected Indic witnesses and CC0 translations. See manifest.json for source attribution, coverage, edition revisions and gap notes. Read-only research retrieval; not training data. Local-only sources are excluded."
+          fi
+          gh release upload "$tag" primary-release/primary-corpus.tar.gz primary-release/manifest.json --clobber
+          gh release edit "$tag" --draft=false --latest=false
