@@ -450,5 +450,34 @@ class PreviewTests(unittest.TestCase):
         self.assertFalse(untouched)
 
 
+class SelectionTests(unittest.TestCase):
+    def test_explicit_scope_and_stale_selection(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp).resolve()
+            (root/'scripts').mkdir()
+            path=root/'scripts/research-context-selection.json'
+            row=dict(study='concept/sanna',category='register',task_key='a'*64,
+                     detail=dict(ids=['sn8.4','sn11.9']),dependencies={})
+            checkpoint=dict(next_step='A fixed checkpoint')
+            hint=dict(task_key=row['task_key'],next_step_digest=work.digest(checkpoint['next_step']),
+                      uids=['sn8.4','sn11.9'])
+            packet=dict(passages=[dict(ref='mn1:1.1')])
+            def select(**options):
+                args=dict(root=root,row=row,packet=packet,checkpoint=checkpoint,uids=[],
+                          seen={},manifest=dict(diagnostics=[]),maximum=4)
+                return context.planned_selection(**(args|options))
+            self.assertEqual(select()['candidate_uids'],['mn1'])
+            path.write_bytes(context.encoded(hint))
+            self.assertEqual(select()['candidate_uids'],hint['uids'])
+            self.assertEqual(select()['basis'],'checkpoint-bound-uids')
+            self.assertEqual(select(uids=['sn11.9'])['candidate_uids'],['sn11.9'])
+            self.assertEqual(select(maximum=1)['candidate_uids'],['mn1'])
+            self.assertEqual(select(checkpoint=dict(next_step='changed'))['candidate_uids'],['mn1'])
+            self.assertEqual(select(row=dict(row,task_key='b'*64))['candidate_uids'],['mn1'])
+            for ids in (['mn99'],['sn8.4','sn8.4'],['../bad'],[],['sn8.4',None]):
+                path.write_bytes(context.encoded(dict(hint,uids=ids)))
+                self.assertEqual(select()['candidate_uids'],['mn1'])
+
+
 if __name__ == '__main__':
     unittest.main()

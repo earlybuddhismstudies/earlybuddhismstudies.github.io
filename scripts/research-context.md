@@ -5,6 +5,19 @@ uses the task and checkpoint selected by `research_work.py`, the matching task
 packet, the queue's existing editorial dependencies and the pinned core corpus.
 It does not choose a new subject, reserve work or update a review record.
 
+## Saved Saññā selection
+
+For a prepared Saññā register task, `scripts/research-context-selection.json`
+can specify up to four distinct discourse IDs in the current task scope.
+Record the stable `task_key`, `next_step_digest` from
+`research_work.digest(checkpoint['next_step'])` and an array named `uids`.
+Choose the IDs editorially when advancing the checkpoint. Never infer them
+from free text. Explicit CLI choices take precedence. An outdated selection
+falls back to the labelled packet sample. Check the actual basis in start.md.
+This selection never grants a lease or revalidates changed dependencies.
+The preview groups literal hits within the selected files only.
+Always check omitted hits, unavailable witnesses and the full source contexts.
+
 ## Start with the GitHub artifact
 
 The **Concept quality audit** now prepares:

@@ -123,6 +123,32 @@ def source_selection(row, packet, checkpoint, requested):
                 task_scope_complete=False, selected_uids=[], omitted_uids=[], unavailable=[])
 
 
+def planned_selection(root, row, packet, checkpoint, uids, seen, manifest, maximum):
+    """Match a manually prepared list without interpreting free-text instructions."""
+    default = source_selection(row, packet, checkpoint, uids)
+    if uids or not checkpoint or (row['study'], row['category']) != ('concept/sanna', 'register'):
+        return default
+    path = path_at(root, 'scripts/research-context-selection.json')
+    if not path.exists():
+        return default
+    hint = read(path, seen, 'selection', 4096)
+    if (hint['task_key'] != row['task_key'] or
+            hint['next_step_digest'] != work.digest(checkpoint['next_step'])):
+        manifest['diagnostics'].append('Saved source selection no longer matches the task or next step. '
+                                       'Showing packet samples only. Refresh the selection separately.')
+        return default
+    chosen = hint['uids']
+    if (not isinstance(chosen, list) or not 1 <= len(chosen) <= maximum or
+            not all(isinstance(uid, str) and UID.fullmatch(uid) for uid in chosen) or
+            len(set(chosen)) != len(chosen) or not set(chosen) <= set(default['declared_uids'])):
+        manifest['diagnostics'].append('Saved selection invalid, outside scope or above limit. '
+                                       'Showing packet samples only.')
+        return default
+    selected = source_selection(row, packet, checkpoint, chosen)
+    selected['basis'] = 'checkpoint-bound-uids'
+    return selected
+
+
 def editorial_context(root, row, files, manifest, seen):
     pages, used = {}, defaultdict(set)
     contexts = row['dependencies'].get('editorial', [])
@@ -297,7 +323,9 @@ def summary(manifest):
         lines += [f"Source selection: `{selection['basis']}`; {len(manifest['sources'])} source files, "
                   f"{selection.get('omitted_uid_count', 0)} omitted selected UIDs, "
                   f"{selection.get('unavailable_uid_count', 0)} unavailable UIDs.",
-                  'Default packet samples are not the checkpoint priority. Use explicit `--uid` values for a chosen declared source.', '',
+                  ('The saved selection matches the task and next step. Confirm the current checkpoint and dependencies before use.'
+                   if selection['basis'] == 'checkpoint-bound-uids' else
+                   'Default packet samples are not the checkpoint priority. Use explicit `--uid` values for a chosen declared source.'), '',
                   SOURCE_SCOPE, '',
                   f"Editorial context: {len(manifest['editorial'])} complete dependency-selected sections. "
                   'NFC and whitespace are normalized; these are not byte-identical HTML copies.', '']
@@ -392,7 +420,7 @@ def build(*, repo, out, queue='research-queue/index.json', state='scripts/resear
             if report['outcome'] in PREPARABLE and selected.get('operation') != 'wait':
                 if report['outcome'] == 'revalidation_required':
                     manifest['diagnostics'].append('Saved work requires explicit revalidation; preparing current context does not revalidate it.')
-                selection = source_selection(row, packet, checkpoint, uids)
+                selection = planned_selection(root, row, packet, checkpoint, uids, seen, manifest, max_sources)
                 manifest['selection'] = selection
                 editorial_context(root, row, files, manifest, seen)
                 source_context(paths['core'], q, selection, files, manifest, seen, max_sources)
