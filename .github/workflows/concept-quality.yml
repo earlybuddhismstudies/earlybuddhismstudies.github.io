@@ -216,6 +216,14 @@ jobs:
         with:
           path: corpus.sqlite
           key: ebs-bilara-corpus-f77b67d6433076bbde3649d0a7c733ca8ed5b49c-${{ hashFiles('scripts/build-corpus-index.py') }}
+      - name: Prepare Bilara checkout for source comparison when cache is warm
+        if: steps.corpus-cache.outputs.cache-hit == 'true'
+        run: |
+          git init -q bilara
+          git -C bilara remote add origin https://github.com/suttacentral/bilara-data.git
+          git -C bilara fetch --depth 1 --filter=blob:none origin f77b67d6433076bbde3649d0a7c733ca8ed5b49c
+          git -C bilara sparse-checkout set root/pli/ms/sutta
+          git -C bilara checkout -q --detach FETCH_HEAD
       - name: Export only core text and metadata for study indexing
         shell: python
         run: |
