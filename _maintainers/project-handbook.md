@@ -22,9 +22,26 @@ Match the compact spacing of the Textual, Concept, Thematic and Pāli Language s
 
 After adding or rearranging sections, visually check both boundaries around the new entry at a narrow mobile width and a desktop width, and confirm the last separator remains. Preserve the approved homepage hero and the study areas’ internal separators. Keep this production guidance in maintainer documentation; it does not belong in the visitor-facing Project Guide.
 
+## Open contents and section navigation
+
+Approved 26 December 2026 from the separate Project Guide desktop/tablet/mobile design proposal. Apply one shared book-style treatment to contents, section indexes and corresponding navigation groups throughout EBS. Keep the existing warm paper, ochre, Georgia link typography and Cormorant Garamond headings.
+
+Use `.ebs-section-nav` with a visible, programmatically associated contents label and `.ebs-section-nav-list` for new longer lists. Keep link labels, destinations and DOM order intact. Existing navigation families are normalized by explicit selectors in `assets/open-editorial.css`; do not globally restyle all anchors or buttons.
+
+- Use open text links with a fine dotted underline, no filled badge, enclosing border, rounded tile or decorative icon.
+- Size longer lists from their actual reading width: up to three balanced columns, then two and one. Keep shorter cross-page/navigation groups in compact wrapping rows.
+- Keep the approved mobile contents list open. Provide comfortable invisible touch padding while retaining compact desktop spacing, ordinary wrapping and clear keyboard focus.
+- Let one existing hero or section separator delimit the whole group. Do not duplicate separators or add a line under every navigation item.
+- Preserve current-page/current-location feedback, `[hidden]`, `.hidden` and filter-controlled visibility. Search, filters, exercises, selects, popovers and research-status indicators retain their control/semantic treatment.
+- Preserve the locked home hero and the purpose of the existing supporting rails. This is a shared navigation style, not a conversion of every page into a concept article.
+
+When extending the shared selectors, inspect the target markup and its interaction code first. Check Project Guide at wide and narrow reading widths, a long-label navigation example, DN collection search, Research Findings filters and a concept/article example. Update the appropriate shared stylesheet resource versions; never rewrite research text to distribute a visual change. These production instructions belong in maintainer files, not in the visitor-facing Project Guide.
+
 ## Concept article subtitle width
 
 Approved 26 December 2026 after the Sukha subtitle appeared in a narrow block despite spare space in its masthead. The shared `assets/concept-magazine.css` subtitle rule now uses the entire available reading-column width, matching the Ānāpānasati pilot. Preserve the existing font size, left alignment and ordinary wrapping at every screen size, including Focus mode. Use one line whenever the text fits; allow natural word-boundary wrapping on narrower layouts. Do not add a fixed character measure, manual line breaks or `white-space: nowrap`. New pages and remodeled concepts inherit this shared rule through the existing template application workflow.
+
+The same approval now covers primary chapter H2 headings. Remove narrow character-width caps in `assets/concept-magazine.css` and `assets/anapanasati-magazine.css` so a heading such as “Definitions in the Early Buddhist Texts” can use the whole chapter width. Preserve type size, line height, left alignment, natural wrapping and the body text’s existing line-length limits. Intentional reference-label columns remain separate. Bump the pilot’s dedicated stylesheet URL when changing it, since that URL is not rewritten by the shared template synchronizer.
 
 ## Ānāpānasati opening typography and spacing
 

@@ -25,7 +25,6 @@ body:not(.discovery-home) :is(.ts-section,.guide-section,.world-group,.faq-group
 }
 body:not(.discovery-home) :is(.ts-section,.guide-section){border-bottom:0!important;border-top:1px solid var(--ebs-editorial-rule);padding-block:clamp(23px,3vw,34px)!important}
 body:not(.discovery-home) .ts-section:first-of-type{border-top:0}
-body:not(.discovery-home) .ts-reading-nav{background:none!important;border:0!important;border-bottom:1px solid var(--ebs-editorial-rule)!important;border-radius:0!important;padding:11px 0!important}
 body:not(.discovery-home) .ts-hero .ts-status{border:0!important;padding-top:0!important}
 
 /* Quiet open margins and annotations. Only a left hairline indicates a note.
@@ -64,7 +63,7 @@ body.concept-article-page .article-flow .reader-article-source>article{
 /* Study directories, the home content below its locked hero, and atlas entries:
    open rows or columns separated by light rules rather than filled tiles. */
 body :is(.discovery-pillar,.discovery-synthesis,.discovery-example),
-body:not(.discovery-home) :is(.study-card,.ts-card,.home-card,.hub .tile,.world-entry,.pcLibraryCard,.guide-map>a,.view-entry,.lay-entry){
+body:not(.discovery-home) :is(.study-card,.ts-card,.home-card,.hub .tile,.world-entry,.pcLibraryCard,.guide-map>a,.guide-map>li>a,.view-entry,.lay-entry){
  background:none!important;box-shadow:none!important;border:0!important;border-top:1px solid var(--ebs-editorial-rule)!important;border-radius:0!important;
  padding:18px 4px 16px!important;min-height:0!important;min-width:0;
 }
@@ -81,12 +80,84 @@ body:not(.discovery-home) :is(.theme-directory .theme-entry,.study-index-grid .s
  background:none!important;border:0!important;border-top:1px solid var(--ebs-editorial-rule)!important;border-radius:0!important;padding-inline:3px!important
 }
 body:not(.discovery-home) :is(.theme-directory .theme-entry,.study-index-grid .study-card):is(:hover,:focus-visible){background:linear-gradient(90deg,#f5ecdf,transparent)!important}
-body:not(.discovery-home) :is(.lay-index a,.w-index a,.view-index a,.world-jump a,.world-nav a,.faq-topics a,.text-index a){
- background:none!important;border:0!important;border-bottom:1px solid var(--ebs-editorial-rule)!important;border-radius:0!important;padding:6px 2px!important
+/* Open, book-like section navigation (approved 26 December 2026).
+   Native multicolumn sizing uses the available reading width, not the viewport:
+   at most three columns, then two or one as the links need more room. Existing
+   anchor order, filtering, current-location states and rail visibility remain
+   intact. Only these navigation families are targeted; controls are not links. */
+body:not(.discovery-home) :is(.ebs-section-nav,.world-nav,.world-jump,.faq-topics,.text-index,.lay-index,.view-index,.w-index,.ts-reading-nav,.pg-nav,:where(.comparison-shell) nav.toc){
+ display:block;container-name:ebs-section-navigation;container-type:inline-size;
+ background:none!important;border:0!important;border-bottom:1px solid var(--ebs-editorial-rule)!important;
+ border-radius:0!important;box-shadow:none!important;padding:0 0 18px!important;
+ margin:20px 0 24px;min-width:0;max-width:100%;
 }
-body:not(.discovery-home) :is(.world-jump a,.world-nav a,.faq-topics a):hover,
-body:not(.discovery-home) .world-nav a[aria-current=page]{border-bottom-color:var(--ebs-accent)!important;color:var(--ebs-ochre)!important}
-body:not(.discovery-home) :is(.wiki-sidebar,.guide-nav){background:none!important;border-radius:0!important;box-shadow:none!important}
+body:not(.discovery-home) :is(.ebs-section-nav-list,.world-nav,.world-jump,.faq-topics,.text-index,.lay-index,.view-index,.w-index,.ts-reading-nav,.pg-nav,:where(.comparison-shell) nav.toc){
+ columns:3 15.5rem;column-gap:2rem;column-rule:0;column-fill:balance;
+}
+body:not(.discovery-home) .ebs-section-nav-list{
+ list-style:none!important;margin:0!important;padding:0!important;
+}
+body:not(.discovery-home) .ebs-section-nav-list>li{
+ break-inside:avoid;list-style:none!important;margin:0!important;padding:0!important;
+ min-width:0;
+}
+body:not(.discovery-home) .ebs-section-nav>.ebs-section-nav-label{
+ font:500 .8125rem/1.5 var(--ebs-sans,system-ui,sans-serif)!important;
+ letter-spacing:.11em!important;text-transform:uppercase;color:var(--ebs-muted)!important;
+ margin:0 0 12px!important;padding:0!important;border:0!important;
+}
+body:not(.discovery-home) :is(.concept-quick,.toc-quick){
+ display:flex;flex-wrap:wrap;align-items:flex-start;gap:0 24px;
+ container-name:ebs-section-navigation;container-type:inline-size;
+ background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;
+ padding:0!important;min-width:0;max-width:100%;
+}
+body:not(.discovery-home) :is(.ebs-section-nav-list>li>a,.world-nav>a,.world-jump>a,.faq-topics>a,.text-index>a,.lay-index>a,.view-index>a,.w-index>a,.ts-reading-nav>a,.pg-nav>a,:where(.comparison-shell) nav.toc>a,.chapter-nav>a,.concept-quick>a,.toc-quick>a){
+ display:block;break-inside:avoid;width:fit-content;max-width:100%;min-height:36px;
+ box-sizing:border-box;margin:0!important;padding:7px 0!important;
+ background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;
+ font:400 1.0625rem/1.45 var(--ebs-serif,Georgia,serif)!important;
+ color:var(--ebs-ochre)!important;text-align:left;white-space:normal;
+ text-decoration:underline dotted var(--ebs-link-dots,#a17a46)!important;
+ text-decoration-thickness:1px!important;text-underline-offset:4px!important;
+ overflow-wrap:break-word;word-break:normal;hyphens:none;
+}
+body:not(.discovery-home) :is(.ebs-section-nav-list>li>a,.world-nav>a,.world-jump>a,.faq-topics>a,.text-index>a,.lay-index>a,.view-index>a,.w-index>a,.ts-reading-nav>a,.pg-nav>a,:where(.comparison-shell) nav.toc>a,.chapter-nav>a,.concept-quick>a,.toc-quick>a):hover{
+ color:var(--ebs-hover,#704323)!important;text-decoration-style:solid!important;
+ text-decoration-color:currentColor!important;
+}
+body:not(.discovery-home) :is(.ebs-section-nav-list>li>a,.world-nav>a,.world-jump>a,.faq-topics>a,.text-index>a,.lay-index>a,.view-index>a,.w-index>a,.ts-reading-nav>a,.pg-nav>a,:where(.comparison-shell) nav.toc>a,.chapter-nav>a,.concept-quick>a,.toc-quick>a):is([aria-current]:not([aria-current="false"]),.active){
+ color:var(--ebs-heading)!important;text-decoration-style:solid!important;
+ text-decoration-color:var(--ebs-ochre)!important;
+}
+body:not(.discovery-home) :is(.ebs-section-nav-list>li>a,.world-nav>a,.world-jump>a,.faq-topics>a,.text-index>a,.lay-index>a,.view-index>a,.w-index>a,.ts-reading-nav>a,.pg-nav>a,:where(.comparison-shell) nav.toc>a,.chapter-nav>a,.concept-quick>a,.toc-quick>a):focus-visible{
+ outline:2px solid var(--ebs-focus,#aa763e)!important;outline-offset:3px!important;
+}
+/* Previous/next links keep their existing flex order and end alignment. */
+body:not(.discovery-home) .chapter-nav{container-name:ebs-section-navigation;container-type:inline-size}
+body:not(.discovery-home) .chapter-nav>a:last-child{margin-left:auto!important}
+/* Hidden links are filtered results, not decorative states. Do not revive them;
+   normal display declarations above also let inline display:none keep priority. */
+body:not(.discovery-home) :is(.ebs-section-nav,.ebs-section-nav-list,.world-nav,.world-jump,.faq-topics,.text-index,.lay-index,.view-index,.w-index,.ts-reading-nav,.pg-nav,:where(.comparison-shell) nav.toc,.concept-quick,.toc-quick,.chapter-nav):is([hidden],.hidden),
+body:not(.discovery-home) :is(.ebs-section-nav-list>li,.ebs-section-nav-list>li>a,.world-nav>a,.world-jump>a,.faq-topics>a,.text-index>a,.lay-index>a,.view-index>a,.w-index>a,.ts-reading-nav>a,.pg-nav>a,:where(.comparison-shell) nav.toc>a,.chapter-nav>a,.concept-quick>a,.toc-quick>a):is([hidden],.hidden){
+ display:none!important;
+}
+@container ebs-section-navigation (max-width:33rem){
+ body:not(.discovery-home) :is(.ebs-section-nav-list>li>a,.world-nav>a,.world-jump>a,.faq-topics>a,.text-index>a,.lay-index>a,.view-index>a,.w-index>a,.ts-reading-nav>a,.pg-nav>a,:where(.comparison-shell) nav.toc>a,.chapter-nav>a,.concept-quick>a,.toc-quick>a){
+  min-height:44px;padding-block:10px!important;
+ }
+}
+@media(pointer:coarse){
+ body:not(.discovery-home) :is(.ebs-section-nav-list>li>a,.world-nav>a,.world-jump>a,.faq-topics>a,.text-index>a,.lay-index>a,.view-index>a,.w-index>a,.ts-reading-nav>a,.pg-nav>a,:where(.comparison-shell) nav.toc>a,.chapter-nav>a,.concept-quick>a,.toc-quick>a){
+  min-height:44px;padding-block:10px!important;
+ }
+}
+/* Project Guide already has the common hero separator directly below its
+   contents. Reuse that one line instead of drawing another nav border. */
+body:not(.discovery-home) .guide-nav.ebs-section-nav{
+ margin:24px 0 0!important;padding:0!important;border:0!important;
+}
+body:not(.discovery-home) .wiki-sidebar{background:none!important;border-radius:0!important;box-shadow:none!important}
 body:not(.discovery-home) .hub{border:0!important;border-radius:0!important;background:none!important;box-shadow:none!important}
 
 /* Research and FAQ disclosures retain a recognizable clickable row and
