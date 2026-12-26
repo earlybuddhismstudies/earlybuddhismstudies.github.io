@@ -17,3 +17,7 @@ Core Pāli query: case-insensitive Unicode regex `\b(?:[a-zāīūṭḍṅṇñ�
 ## Next steps
 
 Adjudicate candidate register (including compounds, inflections, headings, recurrent formula variants and separate vivitta leads); use existing engines for grouping and shared comparative witnesses. Validate Sanskrit and Tibetan forms, further Chinese parallels, contextual limits and no-negative-evidence overreach. Build the proper versioned definition catalogue/profile only after review. Retain the prior six entries. JH-04 and relevant thematic section extended; JH-12 Avippaṭisāra Sanskrit addition reconciled with exact DN 16 segment checks, without changing its assessed status. No silent completeness claim. 
+
+## Continuation: structured catalogue
+
+The 26 December 2026 definition review adds the partial 22-family catalogue, preserves all earlier IDs, and provides 19 further original-language source records. See [the scope and next steps](viveka-definition-review-20261226.md) and [candidate adjudication](viveka-candidate-adjudication.tsv). The raw census is unchanged; 46 candidate segments have a new contextual disposition, including apparatus and rejected speech. The study remains partial.
