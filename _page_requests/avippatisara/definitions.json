@@ -2,7 +2,7 @@
   "concept": "avippatisara",
   "reviewed": "2026-12-26",
   "status": "partial",
-  "scope": "18 contextual or definition families (including contrasting regret); 75 individually referenced translated records; 188 matched Pāli segments lexically reviewed (150 exact strings, 45 source IDs). Selected complete Pāli and Chinese discourse contexts; broader full-context and parallel coverage remains open.",
+  "scope": "19 contextual or definition families (including contrasting regret); 96 individually referenced translated records; 188 matched Pāli segments lexically reviewed (150 exact strings, 45 source IDs). Selected full Pāli and independently reviewed Chinese contexts, explicit Sanskrit contrast/negation witnesses and fragment limits; wider corpus coverage remains partial.",
   "families": [
     {
       "id": "def-virtue",
@@ -257,11 +257,12 @@
       "id": "def-patience",
       "kind": "functional",
       "title": "Freedom from regret as a benefit of patience",
-      "summary": "AN 5.216 contrasts five disadvantages of impatience with five benefits of patience. Non-regret is one of the benefits, alongside other interpersonal, mental and future-life consequences.",
-      "limits": "This does not make patience the sole cause or non-regret alone proof of liberation.",
+      "summary": "AN 5.216 contrasts five disadvantages of impatience with five benefits of patience. Non-regret is one of the benefits, alongside other interpersonal, mental and future-life consequences. EĀ-2 25 has a closely related list with 已後恨, later resentment/regret, and a concise reversal.",
+      "limits": "This does not make patience the sole cause or non-regret alone proof of liberation. The Chinese 恨 may signify resentment or regret; do not identify it with the Pāli positive noun. Its positive list is abbreviated.",
       "records": [
         "AVI-F017",
-        "AVI-F018"
+        "AVI-F018",
+        "AVI-F082"
       ],
       "sources": [
         {
@@ -271,6 +272,10 @@
         {
           "label": "an5.216:2.3",
           "url": "https://suttacentral.net/an5.216/pli/ms#2.3"
+        },
+        {
+          "label": "EĀ-2 25, T II 879b28–30",
+          "url": "https://suttacentral.net/ea-2.25/lzh/taisho"
         }
       ],
       "details": []
@@ -280,7 +285,7 @@
       "kind": "functional",
       "title": "Non-regret in the rightful use of wealth",
       "summary": "AN 5.41 tells Anāthapiṇḍika that wealth rightly used for the five stated purposes gives grounds for non-regret whether wealth decreases or increases. AN 8.37 pairs good giving with confidence during the act and satisfaction afterwards.",
-      "limits": "A household application, not a financial guarantee, nor a claim that giving of every kind is wholesome. AN 5.41 describes wealth legitimately acquired and specified purposes.",
+      "limits": "A household application, not a financial guarantee, nor a claim that giving of every kind is wholesome. AN 5.41 describes wealth legitimately acquired and specified purposes. MĀ 126 treats different ways of acquiring and using wealth, not an exact parallel of the non-regret wording; EĀ 42.9 preserves an eightfold generosity list without this explicit regret expression.",
       "records": [
         "AVI-F019",
         "AVI-F020",
@@ -298,6 +303,14 @@
         {
           "label": "an8.37:3.1–3.4",
           "url": "https://suttacentral.net/an8.37/pli/ms#3.1"
+        },
+        {
+          "label": "ma126",
+          "url": "https://suttacentral.net/ma126/lzh/taisho"
+        },
+        {
+          "label": "ea42.9",
+          "url": "https://suttacentral.net/ea42.9/lzh/taisho"
         }
       ],
       "details": []
@@ -306,13 +319,22 @@
       "id": "def-future",
       "kind": "context",
       "title": "Prevent future regret through present diligence",
-      "summary": "AN 5.73 concludes instruction on actually dwelling in Dhamma with the injunction to practise meditation and not be heedless lest one regret it later. AN 4.76 warns against wasting the opportunity to ask about doubts. AN 9.19 uses completed and neglected practice as a narrative illustration.",
-      "limits": "These are prospective warnings using the contrasting word vippaṭisārī, not formal definitions of the positive noun. AN 9.19 reports devas’ testimony about incomplete and complete activity; it is not a universal formula of rebirth.",
+      "summary": "AN 5.73 concludes instruction on actually dwelling in Dhamma with the injunction to practise meditation and not be heedless lest one regret it later. AN 4.76 warns against wasting the opportunity to ask about doubts. AN 9.19 uses completed and neglected practice as a narrative illustration. The recurrent concluding instruction appears in varied settings (AN 5.74, AN 7.74, MN 8, 19, 106, 152, SN 35.146, SN 43.1, 11, 12, 44 and SN 47.10). DN 16 also urges the Mallas to actually visit the Buddha and the monks to ask questions while he is present; SF 245 Wal 37.3 preserves the warning against later regret for the Mallas and Wal 45.6 applies it to the later funeral preparations.",
+      "limits": "These are prospective warnings using the contrasting word vippaṭisārī, not formal definitions of the positive noun. AN 9.19 reports devas’ testimony about incomplete and complete activity; it is not a universal formula of rebirth. The repeated meditation injunction follows different preceding teachings and is not an additional definition of non-regret. SF 245 Wal 37.8 is entirely supplied in the edition; Wal 37.3 and 45.6 preserve the regret word.",
       "records": [
         "AVI-F022",
         "AVI-F023",
         "AVI-F024",
-        "AVI-F025"
+        "AVI-F025",
+        "AVI-F087",
+        "AVI-F088",
+        "AVI-F089",
+        "AVI-F090",
+        "AVI-F092",
+        "AVI-F093",
+        "AVI-F094",
+        "AVI-F095",
+        "AVI-F096"
       ],
       "sources": [
         {
@@ -330,6 +352,42 @@
         {
           "label": "an9.19:4.4",
           "url": "https://suttacentral.net/an9.19/pli/ms#4.4"
+        },
+        {
+          "label": "SF 245, Wal 37.3",
+          "url": "https://suttacentral.net/sf245"
+        },
+        {
+          "label": "SF 245, Wal 45.6",
+          "url": "https://suttacentral.net/sf245"
+        },
+        {
+          "label": "DN 16:5.19.3–5",
+          "url": "https://suttacentral.net/dn16/pli/ms#5.19.3"
+        },
+        {
+          "label": "DN 16:6.5.2",
+          "url": "https://suttacentral.net/dn16/pli/ms#6.5.2"
+        },
+        {
+          "label": "AN5.74:7.3",
+          "url": "https://suttacentral.net/an5.74/pli/ms#7.3"
+        },
+        {
+          "label": "MN106:15.2",
+          "url": "https://suttacentral.net/mn106/pli/ms#15.2"
+        },
+        {
+          "label": "MN152:18.2",
+          "url": "https://suttacentral.net/mn152/pli/ms#18.2"
+        },
+        {
+          "label": "SN47.10:9.3",
+          "url": "https://suttacentral.net/sn47.10/pli/ms#9.3"
+        },
+        {
+          "label": "SN43.12:1.11",
+          "url": "https://suttacentral.net/sn43.12/pli/ms#1.11"
         }
       ],
       "details": []
@@ -360,15 +418,17 @@
       "id": "def-nonethical-regret",
       "kind": "context",
       "title": "Regret when conduct is not at fault",
-      "summary": "SN 22.88 describes Assaji distressed at loss of previous collectedness while not reproaching his virtue. SN 35.74 describes an ill junior monk similarly acknowledging regret despite not reproaching his ethical conduct; the Buddha leads him into examination of impermanence. In SN 22.87 Vakkali’s concern is his physical inability to visit the Buddha, not loss of collectedness or a moral fault; the Buddha redirects him from seeing the body to seeing Dhamma and the aggregates. SĀ 1265 preserves Vakkali’s desire and physical inability to visit, but abbreviates the ensuing dialogue; EĀ 26.10 has a different illness and liberation narrative and does not preserve the explicit regret-and-ethical-self-reproach exchange.",
-      "limits": "These cases qualify the claim that all regret is a sign of actual misconduct. SĀ 1024 has a related independent Assaji account, reviewed previously; the text does not deny the ethical chain but widens the context. The surviving wording of SĀ 1265 does not explicitly use the regret term in this exchange; its abbreviation prevents a firm inference of absence in the underlying version. EĀ 26.10 is a comparative witness, not a direct attestation.",
+      "summary": "SN 22.88 describes Assaji distressed at loss of previous collectedness while not reproaching his virtue. SN 35.74 describes an ill junior monk similarly acknowledging regret despite not reproaching his ethical conduct; the Buddha leads him into examination of impermanence. In SN 22.87 Vakkali’s concern is his physical inability to visit the Buddha, not loss of collectedness or a moral fault; the Buddha redirects him from seeing the body to seeing Dhamma and the aggregates. SĀ 1265 preserves Vakkali’s desire and physical inability to visit, but abbreviates the ensuing dialogue; EĀ 26.10 has a different illness and liberation narrative and does not preserve the explicit regret-and-ethical-self-reproach exchange. SN 35.75 emphasises release without grasping, not mere purity of conduct. SĀ 1025 explicitly preserves the young ill monk’s regret despite intact rules, giving his concern as lack of superior knowledge and uncertain destination at death; SĀ 1026 abbreviates the opening and supplies a different teaching on liberation.",
+      "limits": "These cases qualify the claim that all regret is a sign of actual misconduct. SĀ 1024 has a related independent Assaji account, reviewed previously; the text does not deny the ethical chain but widens the context. The surviving wording of SĀ 1265 does not explicitly use the regret term in this exchange; its abbreviation prevents a firm inference of absence in the underlying version. EĀ 26.10 is a comparative witness, not a direct attestation. SĀ 1025 abbreviates the preceding illness dialogue, but the explicit regret exchange is present. SĀ 1026 is not a new independent lexical attestation.",
       "records": [
         "AVI-F028",
         "AVI-F029",
         "AVI-F030",
         "AVI-F031",
         "AVI-F064",
-        "AVI-F074"
+        "AVI-F074",
+        "AVI-F076",
+        "AVI-F091"
       ],
       "sources": [
         {
@@ -398,6 +458,18 @@
         {
           "label": "EĀ 26.10",
           "url": "https://suttacentral.net/ea26.10/lzh/taisho"
+        },
+        {
+          "label": "SĀ 1025, T II 267c20–25",
+          "url": "https://suttacentral.net/sa1025/lzh/taisho"
+        },
+        {
+          "label": "SN 35.75:4.1",
+          "url": "https://suttacentral.net/sn35.75/pli/ms#4.1"
+        },
+        {
+          "label": "sa1026",
+          "url": "https://suttacentral.net/sa1026/lzh/taisho"
         }
       ],
       "details": []
@@ -407,7 +479,7 @@
       "kind": "context",
       "title": "Regret or disturbance associated with speculative positions",
       "summary": "AN 7.54 calls each of the four positions about the Tathāgata after death vippaṭisāra and contrasts not understanding its arising, cessation and the path with understanding them.",
-      "limits": "The contrast is not restricted to remorse over immoral bodily or verbal actions; the views cited are not positions the Buddha endorses. The translated sense in this context must remain broad.",
+      "limits": "The contrast is not restricted to remorse over immoral bodily or verbal actions; the views cited are not positions the Buddha endorses. The translated sense in this context must remain broad. MĀ 220 and T 93 retain the speculative questions and Ānanda’s response without an explicit equivalent of the repeated Pāli regret term; do not infer a common lexical formulation.",
       "records": [
         "AVI-F032",
         "AVI-F033",
@@ -425,6 +497,14 @@
         {
           "label": "an7.54:5.1",
           "url": "https://suttacentral.net/an7.54/pli/ms#5.1"
+        },
+        {
+          "label": "ma220",
+          "url": "https://suttacentral.net/ma220/lzh/taisho"
+        },
+        {
+          "label": "t93",
+          "url": "https://suttacentral.net/t93/lzh/taisho"
         }
       ],
       "details": []
@@ -433,12 +513,14 @@
       "id": "def-self-correction",
       "kind": "context",
       "title": "Recognising conceit and generating appropriate regret",
-      "summary": "SN 8.3 depicts Vaṅgīsa noticing that he disparages other sincere monks on account of his eloquence, arousing regret in himself, and admonishing himself to abandon conceit. Thag 21.1:11 preserves the corresponding verse, followed by verses on overcoming conceit, suffering and hindrances.",
+      "summary": "SN 8.3 depicts Vaṅgīsa noticing that he disparages other sincere monks on account of his eloquence, arousing regret in himself, and admonishing himself to abandon conceit. Thag 21.1:11 preserves the corresponding verse, followed by verses on overcoming conceit, suffering and hindrances. SĀ 1216 and SĀ-2 251 both retain the conceit and regret admonition; the former says 莫退生變悔 and the latter 後悔無所及 (later regret cannot help), with a different final verse.",
       "limits": "An episode of corrective regret, not a commendation of perpetual self-condemnation. This is a contrasting occurrence of the positive vippaṭisāra family. The repeated verse is a parallel Pāli poetic occurrence, not a separate definition or independent language witness.",
       "records": [
         "AVI-F035",
         "AVI-F036",
-        "AVI-F075"
+        "AVI-F075",
+        "AVI-F077",
+        "AVI-F078"
       ],
       "sources": [
         {
@@ -452,6 +534,14 @@
         {
           "label": "Thag 21.1:11.1–4",
           "url": "https://suttacentral.net/thag21.1/pli/ms#11.1"
+        },
+        {
+          "label": "SĀ 1216, T II 331c09–10",
+          "url": "https://suttacentral.net/sa1216/lzh/taisho"
+        },
+        {
+          "label": "SĀ-2 251, T II 462a20–21",
+          "url": "https://suttacentral.net/sa-2.251/lzh/taisho"
         }
       ],
       "details": []
@@ -507,12 +597,14 @@
       "id": "def-cunda",
       "kind": "context",
       "title": "Dispelling misplaced regret about a gift",
-      "summary": "Ud 8.5 and the Cunda episode of DN 16 direct Ānanda to dispel possible blame arising from the Buddha’s final meal by explaining the merit of the act of giving.",
-      "limits": "The passage is the Buddha’s explicit reassurance to Cunda, not an assertion that bad consequences never follow good intentions. Full Udāna discourse reviewed; the DN 16 passage is a bounded episode, not a new complete reading of DN 16.",
+      "summary": "Ud 8.5 and the Cunda episode of DN 16 direct Ānanda to dispel possible blame arising from the Buddha’s final meal by explaining the merit of the act of giving. SF 245 Wal 29.6–12 likewise has the Buddha’s anticipated concern and two equal-fruit meals; vipratisāraḥ at 29.6 is not marked supplied.",
+      "limits": "The passage is the Buddha’s explicit reassurance to Cunda, not an assertion that bad consequences never follow good intentions. Full Udāna discourse reviewed; the DN 16 passage is a bounded episode, not a new complete reading of DN 16. Wal 29.7 is mostly supplied, including vipratisāriṇo; 29.15’s Channa clause also supplies the regret word. These are comparison leads, not direct manuscript attestations. DN 16 context episodes in 1.23–24, 4.42, 5.19–20 and 6.4–6.6 reviewed separately; no complete reading of either long discourse newly claimed.",
       "records": [
         "AVI-F044",
         "AVI-F045",
-        "AVI-F046"
+        "AVI-F046",
+        "AVI-F085",
+        "AVI-F086"
       ],
       "sources": [
         {
@@ -526,6 +618,14 @@
         {
           "label": "dn16:4.42.4",
           "url": "https://suttacentral.net/dn16/pli/ms#4.42.4"
+        },
+        {
+          "label": "SF 245, Wal 29.6",
+          "url": "https://suttacentral.net/sf245"
+        },
+        {
+          "label": "SF 245, Wal 29.7",
+          "url": "https://suttacentral.net/sf245"
         }
       ],
       "details": []
@@ -534,11 +634,13 @@
       "id": "def-giving-regret",
       "kind": "context",
       "title": "Regretting a generous action afterwards",
-      "summary": "SN 3.20 contrasts the gift of alms with later regret about giving it, and describes these actions and a separate harmful deed as having different results in the narrative.",
+      "summary": "SN 3.20 contrasts the gift of alms with later regret about giving it, and describes these actions and a separate harmful deed as having different results in the narrative. Both SĀ 1233 and SĀ-2 60 independently preserve the regret after generosity and add disrespectful conditions of giving; the Pāli does not use precisely the same list. SĀ 1233 abbreviates its earlier description. The Chinese narratives distinguish generosity, subsequent regret, and separate harmful actions.",
       "limits": "The source does not treat all regret as wholesome: regret over a virtuous act is different from regret over misconduct.",
       "records": [
         "AVI-F047",
-        "AVI-F048"
+        "AVI-F048",
+        "AVI-F079",
+        "AVI-F080"
       ],
       "sources": [
         {
@@ -548,6 +650,14 @@
         {
           "label": "sn3.20:4.3",
           "url": "https://suttacentral.net/sn3.20/pli/ms#4.3"
+        },
+        {
+          "label": "SĀ 1233, T II 337c10–11",
+          "url": "https://suttacentral.net/sa1233/lzh/taisho"
+        },
+        {
+          "label": "SĀ-2 60, T II 394b18–20",
+          "url": "https://suttacentral.net/sa-2.60/lzh/taisho"
         }
       ],
       "details": []
@@ -556,11 +666,12 @@
       "id": "def-regret-thoughts",
       "kind": "context",
       "title": "Unwholesome thoughts associated with hiding wrong conduct",
-      "summary": "AN 6.45 compares a person who has committed misconduct, attempts to conceal it, is reproached, and is subsequently assailed by bad unwholesome thoughts associated with regret, to a debtor followed by creditors.",
+      "summary": "AN 6.45 compares a person who has committed misconduct, attempts to conceal it, is reproached, and is subsequently assailed by bad unwholesome thoughts associated with regret, to a debtor followed by creditors. MĀ 125 independently preserves the debt analogy and its closing verse expressly mentions regret (悔), after misconduct and concealment.",
       "limits": "The text distinguishes misconduct, concealment, reproach and mental consequences. This is a contrasting harmful pattern, not a claim that acknowledging the fault would itself be undesirable.",
       "records": [
         "AVI-F049",
-        "AVI-F050"
+        "AVI-F050",
+        "AVI-F081"
       ],
       "sources": [
         {
@@ -570,6 +681,10 @@
         {
           "label": "an6.45:19.1–19.4",
           "url": "https://suttacentral.net/an6.45/pli/ms#19.1"
+        },
+        {
+          "label": "MĀ 125, T I 614c11–13",
+          "url": "https://suttacentral.net/ma125/lzh/taisho"
         }
       ],
       "details": []
@@ -610,6 +725,36 @@
         }
       ],
       "details": []
+    },
+    {
+      "id": "def-death-regret",
+      "kind": "context",
+      "title": "Dying with or without regret in the Sanskrit Mahāparinirvāṇasūtra",
+      "summary": "SF 245, Wal 4.6–17 presents dying regretfully as the fourth danger of heedlessness (pramāda) and dying without regret as the fourth benefit of heedfulness (apramāda). The corresponding Pāli DN 16:1.23–24 list is framed as ethical failure/accomplishment and says one dies confused or unconfused (sammūḷha/asammūḷha).",
+      "limits": "The Sanskrit phrases vipratisārī and na vipratisārī are unmarked as editorial supplies in the digital edition. This is direct lexical evidence for the contrasting and syntactically negated Sanskrit adjective, not a confirmed Sanskrit attestation of the positive noun avipratisāra or proof of historical priority. The two versions are not word-for-word equivalents.",
+      "records": [
+        "AVI-F083",
+        "AVI-F084"
+      ],
+      "sources": [
+        {
+          "label": "DN 16:1.23.10",
+          "url": "https://suttacentral.net/dn16/pli/ms#1.23.10"
+        },
+        {
+          "label": "DN 16:1.24.9",
+          "url": "https://suttacentral.net/dn16/pli/ms#1.24.9"
+        },
+        {
+          "label": "SF 245, Wal 4.10",
+          "url": "https://suttacentral.net/sf245"
+        },
+        {
+          "label": "SF 245, Wal 4.16",
+          "url": "https://suttacentral.net/sf245"
+        }
+      ],
+      "details": []
     }
   ],
   "coverage": [
@@ -618,37 +763,37 @@
       "status": "partial",
       "edition": "Bilara MS f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
       "evidence": "#coverage-pali",
-      "gaps": "All 188 matched segments classified; 150 exact strings retained; added complete AN 10.3–5, AN 11.2–5, DN 5 and SN 22.87 contexts; Thag 21.1 independently read, with SN 8.3 poetic repetition identified. Remaining recurrent/poetic contexts and other editions are not all reviewed."
+      "gaps": "All 188 matched segments classified; 150 exact strings retained in 45 source IDs. Recurrent closing-formula texts checked against their preserved contexts (AN 5.74, 7.74, MN 8, 19, 106, 152, SN 35.146, 43.1, 11, 12, 44, 47.10), SN 35.75 and relevant DN 16 episodes reviewed. Other editions and the entire long DN 16 narrative not claimed newly read."
     },
     {
       "tradition": "Chinese Āgamas",
       "status": "partial",
       "edition": "Taishō T 1, T 26, T 99 and T 125 via SuttaCentral",
       "evidence": "#coverage-chinese",
-      "gaps": "Full MĀ 42–48 and 194, EĀ 49.7, DĀ 23, SĀ 497, SĀ 1265 and EĀ 26.10 independently read as preserved (SĀ 1265 contains explicit abbreviation); prior SĀ 1024, SĀ 916 and SĀ-2 131 textual studies reused. SĀ 497 differs from AN 5.167 for the rightly accused. Wider lexical search remains open."
+      "gaps": "Full MĀ 42–48 and 194, EĀ 49.7, DĀ 23, SĀ 497, SĀ 1265 and EĀ 26.10 independently read as preserved (SĀ 1265 contains explicit abbreviation); prior SĀ 1024, SĀ 916 and SĀ-2 131 textual studies reused. SĀ 497 differs from AN 5.167 for the rightly accused. Wider lexical search remains open. Added full preserved SĀ 1025–26, 1216, 1233, SĀ-2 60 and 251, MĀ 125–126, 220, T 93, EĀ-2 25 and EĀ 42.9. Explicit abbreviation and lexical absence in surviving wording distinguished."
     },
     {
       "tradition": "Sanskrit",
       "status": "partial",
       "edition": "Pinned sc-data fragment edition",
       "evidence": "#coverage-sanskrit",
-      "gaps": "SF 107 inspected for possible lexical attestation; no confirmed equivalent there. Systematic search for avipratisāra/vipratisāra and other variants and linked Sanskrit witnesses pending; neither positive attestation nor absence claim."
+      "gaps": "EBS primary corpus archive: 968 Sanskrit Bilara segments screened for vipratisār variants with no match. Independently checked legacy SF 245 (Waldschmidt Wal 4.6–17, 29.5–15, 37.3/8, 45.6): vipratisārī, na vipratisārī, vipratisāraḥ and vipratisāro directly present without supplied markup in these respective clauses; supplied 29.7, 29.15, 37.8 not treated as attestations. SF 225 and SF 107 not confirmed lexical witnesses. Positive noun avipratisāra not independently confirmed; wider fragment search remains open."
     },
     {
       "tradition": "Tibetan",
       "status": "partial",
       "edition": "Tibetan early sutta witness inventories (query candidates only)",
       "evidence": "#coverage-tibetan",
-      "gaps": "Direct equivalent not yet independently verified; search candidate terms and other preserved witnesses pending."
+      "gaps": "Targeted Tibetan Udānavarga 5 (parallel-verse metadata, not necessarily the regret clause) screened without direct equivalent confirmed; no Tibetan original in the release witness database. No inference of absence from Tibetan early texts."
     },
     {
       "tradition": "Other early witnesses",
       "status": "partial",
       "edition": "Gāndhārī and other early-text witness inventories (pending)",
       "evidence": "#coverage-other",
-      "gaps": "No direct confirmed equivalent yet for this concept; systematic search and review pending."
+      "gaps": "942 Prakrit Bilara segments screened for vipratisār/vipradisār variants without match; Gāndhārī G3Dhp 41–50 and Sanskrit/Tibetan verse comparators identified for a different verse of SN 3.20, not the regret passage. No direct confirmed Gāndhārī lexical equivalent; other witnesses remain open."
     }
   ],
   "formulation_prefix": "AVI-F",
-  "formulation_count": 75
+  "formulation_count": 96
 }
