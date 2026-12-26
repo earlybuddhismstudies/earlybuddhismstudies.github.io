@@ -142,9 +142,9 @@ jobs:
           # focused illustration and concept-opening gates still run without
           # repeating the full navigation suite. Unrelated edits are a no-op.
           if [ "$TEMPLATE_CHANGED" = "true" ]; then
-            node scripts/test_back_to_top_browser.mjs http://127.0.0.1:8765 "$chrome" 2>&1 | tee "$RUNNER_TEMP/template-sync/browser.log"
+            node scripts/test_back_to_top_browser.mjs http://127.0.0.1:8765 "$chrome" --illustration-output="$RUNNER_TEMP/template-sync/browser" 2>&1 | tee "$RUNNER_TEMP/template-sync/browser.log"
           else
-            node scripts/test_back_to_top_browser.mjs http://127.0.0.1:8765 "$chrome" --illustrations-only 2>&1 | tee "$RUNNER_TEMP/template-sync/browser.log"
+            node scripts/test_back_to_top_browser.mjs http://127.0.0.1:8765 "$chrome" --illustrations-only --illustration-output="$RUNNER_TEMP/template-sync/browser" 2>&1 | tee "$RUNNER_TEMP/template-sync/browser.log"
           fi
       - name: Present the concise template report
         if: always()
