@@ -712,7 +712,19 @@ jobs:
           python3 scripts/research_orchestrator.py --queue research-queue/index.json --state scripts/research-work.json --memory _research-memory/events.jsonl --out research-orchestrator
           python3 scripts/instruction_router.py --scope "$scope" --out research-orchestrator/instructions.md
           printf 'Selected department: %s\n' "$scope" > research-orchestrator/department.txt
-          cp -R research-context research-orchestrator/context
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          manifest = json.loads(Path("research-orchestrator/manifest.json").read_text())
+          pointer = {
+              "artifact": "research-context",
+              "start": "start.md",
+              "manifest": "manifest.json",
+              "selected_task": manifest["manifest"].get("selected_task"),
+              "note": "The full context is kept as a separate artifact and should be opened selectively."
+          }
+          Path("research-orchestrator/context-pointer.json").write_text(json.dumps(pointer, ensure_ascii=False, indent=2) + "\n")
+          PY
       - uses: actions/upload-artifact@v4
         with:
           name: ai-work-minimizer
