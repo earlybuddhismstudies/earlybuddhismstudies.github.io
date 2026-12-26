@@ -71,27 +71,6 @@ related semantic structures. Table headings need scopes; additional images need
 local source paths and alternative text. Links into unpublished source folders
 are rejected. Passing the markup checks does not verify its assertions.
 
-Sequence diagrams use the shared `assets/sequence-diagrams.css`, inherited
-through the common editorial theme. Keep `ebs-model` on the owning
-`figure.ebs-flow-figure`, with a semantic `ol.ebs-flow-list[role="list"]` and
-`li.ebs-flow-step`; optional `ebs-flow-label` and `ebs-flow-term` spans retain
-the existing labels and language tags. Only simple chains of at most four
-steps add `ebs-flow-short` to their owning figure. Comparisons use
-`ebs-flow-compare > .ebs-flow-lane`; the template-safe
-`ebs-flow-compare--2`/`ebs-flow-compare--3` modifiers set two or three step rows
-without an extra heading row. The headed seven-stage example uses shared defaults and
-`ebs-flow-list--six` for its shorter lane. Use `div` wrappers and `h3`/`h4`
-headings, not inline styles or new permitted elements. Do not expand generator
-privileges for presentation. The shared CSS controls responsive layout and
-count variables; no separate diagram renderer is needed.
-
-Preserve all source and internal links, order, original-language labels,
-qualifications, after-notes and interactive states. Filled `ebs-flow-related`
-nodes require reviewed close correspondence and a visible nonidentity legend.
-Do not treat questions, classifications, branching SVGs or ordinary tables as
-chains. See the [shared figure standard](../_maintainers/project-handbook.md#analytical-figures)
-for the approved geometry, markup and existing checks.
-
 For short illustrated explanations, use the shared `ebs-illustrated-passage`
 structure in [illustrated-passages.md](illustrated-passages.md). Keep a modest
 right-hand drawing beside the prose and the caption below both; narrow reading

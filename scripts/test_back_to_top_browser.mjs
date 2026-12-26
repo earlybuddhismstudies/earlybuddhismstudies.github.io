@@ -298,7 +298,7 @@ try{
           document.querySelectorAll('.ana-appendix[open]').length===0`),name+' pilot content');
         // The illustration pilot adds only source-linked, responsive reading aids.
         const visual=await evaluate(`(async()=>{
-          const figs=[...document.querySelectorAll('.ana-visual-figure, figure.ebs-illustrated-passage, #breathing-and-jhana .ebs-flow-figure:has(> .ebs-flow-compare)')];
+          const figs=[...document.querySelectorAll('.ana-visual-figure, figure.ebs-illustrated-passage')];
           const imgs=[...document.querySelectorAll('.ana-visual-illustration img, .ebs-illustrated-passage__image')];
           imgs.forEach(img=>img.loading='eager');
           await Promise.all(imgs.map(img=>img.decode()));
@@ -310,7 +310,7 @@ try{
               const r=f.getBoundingClientRect();
               return r.left>=-1&&r.right<=innerWidth+1&&f.scrollWidth<=f.clientWidth+2;
             }),
-            diagramColumns:document.querySelectorAll('#breathing-and-jhana .ebs-flow-compare .ebs-flow-lane').length,
+            diagramColumns:document.querySelectorAll('.ana-visual-sequence').length,
             stepLinks:document.querySelectorAll('tr[id^="ana-step-"] a[lang="pi"]').length};
         })()`);
         assert.equal(visual.figures,8,name+' eight visual reading aids');

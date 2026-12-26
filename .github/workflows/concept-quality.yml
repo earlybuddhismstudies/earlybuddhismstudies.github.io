@@ -39,9 +39,6 @@ on:
       - '_maintainers/affective-concepts-priority.md'
       - 'scripts/*task_packets.py'
       - 'scripts/*ai_work_minimizer.py'
-      - 'scripts/research_orchestrator.py'
-      - 'scripts/instruction_router.py'
-      - 'scripts/research-orchestrator.md'
       - 'scripts/*segment_memory.py'
       - '_research-memory/segment-notes.json'
       - 'scripts/*research_propagation.py'
@@ -661,14 +658,6 @@ jobs:
           path: research-work
       - uses: actions/download-artifact@v4
         with:
-          name: research-context
-          path: research-context
-      - uses: actions/download-artifact@v4
-        with:
-          name: research-core
-          path: .
-      - uses: actions/download-artifact@v4
-        with:
           name: parallel-library
           path: parallel-library
       - uses: actions/download-artifact@v4
@@ -697,22 +686,11 @@ jobs:
         run: |
           python3 -m unittest discover -s scripts -p test_ai_work_minimizer.py
           python3 scripts/ai_work_minimizer.py
-      - name: Build the bounded orchestrator packet
-        run: |
-          python3 scripts/research_orchestrator.py --queue research-queue/index.json --state scripts/research-work.json --memory _research-memory/events.jsonl --out research-orchestrator
-          python3 scripts/instruction_router.py --scope concept --out research-orchestrator/instructions.md
-          cp -R research-context research-orchestrator/context
       - uses: actions/upload-artifact@v4
         with:
           name: ai-work-minimizer
           path: ai-work-minimizer/
           if-no-files-found: error
-      - uses: actions/upload-artifact@v4
-        with:
-          name: ebs-research-orchestrator
-          path: research-orchestrator/
-          if-no-files-found: error
-          retention-days: 7
       - uses: actions/upload-artifact@v4
         with:
           name: signal-input-sanna

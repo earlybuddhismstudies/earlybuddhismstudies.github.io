@@ -25,7 +25,6 @@ on:
       - 'assets/study-account.js'
       - 'scripts/template-rules.json'
       - 'scripts/template_sync.py'
-      - 'scripts/split-anapanasati-research.mjs'
       - 'scripts/test_template_sync.py'
       - 'scripts/test_template_pages_build.py'
       - 'scripts/test_back_to_top_browser.mjs'
@@ -71,19 +70,12 @@ jobs:
           python3 -m unittest discover -s scripts -p test_template_pages_build.py
           test -s scripts/test_page_factory_publish.py
           python3 -m unittest discover -s scripts -p test_page_factory_publish.py
-      - name: Apply the rules and refresh derived research views in the audit workspace
-        run: |
-          # Existing derived views must already match their source. This step
-          # propagates template metadata, not unrelated stale research content.
-          node scripts/split-anapanasati-research.mjs --check
-          python3 scripts/template_sync.py --apply --report-dir "$RUNNER_TEMP/template-sync/applied"
-          node scripts/split-anapanasati-research.mjs
+      - name: Apply the rules in the audit workspace
+        run: python3 scripts/template_sync.py --apply --report-dir "$RUNNER_TEMP/template-sync/applied"
       - name: Verify that reapplying makes no changes
         run: |
           git diff --binary > "$RUNNER_TEMP/template-sync/first.patch"
           python3 scripts/template_sync.py --apply --report-dir "$RUNNER_TEMP/template-sync/replayed"
-          node scripts/split-anapanasati-research.mjs
-          node scripts/split-anapanasati-research.mjs --check
           git diff --binary > "$RUNNER_TEMP/template-sync/replayed.patch"
           cmp "$RUNNER_TEMP/template-sync/first.patch" "$RUNNER_TEMP/template-sync/replayed.patch"
           python3 - <<'PY'
@@ -113,10 +105,9 @@ jobs:
           actual = subprocess.check_output(['git', 'diff', '--name-only', '-z']).decode().split('\0')
           actual = [path for path in actual if path]
           assert len(paths) == len(set(paths)), 'Duplicate reported paths'
-          derived = {'study/anapanasati/research.html', 'study/anapanasati/sources.html'} if 'study/anapanasati/index.html' in paths else set()
-          assert set(paths) <= set(actual) <= set(paths) | derived, 'Reported paths and allowed derived views differ from the actual patch'
+          assert set(paths) == set(actual), 'Reported paths differ from the actual patch'
           assert all(re.fullmatch(r'study/[a-z0-9-]+/index\.html', path) for path in paths), 'Out-of-scope change'
-          assert all(Path(path).is_file() and not Path(path).is_symlink() for path in actual), 'Non-file change'
+          assert all(Path(path).is_file() and not Path(path).is_symlink() for path in paths), 'Non-file change'
           assert report['summary']['changed'] == len(paths), 'Wrong changed-page count'
           assert report['summary']['exceptions'] == 0, 'Unresolved template exceptions'
           assert not report.get('errors'), 'Global template errors remain'
@@ -208,10 +199,7 @@ jobs:
       - name: Reproduce and stage only the audited page changes
         if: steps.current.outputs.current == 'true'
         run: |
-          node scripts/split-anapanasati-research.mjs --check
           python3 scripts/template_sync.py --apply --report-dir "$RUNNER_TEMP/template-publish/applied"
-          node scripts/split-anapanasati-research.mjs
-          node scripts/split-anapanasati-research.mjs --check
           python3 scripts/template_sync.py --check --report-dir "$RUNNER_TEMP/template-publish/checked"
           python3 - <<'PY'
           import hashlib, json, os, re, subprocess
@@ -221,18 +209,16 @@ jobs:
           paths = (report_dir / 'changed-paths.txt').read_text().splitlines()
           assert paths and len(paths) == len(set(paths)), 'Expected a non-empty, unique page list'
           assert all(re.fullmatch(r'study/[a-z0-9-]+/index\.html', path) for path in paths), 'Out-of-scope change'
+          assert all(Path(path).is_file() and not Path(path).is_symlink() for path in paths), 'Non-file change'
           actual = subprocess.check_output(['git', 'diff', '--name-only', '-z']).decode().split('\0')
-          actual = [path for path in actual if path]
-          derived = {'study/anapanasati/research.html', 'study/anapanasati/sources.html'} if 'study/anapanasati/index.html' in paths else set()
-          assert set(paths) <= set(actual) <= set(paths) | derived, 'Unexpected changed files'
-          assert all(Path(path).is_file() and not Path(path).is_symlink() for path in actual), 'Non-file change'
+          assert set(paths) == {path for path in actual if path}, 'Unexpected changed files'
           assert report['summary']['changed'] == len(paths) and report['summary']['exceptions'] == 0, 'Invalid application report'
           assert not report.get('errors'), 'Global template errors remain'
           subprocess.run(['git', 'diff', '--cached', '--quiet'], check=True)
           patch = subprocess.check_output(['git', 'diff', '--binary'])
           assert hashlib.sha256(patch).hexdigest() == os.environ['AUDIT_PATCH_SHA'], 'Patch differs from the successful audit'
-          subprocess.run(['git', 'ls-files', '--error-unmatch', '--', *actual], check=True, stdout=subprocess.DEVNULL)
-          subprocess.run(['git', 'add', '--', *actual], check=True)
+          subprocess.run(['git', 'ls-files', '--error-unmatch', '--', *paths], check=True, stdout=subprocess.DEVNULL)
+          subprocess.run(['git', 'add', '--', *paths], check=True)
           PY
       - name: Commit and fast-forward main
         if: steps.current.outputs.current == 'true'

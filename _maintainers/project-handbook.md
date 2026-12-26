@@ -61,6 +61,12 @@ Reuse this treatment for related article illustrations, with semantic captions, 
 
 The shared browser audit in `scripts/illustration-layout-audit.mjs` measures the last visible prose line and the adjacent picture or complete floated figure, checks caption placement, and rejects substantial unfilled space below the prose. The existing browser workflows apply it to generated previews and changed illustrated pages, including CSS/layout changes; they must not depend on a template-metadata patch to exercise the check. The technical sample includes both a valid compact passage and the old unbalanced float as a negative control. Review the report and representative screenshots at narrow and wide reading widths. These checks detect this class of regression; they do not certify every visual decision or research claim. See `scripts/illustrated-passages.md` for the reusable markup and maintenance commands.
 
+## Four-part grouped tables
+
+Approved 26 December 2026 from the sixteen-instruction table on the Ānāpānasati reader. Use the shared `.ebs-tetrad-table` component when a table contains four meaningful groups of four related entries (or an equivalent four-part source structure). The design gives each group a restrained warm-ivory heading band with a Roman numeral, group name and step range; entries remain open rows with fine separators, and supporting research links sit below the main explanation. On narrow reading widths, keep each Pāli/source phrase together with its English explanation and show a small “English” cue. Preserve the semantic table, column headers, row IDs, source links, explanatory links and original wording.
+
+Load `assets/tetrad-tables.css` through the shared `assets/editorial-theme.css`; the Ānāpānasati pilot also loads the stylesheet after its legacy visual CSS. Use the semantic markup pattern in `study/anapanasati/article.html`: each group is a separate `tbody`, with a `.ebs-tetrad-group` header row containing `.ebs-tetrad-band`, `.ebs-tetrad-number`, `.ebs-tetrad-name` and `.ebs-tetrad-range`. Add `.ebs-tetrad-mobile-label` to the explanatory cell. Do not apply this treatment to ordinary comparison tables, unrelated category lists or sequences that do not have four genuine groups. Check desktop, tablet and mobile, including long Pāli compounds and source links. Keep the four-group design as a reusable component rather than copying page-specific CSS.
+
 ## Reference sections
 
 - [Illustration style](#illustration-style) and [responsive checks](#responsive-image-check)
