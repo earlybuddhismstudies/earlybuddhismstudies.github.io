@@ -9,8 +9,19 @@
     },
     "JH-12": {
       "previous": "298624f33f6c38c9ffe89d710a6e3dff6585eb01dfdec4c16b04cdc8ea219c29",
-      "current": "8e5fd5778daaee1dad41b862067f56d4f85772f688b1c6fd96cd04bc2297bf31",
-      "review": "Added passages need independent source review. The existing segment checks cover only the recorded evidence."
+      "current": "3d25e94f3e41de04b92dedf62253616a57bfdbdc4fa7eedb235804eb3c04b9d6",
+      "review": "Added passages need independent source review. The existing segment checks cover only the recorded evidence.",
+      "earlier_snapshot": "8e5fd5778daaee1dad41b862067f56d4f85772f688b1c6fd96cd04bc2297bf31",
+      "addition_check": {
+        "base": "4bf685e8334bf736c9472cd3c1f3cb52b6bd7d43",
+        "base_digest": "fa0dcca436c00dc12c8a1632d385cbb7a854ef78783a4726ae78839f23fb22a6",
+        "revision": "7bfed0a400dd12a37f91bb9b21eda26d84d53be9",
+        "pending": [
+          "JH-12-sanskrit-nonregret",
+          "jh-12-second-tetrad"
+        ],
+        "scope": "Removing these two additions reproduces the previous card byte for byte. All 52 recorded checks retained. No editorial validation of either supplement."
+      }
     },
     "JH-13": {
       "previous": "d5cef684e2ea6d3d6058c0fbfc6e3aad5038f4d5e3b7996a8c32c93720169c98",
