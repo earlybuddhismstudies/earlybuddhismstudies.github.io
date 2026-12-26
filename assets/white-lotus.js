@@ -58,6 +58,7 @@ function collection(rail,legacy,title){
  place();
 }
 const conceptArt = new Map([
+ ["avippatisara","Fine warm grey-brown drawing of a monk sitting cross-legged beside a young sprout under a bodhi tree."],
  ["pamojja","Fine warm grey-brown drawing of a laywoman offering alms to a standing Buddhist monk."],
  ["passaddhi","Symbolic drawing of a calm cross-legged Buddhist monk beneath a mature tree, in fine warm grey-brown pen strokes."],["sallekha","A carpenter smoothing rough wood symbolizes ethical refinement"],
  ["chanda","A woman planting a seed symbolizes the wish to act"],
