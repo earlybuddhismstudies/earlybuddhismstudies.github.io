@@ -20,6 +20,7 @@ const illustrationWidths = (option('--illustration-widths') || '390,1280,1920').
 assert.ok(illustrationWidths.every(width => Number.isInteger(width) && width >= 320 && width <= 2560));
 const illustrationReports = [], illustrationVisits = new Set();
 const conceptReports = [];
+const readerReports = [];
 const conceptPages = option('--illustration-path') && !conceptsOnly ? [] : await conceptArticlePaths();
 const extraPages = conceptsOnly ? [] : option('--illustration-path') ? [option('--illustration-path')] : await illustratedArticlePaths();
 if ((illustrationsOnly || conceptsOnly) && !extraPages.length && !conceptPages.length) {
@@ -443,6 +444,97 @@ try{
       await captureCurrent('failure-concept-opening-' + path.split('/')[2] + '.png');
     }
   }
+  // Opted-in ordinary textbook readers keep their existing single-page archive.
+  // Limit this review to selected concepts; shared art and legacy gates stay above.
+  function textbookState(source) {
+    const original=new DOMParser().parseFromString(source,'text/html');
+    const article=document.querySelector('.reader-article-source > article[data-reader-format="encyclopedic"]');
+    const archive=document.getElementById('original-study'), liveIds=[...document.querySelectorAll('[id]')].map(n=>n.id);
+    const ids=[...original.querySelectorAll('[id]')].map(n=>n.id), chapters=[...(article?.children||[])].filter(n=>n.matches('section[id]')&&n.querySelector(':scope > h2'));
+    const toc=[...document.querySelectorAll('nav[aria-label="Article contents"] a[href^="#"]')].map(a=>decodeURIComponent(a.hash.slice(1)));
+    const families=[...document.querySelectorAll('#definition-catalogue [id^="def-"]')].map(n=>n.id);
+    const definitions=article?.querySelector('#definitions'), linked=new Set([...(definitions?.querySelectorAll('a[href^="#def-"]')||[])].map(a=>a.hash.slice(1)));
+    const box=article?.getBoundingClientRect(), geometry=[];
+    for(const n of article?.querySelectorAll('p,li,h2,h3,h4,dt,dd,figcaption,.ebs-flow-figure,.concept-magazine-table-scroll')||[]) {
+      const r=n.getBoundingClientRect(); if(!r.width||!r.height||n.closest('table'))continue;
+      const scrollTable=n.matches('.concept-magazine-table-scroll');
+      if(r.left<box.left-3||r.right>box.right+3||(!scrollTable&&n.scrollWidth>n.clientWidth+3))geometry.push({tag:n.tagName,id:n.id,text:n.textContent.trim().slice(0,90)});
+    }
+    const tables=[...(article?.querySelectorAll('table')||[])], flows=[...(article?.querySelectorAll('.ebs-flow-figure')||[])];
+    const eligible=tables.filter(t=>!t.closest('.ebs-source-passage,.ts-source-quote,.ts-quote,.source-passage,.source-original,.source-translation,.vocabulary,.aligned-reader,[data-reader],[data-pali-align]')&&!t.querySelector('input,select,textarea'));
+    const tableErrors=eligible.filter(t=>{const w=t.closest('.concept-magazine-table-scroll');return !w||w.tabIndex!==0||w.getAttribute('role')!=='region'||!(w.getAttribute('aria-label')||w.getAttribute('aria-labelledby'))}).map(t=>t.id||t.caption?.textContent.trim()||'Unlabelled table');
+    const links=[...(article?.querySelectorAll('a[href^="#"]')||[])].filter(a=>archive?.contains(document.getElementById(decodeURIComponent(a.hash.slice(1)))));
+    const sourceLink=links.find(a=>document.getElementById(decodeURIComponent(a.hash.slice(1)))?.querySelector('blockquote'))||links[0];
+    const definitionTable=definitions?.querySelector('table'), otherTables=tables.filter(t=>t!==definitionTable&&!definitions?.contains(t)).slice(0,2);
+    const targets=[{kind:'chapter',index:0,label:chapters[0]?.id},...([...new Set([definitionTable,...otherTables].filter(Boolean))].map(t=>({kind:'table',index:tables.indexOf(t),label:t.id||t.caption?.textContent.trim()||'Table'}))),...flows.slice(0,2).map((f,index)=>({kind:'flow',index,label:f.id||'Teaching figure'}))];
+    return {articleCount:document.querySelectorAll('.reader-article-source > article[data-reader-format="encyclopedic"]').length,chapters:chapters.map(n=>({id:n.id,title:n.querySelector(':scope > h2').textContent.trim()})),
+      missingIds:ids.filter(id=>!liveIds.includes(id)),duplicateIds:[...new Set(liveIds.filter((id,i)=>liveIds.indexOf(id)!==i))],
+      missingChapterLinks:chapters.filter(n=>!toc.includes(n.id)).map(n=>n.id),missingTocTargets:toc.filter(id=>!document.getElementById(id)),
+      definitions:!!definitions,familyCount:families.length,missingFamilies:families.filter(id=>!linked.has(id)),
+      tableCount:tables.length,flowCount:flows.length,tableErrors,geometry,pageOverflow:document.documentElement.scrollWidth>innerWidth+2,
+      sourceHref:sourceLink?.getAttribute('href'),archiveTag:archive?.tagName,archiveOpen:archive?.open,targets};
+  }
+  function assertTextbook(row,label) {
+    assert.equal(row.articleCount,1,label+' one marked reader');assert.ok(row.chapters.length&&row.definitions,label+' chapters and definitions');
+    assert.equal(row.archiveTag,'DETAILS',label+' ordinary source disclosure');assert.equal(row.pageOverflow,false,label+' page fits');
+    for(const key of ['missingIds','duplicateIds','missingChapterLinks','missingTocTargets','missingFamilies','tableErrors','geometry'])assert.deepEqual(row[key],[],label+' '+key);
+  }
+  const scrollReaderTarget=async target=>{
+    assert.ok(await evaluate('('+function(t){
+      const a=document.querySelector('.reader-article-source > article[data-reader-format="encyclopedic"]');
+      const nodes=t.kind==='chapter'?[...a.children].filter(n=>n.matches('section[id]')&&n.querySelector(':scope > h2')):[...a.querySelectorAll(t.kind==='table'?'table':'.ebs-flow-figure')];
+      const n=nodes[t.index];if(!n)return false;n.scrollIntoView({block:'start',behavior:'instant'});return true;
+    }.toString()+')('+JSON.stringify(target)+')'),'Reader screenshot target exists');
+    await evaluate('document.fonts.ready.then(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))))');
+  };
+  if(!conceptsOnly)for(const path of conceptPages) {
+    const source=await readFile(new URL('..'+path,import.meta.url),'utf8');
+    if(!/<article\b[^>]*\bdata-reader-format=["']encyclopedic["']/i.test(source))continue;
+    for(const width of [1440,390,1920]) {
+      const row={path,width,passed:false,screenshots:[]};readerReports.push(row);
+      const label=path+' textbook '+width+'px', prefix='reader-'+path.split('/')[2]+'-'+width;
+      try {
+        await call('Emulation.setDeviceMetricsOverride',{width,height:width<600?844:900,deviceScaleFactor:1,mobile:width<600});
+        await call('Page.navigate',{url:base+path});
+        await waitFor(()=>evaluate('location.pathname==='+JSON.stringify(path)+' && document.documentElement.dataset.ebsConceptMagazineReady==="1" && document.documentElement.dataset.ebsLayoutReady==="1" && getComputedStyle(document.body).visibility==="visible"'),label+' ready');
+        await evaluate('document.fonts.ready.then(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))))');
+        row.reading=await evaluate('('+textbookState.toString()+')('+JSON.stringify(source)+')');assertTextbook(row.reading,label);
+        assert.equal(row.reading.archiveOpen,false,label+' archive initially closed');
+        row.artwork=await evaluate(conceptArtAuditExpression());assert.deepEqual(row.artwork.errors,[],label+' opening artwork');
+        const chapter=row.reading.chapters[1]||row.reading.chapters[0];
+        await evaluate('('+function(id){
+          const mobile=document.querySelector('.mobile-toc');if(innerWidth<600&&mobile)mobile.open=true;
+          const link=[...document.querySelectorAll('nav[aria-label="Article contents"] a[href^="#"]')].find(a=>a.hash==='#'+id&&a.getBoundingClientRect().width>0);
+          if(!link)throw Error('Visible chapter link missing');link.click();
+        }.toString()+')('+JSON.stringify(chapter.id)+')');
+        await waitFor(()=>evaluate('(()=>{const n=document.getElementById('+JSON.stringify(chapter.id)+'),r=n?.getBoundingClientRect();return location.hash==='+JSON.stringify('#'+chapter.id)+'&&r?.top>=-3&&r.top<innerHeight})()'),label+' contents navigation');
+        await evaluate('document.querySelector(".mobile-toc").open=false');
+        for(const [index,target] of row.reading.targets.entries()) {
+          await scrollReaderTarget(target);
+          if(illustrationOutput){const filename=prefix+'-'+(index+1)+'-'+target.kind+'.png';await captureCurrent(filename);row.screenshots.push({filename,target});}
+        }
+        assert.ok(row.reading.sourceHref,label+' reader links to archived material');
+        await evaluate('('+function(href){
+          const a=[...document.querySelectorAll('.reader-article-source > article a[href]')].find(a=>a.getAttribute('href')===href);
+          if(!a)throw Error('Source link missing');a.click();
+        }.toString()+')('+JSON.stringify(row.reading.sourceHref)+')');
+        await waitFor(()=>evaluate('(()=>{const t=document.getElementById(decodeURIComponent('+JSON.stringify(row.reading.sourceHref)+'.slice(1))),r=t?.getBoundingClientRect();return document.getElementById("original-study").open&&r?.top>=-3&&r.top<innerHeight})()'),label+' source link opens archive');
+        row.sourceLinkOpened=true;
+        if(illustrationOutput){const filename=prefix+'-source.png';await captureCurrent(filename);row.screenshots.push({filename,href:row.reading.sourceHref});}
+        await evaluate('history.replaceState(null,"",location.pathname);document.getElementById("original-study").open=false;document.querySelector("header button[aria-label=\\"Focus mode\\"]").click()');
+        await waitFor(()=>evaluate('document.body.classList.contains("ps-focus")'),label+' Focus mode');
+        await evaluate('document.fonts.ready.then(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))))');
+        row.focus=await evaluate('('+textbookState.toString()+')('+JSON.stringify(source)+')');assertTextbook(row.focus,label+' Focus');
+        row.focusArtwork=await evaluate(conceptArtAuditExpression());assert.deepEqual(row.focusArtwork.errors,[],label+' Focus opening artwork');
+        await scrollReaderTarget(row.focus.targets.find(t=>t.kind==='flow')||row.focus.targets[0]);
+        if(illustrationOutput){const filename=prefix+'-focus.png';await captureCurrent(filename);row.screenshots.push({filename,focus:true});}
+        await evaluate('document.querySelector("header button[aria-label=\\"Focus mode\\"]").click()');
+        await waitFor(()=>evaluate('!document.body.classList.contains("ps-focus")'),label+' Focus restored');
+        row.passed=true;console.log(label+' PASS: chapters, definitions, source links, geometry and Focus mode');
+      }catch(error){failures++;row.error=error.message;console.error(label+' FAIL: '+error.message);await captureCurrent(prefix+'-failure.png');}
+    }
+  }
+
   // The reader is a prebuilt magazine page; keep the archive-specific checks above,
   // and verify the actual public entry and article illustration independently.
   if (conceptPages.includes('/study/anapanasati/index.html') || extraPages.some(path=>path.startsWith('/study/anapanasati/')) || (!illustrationsOnly && !conceptsOnly)) {
@@ -532,6 +624,11 @@ try{
       passed: !browserFailure && !process.exitCode, error: browserFailure?.message || null,
       scope: 'Actual reading-column geometry at requested mobile/desktop widths; visual editorial review remains separate.',
       results: illustrationReports,
+    }, null, 2) + '\n');
+    await writeFile(join(illustrationOutput, 'concept-reader-report.json'), JSON.stringify({
+      passed: !browserFailure && readerReports.every(row => row.passed),
+      scope: 'Selected ordinary encyclopedic readers at 1440/390/1920 CSS pixels: chapter navigation, identified definition links, preserved IDs, table/flow/text geometry, source disclosure and Focus mode. Internal table scrolling is permitted. Screenshots require separate editorial inspection; source meaning and completeness are not certified.',
+      selectedPages: [...new Set(readerReports.map(row => row.path))], results: readerReports,
     }, null, 2) + '\n');
     await writeFile(join(illustrationOutput, 'concept-art-report.json'), JSON.stringify({
       passed: !browserFailure && !process.exitCode,
