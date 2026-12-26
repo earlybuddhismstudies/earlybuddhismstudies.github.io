@@ -187,3 +187,12 @@ class NeedTests(unittest.TestCase):
         self.assertEqual(plan(old,dict(concept='a'),now,'claim')[0],['concept'])
         self.assertEqual(plan(old,dict(concept='b'),now,'resolve-blocker')[0],['concept'])
         self.assertEqual(plan(old,dict(concept='a'),datetime(2026,12,28,9),'resolve-blocker')[0],['concept'])
+
+    def test_receipt_metrics_are_not_work_completion(self):
+        from ebs_signal import receipt_count
+        with patch('ebs_signal.subprocess.run') as run:
+            run.return_value.returncode=1
+            self.assertIsNone(receipt_count())
+            run.return_value.returncode=0
+            run.return_value.stdout='_automation/receipts/'+'f'*40+'.json\n_automation/receipts/unrelated.json\n'
+            self.assertEqual(receipt_count(),1)
