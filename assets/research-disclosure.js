@@ -1,7 +1,7 @@
 /* One compact disclosure in the reading title area. The detailed explanation
    lives in Project Guide; no banner, popup, storage or tracking is involved. */
 const label = 'AI-assisted · Not expert-reviewed · May contain errors';
-const excluded = new Set(['/account.html', '/search.html', '/project-guide.html', '/about.html']);
+const excluded = new Set(['/', '/account.html', '/search.html', '/project-guide.html', '/about.html']);
 let waitingForConcept = false;
 
 export function mountResearchDisclosure() {
@@ -49,7 +49,7 @@ export function mountResearchDisclosure() {
     else titleArea.append(note);
   } else {
     let last = heading;
-    while (last.nextElementSibling?.matches('p.subtitle, p.lead, p.description, p.meta, p.status, p.ts-lead, p.ts-status')) {
+    while (last.nextElementSibling?.matches('p.subtitle, p.lead, p.intro, p.description, p.meta, p.status, p.ts-lead, p.ts-status')) {
       last = last.nextElementSibling;
     }
     last.after(note);

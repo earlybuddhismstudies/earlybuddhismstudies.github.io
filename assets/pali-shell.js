@@ -1,6 +1,6 @@
 // One shared masthead; keep the studio's task-specific navigation and panels.
 import {decorate,siteSections,siteCurrent,flower} from './white-lotus.js?v=path-hub-1';
-import {mountResearchDisclosure} from './research-disclosure.js?v=1';
+import {mountResearchDisclosure} from './research-disclosure.js?v=2';
 const paths={
  wheel:'M12 2a10 10 0 1 1 0 20 10 10 0 1 1 0-20M12 9.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 1 1 0-5M12 2v7.5M12 14.5V22M2 12h7.5M14.5 12H22M5 5l5.2 5.2M13.8 13.8 19 19M5 19l5.2-5.2M13.8 10.2 19 5',
  home:'M3 10 12 3 21 10V21H15V14H9V21H3Z',
@@ -116,6 +116,9 @@ function mount(){
    const link=document.createElement('link');link.rel='stylesheet';link.href=dividerVersion;document.head.append(link);
  }
  const theme=document.createElement('link');theme.rel='stylesheet';theme.href='/assets/white-lotus.css?v=lotus-ink1';document.head.append(theme);
+ const disclosureHref='/assets/research-disclosure.css?v=1';
+ let disclosureStyle=document.querySelector('link[rel="stylesheet"][href="'+disclosureHref+'"]');
+ if(!disclosureStyle){disclosureStyle=document.createElement('link');disclosureStyle.rel='stylesheet';disclosureStyle.href=disclosureHref;document.head.append(disclosureStyle);}
  if(path.startsWith('/dhammapada'))body.classList.add('ps-dhp');
  // The chapter replaces the index after fragment navigation. Start at its heading.
  if(path==='/dhammapada-study.html'){
@@ -201,7 +204,7 @@ function mount(){
   requestAnimationFrame(revealCurrent);
  }
  sync();theme.addEventListener('load',revealCurrent,{once:true});requestAnimationFrame(revealCurrent);window.addEventListener('hashchange',sync);
- revealLayout([existingStyle||style,theme,document.querySelector('link[rel="stylesheet"][href^="/assets/branches-v1.css"]')],conceptReady);
+ revealLayout([existingStyle||style,theme,disclosureStyle,document.querySelector('link[rel="stylesheet"][href^="/assets/branches-v1.css"]')],conceptReady);
  nav.addEventListener('click',e=>{if(e.target.closest('a'))toggle('')});
  document.addEventListener('keydown',e=>{
    if(e.key!=='Escape')return;
