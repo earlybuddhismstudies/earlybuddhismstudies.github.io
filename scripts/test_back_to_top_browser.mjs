@@ -451,10 +451,13 @@ try{
       try {
         await call('Emulation.setDeviceMetricsOverride', {width,height:900,deviceScaleFactor:1,mobile:width<600});
         await call('Page.navigate',{url:base+'/study/anapanasati/index.html'});
-        await waitFor(()=>evaluate('location.pathname==="/study/anapanasati/article.html" && document.documentElement.dataset.ebsLayoutReady==="1" && getComputedStyle(document.body).visibility==="visible"'),'Ānāpānasati long-form entry');
+        await waitFor(()=>evaluate('location.pathname==="/study/anapanasati/article.html" && document.documentElement.dataset.ebsLayoutReady==="1" && getComputedStyle(document.body).visibility==="visible"'),'Ānāpānasati reference entry');
         const opening=await evaluate(conceptArtAuditExpression({expectedSource:'/assets/lotus/anapanasati/training.webp'}));
         assert.deepEqual(opening.errors,[], 'long-form opening '+width+'px');
         assert.ok(await evaluate(`!!document.querySelector('#explore-research a[href^="sources.html"]') && !!document.querySelector('.evidence-rail a[href^="research.html"]') && !document.getElementById("original-study")`), 'main article links out to the research without embedding the archive');
+        assert.ok(await evaluate(`document.querySelectorAll('tr[id^="ana-step-"]').length===16 && !!document.querySelector('#definitions table') && !!document.querySelector('.evidence-rail a[href="/essays/from-a-single-breath-to-liberation.html"]')`),'reference article contains all sixteen steps, definitions and essay link');
+        await call('Page.navigate',{url:base+'/essays/from-a-single-breath-to-liberation.html'});
+        await waitFor(()=>evaluate(`document.querySelector('h1')?.textContent==='From a single breath to liberation' && document.documentElement.dataset.ebsLayoutReady==='1' && !!document.querySelector('a[href="/study/anapanasati/article.html"]')`),'essay with reciprocal concept link');
         await call('Page.navigate',{url:base+'/study/anapanasati/sources.html#definition-catalogue'});
         await waitFor(()=>evaluate(`(()=>{const target=document.getElementById('definition-catalogue');if(!target||document.documentElement.dataset.ebsLayoutReady!=='1'||document.fonts.status!=='loaded')return false;const top=target.getBoundingClientRect().top;return target.closest('details').open&&top>=-5&&top<innerHeight*0.7})()`),'long-form source deep link settled');
       } catch(error) {failures++;console.error('Long-form reading article FAIL: '+error.message);await captureCurrent('failure-anapanasati-reader-'+width+'.png');}

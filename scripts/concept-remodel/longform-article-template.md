@@ -1,47 +1,68 @@
-# Concept Studies — long-form editorial template
+# Concept Studies — encyclopedic reader template
 
-Status: pilot approved for Ānāpānasati; review the actual reading experience before wider migration.
+Status: Ānāpānasati pilot only. Do not migrate other entries until the founder approves the reading experience.
 
-## Reader article (authored; not an automated summary)
+## Editorial standard
 
-- **Title:** Pāli concept; **subtitle:** one specific, inviting question or proposition.
-- **Opening:** an early-text scene, surprising observation or interpretive problem; link its source. State the question that will carry the reader from beginning to end. Place the existing source-linked illustration in the opening prose.
-- **Meaning and context:** explain the term in natural English and synthesize the principal reviewed definition families. Link the detailed definition synthesis and complete catalogue, including coverage limits. Do not bury the explanation behind technical categories.
-- **Development:** choose the order that answers the opening question. Each section starts from what the reader already knows, introduces a new insight and prepares the next one. Use source narratives, similes and examples when they genuinely illuminate the argument. Integrate evidence into the prose instead of stacking quotations, findings, or tables.
-- **Comparative evidence:** explain one or more significant similarities or disagreements and why they matter. Give separate primary citations; never infer historical priority merely from agreement. Explain uncertainty where it matters.
-- **Conclusion:** return to the opening question; distinguish supported conclusions from unresolved hypotheses. No invented narrative beyond explicitly identified illustrations or reconstructions.
-- **Explore the research:** link to research synthesis, lexical/definition catalogue, occurrence register, textual parallels, research coverage, findings/open questions and relevant related concepts. Include the same destinations in the responsive right rail and give selective specific inline links.
+The main concept page is a substantial, systematic, English-language encyclopedia/textbook entry, not an essay or a list of research results. It should work both as a continuous learning experience and as a browsable reference. Use informative headings, natural transitions, clear definitions, original-text quotations with attributed working renderings, and tables, lists, diagrams and existing Lotus illustrations where these explain the subject. Preserve the existing visual shell and responsive contents/research rail.
 
-## Semantic content template
+## Structure (adapt to the concept; do not invent irrelevant sections)
+
+1. Introduction: concise definition, importance, scope and central textual evidence.
+2. Meaning and terminology: Pāli and attested equivalent forms, with contextual meaning and lexical register link.
+3. Definitions in early Buddhist texts: mandatory synthesis of **all identified definition and usage families** across Nikāyas, Āgamas and other relevant early witnesses; distinguish definitions, shorter and variant formulas, classifications, functions and contextual evidence. Include a compact comparative table or list with citations and catalogue links; do not imply completeness beyond reviewed coverage.
+4. Context and supporting conditions.
+5. Main teaching or practice: systematic explanation, sequence or categories, original wording and source-linked meanings, with diagrams where useful.
+6. Functions and effects, including relevant textual similes.
+7. Relationships with other concepts and the wider path.
+8. Differences across textual traditions and unresolved questions, proportionately presented.
+9. Practical understanding grounded in the early texts, distinguished from inference.
+10. Summary and related concepts.
+11. Explore the research: deep links to the detailed analysis, definitions, original passages, occurrence register, textual comparisons, coverage limits and relevant essay, also available in the right rail and mobile disclosure.
+
+For Ānāpānasati the more detailed chapter plan is: Introduction; Meaning and terminology; Definitions; Preparation; Sixteen steps; Functions; Jhāna; Satipaṭṭhāna; Awakening factors and liberation; Textual traditions; Practical understanding; Summary and related concepts. This is a subject-specific example, not a mandatory list for every term.
+
+## Semantic template
 
 ```html
 <article class="ana-main-article ana-magazine" id="ana-main-article">
   <section id="overview" class="ana-chapter ts-section study-part">
-    <h2><!-- concept-specific opening heading --></h2>
+    <h2>Introduction</h2>
     <div class="ana-opening ana-prose-illustrated">
-      <!-- existing source-linked illustration, descriptive alt text -->
-      <p class="lead ana-chapter-lead"><!-- opening, question, primary reference --></p>
-      <!-- sustained narrative prose -->
+      <!-- source-linked existing Lotus illustration -->
+      <p class="lead ana-chapter-lead"><!-- definition, scope, primary citations --></p>
+      <!-- connected explanation -->
     </div>
   </section>
-  <section id="definitions" class="ana-chapter ts-section study-part">
-    <h2><!-- natural explanatory heading --></h2>
-    <!-- plain-language definition synthesis with qualified primary citations and catalogue link -->
+  <section id="terminology" class="ana-chapter ts-section study-part">
+    <h2>Meaning and terminology</h2>
+    <!-- plain-language lexical explanation -->
   </section>
-  <!-- concept-specific chapters; no mandatory repeated research headings -->
+  <section id="definitions" class="ana-chapter ts-section study-part">
+    <h2>Definitions in the early Buddhist texts</h2>
+    <!-- all identified families, qualified evidence, complete catalogue link -->
+  </section>
+  <!-- subject-specific systematic chapters with explanatory prose and selective visual aids -->
+  <section id="summary" class="ana-chapter ts-section study-part">
+    <h2>Summary and related concepts</h2>
+  </section>
   <section id="explore-research" class="ana-chapter ts-section study-part">
     <h2>Explore the research</h2>
-    <!-- link specific stable research destinations; include same destinations in right rail -->
+    <!-- consistent precise links also in desktop and mobile rail -->
   </section>
 </article>
 ```
 
-The pilot is prebuilt with existing Concept magazine and Anapanasati CSS; do not use its dedicated classes blindly for all concepts. Reuse shared magazine components for future concepts. The canonical research archive is the audit input and reference source. Keep every earlier stable ID, original source, counterexample, coverage note and register record there. Generated deep views are deterministic extracts and redirect cross-page fragment links, not new copies of research to maintain by hand. Preserve earlier incoming fragment URLs. The source-search index continues to index the canonical archive, not duplicate views. Where a new source is introduced in the reading article, first record it in the canonical research. Use existing research reuse, verification and propagation machinery; no AI schedule is added.
+The example classes are from the Ānāpānasati pilot; use shared magazine components for other concepts rather than blindly copying dedicated styles. Keep the canonical archive, audit inputs, all stable source IDs, counterexamples and coverage notes unchanged unless new verified research requires amendment. Generate research and source views deterministically from the archive, never maintain duplicate research by hand. Preserve incoming fragment links and canonical source-search indexing. Use EBS-first verified evidence; no new recurring AI tasks.
+
+## Essays
+
+Essays are a separate family at `/essays/`, following a specific question, scene or argument in sustained English prose. They are complementary, not replacements for the encyclopedic entry. Preserve source citations and research links; link reciprocally to the relevant Concept Study. The earlier magazine-style article is preserved as the first essay at `/essays/from-a-single-breath-to-liberation.html`.
 
 ## Acceptance checks
 
-1. Read the article continuously. Each chapter should deepen the central question; remove abrupt jumps, repeated summaries, generic headings and unnecessary technical detail.
-2. Check each substantive claim against the actual early discourses or approved early-text studies. Preserve disagreement and uncertainty. Record the pinned edition and precise reference; translations must be attributed or labelled working renderings.
-3. Compare authoritative archive before and after: all source IDs and research material survive. Check every fragment in the reader, detailed research and sources pages. Check mobile right-rail access, source links, image placement, title width and Focus mode.
-4. Check existing definition, source and register audits against authoritative source. Run the deterministic generated-view check after archive edits. Review the rendered desktop and mobile layouts; a static check is not a visual or scholarly review.
-5. Publish only the pilot before applying this architecture elsewhere. Do not automate writing or append isolated research findings to an already coherent article.
+- The main article teaches the subject systematically and each chapter is intelligible; transitions explain the relationships, not just additional findings.
+- All definition families are represented; source references and qualifications are retained; direct evidence, proposed interpretation and coverage limits remain distinguishable.
+- Original research archive, registers, stable fragments and generated-view checks remain intact. Check all internal links and source scope; run the existing deterministic split script and source quality audits.
+- Check responsive desktop/mobile reading, tables, diagrams, illustrations, contents and research links; test essay access and reciprocal navigation. Do not describe a technical test as independent scholarship.
+- Publish only the pilot before migrating other concepts. Reuse existing research, automation and illustrations; avoid generating redundant research or creating new AI schedules.
