@@ -1,5 +1,5 @@
 {
-  "revision": 13,
+  "revision": 15,
   "schema_version": 1,
   "tasks": {
     "0d8e41db520e5780c907884f60ef610f44f0fd7a9fde4e2a9b0b55a3ce7cc7b0": {
@@ -211,6 +211,48 @@
             "_maintainers/affective-concepts/viveka-research-checkpoint.md"
           ],
           "revision": 12
+        },
+        {
+          "checkpoint": {
+            "action": "Check definition coverage for Pāli Nikāyas and early Khuddaka",
+            "blockers": [],
+            "category": "definitions",
+            "completion": null,
+            "dependency_hash": "586453133ecd3f5ad8fe82bc391bfe8b8ba27381b7f720f74eede39c1bc5aa26",
+            "dependency_scope": "study-fallback",
+            "last_verified": {
+              "at": "2026-12-26T19:47:03Z",
+              "dependency_hash": "144573202f72f3a2d2efa23ccdbe382029e848fa2fcbf1874a14bb36de000591",
+              "queue_revision": "bb0c3b1953fbf8b43d174daf621631cad6386438",
+              "references": [
+                "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/commit/bb0c3b1953fbf8b43d174daf621631cad6386438",
+                "study/viveka/index.html#VIV-F037",
+                "study/source-context-audit.html#viveka-community-and-reconciliation-20261226",
+                "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/51998557508",
+                "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/51998555903"
+              ],
+              "snapshot_id": "91deabe3165c69be14674ba9b86e80683775392a6a510d5ac8499b8533d6f511",
+              "summary": "Published bb0c3b1 and verified the bounded Viveka communal-context update: 27 editorial definition/function/context entries retained; 108 of 529 broad lexical rows now have contextual dispositions, including 27 reconciled earlier readings and 16 newly adjudicated rows beyond the previous 65. Nine of 128 related-form leads are separately documented. Restored substantive original-language evidence in F032–036 and added F037 with independently read AN 5.167 and SĀ 497. Rechecked source speakers, contexts and the AN 3.95 harmony sequence. Exact-revision Pages, complete Concept quality, template, feedback and research-memory workflows all succeeded. Live reader/source links and the Chinese comparison table were inspected; automated opening-art responsiveness passed 1440/390/1440. All five traditions remain partial; no complete-study or whole-site propagation claim is made."
+            },
+            "next_step": "Review the AN 2.44 Sanskrit leads independently, retaining relation types and source gaps, and adjudicate the next bounded Aṅguttara jhāna-formula cluster in complete Pāli context. Keep all tradition assessments partial.",
+            "queue_revision": "90d2d8728dc970763e6fb0f59f369e4dd4434365",
+            "snapshot_id": "fbb4ed65283105ef27852fc6bbb649d2f8e009ccaa3c578777513e224fd5949f",
+            "status": "in_progress",
+            "study": "concept/viveka",
+            "unreviewed_notes": [],
+            "updated_at": "2026-12-26T22:35:42Z"
+          },
+          "lease": {
+            "acquired_at": "2026-12-26T22:26:07Z",
+            "expires_at": "2026-12-26T23:05:42Z",
+            "owner": "concept-viveka-review",
+            "token": "d5d4c0ad813181ae8603ed293b3f7fe9"
+          },
+          "operation": "renew",
+          "owner": "concept-viveka-review",
+          "reason": "",
+          "references": [],
+          "revision": 14
         }
       ],
       "last_verified": {
@@ -229,7 +271,7 @@
       },
       "lease": {
         "acquired_at": "2026-12-26T22:26:07Z",
-        "expires_at": "2026-12-26T22:56:07Z",
+        "expires_at": "2026-12-26T23:05:42Z",
         "owner": "concept-viveka-review",
         "token": "d5d4c0ad813181ae8603ed293b3f7fe9"
       },
@@ -239,7 +281,7 @@
       "status": "in_progress",
       "study": "concept/viveka",
       "unreviewed_notes": [],
-      "updated_at": "2026-12-26T22:26:07Z"
+      "updated_at": "2026-12-26T22:35:42Z"
     },
     "80cc1e957fa4e20543c4cfa6e34321d8af8e1bddfb939fe40ffcb07093515386": {
       "action": "Check definition coverage for Pāli Nikāyas and early Khuddaka",
@@ -617,12 +659,41 @@
           "reason": "",
           "references": [],
           "revision": 13
+        },
+        {
+          "checkpoint": {
+            "action": "Check definition coverage for Sanskrit",
+            "blockers": [],
+            "category": "definitions",
+            "completion": null,
+            "dependency_hash": "b0cedae17bf814048ceafacc5fb000d08c643fc76c98e888e2cf4390d57562ff",
+            "dependency_scope": "study-fallback",
+            "last_verified": null,
+            "next_step": "Check definition coverage for Sanskrit",
+            "queue_revision": "90d2d8728dc970763e6fb0f59f369e4dd4434365",
+            "snapshot_id": "882da20848de2a1694fc39d07fecf0385b735958c90fcd6e82e4f93eb46963f9",
+            "status": "in_progress",
+            "study": "concept/viveka",
+            "unreviewed_notes": [],
+            "updated_at": "2026-12-26T22:35:46Z"
+          },
+          "lease": {
+            "acquired_at": "2026-12-26T22:26:29Z",
+            "expires_at": "2026-12-26T23:05:46Z",
+            "owner": "concept-viveka-review",
+            "token": "f606d37de9aeb819ebcf65780d63ebf1"
+          },
+          "operation": "renew",
+          "owner": "concept-viveka-review",
+          "reason": "",
+          "references": [],
+          "revision": 15
         }
       ],
       "last_verified": null,
       "lease": {
         "acquired_at": "2026-12-26T22:26:29Z",
-        "expires_at": "2026-12-26T22:56:29Z",
+        "expires_at": "2026-12-26T23:05:46Z",
         "owner": "concept-viveka-review",
         "token": "f606d37de9aeb819ebcf65780d63ebf1"
       },
@@ -632,7 +703,7 @@
       "status": "in_progress",
       "study": "concept/viveka",
       "unreviewed_notes": [],
-      "updated_at": "2026-12-26T22:26:29Z"
+      "updated_at": "2026-12-26T22:35:46Z"
     }
   }
 }
