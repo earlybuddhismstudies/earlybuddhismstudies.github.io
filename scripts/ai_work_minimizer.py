@@ -287,7 +287,7 @@ def build():
     save(OUT/'gates.json',gates)
     save(OUT/'prior.json',{k:cards[k] for unit in units.values() for k in unit['prior']})
     save(OUT/'stats.json',stats)
-    save(Path('signal-input-sanna/input.json'), signal_input(q,state,stats,now))
+    # Saññā signal projections are generated only by an explicit Saññā task.
     save(OUT/'index.json',dict(studies=studies,pages={p:by_page[p] for p in pages}))
     save(OUT/'tasks.json',tasks)
     save(OUT/'pages.json',pages)
