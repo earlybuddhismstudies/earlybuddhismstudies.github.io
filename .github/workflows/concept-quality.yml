@@ -189,7 +189,14 @@ jobs:
       - run: python3 -m unittest discover -s scripts -p test_concept_quotes.py
       - run: python3 -m unittest discover -s scripts -p test_concept_registers.py
       - run: python3 -m unittest discover -s scripts -p test_all_registers.py
-      - name: Build shared Pali index from pinned Bilara
+      - name: Restore pinned shared Pāli index
+        id: corpus-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: corpus.sqlite
+          key: ebs-bilara-corpus-f77b67d6433076bbde3649d0a7c733ca8ed5b49c-${{ hashFiles('scripts/build-corpus-index.py') }}
+      - name: Build shared Pāli index from pinned Bilara when cache is cold
+        if: steps.corpus-cache.outputs.cache-hit != 'true'
         run: |
           git init -q bilara
           git -C bilara remote add origin https://github.com/suttacentral/bilara-data.git
@@ -197,6 +204,12 @@ jobs:
           git -C bilara sparse-checkout set root/pli/ms/sutta
           git -C bilara checkout -q --detach FETCH_HEAD
           python3 scripts/build-corpus-index.py bilara corpus.sqlite
+      - name: Save pinned shared Pāli index
+        if: steps.corpus-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: corpus.sqlite
+          key: ebs-bilara-corpus-f77b67d6433076bbde3649d0a7c733ca8ed5b49c-${{ hashFiles('scripts/build-corpus-index.py') }}
       - name: Export only core text and metadata for study indexing
         shell: python
         run: |
