@@ -2,7 +2,7 @@
   "concept": "avippatisara",
   "reviewed": "2026-12-26",
   "status": "partial",
-  "scope": "19 contextual or definition families (including contrasting regret); 96 individually referenced translated records; 188 matched Pāli segments lexically reviewed (150 exact strings, 45 source IDs). Selected full Pāli and independently reviewed Chinese contexts, explicit Sanskrit contrast/negation witnesses and fragment limits; wider corpus coverage remains partial.",
+  "scope": "19 contextual or definition families (including contrasting regret); 101 individually referenced passage records; 188 matched Pāli segments (150 exact strings, 45 source IDs). All 45 source contexts have documented review provenance: 34 complete received Pāli contexts and 11 complete translation contexts with exact Pāli checks. Selected Chinese originals and bounded Sanskrit witnesses independently reviewed; multilingual coverage remains partial.",
   "families": [
     {
       "id": "def-virtue",
@@ -72,8 +72,8 @@
       "id": "def-supporting-conditions",
       "kind": "functional",
       "title": "Non-regret as a supporting condition: the tree comparison",
-      "summary": "AN 10.3–5 and AN 11.3–5 contrast destroyed and fulfilled supporting conditions: deficient virtue undermines non-regret, and deficient non-regret undermines gladness; accomplished virtue supports the corresponding chain. The Buddha teaches the first texts, Sāriputta the second and Ānanda the third. MĀ 47 and 48 independently preserve the two directions with holding or breaking the training rules and 不悔. MĀ 48 depicts the roots rather than the Pāli branches and foliage as the condition for the tree’s development.",
-      "limits": "The comparison supports dependency within this gradual path, not a claim that every person reporting no regret is morally pure. The Pāli tree simile is not present in the brief MĀ 47; MĀ 48 retains a different tree image and ends with nirvāṇa. Repeated Pāli recensions are not independent linguistic witnesses.",
+      "summary": "AN 10.3–5 and AN 11.3–5 contrast destroyed and fulfilled supporting conditions: deficient virtue undermines non-regret, and deficient non-regret undermines gladness; accomplished virtue supports the corresponding chain. The Buddha teaches the first texts, Sāriputta the second and Ānanda the third. MĀ 47 and 48 independently preserve the two directions with holding or breaking the training rules and 不悔. MĀ 48 depicts the roots rather than the Pāli branches and foliage as the condition for the tree’s development. Related tree formulations vary: AN 5.168 moves directly from virtue to right collectedness, whereas SĀ 495 names confidence/delight, rejoicing, calming, happiness and collectedness. Neither passage explicitly names non-regret.",
+      "limits": "The comparison supports dependency within this gradual path, not a claim that every person reporting no regret is morally pure. The Pāli tree simile is not present in the brief MĀ 47; MĀ 48 retains a different tree image and ends with nirvāṇa. Repeated Pāli recensions are not independent linguistic witnesses. AN 5.168 and SĀ 495 are contextual comparators, not additional lexical attestations or authority to insert a missing non-regret link. The direct transition in AN 5.168 is not marked as an ellipsis.",
       "records": [
         "AVI-F052",
         "AVI-F053",
@@ -81,7 +81,9 @@
         "AVI-F055",
         "AVI-F056",
         "AVI-F057",
-        "AVI-F058"
+        "AVI-F058",
+        "AVI-F099",
+        "AVI-F100"
       ],
       "sources": [
         {
@@ -123,6 +125,14 @@
         {
           "label": "AN 11.5",
           "url": "https://suttacentral.net/an11.5/pli/ms"
+        },
+        {
+          "label": "SĀ 495 · T II 129a18–20",
+          "url": "https://suttacentral.net/sa495/lzh/taisho#t0129a18"
+        },
+        {
+          "label": "AN 5.168:2.1–4",
+          "url": "https://suttacentral.net/an5.168/pli/ms#2.1"
         }
       ],
       "details": []
@@ -150,6 +160,10 @@
         {
           "label": "MĀ 46 · T I 486b13–15",
           "url": "https://suttacentral.net/ma46/lzh/taisho"
+        },
+        {
+          "label": "MĀ 46 · T I 486b11–12 (non-regret sequence)",
+          "url": "https://suttacentral.net/ma46/lzh/taisho#t0486b11"
         }
       ],
       "details": []
@@ -396,11 +410,13 @@
       "id": "def-past-action",
       "kind": "context",
       "title": "Acknowledging a wrong without trying to undo the past through regret",
-      "summary": "SN 42.8 acknowledges past killing, theft, sexual misconduct and false speech as wrong and distinguishes regret from the actual abandonment of these actions and restraint in future.",
-      "limits": "This is not denial of the previous act or its consequences. It does not say that regret is always inappropriate: compare AN 5.167 and the instruction to Rāhula in MN 61. The parallel readings require preserving differences in their exact sequence.",
+      "summary": "SN 42.8 acknowledges past killing, theft, sexual misconduct and false speech as wrong and distinguishes regret from abandoning those actions and refraining in future. SĀ 916 explicitly says self-reproach can support future restraint although it cannot make the deed unperformed. SĀ-2 131 similarly associates repentance with abandoning doubt and regret, developing wholesome conduct and not repeating the wrong.",
+      "limits": "The object of abandoning in SN 42.8:7.13 is killing, not regret itself. Corrective regret is therefore not universally rejected. SĀ-2 131 has a difficult preceding clause about being described as not doing wrongful deeds; its wording must not be silently rewritten as the Pāli clause or taken as proof that the past deed is erased. Both Chinese versions include an affective sequence before goodwill which is not stated at the corresponding point in SN 42.8.",
       "records": [
         "AVI-F026",
-        "AVI-F027"
+        "AVI-F027",
+        "AVI-F097",
+        "AVI-F098"
       ],
       "sources": [
         {
@@ -410,6 +426,14 @@
         {
           "label": "sn42.8:10.3",
           "url": "https://suttacentral.net/sn42.8/pli/ms#10.3"
+        },
+        {
+          "label": "SĀ 916 · T II 232a12–18",
+          "url": "https://suttacentral.net/sa916/lzh/taisho#t0232a12"
+        },
+        {
+          "label": "SĀ-2 131 · T II 425b01–04",
+          "url": "https://suttacentral.net/sa-2.131/lzh/taisho#t0425b01"
         }
       ],
       "details": []
@@ -418,8 +442,8 @@
       "id": "def-nonethical-regret",
       "kind": "context",
       "title": "Regret when conduct is not at fault",
-      "summary": "SN 22.88 describes Assaji distressed at loss of previous collectedness while not reproaching his virtue. SN 35.74 describes an ill junior monk similarly acknowledging regret despite not reproaching his ethical conduct; the Buddha leads him into examination of impermanence. In SN 22.87 Vakkali’s concern is his physical inability to visit the Buddha, not loss of collectedness or a moral fault; the Buddha redirects him from seeing the body to seeing Dhamma and the aggregates. SĀ 1265 preserves Vakkali’s desire and physical inability to visit, but abbreviates the ensuing dialogue; EĀ 26.10 has a different illness and liberation narrative and does not preserve the explicit regret-and-ethical-self-reproach exchange. SN 35.75 emphasises release without grasping, not mere purity of conduct. SĀ 1025 explicitly preserves the young ill monk’s regret despite intact rules, giving his concern as lack of superior knowledge and uncertain destination at death; SĀ 1026 abbreviates the opening and supplies a different teaching on liberation.",
-      "limits": "These cases qualify the claim that all regret is a sign of actual misconduct. SĀ 1024 has a related independent Assaji account, reviewed previously; the text does not deny the ethical chain but widens the context. The surviving wording of SĀ 1265 does not explicitly use the regret term in this exchange; its abbreviation prevents a firm inference of absence in the underlying version. EĀ 26.10 is a comparative witness, not a direct attestation. SĀ 1025 abbreviates the preceding illness dialogue, but the explicit regret exchange is present. SĀ 1026 is not a new independent lexical attestation.",
+      "summary": "SN 22.88 describes Assaji distressed at loss of previous collectedness while not reproaching his virtue. SN 35.74 describes an ill junior monk similarly acknowledging regret despite not reproaching his ethical conduct; the Buddha leads him into examination of impermanence. In SN 22.87 Vakkali’s concern is his physical inability to visit the Buddha, not loss of collectedness or a moral fault; the Buddha redirects him from seeing the body to seeing Dhamma and the aggregates. SĀ 1265 preserves Vakkali’s desire and physical inability to visit, but abbreviates the ensuing dialogue; EĀ 26.10 has a different illness and liberation narrative and does not preserve the explicit regret-and-ethical-self-reproach exchange. SN 35.75 emphasises release without grasping, not mere purity of conduct. SĀ 1025 explicitly preserves the young ill monk’s regret despite intact rules, giving his concern as lack of superior knowledge and uncertain destination at death; SĀ 1026 abbreviates the opening and supplies a different teaching on liberation. SĀ 1024 explicitly preserves Assaji’s regret despite intact ethical rules and his concern about losing a previously cultivated attainment; it then examines the aggregates and inappropriate consideration.",
+      "limits": "These cases qualify the claim that all regret is a sign of actual misconduct. SĀ 1024 abbreviates the opening illness description by reference to the Vakkali discourse, but preserves the regret-and-ethical-integrity exchange explicitly. Its narrative ending includes liberation, gladness and the cessation of illness; this is testimony within that version, not a medical promise. SĀ 1265 does not explicitly use the regret term in its surviving exchange, and its abbreviation prevents an inference of decisive absence. EĀ 26.10 is a comparative witness, not a direct attestation. SĀ 1025 abbreviates the preceding illness dialogue, but its explicit regret exchange is present. SĀ 1026 is not a new independent lexical attestation.",
       "records": [
         "AVI-F028",
         "AVI-F029",
@@ -428,7 +452,8 @@
         "AVI-F064",
         "AVI-F074",
         "AVI-F076",
-        "AVI-F091"
+        "AVI-F091",
+        "AVI-F101"
       ],
       "sources": [
         {
@@ -470,6 +495,10 @@
         {
           "label": "sa1026",
           "url": "https://suttacentral.net/sa1026/lzh/taisho"
+        },
+        {
+          "label": "SĀ 1024 · T II 267b09–23",
+          "url": "https://suttacentral.net/sa1024/lzh/taisho#t0267b09"
         }
       ],
       "details": []
@@ -763,14 +792,14 @@
       "status": "partial",
       "edition": "Bilara MS f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
       "evidence": "#coverage-pali",
-      "gaps": "All 188 matched segments classified; 150 exact strings retained in 45 source IDs. Recurrent closing-formula texts checked against their preserved contexts (AN 5.74, 7.74, MN 8, 19, 106, 152, SN 35.146, 43.1, 11, 12, 44, 47.10), SN 35.75 and relevant DN 16 episodes reviewed. Other editions and the entire long DN 16 narrative not claimed newly read."
+      "gaps": "All 188 matched segments classified; 150 exact strings retained in 45 source IDs. Context provenance reconciled for all 45: 34 complete received Pāli contexts (170 rows), and 11 complete translation contexts with exact Pāli checks (18 rows). DN 16 was read in full in Sujato’s translation with the relevant Pāli episodes checked separately. Previously documented readings and their edition limits remain explicit. This is not a complete collation of every original-language discourse, another edition, or every possible expression of the concept."
     },
     {
       "tradition": "Chinese Āgamas",
       "status": "partial",
-      "edition": "Taishō T 1, T 26, T 99 and T 125 via SuttaCentral",
+      "edition": "Taishō T 1, T 26, T 99, T 100 and T 125 via SuttaCentral; exact witness revisions recorded in the source-context audit",
       "evidence": "#coverage-chinese",
-      "gaps": "Full MĀ 42–48 and 194, EĀ 49.7, DĀ 23, SĀ 497, SĀ 1265 and EĀ 26.10 independently read as preserved (SĀ 1265 contains explicit abbreviation); prior SĀ 1024, SĀ 916 and SĀ-2 131 textual studies reused. SĀ 497 differs from AN 5.167 for the rightly accused. Wider lexical search remains open. Added full preserved SĀ 1025–26, 1216, 1233, SĀ-2 60 and 251, MĀ 125–126, 220, T 93, EĀ-2 25 and EĀ 42.9. Explicit abbreviation and lexical absence in surviving wording distinguished."
+      "gaps": "Full MĀ 42–48 and 194, EĀ 49.7, DĀ 23, SĀ 497, SĀ 1265 and EĀ 26.10 independently read as preserved (SĀ 1265 contains explicit abbreviation); prior SĀ 1024, SĀ 916 and SĀ-2 131 textual studies reused. SĀ 497 differs from AN 5.167 for the rightly accused. Wider lexical search remains open. Added full preserved SĀ 1025–26, 1216, 1233, SĀ-2 60 and 251, MĀ 125–126, 220, T 93, EĀ-2 25 and EĀ 42.9. Explicit abbreviation and lexical absence in surviving wording distinguished. Final critical review independently reread the complete preserved SĀ 916, SĀ-2 131, SĀ 495 and SĀ 1024 at sc-data 9bb38e61575182ffecc36158a3a49655cdc4a6c5. Corrective regret, variant affective chains and the explicit illness exchange are now incorporated. The earlier c36ef7 metadata/source-review labels are not silently treated as the same witness revision."
     },
     {
       "tradition": "Sanskrit",
@@ -795,5 +824,5 @@
     }
   ],
   "formulation_prefix": "AVI-F",
-  "formulation_count": 96
+  "formulation_count": 101
 }
