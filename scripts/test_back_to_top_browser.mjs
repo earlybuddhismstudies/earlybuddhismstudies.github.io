@@ -246,7 +246,7 @@ try{
     ['Desktop magazine shared-register reader','/study/avijja/index.html',1440,900,false,true],
     ['Magazine adapted article','/study/piti/index.html',390,844,true,true],
     ['Desktop magazine adapted article','/study/piti/index.html',1440,900,false,true],
-    ['Magazine paired source passages','/study/uposatha/index.html',390,844,true,true],
+    ['Magazine paired source passages','/study/uposatha/index.html?view=research',390,844,true,true],
     ['Magazine nested subject navigation','/study/kaya/index.html',390,844,true,true],
     ['Magazine long heading','/study/ajjhatta-bahiddha/index.html',320,640,true,true]
   ];
