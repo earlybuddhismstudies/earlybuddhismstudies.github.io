@@ -1,0 +1,496 @@
+{
+  "concept": "dhammavicaya",
+  "reviewed": "2026-12-27",
+  "status": "partial",
+  "scope": "23 editorial entries distinguish direct descriptions, variants, classifications, functions and contextual analogues. The bounded lexical register contains 46 candidate segments in 30 Nikāya discourse IDs; 34 segments in 22 IDs have documented contextual dispositions. These are not 23 independent canonical definitions or a completed multilingual census.",
+  "coverage": [
+    {
+      "tradition": "Pāli Nikāyas and early Khuddaka",
+      "status": "partial",
+      "edition": "Bilara Mahāsaṅgīti f77b67d6433076bbde3649d0a7c733ca8ed5b49c; EBS core scope",
+      "evidence": "#coverage-pali",
+      "gaps": "34 of 46 literal dhammavicay-form candidate segments, across 22 of 30 Nikāya discourse IDs, have documented contextual dispositions. Twelve candidates remain in dn16, dn28, dn33, dn34, mn146, mn77, sn54.13, sn54.16. Related vocabulary, implicit abbreviated lists and full formulation mapping remain open. Counts are not an exhaustive semantic census or a completion percentage."
+    },
+    {
+      "tradition": "Chinese Āgamas",
+      "status": "partial",
+      "edition": "Pinned sc-data 9bb38e61575182ffecc36158a3a49655cdc4a6c5, Taishō/CBETA display of selected SĀ originals",
+      "evidence": "#coverage-chinese",
+      "gaps": "SĀ 713, 714, 715, 723 and 724 were independently read in their complete preserved contexts. Earlier MĀ 101/102 and SĀ 736/740 work is retained as prior evidence, not newly recertified here. Broader Āgama vocabulary, MN 118 parallels and other candidate comparisons remain open."
+    },
+    {
+      "tradition": "Sanskrit",
+      "status": "partial",
+      "edition": "SF 216, Tripāṭhī 1995 §25; bounded SF 107, Mittal/Schlingloff §5.9; pinned sc-data 9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "evidence": "#coverage-sanskrit",
+      "gaps": "SF 216’s complete preserved fragment was read, but both dharmapravicaya lexical cores are editorially supplied. SF 107 was read only for the complete bounded §5.9, its boundaries, the §7.1–7.6 gap and metadata; a whole-file lexical search is not a full-discourse review. Wider Sanskrit witnesses and manuscript collation remain open."
+    },
+    {
+      "tradition": "Tibetan",
+      "status": "partial",
+      "edition": "Upāyikā, ACIP vol. 146, quoted discourses at 58B–62A and 283B–287A; pinned sc-data 9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "evidence": "#coverage-tibetan",
+      "gaps": "Both bounded early discourse quotations were read through their preserved endings and host-text boundaries. The later commentary is not doctrinal authority. No numbered UP discourse identifier or independent transmission-lineage count has been verified. Inconsistent collection metadata and a checked-but-not-proofread transcription require edition-level follow-up, especially for the negative-attention wording."
+    },
+    {
+      "tradition": "Other early witnesses",
+      "status": "not-surveyed",
+      "edition": "No additional early witness independently established in this pass; the broad Pāli index also has a separately flagged scope-review set",
+      "evidence": "#coverage-other",
+      "gaps": "The 67 scope-review candidates in Niddesa, Milindapañha, Nettippakaraṇa, Peṭakopadesa and Paṭisambhidāmagga were kept outside the eligible Nikāya evidence count and were not used as doctrinal authority. Wider Gāndhārī, independent Chinese, early verse and other witnesses remain unsurveyed; no absence claim."
+    }
+  ],
+  "families": [
+    {
+      "id": "def-wise-examination",
+      "kind": "explicit",
+      "title": "Mindful examination with wisdom",
+      "summary": "SN 46.3 and MN 118 explicitly identify investigating, exploring and thoroughly examining a dhamma with wisdom, while mindful, with the arising and development of the investigation awakening factor.",
+      "limits": "SN 46.3 refers back to heard teaching; MN 118 places the operation in satipaṭṭhāna development. The common activity does not make every object or setting identical. The received editions read pavicarati and pavicayati respectively.",
+      "records": [
+        "DVC-R003",
+        "DVC-R007"
+      ],
+      "sources": [
+        {
+          "label": "SN 46.3:2.4–3.4",
+          "url": "https://suttacentral.net/sn46.3/pli/ms#2.4"
+        },
+        {
+          "label": "MN 118:31–32; 38",
+          "url": "https://suttacentral.net/mn118/pli/ms#31.1"
+        }
+      ],
+      "details": []
+    },
+    {
+      "id": "def-internal-external",
+      "kind": "classification",
+      "title": "Investigation of internal and external phenomena",
+      "summary": "SN 46.52 counts wise investigation of internal phenomena and wise investigation of external phenomena as two forms of the same awakening factor.",
+      "limits": "This is one classification within the Buddha’s answer to a reported claim by other wanderers. It does not equate the internal with the unskillful or the external with the skillful.",
+      "records": [
+        "DVC-R002"
+      ],
+      "sources": [
+        {
+          "label": "SN 46.52:11.1–2",
+          "url": "https://suttacentral.net/sn46.52/pli/ms#11.1"
+        }
+      ],
+      "details": []
+    },
+    {
+      "id": "def-ethical-discernment",
+      "kind": "variant",
+      "title": "Discernment of skillful and unskillful qualities",
+      "summary": "SĀ 713 identifies discernment of skillful qualities and discernment of unskillful qualities as forms of the awakening factor, qualifying both by knowledge, awakening and their direction toward nirvāṇa. A bounded Tibetan sutta quotation preserves the same ethical axis.",
+      "limits": "These witnesses use a different axis from SN 46.52. Their local agreement neither establishes historical priority nor proves independent lineages. The object may be unskillful without making the discerning activity unskillful. No numbered UP discourse identifier has been verified; the ACIP folio and pinned line locators are secure.",
+      "records": [
+        "DVC-R002",
+        "DVC-R015"
+      ],
+      "sources": [
+        {
+          "label": "SĀ 713, T II 191b24–27",
+          "url": "https://suttacentral.net/sa713/lzh/taisho"
+        },
+        {
+          "label": "Upāyikā, ACIP 146.61A",
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/xct/sutta/up.html#L846-L849"
+        }
+      ],
+      "details": []
+    },
+    {
+      "id": "def-noble-right-view",
+      "kind": "explicit",
+      "title": "A qualified association with noble right view",
+      "summary": "In the received Pāli MN 117, the wisdom, wisdom faculty, wisdom power and investigation awakening factor of one possessing and developing the noble path are identified with noble, influx-free right view as a path factor.",
+      "limits": "The noble and influx-free qualifications are essential. This is a received-Pāli classification, not a blanket synonym for all wisdom or right view. The existing comparative study flags the twofold taxonomy as textually and historically disputed; the Chinese and Tibetan counterparts are not newly collated in this pass.",
+      "records": [
+        "DVC-R008"
+      ],
+      "sources": [
+        {
+          "label": "MN 117:6–9, especially 8.2",
+          "url": "https://suttacentral.net/mn117/pli/ms#8.2"
+        }
+      ],
+      "details": []
+    },
+    {
+      "id": "def-hearing-dhamma",
+      "kind": "context",
+      "title": "Hearing Dhamma and developing discernment",
+      "summary": "SĀ 723 moves from hearing profound teaching to bodily and mental rectitude, fulfilment of mindfulness, and examining, distinguishing and considering Dhamma as the investigation factor is cultivated.",
+      "limits": "The remaining factors are abbreviated through equanimity. Bodily and mental rectitude is not the exact withdrawal formula of SN 46.3. SĀ 724 gives a related hearing context but explicitly names collectedness and abbreviates the continuation; it is not an independent local definition of investigation.",
+      "records": [
+        "DVC-R003"
+      ],
+      "sources": [
+        {
+          "label": "SĀ 723, T II 195a11–20",
+          "url": "https://suttacentral.net/sa723/lzh/taisho"
+        },
+        {
+          "label": "SĀ 724, T II 195a21–29",
+          "url": "https://suttacentral.net/sa724/lzh/taisho"
+        }
+      ],
+      "details": []
+    },
+    {
+      "id": "def-nourishment",
+      "kind": "functional",
+      "title": "What feeds the awakening factor",
+      "summary": "SN 46.2 and SN 46.51 call repeated wise attention to skillful/unskillful, blameworthy/blameless, inferior/refined and dark/bright contrasts the nourishment for investigation. SĀ 715 and a Tibetan quotation also give an ethical pair in their nourishment account.",
+      "limits": "Nourishment describes a supporting condition. The Chinese positive clause says that one attends to the ethical pair; it does not explicitly repeat the Pāli four-pair list or the repeated-wise-attention wording. The Tibetan quotation must be cited in its bounded context.",
+      "records": [
+        "DVC-R001",
+        "DVC-R016"
+      ],
+      "sources": [
+        {
+          "label": "SN 46.2:10",
+          "url": "https://suttacentral.net/sn46.2/pli/ms#10.1"
+        },
+        {
+          "label": "SN 46.51:7",
+          "url": "https://suttacentral.net/sn46.51/pli/ms#7.1"
+        },
+        {
+          "label": "SĀ 715, T II 192c20–23",
+          "url": "https://suttacentral.net/sa715/lzh/taisho"
+        },
+        {
+          "label": "Upāyikā, ACIP 146.286B",
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/xct/sutta/up.html#L4004-L4006"
+        }
+      ],
+      "details": []
+    },
+    {
+      "id": "def-non-nourishment",
+      "kind": "functional",
+      "title": "What deprives investigation of nourishment",
+      "summary": "SN 46.51 describes repeated non-attention to the four ethical contrasts as non-nourishment. SĀ 715 likewise gives non-attention to discernment of skillful and unskillful qualities. The Tibetan quotation uses wording of inappropriate attention.",
+      "limits": "Non-attention and inappropriate attention are not silently harmonized. The Tibetan transcription contains errors and is marked checked but not proofread; the distinction remains provisional pending edition-level collation. SN 46.51:17 is the doubt counterpart, whereas §19 concerns investigation.",
+      "records": [
+        "DVC-R001",
+        "DVC-R016"
+      ],
+      "sources": [
+        {
+          "label": "SN 46.51:19",
+          "url": "https://suttacentral.net/sn46.51/pli/ms#19.1"
+        },
+        {
+          "label": "SĀ 715, T II 192b19–22",
+          "url": "https://suttacentral.net/sa715/lzh/taisho"
+        },
+        {
+          "label": "Upāyikā, ACIP 146.284B–285A",
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/xct/sutta/up.html#L3981-L3983"
+        }
+      ],
+      "details": []
+    },
+    {
+      "id": "def-appropriate-timing",
+      "kind": "functional",
+      "title": "An energizing factor whose use depends on the mind",
+      "summary": "SN 46.53 and SĀ 714 recommend investigation, energy and rapture when the mind is sluggish or weak; when it is agitated, the calming factors are timely instead. Mindfulness assists throughout.",
+      "limits": "This is conditional balancing, not a universal ladder of attainments. SĀ 714 also mentions hesitation. The fire materials and exact wording differ between witnesses, and neither passage equates settling investigation with entering a numbered jhāna.",
+      "records": [
+        "DVC-R006"
+      ],
+      "sources": [
+        {
+          "label": "SN 46.53:4–15",
+          "url": "https://suttacentral.net/sn46.53/pli/ms#7.1"
+        },
+        {
+          "label": "SĀ 714, T II 191c15–192a24",
+          "url": "https://suttacentral.net/sa714/lzh/taisho"
+        }
+      ],
+      "details": []
+    },
+    {
+      "id": "def-ethical-ground",
+      "kind": "context",
+      "title": "Ethical conduct as a foundation for growth",
+      "summary": "SN 46.1 compares development of the seven factors, relying on and established in ethical conduct, with the growth of nāgas relying on the Himalayas. Cultivation is supported by seclusion, fading of passion and cessation, and matures in relinquishment.",
+      "limits": "The supporting conduct and the seven-factor set are distinct. The investigation item is abbreviated; the full directional formula at the ends of the list must not be manufactured as its verbatim middle wording.",
+      "records": [
+        "DVC-R013"
+      ],
+      "sources": [
+        {
+          "label": "SN 46.1:1.2–13",
+          "url": "https://suttacentral.net/sn46.1/pli/ms#1.4"
+        }
+      ],
+      "details": []
+    },
+    {
+      "id": "def-breathing-conjunction",
+      "kind": "context",
+      "title": "Cultivation together with mindfulness of breathing",
+      "summary": "SN 54.2 explicitly names development of investigation accompanied by mindfulness of breathing. MN 118 explains how breathing fulfils satipaṭṭhāna, the factors and knowledge and liberation.",
+      "limits": "SN 54.2 is brief and abbreviated; it does not itself spell out sixteen exercises. Breathing is an attested setting, not a necessary object of every occurrence of investigation. MN 118 does not confine investigation to its fourth tetrad.",
+      "records": [
+        "DVC-R007"
+      ],
+      "sources": [
+        {
+          "label": "SN 54.2:1.4",
+          "url": "https://suttacentral.net/sn54.2/pli/ms#1.4"
+        },
+        {
+          "label": "MN 118:15; 29–43",
+          "url": "https://suttacentral.net/mn118/pli/ms#15.1"
+        }
+      ],
+      "details": []
+    },
+    {
+      "id": "def-recognising-factor",
+      "kind": "functional",
+      "title": "Knowing presence, absence, arising and fulfilment",
+      "summary": "MN 10 and DN 22 instruct the practitioner to know whether investigation is present or absent internally, how an unarisen factor arises, and how an arisen factor is fully developed.",
+      "limits": "This is the factor as an object of satipaṭṭhāna knowledge, not a reduction of its entire function to passive noticing. The surrounding internal/external and arising/vanishing refrain remains part of the teaching. No new Chinese parallel collation is claimed.",
+      "records": [
+        "DVC-R014"
+      ],
+      "sources": [
+        {
+          "label": "MN 10:42.4",
+          "url": "https://suttacentral.net/mn10/pli/ms#42.4"
+        },
+        {
+          "label": "DN 22:16.4",
+          "url": "https://suttacentral.net/dn22/pli/ms#16.4"
+        }
+      ],
+      "details": []
+    },
+    {
+      "id": "def-development-power",
+      "kind": "classification",
+      "title": "Seven-factor cultivation as the power of development",
+      "summary": "AN 2.12 defines the power of development through cultivation of the seven awakening factors, including investigation, alongside a distinct power of reflective examination.",
+      "limits": "The discourse defines a larger power through the set. It does not simply identify reflective examination with the investigation factor or turn each list item into a separate lexical definition.",
+      "records": [
+        "DVC-R009"
+      ],
+      "sources": [
+        {
+          "label": "AN 2.12:1–2",
+          "url": "https://suttacentral.net/an2.12/pli/ms#2.3"
+        }
+      ],
+      "details": []
+    },
+    {
+      "id": "def-development-effort",
+      "kind": "classification",
+      "title": "Seven-factor cultivation as the effort to develop",
+      "summary": "AN 4.14 places development of the seven factors under the effort to develop, within four efforts: restraint, abandonment, development and preservation.",
+      "limits": "Abandoning unskillful thoughts and preserving a collectedness theme have their own descriptions. Investigation is a member of the cultivation set, not a synonym for all four efforts.",
+      "records": [
+        "DVC-R009"
+      ],
+      "sources": [
+        {
+          "label": "AN 4.14:2–4",
+          "url": "https://suttacentral.net/an4.14/pli/ms#3.3"
+        }
+      ],
+      "details": []
+    },
+    {
+      "id": "def-influxes",
+      "kind": "functional",
+      "title": "Development as a method of abandoning influxes",
+      "summary": "MN 2 and AN 6.58 include wise development of the seven factors among methods of abandoning influxes, vexation and fever. Both explicitly retain wise reflection in the abbreviated investigation clause.",
+      "limits": "MN 2 gives seven methods, including seeing; AN 6.58 gives six. Dispelling unskillful thoughts is described separately from development. Their combined results are not attributed to investigation acting alone.",
+      "records": [
+        "DVC-R010"
+      ],
+      "sources": [
+        {
+          "label": "MN 2:20–22",
+          "url": "https://suttacentral.net/mn2/pli/ms#21.3"
+        },
+        {
+          "label": "AN 6.58:7–9",
+          "url": "https://suttacentral.net/an6.58/pli/ms#8.3"
+        }
+      ],
+      "details": []
+    },
+    {
+      "id": "def-middle-practice",
+      "kind": "classification",
+      "title": "Awakening-factor cultivation within middle practice",
+      "summary": "The received AN 3.156–162 group contrasts indulgent, self-tormenting and middle practice. AN 3.161 lists cultivation of the seven factors within the middle-practice series.",
+      "limits": "The investigation line is abbreviated. The claim that sensual pleasures are faultless belongs to the rejected indulgent view in the opening, not to the Buddha’s endorsed middle practice.",
+      "records": [
+        "DVC-R012"
+      ],
+      "sources": [
+        {
+          "label": "AN 3.156–162, especially AN 3.161",
+          "url": "https://suttacentral.net/an3.156-162/pli/ms"
+        }
+      ],
+      "details": []
+    },
+    {
+      "id": "def-action-cessation",
+      "kind": "classification",
+      "title": "A set classified as action leading to the end of action",
+      "summary": "AN 4.238 names the seven factors as action neither dark nor bright, with corresponding result, leading to the exhaustion of action.",
+      "limits": "This classifies the seven-factor set within four kinds of action. It is not a standalone definition of investigation or permission to disregard ethical conduct. The abbreviated first three classes remain distinguishable.",
+      "records": [
+        "DVC-R011"
+      ],
+      "sources": [
+        {
+          "label": "AN 4.238:4.1–3",
+          "url": "https://suttacentral.net/an4.238/pli/ms#4.1"
+        }
+      ],
+      "details": []
+    },
+    {
+      "id": "def-unconditioned",
+      "kind": "functional",
+      "title": "Cultivation on the path to the unconditioned",
+      "summary": "SN 43.12 includes developing the investigation factor in its account of the path to the unconditioned, which it identifies as the exhaustion of greed, hatred and delusion.",
+      "limits": "Investigation is included in a path account; it is not itself identified as the unconditioned. Its retained middle clause is abbreviated, and the discourse lists multiple ways of presenting the path.",
+      "records": [
+        "DVC-R011"
+      ],
+      "sources": [
+        {
+          "label": "SN 43.12:1; 10",
+          "url": "https://suttacentral.net/sn43.12/pli/ms#10.5"
+        }
+      ],
+      "details": []
+    },
+    {
+      "id": "def-community-nondecline",
+      "kind": "functional",
+      "title": "Sustaining a community’s growth",
+      "summary": "AN 7.26 presents cultivation of the seven factors as seven principles that prevent decline while they remain present and are followed among the monks.",
+      "limits": "The investigation clause is abbreviated. This is a conditional communal context, not a promise that a single moment of investigation immediately produces individual awakening.",
+      "records": [
+        "DVC-R012"
+      ],
+      "sources": [
+        {
+          "label": "AN 7.26:1–3",
+          "url": "https://suttacentral.net/an7.26/pli/ms#2.1"
+        }
+      ],
+      "details": []
+    },
+    {
+      "id": "def-three-knowledges",
+      "kind": "functional",
+      "title": "The seven factors and three knowledges",
+      "summary": "AN 10.102 says that development and cultivation of the seven factors fulfils the three knowledges: recollection of former abodes, purified divine-eye knowledge of beings according to their action, and liberation through the exhaustion of influxes.",
+      "limits": "The claim concerns the developed seven-factor set. Investigation alone is not singled out as sufficient, and abbreviated knowledge descriptions must not be silently expanded into original quotation.",
+      "records": [
+        "DVC-R012"
+      ],
+      "sources": [
+        {
+          "label": "AN 10.102:1.1–10",
+          "url": "https://suttacentral.net/an10.102/pli/ms#1.1"
+        }
+      ],
+      "details": []
+    },
+    {
+      "id": "def-factor-mastery",
+      "kind": "context",
+      "title": "Sāriputta’s account of choosing a factor",
+      "summary": "In SN 46.4 Sāriputta describes his ability to dwell with whichever awakening factor he chooses in the morning, midday or evening. The clothing simile illustrates this mastery.",
+      "limits": "The speaker is Sāriputta. This is not a universal beginner’s timetable, and the investigation-specific repetition is abbreviated rather than independently spelled out.",
+      "records": [
+        "DVC-R013"
+      ],
+      "sources": [
+        {
+          "label": "SN 46.4:1–3",
+          "url": "https://suttacentral.net/sn46.4/pli/ms#2.3"
+        }
+      ],
+      "details": []
+    },
+    {
+      "id": "def-brief-cultivation",
+      "kind": "context",
+      "title": "A brief cultivation attestation",
+      "summary": "AN 1.425 preserves the short instruction to develop the investigation awakening factor within the received AN 1.394–574 cultivation series.",
+      "limits": "Only the one-line entry and separately identified base and boundary passages were read for this attestation, not the entire 181-entry chapter. A full finger-snap praise formula must not be quoted as though repeated in the surviving AN 1.425 line.",
+      "records": [
+        "DVC-R012"
+      ],
+      "sources": [
+        {
+          "label": "AN 1.425:1.1",
+          "url": "https://suttacentral.net/an1.425/pli/ms#1.1"
+        }
+      ],
+      "details": []
+    },
+    {
+      "id": "def-ethical-thoughts",
+      "kind": "context",
+      "title": "Ethical examination of thoughts as a practical analogue",
+      "summary": "MN 19 and MĀ 102 distinguish harmful and beneficial thought by consequences, cultivate renunciation and harmlessness, and settle prolonged beneficial thinking when it becomes tiring.",
+      "limits": "Neither text explicitly names this sorting dhammavicaya. This is a qualified functional comparison, not lexical attestation; MĀ 102’s Dhamma-directed thought and its different preserved attainment sequence remain important. The whole narrative involves more than investigation.",
+      "records": [
+        "DVC-R004"
+      ],
+      "sources": [
+        {
+          "label": "MN 19:2–15",
+          "url": "https://suttacentral.net/mn19/pli/ms#3.2"
+        },
+        {
+          "label": "MĀ 102",
+          "url": "https://suttacentral.net/ma102/lzh/taisho"
+        }
+      ],
+      "details": []
+    },
+    {
+      "id": "def-conditional-abandonment",
+      "kind": "context",
+      "title": "Examining drawbacks among conditional responses",
+      "summary": "MN 20 and MĀ 101 describe responses to unskillful thoughts. Examining their drawbacks is one response; changing the theme, withdrawing attention, stilling thought-formation and stronger restraint have distinct roles.",
+      "limits": "The responses are conditional alternatives if the preceding response has not sufficed. The recurring collectedness formula names no numbered jhāna. This practical comparison does not make all thought-control techniques definitions of investigation.",
+      "records": [
+        "DVC-R005"
+      ],
+      "sources": [
+        {
+          "label": "MN 20:3–8",
+          "url": "https://suttacentral.net/mn20/pli/ms#4.1"
+        },
+        {
+          "label": "MĀ 101",
+          "url": "https://suttacentral.net/ma101/lzh/taisho"
+        }
+      ],
+      "details": []
+    }
+  ]
+}
