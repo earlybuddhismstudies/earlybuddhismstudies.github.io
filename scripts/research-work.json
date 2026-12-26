@@ -1,7 +1,60 @@
 {
-  "revision": 2,
+  "revision": 3,
   "schema_version": 1,
   "tasks": {
+    "0d8e41db520e5780c907884f60ef610f44f0fd7a9fde4e2a9b0b55a3ce7cc7b0": {
+      "action": "Build or review the structured definition catalogue",
+      "blockers": [],
+      "category": "definitions",
+      "completion": null,
+      "dependency_hash": "b2d481b82123a4462b12d46524f2dd38e25f52aa6d0739031c4aa234221b3c02",
+      "dependency_scope": "study-fallback",
+      "history": [
+        {
+          "checkpoint": {
+            "action": "Build or review the structured definition catalogue",
+            "blockers": [],
+            "category": "definitions",
+            "completion": null,
+            "dependency_hash": "b2d481b82123a4462b12d46524f2dd38e25f52aa6d0739031c4aa234221b3c02",
+            "dependency_scope": "study-fallback",
+            "last_verified": null,
+            "next_step": "Build or review the structured definition catalogue",
+            "queue_revision": "7443038dce98aad68277e77bd4011ad913d3b128",
+            "snapshot_id": "02fefc79a1e2bb6fb7e34f3f1e3ff538d07151dfca4e9d1c86d9fea2a38dd3a5",
+            "status": "in_progress",
+            "study": "concept/viveka",
+            "unreviewed_notes": [],
+            "updated_at": "2026-12-26T18:03:12Z"
+          },
+          "lease": {
+            "acquired_at": "2026-12-26T18:03:12Z",
+            "expires_at": "2026-12-26T18:33:12Z",
+            "owner": "viveka-editorial",
+            "token": "1e3b13c615a14ef788a1d7ff303c5e64"
+          },
+          "operation": "claim",
+          "owner": "viveka-editorial",
+          "reason": "",
+          "references": [],
+          "revision": 3
+        }
+      ],
+      "last_verified": null,
+      "lease": {
+        "acquired_at": "2026-12-26T18:03:12Z",
+        "expires_at": "2026-12-26T18:33:12Z",
+        "owner": "viveka-editorial",
+        "token": "1e3b13c615a14ef788a1d7ff303c5e64"
+      },
+      "next_step": "Build or review the structured definition catalogue",
+      "queue_revision": "7443038dce98aad68277e77bd4011ad913d3b128",
+      "snapshot_id": "02fefc79a1e2bb6fb7e34f3f1e3ff538d07151dfca4e9d1c86d9fea2a38dd3a5",
+      "status": "in_progress",
+      "study": "concept/viveka",
+      "unreviewed_notes": [],
+      "updated_at": "2026-12-26T18:03:12Z"
+    },
     "aa137ce6507906f4054efcf2ac4716a8f934891a57a14eb5718530547ca8d21a": {
       "action": "Check uncited lexical candidates in context",
       "blockers": [],
