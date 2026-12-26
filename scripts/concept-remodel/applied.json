@@ -1,5 +1,200 @@
 {
   "requests": {
+    "nivarana-magazine-v1": {
+      "applied_from_revision": "7b9cb501151514c432224096cb776468bf8d50fa",
+      "approval": {
+        "checks": [
+          "anchors",
+          "arrangement",
+          "citations",
+          "desktop-mobile",
+          "preservation"
+        ],
+        "input_sha256": "bffefd413193a2516274723dc2453d5ee49439842aa67190699f41f2663788d7",
+        "reference": "_maintainers/reviews/nivarana-magazine-v1.md",
+        "reviewed": "2026-12-26"
+      },
+      "input_sha256": "bffefd413193a2516274723dc2453d5ee49439842aa67190699f41f2663788d7",
+      "mode": "reorganize",
+      "output_sha256": "2579d77c1207d706644d71e2c135e1bee0b4fbd642f97add24a6f9a263f99b0d",
+      "output_source_sha256": "0cabd911473511bae2fb0e1b01babd9727974c692b29d6b3359a3de5b5d9cb69",
+      "page": "study/nivarana/index.html",
+      "preservation": {
+        "added_fragments": 0,
+        "blocks": [
+          {
+            "kind": "whole-node",
+            "selector": "concept-overview",
+            "source_bytes": 1458,
+            "source_sha256": "b344f737229f6fdbbe86d89db669b2a381822f47370511693741afaef90d3e9d"
+          },
+          {
+            "kind": "whole-node",
+            "selector": "reader-section-1",
+            "source_bytes": 1109,
+            "source_sha256": "f574c11b34b3b63432eee9302700d0241776c1317194c86437186e827b1f35d7"
+          },
+          {
+            "kind": "whole-node",
+            "selector": "reader-section-2",
+            "source_bytes": 1917,
+            "source_sha256": "dcf1313c0fc7c1c16699984688baea2471d8c400cff2856948ff50b0bf8b2809"
+          },
+          {
+            "kind": "whole-node",
+            "selector": "reader-section-3",
+            "source_bytes": 386,
+            "source_sha256": "457fd529ffc8b441a83136992b4d4b8a2bd950f4b1f2de4d4d842a1df24b36ae"
+          },
+          {
+            "kind": "whole-node",
+            "selector": "reader-discernment",
+            "source_bytes": 423,
+            "source_sha256": "a542666a46d611aceb1ec12cdf3731e76062c47458f048cd66f7c13956bb3d3c"
+          },
+          {
+            "kind": "whole-node",
+            "selector": "reader-section-4",
+            "source_bytes": 419,
+            "source_sha256": "741b4dfd1a30f5f6cfdb61cc3b60af7f6b6464036bc2d5f4f99f7538bc10d08f"
+          },
+          {
+            "kind": "whole-node",
+            "selector": "reader-resentment",
+            "source_bytes": 340,
+            "source_sha256": "0f62a2db0b3fa4efeb25a3ffca1a8fd75c753fe7c4f92c1944d13c96e61c9b7d"
+          },
+          {
+            "kind": "whole-node",
+            "selector": "hindrances-awakening-core",
+            "source_bytes": 2444,
+            "source_sha256": "26d2a29dc8aeb350df718dd423cf19c651c1f193b72ef60984f05cdfcbf1e3ad"
+          },
+          {
+            "kind": "whole-node",
+            "selector": "reader-further-study",
+            "source_bytes": 1277,
+            "source_sha256": "120c5acbb67dcf12f4717b6c35c5f352a93bb49092eb3e81cc5204ee6d6854ca"
+          },
+          {
+            "kind": "whole-node",
+            "selector": "reader-references",
+            "source_bytes": 689,
+            "source_sha256": "22178eb0273c4656f9e8393da8e0407a07b88f8eb23cd065a40a68558fbf7824"
+          },
+          {
+            "kind": "whole-node",
+            "selector": "related-concepts",
+            "source_bytes": 697,
+            "source_sha256": "19ee27ec81637219e01241a44a8f813899550e75c1f32f2b5f0beff1f6990434"
+          },
+          {
+            "kind": "heading",
+            "selector": "niv-results",
+            "source_bytes": 945,
+            "source_sha256": "bb54285d7a662b6e0a4f10d562eb3c29c8d8c0fdcf1a23acf701d0631f087aec"
+          },
+          {
+            "kind": "heading",
+            "selector": "niv-observe",
+            "source_bytes": 1017,
+            "source_sha256": "3c65d7895affd6d8ff15796ab0635c0a5c1f28dac52367eb440244e21ef7f001"
+          },
+          {
+            "kind": "heading",
+            "selector": "niv-joy",
+            "source_bytes": 3928,
+            "source_sha256": "7ab4cbf1c41a046254efcae7341d3438196fe98571af26acd8582da221723183"
+          },
+          {
+            "kind": "heading",
+            "selector": "niv-food",
+            "source_bytes": 2261,
+            "source_sha256": "bbe1e61038f8a3961667ad4cdb970749c4ef7995b2b236f2c070d32d26c27738"
+          },
+          {
+            "kind": "heading",
+            "selector": "niv-conduct",
+            "source_bytes": 2226,
+            "source_sha256": "71dab5f511aa00ac400d2a3b6df3ff734aedc4c9893d97763dc1566da3d89f3e"
+          },
+          {
+            "kind": "heading",
+            "selector": "niv-ten",
+            "source_bytes": 1386,
+            "source_sha256": "0408ef614499a47896d1c8fd24e952e79cff5b0ed1cb7220e1ac06b6585c79d5"
+          },
+          {
+            "kind": "heading",
+            "selector": "niv-listening",
+            "source_bytes": 1273,
+            "source_sha256": "b335e238840b2d3f3a517a26467238b292bbfaa73f9c0426005db1dbca2f49d9"
+          },
+          {
+            "kind": "heading",
+            "selector": "niv-factors",
+            "source_bytes": 722,
+            "source_sha256": "08e54f50f1d64b41282ef1131577e833c1d7dcda85469626b544290341fd98cd"
+          },
+          {
+            "kind": "heading",
+            "selector": "breathing-study-20261220",
+            "source_bytes": 830,
+            "source_sha256": "0767430843fd0b4500e1f6aa3210072cfdcfd3577e5f29d5c2c26609a66a478f"
+          },
+          {
+            "kind": "heading",
+            "selector": "niv-stream",
+            "source_bytes": 2620,
+            "source_sha256": "10750432b142e6b033e254422c8e453fd503095c2caee1551fcfb4e51d8126a5"
+          },
+          {
+            "kind": "heading",
+            "selector": "niv-witnesses",
+            "source_bytes": 1515,
+            "source_sha256": "1eae13e3bf9c8a8e1213573bb5b157465b9cb7a4c351f71a96056c46472b8c95"
+          }
+        ],
+        "chapters": 5,
+        "figures": 1,
+        "original_ids": 529,
+        "original_links": 1227,
+        "preserved_ids": 529,
+        "preserved_links": 1227,
+        "preserved_source_bytes": 196014,
+        "primary_research_headings_after": [
+          "overview",
+          "lexical analysis",
+          "unique formulations",
+          "complete occurrence register",
+          "comparative studies",
+          "research findings",
+          "research coverage",
+          "related concepts"
+        ],
+        "primary_research_headings_before": [
+          "overview",
+          "lexical analysis",
+          "unique formulations",
+          "complete occurrence register",
+          "comparative studies",
+          "research findings",
+          "research coverage",
+          "related concepts"
+        ],
+        "protected_markup_preserved": true,
+        "remainder_bytes": 166132,
+        "research_coverage_records": 1,
+        "selected_blocks": 22,
+        "selected_bytes": 29882,
+        "selected_nodes": 49,
+        "source_bytes": 196014,
+        "source_quotations": 0,
+        "source_text_preserved": true
+      },
+      "request": "_concept_remodels/nivarana-magazine-v1.json",
+      "source_sha256": "a53958270151aaa74a05e79e5a14b805e4e6fdfbb153a825d7e026726bf5c862"
+    },
     "piti-magazine-v1": {
       "applied_from_revision": "14784aeb78955fbc7a70471aca65347a8269b99c",
       "approval": {
