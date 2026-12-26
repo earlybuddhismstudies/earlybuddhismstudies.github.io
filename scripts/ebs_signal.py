@@ -101,7 +101,18 @@ def community(rev,now,packet):
     return key
 
 
-def plan(old,candidates,local):
+def receipt_count():
+    # Count distinct claim files only. Missing history is unknown, never zero.
+    branch='refs/remotes/origin/automation/ebs-work-receipts'
+    result=subprocess.run(['git','ls-tree','-r','--name-only',branch,'--','_automation/receipts/'],
+                          capture_output=True,text=True)
+    if result.returncode:
+        return None
+    return sum(bool(re.fullmatch(r'_automation/receipts/[a-f0-9]{40}\.json',p))
+               for p in result.stdout.splitlines())
+
+
+def plan(old,candidates,local,operation=None):
     day=local.date().isoformat()
     recent=old.get('recent',{})
     history={k:v for k,v in recent.items() if k in SLOTS}
@@ -113,6 +124,11 @@ def plan(old,candidates,local):
             continue
         if key==last.get('key') and last.get('day')==day:
             continue
+        if (kind=='concept' and key==last.get('key') and
+                operation in ('resolve-blocker','review-queue','locate-task')):
+            age=(local.date()-datetime.strptime(last['day'],'%Y-%m-%d').date()).days
+            if 0<=age<3:
+                continue
         history[kind]=dict(key=key,day=day,slot=slot)
         send.append(kind)
     return send,history
@@ -234,7 +250,14 @@ def main():
             if isinstance(exc,work.WorkError):
                 print('Work guard',str(exc)[:180])
             failed.append(kind)
-    send,recent=plan(old,candidates,local)
+    send,recent=plan(old,candidates,local,packets.get('concept',{}).get('operation'))
+    if os.getenv('GITHUB_STEP_SUMMARY'):
+        receipts=receipt_count()
+        with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:
+            print('### EBS delivery budget',file=f)
+            print('Distinct claim files at checkout:',receipts if receipts is not None else 'unknown',file=f)
+            print('Eligible parts:',sum(bool(k) for k in candidates.values()),
+                  '· planned wake-ups:',int(live and bool(send)),'· blocked parts:',len(failed),file=f)
     print('live' if live else 'dry run',send)
     if not live:
         # Exercise pending kinds even if the current slot already sent them.

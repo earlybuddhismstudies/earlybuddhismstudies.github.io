@@ -176,3 +176,14 @@ class DeliveryTests(unittest.TestCase):
                 data=json.loads(base64.b64decode(args[-1][8:]))
                 log='\n'.join(' '.join(map(str,c.args)) for c in out.call_args_list)
                 self.assertEqual(self.verify(data=data,log=log),['concept'])
+
+
+class NeedTests(unittest.TestCase):
+    def test_unchanged_block_does_not_delay_open_work(self):
+        _,recent=plan({},dict(concept='a'),datetime(2026,12,25,9))
+        old=dict(recent=recent)
+        now=datetime(2026,12,26,9)
+        self.assertEqual(plan(old,dict(concept='a',community='c'),now,'resolve-blocker')[0],['community'])
+        self.assertEqual(plan(old,dict(concept='a'),now,'claim')[0],['concept'])
+        self.assertEqual(plan(old,dict(concept='b'),now,'resolve-blocker')[0],['concept'])
+        self.assertEqual(plan(old,dict(concept='a'),datetime(2026,12,28,9),'resolve-blocker')[0],['concept'])

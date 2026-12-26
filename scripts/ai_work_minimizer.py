@@ -277,7 +277,11 @@ See propagation-gates.json for separate cross-site candidate flags, including pa
 See changes.json for new or changed IDs, removed keys and earlier queue decisions. Check stats.json for incomplete impact comparisons.
 All paths to other artifacts refer to the same successful run. Check the original witnesses in context.
 """)
-    save(CACHE,dict(revision=rev,fingerprints=snapshot,propagation={p:r['fingerprint'] for p,r in propagation['pages'].items()}))
+    from segment_memory import budget
+    segments = read(MEM/'segment-summary.json')
+    report = budget(segments,old.get('segments'),tasks,stats,Path('research-budget'))
+    print('Bounded first read',report['initial_read_limit_bytes'],'bytes')
+    save(CACHE,dict(revision=rev,fingerprints=snapshot,segments=segments['hashes'],propagation={p:r['fingerprint'] for p,r in propagation['pages'].items()}))
     print(json.dumps(stats))
     if os.getenv('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:

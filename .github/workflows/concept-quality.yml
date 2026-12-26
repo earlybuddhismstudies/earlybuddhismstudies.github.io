@@ -39,6 +39,8 @@ on:
       - '_maintainers/affective-concepts-priority.md'
       - 'scripts/*task_packets.py'
       - 'scripts/*ai_work_minimizer.py'
+      - 'scripts/*segment_memory.py'
+      - '_research-memory/segment-notes.json'
       - 'scripts/*research_propagation.py'
       - 'scripts/minimal_reader.py'
       - 'scripts/*evidence_extraction.py'
@@ -610,8 +612,15 @@ jobs:
           python3 scripts/research_memory.py
           python3 scripts/research_reuse.py
           python3 scripts/research_propagation.py
+          python3 -m unittest discover -s scripts -p test_segment_memory.py
+          python3 scripts/segment_memory.py
           python3 scripts/recurring_formulations.py core.sqlite recurring-formulations
           python3 recurring-formulations/read.py study/jhana/index.html
+      - uses: actions/upload-artifact@v4
+        with:
+          name: segment-memory
+          path: segment-memory/
+          if-no-files-found: error
       - uses: actions/upload-artifact@v4
         with:
           name: recurring-formulations
@@ -686,6 +695,11 @@ jobs:
         with:
           name: signal-input-sanna
           path: signal-input-sanna/input.json
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: research-budget
+          path: research-budget/
           if-no-files-found: error
       - uses: actions/cache/save@v4
         with:
