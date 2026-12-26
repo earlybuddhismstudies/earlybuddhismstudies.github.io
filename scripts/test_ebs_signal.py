@@ -196,3 +196,9 @@ class NeedTests(unittest.TestCase):
             run.return_value.returncode=0
             run.return_value.stdout='_automation/receipts/'+'f'*40+'.json\n_automation/receipts/unrelated.json\n'
             self.assertEqual(receipt_count(),1)
+
+    def test_only_blocked_concepts_back_off(self):
+        _,recent=plan({},dict(concept='a',community='c'),datetime(2026,12,25,9))
+        for op in ('review-queue','locate-task','resolve-blocker','revalidate'):
+            sent,_=plan(dict(recent=recent),dict(concept='a',community='c'),datetime(2026,12,27,9),op)
+            self.assertEqual(sent,['community','concept'] if op=='revalidate' else ['community'])
