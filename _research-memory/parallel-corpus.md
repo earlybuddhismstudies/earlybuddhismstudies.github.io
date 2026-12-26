@@ -48,3 +48,7 @@ Check the EBS revision and source versions. Review high-impact exact apparatus a
 ### Priority-1 manual witness review (2026-12-26)
 
 `priority-parallel-review-20261226.json` records the first 26 target IDs from the previously frozen triage: seven bounded primary-passage readings, sixteen SHT bibliographic group/fragment locations, and three unretrieved original bodies. The public [review](../study/source-context-audit.html#priority-parallel-review-20261226) links exact source locations and affected theses. Retain all unresolved candidates until the precise evidence passage is read; bibliographic location is not scholastic completion. Reuse scoped findings only against checked source revisions, never a catalogue relation alone. No evidence grades or schedules changed.
+
+### SHT printed-edition follow-up (2026-12-26)
+
+`sht-original-review-20261226.json` holds two bounded OCR readings of published fragment editions, two institutionally confirmed catalogue entries and two still-unretrieved priority groups. The exact thesis-bearing passages remain open; the register corrects the description of MN 10:36 and prevents double-counting SHT X 3306 with SHT VI 1384. See [source-context audit](../study/source-context-audit.html#sht-fragments-20261226). Use the existing research memory and graph; no new scheduler, AI run or grade change.
