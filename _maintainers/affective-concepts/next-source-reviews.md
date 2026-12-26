@@ -50,3 +50,11 @@ Next: select and translate definition families, screen further Chinese and remai
 ## Next page-builder tasks
 
 Pāmojja first, then Avippaṭisāra: prepare a request-local definition profile, original text and fresh context-sensitive renderings, lexical and occurrence registers, associated/wider comparisons (not inflated as definitions), related concept and thematic links, coverage limitations, and original opening illustration using the shared concept-magazine template. The same source, contextual, citation, illustration and responsive browser approval gate used for Passaddhi applies. Do not mark ready until all checks are passed.
+
+## Pāmojja publication checkpoint
+
+Prepared full concept request (15 families, 49 source excerpts, complete bounded 324-hit / 191-string Pāli register). Independent SĀ 615/SN 47.10, SĀ 236/MN 151, SĀ 262/SN 22.90, MĀ 202, MĀ 93 and SĀ 932–933 readings distinguish what is shared and omitted or rearranged. Gāndhārī Brough 56/72/206, Sanskrit Uv 32.10/23 and Tibetan Uv 32.10 preserve direct selected verse evidence. Channa's initial gladness precedes insight, rather than following completed comprehension. Retain qualified JH-12 assessment. See source-context audit and page request; full multi-witness research remains partial.
+
+## Avippaṭisāra next
+
+The 188-segment lexical register is complete for the bounded search. Perform complete contextual readings for the positive, syntactically negated and contrasting usages; independently compare MĀ 42/43 and SN 22.88/SĀ 1024, plus additional Chinese, Sanskrit and Tibetan witnesses. Explicitly distinguish warranted regret prompting correction, absence of remorse grounded in virtue, and non-regret without realization.
