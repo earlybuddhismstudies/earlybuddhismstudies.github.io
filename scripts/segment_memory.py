@@ -135,7 +135,7 @@ def build(root, core, out, rev, pin):
         if match := re.fullmatch(r'study/([a-z0-9_-]+)/index.html',path):
             studies[match[1]]
     for ref in sorted(wanted):
-        r = segment(ref,originals.get(ref),pin,grouped[ref],index.get(ref,[]),extra[ref],evidence[ref])
+        r = segment(ref,originals.get(ref),pin,grouped[ref],index.get(ref,[]),extra.get(ref,[]),evidence.get(ref,[]))
         library[ref] = r
         hashes[ref] = sha256(raw([r, [cards.get(k) for k in r['memory']]])).hexdigest()
         for slug in r['studies']:
@@ -147,7 +147,7 @@ def build(root, core, out, rev, pin):
                    uses=sum(len(grouped[k]) for k in originals),
                    distinct_study_segments=sum(bool(grouped[k]) for k in originals),
                    shared=sum(len(grouped[k])>1 for k in originals),
-                   linked_evidence=len(evidence), supplements=sorted(notes['supplements']))
+                   linked_evidence=sum(bool(card['evidence']) for card in library.values()), supplements=sorted(notes['supplements']))
     save(out/'segments.json',library)
     save(out/'memory-links.json',{k:cards[k] for k in sorted({k for r in library.values()
                                  for k in r['memory'] if k in cards})})

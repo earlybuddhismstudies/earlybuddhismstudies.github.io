@@ -41,3 +41,27 @@ class SegmentTests(unittest.TestCase):
             for invalid in [dict(report,revision='b'),dict(report,extra='x'*m.LIMIT)]:
                 with self.assertRaises(ValueError):
                     m.budget(invalid,None,{},stats,out)
+
+    def test_only_linked_evidence_is_counted(self):
+        import sqlite3
+        with TemporaryDirectory() as name:
+            root=Path(name)
+            memory=root/'research-memory'
+            for file,data in [('stats',dict(revision='a')),('index',{}),('reuse/cards',{}),
+                              ('pages',['study/test/index.html']),
+                              ('citations',{'mn1:1':['study/test/index.html'],'mn1:2':['study/test/index.html']})]:
+                m.save(memory/(file+'.json'),data)
+            m.save(root/'_research-memory/segment-notes.json',dict(schema=1,notes=[],supplements=[]))
+            item=dict(segments=['mn1:1'],role='test',reason='test')
+            profile=dict(evidence=[item,item],open_question='test')
+            m.save(root/'scripts/hypothesis-evidence.json',dict(bilara='p',profiles={'T':profile}))
+            core=root/'core.sqlite'
+            db=sqlite3.connect(core)
+            db.executescript("""CREATE TABLE metadata(key,value);
+                INSERT INTO metadata VALUES('commit','p');
+                CREATE TABLE segments(ref,original,scope,heading);
+                INSERT INTO segments VALUES('mn1:1','first','core',0),('mn1:2','second','core',0);""")
+            db.close()
+            m.build(root,core,root/'out','a','p')
+            s=m.read(root/'out/summary.json')
+            self.assertEqual((s['addresses'],s['linked_evidence']),(2,1))
