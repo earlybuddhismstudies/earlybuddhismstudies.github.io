@@ -116,3 +116,63 @@ class DeliveryTests(unittest.TestCase):
         packet={}
         self.signal.community('a'*40,self.now,packet)
         self.assertEqual(packet,dict(count=52,pending=list(range(1,51)),truncated=True))
+
+    def test_round_trip_has_no_external_effects(self):
+        with patch('ebs_signal.api',side_effect=AssertionError('unexpected network')), patch('builtins.print') as output:
+            self.signal.rehearse(self.data,self.pr,self.now)
+            self.assertEqual(output.call_count,1)
+            self.assertTrue(output.call_args.args[0].startswith('Rehearsal passed'))
+        self.assertEqual(self.pr['head']['sha'],self.head)
+
+    def test_round_trip_detects_bad_log(self):
+        transmit=self.signal.transmit
+        def damaged(data,blob,request,emit):
+            transmit(data,blob,request,lambda line,flush: emit(line+'x',flush=True))
+        with patch('ebs_signal.transmit',damaged),self.assertRaises(ValueError):
+            self.signal.rehearse(self.data,self.pr,self.now)
+
+    def test_dry_run_uses_pinned_blob_and_exercises_suppressed_kinds(self):
+        import base64,json
+        from datetime import timezone
+        local=self.now.astimezone(self.signal.ZoneInfo('Europe/Stockholm'))
+        recent=plan({},dict(concept='same'),local)[1]
+        previous=dict(version=1,mode='work',recent=recent)
+        original=dict(content=base64.b64encode(json.dumps(previous).encode()).decode(),sha='f'*40)
+        env=dict(GITHUB_SHA='b'*40,GITHUB_RUN_ID='42',GITHUB_EVENT_NAME='push',SIGNAL_ENABLED='true')
+        with patch.dict('os.environ',env),patch('ebs_signal.datetime',wraps=datetime) as clock, \
+             patch('ebs_signal.api',side_effect=[self.pr,original]) as api, \
+             patch('ebs_signal.community',return_value=None),patch('ebs_signal.concept',return_value='same'), \
+             patch('builtins.print') as out:
+            clock.now.return_value=self.now.astimezone(timezone.utc)
+            self.signal.main()
+            self.assertEqual(api.call_count,2)
+            self.assertEqual(api.call_args.args,(self.signal.FILE+'?ref='+self.head,))
+            out.assert_any_call('dry run',[])
+            self.assertTrue(any(c.args[0].startswith('Rehearsal passed') for c in out.call_args_list))
+
+    def test_schedule_dispatch_is_verifiable_and_main_change_stops_it(self):
+        import base64,json
+        previous=base64.b64encode(b'{"version":1,"mode":"work"}').decode()
+        original=dict(content=previous,sha='f'*40)
+        env=dict(GITHUB_SHA='b'*40,GITHUB_RUN_ID='42',GITHUB_EVENT_NAME='schedule',SIGNAL_ENABLED='true')
+        checks={'workflow_runs':[dict(conclusion='success')]}
+        for fresh in (True,False):
+            responses=[self.pr,original,checks,dict(sha=('b' if fresh else 'c')*40),
+                       self.pr,dict(commit=dict(sha=self.head))]
+            with patch.dict('os.environ',env),patch('ebs_signal.datetime',wraps=datetime) as clock, \
+                 patch('ebs_signal.api',side_effect=responses) as api, \
+                 patch('ebs_signal.concept',return_value='new'),patch('builtins.print') as out:
+                clock.now.return_value=self.now
+                if not fresh:
+                    with self.assertRaisesRegex(ValueError,'Refresh main'):
+                        self.signal.main()
+                    self.assertEqual(api.call_count,4)
+                    continue
+                self.signal.main()
+                self.assertEqual(api.call_count,6)
+                args=api.call_args.args
+                self.assertEqual(args[:3],(self.signal.FILE,'--method','PUT'))
+                self.assertIn('sha='+original['sha'],args)
+                data=json.loads(base64.b64decode(args[-1][8:]))
+                log='\n'.join(' '.join(map(str,c.args)) for c in out.call_args_list)
+                self.assertEqual(self.verify(data=data,log=log),['concept'])

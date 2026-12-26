@@ -146,6 +146,51 @@ def verify_delivery(pr,head,data,run,log,now,claimed=False):
     return kinds
 
 
+def transmit(data,blob,request,emit):
+    """Use the same serialization and receipt format for rehearsal and dispatch."""
+    if not re.fullmatch('[a-f0-9]{40}',blob):
+        raise ValueError('Missing expected signal blob')
+    wire=(json.dumps(data,sort_keys=True)+'\n').encode()
+    emit('Packet '+work.digest(data),flush=True)
+    result=request(FILE,'--method','PUT','-f','branch='+BRANCH,'-f','sha='+blob,
+                   '-f','message=EBS signal '+data['run'],'-f','content='+base64.b64encode(wire).decode())
+    head=result['commit']['sha']
+    if not re.fullmatch('[a-f0-9]{40}',head):
+        raise ValueError('Invalid returned commit')
+    emit('Sent '+head,flush=True)
+
+
+def rehearse(data,pr,now):
+    """Exercise a hypothetical delivery in memory. Never call GitHub or issue a claim."""
+    blob='1'*40
+    head='2'*40
+    received=[]
+    lines=[]
+
+    def capture(path,*args):
+        if (path!=FILE or args[:-1]!=('--method','PUT','-f','branch='+BRANCH,'-f',
+                'sha='+blob,'-f','message=EBS signal '+data['run'],'-f')
+                or not args[-1].startswith('content=')):
+            raise ValueError('Unexpected rehearsal request')
+        received.append(base64.b64decode(args[-1][8:],validate=True))
+        return {'commit':{'sha':head}}
+
+    stamp=now.isoformat().replace('+00:00','Z')
+    transmit(data,blob,capture,lambda line,flush: lines.append(stamp+' '+line))
+    wire,=received
+    decoded=json.loads(wire)
+    sample=dict(pr,head=dict(pr['head'],sha=head))
+    repo=dict(full_name=REPO)
+    run=dict(id=int(data['run']),event='schedule',path='.github/workflows/ebs-work-signal.yml',
+             repository=repo,head_repository=repo,head_branch='main',head_sha=data['source'],
+             run_started_at=stamp,updated_at=stamp,run_attempt=1,status='completed',conclusion='success')
+    args=sample,head,decoded,run,'\n'.join(lines),now
+    if (decoded!=data or verify_delivery(*args)!=data['kinds'] or verify_delivery(*args,claimed=True)
+            or verify_delivery(sample,'3'*40,*args[2:])):
+        raise ValueError('Delivery rehearsal failed')
+    print('Rehearsal passed (in memory only):',','.join(data['kinds']),len(wire),'bytes')
+
+
 def main():
     rev=os.environ['GITHUB_SHA']
     now=datetime.now(timezone.utc)
@@ -159,7 +204,7 @@ def main():
     if (pr['head']['ref']!=BRANCH or pr['head']['repo']['full_name']!=REPO or
             pr['state']!='open' or not pr['draft'] or pr['base']['ref']!='main'):
         raise ValueError('Signal draft unavailable')
-    original=api(FILE+'?ref='+BRANCH)
+    original=api(FILE+'?ref='+pr['head']['sha'])
     old=json.loads(base64.b64decode(original['content']))
     if old.get('version')!=1 or old.get('mode') not in ('probe','work'):
         raise ValueError('Unexpected signal format')
@@ -177,6 +222,12 @@ def main():
             failed.append(kind)
     send,recent=plan(old,candidates,local)
     print('live' if live else 'dry run',send)
+    if not live:
+        # Exercise pending kinds even if the current slot already sent them.
+        eligible=[kind for kind in sorted(candidates) if candidates[kind]]
+        if eligible:
+            sample=package(rev,os.environ['GITHUB_RUN_ID'],now,eligible,recent,packets)
+            rehearse(sample,pr,now)
     if live and send:
         checks=api('actions/workflows/ebs-work-signal.yml/runs?branch=main&event=push&per_page=1')['workflow_runs']
         if not checks or checks[0]['conclusion']!='success':
@@ -184,11 +235,7 @@ def main():
         if api('commits/main')['sha']!=rev or api('pulls/6')['head']['sha']!=pr['head']['sha']:
             raise ValueError('Refresh main and draft before sending')
         data=package(rev,os.environ['GITHUB_RUN_ID'],now,send,recent,packets)
-        print('Packet',work.digest(data),flush=True)
-        content=base64.b64encode((json.dumps(data,sort_keys=True)+'\n').encode()).decode()
-        result=api(FILE,'--method','PUT','-f','branch='+BRANCH,'-f','sha='+original['sha'],
-                   '-f','message=EBS signal '+data['run'],'-f','content='+content)
-        print('Sent',result['commit']['sha'])
+        transmit(data,original['sha'],api,print)
     if failed:
         raise ValueError('Blocked precheck for '+','.join(failed))
 
