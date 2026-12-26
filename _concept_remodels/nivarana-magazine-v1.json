@@ -3,7 +3,7 @@
   "id": "nivarana-magazine-v1",
   "page": "study/nivarana/index.html",
   "source_sha256": "a53958270151aaa74a05e79e5a14b805e4e6fdfbb153a825d7e026726bf5c862",
-  "publication": "draft",
+  "publication": "ready",
   "mode": "reorganize",
   "front": [
     {
@@ -123,5 +123,17 @@
     {
       "id": "related-concepts"
     }
-  ]
+  ],
+  "approval": {
+    "input_sha256": "bffefd413193a2516274723dc2453d5ee49439842aa67190699f41f2663788d7",
+    "reviewed": "2026-12-26",
+    "reference": "_maintainers/reviews/nivarana-magazine-v1.md",
+    "checks": [
+      "anchors",
+      "arrangement",
+      "citations",
+      "desktop-mobile",
+      "preservation"
+    ]
+  }
 }

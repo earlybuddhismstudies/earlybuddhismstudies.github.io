@@ -1,6 +1,6 @@
 # Nīvaraṇa magazine remodeling — arrangement and preservation review
 
-**Status: source arrangement inspected; browser review pending, 26 December 2026.** This draft records an editorial rearrangement of previously published material. It adds no new canonical verification or completeness assessment. The request remains a draft until the exact preview has been inspected on mobile and desktop.
+**Status: reviewed for arrangement and preservation, 26 December 2026.** The exact draft was inspected in source and browser screenshots before readiness. This review covers an editorial rearrangement of previously published material. It adds no new canonical verification or completeness assessment.
 
 ## Scope and pinned inputs
 
@@ -56,7 +56,7 @@ The complete selected passages were read in the proposed order. The short introd
 
 The complete lexical analysis, unique formulations, occurrence register, `niv-pairs` introduction and detailed pair records, `niv-findings` introduction and findings, and `research-coverage` statement remain in the reference remainder. The original eight primary research headings and their order are preserved. The five anchored reader references remain visible after the reference disclosure; all original fragment links remain available.
 
-## Checks completed before the browser review
+## Completed preservation checks
 
 The unchanged renderer accepted the exact draft through `request_inputs` and `render_request`.
 
@@ -69,7 +69,19 @@ The unchanged renderer accepted the exact draft through `request_inputs` and `re
 | Citation and asset destinations | All 1,227 original href/src entries retained with their multiplicity. This is citation preservation, not a new external-source audit. |
 | Research structure | All eight primary headings retained in their original relative order. |
 
-Pending before readiness: inspect the CI-rendered exact preview at 390, 1280 and 1920 CSS pixels; examine opening art, heading rhythm, tables and reference controls; confirm old anchors open the retained disclosure; record the actual workflow and artifact evidence. A successful mechanical render alone is not visual approval or research completion.
+## Completed browser review and audit evidence
+
+The [draft audit on d6c7861010897dfe687c697c678ab25b6b961d95](https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/51950422883) completed successfully. Its `concept-remodel` artifact contains the exact preview, preservation report, diff, browser report and nine screenshots. The downloaded ZIP matched the reported SHA-256 `49dbd029ddcf2d7944645d6201b89ce37fdf7cd2c8d2976c9a5ced744fb5c0d9`. The CI preview was byte-identical to the locally inspected render, with HTML SHA-256 `2579d77c1207d706644d71e2c135e1bee0b4fbd642f97add24a6f9a263f99b0d`.
+
+| Check | Work completed and observed result |
+| --- | --- |
+| Desktop and mobile appearance | Inspected all nine opening, first-reading-section and reference screenshots at 390 × 844, 1280 × 900 and 1920 × 900 CSS pixels. Heading wrapping, reading line lengths, chapter spacing and retained reference controls fit these widths. The existing warm line-drawn illustration remains integrated with the opening text. |
+| Geometry | At all three widths, the browser found one fitting title and no document horizontal overflow. Existing table markup is copied unchanged; the screenshots cover the opening, first reading section and reference destination, rather than every row of every table. |
+| Links and navigation | All 529 original IDs remain once. All 52 contents links in the browser report resolve. The old `niv-pairs` fragment opens the retained reference disclosure, which starts closed during ordinary reading. |
+| Shared design | The browser verified dotted prose-link decoration, one opening image within the article, no title or right-rail illustration duplicate, and opening-art placement in Focus mode at all three widths. Shared stylesheet and interaction rules are unchanged by this request. |
+| Guarded publication | All 56 engine and publisher tests passed. The audit changed no public page while the request was a draft. It also confirmed that the already-applied Pīti request preserves subsequent edits rather than replaying an older article. |
+
+This establishes arrangement and preservation review for the exact recorded inputs. It does not certify canonical completeness, refresh scholarly review dates or establish that a deployment has already succeeded. The ready request must still reproduce its plan on current main, pass the structural checks and separately verify the actual Pages and research-refresh runs. Artifacts expire; the recipe, source pin, review record and applied receipt remain in Git.
 
 ## Scope of the eventual published change
 
