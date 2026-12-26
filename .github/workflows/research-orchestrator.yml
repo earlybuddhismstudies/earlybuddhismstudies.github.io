@@ -1,0 +1,60 @@
+name: EBS research orchestrator
+
+on:
+  workflow_dispatch:
+    inputs:
+      study:
+        description: Optional exact study key, for example concept/viveka
+        required: false
+        type: string
+      category:
+        description: Optional exact task category, for example definitions
+        required: false
+        type: string
+  push:
+    paths:
+      - 'scripts/research_orchestrator.py'
+      - 'scripts/research-orchestrator.md'
+      - '.github/workflows/research-orchestrator.yml'
+      - 'scripts/research-work.json'
+      - '_research-memory/events.jsonl'
+      - '_page_requests/**'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ebs-research-orchestrator-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build bounded deterministic work manifest
+        env:
+          STUDY: ${{ inputs.study }}
+          CATEGORY: ${{ inputs.category }}
+        run: |
+          args=()
+          if [ -n "$STUDY" ]; then args+=(--study "$STUDY"); fi
+          if [ -n "$CATEGORY" ]; then args+=(--category "$CATEGORY"); fi
+          python3 scripts/research_orchestrator.py "${args[@]}" --out research-orchestrator
+      - name: Validate manifest shape
+        run: |
+          python3 - <<'PY'
+          import json
+          with open("research-orchestrator/manifest.json", encoding="utf-8") as f:
+              data = json.load(f)
+          assert data["schema_version"] == 1
+          assert "manifest" in data
+          assert data["manifest"]["decision"]
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ebs-research-orchestrator
+          path: research-orchestrator/
+          if-no-files-found: error
+          retention-days: 7
