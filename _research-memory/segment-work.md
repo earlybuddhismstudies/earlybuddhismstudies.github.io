@@ -57,3 +57,10 @@ only the exact original and its SHA-256 from the first matching address in
 this selection. Never transfer speaker, context, translation, evidence or
 review status. Each address retains its own link. Unresolved addresses
 stay separate. Omit --compact for the full standalone cards.
+
+The minimizer reader separates indexed and unindexed packet addresses before
+lookup. Once the reservation is verified, use --compact for indexed references.
+An index hit may lack the original. For unindexed addresses use the packet's
+source links and full witnesses directly. additional_addresses counts omitted
+addresses, which still require separate attention. A sample with no indexed
+references says nothing about open work or full discourse coverage.

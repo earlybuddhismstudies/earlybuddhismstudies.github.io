@@ -91,6 +91,14 @@ def validate_packet(q,row,p):
           'Mismatched task packet')
 
 
+def packet_lookup(packet, hashes):
+    """Coverage of the sample only. A card may still lack its source text."""
+    refs = dict.fromkeys(row['ref'] for row in packet['passages'])
+    return dict(indexed=[r for r in refs if r in hashes],
+                unindexed=[r for r in refs if r not in hashes],
+                additional_addresses=packet['additional_addresses'])
+
+
 def focus(p,status):
     if status['operation']!='claim':
         return status['instruction']
@@ -154,6 +162,9 @@ def build():
           'Mixed revisions')
     check(q['bilara']==forms['bilara']==defs['bilara'] and q['sc_data']==defs['sc_data'],'Mixed editions')
     cards = read(MEM/'cards.json')
+    segments = read(MEM/'segment-summary.json')
+    check(segments['revision']==rev and segments['bilara']==q['bilara'] and
+          len(segments['hashes'])==segments['addresses'], 'Inconsistent segment index')
     groups = read(FORM/'groups.json')
     old = read(CACHE) if CACHE.exists() else {}
     previous = old.get('fingerprints')
@@ -199,6 +210,7 @@ def build():
                     route=route(status,prior),question=focus(p,status),packet=row['packet'],
                     sources=links[:3],source_count=len(links),unit=pair,prior=prior[:3],
                     dependency_hash=row['dependency_hash'],id=row['id'],task_key=key)
+        info['lookup'] = packet_lookup(p,segments['hashes'])
         if status['recorded_status']:
             info['checkpoint'] = status
         if row['category']=='definitions':
@@ -221,6 +233,8 @@ def build():
                  reused_snapshots=len(q['reviewed']),pages_without_tasks=len(pages)-len(by_page),
                  tasks_with_prior=sum(bool(t['prior']) for t in tasks.values()))
     stats['shared_lookups']=stats['parallel_tasks']-len(units)
+    stats['unindexed_samples'] = sum(bool(t['lookup']['unindexed']) and not t['lookup']['indexed']
+                                      for t in tasks.values())
     gates = {p:gate(by_page[p],tasks,m,q['comparison']=='compared') for p,m in pages.items()}
     stats['gates'] = Counter(gates.values())
     stats['propagation_gates'] = Counter(v['gate'] for v in propagation_projection.values())
@@ -267,6 +281,9 @@ def build():
 
 Use python3 read.py concept/sanna register or python3 read.py study/jhana/index.html.
 Use an exact task key for its decision, source pointers and checkpoint. Append --all to list all selected keys.
+After a verified reservation use read_segments.py with --compact for indexed addresses only.
+Unindexed samples require direct source checks. Additional addresses are outside this sample.
+Indexed means a card exists. Always check missing text, full sources and contrary evidence.
 Use --changes to select only baseline, added or changed tasks. The default retains outstanding tasks.
 For routine scanning see gates.json. Automated-only means no queue row or open/recheck flag here.
 No-new-trigger means no new task signal. Neither gate cancels requested work or backlog review.
@@ -278,7 +295,6 @@ See changes.json for new or changed IDs, removed keys and earlier queue decision
 All paths to other artifacts refer to the same successful run. Check the original witnesses in context.
 """)
     from segment_memory import budget
-    segments = read(MEM/'segment-summary.json')
     report = budget(segments,old.get('segments'),tasks,stats,Path('research-budget'))
     print('Bounded first read',report['initial_read_limit_bytes'],'bytes')
     save(CACHE,dict(revision=rev,fingerprints=snapshot,segments=segments['hashes'],propagation={p:r['fingerprint'] for p,r in propagation['pages'].items()}))

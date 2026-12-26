@@ -106,3 +106,16 @@ class SignalInput(unittest.TestCase):
         with self.assertRaises(ValueError):
             checked_input(data,self.q['revision'])
 
+
+class PacketLookupTest(unittest.TestCase):
+    def test_partial_sample(self):
+        from ai_work_minimizer import packet_lookup
+        packet=dict(passages=[dict(ref=r) for r in ['an1:1','an2:2','an1:1']],additional_addresses=3)
+        self.assertEqual(packet_lookup(packet,{'an2:2':'hash'}),dict(
+            indexed=['an2:2'],unindexed=['an1:1'],additional_addresses=3))
+        self.assertEqual(packet_lookup(packet,{})['unindexed'],['an1:1','an2:2'])
+
+    def test_empty_sample_preserves_omissions(self):
+        from ai_work_minimizer import packet_lookup
+        self.assertEqual(packet_lookup(dict(passages=[],additional_addresses=4),{}),
+                         dict(indexed=[],unindexed=[],additional_addresses=4))

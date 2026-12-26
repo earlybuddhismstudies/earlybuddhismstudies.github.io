@@ -40,8 +40,17 @@ def main(args):
     t=tasks[keys[0]]
     print(len(keys),'matching queue entries. First by priority. Use --all for other IDs.')
     compact = {k:v for k,v in t.items() if k not in ('checkpoint','id','dependency_hash','study','page','task_key','prior')}
+    lookup = t.get('lookup')
+    if lookup and (lookup['indexed'] or lookup['unindexed']):
+        compact.pop('sources',None)  # Original URLs remain in the required packet.
+    if t.get('checkpoint',{}).get('instruction') == t.get('question'):
+        compact.pop('question',None)
     print(t['study'],t['page'],t['task_key'])
-    print(json.dumps(compact,ensure_ascii=False))
+    print(json.dumps(compact,ensure_ascii=False,separators=(',',':')))
+    if lookup and lookup['indexed']:
+        print('After reservation use read_segments.py --compact for indexed refs. Check gaps and full texts.')
+    elif lookup and lookup['unindexed']:
+        print('No segment cards for this sample. Check sources directly.')
     if 'checkpoint' in t:
         c=t['checkpoint']
         print(c['effective_status'],c['instruction'],c.get('blockers',[]))
