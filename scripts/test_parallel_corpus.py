@@ -25,6 +25,13 @@ class ParallelTest(unittest.TestCase):
         self.assertEqual(rows[0]["readings"][1]["witnesses"],["#b"])
         self.assertNotIn("text",json.dumps(rows))
 
+    def test_standoff_apparatus(self):
+        data=DA.replace(b'text <app>',b'<anchor xml:id="beg"/>text <anchor xml:id="end"/><app>').replace(b'</body></text>',b'</body><back><p><app from="#beg" to="#end"><lem wit="#a">x</lem><rdg wit="#b">y</rdg></app><app from="#missing" to="#end"/></p></back></text>')
+        rows=cbeta_variants(data,"sample")
+        self.assertEqual(rows[1]["status"],"stand-off-located")
+        self.assertEqual(rows[1]["paragraph"],"p1")
+        self.assertEqual(rows[2]["status"],"anchor-review")
+
     def test_variant_exact_and_missing(self):
         with tempfile.TemporaryDirectory() as folder:
             root=Path(folder)

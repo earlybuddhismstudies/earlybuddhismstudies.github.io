@@ -99,31 +99,59 @@ def cbeta_da(raw):
 
 
 def cbeta_variants(raw, filename):
-    """Retain apparatus locations and witness labels only, not readings."""
+    """Retain inline and stand-off apparatus locators, not readings."""
     tree = ET.fromstring(raw)
     body = tree.find(".//"+TEI+"body")
     if body is None:
         raise ValueError("Missing CBETA body: "+filename)
-    out = []
+    out, anchors = [], defaultdict(list)
+    def readings(node):
+        return [dict(kind=child.tag.split("}")[-1],
+                     witnesses=(child.get("wit") or "").split(),resp=child.get("resp"))
+                for child in node if child.tag in (TEI+"lem",TEI+"rdg")]
     def walk(node, paragraph=None, line=None):
-        # Positions are source-local; never map an apparatus to a different witness.
         if node.tag in (TEI+"p", TEI+"lg"):
             paragraph = node.get(ID) or paragraph
         if node.tag == TEI+"lb" and node.get("ed")=="T":
             line = node.get("n") or line
+        if node.get(ID):
+            anchors["#"+node.get(ID)].append(dict(paragraph=paragraph,line=line))
         if node.tag == TEI+"app":
-            roles=[]
-            for child in node:
-                if child.tag in (TEI+"lem", TEI+"rdg"):
-                    roles.append(dict(kind=child.tag.split("}")[-1],
-                        witnesses=(child.get("wit") or "").split(),resp=child.get("resp")))
             out.append(dict(id=node.get(ID), paragraph=paragraph, line=line,
-                ordinal=len(out)+1, readings=roles))
+                ordinal=len(out)+1, readings=readings(node),status="inline-location"))
         for child in node:
             line=walk(child,paragraph,line)
         return line
     walk(body)
+    back=tree.find(".//"+TEI+"back")
+    if back is not None:
+        for node in back.iter(TEI+"app"):
+            first,last=node.get("from"),node.get("to")
+            starts,ends=anchors.get(first,[]),anchors.get(last,[])
+            located=len(starts)==1 and len(ends)==1
+            out.append(dict(id=node.get(ID),ordinal=len(out)+1,from_anchor=first,to_anchor=last,
+                paragraph=starts[0]["paragraph"] if len(starts)==1 else None,
+                line=starts[0]["line"] if len(starts)==1 else None,
+                end_paragraph=ends[0]["paragraph"] if len(ends)==1 else None,
+                end_line=ends[0]["line"] if len(ends)==1 else None,
+                status="stand-off-located" if located else "anchor-review",readings=readings(node)))
     return out
+
+
+def cbeta_apparatus_counts(catalog, xml):
+    """Map source paragraph IDs to apparatus counts, never across editions."""
+    result={}
+    for collection, data in xml.items():
+        by_p=Counter(row["paragraph"] for row in data["locations"]
+                     if row.get("paragraph") and row["status"]!="anchor-review")
+        for uid, rows in catalog["documents"].items():
+            for row in rows:
+                if row["source"]!="cbeta" or row["collection"]!=collection:
+                    continue
+                count=sum(by_p[p] for p in row["paragraph_ids"])
+                if count:
+                    result.setdefault(uid,[]).append(dict(source_id=row["source_id"],collection=collection,count=count))
+    return result
 
 
 def build_catalog(sources, roots, relationships):
@@ -239,6 +267,7 @@ def retro(findings, graph, relationships, catalog, variant_index, revision_id):
     index=relationships["index"]
     docs=catalog["documents"]
     variants=variant_index["entries"]
+    cbeta_counts=variant_index.get("cbeta_by_uid",{})
     groups={}
     units={}
     def add(ref):
@@ -247,11 +276,12 @@ def retro(findings, graph, relationships, catalog, variant_index, revision_id):
         if key not in units:
             relations=direct(index,uid)
             variant_rows=variants.get(ref,[])
-            if not relations and not variant_rows and uid not in catalog["unresolved"]:
+            if not relations and not variant_rows and uid not in catalog["unresolved"] and uid not in cbeta_counts:
                 return None
             linked={r["other"] for r in relations}
             units[key]=dict(ref=ref,uid=uid,relations=relations,
                 exact_variants=variant_rows,
+                related_cbeta_apparatus={u:cbeta_counts[u] for u in sorted(linked|{uid}) if u in cbeta_counts},
                 document_candidates=sorted(u for u in linked if u in docs),
                 unresolved={u:catalog["unresolved"][u] for u in sorted(linked) if u in catalog["unresolved"]})
         return key
@@ -274,7 +304,8 @@ def retro(findings, graph, relationships, catalog, variant_index, revision_id):
         groups[fid]=dict(finding=fid,type=f["type"],pages=f["pages"],fingerprint=f["fingerprint"],
             references=selected,related_pages=sorted(affected),status="review-lead",
             exact_variant_refs=sum(bool(units[r["ref"]]["exact_variants"]) for r in selected),
-            unresolved_refs=sum(bool(units[r["ref"]]["unresolved"]) for r in selected))
+            unresolved_refs=sum(bool(units[r["ref"]]["unresolved"]) for r in selected),
+            related_cbeta_apparatus_refs=sum(bool(units[r["ref"]]["related_cbeta_apparatus"]) for r in selected))
     page_leads={}
     for path,page in sorted(graph.get("pages",{}).items()):
         if page.get("hub"):
@@ -288,7 +319,8 @@ def retro(findings, graph, relationships, catalog, variant_index, revision_id):
         active_findings=sum(not f.get("retired") for f in findings.values()),source_units=len(units),
         pages=len(page_leads),sections=Counter(p["section"] for p in page_leads.values()),
         findings_with_exact_variant=sum(bool(v["exact_variant_refs"]) for v in groups.values()),
-        findings_with_unresolved=sum(bool(v["unresolved_refs"]) for v in groups.values())),
+        findings_with_unresolved=sum(bool(v["unresolved_refs"]) for v in groups.values()),
+        findings_with_related_cbeta_apparatus=sum(bool(v["related_cbeta_apparatus_refs"]) for v in groups.values())),
         scope="Historical review leads, not reviewed findings. Reuse existing propagation queue and ledger; preserve support, counterevidence, context and limits.")
 
 
@@ -306,13 +338,15 @@ def build(args):
     vi["source_commit"]=sources["bilara"]["commit"]
     vi["cbeta_commit"]=sources["cbeta"]["commit"]
     vi["cbeta_apparatus"]=xml
+    vi["cbeta_by_uid"]=cbeta_apparatus_counts(catalog,xml)
     args.output.mkdir(parents=True,exist_ok=True)
     write(args.output/"catalog.json",catalog)
     write(args.output/"variants.json",vi)
     stats=dict(relationships=catalog["relationship_edge_count"],documents=len(catalog["documents"]),
         endpoint_statuses=catalog["endpoint_statuses"],document_counts=catalog["document_counts"],
         cbeta=catalog["cbeta"],variant_stats=vi["stats"],variant_refs=len(vi["entries"]),
-        cbeta_apparatus={k:len(v["locations"]) for k,v in xml.items()})
+        cbeta_apparatus={k:dict(total=len(v["locations"]),statuses=Counter(r["status"] for r in v["locations"])) for k,v in xml.items()},
+        cbeta_uids_with_apparatus=len(vi["cbeta_by_uid"]))
     write(args.output/"stats.json",stats)
     print(json.dumps(stats,ensure_ascii=False))
 
@@ -339,7 +373,7 @@ def lookup(args):
     data=dict(ref=args.ref,relations=edges,
         witnesses={r:[located(row) for row in c["documents"].get(r,[])] for r in refs},
         unresolved={r:c["unresolved"][r] for r in refs if r in c["unresolved"]},
-        variants=variant_rows,source_revisions={k:s["commit"] for k,s in c["sources"].items()},
+        variants=variant_rows,related_cbeta_apparatus={r:v.get("cbeta_by_uid",{}).get(r,[]) for r in refs},source_revisions={k:s["commit"] for k,s in c["sources"].items()},
         warning="Candidate relations and exact source locations are not passage alignment or evidence of authenticity.")
     print(json.dumps(data,ensure_ascii=False,indent=2))
 

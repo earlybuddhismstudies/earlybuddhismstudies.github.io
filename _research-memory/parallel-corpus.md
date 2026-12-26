@@ -17,7 +17,7 @@ The result gives direct links, version-pinned source locations, exact-reference 
 
 ## Variants
 
-Bilara Pāli sutta/Vinaya and Chinese sutta variant files are indexed by exact source segment and nonempty apparatus checksum. Empty entries are counted separately, not proof of no variant. CBETA TEI app elements are indexed by collection, paragraph, line, source ordinal and recorded witness labels. No reading is selected, merged or reclassified. Actual variant wording is retrieved from the pinned source file when needed.
+Bilara Pāli sutta/Vinaya and Chinese sutta variant files are indexed by exact source segment and nonempty apparatus checksum. Empty entries are counted separately, not proof of no variant. CBETA inline and stand-off TEI app elements are indexed by collection, paragraph, line, source ordinal and recorded witness labels. Stand-off apparatus follows the actual from/to anchors in the body; ambiguous and missing anchors remain flagged. Counts per Chinese source division are related apparatus leads, not exact cross-language variant alignment. No reading is selected, merged or reclassified. Actual variant wording is retrieved from the pinned source file when needed.
 
     python3 scripts/primary_text_corpus.py stage /tmp/primary-sources --local
     git -C /tmp/primary-sources/bilara sparse-checkout add variant/pli/ms/sutta variant/pli/ms/vinaya variant/lzh/sct/sutta
