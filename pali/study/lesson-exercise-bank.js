@@ -4,6 +4,7 @@
 // Short English glosses and model renderings are EBS study aids, not verbatim
 // published translations. Only longer translation comparisons are self-reviewed.
 import {cumulativeExercises} from './lesson-exercise-cumulative.js?v=1';
+import {intermediateExercises} from './intermediate-course-data.js?v=1';
 import {productionExercises} from './lesson-exercise-production.js?v=1';
 const fill=(id,ref,quote,answer,prompt,note)=>({id,kind:'type',label:'Complete the Pāli',ref,quote,stimulus:quote.replace(answer,'[…]'),prompt,language:'pi',answers:[answer],note});
 const reverse=(id,ref,quote,answer,prompt,note)=>({id,kind:'type',label:'English → Pāli',ref,quote,prompt,language:'pi',answers:[answer],note});
@@ -178,7 +179,7 @@ for(const [id,items] of Object.entries(productionExercises)){
  if(!exerciseBank[id])throw new Error('Missing production exercise chapter '+id);
  exerciseBank[id].push(...items);
 }
-export const exercisesFor=lesson=>exerciseBank[lesson?.id]||[];
+export const exercisesFor=lesson=>exerciseBank[lesson?.id]||intermediateExercises[lesson?.id]||[];
 export function exerciseSourceUrl(ref){
  const [id,part]=ref.split(':');return 'https://suttacentral.net/'+id+'/pli/ms#'+part.split('–')[0];
 }

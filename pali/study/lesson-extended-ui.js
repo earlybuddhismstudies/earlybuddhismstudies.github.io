@@ -1,5 +1,5 @@
-import {normalizeExerciseResponse,readyToSubmit,exerciseOrder,normalizeTyped,selfReviewedExercise,slottedExercise} from './lesson-extended.js?v=3';
-import {exerciseSourceUrl} from './lesson-exercise-bank.js?v=3';
+import {normalizeExerciseResponse,readyToSubmit,exerciseOrder,normalizeTyped,selfReviewedExercise,slottedExercise} from './lesson-extended.js?v=intermediate-1';
+import {exerciseSourceUrl} from './lesson-exercise-bank.js?v=intermediate-1';
 const el=(tag,text='',cls='')=>{const n=document.createElement(tag);n.className=cls;n.textContent=text;return n};
 const button=(text,action,cls='')=>{const b=el('button',text,cls);b.type='button';b.onclick=action;return b};
 const sourceLabel=ref=>ref.replace('mn','MN ').replace('an','AN ').replace(':',' · ');
@@ -23,7 +23,7 @@ function solutionBlock(e){
  const answer=el('p',solution(e),'ps-extended-answer'+(e.kind==='compose'?' pi':''));if(e.kind==='compose')answer.lang='pi';
  block.append(el('h3',e.kind==='compare'?'Study translation':e.kind==='compose'?'An attested Pāli model':e.kind==='build'?'Expected forms for this pattern':'Expected answer'),answer);
  if(selfReviewedExercise(e)){
-  block.append(el('p',e.kind==='compare'?'EBS study rendering; other translations may express the same meaning.':'The cited passage is one model, not the only possible grammatical Pāli expression.','ps-lesson-meta'));
+  block.append(el('p',e.kind==='compare'?(e.modelCredit||'EBS study rendering')+'; other translations may express the same meaning.':'The cited passage is one model, not the only possible grammatical Pāli expression.','ps-lesson-meta'));
   const list=el('ul');for(const check of e.checks)list.append(el('li',check));block.append(list);
  }else if(e.kind==='type'&&e.language==='en'){
   block.append(el('p','This short-answer exercise checks the listed glosses only; another wording may also be valid.','ps-lesson-meta'));

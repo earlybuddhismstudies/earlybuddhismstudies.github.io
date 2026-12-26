@@ -1,13 +1,14 @@
 import {createAnswerExercise} from './course-exercise.js?v=lesson-1';
-import {lessonQuestion,selectLessonAnswer,revealLessonHelp,submitLessonAnswer,continueLessonSession,lessonSessionSummary} from './lesson-session.js?v=coursebook-4';
-import {courseStages,stageForLesson} from './course-outline.js?v=language-only-1';
+import {lessonQuestion,selectLessonAnswer,revealLessonHelp,submitLessonAnswer,continueLessonSession,lessonSessionSummary} from './lesson-session.js?v=intermediate-1';
+import {courseStages,stageForLesson} from './course-outline.js?v=intermediate-1';
 import {createStepDepth} from './lesson-material.js?v=coursebook-1';
 
 import {foundationChapters} from './lesson-chapter-foundations.js?v=1';
 import {advancedChapters} from './lesson-chapter-advanced.js?v=1';
-import {exercisesFor,exerciseSourceUrl} from './lesson-exercise-bank.js?v=3';
-import {extendedProgress,nextExtended,selectExtended,assistExtended,submitExtended,advanceExtended,reviseExtended,pauseExtended} from './lesson-extended.js?v=3';
-import {createExtendedExercise} from './lesson-extended-ui.js?v=3';
+import {exercisesFor,exerciseSourceUrl} from './lesson-exercise-bank.js?v=intermediate-1';
+import {extendedProgress,nextExtended,selectExtended,assistExtended,submitExtended,advanceExtended,reviseExtended,pauseExtended} from './lesson-extended.js?v=intermediate-1';
+import {createExtendedExercise} from './lesson-extended-ui.js?v=intermediate-1';
+import {intermediateChapters} from './intermediate-course-data.js?v=1';
 import {chapterText} from './lesson-chapter-text.js?v=1';
 import {chapterPracticeProgress,nextChapterReview,selectChapterReview,assistChapterReview,submitChapterReview} from './lesson-mastery.js?v=1';
 
@@ -57,7 +58,7 @@ function previousSessions(lesson,history){
  return record;
 }
 function chapterSupplement(lesson){
- const data=foundationChapters[lesson.id]||advancedChapters[lesson.id];if(!data)return null;
+ const data=foundationChapters[lesson.id]||advancedChapters[lesson.id]||intermediateChapters[lesson.id];if(!data)return null;
  const section=el('section','','ps-chapter-section ps-foundation-study');
  section.append(el('h3',data.title));
  for(const paragraph of data.paragraphs)section.append(el('p',paragraph));
@@ -66,7 +67,7 @@ function chapterSupplement(lesson){
  const head=el('thead'),headRow=el('tr');for(const title of [a,b,c,'Source']){const th=el('th',title);th.scope='col';headRow.append(th)}head.append(headRow);table.append(head);
  const body=el('tbody');for(const [form,features,gloss,ref] of rows){
   const row=el('tr'),word=el('th',form,'pi');word.scope='row';word.lang='pi';
-  row.append(word,el('td',features),el('td',gloss));const cell=el('td'),source=link(ref.replace('mn','MN ').replace('an','AN ').replace(':',' · '),exerciseSourceUrl(ref));cell.append(source);row.append(cell);body.append(row);
+  row.append(word,el('td',features),el('td',gloss));const cell=el('td'),source=link(ref.replace('mn','MN ').replace('an','AN ').replace('sn','SN ').replace(':',' · '),exerciseSourceUrl(ref));cell.append(source);row.append(cell);body.append(row);
  }table.append(body);const tableWrap=el('div','','ps-foundation-table-wrap');tableWrap.tabIndex=0;tableWrap.setAttribute('role','region');tableWrap.setAttribute('aria-label','Attested forms and their sources');tableWrap.append(table);section.append(tableWrap);
  if(data.links){const list=el('ul');for(const item of data.links){const li=el('li');li.append(link(item.label,item.url));list.append(li)}section.append(list)}
  const takeaway=el('aside','','ps-foundation-takeaway');takeaway.append(el('h4','Reading method'),el('p',data.takeaway));section.append(takeaway);return section;
@@ -75,7 +76,7 @@ function chapter(lesson,focus=false,wordBank){
  const article=el('article','','ps-lesson-chapter');
  const heading=el('h2','Study the lesson');if(focus){heading.id='lesson-heading';heading.tabIndex=-1}
  article.append(heading);
- for(const text of chapterText[lesson.id]||[])article.append(el('p',text));
+ for(const text of chapterText[lesson.id]||lesson.introduction||[])article.append(el('p',text));
  if(lesson.pali){
   const example=el('section','','ps-chapter-reading');
   example.append(el('h3','Read the source passage'),passage(lesson));
@@ -108,7 +109,7 @@ function chapter(lesson,focus=false,wordBank){
    independent:'Make a structural draft of the intended meaning. Write the Pāli clause by clause, check agreement and verb forms, and only then compare the complete expression with the cited passage.'
   };
   const practice=el('section','','ps-chapter-section ps-production-method');
-  practice.append(el('h3','Writing Pāli yourself'),el('p',methods[stageForLesson(lesson.id)?.id]||methods.sentences),
+  practice.append(el('h3','Writing Pāli yourself'),el('p',methods[stageForLesson(lesson.id)?.id]||(lesson.id.startsWith('intermediate-')?methods.independent:methods.sentences)),
    el('p','In guided production, you supply the forms for a specified grammatical pattern without seeing the source sentence. In independent composition, you write a whole expression and compare it with an attested model; revise it if needed. The model is not a claim that only that word order is grammatical.'));
   article.append(practice);
  }
@@ -147,12 +148,20 @@ function otherPractice(){
  return section;
 }
 
-export function createCourseOverview({progress,lesson,onChoose,onContinue,onSkip,onRestore,reviewPanel}){
+export function createCourseOverview({progress,lesson,onChoose,onContinue,onSkip,onRestore,reviewPanel,track,tracks=[],onTrack}){
  const section=el('section','','ps-course ps-lesson-home ps-lesson-course');
  const completed=progress.filter(row=>row.completed).length,skipped=progress.filter(row=>row.skipped).length,row=progress.find(row=>row.lesson.id===lesson?.id);
  const continuing=row?.session&&(row.session.phase!=='complete'||hasActive(row.session)),allComplete=completed===progress.length;
  const varied=progress.map(row=>extendedProgress(row.lesson,row.session));const totalVaried=varied.reduce((n,p)=>n+p.assessed,0),passedVaried=varied.reduce((n,p)=>n+p.correct,0),totalTranslations=varied.reduce((n,p)=>n+p.comparisons,0),reviewedTranslations=varied.reduce((n,p)=>n+p.reviewed,0);
  section.append(el('p','From words and forms to closer reading','ps-course-label'),el('h2','Learn Pāli step by step'),el('p','Read a complete lesson on sounds, vocabulary or grammar, then practise interactively using early Buddhist texts. Then apply the material in writing, text reconstruction, grammar matching, guided sentence production and independent composition. At the ends of major sections, use several skills together in longer authentic passages. Repeat exercises that need more work or move on when you choose.','ps-lesson-goal'));
+ if(track&&tracks.length){
+  const level=el('section','','ps-course-levels');level.setAttribute('aria-label','Choose course level');
+  for(const entry of tracks){
+   const b=button(entry.track.title+' · '+entry.completed+'/'+entry.track.lessonIds.length,()=>onTrack(entry.track.id),entry.track.id===track.id);
+   b.setAttribute('aria-pressed',String(entry.track.id===track.id));level.append(b);
+  }
+  section.append(level,el('p',track.id==='intermediate'?'Build on the foundation course with longer passages, complex grammar and independent reading. No prerequisite lock: choose any unit.':'Begin here if you are new to Pāli, or switch to the intermediate course whenever you feel ready.','ps-lesson-meta'));
+ }
  const summary=el('div','','ps-lesson-progress');
  const bar=el('progress');bar.max=progress.length;bar.value=completed;bar.setAttribute('aria-label',completed+' of '+progress.length+' first practice rounds completed');
  summary.append(el('p',completed+' of '+progress.length+' first practice rounds completed'+(skipped?' · '+skipped+' skipped':''),'ps-lesson-saved'),bar);section.append(summary);
@@ -169,7 +178,7 @@ export function createCourseOverview({progress,lesson,onChoose,onContinue,onSkip
   next.append(actions);
  }else next.append(el('h3','Choose a unit to return to'),el('p','All units are currently skipped. Open any unit below or use Include again to put it back in your course.'));
  section.append(next,el('h3','Your course path'),el('p','Start at the beginning or choose a stage. Skipped units stay available and do not count as completed.','ps-lesson-meta'));
- for(const [stageIndex,stage] of courseStages.entries()){
+ for(const [stageIndex,stage] of (track?.stages||courseStages).entries()){
   const rows=stage.lessonIds.map(id=>progress.find(item=>item.lesson.id===id)).filter(Boolean);
   const group=el('details','','ps-course-stage');group.open=stage.lessonIds.includes(lesson?.id)||(stageIndex===0&&(!lesson||rows.some(item=>!item.completed&&!item.skipped)));
   const title=el('summary');title.append(el('span',String(stageIndex+1)+'. '+stage.title,'ps-course-stage-title'),el('span',rows.filter(item=>item.completed).length+'/'+rows.length+' practised'+(rows.some(item=>item.skipped)?' · '+rows.filter(item=>item.skipped).length+' skipped':''),'ps-course-stage-progress'));

@@ -1,4 +1,4 @@
-import {exercisesFor} from './lesson-exercise-bank.js?v=3';
+import {exercisesFor} from './lesson-exercise-bank.js?v=intermediate-1';
 // Additional exercises use their own record. They never alter old chapter answers,
 // historic completion, or the independent vocabulary/grammar skill record.
 export const EXTENDED_VERSION=1;

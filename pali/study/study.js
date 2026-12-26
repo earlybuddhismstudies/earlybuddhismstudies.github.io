@@ -10,11 +10,16 @@ import {data,openStudy,lookup,verses,norm,words} from '/assets/pali-db.js';
 import {createAnswerExercise} from './course-exercise.js?v=lesson-1';
 import {nextCourseItem,postponeCourseItems,resumeCourseItems,deferredCourseItems} from './course-queue.js?v=controls-1';
 import {guidedLessons} from './guided-lessons.js?v=language-only-1';
-import {normalizeLessonSession,startLessonSession,lessonQuestion} from './lesson-session.js?v=coursebook-4';
-import {lessonCourseProgress,recommendedLesson,followingLesson,skipLesson,restoreLesson} from './lesson-course.js?v=coursebook-4';
-import {createCourseOverview,createLessonOverview,createGuidedLesson,lessonSources} from './guided-lesson-ui.js?v=coursebook-5';
+import {intermediateLessons} from './intermediate-course-data.js?v=1';
+import {activeTrack,trackLessons,initializeCourseTrack,selectCourseTrack} from './course-track.js?v=1';
+import {buildIntermediateBanks} from './intermediate-word-banks.js?v=1';
+import {courseTracks} from './course-outline.js?v=intermediate-1';
+const allGuidedLessons=[...guidedLessons,...intermediateLessons];
+import {normalizeLessonSession,startLessonSession,lessonQuestion} from './lesson-session.js?v=intermediate-1';
+import {lessonCourseProgress,recommendedLesson,followingLesson,skipLesson,restoreLesson} from './lesson-course.js?v=intermediate-1';
+import {createCourseOverview,createLessonOverview,createGuidedLesson,lessonSources} from './guided-lesson-ui.js?v=intermediate-1';
 import {buildGuidedBanks,introducedSkills,guidedReviewSummary,uniqueSkills,skillAssessmentEvents} from './lesson-skill-map.js?v=1';
-import {createGuidedReviewPanel,createLessonWordBank} from './lesson-skill-ui.js?v=1';
+import {createGuidedReviewPanel,createLessonWordBank} from './lesson-skill-ui.js?v=intermediate-1';
 import {createTypedInflectionExercise} from './typed-inflection-ui.js?v=1';
 const $=id=>document.getElementById(id),app=$('app'),source=$('source');
 const params=new URLSearchParams(location.search);
@@ -425,9 +430,10 @@ function practice(){
  wrong=shuffle([...new Set(wrong)]).slice(0,3);
  section.append(createAnswerExercise({choices:shuffle([...wrong,x.answer]),answer:x.answer,explanation:info,answerLanguage:x.kind==='form'?'pi':undefined,...callbacks}),footer);
 }
-function courseRecommendation(){return recommendedLesson(guidedLessons,state.lessonSessions,state.lessonHistory,state.lessonId,state.lessonSkipped)}
-function courseProgress(){return lessonCourseProgress(guidedLessons,state.lessonSessions,state.lessonHistory,state.lessonSkipped)}
-function currentLesson(){return guidedLessons.find(item=>item.id===state.lessonId)||courseRecommendation()||guidedLessons[0]}
+function selectedCourseLessons(){return trackLessons(allGuidedLessons,activeTrack(state))}
+function courseRecommendation(){return recommendedLesson(selectedCourseLessons(),state.lessonSessions,state.lessonHistory,state.lessonId,state.lessonSkipped)}
+function courseProgress(){return lessonCourseProgress(selectedCourseLessons(),state.lessonSessions,state.lessonHistory,state.lessonSkipped)}
+function currentLesson(){return selectedCourseLessons().find(item=>item.id===state.lessonId)||courseRecommendation()||selectedCourseLessons()[0]}
 function currentLessonSession(lesson=currentLesson()){return lesson?normalizeLessonSession(lesson,state.lessonSessions?.[lesson.id]):null}
 function saveLessonSession(session,id=currentLesson().id){
  state.lessonSkipped=restoreLesson(state.lessonSkipped,id);
@@ -438,7 +444,7 @@ function renderLesson(){
  render();const target=$('lesson-heading')||$('course-question')||headline;target.tabIndex=-1;target.focus({preventScroll:true});target.scrollIntoView?.({block:'start'});
 }
 function beginLesson(id=currentLesson().id,startPractice=false){
- const lesson=guidedLessons.find(item=>item.id===id);if(!lesson)return;
+ const lesson=selectedCourseLessons().find(item=>item.id===id);if(!lesson)return;
  state.lessonSkipped=restoreLesson(state.lessonSkipped,id);
  const previous=currentLessonSession(lesson);
  if(previous){state.lessonHistory??={};state.lessonHistory[lesson.id]??=[];state.lessonHistory[lesson.id].push(previous)}
@@ -450,7 +456,7 @@ function beginLesson(id=currentLesson().id,startPractice=false){
 // unavailable; save() leaves its visible warning in place. Save and leave,
 // which explicitly promises persistence, only exits after a successful save.
 function openLesson(id,start=false){
- const lesson=guidedLessons.find(item=>item.id===id);if(!lesson)return;
+ const lesson=selectedCourseLessons().find(item=>item.id===id);if(!lesson)return;
  state.lessonSkipped=restoreLesson(state.lessonSkipped,id);
  if(start&&!currentLessonSession(lesson)){beginLesson(id);return}
  state.lessonId=id;save();
@@ -462,9 +468,9 @@ function restoreCourseUnit(id,open=false){
 }
 function skipCourseUnit(id){
  const row=courseProgress().find(item=>item.lesson.id===id);if(!row||row.completed)return;
- state.lessonSkipped=skipLesson(guidedLessons,state.lessonSkipped,id);lessonNotice={id,title:row.lesson.shortTitle};save();
+ state.lessonSkipped=skipLesson(selectedCourseLessons(),state.lessonSkipped,id);lessonNotice={id,title:row.lesson.shortTitle};save();
  if(tab==='lesson'){
-  const next=followingLesson(guidedLessons,id,state.lessonSkipped);
+  const next=followingLesson(selectedCourseLessons(),id,state.lessonSkipped);
   if(next){state.lessonId=next.id;save();renderLesson()}else location.hash='course';
  }else render();
 }
@@ -483,12 +489,13 @@ function launchGuidedSkills(items,origin,preferred){
 function wordBankFor(lesson){
  return createLessonWordBank({bank:guidedBanks.get(lesson.id),status:skill,statusLabel:skillLabel,grammarLabel,deferred:state.courseDeferred,isManual:item=>isManuallyMastered(ledger.get(item.id)),onUnmark:item=>{removeMasteryMarks([item]);renderLesson()},onPractice:(items,preferred)=>launchGuidedSkills(items,'lesson',preferred)});
 }
-function courseReviewItems(progress=courseProgress()){return introducedSkills(progress,guidedBanks,item=>ledger.has(item.id)||Object.hasOwn(state.courseDeferred,item.id))}
+function courseReviewItems(progress=lessonCourseProgress(allGuidedLessons,state.lessonSessions,state.lessonHistory,state.lessonSkipped)){return introducedSkills(progress,guidedBanks,item=>ledger.has(item.id)||Object.hasOwn(state.courseDeferred,item.id))}
 function course(){
  const lesson=courseRecommendation(),progress=courseProgress();
- const reviewPanel=createGuidedReviewPanel({items:courseReviewItems(progress),status:skill,deferred:state.courseDeferred,onPractice:items=>launchGuidedSkills(items,'course')});
+ const reviewPanel=createGuidedReviewPanel({items:courseReviewItems(),status:skill,deferred:state.courseDeferred,onPractice:items=>launchGuidedSkills(items,'course')});
  showLessonNotice();
- add(createCourseOverview({progress,lesson,reviewPanel,onChoose:id=>{lessonNotice=null;openLesson(id)},onContinue:()=>{if(lesson)openLesson(lesson.id,true)},onSkip:skipCourseUnit,onRestore:restoreCourseUnit}));
+ const tracks=courseTracks.map(track=>({track,completed:lessonCourseProgress(trackLessons(allGuidedLessons,track),state.lessonSessions,state.lessonHistory,state.lessonSkipped).filter(row=>row.completed).length}));
+ add(createCourseOverview({progress,lesson,reviewPanel,track:activeTrack(state),tracks,onTrack:id=>{lessonNotice=null;selectCourseTrack(state,id);save();render()},onChoose:id=>{lessonNotice=null;openLesson(id)},onContinue:()=>{if(lesson)openLesson(lesson.id,true)},onSkip:skipCourseUnit,onRestore:restoreCourseUnit}));
 }
 function lesson(){
  const current=currentLesson(),session=currentLessonSession();
@@ -498,7 +505,7 @@ function lesson(){
  if(!session){
   add(createLessonOverview({lesson:current,session,history,wordBank:wordBankFor(current),onStart:()=>beginLesson(current.id,true),onResume:()=>openLesson(current.id),onSkip:canSkip?()=>skipCourseUnit(current.id):null}));return
  }
- const next=followingLesson(guidedLessons,current.id,state.lessonSkipped);
+ const next=followingLesson(selectedCourseLessons(),current.id,state.lessonSkipped);
  add(createGuidedLesson({lesson:current,session,history,courseProgress:courseProgress(),nextLesson:next,wordBank:session.phase==='teach'||session.phase==='complete'&&!session.review?.active&&!session.extended?.active?wordBankFor(current):null,
   onSession:nextSession=>saveLessonSession(nextSession,current.id),onRender:renderLesson,
   onPause:()=>{if(save())location.hash='course'},onRestart:()=>beginLesson(current.id),onNext:()=>{if(next)openLesson(next.id,true)},onSkip:canSkip?()=>skipCourseUnit(current.id):null}));
@@ -1168,7 +1175,7 @@ async function start(id){
  app.inert=source.inert=rail.inert=true;
  try{
  readingReturn=captureReading=courseNotice=lessonNotice=guidedPracticeReturn=null;
- uid=id;ledger=historyFor(uid);focusItem=scope=null;state={items:{},done:{},...read('ebs-pali-study-v1-'+uid)};
+ uid=id;ledger=historyFor(uid);focusItem=scope=null;state={items:{},done:{},...read('ebs-pali-study-v1-'+uid)};initializeCourseTrack(state);
  if(!state.courseDeferred||typeof state.courseDeferred!=='object'||Array.isArray(state.courseDeferred))state.courseDeferred={};
  for(const field of ['lessonSessions','lessonHistory','lessonSkipped'])if(!state[field]||typeof state[field]!=='object'||Array.isArray(state[field]))state[field]={};
  for(const id of Object.keys(state.lessonHistory))if(!Array.isArray(state.lessonHistory[id]))state.lessonHistory[id]=[];
@@ -1224,7 +1231,7 @@ async function start(id){
 }
 try{
  db=await openStudy();await loadVerses();plan=await curriculum(db,lines);
- const reviewed=guidedLines();guidedBanks=buildGuidedBanks(db,plan,reviewed);
+ const reviewed=guidedLines();guidedBanks=new Map([...buildGuidedBanks(db,plan,reviewed),...buildIntermediateBanks(db,plan)]);
  examples=concordance([...reviewed,...lines],plan.componentsOf);
  window.addEventListener('ebs-study-storage-error',()=>$('error').textContent='Learning record could not be saved in this browser.');
  window.addEventListener('storage',e=>{if(e.key?.startsWith('ebs-skills-v1/'))ledger=historyFor(uid)});

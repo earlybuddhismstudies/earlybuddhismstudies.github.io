@@ -12,4 +12,17 @@ export const courseStages=[
 ];
 
 export const courseLessonIds=courseStages.flatMap(stage=>stage.lessonIds);
-export const stageForLesson=id=>courseStages.find(stage=>stage.lessonIds.includes(id))||null;
+export const stageForLesson=id=>[...courseStages,...intermediateStages].find(stage=>stage.lessonIds.includes(id))||null;
+
+// The original foundation ordering and IDs remain stable for saved profiles.
+export const intermediateStages=[
+ {id:'intermediate-forms',title:'Complex verbal and nominal constructions',description:'Read obligation, hypothetical actions, agreement and commands in three new discourses.',lessonIds:['intermediate-reflection','intermediate-thoughts','intermediate-irrealis']},
+ {id:'intermediate-clauses',title:'Connected clauses and conditions',description:'Track linked objects, reported training and dependent circumstances.',lessonIds:['intermediate-clause-chain','intermediate-training','intermediate-conditions']},
+ {id:'intermediate-reading',title:'From dialogue to independent reading',description:'Read extended advice and apply several constructions to parallel sentences.',lessonIds:['intermediate-discourse','intermediate-independent-reading']}
+];
+export const intermediateLessonIds=intermediateStages.flatMap(stage=>stage.lessonIds);
+export const courseTracks=[
+ {id:'foundation',title:'Foundation course',stages:courseStages,lessonIds:courseLessonIds},
+ {id:'intermediate',title:'Intermediate course',stages:intermediateStages,lessonIds:intermediateLessonIds}
+];
+export const trackForLesson=id=>courseTracks.find(track=>track.lessonIds.includes(id))||null;
