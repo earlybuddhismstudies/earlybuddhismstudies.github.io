@@ -1,6 +1,10 @@
 # Concept Studies — encyclopedic reader template
 
-Status: Ānāpānasati pilot only. Do not migrate other entries until the founder approves the reading experience.
+Status: required for every Concept Study being created or worked on (standing instruction, 26 December 2026). The former Ānāpānasati-only migration limit is superseded. Ānāpānasati is the current editorial reference; later approved style decisions take precedence as they are recorded.
+
+## Apply during every concept task
+
+Check the whole reader article at the start of work and bring it into the latest approved editorial and visual style during the same task, including when the immediate work concerns new research. This standing authorization does not require another migration approval. Apply it to the concepts actually being worked on, reusing existing reviewed research and supported shared components. Record the editorial check before reporting the update as finished. A matching stylesheet, template version or passing automated check alone does not establish compliance with the textbook composition. Retain partial research status wherever warranted; neither incomplete coverage nor a new finding is a reason to postpone the reader's current presentation standard.
 
 ## Editorial standard
 
@@ -67,4 +71,4 @@ Essays are a separate family at `/essays/`, following a specific question, scene
 - All definition families are represented; source references and qualifications are retained; direct evidence, proposed interpretation and coverage limits remain distinguishable.
 - Original research archive, registers, stable fragments and generated-view checks remain intact. Check all internal links and source scope; run the existing deterministic split script and source quality audits.
 - Check responsive desktop/mobile reading, tables, diagrams, illustrations, contents and research links; test essay access and reciprocal navigation. Do not describe a technical test as independent scholarship.
-- Publish only the pilot before migrating other concepts. Reuse existing research, automation and illustrations; avoid generating redundant research or creating new AI schedules.
+- Every concept worked on follows the latest approved style at the end of the task. Reuse existing research, automation and illustrations; avoid generating redundant research or creating new AI schedules. Keep the editorial result, technical verification and remaining research gaps distinct.

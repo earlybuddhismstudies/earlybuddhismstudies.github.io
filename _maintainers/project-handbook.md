@@ -189,7 +189,7 @@ Concept-led research · One of two central approaches
 
 ### Definitions in the Early Buddhist Texts
 
-Every concept article must present, immediately after its overview, a readable synthesis of all materially distinct definitions identified in the early discourses. Begin with the texts’ own explicit definitions, accepted examples and practice descriptions; include classifications and significant variants, not a single preferred interpretation. Clearly distinguish descriptions of function, prerequisites, ordinary usages, reported or rejected views and expected outcomes from definitions. State EBS interpretations as interpretations and preserve counterevidence.
+Every concept article must present, near the beginning after its introduction and any necessary terminology, a readable synthesis of all materially distinct definitions identified in the early discourses. Begin with the texts’ own explicit definitions, accepted examples and practice descriptions; include classifications and significant variants, not a single preferred interpretation. Clearly distinguish descriptions of function, prerequisites, ordinary usages, reported or rejected views and expected outcomes from definitions. State EBS interpretations as interpretations and preserve counterevidence.
 
 The **Full Definition Catalogue** links each definition family to original passages, attributed translations, every recorded witness and meaningful variant. It retains the full occurrence and formulation registers, not just selected illustrative quotations. Search the defined early Nikāya, Āgama and other Sanskrit, Tibetan and early witnesses; record editions, search terms, scope, candidate dispositions and limits. A search result is not a verified definition. A missing or inaccessible witness must be reported; completeness cannot be inferred from the number of sources or the mere presence of this section.
 
@@ -197,7 +197,11 @@ See [Ānāpānasati's definitions](https://earlybuddhismstudies.github.io/study/
 
 <a id="concept-reading-design"></a>
 
-### A magazine style for sustained reading
+### A textbook article with the shared magazine presentation
+
+Standing instruction, 26 December 2026: whenever a Concept Study is created or worked on, check its whole reader article against the latest approved style and bring it into that style during the same task. This includes research updates and revisions to existing prose. The founder has authorized this ongoing remodeling; the former Ānāpānasati-only migration limit no longer applies. Apply later approved decisions as they are recorded and work progressively through the concepts actually being revised.
+
+The current editorial reference is the [Ānāpānasati reader](https://earlybuddhismstudies.github.io/study/anapanasati/article.html), using the [encyclopedic reader template](../scripts/concept-remodel/longform-article-template.md). Review systematic subject-specific chapters, connected explanatory prose, the complete identified definition-family synthesis, meaningful source-based tables, diagrams and illustrations, and accessible detailed research. The shared magazine assets supply the visual foundation; their presence or a passing template check does not establish the required teaching structure. Preserve research, source passages, stable links, qualifications and incomplete coverage. Use existing material and automation, inspect changed desktop/mobile layouts, and record editorial compliance separately from technical checks and research completeness before reporting the concept update as finished.
 
 The [Ānāpānasati study](https://earlybuddhismstudies.github.io/study/anapanasati/index.html) is the approved presentation reference for Concept Studies. The shared design uses a spacious title and subtitle, clear numbered chapter openings, readable prose and occasional larger source-attributed quotations. Short introductory passages may sit beside an illustration or in paired columns where there is room; longer explanations remain in one reading column. Tables use open spacing and fine horizontal rules, with dotted links in prose and reading maps. The [lotus drawing style](#illustration-style) remains the illustration standard.
 

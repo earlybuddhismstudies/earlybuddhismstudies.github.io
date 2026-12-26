@@ -2,6 +2,8 @@
 
 This workflow rearranges reviewed material in an existing Concept Study without model or network calls. It extends the existing template and page-creation tools. The shared magazine assets still own presentation; the research memory, task packets and source-context tools still own research preparation.
 
+Every concept being worked on must also satisfy the latest approved [encyclopedic reader standard](concept-remodel/longform-article-template.md), under the standing instruction of 26 December 2026. Check and update the reader's pedagogical composition during the same task. This renderer is a preservation and arrangement tool; successful rendering alone does not establish textbook compliance. Its technical exclusions and source-preservation checks remain in force.
+
 Use the tools for different kinds of work:
 
 | Work | Existing owner |

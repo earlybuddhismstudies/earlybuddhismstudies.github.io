@@ -116,6 +116,14 @@ Thematic requests supply at least three reviewed sections and close with
 the Concept example, retaining the eight required research sections together
 with the definition synthesis, catalogue and coverage.
 
+Those sections are the research structure, not the complete reader requirement.
+Every new or revised Concept must also follow the latest approved
+[encyclopedic reader standard](concept-remodel/longform-article-template.md),
+with an actual editorial review of its subject-specific teaching chapters,
+connected explanations and useful visual aids. The standing instruction of
+26 December 2026 requires this within every concept task; passing the factory's
+structural checks alone does not establish compliance.
+
 ## Additional Concept inputs
 
 A Concept request supplies `concept_inputs` with:
