@@ -80,6 +80,7 @@ class DeliveryTests(unittest.TestCase):
         self.assertFalse(self.verify(claimed=True))
         self.assertFalse(self.verify(head='c'*40))
         self.assertFalse(self.verify(pr=dict(self.pr,draft=False)))
+        self.assertEqual(self.verify(now=self.now+timedelta(seconds=5400)),['community'])
         self.assertFalse(self.verify(now=self.now+timedelta(seconds=5401)))
         self.assertFalse(self.verify(now=self.now-timedelta(seconds=1)))
         self.assertFalse(self.verify(data=dict(self.data,mode='probe')))
