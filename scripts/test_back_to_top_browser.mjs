@@ -452,7 +452,7 @@ try{
         await waitFor(()=>evaluate('location.pathname==="/study/anapanasati/article.html" && document.documentElement.dataset.ebsLayoutReady==="1" && getComputedStyle(document.body).visibility==="visible"'),'Ānāpānasati long-form entry');
         const opening=await evaluate(conceptArtAuditExpression({expectedSource:'/assets/lotus/anapanasati/training.webp'}));
         assert.deepEqual(opening.errors,[], 'long-form opening '+width+'px');
-        assert.ok(await evaluate('!!document.querySelector("#explore-research a[href^=\"sources.html\"]") && !!document.querySelector(".evidence-rail a[href^=\"research.html\"]") && !document.getElementById("original-study")'), 'main article links out to the research without embedding the archive');
+        assert.ok(await evaluate(`!!document.querySelector('#explore-research a[href^="sources.html"]') && !!document.querySelector('.evidence-rail a[href^="research.html"]') && !document.getElementById("original-study")`), 'main article links out to the research without embedding the archive');
       } catch(error) {failures++;console.error('Long-form reading article FAIL: '+error.message);await captureCurrent('failure-anapanasati-reader-'+width+'.png');}
     }
   }
