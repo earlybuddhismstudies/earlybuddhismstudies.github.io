@@ -68,8 +68,7 @@ body:not(.discovery-home) :is(.study-card,.ts-card,.home-card,.hub .tile,.world-
  padding:18px 4px 16px!important;min-height:0!important;min-width:0;
 }
 body :is(.discovery-pillar,.discovery-synthesis){border-top-color:var(--ebs-editorial-strong-rule)!important;padding-block:23px!important}
-body :is(.discovery-pillar,.discovery-synthesis,.discovery-example):is(:hover,:focus-visible),
-body:not(.discovery-home) :is(.study-card,.ts-card,.home-card,.hub .tile,.pcLibraryCard):is(:hover,:focus-visible){
+body :is(.discovery-pillar,.discovery-synthesis,.discovery-example):focus-visible,body:not(.discovery-home) :is(.study-card,.ts-card,.home-card,.hub .tile,.pcLibraryCard):focus-visible{
  background:linear-gradient(90deg,#f5ecdf,transparent)!important;
 }
 body.discovery-home .discovery-pillar-grid{gap:clamp(18px,4vw,46px)}
@@ -79,7 +78,7 @@ body:not(.discovery-home) :is(.theme-directory,.study-index-grid){background:non
 body:not(.discovery-home) :is(.theme-directory .theme-entry,.study-index-grid .study-card){
  background:none!important;border:0!important;border-top:1px solid var(--ebs-editorial-rule)!important;border-radius:0!important;padding-inline:3px!important
 }
-body:not(.discovery-home) :is(.theme-directory .theme-entry,.study-index-grid .study-card):is(:hover,:focus-visible){background:linear-gradient(90deg,#f5ecdf,transparent)!important}
+body:not(.discovery-home) :is(.theme-directory .theme-entry,.study-index-grid .study-card):focus-visible{background:linear-gradient(90deg,#f5ecdf,transparent)!important}
 /* Open, book-like section navigation (approved 26 December 2026).
    Native multicolumn sizing uses the available reading width, not the viewport:
    at most three columns, then two or one as the links need more room. Existing
@@ -122,10 +121,7 @@ body:not(.discovery-home) :is(.ebs-section-nav-list>li>a,.world-nav>a,.world-jum
  text-decoration-thickness:1px!important;text-underline-offset:4px!important;
  overflow-wrap:break-word;word-break:normal;hyphens:none;
 }
-body:not(.discovery-home) :is(.ebs-section-nav-list>li>a,.world-nav>a,.world-jump>a,.faq-topics>a,.text-index>a,.lay-index>a,.view-index>a,.w-index>a,.ts-reading-nav>a,.pg-nav>a,:where(.comparison-shell) nav.toc>a,.chapter-nav>a,.concept-quick>a,.toc-quick>a):hover{
- color:var(--ebs-hover,#704323)!important;text-decoration-style:solid!important;
- text-decoration-color:currentColor!important;
-}
+body:not(.discovery-home) :is(.ebs-section-nav-list>li>a,.world-nav>a,.world-jump>a,.faq-topics>a,.text-index>a,.lay-index>a,.view-index>a,.w-index>a,.ts-reading-nav>a,.pg-nav>a,:where(.comparison-shell) nav.toc>a,.chapter-nav>a,.concept-quick>a,.toc-quick>a):hover{color:var(--ebs-hover,#704323)!important}
 body:not(.discovery-home) :is(.ebs-section-nav-list>li>a,.world-nav>a,.world-jump>a,.faq-topics>a,.text-index>a,.lay-index>a,.view-index>a,.w-index>a,.ts-reading-nav>a,.pg-nav>a,:where(.comparison-shell) nav.toc>a,.chapter-nav>a,.concept-quick>a,.toc-quick>a):is([aria-current]:not([aria-current="false"]),.active){
  color:var(--ebs-heading)!important;text-decoration-style:solid!important;
  text-decoration-color:var(--ebs-ochre)!important;
@@ -276,4 +272,36 @@ html body:not(.discovery-home) :is(main,.hub,.guide-shell,.world-shell,.text-she
  padding-inline-start:0!important;
  align-self:stretch;
  justify-self:stretch;
+}
+
+/* Site-wide link interaction, approved 26 December 2026.
+   Keep each link's resting decoration and surface. Hover changes only colour.
+   Important declarations in this layer beat older unlayered page colours. */
+@layer ebs-link-interaction {
+ a[href] { transition:color 150ms ease!important }
+ a[href]:not([aria-disabled="true"]):hover {
+  color:var(--ebs-link-hover,var(--ebs-hover,#704323))!important;
+ }
+ body.ps-shell #ps-nav a[data-page],
+ .discovery-home .discovery-primary a { --ebs-link-hover:var(--ps-gold,#895813) }
+ /* Preserve readable light text on the older dark action links. */
+ a.button,a.evidence-button { --ebs-link-hover:#fff2d6 }
+ .concept-article-page a.evidence-button,
+ .concept-article-page .research a.button { --ebs-link-hover:var(--ebs-hover,#704323) }
+ /* These linked titles have independent page-level heading colours. */
+ :is(.discovery-primary a h3,.pl-personal-main h2,.pl-library-link h3,
+     .pl-skill-main strong,.pl-reading-link strong,a.ts-card h2,a.ts-card h3,
+     a.ts-card h4,a.theme-entry h3,a.home-card h3,.hub a.tile h2,
+     a.pcLibraryCard h3,.toc-entries a .toc-entry-title) {
+  transition:color 150ms ease!important;
+ }
+ :is(.discovery-primary a:hover h3,.pl-personal-main:hover h2,.pl-library-link:hover h3,
+     .pl-skill-main:hover strong,.pl-reading-link:hover strong,a.ts-card:hover h2,
+     a.ts-card:hover h3,a.ts-card:hover h4,a.theme-entry:hover h3,a.home-card:hover h3,
+     .hub a.tile:hover h2,a.pcLibraryCard:hover h3,.toc-entries a:hover .toc-entry-title) {
+  color:inherit!important;
+ }
+ @media (prefers-reduced-motion:reduce) {
+  a[href],a[href] :is(h2,h3,h4,strong,.toc-entry-title) { transition:none!important }
+ }
 }

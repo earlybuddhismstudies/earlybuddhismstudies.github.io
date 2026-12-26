@@ -16,7 +16,8 @@
 .pali-overview-page .pl-icon svg{width:100%;height:100%;stroke:currentColor;fill:none;stroke-width:1.35;stroke-linecap:round;stroke-linejoin:round}
 .pali-overview-page .pl-route>.pl-icon{width:37px;height:37px}
 .pali-overview-page .pl-action{box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;min-height:44px;margin-top:auto;padding:10px 13px;border:1px solid #c9ab7f;border-radius:4px;background:#fcf8ed;color:var(--ebs-ochre);text-decoration:none!important;font:600 14px/1.45 var(--ebs-sans)}
-.pali-overview-page .pl-action:hover,.pali-overview-page .pl-action:focus-visible{background:#f0e2c9;color:#704323}
+.pali-overview-page .pl-action:focus-visible{background:#f0e2c9;color:#704323}
+.pali-overview-page .pl-action:hover{color:#704323}
 .pali-overview-page .pl-shared{display:grid;grid-template-columns:minmax(0,1fr) 27px;align-items:start;gap:12px;padding:18px 0 0;text-align:left!important}
 .pali-overview-page .pl-shared .pl-icon{grid-column:2;grid-row:1;width:27px;height:27px;margin-top:1px;justify-self:end}
 .pali-overview-page .pl-shared>div{grid-column:1;grid-row:1;min-width:0;text-align:left!important}
@@ -27,7 +28,7 @@
 .pali-overview-page .pl-personal-main h2{margin:0 0 3px}
 .pali-overview-page .pl-personal-main p{font:16px/1.5 Georgia,serif;color:var(--ebs-muted);margin:0}
 .pali-overview-page .pl-chevron{flex:none;color:var(--ebs-ochre);font:22px/1 Georgia,serif}
-.pali-overview-page .pl-personal-main:hover h2,.pali-overview-page .pl-library-link:hover h3,.pali-overview-page .pl-skill-main:hover strong,.pali-overview-page .pl-reading-link:hover strong{color:var(--ebs-ochre);text-decoration:underline;text-underline-offset:3px}
+.pali-overview-page .pl-personal-main:hover h2,.pali-overview-page .pl-library-link:hover h3,.pali-overview-page .pl-skill-main:hover strong,.pali-overview-page .pl-reading-link:hover strong{color:var(--ebs-ochre)}
 .pali-overview-page .pl-personal-links{display:flex;flex-wrap:wrap;gap:8px 19px;margin:12px 0 0 47px;font:14px/1.5 var(--ebs-sans)}
 .pali-overview-page .pl-personal-links a,.pali-overview-page .pl-related-link{display:inline-block;padding:5px 0;color:var(--ebs-ochre)}
 .pali-overview-page .pl-skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 14px}

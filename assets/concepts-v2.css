@@ -12,7 +12,7 @@
 .concepts-page .side-note{margin-top:16px}
 .concepts-page #page-links{border-top:1px solid var(--ebs-line);margin-top:18px;padding-top:2px}
 .concepts-page #page-links .side-link{font:13px/1.4 system-ui;padding:7px 8px;border-radius:4px;overflow-wrap:anywhere}
-.concepts-page #page-links .side-link:hover{background:var(--ebs-line)}
+
 .concepts-page>main{max-width:none;margin:34px 0 0 var(--concept-sidebar);padding:0 clamp(24px,5vw,76px) 72px}
 .concept-view{max-width:1000px;margin:0 auto;min-width:0;overflow-wrap:anywhere}
 .concepts-page [hidden]{display:none!important}
@@ -24,7 +24,7 @@
 .concept-meta strong{color:var(--forest);font-weight:600}
 .concept-quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 .concept-quick a{display:inline-flex;align-items:center;padding:7px 13px;border:1px solid var(--ebs-edge);border-radius:5px;font:600 13px/1.5 system-ui;text-decoration:none;background:var(--ebs-paper);color:var(--ebs-heading)}
-.concept-quick a:hover{background:var(--ebs-soft);border-color:var(--gold)}
+
 .concept-search{margin:0 0 24px;display:grid;grid-template-columns:1fr auto;gap:8px 12px;align-items:center}
 .concept-search label{grid-column:1/-1;color:var(--forest);font:600 13px system-ui;letter-spacing:0}
 .concept-search input{min-width:0;padding:12px 14px;border:1px solid var(--ebs-edge);border-radius:6px;font:15px/1.4 system-ui}

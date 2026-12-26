@@ -1,4 +1,4 @@
-@import url("/assets/editorial-theme.css?v=5");
+@import url("/assets/editorial-theme.css?v=6");
 /* Early Buddhism Studies — interactive study theme */
 :root{--paper:var(--ebs-paper);--ink:var(--ebs-ink);--forest:var(--ebs-heading);--gold:var(--ebs-accent);--line:var(--ebs-line);--surface:var(--ebs-paper);--muted:var(--ebs-muted)}
 body{background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,sans-serif}
@@ -76,7 +76,7 @@ main:has(.verse-columns){max-width:1120px}
 body>header,body>header.study-masthead{background:var(--ebs-heading);color:var(--ebs-soft);border-bottom:3px solid var(--ebs-accent);font:600 12px/1.5 system-ui,sans-serif;letter-spacing:.13em;text-transform:none}
 body>header>nav,body>header>.ebs-crumb{display:flex;align-items:center;flex-wrap:wrap;gap:.55em;font:inherit;letter-spacing:inherit;text-transform:none!important;color:inherit;border-left:3px solid var(--ebs-accent);padding:0 0 0 17px;margin:0;background:transparent}
 body>header>nav>a,body>header>.ebs-crumb>a{font:inherit;letter-spacing:inherit;color:inherit;background:transparent;border:0;padding:0;margin:0;display:inline;text-decoration:none!important}
-body>header>nav>a:hover,body>header>.ebs-crumb>a:hover{text-decoration:underline!important}
+
 
 
 /* Dhammapada: center the reading column independently of the settings panel. */
@@ -129,8 +129,7 @@ body:not(.concept-article-page)>header>nav:only-child>span:only-child,
 body:not(.concept-article-page)>header>.ebs-crumb>a:first-child{
   color:var(--ebs-heading);font:600 19px/1.3 var(--ebs-serif);letter-spacing:-.3px
 }
-body:not(.concept-article-page)>header>nav>a:hover,
-body:not(.concept-article-page)>header>.ebs-crumb>a:hover{color:var(--ebs-hover);text-decoration:underline!important}
+body:not(.concept-article-page)>header>nav>a:hover,body:not(.concept-article-page)>header>.ebs-crumb>a:hover{color:var(--ebs-hover)}
 body:not(.concept-article-page)>header [aria-current="page"]{color:var(--ebs-heading)}
 @media(max-width:760px){body:not(.concept-article-page)>header,body:not(.concept-article-page)>header.study-masthead{padding-block:13px}}
 
@@ -145,7 +144,7 @@ body :is(section,#card,#dashboard,#context,#cloze,#reverse,#grammarPractice,#acc
 }
 body :is(#accountpanel,#savepanel){background:var(--ebs-panel)!important;border-color:var(--ebs-edge)!important;border-radius:var(--ebs-radius)!important}
 body nav a,.chapter-nav a{background:var(--ebs-tint-light);border-color:var(--ebs-line)}
-body nav a:hover,.chapter-nav a:hover{background:var(--ebs-soft)}
+
 body .translation,body .verse-columns .translation{color:var(--ebs-heading)}
 body .word-disclosure[open]>summary{background:var(--ebs-selected)}
 body .practice-link{background:var(--ebs-panel);border-color:var(--ebs-edge);border-radius:var(--ebs-radius)}

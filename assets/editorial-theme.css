@@ -1,4 +1,4 @@
-@import url("/assets/open-editorial.css?v=4");
+@import url("/assets/open-editorial.css?v=5");
 @import url("/assets/lotus-ink.css?v=paper-1");
 @import url("/assets/illustrated-passage.css?v=2");
 /* Early Buddhism Studies | shared editorial design tokens.
@@ -41,7 +41,7 @@ a {
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
 }
-a:hover { text-decoration-color: var(--ebs-ochre); }
+
 :is(#references, #reader-references, #bibliography, .references, .reference-list, .bibliography,
     .research-bibliography, .faq-sources, .world-sources, .entry-sources, .w-sources, .sources,
     .source-links, .research-quotation figcaption) a {

@@ -14,7 +14,7 @@
 .ts-section{padding:26px 0 12px;border-bottom:1px solid var(--ebs-line);scroll-margin-top:20px}
 .ts-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0}
 .ts-card{display:flex;flex-direction:column;background:var(--ebs-panel);border:1px solid var(--ebs-line);border-right-color:var(--ebs-edge);border-radius:var(--ebs-radius);padding:21px 23px;color:var(--ebs-ink);text-decoration:none!important;min-width:0}
-.ts-card:hover,.ts-card:focus-visible{background:var(--ebs-selected);border-color:var(--ebs-control-edge)}
+.ts-card:focus-visible{background:var(--ebs-selected);border-color:var(--ebs-control-edge)}
 .ts-card:focus-visible,.text-studies-shell a:focus-visible{outline:2px solid var(--ebs-focus);outline-offset:3px}
 .ts-card .ts-kicker{margin-bottom:8px}.ts-card p{color:var(--ebs-muted);font-size:15px}.ts-card .ts-action{margin-top:auto;color:var(--ebs-ochre);font-size:14px;font-weight:600}.ts-card-wide{grid-column:1/-1}
 .ts-note{background:var(--ebs-note);border:1px solid var(--ebs-line);border-left:3px solid var(--ebs-accent);border-right-color:var(--ebs-edge);border-radius:0 8px 8px 0;padding:18px 22px;margin:20px 0;color:var(--ebs-ink)}
@@ -75,7 +75,7 @@
 .ts-source-quote{margin:24px 0;padding:19px 23px;background:var(--ebs-tint-light);border:1px solid var(--ebs-line);border-left:3px solid var(--ebs-accent);border-radius:0 7px 7px 0}
 .ts-source-label{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;font:600 12px/1.5 var(--ebs-sans);color:var(--ebs-muted)}
 .ts-source-label a{color:var(--ebs-ochre);text-decoration:none}
-.ts-source-label a:hover{text-decoration:underline}
+
 .ts-source-quote blockquote[lang="pi"]{margin:15px 0;padding:0;border:none;background:transparent;color:var(--ebs-heading);font:20px/1.65 var(--ebs-serif)}
 .text-studies-shell .ts-source-quote blockquote p,body.wl-site .ts-section .ts-source-quote blockquote p{margin:0;font:inherit;overflow-wrap:break-word}
 .ts-source-translation{padding-top:12px;border-top:1px solid var(--ebs-line)}

@@ -13,7 +13,8 @@ body.sutta-study-page:not(.discovery-home) .ts-hero:has(+ .ts-reading-nav){paddi
 body.sutta-study-page:not(.discovery-home) .ts-reading-nav{padding-block:20px!important}
 body.sutta-study-page:not(.discovery-home) .ts-hero+.ts-reading-nav{margin-top:0}
 .sutta-study-page .ts-reading-nav a{color:#6d523a;font-size:14px;font-weight:600;padding:4px 0;text-decoration:none;border-bottom:1px solid transparent}
-.sutta-study-page .ts-reading-nav a:hover,.sutta-study-page .ts-reading-nav a:focus-visible{border-bottom-color:var(--ebs-ochre);color:var(--ebs-ochre)}
+.sutta-study-page .ts-reading-nav a:focus-visible{border-bottom-color:var(--ebs-ochre);color:var(--ebs-ochre)}
+.sutta-study-page .ts-reading-nav a:hover{color:var(--ebs-ochre)}
 .sutta-study-page .ts-section{padding:30px 0 24px;scroll-margin-top:65px;min-width:0;container-type:inline-size}
 .sutta-study-page aside.ts-section{padding-inline:16px}
 .sutta-study-page .ts-section>h2{font-size:clamp(24px,3vw,30px);letter-spacing:-.015em;margin:0 0 15px}

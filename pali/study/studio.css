@@ -7,7 +7,7 @@ body.ps-studio #workspace{display:grid;grid-template-columns:minmax(0,1fr) var(-
 #rail-head{display:flex;align-items:center;justify-content:space-between;margin:3px 0 16px}
 body[data-view=read]:not(.ps-selected) #rail-head button{visibility:hidden}
 .ps-studio a{color:var(--ps-gold);text-decoration:none;border:0}
-.ps-studio a:hover{color:#703800;text-decoration:underline;text-underline-offset:.2em}
+.ps-studio a:hover{color:#703800}
 #paper :is(h1,h2,h3),#rail :is(h2,h3){font-family:var(--ps-serif);color:var(--ps-fg);line-height:1.2;letter-spacing:-.02em}
 #paper h1{margin:.48em 0 .18em}
 :is(#paper,#rail) h2{font-size:clamp(1.45rem,2vw,1.9rem);margin:1.2em 0 .48em}

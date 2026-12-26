@@ -19,7 +19,7 @@
 .history-article p{margin:0 0 1.1rem}
 .history-article :is(p,li,td,th){hyphens:none;-webkit-hyphens:none;word-break:normal;overflow-wrap:break-word}
 .history-article :is(p,li) a,.history-reading-list a,.history-chapter-list a,.history-pagination a{color:var(--ebs-link,#886123);text-decoration:none;border-bottom:1px dotted currentColor}
-.history-article :is(p,li) a:hover,.history-reading-list a:hover,.history-chapter-list a:hover,.history-pagination a:hover{border-bottom-style:solid}
+
 .history-citation{color:var(--ebs-muted,#78674c)}
 .history-note,.history-reading-note{padding:.35rem 0 .35rem 1.15rem;border-left:2px solid var(--ebs-accent,#b5904f);margin:1.5rem 0}
 .history-reading-note>p:first-child{font-size:1.18em;line-height:1.55}
@@ -48,7 +48,7 @@
 .history-contents summary{cursor:pointer;font:600 1rem/1.5 Georgia,serif;color:var(--ebs-link,#886123)}
 .history-contents nav{display:grid;gap:.45rem;padding:.8rem 0 .2rem}
 .history-contents a{font:1rem/1.5 Georgia,serif;color:var(--ebs-link,#886123);text-decoration:none}
-.history-contents a:hover{text-decoration:underline;text-decoration-style:dotted}
+
 .history-series h2{font:600 1rem/1.5 Georgia,serif!important;letter-spacing:0!important;margin:1.2rem 0 .75rem}
 .history-series nav a{font:1rem/1.5 Georgia,serif;display:block;margin:.7rem 0}
 .history-series nav a[aria-current]{color:var(--ebs-fg,#3e3022);font-weight:bold}
