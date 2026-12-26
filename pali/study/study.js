@@ -20,8 +20,10 @@ import {normalizeLessonSession,startLessonSession,lessonQuestion} from './lesson
 import {lessonCourseProgress,recommendedLesson,followingLesson,skipLesson,restoreLesson} from './lesson-course.js?v=verse-1';
 import {createCourseOverview,createLessonOverview,createGuidedLesson,lessonSources} from './guided-lesson-ui.js?v=adaptive-1';
 import {buildGuidedBanks,introducedSkills,guidedReviewSummary,uniqueSkills,skillAssessmentEvents} from './lesson-skill-map.js?v=1';
-import {createGuidedReviewPanel,createLessonWordBank} from './lesson-skill-ui.js?v=verse-1';
+import {createLessonWordBank} from './lesson-skill-ui.js?v=verse-1';
 import {courseGrammarEvidence} from './adaptive-grammar.js?v=1';
+import {buildAdaptiveWordPool} from './adaptive-word-practice.js?v=1';
+import {createAdaptiveWordPanel} from './adaptive-word-ui.js?v=1';
 import {createAdaptiveGrammarPanel} from './adaptive-grammar-ui.js?v=1';
 import {createTypedInflectionExercise} from './typed-inflection-ui.js?v=1';
 const $=id=>document.getElementById(id),app=$('app'),source=$('source');
@@ -495,7 +497,20 @@ function wordBankFor(lesson){
 function courseReviewItems(progress=lessonCourseProgress(allGuidedLessons,state.lessonSessions,state.lessonHistory,state.lessonSkipped)){return introducedSkills(progress,guidedBanks,item=>ledger.has(item.id)||Object.hasOwn(state.courseDeferred,item.id))}
 function course(){
  const lesson=courseRecommendation(),progress=courseProgress();
- const reviewPanel=createGuidedReviewPanel({items:courseReviewItems(),status:skill,deferred:state.courseDeferred,onPractice:items=>launchGuidedSkills(items,'course')});
+ const wordProgress=lessonCourseProgress(allGuidedLessons,state.lessonSessions,state.lessonHistory,state.lessonSkipped);
+ const wordPool=buildAdaptiveWordPool(wordProgress,guidedBanks,item=>ledger.has(item.id)||Object.hasOwn(state.courseDeferred,item.id));
+ const wordDeferred=state.courseDeferred;
+ const assessWord=(item,outcome,at)=>{
+  let saved=true;
+  for(const event of skillAssessmentEvents(item,outcome)){
+   const entry=record(uid,event.id,event.event,event.source||'Adaptive vocabulary and forms',at);
+   if(entry)ledger.set(event.id,entry);else saved=false;
+  }
+  return saved;
+ };
+ const reviewPanel=createAdaptiveWordPanel({pool:wordPool,status:skill,ledger,deferred:wordDeferred,raw:state.adaptiveWordPractice,
+  onChange:next=>{state.adaptiveWordPractice=next;return save()},onAssess:assessWord,onStudy:(item,at)=>assessWord(item,{correct:false,assisted:true},at),
+  onPostpone:(item,at)=>{Object.assign(wordDeferred,postponeCourseItems(wordDeferred,[item],at));state.courseDeferred=wordDeferred;save()}});
  const adaptivePanel=createAdaptiveGrammarPanel({evidence:courseGrammarEvidence(allGuidedLessons,state.lessonSessions,state.lessonHistory,state.lessonSkipped),raw:state.adaptiveGrammar,onChange:next=>{state.adaptiveGrammar=next;save()}});
  showLessonNotice();
  const tracks=courseTracks.map(track=>({track,completed:lessonCourseProgress(trackLessons(allGuidedLessons,track),state.lessonSessions,state.lessonHistory,state.lessonSkipped).filter(row=>row.completed).length}));

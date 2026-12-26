@@ -732,3 +732,12 @@ body[data-view=course] #workspace .ps-full-reading-tasks button{text-align:left}
 .ps-adaptive-choice input[type=radio]{width:auto!important;min-height:0!important;flex:0 0 auto;margin:.28rem 0 0}
 .ps-adaptive-choice:has(input:checked){border-color:var(--ps-gold);background:#f8f2e7}
 @media(max-width:520px){.ps-adaptive-picker{grid-template-columns:1fr}}
+
+/* Vocabulary and forms reuse the shared course controls and reading column. */
+.ps-adaptive-word-review{min-width:0}
+.ps-adaptive-word-review h4{font:600 1.25rem/1.35 var(--ps-serif);margin:1rem 0}
+.ps-word-practice-passage{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.75}
+.ps-word-practice-passage mark{background:#eee3cf;color:inherit;padding:.05em .12em}
+.ps-word-practice-modes{flex-wrap:wrap}
+.ps-word-practice-modes button{min-height:44px}
+.ps-adaptive-word-review .ps-adaptive-choice span{min-width:0;overflow-wrap:anywhere}
