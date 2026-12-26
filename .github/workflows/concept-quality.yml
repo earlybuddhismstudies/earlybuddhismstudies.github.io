@@ -34,6 +34,7 @@ on:
       - 'scripts/*research_work.py'
       - 'scripts/*research_context.py'
       - 'scripts/research-context-selection.json'
+      - 'scripts/*checkpoint_witnesses.py'
       - '_maintainers/affective-concepts/**'
       - '_maintainers/affective-concepts-priority.md'
       - 'scripts/*task_packets.py'
@@ -511,6 +512,23 @@ jobs:
         with:
           name: agama-definitions
           path: agama-definitions/
+          if-no-files-found: error
+      - uses: actions/download-artifact@v4
+        with:
+          name: research-context-sanna
+          path: context-sanna
+      - uses: actions/download-artifact@v4
+        with:
+          name: research-relations
+          path: relations
+      - name: Locate witnesses for the saved register selection
+        run: |
+          python3 -m unittest discover -s scripts -p test_checkpoint_witnesses.py
+          python3 scripts/checkpoint_witnesses.py context-sanna relations/parallel-index.json agama-definitions /tmp/cbeta checkpoint-witnesses
+      - uses: actions/upload-artifact@v4
+        with:
+          name: checkpoint-witnesses
+          path: checkpoint-witnesses/
           if-no-files-found: error
   witnesses:
     needs: priorities

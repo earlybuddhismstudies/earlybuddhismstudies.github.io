@@ -18,6 +18,17 @@ This selection never grants a lease or revalidates changed dependencies.
 The preview groups literal hits within the selected files only.
 Always check omitted hits, unavailable witnesses and the full source contexts.
 
+## Checkpoint witnesses
+
+Open `checkpoint-witnesses/start.md` from the same audit. Compare the revision,
+task, dependency hash and edition IDs with the selected reading context.
+The companion report filters SC Data's full-type edges to the selected bases,
+retains both directions and section anchors, and checks the short list against
+the complete index. A section anchor may exclude the passage being studied.
+The block list points to pinned XML openings only. Read full divisions with
+the same audit's agama-definitions reader. Unmapped witnesses, variant readings
+and other relation types require independent checks. No CBETA prose is copied.
+
 ## Start with the GitHub artifact
 
 The **Concept quality audit** now prepares:
