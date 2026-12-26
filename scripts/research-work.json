@@ -1,5 +1,5 @@
 {
-  "revision": 15,
+  "revision": 19,
   "schema_version": 1,
   "tasks": {
     "0d8e41db520e5780c907884f60ef610f44f0fd7a9fde4e2a9b0b55a3ce7cc7b0": {
@@ -60,7 +60,7 @@
       "blockers": [],
       "category": "definitions",
       "completion": null,
-      "dependency_hash": "586453133ecd3f5ad8fe82bc391bfe8b8ba27381b7f720f74eede39c1bc5aa26",
+      "dependency_hash": "095786ee416271387c654dc2021d528934c71029af7be24198267c82e795df97",
       "dependency_scope": "study-fallback",
       "history": [
         {
@@ -253,35 +253,129 @@
           "reason": "",
           "references": [],
           "revision": 14
+        },
+        {
+          "checkpoint": {
+            "action": "Check definition coverage for Pāli Nikāyas and early Khuddaka",
+            "blockers": [],
+            "category": "definitions",
+            "completion": null,
+            "dependency_hash": "095786ee416271387c654dc2021d528934c71029af7be24198267c82e795df97",
+            "dependency_scope": "study-fallback",
+            "last_verified": {
+              "at": "2026-12-26T19:47:03Z",
+              "dependency_hash": "144573202f72f3a2d2efa23ccdbe382029e848fa2fcbf1874a14bb36de000591",
+              "queue_revision": "bb0c3b1953fbf8b43d174daf621631cad6386438",
+              "references": [
+                "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/commit/bb0c3b1953fbf8b43d174daf621631cad6386438",
+                "study/viveka/index.html#VIV-F037",
+                "study/source-context-audit.html#viveka-community-and-reconciliation-20261226",
+                "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/51998557508",
+                "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/51998555903"
+              ],
+              "snapshot_id": "91deabe3165c69be14674ba9b86e80683775392a6a510d5ac8499b8533d6f511",
+              "summary": "Published bb0c3b1 and verified the bounded Viveka communal-context update: 27 editorial definition/function/context entries retained; 108 of 529 broad lexical rows now have contextual dispositions, including 27 reconciled earlier readings and 16 newly adjudicated rows beyond the previous 65. Nine of 128 related-form leads are separately documented. Restored substantive original-language evidence in F032–036 and added F037 with independently read AN 5.167 and SĀ 497. Rechecked source speakers, contexts and the AN 3.95 harmony sequence. Exact-revision Pages, complete Concept quality, template, feedback and research-memory workflows all succeeded. Live reader/source links and the Chinese comparison table were inspected; automated opening-art responsiveness passed 1440/390/1440. All five traditions remain partial; no complete-study or whole-site propagation claim is made."
+            },
+            "next_step": "Read complete Pali contexts for the still-pending AN 4.163:4.2/5.2, AN 4.169:4.2/5.2, AN 4.190:4.2, AN 4.194:4.2, AN 4.198:13.10, AN 4.200:6.1 and AN 4.246:4.2 cluster. Preserve abbreviations, speakers and attainment conditions; independently review consequential parallels before comparison. Continue the 411 broad and 119 separate related-form pending rows, retaining partial tradition assessments and the final critical-review requirement.",
+            "queue_revision": "9ee6600e09920e7bd97197dfd9ae1a3579be0c6a",
+            "snapshot_id": "ec6ec5afbc50b654eeb111a9dfa7ee83a0a451993fb51c4ea530da8a1b1f725b",
+            "status": "in_progress",
+            "study": "concept/viveka",
+            "unreviewed_notes": [],
+            "updated_at": "2026-12-26T22:54:40Z"
+          },
+          "lease": {
+            "acquired_at": "2026-12-26T22:54:40Z",
+            "expires_at": "2026-12-26T23:09:40Z",
+            "owner": "concept-viveka-review",
+            "token": "eb67b669ceccd813a11793d70d183217"
+          },
+          "operation": "revalidate",
+          "owner": "concept-viveka-review",
+          "reason": "Revalidated the changed Viveka reader, source record, definition profile and candidate sidecar after their publication at 9ee6600 and the successful exact-revision quality audit 52020437423. The ten Pali complete-context reviews are documented in F038 and the source-context audit; changed fingerprints do not imply broader source review.",
+          "references": [
+            "study/viveka/index.html#VIV-F038",
+            "study/source-context-audit.html#viveka-jhana-gilgit-context-20261226",
+            "_maintainers/affective-concepts/viveka-jhana-gilgit-review-20261226.md",
+            "https://suttacentral.net/an3.73/pli/ms#3.2",
+            "https://suttacentral.net/an4.123/pli/ms#1.3",
+            "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/commit/9ee6600e09920e7bd97197dfd9ae1a3579be0c6a",
+            "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/52020437423"
+          ],
+          "revision": 16
+        },
+        {
+          "checkpoint": {
+            "action": "Check definition coverage for Pāli Nikāyas and early Khuddaka",
+            "blockers": [],
+            "category": "definitions",
+            "completion": null,
+            "dependency_hash": "095786ee416271387c654dc2021d528934c71029af7be24198267c82e795df97",
+            "dependency_scope": "study-fallback",
+            "last_verified": {
+              "at": "2026-12-26T22:54:48Z",
+              "dependency_hash": "095786ee416271387c654dc2021d528934c71029af7be24198267c82e795df97",
+              "queue_revision": "9ee6600e09920e7bd97197dfd9ae1a3579be0c6a",
+              "references": [
+                "study/viveka/index.html#VIV-F038",
+                "study/source-context-audit.html#viveka-jhana-gilgit-context-20261226",
+                "_maintainers/affective-concepts/viveka-jhana-gilgit-review-20261226.md",
+                "https://suttacentral.net/an3.73/pli/ms#3.2",
+                "https://suttacentral.net/an4.123/pli/ms#1.3",
+                "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/commit/9ee6600e09920e7bd97197dfd9ae1a3579be0c6a",
+                "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/52020437423"
+              ],
+              "snapshot_id": "ec6ec5afbc50b654eeb111a9dfa7ee83a0a451993fb51c4ea530da8a1b1f725b",
+              "summary": "Published and source-reviewed ten further Aṅguttara candidate dispositions: AN 3.59, 3.63, 3.73, 3.74, 3.89, 3.90, 3.94, 4.41, 4.123 and 4.124. Full and abbreviated formulas, speakers, trainee/Buddha contexts and distinct outcomes remain explicit. Six new complete Pali quotations match the pinned Bilara segments. Counts are 118/529 broad rows (411 pending), 9/128 related forms (119 pending), and 27 families; all five traditions remain partial. The 15-chapter textbook reader and prior IDs, quotations and links are preserved. Pages, exact-revision quality and template checks succeeded; the new table and Sanskrit source deep link were inspected live. No new independent non-Pali review of these ten discourses is claimed."
+            },
+            "next_step": "Read complete Pali contexts for the still-pending AN 4.163:4.2/5.2, AN 4.169:4.2/5.2, AN 4.190:4.2, AN 4.194:4.2, AN 4.198:13.10, AN 4.200:6.1 and AN 4.246:4.2 cluster. Preserve abbreviations, speakers and attainment conditions; independently review consequential parallels before comparison. Continue the 411 broad and 119 separate related-form pending rows, retaining partial tradition assessments and the final critical-review requirement.",
+            "queue_revision": "9ee6600e09920e7bd97197dfd9ae1a3579be0c6a",
+            "snapshot_id": "ec6ec5afbc50b654eeb111a9dfa7ee83a0a451993fb51c4ea530da8a1b1f725b",
+            "status": "paused",
+            "study": "concept/viveka",
+            "unreviewed_notes": [],
+            "updated_at": "2026-12-26T22:54:48Z"
+          },
+          "lease": null,
+          "operation": "checkpoint",
+          "owner": "concept-viveka-review",
+          "reason": "",
+          "references": [
+            "study/viveka/index.html#VIV-F038",
+            "study/source-context-audit.html#viveka-jhana-gilgit-context-20261226",
+            "_maintainers/affective-concepts/viveka-jhana-gilgit-review-20261226.md",
+            "https://suttacentral.net/an3.73/pli/ms#3.2",
+            "https://suttacentral.net/an4.123/pli/ms#1.3",
+            "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/commit/9ee6600e09920e7bd97197dfd9ae1a3579be0c6a",
+            "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/52020437423"
+          ],
+          "revision": 17
         }
       ],
       "last_verified": {
-        "at": "2026-12-26T19:47:03Z",
-        "dependency_hash": "144573202f72f3a2d2efa23ccdbe382029e848fa2fcbf1874a14bb36de000591",
-        "queue_revision": "bb0c3b1953fbf8b43d174daf621631cad6386438",
+        "at": "2026-12-26T22:54:48Z",
+        "dependency_hash": "095786ee416271387c654dc2021d528934c71029af7be24198267c82e795df97",
+        "queue_revision": "9ee6600e09920e7bd97197dfd9ae1a3579be0c6a",
         "references": [
-          "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/commit/bb0c3b1953fbf8b43d174daf621631cad6386438",
-          "study/viveka/index.html#VIV-F037",
-          "study/source-context-audit.html#viveka-community-and-reconciliation-20261226",
-          "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/51998557508",
-          "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/51998555903"
+          "study/viveka/index.html#VIV-F038",
+          "study/source-context-audit.html#viveka-jhana-gilgit-context-20261226",
+          "_maintainers/affective-concepts/viveka-jhana-gilgit-review-20261226.md",
+          "https://suttacentral.net/an3.73/pli/ms#3.2",
+          "https://suttacentral.net/an4.123/pli/ms#1.3",
+          "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/commit/9ee6600e09920e7bd97197dfd9ae1a3579be0c6a",
+          "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/52020437423"
         ],
-        "snapshot_id": "91deabe3165c69be14674ba9b86e80683775392a6a510d5ac8499b8533d6f511",
-        "summary": "Published bb0c3b1 and verified the bounded Viveka communal-context update: 27 editorial definition/function/context entries retained; 108 of 529 broad lexical rows now have contextual dispositions, including 27 reconciled earlier readings and 16 newly adjudicated rows beyond the previous 65. Nine of 128 related-form leads are separately documented. Restored substantive original-language evidence in F032–036 and added F037 with independently read AN 5.167 and SĀ 497. Rechecked source speakers, contexts and the AN 3.95 harmony sequence. Exact-revision Pages, complete Concept quality, template, feedback and research-memory workflows all succeeded. Live reader/source links and the Chinese comparison table were inspected; automated opening-art responsiveness passed 1440/390/1440. All five traditions remain partial; no complete-study or whole-site propagation claim is made."
+        "snapshot_id": "ec6ec5afbc50b654eeb111a9dfa7ee83a0a451993fb51c4ea530da8a1b1f725b",
+        "summary": "Published and source-reviewed ten further Aṅguttara candidate dispositions: AN 3.59, 3.63, 3.73, 3.74, 3.89, 3.90, 3.94, 4.41, 4.123 and 4.124. Full and abbreviated formulas, speakers, trainee/Buddha contexts and distinct outcomes remain explicit. Six new complete Pali quotations match the pinned Bilara segments. Counts are 118/529 broad rows (411 pending), 9/128 related forms (119 pending), and 27 families; all five traditions remain partial. The 15-chapter textbook reader and prior IDs, quotations and links are preserved. Pages, exact-revision quality and template checks succeeded; the new table and Sanskrit source deep link were inspected live. No new independent non-Pali review of these ten discourses is claimed."
       },
-      "lease": {
-        "acquired_at": "2026-12-26T22:26:07Z",
-        "expires_at": "2026-12-26T23:05:42Z",
-        "owner": "concept-viveka-review",
-        "token": "d5d4c0ad813181ae8603ed293b3f7fe9"
-      },
-      "next_step": "Review the AN 2.44 Sanskrit leads independently, retaining relation types and source gaps, and adjudicate the next bounded Aṅguttara jhāna-formula cluster in complete Pāli context. Keep all tradition assessments partial.",
-      "queue_revision": "90d2d8728dc970763e6fb0f59f369e4dd4434365",
-      "snapshot_id": "fbb4ed65283105ef27852fc6bbb649d2f8e009ccaa3c578777513e224fd5949f",
-      "status": "in_progress",
+      "lease": null,
+      "next_step": "Read complete Pali contexts for the still-pending AN 4.163:4.2/5.2, AN 4.169:4.2/5.2, AN 4.190:4.2, AN 4.194:4.2, AN 4.198:13.10, AN 4.200:6.1 and AN 4.246:4.2 cluster. Preserve abbreviations, speakers and attainment conditions; independently review consequential parallels before comparison. Continue the 411 broad and 119 separate related-form pending rows, retaining partial tradition assessments and the final critical-review requirement.",
+      "queue_revision": "9ee6600e09920e7bd97197dfd9ae1a3579be0c6a",
+      "snapshot_id": "ec6ec5afbc50b654eeb111a9dfa7ee83a0a451993fb51c4ea530da8a1b1f725b",
+      "status": "paused",
       "study": "concept/viveka",
       "unreviewed_notes": [],
-      "updated_at": "2026-12-26T22:35:42Z"
+      "updated_at": "2026-12-26T22:54:48Z"
     },
     "80cc1e957fa4e20543c4cfa6e34321d8af8e1bddfb939fe40ffcb07093515386": {
       "action": "Check definition coverage for Pāli Nikāyas and early Khuddaka",
@@ -628,7 +722,7 @@
       "blockers": [],
       "category": "definitions",
       "completion": null,
-      "dependency_hash": "b0cedae17bf814048ceafacc5fb000d08c643fc76c98e888e2cf4390d57562ff",
+      "dependency_hash": "e998ea3de0240dab430c723112b8ecb674b119d9b39336ecd3f605190d412b47",
       "dependency_scope": "study-fallback",
       "history": [
         {
@@ -688,22 +782,116 @@
           "reason": "",
           "references": [],
           "revision": 15
+        },
+        {
+          "checkpoint": {
+            "action": "Check definition coverage for Sanskrit",
+            "blockers": [],
+            "category": "definitions",
+            "completion": null,
+            "dependency_hash": "e998ea3de0240dab430c723112b8ecb674b119d9b39336ecd3f605190d412b47",
+            "dependency_scope": "study-fallback",
+            "last_verified": null,
+            "next_step": "Resolve the already-recorded SHT 9 lead for MN 39 through EBS Research Gateway, verify its edition and preserved extent, then read the available original context independently before assessing Viveka wording. Record an actual access gap if unavailable and do not supply lost wording from parallels. Continue wider Sanskrit coverage; SF 119 identity/access is resolved for the present published-edition review, while no manuscript-facsimile collation or complete Sanskrit inventory is claimed.",
+            "queue_revision": "9ee6600e09920e7bd97197dfd9ae1a3579be0c6a",
+            "snapshot_id": "2b52747be51b5020ba523abe77ccb108e981ff61ff0153c0eaf7109bee7c436e",
+            "status": "in_progress",
+            "study": "concept/viveka",
+            "unreviewed_notes": [],
+            "updated_at": "2026-12-26T22:54:55Z"
+          },
+          "lease": {
+            "acquired_at": "2026-12-26T22:54:55Z",
+            "expires_at": "2026-12-26T23:09:55Z",
+            "owner": "concept-viveka-review",
+            "token": "337a6c87c1aaad4fde48b2d5ceb97437"
+          },
+          "operation": "revalidate",
+          "owner": "concept-viveka-review",
+          "reason": "Revalidated changed Sanskrit coverage and F036 after publication at 9ee6600 and successful exact-revision quality audit 52020437423. Independently reviewed SF 217 and the identified SF 119 edition, retaining source pins, editorial restorations, relation types and same-manuscript limits. The audit metadata pin is separate from the exact 9bb38e61 source used for this review.",
+          "references": [
+            "study/viveka/index.html#VIV-F036-sanskrit",
+            "study/source-context-audit.html#viveka-jhana-gilgit-context-20261226",
+            "_maintainers/affective-concepts/viveka-jhana-gilgit-review-20261226.md",
+            "https://suttacentral.net/sf217#tri26.21",
+            "https://otani.repo.nii.ac.jp/record/7387/files/BGS_035-11.pdf#page=18",
+            "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/commit/9ee6600e09920e7bd97197dfd9ae1a3579be0c6a",
+            "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/52020437423"
+          ],
+          "revision": 18
+        },
+        {
+          "checkpoint": {
+            "action": "Check definition coverage for Sanskrit",
+            "blockers": [],
+            "category": "definitions",
+            "completion": null,
+            "dependency_hash": "e998ea3de0240dab430c723112b8ecb674b119d9b39336ecd3f605190d412b47",
+            "dependency_scope": "study-fallback",
+            "last_verified": {
+              "at": "2026-12-26T22:55:01Z",
+              "dependency_hash": "e998ea3de0240dab430c723112b8ecb674b119d9b39336ecd3f605190d412b47",
+              "queue_revision": "9ee6600e09920e7bd97197dfd9ae1a3579be0c6a",
+              "references": [
+                "study/viveka/index.html#VIV-F036-sanskrit",
+                "study/source-context-audit.html#viveka-jhana-gilgit-context-20261226",
+                "_maintainers/affective-concepts/viveka-jhana-gilgit-review-20261226.md",
+                "https://suttacentral.net/sf217#tri26.21",
+                "https://otani.repo.nii.ac.jp/record/7387/files/BGS_035-11.pdf#page=18",
+                "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/commit/9ee6600e09920e7bd97197dfd9ae1a3579be0c6a",
+                "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/52020437423"
+              ],
+              "snapshot_id": "2b52747be51b5020ba523abe77ccb108e981ff61ff0153c0eaf7109bee7c436e",
+              "summary": "Published the AN 2.44 comparison with SF 217 / Tripathi 26.21-24 and SF 119 / Okubo 1982 p.103 section4.2. Read the full supplied SF217 body and Okubo seven-unit chapter, conventions, introduction and same-manuscript note. Both editions preserve neglect/priority of seclusion; Sanskrit respect clauses differ from Pali imitation and effort formulas. Variant negative training clauses are editorial restorations, not securely competing preserved manuscript readings. These are two editions of the same Gilgit manuscript, not two independent lineages. The SF119 source gap is resolved for this review; the pinned raw-source catalogue is unchanged. JH-04 remains strong, all five coverage traditions remain partial, and live Sanskrit diacritics/table/disclosure were readable."
+            },
+            "next_step": "Resolve the already-recorded SHT 9 lead for MN 39 through EBS Research Gateway, verify its edition and preserved extent, then read the available original context independently before assessing Viveka wording. Record an actual access gap if unavailable and do not supply lost wording from parallels. Continue wider Sanskrit coverage; SF 119 identity/access is resolved for the present published-edition review, while no manuscript-facsimile collation or complete Sanskrit inventory is claimed.",
+            "queue_revision": "9ee6600e09920e7bd97197dfd9ae1a3579be0c6a",
+            "snapshot_id": "2b52747be51b5020ba523abe77ccb108e981ff61ff0153c0eaf7109bee7c436e",
+            "status": "paused",
+            "study": "concept/viveka",
+            "unreviewed_notes": [],
+            "updated_at": "2026-12-26T22:55:01Z"
+          },
+          "lease": null,
+          "operation": "checkpoint",
+          "owner": "concept-viveka-review",
+          "reason": "",
+          "references": [
+            "study/viveka/index.html#VIV-F036-sanskrit",
+            "study/source-context-audit.html#viveka-jhana-gilgit-context-20261226",
+            "_maintainers/affective-concepts/viveka-jhana-gilgit-review-20261226.md",
+            "https://suttacentral.net/sf217#tri26.21",
+            "https://otani.repo.nii.ac.jp/record/7387/files/BGS_035-11.pdf#page=18",
+            "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/commit/9ee6600e09920e7bd97197dfd9ae1a3579be0c6a",
+            "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/52020437423"
+          ],
+          "revision": 19
         }
       ],
-      "last_verified": null,
-      "lease": {
-        "acquired_at": "2026-12-26T22:26:29Z",
-        "expires_at": "2026-12-26T23:05:46Z",
-        "owner": "concept-viveka-review",
-        "token": "f606d37de9aeb819ebcf65780d63ebf1"
+      "last_verified": {
+        "at": "2026-12-26T22:55:01Z",
+        "dependency_hash": "e998ea3de0240dab430c723112b8ecb674b119d9b39336ecd3f605190d412b47",
+        "queue_revision": "9ee6600e09920e7bd97197dfd9ae1a3579be0c6a",
+        "references": [
+          "study/viveka/index.html#VIV-F036-sanskrit",
+          "study/source-context-audit.html#viveka-jhana-gilgit-context-20261226",
+          "_maintainers/affective-concepts/viveka-jhana-gilgit-review-20261226.md",
+          "https://suttacentral.net/sf217#tri26.21",
+          "https://otani.repo.nii.ac.jp/record/7387/files/BGS_035-11.pdf#page=18",
+          "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/commit/9ee6600e09920e7bd97197dfd9ae1a3579be0c6a",
+          "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/52020437423"
+        ],
+        "snapshot_id": "2b52747be51b5020ba523abe77ccb108e981ff61ff0153c0eaf7109bee7c436e",
+        "summary": "Published the AN 2.44 comparison with SF 217 / Tripathi 26.21-24 and SF 119 / Okubo 1982 p.103 section4.2. Read the full supplied SF217 body and Okubo seven-unit chapter, conventions, introduction and same-manuscript note. Both editions preserve neglect/priority of seclusion; Sanskrit respect clauses differ from Pali imitation and effort formulas. Variant negative training clauses are editorial restorations, not securely competing preserved manuscript readings. These are two editions of the same Gilgit manuscript, not two independent lineages. The SF119 source gap is resolved for this review; the pinned raw-source catalogue is unchanged. JH-04 remains strong, all five coverage traditions remain partial, and live Sanskrit diacritics/table/disclosure were readable."
       },
-      "next_step": "Check definition coverage for Sanskrit",
-      "queue_revision": "90d2d8728dc970763e6fb0f59f369e4dd4434365",
-      "snapshot_id": "882da20848de2a1694fc39d07fecf0385b735958c90fcd6e82e4f93eb46963f9",
-      "status": "in_progress",
+      "lease": null,
+      "next_step": "Resolve the already-recorded SHT 9 lead for MN 39 through EBS Research Gateway, verify its edition and preserved extent, then read the available original context independently before assessing Viveka wording. Record an actual access gap if unavailable and do not supply lost wording from parallels. Continue wider Sanskrit coverage; SF 119 identity/access is resolved for the present published-edition review, while no manuscript-facsimile collation or complete Sanskrit inventory is claimed.",
+      "queue_revision": "9ee6600e09920e7bd97197dfd9ae1a3579be0c6a",
+      "snapshot_id": "2b52747be51b5020ba523abe77ccb108e981ff61ff0153c0eaf7109bee7c436e",
+      "status": "paused",
       "study": "concept/viveka",
       "unreviewed_notes": [],
-      "updated_at": "2026-12-26T22:35:46Z"
+      "updated_at": "2026-12-26T22:55:01Z"
     }
   }
 }
