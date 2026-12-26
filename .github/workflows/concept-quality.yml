@@ -324,6 +324,8 @@ jobs:
           if-no-files-found: error
   priorities:
     needs: [quality, sources]
+    outputs:
+      sanna-needed: ${{ steps.sanna-needed.outputs.needed }}
     runs-on: ubuntu-latest
     timeout-minutes: 9
     steps:
@@ -475,6 +477,27 @@ jobs:
           python3 -m unittest discover -s scripts -p test_research_work.py
           python3 scripts/research_work.py build --queue research-queue/index.json --state scripts/research-work.json --out research-work --expected-queue-revision "$GITHUB_SHA"
           python3 scripts/research_work.py build --queue research-queue/index.json --state scripts/research-work.json --out research-work-sanna --study concept/sanna --category register --expected-queue-revision "$GITHUB_SHA"
+      - name: Determine whether Saññā context is needed
+        id: sanna-needed
+        env:
+          CONTEXT_STUDY: ${{ inputs.context_study }}
+          CONTEXT_CATEGORY: ${{ inputs.context_category }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          data = json.load(open("research-work-sanna/status.json", encoding="utf-8"))
+          selected = data.get("next") or {}
+          active = selected.get("effective_status") in {
+              "in_progress", "ready", "paused", "revalidation_required", "interrupted"
+          }
+          explicit = os.environ.get("CONTEXT_STUDY") == "concept/sanna" or (
+              os.environ.get("CONTEXT_CATEGORY") == "register" and bool(os.environ.get("CONTEXT_STUDY"))
+          )
+          needed = active or explicit
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:
+              out.write("needed=" + ("true" if needed else "false") + "\n")
+          print("Saññā context needed:", needed)
+          PY
       - uses: actions/upload-artifact@v4
         with:
           retention-days: 1
@@ -492,10 +515,13 @@ jobs:
           CONTEXT_STUDY: ${{ inputs.context_study }}
           CONTEXT_CATEGORY: ${{ inputs.context_category }}
           CONTEXT_UIDS: ${{ inputs.context_uids }}
+          SANNA_NEEDED: ${{ steps.sanna-needed.outputs.needed }}
         run: |
           python3 -m unittest discover -s scripts -p test_research_context.py
           python3 scripts/research_context.py --out "$RUNNER_TEMP/research-context"
-          python3 scripts/research_context.py --study concept/sanna --category register --out "$RUNNER_TEMP/research-context-sanna"
+          if [ "$SANNA_NEEDED" = "true" ]; then
+            python3 scripts/research_context.py --study concept/sanna --category register --out "$RUNNER_TEMP/research-context-sanna"
+          fi
           python3 - <<'PY'
           import os, subprocess, sys
           study = os.environ.get('CONTEXT_STUDY', '').strip()
@@ -527,7 +553,7 @@ jobs:
           path: ${{ runner.temp }}/research-context/
           if-no-files-found: warn
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && steps.sanna-needed.outputs.needed == 'true'
         with:
           retention-days: 1
           name: research-context-sanna
@@ -542,6 +568,7 @@ jobs:
           if-no-files-found: warn
   agama:
     needs: priorities
+    if: needs.priorities.outputs.sanna-needed == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
