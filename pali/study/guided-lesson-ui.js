@@ -1,14 +1,15 @@
 import {createAnswerExercise} from './course-exercise.js?v=lesson-1';
-import {lessonQuestion,selectLessonAnswer,revealLessonHelp,submitLessonAnswer,continueLessonSession,lessonSessionSummary} from './lesson-session.js?v=intermediate-1';
+import {lessonQuestion,selectLessonAnswer,revealLessonHelp,submitLessonAnswer,continueLessonSession,lessonSessionSummary} from './lesson-session.js?v=workshop-1';
 import {courseStages,stageForLesson} from './course-outline.js?v=intermediate-1';
 import {createStepDepth} from './lesson-material.js?v=coursebook-1';
 
 import {foundationChapters} from './lesson-chapter-foundations.js?v=1';
 import {advancedChapters} from './lesson-chapter-advanced.js?v=1';
-import {exercisesFor,exerciseSourceUrl} from './lesson-exercise-bank.js?v=intermediate-1';
-import {extendedProgress,nextExtended,selectExtended,assistExtended,submitExtended,advanceExtended,reviseExtended,pauseExtended} from './lesson-extended.js?v=intermediate-1';
-import {createExtendedExercise} from './lesson-extended-ui.js?v=intermediate-1';
-import {intermediateChapters} from './intermediate-course-data.js?v=1';
+import {exercisesFor,exerciseSourceUrl} from './lesson-exercise-bank.js?v=workshop-1';
+import {extendedProgress,nextExtended,selectExtended,assistExtended,submitExtended,advanceExtended,reviseExtended,pauseExtended} from './lesson-extended.js?v=workshop-1';
+import {createExtendedExercise} from './lesson-extended-ui.js?v=workshop-1';
+import {intermediateChapters} from './intermediate-course-data.js?v=2';
+import {workshopChapters} from './intermediate-workshops.js?v=1';
 import {chapterText} from './lesson-chapter-text.js?v=1';
 import {chapterPracticeProgress,nextChapterReview,selectChapterReview,assistChapterReview,submitChapterReview} from './lesson-mastery.js?v=1';
 
@@ -57,8 +58,8 @@ function previousSessions(lesson,history){
  }
  return record;
 }
-function chapterSupplement(lesson){
- const data=foundationChapters[lesson.id]||advancedChapters[lesson.id]||intermediateChapters[lesson.id];if(!data)return null;
+function chapterSupplement(lesson,data=foundationChapters[lesson.id]||advancedChapters[lesson.id]||intermediateChapters[lesson.id]){
+ if(!data)return null;
  const section=el('section','','ps-chapter-section ps-foundation-study');
  section.append(el('h3',data.title));
  for(const paragraph of data.paragraphs)section.append(el('p',paragraph));
@@ -87,6 +88,7 @@ function chapter(lesson,focus=false,wordBank){
   example.append(source(lesson,true));article.append(example);
  }
  const supplement=chapterSupplement(lesson);if(supplement)article.append(supplement);
+ if(workshopChapters[lesson.id])article.append(chapterSupplement(lesson,workshopChapters[lesson.id]));
  for(const step of lesson.steps){
   const part=el('section','','ps-chapter-section');part.append(el('h3',step.title));
   for(const text of step.teaching)part.append(el('p',text));

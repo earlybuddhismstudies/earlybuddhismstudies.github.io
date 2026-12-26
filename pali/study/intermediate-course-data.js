@@ -1,6 +1,6 @@
 // Intermediate reading course. Quotations are attested, not generated Pāli.
 // Grammar notes, short glosses and practice cues are EBS teaching material.
-import {intermediateSources} from './intermediate-source-excerpts.js?v=1';
+import {intermediateSources} from './intermediate-source-excerpts.js?v=2';
 const sources=intermediateSources;
 const citation=ref=>{const [s,p]=ref.split(':');return {label:s.slice(0,2).toUpperCase()+' '+s.slice(2)+' · '+p,url:'https://suttacentral.net/'+s+'/pli/ms#'+p,note:'MS Pāli; EBS contextual language analysis.'}};
 const configs=[
@@ -213,6 +213,7 @@ export const intermediateExercises=Object.fromEntries(configs.map(c=>{
  ];
  // A distinct reading transfer, directly tied to one of the chapter's examples.
  const ref=c.extra?.ref||c.questions[2][0];
- exercises.push({id:c.id+'-transfer',kind:'compare',label:'Read a new clause',ref,quote:sources[ref].pi,stimulus:sources[ref].pi,prompt:'Analyse and translate the whole cited segment before checking the translation.',model:c.extra?.model||sources[ref].en,modelCredit:c.extra?'EBS study rendering':'English translation by Bhikkhu Sujato · SuttaCentral · CC0',checks:c.extra?.checks||[c.questions[2][5],'Keep the relationships within the complete segment.'],note:c.extra?'EBS study rendering. Self-review.':'Compare with Bhikkhu Sujato’s translation (SuttaCentral, CC0). Self-review.'});
+ const abbreviated=ref==='sn22.59:4.4'&&!sources[ref].en?'Let my formations be thus; let my formations not be thus.':null;
+ exercises.push({id:c.id+'-transfer',kind:'compare',label:'Read a new clause',ref,quote:sources[ref].pi,stimulus:sources[ref].pi,prompt:'Analyse and translate the whole cited segment before checking the translation.',model:c.extra?.model||abbreviated||sources[ref].en,modelCredit:c.extra||abbreviated?'EBS study rendering':'English translation by Bhikkhu Sujato · SuttaCentral · CC0',checks:c.extra?.checks||[c.questions[2][5],'Keep the relationships within the complete segment.'],note:c.extra||abbreviated?'EBS study rendering. Self-review.':'Compare with Bhikkhu Sujato’s translation (SuttaCentral, CC0). Self-review.'});
  return [c.id,exercises];
 }));

@@ -1,7 +1,8 @@
 // Selected occurrence-level headword assignments. The source spelling and
 // segment are validated against the pinned excerpts. Only uniquely identified
 // existing ranked headwords enter shared review; no synthetic skill IDs.
-import {intermediateSources} from './intermediate-source-excerpts.js?v=1';
+import {intermediateSources} from './intermediate-source-excerpts.js?v=2';
+import {workshopWordAnchors} from './intermediate-workshops.js?v=1';
 import {normalize,wordId} from '../../assets/pali-learning.js';
 import {uniqueSkills,typedFormItem} from './lesson-skill-map.js?v=1';
 const anchors={
@@ -54,28 +55,48 @@ const anchors={
  ['mn140:19.6','nirodhā','nirodha','cessation','ablative singular'],
  ['mn140:19.6','vūpasammatī','vūpasammati','subsides','present singular before quotation marker']]
 };
-export const intermediateWordAnchors=anchors;
+export const intermediateWordAnchors=Object.fromEntries(Object.entries(anchors).map(([id,rows])=>[id,[...rows,...workshopWordAnchors[id]]]));
+// Explicit occurrence-level assignments, checked against the EBS inflection
+// inventory. These select a paradigm cell only after independent contextual
+// analysis, never by assuming that a surface spelling has one possible case.
+export const reviewedIntermediateTags={
+ 'mn61:9.1|kāyena':'masc instr sg','mn61:9.2|saṁvatteyya':'opt 3rd sg',
+ 'mn61:12.1|vācāya':'fem instr sg','mn61:9.4|jāneyyāsi':'opt 2nd sg',
+ 'mn20:3.2|pahīyanti':'pr 3rd pl','mn20:4.1|bhikkhuno':'masc gen sg','mn20:4.1|ādīnavo':'masc nom sg','mn20:4.3|gacchanti':'pr 3rd pl',
+ 'sn22.59:2.1|Rūpaṁ':'nt nom sg','sn22.59:2.4|saṁvattati':'pr 3rd sg','sn22.59:4.3|saṅkhārā':'masc nom pl',
+ 'sn22.59:5.2|viññāṇaṁ':'nt nom sg','sn22.59:5.2|viññāṇe':'nt loc sg','sn22.59:4.5|saṅkhāresu':'masc loc pl','sn22.59:4.5|saṁvattanti':'pr 3rd pl','sn22.59:6.2|aniccaṁ':'nt nom sg',
+ 'mn18:16.1|uppajjati':'pr 3rd sg','mn18:16.1|vedanā':'fem nom sg','mn18:16.1|sañjānāti':'pr 3rd sg',
+ 'mn18:16.2|sadde':'masc acc pl','mn18:16.3|gandhe':'masc acc pl','mn18:16.4|rase':'masc acc pl','mn18:16.6|dhammesu':'masc loc pl',
+ 'mn118:18.1|pajānāti':'pr 3rd sg','mn118:18.3|sikkhati':'pr 3rd sg','mn118:20.2|cittaṁ':'nt acc sg',
+ 'mn38:19.3|hoti':'pr 3rd sg','mn38:19.3|uppajjati':'pr 3rd sg','mn38:22.3|nirodhā':'masc abl sg','mn38:22.3|nirujjhati':'pr 3rd sg',
+ 'mn38:19.4|saṅkhārā':'masc nom pl','mn38:19.5|viññāṇaṁ':'nt nom sg','mn38:19.8|phasso':'masc nom sg',
+ 'an3.65:4.2|jāneyyātha':'opt 2nd pl','an3.65:4.3|akusalā':'masc nom pl','an3.65:4.3|dhammā':'masc nom pl','an3.65:4.3|pajaheyyātha':'opt 2nd pl',
+ 'an3.65:5.1|maññatha':'pr 2nd pl','an3.65:5.2|purisassa':'masc gen sg',
+ 'mn140:19.4|phassaṁ':'masc acc sg','mn140:19.4|vedanā':'fem nom sg','mn140:19.6|nirodhā':'masc abl sg',
+ 'mn140:19.10|adukkhamasukhā':'fem nom sg','mn140:19.12|phassassa':'masc gen sg','mn140:19.12|uppannā':'fem nom sg','mn140:19.12|nirujjhati':'pr 3rd sg'
+};
 export function buildIntermediateBanks(db,plan){
  const banks=new Map(),byRank=new Map();
  for(const x of plan.byId.values())if(x.kind==='form'){
   if(!byRank.has(x.r))byRank.set(x.r,[]);byRank.get(x.r).push(x);
  }
- for(const [id,entries] of Object.entries(anchors)){
+ for(const [id,entries] of Object.entries(intermediateWordAnchors)){
   const rows=[],missing=[];
   for(const [ref,surface,lemma,meaning,grammar,readOnly] of entries){
    const src=intermediateSources[ref];const words=src.pi.match(/[\p{L}\p{M}]+/gu)||[];
    const j=words.findIndex(w=>normalize(w)===normalize(surface));
    if(j<0){missing.push({ref,surface});continue}
-   const context={lemma,meaning,grammar,tag:null};
+   const tag=reviewedIntermediateTags[ref+'|'+surface]||null;
+   const context={lemma,meaning,grammar,tag};
    const tokens=words.map((text,i)=>({text,j:i,context:i===j?[context]:[]}));
    const l={id:'sc/'+ref,ref:ref.split(':')[0],pi:src.pi,en:src.en,url:'https://suttacentral.net/'+ref.replace(':','/pli/ms#'),tokens},t=tokens[j];
    const r=readOnly?null:db.rank(t),base=r?plan.byId.get(wordId(r)):null;
    const word=base?{...base,l,t,guideContext:meaning}:null;
-   // Do not infer the paradigm cell from a possibly homographic surface.
-   // The chapter exercises supply the reviewed contextual form practice.
-   rows.push({ref,surface:t.text,lemma,meaning,grammar,line:l,word,exact:null,table:r?(byRank.get(r)||[]).map(typedFormItem):[]});
+   const candidates=tag&&r?(byRank.get(r)||[]).filter(f=>f.tag===tag&&f.variants.some(v=>normalize(v)===normalize(t.text))):[];
+   const exact=candidates.length===1?{...typedFormItem(candidates[0]),l,t}:null;
+   rows.push({ref,surface:t.text,lemma,meaning,grammar,line:l,word,exact,table:r?(byRank.get(r)||[]).map(typedFormItem):[]});
   }
-  banks.set(id,{rows,missing,items:uniqueSkills(rows.map(r=>r.word))});
+  banks.set(id,{rows,missing,items:uniqueSkills(rows.flatMap(r=>[r.word,r.exact]))});
  }
  return banks;
 }

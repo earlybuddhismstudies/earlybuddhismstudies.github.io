@@ -703,3 +703,7 @@ body[data-course-view=practice] #workspace .ps-typed-inflection .ps-diacritic-ke
 .ps-course-levels{display:flex;flex-wrap:wrap;gap:.55rem;margin:1rem 0 .4rem}
 .ps-course-levels button{flex:1 1 11rem;text-align:center;padding:.7rem .8rem}
 .ps-course-levels button[aria-pressed="true"]{font-weight:600}
+
+body[data-view=course] #workspace .ps-passage-practice{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.75}
+body[data-view=course] #workspace .ps-exercise-sources{display:flex;flex-wrap:wrap;gap:.3rem .9rem;margin-top:.7rem;font-size:.88rem}
+body[data-view=course] #workspace .ps-extended-solution .ps-chapter-example{white-space:pre-wrap}

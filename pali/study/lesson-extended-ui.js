@@ -1,8 +1,8 @@
-import {normalizeExerciseResponse,readyToSubmit,exerciseOrder,normalizeTyped,selfReviewedExercise,slottedExercise} from './lesson-extended.js?v=intermediate-1';
-import {exerciseSourceUrl} from './lesson-exercise-bank.js?v=intermediate-1';
+import {normalizeExerciseResponse,readyToSubmit,exerciseOrder,normalizeTyped,selfReviewedExercise,slottedExercise} from './lesson-extended.js?v=workshop-1';
+import {exerciseSourceUrl} from './lesson-exercise-bank.js?v=workshop-1';
 const el=(tag,text='',cls='')=>{const n=document.createElement(tag);n.className=cls;n.textContent=text;return n};
 const button=(text,action,cls='')=>{const b=el('button',text,cls);b.type='button';b.onclick=action;return b};
-const sourceLabel=ref=>ref.replace('mn','MN ').replace('an','AN ').replace(':',' · ');
+const sourceLabel=ref=>ref.replace('mn','MN ').replace('an','AN ').replace('sn','SN ').replace(':',' · ');
 function answerValue(e,r){
  if(e.kind==='build')return r.join(' ');
  if(e.kind==='cloze')return r.map((v,i)=>(i+1)+'. '+v).join('\n');
@@ -30,7 +30,9 @@ function solutionBlock(e){
  }
  block.append(el('p',e.note));
  if(e.kind!=='compose'){const excerpt=el('p',e.quote,'pi ps-chapter-example');excerpt.lang='pi';block.append(excerpt);}
- const a=el('a',sourceLabel(e.ref));a.href=exerciseSourceUrl(e.ref);a.target='_blank';a.rel='noopener';block.append(a);
+ const citations=el('div','','ps-exercise-sources');
+ for(const ref of e.refs||[e.ref]){const a=el('a',sourceLabel(ref));a.href=exerciseSourceUrl(ref);a.target='_blank';a.rel='noopener';citations.append(a)}
+ block.append(citations);
  return block;
 }
 export function createExtendedExercise({exercise:e,active,record,progress,seed=0,onChange,onAssist,onSubmit,onContinue,onRevise}){
@@ -38,7 +40,7 @@ export function createExtendedExercise({exercise:e,active,record,progress,seed=0
  section.setAttribute('data-no-pali-lookup','');
  const title=el('h2',active.phase==='feedback'?'Review your answer':e.prompt,'ps-course-question');title.id='course-question';title.tabIndex=-1;
  section.append(el('p',e.label,'ps-course-label'),title);
- if(e.stimulus){const lang=e.stimulusLanguage||'pi',stimulus=el('p',e.stimulus,(lang==='pi'?'pi ':'')+'ps-course-stimulus');stimulus.lang=lang;section.append(stimulus);}
+ if(e.stimulus){const lang=e.stimulusLanguage||'pi',stimulus=el('p',e.stimulus,(lang==='pi'?'pi ':'')+'ps-course-stimulus');stimulus.lang=lang;if(e.refs?.length>1)stimulus.classList.add('ps-passage-practice');section.append(stimulus);}
  if(active.phase==='question'&&e.support?.length){
   const aids=el('div','','ps-production-aids');aids.append(el('p','Headword cues','ps-lesson-meta'));const list=el('ul');for(const cue of e.support)list.append(el('li',cue));aids.append(list);section.append(aids);
  }
@@ -88,7 +90,7 @@ export function createExtendedExercise({exercise:e,active,record,progress,seed=0
   controls.append(el('p','Select a field before using the Pāli keyboard. Every form must be correct in the same attempt.','ps-lesson-meta'),diacriticKeyboard(()=>target));
  }else if(e.kind==='type'||selfReviewedExercise(e)){
   const id='extended-answer',label=el('label',e.kind==='compare'?'Your English translation':e.kind==='compose'?'Your Pāli sentence':e.language==='pi'?'Your Pāli answer':'Your English gloss');label.htmlFor=id;
-  const input=el(selfReviewedExercise(e)?'textarea':'input');input.id=id;input.name='extended-answer';input.value=response;input.maxLength=2000;input.autocomplete='off';input.spellcheck=e.language!=='pi';if(selfReviewedExercise(e))input.rows=e.kind==='compose'?5:4;
+  const input=el(selfReviewedExercise(e)?'textarea':'input');input.id=id;input.name='extended-answer';input.value=response;input.maxLength=2000;input.autocomplete='off';input.spellcheck=e.language!=='pi';if(selfReviewedExercise(e))input.rows=e.kind==='compose'?5:e.refs?.length>1?9:4;
   if(e.kind==='type')input.type='text';
   input.addEventListener('input',()=>change(input.value));
   controls.append(label,input);

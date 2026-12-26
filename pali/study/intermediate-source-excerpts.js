@@ -167,5 +167,201 @@ export const intermediateSources={
   "mn140:19.13": {
     "pi": "Seyyathāpi, bhikkhu, dvinnaṁ kaṭṭhānaṁ saṅghaṭṭā samodhānā usmā jāyati, tejo abhinibbattati, tesaṁyeva dvinnaṁ kaṭṭhānaṁ nānābhāvā vinikkhepā yā tajjā usmā sā nirujjhati, sā vūpasammati;",
     "en": "When you rub two sticks together, heat is generated and fire is produced. But when you part the sticks and lay them aside, any corresponding heat ceases and stops."
+  },
+  "mn61:9.3": {
+    "pi": "akusalaṁ idaṁ kāyakammaṁ dukkhudrayaṁ dukkhavipākan’ti?",
+    "en": "Is it unskillful, with suffering as its outcome and result?’"
+  },
+  "mn61:9.4": {
+    "pi": "Sace tvaṁ, rāhula, paccavekkhamāno evaṁ jāneyyāsi:",
+    "en": "If, while checking in this way, you know:"
+  },
+  "mn61:12.1": {
+    "pi": "“Yadeva tvaṁ, rāhula, vācāya kammaṁ kattukāmo ahosi, tadeva te vacīkammaṁ paccavekkhitabbaṁ:",
+    "en": "When you want to act with speech, you should check on that same deed:"
+  },
+  "mn61:12.2": {
+    "pi": "‘yannu kho ahaṁ idaṁ vācāya kammaṁ kattukāmo idaṁ me vacīkammaṁ attabyābādhāyapi saṁvatteyya, parabyābādhāyapi saṁvatteyya, ubhayabyābādhāyapi saṁvatteyya—",
+    "en": "‘Does this act of speech that I want to do lead to hurting myself, hurting others, or hurting both? …’ …"
+  },
+  "mn61:15.1": {
+    "pi": "Yadeva tvaṁ, rāhula, manasā kammaṁ kattukāmo ahosi, tadeva te manokammaṁ paccavekkhitabbaṁ:",
+    "en": "When you want to act with the mind, you should check on that same deed:"
+  },
+  "mn61:15.2": {
+    "pi": "‘yannu kho ahaṁ idaṁ manasā kammaṁ kattukāmo idaṁ me manokammaṁ attabyābādhāyapi saṁvatteyya, parabyābādhāyapi saṁvatteyya, ubhayabyābādhāyapi saṁvatteyya—",
+    "en": "‘Does this act of mind that I want to do lead to hurting myself, hurting others, or hurting both? …’ …"
+  },
+  "mn20:4.1": {
+    "pi": "Tassa ce, bhikkhave, bhikkhuno tamhā nimittā aññaṁ nimittaṁ manasikaroto kusalūpasaṁhitaṁ uppajjanteva pāpakā akusalā vitakkā chandūpasaṁhitāpi dosūpasaṁhitāpi mohūpasaṁhitāpi, tena, bhikkhave, bhikkhunā tesaṁ vitakkānaṁ ādīnavo upaparikkhitabbo:",
+    "en": "Now, suppose that mendicant is focusing on some other subject connected with the skillful, but bad, unskillful thoughts connected with desire, hate, and delusion keep coming up. They should examine the drawbacks of those thoughts:"
+  },
+  "mn20:4.2": {
+    "pi": "‘itipime vitakkā akusalā, itipime vitakkā sāvajjā, itipime vitakkā dukkhavipākā’ti.",
+    "en": "‘So these thoughts are unskillful, they’re blameworthy, and they result in suffering.’"
+  },
+  "mn20:4.3": {
+    "pi": "Tassa tesaṁ vitakkānaṁ ādīnavaṁ upaparikkhato ye pāpakā akusalā vitakkā chandūpasaṁhitāpi dosūpasaṁhitāpi mohūpasaṁhitāpi te pahīyanti te abbhatthaṁ gacchanti.",
+    "en": "As they do so, those bad thoughts are given up and come to an end."
+  },
+  "sn22.59:3.2": {
+    "pi": "Vedanā ca hidaṁ, bhikkhave, attā abhavissa, nayidaṁ vedanā ābādhāya saṁvatteyya, labbhetha ca vedanāya:",
+    "en": ""
+  },
+  "sn22.59:3.3": {
+    "pi": "‘evaṁ me vedanā hotu, evaṁ me vedanā mā ahosī’ti.",
+    "en": ""
+  },
+  "sn22.59:3.4": {
+    "pi": "Yasmā ca kho, bhikkhave, vedanā anattā, tasmā vedanā ābādhāya saṁvattati, na ca labbhati vedanāya:",
+    "en": ""
+  },
+  "sn22.59:4.5": {
+    "pi": "Yasmā ca kho, bhikkhave, saṅkhārā anattā, tasmā saṅkhārā ābādhāya saṁvattanti, na ca labbhati saṅkhāresu:",
+    "en": ""
+  },
+  "sn22.59:4.6": {
+    "pi": "‘evaṁ me saṅkhārā hontu, evaṁ me saṅkhārā mā ahesun’ti.",
+    "en": ""
+  },
+  "sn22.59:5.2": {
+    "pi": "Viññāṇañca hidaṁ, bhikkhave, attā abhavissa, nayidaṁ viññāṇaṁ ābādhāya saṁvatteyya, labbhetha ca viññāṇe:",
+    "en": "For if consciousness were self, it wouldn’t lead to affliction. And you could compel consciousness:"
+  },
+  "sn22.59:5.3": {
+    "pi": "‘evaṁ me viññāṇaṁ hotu, evaṁ me viññāṇaṁ mā ahosī’ti.",
+    "en": "‘May my consciousness be like this! May it not be like that!’"
+  },
+  "sn22.59:5.4": {
+    "pi": "Yasmā ca kho, bhikkhave, viññāṇaṁ anattā, tasmā viññāṇaṁ ābādhāya saṁvattati, na ca labbhati viññāṇe:",
+    "en": "But because consciousness is not-self, it leads to affliction. And you can’t compel consciousness:"
+  },
+  "sn22.59:6.1": {
+    "pi": "Taṁ kiṁ maññatha, bhikkhave,",
+    "en": "What do you think, mendicants?"
+  },
+  "sn22.59:6.2": {
+    "pi": "rūpaṁ niccaṁ vā aniccaṁ vā”ti?",
+    "en": "Is form permanent or impermanent?”"
+  },
+  "sn22.59:6.3": {
+    "pi": "“Aniccaṁ, bhante”.",
+    "en": "“Impermanent, sir.”"
+  },
+  "mn18:16.2": {
+    "pi": "Sotañcāvuso, paṭicca sadde ca uppajjati sotaviññāṇaṁ …pe…",
+    "en": "Ear consciousness arises dependent on the ear and sounds. …"
+  },
+  "mn18:16.3": {
+    "pi": "ghānañcāvuso, paṭicca gandhe ca uppajjati ghānaviññāṇaṁ …pe…",
+    "en": "Nose consciousness arises dependent on the nose and smells. …"
+  },
+  "mn18:16.4": {
+    "pi": "jivhañcāvuso, paṭicca rase ca uppajjati jivhāviññāṇaṁ …pe…",
+    "en": "Tongue consciousness arises dependent on the tongue and tastes. …"
+  },
+  "mn18:16.5": {
+    "pi": "kāyañcāvuso, paṭicca phoṭṭhabbe ca uppajjati kāyaviññāṇaṁ …pe…",
+    "en": "Body consciousness arises dependent on the body and touches. …"
+  },
+  "mn118:19.3": {
+    "pi": "‘cittasaṅkhārapaṭisaṁvedī assasissāmī’ti sikkhati, ‘cittasaṅkhārapaṭisaṁvedī passasissāmī’ti sikkhati;",
+    "en": "They practice like this: ‘I’ll breathe in experiencing the mental process.’ They practice like this: ‘I’ll breathe out experiencing the mental process.’"
+  },
+  "mn118:19.4": {
+    "pi": "‘passambhayaṁ cittasaṅkhāraṁ assasissāmī’ti sikkhati, ‘passambhayaṁ cittasaṅkhāraṁ passasissāmī’ti sikkhati.",
+    "en": "They practice like this: ‘I’ll breathe in stilling the mental process.’ They practice like this: ‘I’ll breathe out stilling the mental process.’"
+  },
+  "mn118:20.1": {
+    "pi": "‘Cittapaṭisaṁvedī assasissāmī’ti sikkhati, ‘cittapaṭisaṁvedī passasissāmī’ti sikkhati;",
+    "en": "They practice like this: ‘I’ll breathe in experiencing the mind.’ They practice like this: ‘I’ll breathe out experiencing the mind.’"
+  },
+  "mn118:20.2": {
+    "pi": "‘abhippamodayaṁ cittaṁ assasissāmī’ti sikkhati, ‘abhippamodayaṁ cittaṁ passasissāmī’ti sikkhati;",
+    "en": "They practice like this: ‘I’ll breathe in gladdening the mind.’ They practice like this: ‘I’ll breathe out gladdening the mind.’"
+  },
+  "mn118:20.3": {
+    "pi": "‘samādahaṁ cittaṁ assasissāmī’ti sikkhati, ‘samādahaṁ cittaṁ passasissāmī’ti sikkhati;",
+    "en": "They practice like this: ‘I’ll breathe in immersing the mind in samādhi.’ They practice like this: ‘I’ll breathe out immersing the mind in samādhi.’"
+  },
+  "mn118:20.4": {
+    "pi": "‘vimocayaṁ cittaṁ assasissāmī’ti sikkhati, ‘vimocayaṁ cittaṁ passasissāmī’ti sikkhati.",
+    "en": "They practice like this: ‘I’ll breathe in freeing the mind.’ They practice like this: ‘I’ll breathe out freeing the mind.’"
+  },
+  "mn118:21.1": {
+    "pi": "‘Aniccānupassī assasissāmī’ti sikkhati, ‘aniccānupassī passasissāmī’ti sikkhati;",
+    "en": "They practice like this: ‘I’ll breathe in observing impermanence.’ They practice like this: ‘I’ll breathe out observing impermanence.’"
+  },
+  "mn118:21.2": {
+    "pi": "‘virāgānupassī assasissāmī’ti sikkhati, ‘virāgānupassī passasissāmī’ti sikkhati;",
+    "en": "They practice like this: ‘I’ll breathe in observing fading away.’ They practice like this: ‘I’ll breathe out observing fading away.’"
+  },
+  "mn118:21.3": {
+    "pi": "‘nirodhānupassī assasissāmī’ti sikkhati, ‘nirodhānupassī passasissāmī’ti sikkhati;",
+    "en": "They practice like this: ‘I’ll breathe in observing cessation.’ They practice like this: ‘I’ll breathe out observing cessation.’"
+  },
+  "mn118:21.4": {
+    "pi": "‘paṭinissaggānupassī assasissāmī’ti sikkhati, ‘paṭinissaggānupassī passasissāmī’ti sikkhati.",
+    "en": "They practice like this: ‘I’ll breathe in observing letting go.’ They practice like this: ‘I’ll breathe out observing letting go.’"
+  },
+  "mn38:19.4": {
+    "pi": "avijjāpaccayā saṅkhārā,",
+    "en": "Ignorance is a requirement for choices."
+  },
+  "mn38:19.5": {
+    "pi": "saṅkhārapaccayā viññāṇaṁ,",
+    "en": "Choices are a requirement for consciousness."
+  },
+  "mn38:19.6": {
+    "pi": "viññāṇapaccayā nāmarūpaṁ,",
+    "en": "Consciousness is a requirement for name and form."
+  },
+  "mn38:19.7": {
+    "pi": "nāmarūpapaccayā saḷāyatanaṁ,",
+    "en": "Name and form are requirements for the six sense fields."
+  },
+  "mn38:19.8": {
+    "pi": "saḷāyatanapaccayā phasso,",
+    "en": "The six sense fields are requirements for contact."
+  },
+  "mn38:22.4": {
+    "pi": "avijjānirodhā saṅkhāranirodho,",
+    "en": "When ignorance ceases, choices cease."
+  },
+  "mn38:22.5": {
+    "pi": "saṅkhāranirodhā viññāṇanirodho,",
+    "en": "When choices cease, consciousness ceases."
+  },
+  "mn38:22.6": {
+    "pi": "viññāṇanirodhā nāmarūpanirodho,",
+    "en": "When consciousness ceases, name and form cease."
+  },
+  "mn38:22.7": {
+    "pi": "nāmarūpanirodhā saḷāyatananirodho,",
+    "en": "When name and form cease, the six sense fields cease."
+  },
+  "mn38:22.8": {
+    "pi": "saḷāyatananirodhā phassanirodho,",
+    "en": "When the six sense fields cease, contact ceases."
+  },
+  "an3.65:5.1": {
+    "pi": "Taṁ kiṁ maññatha, kālāmā,",
+    "en": "What do you think, Kālāmas?"
+  },
+  "an3.65:5.2": {
+    "pi": "lobho purisassa ajjhattaṁ uppajjamāno uppajjati hitāya vā ahitāya vā”ti?",
+    "en": "Does greed come up in a person for their welfare or harm?”"
+  },
+  "an3.65:6.1": {
+    "pi": "“Ahitāya, bhante”.",
+    "en": "“Harm, sir.”"
+  },
+  "an3.65:18.1": {
+    "pi": "“Akusalā, bhante”.",
+    "en": "“Unskillful, sir.”"
+  },
+  "an3.65:19.1": {
+    "pi": "“Sāvajjā vā anavajjā vā”ti?",
+    "en": "“Blameworthy or blameless?”"
   }
 };

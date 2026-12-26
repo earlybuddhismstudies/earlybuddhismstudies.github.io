@@ -1,4 +1,4 @@
-import {normalizeExtended} from './lesson-extended.js?v=intermediate-1';
+import {normalizeExtended} from './lesson-extended.js?v=workshop-1';
 import {normalizeLessonReview} from './lesson-mastery.js?v=1';
 // A guided lesson is a local session, not evidence of global skill mastery.
 const time=(value,fallback=0)=>Number.isFinite(value)&&value>=0?value:fallback;
