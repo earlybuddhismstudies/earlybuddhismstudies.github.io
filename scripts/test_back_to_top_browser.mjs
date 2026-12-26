@@ -310,7 +310,7 @@ try{
               const r=f.getBoundingClientRect();
               return r.left>=-1&&r.right<=innerWidth+1&&f.scrollWidth<=f.clientWidth+2;
             }),
-            diagramColumns:document.querySelectorAll('.ana-visual-sequence').length,
+            diagramColumns:document.querySelectorAll('#breathing-and-jhana .ebs-flow-compare .ebs-flow-lane').length,
             stepLinks:document.querySelectorAll('tr[id^="ana-step-"] a[lang="pi"]').length};
         })()`);
         assert.equal(visual.figures,8,name+' eight visual reading aids');

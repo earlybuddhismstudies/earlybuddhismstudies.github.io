@@ -1,0 +1,257 @@
+/* Shared open sequence diagrams, approved 26 December 2026.
+   Opt in only for attested or explicitly qualified directional relationships.
+   Ordinary tables, numbered questions and branching diagrams keep their form. */
+body .ebs-flow-figure {
+  --ebs-flow-rule: #d7c8b2;
+  --ebs-flow-node: #ae9876;
+  --ebs-flow-accent: #895813;
+  container: ebs-flow / inline-size;
+  min-width: 0;
+  max-width: 100%;
+  margin: 1.65rem 0 2rem;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: none !important;
+  box-shadow: none !important;
+  color: var(--ebs-ink, #372e22);
+  text-align: left;
+}
+body .ebs-flow-figure *,
+body .ebs-flow-figure *::before,
+body .ebs-flow-figure *::after { box-sizing: border-box; }
+body .ebs-flow-figure > :is(figcaption, .ebs-flow-title) {
+  max-width: none;
+  margin: 0 0 1.4rem;
+  padding: 0;
+  border: 0;
+  color: var(--ebs-heading, #513b2c);
+  text-align: left;
+}
+body .ebs-flow-figure .ebs-flow-title,
+body .ebs-flow-figure > figcaption > :is(h3, h4),
+body .ebs-flow-figure > figcaption.ebs-flow-title {
+  font: 400 clamp(1.7rem, 4cqi, 1.9rem)/1.18 Lotus, "Cormorant Garamond", Georgia, serif !important;
+  letter-spacing: -.012em;
+  -webkit-text-stroke: 0;
+  margin: 0 0 1.4rem !important;
+}
+body .ebs-flow-figure > figcaption > :is(h3, h4) { margin-bottom: 0 !important; }
+body .ebs-flow-figure :is(.ts-kicker, .ebs-flow-source) {
+  display: block;
+  margin: 0 0 .45rem;
+  color: var(--ebs-muted, #716351);
+  font: 400 .8rem/1.45 var(--ebs-sans, system-ui, sans-serif) !important;
+  letter-spacing: .06em;
+}
+body .ebs-flow-figure .ebs-flow-list {
+  display: block;
+  position: relative;
+  min-width: 0;
+  max-width: none;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font: 400 1.125rem/1.5 var(--ebs-serif, Georgia, serif) !important;
+}
+body .ebs-flow-figure .ebs-flow-list > .ebs-flow-step {
+  --ebs-flow-node-top: 21px;
+  display: block;
+  position: relative;
+  min-width: 0;
+  min-height: 58px;
+  margin: 0;
+  padding: 8px 0 17px 26px;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  color: var(--ebs-ink, #372e22);
+  font: 400 1.125rem/1.45 var(--ebs-serif, Georgia, serif) !important;
+  text-align: left;
+  list-style: none;
+  overflow-wrap: break-word;
+  word-break: normal;
+  hyphens: none;
+}
+body .ebs-flow-figure .ebs-flow-step::before {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--ebs-flow-rule);
+  pointer-events: none;
+}
+body .ebs-flow-figure .ebs-flow-step:first-child::before { top: var(--ebs-flow-node-top); }
+body .ebs-flow-figure .ebs-flow-step:last-child::before {
+  bottom: auto;
+  height: var(--ebs-flow-node-top);
+}
+body .ebs-flow-figure .ebs-flow-step:only-child::before { display: none; }
+body .ebs-flow-figure .ebs-flow-step::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: calc(var(--ebs-flow-node-top) - 4px);
+  width: 9px;
+  height: 9px;
+  border: 1px solid var(--ebs-flow-node);
+  border-radius: 50%;
+  background: var(--ebs-paper, #fffdf8);
+  pointer-events: none;
+}
+body .ebs-flow-figure .ebs-flow-step.ebs-flow-related::after {
+  background: var(--ebs-flow-accent);
+  border-color: var(--ebs-flow-accent);
+}
+/* The ordered list retains order; the former ornamental circle numbers are redundant. */
+body .ebs-flow-figure :is(.ebs-flow-ordinal, .ebs-flow-legacy-detail) { display: none; }
+body .ebs-flow-figure .ebs-flow-label { display: block; }
+body .ebs-flow-figure .ebs-flow-term {
+  display: block;
+  margin-top: .18rem;
+  color: var(--ebs-muted, #716351);
+  font: italic 400 .94rem/1.45 var(--ebs-serif, Georgia, serif) !important;
+}
+body .ebs-flow-figure .ebs-flow-step > div > em {
+  color: var(--ebs-muted, #716351);
+  font-size: .94rem;
+}
+body .ebs-flow-figure .ebs-flow-compare {
+  --ebs-flow-rows: 8;
+  --ebs-flow-steps: 7;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(28px, 5cqi, 60px);
+  row-gap: 0;
+  align-items: stretch;
+}
+body .ebs-flow-figure .ebs-flow-compare--2 { --ebs-flow-rows: 2; --ebs-flow-steps: 2; }
+body .ebs-flow-figure .ebs-flow-compare--3 { --ebs-flow-rows: 3; --ebs-flow-steps: 3; }
+body .ebs-flow-figure .ebs-flow-lane {
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: span var(--ebs-flow-rows);
+  min-width: 0;
+}
+body .ebs-flow-figure .ebs-flow-lane > .ebs-flow-list {
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: span var(--ebs-flow-steps);
+}
+body .ebs-flow-figure .ebs-flow-lane > .ebs-flow-list--six { grid-row: span 6; }
+body .ebs-flow-figure .ebs-flow-heading { padding-bottom: 19px; }
+body .ebs-flow-figure .ebs-flow-heading h4 {
+  max-width: none;
+  margin: 0 !important;
+  color: var(--ebs-heading, #513b2c);
+  font: 400 1.75rem/1.12 Lotus, "Cormorant Garamond", Georgia, serif !important;
+  letter-spacing: -.012em;
+  -webkit-text-stroke: 0;
+}
+body .ebs-flow-figure .ebs-flow-after {
+  margin: 0;
+  padding: 8px 0 17px 26px;
+  color: var(--ebs-muted, #716351);
+  font: italic 400 .94rem/1.5 var(--ebs-serif, Georgia, serif) !important;
+}
+body .ebs-flow-figure :is(.ebs-flow-footer, .ebs-model-note, .ebs-flow-sources) {
+  max-width: none;
+  margin: 17px 0 0;
+  padding: 14px 0 0;
+  border: 0;
+  border-top: 1px solid var(--ebs-flow-rule);
+  color: var(--ebs-muted, #716351);
+  font: 400 .875rem/1.55 var(--ebs-serif, Georgia, serif) !important;
+  text-align: left;
+}
+body .ebs-flow-figure .ebs-flow-footer p { margin: 0; font: inherit !important; }
+body .ebs-flow-figure .ebs-flow-key {
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+  margin: 0 0 8px;
+  color: var(--ebs-muted, #716351);
+  font: 400 .875rem/1.55 var(--ebs-serif, Georgia, serif) !important;
+}
+body .ebs-flow-figure .ebs-flow-key::before {
+  content: "";
+  flex: 0 0 7px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--ebs-flow-accent);
+}
+body .ebs-flow-figure .ebs-flow-footer .ebs-flow-key { margin-bottom: 8px; }
+body .ebs-flow-figure.ebs-flow-short > .ebs-flow-sources { border: 0; padding-top: 7px; }
+body .ebs-flow-figure a:focus-visible { outline: 2px solid var(--ebs-focus, #aa763e); outline-offset: 3px; }
+/* A comparison needs the reading column, not the narrow model rail of an old prose split. */
+body :is(.ebs-model-split, .ebs-study-pair, .ts-visual-pair):has(> .ebs-flow-figure > .ebs-flow-compare) {
+  grid-template-columns: minmax(0, 1fr) !important;
+}
+body :is(.ebs-model-split, .ebs-study-pair, .ts-visual-pair) > .ebs-flow-figure:has(> .ebs-flow-compare) {
+  width: 100%;
+  grid-column: 1 / -1;
+}
+/* A short chain changes direction as a whole; it never wraps into an ambiguous 2x2 grid. */
+@container ebs-flow (min-width: 661px) {
+  body .ebs-flow-figure.ebs-flow-short:not(:has(> .ebs-flow-list > :nth-child(5))) > .ebs-flow-list {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  body .ebs-flow-figure.ebs-flow-short:not(:has(> .ebs-flow-list > :nth-child(5))) > .ebs-flow-list:has(> :nth-child(2):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  body .ebs-flow-figure.ebs-flow-short:not(:has(> .ebs-flow-list > :nth-child(5))) > .ebs-flow-list:has(> :nth-child(3):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  body .ebs-flow-figure.ebs-flow-short:not(:has(> .ebs-flow-list > :nth-child(5))) > .ebs-flow-list > .ebs-flow-step {
+    min-height: 0;
+    padding: 31px 13px 10px;
+    text-align: center;
+    font: 400 1.45rem/1.2 Lotus, "Cormorant Garamond", Georgia, serif !important;
+  }
+  body .ebs-flow-figure.ebs-flow-short:not(:has(> .ebs-flow-list > :nth-child(5))) > .ebs-flow-list > .ebs-flow-step::before {
+    display: block;
+    left: calc(50% + 10px);
+    top: 7px;
+    bottom: auto;
+    width: calc(100% - 20px);
+    height: 1px;
+    background: var(--ebs-flow-rule);
+  }
+  body .ebs-flow-figure.ebs-flow-short:not(:has(> .ebs-flow-list > :nth-child(5))) > .ebs-flow-list > .ebs-flow-step:last-child::before { display: none; }
+  body .ebs-flow-figure.ebs-flow-short:not(:has(> .ebs-flow-list > :nth-child(5))) > .ebs-flow-list > .ebs-flow-step::after {
+    left: calc(50% - 5px);
+    top: 2px;
+    width: 10px;
+    height: 10px;
+  }
+  body .ebs-flow-figure.ebs-flow-short:not(:has(> .ebs-flow-list > :nth-child(5))) > .ebs-flow-list > .ebs-flow-step > .ebs-flow-connector {
+    position: absolute;
+    top: 5px;
+    right: calc(-50% + 10px);
+    width: 5px;
+    height: 5px;
+    border-top: 1px solid var(--ebs-flow-node);
+    border-right: 1px solid var(--ebs-flow-node);
+    transform: rotate(45deg);
+    pointer-events: none;
+  }
+}
+@container ebs-flow (max-width: 520px) {
+  body .ebs-flow-figure .ebs-flow-compare,
+  body .ebs-flow-figure .ebs-flow-lane,
+  body .ebs-flow-figure .ebs-flow-lane > .ebs-flow-list { display: block; }
+  body .ebs-flow-figure .ebs-flow-lane + .ebs-flow-lane { margin-top: 1.6rem; }
+}
+/* Ānāpānasati's old prose/model split must not constrain the four-stage figure. */
+body.ana-editorial-pilot #ana-main-article .ana-fulfilment-pair {
+  grid-template-columns: minmax(0, 1fr) !important;
+}
+body.ana-editorial-pilot #ana-main-article .ana-fulfilment-pair > .ebs-flow-figure {
+  grid-column: 1 / -1;
+  grid-row: auto;
+  width: 100%;
+  max-width: none;
+  margin-top: .65rem;
+}

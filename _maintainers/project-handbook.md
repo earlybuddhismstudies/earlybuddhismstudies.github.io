@@ -434,6 +434,31 @@ Register each study in the [Textual Studies directory](https://earlybuddhismstud
 
 Analytical figures use a restrained shared visual language: small outlined nodes, thin directional connectors, muted saffron accents, English labels and italic serif Pāli. Use geometry appropriate to the relationship (horizontal, vertical, circular, branching or reciprocal), not a fixed layout. Avoid large cards, shadows and decorative color. Combine prose with compact lists, quotations and analytical figures side by side when their relationship benefits from a shared reading view. Use full-width panels only when the content needs the space; keep short English and Pāli labels together, and stack the blocks naturally on smaller screens. For grouped training lists, use clearly headed groups with real numbered lists where the sequence matters, rather than unstyled tables. Editorial tables use left-aligned headers, consistent cell spacing and fine horizontal rules; wide tables scroll locally, never across the whole page. Keep vocabulary, aligned readers and exercises under their own task-specific styles. Set canonical quotations apart from commentary with an attributed quotation block, an explicit source link and a separately labelled translation when available. Preserve accessible HTML labels and contextual Pāli lookup; cite sources and distinguish interpretive models from canonical sequences.
 
+### Shared sequence and flow component
+
+The approved sequence design uses small hollow nodes and fine straight lines on the surrounding paper, replacing the former alternating bowed arrows for ordinary chains. Reuse `assets/sequence-diagrams.css`, imported through `assets/editorial-theme.css`, rather than copying page-specific CSS or introducing a diagram engine. Retain `ebs-model` on the owning `figure.ebs-flow-figure`; use `ol.ebs-flow-list[role="list"]` and `li.ebs-flow-step`. Optional `ebs-flow-label` and `ebs-flow-term` spans distinguish a readable label from its original-language term. Preserve real links and language attributes inside each step.
+
+```html
+<figure class="ebs-model ebs-flow-figure ebs-flow-short" aria-labelledby="flow-title">
+  <figcaption class="ebs-flow-title" id="flow-title"><!-- existing source-linked figure title --></figcaption>
+  <ol class="ebs-flow-list" role="list">
+    <li class="ebs-flow-step"><span class="ebs-flow-label"><!-- first reviewed step --></span><span class="ebs-flow-connector" aria-hidden="true"></span></li>
+    <li class="ebs-flow-step"><span class="ebs-flow-label"><!-- next reviewed step --></span></li>
+  </ol>
+  <p class="ebs-model-note"><!-- existing citations, qualifications and after-note --></p>
+</figure>
+```
+
+Use `ebs-flow-short` on the owning figure only for a simple chain of at most four steps. CSS infers the two-, three- or four-step layout; the chain becomes horizontal only above an actual container width of 660px. Give each nonfinal step its decorative `ebs-flow-connector` span with `aria-hidden="true"`. Below that width the list remains one vertical chain, including inside a narrow desktop column or Focus composition. Do not wrap a horizontal chain into disconnected rows or change its reading order.
+
+For independent comparisons, use `ebs-flow-compare > .ebs-flow-lane`, with one ordered list per lane and its own source heading where applicable. The template-safe `ebs-flow-compare--2` and `ebs-flow-compare--3` modifiers set two or three step rows for comparisons without an extra heading row; they do not count columns. The approved headed seven-stage comparison uses the shared defaults `--ebs-flow-rows: 8` and `--ebs-flow-steps: 7`; its shorter six-step list uses `ebs-flow-list--six`. These variables and count modifiers belong in the shared CSS, not inline fragment styles. Let subgrid align the actual rows, retaining each lane's independent meaning and source order; never add blank or invented stages to align unequal lists. Comparisons stack into complete independent lanes below a container width of 520px. Use ordinary `div.ebs-flow-heading` wrappers and `h4` headings in page-factory fragments so the markup stays within the existing template contract.
+
+Only `ebs-flow-related` nodes receive a filled ochre marker, and only where the reviewed material establishes close correspondence. Supply a visible `ebs-flow-key` textual legend explaining that correspondence does not mean identical formulas. Keep source-specific wording, distinctions between pleasure and ease or body and mind, and all comparison limits. An event described next belongs in its `ebs-flow-after` note rather than being presented as an equivalent final stage. Do not turn noncausal numbered questions, classifications, branching or reciprocal SVGs, or ordinary tables into sequences. Keep their established structure and appropriate analytical geometry.
+
+Preserve all primary-source URLs and internal fragment destinations, accessible figure labels, contextual Pāli interaction, keyboard focus, active/current states, and the site's colour-only hover and resting source-reference marks. Presentation changes do not authorize a new textual claim or a research-status change. In the Ānāpānasati pilot, edit the independently maintained reader `study/anapanasati/article.html` and the authoritative archive `study/anapanasati/index.html` where each contains the affected figure. Regenerate `research.html` and `sources.html` using `scripts/split-anapanasati-research.mjs`; do not maintain those derived copies by hand.
+
+Keep `assets/sequence-diagrams.css` in the asset fingerprint list in `scripts/template-rules.json`, alongside the shared theme. Existing page generators inherit its import without new rendering engines or wider fragment permissions. Use the existing template synchronizer and, for the pilot, the existing split-view `--check`. Inspect the actual desktop and narrow reading columns, including Focus mode, for intact labels, links, legends, source order and connected lines. Reuse the existing browser smoke/layout checks when available; do not add a test suite merely to distribute a cosmetic change or describe a passing layout check as independent source review.
+
 
 <a id="navigation"></a>
 
