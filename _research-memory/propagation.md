@@ -88,3 +88,23 @@ documented per-target dispositions, not a count of lexical matches.
 
 The workflow generates only artifact files; it does not commit generated queues
 or start AI tasks. No new public visitor interface or publication is required.
+
+## Need-driven routing and bounded reading
+
+The same-run Concept quality audit exports only a compact propagation summary to
+the existing AI Work Minimizer, whose propagation-gates.json includes every
+inventoried page, priority counts and a digest of its pending snapshots. The
+existing cache distinguishes changed from unchanged pending sets. This is a
+supplementary screening signal, not a new task type or a new wake-up channel;
+the existing Saññā and contribution signal scopes stay unchanged. A page may
+have no existing study task but pending propagation screening. The full current
+research-memory artifact is required for substantive work.
+
+Use --priority 1, --priority 2 or --priority 3 to select stronger or broader
+leads. The default lookup presents at most 30 candidates and counts the rest;
+--limit changes the preview, --all expands it and includes reviewed items.
+Priorities and counts are candidates, not scholarly judgments. A large historical
+backlog should be screened in groups by finding, source, section and priority.
+Do not spend an AI call on every lexical match, or silently discard lower-tier
+leads. The same source can be read once and the specific relevance assessed
+for multiple targets; record per-target decisions only when actually assessed.

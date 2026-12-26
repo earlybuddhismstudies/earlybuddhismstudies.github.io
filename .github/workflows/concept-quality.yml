@@ -39,6 +39,7 @@ on:
       - '_maintainers/affective-concepts-priority.md'
       - 'scripts/*task_packets.py'
       - 'scripts/*ai_work_minimizer.py'
+      - 'scripts/*research_propagation.py'
       - 'scripts/minimal_reader.py'
       - 'scripts/*evidence_extraction.py'
       - 'scripts/*parallel_library.py'
@@ -608,12 +609,19 @@ jobs:
           python3 -m unittest discover -s scripts -p test_recurring_formulations.py
           python3 scripts/research_memory.py
           python3 scripts/research_reuse.py
+          python3 scripts/research_propagation.py
           python3 scripts/recurring_formulations.py core.sqlite recurring-formulations
           python3 recurring-formulations/read.py study/jhana/index.html
       - uses: actions/upload-artifact@v4
         with:
           name: recurring-formulations
           path: recurring-formulations/
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: propagation-summary
+          path: research-memory/propagation/summary.json
+          retention-days: 1
           if-no-files-found: error
       - uses: actions/upload-artifact@v4
         with:
@@ -655,6 +663,10 @@ jobs:
         with:
           name: minimizer-memory
           path: research-memory/reuse
+      - uses: actions/download-artifact@v4
+        with:
+          name: propagation-summary
+          path: research-memory/propagation
       - uses: actions/cache/restore@v4
         with:
           path: .minimizer-cache/snapshot.json
@@ -679,3 +691,4 @@ jobs:
         with:
           path: .minimizer-cache/snapshot.json
           key: ai-work-v1-${{ github.ref_name }}-${{ github.run_id }}-${{ github.run_attempt }}
+

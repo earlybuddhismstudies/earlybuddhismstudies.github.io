@@ -24,7 +24,7 @@ HUBS = {'index.html', 'concepts.html', 'concepts-archive.html', 'research.html',
         'comparative-buddhist-studies.html', 'pali/index.html', 'history/index.html',
         'going-forth/index.html', 'quotations.html', 'search.html',
         'about.html', 'project-guide.html', 'faq.html', 'account.html'}
-SKIP = {'nav', 'header', 'footer', 'script', 'style', 'svg', 'noscript'}
+SKIP = {'head', 'nav', 'header', 'footer', 'script', 'style', 'svg', 'noscript'}
 INLINE = re.compile(r'(?<!\w)(DN|MN|SN|AN|SĀ|SA|MĀ|MA|DĀ|DA|EĀ|EA)\s*([0-9]+(?:[.:][0-9]+)*)(?!\w)', re.I)
 
 
@@ -54,7 +54,10 @@ class Body(HTMLParser):
         self.ids = set()
 
     def handle_starttag(self, tag, attrs):
-        if tag in SKIP:
+        attributes = dict(attrs)
+        nav_aside = tag == 'aside' and any(x in (attributes.get('class','')+' '+attributes.get('aria-label','')).lower()
+                                           for x in ('sidebar','navigation','menu'))
+        if tag in SKIP or nav_aside:
             self.hidden.append(tag)
         if self.hidden:
             return
@@ -281,9 +284,11 @@ def build(memory, profiles, read, reviews):
             decision = reviews.get(review_key)
             if decision:
                 used.add(review_key)
-            priority = (1 if finding['retired'] or data.get('recheck') or
-                        any(w.startswith('segment:') for w in why) else
-                        2 if any(w.startswith(('origin', 'discourse:', 'link-1:')) for w in why) else 3)
+            direct = any(w.startswith(('origin','discourse:','segment:','historical-reviewed-target:',
+                                       'superseded-finding:')) for w in why)
+            priority = (1 if any(w.startswith('segment:') for w in why) or
+                        (direct and (finding['retired'] or data.get('recheck'))) else
+                        2 if direct or any(w.startswith('link-1:') for w in why) else 3)
             queue.append(dict(finding=key, page=p, section=nodes[p]['section'],
                               snapshot=snapshot, priority=priority, reasons=sorted(why),
                               status=decision['status'] if decision else 'pending',
@@ -305,6 +310,19 @@ def build(memory, profiles, read, reviews):
                  pages_without_citations=sum(not n['citations'] for n in nodes.values()),
                  pages_without_findings=len(set(nodes)-{r['page'] for r in queue}))
     matched_pages = {r['page'] for r in queue}
+    page_rows, finding_rows = defaultdict(list), defaultdict(list)
+    for r in queue:
+        if r['status'] == 'pending':
+            page_rows[r['page']].append(r)
+            finding_rows[r['finding']].append(r)
+    def brief(rows):
+        return dict(pending=len(rows), priority=dict(Counter(str(r['priority']) for r in rows)),
+                    fingerprint=digest(sorted(r['snapshot'] for r in rows)))
+    summary = dict(revision=stats['revision'],
+                   pages={p:brief(page_rows[p]) for p in nodes},
+                   findings={key:brief(finding_rows[key]) for key in findings})
+    stats['pending_by_priority'] = dict(Counter(str(r['priority']) for r in queue if r['status']=='pending'))
+    stats['pages_with_pending'] = sum(bool(rows) for rows in page_rows.values())
     coverage = [dict(page=p, section=n['section'], reasons=[
                     reason for reason, active in (
                         ('no-registered-origin', p not in by_origin),
@@ -315,7 +333,7 @@ def build(memory, profiles, read, reviews):
     return dict(graph=dict(pages=nodes, findings_by_ref={k:sorted(v) for k,v in by_ref.items()},
                            findings_by_origin={k:sorted(v) for k,v in by_origin.items()}, citations={k:sorted(v) for k,v in refs.items()},
                            concepts={k:sorted(v) for k,v in terms.items()}),
-                findings=findings, queue=queue, consistency=flags, stats=stats,
+                findings=findings, queue=queue, consistency=flags, stats=stats, summary=summary,
                 coverage=coverage, historical_reviews=[r for k,r in reviews.items() if k not in used])
 
 

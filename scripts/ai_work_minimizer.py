@@ -124,6 +124,19 @@ def signal_input(q, state, stats, now):
                 matching_rows=full['metrics']['matching_rows'], projection_digest=work.digest(subset))
 
 
+def propagation_gates(summary, previous, revision):
+    """Separate cross-site routing hints from ownership-bearing queue tasks."""
+    check(summary['revision']==revision,'Mixed propagation revision')
+    out = {}
+    for page,row in sorted(summary['pages'].items()):
+        check(sum(row['priority'].values())==row['pending'],'Incomplete propagation summary')
+        change = delta(previous, page, row['fingerprint'])
+        out[page] = dict(pending=row['pending'], priority=row['priority'], change=change,
+                         gate='no-pending-candidates' if not row['pending'] else
+                              'unchanged-pending' if change=='unchanged' else 'inspect-delta')
+    return out
+
+
 def build():
     q = read('research-queue/index.json')
     state = read('scripts/research-work.json')
@@ -144,6 +157,9 @@ def build():
     groups = read(FORM/'groups.json')
     old = read(CACHE) if CACHE.exists() else {}
     previous = old.get('fingerprints')
+    propagation = read('research-memory/propagation/summary.json')
+    propagation_projection = propagation_gates(propagation,old.get('propagation'),rev)
+    save(OUT/'propagation-gates.json',dict(revision=rev,pages=propagation_projection))
     snapshot = {}
     tasks,units,studies,pages = {},{},defaultdict(list),{}
     by_page = defaultdict(list)
@@ -207,6 +223,7 @@ def build():
     stats['shared_lookups']=stats['parallel_tasks']-len(units)
     gates = {p:gate(by_page[p],tasks,m,q['comparison']=='compared') for p,m in pages.items()}
     stats['gates'] = Counter(gates.values())
+    stats['propagation_gates'] = Counter(v['gate'] for v in propagation_projection.values())
     save(OUT/'gates.json',gates)
     save(OUT/'prior.json',{k:cards[k] for unit in units.values() for k in unit['prior']})
     save(OUT/'stats.json',stats)
@@ -231,6 +248,11 @@ def build():
         for name,ids in meta['memory'].items():
             if ids:
                 lines.append('- '+name+' · '+', '.join(ids))
+        supplemental = propagation_projection.get(page.partition('#')[0])
+        if supplemental:
+            lines += ['', '## Cross-site propagation',
+                      f"{supplemental['pending']} pending candidates; {supplemental['gate']}.",
+                      'Open the matching research-memory propagation lookup for this page and selected finding.']
         if keys:
             lines+=['','## Next decisions in queue order','']
             for t in [tasks[k] for k in keys[:3]]:
@@ -251,10 +273,11 @@ No-new-trigger means no new task signal. Neither gate cancels requested work or 
 Read the requested study first. Confirm the revision, current work state and lease before acting.
 GitHub has completed the technical checks and consolidated shared retrieval. Each study still needs its own assessment.
 Changes are notification filters only. Baseline means no cached comparison. An unchanged or absent row never proves completion.
+See propagation-gates.json for separate cross-site candidate flags, including pages outside the study queue. This does not start new AI jobs or close tasks.
 See changes.json for new or changed IDs, removed keys and earlier queue decisions. Check stats.json for incomplete impact comparisons.
 All paths to other artifacts refer to the same successful run. Check the original witnesses in context.
 """)
-    save(CACHE,dict(revision=rev,fingerprints=snapshot))
+    save(CACHE,dict(revision=rev,fingerprints=snapshot,propagation={p:r['fingerprint'] for p,r in propagation['pages'].items()}))
     print(json.dumps(stats))
     if os.getenv('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:
@@ -264,3 +287,4 @@ All paths to other artifacts refer to the same successful run. Check the origina
 
 if __name__=='__main__':
     build()
+

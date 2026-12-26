@@ -23,6 +23,14 @@ class MinimizerTest(unittest.TestCase):
         m['counts']['open']=1
         self.assertEqual(gate([],{},m,True),'inspect-flags')
 
+    def test_propagation_gate_is_separate_and_revision_bound(self):
+        from ai_work_minimizer import propagation_gates
+        summary=dict(revision='a',pages={'going-forth/a.html':dict(pending=2,priority={'1':1,'3':1},fingerprint='x')})
+        self.assertEqual(propagation_gates(summary,None,'a')['going-forth/a.html']['gate'],'inspect-delta')
+        self.assertEqual(propagation_gates(summary,{'going-forth/a.html':'x'},'a')['going-forth/a.html']['gate'],'unchanged-pending')
+        with self.assertRaises(ValueError):
+            propagation_gates(summary,None,'b')
+
     def test_source(self):
         r=dict(study='concept/x',page='a',stage='finding',edition_check=False,originals={'bilara':'b'},
                finding={'anchor':'id'})
@@ -97,3 +105,4 @@ class SignalInput(unittest.TestCase):
         self.assertIn('blocked',data)
         with self.assertRaises(ValueError):
             checked_input(data,self.q['revision'])
+

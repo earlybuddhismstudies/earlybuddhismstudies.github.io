@@ -7,7 +7,7 @@ class Propagation(unittest.TestCase):
             'study/vitakka/index.html':'<p>Vitakka <a href="https://suttacentral.net/sa615">SĀ 615</a></p>',
             'texts/mn19.html':'<p>Compare SĀ 615.</p>',
             'going-forth/a.html':'<p>Vitakka</p><a href="../study/vitakka/index.html">Study</a>',
-            'history/index.html':'<nav><a href="../study/vitakka/index.html">Menu</a></nav>',
+            'history/index.html':'<aside class="wiki-sidebar"><a href="../study/vitakka/index.html">Vitakka Menu</a></aside>',
             'themes/t.html':'<p><a href="../going-forth/a.html">Context</a></p>',
             'pali/study/guided-lessons.js':'const lesson = "vitakka";',
             'pali/pericopes/t.html':'<p>unrelated</p>',
@@ -53,7 +53,8 @@ class Propagation(unittest.TestCase):
         self.memory['records']['f1']['data']['retired']=True
         data=self.run_build()
         self.assertTrue(data['findings']['f1']['retired'])
-        self.assertTrue(all(r['priority']==1 for r in data['queue'] if r['finding']=='f1'))
+        self.assertTrue(all(r['priority']==1 for r in data['queue'] if r['finding']=='f1' and r['page'] in ('texts/mn19.html','study/vitakka/index.html')))
+        self.assertIn('3',data['stats']['pending_by_priority'])
 
     def test_deterministic(self):
         self.assertEqual(self.run_build(),self.run_build())
