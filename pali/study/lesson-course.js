@@ -1,8 +1,8 @@
-import {normalizeLessonSession} from './lesson-session.js';
+import {normalizeLessonSession} from './lesson-session.js?v=coursebook-1';
 
 const object=value=>value!==null&&typeof value==='object'&&!Array.isArray(value);
 const entry=(map,id)=>object(map)&&Object.hasOwn(map,id)?map[id]:undefined;
-const unfinished=row=>row.session&&row.session.phase!=='complete';
+const unfinished=row=>row.session&&(row.session.phase!=='complete'||!!row.session.review?.active);
 const skipMarker=(lesson,skipped)=>{
  const marker=entry(skipped,lesson.id);
  return object(marker)&&Object.hasOwn(marker,'version')&&Object.hasOwn(marker,'at')

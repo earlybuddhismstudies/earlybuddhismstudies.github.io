@@ -4,11 +4,11 @@ const el=(tag,text='',className='')=>{
  const node=document.createElement(tag);node.textContent=text;node.className=className;return node;
 };
 
-export function createStepDepth(step){
+export function createStepDepth(step,expanded=false){
  const notes=step.studyNotes||[],examples=step.examples||[],table=step.table;
  if(!notes.length&&!examples.length&&!table)return null;
- const details=el('details','','ps-lesson-depth');
- details.append(el('summary','Go deeper'));
+ const details=el(expanded?'div':'details','','ps-lesson-depth');
+ if(!expanded)details.append(el('summary','Go deeper'));
  const content=el('div','','ps-lesson-depth-content');
  for(const note of notes)content.append(el('p',note));
  if(examples.length){

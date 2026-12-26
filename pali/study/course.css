@@ -606,3 +606,33 @@ body[data-view=course] #workspace .ps-lesson-reference-step{margin:1rem 0 1.8rem
  body[data-view=course] #workspace .ps-lesson-comparison th,
  body[data-view=course] #workspace .ps-lesson-comparison td{padding:.5rem .3rem}
 }
+
+/* Coursebook: sustained reading first, then a separate focused practice flow. */
+body[data-view=course] #paper .ps-lesson-chapter{
+ min-width:0;margin:1.75rem 0 2rem;overflow-wrap:break-word;
+}
+body[data-view=course] #paper .ps-lesson-chapter>h2{
+ font:600 clamp(1.8rem,2.4vw,2.2rem)/1.2 var(--ps-serif);margin:0 0 1.15rem;
+}
+body[data-view=course] #paper .ps-lesson-chapter :is(.ps-chapter-section,.ps-chapter-reading){
+ min-width:0;margin:1.65rem 0 0;padding-top:1.05rem;border-top:1px solid var(--ps-rule);
+}
+body[data-view=course] #paper .ps-lesson-chapter :is(.ps-chapter-section,.ps-chapter-reading)>h3{
+ margin:0 0 .75rem;font:600 clamp(1.35rem,2vw,1.65rem)/1.3 var(--ps-serif);color:var(--ps-fg);
+}
+body[data-view=course] #paper .ps-lesson-chapter :is(.ps-chapter-section>p,.ps-lesson-chapter>p,.ps-lesson-depth-content>p):not(.ps-lesson-source,.ps-chapter-example){
+ font:1.125rem/1.76 var(--ps-serif);color:var(--ps-fg);margin:.65rem 0 1rem;
+}
+body[data-view=course] #paper .ps-lesson-chapter .ps-chapter-example{
+ margin:1.1rem 0 .75rem;padding:.2rem 0 .2rem .85rem;border-left:2px solid #c8ae89;
+ font:1.25rem/1.6 var(--ps-serif);color:var(--ps-fg);overflow-wrap:anywhere;
+}
+body[data-view=course] #paper .ps-lesson-chapter .ps-lesson-depth{margin:.75rem 0;padding:0;border:0}
+body[data-view=course] #paper .ps-lesson-chapter .ps-lesson-sources{font:.86rem/1.5 var(--ps-sans);margin:.8rem 0}
+body[data-view=course] #paper .ps-lesson-chapter .ps-lesson-sources>summary{min-height:0;padding:.3rem 0}
+body[data-view=course] #paper .ps-lesson-chapter .ps-lesson-sources p{margin:.3rem 0}
+body[data-view=course] #paper .ps-lesson-chapter .ps-lesson-comparison{max-width:100%;overflow-wrap:anywhere}
+body[data-view=course] #paper .ps-lesson-reference .ps-lesson-chapter{margin:1rem 0 0}
+@media(max-width:600px){
+ body[data-view=course] #paper .ps-lesson-chapter :is(.ps-chapter-section>p,.ps-lesson-chapter>p,.ps-lesson-depth-content>p):not(.ps-lesson-source,.ps-chapter-example){font-size:1.05rem}
+}

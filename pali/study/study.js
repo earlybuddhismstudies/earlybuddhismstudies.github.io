@@ -10,9 +10,9 @@ import {data,openStudy,lookup,verses,norm,words} from '/assets/pali-db.js';
 import {createAnswerExercise} from './course-exercise.js?v=lesson-1';
 import {nextCourseItem,postponeCourseItems,resumeCourseItems,deferredCourseItems} from './course-queue.js?v=controls-1';
 import {guidedLessons} from './guided-lessons.js?v=language-only-1';
-import {normalizeLessonSession,startLessonSession} from './lesson-session.js?v=1';
-import {lessonCourseProgress,recommendedLesson,followingLesson,skipLesson,restoreLesson} from './lesson-course.js?v=skip-1';
-import {createCourseOverview,createLessonOverview,createGuidedLesson,lessonSources} from './guided-lesson-ui.js?v=language-only-1';
+import {normalizeLessonSession,startLessonSession,lessonQuestion} from './lesson-session.js?v=coursebook-1';
+import {lessonCourseProgress,recommendedLesson,followingLesson,skipLesson,restoreLesson} from './lesson-course.js?v=coursebook-1';
+import {createCourseOverview,createLessonOverview,createGuidedLesson,lessonSources} from './guided-lesson-ui.js?v=coursebook-1';
 const $=id=>document.getElementById(id),app=$('app'),source=$('source');
 const params=new URLSearchParams(location.search);
 const tools={home:'Overview',course:'Guided course',lesson:'Course unit',practice:'Skill practice',studio:'Sutta Reading',knowledge:'My knowledge',read:'Reading trainer',words:'Personal vocabulary',ready:'Reading readiness',grammar:'Grammar',build:'Sentence builder',translate:'Translation',listen:'Listening'};
@@ -422,14 +422,15 @@ function saveLessonSession(session,id=currentLesson().id){
  state.lessonId=id;state.lessonSessions??={};state.lessonSessions[id]=session;return save();
 }
 function renderLesson(){
- render();const target=$('lesson-heading')||$('course-question')||headline;target.tabIndex=-1;target.focus({preventScroll:true});
+ render();const target=$('lesson-heading')||$('course-question')||headline;target.tabIndex=-1;target.focus({preventScroll:true});target.scrollIntoView?.({block:'start'});
 }
-function beginLesson(id=currentLesson().id){
+function beginLesson(id=currentLesson().id,startPractice=false){
  const lesson=guidedLessons.find(item=>item.id===id);if(!lesson)return;
  state.lessonSkipped=restoreLesson(state.lessonSkipped,id);
  const previous=currentLessonSession(lesson);
  if(previous){state.lessonHistory??={};state.lessonHistory[lesson.id]??=[];state.lessonHistory[lesson.id].push(previous)}
- saveLessonSession(startLessonSession(lesson),lesson.id);
+ const session=startLessonSession(lesson);
+ saveLessonSession(startPractice?lessonQuestion(session):session,lesson.id);
  if(tab==='lesson')renderLesson();else location.hash='lesson';
 }
 // Internal lesson navigation keeps the live profile in memory if storage is
@@ -470,7 +471,7 @@ function lesson(){
  showLessonNotice();
  const canSkip=!courseProgress().find(item=>item.lesson.id===current.id)?.completed;
  if(!session){
-  add(createLessonOverview({lesson:current,session,history,onStart:()=>beginLesson(current.id),onResume:()=>openLesson(current.id),onSkip:canSkip?()=>skipCourseUnit(current.id):null}));return
+  add(createLessonOverview({lesson:current,session,history,onStart:()=>beginLesson(current.id,true),onResume:()=>openLesson(current.id),onSkip:canSkip?()=>skipCourseUnit(current.id):null}));return
  }
  const next=followingLesson(guidedLessons,current.id,state.lessonSkipped);
  add(createGuidedLesson({lesson:current,session,history,courseProgress:courseProgress(),nextLesson:next,
