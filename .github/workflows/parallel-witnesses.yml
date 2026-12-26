@@ -10,6 +10,11 @@ on:
       - 'scripts/test_nikaya_witnesses.py'
       - 'scripts/sanskrit_review.py'
       - 'scripts/test_sanskrit_review.py'
+      - 'scripts/parallel_corpus.py'
+      - 'scripts/test_parallel_corpus.py'
+      - '_research-memory/primary-sources.json'
+      - 'scripts/primary_text_corpus.py'
+      - 'scripts/index-cbeta-parallels.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -62,3 +67,81 @@ jobs:
           name: sanskrit-review
           path: sanskrit-review.json
           if-no-files-found: error
+  integrated:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Materialize reviewed source registry locally
+        run: |
+          python3 scripts/primary_text_corpus.py stage /tmp/primary-sources --local
+          git -C /tmp/primary-sources/sc-data sparse-checkout add relationship
+          git -C /tmp/primary-sources/bilara sparse-checkout add variant/pli/ms/sutta variant/pli/ms/vinaya variant/lzh/sct/sutta
+      - name: Validate source locations and source-only variant index
+        run: |
+          python3 -m unittest discover -s scripts -p test_parallel_corpus.py
+          mkdir -p parallel-corpus
+          python3 scripts/build-parallel-index.py /tmp/primary-sources/sc-data parallel-corpus/parallel-index.json
+          python3 scripts/parallel_corpus.py build --sources /tmp/primary-sources --index parallel-corpus/parallel-index.json --output parallel-corpus
+          python3 scripts/parallel_corpus.py lookup parallel-corpus mn118:17.2 > /tmp/parallel-lookup.json
+          python3 -c 'import json; d=json.load(open("/tmp/parallel-lookup.json")); assert d["relations"] and d["variants"]'
+      - name: Validate real local-only primary text retrieval without exporting text
+        run: |
+          mkdir -p /tmp/local-primary
+          python3 scripts/build-corpus-index.py /tmp/primary-sources/bilara /tmp/local-primary/corpus.sqlite
+          python3 scripts/primary_text_corpus.py build --local --bilara /tmp/primary-sources/bilara --sc-data /tmp/primary-sources/sc-data --cbeta /tmp/primary-sources/cbeta --output /tmp/local-primary
+          python3 scripts/primary_text_corpus.py search /tmp/local-primary --text 法 --lang lzh --limit 5 > /tmp/chinese-query.json
+          python3 -c 'import json; d=json.load(open("/tmp/chinese-query.json")); assert d["mode"]=="local-only" and d["hits"]'
+      - name: Review historical source dependencies against current EBS graph
+        run: |
+          python3 scripts/research_memory.py
+          python3 scripts/research_propagation.py
+          python3 scripts/parallel_corpus.py review parallel-corpus --graph research-memory/propagation --output historical-source-review.json
+      - name: Package metadata only
+        run: |
+          mkdir -p parallel-release
+          tar -czf parallel-release/parallel-corpus.tar.gz -C parallel-corpus catalog.json variants.json stats.json parallel-index.json
+          cp parallel-corpus/stats.json parallel-release/
+          fingerprint=$(sha256sum _research-memory/primary-sources.json scripts/parallel_corpus.py scripts/index-cbeta-parallels.py scripts/build-parallel-index.py | sha256sum | cut -c1-20)
+          echo "parallel-corpus-v1-$fingerprint" > parallel-release/tag.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: parallel-corpus-metadata
+          path: parallel-release/
+          retention-days: 90
+      - uses: actions/upload-artifact@v4
+        with:
+          name: historical-source-review
+          path: historical-source-review.json
+          retention-days: 90
+  archive:
+    needs: integrated
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: parallel-corpus-archive
+      cancel-in-progress: false
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: parallel-corpus-metadata
+          path: parallel-release
+      - name: Archive pinned metadata
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          tag=$(cat parallel-release/tag.txt)
+          if state=$(gh release view "$tag" --json isDraft --jq .isDraft 2>/dev/null); then
+            if [ "$state" = false ]; then
+              echo "Archive already exists for these inputs."
+              exit 0
+            fi
+          else
+            gh release create "$tag" --target "$GITHUB_SHA" --draft --latest=false --title "Parallel Corpus metadata — $tag" --notes "Version-pinned direct relations, source locations and apparatus metadata only. No raw restricted texts, inferred alignment or automatic evidence judgment. See stats.json and the EBS source registry."
+          fi
+          gh release upload "$tag" parallel-release/parallel-corpus.tar.gz parallel-release/stats.json --clobber
+          gh release edit "$tag" --draft=false --latest=false

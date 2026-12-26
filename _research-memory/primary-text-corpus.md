@@ -36,3 +36,5 @@ When a text bears on earlier EBS findings, extract the existing research propaga
     python3 scripts/primary_text_corpus.py search primary-corpus --ref mn118:17.2 --graph research-memory/propagation --graph-revision EXPECTED_EBS_SHA
 
 This reuses the established graph across EBS sections, distinguishes exact reference matches from broad discourse leads, and stops on a graph revision mismatch. Inspect the existing findings and propagation queue, including contrary evidence, before approving or editing any page; use the existing review ledger to record outcomes. No finding status, evidence grade, or page changes merely because a passage matches. This is a read-only link from sources to the existing research graph, not a second graph or another scheduled workload.
+
+For direct parallel witness locations, apparatus and historical source-review leads, use [Parallel corpus](parallel-corpus.md). Its metadata archive is separate from the local-only raw sources; no restricted transcriptions are published.
