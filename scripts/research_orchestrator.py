@@ -94,7 +94,7 @@ def build(args: argparse.Namespace) -> dict[str, Any]:
     packet = {
         "schema_version": 1,
         "decision": decision,
-        "selected_task": selected,
+        "selected_task": ({key: selected.get(key) for key in ("task_key", "study", "category", "status", "action", "next_step", "snapshot_id", "dependency_hash")} if selected else None),
         "candidate_count": len(candidates),
         "action": action,
         "scope": {"study": args.study, "category": args.category},
