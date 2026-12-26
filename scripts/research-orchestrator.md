@@ -32,3 +32,7 @@ empty queue.
 The first implementation deliberately remains read-only. Future extensions
 should call the established scripts and artifacts instead of duplicating their
 state.
+
+## Compact handoff
+
+The orchestrator artifact contains only the task summary, selected department, bounded instructions and a pointer to the separate `research-context` artifact. It does not duplicate full source files. Open the full context only after checking `start.md`, `manifest.json` and `context-pointer.json`, and then read only the required complete source or editorial file.
