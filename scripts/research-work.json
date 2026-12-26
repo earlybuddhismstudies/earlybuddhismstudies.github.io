@@ -1,5 +1,5 @@
 {
-  "revision": 5,
+  "revision": 6,
   "schema_version": 1,
   "tasks": {
     "0d8e41db520e5780c907884f60ef610f44f0fd7a9fde4e2a9b0b55a3ce7cc7b0": {
@@ -227,34 +227,83 @@
             "study/sanna/index.html"
           ],
           "revision": 5
+        },
+        {
+          "checkpoint": {
+            "action": "Check uncited lexical candidates in context",
+            "blockers": [],
+            "category": "register",
+            "completion": null,
+            "dependency_hash": "85cca9155dc436db52f26ebb6b7c803a473de6ec26d18b1c46e198267ffbd9f0",
+            "dependency_scope": "study-fallback",
+            "last_verified": {
+              "at": "2026-12-26T18:50:25Z",
+              "dependency_hash": "85cca9155dc436db52f26ebb6b7c803a473de6ec26d18b1c46e198267ffbd9f0",
+              "queue_revision": "94c4158eabb8e6ba8b778ca4adc269a886ab3b19",
+              "references": [
+                "sn8.4:3.1",
+                "study/sanna/research.html#sanna-sn8-attestations",
+                "study/sanna/occurrences.html#SAN-A035",
+                "study/sanna/formulations.html#SAN-F027",
+                "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T02/T02n0125.xml#L14661",
+                "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T02/T02n0100.xml#L8162",
+                "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T02/T02n0099.xml#L30433"
+              ],
+              "snapshot_id": "6c74ec8935522cd9a2a007c248aefacafd61c7ae2338798adeca2637f14f5355",
+              "summary": "At 94c4158eabb8e6ba8b778ca4adc269a886ab3b19 read SN 8.4 and the three full CBETA divisions SĀ 1214, SĀ² 230 and EĀ 35.9. Verified ten linked passage records and ten reader entries, including the distinction between nimitta in SN 8.4:3.3 and 淨想 in the two Saṃyukta replies. EĀ wording and its later similes are recorded independently. Structural and source checks passed."
+            },
+            "next_step": "SN 11.9:3.5 (paṭikūlasaññino). Read the entire pinned discourse, establish voice and verse context, check the exact bounds and eligibility of the ja522 lead, then link the attestation and formulation. Retain the SN 1–4 gaps, wider morphological screening, DN/MN/SN 22 backfill and further non-Pāli witnesses. Skip the previously recorded SN 7.6 and three reply-verse segments.",
+            "queue_revision": "94c4158eabb8e6ba8b778ca4adc269a886ab3b19",
+            "snapshot_id": "6c74ec8935522cd9a2a007c248aefacafd61c7ae2338798adeca2637f14f5355",
+            "status": "paused",
+            "study": "concept/sanna",
+            "unreviewed_notes": [
+              "sag 3.1–3.5 is a relation lead without a mapped witness here. Check independently. The EĀ expressions 想像念, 想念, 亂想 and 思想 remain lexical questions. Earlier backfill and witness gaps remain open."
+            ],
+            "updated_at": "2026-12-26T18:50:25Z"
+          },
+          "lease": null,
+          "operation": "checkpoint",
+          "owner": "scheduled-concepts",
+          "reason": "",
+          "references": [
+            "sn8.4:3.1",
+            "study/sanna/research.html#sanna-sn8-attestations",
+            "study/sanna/occurrences.html#SAN-A035",
+            "study/sanna/formulations.html#SAN-F027",
+            "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T02/T02n0125.xml#L14661",
+            "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T02/T02n0100.xml#L8162",
+            "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T02/T02n0099.xml#L30433"
+          ],
+          "revision": 6
         }
       ],
       "last_verified": {
-        "at": "2026-12-25T01:31:40Z",
-        "dependency_hash": "7e9d539dde95ccdc8d5033015bb10ca5ae5d2c0306d8b001e4764383d42cc2cd",
-        "queue_revision": "257f7489bb031b3c37113319d05aed545d3e9012",
+        "at": "2026-12-26T18:50:25Z",
+        "dependency_hash": "85cca9155dc436db52f26ebb6b7c803a473de6ec26d18b1c46e198267ffbd9f0",
+        "queue_revision": "94c4158eabb8e6ba8b778ca4adc269a886ab3b19",
         "references": [
-          "study/sanna/research.html#sanna-sn6-attestations"
+          "sn8.4:3.1",
+          "study/sanna/research.html#sanna-sn8-attestations",
+          "study/sanna/occurrences.html#SAN-A035",
+          "study/sanna/formulations.html#SAN-F027",
+          "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T02/T02n0125.xml#L14661",
+          "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T02/T02n0100.xml#L8162",
+          "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T02/T02n0099.xml#L30433"
         ],
-        "snapshot_id": "35d2761a0fc3b2fa9c4d6d93ae8353f78bb97e242750ff0dc3f0f2444d482e36",
-        "summary": "Imported the existing published continuation point from study/sanna/research.html#sanna-sn6-attestations at commit 257f7489bb031b3c37113319d05aed545d3e9012. Verification was limited to that log entry; no new source review, independent witness check or completed research is recorded."
+        "snapshot_id": "6c74ec8935522cd9a2a007c248aefacafd61c7ae2338798adeca2637f14f5355",
+        "summary": "At 94c4158eabb8e6ba8b778ca4adc269a886ab3b19 read SN 8.4 and the three full CBETA divisions SĀ 1214, SĀ² 230 and EĀ 35.9. Verified ten linked passage records and ten reader entries, including the distinction between nimitta in SN 8.4:3.3 and 淨想 in the two Saṃyukta replies. EĀ wording and its later similes are recorded independently. Structural and source checks passed."
       },
-      "lease": {
-        "acquired_at": "2026-12-26T18:40:57Z",
-        "expires_at": "2026-12-26T19:00:57Z",
-        "owner": "scheduled-concepts",
-        "token": "53fd7084d6306a6f4abd27f92ce71c1a"
-      },
-      "next_step": "SN 8.4:3.1 (Pāli root and Chinese parallels SĀ 1214, SĀ² 230, EĀ 35.9 were inspected preliminarily; register and comparative formulation work remain), then SN 11.9:3.5. Skip SN 7.6 and the three newly recorded reply-verse segments during later backfill. Earlier SN 1–4 gaps, wider morphological screening, the rest of the DN/MN/SN 22 segment-level backfill and additional non-Pāli witnesses remain open.",
-      "queue_revision": "aab15e9110acccc176f8dbfefad9d5cb54e937ee",
+      "lease": null,
+      "next_step": "SN 11.9:3.5 (paṭikūlasaññino). Read the entire pinned discourse, establish voice and verse context, check the exact bounds and eligibility of the ja522 lead, then link the attestation and formulation. Retain the SN 1–4 gaps, wider morphological screening, DN/MN/SN 22 backfill and further non-Pāli witnesses. Skip the previously recorded SN 7.6 and three reply-verse segments.",
+      "queue_revision": "94c4158eabb8e6ba8b778ca4adc269a886ab3b19",
       "snapshot_id": "6c74ec8935522cd9a2a007c248aefacafd61c7ae2338798adeca2637f14f5355",
-      "status": "in_progress",
+      "status": "paused",
       "study": "concept/sanna",
       "unreviewed_notes": [
-        "The log reports preliminary inspection of the Pāli root and SĀ 1214, SĀ² 230 and EĀ 35.9 for SN 8.4:3.1. Register and comparative formulation work remain open; this import does not independently verify those witnesses.",
-        "Open work retained from the log: earlier SN 1–4 gaps, wider morphological screening, the rest of the DN/MN/SN 22 segment-level backfill and additional non-Pāli witnesses. Preserve the instruction to skip SN 7.6 and the three newly recorded reply-verse segments during later backfill."
+        "sag 3.1–3.5 is a relation lead without a mapped witness here. Check independently. The EĀ expressions 想像念, 想念, 亂想 and 思想 remain lexical questions. Earlier backfill and witness gaps remain open."
       ],
-      "updated_at": "2026-12-26T18:40:57Z"
+      "updated_at": "2026-12-26T18:50:25Z"
     }
   }
 }
