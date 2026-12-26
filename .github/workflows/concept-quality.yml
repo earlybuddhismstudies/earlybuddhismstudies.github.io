@@ -129,6 +129,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
+          retention-days: 7
           name: concept-definitions
           path: concept-definitions.json
           if-no-files-found: warn
@@ -136,12 +137,14 @@ jobs:
       - run: python3 scripts/check_concept_parallels.py
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: concept-parallels
           path: concept-parallels.json
           if-no-files-found: error
       - uses: actions/upload-artifact@v4
         if: always()
         with:
+          retention-days: 7
           name: concept-quality
           path: concept-quality.json
           if-no-files-found: warn
@@ -163,6 +166,7 @@ jobs:
           if-no-files-found: error
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: parallel-gaps
           path: parallel-gaps.json
           if-no-files-found: error
@@ -170,6 +174,7 @@ jobs:
       - run: python3 scripts/check_research_status.py
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: research-status
           path: research-status.json
           if-no-files-found: error
@@ -177,6 +182,7 @@ jobs:
       - run: python3 scripts/inventory_comparisons.py
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: comparison-inventory
           path: comparison-inventory.json
           if-no-files-found: error
@@ -232,6 +238,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
+          retention-days: 7
           name: hypothesis-evidence
           path: hypothesis-evidence.json
           if-no-files-found: warn
@@ -247,6 +254,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: ${{ !cancelled() && hashFiles('review-brief/index.json') != '' }}
         with:
+          retention-days: 7
           name: review-brief
           path: review-brief/
           if-no-files-found: error
@@ -257,6 +265,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
+          retention-days: 7
           name: concept-registers
           path: concept-registers.json
           if-no-files-found: warn
@@ -264,6 +273,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
+          retention-days: 7
           name: all-registers
           path: all-registers.json
           if-no-files-found: warn
@@ -286,18 +296,21 @@ jobs:
           python3 scripts/source_verification.py "$PREVIOUS"
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: source-verification
           path: source-verification.json
           if-no-files-found: error
       - uses: actions/upload-artifact@v4
         if: always()
         with:
+          retention-days: 7
           name: concept-quotes
           path: concept-quotes.json
           if-no-files-found: warn
       - uses: actions/upload-artifact@v4
         if: always()
         with:
+          retention-days: 7
           name: concept-sources
           path: concept-sources.json
           if-no-files-found: error
@@ -317,6 +330,7 @@ jobs:
       - run: python3 scripts/prioritize_parallel_gaps.py
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: parallel-priorities
           path: parallel-priorities.json
           if-no-files-found: error
@@ -332,6 +346,7 @@ jobs:
           python3 scripts/research_overview.py
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: research-overview
           path: |
             research-overview.json
@@ -345,6 +360,7 @@ jobs:
         run: python3 scripts/concept_briefs.py
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: concept-briefs
           path: concept-briefs/
           if-no-files-found: error
@@ -367,6 +383,7 @@ jobs:
           if-no-files-found: error
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: research-database
           path: research-database/
           if-no-files-found: error
@@ -381,6 +398,7 @@ jobs:
           python3 scripts/research_impact.py
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: research-impact
           path: research-impact/
           if-no-files-found: error
@@ -401,6 +419,7 @@ jobs:
           python3 scripts/definition_summaries.py
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: definition-summaries
           path: definition-summaries/
           if-no-files-found: error
@@ -422,11 +441,13 @@ jobs:
           python3 scripts/parallel_library.py
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: parallel-library
           path: parallel-library/
           if-no-files-found: error
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: research-queue
           path: research-queue/
           if-no-files-found: error
@@ -437,6 +458,7 @@ jobs:
           python3 scripts/task_packets.py
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: task-packets
           path: task-packets/
           if-no-files-found: error
@@ -447,11 +469,13 @@ jobs:
           python3 scripts/research_work.py build --queue research-queue/index.json --state scripts/research-work.json --out research-work-sanna --study concept/sanna --category register --expected-queue-revision "$GITHUB_SHA"
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: research-work
           path: research-work/
           if-no-files-found: error
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: research-work-sanna
           path: research-work-sanna/
           if-no-files-found: error
@@ -490,18 +514,21 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
+          retention-days: 7
           name: research-context
           path: ${{ runner.temp }}/research-context/
           if-no-files-found: warn
       - uses: actions/upload-artifact@v4
         if: always()
         with:
+          retention-days: 7
           name: research-context-sanna
           path: ${{ runner.temp }}/research-context-sanna/
           if-no-files-found: warn
       - uses: actions/upload-artifact@v4
         if: always() && (inputs.context_study || inputs.context_category || inputs.context_uids)
         with:
+          retention-days: 7
           name: research-context-selected
           path: ${{ runner.temp }}/research-context-selected/
           if-no-files-found: warn
@@ -538,11 +565,13 @@ jobs:
           python3 scripts/agama_definitions.py /tmp/cbeta definition-summaries agama-definitions context-sanna relations/parallel-index.json checkpoint-witnesses
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: agama-definitions
           path: agama-definitions/
           if-no-files-found: error
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: checkpoint-witnesses
           path: checkpoint-witnesses/
           if-no-files-found: error
@@ -571,6 +600,7 @@ jobs:
           python3 scripts/indic_definitions.py sc-data definition-summaries research-relations/parallel-index.json indic-tibetan-definitions
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: indic-tibetan-definitions
           path: indic-tibetan-definitions/
           if-no-files-found: error
@@ -604,6 +634,7 @@ jobs:
           python3 scripts/compare_definitions.py
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: definition-comparisons
           path: definition-comparisons/
           if-no-files-found: error
@@ -634,11 +665,13 @@ jobs:
           python3 recurring-formulations/read.py study/jhana/index.html
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: segment-memory
           path: segment-memory/
           if-no-files-found: error
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: recurring-formulations
           path: recurring-formulations/
           if-no-files-found: error
@@ -740,6 +773,7 @@ jobs:
           PY
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: ai-work-minimizer
           path: ai-work-minimizer/
           if-no-files-found: error
@@ -751,11 +785,13 @@ jobs:
           retention-days: 7
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: signal-input-sanna
           path: signal-input-sanna/input.json
           if-no-files-found: error
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: research-budget
           path: research-budget/
           if-no-files-found: error
