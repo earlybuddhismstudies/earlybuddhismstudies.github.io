@@ -190,7 +190,7 @@ function otherPractice(){
  return section;
 }
 
-export function createCourseOverview({progress,lesson,onChoose,onContinue,onSkip,onRestore,reviewPanel,track,tracks=[],onTrack}){
+export function createCourseOverview({progress,lesson,onChoose,onContinue,onSkip,onRestore,reviewPanel,adaptivePanel,track,tracks=[],onTrack}){
  const section=el('section','','ps-course ps-lesson-home ps-lesson-course');
  const completed=progress.filter(row=>row.completed).length,skipped=progress.filter(row=>row.skipped).length,row=progress.find(row=>row.lesson.id===lesson?.id);
  const continuing=row?.session&&(row.session.phase!=='complete'||hasActive(row.session)),allComplete=completed===progress.length;
@@ -209,6 +209,7 @@ export function createCourseOverview({progress,lesson,onChoose,onContinue,onSkip
  summary.append(el('p',completed+' of '+progress.length+' first practice rounds completed'+(skipped?' · '+skipped+' skipped':''),'ps-lesson-saved'),bar);section.append(summary);
  if(totalVaried)section.append(el('p',passedVaried+'/'+totalVaried+' additional assessed exercises passed · '+reviewedTranslations+'/'+totalTranslations+' free responses self-reviewed','ps-lesson-meta'));
  if(track?.id==='advanced'){const p=progress.map(row=>fullReadingProgress(row.lesson,row.session));section.append(el('p',p.reduce((n,x)=>n+x.reviewed,0)+'/'+p.reduce((n,x)=>n+x.total,0)+' full-discourse passage translations reviewed','ps-lesson-result'))}
+ if(adaptivePanel)section.append(adaptivePanel);
  if(reviewPanel)section.append(reviewPanel);
  const next=el('section','','ps-lesson-recommended');
  if(lesson){

@@ -18,9 +18,11 @@ import {courseTracks} from './course-outline.js?v=verse-1';
 const allGuidedLessons=[...guidedLessons,...intermediateLessons,...fullReadingLessons];
 import {normalizeLessonSession,startLessonSession,lessonQuestion} from './lesson-session.js?v=verse-1';
 import {lessonCourseProgress,recommendedLesson,followingLesson,skipLesson,restoreLesson} from './lesson-course.js?v=verse-1';
-import {createCourseOverview,createLessonOverview,createGuidedLesson,lessonSources} from './guided-lesson-ui.js?v=verse-1';
+import {createCourseOverview,createLessonOverview,createGuidedLesson,lessonSources} from './guided-lesson-ui.js?v=adaptive-1';
 import {buildGuidedBanks,introducedSkills,guidedReviewSummary,uniqueSkills,skillAssessmentEvents} from './lesson-skill-map.js?v=1';
 import {createGuidedReviewPanel,createLessonWordBank} from './lesson-skill-ui.js?v=verse-1';
+import {courseGrammarEvidence} from './adaptive-grammar.js?v=1';
+import {createAdaptiveGrammarPanel} from './adaptive-grammar-ui.js?v=1';
 import {createTypedInflectionExercise} from './typed-inflection-ui.js?v=1';
 const $=id=>document.getElementById(id),app=$('app'),source=$('source');
 const params=new URLSearchParams(location.search);
@@ -494,9 +496,10 @@ function courseReviewItems(progress=lessonCourseProgress(allGuidedLessons,state.
 function course(){
  const lesson=courseRecommendation(),progress=courseProgress();
  const reviewPanel=createGuidedReviewPanel({items:courseReviewItems(),status:skill,deferred:state.courseDeferred,onPractice:items=>launchGuidedSkills(items,'course')});
+ const adaptivePanel=createAdaptiveGrammarPanel({evidence:courseGrammarEvidence(allGuidedLessons,state.lessonSessions,state.lessonHistory,state.lessonSkipped),raw:state.adaptiveGrammar,onChange:next=>{state.adaptiveGrammar=next;save()}});
  showLessonNotice();
  const tracks=courseTracks.map(track=>({track,completed:lessonCourseProgress(trackLessons(allGuidedLessons,track),state.lessonSessions,state.lessonHistory,state.lessonSkipped).filter(row=>row.completed).length}));
- add(createCourseOverview({progress,lesson,reviewPanel,track:activeTrack(state),tracks,onTrack:id=>{lessonNotice=null;selectCourseTrack(state,id);save();render()},onChoose:id=>{lessonNotice=null;openLesson(id)},onContinue:()=>{if(lesson)openLesson(lesson.id,true)},onSkip:skipCourseUnit,onRestore:restoreCourseUnit}));
+ add(createCourseOverview({progress,lesson,reviewPanel,adaptivePanel,track:activeTrack(state),tracks,onTrack:id=>{lessonNotice=null;selectCourseTrack(state,id);save();render()},onChoose:id=>{lessonNotice=null;openLesson(id)},onContinue:()=>{if(lesson)openLesson(lesson.id,true)},onSkip:skipCourseUnit,onRestore:restoreCourseUnit}));
 }
 function lesson(){
  const current=currentLesson(),session=currentLessonSession();

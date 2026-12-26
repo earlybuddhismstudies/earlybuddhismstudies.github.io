@@ -719,3 +719,16 @@ body[data-view=course] #workspace .ps-full-reading-tasks button{text-align:left}
 
 /* Preserve verse lineation, with a little breathing room between stanzas. */
 .ps-verse-stanza{margin:0 0 1.15em;line-height:1.75}.ps-verse-stanza:last-child{margin-bottom:0}.ps-verse-stanza .ps-lesson-translation{margin:0}
+
+/* Adaptive grammar: reuse the course reading palette and keep controls readable. */
+.ps-adaptive-content{padding:.35rem 0 1rem;min-width:0}
+.ps-adaptive-content h3{margin:.65rem 0}
+.ps-adaptive-picker{display:grid;grid-template-columns:1fr auto;gap:.6rem;align-items:end;margin:1rem 0;min-width:0}
+.ps-adaptive-picker>label{grid-column:1/-1;font-weight:600}
+.ps-adaptive-picker>select{min-width:0;width:100%;padding:.55rem;border:1px solid var(--ps-rule);border-radius:.35rem;background:#fff;color:var(--ps-fg);font:inherit}
+.ps-adaptive-choices{border:0;padding:0;margin:0;min-width:0;display:grid;gap:.4rem}
+.ps-adaptive-choices legend{margin-bottom:.5rem;font-weight:600}
+.ps-adaptive-choice{display:flex;align-items:flex-start;gap:.6rem;padding:.65rem .8rem;border:1px solid var(--ps-rule);border-radius:.35rem;cursor:pointer;overflow-wrap:anywhere}
+.ps-adaptive-choice input[type=radio]{width:auto!important;min-height:0!important;flex:0 0 auto;margin:.28rem 0 0}
+.ps-adaptive-choice:has(input:checked){border-color:var(--ps-gold);background:#f8f2e7}
+@media(max-width:520px){.ps-adaptive-picker{grid-template-columns:1fr}}
