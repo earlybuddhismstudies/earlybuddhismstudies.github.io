@@ -42,3 +42,37 @@ class Gaps(unittest.TestCase):
     def test_article_labels(self):
         html = '<nav><small>MN 1</small></nav><article><small>NIB-352 · SĀ 40 / SN22.53</small><h2>MĀ 210 and MN 44</h2></article><h2>DN 1</h2>'
         self.assertEqual(set(References(html).refs), {'sa40','sn22.53','ma210','mn44'})
+
+
+class AlternateCollections(unittest.TestCase):
+    def test_collection_identity(self):
+        html='<p>SN 8.4 / SĀ 230 / SĀ² 230–231 / SĀ³ 15</p>'
+        self.assertEqual(set(References(html).refs),{'sn8.4','sa230','sa-2.230','sa-2.231','sa-3.15'})
+
+    def test_links_and_anchor_scope(self):
+        edges=[('sn8.4','full','sa-2.230'),('sa-2.230','full','sn8.4'),
+               ('sn8.4#1','partial','sa-3.15'),('sn8.4','mentions','sa-2.99'),
+               ('sn8.4','full','sa-2x230')]
+        html='<p>SN 8.4 <a href="https://suttacentral.net/sa-2.230">text</a></p><p>SĀ 15</p>'
+        result=assess([('page',html)],{'sn8.4':edges})
+        self.assertEqual([(p['witness'],p['status'],p['scopes']) for p in result['pairs']],
+                         [('sa-2.230','same-block',['unanchored']),('sa-3.15','not-detected',['section'])])
+        self.assertEqual(len(result['excluded']),2)
+
+    def test_editions_and_pair_paths(self):
+        from check_research_status import stage
+        from research_dependencies import discourse
+        from parallel_library import pair_path
+        for uid,code in [('sa-2.230','0100'),('sa-3.15','0101')]:
+            self.assertEqual(discourse('https://suttacentral.net/'+uid),uid)
+            self.assertEqual(pair_path('sn8.4',uid),'pairs/sn8.4/'+uid+'.json')
+            url='https://github.com/cbeta-org/xml-p5/blob/'+'c'*40+'/T/T02/T02n'+code+'.xml#L10-L12'
+            item=dict(base='sn8.4',witness=uid,originals=dict(bilara='f'*40,
+                pali='https://suttacentral.net/sn8.4/pli/ms#3.1',chinese=[url]))
+            self.assertEqual(stage(item,''),'originals')
+            item['originals']['chinese']=[url.replace(code,'0099')]
+            with self.assertRaises(ValueError):
+                stage(item,'')
+        for bad in ['sa-2../bad','sa-4.1','sa-2','sa-2.3.4']:
+            with self.assertRaises(ValueError):
+                pair_path('sn8.4',bad)

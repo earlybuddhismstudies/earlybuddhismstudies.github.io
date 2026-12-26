@@ -9,15 +9,16 @@ from urllib.parse import urlsplit
 from check_concept_parallels import ROOT, Leads
 
 BASE = re.compile(r'(?:mn|dn)\d+|(?:an|sn)\d+\.\d+')
-WITNESS = re.compile(r'(?:ma|sa|ea|da|sf|t|uv)\d+(?:\.\d+)?[a-z]?')
-REF = re.compile(r'\b(DN|MN|AN|SN|MĀ|SĀ|EĀ|DĀ|SF|T|Uv)\s*(\d+(?:\.\d+)?[a-z]?)(?:\s*[-–—]\s*(\d+(?:\.\d+)?))?\b', re.I)
+WITNESS = re.compile(r'(?:sa-[23]\.\d+|(?:ma|sa|ea|da|sf|t|uv)\d+(?:\.\d+)?[a-z]?)')
+REF = re.compile(r'\b(DN|MN|AN|SN|MĀ|SĀ²|SĀ³|SĀ|EĀ|DĀ|SF|T|Uv)\s*(\d+(?:\.\d+)?[a-z]?)(?:\s*[-–—]\s*(\d+(?:\.\d+)?))?\b', re.I)
 
 
 def citations(body, links):
     for prefix, number, end in REF.findall(normalize('NFC', body)):
-        uid = prefix.lower().replace('ā', 'a') + number.lower()
+        stem = {'sā²':'sa-2.', 'sā³':'sa-3.'}.get(prefix.lower(),prefix.lower().replace('ā','a'))
+        uid = stem + number.lower()
         if end:
-            last = uid.rsplit('.', 1)[0]+'.'+end if '.' in uid and '.' not in end else prefix.lower().replace('ā','a')+end
+            last = uid.rsplit('.', 1)[0]+'.'+end if '.' in uid and '.' not in end else stem+end
             a, b = [re.fullmatch(r'(.+?)(\d+)', x) for x in (uid, last)]
             if a and b and a[1] == b[1] and 0 <= int(b[2])-int(a[2]) <= 100:
                 for n in range(int(a[2]), int(b[2])+1):

@@ -13,7 +13,7 @@ from research_database import reference
 
 def pair_path(base,witness):
     for uid in (base,witness):
-        if not re.fullmatch(r'[a-z]+[0-9]+(?:[.-][0-9]+)*',uid):
+        if not re.fullmatch(r'(?:sa-[23]\.[0-9]+|[a-z]+[0-9]+(?:[.-][0-9]+)*)',uid):
             raise ValueError('Invalid pair identifier '+uid)
     return f'pairs/{base}/{witness}.json'
 

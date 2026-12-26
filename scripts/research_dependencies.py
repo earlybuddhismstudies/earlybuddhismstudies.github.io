@@ -20,7 +20,7 @@ from research_impact import digest, git
 
 
 SCHEMA_VERSION = 1
-UID = re.compile(r'[a-z]+[0-9]+(?:[.-][0-9]+)*')
+UID = re.compile(r'(?:sa-[23]\.[0-9]+|[a-z]+[0-9]+(?:[.-][0-9]+)*)')
 SKIP = {'head', 'script', 'style', 'nav', 'button', 'select'}
 VOID = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link',
         'meta', 'param', 'source', 'track', 'wbr'}

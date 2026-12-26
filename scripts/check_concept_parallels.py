@@ -8,8 +8,8 @@ import re
 from check_concept_quality import ROOT, PARTIAL, Page
 
 PALI = re.compile(r'\b(?:DN|MN|SN|AN|Dhp|Ud|Iti|Snp|Thag|Thig)\s*\d+(?:\.\d+)*\b', re.I)
-OTHER = re.compile(r'\b(?:(?:MĀ|SĀ|EĀ|DĀ|SĀ²|T|Uv|SF)\s*\d+(?:\.\d+)*\b|Tibetan\b|Sanskrit\b|Chinese\b|CBETA\b|[a-zāṃ]*āgama[s]?\b)', re.I)
-LINK = re.compile(r'/(?:ma|sa|ea|da|sa-2|t|uv|uv-kg|sf)\d+(?:[./#?-]|$)|#parallels\b|//(?:[^/]+\.)?cbeta\.org/', re.I)
+OTHER = re.compile(r'\b(?:(?:MĀ|SĀ|EĀ|DĀ|SĀ²|SĀ³|T|Uv|SF)\s*\d+(?:\.\d+)*\b|Tibetan\b|Sanskrit\b|Chinese\b|CBETA\b|[a-zāṃ]*āgama[s]?\b)', re.I)
+LINK = re.compile(r'/(?:ma|sa|ea|da|sa-[23]\.|t|uv|uv-kg|sf)\d+(?:[./#?-]|$)|#parallels\b|//(?:[^/]+\.)?cbeta\.org/', re.I)
 SKIP = {'nav','footer','header','aside','script','style','template'}
 BLOCK = {'p','li','tr','dd','figcaption','summary','h3','h4','blockquote'}
 

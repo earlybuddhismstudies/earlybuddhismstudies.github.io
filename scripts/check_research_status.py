@@ -9,6 +9,7 @@ import re
 ROOT = Path(__file__).resolve().parents[1]
 STAGES = ('identified', 'originals', 'comparison', 'finding')
 EDITIONS = {'ma': 'T01/T01n0026', 'sa': 'T02/T02n0099',
+            'sa-2': 'T02/T02n0100', 'sa-3': 'T02/T02n0101',
             'ea': 'T02/T02n0125', 'da': 'T01/T01n0001'}
 
 
@@ -69,7 +70,9 @@ def stage(record, page, captured=None):
     sources = record['originals']
     uid = record['base']
     witness = record['witness']
-    edition = EDITIONS[re.match('[a-z]+', witness)[0]]
+    alternate = re.fullmatch(r'(sa-[23])\.([0-9]+)', witness)
+    require(not witness.startswith('sa-') or alternate, 'Invalid alternate SĀ identifier')
+    edition = EDITIONS[alternate[1] if alternate else re.match('[a-z]+', witness)[0]]
     require(re.fullmatch('[a-f0-9]{40}', sources['bilara']) and
             re.fullmatch(r'https://suttacentral\.net/'+re.escape(uid)+r'/pli/ms#\d+(?:-\d+)?(?:\.\d+)+',
                          sources['pali']), 'Check Pāli identifier or revision')
@@ -86,7 +89,8 @@ def stage(record, page, captured=None):
                        r'<h3 id="KEY">[^<]+</h3>\s*<p>.*?</p>', pilot)
     require(all(f'href="{u}"' in comparison for u in [sources['pali'], *chinese]),
             'Missing source link')
-    label = witness[0].upper() + 'Ā ' + witness[2:]
+    label = (({'sa-2':'SĀ² ', 'sa-3':'SĀ³ '}[alternate[1]] + alternate[2])
+             if alternate else witness[0].upper() + 'Ā ' + witness[2:])
     require(re.search(re.escape(label)+r'\b(?!\.\d)', comparison), 'Wrong witness label')
     if captured is not None:
         captured['comparison'] = comparison

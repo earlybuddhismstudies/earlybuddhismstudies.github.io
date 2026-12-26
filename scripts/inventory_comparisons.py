@@ -11,7 +11,7 @@ from check_parallel_gaps import BASE, ROOT, citations
 SKIP = {'nav','footer','header','script','style','template'}
 CONTAINERS = {'aside','article','details'}
 BLOCKS = {'p','li','tr','dd','figcaption'}
-AGAMA = re.compile(r'(?:ma|sa|ea|da)\d+(?:\.\d+)?[a-z]?')
+AGAMA = re.compile(r'(?:sa-[23]\.\d+|(?:ma|sa|ea|da)\d+(?:\.\d+)?[a-z]?)')
 CUE = re.compile(r'\b(?:both|whereas|unlike|parallel|versions?|agreement|agree[s]?|'
                  r'differ(?:s|ence|ent)?|omit[s]?|add[s]?|instead|contrast|corresponds?|'
                  r'retains?|shares?|preserves?|reads?|compares?|comparison)\b', re.I)
