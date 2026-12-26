@@ -56,6 +56,10 @@ def build_index(root=ROOT, overrides=None):
         if not file.resolve().is_relative_to(root):
             raise ValueError('Source HTML resolves outside the repository: ' + path)
         content = overrides[path] if path in overrides else file.read_text(encoding='utf-8')
+        # A long-form view reuses the already indexed canonical research source.
+        # Its evidence must first be recorded in that archive; do not rank duplicates.
+        if re.search(r'<meta name="ebs-derived-concept-view" content="(?:article|research|sources)">', content):
+            continue
         if not re.search(r'<header\b', content, re.I):
             continue
         title = re.search(r'<title>(.*?)</title>', content, re.I | re.S)

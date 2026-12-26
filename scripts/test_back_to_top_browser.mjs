@@ -229,12 +229,12 @@ try{
     ['Magazine initial source link','/study/uposatha/index.html#unique-formulations',1440,900,false,true,true],
     ['Home','/',390,844,true],
     ['Textual study','/texts/dn4.html',320,640,true],
-    ['Concept study','/study/anapanasati/index.html',390,844,true],
+    ['Concept study','/study/anapanasati/index.html?view=research',390,844,true],
     ['Thematic study','/from-the-gross-to-the-subtle.html',390,844,true],
     ['Language study','/pali/study/#course',320,640,true],
     ['Project guide','/project-guide.html',390,844,true],
     ['Desktop Textual study','/texts/dn4.html',1280,720,false],
-    ['Desktop Concept study','/study/anapanasati/index.html',1440,900,false],
+    ['Desktop Concept study','/study/anapanasati/index.html?view=research',1440,900,false],
     ['Desktop Project guide','/project-guide.html',1920,900,false],
     ['Desktop Language study','/pali/study/#course',1280,720,false],
     // Cover the three source-markup families without treating one study's
@@ -417,7 +417,7 @@ try{
   for (const path of conceptPages) {
     try {
       await call('Emulation.setDeviceMetricsOverride', { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false });
-      await call('Page.navigate', { url: base + path });
+      await call('Page.navigate', { url: base + path + (path==='/study/anapanasati/index.html'?'?view=research':'') });
       await waitFor(() => evaluate('location.pathname===' + JSON.stringify(path) +
         ' && document.documentElement.dataset.ebsConceptMagazineReady==="1" && document.documentElement.dataset.ebsLayoutReady==="1" && getComputedStyle(document.body).visibility==="visible"'),
       path + ' concept opening ready');
@@ -442,6 +442,20 @@ try{
       await captureCurrent('failure-concept-opening-' + path.split('/')[2] + '.png');
     }
   }
+  // The reader is a prebuilt magazine page; keep the archive-specific checks above,
+  // and verify the actual public entry and article illustration independently.
+  if (conceptPages.includes('/study/anapanasati/index.html') || (!illustrationsOnly && !conceptsOnly)) {
+    for (const width of [1440,390]) {
+      try {
+        await call('Emulation.setDeviceMetricsOverride', {width,height:900,deviceScaleFactor:1,mobile:width<600});
+        await call('Page.navigate',{url:base+'/study/anapanasati/index.html'});
+        await waitFor(()=>evaluate('location.pathname==="/study/anapanasati/article.html" && document.documentElement.dataset.ebsLayoutReady==="1" && getComputedStyle(document.body).visibility==="visible"'),'Ānāpānasati long-form entry');
+        const opening=await evaluate(conceptArtAuditExpression({expectedSource:'/assets/lotus/anapanasati/training.webp'}));
+        assert.deepEqual(opening.errors,[], 'long-form opening '+width+'px');
+        assert.ok(await evaluate('!!document.querySelector("#explore-research a[href^=\"sources.html\"]") && !!document.querySelector(".evidence-rail a[href^=\"research.html\"]") && !document.getElementById("original-study")'), 'main article links out to the research without embedding the archive');
+      } catch(error) {failures++;console.error('Long-form reading article FAIL: '+error.message);await captureCurrent('failure-anapanasati-reader-'+width+'.png');}
+    }
+  }
   if (conceptPages.length) console.log('Concept opening artwork coverage: ' + conceptPages.length + ' indexed pages; two viewport widths and return resize.');
   // New and remodeled illustrated articles are selected independently of the
   // fixed navigation matrix and independently of template metadata changes.
@@ -449,10 +463,10 @@ try{
     if (!illustrationOutput && illustrationVisits.has(path + '|' + width)) continue;
     try {
       await call('Emulation.setDeviceMetricsOverride', { width, height: 900, deviceScaleFactor: 1, mobile: width < 600 });
-      await call('Page.navigate', { url: base + path });
+      await call('Page.navigate', { url: base + path + (path==='/study/anapanasati/index.html'?'?view=research':'') });
       await waitFor(() => evaluate('location.pathname===' + JSON.stringify(path) +
         ' && document.readyState==="complete" && getComputedStyle(document.body).visibility==="visible" && !!document.getElementById("ebs-back-to-top")'), path + ' illustration layout');
-      if (path.startsWith('/study/')) {
+      if (path.startsWith('/study/') && !/\/study\/anapanasati\/(article|research|sources)\.html$/.test(path)) {
         await waitFor(() => evaluate('document.documentElement.dataset.ebsConceptMagazineReady==="1"'), path + ' magazine ready');
       }
       const modes = options.includes('--illustration-focus') && width >= 1280 ? [false, true] : [false];
