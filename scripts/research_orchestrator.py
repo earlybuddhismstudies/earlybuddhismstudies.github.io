@@ -15,10 +15,14 @@ from typing import Any
 
 
 def load_json(path: Path) -> tuple[Any, str]:
+    if path.is_dir():
+        return {"directory": str(path)}, hashlib.sha256(str(path).encode()).hexdigest()
     if not path.exists():
         return None, "missing"
     try:
         raw = path.read_bytes()
+        if path.suffix == ".jsonl":
+            return {"jsonl_records": sum(bool(line.strip()) for line in raw.splitlines())}, hashlib.sha256(raw).hexdigest()
         return json.loads(raw), hashlib.sha256(raw).hexdigest()
     except (OSError, ValueError):
         return None, "invalid"
