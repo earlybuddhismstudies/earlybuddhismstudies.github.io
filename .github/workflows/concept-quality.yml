@@ -698,9 +698,20 @@ jobs:
           python3 -m unittest discover -s scripts -p test_ai_work_minimizer.py
           python3 scripts/ai_work_minimizer.py
       - name: Build the bounded orchestrator packet
+        env:
+          CONTEXT_STUDY: ${{ inputs.context_study }}
         run: |
+          scope=concept
+          if [[ "$CONTEXT_STUDY" == text/* ]]; then scope=textual; fi
+          if [[ "$CONTEXT_STUDY" == theme/* || "$CONTEXT_STUDY" == thematic/* ]]; then scope=thematic; fi
+          if [ -z "$CONTEXT_STUDY" ]; then
+            changed=$(git diff --name-only "$GITHUB_SHA^" "$GITHUB_SHA" || true)
+            if echo "$changed" | grep -q '^texts/'; then scope=textual; fi
+            if echo "$changed" | grep -q '^themes/'; then scope=thematic; fi
+          fi
           python3 scripts/research_orchestrator.py --queue research-queue/index.json --state scripts/research-work.json --memory _research-memory/events.jsonl --out research-orchestrator
-          python3 scripts/instruction_router.py --scope concept --out research-orchestrator/instructions.md
+          python3 scripts/instruction_router.py --scope "$scope" --out research-orchestrator/instructions.md
+          printf 'Selected department: %s\n' "$scope" > research-orchestrator/department.txt
           cp -R research-context research-orchestrator/context
       - uses: actions/upload-artifact@v4
         with:
