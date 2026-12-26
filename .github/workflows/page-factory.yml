@@ -145,6 +145,36 @@ jobs:
           node scripts/test_page_factory_browser.mjs "$GITHUB_WORKSPACE" \
             "$RUNNER_TEMP/page-factory/demo/previews" "$chrome" \
             "$RUNNER_TEMP/page-factory/demo-browser" --illustration-fixture
+      - name: Check art-ready unpublished drafts on desktop and mobile
+        if: steps.scope.outputs.demo == 'true' && steps.result.outputs.changed != 'true'
+        run: |
+          python3 - <<'PY'
+          import json, os, shutil
+          from pathlib import Path
+          base = Path(os.environ["RUNNER_TEMP"])/"page-factory"
+          applied = base/"applied"
+          dest = base/"draft-previews"
+          report = json.loads((applied/"report.json").read_text())
+          for row in report.get("requests", []):
+              if row["status"] != "draft" or any("illustration" in b.lower() and "missing" in b.lower() for b in row.get("blockers", [])):
+                  continue
+              source = applied/"previews"/row["output"]
+              if not source.is_file():
+                  continue
+              target = dest/row["output"]
+              target.parent.mkdir(parents=True, exist_ok=True)
+              shutil.copy2(source, target)
+          registry = applied/"previews"/"assets"/"white-lotus.js"
+          if dest.exists() and registry.is_file():
+              (dest/"assets").mkdir(exist_ok=True)
+              shutil.copy2(registry, dest/"assets"/"white-lotus.js")
+          PY
+          if [ -d "$RUNNER_TEMP/page-factory/draft-previews" ]; then
+            chrome=$(command -v google-chrome || command -v chromium)
+            node scripts/test_page_factory_browser.mjs "$GITHUB_WORKSPACE" \
+              "$RUNNER_TEMP/page-factory/draft-previews" "$chrome" \
+              "$RUNNER_TEMP/page-factory/draft-browser"
+          fi
       - name: Check the actual new pages on desktop and mobile
         if: steps.result.outputs.changed == 'true'
         run: |

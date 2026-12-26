@@ -1,0 +1,9 @@
+# Passaddhi — bounded final editorial and presentation review
+
+26 December 2026. Scope: pinned Bilara lexical search; 401 hits, 116 source IDs, 241 exact-string variants, 261 direct/mixed body-text segments, 138 exclusively prefixed-family segments, two headings. All matched strings inspected, classified and retained; complete primary lexical register within that search, not full-context review of every repetitive discourse. 20 semantic families and 50 selected translated source records.
+
+Sources and full-context review: see [source context audit](/study/source-context-audit.html#passaddhi-followup-20261226) and the request-local definitions profile. Chinese SĀ 855, 1024, 1246, 277, MĀ 183 independently read; Tibetan quoted clauses and Sanskrit fragments retain previous limits. Gāndhārī 34-file pinned sc-data subcorpus screened without direct confirmed equivalent. Indirect awakening-factor search terms are not claimed lexical equivalents. Other manuscripts, fuller multilingual corpus coverage and independent full-context reading of additional repetitive cases remain open. Research status is partial.
+
+Counterevidence: SN 55.40 / SĀ 855 qualify automatic conduct-to-collection; MN 40 / MĀ 183 preserve different intervening formulations; AN 3.101 / SĀ 1246 distinguish forced and stilled collection; SN 22.88 / SĀ 1024 distinguish inability to regain collection from ethical wrongdoing. JH-12 trace updated, qualified status unchanged. Exact-word source links and original verses present throughout.
+
+Artwork: unique 540 × 360 WebP created with the site's White Lotus reference; inspected at source size (fine warm grey-brown open pen drawing, cross-legged monk, plain white margins) and checked by factory image validator. Desktop/mobile browser review pending; local Chromium executable unavailable. GitHub draft preview checks provide actual rendered screenshots; do not mark ready until inspected.

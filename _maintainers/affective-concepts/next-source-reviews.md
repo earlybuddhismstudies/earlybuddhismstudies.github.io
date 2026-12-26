@@ -24,3 +24,9 @@ Corpus: Bilara f77b67d6433076bbde3649d0a7c733ca8ed5b49c, normalized NFC, lowerca
 - avippatisara: 188 raw segments, 45 source IDs, 0 heading flags. Regex: `vippaṭisār|vippaṭisāri`. [Candidate queue](avippatisara-pali-candidates.tsv).
 
 Next: lexical validation and deduplication; screen Chinese and remaining Indic witnesses; full independent context and parallel review; generate required unique concept art and inspect desktop/mobile before publication.
+
+
+### Further reviewed evidence for both following concepts
+- SN 55.40 and SĀ 855 explicit contrast with negligent noble disciple: confirmed confidence or virtue alone does not guarantee gladness, joy, bodily calming or collectedness. Both texts read in full.
+- SN 22.88 and SĀ 1024: Assaji has remorse about losing access to collection despite no breached ethical conduct; the Buddha redirects to insight. The Chinese explicitly says it arises from inappropriate consideration; difference in ending preserved.
+- Gāndhārī Dharmapada Brough 56 (gdhp51-90: pridipramoju), 72 (pramojabaholu), 247 (gdhp243-258: pramoju), 204/206 (gdhp201-223: pramodadi), 116 and 129–130 (gdhp97-134: pramodia). Next: compare exact verse parallels and distinguish pramujadi in verse 298 (flower shedding) from gladness. Source: pinned sc-data pgd corpus c36ef7d039acb7ec7b17ad0c0293b5a7755817c5.

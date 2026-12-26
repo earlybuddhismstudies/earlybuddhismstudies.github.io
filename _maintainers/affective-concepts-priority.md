@@ -19,3 +19,7 @@ Passaddhi, Pāmojja and Avippaṭisāra were not independently indexed as Concep
 Passaddhi: prepared a partial page-factory draft with 9 definition/functional families and 24 individually sourced formulation records. Three-witness comparison added to Bojjhaṅga, JH-12 and ethical purification; Tibetan readings bounded, Sanskrit SF 216 direct compound versus SF 107 supplied words. Draft not published: unique art, desktop/mobile inspection, remaining corpus validation and direct Gāndhārī search profile unresolved.
 
 Pāmojja and Avippaṭisāra: first source reviews recorded with exact references and contrary evidence. See [the checkpoint and candidate queues](affective-concepts/next-source-reviews.md). Next continue validation of Passaddhi and then the two subsequent concepts; do not mark any of the three complete.
+
+
+### Passaddhi lexical review and presentation preparation
+All 401 bounded Pāli candidates grouped and classified; 20 semantic families, 50 selected original-language records and 241 exact Pāli strings retained with linked occurrences. SĀ 855 / SN 55.40 is a consequential qualification. 34-file Gāndhārī search found no confirmed direct term (indirect contextual query terms only). Unique artwork exported and visually inspected. Actual desktop and mobile layout check required before public approval; GitHub runner performs it because local Chromium is unavailable. The wider corpus and independent full-context review remain partial.
