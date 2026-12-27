@@ -5,7 +5,7 @@ Index snapshot: 70 distinct study slugs on 2026-12-27; inspected at `710c103710b
 - **Remodeled in this pass**: nine pages, reviewed source-preserving reader composition and local checks; final responsive verification outstanding. Cittekaggatā and Vicāra inspected live at desktop; the first two deployment runs passed; follow-up grouping and latest changes awaiting final deployment verification at time of record.
 - **Prior checkpoint**: Samādhi and Sammāsamādhi, documented in the checkpoint; verification remains separate.
 - **Review existing**: current reader/profile indicators are not a certification; assess prior approved changes and avoid needless rewrites.
-- **Needs definition profile and editorial review**: existing evidence must be synthesized; do not generate unsupported definitions. 20 slugs are in the legacy migration list.
+- **Needs definition profile and editorial review**: existing evidence must be synthesized; do not generate unsupported definitions. 16 slugs are in the legacy migration list.
 
 | Concept | Slug | Definition profile | Reader status |
 |---|---|---|---|
@@ -16,8 +16,8 @@ Index snapshot: 70 distinct study slugs on 2026-12-27; inspected at `710c103710b
 | Anicca | `anicca` | Present | Remodeled; 9 definition/usage families from existing evidence |
 | anupubbikatha | `anupubbikatha` | Missing | Needs profile and editorial review |
 | Anusaya | `anusaya` | Missing | Needs profile and editorial review |
-| Anussati | `anussati` | Missing | Needs profile and editorial review |
-| Appamāda | `appamada` | Missing | Needs profile and editorial review |
+| Anussati | `anussati` | Present | Remodeled; 11 definition/usage families from existing evidence |
+| Appamāda | `appamada` | Present | Remodeled; 8 definition/usage families from existing evidence |
 | Atammayatā | `atammayata` | Missing | Needs profile and editorial review |
 | Avijjā and Moha | `avijja` | Present | Remodeled; 11 definition/usage families from existing evidence |
 | Avippaṭisāra | `avippatisara` | Present | Review existing reader |
@@ -59,14 +59,14 @@ Index snapshot: 70 distinct study slugs on 2026-12-27; inspected at `710c103710b
 | Samādhi | `samadhi` | Present | Prior checkpoint |
 | Sammādiṭṭhi | `sammaditthi` | Present | Remodeled; 15 definition/usage families from existing evidence |
 | sammasamadhi | `sammasamadhi` | Present | Prior checkpoint |
-| Sammāvāyāma | `sammavayama` | Missing | Needs profile and editorial review |
+| Sammāvāyāma | `sammavayama` | Present | Remodeled; 11 definition/usage families from existing evidence |
 | Saṅkappa | `sankappa` | Present | Remodeled in this pass |
 | Saṅkhāra | `sankhara` | Present | Remodeled in this pass |
 | Saññā | `sanna` | Present | Remodeled; existing long reader retained, shared styles and definition catalogue added |
 | Sati | `sati` | Present | Remodeled; 12 definition/usage families from shared comparative records |
 | Satipaṭṭhāna | `satipatthana` | Present | Remodeled; 14 definition/usage families from shared comparative records |
 | Sīla | `sila` | Present | Remodeled; 10 definition/usage families from existing evidence |
-| Sotāpatti | `sotapatti` | Missing | Needs profile and editorial review |
+| Sotāpatti | `sotapatti` | Present | Remodeled; 13 definition/usage families from existing evidence |
 | Sukha | `sukha` | Present | Review existing reader |
 | Taṇhā | `tanha` | Present | Remodeled; 10 definition/usage families from existing evidence |
 | Upādāna | `upadana` | Present | Remodeled; 9 definition/usage families from existing evidence |
@@ -80,4 +80,4 @@ Index snapshot: 70 distinct study slugs on 2026-12-27; inspected at `710c103710b
 | Viveka | `viveka` | Present | Review existing reader |
 | Vossagga | `vossagga` | Present | Remodeled; 6 definition/usage families from existing evidence |
 
-Next: assess Sammāvāyāma, Sotāpatti, Anussati and Appamāda, then remaining indexed pages; coordinate concurrent research work before editorial edits. Treat this checklist as live editorial work, not a substitute for source review.
+Next: assess Indriya, Bojjhaṅga, Bhāvanā and Brahmavihāra, then remaining indexed pages; coordinate concurrent research work before editorial edits. Treat this checklist as live editorial work, not a substitute for source review.
