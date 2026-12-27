@@ -1,0 +1,82 @@
+# Existing Concept Studies — editorial migration inventory
+
+Index snapshot: 69 distinct study slugs on 2026-12-27; inspected at `710c103710b5934f7e5c2d915f9b2e4f8305b917`. Updated for the current Manasikāra and Saṅkhāra changes. This is a working checklist, not proof of completeness, research status, or final responsive publication. Recheck changes from concurrent research work before editing; a profile or template marker alone is not proof of editorial compliance.
+
+- **Remodeled in this pass**: nine pages, reviewed source-preserving reader composition and local checks; final responsive verification outstanding. Cittekaggatā and Vicāra inspected live at desktop; the first two deployment runs passed; follow-up grouping and latest changes awaiting final deployment verification at time of record.
+- **Prior checkpoint**: Samādhi and Sammāsamādhi, documented in the checkpoint; verification remains separate.
+- **Review existing**: current reader/profile indicators are not a certification; assess prior approved changes and avoid needless rewrites.
+- **Needs definition profile and editorial review**: existing evidence must be synthesized; do not generate unsupported definitions. 50 slugs are in the legacy migration list.
+
+| Concept | Slug | Definition profile | Reader status |
+|---|---|---|---|
+| Ajjhatta &amp; Bahiddhā | `ajjhatta-bahiddha` | Missing | Needs profile and editorial review |
+| Akusala | `akusala` | Missing | Needs profile and editorial review |
+| Ānāpānasati | `anapanasati` | Present | Review existing reader |
+| Anattā | `anatta` | Missing | Needs profile and editorial review |
+| Anicca | `anicca` | Missing | Needs profile and editorial review |
+| anupubbikatha | `anupubbikatha` | Missing | Needs profile and editorial review |
+| Anusaya | `anusaya` | Missing | Needs profile and editorial review |
+| Anussati | `anussati` | Missing | Needs profile and editorial review |
+| Appamāda | `appamada` | Missing | Needs profile and editorial review |
+| Atammayatā | `atammayata` | Missing | Needs profile and editorial review |
+| Avijjā and Moha | `avijja` | Missing | Needs profile and editorial review |
+| Avippaṭisāra | `avippatisara` | Present | Review existing reader |
+| Āyatana | `ayatana` | Missing | Needs profile and editorial review |
+| Bhava | `bhava` | Missing | Needs profile and editorial review |
+| Bhāvanā | `bhavana` | Missing | Needs profile and editorial review |
+| Bojjhaṅga | `bojjhanga` | Missing | Needs profile and editorial review |
+| Brahmavihāra | `brahmavihara` | Missing | Needs profile and editorial review |
+| Cāga &amp; Dāna | `caga` | Missing | Needs profile and editorial review |
+| Cetanā | `cetana` | Present | Remodeled in this pass |
+| Chanda | `chanda` | Present | Remodeled in this pass |
+| Citta | `citta` | Present | Remodeled in this pass |
+| Cittekaggatā | `cittekaggata` | Present | Remodeled in this pass |
+| Dhammavicaya | `dhammavicaya` | Present | Review existing reader |
+| Dhātu | `dhatu` | Missing | Needs profile and editorial review |
+| Dukkha | `dukkha` | Missing | Needs profile and editorial review |
+| Indriya | `indriya` | Missing | Needs profile and editorial review |
+| jhana | `jhana` | Missing | Needs profile and editorial review |
+| Kammapatha | `kammapatha` | Missing | Needs profile and editorial review |
+| kaya | `kaya` | Missing | Needs profile and editorial review |
+| Kusala | `kusala` | Missing | Needs profile and editorial review |
+| Manasikāra | `manasikara` | Present | Remodeled in this pass |
+| Maññanā | `mannana` | Missing | Needs profile and editorial review |
+| Moha | `moha` | Missing | Needs profile and editorial review |
+| Nekkhamma | `nekkhamma` | Missing | Needs profile and editorial review |
+| Nibbāna | `nibbana` | Missing | Needs profile and editorial review |
+| Nimitta | `nimitta` | Missing | Needs profile and editorial review |
+| Nirodha | `nirodha` | Missing | Needs profile and editorial review |
+| Nīvaraṇa | `nivarana` | Missing | Needs profile and editorial review |
+| Pāmojja | `pamojja` | Present | Review existing reader |
+| Paññā | `panna` | Missing | Needs profile and editorial review |
+| Paritta | `paritta` | Missing | Needs profile and editorial review |
+| Passaddhi | `passaddhi` | Present | Review existing reader |
+| Paṭiccasamuppāda | `paticcasamuppada` | Missing | Needs profile and editorial review |
+| Phassa | `phassa` | Missing | Needs profile and editorial review |
+| Pīti | `piti` | Missing | Needs profile and editorial review |
+| Rakkhā | `rakkha` | Missing | Needs profile and editorial review |
+| Sallekha | `sallekha` | Missing | Needs profile and editorial review |
+| Samādhi | `samadhi` | Present | Prior checkpoint |
+| Sammādiṭṭhi | `sammaditthi` | Missing | Needs profile and editorial review |
+| sammasamadhi | `sammasamadhi` | Present | Prior checkpoint |
+| Sammāvāyāma | `sammavayama` | Missing | Needs profile and editorial review |
+| Saṅkappa | `sankappa` | Present | Remodeled in this pass |
+| Saṅkhāra | `sankhara` | Present | Remodeled in this pass |
+| Saññā | `sanna` | Missing | Needs profile and editorial review |
+| Sati | `sati` | Missing | Needs profile and editorial review |
+| Satipaṭṭhāna | `satipatthana` | Missing | Needs profile and editorial review |
+| Sīla | `sila` | Missing | Needs profile and editorial review |
+| Sotāpatti | `sotapatti` | Missing | Needs profile and editorial review |
+| Sukha | `sukha` | Present | Review existing reader |
+| Taṇhā | `tanha` | Missing | Needs profile and editorial review |
+| Upādāna | `upadana` | Missing | Needs profile and editorial review |
+| Upekkhā | `upekkha` | Missing | Needs profile and editorial review |
+| uposatha | `uposatha` | Present | Review existing reader |
+| Vedanā | `vedana` | Missing | Needs profile and editorial review |
+| Vicāra | `vicara` | Present | Remodeled in this pass |
+| Virāga | `viraga` | Missing | Needs profile and editorial review |
+| Vitakka | `vitakka` | Present | Remodeled in this pass |
+| Viveka | `viveka` | Present | Review existing reader |
+| Vossagga | `vossagga` | Missing | Needs profile and editorial review |
+
+Next: assess Saññā and Paññā (both have substantial pre-existing reader articles, but no definition profile in this snapshot), then proceed through remaining indexed pages. Treat this checklist as live editorial work, not a substitute for source review.
