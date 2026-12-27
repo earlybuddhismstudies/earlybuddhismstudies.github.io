@@ -5,7 +5,7 @@ Index snapshot: 69 distinct study slugs on 2026-12-27; inspected at `710c103710b
 - **Remodeled in this pass**: nine pages, reviewed source-preserving reader composition and local checks; final responsive verification outstanding. Cittekaggatā and Vicāra inspected live at desktop; the first two deployment runs passed; follow-up grouping and latest changes awaiting final deployment verification at time of record.
 - **Prior checkpoint**: Samādhi and Sammāsamādhi, documented in the checkpoint; verification remains separate.
 - **Review existing**: current reader/profile indicators are not a certification; assess prior approved changes and avoid needless rewrites.
-- **Needs definition profile and editorial review**: existing evidence must be synthesized; do not generate unsupported definitions. 41 slugs are in the legacy migration list.
+- **Needs definition profile and editorial review**: existing evidence must be synthesized; do not generate unsupported definitions. 40 slugs are in the legacy migration list.
 
 | Concept | Slug | Definition profile | Reader status |
 |---|---|---|---|
@@ -37,7 +37,7 @@ Index snapshot: 69 distinct study slugs on 2026-12-27; inspected at `710c103710b
 | Indriya | `indriya` | Missing | Needs profile and editorial review |
 | jhana | `jhana` | Missing | Needs profile and editorial review |
 | Kammapatha | `kammapatha` | Missing | Needs profile and editorial review |
-| kaya | `kaya` | Missing | Needs profile and editorial review |
+| Kāya | `kaya` | Present | Remodeled; 11 definition/usage families, prebuilt archive retained |
 | Kusala | `kusala` | Missing | Needs profile and editorial review |
 | Manasikāra | `manasikara` | Present | Remodeled in this pass |
 | Maññanā | `mannana` | Missing | Needs profile and editorial review |
@@ -79,4 +79,4 @@ Index snapshot: 69 distinct study slugs on 2026-12-27; inspected at `710c103710b
 | Viveka | `viveka` | Present | Review existing reader |
 | Vossagga | `vossagga` | Missing | Needs profile and editorial review |
 
-Next: assess Kāya, then Dhātu and the remaining indexed pages; Jhāna has concurrent research work and should be coordinated before editorial edits. Treat this checklist as live editorial work, not a substitute for source review.
+Next: assess Dhātu, Anicca, Dukkha and Anattā, then remaining indexed pages; coordinate concurrent research work before editorial edits. Treat this checklist as live editorial work, not a substitute for source review.
