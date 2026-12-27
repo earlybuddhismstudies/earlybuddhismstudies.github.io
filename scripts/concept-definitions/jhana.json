@@ -2,7 +2,7 @@
   "concept": "jhana",
   "status": "partial",
   "reviewed": "2026-12-27",
-  "scope": "Expanded candidate inventory with pinned corpus editions and new original-language MN 43/MN 44/MĀ 210–211, SĀ 568 and path-formulation comparison, including Tibetan Up 1.005. Catalogue remains partial; candidate discovery is not witness verification. Further contextual review: MN 52/AN 11.16, MĀ 217 and T 92; MN 64/MĀ 205 and SĀ 864–870; AN 9.36 and AN 4.123–124. ",
+  "scope": "Expanded candidate inventory with pinned corpus editions and new original-language MN 43/MN 44/MĀ 210–211, SĀ 568 and path-formulation comparison, including Tibetan Up 1.005. Catalogue remains partial; candidate discovery is not witness verification. Further contextual review: MN 52/AN 11.16, MĀ 217 and T 92; MN 64/MĀ 205 and SĀ 864–870; AN 9.36 and AN 4.123–124.  Added original-language MN 122/MĀ 191/D 291, MN 128/MĀ 72, MN 31/MĀ 185/EĀ 24.8, MN 127/MĀ 79, and MN 125/MĀ 198 with the bounded D 4094 quotation; RS 12 identified with edition-level collation pending. See review batch; candidate inventory still open.",
   "coverage": [
     {
       "tradition": "Pāli Nikāyas and early Khuddaka",
@@ -28,7 +28,7 @@
     {
       "tradition": "Tibetan",
       "status": "partial",
-      "edition": "Selected D 4094 discourse quotations including direct reading of Up 1.005 (ju 6b–11a).",
+      "edition": "Selected D 4094 discourse quotations including direct reading of Up 1.005 (ju 6b–11a). D 291 (emptiness preparation, Derge 255b–256b) and D 4094 nyu 40b–41b (taming quotation) directly reviewed in relevant passages.",
       "gaps": "Further Tibetan catalogue witnesses, alternate editions and original texts remain open.",
       "evidence": "#jhana-cov-3"
     },
@@ -36,7 +36,7 @@
       "tradition": "Other early witnesses",
       "status": "partial",
       "edition": "Additional 149 pinned Taishō files checked for integrity and lexical candidates; Bilara Indic and SHT OCR candidate discovery.",
-      "gaps": "Early-layer and witness eligibility, original-text review and further Gāndhārī/Prakrit material remain open.",
+      "gaps": "Early-layer and witness eligibility, original-text review and further Gāndhārī/Prakrit material remain open. Gāndhārī RS 12 identified; independent collation against authoritative edited text and manuscript remains open.",
       "evidence": "#jhana-cov-4"
     }
   ],
@@ -398,6 +398,110 @@
         "jh-eleven-twelve-doors",
         "jh-ma205-feeling",
         "jh-sa864-870-bases"
+      ]
+    },
+    {
+      "id": "def-adaptive-emptiness",
+      "kind": "functional",
+      "title": "Collectedness preparing contemplation of emptiness",
+      "summary": "MN 122 gives the four jhānas in preparation for attending to emptiness; MĀ 191 and the Tibetan D 291 instead describe settling the mind and pervading the body with seclusion-born joy and pleasure, with the bath-powder simile familiar from first-jhāna descriptions.",
+      "limits": "The latter witnesses do not number an attainment here; the difference does not establish a universal requirement of four jhānas or the universal sufficiency of first jhāna. The texts describe adaptive preparation and correction, not the precise timing of insight within a stable attainment.",
+      "records": [
+        "jh-emptiness-preparation"
+      ],
+      "sources": [
+        {
+          "label": "MN 122:7–10",
+          "url": "https://suttacentral.net/mn122"
+        },
+        {
+          "label": "MĀ 191, T I 738b15–739a",
+          "url": "https://suttacentral.net/ma191"
+        },
+        {
+          "label": "D 291, 255b.4–256b.6",
+          "url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/071-tagged.txt#L4063-L4086"
+        }
+      ]
+    },
+    {
+      "id": "def-three-collectedness",
+      "kind": "classification",
+      "title": "Three kinds of collectedness distinguished by thought",
+      "summary": "MN 128 distinguishes collectedness with vitakka and vicāra, without vitakka but with vicāra alone, and without either. MĀ 72 describes the intermediate form as 無覺少觀定 (without directed thought, with a little examination) and portrays the mind inclining from each of the three forms toward the other two.",
+      "limits": "This is a threefold classification of samādhi relevant to jhāna factors, not another numbered jhāna scheme. Inclinations between states are not simultaneous possession of incompatible factors.",
+      "records": [
+        "jh-three-collectedness"
+      ],
+      "sources": [
+        {
+          "label": "MN 128:31–32",
+          "url": "https://suttacentral.net/mn128"
+        },
+        {
+          "label": "MĀ 72, T I 538c–539a",
+          "url": "https://suttacentral.net/ma72"
+        }
+      ]
+    },
+    {
+      "id": "def-attainment-repertoire",
+      "kind": "context",
+      "title": "Jhānas within a wider repertoire of attainments",
+      "summary": "MN 31, MĀ 185 and EĀ 24.8 preserve the fourfold jhāna sequence but arrange other attainments differently. MĀ 185 places the four immeasurables before the formless spheres; EĀ 24.8 places them after its cessation attainment.",
+      "limits": "Narrative order differs between witnesses; neither order establishes a universal chronological or hierarchical equivalence. MN 127 and MĀ 79 distinguish two kinds of liberation of mind without equating them with numbered jhānas. Gāndhārī RS 12 is an additional textual witness requiring independent edition-level collation.",
+      "records": [
+        "jh-repertoire-parallels"
+      ],
+      "sources": [
+        {
+          "label": "MN 31:10–18",
+          "url": "https://suttacentral.net/mn31"
+        },
+        {
+          "label": "MĀ 185",
+          "url": "https://suttacentral.net/ma185"
+        },
+        {
+          "label": "EĀ 24.8",
+          "url": "https://suttacentral.net/ea24.8"
+        },
+        {
+          "label": "MN 127",
+          "url": "https://suttacentral.net/mn127"
+        },
+        {
+          "label": "MĀ 79",
+          "url": "https://suttacentral.net/ma79"
+        },
+        {
+          "label": "Gāndhārī RS 12 (edition record)",
+          "url": "https://gandhari-texts.sydney.edu.au/edition/gos%CC%B1iga-sutra/"
+        }
+      ]
+    },
+    {
+      "id": "def-satipatthana-tether",
+      "kind": "functional",
+      "title": "Mindfulness as preparation for attainment",
+      "summary": "MN 125 and MĀ 198 use a tethered elephant as a simile for training the mind through the four establishments of mindfulness. A bounded Tibetan early-discourse quotation in D 4094 also preserves this training and the preceding abandonment of the five hindrances.",
+      "limits": "MN 125 names second jhāna after the mindfulness instruction; MĀ 198 includes the fourfold sequence. The Tibetan excerpt ends before the subsequent numbered attainments. Neither the omission nor the juxtaposition alone proves that the four establishments are identical with first jhāna.",
+      "records": [
+        "jh-satipatthana-tether"
+      ],
+      "sources": [
+        {
+          "label": "MN 125:22–25",
+          "url": "https://suttacentral.net/mn125"
+        },
+        {
+          "label": "MĀ 198, T I 758b–c",
+          "url": "https://suttacentral.net/ma198"
+        },
+        {
+          "label": "D 4094, nyu 40b.3–41b.1",
+          "url": "https://github.com/Esukhia/derge-tengyur/blob/174653137d62af481f53c6ae3dc842bf8629323e/text/147_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BD%8B%E0%BD%94%E0%BD%8D_%E0%BD%89%E0%BD%B4.txt#L625-L639"
+        }
       ]
     }
   ]

@@ -30,3 +30,7 @@ Next: classify each of the 1,219 pairs by relation type, witness eligibility and
 - **AN 4.123–124:** both complete Pāli texts checked; ordinary person and noble disciple in the former contrasted with contemplation of the aggregates and Pure Abode rebirth in the latter. No non-Pāli direct catalogue witness currently established for these exact discourses. T 1537 is a later Abhidharma host; do not treat as primary early sutta evidence without a specifically identified bounded quotation. SHT-sutta57 remains unresolved-location, not proven lost.
 
 These reviewed families are documented and added to the definition catalogue, Vedanā and thematic study. Candidate inventory remains unchanged; do not change all candidate statuses or close study.
+
+## Continuation: preparation, thought factors and attainment repertoire
+
+See [witness-review batch](review-batch-attainment-20261227.json). Relevant original Chinese, Pāli and Tibetan passages were examined. The D 291 and D 4094 quotations were accessed directly in pinned transcriptions; no later host doctrine used. RS 12 is an additional Gāndhārī witness outside the original candidate inventory, with an authoritative edition record and a provisional reading of the reproduced edited transcription, still awaiting independent edition/manuscript collation. The review distinguishes passage-context review, bounded quotation and provisional edition evidence. The 1,219 original candidates remain an open inventory; no claim that every pair has been assessed or that any tradition is complete.
