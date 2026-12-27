@@ -1,4 +1,4 @@
-import {createAnswerExercise} from './course-exercise.js?v=lesson-1';
+import {createAnswerExercise} from './course-exercise.js?v=spaced-repetition-3';
 import {lessonQuestion,selectLessonAnswer,revealLessonHelp,submitLessonAnswer,continueLessonSession,lessonSessionSummary} from './lesson-session.js?v=verse-1';
 import {courseStages,stageForLesson} from './course-outline.js?v=verse-1';
 import {createStepDepth} from './lesson-material.js?v=coursebook-1';
@@ -190,60 +190,88 @@ function otherPractice(){
  return section;
 }
 
-export function createCourseOverview({progress,lesson,onChoose,onContinue,onSkip,onRestore,reviewPanel,adaptivePanel,track,tracks=[],onTrack}){
- const section=el('section','','ps-course ps-lesson-home ps-lesson-course');
+export function createCourseOverview({progress,lesson,onChoose,onContinue,onSkip,onRestore,reviewPanel,adaptivePanel,courseHelp,track,tracks=[],onTrack}){
+ const section=el('section','','ps-course ps-lesson-home ps-lesson-course ps-course-home');
  const completed=progress.filter(row=>row.completed).length,skipped=progress.filter(row=>row.skipped).length,row=progress.find(row=>row.lesson.id===lesson?.id);
- const continuing=row?.session&&(row.session.phase!=='complete'||hasActive(row.session)),allComplete=completed===progress.length;
- const varied=progress.map(row=>extendedProgress(row.lesson,row.session));const totalVaried=varied.reduce((n,p)=>n+p.assessed,0),passedVaried=varied.reduce((n,p)=>n+p.correct,0),totalTranslations=varied.reduce((n,p)=>n+p.comparisons,0),reviewedTranslations=varied.reduce((n,p)=>n+p.reviewed,0);
- section.append(el('p','From words and forms to closer reading','ps-course-label'),el('h2','Learn Pāli step by step'),el('p','Follow the course path below: choose a unit, read the lesson, complete its practice and then continue to the next unit. Each level builds towards reading longer passages independently.','ps-lesson-goal'),el('p','The course units are your main learning route. Extra grammar and vocabulary practice is optional support, available whenever you want to review. It is not a separate level or a prerequisite for moving on.','ps-lesson-meta'));
+ const continuing=!!(row?.session&&(row.session.phase!=='complete'||hasActive(row.session)));
+ const started=progress.some(item=>item.session||item.completed||item.skipped);
+ const contentsHeading=el('h2','Course contents');contentsHeading.id='course-contents';contentsHeading.tabIndex=-1;
+ const chooseAnother=()=>{contentsHeading.focus({preventScroll:true});contentsHeading.scrollIntoView?.({block:'start'})};
+ function unitOptions(item,current=false){
+  const options=el('details','','ps-course-unit-options'+(current?'':' ps-course-row-options'));
+  const title=el('summary',current?'Unit options':'Options');title.setAttribute('aria-label','Options for '+item.lesson.shortTitle);
+  const action=button(item.skipped?'Include again':'Skip this unit',()=>item.skipped?onRestore(item.lesson.id):onSkip(item.lesson.id));
+  action.className='ps-unit-skip';action.setAttribute('aria-label',(item.skipped?'Include again: ':'Skip: ')+item.lesson.shortTitle);
+  options.append(title,action);return options;
+ }
+ const next=el('section','','ps-lesson-recommended ps-course-resume');
+ if(lesson&&row){
+  const reading=continuing&&row.session.phase==='teach';
+  const state=continuing?(reading?'Chapter reading in progress':row.session.extended?.active?'Varied practice in progress':row.session.review?.active?'Focused practice in progress':'Question '+(row.session.step+1)+' of '+row.total):row.completed?'First practice round completed':'Read the chapter, then practise';
+  const label=continuing?(reading?'Continue reading':'Continue practice'):row.completed?'Review unit':started?'Start unit':'Start course';
+  next.append(el('p',continuing?'Continue your course':row.completed?'Revisit a unit':'Up next','ps-course-label'),el('h2',lesson.shortTitle||lesson.title),el('p',state,'ps-course-resume-state'));
+  const actions=el('div','','ps-lesson-actions ps-course-resume-actions');
+  const choose=button('Choose another unit',chooseAnother);choose.className='ps-course-choose-unit';
+  actions.append(button(label,onContinue,true),choose);next.append(actions);
+  if(!row.completed)next.append(unitOptions(row,true));
+ }else{
+  next.append(el('h2','Choose a unit to return to'),el('p','Your skipped units are still available.','ps-course-resume-state'));
+  next.append(button('Choose a unit',chooseAnother,true));
+ }
+ section.append(next);
+ const contents=el('section','','ps-course-contents');contents.append(contentsHeading);
  if(track&&tracks.length){
   const level=el('section','','ps-course-levels');level.setAttribute('aria-label','Choose course level');
   for(const entry of tracks){
-   const b=button(entry.track.title+' · '+entry.completed+'/'+entry.track.lessonIds.length,()=>onTrack(entry.track.id),entry.track.id===track.id);
+   const b=button(entry.track.title.replace(/ course$/i,''),()=>onTrack(entry.track.id),entry.track.id===track.id);
    b.setAttribute('aria-pressed',String(entry.track.id===track.id));level.append(b);
   }
-  section.append(level,el('p',track.id==='advanced'?'Read whole discourses independently, from shorter recurring patterns to longer prose and verse. Open source models only when you need them. No prerequisite lock.':track.id==='intermediate'?'Build on the foundation course with longer passages, complex grammar and independent reading. No prerequisite lock: choose any unit.':'Begin here if you are new to Pāli, or switch to a higher course level whenever you feel ready.','ps-lesson-meta'));
+  contents.append(level);
  }
- const summary=el('div','','ps-lesson-progress');
- const bar=el('progress');bar.max=progress.length;bar.value=completed;bar.setAttribute('aria-label',completed+' of '+progress.length+' first practice rounds completed');
- summary.append(el('p',completed+' of '+progress.length+' first practice rounds completed'+(skipped?' · '+skipped+' skipped':''),'ps-lesson-saved'),bar);section.append(summary);
- if(totalVaried)section.append(el('p',passedVaried+'/'+totalVaried+' additional assessed exercises passed · '+reviewedTranslations+'/'+totalTranslations+' free responses self-reviewed','ps-lesson-meta'));
- if(track?.id==='advanced'){const p=progress.map(row=>fullReadingProgress(row.lesson,row.session));section.append(el('p',p.reduce((n,x)=>n+x.reviewed,0)+'/'+p.reduce((n,x)=>n+x.total,0)+' full-discourse passage translations reviewed','ps-lesson-result'))}
- const next=el('section','','ps-lesson-recommended');
- if(lesson){
-  next.append(el('p',continuing?'Continue your unit':allComplete?'Core practice rounds completed':row.completed?'Revisit a completed unit':'Up next','ps-course-label'),el('h3',lesson.title),el('p',lesson.goal));
-  const stage=stageForLesson(lesson.id);if(stage)next.append(el('p',stage.title+' · Chapter, '+lesson.steps.length+' core questions and '+exercisesFor(lesson).length+' varied exercises','ps-lesson-meta'));
-  if(continuing)next.append(el('p',row.session.extended?.active?'Resume varied practice':row.session.review?.active?'Resume focused practice':row.session.phase==='teach'&&row.session.step===0?'Continue reading the chapter':'Resume at question '+(row.session.step+1)+' of '+row.total,'ps-lesson-meta'));
-  const actions=el('div','','ps-lesson-actions');
-  actions.append(button(continuing?'Continue unit':row.session?.phase==='complete'?'Review unit':row.completed?'Practise again':'Start unit',onContinue,true));
-  if(!row.completed)actions.append(button('Skip this unit',()=>onSkip(lesson.id)));
-  next.append(actions);
- }else next.append(el('h3','Choose a unit to return to'),el('p','All units are currently skipped. Open any unit below or use Include again to put it back in your course.'));
- section.append(next,el('h3','Your course path'),el('p','Start at the beginning or choose a stage. Skipped units stay available and do not count as completed.','ps-lesson-meta'));
-
- for(const [stageIndex,stage] of (track?.stages||courseStages).entries()){
+ const progressText=completed+' of '+progress.length+' first practice rounds completed';
+ contents.append(el('p',progressText,'ps-course-progress-line'));
+ const stages=track?.stages||courseStages;
+ const recommendedStage=stages.find(stage=>stage.lessonIds.includes(lesson?.id))||stages[0];
+ for(const [stageIndex,stage] of stages.entries()){
   const rows=stage.lessonIds.map(id=>progress.find(item=>item.lesson.id===id)).filter(Boolean);
-  const group=el('details','','ps-course-stage');group.open=stage.lessonIds.includes(lesson?.id)||(stageIndex===0&&(!lesson||rows.some(item=>!item.completed&&!item.skipped)));
-  const title=el('summary');title.append(el('span',String(stageIndex+1)+'. '+stage.title,'ps-course-stage-title'),el('span',rows.filter(item=>item.completed).length+'/'+rows.length+' practised'+(rows.some(item=>item.skipped)?' · '+rows.filter(item=>item.skipped).length+' skipped':''),'ps-course-stage-progress'));
-  group.append(title,el('p',stage.description,'ps-lesson-meta'));
+  const group=el('details','','ps-course-stage');group.open=stage===recommendedStage;
+  const title=el('summary');title.append(el('span',String(stageIndex+1)+'. '+stage.title,'ps-course-stage-title'),el('span',rows.filter(item=>item.completed).length+'/'+rows.length+' practised','ps-course-stage-progress'));
+  group.append(title);
   const list=el('ol','','ps-lesson-list');list.setAttribute('aria-label',stage.title+' units');
   for(const item of rows){
    const selected=item.lesson.id===lesson?.id,unfinished=item.session&&(item.session.phase!=='complete'||hasActive(item.session));
-   const status=item.skipped?'Skipped · Return anytime':unfinished?(item.session.extended?.active?'Varied practice paused · '+variedStatus(item.lesson,item.session):item.session.review?.active?'Focused practice paused · '+reviewStatus(item.lesson,item.session):(item.completed?'Practised before · ':'')+'Continue at question '+(item.session.step+1)+' of '+item.total):item.completed?(item.session?.phase==='complete'?reviewStatus(item.lesson,item.session)+' · '+variedStatus(item.lesson,item.session):'Completed earlier'):item.total+' core questions + '+exercisesFor(item.lesson).length+' varied exercises · Not started';
+   const status=item.skipped?'Skipped':unfinished?'In progress':item.completed?'Practised':'Not started';
    const entry=el('li','','ps-course-unit-row'),choose=button('',()=>onChoose(item.lesson.id));
    choose.className='ps-lesson-choice';if(selected)choose.setAttribute('aria-current','step');
    const copy=el('span','','ps-lesson-choice-copy');copy.append(el('span',item.lesson.shortTitle,'ps-lesson-choice-title'),el('span',status,'ps-lesson-choice-status'));
    choose.append(copy);entry.append(choose);
-   if(!item.completed){const skip=button(item.skipped?'Include again':'Skip',()=>item.skipped?onRestore(item.lesson.id):onSkip(item.lesson.id));skip.className='ps-unit-skip';skip.setAttribute('aria-label',(item.skipped?'Include again: ':'Skip: ')+item.lesson.shortTitle);entry.append(skip)}
+   if(!item.completed)entry.append(unitOptions(item));
    list.append(entry);
   }
-  group.append(list);section.append(group);
+  group.append(list);contents.append(group);
  }
- const extras=el('details','','ps-course-extras');
- extras.append(el('summary','Extra practice and review · optional'),el('p','These activities reinforce material from units you have started. Use them between lessons or whenever you want extra practice. You do not need to complete them before starting the next course unit.','ps-lesson-meta'));
- if(adaptivePanel)extras.append(adaptivePanel);
- if(reviewPanel)extras.append(reviewPanel);
- section.append(extras,otherPractice());return section;
+ section.append(contents);
+ const tools=el('section','','ps-course-tools');
+ const review=el('details','','ps-course-extras ps-course-review');
+ review.append(el('summary','Review'),el('p','Optional practice for material you have started.','ps-lesson-meta'));
+ if(adaptivePanel)review.append(adaptivePanel);
+ if(reviewPanel)review.append(reviewPanel);
+ review.append(otherPractice());
+ const details=el('details','','ps-course-progress-detail');details.append(el('summary','Your progress'),el('p',progressText));
+ const bar=el('progress');bar.max=progress.length;bar.value=completed;bar.setAttribute('aria-label',progressText);details.append(bar);
+ if(skipped)details.append(el('p',skipped+' skipped '+(skipped===1?'unit':'units')));
+ const varied=progress.map(item=>extendedProgress(item.lesson,item.session));
+ const totalVaried=varied.reduce((n,p)=>n+p.assessed,0),passedVaried=varied.reduce((n,p)=>n+p.correct,0),totalTranslations=varied.reduce((n,p)=>n+p.comparisons,0),reviewedTranslations=varied.reduce((n,p)=>n+p.reviewed,0);
+ if(totalVaried)details.append(el('p',passedVaried+'/'+totalVaried+' additional assessed exercises passed'));
+ if(totalTranslations)details.append(el('p',reviewedTranslations+'/'+totalTranslations+' free responses self-reviewed'));
+ if(track?.id==='advanced'){
+  const full=progress.map(item=>fullReadingProgress(item.lesson,item.session));
+  details.append(el('p',full.reduce((n,p)=>n+p.reviewed,0)+'/'+full.reduce((n,p)=>n+p.total,0)+' full-discourse passage translations reviewed'));
+ }
+ const help=el('details','','ps-course-help');help.append(el('summary','Course help'));
+ if(courseHelp)help.append(courseHelp);
+ else help.append(el('p','Read a chapter, then practise. Choose any unit or level, skip familiar material and return whenever you want.'));
+ tools.append(review,details,help);section.append(tools);return section;
 }
 
 export function createLessonOverview({lesson,session,history=[],onStart,onResume,onSkip,wordBank}){
@@ -404,3 +432,4 @@ export function createGuidedLesson({lesson,session,history=[],courseProgress=[],
  const footer=el('div','','ps-lesson-footer');footer.append(button('Save and leave',onPause));section.append(footer);
  return section;
 }
+

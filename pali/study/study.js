@@ -18,7 +18,7 @@ import {courseTracks} from './course-outline.js?v=verse-1';
 const allGuidedLessons=[...guidedLessons,...intermediateLessons,...fullReadingLessons];
 import {normalizeLessonSession,startLessonSession,lessonQuestion} from './lesson-session.js?v=verse-1';
 import {lessonCourseProgress,recommendedLesson,followingLesson,skipLesson,restoreLesson} from './lesson-course.js?v=verse-1';
-import {createCourseOverview,createLessonOverview,createGuidedLesson,lessonSources} from './guided-lesson-ui.js?v=course-flow-2';
+import {createCourseOverview,createLessonOverview,createGuidedLesson,lessonSources} from './guided-lesson-ui.js?v=course-home-1';
 import {buildGuidedBanks,introducedSkills,guidedReviewSummary,uniqueSkills,skillAssessmentEvents} from './lesson-skill-map.js?v=1';
 import {createLessonWordBank} from './lesson-skill-ui.js?v=verse-1';
 import {courseGrammarEvidence} from './adaptive-grammar.js?v=1';
@@ -495,6 +495,15 @@ function wordBankFor(lesson){
  return createLessonWordBank({bank:guidedBanks.get(lesson.id),status:skill,statusLabel:skillLabel,grammarLabel,deferred:state.courseDeferred,isManual:item=>isManuallyMastered(ledger.get(item.id)),onUnmark:item=>{removeMasteryMarks([item]);renderLesson()},onPractice:(items,preferred)=>launchGuidedSkills(items,'lesson',preferred)});
 }
 function courseReviewItems(progress=lessonCourseProgress(allGuidedLessons,state.lessonSessions,state.lessonHistory,state.lessonSkipped)){return introducedSkills(progress,guidedBanks,item=>ledger.has(item.id)||Object.hasOwn(state.courseDeferred,item.id))}
+function courseHelpContent(){
+ const help=node('div','','ps-course-help-content');
+ help.append(p('Read the chapter, then practise with early Buddhist texts. You can choose any level or unit.'),
+  p('Core questions lead into writing, grammar, reconstruction and translation. Missed or assisted answers return for practice. Free translations and original Pāli responses are self-reviewed against source models.'),
+  p('Move on whenever you choose, or skip a unit and return later. Your answers are kept. Skipping does not count as completion.'),
+  p('Review brings together vocabulary, written forms and grammar from your studies. The chapter word banks and skill practice share the same learning record. Chapter completion is separate from skill mastery.'),
+  p('Your course and skill records are saved for the current profile in this browser.'));
+ return help;
+}
 function course(){
  const lesson=courseRecommendation(),progress=courseProgress();
  const wordProgress=lessonCourseProgress(allGuidedLessons,state.lessonSessions,state.lessonHistory,state.lessonSkipped);
@@ -514,7 +523,7 @@ function course(){
  const adaptivePanel=createAdaptiveGrammarPanel({evidence:courseGrammarEvidence(allGuidedLessons,state.lessonSessions,state.lessonHistory,state.lessonSkipped),raw:state.adaptiveGrammar,onChange:next=>{state.adaptiveGrammar=next;save()}});
  showLessonNotice();
  const tracks=courseTracks.map(track=>({track,completed:lessonCourseProgress(trackLessons(allGuidedLessons,track),state.lessonSessions,state.lessonHistory,state.lessonSkipped).filter(row=>row.completed).length}));
- add(createCourseOverview({progress,lesson,reviewPanel,adaptivePanel,track:activeTrack(state),tracks,onTrack:id=>{lessonNotice=null;selectCourseTrack(state,id);save();render()},onChoose:id=>{lessonNotice=null;openLesson(id)},onContinue:()=>{if(lesson)openLesson(lesson.id,true)},onSkip:skipCourseUnit,onRestore:restoreCourseUnit}));
+ add(createCourseOverview({progress,lesson,reviewPanel,adaptivePanel,courseHelp:courseHelpContent(),track:activeTrack(state),tracks,onTrack:id=>{lessonNotice=null;selectCourseTrack(state,id);save();render()},onChoose:id=>{lessonNotice=null;openLesson(id)},onContinue:()=>{if(lesson)openLesson(lesson.id,true)},onSkip:skipCourseUnit,onRestore:restoreCourseUnit}));
 }
 function lesson(){
  const current=currentLesson(),session=currentLessonSession();
@@ -649,6 +658,7 @@ function setupPage(){
  const isRead=tab==='read',trail=$('trail');
  document.body.dataset.view=['lesson','practice'].includes(tab)?'course':tab;
  document.body.dataset.courseView=tab;
+ rail.hidden=tab==='course';
  document.body.classList.remove('ps-selected');
  active=null;details.replaceChildren();details.classList.toggle('ps-course-support',['course','lesson','practice'].includes(tab));rail.scrollTop=0;
  const [title,sub]=isRead?titleFor(line):[tab==='home'?'My Pāli Studies':tab==='lesson'?currentLesson().title:tools[tab],''];
@@ -657,11 +667,12 @@ function setupPage(){
  trail.replaceChildren(a(isRead?'Sutta Reading':'Pāli Studies',isRead?'#studio':'/pali/'),node('span','/'),isRead?(names[line.ref.slice(0,2)]||'Reading trainer'):tools[tab]);
  railTitle(isRead?'Word analysis':'My studies');
  if(isRead){closeAnalysis();return}
- if(tab==='course'||tab==='lesson'){
-  const lesson=tab==='course'?courseRecommendation():currentLesson();railTitle('Course support');
+ if(tab==='course')return;
+ if(tab==='lesson'){
+  const lesson=currentLesson();railTitle('Course support');
   details.append(node('h3','Your learning goal'),p(lesson?.goal||'Choose a unit from the course path to continue.'));
   if(lesson){const refs=node('details');refs.append(node('summary','Sources for this unit'));for(const item of lessonSources(lesson)){refs.append(a(item.label,item.url));if(item.note)refs.append(p(item.note));else refs.append(node('br'))}details.append(refs)}
-  const method=node('details');method.append(node('summary','How the course works'),p('Read a complete chapter on sounds, vocabulary or grammar, then start interactive practice using early Buddhist texts.'),p('After core questions, practise writing Pāli, short English glosses, grammar matching, source-text reconstruction, translation and Pāli sentence production. Missed or assisted assessed items recur; free translations and original Pāli responses are self-reviewed against source models. Read the chapter again whenever you need it, or move on whenever you choose.'),p('Skip any unfinished unit and return to it later. Skipping keeps its answers and does not count as completion.'),p('Chapter answers do not automatically mark vocabulary or grammar as mastered. The word bank explicitly practises shared vocabulary and written inflection skills; the course review uses their existing schedule.'),p('Your course and skill records are saved for the current profile in this browser.'));
+  const method=node('details');method.append(node('summary','How the course works'),courseHelpContent());
   const resources=node('details');resources.append(node('summary','More practice'),a('Skill practice','#practice'),node('br'),a('My knowledge','#knowledge'),node('br'),a('Sutta Reading','#studio'));
   details.append(method,resources);return
  }
@@ -1273,3 +1284,4 @@ try{
  }
  }).catch(()=>{})})).catch(()=>{});
 }catch(e){console.error(e);app.replaceChildren(p('The study database could not be opened.'),btn('Retry',()=>location.reload()))}
+

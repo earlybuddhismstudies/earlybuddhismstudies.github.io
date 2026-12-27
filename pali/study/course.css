@@ -808,3 +808,132 @@ body[data-view=course] #workspace .ps-typed-inflection>button.primary{
  background:var(--ps-gold);
  box-shadow:0 3px 14px rgba(55,43,24,.12);
 }
+
+/* Course home: resume first, then a compact contents list. Lesson and practice
+   views retain their contextual rail and full coursebook presentation. */
+body.ps-studio[data-course-view=course] #workspace{display:block}
+body.ps-studio[data-course-view=course] #rail{display:none}
+body.ps-studio[data-course-view=course]:not(.ps-focus) #paper{
+ width:100%;max-width:70rem;box-sizing:border-box;
+}
+body[data-course-view=course] #workspace .ps-course-home{min-width:0}
+body[data-course-view=course] #workspace .ps-course-resume{
+ margin:0 0 1.7rem;padding:.1rem 0 1.25rem;border-top:0;
+}
+body[data-course-view=course] #paper .ps-course-resume>.ps-course-label{
+ margin:0 0 .45rem;
+}
+body[data-course-view=course] #paper .ps-course-resume>h2{
+ margin:0 0 .45rem;font-size:clamp(1.7rem,2.4vw,2.15rem);line-height:1.2;
+}
+body[data-course-view=course] #paper .ps-course-resume>.ps-course-resume-state{
+ margin:0 0 1rem;font:1rem/1.5 var(--ps-sans);color:var(--ps-soft);
+}
+body[data-course-view=course] #workspace .ps-course-resume-actions{
+ align-items:center;gap:.5rem 1.25rem;margin:.5rem 0 0;
+}
+body[data-course-view=course] #workspace .ps-course-resume-actions>button.primary{
+ min-height:3rem;padding:.8rem 1.5rem;font:600 1rem/1.35 var(--ps-sans);
+}
+body[data-course-view=course] #workspace button.ps-course-choose-unit{
+ margin:0;padding:.65rem 0;min-height:2.75rem;background:transparent;
+ border:0;border-radius:0;color:var(--ps-gold);font:400 .95rem/1.4 var(--ps-sans);
+}
+body[data-course-view=course] #workspace button.ps-course-choose-unit:hover{
+ background:transparent;color:var(--ps-fg);
+}
+body[data-course-view=course] #workspace .ps-course-unit-options{
+ margin:.35rem 0 0;padding:0;border:0;min-width:0;
+}
+body[data-course-view=course] #workspace .ps-course-unit-options>summary{
+ min-height:2.75rem;box-sizing:border-box;padding:.65rem 0;
+ color:var(--ps-soft);font:400 .875rem/1.4 var(--ps-sans);
+}
+body[data-course-view=course] #workspace .ps-course-unit-options[open]>summary{
+ margin:0;
+}
+body[data-course-view=course] #workspace .ps-course-unit-options .ps-unit-skip{
+ max-width:none;padding:.5rem .3rem;
+}
+body[data-course-view=course] #paper #course-contents{
+ margin:0 0 .75rem;font-size:1.6rem;scroll-margin-top:calc(var(--ps-top) + 1rem);
+}
+body[data-course-view=course] #workspace .ps-course-levels{
+ grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem;margin:.4rem 0 .85rem;
+}
+body[data-course-view=course] #workspace .ps-course .ps-course-levels>button{
+ min-height:2.9rem;padding:.6rem .5rem;font:600 .95rem/1.4 var(--ps-sans);
+ overflow-wrap:normal;word-break:normal;
+}
+body[data-course-view=course] #paper .ps-course-progress-line{
+ margin:.5rem 0 1rem;font:400 .875rem/1.5 var(--ps-sans);color:var(--ps-soft);
+}
+body[data-course-view=course] #workspace .ps-course-contents>.ps-course-stage{
+ margin:0;padding:0;
+}
+body[data-course-view=course] #workspace .ps-course-stage>summary{
+ display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;
+ gap:.75rem;position:relative;min-height:2.9rem;box-sizing:border-box;
+ padding:.7rem 0 .7rem 1.1rem;list-style:none;
+ font:500 1rem/1.4 var(--ps-sans);
+}
+body[data-course-view=course] #workspace .ps-course-stage>summary::-webkit-details-marker{display:none}
+body[data-course-view=course] #workspace .ps-course-stage>summary::before{
+ content:'›';position:absolute;left:0;top:.7rem;line-height:1.4;
+ color:var(--ps-gold);transform-origin:center;
+}
+body[data-course-view=course] #workspace .ps-course-stage[open]>summary::before{transform:rotate(90deg)}
+body[data-course-view=course] #workspace .ps-course-stage-progress{
+ display:inline;margin:0;font:400 .8rem/1.4 var(--ps-sans);white-space:nowrap;
+}
+body[data-course-view=course] #workspace .ps-course-stage>.ps-lesson-list{
+ margin:0 0 .65rem 1.1rem;
+}
+body[data-course-view=course] #workspace .ps-lesson-list>.ps-course-unit-row{
+ align-items:start;gap:.8rem;border:0;
+}
+body[data-course-view=course] #workspace .ps-course-stage button.ps-lesson-choice{
+ padding:.65rem .4rem;min-height:2.75rem;font:400 1rem/1.4 var(--ps-sans);
+}
+body[data-course-view=course] #workspace .ps-lesson-choice-copy{
+ display:flex;align-items:baseline;justify-content:space-between;gap:.5rem 1rem;
+}
+body[data-course-view=course] #workspace .ps-lesson-choice-title{font-weight:400}
+body[data-course-view=course] #workspace .ps-lesson-choice-status{
+ flex:0 0 auto;font-size:.8rem;font-weight:400;
+}
+body[data-course-view=course] #workspace .ps-lesson-choice[aria-current=step]{
+ border-left:2px solid var(--ps-gold);color:var(--ps-gold);
+}
+body[data-course-view=course] #workspace .ps-course-row-options{
+ margin:0;min-width:4rem;
+}
+body[data-course-view=course] #workspace .ps-course-tools{
+ margin:1.5rem 0 0;padding:.35rem 0 0;border-top:1px solid var(--ps-rule);
+}
+body[data-course-view=course] #workspace .ps-course-tools>details{
+ margin:0;padding:0;border:0;
+}
+body[data-course-view=course] #workspace .ps-course-tools>details>summary{
+ min-height:2.8rem;box-sizing:border-box;padding:.65rem 0;
+ color:var(--ps-gold);font:500 1rem/1.45 var(--ps-sans);
+}
+body[data-course-view=course] #workspace .ps-course-tools>details[open]{padding-bottom:1rem}
+body[data-course-view=course] #paper .ps-course-tools>details>p,
+body[data-course-view=course] #paper .ps-course-help-content>p{
+ margin:.5rem 0 .9rem;font:1rem/1.65 var(--ps-serif);
+}
+@media(max-width:540px){
+ body[data-course-view=course] #workspace .ps-course-resume-actions{
+  display:flex;flex-wrap:wrap;gap:.35rem 1rem;
+ }
+ body[data-course-view=course] #workspace .ps-course-resume-actions>button{width:auto}
+ body[data-course-view=course] #workspace .ps-course-levels{gap:.3rem}
+ body[data-course-view=course] #workspace .ps-course .ps-course-levels>button{
+  padding:.55rem .2rem;font-size:.8rem;
+ }
+ body[data-course-view=course] #workspace .ps-lesson-choice-copy{display:grid;gap:.15rem}
+ body[data-course-view=course] #workspace .ps-course-stage>summary{gap:.5rem}
+ body[data-course-view=course] #workspace .ps-course-stage-progress{font-size:.75rem}
+}
+
