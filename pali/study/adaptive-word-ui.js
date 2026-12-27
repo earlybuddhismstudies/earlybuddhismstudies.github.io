@@ -85,7 +85,7 @@ export function createAdaptiveWordPanel({pool,status,ledger,deferred={},raw,onCh
   if(state.active?.phase==='question'&&pending&&(status(pending)==='Mastered'||Number.isFinite(until)&&until>now())){
    update({...state,lastId:pending.id,active:null});working=false;
   }
-  panel.replaceChildren(el('h3','Your vocabulary and forms'));
+  panel.replaceChildren(el('h3','Vocabulary and forms review'));
   const s=adaptiveWordSummary(pool,status,ledger,deferred,state.mode,now());
   if(!pool.length){panel.append(el('p','Start a chapter to add its reviewed words and forms to adaptive practice.','ps-lesson-meta'));return}
   const active=state.active,item=pool.find(x=>x.id===active?.id);
