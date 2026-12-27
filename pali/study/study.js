@@ -658,7 +658,7 @@ function railTitle(text){
 // The wide overview and lesson use one contextual rail. Move the actual
 // disclosures, not copies, so open states and controls survive focus/resize.
 function courseSupportResources(){
- const resources=node('details');resources.append(node('summary','More practice'),a('Skill practice','#practice'),node('br'),a('My knowledge','#knowledge'),node('br'),a('Sutta Reading','#studio'));
+ const resources=node('details','','ps-course-resource-links');resources.append(node('summary','More practice'),a('Skill practice','#practice'),a('My knowledge','#knowledge'),a('Sutta Reading','#studio'));
  return resources;
 }
 function syncCourseHomeSupport(){

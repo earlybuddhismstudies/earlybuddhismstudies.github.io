@@ -987,3 +987,8 @@ body[data-course-view=course] #rail .ps-course-support details p{
 }
 body[data-course-view=course] #rail .ps-course-support details progress{width:100%;accent-color:var(--ps-gold)}
 body[data-course-view=course] #rail .ps-course-support details a{display:block;margin:.5rem 0}
+
+/* Compact resource link list: block links already make their own line breaks. */
+body[data-view=course] #workspace #rail details.ps-course-resource-links>a{
+ display:block;margin:0;padding:.3rem 0;line-height:1.5;
+}
