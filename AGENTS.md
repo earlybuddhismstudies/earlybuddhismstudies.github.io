@@ -1,3 +1,10 @@
+## Mandatory external-search gate
+Before using any external web search during EBS research, complete the local EBS check and record:
+1. the gateway/index/database consulted;
+2. the exact source, witness or text segment that is missing or unavailable;
+3. why the missing item can affect the current research decision.
+If these three points are not established, do not browse externally. When the gate is satisfied, search only for the named missing item, avoid broad multi-site discovery and persist the recovered source ID/location in the EBS gap or source registry. A metadata confirmation is not a new source review when EBS already has the source record.
+
 ## Visible checkpoint protocol
 Never run a long opaque research phase without an intermediate deliverable. Each bounded phase must end by doing at least one of the following:
 - report a concrete finding or decision in the conversation;
