@@ -10,6 +10,14 @@ class MorphologyTests(unittest.TestCase):
     def test_unmatched(self):
         report = register({'x':[('a',1),('b',2)]}, {}, {})
         self.assertEqual(report['counts']['no_analysis'], {'forms':1,'occurrences':2})
+        self.assertEqual(report['counts']['no_lookup_key'], {'forms':1,'occurrences':2})
+
+    def test_lookup_key_without_headword_is_distinct_from_missing_key(self):
+        matches = {'x':[{'key':'x','ids':[],'grammar':[],'splits':[]}]}
+        report = register({'x':[('a',1),('b',2)]}, matches, {})
+        self.assertEqual(report['counts']['no_analysis'], {'forms':1,'occurrences':2})
+        self.assertEqual(report['counts']['lookup_without_headword'], {'forms':1,'occurrences':2})
+        self.assertNotIn('no_lookup_key', report['counts'])
 
     def test_bad_field(self):
         with self.assertRaises(ValueError):
