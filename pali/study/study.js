@@ -18,7 +18,7 @@ import {courseTracks} from './course-outline.js?v=verse-1';
 const allGuidedLessons=[...guidedLessons,...intermediateLessons,...fullReadingLessons];
 import {normalizeLessonSession,startLessonSession,lessonQuestion} from './lesson-session.js?v=verse-1';
 import {lessonCourseProgress,recommendedLesson,followingLesson,skipLesson,restoreLesson} from './lesson-course.js?v=verse-1';
-import {createCourseOverview,createLessonOverview,createGuidedLesson,lessonSources} from './guided-lesson-ui.js?v=course-home-1';
+import {createCourseOverview,createLessonOverview,createGuidedLesson,lessonSources} from './guided-lesson-ui.js?v=course-welcome-1';
 import {buildGuidedBanks,introducedSkills,guidedReviewSummary,uniqueSkills,skillAssessmentEvents} from './lesson-skill-map.js?v=1';
 import {createLessonWordBank} from './lesson-skill-ui.js?v=verse-1';
 import {courseGrammarEvidence} from './adaptive-grammar.js?v=1';
@@ -1284,4 +1284,5 @@ try{
  }
  }).catch(()=>{})})).catch(()=>{});
 }catch(e){console.error(e);app.replaceChildren(p('The study database could not be opened.'),btn('Retry',()=>location.reload()))}
+
 

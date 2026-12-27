@@ -816,7 +816,27 @@ body.ps-studio[data-course-view=course] #rail{display:none}
 body.ps-studio[data-course-view=course]:not(.ps-focus) #paper{
  width:100%;max-width:70rem;box-sizing:border-box;
 }
-body[data-course-view=course] #workspace .ps-course-home{min-width:0}
+body[data-course-view=course] #workspace .ps-course-home{min-width:0;max-width:none}
+body[data-course-view=course] #workspace .ps-course-home>:is(.ps-course-resume,.ps-course-contents,.ps-course-tools){max-width:42rem}
+body[data-course-view=course] #workspace .ps-course-welcome{
+ display:grid;grid-template-columns:minmax(0,1fr) 12rem;align-items:center;
+ gap:1.75rem;margin:.2rem 0 1.35rem;min-width:0;
+}
+body[data-course-view=course] #paper .ps-course-welcome>p{
+ margin:0;color:var(--ps-soft);font:1.0625rem/1.65 Georgia,serif;
+}
+body[data-course-view=course] #workspace .ps-course-welcome-art{
+ display:block;width:100%;height:auto;max-height:8rem;object-fit:contain;
+ margin:0;background:transparent;
+}
+@media(max-width:640px){
+ body[data-course-view=course] #workspace .ps-course-welcome{
+  grid-template-columns:minmax(0,1fr);gap:.5rem;margin-bottom:1.1rem;
+ }
+ body[data-course-view=course] #workspace .ps-course-welcome-art{
+  width:8rem;max-height:5.35rem;justify-self:center;
+ }
+}
 body[data-course-view=course] #workspace .ps-course-resume{
  margin:0 0 1.7rem;padding:.1rem 0 1.25rem;border-top:0;
 }
@@ -936,4 +956,5 @@ body[data-course-view=course] #paper .ps-course-help-content>p{
  body[data-course-view=course] #workspace .ps-course-stage>summary{gap:.5rem}
  body[data-course-view=course] #workspace .ps-course-stage-progress{font-size:.75rem}
 }
+
 

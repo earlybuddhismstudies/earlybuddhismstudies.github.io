@@ -192,6 +192,13 @@ function otherPractice(){
 
 export function createCourseOverview({progress,lesson,onChoose,onContinue,onSkip,onRestore,reviewPanel,adaptivePanel,courseHelp,track,tracks=[],onTrack}){
  const section=el('section','','ps-course ps-lesson-home ps-lesson-course ps-course-home');
+ const welcome=el('div','','ps-course-welcome');
+ const illustration=el('img','','ps-course-welcome-art');
+ illustration.src='/assets/lotus/manuscript.webp';illustration.alt='';
+ illustration.width=800;illustration.height=533;illustration.decoding='async';
+ illustration.setAttribute('data-lotus-ink','native');
+ welcome.append(el('p','Learn Pāli through clear lessons and varied practice, from the first sounds to reading early Buddhist discourses. Work at your own pace, revisit what you have learned, or choose a different unit.'),illustration);
+ section.append(welcome);
  const completed=progress.filter(row=>row.completed).length,skipped=progress.filter(row=>row.skipped).length,row=progress.find(row=>row.lesson.id===lesson?.id);
  const continuing=!!(row?.session&&(row.session.phase!=='complete'||hasActive(row.session)));
  const started=progress.some(item=>item.session||item.completed||item.skipped);
@@ -432,4 +439,5 @@ export function createGuidedLesson({lesson,session,history=[],courseProgress=[],
  const footer=el('div','','ps-lesson-footer');footer.append(button('Save and leave',onPause));section.append(footer);
  return section;
 }
+
 
