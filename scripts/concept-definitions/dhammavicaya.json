@@ -2,7 +2,7 @@
   "concept": "dhammavicaya",
   "reviewed": "2026-12-27",
   "status": "partial",
-  "scope": "14 definition and usage families; 46 literal core Pāli segments in 30 discourse IDs, 71 word occurrences, 29 exact normalized strings. All literal locations now have local context adjudication or prior documented review, including abbreviated units; long-discourse complete contextual review is not claimed. Additional related Pāli expressions, identified Chinese parallel sections and selected Sanskrit witnesses reviewed. Multilingual and historical-scope gaps remain. D 4094 Tibetan original quotations: 27 lexical hits (24 long form, 3 shorter variants) locally reviewed across the entire transcribed work, plus independent examination of Up 6.080; not complete Tibetan corpus coverage. Additional early Sanskrit witnesses retrieved via original editions and reviewed by their preserved loci: SHT XI 4560, SF 70, SF 268; SF 285 full published edition and SF 289–291 published fragment transcriptions. SF 149 digital edition overlap and SHT 85 identity resolved; internal final editorial review remains open pending evidence coverage (external specialist review not planned). Complete preserved-text context pass of MN 2, AN 6.58 and MN 146 (545 stored segments including headings) from the pinned local corpus; the remaining multilingual and historical scope is unchanged. Complete received-text context is now reviewed for 22 of 30 literal core IDs in the pinned edition, one previously in another edition, and two as received abbreviated units. Five longer texts remain for full context: DN 16, DN 28, DN 33, DN 34 and MN 77. All 30 have had local passage review.",
+  "scope": "14 definition and usage families; 46 literal core Pāli segments in 30 discourse IDs, 71 word occurrences, 29 exact normalized strings. All literal locations now have local context adjudication or prior documented review, including abbreviated units; long-discourse complete contextual review is not claimed. Additional related Pāli expressions, identified Chinese parallel sections and selected Sanskrit witnesses reviewed. Multilingual and historical-scope gaps remain. D 4094 Tibetan original quotations: 27 lexical hits (24 long form, 3 shorter variants) locally reviewed across the entire transcribed work, plus independent examination of Up 6.080; not complete Tibetan corpus coverage. Additional early Sanskrit witnesses retrieved via original editions and reviewed by their preserved loci: SHT XI 4560, SF 70, SF 268; SF 285 full published edition and SF 289–291 published fragment transcriptions. SF 149 digital edition overlap and SHT 85 identity resolved; internal final editorial review remains open pending evidence coverage (external specialist review not planned). Complete preserved-text context pass of MN 2, AN 6.58 and MN 146 (545 stored segments including headings) from the pinned local corpus; the remaining multilingual and historical scope is unchanged. Complete received-text context is now reviewed for 24 of 30 literal core IDs in the pinned edition, one previously in another edition, and two as received abbreviated units. Three longer texts remain for full context: DN 16, DN 33 and DN 34. All 30 have had local passage review.",
   "families": [
     {
       "id": "def-inner-outer",
@@ -576,7 +576,7 @@
       "status": "partial",
       "edition": "Bilara MS root Pāli, f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
       "evidence": "#coverage-pali",
-      "gaps": "Full core literal census (46 segments, 71 tokens, 30 discourse IDs, 29 exact strings); all literal locations now have local section, received abbreviated unit, or prior context review. Expanded vicay/pavicin search also records related expressions, including Thag 10.7. 67 scope-review segments in 35 files remain excluded from early-source conclusions pending historical adjudication; no exhaustive claim for omitted repetitions, long-discourse complete reading or all semantic equivalents. MN 2, AN 6.58 and MN 146 now have complete received-text contextual readings, recorded in study/source-context-audit.html#review-dvc-full-context-20261227; Complete received-text context is now reviewed for 22 of 30 literal core IDs in the pinned edition, one previously in another edition, and two as received abbreviated units. Five longer texts remain for full context: DN 16, DN 28, DN 33, DN 34 and MN 77. All 30 have had local passage review."
+      "gaps": "Full core literal census (46 segments, 71 tokens, 30 discourse IDs, 29 exact strings); all literal locations now have local section, received abbreviated unit, or prior context review. Expanded vicay/pavicin search also records related expressions, including Thag 10.7. 67 scope-review segments in 35 files remain excluded from early-source conclusions pending historical adjudication; no exhaustive claim for omitted repetitions, long-discourse complete reading or all semantic equivalents. MN 2, AN 6.58 and MN 146 now have complete received-text contextual readings, recorded in study/source-context-audit.html#review-dvc-full-context-20261227; Complete received-text context is now reviewed for 24 of 30 literal core IDs in the pinned edition, one previously in another edition, and two as received abbreviated units. Three longer texts remain for full context: DN 16, DN 33 and DN 34. All 30 have had local passage review."
     },
     {
       "tradition": "Chinese Āgamas",
@@ -657,7 +657,9 @@
       "sn54.13",
       "sn54.16",
       "mn10",
-      "dn22"
+      "dn22",
+      "dn28",
+      "mn77"
     ],
     "previous_full_other_edition": [
       "sn46.51"
@@ -668,10 +670,8 @@
     ],
     "pending_full_context": [
       "dn16",
-      "dn28",
       "dn33",
-      "dn34",
-      "mn77"
+      "dn34"
     ],
     "checkpoints": [
       {
@@ -693,6 +693,14 @@
         ],
         "stored_segments": 985,
         "audit": "/study/source-context-audit.html#review-dvc-context-satipatthana-20261227"
+      },
+      {
+        "ids": [
+          "dn28",
+          "mn77"
+        ],
+        "stored_segments": 640,
+        "audit": "/study/source-context-audit.html#review-dvc-striving-20261227"
       }
     ]
   }
