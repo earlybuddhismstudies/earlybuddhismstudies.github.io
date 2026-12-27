@@ -285,6 +285,33 @@ jobs:
             --repository "$GITHUB_REPOSITORY" --branch main --commit "$TEMPLATE_COMMIT" \
             --output "$RUNNER_TEMP/template-publish/pages-request.json"
           echo 'The existing Pages build was requested. Its separate build and deployment run records publication success or failure.' >> "$GITHUB_STEP_SUMMARY"
+      # A template bot commit does not trigger normal push workflows. Retry the
+      # existing guarded factory only if an approved, uncreated request remains.
+      - name: Retry ready study publication after the template commit
+        if: always() && steps.commit.outputs.sha != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TEMPLATE_COMMIT: ${{ steps.commit.outputs.sha }}
+        run: |
+          set -euo pipefail
+          pending=$(python3 - <<'PY'
+          import json
+          from pathlib import Path
+          receipts = json.loads(Path('scripts/page-factory/created.json').read_text())['pages']
+          created = {entry['request'] for entry in receipts.values()}
+          ready = any(str(path) not in created and
+                      json.loads(path.read_text()).get('publication') == 'ready'
+                      for path in Path('_page_requests').glob('*.json'))
+          print('yes' if ready else 'no')
+          PY
+          )
+          current=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)
+          if [ "$pending" = yes ] && [ "$current" = "$TEMPLATE_COMMIT" ]; then
+            gh workflow run page-factory.yml --ref main --repo "$GITHUB_REPOSITORY"
+            echo 'Requested the guarded New study page factory. Its separate audit and publication results remain authoritative.' >> "$GITHUB_STEP_SUMMARY"
+          elif [ "$pending" = yes ]; then
+            echo 'Main advanced; its normal push audit will handle the ready requests.' >> "$GITHUB_STEP_SUMMARY"
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
