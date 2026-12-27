@@ -1,0 +1,433 @@
+{
+  "concept": "samadhi",
+  "status": "partial",
+  "reviewed": "2026-12-27",
+  "scope": "Editorial reorganization and definition/usage synthesis of existing Samādhi research, not a new independent full-context collation. Five established SAM records and linked research are preserved. No exhaustive definition or occurrence coverage claimed.",
+  "coverage": [
+    {
+      "tradition": "Pāli Nikāyas and early Khuddaka",
+      "status": "partial",
+      "edition": "Existing EBS register; selected Nikāya passages, not a new corpus scan.",
+      "gaps": "Full lexical census, Khuddaka scope and formulation coverage pending.",
+      "evidence": "#cov-pali"
+    },
+    {
+      "tradition": "Chinese Āgamas",
+      "status": "partial",
+      "edition": "Existing comparative records and selected CBETA source checks.",
+      "gaps": "Many parallel discourses and wider Chinese terminology not exhaustively examined.",
+      "evidence": "#cov-chinese"
+    },
+    {
+      "tradition": "Sanskrit",
+      "status": "partial",
+      "edition": "Arthaviniścaya §7, existing SAM-R001 comparison.",
+      "gaps": "Further early Indic witnesses and historical scope pending.",
+      "evidence": "#cov-sanskrit"
+    },
+    {
+      "tradition": "Tibetan",
+      "status": "partial",
+      "edition": "Up 1.005 as reported by Anālayo (2023), pp. 50–51.",
+      "gaps": "Independent original Tibetan review and corpus survey pending.",
+      "evidence": "#cov-tibetan"
+    },
+    {
+      "tradition": "Other early witnesses",
+      "status": "not-surveyed",
+      "edition": "No independently reviewed other witness family established in this editorial pass.",
+      "gaps": "Gāndhārī and other early textual records not systematically surveyed.",
+      "evidence": "#cov-other"
+    }
+  ],
+  "families": [
+    {
+      "id": "def-unification",
+      "kind": "explicit",
+      "title": "Mental unification and wholesome unification",
+      "summary": "MN 44 calls mental unification samādhi; MĀ 210 and the early discourse quotation Up 1.005 specify wholesome mental unification in the reported comparison.",
+      "limits": "The Chinese and Tibetan wording is reported through Anālayo; no independent new Tibetan collation.",
+      "records": [
+        "reader-section-3"
+      ],
+      "sources": [
+        {
+          "label": "MN 44:12.2",
+          "url": "https://suttacentral.net/mn44/pli/ms#12.2"
+        },
+        {
+          "label": "MĀ 210",
+          "url": "https://suttacentral.net/ma210"
+        },
+        {
+          "label": "Up 1.005",
+          "url": "https://suttacentral.net/up1.005"
+        }
+      ]
+    },
+    {
+      "id": "def-four",
+      "kind": "explicit",
+      "title": "Four jhānas as right collectedness",
+      "summary": "SN 45.8 and the Sanskrit Arthaviniścaya define right collectedness through the four successive attainments. MĀ 189 includes an abbreviated fourfold definition.",
+      "limits": "A definition of right collectedness in path expositions is not a definition of every use of samādhi.",
+      "records": [
+        "SAM-R001"
+      ],
+      "sources": [
+        {
+          "label": "SN 45.8",
+          "url": "https://suttacentral.net/sn45.8"
+        },
+        {
+          "label": "Arthaviniścaya §7",
+          "url": "https://ancient-buddhist-texts.net/Texts-and-Translations/Arthaviniscaya/Arthaviniscaya.pdf#page=75"
+        },
+        {
+          "label": "MĀ 189",
+          "url": "https://suttacentral.net/ma189"
+        }
+      ]
+    },
+    {
+      "id": "def-qualities",
+      "kind": "explicit",
+      "title": "Qualities of a collected mind",
+      "summary": "SĀ 784 describes right collectedness by gathered, stable, tranquil and undistracted mental unity.",
+      "limits": "The definition does not enumerate attainments; it does not exclude them or establish a minimum level.",
+      "records": [
+        "SAM-R001"
+      ],
+      "sources": [
+        {
+          "label": "SĀ 784",
+          "url": "https://suttacentral.net/sa784"
+        }
+      ]
+    },
+    {
+      "id": "def-seven",
+      "kind": "explicit",
+      "title": "Noble right collectedness with seven supports",
+      "summary": "MN 117, SN 45.28 and MĀ 189 describe unification equipped by the other seven path factors.",
+      "limits": "The supporting definition and stage definition answer related but different questions.",
+      "records": [
+        "SAM-R001"
+      ],
+      "sources": [
+        {
+          "label": "MN 117",
+          "url": "https://suttacentral.net/mn117"
+        },
+        {
+          "label": "SN 45.28",
+          "url": "https://suttacentral.net/sn45.28"
+        },
+        {
+          "label": "MĀ 189",
+          "url": "https://suttacentral.net/ma189"
+        }
+      ]
+    },
+    {
+      "id": "def-five-developments",
+      "kind": "classification",
+      "title": "Five developments of noble right collectedness",
+      "summary": "AN 5.28 enumerates four jhānas and the basis for reviewing; DN 2 shares the four suffusion similes.",
+      "limits": "The fifth development is not a fifth jhāna.",
+      "records": [
+        "SAM-R003"
+      ],
+      "sources": [
+        {
+          "label": "AN 5.28",
+          "url": "https://suttacentral.net/an5.28"
+        },
+        {
+          "label": "DN 2",
+          "url": "https://suttacentral.net/dn2"
+        }
+      ]
+    },
+    {
+      "id": "def-five-knowledges",
+      "kind": "classification",
+      "title": "Five firsthand knowledges about collectedness",
+      "summary": "AN 5.27 describes knowing ease and result, noble non-sensual character, worthy practice, peaceful unification not maintained by forcing, and mindful entry and emergence.",
+      "limits": "The list concerns knowing the cultivated state, not five grades of attainment.",
+      "records": [
+        "SAM-R003"
+      ],
+      "sources": [
+        {
+          "label": "AN 5.27",
+          "url": "https://suttacentral.net/an5.27"
+        }
+      ]
+    },
+    {
+      "id": "def-mastery",
+      "kind": "classification",
+      "title": "Skills and steadiness in attainment",
+      "summary": "AN 6.72 names entering, remaining and emerging, together with careful, consistent and suitable practice. SN 40.1–4 report disturbances and renewed settling.",
+      "limits": "The narratives distinguish the attainment from re-emerging disturbances.",
+      "records": [
+        "SAM-R004"
+      ],
+      "sources": [
+        {
+          "label": "AN 6.72",
+          "url": "https://suttacentral.net/an6.72"
+        },
+        {
+          "label": "SN 40.1",
+          "url": "https://suttacentral.net/sn40.1"
+        },
+        {
+          "label": "SN 40.4",
+          "url": "https://suttacentral.net/sn40.4"
+        },
+        {
+          "label": "SN 21.1",
+          "url": "https://suttacentral.net/sn21.1"
+        },
+        {
+          "label": "SĀ 501",
+          "url": "https://suttacentral.net/sa501"
+        }
+      ]
+    },
+    {
+      "id": "def-equipment",
+      "kind": "functional",
+      "title": "Mindfulness, right effort and relinquishment",
+      "summary": "MN 44 links mental unification with the four establishments of mindfulness and the four right efforts. SN 48.10 treats relinquishment as the basis/object in describing the faculty of collectedness.",
+      "limits": "Related formulations do not make mindfulness, effort and collectedness synonyms; see the Vossagga discussion.",
+      "records": [
+        "reader-section-3"
+      ],
+      "sources": [
+        {
+          "label": "MN 44",
+          "url": "https://suttacentral.net/mn44"
+        },
+        {
+          "label": "SN 48.10",
+          "url": "https://suttacentral.net/sn48.10"
+        }
+      ]
+    },
+    {
+      "id": "def-ease",
+      "kind": "functional",
+      "title": "Abandonment, ease and collectedness",
+      "summary": "DN 2, MN 119 and MN 151 describe the conditions of collectedness or joy following removal of obstacles; SN 54.13 and SĀ 810 place collectedness after calm and ease. SN 47.10 and SĀ 615 describe remedial orientation toward a confidence-inspiring feature.",
+      "limits": "Not an exhaustive or universal timing sequence; the Chinese MN 119 parallel describes trouble more broadly.",
+      "records": [
+        "ease-and-equanimity"
+      ],
+      "sources": [
+        {
+          "label": "DN 2",
+          "url": "https://suttacentral.net/dn2"
+        },
+        {
+          "label": "MN 119:4.7–8",
+          "url": "https://suttacentral.net/mn119/pli/ms#4.7"
+        },
+        {
+          "label": "MĀ 81",
+          "url": "https://suttacentral.net/ma81"
+        },
+        {
+          "label": "MN 151",
+          "url": "https://suttacentral.net/mn151"
+        },
+        {
+          "label": "SN 54.13",
+          "url": "https://suttacentral.net/sn54.13"
+        },
+        {
+          "label": "SĀ 810",
+          "url": "https://suttacentral.net/sa810"
+        },
+        {
+          "label": "SN 47.10",
+          "url": "https://suttacentral.net/sn47.10"
+        },
+        {
+          "label": "SĀ 615",
+          "url": "https://suttacentral.net/sa615"
+        }
+      ]
+    },
+    {
+      "id": "def-insight",
+      "kind": "functional",
+      "title": "Knowing the aggregates, senses and truths",
+      "summary": "SN 22.5, SN 35.99, SN 35.160 and SN 56.1–2 place collectedness or practice in retreat in the service of discernment. Their Chinese comparators emphasize examination and mindfulness.",
+      "limits": "Knowing the state, knowing with the support of the state, and final liberation are distinct; no minimum jhāna threshold is given.",
+      "records": [
+        "SAM-R002"
+      ],
+      "sources": [
+        {
+          "label": "SN 22.5",
+          "url": "https://suttacentral.net/sn22.5"
+        },
+        {
+          "label": "SĀ 65",
+          "url": "https://suttacentral.net/sa65"
+        },
+        {
+          "label": "SN 35.99",
+          "url": "https://suttacentral.net/sn35.99"
+        },
+        {
+          "label": "SN 35.160",
+          "url": "https://suttacentral.net/sn35.160"
+        },
+        {
+          "label": "SĀ 206",
+          "url": "https://suttacentral.net/sa206"
+        },
+        {
+          "label": "SĀ 207",
+          "url": "https://suttacentral.net/sa207"
+        },
+        {
+          "label": "SN 56.1",
+          "url": "https://suttacentral.net/sn56.1"
+        },
+        {
+          "label": "SN 56.2",
+          "url": "https://suttacentral.net/sn56.2"
+        },
+        {
+          "label": "SĀ 428",
+          "url": "https://suttacentral.net/sa428"
+        },
+        {
+          "label": "SĀ 429",
+          "url": "https://suttacentral.net/sa429"
+        }
+      ]
+    },
+    {
+      "id": "def-direct-knowledge",
+      "kind": "functional",
+      "title": "A trained mind as a basis for direct knowledge",
+      "summary": "DN 2 and AN 5.28 describe directing the trained mind toward knowledge. MN 52 describes examining the conditioned nature of attainments.",
+      "limits": "Readiness for knowledge and its achievement are not identical or inevitable; the cultivated state remains conditioned.",
+      "records": [
+        "SAM-R003"
+      ],
+      "sources": [
+        {
+          "label": "DN 2",
+          "url": "https://suttacentral.net/dn2"
+        },
+        {
+          "label": "AN 5.28",
+          "url": "https://suttacentral.net/an5.28"
+        },
+        {
+          "label": "MN 52",
+          "url": "https://suttacentral.net/mn52"
+        }
+      ]
+    },
+    {
+      "id": "def-adaptive",
+      "kind": "functional",
+      "title": "Adaptation, direction and integration with insight",
+      "summary": "AN 4.170 allows several relations between calm and insight. SN 51.15 and 51.20 describe purpose-limited striving and balanced cultivation; AN 9.41 illustrates changing the inclination toward peace.",
+      "limits": "The latter texts describe related practices, not a universal definition of samādhi or a single invariant sequence.",
+      "records": [
+        "conditioned-motivation"
+      ],
+      "sources": [
+        {
+          "label": "AN 4.170",
+          "url": "https://suttacentral.net/an4.170"
+        },
+        {
+          "label": "SN 51.15",
+          "url": "https://suttacentral.net/sn51.15"
+        },
+        {
+          "label": "SN 51.20",
+          "url": "https://suttacentral.net/sn51.20"
+        },
+        {
+          "label": "AN 9.41",
+          "url": "https://suttacentral.net/an9.41"
+        }
+      ]
+    },
+    {
+      "id": "def-immeasurable",
+      "kind": "context",
+      "title": "Immeasurable collectedness",
+      "summary": "AN 5.27 uses appamāṇa samādhi; SĀ 207 and SĀ 429 use 無量三摩提 within instructions leading to insight.",
+      "limits": "These contexts are not proof that the expression designates one specific formless attainment or brahmavihāra.",
+      "records": [
+        "SAM-R003"
+      ],
+      "sources": [
+        {
+          "label": "AN 5.27",
+          "url": "https://suttacentral.net/an5.27"
+        },
+        {
+          "label": "SĀ 207",
+          "url": "https://suttacentral.net/sa207"
+        },
+        {
+          "label": "SĀ 429",
+          "url": "https://suttacentral.net/sa429"
+        }
+      ]
+    },
+    {
+      "id": "def-signless",
+      "kind": "context",
+      "title": "Signless collectedness",
+      "summary": "SN 22.80 gives establishment in mindfulness or development of signless collectedness in connection with ending harmful thoughts; SĀ 272 juxtaposes the two practices and names perceptions as the source of the thoughts.",
+      "limits": "Neither witness assigns a numbered jhāna or defines every form of thought as harmful.",
+      "records": [
+        "signless-and-unskillful-thought"
+      ],
+      "sources": [
+        {
+          "label": "SN 22.80:8",
+          "url": "https://suttacentral.net/sn22.80/pli/ms#8.1"
+        },
+        {
+          "label": "SĀ 272",
+          "url": "https://suttacentral.net/sa272/lzh/taisho"
+        }
+      ]
+    },
+    {
+      "id": "def-path",
+      "kind": "context",
+      "title": "Collectedness as a path factor and a task",
+      "summary": "SN 56.11 and SĀ 379 teach distinct tasks concerning the four truths, with the path to be developed. Right collectedness belongs to the path.",
+      "limits": "Recognizing the truths does not imply that every aspect of their work has already been completed.",
+      "records": [
+        "SAM-R005"
+      ],
+      "sources": [
+        {
+          "label": "SN 56.11",
+          "url": "https://suttacentral.net/sn56.11"
+        },
+        {
+          "label": "SĀ 379",
+          "url": "https://suttacentral.net/sa379"
+        }
+      ]
+    }
+  ]
+}
