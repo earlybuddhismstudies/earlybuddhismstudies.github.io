@@ -40,6 +40,8 @@ on:
       - 'scripts/*task_packets.py'
       - 'scripts/*ai_work_minimizer.py'
       - 'scripts/research_orchestrator.py'
+      - 'scripts/research_dossier.py'
+      - 'scripts/test_research_dossier.py'
       - 'scripts/instruction_router.py'
       - 'scripts/research-orchestrator.md'
       - 'scripts/*segment_memory.py'
@@ -741,6 +743,8 @@ jobs:
           fi
           python3 scripts/research_orchestrator.py --queue research-queue/index.json --state scripts/research-work.json --memory _research-memory/events.jsonl --out research-orchestrator
           python3 scripts/instruction_router.py --scope "$scope" --out research-orchestrator/instructions.md
+          python3 -m unittest discover -s scripts -p test_research_dossier.py
+          python3 scripts/research_dossier.py --work research-work/status.json --queue research-queue/index.json --context research-context/start.md --orchestrator research-orchestrator/manifest.json --out research-dossier
           printf 'Selected department: %s\n' "$scope" > research-orchestrator/department.txt
           python3 - <<'PY'
           import json
@@ -765,6 +769,12 @@ jobs:
         with:
           name: ebs-research-orchestrator
           path: research-orchestrator/
+          if-no-files-found: error
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ebs-research-dossier
+          path: research-dossier/
           if-no-files-found: error
           retention-days: 7
       - uses: actions/upload-artifact@v4
