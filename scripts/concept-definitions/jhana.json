@@ -21,14 +21,14 @@
     {
       "tradition": "Sanskrit",
       "status": "partial",
-      "edition": "Selected Govindīya-sūtra versions; Sanskrit Bilara candidates and SHT OCR page leads inventoried. The relevant Pukkusa unit of SF 245 (§§28.13–37) reviewed in the edited Sanskrit text, distinguishing preserved and supplied words.",
+      "edition": "Selected Govindīya-sūtra versions; Sanskrit Bilara candidates and SHT OCR page leads inventoried. The relevant Pukkusa unit of SF 245 (§§28.13–37) reviewed in the edited Sanskrit text, distinguishing preserved and supplied words. The bounded Śrāmaṇyaphalasūtra in the Saṅghabhedavastu (SC 907–965) and SF 245 §§34.94–97 were reviewed in the digital editions, preserving editorial and anomalous readings.",
       "gaps": "Original fragment readings, historical eligibility, editions and further corpus coverage remain open.",
       "evidence": "#jhana-cov-2"
     },
     {
       "tradition": "Tibetan",
       "status": "partial",
-      "edition": "Selected D 4094 discourse quotations including direct reading of Up 1.005 (ju 6b–11a). D 291 (emptiness preparation, Derge 255b–256b) and D 4094 nyu 40b–41b (taming quotation) directly reviewed in relevant passages. D 4094 nyu 4b–7a directly reviewed: bounded feeling-classification and cessation quotations.",
+      "edition": "Selected D 4094 discourse quotations including direct reading of Up 1.005 (ju 6b–11a). D 291 (emptiness preparation, Derge 255b–256b) and D 4094 nyu 40b–41b (taming quotation) directly reviewed in relevant passages. D 4094 nyu 4b–7a directly reviewed: bounded feeling-classification and cessation quotations. D 6, da 259a–260a, 270b–271a, 273a–274a and 289b–290a directly reviewed for the sensory episode, royal attainment and final sequence.",
       "gaps": "Further Tibetan catalogue witnesses, alternate editions and original texts remain open.",
       "evidence": "#jhana-cov-3"
     },
@@ -110,10 +110,11 @@
       "id": "def-training",
       "kind": "context",
       "title": "Jhāna in gradual training",
-      "summary": "MN 39 and DN 2 place the attainments after the preparatory training and abandonment of hindrances.",
-      "limits": "Path context, not a standalone lexical definition; witness-specific prerequisites and formulation differences are documented in the source-context audit.",
+      "summary": "MN 39 and DN 2 place the attainments after the preparatory training and abandonment of hindrances. The Sanskrit Śrāmaṇyaphalasūtra preserves ethical preparation, hindrance abandonment and the four attainments.",
+      "limits": "Path context, not a standalone lexical definition; witness-specific prerequisites and formulation differences are documented in the source-context audit. Its transition lacks the explicit full DN 2:74.4 gladness-chain; a third-dhyāna digital reading requires edition collation.",
       "records": [
-        "purification"
+        "purification",
+        "jh-sanskrit-fruits-training"
       ],
       "sources": [
         {
@@ -135,6 +136,10 @@
         {
           "label": "EĀ 49.8",
           "url": "https://suttacentral.net/ea49.8"
+        },
+        {
+          "label": "Sanskrit Śrāmaṇyaphalasūtra, SC 907–965",
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/vinaya/san-mu-kd/san-mu-kd17.html"
         }
       ]
     },
@@ -616,11 +621,12 @@
       "id": "def-sensory-nonperception",
       "kind": "context",
       "title": "Alertness, sensory non-registration and faculty development",
-      "summary": "DN 16 and its Chinese and Sanskrit narrative witnesses describe awake non-registration of external events; T 7 specifically excludes cessation in its exchange. MN 38 and MN 152 and their Chinese parallels supply contextual controls on non-reactivity at sense contact.",
+      "summary": "DN 16 and its Chinese and Sanskrit narrative witnesses describe awake non-registration of external events; T 7 specifically excludes cessation in its exchange. MN 38 and MN 152 and their Chinese parallels supply contextual controls on non-reactivity at sense contact. Chinese T 1451.37 and Tibetan D 6 corroborate the awake non-hearing narrative.",
       "limits": "None of these narrative passages assigns the non-hearing episode to a numbered jhāna. MN 38 places a sense-contact instruction after the attainments; MĀ 201 lacks the corresponding gradual-training block. MN 152/SĀ 282 reject non-seeing/non-hearing alone as faculty development, not as possible features of attainment. Sanskrit restorations are not independent attestation.",
       "records": [
         "jh-sensory-witnesses",
-        "jh-sensory-contact-control"
+        "jh-sensory-contact-control",
+        "jh-vinaya-sensory-witnesses"
       ],
       "sources": [
         {
@@ -662,6 +668,98 @@
         {
           "label": "SĀ 282",
           "url": "https://suttacentral.net/sa282"
+        },
+        {
+          "label": "T 1451.37, 391a14–b19",
+          "url": "https://cbetaonline.dila.edu.tw/zh/T1451_037"
+        },
+        {
+          "label": "D 6, da 259a–260a",
+          "url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/011-tagged.txt#L4120-L4138"
+        }
+      ]
+    },
+    {
+      "id": "def-royal-repertoire",
+      "kind": "context",
+      "title": "Royal meditation and the immeasurables",
+      "summary": "DN 17 and DĀ 2 narrate four attainments before later immeasurables; MĀ 68, edited SF 245 and Tibetan D 6 preserve a repeated-first-dhyāna repertoire. Other early witnesses differ.",
+      "limits": "A narrative sequence is not a universal prerequisite or identity claim. T 1451.37 has an anomalous thought-pair reading. Restored Sanskrit wording is not independent attestation; SF 102 is collateral with eligibility open.",
+      "records": [
+        "jh-royal-repertoire"
+      ],
+      "sources": [
+        {
+          "label": "DN 17",
+          "url": "https://suttacentral.net/dn17"
+        },
+        {
+          "label": "DĀ 2",
+          "url": "https://suttacentral.net/da2"
+        },
+        {
+          "label": "MĀ 68",
+          "url": "https://suttacentral.net/ma68"
+        },
+        {
+          "label": "SF 245 §§34.94–97",
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf245.html"
+        },
+        {
+          "label": "D 6, da 270b–271a",
+          "url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/011-tagged.txt#L4309-L4315"
+        },
+        {
+          "label": "T 1451.37",
+          "url": "https://cbetaonline.dila.edu.tw/zh/T1451_037"
+        },
+        {
+          "label": "T 5",
+          "url": "https://suttacentral.net/t5"
+        },
+        {
+          "label": "T 6",
+          "url": "https://suttacentral.net/t6"
+        },
+        {
+          "label": "T 7",
+          "url": "https://suttacentral.net/t7"
+        }
+      ]
+    },
+    {
+      "id": "def-final-attainment",
+      "kind": "context",
+      "title": "Final attainment sequence and cessation",
+      "summary": "DN 16 and its Chinese and Tibetan narrative parallels distinguish cessation from the final passing and relate the latter to the fourth attainment.",
+      "limits": "The exact transition wording differs; this is not a lexical definition or evidence that fourth jhāna alone constitutes liberation.",
+      "records": [
+        "jh-final-attainment-sequence"
+      ],
+      "sources": [
+        {
+          "label": "DN 16",
+          "url": "https://suttacentral.net/dn16"
+        },
+        {
+          "label": "DĀ 2",
+          "url": "https://suttacentral.net/da2"
+        },
+        {
+          "label": "T 6",
+          "url": "https://suttacentral.net/t6"
+        },
+        {
+          "label": "T 7",
+          "url": "https://suttacentral.net/t7"
+        },
+        {
+          "label": "T 1451.38",
+          "url": "https://cbetaonline.dila.edu.tw/zh/T1451_038"
+        },
+        {
+          "label": "D 6, da 289b–290a",
+          "url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/011-tagged.txt#L4609-L4620"
         }
       ]
     }
