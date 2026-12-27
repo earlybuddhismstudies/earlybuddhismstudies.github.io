@@ -700,9 +700,14 @@ body[data-course-view=practice] #workspace .ps-typed-inflection .ps-diacritic-ke
 #workspace .ps-production-aids{padding:.75rem 1rem;border-left:2px solid #c8ae89;margin:.8rem 0}
 #workspace .ps-production-aids ul{margin:.4rem 0;padding-inline-start:1.2rem;line-height:1.5}
 
-.ps-course-levels{display:flex;flex-wrap:wrap;gap:.55rem;margin:1rem 0 .4rem}
-.ps-course-levels button{flex:1 1 11rem;text-align:center;padding:.7rem .8rem}
-.ps-course-levels button[aria-pressed="true"]{font-weight:600}
+/* Keep the level selector geometrically stable when the primary class moves. */
+.ps-course-levels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:.55rem;margin:1rem 0 .4rem;align-items:stretch}
+body[data-view=course] #workspace .ps-course .ps-course-levels>button{
+ display:flex;align-items:center;justify-content:center;box-sizing:border-box;
+ width:100%;min-width:0;min-height:2.75rem;margin:0;
+ padding:.65rem .65rem;font:600 .9375rem/1.4 var(--ps-sans);
+ text-align:center;white-space:normal;overflow-wrap:anywhere;
+}
 
 body[data-view=course] #workspace .ps-passage-practice{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.75}
 body[data-view=course] #workspace .ps-exercise-sources{display:flex;flex-wrap:wrap;gap:.3rem .9rem;margin-top:.7rem;font-size:.88rem}
