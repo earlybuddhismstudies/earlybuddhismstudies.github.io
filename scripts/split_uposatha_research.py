@@ -2,15 +2,26 @@
 No AI calls; render_uposatha.py invokes this after updating reviewed records.
 """
 from pathlib import Path
-import re, html, sys
+import re, html, sys, json
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'study/uposatha'
 ENTRY = '<script data-ebs-concept-entry>if(!location.hash&&new URLSearchParams(location.search).get("view")!=="research"){location.replace(new URL("article.html"+location.search,location.href));}</script>'
 def ids(value):
     return re.findall(r'\bid="([^"]+)"', value)
 def build(archive):
-    # Keep shared navigation version synchronized with the archival page.
-    nav_version = re.search(r'/assets/site-navigation\.js\?v=([^"\s]+)', archive)[1]
+    # The canonical landing page is maintained by the shared template synchronizer.
+    # Derive the exact same version for all known presentation assets; retain
+    # independent dictionary/data versions and preserve all text and source links.
+    version_match = re.search(r'<meta name="ebs-template-version" content="([A-Za-z0-9._-]+)">', archive)
+    if not version_match:
+        raise ValueError("Missing authoritative Uposatha template version")
+    version = version_match[1]
+    template_assets = {"/" + path for path in json.loads(
+        (ROOT / 'scripts/template-rules.json').read_text())['templates'][0]['assets']}
+    def version_tags(value):
+        return re.sub(r'(<(?:link|script)\b[^>]*?\b(?:href|src)=")(/assets/[a-z0-9-]+\.(?:css|js))(?:\?[^"]*)?(")',
+                      lambda m: m[1]+m[2]+'?v='+version+m[3] if m[2] in template_assets else m[0],
+                      value)
     body = archive.split('<article>',1)[1].rsplit('</article>',1)[0]
     def at(id): return body.index('<section id="'+id+'">')
     research = body[:at('lexical-analysis')] + body[at('research-findings'):at('research-coverage')] + body[at('related-concepts'):]
@@ -56,8 +67,8 @@ def build(archive):
             content=content.replace('class="ebs-editorial-table-wrap"','class="ebs-editorial-table-wrap concept-magazine-table-scroll" tabindex="0" role="region" aria-label="Study table"').replace('class="ebs-editorial-table"','class="ebs-editorial-table concept-magazine-table"')
         classes='concept-article-page'+(' concept-magazine-page' if kind=='article' else '')
         artclass=' class="concept-magazine-article"' if kind=='article' else ''
-        styles_version='1.0.7-navigation-1' if kind=='article' else '1.0.1-0f0c52e42c2884cf'
-        return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} — Early Buddhism Studies</title><meta name="ebs-derived-concept-view" content="{kind}"><link rel="stylesheet" href="/assets/branches-v1.css?v=plain-line-1"><link rel="stylesheet" href="/assets/dictionary.css?v=editorial-2"><link rel="stylesheet" href="/assets/concept-article.css?v={styles_version}"><link rel="stylesheet" href="/assets/concept-magazine.css?v={styles_version}" data-concept-magazine-style><link rel="stylesheet" href="/assets/sequence-diagrams.css?v=2"></head><body data-branch="bodhi" class="{classes}"><header><div class="bar"><a href="/" class="brand">Early Buddhism Studies</a><nav class="headnav" aria-label="Site navigation"><a href="/concepts.html">Concept Studies</a><a href="/research.html">Research Findings</a></nav></div></header><div class="wrap"><aside class="sidebar"><p class="label">On this page</p>{nav(toc)}</aside><main id="top"><div class="article-heading concept-magazine-masthead"><p class="crumb"><a href="/">Home</a> / <a href="/concepts.html">Concept Studies</a> / <a href="article.html">Uposatha</a></p><p class="eyebrow">Concept Studies{' · Research' if kind!='article' else ''}</p><h1>{title}</h1><p class="subtitle">{subtitle}</p></div>{rail}<div class="article-flow study-view reader-article"><details class="mobile-toc"><summary>Contents</summary>{nav(toc)}</details><article{artclass}>{content}</article><footer class="article-end"><p>Early Buddhism Studies · Concept Studies · Source-based research in development, not independently specialist-reviewed. <a href="/project-guide.html#ai">About the research process</a>.</p><a href="article.html">Concept Study</a> · <a href="#top">Back to top</a> · <a href="/concepts.html">Concept Studies</a></footer></div></main></div><script src="/assets/site-breadcrumb.js?v=1.0.1-0f0c52e42c2884cf"></script><script defer src="/assets/site-navigation.js?v={nav_version}"></script><script type="module" src="/assets/concept-article-layout.js?v=1.0.1-0f0c52e42c2884cf"></script><script defer src="/assets/concept-dictionary-v2.js?v=20261205-2"></script><script type="module">
+        styles_version=version
+        result=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} — Early Buddhism Studies</title><meta name="ebs-derived-concept-view" content="{kind}"><meta name="ebs-template-version" content="{version}"><link rel="stylesheet" href="/assets/branches-v1.css?v=plain-line-1"><link rel="stylesheet" href="/assets/dictionary.css?v=editorial-2"><link rel="stylesheet" href="/assets/concept-article.css?v={styles_version}"><link rel="stylesheet" href="/assets/concept-magazine.css?v={styles_version}" data-concept-magazine-style><link rel="stylesheet" href="/assets/sequence-diagrams.css?v=2"></head><body data-branch="bodhi" class="{classes}"><header><div class="bar"><a href="/" class="brand">Early Buddhism Studies</a><nav class="headnav" aria-label="Site navigation"><a href="/concepts.html">Concept Studies</a><a href="/research.html">Research Findings</a></nav></div></header><div class="wrap"><aside class="sidebar"><p class="label">On this page</p>{nav(toc)}</aside><main id="top"><div class="article-heading concept-magazine-masthead"><p class="crumb"><a href="/">Home</a> / <a href="/concepts.html">Concept Studies</a> / <a href="article.html">Uposatha</a></p><p class="eyebrow">Concept Studies{' · Research' if kind!='article' else ''}</p><h1>{title}</h1><p class="subtitle">{subtitle}</p></div>{rail}<div class="article-flow study-view reader-article"><details class="mobile-toc"><summary>Contents</summary>{nav(toc)}</details><article{artclass}>{content}</article><footer class="article-end"><p>Early Buddhism Studies · Concept Studies · Source-based research in development, not independently specialist-reviewed. <a href="/project-guide.html#ai">About the research process</a>.</p><a href="article.html">Concept Study</a> · <a href="#top">Back to top</a> · <a href="/concepts.html">Concept Studies</a></footer></div></main></div><script src="/assets/site-breadcrumb.js?v=1.0.1-0f0c52e42c2884cf"></script><script defer src="/assets/site-navigation.js?v={styles_version}"></script><script type="module" src="/assets/concept-article-layout.js?v=1.0.1-0f0c52e42c2884cf"></script><script defer src="/assets/concept-dictionary-v2.js?v=20261205-2"></script><script type="module">
 const hash=location.hash;
 if(hash){{
  const align=async()=>{{
@@ -74,6 +85,9 @@ if(hash){{
  observer.observe(document.documentElement,{{attributes:true,attributeFilter:["data-ebs-layout-ready"]}});window.addEventListener("load",align,{{once:true}});}}
 }}
 </script></body></html>\n'''
+        head_end = result.index('</head>')
+        main_end = result.rindex('</main>')
+        return version_tags(result[:head_end])+result[head_end:main_end]+version_tags(result[main_end:])
     views={'article':shell('article','Uposatha','Observance, restraint and recollection in the early Buddhist texts',article_toc,article),
            'research':shell('research','Uposatha — Research','Detailed textual synthesis and research findings',rtoc,research),
            'sources':shell('sources','Uposatha — Source registers','Definitions, original formulations, occurrences and coverage',stoc,sources)}

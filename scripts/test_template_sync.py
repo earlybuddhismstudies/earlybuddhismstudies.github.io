@@ -7,6 +7,7 @@ import copy
 from html.parser import HTMLParser
 import json
 import os
+import re
 from pathlib import Path
 import shutil
 import subprocess
@@ -500,6 +501,27 @@ class TemplateSync(unittest.TestCase):
         self.assertTrue((report_dir / 'exceptions.json').is_file())
         for path in result['changed_paths']:
             self.assertRegex(path, r'^study/[a-z0-9-]+/index\.html$')
+
+
+
+class UposathaDerivedTemplate(unittest.TestCase):
+    def test_derived_views_inherit_archive_version_without_rewriting_content(self):
+        from split_uposatha_research import build
+        archive = (PROJECT / 'study/uposatha/index.html').read_text(encoding='utf-8')
+        original = build(archive)
+        changed = re.sub(r'(<meta name="ebs-template-version" content=")[^"]+(")',
+                         r'\g<1>fixture-version-2\g<2>', archive, count=1)
+        updated = build(changed)
+        for kind in original:
+            with self.subTest(view=kind):
+                body = lambda value: value[value.index('<article'):value.rindex('</article>')]
+                self.assertEqual(body(original[kind]), body(updated[kind]))
+                self.assertIn('content="fixture-version-2"', updated[kind])
+                self.assertIn('/assets/site-navigation.js?v=fixture-version-2', updated[kind])
+                self.assertIn('/assets/concept-magazine.css?v=fixture-version-2', updated[kind])
+                self.assertIn('/assets/concept-dictionary-v2.js?v=20261205-2', updated[kind])
+        with self.assertRaisesRegex(ValueError, 'Missing authoritative Uposatha template version'):
+            build(archive.replace('name="ebs-template-version"', 'name="other"'))
 
 
 if __name__ == '__main__':
