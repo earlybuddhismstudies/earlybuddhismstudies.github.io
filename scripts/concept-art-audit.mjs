@@ -53,11 +53,11 @@ export async function auditConceptArtwork(options = {}) {
     const figure = image.closest('figure');
     const floated = ['left', 'right'].includes(getComputedStyle(figure).float);
     const groupRect = group.getBoundingClientRect();
-    const expectedFloat = group.clientWidth >= 560 && !group.classList.contains('ebs-prose-flow--stacked');
+    const expectedFloat = innerWidth > 740 && group.clientWidth >= 560 && !group.classList.contains('ebs-prose-flow--stacked');
     const paragraphs = [...group.querySelectorAll(':scope > p')];
     const large = group.classList.contains('ebs-prose-flow--opening');
     result.opening.flow = { readingWidth: Math.round(groupRect.width), floated, expectedFloat, large };
-    if (large && group.clientWidth >= 640) {
+    if (large && innerWidth > 740 && group.clientWidth >= 640) {
       const expectedWidth = Math.min(group.clientWidth * .46, 29 * parseFloat(getComputedStyle(document.documentElement).fontSize));
       if (Math.abs(rect.width - expectedWidth) > 3) result.errors.push('Substantial opening art must use the larger responsive illustration measure');
       if (paragraphs[0] && Math.abs(figure.getBoundingClientRect().top - paragraphs[0].getBoundingClientRect().top) > 12)

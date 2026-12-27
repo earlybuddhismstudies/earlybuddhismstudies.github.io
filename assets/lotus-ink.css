@@ -57,3 +57,27 @@ body.discovery-home .dhamma-path img[data-lotus-paper="warm"] {width:100%;height
   body .ebs-prose-flow.ebs-prose-flow--opening > figure {width:100%;max-width:100%;}
   body .ebs-prose-flow.ebs-prose-flow--opening > figure > img {width:100%;max-width:100%;height:auto;}
 }
+
+/* Primary art across all editorial templates: on phones the image, its
+   figure and caption use the reading measure, never the outer viewport.
+   Do not match navigation icons, thumbnail grids, or brief inline vignettes. */
+@media (max-width:740px) {
+  body .history-hero > .history-illustration {
+    width:100%;max-width:100%;margin-inline:auto;
+  }
+  body .history-hero > .history-illustration > img {width:100%;max-width:100%;height:auto;}
+  body :is(.concept-magazine-article,#ana-main-article,.ana-opening) figure:has(img[data-concept-opening-art]) {
+    width:100% !important;max-width:100% !important;float:none !important;
+    margin-inline:0 !important;box-sizing:border-box;
+  }
+  body img[data-concept-opening-art] {
+    display:block;width:100% !important;max-width:100% !important;height:auto !important;
+    float:none !important;margin-inline:0;
+  }
+  body .ebs-prose-flow.ebs-prose-flow--opening > figure {float:none !important;margin-inline:0 !important;}
+  body .path-guide img.pg-illustration {width:100%;max-width:100%;height:auto;}
+  .early-path-hub #path-hub-guide {grid-template-columns:minmax(0,1fr);}
+  body.ps-shell.ps-focus :is(.ts-hero,.faq-hero,.world-hero) > img.wl-art[data-lotus-ink="native"],
+  body.ps-shell.ps-focus .history-hero > .history-illustration,
+  body.ps-shell.ps-focus .history-hero > .history-illustration > img {display:block !important;}
+}

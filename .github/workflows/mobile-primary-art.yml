@@ -1,0 +1,63 @@
+name: Mobile primary illustration audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'assets/lotus-ink.css'
+      - 'assets/white-lotus.js'
+      - 'assets/white-lotus.css'
+      - 'assets/site-navigation.js'
+      - 'assets/illustrated-passage.css'
+      - 'assets/concept-magazine*'
+      - 'assets/concept-article*'
+      - 'assets/anapanasati-*'
+      - 'assets/history.css'
+      - 'assets/early-buddhist-path.css'
+      - 'assets/going-forth.css'
+      - 'scripts/test_primary_art_mobile.mjs'
+      - 'scripts/concept-art-audit.mjs'
+      - 'concepts.html'
+      - 'study/*/index.html'
+      - 'study/*/article.html'
+      - 'history/*.html'
+      - 'going-forth/*.html'
+      - 'essays/*.html'
+      - 'texts/*.html'
+      - 'index.html'
+      - '.github/workflows/mobile-primary-art.yml'
+permissions:
+  contents: read
+concurrency:
+  group: mobile-primary-art-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Test full reading width at real emulated phone viewports
+        shell: bash
+        run: |
+          set -o pipefail
+          mkdir -p "$RUNNER_TEMP/mobile-primary-art"
+          python3 -m http.server 8765 > "$RUNNER_TEMP/mobile-primary-art/server.log" 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          curl --retry 5 --retry-connrefused --retry-delay 1 -fsS http://127.0.0.1:8765/ >/dev/null
+          chrome=$(command -v google-chrome || command -v chromium)
+          node scripts/test_primary_art_mobile.mjs http://127.0.0.1:8765 "$chrome" "$RUNNER_TEMP/mobile-primary-art" | tee "$RUNNER_TEMP/mobile-primary-art/audit.log"
+      - name: Save mobile evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mobile-primary-art
+          path: ${{ runner.temp }}/mobile-primary-art/
+          retention-days: 7
+          if-no-files-found: warn

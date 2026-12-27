@@ -12,7 +12,7 @@ const ebsPresentationVersion = fallback => ebsConceptPage ? ebsTemplateAssetVers
 if (!document.querySelector('link[data-lotus-ink]')) {
   const ink = document.createElement('link');
   ink.rel = 'stylesheet';
-  ink.href = '/assets/lotus-ink.css?v=' + ebsPresentationVersion('mobile-art-1');
+  ink.href = '/assets/lotus-ink.css?v=' + ebsPresentationVersion('mobile-art-2');
   ink.dataset.lotusInk = '';
   document.head.append(ink);
 }
