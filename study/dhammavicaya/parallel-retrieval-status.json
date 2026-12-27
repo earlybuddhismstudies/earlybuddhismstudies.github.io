@@ -11,7 +11,12 @@
     "https://epub.ub.uni-muenchen.de/25126/",
     "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/mpsu_w_u.htm",
     "https://hermesorder.no/docs/BMSC_2_2002.pdf#page=32",
-    "https://iriab.soka.ac.jp/content/pdf/blsf/BackIssues-BLSF%20%28I-III%29A______BLSF%20vol.%201.pdf"
+    "https://iriab.soka.ac.jp/content/pdf/blsf/BackIssues-BLSF%20%28I-III%29A______BLSF%20vol.%201.pdf",
+    "https://lab.sbb.berlin/dc/?lang=en",
+    "https://aibl.fr/societe-asiatique/publications/autres-publications/",
+    "https://katalog.slub-dresden.de/id/0-1150937017",
+    "https://dlbs.liberal.ntu.edu.tw/en/author/authorinfo.jsp?ID=20732&comefrom=bookdetail",
+    "https://dhammatalks.net/suttacentral/sc2016/sc/bibliography.html"
   ],
   "records": [
     {
@@ -31,14 +36,25 @@
       "pali_loci": [
         "an4.14"
       ],
-      "status": "primary-edition-not-retrieved",
+      "status": "primary-transcription-ocr-locus-reviewed",
       "ids": [
         "1445",
         "1447"
       ],
       "edition": "SHT V, 258–259 (Sander & Waldschmidt 1985); Hosoda 2003, Tohogaku 105:179–165 (bibliographic lead only)",
       "catalogue": "https://dhammatalks.net/suttacentral/sc2016/sc/sht-sutta47.html",
-      "additional": "https://asvin.dhii.jp/INBUDS/search.php?a=&m=trdd&usid=35140"
+      "additional": "https://asvin.dhii.jp/INBUDS/search.php?a=&m=trdd&usid=35140",
+      "decision": "DVC-S015",
+      "note": "The published transcription in SHT V identifies the joined half-leaf as Prahāṇasūtra (II) of the Saṃyuktāgama. Recto and verso preserve four-effort terminology, sense-faculty guarding, and a transition to cultivation effort; the latter is fragmentary. The editor proposes a supplement about wholesome qualities on R4–5. Neither the named investigation factor nor the full cultivation formula is securely preserved in this fragment; the lacuna and editorial supplement cannot decide the recensional reading.",
+      "review_method": "Direct edition transcription via official SBB ALTO OCR, used for section and local alignment only; scan-image requests returned HTTP 429; no exact diplomatic reading or lexical-absence claim.",
+      "sources": [
+        {
+          "edition": "SHT V pp. 258–259, joined 1445 + 1447",
+          "first_page": "https://content.staatsbibliothek-berlin.de/dc/187961670X-0270/canvas",
+          "last_page": "https://content.staatsbibliothek-berlin.de/dc/187961670X-0271/canvas",
+          "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN187961670X.ocr.zip"
+        }
+      ]
     },
     {
       "id": "gf10",
@@ -185,7 +201,7 @@
       "pali_loci": [
         "dn16"
       ],
-      "status": "primary-edition-not-retrieved",
+      "status": "official-editions-retrieved-entry-adjudication-open",
       "ids": [
         "370",
         "402",
@@ -227,7 +243,59 @@
       "additional": [
         "https://hermesorder.no/docs/BMSC_2_2002.pdf#page=32",
         "https://iriab.soka.ac.jp/content/pdf/blsf/BackIssues-BLSF%20%28I-III%29A______BLSF%20vol.%201.pdf"
-      ]
+      ],
+      "access_review": {
+        "date": "2026-12-27",
+        "source": "https://staatsbibliothek-berlin.de/api/media/file/verzeichnis-handschriftenkataloge-turfanfragmente.pdf",
+        "result": "Official SBB manifests and ALTO OCR archives for SHT I–IX successfully retrieved. Numerous relevant entries located. Individual fragments and supplements still require full local locus adjudication; no blanket absence claim.",
+        "manifest_and_ocr_volumes": [
+          {
+            "volume": 1,
+            "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN1879627078/manifest",
+            "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN1879627078.ocr.zip"
+          },
+          {
+            "volume": 2,
+            "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN187941239X/manifest",
+            "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN187941239X.ocr.zip"
+          },
+          {
+            "volume": 3,
+            "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN1879535238/manifest",
+            "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN1879535238.ocr.zip"
+          },
+          {
+            "volume": 4,
+            "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN1879614596/manifest",
+            "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN1879614596.ocr.zip"
+          },
+          {
+            "volume": 5,
+            "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN187961670X/manifest",
+            "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN187961670X.ocr.zip"
+          },
+          {
+            "volume": 6,
+            "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN1879631806/manifest",
+            "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN1879631806.ocr.zip"
+          },
+          {
+            "volume": 7,
+            "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN187953066X/manifest",
+            "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN187953066X.ocr.zip"
+          },
+          {
+            "volume": 8,
+            "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN1879660768/manifest",
+            "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN1879660768.ocr.zip"
+          },
+          {
+            "volume": 9,
+            "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN187963595X/manifest",
+            "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN187963595X.ocr.zip"
+          }
+        ]
+      }
     },
     {
       "id": "sf268",
@@ -270,11 +338,16 @@
       "pali_loci": [
         "dn16"
       ],
-      "status": "not-retrieved-at-pinned-html-path",
+      "status": "edition-access-attempt-documented-not-retrieved",
       "attempted_url": "https://github.com/suttacentral/sc-data/blob/c36ef7d039acb7ec7b17ad0c0293b5a7755817c5/html_text/san/sutta/sf/sf272.html",
       "note": "No negative lexical or doctrinal conclusion; seek printed edition and manuscript if available.",
       "edition": "Waldschmidt 1968a, pp. 3–16",
-      "catalogue": "https://dhammatalks.net/suttacentral/sc2016/sc/sf.html"
+      "catalogue": "https://dhammatalks.net/suttacentral/sc2016/sc/sf.html",
+      "access_review": {
+        "date": "2026-12-27",
+        "source": "https://dhammatalks.net/suttacentral/sc2016/sc/bibliography.html",
+        "result": "Bibliographic cross-check identifies Waldschmidt 1968, pp. 3–26 including target pp. 3–16. Searches found catalogue and print references, but no accessible primary transcription; no negative conclusion."
+      }
     },
     {
       "id": "sf285",
@@ -358,12 +431,17 @@
       "pali_loci": [
         "dn16"
       ],
-      "status": "not-retrieved-at-pinned-html-path",
+      "status": "edition-access-attempt-documented-not-retrieved",
       "attempted_url": "https://github.com/suttacentral/sc-data/blob/c36ef7d039acb7ec7b17ad0c0293b5a7755817c5/html_text/san/sutta/sf/sf54.html",
       "note": "No negative lexical or doctrinal conclusion; seek printed edition and manuscript if available.",
       "edition": "Hartmann 1991/1992, pp. 166–194",
       "catalogue": "https://dhammatalks.net/suttacentral/sc2016/sc/sf.html",
-      "availability_lead": "https://epub.ub.uni-muenchen.de/25126/"
+      "availability_lead": "https://epub.ub.uni-muenchen.de/25126/",
+      "access_review": {
+        "date": "2026-12-27",
+        "source": "https://epub.ub.uni-muenchen.de/25126/",
+        "result": "LMU repository identifies the dissertation as unpublished and states no full text is available through the record. Relevant pp. 166–194 not obtained."
+      }
     },
     {
       "id": "uv-kg17",
@@ -554,15 +632,43 @@
         "dn22",
         "mn10"
       ],
-      "status": "primary-edition-not-retrieved",
+      "status": "primary-transcription-ocr-locus-reviewed",
       "ids": [
         "614",
         "862",
         "1180 A1",
         "3039"
       ],
-      "note": "Anālayo MN 10 n.254 identifies mindfulness refrain fragments; no identified investigation formula.",
-      "catalogue": "https://www.dhammatalks.net/suttacentral/sc2016/sc/sht.html"
+      "note": "All four catalogue transcriptions inspected for the preserved locus. No. 614 presents the mind and dharma establishments and transition to right efforts; no. 862 has dependent origination and the four mindfulness establishments; 1180 preserves the dharma-establishment refrain; 3039 retains feeling/dharma contemplation and a possible transition to the four efforts. No identifiable individual investigation-factor formula in these surviving portions. They support mindfulness or group-context comparison, not lexical attestation; do not extend the negative result to other parts of the discourses.",
+      "catalogue": "https://www.dhammatalks.net/suttacentral/sc2016/sc/sht.html",
+      "decision": "DVC-S016",
+      "review_method": "Direct edition transcription via official SBB ALTO OCR, used for section and local alignment only; scan-image requests returned HTTP 429; no exact diplomatic reading or lexical-absence claim.",
+      "sources": [
+        {
+          "edition": "SHT I pp. 272–273, no. 614",
+          "first_page": "https://content.staatsbibliothek-berlin.de/dc/1879627078-0358/canvas",
+          "last_page": "https://content.staatsbibliothek-berlin.de/dc/1879627078-0359/canvas",
+          "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN1879627078.ocr.zip"
+        },
+        {
+          "edition": "SHT III p. 111, no. 862",
+          "first_page": "https://content.staatsbibliothek-berlin.de/dc/1879535238-0125/canvas",
+          "last_page": "https://content.staatsbibliothek-berlin.de/dc/1879535238-0125/canvas",
+          "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN1879535238.ocr.zip"
+        },
+        {
+          "edition": "SHT V p. 174, no. 1180",
+          "first_page": "https://content.staatsbibliothek-berlin.de/dc/187961670X-0186/canvas",
+          "last_page": "https://content.staatsbibliothek-berlin.de/dc/187961670X-0186/canvas",
+          "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN187961670X.ocr.zip"
+        },
+        {
+          "edition": "SHT IX p. 333, no. 3039",
+          "first_page": "https://content.staatsbibliothek-berlin.de/dc/187963595X-0349/canvas",
+          "last_page": "https://content.staatsbibliothek-berlin.de/dc/187963595X-0349/canvas",
+          "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN187963595X.ocr.zip"
+        }
+      ]
     },
     {
       "id": "sf61",
@@ -581,12 +687,17 @@
       "pali_loci": [
         "dn28"
       ],
-      "status": "not-retrieved-at-pinned-html-path",
+      "status": "edition-access-attempt-documented-not-retrieved",
       "attempted_url": "https://github.com/suttacentral/sc-data/blob/c36ef7d039acb7ec7b17ad0c0293b5a7755817c5/html_text/san/sutta/sf/sf61.html",
       "note": "No negative lexical or doctrinal conclusion; seek printed edition and manuscript if available.",
       "edition": "Hartmann 1991/1992, pp. 242–246",
       "catalogue": "https://dhammatalks.net/suttacentral/sc2016/sc/sf.html",
-      "availability_lead": "https://epub.ub.uni-muenchen.de/25126/"
+      "availability_lead": "https://epub.ub.uni-muenchen.de/25126/",
+      "access_review": {
+        "date": "2026-12-27",
+        "source": "https://epub.ub.uni-muenchen.de/25126/",
+        "result": "Same unpublished dissertation; pp. 242–246 not available through the repository."
+      }
     },
     {
       "id": "sht-sutta83",
@@ -605,11 +716,28 @@
       "pali_loci": [
         "dn28"
       ],
-      "status": "primary-edition-not-retrieved",
+      "status": "primary-transcription-ocr-locus-reviewed",
       "ids": [
         "2753"
       ],
-      "catalogue": "https://www.dhammatalks.net/suttacentral/sc2016/sc/sht.html"
+      "catalogue": "https://www.dhammatalks.net/suttacentral/sc2016/sc/sht.html",
+      "decision": "DVC-S020",
+      "note": "The catalogue identifies only fragment c (earlier SHT IV 165 fragment 43) as Prasādanīyasūtra. SHT VIII supplement identifies the side order and supplies the Pāpā, divided community and dharmavinaya expressions. This is not the investigation-factor locus. The other pieces remain unidentified in the edition; the short damaged syllables cannot be treated as evidence for or against the named factor. The identified fragment is resolved; unassigned pieces remain unclassified.",
+      "review_method": "Direct edition transcription via official SBB ALTO OCR, used for section and local alignment only; scan-image requests returned HTTP 429; no exact diplomatic reading or lexical-absence claim.",
+      "sources": [
+        {
+          "edition": "SHT IX pp. 267–269, no. 2753",
+          "first_page": "https://content.staatsbibliothek-berlin.de/dc/187963595X-0283/canvas",
+          "last_page": "https://content.staatsbibliothek-berlin.de/dc/187963595X-0285/canvas",
+          "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN187963595X.ocr.zip"
+        },
+        {
+          "edition": "SHT VIII p. 169, supplement to IV 165 fragment 43",
+          "first_page": "https://content.staatsbibliothek-berlin.de/dc/1879660768-0183/canvas",
+          "last_page": "https://content.staatsbibliothek-berlin.de/dc/1879660768-0183/canvas",
+          "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN1879660768.ocr.zip"
+        }
+      ]
     },
     {
       "id": "sht-sutta10",
@@ -639,7 +767,7 @@
         "dn33",
         "dn34"
       ],
-      "status": "primary-edition-not-retrieved",
+      "status": "official-editions-retrieved-entry-adjudication-open",
       "ids": [
         "599",
         "778",
@@ -657,7 +785,59 @@
         "2362",
         "2787"
       ],
-      "catalogue": "https://www.dhammatalks.net/suttacentral/sc2016/sc/sht.html"
+      "catalogue": "https://www.dhammatalks.net/suttacentral/sc2016/sc/sht.html",
+      "access_review": {
+        "date": "2026-12-27",
+        "source": "https://staatsbibliothek-berlin.de/api/media/file/verzeichnis-handschriftenkataloge-turfanfragmente.pdf",
+        "result": "Official SBB manifests and ALTO OCR archives for SHT I–IX successfully retrieved. Numerous relevant entries located. Individual fragments and supplements still require full local locus adjudication; no blanket absence claim.",
+        "manifest_and_ocr_volumes": [
+          {
+            "volume": 1,
+            "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN1879627078/manifest",
+            "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN1879627078.ocr.zip"
+          },
+          {
+            "volume": 2,
+            "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN187941239X/manifest",
+            "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN187941239X.ocr.zip"
+          },
+          {
+            "volume": 3,
+            "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN1879535238/manifest",
+            "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN1879535238.ocr.zip"
+          },
+          {
+            "volume": 4,
+            "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN1879614596/manifest",
+            "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN1879614596.ocr.zip"
+          },
+          {
+            "volume": 5,
+            "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN187961670X/manifest",
+            "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN187961670X.ocr.zip"
+          },
+          {
+            "volume": 6,
+            "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN1879631806/manifest",
+            "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN1879631806.ocr.zip"
+          },
+          {
+            "volume": 7,
+            "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN187953066X/manifest",
+            "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN187953066X.ocr.zip"
+          },
+          {
+            "volume": 8,
+            "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN1879660768/manifest",
+            "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN1879660768.ocr.zip"
+          },
+          {
+            "volume": 9,
+            "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN187963595X/manifest",
+            "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN187963595X.ocr.zip"
+          }
+        ]
+      }
     },
     {
       "id": "sf149",
@@ -702,11 +882,16 @@
       "pali_loci": [
         "dn33"
       ],
-      "status": "not-retrieved-at-pinned-html-path",
+      "status": "edition-access-attempt-documented-not-retrieved",
       "attempted_url": "https://github.com/suttacentral/sc-data/blob/c36ef7d039acb7ec7b17ad0c0293b5a7755817c5/html_text/san/sutta/sf/sf176.html",
       "note": "No negative lexical or doctrinal conclusion; seek printed edition and manuscript if available.",
       "edition": "Tripāṭhī 1985, Saṅgīti-Sūtra, Nipāta II, und Ekottarāgama-Parallelen, pp. 191–199 (twofold section; primary text not retrieved)",
-      "catalogue": "https://dhammatalks.net/suttacentral/sc2016/sc/sf.html"
+      "catalogue": "https://dhammatalks.net/suttacentral/sc2016/sc/sf.html",
+      "access_review": {
+        "date": "2026-12-27",
+        "source": "https://dlbs.liberal.ntu.edu.tw/en/author/authorinfo.jsp?ID=20732&comefrom=bookdetail",
+        "result": "NTU bibliography identifies Nipāta II; German article detail 331658 and English parallel detail 270416 did not open. Twofold section is not the fourfold or sevenfold locus. Primary text not obtained; title-based scope only."
+      }
     },
     {
       "id": "sf253",
@@ -781,12 +966,17 @@
       "pali_loci": [
         "dn33"
       ],
-      "status": "not-retrieved-at-pinned-html-path",
+      "status": "edition-access-attempt-documented-not-retrieved",
       "attempted_url": "https://github.com/suttacentral/sc-data/blob/c36ef7d039acb7ec7b17ad0c0293b5a7755817c5/html_text/san/sutta/sf/sf62.html",
       "note": "No negative lexical or doctrinal conclusion; seek printed edition and manuscript if available.",
       "edition": "Hartmann 1991/1992, pp. 246–258",
       "catalogue": "https://dhammatalks.net/suttacentral/sc2016/sc/sf.html",
-      "availability_lead": "https://epub.ub.uni-muenchen.de/25126/"
+      "availability_lead": "https://epub.ub.uni-muenchen.de/25126/",
+      "access_review": {
+        "date": "2026-12-27",
+        "source": "https://epub.ub.uni-muenchen.de/25126/",
+        "result": "Same unpublished dissertation; pp. 246–258 not available through the repository."
+      }
     },
     {
       "id": "sf70",
@@ -840,7 +1030,7 @@
         "dn33",
         "dn34"
       ],
-      "status": "primary-edition-not-retrieved",
+      "status": "official-editions-retrieved-entry-adjudication-open",
       "ids": [
         "863",
         "915",
@@ -854,7 +1044,59 @@
         "2785"
       ],
       "edition": "also SHT IX p.381ff",
-      "catalogue": "https://www.dhammatalks.net/suttacentral/sc2016/sc/sht.html"
+      "catalogue": "https://www.dhammatalks.net/suttacentral/sc2016/sc/sht.html",
+      "access_review": {
+        "date": "2026-12-27",
+        "source": "https://staatsbibliothek-berlin.de/api/media/file/verzeichnis-handschriftenkataloge-turfanfragmente.pdf",
+        "result": "Official SBB manifests and ALTO OCR archives for SHT I–IX successfully retrieved. Numerous relevant entries located. Individual fragments and supplements still require full local locus adjudication; no blanket absence claim.",
+        "manifest_and_ocr_volumes": [
+          {
+            "volume": 1,
+            "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN1879627078/manifest",
+            "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN1879627078.ocr.zip"
+          },
+          {
+            "volume": 2,
+            "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN187941239X/manifest",
+            "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN187941239X.ocr.zip"
+          },
+          {
+            "volume": 3,
+            "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN1879535238/manifest",
+            "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN1879535238.ocr.zip"
+          },
+          {
+            "volume": 4,
+            "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN1879614596/manifest",
+            "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN1879614596.ocr.zip"
+          },
+          {
+            "volume": 5,
+            "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN187961670X/manifest",
+            "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN187961670X.ocr.zip"
+          },
+          {
+            "volume": 6,
+            "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN1879631806/manifest",
+            "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN1879631806.ocr.zip"
+          },
+          {
+            "volume": 7,
+            "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN187953066X/manifest",
+            "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN187953066X.ocr.zip"
+          },
+          {
+            "volume": 8,
+            "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN1879660768/manifest",
+            "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN1879660768.ocr.zip"
+          },
+          {
+            "volume": 9,
+            "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN187963595X/manifest",
+            "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN187963595X.ocr.zip"
+          }
+        ]
+      }
     },
     {
       "id": "sf107",
@@ -894,7 +1136,7 @@
       "pali_loci": [
         "dn34"
       ],
-      "status": "not-retrieved-at-pinned-html-path",
+      "status": "edition-access-attempt-documented-not-retrieved",
       "attempted_url": "https://github.com/suttacentral/sc-data/blob/c36ef7d039acb7ec7b17ad0c0293b5a7755817c5/html_text/san/sutta/sf/sf129.html",
       "note": "No negative lexical or doctrinal conclusion; seek printed edition and manuscript if available.",
       "edition": "Pauly 1957, p. 281",
@@ -903,6 +1145,12 @@
         "source": "https://epub.ub.uni-muenchen.de/21375/1/21375.pdf",
         "locus": "Hartmann and Wille, p. 165, section E, DS 3–4; bibliography (Pauly 1957, JA 245, pp.281–307)",
         "finding": "Pauly 1957 article contains Pelliot Sanskrit DS 3 (pp.287–289, Daśottara eighth group 1–5(3)) and DS 4 (pp.289–290, eighth group 6(7)–7(2)); the catalogue's SF 129 p.281 reference is the article start. Exact SF 129 scope and primary text still unverified."
+      },
+      "access_review": {
+        "date": "2026-12-27",
+        "source": "https://aibl.fr/societe-asiatique/publications/autres-publications/",
+        "result": "Publisher lists a printed offprint; the publisher's digitisation resource lists Gallica coverage 1822–1938, before the 1957 publication. No p. 281 scan or transcription obtained.",
+        "additional_source": "https://aibl.fr/societe-asiatique/bibliotheque-archives/ressources-documentaires/"
       }
     },
     {
@@ -922,7 +1170,7 @@
       "pali_loci": [
         "dn34"
       ],
-      "status": "not-retrieved-at-pinned-html-path",
+      "status": "edition-access-attempt-documented-not-retrieved",
       "attempted_url": "https://github.com/suttacentral/sc-data/blob/c36ef7d039acb7ec7b17ad0c0293b5a7755817c5/html_text/san/sutta/sf/sf131.html",
       "note": "No negative lexical or doctrinal conclusion; seek printed edition and manuscript if available.",
       "edition": "Pauly 1959, p. 248",
@@ -931,6 +1179,12 @@
         "source": "https://epub.ub.uni-muenchen.de/21375/1/21375.pdf",
         "locus": "Hartmann and Wille, Die nordturkistanischen Sanskrit-Handschriften der Sammlung Pelliot, p. 165, section E, DS 1 and n. 13",
         "finding": "Identifies the fragment published by Pauly 1959, pp. 248–249 as Pelliot Sanskrit DS 1; reported remnants from the first and beginning of the second number groups, with organization differing from Mittal's edition. Bibliographic locator, not direct review of the manuscript or original transcription."
+      },
+      "access_review": {
+        "date": "2026-12-27",
+        "source": "https://aibl.fr/societe-asiatique/publications/autres-publications/",
+        "result": "Publisher lists a printed offprint; Gallica coverage 1822–1938 does not include 1959. No p. 248 scan or transcription obtained.",
+        "additional_source": "https://aibl.fr/societe-asiatique/bibliotheque-archives/ressources-documentaires/"
       }
     },
     {
@@ -950,11 +1204,17 @@
       "pali_loci": [
         "dn34"
       ],
-      "status": "not-retrieved-at-pinned-html-path",
+      "status": "edition-access-attempt-documented-not-retrieved",
       "attempted_url": "https://github.com/suttacentral/sc-data/blob/c36ef7d039acb7ec7b17ad0c0293b5a7755817c5/html_text/san/sutta/sf/sf145.html",
       "note": "No negative lexical or doctrinal conclusion; seek printed edition and manuscript if available.",
       "edition": "Schlingloff 1962, Daśottarasūtra IX–X",
-      "catalogue": "https://dhammatalks.net/suttacentral/sc2016/sc/sf.html"
+      "catalogue": "https://dhammatalks.net/suttacentral/sc2016/sc/sf.html",
+      "access_review": {
+        "date": "2026-12-27",
+        "source": "https://katalog.slub-dresden.de/id/0-1150937017",
+        "result": "Catalogue and author's publication list confirm printed Daśottarasūtra IX–X, not the sevenfold group. The primary transcription was not obtained; title-based locus distinction only.",
+        "additional_source": "https://uni-leipzig.academia.edu/DieterSchlingloff/Books"
+      }
     },
     {
       "id": "sf175",
@@ -973,11 +1233,16 @@
       "pali_loci": [
         "dn34"
       ],
-      "status": "not-retrieved-at-pinned-html-path",
+      "status": "edition-access-attempt-documented-not-retrieved",
       "attempted_url": "https://github.com/suttacentral/sc-data/blob/c36ef7d039acb7ec7b17ad0c0293b5a7755817c5/html_text/san/sutta/sf/sf175.html",
       "note": "No negative lexical or doctrinal conclusion; seek printed edition and manuscript if available.",
       "edition": "Tripāṭhī 1980, Die Einleitung des Daśottarasūtra, Indianisme et Bouddhisme 23, pp. 353–358 (introductory section; primary text not retrieved)",
-      "catalogue": "https://dhammatalks.net/suttacentral/sc2016/sc/sf.html"
+      "catalogue": "https://dhammatalks.net/suttacentral/sc2016/sc/sf.html",
+      "access_review": {
+        "date": "2026-12-27",
+        "source": "https://dlbs.liberal.ntu.edu.tw/en/author/authorinfo.jsp?ID=20732&comefrom=bookdetail",
+        "result": "NTU bibliography identifies the introductory section, not the substantive numbered sevenfold list. Article detail 331714 did not open; primary text not obtained. Title-based scope only."
+      }
     },
     {
       "id": "sf290",
@@ -1029,12 +1294,17 @@
       "pali_loci": [
         "dn34"
       ],
-      "status": "not-retrieved-at-pinned-html-path",
+      "status": "edition-access-attempt-documented-not-retrieved",
       "attempted_url": "https://github.com/suttacentral/sc-data/blob/c36ef7d039acb7ec7b17ad0c0293b5a7755817c5/html_text/san/sutta/sf/sf50.html",
       "note": "No negative lexical or doctrinal conclusion; seek printed edition and manuscript if available.",
       "edition": "Hartmann 1991/1992, pp. 124–141",
       "catalogue": "https://dhammatalks.net/suttacentral/sc2016/sc/sf.html",
-      "availability_lead": "https://epub.ub.uni-muenchen.de/25126/"
+      "availability_lead": "https://epub.ub.uni-muenchen.de/25126/",
+      "access_review": {
+        "date": "2026-12-27",
+        "source": "https://epub.ub.uni-muenchen.de/25126/",
+        "result": "Same unpublished dissertation; pp. 124–141 not available through the repository."
+      }
     },
     {
       "id": "sht-sutta51",
@@ -1053,13 +1323,29 @@
       "pali_loci": [
         "mn117"
       ],
-      "status": "primary-edition-not-retrieved",
+      "status": "primary-transcription-ocr-locus-reviewed",
       "ids": [
         "1125",
         "1919 (additional in Anālayo 2011 p.657 n.94)"
       ],
-      "note": "Other sections reported in comparative study; not original-text verification.",
-      "catalogue": "https://www.dhammatalks.net/suttacentral/sc2016/sc/sht.html"
+      "note": "No. 1125 V1–5 concerns concentration/non-distraction and liberation, followed by wholesome/unwholesome factors and the eight-to-ten-factor comparison on R1–5; its editor aligns MĀ 189, T 736b, and MN 117. No. 1919 A1–2 retains ten factors and right view/right intention, while B concerns Bhūmika and Abhaya; the catalogue leaves identity uncertain but Anālayo 2011 p. 657 n. 94 proposes the MN 117 comparison. Neither preserved portion supplies the individually named investigation term of MN 117:8.2. The previously bibliographic lead is now a bounded edition-locus review.",
+      "catalogue": "https://www.dhammatalks.net/suttacentral/sc2016/sc/sht.html",
+      "decision": "DVC-S017",
+      "review_method": "Direct edition transcription via official SBB ALTO OCR, used for section and local alignment only; scan-image requests returned HTTP 429; no exact diplomatic reading or lexical-absence claim.",
+      "sources": [
+        {
+          "edition": "SHT V pp. 119–120, no. 1125",
+          "first_page": "https://content.staatsbibliothek-berlin.de/dc/187961670X-0131/canvas",
+          "last_page": "https://content.staatsbibliothek-berlin.de/dc/187961670X-0132/canvas",
+          "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN187961670X.ocr.zip"
+        },
+        {
+          "edition": "SHT VIII pp. 100–101, no. 1919",
+          "first_page": "https://content.staatsbibliothek-berlin.de/dc/1879660768-0114/canvas",
+          "last_page": "https://content.staatsbibliothek-berlin.de/dc/1879660768-0115/canvas",
+          "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN1879660768.ocr.zip"
+        }
+      ]
     },
     {
       "id": "up6.080",
@@ -1105,12 +1391,22 @@
         "mn118",
         "mn118#16.1-#22.1"
       ],
-      "status": "primary-edition-not-retrieved",
+      "status": "primary-transcription-ocr-locus-reviewed",
       "ids": [
         "3091"
       ],
-      "note": "Anālayo reports a fragmentary impermanence term in breathing section, not investigation.",
-      "catalogue": "https://www.dhammatalks.net/suttacentral/sc2016/sc/sht.html"
+      "note": "The breathing-mindfulness fragment joins SHT I 786 on the same leaf (Wille's n. 1), with hindrance removal on V and breathing, calming, gladdening/releasing the mind and the impermanence/cessation sequence on R. The editor compares MN I 425 and SN V 311–329. The preserved lines concern breathing exercises, not MN 118's awakening-factor exposition; the bracketed wording is not fully intact. SHT I 786 is not an independent extra leaf.",
+      "catalogue": "https://www.dhammatalks.net/suttacentral/sc2016/sc/sht.html",
+      "decision": "DVC-S018",
+      "review_method": "Direct edition transcription via official SBB ALTO OCR, used for section and local alignment only; scan-image requests returned HTTP 429; no exact diplomatic reading or lexical-absence claim.",
+      "sources": [
+        {
+          "edition": "SHT IX pp. 347–348, no. 3091",
+          "first_page": "https://content.staatsbibliothek-berlin.de/dc/187963595X-0363/canvas",
+          "last_page": "https://content.staatsbibliothek-berlin.de/dc/187963595X-0364/canvas",
+          "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN187963595X.ocr.zip"
+        }
+      ]
     },
     {
       "id": "sht-sutta68",
@@ -1129,11 +1425,22 @@
       "pali_loci": [
         "mn146"
       ],
-      "status": "primary-edition-not-retrieved",
+      "status": "primary-transcription-ocr-locus-reviewed",
       "ids": [
         "1226.5R–11"
       ],
-      "catalogue": "https://www.dhammatalks.net/suttacentral/sc2016/sc/sht.html"
+      "catalogue": "https://www.dhammatalks.net/suttacentral/sc2016/sc/sht.html",
+      "decision": "DVC-S019",
+      "note": "The published fragment group is identified with SĀ 276 / Nandakovāda. The transcribed portions cover the nuns' visit, Nandaka's instruction, six senses/feelings, lamp/tree/cow similes, liberation, and the next instruction. The relevant transition (9R–10V, p. 25) is fragmentary: external sense bases/fetters and training, then liberation; no unambiguous readable investigation-factor term. This is a separate fragment group from SHT XI 4560. Neither an exact seven-factor reconstruction nor absence in the lost text follows.",
+      "review_method": "Direct edition transcription via official SBB ALTO OCR, used for section and local alignment only; scan-image requests returned HTTP 429; no exact diplomatic reading or lexical-absence claim.",
+      "sources": [
+        {
+          "edition": "SHT VI p. 19 and pp. 22–26, no. 1226, fragments 5R–11",
+          "first_page": "https://content.staatsbibliothek-berlin.de/dc/1879631806-0037/canvas",
+          "last_page": "https://content.staatsbibliothek-berlin.de/dc/1879631806-0044/canvas",
+          "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN1879631806.ocr.zip"
+        }
+      ]
     },
     {
       "id": "sht-sutta85",
@@ -1184,13 +1491,14 @@
     }
   ],
   "current_status_counts": {
-    "primary-edition-not-retrieved": 9,
+    "primary-transcription-ocr-locus-reviewed": 6,
     "direct-partial-name": 1,
     "direct-text-reviewed": 1,
     "surviving-portions-reviewed-no-aligned-locus": 1,
     "selected-primary-loci-reviewed": 1,
+    "official-editions-retrieved-entry-adjudication-open": 3,
     "primary-edition-reviewed-different-locus": 2,
-    "not-retrieved-at-pinned-html-path": 10,
+    "edition-access-attempt-documented-not-retrieved": 10,
     "fragment-text-reviewed-different-locus": 4,
     "fragment-text-reviewed-bounded-negative": 2,
     "catalogue-section-different-locus": 7,
