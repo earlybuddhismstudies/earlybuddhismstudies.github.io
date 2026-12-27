@@ -1,6 +1,6 @@
 import {containsRef} from '../../assets/nikaya-forms.js';
 import {componentLinks} from './component-links.js?v=an557-6';
-import {notes,annotateSegment,combineSegments} from './reading-notes.js?v=resume-1';
+import {notes,annotateSegment,combineSegments} from './reading-notes.js?v=course-reviews-3';
 import {normalize,wordId,formId,grammarId} from '../../assets/pali-learning.js?v=course-foundations-2';
 import {batches,data,words} from '../../assets/pali-db.js';
 const alphabet=[

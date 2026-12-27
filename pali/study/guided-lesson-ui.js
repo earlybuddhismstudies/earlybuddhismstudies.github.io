@@ -1,20 +1,23 @@
 import {createAnswerExercise} from './course-exercise.js?v=spaced-repetition-3';
-import {lessonQuestion,selectLessonAnswer,revealLessonHelp,submitLessonAnswer,continueLessonSession,lessonSessionSummary} from './lesson-session.js?v=course-foundations-2';
+import {lessonQuestion,selectLessonAnswer,revealLessonHelp,submitLessonAnswer,continueLessonSession,lessonSessionSummary} from './lesson-session.js?v=course-reviews-3';
 import {courseStages,stageForLesson} from './course-outline.js?v=verse-1';
 import {createStepDepth} from './lesson-material.js?v=coursebook-1';
 
 import {foundationChapters} from './lesson-chapter-foundations.js?v=1';
 import {foundationWorkshops} from './lesson-foundation-workshops.js?v=course-foundations-2';
+import {relationsWorkshops} from './lesson-foundation-relations.js?v=course-reviews-3';
 import {advancedChapters} from './lesson-chapter-advanced.js?v=1';
-import {exercisesFor,exerciseSourceUrl} from './lesson-exercise-bank.js?v=course-foundations-2';
-import {extendedProgress,nextExtended,chooseExtendedExercise,selectExtended,assistExtended,submitExtended,advanceExtended,reviseExtended,pauseExtended} from './lesson-extended.js?v=course-foundations-2';
-import {createExtendedExercise} from './lesson-extended-ui.js?v=course-foundations-2';
+import {exercisesFor,exerciseSourceUrl} from './lesson-exercise-bank.js?v=course-reviews-3';
+import {extendedProgress,nextExtended,chooseExtendedExercise,selectExtended,assistExtended,submitExtended,advanceExtended,reviseExtended,pauseExtended} from './lesson-extended.js?v=course-reviews-3';
+import {createExtendedExercise} from './lesson-extended-ui.js?v=course-reviews-3';
 import {intermediateChapters} from './intermediate-course-data.js?v=2';
 import {advancedTranslation} from './advanced-source-texts.js?v=verse-1';
 import {fullReadingChapters} from './advanced-course-data.js?v=verse-1';
 import {workshopChapters} from './intermediate-workshops.js?v=1';
 import {chapterText} from './lesson-chapter-text.js?v=1';
-import {chapterPracticeProgress,nextChapterReview,selectChapterReview,assistChapterReview,submitChapterReview} from './lesson-mastery.js?v=1';
+import {chapterPracticeProgress,nextChapterReview,selectChapterReview,assistChapterReview,submitChapterReview} from './lesson-mastery.js?v=course-reviews-3';
+import {openChapterReview} from './chapter-review.js?v=course-reviews-3';
+import {nextReviewSpacing,reviewWaitText} from './review-spacing.js?v=course-reviews-3';
 
 const el=(tag,text='',className='')=>{
  const node=document.createElement(tag);node.textContent=text;node.className=className;return node;
@@ -114,7 +117,7 @@ function chapterSupplement(lesson,data=foundationChapters[lesson.id]||advancedCh
  const takeaway=el('aside','','ps-foundation-takeaway');takeaway.append(el('h4','Reading method'),el('p',data.takeaway));section.append(takeaway);return section;
 }
 function foundationWorkshop(lesson){
- const data=foundationWorkshops[lesson.id];if(!data)return null;
+ const data=foundationWorkshops[lesson.id]||relationsWorkshops[lesson.id];if(!data)return null;
  const section=el('section','','ps-chapter-section ps-foundation-study');
  const citation=ref=>link(ref.replace(/^mn/,'MN ').replace(/^an/,'AN ').replace(':',' · '),exerciseSourceUrl(ref));
  section.append(el('h3',data.title));
@@ -210,9 +213,11 @@ function variedStatus(lesson,session){
  return p.correct+'/'+p.assessed+' additional exercises passed'+(p.comparisons?' · '+p.reviewed+'/'+p.comparisons+' free responses reviewed':'');
 }
 function hasActive(session){return !!(session?.review?.active||session?.extended?.active)}
-function afterCore(lesson,session){
- if(session.phase!=='complete'||session.review?.active||chapterPracticeProgress(lesson,session).remaining.length||!extendedProgress(lesson,session).remaining.length)return session;
- return nextExtended(lesson,session);
+function afterCore(lesson,session,now=Date.now()){
+ if(session.phase!=='complete'||hasActive(session))return session;
+ if(chapterPracticeProgress(lesson,session,now).available.length)return nextChapterReview(lesson,session,now);
+ if(extendedProgress(lesson,session,now).available.length)return nextExtended(lesson,session,now);
+ return session;
 }
 function otherPractice(){
  const section=el('section','','ps-lesson-other');
@@ -220,7 +225,7 @@ function otherPractice(){
  return section;
 }
 
-export function createCourseOverview({progress,lesson,onChoose,onContinue,onSkip,onRestore,reviewPanel,adaptivePanel,courseHelp,track,tracks=[],onTrack}){
+export function createCourseOverview({progress,lesson,onChoose,onContinue,onSkip,onRestore,reviewPanel,adaptivePanel,chapterPanel,courseHelp,track,tracks=[],onTrack}){
  const section=el('section','','ps-course ps-lesson-home ps-lesson-course ps-course-home');
  const welcome=el('div','','ps-course-welcome');
  const illustration=el('img','','ps-course-welcome-art');
@@ -291,6 +296,7 @@ export function createCourseOverview({progress,lesson,onChoose,onContinue,onSkip
  const tools=el('section','','ps-course-tools');
  const review=el('details','','ps-course-extras ps-course-review');
  review.append(el('summary','Review'),el('p','Optional practice for material you have started.','ps-lesson-meta'));
+ if(chapterPanel)review.append(chapterPanel);
  if(adaptivePanel)review.append(adaptivePanel);
  if(reviewPanel)review.append(reviewPanel);
  review.append(otherPractice());
@@ -329,7 +335,7 @@ export function createLessonOverview({lesson,session,history=[],onStart,onResume
  section.append(otherPractice());return section;
 }
 
-export function createGuidedLesson({lesson,session,history=[],courseProgress=[],nextLesson,onSession,onRender,onPause,onRestart,onNext,onSkip,wordBank}){
+export function createGuidedLesson({lesson,session,history=[],courseProgress=[],nextLesson,onSession,onRender,onPause,onRestart,onNext,onSkip,wordBank,now=()=>Date.now()}){
  const section=el('section','','ps-course ps-lesson');
  const position=courseProgress.findIndex(row=>row.lesson.id===lesson.id);
  const navigation=el('div','','ps-lesson-navigation');navigation.append(link('Course path','#course'));
@@ -339,7 +345,23 @@ export function createGuidedLesson({lesson,session,history=[],courseProgress=[],
  // A lesson is guided practice. Its answers do not manufacture independent mastery.
  const persist=next=>{session=next;return onSession(next)};
  if(session.phase==='complete'){
-  const summary=lessonSessionSummary(lesson,session),practice=chapterPracticeProgress(lesson,session),varied=extendedProgress(lesson,session);
+  const at=now(),summary=lessonSessionSummary(lesson,session),practice=chapterPracticeProgress(lesson,session,at),varied=extendedProgress(lesson,session,at);
+  const coreDraft=session.review?.active?.phase==='question'?session.review.active:null;
+  const variedDraft=session.extended?.active?.phase==='question'?session.extended.active:null;
+  const heldCore=coreDraft&&!practice.available.includes(coreDraft.id)&&!practice.dueReview.includes(coreDraft.id);
+  const heldVaried=variedDraft&&!varied.available.includes(variedDraft.id)&&!varied.dueReview.includes(variedDraft.id);
+  if(heldCore||heldVaried){
+   const draft=heldCore?coreDraft:variedDraft;
+   const record=heldCore?session.review.results[draft.id]:session.extended.results[draft.id];
+   const first=heldCore?session.answers[draft.id]:null;
+   const spacing=record?.spacing||(first?nextReviewSpacing(null,{correct:first.correct,assisted:first.assisted,now:first.at}):null);
+   const heading=el('h2','Your saved question is waiting');heading.id='lesson-heading';heading.tabIndex=-1;
+   section.append(heading,el('p','Your response is kept while this question waits before repetition. Continue another unit, or check again when it is ready.','ps-lesson-note'));
+   if(spacing)section.append(el('p','This question returns '+reviewWaitText(spacing.due,at)+'.','ps-lesson-meta'));
+   const actions=el('div','','ps-lesson-actions');actions.append(button('Check for ready reviews',onRender,true));
+   if(nextLesson)actions.append(button('Continue to the next unit',onNext));
+   actions.append(button('Save and leave',onPause));section.append(actions);return section;
+  }
   if(session.review?.active){
    renderChapterReview();return section;
   }
@@ -352,19 +374,25 @@ export function createGuidedLesson({lesson,session,history=[],courseProgress=[],
    const taskList=el('details','','ps-full-reading-tasks');taskList.append(el('summary','Choose a passage to translate'));const tasks=exercisesFor(lesson).filter(e=>e.stage==='full-reading'),list=el('ol');
    for(const [i,e] of tasks.entries()){
     const item=el('li');const title=fullReadingChapters[lesson.id][i].title;
-    if(varied.remaining.includes(e.id))item.append(button(title,()=>{persist(chooseExtendedExercise(lesson,session,e.id));onRender()}));
+    if(varied.available.includes(e.id))item.append(button(title,()=>{persist(chooseExtendedExercise(lesson,session,e.id,now()));onRender()}));
     else item.append(el('span',title+' · Reviewed'));
     list.append(item);
    }taskList.append(list);section.append(taskList);
   }
   if(varied.remaining.length&&!practice.remaining.length)section.append(el('p','Apply the chapter through writing, grammatical analysis, text reconstruction, translation and sentence composition. Choose varied practice or move on when you wish.','ps-lesson-note'));
   if(practice.remaining.length)section.append(el('p','Keep practising the questions you missed or answered with help. You may move on instead and return later.','ps-lesson-note'));
+  const waiting=practice.waiting.length+varied.waiting.length;
+  const dates=[practice.nextDue,varied.nextDue].filter(Number.isFinite),nextDue=dates.length?Math.min(...dates):null;
+  if(waiting)section.append(el('p',waiting+' recent answer'+(waiting===1?' is':'s are')+' waiting before another attempt. Work on other exercises or continue to the next unit.','ps-lesson-note'));
+  if(Number.isFinite(nextDue))section.append(el('p','Next scheduled review '+reviewWaitText(nextDue,at)+'.','ps-lesson-meta'));
   const actions=el('div','','ps-lesson-actions');
-  if(practice.remaining.length)actions.append(button('Practise the remaining core questions',()=>{persist(nextChapterReview(lesson,session));onRender()},true));
-  if(varied.remaining.length)actions.append(button(session.extended?'Continue varied practice':'Start varied practice',()=>{persist(nextExtended(lesson,session));onRender()},!practice.remaining.length));
+  if(practice.available.length)actions.append(button('Practise the remaining core questions',()=>{persist(nextChapterReview(lesson,session,now()));onRender()},true));
+  if(varied.available.length)actions.append(button(session.extended?'Continue varied practice':'Start varied practice',()=>{persist(nextExtended(lesson,session,now()));onRender()},!practice.available.length));
+  if(practice.dueReview.length||varied.dueReview.length)actions.append(button('Review ready questions',()=>{persist(openChapterReview(lesson,session,now()));onRender()},!practice.available.length&&!varied.available.length));
+  if(Number.isFinite(nextDue))actions.append(button('Check for ready reviews',onRender));
   if(nextLesson){
    section.append(el('p','Next: '+nextLesson.shortTitle+' · '+nextLesson.steps.length+' questions','ps-lesson-meta'));
-   actions.append(button(practice.remaining.length||varied.remaining.length?'Move on anyway':'Next unit',onNext,!practice.remaining.length&&!varied.remaining.length),button('Finish for today',onPause));
+   actions.append(button(waiting?'Continue to the next unit':practice.remaining.length||varied.remaining.length?'Move on anyway':'Next unit',onNext,!practice.available.length&&!varied.available.length),button('Finish for today',onPause));
   }else{
    const allComplete=courseProgress.length&&courseProgress.every(row=>row.completed);
    section.append(el('p',allComplete?'You have completed the first practice rounds of the current outline. Revisit any unit for additional exercises or continue with your own reading.':'You have reached the end of this path. Return to the overview to revisit earlier or skipped units.','ps-lesson-note'));
@@ -384,23 +412,27 @@ export function createGuidedLesson({lesson,session,history=[],courseProgress=[],
   return section;
  }
  function renderChapterReview(){
-  const active=session.review.active,step=lesson.steps.find(s=>s.id===active.id),p=chapterPracticeProgress(lesson,session);
+  const active=session.review.active,step=lesson.steps.find(s=>s.id===active.id),p=chapterPracticeProgress(lesson,session,now());
   const progress=el('div','','ps-lesson-progress'),bar=el('progress');bar.max=p.total;bar.value=p.passed;bar.setAttribute('aria-label',p.passed+' of '+p.total+' questions answered without help');
-  progress.append(el('p','Focused practice · '+p.passed+' of '+p.total+' questions passed','ps-course-label'),bar);section.append(progress);
+  progress.append(el('p',(active.spaced?'Spaced review':'Focused practice')+' · '+p.passed+' of '+p.total+' questions passed','ps-course-label'),bar);section.append(progress);
   const task=el('section','','ps-course-task'),heading=el('h2',step.question,'ps-course-question');heading.id='course-question';heading.tabIndex=-1;
-  task.setAttribute('aria-labelledby',heading.id);task.append(el('p','Try again without help','ps-course-label'),heading);
+  task.setAttribute('aria-labelledby',heading.id);task.append(el('p','Recall without help','ps-course-label'),heading);
   if(step.prompt){const stimulus=el('div','','ps-course-stimulus'),prompt=el('div',step.prompt,step.promptLanguage==='pi'?'pi':'');prompt.lang=step.promptLanguage||'en';stimulus.setAttribute('data-no-pali-lookup','');stimulus.append(prompt);task.append(stimulus)}
   section.append(task);
   const explanation=el('div','','ps-course-explanation');explanation.append(el('p',step.explanation));const depth=createStepDepth(step);if(depth)explanation.append(depth);
   const choices=[...step.choices],attempts=session.review.results[step.id]?.attempts||0;
   const shift=(lesson.steps.indexOf(step)+1+attempts-(active.phase==='feedback'?1:0))%choices.length;choices.push(...choices.splice(0,shift));
   const attempt=active.phase==='feedback'?session.review.results[step.id]:null;
-  const feedback=attempt=>({message:attempt.assisted?'This was a study round. This question will return.':attempt.selected===step.answer?'Correct without help. You can now focus on other questions.':'Review the explanation. This question will return.',nextLabel:chapterPracticeProgress(lesson,session).remaining.length?'Continue focused practice':'See practice results'});
+  const feedback=attempt=>{
+   const at=now(),ready=chapterPracticeProgress(lesson,session,at),varied=extendedProgress(lesson,session,at);
+   const message=attempt.assisted?'This was a study round.':attempt.selected===step.answer?'Correct without help.':'Review the explanation before continuing.';
+   return {message:message+(attempt.spacing?' Next review '+reviewWaitText(attempt.spacing.due,at)+'.':''),nextLabel:ready.available.length||active.spaced&&ready.dueReview.length||varied.available.length?'Continue practice':'See practice results'};
+  };
   section.append(createAnswerExercise({choices,answer:step.answer,explanation,initialChoice:active.selection,initialAssisted:active.assisted,initialAttempt:attempt,initialFeedback:attempt?feedback(attempt):undefined,
    onSelect:choice=>persist(selectChapterReview(lesson,session,choice)),
    onStudy:()=>persist(assistChapterReview(lesson,session)),
-   onSubmit:({assisted})=>{persist(submitChapterReview(lesson,session,assisted));const result=session.review.results[step.id];bar.value=chapterPracticeProgress(lesson,session).passed;bar.setAttribute('aria-label',bar.value+' of '+p.total+' questions answered without help');return feedback(result)},
-   onContinue:()=>{persist(afterCore(lesson,nextChapterReview(lesson,session)));onRender()}
+   onSubmit:({assisted})=>{persist(submitChapterReview(lesson,session,assisted,now()));const result=session.review.results[step.id];bar.value=chapterPracticeProgress(lesson,session,now()).passed;bar.setAttribute('aria-label',bar.value+' of '+p.total+' questions answered without help');return feedback(result)},
+   onContinue:()=>{const at=now();persist(afterCore(lesson,nextChapterReview(lesson,session,at),at));onRender()}
   }));
   section.append(source(lesson,false,step),studyReference(lesson,()=>persist(assistChapterReview(lesson,session))));
   const actions=el('div','','ps-lesson-actions');
@@ -408,16 +440,16 @@ export function createGuidedLesson({lesson,session,history=[],courseProgress=[],
   actions.append(button('Save and leave',onPause),button('Restart chapter',onRestart));section.append(actions);
  }
  function renderExtendedPractice(){
-  const active=session.extended.active,p=extendedProgress(lesson,session),exercise=exercisesFor(lesson).find(e=>e.id===active.id);
+  const active=session.extended.active,p=extendedProgress(lesson,session,now()),exercise=exercisesFor(lesson).find(e=>e.id===active.id);
   if(!exercise)return;
   const progress=el('div','','ps-lesson-progress'),bar=el('progress');bar.max=p.total;bar.value=p.correct+p.reviewed;bar.setAttribute('aria-label',(p.correct+p.reviewed)+' of '+p.total+' additional exercises completed');
-  progress.append(el('p','Varied practice · '+variedStatus(lesson,session),'ps-course-label'),bar);section.append(progress);
+  progress.append(el('p',(active.spaced?'Spaced review':'Varied practice')+' · '+variedStatus(lesson,session),'ps-course-label'),bar);section.append(progress);
   const record=session.extended.results[exercise.id];
-  section.append(createExtendedExercise({exercise,active,record,progress:p,seed:(record?.attempts||0)-(active.phase==='feedback'?1:0)+exercisesFor(lesson).indexOf(exercise),
+  section.append(createExtendedExercise({exercise,active,record,progress:p,now,seed:(record?.attempts||0)-(active.phase==='feedback'?1:0)+exercisesFor(lesson).indexOf(exercise),
    onChange:value=>persist(selectExtended(lesson,session,value)),
    onAssist:()=>persist(assistExtended(lesson,session)),
-   onSubmit:()=>{persist(submitExtended(lesson,session));onRender()},
-   onContinue:()=>{persist(advanceExtended(lesson,session));onRender()},
+   onSubmit:()=>{persist(submitExtended(lesson,session,now()));onRender()},
+   onContinue:()=>{const at=now();let next=advanceExtended(lesson,session,at);if(chapterPracticeProgress(lesson,next,at).available.length)next=nextChapterReview(lesson,pauseExtended(next),at);persist(afterCore(lesson,next,at));onRender()},
    onRevise:()=>{persist(reviseExtended(lesson,session));onRender()}
   }));
   section.append(studyReference(lesson,()=>persist(assistExtended(lesson,session))));
@@ -457,11 +489,11 @@ export function createGuidedLesson({lesson,session,history=[],courseProgress=[],
    onStudy:()=>persist(revealLessonHelp(session)),
    onSubmit:({assisted})=>{
     if(assisted)session=revealLessonHelp(session);
-    persist(submitLessonAnswer(lesson,session,session.selection));
+    persist(submitLessonAnswer(lesson,session,session.selection,now()));
     bar.value=Object.keys(session.answers).length;bar.setAttribute('aria-label',bar.value+' of '+lesson.steps.length+' questions completed');
     return feedback(session.answers[step.id]);
    },
-   onContinue:()=>{let next=continueLessonSession(lesson,session);if(next.phase==='teach')next=lessonQuestion(next);else if(next.phase==='complete'&&chapterPracticeProgress(lesson,next).remaining.length)next=nextChapterReview(lesson,next);else if(next.phase==='complete')next=afterCore(lesson,next);persist(next);onRender()}
+   onContinue:()=>{const at=now();let next=continueLessonSession(lesson,session,at);if(next.phase==='teach')next=lessonQuestion(next);else if(next.phase==='complete')next=afterCore(lesson,next,at);persist(next);onRender()}
   }));
   section.append(studyReference(lesson,()=>persist(revealLessonHelp(session))));
  }

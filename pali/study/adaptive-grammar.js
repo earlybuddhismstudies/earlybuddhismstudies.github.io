@@ -1,7 +1,8 @@
 import {grammarTopics,grammarTasks} from './adaptive-grammar-data.js?v=1';
-import {normalizeLessonSession} from './lesson-session.js?v=course-foundations-2';
-import {exercisesFor} from './lesson-exercise-bank.js?v=course-foundations-2';
-import {normalizeTyped} from './lesson-extended.js?v=course-foundations-2';
+import {normalizeLessonSession} from './lesson-session.js?v=course-reviews-3';
+import {exercisesFor} from './lesson-exercise-bank.js?v=course-reviews-3';
+import {normalizeTyped} from './lesson-extended.js?v=course-reviews-3';
+import {normalizeReviewSpacing,nextReviewSpacing,reviewReady} from './review-spacing.js?v=course-reviews-3';
 
 // Explicit evidence map. Do not infer a grammatical weakness from a translation,
 // a multi-construction task, or a lexical mistake. Only clearly targeted tasks
@@ -29,7 +30,10 @@ const date=v=>Number.isFinite(v)&&v>=0?v:0;
 const taskById=new Map(grammarTasks.map(t=>[t.id,t]));
 const sourceId=ref=>ref?.split(':')[0]||'';
 const own=(o,k)=>object(o)&&Object.hasOwn(o,k)?o[k]:undefined;
-const reviewDelay=3*86400000;
+// Repeated correct recall is not new evidence of difficulty. The optional
+// revision is advanced only by an actual miss/help event in the chapter engine.
+// Old records retain their former attempt revision until their next assessment.
+const difficultyRevision=r=>r?.hadDifficulty===true&&Number.isSafeInteger(r.difficultyAttempt)&&r.difficultyAttempt>=0&&r.difficultyAttempt<=r.attempts?r.difficultyAttempt:r?.attempts||0;
 export function courseGrammarEvidence(lessons,sessions={},history={},skipped={}){
  const byTopic=Object.fromEntries(grammarTopics.map(t=>[t.id,[]]));
  for(const lesson of lessons){
@@ -46,11 +50,14 @@ export function courseGrammarEvidence(lessons,sessions={},history={},skipped={})
    for(const s of attempts){
     if(item.kind==='core'){
      const a=s.answers[item.id];if(!a)continue;
-     const r=s.review?.results?.[item.id],weak=!a.correct||a.assisted;
-     latest={weak,unresolved:weak&&!(r?.selected===item.step.answer&&!r.assisted),stamp:a.at,attempts:r?.attempts||0};
+     const r=s.review?.results?.[item.id],firstWeak=!a.correct||a.assisted;
+     const reviewWeak=!!r&&(r.selected!==item.step.answer||r.assisted);
+     const weak=firstWeak||reviewWeak||r?.hadDifficulty===true;
+     latest={weak,unresolved:r?reviewWeak:firstWeak,stamp:a.at,attempts:difficultyRevision(r)};
     }else{
      const r=s.extended?.results[item.id];if(!r)continue;
-     latest={weak:r.correct!==true||r.assisted||r.attempts>1,unresolved:r.correct!==true||r.assisted,stamp:s.startedAt,attempts:r.attempts};
+     const historicalDifficulty=r.hadDifficulty===true||!normalizeReviewSpacing(r.spacing)&&r.attempts>1;
+     latest={weak:r.correct!==true||r.assisted||historicalDifficulty,unresolved:r.correct!==true||r.assisted,stamp:s.startedAt,attempts:difficultyRevision(r)};
     }
    }
    if(latest)byTopic[topic].push({id:lesson.id+'/'+item.kind+'/'+item.id,ref:item.ref,...latest});
@@ -69,7 +76,9 @@ export function normalizeAdaptive(raw){
  for(const task of grammarTasks){
   const r=own(raw?.results,task.id);if(!object(r)||!Number.isSafeInteger(r.attempts)||r.attempts<1)continue;
   const response=normalizeAdaptiveResponse(task,r.response);if(!response.trim())continue;
-  results[task.id]={response,correct:gradeAdaptive(task,response),assisted:r.assisted===true,attempts:r.attempts,at:date(r.at),key:typeof r.key==='string'?r.key.slice(0,16000):''};
+  const correct=gradeAdaptive(task,response),assisted=r.assisted===true,recorded=normalizeReviewSpacing(r.spacing);
+  const spacing=recorded&&recorded.at===date(r.at)&&(correct&&!assisted?recorded.streak>0:recorded.streak===0)?recorded:null;
+  results[task.id]={response,correct,assisted,attempts:r.attempts,at:date(r.at),key:typeof r.key==='string'?r.key.slice(0,16000):'',...(spacing?{spacing}:{})};
  }
  const a=raw?.active,t=taskById.get(a?.id);let active=null;
  if(t&&a.phase==='question')active={id:t.id,phase:'question',response:normalizeAdaptiveResponse(t,a.response),assisted:a.assisted===true,key:typeof a.key==='string'?a.key.slice(0,16000):''};
@@ -77,6 +86,10 @@ export function normalizeAdaptive(raw){
  return {version:1,results,active};
 }
 const unaided=r=>r?.correct===true&&!r.assisted;
+// Old grammar records have an assessment timestamp, but not a consecutive
+// success count. Use only a first short interval for their eligibility; never
+// turn total attempts into a success streak or erase their transfer evidence.
+const spacingFor=r=>normalizeReviewSpacing(r?.spacing)||(r&&Number.isFinite(r.at)&&r.at>0?nextReviewSpacing(null,{correct:r.correct===true,assisted:r.assisted===true,now:r.at}):null);
 // Key changes when a new weak course answer occurs. Earlier transfer attempts
 // remain in the record but cannot discharge that new evidence automatically.
 export const evidenceKey=entries=>entries.filter(e=>e.weak).map(e=>e.id+'@'+e.stamp+'#'+e.attempts).sort().join('|');
@@ -88,40 +101,49 @@ export function grammarProgress(evidence,raw,now=Date.now()){
   const sources=new Set(passed.map(t=>sourceId(t.ref)));
   const unresolved=attempted.filter(t=>!unaided(results[t.id]));
   const demonstrated=sources.size>=2&&passed.some(t=>t.kind==='type')&&unresolved.length===0;
-  const lastPass=Math.max(0,...passed.map(t=>results[t.id].at));
-  const due=demonstrated&&lastPass+reviewDelay<=now;
+  const ready=topic.items.filter(t=>reviewReady(spacingFor(results[t.id]),now));
+  const waiting=attempted.filter(t=>!reviewReady(spacingFor(results[t.id]),now));
+  const dates=waiting.map(t=>spacingFor(results[t.id]).due);
+  const due=demonstrated&&passed.some(t=>ready.includes(t));
   const started=attempted.length>0;
   const need=unresolved.length>0||(!demonstrated&&(weak.length>0||started));
   const priority=unresolved.length*6+weak.filter(e=>e.unresolved).length*4+weak.length*2+(started?1:0);
-  return {...topic,entries,weak,key,sources:[...sources],passed:passed.map(t=>t.id),unresolved:unresolved.map(t=>t.id),attempted:attempted.length,demonstrated,due,need,priority,nextDue:demonstrated?lastPass+reviewDelay:null};
+  return {...topic,entries,weak,key,sources:[...sources],passed:passed.map(t=>t.id),unresolved:unresolved.map(t=>t.id),attempted:attempted.length,demonstrated,due,need,priority,ready:ready.map(t=>t.id),waiting:waiting.map(t=>t.id),nextDue:dates.length?Math.min(...dates):null};
  });
 }
 export function recommendGrammar(evidence,raw,now=Date.now()){
  const progress=grammarProgress(evidence,raw,now);
- return progress.filter(t=>t.need||t.due).sort((a,b)=>Number(b.need)-Number(a.need)||b.priority-a.priority||a.id.localeCompare(b.id))[0]||null;
+ return progress.filter(t=>(t.need||t.due)&&t.ready.length).sort((a,b)=>Number(b.need)-Number(a.need)||b.priority-a.priority||a.id.localeCompare(b.id))[0]||null;
 }
-export function chooseGrammarTask(topic,raw){
+export function chooseGrammarTask(topic,raw,now=Date.now()){
  const {results}=normalizeAdaptive(raw);
+ const eligible=topic.items.filter(t=>reviewReady(spacingFor(results[t.id]),now));
+ if(!eligible.length)return null;
  // Do not use the exact source segment as the first transfer example if
  // another is available; seek different discourse and format, then weakest
  // unresolved examples. Successful repetitions cannot count as new sources.
  const failedRefs=new Set(topic.weak.map(e=>e.ref)),failedDiscourses=new Set(topic.weak.map(e=>sourceId(e.ref)));
- const fresh=topic.items.filter(t=>!results[t.id]||results[t.id].key!==topic.key);
+ const fresh=eligible.filter(t=>!results[t.id]||results[t.id].key!==topic.key);
  const passedTypes=new Set(topic.items.filter(t=>topic.passed.includes(t.id)).map(t=>t.kind));
  const score=t=>Number(!failedRefs.has(t.ref))*8+Number(!failedDiscourses.has(sourceId(t.ref)))*4+Number(!topic.sources.includes(sourceId(t.ref)))*3+Number(!passedTypes.has(t.kind))*2;
  const sort=(a,b)=>score(b)-score(a)||date(results[a.id]?.at)-date(results[b.id]?.at)||a.id.localeCompare(b.id);
  // Resolve a previous wrong response after testing another example; alternate
  // with fresh items rather than repeatedly presenting the same failed form.
- const unresolved=topic.items.filter(t=>topic.unresolved.includes(t.id)).sort((a,b)=>date(results[a.id]?.at)-date(results[b.id]?.at));
+ const unresolved=eligible.filter(t=>topic.unresolved.includes(t.id)).sort((a,b)=>date(results[a.id]?.at)-date(results[b.id]?.at));
  const recent=topic.items.filter(t=>results[t.id]).sort((a,b)=>date(results[b.id]?.at)-date(results[a.id]?.at))[0];
+ // Once transfer has been demonstrated, an automatic due check revisits the
+ // scheduled examples before optional untouched examples. Future deadlines
+ // remain binding even if later chapter evidence changes this topic's key.
+ const due=eligible.filter(t=>topic.passed.includes(t.id));
+ if(topic.demonstrated&&topic.due&&due.length)return due.sort((a,b)=>(spacingFor(results[a.id])?.due||0)-(spacingFor(results[b.id])?.due||0)||sort(a,b))[0];
  if(unresolved.length&&(!fresh.length||!topic.unresolved.includes(recent?.id)))return unresolved[0];
- return [...fresh].sort(sort)[0]||[...unresolved].sort(sort)[0]||[...topic.items].sort((a,b)=>date(results[a.id]?.at)-date(results[b.id]?.at)||sort(a,b))[0];
+ return [...fresh].sort(sort)[0]||[...unresolved].sort(sort)[0]||[...eligible].sort((a,b)=>date(results[a.id]?.at)-date(results[b.id]?.at)||sort(a,b))[0];
 }
 export function startAdaptive(evidence,raw,topicId,now=Date.now()){
  const state=normalizeAdaptive(raw);if(state.active)return state;
  const topic=topicId?grammarProgress(evidence,state,now).find(t=>t.id===topicId):recommendGrammar(evidence,state,now);
  if(!topic)return state;
- const task=chooseGrammarTask(topic,state);
+ const task=chooseGrammarTask(topic,state,now);if(!task)return state;
  return {...state,active:{id:task.id,phase:'question',response:'',assisted:false,key:topic.key}};
 }
 export function selectAdaptive(raw,value){
@@ -137,7 +159,10 @@ export function assistAdaptive(raw){
 export function submitAdaptive(raw,now=Date.now()){
  const state=normalizeAdaptive(raw),a=state.active,task=taskById.get(a?.id);
  if(a?.phase!=='question'||!a.response.trim())return state;
- const record={response:a.response,correct:gradeAdaptive(task,a.response),assisted:a.assisted,attempts:(state.results[a.id]?.attempts||0)+1,at:date(now),key:a.key};
+ if(!reviewReady(spacingFor(state.results[a.id]),now))return state;
+ const previous=state.results[a.id],correct=gradeAdaptive(task,a.response);
+ const spacing=nextReviewSpacing(previous?.key===a.key?spacingFor(previous):null,{correct,assisted:a.assisted,now:date(now)});
+ const record={response:a.response,correct,assisted:a.assisted,attempts:(previous?.attempts||0)+1,at:date(now),key:a.key,spacing};
  return {...state,results:{...state.results,[a.id]:record},active:{...a,phase:'feedback'}};
 }
 export function nextAdaptive(raw){const state=normalizeAdaptive(raw);return state.active?.phase==='feedback'?{...state,active:null}:state;}

@@ -1,5 +1,5 @@
-import {normalizeExtended} from './lesson-extended.js?v=course-foundations-2';
-import {normalizeLessonReview} from './lesson-mastery.js?v=1';
+import {normalizeExtended} from './lesson-extended.js?v=course-reviews-3';
+import {normalizeLessonReview} from './lesson-mastery.js?v=course-reviews-3';
 // A guided lesson is a local session, not evidence of global skill mastery.
 const time=(value,fallback=0)=>Number.isFinite(value)&&value>=0?value:fallback;
 const later=(session,now)=>Math.max(session.updatedAt,time(now,session.updatedAt));

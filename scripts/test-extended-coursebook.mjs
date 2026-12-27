@@ -50,7 +50,7 @@ test('all 27 units have stable varied exercises with source references and valid
    if(e.kind==='match'){assert.equal(new Set(e.pairs.map(row=>row[1])).size,e.pairs.length,e.id)}
   }
  }
- assert.equal(ids.size,195);assert.deepEqual([...kinds].sort(),['analysis','build','cloze','compare','compose','match','order','type']);
+ assert.equal(ids.size,213);assert.deepEqual([...kinds].sort(),['analysis','build','cloze','compare','compose','match','order','type']);
 });
 test('all twenty-seven supplements use cited attested examples, checked against reviewed source notes',()=>{
  assert.equal(Object.keys(foundationChapters).length,14);assert.equal(Object.keys(advancedChapters).length,13);
@@ -90,19 +90,23 @@ test('order and matching validate full answers, tolerate interchange of identica
 test('old completed sessions remain unchanged, additional answers persist across reload, and gaps alone repeat',()=>{
  const l=lesson('pali-sounds'),initial=complete(l),core=structuredClone(initial.answers);
  assert.deepEqual(reload(l,initial),initial);
- let s=nextExtended(l,initial);const a=exercisesFor(l)[0];
+ let now=1000000,s=nextExtended(l,initial,now);const a=exercisesFor(l)[0];
  s=selectExtended(l,s,'bhagava');s=reload(l,s);
  assert.equal(s.extended.active.response,'bhagava');
- s=submitExtended(l,s);assert.equal(s.extended.results[a.id].correct,false);
- s=advanceExtended(l,reload(l,s));
+ s=submitExtended(l,s,now++);assert.equal(s.extended.results[a.id].correct,false);
+ s=advanceExtended(l,reload(l,s),now);
  assert.notEqual(s.extended.active.id,a.id);
  const b=exercisesFor(l).find(e=>e.id===s.extended.active.id);
- s=assistExtended(l,selectExtended(l,s,response(b)));s=submitExtended(l,reload(l,s));
+ s=assistExtended(l,selectExtended(l,s,response(b)));s=submitExtended(l,reload(l,s),now++);
  assert.equal(s.extended.results[b.id].assisted,true);
  assert.equal(extendedProgress(l,s).correct,0);
- s=advanceExtended(l,s);
+ s=advanceExtended(l,s,now);
  let limit=20;
- while(s.extended.active&&limit--){const e=exercisesFor(l).find(x=>x.id===s.extended.active.id);s=submitExtended(l,selectExtended(l,s,response(e)));s=advanceExtended(l,reload(l,s));}
+ while(s.extended.active&&limit--){const e=exercisesFor(l).find(x=>x.id===s.extended.active.id);s=submitExtended(l,selectExtended(l,s,response(e)),now++);s=advanceExtended(l,reload(l,s),now);}
+ assert.deepEqual(extendedProgress(l,s,now).waiting,[a.id,b.id]);
+ assert.equal(s.extended.active,null);
+ now=extendedProgress(l,s,now).nextRequiredDue;s=nextExtended(l,reload(l,s),now);
+ while(s.extended.active&&limit--){const e=exercisesFor(l).find(x=>x.id===s.extended.active.id);s=submitExtended(l,selectExtended(l,s,response(e)),now++);s=advanceExtended(l,reload(l,s),now);}
  assert.ok(limit>0);assert.equal(extendedProgress(l,s).remaining.length,0);
  assert.deepEqual(s.answers,core);assert.equal(s.extended.results[a.id].attempts,2);assert.equal(s.extended.results[b.id].attempts,2);
 });
@@ -160,9 +164,12 @@ test('multi-blank practice saves partial work, retries inaccurate responses and 
  assert.equal(s.extended.active.response[1],'');
  assert.equal(submitExtended(l,s),s);
  let wrong=response(e);wrong[2]='wrong';
- s=submitExtended(l,selectExtended(l,s,wrong));assert.equal(s.extended.results[e.id].correct,false);
- s=advanceExtended(l,reload(l,s));assert.equal(s.extended.active.id,e.id);
- s=submitExtended(l,selectExtended(l,s,response(e)));s=advanceExtended(l,reload(l,s));
+ s=submitExtended(l,selectExtended(l,s,wrong),1000000);assert.equal(s.extended.results[e.id].correct,false);
+ s=advanceExtended(l,reload(l,s),1000001);assert.equal(s.extended.active,null);
+ assert.deepEqual(extendedProgress(l,s,1000001).waiting,[e.id]);
+ const readyAt=s.extended.results[e.id].spacing.due;
+ s=nextExtended(l,reload(l,s),readyAt);assert.equal(s.extended.active.id,e.id);
+ s=submitExtended(l,selectExtended(l,s,response(e)),readyAt);s=advanceExtended(l,reload(l,s),readyAt+1);
  assert.equal(extendedProgress(l,s).remaining.length,0);
  assert.equal(s.extended.results[e.id].attempts,2);
  for(const x of prior)assert.equal(s.extended.results[x.id].attempts,1);
@@ -201,11 +208,14 @@ test('slot production preserves partial input on reload and requires unaided suc
  let s=atExercise(l,e,prior),old=structuredClone(s.answers);
  s=reload(l,selectExtended(l,s,['bhagavā']));assert.deepEqual(s.extended.active.response,['bhagavā','','']);
  assert.equal(submitExtended(l,s),s);
- s=submitExtended(l,assistExtended(l,selectExtended(l,s,response(e))));
+ s=submitExtended(l,assistExtended(l,selectExtended(l,s,response(e))),1000000);
  assert.equal(s.extended.results[e.id].correct,true);assert.equal(s.extended.results[e.id].assisted,true);
  assert.ok(extendedProgress(l,s).remaining.includes(e.id));
- s=advanceExtended(l,reload(l,s));assert.equal(s.extended.active.id,e.id);
- s=submitExtended(l,selectExtended(l,s,response(e)));s=advanceExtended(l,reload(l,s));
+ s=advanceExtended(l,reload(l,s),1000001);assert.equal(s.extended.active,null);
+ assert.deepEqual(extendedProgress(l,s,1000001).waiting,[e.id]);
+ const readyAt=s.extended.results[e.id].spacing.due;
+ s=nextExtended(l,reload(l,s),readyAt);assert.equal(s.extended.active.id,e.id);
+ s=submitExtended(l,selectExtended(l,s,response(e)),readyAt);s=advanceExtended(l,reload(l,s),readyAt+1);
  assert.equal(extendedProgress(l,s).remaining.length,0);assert.deepEqual(s.answers,old);
  assert.ok(prior.every(x=>s.extended.results[x.id].attempts===1));
 });

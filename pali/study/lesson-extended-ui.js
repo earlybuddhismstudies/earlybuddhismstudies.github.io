@@ -1,5 +1,6 @@
-import {normalizeExerciseResponse,readyToSubmit,exerciseOrder,normalizeTyped,selfReviewedExercise,slottedExercise} from './lesson-extended.js?v=course-foundations-2';
-import {exerciseSourceUrl} from './lesson-exercise-bank.js?v=course-foundations-2';
+import {normalizeExerciseResponse,readyToSubmit,exerciseOrder,normalizeTyped,selfReviewedExercise,slottedExercise} from './lesson-extended.js?v=course-reviews-3';
+import {exerciseSourceUrl} from './lesson-exercise-bank.js?v=course-reviews-3';
+import {reviewWaitText} from './review-spacing.js?v=course-reviews-3';
 const el=(tag,text='',cls='')=>{const n=document.createElement(tag);n.className=cls;n.textContent=text;return n};
 const button=(text,action,cls='')=>{const b=el('button',text,cls);b.type='button';b.onclick=action;return b};
 const sourceLabel=ref=>ref.replace(/^snp/,'Snp ').replace(/^mn/,'MN ').replace(/^an/,'AN ').replace(/^sn/,'SN ').replace(':',' · ');
@@ -35,7 +36,7 @@ function solutionBlock(e){
  block.append(citations);
  return block;
 }
-export function createExtendedExercise({exercise:e,active,record,progress,seed=0,onChange,onAssist,onSubmit,onContinue,onRevise}){
+export function createExtendedExercise({exercise:e,active,record,progress,seed=0,onChange,onAssist,onSubmit,onContinue,onRevise,now=()=>Date.now()}){
  const section=el('section','','ps-course-task ps-extended-task');
  section.setAttribute('data-no-pali-lookup','');
  const title=el('h2',active.phase==='feedback'?'Review your answer':e.prompt,'ps-course-question');title.id='course-question';title.tabIndex=-1;
@@ -50,9 +51,11 @@ export function createExtendedExercise({exercise:e,active,record,progress,seed=0
   feedback.append(el('h3',self?'Self-review':pass?'Correct — without help':record.assisted?'Studied with help':'Not quite yet',pass?'ps-extended-pass':'ps-extended-review'));
   const actions=el('div','','ps-lesson-actions');
   if(self&&onRevise)actions.append(button('Revise my answer',onRevise));
-  actions.append(button(self?'Reviewed — continue':progress.remaining.length?'Continue practice':'See practice results',onContinue,'primary'));
+  const ready=progress.available?.length??progress.remaining.length;
+  actions.append(button(self?'Reviewed — continue':ready||active.spaced&&progress.dueReview?.length?'Continue practice':'See practice results',onContinue,'primary'));
   if(self)feedback.append(el('p','Read the comparison below, then choose “Reviewed — continue” when you are ready.','ps-lesson-meta'));
   feedback.append(actions);
+  if(!self&&record.spacing)feedback.append(el('p','Next review '+reviewWaitText(record.spacing.due,now())+'. You can work on other exercises in the meantime.','ps-lesson-meta'));
   const yours=el('p',answerValue(e,record.response),'ps-extended-answer');if(e.language==='pi')yours.lang='pi';feedback.append(el('h4','Your answer'),yours);
   if(slottedExercise(e)){
    const list=el('ul','','ps-cloze-feedback');for(const [i,b] of e.blanks.entries()){

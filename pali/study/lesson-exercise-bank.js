@@ -9,6 +9,7 @@ import {advancedReadingExercises} from './advanced-course-data.js?v=verse-1';
 import {workshopExercises} from './intermediate-workshops.js?v=1';
 import {productionExercises} from './lesson-exercise-production.js?v=1';
 import {foundationPractice} from './lesson-foundation-practice.js?v=course-foundations-2';
+import {relationsPractice} from './lesson-foundation-relations.js?v=course-reviews-3';
 const fill=(id,ref,quote,answer,prompt,note)=>({id,kind:'type',label:'Complete the Pāli',ref,quote,stimulus:quote.replace(answer,'[…]'),prompt,language:'pi',answers:[answer],note});
 const reverse=(id,ref,quote,answer,prompt,note)=>({id,kind:'type',label:'English → Pāli',ref,quote,prompt,language:'pi',answers:[answer],note});
 const meaning=(id,ref,quote,answers,prompt,note)=>({id,kind:'type',label:'Pāli → English',ref,quote,stimulus:quote,prompt,language:'en',answers,note});
@@ -184,6 +185,10 @@ for(const [id,items] of Object.entries(productionExercises)){
 }
 for(const [id,items] of Object.entries(foundationPractice)){
  if(!exerciseBank[id])throw new Error('Missing Foundation practice chapter '+id);
+ exerciseBank[id].push(...items);
+}
+for(const [id,items] of Object.entries(relationsPractice)){
+ if(!exerciseBank[id])throw new Error('Missing Foundation relations chapter '+id);
  exerciseBank[id].push(...items);
 }
 export const exercisesFor=lesson=>exerciseBank[lesson?.id]||advancedReadingExercises[lesson?.id]||[...(intermediateExercises[lesson?.id]||[]),...(workshopExercises[lesson?.id]||[])];

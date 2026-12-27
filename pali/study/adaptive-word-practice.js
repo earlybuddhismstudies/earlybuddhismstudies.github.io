@@ -1,6 +1,6 @@
 // Adaptive selection of existing course vocabulary and written-form skills.
 // This module never writes the ledger, creates IDs, or assigns mastery.
-import {introducedSkills,uniqueSkills,acceptsInflection} from './lesson-skill-map.js?v=course-foundations-2';
+import {introducedSkills,uniqueSkills,acceptsInflection} from './lesson-skill-map.js?v=course-reviews-3';
 import {normalize,isWaitingForReview,isManuallyMastered} from '../../assets/pali-learning.js?v=course-foundations-2';
 
 const kinds=new Set(['word','meaning','form']);

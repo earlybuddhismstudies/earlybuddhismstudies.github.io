@@ -1,6 +1,6 @@
-import {adaptiveWordSummary,nextAdaptiveWord,chooseWordContext,wordTaskOptions,maskWordContext} from './adaptive-word-practice.js?v=course-foundations-2';
-import {acceptsInflection} from './lesson-skill-map.js?v=course-foundations-2';
-import {label as grammarLabel} from './curriculum.js?v=course-foundations-2';
+import {adaptiveWordSummary,nextAdaptiveWord,chooseWordContext,wordTaskOptions,maskWordContext} from './adaptive-word-practice.js?v=course-reviews-3';
+import {acceptsInflection} from './lesson-skill-map.js?v=course-reviews-3';
+import {label as grammarLabel} from './curriculum.js?v=course-reviews-3';
 import {isWaitingForReview} from '../../assets/pali-learning.js?v=course-foundations-2';
 
 const el=(tag,text='',cls='')=>{const n=document.createElement(tag);n.textContent=text;n.className=cls;return n};

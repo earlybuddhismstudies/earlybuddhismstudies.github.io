@@ -1,5 +1,6 @@
-import {grammarProgress,recommendGrammar,normalizeAdaptive,startAdaptive,selectAdaptive,assistAdaptive,submitAdaptive,nextAdaptive,adaptiveTask,adaptiveChoiceOrder} from './adaptive-grammar.js?v=course-foundations-2';
-import {exerciseSourceUrl} from './lesson-exercise-bank.js?v=course-foundations-2';
+import {grammarProgress,recommendGrammar,normalizeAdaptive,startAdaptive,selectAdaptive,assistAdaptive,submitAdaptive,nextAdaptive,adaptiveTask,adaptiveChoiceOrder} from './adaptive-grammar.js?v=course-reviews-3';
+import {exerciseSourceUrl} from './lesson-exercise-bank.js?v=course-reviews-3';
+import {reviewWaitText} from './review-spacing.js?v=course-reviews-3';
 const el=(tag,text='',cls='')=>{const n=document.createElement(tag);n.textContent=text;n.className=cls;return n};
 const button=(text,action,cls='')=>{const b=el('button',text,cls);b.type='button';b.onclick=action;return b};
 const label=ref=>ref.replace(/^snp/,'Snp ').replace(/^mn/,'MN ').replace(/^an/,'AN ').replace(/^sn/,'SN ').replace(':',' · ');
@@ -10,38 +11,47 @@ function answerBlock(task){
  const source=el('a',label(task.ref));source.href=exerciseSourceUrl(task.ref);
  box.append(quote,source);return box;
 }
-export function createAdaptiveGrammarPanel({evidence,raw,onChange,now=()=>Date.now()}){
+export function createAdaptiveGrammarPanel({evidence,raw,onChange,onOverview,now=()=>Date.now()}){
  let state=normalizeAdaptive(raw);
  const panel=el('details','','ps-adaptive-grammar ps-course-stage');
  const summary=el('summary','Grammar review · adaptive practice');
  const content=el('section','','ps-adaptive-content');
  panel.append(summary,content);
  const update=next=>{state=next;onChange(state)};
+ const leave=()=>{panel.open=false;summary.focus();onOverview?.()};
  const refresh=(focus=false)=>{
-  const progress=grammarProgress(evidence,state,now()),recommended=recommendGrammar(evidence,state,now()),a=state.active;
-  summary.textContent='Adaptive grammar practice'+(a?' · In progress':recommended?' · '+progress.filter(t=>t.need||t.due).length+' areas to review':'');
+  const at=now(),progress=grammarProgress(evidence,state,at),recommended=recommendGrammar(evidence,state,at),a=state.active;
+  const held=a?.phase==='question'&&progress.some(t=>t.waiting.includes(a.id));
+  const pending=progress.filter(t=>t.waiting.length&&(t.need||t.demonstrated));
+  const dates=pending.map(t=>t.nextDue).filter(Number.isFinite),nextDue=dates.length?Math.min(...dates):null;
+  summary.textContent='Adaptive grammar practice'+(a&&!held?' · In progress':recommended?' · '+progress.filter(t=>(t.need||t.due)&&t.ready.length).length+' areas ready':pending.length?' · Reviews waiting':'');
   content.replaceChildren();
-  if(!a){
+  if(!a||held){
    const headline=el('h3',recommended?'Your next grammar practice':'Practise a grammar topic');content.append(headline);
+   if(held)content.append(el('p','Your saved answer is waiting for this example’s scheduled review. It will resume when the example is ready.','ps-lesson-meta'));
    if(recommended){
     const reason=recommended.weak.length?recommended.weak.length+' targeted course answers indicated difficulty.':recommended.due?'Your successful examples are due for a spaced review.':'Your earlier transfer practice needs another unaided example.';
-    content.append(el('p',recommended.title+' · '+reason),button('Start recommended practice',()=>{update(startAdaptive(evidence,state,recommended.id,now()));refresh(true)},'primary'));
-   }else content.append(el('p','There is no targeted review due. Choose any grammar topic below to practise with authentic early-discourse examples.'));
-   const related=progress.filter(t=>t.need||t.due).sort((a,b)=>b.priority-a.priority).slice(0,4);
+    content.append(el('p',recommended.title+' · '+reason),button('Start recommended practice',()=>{update(startAdaptive(evidence,held?{...state,active:null}:state,recommended.id,now()));refresh(true)},'primary'));
+   }else content.append(el('p',pending.length?'Recent grammar examples are waiting before repetition. Work on another topic or continue your course while they wait.':'There is no targeted review due. Choose any grammar topic below to practise with authentic early-discourse examples.'));
+   if(Number.isFinite(nextDue))content.append(el('p','Next scheduled grammar review '+reviewWaitText(nextDue,at)+'.','ps-lesson-meta'));
+   if(pending.length||held)content.append(button('Check for ready reviews',()=>refresh(true)));
+   const related=progress.filter(t=>(t.need||t.due)&&t.ready.length).sort((a,b)=>b.priority-a.priority).slice(0,4);
    if(related.length>1){
     const list=el('ul','','ps-adaptive-topics');for(const t of related)list.append(el('li',t.title+' — '+(t.need?'needs more examples':'review due')));content.append(list);
    }
    const form=el('form','','ps-adaptive-picker'),select=el('select');select.id='adaptive-topic-choice';
    const field=el('label','Choose another topic');field.htmlFor=select.id;
    for(const t of progress){
-    const status=t.need?' — needs practice':t.due?' — review due':t.demonstrated?' — transfer check passed':'';
-    const option=el('option',t.title+status);option.value=t.id;select.append(option);
+    const status=!t.ready.length?' — waiting '+reviewWaitText(t.nextDue,at):t.need?' — needs practice':t.due?' — review due':t.demonstrated?' — transfer check passed':'';
+    const option=el('option',t.title+status);option.value=t.id;option.disabled=!t.ready.length;select.append(option);
    }
-   if(recommended)select.value=recommended.id;
+   select.value=recommended?.id||progress.find(t=>t.ready.length)?.id||progress[0]?.id||'';
    const start=button('Practise this topic',()=>{},'');start.type='submit';start.onclick=null;
-   form.onsubmit=e=>{e.preventDefault();update(startAdaptive(evidence,state,select.value,now()));refresh(true)};
+   const ready=()=>start.disabled=!progress.find(t=>t.id===select.value)?.ready.length;
+   select.onchange=ready;ready();
+   form.onsubmit=e=>{e.preventDefault();if(!start.disabled){update(startAdaptive(evidence,held?{...state,active:null}:state,select.value,now()));refresh(true)}};
    form.append(field,select,start);content.append(form);
-   content.append(el('p','Your chapter and vocabulary records stay unchanged. Two unaided answers from different discourses, including written Pāli, with no unresolved mistakes, pass a transfer check. Passed areas return for review after three days. This is not a certificate of general mastery.','ps-lesson-meta'));
+   content.append(button('Return to course',leave),el('p','Your chapter and vocabulary records stay unchanged. Two unaided answers from different discourses, including written Pāli, with no unresolved mistakes, pass a transfer check. Examples return after a short interval that increases with unaided correct recall; mistakes and help restart the short interval. This is not a certificate of general mastery.','ps-lesson-meta'));
    if(focus){headline.tabIndex=-1;headline.focus({preventScroll:true})}return;
   }
   const task=adaptiveTask(a.id),topic=progress.find(t=>t.id===task.topic),record=state.results[task.id];
@@ -51,13 +61,14 @@ export function createAdaptiveGrammarPanel({evidence,raw,onChange,now=()=>Date.n
   if(a.phase==='feedback'){
    const status=record.assisted?'Study round — try again without help':record.correct?'Correct — without help':'Not quite yet';
    const feedback=el('div','','ps-extended-feedback');feedback.setAttribute('role','status');
-   feedback.append(el('h4',status,record.correct&&!record.assisted?'ps-extended-pass':'ps-extended-review'),el('p','Your answer: '+record.response),answerBlock(task));
-   if(topic.demonstrated)feedback.append(el('p','Transfer check passed for this topic. The next spaced review is due '+new Date(topic.nextDue).toLocaleDateString(undefined,{month:'short',day:'numeric'})+'.','ps-lesson-result'));
-   else feedback.append(el('p','Keep practising with another example; assisted or incorrect answers must be resolved.','ps-lesson-meta'));
-   content.append(feedback);
    const actions=el('div','','ps-lesson-actions');
-   actions.append(button(topic.demonstrated?'Back to topics':'Another example',()=>{update(nextAdaptive(state));if(!topic.demonstrated)update(startAdaptive(evidence,state,topic.id,now()));refresh(true)},'primary'));
-   if(!topic.demonstrated)actions.append(button('Back to topics',()=>{update(nextAdaptive(state));refresh(true)}));content.append(actions);
+   const next=topic.demonstrated?topic.due?'Next ready review':'Back to topics':topic.ready.length?'Another example':'See review timing';
+   actions.append(button(next,()=>{update(nextAdaptive(state));if(topic.due||!topic.demonstrated&&topic.ready.length)update(startAdaptive(evidence,state,topic.id,now()));refresh(true)},'primary'));
+   if(next!=='Back to topics')actions.append(button('Back to topics',()=>{update(nextAdaptive(state));refresh(true)}));
+   feedback.append(el('h4',status,record.correct&&!record.assisted?'ps-extended-pass':'ps-extended-review'),actions,el('p','Your answer: '+record.response));
+   if(topic.demonstrated)feedback.append(el('p','Transfer check passed for these examples.'+(topic.due?' Another example is ready for review.':Number.isFinite(topic.nextDue)?' The next scheduled review is '+reviewWaitText(topic.nextDue,at)+'.':''),'ps-lesson-result'));
+   else feedback.append(el('p',topic.ready.length?'Try another example while recently answered items wait; assisted or incorrect answers still need an unaided response.':'These examples are waiting before repetition. You can practise another topic or continue your course.','ps-lesson-meta'));
+   feedback.append(answerBlock(task));content.append(feedback);
   }else{
    const quote=el('p',task.stimulus,'pi ps-chapter-example');quote.lang='pi';content.append(quote);
    const form=el('form','','ps-extended-form'),controls=el('div','','ps-extended-controls');

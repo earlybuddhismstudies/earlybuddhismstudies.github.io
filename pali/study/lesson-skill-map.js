@@ -2,7 +2,7 @@
 // A source segment and exact surface identify each occurrence. The reader,
 // contextual analyses, ranked deck, and inflection table remain authoritative.
 // This layer contains no independent dictionary or progress record.
-import {readingKey} from './reading-notes.js?v=resume-1';
+import {readingKey} from './reading-notes.js?v=course-reviews-3';
 import {normalize,wordId,formId,isWaitingForReview} from '../../assets/pali-learning.js?v=course-foundations-2';
 
 export const lessonAnchors={

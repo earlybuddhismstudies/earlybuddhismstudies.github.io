@@ -1,4 +1,4 @@
-import {guidedReviewSummary,uniqueSkills} from './lesson-skill-map.js?v=course-foundations-2';
+import {guidedReviewSummary,uniqueSkills} from './lesson-skill-map.js?v=course-reviews-3';
 import {reviewDelayMinutes} from '../../assets/pali-learning.js?v=course-foundations-2';
 const el=(tag,text='',cls='')=>{const n=document.createElement(tag);n.textContent=text;n.className=cls;return n};
 const button=(text,action,cls='')=>{const b=el('button',text,cls);b.type='button';b.onclick=action;return b};

@@ -72,7 +72,10 @@ test('an incorrect response must be resolved; saved drafts and feedback are not 
  const wrong=t.kind==='choice'?t.choices.find(x=>x!==t.answer):'wrong';
  s=selectAdaptive(s,wrong);assert.deepEqual(normalizeAdaptive(JSON.parse(JSON.stringify(s))),s);
  s=submitAdaptive(s,2);assert.equal(s.results[t.id].correct,false);assert.equal(status(ev,s).need,true);assert.equal(status(ev,s).demonstrated,false);s=nextAdaptive(s);
- for(let i=0;i<8&&!status(ev,s).demonstrated;i++)s=correct(ev,s,'instrumental',3+i);
+ for(let i=0;i<3;i++)s=correct(ev,s,'instrumental',3+i);
+ assert.equal(status(ev,s).demonstrated,false);
+ assert.equal(startAdaptive(ev,s,'instrumental',120001).active,null);
+ s=correct(ev,s,'instrumental',120002);
  assert.equal(status(ev,s).demonstrated,true);assert.equal(s.results[t.id].correct,true);assert.ok(s.results[t.id].attempts>=2);
  assert.equal(gradeAdaptive({kind:'type',answer:'dukkhaṁ'},'dukkhaṃ'),true);assert.equal(gradeAdaptive({kind:'type',answer:'dukkhā'},'dukkha'),false);
 });

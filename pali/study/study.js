@@ -3,8 +3,8 @@ import {nikayaForms,resolveRef,matchesRef,containsRef} from '/assets/nikaya-form
 import {occurrences} from '/assets/mn-forms.js';
 import {concordance} from '/assets/pali-concordance.js';
 import {action,icon,focusMode} from '/assets/pali-shell.js?v=warm-rail-1';
-import {curriculum,suttaPaths,segments,guidedLines,grammarEligible,orderEligible,vocabularyEligible,sourceAbbreviated,label as grammarLabel} from './curriculum.js?v=course-foundations-2';
-import {notes,translationHint,readingKey,readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=resume-1';
+import {curriculum,suttaPaths,segments,guidedLines,grammarEligible,orderEligible,vocabularyEligible,sourceAbbreviated,label as grammarLabel} from './curriculum.js?v=course-reviews-3';
+import {notes,translationHint,readingKey,readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=course-reviews-3';
 import {record,historyFor,wordId,grammarId,stage,nextGap,setManualMastery,isManuallyMastered} from '/assets/pali-learning.js?v=course-foundations-2';
 import {data,openStudy,lookup,verses,norm,words} from '/assets/pali-db.js';
 import {createAnswerExercise} from './course-exercise.js?v=spaced-repetition-3';
@@ -13,19 +13,20 @@ import {guidedLessons} from './guided-lessons.js?v=language-only-1';
 import {fullReadingLessons} from './advanced-course-data.js?v=verse-1';
 import {intermediateLessons} from './intermediate-course-data.js?v=2';
 import {activeTrack,trackLessons,initializeCourseTrack,selectCourseTrack} from './course-track.js?v=3';
-import {buildIntermediateBanks,buildAdvancedBanks} from './intermediate-word-banks.js?v=course-foundations-2';
+import {buildIntermediateBanks,buildAdvancedBanks} from './intermediate-word-banks.js?v=course-reviews-3';
 import {courseTracks} from './course-outline.js?v=verse-1';
 const allGuidedLessons=[...guidedLessons,...intermediateLessons,...fullReadingLessons];
-import {normalizeLessonSession,startLessonSession,lessonQuestion} from './lesson-session.js?v=course-foundations-2';
-import {lessonCourseProgress,recommendedLesson,followingLesson,skipLesson,restoreLesson} from './lesson-course.js?v=course-foundations-2';
-import {createCourseOverview,createLessonOverview,createGuidedLesson,lessonSources} from './guided-lesson-ui.js?v=course-foundations-2';
-import {buildGuidedBanks,introducedSkills,guidedReviewSummary,uniqueSkills,skillAssessmentEvents} from './lesson-skill-map.js?v=course-foundations-2';
-import {createLessonWordBank} from './lesson-skill-ui.js?v=course-foundations-2';
-import {courseGrammarEvidence} from './adaptive-grammar.js?v=course-foundations-2';
-import {buildAdaptiveWordPool} from './adaptive-word-practice.js?v=course-foundations-2';
-import {createAdaptiveWordPanel} from './adaptive-word-ui.js?v=course-foundations-2';
-import {createAdaptiveGrammarPanel} from './adaptive-grammar-ui.js?v=course-foundations-2';
-import {createTypedInflectionExercise} from './typed-inflection-ui.js?v=course-foundations-2';
+import {normalizeLessonSession,startLessonSession,lessonQuestion} from './lesson-session.js?v=course-reviews-3';
+import {lessonCourseProgress,recommendedLesson,followingLesson,skipLesson,restoreLesson} from './lesson-course.js?v=course-reviews-3';
+import {createCourseOverview,createLessonOverview,createGuidedLesson,lessonSources} from './guided-lesson-ui.js?v=course-reviews-3';
+import {buildGuidedBanks,introducedSkills,guidedReviewSummary,uniqueSkills,skillAssessmentEvents} from './lesson-skill-map.js?v=course-reviews-3';
+import {createLessonWordBank} from './lesson-skill-ui.js?v=course-reviews-3';
+import {courseGrammarEvidence} from './adaptive-grammar.js?v=course-reviews-3';
+import {buildAdaptiveWordPool} from './adaptive-word-practice.js?v=course-reviews-3';
+import {createAdaptiveWordPanel} from './adaptive-word-ui.js?v=course-reviews-3';
+import {createAdaptiveGrammarPanel} from './adaptive-grammar-ui.js?v=course-reviews-3';
+import {createTypedInflectionExercise} from './typed-inflection-ui.js?v=course-reviews-3';
+import {createChapterReviewPanel,openChapterReview} from './chapter-review.js?v=course-reviews-3';
 const $=id=>document.getElementById(id),app=$('app'),source=$('source');
 const params=new URLSearchParams(location.search);
 const tools={home:'Overview',course:'Guided course',lesson:'Course unit',practice:'Skill practice',studio:'Sutta Reading',knowledge:'My knowledge',read:'Reading trainer',words:'Personal vocabulary',ready:'Reading readiness',grammar:'Grammar',build:'Sentence builder',translate:'Translation',listen:'Listening'};
@@ -467,6 +468,13 @@ function openLesson(id,start=false){
  state.lessonId=id;save();
  if(tab==='lesson')renderLesson();else location.hash='lesson';
 }
+function launchChapterReview(id){
+ const row=courseProgress().find(item=>item.lesson.id===id);
+ if(!row||row.skipped||row.session?.phase!=='complete')return;
+ const session=openChapterReview(row.lesson,row.session);
+ saveLessonSession(session,id);
+ if(tab==='lesson')renderLesson();else location.hash='lesson';
+}
 function restoreCourseUnit(id,open=false){
  state.lessonSkipped=restoreLesson(state.lessonSkipped,id);lessonNotice=null;state.lessonId=id;save();
  if(open)openLesson(id);else render();
@@ -498,9 +506,10 @@ function courseReviewItems(progress=lessonCourseProgress(allGuidedLessons,state.
 function courseHelpContent(){
  const help=node('div','','ps-course-help-content');
  help.append(p('Read the chapter, then practise with early Buddhist texts. You can choose any level or unit.'),
-  p('Core questions lead into writing, grammar, reconstruction and translation. Missed or assisted answers return for practice. Free translations and original Pāli responses are self-reviewed against source models.'),
+  p('Core questions lead into writing, grammar, reconstruction and translation. The first repeat is available after about two minutes; further correct recall increases the interval. Mistakes and assisted answers bring the next attempt closer again. Work on other exercises while a recent answer waits.'),
+  p('Chapter review, vocabulary, written forms and grammar use the same increasing review intervals. Free translations, analyses and original Pāli responses are self-reviewed against source models and receive no automatic correctness score.'),
   p('Move on whenever you choose, or skip a unit and return later. Your answers are kept. Skipping does not count as completion.'),
-  p('Review brings together vocabulary, written forms and grammar from your studies. The chapter word banks and skill practice share the same learning record. Chapter completion is separate from skill mastery.'),
+  p('Open Review to find ready chapter questions, vocabulary, written forms and grammar. Use Check for ready reviews when a waiting interval has passed. Completed first rounds stay completed; chapter completion is separate from skill mastery.'),
   p('Your course and skill records are saved for the current profile in this browser.'));
  return help;
 }
@@ -521,9 +530,10 @@ function course(){
   onChange:next=>{state.adaptiveWordPractice=next;return save()},onAssess:assessWord,onStudy:(item,at)=>assessWord(item,{correct:false,assisted:true},at),
   onPostpone:(item,at)=>{Object.assign(wordDeferred,postponeCourseItems(wordDeferred,[item],at));state.courseDeferred=wordDeferred;save()}});
  const adaptivePanel=createAdaptiveGrammarPanel({evidence:courseGrammarEvidence(allGuidedLessons,state.lessonSessions,state.lessonHistory,state.lessonSkipped),raw:state.adaptiveGrammar,onChange:next=>{state.adaptiveGrammar=next;save()}});
+ const chapterPanel=createChapterReviewPanel({progress,onReview:launchChapterReview});
  showLessonNotice();
  const tracks=courseTracks.map(track=>({track,completed:lessonCourseProgress(trackLessons(allGuidedLessons,track),state.lessonSessions,state.lessonHistory,state.lessonSkipped).filter(row=>row.completed).length}));
- add(createCourseOverview({progress,lesson,reviewPanel,adaptivePanel,courseHelp:courseHelpContent(),track:activeTrack(state),tracks,onTrack:id=>{lessonNotice=null;selectCourseTrack(state,id);save();render()},onChoose:id=>{lessonNotice=null;openLesson(id)},onContinue:()=>{if(lesson)openLesson(lesson.id,true)},onSkip:skipCourseUnit,onRestore:restoreCourseUnit}));
+ add(createCourseOverview({progress,lesson,reviewPanel,adaptivePanel,chapterPanel,courseHelp:courseHelpContent(),track:activeTrack(state),tracks,onTrack:id=>{lessonNotice=null;selectCourseTrack(state,id);save();render()},onChoose:id=>{lessonNotice=null;openLesson(id)},onContinue:()=>{if(lesson)openLesson(lesson.id,true)},onSkip:skipCourseUnit,onRestore:restoreCourseUnit}));
  syncCourseHomeSupport();
 }
 function lesson(){
