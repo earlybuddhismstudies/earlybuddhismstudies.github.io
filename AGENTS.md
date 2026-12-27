@@ -1,3 +1,6 @@
+
+## Research modes
+Normal continuation uses the targeted mode: inspect only the selected concept dossier and changed dependencies. Use full mode only at a publication milestone or when a research question explicitly requires corpus-wide revalidation. Targeted mode never lowers the evidence standard; it limits rereading to unaffected material.
 # Early Buddhism Wiki — ongoing research maintenance
 When updating a concept study or carrying out research on the project's theses, also review `research.html` (Research Findings). Update the relevant thesis's evidence, qualifications, counterevidence and status whenever the new work changes the conclusion. Add a new stable ID for a genuinely new thesis, keep earlier IDs and record substantive revisions in the page's revision log. Keep theme totals, overall totals and status counts synchronized, and change the last-reviewed date when updating the research findings.
 
