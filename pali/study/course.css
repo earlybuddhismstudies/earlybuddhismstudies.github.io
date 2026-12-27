@@ -768,3 +768,38 @@ body[data-view=course] #workspace .ps-course-extras>.ps-adaptive-word-review{
  padding-top:.8rem;
  border-top:1px solid var(--ps-rule);
 }
+
+/* After an answer, keep the next-step action in reach without scrolling to the
+   bottom of the explanation. The action stays in document flow before help. */
+body[data-view=course] #workspace .ps-course-next{
+ position:sticky;
+ bottom:.65rem;
+ z-index:6;
+ width:fit-content;
+ max-width:100%;
+ margin:.75rem 0 1rem;
+ padding:.45rem;
+ border:1px solid var(--ps-rule);
+ border-radius:.55rem;
+ background:rgba(255,254,250,.97);
+ box-shadow:0 3px 14px rgba(55,43,24,.12);
+ backdrop-filter:blur(8px);
+}
+body[data-view=course] #workspace .ps-course-next>button{
+ min-height:3rem;
+ padding:.7rem 1.4rem;
+}
+body[data-view=course] #workspace .ps-typed-inflection>button.primary{
+ position:sticky;
+ bottom:.65rem;
+ z-index:6;
+ display:block;
+ width:fit-content;
+ max-width:100%;
+ margin:.75rem 0 1rem;
+ padding:.7rem 1.4rem;
+ border:1px solid var(--ps-rule);
+ border-radius:.55rem;
+ background:var(--ps-gold);
+ box-shadow:0 3px 14px rgba(55,43,24,.12);
+}
