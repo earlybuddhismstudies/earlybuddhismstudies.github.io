@@ -33,6 +33,7 @@ class DecisionPacketTests(unittest.TestCase):
             self.assertGreaterEqual(packet["counts"]["decision_items"], 2)
             self.assertLess((out / "ai-decision-packet.json").stat().st_size, 8000)
             self.assertIn("Read only this packet first", packet["instruction"])
+            self.assertEqual(packet["source_policy"]["external_search"], "blocked_until_local_gap")
 
 
 if __name__ == "__main__":
