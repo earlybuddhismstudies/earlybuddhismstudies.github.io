@@ -15,7 +15,7 @@ export function siteCurrent(p){
  if(p.startsWith('/pali/')||p.startsWith('/dhammapada'))return '/pali/';
  if(p.startsWith('/study/')||p==='/concepts-archive.html')return '/concepts.html';
  if(p.startsWith('/texts/') && p!=='/texts/dhamma-path.html')return '/texts/sutta-studies.html';
- if(/^\/(vinaya-ethical-purification|from-the-gross-to-the-subtle|ethical-purification-to-jhana|hearing-dhamma-stream-entry|buddha|people|world-|rejected-|women-|lay-|faq)/.test(p))return '/thematic-studies.html';
+ if(/^\/(vinaya-ethical-purification|from-the-gross-to-the-subtle|ethical-purification-to-jhana|ethical-purification-in-early-buddhism|hearing-dhamma-stream-entry|buddha|people|world-|rejected-|women-|lay-|faq)/.test(p))return '/thematic-studies.html';
  return p;
 }
 function make(tag,cls,txt){
@@ -228,6 +228,7 @@ function homeQuote(){
 }
 // Individual Textual Studies. Other text pages retain the grove.
 const themeArt = new Map([
+ ["/ethical-purification-in-early-buddhism.html","Symbolic drawing of a seated man offering a bowl of water to a weary traveller, while a deer drinks in the background."],
  ['/from-the-gross-to-the-subtle.html', 'A gold washer carefully separates stones and finer sediment from gold in a shallow pan beside a stream; inspired by AN 3.101'],
  ['/vinaya-ethical-purification.html', 'Two monks sit respectfully in conversation, symbolizing acknowledgment of a fault and guidance in continued training'],
  ['/hearing-dhamma-stream-entry.html', 'An illustration inspired by MN 56: Upāli sits respectfully before the Buddha, listening to the Dhamma'],
