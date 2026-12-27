@@ -2,7 +2,7 @@
 // Run with: node --test scripts/test-course-queue.mjs
 import assert from 'node:assert/strict';
 import {test} from 'node:test';
-import {stage,record as recordLearning} from '../assets/pali-learning.js';
+import {stage,record as recordLearning,reviewDelayMinutes,historyFor} from '../assets/pali-learning.js';
 import {deferredCourseItems,nextCourseItem,postponeCourseItems,resumeCourseItems} from '../pali/study/course-queue.js';
 
 const NOW=1800000000000,DAY=86400000;
@@ -10,6 +10,12 @@ const alphabet=Object.freeze([{id:'letter:a'},{id:'letter:ā'},{id:'letter:i'}].
 const vocabulary=Object.freeze([{id:'word:1'},{id:'word:2'}].map(Object.freeze));
 const queue=Object.freeze([...alphabet,...vocabulary]);
 const unseen=()=> 'Unseen';
+function withStorage(fn){
+ const original=globalThis.localStorage,data={};
+ Object.defineProperties(data,{getItem:{value:key=>data[key]??null},setItem:{value:(key,value)=>{data[key]=value}}});
+ globalThis.localStorage=data;
+ try{return fn(data)}finally{globalThis.localStorage=original}
+}
 
 test('postponing the alphabet advances directly to vocabulary for 24 hours',()=>{
  const paused=postponeCourseItems({},alphabet,NOW);
@@ -95,11 +101,13 @@ test('pausing preserves unrelated data and never mutates course items or learnin
 });
 
 
-test('a first successful answer waits one day and does not immediately repeat',()=>{
+test('a first successful answer waits two minutes and does not immediately repeat',()=>withStorage(()=>{
+ const delay=2*60000;
  const first=recordLearning('test','form:1:nom:type','pass','test',NOW);
- assert.equal(first.due,NOW+DAY);
+ assert.equal(first.due,NOW+delay);
  assert.equal(stage(first,false,NOW),'Recognised');
- assert.equal(stage(first,false,NOW+DAY),'Review due');
+ assert.equal(stage(first,false,NOW+delay-1),'Recognised');
+ assert.equal(stage(first,false,NOW+delay),'Review due');
  const items=[{id:'one'},{id:'two'},{id:'three'}];
  const history={one:first};
  const status=x=>stage(history[x.id],false,NOW);
@@ -108,8 +116,8 @@ test('a first successful answer waits one day and does not immediately repeat',(
  assert.equal(nextCourseItem(items,status,{},'two',NOW),items[2]);
  history.three=recordLearning('test','form:3:nom:type','pass','test',NOW);
  assert.equal(nextCourseItem(items,status,{},'three',NOW),undefined);
- assert.equal(nextCourseItem(items,x=>stage(history[x.id],false,NOW+DAY),{},undefined,NOW+DAY),items[0]);
-});
+ assert.equal(nextCourseItem(items,x=>stage(history[x.id],false,NOW+delay),{},undefined,NOW+delay),items[0]);
+}));
 
 
 test('short spaced intervals lengthen with successful recall and reset after a miss',()=>{
@@ -125,3 +133,49 @@ test('short spaced intervals lengthen with successful recall and reset after a m
  assert.equal(stage(missed,false,now),'Cooling down');
  assert.equal(stage(missed,false,now+2*60000),'Review due');
 });
+
+test('a recorded series spaces successful recall further apart and a miss restarts the short interval',()=>withStorage(()=>{
+ let at=NOW,latest;
+ for(const delay of [2,8,30,120,1440,4320,10080,10080]){
+  latest=recordLearning('series','word:42','pass','test',at);
+  assert.equal(latest.due,at+delay*60000);
+  assert.notEqual(stage(latest,false,latest.due-1),'Review due');
+  assert.equal(stage(latest,false,latest.due),'Review due');at=latest.due;
+ }
+ const missed=recordLearning('series','word:42','miss','test',at);
+ assert.equal(missed.attempts,9);assert.equal(missed.streak,0);assert.equal(missed.due,at+120000);
+ assert.equal(stage(missed,false,at),'Cooling down');
+ const recovery=recordLearning('series','word:42','pass','test',missed.due);
+ assert.equal(recovery.streak,1);assert.equal(recovery.due,missed.due+120000);
+}));
+
+test('old first-pass word and form delays shorten once without guessing from a later study timestamp',()=>withStorage(store=>{
+ const old={seen:true,attempts:1,streak:1,due:NOW+DAY,source:'Reader',last:NOW-10,studied:true};
+ for(const id of ['word:1','meaning:context','form:1:nom:type'])store.setItem('ebs-skills-v1/legacy/'+id,JSON.stringify(old));
+ const migrated=historyFor('legacy',NOW);
+ for(const [id,entry] of migrated){
+  assert.deepEqual(entry,{...old,due:NOW+120000,reviewScheduleVersion:2});
+  assert.deepEqual(JSON.parse(store.getItem('ebs-skills-v1/legacy/'+id)),entry);
+ }
+ assert.deepEqual(historyFor('legacy',NOW+60000),migrated,'reloading never moves the new deadline');
+ assert.equal(stage(historyFor('legacy',NOW+120000).get('word:1'),false,NOW+120000),'Review due');
+}));
+
+test('migration preserves current schedules, prior mastery, mature evidence, due items and other skill families',()=>withStorage(store=>{
+ const old={attempts:1,streak:1,due:NOW+DAY,last:NOW-1234};
+ const records={
+  'word:short':{...old,due:NOW+60000},'word:overdue':{...old,due:NOW-1},
+  'word:current':{...old,reviewScheduleVersion:2},'word:manual':{...old,manualMastery:{at:NOW-1,source:'Self-assessment'}},
+  'word:mastered':{...old,attempts:2,streak:2},'word:missed':{...old,attempts:3,streak:0},
+  'grammar:example':old,'letter:a':old
+ };
+ for(const [id,entry] of Object.entries(records))store.setItem('ebs-skills-v1/legacy/'+id,JSON.stringify(entry));
+ assert.deepEqual(Object.fromEntries(historyFor('legacy',NOW)),records);
+ assert.equal(historyFor('another-profile',NOW).size,0);
+}));
+
+test('a malformed history entry cannot hide unrelated saved skills',()=>withStorage(store=>{
+ store.setItem('ebs-skills-v1/profile/broken','{');
+ store.setItem('ebs-skills-v1/profile/word:1',JSON.stringify({attempts:1,streak:1,due:NOW-1}));
+ assert.deepEqual([...historyFor('profile',NOW).keys()],['word:1']);
+}));

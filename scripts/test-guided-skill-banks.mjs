@@ -73,9 +73,9 @@ test('the existing profile ledger schedules recall, misses and manual mastery wi
  assert.deepEqual(summary.review.map(x=>x.id),[item.id]);assert.deepEqual(summary.fresh.map(x=>x.id),[form.id]);assert.equal(summary.total,2);
  const paused=guidedReviewSummary([item,form],x=>status(x,now+3*day+1),{[item.id]:now+4*day},now+3*day+1);
  assert.equal(paused.review.length,0);assert.equal(paused.paused,1);
- record(uid,item.id,'miss','Course word bank',now+4*day);assert.equal(status(item,now+4*day),'Practising');
+ record(uid,item.id,'miss','Course word bank',now+4*day);assert.equal(status(item,now+4*day),'Cooling down');
  setManualMastery(uid,item.id,true,'Self-assessment',now+4*day);assert.equal(status(item),'Mastered');
- setManualMastery(uid,item.id,false);assert.equal(status(item),'Practising');
+ setManualMastery(uid,item.id,false);assert.equal(status(item),'Cooling down');
  assert.equal(historyFor(other).size,0);
  for(const e of skillAssessmentEvents(form,{correct:true,assisted:false}))record(uid,e.id,e.event,'Typed inflection',now);
  assert.equal(historyFor(uid).get(form.id).streak,1);assert.equal(historyFor(uid).get(form.choiceId).streak,1);

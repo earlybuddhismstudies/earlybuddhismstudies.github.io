@@ -1,13 +1,14 @@
 import {createAnswerExercise} from './course-exercise.js?v=spaced-repetition-3';
-import {lessonQuestion,selectLessonAnswer,revealLessonHelp,submitLessonAnswer,continueLessonSession,lessonSessionSummary} from './lesson-session.js?v=verse-1';
+import {lessonQuestion,selectLessonAnswer,revealLessonHelp,submitLessonAnswer,continueLessonSession,lessonSessionSummary} from './lesson-session.js?v=course-foundations-2';
 import {courseStages,stageForLesson} from './course-outline.js?v=verse-1';
 import {createStepDepth} from './lesson-material.js?v=coursebook-1';
 
 import {foundationChapters} from './lesson-chapter-foundations.js?v=1';
+import {foundationWorkshops} from './lesson-foundation-workshops.js?v=course-foundations-2';
 import {advancedChapters} from './lesson-chapter-advanced.js?v=1';
-import {exercisesFor,exerciseSourceUrl} from './lesson-exercise-bank.js?v=verse-1';
-import {extendedProgress,nextExtended,chooseExtendedExercise,selectExtended,assistExtended,submitExtended,advanceExtended,reviseExtended,pauseExtended} from './lesson-extended.js?v=verse-1';
-import {createExtendedExercise} from './lesson-extended-ui.js?v=verse-1';
+import {exercisesFor,exerciseSourceUrl} from './lesson-exercise-bank.js?v=course-foundations-2';
+import {extendedProgress,nextExtended,chooseExtendedExercise,selectExtended,assistExtended,submitExtended,advanceExtended,reviseExtended,pauseExtended} from './lesson-extended.js?v=course-foundations-2';
+import {createExtendedExercise} from './lesson-extended-ui.js?v=course-foundations-2';
 import {intermediateChapters} from './intermediate-course-data.js?v=2';
 import {advancedTranslation} from './advanced-source-texts.js?v=verse-1';
 import {fullReadingChapters} from './advanced-course-data.js?v=verse-1';
@@ -112,6 +113,34 @@ function chapterSupplement(lesson,data=foundationChapters[lesson.id]||advancedCh
  if(data.links){const list=el('ul');for(const item of data.links){const li=el('li');li.append(link(item.label,item.url));list.append(li)}section.append(list)}
  const takeaway=el('aside','','ps-foundation-takeaway');takeaway.append(el('h4','Reading method'),el('p',data.takeaway));section.append(takeaway);return section;
 }
+function foundationWorkshop(lesson){
+ const data=foundationWorkshops[lesson.id];if(!data)return null;
+ const section=el('section','','ps-chapter-section ps-foundation-study');
+ const citation=ref=>link(ref.replace(/^mn/,'MN ').replace(/^an/,'AN ').replace(':',' · '),exerciseSourceUrl(ref));
+ section.append(el('h3',data.title));
+ for(const paragraph of data.paragraphs)section.append(el('p',paragraph));
+ for(const part of data.sections){
+  const step=el('section','','ps-lesson-reference-step ps-lesson-depth-content');step.append(el('h4',part.title));
+  for(const paragraph of part.paragraphs)step.append(el('p',paragraph));
+  const sources=el('p','','ps-lesson-source');sources.append('Sources: ');
+  for(const [index,ref] of part.refs.entries()){if(index)sources.append(' · ');sources.append(citation(ref))}
+  step.append(sources);
+  if(part.examples?.length){
+   const examples=el('dl','','ps-lesson-examples');
+   for(const example of part.examples){
+    const pali=el('dt',example.pali,'pi');pali.lang='pi';
+    const detail=el('dd');detail.append(el('p',example.gloss,'ps-lesson-translation'));
+    const note=el('p','','ps-lesson-example-note');note.append('EBS reading aid · ',citation(example.ref));
+    if(example.note)note.append(' · '+example.note);
+    detail.append(note);examples.append(pali,detail);
+   }
+   step.append(examples);
+  }
+  section.append(step);
+ }
+ const takeaway=el('aside','','ps-foundation-takeaway');takeaway.append(el('h4','Reading method'),el('p',data.takeaway));section.append(takeaway);
+ return section;
+}
 function chapter(lesson,focus=false,wordBank){
  const article=el('article','','ps-lesson-chapter');
  const heading=el('h2','Study the lesson');if(focus){heading.id='lesson-heading';heading.tabIndex=-1}
@@ -128,6 +157,7 @@ function chapter(lesson,focus=false,wordBank){
   example.append(source(lesson,true));article.append(example);
  }
  const supplement=chapterSupplement(lesson);if(supplement)article.append(supplement);
+ const foundationPractice=foundationWorkshop(lesson);if(foundationPractice)article.append(foundationPractice);
  if(workshopChapters[lesson.id])article.append(chapterSupplement(lesson,workshopChapters[lesson.id]));
  for(const step of lesson.steps){
   const part=el('section','','ps-chapter-section');part.append(el('h3',step.title));

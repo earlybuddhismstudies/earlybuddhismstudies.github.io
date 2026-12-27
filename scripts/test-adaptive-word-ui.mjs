@@ -40,7 +40,7 @@ function harness({pool=[...words,formItem],raw,uid='profile',deferred={},assess=
  const status=item=>stage(ledger.get(item.id),false,now);
  const write=(item,outcome,at)=>{for(const e of skillAssessmentEvents(item,outcome)){const entry=record(uid,e.id,e.event,'Adaptive test',at);if(entry)ledger.set(e.id,entry)}};
  const render=()=>panel=createAdaptiveWordPanel({pool,status,ledger,deferred,raw:saved,now:()=>now++,onChange:state=>{if(save)saved=structuredClone(state);return save},onAssess:(item,outcome,at)=>{assessments.push({id:item.id,...outcome});if(assess)write(item,outcome,at);return assess},onStudy:(item,at)=>{studies.push(item.id);write(item,{correct:false,assisted:true},at)},onPostpone:(item,at)=>Object.assign(deferred,postponeCourseItems(deferred,[item],at))});
- return {render,get panel(){return panel},get saved(){return saved},ledger,assessments,studies,deferred,pool,uid};
+ return {render,setNow:at=>{now=at},get panel(){return panel},get saved(){return saved},ledger,assessments,studies,deferred,pool,uid};
 }
 async function withDOM(fn){const document=globalThis.document,storage=globalThis.localStorage;globalThis.document={createElement:tag=>new Element(tag)};globalThis.localStorage=memoryStorage();try{await fn()}finally{globalThis.document=document;globalThis.localStorage=storage}}
 const chooseCorrect=h=>{const id=h.saved.active.id,radio=nodes(h.panel,n=>n.type==='radio'&&n.value===id)[0];assert.ok(radio);radio.onchange()};
@@ -113,7 +113,7 @@ test('saved question drafts yield to later shared pauses or mastery marks',()=>w
   if(reason==='pause')h.deferred[formItem.id]=5000000;
   else h.ledger.set(formItem.id,{manualMastery:{at:999}});
   h.render();assert.equal(h.saved.active,null);assert.equal(nodes(h.panel,n=>n.id==='adaptive-word-answer').length,0);assert.equal(h.assessments.length,0);
-  assert.ok(find(h.panel,reason==='pause'?'All remaining items in this selection are paused.':'You are up to date in this selection. Due items will return automatically.'));
+  assert.ok(find(h.panel,reason==='pause'?'All remaining items in this selection are paused.':'No practice is due in this selection.'));
  }
 }));
 
@@ -134,4 +134,37 @@ test('middle-clicking a cited source is assisted once; other auxiliary buttons d
  link.dispatch('auxclick',{button:1});link.dispatch('auxclick',{button:1});link.dispatch('click');
  assert.equal(h.saved.active.assisted,true);assert.equal(h.studies.length,1);
  type(h).value='maggaṁ';type(h).oninput();submit(h.panel);assert.equal(h.assessments[0].assisted,true);assert.equal(h.ledger.get(formItem.id).attempts,undefined);assert.equal(h.ledger.has(formItem.choiceId),false);
+}));
+
+test('two completed answers lead to a timed waiting state and checking at the due time resumes practice',()=>withDOM(()=>{
+ const h=harness({pool:words.slice(0,2)});h.render();click(h.panel,'Start adaptive practice');const first=h.saved.active.id;
+ chooseCorrect(h);submit(h.panel);
+ const firstDue=h.ledger.get(first).due;
+ assert.ok([...walk(h.panel)].indexOf(find(h.panel,'Next exercise'))<[...walk(h.panel)].findIndex(n=>n.className==='ps-extended-solution'),'next control precedes the long explanation');
+ click(h.panel,'Next exercise');assert.notEqual(h.saved.active.id,first);chooseCorrect(h);submit(h.panel);click(h.panel,'Next exercise');
+ assert.equal(h.saved.active,null);assert.equal(h.assessments.length,2);
+ assert.equal(find(h.panel,'Start adaptive practice'),undefined);
+ assert.ok(find(h.panel,'Your recent answers are resting before the next review. Continue with another course unit in the meantime.'));
+ assert.ok(nodes(h.panel,n=>n.textContent.startsWith('Next available review in about 2 minutes.')).length);
+ click(h.panel,'Check for ready reviews');assert.equal(h.saved.active,null);assert.equal(find(h.panel,'Start adaptive practice'),undefined);
+ h.setNow(firstDue);click(h.panel,'Check for ready reviews');assert.ok(find(h.panel,'Start adaptive practice'));click(h.panel,'Start adaptive practice');
+ assert.equal(h.saved.active.id,first);assert.equal(h.assessments.length,2);
+ chooseCorrect(h);submit(h.panel);assert.equal(h.ledger.get(first).streak,2);assert.ok(h.ledger.get(first).due>=firstDue+480000);
+}));
+
+test('a failed single written form waits before retrying and never generates a premature fallback',()=>withDOM(()=>{
+ const h=harness({pool:[formItem]});h.render();click(h.panel,'Start adaptive practice');type(h).value='maggo';type(h).oninput();submit(h.panel);
+ assert.equal(h.assessments[0].correct,false);const due=h.ledger.get(formItem.id).due;
+ assert.ok(find(h.panel,'Review this item again after a short gap.'));click(h.panel,'Next exercise');
+ assert.equal(h.saved.active,null);assert.equal(find(h.panel,'Start adaptive practice'),undefined);
+ h.render();assert.equal(h.saved.active,null);assert.equal(h.assessments.length,1);
+ h.setNow(due);click(h.panel,'Check for ready reviews');click(h.panel,'Start adaptive practice');assert.equal(h.saved.active.id,formItem.id);assert.equal(h.assessments.length,1);
+}));
+
+test('saved questions respect later assessed cooldowns while feedback remains read-only',()=>withDOM(()=>{
+ for(const streak of [0,1]){
+  const h=harness({pool:[formItem],uid:'cooldown-'+streak});h.render();click(h.panel,'Start adaptive practice');type(h).value='magg';type(h).oninput();
+  h.ledger.set(formItem.id,{attempts:1,streak,due:130000});h.render();
+  assert.equal(h.saved.active,null);assert.equal(type(h),undefined);assert.equal(h.assessments.length,0);assert.ok(find(h.panel,'Check for ready reviews'));
+ }
 }));

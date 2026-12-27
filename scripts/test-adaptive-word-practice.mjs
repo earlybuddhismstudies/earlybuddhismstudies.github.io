@@ -4,7 +4,7 @@ import {readFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {buildAdaptiveWordPool,adaptiveWordSummary,nextAdaptiveWord,chooseWordContext,wordTaskOptions,maskWordContext,wordGlossesOverlap,hasAssessedWordMiss} from '../pali/study/adaptive-word-practice.js';
-import {buildGuidedBanks,introducedSkills,skillAssessmentEvents,acceptsInflection} from '../pali/study/lesson-skill-map.js';
+import {buildGuidedBanks,introducedSkills,skillAssessmentEvents,acceptsInflection,guidedReviewSummary} from '../pali/study/lesson-skill-map.js';
 import {buildIntermediateBanks,buildAdvancedBanks} from '../pali/study/intermediate-word-banks.js';
 import {guidedLessons} from '../pali/study/guided-lessons.js';
 import {intermediateLessons} from '../pali/study/intermediate-course-data.js';
@@ -73,15 +73,17 @@ test('same headword rank cannot attach the wrong case or mood to written-form pr
  assert.deepEqual(actual[0].contexts.map(c=>c.ref),['a:1.1']);assert.deepEqual(actual[1].contexts.map(c=>c.ref),['b:2.1']);
 });
 
-test('misses, overdue reviews and recognition use existing ledger evidence while mastery and deferrals remain authoritative',()=>{
+test('due misses and reviews use existing evidence while cooldown, mastery and deferrals remain authoritative',()=>{
  const now=1000000,items=['new','studied','recognised','due','miss','manual','legacy','paused'].map(id=>simple(id));
  const ledger=new Map([
-  ['studied',{studied:true,last:3}],['recognised',{attempts:1,streak:1,due:4}],['due',{attempts:4,streak:2,due:5}],
+  ['studied',{studied:true,last:3}],['recognised',{attempts:1,streak:1,due:now+120000}],['due',{attempts:4,streak:2,due:5}],
   ['miss',{attempts:5,streak:0,due:6,last:now}],['manual',{attempts:9,streak:0,manualMastery:{at:7}}],['paused',{attempts:3,streak:0,due:8}]
  ]);
  const status=x=>stage(ledger.get(x.id),x.id==='legacy',now),deferred={paused:now+100};
  const summary=adaptiveWordSummary(items,status,ledger,deferred,'mixed',now);
  assert.equal(summary.total,8);assert.equal(summary.mastered,2);assert.equal(summary.paused,1);
+ assert.equal(summary.waiting,1);assert.deepEqual(summary.waitingItems.map(x=>x.id),['recognised']);
+ assert.ok(!summary.available.some(x=>x.id==='recognised'));
  assert.deepEqual(summary.weaknesses.map(x=>x.id),['miss']);assert.deepEqual(summary.due.map(x=>x.id),['due']);
  assert.equal(nextAdaptiveWord(items,{status,ledger,deferred,now}).id,'miss');
  assert.equal(nextAdaptiveWord(items,{status,ledger,deferred,previousId:'miss',now}).id,'due');
@@ -100,9 +102,10 @@ test('later study does not clear an assessed miss; typed forms retain the existi
  try{
   const uid='adaptive-words-test',item=pool.find(x=>x.kind==='word'),form=pool.find(x=>x.kind==='form');
   record(uid,item.id,'miss','Adaptive practice',10);record(uid,item.id,'study','Adaptive practice',100);
-  const ledger=historyFor(uid),r=ledger.get(item.id);assert.equal(r.last,100);assert.equal(r.due,10);assert.equal(hasAssessedWordMiss(r),true);
+  const ledger=historyFor(uid),r=ledger.get(item.id);assert.equal(r.last,100);assert.equal(r.due,120010);assert.equal(hasAssessedWordMiss(r),true);
   const status=x=>stage(ledger.get(x.id),false,100);
-  assert.equal(nextAdaptiveWord([item],{status,ledger,now:100}).id,item.id);
+  assert.equal(nextAdaptiveWord([item],{status,ledger,now:100}),null);
+  assert.equal(nextAdaptiveWord([item],{status:x=>stage(ledger.get(x.id),false,r.due),ledger,now:r.due}).id,item.id);
   setManualMastery(uid,item.id,true,'Self-assessment',101);
   assert.equal(nextAdaptiveWord([item],{status:x=>stage(historyFor(uid).get(x.id)),ledger:historyFor(uid),now:101}),null);
   for(const e of skillAssessmentEvents(form,{correct:true,assisted:false}))record(uid,e.id,e.event,'Adaptive practice',102);
@@ -110,6 +113,36 @@ test('later study does not clear an assessed miss; typed forms retain the existi
   assert.equal(historyFor('another-profile').size,0);
   assert.deepEqual(skillAssessmentEvents(form,{correct:true,assisted:true}),[{id:form.id,event:'study'}]);
  }finally{globalThis.localStorage=original}
+});
+
+test('a two-item review pool waits instead of cycling A, B, A, B, while other introduced work remains available',()=>{
+ const a=simple('a'),b=simple('b','form'),fresh=simple('fresh'),now=1000000;
+ const ledger=new Map([['a',{attempts:1,streak:1,due:now+120000}],['b',{attempts:1,streak:0,due:now+121000}]]);
+ const status=at=>item=>stage(ledger.get(item.id),false,at);
+ const early=adaptiveWordSummary([a,b],status(now),ledger,{},'mixed',now);
+ assert.deepEqual(early.available,[]);assert.deepEqual(early.review,[]);assert.equal(early.waiting,2);assert.equal(early.nextDue,now+120000);
+ assert.equal(nextAdaptiveWord([a,b],{status:status(now),ledger,previousId:'b',now}),null);
+ assert.equal(nextAdaptiveWord([a],{status:status(now),ledger,previousId:'a',now}),null);
+ assert.equal(nextAdaptiveWord([a,b,fresh],{status:status(now),ledger,previousId:'b',now}),fresh);
+ const guided=guidedReviewSummary([a,b,fresh],status(now),{},now);
+ assert.deepEqual(guided.available,[fresh]);assert.deepEqual(guided.review,[]);assert.deepEqual(guided.fresh,[fresh]);assert.equal(guided.waiting,2);assert.equal(guided.paused,0);
+ assert.equal(nextAdaptiveWord([a,b],{status:status(now+119999),ledger,now:now+119999}),null);
+ assert.equal(nextAdaptiveWord([a,b],{status:status(now+120000),ledger,now:now+120000}),a);
+ assert.equal(nextAdaptiveWord([a,b],{status:status(now+121000),ledger,now:now+121000}),b,'the due miss regains priority when its short interval ends');
+});
+
+test('next-review messaging includes spaced successes and respects longer explicit pauses',()=>{
+ const now=1000000,items=['first','steady','manual','paused'].map(id=>simple(id));
+ const ledger=new Map([
+  ['first',{attempts:1,streak:1,due:now+120000}],['steady',{attempts:2,streak:2,due:now+480000}],
+  ['manual',{attempts:1,streak:1,due:now+10000,manualMastery:{at:now}}],['paused',{attempts:1,streak:0,due:now+60000}]
+ ]);
+ const status=item=>stage(ledger.get(item.id),false,now),deferred={first:now+86400000,paused:now+86400000};
+ const summary=adaptiveWordSummary(items,status,ledger,deferred,'mixed',now);
+ assert.equal(summary.nextDue,now+480000);assert.equal(summary.mastered,2);assert.equal(summary.paused,2);assert.equal(summary.waiting,0);assert.deepEqual(summary.available,[]);
+ assert.deepEqual(summary.scheduledItems.map(item=>item.id),['first','steady','paused']);
+ assert.equal(adaptiveWordSummary([items[0]],status,ledger,deferred,'mixed',now).nextDue,now+86400000);
+ const guided=guidedReviewSummary(items,status,deferred,now);assert.equal(guided.paused,2);assert.equal(guided.waiting,0);assert.deepEqual(guided.available,[]);
 });
 
 test('context rotation prefers another discourse, then another segment, with stable single-context fallback',()=>{

@@ -1,11 +1,13 @@
-import {guidedReviewSummary,uniqueSkills} from './lesson-skill-map.js?v=1';
+import {guidedReviewSummary,uniqueSkills} from './lesson-skill-map.js?v=course-foundations-2';
+import {reviewDelayMinutes} from '../../assets/pali-learning.js?v=course-foundations-2';
 const el=(tag,text='',cls='')=>{const n=document.createElement(tag);n.textContent=text;n.className=cls;return n};
 const button=(text,action,cls='')=>{const b=el('button',text,cls);b.type='button';b.onclick=action;return b};
 const link=(text,href)=>Object.assign(el('a',text),{href});
 const sourceLabel=ref=>ref.replace(/^snp/,'Snp ').replace(/^mn/,'MN ').replace(/^an/,'AN ').replace(/^sn/,'SN ').replace(':',' · ');
 function statusText(summary){
- return summary.mastered+' of '+summary.total+' skills currently mastered'+(summary.paused?' · '+summary.paused+' paused':'');
+ return summary.mastered+' of '+summary.total+' skills currently mastered'+(summary.waiting?' · '+summary.waiting+' waiting for review':'')+(summary.paused?' · '+summary.paused+' paused':'');
 }
+const waitingText='Recent answers are waiting for spaced review. The first interval is '+reviewDelayMinutes('pass',1)+' minutes, with longer gaps after later correct answers. Continue another unit while you wait.';
 export function createGuidedReviewPanel({items,status,deferred,onPractice}){
  const s=guidedReviewSummary(items,status,deferred);
  const panel=el('section','','ps-course-reviews');
@@ -16,7 +18,8 @@ export function createGuidedReviewPanel({items,status,deferred,onPractice}){
  const actions=el('div','','ps-lesson-actions');
  if(s.review.length)actions.append(button('Review now · '+s.review.length,()=>onPractice(s.review),'primary'));
  if(s.fresh.length)actions.append(button('Learn words and forms · '+s.fresh.length,()=>onPractice(s.fresh),s.review.length?'':'primary'));
- if(!s.available.length)panel.append(el('p',s.paused?'No unpaused practice due right now. Manage pauses in My knowledge.':'You are up to date. Items return automatically when they are due.','ps-lesson-meta'));
+ if(s.waiting)panel.append(el('p',waitingText,'ps-lesson-meta'));
+ else if(!s.available.length)panel.append(el('p',s.paused?'No unpaused practice due right now. Manage pauses in My knowledge.':'No practice is due right now. Return here to check your reviews after another unit.','ps-lesson-meta'));
  panel.append(actions);return panel;
 }
 export function createLessonWordBank({bank,status,statusLabel,deferred,onPractice,grammarLabel,isManual,onUnmark}){
@@ -25,6 +28,7 @@ export function createLessonWordBank({bank,status,statusLabel,deferred,onPractic
  panel.append(el('h3','Word bank and forms'),el('p','Read the original forms in context. Practise their headwords and the relevant inflections here; your progress is shared with My Pāli Studies.'));
  const s=guidedReviewSummary(bank.items,status,deferred),actions=el('div','','ps-lesson-actions');
  panel.append(el('p',statusText(s),'ps-lesson-meta'));
+ if(s.waiting)panel.append(el('p',waitingText,'ps-lesson-meta'));
  if(s.available.length)actions.append(button('Practise this word bank · '+s.available.length,()=>onPractice(s.available),'primary'));
  else if(bank.items.length)actions.append(button(s.paused?'Resume a word or form':'Practise again',()=>onPractice(bank.items,bank.items[0])));
  panel.append(actions);
@@ -66,6 +70,7 @@ export function createLessonWordBank({bank,status,statusLabel,deferred,onPractic
     const stats=guidedReviewSummary(forms,status,deferred);
     const practise=stats.available.length?stats.available:forms;
     detail.append(el('p',statusText(stats),'ps-lesson-meta'),button('Practise listed forms',()=>onPractice(practise,stats.available.length?undefined:forms[0]),'primary'));
+    if(stats.waiting)detail.append(el('p',waitingText,'ps-lesson-meta'));
     const table=el('table','','ps-lesson-comparison ps-wordbank-table'),head=el('thead'),row=el('tr'),body=el('tbody');
     for(const name of ['Grammatical form','Accepted spellings','Write']){const h=el('th',name);h.scope='col';row.append(h)}head.append(row);
     for(const item of forms){

@@ -1,7 +1,7 @@
 import {grammarTopics,grammarTasks} from './adaptive-grammar-data.js?v=1';
-import {normalizeLessonSession} from './lesson-session.js?v=verse-1';
-import {exercisesFor} from './lesson-exercise-bank.js?v=verse-1';
-import {normalizeTyped} from './lesson-extended.js?v=verse-1';
+import {normalizeLessonSession} from './lesson-session.js?v=course-foundations-2';
+import {exercisesFor} from './lesson-exercise-bank.js?v=course-foundations-2';
+import {normalizeTyped} from './lesson-extended.js?v=course-foundations-2';
 
 // Explicit evidence map. Do not infer a grammatical weakness from a translation,
 // a multi-construction task, or a lexical mistake. Only clearly targeted tasks

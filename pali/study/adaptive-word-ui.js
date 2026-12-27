@@ -1,6 +1,7 @@
-import {adaptiveWordSummary,nextAdaptiveWord,chooseWordContext,wordTaskOptions,maskWordContext} from './adaptive-word-practice.js?v=1';
-import {acceptsInflection} from './lesson-skill-map.js?v=1';
-import {label as grammarLabel} from './curriculum.js?v=resume-1';
+import {adaptiveWordSummary,nextAdaptiveWord,chooseWordContext,wordTaskOptions,maskWordContext} from './adaptive-word-practice.js?v=course-foundations-2';
+import {acceptsInflection} from './lesson-skill-map.js?v=course-foundations-2';
+import {label as grammarLabel} from './curriculum.js?v=course-foundations-2';
+import {isWaitingForReview} from '../../assets/pali-learning.js?v=course-foundations-2';
 
 const el=(tag,text='',cls='')=>{const n=document.createElement(tag);n.textContent=text;n.className=cls;return n};
 const button=(text,action,cls='')=>{const b=el('button',text,cls);b.type='button';b.onclick=action;return b};
@@ -11,6 +12,13 @@ const sourceLink=context=>Object.assign(el('a',sourceLabel(context.ref)),{href:'
 const isForm=item=>item.kind==='form';
 const contextOf=(item,key)=>item.contexts.find(c=>c.key===key)||null;
 const answerFor=(item,context)=>isForm(item)?item.variants.join(' / '):item.kind==='word'?item.text+' — '+item.answer:(context?.lemma||item.t?.context?.[0]?.lemma||item.text)+' — '+item.answer;
+const waitText=(due,now)=>{
+ const minutes=Math.ceil(Math.max(0,due-now)/60000);
+ if(minutes<1)return 'now';
+ if(minutes===1)return 'in about a minute';
+ if(minutes<60)return 'in about '+minutes+' minutes';
+ const hours=Math.ceil(minutes/60);return hours<24?'in about '+hours+' hour'+(hours===1?'':'s'):'in about '+Math.ceil(hours/24)+' day'+(Math.ceil(hours/24)===1?'':'s');
+};
 
 // Only the active draft and previously shown contexts are stored here. Every
 // assessment, review date and mastery mark remains in the existing skill ledger.
@@ -80,13 +88,14 @@ export function createAdaptiveWordPanel({pool,status,ledger,deferred={},raw,onCh
  const selection=()=>({status,ledger,deferred,now:now()});
  const clear=()=>update({...state,lastId:state.active?.id||state.lastId,active:null});
  const refresh=(focus=false)=>{
+  const at=now();
   const pending=pool.find(item=>item.id===state.active?.id);
   const until=pending&&own(deferred,pending.id);
-  if(state.active?.phase==='question'&&pending&&(status(pending)==='Mastered'||Number.isFinite(until)&&until>now())){
+  if(state.active?.phase==='question'&&pending&&(status(pending)==='Mastered'||isWaitingForReview(status(pending))||Number.isFinite(until)&&until>at)){
    update({...state,lastId:pending.id,active:null});working=false;
   }
   panel.replaceChildren(el('h3','Vocabulary and forms review'));
-  const s=adaptiveWordSummary(pool,status,ledger,deferred,state.mode,now());
+  const s=adaptiveWordSummary(pool,status,ledger,deferred,state.mode,at);
   if(!pool.length){panel.append(el('p','Start a chapter to add its reviewed words and forms to adaptive practice.','ps-lesson-meta'));return}
   const active=state.active,item=pool.find(x=>x.id===active?.id);
   if(!working||!active||!item){
@@ -96,15 +105,17 @@ export function createAdaptiveWordPanel({pool,status,ledger,deferred={},raw,onCh
    for(const [id,title] of [['mixed','Words and forms'],['words','Words'],['forms','Written forms']]){
     const b=button(title,()=>{update({...state,mode:id});refresh()},id===state.mode?'primary':'');b.setAttribute('aria-pressed',String(id===state.mode));filters.append(b);
    }
-   panel.append(filters,el('p',s.mastered+' of '+s.total+' shared skills currently mastered'+(s.paused?' · '+s.paused+' paused':''),'ps-lesson-saved'));
+   panel.append(filters,el('p',s.mastered+' of '+s.total+' shared skills currently mastered'+(s.waiting?' · '+s.waiting+' waiting for review':'')+(s.paused?' · '+s.paused+' paused':''),'ps-lesson-saved'));
    if(s.available.length){
     panel.append(el('p',s.weaknesses.length+' to revisit after a miss · '+s.due.length+' due for review · '+(s.available.length-s.review.length)+' new or studied','ps-lesson-meta'));
-   }else panel.append(el('p',s.total?(s.paused?'All remaining items in this selection are paused.':'You are up to date in this selection. Due items will return automatically.'):'No introduced items in this selection yet.','ps-lesson-meta'));
+   }else panel.append(el('p',!s.total?'No introduced items in this selection yet.':s.waiting?'Your recent answers are resting before the next review. Continue with another course unit in the meantime.':s.paused?'All remaining items in this selection are paused.':'No practice is due in this selection.','ps-lesson-meta'));
+   if(Number.isFinite(s.nextDue))panel.append(el('p','Next available review '+waitText(s.nextDue,at)+'. Check again when you are ready.','ps-lesson-meta'));
    const actions=el('div','','ps-lesson-actions');
    if(active){
     actions.append(button(active.phase==='feedback'?'Review last answer':'Continue saved exercise',()=>{working=true;refresh(true)},'primary'));
     actions.append(button('Start a different exercise',()=>{clear();update(beginWordPractice(state,pool,selection()));working=!!state.active;refresh(true)}));
    }else if(s.available.length)actions.append(button('Start adaptive practice',()=>{update(beginWordPractice(state,pool,selection()));working=!!state.active;refresh(true)},'primary'));
+   if(s.waiting||Number.isFinite(s.nextDue))actions.append(button('Check for ready reviews',()=>refresh()));
    panel.append(actions,el('p','Practice uses your existing vocabulary and inflection record. Contexts change when another reviewed occurrence is available. You can pause any item and return later.','ps-lesson-meta'));
    return;
   }
@@ -113,12 +124,12 @@ export function createAdaptiveWordPanel({pool,status,ledger,deferred={},raw,onCh
   const title=el('h4',active.phase==='feedback'?'Review your answer':isForm(item)?'Write the grammatical form':'Choose the headword and meaning');title.tabIndex=-1;title.id='adaptive-word-question';
   panel.append(el('p',(isForm(item)?'Written form':'Vocabulary')+' · '+status(item),'ps-course-label'),title);
   if(active.phase==='feedback'){
-   const message=el('p',!active.recorded?'Answer checked; the learning record could not be saved.':active.assisted?'Recorded as study with help.':active.correct?'Correct — recorded without help.':'Review this item again. It remains in your practice queue.',active.correct&&!active.assisted?'ps-extended-pass':'ps-extended-review');message.setAttribute('role','status');
+   const message=el('p',!active.recorded?'Answer checked; the learning record could not be saved.':active.assisted?'Recorded as study with help.':active.correct?'Correct — recorded without help.':'Review this item again after a short gap.',active.correct&&!active.assisted?'ps-extended-pass':'ps-extended-review');message.setAttribute('role','status');
    const response=isForm(item)?active.response:options.find(o=>o.value===active.response)?.label||active.response;
-   panel.append(message,el('p','Your answer: '+response),explanation(item,context));
+   panel.append(message,el('p','Your answer: '+response));
    const actions=el('div','','ps-lesson-actions');
    actions.append(button('Next exercise',()=>{clear();update(beginWordPractice(state,pool,selection()));working=!!state.active;refresh(true)},'primary'),button('Back to course overview',()=>{clear();working=false;refresh();onOverview?.()}));
-   panel.append(actions);
+   panel.append(actions,explanation(item,context));
   }else{
    if(context){
     const source=sourceLink(context);

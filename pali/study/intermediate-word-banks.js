@@ -5,8 +5,8 @@ import {intermediateSources} from './intermediate-source-excerpts.js?v=2';
 import {advancedWordAnchors} from './advanced-course-data.js?v=verse-1';
 import {advancedSourceSegments} from './advanced-source-texts.js?v=verse-1';
 import {workshopWordAnchors} from './intermediate-workshops.js?v=1';
-import {normalize,wordId} from '../../assets/pali-learning.js';
-import {uniqueSkills,typedFormItem} from './lesson-skill-map.js?v=1';
+import {normalize,wordId} from '../../assets/pali-learning.js?v=course-foundations-2';
+import {uniqueSkills,typedFormItem} from './lesson-skill-map.js?v=course-foundations-2';
 const anchors={
  'intermediate-reflection':[
  ['mn61:9.1','kāyena','kāya','body','instrumental singular'],

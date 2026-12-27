@@ -1,5 +1,5 @@
-import {normalizeExerciseResponse,readyToSubmit,exerciseOrder,normalizeTyped,selfReviewedExercise,slottedExercise} from './lesson-extended.js?v=verse-1';
-import {exerciseSourceUrl} from './lesson-exercise-bank.js?v=verse-1';
+import {normalizeExerciseResponse,readyToSubmit,exerciseOrder,normalizeTyped,selfReviewedExercise,slottedExercise} from './lesson-extended.js?v=course-foundations-2';
+import {exerciseSourceUrl} from './lesson-exercise-bank.js?v=course-foundations-2';
 const el=(tag,text='',cls='')=>{const n=document.createElement(tag);n.className=cls;n.textContent=text;return n};
 const button=(text,action,cls='')=>{const b=el('button',text,cls);b.type='button';b.onclick=action;return b};
 const sourceLabel=ref=>ref.replace(/^snp/,'Snp ').replace(/^mn/,'MN ').replace(/^an/,'AN ').replace(/^sn/,'SN ').replace(':',' · ');
@@ -48,6 +48,11 @@ export function createExtendedExercise({exercise:e,active,record,progress,seed=0
   const feedback=el('div','','ps-extended-feedback');feedback.setAttribute('role','status');
   const self=selfReviewedExercise(e),pass=record.correct===true&&!record.assisted;
   feedback.append(el('h3',self?'Self-review':pass?'Correct — without help':record.assisted?'Studied with help':'Not quite yet',pass?'ps-extended-pass':'ps-extended-review'));
+  const actions=el('div','','ps-lesson-actions');
+  if(self&&onRevise)actions.append(button('Revise my answer',onRevise));
+  actions.append(button(self?'Reviewed — continue':progress.remaining.length?'Continue practice':'See practice results',onContinue,'primary'));
+  if(self)feedback.append(el('p','Read the comparison below, then choose “Reviewed — continue” when you are ready.','ps-lesson-meta'));
+  feedback.append(actions);
   const yours=el('p',answerValue(e,record.response),'ps-extended-answer');if(e.language==='pi')yours.lang='pi';feedback.append(el('h4','Your answer'),yours);
   if(slottedExercise(e)){
    const list=el('ul','','ps-cloze-feedback');for(const [i,b] of e.blanks.entries()){
@@ -56,7 +61,7 @@ export function createExtendedExercise({exercise:e,active,record,progress,seed=0
    }feedback.append(list);
   }
   feedback.append(solutionBlock(e),el('p',self?'Compare your response with the points above. It is recorded as reviewed, not marked right or wrong.':pass?'This exercise is now passed.':e.kind==='build'?'Review the expected forms for this specific pattern. This bounded exercise will return until all slots are correct without help.':'This exercise will return in a later round until you answer correctly without help.','ps-lesson-meta'));
-  section.append(feedback);const actions=el('div','','ps-lesson-actions');if(self&&onRevise)actions.append(button('Revise my answer',onRevise));actions.append(button(self?'Reviewed — continue':progress.remaining.length?'Continue practice':'See practice results',onContinue,'primary'));section.append(actions);
+  section.append(feedback);
   return section;
  }
  let response=normalizeExerciseResponse(e,active.response);

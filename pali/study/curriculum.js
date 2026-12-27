@@ -1,7 +1,7 @@
 import {containsRef} from '../../assets/nikaya-forms.js';
 import {componentLinks} from './component-links.js?v=an557-6';
 import {notes,annotateSegment,combineSegments} from './reading-notes.js?v=resume-1';
-import {normalize,wordId,formId,grammarId} from '../../assets/pali-learning.js';
+import {normalize,wordId,formId,grammarId} from '../../assets/pali-learning.js?v=course-foundations-2';
 import {batches,data,words} from '../../assets/pali-db.js';
 const alphabet=[
  ['a','short a'],['ā','long a'],['i','short i'],['ī','long i'],['u','short u'],['ū','long u'],

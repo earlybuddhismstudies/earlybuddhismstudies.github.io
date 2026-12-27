@@ -3,7 +3,7 @@
 // contextual analyses, ranked deck, and inflection table remain authoritative.
 // This layer contains no independent dictionary or progress record.
 import {readingKey} from './reading-notes.js?v=resume-1';
-import {normalize,wordId,formId} from '../../assets/pali-learning.js';
+import {normalize,wordId,formId,isWaitingForReview} from '../../assets/pali-learning.js?v=course-foundations-2';
 
 export const lessonAnchors={
  'pali-sounds':[['mn19:1.1','Evaṁ','sutaṁ'],['mn19:1.2','bhagavā'],['mn19:1.5','bhikkhū'],['an5.57:1.5','maraṇaṁ'],['an5.57:1.8','kammaṁ']],
@@ -90,7 +90,9 @@ export function introducedSkills(progress,banks,hasPractised=()=>false){
 export function guidedReviewSummary(items,status,deferred={},now=Date.now()){
  const ordered=uniqueSkills(items);
  const unresolved=ordered.filter(x=>status(x)!=='Mastered');
- const gaps=unresolved.filter(x=>!(Number.isFinite(deferred?.[x.id])&&deferred[x.id]>now));
- const review=gaps.filter(x=>['Review due','Recognised','Practising'].includes(status(x)));
- return {total:ordered.length,mastered:ordered.filter(x=>status(x)==='Mastered').length,available:gaps,review,fresh:gaps.filter(x=>!review.includes(x)),paused:unresolved.length-gaps.length};
+ const unpaused=unresolved.filter(x=>!(Number.isFinite(deferred?.[x.id])&&deferred[x.id]>now));
+ const waitingItems=unpaused.filter(x=>isWaitingForReview(status(x)));
+ const gaps=unpaused.filter(x=>!isWaitingForReview(status(x)));
+ const review=gaps.filter(x=>['Review due','Practising'].includes(status(x)));
+ return {total:ordered.length,mastered:ordered.filter(x=>status(x)==='Mastered').length,available:gaps,review,fresh:gaps.filter(x=>!review.includes(x)),paused:unresolved.length-unpaused.length,waiting:waitingItems.length,waitingItems};
 }

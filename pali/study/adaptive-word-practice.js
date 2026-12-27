@@ -1,7 +1,7 @@
 // Adaptive selection of existing course vocabulary and written-form skills.
 // This module never writes the ledger, creates IDs, or assigns mastery.
-import {introducedSkills,uniqueSkills,acceptsInflection} from './lesson-skill-map.js?v=1';
-import {normalize} from '../../assets/pali-learning.js';
+import {introducedSkills,uniqueSkills,acceptsInflection} from './lesson-skill-map.js?v=course-foundations-2';
+import {normalize,isWaitingForReview,isManuallyMastered} from '../../assets/pali-learning.js?v=course-foundations-2';
 
 const kinds=new Set(['word','meaning','form']);
 const own=(o,k)=>o&&Object.hasOwn(o,k)?o[k]:undefined;
@@ -47,30 +47,38 @@ export function adaptiveWordSummary(pool,status,ledger,deferred={},mode='mixed',
  const masteredItems=items.filter(item=>status(item)==='Mastered');
  const remaining=items.filter(item=>status(item)!=='Mastered');
  const pausedItems=remaining.filter(item=>paused(item,deferred,now));
- const available=remaining.filter(item=>!paused(item,deferred,now));
+ const waitingItems=remaining.filter(item=>!paused(item,deferred,now)&&isWaitingForReview(status(item)));
+ const available=remaining.filter(item=>!paused(item,deferred,now)&&!isWaitingForReview(status(item)));
  const weaknesses=available.filter(item=>hasAssessedWordMiss(entry(ledger,item.id)));
  const due=available.filter(item=>!weaknesses.includes(item)&&status(item)==='Review due');
- const recognised=available.filter(item=>!weaknesses.includes(item)&&!due.includes(item)&&status(item)==='Recognised');
- const studied=available.filter(item=>!weaknesses.includes(item)&&!due.includes(item)&&!recognised.includes(item)&&status(item)==='Studied');
- const review=[...weaknesses,...due,...recognised];
+ const recognised=waitingItems.filter(item=>status(item)==='Recognised');
+ const studied=available.filter(item=>!weaknesses.includes(item)&&!due.includes(item)&&status(item)==='Studied');
+ const review=[...weaknesses,...due];
  const fresh=available.filter(item=>!review.includes(item)&&!studied.includes(item));
- return {mode,total:items.length,available,weaknesses,due,recognised,studied,fresh,review,mastered:masteredItems.length,paused:pausedItems.length,masteredItems,pausedItems};
+ const scheduledItems=items.filter(item=>{
+  const record=entry(ledger,item.id);
+  return record?.attempts>0&&!isManuallyMastered(record)&&finite(record.due)&&record.due>now;
+ });
+ const dates=scheduledItems.map(item=>Math.max(entry(ledger,item.id).due,paused(item,deferred,now)?deferred[item.id]:0));
+ dates.push(...pausedItems.filter(item=>!scheduledItems.includes(item)).map(item=>deferred[item.id]));
+ const nextDue=dates.length?Math.min(...dates):null;
+ return {mode,total:items.length,available,weaknesses,due,recognised,studied,fresh,review,mastered:masteredItems.length,paused:pausedItems.length,waiting:waitingItems.length,masteredItems,pausedItems,waitingItems,scheduledItems,nextDue};
 }
 
-/** Choose from the shared eligible pool: misses, due reviews, recognition,
- * study, then new items. Avoid immediately repeating a skill when another is
- * available. Stable pool ordering resolves ties. Returns an item or null. */
+/** Choose from the shared eligible pool: due misses, other due reviews, study,
+ * then new items. Scheduled reviews never bypass their delay, even in a tiny
+ * pool. Stable pool ordering resolves ties. Returns an item or null. */
 export function nextAdaptiveWord(pool,{status,ledger,deferred={},mode='mixed',previousId,now=Date.now()}){
  const summary=adaptiveWordSummary(pool,status,ledger,deferred,mode,now);
  let candidates=summary.available;
  if(candidates.some(item=>item.id!==previousId))candidates=candidates.filter(item=>item.id!==previousId);
- const level=item=>summary.weaknesses.includes(item)?0:summary.due.includes(item)?1:summary.recognised.includes(item)?2:summary.studied.includes(item)?3:4;
+ const level=item=>summary.weaknesses.includes(item)?0:summary.due.includes(item)?1:summary.studied.includes(item)?2:3;
  const previous=pool.find(item=>item.id===previousId);
  // Mix vocabulary and written forms only within the same evidence priority.
  const sameKind=item=>mode==='mixed'&&previous&&((item.kind==='form')===(previous.kind==='form'))?1:0;
  const date=item=>{
   const record=entry(ledger,item.id);
-  // For a miss, due is the assessment time; last may reflect later reading.
+  // Use the scheduled review time; last may reflect later reading.
   return finite(record?.due)?record.due:finite(record?.last)?record.last:0;
  };
  return candidates.map((item,index)=>({item,index})).sort((a,b)=>level(a.item)-level(b.item)||sameKind(a.item)-sameKind(b.item)||date(a.item)-date(b.item)||a.index-b.index)[0]?.item||null;

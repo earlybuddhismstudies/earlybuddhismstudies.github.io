@@ -50,7 +50,7 @@ test('all 27 units have stable varied exercises with source references and valid
    if(e.kind==='match'){assert.equal(new Set(e.pairs.map(row=>row[1])).size,e.pairs.length,e.id)}
   }
  }
- assert.equal(ids.size,171);assert.deepEqual([...kinds].sort(),['build','cloze','compare','compose','match','order','type']);
+ assert.equal(ids.size,195);assert.deepEqual([...kinds].sort(),['analysis','build','cloze','compare','compose','match','order','type']);
 });
 test('all twenty-seven supplements use cited attested examples, checked against reviewed source notes',()=>{
  assert.equal(Object.keys(foundationChapters).length,14);assert.equal(Object.keys(advancedChapters).length,13);
