@@ -7,7 +7,6 @@
    and leave Focus mode's zero-width navigation and existing limits untouched. */
 @media (min-width: 1280px) {
   body.ana-editorial-pilot:not(.ps-focus):has(#ana-main-article.ana-magazine) {
-    --ps-left: clamp(220px, 17vw, 270px);
     --wl-side: clamp(260px, 19vw, 310px);
   }
 }

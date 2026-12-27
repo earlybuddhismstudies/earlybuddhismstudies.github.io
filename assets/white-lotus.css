@@ -11,7 +11,9 @@ body.ps-shell:is(.wl-site,.wl-language){
 }
 @media(min-width:981px){
  body.ps-shell:is(.wl-site,.wl-language){--ps-top:74px;--ps-pad:clamp(24px,3vw,48px)}
- body.ps-shell:not(.ps-focus){--ps-left:clamp(204px,19.5vw,315px)}
+ /* One left reading/nav rail measure on directories, articles and tools.
+    Important also protects against cached older page-level width overrides. */
+ body.ps-shell:not(.ps-focus){--ps-left:clamp(245px,23vw,315px)!important}
  body.ps-shell .ps-head .ps-mobile-focus{display:inline-flex!important}
  body.ps-shell .ps-head .ps-mobile-focus:after{content:'Focus';font:16px Georgia}
  body.wl-site.ps-shell:not(.concept-article-page,.ps-focus){padding-right:calc(var(--ps-out) + var(--wl-side))!important}

@@ -49,6 +49,10 @@ Refined 25 December 2026: let the subtitle use the available reading-column widt
 
 Keep the opening paragraph aligned to the top of its illustration, so that a taller picture or caption does not push the text away from Overview. Avoid stacking masthead padding, masthead margin and first-section padding below the separator. These refinements belong to the approved Ānāpānasati pilot in `assets/anapanasati-magazine.css`; preserve its chapter hierarchy, later section spacing and source material.
 
+### Stable global navigation width
+
+Approved 27 December 2026: the left menu has one responsive desktop width across directory, article and language layouts (`clamp(245px,23vw,315px)` in the shared White Lotus stylesheet). Do not shrink it to make room for a concept's reading rail; preserve the reading-column and right-rail responsive rules, Focus mode and the mobile drawer. Check that long ordinary labels such as History of Early Buddhism fit on one line at typical desktop widths and that the menu remains the same width when navigating into a study.
+
 ### Consistent prose measure and source quotations
 
 Approved 27 December 2026: all ordinary article paragraphs and leads follow the full width of their own reading column, not arbitrary 66–79-character caps. Preserve natural ragged-right wrapping, the existing reading layout, intentional split compositions, illustration floats and compact captions, navigation, comparison tables and interactive language readers. Use the shared reading standard in `assets/open-editorial.css` and full-width illustrated prose groups in `assets/illustrated-passage.css`.

@@ -253,6 +253,22 @@ try{
   ];
   let failures=0;
   let scrollTests=0;
+  async function checkDesktopSidebar(label, width) {
+    if (width < 981) return;
+    const nav = await evaluate(`(async()=>{
+      await document.fonts.ready;
+      const menu=document.getElementById('ps-nav');
+      const history=[...menu.querySelectorAll('a[data-page]')].find(a=>a.textContent.trim()==='History of Early Buddhism');
+      if(!history)return null;
+      const range=document.createRange();range.selectNodeContents(history);
+      const lines=[...range.getClientRects()].filter(r=>r.width>0&&r.height>0);
+      return {width:menu.getBoundingClientRect().width, lineCount:new Set(lines.map(r=>Math.round(r.top))).size,
+        visible:getComputedStyle(menu).display!=='none'};
+    })()`);
+    const expected=Math.min(315,Math.max(245,width*.23));
+    assert.ok(nav?.visible && Math.abs(nav.width-expected)<2,label+' uses the shared desktop navigation width');
+    if(width>=1280) assert.equal(nav.lineCount,1,label+' History of Early Buddhism stays on one line');
+  }
   for(const [name,path,width,height,mobile,magazine=false,initialAnchor=false] of cases){
     let s;
     try{
@@ -290,6 +306,7 @@ try{
         console.log(name+' '+width+'px PASS: Early Buddhism Studies visible after opening mobile menu');
       }else{
         assert.ok(await evaluate(`document.querySelector('#ps-nav [role=group][aria-label="Early Buddhism Studies"] .ps-label').getBoundingClientRect().height>0`),name+' desktop study group visible');
+        await checkDesktopSidebar(name,width);
         console.log(name+' '+width+'px PASS: Early Buddhism Studies visible in desktop menu');
       }
       if(path.includes('/study/anapanasati/')){
@@ -439,6 +456,15 @@ try{
         parseFloat(css.borderInlineStartWidth)===0;
     })`),path+' definition heading accent aligned with background');
   }
+  if (!illustrationsOnly && !conceptsOnly) {
+    try {
+      await call('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
+      await call('Page.navigate',{url:base+'/concepts.html'});
+      await waitFor(()=>evaluate('location.pathname==="/concepts.html" && document.documentElement.dataset.ebsLayoutReady==="1" && !!document.querySelector("#ps-nav")'),'Concept index sidebar ready');
+      await checkDesktopSidebar('Concept index',1440);
+      console.log('Concept index 1440px PASS: same desktop navigation width as articles');
+    } catch(error) {failures++;console.error('Concept index sidebar FAIL: '+error.message);}
+  }
   for (const path of conceptPages) {
     try {
       await call('Emulation.setDeviceMetricsOverride', { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false });
@@ -452,6 +478,7 @@ try{
       for (const width of [1440, 390, 1440]) {
         await call('Emulation.setDeviceMetricsOverride', { width, height: width < 600 ? 844 : 900, deviceScaleFactor: 1, mobile: width < 600 });
         if (path === '/study/dhammavicaya/index.html') {
+          await checkDesktopSidebar('Dhammavicaya',width);
           const prose = await evaluate(`(() => {
             const paragraphs=[...document.querySelectorAll('#lexical-analysis > p')];
             return paragraphs.map(p=>({width:p.getBoundingClientRect().width,max:getComputedStyle(p).maxWidth}));
@@ -621,6 +648,7 @@ try{
         await call('Page.navigate',{url:base+'/study/uposatha/index.html'});
         await waitFor(()=>evaluate('location.pathname==="/study/uposatha/article.html" && document.documentElement.dataset.ebsLayoutReady==="1" && getComputedStyle(document.body).visibility==="visible"'),'Uposatha reference entry');
         await checkDefinitionGroups('/study/uposatha/article.html');
+        await checkDesktopSidebar('Uposatha article',width);
         const opening=await evaluate(conceptArtAuditExpression({expectedSource:'/assets/lotus/concepts/uposatha.webp'}));
         assert.deepEqual(opening.errors,[], 'Uposatha responsive opening artwork');
         assert.ok(opening.opening?.flow?.large, 'Uposatha uses the larger continuous opening flow');
