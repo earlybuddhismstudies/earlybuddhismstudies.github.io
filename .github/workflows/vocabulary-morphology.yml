@@ -4,7 +4,9 @@ on:
     paths:
       - '.github/workflows/vocabulary-morphology.yml'
       - 'scripts/vocabulary_morphology.py'
-      - 'scripts/test_vocabulary_morphology.py'\n      - 'scripts/summarize-vocabulary-morphology.py'\n      - 'scripts/test_summarize_vocabulary_morphology.py'
+      - 'scripts/test_vocabulary_morphology.py'
+      - 'scripts/summarize-vocabulary-morphology.py'
+      - 'scripts/test_summarize_vocabulary_morphology.py'
       - 'scripts/build-corpus-index.py'
       - 'scripts/pali_pericopes.py'
       - 'scripts/definition_evidence.py'
@@ -23,7 +25,9 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
-      - run: |\n          python3 scripts/test_vocabulary_morphology.py\n          python3 scripts/test_summarize_vocabulary_morphology.py
+      - run: |
+          python3 scripts/test_vocabulary_morphology.py
+          python3 scripts/test_summarize_vocabulary_morphology.py
       - name: Build EBS corpus from pinned Bilara
         run: |
           git init -q /tmp/bilara
@@ -40,10 +44,14 @@ jobs:
           tar -xJf /tmp/dpd.tar.xz -C /tmp/dpd
       - name: Index morphology and compare token counts
         run: python3 scripts/vocabulary_morphology.py /tmp/corpus.sqlite /tmp/dpd/dpd.db /tmp/dpd.tar.xz morphology.json
+      - name: Build frequency-ranked review queues
+        run: python3 scripts/summarize-vocabulary-morphology.py morphology.json morphology-review-queues.json
       - uses: actions/upload-artifact@v4
         with:
           name: vocabulary-morphology
-          path: morphology.json
+          path: |
+            morphology.json
+            morphology-review-queues.json
           if-no-files-found: error
       - name: Trace definition evidence and identify open reviews
         run: |
