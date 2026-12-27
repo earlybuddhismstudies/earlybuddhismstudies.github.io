@@ -487,6 +487,42 @@ try{
             Math.max(...prose.map(p=>p.width))-Math.min(...prose.map(p=>p.width))<2,
             'Dhammavicaya paragraphs share the reading-column width');
         }
+        // Related-concept links are a final next-reading group, not part of
+        // the current article's navigation or evidence.
+        const relatedOrder = await evaluate(`(() => {
+          const rail=document.querySelector('.wrap .evidence-rail');
+          const related=rail?.querySelector(':scope > .wl-related-concepts');
+          const original=rail?.querySelector('.sidebar .other:has(nav.concept-nav)');
+          const mobile=document.querySelector('.article-flow .mobile-toc .other:has(nav.concept-nav)');
+          const links=group=>[...group?.querySelectorAll('nav.concept-nav a[href]')||[]].map(a=>a.getAttribute('href'));
+          return {old:!!original, present:!!related, last:related===rail?.lastElementChild,
+            links:links(related), fallback:links(mobile),
+            duplicateVisible:!!mobile&&getComputedStyle(mobile).display!=='none',
+            count:rail?.querySelectorAll(':scope > .wl-related-concepts').length||0};
+        })()`);
+        assert.equal(relatedOrder.old,false,path+' related concepts moved outside Article navigation');
+        if (relatedOrder.fallback.length || ['/study/vedana/index.html','/study/jhana/index.html'].includes(path))
+          assert.ok(relatedOrder.present,path+' retains the related concepts group');
+        if (relatedOrder.present) {
+          assert.ok(relatedOrder.last && relatedOrder.count===1 && relatedOrder.links.length,
+            path+' related links last, once, and nonempty');
+          if (relatedOrder.fallback.length) {
+            assert.deepEqual(relatedOrder.links,relatedOrder.fallback,path+' preserved related links');
+            assert.equal(relatedOrder.duplicateVisible,false,path+' hides duplicate Contents links outside Focus');
+          }
+        }
+        if (width===1440 && rows.length===0 && relatedOrder.fallback.length &&
+            ['/study/vedana/index.html','/study/jhana/index.html'].includes(path)) {
+          await evaluate('document.querySelector("header button[aria-label=\\"Focus mode\\"]").click()');
+          await waitFor(()=>evaluate('document.body.classList.contains("ps-focus")'),path+' related links Focus mode');
+          assert.ok(await evaluate(`(() => {
+            const fallback=document.querySelector('.article-flow .mobile-toc .other');
+            return !!fallback && getComputedStyle(fallback).display!=='none' &&
+              getComputedStyle(fallback.closest('.mobile-toc')).display!=='none';
+          })()`),path+' Focus Contents retains related links');
+          await evaluate('document.querySelector("header button[aria-label=\\"Focus mode\\"]").click()');
+          await waitFor(()=>evaluate('!document.body.classList.contains("ps-focus")'),path+' Focus restored');
+        }
         // Adjacent prose chapters must not accumulate section margins, padding
         // and a trailing paragraph margin. Inspect the actual rendered gap.
         const gaps = await evaluate(`(() => {

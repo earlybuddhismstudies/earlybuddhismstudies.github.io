@@ -139,10 +139,22 @@ export function conceptImage(path){
 }
 function concept(){
  const rail=document.querySelector('.wrap .evidence-rail');
- if(!rail||rail.querySelector('.wl-context'))return;
- const side=document.querySelector('.wrap>.sidebar');
- const top=make('div','wl-context');
- disclosure(top,side,'Article navigation',true);rail.prepend(top);
+ if(!rail)return;
+ const side=document.querySelector('.wrap>.sidebar')||rail.querySelector('.wl-context .sidebar');
+ if(!rail.querySelector('.wl-context')){
+  const top=make('div','wl-context');
+  disclosure(top,side,'Article navigation',true);rail.prepend(top);
+ }
+ // The current article's contents and evidence come first. Move the original
+ // related-concept links outside the navigation disclosure to the end of the rail.
+ // Preserve a mobile Contents fallback for Focus mode, where the rail is hidden.
+ const related=side?.querySelector(':scope > .other:has(nav.concept-nav)');
+ if(related){
+  const mobile=document.querySelector('.article-flow .mobile-toc');
+  if(mobile&&!mobile.querySelector('.other'))mobile.append(related.cloneNode(true));
+  related.classList.add('wl-related-concepts');
+  rail.append(related);
+ }
  // The reader owns its opening illustration. Keep this rail for navigation
  // and research only, including the independently composed editorial pilot.
 }

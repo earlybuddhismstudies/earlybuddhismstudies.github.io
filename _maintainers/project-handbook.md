@@ -59,6 +59,10 @@ Approved 27 December 2026: all ordinary article paragraphs and leads follow the 
 
 Original-language source quotations and their translations use an unobtrusive warm paper tint instead of left-hand rules or nested borders. Use italic Pāli, upright English, small language labels when explicitly paired in the markup, and a compact attribution with clickable source links. Keep existing labels and other original languages intact; do not present paraphrases as translations. The source HTML, quotation wording, citations and language attributes remain unchanged. The shared stylesheet applies the design across reading families; test Uposatha and Dhammavicaya at desktop and mobile widths.
 
+### Concept right-column order
+
+Approved 27 December 2026: in the Concept Studies right support column, place Article navigation (contents and links to the current concept), then all textual evidence, registers and research links, and finally the separate Related concepts group. The shared White Lotus shell moves the original related-concept links to the end of the rail, independently of the open/closed state of Article navigation. Keep the article's own Related Concepts section and its TOC item in document order. On mobile the research rail follows the article; avoid duplicating its related-concept group in ordinary Contents while retaining the Contents fallback in Focus mode. Preserve existing links and do not invent related concepts. Verify desktop, mobile and future shared-template pages.
+
 ### Compact spacing between reading sections
 
 Keep ordinary consecutive sections at a single reading rhythm: no accumulated legacy margins, 1.35rem/.85rem top/bottom padding for `.ts-section`, and 1.55rem/1rem for magazine chapters (1.35rem/.85rem in narrow columns). Remove the final direct paragraph’s bottom margin, not ordinary paragraph spacing. Preserve separators, heading hierarchy and intentional visual compositions. The shared browser test checks visible adjacent prose sections at desktop and mobile widths, including the two Jhāna research subsections that exposed this issue.

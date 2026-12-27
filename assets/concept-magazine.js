@@ -1,7 +1,7 @@
 /* Present existing Concept Studies with the approved magazine reading rhythm.
    This module moves existing DOM nodes only. Research text, source pairs,
    stable IDs, review records and the full research disclosure stay intact. */
-import {conceptImage} from '/assets/white-lotus.js?v=concept-opening-art-1';
+import {conceptImage} from '/assets/white-lotus.js?v=related-concepts-last-1';
 const declaredTemplateVersion = document.querySelector('meta[name="ebs-template-version"]')?.content;
 const templateAssetVersion = /^[A-Za-z0-9][A-Za-z0-9._-]{0,100}$/.test(declaredTemplateVersion || '') ? declaredTemplateVersion : 'concept-magazine-3';
 
