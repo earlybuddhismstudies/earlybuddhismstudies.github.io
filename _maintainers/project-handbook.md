@@ -41,13 +41,19 @@ When extending the shared selectors, inspect the target markup and its interacti
 
 Approved 26 December 2026 after the Sukha subtitle appeared in a narrow block despite spare space in its masthead. The shared `assets/concept-magazine.css` subtitle rule now uses the entire available reading-column width, matching the Ānāpānasati pilot. Preserve the existing font size, left alignment and ordinary wrapping at every screen size, including Focus mode. Use one line whenever the text fits; allow natural word-boundary wrapping on narrower layouts. Do not add a fixed character measure, manual line breaks or `white-space: nowrap`. New pages and remodeled concepts inherit this shared rule through the existing template application workflow.
 
-The same approval now covers primary chapter H2 headings. Remove narrow character-width caps in `assets/concept-magazine.css` and `assets/anapanasati-magazine.css` so a heading such as “Definitions in the Early Buddhist Texts” can use the whole chapter width. Preserve type size, line height, left alignment, natural wrapping and the body text’s existing line-length limits. Intentional reference-label columns remain separate. Bump the pilot’s dedicated stylesheet URL when changing it, since that URL is not rewritten by the shared template synchronizer.
+The same approval now covers primary chapter H2 headings. Remove narrow character-width caps in `assets/concept-magazine.css` and `assets/anapanasati-magazine.css` so a heading such as “Definitions in the Early Buddhist Texts” can use the whole chapter width. Preserve type size, line height, left alignment, natural wrapping and the existing reading column. Intentional reference-label columns remain separate. Bump the pilot’s dedicated stylesheet URL when changing it, since that URL is not rewritten by the shared template synchronizer.
 
 ## Ānāpānasati opening typography and spacing
 
 Refined 25 December 2026: let the subtitle use the available reading-column width, with ordinary wrapping when it does not fit on one line. Do not force a narrow character measure, manual line break or unwrappable subtitle. Preserve the existing type size and mobile readability.
 
 Keep the opening paragraph aligned to the top of its illustration, so that a taller picture or caption does not push the text away from Overview. Avoid stacking masthead padding, masthead margin and first-section padding below the separator. These refinements belong to the approved Ānāpānasati pilot in `assets/anapanasati-magazine.css`; preserve its chapter hierarchy, later section spacing and source material.
+
+### Consistent prose measure and source quotations
+
+Approved 27 December 2026: all ordinary article paragraphs and leads follow the full width of their own reading column, not arbitrary 66–79-character caps. Preserve natural ragged-right wrapping, the existing reading layout, intentional split compositions, illustration floats and compact captions, navigation, comparison tables and interactive language readers. Use the shared reading standard in `assets/open-editorial.css` and full-width illustrated prose groups in `assets/illustrated-passage.css`.
+
+Original-language source quotations and their translations use an unobtrusive warm paper tint instead of left-hand rules or nested borders. Use italic Pāli, upright English, small language labels when explicitly paired in the markup, and a compact attribution with clickable source links. Keep existing labels and other original languages intact; do not present paraphrases as translations. The source HTML, quotation wording, citations and language attributes remain unchanged. The shared stylesheet applies the design across reading families; test Uposatha and Dhammavicaya at desktop and mobile widths.
 
 ### Illustrations within article prose
 

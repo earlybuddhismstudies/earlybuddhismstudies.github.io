@@ -9,7 +9,7 @@ body figure.ebs-illustrated-passage {
   display: block;
   float: none;
   box-sizing: border-box;
-  width: min(100%, 70ch);
+  width: 100%;
   min-width: 0;
   max-width: 100%;
   margin: 0;
@@ -103,7 +103,7 @@ body .ebs-prose-flow {
   display: flow-root;
   container: ebs-prose-flow / inline-size;
   box-sizing: border-box;
-  width: min(100%, 70ch);
+  width: 100%;
   min-width: 0;
   max-width: 100%;
 }

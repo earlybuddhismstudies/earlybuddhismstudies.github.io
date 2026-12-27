@@ -305,3 +305,81 @@ html body:not(.discovery-home) :is(main,.hub,.guide-shell,.world-shell,.text-she
   a[href],a[href] :is(h2,h3,h4,strong,.toc-entry-title) { transition:none!important }
  }
 }
+
+/* Reading standard — approved 27 December 2026.
+   The reading column sets the prose measure; don't shorten individual
+   paragraphs. Retain the widths of navigation, labels, diagrams and controls.
+   A named layer intentionally wins over older page-level important rules. */
+@layer ebs-reading-standard {
+  body:not(.discovery-home) :where(
+    .concept-magazine-chapter,.concept-magazine-deck,.concept-magazine-masthead,
+    .article-heading,.concept-masthead,.article-flow,.concept-view,
+    .ana-magazine,.ana-chapter,.ana-subchapter,.ana-subtopic,.ana-definition,
+    .ana-prose-illustrated,.ana-magazine-deck,.ana-findings-list,.ebs-model-prose,
+    .ts-section,.ts-hero,.study-topic,.vinaya-introduction,.thesis-section,
+    .gf-narrative,.world-method,.world-hero,.guide-section,.history-section,
+    .path-hub-shell,.ebs-prose-flow,.ebs-illustrated-passage__body
+  ) :is(p,.legacy-description,.concept-description,.concept-magazine-lead,.ana-chapter-lead,.ts-lead):not(:where(
+    figure:not(.ebs-illustrated-passage) *,blockquote *,table *,nav *,aside *,
+    .concept-magazine-pullquote *,.ana-magazine-pullquote *,.ts-status,.gf-scene-source,
+    .vocab,.vocabulary,.vocab-table,.aligned-reader,[data-reader],[data-pali-align],
+    .vocab *,.vocabulary *,.vocab-table *,.aligned-reader *,[data-reader] *,[data-pali-align] *
+  )) {
+    max-width:100%!important;
+    min-width:0;
+  }
+
+  /* Source quotations: a quiet paper tint rather than vertical rules.
+     The language and attribution remain in the original semantic markup. */
+  body:not(.discovery-home) :is(.ebs-source-passage,.ts-quote,.ts-source-quote,.research-quotation,.lay-quote,.w-quote),
+  body:not(.discovery-home) :where(.article-flow,.concept-view,.ts-section,.study-topic,.thesis-section,.gf-narrative,.world-method,.history-section)
+    blockquote:not(:where(figure *,blockquote *,.ts-quote *,.ts-source-quote *,.research-quotation *,.lay-quote *,.w-quote *,.concept-magazine-pullquote,.ana-magazine-pullquote *,.aligned-reader *,[data-reader] *,[data-pali-align] *)) {
+    box-sizing:border-box;
+    min-width:0;
+    max-width:100%!important;
+    border:0!important;
+    box-shadow:none!important;
+    border-radius:4px!important;
+    background:var(--ebs-tint,#faf4e9)!important;
+    padding:clamp(14px,2.1vw,23px)!important;
+  }
+  body:not(.discovery-home) :is(.ebs-source-passage,.ts-quote,.ts-source-quote,.research-quotation,.lay-quote,.w-quote) :is(blockquote,.original-quotation,.english-quotation,.translation) {
+    border:0!important;
+    border-radius:0!important;
+    box-shadow:none!important;
+    background:transparent!important;
+    padding:0!important;
+    max-width:100%!important;
+  }
+  body:not(.discovery-home) :is(.ebs-source-passage,.ts-quote,.ts-source-quote,.research-quotation,.lay-quote,.w-quote) :is(blockquote,p):is([lang|="pi"],[lang|="pli"]) {
+    font-style:italic!important;
+  }
+  body:not(.discovery-home) :is(.ebs-source-passage,.ts-quote,.ts-source-quote,.research-quotation,.lay-quote,.w-quote) :is(blockquote[lang|="en"],p[lang|="en"],.english-quotation,.translation) {
+    font:normal clamp(17px,2vw,20px)/1.65 var(--ebs-serif,Georgia,serif)!important;
+    color:var(--ebs-ink,#302d27);
+  }
+  body:not(.discovery-home) :is(.ebs-source-passage,.ts-quote,.ts-source-quote,.research-quotation,.lay-quote,.w-quote) blockquote:is([lang|="pi"],[lang|="pli"]) > p {font-style:italic!important;}
+  body:not(.discovery-home) :is(.ebs-source-passage,.ts-quote,.ts-source-quote,.research-quotation,.lay-quote,.w-quote) blockquote[lang|="en"] > p {font-style:normal!important;}
+  /* Only explicitly paired original/translation passages get generated
+     labels; never label a paraphrase or an unidentified source as Pāli. */
+  body:not(.discovery-home) :is(.ebs-source-passage,.ts-source-quote,.ts-quote):has(> :is(blockquote,p)[lang|="en"]) > :is(blockquote,p):is([lang|="pi"],[lang|="pli"])::before,
+  body:not(.discovery-home) :is(.ebs-source-passage,.ts-source-quote,.ts-quote):has(> :is(blockquote,p):is([lang|="pi"],[lang|="pli"])) > :is(blockquote,p)[lang|="en"]::before {
+    display:block;
+    font:600 .68rem/1.4 var(--ebs-sans,system-ui,sans-serif);
+    text-transform:uppercase;
+    letter-spacing:.075em;
+    color:var(--ebs-muted,#65594d);
+    margin:0 0 .45rem;
+  }
+  body:not(.discovery-home) :is(.ebs-source-passage,.ts-source-quote,.ts-quote):has(> :is(blockquote,p)[lang|="en"]) > :is(blockquote,p):is([lang|="pi"],[lang|="pli"])::before {content:"Pāli"}
+  body:not(.discovery-home) :is(.ebs-source-passage,.ts-source-quote,.ts-quote):has(> :is(blockquote,p):is([lang|="pi"],[lang|="pli"])) > :is(blockquote,p)[lang|="en"]::before {content:"English translation"}
+  body:not(.discovery-home) :is(.ebs-source-passage,.ts-quote,.ts-source-quote,.research-quotation,.lay-quote,.w-quote) > :is(figcaption,cite,footer,small,p:has(>small:only-child)) {
+    border:0!important;
+    background:transparent!important;
+    padding:0!important;
+    margin:.85rem 0 0!important;
+    font:normal .78rem/1.55 var(--ebs-sans,system-ui,sans-serif)!important;
+    color:var(--ebs-muted,#65594d);
+    max-width:100%!important;
+  }
+}

@@ -444,6 +444,15 @@ try{
       const rows = [];
       for (const width of [1440, 390, 1440]) {
         await call('Emulation.setDeviceMetricsOverride', { width, height: width < 600 ? 844 : 900, deviceScaleFactor: 1, mobile: width < 600 });
+        if (path === '/study/dhammavicaya/index.html') {
+          const prose = await evaluate(`(() => {
+            const paragraphs=[...document.querySelectorAll('#lexical-analysis > p')];
+            return paragraphs.map(p=>({width:p.getBoundingClientRect().width,max:getComputedStyle(p).maxWidth}));
+          })()`);
+          assert.ok(prose.length>=2 && prose.every(p=>p.max==='100%') &&
+            Math.max(...prose.map(p=>p.width))-Math.min(...prose.map(p=>p.width))<2,
+            'Dhammavicaya paragraphs share the reading-column width');
+        }
         const report = await evaluate(conceptArtAuditExpression({ expectedSource }));
         rows.push(report);
         conceptReports.push({ path, visit: rows.length, ...report });
@@ -604,6 +613,19 @@ try{
         await call('Page.navigate',{url:base+'/study/uposatha/index.html'});
         await waitFor(()=>evaluate('location.pathname==="/study/uposatha/article.html" && document.documentElement.dataset.ebsLayoutReady==="1" && getComputedStyle(document.body).visibility==="visible"'),'Uposatha reference entry');
         await checkDefinitionGroups('/study/uposatha/article.html');
+        const quote=await evaluate(`(() => {
+          const f=document.querySelector('.ebs-source-passage:has(>blockquote[lang="pi"]):has(>blockquote[lang="en"])');
+          if(!f)return null;
+          const pi=f.querySelector(':scope > blockquote[lang="pi"]'),en=f.querySelector(':scope > blockquote[lang="en"]');
+          return {borderless:[f,pi,en].every(e=>['Top','Right','Bottom','Left'].every(side=>parseFloat(getComputedStyle(e)['border'+side+'Width'])===0)),
+            tint:getComputedStyle(f).backgroundColor,piStyle:getComputedStyle(pi).fontStyle,enStyle:getComputedStyle(en).fontStyle,
+            piLabel:getComputedStyle(pi,'::before').content,enLabel:getComputedStyle(en,'::before').content,
+            source:!!f.querySelector('figcaption a[href]'),fits:f.scrollWidth<=f.clientWidth+1};
+        })()`);
+        assert.ok(quote && quote.borderless && quote.tint!=='rgba(0, 0, 0, 0)' &&
+          quote.piStyle==='italic' && quote.enStyle==='normal' && quote.piLabel.includes('Pāli') &&
+          quote.enLabel.includes('English translation') && quote.source && quote.fits,
+          'Uposatha quotation has borderless bilingual typography, tint and source link');
         assert.ok(await evaluate(`!!document.querySelector('#overview img[data-concept-opening-art]') && document.querySelectorAll('#definitions tbody tr').length>=16 && document.querySelectorAll('#eight-factors tbody tr').length===8 && !!document.querySelector('#explore-research a[href^="sources.html"]')`),'Uposatha reference content and links');
         await call('Page.navigate',{url:base+'/study/uposatha/sources.html#UPO-P003'});
         await waitFor(()=>evaluate(`document.documentElement.dataset.ebsLayoutReady==="1" && document.getElementById('UPO-P003')?.open`),'Uposatha source deep link');
