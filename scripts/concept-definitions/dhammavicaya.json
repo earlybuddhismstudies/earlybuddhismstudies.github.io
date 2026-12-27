@@ -2,7 +2,7 @@
   "concept": "dhammavicaya",
   "reviewed": "2026-12-27",
   "status": "partial",
-  "scope": "12 definition and usage families; 46 literal core Pāli segments in 30 discourse IDs, 71 word occurrences, 29 exact normalized strings. All literal locations now have local context adjudication or prior documented review, including abbreviated units; long-discourse complete contextual review is not claimed. Additional related Pāli expressions, identified Chinese parallel sections and selected Sanskrit witnesses reviewed. Multilingual and historical-scope gaps remain.",
+  "scope": "12 definition and usage families; 46 literal core Pāli segments in 30 discourse IDs, 71 word occurrences, 29 exact normalized strings. All literal locations now have local context adjudication or prior documented review, including abbreviated units; long-discourse complete contextual review is not claimed. Additional related Pāli expressions, identified Chinese parallel sections and selected Sanskrit witnesses reviewed. Multilingual and historical-scope gaps remain. D 4094 Tibetan original quotations: 27 lexical hits (24 long form, 3 shorter variants) locally reviewed across the entire transcribed work, plus independent examination of Up 6.080; not complete Tibetan corpus coverage.",
   "families": [
     {
       "id": "def-inner-outer",
@@ -29,8 +29,8 @@
       "id": "def-ethical",
       "kind": "variant",
       "title": "Discerning skillful and unskillful qualities",
-      "summary": "SĀ 713 explicitly identifies discernment of each ethical class as the factor itself; SĀ 713 and SN 46.52 therefore divide the factor along different axes.",
-      "limits": "This does not warrant identifying the internal sphere with unskillful qualities or the external with skillful qualities. It preserves the earlier reviewed Chinese evidence, not a new independent Chinese comparison.",
+      "summary": "SĀ 713 explicitly identifies discernment of each ethical class as the factor itself; SĀ 713 and SN 46.52 therefore divide the factor along different axes. The Tibetan counterpart ju 61a.1–4 independently confirms the ethical division: both skillful and unskillful qualities are investigated for awakening.",
+      "limits": "These axes are not equivalent: internal does not mean unskillful, and external does not mean skillful. Both classes may be investigated without being cultivated indiscriminately.",
       "records": [
         "DVC-R002"
       ],
@@ -42,9 +42,15 @@
         {
           "label": "sn46.52:11.1",
           "url": "https://suttacentral.net/sn46.52/pli/ms#11.1"
+        },
+        {
+          "label": "ju 61a.1–4",
+          "url": "https://github.com/tadhondup/derge-tengyur/blob/b60435cd5c9825deb78fb894f24f51bf75695092/derge-tengyur-tags/146_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%87%E0%BD%B4.txt#L951-L954"
         }
       ],
-      "details": []
+      "details": [
+        "DVC-T003"
+      ]
     },
     {
       "id": "def-remembered-teaching",
@@ -71,8 +77,8 @@
       "id": "def-satipatthana",
       "kind": "explicit",
       "title": "Examining what is present during established mindfulness",
-      "summary": "MN 118, SN 54.13 and SN 54.16 apply the threefold examination formula to established mindfulness. SĀ 810, 733 and 737 independently preserve the sequence in the practice context. Examination follows mindfulness and leads to energy and the subsequent factors.",
-      "limits": "The exact referent of taṁ dhammaṁ in this context must be read from the practice setting; it is not explicitly identified with the breath alone, nor restricted to the fourth satipaṭṭhāna. The intervening feeling and mind sections are abbreviated in MN 118. The early parallel evidence establishes multiple contexts, not historical priority.",
+      "summary": "MN 118, SN 54.13 and SN 54.16 apply the threefold examination formula to established mindfulness. SĀ 810, 733 and 737 independently preserve the sequence in the practice context. Examination follows mindfulness and leads to energy and the subsequent factors. Tibetan nyu 14a.4–14b.4 explicitly describes successive development in contemplation of body, from established mindfulness to investigation and unflagging energy.",
+      "limits": "The exact referent of taṁ dhammaṁ in Pāli depends on the practice setting; it is not restricted to the breath or the fourth satipaṭṭhāna. The Tibetan verbs express examination and reflection but are not proof that dhammavicaya is identical to the technical jhāna pair vitakka/vicāra.",
       "records": [
         "DVC-F003"
       ],
@@ -108,18 +114,23 @@
         {
           "label": "SĀ 737",
           "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T02/T02n0099.xml#L18342"
+        },
+        {
+          "label": "nyu 14a.4–14b.4",
+          "url": "https://github.com/tadhondup/derge-tengyur/blob/b60435cd5c9825deb78fb894f24f51bf75695092/derge-tengyur-tags/147_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%89%E0%BD%B4.txt#L202-L210"
         }
       ],
       "details": [
         "DVC-C001",
-        "DVC-C015"
+        "DVC-C015",
+        "DVC-T005"
       ]
     },
     {
       "id": "def-nourishment",
       "kind": "functional",
       "title": "Nourishment through wise attention to ethical contrasts",
-      "summary": "SN 46.2 and 46.51 give the same four contrasts. Repeated wise attention to them feeds the arising and completion of the factor; SN 46.51 additionally treats non-attention as its lack of nourishment. SĀ 715 was reviewed earlier.",
+      "summary": "SN 46.2 and 46.51 give the same four contrasts. Repeated wise attention to them feeds the arising and completion of the factor; SN 46.51 additionally treats non-attention as its lack of nourishment. SĀ 715 was reviewed earlier. Tibetan ju 284b.3–286b.4 independently preserves the food/non-food distinction and the ethical contrast of skillful and unskillful qualities.",
       "limits": "A supporting condition is not an exhaustive definition. SN 46.51 uses the same contrasts to deprive doubt of nourishment, while SĀ 715 specifies dependent arising in its advice on doubt.",
       "records": [
         "DVC-F004"
@@ -140,15 +151,21 @@
         {
           "label": "SA715",
           "url": "https://suttacentral.net/sa715"
+        },
+        {
+          "label": "ju 284b.3–286b.4",
+          "url": "https://github.com/tadhondup/derge-tengyur/blob/b60435cd5c9825deb78fb894f24f51bf75695092/derge-tengyur-tags/146_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%87%E0%BD%B4.txt#L4529-L4562"
         }
       ],
-      "details": []
+      "details": [
+        "DVC-T004"
+      ]
     },
     {
       "id": "def-balance",
       "kind": "functional",
       "title": "Rousing a sluggish mind",
-      "summary": "In SN 46.53 investigation, energy and rapture help raise a sluggish mind; they are inappropriate to cultivate when it is agitated. Mindfulness is useful throughout.",
+      "summary": "In SN 46.53 investigation, energy and rapture help raise a sluggish mind; they are inappropriate to cultivate when it is agitated. Mindfulness is useful throughout. Tibetan nyu 52b.1–53a.2 also preserves the fire similes and explicitly includes the possibility that the mind is suspected of sinking or agitation.",
       "limits": "A context-dependent prescription for cultivation is not a prohibition on all discernment in an agitated mind. The Chinese witness SĀ 714 was reviewed in the earlier focused study.",
       "records": [
         "DVC-F005"
@@ -169,16 +186,22 @@
         {
           "label": "SA714",
           "url": "https://suttacentral.net/sa714"
+        },
+        {
+          "label": "nyu 52b.1–53a.2",
+          "url": "https://github.com/tadhondup/derge-tengyur/blob/b60435cd5c9825deb78fb894f24f51bf75695092/derge-tengyur-tags/147_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%89%E0%BD%B4.txt#L815-L824"
         }
       ],
-      "details": []
+      "details": [
+        "DVC-T006"
+      ]
     },
     {
       "id": "def-right-view",
       "kind": "classification",
       "title": "Investigation among expressions of noble right view",
-      "summary": "MN 117 includes the factor, wisdom, the faculty and power of wisdom and the path factor of right view in its description of noble, taintless, supramundane right view. MĀ 189 lacks that classification; MĀ 31 uses investigation wording in its definition of right view without naming the factor.",
-      "limits": "The scope of MN 117 is specifically noble right view in a noble mind developing the noble path. The current review confirms the Chinese absence of the supramundane classification in MĀ 189. Anālayo reports the same for the Tibetan discourse quotation (vol. 2, pp. 657–660); independent Tibetan primary inspection remains open. This formula alone does not establish a cross-tradition identity or historical priority.",
+      "summary": "MN 117 includes the factor, wisdom, the faculty and power of wisdom and the path factor of right view in its description of noble, taintless, supramundane right view. MĀ 189 lacks that classification; MĀ 31 uses investigation wording in its definition of right view without naming the factor. Up 6.080 independently confirms the absence of MN 117’s supramundane classification from its parallel. A distinct quoted discourse at nyu 16b.1–3 deploys the related investigation wording in an account of right view without expressly calling it an awakening factor.",
+      "limits": "Up 6.080 confirms the reported recensional difference (Anālayo vol. 2 pp. 657–660). The additional Tibetan formulation is a distinct discourse witness. Neither formula establishes a cross-tradition identity or historical priority.",
       "records": [
         "DVC-F006"
       ],
@@ -198,11 +221,21 @@
         {
           "label": "MĀ 31",
           "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0026.xml#L5631"
+        },
+        {
+          "label": "Up 6.080 · nyu 44a.4–44b.5",
+          "url": "https://github.com/tadhondup/derge-tengyur/blob/b60435cd5c9825deb78fb894f24f51bf75695092/derge-tengyur-tags/147_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%89%E0%BD%B4.txt#L682-L691"
+        },
+        {
+          "label": "nyu 16a.7–16b.3",
+          "url": "https://github.com/tadhondup/derge-tengyur/blob/b60435cd5c9825deb78fb894f24f51bf75695092/derge-tengyur-tags/147_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%89%E0%BD%B4.txt#L237-L241"
         }
       ],
       "details": [
         "DVC-C003",
-        "DVC-C017"
+        "DVC-C017",
+        "DVC-T002",
+        "DVC-T011"
       ]
     },
     {
@@ -247,9 +280,9 @@
     {
       "id": "def-breath",
       "kind": "functional",
-      "title": "Investigation cultivated together with mindfulness of breathing",
-      "summary": "SN 54.2 explicitly names the factor developed together with mindfulness of breathing; MN 118 describes fulfilment of the awakening factors and knowledge and liberation through the full training.",
-      "limits": "The compound ānāpānassatisahagataṁ establishes association, not a claim that the breath itself is the only object of every investigation, or that investigation is necessarily verbal thinking.",
+      "title": "Investigation cultivated with mindfulness of breathing and other practices",
+      "summary": "SN 54.2 explicitly names the factor developed together with mindfulness of breathing; MN 118 describes fulfilment of the awakening factors and knowledge and liberation through the full training. Tibetan ju 100a.6–100b.2 and ju 164b.7–165a.4 attest cultivation with unloveliness and the immeasurables respectively.",
+      "limits": "The expressions of association do not establish that breath, unattractiveness or loving-kindness is the sole object of investigation. The asubha witness does not spell out energy in its local list; the four immeasurables are abbreviated after loving-kindness. No harmonizing insertion is made.",
       "records": [
         "DVC-F008"
       ],
@@ -265,9 +298,20 @@
         {
           "label": "mn118:42.2",
           "url": "https://suttacentral.net/mn118/pli/ms#42.2"
+        },
+        {
+          "label": "ju 100a.6–100b.2",
+          "url": "https://github.com/tadhondup/derge-tengyur/blob/b60435cd5c9825deb78fb894f24f51bf75695092/derge-tengyur-tags/146_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%87%E0%BD%B4.txt#L1580-L1584"
+        },
+        {
+          "label": "ju 164b.7–165a.4",
+          "url": "https://github.com/tadhondup/derge-tengyur/blob/b60435cd5c9825deb78fb894f24f51bf75695092/derge-tengyur-tags/146_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%87%E0%BD%B4.txt#L2613-L2618"
         }
       ],
-      "details": []
+      "details": [
+        "DVC-T007",
+        "DVC-T008"
+      ]
     },
     {
       "id": "def-mastery",
@@ -321,7 +365,7 @@
       "id": "def-fruits",
       "kind": "context",
       "title": "Collective effects of cultivation",
-      "summary": "AN 10.102 associates all seven developed awakening factors with the three knowledges; AN 4.238 includes them in action that leads to the ending of action; AN 7.26 and DN 16/DĀ 2 concern non-decline. MN 2/AN 6.58 and MĀ 10/EĀ 40.6 place development among ways of abandoning influxes; SN 43.12 places it on the path to the unconditioned.",
+      "summary": "AN 10.102 associates all seven developed awakening factors with the three knowledges; AN 4.238 includes them in action that leads to the ending of action; AN 7.26 and DN 16/DĀ 2 concern non-decline. MN 2/AN 6.58 and MĀ 10/EĀ 40.6 place development among ways of abandoning influxes; SN 43.12 places it on the path to the unconditioned. Up 2.069 likewise presents cultivation of the factors as the seventh way to abandon influxes, introducing it by contemplating arising and cessation of the five aggregates subject to clinging. Other Tibetan lists are recorded separately.",
       "limits": "Results belong to the full group or its cultivation in the specified context. None of the texts assigns all these effects to investigation in isolation. Abbreviated group attestation does not imply a separately transmitted definition.",
       "records": [
         "DVC-F010"
@@ -366,12 +410,27 @@
         {
           "label": "EĀ 40.6",
           "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T02/T02n0125.xml#L18286"
+        },
+        {
+          "label": "Up 2.069 · ju 94a.3–7",
+          "url": "https://github.com/tadhondup/derge-tengyur/blob/b60435cd5c9825deb78fb894f24f51bf75695092/derge-tengyur-tags/146_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%87%E0%BD%B4.txt#L1481-L1485"
+        },
+        {
+          "label": "ju 189b.1–5",
+          "url": "https://github.com/tadhondup/derge-tengyur/blob/b60435cd5c9825deb78fb894f24f51bf75695092/derge-tengyur-tags/146_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%87%E0%BD%B4.txt#L3007-L3011"
+        },
+        {
+          "label": "nyu 39b.6–7",
+          "url": "https://github.com/tadhondup/derge-tengyur/blob/b60435cd5c9825deb78fb894f24f51bf75695092/derge-tengyur-tags/147_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%89%E0%BD%B4.txt#L612-L613"
         }
       ],
       "details": [
         "DVC-C004",
         "DVC-C006",
-        "DVC-C010"
+        "DVC-C010",
+        "DVC-T001",
+        "DVC-T009",
+        "DVC-T010"
       ]
     },
     {
@@ -431,9 +490,9 @@
     {
       "tradition": "Tibetan",
       "status": "partial",
-      "edition": "SuttaCentral sc-data c36ef7d039acb7ec7b17ad0c0293b5a7755817c5 catalogue/limited verse query; Anālayo vol. 2 pp. 657–660",
+      "edition": "Derge Tengyur, D 4094, vol. 146 ju and vol. 147 nyu; Esukhia/Barom Theksum Choling public-domain transcription via tadhondup/derge-tengyur b60435cd5c9825deb78fb894f24f51bf75695092",
       "evidence": "#coverage-tibetan",
-      "gaps": "D 4094/Q 5595 quotation for MN 117 and Up 2.069 (MN 2/AN 6.58) are identified, but independently readable early-discourse originals for their relevant passages have not been obtained in this pass. Tibetan DN 16 verse leads are not the investigation-factor locus. No claim of absence."
+      "gaps": "Both Up 2.069 and Up 6.080 are now independently inspected. A lexical pass over the entire D 4094 transcribed span (ju 1b–287a and nyu 1b–95a) found 24 exact long-form occurrences and 3 shorter variants in the stated spellings, including across folio or line breaks. All 27 have local adjudication in DVC-T001–T012, plus the deliberately inspected Up 6.080 negative locus. The scan does not exhaust alternative Tibetan spellings, all early quotations in the Kangyur/Tengyur, Peking comparison, or historical-scope judgment. Tibetan DN 16 verse leads concern other loci; no universal absence claim."
     },
     {
       "tradition": "Other early witnesses",

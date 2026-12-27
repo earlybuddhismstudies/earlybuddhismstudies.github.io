@@ -1,0 +1,387 @@
+{
+  "concept": "dhammavicaya",
+  "reviewed": "2026-12-27",
+  "status": "partial",
+  "edition": {
+    "edition": "Derge Tengyur D 4094, Esukhia/Barom Theksum Choling transcription via tadhondup/derge-tengyur",
+    "commit": "b60435cd5c9825deb78fb894f24f51bf75695092",
+    "volumes": [
+      {
+        "volume": 146,
+        "blob": "d55f2aef9307bb38a6585f2f54c95c5e3b6d4bc6",
+        "source": "https://github.com/tadhondup/derge-tengyur/blob/b60435cd5c9825deb78fb894f24f51bf75695092/derge-tengyur-tags/146_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%87%E0%BD%B4.txt",
+        "includedLines": 4574
+      },
+      {
+        "volume": 147,
+        "blob": "cdc4ab192373b1d32a2d3edb0ed2e597b7fb242f",
+        "source": "https://github.com/tadhondup/derge-tengyur/blob/b60435cd5c9825deb78fb894f24f51bf75695092/derge-tengyur-tags/147_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%89%E0%BD%B4.txt",
+        "includedLines": 1502
+      }
+    ]
+  },
+  "method": "Join lines after removing opening folio/line markers and trim outer whitespace. For volume 147 stop before {D4095}. Search literal forms, preserving textual variants rather than silently correcting Sanskrit/Tibetan. Local context adjudication, not exhaustive Tibetan semantic search.",
+  "searchForms": [
+    "ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ",
+    "ཆོས་རྣམ་པར་འབྱེད་པ",
+    "ཆོས་རབ་ཏུ་འབྱེད་པ",
+    "ཆོས་རབ་ཏུ་རྣམ་པར་དབྱེ་བ"
+  ],
+  "counts": {
+    "exactLong": 24,
+    "short": 3,
+    "total": 27
+  },
+  "hits": [
+    {
+      "volume": 146,
+      "line": 24,
+      "folio": "[3a.2]",
+      "exact": "ཆོས་རབ་ཏུ་འབྱེད་པ",
+      "context": "ཆེན་པོ་རྗེས་སུ་ཐོབ་ནས་མཐོང་ཞིང་ཆོས་མངོན་པར་ཤེས་ཏེ། ཉན་ཐོས་རྣམས་ལ་ཆོས་རབ་ཏུ་འབྱེད་པ་དང་། ཡང་དག་པར་རབ་ཏུ་འབྱེད་པ་དང་། ལྷན་ཅིག་ཆོས་དང་ལྷན་ཅིག་བརྩོན་པ་སྟེན་པར་བྱེད་དེ། ཇི་",
+      "decision": "DVC-T012"
+    },
+    {
+      "volume": 146,
+      "line": 951,
+      "folio": "[61a.1]",
+      "exact": "ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ",
+      "context": "་ནི་དྲན་པ་ཡང་དག་བྱང་ཆུབ་ཀྱི་ཡན་ལག་གཉིས་སུ་འགྱུར་རོ། །དགེ་སློང་དག་ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ་ཡང་དག་བྱང་ཆུབ་ཀྱི་ཡན་ལག་ཉེ་བར་བསྟན་པར་བྱ་སྟེ། རྣམ་གྲངས་གང་གིས་ན་ཆོས་རབ་ཏུ་རྣམ་པར་འབྱ",
+      "decision": "DVC-T003"
+    },
+    {
+      "volume": 146,
+      "line": 952,
+      "folio": "[61a.2]",
+      "exact": "ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ",
+      "context": "་ཡང་དག་བྱང་ཆུབ་ཀྱི་ཡན་ལག་ཉེ་བར་བསྟན་པར་བྱ་སྟེ། རྣམ་གྲངས་གང་གིས་ན་ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ་ཡང་དག་བྱང་ཆུབ་ཀྱི་ཡན་ལག་རྣམ་པ་གཉིས་སུ་འགྱུར་ཞེ་ན། དགེ་བའི་ཆོས་རྣམས་ལ་རབ་ཏུ་རྣམ་པར་འབ",
+      "decision": "DVC-T003"
+    },
+    {
+      "volume": 146,
+      "line": 952,
+      "folio": "[61a.2]",
+      "exact": "ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ",
+      "context": "་ཆོས་རྣམས་ལ་རབ་ཏུ་རྣམ་པར་འབྱེད་པ་ཡང་ཡོད་ལ། མི་དགེ་བའི་ཆོས་རྣམས་ལ་ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ་ཡང་ཡོད་དོ། །དེ་ལ་དགེ་བའི་ཆོས་རྣམས་ལ་རབ་ཏུ་རྣམ་པར་འབྱེད་པ་དེ་ཡང་བྱང་ཆུབ་ཀྱི་ཡན་ལག་སྟེ",
+      "decision": "DVC-T003"
+    },
+    {
+      "volume": 146,
+      "line": 954,
+      "folio": "[61a.4]",
+      "exact": "ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ",
+      "context": "ྣམ་པར་འབྱེད་པ་ཡང་དག་བྱང་ཆུབ་ཀྱི་ཡན་ལག་ཉེ་བར་བསྟན་པ་རྣམ་གྲངས་འདིས་ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ་ཡང་དག་བྱང་ཆུབ་ཀྱི་ཡན་ལག་རྣམ་པ་གཉིས་སུ་འགྱུར་རོ། །དགེ་སློང་དག་བརྩོན་འགྲུས་ཡང་དག་བྱང་ཆ",
+      "decision": "DVC-T003"
+    },
+    {
+      "volume": 146,
+      "line": 954,
+      "folio": "[61a.4]",
+      "exact": "ཆོས་རྣམ་པར་འབྱེད་པ",
+      "context": "ངོན་པར་ཤེས་པ་ཡང་དག་པར་རྟོགས་པ་མྱ་ངན་ལས་འདས་པ་སྒྲུབ་པར་བྱེད་པའོ། །ཆོས་རྣམ་པར་འབྱེད་པ་ཡང་དག་བྱང་ཆུབ་ཀྱི་ཡན་ལག་ཉེ་བར་བསྟན་པ་རྣམ་གྲངས་འདིས་ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ་ཡང་དག་བྱ",
+      "decision": "DVC-T003"
+    },
+    {
+      "volume": 146,
+      "line": 1483,
+      "folio": "[94a.5]",
+      "exact": "ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ",
+      "context": "ོག་པ་ལ་གནས་པ། རྣམ་པར་སྤོང་བས་ཡོངས་སུ་བསྒྱུར་བར་སྒོམ་པར་བྱེད་དོ། །ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ་དང་། བརྩོན་འགྲུས་དང་། དགའ་བ་དང་། ཤིན་ཏུ་སྦྱངས་པ་དང་། ཏིང་ངེ་འཛིན་དང་། བཏང་སྙོམས་བྱང་",
+      "decision": "DVC-T001"
+    },
+    {
+      "volume": 146,
+      "line": 1583,
+      "folio": "[100b.1]",
+      "exact": "ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ",
+      "context": "སྒོམ་པར་བྱེད་དེ། དགེ་སློང་འདི་ལ་མི་སྡུག་པ་དང་ལྷན་ཅིག་པར་གྱུར་པའི་ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ་དང་། དགའ་བ་དང་ཤིན་ཏུ་སྦྱངས་པ་དང་། ཏིང་ངེ་འཛིན་དང་། བཏང་སྙོམས་ཡང་དག་བྱང་ཆུབ་ཀྱི་ཡན་ལག",
+      "decision": "DVC-T007"
+    },
+    {
+      "volume": 146,
+      "line": 2616,
+      "folio": "[165a.2]",
+      "exact": "ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ",
+      "context": "ཡོངས་སུ་བསྒྱུར་བ་སྒོམ་པར་བྱེད་དོ། །བྱམས་པ་དང་ལྷག་ཅིག་པར་གྱུར་པའི་ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ་དང་། བརྩོན་འགྲུས་དང་། དགའ་བ་དང་། ཤིན་ཏུ་སྦྱངས་པ་དང་། ཏིང་ངེ་འཛིན་དང་། བཏང་སྙོམས་ཡང་ད",
+      "decision": "DVC-T008"
+    },
+    {
+      "volume": 146,
+      "line": 3010,
+      "folio": "[189b.4]",
+      "exact": "ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ",
+      "context": "་ལག་བདུན་གང་ཞེ་ན། འདི་ལྟ་སྟེ། དྲན་པ་ཡང་དག་བྱང་ཆུབ་ཀྱི་ཡན་ལག་དང་། ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ་དང་། བརྩོན་འགྲུས་དང་། དགའ་བ་དང་། ཤིན་ཏུ་སྦྱངས་པ་དང་། བཏང་སྙོམས་དང་། ཏིང་ངེ་འཛིན་ཡང་ད",
+      "decision": "DVC-T009"
+    },
+    {
+      "volume": 146,
+      "line": 4529,
+      "folio": "[284b.3]",
+      "exact": "ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ",
+      "context": "ྱང་ཆུབ་ཀྱི་ཡན་ལག་མ་སྐྱེས་པ་མི་སྐྱེ་ཞིང་སྐྱེས་པ་ཉམས་པར་འགྱུར་རོ། །ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ་དང་། བརྩོན་འགྲུས་དང་། དགའ་བ་དང་།ཤིན་ཏུ་སྦྱངས་པ་དང་། ཏིང་ངེ་འཛིན་དང་། བཏང་སྙོམས་ཡང་དག",
+      "decision": "DVC-T004"
+    },
+    {
+      "volume": 146,
+      "line": 4533,
+      "folio": "[284b.7]",
+      "exact": "ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ",
+      "context": "ི་ནི་དྲན་པ་ཡང་དག་བྱང་ཆུབ་ཀྱི་ཡན་ལག་གི་ཟས་མ་ཡིན་པའོ། །དགེ་སློང་དག་ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ་ཡང་དག་བྱང་ཆུབ་ཀྱི་ཡན་ལག་གི་ཟས་མ་ཡིན་པ་གང་ཞེ་ན། དགེ་བའི་ཆོས་རྣམས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ",
+      "decision": "DVC-T004"
+    },
+    {
+      "volume": 146,
+      "line": 4535,
+      "folio": "[285a.1]",
+      "exact": "ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ",
+      "context": "་འབྱེད་པ་སྟེ། དེ་ལ་ཚུལ་བཞིན་མ་ཡིན་པ་ཡིད་ལ་བྱེད་པ་ལན་མང་དུ་བྱེད་ན་ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ་ཡང་དག་བྱང་ཆུབ་ཀྱི་ཡན་ལག་མ་སྐྱེས་པ་མི་སྐྱེ་ཞིང་སྐྱེས་པ་ཉམས་པར་འགྱུར་ཏེ། དགེ་སློང་དག་འ",
+      "decision": "DVC-T004"
+    },
+    {
+      "volume": 146,
+      "line": 4535,
+      "folio": "[285a.1]",
+      "exact": "ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ",
+      "context": "་སྐྱེས་པ་མི་སྐྱེ་ཞིང་སྐྱེས་པ་ཉམས་པར་འགྱུར་ཏེ། དགེ་སློང་དག་འདི་ནི་ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ་ཡང་དག་བྱང་ཆུབ་ཀྱི་ཡན་ལག་གི་ཟས་མ་ཡིན་པའོ། །དགེ་སློང་དག་བརྩོན་འགྲུས་ཡང་དག་བྱང་ཆུབ་ཀྱི་",
+      "decision": "DVC-T004"
+    },
+    {
+      "volume": 146,
+      "line": 4556,
+      "folio": "[286a.6]",
+      "exact": "ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ",
+      "context": "ེས་པ་དག་སྐྱེ་ཞིང་སྐྱེས་པ་དག་ཕྱིར་ཞིང་འཕེལ་བ་དང་ཡངས་པར་འགྱུར་རོ། །ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ་དང་། བརྩོན་འགྲུས་དང་། ཤིན་ཏུ་སྦྱོངས་པ་དང་། ཏིང་ངེ་འཛིན་དང་། བཏང་སྙོམས་ཡང་དག་བྱང་ཆུབ་",
+      "decision": "DVC-T004"
+    },
+    {
+      "volume": 146,
+      "line": 4560,
+      "folio": "[286b.2]",
+      "exact": "ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ",
+      "context": "དི་ནི་དྲན་པ་ཡང་དག་བྱང་ཆུབ་ཀྱི་ཡན་ལག་གི་ཟས་ཞེས་བྱའོ། །དགེ་སློང་དག་ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ་ཡང་དག་བྱང་ཆུབ་ཀྱི་ཡན་ལག་གི་ཟས་གང་ཞེ་ན། དགེ་བའི་ཆོས་རྣམས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ་དང་། མི",
+      "decision": "DVC-T004"
+    },
+    {
+      "volume": 146,
+      "line": 4561,
+      "folio": "[286b.3]",
+      "exact": "ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ",
+      "context": "ྣམ་པར་འབྱེད་པ་སྟེ། དེ་ལ་ཚུལ་བཞིན་དུ་ཡིད་ལ་བྱེད་པ་ལན་མང་དུ་བྱེད་ན་ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ་ཡང་དག་བྱང་ཆུབ་ཀྱི་ཡན་ལག་མ་སྐྱེས་པ་དག་སྐྱེ་བར་འགྱུར་ཞིང་སྐྱེས་པ་དག་ཕྱིར་ཞིང་འཕེལ་ཞིང་",
+      "decision": "DVC-T004"
+    },
+    {
+      "volume": 146,
+      "line": 4562,
+      "folio": "[286b.4]",
+      "exact": "ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ",
+      "context": "ཕྱིར་ཞིང་འཕེལ་ཞིང་རྒྱས་པ་དང་ཡངས་པར་འགྱུར་རོ། །དགེ་སློང་དག་འདི་ནི་ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ་ཡང་དག་བྱང་ཆུབ་ཀྱི་ཡན་ལག་གི་ཟས་ཞེས་བྱའོ། །དགེ་སློང་དག་བརྩོན་འགྲུས་ཡང་དག་བྱང་ཆུབ་ཀྱི་ཡ",
+      "decision": "DVC-T004"
+    },
+    {
+      "volume": 147,
+      "line": 208,
+      "folio": "[14b.2]",
+      "exact": "ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ",
+      "context": "། རབ་ཏུ་སེམས་པ་དང་། ཡོངས་སུ་རྟོག་པ་དང་། རྣམ་པར་དཔྱོད་པར་བྱེད་ཅིང་ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ་ཡང་དག་བྱང་ཆུབ་ཀྱི་ཡན་ལག་དེའི་ཚེ་མགོ་རྩོམ་པ་ཡིན་ཞིང་། ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ་ཡང་དག་",
+      "decision": "DVC-T005"
+    },
+    {
+      "volume": 147,
+      "line": 209,
+      "folio": "[14b.3]",
+      "exact": "ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ",
+      "context": "་པར་འབྱེད་པ་ཡང་དག་བྱང་ཆུབ་ཀྱི་ཡན་ལག་དེའི་ཚེ་མགོ་རྩོམ་པ་ཡིན་ཞིང་། ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ་ཡང་དག་བྱང་ཆུབ་ཀྱི་ཡན་ལག་དེའི་ཚེ་བསྒོམ་པར་འགྱུར་ལ། ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ་ཡང་དག་བྱང",
+      "decision": "DVC-T005"
+    },
+    {
+      "volume": 147,
+      "line": 209,
+      "folio": "[14b.3]",
+      "exact": "ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ",
+      "context": "རྣམ་པར་འབྱེད་པ་ཡང་དག་བྱང་ཆུབ་ཀྱི་ཡན་ལག་དེའི་ཚེ་བསྒོམ་པར་འགྱུར་ལ། ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ་ཡང་དག་བྱང་ཆུབ་ཀྱི་ཡན་ལག་དེའི་ཚེ་བསྒོམ་པ་ཡོངས་སུ་རྫོགས་པར་འགྱུར་རོ། །དེ་ཆོས་དེ་དག་ལ་ས",
+      "decision": "DVC-T005"
+    },
+    {
+      "volume": 147,
+      "line": 240,
+      "folio": "[16b.2]",
+      "exact": "ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ",
+      "context": "ལམ་དུ་ཡིད་ལ་བྱེད་པའི་ཟག་པ་མེད་པའི་ཡིད་ལ་བྱེད་པ་དང་མཚུངས་པར་ལྡན་པ་ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ་གང་ཡིན་པ་དང་། རྣམ་པར་འབྱེད་པ་དང་། རབ་ཏུ་རྣམ་པར་འབྱེད་པ་དང་། མཚོན་པ་དང་། ཡང་དག་པར་མཚོ",
+      "decision": "DVC-T011"
+    },
+    {
+      "volume": 147,
+      "line": 613,
+      "folio": "[39b.7]",
+      "exact": "ཆོས་རབ་ཏུ་འབྱེད་པ",
+      "context": "་ལག་ནི་བདུན་ཏེ། བདུན་གང་ཞེ་ན། དྲན་པ་ཡང་དག་བྱང་ཆུབ་ཀྱི་ཡན་ལག་དང་། ཆོས་རབ་ཏུ་འབྱེད་པ་དང་། བརྩོན་འགྲུས་དང་། དགའ་བ་དང་། ཤིན་ཏུ་སྦྱངས་པ་དང་། ཏིང་ངེ་འཛིན་དང་། བཏང་སྙོམས་ཡང་ད",
+      "decision": "DVC-T010"
+    },
+    {
+      "volume": 147,
+      "line": 816,
+      "folio": "[52b.2]",
+      "exact": "ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ",
+      "context": "་པར་བྱེད་པའི་ཕྱིར་རོ། །གང་གི་ཚེ་རྒོད་པ་དང་རྒོད་པར་དོགས་པ་དེའི་ཚེ་ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ་ཡང་དག་བྱང་ཆུབ་ཀྱི་ཡན་ལག་དང་། བརྩོན་འགྲུས་ཡང་དག་བྱང་ཆུབ་ཀྱི་ཡན་ལག་དང་། དགའ་བ་ཡང་དག་བྱ",
+      "decision": "DVC-T006"
+    },
+    {
+      "volume": 147,
+      "line": 818,
+      "folio": "[52b.4]",
+      "exact": "ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ",
+      "context": "ེ་བཞིན་ནོ། །དེ་བཞིན་དུ་གང་གི་ཚེ་རྒོད་པ་དང་རྒོད་པར་དོགས་པ་དེའི་ཚེ་ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ་ཡང་དག་བྱང་ཆུབ་ཀྱི་ཡན་ལག་དང་། བརྩོན་འགྲུས་ཡང་དག་བྱང་ཆུབ་ཀྱི་ཡན་ལག་དང་། དགའ་བ་ཡང་དག་བྱ",
+      "decision": "DVC-T006"
+    },
+    {
+      "volume": 147,
+      "line": 819,
+      "folio": "[52b.5]",
+      "exact": "ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ",
+      "context": "ར་རོ། །དགེ་སློང་དག་གང་གི་ཚེ་སེམས་ཞུམ་པ་དང་ཞུམ་པར་དོགས་པ་དེའི་ཚེ། ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ་ཡང་དག་བྱང་ཆུབ་ཀྱི་ཡན་ལག་དང་། བརྩོན་འགྲུས་ཡང་དག་བྱང་ཆུབ་ཀྱི་ཡན་ལག་དང་། དགའ་བ་ཡང་དག་བྱ",
+      "decision": "DVC-T006"
+    },
+    {
+      "volume": 147,
+      "line": 823,
+      "folio": "[53a.1]",
+      "exact": "ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ",
+      "context": "་དེ་བཞིན་ནོ། །དེ་བཞིན་དུ་གང་གི་ཚེ་ཞུམ་པ་དང་ཞུམ་པར་དོགས་པ་དེའི་ཚེ་ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ་ཡང་དག་བྱང་ཆུབ་ཀྱི་ཡན་ལག་དང་། བརྩོན་འགྲུས་ཡང་དག་བྱང་ཆུབ་ཀྱི་ཡན་ལག་དང་། དགའ་བ་ཡང་དག་བྱ",
+      "decision": "DVC-T006"
+    }
+  ],
+  "records": [
+    {
+      "id": "DVC-T001",
+      "context": "MN 2 / AN 6.58",
+      "label": "Up 2.069 · ju 94a.3–7",
+      "v": 146,
+      "a": 1481,
+      "b": 1485,
+      "kind": "Explicit cultivation in an experiential context",
+      "finding": "The seventh way of abandoning influxes begins with observing arising and cessation of the five aggregates subject to clinging. It then names mindfulness, investigation, energy, joy, tranquility, concentration and equanimity, based on seclusion, dispassion and cessation and tending to relinquishment. This is not a definition of every investigation object. Anālayo vol. 1 p. 32 n. 44 reports this distinctive context; independently confirmed in the Tibetan text.",
+      "url": "https://github.com/tadhondup/derge-tengyur/blob/b60435cd5c9825deb78fb894f24f51bf75695092/derge-tengyur-tags/146_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%87%E0%BD%B4.txt#L1481-L1485"
+    },
+    {
+      "id": "DVC-T002",
+      "context": "MN 117 / MĀ 189",
+      "label": "Up 6.080 · nyu 44a.4–44b.5",
+      "v": 147,
+      "a": 682,
+      "b": 691,
+      "kind": "Recensional difference",
+      "finding": "Right view recognizes wrong and right view; the positive and negative accounts of actions and their results are followed by effort and mindfulness. The quoted discourse lacks MN 117:8.2’s separate supramundane right-view formula, including the named awakening factor. Review of nyu 43b.7–47a confirms the structure, not an absence of all investigation terminology throughout D 4094.",
+      "url": "https://github.com/tadhondup/derge-tengyur/blob/b60435cd5c9825deb78fb894f24f51bf75695092/derge-tengyur-tags/147_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%89%E0%BD%B4.txt#L682-L691"
+    },
+    {
+      "id": "DVC-T003",
+      "context": "SN 46.52 / SĀ 713",
+      "label": "ju 61a.1–4",
+      "v": 146,
+      "a": 951,
+      "b": 954,
+      "kind": "Explicit twofold definition",
+      "finding": "The monk is instructed in the two forms: investigating skillful qualities and investigating unskillful qualities. Both lead to higher knowledge, awakening and nirvāṇa. Like SĀ 713, the contrast is ethical, not the inner/outer division of SN 46.52. The shorter spelling at 61a.4 is a variant within the same passage.",
+      "url": "https://github.com/tadhondup/derge-tengyur/blob/b60435cd5c9825deb78fb894f24f51bf75695092/derge-tengyur-tags/146_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%87%E0%BD%B4.txt#L951-L954"
+    },
+    {
+      "id": "DVC-T004",
+      "context": "SN 46.51 / SĀ 715",
+      "label": "ju 284b.3–286b.4",
+      "v": 146,
+      "a": 4529,
+      "b": 4562,
+      "kind": "Nourishment and deprivation",
+      "finding": "The food and non-food sections specify discernment of wholesome and unwholesome qualities. Repeated proper attention to these gives rise to and grows the factor; repeated improper attention prevents its arising or causes decline. The positive and negative local definitions correspond closely to SĀ 715’s ethical contrast rather than SN 46.51’s fuller four pairs. Local factors are named in abbreviation as well as detailed descriptions.",
+      "url": "https://github.com/tadhondup/derge-tengyur/blob/b60435cd5c9825deb78fb894f24f51bf75695092/derge-tengyur-tags/146_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%87%E0%BD%B4.txt#L4529-L4562"
+    },
+    {
+      "id": "DVC-T005",
+      "context": "SĀ 733 / 737; MN 118; SN 46.3 (shared sequence)",
+      "label": "nyu 14a.4–14b.4",
+      "v": 147,
+      "a": 202,
+      "b": 210,
+      "kind": "Explicit gradual succession",
+      "finding": "A monk asks about the awakening factors. The answer explicitly says that the factors arise, are attained, and are perfected successively. With body contemplation, mindfulness is established; one thinks about, reflects on, examines that dharma, and investigation arises, develops and is perfected. Unflagging energy follows. The Tibetan verbs do not by themselves establish identity with the technical jhāna pair vitakka/vicāra. Compare the satipaṭṭhāna setting in SĀ 733/737.",
+      "url": "https://github.com/tadhondup/derge-tengyur/blob/b60435cd5c9825deb78fb894f24f51bf75695092/derge-tengyur-tags/147_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%89%E0%BD%B4.txt#L202-L210"
+    },
+    {
+      "id": "DVC-T006",
+      "context": "SN 46.53 / SĀ 714",
+      "label": "nyu 52b.1–53a.2",
+      "v": 147,
+      "a": 815,
+      "b": 824,
+      "kind": "Mind-state-sensitive cultivation",
+      "finding": "The fire similes distinguish the appropriate time for investigation, energy and joy from that for tranquility, concentration and equanimity. Investigation helps stimulate a sunken mind or one suspected of sinking; it is not the time for these stimulating factors when the mind is agitated or suspected of agitation. This is a timing instruction, not a universal prohibition on discernment.",
+      "url": "https://github.com/tadhondup/derge-tengyur/blob/b60435cd5c9825deb78fb894f24f51bf75695092/derge-tengyur-tags/147_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%89%E0%BD%B4.txt#L815-L824"
+    },
+    {
+      "id": "DVC-T007",
+      "context": "Compare SN 46.67 and asubha practice",
+      "label": "ju 100a.6–100b.2",
+      "v": 146,
+      "a": 1580,
+      "b": 1584,
+      "kind": "Cultivation in association with unloveliness",
+      "finding": "The discourse names investigation associated with contemplation of the unattractive (mi sdug pa; aśubha), and describes the factors as tending towards relinquishment. The local list does not separately spell out energy, despite naming the other six; no harmonizing reconstruction is silently inserted.",
+      "url": "https://github.com/tadhondup/derge-tengyur/blob/b60435cd5c9825deb78fb894f24f51bf75695092/derge-tengyur-tags/146_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%87%E0%BD%B4.txt#L1580-L1584"
+    },
+    {
+      "id": "DVC-T008",
+      "context": "Compare SN 46.54",
+      "label": "ju 164b.7–165a.4",
+      "v": 146,
+      "a": 2613,
+      "b": 2618,
+      "kind": "Cultivation with the immeasurables",
+      "finding": "The discourse applies the seven factors, including investigation, together with loving-kindness (byams pa). At the conclusion it instructs the same for compassion, sympathetic joy and equanimity. This is an association of practices and does not establish that dhammavicaya is identical to loving-kindness or an absorption factor.",
+      "url": "https://github.com/tadhondup/derge-tengyur/blob/b60435cd5c9825deb78fb894f24f51bf75695092/derge-tengyur-tags/146_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%87%E0%BD%B4.txt#L2613-L2618"
+    },
+    {
+      "id": "DVC-T009",
+      "context": "SN 46.42 (seven treasures)",
+      "label": "ju 189b.1–5",
+      "v": 146,
+      "a": 3007,
+      "b": 3011,
+      "kind": "List-order variant",
+      "finding": "The arising of a wheel-turning king's seven treasures is compared with the Buddha's arising and the seven awakening factors. In this list, equanimity precedes concentration, a further independent example of order variation. This enumeration is not a causal account of sequential development.",
+      "url": "https://github.com/tadhondup/derge-tengyur/blob/b60435cd5c9825deb78fb894f24f51bf75695092/derge-tengyur-tags/146_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%87%E0%BD%B4.txt#L3007-L3011"
+    },
+    {
+      "id": "DVC-T010",
+      "context": "Seven factors among the requisites of awakening",
+      "label": "nyu 39b.6–7",
+      "v": 147,
+      "a": 612,
+      "b": 613,
+      "kind": "Explicit list, shorter wording",
+      "finding": "A quoted short discourse names the seven factors, using chos rab tu ’byed pa rather than the longer common spelling. The preceding and following quotations give other sets (faculties, powers and path); this is an independent list attestation, not a distinct definition.",
+      "url": "https://github.com/tadhondup/derge-tengyur/blob/b60435cd5c9825deb78fb894f24f51bf75695092/derge-tengyur-tags/147_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%89%E0%BD%B4.txt#L612-L613"
+    },
+    {
+      "id": "DVC-T011",
+      "context": "Compare MN 117; SĀ 785/789 (related formulation)",
+      "label": "nyu 16a.7–16b.3",
+      "v": 147,
+      "a": 237,
+      "b": 241,
+      "kind": "Related expression, not named awakening factor",
+      "finding": "A distinct quoted discourse describes supramundane, influx-free right view in association with attention to the four truths, using chos rab tu rnam par ’byed pa in a series of discernment expressions. This is not Up 6.080 and it lacks the explicit designation “awakening factor” here. The locus adds evidence for the relation to right view without establishing the special MN 117 identification or the age of this formulation.",
+      "url": "https://github.com/tadhondup/derge-tengyur/blob/b60435cd5c9825deb78fb894f24f51bf75695092/derge-tengyur-tags/147_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%89%E0%BD%B4.txt#L237-L241"
+    },
+    {
+      "id": "DVC-T012",
+      "context": "Excluded search lead",
+      "label": "ju 3a.2",
+      "v": 146,
+      "a": 24,
+      "b": 24,
+      "kind": "Non-factor phrase / scope exclusion",
+      "finding": "A passage describing the teacher’s elucidation of Dhamma to disciples has the shorter phrase, but not the factor designation or a seven-factor context. Not counted as direct early-discourse factor evidence.",
+      "url": "https://github.com/tadhondup/derge-tengyur/blob/b60435cd5c9825deb78fb894f24f51bf75695092/derge-tengyur-tags/146_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%87%E0%BD%B4.txt#L24-L24"
+    }
+  ]
+}
