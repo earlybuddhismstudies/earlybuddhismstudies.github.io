@@ -2,7 +2,7 @@
   "concept": "dhammavicaya",
   "reviewed": "2026-12-27",
   "status": "partial",
-  "scope": "12 identified definition and usage families; 46 literal core Pāli segments in 30 discourse IDs, 71 token occurrences, 29 exact normalized strings. Selected complete Pāli contexts, earlier independent Chinese reviews. Literal index scope only: neither complete full-context adjudication nor cross-language exhaustive coverage.",
+  "scope": "12 definition and usage families; 46 literal core Pāli segments in 30 discourse IDs, 71 word occurrences, 29 exact normalized strings. All literal locations now have local context adjudication or prior documented review, including abbreviated units; long-discourse complete contextual review is not claimed. Additional related Pāli expressions, identified Chinese parallel sections and selected Sanskrit witnesses reviewed. Multilingual and historical-scope gaps remain.",
   "families": [
     {
       "id": "def-inner-outer",
@@ -71,8 +71,8 @@
       "id": "def-satipatthana",
       "kind": "explicit",
       "title": "Examining what is present during established mindfulness",
-      "summary": "MN 118 applies the same threefold examination formula to satipaṭṭhāna. Mindfulness is established and not lost; examination with wisdom follows, then aroused energy and the subsequent factors.",
-      "limits": "The exact referent of taṁ dhammaṁ in this context must be read from the practice setting; it is not explicitly identified with the breath alone, nor restricted to the fourth satipaṭṭhāna. The intervening feeling and mind sections are abbreviated in the received Pāli.",
+      "summary": "MN 118, SN 54.13 and SN 54.16 apply the threefold examination formula to established mindfulness. SĀ 810, 733 and 737 independently preserve the sequence in the practice context. Examination follows mindfulness and leads to energy and the subsequent factors.",
+      "limits": "The exact referent of taṁ dhammaṁ in this context must be read from the practice setting; it is not explicitly identified with the breath alone, nor restricted to the fourth satipaṭṭhāna. The intervening feeling and mind sections are abbreviated in MN 118. The early parallel evidence establishes multiple contexts, not historical priority.",
       "records": [
         "DVC-F003"
       ],
@@ -88,9 +88,32 @@
         {
           "label": "mn118:38.5",
           "url": "https://suttacentral.net/mn118/pli/ms#38.5"
+        },
+        {
+          "label": "sn54.13:11.3",
+          "url": "https://suttacentral.net/sn54.13/pli/ms#11.3"
+        },
+        {
+          "label": "sn54.16:10.3",
+          "url": "https://suttacentral.net/sn54.16/pli/ms#10.3"
+        },
+        {
+          "label": "SĀ 810",
+          "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T02/T02n0099.xml#L19385"
+        },
+        {
+          "label": "SĀ 733",
+          "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T02/T02n0099.xml#L18303"
+        },
+        {
+          "label": "SĀ 737",
+          "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T02/T02n0099.xml#L18342"
         }
       ],
-      "details": []
+      "details": [
+        "DVC-C001",
+        "DVC-C015"
+      ]
     },
     {
       "id": "def-nourishment",
@@ -154,8 +177,8 @@
       "id": "def-right-view",
       "kind": "classification",
       "title": "Investigation among expressions of noble right view",
-      "summary": "MN 117 includes the factor, wisdom, the faculty and power of wisdom and the path factor of right view in its description of noble, taintless, supramundane right view.",
-      "limits": "The scope is specifically noble right view in a noble mind developing the noble path. Anālayo reports that MĀ 189 and the Tibetan discourse quotation lack the supramundane path-factor definitions (A Comparative Study, vol. 2, pp. 657–660); independent primary parallel inspection remains open. This formula alone does not establish an early cross-tradition identity or historical priority.",
+      "summary": "MN 117 includes the factor, wisdom, the faculty and power of wisdom and the path factor of right view in its description of noble, taintless, supramundane right view. MĀ 189 lacks that classification; MĀ 31 uses investigation wording in its definition of right view without naming the factor.",
+      "limits": "The scope of MN 117 is specifically noble right view in a noble mind developing the noble path. The current review confirms the Chinese absence of the supramundane classification in MĀ 189. Anālayo reports the same for the Tibetan discourse quotation (vol. 2, pp. 657–660); independent Tibetan primary inspection remains open. This formula alone does not establish a cross-tradition identity or historical priority.",
       "records": [
         "DVC-F006"
       ],
@@ -167,9 +190,20 @@
         {
           "label": "mn117:9.1",
           "url": "https://suttacentral.net/mn117/pli/ms#9.1"
+        },
+        {
+          "label": "MĀ 189",
+          "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0026.xml#L29600"
+        },
+        {
+          "label": "MĀ 31",
+          "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0026.xml#L5631"
         }
       ],
-      "details": []
+      "details": [
+        "DVC-C003",
+        "DVC-C017"
+      ]
     },
     {
       "id": "def-ethics-relating",
@@ -229,8 +263,8 @@
       "id": "def-mastery",
       "kind": "context",
       "title": "Cultivation, recognition and mastery of the seven factors",
-      "summary": "SN 46.4 is Sāriputta’s account of dwelling with whichever awakening factor he wishes, knowing its stability and the condition of its falling away.",
-      "limits": "The factor is named in the list. The individual formula for investigation is abbreviated. Recognition and investigation are related but are not identical simply because both involve knowing.",
+      "summary": "SN 46.4 and SĀ 718 describe Sāriputta’s mastery of the seven factors. MN 10/DN 22 and MĀ 98 recognize presence, absence, arising and continuing development of the factor; EĀ 12.1 instructs direct cultivation.",
+      "limits": "Recognition and investigation are related but are not identical simply because both involve knowing. The Chinese satipaṭṭhāna instructions vary; the individual mastery formula in SN 46.4 and SĀ 718 is abbreviated.",
       "records": [
         "DVC-F009"
       ],
@@ -246,16 +280,39 @@
         {
           "label": "sn46.4:2.9",
           "url": "https://suttacentral.net/sn46.4/pli/ms#2.9"
+        },
+        {
+          "label": "mn10:42.4",
+          "url": "https://suttacentral.net/mn10/pli/ms#42.4"
+        },
+        {
+          "label": "dn22:16.4",
+          "url": "https://suttacentral.net/dn22/pli/ms#16.4"
+        },
+        {
+          "label": "MĀ 98",
+          "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0026.xml#L15978"
+        },
+        {
+          "label": "EĀ 12.1",
+          "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T02/T02n0125.xml#L2902"
+        },
+        {
+          "label": "SĀ 718",
+          "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T02/T02n0099.xml#L18035"
         }
       ],
-      "details": []
+      "details": [
+        "DVC-C005",
+        "DVC-C013"
+      ]
     },
     {
       "id": "def-fruits",
       "kind": "context",
       "title": "Collective effects of cultivation",
-      "summary": "AN 10.102 associates all seven developed awakening factors with the three knowledges; AN 4.238 includes them in action that leads to the ending of action; AN 7.26 treats their cultivation as a condition for non-decline.",
-      "limits": "The results belong to the full group or its cultivation. None of these texts assigns all these effects to investigation in isolation.",
+      "summary": "AN 10.102 associates all seven developed awakening factors with the three knowledges; AN 4.238 includes them in action that leads to the ending of action; AN 7.26 and DN 16/DĀ 2 concern non-decline. MN 2/AN 6.58 and MĀ 10/EĀ 40.6 place development among ways of abandoning influxes; SN 43.12 places it on the path to the unconditioned.",
+      "limits": "Results belong to the full group or its cultivation in the specified context. None of the texts assigns all these effects to investigation in isolation. Abbreviated group attestation does not imply a separately transmitted definition.",
       "records": [
         "DVC-F010"
       ],
@@ -271,9 +328,41 @@
         {
           "label": "an7.26:2.1",
           "url": "https://suttacentral.net/an7.26/pli/ms#2.1"
+        },
+        {
+          "label": "an6.58:8.3",
+          "url": "https://suttacentral.net/an6.58/pli/ms#8.3"
+        },
+        {
+          "label": "mn2:21.3",
+          "url": "https://suttacentral.net/mn2/pli/ms#21.3"
+        },
+        {
+          "label": "dn16:1.9.2",
+          "url": "https://suttacentral.net/dn16/pli/ms#1.9.2"
+        },
+        {
+          "label": "sn43.12:10.5",
+          "url": "https://suttacentral.net/sn43.12/pli/ms#10.5"
+        },
+        {
+          "label": "DĀ 2",
+          "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0001.xml#L1828"
+        },
+        {
+          "label": "MĀ 10",
+          "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0026.xml#L2353"
+        },
+        {
+          "label": "EĀ 40.6",
+          "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T02/T02n0125.xml#L18286"
         }
       ],
-      "details": []
+      "details": [
+        "DVC-C004",
+        "DVC-C006",
+        "DVC-C010"
+      ]
     },
     {
       "id": "def-practical-analogue",
@@ -313,35 +402,35 @@
       "status": "partial",
       "edition": "Bilara MS root Pāli, f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
       "evidence": "#coverage-pali",
-      "gaps": "Full literal lexical census in the pinned core: 46 segments, 71 word occurrences, 30 discourse IDs, 29 distinct normalized segment strings. 67 separate scope-review segments in 35 files excluded from early-source conclusions pending historical assessment. Core hit contexts not fully adjudicated; implied repetitions, other spellings and related verbs need separate review."
+      "gaps": "Full core literal census (46 segments, 71 tokens, 30 discourse IDs, 29 exact strings); all literal locations now have local section, received abbreviated unit, or prior context review. Expanded vicay/pavicin search also records related expressions, including Thag 10.7. 67 scope-review segments in 35 files remain excluded from early-source conclusions pending historical adjudication; no exhaustive claim for omitted repetitions, long-discourse complete reading or all semantic equivalents."
     },
     {
       "tradition": "Chinese Āgamas",
       "status": "partial",
-      "edition": "Taishō/CBETA as documented in the earlier focused review",
+      "edition": "CBETA Taishō XML, 7a838f655fbcc8232caccf9c155857e658452779",
       "evidence": "#coverage-chinese",
-      "gaps": "Earlier independent SĀ 713–715, MĀ 101–102 and abbreviated SĀ 736/740 evidence retained. MĀ 189 and SĀ 815 require independent review; SĀ 803 is a section relation to MN 118. Wider Chinese lexical search remains pending."
+      "gaps": "The 38 mapped pair leads are reviewed at identified divisions or relevant sections, including prior SĀ 713–715/MĀ 101–102; see comparative decision table. SĀ 810, 711, 723, 733, 737 and the 法覺意 / abbreviated 法 pattern add evidence. The 22 candidate blocks are addressed by grouped decisions; broader alias search across six Āgama files, remaining context-only blocks and independently transmitted Chinese texts outside these files need comprehensive adjudication."
     },
     {
       "tradition": "Sanskrit",
-      "status": "not-surveyed",
-      "edition": "No independently reviewed original Sanskrit witness in this pass",
+      "status": "partial",
+      "edition": "SuttaCentral sc-data c36ef7d039acb7ec7b17ad0c0293b5a7755817c5; inspected SF 245, SF 253 (embedded sf250), SF 107 and SF 225",
       "evidence": "#coverage-sanskrit",
-      "gaps": "MN 117 SHT V 1125 and SHT VIII 1919A are scholarly-reported fragment leads (Anālayo vol. 2, p. 657 n. 94), not lexical attestations of the relevant formula. Independent Sanskrit term and parallel search pending."
+      "gaps": "SF 245 Wal 30.21 preserves vicaya in the verse; Wal 2.27 and SC 260 have supplied wording. Remaining fragment leads, variant spellings and semantic equivalents not fully resolved. The original automated zero lexical hits cannot be used as evidence of absence."
     },
     {
       "tradition": "Tibetan",
-      "status": "not-surveyed",
-      "edition": "No independently reviewed original Tibetan witness in this pass",
+      "status": "partial",
+      "edition": "SuttaCentral sc-data c36ef7d039acb7ec7b17ad0c0293b5a7755817c5 catalogue/limited verse query; Anālayo vol. 2 pp. 657–660",
       "evidence": "#coverage-tibetan",
-      "gaps": "MN 117 discourse quotation D 4094, nyu 43b7–47b4 / Q 5595, thu 83a7–87b2 is a lead supplied by Anālayo, pp. 657–660. Review the extracted early discourse, not the later commentary as doctrinal authority."
+      "gaps": "D 4094/Q 5595 quotation for MN 117 and Up 2.069 (MN 2/AN 6.58) are identified, but independently readable early-discourse originals for their relevant passages have not been obtained in this pass. Tibetan DN 16 verse leads are not the investigation-factor locus. No claim of absence."
     },
     {
       "tradition": "Other early witnesses",
-      "status": "not-surveyed",
-      "edition": "No independent witness review",
+      "status": "partial",
+      "edition": "Pinned EBS Pāli/Prakrit witness store and sc-data discovery report",
       "evidence": "#coverage-other",
-      "gaps": "Search Gāndhārī, early fragment and relevant Vinaya discourse material before an exhaustive claim. No absence is inferred."
+      "gaps": "Gāndhārī gf10 and gf20 are unresolved catalogue leads; no primary text for these inspected. Historical adjudication of early material in scope-review and non-Nikāya independent sources remains open; no absence inferred."
     }
   ]
 }
