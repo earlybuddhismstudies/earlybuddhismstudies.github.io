@@ -29,3 +29,7 @@ The full definition catalogue, formulations, complete occurrence register, compa
 - **Preservation:** 170,289 source bytes preserved, 59,354 selected and 110,935 retained; 12 selected blocks and 6 chapters, no added prose fragments, all 121 original IDs and 1,093 href/src values retained, protected markup and primary research headings preserved.
 
 The previous navigation defect (subject headings absent from the rail and wrong active section) is resolved by the shared script, tested against this exact preview. Future changes to the common template should continue to be delivered centrally. Open research gaps remain as recorded in the source page and maintainer research ledger. This internal editorial review is not an expert review.
+
+## Shared-template synchronization follow-up
+
+The [template application commit](https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/commit/283f2a086858164c6c7c9f5a8008a98a1ac7dcc1) has installed asset version `1.1.1-3d400a8e4cb6c765` on Viriya. Exact line-by-line comparison with the reviewed source found only the eight managed template resource/version lines changed; the 257-line source otherwise matches. This is the intended shared-template prerequisite, not a change to the pinned editorial arrangement or a new specialist review. Re-run the existing remodeling audit against this synchronized main revision before publication; do not bypass the quality checks.
