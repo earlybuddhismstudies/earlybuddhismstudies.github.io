@@ -5,7 +5,7 @@ Index snapshot: 69 distinct study slugs on 2026-12-27; inspected at `710c103710b
 - **Remodeled in this pass**: nine pages, reviewed source-preserving reader composition and local checks; final responsive verification outstanding. Cittekaggatā and Vicāra inspected live at desktop; the first two deployment runs passed; follow-up grouping and latest changes awaiting final deployment verification at time of record.
 - **Prior checkpoint**: Samādhi and Sammāsamādhi, documented in the checkpoint; verification remains separate.
 - **Review existing**: current reader/profile indicators are not a certification; assess prior approved changes and avoid needless rewrites.
-- **Needs definition profile and editorial review**: existing evidence must be synthesized; do not generate unsupported definitions. 45 slugs are in the legacy migration list.
+- **Needs definition profile and editorial review**: existing evidence must be synthesized; do not generate unsupported definitions. 43 slugs are in the legacy migration list.
 
 | Concept | Slug | Definition profile | Reader status |
 |---|---|---|---|
@@ -63,8 +63,8 @@ Index snapshot: 69 distinct study slugs on 2026-12-27; inspected at `710c103710b
 | Saṅkappa | `sankappa` | Present | Remodeled in this pass |
 | Saṅkhāra | `sankhara` | Present | Remodeled in this pass |
 | Saññā | `sanna` | Present | Remodeled; existing long reader retained, shared styles and definition catalogue added |
-| Sati | `sati` | Missing | Needs profile and editorial review |
-| Satipaṭṭhāna | `satipatthana` | Missing | Needs profile and editorial review |
+| Sati | `sati` | Present | Remodeled; 12 definition/usage families from shared comparative records |
+| Satipaṭṭhāna | `satipatthana` | Present | Remodeled; 14 definition/usage families from shared comparative records |
 | Sīla | `sila` | Missing | Needs profile and editorial review |
 | Sotāpatti | `sotapatti` | Missing | Needs profile and editorial review |
 | Sukha | `sukha` | Present | Review existing reader |
@@ -79,4 +79,4 @@ Index snapshot: 69 distinct study slugs on 2026-12-27; inspected at `710c103710b
 | Viveka | `viveka` | Present | Review existing reader |
 | Vossagga | `vossagga` | Missing | Needs profile and editorial review |
 
-Next: assess Sati, Satipaṭṭhāna and the remaining indexed pages; Jhāna has concurrent research work and should be coordinated before editorial edits. Treat this checklist as live editorial work, not a substitute for source review.
+Next: assess Kāya, Phassa, Āyatana and the remaining indexed pages; Jhāna has concurrent research work and should be coordinated before editorial edits. Treat this checklist as live editorial work, not a substitute for source review.
