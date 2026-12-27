@@ -5,20 +5,20 @@ Index snapshot: 70 distinct study slugs on 2026-12-27; inspected at `710c103710b
 - **Remodeled in this pass**: nine pages, reviewed source-preserving reader composition and local checks; final responsive verification outstanding. Cittekaggatā and Vicāra inspected live at desktop; the first two deployment runs passed; follow-up grouping and latest changes awaiting final deployment verification at time of record.
 - **Prior checkpoint**: Samādhi and Sammāsamādhi, documented in the checkpoint; verification remains separate.
 - **Review existing**: current reader/profile indicators are not a certification; assess prior approved changes and avoid needless rewrites.
-- **Needs definition profile and editorial review**: existing evidence must be synthesized; do not generate unsupported definitions. 12 slugs are in the legacy migration list.
+- **Needs definition profile and editorial review**: existing evidence must be synthesized; do not generate unsupported definitions. 8 slugs are in the legacy migration list.
 
 | Concept | Slug | Definition profile | Reader status |
 |---|---|---|---|
-| Ajjhatta &amp; Bahiddhā | `ajjhatta-bahiddha` | Missing | Needs profile and editorial review |
+| Ajjhatta &amp; Bahiddhā | `ajjhatta-bahiddha` | Present | Remodeled; 5 definition/usage families from existing evidence |
 | Akusala | `akusala` | Present | Remodeled; 8 definition/usage families from existing evidence |
 | Ānāpānasati | `anapanasati` | Present | Review existing reader |
 | Anattā | `anatta` | Present | Remodeled; 9 definition/usage families from existing evidence |
 | Anicca | `anicca` | Present | Remodeled; 9 definition/usage families from existing evidence |
-| anupubbikatha | `anupubbikatha` | Missing | Needs profile and editorial review |
-| Anusaya | `anusaya` | Missing | Needs profile and editorial review |
+| anupubbikatha | `anupubbikatha` | Present | Remodeled; 11 definition/usage families from existing evidence |
+| Anusaya | `anusaya` | Present | Remodeled; 6 definition/usage families from existing evidence |
 | Anussati | `anussati` | Present | Remodeled; 11 definition/usage families from existing evidence |
 | Appamāda | `appamada` | Present | Remodeled; 8 definition/usage families from existing evidence |
-| Atammayatā | `atammayata` | Missing | Needs profile and editorial review |
+| Atammayatā | `atammayata` | Present | Remodeled; 3 definition/usage families from existing evidence |
 | Avijjā and Moha | `avijja` | Present | Remodeled; 11 definition/usage families from existing evidence |
 | Avippaṭisāra | `avippatisara` | Present | Review existing reader |
 | Āyatana | `ayatana` | Present | Remodeled; 8 definition/usage families from existing comparative records |
@@ -80,4 +80,4 @@ Index snapshot: 70 distinct study slugs on 2026-12-27; inspected at `710c103710b
 | Viveka | `viveka` | Present | Review existing reader |
 | Vossagga | `vossagga` | Present | Remodeled; 6 definition/usage families from existing evidence |
 
-Next: assess Anupubbikathā, Anusaya, Atammayatā and Ajjhatta & Bahiddhā, then remaining indexed pages; coordinate concurrent research work before editorial edits. Treat this checklist as live editorial work, not a substitute for source review.
+Next: assess Nekkhamma, Maññanā, Nimitta and Upekkhā, then remaining indexed pages; coordinate concurrent research work before editorial edits. Treat this checklist as live editorial work, not a substitute for source review.
