@@ -73,7 +73,7 @@ export function mountBackToTop() {
       document.querySelector('main');
     const feedback = document.getElementById('ebs-feedback-launch');
     const left = visibleBox(nav)?.right || 0;
-    const rails = [...document.querySelectorAll('body > .wl-rail, .wrap .evidence-rail')];
+    const rails = [...document.querySelectorAll('body > .wl-rail, .wrap .evidence-rail, #workspace > #rail')];
     const boxes = rails.map(visibleBox).filter(r => r && r.left > left + 75 && r.left < rootWidth);
     const mainBox = visibleBox(main);
     let edge = boxes.length ? Math.min(...boxes.map(r => r.left)) : (mainBox?.right || rootWidth);

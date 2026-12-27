@@ -70,7 +70,7 @@ try{
     return {path:location.pathname, hash:location.hash, ready:document.readyState, y:scrollY, max:document.scrollingElement?.scrollHeight-innerHeight,
       vw:innerWidth,vh:innerHeight,mobile:matchMedia('(max-width:600px)').matches, bodyVisible:getComputedStyle(document.body).visibility==='visible',
       found:!!b, feedbackReady:!!f&&getComputedStyle(f).position==='fixed',count:document.querySelectorAll('#ebs-back-to-top').length,
-      hidden:b?.hidden, position:b&&getComputedStyle(b).position, rect:r?.toJSON(),feedbackTop:q?.top,feedbackLeft:q?.left,railLeft:document.querySelector('body > .wl-rail, .wrap .evidence-rail')?.getBoundingClientRect().left,rootWidth:document.documentElement.clientWidth,hit:!!hit&&b.contains(hit),active:document.activeElement?.id,
+      hidden:b?.hidden, position:b&&getComputedStyle(b).position, rect:r?.toJSON(),feedbackTop:q?.top,feedbackLeft:q?.left,railLeft:[...document.querySelectorAll('body > .wl-rail, .wrap .evidence-rail, #workspace > #rail')].map(e=>e.getBoundingClientRect()).find(r=>r.width>0&&r.height>0)?.left,rootWidth:document.documentElement.clientWidth,hit:!!hit&&b.contains(hit),active:document.activeElement?.id,
       magazineReady:document.documentElement.dataset.ebsConceptMagazineReady,
       magazine:document.body.classList.contains('concept-magazine-page'),
       activeChapter:document.querySelector('.concept-magazine-nav-item > a[aria-current="location"], .ana-chapter-item > a[aria-current="location"]')?.getAttribute('href')};
@@ -281,6 +281,29 @@ try{
       assert.equal(s.vw,width,name+' viewport');assert.equal(s.mobile,mobile,name+' mobile media query');
       // Let dynamic article layout finish before establishing the start position.
       await sleep(350);
+      if(name.includes('Language study')){
+        await waitFor(()=>evaluate("!!document.querySelector('.ps-course-home')"),name+' course home');
+        const support=()=>evaluate(`(()=>{
+          const rail=document.getElementById('rail'),home=document.querySelector('.ps-course-home');
+          const rendered=e=>!!e&&e.getBoundingClientRect().width>0&&e.getBoundingClientRect().height>0;
+          const p=document.querySelector('.ps-course-progress-detail'),h=document.querySelector('.ps-course-home .ps-course-help, #rail .ps-course-help');
+          const panel=getComputedStyle(rail);
+          return {rail:rendered(rail),warm:panel.backgroundColor==='rgb(250, 242, 231)'&&panel.borderRadius==='14px',
+            art:rendered(rail.querySelector('.wl-art')),fallback:rendered(home.querySelector('.ps-course-welcome-art')),
+            inRail:rail.contains(p)&&rail.contains(h),inMain:home.contains(p)&&home.contains(h),
+            one:document.querySelectorAll('.ps-course-progress-detail').length===1&&!!h};
+        })()`);
+        let supportState=await support();
+        if(mobile)assert.ok(!supportState.rail&&supportState.inMain&&supportState.fallback&&supportState.one,name+' phone retains course tools');
+        else{
+          assert.ok(supportState.rail&&supportState.warm&&supportState.art&&!supportState.fallback&&supportState.inRail&&supportState.one,name+' warm rail has one illustration and the course disclosures');
+          await evaluate('document.querySelector("header button[aria-label=\\"Focus mode\\"]").click()');
+          await waitFor(async()=>{const v=await support();return !v.rail&&v.inMain&&v.fallback&&v.one},name+' Focus fallback');
+          await evaluate('document.querySelector("header button[aria-label=\\"Focus mode\\"]").click()');
+          await waitFor(async()=>{const v=await support();return v.rail&&v.inRail&&v.art&&!v.fallback},name+' restored wide rail');
+        }
+        console.log(name+' PASS: responsive course support and single visible artwork');
+      }
       // The title is shared by the desktop sidebar and the responsive study menu.
       await waitFor(()=>evaluate("!!document.querySelector('#ps-nav [role=group][aria-label=\\\"Early Buddhism Studies\\\"] .ps-label')"),name+' renamed study group');
       const heading=await evaluate(`document.querySelector('#ps-nav [role=group][aria-label="Early Buddhism Studies"] .ps-label').textContent.trim()`);
@@ -500,6 +523,10 @@ try{
             duplicateVisible:!!mobile&&getComputedStyle(mobile).display!=='none',
             count:rail?.querySelectorAll(':scope > .wl-related-concepts').length||0};
         })()`);
+        if(width>=981){
+          const panel=await evaluate(`(()=>{const e=document.querySelector('.wrap .evidence-rail');if(!e||!e.getBoundingClientRect().width)return null;const c=getComputedStyle(e);return {background:c.backgroundColor,radius:c.borderRadius}})()`);
+          if(panel)assert.ok(panel.background==='rgb(250, 242, 231)'&&panel.radius==='14px',path+' uses the standard warm evidence rail');
+        }
         assert.equal(relatedOrder.old,false,path+' related concepts moved outside Article navigation');
         if (relatedOrder.fallback.length || ['/study/vedana/index.html','/study/jhana/index.html'].includes(path))
           assert.ok(relatedOrder.present,path+' retains the related concepts group');
