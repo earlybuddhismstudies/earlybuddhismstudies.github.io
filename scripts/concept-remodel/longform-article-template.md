@@ -14,7 +14,7 @@ The main concept page is a substantial, systematic, English-language encyclopedi
 
 1. Introduction: concise definition, importance, scope and central textual evidence.
 2. Meaning and terminology: Pāli and attested equivalent forms, with contextual meaning and lexical register link.
-3. Definitions in early Buddhist texts: mandatory synthesis of **all identified definition and usage families** across Nikāyas, Āgamas and other relevant early witnesses; distinguish definitions, shorter and variant formulas, classifications, functions and contextual evidence. Include a compact comparative table or list with citations and catalogue links; do not imply completeness beyond reviewed coverage.
+3. Definitions in early Buddhist texts: mandatory synthesis of **all identified definition and usage families** across Nikāyas, Āgamas and other relevant early witnesses; use four primary evidence groups in order: Explicit Definitions, Classifications, Functions and Supporting Conditions, Extended and Contextual Uses. Mark alternative, extended and parallel formulations or related lexical uses separately; they may belong to any evidence group. Omit empty groups; where no explicit definition is recorded, qualify the absence to the current reviewed catalogue rather than inventing one. Include a compact comparative table or list with citations and catalogue links; do not imply completeness beyond reviewed coverage.
 4. Context and supporting conditions.
 5. Main teaching or practice: systematic explanation, sequence or categories, original wording and source-linked meanings, with diagrams where useful.
 6. Functions and effects, including relevant textual similes.
@@ -44,7 +44,7 @@ For Ānāpānasati the more detailed chapter plan is: Introduction; Meaning and 
   </section>
   <section id="definitions" class="ana-chapter ts-section study-part">
     <h2>Definitions in the early Buddhist texts</h2>
-    <!-- all identified families, qualified evidence, complete catalogue link -->
+    <!-- all reviewed families; each links to its stable catalogue record. Shared definition-groups component displays the nonempty evidence roles. -->
   </section>
   <!-- subject-specific systematic chapters with explanatory prose and selective visual aids -->
   <section id="summary" class="ana-chapter ts-section study-part">

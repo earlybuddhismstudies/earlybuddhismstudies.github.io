@@ -2,7 +2,7 @@ import copy
 import json
 from pathlib import Path
 import unittest
-from check_concept_definitions import validate
+from check_concept_definitions import validate, valid_definition_role, definition_role
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -15,6 +15,17 @@ class DefinitionQuality(unittest.TestCase):
 
     def test_pilot_catalogue(self):
         self.assertEqual(validate(self.page, self.profile, 'anapanasati'), [])
+
+    def test_variation_is_not_a_definition_role(self):
+        for role in ('explicit', 'classification', 'functional', 'context'):
+            f = {'kind':'variant','definition_role':role,'formulation_relation':'parallel-variation'}
+            self.assertTrue(valid_definition_role(f))
+            self.assertEqual(definition_role(f), role)
+        self.assertFalse(valid_definition_role({'kind':'variant'}))
+        self.assertFalse(valid_definition_role({'kind':'variant','definition_role':'explicit'}))
+        self.assertFalse(valid_definition_role({'kind':'functional','definition_role':'explicit'}))
+        self.assertTrue(valid_definition_role({'kind':'functional'}))
+        self.assertFalse(valid_definition_role({'kind':'context','formulation_relation':'unknown'}))
 
     def test_missing_definitions(self):
         self.assertTrue(validate(self.page.replace('id="definitions"', 'id="other"'), self.profile, 'anapanasati'))

@@ -416,6 +416,22 @@ try{
   // The directory, rather than a hard-coded sample, defines this coverage.
   // One load per concept then both resize directions exercise the old rail/
   // mobile-title relocation failure without repeating the full interaction suite.
+  async function checkDefinitionGroups(path) {
+    const slug=path.split('/')[2];
+    let profile;
+    try { profile=JSON.parse(await readFile(new URL('../scripts/concept-definitions/'+slug+'.json',import.meta.url),'utf8')); }
+    catch (error) { if(error.code==='ENOENT') return; throw error; }
+    await waitFor(()=>evaluate('document.querySelector("#definitions")?.dataset.ebsDefinitionGroups==="1"'),path+' definition grouping');
+    const actual=await evaluate(`(()=>{
+      const defs=document.querySelector('#definitions');
+      const groups=[...defs.querySelectorAll('[data-definition-role]')];
+      return groups.map(g=>({role:g.dataset.definitionRole,ids:[...g.querySelectorAll('[data-definition-family]')].map(e=>e.dataset.definitionFamily)}));
+    })()`);
+    const expected=['explicit','classification','functional','context'].map(role=>({
+      role,ids:profile.families.filter(f=>(f.definition_role||f.kind)===role).map(f=>f.id).sort()
+    })).filter(g=>g.ids.length);
+    assert.deepEqual(actual.map(g=>({role:g.role,ids:g.ids.sort()})),expected,path+' exact definition families and ordering');
+  }
   for (const path of conceptPages) {
     try {
       await call('Emulation.setDeviceMetricsOverride', { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false });
@@ -423,6 +439,7 @@ try{
       await waitFor(() => evaluate('location.pathname===' + JSON.stringify(path) +
         ' && document.documentElement.dataset.ebsConceptMagazineReady==="1" && document.documentElement.dataset.ebsLayoutReady==="1" && getComputedStyle(document.body).visibility==="visible"'),
       path + ' concept opening ready');
+      await checkDefinitionGroups(path);
       const expectedSource = path === '/study/anapanasati/index.html' ? '/assets/lotus/anapanasati/training.webp' : undefined;
       const rows = [];
       for (const width of [1440, 390, 1440]) {
@@ -586,6 +603,7 @@ try{
         await call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<600});
         await call('Page.navigate',{url:base+'/study/uposatha/index.html'});
         await waitFor(()=>evaluate('location.pathname==="/study/uposatha/article.html" && document.documentElement.dataset.ebsLayoutReady==="1" && getComputedStyle(document.body).visibility==="visible"'),'Uposatha reference entry');
+        await checkDefinitionGroups('/study/uposatha/article.html');
         assert.ok(await evaluate(`!!document.querySelector('#overview img[data-concept-opening-art]') && document.querySelectorAll('#definitions tbody tr').length>=16 && document.querySelectorAll('#eight-factors tbody tr').length===8 && !!document.querySelector('#explore-research a[href^="sources.html"]')`),'Uposatha reference content and links');
         await call('Page.navigate',{url:base+'/study/uposatha/sources.html#UPO-P003'});
         await waitFor(()=>evaluate(`document.documentElement.dataset.ebsLayoutReady==="1" && document.getElementById('UPO-P003')?.open`),'Uposatha source deep link');

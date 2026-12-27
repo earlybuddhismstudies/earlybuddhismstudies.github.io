@@ -10,6 +10,7 @@ import runpy
 import sqlite3
 import unicodedata
 from urllib.parse import urljoin
+from check_concept_definitions import DEFINITION_ROLES, definition_role
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = 'https://earlybuddhismstudies.github.io/'
@@ -218,11 +219,19 @@ def assemble(slug,folder,out,article,reg,audit,meta,corpus):
     md.extend(['## Documented families',''])
     if not families:
         md.extend(['No structured catalogue is recorded yet. The evidence below awaits review.',''])
-    for kind in KINDS:
-        for family in families:
-            if family['kind']!=kind:
-                continue
-            md.extend([f"### [{family['title']}]({url}#{family['id']}) · {kind}",'',
+    if families and not any(definition_role(f) == 'explicit' for f in families):
+        md.extend(['No explicit definition is currently recorded in this catalogue; this is not a claim of absence across the corpus.', ''])
+    role_labels = {'explicit':'Explicit Definitions','classification':'Classifications',
+                   'functional':'Functions and Supporting Conditions','context':'Extended and Contextual Uses'}
+    for role in DEFINITION_ROLES:
+        selected = [f for f in families if definition_role(f) == role]
+        if not selected:
+            continue
+        md.extend([f"### {role_labels[role]}",''])
+        for family in selected:
+            relation = family.get('formulation_relation')
+            qualifier = ' · ' + relation.replace('-', ' ') if relation else ''
+            md.extend([f"#### [{family['title']}]({url}#{family['id']}){qualifier}",'',
                        family['summary'],'',family['limits'],'',
                        ' · '.join(f"[{s['label']}]({s['url']})" for s in family['sources']),''])
     md.extend(['## Coverage',''])

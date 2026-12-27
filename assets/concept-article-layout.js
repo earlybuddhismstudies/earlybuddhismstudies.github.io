@@ -272,8 +272,14 @@ function start() {
   document.documentElement.dataset.ebsConceptLayout='1';
   const ready=()=>{
     document.documentElement.dataset.ebsConceptLayoutReady='1';
-    import('/assets/concept-magazine.js?v=' + templateAssetVersion)
+    // Apply source-backed definition categories before magazine navigation
+    // and fragment alignment. Derived article/research views share this hook.
+    import('/assets/definition-groups.js?v=1')
+      .then(({enhanceDefinitionGroups})=>enhanceDefinitionGroups())
+      .catch(error=>console.error('Definition groups:',error))
+      .then(()=>import('/assets/concept-magazine.js?v=' + templateAssetVersion))
       .then(({enhanceConceptMagazine})=>enhanceConceptMagazine())
+      .then(()=>{if(/\/(?:article|research)\.html$/.test(location.pathname))revealHash(true);})
       .catch(error=>console.error('Concept magazine:',error));
   };
   if (document.body.classList.contains('concept-article-page')) { revealHash(true); ready(); return; }

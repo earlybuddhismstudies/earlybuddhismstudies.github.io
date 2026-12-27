@@ -9,6 +9,25 @@ from collections import Counter
 from check_concept_quality import ROOT, local, read
 
 KINDS = {'explicit', 'variant', 'classification', 'functional', 'context'}
+DEFINITION_ROLES = ('explicit', 'classification', 'functional', 'context')
+FORMULATION_RELATIONS = {'alternative-formulation', 'extended-formulation',
+                         'parallel-variation', 'extended-usage',
+                         'related-formulation', 'lexical-attestation'}
+
+
+def definition_role(family):
+    """Existing kind is provenance; variation is not an evidence role."""
+    return family.get('definition_role', family.get('kind'))
+
+
+def valid_definition_role(family):
+    kind = family.get('kind')
+    role = definition_role(family)
+    relation = family.get('formulation_relation')
+    return (kind in KINDS and role in DEFINITION_ROLES
+            and (kind == 'variant' or role == kind)
+            and (relation is None or relation in FORMULATION_RELATIONS)
+            and (kind != 'variant' or relation in FORMULATION_RELATIONS))
 TRADITIONS = {'Pāli Nikāyas and early Khuddaka', 'Chinese Āgamas', 'Sanskrit', 'Tibetan', 'Other early witnesses'}
 STATES = {'partial', 'reviewed', 'not-surveyed'}
 
@@ -105,6 +124,7 @@ def validate(html, spec, slug):
         need(bool(re.fullmatch(r'def-[a-z0-9-]+', ident)), 'Invalid family ID: ' + ident)
         need(m.ids[ident] == 1 and m.blocks.get(ident, {}).get('data-definition-kind') == family.get('kind')
              and family.get('kind') in KINDS, 'Family markup/kind mismatch: ' + ident)
+        need(valid_definition_role(family), 'Missing or invalid evidence role/formulation relation: ' + ident)
         need('#' + ident in m.hrefs.get('definitions', set()), 'Family missing from reader: ' + ident)
         need(all(family.get(k) for k in ('title', 'summary', 'limits', 'records', 'sources')), 'Missing family evidence/qualification: ' + ident)
         for source in family.get('sources', []):
