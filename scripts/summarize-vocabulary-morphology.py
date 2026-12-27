@@ -16,6 +16,8 @@ if not isinstance(forms, dict):
 
 groups = {
     "no_analysis": [],
+    "no_lookup_key": [],
+    "lookup_without_headword": [],
     "multiple_headwords": [],
     "splits": [],
     "compound_construction": [],
