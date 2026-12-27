@@ -72,7 +72,7 @@ body.discovery-home .dhamma-path img[data-lotus-paper="warm"] {width:100%;height
   }
   body img[data-concept-opening-art] {
     display:block;width:100% !important;max-width:100% !important;height:auto !important;
-    float:none !important;margin-inline:0;
+    max-height:none !important;object-fit:contain;float:none !important;margin-inline:0;
   }
   body .ebs-prose-flow.ebs-prose-flow--opening > figure {float:none !important;margin-inline:0 !important;}
   body .path-guide img.pg-illustration {width:100%;max-width:100%;height:auto;}

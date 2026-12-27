@@ -27,7 +27,24 @@ const rows = new Map([
   ['/essays/from-a-single-breath-to-liberation.html',[concept,'.ana-opening']],
 ]);
 for (const id of keys('suttaArt')) rows.set('/texts/'+id+'.html',[hero,':is(.ts-hero,.faq-hero,.world-hero)']);
-for (const p of keys('themeArt')) rows.set(p,[hero,':is(.ts-hero,.faq-hero,.world-hero)']);
+// A registered drawing may be prepared before the page factory publishes its
+// article. Exclude only a positively identified unpublished page request;
+// missing registered pages without a corresponding request remain errors.
+const deferred=[];
+for (const p of keys('themeArt')) {
+  try { await read(p); }
+  catch(error) {
+    if(error.code!=='ENOENT')throw error;
+    const slug=p.replace(/^\//,'').replace(/\.html$/,'');
+    try {
+      const request=JSON.parse(await read('_page_requests/'+slug+'.json'));
+      if(request.family==='thematic'&&request.id===slug){
+        deferred.push(p);console.log('DEFERRED_UNPUBLISHED '+p);continue;
+      }
+    } catch {}
+  }
+  rows.set(p,[hero,':is(.ts-hero,.faq-hero,.world-hero)']);
+}
 for (const p of await conceptArticlePaths()) rows.set(p,[concept,'.ebs-prose-flow, .ana-opening, .concept-magazine-chapter, #ana-main-article > section']);
 for (const p of ['/study/anapanasati/article.html','/study/uposatha/article.html']) rows.set(p,[concept,'.ebs-prose-flow, .ana-opening, .concept-magazine-chapter, #ana-main-article > section']);
 for (const directory of ['history','going-forth']) {
@@ -37,7 +54,7 @@ for (const directory of ['history','going-forth']) {
     if ((await read(p)).includes('class="history-illustration"')) rows.set(p,[history,'.history-hero']);
   }
 }
-const samples = new Set(['/','/texts/sn42.13.html','/ethical-purification-in-early-buddhism.html','/study/uposatha/index.html','/study/dhammavicaya/index.html','/study/anapanasati/article.html','/history/world-of-the-buddha.html','/going-forth/the-decision-to-go-forth.html','/texts/dhamma-path.html','/essays/from-a-single-breath-to-liberation.html']);
+const samples = new Set(['/','/texts/sn42.13.html','/ethical-purification-in-early-buddhism.html','/from-the-gross-to-the-subtle.html','/study/uposatha/index.html','/study/dhammavicaya/index.html','/study/anapanasati/article.html','/history/world-of-the-buddha.html','/going-forth/the-decision-to-go-forth.html','/texts/dhamma-path.html','/essays/from-a-single-breath-to-liberation.html']);
 const profile=await mkdtemp(join(tmpdir(),'ebs-mobile-art-'));
 await mkdir(output,{recursive:true});
 const chrome=spawn(executable,['--headless','--no-sandbox','--disable-gpu','--disable-dev-shm-usage','--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'],{stdio:'ignore'});
@@ -112,7 +129,7 @@ try {
   await new Promise(r=>{if(chrome.exitCode!==null||chrome.signalCode!==null)r();else chrome.once('exit',r);});
   await rm(profile,{recursive:true,force:true,maxRetries:3});
   const failures=results.filter(r=>!r.passed);
-  await writeFile(join(output,'report.json'),JSON.stringify({pages:rows.size,cases:results.length,failures:failures.length,results},null,2)+'\n');
-  console.log('MOBILE_ART_SUMMARY '+JSON.stringify({pages:rows.size,cases:results.length,failures:failures.length,failed:failures.map(r=>({path:r.path,width:r.width,error:r.error}))}));
+  await writeFile(join(output,'report.json'),JSON.stringify({pages:rows.size,cases:results.length,failures:failures.length,deferred,results},null,2)+'\n');
+  console.log('MOBILE_ART_SUMMARY '+JSON.stringify({pages:rows.size,cases:results.length,failures:failures.length,deferred,failed:failures.map(r=>({path:r.path,width:r.width,error:r.error}))}));
   if(failures.length||!results.length)process.exitCode=1;
 }
