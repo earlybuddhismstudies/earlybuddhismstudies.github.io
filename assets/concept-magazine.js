@@ -226,6 +226,37 @@ function contents(article, sections) {
     try { return link?.hash ? document.getElementById(decodeURIComponent(link.hash.slice(1))) : null; }
     catch { return null; }
   };
+  // A remodeled reader adds real direct subject sections without rewriting
+  // the original source navigation. Index those sections on both navigation
+  // surfaces, preserving the original research rows and their nested links.
+  const subjects = [...article.querySelectorAll(':scope > section[data-concept-remodel-chapter][id]')];
+  if (subjects.length) {
+    const research = article.querySelector(':scope > section#reader-research');
+    const additions = research ? [...subjects, research] : subjects;
+    for (const nav of navs) {
+      const list = nav.querySelector('.toc');
+      if (!list) continue;
+      for (const section of additions) {
+        const heading = section.querySelector(':scope > h2');
+        if (!heading?.textContent.trim() ||
+            [...list.querySelectorAll(':scope > li > a')].some(link => targetOf(link) === section)) continue;
+        const row = document.createElement('li');
+        const link = document.createElement('a');
+        link.href = '#' + encodeURIComponent(section.id);
+        link.textContent = heading.textContent.trim();
+        row.append(link);
+        list.append(row);
+      }
+      // Move, rather than replace, existing rows. This preserves their
+      // research destinations and any already-enhanced subnavigation.
+      const rows = [...list.children].map(row => ({
+        row, target: targetOf(row.querySelector(':scope > a'))
+      })).filter(item => item.target && (article.contains(item.target) || item.target.id === 'original-study'));
+      rows.sort((a, b) => a.target === b.target ? 0 :
+        a.target.compareDocumentPosition(b.target) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1);
+      for (const {row} of rows) list.append(row);
+    }
+  }
   // Some existing studies navigate by subject sections inside Research Findings.
   // Keep that useful structure instead of replacing it with the outer scaffold.
   for (const link of navs[0]?.querySelectorAll('.toc > li > a') || []) {
@@ -285,10 +316,13 @@ function contents(article, sections) {
     // Follow the same reading edge as native anchor navigation. A fixed line
     // farther down the screen can skip over a short reference section.
     const line = (parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0) + 2;
-    let active = targets[0];
-    for (const target of targets) if (target.node.getBoundingClientRect().top <= line) active = target;
+    // Closed research disclosures have descendants with empty rectangles;
+    // those must not steal the active indicator from a visible chapter.
+    const visible = node => node.getClientRects().length > 0;
+    let active = targets.find(target => visible(target.node)) || targets[0];
+    for (const target of targets) if (visible(target.node) && target.node.getBoundingClientRect().top <= line) active = target;
     let sub;
-    for (const item of active.subs) if (item.node.getBoundingClientRect().top <= line) sub = item;
+    for (const item of active.subs) if (visible(item.node) && item.node.getBoundingClientRect().top <= line) sub = item;
     for (const target of targets) for (const row of target.rows) {
       const current = target === active;
       if (current) row.link.setAttribute('aria-current', 'location');

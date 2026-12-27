@@ -240,7 +240,30 @@ try {
         assert.ok(reading.chapterCount > 0 && reading.researchClosed && reading.sourceId,
           path + ' exposes reading chapters and retains its separate source material');
         if (reading.decoration) assert.equal(reading.decoration, 'dotted', path + ' prose links retain dotted underlines');
+        const chapterNav = await evaluate(`(() => {
+          const article=document.querySelector('.concept-magazine-article');
+          const marked=[...article.querySelectorAll(':scope > section[data-concept-remodel-chapter][id]')];
+          if (!marked.length) return {expected:[],navs:[]};
+          const expected=[...marked.map(section=>section.id), 'reader-research'];
+          const navs=[...document.querySelectorAll('nav[aria-label="Article contents"]')].map(nav=>
+            [...nav.querySelectorAll('.toc > li > a[href^="#"]')].map(a=>decodeURIComponent(a.hash.slice(1)))
+              .filter(id=>expected.includes(id)));
+          return {expected,navs};
+        })()`);
+        if (chapterNav.expected.length) {
+          assert.ok(chapterNav.navs.length >= 2, path + ' has separate desktop and mobile contents');
+          for (const links of chapterNav.navs) assert.deepEqual(links, chapterNav.expected,
+            path + ' links each actual subject chapter and research in reading order, once per contents');
+        }
         await evaluate(`document.getElementById(${JSON.stringify(reading.firstChapter)}).scrollIntoView({block:'start',behavior:'instant'})`);
+        if (chapterNav.expected.includes(reading.firstChapter)) {
+          await waitFor(()=>evaluate(`(() => {
+            const navs=[...document.querySelectorAll('nav[aria-label="Article contents"]')];
+            const expected=${JSON.stringify(reading.firstChapter)};
+            return navs.length>=2&&navs.every(nav=>[...nav.querySelectorAll('.toc > li > a[aria-current="location"]')]
+              .some(a=>decodeURIComponent(a.hash.slice(1))===expected));
+          })()`), path + ' the visible subject chapter is active on both contents while research is closed');
+        }
         const chapterShot = await call('Page.captureScreenshot', { format:'png', captureBeyondViewport:false });
         const chapterFile = filename.replace('.png', '-chapter.png');
         await writeFile(join(output,chapterFile),Buffer.from(chapterShot.data,'base64'));
@@ -258,7 +281,7 @@ try {
         const focusArtwork = await evaluate(conceptArtAuditExpression());
         assert.deepEqual(focusArtwork.errors, [], path + ' opening artwork also fits Focus mode');
         await evaluate(`document.querySelector('header button[aria-label="Focus mode"]').click()`);
-        row.remodeling = {...reading, chapterScreenshot:chapterFile, referenceScreenshot:referenceFile, focusArtwork};
+        row.remodeling = {...reading, chapterNav, chapterScreenshot:chapterFile, referenceScreenshot:referenceFile, focusArtwork};
       }
       console.log(path + ' ' + width + 'px' + (variant ? ' ' + variant : '') + ' PASS');
     }
