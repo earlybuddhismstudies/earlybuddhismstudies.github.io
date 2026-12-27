@@ -153,7 +153,7 @@ body .ebs-prose-flow > figure > img {
    than the compact 18rem cap for short in-text vignettes. */
 @container ebs-prose-flow (max-width: 559px) {
   body .ebs-prose-flow.ebs-prose-flow--opening > figure {
-    width: min(100%, 22rem);
+    width: 100%;
   }
 }
 @container ebs-prose-flow (min-width: 640px) {

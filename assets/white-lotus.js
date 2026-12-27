@@ -317,7 +317,6 @@ export function decorate(path,language){
   illustration.style.maskImage='none';
   const narrow=matchMedia('(max-width:980px)');
   const placeArt=()=>{
-   illustration.style.maxWidth=narrow.matches?'215px':'';
    if(narrow.matches)hero.append(illustration);
    else rail.prepend(illustration);
   };

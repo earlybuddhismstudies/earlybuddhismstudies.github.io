@@ -14,7 +14,8 @@ img[data-lotus-ink="native"] {
 @media (max-width:980px) {
   :is(.ts-hero,.faq-hero,.world-hero) > img.wl-art[data-lotus-ink="native"] {
     display:block;
-    width:min(100%,215px);
+    width:min(100%,420px);
+    max-width:100%;
     height:auto;
     margin:1rem auto 0;
     grid-column:1/-1;
@@ -43,4 +44,16 @@ body.discovery-home .dhamma-path img[data-lotus-paper="warm"] {width:100%;height
 }
 @media (min-width:1251px), (min-width:681px) and (max-width:980px) {
   .early-path-hub #path-hub-guide {grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);}
+}
+
+/* Primary illustrations fill the reading measure on phones. Small decorative
+   icons, rail illustrations, and compact in-text vignettes are not enlarged. */
+@media (max-width:740px) {
+  :is(.ts-hero,.faq-hero,.world-hero) > img.wl-art[data-lotus-ink="native"] {
+    width:100%;max-width:100% !important;height:auto;
+  }
+  body.discovery-home .dhamma-path img[data-lotus-paper="warm"] {max-width:100%;}
+  .early-path-hub #path-hub-guide > img {width:100%;max-width:100%;height:auto;}
+  body .ebs-prose-flow.ebs-prose-flow--opening > figure {width:100%;max-width:100%;}
+  body .ebs-prose-flow.ebs-prose-flow--opening > figure > img {width:100%;max-width:100%;height:auto;}
 }
