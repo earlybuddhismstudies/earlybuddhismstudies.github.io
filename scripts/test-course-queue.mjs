@@ -2,7 +2,7 @@
 // Run with: node --test scripts/test-course-queue.mjs
 import assert from 'node:assert/strict';
 import {test} from 'node:test';
-import {stage} from '../assets/pali-learning.js';
+import {stage,record as recordLearning} from '../assets/pali-learning.js';
 import {deferredCourseItems,nextCourseItem,postponeCourseItems,resumeCourseItems} from '../pali/study/course-queue.js';
 
 const NOW=1800000000000,DAY=86400000;
@@ -92,4 +92,21 @@ test('pausing preserves unrelated data and never mutates course items or learnin
  deferredCourseItems(queue,paused,NOW);
  resumeCourseItems(paused,alphabet);
  assert.equal(JSON.stringify({queue,history,prior}),before);
+});
+
+
+test('a first successful answer waits one day and does not immediately repeat',()=>{
+ const first=recordLearning('test','form:1:nom:type','pass','test',NOW);
+ assert.equal(first.due,NOW+DAY);
+ assert.equal(stage(first,false,NOW),'Recognised');
+ assert.equal(stage(first,false,NOW+DAY),'Review due');
+ const items=[{id:'one'},{id:'two'},{id:'three'}];
+ const history={one:first};
+ const status=x=>stage(history[x.id],false,NOW);
+ assert.equal(nextCourseItem(items,status,{},'one',NOW),items[1]);
+ history.two=recordLearning('test','form:2:nom:type','pass','test',NOW);
+ assert.equal(nextCourseItem(items,status,{},'two',NOW),items[2]);
+ history.three=recordLearning('test','form:3:nom:type','pass','test',NOW);
+ assert.equal(nextCourseItem(items,status,{},'three',NOW),undefined);
+ assert.equal(nextCourseItem(items,x=>stage(history[x.id],false,NOW+DAY),{},undefined,NOW+DAY),items[0]);
 });
