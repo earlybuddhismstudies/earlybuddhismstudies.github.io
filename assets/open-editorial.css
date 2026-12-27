@@ -1,3 +1,4 @@
+@import url("/assets/source-passages.css?v=1");
 /* Open editorial design — approved 2026-12-13.
    The old page-specific styles intentionally remain for layout, accessibility
    and interaction. The declarations below override only their decorative
@@ -364,19 +365,6 @@ html body:not(.discovery-home) :is(main,.hub,.guide-shell,.world-shell,.text-she
   }
   body:not(.discovery-home) :is(.ebs-source-passage,.ts-quote,.ts-source-quote,.research-quotation,.lay-quote,.w-quote) blockquote:is([lang|="pi"],[lang|="pli"]) > p {font-style:italic!important;}
   body:not(.discovery-home) :is(.ebs-source-passage,.ts-quote,.ts-source-quote,.research-quotation,.lay-quote,.w-quote) blockquote[lang|="en"] > p {font-style:normal!important;}
-  /* Only explicitly paired original/translation passages get generated
-     labels; never label a paraphrase or an unidentified source as Pāli. */
-  body:not(.discovery-home) :is(.ebs-source-passage,.ts-source-quote,.ts-quote):has(> :is(blockquote,p)[lang|="en"]) > :is(blockquote,p):is([lang|="pi"],[lang|="pli"])::before,
-  body:not(.discovery-home) :is(.ebs-source-passage,.ts-source-quote,.ts-quote):has(> :is(blockquote,p):is([lang|="pi"],[lang|="pli"])) > :is(blockquote,p)[lang|="en"]::before {
-    display:block;
-    font:600 .68rem/1.4 var(--ebs-sans,system-ui,sans-serif);
-    text-transform:uppercase;
-    letter-spacing:.075em;
-    color:var(--ebs-muted,#65594d);
-    margin:0 0 .45rem;
-  }
-  body:not(.discovery-home) :is(.ebs-source-passage,.ts-source-quote,.ts-quote):has(> :is(blockquote,p)[lang|="en"]) > :is(blockquote,p):is([lang|="pi"],[lang|="pli"])::before {content:"Pāli"}
-  body:not(.discovery-home) :is(.ebs-source-passage,.ts-source-quote,.ts-quote):has(> :is(blockquote,p):is([lang|="pi"],[lang|="pli"])) > :is(blockquote,p)[lang|="en"]::before {content:"English translation"}
   body:not(.discovery-home) :is(.ebs-source-passage,.ts-quote,.ts-source-quote,.research-quotation,.lay-quote,.w-quote) > :is(figcaption,cite,footer,small,p:has(>small:only-child)) {
     border:0!important;
     background:transparent!important;

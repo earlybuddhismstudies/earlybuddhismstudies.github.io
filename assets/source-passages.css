@@ -1,0 +1,45 @@
+/* EBS source-passage contract. The single visual treatment for attributed
+   original/translation quotations. The adapter only marks known pairs.
+   Inline glosses, comparative tables, aligned readers and practice stay independent. */
+@layer ebs-reading-standard {
+  html body:not(.discovery-home) :is(.ebs-bilingual-quote,.ebs-source-passage:has(> :is(blockquote,p):is([lang|="pi"],[lang|="pli"])):has(> :is(blockquote,p)[lang|="en"])) {
+    box-sizing:border-box; display:block; min-width:0; max-width:100%!important;
+    width:auto!important; margin:1.15rem 0!important; padding:clamp(14px,2.1vw,23px)!important;
+    border:0!important; border-radius:4px!important; background:var(--ebs-tint,#faf4e9)!important;
+    box-shadow:none!important; overflow-wrap:break-word;
+  }
+  html body:not(.discovery-home) :is(.ebs-bilingual-quote,.ebs-source-passage:has(> :is(blockquote,p):is([lang|="pi"],[lang|="pli"])):has(> :is(blockquote,p)[lang|="en"])) > :is(.ebs-quote-original,.ebs-quote-translation,[lang|="pi"],[lang|="pli"],[lang|="en"]):is(p,blockquote,div),
+  html body:not(.discovery-home) .ebs-bilingual-quote .ebs-quote-translation {
+    display:block; border:0!important; background:none!important; box-shadow:none!important;
+    padding:0!important; margin:0!important; max-width:100%!important;
+    font:normal clamp(17px,2vw,20px)/1.65 var(--ebs-serif,Georgia,serif)!important;
+    color:var(--ebs-ink,#302d27); text-align:start; overflow-wrap:break-word;
+  }
+  html body:not(.discovery-home) :is(.ebs-bilingual-quote,.ebs-source-passage:has(> :is(blockquote,p):is([lang|="pi"],[lang|="pli"])):has(> :is(blockquote,p)[lang|="en"])) > :is(.ebs-quote-original,[lang|="pi"],[lang|="pli"]):is(p,blockquote,div) {
+    font-style:italic!important; color:var(--ebs-heading,#513b2c);
+    margin-bottom:1rem!important;
+  }
+  html body:not(.discovery-home) .ebs-bilingual-quote :is(.ebs-quote-original,.ebs-quote-translation) > p:not(.ts-source-label) {
+    font:inherit!important; color:inherit!important; margin:0!important; padding:0!important; border:0!important;
+  }
+  html body:not(.discovery-home) .ebs-bilingual-quote :is(.ebs-quote-original,.ebs-quote-translation) > p+p:not(.ts-source-label) {margin-top:.65em!important}
+  html body:not(.discovery-home) .ebs-bilingual-quote .ts-source-translation {padding:0!important;border:0!important;margin:0!important;background:none!important}
+  html body:not(.discovery-home) :is(.ebs-bilingual-quote,.ebs-source-passage:has(> :is(blockquote,p):is([lang|="pi"],[lang|="pli"])):has(> :is(blockquote,p)[lang|="en"])) > :is(.ebs-quote-original,[lang|="pi"],[lang|="pli"]):is(p,blockquote,div)::before,
+  html body:not(.discovery-home) .ebs-bilingual-quote .ebs-quote-translation::before,
+  html body:not(.discovery-home) .ebs-source-passage:has(> :is(blockquote,p):is([lang|="pi"],[lang|="pli"])):has(> :is(blockquote,p)[lang|="en"]) > :is(blockquote,p)[lang|="en"]::before {
+    display:block; font:600 .68rem/1.4 var(--ebs-sans,system-ui,sans-serif)!important;
+    text-transform:uppercase; letter-spacing:.075em; color:var(--ebs-muted,#65594d);
+    margin:0 0 .45rem!important;
+  }
+  html body:not(.discovery-home) :is(.ebs-bilingual-quote,.ebs-source-passage:has(> :is(blockquote,p):is([lang|="pi"],[lang|="pli"])):has(> :is(blockquote,p)[lang|="en"])) > :is(.ebs-quote-original,[lang|="pi"],[lang|="pli"]):is(p,blockquote,div)::before {content:"Pāli"}
+  html body:not(.discovery-home) .ebs-bilingual-quote .ebs-quote-translation::before,
+  html body:not(.discovery-home) .ebs-source-passage:has(> :is(blockquote,p):is([lang|="pi"],[lang|="pli"])):has(> :is(blockquote,p)[lang|="en"]) > :is(blockquote,p)[lang|="en"]::before {content:"English translation"}
+  html body:not(.discovery-home) :is(.ebs-bilingual-quote,.ebs-source-passage:has(> :is(blockquote,p):is([lang|="pi"],[lang|="pli"])):has(> :is(blockquote,p)[lang|="en"])) :is(.ebs-quote-credit,figcaption,cite,footer,.ts-source-label,small) {
+    font:normal .78rem/1.55 var(--ebs-sans,system-ui,sans-serif)!important;
+    color:var(--ebs-muted,#65594d); background:none!important; border:0!important;
+    padding:0!important; margin:.85rem 0 0!important; max-width:100%!important;
+    text-align:start; overflow-wrap:anywhere;
+  }
+  html body:not(.discovery-home) .ebs-bilingual-quote figcaption:first-child {margin:0 0 .85rem!important}
+  html body:not(.discovery-home) .ebs-bilingual-quote a {text-underline-offset:3px}
+}

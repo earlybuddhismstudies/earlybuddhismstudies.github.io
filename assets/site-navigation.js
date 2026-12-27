@@ -105,3 +105,6 @@ import('/assets/research-feedback.mjs?v=3').catch(console.warn);
 
 }
 
+
+// One source-passage renderer across all editorial page families and dynamic fragments.
+import('/assets/source-passages.js?v=1').catch(console.warn);
