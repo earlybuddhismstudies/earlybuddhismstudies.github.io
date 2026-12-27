@@ -1,5 +1,5 @@
 import {exercisesFor} from './lesson-exercise-bank.js?v=course-reviews-3';
-import {normalizeReviewSpacing,nextReviewSpacing,reviewReady} from './review-spacing.js?v=course-reviews-3';
+import {normalizeReviewSpacing,nextReviewSpacing,reviewReady,reviewRemainingExercises,reviewCalendarDue} from './review-spacing.js?v=course-activity-1';
 // Additional exercises use their own record. They never alter old chapter answers,
 // historic completion, or the independent vocabulary/grammar skill record.
 export const EXTENDED_VERSION=1;
@@ -66,8 +66,9 @@ export function extendedProgress(lesson,session,now=Date.now()){
  const available=remaining.filter(id=>reviewReady(results[id]?.spacing,now)),waiting=remaining.filter(id=>!reviewReady(results[id]?.spacing,now));
  const scheduled=assessed.filter(e=>passed(e,results[e.id])&&results[e.id]?.spacing);
  const dueReview=scheduled.filter(e=>reviewReady(results[e.id].spacing,now)).map(e=>e.id),scheduledReview=scheduled.filter(e=>!reviewReady(results[e.id].spacing,now)).map(e=>e.id);
- const dates=[...waiting,...scheduledReview].map(id=>results[id].spacing.due),requiredDates=waiting.map(id=>results[id].spacing.due);
- return {total:exercises.length,assessed:assessed.length,correct:assessed.filter(e=>passed(e,results[e.id])).length,comparisons:comparisons.length,reviewed:comparisons.filter(e=>passed(e,results[e.id])).length,remaining,available,waiting,dueReview,scheduledReview,nextDue:dates.length?Math.min(...dates):null,nextRequiredDue:requiredDates.length?Math.min(...requiredDates):null};
+ const dates=[...waiting,...scheduledReview].map(id=>reviewCalendarDue(results[id].spacing)).filter(Number.isFinite),requiredDates=waiting.map(id=>reviewCalendarDue(results[id].spacing)).filter(Number.isFinite);
+ const counts=[...waiting,...scheduledReview].map(id=>reviewRemainingExercises(results[id].spacing,now)).filter(Number.isFinite),requiredCounts=waiting.map(id=>reviewRemainingExercises(results[id].spacing,now)).filter(Number.isFinite);
+ return {total:exercises.length,assessed:assessed.length,correct:assessed.filter(e=>passed(e,results[e.id])).length,comparisons:comparisons.length,reviewed:comparisons.filter(e=>passed(e,results[e.id])).length,remaining,available,waiting,dueReview,scheduledReview,nextDue:dates.length?Math.min(...dates):null,nextRequiredDue:requiredDates.length?Math.min(...requiredDates):null,nextExercises:counts.length?Math.min(...counts):null,nextRequiredExercises:requiredCounts.length?Math.min(...requiredCounts):null};
 }
 export function nextExtended(lesson,session,now=Date.now(),options={}){
  if(session?.phase!=='complete'||session.review?.active)return session;
@@ -75,7 +76,7 @@ export function nextExtended(lesson,session,now=Date.now(),options={}){
  if(extended.active?.phase==='question')return session;
  const includePassed=options.includePassed??extended.active?.spaced===true,progress=extendedProgress(lesson,session,now);
  const candidates=[...progress.available].sort((a,b)=>(extended.results[a]?.attempts||0)-(extended.results[b]?.attempts||0));
- const due=includePassed?[...progress.dueReview].sort((a,b)=>extended.results[a].spacing.due-extended.results[b].spacing.due):[];
+ const due=includePassed?[...progress.dueReview].sort((a,b)=>extended.results[a].spacing.at-extended.results[b].spacing.at):[];
  const id=candidates[0]||due[0];
  const e=exercisesFor(lesson).find(e=>e.id===id);
  return {...session,extended:{...extended,active:e?{id,phase:'question',response:normalizeExerciseResponse(e,null),assisted:false,...(includePassed&&!selfReviewedExercise(e)?{spaced:true}:{})}:null}};

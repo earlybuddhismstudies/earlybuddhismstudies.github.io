@@ -1,8 +1,8 @@
 import {grammarTopics,grammarTasks} from './adaptive-grammar-data.js?v=1';
-import {normalizeLessonSession} from './lesson-session.js?v=course-reviews-3';
+import {normalizeLessonSession} from './lesson-session.js?v=course-activity-1';
 import {exercisesFor} from './lesson-exercise-bank.js?v=course-reviews-3';
-import {normalizeTyped} from './lesson-extended.js?v=course-reviews-3';
-import {normalizeReviewSpacing,nextReviewSpacing,reviewReady} from './review-spacing.js?v=course-reviews-3';
+import {normalizeTyped} from './lesson-extended.js?v=course-activity-1';
+import {reviewClock,normalizeReviewSpacing,migrateReviewSpacing,nextReviewSpacing,reviewReady,reviewRemainingExercises,reviewCalendarDue} from './review-spacing.js?v=course-activity-1';
 
 // Explicit evidence map. Do not infer a grammatical weakness from a translation,
 // a multi-construction task, or a lexical mistake. Only clearly targeted tasks
@@ -87,9 +87,19 @@ export function normalizeAdaptive(raw){
 }
 const unaided=r=>r?.correct===true&&!r.assisted;
 // Old grammar records have an assessment timestamp, but not a consecutive
-// success count. Use only a first short interval for their eligibility; never
-// turn total attempts into a success streak or erase their transfer evidence.
-const spacingFor=r=>normalizeReviewSpacing(r?.spacing)||(r&&Number.isFinite(r.at)&&r.at>0?nextReviewSpacing(null,{correct:r.correct===true,assisted:r.assisted===true,now:r.at}):null);
+// success count. Retain the old first interval only as migration input; elapsed
+// minutes never count as completed practice. Actual day deadlines stay dates.
+const spacingFor=r=>normalizeReviewSpacing(r?.spacing)||(r&&Number.isFinite(r.at)&&r.at>0?{version:1,streak:r.correct===true&&!r.assisted?1:0,at:r.at,due:r.at+120000}:null);
+export function migrateAdaptiveSpacing(raw,context=Date.now()){
+ if(raw?.version!==1)return raw;
+ const state=normalizeAdaptive(raw);let next=raw;
+ for(const [id,result] of Object.entries(state.results)){
+  const prior=spacingFor(result);if(!prior||prior.version!==1)continue;
+  if(next===raw)next={...raw};
+  next.results={...next.results,[id]:{...next.results[id],spacing:migrateReviewSpacing(prior,context)}};
+ }
+ return next;
+}
 // Key changes when a new weak course answer occurs. Earlier transfer attempts
 // remain in the record but cannot discharge that new evidence automatically.
 export const evidenceKey=entries=>entries.filter(e=>e.weak).map(e=>e.id+'@'+e.stamp+'#'+e.attempts).sort().join('|');
@@ -103,12 +113,13 @@ export function grammarProgress(evidence,raw,now=Date.now()){
   const demonstrated=sources.size>=2&&passed.some(t=>t.kind==='type')&&unresolved.length===0;
   const ready=topic.items.filter(t=>reviewReady(spacingFor(results[t.id]),now));
   const waiting=attempted.filter(t=>!reviewReady(spacingFor(results[t.id]),now));
-  const dates=waiting.map(t=>spacingFor(results[t.id]).due);
+  const dates=waiting.map(t=>reviewCalendarDue(spacingFor(results[t.id]))).filter(Number.isFinite);
+  const counts=waiting.map(t=>reviewRemainingExercises(spacingFor(results[t.id]),now)).filter(Number.isFinite);
   const due=demonstrated&&passed.some(t=>ready.includes(t));
   const started=attempted.length>0;
   const need=unresolved.length>0||(!demonstrated&&(weak.length>0||started));
   const priority=unresolved.length*6+weak.filter(e=>e.unresolved).length*4+weak.length*2+(started?1:0);
-  return {...topic,entries,weak,key,sources:[...sources],passed:passed.map(t=>t.id),unresolved:unresolved.map(t=>t.id),attempted:attempted.length,demonstrated,due,need,priority,ready:ready.map(t=>t.id),waiting:waiting.map(t=>t.id),nextDue:dates.length?Math.min(...dates):null};
+  return {...topic,entries,weak,key,sources:[...sources],passed:passed.map(t=>t.id),unresolved:unresolved.map(t=>t.id),attempted:attempted.length,demonstrated,due,need,priority,ready:ready.map(t=>t.id),waiting:waiting.map(t=>t.id),nextDue:dates.length?Math.min(...dates):null,nextExercises:counts.length?Math.min(...counts):null};
  });
 }
 export function recommendGrammar(evidence,raw,now=Date.now()){
@@ -135,7 +146,7 @@ export function chooseGrammarTask(topic,raw,now=Date.now()){
  // scheduled examples before optional untouched examples. Future deadlines
  // remain binding even if later chapter evidence changes this topic's key.
  const due=eligible.filter(t=>topic.passed.includes(t.id));
- if(topic.demonstrated&&topic.due&&due.length)return due.sort((a,b)=>(spacingFor(results[a.id])?.due||0)-(spacingFor(results[b.id])?.due||0)||sort(a,b))[0];
+ if(topic.demonstrated&&topic.due&&due.length)return due.sort((a,b)=>(spacingFor(results[a.id])?.at||0)-(spacingFor(results[b.id])?.at||0)||sort(a,b))[0];
  if(unresolved.length&&(!fresh.length||!topic.unresolved.includes(recent?.id)))return unresolved[0];
  return [...fresh].sort(sort)[0]||[...unresolved].sort(sort)[0]||[...eligible].sort((a,b)=>date(results[a.id]?.at)-date(results[b.id]?.at)||sort(a,b))[0];
 }
@@ -161,8 +172,8 @@ export function submitAdaptive(raw,now=Date.now()){
  if(a?.phase!=='question'||!a.response.trim())return state;
  if(!reviewReady(spacingFor(state.results[a.id]),now))return state;
  const previous=state.results[a.id],correct=gradeAdaptive(task,a.response);
- const spacing=nextReviewSpacing(previous?.key===a.key?spacingFor(previous):null,{correct,assisted:a.assisted,now:date(now)});
- const record={response:a.response,correct,assisted:a.assisted,attempts:(previous?.attempts||0)+1,at:date(now),key:a.key,spacing};
+ const clock=reviewClock(now),spacing=nextReviewSpacing(previous?.key===a.key?spacingFor(previous):null,{correct,assisted:a.assisted,now:clock});
+ const record={response:a.response,correct,assisted:a.assisted,attempts:(previous?.attempts||0)+1,at:clock.now,key:a.key,spacing};
  return {...state,results:{...state.results,[a.id]:record},active:{...a,phase:'feedback'}};
 }
 export function nextAdaptive(raw){const state=normalizeAdaptive(raw);return state.active?.phase==='feedback'?{...state,active:null}:state;}

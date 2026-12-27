@@ -1,10 +1,10 @@
 // A view over existing chapter records, not another progress ledger. New,
 // untouched extra exercises stay in the unit; Review shows attempted work.
-import {normalizeLessonSession} from './lesson-session.js?v=course-reviews-3';
-import {chapterPracticeProgress,nextChapterReview} from './lesson-mastery.js?v=course-reviews-3';
-import {extendedProgress,chooseExtendedExercise,selfReviewedExercise} from './lesson-extended.js?v=course-reviews-3';
+import {normalizeLessonSession} from './lesson-session.js?v=course-activity-1';
+import {chapterPracticeProgress,nextChapterReview} from './lesson-mastery.js?v=course-activity-1';
+import {extendedProgress,chooseExtendedExercise,selfReviewedExercise} from './lesson-extended.js?v=course-activity-1';
 import {exercisesFor} from './lesson-exercise-bank.js?v=course-reviews-3';
-import {reviewWaitText} from './review-spacing.js?v=course-reviews-3';
+import {reviewClock,reviewWaitText} from './review-spacing.js?v=course-activity-1';
 
 const unique=items=>[...new Set(items)];
 const active=session=>!!(session?.review?.active||session?.extended?.active);
@@ -17,16 +17,18 @@ function reviewRow(row,now){
  const assessed=new Set(exercisesFor(row.lesson).filter(exercise=>!selfReviewedExercise(exercise)).map(exercise=>exercise.id));
  const attempted=(varied.available||[]).filter(id=>assessed.has(id)&&Object.hasOwn(session.extended?.results||{},id));
  const extendedIds=unique([...attempted,...(varied.dueReview||[])]);
- const dates=[core.nextDue,varied.nextDue].filter(due=>Number.isFinite(due)&&due>now);
+ const dates=[core.nextDue,varied.nextDue].filter(due=>Number.isFinite(due)&&due>reviewClock(now).now);
+ const gaps=[core.nextExercises,varied.nextExercises].filter(Number.isFinite);
  return {lesson:row.lesson,session,coreIds,extendedIds,count:coreIds.length+extendedIds.length,
-  waiting:(core.waiting?.length||0)+(varied.waiting?.length||0),nextDue:dates.length?Math.min(...dates):null,
+  waiting:(core.waiting?.length||0)+(varied.waiting?.length||0),nextDue:dates.length?Math.min(...dates):null,nextExercises:gaps.length?Math.min(...gaps):null,
   needsWork:!!(core.available?.length||attempted.length),resume:active(session)};
 }
 export function chapterReviewSummary(progress,now=Date.now()){
  const rows=progress.map(row=>reviewRow(row,now)).filter(Boolean);
  const ready=rows.filter(row=>row.count).sort((a,b)=>Number(b.needsWork)-Number(a.needsWork));
  const dates=rows.map(row=>row.nextDue).filter(Number.isFinite);
- return {rows,ready,count:ready.reduce((n,row)=>n+row.count,0),waiting:rows.reduce((n,row)=>n+row.waiting,0),nextDue:dates.length?Math.min(...dates):null};
+ const gaps=rows.map(row=>row.nextExercises).filter(Number.isFinite);
+ return {rows,ready,count:ready.reduce((n,row)=>n+row.count,0),waiting:rows.reduce((n,row)=>n+row.waiting,0),nextDue:dates.length?Math.min(...dates):null,nextExercises:gaps.length?Math.min(...gaps):null};
 }
 export function openChapterReview(lesson,session,now=Date.now()){
  // A chosen answer or its feedback is never replaced by a scheduled task.
@@ -52,12 +54,15 @@ export function createChapterReviewPanel({progress,onReview,now=()=>Date.now()})
    panel.append(el('p',next.lesson.shortTitle||next.lesson.title,'ps-lesson-meta'));
    const actions=el('div','','ps-lesson-actions');
    actions.append(button(next.resume?'Continue saved chapter practice':'Review a ready question',()=>onReview(next.lesson.id),true));panel.append(actions);
-  }else panel.append(el('p',Number.isFinite(summary.nextDue)?'No chapter reviews are ready yet. Continue another exercise or unit while these answers rest.':'Your chapter review queue is up to date.','ps-lesson-meta'));
+  }else panel.append(el('p',Number.isFinite(summary.nextDue)||Number.isFinite(summary.nextExercises)?'No chapter reviews are ready yet. Continue another exercise or unit while these answers rest.':'Your chapter review queue is up to date.','ps-lesson-meta'));
+  if(Number.isFinite(summary.nextExercises))panel.append(el('p','Next chapter review after '+summary.nextExercises+' other completed exercise'+(summary.nextExercises===1?'':'s')+'.','ps-lesson-meta'));
   if(Number.isFinite(summary.nextDue)){
    panel.append(el('p','Next chapter review '+reviewWaitText(summary.nextDue,at)+'.','ps-lesson-meta'));
+  }
+  if(Number.isFinite(summary.nextDue)||Number.isFinite(summary.nextExercises)){
    const actions=el('div','','ps-lesson-actions');actions.append(button('Check for ready chapter reviews',paint));panel.append(actions);
   }
-  panel.append(el('p','Completed first rounds stay completed. Free translations, analyses and compositions stay self-reviewed; only assessed questions enter this timed review.','ps-lesson-meta'));
+  panel.append(el('p','Completed first rounds stay completed. Early reviews wait for other completed exercises; later reviews return after days. Free translations, analyses and compositions stay self-reviewed.','ps-lesson-meta'));
  }
  paint();return panel;
 }

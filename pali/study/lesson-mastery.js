@@ -1,4 +1,4 @@
-import {normalizeReviewSpacing,nextReviewSpacing,reviewReady} from './review-spacing.js?v=course-reviews-3';
+import {normalizeReviewSpacing,nextReviewSpacing,reviewReady,reviewRemainingExercises,reviewCalendarDue} from './review-spacing.js?v=course-activity-1';
 // First-pass answers and independent shared skill records are never overwritten.
 // Unresolved questions wait before retrying. Reviews of already-passed questions
 // are optional and cannot reopen the historical first practice round.
@@ -13,7 +13,8 @@ function spacingFor(step,answers,result){
  // earlier first-pass answer or from a later visit to the chapter.
  if(result)return normalizeReviewSpacing(result.spacing);
  const first=answers[step.id];
- return valid(step,first?.selected)&&time(first.at)?nextReviewSpacing(null,{correct:correct(step,first),assisted:first.assisted,now:first.at}):null;
+ if(!valid(step,first?.selected)||!time(first.at))return null;
+ return normalizeReviewSpacing(first.spacing)||{version:1,streak:correct(step,first)?1:0,at:first.at,due:first.at+120000};
 }
 const nextDate=dates=>dates.length?Math.min(...dates):null;
 
@@ -40,14 +41,15 @@ export function normalizeLessonReview(lesson,answers,raw){
 }
 export function chapterPracticeProgress(lesson,session,now=Date.now()){
  const answers=session?.answers||{},review=normalizeLessonReview(lesson,answers,session?.review);
- const remaining=[],available=[],waiting=[],dueReview=[],scheduledReview=[],dates=[],requiredDates=[];
+ const remaining=[],available=[],waiting=[],dueReview=[],scheduledReview=[],dates=[],requiredDates=[],counts=[],requiredCounts=[];
  for(const step of lesson.steps){
   const result=review?.results[step.id],spacing=spacingFor(step,answers,result),passed=currentCorrect(step,answers,result),ready=reviewReady(spacing,now);
-  if(!passed){remaining.push(step.id);(ready?available:waiting).push(step.id);if(!ready)requiredDates.push(spacing.due)}
+  const due=reviewCalendarDue(spacing),distance=reviewRemainingExercises(spacing,now);
+  if(!passed){remaining.push(step.id);(ready?available:waiting).push(step.id);if(!ready){if(due!==null)requiredDates.push(due);if(distance!==null)requiredCounts.push(distance)}}
   else if(spacing)(ready?dueReview:scheduledReview).push(step.id);
-  if(spacing&&!ready)dates.push(spacing.due);
+  if(spacing&&!ready){if(due!==null)dates.push(due);if(distance!==null)counts.push(distance)}
  }
- return {total:lesson.steps.length,passed:lesson.steps.length-remaining.length,remaining,available,waiting,dueReview,scheduledReview,nextDue:nextDate(dates),nextRequiredDue:nextDate(requiredDates)};
+ return {total:lesson.steps.length,passed:lesson.steps.length-remaining.length,remaining,available,waiting,dueReview,scheduledReview,nextDue:nextDate(dates),nextRequiredDue:nextDate(requiredDates),nextExercises:nextDate(counts),nextRequiredExercises:nextDate(requiredCounts)};
 }
 export function nextChapterReview(lesson,session,now=Date.now(),options={}){
  if(session?.phase!=='complete'||session.extended?.active)return session;
@@ -58,7 +60,7 @@ export function nextChapterReview(lesson,session,now=Date.now(),options={}){
  // Complete new/unfinished learning first. Spaced reviews of passed questions
  // enter only when explicitly selected; a recent error never bypasses its wait.
  const fresh=[...progress.available].sort((a,b)=>(review.results[a]?.attempts||0)-(review.results[b]?.attempts||0));
- const due=includePassed?[...progress.dueReview].sort((a,b)=>spacingFor(lesson.steps.find(s=>s.id===a),session.answers,review.results[a]).due-spacingFor(lesson.steps.find(s=>s.id===b),session.answers,review.results[b]).due):[];
+ const due=includePassed?[...progress.dueReview].sort((a,b)=>spacingFor(lesson.steps.find(s=>s.id===a),session.answers,review.results[a]).at-spacingFor(lesson.steps.find(s=>s.id===b),session.answers,review.results[b]).at):[];
  const id=fresh[0]||due[0];
  return {...session,review:{...review,active:id?{id,phase:'question',selection:null,assisted:false,...(includePassed?{spaced:true}:{})}:null}};
 }

@@ -1,6 +1,6 @@
 // Written production uses the existing typed inflection skill ID. Rendering
 // does not update the learning record; only the checked attempt does.
-import {acceptsInflection} from './lesson-skill-map.js?v=course-reviews-3';
+import {acceptsInflection} from './lesson-skill-map.js?v=course-activity-1';
 const el=(tag,text='',cls='')=>{const n=document.createElement(tag);n.textContent=text;n.className=cls;return n};
 const button=(text,action,cls='')=>{const b=el('button',text,cls);b.type='button';b.onclick=action;return b};
 export function createTypedInflectionExercise({item,explanation,onStudy,onSubmit,onContinue}){

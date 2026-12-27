@@ -60,7 +60,7 @@ test('assisted answers do not pass and choices are sourced from a different disc
 test('distinct unaided source successes with written practice pass transfer check; repeated successes alone cannot pass',()=>{
  const ev=evidence();let s={};for(let i=0;i<5&&!status(ev,s).demonstrated;i++)s=correct(ev,s,'instrumental',10+i);
  const p=status(ev,s);assert.equal(p.demonstrated,true);assert.ok(p.sources.length>=2);assert.ok(p.passed.some(id=>adaptiveTask(id).kind==='type'));assert.equal(p.need,false);assert.equal(recommendGrammar(ev,s,20),null);
- assert.equal(recommendGrammar(ev,s,p.nextDue).id,'instrumental');
+ assert.equal(recommendGrammar(ev,s,{now:20,completed:p.nextExercises}).id,'instrumental');
  const newEv=evidence();newEv.instrumental[0].stamp=500;assert.equal(status(newEv,s).demonstrated,false);assert.equal(status(newEv,s).need,true);
  const one=startAdaptive(ev,{},'instrumental',1),t=adaptiveTask(one.active.id);
  const record=submitAdaptive(selectAdaptive(one,t.answer),2).results[t.id];
@@ -74,8 +74,8 @@ test('an incorrect response must be resolved; saved drafts and feedback are not 
  s=submitAdaptive(s,2);assert.equal(s.results[t.id].correct,false);assert.equal(status(ev,s).need,true);assert.equal(status(ev,s).demonstrated,false);s=nextAdaptive(s);
  for(let i=0;i<3;i++)s=correct(ev,s,'instrumental',3+i);
  assert.equal(status(ev,s).demonstrated,false);
- assert.equal(startAdaptive(ev,s,'instrumental',120001).active,null);
- s=correct(ev,s,'instrumental',120002);
+ assert.equal(startAdaptive(ev,s,'instrumental',{now:120001,completed:1}).active,null);
+ s=correct(ev,s,'instrumental',{now:120002,completed:2});
  assert.equal(status(ev,s).demonstrated,true);assert.equal(s.results[t.id].correct,true);assert.ok(s.results[t.id].attempts>=2);
  assert.equal(gradeAdaptive({kind:'type',answer:'dukkhaṁ'},'dukkhaṃ'),true);assert.equal(gradeAdaptive({kind:'type',answer:'dukkhā'},'dukkha'),false);
 });

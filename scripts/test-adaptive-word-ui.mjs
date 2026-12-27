@@ -35,12 +35,17 @@ const words=[
  contextItem({id:'word:21',kind:'word',r:21,text:'citta',answer:'mind; heart'},'mn19:8.9','Kāye kilante cittaṁ ūhaññeyya','cittaṁ','mind','neuter nominative singular','citta')
 ];
 const formItem=contextItem({id:'form:92:masc acc sg:type',choiceId:'form:92:masc acc sg:choose',mode:'type',kind:'form',r:92,text:'magga · masculine accusative singular',tag:'masc acc sg',variants:['maggaṁ'],answer:'maggaṁ'},'an5.57:7.4','So taṁ maggaṁ āsevati bhāveti bahulīkaroti.','maggaṁ','path','masculine accusative singular','magga');
-function harness({pool=[...words,formItem],raw,uid='profile',deferred={},assess=true,save=true}={}){
+function harness({pool=[...words,formItem],raw,uid='profile',deferred={},assess=true,save=true,counted=false,activity={completed:0,tokens:new Set()}}={}){
  const ledger=historyFor(uid),assessments=[],studies=[];let saved=raw,now=1000,panel;
- const status=item=>stage(ledger.get(item.id),false,now);
- const write=(item,outcome,at)=>{for(const e of skillAssessmentEvents(item,outcome)){const entry=record(uid,e.id,e.event,'Adaptive test',at);if(entry)ledger.set(e.id,entry)}};
- const render=()=>panel=createAdaptiveWordPanel({pool,status,ledger,deferred,raw:saved,now:()=>now++,onChange:state=>{if(save)saved=structuredClone(state);return save},onAssess:(item,outcome,at)=>{assessments.push({id:item.id,...outcome});if(assess)write(item,outcome,at);return assess},onStudy:(item,at)=>{studies.push(item.id);write(item,{correct:false,assisted:true},at)},onPostpone:(item,at)=>Object.assign(deferred,postponeCourseItems(deferred,[item],at))});
- return {render,setNow:at=>{now=at},get panel(){return panel},get saved(){return saved},ledger,assessments,studies,deferred,pool,uid};
+ const clock=()=>counted?{now,completed:activity.completed}:now;
+ const status=item=>stage(ledger.get(item.id),false,clock());
+ const write=(item,outcome,at,options={})=>{for(const e of skillAssessmentEvents(item,outcome)){const entry=record(uid,e.id,e.event,'Adaptive test',at,options);if(entry)ledger.set(e.id,entry)}};
+ const render=()=>panel=createAdaptiveWordPanel({pool,status,ledger,deferred,raw:saved,now:()=>{const at=clock();now++;return at},onChange:state=>{if(save)saved=structuredClone(state);return save},onAssess:(item,outcome,at,token)=>{
+  assessments.push({id:item.id,...outcome});
+  if(counted&&!activity.tokens.has(token)){activity.tokens.add(token);activity.completed++}
+  if(assess)write(item,outcome,counted?clock():at,counted?{completedAttempt:true,completionId:token}:{});return assess;
+ },onStudy:(item,at)=>{studies.push(item.id);write(item,{correct:false,assisted:true},at)},onPostpone:(item,at)=>Object.assign(deferred,postponeCourseItems(deferred,[item],at))});
+ return {render,setNow:at=>{now=at},completeOther:()=>{activity.completed++},get completed(){return activity.completed},get panel(){return panel},get saved(){return saved},ledger,assessments,studies,deferred,pool,uid};
 }
 async function withDOM(fn){const document=globalThis.document,storage=globalThis.localStorage;globalThis.document={createElement:tag=>new Element(tag)};globalThis.localStorage=memoryStorage();try{await fn()}finally{globalThis.document=document;globalThis.localStorage=storage}}
 const chooseCorrect=h=>{const id=h.saved.active.id,radio=nodes(h.panel,n=>n.type==='radio'&&n.value===id)[0];assert.ok(radio);radio.onchange()};
@@ -106,14 +111,16 @@ test('save failure keeps the active exercise open and unsuccessful ledger save i
  submit(h.panel);assert.ok(find(h.panel,'Answer checked; the learning record could not be saved.'));assert.equal(h.ledger.size,0);assert.equal(h.assessments.length,1);
 }));
 
-test('saved question drafts yield to later shared pauses or mastery marks',()=>withDOM(()=>{
+test('saved question drafts wait behind later shared pauses or mastery marks without losing the answer',()=>withDOM(()=>{
  for(const reason of ['pause','mastery']){
   const h=harness({pool:[formItem],uid:'stale-'+reason});h.render();click(h.panel,'Start adaptive practice');type(h).value='magg';type(h).oninput();
   assert.equal(h.saved.active.phase,'question');
   if(reason==='pause')h.deferred[formItem.id]=5000000;
   else h.ledger.set(formItem.id,{manualMastery:{at:999}});
-  h.render();assert.equal(h.saved.active,null);assert.equal(nodes(h.panel,n=>n.id==='adaptive-word-answer').length,0);assert.equal(h.assessments.length,0);
+  h.render();assert.equal(h.saved.active.response,'magg');assert.equal(h.saved.active.phase,'question');assert.equal(nodes(h.panel,n=>n.id==='adaptive-word-answer').length,0);assert.equal(h.assessments.length,0);
   assert.ok(find(h.panel,reason==='pause'?'All remaining items in this selection are paused.':'No practice is due in this selection.'));
+  if(reason==='pause')delete h.deferred[formItem.id];else h.ledger.delete(formItem.id);
+  click(h.panel,'Check for ready reviews');assert.equal(type(h).value,'magg');assert.equal(h.assessments.length,0);
  }
 }));
 
@@ -165,6 +172,49 @@ test('saved questions respect later assessed cooldowns while feedback remains re
  for(const streak of [0,1]){
   const h=harness({pool:[formItem],uid:'cooldown-'+streak});h.render();click(h.panel,'Start adaptive practice');type(h).value='magg';type(h).oninput();
   h.ledger.set(formItem.id,{attempts:1,streak,due:130000});h.render();
-  assert.equal(h.saved.active,null);assert.equal(type(h),undefined);assert.equal(h.assessments.length,0);assert.ok(find(h.panel,'Check for ready reviews'));
+  assert.equal(h.saved.active.response,'magg');assert.equal(type(h),undefined);assert.equal(h.assessments.length,0);assert.ok(find(h.panel,'Check for ready reviews'));
+  h.setNow(130000);click(h.panel,'Check for ready reviews');assert.equal(type(h).value,'magg');assert.equal(h.assessments.length,0);
  }
+}));
+
+test('one typed submission counts once for both skill records; a five-minute pause does not release the counted review',()=>withDOM(()=>{
+ const h=harness({pool:[formItem],counted:true});h.render();click(h.panel,'Start adaptive practice');
+ const firstToken=h.saved.active.completionToken;assert.ok(firstToken);
+ type(h).value='maggaṁ';type(h).oninput();const form=submit(h.panel);
+ assert.equal(h.completed,1);assert.equal(h.ledger.get(formItem.id).attempts,1);assert.equal(h.ledger.get(formItem.choiceId).attempts,1);
+ for(const id of [formItem.id,formItem.choiceId]){
+  assert.equal(h.ledger.get(id).reviewSpacing.anchor,1);assert.equal(h.ledger.get(id).reviewSpacing.after,4);
+  assert.equal(h.ledger.get(id).lastPracticeCompletion,firstToken);
+ }
+ assert.ok(find(h.panel,'Next review after 3 other exercises.'));
+ h.render();form.onsubmit({preventDefault(){}});assert.equal(h.completed,1);assert.equal(h.assessments.length,1);
+ click(h.panel,'Next exercise');assert.equal(h.saved.active,null);
+ h.setNow(301000);click(h.panel,'Check for ready reviews');assert.equal(find(h.panel,'Start adaptive practice'),undefined);
+ h.completeOther();h.completeOther();click(h.panel,'Check for ready reviews');assert.equal(find(h.panel,'Start adaptive practice'),undefined);
+ assert.ok(find(h.panel,'Next review after 1 other exercise. A pause does not count as practice.'));
+ h.completeOther();click(h.panel,'Check for ready reviews');click(h.panel,'Start adaptive practice');
+ assert.equal(h.saved.active.id,formItem.id);assert.notEqual(h.saved.active.completionToken,firstToken);assert.equal(h.completed,4);
+}));
+
+test('opening help creates no completion or delay; only the completed helped answer schedules two other exercises',()=>withDOM(()=>{
+ const h=harness({pool:[formItem],counted:true});h.render();click(h.panel,'Start adaptive practice');
+ const token=h.saved.active.completionToken;click(h.panel,'Show answer and explanation');
+ assert.equal(h.completed,0);assert.equal(h.ledger.get(formItem.id).reviewSpacing,undefined);
+ h.render();assert.equal(h.saved.active.completionToken,token);assert.equal(h.completed,0);
+ type(h).value='maggaṁ';type(h).oninput();submit(h.panel);
+ assert.equal(h.completed,1);assert.equal(h.ledger.get(formItem.id).attempts,undefined);assert.equal(h.ledger.has(formItem.choiceId),false);
+ assert.equal(h.ledger.get(formItem.id).reviewSpacing.streak,0);assert.equal(h.ledger.get(formItem.id).reviewSpacing.after,3);
+ assert.ok(find(h.panel,'Next review after 2 other exercises.'));click(h.panel,'Next exercise');
+ h.setNow(301000);h.completeOther();click(h.panel,'Check for ready reviews');assert.equal(find(h.panel,'Start adaptive practice'),undefined);
+ h.completeOther();click(h.panel,'Check for ready reviews');assert.ok(find(h.panel,'Start adaptive practice'));
+}));
+
+test('a later counted result holds a saved word draft and its token; an old submit control cannot bypass the wait',()=>withDOM(()=>{
+ const h=harness({pool:[formItem],counted:true});h.render();click(h.panel,'Start adaptive practice');
+ type(h).value='magg';type(h).oninput();const draft=structuredClone(h.saved.active),staleForm=nodes(h.panel,n=>n.tagName==='form')[0];
+ h.completeOther();h.ledger.set(formItem.id,record(h.uid,formItem.id,'pass','Other attempt',{now:2000,completed:h.completed},{completedAttempt:true,completionId:'other-window'}));
+ h.render();assert.deepEqual(h.saved.active,draft);assert.equal(type(h),undefined);
+ h.setNow(302000);staleForm.onsubmit({preventDefault(){}});assert.equal(h.completed,1);assert.equal(h.assessments.length,0);assert.deepEqual(h.saved.active,draft);
+ h.completeOther();h.completeOther();click(h.panel,'Check for ready reviews');assert.equal(type(h),undefined);
+ h.completeOther();click(h.panel,'Check for ready reviews');assert.equal(type(h).value,'magg');assert.deepEqual(h.saved.active,draft);assert.equal(h.assessments.length,0);
 }));

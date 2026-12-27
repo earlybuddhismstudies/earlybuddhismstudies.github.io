@@ -1,7 +1,8 @@
 // Adaptive selection of existing course vocabulary and written-form skills.
 // This module never writes the ledger, creates IDs, or assigns mastery.
-import {introducedSkills,uniqueSkills,acceptsInflection} from './lesson-skill-map.js?v=course-reviews-3';
-import {normalize,isWaitingForReview,isManuallyMastered} from '../../assets/pali-learning.js?v=course-foundations-2';
+import {introducedSkills,uniqueSkills,acceptsInflection} from './lesson-skill-map.js?v=course-activity-1';
+import {normalize,isWaitingForReview,isManuallyMastered} from '../../assets/pali-learning.js?v=course-activity-1';
+import {reviewClock,normalizeReviewSpacing,reviewReady,reviewRemainingExercises,reviewCalendarDue} from '../../assets/pali-review-schedule.js?v=course-activity-1';
 
 const kinds=new Set(['word','meaning','form']);
 const own=(o,k)=>o&&Object.hasOwn(o,k)?o[k]:undefined;
@@ -43,12 +44,14 @@ export function buildAdaptiveWordPool(progress,banks,hasPractised=()=>false){
  * status() is authoritative: manual/legacy mastery is excluded before ledger
  * heuristics. A study event may update last but never clears an assessed miss. */
 export function adaptiveWordSummary(pool,status,ledger,deferred={},mode='mixed',now=Date.now()){
+ const clock=reviewClock(now),at=clock.now,useCount=typeof now==='object'&&now!==null;
+ const schedule=item=>useCount?normalizeReviewSpacing(entry(ledger,item.id)?.reviewSpacing):null;
  const items=uniqueSkills(pool.filter(item=>matchesMode(item,mode)));
  const masteredItems=items.filter(item=>status(item)==='Mastered');
  const remaining=items.filter(item=>status(item)!=='Mastered');
- const pausedItems=remaining.filter(item=>paused(item,deferred,now));
- const waitingItems=remaining.filter(item=>!paused(item,deferred,now)&&isWaitingForReview(status(item)));
- const available=remaining.filter(item=>!paused(item,deferred,now)&&!isWaitingForReview(status(item)));
+ const pausedItems=remaining.filter(item=>paused(item,deferred,at));
+ const waitingItems=remaining.filter(item=>!paused(item,deferred,at)&&isWaitingForReview(status(item)));
+ const available=remaining.filter(item=>!paused(item,deferred,at)&&!isWaitingForReview(status(item)));
  const weaknesses=available.filter(item=>hasAssessedWordMiss(entry(ledger,item.id)));
  const due=available.filter(item=>!weaknesses.includes(item)&&status(item)==='Review due');
  const recognised=waitingItems.filter(item=>status(item)==='Recognised');
@@ -56,13 +59,18 @@ export function adaptiveWordSummary(pool,status,ledger,deferred={},mode='mixed',
  const review=[...weaknesses,...due];
  const fresh=available.filter(item=>!review.includes(item)&&!studied.includes(item));
  const scheduledItems=items.filter(item=>{
-  const record=entry(ledger,item.id);
-  return record?.attempts>0&&!isManuallyMastered(record)&&finite(record.due)&&record.due>now;
+  const record=entry(ledger,item.id),spacing=schedule(item);
+  return !isManuallyMastered(record)&&(spacing?!reviewReady(spacing,clock):record?.attempts>0&&finite(record.due)&&record.due>at);
  });
- const dates=scheduledItems.map(item=>Math.max(entry(ledger,item.id).due,paused(item,deferred,now)?deferred[item.id]:0));
+ const dates=scheduledItems.map(item=>{
+  const spacing=schedule(item),due=spacing?reviewCalendarDue(spacing):entry(ledger,item.id).due;
+  return Math.max(finite(due)?due:0,paused(item,deferred,at)?deferred[item.id]:0);
+ }).filter(due=>due>at);
  dates.push(...pausedItems.filter(item=>!scheduledItems.includes(item)).map(item=>deferred[item.id]));
  const nextDue=dates.length?Math.min(...dates):null;
- return {mode,total:items.length,available,weaknesses,due,recognised,studied,fresh,review,mastered:masteredItems.length,paused:pausedItems.length,waiting:waitingItems.length,masteredItems,pausedItems,waitingItems,scheduledItems,nextDue};
+ const distances=scheduledItems.filter(item=>!paused(item,deferred,at)).map(item=>reviewRemainingExercises(schedule(item),clock)).filter(n=>Number.isSafeInteger(n)&&n>0);
+ const nextExercises=distances.length?Math.min(...distances):null;
+ return {mode,total:items.length,available,weaknesses,due,recognised,studied,fresh,review,mastered:masteredItems.length,paused:pausedItems.length,waiting:waitingItems.length,masteredItems,pausedItems,waitingItems,scheduledItems,nextDue,nextExercises};
 }
 
 /** Choose from the shared eligible pool: due misses, other due reviews, study,
@@ -77,8 +85,10 @@ export function nextAdaptiveWord(pool,{status,ledger,deferred={},mode='mixed',pr
  // Mix vocabulary and written forms only within the same evidence priority.
  const sameKind=item=>mode==='mixed'&&previous&&((item.kind==='form')===(previous.kind==='form'))?1:0;
  const date=item=>{
-  const record=entry(ledger,item.id);
-  // Use the scheduled review time; last may reflect later reading.
+  const record=entry(ledger,item.id),spacing=typeof now==='object'&&now!==null?normalizeReviewSpacing(record?.reviewSpacing):null;
+  // Count-based tasks are ordered by their actual scheduling assessment, not
+  // by a compatibility minute deadline. Later reading can update `last`.
+  if(spacing)return reviewCalendarDue(spacing)??spacing.at;
   return finite(record?.due)?record.due:finite(record?.last)?record.last:0;
  };
  return candidates.map((item,index)=>({item,index})).sort((a,b)=>level(a.item)-level(b.item)||sameKind(a.item)-sameKind(b.item)||date(a.item)-date(b.item)||a.index-b.index)[0]?.item||null;

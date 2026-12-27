@@ -10,7 +10,7 @@ function firstRound(lesson,miss=new Set(),help=new Set()){
  for(const step of lesson.steps){
   session=lessonQuestion(session);
   if(help.has(step.id))session=revealLessonHelp(session);
-  session=submitLessonAnswer(lesson,session,miss.has(step.id)?step.choices.find(c=>c!==step.answer):step.answer,200);
+  session=submitLessonAnswer(lesson,session,miss.has(step.id)?step.choices.find(c=>c!==step.answer):step.answer,{now:200,completed:0});
   session=continueLessonSession(lesson,session,300);
  }
  return session;
@@ -26,35 +26,26 @@ test('all active course units have substantive connective prose in addition to o
   assert.ok(l.steps.every(s=>s.teaching.length&&s.explanation&&(s.sources?.length||l.sources?.length||l.sourceUrl)),l.id);
  }
 });
-test('correct unaided initial questions require no repeat; wrong and assisted questions recur',()=>{
+test('correct unaided initial questions require no repeat; wrong and assisted questions recur after other work',()=>{
  let session=firstRound(lesson,new Set([a.id]),new Set([b.id]));
- let now=1000000;
+ let completed=10;const now=()=>({now:1000000,completed});
  const first=structuredClone(session.answers);
  assert.deepEqual(chapterPracticeProgress(lesson,session).remaining,[a.id,b.id]);
- session=nextChapterReview(lesson,session,now);
- assert.equal(session.review.active.id,a.id);
- session=selectChapterReview(lesson,session,a.answer);
- session=assistChapterReview(lesson,session);
- session=submitChapterReview(lesson,reload(lesson,session),false,now++);
- assert.equal(session.review.active.phase,'feedback');
+ session=nextChapterReview(lesson,session,now());assert.equal(session.review.active.id,a.id);
+ session=assistChapterReview(lesson,selectChapterReview(lesson,session,a.answer));
+ session=submitChapterReview(lesson,reload(lesson,session),false,now());assert.equal(session.review.active.phase,'feedback');
  assert.deepEqual(chapterPracticeProgress(lesson,session).remaining,[a.id,b.id]);
- session=nextChapterReview(lesson,reload(lesson,session),now);
- assert.equal(session.review.active.id,b.id);
- session=selectChapterReview(lesson,session,b.answer);
- session=submitChapterReview(lesson,reload(lesson,session),false,now++);
+ session=nextChapterReview(lesson,reload(lesson,session),now());assert.equal(session.review.active.id,b.id);
+ completed++;session=submitChapterReview(lesson,selectChapterReview(lesson,session,b.answer),false,now());
  assert.deepEqual(chapterPracticeProgress(lesson,session).remaining,[a.id]);
- session=nextChapterReview(lesson,session,now);
- assert.equal(session.review.active,null);
- assert.deepEqual(chapterPracticeProgress(lesson,session,now).waiting,[a.id]);
- now=session.review.results[a.id].spacing.due;
- session=nextChapterReview(lesson,reload(lesson,session),now);
- assert.equal(session.review.active.id,a.id);
- session=submitChapterReview(lesson,selectChapterReview(lesson,session,a.answer),false,now);
+ session=nextChapterReview(lesson,session,now());assert.equal(session.review.active,null);
+ assert.deepEqual(chapterPracticeProgress(lesson,session,now()).waiting,[a.id]);
+ completed=session.review.results[a.id].spacing.after;
+ session=nextChapterReview(lesson,reload(lesson,session),now());assert.equal(session.review.active.id,a.id);
+ completed++;session=submitChapterReview(lesson,selectChapterReview(lesson,session,a.answer),false,now());
  assert.deepEqual(chapterPracticeProgress(lesson,session).remaining,[]);
- session=nextChapterReview(lesson,reload(lesson,session),now+1);
- assert.equal(session.review.active,null);
- assert.deepEqual(session.answers,first);
- assert.equal(session.review.results[a.id].attempts,2);
+ session=nextChapterReview(lesson,reload(lesson,session),now());assert.equal(session.review.active,null);
+ assert.deepEqual(session.answers,first);assert.equal(session.review.results[a.id].attempts,2);
 });
 test('review does not overwrite previously completed session shape or certify unsubmitted questions',()=>{
  const session=firstRound(lesson);

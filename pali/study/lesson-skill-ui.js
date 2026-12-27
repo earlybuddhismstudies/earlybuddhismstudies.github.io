@@ -1,5 +1,4 @@
-import {guidedReviewSummary,uniqueSkills} from './lesson-skill-map.js?v=course-reviews-3';
-import {reviewDelayMinutes} from '../../assets/pali-learning.js?v=course-foundations-2';
+import {guidedReviewSummary,uniqueSkills} from './lesson-skill-map.js?v=course-activity-1';
 const el=(tag,text='',cls='')=>{const n=document.createElement(tag);n.textContent=text;n.className=cls;return n};
 const button=(text,action,cls='')=>{const b=el('button',text,cls);b.type='button';b.onclick=action;return b};
 const link=(text,href)=>Object.assign(el('a',text),{href});
@@ -7,7 +6,7 @@ const sourceLabel=ref=>ref.replace(/^snp/,'Snp ').replace(/^mn/,'MN ').replace(/
 function statusText(summary){
  return summary.mastered+' of '+summary.total+' skills currently mastered'+(summary.waiting?' · '+summary.waiting+' waiting for review':'')+(summary.paused?' · '+summary.paused+' paused':'');
 }
-const waitingText='Recent answers are waiting for spaced review. The first interval is '+reviewDelayMinutes('pass',1)+' minutes, with longer gaps after later correct answers. Continue another unit while you wait.';
+const waitingText='Recent answers wait for other completed exercises: 3, then 8, then 20 after successive correct answers. Later reviews wait 1, 3 or 7 days. A completed mistake or helped answer returns after 2 other exercises. Practise something else while you wait.';
 export function createGuidedReviewPanel({items,status,deferred,onPractice}){
  const s=guidedReviewSummary(items,status,deferred);
  const panel=el('section','','ps-course-reviews');

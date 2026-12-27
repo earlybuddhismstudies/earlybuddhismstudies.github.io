@@ -3,7 +3,7 @@
 // contextual analyses, ranked deck, and inflection table remain authoritative.
 // This layer contains no independent dictionary or progress record.
 import {readingKey} from './reading-notes.js?v=course-reviews-3';
-import {normalize,wordId,formId,isWaitingForReview} from '../../assets/pali-learning.js?v=course-foundations-2';
+import {normalize,wordId,formId,isWaitingForReview} from '../../assets/pali-learning.js?v=course-activity-1';
 
 export const lessonAnchors={
  'pali-sounds':[['mn19:1.1','Evaṁ','sutaṁ'],['mn19:1.2','bhagavā'],['mn19:1.5','bhikkhū'],['an5.57:1.5','maraṇaṁ'],['an5.57:1.8','kammaṁ']],

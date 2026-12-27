@@ -1,4 +1,4 @@
-import {nextGap} from '../../assets/pali-learning.js?v=course-foundations-2';
+import {nextGap} from '../../assets/pali-learning.js?v=course-activity-1';
 
 const DAY=86400000;
 const isDeferred=(id,deferred,now)=>Number.isFinite(deferred?.[id])&&deferred[id]>now;

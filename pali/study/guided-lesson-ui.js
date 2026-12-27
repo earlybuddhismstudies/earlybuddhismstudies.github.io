@@ -1,5 +1,5 @@
 import {createAnswerExercise} from './course-exercise.js?v=spaced-repetition-3';
-import {lessonQuestion,selectLessonAnswer,revealLessonHelp,submitLessonAnswer,continueLessonSession,lessonSessionSummary} from './lesson-session.js?v=course-reviews-3';
+import {lessonQuestion,selectLessonAnswer,revealLessonHelp,submitLessonAnswer,continueLessonSession,lessonSessionSummary} from './lesson-session.js?v=course-activity-1';
 import {courseStages,stageForLesson} from './course-outline.js?v=verse-1';
 import {createStepDepth} from './lesson-material.js?v=coursebook-1';
 
@@ -8,16 +8,16 @@ import {foundationWorkshops} from './lesson-foundation-workshops.js?v=course-fou
 import {relationsWorkshops} from './lesson-foundation-relations.js?v=course-reviews-3';
 import {advancedChapters} from './lesson-chapter-advanced.js?v=1';
 import {exercisesFor,exerciseSourceUrl} from './lesson-exercise-bank.js?v=course-reviews-3';
-import {extendedProgress,nextExtended,chooseExtendedExercise,selectExtended,assistExtended,submitExtended,advanceExtended,reviseExtended,pauseExtended} from './lesson-extended.js?v=course-reviews-3';
-import {createExtendedExercise} from './lesson-extended-ui.js?v=course-reviews-3';
+import {extendedProgress,nextExtended,chooseExtendedExercise,selectExtended,assistExtended,submitExtended,advanceExtended,reviseExtended,pauseExtended,selfReviewedExercise,readyToSubmit} from './lesson-extended.js?v=course-activity-1';
+import {createExtendedExercise} from './lesson-extended-ui.js?v=course-activity-1';
 import {intermediateChapters} from './intermediate-course-data.js?v=2';
 import {advancedTranslation} from './advanced-source-texts.js?v=verse-1';
 import {fullReadingChapters} from './advanced-course-data.js?v=verse-1';
 import {workshopChapters} from './intermediate-workshops.js?v=1';
 import {chapterText} from './lesson-chapter-text.js?v=1';
-import {chapterPracticeProgress,nextChapterReview,selectChapterReview,assistChapterReview,submitChapterReview} from './lesson-mastery.js?v=course-reviews-3';
-import {openChapterReview} from './chapter-review.js?v=course-reviews-3';
-import {nextReviewSpacing,reviewWaitText} from './review-spacing.js?v=course-reviews-3';
+import {chapterPracticeProgress,nextChapterReview,selectChapterReview,assistChapterReview,submitChapterReview} from './lesson-mastery.js?v=course-activity-1';
+import {openChapterReview} from './chapter-review.js?v=course-activity-1';
+import {nextReviewSpacing,reviewWaitText} from './review-spacing.js?v=course-activity-1';
 
 const el=(tag,text='',className='')=>{
  const node=document.createElement(tag);node.textContent=text;node.className=className;return node;
@@ -335,7 +335,7 @@ export function createLessonOverview({lesson,session,history=[],onStart,onResume
  section.append(otherPractice());return section;
 }
 
-export function createGuidedLesson({lesson,session,history=[],courseProgress=[],nextLesson,onSession,onRender,onPause,onRestart,onNext,onSkip,wordBank,now=()=>Date.now()}){
+export function createGuidedLesson({lesson,session,history=[],courseProgress=[],nextLesson,onSession,onRender,onPause,onRestart,onNext,onSkip,wordBank,onComplete,now=()=>Date.now()}){
  const section=el('section','','ps-course ps-lesson');
  const position=courseProgress.findIndex(row=>row.lesson.id===lesson.id);
  const navigation=el('div','','ps-lesson-navigation');navigation.append(link('Course path','#course'));
@@ -344,6 +344,7 @@ export function createGuidedLesson({lesson,session,history=[],courseProgress=[],
  section.append(navigation);
  // A lesson is guided practice. Its answers do not manufacture independent mastery.
  const persist=next=>{session=next;return onSession(next)};
+ const completed=(kind,id,revision=0)=>onComplete?.(JSON.stringify(['chapter',lesson.id,lesson.version,session.startedAt,kind,id,revision]))??now();
  if(session.phase==='complete'){
   const at=now(),summary=lessonSessionSummary(lesson,session),practice=chapterPracticeProgress(lesson,session,at),varied=extendedProgress(lesson,session,at);
   const coreDraft=session.review?.active?.phase==='question'?session.review.active:null;
@@ -354,10 +355,10 @@ export function createGuidedLesson({lesson,session,history=[],courseProgress=[],
    const draft=heldCore?coreDraft:variedDraft;
    const record=heldCore?session.review.results[draft.id]:session.extended.results[draft.id];
    const first=heldCore?session.answers[draft.id]:null;
-   const spacing=record?.spacing||(first?nextReviewSpacing(null,{correct:first.correct,assisted:first.assisted,now:first.at}):null);
+   const spacing=record?.spacing||first?.spacing||(first?nextReviewSpacing(null,{correct:first.correct,assisted:first.assisted,now:first.at}):null);
    const heading=el('h2','Your saved question is waiting');heading.id='lesson-heading';heading.tabIndex=-1;
    section.append(heading,el('p','Your response is kept while this question waits before repetition. Continue another unit, or check again when it is ready.','ps-lesson-note'));
-   if(spacing)section.append(el('p','This question returns '+reviewWaitText(spacing.due,at)+'.','ps-lesson-meta'));
+   if(spacing)section.append(el('p','This question returns '+reviewWaitText(spacing,at)+'.','ps-lesson-meta'));
    const actions=el('div','','ps-lesson-actions');actions.append(button('Check for ready reviews',onRender,true));
    if(nextLesson)actions.append(button('Continue to the next unit',onNext));
    actions.append(button('Save and leave',onPause));section.append(actions);return section;
@@ -383,13 +384,15 @@ export function createGuidedLesson({lesson,session,history=[],courseProgress=[],
   if(practice.remaining.length)section.append(el('p','Keep practising the questions you missed or answered with help. You may move on instead and return later.','ps-lesson-note'));
   const waiting=practice.waiting.length+varied.waiting.length;
   const dates=[practice.nextDue,varied.nextDue].filter(Number.isFinite),nextDue=dates.length?Math.min(...dates):null;
+  const gaps=[practice.nextExercises,varied.nextExercises].filter(Number.isFinite),nextExercises=gaps.length?Math.min(...gaps):null;
   if(waiting)section.append(el('p',waiting+' recent answer'+(waiting===1?' is':'s are')+' waiting before another attempt. Work on other exercises or continue to the next unit.','ps-lesson-note'));
   if(Number.isFinite(nextDue))section.append(el('p','Next scheduled review '+reviewWaitText(nextDue,at)+'.','ps-lesson-meta'));
+  if(Number.isFinite(nextExercises))section.append(el('p','Next review after '+nextExercises+' other completed exercise'+(nextExercises===1?'':'s')+'.','ps-lesson-meta'));
   const actions=el('div','','ps-lesson-actions');
   if(practice.available.length)actions.append(button('Practise the remaining core questions',()=>{persist(nextChapterReview(lesson,session,now()));onRender()},true));
   if(varied.available.length)actions.append(button(session.extended?'Continue varied practice':'Start varied practice',()=>{persist(nextExtended(lesson,session,now()));onRender()},!practice.available.length));
   if(practice.dueReview.length||varied.dueReview.length)actions.append(button('Review ready questions',()=>{persist(openChapterReview(lesson,session,now()));onRender()},!practice.available.length&&!varied.available.length));
-  if(Number.isFinite(nextDue))actions.append(button('Check for ready reviews',onRender));
+  if(Number.isFinite(nextDue)||Number.isFinite(nextExercises))actions.append(button('Check for ready reviews',onRender));
   if(nextLesson){
    section.append(el('p','Next: '+nextLesson.shortTitle+' · '+nextLesson.steps.length+' questions','ps-lesson-meta'));
    actions.append(button(waiting?'Continue to the next unit':practice.remaining.length||varied.remaining.length?'Move on anyway':'Next unit',onNext,!practice.available.length&&!varied.available.length),button('Finish for today',onPause));
@@ -426,12 +429,24 @@ export function createGuidedLesson({lesson,session,history=[],courseProgress=[],
   const feedback=attempt=>{
    const at=now(),ready=chapterPracticeProgress(lesson,session,at),varied=extendedProgress(lesson,session,at);
    const message=attempt.assisted?'This was a study round.':attempt.selected===step.answer?'Correct without help.':'Review the explanation before continuing.';
-   return {message:message+(attempt.spacing?' Next review '+reviewWaitText(attempt.spacing.due,at)+'.':''),nextLabel:ready.available.length||active.spaced&&ready.dueReview.length||varied.available.length?'Continue practice':'See practice results'};
+   return {message:message+(attempt.spacing?' Next review '+reviewWaitText(attempt.spacing,at)+'.':''),nextLabel:ready.available.length||active.spaced&&ready.dueReview.length||varied.available.length?'Continue practice':'See practice results'};
   };
   section.append(createAnswerExercise({choices,answer:step.answer,explanation,initialChoice:active.selection,initialAssisted:active.assisted,initialAttempt:attempt,initialFeedback:attempt?feedback(attempt):undefined,
    onSelect:choice=>persist(selectChapterReview(lesson,session,choice)),
    onStudy:()=>persist(assistChapterReview(lesson,session)),
-   onSubmit:({assisted})=>{persist(submitChapterReview(lesson,session,assisted,now()));const result=session.review.results[step.id];bar.value=chapterPracticeProgress(lesson,session,now()).passed;bar.setAttribute('aria-label',bar.value+' of '+p.total+' questions answered without help');return feedback(result)},
+   onSubmit:({assisted})=>{
+    const current=session.review?.active,eligible=chapterPracticeProgress(lesson,session,now());
+    if(current?.phase==='question'&&current.id===step.id&&!eligible.available.includes(step.id)&&!eligible.dueReview.includes(step.id)){
+     onRender();return {message:'This question is waiting for its next review.',nextLabel:'Check for ready reviews'};
+    }
+    if(current?.phase==='question'&&current.id===step.id&&step.choices.includes(current.selection)&&(eligible.available.includes(step.id)||eligible.dueReview.includes(step.id))){
+     const at=completed('review',step.id,(session.review.results[step.id]?.attempts||0)+1);
+     persist(submitChapterReview(lesson,session,assisted,at));
+    }
+    const result=session.review?.results[step.id];
+    if(!result){onRender();return {message:'This question is waiting for its next review.',nextLabel:'Check for ready reviews'}}
+    bar.value=chapterPracticeProgress(lesson,session,now()).passed;bar.setAttribute('aria-label',bar.value+' of '+p.total+' questions answered without help');return feedback(result);
+   },
    onContinue:()=>{const at=now();persist(afterCore(lesson,nextChapterReview(lesson,session,at),at));onRender()}
   }));
   section.append(source(lesson,false,step),studyReference(lesson,()=>persist(assistChapterReview(lesson,session))));
@@ -448,8 +463,19 @@ export function createGuidedLesson({lesson,session,history=[],courseProgress=[],
   section.append(createExtendedExercise({exercise,active,record,progress:p,now,seed:(record?.attempts||0)-(active.phase==='feedback'?1:0)+exercisesFor(lesson).indexOf(exercise),
    onChange:value=>persist(selectExtended(lesson,session,value)),
    onAssist:()=>persist(assistExtended(lesson,session)),
-   onSubmit:()=>{persist(submitExtended(lesson,session,now()));onRender()},
-   onContinue:()=>{const at=now();let next=advanceExtended(lesson,session,at);if(chapterPracticeProgress(lesson,next,at).available.length)next=nextChapterReview(lesson,pauseExtended(next),at);persist(afterCore(lesson,next,at));onRender()},
+   onSubmit:()=>{
+    const current=session.extended?.active,eligible=extendedProgress(lesson,session,now());
+    if(current?.phase==='question'&&current.id===exercise.id&&readyToSubmit(exercise,current.response)&&(eligible.available.includes(exercise.id)||eligible.dueReview.includes(exercise.id))){
+     const at=selfReviewedExercise(exercise)?now():completed('extended',exercise.id,(session.extended.results[exercise.id]?.attempts||0)+1);
+     persist(submitExtended(lesson,session,at));
+    }
+    onRender();
+   },
+   onContinue:()=>{
+    let at=now();const current=session.extended?.active,result=session.extended?.results[exercise.id];
+    if(current?.id===exercise.id&&current.phase==='feedback'&&selfReviewedExercise(exercise)&&result&&!result.reviewed)at=completed('self-review',exercise.id,result.attempts);
+    let next=advanceExtended(lesson,session,at);if(chapterPracticeProgress(lesson,next,at).available.length)next=nextChapterReview(lesson,pauseExtended(next),at);persist(afterCore(lesson,next,at));onRender();
+   },
    onRevise:()=>{persist(reviseExtended(lesson,session));onRender()}
   }));
   section.append(studyReference(lesson,()=>persist(assistExtended(lesson,session))));
@@ -488,8 +514,10 @@ export function createGuidedLesson({lesson,session,history=[],courseProgress=[],
    onSelect:choice=>persist(selectLessonAnswer(lesson,session,choice)),
    onStudy:()=>persist(revealLessonHelp(session)),
    onSubmit:({assisted})=>{
-    if(assisted)session=revealLessonHelp(session);
-    persist(submitLessonAnswer(lesson,session,session.selection,now()));
+    if(session.phase==='question'&&step.choices.includes(session.selection)){
+     if(assisted)session=revealLessonHelp(session);
+     persist(submitLessonAnswer(lesson,session,session.selection,completed('core',step.id)));
+    }
     bar.value=Object.keys(session.answers).length;bar.setAttribute('aria-label',bar.value+' of '+lesson.steps.length+' questions completed');
     return feedback(session.answers[step.id]);
    },

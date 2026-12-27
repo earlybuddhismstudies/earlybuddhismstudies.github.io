@@ -1,4 +1,4 @@
-import {normalizeLessonSession} from './lesson-session.js?v=course-reviews-3';
+import {normalizeLessonSession} from './lesson-session.js?v=course-activity-1';
 
 const object=value=>value!==null&&typeof value==='object'&&!Array.isArray(value);
 const entry=(map,id)=>object(map)&&Object.hasOwn(map,id)?map[id]:undefined;

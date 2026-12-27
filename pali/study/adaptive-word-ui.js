@@ -1,7 +1,8 @@
-import {adaptiveWordSummary,nextAdaptiveWord,chooseWordContext,wordTaskOptions,maskWordContext} from './adaptive-word-practice.js?v=course-reviews-3';
-import {acceptsInflection} from './lesson-skill-map.js?v=course-reviews-3';
-import {label as grammarLabel} from './curriculum.js?v=course-reviews-3';
-import {isWaitingForReview} from '../../assets/pali-learning.js?v=course-foundations-2';
+import {adaptiveWordSummary,nextAdaptiveWord,chooseWordContext,wordTaskOptions,maskWordContext} from './adaptive-word-practice.js?v=course-activity-1';
+import {acceptsInflection} from './lesson-skill-map.js?v=course-activity-1';
+import {label as grammarLabel} from './curriculum.js?v=course-activity-1';
+import {isWaitingForReview} from '../../assets/pali-learning.js?v=course-activity-1';
+import {reviewClock,normalizeReviewSpacing,reviewWaitText} from '../../assets/pali-review-schedule.js?v=course-activity-1';
 
 const el=(tag,text='',cls='')=>{const n=document.createElement(tag);n.textContent=text;n.className=cls;return n};
 const button=(text,action,cls='')=>{const b=el('button',text,cls);b.type='button';b.onclick=action;return b};
@@ -10,6 +11,8 @@ const modes=new Set(['mixed','words','forms']);
 const sourceLabel=ref=>ref.replace(/^snp/,'Snp ').replace(/^mn/,'MN ').replace(/^an/,'AN ').replace(/^sn/,'SN ').replace(':',' · ');
 const sourceLink=context=>Object.assign(el('a',sourceLabel(context.ref)),{href:'https://suttacentral.net/'+context.ref.replace(':','/pli/ms#')});
 const isForm=item=>item.kind==='form';
+const completionToken=()=>globalThis.crypto?.randomUUID?.()||'word-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2);
+const validToken=value=>typeof value==='string'&&value.length>0&&value.length<=160;
 const contextOf=(item,key)=>item.contexts.find(c=>c.key===key)||null;
 const answerFor=(item,context)=>isForm(item)?item.variants.join(' / '):item.kind==='word'?item.text+' — '+item.answer:(context?.lemma||item.t?.context?.[0]?.lemma||item.text)+' — '+item.answer;
 const waitText=(due,now)=>{
@@ -39,7 +42,7 @@ export function normalizeWordPractice(raw,pool){
   options=a.options.slice();if(response&&!options.includes(response))return state;
  }
  const assisted=a.assisted===true||(!isForm(item)&&options.length<2);
- const active={id:item.id,contextKey:context?.key||null,phase:a.phase,response,assisted,options};
+ const active={id:item.id,contextKey:context?.key||null,phase:a.phase,response,assisted,options,...(validToken(a.completionToken)?{completionToken:a.completionToken}:{})};
  if(a.phase==='feedback'){
   if(!response.trim())return state;
   active.correct=isForm(item)?acceptsInflection(item,response):response===item.id;
@@ -56,7 +59,7 @@ export function beginWordPractice(raw,pool,selection){
  const offset=choices.length&&Number.isSafeInteger(history?.attempts)?history.attempts%choices.length:0;
  const options=choices.slice(offset).concat(choices.slice(0,offset));
  if(!isForm(item)&&!options.includes(item.id))return state;
- return {...state,contexts:{...state.contexts,...(context?{[item.id]:context.key}:{})},active:{id:item.id,contextKey:context?.key||null,phase:'question',response:'',assisted:!isForm(item)&&options.length<2,options}};
+ return {...state,contexts:{...state.contexts,...(context?{[item.id]:context.key}:{})},active:{id:item.id,contextKey:context?.key||null,phase:'question',response:'',assisted:!isForm(item)&&options.length<2,options,completionToken:completionToken()}};
 }
 function sourcePassage(context,masked=false){
  const p=el('p','','pi ps-word-practice-passage');p.lang='pi';
@@ -87,20 +90,21 @@ export function createAdaptiveWordPanel({pool,status,ledger,deferred={},raw,onCh
  const update=next=>{state=next;return onChange(state)!==false};
  const selection=()=>({status,ledger,deferred,now:now()});
  const clear=()=>update({...state,lastId:state.active?.id||state.lastId,active:null});
+ const blocked=(item,clock)=>status(item)==='Mastered'||isWaitingForReview(status(item))||Number.isFinite(own(deferred,item.id))&&deferred[item.id]>reviewClock(clock).now;
  const refresh=(focus=false)=>{
-  const at=now();
+  const clock=now(),at=reviewClock(clock).now;
   const pending=pool.find(item=>item.id===state.active?.id);
-  const until=pending&&own(deferred,pending.id);
-  if(state.active?.phase==='question'&&pending&&(status(pending)==='Mastered'||isWaitingForReview(status(pending))||Number.isFinite(until)&&until>at)){
-   update({...state,lastId:pending.id,active:null});working=false;
-  }
+  if(state.active?.phase==='question'&&!validToken(state.active.completionToken))update({...state,active:{...state.active,completionToken:completionToken()}});
+  const held=state.active?.phase==='question'&&pending&&blocked(pending,clock);
+  if(held)working=false;
   panel.replaceChildren(el('h3','Vocabulary and forms review'));
-  const s=adaptiveWordSummary(pool,status,ledger,deferred,state.mode,at);
+  const s=adaptiveWordSummary(pool,status,ledger,deferred,state.mode,clock);
   if(!pool.length){panel.append(el('p','Start a chapter to add its reviewed words and forms to adaptive practice.','ps-lesson-meta'));return}
   const active=state.active,item=pool.find(x=>x.id===active?.id);
   if(!working||!active||!item){
    working=false;
    panel.append(el('p','Practise the words and forms from your started chapters. Earlier misses and due reviews come first.'));
+   if(held)panel.append(el('p','Your saved answer is kept while this exercise waits. Practise other material, or check again when it is ready.','ps-lesson-meta'));
    const filters=el('div','','ps-lesson-actions ps-word-practice-modes');filters.setAttribute('role','group');filters.setAttribute('aria-label','Choose vocabulary practice');
    for(const [id,title] of [['mixed','Words and forms'],['words','Words'],['forms','Written forms']]){
     const b=button(title,()=>{update({...state,mode:id});refresh()},id===state.mode?'primary':'');b.setAttribute('aria-pressed',String(id===state.mode));filters.append(b);
@@ -109,13 +113,14 @@ export function createAdaptiveWordPanel({pool,status,ledger,deferred={},raw,onCh
    if(s.available.length){
     panel.append(el('p',s.weaknesses.length+' to revisit after a miss · '+s.due.length+' due for review · '+(s.available.length-s.review.length)+' new or studied','ps-lesson-meta'));
    }else panel.append(el('p',!s.total?'No introduced items in this selection yet.':s.waiting?'Your recent answers are resting before the next review. Continue with another course unit in the meantime.':s.paused?'All remaining items in this selection are paused.':'No practice is due in this selection.','ps-lesson-meta'));
-   if(Number.isFinite(s.nextDue))panel.append(el('p','Next available review '+waitText(s.nextDue,at)+'. Check again when you are ready.','ps-lesson-meta'));
+   if(Number.isSafeInteger(s.nextExercises))panel.append(el('p','Next review after '+s.nextExercises+' other exercise'+(s.nextExercises===1?'':'s')+'. A pause does not count as practice.','ps-lesson-meta'));
+   if(Number.isFinite(s.nextDue))panel.append(el('p',(typeof clock==='object'?'Next scheduled date '+reviewWaitText(s.nextDue,clock):'Next available review '+waitText(s.nextDue,at))+'. Check again when you are ready.','ps-lesson-meta'));
    const actions=el('div','','ps-lesson-actions');
    if(active){
-    actions.append(button(active.phase==='feedback'?'Review last answer':'Continue saved exercise',()=>{working=true;refresh(true)},'primary'));
-    actions.append(button('Start a different exercise',()=>{clear();update(beginWordPractice(state,pool,selection()));working=!!state.active;refresh(true)}));
+    if(!held)actions.append(button(active.phase==='feedback'?'Review last answer':'Continue saved exercise',()=>{working=true;refresh(true)},'primary'));
+    if(s.available.length)actions.append(button('Start a different exercise',()=>{clear();update(beginWordPractice(state,pool,selection()));working=!!state.active;refresh(true)}));
    }else if(s.available.length)actions.append(button('Start adaptive practice',()=>{update(beginWordPractice(state,pool,selection()));working=!!state.active;refresh(true)},'primary'));
-   if(s.waiting||Number.isFinite(s.nextDue))actions.append(button('Check for ready reviews',()=>refresh()));
+   if(held||s.waiting||Number.isFinite(s.nextDue)||Number.isSafeInteger(s.nextExercises))actions.append(button('Check for ready reviews',()=>{if(state.active?.phase==='question')working=true;refresh(true)}));
    panel.append(actions,el('p','Practice uses your existing vocabulary and inflection record. Contexts change when another reviewed occurrence is available. You can pause any item and return later.','ps-lesson-meta'));
    return;
   }
@@ -129,7 +134,10 @@ export function createAdaptiveWordPanel({pool,status,ledger,deferred={},raw,onCh
    panel.append(message,el('p','Your answer: '+response));
    const actions=el('div','','ps-lesson-actions');
    actions.append(button('Next exercise',()=>{clear();update(beginWordPractice(state,pool,selection()));working=!!state.active;refresh(true)},'primary'),button('Back to course overview',()=>{clear();working=false;refresh();onOverview?.()}));
-   panel.append(actions,explanation(item,context));
+   panel.append(actions);
+   const entry=ledger instanceof Map?ledger.get(item.id):own(ledger,item.id),spacing=normalizeReviewSpacing(entry?.reviewSpacing);
+   if(active.recorded&&spacing)panel.append(el('p','Next review '+reviewWaitText(spacing,clock)+'.','ps-lesson-meta'));
+   panel.append(explanation(item,context));
   }else{
    if(context){
     const source=sourceLink(context);
@@ -163,11 +171,12 @@ export function createAdaptiveWordPanel({pool,status,ledger,deferred={},raw,onCh
    }
    form.onsubmit=event=>{
     event.preventDefault();const a=state.active;if(a?.phase!=='question'||!a.response.trim())return;
+    const clock=now();if(blocked(item,clock)){refresh(true);return;}
     const correct=isForm(item)?acceptsInflection(item,a.response):a.response===item.id;
     // Lock this attempt before invoking the ledger callback. Restoring feedback
     // is read-only and never replays an assessment.
     state={...state,active:{...a,phase:'feedback',correct,recorded:false}};
-    const recorded=onAssess(item,{correct,assisted:a.assisted},now())!==false;
+    const recorded=onAssess(item,{correct,assisted:a.assisted},clock,a.completionToken)!==false;
     update({...state,active:{...state.active,recorded}});refresh(true);
    };
    form.append(controls,submit);panel.append(form);
@@ -175,7 +184,7 @@ export function createAdaptiveWordPanel({pool,status,ledger,deferred={},raw,onCh
    else panel.append(button('Show answer and explanation',()=>{update({...state,active:{...state.active,assisted:true}});onStudy?.(item,now());refresh(true)}));
    const actions=el('div','','ps-lesson-actions');
    actions.append(button('Save and return later',()=>{if(update(state)){working=false;refresh();onOverview?.()}}));
-   if(onPostpone)actions.append(button('Pause this item for 24 hours',()=>{onPostpone(item,now());clear();update(beginWordPractice(state,pool,selection()));working=!!state.active;refresh(true)}));
+   if(onPostpone)actions.append(button('Pause this item for 24 hours',()=>{onPostpone(item,reviewClock(now()).now);clear();update(beginWordPractice(state,pool,selection()));working=!!state.active;refresh(true)}));
    panel.append(actions);
   }
   if(focus)title.focus({preventScroll:true});
