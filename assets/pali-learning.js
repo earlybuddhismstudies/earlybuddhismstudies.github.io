@@ -28,7 +28,7 @@ export function record(uid,id,event,source,now=Date.now()){
    delete x.manualMastery;
    x.attempts=(x.attempts||0)+1;
    x.streak=event==='pass'?(x.streak||0)+1:0;
-   x.due=now+[0,0,3,7,14,30,60,120][Math.min(7,x.streak)]*86400000;
+   x.due=now+[0,1,3,7,14,30,60,120][Math.min(7,x.streak)]*86400000;
   }
   if(event==='study')x.studied=true;
   localStorage.setItem(k,JSON.stringify(x));return x;
@@ -41,13 +41,16 @@ export function historyFor(uid){
 }
 export function stage(x,prior=false,now=Date.now()){
  if(isManuallyMastered(x))return 'Mastered';
- if(x?.streak>=2)return x.due<=now?'Review due':'Mastered';
- if(x?.attempts)return x.streak?'Recognised':'Practising';
+ if(x?.streak>=1){
+  if(x.due<=now)return 'Review due';
+  return x.streak>=2?'Mastered':'Recognised';
+ }
+ if(x?.attempts)return 'Practising';
  return prior?'Mastered':x?.studied?'Studied':x?.seen?'Encountered':'Unseen';
 }
 export function nextGap(items,status,skip){
  const gaps=items.filter(x=>status(x)!=='Mastered');
- return gaps.find(x=>x.id!==skip&&status(x)==='Review due')||
- gaps.find(x=>x.id!==skip&&status(x)==='Recognised')||
- gaps.find(x=>x.id!==skip)||gaps[0];
+ const eligible=gaps.filter(x=>status(x)!=='Recognised');
+ return eligible.find(x=>x.id!==skip&&status(x)==='Review due')||
+ eligible.find(x=>x.id!==skip)||eligible[0];
 }
