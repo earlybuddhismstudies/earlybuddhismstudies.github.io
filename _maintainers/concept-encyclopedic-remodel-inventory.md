@@ -5,7 +5,7 @@ Index snapshot: 70 distinct study slugs on 2026-12-27; inspected at `710c103710b
 - **Remodeled in this pass**: nine pages, reviewed source-preserving reader composition and local checks; final responsive verification outstanding. Cittekaggatā and Vicāra inspected live at desktop; the first two deployment runs passed; follow-up grouping and latest changes awaiting final deployment verification at time of record.
 - **Prior checkpoint**: Samādhi and Sammāsamādhi, documented in the checkpoint; verification remains separate.
 - **Review existing**: current reader/profile indicators are not a certification; assess prior approved changes and avoid needless rewrites.
-- **Needs definition profile and editorial review**: existing evidence must be synthesized; do not generate unsupported definitions. 1 slugs are in the legacy migration list.
+- **Needs definition profile and editorial review**: existing evidence must be synthesized; do not generate unsupported definitions. 0 slugs are in the legacy migration list.
 
 | Concept | Slug | Definition profile | Reader status |
 |---|---|---|---|
@@ -35,7 +35,7 @@ Index snapshot: 70 distinct study slugs on 2026-12-27; inspected at `710c103710b
 | Dhātu | `dhatu` | Present | Remodeled; 2 definition/usage families from existing evidence |
 | Dukkha | `dukkha` | Present | Remodeled; 9 definition/usage families from existing evidence |
 | Indriya | `indriya` | Present | Remodeled; 11 definition/usage families from existing evidence |
-| jhana | `jhana` | Missing | Needs profile and editorial review |
+| jhana | `jhana` | Present | Existing encyclopedic reader retained; 10 definition/usage families added |
 | Kammapatha | `kammapatha` | Present | Remodeled; 6 definition/usage families from existing evidence |
 | Kāya | `kaya` | Present | Remodeled; 11 definition/usage families, prebuilt archive retained |
 | Kusala | `kusala` | Present | Remodeled; 7 definition/usage families from existing evidence |
@@ -80,4 +80,4 @@ Index snapshot: 70 distinct study slugs on 2026-12-27; inspected at `710c103710b
 | Viveka | `viveka` | Present | Review existing reader |
 | Vossagga | `vossagga` | Present | Remodeled; 6 definition/usage families from existing evidence |
 
-Next: assess Jhāna (existing encyclopedic article and ongoing research), then remaining indexed pages; coordinate concurrent research work before editorial edits. Treat this checklist as live editorial work, not a substitute for source review.
+Next: verify all indexed readers, template propagation and deployment; no legacy profile backlog remains. Treat this checklist as live editorial work, not a substitute for source review.

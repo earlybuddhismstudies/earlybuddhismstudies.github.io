@@ -1,0 +1,269 @@
+{
+  "concept": "jhana",
+  "status": "partial",
+  "reviewed": "2026-12-27",
+  "scope": "Editorial catalogue of existing definition families and usage distinctions. Existing ongoing research is retained; no new source collation or hypothesis-status change.",
+  "coverage": [
+    {
+      "tradition": "Pāli Nikāyas and early Khuddaka",
+      "status": "partial",
+      "edition": "Existing Pāli research and selective full-discourse checks",
+      "gaps": "Full lexical and formulation census remains open.",
+      "evidence": "#jhana-cov-0"
+    },
+    {
+      "tradition": "Chinese Āgamas",
+      "status": "partial",
+      "edition": "Existing selected Chinese comparative records",
+      "gaps": "Further independent parallel coverage remains open.",
+      "evidence": "#jhana-cov-1"
+    },
+    {
+      "tradition": "Sanskrit",
+      "status": "partial",
+      "edition": "Selected Govindīya-sūtra comparison",
+      "gaps": "Further Sanskrit witnesses and editions remain open.",
+      "evidence": "#jhana-cov-2"
+    },
+    {
+      "tradition": "Tibetan",
+      "status": "partial",
+      "edition": "Selected discourse quotations in D 4094",
+      "gaps": "Further Tibetan witnesses and editions remain open.",
+      "evidence": "#jhana-cov-3"
+    },
+    {
+      "tradition": "Other early witnesses",
+      "status": "not-surveyed",
+      "edition": "No independent collation recorded",
+      "gaps": "Further witness assessment remains open.",
+      "evidence": "#jhana-cov-4"
+    }
+  ],
+  "families": [
+    {
+      "id": "def-fourfold",
+      "kind": "explicit",
+      "title": "Fourfold right collectedness",
+      "summary": "SN 45.8 defines right collectedness by the four jhānas with progressive changes in thought, joy, pleasure and mindfulness.",
+      "limits": "A path definition; individual parallel wording differs.",
+      "records": [
+        "unique-formulations"
+      ],
+      "sources": [
+        {
+          "label": "SN 45.8",
+          "url": "https://suttacentral.net/sn45.8"
+        },
+        {
+          "label": "SĀ 784",
+          "url": "https://suttacentral.net/sa784"
+        },
+        {
+          "label": "MĀ 189",
+          "url": "https://suttacentral.net/ma189"
+        }
+      ]
+    },
+    {
+      "id": "def-factors",
+      "kind": "classification",
+      "title": "Factors and abandoned hindrances",
+      "summary": "MN 43 analyzes first jhāna through absent hindrances and present qualities.",
+      "limits": "Do not generalize one factor list to every witness.",
+      "records": [
+        "comparative-studies"
+      ],
+      "sources": [
+        {
+          "label": "MN 43",
+          "url": "https://suttacentral.net/mn43"
+        },
+        {
+          "label": "MĀ 211",
+          "url": "https://suttacentral.net/ma211"
+        }
+      ]
+    },
+    {
+      "id": "def-training",
+      "kind": "context",
+      "title": "Jhāna in gradual training",
+      "summary": "MN 39 and DN 2 place the attainments after the preparatory training and abandonment of hindrances.",
+      "limits": "Path context, not a standalone lexical definition.",
+      "records": [
+        "purification"
+      ],
+      "sources": [
+        {
+          "label": "MN 39",
+          "url": "https://suttacentral.net/mn39"
+        },
+        {
+          "label": "DN 2",
+          "url": "https://suttacentral.net/dn2"
+        }
+      ]
+    },
+    {
+      "id": "def-liberation",
+      "kind": "context",
+      "title": "Attainment distinct from liberation",
+      "summary": "AN 4.123 distinguishes attainment from the final destruction of taints.",
+      "limits": "Attainment alone does not establish arahantship.",
+      "records": [
+        "liberation"
+      ],
+      "sources": [
+        {
+          "label": "AN 4.123",
+          "url": "https://suttacentral.net/an4.123"
+        }
+      ]
+    },
+    {
+      "id": "def-praised",
+      "kind": "classification",
+      "title": "Meditation praised and not praised",
+      "summary": "MN 108 and its Chinese and Tibetan witnesses distinguish meditation occupied by hindrances from the praised fourfold sequence.",
+      "limits": "This is not evidence that hindrances occur within numbered jhānas.",
+      "records": [
+        "jh-mn108-ma145"
+      ],
+      "sources": [
+        {
+          "label": "MN 108",
+          "url": "https://suttacentral.net/mn108"
+        },
+        {
+          "label": "MĀ 145",
+          "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0026.xml#L22238-L22448"
+        },
+        {
+          "label": "D 4094, nyu 67b.3–68a.6",
+          "url": "https://github.com/Esukhia/derge-tengyur/blob/174653137d62af481f53c6ae3dc842bf8629323e/text/147_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BD%8D_%E0%BD%89%E0%BD%B4.txt#L1057-L1068"
+        }
+      ]
+    },
+    {
+      "id": "def-cultivation",
+      "kind": "context",
+      "title": "Non-neglect of jhāna",
+      "summary": "AN 1 commends many instances of cultivation as not neglecting jhāna.",
+      "limits": "Does not identify each practice with the first numbered attainment.",
+      "records": [
+        "definitions"
+      ],
+      "sources": [
+        {
+          "label": "AN 1.53–55",
+          "url": "https://suttacentral.net/an1.53"
+        },
+        {
+          "label": "AN 1.394–574",
+          "url": "https://suttacentral.net/an1.394"
+        }
+      ]
+    },
+    {
+      "id": "def-skills",
+      "kind": "classification",
+      "title": "Meditators classified according to skills",
+      "summary": "SN 34 pairs eleven skills, distinguishing four types of meditator for each pairing.",
+      "limits": "Not the four numbered attainments; direct parallel coverage open.",
+      "records": [
+        "jh-sn34-skills"
+      ],
+      "sources": [
+        {
+          "label": "SN 34.1–55",
+          "url": "https://suttacentral.net/sn34"
+        }
+      ]
+    },
+    {
+      "id": "def-scrutiny",
+      "kind": "context",
+      "title": "Scrutiny of the aggregates",
+      "summary": "SN 22.95 uses scrutiny and appropriate examination in relation to aggregates, with multiple further witnesses.",
+      "limits": "A related lexical use, not the numbered attainment formula.",
+      "records": [
+        "jh-foam-investigation"
+      ],
+      "sources": [
+        {
+          "label": "SN 22.95",
+          "url": "https://suttacentral.net/sn22.95"
+        },
+        {
+          "label": "SĀ 265",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/lzh/sa265.html"
+        },
+        {
+          "label": "T 105",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/lzh/t105.html"
+        },
+        {
+          "label": "T 106",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/lzh/t106.html"
+        },
+        {
+          "label": "Up 4.084",
+          "url": "https://github.com/Esukhia/derge-tengyur/blob/174653137d62af481f53c6ae3dc842bf8629323e/text/146_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BD%8D_%E0%BD%87%E0%BD%B4.txt#L3800-L3828"
+        }
+      ]
+    },
+    {
+      "id": "def-thought-free",
+      "kind": "context",
+      "title": "Meditating without thought",
+      "summary": "SN 4.25 and related Chinese witnesses provide descriptions of meditative peace and freedom from thought.",
+      "limits": "No numbered jhāna specified.",
+      "records": [
+        "jh-mara-thought-free"
+      ],
+      "sources": [
+        {
+          "label": "SN 4.25",
+          "url": "https://suttacentral.net/sn4.25"
+        },
+        {
+          "label": "SĀ 1092",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/lzh/sa1092.html"
+        },
+        {
+          "label": "SĀ-2 31",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/lzh/sa-2.31.html"
+        }
+      ]
+    },
+    {
+      "id": "def-compassion",
+      "kind": "context",
+      "title": "Compassion meditation",
+      "summary": "DN 19 and comparative witnesses describe compassion and meditation in a former-life narrative; the Sanskrit and Chinese versions differ in wording.",
+      "limits": "The interpretation of unity and the numbering must remain witness-specific.",
+      "records": [
+        "jh-mahagovinda-sanskrit"
+      ],
+      "sources": [
+        {
+          "label": "DN 19",
+          "url": "https://suttacentral.net/dn19"
+        },
+        {
+          "label": "DĀ 3",
+          "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0001.xml#L3488-L3845"
+        },
+        {
+          "label": "T 8",
+          "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0008.xml"
+        },
+        {
+          "label": "Govindīya-sūtra",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/skt/skt-lo-mvu85.html"
+        }
+      ]
+    }
+  ]
+}
