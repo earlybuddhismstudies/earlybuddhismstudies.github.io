@@ -742,3 +742,29 @@ body[data-view=course] #workspace .ps-full-reading-tasks button{text-align:left}
 .ps-word-practice-modes button{min-height:44px}
 .ps-adaptive-word-review .ps-adaptive-choice span{min-width:0;overflow-wrap:anywhere}
 #workspace .ps-adaptive-word-review .ps-adaptive-choice input[type=radio]{flex:0 0 auto}
+
+/* Keep supplementary adaptive practice clearly separate from the main course path. */
+body[data-view=course] #workspace .ps-course-extras{
+ margin:2rem 0 0;
+ padding-top:.35rem;
+ border-top:1px solid var(--ps-rule);
+}
+body[data-view=course] #workspace .ps-course-extras>summary{
+ min-height:3rem;
+ padding:.8rem .15rem;
+ color:var(--ps-fg);
+ font:600 1.05rem/1.5 var(--ps-sans);
+ cursor:pointer;
+}
+body[data-view=course] #workspace .ps-course-extras>p{
+ max-width:42rem;
+ margin:.25rem 0 1rem;
+}
+body[data-view=course] #workspace .ps-course-extras>.ps-adaptive-grammar{
+ margin:.6rem 0 1.2rem;
+}
+body[data-view=course] #workspace .ps-course-extras>.ps-adaptive-word-review{
+ margin:1.2rem 0 0;
+ padding-top:.8rem;
+ border-top:1px solid var(--ps-rule);
+}
