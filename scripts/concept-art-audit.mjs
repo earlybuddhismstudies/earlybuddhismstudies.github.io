@@ -55,7 +55,16 @@ export async function auditConceptArtwork(options = {}) {
     const groupRect = group.getBoundingClientRect();
     const expectedFloat = group.clientWidth >= 560 && !group.classList.contains('ebs-prose-flow--stacked');
     const paragraphs = [...group.querySelectorAll(':scope > p')];
-    result.opening.flow = { readingWidth: Math.round(groupRect.width), floated, expectedFloat };
+    const large = group.classList.contains('ebs-prose-flow--opening');
+    result.opening.flow = { readingWidth: Math.round(groupRect.width), floated, expectedFloat, large };
+    if (large && group.clientWidth >= 640) {
+      const expectedWidth = Math.min(group.clientWidth * .46, 29 * parseFloat(getComputedStyle(document.documentElement).fontSize));
+      if (Math.abs(rect.width - expectedWidth) > 3) result.errors.push('Substantial opening art must use the larger responsive illustration measure');
+      if (paragraphs[0] && Math.abs(figure.getBoundingClientRect().top - paragraphs[0].getBoundingClientRect().top) > 12)
+        result.errors.push('Opening image and first paragraph must start at the same reading edge');
+      if (paragraphs.length > 1 && paragraphs[1].getBoundingClientRect().top - paragraphs[0].getBoundingClientRect().bottom > 30)
+        result.errors.push('Second paragraph must continue without an image-height blank row');
+    }
     if (floated !== expectedFloat) result.errors.push('Opening illustration must float only at a suitable reading width');
     if (!paragraphs.length || groupRect.bottom < figure.getBoundingClientRect().bottom - 2)
       result.errors.push('Opening figure must be contained with its prose');

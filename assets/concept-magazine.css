@@ -98,7 +98,8 @@ body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .conce
   display: inline;
   margin: 0 .75rem 0 0;
 }
-body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-chapter > p:not([class], [lang]) {
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-chapter > p:not([class], [lang]),
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-chapter > .ebs-prose-flow > p:not([class], [lang]) {
   font: 18px/1.75 Georgia, serif;
   max-width: 70ch;
 }
@@ -388,4 +389,13 @@ body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .conce
   body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-masthead .crumb {
     margin-bottom: 1.2rem;
   }
+}
+
+/* Keep successive opening paragraphs in one continuous reading flow, not
+   separated by a grid row's height or an illustration's caption. */
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-overview > .ebs-prose-flow > p {
+  margin-block: 0 1rem !important;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-overview > .ebs-prose-flow > p:last-child {
+  margin-bottom: 0 !important;
 }

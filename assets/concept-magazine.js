@@ -93,9 +93,18 @@ function stylesheet() {
 // Reuse plain editorial paragraphs; never move source passages, diagrams,
 // custom compositions or a heading into the float group.
 const openingProse = node => node?.matches('p:not([lang], .reader-scope, .scope-note, .meta, .kicker)') && words(node) > 0;
+function sizeOpeningFlow(group) {
+  const count = [...group.children].filter(openingProse).reduce((total, p) => total + words(p), 0);
+  group.classList.toggle('ebs-prose-flow--opening', count >= 85 && !group.classList.contains('ebs-prose-flow--stacked'));
+}
 function integrateOpeningArtwork(overview, figure) {
-  if (!figure || figure.closest('.ebs-prose-illustrated, .ebs-illustrated-passage, .ana-prose-illustrated') ||
-      document.body.classList.contains('ana-editorial-pilot')) return;
+  if (!figure || document.body.classList.contains('ana-editorial-pilot')) return;
+  const existingFlow = figure.closest('.ebs-prose-flow');
+  if (existingFlow?.parentElement === overview) {
+    sizeOpeningFlow(existingFlow);
+    return;
+  }
+  if (figure.closest('.ebs-prose-illustrated, .ebs-illustrated-passage, .ana-prose-illustrated')) return;
   if (figure.querySelector('figcaption') && words(figure.querySelector('figcaption')) > 20) return;
   // A cached magazine module may have created the former two-column grid.
   const legacy = figure.parentElement;
@@ -119,6 +128,7 @@ function integrateOpeningArtwork(overview, figure) {
     group.append(node);
     node = next;
   }
+  sizeOpeningFlow(group);
 }
 function paragraphsBesideArtwork(article, overview) {
   if (!overview) return;

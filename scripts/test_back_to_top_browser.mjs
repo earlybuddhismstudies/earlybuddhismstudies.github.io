@@ -461,6 +461,7 @@ try{
             'Dhammavicaya paragraphs share the reading-column width');
         }
         const report = await evaluate(conceptArtAuditExpression({ expectedSource }));
+        if (path === '/study/dhammavicaya/index.html') assert.ok(report.opening?.flow?.large, 'Dhammavicaya uses the larger opening art');
         rows.push(report);
         conceptReports.push({ path, visit: rows.length, ...report });
         assert.deepEqual(report.errors, [], path + ' ' + width + 'px concept artwork: ' + JSON.stringify(report));
@@ -620,6 +621,10 @@ try{
         await call('Page.navigate',{url:base+'/study/uposatha/index.html'});
         await waitFor(()=>evaluate('location.pathname==="/study/uposatha/article.html" && document.documentElement.dataset.ebsLayoutReady==="1" && getComputedStyle(document.body).visibility==="visible"'),'Uposatha reference entry');
         await checkDefinitionGroups('/study/uposatha/article.html');
+        const opening=await evaluate(conceptArtAuditExpression({expectedSource:'/assets/lotus/concepts/uposatha.webp'}));
+        assert.deepEqual(opening.errors,[], 'Uposatha responsive opening artwork');
+        assert.ok(opening.opening?.flow?.large, 'Uposatha uses the larger continuous opening flow');
+        console.log('Uposatha ' + width + 'px PASS: larger opening artwork and continuous paragraphs');
         const quote=await evaluate(`(() => {
           const f=document.querySelector('.ebs-source-passage:has(>blockquote[lang="pi"]):has(>blockquote[lang="en"])');
           if(!f)return null;

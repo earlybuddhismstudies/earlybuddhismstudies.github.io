@@ -86,6 +86,11 @@ body figure.ebs-illustrated-passage > figcaption a {
     width: min(38%, 18rem);
     margin: .15rem 0 .5rem 1.25rem;
   }
+  /* For a single brief explanation, keep the drawing compact even when
+     the surrounding reading column is very wide. */
+  body figure.ebs-illustrated-passage.ebs-illustrated-passage--compact:not(.ebs-illustrated-passage--stacked) > .ebs-illustrated-passage__body > .ebs-illustrated-passage__image {
+    width: min(38%, 15rem);
+  }
   body figure.ebs-illustrated-passage:not(.ebs-illustrated-passage--stacked) > .ebs-illustrated-passage__body > p {
     margin: 0 0 1rem;
   }
@@ -141,5 +146,19 @@ body .ebs-prose-flow > figure > img {
   body .ebs-prose-flow.ebs-prose-flow--left:not(.ebs-prose-flow--stacked) > figure {
     float: left;
     margin: .15rem 1.25rem .65rem 0 !important;
+  }
+}
+
+/* Substantial article openings use the approved larger illustration rather
+   than the compact 18rem cap for short in-text vignettes. */
+@container ebs-prose-flow (max-width: 559px) {
+  body .ebs-prose-flow.ebs-prose-flow--opening > figure {
+    width: min(100%, 22rem);
+  }
+}
+@container ebs-prose-flow (min-width: 640px) {
+  body .ebs-prose-flow.ebs-prose-flow--opening:not(.ebs-prose-flow--stacked) > figure {
+    width: min(46%, 29rem);
+    margin-block-start: 0 !important;
   }
 }
