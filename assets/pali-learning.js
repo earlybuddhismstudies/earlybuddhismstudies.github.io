@@ -3,6 +3,7 @@ export const normalize=s=>String(s).trim().normalize('NFC').toLowerCase().replac
 export const formId=(rank,tag,mode='choose')=>'form:'+rank+':'+tag+':'+mode;
 export const wordId=r=>'word:'+r;
 export const grammarId=t=>'grammar:'+normalize(t.text)+':'+t.context[0].lemma+':'+t.context[0].grammar;
+export const reviewDelayMinutes=(event,streak)=>event==='miss'?2:([0,2,8,30,120,1440,4320,10080][Math.min(7,Math.max(0,streak))]);
 const prefix=uid=>'ebs-skills-v1/'+uid+'/';
 // Self-assessment is a reversible overlay, separate from assessed attempts.
 export const isManuallyMastered=x=>Number.isFinite(x?.manualMastery?.at);
@@ -28,7 +29,7 @@ export function record(uid,id,event,source,now=Date.now()){
    delete x.manualMastery;
    x.attempts=(x.attempts||0)+1;
    x.streak=event==='pass'?(x.streak||0)+1:0;
-   x.due=now+(event==='miss'?2:([0,2,8,30,120,1440,4320,10080][Math.min(7,x.streak)]))*60000;
+   x.due=now+reviewDelayMinutes(event,x.streak)*60000;
   }
   if(event==='study')x.studied=true;
   localStorage.setItem(k,JSON.stringify(x));return x;
