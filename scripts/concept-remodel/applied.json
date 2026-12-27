@@ -353,6 +353,141 @@
       },
       "request": "_concept_remodels/piti-magazine-v1.json",
       "source_sha256": "03c1dc55e4bfa1272ca5b60387f551c2f3b5efa0a1022adb7eabe194b12ed619"
+    },
+    "viriya-textbook-v1": {
+      "applied_from_revision": "76dc06f710d60a8f35b0405bbbf262aeae45cb34",
+      "approval": {
+        "checks": [
+          "anchors",
+          "arrangement",
+          "citations",
+          "desktop-mobile",
+          "preservation"
+        ],
+        "input_sha256": "9818456372e5f63c3b2e9de5f281e869d038157c8d5a65d6b9993777e2ba44e9",
+        "reference": "_maintainers/reviews/viriya-textbook-v1.md",
+        "reviewed": "2026-12-27"
+      },
+      "input_sha256": "9818456372e5f63c3b2e9de5f281e869d038157c8d5a65d6b9993777e2ba44e9",
+      "mode": "reorganize",
+      "output_sha256": "b994b8222c67fb043f72df4c3d3e5ec66a51e70a0cf32cbcb8f2a43fa62474be",
+      "output_source_sha256": "c5c94e845a44a31ef1e213bb7da7b68632e5b43ce14138a713d9a9f66f237685",
+      "page": "study/viriya/index.html",
+      "preservation": {
+        "added_fragments": 0,
+        "blocks": [
+          {
+            "kind": "whole-node",
+            "selector": "concept-overview",
+            "source_bytes": 3260,
+            "source_sha256": "0820d59fe063291713110d8b7d3f669165db07529ba3f72d6990e331c80a9def"
+          },
+          {
+            "kind": "whole-node",
+            "selector": "lexical-analysis",
+            "source_bytes": 2991,
+            "source_sha256": "1e897dbb20d3da6ba4c538fce749ed3357f52a3bef87e3a1dfee3d7b998cd1c4"
+          },
+          {
+            "kind": "whole-node",
+            "selector": "definitions",
+            "source_bytes": 41752,
+            "source_sha256": "144e3479df472483aa3f9d4193713882743cff804026e6b3428fa363d41228c0"
+          },
+          {
+            "kind": "whole-node",
+            "selector": "related-concepts",
+            "source_bytes": 1615,
+            "source_sha256": "682b6fe7b34945f82f43504241ceba4267ce088053f360f5acd68d88672d6e42"
+          },
+          {
+            "kind": "heading",
+            "selector": "Nourishing and balancing energy",
+            "source_bytes": 1370,
+            "source_sha256": "7156f5a6a4c349f9a5de7fa74492af6039510807c8a297ca0d72ac14df481890"
+          },
+          {
+            "kind": "heading",
+            "selector": "The four directions of effort",
+            "source_bytes": 1230,
+            "source_sha256": "abd973f8c4b2479ee4e92c9cbc4304dd66e75dde09e42af85bdd98f45e327994"
+          },
+          {
+            "kind": "heading",
+            "selector": "Energy in the awakening factors",
+            "source_bytes": 2581,
+            "source_sha256": "29f8de7bcf8121a6bd50886c6b87de153fc7bbb878ba0fa8f8c2b528b6bfd764"
+          },
+          {
+            "kind": "heading",
+            "selector": "Energy, collectedness and release",
+            "source_bytes": 1650,
+            "source_sha256": "70b220e3670a3fea90f80277a6a8908297169c063f0b80b1d32ca6785ed7bf00"
+          },
+          {
+            "kind": "heading",
+            "selector": "Shared teaching and differing formulations",
+            "source_bytes": 939,
+            "source_sha256": "09b6455b5825cf16f1378bc042d6645c23836d0b483ca0dce7c8df566d000211"
+          },
+          {
+            "kind": "heading",
+            "selector": "The Arthavistara family",
+            "source_bytes": 682,
+            "source_sha256": "ea58ed14ae0b54735bac7c9291f05d559adb5567c47e3ebdb03cc04638e415b1"
+          },
+          {
+            "kind": "heading",
+            "selector": "A significant verse variant",
+            "source_bytes": 759,
+            "source_sha256": "a814a52ff81402e77eba73815a37f744c2a9705fe1aafb99f1f5b11dd2fd5501"
+          },
+          {
+            "kind": "heading",
+            "selector": "Practical reading of the texts",
+            "source_bytes": 525,
+            "source_sha256": "00ec9094c41035ef60116a8b796a5813097d893ee9bf707be2261fc728539d92"
+          }
+        ],
+        "chapters": 6,
+        "figures": 1,
+        "original_ids": 121,
+        "original_links": 1093,
+        "preserved_ids": 121,
+        "preserved_links": 1093,
+        "preserved_source_bytes": 170289,
+        "primary_research_headings_after": [
+          "overview",
+          "lexical analysis",
+          "unique formulations",
+          "complete occurrence register",
+          "comparative studies",
+          "research findings",
+          "research coverage",
+          "related concepts"
+        ],
+        "primary_research_headings_before": [
+          "overview",
+          "lexical analysis",
+          "unique formulations",
+          "complete occurrence register",
+          "comparative studies",
+          "research findings",
+          "research coverage",
+          "related concepts"
+        ],
+        "protected_markup_preserved": true,
+        "remainder_bytes": 110935,
+        "research_coverage_records": 1,
+        "selected_blocks": 12,
+        "selected_bytes": 59354,
+        "selected_nodes": 28,
+        "source_bytes": 170289,
+        "source_quotations": 2,
+        "source_text_preserved": true
+      },
+      "request": "_concept_remodels/viriya-textbook-v1.json",
+      "source_sha256": "14832b71ddc89ac5309833cccf5d5b2a634fc46858c751d2cbc43ebd51ea3561"
     }
   },
   "schema_version": 1
