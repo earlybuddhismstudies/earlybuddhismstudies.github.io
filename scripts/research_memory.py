@@ -68,8 +68,15 @@ def events(raw,blobs):
         paths = {s.split('#')[0] for s in r['pages']+r['sources'] if not s.startswith('https://')}
         if any(not p.split('#')[0].endswith('.html') for p in r['pages']) or not paths:
             raise ValueError(key)
-        if paths!=set(r['blobs']) or not all(HEX.fullmatch(v) for v in r['blobs'].values()):
-            raise ValueError('Missing source fingerprint '+key)
+        # Supplementary maintainer review records may be fingerprinted as
+        # audit dependencies without treating them as original-text sources.
+        fingerprints = set(r['blobs'])
+        supplementary = fingerprints - paths
+        if (not paths <= fingerprints
+            or any(not re.fullmatch(r'_maintainers/(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_.-]+\.(?:md|json)', p) for p in supplementary)
+            or not all(HEX.fullmatch(v) for v in r['blobs'].values())):
+            raise ValueError('Missing or invalid source fingerprint '+key)
+        paths = fingerprints
         if r['status']=='reviewed' and not any(s.startswith('https://') for s in r['sources']):
             raise ValueError('Reviewed records need original source links')
         parent = r.get('supersedes')

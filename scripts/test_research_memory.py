@@ -11,6 +11,18 @@ class Memory(unittest.TestCase):
         self.assertTrue(events(json.dumps(self.row),{})[0]['recheck'])
         self.assertFalse(events(json.dumps(self.row),self.row['blobs'])[0]['recheck'])
 
+    def test_maintainer_audit_dependency(self):
+        path = '_maintainers/jhana/parallel-inventory-20261227/review-batch.json'
+        row = dict(self.row, blobs=dict(self.row['blobs'], **{path:'c'*40}))
+        self.assertFalse(events(json.dumps(row),row['blobs'])[0]['recheck'])
+        self.assertEqual(events(json.dumps(row),self.row['blobs'])[0]['recheck'],[path])
+        with self.assertRaises(ValueError):
+            events(json.dumps(dict(self.row,blobs={path:'c'*40})),{})
+        with self.assertRaises(ValueError):
+            events(json.dumps(dict(self.row,blobs=dict(self.row['blobs'], **{'unrelated.py':'c'*40}))),{})
+        with self.assertRaises(ValueError):
+            events(json.dumps(dict(self.row,blobs=dict(self.row['blobs'], **{path:'invalid'}))),{})
+
     def test_history(self):
         raw=json.dumps(self.row)+'\n'
         later=raw+json.dumps(dict(self.row,id='b',supersedes='a'))
