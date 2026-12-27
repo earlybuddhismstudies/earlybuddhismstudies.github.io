@@ -1,16 +1,16 @@
 # Existing Concept Studies — editorial migration inventory
 
-Index snapshot: 69 distinct study slugs on 2026-12-27; inspected at `710c103710b5934f7e5c2d915f9b2e4f8305b917`. Updated for the current Manasikāra and Saṅkhāra changes. This is a working checklist, not proof of completeness, research status, or final responsive publication. Recheck changes from concurrent research work before editing; a profile or template marker alone is not proof of editorial compliance.
+Index snapshot: 70 distinct study slugs on 2026-12-27; inspected at `710c103710b5934f7e5c2d915f9b2e4f8305b917`. Updated for the current Manasikāra and Saṅkhāra changes. This is a working checklist, not proof of completeness, research status, or final responsive publication. Recheck changes from concurrent research work before editing; a profile or template marker alone is not proof of editorial compliance.
 
 - **Remodeled in this pass**: nine pages, reviewed source-preserving reader composition and local checks; final responsive verification outstanding. Cittekaggatā and Vicāra inspected live at desktop; the first two deployment runs passed; follow-up grouping and latest changes awaiting final deployment verification at time of record.
 - **Prior checkpoint**: Samādhi and Sammāsamādhi, documented in the checkpoint; verification remains separate.
 - **Review existing**: current reader/profile indicators are not a certification; assess prior approved changes and avoid needless rewrites.
-- **Needs definition profile and editorial review**: existing evidence must be synthesized; do not generate unsupported definitions. 28 slugs are in the legacy migration list.
+- **Needs definition profile and editorial review**: existing evidence must be synthesized; do not generate unsupported definitions. 24 slugs are in the legacy migration list.
 
 | Concept | Slug | Definition profile | Reader status |
 |---|---|---|---|
 | Ajjhatta &amp; Bahiddhā | `ajjhatta-bahiddha` | Missing | Needs profile and editorial review |
-| Akusala | `akusala` | Missing | Needs profile and editorial review |
+| Akusala | `akusala` | Present | Remodeled; 8 definition/usage families from existing evidence |
 | Ānāpānasati | `anapanasati` | Present | Review existing reader |
 | Anattā | `anatta` | Present | Remodeled; 9 definition/usage families from existing evidence |
 | Anicca | `anicca` | Present | Remodeled; 9 definition/usage families from existing evidence |
@@ -19,7 +19,7 @@ Index snapshot: 69 distinct study slugs on 2026-12-27; inspected at `710c103710b
 | Anussati | `anussati` | Missing | Needs profile and editorial review |
 | Appamāda | `appamada` | Missing | Needs profile and editorial review |
 | Atammayatā | `atammayata` | Missing | Needs profile and editorial review |
-| Avijjā and Moha | `avijja` | Missing | Needs profile and editorial review |
+| Avijjā and Moha | `avijja` | Present | Remodeled; 11 definition/usage families from existing evidence |
 | Avippaṭisāra | `avippatisara` | Present | Review existing reader |
 | Āyatana | `ayatana` | Present | Remodeled; 8 definition/usage families from existing comparative records |
 | Bhava | `bhava` | Present | Remodeled; 10 definition/usage families from existing evidence |
@@ -38,10 +38,10 @@ Index snapshot: 69 distinct study slugs on 2026-12-27; inspected at `710c103710b
 | jhana | `jhana` | Missing | Needs profile and editorial review |
 | Kammapatha | `kammapatha` | Missing | Needs profile and editorial review |
 | Kāya | `kaya` | Present | Remodeled; 11 definition/usage families, prebuilt archive retained |
-| Kusala | `kusala` | Missing | Needs profile and editorial review |
+| Kusala | `kusala` | Present | Remodeled; 7 definition/usage families from existing evidence |
 | Manasikāra | `manasikara` | Present | Remodeled in this pass |
 | Maññanā | `mannana` | Missing | Needs profile and editorial review |
-| Moha | `moha` | Missing | Needs profile and editorial review |
+| Moha | `moha` | Present | Remodeled; 6 definition/usage families from existing evidence |
 | Nekkhamma | `nekkhamma` | Missing | Needs profile and editorial review |
 | Nibbāna | `nibbana` | Present | Remodeled; 15 definition/usage families from existing evidence |
 | Nimitta | `nimitta` | Missing | Needs profile and editorial review |
@@ -74,9 +74,10 @@ Index snapshot: 69 distinct study slugs on 2026-12-27; inspected at `710c103710b
 | uposatha | `uposatha` | Present | Review existing reader |
 | Vedanā | `vedana` | Present | Remodeled; 13 definition/usage families from existing comparative records |
 | Vicāra | `vicara` | Present | Remodeled in this pass |
+| Viriya | `viriya` | Present | Concurrent research publication; review existing reader |
 | Virāga | `viraga` | Present | Remodeled; 4 definition/usage families from existing evidence |
 | Vitakka | `vitakka` | Present | Remodeled in this pass |
 | Viveka | `viveka` | Present | Review existing reader |
 | Vossagga | `vossagga` | Present | Remodeled; 6 definition/usage families from existing evidence |
 
-Next: assess Avijjā, Moha, Akusala and Kusala, then remaining indexed pages; coordinate concurrent research work before editorial edits. Treat this checklist as live editorial work, not a substitute for source review.
+Next: assess Sīla, Kammapatha, Cāga and Sammādiṭṭhi, then remaining indexed pages; coordinate concurrent research work before editorial edits. Treat this checklist as live editorial work, not a substitute for source review.
