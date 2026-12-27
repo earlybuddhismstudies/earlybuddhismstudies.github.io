@@ -1,0 +1,420 @@
+{
+  "concept": "dhammavicaya",
+  "reviewed": "2026-12-27",
+  "edition": "Bilara MS root Pāli f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+  "source": "https://github.com/suttacentral/bilara-data/tree/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms",
+  "method": "Read the exact immutable Bilara release as a ZIP; NFC, lower case, ṃ→ṁ; literal substring dhammavicay. Subtract the indexed core files. Check each of 67 non-core sutta hits in its immediate context; Abhidhamma only counted by path, not used as doctrinal evidence. Vinaya had no literal hits in this edition.",
+  "counts": {
+    "core_segments": 46,
+    "scope_review_sutta_segments": 67,
+    "scope_review_sutta_files": 35,
+    "abhidhamma_segments_excluded_by_scope": 136,
+    "abhidhamma_files": 19,
+    "vinaya_literal_segments": 0
+  },
+  "historical_method_sources": [
+    "Sujato and Brahmali, The Authenticity of the Early Buddhist Texts, §0.1 pp. 9–10; §1.1.6 p. 25; p. 129 n. 7 (project-supplied PDF).",
+    "Sujato, A History of Mindfulness, revised ed. 2012, pp. 29, 74, 335–336 (project-supplied PDF)."
+  ],
+  "groups": [
+    {
+      "collection": "abhidhamma/ds",
+      "status": "excluded-by-user-scope",
+      "reason": "Abhidhamma is excluded by the study’s early-discourse remit. Lexical counts only.",
+      "files": {
+        "abhidhamma/ds/ds2/ds2.1.1_root-pli-ms.json": [
+          "ds2.1.1:28.2",
+          "ds2.1.1:32.2",
+          "ds2.1.1:41.2",
+          "ds2.1.1:46.2",
+          "ds2.1.1:49.2",
+          "ds2.1.1:65.2",
+          "ds2.1.1:67.2",
+          "ds2.1.1:92.2",
+          "ds2.1.1:103.2",
+          "ds2.1.1:113.2",
+          "ds2.1.1:119.2"
+        ],
+        "abhidhamma/ds/ds2/ds2.1.5_root-pli-ms.json": [
+          "ds2.1.5:16.2",
+          "ds2.1.5:20.2",
+          "ds2.1.5:21.2",
+          "ds2.1.5:33.2",
+          "ds2.1.5:38.2",
+          "ds2.1.5:41.2",
+          "ds2.1.5:57.2",
+          "ds2.1.5:59.2",
+          "ds2.1.5:90.2"
+        ],
+        "abhidhamma/ds/ds2/ds2.1.8_root-pli-ms.json": [
+          "ds2.1.8:51.2"
+        ],
+        "abhidhamma/ds/ds2/ds2.3.2_root-pli-ms.json": [
+          "ds2.3.2:5.2",
+          "ds2.3.2:20.2"
+        ],
+        "abhidhamma/ds/ds2/ds2.3.3_root-pli-ms.json": [
+          "ds2.3.3:37.3",
+          "ds2.3.3:38.2",
+          "ds2.3.3:39.3",
+          "ds2.3.3:40.2",
+          "ds2.3.3:41.3",
+          "ds2.3.3:42.2",
+          "ds2.3.3:43.4",
+          "ds2.3.3:44.4",
+          "ds2.3.3:45.2",
+          "ds2.3.3:46.2",
+          "ds2.3.3:60.2",
+          "ds2.3.3:61.2",
+          "ds2.3.3:64.2",
+          "ds2.3.3:72.3",
+          "ds2.3.3:75.2"
+        ]
+      }
+    },
+    {
+      "collection": "abhidhamma/kv",
+      "status": "excluded-by-user-scope",
+      "reason": "Abhidhamma is excluded by the study’s early-discourse remit. Lexical counts only.",
+      "files": {
+        "abhidhamma/kv/kv1/kv1.9_root-pli-ms.json": [
+          "kv1.9:12.3"
+        ],
+        "abhidhamma/kv/kv11/kv11.3_root-pli-ms.json": [
+          "kv11.3:1.7",
+          "kv11.3:1.9"
+        ],
+        "abhidhamma/kv/kv20/kv20.2_root-pli-ms.json": [
+          "kv20.2:1.3"
+        ],
+        "abhidhamma/kv/kv9/kv9.5_root-pli-ms.json": [
+          "kv9.5:1.8",
+          "kv9.5:1.10"
+        ]
+      }
+    },
+    {
+      "collection": "abhidhamma/pp",
+      "status": "excluded-by-user-scope",
+      "reason": "Abhidhamma is excluded by the study’s early-discourse remit. Lexical counts only.",
+      "files": {
+        "abhidhamma/pp/pp2/pp2.2_root-pli-ms.json": [
+          "pp2.2:36.3",
+          "pp2.2:38.4"
+        ]
+      }
+    },
+    {
+      "collection": "abhidhamma/vb",
+      "status": "excluded-by-user-scope",
+      "reason": "Abhidhamma is excluded by the study’s early-discourse remit. Lexical counts only.",
+      "files": {
+        "abhidhamma/vb/vb10_root-pli-ms.json": [
+          "vb10:1.2",
+          "vb10:3.2",
+          "vb10:9.2",
+          "vb10:11.1",
+          "vb10:11.3",
+          "vb10:11.4",
+          "vb10:17.2",
+          "vb10:18.3",
+          "vb10:20.2",
+          "vb10:23.1",
+          "vb10:23.2",
+          "vb10:23.3",
+          "vb10:30.5",
+          "vb10:37.7",
+          "vb10:40.2",
+          "vb10:64.1",
+          "vb10:64.2",
+          "vb10:64.3",
+          "vb10:64.4"
+        ],
+        "abhidhamma/vb/vb11_root-pli-ms.json": [
+          "vb11:15.2",
+          "vb11:25.2",
+          "vb11:31.2",
+          "vb11:38.4"
+        ],
+        "abhidhamma/vb/vb12_root-pli-ms.json": [
+          "vb12:27.2",
+          "vb12:28.4",
+          "vb12:31.2",
+          "vb12:66.2",
+          "vb12:123.2"
+        ],
+        "abhidhamma/vb/vb16_root-pli-ms.json": [
+          "vb16:253.2",
+          "vb16:254.2",
+          "vb16:256.2",
+          "vb16:257.2",
+          "vb16:259.4",
+          "vb16:260.4",
+          "vb16:283.2",
+          "vb16:284.2",
+          "vb16:285.2",
+          "vb16:286.2",
+          "vb16:288.2",
+          "vb16:291.2",
+          "vb16:292.2",
+          "vb16:293.2",
+          "vb16:295.2",
+          "vb16:296.2",
+          "vb16:297.2",
+          "vb16:299.3",
+          "vb16:304.2",
+          "vb16:305.3",
+          "vb16:308.4",
+          "vb16:309.4",
+          "vb16:325.2",
+          "vb16:326.2",
+          "vb16:327.2",
+          "vb16:328.2",
+          "vb16:330.2",
+          "vb16:331.2",
+          "vb16:332.2",
+          "vb16:333.2",
+          "vb16:335.2",
+          "vb16:336.3",
+          "vb16:338.2",
+          "vb16:339.3",
+          "vb16:360.8",
+          "vb16:364.5",
+          "vb16:365.3",
+          "vb16:366.3",
+          "vb16:369.2",
+          "vb16:385.3",
+          "vb16:400.5",
+          "vb16:401.6",
+          "vb16:402.8",
+          "vb16:403.3"
+        ],
+        "abhidhamma/vb/vb4_root-pli-ms.json": [
+          "vb4:59.2",
+          "vb4:88.2"
+        ],
+        "abhidhamma/vb/vb5_root-pli-ms.json": [
+          "vb5:23.2",
+          "vb5:24.2",
+          "vb5:25.2",
+          "vb5:26.2"
+        ],
+        "abhidhamma/vb/vb6_root-pli-ms.json": [
+          "vb6:253.2",
+          "vb6:281.4"
+        ],
+        "abhidhamma/vb/vb7_root-pli-ms.json": [
+          "vb7:5.3",
+          "vb7:8.3",
+          "vb7:23.1",
+          "vb7:25.2",
+          "vb7:27.2",
+          "vb7:28.3",
+          "vb7:31.3"
+        ],
+        "abhidhamma/vb/vb9_root-pli-ms.json": [
+          "vb9:24.2",
+          "vb9:54.2",
+          "vb9:64.2"
+        ]
+      }
+    },
+    {
+      "collection": "kn/cnd",
+      "status": "reviewed-excluded-as-independent-early-evidence",
+      "reason": "Exegetical glosses on Pārāyana and Khaggavisāṇa verses, including Abhidhamma-style synonym lists; not the quoted early verse itself.",
+      "files": {
+        "kn/cnd/cnd16_root-pli-ms.json": [
+          "cnd16:5.10"
+        ],
+        "kn/cnd/cnd22_root-pli-ms.json": [
+          "cnd22:4.9",
+          "cnd22:48.2",
+          "cnd22:56.4",
+          "cnd22:68.4",
+          "cnd22:80.4"
+        ],
+        "kn/cnd/cnd23_root-pli-ms.json": [
+          "cnd23:16.3",
+          "cnd23:198.2",
+          "cnd23:325.2"
+        ],
+        "kn/cnd/cnd5_root-pli-ms.json": [
+          "cnd5:27.2",
+          "cnd5:30.2"
+        ],
+        "kn/cnd/cnd6_root-pli-ms.json": [
+          "cnd6:14.2",
+          "cnd6:19.8"
+        ],
+        "kn/cnd/cnd7_root-pli-ms.json": [
+          "cnd7:58.1"
+        ],
+        "kn/cnd/cnd8_root-pli-ms.json": [
+          "cnd8:11.5",
+          "cnd8:41.4",
+          "cnd8:48.4",
+          "cnd8:112.5"
+        ]
+      }
+    },
+    {
+      "collection": "kn/mil",
+      "status": "reviewed-excluded-as-independent-early-evidence",
+      "reason": "Dialogue with King Milinda; not an early discourse. The list at mil6.4.1:40.2 is in Nāgasena’s address to the king, not a separately identified early quotation.",
+      "files": {
+        "kn/mil/mil3.7.6_root-pli-ms.json": [
+          "mil3.7.6:1.5",
+          "mil3.7.6:1.9"
+        ],
+        "kn/mil/mil6.4.1_root-pli-ms.json": [
+          "mil6.4.1:40.2"
+        ]
+      }
+    },
+    {
+      "collection": "kn/mnd",
+      "status": "reviewed-excluded-as-independent-early-evidence",
+      "reason": "Exegetical glosses of Aṭṭhakavagga verses, not the early verses themselves.",
+      "files": {
+        "kn/mnd/mnd10_root-pli-ms.json": [
+          "mnd10:25.3",
+          "mnd10:27.22"
+        ],
+        "kn/mnd/mnd13_root-pli-ms.json": [
+          "mnd13:117.9",
+          "mnd13:145.2"
+        ],
+        "kn/mnd/mnd14_root-pli-ms.json": [
+          "mnd14:20.3"
+        ],
+        "kn/mnd/mnd16_root-pli-ms.json": [
+          "mnd16:49.2",
+          "mnd16:153.3",
+          "mnd16:195.2"
+        ],
+        "kn/mnd/mnd2_root-pli-ms.json": [
+          "mnd2:82.4",
+          "mnd2:115.8"
+        ],
+        "kn/mnd/mnd3_root-pli-ms.json": [
+          "mnd3:5.7",
+          "mnd3:50.4"
+        ],
+        "kn/mnd/mnd4_root-pli-ms.json": [
+          "mnd4:40.3"
+        ],
+        "kn/mnd/mnd6_root-pli-ms.json": [
+          "mnd6:64.5",
+          "mnd6:86.3"
+        ],
+        "kn/mnd/mnd8_root-pli-ms.json": [
+          "mnd8:77.3"
+        ],
+        "kn/mnd/mnd9_root-pli-ms.json": [
+          "mnd9:103.4"
+        ]
+      }
+    },
+    {
+      "collection": "kn/ne",
+      "status": "reviewed-excluded-as-independent-early-evidence",
+      "reason": "Exegetical manual: synonym, definition and interpretation procedures, not independent early sutta testimony.",
+      "files": {
+        "kn/ne/ne13_root-pli-ms.json": [
+          "ne13:6.4"
+        ],
+        "kn/ne/ne17_root-pli-ms.json": [
+          "ne17:17.3"
+        ],
+        "kn/ne/ne19_root-pli-ms.json": [
+          "ne19:7.11"
+        ],
+        "kn/ne/ne37_root-pli-ms.json": [
+          "ne37:526.1"
+        ]
+      }
+    },
+    {
+      "collection": "kn/pe",
+      "status": "reviewed-excluded-as-independent-early-evidence",
+      "reason": "Exegetical manual: technical classifications, not independent early discourse testimony.",
+      "files": {
+        "kn/pe/pe5_root-pli-ms.json": [
+          "pe5:61.8"
+        ],
+        "kn/pe/pe6_root-pli-ms.json": [
+          "pe6:26.2"
+        ],
+        "kn/pe/pe8_root-pli-ms.json": [
+          "pe8:88.10"
+        ]
+      }
+    },
+    {
+      "collection": "kn/ps",
+      "status": "reviewed-excluded-as-independent-early-evidence",
+      "reason": "Analytical treatise; all hits in that textual layer. The opening list at ps2.3:1.4 is a received general discourse formula; ps2.3:40.3 and 40.12 reproduce the identifiable SN 46.4 context rather than establishing a distinct early definition. Other hits are interpretive expositions; no claim that every embedded quotation is late.",
+      "files": {
+        "kn/ps/ps1.10_root-pli-ms.json": [
+          "ps1.10:7.4",
+          "ps1.10:7.5",
+          "ps1.10:11.4",
+          "ps1.10:14.2"
+        ],
+        "kn/ps/ps1.1_root-pli-ms.json": [
+          "ps1.1:67.2",
+          "ps1.1:86.7",
+          "ps1.1:146.3",
+          "ps1.1:373.2",
+          "ps1.1:431.1",
+          "ps1.1:431.2",
+          "ps1.1:520.2",
+          "ps1.1:520.6"
+        ],
+        "kn/ps/ps1.3_root-pli-ms.json": [
+          "ps1.3:80.2"
+        ],
+        "kn/ps/ps1.9_root-pli-ms.json": [
+          "ps1.9:9.2"
+        ],
+        "kn/ps/ps2.3_root-pli-ms.json": [
+          "ps2.3:1.4",
+          "ps2.3:40.3",
+          "ps2.3:40.12"
+        ],
+        "kn/ps/ps2.4_root-pli-ms.json": [
+          "ps2.4:21.3",
+          "ps2.4:49.1"
+        ],
+        "kn/ps/ps2.5_root-pli-ms.json": [
+          "ps2.5:10.10"
+        ],
+        "kn/ps/ps2.7_root-pli-ms.json": [
+          "ps2.7:6.12"
+        ],
+        "kn/ps/ps3.3_root-pli-ms.json": [
+          "ps3.3:13.4"
+        ]
+      }
+    }
+  ],
+  "reused_early_text": [
+    {
+      "refs": [
+        "ps2.3:40.3",
+        "ps2.3:40.12"
+      ],
+      "source": "https://suttacentral.net/sn46.4/pli/ms#2.2",
+      "note": "Compare SN 46.4:2.2–11 and 3.2–11. Same time-of-day cultivation and recognition of arising/decline formulation; already included in the literal core."
+    },
+    {
+      "refs": [
+        "ps2.3:1.4"
+      ],
+      "source": "https://suttacentral.net/sn46.1/pli/ms",
+      "note": "General seven-factor list is a discourse-style formula. Not a new distinct definition or proof of independent transmission."
+    }
+  ],
+  "limit": "This determines eligibility of these exact lexical candidates, not absolute dating of every passage, every potential quotation, or all semantic equivalents."
+}
