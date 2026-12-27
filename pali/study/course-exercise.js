@@ -80,7 +80,7 @@ export function createAnswerExercise({choices,answer,explanation,onStudy,onSubmi
   const result=onSubmit({correct,assisted:withHelp})||{};
   renderResult(correct,withHelp,result,true);
  };
- fragment.append(form,feedback,help,navigation);
+ fragment.append(form,feedback,navigation,help);
  // Reconstruct saved feedback without replaying assessment, help or focus effects.
  if(restoredAttempt)renderResult(selected===answer,assisted||studyOnly,initialFeedback||{});
  return fragment;
