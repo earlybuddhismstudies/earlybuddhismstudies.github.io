@@ -5,7 +5,7 @@ Index snapshot: 69 distinct study slugs on 2026-12-27; inspected at `710c103710b
 - **Remodeled in this pass**: nine pages, reviewed source-preserving reader composition and local checks; final responsive verification outstanding. Cittekaggatā and Vicāra inspected live at desktop; the first two deployment runs passed; follow-up grouping and latest changes awaiting final deployment verification at time of record.
 - **Prior checkpoint**: Samādhi and Sammāsamādhi, documented in the checkpoint; verification remains separate.
 - **Review existing**: current reader/profile indicators are not a certification; assess prior approved changes and avoid needless rewrites.
-- **Needs definition profile and editorial review**: existing evidence must be synthesized; do not generate unsupported definitions. 46 slugs are in the legacy migration list.
+- **Needs definition profile and editorial review**: existing evidence must be synthesized; do not generate unsupported definitions. 45 slugs are in the legacy migration list.
 
 | Concept | Slug | Definition profile | Reader status |
 |---|---|---|---|
@@ -72,11 +72,11 @@ Index snapshot: 69 distinct study slugs on 2026-12-27; inspected at `710c103710b
 | Upādāna | `upadana` | Missing | Needs profile and editorial review |
 | Upekkhā | `upekkha` | Missing | Needs profile and editorial review |
 | uposatha | `uposatha` | Present | Review existing reader |
-| Vedanā | `vedana` | Missing | Needs profile and editorial review |
+| Vedanā | `vedana` | Present | Remodeled; 13 definition/usage families from existing comparative records |
 | Vicāra | `vicara` | Present | Remodeled in this pass |
 | Virāga | `viraga` | Missing | Needs profile and editorial review |
 | Vitakka | `vitakka` | Present | Remodeled in this pass |
 | Viveka | `viveka` | Present | Review existing reader |
 | Vossagga | `vossagga` | Missing | Needs profile and editorial review |
 
-Next: assess Jhāna and the remaining indexed pages; check current research and profiles before editing (Jhāna has concurrent research work). Treat this checklist as live editorial work, not a substitute for source review.
+Next: assess Sati, Satipaṭṭhāna and the remaining indexed pages; Jhāna has concurrent research work and should be coordinated before editorial edits. Treat this checklist as live editorial work, not a substitute for source review.

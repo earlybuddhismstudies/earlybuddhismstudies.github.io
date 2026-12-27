@@ -1,0 +1,344 @@
+{
+  "concept": "vedana",
+  "status": "partial",
+  "reviewed": "2026-12-27",
+  "scope": "Editorial synthesis of the five existing comparative records and the previously linked feeling-faculty comparison. This identifies the recorded definition and usage families; it is not an exhaustive independent survey of early witnesses.",
+  "coverage": [
+    {
+      "tradition": "Pāli Nikāyas and early Khuddaka",
+      "status": "partial",
+      "edition": "Five existing core comparative records and linked felt-tone and faculty discourses.",
+      "gaps": "Full independent definition and lexical coverage remains open.",
+      "evidence": "#vedana-cov-0"
+    },
+    {
+      "tradition": "Chinese Āgamas",
+      "status": "partial",
+      "edition": "Selected MĀ and SĀ counterparts in the five records.",
+      "gaps": "Full independent definition and lexical coverage remains open.",
+      "evidence": "#vedana-cov-1"
+    },
+    {
+      "tradition": "Sanskrit",
+      "status": "partial",
+      "edition": "Partial Sanskrit quotation in the existing five-faculty comparison; no new collation.",
+      "gaps": "Full independent definition and lexical coverage remains open.",
+      "evidence": "#vedana-cov-2"
+    },
+    {
+      "tradition": "Tibetan",
+      "status": "partial",
+      "edition": "D 4094 definition and cessation quotations in the existing five-faculty comparison.",
+      "gaps": "Full independent definition and lexical coverage remains open.",
+      "evidence": "#vedana-cov-3"
+    },
+    {
+      "tradition": "Other early witnesses",
+      "status": "not-surveyed",
+      "edition": "No independent additional witness collation in the existing five core records.",
+      "gaps": "Full independent definition and lexical coverage remains open.",
+      "evidence": "#vedana-cov-4"
+    }
+  ],
+  "families": [
+    {
+      "id": "def-tones",
+      "kind": "explicit",
+      "title": "Three tones of feeling",
+      "summary": "MN 44 and MĀ 210 describe pleasant, painful and neither-painful-nor-pleasant feeling; each can be bodily or mental. MĀ 210 explicitly mentions contact.",
+      "limits": "The three tones are not moral categories or whole emotions. Neutral feeling is not identical to equanimity as a cultivated quality.",
+      "records": [
+        "VED-R001"
+      ],
+      "sources": [
+        {
+          "label": "MN 44:25–28",
+          "url": "https://suttacentral.net/mn44/pli/ms#25.1"
+        },
+        {
+          "label": "MĀ 210, Chinese",
+          "url": "https://canon.pragmaticdharma.org/t/ma210"
+        }
+      ]
+    },
+    {
+      "id": "def-body-mind",
+      "kind": "classification",
+      "title": "Two by bodily or mental experience",
+      "summary": "SN 36.22 and SĀ 485 formally distinguish bodily and mental feeling.",
+      "limits": "This differs from the twofold count discussed in MN 59, which is framed around pleasant and painful experience.",
+      "records": [
+        "VED-R003"
+      ],
+      "sources": [
+        {
+          "label": "SN 36.22, Pāli",
+          "url": "https://canon.pragmaticdharma.org/t/sn36.22"
+        },
+        {
+          "label": "SĀ 485",
+          "url": "https://suttacentral.net/sa485"
+        }
+      ]
+    },
+    {
+      "id": "def-two-pleasure",
+      "kind": "classification",
+      "title": "Two by pleasure and pain",
+      "summary": "MN 59 and SN 36.19 allow a twofold reckoning in which neutral feeling is included under a subtler pleasure. In SĀ 485 the speaker describes the neutral case as stilling.",
+      "limits": "The formal threefold and twofold schemes serve different purposes; the Chinese expression is not an exact verbal match.",
+      "records": [
+        "VED-R003"
+      ],
+      "sources": [
+        {
+          "label": "MN 59, Pāli",
+          "url": "https://canon.pragmaticdharma.org/t/mn59"
+        },
+        {
+          "label": "SN 36.19",
+          "url": "https://suttacentral.net/sn36.19"
+        },
+        {
+          "label": "SĀ 485",
+          "url": "https://suttacentral.net/sa485"
+        }
+      ]
+    },
+    {
+      "id": "def-faculties",
+      "kind": "classification",
+      "title": "Five feeling faculties",
+      "summary": "SN 48.36 distinguishes bodily pleasure and pain, mental gladness and distress, and neutrality. SN 48.38 regroups the five under three tones.",
+      "limits": "The Tibetan definition discourse has broader pleasure and pain wording involving body and mind; do not identify the technical faculty definition with every use of sukha.",
+      "records": [
+        "VED-R003",
+        "five-feeling-faculties"
+      ],
+      "sources": [
+        {
+          "label": "SN 48.36",
+          "url": "https://suttacentral.net/sn48.36"
+        },
+        {
+          "label": "SN 48.38",
+          "url": "https://suttacentral.net/sn48.38"
+        },
+        {
+          "label": "D 4094 ju 198a.2–199b.2",
+          "url": "https://github.com/Esukhia/derge-tengyur/blob/master/text/146_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%87%E0%BD%B4.txt"
+        }
+      ]
+    },
+    {
+      "id": "def-cessation-faculties",
+      "kind": "functional",
+      "title": "Successive cessation of feeling faculties",
+      "summary": "SN 48.40 assigns cessation of individual faculties to successive attainments. The Tibetan comparison reverses both initial pairs; a Sanskrit excerpt agrees with the Tibetan positive pair.",
+      "limits": "The Tibetan neutral-faculty wording remains uncertain; cessation of faculties is not necessarily eradication of underlying tendencies.",
+      "records": [
+        "VED-R003",
+        "five-feeling-faculties"
+      ],
+      "sources": [
+        {
+          "label": "SN 48.40",
+          "url": "https://suttacentral.net/sn48.40"
+        },
+        {
+          "label": "D 4094 ju 198a.2–199b.2",
+          "url": "https://github.com/Esukhia/derge-tengyur/blob/master/text/146_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%87%E0%BD%B4.txt"
+        }
+      ]
+    },
+    {
+      "id": "def-contact",
+      "kind": "classification",
+      "title": "Six feelings by contact",
+      "summary": "Feeling is counted by the six types of contact, from eye contact to mind contact. MN 44 and MĀ 210 also distinguish the felt experience rather than its subsequent reaction.",
+      "limits": "A sixfold origin classification does not replace the threefold tone classification.",
+      "records": [
+        "VED-R001",
+        "VED-R003"
+      ],
+      "sources": [
+        {
+          "label": "SN 36.22, Pāli",
+          "url": "https://canon.pragmaticdharma.org/t/sn36.22"
+        },
+        {
+          "label": "SĀ 485",
+          "url": "https://suttacentral.net/sa485"
+        },
+        {
+          "label": "MĀ 210, Chinese",
+          "url": "https://canon.pragmaticdharma.org/t/ma210"
+        }
+      ]
+    },
+    {
+      "id": "def-orientation",
+      "kind": "classification",
+      "title": "Eighteen, thirty-six and one hundred and eight",
+      "summary": "Eighteen combines six domains with joy, distress and equanimity; thirty-six distinguishes attachment-based and renunciation-based orientations; one hundred and eight applies the thirty-sixfold scheme to three times.",
+      "limits": "Pāli and Chinese wording for the two orientations differs. This is a system of classification, not a series of stages.",
+      "records": [
+        "VED-R003",
+        "VED-R004"
+      ],
+      "sources": [
+        {
+          "label": "SN 36.22, Pāli",
+          "url": "https://canon.pragmaticdharma.org/t/sn36.22"
+        },
+        {
+          "label": "SĀ 485",
+          "url": "https://suttacentral.net/sa485"
+        },
+        {
+          "label": "MN 137, Pāli",
+          "url": "https://canon.pragmaticdharma.org/t/mn137"
+        },
+        {
+          "label": "MĀ 163, Chinese",
+          "url": "https://canon.pragmaticdharma.org/t/ma163"
+        }
+      ]
+    },
+    {
+      "id": "def-other-counts",
+      "kind": "classification",
+      "title": "Other counts: one, four and indefinitely many",
+      "summary": "SĀ 485 additionally gives one, four and indefinitely many. Its onefold account treats all feeling as dukkha; its fourfold scheme distinguishes three spheres and an unbound category. It also distinguishes sensuality-based and seclusion-born feeling.",
+      "limits": "These criteria neither negate the three tones nor establish a single universal scheme.",
+      "records": [
+        "VED-R002",
+        "VED-R003"
+      ],
+      "sources": [
+        {
+          "label": "SĀ 485",
+          "url": "https://suttacentral.net/sa485"
+        },
+        {
+          "label": "SN 36.11",
+          "url": "https://suttacentral.net/sn36.11"
+        }
+      ]
+    },
+    {
+      "id": "def-change",
+      "kind": "explicit",
+      "title": "Feeling as dukkha in view of conditioned change",
+      "summary": "SN 36.11 and SĀ 473–474 explain why all felt experience can be counted under dukkha: conditioned things are impermanent and liable to change.",
+      "limits": "Pleasant feeling is not necessarily felt as pain; the distinction concerns its changeability.",
+      "records": [
+        "VED-R002"
+      ],
+      "sources": [
+        {
+          "label": "SN 36.11",
+          "url": "https://suttacentral.net/sn36.11"
+        },
+        {
+          "label": "SĀ 473, Chinese",
+          "url": "https://canon.pragmaticdharma.org/t/sa473"
+        },
+        {
+          "label": "SĀ 474",
+          "url": "https://suttacentral.net/sa474"
+        }
+      ]
+    },
+    {
+      "id": "def-tendencies",
+      "kind": "functional",
+      "title": "Feeling and underlying tendencies",
+      "summary": "MN 44 and MĀ 210 associate the tones with passion, aversion and ignorance but deny that this applies in every case. First jhāna, longing for liberation and fourth jhāna are counterexamples.",
+      "limits": "The presence of a feeling proves neither the corresponding tendency nor its irreversible eradication.",
+      "records": [
+        "VED-R001"
+      ],
+      "sources": [
+        {
+          "label": "MN 44:25–28",
+          "url": "https://suttacentral.net/mn44/pli/ms#25.1"
+        },
+        {
+          "label": "MĀ 210, Chinese",
+          "url": "https://canon.pragmaticdharma.org/t/ma210"
+        }
+      ]
+    },
+    {
+      "id": "def-relinquishment",
+      "kind": "functional",
+      "title": "Using one kind of feeling to relinquish another",
+      "summary": "MN 137 and MĀ 163 distinguish attachment-based and renunciation-based joy, distress and equanimity; both use the latter to leave behind the former.",
+      "limits": "The subsequent order of relinquishment differs between the witnesses. The distinction concerns conditions and use, not mere pleasantness.",
+      "records": [
+        "VED-R004"
+      ],
+      "sources": [
+        {
+          "label": "MN 137, Pāli",
+          "url": "https://canon.pragmaticdharma.org/t/mn137"
+        },
+        {
+          "label": "MĀ 163, Chinese",
+          "url": "https://canon.pragmaticdharma.org/t/ma163"
+        }
+      ]
+    },
+    {
+      "id": "def-escape",
+      "kind": "functional",
+      "title": "Feeling without grasping; escape from feeling",
+      "summary": "SN 36.6 distinguishes painful feeling from additional distress; SN 35.95 contrasts passionate and unappropriated feeling; SN 36.15 defines escape from feeling as relinquishing desire and lust for it.",
+      "limits": "Freedom from appropriation is not necessarily the cessation of feeling itself.",
+      "records": [
+        "VED-R001",
+        "VED-R002",
+        "progressive-relinquishment"
+      ],
+      "sources": [
+        {
+          "label": "SN 36.6",
+          "url": "https://suttacentral.net/sn36.6"
+        },
+        {
+          "label": "SN 35.95",
+          "url": "https://suttacentral.net/sn35.95"
+        },
+        {
+          "label": "SN 36.15",
+          "url": "https://suttacentral.net/sn36.15"
+        }
+      ]
+    },
+    {
+      "id": "def-happiness",
+      "kind": "context",
+      "title": "Sukha without pleasant feeling",
+      "summary": "MN 59 and SĀ 485 assign greater happiness to cessation of perception and feeling. AN 9.34 explains the happiness of nibbāna by absence of feeling and disturbance.",
+      "limits": "This broader usage of sukha does not posit a hidden pleasant sensation or equate temporary cessation with the exhaustion of taints.",
+      "records": [
+        "VED-R005"
+      ],
+      "sources": [
+        {
+          "label": "MN 59, Pāli",
+          "url": "https://canon.pragmaticdharma.org/t/mn59"
+        },
+        {
+          "label": "SĀ 485",
+          "url": "https://suttacentral.net/sa485"
+        },
+        {
+          "label": "AN 9.34, Pāli",
+          "url": "https://canon.pragmaticdharma.org/t/an9.34"
+        }
+      ]
+    }
+  ]
+}
