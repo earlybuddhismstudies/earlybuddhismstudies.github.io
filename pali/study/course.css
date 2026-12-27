@@ -816,25 +816,27 @@ body.ps-studio[data-course-view=course] #rail{display:none}
 body.ps-studio[data-course-view=course]:not(.ps-focus) #paper{
  width:100%;max-width:70rem;box-sizing:border-box;
 }
-body[data-course-view=course] #workspace .ps-course-home{min-width:0;max-width:none}
-body[data-course-view=course] #workspace .ps-course-home>:is(.ps-course-resume,.ps-course-contents,.ps-course-tools){max-width:42rem}
+/* The course home, introduction and title rule share one reading measure. */
+body[data-course-view=course]{--ps-course-reading-width:42rem}
+body[data-course-view=course] #workspace .ps-course-home{min-width:0;max-width:var(--ps-course-reading-width)}
+html body[data-branch][data-course-view=course] #paper #page-title::after{
+ max-width:var(--ps-course-reading-width);margin:.8rem 0 0!important;
+ height:1px!important;aspect-ratio:auto;scale:1;
+}
+body[data-course-view=course] #paper #page-title{margin-bottom:.8rem}
 body[data-course-view=course] #workspace .ps-course-welcome{
- display:grid;grid-template-columns:minmax(0,1fr) 12rem;align-items:center;
- gap:1.75rem;margin:.2rem 0 1.35rem;min-width:0;
+ display:flow-root;margin:0 0 1rem;min-width:0;
 }
 body[data-course-view=course] #paper .ps-course-welcome>p{
  margin:0;color:var(--ps-soft);font:1.0625rem/1.65 Georgia,serif;
 }
 body[data-course-view=course] #workspace .ps-course-welcome-art{
- display:block;width:100%;height:auto;max-height:8rem;object-fit:contain;
- margin:0;background:transparent;
+ float:right;display:block;width:clamp(6rem,28%,10rem);height:auto;max-width:100%;
+ margin:0 0 .15rem 1rem;background:transparent;
 }
-@media(max-width:640px){
- body[data-course-view=course] #workspace .ps-course-welcome{
-  grid-template-columns:minmax(0,1fr);gap:.5rem;margin-bottom:1.1rem;
- }
+@media(max-width:540px){
  body[data-course-view=course] #workspace .ps-course-welcome-art{
-  width:8rem;max-height:5.35rem;justify-self:center;
+  width:clamp(5rem,28%,8rem);margin-left:.7rem;
  }
 }
 body[data-course-view=course] #workspace .ps-course-resume{

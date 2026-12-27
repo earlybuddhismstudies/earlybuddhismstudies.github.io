@@ -197,7 +197,7 @@ export function createCourseOverview({progress,lesson,onChoose,onContinue,onSkip
  illustration.src='/assets/lotus/manuscript.webp';illustration.alt='';
  illustration.width=800;illustration.height=533;illustration.decoding='async';
  illustration.setAttribute('data-lotus-ink','native');
- welcome.append(el('p','Learn Pāli through clear lessons and varied practice, from the first sounds to reading early Buddhist discourses. Work at your own pace, revisit what you have learned, or choose a different unit.'),illustration);
+ welcome.append(illustration,el('p','Learn Pāli through clear lessons and varied practice, from the first sounds to reading early Buddhist discourses. Work at your own pace, revisit what you have learned, or choose a different unit.'));
  section.append(welcome);
  const completed=progress.filter(row=>row.completed).length,skipped=progress.filter(row=>row.skipped).length,row=progress.find(row=>row.lesson.id===lesson?.id);
  const continuing=!!(row?.session&&(row.session.phase!=='complete'||hasActive(row.session)));
