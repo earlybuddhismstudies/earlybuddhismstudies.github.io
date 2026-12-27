@@ -2,7 +2,7 @@
   "concept": "Dhammavicaya",
   "reviewed": "2026-12-27",
   "edition": "Derge Kangyur, Esukhia/Barom Theksum Choling public-domain text; https://github.com/tadhondup/derge-kangyur/tree/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags",
-  "scope": "A whole-transcription lexical pass over all 102 tagged Derge Kangyur volume files at ac7a080e3910255247c6846a684bcab21698449e found 112 candidate occurrences in the specified four matching spellings (28 long, 6 shorter rab, 70 shorter rnam, 8 dbye; an additional long-dbye pattern yielded zero), of which 77 have a near awakening-factor phrase within the stated context window. These are candidate occurrences, not independent early witnesses. Two volume 11 (D 6) hits are directly adjudicated in T014–T015, including a further abbreviated verse outside that literal census. The remaining 110 matches still need historical-scope and local-context decisions; Mahāyāna or later systematic text is not independent EBT support.",
+  "scope": "A whole-transcription lexical pass over all 102 tagged Derge Kangyur volume files at ac7a080e3910255247c6846a684bcab21698449e found 112 candidate occurrences in the specified four matching spellings (28 long, 6 shorter rab, 70 shorter rnam, 8 dbye; an additional long-dbye pattern yielded zero), of which 77 have a near awakening-factor phrase within the stated context window. These are candidate occurrences, not independent early witnesses. Two volume 11 (D 6) hits are directly adjudicated in T014–T015, including a further abbreviated verse outside that literal census. The 112 literal Kangyur candidates in the stated spellings have been historically adjudicated by canonical text tag, exact locus and local contextual cues, with full aligned discourse reading for four early passages (D 6 twice, D 40, and D 340’s embedded episode). The D 40 parallel to SN 46.14 independently names the investigation factor within the individual repeated-cultivation formula. D 340 preserves the D 6/SĀ 727 sickbed recitation and verse in a later Karmaśataka narrative; this is an aligned witness, not an independent transmission school. The other 108 candidates have a later-work or systematic-scope decision rather than being counted as early evidence; D 317 corresponds to ARV 18 (S007), and D 287 is a distinct systematic exposition. Near-factor cues are not proof of a named factor. This is a bounded historical-scope judgment, not a full translation of the later texts or universal negative claim about embedded early quotations.",
   "normalization": "NFC; remove line/folio markers and whitespace, normalize ༌ to ་; search as literal strings across joined tagged lines; retain match start folio/line. Near context: 250 characters before and 300 after match; flag if contains བྱང་ཆུབ་ཀྱི་ཡན་ལག or བྱང་ཆུབ་ཡན་ལག. Not a complete semantic or historical corpus search.",
   "forms": {
     "long": "ཆོས་རབ་ཏུ་རྣམ་པར་འབྱེད་པ",
@@ -13,1124 +13,1919 @@
   },
   "records": [
     {
+      "id": "KG-001",
+      "toh": 6,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/010-tagged.txt#L3",
       "volume": 11,
       "line": 4170,
       "folio": "262a.3",
       "form": "long",
       "factor_context": true,
+      "context_cues": [
+        "seclusion",
+        "dispassion",
+        "cessation",
+        "relinquishment",
+        "Ananda"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/011-tagged.txt#L4170",
       "status": "direct-early-discourse-locus-reviewed",
-      "decision": "DVC-T015"
+      "decision": "DVC-T015",
+      "note": "D 6, Ānanda recitation; long form and abbreviated verse."
     },
     {
+      "id": "KG-002",
+      "toh": 6,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/010-tagged.txt#L3",
       "volume": 11,
       "line": 3708,
       "folio": "233a.5",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "seclusion",
+        "dispassion",
+        "cessation",
+        "relinquishment",
+        "bhikṣu"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/011-tagged.txt#L3708",
       "status": "direct-early-discourse-locus-reviewed",
-      "decision": "DVC-T014"
+      "decision": "DVC-T014",
+      "note": "D 6, seven factors of non-decline; shortened form."
     },
     {
+      "id": "KG-003",
+      "toh": 8,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/014-tagged.txt#L3",
       "volume": 16,
       "line": 2933,
       "folio": "184b.6",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "bodhisattva"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/016-tagged.txt#L2933",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Prajñāpāramitā corpus; later textual setting, not independently established as an early discourse locus."
     },
     {
+      "id": "KG-004",
+      "toh": 8,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/014-tagged.txt#L3",
       "volume": 16,
       "line": 2937,
       "folio": "185a.2",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "bodhisattva",
+        "perfection",
+        "seclusion",
+        "dispassion",
+        "cessation",
+        "relinquishment"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/016-tagged.txt#L2937",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Prajñāpāramitā corpus; later textual setting, not independently established as an early discourse locus."
     },
     {
+      "id": "KG-005",
+      "toh": 8,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/014-tagged.txt#L3",
       "volume": 16,
       "line": 2938,
       "folio": "185a.3",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "bodhisattva",
+        "perfection",
+        "seclusion",
+        "dispassion",
+        "cessation",
+        "relinquishment"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/016-tagged.txt#L2938",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Prajñāpāramitā corpus; later textual setting, not independently established as an early discourse locus."
     },
     {
+      "id": "KG-006",
+      "toh": 8,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/014-tagged.txt#L3",
       "volume": 25,
       "line": 670,
       "folio": "43a.7",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/025-tagged.txt#L670",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Prajñāpāramitā corpus; later textual setting, not independently established as an early discourse locus."
     },
     {
+      "id": "KG-007",
+      "toh": 9,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/026-tagged.txt#L3",
       "volume": 26,
       "line": 3800,
       "folio": "239a.1",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "bodhisattva",
+        "seclusion",
+        "dispassion",
+        "cessation",
+        "relinquishment"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/026-tagged.txt#L3800",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Prajñāpāramitā corpus; later textual setting, not independently established as an early discourse locus."
     },
     {
+      "id": "KG-008",
+      "toh": 9,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/026-tagged.txt#L3",
       "volume": 28,
       "line": 3627,
       "folio": "228a.4",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/028-tagged.txt#L3627",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Prajñāpāramitā corpus; later textual setting, not independently established as an early discourse locus."
     },
     {
+      "id": "KG-009",
+      "toh": 10,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/029-tagged.txt#L3",
       "volume": 29,
       "line": 2538,
       "folio": "160a.3",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "bodhisattva",
+        "seclusion",
+        "dispassion",
+        "cessation",
+        "relinquishment"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/029-tagged.txt#L2538",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Prajñāpāramitā corpus; later textual setting, not independently established as an early discourse locus."
     },
     {
+      "id": "KG-010",
+      "toh": 11,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/031-tagged.txt#L3282",
       "volume": 31,
       "line": 3343,
       "folio": "5a.6",
       "form": "long",
       "factor_context": true,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/031-tagged.txt#L3343",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Prajñāpāramitā corpus; later textual setting, not independently established as an early discourse locus."
     },
     {
+      "id": "KG-011",
+      "toh": 10,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/029-tagged.txt#L3",
       "volume": 31,
       "line": 1142,
       "folio": "72b.7",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/031-tagged.txt#L1142",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Prajñāpāramitā corpus; later textual setting, not independently established as an early discourse locus."
     },
     {
+      "id": "KG-012",
+      "toh": 11,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/031-tagged.txt#L3282",
       "volume": 31,
       "line": 4566,
       "folio": "81b.5",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "bodhisattva",
+        "seclusion",
+        "dispassion"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/031-tagged.txt#L4566",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Prajñāpāramitā corpus; later textual setting, not independently established as an early discourse locus."
     },
     {
+      "id": "KG-013",
+      "toh": 11,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/031-tagged.txt#L3282",
       "volume": 31,
       "line": 4567,
       "folio": "81b.6",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "bodhisattva",
+        "seclusion",
+        "dispassion",
+        "cessation",
+        "relinquishment"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/031-tagged.txt#L4567",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Prajñāpāramitā corpus; later textual setting, not independently established as an early discourse locus."
     },
     {
+      "id": "KG-014",
+      "toh": 10,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/029-tagged.txt#L3",
       "volume": 31,
       "line": 2499,
       "folio": "157b.4",
       "form": "short-dbye",
       "factor_context": false,
+      "context_cues": [
+        "bodhisattva",
+        "perfection"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/031-tagged.txt#L2499",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Prajñāpāramitā corpus; later textual setting, not independently established as an early discourse locus. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-015",
+      "toh": 10,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/029-tagged.txt#L3",
       "volume": 31,
       "line": 2501,
       "folio": "157b.6",
       "form": "short-dbye",
       "factor_context": false,
+      "context_cues": [
+        "bodhisattva",
+        "perfection"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/031-tagged.txt#L2501",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Prajñāpāramitā corpus; later textual setting, not independently established as an early discourse locus. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-016",
+      "toh": 11,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/031-tagged.txt#L3282",
       "volume": 32,
       "line": 3754,
       "folio": "236a.3",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/032-tagged.txt#L3754",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Prajñāpāramitā corpus; later textual setting, not independently established as an early discourse locus."
     },
     {
+      "id": "KG-017",
+      "toh": 40,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/034-tagged.txt#L4480",
       "volume": 34,
       "line": 4485,
       "folio": "281b.6",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "Kasyapa"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/034-tagged.txt#L4485",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "direct-early-discourse-locus-reviewed",
+      "decision": "DVC-T017",
+      "note": "D 40, Mahākāśyapasūtra, directly parallel to SN 46.14; individual investigation factor followed by outcome of repeated cultivation. Name crosses 281b.6–7."
     },
     {
+      "id": "KG-018",
+      "toh": 44,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/035-tagged.txt#L3",
       "volume": 35,
       "line": 3357,
       "folio": "211a.6",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "emptiness"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/035-tagged.txt#L3357",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Buddhāvataṃsaka corpus; later Mahāyāna setting, not independently established as an early discourse locus."
     },
     {
+      "id": "KG-019",
+      "toh": 44,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/035-tagged.txt#L3",
       "volume": 35,
       "line": 4634,
       "folio": "291a.3",
       "form": "short-rnam",
       "factor_context": false,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/035-tagged.txt#L4634",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Buddhāvataṃsaka corpus; later Mahāyāna setting, not independently established as an early discourse locus. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-020",
+      "toh": 44,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/035-tagged.txt#L3",
       "volume": 35,
       "line": 4721,
       "folio": "296b.2",
       "form": "short-rnam",
       "factor_context": false,
+      "context_cues": [
+        "bodhisattva",
+        "marks",
+        "all-dharmas"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/035-tagged.txt#L4721",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Buddhāvataṃsaka corpus; later Mahāyāna setting, not independently established as an early discourse locus. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-021",
+      "toh": 44,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/035-tagged.txt#L3",
       "volume": 36,
       "line": 3276,
       "folio": "206a.5",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "seclusion",
+        "dispassion",
+        "cessation"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/036-tagged.txt#L3276",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Buddhāvataṃsaka corpus; later Mahāyāna setting, not independently established as an early discourse locus."
     },
     {
+      "id": "KG-022",
+      "toh": 44,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/035-tagged.txt#L3",
       "volume": 37,
       "line": 3712,
       "folio": "233b.1",
       "form": "long",
       "factor_context": false,
+      "context_cues": [
+        "dharmadhatu",
+        "all-dharmas"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/037-tagged.txt#L3712",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Buddhāvataṃsaka corpus; later Mahāyāna setting, not independently established as an early discourse locus. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-023",
+      "toh": 44,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/035-tagged.txt#L3",
       "volume": 38,
       "line": 1627,
       "folio": "103a.4",
       "form": "short-rnam",
       "factor_context": false,
+      "context_cues": [
+        "bodhisattva"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/038-tagged.txt#L1627",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Buddhāvataṃsaka corpus; later Mahāyāna setting, not independently established as an early discourse locus. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-024",
+      "toh": 46,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/039-tagged.txt#L704",
       "volume": 39,
       "line": 961,
       "folio": "61b.2",
       "form": "short-dbye",
       "factor_context": false,
+      "context_cues": [
+        "bodhisattva"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/039-tagged.txt#L961",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Mahāratnakūṭa collection; named chapter or continuation identified from tag and title. Later Mahāyāna setting, no independently established early discourse quotation at this locus. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-025",
+      "toh": 56,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/040-tagged.txt#L4064",
       "volume": 41,
       "line": 509,
       "folio": "33a.6",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/041-tagged.txt#L509",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Mahāratnakūṭa collection; named chapter or continuation identified from tag and title. Later Mahāyāna setting, no independently established early discourse quotation at this locus."
     },
     {
+      "id": "KG-026",
+      "toh": 56,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/040-tagged.txt#L4064",
       "volume": 41,
       "line": 2892,
       "folio": "181a.5",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "bodhisattva",
+        "perfection",
+        "Sariputra"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/041-tagged.txt#L2892",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Mahāratnakūṭa collection; named chapter or continuation identified from tag and title. Later Mahāyāna setting, no independently established early discourse quotation at this locus."
     },
     {
+      "id": "KG-027",
+      "toh": 56,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/040-tagged.txt#L4064",
       "volume": 41,
       "line": 2894,
       "folio": "181a.7",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "bodhisattva",
+        "marks",
+        "all-dharmas",
+        "Sariputra"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/041-tagged.txt#L2894",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Mahāratnakūṭa collection; named chapter or continuation identified from tag and title. Later Mahāyāna setting, no independently established early discourse quotation at this locus."
     },
     {
+      "id": "KG-028",
+      "toh": 56,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/040-tagged.txt#L4064",
       "volume": 41,
       "line": 2896,
       "folio": "181b.1",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "marks",
+        "all-dharmas"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/041-tagged.txt#L2896",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Mahāratnakūṭa collection; named chapter or continuation identified from tag and title. Later Mahāyāna setting, no independently established early discourse quotation at this locus."
     },
     {
+      "id": "KG-029",
+      "toh": 56,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/040-tagged.txt#L4064",
       "volume": 41,
       "line": 2898,
       "folio": "181b.3",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/041-tagged.txt#L2898",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Mahāratnakūṭa collection; named chapter or continuation identified from tag and title. Later Mahāyāna setting, no independently established early discourse quotation at this locus."
     },
     {
+      "id": "KG-030",
+      "toh": 56,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/040-tagged.txt#L4064",
       "volume": 41,
       "line": 2899,
       "folio": "181b.4",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/041-tagged.txt#L2899",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Mahāratnakūṭa collection; named chapter or continuation identified from tag and title. Later Mahāyāna setting, no independently established early discourse quotation at this locus."
     },
     {
+      "id": "KG-031",
+      "toh": 61,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/042-tagged.txt#L2672",
       "volume": 42,
       "line": 2755,
       "folio": "173b.4",
       "form": "long",
       "factor_context": false,
+      "context_cues": [
+        "sūtra"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/042-tagged.txt#L2755",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Mahāratnakūṭa collection; named chapter or continuation identified from tag and title. Later Mahāyāna setting, no independently established early discourse quotation at this locus. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-032",
+      "toh": 63,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/042-tagged.txt#L4094",
       "volume": 42,
       "line": 4438,
       "folio": "278b.7",
       "form": "long",
       "factor_context": false,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/042-tagged.txt#L4438",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Mahāratnakūṭa collection; named chapter or continuation identified from tag and title. Later Mahāyāna setting, no independently established early discourse quotation at this locus. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-033",
+      "toh": 79,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/043-tagged.txt#L4245",
       "volume": 43,
       "line": 4469,
       "folio": "280b.6",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "all-dharmas"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/043-tagged.txt#L4469",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Mahāratnakūṭa collection; named chapter or continuation identified from tag and title. Later Mahāyāna setting, no independently established early discourse quotation at this locus."
     },
     {
+      "id": "KG-034",
+      "toh": 67,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/043-tagged.txt#L1064",
       "volume": 43,
       "line": 1634,
       "folio": "103b.3",
       "form": "short-dbye",
       "factor_context": false,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/043-tagged.txt#L1634",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Mahāratnakūṭa collection; named chapter or continuation identified from tag and title. Later Mahāyāna setting, no independently established early discourse quotation at this locus. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-035",
+      "toh": 87,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/044-tagged.txt#L1888",
       "volume": 44,
       "line": 2061,
       "folio": "130a.6",
       "form": "long",
       "factor_context": false,
+      "context_cues": [
+        "bodhisattva",
+        "Kasyapa"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/044-tagged.txt#L2061",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Mahāratnakūṭa collection; named chapter or continuation identified from tag and title. Later Mahāyāna setting, no independently established early discourse quotation at this locus. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-036",
+      "toh": 91,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/044-tagged.txt#L3336",
       "volume": 44,
       "line": 3746,
       "folio": "235b.3",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "bodhisattva"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/044-tagged.txt#L3746",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Mahāratnakūṭa collection; named chapter or continuation identified from tag and title. Later Mahāyāna setting, no independently established early discourse quotation at this locus."
     },
     {
+      "id": "KG-037",
+      "toh": 91,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/044-tagged.txt#L3336",
       "volume": 44,
       "line": 3747,
       "folio": "235b.4",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/044-tagged.txt#L3747",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Mahāratnakūṭa collection; named chapter or continuation identified from tag and title. Later Mahāyāna setting, no independently established early discourse quotation at this locus."
     },
     {
+      "id": "KG-038",
+      "toh": 91,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/044-tagged.txt#L3336",
       "volume": 44,
       "line": 3748,
       "folio": "235b.5",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/044-tagged.txt#L3748",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Mahāratnakūṭa collection; named chapter or continuation identified from tag and title. Later Mahāyāna setting, no independently established early discourse quotation at this locus."
     },
     {
+      "id": "KG-039",
+      "toh": 91,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/044-tagged.txt#L3336",
       "volume": 44,
       "line": 3753,
       "folio": "236a.2",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/044-tagged.txt#L3753",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Mahāratnakūṭa collection; named chapter or continuation identified from tag and title. Later Mahāyāna setting, no independently established early discourse quotation at this locus."
     },
     {
+      "id": "KG-040",
+      "toh": 91,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/044-tagged.txt#L3336",
       "volume": 44,
       "line": 3756,
       "folio": "236a.5",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "all-dharmas"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/044-tagged.txt#L3756",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Mahāratnakūṭa collection; named chapter or continuation identified from tag and title. Later Mahāyāna setting, no independently established early discourse quotation at this locus."
     },
     {
+      "id": "KG-041",
+      "toh": 94,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/045-tagged.txt#L3",
       "volume": 45,
       "line": 275,
       "folio": "18b.4",
       "form": "long",
       "factor_context": false,
+      "context_cues": [
+        "bodhisattva"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/045-tagged.txt#L275",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Bhadrakalpikasūtra; bodhisattva/perfection framework across the grouped passage; no independently established early discourse quotation. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-042",
+      "toh": 94,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/045-tagged.txt#L3",
       "volume": 45,
       "line": 715,
       "folio": "46a.4",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "bodhisattva",
+        "perfection"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/045-tagged.txt#L715",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Bhadrakalpikasūtra; bodhisattva/perfection framework across the grouped passage; no independently established early discourse quotation."
     },
     {
+      "id": "KG-043",
+      "toh": 94,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/045-tagged.txt#L3",
       "volume": 45,
       "line": 872,
       "folio": "56a.1",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "perfection"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/045-tagged.txt#L872",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Bhadrakalpikasūtra; bodhisattva/perfection framework across the grouped passage; no independently established early discourse quotation."
     },
     {
+      "id": "KG-044",
+      "toh": 94,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/045-tagged.txt#L3",
       "volume": 45,
       "line": 1054,
       "folio": "67a.7",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "perfection"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/045-tagged.txt#L1054",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Bhadrakalpikasūtra; bodhisattva/perfection framework across the grouped passage; no independently established early discourse quotation."
     },
     {
+      "id": "KG-045",
+      "toh": 94,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/045-tagged.txt#L3",
       "volume": 45,
       "line": 1176,
       "folio": "75a.1",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "perfection"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/045-tagged.txt#L1176",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Bhadrakalpikasūtra; bodhisattva/perfection framework across the grouped passage; no independently established early discourse quotation."
     },
     {
+      "id": "KG-046",
+      "toh": 94,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/045-tagged.txt#L3",
       "volume": 45,
       "line": 1176,
       "folio": "75a.1",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "perfection"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/045-tagged.txt#L1176",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Bhadrakalpikasūtra; bodhisattva/perfection framework across the grouped passage; no independently established early discourse quotation."
     },
     {
+      "id": "KG-047",
+      "toh": 94,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/045-tagged.txt#L3",
       "volume": 45,
       "line": 1177,
       "folio": "75a.2",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "perfection"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/045-tagged.txt#L1177",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Bhadrakalpikasūtra; bodhisattva/perfection framework across the grouped passage; no independently established early discourse quotation."
     },
     {
+      "id": "KG-048",
+      "toh": 94,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/045-tagged.txt#L3",
       "volume": 45,
       "line": 1177,
       "folio": "75a.2",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "perfection"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/045-tagged.txt#L1177",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Bhadrakalpikasūtra; bodhisattva/perfection framework across the grouped passage; no independently established early discourse quotation."
     },
     {
+      "id": "KG-049",
+      "toh": 94,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/045-tagged.txt#L3",
       "volume": 45,
       "line": 1177,
       "folio": "75a.2",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "perfection"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/045-tagged.txt#L1177",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Bhadrakalpikasūtra; bodhisattva/perfection framework across the grouped passage; no independently established early discourse quotation."
     },
     {
+      "id": "KG-050",
+      "toh": 94,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/045-tagged.txt#L3",
       "volume": 45,
       "line": 1178,
       "folio": "75a.3",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "perfection"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/045-tagged.txt#L1178",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Bhadrakalpikasūtra; bodhisattva/perfection framework across the grouped passage; no independently established early discourse quotation."
     },
     {
+      "id": "KG-051",
+      "toh": 95,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/046-tagged.txt#L3",
       "volume": 46,
       "line": 1459,
       "folio": "92b.4",
       "form": "long",
       "factor_context": true,
+      "context_cues": [
+        "all-dharmas"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/046-tagged.txt#L1459",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Lalitavistara, skill in examining teaching in a catalogue of qualities; not a separately named early discourse."
     },
     {
+      "id": "KG-052",
+      "toh": 95,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/046-tagged.txt#L3",
       "volume": 46,
       "line": 318,
       "folio": "21a.7",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "all-dharmas"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/046-tagged.txt#L318",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Lalitavistara, factors as gates to illumination; this particular later catalogue is not an independently established early discourse locus."
     },
     {
+      "id": "KG-053",
+      "toh": 99,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/047-tagged.txt#L3",
       "volume": 47,
       "line": 3699,
       "folio": "232b.4",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/047-tagged.txt#L3699",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Named Mahāyāna sūtra or dhāraṇī, identified from local title marker; candidate is not independently established as an early discourse quotation."
     },
     {
+      "id": "KG-054",
+      "toh": 99,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/047-tagged.txt#L3",
       "volume": 47,
       "line": 3699,
       "folio": "232b.4",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/047-tagged.txt#L3699",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Named Mahāyāna sūtra or dhāraṇī, identified from local title marker; candidate is not independently established as an early discourse quotation."
     },
     {
+      "id": "KG-055",
+      "toh": 101,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/048-tagged.txt#L3",
       "volume": 48,
       "line": 1904,
       "folio": "120b.1",
       "form": "long",
       "factor_context": false,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/048-tagged.txt#L1904",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Named Mahāyāna sūtra or dhāraṇī, identified from local title marker; candidate is not independently established as an early discourse quotation. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-056",
+      "toh": 101,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/048-tagged.txt#L3",
       "volume": 48,
       "line": 1905,
       "folio": "120b.2",
       "form": "long",
       "factor_context": false,
+      "context_cues": [
+        "emptiness"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/048-tagged.txt#L1905",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Named Mahāyāna sūtra or dhāraṇī, identified from local title marker; candidate is not independently established as an early discourse quotation. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-057",
+      "toh": 119,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/052-tagged.txt#L3",
       "volume": 52,
       "line": 3285,
       "folio": "206b.6",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/052-tagged.txt#L3285",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Mahāyāna Mahāparinirvāṇasūtra, not the early parinirvāṇa text of D 6; passage enumerates factors in later path/meditation classifications, no independently aligned early discourse quotation."
     },
     {
+      "id": "KG-058",
+      "toh": 119,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/052-tagged.txt#L3",
       "volume": 53,
       "line": 2362,
       "folio": "149a.3",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "cessation"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/053-tagged.txt#L2362",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Mahāyāna Mahāparinirvāṇasūtra, not the early parinirvāṇa text of D 6; passage enumerates factors in later path/meditation classifications, no independently aligned early discourse quotation."
     },
     {
+      "id": "KG-059",
+      "toh": 129,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/055-tagged.txt#L2771",
       "volume": 55,
       "line": 3222,
       "folio": "202b.7",
       "form": "long",
       "factor_context": true,
+      "context_cues": [
+        "dharmadhatu"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/055-tagged.txt#L3222",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Named Mahāyāna sūtra or dhāraṇī, identified from local title marker; candidate is not independently established as an early discourse quotation."
     },
     {
+      "id": "KG-060",
+      "toh": 127,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/055-tagged.txt#L3",
       "volume": 55,
       "line": 2602,
       "folio": "164a.3",
       "form": "short-rab",
       "factor_context": false,
+      "context_cues": [
+        "all-dharmas"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/055-tagged.txt#L2602",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Named Mahāyāna sūtra or dhāraṇī, identified from local title marker; candidate is not independently established as an early discourse quotation. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-061",
+      "toh": 127,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/055-tagged.txt#L3",
       "volume": 55,
       "line": 56,
       "folio": "5a.1",
       "form": "short-dbye",
       "factor_context": false,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/055-tagged.txt#L56",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Named Mahāyāna sūtra or dhāraṇī, identified from local title marker; candidate is not independently established as an early discourse quotation. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-062",
+      "toh": 139,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/056-tagged.txt#L4424",
       "volume": 56,
       "line": 4608,
       "folio": "289b.1",
       "form": "short-dbye",
       "factor_context": false,
+      "context_cues": [
+        "bodhisattva",
+        "all-dharmas",
+        "Manjusri"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/056-tagged.txt#L4608",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Named Mahāyāna sūtra or dhāraṇī, identified from local title marker; candidate is not independently established as an early discourse quotation. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-063",
+      "toh": 144,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/057-tagged.txt#L85",
       "volume": 57,
       "line": 257,
       "folio": "17b.2",
       "form": "long",
       "factor_context": false,
+      "context_cues": [
+        "bodhisattva"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/057-tagged.txt#L257",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Named Mahāyāna sūtra or dhāraṇī, identified from local title marker; candidate is not independently established as an early discourse quotation. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-064",
+      "toh": 144,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/057-tagged.txt#L85",
       "volume": 57,
       "line": 258,
       "folio": "17b.3",
       "form": "long",
       "factor_context": false,
+      "context_cues": [
+        "bodhisattva"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/057-tagged.txt#L258",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Named Mahāyāna sūtra or dhāraṇī, identified from local title marker; candidate is not independently established as an early discourse quotation. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-065",
+      "toh": 147,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/057-tagged.txt#L2248",
       "volume": 57,
       "line": 2555,
       "folio": "161a.4",
       "form": "short-rab",
       "factor_context": true,
+      "context_cues": [
+        "bodhisattva"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/057-tagged.txt#L2555",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Named Mahāyāna sūtra or dhāraṇī, identified from local title marker; candidate is not independently established as an early discourse quotation."
     },
     {
+      "id": "KG-066",
+      "toh": 147,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/057-tagged.txt#L2248",
       "volume": 57,
       "line": 3531,
       "folio": "222a.4",
       "form": "short-rab",
       "factor_context": false,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/057-tagged.txt#L3531",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Named Mahāyāna sūtra or dhāraṇī, identified from local title marker; candidate is not independently established as an early discourse quotation. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-067",
+      "toh": 147,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/057-tagged.txt#L2248",
       "volume": 57,
       "line": 3246,
       "folio": "204a.7",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/057-tagged.txt#L3246",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Named Mahāyāna sūtra or dhāraṇī, identified from local title marker; candidate is not independently established as an early discourse quotation."
     },
     {
+      "id": "KG-068",
+      "toh": 148,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/057-tagged.txt#L3864",
       "volume": 57,
       "line": 4427,
       "folio": "278a.4",
       "form": "short-rnam",
       "factor_context": false,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/057-tagged.txt#L4427",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Named Mahāyāna sūtra or dhāraṇī, identified from local title marker; candidate is not independently established as an early discourse quotation. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-069",
+      "toh": 152,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/058-tagged.txt#L3",
       "volume": 58,
       "line": 1019,
       "folio": "65a.4",
       "form": "long",
       "factor_context": false,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/058-tagged.txt#L1019",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Named Mahāyāna sūtra or dhāraṇī, identified from local title marker; candidate is not independently established as an early discourse quotation. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-070",
+      "toh": 152,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/058-tagged.txt#L3",
       "volume": 58,
       "line": 1461,
       "folio": "92b.6",
       "form": "long",
       "factor_context": false,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/058-tagged.txt#L1461",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Named Mahāyāna sūtra or dhāraṇī, identified from local title marker; candidate is not independently established as an early discourse quotation. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-071",
+      "toh": 156,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/058-tagged.txt#L3272",
       "volume": 58,
       "line": 3586,
       "folio": "225b.3",
       "form": "long",
       "factor_context": true,
+      "context_cues": [
+        "all-dharmas",
+        "sūtra"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/058-tagged.txt#L3586",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Named Mahāyāna sūtra or dhāraṇī, identified from local title marker; candidate is not independently established as an early discourse quotation."
     },
     {
+      "id": "KG-072",
+      "toh": 157,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/058-tagged.txt#L4040",
       "volume": 58,
       "line": 4121,
       "folio": "259a.2",
       "form": "long",
       "factor_context": false,
+      "context_cues": [
+        "bodhisattva"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/058-tagged.txt#L4121",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Named Mahāyāna sūtra or dhāraṇī, identified from local title marker; candidate is not independently established as an early discourse quotation. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-073",
+      "toh": 152,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/058-tagged.txt#L3",
       "volume": 58,
       "line": 299,
       "folio": "20a.4",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "all-dharmas"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/058-tagged.txt#L299",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Named Mahāyāna sūtra or dhāraṇī, identified from local title marker; candidate is not independently established as an early discourse quotation."
     },
     {
+      "id": "KG-074",
+      "toh": 152,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/058-tagged.txt#L3",
       "volume": 58,
       "line": 1827,
       "folio": "115b.4",
       "form": "short-dbye",
       "factor_context": false,
+      "context_cues": [
+        "bodhisattva"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/058-tagged.txt#L1827",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Named Mahāyāna sūtra or dhāraṇī, identified from local title marker; candidate is not independently established as an early discourse quotation. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-075",
+      "toh": 160,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/059-tagged.txt#L344",
       "volume": 59,
       "line": 1537,
       "folio": "97b.2",
       "form": "short-rab",
       "factor_context": false,
+      "context_cues": [
+        "Manjusri",
+        "sūtra"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/059-tagged.txt#L1537",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Named Mahāyāna sūtra or dhāraṇī, identified from local title marker; candidate is not independently established as an early discourse quotation. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-076",
+      "toh": 160,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/059-tagged.txt#L344",
       "volume": 59,
       "line": 442,
       "folio": "29a.3",
       "form": "short-rnam",
       "factor_context": false,
+      "context_cues": [
+        "perfection"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/059-tagged.txt#L442",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Named Mahāyāna sūtra or dhāraṇī, identified from local title marker; candidate is not independently established as an early discourse quotation. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-077",
+      "toh": 175,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/060-tagged.txt#L1240",
       "volume": 60,
       "line": 1586,
       "folio": "100b.3",
       "form": "long",
       "factor_context": false,
+      "context_cues": [
+        "emptiness",
+        "marks"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/060-tagged.txt#L1586",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Akṣayamatinirdeśa; Mahāyāna teaching in its own exposition, not independently established as an early quotation. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-078",
+      "toh": 175,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/060-tagged.txt#L1240",
       "volume": 60,
       "line": 1745,
       "folio": "110b.2",
       "form": "long",
       "factor_context": true,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/060-tagged.txt#L1745",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Akṣayamatinirdeśa; Mahāyāna teaching in its own exposition, not independently established as an early quotation."
     },
     {
+      "id": "KG-079",
+      "toh": 180,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/060-tagged.txt#L4248",
       "volume": 60,
       "line": 4425,
       "folio": "278a.2",
       "form": "short-rab",
       "factor_context": true,
+      "context_cues": [
+        "all-dharmas",
+        "Manjusri"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/060-tagged.txt#L4425",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Mañjuśrī dialogue on non-arising of all dharmas; explicitly reinterprets discernment in non-apprehension framework. Not an early-discourse definition."
     },
     {
+      "id": "KG-080",
+      "toh": 174,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/060-tagged.txt#L99",
       "volume": 60,
       "line": 297,
       "folio": "20a.2",
       "form": "short-rnam",
       "factor_context": false,
+      "context_cues": [
+        "bodhisattva",
+        "marks",
+        "all-dharmas"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/060-tagged.txt#L297",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Lokadhara question discourse; local context addresses bodhisattva/qualities and has no near awakening-factor cue. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-081",
+      "toh": 175,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/060-tagged.txt#L1240",
       "volume": 60,
       "line": 2609,
       "folio": "164b.2",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "bodhisattva"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/060-tagged.txt#L2609",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Akṣayamatinirdeśa; Mahāyāna teaching in its own exposition, not independently established as an early quotation."
     },
     {
+      "id": "KG-082",
+      "toh": 175,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/060-tagged.txt#L1240",
       "volume": 60,
       "line": 2612,
       "folio": "164b.5",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "marks",
+        "all-dharmas"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/060-tagged.txt#L2612",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Akṣayamatinirdeśa; Mahāyāna teaching in its own exposition, not independently established as an early quotation."
     },
     {
+      "id": "KG-083",
+      "toh": 175,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/060-tagged.txt#L1240",
       "volume": 60,
       "line": 2614,
       "folio": "164b.7",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/060-tagged.txt#L2614",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Akṣayamatinirdeśa; Mahāyāna teaching in its own exposition, not independently established as an early quotation."
     },
     {
+      "id": "KG-084",
+      "toh": 175,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/060-tagged.txt#L1240",
       "volume": 60,
       "line": 2614,
       "folio": "164b.7",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/060-tagged.txt#L2614",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Akṣayamatinirdeśa; Mahāyāna teaching in its own exposition, not independently established as an early quotation."
     },
     {
+      "id": "KG-085",
+      "toh": 178,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/060-tagged.txt#L3828",
       "volume": 60,
       "line": 3875,
       "folio": "243b.4",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "all-dharmas",
+        "Manjusri"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/060-tagged.txt#L3875",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Bodhipakṣanirdeśa; Mañjuśrī dialogue, distinct Mahāyāna exposition, not an independently established early discourse passage."
     },
     {
+      "id": "KG-086",
+      "toh": 201,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/062-tagged.txt#L3",
       "volume": 62,
       "line": 259,
       "folio": "17b.4",
       "form": "long",
       "factor_context": true,
+      "context_cues": [
+        "all-dharmas"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/062-tagged.txt#L259",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Named Mahāyāna sūtra or dhāraṇī, identified from local title marker; candidate is not independently established as an early discourse quotation."
     },
     {
+      "id": "KG-087",
+      "toh": 201,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/062-tagged.txt#L3",
       "volume": 62,
       "line": 259,
       "folio": "17b.4",
       "form": "long",
       "factor_context": true,
+      "context_cues": [
+        "all-dharmas"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/062-tagged.txt#L259",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Named Mahāyāna sūtra or dhāraṇī, identified from local title marker; candidate is not independently established as an early discourse quotation."
     },
     {
+      "id": "KG-088",
+      "toh": 201,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/062-tagged.txt#L3",
       "volume": 62,
       "line": 259,
       "folio": "17b.4",
       "form": "long",
       "factor_context": true,
+      "context_cues": [
+        "all-dharmas"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/062-tagged.txt#L259",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Named Mahāyāna sūtra or dhāraṇī, identified from local title marker; candidate is not independently established as an early discourse quotation."
     },
     {
+      "id": "KG-089",
+      "toh": 201,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/062-tagged.txt#L3",
       "volume": 62,
       "line": 494,
       "folio": "32a.7",
       "form": "short-dbye",
       "factor_context": false,
+      "context_cues": [
+        "bodhisattva",
+        "all-dharmas",
+        "Manjusri"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/062-tagged.txt#L494",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Named Mahāyāna sūtra or dhāraṇī, identified from local title marker; candidate is not independently established as an early discourse quotation. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-090",
+      "toh": 220,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/063-tagged.txt#L3",
       "volume": 63,
       "line": 1168,
       "folio": "74b.1",
       "form": "long",
       "factor_context": false,
+      "context_cues": [
+        "Ananda"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/063-tagged.txt#L1168",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Named Mahāyāna sūtra or dhāraṇī, identified from local title marker; candidate is not independently established as an early discourse quotation. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-091",
+      "toh": 284,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/068-tagged.txt#L890",
       "volume": 68,
       "line": 1204,
       "folio": "76b.5",
       "form": "short-rnam",
       "factor_context": false,
+      "context_cues": [
+        "bodhisattva"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/068-tagged.txt#L1204",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Triskandha Mahāyāna text, candidate in a bodhisattva context without a near awakening-factor cue. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-092",
+      "toh": 287,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/068-tagged.txt#L1288",
       "volume": 69,
       "line": 3876,
       "folio": "243b.5",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "marks"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/069-tagged.txt#L3876",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Saddharmasmṛtyupasthāna, later systematic exposition of characteristics of each factor; the separate wisdom gloss at 245a.5 is not the factor name. No independent early discourse quotation established here."
     },
     {
+      "id": "KG-093",
+      "toh": 287,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/068-tagged.txt#L1288",
       "volume": 69,
       "line": 3878,
       "folio": "243b.7",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "marks"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/069-tagged.txt#L3878",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Saddharmasmṛtyupasthāna, later systematic exposition of characteristics of each factor; the separate wisdom gloss at 245a.5 is not the factor name. No independent early discourse quotation established here."
     },
     {
+      "id": "KG-094",
+      "toh": 287,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/068-tagged.txt#L1288",
       "volume": 69,
       "line": 3880,
       "folio": "244a.1",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "marks"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/069-tagged.txt#L3880",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Saddharmasmṛtyupasthāna, later systematic exposition of characteristics of each factor; the separate wisdom gloss at 245a.5 is not the factor name. No independent early discourse quotation established here."
     },
     {
+      "id": "KG-095",
+      "toh": 287,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/068-tagged.txt#L1288",
       "volume": 69,
       "line": 3900,
       "folio": "245a.5",
       "form": "short-rnam",
       "factor_context": false,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/069-tagged.txt#L3900",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Saddharmasmṛtyupasthāna, later systematic exposition of characteristics of each factor; the separate wisdom gloss at 245a.5 is not the factor name. No independent early discourse quotation established here. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-096",
+      "toh": 317,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/072-tagged.txt#L2707",
       "volume": 72,
       "line": 2857,
       "folio": "180a.2",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "seclusion",
+        "dispassion",
+        "cessation",
+        "relinquishment",
+        "bhikṣu"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/072-tagged.txt#L2857",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Arthaviniścaya, systematic practice catalogue; directly confirms the received formula as in ARV 18 (DVC-S007), but not separately established as an independent early discourse witness."
     },
     {
+      "id": "KG-097",
+      "toh": 340,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/073-tagged.txt#L3",
       "volume": 74,
       "line": 1901,
       "folio": "120a.6",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "seclusion",
+        "dispassion",
+        "cessation",
+        "relinquishment",
+        "Ananda"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/074-tagged.txt#L1901",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "direct-early-discourse-locus-reviewed",
+      "decision": "DVC-T016",
+      "note": "D 340, Karmaśataka, first of the two Śibi stories; embedded parallel of D 6 and SĀ 727, including recitation and verse. Later narrative setting; not a new independent school witness."
     },
     {
+      "id": "KG-098",
+      "toh": 369,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/077-tagged.txt#L3886",
       "volume": 77,
       "line": 4248,
       "folio": "269b.3",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/077-tagged.txt#L4248",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Tantra/ritual or later commentary corpus; excluded as independent early-discourse evidence on title and section provenance."
     },
     {
+      "id": "KG-099",
+      "toh": 369,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/077-tagged.txt#L3886",
       "volume": 77,
       "line": 4579,
       "folio": "290a.6",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/077-tagged.txt#L4579",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Tantra/ritual or later commentary corpus; excluded as independent early-discourse evidence on title and section provenance."
     },
     {
+      "id": "KG-100",
+      "toh": 369,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/077-tagged.txt#L3886",
       "volume": 77,
       "line": 5394,
       "folio": "341a.5",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/077-tagged.txt#L5394",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Tantra/ritual or later commentary corpus; excluded as independent early-discourse evidence on title and section provenance."
     },
     {
+      "id": "KG-101",
+      "toh": 381,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/079-tagged.txt#L1152",
       "volume": 79,
       "line": 1214,
       "folio": "77a.7",
       "form": "long",
       "factor_context": true,
+      "context_cues": [
+        "dispassion"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/079-tagged.txt#L1214",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Tantra/ritual or later commentary corpus; excluded as independent early-discourse evidence on title and section provenance."
     },
     {
+      "id": "KG-102",
+      "toh": 381,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/079-tagged.txt#L1152",
       "volume": 79,
       "line": 1217,
       "folio": "77b.2",
       "form": "short-rab",
       "factor_context": true,
+      "context_cues": [
+        "dispassion"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/079-tagged.txt#L1217",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Tantra/ritual or later commentary corpus; excluded as independent early-discourse evidence on title and section provenance."
     },
     {
+      "id": "KG-103",
+      "toh": 375,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/079-tagged.txt#L520",
       "volume": 79,
       "line": 531,
       "folio": "34b.4",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/079-tagged.txt#L531",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Tantra/ritual or later commentary corpus; excluded as independent early-discourse evidence on title and section provenance."
     },
     {
+      "id": "KG-104",
+      "toh": 375,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/079-tagged.txt#L520",
       "volume": 79,
       "line": 541,
       "folio": "35a.6",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/079-tagged.txt#L541",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Tantra/ritual or later commentary corpus; excluded as independent early-discourse evidence on title and section provenance."
     },
     {
+      "id": "KG-105",
+      "toh": 377,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/079-tagged.txt#L820",
       "volume": 79,
       "line": 924,
       "folio": "59a.5",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/079-tagged.txt#L924",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Tantra/ritual or later commentary corpus; excluded as independent early-discourse evidence on title and section provenance."
     },
     {
+      "id": "KG-106",
+      "toh": 450,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/082-tagged.txt#L3",
       "volume": 82,
       "line": 310,
       "folio": "20b.7",
       "form": "long",
       "factor_context": true,
+      "context_cues": [
+        "bodhisattva",
+        "emptiness",
+        "marks",
+        "all-dharmas"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/082-tagged.txt#L310",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Tantra/ritual or later commentary corpus; excluded as independent early-discourse evidence on title and section provenance."
     },
     {
+      "id": "KG-107",
+      "toh": 453,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/082-tagged.txt#L1624",
       "volume": 82,
       "line": 3981,
       "folio": "250a.6",
       "form": "long",
       "factor_context": true,
+      "context_cues": [
+        "marks"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/082-tagged.txt#L3981",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Tantra/ritual or later commentary corpus; excluded as independent early-discourse evidence on title and section provenance."
     },
     {
+      "id": "KG-108",
+      "toh": 490,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/086-tagged.txt#L3",
       "volume": 86,
       "line": 1133,
       "folio": "72a.6",
       "form": "short-rnam",
       "factor_context": true,
+      "context_cues": [
+        "nonarising",
+        "marks"
+      ],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/086-tagged.txt#L1133",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Tantra/ritual or later commentary corpus; excluded as independent early-discourse evidence on title and section provenance."
     },
     {
+      "id": "KG-109",
+      "toh": 810,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/096-tagged.txt#L3642",
       "volume": 96,
       "line": 3978,
       "folio": "250a.3",
       "form": "short-rnam",
       "factor_context": false,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/096-tagged.txt#L3978",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Tantra/ritual or later commentary corpus; excluded as independent early-discourse evidence on title and section provenance. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-110",
+      "toh": 829,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/097-tagged.txt#L1360",
       "volume": 97,
       "line": 1988,
       "folio": "125b.5",
       "form": "short-rnam",
       "factor_context": false,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/097-tagged.txt#L1988",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Tantra/ritual or later commentary corpus; excluded as independent early-discourse evidence on title and section provenance. No near awakening-factor cue in the lexical window; the term alone is not proof of the awakening factor."
     },
     {
+      "id": "KG-111",
+      "toh": 845,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/102-tagged.txt#L3",
       "volume": 102,
       "line": 5467,
       "folio": "343a.4",
       "form": "long",
       "factor_context": true,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/102-tagged.txt#L5467",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Tantra/ritual or later commentary corpus; excluded as independent early-discourse evidence on title and section provenance."
     },
     {
+      "id": "KG-112",
+      "toh": 845,
+      "title_marker": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/102-tagged.txt#L3",
       "volume": 102,
       "line": 7450,
       "folio": "466b.2",
       "form": "long",
       "factor_context": true,
+      "context_cues": [],
       "primary_url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/102-tagged.txt#L7450",
-      "status": "historical-scope-adjudication-open",
-      "decision": null
+      "status": "historical-scope-adjudicated",
+      "decision": "scope-only-not-independent-EBT",
+      "note": "Tantra/ritual or later commentary corpus; excluded as independent early-discourse evidence on title and section provenance."
+    }
+  ],
+  "unresolved_candidates": 0,
+  "counts": {
+    "direct_early_discourse_loci": 4,
+    "historical_scope_adjudicated": 108
+  },
+  "additional_aligned_verses": [
+    {
+      "toh": 6,
+      "ref": "DVC-T015"
+    },
+    {
+      "toh": 340,
+      "ref": "DVC-T016",
+      "source": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/074-tagged.txt#L1912-L1914"
     }
   ]
 }
