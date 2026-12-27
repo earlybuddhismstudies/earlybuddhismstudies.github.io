@@ -4,7 +4,7 @@ on:
     paths:
       - '.github/workflows/vocabulary-morphology.yml'
       - 'scripts/vocabulary_morphology.py'
-      - 'scripts/test_vocabulary_morphology.py'
+      - 'scripts/test_vocabulary_morphology.py'\n      - 'scripts/summarize-vocabulary-morphology.py'\n      - 'scripts/test_summarize_vocabulary_morphology.py'
       - 'scripts/build-corpus-index.py'
       - 'scripts/pali_pericopes.py'
       - 'scripts/definition_evidence.py'
@@ -23,7 +23,7 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/test_vocabulary_morphology.py
+      - run: |\n          python3 scripts/test_vocabulary_morphology.py\n          python3 scripts/test_summarize_vocabulary_morphology.py
       - name: Build EBS corpus from pinned Bilara
         run: |
           git init -q /tmp/bilara
