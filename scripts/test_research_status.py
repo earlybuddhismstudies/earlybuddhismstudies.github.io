@@ -31,7 +31,7 @@ class Evidence(unittest.TestCase):
         rows = json.loads((ROOT/'scripts/concept-reviews.json').read_text())
         item = next(r for r in rows if r.get('comparison',{}).get('id')==anchor)
         match = re.search(r'(?P<heading><h3 id="'+re.escape(anchor)+r'">[^<]+</h3>)\s*'
-                          r'(?P<figure><figure class="ebs-illustrated-passage">.*?</figure>)',
+                          r'(?P<figure><figure class="ebs-illustrated-passage(?: ebs-illustrated-passage--(?:stacked|compact))?">.*?</figure>)',
                           self.page, re.S)
         self.assertIsNotNone(match, 'Missing compact illustration fixture '+anchor)
         parts = dict(match.groupdict(), block=match[0])
@@ -76,8 +76,8 @@ class Evidence(unittest.TestCase):
 
     def test_compact_stacked_variant(self):
         item, parts = self.illustration('rain-on-dust')
-        stacked = parts['block'].replace('class="ebs-illustrated-passage"',
-                                        'class="ebs-illustrated-passage ebs-illustrated-passage--stacked"', 1)
+        stacked = re.sub(r'class="ebs-illustrated-passage(?: ebs-illustrated-passage--compact)?"',
+                         'class="ebs-illustrated-passage ebs-illustrated-passage--stacked"', parts['block'], count=1)
         self.assertEqual(stage(item,self.page.replace(parts['block'], stacked, 1)), 'finding')
 
     def test_compact_changes_require_review(self):

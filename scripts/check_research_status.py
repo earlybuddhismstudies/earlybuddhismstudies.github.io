@@ -49,7 +49,7 @@ def block(page, section, spec, pattern, editorial_pilot=False):
                 # Retain the heading, paragraph and inline links byte for byte.
                 body = re.sub(
                     r'(?P<heading><h3 id="[^"]+">[^<]+</h3>)\s*'
-                    r'<figure class="ebs-illustrated-passage(?: ebs-illustrated-passage--stacked)?">\s*'
+                    r'<figure class="ebs-illustrated-passage(?: ebs-illustrated-passage--(?:stacked|compact))?">\s*'
                     r'<div class="ebs-illustrated-passage__body">\s*'
                     r'<img class="ebs-illustrated-passage__image"(?:\s+[^<>]+)?>\s*'
                     r'(?P<paragraph><p>(?:[^<]|</?a\b[^<>]*>)*</p>)\s*'
