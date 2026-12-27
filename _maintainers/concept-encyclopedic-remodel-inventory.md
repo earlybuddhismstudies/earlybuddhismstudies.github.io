@@ -5,7 +5,7 @@ Index snapshot: 69 distinct study slugs on 2026-12-27; inspected at `710c103710b
 - **Remodeled in this pass**: nine pages, reviewed source-preserving reader composition and local checks; final responsive verification outstanding. Cittekaggatā and Vicāra inspected live at desktop; the first two deployment runs passed; follow-up grouping and latest changes awaiting final deployment verification at time of record.
 - **Prior checkpoint**: Samādhi and Sammāsamādhi, documented in the checkpoint; verification remains separate.
 - **Review existing**: current reader/profile indicators are not a certification; assess prior approved changes and avoid needless rewrites.
-- **Needs definition profile and editorial review**: existing evidence must be synthesized; do not generate unsupported definitions. 36 slugs are in the legacy migration list.
+- **Needs definition profile and editorial review**: existing evidence must be synthesized; do not generate unsupported definitions. 32 slugs are in the legacy migration list.
 
 | Concept | Slug | Definition profile | Reader status |
 |---|---|---|---|
@@ -45,13 +45,13 @@ Index snapshot: 69 distinct study slugs on 2026-12-27; inspected at `710c103710b
 | Nekkhamma | `nekkhamma` | Missing | Needs profile and editorial review |
 | Nibbāna | `nibbana` | Missing | Needs profile and editorial review |
 | Nimitta | `nimitta` | Missing | Needs profile and editorial review |
-| Nirodha | `nirodha` | Missing | Needs profile and editorial review |
+| Nirodha | `nirodha` | Present | Remodeled; 16 definition/usage families from existing evidence |
 | Nīvaraṇa | `nivarana` | Present | Remodeled; existing 55 teaching formulation groups mapped into 13 reader families |
 | Pāmojja | `pamojja` | Present | Review existing reader |
 | Paññā | `panna` | Present | Remodeled; existing long reader retained, shared styles and definition catalogue added |
 | Paritta | `paritta` | Missing | Needs profile and editorial review |
 | Passaddhi | `passaddhi` | Present | Review existing reader |
-| Paṭiccasamuppāda | `paticcasamuppada` | Missing | Needs profile and editorial review |
+| Paṭiccasamuppāda | `paticcasamuppada` | Present | Remodeled; 5 definition/usage families from existing evidence |
 | Phassa | `phassa` | Present | Remodeled; 10 definition/usage families from existing comparative records |
 | Pīti | `piti` | Present | Remodeled; existing 78 formulation groups mapped into 14 reader families |
 | Rakkhā | `rakkha` | Missing | Needs profile and editorial review |
@@ -68,8 +68,8 @@ Index snapshot: 69 distinct study slugs on 2026-12-27; inspected at `710c103710b
 | Sīla | `sila` | Missing | Needs profile and editorial review |
 | Sotāpatti | `sotapatti` | Missing | Needs profile and editorial review |
 | Sukha | `sukha` | Present | Review existing reader |
-| Taṇhā | `tanha` | Missing | Needs profile and editorial review |
-| Upādāna | `upadana` | Missing | Needs profile and editorial review |
+| Taṇhā | `tanha` | Present | Remodeled; 10 definition/usage families from existing evidence |
+| Upādāna | `upadana` | Present | Remodeled; 9 definition/usage families from existing evidence |
 | Upekkhā | `upekkha` | Missing | Needs profile and editorial review |
 | uposatha | `uposatha` | Present | Review existing reader |
 | Vedanā | `vedana` | Present | Remodeled; 13 definition/usage families from existing comparative records |
@@ -79,4 +79,4 @@ Index snapshot: 69 distinct study slugs on 2026-12-27; inspected at `710c103710b
 | Viveka | `viveka` | Present | Review existing reader |
 | Vossagga | `vossagga` | Missing | Needs profile and editorial review |
 
-Next: assess Taṇhā, Upādāna, Nirodha and Paṭiccasamuppāda, then remaining indexed pages; coordinate concurrent research work before editorial edits. Treat this checklist as live editorial work, not a substitute for source review.
+Next: assess Bhava, Nibbāna, Virāga and Vossagga, then remaining indexed pages; coordinate concurrent research work before editorial edits. Treat this checklist as live editorial work, not a substitute for source review.
