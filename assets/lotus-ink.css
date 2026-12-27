@@ -20,3 +20,27 @@ img[data-lotus-ink="native"] {
     grid-column:1/-1;
   }
 }
+
+/* Warm-paper illustrations: neutralize the residual scan/generation paper tint,
+   then feather the open paper margins. The illustration file remains intact.
+   Reusable for selected art on any page; native white-paper art is unaffected. */
+img[data-lotus-ink="native"][data-lotus-paper="warm"] {
+  filter: brightness(1.075) url("/assets/lotus-paper.svg#paper-to-ink");
+  mask-image: linear-gradient(to right, transparent, #000 4%, #000 96%, transparent),
+              linear-gradient(to bottom, transparent, #000 4%, #000 96%, transparent);
+  mask-composite: intersect;
+}
+/* Let the landscape illustration fill its own column, rather than inheriting
+   the old square wheel's 275px desktop / 204px mobile cap. */
+body.discovery-home .dhamma-path img[data-lotus-paper="warm"] {width:100%;height:auto;max-width:420px;}
+@media (min-width:741px) {
+  body.discovery-home.ps-shell .home-shell .discovery-primary:has(>.dhamma-path) {
+    grid-template-columns:minmax(0,1.30fr) minmax(0,1fr);
+  }
+}
+@media (max-width:740px) {
+  body.discovery-home .dhamma-path img[data-lotus-paper="warm"] {max-width:min(100%,360px);}
+}
+@media (min-width:1251px), (min-width:681px) and (max-width:980px) {
+  .early-path-hub #path-hub-guide {grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);}
+}
