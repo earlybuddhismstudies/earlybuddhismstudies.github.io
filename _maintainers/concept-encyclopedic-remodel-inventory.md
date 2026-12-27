@@ -5,15 +5,15 @@ Index snapshot: 69 distinct study slugs on 2026-12-27; inspected at `710c103710b
 - **Remodeled in this pass**: nine pages, reviewed source-preserving reader composition and local checks; final responsive verification outstanding. Cittekaggatā and Vicāra inspected live at desktop; the first two deployment runs passed; follow-up grouping and latest changes awaiting final deployment verification at time of record.
 - **Prior checkpoint**: Samādhi and Sammāsamādhi, documented in the checkpoint; verification remains separate.
 - **Review existing**: current reader/profile indicators are not a certification; assess prior approved changes and avoid needless rewrites.
-- **Needs definition profile and editorial review**: existing evidence must be synthesized; do not generate unsupported definitions. 40 slugs are in the legacy migration list.
+- **Needs definition profile and editorial review**: existing evidence must be synthesized; do not generate unsupported definitions. 36 slugs are in the legacy migration list.
 
 | Concept | Slug | Definition profile | Reader status |
 |---|---|---|---|
 | Ajjhatta &amp; Bahiddhā | `ajjhatta-bahiddha` | Missing | Needs profile and editorial review |
 | Akusala | `akusala` | Missing | Needs profile and editorial review |
 | Ānāpānasati | `anapanasati` | Present | Review existing reader |
-| Anattā | `anatta` | Missing | Needs profile and editorial review |
-| Anicca | `anicca` | Missing | Needs profile and editorial review |
+| Anattā | `anatta` | Present | Remodeled; 9 definition/usage families from existing evidence |
+| Anicca | `anicca` | Present | Remodeled; 9 definition/usage families from existing evidence |
 | anupubbikatha | `anupubbikatha` | Missing | Needs profile and editorial review |
 | Anusaya | `anusaya` | Missing | Needs profile and editorial review |
 | Anussati | `anussati` | Missing | Needs profile and editorial review |
@@ -32,8 +32,8 @@ Index snapshot: 69 distinct study slugs on 2026-12-27; inspected at `710c103710b
 | Citta | `citta` | Present | Remodeled in this pass |
 | Cittekaggatā | `cittekaggata` | Present | Remodeled in this pass |
 | Dhammavicaya | `dhammavicaya` | Present | Review existing reader |
-| Dhātu | `dhatu` | Missing | Needs profile and editorial review |
-| Dukkha | `dukkha` | Missing | Needs profile and editorial review |
+| Dhātu | `dhatu` | Present | Remodeled; 2 definition/usage families from existing evidence |
+| Dukkha | `dukkha` | Present | Remodeled; 9 definition/usage families from existing evidence |
 | Indriya | `indriya` | Missing | Needs profile and editorial review |
 | jhana | `jhana` | Missing | Needs profile and editorial review |
 | Kammapatha | `kammapatha` | Missing | Needs profile and editorial review |
@@ -79,4 +79,4 @@ Index snapshot: 69 distinct study slugs on 2026-12-27; inspected at `710c103710b
 | Viveka | `viveka` | Present | Review existing reader |
 | Vossagga | `vossagga` | Missing | Needs profile and editorial review |
 
-Next: assess Dhātu, Anicca, Dukkha and Anattā, then remaining indexed pages; coordinate concurrent research work before editorial edits. Treat this checklist as live editorial work, not a substitute for source review.
+Next: assess Taṇhā, Upādāna, Nirodha and Paṭiccasamuppāda, then remaining indexed pages; coordinate concurrent research work before editorial edits. Treat this checklist as live editorial work, not a substitute for source review.
