@@ -110,3 +110,18 @@ test('a first successful answer waits one day and does not immediately repeat',(
  assert.equal(nextCourseItem(items,status,{},'three',NOW),undefined);
  assert.equal(nextCourseItem(items,x=>stage(history[x.id],false,NOW+DAY),{},undefined,NOW+DAY),items[0]);
 });
+
+
+test('short spaced intervals lengthen with successful recall and reset after a miss',()=>{
+ assert.deepEqual([1,2,3,4,5].map(streak=>reviewDelayMinutes('pass',streak)),[2,8,30,120,1440]);
+ assert.equal(reviewDelayMinutes('miss',0),2);
+ const now=NOW,first={attempts:1,streak:1,due:now+2*60000};
+ assert.equal(stage(first,false,now),'Recognised');
+ assert.equal(stage(first,false,now+2*60000),'Review due');
+ const second={attempts:2,streak:2,due:now+8*60000};
+ assert.equal(stage(second,false,now),'Mastered');
+ assert.equal(stage(second,false,now+8*60000),'Review due');
+ const missed={attempts:3,streak:0,due:now+2*60000};
+ assert.equal(stage(missed,false,now),'Cooling down');
+ assert.equal(stage(missed,false,now+2*60000),'Review due');
+});
