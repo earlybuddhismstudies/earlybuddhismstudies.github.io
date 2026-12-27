@@ -93,3 +93,53 @@ body figure.ebs-illustrated-passage > figcaption a {
     margin-bottom: 0;
   }
 }
+
+/* Continuous reading prose: float a compact, simple illustration rather than
+   placing it on an isolated row. The group contains its own float and never
+   intrudes into the next heading, quotation or table. Use only with related
+   paragraphs and short/no captions; retain the compact captioned component
+   above when a caption is long. */
+body .ebs-prose-flow {
+  display: flow-root;
+  container: ebs-prose-flow / inline-size;
+  box-sizing: border-box;
+  width: min(100%, 70ch);
+  min-width: 0;
+  max-width: 100%;
+}
+body .ebs-prose-flow > p {
+  max-width: none;
+  min-width: 0;
+}
+body .ebs-prose-flow > figure {
+  display: block;
+  float: none;
+  width: min(100%, 15rem);
+  min-width: 0;
+  max-width: 100%;
+  margin: 0 auto .9rem !important;
+  padding: 0 !important;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+body .ebs-prose-flow > figure > img {
+  display: block;
+  float: none;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 0;
+  object-fit: contain;
+}
+@container ebs-prose-flow (min-width: 560px) {
+  body .ebs-prose-flow:not(.ebs-prose-flow--stacked) > figure {
+    float: right;
+    width: min(38%, 18rem);
+    margin: .15rem 0 .65rem 1.25rem !important;
+  }
+  body .ebs-prose-flow.ebs-prose-flow--left:not(.ebs-prose-flow--stacked) > figure {
+    float: left;
+    margin: .15rem 1.25rem .65rem 0 !important;
+  }
+}

@@ -48,6 +48,29 @@ export async function auditConceptArtwork(options = {}) {
   if (image.naturalHeight && Math.abs(rect.width / rect.height - image.naturalWidth / image.naturalHeight) > 0.02) {
     result.errors.push('Opening illustration is stretched');
   }
+  const group = image.closest('.ebs-prose-flow');
+  if (group) {
+    const figure = image.closest('figure');
+    const floated = ['left', 'right'].includes(getComputedStyle(figure).float);
+    const groupRect = group.getBoundingClientRect();
+    const expectedFloat = group.clientWidth >= 560 && !group.classList.contains('ebs-prose-flow--stacked');
+    const paragraphs = [...group.querySelectorAll(':scope > p')];
+    result.opening.flow = { readingWidth: Math.round(groupRect.width), floated, expectedFloat };
+    if (floated !== expectedFloat) result.errors.push('Opening illustration must float only at a suitable reading width');
+    if (!paragraphs.length || groupRect.bottom < figure.getBoundingClientRect().bottom - 2)
+      result.errors.push('Opening figure must be contained with its prose');
+    if (floated) {
+      const art = figure.getBoundingClientRect();
+      const lines = paragraphs.flatMap(p => {
+        const range = document.createRange();
+        range.selectNodeContents(p);
+        return [...range.getClientRects()];
+      });
+      const beside = lines.some(r => r.width > 0 && r.top < art.bottom && r.bottom > art.top &&
+        (r.right <= art.left + 2 || r.left >= art.right - 2));
+      if (!beside) result.errors.push('Opening illustration has no actual text wrapping beside it');
+    }
+  }
   const duplicates = [...document.querySelectorAll('img[src]')].filter(img =>
     new URL(img.getAttribute('src'), location.href).pathname === source);
   if (duplicates.length !== 1) result.errors.push('Opening artwork is duplicated elsewhere on the page');

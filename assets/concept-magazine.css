@@ -1,3 +1,5 @@
+@import url("/assets/illustrated-passage.css?v=3");
+
 /* The approved Ānāpānasati magazine language, applied to existing concept readers.
    Enhancement hooks identify reading prose; original research registers, controls
    and the independently approved Ānāpānasati pilot keep their own presentation. */
@@ -154,12 +156,14 @@ body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .conce
   min-width: 0;
 }
 body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-illustration {
-  margin: 0 !important;
   padding: 0 !important;
   border: 0 !important;
   background: transparent !important;
   box-shadow: none !important;
   min-width: 0;
+}
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-illustration:not(.ebs-prose-flow > figure) {
+  margin: 0 !important;
 }
 body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-illustration:empty {
   display: none;

@@ -5,7 +5,21 @@ that accompany an editorial drawing. It is imported by `editorial-theme.css`;
 the versioned Ānāpānasati pilot also imports it directly so an older cached
 theme cannot hide its layout update.
 
-## Reusable structure
+## Continuous prose (site-wide default)
+
+For an opening drawing without a long caption, put the existing figure before the related prose inside one contained group:
+
+```html
+<div class="ebs-prose-illustrated ebs-prose-flow">
+  <figure><img src="/assets/lotus/approved-illustration.webp" alt="Description"></figure>
+  <p>Existing reviewed prose and citations.</p>
+  <p>Continuation of the same topic.</p>
+</div>
+```
+
+This is the Dhammavicaya opening pattern. The concept magazine enhancer also uses it for simple existing and generated opening illustrations; retain authored custom compositions. The shared CSS floats the figure right at 560px of group width, at 38% up to 18rem. Add `ebs-prose-flow--left` on the group if a left-hand drawing serves the text. Narrow columns show a centred compact image (15rem maximum); use `ebs-prose-flow--stacked` for exceptionally short prose. Preserve real source links and original artwork; never insert filler. Use the captioned component below for longer captions and keep wide analytical figures and galleries independent.
+
+## Reusable captioned structure
 
 Keep the section heading and its existing anchor outside the figure. The image
 comes before the related prose in the source so it can float right at a wide

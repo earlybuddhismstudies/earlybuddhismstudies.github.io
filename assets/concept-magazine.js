@@ -90,63 +90,63 @@ function stylesheet() {
   });
 }
 
+// Reuse plain editorial paragraphs; never move source passages, diagrams,
+// custom compositions or a heading into the float group.
+const openingProse = node => node?.matches('p:not([lang], .reader-scope, .scope-note, .meta, .kicker)') && words(node) > 0;
+function integrateOpeningArtwork(overview, figure) {
+  if (!figure || figure.closest('.ebs-prose-illustrated, .ebs-illustrated-passage, .ana-prose-illustrated') ||
+      document.body.classList.contains('ana-editorial-pilot')) return;
+  if (figure.querySelector('figcaption') && words(figure.querySelector('figcaption')) > 20) return;
+  // A cached magazine module may have created the former two-column grid.
+  const legacy = figure.parentElement;
+  if (legacy.matches('.concept-magazine-opening') && legacy.parentElement === overview &&
+      [...legacy.children].every(node => node === figure || openingProse(node))) {
+    legacy.before(...legacy.childNodes);
+    legacy.remove();
+  }
+  const previous = figure.previousElementSibling;
+  if (figure.parentElement === overview && openingProse(previous)) previous.before(figure);
+  if (figure.parentElement !== overview || !openingProse(figure.nextElementSibling)) return;
+  const group = document.createElement('div');
+  group.className = 'ebs-prose-illustrated ebs-prose-flow';
+  let end = figure.nextElementSibling;
+  let count = 0;
+  while (openingProse(end)) { count += words(end); end = end.nextElementSibling; }
+  if (count < 35) group.classList.add('ebs-prose-flow--stacked');
+  figure.before(group);
+  for (let node = figure; node && node !== end;) {
+    const next = node.nextSibling;
+    group.append(node);
+    node = next;
+  }
+}
 function paragraphsBesideArtwork(article, overview) {
   if (!overview) return;
   const existing = openingImage(overview);
   if (existing) {
-    // A composed opening (for example Ānāpānasati) already fulfils the image
-    // requirement. Keep its figure, caption and surrounding prose together.
-    preserveArtworkPlacement(existing, existing.closest('.concept-magazine-illustration'));
+    // Preserve authored custom arrangements and reuse simple opening figures.
+    const figure = existing.closest('.concept-magazine-illustration');
+    preserveArtworkPlacement(existing, figure);
+    integrateOpeningArtwork(overview, figure);
     return;
   }
-  const lead = [...overview.children].find(node => node.tagName === 'P' &&
-    !node.matches('[lang], .reader-scope, .scope-note, .meta, .kicker') && words(node) >= 20);
+  const lead = [...overview.children].find(node => openingProse(node) && words(node) >= 20);
   lead?.classList.add('concept-magazine-lead');
   const image = document.querySelector(
     '.article-heading img[data-concept-art], .evidence-rail img[data-concept-art], body > .wl-rail img[data-concept-art]'
   ) || conceptImage(location.pathname);
-  if (image) {
-    const figure = document.createElement('figure');
-    figure.className = 'concept-magazine-illustration';
-    image.classList.remove('wl-art');
-    image.classList.add('concept-magazine-art');
-    image.style.maxWidth = '';
-    image.loading = 'eager';
-    image.decoding = 'async';
-    figure.append(image);
-    if (lead && words(lead) <= 140) {
-      const opening = document.createElement('div');
-      opening.className = 'concept-magazine-opening';
-      lead.before(opening);
-      opening.append(lead, figure);
-    } else if (lead) lead.after(figure);
-    else {
-      // Short and newly generated introductions still receive their picture;
-      // image placement must not depend on a paragraph reaching a word count.
-      const start = overview.querySelector(':scope > h2');
-      if (start) start.after(figure);
-      else overview.prepend(figure);
-    }
-    preserveArtworkPlacement(image, figure);
+  if (!image) return;
+  const figure = document.createElement('figure');
+  figure.className = 'concept-magazine-illustration';
+  figure.append(image);
+  if (lead) lead.before(figure);
+  else {
+    const start = overview.querySelector(':scope > h2');
+    if (start) start.after(figure);
+    else overview.prepend(figure);
   }
-  if (!lead) return;
-  // Only consecutive, independently readable introduction paragraphs qualify.
-  // Keep the text nodes between them so punctuation and whitespace are retained.
-  const first = (lead.closest('.concept-magazine-opening') || lead).nextElementSibling;
-  const second = first?.nextElementSibling;
-  if (!first?.matches('p:not([lang])') || !second?.matches('p:not([lang])')) return;
-  const sizes = [words(first), words(second)];
-  if (sizes.some(size => size < 35 || size > 120) || Math.max(...sizes) > Math.min(...sizes) * 2) return;
-  const deck = document.createElement('div');
-  deck.className = 'concept-magazine-deck';
-  const after = second.nextSibling;
-  first.before(deck);
-  let node = first;
-  while (node && node !== after) {
-    const next = node.nextSibling;
-    deck.append(node);
-    node = next;
-  }
+  preserveArtworkPlacement(image, figure);
+  integrateOpeningArtwork(overview, figure);
 }
 
 function chapters(article) {
