@@ -1,0 +1,125 @@
+{
+  "concept": "paritta",
+  "status": "partial",
+  "reviewed": "2026-12-27",
+  "scope": "Editorial synthesis of the existing EBS reader and textual records. No new full-discourse or independent parallel review; not a corpus-wide definition census.",
+  "coverage": [
+    {
+      "tradition": "Pāli Nikāyas and early Khuddaka",
+      "status": "partial",
+      "edition": "Existing selective Pāli research",
+      "gaps": "Full lexical and semantic concordance remains open.",
+      "evidence": "#paritta-cov-0"
+    },
+    {
+      "tradition": "Chinese Āgamas",
+      "status": "partial",
+      "edition": "Selected Chinese comparisons in existing study",
+      "gaps": "Full independent witness and edition review remains open.",
+      "evidence": "#paritta-cov-1"
+    },
+    {
+      "tradition": "Sanskrit",
+      "status": "partial",
+      "edition": "Selected SF 258 in existing Upasena comparison",
+      "gaps": "Other Sanskrit witnesses and editions remain open.",
+      "evidence": "#paritta-cov-2"
+    },
+    {
+      "tradition": "Tibetan",
+      "status": "not-surveyed",
+      "edition": "No independent collation recorded",
+      "gaps": "Further witness assessment remains open; no new manuscript collation.",
+      "evidence": "#paritta-cov-3"
+    },
+    {
+      "tradition": "Other early witnesses",
+      "status": "not-surveyed",
+      "edition": "No independent collation recorded",
+      "gaps": "Further witness assessment remains open; no new manuscript collation.",
+      "evidence": "#paritta-cov-4"
+    }
+  ],
+  "families": [
+    {
+      "id": "def-goodwill",
+      "kind": "functional",
+      "title": "Goodwill for protection",
+      "summary": "AN 4.67 describes extending goodwill to the snake clans, including verses expressing a wish for mutual safety.",
+      "limits": "The instruction does not prescribe a tune or fixed count or guarantee physical safety.",
+      "records": [
+        "PAR-R001"
+      ],
+      "sources": [
+        {
+          "label": "AN 4.67",
+          "url": "https://suttacentral.net/an4.67"
+        }
+      ]
+    },
+    {
+      "id": "def-learned",
+      "kind": "context",
+      "title": "Learning a protection",
+      "summary": "DN 32 describes the Buddha instructing monks to learn and retain the Āṭānāṭiya protection.",
+      "limits": "Distinct from the goodwill instruction; a contextual comparison with rakkhā.",
+      "records": [
+        "PAR-R001"
+      ],
+      "sources": [
+        {
+          "label": "DN 32",
+          "url": "https://suttacentral.net/dn32"
+        }
+      ]
+    },
+    {
+      "id": "def-upasena",
+      "kind": "context",
+      "title": "Protective words for the future",
+      "summary": "SĀ 252 and Sanskrit SF 258 add protective words after Upasena's death; SN 35.69 lacks that ending.",
+      "limits": "They do not describe the words as having prevented his death.",
+      "records": [
+        "PAR-R002"
+      ],
+      "sources": [
+        {
+          "label": "SN 35.69",
+          "url": "https://suttacentral.net/sn35.69"
+        },
+        {
+          "label": "SĀ 252",
+          "url": "https://suttacentral.net/sa252"
+        },
+        {
+          "label": "SF 258",
+          "url": "https://dhammatalks.net/suttacentral/sc2016/sc/skt/sf258.html"
+        }
+      ]
+    },
+    {
+      "id": "def-observance",
+      "kind": "context",
+      "title": "Protection and ethical observance",
+      "summary": "SN 10.5 and its Chinese parallels connect protective claims with observance and conduct.",
+      "limits": "This thematic relation does not establish a prescribed protective chant.",
+      "records": [
+        "uposatha-protection"
+      ],
+      "sources": [
+        {
+          "label": "SN 10.5",
+          "url": "https://suttacentral.net/sn10.5"
+        },
+        {
+          "label": "SĀ 1325",
+          "url": "https://suttacentral.net/sa1325"
+        },
+        {
+          "label": "SĀ² 324",
+          "url": "https://suttacentral.net/sa-2.324"
+        }
+      ]
+    }
+  ]
+}

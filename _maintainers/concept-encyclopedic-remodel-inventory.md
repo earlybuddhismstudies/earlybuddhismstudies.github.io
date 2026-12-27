@@ -5,7 +5,7 @@ Index snapshot: 70 distinct study slugs on 2026-12-27; inspected at `710c103710b
 - **Remodeled in this pass**: nine pages, reviewed source-preserving reader composition and local checks; final responsive verification outstanding. Cittekaggatā and Vicāra inspected live at desktop; the first two deployment runs passed; follow-up grouping and latest changes awaiting final deployment verification at time of record.
 - **Prior checkpoint**: Samādhi and Sammāsamādhi, documented in the checkpoint; verification remains separate.
 - **Review existing**: current reader/profile indicators are not a certification; assess prior approved changes and avoid needless rewrites.
-- **Needs definition profile and editorial review**: existing evidence must be synthesized; do not generate unsupported definitions. 4 slugs are in the legacy migration list.
+- **Needs definition profile and editorial review**: existing evidence must be synthesized; do not generate unsupported definitions. 1 slugs are in the legacy migration list.
 
 | Concept | Slug | Definition profile | Reader status |
 |---|---|---|---|
@@ -49,13 +49,13 @@ Index snapshot: 70 distinct study slugs on 2026-12-27; inspected at `710c103710b
 | Nīvaraṇa | `nivarana` | Present | Remodeled; existing 55 teaching formulation groups mapped into 13 reader families |
 | Pāmojja | `pamojja` | Present | Review existing reader |
 | Paññā | `panna` | Present | Remodeled; existing long reader retained, shared styles and definition catalogue added |
-| Paritta | `paritta` | Missing | Needs profile and editorial review |
+| Paritta | `paritta` | Present | Remodeled; 4 definition/usage families from existing evidence |
 | Passaddhi | `passaddhi` | Present | Review existing reader |
 | Paṭiccasamuppāda | `paticcasamuppada` | Present | Remodeled; 5 definition/usage families from existing evidence |
 | Phassa | `phassa` | Present | Remodeled; 10 definition/usage families from existing comparative records |
 | Pīti | `piti` | Present | Remodeled; existing 78 formulation groups mapped into 14 reader families |
-| Rakkhā | `rakkha` | Missing | Needs profile and editorial review |
-| Sallekha | `sallekha` | Missing | Needs profile and editorial review |
+| Rakkhā | `rakkha` | Present | Remodeled; 4 definition/usage families from existing evidence |
+| Sallekha | `sallekha` | Present | Remodeled; 3 definition/usage families from existing evidence |
 | Samādhi | `samadhi` | Present | Prior checkpoint |
 | Sammādiṭṭhi | `sammaditthi` | Present | Remodeled; 15 definition/usage families from existing evidence |
 | sammasamadhi | `sammasamadhi` | Present | Prior checkpoint |
@@ -80,4 +80,4 @@ Index snapshot: 70 distinct study slugs on 2026-12-27; inspected at `710c103710b
 | Viveka | `viveka` | Present | Review existing reader |
 | Vossagga | `vossagga` | Present | Remodeled; 6 definition/usage families from existing evidence |
 
-Next: assess Paritta, Rakkhā, Sallekha and Jhāna, then remaining indexed pages; coordinate concurrent research work before editorial edits. Treat this checklist as live editorial work, not a substitute for source review.
+Next: assess Jhāna (existing encyclopedic article and ongoing research), then remaining indexed pages; coordinate concurrent research work before editorial edits. Treat this checklist as live editorial work, not a substitute for source review.
