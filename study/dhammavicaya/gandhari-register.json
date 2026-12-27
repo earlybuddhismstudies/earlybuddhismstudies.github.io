@@ -1,0 +1,45 @@
+{
+  "concept": "dhammavicaya",
+  "reviewed": "2026-12-27",
+  "status": "mapped-editions-reviewed-bounded-corpus-search",
+  "witnesses": [
+    {
+      "id": "DVC-G001",
+      "catalogue": "gf10",
+      "edition": "Mark Allon 2001, pp.124–125; CKM 14",
+      "url": "https://gandhari.org/main/plugins/corpus/ckm0014",
+      "locus": "BL Kharoṣṭhī fragments 12 + 14, lines 38–73; cultivation 64–73; name 65–66",
+      "reading": "dharmavie[sa](*bujaghubha)- / vedi",
+      "decision": "partly preserved direct term and standard cultivation conditions",
+      "parallel": "AN 4.14; EĀ 2.11; SĀ 879",
+      "limits": "editorial supplementation retained; no individual definition; order variant; remaining exposition of abandoning not preserved; no manuscript image verification"
+    },
+    {
+      "id": "DVC-G002",
+      "catalogue": "gf20",
+      "edition": "Allon and Salomon 2000; CKM 66, group CKM 141",
+      "url": "https://gandhari.org/main/plugins/corpus/ckm0066",
+      "locus": "six numbered parts, recto and verso",
+      "decision": "no explicit term or seven-factor formula located in surviving transcription",
+      "limits": "not proof of absence from original discourse; no manuscript image verification"
+    }
+  ],
+  "search": {
+    "url": "https://gandhari.org/main/plugins/catalog/?section=manuscripts&search=bujagh&searchtype=W",
+    "queries": [
+      {
+        "term": "dharmavie",
+        "hits": 1
+      },
+      {
+        "term": "sabujagh",
+        "hits": 7
+      },
+      {
+        "term": "bujagh",
+        "hits": 7
+      }
+    ],
+    "limits": "All hits within CKM 14. Digitized text search only; no exhaustive spelling or manuscript census."
+  }
+}
