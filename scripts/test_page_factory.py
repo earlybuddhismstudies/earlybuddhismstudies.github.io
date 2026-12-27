@@ -478,6 +478,24 @@ class PageFactoryTests(unittest.TestCase):
         self.assertTrue(inserted.endswith(before.split('<div class="ts-grid">')[1]))
         self.assertEqual(updates['assets/white-lotus.js'].replace('\n ["mn999","A small synthetic mark used only by the automated test"],', ''), art_before)
 
+    def test_exact_pre_registered_art_is_reused_without_registry_edit(self):
+        request, _ = self.request('concept')
+        path = self.root / 'assets/white-lotus.js'
+        source = factory.insert_art_registry(path.read_text(), request)
+        path.write_text(source)
+        self.assertEqual(factory.insert_art_registry(source, request), source)
+        report, updates, _ = factory.plan(self.root)
+        self.assertEqual(report['errors'], [])
+        self.assertNotIn('assets/white-lotus.js', updates)
+        conflicting = copy.deepcopy(request)
+        conflicting['illustration']['alt'] = 'Different illustration description'
+        with self.assertRaisesRegex(ValueError, 'conflicting or duplicate'):
+            factory.insert_art_registry(source, conflicting)
+        canonical = json.dumps([request['id'], request['illustration']['alt']], ensure_ascii=False, separators=(',', ':'))
+        duplicate = source.replace(canonical + ',', canonical + ',' + canonical + ',')
+        with self.assertRaisesRegex(ValueError, 'conflicting or duplicate'):
+            factory.insert_art_registry(duplicate, request)
+
     def test_ambiguous_directory_fails_without_writes(self):
         request, _ = self.request()
         path = self.root / 'texts/sutta-studies.html'

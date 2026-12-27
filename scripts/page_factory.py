@@ -591,9 +591,16 @@ def insert_art_registry(source, request):
     if len(matches) != 1:
         raise ValueError('Missing or ambiguous illustration registry: ' + name)
     match = matches[0]
-    if re.search(r'\[\s*[\"\']' + re.escape(key) + r'[\"\']\s*,', match[2]):
-        raise ValueError('Illustration registry already contains ' + key)
     entry = json.dumps([key, request['illustration']['alt']], ensure_ascii=False, separators=(',', ':'))
+    existing = list(re.finditer(r'\[\s*["\']' + re.escape(key) + r'["\']\s*,', match[2]))
+    if existing:
+        # A reviewed illustration may have been registered in advance so the
+        # shared template version can be synchronized before page creation.
+        # Only the exact canonical row is a no-op; never replace or adopt a
+        # conflicting or duplicate entry.
+        if len(existing) == 1 and match[2][existing[0].start():].startswith(entry + ','):
+            return source
+        raise ValueError('Illustration registry already contains conflicting or duplicate entry for ' + key)
     at = match.end(1)
     return source[:at] + '\n ' + entry + ',' + source[at:]
 

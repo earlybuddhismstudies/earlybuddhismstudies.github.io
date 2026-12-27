@@ -58,6 +58,7 @@ function collection(rail,legacy,title){
  place();
 }
 const conceptArt = new Map([
+ ["viriya","Symbolic pen illustration of a lute with tuning pegs and strings, recalling the balanced-energy simile of Soṇa in AN 6.55; not an archaeological reconstruction."],
  ["avippatisara","Fine warm grey-brown drawing of a monk sitting cross-legged beside a young sprout under a bodhi tree."],
  ["pamojja","Fine warm grey-brown drawing of a laywoman offering alms to a standing Buddhist monk."],
  ["passaddhi","Symbolic drawing of a calm cross-legged Buddhist monk beneath a mature tree, in fine warm grey-brown pen strokes."],["sallekha","A carpenter smoothing rough wood symbolizes ethical refinement"],

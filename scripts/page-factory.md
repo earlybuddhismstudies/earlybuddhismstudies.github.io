@@ -162,6 +162,16 @@ art appears high in the visible reader article at every width, reusing an existi
 opening picture where present; it must not also appear in the navigation rail or
 mobile title. Textual and Thematic Studies retain their established placement.
 
+Since the shared template fingerprint includes the illustration registry,
+adding an illustration can invalidate the version connections of existing
+concepts. If that occurs, keep the page request in draft, pre-register only
+its reviewed canonical illustration row using `insert_art_registry`, and let
+the ordinary guarded template-sync workflow refresh those connections before
+setting the request ready again. The factory accepts an already present
+**exact** canonical row without changing it; conflicting or duplicate rows
+are still errors. Art registration does not add a page to the public
+directory, publish research, or waive any approval or responsive checks.
+
 After the actual checks, record `approval` with:
 
 - `input_sha256`: the current digest reported for that request.
