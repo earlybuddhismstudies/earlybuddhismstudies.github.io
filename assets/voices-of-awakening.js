@@ -13,6 +13,91 @@ const anthology = {
   ],
   "entries": [
     {
+      "id": "mn92-16.9",
+      "uid": "mn92",
+      "first": "16.9",
+      "last": "16.12",
+      "category": "In Praise of the Buddha",
+      "title": "You dazzle like the sun",
+      "speaker": "Sela",
+      "context": "Before going forth, the brahmin Sela praises Gotama’s appearance; in the ensuing dialogue the Buddha redirects the image of kingship toward the Dhamma.",
+      "parallels": [
+        [
+          "Snp 3.7:15.1–4",
+          "snp3.7/pli/ms#15.1",
+          "The Pāli parallel preserves the same stanza."
+        ],
+        [
+          "EĀ 49.6",
+          "ea49.6",
+          "T II 799c2–800a29: Sela admires the Buddha’s appearance and goes forth, but the Pāli sun stanza is not reproduced in this version."
+        ]
+      ],
+      "study": null,
+      "verse": true,
+      "original": [
+        "Pasannanetto sumukho,",
+        "brahā uju patāpavā;",
+        "Majjhe samaṇasaṅghassa,",
+        "ādiccova virocasi."
+      ],
+      "lineWords": [
+        8,
+        4,
+        8,
+        5
+      ]
+    },
+    {
+      "id": "mn92-28.6",
+      "uid": "mn92",
+      "first": "28.6",
+      "last": "28.13",
+      "category": "In Praise of the Buddha",
+      "title": "You have crossed over, and bring humanity across",
+      "speaker": "Sela",
+      "context": "At the end of the discourse, Sela and his companions have attained liberation. His praise now concerns awakening and freedom from attachment, rather than bodily beauty.",
+      "parallels": [
+        [
+          "Snp 3.7:40–41",
+          "snp3.7/pli/ms#40.1",
+          "The closing verses recur, with a minor wording variant in the lion image."
+        ],
+        [
+          "Thag 16.6:22–23",
+          "thag16.6/pli/ms#22.1",
+          "The elder Sela’s verses preserve the same praise in Pāli."
+        ],
+        [
+          "EĀ 49.6",
+          "ea49.6",
+          "The Chinese account describes Sela’s going forth and release, but has a different closing narrative and verses (T II 800a19–b27)."
+        ]
+      ],
+      "study": null,
+      "verse": true,
+      "original": [
+        "Tuvaṁ buddho tuvaṁ satthā,",
+        "tuvaṁ mārābhibhū muni;",
+        "Tuvaṁ anusaye chetvā,",
+        "tiṇṇo tāresimaṁ pajaṁ.",
+        "Upadhī te samatikkantā,",
+        "āsavā te padālitā;",
+        "Sīhova anupādāno,",
+        "pahīnabhayabheravo."
+      ],
+      "lineWords": [
+        8,
+        8,
+        7,
+        8,
+        4,
+        4,
+        6,
+        6
+      ]
+    },
+    {
       "id": "mn86-18.3",
       "uid": "mn86",
       "first": "18.3",
@@ -87,42 +172,6 @@ const anthology = {
         5,
         6,
         6
-      ]
-    },
-    {
-      "id": "mn92-16.9",
-      "uid": "mn92",
-      "first": "16.9",
-      "last": "16.12",
-      "category": "In Praise of the Buddha",
-      "title": "You dazzle like the sun",
-      "speaker": "Sela",
-      "context": "Before going forth, the brahmin Sela praises Gotama’s appearance; in the ensuing dialogue the Buddha redirects the image of kingship toward the Dhamma.",
-      "parallels": [
-        [
-          "Snp 3.7:15.1–4",
-          "snp3.7/pli/ms#15.1",
-          "The Pāli parallel preserves the same stanza."
-        ],
-        [
-          "EĀ 49.6",
-          "ea49.6",
-          "T II 799c2–800a29: Sela admires the Buddha’s appearance and goes forth, but the Pāli sun stanza is not reproduced in this version."
-        ]
-      ],
-      "study": null,
-      "verse": true,
-      "original": [
-        "Pasannanetto sumukho,",
-        "brahā uju patāpavā;",
-        "Majjhe samaṇasaṅghassa,",
-        "ādiccova virocasi."
-      ],
-      "lineWords": [
-        8,
-        4,
-        8,
-        5
       ]
     },
     {
@@ -445,6 +494,302 @@ const anthology = {
         17,
         7,
         16
+      ]
+    },
+    {
+      "id": "snp5.19-12.1",
+      "uid": "snp5.19",
+      "first": "12.1",
+      "last": "12.4",
+      "category": "In Praise of the Buddha",
+      "title": "I see him in my mind’s eye",
+      "speaker": "Piṅgiya",
+      "context": "Piṅgiya explains how recollection of the teacher remains present even when physically apart from him.",
+      "parallels": [],
+      "study": null,
+      "verse": true,
+      "original": [
+        "Passāmi naṁ manasā cakkhunāva,",
+        "Rattindivaṁ brāhmaṇa appamatto;",
+        "Namassamāno vivasemi rattiṁ,",
+        "Teneva maññāmi avippavāsaṁ."
+      ],
+      "lineWords": [
+        5,
+        7,
+        8,
+        7
+      ]
+    },
+    {
+      "id": "sn8.8-5.3",
+      "uid": "sn8.8",
+      "first": "5.3",
+      "last": "5.4",
+      "category": "In Praise of the Buddha",
+      "title": "Like a great cloud",
+      "speaker": "Vaṅgīsa",
+      "context": "Listening to the Buddha teach extinguishment to an attentive assembly, Vaṅgīsa spontaneously praises him as a raincloud nourishing disciples.",
+      "parallels": [
+        [
+          "SĀ 1219",
+          "sa1219",
+          "T II 332b16–19 preserves the cloud of virtues raining on the disciples, followed by Vaṅgīsa’s homage. The setting differs from SN 8.8."
+        ]
+      ],
+      "study": null,
+      "verse": true,
+      "original": [
+        "Mahāmeghova hutvāna,",
+        "sāvake abhivassati."
+      ],
+      "lineWords": [
+        6,
+        5
+      ]
+    },
+    {
+      "id": "ud2.10-7.5",
+      "uid": "ud2.10",
+      "first": "7.5",
+      "last": "7.7",
+      "category": "The Peace of Renunciation",
+      "title": "My heart free as a wild deer",
+      "speaker": "Bhaddiya",
+      "context": "Formerly a ruler who remained afraid despite his guards, Bhaddiya explains that his repeated heartfelt exclamation celebrates the freedom of his present life, not the pleasures of royalty.",
+      "parallels": [],
+      "study": null,
+      "verse": false,
+      "original": [
+        "Etarahi kho panāhaṁ, bhante, araññagatopi rukkhamūlagatopi suññāgāragatopi eko abhīto anubbiggo anussaṅkī anutrāsī appossukko pannalomo paradattavutto, migabhūtena cetasā viharāmi.",
+        "Imaṁ kho ahaṁ, bhante, atthavasaṁ sampassamāno araññagatopi rukkhamūlagatopi suññāgāragatopi abhikkhaṇaṁ udānaṁ udānesiṁ:",
+        "aho sukhaṁ, aho sukhan’”ti."
+      ],
+      "lineWords": [
+        41,
+        27,
+        6
+      ]
+    },
+    {
+      "id": "thig2.3-2.1",
+      "uid": "thig2.3",
+      "first": "2.1",
+      "last": "2.4",
+      "category": "The Joy of Liberation",
+      "title": "Oh, what bliss!",
+      "speaker": "Sumaṅgala’s mother",
+      "context": "The elder nun expresses the joy of meditation at the root of a tree after overcoming greed and hate.",
+      "parallels": [],
+      "study": null,
+      "verse": true,
+      "original": [
+        "Rāgañca ahaṁ dosañca,",
+        "Cicciṭi cicciṭīti vihanāmi;",
+        "Sā rukkhamūlamupagamma,",
+        "Aho sukhanti sukhato jhāyāmī”ti."
+      ],
+      "lineWords": [
+        6,
+        4,
+        8,
+        7
+      ]
+    },
+    {
+      "id": "thig3.5-2.1",
+      "uid": "thig3.5",
+      "first": "2.1",
+      "last": "3.4",
+      "category": "From Darkness to Light",
+      "title": "The arrow has been plucked from my heart",
+      "speaker": "Ubbirī",
+      "context": "In a dialogue about grieving for her daughter, Ubbirī answers with verses expressing relief from grief and refuge in the Buddha, Dhamma and Saṅgha.",
+      "parallels": [],
+      "study": null,
+      "verse": true,
+      "original": [
+        "Abbahī vata me sallaṁ,",
+        "duddasaṁ hadayassitaṁ;",
+        "Yaṁ me sokaparetāya,",
+        "dhītusokaṁ byapānudi.",
+        "Sājja abbūḷhasallāhaṁ,",
+        "Nicchātā parinibbutā;",
+        "Buddhaṁ dhammañca saṅghañca,",
+        "Upemi saraṇaṁ munin”ti."
+      ],
+      "lineWords": [
+        9,
+        8,
+        8,
+        6,
+        5,
+        3,
+        9,
+        7
+      ]
+    },
+    {
+      "id": "thig5.10-5.1",
+      "uid": "thig5.10",
+      "first": "5.1",
+      "last": "5.4",
+      "category": "The Joy of Liberation",
+      "title": "Like the quenching of a lamp",
+      "speaker": "Paṭācārā",
+      "context": "Having observed the water from washing her feet and calmed the mind, the elder nun describes the liberation of her heart through the image of the lamp going out.",
+      "parallels": [],
+      "study": null,
+      "verse": true,
+      "original": [
+        "Tato sūciṁ gahetvāna,",
+        "vaṭṭiṁ okassayāmahaṁ;",
+        "Padīpasseva nibbānaṁ,",
+        "vimokkho ahu cetaso”ti."
+      ],
+      "lineWords": [
+        4,
+        5,
+        5,
+        7
+      ]
+    },
+    {
+      "id": "thag18.1-12.1",
+      "uid": "thag18.1",
+      "first": "12.1",
+      "last": "13.4",
+      "category": "The Beauty of the Forest",
+      "title": "These rocky crags delight me",
+      "speaker": "Mahākassapa",
+      "context": "In verses attributed to Kassapa, the mountain landscape becomes an expression of delight in the secluded life.",
+      "parallels": [],
+      "study": null,
+      "verse": true,
+      "original": [
+        "Karerimālāvitatā,",
+        "bhūmibhāgā manoramā;",
+        "Kuñjarābhirudā rammā,",
+        "te selā ramayanti maṁ.",
+        "Nīlabbhavaṇṇā rucirā,",
+        "vārisītā sucindharā;",
+        "Indagopakasañchannā,",
+        "te selā ramayanti maṁ."
+      ],
+      "lineWords": [
+        7,
+        7,
+        6,
+        5,
+        6,
+        7,
+        5,
+        5
+      ]
+    },
+    {
+      "id": "kp9-7.1",
+      "uid": "kp9",
+      "first": "7.1",
+      "last": "7.4",
+      "category": "Love and Compassion",
+      "title": "Unfold a boundless heart",
+      "speaker": "Discourse verse",
+      "context": "The discourse on love compares care for every living creature to a mother’s protection of her only child.",
+      "parallels": [
+        [
+          "Snp 1.8:7.1–4",
+          "snp1.8/pli/ms#7.1",
+          "The same stanza is preserved in the Sutta Nipāta."
+        ]
+      ],
+      "study": null,
+      "verse": true,
+      "original": [
+        "Mātā yathā niyaṁ puttam",
+        "Āyusā ekaputtamanurakkhe;",
+        "Evampi sabbabhūtesu,",
+        "Mānasaṁ bhāvaye aparimāṇaṁ."
+      ],
+      "lineWords": [
+        9,
+        5,
+        5,
+        4
+      ]
+    },
+    {
+      "id": "kp9-8.1",
+      "uid": "kp9",
+      "first": "8.1",
+      "last": "8.4",
+      "category": "Love and Compassion",
+      "title": "With love for the whole world",
+      "speaker": "Discourse verse",
+      "context": "The next stanza extends the loving heart in every direction, free of hostility.",
+      "parallels": [
+        [
+          "Snp 1.8:8.1–4",
+          "snp1.8/pli/ms#8.1",
+          "The same stanza is preserved in the Sutta Nipāta."
+        ]
+      ],
+      "study": null,
+      "verse": true,
+      "original": [
+        "Mettañca sabbalokasmi,",
+        "Mānasaṁ bhāvaye aparimāṇaṁ;",
+        "Uddhaṁ adho ca tiriyañca,",
+        "Asambādhaṁ averamasapattaṁ."
+      ],
+      "lineWords": [
+        6,
+        4,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "ud1.10-14.1",
+      "uid": "ud1.10",
+      "first": "14.1",
+      "last": "15.4",
+      "category": "The Joy of Liberation",
+      "title": "Where no darkness is found",
+      "speaker": "The Buddha",
+      "context": "After declaring Bāhiya fully quenched, the Buddha expresses this heartfelt verse about release from the domain of forms and formlessness, pleasure and pain. The imagery is poetic rather than a description of a physical place.",
+      "parallels": [
+        [
+          "Udānavarga 26.26–27",
+          "uv26",
+          "Verse parallels are catalogued in Sanskrit, Chinese and Tibetan versions of the Udānavarga; their exact wording has not been collated for this entry."
+        ]
+      ],
+      "study": null,
+      "verse": true,
+      "original": [
+        "Yattha āpo ca pathavī,",
+        "tejo vāyo na gādhati;",
+        "Na tattha sukkā jotanti,",
+        "ādicco nappakāsati;",
+        "Na tattha candimā bhāti,",
+        "tamo tattha na vijjati.",
+        "Yadā ca attanāvedi,",
+        "muni monena brāhmaṇo;",
+        "Atha rūpā arūpā ca,",
+        "sukhadukkhā pamuccatī”ti."
+      ],
+      "lineWords": [
+        4,
+        6,
+        5,
+        7,
+        5,
+        5,
+        8,
+        4,
+        5,
+        7
       ]
     }
   ]
