@@ -1,3 +1,11 @@
+## Visible checkpoint protocol
+Never run a long opaque research phase without an intermediate deliverable. Each bounded phase must end by doing at least one of the following:
+- report a concrete finding or decision in the conversation;
+- save a compact dossier/checkpoint that can be resumed;
+- commit or publish the completed deterministic work;
+- state exactly what was completed, what was not completed and where to resume.
+If a run is interrupted, recover from the latest checkpoint instead of restarting the whole task. Prefer short visible phases over one long unreported operation.
+
 ## Low-AI research protocol
 When the goal is to conserve ChatGPT resources, use the following default:
 - Work on one research decision or one bounded subtask at a time.
