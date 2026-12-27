@@ -228,7 +228,7 @@ function homeQuote(){
 }
 // Individual Textual Studies. Other text pages retain the grove.
 const themeArt = new Map([
- ["/ethical-purification-in-early-buddhism.html","Symbolic drawing of a seated man offering a bowl of water to a weary traveller, while a deer drinks in the background."],
+ ["/ethical-purification-in-early-buddhism.html","Symbolic drawing of a seated man offering a bowl of water to a weary traveller beneath a broad, mature tree, while a deer drinks nearby."],
  ['/from-the-gross-to-the-subtle.html', 'A gold washer carefully separates stones and finer sediment from gold in a shallow pan beside a stream; inspired by AN 3.101'],
  ['/vinaya-ethical-purification.html', 'Two monks sit respectfully in conversation, symbolizing acknowledgment of a fault and guidance in continued training'],
  ['/hearing-dhamma-stream-entry.html', 'An illustration inspired by MN 56: Upāli sits respectfully before the Buddha, listening to the Dhamma'],
