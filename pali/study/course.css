@@ -819,7 +819,7 @@ body.ps-studio[data-course-view=course]:not(.ps-focus) #paper{
 /* The course home, introduction and title rule share one reading measure. */
 body[data-course-view=course]{--ps-course-reading-width:42rem}
 body[data-course-view=course] #workspace .ps-course-home{min-width:0;max-width:var(--ps-course-reading-width)}
-html body[data-branch][data-course-view=course] #paper #page-title::after{
+html body[data-branch][data-course-view=course] #paper #page-title:has(+ #subtitle:empty)::after{
  max-width:var(--ps-course-reading-width);margin:.8rem 0 0!important;
  height:1px!important;aspect-ratio:auto;scale:1;
 }
