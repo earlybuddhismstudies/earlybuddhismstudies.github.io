@@ -1,0 +1,22 @@
+# Additional early verse witnesses — 2026-12-27
+
+This supplements the bounded Dhammapada alignment review, not a census of all verse recensions.
+
+## Energy as inner wealth: Gāndhārī Dharmapada 260
+
+The received Khotan Dharmapada 260, chapter 16, verse 2 (not to be confused with Sahasa 19.12, numbered 316 in Brough's verse sequence) names confidence, wisdom, energy, moral concern and shame, and calls the possessor of these qualities truly wealthy. The direct Gāndhārī verse is preserved in [TITUS, chapter 15/Prakīrṇaka, verse 260](https://titus.fkidg1.uni-frankfurt.de/texte/etcs/ind/mind/gandhpkt/dhpgpkt/dhpgp015.htm) (indexed transcription) and corroborated in the [received Dharmapada text](https://dhammarain.github.io/canon/sutta/khuddaka/dhammapada/Dharmapada-Gandari.pdf#page=35), as well as the quoted primary witness in [ARIRIAB XVIII (2015), printed p. 33](https://iriab.soka.ac.jp/content/pdf/aririab/Vol.%20XVIII%20%282015%29.pdf#page=36). The latter juxtaposes Khotan 260, Patna 330 and Split Gāndhārī fragment 2.2 (verse 13). Patna 330 has confidence and supreme wisdom, without explicit energy; Split 2.2 has broken first lines, although its surviving two following lines share the inner-wealth imagery. The fragment must not be counted as a positive attestation of the word for energy. The relationship is shared wealth imagery with variant first lines, not a verbatim parallel.
+
+Compare [AN 7.6:1.3, 10.1–11.4](https://suttacentral.net/an7.6/pli/ms#1.3): the seven kinds of wealth in this Pāli exposition do not individually name energy, although confidence, moral shame, moral concern and wisdom occur. This is a thematic comparator, not a mapped direct parallel. The Gāndhārī verse is an additional contextual classification associated with the existing positive-classifications/treasure family (R017), distinct from the seven awakening-factor jewels of SN 46.42 and MĀ 58, and not a lexical definition.
+
+## Early Chinese Dhammapada, T 210
+
+Directly checked the corresponding verses in CBETA XML-P5 pinned to 7a838f655fbcc8232caccf9c155857e658452779 after locating the alignments in the [Bibliotheca Polyglotta edition](https://polyglotta.uio.no/index.php?page=fulltext&vid=80&view=fulltext). These are additional verse witnesses and require the same early-stratum qualifications as the other Dharmapada materials.
+
+- [T 210, 562a22–26, XML 554–558](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T04/T04n0210.xml#L554-L558), Dhp 7–8: the negative line names negligence/sluggishness and weakness, not explicit 精進; the positive names delight in constant diligence (常樂精進). Like the Pāli, the text contrasts contemplation of the body, sense restraint and moderation in food; unlike Pāli the defeating force is 邪 (wrong/evil), not an explicitly named Māra. Wind moves grass rather than the weak tree in Pāli.
+- [T 210, 564c10–11, XML 778–779](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T04/T04n0210.xml#L778-L779), Dhp 112: negligence and lack of diligence versus effort in diligent cultivation; one day, rather than the Gāndhārī moment.
+- [T 210, 565b18–19, XML 846–847](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T04/T04n0210.xml#L846-L847) and [570c9–11, XML 1301–1303](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T04/T04n0210.xml#L1301-L1303), Dhp 144: two related horse stanzas in T210 separately preserve energy with confidence and precepts, collectedness and other qualities. The first explicitly concludes in ending suffering; the second adds established knowledge/conduct and patience/harmony, and also ends sufferings. Do not equate the two placements with independent manuscripts or identical wording.
+- [T 210, 569a28–b1, XML 1174–1176](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T04/T04n0210.xml#L1174-L1176), Dhp 280: getting up at the proper time, with failure to progress on the path through sluggishness; no explicit 精進 in this verse (the adjacent verse's 勤行道 belongs to its own context).
+
+## Coverage limit
+
+The displayed full-text search of the received Gāndhārī PDF identified 217, 218, 260 and 316 via forms viryava, viya, viyava and virya, but the web PDF extraction repeats column headers and is not a reliable exhaustive lexical inventory. Unavailable dictionary and other manuscript leads remain open. No modern traditional commentary or a late doctrinal interpretation has been used.
