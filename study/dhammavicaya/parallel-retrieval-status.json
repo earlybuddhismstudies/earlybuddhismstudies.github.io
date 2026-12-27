@@ -9,7 +9,9 @@
     "https://staatsbibliothek-berlin.de/api/media/file/verzeichnis-handschriftenkataloge-turfanfragmente.pdf",
     "https://rep.adw-goe.de/bitstream/handle/11858/00-001S-0000-0023-9A89-F/VOHD_X11_Verlag.pdf?isAllowed=y&sequence=1",
     "https://epub.ub.uni-muenchen.de/25126/",
-    "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/mpsu_w_u.htm"
+    "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/mpsu_w_u.htm",
+    "https://hermesorder.no/docs/BMSC_2_2002.pdf#page=32",
+    "https://iriab.soka.ac.jp/content/pdf/blsf/BackIssues-BLSF%20%28I-III%29A______BLSF%20vol.%201.pdf"
   ],
   "records": [
     {
@@ -220,7 +222,12 @@
         "2616",
         "2976"
       ],
-      "catalogue": "https://www.dhammatalks.net/suttacentral/sc2016/sc/sht.html"
+      "catalogue": "https://www.dhammatalks.net/suttacentral/sc2016/sc/sht.html",
+      "note": "Partial lead verified in Wille 2002, BMSC II, p. 19 n. 7: SHT I 585a + SHT I 399 fr. 4 belong to the same folio 175; cited in revised MPS 16.15–17.8. Wille 2006 p. 94 cites SHT I 790r3 (MPS 1.8) and pp. 94–95 cite SHT I 399 fol. 180 (MPS 19/24). These are partial editorial comparisons, not complete direct transcriptions of this catalogue group; remaining primary editions and investigation loci are outstanding.",
+      "additional": [
+        "https://hermesorder.no/docs/BMSC_2_2002.pdf#page=32",
+        "https://iriab.soka.ac.jp/content/pdf/blsf/BackIssues-BLSF%20%28I-III%29A______BLSF%20vol.%201.pdf"
+      ]
     },
     {
       "id": "sf268",
@@ -286,12 +293,19 @@
       "pali_loci": [
         "dn16"
       ],
-      "status": "selected-primary-locus-reviewed-edition-incomplete",
+      "status": "fragment-text-reviewed-different-locus",
       "attempted_url": "https://github.com/suttacentral/sc-data/blob/c36ef7d039acb7ec7b17ad0c0293b5a7755817c5/html_text/san/sutta/sf/sf285.html",
-      "note": "One transcribed Sanskrit locus directly inspected. Full set of Sanskrit fragments and critical apparatus not inspected; full original edition remains an acquisition target.",
-      "source": "https://hermesorder.no/docs/TracesGandharanBuddhism.pdf#page=43",
-      "edition": "Wille 2002 BMSC II 17–24; exhibition catalogue pp. 7–9 reproduces folio 2 recto",
-      "decision": "DVC-S011"
+      "note": "Full published transliterations and notes inspected in scan. No. 1 Vṛji and monastic non-decline conditions; no. 2 MPS 16.15–17.8 (lifespan relinquishment and earthquake); no. 3 Putkasa's conversion; nos. 4–5 Mahāsudarśana (royal jewels, second/third dhyāna, queen). Different surviving loci from investigation; do not infer absence in missing lines. No. 2 also records SHT I 585a + SHT I 399 fr. 4 as parallel actual fragments in MPS 17.",
+      "source": "https://hermesorder.no/docs/BMSC_2_2002.pdf#page=32",
+      "edition": "Wille 2002, BMSC II, pp. 17–24 (PDF pp. 32–39); all five numbered groups",
+      "decision": "DVC-S011",
+      "ids": [
+        "MS 2379/uf4/5c",
+        "MS 2380/2, 12",
+        "MS 2380/54b",
+        "MS 2382/uf37/3d",
+        "MS 2382/67"
+      ]
     },
     {
       "id": "sf289",
@@ -310,11 +324,22 @@
       "pali_loci": [
         "dn16"
       ],
-      "status": "not-retrieved-at-pinned-html-path",
+      "status": "fragment-text-reviewed-bounded-negative",
       "attempted_url": "https://github.com/suttacentral/sc-data/blob/c36ef7d039acb7ec7b17ad0c0293b5a7755817c5/html_text/san/sutta/sf/sf289.html",
-      "note": "No negative lexical or doctrinal conclusion; seek printed edition and manuscript if available.",
-      "edition": "Wille 2006, pp. 75, 78, 94, 104, 132, 137",
-      "catalogue": "https://dhammatalks.net/suttacentral/sc2016/sc/sf.html"
+      "note": "Published transliterations and related editorial alignments screened using OCR and checked against page scans where necessary. /32 MPS 40.26–39 (Subhadra); /42 16.4–17.3 (Māra, earthquake); /89v 1.7–8; /91 proposed 19.7–10, 40.60–62 and 24.3–6 (assignment uncertain); /127 4.19–5.9; /222 1.34–2.1; /236 3.3–9 (four truths). No legible investigation name in these surviving portions; not a negative inference about unpreserved intervening material.",
+      "edition": "Wille 2006, BLSF I, pp. 75, 78, 94–95, 104–105, 132, 137",
+      "catalogue": "https://dhammatalks.net/suttacentral/sc2016/sc/sf.html",
+      "source": "https://iriab.soka.ac.jp/content/pdf/blsf/BackIssues-BLSF%20%28I-III%29A______BLSF%20vol.%201.pdf",
+      "ids": [
+        "Or.15003/32",
+        "Or.15003/42",
+        "Or.15003/89 verso",
+        "Or.15003/91 (proposed MPS alignments)",
+        "Or.15003/127",
+        "Or.15003/222",
+        "Or.15003/236"
+      ],
+      "decision": "DVC-S012"
     },
     {
       "id": "sf54",
@@ -718,11 +743,22 @@
       "pali_loci": [
         "dn33"
       ],
-      "status": "not-retrieved-at-pinned-html-path",
+      "status": "fragment-text-reviewed-partial-factor-context",
       "attempted_url": "https://github.com/suttacentral/sc-data/blob/c36ef7d039acb7ec7b17ad0c0293b5a7755817c5/html_text/san/sutta/sf/sf291.html",
-      "note": "No negative lexical or doctrinal conclusion; seek printed edition and manuscript if available.",
-      "edition": "Wille 2006, pp. 76, 106, 107, 120, 125, 138, 143",
-      "catalogue": "https://dhammatalks.net/suttacentral/sc2016/sc/sf.html"
+      "note": "Published transliterations and apparatus inspected. /135 recto c visibly preserves fragmentary + .[ī]ryaṃ prī(t)i, aligned by Wille with Saṅg VII.1 (vīryaṃ prītiḥ), two neighboring names in the seven awakening factors. The investigation name is not preserved on that line; no reconstruction is counted as independent letters. The other six fragments cover fourfold, fivefold or sixfold sets (including IV.13–24, V.12–24a, IV.20b–30a, IV.48–V.8, VI.14–17, IV.20b–28). Not seven independent investigation attestations.",
+      "edition": "Wille 2006, BLSF I, pp. 76, 106–108, 120, 125–126, 138, 143–144",
+      "catalogue": "https://dhammatalks.net/suttacentral/sc2016/sc/sf.html",
+      "source": "https://iriab.soka.ac.jp/content/pdf/blsf/BackIssues-BLSF%20%28I-III%29A______BLSF%20vol.%201.pdf",
+      "ids": [
+        "Or.15003/34",
+        "Or.15003/131",
+        "Or.15003/135",
+        "Or.15003/182",
+        "Or.15003/198",
+        "Or.15003/242",
+        "Or.15003/260"
+      ],
+      "decision": "DVC-S014"
     },
     {
       "id": "sf62",
@@ -946,11 +982,21 @@
       "pali_loci": [
         "dn34"
       ],
-      "status": "not-retrieved-at-pinned-html-path",
+      "status": "fragment-text-reviewed-different-locus",
       "attempted_url": "https://github.com/suttacentral/sc-data/blob/c36ef7d039acb7ec7b17ad0c0293b5a7755817c5/html_text/san/sutta/sf/sf290.html",
-      "note": "No negative lexical or doctrinal conclusion; seek printed edition and manuscript if available.",
-      "edition": "Wille 2006, pp. 75, 80, 110, 124, 141, 142",
-      "catalogue": "https://dhammatalks.net/suttacentral/sc2016/sc/sf.html"
+      "note": "Published transliterations and editorial alignments inspected: sections VIII.5/6 (33, 195), IX.3–4 (46), X.5–9 (142), V.9–VI.1 (250), VIII.6–7 (254). The /250 recto contains a fragmentary upaparīkṣ- expression of examination, but belongs to V.9(4a), not the seven-factor formula. No individually named investigation awakening factor survives in these loci.",
+      "edition": "Wille 2006, BLSF I, pp. 75–76, 80, 110, 124, 141–142",
+      "catalogue": "https://dhammatalks.net/suttacentral/sc2016/sc/sf.html",
+      "source": "https://iriab.soka.ac.jp/content/pdf/blsf/BackIssues-BLSF%20%28I-III%29A______BLSF%20vol.%201.pdf",
+      "ids": [
+        "Or.15003/33",
+        "Or.15003/46",
+        "Or.15003/142",
+        "Or.15003/195",
+        "Or.15003/250",
+        "Or.15003/254"
+      ],
+      "decision": "DVC-S013"
     },
     {
       "id": "sf50",
@@ -1128,12 +1174,12 @@
     "surviving-portions-reviewed-no-aligned-locus": 1,
     "selected-primary-loci-reviewed": 1,
     "primary-edition-reviewed-different-locus": 2,
-    "not-retrieved-at-pinned-html-path": 14,
-    "selected-primary-locus-reviewed-edition-incomplete": 1,
+    "not-retrieved-at-pinned-html-path": 11,
+    "fragment-text-reviewed-different-locus": 3,
+    "fragment-text-reviewed-bounded-negative": 2,
     "catalogue-section-different-locus": 7,
-    "fragment-text-reviewed-different-locus": 1,
     "selected-primary-loci-reviewed-editorial-supply": 1,
-    "fragment-text-reviewed-bounded-negative": 1,
+    "fragment-text-reviewed-partial-factor-context": 1,
     "direct-text-reviewed-recensional-difference": 1,
     "candidate-primary-edition-reviewed-catalogue-identity-pending": 1
   }
