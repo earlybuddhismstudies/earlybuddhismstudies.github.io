@@ -3,7 +3,7 @@
   "id": "viriya-textbook-v1",
   "page": "study/viriya/index.html",
   "source_sha256": "14832b71ddc89ac5309833cccf5d5b2a634fc46858c751d2cbc43ebd51ea3561",
-  "publication": "draft",
+  "publication": "ready",
   "mode": "reorganize",
   "front": [
     {
@@ -84,5 +84,17 @@
     {
       "id": "related-concepts"
     }
-  ]
+  ],
+  "approval": {
+    "input_sha256": "9818456372e5f63c3b2e9de5f281e869d038157c8d5a65d6b9993777e2ba44e9",
+    "reviewed": "2026-12-27",
+    "reference": "_maintainers/reviews/viriya-textbook-v1.md",
+    "checks": [
+      "anchors",
+      "arrangement",
+      "citations",
+      "desktop-mobile",
+      "preservation"
+    ]
+  }
 }
