@@ -2,7 +2,7 @@
   "concept": "dhammavicaya",
   "reviewed": "2026-12-27",
   "status": "partial",
-  "scope": "14 definition and usage families; 46 literal core Pāli segments in 30 discourse IDs, 71 word occurrences, 29 exact normalized strings. All literal locations now have local context adjudication or prior documented review, including abbreviated units; long-discourse complete contextual review is not claimed. Additional related Pāli expressions, identified Chinese parallel sections and selected Sanskrit witnesses reviewed. Multilingual and historical-scope gaps remain. D 4094 Tibetan original quotations: 27 lexical hits (24 long form, 3 shorter variants) locally reviewed across the entire transcribed work, plus independent examination of Up 6.080; not complete Tibetan corpus coverage. Additional early Sanskrit witnesses retrieved via original editions and reviewed by their preserved loci: SHT XI 4560, SF 70, SF 268; SF 285 full published edition and SF 289–291 published fragment transcriptions. SF 149 digital edition overlap and SHT 85 identity resolved; internal final editorial review remains open pending evidence coverage (external specialist review not planned).",
+  "scope": "14 definition and usage families; 46 literal core Pāli segments in 30 discourse IDs, 71 word occurrences, 29 exact normalized strings. All literal locations now have local context adjudication or prior documented review, including abbreviated units; long-discourse complete contextual review is not claimed. Additional related Pāli expressions, identified Chinese parallel sections and selected Sanskrit witnesses reviewed. Multilingual and historical-scope gaps remain. D 4094 Tibetan original quotations: 27 lexical hits (24 long form, 3 shorter variants) locally reviewed across the entire transcribed work, plus independent examination of Up 6.080; not complete Tibetan corpus coverage. Additional early Sanskrit witnesses retrieved via original editions and reviewed by their preserved loci: SHT XI 4560, SF 70, SF 268; SF 285 full published edition and SF 289–291 published fragment transcriptions. SF 149 digital edition overlap and SHT 85 identity resolved; internal final editorial review remains open pending evidence coverage (external specialist review not planned). Complete preserved-text context pass of MN 2, AN 6.58 and MN 146 (545 stored segments including headings) from the pinned local corpus; the remaining multilingual and historical scope is unchanged.",
   "families": [
     {
       "id": "def-inner-outer",
@@ -568,7 +568,7 @@
       "status": "partial",
       "edition": "Bilara MS root Pāli, f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
       "evidence": "#coverage-pali",
-      "gaps": "Full core literal census (46 segments, 71 tokens, 30 discourse IDs, 29 exact strings); all literal locations now have local section, received abbreviated unit, or prior context review. Expanded vicay/pavicin search also records related expressions, including Thag 10.7. 67 scope-review segments in 35 files remain excluded from early-source conclusions pending historical adjudication; no exhaustive claim for omitted repetitions, long-discourse complete reading or all semantic equivalents."
+      "gaps": "Full core literal census (46 segments, 71 tokens, 30 discourse IDs, 29 exact strings); all literal locations now have local section, received abbreviated unit, or prior context review. Expanded vicay/pavicin search also records related expressions, including Thag 10.7. 67 scope-review segments in 35 files remain excluded from early-source conclusions pending historical adjudication; no exhaustive claim for omitted repetitions, long-discourse complete reading or all semantic equivalents. MN 2, AN 6.58 and MN 146 now have complete received-text contextual readings, recorded in study/source-context-audit.html#review-dvc-full-context-20261227; the remaining longer discourse contexts need closure."
     },
     {
       "tradition": "Chinese Āgamas",
@@ -612,5 +612,15 @@
       "divergence": "#dvc-review-divergence",
       "consequences": "#dvc-review-consequences"
     }
+  },
+  "reader_editorial_review": {
+    "reviewed": "2026-12-27",
+    "standard": "scripts/concept-remodel/longform-article-template.md",
+    "scope": "Whole reader article; separated complete comparative research from teaching chapters, grouped all 14 definition families, added functions/effects and textual traditions, retained shared visual shell and opening illustration; research status remains partial.",
+    "full_context_checkpoint": [
+      "mn2",
+      "an6.58",
+      "mn146"
+    ]
   }
 }
