@@ -2,41 +2,41 @@
   "concept": "jhana",
   "status": "partial",
   "reviewed": "2026-12-27",
-  "scope": "Editorial catalogue of existing definition families and usage distinctions. Existing ongoing research is retained; no new source collation or hypothesis-status change.",
+  "scope": "Expanded candidate inventory with pinned corpus editions and new original-language MN 43/MN 44/MĀ 210–211, SĀ 568 and path-formulation comparison, including Tibetan Up 1.005. Catalogue remains partial; candidate discovery is not witness verification.",
   "coverage": [
     {
       "tradition": "Pāli Nikāyas and early Khuddaka",
       "status": "partial",
-      "edition": "Existing Pāli research and selective full-discourse checks",
-      "gaps": "Full lexical and formulation census remains open.",
+      "edition": "Bilara core literal census (2,524 distinct references); widened contextual candidate register: 403 base IDs, 1,397 references.",
+      "gaps": "Manual lexical adjudication, abbreviations, scope-review material and complete family-level collation remain open.",
       "evidence": "#jhana-cov-0"
     },
     {
       "tradition": "Chinese Āgamas",
       "status": "partial",
-      "edition": "Existing selected Chinese comparative records",
-      "gaps": "Further independent parallel coverage remains open.",
+      "edition": "All 2,469 indexed divisions across the six pinned CBETA Āgama collections scanned; 365 keyword-positive divisions; selected original-language comparisons reviewed.",
+      "gaps": "Each candidate still requires contextual adjudication and formula-level comparison; keyword-negative division does not exclude semantic evidence.",
       "evidence": "#jhana-cov-1"
     },
     {
       "tradition": "Sanskrit",
       "status": "partial",
-      "edition": "Selected Govindīya-sūtra comparison",
-      "gaps": "Further Sanskrit witnesses and editions remain open.",
+      "edition": "Selected Govindīya-sūtra versions; Sanskrit Bilara candidates and SHT OCR page leads inventoried.",
+      "gaps": "Original fragment readings, historical eligibility, editions and further corpus coverage remain open.",
       "evidence": "#jhana-cov-2"
     },
     {
       "tradition": "Tibetan",
       "status": "partial",
-      "edition": "Selected discourse quotations in D 4094",
-      "gaps": "Further Tibetan witnesses and editions remain open.",
+      "edition": "Selected D 4094 discourse quotations including direct reading of Up 1.005 (ju 6b–11a).",
+      "gaps": "Further Tibetan catalogue witnesses, alternate editions and original texts remain open.",
       "evidence": "#jhana-cov-3"
     },
     {
       "tradition": "Other early witnesses",
-      "status": "not-surveyed",
-      "edition": "No independent collation recorded",
-      "gaps": "Further witness assessment remains open.",
+      "status": "partial",
+      "edition": "Additional 149 pinned Taishō files checked for integrity and lexical candidates; Bilara Indic and SHT OCR candidate discovery.",
+      "gaps": "Early-layer and witness eligibility, original-text review and further Gāndhārī/Prakrit material remain open.",
       "evidence": "#jhana-cov-4"
     }
   ],
@@ -45,10 +45,11 @@
       "id": "def-fourfold",
       "kind": "explicit",
       "title": "Fourfold right collectedness",
-      "summary": "SN 45.8 defines right collectedness by the four jhānas with progressive changes in thought, joy, pleasure and mindfulness.",
-      "limits": "A path definition; individual parallel wording differs.",
+      "summary": "SN 45.8 gives the four jhānas as right collectedness; MĀ 189 abbreviates the fourfold sequence within the explanation of noble collectedness. SĀ 784 describes mental steadiness and unification instead of listing four stages.",
+      "limits": "SĀ 770 lists cultivation of right collectedness without this definition. SĀ 785 further distinguishes mundane and noble collectedness. Treat the formulations separately.",
       "records": [
-        "unique-formulations"
+        "unique-formulations",
+        "jh-path-formulation-comparison"
       ],
       "sources": [
         {
@@ -56,12 +57,24 @@
           "url": "https://suttacentral.net/sn45.8"
         },
         {
+          "label": "SĀ 770",
+          "url": "https://suttacentral.net/sa770"
+        },
+        {
           "label": "SĀ 784",
           "url": "https://suttacentral.net/sa784"
         },
         {
+          "label": "SĀ 785",
+          "url": "https://suttacentral.net/sa785"
+        },
+        {
           "label": "MĀ 189",
           "url": "https://suttacentral.net/ma189"
+        },
+        {
+          "label": "MN 117",
+          "url": "https://suttacentral.net/mn117"
         }
       ]
     },
@@ -69,10 +82,10 @@
       "id": "def-factors",
       "kind": "classification",
       "title": "Factors and abandoned hindrances",
-      "summary": "MN 43 analyzes first jhāna through absent hindrances and present qualities.",
-      "limits": "Do not generalize one factor list to every witness.",
+      "summary": "MN 43 contrasts five absent hindrances and five present factors of first jhāna; the five factors are also listed in the Dhammadinnā witnesses MĀ 210 and Up 1.005.",
+      "limits": "MĀ 211 is the dialogue parallel to MN 43 but does not contain this factor question. Five absent and five present do not imply five one-to-one pairs or a prescribed sensory object.",
       "records": [
-        "comparative-studies"
+        "jh-first-five-witnesses"
       ],
       "sources": [
         {
@@ -80,8 +93,16 @@
           "url": "https://suttacentral.net/mn43"
         },
         {
+          "label": "MĀ 210",
+          "url": "https://suttacentral.net/ma210"
+        },
+        {
           "label": "MĀ 211",
           "url": "https://suttacentral.net/ma211"
+        },
+        {
+          "label": "Up 1.005, D 4094 ju 8a.1–4",
+          "url": "https://github.com/Esukhia/derge-tengyur/blob/174653137d62af481f53c6ae3dc842bf8629323e/text/146_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BD%8B%E0%BD%94%E0%BC%8D_%E0%BD%87%E0%BD%B4.txt#L103-L106"
         }
       ]
     },
@@ -90,7 +111,7 @@
       "kind": "context",
       "title": "Jhāna in gradual training",
       "summary": "MN 39 and DN 2 place the attainments after the preparatory training and abandonment of hindrances.",
-      "limits": "Path context, not a standalone lexical definition.",
+      "limits": "Path context, not a standalone lexical definition; witness-specific prerequisites and formulation differences are documented in the source-context audit.",
       "records": [
         "purification"
       ],
@@ -102,6 +123,18 @@
         {
           "label": "DN 2",
           "url": "https://suttacentral.net/dn2"
+        },
+        {
+          "label": "DĀ 27",
+          "url": "https://suttacentral.net/da27"
+        },
+        {
+          "label": "MĀ 182",
+          "url": "https://suttacentral.net/ma182"
+        },
+        {
+          "label": "EĀ 49.8",
+          "url": "https://suttacentral.net/ea49.8"
         }
       ]
     },
@@ -262,6 +295,34 @@
         {
           "label": "Govindīya-sūtra",
           "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/skt/skt-lo-mvu85.html"
+        }
+      ]
+    },
+    {
+      "id": "def-pleasant-relinquishment",
+      "kind": "functional",
+      "title": "Pleasure that helps abandon craving",
+      "summary": "MN 44 and MĀ 210 identify first-jhāna pleasure as an exception to the usual association of pleasant feeling with lust. Up 1.005 explicitly extends this example to the first, second and third dhyānas. All three associate fourth-jhāna neutral feeling with abandoning ignorance.",
+      "limits": "The examples describe beneficial feeling and its relinquishing function; attainment alone is not proof of irreversible eradication of every tendency.",
+      "records": [
+        "jh-dhammadinna-feeling"
+      ],
+      "sources": [
+        {
+          "label": "MN 44:28",
+          "url": "https://suttacentral.net/mn44"
+        },
+        {
+          "label": "MĀ 210, T I 789c9–19",
+          "url": "https://suttacentral.net/ma210"
+        },
+        {
+          "label": "Up 1.005, D 4094 ju 10a.2–10b.2",
+          "url": "https://github.com/Esukhia/derge-tengyur/blob/174653137d62af481f53c6ae3dc842bf8629323e/text/146_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BD%8B%E0%BD%94%E0%BC%8D_%E0%BD%87%E0%BD%B4.txt#L136-L144"
+        },
+        {
+          "label": "AN 4.123",
+          "url": "https://suttacentral.net/an4.123"
         }
       ]
     }

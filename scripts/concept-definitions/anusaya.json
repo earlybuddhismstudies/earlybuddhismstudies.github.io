@@ -2,7 +2,7 @@
   "concept": "anusaya",
   "status": "partial",
   "reviewed": "2026-12-27",
-  "scope": "Editorial synthesis of the existing EBS reader and textual records. No new full-discourse or independent parallel review; not a corpus-wide definition census.",
+  "scope": "Editorial synthesis of the existing EBS reader and textual records. No new full-discourse or independent parallel review; not a corpus-wide definition census. Updated 27 December with the relevant original-language Jhāna comparative findings; full corpus survey remains open.",
   "coverage": [
     {
       "tradition": "Pāli Nikāyas and early Khuddaka",
@@ -13,8 +13,8 @@
     },
     {
       "tradition": "Chinese Āgamas",
-      "status": "not-surveyed",
-      "edition": "Chinese comparison leads; independent review pending",
+      "status": "partial",
+      "edition": "MĀ 210 original feeling exception checked.",
       "gaps": "Full independent witness and edition review remains open.",
       "evidence": "#anusaya-cov-1"
     },
@@ -27,8 +27,8 @@
     },
     {
       "tradition": "Tibetan",
-      "status": "not-surveyed",
-      "edition": "No independent collation recorded",
+      "status": "partial",
+      "edition": "Up 1.005, D 4094 ju 10a.2–10b.2 original checked.",
       "gaps": "Further witness assessment remains open; no new manuscript collation.",
       "evidence": "#anusaya-cov-3"
     },
@@ -105,15 +105,24 @@
       "id": "def-exceptions",
       "kind": "context",
       "title": "Exceptions to the usual association",
-      "summary": "MN 44 cites first-jhāna pleasure, distress of aspiration and fourth-jhāna neutral feeling as exceptions.",
+      "summary": "MN 44 and MĀ 210 cite first-jhāna pleasure, distress of aspiration and fourth-jhāna neutral feeling as exceptions; the Tibetan Up 1.005 explicitly includes the first three dhyānas in its example of pleasure.",
       "limits": "These examples are not proof that all underlying tendencies have been uprooted.",
       "records": [
-        "research-findings"
+        "research-findings",
+        "jh-pleasant-without-lust"
       ],
       "sources": [
         {
           "label": "MN 44",
           "url": "https://suttacentral.net/mn44"
+        },
+        {
+          "label": "MĀ 210",
+          "url": "https://suttacentral.net/ma210"
+        },
+        {
+          "label": "Up 1.005, ju 10a.2–5",
+          "url": "https://github.com/Esukhia/derge-tengyur/blob/174653137d62af481f53c6ae3dc842bf8629323e/text/146_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BD%8B%E0%BD%94%E0%BC%8D_%E0%BD%87%E0%BD%B4.txt#L136-L144"
         }
       ]
     },
