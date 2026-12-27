@@ -676,11 +676,14 @@
       "pali_loci": [
         "dn33"
       ],
-      "status": "not-retrieved-at-pinned-html-path",
+      "status": "selected-primary-loci-reviewed-editorial-supply",
       "attempted_url": "https://github.com/suttacentral/sc-data/blob/c36ef7d039acb7ec7b17ad0c0293b5a7755817c5/html_text/san/sutta/sf/sf149.html",
-      "note": "No negative lexical or doctrinal conclusion; seek printed edition and manuscript if available.",
-      "edition": "Stache-Rosen 1968; catalogue relation may overlap the already reviewed SF 253 edition",
-      "catalogue": "https://dhammatalks.net/suttacentral/sc2016/sc/sf.html"
+      "note": "SF 149 catalogues Stache-Rosen 1968. The retrieved SF 253 transcription footer identifies Stache-Rosen 1968, pp.41–206, together with Waldschmidt 1955b. SC 260 supplies dharmapravicayo and subsequent names after the partly attested mindfulness name; the print apparatus is not independently inspected. Same digital edition as DVC-S003; do not count as another manuscript witness.",
+      "edition": "Stache-Rosen 1968 (digital transcription identified by its bibliography; print apparatus outstanding)",
+      "catalogue": "https://dhammatalks.net/suttacentral/sc2016/sc/sf.html",
+      "decision": "DVC-S003",
+      "source": "https://github.com/suttacentral/sc-data/blob/c36ef7d039acb7ec7b17ad0c0293b5a7755817c5/html_text/san/sutta/sf/sf253.html",
+      "identity_source": "https://suttacentral.net/api/suttaplex/sf149"
     },
     {
       "id": "sf176",
@@ -702,7 +705,7 @@
       "status": "not-retrieved-at-pinned-html-path",
       "attempted_url": "https://github.com/suttacentral/sc-data/blob/c36ef7d039acb7ec7b17ad0c0293b5a7755817c5/html_text/san/sutta/sf/sf176.html",
       "note": "No negative lexical or doctrinal conclusion; seek printed edition and manuscript if available.",
-      "edition": "Tripathi 1985, pp. 191–199",
+      "edition": "Tripāṭhī 1985, Saṅgīti-Sūtra, Nipāta II, und Ekottarāgama-Parallelen, pp. 191–199 (twofold section; primary text not retrieved)",
       "catalogue": "https://dhammatalks.net/suttacentral/sc2016/sc/sf.html"
     },
     {
@@ -724,7 +727,8 @@
       ],
       "status": "selected-primary-loci-reviewed-editorial-supply",
       "decision": "DVC-S003",
-      "source": "https://github.com/suttacentral/sc-data/blob/c36ef7d039acb7ec7b17ad0c0293b5a7755817c5/html_text/san/sutta/sf/sf253.html"
+      "source": "https://github.com/suttacentral/sc-data/blob/c36ef7d039acb7ec7b17ad0c0293b5a7755817c5/html_text/san/sutta/sf/sf253.html",
+      "note": "Bibliography identifies Stache-Rosen 1968 (also catalogued SF 149) and Waldschmidt 1955b. Embedded article identifier sf250 is inconsistent with the catalogue; use actual transcription, title, source and locus, not that ID."
     },
     {
       "id": "sf291",
@@ -962,7 +966,7 @@
       "status": "not-retrieved-at-pinned-html-path",
       "attempted_url": "https://github.com/suttacentral/sc-data/blob/c36ef7d039acb7ec7b17ad0c0293b5a7755817c5/html_text/san/sutta/sf/sf175.html",
       "note": "No negative lexical or doctrinal conclusion; seek printed edition and manuscript if available.",
-      "edition": "Tripathi 1980",
+      "edition": "Tripāṭhī 1980, Die Einleitung des Daśottarasūtra, Indianisme et Bouddhisme 23, pp. 353–358 (introductory section; primary text not retrieved)",
       "catalogue": "https://dhammatalks.net/suttacentral/sc2016/sc/sf.html"
     },
     {
@@ -1138,15 +1142,16 @@
       "pali_loci": [
         "mn146"
       ],
-      "status": "candidate-primary-edition-reviewed-catalogue-identity-pending",
+      "status": "fragment-text-reviewed-different-locus",
       "ids": [
-        "4560 (identified as another MN 146 Sanskrit witness by Anālayo, 2011 p.831 n.60; mapping to current catalogue grouping not independently verified)"
+        "4560"
       ],
-      "note": "SHT XI 4560 directly inspected: MN III 275.34–276.22; SĀ 276 T 75b20–c5; Vinaya parallel T 1442 793c2–24. No individually named awakening factor preserved; no claim about lost portions. Exact catalogue grouping sht-sutta85 not independently verified.",
+      "note": "SHT XI 4560 directly inspected: MN III 275.34–276.22; SĀ 276 T 75b20–c5; Vinaya parallel T 1442 793c2–24. No individually named awakening factor preserved; no claim about lost portions. SuttaCentral metadata explicitly identifies this catalogue group with SHT 4560.",
       "catalogue": "https://www.dhammatalks.net/suttacentral/sc2016/sc/sht.html",
       "source": "https://rep.adw-goe.de/bitstream/handle/11858/00-001S-0000-0023-9A89-F/VOHD_X11_Verlag.pdf?isAllowed=y&sequence=1",
       "edition": "Wille 2012, SHT XI, pp. 119–121, no. 4560 (Z 92)",
-      "decision": "DVC-S008"
+      "decision": "DVC-S008",
+      "identity_source": "https://suttacentral.net/api/suttaplex/sht-sutta85"
     }
   ],
   "additional_witnesses": [
@@ -1164,7 +1169,8 @@
       "locus": "SHT XI 4560 (Z 92), pp.119–121",
       "status": "direct primary edition reviewed; no aligned factor formula preserved",
       "comparison": "MN 146, SĀ 276, D 3 and T 1442",
-      "limits": "catalogue identity sht-sutta85 not independently established; lost text not reconstructed"
+      "limits": "Catalogue identity confirmed by SuttaCentral metadata; lost text not reconstructed.",
+      "identity_source": "https://suttacentral.net/api/suttaplex/sht-sutta85"
     }
   ],
   "current_status_counts": {
@@ -1174,13 +1180,12 @@
     "surviving-portions-reviewed-no-aligned-locus": 1,
     "selected-primary-loci-reviewed": 1,
     "primary-edition-reviewed-different-locus": 2,
-    "not-retrieved-at-pinned-html-path": 11,
-    "fragment-text-reviewed-different-locus": 3,
+    "not-retrieved-at-pinned-html-path": 10,
+    "fragment-text-reviewed-different-locus": 4,
     "fragment-text-reviewed-bounded-negative": 2,
     "catalogue-section-different-locus": 7,
-    "selected-primary-loci-reviewed-editorial-supply": 1,
+    "selected-primary-loci-reviewed-editorial-supply": 2,
     "fragment-text-reviewed-partial-factor-context": 1,
-    "direct-text-reviewed-recensional-difference": 1,
-    "candidate-primary-edition-reviewed-catalogue-identity-pending": 1
+    "direct-text-reviewed-recensional-difference": 1
   }
 }

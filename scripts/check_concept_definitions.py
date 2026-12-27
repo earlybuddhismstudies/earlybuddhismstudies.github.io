@@ -77,8 +77,24 @@ def validate(html, spec, slug):
     if spec.get('status') == 'complete':
         need(all(c.get('status') == 'reviewed' and not c.get('gaps') for c in coverage),
              'Complete claim conflicts with gaps')
-        need(bool(spec.get('independent_review')) and spec.get('unresolved_candidates') == 0,
-             'Complete claim requires documented independent review and no unresolved candidates')
+        need(spec.get('unresolved_candidates') == 0,
+             'Complete claim requires no unresolved candidates within the declared scope')
+        review = spec.get('final_editorial_review')
+        need(isinstance(review, dict), 'Complete claim requires documented internal final editorial review')
+        if isinstance(review, dict):
+            need(review.get('method') == 'internal-ai-assisted' and bool(review.get('reviewed') and review.get('scope'))
+                 and review.get('external_specialist_review') is False,
+                 'Final review must disclose its internal method, date, scope and lack of external specialist review')
+            checks = review.get('checks')
+            questions = {'witnesses', 'counterexample', 'translation', 'divergence', 'consequences'}
+            need(isinstance(checks, dict) and set(checks) == questions,
+                 'Final review must address all five editorial questions')
+            if isinstance(checks, dict):
+                anchors = list(checks.values())
+                need(all(isinstance(a, str) and a.startswith('#') and m.ids[a[1:]] == 1
+                         and bool(m.hrefs.get(a[1:], set())) for a in anchors)
+                     and len({str(a) for a in anchors}) == len(anchors),
+                     'Final review needs distinct, existing, source-linked evidence sections')
     families = spec.get('families', [])
     need(bool(families), 'Empty catalogue: add verified entries or an explicit no-definition finding with evidence')
     family_ids = [f.get('id') for f in families]

@@ -702,7 +702,7 @@ The register includes sixteen selected passage comparisons and four identified l
 
 ### Final review of a Pāli concept
 
-After writing the study, test its most important claim again. Record a conclusion for each question with references to the passages examined.
+After writing the study, test its most important claim again. Record a conclusion for each question with references to the passages examined. The founder confirmed on 27 December 2026 that no external specialist review is planned. Completion denotes internal AI-assisted editorial review of a disclosed source scope, not peer review. A complete definition profile records `final_editorial_review` with `method: internal-ai-assisted`, `reviewed`, `scope`, `external_specialist_review: false`, and five distinct local evidence anchors in `checks` (`witnesses`, `counterexample`, `translation`, `divergence`, `consequences`). Require reviewed coverage and zero unresolved candidates within that scope; disclose inaccessible material.
 
 1.  Which witnesses might the direct parallel index have missed? Check related passages and partial overlaps in context.
 2.  What is the strongest counterexample? State which part of the claim survives.
