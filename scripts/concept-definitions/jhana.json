@@ -2,7 +2,7 @@
   "concept": "jhana",
   "status": "partial",
   "reviewed": "2026-12-27",
-  "scope": "Expanded candidate inventory with pinned corpus editions and new original-language MN 43/MN 44/MĀ 210–211, SĀ 568 and path-formulation comparison, including Tibetan Up 1.005. Catalogue remains partial; candidate discovery is not witness verification. Further contextual review: MN 52/AN 11.16, MĀ 217 and T 92; MN 64/MĀ 205 and SĀ 864–870; AN 9.36 and AN 4.123–124.  Added original-language MN 122/MĀ 191/D 291, MN 128/MĀ 72, MN 31/MĀ 185/EĀ 24.8, MN 127/MĀ 79, and MN 125/MĀ 198 with the bounded D 4094 quotation; RS 12 identified with edition-level collation pending. See review batch; candidate inventory still open.",
+  "scope": "Expanded candidate inventory with pinned corpus editions and new original-language MN 43/MN 44/MĀ 210–211, SĀ 568 and path-formulation comparison, including Tibetan Up 1.005. Catalogue remains partial; candidate discovery is not witness verification. Further contextual review: MN 52/AN 11.16, MĀ 217 and T 92; MN 64/MĀ 205 and SĀ 864–870; AN 9.36 and AN 4.123–124.  Added original-language MN 122/MĀ 191/D 291, MN 128/MĀ 72, MN 31/MĀ 185/EĀ 24.8, MN 127/MĀ 79, and MN 125/MĀ 198 with the bounded D 4094 quotation; RS 12 identified with edition-level collation pending. See review batch; candidate inventory still open. Added original Pāli, Chinese, Tibetan and edited Sanskrit passage comparisons on progressive cessation, thorns, noble silence, graded happiness and sensory non-registration; limits retained.",
   "coverage": [
     {
       "tradition": "Pāli Nikāyas and early Khuddaka",
@@ -21,14 +21,14 @@
     {
       "tradition": "Sanskrit",
       "status": "partial",
-      "edition": "Selected Govindīya-sūtra versions; Sanskrit Bilara candidates and SHT OCR page leads inventoried.",
+      "edition": "Selected Govindīya-sūtra versions; Sanskrit Bilara candidates and SHT OCR page leads inventoried. The relevant Pukkusa unit of SF 245 (§§28.13–37) reviewed in the edited Sanskrit text, distinguishing preserved and supplied words.",
       "gaps": "Original fragment readings, historical eligibility, editions and further corpus coverage remain open.",
       "evidence": "#jhana-cov-2"
     },
     {
       "tradition": "Tibetan",
       "status": "partial",
-      "edition": "Selected D 4094 discourse quotations including direct reading of Up 1.005 (ju 6b–11a). D 291 (emptiness preparation, Derge 255b–256b) and D 4094 nyu 40b–41b (taming quotation) directly reviewed in relevant passages.",
+      "edition": "Selected D 4094 discourse quotations including direct reading of Up 1.005 (ju 6b–11a). D 291 (emptiness preparation, Derge 255b–256b) and D 4094 nyu 40b–41b (taming quotation) directly reviewed in relevant passages. D 4094 nyu 4b–7a directly reviewed: bounded feeling-classification and cessation quotations.",
       "gaps": "Further Tibetan catalogue witnesses, alternate editions and original texts remain open.",
       "evidence": "#jhana-cov-3"
     },
@@ -501,6 +501,167 @@
         {
           "label": "D 4094, nyu 40b.3–41b.1",
           "url": "https://github.com/Esukhia/derge-tengyur/blob/174653137d62af481f53c6ae3dc842bf8629323e/text/147_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BD%8B%E0%BD%94%E0%BD%8D_%E0%BD%89%E0%BD%B4.txt#L625-L639"
+        }
+      ]
+    },
+    {
+      "id": "def-progressive-cessation",
+      "kind": "classification",
+      "title": "Progressive cessation of activities",
+      "summary": "SN 36.11, SĀ 474 and a bounded Tibetan discourse quotation preserve cessation of speech, thought and examination, joy, and breathing respectively across the four attainments. AN 9.31 instead starts with sensual perception.",
+      "limits": "SĀ 473 preserves the feeling inquiry but no numbered cessation list. The Tibetan excerpt omits explicit formless steps and has a variant in one cessation formula. Distinguish temporary cessation from final release; the breathing formula is not a breath-holding instruction.",
+      "records": [
+        "jh-progressive-cessation-witnesses"
+      ],
+      "sources": [
+        {
+          "label": "SN 36.11",
+          "url": "https://suttacentral.net/sn36.11"
+        },
+        {
+          "label": "AN 9.31",
+          "url": "https://suttacentral.net/an9.31"
+        },
+        {
+          "label": "SĀ 473",
+          "url": "https://suttacentral.net/sa473"
+        },
+        {
+          "label": "SĀ 474",
+          "url": "https://suttacentral.net/sa474"
+        },
+        {
+          "label": "D 4094, nyu 6a.2–7a.3",
+          "url": "https://github.com/Esukhia/derge-tengyur/blob/174653137d62af481f53c6ae3dc842bf8629323e/text/147_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BD%8B%E0%BD%94%E0%BD%8D_%E0%BD%89%E0%BD%B4.txt#L72-L89"
+        }
+      ]
+    },
+    {
+      "id": "def-thorns",
+      "kind": "functional",
+      "title": "Thorns to progressively quieter attainments",
+      "summary": "AN 10.72 and MĀ 84 describe noise as a thorn to first jhāna, thought and examination to second, joy to third and breathing to fourth. MĀ 84 additionally names the prior perceptions as thorns at the formless stages.",
+      "limits": "The narrative concerns seeking quiet surroundings; it does not specify whether noise is registered during uninterrupted first jhāna or interferes with entering or maintaining it. Chinese terminology for the last formless stage is retained rather than harmonized.",
+      "records": [
+        "jh-thorn-witnesses"
+      ],
+      "sources": [
+        {
+          "label": "AN 10.72",
+          "url": "https://suttacentral.net/an10.72"
+        },
+        {
+          "label": "MĀ 84",
+          "url": "https://suttacentral.net/ma84"
+        }
+      ]
+    },
+    {
+      "id": "def-noble-silence",
+      "kind": "explicit",
+      "title": "Second jhāna as noble silence",
+      "summary": "SN 21.1 and SĀ 501 identify second jhāna as noble silence. SN 40.2 supplies a related Pāli account of intrusive thought-associated perception and attention; training restores stability.",
+      "limits": "SĀ 501 has an anomalous final printed third-jhāna label despite the second-jhāna formula. Neither text identifies the particular content of thought in first jhāna.",
+      "records": [
+        "jh-noble-silence-variant"
+      ],
+      "sources": [
+        {
+          "label": "SN 21.1",
+          "url": "https://suttacentral.net/sn21.1"
+        },
+        {
+          "label": "SN 40.2",
+          "url": "https://suttacentral.net/sn40.2"
+        },
+        {
+          "label": "SĀ 501",
+          "url": "https://suttacentral.net/sa501"
+        }
+      ]
+    },
+    {
+      "id": "def-graded-happiness",
+      "kind": "classification",
+      "title": "Increasingly refined happiness",
+      "summary": "MN 59, SN 36.19–20 and SĀ 485 rank sensual pleasure below first jhāna and progressively quieter attainments. The Pāli argument does not restrict sukha to pleasant feeling; cessation of perception and feeling is ranked highest in this comparison.",
+      "limits": "SĀ 485 concludes with four kinds of happiness instead of the Pāli closing formulation. The bounded Tibetan MN 59 quotation preserves feeling classifications, not the jhāna-happiness ladder. SHT fragment readings are reported by Anālayo, not independently collated.",
+      "records": [
+        "jh-happiness-graded-witnesses"
+      ],
+      "sources": [
+        {
+          "label": "MN 59",
+          "url": "https://suttacentral.net/mn59"
+        },
+        {
+          "label": "SN 36.19",
+          "url": "https://suttacentral.net/sn36.19"
+        },
+        {
+          "label": "SN 36.20",
+          "url": "https://suttacentral.net/sn36.20"
+        },
+        {
+          "label": "SĀ 485",
+          "url": "https://suttacentral.net/sa485"
+        },
+        {
+          "label": "D 4094, nyu 4b.7–6a.2",
+          "url": "https://github.com/Esukhia/derge-tengyur/blob/174653137d62af481f53c6ae3dc842bf8629323e/text/147_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BD%8B%E0%BD%94%E0%BD%8D_%E0%BD%89%E0%BD%B4.txt#L53-L72"
+        }
+      ]
+    },
+    {
+      "id": "def-sensory-nonperception",
+      "kind": "context",
+      "title": "Alertness, sensory non-registration and faculty development",
+      "summary": "DN 16 and its Chinese and Sanskrit narrative witnesses describe awake non-registration of external events; T 7 specifically excludes cessation in its exchange. MN 38 and MN 152 and their Chinese parallels supply contextual controls on non-reactivity at sense contact.",
+      "limits": "None of these narrative passages assigns the non-hearing episode to a numbered jhāna. MN 38 places a sense-contact instruction after the attainments; MĀ 201 lacks the corresponding gradual-training block. MN 152/SĀ 282 reject non-seeing/non-hearing alone as faculty development, not as possible features of attainment. Sanskrit restorations are not independent attestation.",
+      "records": [
+        "jh-sensory-witnesses",
+        "jh-sensory-contact-control"
+      ],
+      "sources": [
+        {
+          "label": "DN 16",
+          "url": "https://suttacentral.net/dn16"
+        },
+        {
+          "label": "DĀ 2",
+          "url": "https://suttacentral.net/da2"
+        },
+        {
+          "label": "T 5",
+          "url": "https://suttacentral.net/t5"
+        },
+        {
+          "label": "T 6",
+          "url": "https://suttacentral.net/t6"
+        },
+        {
+          "label": "T 7",
+          "url": "https://suttacentral.net/t7"
+        },
+        {
+          "label": "SF 245, §§28.13–37",
+          "url": "https://suttacentral.net/sf245"
+        },
+        {
+          "label": "MN 38",
+          "url": "https://suttacentral.net/mn38"
+        },
+        {
+          "label": "MĀ 201",
+          "url": "https://suttacentral.net/ma201"
+        },
+        {
+          "label": "MN 152",
+          "url": "https://suttacentral.net/mn152"
+        },
+        {
+          "label": "SĀ 282",
+          "url": "https://suttacentral.net/sa282"
         }
       ]
     }
