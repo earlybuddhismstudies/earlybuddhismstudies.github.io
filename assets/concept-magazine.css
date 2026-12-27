@@ -82,7 +82,7 @@ body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .conce
   padding: 0;
   border: 0;
 }
-body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-chapter > h2::before {
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-chapter > h2:first-of-type::before {
   content: var(--concept-chapter-folio, none);
   display: block;
   font: 500 .75rem/1.4 var(--ebs-sans, system-ui, sans-serif);
@@ -98,7 +98,7 @@ body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .conce
   max-width: none;
   margin-bottom: 1.1rem;
 }
-body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-overview > h2::before {
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-overview > h2:first-of-type::before {
   display: inline;
   margin: 0 .75rem 0 0;
 }

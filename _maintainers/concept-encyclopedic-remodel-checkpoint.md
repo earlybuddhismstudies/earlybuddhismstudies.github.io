@@ -52,3 +52,10 @@ The Anussati reader also uses the approved founder designation instead of a pers
 - Paritta (4 families), Rakkhā (4 families), Sallekha (3 families): restructured the readers, added partial source-linked catalogues, integrated existing Lotus illustrations and preserved original registers and anchors. No new witness collation or thesis-status change. 1 legacy profiles remain. Next Jhāna (existing encyclopedic article and ongoing research). Verify publication and responsive tests separately.
 
 - Jhāna: preserved the existing encyclopedic article and ongoing research, linked 10 existing definition and usage families in the standard catalogue, and added coverage status. No legacy profile backlog remains; deployment and comprehensive editorial QA remain separate.
+
+
+## Final template verification — 2026-12-27
+
+- Revision `9a14ccbaa81b180b1336a6a40eca3f4aca186eb8`: GitHub Concept template application passed (70 pages compliant, 0 changed, 0 exceptions, 0 editorial backlog; template `1.1.1-3d400a8e4cb6c765`). Existing concept remodeling and Pages deployment passed. Definition audit: 69 partial and 1 complete; this measures catalogue structure, not exhaustive scholarship.
+- Desktop live visual spot-check: Ānāpānasati (reference reader), Sallekha (short reader, opening artwork and grouped definitions table), Jhāna (long reader), and Nimitta (reader with original research register). Shared navigation, typography and integrated Lotus-style artwork visible. A repeated chapter folio on multiple H2 headings within one section was identified; the shared CSS selector is restricted to the first H2 of each chapter. No duplicated source content is removed. New template propagation/deployment must be verified after this fix. Mobile and individual full-page visual review of all 70 are not claimed.
+- Separate research-source audit flags changed published arguments JH-01, JH-03, JH-07, JH-10 and JH-12; that ongoing source-review work is not modified or marked complete by this template migration.

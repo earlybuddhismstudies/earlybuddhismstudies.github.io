@@ -80,4 +80,4 @@ Index snapshot: 70 distinct study slugs on 2026-12-27; inspected at `710c103710b
 | Viveka | `viveka` | Present | Review existing reader |
 | Vossagga | `vossagga` | Present | Remodeled; 6 definition/usage families from existing evidence |
 
-Next: verify all indexed readers, template propagation and deployment; no legacy profile backlog remains. Treat this checklist as live editorial work, not a substitute for source review.
+Template and deployment verification passed at revision `9a14ccb`; see checkpoint. No legacy profile backlog remains. The later chapter-folio CSS fix requires a fresh deployment check. Treat this checklist as live editorial work, not a substitute for source review.
