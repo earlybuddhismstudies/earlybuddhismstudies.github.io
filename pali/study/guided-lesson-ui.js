@@ -195,7 +195,7 @@ export function createCourseOverview({progress,lesson,onChoose,onContinue,onSkip
  const completed=progress.filter(row=>row.completed).length,skipped=progress.filter(row=>row.skipped).length,row=progress.find(row=>row.lesson.id===lesson?.id);
  const continuing=row?.session&&(row.session.phase!=='complete'||hasActive(row.session)),allComplete=completed===progress.length;
  const varied=progress.map(row=>extendedProgress(row.lesson,row.session));const totalVaried=varied.reduce((n,p)=>n+p.assessed,0),passedVaried=varied.reduce((n,p)=>n+p.correct,0),totalTranslations=varied.reduce((n,p)=>n+p.comparisons,0),reviewedTranslations=varied.reduce((n,p)=>n+p.reviewed,0);
- section.append(el('p','From words and forms to closer reading','ps-course-label'),el('h2','Learn Pāli step by step'),el('p','Read a complete lesson on sounds, vocabulary or grammar, then practise interactively using early Buddhist texts. Then apply the material in writing, text reconstruction, grammar matching, guided sentence production and independent composition. At the ends of major sections, use several skills together in longer authentic passages. Repeat exercises that need more work or move on when you choose.','ps-lesson-goal'));
+ section.append(el('p','From words and forms to closer reading','ps-course-label'),el('h2','Learn Pāli step by step'),el('p','Follow the course path below: choose a unit, read the lesson, complete its practice and then continue to the next unit. Each level builds towards reading longer passages independently.','ps-lesson-goal'),el('p','The course units are your main learning route. Extra grammar and vocabulary practice is optional support, available whenever you want to review. It is not a separate level or a prerequisite for moving on.','ps-lesson-meta'));
  if(track&&tracks.length){
   const level=el('section','','ps-course-levels');level.setAttribute('aria-label','Choose course level');
   for(const entry of tracks){
@@ -209,8 +209,6 @@ export function createCourseOverview({progress,lesson,onChoose,onContinue,onSkip
  summary.append(el('p',completed+' of '+progress.length+' first practice rounds completed'+(skipped?' · '+skipped+' skipped':''),'ps-lesson-saved'),bar);section.append(summary);
  if(totalVaried)section.append(el('p',passedVaried+'/'+totalVaried+' additional assessed exercises passed · '+reviewedTranslations+'/'+totalTranslations+' free responses self-reviewed','ps-lesson-meta'));
  if(track?.id==='advanced'){const p=progress.map(row=>fullReadingProgress(row.lesson,row.session));section.append(el('p',p.reduce((n,x)=>n+x.reviewed,0)+'/'+p.reduce((n,x)=>n+x.total,0)+' full-discourse passage translations reviewed','ps-lesson-result'))}
- if(adaptivePanel)section.append(adaptivePanel);
- if(reviewPanel)section.append(reviewPanel);
  const next=el('section','','ps-lesson-recommended');
  if(lesson){
   next.append(el('p',continuing?'Continue your unit':allComplete?'Core practice rounds completed':row.completed?'Revisit a completed unit':'Up next','ps-course-label'),el('h3',lesson.title),el('p',lesson.goal));
@@ -222,6 +220,7 @@ export function createCourseOverview({progress,lesson,onChoose,onContinue,onSkip
   next.append(actions);
  }else next.append(el('h3','Choose a unit to return to'),el('p','All units are currently skipped. Open any unit below or use Include again to put it back in your course.'));
  section.append(next,el('h3','Your course path'),el('p','Start at the beginning or choose a stage. Skipped units stay available and do not count as completed.','ps-lesson-meta'));
+
  for(const [stageIndex,stage] of (track?.stages||courseStages).entries()){
   const rows=stage.lessonIds.map(id=>progress.find(item=>item.lesson.id===id)).filter(Boolean);
   const group=el('details','','ps-course-stage');group.open=stage.lessonIds.includes(lesson?.id)||(stageIndex===0&&(!lesson||rows.some(item=>!item.completed&&!item.skipped)));
@@ -240,7 +239,11 @@ export function createCourseOverview({progress,lesson,onChoose,onContinue,onSkip
   }
   group.append(list);section.append(group);
  }
- section.append(otherPractice());return section;
+ const extras=el('details','','ps-course-extras');
+ extras.append(el('summary','Extra practice and review · optional'),el('p','These activities reinforce material from units you have started. Use them between lessons or whenever you want extra practice. You do not need to complete them before starting the next course unit.','ps-lesson-meta'));
+ if(adaptivePanel)extras.append(adaptivePanel);
+ if(reviewPanel)extras.append(reviewPanel);
+ section.append(extras,otherPractice());return section;
 }
 
 export function createLessonOverview({lesson,session,history=[],onStart,onResume,onSkip,wordBank}){
