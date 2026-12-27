@@ -811,16 +811,28 @@ body[data-view=course] #workspace .ps-typed-inflection>button.primary{
 
 /* Course home: resume first, then a compact contents list. Lesson and practice
    views retain their contextual rail and full coursebook presentation. */
-body.ps-studio[data-course-view=course] #workspace{display:block}
-body.ps-studio[data-course-view=course] #rail{display:none}
-body.ps-studio[data-course-view=course]:not(.ps-focus) #paper{
- width:100%;max-width:70rem;box-sizing:border-box;
+/* The course overview uses the same workspace columns as a course unit. */
+body.ps-studio[data-course-view=course] #rail[hidden]{display:none!important}
+@media(min-width:981px){
+ body.ps-studio[data-course-view=course]:not(.ps-focus) #rail:not([hidden]){
+  display:flex;flex-direction:column;
+ }
+ body.ps-studio[data-course-view=course] #rail>:is(#rail-head,#details,.wl-art){flex:none}
+ body.ps-studio[data-course-view=course] #rail>.wl-art{
+  order:-1;width:100%;max-width:min(100%,300px);margin:0 auto 1.3rem;
+ }
+ body.ps-studio[data-course-view=course] #rail-head{
+  margin:0 0 .45rem;padding-top:1rem;border-top:1px solid var(--ps-rule);
+ }
+ body.ps-studio[data-course-view=course]:not(.ps-focus) #workspace .ps-course-welcome-art{
+  display:none;
+ }
 }
-/* The course home, introduction and title rule share one reading measure. */
+/* Keep the reading measure compact inside the same central column as lessons. */
 body[data-course-view=course]{--ps-course-reading-width:42rem}
 body[data-course-view=course] #workspace .ps-course-home{min-width:0;max-width:var(--ps-course-reading-width)}
 html body[data-branch][data-course-view=course] #paper #page-title:has(+ #subtitle:empty)::after{
- max-width:var(--ps-course-reading-width);margin:.8rem 0 0!important;
+ max-width:none;margin:.8rem 0 0!important;
  height:1px!important;aspect-ratio:auto;scale:1;
 }
 body[data-course-view=course] #paper #page-title{margin-bottom:.8rem}
@@ -960,3 +972,18 @@ body[data-course-view=course] #paper .ps-course-help-content>p{
 }
 
 
+
+/* Moved support disclosures share their existing nodes on every layout. */
+body[data-course-view=course] #rail .ps-course-support details>summary{
+ min-height:2.75rem;box-sizing:border-box;padding:.75rem 0;
+ color:var(--ps-gold);font:500 1rem/1.45 var(--ps-sans);cursor:pointer;
+}
+body[data-course-view=course] #rail .ps-course-support details{
+ margin:.35rem 0 0;padding:.3rem 0;border-top:1px solid var(--ps-rule);
+}
+body[data-course-view=course] #rail .ps-course-support details:first-child{border-top:0}
+body[data-course-view=course] #rail .ps-course-support details p{
+ font:1rem/1.6 var(--ps-serif);margin:.35rem 0 .7rem;
+}
+body[data-course-view=course] #rail .ps-course-support details progress{width:100%;accent-color:var(--ps-gold)}
+body[data-course-view=course] #rail .ps-course-support details a{display:block;margin:.5rem 0}

@@ -2,7 +2,7 @@ import {observedForms,candidateRanks} from '/assets/pali-observed.js';
 import {nikayaForms,resolveRef,matchesRef,containsRef} from '/assets/nikaya-forms.js';
 import {occurrences} from '/assets/mn-forms.js';
 import {concordance} from '/assets/pali-concordance.js';
-import {action,icon,focusMode} from '/assets/pali-shell.js?v=pali-background-1';
+import {action,icon,focusMode} from '/assets/pali-shell.js?v=warm-rail-1';
 import {curriculum,suttaPaths,segments,guidedLines,grammarEligible,orderEligible,vocabularyEligible,sourceAbbreviated,label as grammarLabel} from './curriculum.js?v=resume-1';
 import {notes,translationHint,readingKey,readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=resume-1';
 import {record,historyFor,wordId,grammarId,stage,nextGap,setManualMastery,isManuallyMastered} from '/assets/pali-learning.js?v=spaced-repetition-3';
@@ -524,6 +524,7 @@ function course(){
  showLessonNotice();
  const tracks=courseTracks.map(track=>({track,completed:lessonCourseProgress(trackLessons(allGuidedLessons,track),state.lessonSessions,state.lessonHistory,state.lessonSkipped).filter(row=>row.completed).length}));
  add(createCourseOverview({progress,lesson,reviewPanel,adaptivePanel,courseHelp:courseHelpContent(),track:activeTrack(state),tracks,onTrack:id=>{lessonNotice=null;selectCourseTrack(state,id);save();render()},onChoose:id=>{lessonNotice=null;openLesson(id)},onContinue:()=>{if(lesson)openLesson(lesson.id,true)},onSkip:skipCourseUnit,onRestore:restoreCourseUnit}));
+ syncCourseHomeSupport();
 }
 function lesson(){
  const current=currentLesson(),session=currentLessonSession();
@@ -654,6 +655,26 @@ function railTitle(text){
  const h=$('rail-head');h.replaceChildren(node('span',text,'ps-label'));
  if(tab==='read')h.append(action('close','Close word analysis',()=>closeAnalysis(true)));
 }
+// The wide overview and lesson use one contextual rail. Move the actual
+// disclosures, not copies, so open states and controls survive focus/resize.
+function courseSupportResources(){
+ const resources=node('details');resources.append(node('summary','More practice'),a('Skill practice','#practice'),node('br'),a('My knowledge','#knowledge'),node('br'),a('Sutta Reading','#studio'));
+ return resources;
+}
+function syncCourseHomeSupport(){
+ if(tab!=='course')return;
+ const overview=app.querySelector('.ps-course-home'),mainTools=overview?.querySelector('.ps-course-tools'),slot=details.querySelector('.ps-course-home-support');
+ if(!mainTools||!slot)return;
+ const wide=!mini.matches&&!document.body.classList.contains('ps-focus');
+ const destination=wide?slot:mainTools;
+ for(const name of ['.ps-course-progress-detail','.ps-course-help']){
+  const disclosure=overview.querySelector(name)||slot.querySelector(name);
+  if(disclosure&&disclosure.parentElement!==destination)destination.append(disclosure);
+ }
+ rail.hidden=!wide;
+}
+mini.addEventListener('change',syncCourseHomeSupport);
+new MutationObserver(syncCourseHomeSupport).observe(document.body,{attributes:true,attributeFilter:['class']});
 function setupPage(){
  const isRead=tab==='read',trail=$('trail');
  document.body.dataset.view=['lesson','practice'].includes(tab)?'course':tab;
@@ -667,14 +688,15 @@ function setupPage(){
  trail.replaceChildren(a(isRead?'Sutta Reading':'Pāli Studies',isRead?'#studio':'/pali/'),node('span','/'),isRead?(names[line.ref.slice(0,2)]||'Reading trainer'):tools[tab]);
  railTitle(isRead?'Word analysis':'My studies');
  if(isRead){closeAnalysis();return}
- if(tab==='course')return;
+ if(tab==='course'){
+  railTitle('Course support');details.append(node('div','','ps-course-home-support'),courseSupportResources());return;
+ }
  if(tab==='lesson'){
   const lesson=currentLesson();railTitle('Course support');
   details.append(node('h3','Your learning goal'),p(lesson?.goal||'Choose a unit from the course path to continue.'));
   if(lesson){const refs=node('details');refs.append(node('summary','Sources for this unit'));for(const item of lessonSources(lesson)){refs.append(a(item.label,item.url));if(item.note)refs.append(p(item.note));else refs.append(node('br'))}details.append(refs)}
   const method=node('details');method.append(node('summary','How the course works'),courseHelpContent());
-  const resources=node('details');resources.append(node('summary','More practice'),a('Skill practice','#practice'),node('br'),a('My knowledge','#knowledge'),node('br'),a('Sutta Reading','#studio'));
-  details.append(method,resources);return
+  details.append(method,courseSupportResources());return
  }
  if(tab==='practice'){
   railTitle('Course support');
