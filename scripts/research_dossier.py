@@ -47,6 +47,7 @@ def build(args):
         category = category or selected.get("category")
     dossier = {
         "schema_version": 1,
+        "research_mode": getattr(args, "mode", "targeted"),
         "dossier_id": identity[:16],
         "study": study,
         "category": category,
@@ -73,6 +74,7 @@ def build(args):
         "# Research dossier", "",
         "Compact continuation layer for one research handoff.",
         "It contains pointers and state, not duplicated source text.", "",
+        f"- Mode: {dossier['research_mode']}",
         f"- Dossier: {dossier['dossier_id']}",
         f"- Study: {dossier.get('study') or 'not selected'}",
         f"- Category: {dossier.get('category') or 'not selected'}",
@@ -92,7 +94,10 @@ def main():
     parser.add_argument("--context", type=Path)
     parser.add_argument("--orchestrator", type=Path)
     parser.add_argument("--out", type=Path, required=True)
-    build(parser.parse_args())
+    parser.add_argument("--mode", choices=("targeted", "full"), default="targeted")
+    args = parser.parse_args()
+    args.mode = args.mode or "targeted"
+    build(args)
 
 if __name__ == "__main__":
     main()
