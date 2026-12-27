@@ -65,6 +65,7 @@ def flags(rows, entries):
         yield 'compound_construction'
     if not ids and not any(row['grammar'] or row['splits'] for row in rows):
         yield 'no_analysis'
+        yield 'lookup_without_headword' if rows else 'no_lookup_key'
 
 
 def register(hits, matches, entries):
