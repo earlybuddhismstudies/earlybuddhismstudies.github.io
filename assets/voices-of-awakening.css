@@ -1,0 +1,31 @@
+/* Voices of Awakening — an open, book-like anthology, using the EBS paper and type. */
+.voices {max-width: 64rem; color:inherit}
+.voices .voices-heading {margin:1.75rem 0 0;text-align:left}
+.voices h1 {margin-bottom:.35rem}
+.voices .voices-lead {font:italic 1.25rem/1.5 Georgia,serif;margin:.5rem 0 1rem}
+.voices-intro {line-height:1.65}
+.voices-lotus {display:block;width:min(17rem,72%);height:auto;margin:1.2rem auto;object-fit:contain}
+.voices-feature,.voice-home [data-voice-home] {text-align:center;padding:1.4rem 0 1.8rem}
+.voices-feature h2,.voice-home h4 {font-weight:400;margin:0 0 1rem}
+.voices-feature {border-block:1px solid var(--ps-rule,#ded2bd)}
+.voices .voice-poem,.voice-home [data-voice-quote] {background:none;border:0;margin:1.1rem auto;padding:0;max-width:36rem;text-align:center;font:italic clamp(1.15rem,2.1vw,1.52rem)/1.65 Georgia,serif;color:inherit;text-wrap:pretty}
+.voices .voice-line,.voice-home .voice-line {display:block}
+.voices .voice-credit,.voice-home .voice-credit {font: .91rem/1.5 Georgia,serif;color:var(--ps-soft,#726354);margin:.65rem 0}
+.voices .voice-entry {border-top:1px solid var(--ps-rule,#ded2bd);padding:2rem 0 1.6rem;scroll-margin-top:2rem}
+.voices .voice-entry h3 {text-align:center;font-weight:400;margin:0 0 1rem}
+.voices .voice-category-heading {margin:2rem 0 .4rem}
+.voices .voice-context {max-width:38rem;margin:.9rem auto;line-height:1.6}
+.voices .voice-actions {display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.75rem 1rem}
+.voices .voice-details {max-width:42rem;margin:1.1rem auto 0}
+.voices .voice-details summary {cursor:pointer;color:var(--ps-gold,#8f6c37);text-align:left}
+.voices .voice-details li {margin:.55rem 0;line-height:1.55}
+.voices #voice-controls {display:flex;gap:.75rem;align-items:center;flex-wrap:wrap;margin:1rem 0}
+.voices #voice-controls .voice-storage-note {flex-basis:100%;margin:0;font-size:.86rem;color:var(--ps-soft,#726354)}
+.voices button,.voice-home button,.voices select {font:inherit;font-size:.92rem;padding:.5rem .85rem;color:var(--ps-gold,#805c2b);background:transparent;border:1px solid var(--ps-rule,#cabc9f);border-radius:5px;cursor:pointer}
+.voices button[aria-pressed=true] {background:#eee3cf;color:#64471c}
+.voices :is(button,select):focus-visible,.voice-home button:focus-visible {outline:2px solid #97722f;outline-offset:3px}
+.voices [hidden],.voice-home [hidden] {display:none!important}
+.voices-notes {font-size:.88rem;line-height:1.55;color:var(--ps-soft,#726354);border-top:1px solid var(--ps-rule,#ded2bd);margin-top:2rem;padding-top:1rem}
+.voice-home [data-voice-home] {padding:1rem 0 0}
+.voice-home [data-voice-quote] {font-size:clamp(1.05rem,2vw,1.25rem)}
+@media(max-width:600px){.voices .voice-entry{padding:1.5rem 0}.voices .voice-poem{font-size:1.12rem}.voices #voice-controls{align-items:flex-start}}
