@@ -23,7 +23,11 @@ body:not(.discovery-home) :is(.ts-hero,.faq-hero,.world-hero,.themes-heading,.te
 body:not(.discovery-home) :is(.ts-section,.guide-section,.world-group,.faq-group)>h2{
  margin-top:0;
 }
+/* One vertical rhythm for sequential reading sections. Do not accumulate a
+   legacy section margin, two full paddings and a final paragraph margin. */
 body:not(.discovery-home) :is(.ts-section,.guide-section){border-bottom:0!important;border-top:1px solid var(--ebs-editorial-rule);padding-block:clamp(23px,3vw,34px)!important}
+body:not(.discovery-home) .ts-section{margin-block:0!important;padding-block:1.35rem .85rem!important}
+body:not(.discovery-home) .ts-section>p:last-child{margin-block-end:0!important}
 body:not(.discovery-home) .ts-section:first-of-type{border-top:0}
 body:not(.discovery-home) .ts-hero .ts-status{border:0!important;padding-top:0!important}
 

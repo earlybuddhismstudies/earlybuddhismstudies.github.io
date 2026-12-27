@@ -487,6 +487,27 @@ try{
             Math.max(...prose.map(p=>p.width))-Math.min(...prose.map(p=>p.width))<2,
             'Dhammavicaya paragraphs share the reading-column width');
         }
+        // Adjacent prose chapters must not accumulate section margins, padding
+        // and a trailing paragraph margin. Inspect the actual rendered gap.
+        const gaps = await evaluate(`(() => {
+          if (document.body.classList.contains('ana-editorial-pilot')) return [];
+          const selector = 'section:is(.ts-section,.concept-magazine-chapter)';
+          return [...document.querySelectorAll('.article-flow article ' + selector)].flatMap(section => {
+            const previous = section.previousElementSibling;
+            if (!previous?.matches(selector)) return [];
+            const paragraph = previous.lastElementChild, heading = section.firstElementChild;
+            if (!paragraph?.matches('p') || !heading?.matches('h2')) return [];
+            const a = paragraph.getBoundingClientRect(), b = heading.getBoundingClientRect();
+            if (!a.height || !b.height) return [];
+            return [{id:section.id, gap:b.top-a.bottom}];
+          });
+        })()`);
+        if (path === '/study/jhana/index.html') {
+          for (const id of ['progressive-relinquishment','aspiration-and-embodiment'])
+            assert.ok(gaps.some(row => row.id === id), 'Jhāna spacing fixture missing: ' + id);
+        }
+        assert.ok(gaps.every(row => row.gap >= 0 && row.gap <= 64),
+          path + ' ' + width + 'px adjacent section spacing: ' + JSON.stringify(gaps.filter(row => row.gap < 0 || row.gap > 64)));
         const report = await evaluate(conceptArtAuditExpression({ expectedSource }));
         if (path === '/study/dhammavicaya/index.html') assert.ok(report.opening?.flow?.large, 'Dhammavicaya uses the larger opening art');
         rows.push(report);

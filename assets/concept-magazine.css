@@ -10,6 +10,11 @@
   }
 }
 
+/* Keep the final paragraph flush with the chapter's bottom spacing. */
+body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-chapter > p:last-child {
+  margin-block-end: 0 !important;
+}
+
 /* Cover typography. The shared shell uses important heading declarations. */
 body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-masthead {
   padding-bottom: 1.55rem !important;
@@ -56,7 +61,7 @@ body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .conce
 }
 body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-chapter {
   margin-block: 0 !important;
-  padding-block: 2.6rem 1.35rem !important;
+  padding-block: 1.55rem 1rem !important;
   border: 0;
   border-top: 1px solid var(--ebs-editorial-rule, #e2d6c4);
   background: transparent;
@@ -339,7 +344,7 @@ body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .conce
 }
 @container concept-magazine-reading (max-width: 430px) {
   body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-chapter {
-    padding-block: 2.2rem 1.1rem !important;
+    padding-block: 1.35rem .85rem !important;
   }
   body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .concept-magazine-overview {
     padding-top: 0 !important;
