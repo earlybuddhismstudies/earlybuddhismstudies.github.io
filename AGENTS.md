@@ -1,3 +1,18 @@
+## Low-AI research protocol
+When the goal is to conserve ChatGPT resources, use the following default:
+- Work on one research decision or one bounded subtask at a time.
+- Start from the compact research dossier and read only the pointed packet.
+- Do not reread full context, complete concept pages, or previously settled sources unless a dependency changed or the dossier marks a gap.
+- Let deterministic GitHub indexes, source checks, parallel tables and quality scripts do the broad mechanical work.
+- Search outside the selected packet only when it contains a documented unresolved question.
+- Reuse the existing evidence ledger and cite recorded findings instead of rebuilding them.
+- Separate research, drafting and publication into distinct passes; do not perform all three in one turn.
+- Avoid broad “check everything” reviews during intermediate work. Reserve full review for publication.
+- Keep each AI pass focused on a small number of claims and stop when the bounded decision is resolved.
+- Do not spend AI effort on repeating progress summaries, design polishing or unrelated cross-concept comparisons during a research pass.
+
+This protocol reduces repeated model reading, not the evidence standard. Full early-text, parallel, counterevidence and final-review requirements remain mandatory when the selected task requires them.
+
 
 ## Research modes
 Normal continuation uses the targeted mode: inspect only the selected concept dossier and changed dependencies. Use full mode only at a publication milestone or when a research question explicitly requires corpus-wide revalidation. Targeted mode never lowers the evidence standard; it limits rereading to unaffected material.
