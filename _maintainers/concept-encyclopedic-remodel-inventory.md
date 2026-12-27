@@ -5,7 +5,7 @@ Index snapshot: 70 distinct study slugs on 2026-12-27; inspected at `710c103710b
 - **Remodeled in this pass**: nine pages, reviewed source-preserving reader composition and local checks; final responsive verification outstanding. Cittekaggatā and Vicāra inspected live at desktop; the first two deployment runs passed; follow-up grouping and latest changes awaiting final deployment verification at time of record.
 - **Prior checkpoint**: Samādhi and Sammāsamādhi, documented in the checkpoint; verification remains separate.
 - **Review existing**: current reader/profile indicators are not a certification; assess prior approved changes and avoid needless rewrites.
-- **Needs definition profile and editorial review**: existing evidence must be synthesized; do not generate unsupported definitions. 16 slugs are in the legacy migration list.
+- **Needs definition profile and editorial review**: existing evidence must be synthesized; do not generate unsupported definitions. 12 slugs are in the legacy migration list.
 
 | Concept | Slug | Definition profile | Reader status |
 |---|---|---|---|
@@ -23,9 +23,9 @@ Index snapshot: 70 distinct study slugs on 2026-12-27; inspected at `710c103710b
 | Avippaṭisāra | `avippatisara` | Present | Review existing reader |
 | Āyatana | `ayatana` | Present | Remodeled; 8 definition/usage families from existing comparative records |
 | Bhava | `bhava` | Present | Remodeled; 10 definition/usage families from existing evidence |
-| Bhāvanā | `bhavana` | Missing | Needs profile and editorial review |
-| Bojjhaṅga | `bojjhanga` | Missing | Needs profile and editorial review |
-| Brahmavihāra | `brahmavihara` | Missing | Needs profile and editorial review |
+| Bhāvanā | `bhavana` | Present | Remodeled; 7 definition/usage families from existing evidence |
+| Bojjhaṅga | `bojjhanga` | Present | Remodeled; 23 definition/usage families from existing evidence |
+| Brahmavihāra | `brahmavihara` | Present | Remodeled; 12 definition/usage families from existing evidence |
 | Cāga &amp; Dāna | `caga` | Present | Remodeled; 12 definition/usage families from existing evidence |
 | Cetanā | `cetana` | Present | Remodeled in this pass |
 | Chanda | `chanda` | Present | Remodeled in this pass |
@@ -34,7 +34,7 @@ Index snapshot: 70 distinct study slugs on 2026-12-27; inspected at `710c103710b
 | Dhammavicaya | `dhammavicaya` | Present | Review existing reader |
 | Dhātu | `dhatu` | Present | Remodeled; 2 definition/usage families from existing evidence |
 | Dukkha | `dukkha` | Present | Remodeled; 9 definition/usage families from existing evidence |
-| Indriya | `indriya` | Missing | Needs profile and editorial review |
+| Indriya | `indriya` | Present | Remodeled; 11 definition/usage families from existing evidence |
 | jhana | `jhana` | Missing | Needs profile and editorial review |
 | Kammapatha | `kammapatha` | Present | Remodeled; 6 definition/usage families from existing evidence |
 | Kāya | `kaya` | Present | Remodeled; 11 definition/usage families, prebuilt archive retained |
@@ -80,4 +80,4 @@ Index snapshot: 70 distinct study slugs on 2026-12-27; inspected at `710c103710b
 | Viveka | `viveka` | Present | Review existing reader |
 | Vossagga | `vossagga` | Present | Remodeled; 6 definition/usage families from existing evidence |
 
-Next: assess Indriya, Bojjhaṅga, Bhāvanā and Brahmavihāra, then remaining indexed pages; coordinate concurrent research work before editorial edits. Treat this checklist as live editorial work, not a substitute for source review.
+Next: assess Anupubbikathā, Anusaya, Atammayatā and Ajjhatta & Bahiddhā, then remaining indexed pages; coordinate concurrent research work before editorial edits. Treat this checklist as live editorial work, not a substitute for source review.

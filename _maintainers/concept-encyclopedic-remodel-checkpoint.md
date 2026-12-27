@@ -42,3 +42,5 @@
 
 - Sammāvāyāma (11 families), Sotāpatti (13 families), Anussati (11 families), Appamāda (8 families): restructured the readers, added partial source-linked catalogues, integrated existing Lotus illustrations and preserved original registers and anchors. No new witness collation or thesis-status change. 16 legacy profiles remain. Next Indriya, Bojjhaṅga, Bhāvanā and Brahmavihāra. Verify publication and responsive tests separately.
 The Anussati reader also uses the approved founder designation instead of a personal name; the methodological hypothesis is unchanged.
+
+- Indriya (11 families), Bojjhaṅga (23 families), Bhāvanā (7 families), Brahmavihāra (12 families): restructured the readers, added partial source-linked catalogues, integrated existing Lotus illustrations and preserved original registers and anchors. No new witness collation or thesis-status change. 12 legacy profiles remain. Next Anupubbikathā, Anusaya, Atammayatā and Ajjhatta & Bahiddhā. Verify publication and responsive tests separately.
