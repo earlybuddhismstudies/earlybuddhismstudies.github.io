@@ -274,7 +274,7 @@ function start() {
     document.documentElement.dataset.ebsConceptLayoutReady='1';
     // Apply source-backed definition categories before magazine navigation
     // and fragment alignment. Derived article/research views share this hook.
-    import('/assets/definition-groups.js?v=2')
+    import('/assets/definition-groups.js?v=' + templateAssetVersion)
       .then(({enhanceDefinitionGroups})=>enhanceDefinitionGroups())
       .catch(error=>console.error('Definition groups:',error))
       .then(()=>import('/assets/concept-magazine.js?v=' + templateAssetVersion))

@@ -32,7 +32,27 @@ ARTICLE_CSS = '/assets/concept-article.css'
 MAGAZINE_CSS = '/assets/concept-magazine.css'
 AUXILIARY_SCRIPTS = {'/assets/site-breadcrumb.js', '/assets/study-concept-nav.js',
                      '/assets/study-pages-v3.js', '/assets/study-account.js'}
-MANAGED = {NAV, LAYOUT, ARTICLE_CSS, MAGAZINE_CSS} | AUXILIARY_SCRIPTS
+# Version existing shared styles in place; never introduce a page-specific style or
+# change stylesheet order. This list also covers the approved pilot's own assets.
+AUXILIARY_STYLES = {
+    '/assets/analytical-models.css',
+    '/assets/anapanasati-art-direction.css',
+    '/assets/anapanasati-cards.css',
+    '/assets/anapanasati-editorial.css',
+    '/assets/anapanasati-magazine.css',
+    '/assets/anapanasati-reading-tools.css',
+    '/assets/anapanasati-visual-pilot.css',
+    '/assets/branches-v1.css',
+    '/assets/concepts-v2.css',
+    '/assets/dictionary.css',
+    '/assets/sequence-diagrams.css',
+    '/assets/study-layout-v3.css',
+    '/assets/study-sections.css',
+    '/assets/style.css',
+    '/assets/tetrad-tables.css',
+    '/assets/text-studies.css',
+}
+MANAGED = {NAV, LAYOUT, ARTICLE_CSS, MAGAZINE_CSS} | AUXILIARY_SCRIPTS | AUXILIARY_STYLES
 VOID_ELEMENTS = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input',
                  'link', 'meta', 'param', 'source', 'track', 'wbr'}
 VERSION = re.compile(r'[A-Za-z0-9][A-Za-z0-9._-]{0,100}')
@@ -138,7 +158,7 @@ def resource(tag, path='index.html'):
     name = unquote(url.path)
     if tag.name == 'script' and name in {NAV, LAYOUT} | AUXILIARY_SCRIPTS:
         return name
-    if tag.name == 'link' and name in {ARTICLE_CSS, MAGAZINE_CSS}:
+    if tag.name == 'link' and name in {ARTICLE_CSS, MAGAZINE_CSS} | AUXILIARY_STYLES:
         return name
     return None
 
@@ -206,7 +226,7 @@ def load_rules(root):
             raise ValueError('Invalid template asset path: ' + path)
     required = {'assets/site-navigation.js', 'assets/concept-article-layout.js',
                 'assets/concept-magazine.js', 'assets/concept-article.css',
-                'assets/concept-magazine.css', 'assets/pali-shell.js'} | {p.lstrip('/') for p in AUXILIARY_SCRIPTS}
+                'assets/concept-magazine.css', 'assets/pali-shell.js'} | {p.lstrip('/') for p in AUXILIARY_SCRIPTS | AUXILIARY_STYLES}
     if not required <= set(spec.get('assets', [])):
         raise ValueError('Template fingerprint omits a required asset')
     for path, exception in spec.get('exceptions', {}).items():
@@ -336,6 +356,18 @@ def plan_page(html, *, path, template, version):
             if html[tag.start:tag.end] != replacement:
                 edits.append((tag.start, tag.end, replacement))
                 changes.append('Update existing template entry point ' + key)
+    # Version-only changes for all existing recognised stylesheet links. Keep
+    # their exact positions, order, attributes and number (cascade is semantic).
+    for key in sorted(AUXILIARY_STYLES):
+        for tag in managed.get(key, []):
+            replacement = re.sub(r'(?<=["\'])' + re.escape(tag.values['href']) + r'(?=["\'])',
+                                 lambda _: key + '?v=' + version, tag.raw, count=1)
+            if replacement == tag.raw and tag.values['href'] != key + '?v=' + version:
+                result['errors'].append('Cannot safely version stylesheet: ' + key)
+                return result
+            if replacement != tag.raw:
+                edits.append((tag.start, tag.end, replacement))
+                changes.append('Version existing stylesheet ' + key)
     for container, values in additions.items():
         if values:
             offset = doc.ends[container][0]

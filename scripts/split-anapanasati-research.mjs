@@ -3,7 +3,29 @@
 import {readFileSync,writeFileSync} from "node:fs";
 import {fileURLToPath} from "node:url";
 import {join} from "node:path";
+// The article is separately authored. Its presentation version comes from the
+// authoritative archive, never from a hard-coded older version or an AI rewrite.
+function versionOf(html) {
+ const version=html.match(/<meta name="ebs-template-version" content="([A-Za-z0-9._-]+)">/)?.[1];
+ if(!version)throw Error("Missing authoritative template version");
+ return version;
+}
+const ruleFile=fileURLToPath(new URL("./template-rules.json",import.meta.url));
+const templateAssets=new Set(JSON.parse(readFileSync(ruleFile,"utf8")).templates[0].assets.map(p=>"/"+p));
+function syncArticlePresentation(article,version) {
+ const headEnd=article.indexOf("</head>");
+ if(headEnd<0)throw Error("Missing article head");
+ // Exact known presentation tags only. Preserve the article and all source URLs.
+ const tags=html=>html.replace(/(<(?:link|script)\b[^>]*?\b(?:href|src)=")(\/assets\/[a-z0-9-]+\.(?:css|js))(?:\?[^"]*)?(")/g,
+   (all,open,path,close)=>templateAssets.has(path)?open+path+"?v="+version+close:all);
+ const head=tags(article.slice(0,headEnd)).replace(/(<meta name="ebs-template-version" content=")[^"]+(")/,(_,a,b)=>a+version+b);
+ if(versionOf(head)!==version)throw Error("Article version did not synchronize");
+ const tailStart=article.lastIndexOf("</main>");
+ if(tailStart<headEnd)throw Error("Missing article main boundary");
+ return head+article.slice(headEnd,tailStart)+tags(article.slice(tailStart));
+}
 function splitViews(source, chapters) {
+ const version=versionOf(source);
  const HEAD=source.slice(0,source.indexOf("</head>"));
  const root=source.indexOf('<article class="ana-main-article ana-magazine" id="ana-main-article">');
  const docs=source.indexOf('<div id="original-study" class="ana-documentation">');
@@ -28,7 +50,7 @@ function splitViews(source, chapters) {
  const endLinks=`<section id="explore-research" class="ana-chapter ts-section study-part"><h2>Explore the research</h2><p>Read the detailed study for arguments, counterevidence and unresolved interpretations, or go directly to the source catalogue and original-language records.</p>${list(materials)}</section>`;
  const shell=(title,subtitle,nav,content,kind)=>{
   const head=HEAD.replace(/<title>[^<]+<\/title>/,`<title>${title} — Early Buddhism Studies</title>`).replace(/<script data-ebs-concept-entry>[\s\S]*?<\/script>/,"");
-  return `${head}<meta name="ebs-derived-concept-view" content="${kind}"></head><body data-branch="bodhi" class="concept-article-page ana-editorial-pilot"><header><div class="bar"><a href="/" class="brand">Early Buddhism Studies</a><nav class="headnav" aria-label="Site navigation"><a href="/concepts.html">Concept Studies</a><a href="/research.html">Research Findings</a></nav></div></header><div class="wrap"><aside class="sidebar"><p class="label">On this page</p>${nav}</aside><main id="top"><div class="article-heading ana-magazine-masthead"><p class="crumb"><a href="/">Home</a> / <a href="/concepts.html">Concept Studies</a> / <a href="article.html">Ānāpānasati</a>${kind==="article"?"":" / "+(kind==="research"?"Research":"Source registers")}</p><p class="eyebrow">Concept Studies${kind==="article"?"":" · Research"}</p><h1 lang="pi">Ānāpānasati${kind==="article"?"":kind==="research"?" — Research":" — Source registers"}</h1><p class="subtitle">${subtitle}</p></div>${rail}<div class="article-flow study-view reader-article"><details class="mobile-toc"><summary>Contents</summary>${nav}</details>${content}<footer class="article-end"><p>Early Buddhism Studies · Concept Studies · Source-based research in development, not independently specialist-reviewed. <a href="/project-guide.html#ai">About the research process</a>.</p><a href="article.html">Main article</a> · <a href="#top">Back to top</a> · <a href="/concepts.html">Concept Studies</a></footer></div></main></div><script src="/assets/site-breadcrumb.js?v=1.0.1-8f23eba14a45029a"></script><script defer src="/assets/site-navigation.js?v=1.0.1-8f23eba14a45029a"></script><script type="module" src="/assets/concept-article-layout.js?v=1.0.1-8f23eba14a45029a"></script><script defer src="/assets/anapanasati-editorial.js?v=3"></script><script type="module">
+  return `${head}<meta name="ebs-derived-concept-view" content="${kind}"></head><body data-branch="bodhi" class="concept-article-page ana-editorial-pilot"><header><div class="bar"><a href="/" class="brand">Early Buddhism Studies</a><nav class="headnav" aria-label="Site navigation"><a href="/concepts.html">Concept Studies</a><a href="/research.html">Research Findings</a></nav></div></header><div class="wrap"><aside class="sidebar"><p class="label">On this page</p>${nav}</aside><main id="top"><div class="article-heading ana-magazine-masthead"><p class="crumb"><a href="/">Home</a> / <a href="/concepts.html">Concept Studies</a> / <a href="article.html">Ānāpānasati</a>${kind==="article"?"":" / "+(kind==="research"?"Research":"Source registers")}</p><p class="eyebrow">Concept Studies${kind==="article"?"":" · Research"}</p><h1 lang="pi">Ānāpānasati${kind==="article"?"":kind==="research"?" — Research":" — Source registers"}</h1><p class="subtitle">${subtitle}</p></div>${rail}<div class="article-flow study-view reader-article"><details class="mobile-toc"><summary>Contents</summary>${nav}</details>${content}<footer class="article-end"><p>Early Buddhism Studies · Concept Studies · Source-based research in development, not independently specialist-reviewed. <a href="/project-guide.html#ai">About the research process</a>.</p><a href="article.html">Main article</a> · <a href="#top">Back to top</a> · <a href="/concepts.html">Concept Studies</a></footer></div></main></div><script src="/assets/site-breadcrumb.js?v=${version}"></script><script defer src="/assets/site-navigation.js?v=${version}"></script><script type="module" src="/assets/concept-article-layout.js?v=${version}"></script><script defer src="/assets/anapanasati-editorial.js?v=${version}"></script><script type="module">
 const initialHash=location.hash;
 if(initialHash){
   const align=async()=>{
@@ -58,7 +80,8 @@ if(initialHash){
 }
 const dir=fileURLToPath(new URL("../study/anapanasati/",import.meta.url));
 const archive=readFileSync(join(dir,"index.html"),"utf8");
-const article=readFileSync(join(dir,"article.html"),"utf8");
+const originalArticle=readFileSync(join(dir,"article.html"),"utf8");
+const article=syncArticlePresentation(originalArticle,versionOf(archive));
 const {research,sources}=splitViews(archive);
 const views={article,research,sources};
 function ids(html){return [...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);}
@@ -71,5 +94,5 @@ for(const [name,html] of Object.entries(views)){
 const articleSources=new Set([...article.matchAll(/https:\/\/suttacentral\.net\/([^/"#]+)/g)].map(m=>m[1]));
 const archiveSources=new Set([...archive.matchAll(/https:\/\/suttacentral\.net\/([^/"#]+)/g)].map(m=>m[1]));
 for(const uid of articleSources)if(!archiveSources.has(uid))throw Error("First record the new source in the authoritative archive: "+uid);
-for(const name of ["research","sources"]){const path=join(dir,name+".html");if(process.argv.includes("--check")){if(readFileSync(path,"utf8")!==views[name])throw Error("Stale generated file: "+path)}else writeFileSync(path,views[name]);}
+for(const name of ["article","research","sources"]){const path=join(dir,name+".html");if(process.argv.includes("--check")){if(readFileSync(path,"utf8")!==views[name])throw Error("Stale generated file: "+path)}else writeFileSync(path,views[name]);}
 console.log("Ānāpānasati views: unique IDs, cross-page fragments, source scope and deterministic research derivation checked.");

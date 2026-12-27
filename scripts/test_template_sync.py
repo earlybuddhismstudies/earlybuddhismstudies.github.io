@@ -221,6 +221,32 @@ class TemplateSync(unittest.TestCase):
         self.assertEqual(positions, sorted(positions))
         self.assertNotIn('href="/assets/concept-article.css', self.plan(document())['html'])
 
+    def test_existing_shared_styles_are_versioned_in_place(self):
+        for variant in ('register', 'preliminary', 'prebuilt'):
+            before = document(variant=variant, head=(
+                '<link rel="stylesheet" href="/assets/branches-v1.css?v=old">'
+                '<link rel="stylesheet" href="/assets/other.css">'
+                "<link rel='stylesheet' href='/assets/style.css'>"
+                '<link rel="stylesheet" href="/assets/text-studies.css?v=old">'
+            ))
+            result = self.plan(before)
+            self.assertFalse(result['errors'], result['errors'])
+            for asset in ('branches-v1.css','style.css','text-studies.css'):
+                self.assertIn(asset + '?v=' + VERSION, result['html'])
+            positions = [result['html'].index(asset) for asset in
+                         ('branches-v1.css','other.css','style.css','text-studies.css')]
+            self.assertEqual(positions, sorted(positions))
+            self.assertIn('<link rel="stylesheet" href="/assets/other.css">', result['html'])
+            self.assertEqual(preserved_html(before), preserved_html(result['html']))
+            self.assertEqual(self.plan(result['html'])['changes'], [])
+
+    def test_version_covers_secondary_shared_styles(self):
+        root = self.temporary_site({PATH: document()})
+        before = template_version(root, self.rules, self.template)
+        path = root / 'assets/text-studies.css'
+        path.write_bytes(path.read_bytes() + b'\n/* fixture */\n')
+        self.assertNotEqual(before, template_version(root, self.rules, self.template))
+
     def test_prebuilt_page_receives_missing_base_css_before_magazine_css(self):
         before = document(
             variant='prebuilt',
@@ -250,7 +276,8 @@ class TemplateSync(unittest.TestCase):
         for sheet in ('anapanasati-editorial.css', 'anapanasati-magazine.css',
                       'concept-magazine.css'):
             self.assertLess(base, result['html'].index(sheet))
-        self.assertIn(pilot_styles, result['html'])
+        self.assertIn('anapanasati-editorial.css?v=' + VERSION, result['html'])
+        self.assertIn('anapanasati-magazine.css?v=' + VERSION, result['html'])
         self.assertEqual(preserved_html(before), preserved_html(result['html']))
 
     def test_auxiliary_script_order_and_execution_attributes_are_preserved(self):

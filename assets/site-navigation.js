@@ -2,15 +2,17 @@
 // The document guard also covers their separate JavaScript loading caches.
 if (!window.__ebsSiteNavigationStarted) {
 window.__ebsSiteNavigationStarted = true;
-const ebsConceptPage = /^\/study\/[a-z0-9-]+\/(?:index\.html)?$/.test(location.pathname);
+const ebsConceptPage = /^\/study\/[a-z0-9-]+\/(?:index\.html)?$/.test(location.pathname) || /^\/study\/anapanasati\/(?:article|research|sources)\.html$/.test(location.pathname);
 const ebsDeclaredTemplateVersion = document.querySelector('meta[name="ebs-template-version"]')?.content;
 const ebsTemplateAssetVersion = /^[A-Za-z0-9][A-Za-z0-9._-]{0,100}$/.test(ebsDeclaredTemplateVersion || '') ? ebsDeclaredTemplateVersion : 'concept-magazine-3';
+
+const ebsPresentationVersion = fallback => ebsConceptPage ? ebsTemplateAssetVersion : fallback;
 
 // Several entry points can mount the shell. Load illustration styling once per document.
 if (!document.querySelector('link[data-lotus-ink]')) {
   const ink = document.createElement('link');
   ink.rel = 'stylesheet';
-  ink.href = '/assets/lotus-ink.css?v=paper-1';
+  ink.href = '/assets/lotus-ink.css?v=' + ebsPresentationVersion('paper-1');
   ink.dataset.lotusInk = '';
   document.head.append(ink);
 }
@@ -23,7 +25,7 @@ if (!document.querySelector('link[data-lotus-ink]')) {
     const existing=document.querySelector('body > .ebs-global-nav');
     if(existing)return;
     const header=document.querySelector('body > header');if(!header)return;
-    if(!document.querySelector('link[data-ebs-global-nav]')){const css=document.createElement('link');css.rel='stylesheet';css.href='/assets/site-navigation.css?v=2';css.dataset.ebsGlobalNav='';document.head.append(css)}
+    if(!document.querySelector('link[data-ebs-global-nav]')){const css=document.createElement('link');css.rel='stylesheet';css.href='/assets/site-navigation.css?v=' + ebsPresentationVersion('2');css.dataset.ebsGlobalNav='';document.head.append(css)}
     const path=location.pathname.replace(/index\.html$/,'');
     const atlas=/^\/(?:buddhas-world|buddha|people|world-[a-z-]+)\.html$/.test(path);
     const thematic=atlas||/^\/(?:thematic-studies|lay-teachings|women-in-early-buddhism|rejected-views|faq)\.html$/.test(path);
@@ -31,7 +33,7 @@ if (!document.querySelector('link[data-lotus-ink]')) {
     const inner=document.createElement('div');inner.className='ebs-global-inner';
     const links=document.createElement('div');links.className='ebs-global-links';
     // Keep the search panel and the main menu in the same order.
-    import('/assets/white-lotus.js?v=related-concepts-last-1').then(({siteSections,siteCurrent})=>{
+    import('/assets/white-lotus.js?v=' + ebsPresentationVersion('related-concepts-last-1')).then(({siteSections,siteCurrent})=>{
       for(const [, ...entries] of siteSections)for(const [href,label] of entries){
         const a=document.createElement('a');a.href=href;a.textContent=href==='/pali/'?'Pāli Language Studies':label;
         links.append(a);
