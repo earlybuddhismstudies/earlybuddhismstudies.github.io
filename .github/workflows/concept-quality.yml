@@ -49,6 +49,8 @@ on:
       - 'scripts/*ai_work_minimizer.py'
       - 'scripts/research_orchestrator.py'
       - 'scripts/research_dossier.py'
+      - 'scripts/ai_decision_packet.py'
+      - 'scripts/test_ai_decision_packet.py'
       - 'scripts/test_research_dossier.py'
       - 'scripts/instruction_router.py'
       - 'scripts/research-orchestrator.md'
@@ -754,6 +756,8 @@ jobs:
           python3 scripts/instruction_router.py --scope "$scope" --out research-orchestrator/instructions.md
           python3 -m unittest discover -s scripts -p test_research_dossier.py
           python3 scripts/research_dossier.py --work research-work/status.json --queue research-queue/index.json --context research-context/start.md --orchestrator research-orchestrator/manifest.json --mode "$RESEARCH_MODE" --out research-dossier
+          python3 -m unittest discover -s scripts -p test_ai_decision_packet.py
+          python3 scripts/ai_decision_packet.py --work research-work/status.json --queue research-queue/index.json --dossier research-dossier/dossier.json --comparisons definition-comparisons --propagation research-memory/propagation --formulations recurring-formulations --packets task-packets --out ai-decision-packet
           printf 'Selected department: %s\n' "$scope" > research-orchestrator/department.txt
           python3 - <<'PY'
           import json
@@ -784,6 +788,12 @@ jobs:
         with:
           name: ebs-research-dossier
           path: research-dossier/
+          if-no-files-found: error
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ebs-ai-decision-packet
+          path: ai-decision-packet/
           if-no-files-found: error
           retention-days: 7
       - uses: actions/upload-artifact@v4
