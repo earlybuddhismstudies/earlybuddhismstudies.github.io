@@ -66,6 +66,12 @@ def build(args):
             "definition_comparisons": "definition-comparisons/",
         },
         "rule": "Open only the pointer needed for the current decision; do not reread complete context by default.",
+        "source_policy": {
+            "local_first": True,
+            "external_search": "blocked_until_local_gap",
+            "required_before_external": "Run the EBS gateway/index and record the exact missing witness or unavailable text.",
+            "reuse_rule": "Persist any externally recovered source ID and location in the gap/source registry so it is not searched again."
+        },
     }
     out = args.out
     out.mkdir(parents=True, exist_ok=True)
