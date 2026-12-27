@@ -13,7 +13,7 @@ function answerBlock(task){
 export function createAdaptiveGrammarPanel({evidence,raw,onChange,now=()=>Date.now()}){
  let state=normalizeAdaptive(raw);
  const panel=el('details','','ps-adaptive-grammar ps-course-stage');
- const summary=el('summary','Adaptive grammar practice');
+ const summary=el('summary','Grammar review · adaptive practice');
  const content=el('section','','ps-adaptive-content');
  panel.append(summary,content);
  const update=next=>{state=next;onChange(state)};
