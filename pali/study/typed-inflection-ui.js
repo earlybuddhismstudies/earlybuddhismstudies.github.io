@@ -33,5 +33,5 @@ export function createTypedInflectionExercise({item,explanation,onStudy,onSubmit
   summary.textContent='Answer and explanation';note.hidden=true;help.open=true;
   next.textContent=result.nextLabel||'Next exercise';next.hidden=false;heading.focus({preventScroll:true});
  };
- section.append(form,feedback,help,next);return section;
+ section.append(form,feedback,next,help);return section;
 }
