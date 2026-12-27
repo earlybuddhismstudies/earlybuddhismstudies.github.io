@@ -5,7 +5,7 @@ Index snapshot: 70 distinct study slugs on 2026-12-27; inspected at `710c103710b
 - **Remodeled in this pass**: nine pages, reviewed source-preserving reader composition and local checks; final responsive verification outstanding. Cittekaggatā and Vicāra inspected live at desktop; the first two deployment runs passed; follow-up grouping and latest changes awaiting final deployment verification at time of record.
 - **Prior checkpoint**: Samādhi and Sammāsamādhi, documented in the checkpoint; verification remains separate.
 - **Review existing**: current reader/profile indicators are not a certification; assess prior approved changes and avoid needless rewrites.
-- **Needs definition profile and editorial review**: existing evidence must be synthesized; do not generate unsupported definitions. 24 slugs are in the legacy migration list.
+- **Needs definition profile and editorial review**: existing evidence must be synthesized; do not generate unsupported definitions. 20 slugs are in the legacy migration list.
 
 | Concept | Slug | Definition profile | Reader status |
 |---|---|---|---|
@@ -26,7 +26,7 @@ Index snapshot: 70 distinct study slugs on 2026-12-27; inspected at `710c103710b
 | Bhāvanā | `bhavana` | Missing | Needs profile and editorial review |
 | Bojjhaṅga | `bojjhanga` | Missing | Needs profile and editorial review |
 | Brahmavihāra | `brahmavihara` | Missing | Needs profile and editorial review |
-| Cāga &amp; Dāna | `caga` | Missing | Needs profile and editorial review |
+| Cāga &amp; Dāna | `caga` | Present | Remodeled; 12 definition/usage families from existing evidence |
 | Cetanā | `cetana` | Present | Remodeled in this pass |
 | Chanda | `chanda` | Present | Remodeled in this pass |
 | Citta | `citta` | Present | Remodeled in this pass |
@@ -36,7 +36,7 @@ Index snapshot: 70 distinct study slugs on 2026-12-27; inspected at `710c103710b
 | Dukkha | `dukkha` | Present | Remodeled; 9 definition/usage families from existing evidence |
 | Indriya | `indriya` | Missing | Needs profile and editorial review |
 | jhana | `jhana` | Missing | Needs profile and editorial review |
-| Kammapatha | `kammapatha` | Missing | Needs profile and editorial review |
+| Kammapatha | `kammapatha` | Present | Remodeled; 6 definition/usage families from existing evidence |
 | Kāya | `kaya` | Present | Remodeled; 11 definition/usage families, prebuilt archive retained |
 | Kusala | `kusala` | Present | Remodeled; 7 definition/usage families from existing evidence |
 | Manasikāra | `manasikara` | Present | Remodeled in this pass |
@@ -57,7 +57,7 @@ Index snapshot: 70 distinct study slugs on 2026-12-27; inspected at `710c103710b
 | Rakkhā | `rakkha` | Missing | Needs profile and editorial review |
 | Sallekha | `sallekha` | Missing | Needs profile and editorial review |
 | Samādhi | `samadhi` | Present | Prior checkpoint |
-| Sammādiṭṭhi | `sammaditthi` | Missing | Needs profile and editorial review |
+| Sammādiṭṭhi | `sammaditthi` | Present | Remodeled; 15 definition/usage families from existing evidence |
 | sammasamadhi | `sammasamadhi` | Present | Prior checkpoint |
 | Sammāvāyāma | `sammavayama` | Missing | Needs profile and editorial review |
 | Saṅkappa | `sankappa` | Present | Remodeled in this pass |
@@ -65,7 +65,7 @@ Index snapshot: 70 distinct study slugs on 2026-12-27; inspected at `710c103710b
 | Saññā | `sanna` | Present | Remodeled; existing long reader retained, shared styles and definition catalogue added |
 | Sati | `sati` | Present | Remodeled; 12 definition/usage families from shared comparative records |
 | Satipaṭṭhāna | `satipatthana` | Present | Remodeled; 14 definition/usage families from shared comparative records |
-| Sīla | `sila` | Missing | Needs profile and editorial review |
+| Sīla | `sila` | Present | Remodeled; 10 definition/usage families from existing evidence |
 | Sotāpatti | `sotapatti` | Missing | Needs profile and editorial review |
 | Sukha | `sukha` | Present | Review existing reader |
 | Taṇhā | `tanha` | Present | Remodeled; 10 definition/usage families from existing evidence |
@@ -80,4 +80,4 @@ Index snapshot: 70 distinct study slugs on 2026-12-27; inspected at `710c103710b
 | Viveka | `viveka` | Present | Review existing reader |
 | Vossagga | `vossagga` | Present | Remodeled; 6 definition/usage families from existing evidence |
 
-Next: assess Sīla, Kammapatha, Cāga and Sammādiṭṭhi, then remaining indexed pages; coordinate concurrent research work before editorial edits. Treat this checklist as live editorial work, not a substitute for source review.
+Next: assess Sammāvāyāma, Sotāpatti, Anussati and Appamāda, then remaining indexed pages; coordinate concurrent research work before editorial edits. Treat this checklist as live editorial work, not a substitute for source review.
