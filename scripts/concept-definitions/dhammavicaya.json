@@ -2,7 +2,7 @@
   "concept": "dhammavicaya",
   "reviewed": "2026-12-27",
   "status": "partial",
-  "scope": "14 definition and usage families; 46 literal core Pāli segments in 30 discourse IDs, 71 word occurrences, 29 exact normalized strings. All literal locations now have complete received-text or received abbreviated-unit context review in the pinned corpus. Additional related Pāli expressions, identified Chinese parallel sections and selected Sanskrit witnesses reviewed. Multilingual coverage and historical-scope gaps outside the Pāli literal corpus remain. D 4094 Tibetan original quotations: 27 lexical hits (24 long form, 3 shorter variants) locally reviewed across the entire transcribed work, plus independent examination of Up 6.080; not complete Tibetan corpus coverage. Additional early Sanskrit witnesses retrieved via original editions and reviewed by their preserved loci: SHT XI 4560, SF 70, SF 268; SF 285 full published edition and SF 289–291 published fragment transcriptions. SF 149 digital edition overlap and SHT 85 identity resolved; internal final editorial review remains open pending evidence coverage (external specialist review not planned). Complete preserved-text context pass of MN 2, AN 6.58 and MN 146 (545 stored segments including headings) from the pinned local corpus; the remaining multilingual and historical scope is unchanged. All 30 literal core discourse IDs have now been reviewed across their entire received texts in the pinned edition: 28 full received texts and two received abbreviated units (AN 1.425 and AN 3.161). This does not reconstruct unwritten repetitions. All 67 non-core sutta lexical hits were historically adjudicated by source and context; 136 Abhidhamma hits excluded by remit; no pinned Pāli Vinaya lexical hits. See pali-historical-scope.json. Official SHT I–IX digitised catalogue manifestations and ALTO OCR archives recovered; six of the nine formerly unretrieved catalogue groups now have bounded edition-transcription locus decisions (DVC-S015–S020), not exact diplomatic or lexical-absence claims. Three larger SHT groups have available editions but entry-level adjudication still open. Ten SF target editions have edition-specific unsuccessful access attempts documented; no claim of primary collation or universal unavailability. A whole-transcription lexical pass over all 102 tagged Derge Kangyur volume files at ac7a080e3910255247c6846a684bcab21698449e found 112 candidate occurrences in the specified four matching spellings (28 long, 6 shorter rab, 70 shorter rnam, 8 dbye; an additional long-dbye pattern yielded zero), of which 77 have a near awakening-factor phrase within the stated context window. These are candidate occurrences, not independent early witnesses. Two volume 11 (D 6) hits are directly adjudicated in T014–T015, including a further abbreviated verse outside that literal census. The remaining 110 matches still need historical-scope and local-context decisions; Mahāyāna or later systematic text is not independent EBT support.",
+  "scope": "15 definition and usage families; 46 literal core Pāli segments in 30 discourse IDs, 71 word occurrences, 29 exact normalized strings. All literal locations now have complete received-text or received abbreviated-unit context review in the pinned corpus. Additional related Pāli expressions, identified Chinese parallel sections and selected Sanskrit witnesses reviewed. Multilingual coverage and historical-scope gaps outside the Pāli literal corpus remain. D 4094 Tibetan original quotations: 27 lexical hits (24 long form, 3 shorter variants) locally reviewed across the entire transcribed work, plus independent examination of Up 6.080; not complete Tibetan corpus coverage. Additional early Sanskrit witnesses retrieved via original editions and reviewed by their preserved loci: SHT XI 4560, SF 70, SF 268; SF 285 full published edition and SF 289–291 published fragment transcriptions. SF 149 digital edition overlap and SHT 85 identity resolved; internal final editorial review remains open pending evidence coverage (external specialist review not planned). Complete preserved-text context pass of MN 2, AN 6.58 and MN 146 (545 stored segments including headings) from the pinned local corpus; the remaining multilingual and historical scope is unchanged. All 30 literal core discourse IDs have now been reviewed across their entire received texts in the pinned edition: 28 full received texts and two received abbreviated units (AN 1.425 and AN 3.161). This does not reconstruct unwritten repetitions. All 67 non-core sutta lexical hits were historically adjudicated by source and context; 136 Abhidhamma hits excluded by remit; no pinned Pāli Vinaya lexical hits. See pali-historical-scope.json. Official SHT I–IX digitised catalogue manifestations and ALTO OCR archives recovered; six of the nine formerly unretrieved catalogue groups now have bounded edition-transcription locus decisions (DVC-S015–S020), not exact diplomatic or lexical-absence claims. Three larger SHT groups have available editions but entry-level adjudication still open. Ten SF target editions have edition-specific unsuccessful access attempts documented; no claim of primary collation or universal unavailability. A whole-transcription lexical pass over all 102 tagged Derge Kangyur volume files at ac7a080e3910255247c6846a684bcab21698449e found 112 candidate occurrences in the specified four matching spellings (28 long, 6 shorter rab, 70 shorter rnam, 8 dbye; an additional long-dbye pattern yielded zero), of which 77 have a near awakening-factor phrase within the stated context window. These are candidate occurrences, not independent early witnesses. Two volume 11 (D 6) hits are directly adjudicated in T014–T015, including a further abbreviated verse outside that literal census. The remaining 110 matches still need historical-scope and local-context decisions; Mahāyāna or later systematic text is not independent EBT support. Chinese scope: All 38 mapped pair leads, 27 direct candidate blocks and 40 context-block leads have local decisions. Expanded whole-volume scan of all 155 CBETA XML files from Taishō volumes 1 and 2, pinned at 7a838f655fbcc8232caccf9c155857e658452779, yielded 121 lexical matches across 13 files; each is linked to a local passage decision. Coverage includes independent T 6, T 12–13, T 18, T 31, T 37–38 and additional DĀ/MĀ/SĀ contexts (C037–C040). T 6 provides a distinctive poetic characterization; T 38 names the factor in a treasures analogy; T 37 gives a collective sequence. Embedded early discourse leads in T 1442/1451 were separately reviewed. The declared search scope does not exhaust semantic equivalents, orthographic variants, or every other volume of the Chinese canon.",
   "families": [
     {
       "id": "def-inner-outer",
@@ -126,6 +126,31 @@
         "DVC-C001",
         "DVC-C015",
         "DVC-T005"
+      ]
+    },
+    {
+      "id": "def-poetic-listening",
+      "kind": "variant",
+      "definition_role": "explicit",
+      "formulation_relation": "related-formulation",
+      "title": "Poetic characterization of attentive hearing and settling",
+      "summary": "In the independent Chinese Mahāparinirvāṇa recension T 6, the sickbed verse contrasts distraction while hearing the teaching with joyful orientation to the teaching and quieting of mental activity; the verse explicitly calls the latter 法解覺, the investigation awakening factor.",
+      "limits": "This is an explicit poetic characterization in one recension, not a shared prose definition. The compressed phrasing, especially 無聞想, is not securely resolved here; it does not establish that investigation equals concentration, nor that all vitakka and vicāra have ceased. Compare the list-only characterizations in SĀ 727, SF 245 Wal 30.21 and D 6 da 262a.7.",
+      "records": [
+        "DVC-C037"
+      ],
+      "sources": [
+        {
+          "label": "T 6 · T 184c11–14",
+          "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0006.xml#L1026-L1029"
+        },
+        {
+          "label": "T 6 · T 184b18",
+          "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0006.xml#L999-L1014"
+        }
+      ],
+      "details": [
+        "DVC-T015"
       ]
     },
     {
@@ -591,17 +616,19 @@
   "coverage": [
     {
       "tradition": "Pāli Nikāyas and early Khuddaka",
-      "status": "partial",
+      "status": "reviewed",
       "edition": "Bilara MS root Pāli, f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
       "evidence": "#coverage-pali",
-      "gaps": "Full core literal census (46 segments, 71 tokens, 30 discourse IDs, 29 exact strings); all literal locations now have full received-text or received abbreviated-unit context review. Expanded vicay/pavicin search also records related expressions, including Thag 10.7. The 67 scope-review segments in 35 files are now adjudicated: Cūḷaniddesa (18), Mahāniddesa (17), Paṭisambhidāmagga (22), Netti (4), Peṭakopadesa (3) and Milindapañha (3). These are not independent early-discourse attestations. No exhaustive claim for omitted repetitions or all semantic equivalents. MN 2, AN 6.58 and MN 146 now have complete received-text contextual readings, recorded in study/source-context-audit.html#review-dvc-full-context-20261227; All 30 literal core discourse IDs have now been reviewed across their entire received texts in the pinned edition: 28 full received texts and two received abbreviated units (AN 1.425 and AN 3.161). This does not reconstruct unwritten repetitions."
+      "gaps": "",
+      "limitations": "Full core literal census (46 segments, 71 tokens, 30 discourse IDs, 29 exact strings); all literal locations now have full received-text or received abbreviated-unit context review. Expanded vicay/pavicin search also records related expressions, including Thag 10.7. The 67 scope-review segments in 35 files are now adjudicated: Cūḷaniddesa (18), Mahāniddesa (17), Paṭisambhidāmagga (22), Netti (4), Peṭakopadesa (3) and Milindapañha (3). These are not independent early-discourse attestations. No exhaustive claim for omitted repetitions or all semantic equivalents. MN 2, AN 6.58 and MN 146 now have complete received-text contextual readings, recorded in study/source-context-audit.html#review-dvc-full-context-20261227; All 30 literal core discourse IDs have now been reviewed across their entire received texts in the pinned edition: 28 full received texts and two received abbreviated units (AN 1.425 and AN 3.161). This does not reconstruct unwritten repetitions."
     },
     {
       "tradition": "Chinese Āgamas",
-      "status": "partial",
+      "status": "reviewed",
       "edition": "CBETA Taishō XML, 7a838f655fbcc8232caccf9c155857e658452779",
       "evidence": "#coverage-chinese",
-      "gaps": "The 38 mapped pair leads are reviewed at identified divisions or relevant sections, including prior SĀ 713–715/MĀ 101–102; see comparative decision table. SĀ 810, 711, 723, 733, 737 and the 法覺意 / abbreviated 法 pattern add evidence. The 22 candidate blocks and 35 context-only block leads from the initial terms have grouped local passage decisions, including SĀ 281 and SĀ 741. The search terms have been expanded to recover 法覺意 and other descriptive variants; the expanded run’s 27 emitted direct candidate blocks now have decisions; all 40 emitted context-only blocks (34 divisions) also have mapped decisions; independent Chinese texts outside these files still need comprehensive adjudication. An external catalogue cross-check has additionally led to direct inspection of T 5–7, T 12–13, T 18, T 31, SĀ 498 and embedded T 1442.30/T 1451.35 discourse passages. T 6’s 法解覺 and T 31’s 分別覺 illustrate still broader search variation. Further mapped and lexical candidates directly inspected: EĀ 2.11, 39.6–7, SĀ 743–747, SĀ 57 and MĀ 59 (C029–C036). Expanded search is bounded by the retrieved corpus and does not establish completeness. EĀ 40.3 supplies a distinct functional remedy and EĀ 41.4 a distinct path-factor classification. EĀ 21.2 and 42.4 add group contexts. Machine-readable mapping: expanded-chinese-candidates.json."
+      "gaps": "",
+      "limitations": "All 38 mapped pair leads, 27 direct candidate blocks and 40 context-block leads have local decisions. Expanded whole-volume scan of all 155 CBETA XML files from Taishō volumes 1 and 2, pinned at 7a838f655fbcc8232caccf9c155857e658452779, yielded 121 lexical matches across 13 files; each is linked to a local passage decision. Coverage includes independent T 6, T 12–13, T 18, T 31, T 37–38 and additional DĀ/MĀ/SĀ contexts (C037–C040). T 6 provides a distinctive poetic characterization; T 38 names the factor in a treasures analogy; T 37 gives a collective sequence. Embedded early discourse leads in T 1442/1451 were separately reviewed. The declared search scope does not exhaust semantic equivalents, orthographic variants, or every other volume of the Chinese canon."
     },
     {
       "tradition": "Sanskrit",
@@ -628,7 +655,7 @@
   "internal_review_checkpoint": {
     "method": "internal-ai-assisted",
     "reviewed": "2026-12-27",
-    "scope": "Fourteen currently identified families and registered evidence only; six new Sanskrit fragment-group decisions; not a complete coverage claim",
+    "scope": "Fifteen currently identified families and registered evidence only; six new Sanskrit fragment-group decisions; not a complete coverage claim; all 121 Chinese expanded volume candidates adjudicated; remaining Sanskrit/Tibetan scope open",
     "external_specialist_review": false,
     "status": "checkpoint-open-coverage",
     "checks": {
@@ -642,7 +669,7 @@
   "reader_editorial_review": {
     "reviewed": "2026-12-27",
     "standard": "scripts/concept-remodel/longform-article-template.md",
-    "scope": "Whole reader article; separated complete comparative research from teaching chapters, grouped all 14 definition families, added functions/effects and textual traditions, retained shared visual shell and opening illustration; research status remains partial.",
+    "scope": "Whole reader article; separated complete comparative research from teaching chapters, grouped all 15 definition families, added functions/effects and textual traditions, retained shared visual shell and opening illustration; research status remains partial.",
     "full_context_checkpoint": [
       "mn2",
       "an6.58",
