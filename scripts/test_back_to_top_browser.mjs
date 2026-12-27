@@ -431,6 +431,13 @@ try{
       role,ids:profile.families.filter(f=>(f.definition_role||f.kind)===role).map(f=>f.id).sort()
     })).filter(g=>g.ids.length);
     assert.deepEqual(actual.map(g=>({role:g.role,ids:g.ids.sort()})),expected,path+' exact definition families and ordering');
+    // The following definition groups have a paper-coloured top spacer.
+    // The left accent must be painted only inside the heading surface.
+    await waitFor(()=>evaluate(`[...document.querySelectorAll('#definitions .ebs-definition-band > th')].every(th=>{
+      const css=getComputedStyle(th);
+      return css.backgroundClip==='padding-box' && css.backgroundImage.startsWith('linear-gradient(') &&
+        parseFloat(css.borderInlineStartWidth)===0;
+    })`),path+' definition heading accent aligned with background');
   }
   for (const path of conceptPages) {
     try {

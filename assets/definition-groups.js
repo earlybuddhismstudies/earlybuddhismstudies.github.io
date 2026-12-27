@@ -239,7 +239,7 @@ export async function enhanceDefinitionGroups() {
   if (profile.concept!==match[1] || !Array.isArray(profile.families)) return false;
   if (!groupDefinitionSection(section,profile.families)) return false;
   if (!document.querySelector('link[data-ebs-definition-groups]')) {
-    const link=el('link'); link.rel='stylesheet'; link.href='/assets/definition-groups.css?v=1';
+    const link=el('link'); link.rel='stylesheet'; link.href='/assets/definition-groups.css?v=2';
     link.dataset.ebsDefinitionGroups=''; document.head.append(link);
   }
   return true;
