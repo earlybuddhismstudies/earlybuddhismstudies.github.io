@@ -28,6 +28,8 @@ class ResearchDossierTests(unittest.TestCase):
             self.assertEqual(dossier["study"], "concept/dhammavicaya")
             self.assertEqual(dossier["queue_revision"], "q1")
             self.assertIn("task_packets", dossier["pointers"])
+            self.assertTrue(dossier["source_policy"]["local_first"])
+            self.assertEqual(dossier["source_policy"]["external_search"], "blocked_until_local_gap")
             self.assertLess((out / "dossier.json").stat().st_size, 4000)
             first = (out / "dossier.json").read_text()
             research_dossier.build(args)
