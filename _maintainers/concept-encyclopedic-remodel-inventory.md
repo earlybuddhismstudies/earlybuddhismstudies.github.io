@@ -5,7 +5,7 @@ Index snapshot: 69 distinct study slugs on 2026-12-27; inspected at `710c103710b
 - **Remodeled in this pass**: nine pages, reviewed source-preserving reader composition and local checks; final responsive verification outstanding. Cittekaggatā and Vicāra inspected live at desktop; the first two deployment runs passed; follow-up grouping and latest changes awaiting final deployment verification at time of record.
 - **Prior checkpoint**: Samādhi and Sammāsamādhi, documented in the checkpoint; verification remains separate.
 - **Review existing**: current reader/profile indicators are not a certification; assess prior approved changes and avoid needless rewrites.
-- **Needs definition profile and editorial review**: existing evidence must be synthesized; do not generate unsupported definitions. 50 slugs are in the legacy migration list.
+- **Needs definition profile and editorial review**: existing evidence must be synthesized; do not generate unsupported definitions. 48 slugs are in the legacy migration list.
 
 | Concept | Slug | Definition profile | Reader status |
 |---|---|---|---|
@@ -48,7 +48,7 @@ Index snapshot: 69 distinct study slugs on 2026-12-27; inspected at `710c103710b
 | Nirodha | `nirodha` | Missing | Needs profile and editorial review |
 | Nīvaraṇa | `nivarana` | Missing | Needs profile and editorial review |
 | Pāmojja | `pamojja` | Present | Review existing reader |
-| Paññā | `panna` | Missing | Needs profile and editorial review |
+| Paññā | `panna` | Present | Remodeled; existing long reader retained, shared styles and definition catalogue added |
 | Paritta | `paritta` | Missing | Needs profile and editorial review |
 | Passaddhi | `passaddhi` | Present | Review existing reader |
 | Paṭiccasamuppāda | `paticcasamuppada` | Missing | Needs profile and editorial review |
@@ -62,7 +62,7 @@ Index snapshot: 69 distinct study slugs on 2026-12-27; inspected at `710c103710b
 | Sammāvāyāma | `sammavayama` | Missing | Needs profile and editorial review |
 | Saṅkappa | `sankappa` | Present | Remodeled in this pass |
 | Saṅkhāra | `sankhara` | Present | Remodeled in this pass |
-| Saññā | `sanna` | Missing | Needs profile and editorial review |
+| Saññā | `sanna` | Present | Remodeled; existing long reader retained, shared styles and definition catalogue added |
 | Sati | `sati` | Missing | Needs profile and editorial review |
 | Satipaṭṭhāna | `satipatthana` | Missing | Needs profile and editorial review |
 | Sīla | `sila` | Missing | Needs profile and editorial review |
@@ -79,4 +79,4 @@ Index snapshot: 69 distinct study slugs on 2026-12-27; inspected at `710c103710b
 | Viveka | `viveka` | Present | Review existing reader |
 | Vossagga | `vossagga` | Missing | Needs profile and editorial review |
 
-Next: assess Saññā and Paññā (both have substantial pre-existing reader articles, but no definition profile in this snapshot), then proceed through remaining indexed pages. Treat this checklist as live editorial work, not a substitute for source review.
+Next: assess remaining indexed pages, starting with Pīti, Nīvaraṇa and Jhāna (existing long research and/or reader material; check current profiles before editing). Treat this checklist as live editorial work, not a substitute for source review.
