@@ -49,3 +49,5 @@ The same released archive Sanskrit Bilara scope (SF 36 and SF 276, 2 files 968 s
 ## Propagation and remaining work
 
 Updated Satipaṭṭhāna overview, definition catalogue (27 families), Vinaya/Sanskrit/Tibetan registers, Sati, Bojjhaṅga, source-context audit and the existing Vinaya thematic chapter. No claims of independent historical dating, full Chinese Vinaya/Tibetan corpus closure or all implicit lexemes. The wider lexical-only Chinese candidate queue and uncatalogued Indic witnesses remain open. No automatic narrative rewrite of Going Forth is required for these specific additional findings; they are compatible with existing ethical and secluded contemplation episodes. 
+
+Addendum: the two T 1451 clauses occur in fascicle 36. Fascicle 35 (T XXIV 379c03–384a28) was separately screened, without an explicit four-establishment term. The mapped T 1442.24 Rāhula lead has a fascicle mismatch: the EBS Rāhula register directly reviewed the matching passage in fascicle 25, T XXIII 760b16–761b17. See the other-witness register for separate locators.
