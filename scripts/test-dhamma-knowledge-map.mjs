@@ -39,4 +39,8 @@ assert.deepEqual(index.routes.get('path-progression-mn117').nodes.slice(-2),['sa
 assert.deepEqual(index.routes.get('path-progression-ma189').nodes.slice(-2),['sammavimutti','sammannana']);
 assert.equal(related(index,'sammasati','right-mindfulness-definition')[0].to,'satipatthana');
 assert.equal(related(index,'samadhi','collectedness-cultivation-mn44').length,2);
+assert.deepEqual(related(index,'sammavayama','path-groups-up1-005').map(e=>e.to),['panna']);
+assert.equal(related(index,'sammasamadhi','path-supports-up6-080').length,7);
+assert.deepEqual(index.routes.get('path-release-up6-080').nodes,['sammasamadhi','sammavimutti','sammannana']);
+assert.equal(index.sources.get('up1-005-groups').ref,'D 4094 ju 7b3–7');
 console.log('Knowledge map model checks passed');
