@@ -191,13 +191,23 @@ try{
            const r=marker.getBoundingClientRect(),t=a.querySelector('.study-card-title').getBoundingClientRect(),style=getComputedStyle(marker);
            return style.display==='block'&&style.fontFamily.includes('Lotus')&&parseFloat(style.fontSize)>=30&&r.left>=-1&&r.right<=t.left+1&&Math.abs(r.top-t.top)<=16;
          })};
-         const detailedInitials=initials();
+         const groupRhythm=()=>{let prev=null;return shown().every(a=>{
+           const marker=a.querySelector('.study-card-letter'),first=marker&&!marker.hidden;
+           const css=getComputedStyle(a),roof=getComputedStyle(a,'::before');
+           const gap=prev?a.getBoundingClientRect().top-prev.getBoundingClientRect().bottom:0;
+           prev=a;
+           return parseFloat(css.borderBottomWidth)===0&&parseFloat(css.borderTopWidth)===1&&
+             (!first||(roof.content==='""'&&roof.display==='block'&&parseFloat(roof.height)===1&&parseFloat(roof.insetInlineStart)<=-30&&gap>=0));
+         })&&shown().filter(a=>!a.querySelector('.study-card-letter').hidden).slice(1).every(a=>parseFloat(getComputedStyle(a).marginTop)>=12)};
+         const note=document.querySelector('.directory-intro>p.ebs-research-note'),intro=note?.parentElement;
+         const aiDivider=note&&getComputedStyle(note,'::after').content==='""'&&parseFloat(getComputedStyle(note,'::after').height)===1&&getComputedStyle(intro,'::after').display==='none';
+         const detailedInitials=initials()&&groupRhythm();
          const detailed=shown().length===Math.min(25,cards.length)&&getComputedStyle(shown()[0].querySelector('.study-card-meaning')).display!=='none';
          control.click();
-         const compactInitials=initials();
+         const compactInitials=initials()&&groupRhythm();
          const dayMarkerColor=getComputedStyle(shown()[0].querySelector('.study-card-letter')).color;
          document.querySelector('[data-ebs-night-toggle]').click();
-         const nightInitials=initials()&&getComputedStyle(shown()[0].querySelector('.study-card-letter')).color!==dayMarkerColor;
+         const nightInitials=initials()&&groupRhythm()&&getComputedStyle(shown()[0].querySelector('.study-card-letter')).color!==dayMarkerColor;
          document.querySelector('[data-ebs-night-toggle]').click();
          const all=shown().length===cards.length&&pagination.hidden;
          const twoFields=shown().every(a=>a.querySelector('.study-card-compact-meaning')?.textContent&&a.querySelector('.study-card-title')?.textContent&&[...a.children].filter(e=>!e.classList.contains('study-card-letter')&&getComputedStyle(e).display!=='none').map(e=>e.className).join('|')==='study-card-title|study-card-compact-meaning'&&getComputedStyle(a,'::after').content==='none');
@@ -218,9 +228,9 @@ try{
          if(cards.length>25){document.querySelector('#directory-next').click();pageInitials=initials();document.querySelector('#directory-prev').click()}
          const box=control.parentElement.getBoundingClientRect();
          const toolbarFits=[query,document.getElementById('directory-themes'),document.getElementById('directory-letters'),control.parentElement].every(e=>{const r=e.getBoundingClientRect();return r.left>=-1&&r.right<=innerWidth+1&&r.height>=43});
-         return {toolbarFits,count:cards.length,detailedInitials,compactInitials,nightInitials,pageInitials,detailed,all,twoFields,fit,sample,found,letters,filtered,glossSearch,persisted,restored,controlFits:box.right<=innerWidth+1&&box.height>=43};
+         return {aiDivider,toolbarFits,count:cards.length,detailedInitials,compactInitials,nightInitials,pageInitials,detailed,all,twoFields,fit,sample,found,letters,filtered,glossSearch,persisted,restored,controlFits:box.right<=innerWidth+1&&box.height>=43};
        })()`);
-       assert.ok(result.toolbarFits&&result.count>=70&&result.detailedInitials&&result.compactInitials&&result.nightInitials&&result.pageInitials&&result.detailed&&result.all&&result.twoFields&&result.fit&&result.found&&result.letters&&result.filtered&&result.glossSearch&&result.persisted&&result.restored&&result.controlFits,path+' compact concept index '+JSON.stringify(result));
+       assert.ok(result.aiDivider&&result.toolbarFits&&result.count>=70&&result.detailedInitials&&result.compactInitials&&result.nightInitials&&result.pageInitials&&result.detailed&&result.all&&result.twoFields&&result.fit&&result.found&&result.letters&&result.filtered&&result.glossSearch&&result.persisted&&result.restored&&result.controlFits,path+' compact concept index '+JSON.stringify(result));
        assert.deepEqual(result.sample,['Hindrances','Mindfulness of breathing','Joy','Collectedness']);
        console.log(path+' '+width+'px PASS: all '+result.count+' concepts, two fields, alphabet margin, filters, search, pagination and saved display preference');
      }
@@ -330,8 +340,8 @@ try{
        console.log(path+' '+width+'px PASS: compact and detailed views, both orders, search, complete links and saved preference');
      }
      if(['/ethical-purification-in-early-buddhism.html','/rejected-views.html'].includes(path)){
-       const summary=await evaluate(`(()=>{const n=document.querySelector('.ts-summary'),h=n?.querySelector('h2'),r=n?.getBoundingClientRect(),s=n&&getComputedStyle(n),hs=h&&getComputedStyle(h);return {id:h?.id,paragraphs:n?.querySelectorAll('p').length,left:r?.left,right:r?.right,viewport:innerWidth,rule:parseFloat(s?.borderTopWidth),heading:parseFloat(hs?.fontSize)}})()`);
-       assert.ok(summary.id==='extended-summary'&&summary.paragraphs>=2&&summary.left>=-1&&summary.right<=summary.viewport+1&&summary.rule>=1&&summary.heading>=29,path+' opening summary '+JSON.stringify(summary));
+       const summary=await evaluate(`(()=>{const n=document.querySelector('.ts-summary'),h=n?.querySelector('h2'),r=n?.getBoundingClientRect(),s=n&&getComputedStyle(n),hs=h&&getComputedStyle(h);return {id:h?.id,paragraphs:n?.querySelectorAll('p').length,left:r?.left,right:r?.right,viewport:innerWidth,rule:parseFloat(s?.borderTopWidth),bottomRule:parseFloat(s?.borderBottomWidth),nextIsSection:n.nextElementSibling?.classList.contains('ts-section'),nextRule:parseFloat(getComputedStyle(n.nextElementSibling).borderTopWidth),heading:parseFloat(hs?.fontSize)}})()`);
+       assert.ok(summary.id==='extended-summary'&&summary.paragraphs>=2&&summary.left>=-1&&summary.right<=summary.viewport+1&&summary.rule>=1&&(!summary.nextIsSection||(summary.bottomRule===0&&summary.nextRule===1))&&summary.heading>=29,path+' opening summary '+JSON.stringify(summary));
      }
      if(path==='/ethical-purification-in-early-buddhism.html'){
        const prose=await evaluate(`(()=>{

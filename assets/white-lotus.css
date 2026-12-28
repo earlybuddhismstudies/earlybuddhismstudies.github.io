@@ -457,6 +457,12 @@ body.ps-shell.wl-site .ts-section.ts-summary {
   padding-block:clamp(1.2rem,3vw,2rem)!important;
   border-top:var(--wl-line)!important;border-bottom:var(--wl-line)!important;
 }
+/* When another reading section follows the synthesis, its top rule is the
+   single separator. Do not retain a second rule at the summary's foot. */
+html body.ps-shell.wl-site[data-branch] .ts-section.study-part.ts-summary:has(+.ts-section),
+html body.ps-shell.wl-site .ts-section.ts-summary:has(+.ts-section){
+  border-bottom:0!important;
+}
 body.ps-shell.wl-site .ts-section.ts-summary > h2 {
   font-size:clamp(29px,3vw,38px)!important;
   line-height:1.18!important;font-weight:600!important;

@@ -105,3 +105,32 @@ body.wiki-directory:not(.concept-article-page) .study-index-grid.is-compact .stu
  .wiki-directory .directory-refined .directory-compact-toggle{font-size:14px}
  .wiki-directory .directory-intro:has(+.directory-refined) .directory-method{flex-basis:100%}
 }
+
+/* A concept index has its metadata after the title group. The shared masthead
+   separator belongs immediately below the AI disclosure, not below the count. */
+body.concepts-page.wiki-directory .directory-intro:has(>p.ebs-research-note)::after{
+ content:none!important;display:none!important;
+}
+body.concepts-page.wiki-directory .directory-intro>p.ebs-research-note::after{
+ content:"";display:block;width:100%;height:1px;
+ background:var(--ebs-editorial-fade);margin-top:14px;
+}
+/* Use the existing independent alphabet margin. Every entry owns one top
+   hairline; group starts extend that same rule over the letter and introduce
+   a little whitespace. Works with both list modes, filters, and pagination. */
+@layer ebs-masthead-typography {
+ body.ps-shell.wiki-directory .study-index-grid.has-alphabet-margin .study-card:not([hidden]){
+  border:0!important;border-top:1px solid var(--ebs-editorial-rule)!important;
+ }
+ body.ps-shell.wiki-directory .has-alphabet-margin .study-card:not([hidden]):has(>.study-card-letter:not([hidden])){
+  border-top-color:transparent!important;
+ }
+ body.ps-shell.wiki-directory .has-alphabet-margin .study-card:not([hidden]):has(>.study-card-letter:not([hidden]))::before{
+  content:""!important;display:block!important;position:absolute;
+  inset-block-start:-1px;inset-inline-start:calc(-1 * var(--alphabet-margin));inset-inline-end:0;
+  height:1px;background:var(--ebs-editorial-rule);pointer-events:none;
+ }
+ body.ps-shell.wiki-directory .has-alphabet-margin .study-card:not([hidden]) ~ .study-card:not([hidden]):has(>.study-card-letter:not([hidden])){
+  margin-block-start:14px!important;
+ }
+}

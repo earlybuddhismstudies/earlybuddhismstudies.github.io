@@ -608,6 +608,14 @@ body[data-view=course] #workspace .ps-lesson-reference-step{margin:1rem 0 1.8rem
 }
 
 /* Coursebook: sustained reading first, then a separate focused practice flow. */
+body[data-view=course][data-course-view=lesson] #workspace .ps-course.ps-lesson{
+ width:100%;max-width:none;box-sizing:border-box;
+}
+body[data-view=course][data-course-view=lesson] #paper .ps-lesson-chapter,
+body[data-view=course][data-course-view=lesson] #paper .ps-lesson-chapter :is(.ps-chapter-section,.ps-chapter-reading,.ps-lesson-depth-content){
+ width:100%;max-inline-size:none;box-sizing:border-box;
+}
+
 body[data-view=course] #paper .ps-lesson-chapter{
  min-width:0;margin:1.75rem 0 2rem;overflow-wrap:break-word;
 }

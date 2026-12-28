@@ -92,11 +92,15 @@ try{
  for(const route of studioRoutes){
    await evaluate(`location.hash=${JSON.stringify('#'+route)}`);
    await until(()=>evaluate(`document.body.dataset.courseView===${JSON.stringify(route)} && !!document.querySelector('#page-title')?.textContent.trim()`),'studio '+route);
-   for(const w of [1440,390]){
+   for(const w of (route==='lesson'?[1920,1440,390]:[1440,390])){
      await width(w);await sleep(100);
      const s=await evaluate(`(()=>{const paper=document.querySelector('#paper'),rail=document.querySelector('#rail'),h=document.querySelector('#page-title'),p=paper.getBoundingClientRect(),r=rail.getBoundingClientRect();return {rail:!!rail,duplicated:document.querySelectorAll('body>.wl-rail').length,art:rail.querySelectorAll('img[src*="manuscript.webp"]').length,align:getComputedStyle(h).textAlign,fit:p.left>=-1&&p.right<=innerWidth+1,railFits:!r.width||r.right<=innerWidth+1,separated:p.right<=r.left+2}})()`);
      assert.ok(s.rail&&!s.duplicated&&s.art===1&&s.align==='left'&&s.fit&&s.railFits,'studio '+route+' '+w+' '+JSON.stringify(s));
      if(w>=1180)assert.ok(s.separated,'studio '+route+' word/support pane not covering paper');
+     if(route==='lesson'){
+       const measure=await evaluate(`(()=>{const el=document.querySelector('#paper .ps-course.ps-lesson');if(!el)return null;const p=el.parentElement,c=getComputedStyle(p),available=p.clientWidth-parseFloat(c.paddingLeft)-parseFloat(c.paddingRight);return {width:el.getBoundingClientRect().width,available,cap:getComputedStyle(el).maxWidth,chapter:el.querySelector('.ps-lesson-chapter')?.getBoundingClientRect().width}})()`);
+       assert.ok(measure&&measure.cap==='none'&&Math.abs(measure.width-measure.available)<3&&(!measure.chapter||Math.abs(measure.chapter-measure.width)<3),'lesson fills actual reading column '+w+' '+JSON.stringify(measure));
+     }
    }
    console.log('studio #'+route+' PASS desktop and mobile');
  }

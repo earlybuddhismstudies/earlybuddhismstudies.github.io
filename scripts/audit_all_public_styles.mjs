@@ -115,6 +115,10 @@ function inspect(expectedWidth,night) {
     if(!visible(e))continue;metrics.progress++;
     const s=ink(e);if(s.appearance!=='none'||parseFloat(s.borderTopWidth)>0||parseFloat(s.borderBottomWidth)>0)add('progress-frame',label(e)+' native or double-edged progress frame');
   }
+  for(const e of document.querySelectorAll('.ts-summary+.ts-section')){
+    if(visible(e)&&parseFloat(ink(e).borderTopWidth)>0&&parseFloat(ink(e.previousElementSibling).borderBottomWidth)>0)
+      add('duplicate-divider','The opening synthesis and following section each have a separating line');
+  }
   for(const e of document.querySelectorAll('.dhp-study-entry+.dhp-study-entry')){
     if(!visible(e))continue;const a=ink(e),b=ink(e.previousElementSibling);
     if(parseFloat(a.borderTopWidth)>0&&parseFloat(b.borderBottomWidth)>0)add('duplicate-divider','Adjacent study links both have a separating border');
