@@ -43,4 +43,27 @@ assert.deepEqual(related(index,'sammavayama','path-groups-up1-005').map(e=>e.to)
 assert.equal(related(index,'sammasamadhi','path-supports-up6-080').length,7);
 assert.deepEqual(index.routes.get('path-release-up6-080').nodes,['sammasamadhi','sammavimutti','sammannana']);
 assert.equal(index.sources.get('up1-005-groups').ref,'D 4094 ju 7b3–7');
+assert.deepEqual(index.routes.get('restraint-to-liberation-sn466').nodes,['indriyasamvara','sucarita','satipatthana','bojjhanga','vijjavimutti']);
+assert.deepEqual(index.routes.get('restraint-to-liberation-sa281').nodes,index.routes.get('restraint-to-liberation-sn466').nodes);
+assert.equal(index.routes.get('nourishment-liberation-an1061').nodes.length,10);
+for(const source of ['ma51','ma52','ma53']) {
+  assert.equal(index.routes.get('nourishment-liberation-'+source).nodes.length,11);
+  assert.equal(index.routes.get('nourishment-liberation-'+source).nodes[0],'good-persons-ma');
+}
+assert.equal(index.routes.get('awakening-factors-sa281').nodes[0],'satipatthana');
+assert.equal(related(index,'bojjhanga','seven-awakening-factors-sn4651').length,7);
+for(const source of ['sn4653','sa714']) {
+  const energized=related(index,'lina-citta','adaptive-lina-citta-'+source);
+  const calmed=related(index,'uddhata-citta','adaptive-uddhata-citta-'+source);
+  assert.deepEqual(new Set(energized.map(e=>e.to)),new Set(['dhammavicaya','viriya','piti','sati']));
+  assert.deepEqual(new Set(calmed.map(e=>e.to)),new Set(['passaddhi','samadhi','upekkha','sati']));
+  assert.ok([...energized,...calmed].every(e=>e.type==='practice'));
+}
+assert.equal(related(index,'yonisomanasikara','food-awakening-sn4651').length,7);
+assert.equal(related(index,'sa715-attention','food-awakening-sa715').length,7);
+assert.equal(related(index,'jhana','food-awakening-sa715')[0].to,'samadhi');
+assert.equal(related(index,'satipatthana','food-awakening-sa715')[0].to,'sati');
+assert.equal(related(index,'sammavayama','food-awakening-sa715')[0].to,'viriya');
+assert.equal(related(index,'dhammavicaya','ethical-awakening-sa713').length,2);
+assert.equal(related(index,'viriya','ethical-awakening-sa713').length,2);
 console.log('Knowledge map model checks passed');
