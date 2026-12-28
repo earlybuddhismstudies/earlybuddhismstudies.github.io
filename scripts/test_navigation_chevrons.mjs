@@ -5,7 +5,7 @@ import {mkdtemp,readFile,rm} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 const [base='http://127.0.0.1:8765',executable='google-chrome']=process.argv.slice(2);
-const pages=['/','/thematic-studies.html','/concepts.html','/study/sanna/','/study/uposatha/','/study/anapanasati/article.html','/study/jhana/','/texts/sutta-studies.html','/texts/dhamma-path.html','/texts/dhamma-path-guide.html','/texts/dn.html','/texts/an5.57.html','/pali/','/pali/pericopes/','/pali/study/','/voices-of-awakening.html','/buddhas-world.html','/comparative-buddhist-studies.html','/comparative/early-buddhism-and-theravada.html','/ethical-purification-in-early-buddhism.html','/dhammapada-study.html','/going-forth/','/project-guide.html','/rejected-views.html','/history/'];
+const pages=['/','/dhamma-knowledge-map.html','/thematic-studies.html','/concepts.html','/study/sanna/','/study/uposatha/','/study/anapanasati/article.html','/study/jhana/','/texts/sutta-studies.html','/texts/dhamma-path.html','/texts/dhamma-path-guide.html','/texts/dn.html','/texts/an5.57.html','/pali/','/pali/pericopes/','/pali/study/','/voices-of-awakening.html','/buddhas-world.html','/comparative-buddhist-studies.html','/comparative/early-buddhism-and-theravada.html','/ethical-purification-in-early-buddhism.html','/dhammapada-study.html','/going-forth/','/project-guide.html','/rejected-views.html','/history/'];
 const profile=await mkdtemp(join(tmpdir(),'ebs-chevron-'));
 const chrome=spawn(executable,['--headless','--no-sandbox','--disable-gpu','--disable-dev-shm-usage','--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'],{stdio:'ignore'});
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
@@ -56,7 +56,7 @@ try{
      console.log(path+' '+width+'px PASS, '+state.total+' navigation cues');
      const expected=[
        ['', ['Home','The Early Buddhist Path']],
-       ['Dhamma Studies',['Textual Studies','Concept Studies','Thematic Studies','Research Findings']],
+       ['Dhamma Studies',['Textual Studies','Concept Studies','Thematic Studies','Research Findings','Dhamma Knowledge Map']],
        ['Texts & History',['Early Buddhist Texts','History of Early Buddhism','Comparative Studies']],
        ['Reading & Inspiration',['Similes & Metaphors','Voices of Awakening']],
        ['Pāli Language Studies',['Overview','Guided Course','Sutta Reading','About Pāli']],
@@ -116,6 +116,29 @@ try{
        assert.ok(result.count>=70&&result.detailed&&result.all&&result.twoFields&&result.fit&&result.found&&result.letters&&result.filtered&&result.glossSearch&&result.persisted&&result.restored&&result.controlFits,path+' compact concept index '+JSON.stringify(result));
        assert.deepEqual(result.sample,['Hindrances','Mindfulness of breathing','Joy','Collectedness']);
        console.log(path+' '+width+'px PASS: all '+result.count+' concepts, two fields, filters, search, pagination and saved display preference');
+     }
+     if(path==='/dhamma-knowledge-map.html'){
+       await until(()=>evaluate('!document.querySelector("#km-app").hidden'),path+' interactive map');
+       const map=await evaluate(`(()=>{
+         const route=document.querySelector('#km-route'),concept=document.querySelector('#km-concept'),graph=document.querySelector('#km-map');
+         const change=(e,value)=>{e.value=value;e.dispatchEvent(new Event('change',{bubbles:true}))};
+         change(route,'all');change(concept,'pamojja');
+         const all=graph.querySelectorAll('button[data-edge]').length;
+         change(route,'ethics');const chain=document.querySelectorAll('#km-route-view button').length;
+         document.querySelector('#km-route-view button[data-node="sila"]').click();
+         const selected=concept.value,ethics=graph.querySelectorAll('button[data-edge]').length;
+         change(route,'wisdom');graph.querySelector('button[data-edge="sila-panna"]').click();
+         const evidence=document.querySelector('#km-evidence').innerText.includes('DN 4');
+         const definition=document.querySelector('#km-detail a[href*="#definitions"]')?.getAttribute('href');
+         graph.querySelector('button[data-node="panna"]').click();
+         const wisdom=concept.value,deepLink=new URL(location.href).searchParams.get('concept');
+         change(route,'all');change(concept,'pamojja');
+         const controls=[...document.querySelectorAll('#km-app select,#km-app button')].filter(e=>e.getClientRects().length);
+         const fit=controls.every(e=>{const r=e.getBoundingClientRect();return r.left>=-1&&r.right<=innerWidth+1&&e.scrollWidth<=e.clientWidth+3});
+         return {all,chain,selected,ethics,evidence,definition,wisdom,deepLink,fit,overflow:document.documentElement.scrollWidth>innerWidth+1};
+       })()`);
+       assert.ok(map.all===4&&map.chain===7&&map.selected==='sila'&&map.ethics===1&&map.evidence&&map.definition==='/study/sila/index.html#definitions'&&map.wisdom==='panna'&&map.deepLink==='panna'&&map.fit&&!map.overflow,path+' interactive graph '+JSON.stringify(map));
+       console.log(path+' '+width+'px PASS: relationships, routes, definition, sources, deep link and viewport');
      }
      if(path==='/texts/sutta-studies.html'){
        const result=await evaluate(`(()=>{
