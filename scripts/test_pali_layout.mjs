@@ -91,7 +91,7 @@ try{
  await width(1440);await open('/pali/study/');
  for(const route of studioRoutes){
    await evaluate(`location.hash=${JSON.stringify('#'+route)}`);
-   await until(()=>evaluate(`document.body.dataset.view===${JSON.stringify(route)} && !!document.querySelector('#page-title')?.textContent.trim()`),'studio '+route);
+   await until(()=>evaluate(`document.body.dataset.courseView===${JSON.stringify(route)} && !!document.querySelector('#page-title')?.textContent.trim()`),'studio '+route);
    for(const w of [1440,390]){
      await width(w);await sleep(100);
      const s=await evaluate(`(()=>{const paper=document.querySelector('#paper'),rail=document.querySelector('#rail'),h=document.querySelector('#page-title'),p=paper.getBoundingClientRect(),r=rail.getBoundingClientRect();return {rail:!!rail,duplicated:document.querySelectorAll('body>.wl-rail').length,art:rail.querySelectorAll('img[src*="manuscript.webp"]').length,align:getComputedStyle(h).textAlign,fit:p.left>=-1&&p.right<=innerWidth+1,railFits:!r.width||r.right<=innerWidth+1,separated:p.right<=r.left+2}})()`);
