@@ -191,6 +191,38 @@ try{
 
    }
  }
+ // Read-only content panels must remain open in both day and night mode.
+ const readingRegisters=[
+   ['/texts/dn.html','.text-shell .sutta',34],
+   ['/texts/mn.html','.text-shell .sutta',10],
+   ['/texts/catalogue.html','.text-shell .text-grid>article',19],
+   ['/textual-criticism.html','.faq-shell>article:not([class])',1],
+   ['/women-in-early-buddhism.html','.women-shell .w-profile>article',1],
+   ['/study/avippatisara/index.html','#definition-catalogue>article',1]
+ ];
+ for(const [path,selector,minimum] of readingRegisters){
+   await call('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
+   await call('Page.navigate',{url:base+path});
+   await until(()=>evaluate('document.readyState==="complete" && document.body.classList.contains("wl-site") && !!document.querySelector("link[href*=white-lotus]") && !!document.querySelector("[data-ebs-night-toggle]")'),path+' shared reading layout');
+   for(const width of (path==='/texts/dn.html'?[1440,390,320]:[1440,390])){
+     await call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<600});
+     await sleep(200);
+     for(const night of [false,true]){
+       await evaluate(`(()=>{if(document.documentElement.hasAttribute('data-ebs-night')!==${night})document.querySelector('[data-ebs-night-toggle]').click()})()`);
+       await until(()=>evaluate(`document.documentElement.hasAttribute('data-ebs-night')===${night}`),path+' night state');
+       const state=await evaluate(`(()=>{
+         const items=[...document.querySelectorAll(${JSON.stringify(selector)})].filter(a=>a.getClientRects().length);
+         const bad=items.map(a=>{const s=getComputedStyle(a),r=a.getBoundingClientRect();return {id:a.id,bg:s.backgroundColor,image:s.backgroundImage,radius:s.borderRadius,shadow:s.boxShadow,side:parseFloat(s.borderLeftWidth)+parseFloat(s.borderRightWidth),bottom:parseFloat(s.borderBottomWidth),padding:parseFloat(s.paddingLeft)+parseFloat(s.paddingRight),left:r.left,right:r.right}}).filter(o=>o.bg!=='rgba(0, 0, 0, 0)'||o.image!=='none'||o.radius!=='0px'||o.shadow!=='none'||o.side!==0||o.bottom<1||o.padding>1||o.left< -1||o.right>innerWidth+1);
+         const first=items[0],label=first?.querySelector(':scope>.status'),h=first?.querySelector('h3'),dl=first?.querySelector('dl');
+         return {count:items.length,bad:bad.slice(0,3),statusOpen:!label||getComputedStyle(label).backgroundColor==='rgba(0, 0, 0, 0)',heading:h&&parseFloat(getComputedStyle(h).fontSize),metaFits:!dl||dl.getBoundingClientRect().right<=innerWidth+1};
+       })()`);
+       assert.ok(state.count>=minimum&&!state.bad.length&&state.statusOpen&&state.metaFits,path+' '+width+'px '+(night?'night':'day')+' open register '+JSON.stringify(state));
+       if(path==='/texts/dn.html'||path==='/texts/mn.html')assert.ok(state.heading>=27,path+' readable discourse heading');
+       console.log(path+' '+width+'px '+(night?'night':'day')+' PASS: '+state.count+' open reading entries; no filled surfaces or frames');
+     }
+     await evaluate(`document.querySelector('[data-ebs-night-toggle]').click()`);
+   }
+ }
  // Dynamically added links and semantic arrows are handled independently.
  const probe=await evaluate(`(async()=>{const div=document.createElement('div');div.innerHTML='<a href="/"><span>Example →</span><span aria-hidden="true">›</span></a><p>cause → effect</p>';document.body.append(div);await new Promise(r=>setTimeout(r,50));const a=div.querySelector('a');return {count:a.querySelectorAll('.ebs-link-chevron').length,text:a.textContent,prose:div.querySelector('p').textContent}})()`);
  assert.deepEqual(probe,{count:1,text:'Example',prose:'cause → effect'});

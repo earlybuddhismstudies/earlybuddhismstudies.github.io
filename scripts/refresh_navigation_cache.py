@@ -7,7 +7,7 @@ from pathlib import Path
 import re
 import subprocess
 
-VERSION = 'thematic-template-7'
+VERSION = 'open-reading-8'
 PATTERN = re.compile(r'(/assets/(?:site-navigation|study-account|site-breadcrumb|pali-shell|pali-shell-layout)\.js)(?:\?v=[A-Za-z0-9._-]+)?(?=["\x27])')
 HASH = re.compile(r'\?v=\d+\.\d+\.\d+-[a-f0-9]{16}$')
 GENERATORS = {
@@ -27,7 +27,7 @@ def main():
         source=p.read_text()
         updated=PATTERN.sub(lambda m: m[0] if HASH.search(m[0]) else m[1]+'?v='+VERSION, source)
         if name in GENERATORS:
-            updated=updated.replace('nav-chevron-3',VERSION).replace('nav-chevron-4',VERSION).replace('nav-menu-5',VERSION).replace('thematic-template-6',VERSION)
+            updated=updated.replace('nav-chevron-3',VERSION).replace('nav-chevron-4',VERSION).replace('nav-menu-5',VERSION).replace('thematic-template-6',VERSION).replace('thematic-template-7',VERSION)
         if updated != source:
             p.write_text(updated)
             changed.append(name)

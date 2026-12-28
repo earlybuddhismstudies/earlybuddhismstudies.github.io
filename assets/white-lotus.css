@@ -473,3 +473,75 @@ body.ps-shell.thematic-study-view :is(.lay-shell,.women-shell,.views-shell,.faq-
 }
 body.ps-shell .ts-summary > p,
 body.ps-shell .ts-summary > ul {overflow-wrap:break-word}
+
+/* Open reading registers — content entries sit on the reading paper, never in
+   nested coloured cards. This layer also wins over the generic night-mode
+   article tint. Keep controls, popovers, diagrams and semantic alerts intact. */
+@layer ebs-open-registers {
+  body.ps-shell.wl-site:not(.discovery-home) :is(
+    .ebs-reading-entry,.text-shell .sutta,.text-shell .text-grid>article,
+    .faq-shell>article:not([class]),.women-shell :is(.w-profile,.w-grid)>article,
+    .concept-view section>article:not([class]),.article-flow section>article:not([class])
+  ){
+    box-sizing:border-box;min-width:0;max-width:100%;
+    background:transparent!important;border:0!important;
+    border-bottom:1px solid var(--ps-rule)!important;
+    border-radius:0!important;box-shadow:none!important;
+    margin:0!important;padding:clamp(20px,3vw,30px) 0!important;
+  }
+  /* Already-open record families stay open in night mode, too. Their existing
+     horizontal dividers, responsive layouts and any focused links remain. */
+  body.ps-shell.wl-site:not(.discovery-home) :is(
+    .world-entry,.view-entry,.lay-entry,.simile-row,
+    .concept-view>article,.reader-article-source>article
+  ){
+    background:transparent!important;
+    border-inline:0!important;border-radius:0!important;box-shadow:none!important;
+  }
+  body.ps-shell.wl-site .text-shell .division>h2{
+    margin:clamp(28px,4vw,44px) 0 0;
+    border-bottom:1px solid var(--ps-rule)!important;padding-bottom:12px;
+  }
+  body.ps-shell.wl-site .text-shell .sutta{
+    scroll-margin-top:calc(var(--ps-top,74px) + 1rem);
+  }
+  body.ps-shell.wl-site .text-shell .sutta>.status{
+    display:block;width:fit-content;padding:0!important;margin:0 0 .45rem!important;
+    background:transparent!important;border:0!important;border-radius:0!important;
+    color:var(--ps-soft)!important;box-shadow:none!important;
+    font:500 .78rem/1.5 var(--ebs-sans,system-ui,sans-serif)!important;
+    letter-spacing:.045em;
+  }
+  body.ps-shell.wl-site .text-shell .sutta>h3{
+    font:400 clamp(27px,2.7vw,34px)/1.16 var(--wl-face,Georgia,serif)!important;
+    color:var(--ps-fg)!important;margin:0 0 .2rem;
+    overflow-wrap:anywhere;letter-spacing:-.015em;
+  }
+  body.ps-shell.wl-site .text-shell .sutta>.subtitle{
+    font:italic 1.08rem/1.45 Georgia,serif!important;
+    color:var(--ps-soft)!important;margin:0 0 1.35rem!important;
+  }
+  body.ps-shell.wl-site .text-shell .sutta>p:not(.subtitle,.sources){
+    margin-block:.85rem 1rem;line-height:1.72;
+  }
+  body.ps-shell.wl-site .text-shell .sutta>dl,
+  body.ps-shell.wl-site .text-shell .sutta>.sources{
+    border-top:1px solid var(--ps-rule)!important;
+    background:transparent!important;border-radius:0!important;
+    margin:1.1rem 0 0!important;padding:.85rem 0 0!important;
+    overflow-wrap:anywhere;
+  }
+  body.ps-shell.wl-site .text-shell .sutta>dl{
+    grid-template-columns:minmax(7.5rem,auto) minmax(0,1fr);
+    gap:.4rem 1rem;color:var(--ps-fg);
+  }
+  body.ps-shell.wl-site .text-shell .sutta>dl>dt{
+    color:var(--ps-soft)!important;font-weight:600;
+  }
+  body.ps-shell.wl-site .text-shell .sutta>dl>dd{min-width:0;margin:0}
+  body.ps-shell.wl-site .text-shell .sutta>.sources{color:var(--ps-soft)}
+  @media(max-width:600px){
+    body.ps-shell.wl-site .text-shell .sutta>dl{grid-template-columns:1fr;gap:.15rem}
+    body.ps-shell.wl-site .text-shell .sutta>dl>dd{margin-bottom:.55rem}
+  }
+}

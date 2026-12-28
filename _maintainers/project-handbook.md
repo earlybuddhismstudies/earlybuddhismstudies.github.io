@@ -28,6 +28,8 @@ After adding or rearranging sections, visually check both boundaries around the 
 
 Approved 26 December 2026 from the separate Project Guide desktop/tablet/mobile design proposal. Apply one shared book-style treatment to contents, section indexes and corresponding navigation groups throughout EBS. Keep the existing warm paper, ochre, Georgia link typography and Cormorant Garamond headings.
 
+Use open reading entries for long discourse summaries and other repeated evidence or reference entries. The common White Lotus layer `ebs-open-registers` handles legacy layouts; use `ebs-reading-entry` for new analogous articles. No filled boxes, enclosing borders, rounded corners or shadows around ordinary reading content, in day or night mode. Use a thin horizontal divider and typography; retain semantic status colours where they convey meaning and distinct controls.
+
 Use `.ebs-section-nav` with a visible, programmatically associated contents label and `.ebs-section-nav-list` for new longer lists. Keep link labels, destinations and DOM order intact. Existing navigation families are normalized by explicit selectors in `assets/open-editorial.css`; do not globally restyle all anchors or buttons.
 
 - Use open text links with a fine dotted underline, no filled badge, enclosing border, rounded tile or decorative icon.
