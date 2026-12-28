@@ -42,14 +42,17 @@ export function mountResearchDisclosure() {
   link.setAttribute('aria-label', 'AI-assisted research, not independently expert-reviewed; may contain errors. About our research.');
   note.append(link);
 
-  const titleArea = heading.closest('.article-heading, .ts-hero, .history-hero, .concept-masthead, .world-hero, .faq-hero, .path-hub-intro, .page-hero, .page-header, header');
+  const titleArea = heading.closest('.article-heading, .ts-hero, .history-hero, .concept-masthead, .world-hero, .faq-hero, .path-hub-intro, .themes-heading, .directory-intro, .text-hero, .vocab-hero, .guide-hero, .voices-heading, .comparison-shell .intro, .page-hero, .page-header, header');
   if (titleArea && !titleArea.matches('body > header')) {
     const illustration = titleArea.querySelector(':scope > figure, :scope > img');
     if (illustration) illustration.before(note);
     else titleArea.append(note);
   } else {
     let last = heading;
-    while (last.nextElementSibling?.matches('p.subtitle, p.lead, p.intro, p.description, p.meta, p.status, p.ts-lead, p.ts-status')) {
+    // Older pericope/utility title areas use an unclassed subtitle. Keep
+    // that immediate paragraph above the disclosure, without swallowing prose.
+    if(last.nextElementSibling?.matches('p:not([class],[id])'))last=last.nextElementSibling;
+    while (last.nextElementSibling?.matches('p.subtitle, p.ebs-page-subtitle, p.lead, p.intro, p.description, p.meta, p.status, p.ts-lead, p.ts-status, p.concept-description, p.history-subtitle')) {
       last = last.nextElementSibling;
     }
     last.after(note);

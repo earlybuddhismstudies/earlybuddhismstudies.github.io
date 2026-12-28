@@ -560,6 +560,10 @@ body.ps-shell .ts-summary > ul {overflow-wrap:break-word}
         .article-heading,.hub,.discovery-primary,
         .pali-language,.path-hub-intro) > h1 + p:not([class],[id]),
     .concept-masthead > .concept-description,.quotes > .intro,
+    :is(.ts-hero,.faq-hero,.world-hero,.text-hero,.home-hero,.directory-intro,
+        .themes-heading,.vocab-hero,.search-intro,.guide-hero,.history-hero,
+        .article-heading,.hub,.discovery-primary,.pali-language,.path-hub-intro) >
+        h1 + .ebs-research-note + p:not([class],[id]),
     #paper #subtitle
   ){
     font-family:var(--wl-face,Lotus,Georgia,serif)!important;

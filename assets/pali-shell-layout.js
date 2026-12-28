@@ -3,7 +3,7 @@ const conceptTemplateVersion = document.querySelector('meta[name="ebs-template-v
 const presentationVersion = fallback => /^[A-Za-z0-9][A-Za-z0-9._-]{0,100}$/.test(conceptTemplateVersion || '') ? conceptTemplateVersion : fallback;
 const {decorate,siteSections,siteCurrent,flower} = await import('./white-lotus.js?v=' + presentationVersion('masthead-alphabet-9'));
 const {mountHeaderTools} = await import('./header-tools.mjs?v=night-art-3');
-const {mountResearchDisclosure} = await import('./research-disclosure.js?v=' + presentationVersion('2'));
+const {mountResearchDisclosure} = await import('./research-disclosure.js?v=' + presentationVersion('3') + '-masthead-alphabet-9');
 const paths={
  flower:'M12 19Q3 16 3 8Q9 8 12 14Q15 8 21 8Q21 16 12 19ZM12 14Q8 8 12 3Q16 8 12 14ZM12 19H5M12 19H19',
  wheel:'M12 2a10 10 0 1 1 0 20 10 10 0 1 1 0-20M12 9.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 1 1 0-5M12 2v7.5M12 14.5V22M2 12h7.5M14.5 12H22M5 5l5.2 5.2M13.8 13.8 19 19M5 19l5.2-5.2M13.8 10.2 19 5',
