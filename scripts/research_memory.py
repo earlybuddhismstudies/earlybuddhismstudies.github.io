@@ -136,6 +136,17 @@ def events(raw,blobs):
         if not all(isinstance(r[k],list) and r[k] and all(isinstance(s,str) and s.strip() for s in r[k])
                    for k in ('pages','sources')):
             raise ValueError('Missing evidence '+key)
+        # The 28 Dec threefold-training comparison fingerprinted three real
+        # supporting files without listing them as local sources. Repair only
+        # the derived view of this exact published record; preserve the ledger
+        # bytes, revision and ordinary rechecks, and reject any altered record.
+        if (key == 'threefold-training-discernment-and-supports-20261228'
+                and sha256(encode(r).encode()).hexdigest()
+                    == '09a635a8ab0a60b9da23d8d8cc947d57138aee5e17585e71615258138f9cb6d3'):
+            r = dict(r, sources=r['sources']+[
+                'assets/dhamma-knowledge-map.json',
+                'scripts/concept-definitions/panna.json',
+                'scripts/concept-definitions/sammaditthi.json'])
         paths = {s.split('#')[0] for s in r['pages']+r['sources'] if not s.startswith('https://')}
         if any(not p.split('#')[0].endswith('.html') for p in r['pages']) or not paths:
             raise ValueError(key)
