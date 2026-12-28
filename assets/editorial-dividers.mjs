@@ -10,7 +10,8 @@ export function editorialDividerConflicts(){
   const line=(s,edge)=>parseFloat(s['border'+edge+'Width'])>.1&&parseFloat(s['border'+edge+'Width'])<=3&&!['none','hidden'].includes(s['border'+edge+'Style'])&&opaque(s['border'+edge+'Color']);
   const framed=s=>line(s,'Left')||line(s,'Right')||parseFloat(s.borderLeftWidth)>3||parseFloat(s.borderRightWidth)>3;
   const pseudoLine=(e,p)=>{const s=getComputedStyle(e,p),h=parseFloat(s.height),w=parseFloat(s.width);
-    return s.content!=='none'&&s.content!=='normal'&&s.display!=='none'&&h<=3&&w>50&&(opaque(s.backgroundColor)||s.backgroundImage!=='none'||line(s,'Top')||line(s,'Bottom'))};
+    const thinBackground=s.backgroundImage!=='none'&&s.backgroundRepeat==='no-repeat'&&/^100%\s+[\d.]+px$/.test(s.backgroundSize)&&parseFloat(s.backgroundSize.split(' ')[1])<=3;
+    return s.content!=='none'&&s.content!=='normal'&&s.display!=='none'&&w>50&&((h<=3&&(opaque(s.backgroundColor)||s.backgroundImage!=='none'||line(s,'Top')||line(s,'Bottom')))||thinBackground)};
   const findings=[];
   for(const e of root.querySelectorAll(selector)){
     if(!visible(e)||e.closest('aside,dialog,form,table,figure'))continue;
