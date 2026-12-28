@@ -291,8 +291,8 @@ export function decorate(path,language){
  const home=path==='/',study=section==='/concepts.html',text=path.startsWith('/texts/');
  body.dataset.branch ||= study?'bodhi':language||text||home||section==='/thematic-studies.html'?'lotus':'blossom';
  const art=home?'lotus':study?'bodhi':language||section==='/research.html'||section==='/texts/library.html'?'manuscript':'grove';
- const dhpOverview=path==='/dhammapada.html',dhpReader=path==='/dhammapada-study.html';
- if(language&&path!=='/pali/'&&!dhpOverview&&!dhpReader){
+ const dhpOverview=path==='/dhammapada.html',dhpReader=path==='/dhammapada-study.html',dhpVocab=path==='/dhammapada-vocabulary.html';
+ if(language&&path!=='/pali/'&&!dhpOverview&&!dhpReader&&!dhpVocab){
    const head=document.querySelector('#rail-head');
    if(head)head.after(artwork(art));
    else document.querySelector('main h1,.hub h1')?.before(artwork(art));
@@ -302,24 +302,63 @@ export function decorate(path,language){
  if(body.classList.contains('concept-article-page')){concept();return}
  if(language)body.classList.add('wl-hub');
  const rail=make('aside','wl-rail');rail.setAttribute('aria-label','Study resources');rail.setAttribute('data-no-pali-lookup','');
- // Dhammapada's directory and study landing use the same contextual rail
- // as the Pāli overview. The chapter reader keeps its live settings rail.
- if(dhpOverview||dhpReader){
+ // Dhammapada: consistent study rails, but do not compete with the live
+ // verse settings. All controls remain the original DOM nodes.
+ if(dhpOverview||dhpReader||dhpVocab){
   rail.classList.add('dhp-context-rail');
   rail.append(artwork('manuscript'));
+  const vocabUrl='/dhammapada-vocabulary.html',readerUrl='/dhammapada-study.html';
+  const chapterOrder=readerUrl+'#vagga-practice';
   if(dhpOverview){
    studyContents(rail,true,link('#study-and-memorization','Study & Memorization'),link('#chapter-register','Chapter register'),link('#study-project','About the study project'));
-   group(rail,'Study tools',link('/dhammapada-study.html#kap1','Read the first chapter'),link('/dhammapada-study.html#vagga-practice','Practice chapter order'));
-  }else{
-   group(rail,'Study navigation',link('/dhammapada.html','Dhammapada overview'),link('#kap1','Read the first chapter'),link('#vagga-practice','Practice chapter order'));
-   const showLandingRail=()=>{
-    const landing=!document.querySelector('.chapter:target,#vagga-practice:target');
-    rail.hidden=!landing;
-    body.classList.toggle('wl-hub',landing);
+   group(rail,'Study tools',link(readerUrl+'#kap1','Read the first chapter'),link(vocabUrl,'Vocabulary practice'),link(chapterOrder,'Practice chapter order'));
+  }else if(dhpReader){
+   group(rail,'Study navigation',link('/dhammapada.html','Dhammapada overview'),link('#home','All chapters'),link(vocabUrl,'Vocabulary practice'),link('#vagga-practice','Practice chapter order'));
+   const landingLinks=make('div','wl-group dhp-landing-links');
+   landingLinks.append(make('div','ps-label','Study resources'),link('#dhp-chapter-list','Chapter list'),link('#dhp-study-guide','How to study'),link('#dhp-audio-library','Personal audio library'),link('#dhp-sources','Sources and attribution'));
+   rail.append(landingLinks);
+   const readingDetails=document.querySelector('#dhp-reading-settings>details');
+   let chapterPicker;
+   if(readingDetails){
+    const navigation=make('div','dhp-chapter-navigation');
+    const label=make('label','','Chapter');
+    chapterPicker=make('select','');chapterPicker.id='dhp-chapter-picker';chapterPicker.setAttribute('aria-label','Choose a chapter');
+    for(const a of document.querySelectorAll('#home nav a[href^="#kap"]')){
+     const option=make('option','',a.textContent.trim().replace(a.querySelector('small')?.textContent||'','').trim());
+     option.value=a.hash;chapterPicker.append(option);
+    }
+    chapterPicker.addEventListener('change',()=>{location.hash=chapterPicker.value});
+    label.append(chapterPicker);
+    navigation.append(label,link('#home','All chapters'),link(vocabUrl,'Vocabulary practice'),link('/dhammapada.html','Dhammapada overview'));
+    readingDetails.append(navigation);
+   }
+   const showReaderRail=()=>{
+    const chapter=!!document.querySelector('.chapter:target'),practice=!!document.querySelector('#vagga-practice:target');
+    rail.hidden=chapter;
+    landingLinks.hidden=chapter||practice;
+    body.classList.toggle('wl-hub',!chapter);
+    if(chapterPicker&&chapter)chapterPicker.value=location.hash;
+    for(const a of rail.querySelectorAll('a[href^="#"]')){
+     if(a.hash===(location.hash||'#home'))a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');
+    }
    };
-   window.addEventListener('hashchange',showLandingRail);
-   showLandingRail();
+   window.addEventListener('hashchange',showReaderRail);showReaderRail();
+  }else{
+   studyContents(rail,true,link('#dhp-flashcards','Flashcards'),link('#grammarPractice','Grammar practice'),link('#reverse','English → Pāli'),link('#cloze','Verse gap practice'),link('#dashboard','Learning statistics'));
+   group(rail,'Dhammapada',link(readerUrl,'All chapters'),link(chapterOrder,'Practice chapter order'),link('/dhammapada.html','Overview'));
+   const management=document.querySelector('#dhp-study-management');
+   const main=document.querySelector('main');
+   if(management&&main){
+    const wide=matchMedia('(min-width:981px)');
+    const place=()=>{const destination=wide.matches&&!body.classList.contains('ps-focus')?rail:main;if(management.parentElement!==destination)destination.append(management)};
+    wide.addEventListener('change',place);
+    new MutationObserver(place).observe(body,{attributes:true,attributeFilter:['class']});
+    place();
+   }
   }
+  // Fragment links to study help or a practice disclosure should reveal it.
+  const reveal=()=>{const target=document.getElementById(location.hash.slice(1));if(target?.tagName==='DETAILS')target.open=true};
+  window.addEventListener('hashchange',reveal);reveal();
   group(rail,'Further study',link('/pali/study/#course','Guided course'),link('/pali/study/#studio','Sutta Reading'),link('https://dpdict.net/','Digital Pāḷi Dictionary'));
   body.append(rail);
   return;

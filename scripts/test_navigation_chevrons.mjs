@@ -6,7 +6,7 @@ import {mkdtemp,readFile,rm} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 const [base='http://127.0.0.1:8765',executable='google-chrome']=process.argv.slice(2);
-const pages=['/','/dhamma-knowledge-map.html','/thematic-studies.html','/concepts.html','/study/sanna/','/study/uposatha/','/study/anapanasati/article.html','/study/jhana/','/texts/sutta-studies.html','/texts/dhamma-path.html','/texts/dhamma-path-guide.html','/texts/dn.html','/texts/an5.57.html','/pali/','/pali/pericopes/','/pali/study/','/voices-of-awakening.html','/buddhas-world.html','/comparative-buddhist-studies.html','/comparative/early-buddhism-and-theravada.html','/ethical-purification-in-early-buddhism.html','/dhammapada.html','/dhammapada-study.html','/going-forth/','/project-guide.html','/rejected-views.html','/history/'];
+const pages=['/','/dhamma-knowledge-map.html','/thematic-studies.html','/concepts.html','/study/sanna/','/study/uposatha/','/study/anapanasati/article.html','/study/jhana/','/texts/sutta-studies.html','/texts/dhamma-path.html','/texts/dhamma-path-guide.html','/texts/dn.html','/texts/an5.57.html','/pali/','/pali/pericopes/','/pali/study/','/voices-of-awakening.html','/buddhas-world.html','/comparative-buddhist-studies.html','/comparative/early-buddhism-and-theravada.html','/ethical-purification-in-early-buddhism.html','/dhammapada.html','/dhammapada-study.html','/dhammapada-vocabulary.html','/going-forth/','/project-guide.html','/rejected-views.html','/history/'];
 const profile=await mkdtemp(join(tmpdir(),'ebs-chevron-'));
 const chrome=spawn(executable,['--headless','--no-sandbox','--disable-gpu','--disable-dev-shm-usage','--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'],{stdio:'ignore'});
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
@@ -60,7 +60,7 @@ try{
        assert.equal(dhp.grid,'grid','Dhammapada study action and chevron share a row');
        assert.ok(dhp.registerBeforeNotes&&dhp.fits,'Dhammapada register before project notes, no horizontal overflow');
      }
-     if(path==='/dhammapada.html'||path==='/dhammapada-study.html'){
+     if(path==='/dhammapada.html'||path==='/dhammapada-study.html'||path==='/dhammapada-vocabulary.html'){
        const rail=await evaluate(`(()=>{
          const rail=document.querySelector('aside.dhp-context-rail'),main=document.querySelector('.dhp-overview,body>main'),r=rail?.getBoundingClientRect(),m=main?.getBoundingClientRect(),style=rail&&getComputedStyle(rail);
          return {visible:!!(r?.width&&r?.height),position:style?.position,paper:style?.backgroundColor,border:style?.borderTopWidth,radius:style?.borderTopLeftRadius,
@@ -74,8 +74,23 @@ try{
        else assert.equal(rail.position,'static',path+' mobile rail follows content');
        if(path==='/dhammapada.html')assert.ok(rail.links.includes('#chapter-register')&&rail.links.includes('#study-project'),path+' local contents');
        if(path==='/dhammapada-study.html')assert.ok(await evaluate(`(()=>{const audio=document.querySelector('.personal-audio-panel'),title=document.querySelector('#home>h1');return !audio||!!(title.compareDocumentPosition(audio)&Node.DOCUMENT_POSITION_FOLLOWING)})()`),'Dhammapada title before audio utilities');
+       if(path==='/dhammapada-vocabulary.html'){
+         const modes=await evaluate(`(()=>{
+           const card=document.querySelector('#card'),main=document.querySelector('main'),management=document.querySelector('#dhp-study-management'),rail=document.querySelector('.dhp-context-rail');
+           return {cardFirst:card.getBoundingClientRect().bottom<=innerHeight+1,visible:card.getBoundingClientRect().width>0,
+             management:management.parentElement===rail?'rail':management.parentElement===main?'main':'elsewhere',
+             actions:[...document.querySelectorAll('#actions button')].every(b=>{const r=b.getBoundingClientRect();return r.width>0&&r.left>=0&&r.right<=innerWidth+1&&r.height>=44}),
+             progress:!!document.querySelector('#dhp-flashcards #savestatus'),forms:!!management.querySelector('#accountform')&&!!management.querySelector('#backupfile'),
+             details:['grammarPractice','reverse','cloze','dashboard'].every(id=>document.getElementById(id)?.tagName==='DETAILS')};
+         })()`);
+         assert.ok(modes.cardFirst&&modes.visible&&modes.actions&&modes.progress&&modes.forms&&modes.details,'Dhammapada flashcards before administration '+JSON.stringify(modes));
+         assert.equal(modes.management,width>=981?'rail':'main','Dhammapada account and backup responsive placement');
+       }
        await evaluate(`document.querySelector('[data-focus-mode]').click()`);
        assert.equal(await evaluate(`getComputedStyle(document.querySelector('.dhp-context-rail')).display`),'none',path+' Focus hides support rail');
+       if(path==='/dhammapada-vocabulary.html'){
+         await until(()=>evaluate(`document.querySelector('#dhp-study-management').parentElement===document.querySelector('main')`),'Dhammapada Focus keeps account and backup available');
+       }
        await evaluate(`document.querySelector('[data-focus-mode]').click()`);
      }
      assert.deepEqual(state.duplicates,[],path+' double arrows at '+width);
@@ -117,7 +132,7 @@ try{
        '/texts/dn.html':'.text-hero>h1+p','/thematic-studies.html':'.themes-heading>h1+p',
        '/history/':'.history-subtitle','/going-forth/':'.history-subtitle',
        '/study/anapanasati/article.html':'.ana-magazine-masthead .subtitle',
-       '/texts/dhamma-path-guide.html':'.path-guide .lead','/dhammapada.html':'.dhp-overview .ebs-page-subtitle','/dhammapada-study.html':'#home>h1+p','/study/uposatha/':'.subtitle','/study/jhana/':'.subtitle',
+       '/texts/dhamma-path-guide.html':'.path-guide .lead','/dhammapada.html':'.dhp-overview .ebs-page-subtitle','/dhammapada-study.html':'#home>h1+p','/dhammapada-vocabulary.html':'main>.ebs-page-subtitle','/study/uposatha/':'.subtitle','/study/jhana/':'.subtitle',
        '/pali/':'.concept-masthead .concept-description','/texts/dhamma-path.html':'.path-hub-lead',
        '/voices-of-awakening.html':'.voices-lead','/buddhas-world.html':'.world-hero>h1+p',
        '/comparative-buddhist-studies.html':'.intro>h1+.lead','/project-guide.html':'.lead',
@@ -300,6 +315,9 @@ try{
  await call('Page.navigate',{url:base+'/dhammapada-study.html#kap1'});
  await until(()=>evaluate("document.body.classList.contains('ps-dhp') && !!document.querySelector('#dhp-reading-settings>details') && !!document.querySelector('#dhp-translator')"),'Dhammapada chapter settings');
  assert.ok(await evaluate(`document.querySelector('.dhp-context-rail')?.hidden && !document.body.classList.contains('wl-hub')`),'Dhammapada chapter has only its reading-settings rail');
+ assert.equal(await evaluate(`document.querySelector('#dhp-chapter-picker')?.options.length`),26,'All 26 chapters in reading settings');
+ assert.deepEqual(await evaluate(`[...document.querySelectorAll('.chapter')].map(c=>c.id)`),Array.from({length:26},(_,i)=>'kap'+(i+1)),'26 stable chapter destinations');
+
 
  for(const width of [1440,390,320]){
    await call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<600});
@@ -324,6 +342,24 @@ try{
    await evaluate(`document.querySelector('[data-ebs-night-toggle]').click()`);
  }
  await evaluate(`(()=>{const d=document.querySelector('#dhp-reading-settings details');d.open=true;const c=document.querySelector('#dhp-hide-pali');const prior=c.checked;c.click();const changed=document.querySelector('.chapter:target .verses').classList.contains('hide-pali-text')===!prior;c.click();d.open=false;return changed})()`).then(changed=>assert.ok(changed,'Dhammapada memorization control survives disclosure'));
+ // Check the chapter exercise and real vocabulary modes, not only their shell.
+ await call('Page.navigate',{url:base+'/dhammapada-study.html#vagga-practice'});
+ await until(()=>evaluate(`document.querySelector('#vp-board')?.children.length===26 && !!document.querySelector('.dhp-context-rail')`),'Chapter-order practice');
+ for(const width of [1440,390,320]){
+   await call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<600});await sleep(200);
+   const p=await evaluate(`(()=>{const rail=document.querySelector('.dhp-context-rail'),board=document.querySelector('#vp-board');const r=rail.getBoundingClientRect(),m=document.querySelector('main').getBoundingClientRect();
+      return {rail:!rail.hidden&&r.width>0,position:getComputedStyle(rail).position,separate:m.right<=r.left+1,
+        fit:[...board.querySelectorAll('button')].every(b=>{const q=b.getBoundingClientRect();return q.left>=-1&&q.right<=innerWidth+1&&q.height>=44}),count:board.querySelectorAll('button').length};})()`);
+   assert.ok(p.rail&&p.fit&&p.count===26,'Dhammapada chapter exercise rail and controls '+width+' '+JSON.stringify(p));
+   assert.ok(width>=981?p.position==='fixed'&&p.separate:p.position==='static','Dhammapada chapter exercise responsive layout');
+ }
+ const swapped=await evaluate(`(()=>{const b=document.querySelector('#vp-board'),first=b.querySelector('button').textContent;const buttons=b.querySelectorAll('button');const second=buttons[1].textContent;buttons[0].click();b.querySelectorAll('button')[1].click();return b.querySelector('button').textContent===second&&first!==second})()`);
+ assert.ok(swapped,'Chapter ordering keeps click/tap swap working');
+ await call('Page.navigate',{url:base+'/dhammapada-vocabulary.html'});
+ await until(()=>evaluate(`document.querySelector('#word')?.textContent.trim() && document.querySelector('#dhp-study-management')`),'Dhammapada vocabulary loaded');
+ assert.ok(await evaluate(`(()=>{document.querySelector('#card').click();return !document.querySelector('#answer').hidden&&!document.querySelector('#again').disabled})()`),'Dhammapada vocabulary reveal and grading');
+ assert.ok(await evaluate(`(()=>{const modes=['grammarPractice','reverse','cloze'];return modes.every(id=>{const d=document.getElementById(id);d.open=true;return d.querySelector('button').getClientRects().length>0})})()`),'All three additional vocabulary practice modes remain available');
+ console.log('Dhammapada vocabulary and chapter-order exercise PASS interactions and responsive layout');
  // Read-only content panels must remain open in both day and night mode.
  const readingRegisters=[
    ['/texts/dn.html','.text-shell .sutta',34],

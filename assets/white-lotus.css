@@ -759,3 +759,53 @@ body.ps-shell .ts-summary > ul {overflow-wrap:break-word}
     body.ps-shell.ps-dhp .verse-columns .word-disclosure>summary{min-height:0}
   }
 }
+
+/* Dhammapada study family: put learning tasks ahead of administration. */
+body.ps-shell.ps-dhp .dhp-context-rail [hidden]{display:none!important}
+body.ps-shell.ps-dhp :is(#dhp-chapter-list,#dhp-study-guide,#dhp-audio-library,#dhp-sources,#dhp-flashcards,#grammarPractice,#reverse,#cloze,#dashboard,#dhp-study-management){scroll-margin-top:calc(var(--ps-top) + 1rem)}
+body.ps-shell.ps-dhp:has(.chapter:target,#vagga-practice:target)>main>p:first-child:has(>a[href="dhammapada.html"]){display:none}
+body.ps-shell.ps-dhp .dhp-chapter-navigation{border-top:1px solid var(--ps-rule);margin-top:1rem;padding-top:.45rem}
+body.ps-shell.ps-dhp .dhp-chapter-navigation a{display:block;color:var(--ps-gold);margin:.65rem 0;text-decoration:underline;text-underline-offset:3px}
+body.ps-shell.ps-dhp #dhp-chapter-picker{display:block;margin-top:.35rem;width:100%;font-size:.875rem}
+body.ps-shell.ps-dhp #home :is(#dhp-study-guide,#dhp-audio-library,#dhp-sources),
+body.ps-shell.ps-dhp #dhp-practice-rules{
+ border:0!important;border-top:1px solid var(--ps-rule)!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;
+ margin:.75rem 0!important;padding:.65rem 0!important;
+}
+body.ps-shell.ps-dhp :is(#dhp-study-guide,#dhp-audio-library,#dhp-sources,#dhp-practice-rules)>summary{color:var(--ps-gold);cursor:pointer;font:500 1rem/1.5 Georgia,serif;padding:.35rem 0}
+body.ps-shell.ps-dhp #dhp-audio-library .personal-audio-panel{background:transparent!important;border:0!important;box-shadow:none!important;padding:.4rem 0 0!important;margin:0!important}
+body.ps-shell.ps-dhp #dhp-audio-library .personal-audio-panel h2{display:none}
+body.ps-shell.ps-dhp .vp-board{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+body.ps-shell.ps-dhp .vp-tile{min-height:44px;font:400 1rem/1.4 Georgia,serif;overflow-wrap:anywhere}
+body.ps-shell.ps-dhp .vp-actions{border-top:1px solid var(--ps-rule);padding:12px 0;gap:8px;align-items:center}
+body.ps-shell.ps-dhp .vp-actions button{min-height:44px}
+body.ps-shell.ps-dhp .dhp-vocab-jumps{display:none}
+body.ps-shell.ps-dhp #dhp-flashcards{border:0!important;background:none!important;box-shadow:none!important;margin:1.15rem 0 1.65rem!important;padding:0!important;min-width:0}
+body.ps-shell.ps-dhp #dhp-flashcards #stats{font-weight:600;margin:.25rem 0 .4rem;color:var(--ps-fg)}
+body.ps-shell.ps-dhp #dhp-flashcards progress{height:.5rem;accent-color:var(--ps-gold);display:block;width:100%;margin:.3rem 0 .65rem}
+body.ps-shell.ps-dhp #dhp-flashcards #status{font:500 .9rem/1.5 var(--ps-sans);color:var(--ps-soft);margin:.5rem 0 .8rem}
+body.ps-shell.ps-dhp #dhp-flashcards #card{min-height:clamp(170px,25vh,240px);border:1px solid var(--ps-rule)!important;border-radius:12px!important;padding:1.2rem!important;display:grid;place-content:center;max-width:100%;gap:.7rem;overflow-wrap:anywhere}
+body.ps-shell.ps-dhp #card #word{font:400 clamp(29px,3.8vw,42px)/1.2 var(--wl-face,Georgia,serif)}
+body.ps-shell.ps-dhp #card #answer{font:400 clamp(17px,2vw,21px)/1.5 Georgia,serif;overflow-wrap:anywhere}
+body.ps-shell.ps-dhp #card #hint{font:500 .86rem/1.4 var(--ps-sans);color:var(--ps-soft)}
+body.ps-shell.ps-dhp #dhp-flashcards #actions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.5rem;margin:.75rem 0}
+body.ps-shell.ps-dhp #dhp-flashcards #actions button{min-height:44px;padding:.6rem .3rem;white-space:normal}
+body.ps-shell.ps-dhp #dhp-flashcards #actions button:disabled{opacity:.55}
+body.ps-shell.ps-dhp #dhp-flashcards #savestatus{font-size:.82rem;color:var(--ps-soft);margin:.6rem 0}
+body.ps-shell.ps-dhp #dhp-extra-practice{margin:2rem 0 1.5rem}
+body.ps-shell.ps-dhp #dhp-extra-practice h2{font-size:clamp(26px,2.4vw,36px);margin:0 0 .6rem}
+body.ps-shell.ps-dhp #dhp-study-management{border:0;border-top:1px solid var(--ps-rule);margin:1rem 0;padding:1rem 0;min-width:0}
+body.ps-shell.ps-dhp #dhp-study-management>summary{cursor:pointer;color:var(--ps-gold);font:500 1rem/1.5 Georgia,serif}
+body.ps-shell.ps-dhp #dhp-study-management :is(#accountpanel,#savepanel){padding:.55rem 0!important;margin:.5rem 0!important;min-width:0}
+body.ps-shell.ps-dhp #dhp-study-management #accountform label{display:grid;gap:.3rem}
+body.ps-shell.ps-dhp #dhp-study-management :is(input:not([type=file]),button){max-width:100%;min-width:0}
+body.ps-shell.ps-dhp #dhp-study-management button{margin:.25rem .25rem .25rem 0;min-height:40px}
+body.ps-shell.ps-dhp #dhp-study-management #accountform input{width:100%;box-sizing:border-box;min-height:40px}
+body.ps-shell.ps-dhp #dhp-study-management :is(p,small){overflow-wrap:anywhere}
+body.ps-shell.ps-dhp.ps-focus .dhp-vocab-jumps{display:flex}
+@media(max-width:980px){
+ body.ps-shell.ps-dhp .dhp-vocab-jumps{display:flex}
+}
+body.ps-shell.ps-dhp .dhp-vocab-jumps{flex-wrap:wrap;gap:.3rem .9rem;margin:.5rem 0 1rem;padding:0}
+body.ps-shell.ps-dhp .dhp-vocab-jumps a{display:inline-flex;align-items:center;min-height:38px;color:var(--ps-gold);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:420px){body.ps-shell.ps-dhp #dhp-flashcards #actions{grid-template-columns:repeat(2,minmax(0,1fr))}}
