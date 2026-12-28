@@ -23,6 +23,7 @@ const history = '.history-hero > .history-illustration > img';
 const rows = new Map([
   ['/', ['.dhamma-path img','.dhamma-path']],
   ['/texts/dhamma-path.html',['#path-hub-guide > img','#path-hub-guide']],
+  ['/texts/dhamma-path.html?art=going-forth',['#path-hub-going-forth > img','#path-hub-going-forth']],
   ['/texts/dhamma-path-guide.html',['.pg-hero img.pg-illustration','.pg-hero']],
   ['/essays/from-a-single-breath-to-liberation.html',[concept,'.ana-opening']],
 ]);
@@ -54,7 +55,7 @@ for (const directory of ['history','going-forth']) {
     if ((await read(p)).includes('class="history-illustration"')) rows.set(p,[history,'.history-hero']);
   }
 }
-const samples = new Set(['/','/texts/sn42.13.html','/ethical-purification-in-early-buddhism.html','/from-the-gross-to-the-subtle.html','/study/uposatha/index.html','/study/dhammavicaya/index.html','/study/anapanasati/article.html','/history/world-of-the-buddha.html','/going-forth/the-decision-to-go-forth.html','/texts/dhamma-path.html','/essays/from-a-single-breath-to-liberation.html']);
+const samples = new Set(['/','/texts/sn42.13.html','/ethical-purification-in-early-buddhism.html','/from-the-gross-to-the-subtle.html','/study/uposatha/index.html','/study/dhammavicaya/index.html','/study/anapanasati/article.html','/history/world-of-the-buddha.html','/going-forth/the-decision-to-go-forth.html','/texts/dhamma-path.html','/texts/dhamma-path.html?art=going-forth','/essays/from-a-single-breath-to-liberation.html']);
 const profile=await mkdtemp(join(tmpdir(),'ebs-mobile-art-'));
 await mkdir(output,{recursive:true});
 const chrome=spawn(executable,['--headless','--no-sandbox','--disable-gpu','--disable-dev-shm-usage','--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'],{stdio:'ignore'});
@@ -82,7 +83,7 @@ try {
         await call('Emulation.setDeviceMetricsOverride',{width,height:844,deviceScaleFactor:1,mobile:true});
         await call('Emulation.setTouchEmulationEnabled',{enabled:true,maxTouchPoints:1});
         const query = ['/study/anapanasati/index.html','/study/uposatha/index.html'].includes(path)?'?view=research':'';
-        const expected=path==='/'?'/':path;
+        const expected=new URL(path,base).pathname;
         await call('Page.navigate',{url:base+path+query});
         await until(()=>evaluate('location.pathname==='+JSON.stringify(expected)+'&&document.readyState==="complete"&&!!document.querySelector('+JSON.stringify(selector)+')&&getComputedStyle(document.body).visibility==="visible"'),path+' main artwork ready');
         const metrics=await evaluate(`(async()=>{

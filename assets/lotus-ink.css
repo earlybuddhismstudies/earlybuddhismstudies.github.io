@@ -53,7 +53,7 @@ body.discovery-home .dhamma-path img[data-lotus-paper="warm"] {width:100%;height
     width:100%;max-width:100% !important;height:auto;
   }
   body.discovery-home .dhamma-path img[data-lotus-paper="warm"] {max-width:100%;}
-  .early-path-hub #path-hub-guide > img {width:100%;max-width:100%;height:auto;}
+  .early-path-hub :is(#path-hub-guide,#path-hub-going-forth) > img {width:100%;max-width:100%;height:auto;}
   body .ebs-prose-flow.ebs-prose-flow--opening > figure {width:100%;max-width:100%;}
   body .ebs-prose-flow.ebs-prose-flow--opening > figure > img {width:100%;max-width:100%;height:auto;}
 }
@@ -76,7 +76,7 @@ body.discovery-home .dhamma-path img[data-lotus-paper="warm"] {width:100%;height
   }
   body .ebs-prose-flow.ebs-prose-flow--opening > figure {float:none !important;margin-inline:0 !important;}
   body .path-guide img.pg-illustration {width:100%;max-width:100%;height:auto;}
-  .early-path-hub #path-hub-guide {grid-template-columns:minmax(0,1fr);}
+  .early-path-hub :is(#path-hub-guide,#path-hub-going-forth) {grid-template-columns:minmax(0,1fr);}
   body.ps-shell.ps-focus :is(.ts-hero,.faq-hero,.world-hero) > img.wl-art[data-lotus-ink="native"],
   body.ps-shell.ps-focus .history-hero > .history-illustration,
   body.ps-shell.ps-focus .history-hero > .history-illustration > img {display:block !important;}
