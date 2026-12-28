@@ -13,7 +13,7 @@ WIDTH = 5
 
 
 def directory(raw):
-    cards = re.findall(r'class="study-card" href="/study/([^/]+)/index.html"[^>]*>'
+    cards = re.findall(r'class="study-card"[^>]* href="/study/([^/]+)/index.html"[^>]*>'
                        r'<span class="study-card-title">([^<]+)</span>', raw)
     if not cards or len(cards) != raw.count('class="study-card"') or len(dict(cards)) != len(cards):
         raise ValueError('Check directory markup or duplicate concepts')
