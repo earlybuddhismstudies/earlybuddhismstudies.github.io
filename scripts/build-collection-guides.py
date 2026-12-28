@@ -10,7 +10,7 @@ def link(page): return PREFIX + page["slug"] + ".html"
 def section(id, heading, body):
     return f'<section class="ts-section" id="{esc(id)}"><h2>{esc(heading)}</h2>{body}</section>\n'
 def wrap(title, subtitle, desc, back, eyebrow, toc, body):
-    nav = '<nav class="ebs-section-nav ts-reading-nav" aria-label="On this page"><div class="ebs-section-nav-list">' + ''.join(f'<a href="#{esc(i)}">{esc(t)}</a>' for i,t in toc) + '</div></nav>' if toc else ''
+    nav = '<nav class="ebs-section-nav ts-reading-nav" aria-label="On this page"><ul class="ebs-section-nav-list">' + ''.join(f'<li><a href="#{esc(i)}">{esc(t)}</a></li>' for i,t in toc) + '</ul></nav>' if toc else ''
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)} — Early Buddhism Studies</title><meta name="description" content="{esc(desc)}">
@@ -22,7 +22,7 @@ def wrap(title, subtitle, desc, back, eyebrow, toc, body):
 {nav}
 {body}
 <footer class="ts-foot"><a href="/texts/library.html">Early Buddhist Texts</a> · <a href="/texts/sutta-studies.html">Textual Studies</a> · <a href="/project-guide.html#texts">Project Guide</a></footer>
-</main><script type="module" src="/assets/study-account.js?v=menu-heading-2"></script><script src="/assets/site-breadcrumb.js?v=collection-guides-2"></script><script defer src="/assets/site-navigation.js?v=collection-guides-2"></script></body></html>
+</main><script type="module" src="/assets/study-account.js?v=menu-heading-2"></script><script src="/assets/site-breadcrumb.js?v=collection-guides-2"></script><script defer src="/assets/site-navigation.js?v=section-nav-spacing-1"></script></body></html>
 """
 def outputs():
     data=json.loads(DATA.read_text(encoding="utf-8")) 
