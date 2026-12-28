@@ -1,7 +1,7 @@
 export const flower='<svg class="flower" width="53" height="45" viewBox="0 0 62 48" fill="none" stroke="#aa7927" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M31 38Q12 26 31 3Q50 26 31 38Z M31 38Q10 38 9 12Q18 14 22 21 M31 38Q52 38 53 12Q44 14 40 21 M31 38Q13 45 2 24L12 26 M31 38Q49 45 60 24L50 26 M19 43Q31 46 43 43 M31 38V21"/></svg>';
 export const siteSections=[
  ['', ['/','Home']],
- ['Early Buddhism Studies',['/texts/dhamma-path.html','The Early Buddhist Path','book'],['/texts/sutta-studies.html','Textual Studies'],['/concepts.html','Concept Studies'],['/thematic-studies.html','Thematic Studies'],['/history/','History of Early Buddhism'],['/similes.html','Similes & Metaphors'],['/voices-of-awakening.html','Voices of Awakening'],['/research.html','Research Findings']],
+ ['Early Buddhism Studies',['/texts/dhamma-path.html','The Early Buddhist Path','book'],['/texts/sutta-studies.html','Textual Studies'],['/texts/library.html','Early Buddhist Texts'],['/concepts.html','Concept Studies'],['/thematic-studies.html','Thematic Studies'],['/history/','History of Early Buddhism'],['/similes.html','Similes & Metaphors'],['/voices-of-awakening.html','Voices of Awakening'],['/research.html','Research Findings']],
  ['Comparative Studies',['/comparative-buddhist-studies.html','Overview & Methodology','pages'],['/comparative/early-buddhism-and-theravada.html','Early Buddhism and Theravāda']],
  ['Pāli Language Studies',['/pali/','Overview','alpha'],['/pali/study/#course','Guided Course'],['/pali/study/#studio','Sutta Reading'],['/pali/#background-reading','About Pāli']],
  ['Project',['/project-guide.html','Project Guide','pages'],['/about.html','About EBS']]
@@ -14,6 +14,7 @@ export function siteCurrent(p){
  if(p.startsWith('/similes/'))return '/similes.html';
  if(p.startsWith('/pali/')||p.startsWith('/dhammapada'))return '/pali/';
  if(p.startsWith('/study/')||p==='/concepts-archive.html')return '/concepts.html';
+ if(p==='/texts/library.html'||p==='/texts/catalogue.html'||p.startsWith('/texts/collections/')||p==='/texts/dn.html'||p==='/texts/mn.html')return '/texts/library.html';
  if(p.startsWith('/texts/') && p!=='/texts/dhamma-path.html')return '/texts/sutta-studies.html';
  if(/^\/(vinaya-ethical-purification|from-the-gross-to-the-subtle|ethical-purification-to-jhana|ethical-purification-in-early-buddhism|hearing-dhamma-stream-entry|buddha|people|world-|rejected-|women-|lay-|faq)/.test(p))return '/thematic-studies.html';
  return p;
@@ -283,7 +284,7 @@ export function decorate(path,language){
  const body=document.body,section=siteCurrent(path);
  const home=path==='/',study=section==='/concepts.html',text=path.startsWith('/texts/');
  body.dataset.branch ||= study?'bodhi':language||text||home||section==='/thematic-studies.html'?'lotus':'blossom';
- const art=home?'lotus':study?'bodhi':language||section==='/research.html'?'manuscript':'grove';
+ const art=home?'lotus':study?'bodhi':language||section==='/research.html'||section==='/texts/library.html'?'manuscript':'grove';
  if(language&&path!=='/pali/'){
    const head=document.querySelector('#rail-head');
    if(head)head.after(artwork(art));
@@ -339,7 +340,7 @@ export function decorate(path,language){
    if(links.size===5)break;
   }
   if(links.size)group(rail,'Source texts',...links.values());
-  const expandableContents=section==='/texts/sutta-studies.html'||section==='/thematic-studies.html'||section==='/history/'||path.startsWith('/going-forth/')||thematic||body.classList.contains('sutta-study-page');
+  const expandableContents=section==='/texts/library.html'||section==='/texts/sutta-studies.html'||section==='/thematic-studies.html'||section==='/history/'||path.startsWith('/going-forth/')||thematic||body.classList.contains('sutta-study-page');
   const nav=document.querySelector('main .ts-reading-nav,main .history-contents nav');
   if(nav&&nav.querySelector('a'))studyContents(rail,expandableContents,...Array.from(nav.querySelectorAll('a'),a=>a.cloneNode(true)));
   else if(!archive){

@@ -1,0 +1,17 @@
+/* Collection guides inherit the White Lotus shell and editorial typography. */
+.collection-guide-shell{min-width:0}
+.collection-guide-page .collection-guide-shell>.ts-hero{background:none;border:0;border-bottom:1px solid var(--ebs-line);border-radius:0;padding:1.55rem 0 1.15rem;margin:0}
+.collection-guide-page .collection-guide-shell .ts-lead{max-width:none}
+.collection-guide-page .collection-guide-shell p,.collection-guide-page .collection-guide-shell li,.collection-guide-page .collection-guide-shell dd{font-family:Georgia,serif;font-size:1rem;line-height:1.7}
+.collection-guide-shell .collection-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem 1.75rem;margin:.9rem 0 1rem}
+.collection-guide-shell .collection-links article{padding:.15rem 0 .65rem;margin:0;background:none;border:0;box-shadow:none;border-radius:0;min-width:0}
+.collection-guide-shell .collection-links h3{margin:0 0 .45rem;font-size:clamp(20px,2.1vw,25px)}
+.collection-guide-shell .collection-links p{margin:0;color:var(--ebs-muted)}
+.collection-guide-shell .collection-scope{font:13px/1.5 var(--ebs-sans);margin:1rem 0 0;color:var(--ebs-muted)}
+.collection-guide-shell .collection-works dt{font-weight:600;color:var(--ebs-heading);margin:.8rem 0 .2rem}
+.collection-guide-shell .collection-works dd{margin:0 0 .6rem}
+.collection-guide-shell .collection-sequence{padding-left:1.5rem;margin:.8rem 0 1rem}
+.collection-guide-shell .collection-sequence li{padding:.35rem 0 .6rem}
+.collection-guide-shell .collection-related{display:flex;flex-wrap:wrap;gap:.55rem 1.2rem}
+.collection-guide-shell .ebs-editorial-table-wrap{max-width:100%;overflow-x:auto}
+@media(max-width:720px){.collection-guide-shell .collection-links{grid-template-columns:1fr;gap:.75rem}.collection-guide-shell .collection-scope{font-size:12px}}
