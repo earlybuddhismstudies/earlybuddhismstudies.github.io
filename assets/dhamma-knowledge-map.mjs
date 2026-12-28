@@ -1,5 +1,5 @@
 /* Source-backed, deterministic visitor map. No AI service, account or external data request. */
-export const symbols={conditional:"→",condensed:"⇢",reciprocal:"↔",continuation:"···→",practice:"↦",discernment:"◇",support:"＋",definition:"≋",cessation:"⊣","cessation-definition":"≋",membership:"∈",classification:"▦"};
+export const symbols={conditional:"→",condensed:"⇢",reciprocal:"↔",continuation:"···→",practice:"↦",discernment:"◇",support:"+",definition:"≋",cessation:"⊣","cessation-definition":"≋",membership:"∈",classification:"▦"};
 export const labels={conditional:"Conditional sequence",condensed:"Condensed connection",reciprocal:"Reciprocal relation",continuation:"Textual continuation",practice:"Practice relationship",discernment:"Discernment",support:"Path support",definition:"Textual definition",cessation:"Conditional cessation","cessation-definition":"Cessation description",membership:"Group membership",classification:"Classification"};
 export function indexData(data){
  if(data.schema!==1)throw new Error("Unsupported map schema");

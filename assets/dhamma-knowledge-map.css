@@ -189,3 +189,6 @@
  .km-graph[data-density="dense"] .km-column-right .km-neighbor .km-node{order:1}
  .km-graph[data-density="dense"] .km-relation-button[data-edge] .km-arrow{transform:none}
 }
+
+/* Relations are text and symbols, never cards; including night mode. */
+html body.ps-shell .knowledge-map .km-relation-button{background:transparent!important;box-shadow:none!important;border:0!important}
