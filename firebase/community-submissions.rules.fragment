@@ -4,6 +4,20 @@ match /communitySubmissions/{receipt} {
   function signedIn() {
     return request.auth != null;
   }
+  function isOwner() {
+    return signedIn() &&
+      exists(/databases/$(database)/documents/communityEditorRoles/$(request.auth.uid)) &&
+      get(/databases/$(database)/documents/communityEditorRoles/$(request.auth.uid)).data.role == 'owner';
+  }
+  function validOwnerDecision() {
+    let d = request.resource.data;
+    return isOwner() && resource.data.uid != request.auth.uid &&
+      resource.data.status == 'awaiting-editorial-review' &&
+      d.diff(resource.data).affectedKeys().hasOnly(['status','decisionNote','decisionAt']) &&
+      d.status in ['approved','closed-without-change'] &&
+      d.decisionNote is string && d.decisionNote.size() <= 1000 &&
+      d.decisionAt == request.time;
+  }
   function validPage(page) {
     return page is string && page.size() <= 500 &&
       (page == '' || page.matches('https://earlybuddhismstudies[.]github[.]io/[^?]*')) &&
@@ -27,7 +41,18 @@ match /communitySubmissions/{receipt} {
       d.createdAt == request.time && d.status == 'pending';
   }
   allow create: if signedIn() && validSubmission();
-  allow get, list: if signedIn() && resource.data.uid == request.auth.uid;
-  // Only maintainers using authenticated Firebase Console/IAM may edit review status or replies.
-  allow update, delete: if false;
+  allow get, list: if signedIn() && (resource.data.uid == request.auth.uid || isOwner());
+  // The EBS owner account may only record a decision on an already reviewed
+  // visitor proposal. Source text, sender, reply and all other fields are immutable
+  // to browser clients. Other status/reply changes use trusted project IAM.
+  allow update: if validOwnerDecision();
+  allow delete: if false;
+}
+
+// Provision exactly one document (document ID = the verified EBS owner UID,
+// field role = "owner") privately in Firebase Console after approval.
+// Do not place account identifiers in this public repository.
+match /communityEditorRoles/{uid} {
+  allow get: if request.auth != null && request.auth.uid == uid;
+  allow list, create, update, delete: if false;
 }

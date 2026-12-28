@@ -1,3 +1,4 @@
+import {mountCommunityEditor} from './community-editor.mjs?v=1';
 import {readEntries,saveEntries,parseIssueNumber,matchReceipt,receiptOf,fetchRecentIssues,fetchIssue,fetchReplies,statusOf,ISSUE_ROOT} from './community-contributions.mjs?v=1';
 const make=(tag,text,cls)=>{const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e};
 function issueAnchor(number,label){
@@ -6,7 +7,7 @@ function issueAnchor(number,label){
 function mountInbox(section,auth,onAuthStateChanged,loadInbox){
   const area=section.querySelector('#mc-inbox'),notice=area.querySelector('[role=status]'),list=area.querySelector('.mc-inbox-list'),refresh=area.querySelector('button');
   let generation=0,uid=null;
-  const labels={pending:'Awaiting review','under-investigation':'Under investigation','awaiting-editorial-review':'Awaiting editorial decision',resolved:'Resolved','closed-without-change':'Closed without change'};
+  const labels={pending:'Awaiting review','under-investigation':'Under investigation','awaiting-editorial-review':'Awaiting editorial decision',approved:'Approved — awaiting implementation',resolved:'Resolved','closed-without-change':'Closed without change'};
   async function check(){
     const id=uid,gen=++generation;list.replaceChildren();if(!id)return;
     const valid=()=>uid===id&&gen===generation&&auth.currentUser?.uid===id;
@@ -20,6 +21,7 @@ function mountInbox(section,auth,onAuthStateChanged,loadInbox){
         top.append(make('h3',entry.title),make('span',labels[entry.status]??'Received','mc-badge'));card.append(top);
         if(entry.created)card.append(make('p',new Date(entry.created).toLocaleDateString(),'mc-meta'));
         if(entry.reply){const box=make('div','','mc-reply');box.append(make('h4','Editorial response'),make('p',entry.reply,'mc-reply-text'));card.append(box);}
+        if(entry.status==='closed-without-change'&&entry.decisionNote)card.append(make('p',entry.decisionNote,'mc-reply-text'));
         list.append(card);
       }
     }catch{if(valid())notice.textContent='Your EBS inbox is temporarily unavailable. Please try Refresh submissions.';}
@@ -28,10 +30,12 @@ function mountInbox(section,auth,onAuthStateChanged,loadInbox){
   refresh.onclick=check;
   onAuthStateChanged(auth,user=>{++generation;uid=user?.uid??null;list.replaceChildren();notice.textContent='';area.hidden=!uid;if(uid)void check();},()=>{++generation;uid=null;area.hidden=true;list.replaceChildren();notice.textContent='';});
 }
-export function mountContributions(section,auth,onAuthStateChanged,{loadInbox=()=>import('./community-inbox-cloud.mjs?v=1')}={}){
+export function mountContributions(section,auth,onAuthStateChanged,{loadInbox=()=>import('./community-inbox-cloud.mjs?v=2')}={}){
   if(!section||section.dataset.mounted)return;
   section.dataset.mounted='true';
   section.innerHTML='<h2>My Contributions</h2><p class="mc-intro">Contributions sent through Participate are saved to your EBS account and reviewed privately by the project.</p><div id="mc-inbox"><div class="mc-actions"><button type="button">Refresh submissions</button></div><p role="status" aria-live="polite"></p><div class="mc-inbox-list"></div></div><details><summary>Previously tracked public GitHub issues</summary><p class="mc-meta">Older public reports can still be followed on this device. These are separate from private EBS submissions.</p><div class="mc-actions"><button type="button" id="mc-refresh">Refresh status</button></div><p id="mc-status" role="status" aria-live="polite"></p><form id="mc-add"><label for="mc-number">Follow an existing EBS issue</label><div class="mc-add-row"><input id="mc-number" type="text" placeholder="Issue number or GitHub issue link" maxlength="250" required><button type="submit">Follow</button></div></form><div id="mc-list"></div></details>';
+  const editor=make('section','','mc-editor');editor.hidden=true;editor.id='editorial-inbox';section.prepend(editor);
+  mountCommunityEditor(editor,auth,onAuthStateChanged,loadInbox);
   mountInbox(section,auth,onAuthStateChanged,loadInbox);
   const list=section.querySelector('#mc-list'),notice=section.querySelector('#mc-status'),refresh=section.querySelector('#mc-refresh'),form=section.querySelector('#mc-add'),field=section.querySelector('#mc-number');
   let uid=null,epoch=0,entries=[],cache=new Map(),busy=false,activeNumber=null;

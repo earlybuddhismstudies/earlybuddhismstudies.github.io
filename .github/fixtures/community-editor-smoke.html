@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Private Participate editorial inbox test</title>
+<body data-result="running"><section id="editor" hidden></section><script type="module">
+import {mountCommunityEditor} from '/assets/community-editor.mjs';
+const auth={currentUser:{uid:'owner'}},callbacks=[],calls=[];
+const mockAuth=(a,cb)=>{callbacks.push(cb);cb(a.currentUser)};
+const entries=[
+ {receipt:'test-visitor',lane:'decision',title:'Visitor proposal',status:'awaiting-editorial-review',message:'<img src=x onerror=alert(1)>',reply:'Verify source first.',page:'https://evil.test/',category:'hypothesis'},
+ {receipt:'test-owner',lane:'owner',title:'Direct request',status:'pending',message:'Fix the title.',category:'improvement'}
+];
+const service={
+ isCommunityOwner:async uid=>uid==='owner',
+ listEditorialContributions:async uid=>{if(uid!=='owner')throw Error('Unauthorized');return entries},
+ recordOwnerDecision:async(uid,receipt,decision,note)=>{calls.push({uid,receipt,decision,note});entries[0]={...entries[0],lane:'approved',status:'approved'};}
+};
+const section=document.querySelector('#editor'),assert=(yes,msg)=>{if(!yes)throw Error(msg)};
+async function waitFor(fn){for(let i=0;i<80;i++){if(fn())return;await new Promise(r=>setTimeout(r,25))}throw Error('Timed out')}
+try{
+ mountCommunityEditor(section,auth,mockAuth,async()=>service);
+ await waitFor(()=>!section.hidden&&!!section.querySelector('.mc-editor-decision'));
+ assert(section.textContent.includes('Your direct requests (1)'),'Owner request not identified');
+ assert(section.textContent.includes('Needs your decision (1)'),'Visitor review missing');
+ assert(!section.querySelector('img')&&!section.querySelector('a[href*="evil.test"]'),'Untrusted content escaped');
+ section.querySelector('textarea').value='Proceed with verified correction';
+ [...section.querySelectorAll('button')].find(x=>x.textContent==='Approve for implementation').click();
+ await waitFor(()=>section.textContent.includes('Approved for implementation (1)'));
+ assert(calls.length===1&&calls[0].uid==='owner'&&calls[0].decision==='approve','Owner decision not saved once');
+ auth.currentUser={uid:'visitor'};callbacks.forEach(cb=>cb(auth.currentUser));
+ await new Promise(r=>setTimeout(r,100));
+ assert(section.hidden&&!section.querySelector('.mc-card'),'Private content must clear on account change');
+ document.body.dataset.result='pass';
+}catch(e){document.body.dataset.result='fail';document.body.append(e.message);}
+</script></body></html>

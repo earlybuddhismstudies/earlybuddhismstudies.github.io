@@ -18,3 +18,14 @@
 #my-contributions .mc-empty{color:#786b5d}
 #my-contributions a{color:#795a38;text-decoration:underline}
 #my-contributions :focus-visible{outline:2px solid #886d43;outline-offset:3px}
+#my-contributions .mc-editor{margin:0 0 2.5rem;padding:0 0 1.4rem;border-bottom:1px solid var(--ebs-line,#e0d5c6)}
+#my-contributions .mc-editor-group{margin:1.6rem 0}
+#my-contributions .mc-editor-group>h3{font:500 1.35rem Georgia,serif}
+#my-contributions .mc-editor .mc-card{padding:1rem 0;border:none;border-top:1px solid var(--ebs-line,#e0d5c6);border-radius:0;background:transparent}
+#my-contributions .mc-editor h4{font:600 1.04rem Georgia,serif;margin:0;overflow-wrap:anywhere}
+#my-contributions .mc-editor blockquote{margin:.75rem 0;padding-left:.9rem;border-left:2px solid var(--ebs-line,#e0d5c6);white-space:pre-wrap;overflow-wrap:anywhere}
+#my-contributions .mc-editor-decision{padding-top:.7rem}
+#my-contributions .mc-editor-decision textarea{display:block;width:100%;margin:.4rem 0 .7rem;box-sizing:border-box;font:inherit;color:inherit;background:var(--ebs-paper,#fffdf8);border:1px solid var(--ebs-line,#c8bca9);border-radius:6px;padding:.55rem}
+#my-contributions .mc-editor button{min-height:44px}
+#my-contributions .mc-editor-decision button:first-child{background:#804d24;color:#fff}
+#my-contributions .mc-editor[hidden]{display:none!important}
