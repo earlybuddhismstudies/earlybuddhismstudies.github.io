@@ -1,0 +1,22 @@
+/* Reader layer of the ethical purification study; no effect on other studies. */
+.ep-reader .ep-table { overflow-x:auto; margin:1.35rem 0 1.65rem; }
+.ep-reader .ep-table table { width:100%; border-collapse:collapse; font-size:.94em; line-height:1.58; }
+.ep-reader .ep-table th,.ep-reader .ep-table td { text-align:left; vertical-align:top; padding:.7rem .75rem; border-bottom:1px solid rgba(133,105,66,.22); }
+.ep-reader .ep-table thead th { background:rgba(143,111,66,.10); font-weight:650; }
+.ep-reader .ep-table tbody tr:nth-child(even) { background:rgba(143,111,66,.045); }
+.ep-reader .ep-note,.ep-reader .ep-example { clear:both; border-inline-start:3px solid #aa936f; background:rgba(143,111,66,.07); padding:1rem 1.15rem; margin:1.4rem 0; line-height:1.65; }
+.ep-reader .ep-depth { clear:both; border-top:1px solid rgba(133,105,66,.22); padding-top:.85rem; margin:1.4rem 0 .25rem; font-size:.9em; }
+.ep-reader .ep-depth a { font-weight:600; }
+.ep-reader .ep-illustration { float:right; width:min(38%,310px); margin:.35rem 0 1rem 1.5rem; }
+.ep-reader .ep-illustration img { width:100%; height:auto; display:block; border-radius:.4rem; }
+.ep-reader .study-part { display:flow-root; }
+.ep-reader .ep-resources { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr)); gap:1rem; margin:1.25rem 0; }
+.ep-reader .ep-resources a { display:block; padding:1.1rem; border:1px solid rgba(133,105,66,.35); border-radius:.5rem; text-decoration:none; background:rgba(143,111,66,.06); }
+.ep-reader .ep-resources a span { display:block; margin-top:.5rem; font-size:.9em; line-height:1.5; }
+.ep-reader .ep-resources a:hover { background:rgba(143,111,66,.13); }
+.ep-reader .ep-joy-chain { grid-template-columns:repeat(auto-fit,minmax(98px,1fr)); }
+@media(max-width:600px) {
+  .ep-reader .ep-illustration { float:none; width:min(100%,300px); margin:1rem auto; }
+  .ep-reader .ep-table th,.ep-reader .ep-table td { padding:.55rem .45rem; }
+  .ep-reader .ep-table table { font-size:.87em; }
+}
