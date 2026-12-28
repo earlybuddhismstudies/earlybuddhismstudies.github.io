@@ -5,9 +5,9 @@ let night=false;
 try{night=localStorage.getItem(key)==='1'}catch{}
 function applyNight(value){night=value;root.toggleAttribute('data-ebs-night',night);for(const b of document.querySelectorAll('[data-ebs-night-toggle]')){b.setAttribute('aria-pressed',String(night));b.title=night?'Switch to day mode':'Switch to night mode';b.setAttribute('aria-label',b.title)}}
 applyNight(night);
-const css=document.createElement('link');css.rel='stylesheet';css.href='/assets/header-tools.css?v=header-tools-1';document.head.append(css);
+const css=document.createElement('link');css.rel='stylesheet';css.href='/assets/header-tools.css?v=night-contrast-2';document.head.append(css);
 export function mountHeaderTools(header,nightButton,icon){
- nightButton.dataset.ebsNightToggle='';nightButton.onclick=()=>{applyNight(!night);try{localStorage.setItem(key,night?'1':'0')}catch{}};applyNight(night);
+ document.head.append(css);nightButton.dataset.ebsNightToggle='';nightButton.onclick=()=>{applyNight(!night);try{localStorage.setItem(key,night?'1':'0')}catch{}};applyNight(night);
  const form=document.createElement('form');form.className='ebs-header-search';form.action='/search.html';form.method='get';form.setAttribute('role','search');form.setAttribute('aria-label','Search EBS');form.setAttribute('data-no-pali-lookup','');
  const input=document.createElement('input');input.type='search';input.name='q';input.placeholder='Search EBS';input.autocomplete='off';input.maxLength=150;input.setAttribute('aria-label','Search Early Buddhism Studies');input.setAttribute('role','combobox');input.setAttribute('aria-autocomplete','list');input.setAttribute('aria-expanded','false');input.setAttribute('aria-controls','ebs-header-suggestions');
  const submit=document.createElement('button');submit.type='submit';submit.setAttribute('aria-label','Search');submit.append(icon('search'));

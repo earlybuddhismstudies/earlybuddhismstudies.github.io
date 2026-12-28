@@ -46,3 +46,16 @@ html[data-ebs-night] body.ps-shell :is(.wl-art,img[data-lotus-ink],.branch-twig,
 html[data-ebs-night] body.ps-shell :is(.wl-quote,.home-footer,.home-kicker,.result-kind,.result-related,.search-scope,small){color:var(--ps-soft)!important}
 html[data-ebs-night] body.ps-shell .discovery-primary:before{background:var(--ps-bg)!important}
 html[data-ebs-night] body.ps-shell :is(.ebs-feedback-launch,#ebs-feedback-launch){background:var(--ebs-tint)!important;color:var(--ps-fg)!important;border-color:var(--ps-rule)!important}
+
+/* Legacy gradient and rail surface have stronger desktop-specific selectors. */
+html[data-ebs-night] body.ps-shell:is(.wl-site,.wl-language){
+ --ebs-rail-surface:#24211c!important;--ebs-rail-border:#51483b!important;
+ --ebs-editorial-rule:#51483b!important;--ebs-editorial-strong-rule:#77664e!important;--ebs-editorial-fade:linear-gradient(90deg,#77664e,transparent)!important;
+ background:#201e1a!important;background-image:none!important;color:#e9dfcc!important;
+}
+html[data-ebs-night] body.ps-shell.wl-site:not(.ps-focus) :is(aside.wl-rail:not(.wiki-sidebar),.wrap .evidence-rail,#workspace>#rail){background:#24211c!important;border-color:#51483b!important;color:#e9dfcc!important}
+html[data-ebs-night] body.ps-shell>.ps-head.ps-head .ps-logo,html[data-ebs-night] body.ps-shell #ps-nav a[data-page]{color:#e9dfcc!important}
+html[data-ebs-night] body.ps-shell #ps-nav a[data-page]:is(:hover,[aria-current]){color:#e0bb7e!important}
+html[data-ebs-night] body.ps-shell .home-shell .home-hero p:first-of-type{color:#bdb29f!important}
+html[data-ebs-night] body.ps-shell :is(.wl-art,img[data-lotus-ink],.dhamma-path img){mix-blend-mode:screen!important;filter:invert(1) sepia(.32) brightness(.78)!important;opacity:.85!important}
+html[data-ebs-night] body.ps-shell :is(.guide-shell,.article-flow,.concept-magazine-article,.concept-view,.reader-article,.home-shell){background-color:transparent!important;color:#e9dfcc!important}
