@@ -2052,50 +2052,91 @@ function originalDetails(entry){
  else d.append(el('p','','No eligible independent parallel has been compared for this passage in this anthology.'));
  return d;
 }
+const artRoot='/assets/lotus/';
+const chapters=[
+ ['buddhapada.webp','Reverence and gratitude'],
+ ['similes/lotus-pond-and-readiness.webp','Confidence in the teaching'],
+ ['similes/bird-carrying-only-wings.webp','Freedom and release'],
+ ['similes/mind-uncovered-by-darkness.webp','Loss, transformation and hope'],
+ ['similes/deer-beyond-the-hunter.webp','The peace of letting go'],
+ ['grove.webp','Solitude and the natural world']
+];
+const entryArt={
+ 'mn92-16.9':'buddhapada.webp','mn92-28.6':'similes/raft.webp','mn92-20.1':'buddhapada.webp',
+ 'mn86-18.3':'similes/mind-uncovered-by-darkness.webp','sn8.11-3.1':'similes/mountain-shadow.webp',
+ 'mn56-30.2':'buddhapada.webp','snp5.19-1.1':'similes/raft.webp','snp5.19-12.1':'buddhapada.webp',
+ 'snp5.19-17.1':'similes/lotus-pond-and-readiness.webp','sn8.8-5.3':'grove.webp','sn8.8-8.1':'similes/mind-uncovered-by-darkness.webp',
+ 'thig5.8-4.1':'similes/bird-carrying-only-wings.webp','thag16.8-23.1':'grove.webp',
+ 'thig3.4-3.1':'similes/elephants-footprint-encompassing.webp','ud2.10-7.5':'similes/deer-beyond-the-hunter.webp',
+ 'thig2.3-2.1':'similes/bird-carrying-only-wings.webp','thig3.5-2.1':'similes/mind-uncovered-by-darkness.webp',
+ 'thig5.10-5.1':'similes/mind-uncovered-by-darkness.webp','thag18.1-12.1':'similes/mountain-shadow.webp'
+};
+function art(path,cls){const img=el('img',cls);img.src=artRoot+path;img.alt='';img.loading='lazy';img.decoding='async';img.dataset.lotusPaper='warm';img.dataset.lotusInk='native';return img;}
+function artFor(entry){return entryArt[entry.id]||chapters[anthology.categories.indexOf(entry.category)][0];}
+function button(label,fn,cls=''){const b=el('button',cls,label);b.type='button';b.addEventListener('click',fn);return b;}
+function fillPreview(node,e){
+ const b=e.blocks[e.id==='mn92-16.9'?2:e.id==='mn56-30.2'?1:0];
+ if(b.verse){fillPoem(node,e,{preview:true});return e.blocks.length>1;}
+ const first=b.en.join(' ').match(/^.*?[.!?](?=\s|$)/)?.[0]||b.en[0];node.append(el('span','voice-stanza voice-prose',first));return first!==b.en.join(' ')||e.blocks.length>1;
+}
+let entries=[],mode='reading',opened=null,browse=false;
 function makeEntry(entry){
- const article=el('article','voice-entry');article.id=entry.id;for(const alias of entry.aliases){const anchor=el('span');anchor.id=alias;article.append(anchor);}
- article.append(el('h3','',entry.title));
- const quote=el('blockquote','voice-poem');fillPoem(quote,entry);
- const context=el('p','voice-context',entry.context);article.append(quote,credit(entry),context);
+ const article=el('article','voice-entry');article.id=entry.id;for(const alias of entry.aliases){const anchor=el('span','voice-alias');anchor.id=alias;article.append(anchor);}
+ article.append(art(artFor(entry),'voice-reading-art'),el('h3','',entry.title),credit(entry));
+ const quote=el('blockquote','voice-poem');fillPoem(quote,entry);article.append(quote);
+ const context=el('div','voice-context');context.append(el('h4','','About this passage'),el('p','',entry.context));
  const actions=el('div','voice-actions');
  const fav=el('button','','');fav.type='button';fav.dataset.voiceFavourite=entry.id;
  const paint=()=>{fav.textContent=favourites.has(entry.id)?'Remove favourite':'Save favourite';fav.setAttribute('aria-pressed',String(favourites.has(entry.id)));};paint();
- fav.addEventListener('click',()=>{if(favourites.has(entry.id))favourites.delete(entry.id);else favourites.add(entry.id);const stored=save();paint();if(!stored)$('#voice-status').textContent='Favourites are available for this visit only because browser storage is unavailable.';if($('#voice-favourites').getAttribute('aria-pressed')==='true')renderList();});
+ fav.addEventListener('click',()=>{if(favourites.has(entry.id))favourites.delete(entry.id);else favourites.add(entry.id);const stored=save();paint();if(!stored)$('#voice-status').textContent='Favourites are available for this visit only because browser storage is unavailable.';if(!opened&&$('#voice-favourites').getAttribute('aria-pressed')==='true')renderList();});
  actions.append(fav);for(const [i,id] of entry.quotes.entries())actions.append(link('/quotations.html#'+id,entry.quotes.length===1?'Short extract in Sutta Quotations':'Short extract '+(i+1)+' in Sutta Quotations'));if(entry.study)actions.append(link(entry.study,'Read Textual Study'));
- article.append(actions,originalDetails(entry));return article;
+ const details=originalDetails(entry);details.open=mode==='study';
+ if(mode==='study')article.append(context,actions,details);
+ else {const notes=el('details','voice-reading-notes');notes.append(el('summary','','Context, original text & sources'),context,details);article.append(actions,notes);}
+ return article;
 }
-let entries=[];
+function currentEntries(){
+ const category=$('#voice-category').value,person=$('#voice-person').value,fav=$('#voice-favourites').getAttribute('aria-pressed')==='true';
+ return entries.filter(e=>(!category||e.category===category)&&(!person||e.speaker===person)&&(!fav||favourites.has(e.id)));
+}
+function clearHash(){if(location.hash)history.replaceState(null,'',location.pathname+location.search);}
+function scrollToList(){requestAnimationFrame(()=>$('#voice-list').scrollIntoView({block:'start',behavior:'smooth'}));}
+function openReading(e){if(location.hash==='#'+e.id){reveal();}else location.hash=e.id;}
+function showCards(group){
+ const grid=el('div','voice-card-grid');
+ for(const e of group){const a=link('#'+e.id,'');a.className='voice-reading-card';const image=art(artFor(e),'voice-card-art');const body=el('span','voice-card-body');body.append(el('span','voice-card-title',e.title),el('span','voice-card-credit',e.speaker+' · '+e.uid.toUpperCase().replace('THIG','Thig').replace('THAG','Thag').replace('SNP','Snp').replace('UD','Ud')));a.append(image,body);grid.append(a);}
+ return grid;
+}
 function renderList(){
- const selected=$('#voice-category').value,onlyFavourites=$('#voice-favourites').getAttribute('aria-pressed')==='true';
- const list=$('#voice-list');list.replaceChildren();let visible=0;
- for(const category of anthology.categories){
-  const group=entries.filter(e=>e.category===category&&(!selected||e.category===selected)&&(!onlyFavourites||favourites.has(e.id)));
-  if(!group.length)continue;
-  const section=el('section');section.append(el('h3','voice-category-heading',category));for(const entry of group)section.append(makeEntry(entry));list.append(section);visible+=group.length;
+ const list=$('#voice-list'),category=$('#voice-category').value,person=$('#voice-person').value,fav=$('#voice-favourites').getAttribute('aria-pressed')==='true',group=currentEntries();
+ list.replaceChildren();for(const b of document.querySelectorAll('[data-voice-chapter]'))b.setAttribute('aria-pressed',String(b.dataset.voiceChapter===category));
+ if(opened){
+  const e=opened;const nav=el('div','voice-reading-nav');nav.append(button('← Back to readings',()=>{opened=null;clearHash();browse=true;renderList();scrollToList();}));list.append(nav,makeEntry(e));
+  const order=group.includes(e)?group:entries,idx=order.indexOf(e);const next=el('div','voice-reading-nav voice-reading-nav-bottom');if(idx>0)next.append(button('← Previous reading',()=>openReading(order[idx-1])));if(idx<order.length-1)next.append(button('Next reading →',()=>openReading(order[idx+1])));list.append(next);$('#voice-status').textContent='';return;
  }
- $('#voice-status').textContent=visible?visible+' '+(visible===1?'complete reading':'complete readings'):(onlyFavourites?'No favourites in this selection. Save a passage to start.':'No passages in this selection.');
+ if(!browse&&!category&&!person&&!fav&&mode==='reading'){$('#voice-status').textContent='';return;}
+ $('#voice-status').textContent=group.length?group.length+' '+(group.length===1?'reading':'readings'):(fav?'No favourites in this selection. Save a passage to start.':'No passages in this selection.');
+ for(const c of anthology.categories){const members=group.filter(e=>e.category===c);if(!members.length)continue;
+  const section=el('section','voice-chapter-readings');section.append(el('h3','voice-category-heading',c));
+  if(mode==='study')for(const e of members)section.append(makeEntry(e));else section.append(showCards(members));list.append(section);
+ }
 }
+function selectChapter(c){opened=null;clearHash();browse=true;$('#voice-category').value=c;$('#voice-person').value='';$('#voice-favourites').setAttribute('aria-pressed','false');renderList();scrollToList();}
+function reveal(){let target;try{target=decodeURIComponent(location.hash.slice(1));}catch{return;}const e=entries.find(x=>x.id===target||x.aliases.includes(target));if(!e){if(opened){opened=null;renderList();}return;}opened=e;const group=currentEntries();if(!group.includes(e)){$('#voice-category').value=e.category;$('#voice-person').value='';$('#voice-favourites').setAttribute('aria-pressed','false');}browse=true;renderList();requestAnimationFrame(()=>document.getElementById(e.id)?.scrollIntoView({block:'start'}));}
 function mountPage(){
- const select=$('#voice-category');for(const c of anthology.categories){const o=el('option','',c);o.value=c;select.append(o);}
+ const select=$('#voice-category'),person=$('#voice-person'),fav=$('#voice-favourites');
+ for(const [i,c] of anthology.categories.entries()){const o=el('option','',c);o.value=c;select.append(o);const b=button('',()=>selectChapter(c),'voice-chapter');b.dataset.voiceChapter=c;b.setAttribute('aria-pressed','false');b.append(art(chapters[i][0],'voice-chapter-art'),el('span','voice-chapter-title',c),el('span','voice-chapter-description',chapters[i][1]));$('#voice-chapters').append(b);}
+ for(const s of [...new Set(entries.map(e=>e.speaker))].sort((a,b)=>a.localeCompare(b))){const o=el('option','',s);o.value=s;person.append(o);}
  $('#voice-controls').hidden=false;
- select.addEventListener('change',renderList);
- const fav=$('#voice-favourites');fav.addEventListener('click',()=>{fav.setAttribute('aria-pressed',String(fav.getAttribute('aria-pressed')!=='true'));renderList();});
- renderList();
- const featured=$('#voice-feature'),next=$('#voice-next');
- const lastKey='ebs-voices-last-feature-v1';
- let last=null,queue=[];
- try{last=sessionStorage.getItem(lastKey);}catch{}
- function refill(){
-  queue=entries.slice();
-  for(let i=queue.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[queue[i],queue[j]]=[queue[j],queue[i]];}
-  if(queue.length>1&&queue[0].id===last){const j=1+Math.floor(Math.random()*(queue.length-1));[queue[0],queue[j]]=[queue[j],queue[0]];}
- }
+ const update=()=>{opened=null;clearHash();browse=true;renderList();};
+ select.addEventListener('change',update);person.addEventListener('change',update);fav.addEventListener('click',()=>{fav.setAttribute('aria-pressed',String(fav.getAttribute('aria-pressed')!=='true'));update();});
+ $('#voice-all').addEventListener('click',()=>selectChapter(''));
+ for(const m of ['reading','study'])$('#voice-'+m).addEventListener('click',()=>{mode=m;$('#voice-reading').setAttribute('aria-pressed',String(m==='reading'));$('#voice-study').setAttribute('aria-pressed',String(m==='study'));renderList();});
+ const featured=$('#voice-feature'),next=$('#voice-next'),lastKey='ebs-voices-last-feature-v1';let last=null,queue=[];try{last=sessionStorage.getItem(lastKey);}catch{}
+ function refill(){queue=entries.slice();for(let i=queue.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[queue[i],queue[j]]=[queue[j],queue[i]];}if(queue.length>1&&queue[0].id===last){const j=1+Math.floor(Math.random()*(queue.length-1));[queue[0],queue[j]]=[queue[j],queue[0]];}}
  function show(){if(!queue.length)refill();const e=queue.shift();if(!e)return;last=e.id;try{sessionStorage.setItem(lastKey,last);}catch{}
-  const h=el('h3','',e.title),q=el('blockquote','voice-poem');fillPoem(q,e);featured.replaceChildren(h,q,credit(e),link('#'+e.id,'Read in the anthology'));
- }
- next.hidden=entries.length<2;next.addEventListener('click',show);show();
- function reveal(){const target=location.hash.slice(1);if(entries.some(e=>e.id===target||e.aliases.includes(target))){select.value='';fav.setAttribute('aria-pressed','false');renderList();document.getElementById(target)?.scrollIntoView();}}
- window.addEventListener('hashchange',reveal);if(location.hash)reveal();
+ const q=el('blockquote','voice-poem');const excerpt=fillPreview(q,e);const a=link('#'+e.id,'Read '+(excerpt?'the complete passage':'this passage')+' →');a.className='voice-feature-link';featured.replaceChildren(art(artFor(e),'voice-feature-art'),el('h3','',e.title),q,credit(e));if(excerpt)featured.append(el('p','voice-excerpt','Extract from the complete reading'));featured.append(a);}
+ next.hidden=entries.length<2;next.addEventListener('click',show);show();renderList();window.addEventListener('hashchange',reveal);if(location.hash)reveal();
 }
 function mountHome(){
  const box=$('[data-voice-home]'),quote=$('[data-voice-quote]'),creditBox=$('[data-voice-credit]');let cursor=Math.floor(Date.now()/86400000)%entries.length;

@@ -58,3 +58,60 @@
 .voices #voice-list .voice-category-heading {max-width:42rem;margin:2.3rem auto .5rem}
 .voices #voice-list .voice-entry > h3 {font-size:clamp(1.25rem,2vw,1.55rem)}
 @media (max-width:600px){.voices #voice-list article.voice-entry {padding:1.3rem 0!important}}
+
+/* Illustrated anthology — reading first, with optional research apparatus. */
+.voices .voices-heading{text-align:center;margin:2.1rem auto 2.5rem;max-width:42rem}
+.voices .voices-heading h1{font-size:clamp(2rem,4vw,3.35rem);font-weight:400;line-height:1.13;letter-spacing:-.025em}
+.voices .voices-lead{font-size:clamp(1.05rem,2vw,1.3rem);color:var(--ps-soft,#726354)}
+.voices .voices-intro{max-width:34rem;margin:.5rem auto;line-height:1.75;font-size:1.03rem}
+.voices :is(.voices-hero-art,.voice-feature-art,.voice-chapter-art,.voice-reading-art,.voice-card-art){display:block;object-fit:contain;max-width:100%;height:auto;mix-blend-mode:multiply;margin-inline:auto;border:0;box-shadow:none;background:transparent}
+.voices .voices-hero-art{width:min(100%,32rem);margin-block:0 .6rem}
+.voices .voices-feature{margin:0 auto 2.6rem;padding:1.7rem 0 2rem;max-width:42rem}
+.voices .voices-feature h2,.voices .voices-anthology>h2{text-align:center;font-size:clamp(1.5rem,3vw,2rem);font-weight:400}
+.voices .voice-feature-art{width:min(66%,15rem);max-height:11rem;margin:.4rem auto 1rem}
+.voices .voices-feature h3{font-size:clamp(1.3rem,2.4vw,1.65rem);font-weight:400;margin:.6rem 0}
+.voices .voices-feature blockquote.voice-poem{background:transparent!important;box-shadow:none!important;border:0!important;padding:0!important;line-height:1.7;font-size:clamp(1.16rem,2.4vw,1.48rem)}
+.voices .voices-feature blockquote.voice-poem::before,.voices .voices-feature blockquote.voice-poem::after{content:none!important}
+.voices .voice-excerpt{font-size:.82rem;color:var(--ps-soft,#726354);margin:.35rem 0}
+.voices .voice-feature-link{display:inline-block;margin:.55rem .5rem .85rem;font-weight:600}
+.voices #voice-next{display:block;margin:.2rem auto 0}
+.voices .voice-chapters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem 1rem;margin:1.5rem 0 2.1rem}
+.voices button.voice-chapter{min-width:0;display:flex;flex-direction:column;align-items:center;text-align:center;border:0;border-bottom:1px solid var(--ps-rule,#ded2bd);border-radius:0;padding:0 .35rem 1.05rem;color:inherit;background:transparent;transition:background .15s}
+.voices button.voice-chapter:hover,.voices button.voice-chapter[aria-pressed=true]{background:rgba(160,126,69,.07);border-color:#9c7945}
+.voices .voice-chapter-art{width:100%;height:clamp(6.7rem,15vw,10rem);object-fit:contain;margin:.1rem auto .7rem}
+.voices .voice-chapter-title{display:block;font:normal clamp(1.1rem,2vw,1.35rem)/1.28 Georgia,serif;color:inherit}
+.voices .voice-chapter-description{display:block;font:.86rem/1.35 Georgia,serif;color:var(--ps-soft,#726354);margin:.4rem 0 0}
+.voices #voice-controls{display:flex;flex-direction:column;align-items:stretch;gap:.8rem;margin:1.5rem 0 1rem;border-block:1px solid var(--ps-rule,#ded2bd);padding:1rem 0}
+.voices .voice-browse{display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center;align-items:center}
+.voices .voice-browse select{max-width:100%;min-width:0}
+.voices .voice-modes{display:flex;justify-content:center;gap:0}
+.voices .voice-modes button{min-width:6.5rem;border-radius:0}
+.voices .voice-modes button:first-child{border-radius:4px 0 0 4px}
+.voices .voice-modes button:last-child{border-radius:0 4px 4px 0;border-left:0}
+.voices #voice-controls .voice-storage-note{text-align:center;font-size:.78rem}
+.voices .voice-sr{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.voices #voice-status{text-align:center;font-size:.86rem;color:var(--ps-soft,#726354);margin:.4rem 0}
+.voices #voice-list{scroll-margin-top:2rem}
+.voices .voice-chapter-readings{margin:1rem 0 2rem}
+.voices .voice-card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.voices .voice-reading-card{display:flex;flex-direction:column;justify-content:flex-start;align-items:center;text-decoration:none!important;color:inherit!important;min-width:0;text-align:center;padding:.5rem; border-bottom:1px solid var(--ps-rule,#ded2bd)}
+.voices .voice-reading-card:hover{background:rgba(160,126,69,.07)}
+.voices .voice-card-art{width:100%;height:7.3rem;object-fit:contain}
+.voices .voice-card-title{display:block;font:normal 1.1rem/1.35 Georgia,serif;margin:.5rem 0 .3rem}
+.voices .voice-card-credit{display:block;font:.82rem/1.35 Georgia,serif;color:var(--ps-soft,#726354);margin-bottom:.55rem}
+.voices .voice-reading-nav{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;margin:.9rem auto}
+.voices .voice-reading-nav-bottom{justify-content:space-between;margin-top:1.5rem}
+.voices #voice-list article.voice-entry{padding:1.5rem 0 2rem!important;text-align:center}
+.voices #voice-list .voice-entry>.voice-reading-art{width:min(90%,21rem);max-height:16rem;object-fit:contain;margin:0 auto 1rem}
+.voices #voice-list .voice-entry>h3{font-size:clamp(1.5rem,3.2vw,2rem);line-height:1.3;margin:0 auto .4rem;font-weight:400}
+.voices #voice-list .voice-entry>blockquote.voice-poem{font-size:clamp(1.12rem,2.2vw,1.42rem);line-height:1.8;margin:2rem auto;max-width:36rem;text-align:center}
+.voices .voice-context,.voices .voice-reading-notes,.voices .voice-details{text-align:left}
+.voices .voice-reading-notes{margin:1.5rem auto 0;max-width:38rem;border-top:1px solid var(--ps-rule,#ded2bd);padding:.8rem 0}
+.voices .voice-reading-notes>summary{cursor:pointer;color:var(--ps-gold,#805c2b)}
+.voices .voice-context h4{margin:1rem 0 .3rem}
+.voices .voice-context p{margin:0 0 .75rem}
+.voices .voice-alias{display:block;scroll-margin-top:2rem}
+@media(min-width:1050px){.voices .voice-chapters{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.voices .voices-heading{margin:1.4rem auto 1.8rem}.voices .voices-hero-art{width:100%}.voices .voice-chapters{gap:1rem .5rem}.voices .voice-chapter-art{height:7.1rem}.voices .voice-chapter-title{font-size:1.04rem}.voices .voice-chapter-description{font-size:.78rem}.voices .voice-feature-art{width:65%}.voices .voice-card-grid{gap:.65rem}.voices .voice-card-art{height:6rem}.voices .voice-browse button,.voices .voice-browse select{font-size:.82rem}.voices #voice-list .voice-entry>blockquote.voice-poem{font-size:1.12rem;line-height:1.7}}
+@media(max-width:340px){.voices .voice-card-grid,.voices .voice-chapters{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.voices button.voice-chapter{transition:none}}
