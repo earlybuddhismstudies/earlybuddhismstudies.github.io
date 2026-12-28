@@ -350,7 +350,7 @@ def render_request(root, request, bodies, *, draft=False):
     if family == 'concept':
         styles = ['branches-v1.css', 'dictionary.css', 'concept-article.css', 'concept-magazine.css']
     css = '\n'.join(f'<link rel="stylesheet" href="/assets/{asset}">' for asset in styles)
-    scripts = '<script type="module" src="/assets/study-account.js?v=nav-chevron-4"></script>\n<script src="/assets/site-breadcrumb.js?v=nav-chevron-4"></script>\n<script defer src="/assets/site-navigation.js?v=nav-chevron-4"></script>'
+    scripts = '<script type="module" src="/assets/study-account.js?v=nav-menu-5"></script>\n<script src="/assets/site-breadcrumb.js?v=nav-menu-5"></script>\n<script defer src="/assets/site-navigation.js?v=nav-menu-5"></script>'
     common_header = '<header><a href="/index.html">Early Buddhism Studies</a></header>'
     footer = f'<footer class="study-footer"><p><strong>Research status: {status}.</strong> {scope}</p><p>{limitations}</p><a href="/{DIRECTORIES[family]}">All {label}</a></footer>'
     if family == 'concept':
