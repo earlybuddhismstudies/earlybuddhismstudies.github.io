@@ -53,6 +53,13 @@ try{
        return {old,duplicates,invalid,total,viewport:innerWidth,themes:[...document.querySelectorAll('a.theme-entry')].map(a=>shape(getComputedStyle(a,'::after')))};
      })()`);
      assert.deepEqual(state.old,[],path+' legacy right arrows at '+width);
+     if(path==='/dhammapada.html'){
+       const dhp=await evaluate(`(()=>{const entry=document.querySelector('.dhp-study-entry'),register=document.querySelector('.dhp-chapter-register'),notes=document.querySelector('.dhp-project-notes');return {chapters:register?.querySelectorAll('a.dhp-chapter-title').length,sourceLinks:register?.querySelectorAll('.dhp-chapter-sources a').length,grid:getComputedStyle(entry).display,registerBeforeNotes:!!(register?.compareDocumentPosition(notes)&Node.DOCUMENT_POSITION_FOLLOWING),fits:register.scrollWidth<=register.clientWidth+2}})()`);
+       assert.equal(dhp.chapters,26,'Dhammapada chapter destinations');
+       assert.equal(dhp.sourceLinks,52,'Dhammapada source links');
+       assert.equal(dhp.grid,'grid','Dhammapada study action and chevron share a row');
+       assert.ok(dhp.registerBeforeNotes&&dhp.fits,'Dhammapada register before project notes, no horizontal overflow');
+     }
      assert.deepEqual(state.duplicates,[],path+' double arrows at '+width);
      assert.deepEqual(state.invalid,[],path+' malformed chevrons at '+width);
      if(path==='/thematic-studies.html'){assert.ok(state.themes.length>=9);assert.ok(state.themes.every(Boolean));}
