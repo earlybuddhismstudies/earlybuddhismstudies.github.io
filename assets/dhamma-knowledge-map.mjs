@@ -63,7 +63,7 @@ export function mountMap(data,root=document){
  function relationshipTitle(e){return label(e.from)+" "+symbols[e.type]+" "+label(e.to)}
  function renderRoute(){
    const r=getRoute(),view=$("km-route-view"),title=$("km-route-title"),note=$("km-route-note");
-   view.replaceChildren();if(!r){
+   view.replaceChildren();$("km-route-wrap").hidden=!r;if(!r){
      title.textContent="All mapped relationships";note.textContent="Choose a textual formulation to trace its sequence or choose a focus concept to explore the full local network.";return;
    }
    const source=index.sources.get(r.source);title.replaceChildren(link(source.study,source.label));
@@ -112,7 +112,7 @@ export function mountMap(data,root=document){
    const ids=r?[r.source,...edge.sources.filter(s=>s!==r.source)]:edge.sources;
    for(const id of ids){
      const s=index.sources.get(id),li=el("li"),sh=el("h4");sh.append(link(s.study,s.label));const ref=edge.references[id];const exact=el("p","km-note");exact.append(link(ref.href,ref.label));li.append(sh,exact,el("p","",s.note));
-     const links=el("p","km-detail-links");links.append(link(s.study,"Read the study"),link(s.comparison,"Context & comparison"));li.append(links);
+     const links=el("p","km-detail-links");links.append(link(s.comparison,"Context & comparison"));li.append(links);
      if(s.quote?.edges?.includes(edge.id)){
        const d=el("details"),sum=el("summary","","Read a source excerpt");d.append(sum);
        const q=el("div","km-passage"),p=el("p","",s.quote.original);p.lang="pi";
