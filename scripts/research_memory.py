@@ -58,44 +58,55 @@ def legacy_partial_event(r):
     # The first commit matches every recorded revision_blobs value; the second
     # is only a publication snapshot because that record supplied no hashes.
     # The third retains its explicitly declared revision and all eight blobs.
-    pins = {
-        'ethical-purification-indic-tibetan-witness-review-20261228': {
-            'digest': '2e23441e3055bc25044d50738798ad54e73789d91f4f1a857dfb19ce40735505',
-            'revision': 'c49904e477f6fed3c83e92c05085c52ea0112916',
-            'basis': 'Recorded page blobs match the exact introducing commit; no separate review revision was recorded.',
-            'blobs': {
-                'ethical-purification-in-early-buddhism.html': '7ce5730461d8bbdba733a231d7fd545770807eb6',
-                'texts/mn60.html': '2a8191ab6242fe70fd7d45d789500c165b5bcad8',
-                'texts/mn140.html': '8ae111c4fc7b30494285c092679d0dd9eedfcb7b',
-                'study/ethical-purification-witness-review.html': 'c0288feb845fbb838e721bf1a258a1491238461f'
-            }
-        },
-        'ethical-purification-additional-tibetan-quotations-20261228': {
-            'digest': '2d3389b381fe0a35a23edbdbf501789ef1a21dcd88163e336e281dede1648876',
-            'revision': 'f2eb2e8875b5987fca2d4aae5828b98d96c98e19',
-            'basis': 'Exact introducing-commit publication snapshot; no review revision or blobs were recorded.',
-            'blobs': {
-                'ethical-purification-in-early-buddhism.html': '65a4b1139982410bec3b89d3de85b0ef32ca2bed',
-                'texts/mn117.html': '3faf400b4b0878c64b7423baf377f3ac897019ff',
-                'study/ethical-purification-witness-review.html': '6c28f278256c9edca0f4662a4e214d1bba0f24e2'
-            }
-        },
-        'collections-uddana-sanskrit-tibetan-20261228': {
-            'digest': '897c8d682d853ab1c21ae4fa44eeac081262b1b8d57f6f02d7023a623a7bdb27',
-            'revision': '4f6f55a5a3e555c02038d77ff7ace2468b29c63e',
-            'basis': 'All eight recorded dependency blobs verified at the explicit declared revision; no revision was inferred.',
-            'blobs': {
-                '_collections/manifest.json': '6c884b78f8c51f9cd523edf424fbc4321c19ca7e',
-                '_collections/README.md': '73b89ad3000c15946a51d1d9c89deb2b83556a45',
-                '_collections/uddana-sanskrit-tibetan-20261228.json': '9752c527143543d52493aab48aaa6e29645f4fc5',
-                'scripts/check-uddana-sanskrit-tibetan.py': '366c500aaa2c06133814a3e0bf8b90fb55debeb9',
-                'texts/collections/uddana.html': '77265ceeba8fc83a1956f2f2abff71b750869c44',
-                'texts/collections/digha.html': 'e13549e9d9a50649d756f7a2859eb4ef7bc156fc',
-                'texts/collections/majjhima.html': '4cc6f91f8ea40be11ba9ad76e5cc51407ea5fa34',
-                'texts/collections/comparative-collections.html': 'f4a35b987f7968d2b811d4464f78ad452e3d88ba'
-            }
-        }
-    }
+    # The final two retain verified publication snapshots, without inferring review dates.
+    pins = {'ethical-purification-indic-tibetan-witness-review-20261228': {'digest': '2e23441e3055bc25044d50738798ad54e73789d91f4f1a857dfb19ce40735505',
+                                                                    'revision': 'c49904e477f6fed3c83e92c05085c52ea0112916',
+                                                                    'basis': 'Recorded page blobs match the '
+                                                                             'exact introducing commit; no '
+                                                                             'separate review revision was '
+                                                                             'recorded.',
+                                                                    'blobs': {'ethical-purification-in-early-buddhism.html': '7ce5730461d8bbdba733a231d7fd545770807eb6',
+                                                                              'texts/mn60.html': '2a8191ab6242fe70fd7d45d789500c165b5bcad8',
+                                                                              'texts/mn140.html': '8ae111c4fc7b30494285c092679d0dd9eedfcb7b',
+                                                                              'study/ethical-purification-witness-review.html': 'c0288feb845fbb838e721bf1a258a1491238461f'}},
+     'ethical-purification-additional-tibetan-quotations-20261228': {'digest': '2d3389b381fe0a35a23edbdbf501789ef1a21dcd88163e336e281dede1648876',
+                                                                     'revision': 'f2eb2e8875b5987fca2d4aae5828b98d96c98e19',
+                                                                     'basis': 'Exact introducing-commit '
+                                                                              'publication snapshot; no review '
+                                                                              'revision or blobs were recorded.',
+                                                                     'blobs': {'ethical-purification-in-early-buddhism.html': '65a4b1139982410bec3b89d3de85b0ef32ca2bed',
+                                                                               'texts/mn117.html': '3faf400b4b0878c64b7423baf377f3ac897019ff',
+                                                                               'study/ethical-purification-witness-review.html': '6c28f278256c9edca0f4662a4e214d1bba0f24e2'}},
+     'collections-uddana-sanskrit-tibetan-20261228': {'digest': '897c8d682d853ab1c21ae4fa44eeac081262b1b8d57f6f02d7023a623a7bdb27',
+                                                      'revision': '4f6f55a5a3e555c02038d77ff7ace2468b29c63e',
+                                                      'basis': 'All eight recorded dependency blobs verified at '
+                                                               'the explicit declared revision; no revision was '
+                                                               'inferred.',
+                                                      'blobs': {'_collections/manifest.json': '6c884b78f8c51f9cd523edf424fbc4321c19ca7e',
+                                                                '_collections/README.md': '73b89ad3000c15946a51d1d9c89deb2b83556a45',
+                                                                '_collections/uddana-sanskrit-tibetan-20261228.json': '9752c527143543d52493aab48aaa6e29645f4fc5',
+                                                                'scripts/check-uddana-sanskrit-tibetan.py': '366c500aaa2c06133814a3e0bf8b90fb55debeb9',
+                                                                'texts/collections/uddana.html': '77265ceeba8fc83a1956f2f2abff71b750869c44',
+                                                                'texts/collections/digha.html': 'e13549e9d9a50649d756f7a2859eb4ef7bc156fc',
+                                                                'texts/collections/majjhima.html': '4cc6f91f8ea40be11ba9ad76e5cc51407ea5fa34',
+                                                                'texts/collections/comparative-collections.html': 'f4a35b987f7968d2b811d4464f78ad452e3d88ba'}},
+     'ethical-purification-sht-20261228': {'digest': '3ce569f30ad1110fd146c5c4c4ffc66a003951015436f9bca13bbd796aac03ba',
+                                           'revision': 'e3e2772c7ec8b746aae2e3c35229e7a591612a91',
+                                           'basis': 'Exact verified publication snapshot; no review revision or '
+                                                    'blobs were recorded, and no source-review timing is '
+                                                    'inferred.',
+                                           'blobs': {'ethical-purification-in-early-buddhism.html': '441728256fd904da2d6768fad46b62e19482d7d1',
+                                                     'study/ethical-purification-witness-review.html': 'dc06508f247234618e05970b29a3940b770aab5d',
+                                                     'texts/mn60.html': '59d8ef41fbc623f977a722dd7de45bc83aace382'}},
+     'ethical-purification-mn117-print-scans-20261228': {'digest': '213f557e9bf3af1c1fc994e19bdc4bb147eab390d496e5a06578c56271fb887d',
+                                                         'revision': '8b6471ab607c37a5a7b8924c14cdd9c3d83d795c',
+                                                         'basis': 'Exact verified publication snapshot; no '
+                                                                  'review revision or blobs were recorded, and '
+                                                                  'no source-review timing is inferred.',
+                                                         'blobs': {'ethical-purification-in-early-buddhism.html': 'ba1f7870c69c5e20b15feba4563a68a33ba92a3c',
+                                                                   'study/dhammavicaya/index.html': '50640dda2144ef16e895c0601b0f5e1ab14ef722',
+                                                                   'study/ethical-purification-witness-review.html': '9ff4749585c3ac91939fd21466ac2dfe99417a6c',
+                                                                   'texts/mn117.html': '95febfcae49412b4ce15031e359248598858c9ef'}}}
     pin = pins.get(r['id'])
     if not pin or sha256(encode(r).encode()).hexdigest() != pin['digest']:
         return r

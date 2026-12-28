@@ -107,29 +107,33 @@ class Memory(unittest.TestCase):
 
     def historical_partial_events(self):
         path = Path(__file__).resolve().parents[1] / '_research-memory/events.jsonl'
-        ids = {
-            'ethical-purification-indic-tibetan-witness-review-20261228',
-            'ethical-purification-additional-tibetan-quotations-20261228',
-            'collections-uddana-sanskrit-tibetan-20261228'
-        }
+        ids = {'collections-uddana-sanskrit-tibetan-20261228',
+         'ethical-purification-additional-tibetan-quotations-20261228',
+         'ethical-purification-indic-tibetan-witness-review-20261228',
+         'ethical-purification-mn117-print-scans-20261228',
+         'ethical-purification-sht-20261228'}
         rows = [row for line in path.read_text().splitlines()
                 if (row := json.loads(line))['id'] in ids]
         self.assertEqual({row['id'] for row in rows}, ids)
         return rows
 
     def test_partial_checkpoints_preserve_scope_and_rechecks(self):
-        expected = {
-            'ethical-purification-indic-tibetan-witness-review-20261228':
-                ('c49904e477f6fed3c83e92c05085c52ea0112916', None),
-            'ethical-purification-additional-tibetan-quotations-20261228':
-                ('f2eb2e8875b5987fca2d4aae5828b98d96c98e19', {
-                    'ethical-purification-in-early-buddhism.html': '65a4b1139982410bec3b89d3de85b0ef32ca2bed',
-                    'texts/mn117.html': '3faf400b4b0878c64b7423baf377f3ac897019ff',
-                    'study/ethical-purification-witness-review.html': '6c28f278256c9edca0f4662a4e214d1bba0f24e2'
-                }),
-            'collections-uddana-sanskrit-tibetan-20261228':
-                ('4f6f55a5a3e555c02038d77ff7ace2468b29c63e', None)
-        }
+        expected = {'collections-uddana-sanskrit-tibetan-20261228': ('4f6f55a5a3e555c02038d77ff7ace2468b29c63e', None),
+         'ethical-purification-additional-tibetan-quotations-20261228': ('f2eb2e8875b5987fca2d4aae5828b98d96c98e19',
+                                                                         {'ethical-purification-in-early-buddhism.html': '65a4b1139982410bec3b89d3de85b0ef32ca2bed',
+                                                                          'study/ethical-purification-witness-review.html': '6c28f278256c9edca0f4662a4e214d1bba0f24e2',
+                                                                          'texts/mn117.html': '3faf400b4b0878c64b7423baf377f3ac897019ff'}),
+         'ethical-purification-indic-tibetan-witness-review-20261228': ('c49904e477f6fed3c83e92c05085c52ea0112916',
+                                                                        None),
+         'ethical-purification-mn117-print-scans-20261228': ('8b6471ab607c37a5a7b8924c14cdd9c3d83d795c',
+                                                             {'ethical-purification-in-early-buddhism.html': 'ba1f7870c69c5e20b15feba4563a68a33ba92a3c',
+                                                              'study/dhammavicaya/index.html': '50640dda2144ef16e895c0601b0f5e1ab14ef722',
+                                                              'study/ethical-purification-witness-review.html': '9ff4749585c3ac91939fd21466ac2dfe99417a6c',
+                                                              'texts/mn117.html': '95febfcae49412b4ce15031e359248598858c9ef'}),
+         'ethical-purification-sht-20261228': ('e3e2772c7ec8b746aae2e3c35229e7a591612a91',
+                                               {'ethical-purification-in-early-buddhism.html': '441728256fd904da2d6768fad46b62e19482d7d1',
+                                                'study/ethical-purification-witness-review.html': 'dc06508f247234618e05970b29a3940b770aab5d',
+                                                'texts/mn60.html': '59d8ef41fbc623f977a722dd7de45bc83aace382'})}
         for historical in self.historical_partial_events():
             with self.subTest(event=historical['id']):
                 revision, recovered = expected[historical['id']]

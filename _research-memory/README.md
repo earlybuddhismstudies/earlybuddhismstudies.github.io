@@ -4,6 +4,8 @@ The tracked sources and events are permanent across sessions. Generated indexes 
 
 ## Recording a review
 
+Use `open` for incomplete research. Put bibliographic descriptions in `note`, `limits` or `source_descriptions`; `sources` must be actual HTTPS locators or tracked paths. Use the existing `--append` helper and validate the complete proposed ledger before publication; do not create new `partial` or `revision_blobs` records.
+
 Reuse an existing structured catalogue or review when it already documents the result. Otherwise prepare one JSON object outside the repository. Use a unique lowercase id, kind (question, definition, parallel, conclusion, counterevidence or decision), status (open, reviewed or withdrawn), pages (tracked HTML paths with optional anchors), sources (precise HTTPS references or tracked files), note and limits. Include the relevant opposing evidence and edition information. Cite original sources for reviewed claims. Keep the distinction between source text and interpretation explicit. Do not copy restricted text or private data.
 
 From a clean checkout of the exact reviewed revision run
@@ -13,6 +15,26 @@ From a clean checkout of the exact reviewed revision run
     python3 -m unittest discover -s scripts -p test_research_memory.py
 
 The helper derives revision and blobs from Git. Verify the resulting record and commit the appended log using a fresh main head. If working through the GitHub connector, use the same schema with the reviewed commit and the Git blob SHA of each local dependency. Preserve all earlier bytes, refresh on conflicts and verify the resulting workflow. Use a new ID with supersedes pointing to the latest event for corrections and withdrawals. Inspect prior events by ID. A failed workflow reports a problem after push and does not undo the commit.
+
+### Historical provenance normalization
+
+The existing reader preserves six exact historical records through complete
+canonical-record digest guards. It retains all raw ledger bytes and ordinary
+validation. The parallel checkpoint's two omitted local fingerprints are verified
+at its recorded revision. The three early partial-report adapters already in the
+repository are reused unchanged; the SHT and MN 117 print-scan reports additionally
+use exact verified publication snapshots because no review revision or fingerprints
+were supplied. Publication snapshots never establish the timing of source review.
+
+The partial historical reports stay `open`. The derived view retains their former
+status and mixed source strings in `original_status` and `legacy_source_labels`,
+with explicit revision/source-basis fields. Appended open corrections retain the
+same limits in `legacy_status` and `source_descriptions` and attribute the earlier
+coverage statements without claiming fresh primary-text review. The collection
+record keeps all eight pins at its recorded revision, including clearly identified
+metadata and checker dependencies. All historical dependency-change flags remain;
+newer files never silently replace the recorded pins. These repairs do not upgrade
+evidence or create generic acceptance of malformed new records.
 
 ## Reuse
 
