@@ -342,6 +342,20 @@ try{
    await evaluate(`document.querySelector('[data-ebs-night-toggle]').click()`);
  }
  await evaluate(`(()=>{const d=document.querySelector('#dhp-reading-settings details');d.open=true;const c=document.querySelector('#dhp-hide-pali');const prior=c.checked;c.click();const changed=document.querySelector('.chapter:target .verses').classList.contains('hide-pali-text')===!prior;c.click();d.open=false;return changed})()`).then(changed=>assert.ok(changed,'Dhammapada memorization control survives disclosure'));
+ // Every chapter shares the same controls; test every target, not just chapter 1.
+ for(const width of [1440,390]){
+   await call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<600});
+   let verseCount=0;
+   for(let i=1;i<=26;i++){
+     await evaluate(`location.hash='#kap'+${i}`);
+     await until(()=>evaluate(`document.querySelector('.chapter:target')?.id==='kap'+${i} && document.querySelector('#dhp-chapter-picker').value==='#kap'+${i}`),'Dhammapada chapter '+i);
+     const state=await evaluate(`(()=>{const c=document.querySelector('.chapter:target'),rr=document.querySelector('#dhp-reading-settings').getBoundingClientRect(),boxes=[...c.querySelectorAll('section:has(>.verse-columns)')];
+       return {count:boxes.length,title:!!c.querySelector('h1'),fits:boxes.every(x=>{const r=x.getBoundingClientRect();return r.width>0&&r.left>=-1&&r.right<=(${width}>=1180?rr.left+1:innerWidth+1)&&x.scrollWidth<=x.clientWidth+2})};})()`);
+     assert.ok(state.count>0&&state.title&&state.fits,'Dhammapada chapter '+i+' '+width+'px '+JSON.stringify(state));verseCount+=state.count;
+   }
+   assert.equal(verseCount,423,'Dhammapada total visible verses across all chapters');
+   console.log('All 26 Dhammapada chapters / 423 verses fit at '+width+'px');
+ }
  // Check the chapter exercise and real vocabulary modes, not only their shell.
  await call('Page.navigate',{url:base+'/dhammapada-study.html#vagga-practice'});
  await until(()=>evaluate(`document.querySelector('#vp-board')?.children.length===26 && !!document.querySelector('.dhp-context-rail')`),'Chapter-order practice');
@@ -359,6 +373,11 @@ try{
  await until(()=>evaluate(`document.querySelector('#word')?.textContent.trim() && document.querySelector('#dhp-study-management')`),'Dhammapada vocabulary loaded');
  assert.ok(await evaluate(`(()=>{document.querySelector('#card').click();return !document.querySelector('#answer').hidden&&!document.querySelector('#again').disabled})()`),'Dhammapada vocabulary reveal and grading');
  assert.ok(await evaluate(`(()=>{const modes=['grammarPractice','reverse','cloze'];return modes.every(id=>{const d=document.getElementById(id);d.open=true;return d.querySelector('button').getClientRects().length>0})})()`),'All three additional vocabulary practice modes remain available');
+ assert.ok(await evaluate(`(()=>{document.querySelector('#easy').click();return parseInt(document.querySelector('#stats').textContent)>0})()`),'Dhammapada flashcard grading saves a mastered word in test profile');
+ for(const [start,reveal,rate] of [['gramStart','gramReveal','gramRate'],['revStart','revReveal','revRate'],['clozeStart','clozeReveal','clozeRate']]){
+   assert.ok(await evaluate(`(()=>{document.getElementById('${start}').click();const b=document.getElementById('${reveal}');if(b.hidden)return false;b.click();return !document.getElementById('${rate}').hidden})()`),'Dhammapada practice reveal '+reveal);
+ }
+
  console.log('Dhammapada vocabulary and chapter-order exercise PASS interactions and responsive layout');
  // Read-only content panels must remain open in both day and night mode.
  const readingRegisters=[

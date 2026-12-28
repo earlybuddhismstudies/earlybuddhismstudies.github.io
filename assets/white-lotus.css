@@ -378,7 +378,7 @@ body.ps-shell .ebs-section-nav-list>a:is([hidden],.hidden){display:none!importan
 /* EBS navigation chevrons. The same 8px bronze chevron as the homepage,
    both for generated directory links and for identified legacy decorative
    markers. Do not select ordinary textual links or scholarly arrow notation. */
-body.ps-shell :is(a.theme-entry,.atlas-links>a,.atlas-section>a.discovery-action,#path-reference nav a,.concept-article-page .research-links a,.dhp-study-entry,.dhp-chapter-title)::after,
+body.ps-shell :is(a.theme-entry,.atlas-links>a,.atlas-section>a.discovery-action,#path-reference nav a,.concept-article-page .research-links a,.dhp-study-entry,.dhp-chapter-title,#home>a.practice-link)::after,
 body.ps-shell:not(.discovery-home) .wl-rail .wl-group a[href]::after,
 body.ps-shell a .ebs-link-chevron{
  content:"";display:inline-block;box-sizing:border-box;width:8px;height:8px;
@@ -395,12 +395,12 @@ body.ps-shell a.theme-entry>div{flex:1;min-width:0}
 body.ps-shell :is(a.theme-entry,.atlas-links>a,.atlas-section>a.discovery-action)>.ebs-link-chevron,
 body.ps-shell :is(a.theme-entry,.atlas-links>a)>span[aria-hidden=true]{display:none!important}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){
- body.ps-shell :is(a.theme-entry,.atlas-links>a,.atlas-section>a.discovery-action,#path-reference nav a,.concept-article-page .research-links a,.dhp-study-entry,.dhp-chapter-title):is(:hover,:focus-visible)::after,
+ body.ps-shell :is(a.theme-entry,.atlas-links>a,.atlas-section>a.discovery-action,#path-reference nav a,.concept-article-page .research-links a,.dhp-study-entry,.dhp-chapter-title,#home>a.practice-link):is(:hover,:focus-visible)::after,
  body.ps-shell:not(.discovery-home) .wl-rail .wl-group a:is(:hover,:focus-visible)::after,
  body.ps-shell a:is(:hover,:focus-visible) .ebs-link-chevron{transform:translateX(3px) rotate(45deg)}
 }
 @media(prefers-reduced-motion:reduce){
- body.ps-shell :is(a.theme-entry,.atlas-links>a,.atlas-section>a.discovery-action,#path-reference nav a,.concept-article-page .research-links a,.dhp-study-entry,.dhp-chapter-title)::after,
+ body.ps-shell :is(a.theme-entry,.atlas-links>a,.atlas-section>a.discovery-action,#path-reference nav a,.concept-article-page .research-links a,.dhp-study-entry,.dhp-chapter-title,#home>a.practice-link)::after,
  body.ps-shell:not(.discovery-home) .wl-rail .wl-group a[href]::after,
  body.ps-shell a .ebs-link-chevron{transition:none}
 }
@@ -776,9 +776,9 @@ body.ps-shell.ps-dhp :is(#dhp-study-guide,#dhp-audio-library,#dhp-sources,#dhp-p
 body.ps-shell.ps-dhp #dhp-audio-library .personal-audio-panel{background:transparent!important;border:0!important;box-shadow:none!important;padding:.4rem 0 0!important;margin:0!important}
 body.ps-shell.ps-dhp #dhp-audio-library .personal-audio-panel h2{display:none}
 body.ps-shell.ps-dhp .vp-board{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
-body.ps-shell.ps-dhp .vp-tile{min-height:44px;font:400 1rem/1.4 Georgia,serif;overflow-wrap:anywhere}
+body.ps-shell.ps-dhp #vagga-practice .vp-tile{min-height:44px!important;font:400 1rem/1.4 Georgia,serif!important;overflow-wrap:anywhere}
 body.ps-shell.ps-dhp .vp-actions{border-top:1px solid var(--ps-rule);padding:12px 0;gap:8px;align-items:center}
-body.ps-shell.ps-dhp .vp-actions button{min-height:44px}
+body.ps-shell.ps-dhp #vagga-practice .vp-actions button{min-height:44px!important}
 body.ps-shell.ps-dhp .dhp-vocab-jumps{display:none}
 body.ps-shell.ps-dhp #dhp-flashcards{border:0!important;background:none!important;box-shadow:none!important;margin:1.15rem 0 1.65rem!important;padding:0!important;min-width:0}
 body.ps-shell.ps-dhp #dhp-flashcards #stats{font-weight:600;margin:.25rem 0 .4rem;color:var(--ps-fg)}
@@ -809,3 +809,9 @@ body.ps-shell.ps-dhp.ps-focus .dhp-vocab-jumps{display:flex}
 body.ps-shell.ps-dhp .dhp-vocab-jumps{flex-wrap:wrap;gap:.3rem .9rem;margin:.5rem 0 1rem;padding:0}
 body.ps-shell.ps-dhp .dhp-vocab-jumps a{display:inline-flex;align-items:center;min-height:38px;color:var(--ps-gold);text-decoration:underline;text-underline-offset:3px}
 @media(max-width:420px){body.ps-shell.ps-dhp #dhp-flashcards #actions{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Use the same readable action rows as the Dhammapada overview. */
+body.ps-shell.ps-dhp #home>a.practice-link{display:grid!important;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto;gap:.2rem .8rem;align-items:center;padding:1rem 0!important}
+body.ps-shell.ps-dhp #home>a.practice-link strong{font:400 clamp(23px,2.4vw,30px)/1.2 var(--wl-face,Georgia,serif)!important;grid-column:1}
+body.ps-shell.ps-dhp #home>a.practice-link small{grid-column:1}
+body.ps-shell.ps-dhp #home>a.practice-link::after{grid-column:2;grid-row:1/3;justify-self:end;align-self:center;margin-inline:0 6px}
