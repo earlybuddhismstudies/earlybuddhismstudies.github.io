@@ -1,0 +1,876 @@
+{
+  "date": "2026-12-28",
+  "status": "bounded original-language comparison; not complete collation",
+  "prior_record": "_collections/uddana-inventory-20261228.json",
+  "sources": {
+    "cbeta_revision": "7a838f655fbcc8232caccf9c155857e658452779",
+    "t99_sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+    "t100_sha256": "b877128ea12518590ae0d1f1b14abea26ea7ea7e862c236fe12b7c40899d9ab5",
+    "pali_sqlite_sha256": "582c49ef7398895282cc4578a9503bd76e3bd97bdd407822bc9d5e4505414039",
+    "sc_data_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+    "parallel_index_sha256": "57b3e526e83741cf3281b6244ae33d0e1e89344f905846f3737903a3e5d37d5f"
+  },
+  "method": "Retrieve numbered prose and verses directly from version-pinned EBS original-language source witnesses; inspect adjacent T100 closing list and selected matching/distinguishing motifs, check Pali locators and exact full metadata independently. No external retrieval. T99 sequences compared against increasing received numbers. Source XML element IDs are inclusive first/last inspected unit boundaries, not exact line ranges for each motif.",
+  "blocks": [
+    {
+      "t100_range": "23–32",
+      "t100_summary_xml_id": "lgT02p0384b1001",
+      "t99_sequence": [
+        "sa1084",
+        "sa1085",
+        "sa1086",
+        "sa1087",
+        "sa1088",
+        "sa1089",
+        "sa1090",
+        "sa1091",
+        "sa1092",
+        "sa1093"
+      ],
+      "registered_pali_sequence": [
+        "sn4.9",
+        "sn4.10",
+        "sn4.15",
+        "sn4.7",
+        "sn4.11",
+        "sn4.6",
+        "sn4.13",
+        "sn4.23",
+        "sn4.25",
+        "sn4.3"
+      ],
+      "pali_chapter_summary_loci": [
+        "SN 4.10:7.0–4",
+        "SN 4.20:6.0–4",
+        "SN 4.25:26.0–5"
+      ],
+      "pairs": [
+        {
+          "sa2": "sa-2.23",
+          "sa": "sa1084",
+          "registered_full_sn": "sn4.9",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0284b2005",
+              "pT02p0284c0801"
+            ],
+            "T100": [
+              "pT02p0381a2703",
+              "pT02p0381b1101"
+            ]
+          },
+          "comparison": "short life and urgent practice",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.24",
+          "sa": "sa1085",
+          "registered_full_sn": "sn4.10",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0284c1005",
+              "pT02p0284c2601"
+            ],
+            "T100": [
+              "pT02p0381b1403",
+              "pT02p0381b2701"
+            ]
+          },
+          "comparison": "second short-life dialogue; passing time",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.25",
+          "sa": "sa1086",
+          "registered_full_sn": "sn4.15",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0284c2805",
+              "pT02p0285a1401"
+            ],
+            "T100": [
+              "pT02p0381b2903",
+              "pT02p0381c1401"
+            ]
+          },
+          "comparison": "Māra's snare and mental liberation",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.26",
+          "sa": "sa1087",
+          "registered_full_sn": "sn4.7",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0285a1605",
+              "pT02p0285a2901"
+            ],
+            "T100": [
+              "pT02p0381c1603",
+              "pT02p0382a0401"
+            ]
+          },
+          "comparison": "sleep and freedom from craving's net",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.27",
+          "sa": "sa1088",
+          "registered_full_sn": "sn4.11",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0285b0205",
+              "pT02p0285b1401"
+            ],
+            "T100": [
+              "pT02p0382a0603",
+              "pT02p0382a1801"
+            ]
+          },
+          "comparison": "large rocks and intimidating display",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.28",
+          "sa": "sa1089",
+          "registered_full_sn": "sn4.6",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0285b1605",
+              "pT02p0285c0401"
+            ],
+            "T100": [
+              "pT02p0382a2003",
+              "pT02p0382b1101"
+            ]
+          },
+          "comparison": "huge serpent and fearlessness",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.29",
+          "sa": "sa1090",
+          "registered_full_sn": "sn4.13",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0285c0605",
+              "pT02p0285c2901"
+            ],
+            "T100": [
+              "pT02p0382b1403",
+              "pT02p0382c0701"
+            ]
+          },
+          "comparison": "Māra questions sleeping; different narrative context",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.30",
+          "sa": "sa1091",
+          "registered_full_sn": "sn4.23",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0286a0205",
+              "pT02p0286b2101"
+            ],
+            "T100": [
+              "pT02p0382c0903",
+              "pT02p0383a1704"
+            ]
+          },
+          "comparison": "Godhika and repeated loss of temporary liberation",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.31",
+          "sa": "sa1092",
+          "registered_full_sn": "sn4.25",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0286b2205",
+              "pT02p0287c0601"
+            ],
+            "T100": [
+              "pT02p0383a1903",
+              "pT02p0384a2601"
+            ]
+          },
+          "comparison": "Māra's daughters; related dialogue material",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.32",
+          "sa": "sa1093",
+          "registered_full_sn": "sn4.3",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0287c0705",
+              "pT02p0287c1901"
+            ],
+            "T100": [
+              "pT02p0384a2703",
+              "lgT02p0384b1001"
+            ]
+          },
+          "comparison": "appearance in beautiful and ugly forms; narrative presentation differs",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        }
+      ]
+    },
+    {
+      "t100_range": "33–42",
+      "t100_summary_xml_id": "lgT02p0387c1101",
+      "t99_sequence": [
+        "sa1104",
+        "sa1105",
+        "sa1106",
+        "sa1107",
+        "sa1108",
+        "sa1109",
+        "sa1110",
+        "sa1111",
+        "sa1112",
+        "sa1113"
+      ],
+      "registered_pali_sequence": [
+        "sn11.11",
+        "sn11.13",
+        "sn11.12",
+        "sn11.22",
+        "sn11.24",
+        "sn11.5",
+        "sn11.4",
+        "sn11.19",
+        "sn11.18",
+        "sn11.20"
+      ],
+      "pali_chapter_summary_loci": [
+        "SN 11.10:7",
+        "SN 11.20:10",
+        "SN 11.25:3.0"
+      ],
+      "pairs": [
+        {
+          "sa2": "sa-2.33",
+          "sa": "sa1104",
+          "registered_full_sn": "sn11.11",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0290b1905",
+              "pT02p0290c0301"
+            ],
+            "T100": [
+              "pT02p0384b1203",
+              "pT02p0384b2301"
+            ]
+          },
+          "comparison": "Sakka's seven vows",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.34",
+          "sa": "sa1105",
+          "registered_full_sn": "sn11.13",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0290c0405",
+              "pT02p0290c1801"
+            ],
+            "T100": [
+              "pT02p0384b2403",
+              "pT02p0384c1001"
+            ]
+          },
+          "comparison": "Mahāli asks about Sakka",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.35",
+          "sa": "sa1106",
+          "registered_full_sn": "sn11.12",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0290c2005",
+              "pT02p0291a2512"
+            ],
+            "T100": [
+              "pT02p0384c1103",
+              "pT02p0385a0406"
+            ]
+          },
+          "comparison": "explanation of Sakka's names",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.36",
+          "sa": "sa1107",
+          "registered_full_sn": "sn11.22",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0291a2705",
+              "pT02p0291b2212"
+            ],
+            "T100": [
+              "pT02p0385a0603",
+              "pT02p0385b0214"
+            ]
+          },
+          "comparison": "yakkha and the growth of anger",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.37",
+          "sa": "sa1108",
+          "registered_full_sn": "sn11.24",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0291b2405",
+              "pT02p0291c2705"
+            ],
+            "T100": [
+              "pT02p0385b0403",
+              "pT02p0385c0908"
+            ]
+          },
+          "comparison": "accepting apology; Sakka's admonition",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.38",
+          "sa": "sa1109",
+          "registered_full_sn": "sn11.5",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0291c2905",
+              "pT02p0292b1204"
+            ],
+            "T100": [
+              "pT02p0385c1103",
+              "pT02p0386a1503"
+            ]
+          },
+          "comparison": "victory by good speech",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.39",
+          "sa": "sa1110",
+          "registered_full_sn": "sn11.4",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0292b1405",
+              "pT02p0293a0203"
+            ],
+            "T100": [
+              "pT02p0386a1603",
+              "pT02p0386c0707"
+            ]
+          },
+          "comparison": "Vepacitti in bonds",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.40",
+          "sa": "sa1111",
+          "registered_full_sn": "sn11.19",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0293a0405",
+              "pT02p0293b0807"
+            ],
+            "T100": [
+              "pT02p0386c0903",
+              "pT02p0387a0103"
+            ]
+          },
+          "comparison": "Sakka's reverence toward the teacher",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.41",
+          "sa": "sa1112",
+          "registered_full_sn": "sn11.18",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0293b1005",
+              "pT02p0293c0603"
+            ],
+            "T100": [
+              "pT02p0387a0203",
+              "pT02p0387a2805"
+            ]
+          },
+          "comparison": "reverence toward virtuous renunciants and householders; Chinese summary label / extra Dhamma-reverence prose complicates numbering",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.42",
+          "sa": "sa1113",
+          "registered_full_sn": "sn11.20",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0293c0805",
+              "pT02p0294a1204"
+            ],
+            "T100": [
+              "pT02p0387b0103",
+              "lgT02p0387c1101"
+            ]
+          },
+          "comparison": "Sakka's reverence and the Saṅgha",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        }
+      ]
+    },
+    {
+      "t100_range": "53–62",
+      "t100_summary_xml_id": "lgT02p0395b2101",
+      "t99_sequence": [
+        "sa1226",
+        "sa1227",
+        "sa1228",
+        "sa1229",
+        "sa1231",
+        "sa1230",
+        "sa1232",
+        "sa1233",
+        "sa1234",
+        "sa1235"
+      ],
+      "registered_pali_sequence": [
+        "sn3.1",
+        "sn3.22",
+        "sn3.4",
+        "sn3.5",
+        "sn3.7",
+        "sn3.6",
+        "sn3.19",
+        "sn3.20",
+        "sn3.9",
+        "sn3.10"
+      ],
+      "pali_chapter_summary_loci": [
+        "SN 3.10:6",
+        "SN 3.20:9",
+        "SN 3.25:11"
+      ],
+      "pairs": [
+        {
+          "sa2": "sa-2.53",
+          "sa": "sa1226",
+          "registered_full_sn": "sn3.1",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0334c1305",
+              "pT02p0335b0701"
+            ],
+            "T100": [
+              "pT02p0391c0203",
+              "pT02p0392a1901"
+            ]
+          },
+          "comparison": "young Buddha and the king",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.54",
+          "sa": "sa1227",
+          "registered_full_sn": "sn3.22",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0335b0905",
+              "pT02p0335c1501"
+            ],
+            "T100": [
+              "pT02p0392a2603",
+              "pT02p0392c0205"
+            ]
+          },
+          "comparison": "death of a close relative; mother in T100 versus grandmother in T99/Pāli",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.55",
+          "sa": "sa1228",
+          "registered_full_sn": "sn3.4",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0335c1705",
+              "pT02p0336a2201"
+            ],
+            "T100": [
+              "pT02p0392c0403",
+              "pT02p0393a0101"
+            ]
+          },
+          "comparison": "dearness of oneself and conduct",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.56",
+          "sa": "sa1229",
+          "registered_full_sn": "sn3.5",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0336a2405",
+              "pT02p0336b1801"
+            ],
+            "T100": [
+              "pT02p0393a0203",
+              "pT02p0393a2001"
+            ]
+          },
+          "comparison": "guarding oneself through conduct",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.57",
+          "sa": "sa1231",
+          "registered_full_sn": "sn3.7",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0336c1605",
+              "pT02p0337a1201"
+            ],
+            "T100": [
+              "pT02p0393a2103",
+              "pT02p0393b1801"
+            ]
+          },
+          "comparison": "fish comparison; T100 prose differs from Pāli/T99",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.58",
+          "sa": "sa1230",
+          "registered_full_sn": "sn3.6",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0336b1905",
+              "pT02p0336c1401"
+            ],
+            "T100": [
+              "pT02p0393b1903",
+              "pT02p0393c1101"
+            ]
+          },
+          "comparison": "deer-trap comparison; restraint in prosperity",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.59",
+          "sa": "sa1232",
+          "registered_full_sn": "sn3.19",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0337a1405",
+              "pT02p0337b2201"
+            ],
+            "T100": [
+              "pT02p0393c1203",
+              "pT02p0394a2201"
+            ]
+          },
+          "comparison": "childless rich man whose wealth goes unused",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.60",
+          "sa": "sa1233",
+          "registered_full_sn": "sn3.20",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0337b2405",
+              "pT02p0338a2001"
+            ],
+            "T100": [
+              "pT02p0394a2303",
+              "pT02p0394c2501"
+            ]
+          },
+          "comparison": "childless rich man; the deeds that survive death",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.61",
+          "sa": "sa1234",
+          "registered_full_sn": "sn3.9",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0338a2205",
+              "pT02p0338b1101"
+            ],
+            "T100": [
+              "pT02p0394c2603",
+              "pT02p0395b0301"
+            ]
+          },
+          "comparison": "sacrifices and their value",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.62",
+          "sa": "sa1235",
+          "registered_full_sn": "sn3.10",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0338b1205",
+              "pT02p0338b2801"
+            ],
+            "T100": [
+              "pT02p0395b0403",
+              "lgT02p0395b2101"
+            ]
+          },
+          "comparison": "bonds and stronger forms of attachment",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        }
+      ]
+    },
+    {
+      "t100_range": "122–131",
+      "t100_summary_xml_id": "lgT02p0425c2101",
+      "t99_sequence": [
+        "sa907",
+        "sa908",
+        "sa909",
+        "sa910",
+        "sa911",
+        "sa912",
+        "sa913",
+        "sa914",
+        "sa915",
+        "sa916"
+      ],
+      "registered_pali_sequence": [
+        "sn42.2",
+        "sn42.3",
+        "sn42.5",
+        "sn42.1",
+        "sn42.10",
+        "sn42.12",
+        "sn42.11",
+        "sn42.9",
+        "sn42.7",
+        "sn42.8"
+      ],
+      "pali_chapter_summary_loci": [
+        "SN 42.13:33.0–4"
+      ],
+      "pairs": [
+        {
+          "sa2": "sa-2.122",
+          "sa": "sa907",
+          "registered_full_sn": "sn42.2",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0227a0204",
+              "pT02p0227b0805"
+            ],
+            "T100": [
+              "pT02p0420a0704",
+              "pT02p0420b0805"
+            ]
+          },
+          "comparison": "actor and belief about favorable rebirth",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.123",
+          "sa": "sa908",
+          "registered_full_sn": "sn42.3",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0227b1004",
+              "pT02p0227c1011"
+            ],
+            "T100": [
+              "pT02p0420b1004",
+              "pT02p0420c0806"
+            ]
+          },
+          "comparison": "warrior and the ethical quality of intention",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.124",
+          "sa": "sa909",
+          "registered_full_sn": "sn42.5",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0227c1204",
+              "pT02p0228a0710"
+            ],
+            "T100": [
+              "pT02p0420c1004",
+              "pT02p0421a0905"
+            ]
+          },
+          "comparison": "horse trainer: gentle, harsh and combined modes of teaching; NOT the battle-horse rider discourse SN42.5",
+          "assessment": "registered link contradicted by distinctive content; compare AN 4.111 and SĀ 923"
+        },
+        {
+          "sa2": "sa-2.125",
+          "sa": "sa910",
+          "registered_full_sn": "sn42.1",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0228a1004",
+              "pT02p0228b0203"
+            ],
+            "T100": [
+              "pT02p0421a1104",
+              "pT02p0421b0908"
+            ]
+          },
+          "comparison": "bad disposition and forbearance; path in Chinese vs unremoved greed, hate and delusion in Pāli",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.126",
+          "sa": "sa911",
+          "registered_full_sn": "sn42.10",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0228b0404",
+              "pT02p0228c1316"
+            ],
+            "T100": [
+              "pT02p0421b1104",
+              "pT02p0421c2215"
+            ]
+          },
+          "comparison": "monastics and accepting gold and silver",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.127",
+          "sa": "sa912",
+          "registered_full_sn": "sn42.12",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0228c1504",
+              "pT02p0229c0111"
+            ],
+            "T100": [
+              "pT02p0421c2404",
+              "pT02p0422c1610"
+            ]
+          },
+          "comparison": "two extremes and acquisition/use of wealth",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.128",
+          "sa": "sa913",
+          "registered_full_sn": "sn42.11",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0229c0304",
+              "pT02p0230a2914"
+            ],
+            "T100": [
+              "pT02p0422c1804",
+              "pT02p0423b1213"
+            ]
+          },
+          "comparison": "origin of suffering related to affection and desire",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.129",
+          "sa": "sa914",
+          "registered_full_sn": "sn42.9",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0230b0304",
+              "pT02p0230c1411"
+            ],
+            "T100": [
+              "pT02p0423b1404",
+              "pT02p0424a0313"
+            ]
+          },
+          "comparison": "famine and accusation that renunciants harm families",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.130",
+          "sa": "sa915",
+          "registered_full_sn": "sn42.7",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0230c1604",
+              "pT02p0231c0204"
+            ],
+            "T100": [
+              "pT02p0424a0504",
+              "pT02p0424c1204"
+            ]
+          },
+          "comparison": "field analogy and differing audience receptivity",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        },
+        {
+          "sa2": "sa-2.131",
+          "sa": "sa916",
+          "registered_full_sn": "sn42.8",
+          "source_xml_element_bounds": {
+            "T99": [
+              "pT02p0231c0304",
+              "pT02p0232b2206"
+            ],
+            "T100": [
+              "pT02p0424c1404",
+              "lgT02p0425c2101"
+            ]
+          },
+          "comparison": "critique of the Nigaṇṭha doctrine about preponderance of evil deeds",
+          "assessment": "recognizable content/motif correspondence; not full collation"
+        }
+      ]
+    }
+  ],
+  "key_findings": [
+    {
+      "finding": "All four Chinese windows share ten recognizable discourse units between T99 and T100; three have identical received order; one (Pasenadi) has adjacent transposition of the fish and deer discourses. Of forty candidate full-SN matches, 39 have recognizable correspondence at motif level and one is substantively contradicted by the source. This does not certify 39 full parallels.",
+      "evidence": [
+        "SĀ-2 23–32 / SĀ 1084–1093",
+        "SĀ-2 33–42 / SĀ 1104–1113",
+        "SĀ-2 53–62 / SĀ 1226–1235",
+        "SĀ-2 122–131 / SĀ 907–916"
+      ]
+    },
+    {
+      "finding": "Fish before deer in T100, deer before fish in T99. T100 list explicitly orders the two comparisons; SN 3.7:3.4 and SN 3.6:3.4 distinguish fish and deer. The prose of SĀ-2 57 differs from SĀ 1231 and SN 3.7, making verse motifs particularly important.",
+      "evidence": [
+        "T II 395b21 list",
+        "SĀ-2 57 at T II 393a21ff.; SĀ 1231 at T II 336c16ff.; SN 3.7:3.4",
+        "SĀ-2 58 at T II 393b19ff.; SĀ 1230 at T II 336b19ff.; SN 3.6:3.4"
+      ]
+    },
+    {
+      "finding": "Correction to the restricted index: SĀ 909 and SĀ-2 124 describe horse training through three modes, corresponding strikingly to AN 4.111:1–4 and SĀ 923 (a near-duplicate in T99). SN 42.5 concerns a cavalryman and repeats the combat/rebirth pattern of SN 42.3, not three modes of training. Preserve source metadata but flag disputed full links and candidate additional cross-Nikāya relationships; do not silently overwrite imported sc-data.",
+      "evidence": [
+        "SĀ 909 T II 227c12–228a07",
+        "SĀ-2 124 T II 420c10–421a09",
+        "AN 4.111:1–4",
+        "SĀ 923",
+        "SN 42.5:1–3"
+      ]
+    },
+    {
+      "finding": "Other substantive variation: SĀ-2 41 closing list label is Dhamma reverence, while prose favors reverence toward renunciants and householders; SĀ 1112 contains an abbreviated Dhamma-reverence paragraph and a renewed opening before the latter material. SĀ-2 54 describes mother rather than grandmother. Different labels and numbers are not evidence of arbitrary modern order.",
+      "evidence": [
+        "SĀ-2 41/42, T II 387a–c",
+        "SĀ 1112 T II 293b10ff.",
+        "SN 11.18",
+        "SĀ-2 54, SĀ 1227, SN 3.22"
+      ]
+    },
+    {
+      "finding": "SN 4, SN 11 and SN 3 candidates span all three present Pāli chapters; SN 42 window has nine recognizable counterparts in its single 13-text chapter plus the AN-type horse-trainer discourse. SN 42.4, .5, .6 and .13 do not have a verified corresponding item in that specific window; this is not evidence of absence elsewhere. No four-truths macro-order is implied. Combining with SN 5, four of five Chinese windows have the same T99/T100 motif order, one has an adjacent swap. SN 5 alone of these five is a checked whole-Pāli-chapter membership match."
+    }
+  ],
+  "limits": "Purposive short-window sample; neither exhaustive Chinese summary catchword glosses nor full Pāli/Chinese collation or systematic verification of all imported parallel links. Ambiguous names, condensed lists and intra-unit repetitions remain. No independent specialist review, claimed canonical priority, reconstructed archetype, or macrostructural proof. Sanskrit/Tibetan and Vinaya uddānas remain to investigate."
+}
