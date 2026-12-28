@@ -1,6 +1,6 @@
 # Vinaya and Ethical Purification
 
-The seven complete study pages are generated from `study.json` and the editable
+The eight study pages are generated from `study.json` and the editable
 HTML fragments in `content/`. These files are the canonical content and metadata.
 Edit them rather than the generated pages, then run from the repository root:
 
@@ -21,7 +21,7 @@ anchors; the final check should always run without this flag.
 - `content/overview.html` contains the overview and its source-coverage and
   Connections sections. Keep its `<!-- VINAYA_CHAPTERS -->` marker: the generator
   inserts the visible chapter directory there.
-- The six chapter fragments contain their complete articles, with explicit,
+- The seven chapter fragments contain their complete articles, with explicit,
   stable heading IDs. Their final Sources and scope and Connections sections are
   supplied by `study.json`.
 - The manifest controls page titles, descriptions, leads, reading order, summaries,
@@ -54,6 +54,18 @@ Publication is dated 24 December 2026. The underlying comparative reports were
 reviewed on 20 December 2026. This web reorganization does not claim a new exhaustive
 corpus review. The live publication, shared navigation, illustration registry,
 research findings, and source-context record are maintained separately.
+
+## Community, guidance, and seclusion — 28 December 2026
+
+The seventh chapter adds a bounded direct review of teacher duties, dependence,
+forest exceptions, and their relation to non-forced collectedness. Its review
+metadata is in `research/community-seclusion-review.json`. The new chapter has
+its own publication/review dates and source-context anchor in `study.json`;
+earlier chapters retain their original publication history. Chapter count and
+navigation are derived from the manifest, with unique page keys and paths.
+Neither a forest exception nor legal independence certifies jhāna or completed
+purification. Earlier Chinese discourse comparisons are reused at their recorded
+scope; the source audit distinguishes new reading from that reuse.
 
 ## Rāhula primary-text review, 24 December 2026
 
