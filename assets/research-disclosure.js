@@ -3,10 +3,46 @@
 const label = 'AI-assisted · Not expert-reviewed · May contain errors';
 const excluded = new Set(['/', '/account.html', '/search.html', '/project-guide.html', '/about.html']);
 let waitingForConcept = false;
+let contentIndex;
+
+export function formatContentDate(value) {
+  if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return '';
+  const date = new Date(value + 'T00:00:00Z');
+  if (Number.isNaN(date.valueOf()) || date.toISOString().slice(0, 10) !== value) return '';
+  return new Intl.DateTimeFormat('en-GB', {day:'numeric', month:'short', year:'numeric', timeZone:'UTC'}).format(date);
+}
+
+function mountContentDate(path, note) {
+  // A published content date, not the browser time or document.lastModified.
+  if (['/account.html', '/search.html', '/owner-workspace.html'].includes(path)) return;
+  contentIndex ||= fetch('/assets/content-updates.json', {cache:'no-cache'})
+    .then(response => response.ok ? response.json() : null)
+    .catch(() => null);
+  contentIndex.then(index => {
+    const value = index?.schema === 1 ? index.pages?.[path] : null;
+    const label = formatContentDate(value);
+    if (!label || document.querySelector('[data-ebs-content-date]')) return;
+    // Keep the approved research notice and its separator together; pages
+    // without such a notice get one quiet footer line, not a new masthead.
+    const host = note?.isConnected ? note : document.querySelector('p[data-ebs-research-note]');
+    const footer = !host && document.querySelector('main footer, .home-footer, .guide-footer, body > footer, footer');
+    const main = !host && !footer && document.querySelector('main');
+    if (!host && !footer && !main) return;
+    const item = document.createElement(host ? 'span' : 'p');
+    item.className = 'ebs-content-date';
+    item.setAttribute('data-ebs-content-date', '');
+    item.setAttribute('data-no-pali-lookup', '');
+    const time = document.createElement('time');
+    time.dateTime = value;
+    time.textContent = label;
+    item.append('Content updated ', time);
+    (host || footer || main).append(item);
+  });
+}
 
 export function mountResearchDisclosure() {
   const path = location.pathname.replace(/index\.html$/, '');
-  if (excluded.has(path) || /^\/pali\/(?:study|vocabulary|inflections)\//.test(path)) return null;
+  if (excluded.has(path) || /^\/pali\/(?:study|vocabulary|inflections)\//.test(path)) { mountContentDate(path, null); return null; }
   const existing = document.querySelector('[data-ebs-research-note]');
 
   // A preliminary concept may replace its original title during startup.
@@ -29,7 +65,7 @@ export function mountResearchDisclosure() {
 
   const heading = [...document.querySelectorAll('main h1, .home-shell h1, .world-shell h1, .text-shell h1, article h1')]
     .find(node => !node.closest('aside, nav, form, dialog, [hidden]'));
-  if (!heading) return null;
+  if (!heading) { mountContentDate(path, null); return null; }
   const note = existing || document.createElement('p');
   if (!existing) {
   note.className = 'ebs-research-note';
@@ -49,5 +85,6 @@ export function mountResearchDisclosure() {
   const subtitle = heading.nextElementSibling;
   const anchor = subtitle?.matches(subtitleSelector) && subtitle.textContent.trim() ? subtitle : heading;
   if (anchor.nextElementSibling !== note) anchor.after(note);
+  mountContentDate(path, note);
   return note;
 }

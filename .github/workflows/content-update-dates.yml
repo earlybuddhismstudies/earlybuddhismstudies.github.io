@@ -1,0 +1,99 @@
+name: EBS content update dates
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**/*.html'
+      - 'assets/voices-of-awakening.js'
+      - 'assets/dhamma-knowledge-map.json'
+      - 'assets/similes/register.json'
+      - 'pali/vocabulary/**/*.json'
+      - 'pali/inflections/data/*.json'
+      - 'pali/study/*-data.js'
+      - 'pali/study/guided-lessons*.js'
+      - 'pali/study/*-source-*.js'
+      - 'pali/study/*-word-banks.js'
+      - 'pali/study/lesson-chapter-*.js'
+      - 'pali/study/lesson-exercise-*.js'
+      - 'pali/study/lesson-foundation-*.js'
+      - 'pali/study/reading-notes.js'
+      - 'pali/study/curriculum.js'
+      - 'pali/study/intermediate-workshops.js'
+      - 'pali/study/passages.json'
+      - 'pali/study/verses.json'
+      - 'scripts/content_update_dates.py'
+      - 'scripts/test_content_update_dates.py'
+      - 'scripts/test_content_dates_browser.mjs'
+      - 'assets/research-disclosure.*'
+      - '.github/workflows/content-update-dates.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: ebs-content-update-dates
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Test date semantics and history
+        run: python3 -m unittest discover -s scripts -p test_content_update_dates.py
+      - name: Generate the index from the current main checkout
+        id: update
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git checkout -B content-update-dates origin/main
+            python3 scripts/content_update_dates.py
+            # Initial rollout only: flush old public presentation entry keys.
+            # The existing verified cache/template workflows own later releases.
+            if grep -Fq "VERSION = 'content-date-24'" scripts/refresh_navigation_cache.py && ! grep -Fq 'site-navigation.js?v=content-date-24' index.html; then
+              python3 scripts/refresh_navigation_cache.py
+            fi
+            if git diff --quiet; then
+              echo "No editorial date changed."
+              exit 0
+            fi
+            git add -u
+            git diff --cached --check
+            git commit -m 'Refresh verified editorial content dates and cache references'
+            if git push origin HEAD:main; then
+              echo "published=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            git reset --hard origin/main
+            sleep "$attempt"
+          done
+          echo "Concurrent main changes prevented a fast-forward date update."
+          exit 1
+      - name: Identify implementation changes requiring a browser check
+        id: smoke
+        env:
+          BEFORE: ${{ github.event.before }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" = workflow_dispatch ] || ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null || ! git diff --quiet "$BEFORE" HEAD -- assets/research-disclosure.js assets/research-disclosure.css scripts/test_content_dates_browser.mjs .github/workflows/content-update-dates.yml; then
+            echo "needed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Verify the discreet date in representative reading layouts
+        if: steps.smoke.outputs.needed == 'true'
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/ebs-content-date-http.log 2>&1 &
+          node scripts/test_content_dates_browser.mjs http://127.0.0.1:8765 google-chrome
+      - name: Request Pages build for the generated date index
+        if: success() && steps.update.outputs.published == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"

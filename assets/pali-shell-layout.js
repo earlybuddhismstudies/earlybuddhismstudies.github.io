@@ -4,7 +4,7 @@ const presentationVersion = fallback => /^[A-Za-z0-9][A-Za-z0-9._-]{0,100}$/.tes
 const {decorate,siteSections,siteCurrent,flower} = await import('./white-lotus.js?v=' + presentationVersion('masthead-alphabet-9') + '-style-audit-17');
 const {mountEditorialDividers} = await import('./editorial-dividers.mjs?v=single-rule-23');
 const {mountHeaderTools} = await import('./header-tools.mjs?v=preferences-1');
-const {mountResearchDisclosure} = await import('./research-disclosure.js?v=' + presentationVersion('3') + '-style-audit-17');
+const {mountResearchDisclosure} = await import('./research-disclosure.js?v=' + presentationVersion('3') + '-content-date-24');
 const paths={
  flower:'M12 19Q3 16 3 8Q9 8 12 14Q15 8 21 8Q21 16 12 19ZM12 14Q8 8 12 3Q16 8 12 14ZM12 19H5M12 19H19',
  wheel:'M12 2a10 10 0 1 1 0 20 10 10 0 1 1 0-20M12 9.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 1 1 0-5M12 2v7.5M12 14.5V22M2 12h7.5M14.5 12H22M5 5l5.2 5.2M13.8 13.8 19 19M5 19l5.2-5.2M13.8 10.2 19 5',
@@ -125,7 +125,7 @@ function mount(){
    const link=document.createElement('link');link.rel='stylesheet';link.href=dividerVersion;document.head.append(link);
  }
  const theme=document.createElement('link');theme.rel='stylesheet';theme.href='/assets/white-lotus.css?v=' + presentationVersion('warm-rail-1') + '-single-rule-23';document.head.append(theme);
- const disclosureHref='/assets/research-disclosure.css?v=' + presentationVersion('1') + '-style-audit-17';
+ const disclosureHref='/assets/research-disclosure.css?v=' + presentationVersion('1') + '-content-date-24';
  let disclosureStyle=document.querySelector('link[rel="stylesheet"][href="'+disclosureHref+'"]');
  if(!disclosureStyle){disclosureStyle=document.createElement('link');disclosureStyle.rel='stylesheet';disclosureStyle.href=disclosureHref;document.head.append(disclosureStyle);}
  if(path.startsWith('/dhammapada'))body.classList.add('ps-dhp');

@@ -33,3 +33,28 @@ p.ebs-research-note a:focus-visible {
 /* Keep the title, subtitle and disclosure together. The next editorial
    section, rather than the note, owns the spacing that follows. */
 html body.ps-shell :is(h1,p,.ebs-page-subtitle,#subtitle,.subtitle,.concept-description,.ts-lead,.lead,.intro,.description,.article-subtitle,.guide-subtitle,.faq-subtitle,.history-subtitle,.path-hub-lead,.voices-lead,.legacy-description):has(+p.ebs-research-note){margin-bottom:.25rem!important}
+
+/* The date is informational, not another navigation link or section. */
+.ebs-content-date {
+  color: var(--ebs-muted, #65594d) !important;
+  font: 400 .875rem/1.5 var(--ebs-sans, system-ui, sans-serif) !important;
+  letter-spacing: normal !important;
+  text-transform: none !important;
+  background: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+.ebs-research-note > .ebs-content-date {
+  display: inline-block;
+  margin-inline-start: .45em;
+  white-space: nowrap;
+}
+.ebs-research-note > .ebs-content-date::before {
+  content: "·";
+  margin-inline-end: .45em;
+}
+p.ebs-content-date { margin: .4rem 0 0 !important; padding: 0 !important; }
+@media (max-width: 600px) {
+  .ebs-research-note > .ebs-content-date { display: block; margin-inline-start: 0; }
+  .ebs-research-note > .ebs-content-date::before { content: none; }
+}

@@ -136,7 +136,7 @@ if (ebsConceptPage) {
 }
 
 // Shared across research pages, collections and the language studio.
-import('/assets/pali-shell.js?v=' + (ebsConceptPage ? ebsTemplateAssetVersion + '-single-rule-23' : 'single-rule-23')).catch(console.warn);
+import('/assets/pali-shell.js?v=' + (ebsConceptPage ? ebsTemplateAssetVersion + '-content-date-24' : 'content-date-24')).catch(console.warn);
 
 /* Source quotations: keep citation and translation credit together below the text. */
 function ebsSourceQuoteFooters(){
@@ -163,7 +163,7 @@ import('/assets/path-references.js?v=dn4-study-1').catch(console.warn);
 }
 
 // Always run even if an older cached navigation entrypoint already mounted the shell.
-import('/assets/research-feedback.mjs?v=single-rule-23').catch(console.warn);
+import('/assets/research-feedback.mjs?v=content-date-24').catch(console.warn);
 
 
 // One source-passage renderer across all editorial page families and dynamic fragments.
