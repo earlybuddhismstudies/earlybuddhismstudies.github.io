@@ -86,8 +86,8 @@
       "id": "panna",
       "term": "Paññā",
       "label": "Wisdom / discernment",
-      "definition": "Understanding suffering, its origin, cessation and the path, among other contextual characterizations; not interchangeable with consciousness.",
-      "definitionRefs": "MN 43 · MĀ 211 · DN 4:22.1",
+      "definition": "Understanding suffering, its origin, cessation and the path, and (in the Tibetan Mahākauṣṭhila quotation) wholesome and unwholesome qualities and dependent arising; not interchangeable with consciousness.",
+      "definitionRefs": "MN 43 · MĀ 211 · D 4094 nyu 81a4–81b4 · DN 4:22.1",
       "href": "/study/panna/index.html",
       "definitions": "/study/panna/index.html#definitions"
     },
@@ -4625,6 +4625,62 @@
           "href": "https://suttacentral.net/sa281/lzh/sct"
         }
       }
+    },
+    {
+      "id": "panna-discerns-kusala",
+      "from": "panna",
+      "to": "kusala",
+      "type": "discernment",
+      "statement": "Understanding wholesome qualities as they are is one element of wisdom in the Tibetan quotation.",
+      "limit": "One definition-witness, not a claim that the entire eightfold path is grouped under wisdom.",
+      "sources": [
+        "up9-008-wisdom"
+      ],
+      "references": {
+        "up9-008-wisdom": {
+          "label": "D 4094 nyu 81a5–6",
+          "href": "https://github.com/Esukhia/derge-tengyur/blob/174653137d62af481f53c6ae3dc842bf8629323e/text/147_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%89%E0%BD%B4.txt#L1274-L1282"
+        }
+      }
+    },
+    {
+      "id": "panna-discerns-akusala",
+      "from": "panna",
+      "to": "akusala",
+      "type": "discernment",
+      "statement": "Understanding unwholesome qualities as they are is another element of the same wisdom definition.",
+      "limit": "One definition-witness, not a claim that the entire eightfold path is grouped under wisdom.",
+      "sources": [
+        "up9-008-wisdom"
+      ],
+      "references": {
+        "up9-008-wisdom": {
+          "label": "D 4094 nyu 81a5–6",
+          "href": "https://github.com/Esukhia/derge-tengyur/blob/174653137d62af481f53c6ae3dc842bf8629323e/text/147_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%89%E0%BD%B4.txt#L1274-L1282"
+        }
+      }
+    },
+    {
+      "id": "sila-supports-sammaditthi",
+      "from": "sila",
+      "to": "sammaditthi",
+      "type": "support",
+      "statement": "Ethical conduct supports right view for its fruition as liberation.",
+      "limit": "One of five supports; neither listing by itself establishes a rigid chronology.",
+      "sources": [
+        "mn43-view-supports",
+        "ma211-view-supports"
+      ],
+      "references": {
+        "mn43-view-supports": {
+          "label": "MN 43:14.1–4; AN 5.25:1–2",
+          "href": "https://suttacentral.net/mn43/pli/ms#14.3"
+        },
+        "ma211-view-supports": {
+          "label": "MĀ 211 · T I 791a05–13",
+          "href": "https://suttacentral.net/ma211"
+        }
+      }
     }
   ],
   "sources": [
@@ -5153,6 +5209,33 @@
       "original": "https://suttacentral.net/sa713/lzh/sct",
       "comparison": "/study/bojjhanga/index.html#def-fourteen",
       "note": "The fourteenfold formulation explicitly distinguishes discerning skillful and unskillful qualities and exertion to abandon the unskillful and foster the skillful. This route maps those two pairs, rather than asserting that all dhammavicaya is exhausted by ethical discernment."
+    },
+    {
+      "id": "up9-008-wisdom",
+      "label": "Mahākauṣṭhila discourse quotation · Wisdom",
+      "study": "/study/panna/index.html#tibetan-ethical-discernment",
+      "ref": "D 4094 nyu 81a4–81b4",
+      "original": "https://github.com/Esukhia/derge-tengyur/blob/174653137d62af481f53c6ae3dc842bf8629323e/text/147_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%89%E0%BD%B4.txt#L1274-L1282",
+      "comparison": "/study/panna/index.html#PAN-R001",
+      "note": "Directly inspected Derge electronic quotation; explicit wisdom definition includes wholesome and unwholesome qualities and dependent arising. Later commentator's own doctrine excluded; printed-edition collation remains open."
+    },
+    {
+      "id": "mn43-view-supports",
+      "label": "MN 43 · Supports for right view",
+      "study": "/study/sammaditthi/index.html#def-supports",
+      "ref": "MN 43:14.1–4; AN 5.25:1–2",
+      "original": "https://suttacentral.net/mn43/pli/ms#14.3",
+      "comparison": "/study/sammaditthi/index.html#reader-section-1",
+      "note": "Conduct is one of five supports of right view for its fruition as mind- and wisdom-liberation; this does not establish a fixed sequence."
+    },
+    {
+      "id": "ma211-view-supports",
+      "label": "MĀ 211 · Supports for right view",
+      "study": "/study/sammaditthi/index.html#def-supports",
+      "ref": "MĀ 211 · T I 791a05–13",
+      "original": "https://suttacentral.net/ma211",
+      "comparison": "/study/sammaditthi/index.html#reader-section-1",
+      "note": "MĀ 211 lists truth, conduct, extensive learning, calm and insight as supports. Truth differs from the Pāli discussion; no harmonization."
     }
   ],
   "routes": [
@@ -6257,6 +6340,39 @@
         "factor-passaddhi-bojjhanga",
         "factor-samadhi-bojjhanga",
         "factor-upekkha-bojjhanga"
+      ]
+    },
+    {
+      "id": "wisdom-ethical-discernment-up",
+      "label": "Wisdom discerns wholesome and unwholesome qualities",
+      "source": "up9-008-wisdom",
+      "nodes": [
+        "panna",
+        "kusala",
+        "akusala"
+      ],
+      "kind": "network",
+      "edges": [
+        "panna-discerns-kusala",
+        "panna-discerns-akusala"
+      ]
+    },
+    {
+      "id": "sila-supports-right-view-mn43",
+      "label": "Conduct supports right view (MN 43)",
+      "source": "mn43-view-supports",
+      "nodes": [
+        "sila",
+        "sammaditthi"
+      ]
+    },
+    {
+      "id": "sila-supports-right-view-ma211",
+      "label": "Conduct supports right view (MĀ 211)",
+      "source": "ma211-view-supports",
+      "nodes": [
+        "sila",
+        "sammaditthi"
       ]
     }
   ],
