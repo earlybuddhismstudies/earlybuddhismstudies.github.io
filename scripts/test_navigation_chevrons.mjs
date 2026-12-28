@@ -128,6 +128,10 @@ try{
          const detailed=shown().length===Math.min(25,cards.length)&&getComputedStyle(shown()[0].querySelector('.study-card-meaning')).display!=='none';
          control.click();
          const compactInitials=initials();
+         const dayMarkerColor=getComputedStyle(shown()[0].querySelector('.study-card-letter')).color;
+         document.querySelector('[data-ebs-night-toggle]').click();
+         const nightInitials=initials()&&getComputedStyle(shown()[0].querySelector('.study-card-letter')).color!==dayMarkerColor;
+         document.querySelector('[data-ebs-night-toggle]').click();
          const all=shown().length===cards.length&&pagination.hidden;
          const twoFields=shown().every(a=>a.querySelector('.study-card-compact-meaning')?.textContent&&a.querySelector('.study-card-title')?.textContent&&[...a.children].filter(e=>!e.classList.contains('study-card-letter')&&getComputedStyle(e).display!=='none').map(e=>e.className).join('|')==='study-card-title|study-card-compact-meaning'&&getComputedStyle(a,'::after').content==='none');
          const fit=shown().every(a=>{
@@ -146,9 +150,9 @@ try{
          let pageInitials=true;
          if(cards.length>25){document.querySelector('#directory-next').click();pageInitials=initials();document.querySelector('#directory-prev').click()}
          const box=control.parentElement.getBoundingClientRect();
-         return {count:cards.length,detailedInitials,compactInitials,pageInitials,detailed,all,twoFields,fit,sample,found,letters,filtered,glossSearch,persisted,restored,controlFits:box.right<=innerWidth+1&&box.height>=43};
+         return {count:cards.length,detailedInitials,compactInitials,nightInitials,pageInitials,detailed,all,twoFields,fit,sample,found,letters,filtered,glossSearch,persisted,restored,controlFits:box.right<=innerWidth+1&&box.height>=43};
        })()`);
-       assert.ok(result.count>=70&&result.detailedInitials&&result.compactInitials&&result.pageInitials&&result.detailed&&result.all&&result.twoFields&&result.fit&&result.found&&result.letters&&result.filtered&&result.glossSearch&&result.persisted&&result.restored&&result.controlFits,path+' compact concept index '+JSON.stringify(result));
+       assert.ok(result.count>=70&&result.detailedInitials&&result.compactInitials&&result.nightInitials&&result.pageInitials&&result.detailed&&result.all&&result.twoFields&&result.fit&&result.found&&result.letters&&result.filtered&&result.glossSearch&&result.persisted&&result.restored&&result.controlFits,path+' compact concept index '+JSON.stringify(result));
        assert.deepEqual(result.sample,['Hindrances','Mindfulness of breathing','Joy','Collectedness']);
        console.log(path+' '+width+'px PASS: all '+result.count+' concepts, two fields, alphabet margin, filters, search, pagination and saved display preference');
      }

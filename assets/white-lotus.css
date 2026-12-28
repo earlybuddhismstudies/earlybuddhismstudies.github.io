@@ -557,8 +557,9 @@ body.ps-shell .ts-summary > ul {overflow-wrap:break-word}
       .concept-description,.subtitle,.path-hub-lead,.voices-lead,.lead,.legacy-description),
     :is(.ts-hero,.faq-hero,.world-hero,.text-hero,.home-hero,.directory-intro,
         .themes-heading,.vocab-hero,.search-intro,.guide-hero,.history-hero,
-        .article-heading,.concept-masthead,.hub,.discovery-primary,.quotes,
-        .pali-language,.path-hub-intro) > h1 + p:not([class],[id]):not(:has(>a:first-child)),
+        .article-heading,.hub,.discovery-primary,
+        .pali-language,.path-hub-intro) > h1 + p:not([class],[id]),
+    .concept-masthead > .concept-description,.quotes > .intro,
     #paper #subtitle
   ){
     font-family:var(--wl-face,Lotus,Georgia,serif)!important;

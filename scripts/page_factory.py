@@ -381,13 +381,13 @@ def render_request(root, request, bodies, *, draft=False):
         body = (
             '<div class="wrap"><aside class="sidebar"><p class="label">On this page</p>'
             f'{contents}</aside><main id="top"><div class="article-heading">'
-            f'<p class="eyebrow">{label}</p><h1>{title}</h1><p class="subtitle">{subtitle}</p>'
+            f'<p class="eyebrow">{label}</p><h1>{title}</h1><p class="subtitle ebs-page-subtitle">{subtitle}</p>'
             f'{banner}{preview_art}</div>{rail}<div class="article-flow study-view">'
             f'<details class="mobile-toc"><summary>Contents</summary>{contents}</details><article>'
             + '\n'.join(sections) + '</article>' + footer + '</div></main></div>')
         body_class = 'concept-article-page'
     else:
-        body = f'<main class="text-studies-shell"><section class="ts-hero"><p class="ts-kicker">{label}</p><h1>{title}</h1><p>{subtitle}</p>{banner}{preview_art}</section><nav class="ts-reading-nav" data-page-factory-contents aria-label="Study contents">{nav}</nav>' + '\n'.join(sections) + footer + '</main>'
+        body = f'<main class="text-studies-shell"><section class="ts-hero"><p class="ts-kicker">{label}</p><h1>{title}</h1><p class="ebs-page-subtitle">{subtitle}</p>{banner}{preview_art}</section><nav class="ts-reading-nav" data-page-factory-contents aria-label="Study contents">{nav}</nav>' + '\n'.join(sections) + footer + '</main>'
         body_class = 'text-studies-view' if family == 'textual' else 'thematic-study-view'
     result = f'<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{title} — Early Buddhism Studies</title><meta name="description" content="{escape(request["summary"], quote=True)}">' + ('<meta name="robots" content="noindex,nofollow">' if draft else '') + f'\n{css}\n</head><body class="{body_class}" data-page-factory-kind="{family}">\n{common_header}\n{body}\n{scripts}\n</body></html>\n'
     if family == 'concept':
