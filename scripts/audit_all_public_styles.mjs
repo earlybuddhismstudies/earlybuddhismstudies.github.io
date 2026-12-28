@@ -5,6 +5,7 @@ import { spawn, execFileSync } from 'node:child_process';
 import { readFile, writeFile, mkdir, mkdtemp, rm, readdir } from 'node:fs/promises';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
+import { editorialDividerConflicts } from '../assets/editorial-dividers.mjs';
 
 const args = process.argv.slice(2);
 const widths = [1440,390,320];
@@ -43,7 +44,7 @@ async function plan() {
   if(process.env.GITHUB_OUTPUT)await writeFile(process.env.GITHUB_OUTPUT,'matrix='+JSON.stringify(Array.from({length:shardCount},(_,i)=>i))+'\n',{flag:'a'});
 }
 
-function inspect(expectedWidth,night) {
+function inspect(expectedWidth,night,findEditorialDividerConflicts) {
   const issues=[], metrics={links:0,underlined:0,notes:0,diagrams:0,progress:0,figures:0};
   const add=(rule,detail)=>{if(issues.filter(x=>x.rule===rule).length<8)issues.push({rule,detail:String(detail).slice(0,240)})};
   const visible=e=>!!e&&e.getClientRects().length>0&&getComputedStyle(e).visibility!=='hidden'&&!e.closest('[hidden],[aria-hidden="true"]');
@@ -119,6 +120,7 @@ function inspect(expectedWidth,night) {
     if(visible(e)&&parseFloat(ink(e).borderTopWidth)>0&&parseFloat(ink(e.previousElementSibling).borderBottomWidth)>0)
       add('duplicate-divider','The opening synthesis and following section each have a separating line');
   }
+  for(const conflict of findEditorialDividerConflicts())add('duplicate-editorial-divider',label(conflict.previous)+' / '+label(conflict.next)+' ('+conflict.kind+')');
   for(const e of document.querySelectorAll('.dhp-study-entry+.dhp-study-entry')){
     if(!visible(e))continue;const a=ink(e),b=ink(e.previousElementSibling);
     if(parseFloat(a.borderTopWidth)>0&&parseFloat(b.borderBottomWidth)>0)add('duplicate-divider','Adjacent study links both have a separating border');
@@ -190,7 +192,7 @@ async function audit() {
           for(const night of [false,true]){
             await evaluate('(()=>{if(document.documentElement.hasAttribute("data-ebs-night")!=='+night+')document.querySelector("[data-ebs-night-toggle]")?.click()})()');
             await sleep(120);
-            const state=await evaluate('('+inspect.toString()+')('+width+','+night+')');
+            const state=await evaluate('('+inspect.toString()+')('+width+','+night+',('+editorialDividerConflicts.toString()+'))');
             cases.push({width,theme:night?'night':'day',...state});
           }
         }
