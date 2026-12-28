@@ -30,6 +30,8 @@ def validate(data,check_target=target):
     for n in nodes.values():
         assert all(n[k] for k in ('term','label','definition','definitionRefs'))
         check_target(n['href']);check_target(n['definitions'])
+        if 'studyKind' in n: assert n['studyKind']=='context' and n.get('definitionSource')
+        if 'definitionSource' in n: assert n['definitionSource'].startswith('https://')
     for s in sources.values():
         assert all(s[k] for k in ('ref','label','note'))
         check_target(s['study']);check_target(s['comparison'])
@@ -38,7 +40,7 @@ def validate(data,check_target=target):
             assert all(s['quote'][k] for k in ('original','translation','ref','href'))
     for e in edges.values():
         assert e['from'] in nodes and e['to'] in nodes and e['from']!=e['to']
-        assert e['type'] in {'conditional','condensed','reciprocal','continuation','practice','discernment','support','definition'}
+        assert e['type'] in {'conditional','condensed','reciprocal','continuation','practice','discernment','support','definition','cessation','cessation-definition','membership'}
         assert e['statement'] and e['limit'] and e['sources']
         assert set(e['sources']) <= sources.keys()
         assert set(e['references']) == set(e['sources'])
@@ -57,6 +59,9 @@ def validate(data,check_target=target):
                 matches=[e['id'] for e in edges.values() if e['from']==a and e['to']==b and r['source'] in e['sources']]
                 assert len(matches)==1, (r['id'],a,b)
                 ids.extend(matches)
+        if 'mode' in r:
+            assert r['mode']=='cessation' and 'kind' not in r and all(edges[e]['type']=='cessation' for e in ids)
+        else: assert all(edges[e]['type']!='cessation' for e in ids)
         connected={r['nodes'][0]}
         for eid in ids:
             e=edges[eid]

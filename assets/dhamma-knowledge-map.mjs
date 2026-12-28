@@ -1,6 +1,6 @@
 /* Source-backed, deterministic visitor map. No AI service, account or external data request. */
-export const symbols={conditional:"→",condensed:"⇢",reciprocal:"↔",continuation:"···→",practice:"↦",discernment:"◇",support:"＋",definition:"≋"};
-export const labels={conditional:"Conditional sequence",condensed:"Condensed connection",reciprocal:"Mutual purification",continuation:"Textual continuation",practice:"Practice relationship",discernment:"Discernment",support:"Path support",definition:"Textual definition"};
+export const symbols={conditional:"→",condensed:"⇢",reciprocal:"↔",continuation:"···→",practice:"↦",discernment:"◇",support:"＋",definition:"≋",cessation:"⊣","cessation-definition":"≋",membership:"∈"};
+export const labels={conditional:"Conditional sequence",condensed:"Condensed connection",reciprocal:"Reciprocal relation",continuation:"Textual continuation",practice:"Practice relationship",discernment:"Discernment",support:"Path support",definition:"Textual definition",cessation:"Conditional cessation","cessation-definition":"Cessation description",membership:"Path membership"};
 export function indexData(data){
  if(data.schema!==1)throw new Error("Unsupported map schema");
  const nodes=new Map(data.nodes.map(n=>[n.id,n]));
@@ -8,6 +8,7 @@ export function indexData(data){
  const edges=new Map(data.edges.map(e=>[e.id,e]));
  const routes=new Map(data.routes.map(r=>[r.id,r]));
  if(!nodes.has(data.defaultNode)||nodes.size!==data.nodes.length||sources.size!==data.sources.length||edges.size!==data.edges.length||routes.size!==data.routes.length)throw new Error("Invalid map IDs");
+ for(const n of nodes.values())if(n.studyKind&&n.studyKind!=="context"||n.studyKind==="context"&&!n.definitionSource)throw new Error("Invalid concept context");
  for(const e of edges.values())if(!nodes.has(e.from)||!nodes.has(e.to)||!e.sources.length||e.sources.some(s=>!sources.has(s)||!e.references?.[s]?.href)||!labels[e.type])throw new Error("Invalid map relationship");
  const routeEdges=new Map();
  for(const r of routes.values()){
@@ -15,6 +16,8 @@ export function indexData(data){
    const members=new Set(r.nodes);
    const ids=r.kind==="network"?r.edges:r.nodes.slice(1).map((n,i)=>[...edges.values()].find(e=>e.from===r.nodes[i]&&e.to===n&&e.sources.includes(r.source))?.id);
    if(!ids?.length||new Set(ids).size!==ids.length||ids.some(id=>{const e=edges.get(id);return !e||!members.has(e.from)||!members.has(e.to)||!e.sources.includes(r.source)}))throw new Error("Invalid map formulation: relationships");
+   if(r.mode&&(r.mode!=="cessation"||r.kind==="network"||ids.some(id=>edges.get(id).type!=="cessation")))throw new Error("Invalid map formulation: cessation mode");
+   if(!r.mode&&ids.some(id=>edges.get(id).type==="cessation"))throw new Error("Invalid map formulation: cessation mode required");
    const connected=new Set([r.nodes[0]]);
    for(let i=0;i<r.nodes.length;i++)for(const id of ids){const e=edges.get(id);if(connected.has(e.from)||connected.has(e.to)){connected.add(e.from);connected.add(e.to)}}
    if(connected.size!==members.size)throw new Error("Invalid map formulation: disconnected network");
@@ -46,7 +49,7 @@ export function mountMap(data,root=document){
  const graphNode=(id,focus=false,routeNode=false)=>{
    const n=index.nodes.get(id),b=el("button",routeNode?"":"km-node");
    b.type="button";b.dataset.node=id;b.setAttribute("aria-pressed",String(id===state.concept));b.setAttribute("aria-label","Explore "+nodeLabel(id));
-   if(routeNode)b.textContent=n.term;else b.append(el("strong","",n.term),el("span","",n.label));
+   if(routeNode){const title=getRoute()?.mode==="cessation"?"Cessation of "+n.term:n.term;b.textContent=title;b.setAttribute("aria-label","Explore "+title)}else b.append(el("strong","",n.term),el("span","",n.label));
    if(focus)b.dataset.focusNode="";
    b.addEventListener("click",()=>chooseConcept(id,routeNode?"route":"graph"));return b;
  };
@@ -71,7 +74,7 @@ export function mountMap(data,root=document){
    renderEvidence();
    $("km-announcement").textContent="Showing evidence for "+relationshipTitle(index.edges.get(id))+".";
  }
- function relationshipTitle(e){return label(e.from)+" "+symbols[e.type]+" "+label(e.to)}
+ function relationshipTitle(e){const from=e.type.startsWith("cessation")?"Cessation of "+label(e.from):label(e.from);const to=e.type==="cessation"?"cessation of "+label(e.to):label(e.to);return from+" "+symbols[e.type]+" "+to}
  function renderRoute(){
    const r=getRoute(),view=$("km-route-view"),title=$("km-route-title"),note=$("km-route-note");
    view.replaceChildren();$("km-route-wrap").hidden=!r;if(!r){
@@ -83,7 +86,7 @@ export function mountMap(data,root=document){
      const item=el("li");if(i&&!network){const e=[...index.edges.values()].find(e=>e.from===r.nodes[i-1]&&e.to===id&&e.sources.includes(r.source));const arrow=el("span","km-route-arrow",symbols[e.type]);arrow.setAttribute("aria-label",labels[e.type]);item.append(arrow)}
      item.append(graphNode(id,false,true));list.append(item);
    });
-   view.append(list);note.textContent=(network?"Related concepts, not successive stages. ":"")+source.note;
+   view.append(list);note.textContent=(network?"Related concepts, not successive stages. ":r.mode==="cessation"?"Read each link as cessation of a condition and cessation of what depends on it. ":"")+source.note;
  }
  function renderGraph(){
    graph.replaceChildren();
@@ -110,8 +113,8 @@ export function mountMap(data,root=document){
    const n=index.nodes.get(state.concept);detail.replaceChildren();
    const h=el("h3","",n.term);h.id="km-detail-heading";h.append(el("small","",n.label));
    const refs=el("p","km-note","Representative definition and usage references: "+n.definitionRefs+".");
-   const links=el("p","km-detail-links");links.append(link(n.href,"Read the Concept Study"),link(n.definitions,"Definitions and textual usages"));
-   detail.append(h,el("p","",n.definition),refs,links);
+   const links=el("p","km-detail-links");if(n.studyKind==="context"){links.append(link(n.href,"Read the related EBS study"));detail.append(h,el("p","",n.definition),refs,el("p","km-note","Source-based map entry. No dedicated Concept Study is available yet."),links);}else{links.append(link(n.href,"Read the Concept Study"),link(n.definitions,"Definitions and textual usages"));detail.append(h,el("p","",n.definition),refs,links);}
+   if(n.definitionSource)links.append(link(n.definitionSource,"Original definition passage"));
  }
  function renderEvidence(){
    evidence.replaceChildren();
@@ -151,7 +154,7 @@ export function mountMap(data,root=document){
  return {index,getState:()=>({...state})};
 }
 if(typeof document!=="undefined"&&document.getElementById("km-app")){
- fetch("/assets/dhamma-knowledge-map.json?v=2",{credentials:"same-origin"})
+ fetch("/assets/dhamma-knowledge-map.json?v=3",{credentials:"same-origin"})
    .then(response=>{if(!response.ok)throw new Error("Map unavailable");return response.json()})
    .then(data=>mountMap(data))
    .catch(error=>{console.warn(error);const msg=document.getElementById("km-error");msg.textContent="The interactive map could not be loaded. The source and concept links above remain available.";msg.hidden=false});

@@ -197,12 +197,23 @@ try{
          const supports=graph.querySelectorAll('button[data-type="support"]').length;
          change(route,'awakening-factors');
          const awakening=document.querySelectorAll('#km-route-view button').length===7&&document.querySelectorAll('#km-route-view .km-route-arrow').length===6;
+         change(route,'dependent-arising');change(concept,'tanha');
+         const arising=document.querySelectorAll('#km-route-view button').length===12&&graph.querySelectorAll('button[data-type="conditional"]').length===2&&!graph.querySelector('button[data-type="cessation"]');
+         change(route,'dependent-cessation');
+         const cessation=document.querySelectorAll('#km-route-view button').length===12&&[...document.querySelectorAll('#km-route-view button')].every(b=>b.textContent.startsWith('Cessation of '))&&graph.querySelectorAll('button[data-type="cessation"]').length===2&&!graph.querySelector('button[data-type="conditional"]');
+         graph.querySelector('button[data-edge="dc-tanha-upadana"]').click();
+         const cessationFit=[...document.querySelectorAll("#km-route-view button,#km-map button")].every(e=>{const r=e.getBoundingClientRect();return r.left>=-1&&r.right<=innerWidth+1&&e.scrollWidth<=e.clientWidth+3});
+         const cessationEvidence=document.querySelector('#km-evidence').innerText.includes('SN 12.1:3.8')&&document.querySelector('#km-evidence').innerText.includes('cessation of grasping');
+         change(concept,'vinnana');
+         const contextEntry=document.querySelector('#km-detail').innerText.includes('No dedicated Concept Study')&&document.querySelector('#km-detail a[href*="sn12.2/pli/ms#12.2"]');
+         change(route,'renewed-existence');change(concept,'bhava');
+         const fieldSeed=graph.querySelectorAll('button[data-type="support"]').length===3&&document.querySelectorAll('#km-route-view .km-route-arrow').length===0;
          change(route,'all');change(concept,'pamojja');
          const controls=[...document.querySelectorAll('#km-app select,#km-app button')].filter(e=>e.getClientRects().length);
          const fit=controls.every(e=>{const r=e.getBoundingClientRect();return r.left>=-1&&r.right<=innerWidth+1&&e.scrollWidth<=e.clientWidth+3});
-         return {all,chain,selected,ethics,evidence,definition,wisdom,deepLink,branchCount,networkArrows,branchEvidence,isolated,supports,awakening,fit,overflow:document.documentElement.scrollWidth>innerWidth+1};
+         return {all,chain,selected,ethics,evidence,definition,wisdom,deepLink,branchCount,networkArrows,branchEvidence,isolated,supports,awakening,arising,cessation,cessationFit,cessationEvidence,contextEntry:!!contextEntry,fieldSeed,fit,overflow:document.documentElement.scrollWidth>innerWidth+1};
        })()`);
-       assert.ok(map.all===4&&map.chain===7&&map.selected==='sila'&&map.ethics===1&&map.evidence&&map.definition==='/study/sila/index.html#definitions'&&map.wisdom==='panna'&&map.deepLink==='panna'&&map.branchCount===2&&map.networkArrows===0&&map.branchEvidence&&map.isolated&&map.supports===3&&map.awakening&&map.fit&&!map.overflow,path+' interactive graph '+JSON.stringify(map));
+       assert.ok(map.all===4&&map.chain===7&&map.selected==='sila'&&map.ethics===1&&map.evidence&&map.definition==='/study/sila/index.html#definitions'&&map.wisdom==='panna'&&map.deepLink==='panna'&&map.branchCount===2&&map.networkArrows===0&&map.branchEvidence&&map.isolated&&map.supports===3&&map.awakening&&map.arising&&map.cessation&&map.cessationFit&&map.cessationEvidence&&map.contextEntry&&map.fieldSeed&&map.fit&&!map.overflow,path+' interactive graph '+JSON.stringify(map));
        console.log(path+' '+width+'px PASS: relationships, routes, definition, sources, deep link and viewport');
      }
      if(path==='/texts/sutta-studies.html'){
