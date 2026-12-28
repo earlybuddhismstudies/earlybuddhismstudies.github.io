@@ -20,3 +20,17 @@
   .ep-reader .ep-table th,.ep-reader .ep-table td { padding:.55rem .45rem; }
   .ep-reader .ep-table table { font-size:.87em; }
 }
+
+/* Qualitative pathway diagrams; maintain reading order on narrow screens. */
+.ep-reader .ebs-flow-list { display:flex; flex-direction:column; align-items:stretch; list-style:none; padding:0; margin:.4rem 0 1rem; gap:1.55rem; }
+.ep-reader .ebs-flow-step { position:relative; margin:0; padding:.7rem .75rem; background:rgba(255,255,255,.55); border:1px solid #c9b99b; border-radius:.35rem; text-align:center; min-width:0; }
+.ep-reader .ebs-flow-step:not(:last-child)::after { content:"↓"; position:absolute; color:#8d7653; bottom:-1.45rem; left:50%; transform:translateX(-50%); line-height:1.2; }
+.ep-reader .ebs-flow-label { display:block; font-weight:650; line-height:1.35; }
+.ep-reader .ebs-flow-term { display:block; font-size:.86em; line-height:1.35; margin-top:.3rem; font-style:italic; color:#6b5940; }
+.ep-reader .ebs-flow-figure figcaption { margin:0; font-size:.88em; line-height:1.5; }
+.ep-reader .ep-joy-chain { max-width:32rem; margin-inline:auto; }
+@media(min-width:1050px) {
+  .ep-reader .ebs-flow-short { flex-direction:row; }
+  .ep-reader .ebs-flow-short .ebs-flow-step { flex:1; }
+  .ep-reader .ebs-flow-short .ebs-flow-step:not(:last-child)::after { content:"→"; left:auto; right:-1.35rem; bottom:auto; top:50%; transform:translateY(-50%); }
+}
