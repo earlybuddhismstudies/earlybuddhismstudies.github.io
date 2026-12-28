@@ -243,6 +243,8 @@ const themeArt = new Map([
  ['/buddhas-world.html', 'A ferry, a village and a bodhi tree evoke the landscape of the discourses']
 ]);
 const suttaArt = new Map([
+
+  ["mn52", "Symbolic illustration of a dwelling with open doors, recalling the simile of escape from a burning house."],
  ["mn106","Symbolic illustration of a monk seated cross-legged beneath a mature tree beside a quiet river."],
  ["sn42.13","Symbolic illustration of a monk and a layman seated in conversation beneath a mature leafy tree."],
  ['dn4', 'Soṇadaṇḍa discusses ethics and wisdom with the seated Buddha beside Gaggarā Lotus Pond'],
