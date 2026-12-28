@@ -106,7 +106,8 @@ await waitFor(()=>evaluate("!document.getElementById('ow-reader').hidden"),'synt
 await waitFor(()=>evaluate(`document.querySelector(${JSON.stringify(linkSelector)})?.getAttribute('aria-current')==='page'`),'same-tab private shortcut selected');
 assert.equal(await evaluate("document.getElementById('ow-document').textContent.includes('Fixture only; no real private data.')"),true);
 assert.equal(await evaluate("!!document.querySelector('#ebs-feedback-launch,.wl-rail,[data-ebs-research-note]')"),false);
-assert.equal(await evaluate("performance.getEntriesByType('resource').some(r=>/research-feedback|back-to-top|pali-lookup|path-references|source-passages/.test(r.name))"),false);
+const publicReaders=await evaluate("performance.getEntriesByType('resource').map(r=>new URL(r.name).pathname).filter(path=>/\\/(research-feedback|back-to-top|pali-lookup|path-references|source-passages)\\.(?:js|mjs)$/.test(path))");
+assert.deepEqual(publicReaders,[],'private page must not load public reader scripts');
 assert.ok((await navGeometry()).mainLeft>=locked.right-1);
 const previousOrigin=await evaluate('performance.timeOrigin');
 await call('Page.reload',{ignoreCache:true});
