@@ -1,0 +1,1023 @@
+{
+  "date": "2026-12-28",
+  "status": "bounded diagnostic passage and summary review; not exhaustive discourse collation",
+  "prior_records": [
+    "_collections/uddana-inventory-20261228.json",
+    "_collections/uddana-mixed-windows-20261228.json"
+  ],
+  "replay": {
+    "script": "scripts/check-uddana-low-coverage.py",
+    "command": "python3 scripts/check-uddana-low-coverage.py --t99 /path/to/T02n0099.xml --t100 /path/to/T02n0100.xml --parallel-index /path/to/parallel-index.json",
+    "scope": "Detect exact individual endpoints, source-side simple inclusive same-prefix numeric ranges and segment relations. Each counted category counts distinct received IDs, not edges; overlap is allowed. Other Pāli collection category includes sectional links, not just full discourses. Full is the imported classification, not a judgment of authenticity or verified equivalence. Does not expand complex range syntax or assume relation to all members is equally strong."
+  },
+  "sources": {
+    "cbeta_revision": "7a838f655fbcc8232caccf9c155857e658452779",
+    "cbeta_files": [
+      "T/T02/T02n0099.xml",
+      "T/T02/T02n0100.xml"
+    ],
+    "bilara_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+    "pali_sqlite_sha256": "582c49ef7398895282cc4578a9503bd76e3bd97bdd407822bc9d5e4505414039",
+    "parallel_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+    "T02n0099.xml": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+    "T02n0100.xml": "b877128ea12518590ae0d1f1b14abea26ea7ea7e862c236fe12b7c40899d9ab5",
+    "parallel-index.json": "57b3e526e83741cf3281b6244ae33d0e1e89344f905846f3737903a3e5d37d5f"
+  },
+  "summary": {
+    "windows": 5,
+    "ids": 40,
+    "exact_full_sn_index_ids": 5,
+    "additional_range_or_segment_sn_ids": 3,
+    "any_index_relation_ids": 35,
+    "qualification": "Counts are imported index coverage before qualitative correction, not verified historical parallel counts. The range/segment-aware count finds 3 additional SN-linked IDs; some links labelled full are demonstrably dubious. No implication of missing texts in the five unlinked IDs."
+  },
+  "windows": [
+    {
+      "window": "sa25–29",
+      "numbered_ids": 5,
+      "summary_xml": "lgT02p0006a2201",
+      "summary_text": "多聞、善說法向法及涅槃 三蜜離提問云何說法師",
+      "coverage": {
+        "exact_sn": 0,
+        "range_or_segment_sn": 2,
+        "other_pali_collection": 0,
+        "chinese_kin": 0,
+        "other_full": 1,
+        "resembling": 3
+      },
+      "any_index_relation": 4,
+      "units": [
+        {
+          "id": "sa25",
+          "first_xml": "pT02p0005b2803",
+          "last_xml": "pT02p0005c0713",
+          "index_edges": []
+        },
+        {
+          "id": "sa26",
+          "first_xml": "pT02p0005c0903",
+          "last_xml": "pT02p0005c1807",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa26",
+              "type": "full",
+              "other_endpoint": "sn22.115-116",
+              "classification": "range_or_segment_sn"
+            },
+            {
+              "matched_endpoint": "sa26",
+              "type": "resembling",
+              "other_endpoint": "sa28-29",
+              "classification": "resembling"
+            }
+          ]
+        },
+        {
+          "id": "sa27",
+          "first_xml": "pT02p0005c2003",
+          "last_xml": "pT02p0005c2715",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa27",
+              "type": "full",
+              "other_endpoint": "sn22.39-42",
+              "classification": "range_or_segment_sn"
+            }
+          ]
+        },
+        {
+          "id": "sa28",
+          "first_xml": "pT02p0005c2903",
+          "last_xml": "pT02p0006a1001",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa28",
+              "type": "full",
+              "other_endpoint": "up2.078",
+              "classification": "other_full"
+            },
+            {
+              "matched_endpoint": "sa28-29",
+              "type": "resembling",
+              "other_endpoint": "sa26",
+              "classification": "resembling"
+            },
+            {
+              "matched_endpoint": "sa28-29",
+              "type": "resembling",
+              "other_endpoint": "sn22.115-116",
+              "classification": "resembling"
+            }
+          ]
+        },
+        {
+          "id": "sa29",
+          "first_xml": "pT02p0006a1203",
+          "last_xml": "lgT02p0006a2201",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa28-29",
+              "type": "resembling",
+              "other_endpoint": "sa26",
+              "classification": "resembling"
+            },
+            {
+              "matched_endpoint": "sa28-29",
+              "type": "resembling",
+              "other_endpoint": "sn22.115-116",
+              "classification": "resembling"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "window": "sa59–64",
+      "numbered_ids": 6,
+      "summary_xml": "lgT02p0017a2101",
+      "summary_text": "生滅以不樂及三種分別 貪著等觀察是名優陀那",
+      "coverage": {
+        "exact_sn": 2,
+        "range_or_segment_sn": 0,
+        "other_pali_collection": 0,
+        "chinese_kin": 1,
+        "other_full": 0,
+        "resembling": 2
+      },
+      "any_index_relation": 4,
+      "units": [
+        {
+          "id": "sa59",
+          "first_xml": "pT02p0015b1003",
+          "last_xml": "pT02p0015b2011",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa59-60",
+              "type": "resembling",
+              "other_endpoint": "sn22.5",
+              "classification": "resembling"
+            }
+          ]
+        },
+        {
+          "id": "sa60",
+          "first_xml": "pT02p0015b2203",
+          "last_xml": "pT02p0015c1201",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa59-60",
+              "type": "resembling",
+              "other_endpoint": "sn22.5",
+              "classification": "resembling"
+            }
+          ]
+        },
+        {
+          "id": "sa61",
+          "first_xml": "pT02p0015c1403",
+          "last_xml": "pT02p0016a1709",
+          "index_edges": []
+        },
+        {
+          "id": "sa62",
+          "first_xml": "pT02p0016a1903",
+          "last_xml": "pT02p0016b1106",
+          "index_edges": []
+        },
+        {
+          "id": "sa63",
+          "first_xml": "pT02p0016b1303",
+          "last_xml": "pT02p0016c0301",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa63",
+              "type": "full",
+              "other_endpoint": "sa45",
+              "classification": "chinese_kin"
+            },
+            {
+              "matched_endpoint": "sa63",
+              "type": "full",
+              "other_endpoint": "sn22.47",
+              "classification": "exact_sn"
+            }
+          ]
+        },
+        {
+          "id": "sa64",
+          "first_xml": "pT02p0016c0403",
+          "last_xml": "lgT02p0017a2101",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa64",
+              "type": "full",
+              "other_endpoint": "sn22.55",
+              "classification": "exact_sn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "window": "sa65–68",
+      "numbered_ids": 4,
+      "summary_xml": "lgT02p0018a2401",
+      "summary_text": "受與生及樂亦說六入處 一一十二種禪定三昧經",
+      "coverage": {
+        "exact_sn": 1,
+        "range_or_segment_sn": 1,
+        "other_pali_collection": 1,
+        "chinese_kin": 1,
+        "other_full": 0,
+        "resembling": 0
+      },
+      "any_index_relation": 2,
+      "units": [
+        {
+          "id": "sa65",
+          "first_xml": "pT02p0017a2303",
+          "last_xml": "pT02p0017b1401",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa65",
+              "type": "full",
+              "other_endpoint": "sn22.5-6",
+              "classification": "range_or_segment_sn"
+            }
+          ]
+        },
+        {
+          "id": "sa66",
+          "first_xml": "pT02p0017b1603",
+          "last_xml": "pT02p0017c0901",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa66",
+              "type": "full",
+              "other_endpoint": "mn138#20.1-#21.1",
+              "classification": "other_pali_collection"
+            },
+            {
+              "matched_endpoint": "sa66",
+              "type": "full",
+              "other_endpoint": "sa43",
+              "classification": "chinese_kin"
+            },
+            {
+              "matched_endpoint": "sa66",
+              "type": "full",
+              "other_endpoint": "sn22.7",
+              "classification": "exact_sn"
+            }
+          ]
+        },
+        {
+          "id": "sa67",
+          "first_xml": "pT02p0017c1003",
+          "last_xml": "pT02p0018a0501",
+          "index_edges": []
+        },
+        {
+          "id": "sa68",
+          "first_xml": "pT02p0018a0603",
+          "last_xml": "lgT02p0018a2401",
+          "index_edges": []
+        }
+      ]
+    },
+    {
+      "window": "sa-2.199–213",
+      "numbered_ids": 15,
+      "summary_xml": "lgT02p0453b1901",
+      "summary_text": "優陟、分匿、俱迦那須達、長爪、奢羅浮 重床、三諦及闡陀二不留得、尸蔔根 尸蔔、那羅婆力迦須跋陀羅第十五",
+      "coverage": {
+        "exact_sn": 1,
+        "range_or_segment_sn": 0,
+        "other_pali_collection": 5,
+        "chinese_kin": 12,
+        "other_full": 1,
+        "resembling": 8
+      },
+      "any_index_relation": 15,
+      "units": [
+        {
+          "id": "sa-2.199",
+          "first_xml": "pT02p0447b1904",
+          "last_xml": "pT02p0447c1507",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa-2.199",
+              "type": "full",
+              "other_endpoint": "an10.95",
+              "classification": "other_pali_collection"
+            },
+            {
+              "matched_endpoint": "sa-2.199",
+              "type": "full",
+              "other_endpoint": "sa965",
+              "classification": "chinese_kin"
+            }
+          ]
+        },
+        {
+          "id": "sa-2.200",
+          "first_xml": "pT02p0447c1704",
+          "last_xml": "pT02p0448a2011",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa-2.200",
+              "type": "resembling",
+              "other_endpoint": "sf78",
+              "classification": "resembling"
+            }
+          ]
+        },
+        {
+          "id": "sa-2.201",
+          "first_xml": "pT02p0448a2204",
+          "last_xml": "pT02p0448b1607",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa-2.201",
+              "type": "full",
+              "other_endpoint": "an10.96",
+              "classification": "other_pali_collection"
+            },
+            {
+              "matched_endpoint": "sa-2.201",
+              "type": "full",
+              "other_endpoint": "sa967",
+              "classification": "chinese_kin"
+            },
+            {
+              "matched_endpoint": "sa-2.201",
+              "type": "resembling",
+              "other_endpoint": "sf132",
+              "classification": "resembling"
+            },
+            {
+              "matched_endpoint": "sa-2.201",
+              "type": "resembling",
+              "other_endpoint": "sf79",
+              "classification": "resembling"
+            },
+            {
+              "matched_endpoint": "sa-2.201",
+              "type": "resembling",
+              "other_endpoint": "sf92",
+              "classification": "resembling"
+            }
+          ]
+        },
+        {
+          "id": "sa-2.202",
+          "first_xml": "pT02p0448b1804",
+          "last_xml": "pT02p0449a0204",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa-2.202",
+              "type": "full",
+              "other_endpoint": "an10.93",
+              "classification": "other_pali_collection"
+            },
+            {
+              "matched_endpoint": "sa-2.202",
+              "type": "full",
+              "other_endpoint": "sa968",
+              "classification": "chinese_kin"
+            },
+            {
+              "matched_endpoint": "sa-2.202",
+              "type": "resembling",
+              "other_endpoint": "sf132",
+              "classification": "resembling"
+            },
+            {
+              "matched_endpoint": "sa-2.202",
+              "type": "resembling",
+              "other_endpoint": "sf80",
+              "classification": "resembling"
+            }
+          ]
+        },
+        {
+          "id": "sa-2.203",
+          "first_xml": "pT02p0449a0404",
+          "last_xml": "pT02p0449b2405",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa-2.203",
+              "type": "full",
+              "other_endpoint": "avs99",
+              "classification": "other_full"
+            },
+            {
+              "matched_endpoint": "sa-2.203",
+              "type": "full",
+              "other_endpoint": "mn74",
+              "classification": "other_pali_collection"
+            },
+            {
+              "matched_endpoint": "sa-2.203",
+              "type": "full",
+              "other_endpoint": "sa969",
+              "classification": "chinese_kin"
+            },
+            {
+              "matched_endpoint": "sa-2.203",
+              "type": "full",
+              "other_endpoint": "t1509.1a",
+              "classification": "other_full"
+            },
+            {
+              "matched_endpoint": "sa-2.203",
+              "type": "full",
+              "other_endpoint": "t1545.98",
+              "classification": "other_full"
+            },
+            {
+              "matched_endpoint": "sa-2.203",
+              "type": "full",
+              "other_endpoint": "t200.90",
+              "classification": "other_full"
+            },
+            {
+              "matched_endpoint": "sa-2.203",
+              "type": "full",
+              "other_endpoint": "xct-mu-kd-eimer",
+              "classification": "other_full"
+            },
+            {
+              "matched_endpoint": "sa-2.203",
+              "type": "resembling",
+              "other_endpoint": "sf133",
+              "classification": "resembling"
+            },
+            {
+              "matched_endpoint": "sa-2.203",
+              "type": "resembling",
+              "other_endpoint": "sf81",
+              "classification": "resembling"
+            }
+          ]
+        },
+        {
+          "id": "sa-2.204",
+          "first_xml": "pT02p0449b2804",
+          "last_xml": "pT02p0450a1504",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa-2.204",
+              "type": "full",
+              "other_endpoint": "an3.64",
+              "classification": "other_pali_collection"
+            },
+            {
+              "matched_endpoint": "sa-2.204",
+              "type": "full",
+              "other_endpoint": "sa970",
+              "classification": "chinese_kin"
+            },
+            {
+              "matched_endpoint": "sa-2.204",
+              "type": "resembling",
+              "other_endpoint": "sf132",
+              "classification": "resembling"
+            },
+            {
+              "matched_endpoint": "sa-2.204",
+              "type": "resembling",
+              "other_endpoint": "sf82",
+              "classification": "resembling"
+            }
+          ]
+        },
+        {
+          "id": "sa-2.205",
+          "first_xml": "pT02p0450a2304",
+          "last_xml": "pT02p0450c0407",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa-2.205",
+              "type": "full",
+              "other_endpoint": "sa971",
+              "classification": "chinese_kin"
+            },
+            {
+              "matched_endpoint": "sa-2.205",
+              "type": "resembling",
+              "other_endpoint": "sf83",
+              "classification": "resembling"
+            }
+          ]
+        },
+        {
+          "id": "sa-2.206",
+          "first_xml": "pT02p0450c0504",
+          "last_xml": "pT02p0451a0906",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa-2.206",
+              "type": "resembling",
+              "other_endpoint": "an4.185",
+              "classification": "resembling"
+            },
+            {
+              "matched_endpoint": "sa-2.206",
+              "type": "resembling",
+              "other_endpoint": "sf84",
+              "classification": "resembling"
+            }
+          ]
+        },
+        {
+          "id": "sa-2.207",
+          "first_xml": "pT02p0451a1104",
+          "last_xml": "pT02p0451b0805",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa-2.207",
+              "type": "resembling",
+              "other_endpoint": "an3.71",
+              "classification": "resembling"
+            }
+          ]
+        },
+        {
+          "id": "sa-2.208",
+          "first_xml": "pT02p0451b0904",
+          "last_xml": "pT02p0451c0615",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa-2.208",
+              "type": "full",
+              "other_endpoint": "sa974",
+              "classification": "chinese_kin"
+            }
+          ]
+        },
+        {
+          "id": "sa-2.209",
+          "first_xml": "pT02p0451c1104",
+          "last_xml": "pT02p0452a1702",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa-2.209",
+              "type": "full",
+              "other_endpoint": "sa975",
+              "classification": "chinese_kin"
+            }
+          ]
+        },
+        {
+          "id": "sa-2.210",
+          "first_xml": "pT02p0452a1804",
+          "last_xml": "pT02p0452b0214",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa-2.210",
+              "type": "full",
+              "other_endpoint": "sa976",
+              "classification": "chinese_kin"
+            }
+          ]
+        },
+        {
+          "id": "sa-2.211",
+          "first_xml": "pT02p0452b0404",
+          "last_xml": "pT02p0452c1114",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa-2.211",
+              "type": "full",
+              "other_endpoint": "sa977",
+              "classification": "chinese_kin"
+            },
+            {
+              "matched_endpoint": "sa-2.211",
+              "type": "full",
+              "other_endpoint": "sn36.21",
+              "classification": "exact_sn"
+            }
+          ]
+        },
+        {
+          "id": "sa-2.212",
+          "first_xml": "pT02p0452c1704",
+          "last_xml": "pT02p0453b1501",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa-2.212",
+              "type": "full",
+              "other_endpoint": "sa978",
+              "classification": "chinese_kin"
+            }
+          ]
+        },
+        {
+          "id": "sa-2.213",
+          "first_xml": "pT02p0453b1804",
+          "last_xml": "lgT02p0453b1901",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa-2.213",
+              "type": "full",
+              "other_endpoint": "sa979",
+              "classification": "chinese_kin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "window": "sa-2.288–297",
+      "numbered_ids": 10,
+      "summary_xml": "lgT02p0476a2101",
+      "summary_text": "大地、火不燒誰齎糧、所願 甚能及車乘鋸陀女、算數 何重并十善",
+      "coverage": {
+        "exact_sn": 1,
+        "range_or_segment_sn": 0,
+        "other_pali_collection": 0,
+        "chinese_kin": 8,
+        "other_full": 0,
+        "resembling": 2
+      },
+      "any_index_relation": 10,
+      "units": [
+        {
+          "id": "sa-2.288",
+          "first_xml": "pT02p0474a2204",
+          "last_xml": "pT02p0474b0701",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa-2.288",
+              "type": "full",
+              "other_endpoint": "sa1290",
+              "classification": "chinese_kin"
+            }
+          ]
+        },
+        {
+          "id": "sa-2.289",
+          "first_xml": "pT02p0474b0804",
+          "last_xml": "pT02p0474b2501",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa-2.289",
+              "type": "full",
+              "other_endpoint": "sn1.52",
+              "classification": "exact_sn"
+            },
+            {
+              "matched_endpoint": "sa-2.289",
+              "type": "resembling",
+              "other_endpoint": "sa1291",
+              "classification": "resembling"
+            }
+          ]
+        },
+        {
+          "id": "sa-2.290",
+          "first_xml": "pT02p0474b2604",
+          "last_xml": "pT02p0474c1201",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa-2.290",
+              "type": "resembling",
+              "other_endpoint": "sn1.77",
+              "classification": "resembling"
+            },
+            {
+              "matched_endpoint": "sa-2.290",
+              "type": "resembling",
+              "other_endpoint": "sn1.79",
+              "classification": "resembling"
+            }
+          ]
+        },
+        {
+          "id": "sa-2.291",
+          "first_xml": "pT02p0474c1304",
+          "last_xml": "pT02p0474c2501",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa-2.291",
+              "type": "full",
+              "other_endpoint": "sa1293",
+              "classification": "chinese_kin"
+            }
+          ]
+        },
+        {
+          "id": "sa-2.292",
+          "first_xml": "pT02p0474c2604",
+          "last_xml": "pT02p0475a1101",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa-2.292",
+              "type": "full",
+              "other_endpoint": "sa1294",
+              "classification": "chinese_kin"
+            }
+          ]
+        },
+        {
+          "id": "sa-2.293",
+          "first_xml": "pT02p0475a1204",
+          "last_xml": "pT02p0475a2301",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa-2.293",
+              "type": "full",
+              "other_endpoint": "sa1295",
+              "classification": "chinese_kin"
+            }
+          ]
+        },
+        {
+          "id": "sa-2.294",
+          "first_xml": "pT02p0475a2404",
+          "last_xml": "pT02p0475b1301",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa-2.294",
+              "type": "full",
+              "other_endpoint": "sa1296",
+              "classification": "chinese_kin"
+            }
+          ]
+        },
+        {
+          "id": "sa-2.295",
+          "first_xml": "pT02p0475b1404",
+          "last_xml": "pT02p0475b2601",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa-2.295",
+              "type": "full",
+              "other_endpoint": "sa1297",
+              "classification": "chinese_kin"
+            }
+          ]
+        },
+        {
+          "id": "sa-2.296",
+          "first_xml": "pT02p0475b2704",
+          "last_xml": "pT02p0475c0901",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa-2.296",
+              "type": "full",
+              "other_endpoint": "sa1298",
+              "classification": "chinese_kin"
+            }
+          ]
+        },
+        {
+          "id": "sa-2.297",
+          "first_xml": "pT02p0475c1004",
+          "last_xml": "lgT02p0476a2101",
+          "index_edges": [
+            {
+              "matched_endpoint": "sa-2.297",
+              "type": "full",
+              "other_endpoint": "sa1299",
+              "classification": "chinese_kin"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "window": "sa25–29",
+      "list": "T II 6a22; lgT02p0006a2201",
+      "catchwords": [
+        [
+          "多聞",
+          25,
+          "much learning"
+        ],
+        [
+          "善說法",
+          26,
+          "Dhamma teacher"
+        ],
+        [
+          "向法",
+          27,
+          "practice in accordance with Dhamma"
+        ],
+        [
+          "涅槃",
+          28,
+          "nibbāna here and now"
+        ],
+        [
+          "三蜜離提問云何說法師",
+          29,
+          "Samiddhi asks about Dhamma teacher"
+        ]
+      ],
+      "direct_review": [
+        "SĀ 25 pT02p0005c0311; SĀ 26 pT02p0005c1415; SĀ 27 pT02p0005c2415; SĀ 28 pT02p0006a0605; SĀ 29 pT02p0006a1303, pT02p0006a1701",
+        "SN 22.115:1.3–13; SN 22.116:1.3–14; SN 22.39–42:1.2–6 and SN 22.42:2.0–4"
+      ],
+      "finding": "The list corresponds to all five numbered units. SN 22.115–116 combine Dhamma teacher, practicing in accordance with Dhamma and present-life nibbāna in one discourse; Chinese SĀ 26–28 separate them and add a question about much learning (25) and Samiddhi (29). The already imported range links SĀ 26 ↔ SN 22.115–116 and SĀ 27 ↔ SN 22.39–42 were not counted by the exact-ID filter. SN 22.39–42 varies disenchantment, impermanence, suffering and not-self while SĀ 27 asks directly about disenchantment, dispassion and cessation. The shared grouping principle is diagnostic, not proof which arrangement came first. SĀ 28 has indexed up2.078; not collated here."
+    },
+    {
+      "window": "sa59–64",
+      "list": "T II 17a21; lgT02p0017a2101",
+      "catchwords": [
+        [
+          "生滅",
+          59,
+          "arising and cessation"
+        ],
+        [
+          "不樂",
+          60,
+          "not delighting"
+        ],
+        [
+          "三種分別 / 貪著 / 等觀察",
+          null,
+          "possible multiple references to distinctions, attachment and observation; exact allocation 61–63 ambiguous"
+        ],
+        [
+          "優陀那",
+          64,
+          "possible double function as label or final discourse title; discourse contains stated utterance; final phrase may name summary itself"
+        ]
+      ],
+      "direct_review": [
+        "SĀ 59 pT02p0015b1103; SĀ 60 pT02p0015b2303 and pT02p0015c0504; SĀ 61 pT02p0015c1613–pT02p0016a1411; SĀ 62 pT02p0016a2003–pT02p0016b0109; SĀ 63 pT02p0016b1403–pT02p0016b2614; SĀ 64 pT02p0016c0504, lgT02p0016c0801, lgT02p001601, pT02p0017a0101, lgT02p0017a2101",
+        "SN 22.56:3.4–5, 6.5–6, 9.5–6, 10.5–6, 13.5–6; SN 25.10:1.2–2.5; SN 22.55:1.2–5, 13.7–9"
+      ],
+      "finding": "SĀ 59 gives delight/craving (愛喜) as origin of form, contact for feeling, perception and formations, and name-and-form for consciousness. SN 22.56:3.4 gives nutriment as origin of form but shares contact and name-and-form for the other aggregates. SĀ 61 defines aggregates and then distinguishes faith-followers, Dhamma-followers, stream-enterers and arahants. SN 25.10 repeats faith/assent, wisdom/reflection, and stream-entry with impermanence, but not the Chinese full definition/arahant sequence; SĀ's faith-follower is described in relation to reflective wisdom, whereas Pāli explicitly says saddahati adhimuccati. This is a thematic/sectional comparison, not established full parallel. SĀ 64 explicitly introduces inspired utterance, includes an embedded teaching verse, then closes with separate mnemonic verse after prose closing; SN 22.55 also introduces udāna. This supports the functional distinction of utterance and list. The term in the final list may have double reference and exact assignments of middle labels remain unsettled."
+    },
+    {
+      "window": "sa65–68",
+      "list": "T II 18a24; lgT02p0018a2401",
+      "catchwords": [
+        [
+          "受",
+          65,
+          "feeling"
+        ],
+        [
+          "生",
+          66,
+          "future arising"
+        ],
+        [
+          "樂",
+          67,
+          "delight"
+        ],
+        [
+          "六入處",
+          68,
+          "six sense fields"
+        ],
+        [
+          "一一十二種",
+          null,
+          "twelve varieties for each; explicit prose repetition instructions"
+        ]
+      ],
+      "direct_review": [
+        "SĀ 65 pT02p0017a2403, pT02p0017a2811–pT02p0017b1401; SĀ 66 pT02p0017b1703–pT02p0017c0901; SĀ 67 pT02p0017c1103–pT02p0018a0501; SĀ 68 pT02p0018a0702–pT02p0018a2301",
+        "SN 22.5:1.4–7, 3.2–8, 8.2–6; SN 22.6:1.2–6; SN 22.7:1.2–5, 9.4–6; SĀ 43 pT02p0010c2003–pT02p0011a0116; MN 138:20.1–21.16; SN 35.106:1.1–5, 2.18–20; SN 12.43:2.1–5"
+      ],
+      "finding": "Four elaborations of meditative investigation into arising and cessation: feeling → grasping → becoming (65); future aggregate arising through delight (66); delight → grasping → becoming (67); sensory contact → feeling → craving (68). Each ends with variants to be expanded, and the closing mnemonic says twelve for each. SĀ 67 most closely follows SN 22.5's delight/grasping/becoming and cessation formula, and SĀ 65 shares the concentration opening, but its sequence begins from feelings. SĀ 68 shares the sensory chain in SN 35.106/SN 12.43, not an asserted full link. SĀ 66's imported full relation to SN 22.7 and SĀ 43 is contradicted by the different diagnostic theme (agitation through appropriating changing aggregates vs meditative arising/cessation). MN 138:20–21 is similarly about agitation and changes, not SĀ 66's specific content. Flag for source-index review; don't alter upstream. The existing SĀ 65 ↔ SN 22.5–6 range is not missing. Twelve variants per base is a transmitted instruction, not a reconstructed total of extant individual texts."
+    },
+    {
+      "window": "sa-2.199–213",
+      "list": "T II 453b19; lgT02p0453b1901",
+      "catchwords": [
+        [
+          "優陟",
+          199
+        ],
+        [
+          "分匿",
+          200
+        ],
+        [
+          "俱迦那",
+          201
+        ],
+        [
+          "須達",
+          202
+        ],
+        [
+          "長爪",
+          203
+        ],
+        [
+          "奢羅浮",
+          204
+        ],
+        [
+          "重床",
+          205,
+          "body 重巢; unresolved character difference"
+        ],
+        [
+          "三諦",
+          206
+        ],
+        [
+          "闡陀",
+          207
+        ],
+        [
+          "二不留得",
+          "208–209",
+          "two outsider dialogues; names rendered 優陟 in T100 prose, 補屢/補縷低迦 in T99"
+        ],
+        [
+          "尸蔔根",
+          210,
+          "Sīvaka question about training; exact sense of 根 in this list unresolved"
+        ],
+        [
+          "尸蔔",
+          211
+        ],
+        [
+          "那羅婆力迦",
+          212
+        ],
+        [
+          "須跋陀羅",
+          213,
+          "cross-reference only, then fifteenth"
+        ]
+      ],
+      "direct_review": [
+        "SĀ-2 199–213 diagnostic opening/closing and list; SĀ 965–979 corresponding opening/closing, especially SĀ 966 pT02p0248a1702–pT02p0248b0112, 972 pT02p0251a2103–pT02p0251b1617, 973 pT02p0251b2111–pT02p0251c2011, 979 pT02p0254a2309–pT02p0254b2706",
+        "SĀ-2 200 pT02p0447c1708–pT02p0448a2011; 206 pT02p0450c1408–pT02p0451a0906; 207 pT02p0451a1104–pT02p0451b0805; 211 pT02p0452b0408–pT02p0452c1114; 213 pT02p0453b1804",
+        "AN 10.95:1.1–2.2, AN 10.96:1.1–2.3, AN 10.93:1.1–7, MN 74:1.1–2.6, AN 3.64:1.1–7, AN 4.185:4.1–7.4, AN 3.71:1.1–5.3, SN 36.21:1.4–3.14, DN 16:5.27–30"
+      ],
+      "finding": "The transmitted list names or describes fifteen matters; SĀ-2 213 is a one-line referral to a collection of verses, not a complete discourse. SĀ 979 has a full Subhadra scene and DN 16:5.27–30 a comparable scene with the eightfold path and four types of samaṇa. The Chinese blocks match locally by interlocutor and teaching, including SĀ-2 200 ↔ SĀ 966 (annihilation accusation and conceit), 206 ↔ 972 (three brahmin truths), 207 ↔ 973 (Ānanda and Channa on abandoning greed, hatred and delusion). These three pairs are not directly indexed at exact endpoints; candidate refinements only. T100 and T99 names vary and the 'two' marker and some individual label spellings remain provisional. T100 and T99 have three brahmin truths while AN 4.185 explicitly has four (splitting sensuality and becoming into two; Chinese general arising/cessation formula differs). T100 206 adds a deity's verse and subsequent conversions, unlike T99's closing. AN 3.71 contains additional unwholesome bodily/verbal/mental conduct and understanding own/other welfare; the eightfold path is shared. Pāli parallels span AN, MN, SN and DN at different degrees/levels; the common Chinese group is interlocutor-oriented, not constituted by one doctrinal theme. No direction of collection transfer established. Sanskrit resembling links and other witness relations are listed in index but not inspected."
+    },
+    {
+      "window": "sa-2.288–297",
+      "list": "T II 476a21; lgT02p0476a2101",
+      "catchwords": [
+        [
+          "大地",
+          288
+        ],
+        [
+          "火不燒",
+          289
+        ],
+        [
+          "誰齎糧",
+          290
+        ],
+        [
+          "所願",
+          291
+        ],
+        [
+          "甚能",
+          292
+        ],
+        [
+          "車乘",
+          293
+        ],
+        [
+          "鋸陀女",
+          294
+        ],
+        [
+          "算數",
+          295
+        ],
+        [
+          "何重",
+          296
+        ],
+        [
+          "十善",
+          297
+        ]
+      ],
+      "direct_review": [
+        "T100 SĀ-2 288–297 diagnostic question verses/topics and selected answer verses; T99 SĀ 1290–1299 question and answer verse samples",
+        "SĀ-2 289 lgT02p0474b1101, lgT02p0474b1801; SĀ 1291 lgT02p0355c2301, lgT02p0355c2901; SN 1.52:1.1–2.4",
+        "SĀ-2 290 lgT02p0474b2901, lgT02p0474c0601; SĀ 1292 lgT02p0356a1301, lgT02p0356a1701; SN 1.77:2.1–4, 4.1–4; SN 1.79:1.1, 2.1",
+        "SĀ-2 291 lgT02p0474c1701, lgT02p0474c2001; SĀ-2 292 lgT02p0474c2901, lgT02p0475a0501; SĀ 1293 lgT02p0356a2901, lgT02p0356b0401; SĀ 1294 lgT02p0356b2201, lgT02p0356b2501"
+      ],
+      "finding": "The summary matches ten named topics in T100. T99 local sequence has two motifs in reverse order: T100 291 (happiness of fulfilled desires vs desirelessness) corresponds by question and answer to T99 1294; T100 292 (what is hardest: patience, giving when poor, ethical practice under adversity, renunciation when prosperous) corresponds to T99 1293. The imported full links 291 ↔ 1293 and 292 ↔ 1294 are inconsistent with the diagnostic content and appear transposed. Preserve as candidates for direct index correction; don't change upstream. T100 289 and T99 1291 both ask what survives fire, wind, flood and theft (merit), whereas SN 1.52 shares only merit that thieves cannot take; the imported Chinese resembling vs Pāli full labels deserve reassessment. T100 290 and T99 1292 both ask about provisions, theft, welcome renunciants (faith as provisions, merit, etc.); the Pāli material is split by motif between SN 1.77 and SN 1.79. No exact Chinese cross-link imported for 290 ↔ 1292. This suggests stable local subject membership with a specifically demonstrable local order variant; no priority or full parallel census."
+    }
+  ],
+  "limits": "All five list elements and 40 Chinese numbered-unit metadata checked through pinned EBS data; selected diagnostic Chinese and Pāli passages compared, not every line of every parallel. Index labels preserved as evidence of index behavior; new candidate links are not promoted to full verified relationships. No external web search or new remote primary retrieval; other Chinese editions, Tibetan/Sanskrit witnesses, long-gap and remaining lower-coverage intervals and all uncertain labels not exhaustively assessed. No independent scholarly review."
+}
