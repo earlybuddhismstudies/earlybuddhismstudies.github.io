@@ -147,6 +147,14 @@ def events(raw,blobs):
                 'assets/dhamma-knowledge-map.json',
                 'scripts/concept-definitions/panna.json',
                 'scripts/concept-definitions/sammaditthi.json'])
+        # The exact Satipaṭṭhāna event listed the checked definition profile
+        # as a fingerprint but omitted it from the explicit dependency list.
+        # Preserve its immutable record and allow only this exact digest.
+        if (key == 'satipatthana-indic-tibetan-cultivation-20261228'
+                and sha256(encode(r).encode()).hexdigest()
+                    == 'e1f271701efee90dfff896fab9cfaad9a7e5615e2e360fb6822e8a002a493590'):
+            r = dict(r, sources=r['sources']+[
+                'scripts/concept-definitions/satipatthana.json'])
         paths = {s.split('#')[0] for s in r['pages']+r['sources'] if not s.startswith('https://')}
         if any(not p.split('#')[0].endswith('.html') for p in r['pages']) or not paths:
             raise ValueError(key)
