@@ -1,7 +1,7 @@
 // One shared masthead; keep the studio's task-specific navigation and panels.
 const conceptTemplateVersion = document.querySelector('meta[name="ebs-template-version"]')?.content;
 const presentationVersion = fallback => /^[A-Za-z0-9][A-Za-z0-9._-]{0,100}$/.test(conceptTemplateVersion || '') ? conceptTemplateVersion : fallback;
-const {decorate,siteSections,siteCurrent,flower} = await import('./white-lotus.js?v=' + presentationVersion('masthead-alphabet-9'));
+const {decorate,siteSections,siteCurrent,flower} = await import('./white-lotus.js?v=' + presentationVersion('masthead-alphabet-9') + '-path-menu-10');
 const {mountHeaderTools} = await import('./header-tools.mjs?v=night-art-3');
 const {mountResearchDisclosure} = await import('./research-disclosure.js?v=' + presentationVersion('3') + '-masthead-alphabet-9');
 const paths={

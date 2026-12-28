@@ -55,8 +55,8 @@ try{
      if(path==='/thematic-studies.html'){assert.ok(state.themes.length>=9);assert.ok(state.themes.every(Boolean));}
      console.log(path+' '+width+'px PASS, '+state.total+' navigation cues');
      const expected=[
-       ['', ['Home','The Early Buddhist Path']],
-       ['Dhamma Studies',['Textual Studies','Concept Studies','Thematic Studies','Research Findings','Dhamma Knowledge Map']],
+       ['', ['Home']],
+       ['Dhamma Studies',['The Early Buddhist Path','Textual Studies','Concept Studies','Thematic Studies','Research Findings','Dhamma Knowledge Map']],
        ['Texts & History',['Early Buddhist Texts','History of Early Buddhism','Comparative Studies']],
        ['Reading & Inspiration',['Similes & Metaphors','Voices of Awakening']],
        ['Pāli Language Studies',['Overview','Guided Course','Sutta Reading','About Pāli']],
@@ -76,6 +76,7 @@ try{
      assert.ok(nav.visible&&nav.left>=-1&&nav.right<=nav.viewport+1&&nav.scroll<=nav.client+2,path+' menu fits viewport');
      assert.ok(nav.links.every(l=>l.h>0&&l.x>=nav.left-1&&l.right<=nav.right+1),path+' menu headings & links fit');
      if(width<600)assert.ok(nav.links.filter(l=>l.link).every(l=>l.h>=43),path+' mobile link touch targets');
+     if(path==='/texts/dhamma-path.html'||path==='/texts/dhamma-path-guide.html'||path.startsWith('/going-forth/'))assert.equal(nav.current,'/texts/dhamma-path.html',path+' path active parent');
      if(path.startsWith('/comparative/'))assert.equal(nav.current,'/comparative-buddhist-studies.html',path+' active parent');
      if(path==='/pali/')assert.equal(nav.extra,false,'Pāli tool list stays collapsed at overview');
      if(width<600){
