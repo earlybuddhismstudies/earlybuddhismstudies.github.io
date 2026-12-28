@@ -33,7 +33,8 @@ for chapter in re.finditer(r'<article class="chapter" id="(kap\d+)">(.*?)</artic
         line=clean(re.sub('<details.*?</details>',token,pi,flags=re.S).replace('<span class="pali-line">',' '))
         english=' '.join(map(clean,re.findall('<span class="english-line">(.*?)</span>',en,re.S)))
         assert line and english and annotations
-        verses.append([chapter[1],line,english,annotations])
+        credit="ebs" if 'class="verse-language">EBS translation<' in en else "legacy"
+        verses.append([chapter[1],line,english,annotations,credit])
 assert len(verses)==423,len(verses)
 (out/'verses.json').write_text(json.dumps(verses,ensure_ascii=False,separators=(',',':')))
 print(len(verses),sum(len(v[3]) for v in verses),sum(not a[1] for v in verses for a in v[3]))

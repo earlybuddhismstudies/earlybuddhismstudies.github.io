@@ -1,0 +1,58 @@
+name: EBS translation quality
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '**.html'
+      - '**.js'
+      - '**.mjs'
+      - '**.json'
+      - 'scripts/check_translation_policy.py'
+      - 'scripts/test_translation_policy.py'
+      - '.github/workflows/translation-quality.yml'
+  pull_request:
+    paths:
+      - '**.html'
+      - '**.js'
+      - '**.mjs'
+      - '**.json'
+      - 'scripts/check_translation_policy.py'
+      - 'scripts/test_translation_policy.py'
+      - '.github/workflows/translation-quality.yml'
+permissions:
+  contents: read
+concurrency:
+  group: ebs-translation-quality-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  translation-policy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Test translation-policy rules
+        run: python3 -m unittest discover -s scripts -p test_translation_policy.py
+      - name: Audit site and reject new unresolved translations
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          set -euo pipefail
+          args=()
+          if [[ "$BASE_SHA" =~ ^[0-9a-f]{40}$ && "$BASE_SHA" != 0000000000000000000000000000000000000000 ]]; then
+            if ! git cat-file -e "$BASE_SHA^{commit}" 2>/dev/null; then
+              git fetch --no-tags --depth=1 origin "$BASE_SHA"
+            fi
+            args+=(--against "$BASE_SHA")
+          fi
+          python3 scripts/check_translation_policy.py "${args[@]}" --report "$RUNNER_TEMP/translation-quality/report.json"
+      - name: Retain the current migration queue
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ebs-translation-inventory
+          path: ${{ runner.temp }}/translation-quality/report.json
+          retention-days: 7
+          if-no-files-found: warn

@@ -6,7 +6,7 @@ import {action,icon,focusMode} from '/assets/pali-shell.js?v=warm-rail-1';
 import {curriculum,suttaPaths,segments,guidedLines,grammarEligible,orderEligible,vocabularyEligible,sourceAbbreviated,label as grammarLabel} from './curriculum.js?v=course-activity-1';
 import {notes,translationHint,readingKey,readerUnits,unitAlignment,selectReadingUnit} from './reading-notes.js?v=course-reviews-3';
 import {record,historyFor,wordId,grammarId,stage,nextGap,setManualMastery,isManuallyMastered} from '/assets/pali-learning.js?v=course-activity-1';
-import {data,openStudy,lookup,verses,norm,words} from '/assets/pali-db.js';
+import {data,openStudy,lookup,verses,norm,words} from '/assets/pali-db.js?v=translation-provenance-1';
 import {createAnswerExercise} from './course-exercise.js?v=spaced-repetition-3';
 import {nextCourseItem,postponeCourseItems,resumeCourseItems,deferredCourseItems} from './course-queue.js?v=course-activity-1';
 import {guidedLessons} from './guided-lessons.js?v=language-only-1';
@@ -795,7 +795,7 @@ function controls(){
   bar.className='page-controls';
   bar.replaceChildren(target,bookPicker,action('prev','Previous passage',prev.onclick),action('next','Next passage',next.onclick));source.append(bar);return;
  }
- source.append(bar,a(label(line),line.url),' · ',small(imported||verse?(line.en?'Bhikkhu Sujato · CC0':'Pāli only'):'EBS study text'),a('Study this text','#studio'));
+ source.append(bar,a(label(line),line.url),' · ',small(imported||verse?(line.en?(line.translation==='ebs'?'EBS translation':'Bhikkhu Sujato · CC0'):'Pāli only'):'EBS study text'),a('Study this text','#studio'));
 }
 function formHelp(tag){
  const info={nom:'The nominative often marks the subject.',acc:'The accusative can mark an object or a time expression.',instr:'The instrumental can express means or agency.',dat:'The dative can mark the recipient.',abl:'The ablative can express a source or separation.',gen:'The genitive often links one noun to another, as in “of” or “belonging to”.',loc:'The locative often tells you where something happens.',voc:'The vocative signals direct address.',pr:'A present verb can describe a scene in a past narrative.',fut:'A future verb describes what will happen.',aor:'An aorist commonly presents an event in the past.',sg:'Singular refers to one.',pl:'Plural refers to more than one.','1st':'The speaker is included.','2nd':'The person addressed is the subject.','3rd':'The verb speaks about someone or something.'};
@@ -1064,7 +1064,7 @@ function reader(){
  for(const k of ['known','learning','new','unknown'])legend.append(node('span',k==='unknown'?'Unresolved':k,k),'  ');
  opts.append(btn('Toggle Pāli',()=>{pi.hidden=!pi.hidden;closeAnalysis()}),btn('Word colours',()=>{state.colours=pi.classList.toggle('show-status');legend.hidden=!state.colours;save()}),learn,a('Translation practice','#translate'));
  settings.append(node('summary','Reading settings'),opts,legend);
- const credit=a(line.id.startsWith('sc/')||line.id.startsWith('dhp')?(line.en?'Bhikkhu Sujato · SuttaCentral':'Pāli · SuttaCentral'):'EBS · '+label(line),line.url);credit.className='credit';
+ const credit=a(line.id.startsWith('sc/')||line.id.startsWith('dhp')?(line.en?(line.translation==='ebs'?'EBS translation':'Bhikkhu Sujato · SuttaCentral'):'Pāli · SuttaCentral'):'EBS · '+label(line),line.url);credit.className='credit';
  add(pi,en,credit,bar,settings);
  const note=node('section','','reading-note');
  if(line.lesson)note.append(node('h2','How to read this sentence'),p(line.lesson));

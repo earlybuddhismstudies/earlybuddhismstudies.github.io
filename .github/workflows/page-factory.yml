@@ -258,6 +258,7 @@ jobs:
             --report-dir "$RUNNER_TEMP/page-factory-publish/applied" \
             --expected-plan-sha256 "$AUDIT_PLAN_DIGEST"
           python3 scripts/page_factory.py verify --report-dir "$RUNNER_TEMP/page-factory-publish/replayed"
+          python3 scripts/check_translation_policy.py --report "$RUNNER_TEMP/translation-prepublish.json"
           python3 scripts/page_factory_publish.py stage \
             --report "$RUNNER_TEMP/page-factory-publish/applied/report.json" \
             --expected-revision "$EXPECTED_SHA" --expected-plan-digest "$AUDIT_PLAN_DIGEST"

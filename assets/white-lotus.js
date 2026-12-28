@@ -165,15 +165,15 @@ function concept(){
 // The public anthology is also the source of the homepage rotation.
 // Keep a small fallback for offline visits and a failed anthology request.
 const fallback=[
- ['In this teaching thus well-explained, those who have a degree of faith and love for me are all bound for heaven.','MN 22:47.2 · Bhikkhu Sujato','https://suttacentral.net/mn22/en/sujato#47.2'],
- ['My faith and joy and intent and mindfulness never stray from Gotama’s teaching. I bow to whatever direction the one of vast wisdom heads.','Snp 5.19:13.1 · Bhikkhu Sujato','https://suttacentral.net/snp5.19/en/sujato#13.1'],
- ['Whatever a mendicant repeatedly thinks about and considers, in that direction the mind inclines.','MN 19:6.1 · EBS','/texts/mn19.html#inclination']
+ ["Monks, in the Dhamma I have taught so well, made plain, open and manifest, free of patchwork, all those who have even a little faith and affection for me are destined for heaven.", "MN 22:47.2 · EBS translation", "https://suttacentral.net/mn22/pli/ms#47.2"],
+ ["Faith, rapture, mind and mindfulness — none of these turn away from Gotama’s teaching. In whatever direction the one of vast wisdom goes, in that very direction I bow.", "Snp 5.19:13.1 · EBS translation", "https://suttacentral.net/snp5.19/pli/ms#13.1"],
+ ["Whatever a mendicant repeatedly thinks about and considers, in that direction the mind inclines.", "MN 19:6.1 · EBS translation", "/texts/mn19.html#inclination"]
 ];
 async function quotations(){
  const response=await fetch('/quotations.html',{signal:window.AbortSignal?.timeout?.(10000)});
  if(!response.ok)throw Error('Quotation list unavailable');
  const doc=new DOMParser().parseFromString(await response.text(),'text/html');
- const entries=[...doc.querySelectorAll('.quotes figure')];
+ const entries=[...doc.querySelectorAll('.quotes figure')].filter(item=>item.querySelector('figcaption a')?.textContent.includes('EBS translation'));
  if(!entries.length)throw Error('Empty quotation list');
  return entries.map(item=>{
   const a=item.querySelector('figcaption a');

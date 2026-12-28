@@ -1482,15 +1482,16 @@ window.initPericopeTranslations=function(lines){
 const passage=document.getElementById('passage'),slug=location.pathname.split('/').pop().replace('.html',''),t=window.pericopeTranslationsData[slug];
 const panel=document.querySelector('.pc-reading-controls');panel.classList.add('pc-floating-controls');
 const label=document.createElement('label');label.className='pc-translation-label';label.textContent='English translation';
-const select=document.createElement('select');select.id='pcTranslation';select.add(new Option('EBS · literal study translation','ebs'));
-if(t&&t.lines.length===lines.length&&t.lines.every(x=>typeof x==='string'&&x.trim()))select.add(new Option(t.name,'sujato'));
+const select=document.createElement('select');select.id='pcTranslation';select.add(new Option('EBS · study translation (draft)','ebs'));
+// Translation role: default = EBS; the published rendering is an explicit comparison only.
+if(t&&t.lines.length===lines.length&&t.lines.every(x=>typeof x==='string'&&x.trim()))select.add(new Option('Compare · '+t.name,'sujato'));
 label.append(select);panel.prepend(label);
 const note=document.createElement('small');note.className='pc-translation-note';panel.append(note);
 const read=k=>{try{return localStorage.getItem(k)}catch{return null}}, save=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
 function render(){const sujato=select.value==='sujato';passage.dataset.translation=select.value;[...passage.querySelectorAll('.parallel')].forEach((row,i)=>{row.lastElementChild.textContent=sujato?t.lines[i]:lines[i][1];row.lastElementChild.dataset.translationLabel=sujato?'SUJATO · ENGLISH':'EBS · ENGLISH (DRAFT)'});
-note.replaceChildren();if(sujato){const link=document.createElement('a');link.href='https://suttacentral.net/'+t.source+'/en/sujato';link.textContent=t.source+' · Bhikkhu Sujato (CC0)';note.append(link);if(t.note)note.append(' · '+t.note)}else note.textContent='EBS draft translation.';
-save('ebs-pericope-translation-v2',select.value);passage.dispatchEvent(new Event('pc-translation-change'))}
-if([...select.options].some(o=>o.value===read('ebs-pericope-translation-v2')))select.value=read('ebs-pericope-translation-v2');select.addEventListener('change',render);
+note.replaceChildren();if(sujato){const link=document.createElement('a');link.href='https://suttacentral.net/'+t.source+'/en/sujato';link.textContent=t.source+' · Bhikkhu Sujato (CC0)';note.append(link);if(t.note)note.append(' · '+t.note)}else note.textContent='EBS study translation (draft; not independently expert-reviewed).';
+passage.dispatchEvent(new Event('pc-translation-change'))}
+select.value='ebs';select.addEventListener('change',render);
 for(const [id,cls] of [['pcHidePali','pc-hide-pali'],['pcHideEnglish','pc-hide-english']]){const input=document.getElementById(id);input.checked=read('ebs-pericope-'+id)==='true';function toggle(){passage.classList.toggle(cls,input.checked);save('ebs-pericope-'+id,String(input.checked));passage.dispatchEvent(new Event('pc-translation-change'))}input.addEventListener('change',toggle);toggle()}
 render();
 };

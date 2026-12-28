@@ -198,6 +198,7 @@ jobs:
             --report-dir "$RUNNER_TEMP/concept-remodel-publish/applied" \
             --expected-plan-sha256 "$AUDIT_PLAN_SHA256"
           python3 scripts/concept_remodel.py verify --report-dir "$RUNNER_TEMP/concept-remodel-publish/replayed"
+          python3 scripts/check_translation_policy.py --report "$RUNNER_TEMP/translation-prepublish.json"
           python3 scripts/concept_remodel_publish.py stage \
             --report "$RUNNER_TEMP/concept-remodel-publish/applied/report.json" \
             --expected-revision "$EXPECTED_SHA" --expected-plan-sha256 "$AUDIT_PLAN_SHA256" \

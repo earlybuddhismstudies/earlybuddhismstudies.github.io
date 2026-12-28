@@ -100,14 +100,14 @@ export async function openStudy(){
  const exampleCount=deck.filter(([lemma])=>samples.has(norm(lemma))).length;
  return {exampleCount,deck,lemmas,forms,ranks,rank,samples,lines,pc,mn,meta,concepts:idx.concepts};
 }
-// Bhikkhu Sujato, CC0. Context is attached by occurrence rather than surface.
+// Individual verse provenance from the generated study page. Context is attached by occurrence rather than surface.
 export async function verses(){
  const records=await data('/pali/study/verses.json');
- return records.map(([chapter,pi,en,annotations],i)=>{
+ return records.map(([chapter,pi,en,annotations,translation="legacy"],i)=>{
    const url='/dhammapada-study.html#'+chapter,ref='dhp'+(i+1);
    const tokens=annotations.map(([text,lemma,meaning,grammar],j)=>({
      text,j,context:lemma?[{lemma,grammar,meaning,parts:lemma.split(/\s*\+\s*/),source:url}]:[]
    }));
-   return {id:ref,ref,url,pi,en,tokens};
+   return {id:ref,ref,url,pi,en,tokens,translation};
  });
 }
