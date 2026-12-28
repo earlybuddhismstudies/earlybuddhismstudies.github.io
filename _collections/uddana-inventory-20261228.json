@@ -1,0 +1,1265 @@
+{
+  "date": "2026-12-28",
+  "status": "bounded research checkpoint; public guide expansion remains a later editorial pass",
+  "prior_record": "_collections/uddana-evidence-20261228.json",
+  "replay": {
+    "script": "scripts/check-uddana-inventory.py",
+    "script_sha256": "623d5c1bd09acfc87d862d1860707c9cc8a7e26148f368d59dd3a42ab57bfc00",
+    "command": "python3 scripts/check-uddana-inventory.py --t99 /path/to/T02n0099.xml --t100 /path/to/T02n0100.xml --parallel-index /path/to/parallel-index.json"
+  },
+  "inventory": {
+    "t99": {
+      "source_sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+      "verse_elements": 970,
+      "heuristic_candidates": 16,
+      "reviewed_list_elements": 15,
+      "provisional_list_locations": 15,
+      "candidates": [
+        {
+          "xml_id": "lgT02p0001c2001",
+          "scroll": 1,
+          "numbered_discourse": 7,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": true,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0003a0401",
+          "scroll": 1,
+          "numbered_discourse": 14,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": true,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0005b2601",
+          "scroll": 1,
+          "numbered_discourse": 24,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": true,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0006a2201",
+          "scroll": 1,
+          "numbered_discourse": 29,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": false,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0008b1301",
+          "scroll": 2,
+          "numbered_discourse": 36,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": true,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0012a0701",
+          "scroll": 2,
+          "numbered_discourse": 46,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": true,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0013c0501",
+          "scroll": 2,
+          "numbered_discourse": 56,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": true,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0015b0201",
+          "scroll": 2,
+          "numbered_discourse": 58,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": true,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p001601",
+          "scroll": 3,
+          "numbered_discourse": 64,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": false,
+          "next_text_element": "p",
+          "classification": "embedded doctrinal verse in SĀ 64"
+        },
+        {
+          "xml_id": "lgT02p0017a2101",
+          "scroll": 3,
+          "numbered_discourse": 64,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": true,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0018a2401",
+          "scroll": 3,
+          "numbered_discourse": 68,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": false,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0019a0201",
+          "scroll": 3,
+          "numbered_discourse": 71,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": false,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0021a2301",
+          "scroll": 3,
+          "numbered_discourse": 81,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": true,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0037b2601",
+          "scroll": 5,
+          "numbered_discourse": 110,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": false,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0067a2001",
+          "scroll": 10,
+          "numbered_discourse": 262,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": false,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0072b1201",
+          "scroll": 10,
+          "numbered_discourse": 272,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": true,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        }
+      ],
+      "grouped_locations": [
+        {
+          "scroll": 1,
+          "numbered_discourse": 7,
+          "xml_ids": [
+            "lgT02p0001c2001"
+          ]
+        },
+        {
+          "scroll": 1,
+          "numbered_discourse": 14,
+          "xml_ids": [
+            "lgT02p0003a0401"
+          ]
+        },
+        {
+          "scroll": 1,
+          "numbered_discourse": 24,
+          "xml_ids": [
+            "lgT02p0005b2601"
+          ]
+        },
+        {
+          "scroll": 1,
+          "numbered_discourse": 29,
+          "xml_ids": [
+            "lgT02p0006a2201"
+          ]
+        },
+        {
+          "scroll": 2,
+          "numbered_discourse": 36,
+          "xml_ids": [
+            "lgT02p0008b1301"
+          ]
+        },
+        {
+          "scroll": 2,
+          "numbered_discourse": 46,
+          "xml_ids": [
+            "lgT02p0012a0701"
+          ]
+        },
+        {
+          "scroll": 2,
+          "numbered_discourse": 56,
+          "xml_ids": [
+            "lgT02p0013c0501"
+          ]
+        },
+        {
+          "scroll": 2,
+          "numbered_discourse": 58,
+          "xml_ids": [
+            "lgT02p0015b0201"
+          ]
+        },
+        {
+          "scroll": 3,
+          "numbered_discourse": 64,
+          "xml_ids": [
+            "lgT02p0017a2101"
+          ]
+        },
+        {
+          "scroll": 3,
+          "numbered_discourse": 68,
+          "xml_ids": [
+            "lgT02p0018a2401"
+          ]
+        },
+        {
+          "scroll": 3,
+          "numbered_discourse": 71,
+          "xml_ids": [
+            "lgT02p0019a0201"
+          ]
+        },
+        {
+          "scroll": 3,
+          "numbered_discourse": 81,
+          "xml_ids": [
+            "lgT02p0021a2301"
+          ]
+        },
+        {
+          "scroll": 5,
+          "numbered_discourse": 110,
+          "xml_ids": [
+            "lgT02p0037b2601"
+          ]
+        },
+        {
+          "scroll": 10,
+          "numbered_discourse": 262,
+          "xml_ids": [
+            "lgT02p0067a2001"
+          ]
+        },
+        {
+          "scroll": 10,
+          "numbered_discourse": 272,
+          "xml_ids": [
+            "lgT02p0072b1201"
+          ]
+        }
+      ],
+      "label_pattern_locations": [
+        {
+          "xml_id": "lgT02p0017a2101",
+          "element": "lg",
+          "scroll": 3,
+          "numbered_discourse": 64
+        },
+        {
+          "xml_id": "pT02p0052b1007",
+          "element": "p",
+          "scroll": 8,
+          "numbered_discourse": 205
+        },
+        {
+          "xml_id": "pT02p0300c0502",
+          "element": "p",
+          "scroll": 41,
+          "numbered_discourse": 1138
+        }
+      ]
+    },
+    "t100": {
+      "source_sha256": "b877128ea12518590ae0d1f1b14abea26ea7ea7e862c236fe12b7c40899d9ab5",
+      "verse_elements": 704,
+      "heuristic_candidates": 28,
+      "reviewed_list_elements": 28,
+      "provisional_list_locations": 26,
+      "candidates": [
+        {
+          "xml_id": "lgT02p0376c1201",
+          "scroll": 1,
+          "numbered_discourse": 11,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": true,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0381a1701",
+          "scroll": 1,
+          "numbered_discourse": 22,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": true,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0384b1001",
+          "scroll": 2,
+          "numbered_discourse": 32,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": true,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0387c1101",
+          "scroll": 2,
+          "numbered_discourse": 42,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": true,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0391b2801",
+          "scroll": 3,
+          "numbered_discourse": 52,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": true,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0395b2101",
+          "scroll": 3,
+          "numbered_discourse": 62,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": true,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0400a2101",
+          "scroll": 4,
+          "numbered_discourse": 73,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": false,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0402c2701",
+          "scroll": 4,
+          "numbered_discourse": 83,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": true,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0419c2501",
+          "scroll": 6,
+          "numbered_discourse": 121,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": true,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0425c2101",
+          "scroll": 7,
+          "numbered_discourse": 131,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": true,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0428a1201",
+          "scroll": 8,
+          "numbered_discourse": 141,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": true,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0431b0201",
+          "scroll": 8,
+          "numbered_discourse": 151,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": true,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0434c2301",
+          "scroll": 8,
+          "numbered_discourse": 160,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": true,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0439a0101",
+          "scroll": 9,
+          "numbered_discourse": 180,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": false,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0443a0301",
+          "scroll": 9,
+          "numbered_discourse": 189,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": true,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0447b0901",
+          "scroll": 10,
+          "numbered_discourse": 198,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": true,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0453b1901",
+          "scroll": 11,
+          "numbered_discourse": 213,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": false,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0456b2101",
+          "scroll": 12,
+          "numbered_discourse": 223,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": false,
+          "next_text_element": "lg",
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0456b2201",
+          "scroll": 12,
+          "numbered_discourse": 223,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": false,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0461c0401",
+          "scroll": 12,
+          "numbered_discourse": 249,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": true,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0474a1901",
+          "scroll": 14,
+          "numbered_discourse": 287,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": false,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0476a2101",
+          "scroll": 14,
+          "numbered_discourse": 297,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": false,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0478c0101",
+          "scroll": 15,
+          "numbered_discourse": 307,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": false,
+          "next_text_element": "lg",
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0478c0401",
+          "scroll": 15,
+          "numbered_discourse": 307,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": false,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0480a2201",
+          "scroll": 15,
+          "numbered_discourse": 317,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": false,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0485b2301",
+          "scroll": 15,
+          "numbered_discourse": 329,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": true,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0487c0401",
+          "scroll": 16,
+          "numbered_discourse": 340,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": true,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        },
+        {
+          "xml_id": "lgT02p0489b0401",
+          "scroll": 16,
+          "numbered_discourse": 350,
+          "unquoted": true,
+          "immediately_after_recognizable_closing": true,
+          "next_text_element": null,
+          "classification": "recitation-list candidate; catchword concordance incomplete"
+        }
+      ],
+      "grouped_locations": [
+        {
+          "scroll": 1,
+          "numbered_discourse": 11,
+          "xml_ids": [
+            "lgT02p0376c1201"
+          ]
+        },
+        {
+          "scroll": 1,
+          "numbered_discourse": 22,
+          "xml_ids": [
+            "lgT02p0381a1701"
+          ]
+        },
+        {
+          "scroll": 2,
+          "numbered_discourse": 32,
+          "xml_ids": [
+            "lgT02p0384b1001"
+          ]
+        },
+        {
+          "scroll": 2,
+          "numbered_discourse": 42,
+          "xml_ids": [
+            "lgT02p0387c1101"
+          ]
+        },
+        {
+          "scroll": 3,
+          "numbered_discourse": 52,
+          "xml_ids": [
+            "lgT02p0391b2801"
+          ]
+        },
+        {
+          "scroll": 3,
+          "numbered_discourse": 62,
+          "xml_ids": [
+            "lgT02p0395b2101"
+          ]
+        },
+        {
+          "scroll": 4,
+          "numbered_discourse": 73,
+          "xml_ids": [
+            "lgT02p0400a2101"
+          ]
+        },
+        {
+          "scroll": 4,
+          "numbered_discourse": 83,
+          "xml_ids": [
+            "lgT02p0402c2701"
+          ]
+        },
+        {
+          "scroll": 6,
+          "numbered_discourse": 121,
+          "xml_ids": [
+            "lgT02p0419c2501"
+          ]
+        },
+        {
+          "scroll": 7,
+          "numbered_discourse": 131,
+          "xml_ids": [
+            "lgT02p0425c2101"
+          ]
+        },
+        {
+          "scroll": 8,
+          "numbered_discourse": 141,
+          "xml_ids": [
+            "lgT02p0428a1201"
+          ]
+        },
+        {
+          "scroll": 8,
+          "numbered_discourse": 151,
+          "xml_ids": [
+            "lgT02p0431b0201"
+          ]
+        },
+        {
+          "scroll": 8,
+          "numbered_discourse": 160,
+          "xml_ids": [
+            "lgT02p0434c2301"
+          ]
+        },
+        {
+          "scroll": 9,
+          "numbered_discourse": 180,
+          "xml_ids": [
+            "lgT02p0439a0101"
+          ]
+        },
+        {
+          "scroll": 9,
+          "numbered_discourse": 189,
+          "xml_ids": [
+            "lgT02p0443a0301"
+          ]
+        },
+        {
+          "scroll": 10,
+          "numbered_discourse": 198,
+          "xml_ids": [
+            "lgT02p0447b0901"
+          ]
+        },
+        {
+          "scroll": 11,
+          "numbered_discourse": 213,
+          "xml_ids": [
+            "lgT02p0453b1901"
+          ]
+        },
+        {
+          "scroll": 12,
+          "numbered_discourse": 223,
+          "xml_ids": [
+            "lgT02p0456b2101",
+            "lgT02p0456b2201"
+          ]
+        },
+        {
+          "scroll": 12,
+          "numbered_discourse": 249,
+          "xml_ids": [
+            "lgT02p0461c0401"
+          ]
+        },
+        {
+          "scroll": 14,
+          "numbered_discourse": 287,
+          "xml_ids": [
+            "lgT02p0474a1901"
+          ]
+        },
+        {
+          "scroll": 14,
+          "numbered_discourse": 297,
+          "xml_ids": [
+            "lgT02p0476a2101"
+          ]
+        },
+        {
+          "scroll": 15,
+          "numbered_discourse": 307,
+          "xml_ids": [
+            "lgT02p0478c0101",
+            "lgT02p0478c0401"
+          ]
+        },
+        {
+          "scroll": 15,
+          "numbered_discourse": 317,
+          "xml_ids": [
+            "lgT02p0480a2201"
+          ]
+        },
+        {
+          "scroll": 15,
+          "numbered_discourse": 329,
+          "xml_ids": [
+            "lgT02p0485b2301"
+          ]
+        },
+        {
+          "scroll": 16,
+          "numbered_discourse": 340,
+          "xml_ids": [
+            "lgT02p0487c0401"
+          ]
+        },
+        {
+          "scroll": 16,
+          "numbered_discourse": 350,
+          "xml_ids": [
+            "lgT02p0489b0401"
+          ]
+        }
+      ],
+      "label_pattern_locations": []
+    },
+    "limits": "This is a verse-element inventory of two pinned received XML editions, not a census of all surviving uddānas. Lists in prose elements, quoted lists, other orthography and lost/unrepresented summaries may escape the heuristic. A group is defined only by common received location, not a recovered ancient boundary. Reviewed list form does not equal full catchword collation.",
+    "window_mapping": {
+      "parallel_commit": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "scope": "Received numbered IDs between successive candidate endpoints (first starts at ID 1); only windows of at most 15 IDs compared. These are exploratory intervals, not confirmed recitation units. Only deduplicated full exact numeric SN links included; counts may overlap; no inference from nonlinks.",
+      "t99": [
+        {
+          "first_id": 1,
+          "last_id": 7,
+          "received_numbered_units": 7,
+          "exact_full_linked_chinese_ids": 2,
+          "sn_groups": {
+            "22": 2
+          }
+        },
+        {
+          "first_id": 8,
+          "last_id": 14,
+          "received_numbered_units": 7,
+          "exact_full_linked_chinese_ids": 3,
+          "sn_groups": {
+            "22": 3
+          }
+        },
+        {
+          "first_id": 15,
+          "last_id": 24,
+          "received_numbered_units": 10,
+          "exact_full_linked_chinese_ids": 7,
+          "sn_groups": {
+            "18": 2,
+            "22": 7
+          }
+        },
+        {
+          "first_id": 25,
+          "last_id": 29,
+          "received_numbered_units": 5,
+          "exact_full_linked_chinese_ids": 0,
+          "sn_groups": {}
+        },
+        {
+          "first_id": 30,
+          "last_id": 36,
+          "received_numbered_units": 7,
+          "exact_full_linked_chinese_ids": 3,
+          "sn_groups": {
+            "22": 3
+          }
+        },
+        {
+          "first_id": 37,
+          "last_id": 46,
+          "received_numbered_units": 10,
+          "exact_full_linked_chinese_ids": 9,
+          "sn_groups": {
+            "22": 9
+          }
+        },
+        {
+          "first_id": 47,
+          "last_id": 56,
+          "received_numbered_units": 10,
+          "exact_full_linked_chinese_ids": 4,
+          "sn_groups": {
+            "22": 4
+          }
+        },
+        {
+          "first_id": 57,
+          "last_id": 58,
+          "received_numbered_units": 2,
+          "exact_full_linked_chinese_ids": 2,
+          "sn_groups": {
+            "22": 2
+          }
+        },
+        {
+          "first_id": 59,
+          "last_id": 64,
+          "received_numbered_units": 6,
+          "exact_full_linked_chinese_ids": 2,
+          "sn_groups": {
+            "22": 2
+          }
+        },
+        {
+          "first_id": 65,
+          "last_id": 68,
+          "received_numbered_units": 4,
+          "exact_full_linked_chinese_ids": 1,
+          "sn_groups": {
+            "22": 1
+          }
+        },
+        {
+          "first_id": 69,
+          "last_id": 71,
+          "received_numbered_units": 3,
+          "exact_full_linked_chinese_ids": 3,
+          "sn_groups": {
+            "22": 3
+          }
+        },
+        {
+          "first_id": 72,
+          "last_id": 81,
+          "received_numbered_units": 10,
+          "exact_full_linked_chinese_ids": 6,
+          "sn_groups": {
+            "22": 6,
+            "23": 1
+          }
+        },
+        {
+          "first_id": 82,
+          "last_id": 110,
+          "received_numbered_units": 29,
+          "status": "long interval; do not infer one recitation unit"
+        },
+        {
+          "first_id": 111,
+          "last_id": 262,
+          "received_numbered_units": 152,
+          "status": "long interval; do not infer one recitation unit"
+        },
+        {
+          "first_id": 263,
+          "last_id": 272,
+          "received_numbered_units": 10,
+          "exact_full_linked_chinese_ids": 9,
+          "sn_groups": {
+            "22": 9
+          }
+        }
+      ],
+      "t100": [
+        {
+          "first_id": 1,
+          "last_id": 11,
+          "received_numbered_units": 11,
+          "exact_full_linked_chinese_ids": 7,
+          "sn_groups": {
+            "21": 7
+          }
+        },
+        {
+          "first_id": 12,
+          "last_id": 22,
+          "received_numbered_units": 11,
+          "exact_full_linked_chinese_ids": 2,
+          "sn_groups": {
+            "1": 1,
+            "20": 1
+          }
+        },
+        {
+          "first_id": 23,
+          "last_id": 32,
+          "received_numbered_units": 10,
+          "exact_full_linked_chinese_ids": 10,
+          "sn_groups": {
+            "4": 10
+          }
+        },
+        {
+          "first_id": 33,
+          "last_id": 42,
+          "received_numbered_units": 10,
+          "exact_full_linked_chinese_ids": 10,
+          "sn_groups": {
+            "11": 10
+          }
+        },
+        {
+          "first_id": 43,
+          "last_id": 52,
+          "received_numbered_units": 10,
+          "exact_full_linked_chinese_ids": 8,
+          "sn_groups": {
+            "11": 8
+          }
+        },
+        {
+          "first_id": 53,
+          "last_id": 62,
+          "received_numbered_units": 10,
+          "exact_full_linked_chinese_ids": 10,
+          "sn_groups": {
+            "3": 10
+          }
+        },
+        {
+          "first_id": 63,
+          "last_id": 73,
+          "received_numbered_units": 11,
+          "exact_full_linked_chinese_ids": 10,
+          "sn_groups": {
+            "3": 10
+          }
+        },
+        {
+          "first_id": 74,
+          "last_id": 83,
+          "received_numbered_units": 10,
+          "exact_full_linked_chinese_ids": 8,
+          "sn_groups": {
+            "7": 8
+          }
+        },
+        {
+          "first_id": 84,
+          "last_id": 121,
+          "received_numbered_units": 38,
+          "status": "long interval; do not infer one recitation unit"
+        },
+        {
+          "first_id": 122,
+          "last_id": 131,
+          "received_numbered_units": 10,
+          "exact_full_linked_chinese_ids": 10,
+          "sn_groups": {
+            "42": 10
+          }
+        },
+        {
+          "first_id": 132,
+          "last_id": 141,
+          "received_numbered_units": 10,
+          "exact_full_linked_chinese_ids": 10,
+          "sn_groups": {
+            "1": 9,
+            "2": 2
+          }
+        },
+        {
+          "first_id": 142,
+          "last_id": 151,
+          "received_numbered_units": 10,
+          "exact_full_linked_chinese_ids": 1,
+          "sn_groups": {
+            "1": 1,
+            "4": 1
+          }
+        },
+        {
+          "first_id": 152,
+          "last_id": 160,
+          "received_numbered_units": 9,
+          "exact_full_linked_chinese_ids": 4,
+          "sn_groups": {
+            "55": 4
+          }
+        },
+        {
+          "first_id": 161,
+          "last_id": 180,
+          "received_numbered_units": 20,
+          "status": "long interval; do not infer one recitation unit"
+        },
+        {
+          "first_id": 181,
+          "last_id": 189,
+          "received_numbered_units": 9,
+          "exact_full_linked_chinese_ids": 5,
+          "sn_groups": {
+            "1": 2,
+            "2": 3,
+            "10": 1
+          }
+        },
+        {
+          "first_id": 190,
+          "last_id": 198,
+          "received_numbered_units": 9,
+          "exact_full_linked_chinese_ids": 4,
+          "sn_groups": {
+            "44": 4
+          }
+        },
+        {
+          "first_id": 199,
+          "last_id": 213,
+          "received_numbered_units": 15,
+          "exact_full_linked_chinese_ids": 1,
+          "sn_groups": {
+            "36": 1
+          }
+        },
+        {
+          "first_id": 214,
+          "last_id": 223,
+          "received_numbered_units": 10,
+          "exact_full_linked_chinese_ids": 10,
+          "sn_groups": {
+            "5": 10
+          }
+        },
+        {
+          "first_id": 224,
+          "last_id": 249,
+          "received_numbered_units": 26,
+          "status": "long interval; do not infer one recitation unit"
+        },
+        {
+          "first_id": 250,
+          "last_id": 287,
+          "received_numbered_units": 38,
+          "status": "long interval; do not infer one recitation unit"
+        },
+        {
+          "first_id": 288,
+          "last_id": 297,
+          "received_numbered_units": 10,
+          "exact_full_linked_chinese_ids": 1,
+          "sn_groups": {
+            "1": 1
+          }
+        },
+        {
+          "first_id": 298,
+          "last_id": 307,
+          "received_numbered_units": 10,
+          "exact_full_linked_chinese_ids": 9,
+          "sn_groups": {
+            "2": 7,
+            "10": 2
+          }
+        },
+        {
+          "first_id": 308,
+          "last_id": 317,
+          "received_numbered_units": 10,
+          "exact_full_linked_chinese_ids": 9,
+          "sn_groups": {
+            "1": 3,
+            "2": 7
+          }
+        },
+        {
+          "first_id": 318,
+          "last_id": 329,
+          "received_numbered_units": 12,
+          "exact_full_linked_chinese_ids": 6,
+          "sn_groups": {
+            "10": 6
+          }
+        },
+        {
+          "first_id": 330,
+          "last_id": 340,
+          "received_numbered_units": 11,
+          "exact_full_linked_chinese_ids": 9,
+          "sn_groups": {
+            "15": 9
+          }
+        },
+        {
+          "first_id": 341,
+          "last_id": 350,
+          "received_numbered_units": 10,
+          "exact_full_linked_chinese_ids": 5,
+          "sn_groups": {
+            "15": 5
+          }
+        }
+      ]
+    }
+  },
+  "summary": {
+    "t99": {
+      "candidate_list_locations": 15,
+      "short_exploratory_windows": 13,
+      "one_sn_group_among_linked_ids": 10,
+      "mixed": 2,
+      "no_exact_full_link": 1
+    },
+    "t100": {
+      "candidate_list_locations": 26,
+      "short_exploratory_windows": 22,
+      "one_sn_group_among_linked_ids": 16,
+      "mixed": 6,
+      "no_exact_full_link": 0
+    },
+    "interpretation": "T 99 identified list elements occur only in this edition's aggregate-related scrolls 1–3, 5 and 10; this is a distribution of detected markup, not evidence that the remaining scrolls originally lacked summaries. Five short T100 intervals have all their numbered IDs linked by the existing index to exact full individual texts in a single SN group: SĀ-2 23–32/SN4, 33–42/SN11, 53–62/SN3, 122–131/SN42, 214–223/SN5. This metadata supports candidate comparisons, not full primary collation."
+  },
+  "direct_comparisons": [
+    {
+      "topic": "Bhikkhunī group: preserved membership and different ordering",
+      "pali_summary": "SN 5.10:8.0–8.6",
+      "chinese_summaries": [
+        {
+          "witness": "T100 SĀ-2 223",
+          "taisho": "T II 456b21–24",
+          "xml_ids": [
+            "lgT02p0456b2101",
+            "lgT02p0456b2201"
+          ],
+          "note": "Two adjacent XML lg elements form one list episode with an explicit tenth entry. The final reference to the location in the Dan edition is editorial information, not an eleventh nun."
+        },
+        {
+          "witness": "T99 SĀ 1207",
+          "taisho": "T II 329a21",
+          "note": "No separate list verse in the inspected numbered unit; not proof of original absence."
+        }
+      ],
+      "pali_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "chinese_order": [
+        {
+          "sa": 1198,
+          "sa2": 214,
+          "sn": "sn5.1",
+          "distinctive_shared_motif": "escape exists and sensual pleasures are dangerous"
+        },
+        {
+          "sa": 1199,
+          "sa2": 215,
+          "sn": "sn5.2",
+          "distinctive_shared_motif": "being female is not an obstacle when the mind is collected and sees the Dhamma"
+        },
+        {
+          "sa": 1200,
+          "sa2": 216,
+          "sn": "sn5.3",
+          "distinctive_shared_motif": "loss of a son; no grief or search for a man"
+        },
+        {
+          "sa": 1201,
+          "sa2": 217,
+          "sn": "sn5.5",
+          "distinctive_shared_motif": "alone beneath a flowering tree, no fear even of many attackers"
+        },
+        {
+          "sa": 1202,
+          "sa2": 218,
+          "sn": "sn5.10",
+          "distinctive_shared_motif": "a chariot assembled from components; the conventional designation of a being"
+        },
+        {
+          "sa": 1203,
+          "sa2": 219,
+          "sn": "sn5.9",
+          "distinctive_shared_motif": "a seed sprouts dependent on conditions; aggregates, elements and sense media"
+        },
+        {
+          "sa": 1204,
+          "sa2": 220,
+          "sn": "sn5.4",
+          "distinctive_shared_motif": "invitation to music, youth and sensual enjoyment rejected"
+        },
+        {
+          "sa": 1205,
+          "sa2": 221,
+          "sn": "sn5.6",
+          "distinctive_shared_motif": "birth and its suffering; the teaching of the end of birth"
+        },
+        {
+          "sa": 1206,
+          "sa2": 222,
+          "sn": "sn5.7",
+          "distinctive_shared_motif": "temptation of rebirth in heavenly realms; the world is burning"
+        },
+        {
+          "sa": 1207,
+          "sa2": 223,
+          "sn": "sn5.8",
+          "distinctive_shared_motif": "why shave the head and reject other teachings; the Buddha as teacher"
+        }
+      ],
+      "checked": "Read the source verses of all thirty corresponding discourses (ten per witness) and checked the Pāli list and Chinese list position. The received T99 and T100 order aligns at the motif level 1,2,3,5,10,9,4,6,7,8 against Pāli SN5.1–10. All ten motifs have full registered links and were checked independently of names.",
+      "counterevidence": "Names differ (e.g. Vajirā in Pāli chariot discourse, T99 尸羅, T100 石室; SĀ 1203/T100 219 have the seed analogy found in Pāli Selā). Shared group membership does not establish uniform wording, exact name equivalence, chronological priority or independent transmission. The T100 summary uses name-like labels, not necessarily translations of the Pāli titles. In the birth discourse SN5.6:4, SĀ1205 and SĀ-2 221 agree on overcoming birth and suffering; the Chinese versions explicitly expand the truths/path, while the Pāli speaks of the Buddha establishing the nun in truth. No direction of expansion determined.",
+      "source_loci": [
+        "SN 5.1–10 verses and SN 5.10:8.0–6",
+        "T II 325c16–329a21",
+        "T II 453b28–456b24"
+      ]
+    },
+    {
+      "topic": "Aggregate recitation units: numerical compression and fourfold teaching",
+      "source_loci": [
+        "SĀ 65–68 T II 17a23–18a24",
+        "SĀ 69–71 T II 18a26–19a03",
+        "SN 22.44:1–2 and SN 22.52:2.0–4",
+        "SN 22.103:1–4",
+        "SN 22.105:1.2–18",
+        "SN 22.112:2.0–4"
+      ],
+      "observations": [
+        "SĀ 65–68 preserve four explicitly transmitted sets of meditation and aggregate arising/cessation, with twelve-text expansion instructions. Their concluding list at T II 18a24–25 explicitly recalls twelve varieties each of the meditative discourses; four current numbers cannot be read as the number of recalled textual variants. This does not prove a historically fixed count of 48 independent discourses.",
+        "SĀ 69–71 form a list episode ending at T II 19a02–03. SĀ 69 corresponds to the two courses leading to origin and cessation of identity in SN 22.44; SĀ 70 describes three limits of identity, whereas the Pāli parallel SN 22.103 explicitly adds the path as a fourth. SĀ 71 and SN 22.105 both retain the fourfold analysis of identity, origin, cessation and the path.",
+        "SĀ 71 continues with variants concerning the duties of knowing, abandoning, realizing and developing and six forms/variants relating to the perfected monk within the received prose; the list explicitly names identity in four forms and arahant in six (T II 19a02–03). This is a label-and-count statement, not an automatic assertion that those four forms are the four truths or four modern discourse IDs.",
+        "The Pāli chapter summary at SN 22.112:2.1 combines limits, suffering and identity among ten catchwords, whereas SN 22.44 is in a different chapter (SN 22.52:2.0–4). Shared doctrinal logic remains inside several literary arrangements. Neither witness provides a four-book canonical table of contents."
+      ],
+      "limits": "Selected actual received prose and summaries compared; variant numbering, translation history, exact interpretations of individual Chinese catchwords and comprehensive parallel alignment remain open."
+    },
+    {
+      "topic": "Clarification of preceding Anamatagga checkpoint",
+      "source_loci": [
+        "SN 15.13:2.3–3.4",
+        "SN 15.20:9.1–4",
+        "SĀ 937 T II 240b12–240c23",
+        "SĀ-2 330 T II 485c05–486a17"
+      ],
+      "observations": [
+        "The blood motif beginning the Chinese list block has an indexed and directly checked Pāli counterpart in SN 15.13; it belongs to the second Pāli chapter, whose summary at SN 15.20:9.2 uses a different catchword (tiṁsa, referring to the thirty monks). The Chinese versions refer to forty monks. Thus the previous guide's statement that blood does not occur in the first Pāli chapter summary remains accurate but the equivalent discourse is not absent from SN. This supplies additional evidence of differing recitation boundaries and title selection."
+      ],
+      "limits": "Motif and relevant passage review, not a full text collation. The number of monks differs, and the Pāli title is not a blood catchword."
+    }
+  ],
+  "next": [
+    "Collate catchwords in the five T100 intervals with full exact single-SN group-link coverage; compare transmitted Pāli chapter summaries and verify original passages.",
+    "Resolve possible summary prose and other markup, including gaps and mixed intervals, without assigning unknown summaries.",
+    "Compare comparable Sanskrit and Tibetan witnesses after EBS source register check.",
+    "Draft the next public uddāna study revision using this reviewed checkpoint and preserve qualifications."
+  ],
+  "limits": "No external lookup. Direct source materials are pinned EBS originals; no independent expert review. All verse-element counts, window counts and index classifications apply to the stated electronic witnesses and restricted syntactic query. Long intervals and absent links do not demonstrate loss or absence of texts. Do not equate thematic groups, chapter summaries and a reconstructed original whole collection."
+}
