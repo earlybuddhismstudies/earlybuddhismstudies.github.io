@@ -23,6 +23,16 @@ class Memory(unittest.TestCase):
         with self.assertRaises(ValueError):
             events(json.dumps(dict(self.row,blobs=dict(self.row['blobs'], **{path:'invalid'}))),{})
 
+    def test_exact_legacy_fragment_fingerprint(self):
+        path = '_page_requests/ethical-purification-in-early-buddhism/fruits.fragment'
+        historical = dict(self.row, id='ethical-purification-joy-without-comparison-20261228',
+                          blobs=dict(self.row['blobs'], **{path:'8768201b98cecd8b72e9b17db793d6c7708dfb0c'}))
+        self.assertFalse(events(json.dumps(historical), historical['blobs'])[0]['recheck'])
+        with self.assertRaises(ValueError):
+            events(json.dumps(dict(historical, id='unrelated-event')), {})
+        with self.assertRaises(ValueError):
+            events(json.dumps(dict(historical, blobs=dict(historical['blobs'], **{path:'c'*40}))), {})
+
     def test_history(self):
         raw=json.dumps(self.row)+'\n'
         later=raw+json.dumps(dict(self.row,id='b',supersedes='a'))

@@ -72,6 +72,13 @@ def events(raw,blobs):
         # audit dependencies without treating them as original-text sources.
         fingerprints = set(r['blobs'])
         supplementary = fingerprints - paths
+        # The 28 Dec 2026 legacy event accidentally included this exact
+        # historical fragment as an extra fingerprint. Preserve the immutable
+        # record, but permit only this pinned dependency on that event ID.
+        legacy_path = '_page_requests/ethical-purification-in-early-buddhism/fruits.fragment'
+        if (key == 'ethical-purification-joy-without-comparison-20261228'
+                and r['blobs'].get(legacy_path) == '8768201b98cecd8b72e9b17db793d6c7708dfb0c'):
+            supplementary.discard(legacy_path)
         if (not paths <= fingerprints
             or any(not re.fullmatch(r'_maintainers/(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_.-]+\.(?:md|json)', p) for p in supplementary)
             or not all(HEX.fullmatch(v) for v in r['blobs'].values())):
