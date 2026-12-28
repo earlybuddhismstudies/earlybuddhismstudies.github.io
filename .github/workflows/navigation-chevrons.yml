@@ -1,0 +1,58 @@
+name: Responsive navigation chevrons
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**.html'
+      - 'assets/**'
+      - 'scripts/test_navigation_chevrons.mjs'
+      - 'scripts/refresh_navigation_cache.py'
+      - '.github/workflows/navigation-chevrons.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  actions: write
+concurrency:
+  group: navigation-chevrons-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Refresh public navigation entry points
+        run: |
+          python3 scripts/refresh_navigation_cache.py
+          git diff --check
+      - name: Check desktop and mobile shared arrows
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/ebs-chevron-server.log 2>&1 &
+          node scripts/test_navigation_chevrons.mjs http://127.0.0.1:8765 "$(command -v google-chrome || command -v chromium)"
+      - name: Publish only the bounded cache refresh
+        if: success() && github.ref == 'refs/heads/main'
+        id: publish
+        run: |
+          if git diff --quiet; then exit 0; fi
+          git fetch origin main
+          if test "$(git rev-parse origin/main)" != "$GITHUB_SHA"; then
+            echo "A newer main revision superseded this cache refresh."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -u
+          git commit -m 'Refresh shared navigation cache keys'
+          git push origin HEAD:main
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Request Pages build for cache refresh
+        if: steps.publish.outputs.sha != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PUBLISHED_SHA: ${{ steps.publish.outputs.sha }}
+        run: |
+          python3 scripts/request_template_pages_build.py request --repository "$GITHUB_REPOSITORY" --branch main --commit "$PUBLISHED_SHA" --output "$RUNNER_TEMP/navigation-pages.json"

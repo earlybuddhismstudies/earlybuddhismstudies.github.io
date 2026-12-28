@@ -1,0 +1,36 @@
+"""Refresh the shared navigation entry points, not article content.
+
+Run after the common navigation design version changes. Concept hash versions
+are owned by template_sync; generator templates and their outputs stay in sync.
+"""
+from pathlib import Path
+import re
+import subprocess
+
+VERSION = 'nav-chevron-4'
+PATTERN = re.compile(r'(/assets/(?:site-navigation|study-account|site-breadcrumb|pali-shell)\.js)(?:\?v=[A-Za-z0-9._-]+)?(?=["\x27])')
+HASH = re.compile(r'\?v=\d+\.\d+\.\d+-[a-f0-9]{16}$')
+GENERATORS = {
+    'scripts/page_factory.py', 'scripts/build-going-forth.mjs',
+    'scripts/build-history.py', 'scripts/build-vinaya-study.py',
+    'scripts/build-collection-guides.py', 'scripts/textual-criticism-engine.py',
+    'scripts/render_uposatha.py', 'scripts/split_uposatha_research.py',
+    'scripts/split-anapanasati-research.mjs',
+}
+def main():
+    tracked = subprocess.check_output(['git', 'ls-files', '-z']).decode().split('\0')
+    changed = []
+    for name in tracked:
+        p = Path(name)
+        if name not in GENERATORS and (p.suffix != '.html' or p.parts[0] == 'scripts' or any(x.startswith(('_','.')) for x in p.parts)):
+            continue
+        source=p.read_text()
+        updated=PATTERN.sub(lambda m: m[0] if HASH.search(m[0]) else m[1]+'?v='+VERSION, source)
+        if name in GENERATORS:
+            updated=updated.replace('nav-chevron-3',VERSION)
+        if updated != source:
+            p.write_text(updated)
+            changed.append(name)
+    print(f'Refreshed navigation entry points in {len(changed)} files.')
+if __name__ == '__main__':
+    main()

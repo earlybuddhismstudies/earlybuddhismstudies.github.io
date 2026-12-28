@@ -110,8 +110,8 @@ body.discovery-home :is(
   margin-inline-end:4px;
   vertical-align:0.12em;
   flex:0 0 8px;
-  border-top:1.25px solid #9b8254;
-  border-right:1.25px solid #9b8254;
+  border-top:1.25px solid var(--ebs-nav-chevron,#9b8254);
+  border-right:1.25px solid var(--ebs-nav-chevron,#9b8254);
   transform:rotate(45deg);
   transition:transform 160ms ease;
 }

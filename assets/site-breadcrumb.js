@@ -2,7 +2,7 @@
 /* Mount the shared navigation once; safe when another page script also requests it. */
 (() => {
   const declared = document.querySelector('meta[name="ebs-template-version"]')?.content;
-  const version = /^[A-Za-z0-9][A-Za-z0-9._-]{0,100}$/.test(declared || '') ? declared + '-nav-chevron-3' : 'nav-chevron-3';
+  const version = /^[A-Za-z0-9][A-Za-z0-9._-]{0,100}$/.test(declared || '') ? declared + '-nav-chevron-4' : 'nav-chevron-4';
   import('/assets/site-navigation.js?v=' + version).catch(()=>{});
 })();
 
