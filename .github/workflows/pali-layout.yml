@@ -15,7 +15,9 @@ on:
       - '.github/workflows/pali-layout.yml'
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
+  pages: write
+  actions: write
 concurrency:
   group: pali-layout-${{ github.ref }}
   cancel-in-progress: true
@@ -29,8 +31,38 @@ jobs:
         with:
           node-version: '22'
       - name: Refresh direct language navigation entry points
-        run: python3 scripts/refresh_navigation_cache.py
+        run: python3 scripts/refresh_navigation_cache.py --pali-only
       - name: Audit every language page and workspace route
         run: |
           python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/ebs-pali-server.log 2>&1 &
           node scripts/test_pali_layout.mjs http://127.0.0.1:8765 "$(command -v google-chrome || command -v chromium)"
+
+      - name: Publish only audited Pāli cache entry points
+        if: success() && github.ref == 'refs/heads/main'
+        id: publish
+        run: |
+          if git diff --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          # Only publish the audited family. Unrelated research commits need
+          # not prevent a cache refresh; changed language files must be retested.
+          git fetch origin main
+          if ! git diff --quiet "$GITHUB_SHA" origin/main -- pali assets scripts/refresh_navigation_cache.py scripts/test_pali_layout.mjs; then
+            echo "A newer language or shared-asset revision needs its own layout audit."
+            exit 0
+          fi
+          git reset --hard origin/main
+          python3 scripts/refresh_navigation_cache.py --pali-only
+          git diff --check
+          if git diff --quiet; then exit 0; fi
+          git add -u -- pali
+          git commit -m 'Refresh audited Pāli language navigation entry points'
+          git push origin HEAD:main
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Request Pages build for audited Pāli cache
+        if: steps.publish.outputs.sha != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PUBLISHED_SHA: ${{ steps.publish.outputs.sha }}
+        run: |
+          python3 scripts/request_template_pages_build.py request --repository "$GITHUB_REPOSITORY" --branch main --commit "$PUBLISHED_SHA" --output "$RUNNER_TEMP/pali-pages.json"

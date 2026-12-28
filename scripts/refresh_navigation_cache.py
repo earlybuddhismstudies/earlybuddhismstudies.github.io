@@ -4,6 +4,7 @@ Run after the common navigation design version changes. Concept hash versions
 are owned by template_sync; generator templates and their outputs stay in sync.
 """
 from pathlib import Path
+import argparse
 import re
 import subprocess
 
@@ -17,11 +18,13 @@ GENERATORS = {
     'scripts/render_uposatha.py', 'scripts/split_uposatha_research.py',
     'scripts/split-anapanasati-research.mjs',
 }
-def main():
+def main(pali_only=False):
     tracked = subprocess.check_output(['git', 'ls-files', '-z']).decode().split('\0')
     changed = []
     for name in tracked:
         p = Path(name)
+        if pali_only and (not name.startswith('pali/') or p.suffix != '.html'):
+            continue
         if name not in GENERATORS and (p.suffix != '.html' or p.parts[0] == 'scripts' or any(x.startswith(('_','.')) for x in p.parts)):
             continue
         source=p.read_text()
@@ -37,4 +40,6 @@ def main():
             changed.append(name)
     print(f'Refreshed navigation entry points in {len(changed)} files.')
 if __name__ == '__main__':
-    main()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--pali-only', action='store_true', help='Refresh only public Pāli language HTML entry points.')
+    main(parser.parse_args().pali_only)
