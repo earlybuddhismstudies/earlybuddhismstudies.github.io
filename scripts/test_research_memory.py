@@ -33,6 +33,23 @@ class Memory(unittest.TestCase):
         with self.assertRaises(ValueError):
             events(json.dumps(dict(historical, blobs=dict(historical['blobs'], **{path:'c'*40}))), {})
 
+    def test_exact_uddana_checkpoint_dependencies(self):
+        pinned = {
+            "_collections/manifest.json": "2f0ee1972b895f5402862003dfac1daa80fced0b",
+            "_collections/README.md": "3cf09ef95da3479564905bd121c814e78ec166b9",
+            "scripts/check-uddana.py": "3b84690e0bba2c4792e9819b13ae0a3eadecbcad",
+            "texts/library.html": "0dd88ca05026d6e8b42babbfb048caae8275cf4f"
+        }
+        historical = dict(self.row, id='uddana-recitation-summary-structure-20261228',
+                          blobs=dict(self.row['blobs'], **pinned))
+        self.assertFalse(events(json.dumps(historical), historical['blobs'])[0]['recheck'])
+        with self.assertRaises(ValueError):
+            events(json.dumps(dict(historical, id='unrelated-event')), {})
+        with self.assertRaises(ValueError):
+            events(json.dumps(dict(historical, blobs=dict(historical['blobs'], **{'scripts/check-uddana.py':'c'*40}))), {})
+        with self.assertRaises(ValueError):
+            events(json.dumps(dict(historical, blobs=dict(historical['blobs'], **{'unrelated.py':'c'*40}))), {})
+
     def test_history(self):
         raw=json.dumps(self.row)+'\n'
         later=raw+json.dumps(dict(self.row,id='b',supersedes='a'))

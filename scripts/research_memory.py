@@ -79,6 +79,19 @@ def events(raw,blobs):
         if (key == 'ethical-purification-joy-without-comparison-20261228'
                 and r['blobs'].get(legacy_path) == '8768201b98cecd8b72e9b17db793d6c7708dfb0c'):
             supplementary.discard(legacy_path)
+        # Preserve the already-published uddāna checkpoint; it fingerprinted
+        # four exact supporting build/roadmap files in addition to its sources.
+        # Do not admit other paths, fingerprints, or event IDs under this rule.
+        if key == 'uddana-recitation-summary-structure-20261228':
+            uddana_dependencies = {
+                "_collections/manifest.json": "2f0ee1972b895f5402862003dfac1daa80fced0b",
+                "_collections/README.md": "3cf09ef95da3479564905bd121c814e78ec166b9",
+                "scripts/check-uddana.py": "3b84690e0bba2c4792e9819b13ae0a3eadecbcad",
+                "texts/library.html": "0dd88ca05026d6e8b42babbfb048caae8275cf4f"
+            }
+            for path, digest in uddana_dependencies.items():
+                if r['blobs'].get(path) == digest:
+                    supplementary.discard(path)
         if (not paths <= fingerprints
             or any(not re.fullmatch(r'_maintainers/(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_.-]+\.(?:md|json)', p) for p in supplementary)
             or not all(HEX.fullmatch(v) for v in r['blobs'].values())):
