@@ -12,3 +12,8 @@ Next research tasks: establish collection-level coding schema using the primary-
 ## 28 December 2026 — direct aṅga witness checkpoint
 
 [anga-evidence-20261228.json](anga-evidence-20261228.json) records the first version-pinned direct-source assessment, including segment references, witness source paths and SHA-256, counterevidence and unresolved work. Replay the Pāli lexical scan using `python3 scripts/check-collection-anga.py /path/to/primary-corpus-release`; the script validates both SQLite checksums before reading. The manual classification and targeted original passages complement, rather than replace, the existing research memory. Keep the historical hypotheses provisional and record competing explanations. No extra scheduled work or AI call is required.
+
+
+## 28 December 2026 — connected collection order checkpoint
+
+[connected-collection-evidence-20261228.json](connected-collection-evidence-20261228.json) preserves the received T 99/T 100 scroll map (every numbered ID) and the bounded direct-source comparisons for the four-truths hypothesis. Rebuild the map, without AI or network calls, with `python3 scripts/map-connected-collections.py --parallel /path/to/parallel-release --t99 /path/to/T02n0099.xml --t100 /path/to/T02n0100.xml`. The inputs are local-only pinned sources retrieved through EBS; the script checks their SHA-256 against the existing catalogue and retains only location/count metadata. Distinguish exact endpoints, same-group ranges, resembling links, and actual passage review. The attested printed order is not a historical reconstruction. Do not copy raw CBETA XML into Pages or public artifacts. Follow the established research memory and propagation procedures when extending conclusions.

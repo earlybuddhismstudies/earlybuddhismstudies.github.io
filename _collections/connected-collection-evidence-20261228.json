@@ -1,0 +1,2185 @@
+{
+  "schema": 1,
+  "id": "connected-collection-structure-20261228",
+  "updated": "2026-12-28",
+  "page": "texts/collections/samyutta.html",
+  "source_reuse": "EBS core corpus, local checksum-verified CBETA XML and parallel catalogue. No external discovery needed for this checkpoint.",
+  "pali_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+  "pali_manifest_files": {
+    "corpus.sqlite": "582c49ef7398895282cc4578a9503bd76e3bd97bdd407822bc9d5e4505414039",
+    "witnesses.sqlite": "a75dbd2a292487caf5b1097693c7fd18391042214fbc8e82c600add704f28119"
+  },
+  "cbeta_revision": "7a838f655fbcc8232caccf9c155857e658452779",
+  "structural_mapping": {
+    "schema": 1,
+    "relationship_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+    "method": "Join individual numeric SĀ/SĀ-2 IDs to CBETA paragraph IDs and actual juan milestones. Deduplicate undirected full links to SN individual IDs or within-group numeric ranges. Count SĀ IDs once per SN group even if multiple links. Resembling links excluded from the full totals.",
+    "limits": "Index links are leads, not verified historical ancestry. Excludes range/fragment SĀ endpoints, cross-group ranges, mentions and other relation types. Group counts can overlap. IDs are not necessarily unique text divisions. No inference from absence.",
+    "collections": {
+      "sa": {
+        "cbeta_path": "T/T02/T02n0099.xml",
+        "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+        "skipped_catalogue_ids": [],
+        "group_summary": {
+          "1": {
+            "linked_ids": 59,
+            "median_juan": 36
+          },
+          "2": {
+            "linked_ids": 25,
+            "median_juan": 49
+          },
+          "3": {
+            "linked_ids": 19,
+            "median_juan": 46
+          },
+          "4": {
+            "linked_ids": 22,
+            "median_juan": 39.0
+          },
+          "5": {
+            "linked_ids": 10,
+            "median_juan": 45.0
+          },
+          "6": {
+            "linked_ids": 10,
+            "median_juan": 44.0
+          },
+          "7": {
+            "linked_ids": 19,
+            "median_juan": 42
+          },
+          "8": {
+            "linked_ids": 12,
+            "median_juan": 45.0
+          },
+          "9": {
+            "linked_ids": 14,
+            "median_juan": 50.0
+          },
+          "10": {
+            "linked_ids": 12,
+            "median_juan": 49.0
+          },
+          "11": {
+            "linked_ids": 19,
+            "median_juan": 40
+          },
+          "12": {
+            "linked_ids": 42,
+            "median_juan": 14.0
+          },
+          "13": {
+            "linked_ids": 1,
+            "median_juan": 16
+          },
+          "14": {
+            "linked_ids": 9,
+            "median_juan": 16
+          },
+          "15": {
+            "linked_ids": 15,
+            "median_juan": 34
+          },
+          "16": {
+            "linked_ids": 11,
+            "median_juan": 41
+          },
+          "17": {
+            "linked_ids": 1,
+            "median_juan": 38
+          },
+          "18": {
+            "linked_ids": 4,
+            "median_juan": 4.5
+          },
+          "19": {
+            "linked_ids": 14,
+            "median_juan": 19.0
+          },
+          "20": {
+            "linked_ids": 10,
+            "median_juan": 47.0
+          },
+          "21": {
+            "linked_ids": 9,
+            "median_juan": 38
+          },
+          "22": {
+            "linked_ids": 82,
+            "median_juan": 3.0
+          },
+          "23": {
+            "linked_ids": 10,
+            "median_juan": 6.0
+          },
+          "24": {
+            "linked_ids": 8,
+            "median_juan": 7.0
+          },
+          "26": {
+            "linked_ids": 2,
+            "median_juan": 22.0
+          },
+          "27": {
+            "linked_ids": 1,
+            "median_juan": 31
+          },
+          "28": {
+            "linked_ids": 1,
+            "median_juan": 18
+          },
+          "33": {
+            "linked_ids": 1,
+            "median_juan": 34
+          },
+          "34": {
+            "linked_ids": 1,
+            "median_juan": 31
+          },
+          "35": {
+            "linked_ids": 66,
+            "median_juan": 9.0
+          },
+          "36": {
+            "linked_ids": 17,
+            "median_juan": 17
+          },
+          "38": {
+            "linked_ids": 1,
+            "median_juan": 18
+          },
+          "39": {
+            "linked_ids": 1,
+            "median_juan": 18
+          },
+          "40": {
+            "linked_ids": 2,
+            "median_juan": 18.5
+          },
+          "41": {
+            "linked_ids": 9,
+            "median_juan": 21
+          },
+          "42": {
+            "linked_ids": 10,
+            "median_juan": 32.0
+          },
+          "43": {
+            "linked_ids": 1,
+            "median_juan": 31
+          },
+          "44": {
+            "linked_ids": 3,
+            "median_juan": 34
+          },
+          "45": {
+            "linked_ids": 19,
+            "median_juan": 28
+          },
+          "46": {
+            "linked_ids": 26,
+            "median_juan": 27.0
+          },
+          "47": {
+            "linked_ids": 24,
+            "median_juan": 24.0
+          },
+          "48": {
+            "linked_ids": 13,
+            "median_juan": 26
+          },
+          "49": {
+            "linked_ids": 1,
+            "median_juan": 31
+          },
+          "51": {
+            "linked_ids": 1,
+            "median_juan": 21
+          },
+          "52": {
+            "linked_ids": 3,
+            "median_juan": 20
+          },
+          "54": {
+            "linked_ids": 9,
+            "median_juan": 29
+          },
+          "55": {
+            "linked_ids": 34,
+            "median_juan": 30.0
+          },
+          "56": {
+            "linked_ids": 30,
+            "median_juan": 16.0
+          }
+        },
+        "mapped_uid_count": 1362,
+        "exact_pairs": 681,
+        "exact_sa_ids": 624,
+        "same_group_range_pairs": 67,
+        "full_endpoint_pairs_including_ranges": 748,
+        "full_sa_ids_including_ranges": 690,
+        "full_sn_groups_including_ranges": 48,
+        "resembling_pairs_separate": 159,
+        "resembling_sa_ids_separate": 107,
+        "unmapped_full_pairs": 0,
+        "scrolls": [
+          {
+            "juan": 1,
+            "first": "sa1",
+            "last": "sa32",
+            "uid_count": 32,
+            "exact_sn_linked_ids": 14,
+            "full_sn_linked_ids_including_ranges": 20,
+            "sn_groups": [
+              [
+                22,
+                20
+              ],
+              [
+                18,
+                2
+              ]
+            ]
+          },
+          {
+            "juan": 2,
+            "first": "sa33",
+            "last": "sa58",
+            "uid_count": 26,
+            "exact_sn_linked_ids": 16,
+            "full_sn_linked_ids_including_ranges": 16,
+            "sn_groups": [
+              [
+                22,
+                16
+              ]
+            ]
+          },
+          {
+            "juan": 3,
+            "first": "sa59",
+            "last": "sa87",
+            "uid_count": 29,
+            "exact_sn_linked_ids": 14,
+            "full_sn_linked_ids_including_ranges": 16,
+            "sn_groups": [
+              [
+                22,
+                16
+              ],
+              [
+                23,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 4,
+            "first": "sa88",
+            "last": "sa102",
+            "uid_count": 15,
+            "exact_sn_linked_ids": 6,
+            "full_sn_linked_ids_including_ranges": 6,
+            "sn_groups": [
+              [
+                7,
+                5
+              ],
+              [
+                6,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 5,
+            "first": "sa103",
+            "last": "sa110",
+            "uid_count": 8,
+            "exact_sn_linked_ids": 5,
+            "full_sn_linked_ids_including_ranges": 5,
+            "sn_groups": [
+              [
+                22,
+                5
+              ],
+              [
+                44,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 6,
+            "first": "sa111",
+            "last": "sa138",
+            "uid_count": 28,
+            "exact_sn_linked_ids": 8,
+            "full_sn_linked_ids_including_ranges": 10,
+            "sn_groups": [
+              [
+                23,
+                9
+              ],
+              [
+                35,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 7,
+            "first": "sa139",
+            "last": "sa187",
+            "uid_count": 49,
+            "exact_sn_linked_ids": 8,
+            "full_sn_linked_ids_including_ranges": 10,
+            "sn_groups": [
+              [
+                24,
+                8
+              ],
+              [
+                22,
+                3
+              ],
+              [
+                35,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 8,
+            "first": "sa188",
+            "last": "sa229",
+            "uid_count": 42,
+            "exact_sn_linked_ids": 16,
+            "full_sn_linked_ids_including_ranges": 21,
+            "sn_groups": [
+              [
+                35,
+                19
+              ],
+              [
+                22,
+                3
+              ],
+              [
+                18,
+                2
+              ],
+              [
+                12,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 9,
+            "first": "sa230",
+            "last": "sa255",
+            "uid_count": 26,
+            "exact_sn_linked_ids": 15,
+            "full_sn_linked_ids_including_ranges": 19,
+            "sn_groups": [
+              [
+                35,
+                18
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                12,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 10,
+            "first": "sa256",
+            "last": "sa272",
+            "uid_count": 17,
+            "exact_sn_linked_ids": 11,
+            "full_sn_linked_ids_including_ranges": 15,
+            "sn_groups": [
+              [
+                22,
+                15
+              ]
+            ]
+          },
+          {
+            "juan": 11,
+            "first": "sa273",
+            "last": "sa282",
+            "uid_count": 10,
+            "exact_sn_linked_ids": 4,
+            "full_sn_linked_ids_including_ranges": 4,
+            "sn_groups": [
+              [
+                35,
+                3
+              ],
+              [
+                46,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 12,
+            "first": "sa283",
+            "last": "sa303",
+            "uid_count": 21,
+            "exact_sn_linked_ids": 14,
+            "full_sn_linked_ids_including_ranges": 17,
+            "sn_groups": [
+              [
+                12,
+                17
+              ]
+            ]
+          },
+          {
+            "juan": 13,
+            "first": "sa304",
+            "last": "sa342",
+            "uid_count": 39,
+            "exact_sn_linked_ids": 8,
+            "full_sn_linked_ids_including_ranges": 9,
+            "sn_groups": [
+              [
+                35,
+                8
+              ],
+              [
+                26,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 14,
+            "first": "sa343",
+            "last": "sa364",
+            "uid_count": 22,
+            "exact_sn_linked_ids": 13,
+            "full_sn_linked_ids_including_ranges": 16,
+            "sn_groups": [
+              [
+                12,
+                16
+              ]
+            ]
+          },
+          {
+            "juan": 15,
+            "first": "sa365",
+            "last": "sa406",
+            "uid_count": 42,
+            "exact_sn_linked_ids": 18,
+            "full_sn_linked_ids_including_ranges": 20,
+            "sn_groups": [
+              [
+                56,
+                14
+              ],
+              [
+                12,
+                6
+              ]
+            ]
+          },
+          {
+            "juan": 16,
+            "first": "sa407",
+            "last": "sa454",
+            "uid_count": 48,
+            "exact_sn_linked_ids": 21,
+            "full_sn_linked_ids_including_ranges": 23,
+            "sn_groups": [
+              [
+                56,
+                16
+              ],
+              [
+                14,
+                7
+              ],
+              [
+                13,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 17,
+            "first": "sa455",
+            "last": "sa489",
+            "uid_count": 35,
+            "exact_sn_linked_ids": 14,
+            "full_sn_linked_ids_including_ranges": 17,
+            "sn_groups": [
+              [
+                36,
+                14
+              ],
+              [
+                14,
+                2
+              ],
+              [
+                35,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 18,
+            "first": "sa490",
+            "last": "sa503",
+            "uid_count": 14,
+            "exact_sn_linked_ids": 6,
+            "full_sn_linked_ids_including_ranges": 7,
+            "sn_groups": [
+              [
+                21,
+                2
+              ],
+              [
+                28,
+                1
+              ],
+              [
+                38,
+                1
+              ],
+              [
+                39,
+                1
+              ],
+              [
+                40,
+                1
+              ],
+              [
+                47,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 19,
+            "first": "sa504",
+            "last": "sa536",
+            "uid_count": 33,
+            "exact_sn_linked_ids": 15,
+            "full_sn_linked_ids_including_ranges": 16,
+            "sn_groups": [
+              [
+                19,
+                14
+              ],
+              [
+                40,
+                1
+              ],
+              [
+                55,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 20,
+            "first": "sa537",
+            "last": "sa558",
+            "uid_count": 22,
+            "exact_sn_linked_ids": 6,
+            "full_sn_linked_ids_including_ranges": 6,
+            "sn_groups": [
+              [
+                52,
+                3
+              ],
+              [
+                22,
+                2
+              ],
+              [
+                35,
+                1
+              ],
+              [
+                47,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 21,
+            "first": "sa559",
+            "last": "sa575",
+            "uid_count": 17,
+            "exact_sn_linked_ids": 11,
+            "full_sn_linked_ids_including_ranges": 11,
+            "sn_groups": [
+              [
+                41,
+                9
+              ],
+              [
+                35,
+                1
+              ],
+              [
+                51,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 22,
+            "first": "sa576",
+            "last": "sa603",
+            "uid_count": 28,
+            "exact_sn_linked_ids": 22,
+            "full_sn_linked_ids_including_ranges": 22,
+            "sn_groups": [
+              [
+                1,
+                15
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                10,
+                3
+              ],
+              [
+                7,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 23,
+            "first": "sa604",
+            "last": "sa604",
+            "uid_count": 1,
+            "exact_sn_linked_ids": 0,
+            "full_sn_linked_ids_including_ranges": 0,
+            "sn_groups": []
+          },
+          {
+            "juan": 24,
+            "first": "sa605",
+            "last": "sa639",
+            "uid_count": 35,
+            "exact_sn_linked_ids": 20,
+            "full_sn_linked_ids_including_ranges": 20,
+            "sn_groups": [
+              [
+                47,
+                20
+              ]
+            ]
+          },
+          {
+            "juan": 25,
+            "first": "sa640",
+            "last": "sa641",
+            "uid_count": 2,
+            "exact_sn_linked_ids": 0,
+            "full_sn_linked_ids_including_ranges": 0,
+            "sn_groups": []
+          },
+          {
+            "juan": 26,
+            "first": "sa642",
+            "last": "sa711",
+            "uid_count": 70,
+            "exact_sn_linked_ids": 14,
+            "full_sn_linked_ids_including_ranges": 17,
+            "sn_groups": [
+              [
+                48,
+                11
+              ],
+              [
+                46,
+                6
+              ]
+            ]
+          },
+          {
+            "juan": 27,
+            "first": "sa712",
+            "last": "sa747",
+            "uid_count": 36,
+            "exact_sn_linked_ids": 20,
+            "full_sn_linked_ids_including_ranges": 22,
+            "sn_groups": [
+              [
+                46,
+                19
+              ],
+              [
+                48,
+                2
+              ],
+              [
+                45,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 28,
+            "first": "sa748",
+            "last": "sa796",
+            "uid_count": 49,
+            "exact_sn_linked_ids": 13,
+            "full_sn_linked_ids_including_ranges": 14,
+            "sn_groups": [
+              [
+                45,
+                14
+              ]
+            ]
+          },
+          {
+            "juan": 29,
+            "first": "sa797",
+            "last": "sa829",
+            "uid_count": 33,
+            "exact_sn_linked_ids": 10,
+            "full_sn_linked_ids_including_ranges": 12,
+            "sn_groups": [
+              [
+                54,
+                9
+              ],
+              [
+                45,
+                3
+              ]
+            ]
+          },
+          {
+            "juan": 30,
+            "first": "sa830",
+            "last": "sa860",
+            "uid_count": 31,
+            "exact_sn_linked_ids": 15,
+            "full_sn_linked_ids_including_ranges": 18,
+            "sn_groups": [
+              [
+                55,
+                18
+              ],
+              [
+                12,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 31,
+            "first": "sa861",
+            "last": "sa904",
+            "uid_count": 44,
+            "exact_sn_linked_ids": 0,
+            "full_sn_linked_ids_including_ranges": 5,
+            "sn_groups": [
+              [
+                26,
+                1
+              ],
+              [
+                27,
+                1
+              ],
+              [
+                34,
+                1
+              ],
+              [
+                43,
+                1
+              ],
+              [
+                49,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 32,
+            "first": "sa905",
+            "last": "sa918",
+            "uid_count": 14,
+            "exact_sn_linked_ids": 12,
+            "full_sn_linked_ids_including_ranges": 12,
+            "sn_groups": [
+              [
+                42,
+                10
+              ],
+              [
+                16,
+                2
+              ]
+            ]
+          },
+          {
+            "juan": 33,
+            "first": "sa919",
+            "last": "sa939",
+            "uid_count": 21,
+            "exact_sn_linked_ids": 7,
+            "full_sn_linked_ids_including_ranges": 7,
+            "sn_groups": [
+              [
+                55,
+                4
+              ],
+              [
+                15,
+                3
+              ]
+            ]
+          },
+          {
+            "juan": 34,
+            "first": "sa940",
+            "last": "sa969",
+            "uid_count": 30,
+            "exact_sn_linked_ids": 12,
+            "full_sn_linked_ids_including_ranges": 15,
+            "sn_groups": [
+              [
+                15,
+                12
+              ],
+              [
+                44,
+                2
+              ],
+              [
+                33,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 35,
+            "first": "sa970",
+            "last": "sa992",
+            "uid_count": 23,
+            "exact_sn_linked_ids": 2,
+            "full_sn_linked_ids_including_ranges": 2,
+            "sn_groups": [
+              [
+                11,
+                1
+              ],
+              [
+                36,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 36,
+            "first": "sa993",
+            "last": "sa1022",
+            "uid_count": 30,
+            "exact_sn_linked_ids": 27,
+            "full_sn_linked_ids_including_ranges": 27,
+            "sn_groups": [
+              [
+                1,
+                26
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                4,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 37,
+            "first": "sa1023",
+            "last": "sa1061",
+            "uid_count": 39,
+            "exact_sn_linked_ids": 11,
+            "full_sn_linked_ids_including_ranges": 11,
+            "sn_groups": [
+              [
+                55,
+                5
+              ],
+              [
+                35,
+                2
+              ],
+              [
+                36,
+                2
+              ],
+              [
+                22,
+                1
+              ],
+              [
+                47,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 38,
+            "first": "sa1062",
+            "last": "sa1080",
+            "uid_count": 19,
+            "exact_sn_linked_ids": 8,
+            "full_sn_linked_ids_including_ranges": 9,
+            "sn_groups": [
+              [
+                21,
+                7
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                17,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 39,
+            "first": "sa1081",
+            "last": "sa1103",
+            "uid_count": 23,
+            "exact_sn_linked_ids": 21,
+            "full_sn_linked_ids_including_ranges": 21,
+            "sn_groups": [
+              [
+                4,
+                20
+              ],
+              [
+                20,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 40,
+            "first": "sa1104",
+            "last": "sa1120",
+            "uid_count": 17,
+            "exact_sn_linked_ids": 15,
+            "full_sn_linked_ids_including_ranges": 16,
+            "sn_groups": [
+              [
+                11,
+                16
+              ]
+            ]
+          },
+          {
+            "juan": 41,
+            "first": "sa1121",
+            "last": "sa1144",
+            "uid_count": 24,
+            "exact_sn_linked_ids": 15,
+            "full_sn_linked_ids_including_ranges": 15,
+            "sn_groups": [
+              [
+                16,
+                9
+              ],
+              [
+                55,
+                6
+              ]
+            ]
+          },
+          {
+            "juan": 42,
+            "first": "sa1145",
+            "last": "sa1163",
+            "uid_count": 19,
+            "exact_sn_linked_ids": 13,
+            "full_sn_linked_ids_including_ranges": 13,
+            "sn_groups": [
+              [
+                7,
+                7
+              ],
+              [
+                3,
+                6
+              ]
+            ]
+          },
+          {
+            "juan": 43,
+            "first": "sa1164",
+            "last": "sa1177",
+            "uid_count": 14,
+            "exact_sn_linked_ids": 9,
+            "full_sn_linked_ids_including_ranges": 10,
+            "sn_groups": [
+              [
+                35,
+                10
+              ]
+            ]
+          },
+          {
+            "juan": 44,
+            "first": "sa1178",
+            "last": "sa1197",
+            "uid_count": 20,
+            "exact_sn_linked_ids": 15,
+            "full_sn_linked_ids_including_ranges": 16,
+            "sn_groups": [
+              [
+                6,
+                8
+              ],
+              [
+                7,
+                6
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                47,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 45,
+            "first": "sa1198",
+            "last": "sa1221",
+            "uid_count": 24,
+            "exact_sn_linked_ids": 22,
+            "full_sn_linked_ids_including_ranges": 22,
+            "sn_groups": [
+              [
+                8,
+                12
+              ],
+              [
+                5,
+                10
+              ]
+            ]
+          },
+          {
+            "juan": 46,
+            "first": "sa1222",
+            "last": "sa1240",
+            "uid_count": 19,
+            "exact_sn_linked_ids": 15,
+            "full_sn_linked_ids_including_ranges": 16,
+            "sn_groups": [
+              [
+                3,
+                13
+              ],
+              [
+                11,
+                2
+              ],
+              [
+                45,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 47,
+            "first": "sa1241",
+            "last": "sa1266",
+            "uid_count": 26,
+            "exact_sn_linked_ids": 11,
+            "full_sn_linked_ids_including_ranges": 11,
+            "sn_groups": [
+              [
+                20,
+                9
+              ],
+              [
+                22,
+                1
+              ],
+              [
+                35,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 48,
+            "first": "sa1267",
+            "last": "sa1293",
+            "uid_count": 27,
+            "exact_sn_linked_ids": 14,
+            "full_sn_linked_ids_including_ranges": 14,
+            "sn_groups": [
+              [
+                1,
+                12
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                6,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 49,
+            "first": "sa1294",
+            "last": "sa1324",
+            "uid_count": 31,
+            "exact_sn_linked_ids": 21,
+            "full_sn_linked_ids_including_ranges": 21,
+            "sn_groups": [
+              [
+                2,
+                14
+              ],
+              [
+                10,
+                5
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "juan": 50,
+            "first": "sa1325",
+            "last": "sa1362",
+            "uid_count": 38,
+            "exact_sn_linked_ids": 17,
+            "full_sn_linked_ids_including_ranges": 18,
+            "sn_groups": [
+              [
+                9,
+                14
+              ],
+              [
+                10,
+                4
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      "sa-2": {
+        "cbeta_path": "T/T02/T02n0100.xml",
+        "sha256": "b877128ea12518590ae0d1f1b14abea26ea7ea7e862c236fe12b7c40899d9ab5",
+        "skipped_catalogue_ids": [],
+        "group_summary": {
+          "1": {
+            "linked_ids": 63,
+            "median_juan": 12
+          },
+          "2": {
+            "linked_ids": 25,
+            "median_juan": 15
+          },
+          "3": {
+            "linked_ids": 20,
+            "median_juan": 3.5
+          },
+          "4": {
+            "linked_ids": 11,
+            "median_juan": 2
+          },
+          "5": {
+            "linked_ids": 10,
+            "median_juan": 12.0
+          },
+          "6": {
+            "linked_ids": 10,
+            "median_juan": 6.0
+          },
+          "7": {
+            "linked_ids": 21,
+            "median_juan": 5
+          },
+          "8": {
+            "linked_ids": 11,
+            "median_juan": 12
+          },
+          "9": {
+            "linked_ids": 14,
+            "median_juan": 16.0
+          },
+          "10": {
+            "linked_ids": 13,
+            "median_juan": 15
+          },
+          "11": {
+            "linked_ids": 19,
+            "median_juan": 2
+          },
+          "15": {
+            "linked_ids": 16,
+            "median_juan": 16.0
+          },
+          "16": {
+            "linked_ids": 11,
+            "median_juan": 6
+          },
+          "17": {
+            "linked_ids": 1,
+            "median_juan": 1
+          },
+          "20": {
+            "linked_ids": 1,
+            "median_juan": 1
+          },
+          "21": {
+            "linked_ids": 7,
+            "median_juan": 1
+          },
+          "33": {
+            "linked_ids": 1,
+            "median_juan": 10
+          },
+          "36": {
+            "linked_ids": 1,
+            "median_juan": 11
+          },
+          "42": {
+            "linked_ids": 10,
+            "median_juan": 7.0
+          },
+          "44": {
+            "linked_ids": 4,
+            "median_juan": 10.0
+          },
+          "45": {
+            "linked_ids": 1,
+            "median_juan": 4
+          },
+          "47": {
+            "linked_ids": 1,
+            "median_juan": 5
+          },
+          "55": {
+            "linked_ids": 4,
+            "median_juan": 8.0
+          }
+        },
+        "mapped_uid_count": 364,
+        "exact_pairs": 268,
+        "exact_sa_ids": 258,
+        "same_group_range_pairs": 8,
+        "full_endpoint_pairs_including_ranges": 276,
+        "full_sa_ids_including_ranges": 266,
+        "full_sn_groups_including_ranges": 23,
+        "resembling_pairs_separate": 12,
+        "resembling_sa_ids_separate": 9,
+        "unmapped_full_pairs": 0,
+        "scrolls": [
+          {
+            "juan": 1,
+            "first": "sa-2.1",
+            "last": "sa-2.22",
+            "uid_count": 22,
+            "exact_sn_linked_ids": 9,
+            "full_sn_linked_ids_including_ranges": 10,
+            "sn_groups": [
+              [
+                21,
+                7
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                17,
+                1
+              ],
+              [
+                20,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 2,
+            "first": "sa-2.23",
+            "last": "sa-2.42",
+            "uid_count": 20,
+            "exact_sn_linked_ids": 20,
+            "full_sn_linked_ids_including_ranges": 20,
+            "sn_groups": [
+              [
+                4,
+                10
+              ],
+              [
+                11,
+                10
+              ]
+            ]
+          },
+          {
+            "juan": 3,
+            "first": "sa-2.43",
+            "last": "sa-2.62",
+            "uid_count": 20,
+            "exact_sn_linked_ids": 18,
+            "full_sn_linked_ids_including_ranges": 19,
+            "sn_groups": [
+              [
+                3,
+                10
+              ],
+              [
+                11,
+                9
+              ]
+            ]
+          },
+          {
+            "juan": 4,
+            "first": "sa-2.63",
+            "last": "sa-2.83",
+            "uid_count": 21,
+            "exact_sn_linked_ids": 18,
+            "full_sn_linked_ids_including_ranges": 19,
+            "sn_groups": [
+              [
+                3,
+                10
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                45,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 5,
+            "first": "sa-2.84",
+            "last": "sa-2.106",
+            "uid_count": 23,
+            "exact_sn_linked_ids": 13,
+            "full_sn_linked_ids_including_ranges": 14,
+            "sn_groups": [
+              [
+                7,
+                8
+              ],
+              [
+                6,
+                4
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                47,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 6,
+            "first": "sa-2.107",
+            "last": "sa-2.121",
+            "uid_count": 15,
+            "exact_sn_linked_ids": 15,
+            "full_sn_linked_ids_including_ranges": 15,
+            "sn_groups": [
+              [
+                16,
+                11
+              ],
+              [
+                6,
+                4
+              ]
+            ]
+          },
+          {
+            "juan": 7,
+            "first": "sa-2.122",
+            "last": "sa-2.131",
+            "uid_count": 10,
+            "exact_sn_linked_ids": 10,
+            "full_sn_linked_ids_including_ranges": 10,
+            "sn_groups": [
+              [
+                42,
+                10
+              ]
+            ]
+          },
+          {
+            "juan": 8,
+            "first": "sa-2.132",
+            "last": "sa-2.160",
+            "uid_count": 29,
+            "exact_sn_linked_ids": 15,
+            "full_sn_linked_ids_including_ranges": 15,
+            "sn_groups": [
+              [
+                1,
+                10
+              ],
+              [
+                55,
+                4
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                4,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 9,
+            "first": "sa-2.161",
+            "last": "sa-2.189",
+            "uid_count": 29,
+            "exact_sn_linked_ids": 24,
+            "full_sn_linked_ids_including_ranges": 24,
+            "sn_groups": [
+              [
+                1,
+                18
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                10,
+                2
+              ],
+              [
+                7,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 10,
+            "first": "sa-2.190",
+            "last": "sa-2.198",
+            "uid_count": 9,
+            "exact_sn_linked_ids": 4,
+            "full_sn_linked_ids_including_ranges": 5,
+            "sn_groups": [
+              [
+                44,
+                4
+              ],
+              [
+                33,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 11,
+            "first": "sa-2.199",
+            "last": "sa-2.213",
+            "uid_count": 15,
+            "exact_sn_linked_ids": 1,
+            "full_sn_linked_ids_including_ranges": 1,
+            "sn_groups": [
+              [
+                36,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 12,
+            "first": "sa-2.214",
+            "last": "sa-2.249",
+            "uid_count": 36,
+            "exact_sn_linked_ids": 35,
+            "full_sn_linked_ids_including_ranges": 35,
+            "sn_groups": [
+              [
+                1,
+                18
+              ],
+              [
+                5,
+                10
+              ],
+              [
+                8,
+                7
+              ]
+            ]
+          },
+          {
+            "juan": 13,
+            "first": "sa-2.250",
+            "last": "sa-2.268",
+            "uid_count": 19,
+            "exact_sn_linked_ids": 9,
+            "full_sn_linked_ids_including_ranges": 9,
+            "sn_groups": [
+              [
+                7,
+                4
+              ],
+              [
+                8,
+                4
+              ],
+              [
+                6,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 14,
+            "first": "sa-2.269",
+            "last": "sa-2.297",
+            "uid_count": 29,
+            "exact_sn_linked_ids": 13,
+            "full_sn_linked_ids_including_ranges": 13,
+            "sn_groups": [
+              [
+                1,
+                11
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                6,
+                1
+              ]
+            ]
+          },
+          {
+            "juan": 15,
+            "first": "sa-2.298",
+            "last": "sa-2.329",
+            "uid_count": 32,
+            "exact_sn_linked_ids": 26,
+            "full_sn_linked_ids_including_ranges": 27,
+            "sn_groups": [
+              [
+                2,
+                14
+              ],
+              [
+                10,
+                11
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "juan": 16,
+            "first": "sa-2.330",
+            "last": "sa-2.364",
+            "uid_count": 35,
+            "exact_sn_linked_ids": 28,
+            "full_sn_linked_ids_including_ranges": 30,
+            "sn_groups": [
+              [
+                15,
+                16
+              ],
+              [
+                9,
+                14
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "source_checks": [
+    {
+      "subject": "MN 28 / MĀ 30",
+      "pali_references": [
+        "mn28:2.2"
+      ],
+      "chinese_sources": [
+        {
+          "uid": "ma30",
+          "path": "T/T01/T01n0026.xml",
+          "sha256": "898e6c22a994cd098c73d62f01dc84ae87c2eb78c69ebeec35adda7c7dfb43f0",
+          "division_start": "0464b17",
+          "division_end": "0467a27",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        }
+      ],
+      "observation": "Direct premise: all wholesome dhammas encompassed by the four truths, not a collection arrangement. MĀ 30 T I 464b21–26 checked."
+    },
+    {
+      "subject": "SN 22.105 / SĀ 71",
+      "pali_references": [
+        "sn22.105:1.2–1.18"
+      ],
+      "chinese_sources": [
+        {
+          "uid": "sa71",
+          "path": "T/T02/T02n0099.xml",
+          "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+          "division_start": "0018b28",
+          "division_end": "0019a03",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        }
+      ],
+      "observation": "Sakkāya (five appropriated aggregates), its origination (craving for renewed existence), cessation and eightfold way; SĀ 71 also records duties and variants."
+    },
+    {
+      "subject": "SN 22.56 / SĀ 41; SN 22.57 / SĀ 42",
+      "pali_references": [
+        "sn22.56:1.5–2.1",
+        "sn22.56:3.6",
+        "sn22.57:1.2–1.5"
+      ],
+      "chinese_sources": [
+        {
+          "uid": "sa41",
+          "path": "T/T02/T02n0099.xml",
+          "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+          "division_start": "0009b07",
+          "division_end": "0010a03",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        },
+        {
+          "uid": "sa42",
+          "path": "T/T02/T02n0099.xml",
+          "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+          "division_start": "0010a04",
+          "division_end": "0010c18",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        }
+      ],
+      "observation": "The Pāli four-round list differs from the five-aspect Chinese list; the next group preserves seven (fourfold plus gratification, danger and escape)."
+    },
+    {
+      "subject": "SN 35.28 / SĀ 197",
+      "pali_references": [
+        "sn35.28:1.2–2.4"
+      ],
+      "chinese_sources": [
+        {
+          "uid": "sa197",
+          "path": "T/T02/T02n0099.xml",
+          "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+          "division_start": "0050b14",
+          "division_end": "0050c06",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        }
+      ],
+      "observation": "Senses and sense experience burning with greed, aversion, delusion and suffering; Chinese has additional three demonstrations."
+    },
+    {
+      "subject": "SN 14.1 / SĀ 451",
+      "pali_references": [
+        "sn14.1:2.1–2.4"
+      ],
+      "chinese_sources": [
+        {
+          "uid": "sa451",
+          "path": "T/T02/T02n0099.xml",
+          "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+          "division_start": "0115c27",
+          "division_end": "0116a04",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        }
+      ],
+      "observation": "Analysis of elements; group placement in Pāli causal division and later Chinese scrolls complicates a literal four-block order."
+    },
+    {
+      "subject": "SN 12.13 / SĀ 353",
+      "pali_references": [
+        "sn12.13:1.2–2.11"
+      ],
+      "chinese_sources": [
+        {
+          "uid": "sa353",
+          "path": "T/T02/T02n0099.xml",
+          "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+          "division_start": "0099b02",
+          "division_end": "0099b18",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        }
+      ],
+      "observation": "Fourfold knowledge applied to dependent-arising factors; factor ranges differ."
+    },
+    {
+      "subject": "SN 12.65 / SĀ 287",
+      "pali_references": [
+        "sn12.65:7.1–8.26"
+      ],
+      "chinese_sources": [
+        {
+          "uid": "sa287",
+          "path": "T/T02/T02n0099.xml",
+          "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+          "division_start": "0080b24",
+          "division_end": "0081a08",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        }
+      ],
+      "observation": "Ancient-city simile; rediscovery of the eightfold path and knowledge of conditionality, origin, cessation and the path."
+    },
+    {
+      "subject": "SN 48.7; SĀ 650",
+      "pali_references": [
+        "sn48.7:1.1–2.5"
+      ],
+      "chinese_sources": [
+        {
+          "uid": "sa650",
+          "path": "T/T02/T02n0099.xml",
+          "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+          "division_start": "0182c28",
+          "division_end": "0183a11",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        }
+      ],
+      "observation": "Fourfold schema applied to spiritual faculties; lexical/formula comparison, not a registered exact parallel."
+    },
+    {
+      "subject": "SN 45.8; SĀ 784–785",
+      "pali_references": [
+        "sn45.8:3.1–3.3"
+      ],
+      "chinese_sources": [
+        {
+          "uid": "sa784",
+          "path": "T/T02/T02n0099.xml",
+          "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+          "division_start": "0203a01",
+          "division_end": "0203a18",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        },
+        {
+          "uid": "sa785",
+          "path": "T/T02/T02n0099.xml",
+          "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+          "division_start": "0203a19",
+          "division_end": "0204a15",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        }
+      ],
+      "observation": "SN defines right view by the four truths; SĀ 784 moral causality and SĀ 785 mundane vs noble right view, latter explicitly four-truths contemplation. Not claimed full parallels to SN 45.8."
+    },
+    {
+      "subject": "SN 43.1, 43.11–12; SĀ 890",
+      "pali_references": [
+        "sn43.1:1.2–1.8",
+        "sn43.11:1.1–1.4",
+        "sn43.12:1.1–1.8"
+      ],
+      "chinese_sources": [
+        {
+          "uid": "sa890",
+          "path": "T/T02/T02n0099.xml",
+          "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+          "division_start": "0224a28",
+          "division_end": "0224b10",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        }
+      ],
+      "observation": "The unconditioned and its path; SĀ 890 range relationship to SN 43.11–43. Cessation not a separate large book."
+    },
+    {
+      "subject": "SN 56.11 / SĀ 379",
+      "pali_references": [
+        "sn56.11:3.2–4.9",
+        "sn56.11:9.1–10.1"
+      ],
+      "chinese_sources": [
+        {
+          "uid": "sa379",
+          "path": "T/T02/T02n0099.xml",
+          "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+          "division_start": "0103c13",
+          "division_end": "0104a29",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        }
+      ],
+      "observation": "Three rounds, twelve aspects, first-sermon narrative; different openings, index labels resembling. Does not establish original collection position."
+    },
+    {
+      "subject": "SN 22.81 / SĀ 57; MN 103–104",
+      "pali_references": [
+        "sn22.81:4.6–4.14",
+        "mn103:3.2",
+        "mn104:5.3–5.5"
+      ],
+      "chinese_sources": [
+        {
+          "uid": "sa57",
+          "path": "T/T02/T02n0099.xml",
+          "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+          "division_start": "0013c07",
+          "division_end": "0014b11",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        }
+      ],
+      "observation": "Seven sets in both SN and SĀ in same doctrinal order. This list is present inside an aggregates discourse."
+    },
+    {
+      "subject": "SN 47.1 / SĀ 607",
+      "pali_references": [
+        "sn47.1:2.1–2.7"
+      ],
+      "chinese_sources": [
+        {
+          "uid": "sa607",
+          "path": "T/T02/T02n0099.xml",
+          "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+          "division_start": "0171a09",
+          "division_end": "0171a14",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        }
+      ],
+      "observation": "Four establishments of mindfulness."
+    },
+    {
+      "subject": "Right efforts",
+      "pali_references": [
+        "sn49.1-12:1.3–1.8",
+        "an4.13:1.1–1.7",
+        "an4.69:1.1–4.2"
+      ],
+      "chinese_sources": [
+        {
+          "uid": "sa875",
+          "path": "T/T02/T02n0099.xml",
+          "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+          "division_start": "0221a09",
+          "division_end": "0221a13",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        },
+        {
+          "uid": "sa876",
+          "path": "T/T02/T02n0099.xml",
+          "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+          "division_start": "0221a14",
+          "division_end": "0221a20",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        },
+        {
+          "uid": "sa877",
+          "path": "T/T02/T02n0099.xml",
+          "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+          "division_start": "0221a21",
+          "division_end": "0221b02",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        },
+        {
+          "uid": "sa878",
+          "path": "T/T02/T02n0099.xml",
+          "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+          "division_start": "0221b03",
+          "division_end": "0221b15",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        },
+        {
+          "uid": "sa879",
+          "path": "T/T02/T02n0099.xml",
+          "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+          "division_start": "0221b16",
+          "division_end": "0221c08",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        }
+      ],
+      "observation": "Right efforts in received T99 scroll 31; AN 4.13 and 4.69 linked to SĀ 875. Not proof of a historical direction of transfer."
+    },
+    {
+      "subject": "SN 51.15 / SĀ 561",
+      "pali_references": [
+        "sn51.15:1.5–3.6"
+      ],
+      "chinese_sources": [
+        {
+          "uid": "sa561",
+          "path": "T/T02/T02n0099.xml",
+          "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+          "division_start": "0147a13",
+          "division_end": "0147b12",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        }
+      ],
+      "observation": "Discourse on bases of power received in T99 scroll 21, not between mindfulness and faculties in the main printed path sequence."
+    },
+    {
+      "subject": "SN 48.1 / SĀ 643",
+      "pali_references": [
+        "sn48.1:1.3–1.6"
+      ],
+      "chinese_sources": [
+        {
+          "uid": "sa643",
+          "path": "T/T02/T02n0099.xml",
+          "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+          "division_start": "0182a26",
+          "division_end": "0182b01",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        }
+      ],
+      "observation": "Five faculties."
+    },
+    {
+      "subject": "Powers",
+      "pali_references": [
+        "sn50.1-12:1.1–1.7"
+      ],
+      "chinese_sources": [
+        {
+          "uid": "sa667",
+          "path": "T/T02/T02n0099.xml",
+          "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+          "division_start": "0184c18",
+          "division_end": "0185a01",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        },
+        {
+          "uid": "sa673",
+          "path": "T/T02/T02n0099.xml",
+          "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+          "division_start": "0185b29",
+          "division_end": "0185c03",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        },
+        {
+          "uid": "sa675",
+          "path": "T/T02/T02n0099.xml",
+          "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+          "division_start": "0185c09",
+          "division_end": "0185c14",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        },
+        {
+          "uid": "sa684",
+          "path": "T/T02/T02n0099.xml",
+          "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+          "division_start": "0186b26",
+          "division_end": "0187b06",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        }
+      ],
+      "observation": "SĀ contains multiple numbered sets of powers (4, 5, 10); Pāli SN50 repetition series focuses on five spiritual powers."
+    },
+    {
+      "subject": "Awakening and path groups",
+      "pali_references": [],
+      "chinese_sources": [
+        {
+          "uid": "sa736",
+          "path": "T/T02/T02n0099.xml",
+          "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+          "division_start": "0196c11",
+          "division_end": "0196c20",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        },
+        {
+          "uid": "sa748",
+          "path": "T/T02/T02n0099.xml",
+          "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+          "division_start": "0198b05",
+          "division_end": "0198b13",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        }
+      ],
+      "observation": "Seven awakening factors and eightfold path in neighbouring received scrolls 27–28."
+    },
+    {
+      "subject": "SN 21.1 / SĀ 501",
+      "pali_references": [
+        "sn21.1:2.6–3.3"
+      ],
+      "chinese_sources": [
+        {
+          "uid": "sa501",
+          "path": "T/T02/T02n0099.xml",
+          "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+          "division_start": "0132a13",
+          "division_end": "0132b10",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        }
+      ],
+      "observation": "Prose account of second jhāna and noble silence, SĀ scroll 18."
+    },
+    {
+      "subject": "SN 21.5 / SĀ 1062 / SĀ-2 1",
+      "pali_references": [
+        "sn21.5:1.1–1.8"
+      ],
+      "chinese_sources": [
+        {
+          "uid": "sa1062",
+          "path": "T/T02/T02n0099.xml",
+          "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+          "division_start": "0276a09",
+          "division_end": "0276a21",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        },
+        {
+          "uid": "sa-2.1",
+          "path": "T/T02/T02n0100.xml",
+          "sha256": "b877128ea12518590ae0d1f1b14abea26ea7ea7e862c236fe12b7c40899d9ab5",
+          "division_start": "0374a07",
+          "division_end": "0374a18",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        }
+      ],
+      "observation": "Sujāta narrative with verse marker/conclusion, SĀ scroll 38. Different settings and details; relevant context checked, no verse-by-verse collation."
+    },
+    {
+      "subject": "SN 5.1 / SĀ 1198 / SĀ-2 214",
+      "pali_references": [
+        "sn5.1:1.1–3.5"
+      ],
+      "chinese_sources": [
+        {
+          "uid": "sa1198",
+          "path": "T/T02/T02n0099.xml",
+          "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+          "division_start": "0325c16",
+          "division_end": "0326a16",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        },
+        {
+          "uid": "sa-2.214",
+          "path": "T/T02/T02n0100.xml",
+          "sha256": "b877128ea12518590ae0d1f1b14abea26ea7ea7e862c236fe12b7c40899d9ab5",
+          "division_start": "0453b28",
+          "division_end": "0453c25",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        }
+      ],
+      "observation": "Nun/Māra narrative and verse markers; link and setting checked, not verse-by-verse."
+    },
+    {
+      "subject": "Received scrolls 23 and 25",
+      "pali_references": [],
+      "chinese_sources": [
+        {
+          "uid": "sa604",
+          "path": "T/T02/T02n0099.xml",
+          "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+          "division_start": "0161b13",
+          "division_end": "0170c21",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        },
+        {
+          "uid": "sa640",
+          "path": "T/T02/T02n0099.xml",
+          "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+          "division_start": "0177b15",
+          "division_end": "0180a05",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        },
+        {
+          "uid": "sa641",
+          "path": "T/T02/T02n0099.xml",
+          "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+          "division_start": "0180a06",
+          "division_end": "0182a08",
+          "scope": "selected relevant original passages; division bounds are retrieval metadata, not necessarily precise quotation spans"
+        }
+      ],
+      "observation": "Aśoka/Upagupta related narrative material. Evidence of mixed transmitted strata, not proof of exactly which earlier scrolls were displaced."
+    }
+  ],
+  "literature": [
+    "Sujato, A History of Mindfulness, pp. 46–50 and 82–84 (Table 3.1; reconstructed sequence and historical hypothesis).",
+    "Sujato and Brahmāli, The Authenticity of the Early Buddhist Texts, pp. 97–99, §4.6.1 (four-truths/connected-collection hypothesis).",
+    "Anālayo, A Comparative Study of the Majjhima-nikāya (2011), pp. 697–699, n. 69 (circularity and other possible historical explanations)."
+  ],
+  "assessment": {
+    "direct": "The fourfold doctrinal method appears inside aggregates, causation, faculties, and noble right-view teachings; seven awakening sets are ordered identically in SN 22.81 and SĀ 57.",
+    "comparative": "Shared thematic clusters, including aggregates, sense media, dependent arising and the path; median positions in received T99 follow part of the hypothesized sequence. SĀ-2 strengthens evidence for a substantial verse/person grouping.",
+    "hypothesis": "The four truths likely influenced the connected collection’s thematic core, but the exact historical sequence and priority of one entire canon remain unproved.",
+    "counterevidence": "Elements and Sacca group location, nonexclusive fourfold formulas, ordinary right view in SĀ 784 and noble view in 785, the five-aspect SĀ 41 versus four-round SN 22.56, broader powers grouping, differing SN21 locations, received narrative scrolls and partly different SĀ-2 coverage."
+  },
+  "limits": [
+    "The map does not expand ranges or include every form of relationship; repeated or grouped IDs and overlapping topic counts prevent interpreting it as historical sample frequencies.",
+    "Only targeted original passages were checked; no exhaustive text-by-text collation, Sanskrit/Gāndhārī/Tibetan structural review or independent expert review.",
+    "Later reconstructions are attributed historical models; no use of later doctrines as grounds for early Buddhist teaching.",
+    "The seven-set order is an early-text doctrinal order, not a recovered exact order of the earliest books.",
+    "Further propagation review pending after new matching workflow."
+  ],
+  "next": [
+    "Compare attested recitation summaries and internal chapter markers to the scholarly reconstruction; independently test the sequence and other possible rearrangements.",
+    "Check surviving Sanskrit/Gāndhārī/Tibetan connected witnesses and early Vinaya collection/recitation accounts.",
+    "Extend the same reproducible map to other collection studies without expanding raw copyrighted text."
+  ]
+}
