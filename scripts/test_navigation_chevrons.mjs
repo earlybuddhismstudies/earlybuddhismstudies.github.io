@@ -24,7 +24,7 @@ try{
    await call('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
    await call('Page.navigate',{url:base+path});
    await until(()=>evaluate('document.readyState==="complete" && document.body.classList.contains("ps-shell") && !!document.querySelector("link[href*=white-lotus]")'),path+' shared shell');
-   for(const width of (path==='/'||path==='/ethical-purification-in-early-buddhism.html'||path==='/texts/sutta-studies.html'?[1440,390,320]:[1440,390])){
+   for(const width of (path==='/'||path==='/ethical-purification-in-early-buddhism.html'||path==='/texts/sutta-studies.html'||path==='/concepts.html'?[1440,390,320]:[1440,390])){
      await call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<600});
      await call('Emulation.setTouchEmulationEnabled',{enabled:width<600,maxTouchPoints:1});
      await sleep(250);
@@ -83,6 +83,40 @@ try{
        await until(()=>evaluate('document.body.dataset.panel!=="menu"'),path+' mobile menu closes');
      }
      console.log(path+' '+width+'px PASS: all six navigation groups fit; no clipped labels');
+     if(path==='/concepts.html'){
+       const result=await evaluate(`(()=>{
+         const grid=document.querySelector('.study-index-grid'),control=document.querySelector('#concept-compact'),query=document.querySelector('#directory-query'),pagination=document.querySelector('#directory-pagination');
+         const cards=[...grid.querySelectorAll('a.study-card')];
+         const shown=()=>cards.filter(a=>!a.hidden);
+         const search=value=>{query.value=value;query.dispatchEvent(new Event('input',{bubbles:true}))};
+         const letter=value=>document.querySelector('#directory-letters [data-letter="'+value+'"]').click();
+         const theme=value=>document.querySelector('#directory-themes [data-theme="'+value+'"]').click();
+         if(control.checked)control.click();
+         search('');letter('All');theme('All themes');
+         const detailed=shown().length===Math.min(25,cards.length)&&getComputedStyle(shown()[0].querySelector('.study-card-meaning')).display!=='none';
+         control.click();
+         const all=shown().length===cards.length&&pagination.hidden;
+         const twoFields=shown().every(a=>a.querySelector('.study-card-compact-meaning')?.textContent&&a.querySelector('.study-card-title')?.textContent&&[...a.children].filter(e=>getComputedStyle(e).display!=='none').map(e=>e.className).join('|')==='study-card-title|study-card-compact-meaning'&&getComputedStyle(a,'::after').content==='none');
+         const fit=shown().every(a=>{
+           const r=a.getBoundingClientRect(),t=a.querySelector('.study-card-title').getBoundingClientRect(),g=a.querySelector('.study-card-compact-meaning').getBoundingClientRect();
+           return r.left>=-1&&r.right<=innerWidth+1&&r.height>=43&&t.right<=g.left+1&&g.right<=r.right+1&&t.left>=r.left-1;
+         });
+         const gloss=key=>cards.find(a=>a.getAttribute('href')==='/study/'+key+'/index.html')?.querySelector('.study-card-compact-meaning')?.textContent;
+         const sample=[gloss('nivarana'),gloss('anapanasati'),gloss('piti'),gloss('samadhi')];
+         search('nivarana');const found=shown().length===1&&gloss('nivarana')==='Hindrances'&&shown()[0].getAttribute('href').includes('/nivarana/');
+         search('');letter('S');const letters=shown().length>0&&shown().every(a=>a.querySelector('.study-card-title').textContent.toLowerCase().startsWith('s'));
+         letter('All');theme('Ethics & conduct');const filtered=shown().length>0&&shown().length<cards.length&&shown().every(a=>a.dataset.themes.split('|').includes('Ethics & conduct'));
+         theme('All themes');search('hindrances');const glossSearch=shown().some(a=>a.getAttribute('href').includes('/nivarana/'));
+         search('');const persisted=localStorage.getItem('ebs-concept-study-compact')==='true';
+         control.click();
+         const restored=shown().length===Math.min(25,cards.length)&&getComputedStyle(shown()[0].querySelector('.study-card-meaning')).display!=='none'&&getComputedStyle(shown()[0].querySelector('.study-card-compact-meaning')).display==='none'&&(cards.length<=25||!pagination.hidden);
+         const box=control.parentElement.getBoundingClientRect();
+         return {count:cards.length,detailed,all,twoFields,fit,sample,found,letters,filtered,glossSearch,persisted,restored,controlFits:box.right<=innerWidth+1&&box.height>=43};
+       })()`);
+       assert.ok(result.count>=70&&result.detailed&&result.all&&result.twoFields&&result.fit&&result.found&&result.letters&&result.filtered&&result.glossSearch&&result.persisted&&result.restored&&result.controlFits,path+' compact concept index '+JSON.stringify(result));
+       assert.deepEqual(result.sample,['Hindrances','Mindfulness of breathing','Joy','Collectedness']);
+       console.log(path+' '+width+'px PASS: all '+result.count+' concepts, two fields, filters, search, pagination and saved display preference');
+     }
      if(path==='/texts/sutta-studies.html'){
        const result=await evaluate(`(()=>{
          const host=document.querySelector('#individual-study-list'),control=document.querySelector('#study-compact'),sort=document.querySelector('#study-order'),query=document.querySelector('#study-query');

@@ -555,7 +555,7 @@ def directory_card(request):
     if family == 'concept':
         themes = escape('|'.join(directory['themes']), quote=True)
         aliases = escape(' '.join(aliases), quote=True)
-        return f'<a class="study-card" href="{href}" data-themes="{themes}" data-aliases="{aliases}"><span class="study-card-title">{escape(request["title"])}</span><span class="study-card-meaning">{escape(request["subtitle"])}</span><span class="study-card-meta">{escape(request["research"]["status"].capitalize())} study · declared coverage</span></a>'
+        return f'<a class="study-card" href="{href}" data-themes="{themes}" data-aliases="{aliases}" data-compact-meaning="{escape(directory.get("compact_meaning") or request["subtitle"], quote=True)}"><span class="study-card-title">{escape(request["title"])}</span><span class="study-card-meaning">{escape(request["subtitle"])}</span><span class="study-card-meta">{escape(request["research"]["status"].capitalize())} study · declared coverage</span></a>'
     if family == 'textual':
         label = escape(directory.get('label') or ident.upper())
         theme = escape(directory['theme'], quote=True)

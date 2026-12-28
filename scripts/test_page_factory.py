@@ -233,11 +233,13 @@ class PageFactoryTests(unittest.TestCase):
     def test_multiple_concept_themes_match_the_existing_filter_contract(self):
         request, filename = self.request('concept')
         request['directory']['themes'] = ['Ethics & conduct', 'Mind & meditation']
+        request['directory']['compact_meaning'] = 'Short English gloss'
         self.approve(request, filename)
         self.assertEqual(self.execute('apply')['errors'], [])
         doc = factory.Document((self.root / 'concepts.html').read_text())
         card = next(node for node in doc.nodes if 'study-card' in node['attrs'].get('class', '').split())
         self.assertEqual(card['attrs']['data-themes'].split('|'), ['Ethics & conduct', 'Mind & meditation'])
+        self.assertEqual(card['attrs']['data-compact-meaning'], 'Short English gloss')
 
     def test_unknown_directory_filters_are_rejected(self):
         request, filename = self.request('concept')

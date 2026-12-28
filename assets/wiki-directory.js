@@ -7,7 +7,13 @@
   const collator = new Intl.Collator('en',{sensitivity:'base',numeric:true});
   const entries = [...grid.querySelectorAll('a.study-card')].map(node => {
     const name = node.querySelector('.study-card-title')?.textContent.trim() || node.textContent.trim();
-    return {node,name,key:normalize(name),search:normalize([name,node.querySelector(".study-card-meaning")?.textContent,node.dataset.aliases].join(" ")),themes:(node.dataset.themes||"").split("|").filter(Boolean)};
+    const meaning = node.querySelector('.study-card-meaning')?.textContent.trim() || '';
+    const gloss = node.dataset.compactMeaning || meaning;
+    const compactMeaning = document.createElement('span');
+    compactMeaning.className = 'study-card-compact-meaning';
+    compactMeaning.textContent = gloss;
+    node.append(compactMeaning);
+    return {node,name,key:normalize(name),search:normalize([name,meaning,gloss,node.dataset.aliases].join(" ")),themes:(node.dataset.themes||"").split("|").filter(Boolean)};
   }).sort((a,b)=>collator.compare(a.name,b.name));
   entries.forEach(entry=>grid.append(entry.node));
   const count = document.querySelector('.directory-meta strong');
@@ -17,6 +23,16 @@
   if(total&&totals.every(Boolean))total.textContent=totals.reduce((sum,m)=>sum+Number(m[1].replace(/,/g,'')),0).toLocaleString('en')+' register entries';
   const letters = [...new Set(entries.map(e=>e.key.charAt(0).toUpperCase()).filter(Boolean))].sort();
   const size=25;let active='All',activeTheme='All themes',page=0;
+  const compact=$('concept-compact');
+  if(compact){
+    try{compact.checked=localStorage.getItem('ebs-concept-study-compact')==='true'}catch(_){}
+    grid.classList.toggle('is-compact',compact.checked);
+    compact.addEventListener('change',()=>{
+      grid.classList.toggle('is-compact',compact.checked);
+      try{localStorage.setItem('ebs-concept-study-compact',String(compact.checked))}catch(_){}
+      page=0;render();
+    });
+  }
   const themeBox=$('directory-themes');
   const themeNames=['All themes','Ethics & conduct','Mind & meditation','Wisdom & understanding','Dependent arising & experience','Liberation','The gradual path','Protection & recollection'];
   for(const theme of themeNames){const b=document.createElement('button');b.type='button';b.textContent=theme;b.dataset.theme=theme;b.setAttribute('aria-pressed',String(theme===activeTheme));b.addEventListener('click',()=>{activeTheme=theme;page=0;render()});themeBox?.append(b)}
@@ -30,14 +46,16 @@
   function render() {
     const query=normalize($('directory-query').value);
     const matches=entries.filter(e=>(active==='All'||e.key.charAt(0).toUpperCase()===active)&&(activeTheme==='All themes'||e.themes.includes(activeTheme))&&(!query||query.split(/\s+/).every(word=>e.search.includes(word))));
-    const pages=Math.max(1,Math.ceil(matches.length/size));
+    // Compact mode is a single, scannable list of all matching concepts.
+    const pageSize=compact?.checked?Math.max(1,matches.length):size;
+    const pages=Math.max(1,Math.ceil(matches.length/pageSize));
     page=Math.max(0,Math.min(page,pages-1));
-    const visible=new Set(matches.slice(page*size,(page+1)*size).map(e=>e.node));
+    const visible=new Set(matches.slice(page*pageSize,(page+1)*pageSize).map(e=>e.node));
     for(const e of entries)e.node.hidden=!visible.has(e.node);
     grid.hidden=!matches.length;
     $('directory-empty').hidden=!!matches.length;
     $('directory-clear').hidden=!query&&active==='All'&&activeTheme==='All themes';
-    $('directory-results').textContent=matches.length===entries.length?(pages>1?'Showing '+(page*size+1)+'–'+Math.min((page+1)*size,matches.length)+' of '+entries.length+' concepts':'') :matches.length+' of '+entries.length+' concepts';
+    $('directory-results').textContent=matches.length===entries.length?(pages>1?'Showing '+(page*pageSize+1)+'–'+Math.min((page+1)*pageSize,matches.length)+' of '+entries.length+' concepts':'') :matches.length+' of '+entries.length+' concepts';
     $('directory-pagination').hidden=pages<=1;
     $('directory-page').textContent='Page '+(page+1)+' of '+pages;
     $('directory-prev').disabled=page===0;

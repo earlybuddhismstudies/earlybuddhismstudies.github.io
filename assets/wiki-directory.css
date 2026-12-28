@@ -57,3 +57,28 @@ body.wiki-directory:not(.concept-article-page) .study-index-grid{border-right-co
 body.wiki-directory:not(.concept-article-page) .study-index-grid .study-card:nth-child(even){background:#faf6ee}
 body.wiki-directory:not(.concept-article-page) .study-index-grid .study-card:focus-visible{background:var(--ebs-selected)}
 body.wiki-directory:not(.concept-article-page) .study-card :is(span,strong){hyphens:none;-webkit-hyphens:none;word-break:normal;overflow-wrap:break-word}
+
+/* Compact Concept Studies index: use the same accessible links and filters. */
+.wiki-directory .directory-view-options{display:flex;align-items:center;margin:8px 0 0}
+.wiki-directory .directory-compact-toggle{display:inline-flex;align-items:center;gap:8px;cursor:pointer;min-height:44px;font:15px/1.35 var(--ebs-sans);color:var(--ps-fg,var(--ebs-ink));white-space:nowrap}
+.wiki-directory .directory-compact-toggle input{width:18px;height:18px;margin:0;accent-color:var(--ps-gold,var(--ebs-ochre));cursor:pointer}
+.wiki-directory .directory-compact-toggle input:focus-visible{outline:2px solid var(--ebs-focus);outline-offset:3px}
+.wiki-directory .study-card-compact-meaning{display:none!important}
+body.wiki-directory:not(.concept-article-page) .study-index-grid.is-compact .study-card:not([hidden]){
+ display:grid!important;grid-template-columns:minmax(0,43%) minmax(0,1fr);
+ align-items:baseline;gap:4px 12px;box-sizing:border-box;min-height:44px;
+ margin:0!important;padding:10px 0!important;border:0!important;border-bottom:1px solid var(--ebs-editorial-rule)!important;
+ border-radius:0!important;background:none!important;box-shadow:none!important;text-decoration:none!important
+}
+body.wiki-directory:not(.concept-article-page) .study-index-grid.is-compact .study-card>:not(.study-card-title,.study-card-compact-meaning){display:none!important}
+body.wiki-directory:not(.concept-article-page) .study-index-grid.is-compact .study-card::after{content:none!important;display:none!important}
+body.wiki-directory:not(.concept-article-page) .study-index-grid.is-compact .study-card .study-card-title{
+ display:block!important;grid-column:1;grid-row:1;min-width:0;font:600 1.03rem/1.45 Georgia,serif!important;
+ color:var(--ps-gold,var(--ebs-ochre))!important;overflow-wrap:anywhere!important
+}
+body.wiki-directory:not(.concept-article-page) .study-index-grid.is-compact .study-card .study-card-compact-meaning{
+ display:block!important;grid-column:2;grid-row:1;min-width:0;font:400 1.03rem/1.45 Georgia,serif!important;
+ color:var(--ps-fg,var(--ebs-ink))!important;overflow-wrap:anywhere!important
+}
+body.wiki-directory:not(.concept-article-page) .study-index-grid.is-compact .study-card:is(:hover,:focus-visible) .study-card-title{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:480px){body.wiki-directory:not(.concept-article-page) .study-index-grid.is-compact .study-card:not([hidden]){gap:4px 9px}}

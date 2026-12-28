@@ -56,7 +56,7 @@ been supplied; the example marker prevents accidental publication. The shared fi
 - `research`: `status` (`preliminary` or `partial`), `scope`, `limitations`, and
   `primary_sources` containing the exact HTTPS links cited in the fragments.
 - `directory`: relevant search `aliases`, optional `card_title` and `label`, a
-  Textual `theme`, optional `sutta_title` (the actual canonical title for the compact directory; defaults to the request title), or Concept `themes` using the existing filter labels.
+  Textual `theme`, optional `sutta_title` (the actual canonical title for the compact directory; defaults to the request title), or Concept `themes` using the existing filter labels and `compact_meaning` (a short, source-consistent English gloss, separate from the fuller subtitle; if omitted the existing subtitle is used).
 
 For new Thematic Studies, the first section must be `extended-summary` (title Summary or a descriptive summary heading). Write a substantive, source-reviewed opening synthesis with at least two paragraphs, evidence links, the key finding and meaningful limitations. Use h3 headings, selective strong phrases, and semantic lists where useful. Preserve all detailed evidence below; the final section is Connections. The common White Lotus theme controls typography, measure, spacing and responsive layout. A metadata summary alone does not satisfy this gate.
 
