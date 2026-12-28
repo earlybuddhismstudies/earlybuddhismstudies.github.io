@@ -1,9 +1,9 @@
 // A view over existing chapter records, not another progress ledger. New,
 // untouched extra exercises stay in the unit; Review shows attempted work.
-import {normalizeLessonSession} from './lesson-session.js?v=course-activity-1';
+import {normalizeLessonSession} from './lesson-session.js?v=course-connections-1';
 import {chapterPracticeProgress,nextChapterReview} from './lesson-mastery.js?v=course-activity-1';
-import {extendedProgress,chooseExtendedExercise,selfReviewedExercise} from './lesson-extended.js?v=course-activity-1';
-import {exercisesFor} from './lesson-exercise-bank.js?v=course-reviews-3';
+import {extendedProgress,chooseExtendedExercise,selfReviewedExercise} from './lesson-extended.js?v=course-connections-1';
+import {exercisesFor} from './lesson-exercise-bank.js?v=course-connections-1';
 import {reviewClock,reviewWaitText} from './review-spacing.js?v=course-activity-1';
 
 const unique=items=>[...new Set(items)];

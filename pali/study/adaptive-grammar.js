@@ -1,7 +1,7 @@
 import {grammarTopics,grammarTasks} from './adaptive-grammar-data.js?v=1';
-import {normalizeLessonSession} from './lesson-session.js?v=course-activity-1';
-import {exercisesFor} from './lesson-exercise-bank.js?v=course-reviews-3';
-import {normalizeTyped} from './lesson-extended.js?v=course-activity-1';
+import {normalizeLessonSession} from './lesson-session.js?v=course-connections-1';
+import {exercisesFor} from './lesson-exercise-bank.js?v=course-connections-1';
+import {normalizeTyped} from './lesson-extended.js?v=course-connections-1';
 import {reviewClock,normalizeReviewSpacing,migrateReviewSpacing,nextReviewSpacing,reviewReady,reviewRemainingExercises,reviewCalendarDue} from './review-spacing.js?v=course-activity-1';
 
 // Explicit evidence map. Do not infer a grammatical weakness from a translation,

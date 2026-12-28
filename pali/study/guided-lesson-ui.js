@@ -1,22 +1,23 @@
 import {createAnswerExercise} from './course-exercise.js?v=spaced-repetition-3';
-import {lessonQuestion,selectLessonAnswer,revealLessonHelp,submitLessonAnswer,continueLessonSession,lessonSessionSummary} from './lesson-session.js?v=course-activity-1';
+import {lessonQuestion,selectLessonAnswer,revealLessonHelp,submitLessonAnswer,continueLessonSession,lessonSessionSummary} from './lesson-session.js?v=course-connections-1';
 import {courseStages,stageForLesson} from './course-outline.js?v=verse-1';
-import {createStepDepth} from './lesson-material.js?v=coursebook-1';
+import {createStepDepth,setTranslationSource} from './lesson-material.js?v=course-connections-1';
 
 import {foundationChapters} from './lesson-chapter-foundations.js?v=1';
 import {foundationWorkshops} from './lesson-foundation-workshops.js?v=course-foundations-2';
 import {relationsWorkshops} from './lesson-foundation-relations.js?v=course-reviews-3';
+import {connectionWorkshops} from './lesson-foundation-connections.js?v=course-connections-1';
 import {advancedChapters} from './lesson-chapter-advanced.js?v=1';
-import {exercisesFor,exerciseSourceUrl} from './lesson-exercise-bank.js?v=course-reviews-3';
-import {extendedProgress,nextExtended,chooseExtendedExercise,selectExtended,assistExtended,submitExtended,advanceExtended,reviseExtended,pauseExtended,selfReviewedExercise,readyToSubmit} from './lesson-extended.js?v=course-activity-1';
-import {createExtendedExercise} from './lesson-extended-ui.js?v=course-activity-1';
+import {exercisesFor,exerciseSourceUrl} from './lesson-exercise-bank.js?v=course-connections-1';
+import {extendedProgress,nextExtended,chooseExtendedExercise,selectExtended,assistExtended,submitExtended,advanceExtended,reviseExtended,pauseExtended,selfReviewedExercise,readyToSubmit} from './lesson-extended.js?v=course-connections-1';
+import {createExtendedExercise} from './lesson-extended-ui.js?v=course-connections-1';
 import {intermediateChapters} from './intermediate-course-data.js?v=2';
 import {advancedTranslation} from './advanced-source-texts.js?v=verse-1';
 import {fullReadingChapters} from './advanced-course-data.js?v=verse-1';
 import {workshopChapters} from './intermediate-workshops.js?v=1';
 import {chapterText} from './lesson-chapter-text.js?v=1';
 import {chapterPracticeProgress,nextChapterReview,selectChapterReview,assistChapterReview,submitChapterReview} from './lesson-mastery.js?v=course-activity-1';
-import {openChapterReview} from './chapter-review.js?v=course-activity-1';
+import {openChapterReview} from './chapter-review.js?v=course-connections-1';
 import {nextReviewSpacing,reviewWaitText} from './review-spacing.js?v=course-activity-1';
 
 const el=(tag,text='',className='')=>{
@@ -117,7 +118,7 @@ function chapterSupplement(lesson,data=foundationChapters[lesson.id]||advancedCh
  const takeaway=el('aside','','ps-foundation-takeaway');takeaway.append(el('h4','Reading method'),el('p',data.takeaway));section.append(takeaway);return section;
 }
 function foundationWorkshop(lesson){
- const data=foundationWorkshops[lesson.id]||relationsWorkshops[lesson.id];if(!data)return null;
+ const data=foundationWorkshops[lesson.id]||relationsWorkshops[lesson.id]||connectionWorkshops[lesson.id];if(!data)return null;
  const section=el('section','','ps-chapter-section ps-foundation-study');
  const citation=ref=>link(ref.replace(/^mn/,'MN ').replace(/^an/,'AN ').replace(':',' · '),exerciseSourceUrl(ref));
  section.append(el('h3',data.title));
@@ -129,8 +130,17 @@ function foundationWorkshop(lesson){
   for(const [index,ref] of part.refs.entries()){if(index)sources.append(' · ');sources.append(citation(ref))}
   step.append(sources);
   if(part.examples?.length){
-   const examples=el('dl','','ps-lesson-examples');
+   const translated=part.examples.every(example=>example.translationCredit==='EBS study translation');
+   const examples=el(translated?'div':'dl','','ps-lesson-examples');
    for(const example of part.examples){
+    if(translated){
+     const figure=setTranslationSource(el('figure','','ebs-source-passage'),example);
+     const pali=el('blockquote',example.pali);pali.lang='pi';
+     const english=el('blockquote',example.gloss);english.lang='en';
+     const caption=el('figcaption');caption.append(example.translationCredit+' · ',citation(example.ref));
+     if(example.note)caption.append(' · '+example.note);
+     figure.append(pali,english,caption);examples.append(figure);continue;
+    }
     const pali=el('dt',example.pali,'pi');pali.lang='pi';
     const detail=el('dd');detail.append(el('p',example.gloss,'ps-lesson-translation'));
     const note=el('p','','ps-lesson-example-note');note.append('EBS reading aid · ',citation(example.ref));

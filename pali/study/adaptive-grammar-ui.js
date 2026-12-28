@@ -1,5 +1,5 @@
-import {grammarProgress,recommendGrammar,normalizeAdaptive,startAdaptive,selectAdaptive,assistAdaptive,submitAdaptive,nextAdaptive,adaptiveTask,adaptiveChoiceOrder} from './adaptive-grammar.js?v=course-activity-1';
-import {exerciseSourceUrl} from './lesson-exercise-bank.js?v=course-reviews-3';
+import {grammarProgress,recommendGrammar,normalizeAdaptive,startAdaptive,selectAdaptive,assistAdaptive,submitAdaptive,nextAdaptive,adaptiveTask,adaptiveChoiceOrder} from './adaptive-grammar.js?v=course-connections-1';
+import {exerciseSourceUrl} from './lesson-exercise-bank.js?v=course-connections-1';
 import {reviewWaitText} from './review-spacing.js?v=course-activity-1';
 const el=(tag,text='',cls='')=>{const n=document.createElement(tag);n.textContent=text;n.className=cls;return n};
 const button=(text,action,cls='')=>{const b=el('button',text,cls);b.type='button';b.onclick=action;return b};
