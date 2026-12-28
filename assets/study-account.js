@@ -26,7 +26,7 @@ onAuthStateChanged(auth,user=>{window.ebsLearningProfile=user?'account-'+user.ui
 export async function logoutStudyAccount(){button.disabled=true;try{const id=auth.currentUser?.uid;await signOut(auth);if(id)try{localStorage.removeItem('dhp-vocab-account-'+id)}catch(e){} }catch(e){status.textContent='Logout failed. Please retry.'}finally{button.disabled=false}}
 button.onclick=logoutStudyAccount;
 
-if(document.querySelector('.audio-pending[data-verse]'))import('./private-audio.js?v=4').then(m=>m.initPrivateAudio(auth)).catch(()=>{});
+if(document.querySelector('.audio-pending[data-verse]'))import('./private-audio.js?v=5').then(m=>m.initPrivateAudio(auth)).catch(()=>{});
 
 if(document.querySelector('#passage .word,.word-disclosure'))import('./shared-vocabulary.js?v=2').then(m=>m.initSharedVocabulary(auth)).catch(console.warn);
 

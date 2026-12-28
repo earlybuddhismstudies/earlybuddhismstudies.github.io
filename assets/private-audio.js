@@ -60,7 +60,9 @@ export function initPrivateAudio(){
   const notice=document.createElement('p');notice.setAttribute('role','status');
   const erase=document.createElement('button');erase.type='button';erase.textContent='Remove local recordings';
   panel.append(picker,notice,erase);
-  document.querySelector('#home')?.prepend(panel);
+  // Keep the study title and purpose at the start; put the import beside its audio note.
+  const home=document.querySelector('#home'),audioNotice=home?.querySelector('.audio-notice');
+  if(audioNotice)audioNotice.after(panel);else home?.append(panel);
   const db=new Promise((resolve,reject)=>{const req=indexedDB.open('ebw-personal-audio',1);req.onupgradeneeded=()=>req.result.createObjectStore('verses');req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error)});
   async function readVerse(n){const d=await db;return new Promise((resolve,reject)=>{const req=d.transaction('verses').objectStore('verses').get(n);req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error)})}
   async function count(){try{const d=await db;const req=d.transaction('verses').objectStore('verses').getAllKeys();req.onsuccess=()=>{const keys=new Set(req.result);notice.textContent=keys.size+' / 423 recordings stored on this device.';for(const [block,button] of buttons){const available=keys.has(Number(block.dataset.verse));button.hidden=false;button.disabled=!available;button.textContent=available?'▶  Play verse':'Audio not imported';for(const el of originals.get(block))el.hidden=available;}const note=document.querySelector('.audio-notice');if(note){if(keys.size===423)note.innerHTML='<strong>Audio:</strong> All 423 personal recordings are available on this device. Recording: Pratham Creations (Pariyatti).';else note.innerHTML='<strong>Audio:</strong> Import your personal recordings above to enable individual verse playback. Only recordings stored on this device can be played.';}}}catch{notice.textContent='Local storage unavailable.'}}

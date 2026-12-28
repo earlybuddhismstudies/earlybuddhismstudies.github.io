@@ -73,6 +73,7 @@ try{
        if(width>=981)assert.ok(rail.position==='fixed'&&rail.separated&&parseFloat(rail.border)>0&&parseFloat(rail.radius)>0,path+' right column reserves reading width '+JSON.stringify(rail));
        else assert.equal(rail.position,'static',path+' mobile rail follows content');
        if(path==='/dhammapada.html')assert.ok(rail.links.includes('#chapter-register')&&rail.links.includes('#study-project'),path+' local contents');
+       if(path==='/dhammapada-study.html')assert.ok(await evaluate(`(()=>{const audio=document.querySelector('.personal-audio-panel'),title=document.querySelector('#home>h1');return !audio||!!(title.compareDocumentPosition(audio)&Node.DOCUMENT_POSITION_FOLLOWING)})()`),'Dhammapada title before audio utilities');
        await evaluate(`document.querySelector('[data-focus-mode]').click()`);
        assert.equal(await evaluate(`getComputedStyle(document.querySelector('.dhp-context-rail')).display`),'none',path+' Focus hides support rail');
        await evaluate(`document.querySelector('[data-focus-mode]').click()`);
