@@ -291,7 +291,8 @@ export function decorate(path,language){
  const home=path==='/',study=section==='/concepts.html',text=path.startsWith('/texts/');
  body.dataset.branch ||= study?'bodhi':language||text||home||section==='/thematic-studies.html'?'lotus':'blossom';
  const art=home?'lotus':study?'bodhi':language||section==='/research.html'||section==='/texts/library.html'?'manuscript':'grove';
- if(language&&path!=='/pali/'){
+ const dhpOverview=path==='/dhammapada.html',dhpReader=path==='/dhammapada-study.html';
+ if(language&&path!=='/pali/'&&!dhpOverview&&!dhpReader){
    const head=document.querySelector('#rail-head');
    if(head)head.after(artwork(art));
    else document.querySelector('main h1,.hub h1')?.before(artwork(art));
@@ -301,6 +302,28 @@ export function decorate(path,language){
  if(body.classList.contains('concept-article-page')){concept();return}
  if(language)body.classList.add('wl-hub');
  const rail=make('aside','wl-rail');rail.setAttribute('aria-label','Study resources');rail.setAttribute('data-no-pali-lookup','');
+ // Dhammapada's directory and study landing use the same contextual rail
+ // as the Pāli overview. The chapter reader keeps its live settings rail.
+ if(dhpOverview||dhpReader){
+  rail.classList.add('dhp-context-rail');
+  rail.append(artwork('manuscript'));
+  if(dhpOverview){
+   studyContents(rail,true,link('#study-and-memorization','Study & Memorization'),link('#chapter-register','Chapter register'),link('#study-project','About the study project'));
+   group(rail,'Study tools',link('/dhammapada-study.html#kap1','Read the first chapter'),link('/dhammapada-study.html#vagga-practice','Practice chapter order'));
+  }else{
+   group(rail,'Study navigation',link('/dhammapada.html','Dhammapada overview'),link('#kap1','Read the first chapter'),link('#vagga-practice','Practice chapter order'));
+   const showLandingRail=()=>{
+    const landing=!document.querySelector('.chapter:target,#vagga-practice:target');
+    rail.hidden=!landing;
+    body.classList.toggle('wl-hub',landing);
+   };
+   window.addEventListener('hashchange',showLandingRail);
+   showLandingRail();
+  }
+  group(rail,'Further study',link('/pali/study/#course','Guided course'),link('/pali/study/#studio','Sutta Reading'),link('https://dpdict.net/','Digital Pāḷi Dictionary'));
+  body.append(rail);
+  return;
+ }
  const id=path.match(/^\/texts\/([a-z0-9._-]+)\.html$/)?.[1];
  const themePath=body.dataset.themeStudy||path;
  const thematic=themeArt.has(themePath);

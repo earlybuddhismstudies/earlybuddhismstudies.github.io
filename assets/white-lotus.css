@@ -614,6 +614,8 @@ body.ps-shell .ts-summary > ul {overflow-wrap:break-word}
     font:italic 400 clamp(21px,2.1vw,24px)/1.35 var(--wl-face,Lotus,Georgia,serif)!important;
     color:var(--ps-soft)!important;letter-spacing:normal!important;margin:.5rem 0 1.15rem!important;
   }
+  /* A directory rail must never compete with the live chapter settings. */
+  body.ps-shell.ps-dhp .dhp-context-rail[hidden]{display:none!important}
   body.ps-shell.ps-dhp .dhp-overview>p,
   body.ps-shell.ps-dhp #home>p {
     max-width:100%!important;line-height:1.72;margin-block:.8rem 1.15rem;

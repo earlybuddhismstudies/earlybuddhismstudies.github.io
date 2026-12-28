@@ -60,6 +60,23 @@ try{
        assert.equal(dhp.grid,'grid','Dhammapada study action and chevron share a row');
        assert.ok(dhp.registerBeforeNotes&&dhp.fits,'Dhammapada register before project notes, no horizontal overflow');
      }
+     if(path==='/dhammapada.html'||path==='/dhammapada-study.html'){
+       const rail=await evaluate(`(()=>{
+         const rail=document.querySelector('aside.dhp-context-rail'),main=document.querySelector('.dhp-overview,body>main'),r=rail?.getBoundingClientRect(),m=main?.getBoundingClientRect(),style=rail&&getComputedStyle(rail);
+         return {visible:!!(r?.width&&r?.height),position:style?.position,paper:style?.backgroundColor,border:style?.borderTopWidth,radius:style?.borderTopLeftRadius,
+           artwork:!!rail?.querySelector('img[src*="manuscript.webp"]'),afterArticle:!!(main?.compareDocumentPosition(rail)&Node.DOCUMENT_POSITION_FOLLOWING),
+           separated:!!(r&&m&&m.right<=r.left+1),fit:!!(r&&r.left>=-1&&r.right<=innerWidth+1&&rail.scrollWidth<=rail.clientWidth+2),
+           links:[...rail?.querySelectorAll('a[href]')||[]].map(a=>a.getAttribute('href'))};
+       })()`);
+       assert.ok(rail.visible&&rail.artwork&&rail.fit&&rail.afterArticle,path+' shared contextual rail '+JSON.stringify(rail));
+       assert.ok(rail.links.includes('/pali/study/#course')&&rail.links.includes('https://dpdict.net/'),path+' real study resources');
+       if(width>=981)assert.ok(rail.position==='fixed'&&rail.separated&&parseFloat(rail.border)>0&&parseFloat(rail.radius)>0,path+' right column reserves reading width '+JSON.stringify(rail));
+       else assert.equal(rail.position,'static',path+' mobile rail follows content');
+       if(path==='/dhammapada.html')assert.ok(rail.links.includes('#chapter-register')&&rail.links.includes('#study-project'),path+' local contents');
+       await evaluate(`document.querySelector('[data-focus-mode]').click()`);
+       assert.equal(await evaluate(`getComputedStyle(document.querySelector('.dhp-context-rail')).display`),'none',path+' Focus hides support rail');
+       await evaluate(`document.querySelector('[data-focus-mode]').click()`);
+     }
      assert.deepEqual(state.duplicates,[],path+' double arrows at '+width);
      assert.deepEqual(state.invalid,[],path+' malformed chevrons at '+width);
      if(path==='/thematic-studies.html'){assert.ok(state.themes.length>=9);assert.ok(state.themes.every(Boolean));}
@@ -281,6 +298,8 @@ try{
  // reading-settings disclosure, and intact source/learning controls.
  await call('Page.navigate',{url:base+'/dhammapada-study.html#kap1'});
  await until(()=>evaluate("document.body.classList.contains('ps-dhp') && !!document.querySelector('#dhp-reading-settings>details') && !!document.querySelector('#dhp-translator')"),'Dhammapada chapter settings');
+ assert.ok(await evaluate(`document.querySelector('.dhp-context-rail')?.hidden && !document.body.classList.contains('wl-hub')`),'Dhammapada chapter has only its reading-settings rail');
+
  for(const width of [1440,390,320]){
    await call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<600});
    await sleep(250);
