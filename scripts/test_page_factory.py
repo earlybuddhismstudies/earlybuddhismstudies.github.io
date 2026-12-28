@@ -349,6 +349,42 @@ class PageFactoryTests(unittest.TestCase):
                 self.write(request['sections'][0]['source'], fragment)
                 self.assertTrue(self.execute()['errors'])
 
+    def test_fragment_translation_provenance(self):
+        pin = 'a' * 40
+        passage = (f'<figure class="ebs-source-passage" data-translation="ebs" '
+                   f'data-first="dn5:11.8" data-last="dn5:11.10" data-source-revision="{pin}">'
+                   '<blockquote lang="pi">Synthetic primary source.</blockquote>'
+                   '<blockquote lang="en">Synthetic EBS rendering.</blockquote>'
+                   '<figcaption><a href="https://example.org/source">Fixture range</a> · EBS translation.</figcaption></figure>')
+        chinese = passage.replace('dn5:11.8', 'da23:t0099c27').replace('dn5:11.10', 'da23:t0100a05')
+        comparison = ('<blockquote data-translation-role="comparison">Synthetic comparison.'
+                      '<cite><a href="https://example.org/comparison">Comparison — Fixture Translator</a></cite></blockquote>')
+        self.assertEqual(factory.Fragment(passage + chinese + comparison).errors, [])
+        request, filename = self.request(ready=False)
+        self.write(request['sections'][1]['source'], passage + chinese + comparison)
+        inputs = factory.request_inputs(self.root, filename)
+        rendered = factory.render_request(self.root, inputs[0], inputs[1], draft=True)
+        for expected in (passage, chinese, comparison):
+            self.assertIn(expected, rendered)
+
+    def test_fragment_translation_metadata_does_not_weaken_safety(self):
+        for attrs in (
+            'data-unknown="value"',
+            'data-translation="other"',
+            'data-translation',
+            'data-translation-role="default"',
+            'data-first=""',
+            'data-last="&lt;script&gt;"',
+            'data-source-revision="main"',
+            'data-source-revision',
+            'data-translation="ebs" data-translation-role="comparison"',
+            'data-translation="ebs" onclick="alert(1)"',
+            'data-translation="ebs" data-translation="ebs"',
+        ):
+            with self.subTest(attrs=attrs):
+                self.assertTrue(factory.Fragment(f'<figure {attrs}><p>Fixture.</p></figure>').errors)
+        self.assertTrue(factory.Fragment('<a data-translation="ebs" href="javascript:alert(1)">Fixture</a>').errors)
+
     def test_fragment_keyboard_focus_for_labelled_scroll_region(self):
         valid = '<div role="region" aria-label="Comparison" tabindex="0"><p>Text</p></div>'
         self.assertEqual(factory.Fragment(valid).errors, [])
