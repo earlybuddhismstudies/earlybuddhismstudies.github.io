@@ -222,7 +222,7 @@ def load_rules(root):
     if spec.get('directory') != 'concepts.html' or spec.get('path_pattern') != PAGE_PATTERN:
         raise ValueError('Template scope must remain the indexed concept landing pages')
     for path in spec.get('assets', []):
-        if not re.fullmatch(r'assets/[a-z0-9-]+\.(?:css|js)', path):
+        if not re.fullmatch(r'assets/[a-z0-9-]+\.(?:css|m?js)', path):
             raise ValueError('Invalid template asset path: ' + path)
     required = {'assets/site-navigation.js', 'assets/concept-article-layout.js',
                 'assets/concept-magazine.js', 'assets/concept-article.css',
