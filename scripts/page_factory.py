@@ -166,7 +166,11 @@ class Fragment(HTMLParser):
         if len(a) != len(attrs):
             self.errors.append('Duplicate fragment attributes')
         for key in a:
-            if key not in SAFE_ATTRS and not key.startswith('aria-'):
+            if key == 'tabindex':
+                # Keyboard access to a scrollable region, without overriding tab order.
+                if a[key] != '0' or tag != 'div' or a.get('role') != 'region' or not a.get('aria-label'):
+                    self.errors.append('Fragment tabindex requires a labelled region with value 0')
+            elif key not in SAFE_ATTRS and not key.startswith('aria-'):
                 self.errors.append('Unsupported fragment attribute: ' + key)
         if a.get('id'):
             if not ANCHOR.fullmatch(a['id']):

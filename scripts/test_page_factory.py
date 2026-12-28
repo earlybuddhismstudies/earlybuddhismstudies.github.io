@@ -349,6 +349,17 @@ class PageFactoryTests(unittest.TestCase):
                 self.write(request['sections'][0]['source'], fragment)
                 self.assertTrue(self.execute()['errors'])
 
+    def test_fragment_keyboard_focus_for_labelled_scroll_region(self):
+        valid = '<div role="region" aria-label="Comparison" tabindex="0"><p>Text</p></div>'
+        self.assertEqual(factory.Fragment(valid).errors, [])
+        for invalid in (
+            '<div role="region" aria-label="Comparison" tabindex="1"><p>Text</p></div>',
+            '<div role="region" tabindex="0"><p>Text</p></div>',
+            '<p tabindex="0">Text</p>',
+        ):
+            with self.subTest(invalid=invalid):
+                self.assertIn('Fragment tabindex requires a labelled region with value 0', factory.Fragment(invalid).errors)
+
     def test_fragment_balance_and_table_headers_checked(self):
         request, _ = self.request(ready=False)
         self.write(request['sections'][0]['source'], '<table><tr><th>Title</th></tr></table>')

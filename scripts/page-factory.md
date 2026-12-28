@@ -231,7 +231,11 @@ Creation receipts live in `scripts/page-factory/created.json`. Repeating an
 unchanged request preserves its published page, including later editorial
 changes. A changed creation request or a missing previously created page needs
 explicit editorial handling. Existing study content is not regenerated from an
-old creation request. Continue subsequent research through the normal study
+old creation request.
+If post-publication research accidentally modified a creation input, compare its
+actual Git blob with the recorded creation revision. Preserve new findings in
+the edited public study and its research record, then restore only the original
+creation input; do not rewrite the historical receipt or roll back the public page. Continue subsequent research through the normal study
 workflow and shared research continuation record.
 
 If main changes after the bot's successful push but before either refresh
