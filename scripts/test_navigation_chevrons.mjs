@@ -83,6 +83,10 @@ try{
        await until(()=>evaluate('document.body.dataset.panel!=="menu"'),path+' mobile menu closes');
      }
      console.log(path+' '+width+'px PASS: all six navigation groups fit; no clipped labels');
+     if(['/ethical-purification-in-early-buddhism.html','/rejected-views.html'].includes(path)){
+       const summary=await evaluate(`(()=>{const n=document.querySelector('.ts-summary'),h=n?.querySelector('h2'),r=n?.getBoundingClientRect(),s=n&&getComputedStyle(n),hs=h&&getComputedStyle(h);return {id:h?.id,paragraphs:n?.querySelectorAll('p').length,left:r?.left,right:r?.right,viewport:innerWidth,rule:parseFloat(s?.borderTopWidth),heading:parseFloat(hs?.fontSize)}})()`);
+       assert.ok(summary.id==='extended-summary'&&summary.paragraphs>=2&&summary.left>=-1&&summary.right<=summary.viewport+1&&summary.rule>=1&&summary.heading>=29,path+' opening summary '+JSON.stringify(summary));
+     }
      if(path==='/ethical-purification-in-early-buddhism.html'){
        const prose=await evaluate(`(()=>{
          const h=[...document.querySelectorAll('.ts-section>h3')].find(x=>x.textContent.startsWith('Purity is something'));
