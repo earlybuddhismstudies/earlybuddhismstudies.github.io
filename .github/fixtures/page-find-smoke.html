@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Shared page-find fixture</title><link rel="stylesheet" href="/assets/pali-shell.css"></head>
+<body class="ps-shell wl-site"><header class="ps-head"><a class="ps-logo" href="/">Early Buddhism Studies</a><div class="ps-icons"></div></header>
+<nav id="ps-nav">Jhāna in navigation (excluded)</nav>
+<main><h1>Page-find fixture</h1><p>Jhāna and <a href="#example">jhā</a><em>na</em>.</p><p hidden>jhāna in a hidden block</p><details><summary>A closed disclosure</summary><p>jhāna in a closed disclosure</p></details><p>jhāna in a decomposed spelling.</p><p>Another topic.</p></main>
+<script type="module">
+import {collectPageMatches} from '/assets/page-find.mjs?v=1';
+import '/assets/header-tools.mjs?v=search-scope-1';
+const assert=(condition,message)=>{if(!condition)throw Error(message)};
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+try{
+ const form=document.querySelector('.ebs-header-search'),scope=form.querySelector('select'),input=form.querySelector('input'),bar=form.querySelector('.ebs-page-find-bar'),count=bar.querySelector('.ebs-page-find-count');
+ const before=location.href;
+ assert(scope.value==='all','All EBS default');
+ assert(form.action.endsWith('/search.html'),'global destination preserved');
+ scope.value='page';scope.dispatchEvent(new Event('change'));
+ input.value='jhana';input.dispatchEvent(new Event('input'));
+ await wait(300);
+ assert(count.textContent==='3 matches','expected 3 rendered matches, got '+count.textContent);
+ assert(collectPageMatches('jhana').ranges.map(r=>r.toString()).join('|')==='Jhāna|jhāna|jhāna','inline and combining-mark offsets');
+ assert(CSS.highlights.get('ebs-page-find-matches')?.size===3,'range highlights');
+ form.requestSubmit();
+ assert(count.textContent==='1 of 3','first match on Enter');
+ bar.querySelector('[aria-label="Next match"]').click();
+ assert(count.textContent==='2 of 3','next match');
+ bar.querySelector('[aria-label="Previous match"]').click();
+ assert(count.textContent==='1 of 3','previous match');
+ assert(CSS.highlights.get('ebs-page-find-active')?.size===1,'active range');
+ assert(location.href===before,'local search stays on page');
+ const box=form.getBoundingClientRect();assert(box.left>=0&&box.right<=innerWidth+1,'header fits viewport');
+ input.value='';scope.value='all';scope.dispatchEvent(new Event('change'));
+ assert(bar.hidden&&!CSS.highlights.has('ebs-page-find-matches'),'switch clears highlights');
+ assert(input.getAttribute('role')==='combobox','global search control preserved');
+ document.body.dataset.result='pass';
+}catch(error){document.body.dataset.result='fail';document.body.append(String(error));console.error(error)}
+</script></body></html>
