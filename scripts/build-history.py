@@ -119,7 +119,7 @@ def render_page(page, manifest, body):
 <link rel="stylesheet" href="/assets/branches-v1.css?v=plain-line-1">
 <link rel="stylesheet" href="/assets/style.css?v=open-editorial-1">
 <link rel="stylesheet" href="/assets/history.css?v=history-1">
-<script defer src="/assets/site-navigation.js?v=participate-13"></script>
+<script defer src="/assets/site-navigation.js?v=reading-ink-16"></script>
 </head><body data-branch="lotus" class="history-page"><header>EARLY BUDDHISM STUDIES</header>
 <a class="history-skip" href="#history-article">Skip to the article</a>
 <main class="history-shell">
@@ -136,9 +136,9 @@ def render_page(page, manifest, body):
 <nav class="history-pagination" aria-label="Continue the history series">{''.join(sequential)}</nav>
 <footer class="history-footer"><a href="/history/">History of Early Buddhism</a> · <a href="/project-guide.html#history-of-early-buddhism">About this section</a> · <a href="/">EBS home</a></footer>
 </main>
-<script type="module" src="/assets/study-account.js?v=participate-13"></script>
-<script src="/assets/site-breadcrumb.js?v=participate-13"></script>
-<script type="module" src="/assets/research-feedback.mjs?v=participate-13"></script>
+<script type="module" src="/assets/study-account.js?v=reading-ink-16"></script>
+<script src="/assets/site-breadcrumb.js?v=reading-ink-16"></script>
+<script type="module" src="/assets/research-feedback.mjs?v=reading-ink-16"></script>
 </body></html>
 '''
 
