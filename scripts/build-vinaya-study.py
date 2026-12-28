@@ -218,11 +218,12 @@ def render(study: dict, page: dict, number: int) -> str:
   <link rel="stylesheet" href="/assets/text-studies.css?v=2">
   <link rel="stylesheet" href="/assets/sutta-study.css?v=2">
   <link rel="stylesheet" href="/assets/vinaya-study.css?v=1">
+  <link rel="stylesheet" href="/assets/thematic-reader.css?v=1">
 </head>
 <body class="text-studies-page sutta-study-page vinaya-study" data-branch="lotus" data-theme-study="{escape(study['overview_path'], quote=True)}">
   <a class="vinaya-skip-link" href="#main-content">Skip to study</a>
   <header>EARLY BUDDHISM STUDIES</header>
-  <main id="main-content" class="text-studies-shell">
+  <main id="main-content" class="text-studies-shell ebs-thematic-reader">
     <a class="ts-back" href="{escape(back_path, quote=True)}">← {escape(back_label)}</a>
     <section class="ts-hero" aria-labelledby="study-title">
       <div class="ts-kicker">Thematic Studies · Vinaya and ethical cultivation</div>
@@ -235,9 +236,10 @@ def render(study: dict, page: dict, number: int) -> str:
 {pagination(study, number)}
     <footer class="ts-foot">EARLY BUDDHISM STUDIES</footer>
   </main>
-  <script type="module" src="/assets/study-account.js?v=reading-size-19"></script>
-  <script defer src="/assets/site-breadcrumb.js?v=reading-size-19"></script>
-  <script defer src="/assets/site-navigation.js?v=reading-size-19"></script>
+  <script type="module" src="/assets/study-account.js?v=single-rule-21"></script>
+  <script defer src="/assets/site-breadcrumb.js?v=single-rule-21"></script>
+  <script defer src="/assets/site-navigation.js?v=single-rule-21"></script>
+  <script defer src="/assets/thematic-reader.js?v=1"></script>
 </body>
 </html>
 '''

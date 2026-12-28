@@ -38,6 +38,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Check thematic reader structure and evidence links
+        run: python3 scripts/check_thematic_template.py
       - name: Discover all public HTML and select audit scope
         id: plan
         env:
@@ -49,6 +51,17 @@ jobs:
           name: style-plan
           path: style-plan/plan.json
           retention-days: 14
+  thematic-reader:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check the published reader model on desktop and mobile
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/ebs-thematic-http.log 2>&1 &
+          node scripts/test_thematic_reader.mjs http://127.0.0.1:8765 google-chrome
   browser-audit:
     needs: inventory
     runs-on: ubuntu-latest
@@ -84,7 +97,7 @@ jobs:
           if-no-files-found: warn
   quality-gate:
     if: always()
-    needs: [inventory, browser-audit]
+    needs: [inventory, browser-audit, thematic-reader]
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

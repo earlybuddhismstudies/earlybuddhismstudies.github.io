@@ -353,6 +353,8 @@ def render_request(root, request, bodies, *, draft=False):
     # concept openings belong in the article. Draft art has a registry overlay.
     preview_art = ''
     styles = ['branches-v1.css', 'style.css', 'text-studies.css', 'analytical-models.css', 'sutta-study.css', 'study-sections.css']
+    if family == 'thematic':
+        styles.append('thematic-reader.css?v=1')
     if family == 'concept':
         styles = ['branches-v1.css', 'dictionary.css', 'concept-article.css', 'concept-magazine.css']
     css = '\n'.join(f'<link rel="stylesheet" href="/assets/{asset}">' for asset in styles)
@@ -391,7 +393,10 @@ def render_request(root, request, bodies, *, draft=False):
             + '\n'.join(sections) + '</article>' + footer + '</div></main></div>')
         body_class = 'concept-article-page'
     else:
-        body = f'<main class="text-studies-shell"><section class="ts-hero"><p class="ts-kicker">{label}</p><h1>{title}</h1><p class="ebs-page-subtitle">{subtitle}</p>{banner}{preview_art}</section><nav class="ts-reading-nav" data-page-factory-contents aria-label="Study contents">{nav}</nav>' + '\n'.join(sections) + footer + '</main>'
+        reader_class = ' ebs-thematic-reader' if family == 'thematic' else ''
+        if family == 'thematic':
+            scripts += '\n<script defer src="/assets/thematic-reader.js?v=1"></script>'
+        body = f'<main class="text-studies-shell{reader_class}"><section class="ts-hero"><p class="ts-kicker">{label}</p><h1>{title}</h1><p class="ebs-page-subtitle">{subtitle}</p>{banner}{preview_art}</section><nav class="ts-reading-nav" data-page-factory-contents aria-label="Study contents">{nav}</nav>' + '\n'.join(sections) + footer + '</main>'
         body_class = 'text-studies-view' if family == 'textual' else 'thematic-study-view'
     result = f'<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{title} — Early Buddhism Studies</title><meta name="description" content="{escape(request["summary"], quote=True)}">' + ('<meta name="robots" content="noindex,nofollow">' if draft else '') + f'\n{css}\n</head><body class="{body_class}" data-page-factory-kind="{family}">\n{common_header}\n{body}\n{scripts}\n</body></html>\n'
     if family == 'concept':

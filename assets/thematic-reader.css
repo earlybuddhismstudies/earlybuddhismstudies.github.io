@@ -1,0 +1,41 @@
+/* Ethical Purification is the shared reader model. Evidence, registers and
+   source quotations stay available, while the central reading stays open. */
+.ebs-thematic-reader :is(.ts-section,.ebs-reader-chapter) {min-width:0;display:flow-root}
+.ebs-thematic-reader :is(.ts-section,.ebs-reader-chapter,.path-guide>section) > p:not(.ts-status,.ts-kicker) {
+  max-inline-size:80ch;line-height:1.75;overflow-wrap:break-word;
+}
+.ebs-thematic-reader .ebs-reader-chapter {margin:1.8rem 0;padding:1.2rem 0 0;border-top:1px solid var(--ps-rule,var(--ebs-line))}
+.ebs-thematic-reader .ebs-reader-chapter > h2 {margin:0 0 .85rem;font-size:clamp(27px,2.4vw,36px);line-height:1.2}
+.ebs-thematic-reader .ebs-reader-chapter > h3 {margin:1.5rem 0 .5rem;font-size:clamp(22px,2.1vw,28px);line-height:1.25;color:var(--ps-gold,var(--ebs-ochre))}
+.ebs-thematic-reader .ebs-reader-chapter > ul {padding-inline-start:1.35em;line-height:1.65}
+.ebs-thematic-reader :is(.ep-note,.ep-example,.ts-summary-takeaway) {
+  background:transparent!important;box-shadow:none!important;border-radius:0!important;
+  border:0!important;border-inline-start:2px solid var(--ps-rule,var(--ebs-left-edge))!important;
+  padding:.25em 0 .25em 1em!important;margin:1.45rem 0!important;
+}
+.ebs-thematic-reader .ep-depth {border:0!important;padding:.15rem 0!important;margin:1.05rem 0 1.4rem!important}
+.ebs-thematic-reader .ep-depth a {font-weight:normal}
+.ebs-thematic-reader .ep-resources {gap:0 1.5rem}
+.ebs-thematic-reader .ep-resources>a {background:transparent!important;border:0!important;border-top:1px solid var(--ps-rule,var(--ebs-line))!important;border-radius:0!important;box-shadow:none!important;padding:.8rem 0!important}
+.ebs-thematic-reader .ep-table :is(th,td) {background:transparent!important;border:0!important;border-bottom:1px solid var(--ps-rule,var(--ebs-line))!important;text-align:start}
+.ebs-thematic-reader .ep-table {max-width:100%;overflow:auto}
+.ebs-thematic-reader :is(.ebs-flow-figure,.ebs-flow-figure.ebs-model) {background:transparent!important;box-shadow:none!important;border:0!important;border-radius:0!important;padding-inline:0!important}
+.ebs-thematic-reader .ebs-research-detail {
+  display:block;min-width:0;margin:1.1rem 0 1.65rem!important;padding:0!important;
+  border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;
+}
+.ebs-thematic-reader .ebs-research-detail > summary {
+  box-sizing:border-box;cursor:pointer;min-height:44px;padding:.65rem 0;
+  color:var(--ps-gold,var(--ebs-ochre));font:inherit;
+  text-decoration:underline dotted;text-underline-offset:3px;
+  background:transparent!important;border:0!important;border-radius:0!important;
+}
+.ebs-thematic-reader .ebs-research-detail[open] > summary {margin-bottom:.55rem}
+.ebs-thematic-reader .ebs-research-detail > :is(p,ul,ol,blockquote) {line-height:1.72;max-inline-size:80ch}
+.ebs-thematic-reader .ebs-research-detail > h3 {margin:1.65rem 0 .65rem;font-size:clamp(23px,2vw,29px);line-height:1.22;color:var(--ps-gold,var(--ebs-ochre))}
+.ebs-thematic-reader .ebs-research-detail :is([id],h2,h3) {scroll-margin-top:calc(var(--ps-top,74px) + 1rem)}
+.ebs-thematic-reader .ebs-research-detail > summary:focus-visible {outline:2px solid var(--ebs-focus);outline-offset:3px}
+@media(max-width:600px){
+  .ebs-thematic-reader .ebs-reader-chapter {margin:1.2rem 0;padding-top:1rem}
+  .ebs-thematic-reader .ebs-research-detail > summary {padding-block:.8rem}
+}

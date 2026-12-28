@@ -44,7 +44,7 @@ class PageFactoryTests(unittest.TestCase):
         assets = set(rules['templates'][0]['assets']) | {
             'assets/branches-v1.css', 'assets/style.css', 'assets/text-studies.css',
             'assets/analytical-models.css', 'assets/sutta-study.css', 'assets/study-sections.css',
-            'assets/dictionary.css'}
+            'assets/dictionary.css', 'assets/thematic-reader.css', 'assets/thematic-reader.js'}
         for asset in assets:
             if not (self.root / asset).exists():
                 self.write(asset, '/* renderer fixture */')
@@ -480,6 +480,9 @@ class PageFactoryTests(unittest.TestCase):
         report, updates, _ = factory.plan(self.root)
         self.assertEqual(report['errors'], [])
         self.assertIn('ts-section study-part ts-summary', updates['fixture-theme.html'])
+        self.assertIn('ebs-thematic-reader', updates['fixture-theme.html'])
+        self.assertIn('/assets/thematic-reader.css', updates['fixture-theme.html'])
+        self.assertIn('/assets/thematic-reader.js', updates['fixture-theme.html'])
         self.assertIn('<h2 id="extended-summary">Summary</h2>', updates['fixture-theme.html'])
         request['sections'][0]['id'] = 'overview'
         self.approve(request, filename)
