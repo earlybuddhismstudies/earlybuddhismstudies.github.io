@@ -1,3 +1,16 @@
+## Mandatory EBS-first retrieval gate — applies to chat answers as well as research
+
+**EBS is the first source, not a supplement to a web search.** Before searching externally, actually consult the EBS gateway, current relevant EBS studies/memory, or a verified EBS-held original-text archive or index. For a known sutta or segment identifier, retrieve its original text by exact reference first. A SuttaCentral URL appearing in a question, prior answer, EBS citation, or locally indexed source is a locator, not a request or need to browse SuttaCentral. If the necessary text, context and evidence are already available from EBS, answer or continue the research from EBS; do not make a redundant external call simply to produce a citation.
+
+If an external search is genuinely necessary, establish all three facts *before* calling the web tool:
+1. the actual EBS gateway/index/database or relevant study consulted (or the concrete access failure);
+2. the exact source, witness, passage, edition, or counterevidence still missing or requiring additional verification;
+3. why it matters for this question and cannot adequately be checked in the available EBS material.
+
+State the specific reason in a brief user-visible message before the external call (for example: “EBS has the Pāli text, but not the specified Chinese parallel; I need that witness to test the comparison”). If these three facts cannot be established, do not browse externally. If no EBS access is available at all, explain the limitation and ask whether to proceed externally rather than silently bypassing EBS, unless the founder has already explicitly requested external research. When an external lookup is justified, search only for the named missing item and record the recovered public-safe source ID/location in the existing gap or source registry when appropriate. A metadata confirmation is not a new source review. Reuse an existing checksum-verified EBS-held archive or pinned witness before general discovery.
+
+In source-dependent Dhamma answers, identify actual retrieval provenance compactly, e.g. “Source checked: EBS primary-text corpus, AN 6.109:1.7; external search: none.” Provide the precise underlying text citation separately. A citation link to SuttaCentral does not imply the external website was consulted. Never claim EBS was consulted if only an external copy was read. Keep these notes short; do not add them to unrelated design or personal conversations. The gateway cannot intercept built-in web tools, so follow this gate in every conversation, not just repository-editing tasks. No new scheduled AI job.
+
 ## Default EBS translations — founder decision, 28 December 2026
 
 For all new and substantively revised public EBS content, the default English (or other reader-language) translation of a quoted early Buddhist text is a new EBS study translation prepared by AI directly from the actual original-language witness (Pāli, Chinese, Sanskrit, Tibetan, Gāndhārī, etc.), not an existing modern translation and not a paraphrase or rewording of one. This applies to Sutta Quotations, Voices of Awakening and homepage excerpts, Textual, Concept, Thematic, Comparative and History Studies, essays, similes, course and language materials, and generated quotations. Use the existing EBS source gateway and pinned corpus; reuse previously checked EBS renderings of the same edition and exact segment range where context and intended meaning agree. Read the source and its relevant context, preserve speaker, wording, meaningful variants, omissions and ambiguities; never reconstruct unavailable original text. Note material editorial expansions or disputed renderings, and follow the existing full-discourse and parallel-review rules for claims. Keep readable prose and consistent terminology without disguising uncertainties.
@@ -6,12 +19,6 @@ Use a compact visible attribution, **EBS translation** (or **EBS study translati
 
 Published translations may still be linked, consulted as explicitly identified comparison material where necessary, or quoted selectively with accurate credit and appropriate permission when the particular author's wording itself is the subject of discussion. Do not use them as the default displayed translation. Keep scholarly argument, citation and attribution intact, regardless of the choice of displayed primary-text translation. Do not claim endorsement by other scholars or translators. Where the original cannot be inspected, report the gap and link the source rather than inventing an EBS translation. This policy supersedes earlier instructions that permit using a published translation as the ordinary displayed rendering; it does not change primary-source research standards. Track migration and source provenance in [_maintainers/translation-policy.md](_maintainers/translation-policy.md). No new scheduled AI job.
 
-## Mandatory external-search gate
-Before using any external web search during EBS research, complete the local EBS check and record:
-1. the gateway/index/database consulted;
-2. the exact source, witness or text segment that is missing or unavailable;
-3. why the missing item can affect the current research decision.
-If these three points are not established, do not browse externally. When the gate is satisfied, search only for the named missing item, avoid broad multi-site discovery and persist the recovered source ID/location in the EBS gap or source registry. A metadata confirmation is not a new source review when EBS already has the source record.
 
 ## Visible checkpoint protocol
 Never run a long opaque research phase without an intermediate deliverable. Each bounded phase must end by doing at least one of the following:
