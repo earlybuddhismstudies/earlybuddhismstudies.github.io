@@ -235,7 +235,7 @@ body.ps-shell.ps-dhp:has(.chapter:target)>#dhp-reading-settings{
 
 /* The disclosure controls visibility on small screens. */
 body.ps-shell .wl-details[open] .wiki-sidebar #page-links{display:block}
-body.ps-shell .wl-details #page-links a[aria-current]{font-weight:bold;text-decoration:underline;text-underline-offset:.2em}
+body.ps-shell .wl-details #page-links a[aria-current]{font-weight:bold;text-decoration:underline dotted;text-underline-offset:.2em}
 
 /* Shared Pāli section, with the two starting points always in view. */
 body.ps-shell #ps-nav [role="group"] > .ps-label {
@@ -365,7 +365,7 @@ body.ps-shell .ebs-section-nav-list>a:not([hidden]):not(.hidden){
  overflow-wrap:break-word;
 }
 body.ps-shell .ebs-section-nav-list>a:is([aria-current]:not([aria-current="false"]),.active){
- color:var(--ps-fg)!important;text-decoration-style:solid!important;
+ color:var(--ps-fg)!important;text-decoration-style:dotted!important;
 }
 body.ps-shell .ebs-section-nav-list>a:focus-visible{
  outline:2px solid currentColor;outline-offset:3px;
@@ -622,9 +622,11 @@ body.ps-shell .ts-summary > ul {overflow-wrap:break-word}
   }
   body.ps-shell.ps-dhp .dhp-overview>.dhp-study-entry {
     display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:1rem;position:relative;text-decoration:none!important;
-    padding:1.2rem 0!important;margin:1.5rem 0;
-    border-block:1px solid var(--ps-rule)!important;
+    padding:1.2rem 0!important;margin:0;
+    border:0!important;border-top:1px solid var(--ps-rule)!important;
   }
+  body.ps-shell.ps-dhp .dhp-overview>.dhp-study-entry:not(:has(+.dhp-study-entry)){border-bottom:1px solid var(--ps-rule)!important}
+  body.ps-shell.ps-dhp .dhp-overview>.ebs-research-note+.dhp-study-entry{margin-top:1.25rem}
   body.ps-shell.ps-dhp .dhp-study-entry::after{align-self:center;justify-self:end;margin-inline:0 6px}
   body.ps-shell.ps-dhp .dhp-entry-copy{min-width:0}
   body.ps-shell.ps-dhp .dhp-study-entry h2 {margin:0 0 .45rem!important;font-size:clamp(27px,2.7vw,34px)!important}
@@ -644,7 +646,7 @@ body.ps-shell .ts-summary > ul {overflow-wrap:break-word}
   body.ps-shell.ps-dhp .dhp-chapter-title {font:400 clamp(23px,2.2vw,29px)/1.2 var(--wl-face,Georgia,serif);color:var(--ps-gold);text-decoration:none!important}
   body.ps-shell.ps-dhp .dhp-chapter-range {font:500 .83rem/1.5 var(--ps-sans);color:var(--ps-soft);white-space:nowrap}
   body.ps-shell.ps-dhp .dhp-chapter-sources {display:flex;align-items:baseline;flex-wrap:wrap;gap:.3rem .6rem;margin-top:.4rem;font-size:.88rem}
-  body.ps-shell.ps-dhp .dhp-chapter-sources a {text-decoration:underline!important;text-underline-offset:.18em}
+  body.ps-shell.ps-dhp .dhp-chapter-sources a {text-decoration:underline dotted!important;text-underline-offset:.18em}
   body.ps-shell.ps-dhp .chapter,
   body.ps-shell.ps-dhp #vagga-practice {background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:0!important}
   body.ps-shell.ps-dhp .chapter>header{margin-bottom:1.3rem!important}
@@ -687,7 +689,7 @@ body.ps-shell .ts-summary > ul {overflow-wrap:break-word}
     font:400 clamp(18px,1.55vw,22px)/1.68 Georgia,serif!important;
     color:var(--ps-fg)!important;overflow-wrap:anywhere;
   }
-  body.ps-shell.ps-dhp .verse-columns .translation>a{color:var(--ps-gold)!important;text-decoration:underline!important}
+  body.ps-shell.ps-dhp .verse-columns .translation>a{color:var(--ps-gold)!important;text-decoration:underline dotted!important}
   body.ps-shell.ps-dhp :is(.dhp-vocabulary,.parallel-note,.credits,.audio-notice,.audio-pending,.practice-link,#dashboard,#context,#cloze,#reverse,#grammarPractice,#accountpanel,#savepanel) {
     background:transparent!important;color:var(--ps-fg)!important;border:0!important;border-top:1px solid var(--ps-rule)!important;
     border-radius:0!important;box-shadow:none!important;max-width:100%;padding:.85rem 0!important;margin:1rem 0!important;
@@ -765,7 +767,7 @@ body.ps-shell.ps-dhp .dhp-context-rail [hidden]{display:none!important}
 body.ps-shell.ps-dhp :is(#dhp-chapter-list,#dhp-study-guide,#dhp-audio-library,#dhp-sources,#dhp-flashcards,#grammarPractice,#reverse,#cloze,#dashboard,#dhp-study-management){scroll-margin-top:calc(var(--ps-top) + 1rem)}
 body.ps-shell.ps-dhp:has(.chapter:target,#vagga-practice:target)>main>p:first-child:has(>a[href="dhammapada.html"]){display:none}
 body.ps-shell.ps-dhp .dhp-chapter-navigation{border-top:1px solid var(--ps-rule);margin-top:1rem;padding-top:.45rem}
-body.ps-shell.ps-dhp .dhp-chapter-navigation a{display:block;color:var(--ps-gold);margin:.65rem 0;text-decoration:underline;text-underline-offset:3px}
+body.ps-shell.ps-dhp .dhp-chapter-navigation a{display:block;color:var(--ps-gold);margin:.65rem 0;text-decoration:underline dotted;text-underline-offset:3px}
 body.ps-shell.ps-dhp #dhp-chapter-picker{display:block;margin-top:.35rem;width:100%;font-size:.875rem}
 body.ps-shell.ps-dhp #home :is(#dhp-study-guide,#dhp-audio-library,#dhp-sources),
 body.ps-shell.ps-dhp #dhp-practice-rules{
@@ -807,7 +809,7 @@ body.ps-shell.ps-dhp.ps-focus .dhp-vocab-jumps{display:flex}
  body.ps-shell.ps-dhp .dhp-vocab-jumps{display:flex}
 }
 body.ps-shell.ps-dhp .dhp-vocab-jumps{flex-wrap:wrap;gap:.3rem .9rem;margin:.5rem 0 1rem;padding:0}
-body.ps-shell.ps-dhp .dhp-vocab-jumps a{display:inline-flex;align-items:center;min-height:38px;color:var(--ps-gold);text-decoration:underline;text-underline-offset:3px}
+body.ps-shell.ps-dhp .dhp-vocab-jumps a{display:inline-flex;align-items:center;min-height:38px;color:var(--ps-gold);text-decoration:underline dotted;text-underline-offset:3px}
 @media(max-width:420px){body.ps-shell.ps-dhp #dhp-flashcards #actions{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 /* Use the same readable action rows as the Dhammapada overview. */
@@ -815,3 +817,7 @@ body.ps-shell.ps-dhp #home>a.practice-link{display:grid!important;grid-template-
 body.ps-shell.ps-dhp #home>a.practice-link strong{font:400 clamp(23px,2.4vw,30px)/1.2 var(--wl-face,Georgia,serif)!important;grid-column:1}
 body.ps-shell.ps-dhp #home>a.practice-link small{grid-column:1}
 body.ps-shell.ps-dhp #home>a.practice-link::after{grid-column:2;grid-row:1/3;justify-self:end;align-self:center;margin-inline:0 6px}
+
+/* Shared editorial ink: any link that is underlined uses dots, including hover
+   and active states. Do not introduce underlines on buttons, menus or chevron links. */
+html body.ps-shell a[href]{text-decoration-style:dotted!important}

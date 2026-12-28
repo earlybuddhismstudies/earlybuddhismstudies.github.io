@@ -53,11 +53,17 @@ try{
        return {old,duplicates,invalid,total,viewport:innerWidth,themes:[...document.querySelectorAll('a.theme-entry')].map(a=>shape(getComputedStyle(a,'::after')))};
      })()`);
      assert.deepEqual(state.old,[],path+' legacy right arrows at '+width);
+     if(['/texts/sutta-studies.html','/thematic-studies.html','/ethical-purification-in-early-buddhism.html','/dhammapada.html'].includes(path)){
+       const note=await evaluate(`(()=>{const n=document.querySelector('[data-ebs-research-note]');return {count:document.querySelectorAll('[data-ebs-research-note]').length,previous:n?.previousElementSibling?.tagName,style:n&&getComputedStyle(n.querySelector('a')).textDecorationStyle}})()`);
+       assert.ok(note.count===1&&note.previous==='P'&&note.style==='dotted',path+' disclosure directly after subtitle '+JSON.stringify(note));
+     }
      if(path==='/dhammapada.html'){
        const dhp=await evaluate(`(()=>{const entry=document.querySelector('.dhp-study-entry'),register=document.querySelector('.dhp-chapter-register'),notes=document.querySelector('.dhp-project-notes');return {chapters:register?.querySelectorAll('a.dhp-chapter-title').length,sourceLinks:register?.querySelectorAll('.dhp-chapter-sources a').length,grid:getComputedStyle(entry).display,registerBeforeNotes:!!(register?.compareDocumentPosition(notes)&Node.DOCUMENT_POSITION_FOLLOWING),fits:register.scrollWidth<=register.clientWidth+2}})()`);
        assert.equal(dhp.chapters,26,'Dhammapada chapter destinations');
        assert.equal(dhp.sourceLinks,52,'Dhammapada source links');
        assert.equal(dhp.grid,'grid','Dhammapada study action and chevron share a row');
+       const ink=await evaluate(`(()=>{const subtitle=document.querySelector('.dhp-overview>.ebs-page-subtitle'),note=document.querySelector('.dhp-overview>.ebs-research-note'),entries=[...document.querySelectorAll('.dhp-study-entry')],links=[...document.querySelectorAll('.dhp-chapter-sources a')];return {noteAdjacent:subtitle.nextElementSibling===note,subtitleRule:getComputedStyle(subtitle,'::after').content,firstBottom:getComputedStyle(entries[0]).borderBottomWidth,secondTop:getComputedStyle(entries[1]).borderTopWidth,dotted:links.every(a=>getComputedStyle(a).textDecorationStyle==='dotted'),gap:note.getBoundingClientRect().top-subtitle.getBoundingClientRect().bottom}})()`);
+       assert.ok(ink.noteAdjacent&&ink.subtitleRule==='none'&&ink.firstBottom==='0px'&&ink.secondTop==='1px'&&ink.dotted&&ink.gap<16,'Dhammapada disclosure and link ink '+JSON.stringify(ink));
        assert.ok(dhp.registerBeforeNotes&&dhp.fits,'Dhammapada register before project notes, no horizontal overflow');
      }
      if(path==='/dhammapada.html'||path==='/dhammapada-study.html'||path==='/dhammapada-vocabulary.html'){

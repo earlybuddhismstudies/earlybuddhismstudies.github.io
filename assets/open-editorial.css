@@ -128,7 +128,7 @@ body:not(.discovery-home) :is(.ebs-section-nav-list>li>a,.world-nav>a,.world-jum
 }
 body:not(.discovery-home) :is(.ebs-section-nav-list>li>a,.world-nav>a,.world-jump>a,.faq-topics>a,.text-index>a,.lay-index>a,.view-index>a,.w-index>a,.ts-reading-nav>a,.pg-nav>a,:where(.comparison-shell) nav.toc>a,.chapter-nav>a,.concept-quick>a,.toc-quick>a):hover{color:var(--ebs-hover,#704323)!important}
 body:not(.discovery-home) :is(.ebs-section-nav-list>li>a,.world-nav>a,.world-jump>a,.faq-topics>a,.text-index>a,.lay-index>a,.view-index>a,.w-index>a,.ts-reading-nav>a,.pg-nav>a,:where(.comparison-shell) nav.toc>a,.chapter-nav>a,.concept-quick>a,.toc-quick>a):is([aria-current]:not([aria-current="false"]),.active){
- color:var(--ebs-heading)!important;text-decoration-style:solid!important;
+ color:var(--ebs-heading)!important;text-decoration-style:dotted!important;
  text-decoration-color:var(--ebs-ochre)!important;
 }
 body:not(.discovery-home) :is(.ebs-section-nav-list>li>a,.world-nav>a,.world-jump>a,.faq-topics>a,.text-index>a,.lay-index>a,.view-index>a,.w-index>a,.ts-reading-nav>a,.pg-nav>a,:where(.comparison-shell) nav.toc>a,.chapter-nav>a,.concept-quick>a,.toc-quick>a):focus-visible{
@@ -251,7 +251,7 @@ body:not(.discovery-home) :is(.ebs-source-passage,.ts-quote,.ts-source-quote,.re
 body:not(.discovery-home) :is(.ebs-source-passage,.ts-quote,.lay-quote,.w-quote) > :is(p:not([lang]),.translation),body:not(.discovery-home) .research-quotation .english-quotation{font:17px/1.65 var(--ebs-serif);margin:9px 0;color:var(--ebs-ink)}
 body:not(.discovery-home) :is(.ebs-source-passage,.ts-quote,.research-quotation,.lay-quote,.w-quote) > :is(figcaption,cite,footer,small,p:has(>small:only-child)){display:block;margin:10px 0 0;padding:0;border:0;background:none;font:13px/1.5 var(--ebs-sans);color:var(--ebs-muted)}
 body:not(.discovery-home) :is(.ebs-source-passage,.ts-quote,.research-quotation,.lay-quote,.w-quote) > :is(figcaption,cite,footer,small,p:has(>small)) a,
-body:not(.discovery-home) .ts-source-quote figcaption a{text-decoration-line:underline;text-decoration-style:solid;text-underline-offset:3px}
+body:not(.discovery-home) .ts-source-quote figcaption a{text-decoration-line:underline;text-decoration-style:dotted;text-underline-offset:3px}
 body:not(.discovery-home) .research-quotation blockquote{margin:8px 0;padding:0!important;border:0!important;background:none!important}
 body:not(.discovery-home) .ts-source-quote blockquote[lang="pi"]{border:0!important;padding:0!important;background:none!important}
 @media(max-width:540px){
@@ -283,7 +283,7 @@ html body:not(.discovery-home) :is(main,.hub,.guide-shell,.world-shell,.text-she
    Keep each link's resting decoration and surface. Hover changes only colour.
    Important declarations in this layer beat older unlayered page colours. */
 @layer ebs-link-interaction {
- a[href] { transition:color 150ms ease!important }
+ a[href] { transition:color 150ms ease!important;text-decoration-style:dotted!important }
  a[href]:not([aria-disabled="true"]):hover {
   color:var(--ebs-link-hover,var(--ebs-hover,#704323))!important;
  }
