@@ -560,7 +560,7 @@ def directory_card(request):
         label = escape(directory.get('label') or ident.upper())
         theme = escape(directory['theme'], quote=True)
         search = escape(' '.join([request['title'], request['subtitle'], *aliases]), quote=True)
-        return f'<a class="ts-card" data-discourse="{ident}" data-search="{search}" data-theme="{theme}" href="{href}"><span class="ts-kicker">{label}</span><h3>{title}</h3><p>{summary}</p><span class="ts-action">Read the study →</span></a>'
+        return f'<a class="ts-card" data-discourse="{ident}" data-sutta-title="{escape(directory.get("sutta_title") or request["title"], quote=True)}" data-search="{search}" data-theme="{theme}" href="{href}"><span class="ts-kicker">{label}</span><h3>{title}</h3><p>{summary}</p><span class="ts-action">Read the study →</span></a>'
     label = escape(directory.get('label') or 'Source-based thematic study')
     return f'<a href="{href}" class="theme-entry"><div><span class="discovery-kicker">{label}</span><h3>{title}</h3><p>{summary}</p></div></a>'
 

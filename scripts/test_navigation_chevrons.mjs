@@ -24,7 +24,7 @@ try{
    await call('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
    await call('Page.navigate',{url:base+path});
    await until(()=>evaluate('document.readyState==="complete" && document.body.classList.contains("ps-shell") && !!document.querySelector("link[href*=white-lotus]")'),path+' shared shell');
-   for(const width of (path==='/'||path==='/ethical-purification-in-early-buddhism.html'?[1440,390,320]:[1440,390])){
+   for(const width of (path==='/'||path==='/ethical-purification-in-early-buddhism.html'||path==='/texts/sutta-studies.html'?[1440,390,320]:[1440,390])){
      await call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<600});
      await call('Emulation.setTouchEmulationEnabled',{enabled:width<600,maxTouchPoints:1});
      await sleep(250);
@@ -83,6 +83,41 @@ try{
        await until(()=>evaluate('document.body.dataset.panel!=="menu"'),path+' mobile menu closes');
      }
      console.log(path+' '+width+'px PASS: all six navigation groups fit; no clipped labels');
+     if(path==='/texts/sutta-studies.html'){
+       const result=await evaluate(`(()=>{
+         const host=document.querySelector('#individual-study-list'),control=document.querySelector('#study-compact'),sort=document.querySelector('#study-order'),query=document.querySelector('#study-query');
+         const change=(e,value)=>{e.value=value;e.dispatchEvent(new Event('change',{bubbles:true}))};
+         const search=value=>{query.value=value;query.dispatchEvent(new Event('input',{bubbles:true}))};
+         change(sort,'canonical');search('');
+         if(control.checked)control.click();
+         const original=[...host.querySelectorAll('a[data-discourse]')].map(a=>a.getAttribute('href')).sort();
+         const detailed=getComputedStyle(host.querySelector('a[data-discourse] p')).display!=='none';
+         control.click();
+         const check=()=>{
+           const cards=[...host.querySelectorAll('a[data-discourse]')];
+           return {links:cards.map(a=>a.getAttribute('href')).sort(),fit:cards.every(a=>{
+             const r=a.getBoundingClientRect(),label=a.querySelector('.ts-compact-label'),lr=label.getBoundingClientRect();
+             return r.left>=-1&&r.right<=innerWidth+1&&r.height>=43&&lr.right<=r.right+1&&label.scrollWidth<=label.clientWidth+1;
+           }),onlyTitles:cards.every(a=>a.querySelector('.ts-compact-title')?.textContent&&a.querySelector('.ts-compact-ref')?.textContent&&getComputedStyle(a.querySelector('p')).display==='none'&&getComputedStyle(a.querySelector('h3')).display==='none'&&getComputedStyle(a.querySelector('.ts-kicker')).display==='none'&&getComputedStyle(a.querySelector('.ts-compact-label')).display!=='none')};
+         };
+         const canonical=check(),example=host.querySelector('[data-discourse="mn106"] .ts-compact-label')?.innerText,range=host.querySelector('[data-discourse="sn36.7"] .ts-compact-ref')?.textContent,piti=host.querySelector('[data-discourse="an5.176"] .ts-compact-title')?.textContent;
+         change(sort,'theme');const themed=check();
+         search('MN 106');const searchResult=[...host.querySelectorAll('a[data-discourse]')].map(a=>a.dataset.discourse);
+         search('imperturbability');const hiddenSearch=[...host.querySelectorAll('a[data-discourse]')].some(a=>a.dataset.discourse==='mn106');
+         const persisted=localStorage.getItem('ebs-sutta-study-compact')==='true';
+         search('');change(sort,'canonical');control.click();
+         const restored=getComputedStyle(host.querySelector('a[data-discourse] p')).display!=='none'&&getComputedStyle(host.querySelector('.ts-compact-label')).display==='none';
+         const box=control.parentElement.getBoundingClientRect();
+         return {original,canonical,themed,example,range,piti,searchResult,hiddenSearch,persisted,restored,detailed,controlFits:box.right<=innerWidth+1&&box.height>=43};
+       })()`);
+       assert.ok(result.detailed&&result.restored&&result.persisted&&result.controlFits,path+' display switch '+JSON.stringify(result));
+       assert.deepEqual(result.canonical.links,result.original,path+' canonical keeps all links');
+       assert.deepEqual(result.themed.links,result.original,path+' thematic keeps all links');
+       assert.ok(result.canonical.fit&&result.themed.fit&&result.canonical.onlyTitles&&result.themed.onlyTitles,path+' compact rows '+JSON.stringify(result));
+       assert.ok(result.example?.includes('MN 106')&&result.example?.includes('Āneñjasappāyasutta')&&result.range==='SN 36.7–8'&&result.piti==='Pītisutta',path+' canonical titles '+JSON.stringify(result));
+       assert.ok(result.searchResult.includes('mn106')&&result.hiddenSearch,path+' search remains available');
+       console.log(path+' '+width+'px PASS: compact and detailed views, both orders, search, complete links and saved preference');
+     }
      if(['/ethical-purification-in-early-buddhism.html','/rejected-views.html'].includes(path)){
        const summary=await evaluate(`(()=>{const n=document.querySelector('.ts-summary'),h=n?.querySelector('h2'),r=n?.getBoundingClientRect(),s=n&&getComputedStyle(n),hs=h&&getComputedStyle(h);return {id:h?.id,paragraphs:n?.querySelectorAll('p').length,left:r?.left,right:r?.right,viewport:innerWidth,rule:parseFloat(s?.borderTopWidth),heading:parseFloat(hs?.fontSize)}})()`);
        assert.ok(summary.id==='extended-summary'&&summary.paragraphs>=2&&summary.left>=-1&&summary.right<=summary.viewport+1&&summary.rule>=1&&summary.heading>=29,path+' opening summary '+JSON.stringify(summary));

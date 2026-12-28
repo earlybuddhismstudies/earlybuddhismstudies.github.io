@@ -158,6 +158,7 @@ class PageFactoryTests(unittest.TestCase):
         self.assertEqual(list(Study(target).errors()), [])
         self.assertEqual(report['summary']['created'], 1)
         self.assertIn('data-discourse="mn999"', (self.root / 'texts/sutta-studies.html').read_text())
+        self.assertIn('data-sutta-title="Synthetic renderer fixture"', (self.root / 'texts/sutta-studies.html').read_text())
         self.assertIn('"mn999"', (self.root / 'assets/white-lotus.js').read_text())
         self.assertIn('texts/mn999.html', (self.root / 'assets/search-references.json').read_text())
 

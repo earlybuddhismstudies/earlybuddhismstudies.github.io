@@ -2,6 +2,7 @@
   const host = document.getElementById('individual-study-list');
   const select = document.getElementById('study-order');
   const note = document.getElementById('study-order-note');
+  const compact = document.getElementById('study-compact');
   if (!host || !select || !note) return;
   const themes = [
     ['view', 'Inquiry and right view'],
@@ -35,11 +36,28 @@
     const kicker = card.querySelector('.ts-kicker')?.textContent || ref;
     const heading = card.querySelector('h3')?.textContent || '';
     const words = card.dataset.search || '';
-    const name = words.split(' ')[0] || kicker.split(' · ')[1] || heading;
+    // Prefer the actual canonical title, not a thematic study heading or an
+    // Āgama parallel in its kicker. Legacy entries already store Pāli names.
+    const name = card.dataset.suttaTitle ||
+      kicker.split(' · ').slice(1).find(part => /sutta$/iu.test(part.trim())) ||
+      words.split(/\s+/).find(part => /sutta$/iu.test(part)) || heading;
+    const label = kicker.split(' · ')[0].trim();
+    const reference = /^[A-Z]{2} \d+(?:[.\d]*)(?:[–-]\d+(?:[.\d]*))?$/.test(label)
+      ? label : ref.toUpperCase().replace(/^(\D+)/, '$1 ');
+    const compactLabel = document.createElement('span');
+    compactLabel.className = 'ts-compact-label';
+    const number = document.createElement('span');
+    number.className = 'ts-compact-ref';
+    number.textContent = reference;
+    const title = document.createElement('span');
+    title.className = 'ts-compact-title';
+    title.textContent = name;
+    compactLabel.append(number, title);
+    card.append(compactLabel);
     const description = card.querySelector('p')?.textContent || '';
     const collection = collections.find(([key]) => key === collectionOf(card))?.[1] || '';
     return {card, ref, name, heading, title: normalize(name),
-      text: normalize([ref, kicker, words, heading, description, collection].join(' '))};
+      text: normalize([ref, kicker, name, words, heading, description, collection].join(' '))};
   });
   let active = -1;
   function closeOptions() {
@@ -103,6 +121,17 @@
     try { localStorage.setItem('ebs-sutta-study-order', select.value); } catch (_) {}
   };
   try { if (localStorage.getItem('ebs-sutta-study-order') === 'theme') select.value = 'theme'; } catch (_) {}
+  const setCompact = () => {
+    host.classList.toggle('is-compact', !!compact?.checked);
+    if (compact) {
+      try { localStorage.setItem('ebs-sutta-study-compact', String(compact.checked)); } catch (_) {}
+    }
+  };
+  if (compact) {
+    try { compact.checked = localStorage.getItem('ebs-sutta-study-compact') === 'true'; } catch (_) {}
+    compact.addEventListener('change', setCompact);
+    setCompact();
+  }
   input.addEventListener('input', render);
   input.addEventListener('focus', render);
   input.addEventListener('keydown', e => {
