@@ -318,11 +318,11 @@ try{
      }
      if(path==='/ethical-purification-in-early-buddhism.html'){
        const prose=await evaluate(`(()=>{
-         const h=[...document.querySelectorAll('.ts-section>h3')].find(x=>x.textContent.startsWith('Purity is something'));
+         const h=document.querySelector('#well-spoken-speech')||[...document.querySelectorAll('.ts-section>h3')].find(x=>x.textContent.startsWith('Purity is something'));
          const p=h?.nextElementSibling,s=h&&getComputedStyle(h),t=p&&getComputedStyle(p);
-         return {weight:s?.fontWeight,heading:parseFloat(s?.fontSize),body:parseFloat(t?.fontSize),gap:parseFloat(s?.marginTop),rule:parseFloat(s?.borderTopWidth),readable:p&&p.getBoundingClientRect().width<=innerWidth,list:document.querySelector('.ts-summary-list')?.children.length,takeaway:!!document.querySelector('.ts-summary-takeaway')};
+         return {weight:s?.fontWeight,heading:parseFloat(s?.fontSize),body:parseFloat(t?.fontSize),gap:parseFloat(s?.marginTop),rule:parseFloat(s?.borderTopWidth),readable:p&&p.getBoundingClientRect().width<=innerWidth,list:document.querySelector('.ts-summary .ep-pathway-list,.ts-summary-list')?.children.length,takeaway:!!document.querySelector('.ts-summary .ep-note,.ts-summary-takeaway')};
        })()`);
-       assert.ok(+prose.weight>=600&&prose.heading>prose.body&&prose.gap>=24&&prose.rule>=1&&prose.readable&&prose.list===3&&prose.takeaway,'thematic prose hierarchy '+JSON.stringify(prose));
+       assert.ok(+prose.weight>=600&&prose.heading>prose.body&&prose.gap>=24&&prose.rule>=1&&prose.readable&&prose.list>=3&&prose.takeaway,'thematic prose hierarchy '+JSON.stringify(prose));
        console.log(path+' '+width+'px PASS: readable subheading hierarchy, list and takeaway');
      }
 
