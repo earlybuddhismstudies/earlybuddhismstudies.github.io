@@ -161,6 +161,7 @@ function mount(){
    link.dataset.page=link.getAttribute('href');
    link.textContent=label;
    parent.append(link);
+   return link;
  }
  const toolsMenu=document.createElement('details');
  toolsMenu.className='ps-pali-tools';
@@ -184,6 +185,17 @@ function mount(){
    }
    for(const [id,label] of items)addLink(group,id,label);
    if(items[0][0]==='/pali/')group.append(toolsMenu);
+   // Private shortcut belongs only to the actual left navigation, not shared
+   // siteSections (also used by public search and discovery).
+   if(title==='Project'){
+     let privateLink=null;
+     import('./owner-workspace-nav.mjs?v=1').then(({watchOwnerWorkspaceShortcut})=>{
+       watchOwnerWorkspaceShortcut(visible=>{
+         if(visible&&!privateLink)privateLink=addLink(group,'/owner-workspace.html','EBS Vision & Roadmap');
+         else if(!visible&&privateLink){privateLink.remove();privateLink=null}
+       });
+     }).catch(()=>{privateLink?.remove();privateLink=null});
+   }
    nav.append(group);
  }
  const secondary=document.createElement('div');secondary.className='ps-icons';
