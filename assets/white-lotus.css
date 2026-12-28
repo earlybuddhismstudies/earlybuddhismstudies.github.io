@@ -576,7 +576,7 @@ body.ps-shell .ts-summary > ul {overflow-wrap:break-word}
   /* A true independent left margin, not another coloured card or link.
      The aria-hidden marker is added only to the first visible entry per letter. */
   body.ps-shell.wiki-directory .study-index-grid.has-alphabet-margin{
-    --alphabet-margin:clamp(38px,4.2vw,56px);
+    --alphabet-margin:clamp(38px,4.2vw,56px);--alphabet-ink:#8d7046;
     padding-inline-start:var(--alphabet-margin)!important;
     box-sizing:border-box;overflow:visible!important;
   }
@@ -587,11 +587,11 @@ body.ps-shell .ts-summary > ul {overflow-wrap:break-word}
     display:block!important;position:absolute;inset-inline-start:calc(-1 * var(--alphabet-margin));
     inset-block-start:12px;width:calc(var(--alphabet-margin) - 6px);
     font:400 clamp(31px,3.3vw,39px)/1 var(--wl-face,Lotus,Georgia,serif)!important;
-    color:#8d7046!important;letter-spacing:normal;text-align:left;
+    color:var(--alphabet-ink)!important;letter-spacing:normal;text-align:left;
     pointer-events:none;user-select:none;
   }
-  html[data-ebs-night] body.ps-shell.wiki-directory .has-alphabet-margin .study-card-letter{
-    color:#c7a676!important;
+  html[data-ebs-night] body.ps-shell.wiki-directory .has-alphabet-margin{
+    --alphabet-ink:#c7a676;
   }
   body.ps-shell.wiki-directory .has-alphabet-margin.is-compact .study-card-letter:not([hidden]){
     inset-block-start:8px;
