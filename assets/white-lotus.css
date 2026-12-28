@@ -282,3 +282,67 @@ body.ps-shell{--ebs-rail-surface:#faf2e7;--ebs-rail-border:#d6c6ad;--ebs-rail-ra
   padding-inline:clamp(12px,1.2vw,20px)!important;padding-top:12px!important;
  }
 }
+
+/* Shared editorial rhythm: quotation → source → optional action → next section.
+   Use these tokens for existing and future contemplative reading components.
+   Keep compact inline citations, grouped form controls and ordinary prose intact. */
+body.ps-shell{
+ --ebs-reading-gap:clamp(16px,2.1vw,22px);
+ --ebs-reading-end:clamp(24px,3vw,34px);
+ --ebs-reading-action-min:44px;
+}
+/* Treat the featured reading as a single composition, not as paragraphs
+   that inherit the tightly spaced discovery-card description rules. */
+html body.ps-shell :is([data-voice-home],.ebs-quotation-panel):not([hidden]){
+ display:flex;flex-direction:column;align-items:center;gap:var(--ebs-reading-gap);
+ box-sizing:border-box;min-width:0;max-width:100%;
+ padding-block:var(--ebs-reading-gap) var(--ebs-reading-end)!important;
+}
+html body.ps-shell :is([data-voice-home],.ebs-quotation-panel) > :is(h2,h3,h4,blockquote,.voice-credit,.ebs-quote-credit,button,.ebs-quote-actions){
+ margin-block:0!important;
+}
+html body.ps-shell :is([data-voice-home],.ebs-quotation-panel) > :is(.voice-credit,.ebs-quote-credit){
+ line-height:1.55!important;max-width: min(100%,36rem);text-wrap:pretty;
+}
+html body.ps-shell :is([data-voice-home],.ebs-quotation-panel,.voices-feature) > :is([data-voice-next],#voice-next,.ebs-quote-action){
+ box-sizing:border-box;min-height:var(--ebs-reading-action-min)!important;max-width:100%;
+ padding-block:10px!important;
+}
+/* The same spacing on the anthology and individual readings, without
+   changing their contents or adding visual cards. */
+html body.ps-shell .voices-feature{
+ padding-block:var(--ebs-reading-end)!important;
+}
+html body.ps-shell .voices-feature #voice-feature > .voice-credit,
+html body.ps-shell .voices #voice-list article.voice-entry > .voice-credit{
+ margin-block:var(--ebs-reading-gap) 0!important;line-height:1.55!important;
+}
+html body.ps-shell .voices-feature #voice-feature > .voice-feature-link{
+ margin-block:var(--ebs-reading-gap) 0!important;
+}
+html body.ps-shell .voices-feature > #voice-next{
+ margin-block:var(--ebs-reading-gap) 0!important;
+}
+html body.ps-shell .voices #voice-list article.voice-entry > .voice-actions{
+ margin-block:var(--ebs-reading-gap) 0!important;row-gap:12px;
+}
+html body.ps-shell .voices #voice-list article.voice-entry{
+ padding-block-end:var(--ebs-reading-end)!important;
+}
+/* Standard figure sources and the contextual quotation rail need breathing
+   room too. Source captions stay with their own passage. */
+html body.ps-shell :is(.quotes figure,.ebs-source-passage,.ts-source-quote,.research-quotation,.lay-quote,.w-quote) > blockquote + :is(figcaption,.voice-credit,cite){
+ margin-block-start:var(--ebs-reading-gap)!important;
+}
+html body.ps-shell :is(.ebs-source-passage,.ts-source-quote,.research-quotation,.lay-quote,.w-quote) > :is(figcaption,.voice-credit,cite) + :is(button,.voice-actions,.ebs-quote-actions){
+ margin-block-start:var(--ebs-reading-gap)!important;
+}
+html body.ps-shell .wl-quote{
+ padding-block-end:var(--ebs-reading-end)!important;
+}
+html body.ps-shell .wl-quote > a{
+ margin-block-start:var(--ebs-reading-gap)!important;
+}
+@media(max-width:980px){
+ html body.ps-shell .voice-home [data-voice-home]:not([hidden]){padding-inline:clamp(4px,2vw,12px)!important}
+}
