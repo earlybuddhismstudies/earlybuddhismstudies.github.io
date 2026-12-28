@@ -2541,6 +2541,9 @@ function originalDetails(entry){
  return d;
 }
 const artRoot='/assets/lotus/';
+// Use the same corrected artwork revision as the homepage and Early Buddhist Path.
+const artRevisions=Object.freeze({'buddhapada.webp':'e2ece06d'});
+function artUrl(path){return artRoot+path+(artRevisions[path]?'?v='+artRevisions[path]:'');}
 const chapters=[
  ['buddhapada.webp','Reverence and gratitude'],
  ['similes/lotus-pond-and-readiness.webp','Confidence in the teaching'],
@@ -2559,7 +2562,7 @@ const entryArt={
  'thig2.3-2.1':'similes/bird-carrying-only-wings.webp','thig3.5-2.1':'similes/mind-uncovered-by-darkness.webp',
  'thig5.10-5.1':'similes/mind-uncovered-by-darkness.webp','thag18.1-12.1':'similes/mountain-shadow.webp'
 };
-function art(path,cls){const img=el('img',cls);img.src=artRoot+path;img.alt='';img.loading='lazy';img.decoding='async';img.dataset.lotusPaper='warm';img.dataset.lotusInk='native';return img;}
+function art(path,cls){const img=el('img',cls);img.src=artUrl(path);img.alt='';img.loading='lazy';img.decoding='async';img.dataset.lotusPaper='warm';img.dataset.lotusInk='native';return img;}
 function artFor(entry){return entryArt[entry.id]||chapters[anthology.categories.indexOf(entry.category)][0];}
 function button(label,fn,cls=''){const b=el('button',cls,label);b.type='button';b.addEventListener('click',fn);return b;}
 function fillPreview(node,e){
