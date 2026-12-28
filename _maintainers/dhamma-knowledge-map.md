@@ -38,6 +38,10 @@ The roadmap proposed an interactive network of concepts, definitions, textual ev
 - Reused current EBS MN 117 and MN 44 Textual Studies and relevant Concept Studies. Directly consulted exact EBS-pinned original passages of MN 117, MN 44, SN 45.8, SN 45.28 and SN 56.11 (Bilara revision f77b67d6433076bbde3649d0a7c733ca8ed5b49c), and MĀ 189 and MĀ 210 (legacy sc-data revision 9bb38e61575182ffecc36158a3a49655cdc4a6c5). SN 45.8's monastic right-action wording differs from MN 117 and MĀ 189; encoded without harmonization. Other witnesses are not independently recollated in this increment. New source-based definitions are not complete dedicated Concept Studies.
 - Added exact reference records, classification relation and browser/model regression checks for all seven supports, variant groupings and final progressions.
 
+## Threefold-training comparison — research checkpoint (28 December 2026)
+
+- The existing separately sourced MN 44 and MĀ 210 classifications, MN 117 and MĀ 189 progressions, and the ethical-conduct-to-knowledge routes remain valid within their declared scopes. A five–three–two interpretation of the ten factors is a working scholarly model, not an explicit primary-text classification; do not promote it to a text-attested map edge. DN 8:18–20 and DN 10:1.6–2.37 divide gradual-training accomplishments; MN 41:14.2–5 and MĀ 179 (T I 720c18–20, 721a03–15) support the wider role of mental ethics while preserving differences in definition. See the draft page-factory request `_page_requests/rethinking-the-threefold-training.json` and source coverage fragment. Additional reviewed source edges require separate records and graph checks; no invented direct relation or change to the counted source routes.
+
 ## Next increments
 
 1. Strengthen source-level granularity: add individually reviewed evidence records for alternative formulations, including exact passage IDs and source-context/parallel limitations; make definitions individually selectable.
