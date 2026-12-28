@@ -6,7 +6,7 @@ let night=false;
 try{night=localStorage.getItem(key)==='1'}catch{}
 function applyNight(value){night=value;root.toggleAttribute('data-ebs-night',night);for(const b of document.querySelectorAll('[data-ebs-night-toggle]')){b.setAttribute('aria-pressed',String(night));b.title=night?'Switch to day mode':'Switch to night mode';b.setAttribute('aria-label',b.title)}}
 applyNight(night);
-const css=document.createElement('link');css.rel='stylesheet';css.href='/assets/header-tools.css?v=search-scope-1';document.head.append(css);
+const css=document.createElement('link');css.rel='stylesheet';css.href='/assets/header-tools.css?v=night-art-1';document.head.append(css);
 export function mountHeaderTools(header,nightButton,icon){
  document.head.append(css);nightButton.dataset.ebsNightToggle='';nightButton.onclick=()=>{applyNight(!night);try{localStorage.setItem(key,night?'1':'0')}catch{}};applyNight(night);nightButton.setAttribute('aria-pressed',String(night));nightButton.title=night?'Switch to day mode':'Switch to night mode';nightButton.setAttribute('aria-label',nightButton.title);
  const form=document.createElement('form');form.className='ebs-header-search';form.action='/search.html';form.method='get';form.setAttribute('role','search');form.setAttribute('aria-label','Search EBS');form.setAttribute('data-no-pali-lookup','');

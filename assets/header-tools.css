@@ -57,7 +57,48 @@ html[data-ebs-night] body.ps-shell.wl-site:not(.ps-focus) :is(aside.wl-rail:not(
 html[data-ebs-night] body.ps-shell>.ps-head.ps-head .ps-logo,html[data-ebs-night] body.ps-shell #ps-nav a[data-page]{color:#e9dfcc!important}
 html[data-ebs-night] body.ps-shell #ps-nav a[data-page]:is(:hover,[aria-current]){color:#e0bb7e!important}
 html[data-ebs-night] body.ps-shell .home-shell .home-hero p:first-of-type{color:#bdb29f!important}
-html[data-ebs-night] body.ps-shell :is(.wl-art,img[data-lotus-ink],img[src*="/assets/lotus/"],.dhamma-path img){mix-blend-mode:screen!important;filter:invert(1) sepia(.32) brightness(.78)!important;opacity:.85!important}
+/* Night illustrations retain positive tonal relationships: dark original ink
+   on a softly lit warm paper vignette, not a photographic negative. Feather
+   the source margins so the image has no hard rectangular paper boundary. */
+html[data-ebs-night] body.ps-shell :is(img.wl-art,img[data-lotus-ink],img[src*="/assets/lotus/"],.dhamma-path img,img.simile-illustration,img.pg-illustration):not(.branch-twig){
+ mix-blend-mode:normal!important;opacity:1!important;background:transparent!important;
+ filter:sepia(.14) saturate(.82) contrast(1.05) brightness(.66)!important;
+ mask-image:radial-gradient(ellipse closest-side at center,#000 48%,#000 62%,#000b 82%,transparent 100%)!important;
+}
+@supports(mask-composite:intersect){
+ html[data-ebs-night] body.ps-shell :is(img.wl-art,img[data-lotus-ink],img[src*="/assets/lotus/"],.dhamma-path img,img.simile-illustration,img.pg-illustration):not(.branch-twig){
+  mask-image:radial-gradient(ellipse farthest-corner at center,#000 38%,#000 54%,#000b 77%,transparent 100%),
+   linear-gradient(to right,transparent,#000 15%,#000 85%,transparent),
+   linear-gradient(to bottom,transparent,#000 15%,#000 85%,transparent)!important;
+  mask-composite:intersect!important;
+ }
+}
+/* Illustrated navigation remains open editorial navigation, not filled buttons.
+   Reserve the original thumbnail row while fitting the image to its intrinsic
+   ratio, so the feathering follows the actual paper, not the letterbox. */
+html[data-ebs-night] body.ps-shell .voices button.voice-chapter{
+ background:transparent!important;box-shadow:none!important;border-color:var(--ps-rule)!important;
+ display:grid;grid-template-rows:clamp(6.7rem,15vw,10rem) auto 1fr;justify-items:center;align-items:start;gap:.45rem;
+}
+html[data-ebs-night] body.ps-shell .voices button.voice-chapter:is(:hover,[aria-pressed=true]){
+ background:transparent!important;border-color:var(--ps-gold)!important;
+}
+html[data-ebs-night] body.ps-shell .voices button.voice-chapter:focus-visible{
+ outline:2px solid var(--ps-gold);outline-offset:3px;
+}
+html[data-ebs-night] body.ps-shell .voices .voice-chapter-art{
+ width:auto!important;height:auto!important;max-width:100%;max-height:clamp(6.7rem,15vw,10rem);
+ align-self:center;margin:0;
+}
+html[data-ebs-night] body.ps-shell .voices .voice-card-art{
+ width:auto!important;height:auto!important;max-height:7.3rem;max-width:100%;
+}
+html[data-ebs-night] body.ps-shell .voices .voice-reading-card:hover{background:transparent!important;border-color:var(--ps-gold)!important}
+@media(max-width:600px){
+ html[data-ebs-night] body.ps-shell .voices button.voice-chapter{grid-template-rows:7.1rem auto 1fr}
+ html[data-ebs-night] body.ps-shell .voices .voice-chapter-art{max-height:7.1rem}
+ html[data-ebs-night] body.ps-shell .voices .voice-card-art{max-height:6rem}
+}
 html[data-ebs-night] body.ps-shell :is(.guide-shell,.article-flow,.concept-magazine-article,.concept-view,.reader-article,.home-shell){background-color:transparent!important;color:#e9dfcc!important}
 
 /* Search scope shares the compact masthead field at desktop and mobile widths. */
