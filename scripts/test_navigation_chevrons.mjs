@@ -187,12 +187,22 @@ try{
          const definition=document.querySelector('#km-detail a[href*="#definitions"]')?.getAttribute('href');
          graph.querySelector('button[data-node="panna"]').click();
          const wisdom=concept.value,deepLink=new URL(location.href).searchParams.get('concept');
+         change(route,'right-efforts');change(concept,'sammavayama');
+         const branchCount=graph.querySelectorAll('button[data-edge]').length,networkArrows=document.querySelectorAll('#km-route-view .km-route-arrow').length;
+         graph.querySelector('button[data-edge="effort-akusala"]').click();
+         const branchEvidence=document.querySelector('#km-evidence').innerText.includes('SN 45.8')&&document.querySelector('#km-evidence').innerText.includes('prevents');
+         change(concept,'kusala');
+         const isolated=graph.querySelectorAll('button[data-edge]').length===1&&!graph.querySelector('button[data-edge="akusala-kusala"]');
+         change(route,'path-supports');change(concept,'sammasamadhi');
+         const supports=graph.querySelectorAll('button[data-type="support"]').length;
+         change(route,'awakening-factors');
+         const awakening=document.querySelectorAll('#km-route-view button').length===7&&document.querySelectorAll('#km-route-view .km-route-arrow').length===6;
          change(route,'all');change(concept,'pamojja');
          const controls=[...document.querySelectorAll('#km-app select,#km-app button')].filter(e=>e.getClientRects().length);
          const fit=controls.every(e=>{const r=e.getBoundingClientRect();return r.left>=-1&&r.right<=innerWidth+1&&e.scrollWidth<=e.clientWidth+3});
-         return {all,chain,selected,ethics,evidence,definition,wisdom,deepLink,fit,overflow:document.documentElement.scrollWidth>innerWidth+1};
+         return {all,chain,selected,ethics,evidence,definition,wisdom,deepLink,branchCount,networkArrows,branchEvidence,isolated,supports,awakening,fit,overflow:document.documentElement.scrollWidth>innerWidth+1};
        })()`);
-       assert.ok(map.all===4&&map.chain===7&&map.selected==='sila'&&map.ethics===1&&map.evidence&&map.definition==='/study/sila/index.html#definitions'&&map.wisdom==='panna'&&map.deepLink==='panna'&&map.fit&&!map.overflow,path+' interactive graph '+JSON.stringify(map));
+       assert.ok(map.all===4&&map.chain===7&&map.selected==='sila'&&map.ethics===1&&map.evidence&&map.definition==='/study/sila/index.html#definitions'&&map.wisdom==='panna'&&map.deepLink==='panna'&&map.branchCount===2&&map.networkArrows===0&&map.branchEvidence&&map.isolated&&map.supports===3&&map.awakening&&map.fit&&!map.overflow,path+' interactive graph '+JSON.stringify(map));
        console.log(path+' '+width+'px PASS: relationships, routes, definition, sources, deep link and viewport');
      }
      if(path==='/texts/sutta-studies.html'){

@@ -56,6 +56,8 @@
  .km-column-title{grid-column:1/-1}
  .km-center .km-node{min-height:68px}
  .km-column-left .km-arrow,.km-column-right .km-arrow{transform:rotate(90deg)}
+ .km-relation-button[data-edge] .km-arrow{transform:none}
+ .km-relation-button[data-type="conditional"] .km-arrow,.km-relation-button[data-type="condensed"] .km-arrow,.km-relation-button[data-type="continuation"] .km-arrow,.km-relation-button[data-type="practice"] .km-arrow,.km-relation-button[data-type="reciprocal"] .km-arrow{transform:rotate(90deg)}
  .km-column-left .km-neighbor .km-node{order:0}
  .km-column-left .km-neighbor .km-relation-button{order:1}
  .km-column-right .km-neighbor .km-node{order:1}

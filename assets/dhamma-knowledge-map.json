@@ -108,6 +108,87 @@
       "definitionRefs": "DN 13:76–82 · MN 52",
       "href": "/study/brahmavihara/index.html",
       "definitions": "/study/brahmavihara/index.html#definitions"
+    },
+    {
+      "id": "kusala",
+      "term": "Kusala",
+      "label": "Skillful qualities",
+      "definition": "Skillful conduct and qualities are characterized by their roots and consequences; MN 9 identifies non-greed, non-hatred and non-delusion as their roots. MN 19 distinguishes beneficial thought by its effects.",
+      "definitionRefs": "MN 9 · MN 19 · MĀ 102",
+      "href": "/study/kusala/index.html",
+      "definitions": "/study/kusala/index.html#definitions"
+    },
+    {
+      "id": "akusala",
+      "term": "Akusala",
+      "label": "Unskillful qualities",
+      "definition": "Harmful actions, intentions and mental qualities rooted in greed, hatred and delusion. The hindrances are one specific grouping of unskillful qualities, not their complete definition.",
+      "definitionRefs": "MN 9 · MN 19 · AN 5.52",
+      "href": "/study/akusala/index.html",
+      "definitions": "/study/akusala/index.html#definitions"
+    },
+    {
+      "id": "sammavayama",
+      "term": "Sammāvāyāma",
+      "label": "Right effort",
+      "definition": "Preventing unarisen unskillful qualities, abandoning arisen unskillful qualities, bringing forth unarisen skillful qualities, and maintaining and developing those already arisen.",
+      "definitionRefs": "SN 45.8 · AN 4.13",
+      "href": "/study/sammavayama/index.html",
+      "definitions": "/study/sammavayama/index.html#definitions"
+    },
+    {
+      "id": "sati",
+      "term": "Sati",
+      "label": "Mindfulness",
+      "definition": "Mindfulness includes remembering and maintaining a relevant orientation; right mindfulness is described through the four establishments of mindfulness. Its functions and context are not interchangeable with right view or right effort.",
+      "definitionRefs": "SN 48.9–10 · SN 45.8 · MN 117",
+      "href": "/study/sati/index.html",
+      "definitions": "/study/sati/index.html#definitions"
+    },
+    {
+      "id": "sammaditthi",
+      "term": "Sammādiṭṭhi",
+      "label": "Right view",
+      "definition": "Right understanding, characterized through knowledge of the four truths, discernment of skillful and unskillful qualities and their roots, and understanding conditionality.",
+      "definitionRefs": "SN 45.8 · MN 9 · SN 12.15",
+      "href": "/study/sammaditthi/index.html",
+      "definitions": "/study/sammaditthi/index.html#definitions"
+    },
+    {
+      "id": "sammasamadhi",
+      "term": "Sammāsamādhi",
+      "label": "Right collectedness",
+      "definition": "Collectedness as a noble path factor. Formulations include the four jhānas, mental unification equipped with the other seven factors, and gathered, undistracted steadiness in a Chinese witness.",
+      "definitionRefs": "SN 45.8 · MN 117 · SN 45.28 · MĀ 189 · SĀ 784",
+      "href": "/study/sammasamadhi/index.html",
+      "definitions": "/study/sammasamadhi/index.html#definitions"
+    },
+    {
+      "id": "dhammavicaya",
+      "term": "Dhammavicaya",
+      "label": "Investigation of qualities",
+      "definition": "The awakening factor of examining Dhamma or qualities with wisdom. Sources describe investigating internal and external qualities, discerning skillful and unskillful qualities, and examining the remembered teaching.",
+      "definitionRefs": "SN 46.3 · SN 46.52 · SĀ 713 · MN 118",
+      "href": "/study/dhammavicaya/index.html",
+      "definitions": "/study/dhammavicaya/index.html#definitions"
+    },
+    {
+      "id": "viriya",
+      "term": "Vīriya",
+      "label": "Energy / exertion",
+      "definition": "Energy or exertion, especially in the abandonment of unskillful qualities and cultivation of skillful ones; it may be a faculty, power or awakening factor depending on context.",
+      "definitionRefs": "SN 48.9 · SN 46.52 · MN 118",
+      "href": "/study/viriya/index.html",
+      "definitions": "/study/viriya/index.html#definitions"
+    },
+    {
+      "id": "upekkha",
+      "term": "Upekkhā",
+      "label": "Equanimity",
+      "definition": "Even-minded observation or response, with distinctions between household and renunciation-based equanimity, neutral feeling, and equanimity as an awakening factor.",
+      "definitionRefs": "MN 137 · MN 101 · MN 118",
+      "href": "/study/upekkha/index.html",
+      "definitions": "/study/upekkha/index.html#definitions"
     }
   ],
   "edges": [
@@ -221,13 +302,14 @@
       "from": "piti",
       "to": "passaddhi",
       "type": "conditional",
-      "statement": "With rapture the body settles.",
-      "limit": "The chain refers to bodily calming; other passages explicitly distinguish bodily and mental calming.",
+      "statement": "With rapture the body settles; in the awakening-factor exposition both body and mind settle.",
+      "limit": "The gladness chain refers to bodily calming; the awakening-factor exposition includes both bodily and mental calming.",
       "sources": [
         "an10",
         "dn2",
         "an6",
-        "dn13"
+        "dn13",
+        "mn118"
       ],
       "references": {
         "an10": {
@@ -245,6 +327,10 @@
         "dn13": {
           "label": "DN 13:40–75.4",
           "href": "https://suttacentral.net/dn13/pli/ms#40-75.4"
+        },
+        "mn118": {
+          "label": "MN 118:33–35",
+          "href": "https://suttacentral.net/mn118"
         }
       }
     },
@@ -362,6 +448,261 @@
           "href": "https://suttacentral.net/dn13/pli/ms#40-75.2"
         }
       }
+    },
+    {
+      "id": "effort-akusala",
+      "from": "sammavayama",
+      "to": "akusala",
+      "type": "practice",
+      "statement": "Right effort prevents unarisen unskillful qualities and abandons those that have arisen.",
+      "limit": "The arrow identifies the object and purpose of practice, not the production of unskillful qualities.",
+      "sources": [
+        "sn45effort"
+      ],
+      "references": {
+        "sn45effort": {
+          "label": "SN 45.8 · AN 4.13",
+          "href": "https://suttacentral.net/sn45.8"
+        }
+      }
+    },
+    {
+      "id": "effort-kusala",
+      "from": "sammavayama",
+      "to": "kusala",
+      "type": "practice",
+      "statement": "Right effort brings forth unarisen skillful qualities and sustains, develops and fulfils those already arisen.",
+      "limit": "Not merely suppressing harmful qualities; the four tasks are not a fixed progression.",
+      "sources": [
+        "sn45effort"
+      ],
+      "references": {
+        "sn45effort": {
+          "label": "SN 45.8 · AN 4.13",
+          "href": "https://suttacentral.net/sn45.8"
+        }
+      }
+    },
+    {
+      "id": "akusala-kusala",
+      "from": "akusala",
+      "to": "kusala",
+      "type": "practice",
+      "statement": "When a theme gives rise to harmful thoughts, MN 20 first instructs turning attention to a different theme connected with skillfulness.",
+      "limit": "A response to conditions, not a claim that every unskillful quality spontaneously becomes skillful.",
+      "sources": [
+        "mn20"
+      ],
+      "references": {
+        "mn20": {
+          "label": "MN 20:3.1",
+          "href": "https://suttacentral.net/mn20/pli/ms#3.1"
+        }
+      }
+    },
+    {
+      "id": "kusala-samadhi",
+      "from": "kusala",
+      "to": "samadhi",
+      "type": "condensed",
+      "statement": "MN 19 narrates beneficial thought and then the internal steadiness, settling, unification and collectedness of the mind.",
+      "limit": "Prolonged beneficial thinking can itself fatigue the body and disturb collectedness. The intervening discernment and settling are essential to this account; no automatic guarantee of attainment.",
+      "sources": [
+        "mn19"
+      ],
+      "references": {
+        "mn19": {
+          "label": "MN 19 · MN I 116–117",
+          "href": "https://suttacentral.net/mn19"
+        }
+      }
+    },
+    {
+      "id": "view-kusala",
+      "from": "sammaditthi",
+      "to": "kusala",
+      "type": "discernment",
+      "statement": "Understanding skillful qualities and their roots is one characterization of right view.",
+      "limit": "The relation is discernment, not a claim that holding a view by itself produces skillful qualities.",
+      "sources": [
+        "mn9"
+      ],
+      "references": {
+        "mn9": {
+          "label": "MN 9",
+          "href": "https://suttacentral.net/mn9"
+        }
+      }
+    },
+    {
+      "id": "view-akusala",
+      "from": "sammaditthi",
+      "to": "akusala",
+      "type": "discernment",
+      "statement": "Understanding unskillful qualities and their roots belongs to the same characterization of right view.",
+      "limit": "MN 9 proceeds through further characterizations of right view.",
+      "sources": [
+        "mn9"
+      ],
+      "references": {
+        "mn9": {
+          "label": "MN 9",
+          "href": "https://suttacentral.net/mn9"
+        }
+      }
+    },
+    {
+      "id": "view-right-samadhi",
+      "from": "sammaditthi",
+      "to": "sammasamadhi",
+      "type": "support",
+      "statement": "Right view is one of the seven factors furnishing noble right collectedness.",
+      "limit": "Not a sufficient condition on its own or one of seven strictly successive stages.",
+      "sources": [
+        "mn117"
+      ],
+      "references": {
+        "mn117": {
+          "label": "MN 117 · MN III 71; SN 45.28",
+          "href": "https://suttacentral.net/mn117"
+        }
+      }
+    },
+    {
+      "id": "effort-right-samadhi",
+      "from": "sammavayama",
+      "to": "sammasamadhi",
+      "type": "support",
+      "statement": "Right effort is one of the seven factors furnishing noble right collectedness.",
+      "limit": "The relation concerns the complete path; effort is not by itself a definition of right collectedness.",
+      "sources": [
+        "mn117"
+      ],
+      "references": {
+        "mn117": {
+          "label": "MN 117 · MN III 71; SN 45.28",
+          "href": "https://suttacentral.net/mn117"
+        }
+      }
+    },
+    {
+      "id": "sati-right-samadhi",
+      "from": "sati",
+      "to": "sammasamadhi",
+      "type": "support",
+      "statement": "Right mindfulness (sammāsati) is one of the seven factors furnishing noble right collectedness.",
+      "limit": "This refers specifically to right mindfulness as a path factor, not every use of the more general term sati.",
+      "sources": [
+        "mn117"
+      ],
+      "references": {
+        "mn117": {
+          "label": "MN 117 · MN III 71; SN 45.28",
+          "href": "https://suttacentral.net/mn117"
+        }
+      }
+    },
+    {
+      "id": "right-samadhi-jhana",
+      "from": "sammasamadhi",
+      "to": "jhana",
+      "type": "definition",
+      "statement": "SN 45.8 characterizes right collectedness through the four jhānas.",
+      "limit": "A textual definition of the path factor, not a claim that every samādhi is jhāna, or that completion of all four always precedes insight.",
+      "sources": [
+        "sn45samadhi"
+      ],
+      "references": {
+        "sn45samadhi": {
+          "label": "SN 45.8",
+          "href": "https://suttacentral.net/sn45.8"
+        }
+      }
+    },
+    {
+      "id": "sati-investigation",
+      "from": "sati",
+      "to": "dhammavicaya",
+      "type": "conditional",
+      "statement": "With mindfulness established, the practitioner examines and investigates the relevant Dhamma or qualities with wisdom.",
+      "limit": "The awakening-factor formulation specifies established mindfulness; it does not identify bare noticing with discernment.",
+      "sources": [
+        "mn118"
+      ],
+      "references": {
+        "mn118": {
+          "label": "MN 118:30.1–31.2",
+          "href": "https://suttacentral.net/mn118/pli/ms#31.2"
+        }
+      }
+    },
+    {
+      "id": "investigation-energy",
+      "from": "dhammavicaya",
+      "to": "viriya",
+      "type": "conditional",
+      "statement": "In examining with wisdom, unflagging energy is aroused.",
+      "limit": "This is energy in the awakening-factor context; it need not increase indefinitely.",
+      "sources": [
+        "mn118"
+      ],
+      "references": {
+        "mn118": {
+          "label": "MN 118:32.2",
+          "href": "https://suttacentral.net/mn118/pli/ms#32.2"
+        }
+      }
+    },
+    {
+      "id": "energy-piti",
+      "from": "viriya",
+      "to": "piti",
+      "type": "conditional",
+      "statement": "With energy aroused in this cultivation, non-sensual joy arises.",
+      "limit": "The passage concerns cultivated awakening factors, not any instance of exertion or excitement.",
+      "sources": [
+        "mn118"
+      ],
+      "references": {
+        "mn118": {
+          "label": "MN 118:32–35",
+          "href": "https://suttacentral.net/mn118/pli/ms#32.2"
+        }
+      }
+    },
+    {
+      "id": "calming-collectedness",
+      "from": "passaddhi",
+      "to": "samadhi",
+      "type": "condensed",
+      "statement": "The awakening-factor development moves from bodily and mental calming to collectedness.",
+      "limit": "The passage includes the ease of one whose body is calmed; this map's seven-factor route omits that intermediate detail.",
+      "sources": [
+        "mn118"
+      ],
+      "references": {
+        "mn118": {
+          "label": "MN 118:35.1",
+          "href": "https://suttacentral.net/mn118/pli/ms#35.1"
+        }
+      }
+    },
+    {
+      "id": "collectedness-equanimity",
+      "from": "samadhi",
+      "to": "upekkha",
+      "type": "conditional",
+      "statement": "The practitioner looks on with equanimity at the mind thus collected.",
+      "limit": "The relation describes this awakening-factor cultivation, not every form of equanimity or collectedness.",
+      "sources": [
+        "mn118"
+      ],
+      "references": {
+        "mn118": {
+          "label": "MN 118:30–36",
+          "href": "https://suttacentral.net/mn118"
+        }
+      }
     }
   ],
   "sources": [
@@ -449,6 +790,78 @@
       "original": "https://suttacentral.net/dn13/pli/ms#40-75.2",
       "comparison": "/ethical-purification-to-jhana.html#shared",
       "note": "DN 13 preserves the shared gladness sequence, but its continuation describes pervasion with goodwill and the other immeasurable attitudes. This is a different continuation from DN 2, not evidence that the two descriptions are identical."
+    },
+    {
+      "id": "sn45effort",
+      "label": "SN 45.8 · AN 4.13",
+      "study": "/study/sammavayama/index.html#def-four-aims",
+      "ref": "SN 45.8; AN 4.13",
+      "original": "https://suttacentral.net/sn45.8",
+      "comparison": "/study/sammavayama/index.html#definitions",
+      "note": "The four tasks distinguish preventing and abandoning unskillful qualities from arousing and maintaining skillful qualities. They are purposes of right effort, not four successive stages."
+    },
+    {
+      "id": "mn20",
+      "label": "MN 20 · MĀ 101",
+      "study": "/texts/mn20.html#methods",
+      "ref": "MN 20:3.1; MĀ 101",
+      "original": "https://suttacentral.net/mn20/pli/ms#3.1",
+      "comparison": "/texts/mn20.html#parallels",
+      "note": "Changing to a theme connected with skillfulness is the first of five responses to persistent harmful thought. The study distinguishes the textual methods and their conditions; it does not prescribe one response in every case.",
+      "quote": {
+        "original": "aññaṃ nimittaṃ manasi kātabbaṃ kusalūpasaṃhitaṃ",
+        "translation": "One should attend to another theme connected with what is skillful.",
+        "ref": "MN 20:3.1",
+        "href": "https://suttacentral.net/mn20/pli/ms#3.1",
+        "edges": [
+          "akusala-kusala"
+        ]
+      }
+    },
+    {
+      "id": "mn19",
+      "label": "MN 19 · MĀ 102",
+      "study": "/texts/mn19.html#collectedness",
+      "ref": "MN 19, MN I 114–117; MĀ 102",
+      "original": "https://suttacentral.net/mn19",
+      "comparison": "/texts/mn19.html#parallels",
+      "note": "Both accounts distinguish harmful and beneficial thought. MN 19 narrates cultivating beneficial directions, then settling even beneficial deliberation when prolonged thinking fatigues the body and disturbs the mind. Their attainment narratives differ in details."
+    },
+    {
+      "id": "mn9",
+      "label": "MN 9",
+      "study": "/study/sammaditthi/index.html#definitions",
+      "ref": "MN 9",
+      "original": "https://suttacentral.net/mn9",
+      "comparison": "/study/kusala/index.html#definitions",
+      "note": "Right view is characterized through understanding the skillful and unskillful and their respective roots. MN 9 proceeds through further characterizations; this is one formulation, not an exhaustive definition."
+    },
+    {
+      "id": "mn117",
+      "label": "MN 117 · MĀ 189 · SN 45.28",
+      "study": "/texts/mn117.html#supports",
+      "ref": "MN 117, MN III 71–73; MĀ 189; SN 45.28",
+      "original": "https://suttacentral.net/mn117",
+      "comparison": "/texts/mn117.html#parallels",
+      "note": "The seven supports are right view, intention, speech, action, livelihood, effort and mindfulness. This map highlights three of them; all seven belong to the textual formulation. MN 117 and MĀ 189 also describe view, effort and mindfulness cooperating in correcting wrong factors and establishing right ones."
+    },
+    {
+      "id": "sn45samadhi",
+      "label": "SN 45.8 · MĀ 189",
+      "study": "/study/sammasamadhi/index.html#definitions",
+      "ref": "SN 45.8; MĀ 189",
+      "original": "https://suttacentral.net/sn45.8",
+      "comparison": "/study/sammasamadhi/index.html#parallels",
+      "note": "SN 45.8 defines right collectedness through the four jhānas. MĀ 189 preserves an abbreviated fourfold attainment formula as well as the seven-support characterization. Other witnesses give distinct descriptions; this is not a definition of every use of samādhi."
+    },
+    {
+      "id": "mn118",
+      "label": "MN 118 · SN 46.3 (related sequence)",
+      "study": "/study/bojjhanga/index.html#definitions",
+      "ref": "MN 118:30–36; SN 46.3",
+      "original": "https://suttacentral.net/mn118/pli/ms#30.1",
+      "comparison": "/study/dhammavicaya/index.html#comparative-studies",
+      "note": "MN 118 describes the development of the awakening factors from established mindfulness. SN 46.3 preserves a related sequence in the context of recollecting the teaching. SĀ 810 preserves a related sequence in the breathing context (parallel to SN 54.13, not a whole-discourse parallel to MN 118). This is a particular developmental account, not an invariant timing rule."
     }
   ],
   "routes": [
@@ -514,6 +927,102 @@
         "sukha",
         "samadhi",
         "brahmavihara"
+      ]
+    },
+    {
+      "id": "right-efforts",
+      "label": "Four tasks of right effort",
+      "source": "sn45effort",
+      "kind": "network",
+      "nodes": [
+        "sammavayama",
+        "akusala",
+        "kusala"
+      ],
+      "edges": [
+        "effort-akusala",
+        "effort-kusala"
+      ]
+    },
+    {
+      "id": "redirecting-thought",
+      "label": "Redirecting unskillful thought",
+      "source": "mn20",
+      "kind": "network",
+      "nodes": [
+        "akusala",
+        "kusala"
+      ],
+      "edges": [
+        "akusala-kusala"
+      ]
+    },
+    {
+      "id": "ethical-thought",
+      "label": "Beneficial thought and collectedness",
+      "source": "mn19",
+      "nodes": [
+        "kusala",
+        "samadhi"
+      ]
+    },
+    {
+      "id": "right-view",
+      "label": "Right view and ethical discernment",
+      "source": "mn9",
+      "kind": "network",
+      "nodes": [
+        "sammaditthi",
+        "akusala",
+        "kusala"
+      ],
+      "edges": [
+        "view-akusala",
+        "view-kusala"
+      ]
+    },
+    {
+      "id": "path-supports",
+      "label": "Selected supports of noble right collectedness",
+      "source": "mn117",
+      "kind": "network",
+      "nodes": [
+        "sammasamadhi",
+        "sammaditthi",
+        "sammavayama",
+        "sati"
+      ],
+      "edges": [
+        "view-right-samadhi",
+        "effort-right-samadhi",
+        "sati-right-samadhi"
+      ]
+    },
+    {
+      "id": "right-collectedness",
+      "label": "Four jhānas as right collectedness",
+      "source": "sn45samadhi",
+      "kind": "network",
+      "nodes": [
+        "sammasamadhi",
+        "jhana"
+      ],
+      "edges": [
+        "right-samadhi-jhana"
+      ]
+    },
+    {
+      "id": "awakening-factors",
+      "label": "Development of the awakening factors",
+      "source": "mn118",
+      "nodes": [
+        "sati",
+        "dhammavicaya",
+        "viriya",
+        "piti",
+        "passaddhi",
+        "samadhi",
+        "upekkha"
       ]
     }
   ],

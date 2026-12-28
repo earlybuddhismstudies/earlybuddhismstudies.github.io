@@ -38,19 +38,38 @@ def validate(data,check_target=target):
             assert all(s['quote'][k] for k in ('original','translation','ref','href'))
     for e in edges.values():
         assert e['from'] in nodes and e['to'] in nodes and e['from']!=e['to']
-        assert e['type'] in {'conditional','condensed','reciprocal','continuation'}
+        assert e['type'] in {'conditional','condensed','reciprocal','continuation','practice','discernment','support','definition'}
         assert e['statement'] and e['limit'] and e['sources']
         assert set(e['sources']) <= sources.keys()
         assert set(e['references']) == set(e['sources'])
         assert all(r['label'] and r['href'].startswith('https://') for r in e['references'].values())
+    covered=set()
     for r in routes.values():
         assert r['source'] in sources and len(r['nodes'])>=2
         assert set(r['nodes']) <= nodes.keys()
-        for a,b in zip(r['nodes'],r['nodes'][1:]):
-            assert any(e['from']==a and e['to']==b and r['source'] in e['sources'] for e in edges.values()), (r['id'],a,b)
+        assert len(set(r['nodes']))==len(r['nodes'])
+        if r.get('kind')=='network':
+            ids=r['edges']; assert ids and len(set(ids))==len(ids)
+        else:
+            assert 'kind' not in r and 'edges' not in r
+            ids=[]
+            for a,b in zip(r['nodes'],r['nodes'][1:]):
+                matches=[e['id'] for e in edges.values() if e['from']==a and e['to']==b and r['source'] in e['sources']]
+                assert len(matches)==1, (r['id'],a,b)
+                ids.extend(matches)
+        connected={r['nodes'][0]}
+        for eid in ids:
+            e=edges[eid]
+            assert e['from'] in r['nodes'] and e['to'] in r['nodes'] and r['source'] in e['sources']
+        for _ in r['nodes']:
+            for eid in ids:
+                e=edges[eid]
+                if {e['from'],e['to']} & connected: connected.update((e['from'],e['to']))
+        assert connected==set(r['nodes']),r['id']
+        covered.update(ids)
     # Every mapped node and relationship participates in at least one source-specific formulation.
     assert set(nodes)=={n for r in routes.values() for n in r['nodes']}
-    assert all(any(e['from']==a and e['to']==b and r['source'] in e['sources'] for r in routes.values() for a,b in zip(r['nodes'],r['nodes'][1:])) for e in edges.values())
+    assert covered==set(edges)
     return len(nodes),len(edges),len(routes)
 if __name__=='__main__':
     data=json.loads((ROOT/'assets/dhamma-knowledge-map.json').read_text(encoding='utf-8'))
