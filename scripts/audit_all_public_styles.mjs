@@ -12,8 +12,7 @@ const git = (...a) => execFileSync('git',a,{encoding:'utf8',maxBuffer:32*1024*10
 const sleep = n => new Promise(r=>setTimeout(r,n));
 const routeFor = p => '/' + p.replace(/(^|\/)index\.html$/, '$1');
 const publicPath = p => p.endsWith('.html') && !p.split('/').some(s=>s.startsWith('.') || s.startsWith('_') || ['assets','scripts','node_modules'].includes(s));
-const globalChange = p => /^assets\/.*\.css$/.test(p) ||
-  /^assets\/(?:white-lotus|pali-shell(?:-layout)?|site-navigation|site-breadcrumb|research-disclosure|header-tools|concept-article-layout|concept-magazine|study-account|source-passages|pali-lookup|path-references|research-feedback|lotus-ink)\.(?:js|mjs)$/.test(p) ||
+const globalChange = p => /^assets\/.+\.(?:css|js|mjs)$/.test(p) ||
   /^scripts\/.*(?:template|page_factory|layout|build-|refresh_navigation|audit_all_public_styles)/.test(p) ||
   p === '.github/workflows/ebs-public-style-quality.yml';
 
@@ -59,10 +58,11 @@ function inspect(expectedWidth,night) {
   if(root.hasAttribute('data-ebs-night')!==night)add('night-state','Requested theme not applied');
   if(Math.abs(innerWidth-expectedWidth)>2||root.scrollWidth>expectedWidth+2){
     add('viewport-overflow','viewport '+innerWidth+', document '+root.scrollWidth+', expected '+expectedWidth);
-    const offenders=[...document.querySelectorAll('main *')].filter(e=>visible(e)&&e.getBoundingClientRect().right>expectedWidth+2&&!e.closest('.ebs-editorial-table-wrap,.ts-table-wrap,.table-scroll,[style*="overflow-x:auto"]')).sort((a,b)=>b.getBoundingClientRect().right-a.getBoundingClientRect().right);
+    const offenders=[...document.querySelectorAll('body *')].filter(e=>visible(e)&&e.getBoundingClientRect().right>expectedWidth+2&&!e.closest('.ps-head,#ps-nav,.ebs-editorial-table-wrap table,.ts-table-wrap table,.table-scroll table,[style*="overflow-x:auto"] table')).sort((a,b)=>b.getBoundingClientRect().right-a.getBoundingClientRect().right);
     for(const e of offenders.slice(0,6))add('viewport-overflow',label(e)+' right='+Math.round(e.getBoundingClientRect().right)+' width='+Math.round(e.getBoundingClientRect().width)+'; '+(e.textContent||'').trim().slice(0,80));
   }
   if(main&&visible(main)){const r=main.getBoundingClientRect();if(r.left<-2||r.right>expectedWidth+2)add('reading-width',label(main)+' outside viewport');}
+  if(main?.tagName==='MAIN')for(const section of document.querySelectorAll('body > section'))if(visible(section)&&section.querySelector('h2,h3')&&section.querySelector('p')&&(section.textContent||'').trim().length>200)add('orphan-editorial-section',label(section)+' is outside the shared reading column');
   const cue=s=>s.content==='""'&&s.display!=='none'&&parseFloat(s.borderTopWidth)>0&&parseFloat(s.borderRightWidth)>0;
   for(const a of document.querySelectorAll('a[href]')){
     if(!visible(a))continue;
@@ -143,7 +143,7 @@ async function audit() {
   let socket,seq=0;const pending=new Map();
   async function until(fn,label,ms=12000){const end=Date.now()+ms;while(Date.now()<end){try{const v=await fn();if(v)return v}catch{}await sleep(100)}throw Error(label+' timed out');}
   try{
-    const port=await until(async()=>(await readFile(join(profile,'DevToolsActivePort'),'utf8')).split('\n')[0],'Chrome');
+    const port=await until(async()=>(await readFile(join(profile,'DevToolsActivePort'),'utf8')).split('\n')[0],'Chrome',45000);
     const tabs=await (await fetch('http://127.0.0.1:'+port+'/json/list')).json();
     socket=new WebSocket(tabs.find(t=>t.type==='page').webSocketDebuggerUrl);
     await new Promise((ok,no)=>{socket.addEventListener('open',ok,{once:true});socket.addEventListener('error',no,{once:true})});
@@ -151,7 +151,9 @@ async function audit() {
     const call=(method,params={})=>new Promise((ok,no)=>{const id=++seq,timer=setTimeout(()=>{pending.delete(id);no(Error(method+' timeout'))},20000);pending.set(id,{ok,no,timer});socket.send(JSON.stringify({id,method,params}))});
     const evaluate=async expression=>{const r=await call('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.exception?.description||r.exceptionDetails.text);return r.result.value};
     await call('Page.enable');
-    for(const route of routes){
+    const retried=new Set();
+    for(let i=0;i<routes.length;i++){
+      const route=routes[i];
       const cases=[];
       try{
         const expected=new URL(route,base).href;
@@ -185,7 +187,7 @@ async function audit() {
         const issues=cases.reduce((n,c)=>n+c.issues.length,0);
         console.log('EBS_STYLE_PAGE '+JSON.stringify({route,cases:cases.length,issues}));
         results.push({route,cases});
-      }catch(error){results.push({route,cases,error:String(error.message||error)});console.log('EBS_STYLE_ERROR '+JSON.stringify({route,error:String(error.message||error)}));}
+      }catch(error){if(!retried.has(route)){retried.add(route);console.log('EBS_STYLE_RETRY '+JSON.stringify({route,error:String(error.message||error)}));i--;continue;}results.push({route,cases,error:String(error.message||error)});console.log('EBS_STYLE_ERROR '+JSON.stringify({route,error:String(error.message||error)}));}
       finally{await writeFile(output,JSON.stringify({shard,commit:cfg.commit,results},null,2));}
     }
     await writeFile(output,JSON.stringify({shard,commit:cfg.commit,results},null,2));
