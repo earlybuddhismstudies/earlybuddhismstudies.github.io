@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
 import {test} from 'node:test';
 import {guidedLessons} from '../pali/study/guided-lessons.js';
 import {foundationChapters} from '../pali/study/lesson-chapter-foundations.js';
@@ -16,11 +17,15 @@ const complete=l=>l.steps.reduce((s,q)=>continueLessonSession(l,submitLessonAnsw
 const reload=(l,s)=>normalizeLessonSession(l,JSON.parse(JSON.stringify(s)));
 const response=e=>slottedExercise(e)?e.blanks.map(b=>b.answer):e.kind==='type'?e.answers[0]:selfReviewedExercise(e)?'My independently written attempt':Array.from({length:e.kind==='order'?e.parts.length:e.pairs.length},(_,i)=>i);
 const normalizeQuote=s=>s.normalize('NFC').toLowerCase().replace(/[^\p{L}\p{M}]+/gu,' ').trim();
+const connectionSources=JSON.parse(readFileSync(new URL('./fixtures/course-connection-sources.json',import.meta.url),'utf8'));
+const passages=e=>e.passages??[{ref:e.ref,quote:e.quote}];
+const supportedReference=ref=>/^(mn19|an5\.57):\d+\.\d+(–\d+\.\d+)?$/.test(ref)||Object.hasOwn(connectionSources.segments,ref);
 // The selected reader does not yet include every verse line. This exact
 // primary-text line was checked against Bilara MS AN 5.57 published blob
 // 3168502b2f9d1f0ce7a6d6249b4396f4bce51191 (not generated lesson data).
 const additionalAttestations={'an5.57:15.2':'Nekkhammaṁ daṭṭhu khemato;'};
 function findSource(ref){
+ if(Object.hasOwn(connectionSources.segments,ref))return connectionSources.segments[ref];
  if(Object.hasOwn(additionalAttestations,ref))return additionalAttestations[ref];
  const exact=notes[ref.replace('–','-')];if(exact?.pi)return exact.pi;
  const [id,part]=ref.split(':'),[startRef,endRef=startRef]=part.split('–'),[chapter,start]=startRef.split('.'),end=endRef.split('.').at(-1);
@@ -40,17 +45,20 @@ test('all 27 units have stable varied exercises with source references and valid
   assert.ok(exercisesFor(l).length>=3,l.id);
   for(const e of exercisesFor(l)){
    assert.ok(!ids.has(e.id),e.id);ids.add(e.id);kinds.add(e.kind);
-   assert.match(e.ref,/^(mn19|an5\.57):\d+\.\d+(–\d+\.\d+)?$/);
+   for(const p of passages(e)){
+    assert.ok(supportedReference(p.ref),e.id+' '+p.ref);
+    const [discourse,segment]=p.ref.split(':');
+    assert.equal(exerciseSourceUrl(p.ref),'https://suttacentral.net/'+discourse+'/pli/ms#'+segment.split('–')[0]);
+   }
    assert.ok(e.note&&e.prompt&&e.quote);
-   assert.match(exerciseSourceUrl(e.ref),/^https:\/\/suttacentral\.net\/(mn19|an5\.57)\/pli\/ms#/);
    assert.ok(readyToSubmit(e,response(e)),e.id);
    assert.equal(gradeExercise(e,response(e)),selfReviewedExercise(e)?null:true,e.id);
-   if(e.kind==='type'&&e.language==='pi')assert.ok(normalizeQuote(e.quote).includes(normalizeQuote(e.answers[0])),e.id);
+   if(e.kind==='type'&&e.language==='pi')assert.ok(passages(e).some(p=>normalizeQuote(p.quote).includes(normalizeQuote(e.answers[0]))),e.id);
    if(e.kind==='order')assert.equal(normalizeQuote(e.parts.join(' ')),normalizeQuote(e.quote),e.id);
    if(e.kind==='match'){assert.equal(new Set(e.pairs.map(row=>row[1])).size,e.pairs.length,e.id)}
   }
  }
- assert.equal(ids.size,213);assert.deepEqual([...kinds].sort(),['analysis','build','cloze','compare','compose','match','order','type']);
+ assert.equal(ids.size,233);assert.deepEqual([...kinds].sort(),['analysis','build','cloze','compare','compose','match','order','type']);
 });
 test('all twenty-seven supplements use cited attested examples, checked against reviewed source notes',()=>{
  assert.equal(Object.keys(foundationChapters).length,14);assert.equal(Object.keys(advancedChapters).length,13);
@@ -60,8 +68,9 @@ test('all twenty-seven supplements use cited attested examples, checked against 
   assert.ok(lesson(id));assert.ok(c.paragraphs.join(' ').split(/\s+/).length>130,id);
   for(const row of c.table[3])assert.ok(normalizeQuote(findSource(row[3])).includes(normalizeQuote(row[0])),id+' '+row[0]+' '+row[3]);
  }
- for(const es of Object.values(exerciseBank))for(const e of es){
-  assert.ok(normalizeQuote(findSource(e.ref)).includes(normalizeQuote(e.quote)),e.id+' '+e.ref);
+ for(const es of Object.values(exerciseBank))for(const e of es)for(const p of passages(e)){
+  assert.ok(supportedReference(p.ref),e.id+' '+p.ref);
+  assert.ok(normalizeQuote(findSource(p.ref)).includes(normalizeQuote(p.quote)),e.id+' '+p.ref);
  }
 });
 test('typed Pāli accepts nasal-sign equivalence and NFC but retains meaningful diacritics',()=>{

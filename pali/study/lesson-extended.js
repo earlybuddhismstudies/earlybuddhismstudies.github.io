@@ -1,4 +1,4 @@
-import {exercisesFor} from './lesson-exercise-bank.js?v=course-reviews-3';
+import {exercisesFor} from './lesson-exercise-bank.js?v=course-connections-1';
 import {normalizeReviewSpacing,nextReviewSpacing,reviewReady,reviewRemainingExercises,reviewCalendarDue} from './review-spacing.js?v=course-activity-1';
 // Additional exercises use their own record. They never alter old chapter answers,
 // historic completion, or the independent vocabulary/grammar skill record.

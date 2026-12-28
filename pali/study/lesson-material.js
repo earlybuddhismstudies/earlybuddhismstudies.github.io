@@ -4,6 +4,22 @@ const el=(tag,text='',className='')=>{
  const node=document.createElement(tag);node.textContent=text;node.className=className;return node;
 };
 
+// Used only for explicitly credited new EBS translations. Existing published
+// translations retain their own attribution and are never relabelled here.
+export function setTranslationSource(node,{ref,sourceRevision}){
+ node.setAttribute('data-translation','ebs');
+ node.setAttribute('data-source-ref',ref);
+ const match=/^([^:]+):(\d+(?:\.\d+)*)(?:[–-](\d+(?:\.\d+)*))?$/.exec(ref);
+ if(match){
+  const [,discourse,first,end]=match;
+  const last=end&&!end.includes('.')&&first.includes('.')?first.slice(0,first.lastIndexOf('.')+1)+end:end||first;
+  node.setAttribute('data-first',discourse+':'+first);
+  node.setAttribute('data-last',discourse+':'+last);
+ }
+ if(sourceRevision)node.setAttribute('data-source-revision',sourceRevision);
+ return node;
+}
+
 export function createStepDepth(step,expanded=false){
  const notes=step.studyNotes||[],examples=step.examples||[],table=step.table;
  if(!notes.length&&!examples.length&&!table)return null;

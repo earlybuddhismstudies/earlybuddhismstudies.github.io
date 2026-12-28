@@ -1,6 +1,7 @@
-import {normalizeExerciseResponse,readyToSubmit,exerciseOrder,normalizeTyped,selfReviewedExercise,slottedExercise} from './lesson-extended.js?v=course-activity-1';
-import {exerciseSourceUrl} from './lesson-exercise-bank.js?v=course-reviews-3';
+import {normalizeExerciseResponse,readyToSubmit,exerciseOrder,normalizeTyped,selfReviewedExercise,slottedExercise} from './lesson-extended.js?v=course-connections-1';
+import {exerciseSourceUrl} from './lesson-exercise-bank.js?v=course-connections-1';
 import {reviewWaitText} from './review-spacing.js?v=course-activity-1';
+import {setTranslationSource} from './lesson-material.js?v=course-connections-1';
 const el=(tag,text='',cls='')=>{const n=document.createElement(tag);n.className=cls;n.textContent=text;return n};
 const button=(text,action,cls='')=>{const b=el('button',text,cls);b.type='button';b.onclick=action;return b};
 const sourceLabel=ref=>ref.replace(/^snp/,'Snp ').replace(/^mn/,'MN ').replace(/^an/,'AN ').replace(/^sn/,'SN ').replace(':',' · ');
@@ -22,6 +23,9 @@ function solution(e){
 function solutionBlock(e){
  const block=el('div','','ps-extended-solution');
  const answer=el('p',solution(e),'ps-extended-answer'+(e.kind==='compose'?' pi':''));if(e.kind==='compose')answer.lang='pi';
+ if(e.kind==='compare'&&e.modelCredit==='EBS study translation'){
+  answer.lang='en';setTranslationSource(answer,e);
+ }
  block.append(el('h3',e.kind==='analysis'?'Study grammatical analysis':e.kind==='compare'?'Study translation':e.kind==='compose'?'An attested Pāli model':e.kind==='build'?'Expected forms for this pattern':'Expected answer'),answer);
  if(selfReviewedExercise(e)){
   block.append(el('p',e.kind==='analysis'?'EBS grammatical analysis · compare your argument and evidence, not just the wording.':e.kind==='compare'?(e.modelCredit||'EBS study rendering')+'; other translations may express the same meaning.':'The cited passage is one model, not the only possible grammatical Pāli expression.','ps-lesson-meta'));

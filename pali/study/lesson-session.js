@@ -1,4 +1,4 @@
-import {normalizeExtended} from './lesson-extended.js?v=course-activity-1';
+import {normalizeExtended} from './lesson-extended.js?v=course-connections-1';
 import {normalizeLessonReview} from './lesson-mastery.js?v=course-activity-1';
 import {reviewClock,normalizeReviewSpacing,migrateReviewSpacing,nextReviewSpacing} from './review-spacing.js?v=course-activity-1';
 // A guided lesson is a local session, not evidence of global skill mastery.
