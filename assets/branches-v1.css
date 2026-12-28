@@ -17,7 +17,7 @@ html body[data-branch]:not([hidden]) .ts-hero+.ts-section{padding-top:1px!import
 html body[data-branch]:not([hidden]) #paper #page-title{border-bottom:0!important;padding-bottom:0!important}
 html body[data-branch]:not([hidden]) :is(
  .article-heading,.directory-intro,.ts-hero,.faq-hero,.world-hero,.themes-heading,.guide-hero,.text-hero,.vocab-hero,.search-intro,.concept-masthead,.home-hero
-):not(.discovery-home .home-hero):not(details .ts-hero)::after,
+):not(.discovery-home .home-hero):not(details .ts-hero):not(.ebs-joined-after)::after,
 html body[data-branch]:not([hidden]) :is(.quotes>p.intro,.hub>h1+p,.pali-language>h1+p,.pg-hero>div>h1+p.lead,
  #paper #subtitle:not(:empty),#page-title:has(+#subtitle:empty),#home>h1+p,
  .chapter>header>h1+p,#vagga-practice>header>h1+p,main>h1:has(+#accountpanel))::after,
@@ -48,3 +48,8 @@ html body[data-branch]:not([hidden]) :is(.quotes>p.intro,.hub>h1+p,.pali-languag
 html body[data-branch]:not([hidden]) :is(.quotes>p.intro,.hub>h1+p,.pali-language>h1+p,.pg-hero>div>h1+p.lead,#paper #subtitle:not(:empty),#page-title:has(+#subtitle:empty),#home>h1+p,.chapter>header>h1+p,#vagga-practice>header>h1+p)+.ebs-research-note:not(.dhp-overview>.ebs-research-note)::after{
  content:""!important;display:block!important;box-sizing:border-box;pointer-events:none;width:100%!important;height:auto!important;aspect-ratio:1774/75;max-width:980px;margin:clamp(6px,.65vw,10px) auto 0!important;background:linear-gradient(var(--ebs-edge,#cfb99a),var(--ebs-edge,#cfb99a)) center / 100% 1px no-repeat!important;mix-blend-mode:multiply
 }
+
+/* Concept directory: the disclosure owns the sole masthead line. The more
+   specific legacy branch selector must not generate a second one. */
+html body[data-branch].concepts-page.wiki-directory .directory-intro:has(>p.ebs-research-note)::after{content:none!important;display:none!important}
+html body[data-branch] .ebs-joined-after.ebs-joined-after.ebs-joined-after.ebs-joined-after::after{content:none!important;display:none!important}
