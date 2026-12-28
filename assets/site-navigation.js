@@ -93,7 +93,7 @@ if (!document.querySelector('link[data-lotus-ink]')) {
     const inner=document.createElement('div');inner.className='ebs-global-inner';
     const links=document.createElement('div');links.className='ebs-global-links';
     // Keep the search panel and the main menu in the same order.
-    import('/assets/white-lotus.js?v=' + ebsPresentationVersion('nav-chevron-4')).then(({siteSections,siteCurrent})=>{
+    import('/assets/white-lotus.js?v=' + ebsPresentationVersion('nav-menu-5')).then(({siteSections,siteCurrent})=>{
       for(const [, ...entries] of siteSections)for(const [href,label] of entries){
         const a=document.createElement('a');a.href=href;a.textContent=href==='/pali/'?'Pāli Language Studies':label;
         links.append(a);
@@ -136,7 +136,7 @@ if (ebsConceptPage) {
 }
 
 // Shared across research pages, collections and the language studio.
-import('/assets/pali-shell.js?v=' + (ebsConceptPage ? ebsTemplateAssetVersion + '-nav-chevron-4' : 'nav-chevron-4')).catch(console.warn);
+import('/assets/pali-shell.js?v=' + (ebsConceptPage ? ebsTemplateAssetVersion + '-nav-menu-5' : 'nav-menu-5')).catch(console.warn);
 
 /* Source quotations: keep citation and translation credit together below the text. */
 function ebsSourceQuoteFooters(){

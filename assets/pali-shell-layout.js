@@ -1,10 +1,11 @@
 // One shared masthead; keep the studio's task-specific navigation and panels.
 const conceptTemplateVersion = document.querySelector('meta[name="ebs-template-version"]')?.content;
 const presentationVersion = fallback => /^[A-Za-z0-9][A-Za-z0-9._-]{0,100}$/.test(conceptTemplateVersion || '') ? conceptTemplateVersion : fallback;
-const {decorate,siteSections,siteCurrent,flower} = await import('./white-lotus.js?v=' + presentationVersion('nav-chevron-4'));
+const {decorate,siteSections,siteCurrent,flower} = await import('./white-lotus.js?v=' + presentationVersion('nav-menu-5'));
 const {mountHeaderTools} = await import('./header-tools.mjs?v=night-art-3');
 const {mountResearchDisclosure} = await import('./research-disclosure.js?v=' + presentationVersion('2'));
 const paths={
+ flower:'M12 19Q3 16 3 8Q9 8 12 14Q15 8 21 8Q21 16 12 19ZM12 14Q8 8 12 3Q16 8 12 14ZM12 19H5M12 19H19',
  wheel:'M12 2a10 10 0 1 1 0 20 10 10 0 1 1 0-20M12 9.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 1 1 0-5M12 2v7.5M12 14.5V22M2 12h7.5M14.5 12H22M5 5l5.2 5.2M13.8 13.8 19 19M5 19l5.2-5.2M13.8 10.2 19 5',
  home:'M3 10 12 3 21 10V21H15V14H9V21H3Z',
  layers:'M2 7 12 2 22 7 12 12ZM2 12 12 17 22 12M2 17 12 22 22 17',
@@ -122,7 +123,7 @@ function mount(){
  }else{
    const link=document.createElement('link');link.rel='stylesheet';link.href=dividerVersion;document.head.append(link);
  }
- const theme=document.createElement('link');theme.rel='stylesheet';theme.href='/assets/white-lotus.css?v=' + presentationVersion('warm-rail-1') + '-nav-chevron-4';document.head.append(theme);
+ const theme=document.createElement('link');theme.rel='stylesheet';theme.href='/assets/white-lotus.css?v=' + presentationVersion('warm-rail-1') + '-nav-menu-5';document.head.append(theme);
  const disclosureHref='/assets/research-disclosure.css?v=' + presentationVersion('1');
  let disclosureStyle=document.querySelector('link[rel="stylesheet"][href="'+disclosureHref+'"]');
  if(!disclosureStyle){disclosureStyle=document.createElement('link');disclosureStyle.rel='stylesheet';disclosureStyle.href=disclosureHref;document.head.append(disclosureStyle);}
@@ -172,7 +173,7 @@ function mount(){
  }
  const toolsMenu=document.createElement('details');
  toolsMenu.className='ps-pali-tools';
- toolsMenu.open=language;
+ toolsMenu.open=false;
  const summary=document.createElement('summary');
  summary.textContent='More Pāli tools';
  toolsMenu.append(summary);
@@ -186,6 +187,7 @@ function mount(){
  }
  for(const [title,...items] of siteSections){
    const group=document.createElement('div');
+   group.className='ps-menu-section'+(title?'':' ps-menu-start');
    if(title){
      group.setAttribute('role','group');group.setAttribute('aria-label',title);
      const h=document.createElement('div');h.className='ps-label';h.append(icon(items[0][2]),title);group.append(h);

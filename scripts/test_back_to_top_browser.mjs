@@ -313,9 +313,9 @@ try{
         console.log(name+' PASS: responsive course support and single visible artwork');
       }
       // The title is shared by the desktop sidebar and the responsive study menu.
-      await waitFor(()=>evaluate("!!document.querySelector('#ps-nav [role=group][aria-label=\\\"Early Buddhism Studies\\\"] .ps-label')"),name+' renamed study group');
-      const heading=await evaluate(`document.querySelector('#ps-nav [role=group][aria-label="Early Buddhism Studies"] .ps-label').textContent.trim()`);
-      assert.equal(heading,'Early Buddhism Studies',name+' study-group label');
+      await waitFor(()=>evaluate("!!document.querySelector('#ps-nav [role=group][aria-label=\\\"Dhamma Studies\\\"] .ps-label')"),name+' renamed study group');
+      const heading=await evaluate(`document.querySelector('#ps-nav [role=group][aria-label="Dhamma Studies"] .ps-label').textContent.trim()`);
+      assert.equal(heading,'Dhamma Studies',name+' study-group label');
       if(mobile){
         const openRect=await evaluate(`document.querySelector('header button[aria-label="Study menu"]').getBoundingClientRect().toJSON()`);
         assert.ok(openRect.width>0&&openRect.height>0,name+' mobile menu trigger');
@@ -327,18 +327,18 @@ try{
         await waitFor(()=>evaluate(`document.body.dataset.panel==='menu' && getComputedStyle(document.getElementById('ps-nav')).display!=='none'`),name+' mobile menu opened');
         await evaluate("document.getElementById('ps-nav').scrollTop=0");
         await waitFor(()=>evaluate(`(()=>{
-          const label=document.querySelector('#ps-nav [role=group][aria-label="Early Buddhism Studies"] .ps-label');
+          const label=document.querySelector('#ps-nav [role=group][aria-label="Dhamma Studies"] .ps-label');
           const r=label.getBoundingClientRect();
           return r.width>0&&r.height>0&&r.y>=0&&r.y+r.height<=innerHeight+1&&label.contains(document.elementFromPoint(r.x+r.width/2,r.y+r.height/2));
         })()`),name+' renamed heading visible in mobile menu');
         const closeRect=await evaluate(`document.querySelector('#ps-nav button[aria-label="Close menu"]').getBoundingClientRect().toJSON()`);
         await touch(closeRect);
         await waitFor(()=>evaluate("document.body.dataset.panel!=='menu'"),name+' mobile menu closed');
-        console.log(name+' '+width+'px PASS: Early Buddhism Studies visible after opening mobile menu');
+        console.log(name+' '+width+'px PASS: Dhamma Studies visible after opening mobile menu');
       }else{
-        assert.ok(await evaluate(`document.querySelector('#ps-nav [role=group][aria-label="Early Buddhism Studies"] .ps-label').getBoundingClientRect().height>0`),name+' desktop study group visible');
+        assert.ok(await evaluate(`document.querySelector('#ps-nav [role=group][aria-label="Dhamma Studies"] .ps-label').getBoundingClientRect().height>0`),name+' desktop study group visible');
         await checkDesktopSidebar(name,width);
-        console.log(name+' '+width+'px PASS: Early Buddhism Studies visible in desktop menu');
+        console.log(name+' '+width+'px PASS: Dhamma Studies visible in desktop menu');
       }
       if(path.includes('/study/anapanasati/')){
         // Only the opt-in Ānāpānasati reading pilot uses nested chapter navigation.

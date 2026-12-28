@@ -5,7 +5,7 @@ import {mkdtemp,readFile,rm} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 const [base='http://127.0.0.1:8765',executable='google-chrome']=process.argv.slice(2);
-const pages=['/','/thematic-studies.html','/concepts.html','/study/sanna/','/study/uposatha/','/study/anapanasati/article.html','/study/jhana/','/texts/sutta-studies.html','/texts/dhamma-path.html','/texts/dhamma-path-guide.html','/texts/dn.html','/texts/an5.57.html','/pali/','/pali/pericopes/','/pali/study/','/voices-of-awakening.html','/buddhas-world.html','/comparative-buddhist-studies.html','/dhammapada-study.html','/going-forth/','/project-guide.html','/rejected-views.html','/history/'];
+const pages=['/','/thematic-studies.html','/concepts.html','/study/sanna/','/study/uposatha/','/study/anapanasati/article.html','/study/jhana/','/texts/sutta-studies.html','/texts/dhamma-path.html','/texts/dhamma-path-guide.html','/texts/dn.html','/texts/an5.57.html','/pali/','/pali/pericopes/','/pali/study/','/voices-of-awakening.html','/buddhas-world.html','/comparative-buddhist-studies.html','/comparative/early-buddhism-and-theravada.html','/ethical-purification-in-early-buddhism.html','/dhammapada-study.html','/going-forth/','/project-guide.html','/rejected-views.html','/history/'];
 const profile=await mkdtemp(join(tmpdir(),'ebs-chevron-'));
 const chrome=spawn(executable,['--headless','--no-sandbox','--disable-gpu','--disable-dev-shm-usage','--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'],{stdio:'ignore'});
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
@@ -24,7 +24,7 @@ try{
    await call('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
    await call('Page.navigate',{url:base+path});
    await until(()=>evaluate('document.readyState==="complete" && document.body.classList.contains("ps-shell") && !!document.querySelector("link[href*=white-lotus]")'),path+' shared shell');
-   for(const width of [1440,390]){
+   for(const width of (path==='/'||path==='/ethical-purification-in-early-buddhism.html'?[1440,390,320]:[1440,390])){
      await call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<600});
      await call('Emulation.setTouchEmulationEnabled',{enabled:width<600,maxTouchPoints:1});
      await sleep(250);
@@ -54,6 +54,45 @@ try{
      assert.deepEqual(state.invalid,[],path+' malformed chevrons at '+width);
      if(path==='/thematic-studies.html'){assert.ok(state.themes.length>=9);assert.ok(state.themes.every(Boolean));}
      console.log(path+' '+width+'px PASS, '+state.total+' navigation cues');
+     const expected=[
+       ['', ['Home','The Early Buddhist Path']],
+       ['Dhamma Studies',['Textual Studies','Concept Studies','Thematic Studies','Research Findings']],
+       ['Texts & History',['Early Buddhist Texts','History of Early Buddhism','Comparative Studies']],
+       ['Reading & Inspiration',['Similes & Metaphors','Voices of Awakening']],
+       ['Pāli Language Studies',['Overview','Guided Course','Sutta Reading','About Pāli']],
+       ['Project',['Project Guide','About EBS']]
+     ];
+     if(width<600){
+       await evaluate('document.querySelector("header button[aria-label=\"Study menu\"]").click()');
+       await until(()=>evaluate('document.body.dataset.panel==="menu" && getComputedStyle(document.getElementById("ps-nav")).display!=="none"'),path+' mobile menu opens');
+     }
+     const nav=await evaluate(`(()=>{
+       const n=document.querySelector('#ps-nav'),r=n.getBoundingClientRect();
+       const groups=[...n.querySelectorAll(':scope > .ps-menu-section')].map(g=>[g.getAttribute('aria-label')||'',[...g.querySelectorAll(':scope > a[data-page]')].map(a=>a.textContent.trim())]);
+       const links=[...n.querySelectorAll(':scope > .ps-menu-section > a[data-page],:scope > .ps-menu-section > .ps-label')].map(a=>{const b=a.getBoundingClientRect();return {text:a.textContent.trim(),x:b.x,right:b.right,h:b.height,link:a.matches('a')}});
+       return {groups,links,visible:r.width>0&&r.height>0,left:r.left,right:r.right,viewport:innerWidth,client:n.clientWidth,scroll:n.scrollWidth,current:n.querySelector('a[aria-current]')?.getAttribute('href'),extra:n.querySelector('.ps-pali-tools')?.open};
+     })()`);
+     assert.deepEqual(nav.groups,expected,path+' consistent global menu');
+     assert.ok(nav.visible&&nav.left>=-1&&nav.right<=nav.viewport+1&&nav.scroll<=nav.client+2,path+' menu fits viewport');
+     assert.ok(nav.links.every(l=>l.h>0&&l.x>=nav.left-1&&l.right<=nav.right+1),path+' menu headings & links fit');
+     if(width<600)assert.ok(nav.links.filter(l=>l.link).every(l=>l.h>=43),path+' mobile link touch targets');
+     if(path.startsWith('/comparative/'))assert.equal(nav.current,'/comparative-buddhist-studies.html',path+' active parent');
+     if(path==='/pali/')assert.equal(nav.extra,false,'Pāli tool list stays collapsed at overview');
+     if(width<600){
+       await evaluate('document.querySelector("#ps-nav button[aria-label=\"Close menu\"]").click()');
+       await until(()=>evaluate('document.body.dataset.panel!=="menu"'),path+' mobile menu closes');
+     }
+     console.log(path+' '+width+'px PASS: all six navigation groups fit; no clipped labels');
+     if(path==='/ethical-purification-in-early-buddhism.html'){
+       const prose=await evaluate(`(()=>{
+         const h=[...document.querySelectorAll('.ts-section>h3')].find(x=>x.textContent.startsWith('Purity is something'));
+         const p=h?.nextElementSibling,s=h&&getComputedStyle(h),t=p&&getComputedStyle(p);
+         return {weight:s?.fontWeight,heading:parseFloat(s?.fontSize),body:parseFloat(t?.fontSize),gap:parseFloat(s?.marginTop),rule:parseFloat(s?.borderTopWidth),readable:p&&p.getBoundingClientRect().width<=innerWidth,list:document.querySelector('.ts-summary-list')?.children.length,takeaway:!!document.querySelector('.ts-summary-takeaway')};
+       })()`);
+       assert.ok(+prose.weight>=600&&prose.heading>prose.body&&prose.gap>=24&&prose.rule>=1&&prose.readable&&prose.list===3&&prose.takeaway,'thematic prose hierarchy '+JSON.stringify(prose));
+       console.log(path+' '+width+'px PASS: readable subheading hierarchy, list and takeaway');
+     }
+
    }
  }
  // Dynamically added links and semantic arrows are handled independently.

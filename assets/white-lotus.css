@@ -404,3 +404,47 @@ body.ps-shell :is(a.theme-entry,.atlas-links>a)>span[aria-hidden=true]{display:n
  body.ps-shell:not(.discovery-home) .wl-rail .wl-group a[href]::after,
  body.ps-shell a .ebs-link-chevron{transition:none}
 }
+
+
+/* Shared site navigation: distinct, open groups without extra boxes. */
+body.ps-shell #ps-nav > .ps-menu-section {margin-inline:0;min-width:0}
+body.ps-shell #ps-nav > .ps-menu-section + .ps-menu-section {
+  border-top:var(--wl-line);margin-top:12px;padding-top:1px;
+}
+body.ps-shell #ps-nav > .ps-menu-section > .ps-label {margin-top:12px;margin-bottom:7px;min-width:0}
+body.ps-shell #ps-nav > .ps-menu-section > .ps-label > .ps-icon {flex:0 0 21px}
+body.ps-shell #ps-nav .ps-menu-start a[data-page="/texts/dhamma-path.html"] {color:var(--ps-gold);font-weight:600}
+body.ps-shell #ps-nav .ps-menu-section a[data-page] {white-space:normal;overflow-wrap:break-word;min-width:0}
+@media(max-width:980px){
+  body.ps-shell #ps-nav > .ps-menu-section + .ps-menu-section {margin-top:9px}
+  body.ps-shell #ps-nav > .ps-menu-section > .ps-label {margin-top:12px;margin-bottom:3px}
+  body.ps-shell #ps-nav .ps-menu-section a[data-page] {font-size:21px;min-height:44px}
+}
+
+/* Readable long study prose: meaningful heading contrast, a comfortable
+   line measure, and breathing room between topics. Do not box quotations,
+   tables, directory cards or other existing editorial components. */
+body.ps-shell:is(.thematic-study-view,.sutta-study-page) .ts-section > h3 {
+  font-size:clamp(23px,2.1vw,30px)!important;
+  font-weight:600!important;line-height:1.2!important;color:var(--ps-gold)!important;
+  max-inline-size:64ch;margin:2.1rem 0 .85rem;
+  padding-top:1rem;border-top:var(--wl-line);text-wrap:balance;
+}
+body.ps-shell:is(.thematic-study-view,.sutta-study-page) .ts-section > h2 + h3 {
+  margin-top:1.1rem;padding-top:0;border-top:0;
+}
+body.ps-shell:is(.thematic-study-view,.sutta-study-page) .ts-section > p:not(.ts-status,.ts-kicker,.ts-summary-takeaway),
+body.ps-shell:is(.thematic-study-view,.sutta-study-page) .ts-section > ul.ts-summary-list {
+  max-inline-size:80ch;line-height:1.72;margin-block-end:1.05em;
+}
+body.ps-shell .ts-section > .ts-summary-list {padding-inline-start:1.4em;margin-block:0 1.15em}
+body.ps-shell .ts-section > .ts-summary-list > li {padding-inline-start:.2em;margin-block:.38em}
+body.ps-shell .ts-section > .ts-summary-takeaway {
+  max-inline-size:80ch;border-inline-start:2px solid var(--ps-gold);
+  padding:.25em 0 .25em 1em;margin-block:1.8rem 1.35rem;line-height:1.72;
+}
+@media(max-width:600px){
+  body.ps-shell:is(.thematic-study-view,.sutta-study-page) .ts-section > h3 {
+    margin-top:1.8rem;padding-top:.85rem;font-size:25px!important;text-wrap:pretty;
+  }
+}
