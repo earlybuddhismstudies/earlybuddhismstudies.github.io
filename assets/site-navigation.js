@@ -136,7 +136,7 @@ if (ebsConceptPage) {
 }
 
 // Shared across research pages, collections and the language studio.
-import('/assets/pali-shell.js?v=' + (ebsConceptPage ? ebsTemplateAssetVersion + '-reading-ink-16' : 'reading-ink-16')).catch(console.warn);
+import('/assets/pali-shell.js?v=' + (ebsConceptPage ? ebsTemplateAssetVersion + '-style-audit-17' : 'style-audit-17')).catch(console.warn);
 
 /* Source quotations: keep citation and translation credit together below the text. */
 function ebsSourceQuoteFooters(){

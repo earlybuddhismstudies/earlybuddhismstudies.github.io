@@ -19,14 +19,22 @@ const globalChange = p => /^assets\/.*\.css$/.test(p) ||
 
 async function plan() {
   const tracked = git('ls-files','-z').split('\0').filter(Boolean).filter(p=>p.endsWith('.html'));
-  const all = [...new Set(tracked.filter(publicPath).map(routeFor))].sort();
+  // Embedded legacy registers and Vinaya sections are loaded inside actual
+  // reading documents. Only explicitly recognized fragment locations qualify.
+  const fragments=[];
+  for(const path of tracked.filter(p=>publicPath(p)&&/^(?:concepts\/[^/]+\.html|themes\/vinaya\/content\/[^/]+\.html)$/.test(p))){
+    const source=await readFile(path,'utf8');
+    if(!/<(?:!doctype\s+html|html\b|head\b|body\b)/i.test(source))fragments.push(path);
+  }
+  const all = [...new Set(tracked.filter(p=>publicPath(p)&&!fragments.includes(p)).map(routeFor))].sort();
   const excluded = tracked.filter(p=>!publicPath(p)).map(path=>({path,reason:'implementation asset, build template or non-public directory'}));
+  excluded.push(...fragments.map(path=>({path,reason:'embedded HTML fragment; audited in its standalone reading host'})));
   const base=process.env.EBS_STYLE_BASE;
   let changed=null;
   if (!process.env.EBS_STYLE_FULL && /^[a-f0-9]{40}$/.test(base||'') && !/^0+$/.test(base)) {
     try { changed=git('diff','--name-only','-z','--diff-filter=AMR',base,'HEAD').split('\0').filter(Boolean); } catch { /* full inventory when the base is unavailable */ }
   }
-  const full=!changed||changed.some(globalChange);
+  const full=!changed||changed.some(p=>globalChange(p)||fragments.includes(p));
   const selected=full?all:[...new Set(changed.filter(publicPath).map(routeFor))].filter(p=>all.includes(p)).sort();
   const shardCount=Math.max(1,Math.min(10,Math.ceil(selected.length/40)));
   const out={commit:git('rev-parse','HEAD').trim(),mode:full?'full':'changed-pages',all,selected,excluded,shardCount,widths,themes:['day','night']};
@@ -49,7 +57,11 @@ function inspect(expectedWidth,night) {
   if(![...document.querySelectorAll('link[rel=stylesheet]')].some(l=>l.href.includes('/assets/white-lotus.css')&&l.sheet))add('shared-stylesheet','White Lotus stylesheet missing or not loaded');
   if(header&&!header.querySelector('[data-ebs-night-toggle]'))add('night-control','Night mode control missing');
   if(root.hasAttribute('data-ebs-night')!==night)add('night-state','Requested theme not applied');
-  if(Math.abs(innerWidth-expectedWidth)>2||root.scrollWidth>expectedWidth+2)add('viewport-overflow','viewport '+innerWidth+', document '+root.scrollWidth+', expected '+expectedWidth);
+  if(Math.abs(innerWidth-expectedWidth)>2||root.scrollWidth>expectedWidth+2){
+    add('viewport-overflow','viewport '+innerWidth+', document '+root.scrollWidth+', expected '+expectedWidth);
+    const offenders=[...document.querySelectorAll('main *')].filter(e=>visible(e)&&e.getBoundingClientRect().right>expectedWidth+2&&!e.closest('.ebs-editorial-table-wrap,.ts-table-wrap,.table-scroll,[style*="overflow-x:auto"]')).sort((a,b)=>b.getBoundingClientRect().right-a.getBoundingClientRect().right);
+    for(const e of offenders.slice(0,6))add('viewport-overflow',label(e)+' right='+Math.round(e.getBoundingClientRect().right)+' width='+Math.round(e.getBoundingClientRect().width)+'; '+(e.textContent||'').trim().slice(0,80));
+  }
   if(main&&visible(main)){const r=main.getBoundingClientRect();if(r.left<-2||r.right>expectedWidth+2)add('reading-width',label(main)+' outside viewport');}
   const cue=s=>s.content==='""'&&s.display!=='none'&&parseFloat(s.borderTopWidth)>0&&parseFloat(s.borderRightWidth)>0;
   for(const a of document.querySelectorAll('a[href]')){
@@ -71,7 +83,7 @@ function inspect(expectedWidth,night) {
     if(tail&&!cues&&!a.closest('pre,code'))add('legacy-chevron',txt);
   }
   const path=location.pathname.replace(/index\.html$/,'');
-  const disclosureExcluded=['/','/account.html','/search.html','/project-guide.html','/about.html'].includes(path)||/^\/pali\/(?:study|vocabulary|inflections)\//.test(path);
+  const disclosureExcluded=['/','/account.html','/search.html','/project-guide.html','/about.html','/owner-workspace.html'].includes(path)||/^\/pali\/(?:study|vocabulary|inflections)\//.test(path);
   const heading=[...document.querySelectorAll('main h1,.home-shell h1,.world-shell h1,.text-shell h1,article h1')].find(e=>visible(e)&&!e.closest('aside,nav,form,dialog'));
   const subSelector='p:not([class],[id]),.ebs-page-subtitle,.subtitle,#subtitle,.article-subtitle,.guide-subtitle,.faq-subtitle,.ts-lead,.concept-description,.history-subtitle,.path-hub-lead,.voices-lead,.lead,.intro,.description,.legacy-description';
   if(heading&&!disclosureExcluded){

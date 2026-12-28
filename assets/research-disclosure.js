@@ -8,7 +8,6 @@ export function mountResearchDisclosure() {
   const path = location.pathname.replace(/index\.html$/, '');
   if (excluded.has(path) || /^\/pali\/(?:study|vocabulary|inflections)\//.test(path)) return null;
   const existing = document.querySelector('[data-ebs-research-note]');
-  if (existing) return existing;
 
   // A preliminary concept may replace its original title during startup.
   // Observe only its readiness attribute, then disconnect immediately.
@@ -31,7 +30,8 @@ export function mountResearchDisclosure() {
   const heading = [...document.querySelectorAll('main h1, .home-shell h1, .world-shell h1, .text-shell h1, article h1')]
     .find(node => !node.closest('aside, nav, form, dialog, [hidden]'));
   if (!heading) return null;
-  const note = document.createElement('p');
+  const note = existing || document.createElement('p');
+  if (!existing) {
   note.className = 'ebs-research-note';
   note.setAttribute('data-ebs-research-note', '');
   note.setAttribute('data-no-pali-lookup', '');
@@ -41,12 +41,13 @@ export function mountResearchDisclosure() {
   link.textContent = label;
   link.setAttribute('aria-label', 'AI-assisted research, not independently expert-reviewed; may contain errors. About our research.');
   note.append(link);
+  }
 
   // The disclosure is part of the title, not a separate section after
   // navigation, status metadata or a hero illustration.
   const subtitleSelector = 'p:not([class],[id]), .ebs-page-subtitle, .subtitle, #subtitle, .article-subtitle, .guide-subtitle, .faq-subtitle, .ts-lead, .concept-description, .history-subtitle, .path-hub-lead, .voices-lead, .lead, .intro, .description, .legacy-description';
   const subtitle = heading.nextElementSibling;
   const anchor = subtitle?.matches(subtitleSelector) && subtitle.textContent.trim() ? subtitle : heading;
-  anchor.after(note);
+  if (anchor.nextElementSibling !== note) anchor.after(note);
   return note;
 }

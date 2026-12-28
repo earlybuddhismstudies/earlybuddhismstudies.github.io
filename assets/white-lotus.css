@@ -903,3 +903,14 @@ html body.ps-shell progress{
 html body.ps-shell progress::-webkit-progress-bar{background:var(--ps-rule,#e8dfcb);border:0;border-radius:4px;box-shadow:none}
 html body.ps-shell progress::-webkit-progress-value{background:var(--ps-gold,#895813);border:0;border-radius:4px}
 html body.ps-shell progress::-moz-progress-bar{background:var(--ps-gold,#895813);border:0;border-radius:4px}
+
+/* Editorial mobile containment, including legacy research registers.
+   Preserve scrollable tables, rather than clipping the document or hiding data. */
+@media(max-width:600px){
+ html body.ps-shell main :is(section,article,details,.concept-view,.study-view,.directory-intro,.thesis-section,.research-meta,.ts-section){min-width:0;max-width:100%;box-sizing:border-box}
+ html body.ps-shell main :is(p,li,td,th,summary,dd,figcaption,blockquote){overflow-wrap:anywhere;min-width:0}
+ html body.ps-shell main :is(p,li,td,th,summary,dd,figcaption,blockquote) a[href]{white-space:normal!important;overflow-wrap:anywhere!important}
+ html body.ps-shell main :is(.ts-table-wrap,.ts-study-table-wrap,.ebs-editorial-table-wrap,.table-scroll,div[style*="overflow-x:auto"],div[style*="overflow-x: auto"]){display:block;box-sizing:border-box;width:100%;max-width:100%;min-width:0;overflow-x:auto}
+ html body.ps-shell main :is(pre,code){max-width:100%;overflow-wrap:anywhere;white-space:pre-wrap}
+ html body.ps-shell main :is(.research-meta,.directory-meta,.ts-section-nav,.ebs-section-nav-list){flex-wrap:wrap;min-width:0;max-width:100%}
+}
