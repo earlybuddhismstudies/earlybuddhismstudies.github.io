@@ -2,7 +2,7 @@
   "concept": "satipatthana",
   "status": "partial",
   "reviewed": "2026-12-28",
-  "scope": "Editorial synthesis of the existing shared Sati–Satipaṭṭhāna research (six core comparative records, linked contextual studies and the bounded SHT 614a/b reading), organized for Satipaṭṭhāna. The two pages share evidence, not independent surveys. No new exhaustive collation or lexical inventory is claimed. Includes the bounded MN 125 Tibetan discourse quotation checked in Derge and Peking. Bounded DN and early Khuddaka candidate-context review and four targeted DĀ clauses, with independent witness limits recorded. Bounded MN candidate-context review and direct targeted Chinese clauses; the frozen core Pāli candidate inventory is now dispositioned, not an exhaustive lexical survey.",
+  "scope": "Editorial synthesis of the existing shared Sati–Satipaṭṭhāna research (six core comparative records, linked contextual studies and the bounded SHT 614a/b reading), organized for Satipaṭṭhāna. The two pages share evidence, not independent surveys. No new exhaustive collation or lexical inventory is claimed. Includes the bounded MN 125 Tibetan discourse quotation checked in Derge and Peking. Bounded DN and early Khuddaka candidate-context review and four targeted DĀ clauses, with independent witness limits recorded. Bounded MN candidate-context review and direct targeted Chinese clauses; the frozen core Pāli candidate inventory is now dispositioned, not an exhaustive lexical survey. Complete bounded review of the received SĀ 605–639 group (25 newly read divisions and ten reused complete readings at same pin); further Chinese and non-Chinese corpus work remains open.",
   "coverage": [
     {
       "tradition": "Pāli Nikāyas and early Khuddaka",
@@ -14,7 +14,7 @@
     {
       "tradition": "Chinese Āgamas",
       "status": "partial",
-      "edition": "Selected MĀ, SĀ, DĀ and EĀ comparisons in existing records and reader. Targeted DĀ 4, 6, 10 and 17 clauses reread. Direct targeted MĀ 163, SĀ 1249, EĀ 49.1 clauses checked.",
+      "edition": "Selected MĀ, SĀ, DĀ and EĀ comparisons in existing records and reader. Targeted DĀ 4, 6, 10 and 17 clauses reread. Direct targeted MĀ 163, SĀ 1249, EĀ 49.1 clauses checked. Complete received SĀ 605–639 group at registered sc-data pin (25 new complete divisions and 10 reused complete readings).",
       "gaps": "Full independent definition and lexical coverage remains open.",
       "evidence": "#satipatthana-cov-1"
     },
@@ -34,9 +34,9 @@
     },
     {
       "tradition": "Other early witnesses",
-      "status": "not-surveyed",
-      "edition": "Dedicated other-Chinese witness register currently has no indexed entries; no independent additional collection survey.",
-      "gaps": "No evidence of absence is inferred from this gap.",
+      "status": "partial",
+      "edition": "SĀ-2 102 and SĀ-3 4 complete received divisions checked in the earlier SN 47 review; other local-only scope-review collections remain open.",
+      "gaps": "No absence inference; other Chinese, Indic and Vinaya coverage remains incomplete.",
       "evidence": "#satipatthana-cov-4"
     }
   ],
@@ -421,6 +421,90 @@
         {
           "label": "MĀ 163, T I 693c23–694a21, Chinese",
           "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ma/ma163.html#t0693c24"
+        }
+      ]
+    },
+    {
+      "id": "def-development-gradual-training",
+      "kind": "explicit",
+      "title": "Development as an integrated gradual training",
+      "summary": "SĀ 636 explicitly answers what developing the four means with the gradual training: hearing, faith, going forth, ethical conduct, pure livelihood, sense restraint, clear comprehension, seclusion, removal of the five hindrances, and the four fields. SĀ 637 abbreviates the same account and adds Pātimokkha discipline and contentment.",
+      "limits": "These Chinese discourses do not continue to a numbered jhāna formula. Earlier mindfulness is present before the four fields; the sequence neither equates satipaṭṭhāna with first jhāna nor prescribes a universal timetable.",
+      "records": [
+        "SAT-SA-20261228"
+      ],
+      "sources": [
+        {
+          "label": "SĀ 636, T II 176a20–b19",
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa601-700/sa636.html#t0176a20"
+        },
+        {
+          "label": "SĀ 637, T II 176b21–27",
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa601-700/sa637.html#t0176b21"
+        },
+        {
+          "label": "SN 47.46:2.4–5, Pāli",
+          "url": "https://suttacentral.net/sn47.46/pli/ms#2.4"
+        }
+      ]
+    },
+    {
+      "id": "def-development-three-modes",
+      "kind": "explicit",
+      "title": "Development through internal, external and both modes",
+      "summary": "SĀ 610 explicitly answers what developing the four means with internal, external and combined contemplation, energetic application, right knowledge and mindfulness, and subduing worldly sorrow. The answer applies to past and future cultivation as well.",
+      "limits": "SN 47.40 gives a distinct explicit answer in terms of arising and vanishing and the path leading to development. Neither formula is to be silently substituted for the other.",
+      "records": [
+        "SAT-SA-20261228"
+      ],
+      "sources": [
+        {
+          "label": "SĀ 610, T II 171b15–23",
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa601-700/sa610.html#t0171b15"
+        },
+        {
+          "label": "SN 47.40:2.1–3.4, Pāli",
+          "url": "https://suttacentral.net/sn47.40/pli/ms#2.1"
+        }
+      ]
+    },
+    {
+      "id": "def-wholesome-mass",
+      "kind": "context",
+      "title": "The whole mass of wholesome qualities",
+      "summary": "SN 47.5 and 47.45, SĀ 611 and SĀ 613 aptly designate the four as a complete mass of wholesome qualities. SĀ 613 contrasts them with the three unwholesome roots and also includes abbreviated alternative unwholesome groups.",
+      "limits": "The contrast is pedagogical, not an exhaustive taxonomy of all wholesome and unwholesome phenomena. SN 47.5 and SĀ 611 name five hindrances on the unwholesome side; SĀ 613 names roots, misconduct, perceptions, thoughts and elements.",
+      "records": [
+        "SAT-SA-20261228"
+      ],
+      "sources": [
+        {
+          "label": "SN 47.5:1–2, Pāli",
+          "url": "https://suttacentral.net/sn47.5/pli/ms#1.3"
+        },
+        {
+          "label": "SĀ 613, T II 171c23–172a07",
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa601-700/sa613.html#t0171c23"
+        }
+      ]
+    },
+    {
+      "id": "def-all-dhammas",
+      "kind": "context",
+      "title": "All dhammas as a contextual designation",
+      "summary": "SĀ 633 uses the designation all dhammas (一切法) for the four establishments in a short standalone discourse.",
+      "limits": "The context does not justify replacing other definitions of all (compare SN 35.23), excluding the other path factors, or deriving a metaphysical theory of reality.",
+      "records": [
+        "SAT-SA-20261228"
+      ],
+      "sources": [
+        {
+          "label": "SĀ 633, T II 175c27–176a01",
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa601-700/sa633.html#t0175c27"
+        },
+        {
+          "label": "SN 35.23, distinct context",
+          "url": "https://suttacentral.net/sn35.23/pli/ms"
         }
       ]
     },
