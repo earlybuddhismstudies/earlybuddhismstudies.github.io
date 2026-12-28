@@ -1,4 +1,5 @@
 import unittest,json
+from pathlib import Path
 from research_memory import events, keys, check_append, name, prepare
 
 class Memory(unittest.TestCase):
@@ -49,6 +50,136 @@ class Memory(unittest.TestCase):
             events(json.dumps(dict(historical, blobs=dict(historical['blobs'], **{'scripts/check-uddana.py':'c'*40}))), {})
         with self.assertRaises(ValueError):
             events(json.dumps(dict(historical, blobs=dict(historical['blobs'], **{'unrelated.py':'c'*40}))), {})
+
+    def historical_parallel_event(self):
+        path = Path(__file__).resolve().parents[1] / '_research-memory/events.jsonl'
+        return next(row for line in path.read_text().splitlines()
+                    if (row := json.loads(line))['id']
+                    == 'ethical-purification-parallel-propagation-20261228')
+
+    def test_exact_parallel_checkpoint_recovered_sources(self):
+        historical = self.historical_parallel_event()
+        raw = json.dumps(historical)
+        recovered = {
+            'themes/vinaya/recognition-and-joy.html': '91aa2ce3f0484f32730c821b71b157635065ebad',
+            'study/dhammavicaya/index.html': 'f9684209ef612ede35104d4dececfa6f23e37eab'
+        }
+        pinned = dict(historical['blobs'], **recovered)
+        derived = events(raw, pinned)[0]
+        self.assertEqual(derived['blobs'], pinned)
+        self.assertEqual(derived['recheck'], [])
+        self.assertEqual({key: derived[key] for key in historical if key != 'blobs'},
+                         {key: value for key, value in historical.items() if key != 'blobs'})
+        self.assertEqual(json.dumps(historical), raw)
+        for path in pinned:
+            for change in ('changed', 'missing'):
+                with self.subTest(path=path, change=change):
+                    current = dict(pinned)
+                    if change == 'changed':
+                        current[path] = 'c'*40
+                    else:
+                        del current[path]
+                    self.assertEqual(events(raw, current)[0]['recheck'], [path])
+        self.assertEqual(events(raw, historical['blobs'])[0]['recheck'], sorted(recovered))
+
+    def test_parallel_checkpoint_repair_requires_complete_historical_record(self):
+        historical = self.historical_parallel_event()
+        changes = {
+            'id': dict(id='unrelated-event'),
+            'revision': dict(revision='a'*40),
+            'kind': dict(kind='conclusion'),
+            'status': dict(status='open'),
+            'pages': dict(pages=list(reversed(historical['pages']))),
+            'source-order': dict(sources=list(reversed(historical['sources']))),
+            'source-anchor': dict(sources=[s.replace('#DVC-S017', '#other')
+                                          for s in historical['sources']]),
+            'extra-source': dict(sources=historical['sources']+['other.html']),
+            'recorded-hash': dict(blobs=dict(historical['blobs'],
+                                            **{'texts/mn117.html': 'c'*40})),
+            'note': dict(note=historical['note']+' Changed.'),
+            'limits': dict(limits=historical['limits']+' Changed.'),
+            'extra-field': dict(unrelated=True)
+        }
+        for label, change in changes.items():
+            with self.subTest(change=label):
+                with self.assertRaises(ValueError):
+                    events(json.dumps(dict(historical, **change)), {})
+
+    def historical_partial_events(self):
+        path = Path(__file__).resolve().parents[1] / '_research-memory/events.jsonl'
+        ids = {
+            'ethical-purification-indic-tibetan-witness-review-20261228',
+            'ethical-purification-additional-tibetan-quotations-20261228'
+        }
+        rows = [row for line in path.read_text().splitlines()
+                if (row := json.loads(line))['id'] in ids]
+        self.assertEqual({row['id'] for row in rows}, ids)
+        return rows
+
+    def test_partial_checkpoints_preserve_scope_and_rechecks(self):
+        expected = {
+            'ethical-purification-indic-tibetan-witness-review-20261228':
+                ('c49904e477f6fed3c83e92c05085c52ea0112916', None),
+            'ethical-purification-additional-tibetan-quotations-20261228':
+                ('f2eb2e8875b5987fca2d4aae5828b98d96c98e19', {
+                    'ethical-purification-in-early-buddhism.html': '65a4b1139982410bec3b89d3de85b0ef32ca2bed',
+                    'texts/mn117.html': '3faf400b4b0878c64b7423baf377f3ac897019ff',
+                    'study/ethical-purification-witness-review.html': '6c28f278256c9edca0f4662a4e214d1bba0f24e2'
+                })
+        }
+        for historical in self.historical_partial_events():
+            with self.subTest(event=historical['id']):
+                revision, recovered = expected[historical['id']]
+                pinned = recovered if recovered is not None else historical['revision_blobs']
+                raw = json.dumps(historical)
+                derived = events(raw, pinned)[0]
+                self.assertEqual(derived['status'], 'open')
+                self.assertEqual(derived['original_status'], 'partial')
+                self.assertEqual(derived['revision'], revision)
+                self.assertEqual(derived['blobs'], pinned)
+                self.assertEqual(derived['sources'], sorted(pinned))
+                self.assertEqual(derived['legacy_source_labels'], historical['sources'])
+                self.assertIn('publication', derived['legacy_source_basis'])
+                self.assertIn('no', derived['legacy_revision_basis'])
+                self.assertEqual(derived['recheck'], [])
+                for key in historical.keys()-{'status', 'sources'}:
+                    self.assertEqual(derived[key], historical[key])
+                self.assertEqual(json.dumps(historical), raw)
+                for path in pinned:
+                    for change in ('changed', 'missing'):
+                        with self.subTest(path=path, change=change):
+                            current = dict(pinned)
+                            if change == 'changed':
+                                current[path] = 'c'*40
+                            else:
+                                del current[path]
+                            self.assertEqual(events(raw, current)[0]['recheck'], [path])
+                self.assertEqual(events(raw, {})[0]['recheck'], sorted(pinned))
+
+    def test_partial_checkpoint_repair_requires_complete_historical_record(self):
+        for historical in self.historical_partial_events():
+            changes = {
+                'id': dict(id='unrelated-event'),
+                'kind': dict(kind='question'),
+                'status-open': dict(status='open'),
+                'status-reviewed': dict(status='reviewed'),
+                'pages': dict(pages=list(reversed(historical['pages']))),
+                'source-order': dict(sources=list(reversed(historical['sources']))),
+                'extra-source': dict(sources=historical['sources']+['other.html']),
+                'note': dict(note=historical['note']+' Changed.'),
+                'limits': dict(limits=historical['limits']+' Changed.'),
+                'revision': dict(revision='a'*40),
+                'original-status': dict(original_status='reviewed')
+            }
+            if 'revision_blobs' in historical:
+                changes['recorded-hash'] = dict(revision_blobs=dict(
+                    historical['revision_blobs'], **{'texts/mn60.html': 'c'*40}))
+            for label, change in changes.items():
+                with self.subTest(event=historical['id'], change=label):
+                    with self.assertRaises((ValueError, KeyError)):
+                        events(json.dumps(dict(historical, **change)), {})
+        with self.assertRaises(ValueError):
+            events(json.dumps(dict(self.row, status='partial')), {})
 
     def test_history(self):
         raw=json.dumps(self.row)+'\n'

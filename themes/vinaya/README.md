@@ -10,7 +10,7 @@ python3 scripts/build-vinaya-study.py --check
 ```
 
 The generator uses only the Python standard library. The first command rebuilds
-the overview and six chapters and checks local targets, local fragments, unique
+the overview and seven chapters and checks local targets, local fragments, unique
 IDs, page headings, and table-header scopes. The second checks that the committed
 pages match the generator without writing files. During a coordinated integration,
 `--skip-links` can temporarily build before related pages receive their new
@@ -66,6 +66,19 @@ navigation are derived from the manifest, with unique page keys and paths.
 Neither a forest exception nor legal independence certifies jhāna or completed
 purification. Earlier Chinese discourse comparisons are reused at their recorded
 scope; the source audit distinguishes new reading from that reuse.
+
+## Further guidance comparison — 28 December 2026
+
+`research/guidance-comparison-review.json` records the subsequent selected
+Mahīśāsaka and Sarvāstivāda original readings. Preserve the difference between
+teacher eligibility, pupil release, and termination of one dependence arrangement.
+The Mahīśāsaka favorable-place allowance expressly retains inward reliance and
+respect; it neither names a forest nor establishes a mutually accepted formal
+relationship. Sarvāstivāda’s post-admission exhortation includes meditation under
+continuing guidance, without certifying a beginner’s attainment. Sanskrit witness
+screening and unreviewed Chinese/Tibetan and Mahāsāṃghika leads are not full readings.
+Apply findings to Going Forth according to its chapter-specific editorial checkpoint;
+source-commentary updates do not by themselves require fictional narrative changes.
 
 ## Rāhula primary-text review, 24 December 2026
 
