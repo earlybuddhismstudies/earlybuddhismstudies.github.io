@@ -178,8 +178,9 @@ try{
          const cards=[...grid.querySelectorAll('a.study-card')];
          const shown=()=>cards.filter(a=>!a.hidden);
          const search=value=>{query.value=value;query.dispatchEvent(new Event('input',{bubbles:true}))};
-         const letter=value=>document.querySelector('#directory-letters [data-letter="'+value+'"]').click();
-         const theme=value=>document.querySelector('#directory-themes [data-theme="'+value+'"]').click();
+         const filter=(id,value)=>{const e=document.getElementById(id);e.value=value;e.dispatchEvent(new Event('change',{bubbles:true}))};
+         const letter=value=>filter('directory-letters',value);
+         const theme=value=>filter('directory-themes',value);
          if(control.checked)control.click();
          search('');letter('All');theme('All themes');
          const initials=()=>{let prior='';return shown().every(a=>{
@@ -216,9 +217,10 @@ try{
          let pageInitials=true;
          if(cards.length>25){document.querySelector('#directory-next').click();pageInitials=initials();document.querySelector('#directory-prev').click()}
          const box=control.parentElement.getBoundingClientRect();
-         return {count:cards.length,detailedInitials,compactInitials,nightInitials,pageInitials,detailed,all,twoFields,fit,sample,found,letters,filtered,glossSearch,persisted,restored,controlFits:box.right<=innerWidth+1&&box.height>=43};
+         const toolbarFits=[query,document.getElementById('directory-themes'),document.getElementById('directory-letters'),control.parentElement].every(e=>{const r=e.getBoundingClientRect();return r.left>=-1&&r.right<=innerWidth+1&&r.height>=43});
+         return {toolbarFits,count:cards.length,detailedInitials,compactInitials,nightInitials,pageInitials,detailed,all,twoFields,fit,sample,found,letters,filtered,glossSearch,persisted,restored,controlFits:box.right<=innerWidth+1&&box.height>=43};
        })()`);
-       assert.ok(result.count>=70&&result.detailedInitials&&result.compactInitials&&result.nightInitials&&result.pageInitials&&result.detailed&&result.all&&result.twoFields&&result.fit&&result.found&&result.letters&&result.filtered&&result.glossSearch&&result.persisted&&result.restored&&result.controlFits,path+' compact concept index '+JSON.stringify(result));
+       assert.ok(result.toolbarFits&&result.count>=70&&result.detailedInitials&&result.compactInitials&&result.nightInitials&&result.pageInitials&&result.detailed&&result.all&&result.twoFields&&result.fit&&result.found&&result.letters&&result.filtered&&result.glossSearch&&result.persisted&&result.restored&&result.controlFits,path+' compact concept index '+JSON.stringify(result));
        assert.deepEqual(result.sample,['Hindrances','Mindfulness of breathing','Joy','Collectedness']);
        console.log(path+' '+width+'px PASS: all '+result.count+' concepts, two fields, alphabet margin, filters, search, pagination and saved display preference');
      }

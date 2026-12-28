@@ -43,14 +43,26 @@
   }
   const themeBox=$('directory-themes');
   const themeNames=['All themes','Ethics & conduct','Mind & meditation','Wisdom & understanding','Dependent arising & experience','Liberation','The gradual path','Protection & recollection'];
-  for(const theme of themeNames){const b=document.createElement('button');b.type='button';b.textContent=theme;b.dataset.theme=theme;b.setAttribute('aria-pressed',String(theme===activeTheme));b.addEventListener('click',()=>{activeTheme=theme;remember('concept.theme',activeTheme);page=0;render()});themeBox?.append(b)}
-  for (const letter of ['All',...letters]) {
-    const button=document.createElement('button');
-    button.type='button';button.textContent=letter;button.dataset.letter=letter;
-    button.setAttribute('aria-pressed',String(letter===active));
-    button.addEventListener('click',()=>{active=letter;remember('concept.letter',active);page=0;render()});
-    $('directory-letters').append(button);
+  // A native select keeps large registers quiet and keyboard/touch friendly.
+  // Existing directory templates with button filters remain supported.
+  const letterBox=$('directory-letters');
+  function mountFilter(box,values,dataKey,selected,onChange){
+    if(!box)return;
+    if(box.tagName==='SELECT'){
+      for(const value of values){const option=document.createElement('option');option.value=value;option.textContent=value==='All'?'All letters':value;box.append(option)}
+      box.value=selected;
+      box.addEventListener('change',()=>onChange(box.value));
+    }else{
+      for(const value of values){const button=document.createElement('button');button.type='button';button.textContent=value;button.dataset[dataKey]=value;button.setAttribute('aria-pressed',String(value===selected));button.addEventListener('click',()=>onChange(value));box.append(button)}
+    }
   }
+  function syncFilter(box,dataKey,selected){
+    if(!box)return;
+    if(box.tagName==='SELECT')box.value=selected;
+    else for(const button of box.children)button.setAttribute('aria-pressed',String(button.dataset[dataKey]===selected));
+  }
+  mountFilter(themeBox,themeNames,'theme',activeTheme,value=>{activeTheme=value;remember('concept.theme',activeTheme);page=0;render()});
+  mountFilter(letterBox,['All',...letters],'letter',active,value=>{active=value;remember('concept.letter',active);page=0;render()});
   function render() {
     const query=normalize($('directory-query').value);
     const matches=entries.filter(e=>(active==='All'||e.key.charAt(0).toUpperCase()===active)&&(activeTheme==='All themes'||e.themes.includes(activeTheme))&&(!query||query.split(/\s+/).every(word=>e.search.includes(word))));
@@ -77,8 +89,8 @@
     $('directory-page').textContent='Page '+(page+1)+' of '+pages;
     $('directory-prev').disabled=page===0;
     $('directory-next').disabled=page>=pages-1;
-    for (const button of $('directory-letters').children) button.setAttribute('aria-pressed',String(button.dataset.letter===active));
-    for(const button of themeBox?.children||[])button.setAttribute('aria-pressed',String(button.dataset.theme===activeTheme));
+    syncFilter(letterBox,'letter',active);
+    syncFilter(themeBox,'theme',activeTheme);
   }
   $('directory-query').addEventListener('input',()=>{page=0;render()});
   $('directory-clear').addEventListener('click',()=>{$('directory-query').value='';active='All';activeTheme='All themes';remember('concept.letter',active);remember('concept.theme',activeTheme);page=0;render();$('directory-query').focus()});
