@@ -14,23 +14,49 @@
 .ep-reader .ep-resources a { display:block; padding:1.1rem; border:1px solid rgba(133,105,66,.35); border-radius:.5rem; text-decoration:none; background:rgba(143,111,66,.06); }
 .ep-reader .ep-resources a span { display:block; margin-top:.5rem; font-size:.9em; line-height:1.5; }
 .ep-reader .ep-resources a:hover { background:rgba(143,111,66,.13); }
-.ep-reader .ep-joy-chain { grid-template-columns:repeat(auto-fit,minmax(98px,1fr)); }
 @media(max-width:600px) {
   .ep-reader .ep-illustration { float:none; width:min(100%,300px); margin:1rem auto; }
   .ep-reader .ep-table th,.ep-reader .ep-table td { padding:.55rem .45rem; }
   .ep-reader .ep-table table { font-size:.87em; }
 }
 
-/* Qualitative pathway diagrams; maintain reading order on narrow screens. */
-.ep-reader .ebs-flow-list { display:flex; flex-direction:column; align-items:stretch; list-style:none; padding:0; margin:.4rem 0 1rem; gap:1.55rem; }
-.ep-reader .ebs-flow-step { position:relative; margin:0; padding:.7rem .75rem; background:rgba(255,255,255,.55); border:1px solid #c9b99b; border-radius:.35rem; text-align:center; min-width:0; }
-.ep-reader .ebs-flow-step:not(:last-child)::after { content:"↓"; position:absolute; color:#8d7653; bottom:-1.45rem; left:50%; transform:translateX(-50%); line-height:1.2; }
-.ep-reader .ebs-flow-label { display:block; font-weight:650; line-height:1.35; }
-.ep-reader .ebs-flow-term { display:block; font-size:.86em; line-height:1.35; margin-top:.3rem; font-style:italic; color:#6b5940; }
-.ep-reader .ebs-flow-figure figcaption { margin:0; font-size:.88em; line-height:1.5; }
-.ep-reader .ep-joy-chain { max-width:32rem; margin-inline:auto; }
-@media(min-width:1050px) {
-  .ep-reader .ebs-flow-short { flex-direction:row; }
-  .ep-reader .ebs-flow-short .ebs-flow-step { flex:1; }
-  .ep-reader .ebs-flow-short .ebs-flow-step:not(:last-child)::after { content:"→"; left:auto; right:-1.35rem; bottom:auto; top:50%; transform:translateY(-50%); }
+/* Reader-study pathways: a compact, independent timeline rather than the
+   site's general analytical-flow component. */
+.ep-pathway {
+  box-sizing:border-box; margin:1.55rem 0 1.8rem; padding:clamp(16px,3vw,27px);
+  border:1px solid rgba(151,123,83,.25); border-radius:10px;
+  background:rgba(151,123,83,.045); color:inherit;
+}
+.ep-pathway .ep-pathway-list {
+  box-sizing:border-box; display:block; list-style:none; padding:0;
+  width:100%; max-width:32rem; margin:0 auto 1rem;
+}
+.ep-pathway .ep-pathway-stage {
+  box-sizing:border-box; position:relative; display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,auto); column-gap:1rem;
+  align-items:baseline; margin:0; padding:8px 0 8px 32px;
+  min-height:42px; background:none; border:0; text-align:left;
+}
+.ep-pathway .ep-pathway-stage::before {
+  content:""; position:absolute; box-sizing:border-box; top:17px; left:5px;
+  width:10px; height:10px; border:1.5px solid #a68e6a;
+  border-radius:50%; background:var(--ebs-paper,#faf7ee); z-index:1;
+}
+.ep-pathway .ep-pathway-stage:not(:last-child)::after {
+  content:""; position:absolute; left:9.5px; top:27px; bottom:-17px;
+  width:1px; background:#c5b599; z-index:0;
+}
+.ep-pathway .ep-pathway-stage:last-child::before {
+  background:#947a50; border-color:#947a50; box-shadow:0 0 0 3px rgba(151,123,83,.13);
+}
+.ep-pathway .ep-pathway-stage:last-child .ep-pathway-label { color:inherit; font-weight:700; }
+.ep-pathway .ep-pathway-label { display:block; font-size:1rem; font-weight:600; line-height:1.4; }
+.ep-pathway .ep-pathway-term { display:block; font-size:.94rem; font-style:italic; font-weight:400; line-height:1.4; }
+.ep-pathway figcaption {
+  border-top:1px solid rgba(151,123,83,.24); padding-top:12px; margin:0;
+  font-size:.84rem; line-height:1.55; text-align:left;
+}
+@media(max-width:440px) {
+  .ep-pathway .ep-pathway-stage { grid-template-columns:minmax(0,1fr); gap:1px; min-height:58px; }
+  .ep-pathway .ep-pathway-term { font-size:.88rem; }
 }
