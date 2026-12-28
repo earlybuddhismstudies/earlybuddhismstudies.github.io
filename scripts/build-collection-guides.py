@@ -32,7 +32,7 @@ def outputs():
         return '<div class="collection-links">' + ''.join(f'<div class="collection-entry"><h3><a href="{link(by[s])}">{esc(by[s]["title"])}</a></h3><p>{esc(by[s]["desc"])}</p></div>' for s in slugs) + '</div>'
     landing_sections=[
         ("orientation","A guide to the early literature", '<p>How did the early teachings come to be organized into the textual collections we know today? What did each collection emphasize, which audiences appear in its discourses, and which older structures may still be discernible?</p><p>This section examines the collections themselves and their historical development. It complements source libraries such as <a href="https://suttacentral.net/discourses">SuttaCentral</a>: we summarize, compare and comment on early material, not republish a complete corpus of originals and translations. The opening guides are introductory, drawing on existing EBS work and attributed comparative scholarship. They are not finished collection-wide research.</p>'),
-        ("history","Formation and transmission", entries(["formation","angas"])),
+        ("history","Formation and transmission", entries(["formation","angas","uddana"])),
         ("collections","The discourse collections", entries(["digha","majjhima","samyutta","anguttara","khuddaka"])),
         ("other","Other early textual evidence", entries(["vinaya","witnesses"])),
         ("research","Comparative collection research",entries(["comparative-collections"])+'<p>Follow the working questions, the evidence needed to test them, and the distinctions between attested textual features and proposed historical reconstruction. See also <a href="/history/">History of Early Buddhism</a> and <a href="/texts/comparative-studies.html">Early Text Comparisons</a>.</p>'),
