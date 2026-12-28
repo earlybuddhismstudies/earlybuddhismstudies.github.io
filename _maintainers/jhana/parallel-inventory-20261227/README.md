@@ -42,3 +42,7 @@ See [the cessation/sensory review batch](review-batch-cessation-senses-20261227.
 ## Continuation: Sanskrit and Vinaya-hosted early discourse units
 
 See [the royal, gradual-training and final-attainment review batch](review-batch-vinaya-royal-20261227.json). Direct review of the Śrāmaṇyaphalasūtra discourse in the Saṅghabhedavastu extends beyond its catalogue subrange to the complete relevant training and attainment sequence. Chinese and Tibetan Mūlasarvāstivāda records are compared for the royal story, the Pukkusa episode and the final attainments. SF 245 editorial restorations, an anomalous digital Sanskrit reading and the divergent Chinese thought-pair formula are preserved as such. SF 102 is collateral with historical eligibility open. SHT leads are locators, not verified manuscript readings. No whole witness or candidate pool is closed by this overlay.
+
+## Continuation: discovery of the path to awakening
+
+See [awakening narrative review](review-batch-awakening-20261228.json). Relevant Pāli, Chinese, digitized Sanskrit and Tibetan D 1 passages reviewed. The Sanskrit Kāyabhāvanāsūtra printed edition remains uncollated. Bounded Vinaya narrative evidence, related discourse units, later-host collateral and unresolved locations have distinct statuses. The original 1,219 candidate pairs remain a discovery inventory; passage review does not close whole discourses.
