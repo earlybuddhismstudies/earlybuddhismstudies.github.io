@@ -136,7 +136,7 @@ if (ebsConceptPage) {
 }
 
 // Shared across research pages, collections and the language studio.
-import('/assets/pali-shell.js?v=' + (ebsConceptPage ? ebsTemplateAssetVersion + '-account-preferences-1' : 'dhp-reading-11-preferences-1')).catch(console.warn);
+import('/assets/pali-shell.js?v=' + (ebsConceptPage ? ebsTemplateAssetVersion + '-participate-13' : 'participate-13')).catch(console.warn);
 
 /* Source quotations: keep citation and translation credit together below the text. */
 function ebsSourceQuoteFooters(){
@@ -160,10 +160,10 @@ if (/^\/study\/[a-z0-9-]+\/(?:index\.html)?$/.test(location.pathname) && documen
 // The two entry points share one browser module instance.
 import('/assets/path-references.js?v=dn4-study-1').catch(console.warn);
 
-// Site-wide community contribution panel, shared across the shell and legacy readers.
-import('/assets/research-feedback.mjs?v=account-inbox-1').catch(console.warn);
-
 }
+
+// Always run even if an older cached navigation entrypoint already mounted the shell.
+import('/assets/research-feedback.mjs?v=participate-13').catch(console.warn);
 
 
 // One source-passage renderer across all editorial page families and dynamic fragments.

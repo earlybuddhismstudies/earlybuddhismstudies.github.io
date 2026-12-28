@@ -25,6 +25,8 @@ try{
    await call('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
    await call('Page.navigate',{url:base+path});
    await until(()=>evaluate('document.readyState==="complete" && document.body.classList.contains("ps-shell") && !!document.querySelector("link[href*=white-lotus]")'),path+' shared shell');
+   await until(()=>evaluate('document.querySelector("#ebs-feedback")?.dataset.accountInbox==="true"'),path+' account-only Participate panel');
+   assert.equal(await evaluate('document.querySelector("#ebs-feedback .ef-submit")?.textContent.trim()'),'Send contribution',path+' must not hand off to GitHub');
    for(const width of (path==='/'||path==='/ethical-purification-in-early-buddhism.html'||path==='/texts/sutta-studies.html'||path==='/concepts.html'||path==='/texts/dhamma-path-guide.html'?[1440,390,320]:[1440,390])){
      await call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<600});
      await call('Emulation.setTouchEmulationEnabled',{enabled:width<600,maxTouchPoints:1});

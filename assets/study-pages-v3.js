@@ -3,5 +3,5 @@
   const declared = document.querySelector('meta[name="ebs-template-version"]')?.content;
   const version = /^[A-Za-z0-9][A-Za-z0-9._-]{0,100}$/.test(declared || '') ? declared : 'concept-magazine-2';
   import(`./study-concept-nav.js?v=${version}`).catch(() => {});
-  import('/assets/site-navigation.js?v=' + version).catch(console.warn);
+  import('/assets/site-navigation.js?v=' + version + '-participate-13').catch(console.warn);
 })();

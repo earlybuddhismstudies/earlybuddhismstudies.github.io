@@ -7,5 +7,5 @@ if (/^\/study\/[a-z0-9-]+\/(?:index\.html)?$/.test(location.pathname) && !docume
 }
 
 /* Mount the shared navigation once; safe when another page script also requests it. */
-import('/assets/site-navigation.js?v=' + version).catch(()=>{});
+import('/assets/site-navigation.js?v=' + version + '-participate-13').catch(()=>{});
 })();

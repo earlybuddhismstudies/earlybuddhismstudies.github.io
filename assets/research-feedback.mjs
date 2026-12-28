@@ -67,7 +67,14 @@ export function contributionPayload(input){
 }
 export function mountParticipate({loadInbox=()=>import('/assets/community-inbox-cloud.mjs?v=1')}={}){
   const existing=document.getElementById('ebs-feedback');
-  if(existing){if(existing.dataset.accountInbox==='true'||existing.querySelector('dialog[open]'))return;existing.remove();}
+  if(existing){
+    if(existing.dataset.accountInbox==='true')return;
+    const open=existing.querySelector('dialog[open]');
+    // A cached legacy dialog might already be open. Do not interrupt a visitor
+    // composing a contribution; replace the stale launcher when it closes.
+    if(open){open.addEventListener('close',()=>mountParticipate({loadInbox}),{once:true});return;}
+    existing.remove();
+  }
   if(document.getElementById('ebs-feedback-launch'))return;
   const sheet=document.createElement('link');sheet.rel='stylesheet';sheet.href='/assets/research-feedback.css?v=3';document.head.append(sheet);
   const wrap=document.createElement('div');wrap.id='ebs-feedback';wrap.dataset.noPaliLookup='';wrap.dataset.accountInbox='true';
