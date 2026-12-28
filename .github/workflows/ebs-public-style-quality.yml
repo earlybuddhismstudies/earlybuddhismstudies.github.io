@@ -1,0 +1,110 @@
+name: EBS public style quality
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**/*.html'
+      - 'assets/**/*.css'
+      - 'assets/**/*.js'
+      - 'assets/**/*.mjs'
+      - 'scripts/**'
+      - '.github/workflows/ebs-public-style-quality.yml'
+  pull_request:
+    paths:
+      - '**/*.html'
+      - 'assets/**/*.css'
+      - 'assets/**/*.js'
+      - 'assets/**/*.mjs'
+      - 'scripts/**'
+      - '.github/workflows/ebs-public-style-quality.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '23 3 * * 1'
+permissions:
+  contents: read
+# Do not cancel the first full audit when other research updates land.
+concurrency:
+  group: ebs-style-quality-${{ github.sha }}
+  cancel-in-progress: false
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Discover all public HTML and select audit scope
+        id: plan
+        env:
+          EBS_STYLE_BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+          EBS_STYLE_FULL: ${{ (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && '1' || '' }}
+        run: node scripts/audit_all_public_styles.mjs plan
+      - uses: actions/upload-artifact@v4
+        with:
+          name: style-plan
+          path: style-plan/plan.json
+          retention-days: 14
+  browser-audit:
+    needs: inventory
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJSON(needs.inventory.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          name: style-plan
+          path: style-plan
+      - name: Refresh cache keys in the isolated audit checkout
+        run: python3 scripts/refresh_navigation_cache.py
+      - name: Render every selected page on desktop and phones in both themes
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 > /tmp/ebs-style-http.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for i in {1..20}; do curl --fail --silent http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
+          node scripts/audit_all_public_styles.mjs audit ${{ matrix.shard }} http://127.0.0.1:8765 google-chrome
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: style-results-${{ matrix.shard }}
+          path: style-results/shard-*.json
+          retention-days: 14
+          if-no-files-found: warn
+  quality-gate:
+    if: always()
+    needs: [inventory, browser-audit]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          name: style-plan
+          path: style-plan
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: style-results-*
+          path: style-results
+          merge-multiple: true
+      - name: Fail if any page deviates or was not examined
+        run: node scripts/audit_all_public_styles.mjs report
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ebs-style-quality-report
+          path: style-results/
+          retention-days: 30

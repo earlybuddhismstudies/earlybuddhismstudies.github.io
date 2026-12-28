@@ -1,0 +1,220 @@
+/* EBS site-wide style quality gate. Public HTML is discovered from Git, not
+   from a maintained list. Reports are machine-readable, with exact routes,
+   widths, themes and rule violations. No network services or AI are needed. */
+import { spawn, execFileSync } from 'node:child_process';
+import { readFile, writeFile, mkdir, mkdtemp, rm, readdir } from 'node:fs/promises';
+import { join } from 'node:path';
+import { tmpdir } from 'node:os';
+
+const args = process.argv.slice(2);
+const widths = [1440,390,320];
+const git = (...a) => execFileSync('git',a,{encoding:'utf8',maxBuffer:32*1024*1024});
+const sleep = n => new Promise(r=>setTimeout(r,n));
+const routeFor = p => '/' + p.replace(/(^|\/)index\.html$/, '$1');
+const publicPath = p => p.endsWith('.html') && !p.split('/').some(s=>s.startsWith('.') || s.startsWith('_') || ['assets','scripts','node_modules'].includes(s));
+const globalChange = p => /^assets\/.*\.css$/.test(p) ||
+  /^assets\/(?:white-lotus|pali-shell(?:-layout)?|site-navigation|site-breadcrumb|research-disclosure|header-tools|concept-article-layout|concept-magazine|study-account|source-passages|pali-lookup|path-references|research-feedback|lotus-ink)\.(?:js|mjs)$/.test(p) ||
+  /^scripts\/.*(?:template|page_factory|layout|build-|refresh_navigation|audit_all_public_styles)/.test(p) ||
+  p === '.github/workflows/ebs-public-style-quality.yml';
+
+async function plan() {
+  const tracked = git('ls-files','-z').split('\0').filter(Boolean).filter(p=>p.endsWith('.html'));
+  const all = [...new Set(tracked.filter(publicPath).map(routeFor))].sort();
+  const excluded = tracked.filter(p=>!publicPath(p)).map(path=>({path,reason:'implementation asset, build template or non-public directory'}));
+  const base=process.env.EBS_STYLE_BASE;
+  let changed=null;
+  if (!process.env.EBS_STYLE_FULL && /^[a-f0-9]{40}$/.test(base||'') && !/^0+$/.test(base)) {
+    try { changed=git('diff','--name-only','-z','--diff-filter=AMR',base,'HEAD').split('\0').filter(Boolean); } catch { /* full inventory when the base is unavailable */ }
+  }
+  const full=!changed||changed.some(globalChange);
+  const selected=full?all:[...new Set(changed.filter(publicPath).map(routeFor))].filter(p=>all.includes(p)).sort();
+  const shardCount=Math.max(1,Math.min(10,Math.ceil(selected.length/40)));
+  const out={commit:git('rev-parse','HEAD').trim(),mode:full?'full':'changed-pages',all,selected,excluded,shardCount,widths,themes:['day','night']};
+  await mkdir('style-plan',{recursive:true});
+  await writeFile('style-plan/plan.json',JSON.stringify(out,null,2));
+  console.log('EBS_STYLE_INVENTORY '+JSON.stringify({publicPages:all.length,selected:selected.length,excluded:excluded.length,mode:out.mode,shards:shardCount}));
+  if(process.env.GITHUB_OUTPUT)await writeFile(process.env.GITHUB_OUTPUT,'matrix='+JSON.stringify(Array.from({length:shardCount},(_,i)=>i))+'\n',{flag:'a'});
+}
+
+function inspect(expectedWidth,night) {
+  const issues=[], metrics={links:0,underlined:0,notes:0,diagrams:0,progress:0,figures:0};
+  const add=(rule,detail)=>{if(issues.filter(x=>x.rule===rule).length<8)issues.push({rule,detail:String(detail).slice(0,240)})};
+  const visible=e=>!!e&&e.getClientRects().length>0&&getComputedStyle(e).visibility!=='hidden'&&!e.closest('[hidden],[aria-hidden="true"]');
+  const label=e=>(e?.id?'#'+e.id:(e?.className?.baseVal||e?.className||e?.tagName||'')).toString().slice(0,100);
+  const ink=e=>getComputedStyle(e);
+  const header=document.querySelector('.ps-head');
+  const root=document.documentElement;
+  const main=document.querySelector('main,.home-shell,article.hub,#paper,.world-shell,.text-shell');
+  if(!document.body.classList.contains('ps-shell')||!header||!document.querySelector('#ps-nav'))add('shared-shell','Shared masthead/navigation missing');
+  if(![...document.querySelectorAll('link[rel=stylesheet]')].some(l=>l.href.includes('/assets/white-lotus.css')&&l.sheet))add('shared-stylesheet','White Lotus stylesheet missing or not loaded');
+  if(header&&!header.querySelector('[data-ebs-night-toggle]'))add('night-control','Night mode control missing');
+  if(root.hasAttribute('data-ebs-night')!==night)add('night-state','Requested theme not applied');
+  if(Math.abs(innerWidth-expectedWidth)>2||root.scrollWidth>expectedWidth+2)add('viewport-overflow','viewport '+innerWidth+', document '+root.scrollWidth+', expected '+expectedWidth);
+  if(main&&visible(main)){const r=main.getBoundingClientRect();if(r.left<-2||r.right>expectedWidth+2)add('reading-width',label(main)+' outside viewport');}
+  const cue=s=>s.content==='""'&&s.display!=='none'&&parseFloat(s.borderTopWidth)>0&&parseFloat(s.borderRightWidth)>0;
+  for(const a of document.querySelectorAll('a[href]')){
+    if(!visible(a))continue;
+    metrics.links++;
+    const style=ink(a), txt=(a.innerText||a.textContent||'').trim();
+    if(style.textDecorationLine.includes('underline')){
+      metrics.underlined++;
+      if(style.textDecorationStyle!=='dotted')add('link-ink',txt+' ('+style.textDecorationStyle+')');
+    }
+    const after=getComputedStyle(a,'::after');
+    let cues=cue(after)?1:0;
+    for(const child of a.querySelectorAll('span,h2,h3,strong')){
+      if(!visible(child)&&!child.classList.contains('ebs-link-chevron'))continue;
+      if(cue(getComputedStyle(child,'::after'))||child.classList.contains('ebs-link-chevron'))cues++;
+    }
+    const tail=/[→›➜⟶»❯]\s*$/.test(txt);
+    if(cues>1||(cues&&tail))add('duplicate-chevron',txt);
+    if(tail&&!cues&&!a.closest('pre,code'))add('legacy-chevron',txt);
+  }
+  const path=location.pathname.replace(/index\.html$/,'');
+  const disclosureExcluded=['/','/account.html','/search.html','/project-guide.html','/about.html'].includes(path)||/^\/pali\/(?:study|vocabulary|inflections)\//.test(path);
+  const heading=[...document.querySelectorAll('main h1,.home-shell h1,.world-shell h1,.text-shell h1,article h1')].find(e=>visible(e)&&!e.closest('aside,nav,form,dialog'));
+  const subSelector='p:not([class],[id]),.ebs-page-subtitle,.subtitle,#subtitle,.article-subtitle,.guide-subtitle,.faq-subtitle,.ts-lead,.concept-description,.history-subtitle,.path-hub-lead,.voices-lead,.lead,.intro,.description,.legacy-description';
+  if(heading&&!disclosureExcluded){
+    const notes=[...document.querySelectorAll('[data-ebs-research-note]')].filter(visible);
+    metrics.notes=notes.length;
+    if(notes.length!==1)add('ai-disclosure-count','Expected one visible title disclosure; got '+notes.length);
+    else {
+      const n=notes[0],prev=n.previousElementSibling;
+      const isSubtitle=prev?.matches(subSelector)&&prev.previousElementSibling===heading;
+      if(prev!==heading&&!isSubtitle)add('ai-disclosure-position','Not immediately after heading/subtitle: '+label(prev));
+      if(isSubtitle&&getComputedStyle(prev,'::after').content!=='none'&&getComputedStyle(prev,'::after').display!=='none')add('ai-disclosure-divider','Separator between subtitle and disclosure');
+      if(!n.querySelector('a[href$="project-guide.html#ai"]'))add('ai-disclosure-link','Project Guide AI disclosure link missing');
+    }
+  }
+  if(heading){
+    const subtitle=heading.nextElementSibling;
+    if(subtitle?.matches('.ebs-page-subtitle,.subtitle,#subtitle,.article-subtitle,.guide-subtitle,.faq-subtitle,.ts-lead,.concept-description,.history-subtitle,.path-hub-lead,.voices-lead,.lead,.legacy-description')&&visible(subtitle)){
+      const style=ink(subtitle);
+      if(style.fontStyle!=='italic'||!/Lotus|Cormorant/i.test(style.fontFamily))add('subtitle-typography',label(subtitle)+': '+style.fontStyle+', '+style.fontFamily);
+    }
+  }
+  for(const e of document.querySelectorAll('progress')){
+    if(!visible(e))continue;metrics.progress++;
+    const s=ink(e);if(s.appearance!=='none'||parseFloat(s.borderTopWidth)>0||parseFloat(s.borderBottomWidth)>0)add('progress-frame',label(e)+' native or double-edged progress frame');
+  }
+  for(const e of document.querySelectorAll('.dhp-study-entry+.dhp-study-entry')){
+    if(!visible(e))continue;const a=ink(e),b=ink(e.previousElementSibling);
+    if(parseFloat(a.borderTopWidth)>0&&parseFloat(b.borderBottomWidth)>0)add('duplicate-divider','Adjacent study links both have a separating border');
+  }
+  for(const e of document.querySelectorAll('figure.ebs-flow-figure,figure.ep-pathway')){
+    if(!visible(e))continue;metrics.diagrams++;
+    const s=ink(e);const parent=ink(e.parentElement);
+    if((s.backgroundColor!=='rgba(0, 0, 0, 0)'&&s.backgroundColor!==parent.backgroundColor)||s.backgroundImage!=='none'||s.boxShadow!=='none')add('diagram-surface',label(e)+' has an enclosing background or shadow');
+  }
+  for(const e of document.querySelectorAll('figure.ebs-illustrated-passage,.ebs-prose-illustrated,.ana-prose-illustrated')){
+    if(!visible(e))continue;metrics.figures++;
+    for(const im of e.querySelectorAll('img')){
+      if(!visible(im))continue;const r=im.getBoundingClientRect(),s=ink(im);
+      if(r.left<-2||r.right>expectedWidth+2)add('illustration-overflow',label(im));
+      if(expectedWidth<600&&s.cssFloat!=='none')add('mobile-illustration-float',label(im));
+    }
+  }
+  return {issues,metrics};
+}
+
+async function audit() {
+  const shard=Number(args[1]||0);
+  const base=args[2]||'http://127.0.0.1:8765';
+  const chromePath=args[3]||'google-chrome';
+  const cfg=JSON.parse(await readFile('style-plan/plan.json','utf8'));
+  const routes=cfg.selected.filter((_,i)=>i%cfg.shardCount===shard);
+  const profile=await mkdtemp(join(tmpdir(),'ebs-all-style-'));
+  const results=[];
+  await mkdir('style-results',{recursive:true});
+  const output='style-results/shard-'+shard+'.json';
+  const browser=spawn(chromePath,['--headless','--no-sandbox','--disable-gpu','--disable-dev-shm-usage','--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'],{stdio:'ignore'});
+  let socket,seq=0;const pending=new Map();
+  async function until(fn,label,ms=12000){const end=Date.now()+ms;while(Date.now()<end){try{const v=await fn();if(v)return v}catch{}await sleep(100)}throw Error(label+' timed out');}
+  try{
+    const port=await until(async()=>(await readFile(join(profile,'DevToolsActivePort'),'utf8')).split('\n')[0],'Chrome');
+    const tabs=await (await fetch('http://127.0.0.1:'+port+'/json/list')).json();
+    socket=new WebSocket(tabs.find(t=>t.type==='page').webSocketDebuggerUrl);
+    await new Promise((ok,no)=>{socket.addEventListener('open',ok,{once:true});socket.addEventListener('error',no,{once:true})});
+    socket.addEventListener('message',e=>{const m=JSON.parse(e.data),p=pending.get(m.id);if(!p)return;pending.delete(m.id);clearTimeout(p.timer);m.error?p.no(Error(m.error.message)):p.ok(m.result)});
+    const call=(method,params={})=>new Promise((ok,no)=>{const id=++seq,timer=setTimeout(()=>{pending.delete(id);no(Error(method+' timeout'))},20000);pending.set(id,{ok,no,timer});socket.send(JSON.stringify({id,method,params}))});
+    const evaluate=async expression=>{const r=await call('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.exception?.description||r.exceptionDetails.text);return r.result.value};
+    await call('Page.enable');
+    for(const route of routes){
+      const cases=[];
+      try{
+        const expected=new URL(route,base).href;
+        await call('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
+        const nav=await call('Page.navigate',{url:expected});
+        if(nav.errorText)throw Error(nav.errorText);
+        await until(()=>evaluate('document.readyState==="interactive"||document.readyState==="complete"'),route+' DOM');
+        await until(()=>evaluate('!!document.body&&document.readyState==="complete"'),route+' load',10000).catch(()=>{});
+        // A genuine redirect is recorded, not silently counted as a page.
+        const actual=await evaluate('location.href');
+        if(new URL(actual).origin!==new URL(base).origin||new URL(actual).pathname!==new URL(expected).pathname){
+          const sourcePath=route.slice(1)+(route.endsWith('/')?'index.html':'');
+          const source=await readFile(sourcePath,'utf8').catch(()=> '');
+          if(/<meta\b[^>]*http-equiv\s*=\s*["']?refresh|(?:window\.)?location\.(?:replace|assign)\s*\(/i.test(source)){
+            results.push({route,redirect:actual,cases:[],issues:[]});continue;
+          }
+          throw Error('Unexpected navigation to '+actual);
+        }
+        await until(()=>evaluate('document.body.classList.contains("ps-shell")&&!!document.querySelector("link[href*=white-lotus]")?.sheet&&document.documentElement.dataset.ebsLayoutReady==="1"'),route+' shared layout',10000).catch(()=>{});
+        await evaluate('Promise.race([document.fonts.ready,new Promise(r=>setTimeout(r,1500))])');
+        for(const width of widths){
+          await call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<600});
+          await call('Emulation.setTouchEmulationEnabled',{enabled:width<600,maxTouchPoints:1});
+          for(const night of [false,true]){
+            await evaluate('(()=>{if(document.documentElement.hasAttribute("data-ebs-night")!=='+night+')document.querySelector("[data-ebs-night-toggle]")?.click()})()');
+            await sleep(120);
+            const state=await evaluate('('+inspect.toString()+')('+width+','+night+')');
+            cases.push({width,theme:night?'night':'day',...state});
+          }
+        }
+        const issues=cases.reduce((n,c)=>n+c.issues.length,0);
+        console.log('EBS_STYLE_PAGE '+JSON.stringify({route,cases:cases.length,issues}));
+        results.push({route,cases});
+      }catch(error){results.push({route,cases,error:String(error.message||error)});console.log('EBS_STYLE_ERROR '+JSON.stringify({route,error:String(error.message||error)}));}
+      finally{await writeFile(output,JSON.stringify({shard,commit:cfg.commit,results},null,2));}
+    }
+    await writeFile(output,JSON.stringify({shard,commit:cfg.commit,results},null,2));
+  }finally{socket?.close();browser.kill();await sleep(300);await rm(profile,{recursive:true,force:true}).catch(()=>{});}
+}
+
+async function report(){
+  const cfg=JSON.parse(await readFile('style-plan/plan.json','utf8'));
+  const files=(await readdir('style-results').catch(()=>[])).filter(f=>/^shard-\d+\.json$/.test(f));
+  const map=new Map();let malformed=0;
+  for(const file of files){const data=JSON.parse(await readFile(join('style-results',file),'utf8'));if(data.commit!==cfg.commit){malformed++;continue;}for(const page of data.results){if(map.has(page.route))malformed++;map.set(page.route,page);}}
+  const missing=cfg.selected.filter(p=>!map.has(p)),failed=[],redirects=[],counts={};
+  let cases=0,passed=0;
+  for(const [route,p] of map){
+    if(p.redirect){redirects.push({route,to:p.redirect});continue;}
+    cases+=p.cases.length;
+    const issues=p.cases.flatMap(c=>c.issues.map(i=>({...i,width:c.width,theme:c.theme})));
+    const combinations=new Set(p.cases.map(c=>c.width+':'+c.theme));
+    if(p.error||p.cases.length!==widths.length*2||widths.some(w=>['day','night'].some(t=>!combinations.has(w+':'+t)))||issues.length){
+      failed.push({route,error:p.error,issues});
+      for(const i of issues)counts[i.rule]=(counts[i.rule]||0)+1;
+    }else passed++;
+  }
+  const result={commit:cfg.commit,mode:cfg.mode,publicPages:cfg.all.length,selected:cfg.selected.length,passed,redirects,excluded:cfg.excluded,failed,missing,malformed,cases,byRule:counts};
+  await writeFile('style-results/report.json',JSON.stringify(result,null,2));
+  const lines=['# EBS public style quality','',
+    'Commit: '+cfg.commit,'Mode: '+cfg.mode,'',
+    '| Public HTML inventory | Selected | Passed | Redirects | Failed | Missing | Viewport/theme cases |','|---:|---:|---:|---:|---:|---:|---:|',
+    '| '+[cfg.all.length,cfg.selected.length,passed,redirects.length,failed.length,missing.length,cases].join(' | ')+' |','',
+    'Widths: 1440, 390 and 320 CSS px, day and night. Full per-route evidence and explicitly excluded implementation files are in the JSON artifacts.','',
+    '## Findings by rule',...Object.entries(counts).sort((a,b)=>b[1]-a[1]).map(([k,v])=>'- '+k+': '+v),'',
+    '## Failed routes (first 80 shown)',...failed.slice(0,80).map(p=>'- '+p.route+': '+(p.error||[...new Set(p.issues.map(i=>i.rule))].join(', ')||'incomplete cases'))];
+  if(missing.length)lines.push('Missing: '+missing.slice(0,30).join(', '));
+  if(malformed)lines.push('Invalid or duplicate shard entries: '+malformed);
+  const summary=lines.join('\n')+'\n';
+  await writeFile('style-results/report.md',summary);
+  if(process.env.GITHUB_STEP_SUMMARY)await writeFile(process.env.GITHUB_STEP_SUMMARY,summary,{flag:'a'});
+  console.log('EBS_STYLE_SUMMARY '+JSON.stringify({inventory:cfg.all.length,selected:cfg.selected.length,passed,failed:failed.length,redirects:redirects.length,missing:missing.length,cases,malformed,byRule:counts}));
+  if(failed.length||missing.length||malformed)process.exitCode=1;
+}
+if(args[0]==='plan')await plan();
+else if(args[0]==='audit')await audit();
+else if(args[0]==='report')await report();
+else throw Error('Usage: audit_all_public_styles.mjs plan|audit|report');
