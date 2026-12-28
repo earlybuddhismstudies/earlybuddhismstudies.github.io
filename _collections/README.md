@@ -22,3 +22,8 @@ Next research tasks: establish collection-level coding schema using the primary-
 ## 28 December 2026 — recitation-summary checkpoint and Vinaya roadmap
 
 The collection-guide programme now explicitly includes recension-by-recension Vinaya contents, structure, comparative mapping and historical formation, without publishing a duplicate text corpus. See the roadmap in the Vinaya guide; coordinate with existing thematic Vinaya studies. Planned rather than completed work. The new uddāna guide records nested Pāli recitation summaries and selected Chinese summary verses. [uddana-evidence-20261228.json](uddana-evidence-20261228.json) includes a checksum-pinned lexical scan and targeted comparisons; replay using `python3 scripts/check-uddana.py --corpus /path/to/corpus.sqlite --t99 /path/to/T02n0099.xml --t100 /path/to/T02n0100.xml`. These counts are not an exhaustive cross-witness inventory. Record ambiguous catchwords and divergent order, and do not conflate summary verses with inspired utterances. No new scheduled AI task.
+
+
+## 28 December 2026 — Dhamma and Vinaya hierarchy
+
+The founder approved discourse collections and Vinaya collections as peer main sections of Early Buddhist Texts, with manuscripts and textual witnesses as a distinct section. The Vinaya overview keeps its established URL and existing anchors, and exposes structure, traditions, comparative study and historical development directly. The historical and comparative roadmap remains planned, not a completed survey. The former landing-page `#other` deep link still resolves to the witness section.
