@@ -18,7 +18,33 @@ if (!document.querySelector('link[data-lotus-ink]')) {
 }
 /* Common navigation, independent of account state; existing breadcrumbs and local TOCs remain. */
 (()=>{'use strict';
+  // Normalize only decorative, explicitly hidden arrow glyphs inside links,
+  // and trailing arrows on identified editorial navigation actions.
+  // Leave source text, diagrams, back arrows and ordinary prose untouched.
+  const navigationAction='a.discovery-action,a.path-hub-action,a.voice-feature-link,a.evidence-button,a.pl-action,.wl-rail .wl-group a,a.theme-entry,.atlas-links>a';
+  const automaticChevron='a.theme-entry,.atlas-links>a,.atlas-section>a.discovery-action,.wl-rail .wl-group a';
+  function decorateLinkChevron(a){
+    if(!a.matches('a[href]'))return;
+    const auto=a.matches(automaticChevron)||(document.body.classList.contains('discovery-home')&&!!a.closest('.home-shell,.wl-rail,.wl-quote'));
+    const marks=[...a.querySelectorAll('span[aria-hidden="true"]')].filter(s=>s.textContent.trim()==='→'||s.classList.contains('ebs-link-chevron'));
+    if(auto){for(const s of marks)s.remove();}
+    else if(marks.length){const [first,...rest]=marks;first.classList.add('ebs-link-chevron');first.textContent='';for(const s of rest)s.remove();}
+    if(a.matches(navigationAction)){
+      const last=a.lastChild;
+      if(last?.nodeType===Node.TEXT_NODE&&/\s*→\s*$/.test(last.textContent)){
+        last.textContent=last.textContent.replace(/\s*→\s*$/,'');
+        if(!auto&&!a.querySelector('.ebs-link-chevron')){const span=document.createElement('span');span.className='ebs-link-chevron';span.setAttribute('aria-hidden','true');a.append(span);}
+      }
+    }
+  }
+  function decorateNavigationArrows(root){
+    if(root.nodeType===Node.ELEMENT_NODE&&root.matches('a[href]'))decorateLinkChevron(root);
+    for(const a of root.querySelectorAll?.('a[href]:has(span[aria-hidden="true"]),'+navigationAction)||[])decorateLinkChevron(a);
+  }
   function mount(){
+    decorateNavigationArrows(document);
+    const chevronObserver=new MutationObserver(records=>{for(const r of records){for(const node of r.addedNodes){if(node.nodeType===Node.ELEMENT_NODE)decorateNavigationArrows(node);}if(r.target.nodeType===Node.ELEMENT_NODE&&r.target.matches('a[href]'))decorateLinkChevron(r.target);}});
+    chevronObserver.observe(document.body,{childList:true,subtree:true});
     for(const a of document.querySelectorAll('a[href="/pali/"],a[href="/pali/index.html"]')){
       if(a.textContent.trim()==='Pāli Language')a.textContent='Pāli Language Studies';
     }
@@ -47,7 +73,7 @@ if (!document.querySelector('link[data-lotus-ink]')) {
     const inner=document.createElement('div');inner.className='ebs-global-inner';
     const links=document.createElement('div');links.className='ebs-global-links';
     // Keep the search panel and the main menu in the same order.
-    import('/assets/white-lotus.js?v=' + ebsPresentationVersion('discovery-chevron-2')).then(({siteSections,siteCurrent})=>{
+    import('/assets/white-lotus.js?v=' + ebsPresentationVersion('nav-chevron-3')).then(({siteSections,siteCurrent})=>{
       for(const [, ...entries] of siteSections)for(const [href,label] of entries){
         const a=document.createElement('a');a.href=href;a.textContent=href==='/pali/'?'Pāli Language Studies':label;
         links.append(a);
@@ -90,7 +116,7 @@ if (ebsConceptPage) {
 }
 
 // Shared across research pages, collections and the language studio.
-import('/assets/pali-shell.js?v=' + (ebsConceptPage ? ebsTemplateAssetVersion + '-night-art-3' : 'night-art-3')).catch(console.warn);
+import('/assets/pali-shell.js?v=' + (ebsConceptPage ? ebsTemplateAssetVersion + '-nav-chevron-3' : 'nav-chevron-3')).catch(console.warn);
 
 /* Source quotations: keep citation and translation credit together below the text. */
 function ebsSourceQuoteFooters(){

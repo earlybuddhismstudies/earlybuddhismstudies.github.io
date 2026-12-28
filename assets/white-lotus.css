@@ -374,3 +374,31 @@ body.ps-shell .ebs-section-nav-list>a:is([hidden],.hidden){display:none!importan
 @media(max-width:640px){
  body.ps-shell .ebs-section-nav>.ebs-section-nav-list{columns:1;}
 }
+
+/* EBS navigation chevrons. The same 8px bronze chevron as the homepage,
+   both for generated directory links and for identified legacy decorative
+   markers. Do not select ordinary textual links or scholarly arrow notation. */
+body.ps-shell :is(a.theme-entry,.atlas-links>a,.atlas-section>a.discovery-action)::after,
+body.ps-shell:not(.discovery-home) .wl-rail .wl-group a[href]::after,
+body.ps-shell a .ebs-link-chevron{
+ content:"";display:inline-block;box-sizing:border-box;width:8px;height:8px;
+ margin-inline:8px 4px;vertical-align:.12em;flex:0 0 8px;
+ border-top:1.25px solid var(--ebs-nav-chevron,#9b8254);
+ border-right:1.25px solid var(--ebs-nav-chevron,#9b8254);
+ transform:rotate(45deg);transition:transform 160ms ease;
+ font-size:0!important;line-height:0!important;
+}
+html[data-ebs-night] body.ps-shell{--ebs-nav-chevron:var(--ps-gold,#e0bb7e)}
+body.ps-shell a.theme-entry>div{flex:1;min-width:0}
+body.ps-shell :is(a.theme-entry,.atlas-links>a,.atlas-section>a.discovery-action)>.ebs-link-chevron,
+body.ps-shell :is(a.theme-entry,.atlas-links>a)>span[aria-hidden=true]{display:none!important}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ body.ps-shell :is(a.theme-entry,.atlas-links>a,.atlas-section>a.discovery-action):is(:hover,:focus-visible)::after,
+ body.ps-shell:not(.discovery-home) .wl-rail .wl-group a:is(:hover,:focus-visible)::after,
+ body.ps-shell a:is(:hover,:focus-visible) .ebs-link-chevron{transform:translateX(3px) rotate(45deg)}
+}
+@media(prefers-reduced-motion:reduce){
+ body.ps-shell :is(a.theme-entry,.atlas-links>a,.atlas-section>a.discovery-action)::after,
+ body.ps-shell:not(.discovery-home) .wl-rail .wl-group a[href]::after,
+ body.ps-shell a .ebs-link-chevron{transition:none}
+}

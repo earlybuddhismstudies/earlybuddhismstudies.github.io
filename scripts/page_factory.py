@@ -554,7 +554,7 @@ def directory_card(request):
         search = escape(' '.join([request['title'], request['subtitle'], *aliases]), quote=True)
         return f'<a class="ts-card" data-discourse="{ident}" data-search="{search}" data-theme="{theme}" href="{href}"><span class="ts-kicker">{label}</span><h3>{title}</h3><p>{summary}</p><span class="ts-action">Read the study →</span></a>'
     label = escape(directory.get('label') or 'Source-based thematic study')
-    return f'<a href="{href}" class="theme-entry"><div><span class="discovery-kicker">{label}</span><h3>{title}</h3><p>{summary}</p></div><span aria-hidden="true">→</span></a>'
+    return f'<a href="{href}" class="theme-entry"><div><span class="discovery-kicker">{label}</span><h3>{title}</h3><p>{summary}</p></div></a>'
 
 
 def insert_directory(source, request):

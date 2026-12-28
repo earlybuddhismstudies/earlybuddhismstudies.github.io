@@ -326,7 +326,7 @@ export function decorate(path,language){
   placeArt();
  }else if(!conceptLanding&&!body.classList.contains('early-path-hub'))rail.append(artwork(art));
  // Discovery layouts (home and collection pages) supply a CSS chevron.
- const railArrow=body.classList.contains('discovery-home')?'':' →';
+ const railArrow=''; // Navigation chevrons are supplied by the common CSS.
  const guide=link('/project-guide.html','Read the project guide'+railArrow);
  if(home){
   rail.append(homeQuote());
