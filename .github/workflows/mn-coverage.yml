@@ -7,6 +7,7 @@ on:
       - 'pali/vocabulary/build-mn-coverage.py'
 permissions:
   contents: write
+  actions: write
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -19,11 +20,18 @@ jobs:
       - run: |
           git clone --depth 1 https://github.com/dangerzig/tipitaka.critical.git /tmp/tipitaka
           python pali/vocabulary/build-mn-coverage.py /tmp/tipitaka/data/texts.rda
-      - run: |
+      - id: publish
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add pali/vocabulary/mn-coverage.json
           if ! git diff --cached --quiet; then
             git commit -m "Generate MN lexical coverage data"
             git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
+      - name: Request content dates after generated vocabulary publication
+        if: steps.publish.outputs.changed == 'true' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run content-update-dates.yml --ref main --repo "$GITHUB_REPOSITORY" -f verify_layout=false

@@ -27,6 +27,11 @@ on:
       - 'assets/research-disclosure.*'
       - '.github/workflows/content-update-dates.yml'
   workflow_dispatch:
+    inputs:
+      verify_layout:
+        description: Run the representative browser layout check
+        type: boolean
+        default: true
 permissions:
   contents: write
   pages: write
@@ -83,8 +88,15 @@ jobs:
         env:
           BEFORE: ${{ github.event.before }}
           EVENT: ${{ github.event_name }}
+          VERIFY_LAYOUT: ${{ inputs.verify_layout }}
         run: |
-          if [ "$EVENT" = workflow_dispatch ] || ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null || ! git diff --quiet "$BEFORE" HEAD -- assets/research-disclosure.js assets/research-disclosure.css scripts/test_content_dates_browser.mjs .github/workflows/content-update-dates.yml; then
+          if [ "$EVENT" = workflow_dispatch ]; then
+            if [ "$VERIFY_LAYOUT" != false ]; then
+              echo "needed=true" >> "$GITHUB_OUTPUT"
+            fi
+            exit 0
+          fi
+          if ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null || ! git diff --quiet "$BEFORE" HEAD -- assets/research-disclosure.js assets/research-disclosure.css scripts/test_content_dates_browser.mjs .github/workflows/content-update-dates.yml; then
             echo "needed=true" >> "$GITHUB_OUTPUT"
           fi
       - name: Verify the discreet date in representative reading layouts

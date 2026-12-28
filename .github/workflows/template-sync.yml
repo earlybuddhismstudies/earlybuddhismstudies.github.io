@@ -265,6 +265,11 @@ jobs:
           published_sha="$(git rev-parse HEAD)"
           echo "sha=$published_sha" >> "$GITHUB_OUTPUT"
           echo "Applied the audited template changes in commit $published_sha." >> "$GITHUB_STEP_SUMMARY"
+      - name: Request content dates after generated study publication
+        if: always() && steps.commit.outputs.sha != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run content-update-dates.yml --ref main --repo "$GITHUB_REPOSITORY" -f verify_layout=false
       - name: Request fresh research artifacts for the template bot commit
         if: always() && steps.commit.outputs.sha != ''
         env:
