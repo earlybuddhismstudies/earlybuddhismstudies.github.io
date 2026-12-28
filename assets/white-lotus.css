@@ -43,7 +43,7 @@ body.ps-shell.wl-language #workspace #paper #page-title{
 body.ps-shell :is(main,.guide-shell,.home-shell,.text-shell,.world-shell,.hub) :is(h2,h3):not(.ps-label){
  font-family:var(--wl-face)!important;font-weight:400!important;letter-spacing:-.015em;line-height:1.2;-webkit-text-stroke:.22px}
 body.wl-site :is(.ts-section,.guide-section,.article-flow,.faq-group,.concept-view) h2{font-size:clamp(27px,2.4vw,38px)!important}
-body.wl-site :is(.ts-section,.article-flow,.guide-section,.concept-view,.faq-answer,.text-shell,.world-shell) :is(p,li):not([class*="meta"],[class*="label"],[class*="kicker"],[class*="caption"]){font-family:Georgia,serif;font-size:max(17px,1em);line-height:1.64}
+body.wl-site :is(.ts-section,.article-flow,.guide-section,.concept-view,.faq-answer,.text-shell,.world-shell) :is(p,li):not([class*="meta"],[class*="label"],[class*="kicker"],[class*="caption"]){font-family:Georgia,serif;font-size:max(18px,1em);line-height:1.64}
 body.wl-site :is(.ts-hero,.faq-hero,.world-hero,.guide-hero,.concept-masthead,.article-heading,.themes-hero){text-align:left!important;padding:0 0 22px!important;margin:0 0 22px!important;background:none!important;border:none!important;border-bottom:var(--wl-line)!important}
 body.wl-site :is(.ts-lead,.article-subtitle,.guide-subtitle,.faq-subtitle),body.ps-shell #paper #subtitle{font:italic 24px/1.35 var(--wl-face)!important;color:var(--ps-soft)}
 body.wl-site :is(.ts-reading-nav,.faq-topics){position:static!important;flex-wrap:wrap}

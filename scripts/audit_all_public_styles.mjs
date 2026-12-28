@@ -105,6 +105,12 @@ function inspect(expectedWidth,night) {
       if(style.fontStyle!=='italic'||!/Lotus|Cormorant/i.test(style.fontFamily))add('subtitle-typography',label(subtitle)+': '+style.fontStyle+', '+style.fontFamily);
     }
   }
+  // Plain reading paragraphs, not captions, navigation, controls or labels.
+  // Audit the shared body-text floor on complete Textual/Thematic studies.
+  for(const p of document.querySelectorAll('body.wl-site .ts-section.study-part > p:not([class],[id])')){
+    if(visible(p)&&p.textContent.trim().length>=80&&parseFloat(ink(p).fontSize)<17.9)
+      add('reading-text-size',label(p)+' is '+ink(p).fontSize+'; ordinary prose must be at least 18px');
+  }
   for(const e of document.querySelectorAll('progress')){
     if(!visible(e))continue;metrics.progress++;
     const s=ink(e);if(s.appearance!=='none'||parseFloat(s.borderTopWidth)>0||parseFloat(s.borderBottomWidth)>0)add('progress-frame',label(e)+' native or double-edged progress frame');
