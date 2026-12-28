@@ -2,6 +2,7 @@
 const conceptTemplateVersion = document.querySelector('meta[name="ebs-template-version"]')?.content;
 const presentationVersion = fallback => /^[A-Za-z0-9][A-Za-z0-9._-]{0,100}$/.test(conceptTemplateVersion || '') ? conceptTemplateVersion : fallback;
 const {decorate,siteSections,siteCurrent,flower} = await import('./white-lotus.js?v=' + presentationVersion('discovery-chevron-2'));
+const {mountHeaderTools} = await import('./header-tools.mjs?v=header-tools-1');
 const {mountResearchDisclosure} = await import('./research-disclosure.js?v=' + presentationVersion('2'));
 const paths={
  wheel:'M12 2a10 10 0 1 1 0 20 10 10 0 1 1 0-20M12 9.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 1 1 0-5M12 2v7.5M12 14.5V22M2 12h7.5M14.5 12H22M5 5l5.2 5.2M13.8 13.8 19 19M5 19l5.2-5.2M13.8 10.2 19 5',
@@ -17,6 +18,7 @@ const paths={
  translate:'M3 8H21L16 3M21 16H3L8 21',
  phones:'M3 15V11A9 9 0 0 1 21 11V15M3 14Q3 12 5 12H7V21H5Q3 21 3 19ZM21 14Q21 12 19 12H17V21H19Q21 21 21 19Z',
  speaker:'M3 9H7L12 4V20L7 15H3ZM16 8Q20 12 16 16M19 5Q25 12 19 19',
+ moon:'M20.9 13.35A9 9 0 1 1 10.65 3.1a7 7 0 0 0 10.25 10.25Z',
  focus:'M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15',
  user:'M16 7a4 4 0 1 1-8 0a4 4 0 1 1 8 0M4 21a8 7 0 0 1 16 0',
  search:'M17 10a7 7 0 1 1-14 0a7 7 0 1 1 14 0M15 15 22 22',
@@ -112,6 +114,7 @@ function mount(){
  if(!existingStyle)document.head.append(style);
  body.classList.add('ps-shell',language?'wl-language':'wl-site');
  if(privateWorkspace)body.dataset.branch='blossom';
+ if(path.startsWith('/essays/'))body.classList.add('ebs-essay-page');
  const dividerVersion='/assets/branches-v1.css?v=' + presentationVersion('plain-line-1');
  const divider=document.querySelector('link[href^="/assets/branches-v1.css"]');
  if(divider){
@@ -135,11 +138,12 @@ function mount(){
  const nav=document.createElement('nav');nav.id='ps-nav';nav.setAttribute('aria-label','Explore EBS');nav.setAttribute('data-no-pali-lookup','');
  const veil=document.createElement('div');veil.id='ps-veil';
  const logo=document.createElement('a');logo.href='/';logo.textContent='Early Buddhism Studies';logo.className='ps-logo';logo.insertAdjacentHTML('afterbegin',flower);
- const openSearch=()=>{if(privateWorkspace)location.assign('/search.html');else toggle('search')};
+ const openSearch=()=>{body.dataset.panel='';headerTools.focus()};
  const menu=action('menu','Study menu',()=>toggle('menu')),search=action('search','Search and site navigation',openSearch),user=action('user','Study account',()=>toggle('account'));
- const focus=action('focus','Focus mode',focusMode);focus.dataset.focusMode='';focus.classList.add('ps-mobile-focus');
- const tools=document.createElement('div');tools.className='ps-icons';tools.append(search,user,focus);
- function restore(){if(!header.contains(logo))header.replaceChildren(menu,logo,tools)}
+ const focus=action('focus','Focus mode',focusMode);focus.dataset.focusMode='';focus.setAttribute('aria-pressed','false');focus.classList.add('ps-mobile-focus');
+ const night=action('moon','Switch to night mode',()=>{});const headerTools=mountHeaderTools(header,night,icon);
+ const tools=document.createElement('div');tools.className='ps-icons';tools.append(user,focus,night);
+ function restore(){if(!header.contains(logo))header.replaceChildren(menu,logo,headerTools.form,tools)}
  restore();new MutationObserver(restore).observe(header,{childList:true});header.classList.add('ps-head');
  menu.classList.add('ps-menu');menu.setAttribute('aria-controls',nav.id);
  const close=action('close','Close menu',()=>toggle(''));close.classList.add('ps-menu');nav.append(close);

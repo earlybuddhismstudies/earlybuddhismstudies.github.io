@@ -1,0 +1,48 @@
+/* Common header tools: always available, also in Focus mode. */
+body.ps-shell>.ps-head .ebs-header-search{position:relative;display:flex;align-items:center;flex:0 1 420px;min-width:120px;max-width:420px;padding:0!important;margin:0 12px!important;border:1px solid var(--ps-rule);border-radius:8px;background:var(--ps-bg);font:14px/1.35 system-ui,sans-serif;box-sizing:border-box}
+body.ps-shell>.ps-head .ebs-header-search input{appearance:none;flex:1;min-width:0;width:100%;height:40px;padding:8px 11px;margin:0;border:0!important;border-radius:8px 0 0 8px;background:transparent;color:var(--ps-fg);font:16px/1.3 system-ui,sans-serif;box-sizing:border-box}
+body.ps-shell>.ps-head .ebs-header-search input::placeholder{color:var(--ps-soft);opacity:1}
+body.ps-shell>.ps-head .ebs-header-search>button{display:flex;align-items:center;justify-content:center;flex:none;width:42px;height:40px;padding:8px!important;margin:0!important;border:0!important;border-radius:0 8px 8px 0;background:transparent!important;color:var(--ps-gold)!important;cursor:pointer}
+.ebs-header-suggestions{position:absolute;top:calc(100% + 6px);left:-1px;right:-1px;max-height:min(65dvh,430px);overflow:auto;overscroll-behavior:contain;background:var(--ps-bg);border:1px solid var(--ps-rule);border-radius:9px;box-shadow:0 12px 30px #24160726;padding:6px;z-index:5}
+body.ps-shell>.ps-head .ebs-header-suggestions a{display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:10px 12px;color:var(--ps-fg)!important;background:none;text-decoration:none!important;border-radius:6px;font:500 15px/1.35 system-ui,sans-serif;white-space:normal;overflow-wrap:anywhere;letter-spacing:0}
+body.ps-shell>.ps-head .ebs-header-suggestions a small{font:12px/1.4 system-ui,sans-serif;color:var(--ps-soft);letter-spacing:0}
+body.ps-shell>.ps-head .ebs-header-suggestions a:is(:hover,[aria-selected=true]){background:var(--ps-light);color:var(--ps-gold)!important}
+body.ps-shell>.ps-head .ebs-header-suggestions a:last-child{border-top:1px solid var(--ps-rule);color:var(--ps-gold)!important}
+.ebs-search-loading{padding:10px 12px;color:var(--ps-soft)}
+.ebs-search-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+html body.ps-shell>.ps-head.ps-head .ps-icons button.ps-action[data-ebs-night-toggle]{display:inline-flex!important}
+html body.ps-shell>.ps-head.ps-head .ps-icons button.ps-action[data-ebs-night-toggle][aria-pressed=true]{color:var(--ps-gold)!important;background:var(--ps-light)!important}
+@media(min-width:981px){body.ps-shell>.ps-head .ps-icons{gap:10px}}
+@media(max-width:980px){
+ html:has(body.ps-shell){scroll-padding-top:126px}
+ body.ps-shell:is(.wl-site,.wl-language){--ps-top:110px!important}
+ body.ps-shell>.ps-head.ps-head{display:grid!important;grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:51px 45px;gap:2px 6px;align-content:center;padding-block:4px!important}
+ body.ps-shell>.ps-head .ps-menu{grid-column:1;grid-row:1}
+ html body.ps-shell>.ps-head.ps-head .ps-logo{grid-column:2;grid-row:1;min-width:0;gap:7px!important;font-size:clamp(17px,4.4vw,25px)!important;margin:0!important}
+ html body.ps-shell>.ps-head.ps-head .ps-logo .flower{width:34px!important;height:33px!important}
+ body.ps-shell>.ps-head .ps-icons{grid-column:3;grid-row:1;gap:2px!important}
+ body.ps-shell>.ps-head .ebs-header-search{grid-column:1/-1;grid-row:2;margin:0!important;max-width:none;min-width:0;width:100%;height:42px}
+ body.ps-shell.ps-focus>.ps-head .ps-logo{grid-column:1/3}
+ body.ps-shell>.ps-head .ps-icons .ps-action{min-width:32px!important;padding:4px!important}
+}
+@media(max-width:390px){html body.ps-shell>.ps-head.ps-head .ps-logo .flower{display:none!important}}
+/* Temporarily unlisted Essays: retain documents and direct URLs. */
+body:not(.ebs-essay-page) a:is([href="/essays"],[href^="/essays/"],[href^="https://earlybuddhismstudies.github.io/essays/"]){display:none!important}
+body:not(.ebs-essay-page) :is(li,section,.discovery-pillar):has(>a:is([href="/essays"],[href^="/essays/"]):only-child){display:none!important}
+/* Warm, low-luminance paper and bronze accents. All changes are opt-in. */
+html[data-ebs-night],html[data-ebs-night] body{
+ color-scheme:dark;--ps-bg:#201e1a!important;--ps-fg:#e9dfcc!important;--ps-soft:#bdb29f!important;--ps-rule:#51483b!important;--ps-gold:#e0bb7e!important;--ps-light:#3c3225!important;
+ --ebs-paper:#201e1a!important;--ebs-ink:#e9dfcc!important;--ebs-heading:#f1e5d1!important;--ebs-muted:#bdb29f!important;--ebs-ochre:#e0bb7e!important;--ebs-hover:#f2d3a0!important;--ebs-accent:#c99b60!important;--ebs-line:#51483b!important;--ebs-edge:#625441!important;--ebs-left-edge:#665642!important;--ebs-control-edge:#77664e!important;--ebs-soft:#302a22!important;--ebs-tint:#29251f!important;--ebs-tint-light:#26231e!important;--ebs-selected:#413426!important;--ebs-panel:#29251f!important;--ebs-note:#302a22!important;--ebs-rail:#24211c!important;--ebs-table-head:#352c22!important;--ebs-focus:#e0bb7e!important;--ebs-link-dots:#c99b60!important;
+ --paper:#201e1a!important;--surface:#26231e!important;--ink:#e9dfcc!important;--muted:#bdb29f!important;--gold:#e0bb7e!important;--forest:#f1e5d1!important;--line:#51483b!important;
+ background:#201e1a!important;color:#e9dfcc!important;
+}
+html[data-ebs-night] body.ps-shell>.ps-head.ps-head,html[data-ebs-night] body.ps-shell #ps-nav,html[data-ebs-night] body.ps-shell .wl-rail,html[data-ebs-night] body.ps-shell #ps-account{background:var(--ps-bg)!important;color:var(--ps-fg)!important;border-color:var(--ps-rule)!important}
+html[data-ebs-night] body.ps-shell :is(main,.wrap,.hub,.wl-rail) :is(h1,h2,h3,h4,h5,p,li,dt,dd,figcaption,blockquote,label,summary){color:var(--ps-fg)!important}
+html[data-ebs-night] body.ps-shell :is(main,.wrap,.hub,.wl-rail) a{color:var(--ps-gold)!important}
+html[data-ebs-night] body.ps-shell :is(main,.wrap,.hub) :is(article,aside,blockquote,table,th,td,details,.ts-source-quote,.ebs-source-passage,.ts-section,.study-card,.theme-entry,.theme-directory,.search-result,.ebs-search-result,.site-search-form,.guide-section,.concept-magazine-chapter,.vocab-panel,.flashcard,.pcGloss,.parallel,.study-breadcrumb,.ts-reading-nav,.concept-masthead,.ts-hero,#contents,#paper,#rail){background:var(--ebs-tint)!important;border-color:var(--ps-rule)!important;color:var(--ps-fg)!important;box-shadow:none!important}
+html[data-ebs-night] body.ps-shell :is(input,textarea,select){background:var(--ebs-tint)!important;color:var(--ps-fg)!important;border-color:var(--ps-rule)!important}
+html[data-ebs-night] body.ps-shell :is(button):not(.ps-action,.correct,.wrong,[aria-pressed=true],.ebs-feedback-launch){color:var(--ps-fg)!important;background-color:var(--ebs-soft)!important;border-color:var(--ps-rule)!important}
+html[data-ebs-night] body.ps-shell :is(.wl-art,img[data-lotus-ink],.branch-twig,.dhamma-path img){mix-blend-mode:normal!important;opacity:.78}
+html[data-ebs-night] body.ps-shell :is(.wl-quote,.home-footer,.home-kicker,.result-kind,.result-related,.search-scope,small){color:var(--ps-soft)!important}
+html[data-ebs-night] body.ps-shell .discovery-primary:before{background:var(--ps-bg)!important}
+html[data-ebs-night] body.ps-shell :is(.ebs-feedback-launch,#ebs-feedback-launch){background:var(--ebs-tint)!important;color:var(--ps-fg)!important;border-color:var(--ps-rule)!important}

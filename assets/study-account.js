@@ -33,6 +33,6 @@ if(document.querySelector('#passage .word,.word-disclosure'))import('./shared-vo
 /* Mount the shared navigation once; safe when another page script also requests it. */
 (() => {
   const declared = document.querySelector('meta[name="ebs-template-version"]')?.content;
-  const version = /^[A-Za-z0-9][A-Za-z0-9._-]{0,100}$/.test(declared || '') ? declared : 'concept-magazine-2';
+  const version = /^[A-Za-z0-9][A-Za-z0-9._-]{0,100}$/.test(declared || '') ? declared : 'header-tools-1';
   import('/assets/site-navigation.js?v=' + version).catch(()=>{});
 })();
