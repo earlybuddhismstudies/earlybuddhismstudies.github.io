@@ -83,6 +83,29 @@ try{
        await until(()=>evaluate('document.body.dataset.panel!=="menu"'),path+' mobile menu closes');
      }
      console.log(path+' '+width+'px PASS: all six navigation groups fit; no clipped labels');
+     const subtitleSelectors={
+       '/concepts.html':'.directory-intro>h1+p','/texts/sutta-studies.html':'.ts-hero>.ts-lead',
+       '/texts/dn.html':'.text-hero>h1+p','/thematic-studies.html':'.themes-heading>h1+p',
+       '/history/':'.history-subtitle','/going-forth/':'.history-subtitle',
+       '/study/anapanasati/article.html':'.ana-magazine-masthead .subtitle',
+       '/study/uposatha/':'.subtitle','/study/jhana/':'.subtitle',
+       '/pali/':'.concept-masthead .concept-description','/texts/dhamma-path.html':'.path-hub-lead',
+       '/voices-of-awakening.html':'.voices-lead','/buddhas-world.html':'.world-hero>h1+p',
+       '/comparative-buddhist-studies.html':'.intro>h1+.lead','/project-guide.html':'.lead',
+       '/rejected-views.html':'.faq-hero>h1+p','/ethical-purification-in-early-buddhism.html':'.ts-hero>h1+p'
+     };
+     if(subtitleSelectors[path]){
+       const selector=subtitleSelectors[path];
+       const subtitle=()=>evaluate(`(()=>{const e=document.querySelector(${JSON.stringify(selector)});if(!e)return null;const s=getComputedStyle(e),r=e.getBoundingClientRect();return {style:s.fontStyle,family:s.fontFamily,size:parseFloat(s.fontSize),weight:s.fontWeight,fit:r.right<=innerWidth+1&&r.left>=-1,color:s.color}})()`);
+       const day=await subtitle();
+       assert.ok(day&&day.style==='italic'&&day.family.includes('Lotus')&&day.size>=21&&day.size<=24&&day.weight==='400'&&day.fit,path+' shared subtitle '+JSON.stringify(day));
+       await evaluate(`document.querySelector('[data-ebs-night-toggle]').click()`);
+       await until(()=>evaluate("document.documentElement.hasAttribute('data-ebs-night')"),path+' subtitle night');
+       const night=await subtitle();
+       assert.ok(night&&night.style==='italic'&&night.family.includes('Lotus')&&night.fit&&night.color!==day.color,path+' night subtitle '+JSON.stringify(night));
+       await evaluate(`document.querySelector('[data-ebs-night-toggle]').click()`);
+       console.log(path+' '+width+'px PASS shared italic page subtitle in both themes');
+     }
      if(path==='/concepts.html'){
        const result=await evaluate(`(()=>{
          const grid=document.querySelector('.study-index-grid'),control=document.querySelector('#concept-compact'),query=document.querySelector('#directory-query'),pagination=document.querySelector('#directory-pagination');
@@ -93,10 +116,20 @@ try{
          const theme=value=>document.querySelector('#directory-themes [data-theme="'+value+'"]').click();
          if(control.checked)control.click();
          search('');letter('All');theme('All themes');
+         const initials=()=>{let prior='';return shown().every(a=>{
+           const expected=a.querySelector('.study-card-title').textContent.normalize('NFD').replace(/\\p{M}/gu,'').trim().charAt(0).toUpperCase();
+           const marker=a.querySelector('.study-card-letter'),first=expected!==prior;prior=expected;
+           if(!marker||marker.hidden===first||marker.textContent!==(first?expected:''))return false;
+           if(!first)return true;
+           const r=marker.getBoundingClientRect(),t=a.querySelector('.study-card-title').getBoundingClientRect(),style=getComputedStyle(marker);
+           return style.display==='block'&&style.fontFamily.includes('Lotus')&&parseFloat(style.fontSize)>=30&&r.left>=-1&&r.right<=t.left+1&&Math.abs(r.top-t.top)<=16;
+         })};
+         const detailedInitials=initials();
          const detailed=shown().length===Math.min(25,cards.length)&&getComputedStyle(shown()[0].querySelector('.study-card-meaning')).display!=='none';
          control.click();
+         const compactInitials=initials();
          const all=shown().length===cards.length&&pagination.hidden;
-         const twoFields=shown().every(a=>a.querySelector('.study-card-compact-meaning')?.textContent&&a.querySelector('.study-card-title')?.textContent&&[...a.children].filter(e=>getComputedStyle(e).display!=='none').map(e=>e.className).join('|')==='study-card-title|study-card-compact-meaning'&&getComputedStyle(a,'::after').content==='none');
+         const twoFields=shown().every(a=>a.querySelector('.study-card-compact-meaning')?.textContent&&a.querySelector('.study-card-title')?.textContent&&[...a.children].filter(e=>!e.classList.contains('study-card-letter')&&getComputedStyle(e).display!=='none').map(e=>e.className).join('|')==='study-card-title|study-card-compact-meaning'&&getComputedStyle(a,'::after').content==='none');
          const fit=shown().every(a=>{
            const r=a.getBoundingClientRect(),t=a.querySelector('.study-card-title').getBoundingClientRect(),g=a.querySelector('.study-card-compact-meaning').getBoundingClientRect();
            return r.left>=-1&&r.right<=innerWidth+1&&r.height>=43&&t.right<=g.left+1&&g.right<=r.right+1&&t.left>=r.left-1;
@@ -104,18 +137,20 @@ try{
          const gloss=key=>cards.find(a=>a.getAttribute('href')==='/study/'+key+'/index.html')?.querySelector('.study-card-compact-meaning')?.textContent;
          const sample=[gloss('nivarana'),gloss('anapanasati'),gloss('piti'),gloss('samadhi')];
          search('nivarana');const found=shown().length===1&&gloss('nivarana')==='Hindrances'&&shown()[0].getAttribute('href').includes('/nivarana/');
-         search('');letter('S');const letters=shown().length>0&&shown().every(a=>a.querySelector('.study-card-title').textContent.toLowerCase().startsWith('s'));
-         letter('All');theme('Ethics & conduct');const filtered=shown().length>0&&shown().length<cards.length&&shown().every(a=>a.dataset.themes.split('|').includes('Ethics & conduct'));
+         search('');letter('S');const letters=initials()&&shown().length>0&&shown().every(a=>a.querySelector('.study-card-title').textContent.toLowerCase().startsWith('s'));
+         letter('All');theme('Ethics & conduct');const filtered=initials()&&shown().length>0&&shown().length<cards.length&&shown().every(a=>a.dataset.themes.split('|').includes('Ethics & conduct'));
          theme('All themes');search('hindrances');const glossSearch=shown().some(a=>a.getAttribute('href').includes('/nivarana/'));
          search('');const persisted=localStorage.getItem('ebs-concept-study-compact')==='true';
          control.click();
-         const restored=shown().length===Math.min(25,cards.length)&&getComputedStyle(shown()[0].querySelector('.study-card-meaning')).display!=='none'&&getComputedStyle(shown()[0].querySelector('.study-card-compact-meaning')).display==='none'&&(cards.length<=25||!pagination.hidden);
+         const restored=initials()&&shown().length===Math.min(25,cards.length)&&getComputedStyle(shown()[0].querySelector('.study-card-meaning')).display!=='none'&&getComputedStyle(shown()[0].querySelector('.study-card-compact-meaning')).display==='none'&&(cards.length<=25||!pagination.hidden);
+         let pageInitials=true;
+         if(cards.length>25){document.querySelector('#directory-next').click();pageInitials=initials();document.querySelector('#directory-prev').click()}
          const box=control.parentElement.getBoundingClientRect();
-         return {count:cards.length,detailed,all,twoFields,fit,sample,found,letters,filtered,glossSearch,persisted,restored,controlFits:box.right<=innerWidth+1&&box.height>=43};
+         return {count:cards.length,detailedInitials,compactInitials,pageInitials,detailed,all,twoFields,fit,sample,found,letters,filtered,glossSearch,persisted,restored,controlFits:box.right<=innerWidth+1&&box.height>=43};
        })()`);
-       assert.ok(result.count>=70&&result.detailed&&result.all&&result.twoFields&&result.fit&&result.found&&result.letters&&result.filtered&&result.glossSearch&&result.persisted&&result.restored&&result.controlFits,path+' compact concept index '+JSON.stringify(result));
+       assert.ok(result.count>=70&&result.detailedInitials&&result.compactInitials&&result.pageInitials&&result.detailed&&result.all&&result.twoFields&&result.fit&&result.found&&result.letters&&result.filtered&&result.glossSearch&&result.persisted&&result.restored&&result.controlFits,path+' compact concept index '+JSON.stringify(result));
        assert.deepEqual(result.sample,['Hindrances','Mindfulness of breathing','Joy','Collectedness']);
-       console.log(path+' '+width+'px PASS: all '+result.count+' concepts, two fields, filters, search, pagination and saved display preference');
+       console.log(path+' '+width+'px PASS: all '+result.count+' concepts, two fields, alphabet margin, filters, search, pagination and saved display preference');
      }
      if(path==='/dhamma-knowledge-map.html'){
        await until(()=>evaluate('!document.querySelector("#km-app").hidden'),path+' interactive map');

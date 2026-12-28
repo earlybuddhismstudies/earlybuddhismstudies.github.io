@@ -1316,3 +1316,16 @@ Editorial replies begin with the exact line `EBS review status: under-investigat
 The [source-context record](https://earlybuddhismstudies.github.io/study/source-context-audit.html#analayo-savl-2023-dec25) documents the review of Anālayo’s *Studies in Āgama and Vinaya Literature*. Its findings are integrated by subject, not published as a separate book-by-book department. Reuse the structured textual-criticism records and research-memory events, while preserving their distinctions between attributed scholarship, original text checked by EBS, and open historical inference.
 
 For abbreviated witnesses record the marker, location of the supplied text and alternatives to abbreviation. Keep no-known-parallel and school-affiliation claims separate from chronology and genealogical independence. Consult the corresponding `AGENTS.md` controls before reusing the MN 111 timing argument, the MĀ 102 missing first formula, the mental-formation variants, or the Vinaya communion distinction. No reading of the book completes the still-pending full primary-witness comparisons.
+
+
+## Page subtitle and concept index typography — 28 December 2026
+
+Use the approved Textual Studies masthead typography for all public reading-page subtitles:
+locally hosted Cormorant Garamond italic (400, responsive 21–24px, muted paper-theme
+colour), centrally in `assets/white-lotus.css`. New pages use `<p class="ebs-page-subtitle">`
+immediately after the main h1; existing semantic subtitle aliases and recognised
+mastheads inherit the same treatment. Do not style ordinary prose, metadata,
+status labels or section headings as subtitles. The Concept Studies register uses
+a narrow unboxed alphabet margin in both detailed and compact modes. The first
+visible item in each diacritic-normalised letter group receives a large serif
+initial; filters and pagination recompute it. No manually maintained letter labels.

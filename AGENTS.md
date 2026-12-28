@@ -389,3 +389,16 @@ Every standalone Pāli quotation with English translation uses one shared source
 
 ## Early Buddhist Texts — collection guides (approved 28 December 2026)
 Maintain `/texts/library.html` as the Early Buddhist Texts department within Textual Studies. Its purpose is collection-level study of content, organization, audiences, literary forms, formation, transmission and comparative history, not reproducing complete originals or translations. Preserve `/texts/catalogue.html`, the DN and MN registers and external primary-source links. Use `_collections/manifest.json` and `scripts/build-collection-guides.py` for the shared, deterministic reader and index; see `_collections/README.md`. Retain explicit coverage limits and distinguish textual observations, scholarly comparison and historical hypotheses. Test audience tendencies, the aṅga classifications and the Saṁyutta/four-truths model against early parallel evidence and counterexamples rather than assuming them. Reuse EBS research memory and corpus tooling; no added scheduled AI tasks. Link the historical guides with History of Early Buddhism and keep original source libraries available.
+
+
+## Page subtitle and concept index typography — 28 December 2026
+
+Use the approved Textual Studies masthead typography for all public reading-page subtitles:
+locally hosted Cormorant Garamond italic (400, responsive 21–24px, muted paper-theme
+colour), centrally in `assets/white-lotus.css`. New pages use `<p class="ebs-page-subtitle">`
+immediately after the main h1; existing semantic subtitle aliases and recognised
+mastheads inherit the same treatment. Do not style ordinary prose, metadata,
+status labels or section headings as subtitles. The Concept Studies register uses
+a narrow unboxed alphabet margin in both detailed and compact modes. The first
+visible item in each diacritic-normalised letter group receives a large serif
+initial; filters and pagination recompute it. No manually maintained letter labels.

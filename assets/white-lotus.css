@@ -545,3 +545,55 @@ body.ps-shell .ts-summary > ul {overflow-wrap:break-word}
     body.ps-shell.wl-site .text-shell .sutta>dl>dd{margin-bottom:.55rem}
   }
 }
+
+
+/* EBS masthead subtitle and alphabetical register standard, 28 December 2026.
+   The same locally hosted Cormorant Garamond italic as Textual Studies.
+   Scope legacy aliases to the title area; ordinary introductory prose,
+   status/metadata, source references, UI hints and subsection headings stay intact. */
+@layer ebs-masthead-typography {
+  body.ps-shell :is(.ebs-page-subtitle,
+    h1 + :is(.ts-lead,.article-subtitle,.guide-subtitle,.faq-subtitle,.history-subtitle,
+      .concept-description,.subtitle,.path-hub-lead,.voices-lead,.lead,.legacy-description),
+    :is(.ts-hero,.faq-hero,.world-hero,.text-hero,.home-hero,.directory-intro,
+        .themes-heading,.vocab-hero,.search-intro,.guide-hero,.history-hero,
+        .article-heading,.concept-masthead,.hub,.discovery-primary,.quotes,
+        .pali-language,.path-hub-intro) > h1 + p:not([class],[id]):not(:has(>a:first-child)),
+    #paper #subtitle
+  ){
+    font-family:var(--wl-face,Lotus,Georgia,serif)!important;
+    font-style:italic!important;font-weight:400!important;
+    font-size:clamp(21px,2.1vw,24px)!important;line-height:1.35!important;
+    color:var(--ps-soft)!important;letter-spacing:normal!important;text-transform:none!important;
+    -webkit-text-stroke:0!important;
+    overflow-wrap:anywhere;max-width:100%;
+  }
+  /* A true independent left margin, not another coloured card or link.
+     The aria-hidden marker is added only to the first visible entry per letter. */
+  body.ps-shell.wiki-directory .study-index-grid.has-alphabet-margin{
+    --alphabet-margin:clamp(38px,4.2vw,56px);
+    padding-inline-start:var(--alphabet-margin)!important;
+    box-sizing:border-box;overflow:visible!important;
+  }
+  body.ps-shell.wiki-directory .has-alphabet-margin .study-card{
+    position:relative;min-width:0;
+  }
+  body.ps-shell.wiki-directory .has-alphabet-margin .study-card .study-card-letter:not([hidden]){
+    display:block!important;position:absolute;inset-inline-start:calc(-1 * var(--alphabet-margin));
+    inset-block-start:12px;width:calc(var(--alphabet-margin) - 6px);
+    font:400 clamp(31px,3.3vw,39px)/1 var(--wl-face,Lotus,Georgia,serif)!important;
+    color:#8d7046!important;letter-spacing:normal;text-align:left;
+    pointer-events:none;user-select:none;
+  }
+  html[data-ebs-night] body.ps-shell.wiki-directory .has-alphabet-margin .study-card-letter{
+    color:#c7a676!important;
+  }
+  body.ps-shell.wiki-directory .has-alphabet-margin.is-compact .study-card-letter:not([hidden]){
+    inset-block-start:8px;
+  }
+  body.ps-shell.wiki-directory .has-alphabet-margin .study-card-letter[hidden]{display:none!important}
+  @media(max-width:480px){
+    body.ps-shell.wiki-directory .study-index-grid.has-alphabet-margin{--alphabet-margin:32px}
+    body.ps-shell.wiki-directory .has-alphabet-margin .study-card .study-card-letter:not([hidden]){font-size:30px!important}
+  }
+}

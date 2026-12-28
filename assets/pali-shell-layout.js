@@ -1,7 +1,7 @@
 // One shared masthead; keep the studio's task-specific navigation and panels.
 const conceptTemplateVersion = document.querySelector('meta[name="ebs-template-version"]')?.content;
 const presentationVersion = fallback => /^[A-Za-z0-9][A-Za-z0-9._-]{0,100}$/.test(conceptTemplateVersion || '') ? conceptTemplateVersion : fallback;
-const {decorate,siteSections,siteCurrent,flower} = await import('./white-lotus.js?v=' + presentationVersion('open-reading-8'));
+const {decorate,siteSections,siteCurrent,flower} = await import('./white-lotus.js?v=' + presentationVersion('masthead-alphabet-9'));
 const {mountHeaderTools} = await import('./header-tools.mjs?v=night-art-3');
 const {mountResearchDisclosure} = await import('./research-disclosure.js?v=' + presentationVersion('2'));
 const paths={
@@ -123,7 +123,7 @@ function mount(){
  }else{
    const link=document.createElement('link');link.rel='stylesheet';link.href=dividerVersion;document.head.append(link);
  }
- const theme=document.createElement('link');theme.rel='stylesheet';theme.href='/assets/white-lotus.css?v=' + presentationVersion('warm-rail-1') + '-open-reading-8';document.head.append(theme);
+ const theme=document.createElement('link');theme.rel='stylesheet';theme.href='/assets/white-lotus.css?v=' + presentationVersion('warm-rail-1') + '-masthead-alphabet-9';document.head.append(theme);
  const disclosureHref='/assets/research-disclosure.css?v=' + presentationVersion('1');
  let disclosureStyle=document.querySelector('link[rel="stylesheet"][href="'+disclosureHref+'"]');
  if(!disclosureStyle){disclosureStyle=document.createElement('link');disclosureStyle.rel='stylesheet';disclosureStyle.href=disclosureHref;document.head.append(disclosureStyle);}

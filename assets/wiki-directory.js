@@ -3,6 +3,8 @@
   const $ = id => document.getElementById(id);
   const grid = document.querySelector('.wiki-directory .study-index-grid');
   if (!grid) return;
+  const compact=$('concept-compact');
+  if(compact)grid.classList.add('has-alphabet-margin');
   const normalize = value => String(value).normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().trim();
   const collator = new Intl.Collator('en',{sensitivity:'base',numeric:true});
   const entries = [...grid.querySelectorAll('a.study-card')].map(node => {
@@ -13,7 +15,9 @@
     compactMeaning.className = 'study-card-compact-meaning';
     compactMeaning.textContent = gloss;
     node.append(compactMeaning);
-    return {node,name,key:normalize(name),search:normalize([name,meaning,gloss,node.dataset.aliases].join(" ")),themes:(node.dataset.themes||"").split("|").filter(Boolean)};
+    const marker=compact?document.createElement('span'):null;
+    if(marker){marker.className='study-card-letter';marker.setAttribute('aria-hidden','true');marker.hidden=true;node.append(marker)}
+    return {node,name,marker,key:normalize(name),search:normalize([name,meaning,gloss,node.dataset.aliases].join(" ")),themes:(node.dataset.themes||"").split("|").filter(Boolean)};
   }).sort((a,b)=>collator.compare(a.name,b.name));
   entries.forEach(entry=>grid.append(entry.node));
   const count = document.querySelector('.directory-meta strong');
@@ -23,7 +27,6 @@
   if(total&&totals.every(Boolean))total.textContent=totals.reduce((sum,m)=>sum+Number(m[1].replace(/,/g,'')),0).toLocaleString('en')+' register entries';
   const letters = [...new Set(entries.map(e=>e.key.charAt(0).toUpperCase()).filter(Boolean))].sort();
   const size=25;let active='All',activeTheme='All themes',page=0;
-  const compact=$('concept-compact');
   if(compact){
     try{compact.checked=localStorage.getItem('ebs-concept-study-compact')==='true'}catch(_){}
     grid.classList.toggle('is-compact',compact.checked);
@@ -51,7 +54,16 @@
     const pages=Math.max(1,Math.ceil(matches.length/pageSize));
     page=Math.max(0,Math.min(page,pages-1));
     const visible=new Set(matches.slice(page*pageSize,(page+1)*pageSize).map(e=>e.node));
-    for(const e of entries)e.node.hidden=!visible.has(e.node);
+    let previousLetter='';
+    for(const e of entries){
+      const shown=visible.has(e.node);e.node.hidden=!shown;
+      if(e.marker){
+        const initial=e.key.charAt(0).toUpperCase();
+        const first=shown&&initial!==previousLetter;
+        e.marker.hidden=!first;e.marker.textContent=first?initial:'';
+        if(shown)previousLetter=initial;
+      }
+    }
     grid.hidden=!matches.length;
     $('directory-empty').hidden=!!matches.length;
     $('directory-clear').hidden=!query&&active==='All'&&activeTheme==='All themes';
