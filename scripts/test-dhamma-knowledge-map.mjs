@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {indexData,related,initialState} from '../assets/dhamma-knowledge-map.mjs';
+const data=JSON.parse(await readFile(new URL('../assets/dhamma-knowledge-map.json',import.meta.url)));
+const index=indexData(data);
+assert.equal(initialState(index,'').concept,'pamojja');
+assert.deepEqual(new Set(related(index,'pamojja').map(e=>e.id)),new Set(['avippa-pamojja','nivarana-pamojja','anussati-pamojja','pamojja-piti']));
+assert.deepEqual(related(index,'pamojja','ethics').map(e=>e.id),['avippa-pamojja','pamojja-piti']);
+assert.equal(related(index,'panna','wisdom')[0].type,'reciprocal');
+assert.equal(related(index,'samadhi','hindrances').find(e=>e.to==='jhana').type,'continuation');
+assert.equal(related(index,'samadhi','immeasurables').find(e=>e.to==='brahmavihara').type,'continuation');
+assert.deepEqual(initialState(index,'?concept=panna&route=wisdom&edge=sila-panna'),{concept:'panna',route:'wisdom',edge:'sila-panna'});
+assert.equal(initialState(index,'?concept=unknown').concept,'pamojja');
+assert.equal(initialState(index,'?concept=panna&route=ethics').concept,'sila');
+assert.equal(initialState(index,'?concept=sila&route=ethics&edge=sila-panna').edge,'sila-avippa');
+assert.throws(()=>indexData({...data,edges:[...data.edges,{...data.edges[0]}]}),/Invalid map IDs/);
+assert.throws(()=>indexData({...data,edges:data.edges.filter(e=>e.id!=='sila-avippa')}),/Invalid map formulation/);
+console.log('Knowledge map model checks passed');

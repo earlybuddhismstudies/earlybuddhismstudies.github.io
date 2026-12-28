@@ -1,0 +1,521 @@
+{
+  "schema": 1,
+  "nodes": [
+    {
+      "id": "sila",
+      "term": "Sīla",
+      "label": "Ethical conduct",
+      "definition": "Conduct examined, corrected and cultivated through bodily, verbal and mental action; not merely an inward feeling of innocence.",
+      "definitionRefs": "AN 10.2:1.1–3 · MN 61",
+      "href": "/study/sila/index.html",
+      "definitions": "/study/sila/index.html#definitions"
+    },
+    {
+      "id": "avippatisara",
+      "term": "Avippaṭisāra",
+      "label": "Freedom from regret",
+      "definition": "Non-regret grounded in wholesome conduct. The texts distinguish it from ignoring a fault that needs correction.",
+      "definitionRefs": "AN 10.2:1.3–6 · AN 5.167",
+      "href": "/study/avippatisara/index.html",
+      "definitions": "/study/avippatisara/index.html#definitions"
+    },
+    {
+      "id": "pamojja",
+      "term": "Pāmojja",
+      "label": "Gladness",
+      "definition": "Gladness arising in contexts including non-regret, recollection and recognition of the abandonment of unskillful qualities; not a single exclusive technical definition.",
+      "definitionRefs": "AN 10.2:1.4–9 · DN 2:74.4",
+      "href": "/study/pamojja/index.html",
+      "definitions": "/study/pamojja/index.html#definitions"
+    },
+    {
+      "id": "piti",
+      "term": "Pīti",
+      "label": "Rapture / joy",
+      "definition": "Joy or rapture, whose sources and kinds differ; in the gladness sequence it supports bodily settling.",
+      "definitionRefs": "SN 36.31 · DN 2:74.4",
+      "href": "/study/piti/index.html",
+      "definitions": "/study/piti/index.html#definitions"
+    },
+    {
+      "id": "passaddhi",
+      "term": "Passaddhi",
+      "label": "Calming",
+      "definition": "Bodily and mental settling; the two are expressly named in the awakening-factor formulation. In the gladness sequence the body settles.",
+      "definitionRefs": "SN 46.52:14.1 · SĀ 713 · DN 2:74.4",
+      "href": "/study/passaddhi/index.html",
+      "definitions": "/study/passaddhi/index.html#definitions"
+    },
+    {
+      "id": "sukha",
+      "term": "Sukha",
+      "label": "Pleasure / ease",
+      "definition": "Pleasant experience, or more broadly well-being; the texts distinguish sensual pleasure, pleasure born of seclusion and other forms of happiness.",
+      "definitionRefs": "SN 36.31 · AN 10.2:1.13–18",
+      "href": "/study/sukha/index.html",
+      "definitions": "/study/sukha/index.html#definitions"
+    },
+    {
+      "id": "samadhi",
+      "term": "Samādhi",
+      "label": "Collectedness",
+      "definition": "The gathered, steady or unified mind. Its degree and function depend on context; samādhi is not automatically a numbered jhāna.",
+      "definitionRefs": "MN 44:12.2 · MĀ 210 · AN 10.2:1.16–18",
+      "href": "/study/samadhi/index.html",
+      "definitions": "/study/samadhi/index.html#definitions"
+    },
+    {
+      "id": "nivarana",
+      "term": "Nīvaraṇa",
+      "label": "Hindrances",
+      "definition": "The five obstacles: sensual desire, ill will, dullness and drowsiness, restlessness and remorse, and doubt. The mapped relation concerns recognizing their abandonment.",
+      "definitionRefs": "DN 2:68–74 · AN 9.64:1.1",
+      "href": "/study/nivarana/index.html",
+      "definitions": "/study/nivarana/index.html#definitions"
+    },
+    {
+      "id": "anussati",
+      "term": "Anussati",
+      "label": "Recollection",
+      "definition": "Bringing meaningful qualities or teachings to mind. The six recollections include one's own ethical conduct and generosity.",
+      "definitionRefs": "AN 6.10 · SĀ 931 · SĀ² 156",
+      "href": "/study/anussati/index.html",
+      "definitions": "/study/anussati/index.html#definitions"
+    },
+    {
+      "id": "panna",
+      "term": "Paññā",
+      "label": "Wisdom / discernment",
+      "definition": "Understanding suffering, its origin, cessation and the path, among other contextual characterizations; not interchangeable with consciousness.",
+      "definitionRefs": "MN 43 · MĀ 211 · DN 4:22.1",
+      "href": "/study/panna/index.html",
+      "definitions": "/study/panna/index.html#definitions"
+    },
+    {
+      "id": "jhana",
+      "term": "Jhāna",
+      "label": "Jhāna",
+      "definition": "The four progressively refined dwellings, beginning with seclusion from sensuality and unskillful qualities; their distinct factors are described in the early texts.",
+      "definitionRefs": "DN 2:75–82",
+      "href": "/study/jhana/index.html",
+      "definitions": "/study/jhana/index.html#definitions"
+    },
+    {
+      "id": "brahmavihara",
+      "term": "Brahmavihāra",
+      "label": "Immeasurable attitudes",
+      "definition": "Goodwill, compassion, appreciative joy and equanimity, cultivated in boundless pervasion of the directions.",
+      "definitionRefs": "DN 13:76–82 · MN 52",
+      "href": "/study/brahmavihara/index.html",
+      "definitions": "/study/brahmavihara/index.html#definitions"
+    }
+  ],
+  "edges": [
+    {
+      "id": "sila-avippa",
+      "from": "sila",
+      "to": "avippatisara",
+      "type": "conditional",
+      "statement": "Good conduct supports freedom from regret.",
+      "limit": "Not all absence of regret indicates virtuous conduct.",
+      "sources": [
+        "an10"
+      ],
+      "references": {
+        "an10": {
+          "label": "AN 10.2:1.1–3",
+          "href": "https://suttacentral.net/an10.2/pli/ms#1.1"
+        }
+      }
+    },
+    {
+      "id": "avippa-pamojja",
+      "from": "avippatisara",
+      "to": "pamojja",
+      "type": "conditional",
+      "statement": "Freedom from regret supports gladness.",
+      "limit": "The refrain concerns not needing to will the next result, not a ban on all intention.",
+      "sources": [
+        "an10"
+      ],
+      "references": {
+        "an10": {
+          "label": "AN 10.2:1.4–6",
+          "href": "https://suttacentral.net/an10.2/pli/ms#1.4"
+        }
+      }
+    },
+    {
+      "id": "nivarana-pamojja",
+      "from": "nivarana",
+      "to": "pamojja",
+      "type": "conditional",
+      "statement": "Recognizing the five hindrances abandoned supports gladness.",
+      "limit": "The condition is their recognized abandonment, not the presence of hindrances or a claim that they have been permanently eradicated.",
+      "sources": [
+        "dn2",
+        "dn13"
+      ],
+      "references": {
+        "dn2": {
+          "label": "DN 2:74.4",
+          "href": "https://suttacentral.net/dn2/pli/ms#74.4"
+        },
+        "dn13": {
+          "label": "DN 13:40–75.4",
+          "href": "https://suttacentral.net/dn13/pli/ms#40-75.4"
+        }
+      }
+    },
+    {
+      "id": "anussati-pamojja",
+      "from": "anussati",
+      "to": "pamojja",
+      "type": "condensed",
+      "statement": "Recollecting meaningful qualities can support gladness.",
+      "limit": "The discourse includes the mind becoming upright and inspiration connected with meaning and Dhamma. Intermediate details are omitted on this map.",
+      "sources": [
+        "an6"
+      ],
+      "references": {
+        "an6": {
+          "label": "AN 6.10:2.4–7",
+          "href": "https://suttacentral.net/an6.10/pli/ms#2.4"
+        }
+      }
+    },
+    {
+      "id": "pamojja-piti",
+      "from": "pamojja",
+      "to": "piti",
+      "type": "conditional",
+      "statement": "Gladness gives rise to rapture.",
+      "limit": "This is a recurring formulation, not a claim that every lexical use of gladness and rapture names consecutive stages.",
+      "sources": [
+        "an10",
+        "dn2",
+        "an6",
+        "dn13"
+      ],
+      "references": {
+        "an10": {
+          "label": "AN 10.2:1.7–9",
+          "href": "https://suttacentral.net/an10.2/pli/ms#1.7"
+        },
+        "dn2": {
+          "label": "DN 2:74.4",
+          "href": "https://suttacentral.net/dn2/pli/ms#74.4"
+        },
+        "an6": {
+          "label": "AN 6.10:2.7",
+          "href": "https://suttacentral.net/an6.10/pli/ms#2.7"
+        },
+        "dn13": {
+          "label": "DN 13:40–75.4",
+          "href": "https://suttacentral.net/dn13/pli/ms#40-75.4"
+        }
+      }
+    },
+    {
+      "id": "piti-passaddhi",
+      "from": "piti",
+      "to": "passaddhi",
+      "type": "conditional",
+      "statement": "With rapture the body settles.",
+      "limit": "The chain refers to bodily calming; other passages explicitly distinguish bodily and mental calming.",
+      "sources": [
+        "an10",
+        "dn2",
+        "an6",
+        "dn13"
+      ],
+      "references": {
+        "an10": {
+          "label": "AN 10.2:1.10–12",
+          "href": "https://suttacentral.net/an10.2/pli/ms#1.10"
+        },
+        "dn2": {
+          "label": "DN 2:74.4",
+          "href": "https://suttacentral.net/dn2/pli/ms#74.4"
+        },
+        "an6": {
+          "label": "AN 6.10:2.7",
+          "href": "https://suttacentral.net/an6.10/pli/ms#2.7"
+        },
+        "dn13": {
+          "label": "DN 13:40–75.4",
+          "href": "https://suttacentral.net/dn13/pli/ms#40-75.4"
+        }
+      }
+    },
+    {
+      "id": "passaddhi-sukha",
+      "from": "passaddhi",
+      "to": "sukha",
+      "type": "conditional",
+      "statement": "With the body settled, pleasure or ease is felt.",
+      "limit": "The relation is specific to the formulation, not a universal definition of sukha.",
+      "sources": [
+        "an10",
+        "dn2",
+        "an6",
+        "dn13"
+      ],
+      "references": {
+        "an10": {
+          "label": "AN 10.2:1.13–15",
+          "href": "https://suttacentral.net/an10.2/pli/ms#1.13"
+        },
+        "dn2": {
+          "label": "DN 2:74.4",
+          "href": "https://suttacentral.net/dn2/pli/ms#74.4"
+        },
+        "an6": {
+          "label": "AN 6.10:2.7",
+          "href": "https://suttacentral.net/an6.10/pli/ms#2.7"
+        },
+        "dn13": {
+          "label": "DN 13:40–75.4",
+          "href": "https://suttacentral.net/dn13/pli/ms#40-75.4"
+        }
+      }
+    },
+    {
+      "id": "sukha-samadhi",
+      "from": "sukha",
+      "to": "samadhi",
+      "type": "conditional",
+      "statement": "The mind of one who is at ease becomes collected.",
+      "limit": "The shared sentence does not name a degree of collectedness or prescribe an object of concentration.",
+      "sources": [
+        "an10",
+        "dn2",
+        "an6",
+        "dn13"
+      ],
+      "references": {
+        "an10": {
+          "label": "AN 10.2:1.16–18",
+          "href": "https://suttacentral.net/an10.2/pli/ms#1.16"
+        },
+        "dn2": {
+          "label": "DN 2:74.4",
+          "href": "https://suttacentral.net/dn2/pli/ms#74.4"
+        },
+        "an6": {
+          "label": "AN 6.10:2.7",
+          "href": "https://suttacentral.net/an6.10/pli/ms#2.7"
+        },
+        "dn13": {
+          "label": "DN 13:40–75.4",
+          "href": "https://suttacentral.net/dn13/pli/ms#40-75.4"
+        }
+      }
+    },
+    {
+      "id": "sila-panna",
+      "from": "sila",
+      "to": "panna",
+      "type": "reciprocal",
+      "statement": "Conduct and wisdom purify one another.",
+      "limit": "The discourse affirms mutual purification rather than assigning fixed chronological priority.",
+      "sources": [
+        "dn4"
+      ],
+      "references": {
+        "dn4": {
+          "label": "DN 4:22.1–9",
+          "href": "https://suttacentral.net/dn4/pli/ms#22.1"
+        }
+      }
+    },
+    {
+      "id": "samadhi-jhana",
+      "from": "samadhi",
+      "to": "jhana",
+      "type": "continuation",
+      "statement": "DN 2 continues from the collected mind into the first-jhāna description.",
+      "limit": "A textual continuation is not identity or a universal automatic causal relation.",
+      "sources": [
+        "dn2"
+      ],
+      "references": {
+        "dn2": {
+          "label": "DN 2:74.4–75.1",
+          "href": "https://suttacentral.net/dn2/pli/ms#75.1"
+        }
+      }
+    },
+    {
+      "id": "samadhi-brahmavihara",
+      "from": "samadhi",
+      "to": "brahmavihara",
+      "type": "continuation",
+      "statement": "DN 13 continues with pervasion by goodwill and the other immeasurable attitudes.",
+      "limit": "The continuation differs from DN 2. The map does not equate boundless attitudes with numbered jhāna.",
+      "sources": [
+        "dn13"
+      ],
+      "references": {
+        "dn13": {
+          "label": "DN 13:40–82",
+          "href": "https://suttacentral.net/dn13/pli/ms#40-75.2"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "an10",
+      "label": "AN 10.2 · MĀ 43",
+      "study": "/texts/an10.2.html",
+      "ref": "AN 10.2:1.1–18; MĀ 43",
+      "original": "https://suttacentral.net/an10.2/pli/ms#1.1",
+      "comparison": "/texts/an10.2.html#study-comparative-study",
+      "note": "AN 10.2 describes the natural course of conditioned development; the wish to produce each next result is unnecessary. MĀ 43 preserves a close sequence, with differences toward release. The map shows the portion through collectedness; the discourse continues further.",
+      "quote": {
+        "original": "Avippaṭisārissa, bhikkhave, na cetanāya karaṇīyaṁ: ‘pāmojjaṁ me uppajjatū’ti.",
+        "translation": "Mendicants, someone free from remorse need not form the intention ‘May gladness arise in me.’",
+        "ref": "AN 10.2:1.4–6",
+        "href": "https://suttacentral.net/an10.2/pli/ms#1.4",
+        "edges": [
+          "avippa-pamojja"
+        ]
+      }
+    },
+    {
+      "id": "dn2",
+      "label": "DN 2",
+      "study": "/texts/dn2.html",
+      "ref": "DN 2:68–82, especially 74.4",
+      "original": "https://suttacentral.net/dn2/pli/ms#74.4",
+      "comparison": "/ethical-purification-to-jhana.html#continuations",
+      "note": "Recognizing the five hindrances as abandoned leads through gladness to collectedness. The next description is first jhāna. This does not identify every experience of relief as jhāna.",
+      "quote": {
+        "original": "Tassime pañca nīvaraṇe pahīne attani samanupassato pāmojjaṁ jāyati, pamuditassa pīti jāyati, pītimanassa kāyo passambhati, passaddhakāyo sukhaṁ vedeti, sukhino cittaṁ samādhiyati.",
+        "translation": "Seeing in himself that these five hindrances have been abandoned, he grows glad. When he is glad, rapture arises. With rapture in his mind, his body settles. With his body at ease, he feels pleasure. When he is happy, his mind becomes collected.",
+        "ref": "DN 2:74.4",
+        "href": "https://suttacentral.net/dn2/pli/ms#74.4",
+        "edges": [
+          "nivarana-pamojja",
+          "pamojja-piti",
+          "piti-passaddhi",
+          "passaddhi-sukha",
+          "sukha-samadhi"
+        ]
+      }
+    },
+    {
+      "id": "an6",
+      "label": "AN 6.10 · SĀ 931 · SĀ² 156",
+      "study": "/texts/an6.10.html",
+      "ref": "AN 6.10:2.4–9, 5.1–6; SĀ 931; SĀ² 156",
+      "original": "https://suttacentral.net/an6.10/pli/ms#2.4",
+      "comparison": "/texts/an6.10.html#study-comparative-study",
+      "note": "The disciple recollects meaningful qualities; the mind becomes upright, glad and collected. The Pāli and Chinese accounts preserve these related developments. This is not a claim that recollection bypasses the intervening factors or causes stream-entry in every case.",
+      "quote": {
+        "original": "Pamuditassa pīti jāyati",
+        "translation": "For one who is glad, rapture arises.",
+        "ref": "AN 6.10:2.7",
+        "href": "https://suttacentral.net/an6.10/pli/ms#2.7",
+        "edges": [
+          "pamojja-piti"
+        ]
+      }
+    },
+    {
+      "id": "dn4",
+      "label": "DN 4 · DĀ 22",
+      "study": "/texts/dn4.html#mutual-purification",
+      "ref": "DN 4:21.4–22.9; DĀ 22",
+      "original": "https://suttacentral.net/dn4/pli/ms#22.1",
+      "comparison": "/texts/dn4.html#parallel-purification",
+      "note": "The Buddha expressly affirms Soṇadaṇḍa's account of mutual purification; the Chinese parallel also preserves the reciprocal relation. This is not a two-stage sequence and does not erase the difference between wisdom and conduct.",
+      "quote": {
+        "original": "Evametaṁ, brāhmaṇa, evametaṁ, brāhmaṇa, sīlaparidhotā hi, brāhmaṇa, paññā, paññāparidhotaṁ sīlaṁ.",
+        "translation": "That is so, brahmin, that is so. For wisdom is purified by ethical conduct, and ethical conduct is purified by wisdom.",
+        "ref": "DN 4:22.1",
+        "href": "https://suttacentral.net/dn4/pli/ms#22.1",
+        "edges": [
+          "sila-panna"
+        ]
+      }
+    },
+    {
+      "id": "dn13",
+      "label": "DN 13",
+      "study": "/ethical-purification-to-jhana.html#continuations",
+      "ref": "DN 13:40–82",
+      "original": "https://suttacentral.net/dn13/pli/ms#40-75.2",
+      "comparison": "/ethical-purification-to-jhana.html#shared",
+      "note": "DN 13 preserves the shared gladness sequence, but its continuation describes pervasion with goodwill and the other immeasurable attitudes. This is a different continuation from DN 2, not evidence that the two descriptions are identical."
+    }
+  ],
+  "routes": [
+    {
+      "id": "ethics",
+      "label": "Ethical conduct and gladness",
+      "source": "an10",
+      "nodes": [
+        "sila",
+        "avippatisara",
+        "pamojja",
+        "piti",
+        "passaddhi",
+        "sukha",
+        "samadhi"
+      ]
+    },
+    {
+      "id": "hindrances",
+      "label": "Abandoning the hindrances",
+      "source": "dn2",
+      "nodes": [
+        "nivarana",
+        "pamojja",
+        "piti",
+        "passaddhi",
+        "sukha",
+        "samadhi",
+        "jhana"
+      ]
+    },
+    {
+      "id": "recollection",
+      "label": "Recollection and gladness",
+      "source": "an6",
+      "nodes": [
+        "anussati",
+        "pamojja",
+        "piti",
+        "passaddhi",
+        "sukha",
+        "samadhi"
+      ]
+    },
+    {
+      "id": "wisdom",
+      "label": "Conduct and wisdom",
+      "source": "dn4",
+      "nodes": [
+        "sila",
+        "panna"
+      ]
+    },
+    {
+      "id": "immeasurables",
+      "label": "The immeasurable attitudes",
+      "source": "dn13",
+      "nodes": [
+        "nivarana",
+        "pamojja",
+        "piti",
+        "passaddhi",
+        "sukha",
+        "samadhi",
+        "brahmavihara"
+      ]
+    }
+  ],
+  "defaultNode": "pamojja"
+}

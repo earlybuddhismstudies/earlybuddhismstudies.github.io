@@ -1,7 +1,7 @@
 export const flower='<svg class="flower" width="53" height="45" viewBox="0 0 62 48" fill="none" stroke="#aa7927" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M31 38Q12 26 31 3Q50 26 31 38Z M31 38Q10 38 9 12Q18 14 22 21 M31 38Q52 38 53 12Q44 14 40 21 M31 38Q13 45 2 24L12 26 M31 38Q49 45 60 24L50 26 M19 43Q31 46 43 43 M31 38V21"/></svg>';
 export const siteSections=[
  ['', ['/','Home'],['/texts/dhamma-path.html','The Early Buddhist Path']],
- ['Dhamma Studies',['/texts/sutta-studies.html','Textual Studies','book'],['/concepts.html','Concept Studies'],['/thematic-studies.html','Thematic Studies'],['/research.html','Research Findings']],
+ ['Dhamma Studies',['/texts/sutta-studies.html','Textual Studies','book'],['/concepts.html','Concept Studies'],['/thematic-studies.html','Thematic Studies'],['/research.html','Research Findings'],['/dhamma-knowledge-map.html','Dhamma Knowledge Map']],
  ['Texts & History',['/texts/library.html','Early Buddhist Texts','pages'],['/history/','History of Early Buddhism'],['/comparative-buddhist-studies.html','Comparative Studies']],
  ['Reading & Inspiration',['/similes.html','Similes & Metaphors','flower'],['/voices-of-awakening.html','Voices of Awakening']],
  ['Pāli Language Studies',['/pali/','Overview','alpha'],['/pali/study/#course','Guided Course'],['/pali/study/#studio','Sutta Reading'],['/pali/#background-reading','About Pāli']],
