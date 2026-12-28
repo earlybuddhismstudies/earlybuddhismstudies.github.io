@@ -1,5 +1,6 @@
 """Rebuild the EBS memory from a Git checkout. Search without network access."""
 from collections import Counter, defaultdict
+from hashlib import sha256
 from html import unescape
 import json, os, re, shutil, subprocess, sys
 from pathlib import Path
@@ -51,6 +52,64 @@ def name(path):
     return path[:-5]
 
 
+def legacy_partial_event(r):
+    # These exact published partial records need source-schema compatibility.
+    # Match their entire canonical JSON, including scholarly limits and labels.
+    # The first commit matches every recorded revision_blobs value; the second
+    # is only a publication snapshot because that record supplied no hashes.
+    # The third retains its explicitly declared revision and all eight blobs.
+    pins = {
+        'ethical-purification-indic-tibetan-witness-review-20261228': {
+            'digest': '2e23441e3055bc25044d50738798ad54e73789d91f4f1a857dfb19ce40735505',
+            'revision': 'c49904e477f6fed3c83e92c05085c52ea0112916',
+            'basis': 'Recorded page blobs match the exact introducing commit; no separate review revision was recorded.',
+            'blobs': {
+                'ethical-purification-in-early-buddhism.html': '7ce5730461d8bbdba733a231d7fd545770807eb6',
+                'texts/mn60.html': '2a8191ab6242fe70fd7d45d789500c165b5bcad8',
+                'texts/mn140.html': '8ae111c4fc7b30494285c092679d0dd9eedfcb7b',
+                'study/ethical-purification-witness-review.html': 'c0288feb845fbb838e721bf1a258a1491238461f'
+            }
+        },
+        'ethical-purification-additional-tibetan-quotations-20261228': {
+            'digest': '2d3389b381fe0a35a23edbdbf501789ef1a21dcd88163e336e281dede1648876',
+            'revision': 'f2eb2e8875b5987fca2d4aae5828b98d96c98e19',
+            'basis': 'Exact introducing-commit publication snapshot; no review revision or blobs were recorded.',
+            'blobs': {
+                'ethical-purification-in-early-buddhism.html': '65a4b1139982410bec3b89d3de85b0ef32ca2bed',
+                'texts/mn117.html': '3faf400b4b0878c64b7423baf377f3ac897019ff',
+                'study/ethical-purification-witness-review.html': '6c28f278256c9edca0f4662a4e214d1bba0f24e2'
+            }
+        },
+        'collections-uddana-sanskrit-tibetan-20261228': {
+            'digest': '897c8d682d853ab1c21ae4fa44eeac081262b1b8d57f6f02d7023a623a7bdb27',
+            'revision': '4f6f55a5a3e555c02038d77ff7ace2468b29c63e',
+            'basis': 'All eight recorded dependency blobs verified at the explicit declared revision; no revision was inferred.',
+            'blobs': {
+                '_collections/manifest.json': '6c884b78f8c51f9cd523edf424fbc4321c19ca7e',
+                '_collections/README.md': '73b89ad3000c15946a51d1d9c89deb2b83556a45',
+                '_collections/uddana-sanskrit-tibetan-20261228.json': '9752c527143543d52493aab48aaa6e29645f4fc5',
+                'scripts/check-uddana-sanskrit-tibetan.py': '366c500aaa2c06133814a3e0bf8b90fb55debeb9',
+                'texts/collections/uddana.html': '77265ceeba8fc83a1956f2f2abff71b750869c44',
+                'texts/collections/digha.html': 'e13549e9d9a50649d756f7a2859eb4ef7bc156fc',
+                'texts/collections/majjhima.html': '4cc6f91f8ea40be11ba9ad76e5cc51407ea5fa34',
+                'texts/collections/comparative-collections.html': 'f4a35b987f7968d2b811d4464f78ad452e3d88ba'
+            }
+        }
+    }
+    pin = pins.get(r['id'])
+    if not pin or sha256(encode(r).encode()).hexdigest() != pin['digest']:
+        return r
+    # Keep partial scholarship open, never reviewed. Bibliographic labels are
+    # retained verbatim; derived sources use verified local dependencies and
+    # existing HTTPS links. The ordinary recheck compares all blobs.
+    return dict(r, status='open', original_status=r['status'],
+                revision=pin['revision'], blobs=dict(pin['blobs']),
+                legacy_revision_basis=pin['basis'],
+                legacy_source_labels=list(r['sources']),
+                legacy_source_basis='Fingerprinted local publication dependencies and original HTTPS links; original mixed source labels retained separately.',
+                sources=sorted(pin['blobs'])+[s for s in r['sources'] if s.startswith('https://')])
+
+
 def events(raw,blobs):
     seen, retired = {}, set()
     for line in raw.splitlines():
@@ -58,6 +117,7 @@ def events(raw,blobs):
         key = r['id']
         if not re.fullmatch('[a-z0-9-]+',key) or key in seen or r['kind'] not in KINDS:
             raise ValueError('Invalid or duplicate event '+key)
+        r = legacy_partial_event(r)
         if r['status'] not in ('open','reviewed','withdrawn') or not HEX.fullmatch(r['revision']):
             raise ValueError(key)
         if not all(isinstance(r[k],str) and r[k].strip() for k in ('note','limits')):
@@ -68,6 +128,23 @@ def events(raw,blobs):
         paths = {s.split('#')[0] for s in r['pages']+r['sources'] if not s.startswith('https://')}
         if any(not p.split('#')[0].endswith('.html') for p in r['pages']) or not paths:
             raise ValueError(key)
+        # Published in 0b0cad1: this exact checkpoint omitted two local-source
+        # fingerprints and retained site-root source URLs. The digest covers
+        # the complete canonical JSON record, not just its ID. Repair only the
+        # derived view using blobs verified at its declared revision; preserve
+        # the immutable ledger and original source strings. Normal rechecks
+        # below still cover both recovered dependencies.
+        if (key == 'ethical-purification-parallel-propagation-20261228'
+                and r['revision'] == '23d85201e4e8983335022158e55b2606f207a224'
+                and sha256(encode(r).encode()).hexdigest()
+                    == '9d0f7e6847ba5b785b40ce7fd80a87a5bc52bff2bd62453242f6c8fd0497c1f0'):
+            recovered = {
+                'themes/vinaya/recognition-and-joy.html': '91aa2ce3f0484f32730c821b71b157635065ebad',
+                'study/dhammavicaya/index.html': 'f9684209ef612ede35104d4dececfa6f23e37eab'
+            }
+            r = dict(r, blobs=dict(r['blobs'], **recovered))
+            paths.difference_update('/'+path for path in recovered)
+            paths.update(recovered)
         # Supplementary maintainer review records may be fingerprinted as
         # audit dependencies without treating them as original-text sources.
         fingerprints = set(r['blobs'])
