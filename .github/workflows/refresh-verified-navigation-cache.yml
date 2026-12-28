@@ -1,0 +1,62 @@
+name: Publish verified navigation cache
+on:
+  workflow_run:
+    workflows: ["Responsive navigation chevrons"]
+    types: [completed]
+    branches: [main]
+  push:
+    branches: [main]
+    paths: ['.github/workflows/refresh-verified-navigation-cache.yml']
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: ebs-verified-navigation-cache
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.event_name == 'push' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push' && github.event.workflow_run.head_repository.full_name == github.repository)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Refresh only version references against current main
+        id: refresh
+        env:
+          TESTED_SHA: ${{ github.event.workflow_run.head_sha || '7051200636e11f65cbe691e9f517cd1975dc1932' }}
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git checkout -B verified-cache origin/main
+            # A successful audit authorizes the same cache/stylesheet version,
+            # not a newer untested change to the shared presentation code.
+            if ! git diff --quiet "$TESTED_SHA" HEAD -- assets/white-lotus.css assets/branches-v1.css assets/open-editorial.css assets/research-disclosure.css assets/research-disclosure.js assets/pali-shell.js assets/pali-shell-layout.js assets/site-navigation.js assets/study-account.js assets/site-breadcrumb.js scripts/refresh_navigation_cache.py; then
+              echo "Presentation assets have changed; wait for their own successful audit."
+              exit 0
+            fi
+            python3 scripts/refresh_navigation_cache.py
+            if git diff --quiet; then
+              echo "Cache references already current."
+              exit 0
+            fi
+            git add -u
+            git commit -m 'Refresh verified shared navigation cache keys'
+            if git push origin HEAD:main; then
+              echo "published=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            git reset --hard origin/main
+            sleep "$attempt"
+          done
+          echo "Concurrent main changes prevented a fast-forward cache update; the next successful audit can retry."
+          exit 1
+      - name: Request Pages build for verified cache refresh
+        if: steps.refresh.outputs.published == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
