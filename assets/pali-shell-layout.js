@@ -123,13 +123,31 @@ function mount(){
  }else{
    const link=document.createElement('link');link.rel='stylesheet';link.href=dividerVersion;document.head.append(link);
  }
- const theme=document.createElement('link');theme.rel='stylesheet';theme.href='/assets/white-lotus.css?v=' + presentationVersion('warm-rail-1') + '-masthead-alphabet-9';document.head.append(theme);
+ const theme=document.createElement('link');theme.rel='stylesheet';theme.href='/assets/white-lotus.css?v=' + presentationVersion('warm-rail-1') + '-dhp-reading-11';document.head.append(theme);
  const disclosureHref='/assets/research-disclosure.css?v=' + presentationVersion('1');
  let disclosureStyle=document.querySelector('link[rel="stylesheet"][href="'+disclosureHref+'"]');
  if(!disclosureStyle){disclosureStyle=document.createElement('link');disclosureStyle.rel='stylesheet';disclosureStyle.href=disclosureHref;document.head.append(disclosureStyle);}
  if(path.startsWith('/dhammapada'))body.classList.add('ps-dhp');
  // The chapter replaces the index after fragment navigation. Start at its heading.
  if(path==='/dhammapada-study.html'){
+  // Keep the existing live controls and their listeners. The rail is open
+  // on wide desktops, a compact disclosure in narrow and Focus layouts.
+  const panel=body.querySelector('#dhp-reading-settings');
+  if(panel&&!panel.querySelector(':scope > details')){
+   const disclosure=document.createElement('details');
+   const summary=document.createElement('summary');
+   const title=panel.querySelector(':scope > strong');
+   summary.textContent=title?.textContent||'Reading settings';
+   disclosure.append(summary);
+   for(const node of [...panel.childNodes])if(node!==title)disclosure.append(node);
+   panel.replaceChildren(disclosure);
+   const wide=matchMedia('(min-width:1180px)');
+   let previous;
+   const syncSettings=()=>{const open=wide.matches&&!body.classList.contains('ps-focus');if(open!==previous){disclosure.open=open;previous=open}};
+   wide.addEventListener('change',syncSettings);
+   new MutationObserver(syncSettings).observe(body,{attributes:true,attributeFilter:['class']});
+   syncSettings();
+  }
   const startChapter=()=>{
    if(document.querySelector('.chapter:target,#vagga-practice:target'))window.scrollTo({top:0,behavior:'instant'});
   };

@@ -6,7 +6,7 @@ import {mkdtemp,readFile,rm} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 const [base='http://127.0.0.1:8765',executable='google-chrome']=process.argv.slice(2);
-const pages=['/','/dhamma-knowledge-map.html','/thematic-studies.html','/concepts.html','/study/sanna/','/study/uposatha/','/study/anapanasati/article.html','/study/jhana/','/texts/sutta-studies.html','/texts/dhamma-path.html','/texts/dhamma-path-guide.html','/texts/dn.html','/texts/an5.57.html','/pali/','/pali/pericopes/','/pali/study/','/voices-of-awakening.html','/buddhas-world.html','/comparative-buddhist-studies.html','/comparative/early-buddhism-and-theravada.html','/ethical-purification-in-early-buddhism.html','/dhammapada-study.html','/going-forth/','/project-guide.html','/rejected-views.html','/history/'];
+const pages=['/','/dhamma-knowledge-map.html','/thematic-studies.html','/concepts.html','/study/sanna/','/study/uposatha/','/study/anapanasati/article.html','/study/jhana/','/texts/sutta-studies.html','/texts/dhamma-path.html','/texts/dhamma-path-guide.html','/texts/dn.html','/texts/an5.57.html','/pali/','/pali/pericopes/','/pali/study/','/voices-of-awakening.html','/buddhas-world.html','/comparative-buddhist-studies.html','/comparative/early-buddhism-and-theravada.html','/ethical-purification-in-early-buddhism.html','/dhammapada.html','/dhammapada-study.html','/going-forth/','/project-guide.html','/rejected-views.html','/history/'];
 const profile=await mkdtemp(join(tmpdir(),'ebs-chevron-'));
 const chrome=spawn(executable,['--headless','--no-sandbox','--disable-gpu','--disable-dev-shm-usage','--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'],{stdio:'ignore'});
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
@@ -90,7 +90,7 @@ try{
        '/texts/dn.html':'.text-hero>h1+p','/thematic-studies.html':'.themes-heading>h1+p',
        '/history/':'.history-subtitle','/going-forth/':'.history-subtitle',
        '/study/anapanasati/article.html':'.ana-magazine-masthead .subtitle',
-       '/texts/dhamma-path-guide.html':'.path-guide .lead','/study/uposatha/':'.subtitle','/study/jhana/':'.subtitle',
+       '/texts/dhamma-path-guide.html':'.path-guide .lead','/dhammapada.html':'.dhp-overview .ebs-page-subtitle','/dhammapada-study.html':'#home>h1+p','/study/uposatha/':'.subtitle','/study/jhana/':'.subtitle',
        '/pali/':'.concept-masthead .concept-description','/texts/dhamma-path.html':'.path-hub-lead',
        '/voices-of-awakening.html':'.voices-lead','/buddhas-world.html':'.world-hero>h1+p',
        '/comparative-buddhist-studies.html':'.intro>h1+.lead','/project-guide.html':'.lead',
@@ -267,6 +267,34 @@ try{
 
    }
  }
+
+ // The Dhammapada reader uses the same open typography, a real responsive
+ // reading-settings disclosure, and intact source/learning controls.
+ await call('Page.navigate',{url:base+'/dhammapada-study.html#kap1'});
+ await until(()=>evaluate("document.body.classList.contains('ps-dhp') && !!document.querySelector('#dhp-reading-settings>details') && !!document.querySelector('#dhp-translator')"),'Dhammapada chapter settings');
+ for(const width of [1440,390,320]){
+   await call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<600});
+   await sleep(250);
+   for(const night of [false,true]){
+     await evaluate(`(()=>{if(document.documentElement.hasAttribute('data-ebs-night')!==${night})document.querySelector('[data-ebs-night-toggle]').click()})()`);
+     await until(()=>evaluate(`document.documentElement.hasAttribute('data-ebs-night')===${night}`),'Dhammapada theme');
+     const state=await evaluate(`(()=>{
+       const panel=document.querySelector('#dhp-reading-settings'),details=panel.querySelector('details'),chapter=document.querySelector('.chapter:target');
+       const verses=[...chapter.querySelectorAll('section:has(>.verse-columns)')];
+       const subtitle=getComputedStyle(chapter.querySelector('h1+p'));
+       const fits=e=>{const r=e.getBoundingClientRect();return r.left>=-1&&r.right<=innerWidth+1&&e.scrollWidth<=e.clientWidth+2};
+       const open=e=>{const s=getComputedStyle(e);return s.backgroundColor==='rgba(0, 0, 0, 0)'&&s.backgroundImage==='none'&&s.borderRadius==='0px'&&s.borderLeftWidth==='0px'};
+       const paired=verses.every(v=>{const p=v.querySelector('.pali-column').getBoundingClientRect(),e=v.querySelector('.translation').getBoundingClientRect();return fits(v.querySelector('.verse-columns'))&&(innerWidth>=1330?p.right<=e.left+1:p.bottom<=e.top+2)});
+       return {count:document.querySelectorAll('.chapter section:has(>.verse-columns)').length,visible:verses.length,open:verses.every(open),paired,position:getComputedStyle(panel).position,expanded:details.open,panelFits:fits(panel),subtitle:subtitle.fontStyle==='italic'&&subtitle.fontFamily.includes('Lotus'),buttons:!!chapter.querySelector('details.word-disclosure')&&!!chapter.querySelector('details.dhp-vocabulary')&&!!chapter.querySelector('.parallel-note')};
+     })()`);
+     assert.ok(state.count===423&&state.visible===20&&state.open&&state.paired&&state.panelFits&&state.subtitle&&state.buttons,'Dhammapada '+width+' '+JSON.stringify(state));
+     assert.equal(state.position,width===1440?'fixed':'static','Dhammapada settings placement');
+     assert.equal(state.expanded,width===1440,'Dhammapada default disclosure state');
+     console.log('Dhammapada '+width+'px '+(night?'night':'day')+' PASS open verses, paired/stacked text and reading settings');
+   }
+   await evaluate(`document.querySelector('[data-ebs-night-toggle]').click()`);
+ }
+ await evaluate(`(()=>{const d=document.querySelector('#dhp-reading-settings details');d.open=true;const c=document.querySelector('#dhp-hide-pali');const prior=c.checked;c.click();const changed=document.querySelector('.chapter:target .verses').classList.contains('hide-pali-text')===!prior;c.click();d.open=false;return changed})()`).then(changed=>assert.ok(changed,'Dhammapada memorization control survives disclosure'));
  // Read-only content panels must remain open in both day and night mode.
  const readingRegisters=[
    ['/texts/dn.html','.text-shell .sutta',34],
