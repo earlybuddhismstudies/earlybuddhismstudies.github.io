@@ -36,3 +36,25 @@
 .voices .voice-prose {text-align:left;line-height:1.75}
 .voices .voice-speaker {display:block;font:normal .9rem/1.5 Georgia,serif;color:var(--ps-soft,#726354);margin-bottom:.55rem}
 .voices .voice-details .voice-stanza {margin-bottom:.8em}
+
+/* Anthology: free-flowing readings on the site's paper, not tinted cards. */
+.voices #voice-list article.voice-entry {
+ background:transparent!important;box-shadow:none!important;border:0!important;
+ border-top:1px solid var(--ebs-line,var(--ps-rule,#ded2bd))!important;
+ border-radius:0!important;margin:0 auto!important;padding:1.75rem 0 1.65rem!important;
+ max-width:42rem;
+}
+.voices #voice-list .voice-entry > blockquote.voice-poem,
+.voices #voice-list .voice-details .ebs-source-passage,
+.voices #voice-list .voice-details .ebs-source-passage blockquote {
+ background:transparent!important;box-shadow:none!important;border:0!important;
+ border-radius:0!important;padding:0!important;
+}
+.voices #voice-list .voice-entry > blockquote.voice-poem {
+ font-size:clamp(1.05rem,1.8vw,1.22rem);line-height:1.75;margin:1.1rem auto;
+}
+.voices #voice-list .voice-entry > blockquote.voice-poem::before,
+.voices #voice-list .voice-entry > blockquote.voice-poem::after {content:none!important;display:none!important}
+.voices #voice-list .voice-category-heading {max-width:42rem;margin:2.3rem auto .5rem}
+.voices #voice-list .voice-entry > h3 {font-size:clamp(1.25rem,2vw,1.55rem)}
+@media (max-width:600px){.voices #voice-list article.voice-entry {padding:1.3rem 0!important}}

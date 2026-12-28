@@ -2081,9 +2081,19 @@ function mountPage(){
  select.addEventListener('change',renderList);
  const fav=$('#voice-favourites');fav.addEventListener('click',()=>{fav.setAttribute('aria-pressed',String(fav.getAttribute('aria-pressed')!=='true'));renderList();});
  renderList();
- const featured=$('#voice-feature'),next=$('#voice-next');let cursor=0;
- function show(){const e=entries[cursor];const h=el('h3','',e.title),q=el('blockquote','voice-poem');fillPoem(q,e);featured.replaceChildren(h,q,credit(e),link('#'+e.id,'Read in the anthology'));}
- next.hidden=false;next.addEventListener('click',()=>{cursor=(cursor+1)%entries.length;show();});show();
+ const featured=$('#voice-feature'),next=$('#voice-next');
+ const lastKey='ebs-voices-last-feature-v1';
+ let last=null,queue=[];
+ try{last=sessionStorage.getItem(lastKey);}catch{}
+ function refill(){
+  queue=entries.slice();
+  for(let i=queue.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[queue[i],queue[j]]=[queue[j],queue[i]];}
+  if(queue.length>1&&queue[0].id===last){const j=1+Math.floor(Math.random()*(queue.length-1));[queue[0],queue[j]]=[queue[j],queue[0]];}
+ }
+ function show(){if(!queue.length)refill();const e=queue.shift();if(!e)return;last=e.id;try{sessionStorage.setItem(lastKey,last);}catch{}
+  const h=el('h3','',e.title),q=el('blockquote','voice-poem');fillPoem(q,e);featured.replaceChildren(h,q,credit(e),link('#'+e.id,'Read in the anthology'));
+ }
+ next.hidden=entries.length<2;next.addEventListener('click',show);show();
  function reveal(){const target=location.hash.slice(1);if(entries.some(e=>e.id===target||e.aliases.includes(target))){select.value='';fav.setAttribute('aria-pressed','false');renderList();document.getElementById(target)?.scrollIntoView();}}
  window.addEventListener('hashchange',reveal);if(location.hash)reveal();
 }
