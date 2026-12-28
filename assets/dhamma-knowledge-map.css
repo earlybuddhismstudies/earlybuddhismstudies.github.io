@@ -49,7 +49,7 @@
 .km-passage .km-attribution{font:.78rem/1.4 var(--ebs-sans);color:var(--ebs-muted)}
 .knowledge-map :is(button,select,a):focus-visible{outline:2px solid var(--ebs-focus);outline-offset:3px}
 .knowledge-map button:hover{border-color:var(--ebs-accent);color:var(--ebs-hover)}
-@container(max-width:680px){
+@container(max-width:480px){
  .km-controls{grid-template-columns:1fr;gap:10px}
  .km-graph{grid-template-columns:minmax(0,1fr);gap:10px}
  .km-column{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
@@ -70,7 +70,7 @@
 /* Desktop: a compact, open diagram. The selected term is the anchor; each
    relationship occupies the actual horizontal space between its two terms.
    A missing side must not take up a third of the reading column. */
-@container(min-width:681px){
+@container(min-width:481px){
  .km-graph{
   grid-template-columns:minmax(0,1.58fr) minmax(0,1fr) minmax(0,1.58fr);
   column-gap:clamp(10px,2cqw,22px);row-gap:16px;align-items:start;
@@ -120,4 +120,13 @@
  }
  .km-relation-button[aria-pressed=true]{font-weight:600}
  .km-legend{gap:7px 16px;opacity:.94}
+}
+
+/* Three columns need more space than a single connection. Between sidebars
+   keep the two-sided network readable, but retain horizontal single links. */
+@container(min-width:481px) and (max-width:600px){
+ .km-graph[data-layout="both"]{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+ .km-graph[data-layout="both"] .km-center{grid-column:1/-1;grid-row:1;justify-self:center;width:min(100%,210px)}
+ .km-graph[data-layout="both"] .km-column-left{grid-column:1;grid-row:2}
+ .km-graph[data-layout="both"] .km-column-right{grid-column:2;grid-row:2}
 }
