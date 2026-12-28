@@ -1,0 +1,12 @@
+# The Life of a Householder — editorial method
+
+Adapt the shared Going Forth renderer and evidence panels. Fictional characters, original-language EBT review, independent parallels, transparent limitations, no invented quotation attributed to the Buddha, no universal chronology or inference of attainment from ordinary relief. Reuse EBS research and approved symbolic illustrations where appropriate.
+
+
+
+- **Kumuda:** adult householder; trades in cloth; married and a father. No refuge or formal precept undertaking, no confirmed meditative or noble attainment at the end of chapter 1. Initially he cares about income, respect and family comfort. The chapter establishes one deliberate deception followed by specific acknowledgment and financial correction. Avoid either making him already virtuous in all respects or portraying householders as inferior by default.
+- **Mālinī:** wife, shares practical responsibility for household welfare. She has her own opinions and will have her own encounter with Dhamma; do not make her merely an illustration of Kumuda's progress. No practice status established.
+- **Padumā:** young daughter; numerical age unspecified. Her grandmother (Kumuda's mother) is alive and requires some practical support; no diagnosis or later fate established.
+- **Sāla:** older trader, apparently a lay supporter of Gotama's mendicants. He offers an invitation, not a claim about his attainment. All named characters are invented; a namesake in a text need not be the same person.
+- **Next scene:** Kumuda accompanies Sāla to hear a teaching near Sāvatthī. Write chapter 2 only after checking the relevant early gradual-discourse and destination sources. Keep the early texts' religious horizon explicit (including devas, kamma, rebirth and nibbāna), and avoid portraying morality merely as a technique for achieving a particular mental state. Never invent canonical speech.
+- **Production:** use the manifest and paired fragments; regenerate with the shared story builder. Review each new chapter's sources and continuity before publication.
