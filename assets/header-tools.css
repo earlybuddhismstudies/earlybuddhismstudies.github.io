@@ -57,5 +57,5 @@ html[data-ebs-night] body.ps-shell.wl-site:not(.ps-focus) :is(aside.wl-rail:not(
 html[data-ebs-night] body.ps-shell>.ps-head.ps-head .ps-logo,html[data-ebs-night] body.ps-shell #ps-nav a[data-page]{color:#e9dfcc!important}
 html[data-ebs-night] body.ps-shell #ps-nav a[data-page]:is(:hover,[aria-current]){color:#e0bb7e!important}
 html[data-ebs-night] body.ps-shell .home-shell .home-hero p:first-of-type{color:#bdb29f!important}
-html[data-ebs-night] body.ps-shell :is(.wl-art,img[data-lotus-ink],.dhamma-path img){mix-blend-mode:screen!important;filter:invert(1) sepia(.32) brightness(.78)!important;opacity:.85!important}
+html[data-ebs-night] body.ps-shell :is(.wl-art,img[data-lotus-ink],img[src*="/assets/lotus/"],.dhamma-path img){mix-blend-mode:screen!important;filter:invert(1) sepia(.32) brightness(.78)!important;opacity:.85!important}
 html[data-ebs-night] body.ps-shell :is(.guide-shell,.article-flow,.concept-magazine-article,.concept-view,.reader-article,.home-shell){background-color:transparent!important;color:#e9dfcc!important}
