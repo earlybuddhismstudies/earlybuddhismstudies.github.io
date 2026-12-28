@@ -1,0 +1,36 @@
+name: Pāli Language Studies layout
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'pali/**'
+      - 'assets/white-lotus.*'
+      - 'assets/pali-shell*'
+      - 'assets/pali*.css'
+      - 'assets/site-navigation.js'
+      - 'assets/study-account.js'
+      - 'assets/site-breadcrumb.js'
+      - 'scripts/test_pali_layout.mjs'
+      - 'scripts/refresh_navigation_cache.py'
+      - '.github/workflows/pali-layout.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pali-layout-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Refresh direct language navigation entry points
+        run: python3 scripts/refresh_navigation_cache.py
+      - name: Audit every language page and workspace route
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/ebs-pali-server.log 2>&1 &
+          node scripts/test_pali_layout.mjs http://127.0.0.1:8765 "$(command -v google-chrome || command -v chromium)"

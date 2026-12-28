@@ -7,7 +7,7 @@ from pathlib import Path
 import re
 import subprocess
 
-VERSION = 'link-ink-14'
+VERSION = 'pali-context-15'
 PATTERN = re.compile(r'(/assets/(?:site-navigation|study-account|site-breadcrumb|pali-shell|pali-shell-layout)\.js|/assets/research-feedback\.mjs)(?:\?v=[A-Za-z0-9._-]+)?(?=["\x27])')
 HASH = re.compile(r'\?v=\d+\.\d+\.\d+-[a-f0-9]{16}$')
 GENERATORS = {
@@ -26,8 +26,12 @@ def main():
             continue
         source=p.read_text()
         updated=PATTERN.sub(lambda m: m[0] if HASH.search(m[0]) else m[1]+'?v='+VERSION, source)
+        # Generated pericopes formerly relied on the account module to load
+        # navigation. Reading must work even when authentication is unavailable.
+        if name.startswith('pali/pericopes/') and p.suffix == '.html' and '/assets/site-navigation.js' not in updated:
+            updated = updated.replace('</body>', f'<script defer src="/assets/site-navigation.js?v={VERSION}"></script></body>', 1)
         if name in GENERATORS:
-            updated=updated.replace('nav-chevron-3',VERSION).replace('nav-chevron-4',VERSION).replace('nav-menu-5',VERSION).replace('thematic-template-6',VERSION).replace('thematic-template-7',VERSION).replace('open-reading-8',VERSION).replace('masthead-alphabet-9',VERSION).replace('path-menu-10',VERSION).replace('dhp-reading-11',VERSION).replace('participate-12',VERSION).replace('participate-13',VERSION)
+            updated=updated.replace('nav-chevron-3',VERSION).replace('nav-chevron-4',VERSION).replace('nav-menu-5',VERSION).replace('thematic-template-6',VERSION).replace('thematic-template-7',VERSION).replace('open-reading-8',VERSION).replace('masthead-alphabet-9',VERSION).replace('path-menu-10',VERSION).replace('dhp-reading-11',VERSION).replace('participate-12',VERSION).replace('participate-13',VERSION).replace('link-ink-14',VERSION)
         if updated != source:
             p.write_text(updated)
             changed.append(name)

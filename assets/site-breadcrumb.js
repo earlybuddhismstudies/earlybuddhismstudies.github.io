@@ -2,9 +2,9 @@
 /* Mount the shared navigation once; safe when another page script also requests it. */
 (() => {
   const declared = document.querySelector('meta[name="ebs-template-version"]')?.content;
-  const version = /^[A-Za-z0-9][A-Za-z0-9._-]{0,100}$/.test(declared || '') ? declared + '-participate-13' : 'participate-13';
+  const version = /^[A-Za-z0-9][A-Za-z0-9._-]{0,100}$/.test(declared || '') ? declared + '-pali-context-15' : 'pali-context-15';
   import('/assets/site-navigation.js?v=' + version).catch(()=>{});
 })();
 
 // Site-wide community contribution panel, shared across the shell and legacy readers.
-import('/assets/research-feedback.mjs?v=participate-13').catch(console.warn);
+import('/assets/research-feedback.mjs?v=pali-context-15').catch(console.warn);

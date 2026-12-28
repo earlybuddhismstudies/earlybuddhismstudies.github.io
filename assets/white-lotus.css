@@ -821,3 +821,63 @@ body.ps-shell.ps-dhp #home>a.practice-link::after{grid-column:2;grid-row:1/3;jus
 /* Shared editorial ink: any link that is underlined uses dots, including hover
    and active states. Do not introduce underlines on buttons, menus or chevron links. */
 html body.ps-shell a[href]{text-decoration-style:dotted!important}
+
+/* Pāli Language Studies: the same contextual paper rail for the reference,
+   vocabulary and generated formula families. Reserve enough reading width:
+   narrower desktop/tablet and Focus keep the actual contents/controls inline. */
+body.ps-shell.pali-context-page main :is(.vocab-hero,.concept-masthead){text-align:left!important;padding-inline:0!important}
+body.ps-shell.pali-context-page main :is(.vocab-hero p,.concept-description){text-align:left!important;margin-inline:0!important;color:var(--ps-soft)}
+body.ps-shell.pali-context-page main :is(.vocab-hero p,.concept-description){font:italic 24px/1.35 var(--wl-face)!important}
+body.ps-shell.pali-context-page main .pali-language{box-sizing:border-box;min-width:0;max-width:100%;overflow-wrap:break-word}
+body.ps-shell.pali-context-page main :is(.vocab-shell,.vocab-app,.vocab-panel,.pcLibraryGrid,.pcLibraryCard){min-width:0;max-width:100%;box-sizing:border-box}
+body.ps-shell.pali-context-page .pali-contents-slot:empty,
+body.ps-shell.pali-context-page .pali-reading-controls-slot:empty{display:none}
+body.ps-shell.pali-context-page .pali-local-contents summary{cursor:pointer;min-height:44px;display:list-item!important;line-height:1.45;padding:10px 0;box-sizing:border-box;color:var(--ps-gold)}
+body.ps-shell.pali-context-page .pali-local-contents a{display:block;color:var(--ps-gold);font:16px/1.45 Georgia,serif;padding:6px 0;margin:0;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:4px}
+body.ps-shell.pali-context-page .pali-local-contents a[aria-current]{font-weight:bold}
+body.ps-shell.pali-context-page main .pali-local-contents{margin:0 0 22px;padding:8px 0;border-top:0;border-bottom:var(--wl-line)}
+body.ps-shell.pali-context-page main :is(h1,h2,section,details,#passage,#vocabApp,#pcOrder,#lifetime)[id]{scroll-margin-top:calc(var(--ps-top) + 10px)}
+body.ps-shell.pali-context-page main .pcLibraryGrid{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))!important}
+body.ps-shell.pali-context-page main :is(.pali-table-wrap,.vocab-table-wrap,.pc-vocabulary){max-width:100%;overflow-x:auto}
+body.ps-shell.pali-context-page main .vocab-panel table{display:block;max-width:100%;overflow-x:auto}
+body.ps-shell.pali-context-page .pc-reading-controls-slot .pc-floating-controls{position:static;inset:auto;box-shadow:none}
+body.ps-shell.pali-context-page .pc-reading-controls{min-width:0;max-width:100%;flex-wrap:wrap;overflow:visible}
+body.ps-shell.pali-context-page .pc-reading-controls label{min-height:44px;white-space:normal}
+body.ps-shell.pali-context-page .pc-reading-controls select{min-height:44px}
+body.ps-shell.pali-context-page .pali-context-rail .pc-reading-controls{display:flex;flex-direction:column;align-items:stretch;position:static;inset:auto;margin:0 0 18px;padding:0 0 18px;gap:6px;background:none;border:0;border-radius:0;border-bottom:var(--wl-line);box-shadow:none}
+body.ps-shell.pali-context-page .pali-context-rail .pc-reading-controls .pc-translation-label{flex:auto}
+body.ps-shell.pali-context-page[data-pali-layout=formula] main #passage{container-type:inline-size}
+body.ps-shell.pali-context-page[data-pali-layout=formula] main #passage .parallel{margin:0;padding:20px 0!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+body.ps-shell.pali-context-page[data-pali-layout=formula] main #passage .parallel>div{font-size:clamp(18px,2.1vw,22px);min-width:0}
+body.ps-shell.pali-context-page[data-pali-layout=formula] main #passage .parallel>div+div{font-size:clamp(17px,1.8vw,20px)}
+body.ps-shell.pali-context-page[data-pali-layout=formula] main #passage:is(.pc-hide-pali,.pc-hide-english) .parallel{grid-template-columns:minmax(0,1fr)}
+@container (max-width:590px){
+ body.ps-shell.pali-context-page[data-pali-layout=formula] main #passage .parallel{grid-template-columns:minmax(0,1fr);gap:10px}
+ body.ps-shell.pali-context-page[data-pali-layout=formula] main #passage .parallel>div+div{border-left:0;border-top:var(--wl-line);padding:10px 0 0}
+}
+body.ps-shell.pali-context-page main :is(.vocab-panel,.vocab-method,#vocabApp,.inflect .inf-question){overflow-wrap:break-word}
+@media(min-width:1180px){
+ body.ps-shell.pali-context-page:not(.ps-focus){--wl-side:clamp(245px,21vw,320px)}
+ body.ps-shell.pali-context-page .pali-context-rail{padding-inline:clamp(16px,1.8vw,25px)}
+}
+@media(max-width:1179px){
+ body.ps-shell:is(.pali-context-page,.pali-background-context).wl-hub:not(.ps-focus){padding-right:var(--ps-out)!important}
+ html body.ps-shell:is(.pali-context-page,.pali-background-context)>aside.wl-rail{position:static;inset:auto;width:auto;max-height:none;overflow:visible;margin:0;padding:20px var(--ps-pad);border:0!important;border-top:var(--wl-line)!important;border-radius:0!important;background:none!important}
+ body.ps-shell:is(.pali-context-page,.pali-background-context)>aside.wl-rail>.wl-art{width:min(185px,100%);max-width:100%;margin:0 auto 16px}
+ body.ps-shell.pali-background-context .pali-background-sidebar-contents{display:none}
+ body.ps-shell.pali-background-context .pali-background-mobile-contents{display:block;margin:0 0 24px;padding:4px 0 10px;border-bottom:var(--wl-line)}
+ body.ps-shell.pali-context-page .pali-local-contents .wl-contents-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:0 14px}
+ /* At wide viewports the legacy formula grid lives only in the main
+    column; Focus and tablets must not reserve an empty internal sidebar. */
+ body.ps-shell.pali-context-page[data-pali-layout=formula] main section:has(#passage){display:block}
+}
+body.ps-shell.pali-context-page.ps-focus main section:has(#passage){display:block}
+@media(pointer:coarse){
+ html body.ps-shell.pali-context-page :is(.pali-local-contents a,.pali-context-rail .wl-group a,main .pc-vocabulary summary,main .vocab-panel summary){min-height:44px;box-sizing:border-box;padding-block:10px}
+ html body.ps-shell.pali-context-page main :is(button:not(.word,.ebs-pali-word,.flashcard,.pcFlashCard),select,input:not([type=checkbox],[type=radio])){min-height:44px}
+}
+body.ps-shell.pali-context-page main .pali-reading-controls-slot:not(:empty){position:sticky;top:calc(var(--ps-top) + 2px);z-index:20;background:var(--ps-bg)}
+body.ps-shell.pali-context-page[data-pali-layout^=formula] .pali-language>h1+p{
+ font:italic 24px/1.35 var(--wl-face)!important;color:var(--ps-soft);text-align:left;margin-inline:0
+}
+body.ps-shell.pali-context-page main .pali-local-contents .ps-label{font-size:13px}

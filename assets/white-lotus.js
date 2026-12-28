@@ -286,18 +286,133 @@ const suttaArt = new Map([
  ['an9.41', 'A figure looks across a precipice, illustrating how renunciation can appear to Tapussa'],
  ['an11.12', 'A monk sews a robe beside a stack of folded cloth'],
 ]);
+// One family layout for generated and hand-authored language pages. Active
+// reading controls are moved, never cloned, so preferences and listeners survive.
+function paliLanguageRail(path){
+ const body=document.body,main=document.querySelector('main');
+ if(!main)return;
+ if(path==='/pali/study/'){
+  document.querySelector('#rail-head')?.after(artwork('manuscript'));
+  return; // the workspace owns its live right pane and mobile word sheet
+ }
+ const existing=body.querySelector(':scope > .wl-rail');
+ if(existing){
+  body.classList.add('pali-background-context');
+  if(!existing.querySelector('.wl-art'))existing.prepend(artwork('manuscript'));
+  return; // the two sourced background articles already have their own contents
+ }
+ const isFormula=path.startsWith('/pali/pericopes/')&&path!=='/pali/pericopes/';
+ const kind=isFormula?'formula':({
+  '/pali/':'overview','/pali/alphabet.html':'alphabet','/pali/inflections/':'inflections',
+  '/pali/vocabulary/':'vocabulary','/pali/pericopes/':'formula-index'
+ })[path];
+ if(!kind)return;
+ body.classList.add('wl-hub','pali-context-page');
+ body.dataset.paliLayout=kind;
+ const rail=make('aside','wl-rail pali-context-rail');
+ rail.setAttribute('aria-label','Study resources');rail.setAttribute('data-no-pali-lookup','');
+ rail.append(artwork('manuscript'));
+ const targets=[];
+ function target(selector,title,id){
+  const element=main.querySelector(selector);
+  if(!element)return;
+  if(!element.id)element.id=id;
+  targets.push(link('#'+element.id,title));
+ }
+ if(kind==='overview'){
+  for(const s of main.querySelectorAll('section[id]')){
+   const h=s.querySelector('h2');if(h)target('#'+s.id,h.textContent.trim(),s.id);
+  }
+ }else if(kind==='alphabet'){
+  for(const [id,title] of [['alphabet','Alphabet at a glance'],['vowels','Vowels'],['consonants','Consonants'],['other','Other consonants'],['reading','Reading practice'],['sources','Sources and scope']])target('#'+id,title,id);
+ }else if(kind==='inflections'){
+  target('#settings-title','Choose what to practise','settings-title');
+  target('#table-title','Inflection tables','table-title');
+  target('#lifetime','Progress on this device','lifetime');
+  target('#sources','Sources and limitations','sources');
+ }else if(kind==='vocabulary'){
+  target('#vocabApp','Vocabulary practice','vocabApp');
+  target('#mnPanel','Sutta reading readiness','mnPanel');
+  target('details:has(#search)','Browse vocabulary','pali-vocabulary-browse');
+  target('details:has(#cloudStatus)','Backup and progress','pali-vocabulary-backup');
+  target('#methodology','Study method and sources','methodology');
+ }else if(isFormula){
+  target('#passage','Read the passage','passage');
+  target('.pc-vocabulary','Vocabulary','pali-formula-vocabulary');
+  target('h2','Flashcards','pali-formula-flashcards');
+ }else if(kind==='formula-index'){
+  target('#pcOrder','Arrange pericopes','pcOrder');
+ }
+ if(targets.length)studyContents(rail,true,...targets);
+ const contents=rail.querySelector('.wl-study-contents');
+ if(contents)contents.classList.add('pali-local-contents');
+ let contentsPlace;
+ if(contents){
+  contentsPlace=make('div','pali-contents-slot');
+  const heading=main.querySelector('h1'),hero=heading?.closest('.vocab-hero,.concept-masthead');
+  if(hero)hero.after(contentsPlace);
+  else if(heading){
+   const next=heading.nextElementSibling;
+   (next?.tagName==='P'?next:heading).after(contentsPlace);
+  }else main.prepend(contentsPlace);
+ }
+ const toolbar=isFormula?main.querySelector('.pc-reading-controls'):null;
+ let toolbarPlace;
+ if(toolbar){
+  toolbarPlace=make('div','pali-reading-controls-slot');
+  toolbar.before(toolbarPlace);
+  rail.insertBefore(toolbar,contents||null);
+ }
+ const related=kind==='overview'?
+  [['/pali/study/#course','Guided course'],['/pali/study/#studio','Sutta Reading'],['/pali/study/#home','My Pāli Studies']]:
+  isFormula||kind==='formula-index'?
+  [['/pali/pericopes/','All pericopes and formulas'],['/pali/study/#studio','Sutta Reading'],['/pali/vocabulary/','Vocabulary practice'],['/pali/','Pāli Language Studies']]:
+  [['/pali/study/#course','Guided course'],['/pali/study/#studio','Sutta Reading'],['/pali/inflections/','Inflections'],['/pali/vocabulary/','Vocabulary'],['/pali/alphabet.html','Alphabet & pronunciation'],['/pali/','Pāli Language Studies']];
+ group(rail,'Further study',...related.filter(([url])=>url!==path).map(([url,title])=>link(url,title)));
+ body.append(rail);
+ const wide=matchMedia('(min-width:1180px)');
+ const place=()=>{
+  const desktop=wide.matches&&!body.classList.contains('ps-focus');
+  if(contents&&contentsPlace){
+   const destination=desktop?rail:contentsPlace;
+   if(contents.parentElement!==destination){
+    if(desktop)rail.insertBefore(contents,rail.querySelector('.wl-group:not(.pali-local-contents)'));
+    else destination.append(contents);
+   }
+  }
+  if(toolbar&&toolbarPlace){
+   const destination=desktop?rail:toolbarPlace;
+   if(toolbar.parentElement!==destination){
+    if(desktop)rail.insertBefore(toolbar,contents?.parentElement===rail?contents:rail.querySelector('.wl-group'));
+    else destination.append(toolbar);
+   }
+  }
+ };
+ wide.addEventListener('change',place);
+ new MutationObserver(place).observe(body,{attributes:true,attributeFilter:['class']});
+ place();
+ const reveal=()=>{
+  const selected=document.getElementById(location.hash.slice(1));
+  if(selected?.tagName==='DETAILS')selected.open=true;
+  for(const a of targets){
+   const el=document.getElementById(a.hash.slice(1));
+   // A gated exercise/readiness panel is not a blank link while unavailable.
+   const hidden=!!el?.closest('[hidden]');
+   if(a.hidden!==hidden)a.hidden=hidden;
+   if(a.hash===location.hash)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');
+  }
+ };
+ new MutationObserver(reveal).observe(main,{subtree:true,attributes:true,attributeFilter:['hidden']});
+ window.addEventListener('hashchange',reveal);reveal();
+}
+
 export function decorate(path,language){
  const body=document.body,section=siteCurrent(path);
  const home=path==='/',study=section==='/concepts.html',text=path.startsWith('/texts/');
  body.dataset.branch ||= study?'bodhi':language||text||home||section==='/thematic-studies.html'?'lotus':'blossom';
  const art=home?'lotus':study?'bodhi':language||section==='/research.html'||section==='/texts/library.html'?'manuscript':'grove';
  const dhpOverview=path==='/dhammapada.html',dhpReader=path==='/dhammapada-study.html',dhpVocab=path==='/dhammapada-vocabulary.html';
- if(language&&path!=='/pali/'&&!dhpOverview&&!dhpReader&&!dhpVocab){
-   const head=document.querySelector('#rail-head');
-   if(head)head.after(artwork(art));
-   else document.querySelector('main h1,.hub h1')?.before(artwork(art));
-   return;
- }
+ if(language&&path.startsWith('/pali/')){paliLanguageRail(path);return}
  const conceptLanding=study&&conceptArt.has(path.match(/^\/study\/([a-z0-9-]+)\/(?:index\.html)?$/)?.[1]);
  if(body.classList.contains('concept-article-page')){concept();return}
  if(language)body.classList.add('wl-hub');
