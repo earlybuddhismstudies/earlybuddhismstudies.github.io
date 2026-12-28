@@ -12,6 +12,8 @@ This reference was separated from the visitor-facing Project Guide on 25 Decembe
 
 ## Homepage subprojects and dividers
 
+Approved 28 December 2026: all homepage navigational links use the same thin, open muted-bronze chevron, automatically rendered by the homepage rules in `assets/discovery.css`. For each future subproject, use the standard `section.discovery-primary` with an `a.discovery-pillar`, heading and descriptive paragraph; do not insert an arrow character, icon span or per-project decoration. The Early Buddhist Path call to action, secondary links, Project Guide, footer and quotation navigation use the same visual cue. Running-text reference links embedded in quotations retain normal citation styling. The chevron alone may move 3px on hover or keyboard focus when motion is allowed; the linked text does not move. This is the homepage exception to the colour-only hover standard and changes no other part of the locked hero. Preserve destinations and accessibility.
+
 Approved 25 December 2026: show one fine horizontal separator between neighbouring homepage subprojects.
 
 Add each new subproject as a sibling `section.discovery-primary` directly inside `.home-shell`, following the existing History and Comparative Studies entries. Reuse the shared layout and its existing heading, link and description structure. Do not insert a manual `<hr>` or add per-project separator borders.

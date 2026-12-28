@@ -89,3 +89,53 @@ body.thematic-page .theme-directory{border:1px solid var(--ebs-line);border-righ
 body.thematic-page .theme-directory .theme-entry{padding-inline:clamp(12px,2vw,20px);hyphens:none;-webkit-hyphens:none;word-break:normal;overflow-wrap:break-word}
 body.thematic-page .theme-directory .theme-entry:nth-child(even){background:#faf6ee}
 body.thematic-page .theme-directory .theme-entry:focus-visible{background:var(--ebs-selected)}
+
+
+/* Homepage navigation standard: automatic, decorative bronze chevrons.
+   New subprojects inherit this from their ordinary link + heading markup.
+   Keep running-text reference links inside quotations undecorated. */
+body.discovery-home :is(
+  .home-shell a.discovery-pillar > h3,
+  .home-shell a.dhamma-path > span,
+  .home-shell a[href]:not(.discovery-pillar,.dhamma-path,blockquote a),
+  .wl-quote a[href]
+)::after {
+  content:"";
+  display:inline-block;
+  box-sizing:border-box;
+  width:8px;
+  height:8px;
+  margin-inline-start:8px;
+  margin-inline-end:4px;
+  vertical-align:0.12em;
+  flex:0 0 8px;
+  border-top:1.25px solid #9b8254;
+  border-right:1.25px solid #9b8254;
+  transform:rotate(45deg);
+  transition:transform 160ms ease;
+}
+body.discovery-home .home-shell a.discovery-pillar > h3 {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:6px;
+}
+body.discovery-home .home-shell a.discovery-pillar > h3::after {
+  margin-inline-start:auto;
+}
+@media (hover:hover) and (prefers-reduced-motion:no-preference) {
+  body.discovery-home :is(
+    .home-shell a.discovery-pillar:is(:hover,:focus-visible) > h3,
+    .home-shell a.dhamma-path:is(:hover,:focus-visible) > span,
+    .home-shell a[href]:not(.discovery-pillar,.dhamma-path,blockquote a):is(:hover,:focus-visible),
+    .wl-quote a[href]:is(:hover,:focus-visible)
+  )::after {transform:translateX(3px) rotate(45deg);}
+}
+@media (prefers-reduced-motion:reduce) {
+  body.discovery-home :is(
+    .home-shell a.discovery-pillar > h3,
+    .home-shell a.dhamma-path > span,
+    .home-shell a[href]:not(.discovery-pillar,.dhamma-path,blockquote a),
+    .wl-quote a[href]
+  )::after {transition:none;}
+}

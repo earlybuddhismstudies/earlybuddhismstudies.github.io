@@ -189,7 +189,7 @@ function homeQuote(){
  current.setAttribute('aria-live','polite');
  current.setAttribute('aria-atomic','true');
  current.append(button,source,hint);
- box.append(current,link('/quotations.html','Browse quotations →'));
+ box.append(current,link('/quotations.html','Browse quotations'));
  // Draw uniformly from the remaining sources. New anthology entries join
  // the current round automatically, even if its display order changes.
  const key='ebs-sutta-quote-round-v2';
