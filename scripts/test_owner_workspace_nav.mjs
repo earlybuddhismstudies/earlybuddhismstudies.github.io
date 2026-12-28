@@ -18,7 +18,7 @@ function fixture(initial=[]){
     loadAuth:async()=>{imports++;return {auth,onAuthStateChanged(_auth,next,error){observe=next;fail=error;next(auth.currentUser)}}},
     events
   });
-  return {visibility,get imports(){return imports},setUser(uid){auth.currentUser=uid?{uid}:null;observe(auth.currentUser)},fail:()=>fail(),setMarker(uid){values.set(WORKSPACE_MARKER+uid,'1');listeners.storage({key:WORKSPACE_MARKER+uid})},removeMarker(uid){values.delete(WORKSPACE_MARKER+uid);listeners.storage({key:WORKSPACE_MARKER+uid})},restore:()=>listeners.pageshow({})};
+  return {visibility,get imports(){return imports},setUser(uid){auth.currentUser=uid?{uid}:null;observe(auth.currentUser)},fail:()=>fail(),setMarker(uid){values.set(WORKSPACE_MARKER+uid,'1');listeners.storage({key:WORKSPACE_MARKER+uid})},setLocalMarker(uid){values.set(WORKSPACE_MARKER+uid,'1');listeners['ebs-owner-workspace-marker-ready']({})},removeMarker(uid){values.delete(WORKSPACE_MARKER+uid);listeners.storage({key:WORKSPACE_MARKER+uid})},restore:()=>listeners.pageshow({})};
 }
 
 test('A guest browser with no workspace marker never loads authentication for this shortcut',async()=>{
@@ -58,4 +58,11 @@ test('Storage blocked or account service unavailable fails closed',async()=>{
     loadAuth:async()=>{throw new Error('unavailable')},events:{addEventListener(){}}
   });
   await flush();assert.deepEqual(shown,[false]);
+});
+
+test('First successful unlock in the same tab reveals the link for the observed account',async()=>{
+  const f=fixture();await flush();assert.equal(f.imports,0);
+  f.setLocalMarker('owner-fixture');await flush();assert.equal(f.imports,1);
+  f.setUser('owner-fixture');assert.equal(f.visibility.at(-1),true);
+  f.setUser(null);assert.equal(f.visibility.at(-1),false);
 });

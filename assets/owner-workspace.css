@@ -1,6 +1,6 @@
-/* Private reader: scoped to its isolated document, without public feedback/search integrations. */
+/* Private reader: shared navigation, isolated document, no public feedback or content indexing. */
 .owner-workspace [hidden]{display:none!important}
-.owner-workspace .ow-header{margin-left:0!important;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:var(--ebs-paper,#fffdf8);border-bottom:1px solid var(--ebs-line,#e6dac8);padding:16px clamp(18px,5vw,56px);font:500 12px/1.5 system-ui;letter-spacing:.13em}
+.owner-workspace .ow-header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:var(--ebs-paper,#fffdf8);border-bottom:1px solid var(--ebs-line,#e6dac8);padding:16px clamp(18px,5vw,56px);font:500 12px/1.5 system-ui;letter-spacing:.13em}
 .ow-header a{color:var(--ebs-heading,#49392a);text-decoration:none}.ow-header a:last-child{text-transform:none;letter-spacing:0;font-size:14px}
 .owner-workspace .ow-main{max-width:900px;margin:32px auto;padding:0 clamp(18px,4vw,36px) 48px;box-sizing:border-box}
 .ow-access{max-width:520px;margin:clamp(20px,7vw,72px) auto;text-align:center;padding:clamp(18px,4vw,34px);border:1px solid var(--ebs-line,#e6dac8);border-radius:8px;background:var(--ebs-paper,#fffdf8)}
@@ -25,3 +25,11 @@
 @media(max-width:520px){.ow-toc ol{columns:1}.ow-grid{grid-template-columns:1fr}.ow-access{padding:18px}.ow-toolbar span{width:100%}.ow-table th,.ow-table td{padding:9px;font-size:13px}}
 
 .ow-access .ow-remember{display:flex;align-items:flex-start;gap:8px;margin:17px 0 6px;font-size:14px;cursor:pointer}.ow-access .ow-remember input{width:auto;flex:0 0 auto;margin:3px 0 0;accent-color:var(--ebs-ochre,#85512c)}.ow-access #ow-forget-saved{margin-top:8px}
+
+/* Match the global left menu; replace the unused public evidence rail with a comfortable reading width. */
+body.owner-workspace.ps-shell.wl-site{--wl-side:0px}
+body.owner-workspace.ps-shell.wl-site>main.ow-main{max-width:980px!important;min-width:0!important}
+body.owner-workspace.ps-shell.wl-site .ow-access h1,body.owner-workspace.ps-shell.wl-site .ow-document-title h1{text-align:center}
+.owner-workspace .ow-document-title,.owner-workspace #ow-document,.owner-workspace #ow-reader{min-width:0;max-width:100%}
+.owner-workspace .ow-table-wrap{max-width:100%}
+@media(max-width:640px){body.owner-workspace.ps-shell.wl-site>main.ow-main{padding:24px var(--ps-pad) 56px!important}.owner-workspace .ow-toolbar{margin-bottom:20px}.owner-workspace .ow-document-title h1{font-size:clamp(34px,9vw,44px)!important}}

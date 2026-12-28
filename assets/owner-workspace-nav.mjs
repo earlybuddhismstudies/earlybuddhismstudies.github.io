@@ -49,5 +49,6 @@ export function watchOwnerWorkspaceShortcut(setVisible,{
     if(event.key===null||event.key?.startsWith(WORKSPACE_MARKER))refresh();
   });
   events.addEventListener('pageshow',refresh);
+  events.addEventListener('ebs-owner-workspace-marker-ready',refresh);
   refresh();
 }

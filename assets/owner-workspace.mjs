@@ -75,7 +75,11 @@ function fallback(uid,gen,message='Signed in. Unlock your private document.',has
 }
 function rememberShortcut(uid){
   // The account-scoped marker only controls the link in the navigation.
-  try{localStorage.setItem('ebs-private-workspace-v1:'+uid,'1')}catch{}
+  try{
+    localStorage.setItem('ebs-private-workspace-v1:'+uid,'1');
+    // Storage events are not fired in the writing tab; notify its own menu too.
+    window.dispatchEvent?.(new Event('ebs-owner-workspace-marker-ready'));
+  }catch{}
 }
 async function readDocument(key){
   const response=await fetch('/assets/owner-workspace.enc.json?v=1',{cache:'no-store',credentials:'omit'});
