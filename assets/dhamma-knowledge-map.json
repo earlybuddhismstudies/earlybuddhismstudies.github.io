@@ -4691,6 +4691,57 @@
           "href": "https://suttacentral.net/ma211"
         }
       }
+    },
+    {
+      "id": "d282-sila-samadhi",
+      "from": "sila",
+      "to": "samadhi",
+      "type": "conditional",
+      "statement": "Trained conduct supports lasting collectedness.",
+      "limit": "No fixed duration or automatic jhāna threshold is stated.",
+      "sources": [
+        "d282"
+      ],
+      "references": {
+        "d282": {
+          "label": "D 282 · 55b.6–56a.4",
+          "href": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/068-tagged.txt#L869-L875"
+        }
+      }
+    },
+    {
+      "id": "d282-samadhi-panna",
+      "from": "samadhi",
+      "to": "panna",
+      "type": "conditional",
+      "statement": "Cultivated collectedness supports obtaining wisdom.",
+      "limit": "Does not exclude ethical discernment earlier in training.",
+      "sources": [
+        "d282"
+      ],
+      "references": {
+        "d282": {
+          "label": "D 282 · 55b.6–56a.4",
+          "href": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/068-tagged.txt#L869-L875"
+        }
+      }
+    },
+    {
+      "id": "d282-panna-vimutti",
+      "from": "panna",
+      "to": "vimutti",
+      "type": "conditional",
+      "statement": "Cultivated wisdom supports freedom from desire, hatred and delusion.",
+      "limit": "Not a claim that the words wisdom and release are synonymous.",
+      "sources": [
+        "d282"
+      ],
+      "references": {
+        "d282": {
+          "label": "D 282 · 55b.6–56a.4",
+          "href": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/068-tagged.txt#L869-L875"
+        }
+      }
     }
   ],
   "sources": [
@@ -5264,6 +5315,15 @@
       "original": "https://suttacentral.net/t13",
       "comparison": "/texts/mn117.html#study-comparative-study",
       "note": "The last two are 直度 (crossing/release) and 直慧 (wisdom). The map uses correspondence labels; 慧 does not independently establish whether the underlying term was jñāna or prajñā."
+    },
+    {
+      "id": "d282",
+      "label": "D 282 · Śikṣātrayasūtra",
+      "study": "/ethical-purification-in-early-buddhism.html#threefold-last-journey-20261228",
+      "ref": "D 282 · 55b.6–56a.4",
+      "original": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/068-tagged.txt#L869-L875",
+      "comparison": "/study/samadhi/index.html#threefold-last-journey-20261228",
+      "note": "The short Tibetan discourse gives the development from training in conduct to lasting collectedness, acquiring wisdom, and liberation from desire, hatred and delusion; the ensuing knowledge concerns the ended influxes. D 1 and D 6 have related readings. No ten-factor distribution."
     }
   ],
   "routes": [
@@ -6419,6 +6479,17 @@
       "nodes": [
         "sammavimutti",
         "sammannana"
+      ]
+    },
+    {
+      "id": "threefold-d282",
+      "label": "The three trainings and release",
+      "source": "d282",
+      "nodes": [
+        "sila",
+        "samadhi",
+        "panna",
+        "vimutti"
       ]
     }
   ],
