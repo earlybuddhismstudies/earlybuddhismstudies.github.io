@@ -14,10 +14,10 @@ export function indexData(data){
    if(!sources.has(r.source)||r.nodes.length<2||new Set(r.nodes).size!==r.nodes.length||r.nodes.some(n=>!nodes.has(n))||(r.kind&&r.kind!=="network"))throw new Error("Invalid map formulation");
    const members=new Set(r.nodes);
    const ids=r.kind==="network"?r.edges:r.nodes.slice(1).map((n,i)=>[...edges.values()].find(e=>e.from===r.nodes[i]&&e.to===n&&e.sources.includes(r.source))?.id);
-   if(!ids?.length||new Set(ids).size!==ids.length||ids.some(id=>{const e=edges.get(id);return !e||!members.has(e.from)||!members.has(e.to)||!e.sources.includes(r.source)}))throw new Error("Invalid formulation relationships");
+   if(!ids?.length||new Set(ids).size!==ids.length||ids.some(id=>{const e=edges.get(id);return !e||!members.has(e.from)||!members.has(e.to)||!e.sources.includes(r.source)}))throw new Error("Invalid map formulation: relationships");
    const connected=new Set([r.nodes[0]]);
    for(let i=0;i<r.nodes.length;i++)for(const id of ids){const e=edges.get(id);if(connected.has(e.from)||connected.has(e.to)){connected.add(e.from);connected.add(e.to)}}
-   if(connected.size!==members.size)throw new Error("Disconnected map formulation");
+   if(connected.size!==members.size)throw new Error("Invalid map formulation: disconnected network");
    routeEdges.set(r.id,new Set(ids));
  }
  if(new Set([...routeEdges.values()].flatMap(ids=>[...ids])).size!==edges.size)throw new Error("Unmapped relationship");
