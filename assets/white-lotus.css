@@ -451,9 +451,10 @@ body.ps-shell .ts-section > .ts-summary-takeaway {
 
 /* Thematic reading template: an opening synthesis before the full evidence.
    Shared by generated studies, Vinaya chapters and the older source registers. */
+html body.ps-shell.wl-site[data-branch] .ts-section.study-part.ts-summary,
 body.ps-shell.wl-site .ts-section.ts-summary {
-  margin-block:clamp(1.7rem,4vw,2.8rem);
-  padding-block:clamp(1.2rem,3vw,2rem);
+  margin-block:clamp(1.7rem,4vw,2.8rem)!important;
+  padding-block:clamp(1.2rem,3vw,2rem)!important;
   border-top:var(--wl-line)!important;border-bottom:var(--wl-line)!important;
 }
 body.ps-shell.wl-site .ts-section.ts-summary > h2 {
