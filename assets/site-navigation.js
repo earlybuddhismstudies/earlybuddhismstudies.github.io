@@ -90,7 +90,7 @@ if (ebsConceptPage) {
 }
 
 // Shared across research pages, collections and the language studio.
-import('/assets/pali-shell.js?v=' + (ebsConceptPage ? ebsTemplateAssetVersion + '-night-art-1' : 'night-art-1')).catch(console.warn);
+import('/assets/pali-shell.js?v=' + (ebsConceptPage ? ebsTemplateAssetVersion + '-night-art-2' : 'night-art-2')).catch(console.warn);
 
 /* Source quotations: keep citation and translation credit together below the text. */
 function ebsSourceQuoteFooters(){
@@ -124,4 +124,4 @@ import('/assets/research-feedback.mjs?v=3').catch(console.warn);
 import('/assets/source-passages.js?v=1').catch(console.warn);
 
 // Ensure controls are mounted even if an older cached layout won the shared-shell race.
-import('/assets/header-tools.mjs?v=night-art-1').catch(console.warn);
+import('/assets/header-tools.mjs?v=night-art-2').catch(console.warn);
