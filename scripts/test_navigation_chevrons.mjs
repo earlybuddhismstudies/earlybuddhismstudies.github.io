@@ -245,6 +245,21 @@ try{
          const isolated=graph.querySelectorAll('button[data-edge]').length===1&&!graph.querySelector('button[data-edge="akusala-kusala"]');
          change(route,'path-supports');change(concept,'sammasamadhi');
          const supports=graph.querySelectorAll('button[data-type="support"]').length;
+         change(route,'eightfold-path');change(concept,'atthangikamagga');
+         const fullPath=graph.querySelectorAll('button[data-type="membership"]').length===8&&document.querySelectorAll('#km-route-view button').length===9;
+         change(route,'path-cooperation');change(concept,'sammavaca');
+         const cooperate=graph.querySelectorAll('button[data-edge]').length===3&&graph.querySelectorAll('button[data-type="practice"]').length===2;
+         change(route,'path-groups-mn44');change(concept,'sammavayama');
+         const paliEffort=!!graph.querySelector('button[data-edge="sammavayama-samadhi-group"]')&&!graph.querySelector('button[data-edge="sammavayama-panna-group"]');
+         change(route,'path-groups-ma210');
+         graph.querySelector('button[data-edge="sammavayama-panna-group"]').click();
+         const chineseEffort=!!graph.querySelector('button[data-edge="sammavayama-panna-group"]')&&!graph.querySelector('button[data-edge="sammavayama-samadhi-group"]')&&document.querySelector('#km-evidence').innerText.includes('788c12–13');
+         change(route,'path-progression-mn117');
+         const paliEnd=[...document.querySelectorAll('#km-route-view button')].slice(-2).map(b=>b.dataset.node).join(',')==='sammannana,sammavimutti';
+         change(route,'path-progression-ma189');
+         const chineseEnd=[...document.querySelectorAll('#km-route-view button')].slice(-2).map(b=>b.dataset.node).join(',')==='sammavimutti,sammannana';
+         change(route,'path-supports');change(concept,'sammasamadhi');
+         const supportFit=[...document.querySelectorAll("#km-route-view button,#km-map button")].every(e=>{const r=e.getBoundingClientRect();return r.left>=-1&&r.right<=innerWidth+1&&e.scrollWidth<=e.clientWidth+3});
          change(route,'awakening-factors');
          const awakening=document.querySelectorAll('#km-route-view button').length===7&&document.querySelectorAll('#km-route-view .km-route-arrow').length===6;
          change(route,'dependent-arising');change(concept,'tanha');
@@ -272,9 +287,9 @@ try{
          change(route,'all');change(concept,'pamojja');
          const controls=[...document.querySelectorAll('#km-app select,#km-app button')].filter(e=>e.getClientRects().length);
          const fit=controls.every(e=>{const r=e.getBoundingClientRect();return r.left>=-1&&r.right<=innerWidth+1&&e.scrollWidth<=e.clientWidth+3});
-         return {all,chain,selected,ethics,evidence,definition,wisdom,deepLink,branchCount,networkArrows,branchEvidence,isolated,supports,awakening,arising,cessation,cessationFit,cessationEvidence,contextEntry:!!contextEntry,fieldSeed,full,an11,ma43,upanisa:!!upanisa,longFit,fit,overflow:document.documentElement.scrollWidth>innerWidth+1};
+         return {all,chain,selected,ethics,evidence,definition,wisdom,deepLink,branchCount,networkArrows,branchEvidence,isolated,supports,fullPath,cooperate,paliEffort,chineseEffort,paliEnd,chineseEnd,supportFit,awakening,arising,cessation,cessationFit,cessationEvidence,contextEntry:!!contextEntry,fieldSeed,full,an11,ma43,upanisa:!!upanisa,longFit,fit,overflow:document.documentElement.scrollWidth>innerWidth+1};
        })()`);
-       assert.ok(map.all===5&&map.chain===7&&map.selected==='sila'&&map.ethics===1&&map.evidence&&map.definition==='/study/sila/index.html#definitions'&&map.wisdom==='panna'&&map.deepLink==='panna'&&map.branchCount===2&&map.networkArrows===0&&map.branchEvidence&&map.isolated&&map.supports===3&&map.awakening&&map.arising&&map.cessation&&map.cessationFit&&map.cessationEvidence&&map.contextEntry&&map.fieldSeed&&map.full&&map.an11&&map.ma43&&map.upanisa&&map.longFit&&map.fit&&!map.overflow,path+' interactive graph '+JSON.stringify(map));
+       assert.ok(map.all===5&&map.chain===7&&map.selected==='sila'&&map.ethics===1&&map.evidence&&map.definition==='/study/sila/index.html#definitions'&&map.wisdom==='panna'&&map.deepLink==='panna'&&map.branchCount===2&&map.networkArrows===0&&map.branchEvidence&&map.isolated&&map.supports===7&&map.fullPath&&map.cooperate&&map.paliEffort&&map.chineseEffort&&map.paliEnd&&map.chineseEnd&&map.supportFit&&map.awakening&&map.arising&&map.cessation&&map.cessationFit&&map.cessationEvidence&&map.contextEntry&&map.fieldSeed&&map.full&&map.an11&&map.ma43&&map.upanisa&&map.longFit&&map.fit&&!map.overflow,path+' interactive graph '+JSON.stringify(map));
        console.log(path+' '+width+'px PASS: relationships, routes, definition, sources, deep link and viewport');
      }
      if(path==='/texts/sutta-studies.html'){
