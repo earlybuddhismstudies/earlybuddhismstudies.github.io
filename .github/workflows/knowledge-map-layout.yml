@@ -1,0 +1,37 @@
+name: Dhamma knowledge map layout
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'dhamma-knowledge-map.html'
+      - 'assets/dhamma-knowledge-map.*'
+      - 'scripts/test_knowledge_map_layout.mjs'
+      - '.github/workflows/knowledge-map-layout.yml'
+  pull_request:
+    paths:
+      - 'dhamma-knowledge-map.html'
+      - 'assets/dhamma-knowledge-map.*'
+      - 'scripts/test_knowledge_map_layout.mjs'
+      - '.github/workflows/knowledge-map-layout.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  render-map:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check desktop and mobile map with dense and sparse relationships
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/ebs-map-http.log 2>&1 &
+          for i in {1..20}; do curl --fail --silent http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
+          node scripts/test_knowledge_map_layout.mjs http://127.0.0.1:8765 google-chrome
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: knowledge-map-layout-results
+          path: knowledge-map-results/
+          retention-days: 14

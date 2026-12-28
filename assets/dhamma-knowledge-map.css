@@ -134,3 +134,58 @@
  .km-graph[data-layout="both"] .km-column-left{grid-column:1;grid-row:2}
  .km-graph[data-layout="both"] .km-column-right{grid-column:2;grid-row:2}
 }
+
+
+/* Dense networks are a readable two-sided register beneath a clearly marked
+   focus node. This avoids narrow terms and a long, empty central column.
+   Arrow symbols retain their meaning; every individual evidence link remains. */
+.km-graph[data-density="dense"]{
+ grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(16px,3cqw,30px);
+ row-gap:20px;align-items:start;
+}
+.km-graph[data-density="dense"] .km-center{
+ grid-column:1/-1;grid-row:auto;justify-self:center;width:min(100%,240px);
+ display:grid;gap:8px;
+}
+.km-graph[data-density="dense"] .km-center .km-node{
+ border:1.5px solid var(--ebs-accent);background:transparent;
+}
+.km-graph[data-density="dense"] .km-column{
+ display:grid;grid-template-columns:minmax(0,1fr);grid-row:auto;grid-column:auto;
+ gap:12px;min-width:0;
+}
+.km-graph[data-density="dense"] .km-column-empty{display:none}
+.km-graph[data-density="dense"]:is([data-layout="incoming"],[data-layout="outgoing"]){
+ grid-template-columns:minmax(0,480px);justify-content:center;
+}
+.km-graph[data-density="dense"] .km-column-title{
+ min-height:2em;display:flex;align-items:end;justify-content:center;
+ margin:0;color:var(--ebs-muted);
+}
+.km-graph[data-density="dense"] .km-neighbor{
+ display:grid;align-items:center;gap:8px;min-height:82px;
+}
+.km-graph[data-density="dense"] .km-column-left .km-neighbor{
+ grid-template-columns:minmax(0,1fr) minmax(76px,.52fr)
+}
+.km-graph[data-density="dense"] .km-column-right .km-neighbor{
+ grid-template-columns:minmax(76px,.52fr) minmax(0,1fr)
+}
+.km-graph[data-density="dense"] .km-node{
+ min-height:82px;overflow-wrap:anywhere;line-height:1.25;
+}
+.km-graph[data-density="dense"] .km-arrow{transform:none}
+@container(max-width:480px){
+ .km-graph[data-density="dense"]{grid-template-columns:minmax(0,1fr);gap:20px}
+ .km-graph[data-density="dense"] .km-column{gap:10px}
+ .km-graph[data-density="dense"] .km-column-title{justify-content:start}
+ .km-graph[data-density="dense"] .km-column-left .km-neighbor{
+  grid-template-columns:minmax(0,1fr) minmax(86px,.52fr)
+ }
+ .km-graph[data-density="dense"] .km-column-right .km-neighbor{
+  grid-template-columns:minmax(86px,.52fr) minmax(0,1fr)
+ }
+ .km-graph[data-density="dense"] .km-column-right .km-neighbor .km-relation-button{order:0}
+ .km-graph[data-density="dense"] .km-column-right .km-neighbor .km-node{order:1}
+ .km-graph[data-density="dense"] .km-relation-button[data-edge] .km-arrow{transform:none}
+}

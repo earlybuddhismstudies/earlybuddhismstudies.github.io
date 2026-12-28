@@ -107,7 +107,10 @@ export function mountMap(data,root=document){
    }
    const center=el("div","km-center");center.append(el("div","km-column-title","Selected concept"),graphNode(state.concept,true));
    graph.dataset.layout=lhs.length&&rhs.length?"both":lhs.length?"incoming":rhs.length?"outgoing":"isolated";
-   graph.append(column(lhs,true),center,column(rhs,false));
+   const dense=all.length>=6;
+   graph.dataset.density=dense?"dense":"simple";
+   if(dense)graph.append(center,column(lhs,true),column(rhs,false));
+   else graph.append(column(lhs,true),center,column(rhs,false));
    $("km-announcement").textContent=nodeLabel(state.concept)+": "+all.length+" mapped relationship"+(all.length===1?"":"s")+" in this view.";
  }
  function renderDetail(){
