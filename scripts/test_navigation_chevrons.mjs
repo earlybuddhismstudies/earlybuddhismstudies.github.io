@@ -18,7 +18,7 @@ try{
  await new Promise((ok,no)=>{socket.addEventListener('open',ok,{once:true});socket.addEventListener('error',no,{once:true})});
  socket.addEventListener('message',e=>{const m=JSON.parse(e.data),p=pending.get(m.id);if(!p)return;pending.delete(m.id);clearTimeout(p.timer);m.error?p.no(Error(m.error.message)):p.ok(m.result)});
  const call=(method,params={})=>new Promise((ok,no)=>{const id=++seq,timer=setTimeout(()=>{pending.delete(id);no(Error(method+' timeout'))},20000);pending.set(id,{ok,no,timer});socket.send(JSON.stringify({id,method,params}))});
- const evaluate=async expression=>{const r=await call('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.text);return r.result.value};
+ const evaluate=async expression=>{const r=await call('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.exception?.description||r.exceptionDetails.text);return r.result.value};
  await call('Page.enable');
  for(const path of pages){
    await call('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
@@ -63,7 +63,7 @@ try{
        ['Project',['Project Guide','About EBS']]
      ];
      if(width<600){
-       await evaluate('document.querySelector("header button[aria-label=\"Study menu\"]").click()');
+       await evaluate(`document.querySelector('header button[aria-label="Study menu"]').click()`);
        await until(()=>evaluate('document.body.dataset.panel==="menu" && getComputedStyle(document.getElementById("ps-nav")).display!=="none"'),path+' mobile menu opens');
      }
      const nav=await evaluate(`(()=>{
@@ -79,7 +79,7 @@ try{
      if(path.startsWith('/comparative/'))assert.equal(nav.current,'/comparative-buddhist-studies.html',path+' active parent');
      if(path==='/pali/')assert.equal(nav.extra,false,'Pāli tool list stays collapsed at overview');
      if(width<600){
-       await evaluate('document.querySelector("#ps-nav button[aria-label=\"Close menu\"]").click()');
+       await evaluate(`document.querySelector('#ps-nav button[aria-label="Close menu"]').click()`);
        await until(()=>evaluate('document.body.dataset.panel!=="menu"'),path+' mobile menu closes');
      }
      console.log(path+' '+width+'px PASS: all six navigation groups fit; no clipped labels');
