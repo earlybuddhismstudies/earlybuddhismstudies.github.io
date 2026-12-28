@@ -26,6 +26,9 @@ Use the repository-wide deterministic audit `python3 scripts/check_translation_p
 
 Use `assets/ebs-study-translations.json` as a selective reuse catalog, not a canonical mirror; only reuse a range when pinned primary-language wording, edition and boundaries match and surrounding context makes the translation appropriate. Distinguish excerpts, repeated formulas, and previously reviewed alternatives. No mechanical paraphrase, no unverified attribution changes, no new AI schedule. Run language learning and alignment tests when a displayed prompt or aligned English changes. An automated provenance marker check is not independent peer review and cannot detect all unattributed copying or verify semantic fidelity.
 
+## Research-memory publication gate
+Before publishing any research-memory ledger change, validate the complete proposed ledger with the existing `scripts/research_memory.py` machinery against the fresh publication base and preserve every earlier ledger byte. Use its `--append` helper whenever possible; a later workflow failure is not a substitute for this pre-publication check. Incomplete research uses `status: open`, not `partial`; events require an exact `revision` and `blobs`, not `revision_blobs`. Put bibliographic descriptions in `note`, `limits` or `source_descriptions`; `sources` must contain actual HTTPS locators or tracked repository paths. Keep technical provenance repairs distinct from primary-text reviews and never promote partial coverage merely to make a record validate.
+
 ## Visible checkpoint protocol
 Never run a long opaque research phase without an intermediate deliverable. Each bounded phase must end by doing at least one of the following:
 - report a concrete finding or decision in the conversation;
