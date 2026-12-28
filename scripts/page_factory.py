@@ -30,6 +30,28 @@ REQUESTS = '_page_requests'
 RECEIPTS = 'scripts/page-factory/created.json'
 DIRECTORIES = {'textual': 'texts/sutta-studies.html', 'concept': 'concepts.html',
                'thematic': 'thematic-studies.html'}
+# Editorial reading order; includes reserved positions for unpublished studies.
+THEMATIC_DIRECTORY_ORDER = (
+    '/ethical-purification-in-early-buddhism.html',
+    '/speech-in-early-buddhism.html',
+    '/ethical-purification-to-jhana.html',
+    '/vinaya-ethical-purification.html',
+    '/rethinking-the-threefold-training.html',
+    '/hearing-dhamma-stream-entry.html',
+    '/from-the-gross-to-the-subtle.html',
+    '/lay-teachings.html',
+    '/women-in-early-buddhism.html',
+    '/rejected-views.html',
+    '/faq.html',
+)
+
+
+def thematic_directory_rank(href):
+    path = urlsplit(urljoin('/' + DIRECTORIES['thematic'], href)).path
+    # Unscheduled studies stay before the supplementary reference entries.
+    return THEMATIC_DIRECTORY_ORDER.index(path) if path in THEMATIC_DIRECTORY_ORDER else THEMATIC_DIRECTORY_ORDER.index('/rejected-views.html') - 0.5
+
+
 FAMILY_LABELS = {'textual': 'Textual Studies', 'concept': 'Concept Studies',
                  'thematic': 'Thematic Studies'}
 # Existing directory filter contracts, not doctrinal classifications inferred
@@ -587,6 +609,14 @@ def insert_directory(source, request):
     if len(candidates) != 1 or candidates[0]['close_start'] is None:
         raise ValueError('Ambiguous directory insertion point for ' + family)
     at = candidates[0]['close_start']
+    if family == 'thematic':
+        rank = thematic_directory_rank(href)
+        parent = doc.nodes.index(candidates[0])
+        for node in doc.nodes:
+            if parent in node['ancestors'] and 'theme-entry' in node['attrs'].get('class', '').split():
+                if thematic_directory_rank(node['attrs'].get('href', '')) > rank:
+                    at = node['start']
+                    break
     result = source[:at] + '\n' + directory_card(request) + '\n' + source[at:]
     if family == 'concept':
         cards = [n for n in Document(result).nodes if 'study-card' in n['attrs'].get('class', '').split()]

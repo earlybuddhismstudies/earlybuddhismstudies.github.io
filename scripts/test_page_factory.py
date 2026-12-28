@@ -475,6 +475,13 @@ class PageFactoryTests(unittest.TestCase):
         self.write('scripts/concept-definitions/fixture-concept.json', '{"existing":true}')
         self.assert_blocked('definition profile already exists')
 
+    def test_thematic_directory_reserves_speech_position(self):
+        request, _ = self.request('thematic', ident='speech-in-early-buddhism')
+        directory = '<div class="theme-directory"><a class="theme-entry" href="/ethical-purification-in-early-buddhism.html">Ethics</a><a class="theme-entry" href="/ethical-purification-to-jhana.html">Jhāna</a><a class="theme-entry" href="/faq.html">FAQ</a></div>'
+        result = factory.insert_directory(directory, request)
+        self.assertLess(result.index('/ethical-purification-in-early-buddhism.html'), result.index('/speech-in-early-buddhism.html'))
+        self.assertLess(result.index('/speech-in-early-buddhism.html'), result.index('/ethical-purification-to-jhana.html'))
+
     def test_thematic_summary_required_and_rendered(self):
         request, filename = self.request('thematic')
         report, updates, _ = factory.plan(self.root)
