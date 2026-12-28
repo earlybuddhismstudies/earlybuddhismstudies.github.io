@@ -109,6 +109,15 @@ class Inventory:
             self.add(path, "unmarked_primary_quote", ref, translation, line, credit)
 
     def html(self, path: str, src: str):
+        if path == "dhammapada-study.html":
+            # The verse HTML is a migration inventory as well as a no-JS
+            # reader. The live reader must not use a published translation as
+            # the default when an EBS rendering has not yet been prepared.
+            required = ("select.value='ebs'", "EBS translation pending", "Compare · Bhikkhu Sujato",
+                        "isEbs:d.querySelector", "if(t==='ebs'){if(isEbs)",
+                        'data-dhp-translator="ebs"', "JSON.stringify({p:p.checked,e:e.checked})")
+            if not all(token in src for token in required) or "select.value=saved.t" in src:
+                self.add(path, "invalid_translation_data", "", "Dhammapada must default to EBS and require explicit selection of published comparisons", 1)
         covered = []
         # Explicit Pāli/English register rows: provenance is the immediately
         # preceding label and original, not the enormous enclosing article.

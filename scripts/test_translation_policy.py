@@ -53,6 +53,12 @@ class Policy(unittest.TestCase):
         self.assertFalse(i.findings)
         i=Inventory();i.script("assets/white-lotus.js",s.replace("EBS translation","Bhikkhu Sujato",1))
         self.assertEqual(len(i.findings),1)
+    def test_dhammapada_default_preference(self):
+        s = """select.value='ebs'; EBS translation pending; Compare · Bhikkhu Sujato; isEbs:d.querySelector; if(t==='ebs'){if(isEbs); data-dhp-translator="ebs"; JSON.stringify({p:p.checked,e:e.checked})"""
+        i=Inventory();i.html("dhammapada-study.html",s)
+        self.assertFalse(i.findings)
+        i=Inventory();i.html("dhammapada-study.html",s+"select.value=saved.t")
+        self.assertEqual(i.findings[0].kind,"invalid_translation_data")
     def test_pericope_default_preference(self):
         s='window.pericopeTranslationsData={"x":{"name":"Bhikkhu Sujato","source":"mn19","segments":["1.1"],"lines":["English"]}};select.value=\'ebs\';// Compare · '
         i=Inventory();i.script("pali/pericopes/translations.js",s)

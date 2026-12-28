@@ -994,6 +994,10 @@ function phraseAnalysis(unit,indices,visit){
 }
 function reader(){
  const pi=node('div','','pi passage'),en=node('p','','rendering'),spans=[];
+ // Published English remains selectable for reading; never silently replace an
+ // unavailable EBS translation. Prepared guided lessons retain their prompts.
+ const comparisonOnly=!!line.en&&line.translation!=='ebs'&&(line.id.startsWith('dhp')||(line.id.startsWith('sc/')&&!state.guided));
+ en.hidden=comparisonOnly;
  pi.lang='pi';let end=0;
  for(const m of line.en.matchAll(/[\p{L}\p{M}]+/gu)){
   const s=node('span',m[0]);spans.push(s);en.append(line.en.slice(end,m.index),s);end=m.index+m[0].length
@@ -1052,7 +1056,11 @@ function reader(){
  }else pi.append(tail);
  const bar=node('div','','reader-tools'),settings=node('details','','reading-settings'),opts=node('div','','bar');
  const listen=action('speaker','Listen',()=>{location.hash='listen'},'Listen');
- const translation=action('translate','Toggle English',()=>{en.hidden=!en.hidden;translation.setAttribute('aria-pressed',String(!en.hidden))},'Translation');
+ const translation=action('translate',comparisonOnly?'Show or hide published comparison translation':'Toggle English',()=>{en.hidden=!en.hidden;refreshCredit()},comparisonOnly?'Compare translation':'Translation');
+ function refreshCredit(){
+  translation.setAttribute('aria-pressed',String(!en.hidden));
+  if(comparisonOnly)credit.textContent=en.hidden?'EBS translation pending · Pāli source':'Comparison only · Bhikkhu Sujato · SuttaCentral';
+ }
  const focus=action('focus','Focus mode',focusMode,'Focus');focus.dataset.focusMode='';focus.setAttribute('aria-pressed',String(document.body.classList.contains('ps-focus')));
  const menu=action('options','Reading settings',()=>{settings.open=!settings.open;menu.setAttribute('aria-expanded',String(settings.open))});
  bar.append(listen,translation,focus,menu);
@@ -1065,6 +1073,7 @@ function reader(){
  opts.append(btn('Toggle Pāli',()=>{pi.hidden=!pi.hidden;closeAnalysis()}),btn('Word colours',()=>{state.colours=pi.classList.toggle('show-status');legend.hidden=!state.colours;save()}),learn,a('Translation practice','#translate'));
  settings.append(node('summary','Reading settings'),opts,legend);
  const credit=a(line.id.startsWith('sc/')||line.id.startsWith('dhp')?(line.en?(line.translation==='ebs'?'EBS translation':'Bhikkhu Sujato · SuttaCentral'):'Pāli · SuttaCentral'):'EBS · '+label(line),line.url);credit.className='credit';
+ refreshCredit();
  add(pi,en,credit,bar,settings);
  const note=node('section','','reading-note');
  if(line.lesson)note.append(node('h2','How to read this sentence'),p(line.lesson));
@@ -1081,7 +1090,7 @@ function reader(){
  if(resume?.line===line){
   pi.hidden=resume.hidePali;
   en.hidden=resume.hideEnglish;
-  translation.setAttribute('aria-pressed',String(!en.hidden));
+  refreshCredit();
   const chosen=resume.selection;
   if(chosen&&!pi.hidden){
    const hit=buttons.find(([t])=>t.j===chosen.index);
