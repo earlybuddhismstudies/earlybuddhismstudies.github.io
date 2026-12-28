@@ -94,7 +94,7 @@ export function mountMap(data,root=document){
    const lhs=[],rhs=[];
    for(const e of all){if(e.type==="reciprocal"){rhs.push(e);continue}if(e.to===state.concept)lhs.push(e);else rhs.push(e)}
    function column(items,left){
-     const col=el("div","km-column km-column-"+(left?"left":"right"));
+     const col=el("div","km-column km-column-"+(left?"left":"right")+(items.length?"":" km-column-empty"));
      col.append(el("div","km-column-title",left?"Connections to this concept":"Connections from / reciprocal"));
      if(!items.length)col.append(el("p","km-empty","No connection in this view"));
      for(const e of items){
@@ -106,6 +106,7 @@ export function mountMap(data,root=document){
      return col;
    }
    const center=el("div","km-center");center.append(el("div","km-column-title","Selected concept"),graphNode(state.concept,true));
+   graph.dataset.layout=lhs.length&&rhs.length?"both":lhs.length?"incoming":rhs.length?"outgoing":"isolated";
    graph.append(column(lhs,true),center,column(rhs,false));
    $("km-announcement").textContent=nodeLabel(state.concept)+": "+all.length+" mapped relationship"+(all.length===1?"":"s")+" in this view.";
  }
