@@ -1,0 +1,926 @@
+{
+  "pali_scope": {
+    "segments": 73949,
+    "files": 422,
+    "lexical_uddana_segments": 108,
+    "categories": {
+      "Suttavibhanga": {
+        "Tassuddana": 15,
+        "other": 9
+      },
+      "Khandhaka": {
+        "Tassuddana": 21,
+        "other": 2
+      },
+      "Parivara": {
+        "Tassuddana": 53,
+        "other": 8
+      }
+    },
+    "khandhaka_tassuddana": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ]
+  },
+  "pali_markers": [
+    "pli-tv-bu-vb-ay2:3.20",
+    "pli-tv-bu-vb-np10:2.4.10",
+    "pli-tv-bu-vb-np20:2.33",
+    "pli-tv-bu-vb-np30:2.38",
+    "pli-tv-bu-vb-pc10:2.3.10",
+    "pli-tv-bu-vb-pc20:2.3.9",
+    "pli-tv-bu-vb-pc30:2.3.10",
+    "pli-tv-bu-vb-pc40:3.3.8",
+    "pli-tv-bu-vb-pc50:2.3.11",
+    "pli-tv-bu-vb-pc60:2.3.9",
+    "pli-tv-bu-vb-pc70:2.3.8",
+    "pli-tv-bu-vb-pc82:2.3.8",
+    "pli-tv-bu-vb-pc92:2.2.9",
+    "pli-tv-bu-vb-pj1:9.7.31",
+    "pli-tv-bu-vb-pj2:6.4.13",
+    "pli-tv-bu-vb-pj3:4.11.8",
+    "pli-tv-bu-vb-pj4:7.8",
+    "pli-tv-bu-vb-pj4:9.7.25",
+    "pli-tv-bu-vb-ss13:3.2.17",
+    "pli-tv-bu-vb-ss1:4.16",
+    "pli-tv-bu-vb-ss2:3.7.10",
+    "pli-tv-bu-vb-ss3:3.6.7",
+    "pli-tv-bu-vb-ss4:3.2.5",
+    "pli-tv-bu-vb-ss5:4.16.5",
+    "pli-tv-kd10:6.3.43",
+    "pli-tv-kd11:35.1.27",
+    "pli-tv-kd12:9.1.77",
+    "pli-tv-kd13:36.4.49",
+    "pli-tv-kd15:37.1.10",
+    "pli-tv-kd16:21.3.40",
+    "pli-tv-kd17:5.6.13",
+    "pli-tv-kd18:12.11.229",
+    "pli-tv-kd19:5.7.11",
+    "pli-tv-kd1:79.4.21",
+    "pli-tv-kd1:79.4.43",
+    "pli-tv-kd20:27.4.38",
+    "pli-tv-kd21:1.16.4",
+    "pli-tv-kd22:2.9.3",
+    "pli-tv-kd2:36.4.5",
+    "pli-tv-kd3:14.11.51",
+    "pli-tv-kd4:18.6.6",
+    "pli-tv-kd5:13.13.13",
+    "pli-tv-kd6:40.3.8",
+    "pli-tv-kd7:13.2.11",
+    "pli-tv-kd7:13.2.123",
+    "pli-tv-kd8:32.1.15",
+    "pli-tv-kd9:7.20.99",
+    "pli-tv-pvr1.1:115.1",
+    "pli-tv-pvr1.1:220.1",
+    "pli-tv-pvr1.1:230.1",
+    "pli-tv-pvr1.1:237.1",
+    "pli-tv-pvr1.1:24.1",
+    "pli-tv-pvr1.1:321.1",
+    "pli-tv-pvr1.1:330.1",
+    "pli-tv-pvr1.1:57.1",
+    "pli-tv-pvr1.1:80.1",
+    "pli-tv-pvr1.8:6.1",
+    "pli-tv-pvr10:82.1",
+    "pli-tv-pvr11:69.1",
+    "pli-tv-pvr13:27.1",
+    "pli-tv-pvr14:15.1",
+    "pli-tv-pvr14:16.5",
+    "pli-tv-pvr15:41.1",
+    "pli-tv-pvr16:57.1",
+    "pli-tv-pvr17:124.1",
+    "pli-tv-pvr17:129.1",
+    "pli-tv-pvr17:145.1",
+    "pli-tv-pvr17:167.1",
+    "pli-tv-pvr17:183.1",
+    "pli-tv-pvr17:19.1",
+    "pli-tv-pvr17:199.1",
+    "pli-tv-pvr17:211.1",
+    "pli-tv-pvr17:223.1",
+    "pli-tv-pvr17:237.1",
+    "pli-tv-pvr17:256.1",
+    "pli-tv-pvr17:259.1",
+    "pli-tv-pvr17:36.1",
+    "pli-tv-pvr17:52.1",
+    "pli-tv-pvr17:85.1",
+    "pli-tv-pvr18:31.1",
+    "pli-tv-pvr2.1:162.1",
+    "pli-tv-pvr2.1:173.1",
+    "pli-tv-pvr2.1:184.1",
+    "pli-tv-pvr2.1:23.1",
+    "pli-tv-pvr2.1:40.1",
+    "pli-tv-pvr2.1:55.1",
+    "pli-tv-pvr20:45.1",
+    "pli-tv-pvr21:64.1",
+    "pli-tv-pvr3:0.3",
+    "pli-tv-pvr4:28.1",
+    "pli-tv-pvr4:84.1",
+    "pli-tv-pvr5:175.1",
+    "pli-tv-pvr6:24.1",
+    "pli-tv-pvr7:108.1",
+    "pli-tv-pvr7:115.1",
+    "pli-tv-pvr7:122.1",
+    "pli-tv-pvr7:137.1",
+    "pli-tv-pvr7:14.1",
+    "pli-tv-pvr7:146.1",
+    "pli-tv-pvr7:150.1",
+    "pli-tv-pvr7:3.1",
+    "pli-tv-pvr7:35.1",
+    "pli-tv-pvr7:45.6",
+    "pli-tv-pvr7:54.1",
+    "pli-tv-pvr7:6.6",
+    "pli-tv-pvr7:70.1",
+    "pli-tv-pvr7:91.1",
+    "pli-tv-pvr9:8.1"
+  ],
+  "pali_diagnostic_readings": {
+    "pli-tv-kd1:79.4.30": "Khandhake vinaye ceva,",
+    "pli-tv-kd1:79.4.31": "parivāre ca mātike;",
+    "pli-tv-kd1:79.4.32": "Yathātthakārī kusalo,",
+    "pli-tv-kd1:79.4.33": "paṭipajjati yoniso.",
+    "pli-tv-kd1:79.4.34": "Yo gavaṁ na vijānāti,",
+    "pli-tv-kd1:79.4.35": "na so rakkhati gogaṇaṁ;",
+    "pli-tv-kd1:79.4.36": "Evaṁ sīlaṁ ajānanto,",
+    "pli-tv-kd1:79.4.37": "kiṁ so rakkheyya saṁvaraṁ.",
+    "pli-tv-kd1:79.4.38": "Pamuṭṭhamhi ca suttante,",
+    "pli-tv-kd1:79.4.39": "abhidhamme ca tāvade;",
+    "pli-tv-kd1:79.4.40": "Vinaye avinaṭṭhamhi,",
+    "pli-tv-kd1:79.4.41": "puna tiṭṭhati sāsanaṁ.",
+    "pli-tv-kd1:79.4.42": "Tasmā saṅgāhaṇāhetuṁ,",
+    "pli-tv-kd1:79.4.43": "uddānaṁ anupubbaso;",
+    "pli-tv-kd1:79.4.44": "Pavakkhāmi yathāñāyaṁ,",
+    "pli-tv-kd1:79.4.45": "suṇātha mama bhāsato.",
+    "pli-tv-kd1:79.4.46": "Vatthu nidānaṁ āpatti,",
+    "pli-tv-kd1:79.4.47": "nayā peyyālameva ca;",
+    "pli-tv-kd1:79.4.48": "Dukkaraṁ taṁ asesetuṁ,",
+    "pli-tv-kd1:79.4.49": "nayato taṁ vijānathāti.",
+    "pli-tv-kd4:18.6.7": "Vassaṁvuṭṭhā kosalesu,",
+    "pli-tv-kd4:18.6.33": "Imamhi khandhake vatthūni chacattārīsāti.",
+    "pli-tv-bu-vb-pc10:2.3.10": "Tassuddānaṁ",
+    "pli-tv-bu-vb-pc10:2.3.11": "Musā omasapesuññaṁ,",
+    "pli-tv-bu-vb-pc10:2.3.12": "padaseyyāya ve duve;",
+    "pli-tv-bu-vb-pc10:2.3.13": "Aññatra viññunā bhūtā,",
+    "pli-tv-bu-vb-pc10:2.3.14": "duṭṭhullāpatti khaṇanāti.",
+    "pli-tv-kd6:35.6.2": "“anujānāmi, bhikkhave, aṭṭha pānāni—",
+    "pli-tv-kd6:35.6.3": "ambapānaṁ jambupānaṁ cocapānaṁ mocapānaṁ madhūkapānaṁ muddikapānaṁ sālūkapānaṁ phārusakapānaṁ.",
+    "pli-tv-kd6:40.3.59": "Keṇi ambo jambu coca,",
+    "pli-tv-kd6:40.3.60": "Mocamadhumuddikasālukaṁ.",
+    "pli-tv-kd6:40.3.61": "Phārusakā ḍākapiṭṭhaṁ,",
+    "pli-tv-kd21:1.16.17": "Upāliṁ vinayaṁ pucchi,",
+    "pli-tv-kd21:1.16.18": "suttantānandapaṇḍitaṁ;",
+    "pli-tv-kd21:1.7.14": "Atha kho āyasmā mahākassapo āyasmantaṁ upāliṁ paṭhamassa pārājikassa vatthumpi pucchi, nidānampi pucchi, puggalampi pucchi, paññattimpi pucchi, anupaññattimpi pucchi, āpattimpi pucchi, anāpattimpi pucchi.",
+    "pli-tv-kd21:1.8.12": "Atha kho āyasmā mahākassapo āyasmantaṁ ānandaṁ brahmajālassa nidānampi pucchi, puggalampi pucchi."
+  },
+  "chinese_scope": {
+    "1421": {
+      "sha256": "a80293f948b6778a8e320dd3d6c88dc534c79a66d3d31d6254ecb5f3244afdc4",
+      "title": "彌沙塞部和醯五分律",
+      "prose_elements": 4226,
+      "marked_paragraphs": [],
+      "marker_count": 0,
+      "diagnostic_readings": {},
+      "medicine_heading": [
+        {
+          "line": "0147b06",
+          "title": "第三分之七藥法"
+        }
+      ]
+    },
+    "1448": {
+      "sha256": "1976c8c4a2c3646ca24ea5e128829865883f8e503d0d38479d4aad89730bc9f6",
+      "title": "根本說一切有部毘奈耶藥事",
+      "prose_elements": 446,
+      "marked_paragraphs": [
+        {
+          "locator": "pT24p0001a0701",
+          "label": "初攝頌曰：",
+          "following_verse_locator": "lgT24p0001a0801"
+        },
+        {
+          "locator": "pT24p0001b0501",
+          "label": "內攝頌曰：",
+          "following_verse_locator": "lgT24p0001b0601"
+        },
+        {
+          "locator": "pT24p0019b2801",
+          "label": "內攝頌曰：",
+          "following_verse_locator": "lgT24p0019b2901"
+        },
+        {
+          "locator": "pT24p0069b0301",
+          "label": "攝頌曰：",
+          "following_verse_locator": "lgT24p0069b0401"
+        }
+      ],
+      "marker_count": 4,
+      "diagnostic_readings": {
+        "lgT24p0001a0801": "開許用諸藥、膏油治疥病、眼藥及風癎、畢隣婆蹉等。",
+        "pT24p0001a2701": "「言更藥者，謂八種漿。云何為八？一、招者漿西方樹名，亦名顛咀梨。角同皂莢，其味如梅，角寬一兩指，長三四寸，時人鎮食；二、毛者漿即芭蕉子，以少胡椒粖安在果上，手極捼之，皆變成水；三、孤洛迦漿狀如酸棗，其味一種，唯有此棗無甜者；四、阿說他果；五、烏曇跋羅其果大如李；六、鉢魯灑其果狀如蘡薁子，味亦相似；七、篾栗墜漿即是葡萄菓；八、渴樹羅漿形如小棗，甜而且澁，樹多獨立，形若椶櫚。此等諸漿，皆須淨洗手，淨濾漉，然後堪飲。」",
+        "lgT24p0001b0601": "椰子芭蕉及酸棗、阿說他果烏跋羅、蘡薁蒲萄渴樹羅、是謂八種漿應識。",
+        "lgT24p0019b2901": "王城那蘭陀、波吒竹仗林、弶伽勝峯山、響聲薜舍離。",
+        "lgT24p0069b0401": "馬王仙作證，蛇命鳥王恩，鸚鵡尾提訶，龜蘇二商主。"
+      }
+    },
+    "1451": {
+      "sha256": "2a26900fd9c4ab898761493a8dd73e36bf0f285ceb78878d0ca2396a35018257",
+      "title": "根本說一切有部毘奈耶雜事",
+      "prose_elements": 1230,
+      "marked_paragraphs": [
+        {
+          "locator": "pT24p0207a1201",
+          "label": "大門總攝頌曰：",
+          "following_verse_locator": "lgT24p0207a1301"
+        },
+        {
+          "locator": "pT24p0207a1501",
+          "label": "別門第一總攝頌曰：",
+          "following_verse_locator": "lgT24p0207a1601"
+        },
+        {
+          "locator": "pT24p0207a1801",
+          "label": "第一門第一子攝頌曰：",
+          "following_verse_locator": "lgT24p0207a1901"
+        },
+        {
+          "locator": "pT24p0209b0401",
+          "label": "第一門第二子攝頌曰：",
+          "following_verse_locator": "lgT24p0209b0501"
+        },
+        {
+          "locator": "pT24p0217b2001",
+          "label": "第一門第三子攝頌曰：",
+          "following_verse_locator": "lgT24p0217b2101"
+        },
+        {
+          "locator": "pT24p0218a2101",
+          "label": "第一門第四子攝頌曰：",
+          "following_verse_locator": "lgT24p0218a2201"
+        },
+        {
+          "locator": "pT24p0220c1801",
+          "label": "第一門第五子攝頌曰：",
+          "following_verse_locator": "lgT24p0220c1901"
+        },
+        {
+          "locator": "pT24p0223c0601",
+          "label": "第一門第六子攝頌曰：",
+          "following_verse_locator": "lgT24p0223c0701"
+        },
+        {
+          "locator": "pT24p0224c2101",
+          "label": "第一門第七子攝頌曰：",
+          "following_verse_locator": "lgT24p0224c2201"
+        },
+        {
+          "locator": "pT24p0227b0901",
+          "label": "第一門第八子攝頌曰：",
+          "following_verse_locator": "lgT24p0227b1001"
+        },
+        {
+          "locator": "pT24p0228c2701",
+          "label": "第一門第九子攝頌曰：",
+          "following_verse_locator": "lgT24p0228c2801"
+        },
+        {
+          "locator": "pT24p0229b1701",
+          "label": "第一門第十子攝頌曰：",
+          "following_verse_locator": "lgT24p0229b1801"
+        },
+        {
+          "locator": "pT24p0230b2401",
+          "label": "第二門總攝頌曰：",
+          "following_verse_locator": "lgT24p0230b2501"
+        },
+        {
+          "locator": "pT24p0230b2701",
+          "label": "第二門第一子攝頌曰：",
+          "following_verse_locator": "lgT24p0230b2801"
+        },
+        {
+          "locator": "pT24p0231a2401",
+          "label": "第二門第二子攝頌曰：",
+          "following_verse_locator": "lgT24p0231a2501"
+        },
+        {
+          "locator": "pT24p0233c0901",
+          "label": "第二門第三子攝頌曰：",
+          "following_verse_locator": "lgT24p0233c1001"
+        },
+        {
+          "locator": "pT24p0234a0901",
+          "label": "第二門第四子攝頌曰：",
+          "following_verse_locator": "lgT24p0234a1001"
+        },
+        {
+          "locator": "pT24p0244a2201",
+          "label": "第二門第五子攝頌曰：",
+          "following_verse_locator": "lgT24p0244a2301"
+        },
+        {
+          "locator": "pT24p0246b0101",
+          "label": "第二門第六子攝頌曰：",
+          "following_verse_locator": "lgT24p0246b0201"
+        },
+        {
+          "locator": "pT24p0247b0701",
+          "label": "第二門第七子攝頌曰：",
+          "following_verse_locator": "lgT24p0247b0801"
+        },
+        {
+          "locator": "pT24p0250a0401",
+          "label": "第二門第八子攝頌曰：",
+          "following_verse_locator": "lgT24p0250a0501"
+        },
+        {
+          "locator": "pT24p0250a1901",
+          "label": "第二門第九子攝頌曰：",
+          "following_verse_locator": "lgT24p0250a2001"
+        },
+        {
+          "locator": "pT24p0250c1501",
+          "label": "第二門第十子攝頌曰：",
+          "following_verse_locator": "lgT24p0250c1601"
+        },
+        {
+          "locator": "pT24p0262a2701",
+          "label": "第三門別門總攝頌曰：",
+          "following_verse_locator": "lgT24p0262a2801"
+        },
+        {
+          "locator": "pT24p0262b0101",
+          "label": "第三門第一子攝頌曰：",
+          "following_verse_locator": "lgT24p0262b0201"
+        },
+        {
+          "locator": "pT24p0263a1201",
+          "label": "第三門第二子攝頌曰：",
+          "following_verse_locator": "lgT24p0263a1301"
+        },
+        {
+          "locator": "pT24p0263b2601",
+          "label": "第三門第三子攝頌曰：",
+          "following_verse_locator": "lgT24p0263b2701"
+        },
+        {
+          "locator": "pT24p0266a1001",
+          "label": "第三門第四子攝頌曰：",
+          "following_verse_locator": "lgT24p0266a1101"
+        },
+        {
+          "locator": "pT24p0269c1001",
+          "label": "第三門第五子攝頌曰：",
+          "following_verse_locator": "lgT24p0269c1101"
+        },
+        {
+          "locator": "pT24p0270a2001",
+          "label": "第三門第六子攝頌曰：",
+          "following_verse_locator": "lgT24p0270a2101"
+        },
+        {
+          "locator": "pT24p0271b0601",
+          "label": "第三門第七子攝頌曰：",
+          "following_verse_locator": "lgT24p0271b0701"
+        },
+        {
+          "locator": "pT24p0272b2101",
+          "label": "第三門第八子攝頌曰：",
+          "following_verse_locator": "lgT24p0272b2201"
+        },
+        {
+          "locator": "pT24p0273b2501",
+          "label": "第三門第九子攝頌曰：",
+          "following_verse_locator": "lgT24p0273b2601"
+        },
+        {
+          "locator": "pT24p0274c2901",
+          "label": "第三門第十子攝頌曰：",
+          "following_verse_locator": "lgT24p0275a0101"
+        },
+        {
+          "locator": "pT24p0275b1101",
+          "label": "第四門總攝頌曰：",
+          "following_verse_locator": "lgT24p0275b1201"
+        },
+        {
+          "locator": "pT24p0275b1401",
+          "label": "第四門第一子攝頌曰：",
+          "following_verse_locator": "lgT24p0275b1501"
+        },
+        {
+          "locator": "pT24p0276a0601",
+          "label": "第四門第二子攝頌曰：",
+          "following_verse_locator": "lgT24p0276a0701"
+        },
+        {
+          "locator": "pT24p0278a1301",
+          "label": "第四門第三子攝頌曰：",
+          "following_verse_locator": "lgT24p0278a1401"
+        },
+        {
+          "locator": "pT24p0280b0401",
+          "label": "第四門第四子攝頌曰：",
+          "following_verse_locator": "lgT24p0280b0501"
+        },
+        {
+          "locator": "pT24p0282a0601",
+          "label": "第四門第五子攝頌曰：",
+          "following_verse_locator": "lgT24p0282a0701"
+        },
+        {
+          "locator": "pT24p0282a1101",
+          "label": "第四門第六子攝頌曰：",
+          "following_verse_locator": "lgT24p0282a1201"
+        },
+        {
+          "locator": "pT24p0283a2301",
+          "label": "第四門第七子攝頌曰：",
+          "following_verse_locator": "lgT24p0283a2401"
+        },
+        {
+          "locator": "pT24p0283c2201",
+          "label": "第四門第八子攝頌曰：",
+          "following_verse_locator": "lgT24p0283c2301"
+        },
+        {
+          "locator": "pT24p0285a0401",
+          "label": "第四門第九子攝頌曰：",
+          "following_verse_locator": "lgT24p0285a0501"
+        },
+        {
+          "locator": "pT24p0285c2901",
+          "label": "第四門第十子攝頌曰：",
+          "following_verse_locator": "lgT24p0286a0101"
+        },
+        {
+          "locator": "pT24p0286c0901",
+          "label": "第五門總攝頌曰：",
+          "following_verse_locator": "lgT24p0286c1001"
+        },
+        {
+          "locator": "pT24p0286c1201",
+          "label": "第五門第一子攝頌曰：",
+          "following_verse_locator": "lgT24p0286c1301"
+        },
+        {
+          "locator": "pT24p0292a0901",
+          "label": "第五門第二子攝頌曰：",
+          "following_verse_locator": "lgT24p0292a1001"
+        },
+        {
+          "locator": "pT24p0292a2601",
+          "label": "第五門第三子攝頌曰：",
+          "following_verse_locator": "lgT24p0292a2701"
+        },
+        {
+          "locator": "pT24p0293a0901",
+          "label": "第五門第四子攝頌曰：",
+          "following_verse_locator": "lgT24p0293a1001"
+        },
+        {
+          "locator": "pT24p0294a2301",
+          "label": "第五門第五子攝頌曰：",
+          "following_verse_locator": "lgT24p0294a2401"
+        },
+        {
+          "locator": "pT24p0294c2401",
+          "label": "第五門第六子攝頌曰：",
+          "following_verse_locator": "lgT24p0294c2501"
+        },
+        {
+          "locator": "pT24p0295a1201",
+          "label": "第五門第七子攝頌曰：",
+          "following_verse_locator": "lgT24p0295a1301"
+        },
+        {
+          "locator": "pT24p0295c1401",
+          "label": "第五門第八子攝頌曰：",
+          "following_verse_locator": "lgT24p0295c1501"
+        },
+        {
+          "locator": "pT24p0296b0501",
+          "label": "第五門第九子攝頌曰：",
+          "following_verse_locator": "lgT24p0296b0601"
+        },
+        {
+          "locator": "pT24p0296c2501",
+          "label": "第五門第十子攝頌曰：",
+          "following_verse_locator": "lgT24p0296c2601"
+        },
+        {
+          "locator": "pT24p0297b1301",
+          "label": "第六門總攝頌曰：此二頌攝至第三十一卷半",
+          "following_verse_locator": "lgT24p0297b1401"
+        },
+        {
+          "locator": "pT24p0297b1801",
+          "label": "第六門第一子攝頌曰：",
+          "following_verse_locator": "lgT24p0297b1901"
+        },
+        {
+          "locator": "pT24p0297b2801",
+          "label": "內攝頌曰：",
+          "following_verse_locator": "lgT24p0297b2901"
+        },
+        {
+          "locator": "pT24p0297c2401",
+          "label": "內攝頌曰：",
+          "following_verse_locator": "lgT24p0297c2501"
+        },
+        {
+          "locator": "pT24p0298a1801",
+          "label": "內攝頌曰：",
+          "following_verse_locator": "lgT24p0298a1901"
+        },
+        {
+          "locator": "pT24p0298c0301",
+          "label": "內攝頌曰：",
+          "following_verse_locator": "lgT24p0298c0401"
+        },
+        {
+          "locator": "pT24p0300a0301",
+          "label": "第六門第二子攝頌曰：",
+          "following_verse_locator": "lgT24p0300a0401"
+        },
+        {
+          "locator": "pT24p0300c0701",
+          "label": "內攝頌曰：",
+          "following_verse_locator": "lgT24p0300c0801"
+        },
+        {
+          "locator": "pT24p0301b1701",
+          "label": "內攝頌曰：",
+          "following_verse_locator": "lgT24p0301b1801"
+        },
+        {
+          "locator": "pT24p0301c1801",
+          "label": "內攝頌曰：",
+          "following_verse_locator": "lgT24p0301c1901"
+        },
+        {
+          "locator": "pT24p0307a2601",
+          "label": "內攝頌曰：",
+          "following_verse_locator": "lgT24p0307a2701"
+        },
+        {
+          "locator": "pT24p0312b0601",
+          "label": "內攝頌曰：",
+          "following_verse_locator": "lgT24p0312b0701"
+        },
+        {
+          "locator": "pT24p0320c0501",
+          "label": "內總攝頌曰：",
+          "following_verse_locator": "lgT24p0320c0601"
+        },
+        {
+          "locator": "pT24p0320c0801",
+          "label": "第一內子攝頌曰：",
+          "following_verse_locator": "lgT24p0320c0901"
+        },
+        {
+          "locator": "pT24p0321a2401",
+          "label": "第二內子攝頌曰：",
+          "following_verse_locator": "lgT24p0321a2501"
+        },
+        {
+          "locator": "pT24p0321c2301",
+          "label": "第三內子攝頌曰：",
+          "following_verse_locator": "lgT24p0321c2401"
+        },
+        {
+          "locator": "pT24p0322a1701",
+          "label": "第四內子攝頌曰：",
+          "following_verse_locator": "lgT24p0322a1801"
+        },
+        {
+          "locator": "pT24p0322b2701",
+          "label": "第五內子攝頌曰：",
+          "following_verse_locator": "lgT24p0322b2801"
+        },
+        {
+          "locator": "pT24p0323a1301",
+          "label": "第六內子攝頌曰：",
+          "following_verse_locator": "lgT24p0323a1401"
+        },
+        {
+          "locator": "pT24p0323b2601",
+          "label": "第七內子攝頌曰：",
+          "following_verse_locator": "lgT24p0323b2701"
+        },
+        {
+          "locator": "pT24p0324c1801",
+          "label": "第六門第三子攝頌曰：",
+          "following_verse_locator": "lgT24p0324c1901"
+        },
+        {
+          "locator": "pT24p0328b2601",
+          "label": "第六門第四子攝頌曰：",
+          "following_verse_locator": "lgT24p0328b2701"
+        },
+        {
+          "locator": "pT24p0350b0701",
+          "label": "第六門第五子攝頌曰：",
+          "following_verse_locator": "lgT24p0350b0801"
+        },
+        {
+          "locator": "pT24p0351b0601",
+          "label": "內攝頌曰：",
+          "following_verse_locator": "lgT24p0351b0701"
+        },
+        {
+          "locator": "pT24p0352b2101",
+          "label": "第六門第六子攝頌曰：",
+          "following_verse_locator": "lgT24p0352b2201"
+        },
+        {
+          "locator": "pT24p0357c1801",
+          "label": "第六門第七子攝頌曰：",
+          "following_verse_locator": "lgT24p0357c1901"
+        },
+        {
+          "locator": "pT24p0358c1001",
+          "label": "第六門第八子攝頌曰：",
+          "following_verse_locator": "lgT24p0358c1101"
+        },
+        {
+          "locator": "pT24p0359b1001",
+          "label": "第六門第九子攝頌曰：",
+          "following_verse_locator": "lgT24p0359b1101"
+        },
+        {
+          "locator": "pT24p0359c2801",
+          "label": "第六門第十子攝頌曰：",
+          "following_verse_locator": "lgT24p0359c2901"
+        },
+        {
+          "locator": "pT24p0360b1801",
+          "label": "第七門總攝頌曰：",
+          "following_verse_locator": "lgT24p0360b1901"
+        },
+        {
+          "locator": "pT24p0360b2201",
+          "label": "第七門第一子攝頌曰：",
+          "following_verse_locator": "lgT24p0360b2301"
+        },
+        {
+          "locator": "pT24p0363b1501",
+          "label": "第七門第二子攝頌曰：",
+          "following_verse_locator": "lgT24p0363b1601"
+        },
+        {
+          "locator": "pT24p0364a0101",
+          "label": "第七門第三子攝頌曰：",
+          "following_verse_locator": "lgT24p0364a0201"
+        },
+        {
+          "locator": "pT24p0364a2301",
+          "label": "第七門第四子攝頌曰：",
+          "following_verse_locator": "lgT24p0364a2401"
+        },
+        {
+          "locator": "pT24p0364b2401",
+          "label": "第七門第五子攝頌曰：",
+          "following_verse_locator": "lgT24p0364b2501"
+        },
+        {
+          "locator": "pT24p0365a0601",
+          "label": "第七門第六子攝頌曰：",
+          "following_verse_locator": "lgT24p0365a0701"
+        },
+        {
+          "locator": "pT24p0365a2801",
+          "label": "第七門第七子攝頌曰：",
+          "following_verse_locator": "lgT24p0365a2901"
+        },
+        {
+          "locator": "pT24p0366b0301",
+          "label": "第七門第八子攝頌曰：",
+          "following_verse_locator": "lgT24p0366b0401"
+        },
+        {
+          "locator": "pT24p0369b2401",
+          "label": "第七門第九子攝頌曰：",
+          "following_verse_locator": "lgT24p0369b2501"
+        },
+        {
+          "locator": "pT24p0370a2101",
+          "label": "第七門第十子攝頌曰：",
+          "following_verse_locator": "lgT24p0370a2201"
+        },
+        {
+          "locator": "pT24p0370a2701",
+          "label": "第八門總攝頌曰：",
+          "following_verse_locator": "lgT24p0370a2801"
+        },
+        {
+          "locator": "pT24p0370b0101",
+          "label": "第八門第一子攝頌曰：",
+          "following_verse_locator": "lgT24p0370b0201"
+        },
+        {
+          "locator": "pT24p0371a1701",
+          "label": "第八門第二子攝頌曰：",
+          "following_verse_locator": "lgT24p0371a1801"
+        },
+        {
+          "locator": "pT24p0371c1801",
+          "label": "第八門第三子攝頌曰：",
+          "following_verse_locator": "lgT24p0371c1901"
+        },
+        {
+          "locator": "pT24p0372a1801",
+          "label": "第八門第四子攝頌曰：",
+          "following_verse_locator": "lgT24p0372a1901"
+        },
+        {
+          "locator": "pT24p0373b0201",
+          "label": "第八門第五子攝頌曰：",
+          "following_verse_locator": "lgT24p0373b0301"
+        },
+        {
+          "locator": "pT24p0374b1401",
+          "label": "第八門第六子攝頌曰：",
+          "following_verse_locator": "lgT24p0374b1501"
+        },
+        {
+          "locator": "pT24p0374c2901",
+          "label": "第八門第七子攝頌曰：",
+          "following_verse_locator": "lgT24p0375a0101"
+        },
+        {
+          "locator": "pT24p0376a2701",
+          "label": "第八門第八子攝頌曰：",
+          "following_verse_locator": "lgT24p0376a2801"
+        },
+        {
+          "locator": "pT24p0377b2001",
+          "label": "第八門第九子攝頌曰：",
+          "following_verse_locator": "lgT24p0377b2101"
+        },
+        {
+          "locator": "pT24p0381a1501",
+          "label": "第八門第十子攝頌曰：",
+          "following_verse_locator": "lgT24p0381a1601"
+        },
+        {
+          "locator": "pT24p0381c2501",
+          "label": "內攝頌曰：",
+          "following_verse_locator": "lgT24p0381c2601"
+        },
+        {
+          "locator": "pT24p0384b0701",
+          "label": "內攝頌曰：",
+          "following_verse_locator": "lgT24p0384b0801"
+        },
+        {
+          "locator": "pT24p0387c0101",
+          "label": "內攝頌曰：",
+          "following_verse_locator": "lgT24p0387c0201"
+        },
+        {
+          "locator": "pT24p0390c2501",
+          "label": "內攝頌曰：",
+          "following_verse_locator": "lgT24p0390c2601"
+        }
+      ],
+      "marker_count": 111,
+      "diagnostic_readings": {
+        "pT24p0207a0701": "此雜事四十卷中，總有八門，以大門一頌，攝盡宏綱。一一門中各有別門，總攝乃有八頌。就別門中各有十頌，合八十九頌，并內攝頌向有千行。若能讀誦憶持者，即可總閑其義。",
+        "lgT24p0207a1301": "甎石及牛毛、三衣并上座、舍利猛獸筋、笈多尼除塔。",
+        "lgT24p0207a1601": "甎揩剪爪鉢、鏡生支蹈衣、水羅生豆珠、洗足裙應結。",
+        "lgT24p0207a1901": "甎揩石白土、牛黃香益眼、打柱等諸線、瓔珞印應知。",
+        "pT24p0406a1813": "是時大迦攝波與五百阿羅漢，至畢鉢羅巖所，既集會已告大眾曰：「汝等應知！於當來世有諸苾芻，鈍根散亂，若無攝頌，於經律論不能讀誦及以受持。是故我等宜於食前先集攝略伽他事相應者，食後可集經律及論。」時諸苾芻聞是語已，白尊者言：「今可先集伽他。」既至食後白言：「先集何者？」尊者告曰：「宜先集經。」時五百阿羅漢，各共同請大迦攝波昇師子座，尊者登座告阿難陀曰：「具壽！頗能簡擇結集如來所說經不？」答曰：「能。」尊者即便作白："
+      },
+      "marker_levels": {
+        "outer": 1,
+        "branch": 8,
+        "child": 80,
+        "internal": 22
+      }
+    }
+  },
+  "date": "2026-12-29",
+  "scope": "Bounded lexical Pāli and marker-based Chinese Vinaya audit, selected diagnostic readings and edition-mediated Dīrgha fragment review. Existing EBS research and source cache used; no external retrieval.",
+  "sources": {
+    "pali_bilara": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+    "chinese": "CBETA XML, exact cached versions identified by SHA256 per file; Taisho locators recorded",
+    "parallel_index": "sc-data 9bb38e61575182ffecc36158a3a49655cdc4a6c5; checksum 57b3e526e83741cf3281b6244ae33d0e1e89344f905846f3737903a3e5d37d5f",
+    "hartmann": "Jens-Uwe Hartmann, Fragmente aus dem Dīrghāgama der Sarvāstivādins (1989), pp. 40–43, in Sanskrit-Texte aus dem buddhistischen Kanon: Neuentdeckungen und Neueditionen, Erste Folge. PDF sha256 dcfa5769ee9bca64bb36446feb3f36a619c9d78ef72e81828cb66247ab741cb1; consulted cached published edition.",
+    "sht_v_ocr": {
+      "p204": "330887869c324a184a73b4ab6b3010b8ec62579583d50a62b4ed249d3c821036",
+      "p208": "91a293cd47703e394577cb76fd9a314a2f12b3430f8616599e25957fa78e06d2",
+      "p210": "2db1c5d0d6f973d6f21c90286857ac8565b83d84e838a0d36ff488fb09952a64"
+    },
+    "literature": [
+      "Sujato, A History of Mindfulness, pp.94–95 (project PDF)",
+      "Anālayo 2011 vol. II p.635 n.3 (project PDF text)"
+    ]
+  },
+  "findings": [
+    {
+      "id": "nested-summary-system",
+      "direct": "T 1451 T XXIV 207a7–11 explains one overarching, eight branch, eighty subordinate summaries and internal verses; 111 short marker paragraphs = 89 + 22.",
+      "limits": "marker paragraphs, not total verses, lines, or all unlabelled summaries; introduction does not establish a date of composition."
+    },
+    {
+      "id": "pali-mnemonic-purpose",
+      "direct": "Kd1:79.4.42–49 reciter gives ordered uddāna for collection/retention, recognizing difficulty of exhaustive wording; preceding 30–41 refer to Khandhaka, Parivāra, mātikā. Pc10:2.3.10–14 ten rules; Kd4:18.6.6–34 46 matters.",
+      "limits": "received recitation verses, not necessarily contemporary to underlying discipline."
+    },
+    {
+      "id": "eight-drinks",
+      "pair": [
+        "pli-tv-kd6:35.6.2–3",
+        "pli-tv-kd6:40.3.59–61",
+        "T1448 pT24p0001a2701, lgT24p0001b0601"
+      ],
+      "finding": "Both list eight drinks in prose and mnemonic verse; Pali terminal chapter list, Chinese internal verse near opening; exact plant designations and order differ. Chinese prose 招者漿 vs verse 椰子. Not medically oriented."
+    },
+    {
+      "id": "council-order",
+      "pair": [
+        "T1451 pT24p0406a1813",
+        "pli-tv-kd21:1.7–8"
+      ],
+      "finding": "T1451 attributes preparatory summary verses to council and starts sūtras after meal; Pāli begins Upāli then Ānanda. Narrative portrayals, not historical minutes."
+    },
+    {
+      "id": "dirgha-local-order",
+      "witness": "SHT V 1290 c R7–9, pp.204 n.2, 208 n.35, 210 n.76; SHT III 978 as discussed in SHT V and Hartmann p.40",
+      "sequence": [
+        "Śonatāṇḍya",
+        "Kūṭatāṇḍya",
+        "Ambāṣṭa"
+      ],
+      "pali": [
+        "dn4",
+        "dn5",
+        "dn3"
+      ],
+      "chinese": [
+        "da22",
+        "da23",
+        "da20"
+      ],
+      "confidence": "published edition/OCR and Hartmann; original leaf/facsimile not read; do not reconstruct damaged characters or missing opening of summary."
+    },
+    {
+      "id": "dirgha-six",
+      "sequence": [
+        "Daśottara",
+        "Arthavistara",
+        "Saṅgīti",
+        "Catuṣpariṣat",
+        "Mahāvadāna",
+        "Mahāparinirvāṇa"
+      ],
+      "source": "Hartmann 1989 pp.41–43, Hoernle ending/beginning adjacency plus other manuscript sequences, T97/T98 and Tibetan identification. Not a complete uddāna, no direct independent review of Hoernle or newer Afghan witness."
+    },
+    {
+      "id": "middle-followup",
+      "source": "D4094 ju235b.4–5 (re-read cached Derge; pinned prior evidence); MĀ title readings from 28 Dec record, EBS sc-data index, Anālayo 2011 vol.II p.635 n.3",
+      "relations": [
+        [
+          "ma184",
+          "mn32"
+        ],
+        [
+          "ma185",
+          "mn31"
+        ],
+        [
+          "ma187",
+          "mn112"
+        ],
+        [
+          "ma188",
+          "an10.115-116"
+        ]
+      ],
+      "limits": "Tentative yongs shes association with MĀ187 knowledge title; mnyam gnyis and dmigs bcas not identified; Peking witness and further title indices not checked. Index relationships, not fresh full collation."
+    }
+  ],
+  "remaining": [
+    "More Vinaya recensions; unlabelled lists, rule-sequence concordances and chronology",
+    "SHT original images and newer Dīrgha manuscript editions",
+    "Peking D4094 analogue and Tibetan title indices",
+    "No result implies original global SN/SĀ structure."
+  ]
+}
