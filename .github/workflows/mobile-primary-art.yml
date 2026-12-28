@@ -8,6 +8,11 @@ on:
       - 'assets/white-lotus.js'
       - 'assets/white-lotus.css'
       - 'assets/site-navigation.js'
+      - 'assets/open-editorial.css'
+      - 'assets/editorial-theme.css'
+      - 'assets/text-studies.css'
+      - 'assets/sutta-study.css'
+      - 'assets/pali-shell.css'
       - 'assets/illustrated-passage.css'
       - 'assets/concept-magazine*'
       - 'assets/concept-article*'
@@ -24,7 +29,7 @@ on:
       - 'going-forth/*.html'
       - 'essays/*.html'
       - 'texts/*.html'
-      - 'index.html'
+      - '*.html'
       - '.github/workflows/mobile-primary-art.yml'
 permissions:
   contents: read
