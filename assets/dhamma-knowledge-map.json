@@ -3088,11 +3088,13 @@
       "from": "sammavimutti",
       "to": "sammannana",
       "type": "continuation",
-      "statement": "MĀ 189 and Up 6.080 describe knowing release after release; their ten-factor lists name right liberation before right knowledge.",
-      "limit": "Textual order is preserved; this does not assert an exact causal or lexical equivalence with MN 117.",
+      "statement": "MĀ 189 and Up 6.080 describe knowing release after release. DĀ 10 also lists liberation before knowledge; T 13 names crossing/release before wisdom.",
+      "limit": "Textual order is preserved; no identical causal sequence or exact lexical equivalence is asserted. T 13 uses 慧, whose Indic original is uncertain. None explicitly assigns the ten factors to five, three and two.",
       "sources": [
         "ma189-sequence",
-        "up6-080-release"
+        "up6-080-release",
+        "da10-final-factors",
+        "t13-final-factors"
       ],
       "references": {
         "ma189-sequence": {
@@ -3102,6 +3104,14 @@
         "up6-080-release": {
           "label": "D 4094 nyu 46b2–47a2",
           "href": "https://github.com/Esukhia/derge-tengyur/blob/174653137d62af481f53c6ae3dc842bf8629323e/text/147_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%89%E0%BD%B4.txt#L720-L728"
+        },
+        "da10-final-factors": {
+          "label": "DĀ 10 · Final factors · T I 57a19–28; 57b15–22",
+          "href": "https://suttacentral.net/da10"
+        },
+        "t13-final-factors": {
+          "label": "T 13 · Final factors · T I 240b20–c21; 241c03–15",
+          "href": "https://suttacentral.net/t13"
         }
       }
     },
@@ -5236,6 +5246,24 @@
       "original": "https://suttacentral.net/ma211",
       "comparison": "/study/sammaditthi/index.html#reader-section-1",
       "note": "MĀ 211 lists truth, conduct, extensive learning, calm and insight as supports. Truth differs from the Pāli discussion; no harmonization."
+    },
+    {
+      "id": "da10-final-factors",
+      "label": "DĀ 10 · Final factors",
+      "study": "/texts/mn117.html#forty",
+      "ref": "T I 57a19–28; 57b15–22",
+      "original": "https://suttacentral.net/da10",
+      "comparison": "/texts/mn117.html#study-comparative-study",
+      "note": "The enumerated right factors end with release and knowledge. This is textual order, not an independently stated causal sequence."
+    },
+    {
+      "id": "t13-final-factors",
+      "label": "T 13 · Final factors",
+      "study": "/texts/mn117.html#forty",
+      "ref": "T I 240b20–c21; 241c03–15",
+      "original": "https://suttacentral.net/t13",
+      "comparison": "/texts/mn117.html#study-comparative-study",
+      "note": "The last two are 直度 (crossing/release) and 直慧 (wisdom). The map uses correspondence labels; 慧 does not independently establish whether the underlying term was jñāna or prajñā."
     }
   ],
   "routes": [
@@ -6373,6 +6401,24 @@
       "nodes": [
         "sila",
         "sammaditthi"
+      ]
+    },
+    {
+      "id": "da10-final-factors",
+      "label": "DĀ 10 · Final factors",
+      "source": "da10-final-factors",
+      "nodes": [
+        "sammavimutti",
+        "sammannana"
+      ]
+    },
+    {
+      "id": "t13-final-factors",
+      "label": "T 13 · Final factors",
+      "source": "t13-final-factors",
+      "nodes": [
+        "sammavimutti",
+        "sammannana"
       ]
     }
   ],
