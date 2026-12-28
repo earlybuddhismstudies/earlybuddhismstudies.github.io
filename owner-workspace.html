@@ -6,8 +6,8 @@
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self' https:; script-src 'self' https://www.gstatic.com; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
 <link rel="stylesheet" href="/assets/style.css?v=open-editorial-1">
-<link rel="stylesheet" href="/assets/owner-workspace.css?v=1">
-<script type="module" src="/assets/owner-workspace.mjs?v=1"></script>
+<link rel="stylesheet" href="/assets/owner-workspace.css?v=2">
+<script type="module" src="/assets/owner-workspace.mjs?v=2"></script>
 </head><body class="owner-workspace">
 <header class="ow-header"><a href="/">EARLY BUDDHISM STUDIES</a><a href="/account.html">Study account</a></header>
 <main class="ow-main">
@@ -20,13 +20,16 @@
       <label for="ow-key">Private access code</label>
       <input id="ow-key" type="password" autocomplete="off" autocapitalize="none" spellcheck="false" required aria-describedby="ow-help">
       <p id="ow-help" class="ow-note">Enter the private access code provided to you. It is not your EBS password. The document is decrypted on this device only.</p>
+      <label class="ow-remember"><input id="ow-remember" type="checkbox"> Remember on this trusted device</label>
+      <p class="ow-note">Only choose this on a device you control. The local decryption key will be available when you sign in again on this browser.</p>
       <button type="submit" class="ow-button">Unlock document</button>
+      <button id="ow-forget-saved" type="button" class="ow-button ow-secondary" hidden>Forget saved key</button>
     </form>
   </section>
   <div id="ow-reader" lang="sv" hidden>
-    <div class="ow-toolbar"><span>Privat arbetsdokument</span><button type="button" class="ow-button ow-secondary" id="ow-lock">Lås dokumentet</button><button type="button" class="ow-button ow-secondary" id="ow-logout">Log out</button></div>
+    <div class="ow-toolbar"><span>Privat arbetsdokument</span><button type="button" class="ow-button ow-secondary" id="ow-lock">Lås och glöm enheten</button><button type="button" class="ow-button ow-secondary" id="ow-logout">Log out</button></div>
     <div id="ow-document"></div>
-    <p class="ow-note">Du kan låsa dokumentet när som helst. Vid omladdning eller utloggning behövs upplåsningskoden på nytt.</p>
+    <p class="ow-note" id="ow-reader-note" role="status" aria-live="polite"></p>
   </div>
   <noscript><p>JavaScript is required to sign in and decrypt this document.</p></noscript>
 </main></body></html>

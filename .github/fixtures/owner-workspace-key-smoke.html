@@ -1,0 +1,29 @@
+<!doctype html><meta charset="utf-8"><title>Local workspace-key test</title><body data-result="pending">
+<p id="result">Running synthetic local-key test.</p>
+<script type="module">
+import {createOwnerWorkspaceKeyStore} from '/assets/owner-workspace-key-store.mjs';
+import {importWorkspaceKey,decryptWorkspaceWithKey,FORMAT} from '/assets/owner-workspace-crypto.mjs';
+function check(value,message){if(!value)throw Error(message)}
+const store=createOwnerWorkspaceKeyStore();
+const b64=bytes=>btoa(String.fromCharCode(...new Uint8Array(bytes))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+try{
+  const raw=crypto.getRandomValues(new Uint8Array(32)),iv=crypto.getRandomValues(new Uint8Array(12));
+  const key=await importWorkspaceKey(b64(raw));
+  const enc=await crypto.subtle.importKey('raw',raw,{name:'AES-GCM'},false,['encrypt']);
+  const mock='# Synthetic workspace content';
+  const encrypted=await crypto.subtle.encrypt({name:'AES-GCM',iv,additionalData:new TextEncoder().encode(FORMAT)},enc,new TextEncoder().encode(mock));
+  const payload={format:FORMAT,iv:b64(iv),ciphertext:b64(encrypted)};
+  await store.save('test-owner',key);
+  const reopened=await createOwnerWorkspaceKeyStore().load('test-owner');
+  check(reopened!==null&&!reopened.extractable,'Remembered key must be non-extractable');
+  check(await decryptWorkspaceWithKey(payload,reopened)===mock,'Remembered key must decrypt after reopening database');
+  check(await store.load('test-other')===null,'Other account must have no stored key');
+  let rejected=false;try{await crypto.subtle.exportKey('raw',reopened)}catch{rejected=true}
+  check(rejected,'Stored key must not be exportable');
+  await store.forget('test-owner');
+  check(await store.load('test-owner')===null,'Forget must remove the remembered key');
+  document.body.dataset.result='pass';document.getElementById('result').textContent='PASS';
+}catch(error){
+  document.body.dataset.result='fail';document.getElementById('result').textContent=String(error);
+}
+</script></body>

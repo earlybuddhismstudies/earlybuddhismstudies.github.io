@@ -1,4 +1,5 @@
-import {decryptWorkspace} from './owner-workspace-crypto.mjs?v=1';
+import {importWorkspaceKey,decryptWorkspaceWithKey} from './owner-workspace-crypto.mjs?v=2';
+import {createOwnerWorkspaceKeyStore} from './owner-workspace-key-store.mjs?v=1';
 const $=id=>document.getElementById(id);
 const status=$('ow-status'), reader=$('ow-reader'), access=$('ow-access'), form=$('ow-unlock'), login=$('ow-login'), field=$('ow-key'), doc=$('ow-document');
 const submit=form.querySelector('button');
@@ -60,35 +61,89 @@ function renderMarkdown(raw){
   }
   doc.replaceChildren(fragment);
 }
+const rememberChoice=$('ow-remember'),forgetSaved=$('ow-forget-saved'),readerNote=$('ow-reader-note');
+const keyStore=createOwnerWorkspaceKeyStore();
 let auth=null,user=null,generation=0,signOutAccount=null;
+const current=(uid,gen)=>gen===generation&&user?.uid===uid&&auth?.currentUser?.uid===uid;
 function clear(){
-  generation++;doc.replaceChildren();field.value='';reader.hidden=true;access.hidden=false;submit.disabled=false;form.hidden=!user;login.hidden=!!user;
+  generation++;doc.replaceChildren();field.value='';rememberChoice.checked=false;
+  readerNote.textContent='';reader.hidden=true;access.hidden=false;submit.disabled=false;form.hidden=true;forgetSaved.hidden=true;forgetSaved.disabled=false;login.hidden=!!user;
 }
-function showState(){
-  clear();status.textContent=user?'Signed in. Unlock your private document.':'Log in with your EBS study account first.';
+function fallback(uid,gen,message='Signed in. Unlock your private document.',hasKey=false){
+  if(!current(uid,gen))return;
+  status.textContent=message;form.hidden=false;submit.disabled=false;forgetSaved.hidden=!hasKey;
 }
-function remember(uid){
-  // The device marker only controls whether the account page shows a shortcut.
-  // Never save keys, plaintext, or account identifiers to a network service.
+function rememberShortcut(uid){
+  // The account-scoped marker only controls the link in the navigation.
   try{localStorage.setItem('ebs-private-workspace-v1:'+uid,'1')}catch{}
+}
+async function readDocument(key){
+  const response=await fetch('/assets/owner-workspace.enc.json?v=1',{cache:'no-store',credentials:'omit'});
+  if(!response.ok)throw new Error('Document unavailable');
+  const raw=await decryptWorkspaceWithKey(await response.json(),key);
+  if(!raw.startsWith('# ')||raw.length>200000)throw new Error('Invalid document');
+  return raw;
+}
+function reveal(raw,uid,gen,remembered,saveFailed=false,focus=false,forgetFailed=false){
+  if(!current(uid,gen))return;
+  renderMarkdown(raw);rememberShortcut(uid);access.hidden=true;reader.hidden=false;
+  readerNote.textContent=forgetFailed
+    ? 'Dokumentet öppnades, men en tidigare sparad nyckel kunde inte tas bort. Rensa webbplatsdata om du vill återkalla sparad åtkomst.'
+    : saveFailed
+    ? 'Dokumentet öppnades, men webbläsaren kunde inte spara nyckeln. Du får ange koden nästa gång.'
+    : remembered
+      ? 'Upplåsningen koms ihåg på den här enheten. Välj Lås och glöm enheten om du vill att koden ska krävas igen.'
+      : 'Upplåsningen sparades inte. Koden behövs nästa gång du öppnar dokumentet.';
+  if(focus)$('ow-lock').focus();
+}
+async function showState(){
+  clear();
+  if(!user){status.textContent='Log in with your EBS study account first.';return}
+  const uid=user.uid,gen=generation;
+  if(!current(uid,gen)){status.textContent='Checking your study account…';return}
+  status.textContent='Checking for a saved unlock key…';
+  let key=null;
+  try{key=await keyStore.load(uid)}catch{}
+  if(!current(uid,gen))return;
+  if(!key){fallback(uid,gen);return}
+  status.textContent='Unlocking your document…';
+  try{reveal(await readDocument(key),uid,gen,true)}
+  catch{fallback(uid,gen,'Saved key could not unlock the document. Enter your private access code or forget the saved key.',true)}
 }
 form.addEventListener('submit',async e=>{
   e.preventDefault();if(!user||auth?.currentUser?.uid!==user.uid)return;
-  const uid=user.uid,gen=++generation,code=field.value.trim();
-  field.value='';submit.disabled=true;status.textContent='Unlocking…';
+  const uid=user.uid,gen=++generation,code=field.value.trim(),shouldRemember=rememberChoice.checked,hadKey=!forgetSaved.hidden;
+  field.value='';submit.disabled=true;forgetSaved.disabled=true;status.textContent='Unlocking…';
   try{
-    const response=await fetch('/assets/owner-workspace.enc.json?v=1',{cache:'no-store',credentials:'omit'});
-    if(!response.ok)throw new Error('Document unavailable');
-    const raw=await decryptWorkspace(await response.json(),code);
-    if(gen!==generation||!user||auth?.currentUser?.uid!==uid)return;
-    if(!raw.startsWith('# ')||raw.length>200000)throw new Error('Invalid document');
-    renderMarkdown(raw);remember(uid);access.hidden=true;reader.hidden=false;
-    $('ow-lock').focus();
-  }catch{if(gen===generation)status.textContent='Unable to unlock the document. Check your private access code and try again.'}
-  finally{if(gen===generation)submit.disabled=false}
+    const key=await importWorkspaceKey(code),raw=await readDocument(key);
+    if(!current(uid,gen))return;
+    let remembered=false,saveFailed=false,forgetFailed=false;
+    if(shouldRemember){
+      try{await keyStore.save(uid,key);remembered=true}
+      catch{saveFailed=true}
+    }else if(hadKey){
+      try{await keyStore.forget(uid)}catch{forgetFailed=true}
+    }
+    reveal(raw,uid,gen,remembered,saveFailed,true,forgetFailed);
+  }catch{fallback(uid,gen,'Unable to unlock the document. Check your private access code and try again.',hadKey)}
+  finally{if(current(uid,gen)){submit.disabled=false;forgetSaved.disabled=false}}
 });
-$('ow-lock').addEventListener('click',()=>{showState();field.focus()});
-$('ow-logout').addEventListener('click',async()=>{clear();form.hidden=true;status.textContent='Signing out…';try{await signOutAccount(auth)}catch{showState();status.textContent='Logout failed. Please try again.'}});
+async function lockAndForget(){
+  if(!user||auth?.currentUser?.uid!==user.uid){clear();return}
+  const uid=user.uid;clear();const gen=generation;
+  status.textContent='Removing saved key…';
+  try{
+    await keyStore.forget(uid);
+    fallback(uid,gen,'Saved unlock key removed. Enter your private access code.');
+    if(current(uid,gen))field.focus();
+  }catch{fallback(uid,gen,'Could not verify removal of the local key. Clear the site data in this browser to revoke saved access.',true)}
+}
+$('ow-lock').addEventListener('click',lockAndForget);
+forgetSaved.addEventListener('click',lockAndForget);
+$('ow-logout').addEventListener('click',async()=>{
+  clear();status.textContent='Signing out…';try{await signOutAccount(auth)}
+  catch{if(user&&auth?.currentUser?.uid===user.uid)fallback(user.uid,generation,'Logout failed. Please try again.')}
+});
 window.addEventListener('pagehide',clear);
 window.addEventListener('pageshow',e=>{if(e.persisted)showState()});
 try{

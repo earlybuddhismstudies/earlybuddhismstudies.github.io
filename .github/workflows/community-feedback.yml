@@ -31,12 +31,12 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 2
-      - run: node --test scripts/test_research_feedback.mjs scripts/test_community_contributions.mjs scripts/test_owner_workspace_crypto.mjs scripts/test_owner_workspace_nav.mjs
+      - run: node --test scripts/test_research_feedback.mjs scripts/test_community_contributions.mjs scripts/test_owner_workspace_crypto.mjs scripts/test_owner_workspace_nav.mjs scripts/test_owner_workspace_session.mjs
       - run: python3 -m unittest discover -s scripts -p test_feedback_coverage.py
       - run: python3 scripts/check_feedback_coverage.py
       - name: Check return-to-top module coverage on every complete site page
         run: python3 scripts/check_feedback_coverage.py --target assets/back-to-top.mjs --output back-to-top-coverage.json
-      - name: Browser smoke test of signed-in contribution dashboard
+      - name: Browser smoke tests of contributions and local workspace key storage
         run: |
           python3 -m http.server 8765 > /tmp/ebs-test-server.log 2>&1 &
           server=$!
@@ -45,6 +45,8 @@ jobs:
           chrome=$(command -v google-chrome || command -v chromium)
           "$chrome" --headless --no-sandbox --disable-gpu --disable-dev-shm-usage --virtual-time-budget=5000 --dump-dom http://127.0.0.1:8765/.github/fixtures/community-dashboard-smoke.html > /tmp/ebs-dashboard-smoke.html
           grep -F '<body data-result="pass"' /tmp/ebs-dashboard-smoke.html || { cat /tmp/ebs-dashboard-smoke.html; exit 1; }
+          "$chrome" --headless --no-sandbox --disable-gpu --disable-dev-shm-usage --virtual-time-budget=10000 --dump-dom http://127.0.0.1:8765/.github/fixtures/owner-workspace-key-smoke.html > /tmp/ebs-owner-key-smoke.html
+          grep -F '<body data-result="pass"' /tmp/ebs-owner-key-smoke.html || { cat /tmp/ebs-owner-key-smoke.html; exit 1; }
 
       - name: Check responsive reading controls, concept openings and illustrated passages
         env:
