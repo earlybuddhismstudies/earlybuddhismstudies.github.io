@@ -88,6 +88,37 @@ server-side integration; keep the Firebase Spark plan unless the founder
 explicitly approves a different deployment. Never pretend that the static
 website or its GitHub-based check can trigger AI on a private Firestore write.
 
+## Development plan — deferred activation (28 December 2026)
+
+The founder asked to retain these items in the EBS development plan for
+later implementation. The decision model and private editor UI are already
+in the repository; production activation is deliberately not yet approved.
+
+- [ ] Authorize and deploy the private owner role and merge the live Firestore
+  rules without weakening other account protections; verify owner and
+  ordinary-account access and decision boundaries.
+- [ ] Decide whether to enable the proposed hourly private-inbox check (AI
+  resource use) or a secure event-driven integration. Do not start recurring
+  checks, upgrade Firebase, or create a credential without approval.
+- [ ] Implement and verify the full private intake-to-disposition workflow:
+  authenticated founder requests directly actionable; independently
+  verified small visitor fixes directly actionable; uncertain or consequential
+  proposals awaiting an explicit owner decision. Record private replies and
+  mark resolved only after verification, including publication when relevant.
+- [ ] Verify processing with authorized accounts, actual delivery and
+  failure/retry handling; report any remaining latency or access limitation.
+
+This is the durable maintainer checkpoint for the future Vision & Roadmap
+revision. It contains no confidential account or submission information.
+
+## Dialog interaction
+
+The site-wide Participate modal closes on a complete primary pointer click or
+tap on its backdrop, not on its own padding, control, or an unfinished drag.
+Preserve the unsent draft on close/reopen and keep the modal open while delivery
+is in flight. Restore focus to the launcher. Exercise these cases in the
+desktop and phone Participate fixture.
+
 ## Tests
 
 `node --test scripts/test_research_feedback.mjs scripts/test_community_contributions.mjs scripts/test_community_review_policy.mjs` and the CI browser fixture `.github/fixtures/participate-account-smoke.html` exercise payload boundaries, authentication state, delayed acknowledgement, failed send and idempotent retry with a mock backend. They do not prove the production rules are deployed. Client-side throttling deters incidental repeats, not malicious abuse; review usage and consider server-side rate limiting/App Check if needed.

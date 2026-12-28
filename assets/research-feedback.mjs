@@ -161,7 +161,26 @@ export function mountParticipate({loadInbox=()=>import('/assets/community-inbox-
     status.textContent='';openedAt=Date.now();dialog.showModal();scope.focus({preventScroll:true});startAccount();
   });
   wrap.querySelector('.ef-close').addEventListener('click',()=>dialog.close());
-  dialog.addEventListener('close',()=>launch.focus());
+  // Native modal backdrops retarget pointer events to the dialog. Check both
+  // endpoints against the actual dialog border so padding, selection drags,
+  // and interactions with the scrollable form never count as outside clicks.
+  let backdropPress=false;
+  function onBackdrop(event){
+    if(event.target!==dialog)return false;
+    const rect=dialog.getBoundingClientRect();
+    return event.clientX<rect.left||event.clientX>=rect.right||
+      event.clientY<rect.top||event.clientY>=rect.bottom;
+  }
+  dialog.addEventListener('pointerdown',event=>{
+    backdropPress=!sending&&event.isPrimary&&event.button===0&&onBackdrop(event);
+  });
+  dialog.addEventListener('pointercancel',()=>{backdropPress=false});
+  dialog.addEventListener('click',event=>{
+    const dismiss=backdropPress&&onBackdrop(event);
+    backdropPress=false;
+    if(dismiss&&!sending&&dialog.open)dialog.close();
+  });
+  dialog.addEventListener('close',()=>{backdropPress=false;launch.focus()});
   dialog.addEventListener('cancel',e=>{if(sending)e.preventDefault()});
   form.addEventListener('submit',async event=>{
     event.preventDefault();

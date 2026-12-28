@@ -10,16 +10,30 @@ try{
  mountParticipate({loadInbox:async()=>({auth,onAuthStateChanged(a,cb){authChanged=cb;cb(a.currentUser)},submitContribution(uid,receipt,payload){calls.push({uid,receipt,payload});return new Promise((resolve,reject)=>{resolveSend=resolve;rejectSend=reject})}})});
  document.getElementById('ebs-feedback-launch').click();
  await delay(50);
+ const dialog=document.querySelector('#ebs-feedback-dialog'),launch=document.getElementById('ebs-feedback-launch');
  const form=document.querySelector('#ebs-feedback-form'),send=form.querySelector('button[type=submit]'),status=form.querySelector('#ef-status');
  assert(send.disabled,'Guest can send');assert(!form.querySelector('#ef-signin').hidden,'Guest sign-in link missing');
  auth.currentUser={uid:'account-fixture'};authChanged(auth.currentUser);
  assert(!send.disabled,'Signed-in user cannot send');assert(form.elements.scope.value==='page','Current page is not the default');
  form.elements.scope.value='other';form.elements.scope.dispatchEvent(new Event('change'));
  form.elements.topic.value='MN 106';form.elements.category.value='question';form.elements.message.value='Is this passage comparable to another witness?';
- await delay(1250);form.requestSubmit();await delay(50);
+ const bounds=()=>dialog.getBoundingClientRect();
+ const inside=()=>({clientX:bounds().left+2,clientY:bounds().top+2});
+ const outside=()=>({clientX:bounds().left-2,clientY:bounds().top+2});
+ function press(point,target=dialog,pointerType='mouse'){target.dispatchEvent(new PointerEvent('pointerdown',{...point,isPrimary:true,button:0,pointerType,bubbles:true}))}
+ function click(point,target=dialog){target.dispatchEvent(new MouseEvent('click',{...point,button:0,bubbles:true}))}
+ press(inside());click(inside());assert(dialog.open,'Dialog padding dismissed form');
+ press(inside(),form.elements.message);click(outside());assert(dialog.open,'Dragging from the form dismissed it');
+ press(outside());click(inside());assert(dialog.open,'Dragging from backdrop to form dismissed it');
+ press(outside());dialog.dispatchEvent(new PointerEvent('pointercancel',{bubbles:true}));click(outside());assert(dialog.open,'Cancelled gesture dismissed form');
+ press(outside());click(outside());await delay(30);assert(!dialog.open&&document.activeElement===launch,'Outside click did not close or restore focus');
+ launch.click();assert(form.elements.message.value==='Is this passage comparable to another witness?'&&form.elements.scope.value==='other'&&form.elements.topic.value==='MN 106','Closing discarded unsent draft');
+ press(outside(),dialog,'touch');click(outside());await delay(30);assert(!dialog.open,'Outside touch did not close');
+ launch.click();await delay(1250);form.requestSubmit();await delay(50);
  assert(calls.length===1,'Send did not reach authenticated backend');
  assert(calls[0].payload.heading==='MN 106'&&calls[0].payload.quote===''&&calls[0].payload.page==='','Wrong context');
  assert(send.disabled&&!status.textContent.includes('has been received'),'Success before server ack');
+ press(outside());click(outside());assert(dialog.open,'In-flight contribution dismissed');
  rejectSend(new Error('Delivery could not be confirmed'));await delay(50);
  assert(form.elements.message.value.length>12&&!send.disabled,'Message lost after failed send');
  form.requestSubmit();await delay(50);
