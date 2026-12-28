@@ -92,6 +92,25 @@ SAFE_ATTRS = {'id', 'class', 'lang', 'dir', 'title', 'role', 'href', 'src', 'alt
               'scope', 'colspan', 'rowspan', 'start', 'value', 'type', 'open', 'loading',
               'data-bilara', 'data-pali-text', 'data-definition-kind', 'data-no-pali-lookup'}
 
+# Provenance metadata required by the EBS translation migration gate. Keep
+# this allow-list explicit: other data-* attributes remain unsupported.
+TRANSLATION_ATTRS = {'data-translation', 'data-translation-role', 'data-first',
+                     'data-last', 'data-source-revision'}
+SOURCE_LOCATOR = re.compile(r'[\w][\w .:#/–-]{0,159}')
+SOURCE_REVISION = re.compile(r'(?:[a-f0-9]{40}|[a-f0-9]{64})')
+
+
+def valid_translation_attr(key, value):
+    if not isinstance(value, str):
+        return False
+    if key == 'data-translation':
+        return value == 'ebs'
+    if key == 'data-translation-role':
+        return value == 'comparison'
+    if key == 'data-source-revision':
+        return SOURCE_REVISION.fullmatch(value) is not None
+    return SOURCE_LOCATOR.fullmatch(value) is not None
+
 
 def sha256(data):
     return hashlib.sha256(data if isinstance(data, bytes) else data.encode('utf-8')).hexdigest()
@@ -192,8 +211,13 @@ class Fragment(HTMLParser):
                 # Keyboard access to a scrollable region, without overriding tab order.
                 if a[key] != '0' or tag != 'div' or a.get('role') != 'region' or not a.get('aria-label'):
                     self.errors.append('Fragment tabindex requires a labelled region with value 0')
+            elif key in TRANSLATION_ATTRS:
+                if not valid_translation_attr(key, a[key]):
+                    self.errors.append('Invalid fragment translation metadata: ' + key)
             elif key not in SAFE_ATTRS and not key.startswith('aria-'):
                 self.errors.append('Unsupported fragment attribute: ' + key)
+        if a.get('data-translation') == 'ebs' and a.get('data-translation-role') == 'comparison':
+            self.errors.append('Conflicting fragment translation metadata')
         if a.get('id'):
             if not ANCHOR.fullmatch(a['id']):
                 self.errors.append('Invalid fragment ID')
