@@ -22,6 +22,20 @@ if (!document.querySelector('link[data-lotus-ink]')) {
     for(const a of document.querySelectorAll('a[href="/pali/"],a[href="/pali/index.html"]')){
       if(a.textContent.trim()==='Pāli Language')a.textContent='Pāli Language Studies';
     }
+    // Factory thematic chapters may contain plain semantic tables. Reuse the
+    // editorial scroll region so an intrinsic table width cannot enlarge the
+    // phone viewport. Leave existing table wrappers and other readers alone.
+    for(const table of document.querySelectorAll('body[data-page-factory-kind="thematic"] .ts-section > table')){
+      const section=table.parentElement;
+      const title=section.querySelector(':scope > h2')?.textContent.trim() || 'Study';
+      const wrapper=document.createElement('div');
+      wrapper.className='ebs-editorial-table-wrap';
+      wrapper.tabIndex=0;
+      wrapper.setAttribute('role','region');
+      wrapper.setAttribute('aria-label',title+' — table');
+      table.before(wrapper);
+      wrapper.append(table);
+    }
     const existing=document.querySelector('body > .ebs-global-nav');
     if(existing)return;
     const header=document.querySelector('body > header');if(!header)return;
