@@ -25,6 +25,7 @@
 <button type="button" id="reset-password">Reset password</button>
 </form>
 <button hidden id="logout">Log out</button>
+<p id="owner-workspace-shortcut" hidden><a href="/owner-workspace.html">Private workspace</a></p>
 <p><a id="return-study" href="/">Return to Early Buddhism Studies</a></p>
 </section><section id="my-contributions" data-no-pali-lookup hidden></section></main>
 <script type="module">
@@ -32,7 +33,16 @@ const state=document.querySelector('#account-state');
 const form=document.querySelector('#study-login form');
 const logout=document.querySelector('#logout');
 const back=document.querySelector('#return-study');
-if(document.referrer){
+const ownerShortcut=document.querySelector('#owner-workspace-shortcut');
+function showOwnerShortcut(user){
+  let available=false;
+  try{available=!!user&&localStorage.getItem('ebs-private-workspace-v1:'+user.uid)==='1'}catch{}
+  ownerShortcut.hidden=!available;
+}
+if(new URLSearchParams(location.search).get('return')==='private-workspace'){
+  back.href='/owner-workspace.html';
+  back.textContent='Return to private workspace';
+}else if(document.referrer){
   const from=new URL(document.referrer);
   if(from.origin===location.origin && from.pathname!==location.pathname){
     back.href=from.href;
@@ -46,10 +56,13 @@ try {
   import('/assets/community-dashboard.mjs?v=2').then(({mountContributions})=>mountContributions(document.querySelector('#my-contributions'),auth,onAuthStateChanged)).catch(console.warn);
   const {email,password}=form.elements;
   onAuthStateChanged(auth,user=>{
+    showOwnerShortcut(user);
     form.hidden=!!user;
     logout.hidden=!user;
     state.textContent=user?'Signed in · '+user.email:'Use your study account across Early Buddhism Studies.';
-  },()=>{state.textContent='Account service unavailable. Please reload the page.'});
+  },()=>{showOwnerShortcut(null);state.textContent='Account service unavailable. Please reload the page.'});
+  window.addEventListener('pageshow',()=>showOwnerShortcut(auth.currentUser));
+  window.addEventListener('storage',()=>showOwnerShortcut(auth.currentUser));
   async function submit(action,reset=false){
     if(!(reset?email:form).reportValidity())return;
     const buttons=form.querySelectorAll('button');
@@ -77,3 +90,4 @@ try {
   };
 }catch{state.textContent='Account service unavailable. Please reload the page.'}
 </script></body></html>
+

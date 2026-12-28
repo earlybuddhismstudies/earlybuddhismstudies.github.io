@@ -27,6 +27,20 @@ class FeedbackCoverageTests(unittest.TestCase):
             self.assertEqual(report["redirects"], ["redirect.html"])
             self.assertEqual(report["non_site"], ["scripts/report.html"])
 
+    def test_private_shell_excludes_public_reporting_but_not_other_pages(self):
+        with TemporaryDirectory() as td:
+            root = Path(td)
+            (root/"assets").mkdir()
+            (root/"assets/research-feedback.mjs").write_text("// widget")
+            shell = root/"owner-workspace.html"
+            shell.write_text('<html><meta name="robots" content="noindex"></html>')
+            (root/"other.html").write_text('<html><meta name="robots" content="noindex"></html>')
+            report = audit(root)
+            self.assertEqual(report["private_shells"], ["owner-workspace.html"])
+            self.assertEqual(report["missing"], ["other.html"])
+            shell.write_text('<html><script src="/assets/research-feedback.mjs"></script></html>')
+            self.assertIn("owner-workspace.html", audit(root)["missing"])
+
     def test_missing_target_and_untrusted_path(self):
         with TemporaryDirectory() as td:
             root = Path(td)
@@ -36,3 +50,4 @@ class FeedbackCoverageTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+

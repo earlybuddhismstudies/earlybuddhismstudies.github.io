@@ -75,7 +75,7 @@ def audit(root, target_path=TARGET):
             pending.extend(graph[p])
         return False
 
-    report = {"covered": [], "missing": [], "fragments": [], "redirects": [], "non_site": []}
+    report = {"covered": [], "missing": [], "fragments": [], "redirects": [], "non_site": [], "private_shells": []}
     for path in sorted(root.rglob("*.html")):
         name = path.relative_to(root).as_posix()
         if name.split("/")[0] in {".git", ".github", "scripts"}:
@@ -90,6 +90,12 @@ def audit(root, target_path=TARGET):
             report["redirects"].append(name)
             continue
         starts = doc.scripts + [x for script in doc.inline for x in IMPORT.findall(script)]
+        # The isolated, encrypted owner workspace must never mount public
+        # selection capture, feedback, or its bundled reader integrations.
+        # This is an exact-path exception, not an exemption for public studies.
+        if name == "owner-workspace.html":
+            report["missing" if reaches(local_path(root, path, src) for src in starts) else "private_shells"].append(name)
+            continue
         report["covered" if reaches(local_path(root, path, src) for src in starts) else "missing"].append(name)
     return report
 
@@ -111,3 +117,4 @@ def main():
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
