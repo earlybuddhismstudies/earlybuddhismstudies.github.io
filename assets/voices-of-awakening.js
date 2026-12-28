@@ -15,7 +15,7 @@ const anthology = {
       "first": "16.1",
       "last": "16.24",
       "category": "In Praise of the Buddha",
-      "title": "You dazzle like the sun",
+      "title": "You shine like the sun",
       "speaker": "Sela",
       "context": "Before going forth, the brahmin Sela praises Gotama’s appearance; in the ensuing dialogue the Buddha redirects the image of kingship toward the Dhamma.",
       "parallels": [
@@ -44,10 +44,10 @@ const anthology = {
       "blocks": [
         {
           "en": [
-            "“O Blessed One, your body’s perfect,",
-            "you’re radiant, handsome, lovely to behold;",
-            "golden colored,",
-            "with teeth so white; you’re strong."
+            "Your body is perfect, your complexion lovely,",
+            "well-born and pleasing to behold.",
+            "You are golden in colour, Blessed One,",
+            "with gleaming white teeth and energy."
           ],
           "pi": [
             "“Paripuṇṇakāyo suruci,",
@@ -59,10 +59,10 @@ const anthology = {
         },
         {
           "en": [
-            "The characteristics",
-            "of a handsome man,",
-            "the marks of a great man,",
-            "are all found on your body."
+            "All the distinctive features",
+            "found in a man of noble birth,",
+            "all those are present in your body:",
+            "the marks of a great man."
           ],
           "pi": [
             "Narassa hi sujātassa,",
@@ -74,10 +74,10 @@ const anthology = {
         },
         {
           "en": [
-            "Your eyes are clear, your face is fair,",
-            "you’re formidable, upright, majestic.",
-            "In the midst of the Saṅgha of ascetics,",
-            "you dazzle like the sun."
+            "Clear-eyed, with a handsome face,",
+            "tall, upright and majestic,",
+            "among the community of ascetics",
+            "you shine like the sun."
           ],
           "pi": [
             "Pasannanetto sumukho,",
@@ -89,10 +89,10 @@ const anthology = {
         },
         {
           "en": [
-            "You’re a mendicant fine to see,",
-            "with skin that shines like lustrous gold.",
-            "But with such excellent appearance,",
-            "what do you want with the ascetic life?"
+            "Monk, you are beautiful to behold,",
+            "your skin resembling gold.",
+            "What need have you of an ascetic's life,",
+            "with such a splendid appearance?"
           ],
           "pi": [
             "Kalyāṇadassano bhikkhu,",
@@ -104,10 +104,10 @@ const anthology = {
         },
         {
           "en": [
-            "You’re fit to be a king,",
-            "a wheel-turning monarch, chief of charioteers,",
-            "victorious in the four quarters,",
-            "lord of the Black Plum Tree Land."
+            "You deserve to become a king,",
+            "a wheel-turning monarch, foremost among chariot warriors,",
+            "a conqueror of the four quarters,",
+            "lord of the land of Jambu."
           ],
           "pi": [
             "Rājā arahasi bhavituṁ,",
@@ -119,10 +119,10 @@ const anthology = {
         },
         {
           "en": [
-            "Aristocrats, nobles, and kings",
-            "ought follow your rule.",
-            "Gotama, may you reign",
-            "as king of kings, lord of mankind!”"
+            "Let warrior nobles and wealthy kings",
+            "be your followers.",
+            "King above kings, sovereign of humankind,",
+            "Gotama, reign over a kingdom!"
           ],
           "pi": [
             "Khattiyā bhogirājāno,",
@@ -132,7 +132,8 @@ const anthology = {
           ],
           "verse": true
         }
-      ]
+      ],
+      "translation": "ebs"
     },
     {
       "id": "mn92-28.6",
@@ -140,7 +141,7 @@ const anthology = {
       "first": "28.2",
       "last": "28.17",
       "category": "In Praise of the Buddha",
-      "title": "You have crossed over, and bring humanity across",
+      "title": "You have crossed and bring these people across",
       "speaker": "Sela",
       "context": "At the end of the discourse, Sela and his companions have attained liberation. His praise now concerns awakening and freedom from attachment, rather than bodily beauty.",
       "parallels": [
@@ -169,10 +170,10 @@ const anthology = {
       "blocks": [
         {
           "en": [
-            "“This is the eighth day since",
-            "we went for refuge, O Clear-eyed One.",
-            "In these seven days, Blessed One,",
-            "we’ve become tamed in your teaching."
+            "Since we came to you for refuge,",
+            "this is the eighth day, you who have vision.",
+            "In seven nights, Blessed One,",
+            "we have been tamed in your teaching."
           ],
           "pi": [
             "“Yaṁ taṁ saraṇamāgamma,",
@@ -184,10 +185,10 @@ const anthology = {
         },
         {
           "en": [
-            "You are the Buddha, you are the Teacher,",
-            "you are the sage who has overcome Māra;",
-            "you have cut off the underlying tendencies,",
-            "you’ve crossed over, and you bring humanity across."
+            "You are awakened, you are the teacher,",
+            "you are the sage who conquered Māra.",
+            "Having cut off the underlying tendencies,",
+            "you have crossed and bring these people across."
           ],
           "pi": [
             "Tuvaṁ buddho tuvaṁ satthā,",
@@ -199,10 +200,10 @@ const anthology = {
         },
         {
           "en": [
-            "You have transcended attachments,",
-            "your defilements are shattered;",
-            "like a lion free of grasping,",
-            "with fear and dread given up."
+            "You have gone beyond the acquisitions,",
+            "your influxes have been shattered.",
+            "Like a lion, you grasp at nothing,",
+            "having abandoned fear and dread."
           ],
           "pi": [
             "Upadhī te samatikkantā,",
@@ -214,10 +215,10 @@ const anthology = {
         },
         {
           "en": [
-            "These three hundred mendicants",
-            "stand with cupped palms raised.",
-            "Stretch out your feet, great hero:",
-            "let these giants bow to the Teacher.”"
+            "These three hundred monks",
+            "stand with palms joined in reverence.",
+            "Stretch out your feet, heroic one,",
+            "let these noble ones honour their teacher's feet."
           ],
           "pi": [
             "Bhikkhavo tisatā ime,",
@@ -227,7 +228,8 @@ const anthology = {
           ],
           "verse": true
         }
-      ]
+      ],
+      "translation": "ebs"
     },
     {
       "id": "mn92-20.1",
@@ -257,10 +259,10 @@ const anthology = {
       "blocks": [
         {
           "en": [
-            "“Pay heed, sirs, to what",
-            "is spoken by the Clear-eyed One.",
-            "The surgeon, the great hero,",
-            "roars like a lion in the jungle."
+            "Gentlemen, listen to this,",
+            "to how the one with vision speaks!",
+            "With the arrow removed, the great hero",
+            "roars like a lion in the forest."
           ],
           "pi": [
             "“Imaṁ bhonto nisāmetha,",
@@ -272,10 +274,10 @@ const anthology = {
         },
         {
           "en": [
-            "A manifestation of divinity, unequaled,",
-            "crusher of Māra’s army;",
-            "who would not be inspired by him,",
-            "even one born in a dark class?"
+            "Seeing him, become sublime and beyond compare,",
+            "crusher of Māra's army,",
+            "who would not gain confidence,",
+            "even one of lowly birth?"
           ],
           "pi": [
             "Brahmabhūtaṁ atitulaṁ,",
@@ -287,10 +289,10 @@ const anthology = {
         },
         {
           "en": [
-            "Those who wish may follow me;",
-            "those who don’t may go.",
-            "Right here, I’ll go forth in his presence,",
-            "the one of such outstanding wisdom.”"
+            "Whoever wishes may follow me;",
+            "whoever does not, may leave.",
+            "Here I shall go forth",
+            "in the presence of the one of excellent wisdom."
           ],
           "pi": [
             "Yo maṁ icchati anvetu,",
@@ -300,7 +302,8 @@ const anthology = {
           ],
           "verse": true
         }
-      ]
+      ],
+      "translation": "ebs"
     },
     {
       "id": "mn86-18.3",
@@ -347,10 +350,10 @@ const anthology = {
       "blocks": [
         {
           "en": [
-            "“He who once was heedless,",
-            "but turned to heedfulness,",
-            "shines upon this world,",
-            "like the moon freed from clouds."
+            "Whoever was heedless before",
+            "but later is no longer heedless",
+            "lights up this world",
+            "like the moon released from a cloud."
           ],
           "pi": [
             "“Yo pubbeva pamajjitvā,",
@@ -362,10 +365,10 @@ const anthology = {
         },
         {
           "en": [
-            "Someone whose bad deed",
-            "is supplanted by the good,",
-            "shines upon this world,",
-            "like the moon freed from clouds."
+            "When someone's harmful deed",
+            "is covered over by what is skilful,",
+            "they light up this world",
+            "like the moon released from a cloud."
           ],
           "pi": [
             "Yassa pāpaṁ kataṁ kammaṁ,",
@@ -377,10 +380,10 @@ const anthology = {
         },
         {
           "en": [
-            "A young mendicant",
-            "devoted to the Buddha’s teaching,",
-            "shines upon this world,",
-            "like the moon freed from clouds."
+            "Indeed, a young monk",
+            "who applies himself to the Buddha's teaching",
+            "lights up this world",
+            "like the moon released from a cloud."
           ],
           "pi": [
             "Yo have daharo bhikkhu,",
@@ -392,10 +395,10 @@ const anthology = {
         },
         {
           "en": [
-            "May even my enemies hear a Dhamma talk!",
-            "May even my enemies devote themselves to the Buddha’s teaching!",
-            "May even my enemies associate with those good men",
-            "who establish others in the Dhamma!"
+            "May my enemies hear a discourse on the Dhamma;",
+            "may my enemies devote themselves to the Buddha’s teaching.",
+            "May my enemies associate with those people",
+            "who are peaceful and encourage them in the Dhamma alone."
           ],
           "pi": [
             "Disā hi me dhammakathaṁ suṇantu,",
@@ -407,10 +410,10 @@ const anthology = {
         },
         {
           "en": [
-            "May even my enemies hear Dhamma at the right time,",
-            "from those who teach acceptance,",
-            "praising acquiescence;",
-            "and may they follow that path!"
+            "May my enemies hear, from those who teach patience",
+            "and praise the absence of conflict,",
+            "the Dhamma at the proper time;",
+            "and may they follow that teaching."
           ],
           "pi": [
             "Disā hi me khantivādānaṁ,",
@@ -422,10 +425,10 @@ const anthology = {
         },
         {
           "en": [
-            "For then they’d never wish harm",
-            "upon myself or others.",
-            "Having arrived at ultimate peace,",
-            "they’d look after creatures firm and frail."
+            "Then such a person would never harm me",
+            "or anybody else at all.",
+            "Having reached the highest peace,",
+            "they would protect the trembling and the steadfast."
           ],
           "pi": [
             "Na hi jātu so mamaṁ hiṁse,",
@@ -437,10 +440,10 @@ const anthology = {
         },
         {
           "en": [
-            "For while irrigators guide water,",
-            "fletchers bend arrows straight,",
-            "and carpenters bend timber straight,",
-            "the astute tame themselves."
+            "Water-channel makers guide the water;",
+            "arrow-makers straighten an arrow shaft.",
+            "Carpenters shape the wood;",
+            "the wise tame themselves."
           ],
           "pi": [
             "Udakañhi nayanti nettikā,",
@@ -452,10 +455,10 @@ const anthology = {
         },
         {
           "en": [
-            "Some tame by using the rod,",
-            "some with goads, and some with whips.",
-            "But the unaffected one tamed me",
-            "without rod or sword."
+            "Some tame with rods,",
+            "with goads and with whips.",
+            "Without rod or blade,",
+            "I was tamed by the steadfast one."
           ],
           "pi": [
             "Daṇḍeneke damayanti,",
@@ -467,10 +470,10 @@ const anthology = {
         },
         {
           "en": [
-            "My name is ‘Harmless’,",
-            "though I used to be harmful.",
-            "The name I bear today is true,",
-            "for I do no harm to anyone."
+            "My name was 'Harmless'",
+            "when formerly I was one who harmed.",
+            "Today my name has become true:",
+            "I harm no one at all."
           ],
           "pi": [
             "Ahiṁsakoti me nāmaṁ,",
@@ -482,10 +485,10 @@ const anthology = {
         },
         {
           "en": [
-            "I used to be a bandit,",
-            "the notorious Aṅgulimāla.",
-            "Swept away in a great flood,",
-            "I went to the Buddha as a refuge."
+            "Formerly I was a robber,",
+            "known as Aṅgulimāla.",
+            "Swept away by a great flood,",
+            "I went to the Buddha for refuge."
           ],
           "pi": [
             "Coro ahaṁ pure āsiṁ,",
@@ -497,10 +500,10 @@ const anthology = {
         },
         {
           "en": [
-            "I used to have blood on my hands,",
-            "the notorious Aṅgulimāla.",
-            "See the refuge I’ve found—",
-            "the leash to existence is eradicated."
+            "Formerly my hands were bloodstained,",
+            "and I was known as Aṅgulimāla.",
+            "Look at the fruit of going for refuge:",
+            "the guide to renewed existence has been uprooted."
           ],
           "pi": [
             "Lohitapāṇi pure āsiṁ,",
@@ -512,10 +515,10 @@ const anthology = {
         },
         {
           "en": [
-            "I’ve done many of the sort of deeds",
-            "that lead to a bad destination.",
-            "The result of my deeds has already struck me,",
-            "so I enjoy my food free of debt."
+            "Having performed such deeds,",
+            "many leading to a bad destination,",
+            "I have been touched by the result of action;",
+            "I eat my food free of debt."
           ],
           "pi": [
             "Tādisaṁ kammaṁ katvāna,",
@@ -527,10 +530,10 @@ const anthology = {
         },
         {
           "en": [
-            "Fools and simpletons",
-            "devote themselves to negligence.",
-            "But the wise protect diligence",
-            "as their best treasure."
+            "Foolish people of little understanding",
+            "devote themselves to heedlessness;",
+            "but the discerning person guards heedfulness",
+            "as one guards the finest treasure."
           ],
           "pi": [
             "Pamādamanuyuñjanti,",
@@ -542,10 +545,10 @@ const anthology = {
         },
         {
           "en": [
-            "Don’t devote yourself to negligence,",
-            "or delight in erotic intimacy.",
-            "For if you’re diligent and practice absorption,",
-            "you’ll attain abundant happiness."
+            "Do not give yourselves over to heedlessness",
+            "or become intimate with sensual pleasure.",
+            "For one who meditates heedfully",
+            "reaches abundant happiness."
           ],
           "pi": [
             "Mā pamādamanuyuñjetha,",
@@ -557,10 +560,10 @@ const anthology = {
         },
         {
           "en": [
-            "It was welcome, not unwelcome,",
-            "the advice I got was good.",
-            "Of the well-explained teachings,",
-            "I arrived at the best."
+            "A fortunate arrival, not a bad one!",
+            "This was no ill-considered choice of mine.",
+            "Among the teachings that have been distinguished,",
+            "I approached the very best."
           ],
           "pi": [
             "Svāgataṁ nāpagataṁ,",
@@ -572,10 +575,10 @@ const anthology = {
         },
         {
           "en": [
-            "It was welcome, not unwelcome,",
-            "the advice I got was good.",
-            "I’ve attained the three knowledges",
-            "and fulfilled the Buddha’s instructions.”"
+            "A fortunate arrival, not a bad one!",
+            "This was no ill-considered choice of mine.",
+            "The three knowledges have been attained;",
+            "the Buddha's teaching has been accomplished."
           ],
           "pi": [
             "Svāgataṁ nāpagataṁ,",
@@ -585,7 +588,8 @@ const anthology = {
           ],
           "verse": true
         }
-      ]
+      ],
+      "translation": "ebs"
     },
     {
       "id": "sn8.11-3.1",
@@ -617,10 +621,10 @@ const anthology = {
       "blocks": [
         {
           "en": [
-            "“Like the moon on a cloudless night,",
-            "like the shining immaculate sun,",
-            "so too Aṅgīrasa, O great sage,",
-            "your glory outshines the entire world.”"
+            "As the moon shines in a sky without clouds",
+            "and the stainless sun shines brightly,",
+            "so too, Aṅgīrasa, great sage,",
+            "you outshine the whole world in glory."
           ],
           "pi": [
             "“Cando yathā vigatavalāhake nabhe,",
@@ -630,7 +634,8 @@ const anthology = {
           ],
           "verse": true
         }
-      ]
+      ],
+      "translation": "ebs"
     },
     {
       "id": "mn56-30.2",
@@ -638,9 +643,9 @@ const anthology = {
       "first": "29.2",
       "last": "30.4",
       "category": "In Praise of the Buddha",
-      "title": "He is the Buddha, and I am his disciple",
+      "title": "I am a disciple of that Blessed One",
       "speaker": "Upāli",
-      "context": "Upāli responds to the question of whose disciple he is with ten stanzas of praise. The complete exchange includes the ensuing question and his garland-maker explanation.",
+      "context": "Upāli responds to the question of whose disciple he is with ten stanzas of praise. The complete exchange includes the ensuing question and his garland-maker explanation. Some rare epithets (notably vesamantara, padaka and purindada) admit different interpretations; the study rendering here is provisional.",
       "parallels": [
         [
           "MĀ 133",
@@ -662,7 +667,7 @@ const anthology = {
       "blocks": [
         {
           "en": [
-            "“Well then, sir, hear whose disciple I am:"
+            "Then, venerable sir, listen to whose disciple I am."
           ],
           "pi": [
             "“tena hi, bhante, suṇohi yassāhaṁ sāvako”ti:"
@@ -671,12 +676,12 @@ const anthology = {
         },
         {
           "en": [
-            "The attentive one, free of delusion,",
-            "with hard-heartedness dissolved, victor in battle;",
-            "he’s untroubled and very even-minded,",
-            "with the virtue of an elder and the wisdom of a saint,",
-            "immaculate in the midst of it all:",
-            "he is the Buddha, and I am his disciple."
+            "The wise one, whose delusion has gone,",
+            "whose obstructions are broken, whose victory is won,",
+            "free of distress, with a well-balanced mind,",
+            "mature in virtue and good in wisdom,",
+            "beyond all inequality, immaculate:",
+            "I am a disciple of that Blessed One."
           ],
           "pi": [
             "“Dhīrassa vigatamohassa,",
@@ -690,12 +695,12 @@ const anthology = {
         },
         {
           "en": [
-            "He has no indecision, he’s content,",
-            "joyful, he has spat out the world’s bait;",
-            "he has completed the ascetic’s task as a man,",
-            "a man who bears his final body;",
-            "he’s beyond compare, he’s stainless:",
-            "he is the Buddha, and I am his disciple."
+            "Free of perplexity, content,",
+            "having discarded worldly bait, joyful,",
+            "one who has fulfilled the ascetic life, a human being,",
+            "a man bearing his final body,",
+            "incomparable and free of dust:",
+            "I am a disciple of that Blessed One."
           ],
           "pi": [
             "Akathaṅkathissa tusitassa,",
@@ -709,12 +714,12 @@ const anthology = {
         },
         {
           "en": [
-            "He’s free of doubt, he’s skillful,",
-            "he’s a trainer, an excellent charioteer;",
-            "supreme, with brilliant qualities,",
-            "confident, his light shines forth;",
-            "he has cut off conceit, he’s a hero:",
-            "he is the Buddha, and I am his disciple."
+            "Free of uncertainty, skilful,",
+            "a guide and the finest charioteer,",
+            "unsurpassed, whose teaching is splendid,",
+            "without doubt, a revealer of light,",
+            "the hero who has cut through conceit:",
+            "I am a disciple of that Blessed One."
           ],
           "pi": [
             "Asaṁsayassa kusalassa,",
@@ -728,12 +733,12 @@ const anthology = {
         },
         {
           "en": [
-            "The boss bull, immeasurable,",
-            "profound, sagacious;",
-            "he is the maker of sanctuary, knowledgeable,",
-            "firm in principle and restrained;",
-            "he has slipped his chains and is liberated:",
-            "he is the Buddha, and I am his disciple."
+            "Foremost, immeasurable,",
+            "profound and attained to sagehood,",
+            "a maker of safety, one who knows,",
+            "established in Dhamma, self-restrained,",
+            "beyond attachment and released:",
+            "I am a disciple of that Blessed One."
           ],
           "pi": [
             "Nisabhassa appameyyassa,",
@@ -747,12 +752,12 @@ const anthology = {
         },
         {
           "en": [
-            "He’s a giant, living remotely,",
-            "he’s ended the fetters and is liberated;",
-            "he’s skilled in debate and cleansed,",
-            "with banner lowered, desireless;",
-            "he’s tamed, and doesn’t proliferate:",
-            "he is the Buddha, and I am his disciple."
+            "The noble one of secluded lodging,",
+            "with fetters exhausted, released,",
+            "a counsellor, purified,",
+            "with banner lowered, passion gone,",
+            "tamed and free of proliferation:",
+            "I am a disciple of that Blessed One."
           ],
           "pi": [
             "Nāgassa pantasenassa,",
@@ -766,12 +771,12 @@ const anthology = {
         },
         {
           "en": [
-            "He is the seventh seer, free of deceit,",
-            "with three knowledges, he has attained to divinity,",
-            "he has bathed, he knows philology,",
-            "he’s tranquil, he understands what is known;",
-            "he is Sakka the Able, Purindada the Firstgiver:",
-            "he is the Buddha, and I am his disciple."
+            "Finest of seers, without deceit,",
+            "possessing the three knowledges, having reached the sublime,",
+            "cleansed, skilled in words,",
+            "tranquil, understanding what is known,",
+            "foremost in giving, capable:",
+            "I am a disciple of that Blessed One."
           ],
           "pi": [
             "Isisattamassa akuhassa,",
@@ -785,12 +790,12 @@ const anthology = {
         },
         {
           "en": [
-            "The Noble One, evolved,",
-            "he has attained the goal and explains it;",
-            "he is mindful, discerning,",
-            "neither leaning forward nor pulling back,",
-            "he’s unstirred, attained to mastery:",
-            "he is the Buddha, and I am his disciple."
+            "Noble, with himself developed,",
+            "having reached attainment, able to explain,",
+            "mindful, seeing with insight,",
+            "neither leaning towards nor away,",
+            "unshaken, with mastery attained:",
+            "I am a disciple of that Blessed One."
           ],
           "pi": [
             "Ariyassa bhāvitattassa,",
@@ -804,12 +809,12 @@ const anthology = {
         },
         {
           "en": [
-            "Transcendent, he practices absorption,",
-            "no inner thoughts arising, he is pure,",
-            "independent and fearless;",
-            "secluded, he has reached the peak,",
-            "crossed over, he helps others across:",
-            "he is the Buddha, and I am his disciple."
+            "Exalted, a meditator,",
+            "inwardly unentangled, pure,",
+            "unattached, benevolent,",
+            "fully secluded, arrived at the summit,",
+            "having crossed, bringing others across:",
+            "I am a disciple of that Blessed One."
           ],
           "pi": [
             "Samuggatassa jhāyissa,",
@@ -823,12 +828,12 @@ const anthology = {
         },
         {
           "en": [
-            "He’s peaceful, his wisdom is vast,",
-            "with great wisdom, he’s free of greed;",
-            "he is the Realized One, the Holy One,",
-            "unrivaled, unequaled,",
-            "self-assured, and subtle:",
-            "he is the Buddha, and I am his disciple."
+            "Peaceful, of vast wisdom,",
+            "of great wisdom, free of greed,",
+            "the Realized One, faring well,",
+            "with no counterpart, peerless,",
+            "confident and discerning:",
+            "I am a disciple of that Blessed One."
           ],
           "pi": [
             "Santassa bhūripaññassa,",
@@ -842,12 +847,12 @@ const anthology = {
         },
         {
           "en": [
-            "He has cut off craving and is awakened,",
-            "free of fuming, unsullied;",
-            "a mighty spirit worthy of offerings,",
-            "best of men, inestimable,",
-            "grand, he has reached the peak of glory:",
-            "he is the Buddha, and I am his disciple.”"
+            "Awakened, with craving cut off,",
+            "without smoke, untainted,",
+            "a being worthy of offerings,",
+            "the supreme person, incomparable,",
+            "great, having attained the height of glory:",
+            "I am a disciple of that Blessed One."
           ],
           "pi": [
             "Taṇhacchidassa buddhassa,",
@@ -861,7 +866,7 @@ const anthology = {
         },
         {
           "en": [
-            "“But when did you compose these praises of the ascetic Gotama’s beautiful qualities, householder?”"
+            "But when, householder, did you put together these praises of the ascetic Gotama?"
           ],
           "pi": [
             "“Kadā saññūḷhā pana te, gahapati, ime samaṇassa gotamassa vaṇṇā”ti?"
@@ -871,9 +876,9 @@ const anthology = {
         },
         {
           "en": [
-            "“Sir, suppose there was a large heap of many different flowers. A deft garland-maker or their apprentice could tie them into a colorful garland.",
-            "In the same way, the Buddha has many beautiful qualities to praise, many hundreds of such qualities.",
-            "Who, sir, would not praise the praiseworthy?”"
+            "Suppose, venerable sir, there were a great heap of flowers of various kinds, and a skilful garland-maker or apprentice were to weave a variegated garland from it.",
+            "Likewise, venerable sir, that Blessed One has many qualities, many hundreds of qualities.",
+            "Who, venerable sir, would not praise one who deserves praise?"
           ],
           "pi": [
             "“Seyyathāpi, bhante, nānāpupphānaṁ mahāpuppharāsi, tamenaṁ dakkho mālākāro vā mālākārantevāsī vā vicittaṁ mālaṁ gantheyya;",
@@ -883,7 +888,8 @@ const anthology = {
           "verse": false,
           "speaker": "Upāli"
         }
-      ]
+      ],
+      "translation": "ebs"
     },
     {
       "id": "snp5.19-1.1",
@@ -902,12 +908,12 @@ const anthology = {
       "blocks": [
         {
           "en": [
-            "“I shall keep reciting the Way to the Far Shore,”",
-            "said Venerable Piṅgiya,",
-            "“which was taught as it was seen",
-            "by the immaculate one of vast intelligence.",
-            "He is desireless, unentangled, a spiritual giant:",
-            "why would he speak falsely?"
+            "I shall recite the Going to the Further Shore,",
+            "said the venerable Piṅgiya.",
+            "As he saw, precisely so he told it.",
+            "Stainless, of vast intelligence,",
+            "free of desire and the thicket of craving, the noble one:",
+            "for what reason would he speak falsely?"
           ],
           "pi": [
             "“Pārāyanamanugāyissaṁ,",
@@ -921,10 +927,10 @@ const anthology = {
         },
         {
           "en": [
-            "Come, let me extol",
-            "in sweet words of praise",
-            "the one who’s given up stains and delusions,",
-            "conceit and contempt."
+            "Of the one who has abandoned stain and delusion,",
+            "who has relinquished conceit and denigration,",
+            "come, let me proclaim",
+            "words joined with praise."
           ],
           "pi": [
             "Pahīnamalamohassa,",
@@ -936,10 +942,10 @@ const anthology = {
         },
         {
           "en": [
-            "The Buddha, All-seer, dispeller of darkness,",
-            "has gone to world’s end, beyond all rebirths;",
-            "he is free of defilements, and has given up all suffering,",
-            "the rightly-named one, brahmin, is revered by me."
+            "The awakened one dispels darkness, sees in every direction,",
+            "has reached the world's end and passed beyond every form of existence,",
+            "is free of influxes and has abandoned all suffering:",
+            "the one named Truth, brahmin, whom I have attended."
           ],
           "pi": [
             "Tamonudo buddho samantacakkhu,",
@@ -951,10 +957,10 @@ const anthology = {
         },
         {
           "en": [
-            "Like a bird that flees a little copse,",
-            "to roost in a forest abounding in fruit,",
-            "I’ve left the near-sighted behind,",
-            "like a swan come to a great river."
+            "Just as a bird might leave a small grove",
+            "and inhabit a forest abundant in fruit,",
+            "so I left those of little vision",
+            "and reached the great ocean like a goose."
           ],
           "pi": [
             "Dijo yathā kubbanakaṁ pahāya,",
@@ -966,11 +972,11 @@ const anthology = {
         },
         {
           "en": [
-            "Those who explained to me previously,",
-            "before Gotama’s teaching,",
-            "said ‘thus it was’ or ‘so it shall be’.",
-            "All that was just the testament of hearsay;",
-            "all that just fostered speculation."
+            "Those who formerly gave me answers,",
+            "outside Gotama's teaching,",
+            "saying, 'It was so; it will be so'—",
+            "all of it was mere hearsay,",
+            "all of it fuel for speculation."
           ],
           "pi": [
             "Ye me pubbe viyākaṁsu,",
@@ -983,10 +989,10 @@ const anthology = {
         },
         {
           "en": [
-            "Alone, the dispeller of darkness",
-            "is brilliant, a beacon:",
-            "Gotama, vast in wisdom,",
-            "Gotama, vast in intelligence."
+            "Alone he drove away the darkness,",
+            "radiant, a maker of light:",
+            "Gotama, of extensive discernment,",
+            "Gotama, of vast intelligence."
           ],
           "pi": [
             "Eko tamanudāsino,",
@@ -998,10 +1004,10 @@ const anthology = {
         },
         {
           "en": [
-            "He is the one who taught me Dhamma,",
-            "apparent in the present life, immediately effective,",
-            "the untroubled, the end of craving,",
-            "to which there is no compare.”"
+            "He taught me the Dhamma,",
+            "visible here and now, not delayed,",
+            "the ending of craving, free of affliction,",
+            "for which there is no likeness anywhere."
           ],
           "pi": [
             "Yo me dhammamadesesi,",
@@ -1011,7 +1017,8 @@ const anthology = {
           ],
           "verse": true
         }
-      ]
+      ],
+      "translation": "ebs"
     },
     {
       "id": "snp5.19-12.1",
@@ -1037,10 +1044,10 @@ const anthology = {
       "blocks": [
         {
           "en": [
-            "“I never dwell apart from him,",
-            "not even for an hour, brahmin.",
-            "From Gotama, vast in wisdom,",
-            "from Gotama, vast in intelligence."
+            "I am not separated from him,",
+            "not even for a moment, brahmin:",
+            "from Gotama of extensive discernment,",
+            "from Gotama of vast intelligence."
           ],
           "pi": [
             "“Nāhaṁ tamhā vippavasāmi,",
@@ -1052,10 +1059,10 @@ const anthology = {
         },
         {
           "en": [
-            "He is the one who taught me Dhamma,",
-            "apparent in the present life, immediately effective,",
-            "the untroubled, the end of craving,",
-            "to which there is no compare."
+            "He taught me the Dhamma,",
+            "visible here and now, not delayed,",
+            "the ending of craving, free of affliction,",
+            "for which there is no likeness anywhere."
           ],
           "pi": [
             "Yo me dhammamadesesi,",
@@ -1067,10 +1074,10 @@ const anthology = {
         },
         {
           "en": [
-            "Being diligent, I see him",
-            "in my mind’s eye day and night.",
-            "I spend the night in homage to him,",
-            "hence I think I dwell with him."
+            "I see Him with the mind as though with the eye,",
+            "heedful by night and day, brahmin.",
+            "Paying homage to Him, I spend the night.",
+            "In this way I consider myself not separated from Him."
           ],
           "pi": [
             "Passāmi naṁ manasā cakkhunāva,",
@@ -1082,10 +1089,10 @@ const anthology = {
         },
         {
           "en": [
-            "My faith and joy and intent and mindfulness",
-            "never stray from Gotama’s teaching.",
-            "I bow to whatever direction",
-            "the one of vast wisdom heads."
+            "Faith, rapture, mind and mindfulness —",
+            "none of these turn away from Gotama’s teaching.",
+            "In whatever direction the one of vast wisdom goes,",
+            "in that very direction I bow."
           ],
           "pi": [
             "Saddhā ca pīti ca mano sati ca,",
@@ -1097,10 +1104,10 @@ const anthology = {
         },
         {
           "en": [
-            "I’m old and feeble,",
-            "so my body cannot go there,",
-            "but I always travel in my thoughts,",
-            "for my mind, brahmin, is bound to him."
+            "I am old, with weak strength;",
+            "therefore my body cannot go there.",
+            "Yet in intention I travel there continually,",
+            "for my mind, brahmin, is joined to him."
           ],
           "pi": [
             "Jiṇṇassa me dubbalathāmakassa,",
@@ -1112,10 +1119,10 @@ const anthology = {
         },
         {
           "en": [
-            "Lying floundering in the mud,",
+            "Lying in the mire, struggling,",
             "I drifted from island to island.",
-            "Then I saw the Buddha,",
-            "the undefiled one who has crossed the flood.”"
+            "Then I saw the perfectly awakened one,",
+            "who had crossed the flood and was free of influxes."
           ],
           "pi": [
             "Paṅke sayāno pariphandamāno,",
@@ -1125,7 +1132,8 @@ const anthology = {
           ],
           "verse": true
         }
-      ]
+      ],
+      "translation": "ebs"
     },
     {
       "id": "snp5.19-17.1",
@@ -1144,10 +1152,10 @@ const anthology = {
       "blocks": [
         {
           "en": [
-            "“My confidence grows",
-            "as I hear the word of the sage,",
-            "the Buddha with veil cast off,",
-            "so kind and eloquent."
+            "Now my confidence is greater still,",
+            "having heard the sage's words.",
+            "Perfectly awakened, with the covering removed,",
+            "free of impediment, eloquent."
           ],
           "pi": [
             "“Esa bhiyyo pasīdāmi,",
@@ -1159,10 +1167,10 @@ const anthology = {
         },
         {
           "en": [
-            "Having directly known all about the gods,",
-            "he understands all top to bottom,",
-            "the Teacher who settles all questions",
-            "for those who admit their doubts."
+            "Having directly known the higher gods,",
+            "he knows everything, high and low.",
+            "The teacher puts an end to the questions",
+            "of those who acknowledge their doubt."
           ],
           "pi": [
             "Adhideve abhiññāya,",
@@ -1174,10 +1182,10 @@ const anthology = {
         },
         {
           "en": [
-            "The unfaltering, the unshakable:",
-            "that to which there is no compare.",
-            "For sure I will go there, I have no doubt of that.",
-            "Remember me as one whose mind is made up.”"
+            "Not to be swept away, not to be shaken,",
+            "for which there is no likeness anywhere:",
+            "surely I shall go there; of this I have no doubt.",
+            "Remember me thus, as one whose mind is resolved."
           ],
           "pi": [
             "Asaṁhīraṁ asaṅkuppaṁ,",
@@ -1187,7 +1195,8 @@ const anthology = {
           ],
           "verse": true
         }
-      ]
+      ],
+      "translation": "ebs"
     },
     {
       "id": "sn8.8-5.3",
@@ -1214,10 +1223,10 @@ const anthology = {
       "blocks": [
         {
           "en": [
-            "“Over a thousand mendicants",
-            "revere the Holy One",
-            "as he teaches the immaculate Dhamma,",
-            "extinguishment, fearing nothing from any quarter."
+            "More than a thousand monks",
+            "attend upon the Well-Gone One,",
+            "as he teaches the stainless Dhamma,",
+            "nibbāna, free from every danger."
           ],
           "pi": [
             "“Parosahassaṁ bhikkhūnaṁ,",
@@ -1229,10 +1238,10 @@ const anthology = {
         },
         {
           "en": [
-            "They listen to the immaculate Dhamma",
-            "taught by the fully awakened Buddha;",
-            "the Buddha shines",
-            "at the fore of the mendicant Saṅgha."
+            "They hear the immaculate Dhamma",
+            "taught by the perfectly awakened one.",
+            "How splendid the perfectly awakened one appears,",
+            "surrounded by the community of monks!"
           ],
           "pi": [
             "Suṇanti dhammaṁ vimalaṁ,",
@@ -1244,10 +1253,10 @@ const anthology = {
         },
         {
           "en": [
-            "Blessed One, your name is ‘Giant’,",
-            "seventh of the seers.",
-            "You are like a great cloud",
-            "that rains on your disciples."
+            "Named a noble one, Blessed One,",
+            "you are the foremost seer among seers.",
+            "Having become like a mighty rain cloud,",
+            "you rain down upon your disciples."
           ],
           "pi": [
             "Nāganāmosi bhagavā,",
@@ -1259,10 +1268,10 @@ const anthology = {
         },
         {
           "en": [
-            "I left my day’s meditation",
-            "out of desire to see the Teacher.",
-            "Great hero, your disciple Vaṅgīsa",
-            "bows at your feet.”"
+            "Coming out of his daytime retreat,",
+            "wishing to see the teacher,",
+            "your disciple Vaṅgīsa, great hero,",
+            "honours your feet."
           ],
           "pi": [
             "Divāvihārā nikkhamma,",
@@ -1272,7 +1281,8 @@ const anthology = {
           ],
           "verse": true
         }
-      ]
+      ],
+      "translation": "ebs"
     },
     {
       "id": "sn8.8-8.1",
@@ -1282,7 +1292,7 @@ const anthology = {
       "category": "In Praise of the Buddha",
       "title": "The bringer of light",
       "speaker": "Vaṅgīsa",
-      "context": "At the Buddha’s request, Vaṅgīsa offers a second complete, spontaneously inspired praise.",
+      "context": "At the Buddha’s request, Vaṅgīsa offers a second complete, spontaneously inspired praise. The expressions sabbaṭṭhitīnaṁ and bhāgaso pavibhajaṁ are interpreted provisionally here.",
       "parallels": [],
       "study": null,
       "verse": true,
@@ -1291,10 +1301,10 @@ const anthology = {
       "blocks": [
         {
           "en": [
-            "“Having overcome Māra’s wrong path,",
-            "you wander with hard-heartedness dissolved.",
-            "See him, the liberator from bonds,",
-            "dissecting the unattached section by section."
+            "Overpowering Māra's wrong path,",
+            "you go on, breaking through the obstructions.",
+            "Behold him, the one who brings about release from bondage,",
+            "unattached, distinguishing the teaching part by part."
           ],
           "pi": [
             "“Ummaggapathaṁ mārassa abhibhuyya,",
@@ -1306,10 +1316,10 @@ const anthology = {
         },
         {
           "en": [
-            "You have explained in many ways",
-            "the path to cross the flood.",
-            "The Seers of Truth stand unfaltering",
-            "in the freedom from death explained by you."
+            "For the sake of crossing the flood",
+            "he declared a path of many aspects.",
+            "When the deathless has been declared,",
+            "those who see the Dhamma stand firm, unswept away."
           ],
           "pi": [
             "Oghassa nittharaṇatthaṁ,",
@@ -1321,10 +1331,10 @@ const anthology = {
         },
         {
           "en": [
-            "As the bringer of light who has pierced the truth,",
-            "you’ve seen what lies beyond all planes.",
-            "When you saw and realized this for yourself,",
-            "you taught it first to the group of five."
+            "The maker of light penetrated through",
+            "and saw the transcendence of every station.",
+            "Having known and realized it,",
+            "he taught the highest to the five."
           ],
           "pi": [
             "Pajjotakaro ativijjha,",
@@ -1336,10 +1346,10 @@ const anthology = {
         },
         {
           "en": [
-            "When the Dhamma has been so well taught,",
-            "how could those who know it be negligent?",
-            "That’s why, being diligent, we should always train",
-            "respectfully in the Buddha’s teaching.”"
+            "With the Dhamma so well taught,",
+            "what heedlessness could there be for one who understands it?",
+            "Therefore in that Blessed One's teaching",
+            "one should train continually, heedful and reverent."
           ],
           "pi": [
             "Evaṁ sudesite dhamme,",
@@ -1349,7 +1359,8 @@ const anthology = {
           ],
           "verse": true
         }
-      ]
+      ],
+      "translation": "ebs"
     },
     {
       "id": "thig5.8-4.1",
@@ -1357,9 +1368,9 @@ const anthology = {
       "first": "1.1",
       "last": "5.4",
       "category": "The Joy of Liberation",
-      "title": "Quenched by not grasping",
+      "title": "Extinguished through not taking anything up",
       "speaker": "Soṇā",
-      "context": "The elder nun recollects going forth in old age, learning the aggregates, sense fields and elements, and attaining liberation.",
+      "context": "The elder nun recollects going forth in old age, learning the aggregates, sense fields and elements, and attaining liberation. Anantarāvimokkhāsiṁ is here understood as liberation without delay; this is a study interpretation.",
       "parallels": [],
       "study": null,
       "verse": true,
@@ -1370,9 +1381,9 @@ const anthology = {
       "blocks": [
         {
           "en": [
-            "I gave birth to ten sons",
-            "in this form, this bag of bones.",
-            "Then, when feeble and old,",
+            "Having borne ten sons",
+            "in this accumulation of physical form,",
+            "then, weak and aged,",
             "I approached a nun."
           ],
           "pi": [
@@ -1386,9 +1397,9 @@ const anthology = {
         {
           "en": [
             "She taught me the Dhamma:",
-            "the aggregates, sense fields, and elements.",
-            "When I heard her teaching,",
-            "I shaved off my hair and went forth."
+            "the aggregates, sense fields and elements.",
+            "Having heard the Dhamma from her,",
+            "I cut my hair and went forth."
           ],
           "pi": [
             "Sā me dhammamadesesi,",
@@ -1400,10 +1411,10 @@ const anthology = {
         },
         {
           "en": [
-            "When I was a trainee nun,",
-            "my clairvoyance was clarified,",
-            "and I knew my past lives,",
-            "the places I used to live."
+            "While I was training,",
+            "the divine eye was purified.",
+            "I know my former dwellings,",
+            "where I lived in the past."
           ],
           "pi": [
             "Tassā me sikkhamānāya,",
@@ -1415,10 +1426,10 @@ const anthology = {
         },
         {
           "en": [
-            "I meditate on the signless,",
-            "my mind unified and serene.",
-            "I achieved the immediate liberation,",
-            "quenched by not grasping."
+            "I develop the signless,",
+            "unified, well collected.",
+            "I was liberated without delay,",
+            "extinguished through not taking anything up."
           ],
           "pi": [
             "Animittañca bhāvemi,",
@@ -1431,9 +1442,9 @@ const anthology = {
         {
           "en": [
             "The five aggregates are fully understood;",
-            "they remain, but their root is cut.",
-            "Curse you, wretched old age!",
-            "now there’ll be no more future lives."
+            "they stand with their roots cut.",
+            "Shame upon you, wretched old age!",
+            "Now there is no renewed existence."
           ],
           "pi": [
             "Pañcakkhandhā pariññātā,",
@@ -1443,7 +1454,8 @@ const anthology = {
           ],
           "verse": true
         }
-      ]
+      ],
+      "translation": "ebs"
     },
     {
       "id": "thag16.8-23.1",
@@ -1464,10 +1476,10 @@ const anthology = {
       "blocks": [
         {
           "en": [
-            "“In the wilderness, at a tree’s root,",
-            "on mountains, or in caves—",
-            "it used to be that wherever I stood,",
-            "my mind was anxious."
+            "In a forest or at the foot of a tree,",
+            "in mountain caverns,",
+            "I would stay here and there,",
+            "with an agitated mind in those days."
           ],
           "pi": [
             "Araññe rukkhamūle vā,",
@@ -1479,10 +1491,10 @@ const anthology = {
         },
         {
           "en": [
-            "But now I lie down happily and stand up happily,",
-            "I live my life happily,",
-            "out of Māra’s reach;",
-            "the Teacher had sympathy for me."
+            "I lie down happily and stand happily;",
+            "I pass my life in happiness.",
+            "Beyond the reach of Māra's hand—",
+            "ah, the teacher had compassion on me!"
           ],
           "pi": [
             "Sukhaṁ sayāmi ṭhāyāmi,",
@@ -1494,10 +1506,10 @@ const anthology = {
         },
         {
           "en": [
-            "I used to be of brahmin birth,",
-            "highborn on both sides,",
-            "now I’m a son of the Holy One,",
-            "the Teacher, King of Dhamma."
+            "Formerly I was born a brahmin,",
+            "of northern lineage on both sides.",
+            "Today I am a son of the Well-Gone One,",
+            "the teacher, the king of Dhamma."
           ],
           "pi": [
             "Brahmajacco pure āsiṁ,",
@@ -1509,10 +1521,10 @@ const anthology = {
         },
         {
           "en": [
-            "I am rid of craving, free of grasping,",
-            "my sense doors are guarded and well-restrained.",
-            "I’ve destroyed the root of gloom,",
-            "and attained the ending of defilements."
+            "Craving gone, taking nothing up,",
+            "with doors guarded and well restrained,",
+            "having struck down the root of affliction,",
+            "I have reached the ending of influxes."
           ],
           "pi": [
             "Vītataṇho anādāno,",
@@ -1524,10 +1536,10 @@ const anthology = {
         },
         {
           "en": [
-            "I’ve served the Teacher",
-            "and fulfilled the Buddha’s instructions.",
-            "The heavy burden is laid down,",
-            "the leash to existence is eradicated.”"
+            "I have served the teacher;",
+            "the Buddha's teaching has been accomplished.",
+            "The heavy burden has been laid aside;",
+            "the guide to renewed existence has been uprooted."
           ],
           "pi": [
             "Pariciṇṇo mayā satthā,",
@@ -1537,7 +1549,8 @@ const anthology = {
           ],
           "verse": true
         }
-      ]
+      ],
+      "translation": "ebs"
     },
     {
       "id": "thig3.4-3.1",
@@ -1558,10 +1571,10 @@ const anthology = {
       "blocks": [
         {
           "en": [
-            "Leaving my day’s meditation",
-            "on Vulture’s Peak Mountain,",
-            "I saw an elephant on the riverbank",
-            "having just come up from his bath."
+            "Coming out of my daytime retreat",
+            "on Mount Vulture Peak,",
+            "I saw an elephant come up from bathing",
+            "on the riverbank."
           ],
           "pi": [
             "“Divāvihārā nikkhamma,",
@@ -1573,10 +1586,10 @@ const anthology = {
         },
         {
           "en": [
-            "A man, taking a pole with a hook,",
-            "asked the elephant, “Give me your foot.”",
-            "The elephant presented his foot,",
-            "and the man mounted him."
+            "Taking his goad, a man",
+            "asked, 'Give me your foot.'",
+            "The elephant stretched out his foot;",
+            "the man climbed onto the elephant."
           ],
           "pi": [
             "Puriso aṅkusamādāya,",
@@ -1588,10 +1601,10 @@ const anthology = {
         },
         {
           "en": [
-            "Seeing a wild beast so tamed,",
-            "submitting to human control,",
-            "my mind became serene:",
-            "that is why I’ve gone to the forest!"
+            "Seeing the untamed now tamed,",
+            "brought under human control,",
+            "I then brought my mind to collectedness:",
+            "that indeed was why I had gone to the forest."
           ],
           "pi": [
             "Disvā adantaṁ damitaṁ,",
@@ -1601,7 +1614,8 @@ const anthology = {
           ],
           "verse": true
         }
-      ]
+      ],
+      "translation": "ebs"
     },
     {
       "id": "ud2.10-7.5",
@@ -1609,7 +1623,7 @@ const anthology = {
       "first": "7.3",
       "last": "7.7",
       "category": "The Peace of Renunciation",
-      "title": "My heart free as a wild deer",
+      "title": "With the mind of a wild deer",
       "speaker": "Bhaddiya",
       "context": "Formerly a ruler who remained afraid despite his guards, Bhaddiya explains that his repeated heartfelt exclamation celebrates the freedom of his present life, not the pleasures of royalty.",
       "parallels": [],
@@ -1622,7 +1636,7 @@ const anthology = {
       "blocks": [
         {
           "en": [
-            "“Formerly, as a layperson ruling the land, my guard was well organized within and without the royal compound, within and without the city, and within and without the country."
+            "Formerly, venerable sir, when I was a householder ruling a kingdom, guards were well posted both inside and outside my palace, both inside and outside the city, and both inside and outside the countryside."
           ],
           "pi": [
             "“Pubbe me, bhante, agāriyabhūtassa rajjaṁ kārentassa antopi antepure rakkhā susaṁvihitā ahosi, bahipi antepure rakkhā susaṁvihitā ahosi, antopi nagare rakkhā susaṁvihitā ahosi, bahipi nagare rakkhā susaṁvihitā ahosi, antopi janapade rakkhā susaṁvihitā ahosi, bahipi janapade rakkhā susaṁvihitā ahosi."
@@ -1631,7 +1645,7 @@ const anthology = {
         },
         {
           "en": [
-            "But although I was guarded and defended in this way, I remained fearful, scared, suspicious, and nervous."
+            "And yet, venerable sir, protected and guarded in this way, I lived afraid, agitated, anxious and alarmed."
           ],
           "pi": [
             "So kho ahaṁ, bhante, evaṁ rakkhito gopito santo bhīto ubbiggo ussaṅkī utrāsī vihāsiṁ."
@@ -1640,7 +1654,7 @@ const anthology = {
         },
         {
           "en": [
-            "But these days, even when alone in the wilderness, at the foot of a tree, or in an empty dwelling, I’m not fearful, scared, suspicious, or nervous. I live relaxed, unruffled, surviving on charity, my heart free as a wild deer."
+            "But now, venerable sir, whether I have gone to the forest, to the foot of a tree or to an empty dwelling, I live alone, fearless, unagitated, free of anxiety and alarm, unconcerned, with my hair lying flat, living on what others give, with the mind of a wild deer."
           ],
           "pi": [
             "Etarahi kho panāhaṁ, bhante, araññagatopi rukkhamūlagatopi suññāgāragatopi eko abhīto anubbiggo anussaṅkī anutrāsī appossukko pannalomo paradattavutto, migabhūtena cetasā viharāmi."
@@ -1649,7 +1663,7 @@ const anthology = {
         },
         {
           "en": [
-            "It is for this reason that, even in the wilderness, at the foot of a tree, or in an empty dwelling, I frequently expressed this heartfelt sentiment:"
+            "Seeing this advantage, venerable sir, whenever I have gone to the forest, to the foot of a tree or to an empty dwelling, I have frequently uttered this heartfelt exclamation:"
           ],
           "pi": [
             "Imaṁ kho ahaṁ, bhante, atthavasaṁ sampassamāno araññagatopi rukkhamūlagatopi suññāgāragatopi abhikkhaṇaṁ udānaṁ udānesiṁ:"
@@ -1658,14 +1672,15 @@ const anthology = {
         },
         {
           "en": [
-            "‘Oh, what bliss! Oh, what bliss!’”"
+            "Ah, happiness! Ah, happiness!"
           ],
           "pi": [
             "‘aho sukhaṁ, aho sukhan’”ti."
           ],
           "verse": false
         }
-      ]
+      ],
+      "translation": "ebs"
     },
     {
       "id": "thig2.3-2.1",
@@ -1675,7 +1690,7 @@ const anthology = {
       "category": "The Joy of Liberation",
       "title": "Oh, what bliss!",
       "speaker": "Sumaṅgala’s mother",
-      "context": "The elder nun expresses the joy of meditation at the root of a tree after overcoming greed and hate.",
+      "context": "The elder nun expresses the joy of meditation at the root of a tree after overcoming greed and hate. The household imagery in the first stanza (ahiriko, chattaka and deḍḍubha), and the sound word cicciṭi, are difficult; this rendering is tentative.",
       "parallels": [],
       "study": null,
       "verse": true,
@@ -1686,10 +1701,10 @@ const anthology = {
       "blocks": [
         {
           "en": [
-            "I’m well freed, well freed,",
-            "so very well freed from the pestle!",
-            "My shameless husband was most certainly a mushroom,",
-            "my mortar wafted like an eel."
+            "Well freed, well freed!",
+            "How well freed I am from my pestle!",
+            "My shameless little parasol,",
+            "and my little pot smells like a water snake."
           ],
           "pi": [
             "“Sumuttikā sumuttikā,",
@@ -1701,10 +1716,10 @@ const anthology = {
         },
         {
           "en": [
-            "Greed and hate sizzle and hiss",
-            "as I squelch them.",
-            "Having gone to the root of a tree,",
-            "I meditate happily, thinking, “Oh, what bliss!”"
+            "As for passion and hatred,",
+            "I strike them down with a hiss and a hiss.",
+            "Having gone to the foot of a tree,",
+            "I meditate happily, thinking, 'Ah, happiness!'"
           ],
           "pi": [
             "Rāgañca ahaṁ dosañca,",
@@ -1714,7 +1729,8 @@ const anthology = {
           ],
           "verse": true
         }
-      ]
+      ],
+      "translation": "ebs"
     },
     {
       "id": "thig3.5-2.1",
@@ -1735,10 +1751,10 @@ const anthology = {
       "blocks": [
         {
           "en": [
-            "“Oh! For you have plucked the arrow from me,",
-            "so hard to see, stuck in the heart.",
-            "You’ve swept away the grief for my daughter",
-            "in which I once was mired."
+            "Indeed, he pulled out my arrow,",
+            "hard to see, lodged in the heart.",
+            "When I was overcome with grief,",
+            "he dispelled my grief for my daughter."
           ],
           "pi": [
             "“Abbahī vata me sallaṁ,",
@@ -1750,10 +1766,10 @@ const anthology = {
         },
         {
           "en": [
-            "Today I’ve plucked the arrow,",
-            "I’m hungerless, quenched.",
-            "I go for refuge to that sage, the Buddha,",
-            "to his teaching, and to the Saṅgha.”"
+            "Today the arrow has been drawn out of me;",
+            "without hunger, completely extinguished.",
+            "I go for refuge to the sage, the Buddha,",
+            "to the Dhamma and to the Saṅgha."
           ],
           "pi": [
             "Sājja abbūḷhasallāhaṁ,",
@@ -1763,7 +1779,8 @@ const anthology = {
           ],
           "verse": true
         }
-      ]
+      ],
+      "translation": "ebs"
     },
     {
       "id": "thig5.10-5.1",
@@ -1771,7 +1788,7 @@ const anthology = {
       "first": "1.1",
       "last": "5.4",
       "category": "The Joy of Liberation",
-      "title": "Like the quenching of a lamp",
+      "title": "Like the extinguishing of a lamp",
       "speaker": "Paṭācārā",
       "context": "Having observed the water from washing her feet and calmed the mind, the elder nun describes the liberation of her heart through the image of the lamp going out.",
       "parallels": [],
@@ -1784,9 +1801,9 @@ const anthology = {
       "blocks": [
         {
           "en": [
-            "Plowing the fields,",
-            "sowing seeds in the ground,",
-            "providing for partners and children,",
+            "Ploughing the field with ploughs,",
+            "scattering seed upon the ground,",
+            "supporting their wives and children,",
             "young men acquire wealth."
           ],
           "pi": [
@@ -1799,10 +1816,10 @@ const anthology = {
         },
         {
           "en": [
-            "I am accomplished in ethics,",
-            "and I do the Teacher’s bidding,",
-            "being neither lazy nor restless—",
-            "why then do I not achieve quenching?"
+            "Why do I, accomplished in virtue,",
+            "one who carries out the teacher's instructions,",
+            "not attain nibbāna,",
+            "neither lazy nor restless?"
           ],
           "pi": [
             "Kimahaṁ sīlasampannā,",
@@ -1815,9 +1832,9 @@ const anthology = {
         {
           "en": [
             "Having washed my feet,",
-            "I took note of the water,",
-            "seeing the foot-washing water",
-            "flowing from high ground to low."
+            "I took notice of the water.",
+            "I saw the water from my feet",
+            "flowing from higher ground to lower ground."
           ],
           "pi": [
             "Pāde pakkhālayitvāna,",
@@ -1829,12 +1846,12 @@ const anthology = {
         },
         {
           "en": [
-            "My mind became serene,",
-            "like a fine thoroughbred steed.",
-            "Then, taking a lamp,",
-            "I entered my dwelling,",
-            "inspected the bed,",
-            "and sat on my cot."
+            "Then I collected my mind",
+            "like a fine thoroughbred horse.",
+            "Then I took a lamp",
+            "and entered the dwelling.",
+            "Having looked at the bed,",
+            "I sat down on it."
           ],
           "pi": [
             "Tato cittaṁ samādhesiṁ,",
@@ -1848,10 +1865,10 @@ const anthology = {
         },
         {
           "en": [
-            "Then, grabbing the pin,",
-            "I drew out the wick.",
-            "The liberation of my heart",
-            "was like the quenching of the lamp."
+            "Then I took a needle",
+            "and drew the wick down.",
+            "Like the extinguishing of the lamp",
+            "was the liberation of my mind."
           ],
           "pi": [
             "Tato sūciṁ gahetvāna,",
@@ -1861,7 +1878,8 @@ const anthology = {
           ],
           "verse": true
         }
-      ]
+      ],
+      "translation": "ebs"
     },
     {
       "id": "thag18.1-12.1",
@@ -1869,9 +1887,9 @@ const anthology = {
       "first": "12.1",
       "last": "20.4",
       "category": "The Beauty of the Forest",
-      "title": "These rocky crags delight me",
+      "title": "Those mountains delight me",
       "speaker": "Mahākassapa",
-      "context": "In verses attributed to Kassapa, the mountain landscape becomes an expression of delight in the secluded life.",
+      "context": "In verses attributed to Kassapa, the mountain landscape becomes an expression of delight in the secluded life. The names kareri, indagopaka and gonaṅgula are retained where precise botanical or zoological identification is uncertain.",
       "parallels": [],
       "study": null,
       "verse": true,
@@ -1882,10 +1900,10 @@ const anthology = {
       "blocks": [
         {
           "en": [
-            "“Strewn with garlands of the musk-rose tree,",
-            "these regions are so delightful, so lovely,",
-            "echoing with the trumpeting of elephants:",
-            "these rocky crags delight me!"
+            "Covered with garlands of kareri flowers,",
+            "their terrain delightful to the mind,",
+            "lovely, resounding with elephants,",
+            "those mountains delight me."
           ],
           "pi": [
             "Karerimālāvitatā,",
@@ -1897,10 +1915,10 @@ const anthology = {
         },
         {
           "en": [
-            "Glistening, they look like blue stormclouds,",
-            "with waters cool and streams so clear,",
-            "and covered all in ladybugs:",
-            "these rocky crags delight me!"
+            "The colour of dark clouds, radiant,",
+            "cooled by water, holding what is clear,",
+            "covered with indagopaka insects,",
+            "those mountains delight me."
           ],
           "pi": [
             "Nīlabbhavaṇṇā rucirā,",
@@ -1912,10 +1930,10 @@ const anthology = {
         },
         {
           "en": [
-            "Like the peak of a blue stormcloud,",
-            "or like a fine bungalow, lovely,",
-            "echoing with the trumpeting of elephants:",
-            "these rocky crags delight me!"
+            "Resembling the peaks of dark clouds,",
+            "like splendid peaked houses,",
+            "lovely, resounding with elephants,",
+            "those mountains delight me."
           ],
           "pi": [
             "Nīlabbhakūṭasadisā,",
@@ -1927,10 +1945,10 @@ const anthology = {
         },
         {
           "en": [
-            "The rain comes down on the lovely flats,",
-            "in the mountains frequented by seers.",
-            "Echoing with the cries of peacocks,",
-            "these rocky crags delight me!"
+            "Rained upon, with beautiful slopes,",
+            "mountains resorted to by seers,",
+            "echoing with the sounds of peacocks,",
+            "those mountains delight me."
           ],
           "pi": [
             "Abhivuṭṭhā rammatalā,",
@@ -1942,10 +1960,10 @@ const anthology = {
         },
         {
           "en": [
-            "It’s enough for me, who loves absorption,",
-            "to remain resolute.",
-            "It’s enough for me,",
-            "a resolute monk who wants what’s best."
+            "They suffice for me who wishes to meditate,",
+            "with the mind resolutely set.",
+            "They suffice for me, the monk who desires the goal,",
+            "with the mind resolutely set."
           ],
           "pi": [
             "Alaṁ jhāyitukāmassa,",
@@ -1957,10 +1975,10 @@ const anthology = {
         },
         {
           "en": [
-            "It’s enough for me,",
-            "a resolute monk who loves comfort.",
-            "It’s enough for me,",
-            "resolute and unaffected, loving meditation."
+            "They suffice for me, the monk who seeks ease,",
+            "with the mind resolutely set.",
+            "They suffice for me who seeks exertion,",
+            "steadfast, with the mind resolutely set."
           ],
           "pi": [
             "Alaṁ me phāsukāmassa,",
@@ -1972,10 +1990,10 @@ const anthology = {
         },
         {
           "en": [
-            "Covered with flowers of flax,",
-            "like the welkin covered with stormclouds,",
-            "full of flocks of many different birds,",
-            "these rocky crags delight me!"
+            "Resembling flax flowers,",
+            "covered above by the clouds of the sky,",
+            "frequented by flocks of many kinds of birds,",
+            "those mountains delight me."
           ],
           "pi": [
             "Umāpupphena samānā,",
@@ -1987,10 +2005,10 @@ const anthology = {
         },
         {
           "en": [
-            "Empty of householders,",
+            "Not crowded with householders,",
             "frequented by herds of deer,",
-            "full of flocks of many different birds,",
-            "these rocky crags delight me!"
+            "frequented by flocks of many kinds of birds,",
+            "those mountains delight me."
           ],
           "pi": [
             "Anākiṇṇā gahaṭṭhehi,",
@@ -2002,10 +2020,10 @@ const anthology = {
         },
         {
           "en": [
-            "The water’s clear and the rocks are broad,",
-            "monkeys and deer are all around;",
-            "festooned with dewy moss,",
-            "these rocky crags delight me!”"
+            "With clear waters and great rocks,",
+            "inhabited by gonaṅgula wild animals,",
+            "covered with water moss,",
+            "those mountains delight me."
           ],
           "pi": [
             "Acchodikā puthusilā,",
@@ -2015,7 +2033,8 @@ const anthology = {
           ],
           "verse": true
         }
-      ]
+      ],
+      "translation": "ebs"
     },
     {
       "id": "thig6.6-1.1",
@@ -2635,7 +2654,8 @@ function mountHome(){
  box.hidden=false;box.setAttribute('aria-live','polite');$('[data-voice-next]').addEventListener('click',()=>{cursor=(cursor+1)%entries.length;show();});show();
 }
 function load(){
- entries=anthology.entries.map(m=>({...m,url:'https://suttacentral.net/'+m.uid+(m.translation==='ebs'?'/pli/ms#':'/en/sujato#')+m.first,credit:m.uid.toUpperCase().replace('SNP','Snp').replace('THIG','Thig').replace('THAG','Thag').replace('UD','Ud')+':'+m.first+'–'+m.last+' · '+(m.translation==='ebs'?'EBS translation':'Bhikkhu Sujato')}));
+ if(anthology.entries.some(m=>m.translation!=='ebs'))console.warn('Voices of Awakening: reading lacks a verified EBS translation and will not be displayed.');
+ entries=anthology.entries.filter(m=>m.translation==='ebs').map(m=>({...m,url:'https://suttacentral.net/'+m.uid+'/pli/ms#'+m.first,credit:m.uid.toUpperCase().replace('SNP','Snp').replace('THIG','Thig').replace('THAG','Thag').replace('UD','Ud')+':'+m.first+'–'+m.last+' · EBS translation'}));
  let migrated=false;for(const e of entries){for(const id of e.aliases){if(favourites.delete(id)){favourites.add(e.id);migrated=true;}}}if(migrated)save();
  if($('#voice-list'))mountPage();if($('[data-voice-home]'))mountHome();
 }

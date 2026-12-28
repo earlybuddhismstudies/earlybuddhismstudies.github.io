@@ -40,3 +40,26 @@ The 20 newly translated passages below use the original Pāli in the existing EB
 ## Checkpoint: 28 December 2026 — Voices of Awakening, first EBS readings
 
 Five new complete reading units use direct EBS translations from the pinned Pāli corpus; 81 original segments were checked exactly against Mahāsaṅgīti/Bilara `f77b67d6433076bbde3649d0a7c733ca8ed5b49c`. See [the anthology checkpoint](voices-of-awakening.md#translation-and-integration-checkpoint--28-december-2026). Reading source links point to the original Pāli and identify EBS translation; the homepage extract credits EBS where applicable. Exact ranges: Thig 6.6:1.1–6.4; SN 8.7:2.2–2.6 and 6.1–9.4; SN 8.12:2.1–6.4; Thag 5.8:2.1–5.4. Coverage of the anthology: 5 of 24 EBS translations; 19 retain Bhikkhu Sujato attribution. Quotation-bank count and migration status unchanged.
+
+
+## Checkpoint: 28 December 2026 — complete Voices migration
+
+All 24 Voices of Awakening readings now carry direct EBS study translations. The 19 formerly credited renderings have been replaced, not reattributed. All 496 original segments in the 24 ranges (415 in the 19 replacements) were rechecked exactly against the version-pinned Mahāsaṅgīti/Bilara Pāli corpus `f77b67d6433076bbde3649d0a7c733ca8ed5b49c`; the original blocks and anchors are unchanged. Where the exact range was already translated by EBS, the prior wording was reused (Snp 5.19:12.1–12.4, 13.1–13.4; MN 86:18.15–18.16). All linked short extracts now match the EBS readings; 16 further quotation-bank extracts were replaced from the corresponding aligned lines, without expanding the bank. Current quotation-bank coverage: **37 of 216 EBS translations; 179 remain attributed to Bhikkhu Sujato**. Other study pages and registers have not been comprehensively migrated. The homepage uses the same anthology data, and the reading renderer omits entries lacking an explicit EBS translation marker rather than silently reverting to an older translation. The anthology contextual notes identify several difficult lexemes. This is not a new independent parallel or specialist review. Continue the quotation bank and outstanding study prose in bounded primary-source batches.
+
+New short-extract replacements:
+- [snp5.19-11.1](../quotations.html#snp5.19-11.1)
+- [sn8.11-3.1](../quotations.html#sn8.11-3.1)
+- [sn8.8-5.3](../quotations.html#sn8.8-5.3)
+- [mn92-16.9](../quotations.html#mn92-16.9)
+- [mn56-30.2](../quotations.html#mn56-30.2)
+- [mn92-28.6](../quotations.html#mn92-28.6)
+- [thig5.8-4.1](../quotations.html#thig5.8-4.1)
+- [thag16.8-23.1](../quotations.html#thag16.8-23.1)
+- [ud2.10-7.5](../quotations.html#ud2.10-7.5)
+- [thig2.3-2.1](../quotations.html#thig2.3-2.1)
+- [thig5.10-5.1](../quotations.html#thig5.10-5.1)
+- [thag18.1-12.1](../quotations.html#thag18.1-12.1)
+- [mn86-18.3](../quotations.html#mn86-18.3)
+- [mn86-18.7](../quotations.html#mn86-18.7)
+- [thig3.4-3.1](../quotations.html#thig3.4-3.1)
+- [thig3.5-2.1](../quotations.html#thig3.5-2.1)
