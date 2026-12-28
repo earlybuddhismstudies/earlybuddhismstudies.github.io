@@ -27,23 +27,28 @@
   if(total&&totals.every(Boolean))total.textContent=totals.reduce((sum,m)=>sum+Number(m[1].replace(/,/g,'')),0).toLocaleString('en')+' register entries';
   const letters = [...new Set(entries.map(e=>e.key.charAt(0).toUpperCase()).filter(Boolean))].sort();
   const size=25;let active='All',activeTheme='All themes',page=0;
+  let preferences;const pending=new Map();
+  function remember(key,value){
+    if(preferences)preferences.set(key,value);
+    else {pending.set(key,value);try{if(key==='concept.compact')localStorage.setItem('ebs-concept-study-compact',String(value))}catch(_){}}
+  }
   if(compact){
     try{compact.checked=localStorage.getItem('ebs-concept-study-compact')==='true'}catch(_){}
     grid.classList.toggle('is-compact',compact.checked);
     compact.addEventListener('change',()=>{
       grid.classList.toggle('is-compact',compact.checked);
-      try{localStorage.setItem('ebs-concept-study-compact',String(compact.checked))}catch(_){}
+      remember('concept.compact',compact.checked)
       page=0;render();
     });
   }
   const themeBox=$('directory-themes');
   const themeNames=['All themes','Ethics & conduct','Mind & meditation','Wisdom & understanding','Dependent arising & experience','Liberation','The gradual path','Protection & recollection'];
-  for(const theme of themeNames){const b=document.createElement('button');b.type='button';b.textContent=theme;b.dataset.theme=theme;b.setAttribute('aria-pressed',String(theme===activeTheme));b.addEventListener('click',()=>{activeTheme=theme;page=0;render()});themeBox?.append(b)}
+  for(const theme of themeNames){const b=document.createElement('button');b.type='button';b.textContent=theme;b.dataset.theme=theme;b.setAttribute('aria-pressed',String(theme===activeTheme));b.addEventListener('click',()=>{activeTheme=theme;remember('concept.theme',activeTheme);page=0;render()});themeBox?.append(b)}
   for (const letter of ['All',...letters]) {
     const button=document.createElement('button');
     button.type='button';button.textContent=letter;button.dataset.letter=letter;
     button.setAttribute('aria-pressed',String(letter===active));
-    button.addEventListener('click',()=>{active=letter;page=0;render()});
+    button.addEventListener('click',()=>{active=letter;remember('concept.letter',active);page=0;render()});
     $('directory-letters').append(button);
   }
   function render() {
@@ -76,8 +81,16 @@
     for(const button of themeBox?.children||[])button.setAttribute('aria-pressed',String(button.dataset.theme===activeTheme));
   }
   $('directory-query').addEventListener('input',()=>{page=0;render()});
-  $('directory-clear').addEventListener('click',()=>{$('directory-query').value='';active='All';activeTheme='All themes';page=0;render();$('directory-query').focus()});
+  $('directory-clear').addEventListener('click',()=>{$('directory-query').value='';active='All';activeTheme='All themes';remember('concept.letter',active);remember('concept.theme',activeTheme);page=0;render();$('directory-query').focus()});
   $('directory-prev').addEventListener('click',()=>{page--;render();$('directory-results').scrollIntoView({block:'nearest'})});
   $('directory-next').addEventListener('click',()=>{page++;render();$('directory-results').scrollIntoView({block:'nearest'})});
   $('directory-controls').hidden=false;render();
+  import('/assets/view-preferences.mjs?v=1').then(m=>{
+    preferences=m.preferences;for(const [key,value] of pending)preferences.set(key,value);pending.clear();
+    if(compact)preferences.subscribe('concept.compact',value=>{
+      if(compact.checked===value)return;compact.checked=value;grid.classList.toggle('is-compact',value);page=0;render();
+    });
+    preferences.subscribe('concept.letter',value=>{const next=letters.includes(value)?value:'All';if(active!==next){active=next;page=0;render()}});
+    preferences.subscribe('concept.theme',value=>{if(activeTheme!==value){activeTheme=value;page=0;render()}});
+  }).catch(()=>{});
 })();

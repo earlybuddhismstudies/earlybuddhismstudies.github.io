@@ -118,18 +118,18 @@
       'No matching studies. Try a name, MN 86 or kamma.') : themed
       ? 'Grouped by a primary research theme; many discourses also contribute to other themes.'
       : 'Grouped by Nikāya and ordered by discourse number.';
-    try { localStorage.setItem('ebs-sutta-study-order', select.value); } catch (_) {}
+
   };
   try { if (localStorage.getItem('ebs-sutta-study-order') === 'theme') select.value = 'theme'; } catch (_) {}
-  const setCompact = () => {
-    host.classList.toggle('is-compact', !!compact?.checked);
-    if (compact) {
-      try { localStorage.setItem('ebs-sutta-study-compact', String(compact.checked)); } catch (_) {}
-    }
-  };
+  let preferences;const pending=new Map();
+  function remember(key,value){
+    if(preferences)preferences.set(key,value);
+    else {pending.set(key,value);try{localStorage.setItem(key==='textual.order'?'ebs-sutta-study-order':'ebs-sutta-study-compact',String(value))}catch(_){}}
+  }
+  const setCompact = () => {host.classList.toggle('is-compact', !!compact?.checked);};
   if (compact) {
     try { compact.checked = localStorage.getItem('ebs-sutta-study-compact') === 'true'; } catch (_) {}
-    compact.addEventListener('change', setCompact);
+    compact.addEventListener('change',()=>{setCompact();remember('textual.compact',compact.checked)});
     setCompact();
   }
   input.addEventListener('input', render);
@@ -157,8 +157,13 @@
   options.addEventListener('mousedown', e => e.preventDefault());
   clear.addEventListener('click', () => { input.value = ''; input.focus(); render(); });
   find.hidden = false;
-  select.addEventListener('change', render);
+  select.addEventListener('change',()=>{render();remember('textual.order',select.value)});
   select.parentElement.hidden = false;
   note.hidden = false;
   render();
+  import('/assets/view-preferences.mjs?v=1').then(m=>{
+    preferences=m.preferences;for(const [key,value] of pending)preferences.set(key,value);pending.clear();
+    preferences.subscribe('textual.order',value=>{if(select.value!==value){select.value=value;render()}});
+    if(compact)preferences.subscribe('textual.compact',value=>{if(compact.checked!==value){compact.checked=value;setCompact()}});
+  }).catch(()=>{});
 })();

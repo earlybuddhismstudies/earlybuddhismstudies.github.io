@@ -17,6 +17,7 @@
 <main><section id="study-login" data-no-pali-lookup>
 <h1>Study account</h1>
 <p id="account-state" role="status">Connecting to account service…</p>
+<p id="display-preference-status" role="status"></p>
 <form hidden method="post">
 <label>Email<input type="email" name="email" autocomplete="email" required></label>
 <label>Password<input type="password" name="password" autocomplete="current-password" minlength="6" required></label>
@@ -30,6 +31,7 @@
 </section><section id="my-contributions" data-no-pali-lookup hidden></section></main>
 <script type="module">
 const state=document.querySelector('#account-state');
+import('/assets/view-preferences.mjs?v=1').then(m=>m.mountPreferenceStatus(document.querySelector('#display-preference-status'))).catch(()=>{document.querySelector('#display-preference-status').textContent='Display settings saved on this browser; account sync unavailable.'});
 const form=document.querySelector('#study-login form');
 const logout=document.querySelector('#logout');
 const back=document.querySelector('#return-study');

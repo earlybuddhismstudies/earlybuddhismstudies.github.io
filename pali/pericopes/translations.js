@@ -1492,6 +1492,16 @@ function render(){const sujato=select.value==='sujato';passage.dataset.translati
 note.replaceChildren();if(sujato){const link=document.createElement('a');link.href='https://suttacentral.net/'+t.source+'/en/sujato';link.textContent=t.source+' · Bhikkhu Sujato (CC0)';note.append(link);if(t.note)note.append(' · '+t.note)}else note.textContent='EBS study translation (draft; not independently expert-reviewed).';
 passage.dispatchEvent(new Event('pc-translation-change'))}
 select.value='ebs';select.addEventListener('change',render);
-for(const [id,cls] of [['pcHidePali','pc-hide-pali'],['pcHideEnglish','pc-hide-english']]){const input=document.getElementById(id);input.checked=read('ebs-pericope-'+id)==='true';function toggle(){passage.classList.toggle(cls,input.checked);save('ebs-pericope-'+id,String(input.checked));passage.dispatchEvent(new Event('pc-translation-change'))}input.addEventListener('change',toggle);toggle()}
+let preferences;const pending=new Map(),controls=[];
+for(const [id,cls,key] of [['pcHidePali','pc-hide-pali','pericope.hidePali'],['pcHideEnglish','pc-hide-english','pericope.hideEnglish']]){
+ const input=document.getElementById(id);input.checked=read('ebs-pericope-'+id)==='true';
+ function toggle(){passage.classList.toggle(cls,input.checked);passage.dispatchEvent(new Event('pc-translation-change'))}
+ input.addEventListener('change',()=>{toggle();if(preferences)preferences.set(key,input.checked);else{pending.set(key,input.checked);save('ebs-pericope-'+id,String(input.checked))}});
+ controls.push([key,input,toggle]);toggle();
+}
+import('/assets/view-preferences.mjs?v=1').then(m=>{
+ preferences=m.preferences;for(const [key,value] of pending)preferences.set(key,value);
+ for(const [key,input,toggle] of controls)preferences.subscribe(key,value=>{if(input.checked!==value){input.checked=value;toggle()}});
+}).catch(()=>{});
 render();
 };

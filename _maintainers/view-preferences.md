@@ -1,0 +1,7 @@
+# Display preferences
+
+The shared view-preferences module stores the latest explicit reading and directory choices locally, and synchronizes them to the signed-in EBS study account using the existing Firebase app. No cookies or new service are required. Guest and account browser profiles are separate; an account without a remote profile may inherit its local guest's preferences. An existing account never inherits another guest/device's settings. Preferences merge per key, using the latest recorded change. Pending offline updates are kept locally and retried. Reading preference data is independent of study and vocabulary progress.
+
+Tracked settings: Concept and Textual directory compact view; Concept letter/theme and Textual sort; night mode; shared search scope (not the search query); Similes list/grid; Pāli/English visibility in pericopes and Dhammapada; vocabulary example visibility. Search text, page history, scroll position and externally credited translation choices are not synced.
+
+Backend: `users/{uid}/study/reading-preferences`, following the existing private study document envelope (`progress` JSON and `revision`). Verify that deployed Firestore rules allow the authenticated user to read/write only their own new document. The study account page reports sync state rather than treating local-only storage as a successful server write. Run `node --test scripts/test-view-preferences.mjs` to validate the deterministic model; this does not verify production Firebase permissions.

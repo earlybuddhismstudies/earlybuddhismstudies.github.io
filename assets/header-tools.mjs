@@ -1,14 +1,13 @@
 // Shared persistent reading controls. Public search never indexes private workspace content.
 import {createPageFinder} from './page-find.mjs?v=1';
+import {preferences} from './view-preferences.mjs?v=1';
 const root=document.documentElement;
-const key='ebs-reading-night';
-let night=false;
-try{night=localStorage.getItem(key)==='1'}catch{}
+let night=preferences.get('reading.night');
 function applyNight(value){night=value;root.toggleAttribute('data-ebs-night',night);for(const b of document.querySelectorAll('[data-ebs-night-toggle]')){b.setAttribute('aria-pressed',String(night));b.title=night?'Switch to day mode':'Switch to night mode';b.setAttribute('aria-label',b.title)}}
-applyNight(night);
+preferences.subscribe('reading.night',applyNight);
 const css=document.createElement('link');css.rel='stylesheet';css.href='/assets/header-tools.css?v=night-art-3';document.head.append(css);
 export function mountHeaderTools(header,nightButton,icon){
- document.head.append(css);nightButton.dataset.ebsNightToggle='';nightButton.onclick=()=>{applyNight(!night);try{localStorage.setItem(key,night?'1':'0')}catch{}};applyNight(night);nightButton.setAttribute('aria-pressed',String(night));nightButton.title=night?'Switch to day mode':'Switch to night mode';nightButton.setAttribute('aria-label',nightButton.title);
+ document.head.append(css);nightButton.dataset.ebsNightToggle='';nightButton.onclick=()=>preferences.set('reading.night',!night);applyNight(night);nightButton.setAttribute('aria-pressed',String(night));nightButton.title=night?'Switch to day mode':'Switch to night mode';nightButton.setAttribute('aria-label',nightButton.title);
  const form=document.createElement('form');form.className='ebs-header-search';form.action='/search.html';form.method='get';form.setAttribute('role','search');form.setAttribute('aria-label','Search EBS');form.setAttribute('data-no-pali-lookup','');
  const scope=document.createElement('select');scope.className='ebs-header-search-scope';scope.dataset.ebsSearchScope='';scope.setAttribute('aria-label','Search scope');
  for(const [value,label] of [['all','All EBS'],['page','This page']]){const option=document.createElement('option');option.value=value;option.textContent=label;scope.append(option)}
@@ -40,7 +39,7 @@ export function mountHeaderTools(header,nightButton,icon){
   if(page){input.removeAttribute('role');input.removeAttribute('aria-autocomplete');input.removeAttribute('aria-controls');input.removeAttribute('aria-expanded');requestPage();}
   else{input.setAttribute('role','combobox');input.setAttribute('aria-autocomplete','list');input.setAttribute('aria-controls',list.id);input.setAttribute('aria-expanded','false');request();}
  }
- scope.addEventListener('change',()=>{switchScope();input.focus()});prev.addEventListener('click',()=>movePage(-1));next.addEventListener('click',()=>movePage(1));done.addEventListener('click',()=>{clearPage({clearQuery:true});input.focus()});
+ scope.addEventListener('change',()=>{preferences.set('search.scope',scope.value);switchScope();input.focus()});prev.addEventListener('click',()=>movePage(-1));next.addEventListener('click',()=>movePage(1));done.addEventListener('click',()=>{clearPage({clearQuery:true});input.focus()});
  function close(){seq++;clearTimeout(timer);list.hidden=true;input.setAttribute('aria-expanded','false');input.removeAttribute('aria-activedescendant');active=-1;}
  function open(){list.hidden=false;input.setAttribute('aria-expanded','true')}
  function select(i){active=i;options.forEach((a,j)=>a.setAttribute('aria-selected',String(j===i)));if(i<0){input.removeAttribute('aria-activedescendant');return}input.setAttribute('aria-activedescendant',options[i].id);options[i].scrollIntoView({block:'nearest'})}
@@ -52,6 +51,7 @@ export function mountHeaderTools(header,nightButton,icon){
  input.addEventListener('keydown',e=>{if(isPage()){if(e.key==='Escape'&&!pageBar.hidden){e.preventDefault();e.stopPropagation();clearPage({clearQuery:true})}else if(e.key==='Enter'&&e.shiftKey){e.preventDefault();movePage(-1)}return;}if(e.key==='Escape'){if(!list.hidden){e.preventDefault();e.stopPropagation();close()}return}if(list.hidden||!options.length)return;if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();select(e.key==='ArrowDown'?(active+1)%options.length:(active<=0?options.length-1:active-1))}else if(e.key==='Enter'&&active>=0){e.preventDefault();location.assign(options[active].href)}});
  form.addEventListener('submit',e=>{if(isPage()){e.preventDefault();movePage(1);return;}if(!input.value.trim()){e.preventDefault();input.focus()}});
  document.addEventListener('pointerdown',e=>{if(!isPage()&&!form.contains(e.target))close()});form.addEventListener('focusout',e=>{if(!isPage()&&!form.contains(e.relatedTarget))close()});list.addEventListener('mousedown',e=>e.preventDefault());
+ preferences.subscribe('search.scope',value=>{if(scope.value!==value){scope.value=value;switchScope()}});
  return {form,focus(){input.focus()}};
 }
 

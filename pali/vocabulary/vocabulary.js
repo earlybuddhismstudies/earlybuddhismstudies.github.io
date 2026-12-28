@@ -38,7 +38,7 @@
 
   const morphNorm=s=>String(s).toLowerCase().normalize('NFC').replace(/ṁ/g,'ṃ');
   const EXAMPLE_PREF='ebs-vocabulary-show-examples';
-  let examplesEnabled=true;
+  let examplesEnabled=true,preferences,exampleChoice=null;
   try{examplesEnabled=localStorage.getItem(EXAMPLE_PREF)!=='false'}catch{}
   function renderExample(ex,c){
     const el=$('examplePi');el.replaceChildren();let pos=0;
@@ -221,7 +221,9 @@
   function initialize(){
     $('target').addEventListener('change',()=>{const n=+($('target').value);if(TARGETS.includes(n)){state.target=n;changed();render();choose()}});
     $('showExamples').checked=examplesEnabled;
-    $('showExamples').addEventListener('change',()=>{examplesEnabled=$('showExamples').checked;try{localStorage.setItem(EXAMPLE_PREF,String(examplesEnabled))}catch{}if(current!==null)showExample(deck[current])});
+    function applyExamples(value){examplesEnabled=value;$('showExamples').checked=value;if(current!==null)showExample(deck[current])}
+    $('showExamples').addEventListener('change',()=>{applyExamples($('showExamples').checked);exampleChoice=examplesEnabled;if(preferences)preferences.set('vocabulary.examples',examplesEnabled);else try{localStorage.setItem(EXAMPLE_PREF,String(examplesEnabled))}catch{}});
+    import('/assets/view-preferences.mjs?v=1').then(m=>{preferences=m.preferences;if(exampleChoice!==null)preferences.set('vocabulary.examples',exampleChoice);preferences.subscribe('vocabulary.examples',value=>{if(examplesEnabled!==value)applyExamples(value)})}).catch(()=>{});
     $('card').addEventListener('click',e=>{if(!e.target.closest('#examplePi,#exampleNav'))reveal()});$('card').addEventListener('keydown',e=>{if(e.target===$('card')&&(e.key==='Enter'||e.code==='Space')){e.preventDefault();reveal()}});$('grades').addEventListener('click',e=>{const b=e.target.closest('[data-grade]');if(b)grade(b.dataset.grade)});
     $('nextStage').addEventListener('click',()=>{const n=TARGETS.find(x=>x>state.target);if(n){state.target=n;$('target').value=n;changed();render();choose()}});
     $('search').addEventListener('input',()=>{page=0;renderList()});$('prev').addEventListener('click',()=>{if(page>0)page--;renderList()});$('next').addEventListener('click',()=>{page++;renderList()});
