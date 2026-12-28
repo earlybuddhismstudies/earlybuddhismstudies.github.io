@@ -21,6 +21,9 @@ on:
       - 'assets/early-buddhist-path.css'
       - 'assets/going-forth.css'
       - 'scripts/test_primary_art_mobile.mjs'
+      - 'scripts/test_section_nav_mobile.mjs'
+      - 'assets/collection-guide-index.json'
+      - 'texts/collections/*.html'
       - 'scripts/concept-art-audit.mjs'
       - 'concepts.html'
       - 'study/*/index.html'
@@ -57,7 +60,11 @@ jobs:
           trap 'kill "$server" 2>/dev/null || true' EXIT
           curl --retry 5 --retry-connrefused --retry-delay 1 -fsS http://127.0.0.1:8765/ >/dev/null
           chrome=$(command -v google-chrome || command -v chromium)
-          node scripts/test_primary_art_mobile.mjs http://127.0.0.1:8765 "$chrome" "$RUNNER_TEMP/mobile-primary-art" | tee "$RUNNER_TEMP/mobile-primary-art/audit.log"
+          nav_status=0
+          node scripts/test_section_nav_mobile.mjs http://127.0.0.1:8765 "$chrome" "$RUNNER_TEMP/mobile-primary-art/section-nav" | tee "$RUNNER_TEMP/mobile-primary-art/section-nav.log" || nav_status=$?
+          art_status=0
+          node scripts/test_primary_art_mobile.mjs http://127.0.0.1:8765 "$chrome" "$RUNNER_TEMP/mobile-primary-art" | tee "$RUNNER_TEMP/mobile-primary-art/audit.log" || art_status=$?
+          if [ "$nav_status" -ne 0 ] || [ "$art_status" -ne 0 ]; then exit 1; fi
       - name: Save mobile evidence
         if: always()
         uses: actions/upload-artifact@v4
