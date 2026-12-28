@@ -325,7 +325,8 @@ export function decorate(path,language){
   narrow.addEventListener('change',placeArt);
   placeArt();
  }else if(!conceptLanding&&!body.classList.contains('early-path-hub'))rail.append(artwork(art));
- const railArrow=home?'':' →';
+ // Discovery layouts (home and collection pages) supply a CSS chevron.
+ const railArrow=body.classList.contains('discovery-home')?'':' →';
  const guide=link('/project-guide.html','Read the project guide'+railArrow);
  if(home){
   rail.append(homeQuote());
@@ -337,7 +338,7 @@ export function decorate(path,language){
   const archive=path==='/concepts-archive.html';
   if(text&&!curated)for(const a of document.querySelectorAll('main a[href*="suttacentral.net/"]')){
    const id=a.pathname.split('/')[1];if(!/^[a-z]+\d+[.\d-]*$/i.test(id)||links.has(id))continue;
-   links.set(id,link('https://suttacentral.net/'+id,id.toUpperCase().replace(/^MA/,'MĀ').replace(/(\D)(\d)/,'$1 $2')+' →'));
+   links.set(id,link('https://suttacentral.net/'+id,id.toUpperCase().replace(/^MA/,'MĀ').replace(/(\D)(\d)/,'$1 $2') + railArrow));
    if(links.size===5)break;
   }
   if(links.size)group(rail,'Source texts',...links.values());
@@ -358,7 +359,7 @@ export function decorate(path,language){
    const related=['/concepts.html','/texts/sutta-studies.html','/texts/dhamma-path.html'];
    const destinations=siteSections.flatMap(([, ...entries])=>entries)
      .filter(([url])=>related.includes(url)&&url!==path)
-     .map(([url,label])=>link(url,label+' →'));
+     .map(([url,label])=>link(url,label+railArrow));
    group(rail,'Further study',...destinations);
   }
   if(study){
