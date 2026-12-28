@@ -650,8 +650,9 @@ body.ps-shell .ts-summary > ul {overflow-wrap:break-word}
   body.ps-shell.ps-dhp .chapter,
   body.ps-shell.ps-dhp #vagga-practice {background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:0!important}
   body.ps-shell.ps-dhp .chapter>header{margin-bottom:1.3rem!important}
-  body.ps-shell.ps-dhp .chapter>header progress {accent-color:var(--ps-gold);height:.5rem;margin-block:.65rem .5rem}
-  body.ps-shell.ps-dhp .chapter>header .count{display:block;color:var(--ps-soft);font-size:.875rem}
+  /* Memorization progress is a small status indicator, not a second divider. */
+  body.ps-shell.ps-dhp .chapter>header progress {display:inline-block!important;width:min(9rem,35%)!important;height:6px!important;margin:.4rem .65rem .4rem 0!important;vertical-align:middle}
+  body.ps-shell.ps-dhp .chapter>header .count{display:inline-block;color:var(--ps-soft);font-size:.875rem;vertical-align:middle;margin:0!important}
   body.ps-shell.ps-dhp .chapter section:has(>.verse-columns){
     width:100%!important;max-width:100%!important;min-width:0!important;
     background:transparent!important;border:0!important;border-bottom:1px solid var(--ps-rule)!important;
@@ -891,3 +892,14 @@ body.ps-shell.pali-context-page[data-pali-layout=formula] main #pcCard{
  grid-template-columns:minmax(0,1fr);padding-inline:10px;overflow-wrap:anywhere
 }
 body.ps-shell.pali-context-page[data-pali-layout=formula] main :is(#pcCard>*,#front,#pcAnswer,.pcExtraPrompt,.pcExtraAnswer){min-width:0;max-width:100%;overflow-wrap:anywhere}
+
+/* Shared progress controls: a single unframed track and real filled value,
+   never the browser's native two-edged outline. Works in both themes. */
+html body.ps-shell progress{
+ appearance:none!important;-webkit-appearance:none!important;border:0!important;
+ box-shadow:none!important;border-radius:4px!important;overflow:hidden;
+ background:var(--ps-rule,#e8dfcb)!important;color:var(--ps-gold,#895813);
+}
+html body.ps-shell progress::-webkit-progress-bar{background:var(--ps-rule,#e8dfcb);border:0;border-radius:4px;box-shadow:none}
+html body.ps-shell progress::-webkit-progress-value{background:var(--ps-gold,#895813);border:0;border-radius:4px}
+html body.ps-shell progress::-moz-progress-bar{background:var(--ps-gold,#895813);border:0;border-radius:4px}

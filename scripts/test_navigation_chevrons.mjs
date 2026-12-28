@@ -32,12 +32,13 @@ try{
      await call('Emulation.setTouchEmulationEnabled',{enabled:width<600,maxTouchPoints:1});
      await sleep(250);
      const state=await evaluate(`(()=>{
-       const old=[],duplicates=[],invalid=[];let total=0;
+       const old=[],duplicates=[],invalid=[],solid=[];let total=0;
        const visible=e=>e.getClientRects().length&&getComputedStyle(e).visibility!=='hidden';
        const shape=s=>s.content==='""'&&parseFloat(s.borderTopWidth)>0&&parseFloat(s.borderRightWidth)>0&&s.display!=='none';
        for(const a of document.querySelectorAll('a[href]')){
          if(!visible(a))continue;
          const text=a.innerText.trim(),s=getComputedStyle(a,'::after');
+         const ink=getComputedStyle(a);if(ink.textDecorationLine.includes('underline')&&ink.textDecorationStyle!=='dotted')solid.push(text.slice(0,100));
          let count=shape(s)?1:0;
          if(/[→›➜⟶»❯]\\s*$/.test(text)||/[→›➜⟶»❯]/.test(s.content))old.push(text.slice(-100));
          for(const el of a.querySelectorAll('h3,span')){
@@ -50,9 +51,10 @@ try{
          }
          if(count>1)duplicates.push(text.slice(0,100)); if(count)total++;
        }
-       return {old,duplicates,invalid,total,viewport:innerWidth,themes:[...document.querySelectorAll('a.theme-entry')].map(a=>shape(getComputedStyle(a,'::after')))};
+       return {old,duplicates,invalid,solid,total,viewport:innerWidth,themes:[...document.querySelectorAll('a.theme-entry')].map(a=>shape(getComputedStyle(a,'::after')))};
      })()`);
      assert.deepEqual(state.old,[],path+' legacy right arrows at '+width);
+     assert.deepEqual(state.solid,[],path+' non-dotted underlined links at '+width);
      if(['/texts/sutta-studies.html','/thematic-studies.html','/ethical-purification-in-early-buddhism.html','/dhammapada.html'].includes(path)){
        const note=await evaluate(`(()=>{const n=document.querySelector('[data-ebs-research-note]');return {count:document.querySelectorAll('[data-ebs-research-note]').length,previous:n?.previousElementSibling?.tagName,style:n&&getComputedStyle(n.querySelector('a')).textDecorationStyle}})()`);
        assert.ok(note.count===1&&note.previous==='P'&&note.style==='dotted',path+' disclosure directly after subtitle '+JSON.stringify(note));
@@ -346,12 +348,13 @@ try{
        const panel=document.querySelector('#dhp-reading-settings'),details=panel.querySelector('details'),chapter=document.querySelector('.chapter:target');
        const verses=[...chapter.querySelectorAll('section:has(>.verse-columns)')];
        const subtitle=getComputedStyle(chapter.querySelector('h1+p'));
+       const bar=chapter.querySelector('header progress'),track=getComputedStyle(bar),label=chapter.querySelector('.count'),br=bar.getBoundingClientRect(),lr=label.getBoundingClientRect();
        const fits=e=>{const r=e.getBoundingClientRect();return r.left>=-1&&r.right<=innerWidth+1&&e.scrollWidth<=e.clientWidth+2};
        const open=e=>{const s=getComputedStyle(e);return s.backgroundColor==='rgba(0, 0, 0, 0)'&&s.backgroundImage==='none'&&s.borderRadius==='0px'&&s.borderLeftWidth==='0px'};
        const paired=verses.every(v=>{const p=v.querySelector('.pali-column').getBoundingClientRect(),e=v.querySelector('.translation').getBoundingClientRect();return fits(v.querySelector('.verse-columns'))&&(innerWidth>=1330?p.right<=e.left+1:p.bottom<=e.top+2)});
-       return {count:document.querySelectorAll('.chapter section:has(>.verse-columns)').length,visible:verses.length,open:verses.every(open),paired,position:getComputedStyle(panel).position,expanded:details.open,panelFits:fits(panel),subtitle:subtitle.fontStyle==='italic'&&subtitle.fontFamily.includes('Lotus'),buttons:!!chapter.querySelector('details.word-disclosure')&&!!chapter.querySelector('details.dhp-vocabulary')&&!!chapter.querySelector('.parallel-note')};
+       return {progress:track.appearance==='none'&&track.borderTopWidth==='0px'&&track.borderBottomWidth==='0px'&&br.width<=145&&br.width>0&&br.height===6&&!!bar.getAttribute('aria-label')&&lr.width>0,count:document.querySelectorAll('.chapter section:has(>.verse-columns)').length,visible:verses.length,open:verses.every(open),paired,position:getComputedStyle(panel).position,expanded:details.open,panelFits:fits(panel),subtitle:subtitle.fontStyle==='italic'&&subtitle.fontFamily.includes('Lotus'),buttons:!!chapter.querySelector('details.word-disclosure')&&!!chapter.querySelector('details.dhp-vocabulary')&&!!chapter.querySelector('.parallel-note')};
      })()`);
-     assert.ok(state.count===423&&state.visible===20&&state.open&&state.paired&&state.panelFits&&state.subtitle&&state.buttons,'Dhammapada '+width+' '+JSON.stringify(state));
+     assert.ok(state.count===423&&state.visible===20&&state.open&&state.paired&&state.panelFits&&state.subtitle&&state.buttons&&state.progress,'Dhammapada '+width+' '+JSON.stringify(state));
      assert.equal(state.position,width===1440?'fixed':'static','Dhammapada settings placement');
      assert.equal(state.expanded,width===1440,'Dhammapada default disclosure state');
      console.log('Dhammapada '+width+'px '+(night?'night':'day')+' PASS open verses, paired/stacked text and reading settings');

@@ -1,3 +1,5 @@
+/* Link ink precedes page-specific layers without adding underlines to buttons. */
+@layer ebs-common-link-ink { html body a[href]{text-decoration-style:dotted!important} }
 /* EBS editorial divider: approved plain one-pixel warm hairline, with compact spacing.
    The legacy data-branch attribute remains the shared marker for divider placement. */
 body[data-branch="bodhi"]{--twig:5.02%}
