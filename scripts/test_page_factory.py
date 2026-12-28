@@ -62,7 +62,7 @@ class PageFactoryTests(unittest.TestCase):
         ident = ident or {'textual': 'mn999', 'concept': 'fixture-concept', 'thematic': 'fixture-theme'}[family]
         stem = family + '-' + ident
         filename = f'_page_requests/{stem}.json'
-        sections = factory.TEXTUAL_SECTIONS if family == 'textual' else factory.CONCEPT_SECTIONS if family == 'concept' else [('overview', 'Overview'), ('coverage', 'Research coverage'), ('connections', 'Connections')]
+        sections = factory.TEXTUAL_SECTIONS if family == 'textual' else factory.CONCEPT_SECTIONS if family == 'concept' else [('extended-summary', 'Summary'), ('coverage', 'Research coverage'), ('connections', 'Connections')]
         request = {'schema_version': 1, 'family': family, 'id': ident,
                    'title': 'Synthetic renderer fixture', 'subtitle': 'No real research is represented',
                    'summary': 'A test of technical page creation from supplied content.',
@@ -74,7 +74,7 @@ class PageFactoryTests(unittest.TestCase):
                    'sections': []}
         for anchor, heading in sections:
             source = f'_page_requests/{stem}/{anchor}.fragment'
-            self.write(source, BODY)
+            self.write(source, BODY + ('<p>Second paragraph with a qualification for the reader.</p>' if anchor == 'extended-summary' else ''))
             request['sections'].append({'id': anchor, 'title': heading, 'source': source})
         art = self.root / factory.artwork_path(request)
         art.parent.mkdir(parents=True, exist_ok=True)
@@ -460,6 +460,22 @@ class PageFactoryTests(unittest.TestCase):
         request, _ = self.request('concept')
         self.write('scripts/concept-definitions/fixture-concept.json', '{"existing":true}')
         self.assert_blocked('definition profile already exists')
+
+    def test_thematic_summary_required_and_rendered(self):
+        request, filename = self.request('thematic')
+        report, updates, _ = factory.plan(self.root)
+        self.assertEqual(report['errors'], [])
+        self.assertIn('ts-section study-part ts-summary', updates['fixture-theme.html'])
+        self.assertIn('<h2 id="extended-summary">Summary</h2>', updates['fixture-theme.html'])
+        request['sections'][0]['id'] = 'overview'
+        self.approve(request, filename)
+        self.assert_blocked('must start with an extended-summary')
+
+    def test_thematic_summary_needs_paragraphs_and_evidence(self):
+        request, filename = self.request('thematic')
+        self.write(request['sections'][0]['source'], '<p>Too short and no evidence link.</p>')
+        self.approve(request, filename)
+        self.assert_blocked('opening summary needs at least two paragraphs')
 
     def test_thematic_connections_remain_last(self):
         request, filename = self.request('thematic')

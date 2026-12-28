@@ -334,6 +334,8 @@ def render_request(root, request, bodies, *, draft=False):
     for anchor, name in section_specs(request):
         body = bodies.get(anchor, '<p>Editorial content is not yet supplied for this unpublished preview.</p>')
         attrs = ' class="ts-section study-part"' if family != 'concept' else ''
+        if family == 'thematic' and anchor == 'extended-summary':
+            attrs = ' class="ts-section study-part ts-summary" aria-labelledby="extended-summary"'
         heading = f'<h2 id="{anchor}">{escape(name)}</h2>' if family != 'concept' else f'<h2>{escape(name)}</h2>'
         section_id = '' if family != 'concept' else f' id="{anchor}"'
         sections.append(f'<section{section_id}{attrs}>{heading}\n{body}\n</section>')
@@ -432,6 +434,12 @@ def readiness_errors(root, request, bodies, profile, digest, missing):
     expected = section_specs(request)
     if request['family'] == 'thematic' and (len(expected) < 3 or expected[-1][0] != 'connections'):
         errors.append('A thematic study needs at least three reviewed sections and closes with connections')
+    if request['family'] == 'thematic':
+        if not expected or expected[0][0] != 'extended-summary':
+            errors.append('A thematic study must start with an extended-summary section')
+        summary = bodies.get('extended-summary', '')
+        if len(re.findall(r'<p(?:\s|>)', summary, re.I)) < 2 or not re.search(r'<a\s[^>]*href=', summary, re.I):
+            errors.append('The thematic opening summary needs at least two paragraphs and an evidence link')
     for anchor, _ in expected:
         body = bodies.get(anchor, '')
         text = ' '.join(Fragment(body).words).strip()
@@ -898,7 +906,7 @@ def demo(root, report_dir):
                 read_bytes(root, 'assets/white-lotus.js').decode('utf-8'), request)
             demo_artwork = (artwork_path(request), read_bytes(root, 'assets/lotus/concepts/anapanasati.webp'))
         if family == 'thematic':
-            request['sections'] = [{'id': 'overview', 'title': 'Overview'}, {'id': 'coverage', 'title': 'Research coverage'},
+            request['sections'] = [{'id': 'extended-summary', 'title': 'Summary'}, {'id': 'coverage', 'title': 'Research coverage'},
                                    {'id': 'connections', 'title': 'Connections'}]
         bodies = {}
         for anchor, _ in section_specs(request):

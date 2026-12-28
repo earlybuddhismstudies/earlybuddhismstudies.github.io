@@ -448,3 +448,27 @@ body.ps-shell .ts-section > .ts-summary-takeaway {
     margin-top:1.8rem;padding-top:.85rem;font-size:25px!important;text-wrap:pretty;
   }
 }
+
+/* Thematic reading template: an opening synthesis before the full evidence.
+   Shared by generated studies, Vinaya chapters and the older source registers. */
+body.ps-shell.thematic-study-view .ts-summary {
+  margin-block:clamp(1.7rem,4vw,2.8rem);
+  padding-block:clamp(1.2rem,3vw,2rem);
+  border-block:var(--wl-line);
+}
+body.ps-shell.thematic-study-view .ts-summary > h2 {
+  font-size:clamp(29px,3vw,38px)!important;
+  line-height:1.18!important;font-weight:600!important;
+  color:var(--ps-fg)!important;margin:0 0 1.15rem!important;
+  text-wrap:balance;
+}
+body.ps-shell.thematic-study-view :is(.lay-shell,.women-shell,.views-shell,.faq-shell) section:not(.ts-section) > h3 {
+  font-size:clamp(23px,2.1vw,30px)!important;font-weight:600!important;
+  color:var(--ps-gold)!important;line-height:1.2;
+  margin:2rem 0 .85rem;padding-top:1rem;border-top:var(--wl-line);
+}
+body.ps-shell.thematic-study-view :is(.lay-shell,.women-shell,.views-shell,.faq-shell) section:not(.ts-section) > p {
+  max-inline-size:80ch;line-height:1.72;margin-block-end:1.05em;
+}
+body.ps-shell.thematic-study-view .ts-summary > p,
+body.ps-shell.thematic-study-view .ts-summary > ul {overflow-wrap:break-word}

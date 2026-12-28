@@ -11,6 +11,7 @@ on:
       - 'scripts/page_factory.py'
       - 'scripts/page_factory_publish.py'
       - 'scripts/test_page_factory.py'
+      - 'scripts/check_thematic_template.py'
       - 'scripts/test_page_factory_publish.py'
       - 'scripts/test_page_factory_browser.mjs'
       - 'scripts/illustration-layout-audit.mjs'
@@ -70,6 +71,7 @@ jobs:
           test -s scripts/test_page_factory_publish.py
           test -s scripts/test_search_references.py
           test -s scripts/test_template_pages_build.py
+          python3 scripts/check_thematic_template.py
           python3 -m unittest discover -s scripts -p test_page_factory.py
           python3 -m unittest discover -s scripts -p test_page_factory_publish.py
           python3 -m unittest discover -s scripts -p test_search_references.py
