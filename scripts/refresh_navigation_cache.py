@@ -7,8 +7,8 @@ from pathlib import Path
 import re
 import subprocess
 
-VERSION = 'dhp-reading-11'
-PATTERN = re.compile(r'(/assets/(?:site-navigation|study-account|site-breadcrumb|pali-shell|pali-shell-layout)\.js)(?:\?v=[A-Za-z0-9._-]+)?(?=["\x27])')
+VERSION = 'participate-12'
+PATTERN = re.compile(r'(/assets/(?:site-navigation|study-account|site-breadcrumb|pali-shell|pali-shell-layout)\.js|/assets/research-feedback\.mjs)(?:\?v=[A-Za-z0-9._-]+)?(?=["\x27])')
 HASH = re.compile(r'\?v=\d+\.\d+\.\d+-[a-f0-9]{16}$')
 GENERATORS = {
     'scripts/page_factory.py', 'scripts/build-going-forth.mjs',
@@ -27,7 +27,7 @@ def main():
         source=p.read_text()
         updated=PATTERN.sub(lambda m: m[0] if HASH.search(m[0]) else m[1]+'?v='+VERSION, source)
         if name in GENERATORS:
-            updated=updated.replace('nav-chevron-3',VERSION).replace('nav-chevron-4',VERSION).replace('nav-menu-5',VERSION).replace('thematic-template-6',VERSION).replace('thematic-template-7',VERSION).replace('open-reading-8',VERSION).replace('masthead-alphabet-9',VERSION).replace('path-menu-10',VERSION)
+            updated=updated.replace('nav-chevron-3',VERSION).replace('nav-chevron-4',VERSION).replace('nav-menu-5',VERSION).replace('thematic-template-6',VERSION).replace('thematic-template-7',VERSION).replace('open-reading-8',VERSION).replace('masthead-alphabet-9',VERSION).replace('path-menu-10',VERSION).replace('dhp-reading-11',VERSION)
         if updated != source:
             p.write_text(updated)
             changed.append(name)

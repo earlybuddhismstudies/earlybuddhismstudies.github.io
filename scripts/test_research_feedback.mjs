@@ -73,3 +73,13 @@ test('public receipt stays associated with the chosen target without account ide
  assert.ok(u.searchParams.get('body').includes('EBS receipt: '+receipt));
  assert.match(u.searchParams.get('title'),/MN 106$/);
 });
+
+test('private inbox preserves only the chosen public context and no account credentials',async()=>{
+ const {contributionPayload}=await import('../assets/research-feedback.mjs');
+ const p=contributionPayload({...sample,scope:'other',topic:'MN 106',topicUrl:'/texts/mn106.html?discard=1#reading',uid:'private-id',email:'private-email'});
+ assert.deepEqual(p,{category:'hypothesis',scope:'other',heading:'MN 106',page:'https://earlybuddhismstudies.github.io/texts/mn106.html#reading',quote:'',message:sample.message});
+ const q=contributionPayload({...sample,scope:'general'});
+ assert.equal(q.heading,'EBS in general');assert.equal(q.page,'');assert.equal(q.quote,'');
+ assert.throws(()=>contributionPayload({...sample,path:'/owner-workspace.html'}));
+ assert.throws(()=>contributionPayload({...sample,path:'/account.html'}));
+});

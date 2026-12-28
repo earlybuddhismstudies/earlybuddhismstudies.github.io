@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Read a concept — Early Buddhism Studies</title></head>
+<body data-result="running"><main>Public source passage</main><script type="module">
+import {mountParticipate} from '/assets/research-feedback.mjs';
+const delay=ms=>new Promise(r=>setTimeout(r,ms));
+function assert(ok,msg){if(!ok)throw Error(msg)}
+try{
+ await delay(50);document.getElementById('ebs-feedback')?.remove();
+ const auth={currentUser:null},calls=[];let authChanged,resolveSend,rejectSend,links=0;
+ document.addEventListener('click',e=>{if(e.target.closest?.('a[href*="github.com"]'))links++});
+ mountParticipate({loadInbox:async()=>({auth,onAuthStateChanged(a,cb){authChanged=cb;cb(a.currentUser)},submitContribution(uid,receipt,payload){calls.push({uid,receipt,payload});return new Promise((resolve,reject)=>{resolveSend=resolve;rejectSend=reject})}})});
+ document.getElementById('ebs-feedback-launch').click();
+ await delay(50);
+ const form=document.querySelector('#ebs-feedback-form'),send=form.querySelector('button[type=submit]'),status=form.querySelector('#ef-status');
+ assert(send.disabled,'Guest can send');assert(!form.querySelector('#ef-signin').hidden,'Guest sign-in link missing');
+ auth.currentUser={uid:'account-fixture'};authChanged(auth.currentUser);
+ assert(!send.disabled,'Signed-in user cannot send');assert(form.elements.scope.value==='page','Current page is not the default');
+ form.elements.scope.value='other';form.elements.scope.dispatchEvent(new Event('change'));
+ form.elements.topic.value='MN 106';form.elements.category.value='question';form.elements.message.value='Is this passage comparable to another witness?';
+ await delay(1250);form.requestSubmit();await delay(50);
+ assert(calls.length===1,'Send did not reach authenticated backend');
+ assert(calls[0].payload.heading==='MN 106'&&calls[0].payload.quote===''&&calls[0].payload.page==='','Wrong context');
+ assert(send.disabled&&!status.textContent.includes('has been received'),'Success before server ack');
+ rejectSend(new Error('Delivery could not be confirmed'));await delay(50);
+ assert(form.elements.message.value.length>12&&!send.disabled,'Message lost after failed send');
+ form.requestSubmit();await delay(50);
+ assert(calls.length===2&&calls[0].receipt===calls[1].receipt,'Retry did not reuse receipt');
+ resolveSend();await delay(50);
+ assert(status.textContent.includes('has been received')&&form.elements.message.value==='','No confirmed success');
+ assert(links===0,'Unexpected GitHub handoff');
+ document.body.dataset.result='pass';
+}catch(e){document.body.dataset.result='fail';document.body.append(e.message)}
+</script></body></html>

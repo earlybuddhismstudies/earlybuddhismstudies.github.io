@@ -46,6 +46,8 @@ jobs:
           chrome=$(command -v google-chrome || command -v chromium)
           "$chrome" --headless --no-sandbox --disable-gpu --disable-dev-shm-usage --virtual-time-budget=5000 --dump-dom http://127.0.0.1:8765/.github/fixtures/community-dashboard-smoke.html > /tmp/ebs-dashboard-smoke.html
           grep -F '<body data-result="pass"' /tmp/ebs-dashboard-smoke.html || { cat /tmp/ebs-dashboard-smoke.html; exit 1; }
+          "$chrome" --headless --no-sandbox --disable-gpu --disable-dev-shm-usage --virtual-time-budget=5000 --dump-dom http://127.0.0.1:8765/.github/fixtures/participate-account-smoke.html > /tmp/ebs-participate-smoke.html
+          grep -F '<body data-result="pass"' /tmp/ebs-participate-smoke.html || { cat /tmp/ebs-participate-smoke.html; exit 1; }
           node scripts/test_owner_workspace_browser.mjs http://127.0.0.1:8765 "$chrome"
           for viewport in 390,844 1440,900; do
             "$chrome" --headless --no-sandbox --disable-gpu --disable-dev-shm-usage --window-size="$viewport" --virtual-time-budget=5000 --dump-dom http://127.0.0.1:8765/.github/fixtures/page-find-smoke.html > /tmp/ebs-page-find.html
