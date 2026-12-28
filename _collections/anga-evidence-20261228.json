@@ -1,0 +1,297 @@
+{
+  "schema": 1,
+  "id": "collection-anga-attestations-20261228",
+  "updated": "2026-12-28",
+  "page": "texts/collections/angas.html",
+  "source_reuse": "EBS primary-text release and parallel catalogue; matched original source file checksums. No general external search.",
+  "parallel_catalogue_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+  "pali_scan": {
+    "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+    "manifest_files": {
+      "corpus.sqlite": "582c49ef7398895282cc4578a9503bd76e3bd97bdd407822bc9d5e4505414039",
+      "witnesses.sqlite": "a75dbd2a292487caf5b1097693c7fd18391042214fbc8e82c600add704f28119"
+    },
+    "substring_candidates": 58,
+    "word_initial_candidates_by_scope": {
+      "core": 41,
+      "scope-review": 10
+    },
+    "core_discourse_count": 13,
+    "core_refs": {
+      "an4.102": [
+        "an4.102:2.3",
+        "an4.102:3.3",
+        "an4.102:4.3",
+        "an4.102:5.3"
+      ],
+      "an4.107": [
+        "an4.107:2.3",
+        "an4.107:3.3",
+        "an4.107:4.3",
+        "an4.107:5.3"
+      ],
+      "an4.186": [
+        "an4.186:4.8"
+      ],
+      "an4.191": [
+        "an4.191:1.4",
+        "an4.191:2.17",
+        "an4.191:2.2",
+        "an4.191:3.17",
+        "an4.191:3.2",
+        "an4.191:4.19",
+        "an4.191:4.2"
+      ],
+      "an4.6": [
+        "an4.6:1.9",
+        "an4.6:2.3",
+        "an4.6:3.3",
+        "an4.6:4.3"
+      ],
+      "an5.155": [
+        "an5.155:1.4",
+        "an5.155:6.4"
+      ],
+      "an5.194": [
+        "an5.194:3.3",
+        "an5.194:4.4",
+        "an5.194:5.7",
+        "an5.194:6.4",
+        "an5.194:7.5"
+      ],
+      "an5.73": [
+        "an5.73:2.2",
+        "an5.73:6.2"
+      ],
+      "an5.74": [
+        "an5.74:2.2",
+        "an5.74:6.2"
+      ],
+      "an6.51": [
+        "an6.51:3.2",
+        "an6.51:4.4"
+      ],
+      "an7.68": [
+        "an7.68:2.3",
+        "an7.68:2.5",
+        "an7.68:2.7"
+      ],
+      "mn122": [
+        "mn122:20.1"
+      ],
+      "mn22": [
+        "mn22:10.18",
+        "mn22:10.2",
+        "mn22:11.18",
+        "mn22:11.2"
+      ]
+    },
+    "explicit_abbreviation_candidates": [
+      "an7.68:2.5",
+      "an7.68:2.7"
+    ],
+    "excluded_substring_candidates": [
+      "dhp157:4",
+      "dn12:16.12",
+      "ja205:0.4",
+      "ja205:3.1",
+      "ja520:13.4",
+      "ja530:11.4",
+      "mnd14:139.2"
+    ],
+    "limits": "Lexical candidate scan, not all orthographic variants or all witnesses. Repeated segments are not independent; assess their context manually. Scope labels are technical, not historical dates."
+  },
+  "manual_classification": {
+    "ninefold_complete_segments": 33,
+    "ninefold_abbreviated_segments": 2,
+    "fourfold_segments": 5,
+    "threefold_segments": 1
+  },
+  "other_pali_passages": [
+    {
+      "uid": "pli-tv-bu-vb-pj1",
+      "locators": [
+        "3.2.3",
+        "3.3.3"
+      ],
+      "note": "Ninefold list twice; narrative about preservation of past buddhas’ dispensations and rules."
+    },
+    {
+      "uid": "mn28",
+      "locators": [
+        "2.2"
+      ],
+      "note": "Doctrinal premise of four truths, not evidence of collection sequence."
+    }
+  ],
+  "other_witnesses": [
+    {
+      "uid": "ma200",
+      "parallel_group": "MN 22",
+      "locator": "T I 764a14–15; repeated at 764a25–26, 764b02–03, 764b14–15",
+      "list_length": 12,
+      "observation": "Water-snake discourse: twelve categories; correct understanding.",
+      "path": "html_text/lzh/sutta/ma/ma200.html",
+      "sha256": "7c11b9244f6edc2b3de98368116d888dbd9aa83b1218475976594bc9ca6cb81f",
+      "source": "sc-data",
+      "review_scope": "Relevant passage (not entire parallel collation)"
+    },
+    {
+      "uid": "ea50.8",
+      "parallel_group": "MN 22",
+      "locator": "T II 813a16–17; 813a28–29",
+      "list_length": 12,
+      "observation": "Twelve categories in a parallel list; order/terminology differs from MĀ 200.",
+      "path": "html_text/lzh/sutta/ea/ea50/ea50.8.html",
+      "sha256": "5ab3f39baf16821abafb3e6f0a56eb8d7b15371633d83cbcac0e84f70da58868",
+      "source": "sc-data",
+      "review_scope": "Relevant passage (not entire parallel collation)"
+    },
+    {
+      "uid": "ma191",
+      "parallel_group": "MN 122",
+      "locator": "T I 739c04–05",
+      "list_length": 3,
+      "observation": "Three categories: 正經、歌詠、記說.",
+      "path": "html_text/lzh/sutta/ma/ma191.html",
+      "sha256": "ae7ba28a8196777f67d3a7a8cfa4c68547016091ad2be2accf8edc7c8424528c",
+      "source": "sc-data",
+      "review_scope": "Relevant passage (not entire parallel collation)"
+    },
+    {
+      "uid": "d291",
+      "parallel_group": "MN 122",
+      "locator": "Derge 71, 259b1–3",
+      "list_length": 12,
+      "observation": "Tibetan list has twelve categories; same immediate purpose of following teacher.",
+      "path": "html_text/xct/sutta/d/d291.html",
+      "sha256": "21fec0932d28314c393b91b5dfe4c088cfd4e4fdd7bc3dd7f4477ff9e621aec7",
+      "source": "sc-data",
+      "review_scope": "Relevant passage (not entire parallel collation)"
+    },
+    {
+      "uid": "ma172",
+      "parallel_group": "AN 4.186",
+      "locator": "T I 709b07–10",
+      "list_length": 12,
+      "observation": "Twelve; learning contrasted with understanding and practising a four-line verse.",
+      "path": "html_text/lzh/sutta/ma/ma172.html",
+      "sha256": "b6732ccd325a8f24de7c7583d47625ee18b93777b347f99d37079408f4f138f7",
+      "source": "sc-data",
+      "review_scope": "Relevant passage (not entire parallel collation)"
+    },
+    {
+      "uid": "t82",
+      "parallel_group": "AN 4.186",
+      "locator": "T I 901c19–24",
+      "list_length": 12,
+      "observation": "Twelve explicitly numbered; same four-line verse criterion.",
+      "path": "html_text/lzh/sutta/ma-ot/t82.html",
+      "sha256": "124624d0cffd45b4b63b28d2247c4db231e2980c23adcffe273bf132c90a695e",
+      "source": "sc-data",
+      "review_scope": "Relevant passage (not entire parallel collation)"
+    },
+    {
+      "uid": "ma1",
+      "parallel_group": "AN 7.68",
+      "locator": "T I 421a18–25",
+      "list_length": 12,
+      "observation": "Twelve for knowing Dhamma.",
+      "path": "html_text/lzh/sutta/ma/ma1.html",
+      "sha256": "f4ce67ddbef8486f884426bf55e43b1e7a75a5f6eb54e5a3a1f4c891ea511073",
+      "source": "sc-data",
+      "review_scope": "Relevant passage (not entire parallel collation)"
+    },
+    {
+      "uid": "ea39.1",
+      "parallel_group": "AN 7.68",
+      "locator": "T II 728c03–06",
+      "list_length": 12,
+      "observation": "Twelve, explicitly identified as twelve divisions.",
+      "path": "html_text/lzh/sutta/ea/ea39/ea39.1.html",
+      "sha256": "7f11c93bc31c5cb26774fa44870011fd90dd76e44d1ed7ebcfb64b741a75f6f1",
+      "source": "sc-data",
+      "review_scope": "Relevant passage (not entire parallel collation)"
+    },
+    {
+      "uid": "t27",
+      "parallel_group": "AN 7.68",
+      "locator": "T I 810a11–15",
+      "list_length": 12,
+      "observation": "Twelve explicitly numbered, alternate Chinese translation terms.",
+      "path": "html_text/lzh/sutta/ma-ot/t27.html",
+      "sha256": "911e65159f2f3f8d0715898171e0d55f7421289f220c1abe10b92a6fa3c8da5a",
+      "source": "sc-data",
+      "review_scope": "Relevant passage (not entire parallel collation)"
+    },
+    {
+      "uid": "ea25.10",
+      "parallel_group": "AN 4.102",
+      "locator": "T II 635a11–13; 635a17–19",
+      "list_length": [
+        12,
+        9
+      ],
+      "observation": "Multiple enumerations in a single discourse. Nine Chinese items are not identical to the Pāli nine.",
+      "path": "html_text/lzh/sutta/ea/ea25/ea25.10.html",
+      "sha256": "2523aa1e4ebe5faf3bdef73f3ad5b1271cc187540403da2bc8d1c18d6301bf7e",
+      "source": "sc-data",
+      "review_scope": "Relevant passage (not entire parallel collation)"
+    },
+    {
+      "uid": "ea-2.10",
+      "parallel_group": "AN 4.102",
+      "locator": "T II 877b05–27",
+      "list_length": 0,
+      "observation": "Cloud simile without corresponding list; contrast between speaking, understanding and practice.",
+      "path": "html_text/lzh/sutta/ea-2/ea-2.10.html",
+      "sha256": "941102866f65afaa21de1a98cb8b05ff53c7b5bfd13d63e269841d60930d8d80",
+      "source": "sc-data",
+      "review_scope": "Relevant passage (not entire parallel collation)"
+    },
+    {
+      "uid": "ma30",
+      "parallel_group": "MN 28",
+      "locator": "T I 464b21–26",
+      "list_length": null,
+      "observation": "All wholesome phenomena are encompassed by the four truths, not a statement of collection order.",
+      "path": "html_text/lzh/sutta/ma/ma30.html",
+      "sha256": "74d9e5b2006d89bcd945fa258a95304920e3dfc56a94d7a72a1b9ecd7849ee6f",
+      "source": "sc-data",
+      "review_scope": "Relevant passage (not entire parallel collation)"
+    }
+  ],
+  "secondary_sources": [
+    "Anālayo, A Comparative Study of the Majjhima-nikāya (2011), pp. 149–151, 696–699 and notes 66–71 (alternative explanations, Pāli edition readings, methodological caution and AN 5.194).",
+    "Sujato, A History of Mindfulness, pp. 60–73 (threefold core and structural hypothesis)."
+  ],
+  "findings": [
+    {
+      "kind": "direct",
+      "note": "Three-, four-, nine- and twelve-item lists occur in selected early transmitted discourses."
+    },
+    {
+      "kind": "counterevidence",
+      "note": "AN 5.194 includes abbhutadhamma as fourth, not the fourth element of nine; EĀ 25.10 includes two lengths in the same discourse and EĀ-2 10 no list in the corresponding simile."
+    },
+    {
+      "kind": "comparative",
+      "note": "MN 122 MS and MĀ 191 have a short group while D 291 has twelve; AN 4.186, AN 7.68 and MN 22 have ninefold Pāli versus longer Chinese forms."
+    },
+    {
+      "kind": "hypothesis",
+      "note": "Aṅgas may have been genres, groupings, or both. Priority of a threefold canon and a linear three-to-nine-to-twelve historical sequence not established; shortening, expansion, selection and transmission variation remain alternatives."
+    }
+  ],
+  "limitations": [
+    "No independently collated Pāli editions beyond the indexed MS reading; alternative Pāli edition reports are attributed to Anālayo.",
+    "T1536.8 and other Vinaya, Sanskrit, Tibetan and Gāndhārī list occurrences not exhaustively reviewed.",
+    "No registered parallel for AN 5.194 in the consulted catalogue is not proof of no parallel.",
+    "The term scan and manual classification do not date the texts. Counting repeated segments does not count independent witnesses.",
+    "No independent expert review."
+  ],
+  "next": [
+    "Review Sanskrit and Vinaya parallels, including T 1425, and semantic usage of the category names.",
+    "Independently map SN and SĀ thematic sequence; do not infer arrangement solely from MN 28/MĀ 30 or the aṅga hypothesis."
+  ]
+}
