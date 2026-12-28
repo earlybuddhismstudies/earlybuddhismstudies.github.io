@@ -29,3 +29,10 @@
 .voice-home [data-voice-home] {padding:1rem 0 0}
 .voice-home [data-voice-quote] {font-size:clamp(1.05rem,2vw,1.25rem)}
 @media(max-width:600px){.voices .voice-entry{padding:1.5rem 0}.voices .voice-poem{font-size:1.12rem}.voices #voice-controls{align-items:flex-start}}
+
+/* Full readings: keep verse units distinct and prose readable. */
+.voices .voice-stanza,.voice-home .voice-stanza {display:block;margin:0 0 1.15em}
+.voices .voice-stanza:last-child,.voice-home .voice-stanza:last-child {margin-bottom:0}
+.voices .voice-prose {text-align:left;line-height:1.75}
+.voices .voice-speaker {display:block;font:normal .9rem/1.5 Georgia,serif;color:var(--ps-soft,#726354);margin-bottom:.55rem}
+.voices .voice-details .voice-stanza {margin-bottom:.8em}
