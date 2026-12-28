@@ -2,7 +2,7 @@
   "concept": "satipatthana",
   "status": "partial",
   "reviewed": "2026-12-28",
-  "scope": "Editorial synthesis of the existing shared Sati–Satipaṭṭhāna research (six core comparative records, linked contextual studies and the bounded SHT 614a/b reading), organized for Satipaṭṭhāna. The two pages share evidence, not independent surveys. No new exhaustive collation or lexical inventory is claimed. Includes the bounded MN 125 Tibetan discourse quotation checked in Derge and Peking. Bounded DN and early Khuddaka candidate-context review and four targeted DĀ clauses, with independent witness limits recorded. Bounded MN candidate-context review and direct targeted Chinese clauses; the frozen core Pāli candidate inventory is now dispositioned, not an exhaustive lexical survey. Complete bounded review of the received SĀ 605–639 group (25 newly read divisions and ten reused complete readings at same pin); further Chinese and non-Chinese corpus work remains open.",
+  "scope": "Editorial synthesis of the existing shared Sati–Satipaṭṭhāna research (six core comparative records, linked contextual studies and the bounded SHT 614a/b reading), organized for Satipaṭṭhāna. The two pages share evidence, not independent surveys. No new exhaustive collation or lexical inventory is claimed. Includes the bounded MN 125 Tibetan discourse quotation checked in Derge and Peking. Bounded DN and early Khuddaka candidate-context review and four targeted DĀ clauses, with independent witness limits recorded. Bounded MN candidate-context review and direct targeted Chinese clauses; the frozen core Pāli candidate inventory is now dispositioned, not an exhaustive lexical survey. Complete bounded review of the received SĀ 605–639 group (25 newly read divisions and ten reused complete readings at same pin); further Chinese and non-Chinese corpus work remains open. Further 19 received Chinese divisions checked outside that group, including two related lexical hits and independent SĀ-3 14.",
   "coverage": [
     {
       "tradition": "Pāli Nikāyas and early Khuddaka",
@@ -14,7 +14,7 @@
     {
       "tradition": "Chinese Āgamas",
       "status": "partial",
-      "edition": "Selected MĀ, SĀ, DĀ and EĀ comparisons in existing records and reader. Targeted DĀ 4, 6, 10 and 17 clauses reread. Direct targeted MĀ 163, SĀ 1249, EĀ 49.1 clauses checked. Complete received SĀ 605–639 group at registered sc-data pin (25 new complete divisions and 10 reused complete readings).",
+      "edition": "Selected MĀ, SĀ, DĀ and EĀ comparisons in existing records and reader. Targeted DĀ 4, 6, 10 and 17 clauses reread. Direct targeted MĀ 163, SĀ 1249, EĀ 49.1 clauses checked. Complete received SĀ 605–639 group at registered sc-data pin (25 new complete divisions and 10 reused complete readings). Further independent contexts SĀ 537–544 (selected), 647, 658, 663, 691, 698, 713, 809, 879, 932, 1038 and EĀ 8.6.",
       "gaps": "Full independent definition and lexical coverage remains open.",
       "evidence": "#satipatthana-cov-1"
     },
@@ -35,7 +35,7 @@
     {
       "tradition": "Other early witnesses",
       "status": "partial",
-      "edition": "SĀ-2 102 and SĀ-3 4 complete received divisions checked in the earlier SN 47 review; other local-only scope-review collections remain open.",
+      "edition": "SĀ-2 102 and SĀ-3 4 complete received divisions checked in the earlier SN 47 review; other local-only scope-review collections remain open. SĀ-3 14 directly checked in follow-up, including twelve explicit field-mode combinations.",
       "gaps": "No absence inference; other Chinese, Indic and Vinaya coverage remains incomplete.",
       "evidence": "#satipatthana-cov-4"
     }
@@ -505,6 +505,62 @@
         {
           "label": "SN 35.23, distinct context",
           "url": "https://suttacentral.net/sn35.23/pli/ms"
+        }
+      ]
+    },
+    {
+      "id": "def-mindfulness-faculty-power",
+      "kind": "explicit",
+      "title": "The faculty and power of mindfulness",
+      "summary": "SN 48.8 and 48.10 and SĀ 647, 658 and 691 specify the four establishments in defining or locating mindfulness as a faculty or power, while the four jhānas define or locate the faculty or power of collectedness.",
+      "limits": "SN 48.10 also includes recollection; SĀ 647 does not repeat that clause. The distinction does not preclude the cooperation of mindfulness and collectedness.",
+      "records": [
+        "SAT-SA-OTHER-20261228"
+      ],
+      "sources": [
+        {
+          "label": "SN 48.10:3.1–4.7",
+          "url": "https://suttacentral.net/sn48.10/pli/ms#3.1"
+        },
+        {
+          "label": "SĀ 647, T II 182c05–09",
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa601-700/sa647.html#t0182c05"
+        },
+        {
+          "label": "SĀ 658, T II 184a04–06",
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa601-700/sa658.html#t0184a04"
+        },
+        {
+          "label": "SĀ 691, T II 188a27–29",
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa601-700/sa691.html#t0188a27"
+        }
+      ]
+    },
+    {
+      "id": "def-cultivation-power-effort",
+      "kind": "functional",
+      "title": "The four as a power of cultivation and developing endeavor",
+      "summary": "SĀ 663 and 698 designate developing the four as a power of cultivation, and SĀ 879 names them under the endeavor of development, with abbreviated alternative path groups. SĀ 698 separately describes a reflective power concerned with consequences of misconduct.",
+      "limits": "AN 4.14's developing endeavor names the seven awakening factors. These context-specific definitions integrate effort, mindfulness and related qualities without equating their distinct functions or treating the groups as exclusive alternatives.",
+      "records": [
+        "SAT-SA-OTHER-20261228"
+      ],
+      "sources": [
+        {
+          "label": "SĀ 663, T II 184b20–25",
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa601-700/sa663.html#t0184b20"
+        },
+        {
+          "label": "SĀ 698, T II 188c14–20",
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa601-700/sa698.html#t0188c09"
+        },
+        {
+          "label": "SĀ 879, T II 221b17–c08",
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa801-900/sa879.html#t0221b17"
+        },
+        {
+          "label": "AN 4.14:3.1–9",
+          "url": "https://suttacentral.net/an4.14/pli/ms#3.1"
         }
       ]
     },
