@@ -1,5 +1,6 @@
 /* Responsive regression for the shared forward-navigation marker. */
 import assert from 'node:assert/strict';
+import {illustrationAuditExpression} from './illustration-layout-audit.mjs';
 import {spawn} from 'node:child_process';
 import {mkdtemp,readFile,rm} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
@@ -24,7 +25,7 @@ try{
    await call('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
    await call('Page.navigate',{url:base+path});
    await until(()=>evaluate('document.readyState==="complete" && document.body.classList.contains("ps-shell") && !!document.querySelector("link[href*=white-lotus]")'),path+' shared shell');
-   for(const width of (path==='/'||path==='/ethical-purification-in-early-buddhism.html'||path==='/texts/sutta-studies.html'||path==='/concepts.html'?[1440,390,320]:[1440,390])){
+   for(const width of (path==='/'||path==='/ethical-purification-in-early-buddhism.html'||path==='/texts/sutta-studies.html'||path==='/concepts.html'||path==='/texts/dhamma-path-guide.html'?[1440,390,320]:[1440,390])){
      await call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<600});
      await call('Emulation.setTouchEmulationEnabled',{enabled:width<600,maxTouchPoints:1});
      await sleep(250);
@@ -89,7 +90,7 @@ try{
        '/texts/dn.html':'.text-hero>h1+p','/thematic-studies.html':'.themes-heading>h1+p',
        '/history/':'.history-subtitle','/going-forth/':'.history-subtitle',
        '/study/anapanasati/article.html':'.ana-magazine-masthead .subtitle',
-       '/study/uposatha/':'.subtitle','/study/jhana/':'.subtitle',
+       '/texts/dhamma-path-guide.html':'.path-guide .lead','/study/uposatha/':'.subtitle','/study/jhana/':'.subtitle',
        '/pali/':'.concept-masthead .concept-description','/texts/dhamma-path.html':'.path-hub-lead',
        '/voices-of-awakening.html':'.voices-lead','/buddhas-world.html':'.world-hero>h1+p',
        '/comparative-buddhist-studies.html':'.intro>h1+.lead','/project-guide.html':'.lead',
@@ -106,6 +107,20 @@ try{
        assert.ok(night&&night.style==='italic'&&night.family.includes('Lotus')&&night.fit&&night.color!==day.color,path+' night subtitle '+JSON.stringify(night));
        await evaluate(`document.querySelector('[data-ebs-night-toggle]').click()`);
        console.log(path+' '+width+'px PASS shared italic page subtitle in both themes');
+     }
+     if(path==='/texts/dhamma-path-guide.html'){
+       const check=async()=>{
+         const audit=await evaluate(illustrationAuditExpression({selector:'.path-guide'}));
+         assert.deepEqual(audit.errors,[],path+' illustration layout '+width);
+         const result=await evaluate(`(()=>{const a=document.querySelector('.path-guide');const groups=[...a.querySelectorAll('[data-path-illustration]')], figures=groups.filter(g=>g.getClientRects().length).map(g=>({width:g.getBoundingClientRect().width,flow:getComputedStyle(g.querySelector('figure')).float})),cards=[...a.querySelectorAll('.pg-card')];return {count:groups.length,visible:figures.length,flow:figures.every(f=>f.width>=560?f.flow==='right':f.flow==='none'),cards:cards.every(c=>{const s=getComputedStyle(c);return s.backgroundColor==='rgba(0, 0, 0, 0)'&&s.borderRadius==='0px'&&s.borderLeftWidth==='0px'})}})()`);
+         assert.ok(result.count===10&&result.visible===audit.checked&&result.visible>0&&result.flow&&result.cards,path+' open layout '+JSON.stringify(result));
+       };
+       await check();
+       await evaluate(`document.querySelector('[data-ebs-night-toggle]').click()`);
+       await until(()=>evaluate("document.documentElement.hasAttribute('data-ebs-night')"),'path night');
+       await check();
+       await evaluate(`document.querySelector('[data-ebs-night-toggle]').click()`);
+       console.log(path+' '+width+'px PASS shared illustration placement and open reading panels in day and night');
      }
      if(path==='/concepts.html'){
        const result=await evaluate(`(()=>{
