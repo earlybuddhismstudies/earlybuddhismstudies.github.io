@@ -122,3 +122,6 @@ import('/assets/research-feedback.mjs?v=3').catch(console.warn);
 
 // One source-passage renderer across all editorial page families and dynamic fragments.
 import('/assets/source-passages.js?v=1').catch(console.warn);
+
+// Ensure controls are mounted even if an older cached layout won the shared-shell race.
+import('/assets/header-tools.mjs?v=header-tools-1').catch(console.warn);

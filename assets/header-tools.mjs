@@ -28,3 +28,22 @@ export function mountHeaderTools(header,nightButton,icon){
  document.addEventListener('pointerdown',e=>{if(!form.contains(e.target))close()});form.addEventListener('focusout',e=>{if(!form.contains(e.relatedTarget))close()});list.addEventListener('mousedown',e=>e.preventDefault());
  return {form,focus(){input.focus()}};
 }
+
+// Upgrade a mounted legacy shell as well: account and breadcrumb scripts can
+// cache different entry versions. The current shell mounts these controls itself.
+function upgradeLegacy(){
+ const header=document.querySelector('body > header.ps-head'),tools=header?.querySelector('.ps-icons');
+ if(!header||!tools||header.querySelector('.ebs-header-search'))return false;
+ const ns='http://www.w3.org/2000/svg';
+ const glyph=name=>{const s=document.createElementNS(ns,'svg'),p=document.createElementNS(ns,'path');s.setAttribute('viewBox','0 0 24 24');s.setAttribute('aria-hidden','true');s.setAttribute('class','ps-icon');p.setAttribute('d',name==='moon'?'M20.9 13.35A9 9 0 1 1 10.65 3.1a7 7 0 0 0 10.25 10.25Z':'M17 10a7 7 0 1 1-14 0a7 7 0 1 1 14 0M15 15 22 22');s.append(p);return s};
+ const nightButton=document.createElement('button');nightButton.type='button';nightButton.className='ps-action';nightButton.append(glyph('moon'));
+ const controls=mountHeaderTools(header,nightButton,glyph);
+ const oldSearch=tools.querySelector('button[aria-label="Search and site navigation"]');oldSearch?.remove();
+ document.body.classList.toggle('ebs-essay-page',location.pathname.startsWith('/essays/'));
+ header.insertBefore(controls.form,tools);tools.append(nightButton);
+ return true;
+}
+if(!upgradeLegacy()&&!document.querySelector('.ebs-header-search')){
+ const observer=new MutationObserver(()=>{if(document.querySelector('.ebs-header-search')||upgradeLegacy())observer.disconnect()});
+ observer.observe(document.documentElement,{childList:true,subtree:true});
+}
