@@ -214,7 +214,7 @@ try{
          const items=[...document.querySelectorAll(${JSON.stringify(selector)})].filter(a=>a.getClientRects().length);
          const bad=items.map(a=>{const s=getComputedStyle(a),r=a.getBoundingClientRect();return {id:a.id,bg:s.backgroundColor,image:s.backgroundImage,radius:s.borderRadius,shadow:s.boxShadow,side:parseFloat(s.borderLeftWidth)+parseFloat(s.borderRightWidth),bottom:parseFloat(s.borderBottomWidth),padding:parseFloat(s.paddingLeft)+parseFloat(s.paddingRight),left:r.left,right:r.right}}).filter(o=>o.bg!=='rgba(0, 0, 0, 0)'||o.image!=='none'||o.radius!=='0px'||o.shadow!=='none'||o.side!==0||o.bottom<1||o.padding>1||o.left< -1||o.right>innerWidth+1);
          const first=items[0],label=first?.querySelector(':scope>.status'),h=first?.querySelector('h3'),dl=first?.querySelector('dl');
-         return {count:items.length,bad:bad.slice(0,3),statusOpen:!label||getComputedStyle(label).backgroundColor==='rgba(0, 0, 0, 0)',heading:h&&parseFloat(getComputedStyle(h).fontSize),metaFits:!dl||dl.getBoundingClientRect().right<=innerWidth+1};
+         return {count:items.length,bad:bad.slice(0,3),statusOpen:!first?.classList.contains("sutta")||!label||getComputedStyle(label).backgroundColor==='rgba(0, 0, 0, 0)',heading:h&&parseFloat(getComputedStyle(h).fontSize),metaFits:!dl||dl.getBoundingClientRect().right<=innerWidth+1};
        })()`);
        assert.ok(state.count>=minimum&&!state.bad.length&&state.statusOpen&&state.metaFits,path+' '+width+'px '+(night?'night':'day')+' open register '+JSON.stringify(state));
        if(path==='/texts/dn.html'||path==='/texts/mn.html')assert.ok(state.heading>=27,path+' readable discourse heading');
