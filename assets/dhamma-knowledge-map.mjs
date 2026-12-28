@@ -1,6 +1,6 @@
 /* Source-backed, deterministic visitor map. No AI service, account or external data request. */
-export const symbols={conditional:"→",condensed:"⇢",reciprocal:"↔",continuation:"···→",practice:"↦",discernment:"◇",support:"+",definition:"≋",cessation:"⊣","cessation-definition":"≋",membership:"∈",classification:"▦"};
-export const labels={conditional:"Conditional sequence",condensed:"Condensed connection",reciprocal:"Reciprocal relation",continuation:"Textual continuation",practice:"Practice relationship",discernment:"Discernment",support:"Path support",definition:"Textual definition",cessation:"Conditional cessation","cessation-definition":"Cessation description",membership:"Group membership",classification:"Classification"};
+export const symbols={conditional:"→",condensed:"⇢",reciprocal:"↔",continuation:"···→",practice:"↦",discernment:"◇",support:"+",definition:"≋",cessation:"⊣","cessation-definition":"≋","cessation-at":"⊙",membership:"∈",classification:"▦"};
+export const labels={conditional:"Conditional sequence",condensed:"Condensed connection",reciprocal:"Reciprocal relation",continuation:"Textual continuation",practice:"Practice relationship",discernment:"Discernment",support:"Path support",definition:"Textual definition",cessation:"Conditional cessation","cessation-definition":"Cessation description","cessation-at":"Cessation in context",membership:"Group membership",classification:"Classification"};
 export function indexData(data){
  if(data.schema!==1)throw new Error("Unsupported map schema");
  const nodes=new Map(data.nodes.map(n=>[n.id,n]));
@@ -37,12 +37,25 @@ export function initialState(index,query){
  const eligible=related(index,concept,route);
  return {concept,route,edge:eligible.some(e=>e.id===params.get("edge"))?params.get("edge"):eligible[0]?.id||null};
 }
+// Search is local, accent-insensitive and keeps source variants individually selectable.
+const normalizeSearch=value=>String(value??"").normalize("NFKD").replace(/\p{M}/gu,"").toLowerCase();
+const compactSearch=value=>normalizeSearch(value).replace(/[^\p{L}\p{N}]+/gu,"");
+export function filterOptions(index,query="",route="all"){
+ const tokens=normalizeSearch(query).trim().split(/\s+/).filter(Boolean);
+ const matches=values=>{const hay=normalizeSearch(values.join(" ")),compact=compactSearch(hay);return tokens.every(t=>hay.includes(t)||(compactSearch(t)&&compact.includes(compactSearch(t))))};
+ const nvalues=n=>[n.id,n.term,n.label,n.definitionRefs];
+ const routes=[...index.routes.values()].filter(r=>{const s=index.sources.get(r.source);return matches([r.id,r.label,s.label,s.ref,...r.nodes.flatMap(id=>nvalues(index.nodes.get(id)))])}).map(r=>r.id);
+ const current=index.routes.get(route);
+ const candidates=current?current.nodes:[...index.nodes.keys()].sort((a,b)=>index.nodes.get(a).term.localeCompare(index.nodes.get(b).term));
+ const concepts=candidates.filter(id=>matches(nvalues(index.nodes.get(id))));
+ return {routes,concepts};
+}
 const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!=null)n.textContent=text;return n};
 const link=(href,text)=>{const a=el("a","",text);a.href=href;return a};
 const option=(id,name)=>{const o=el("option","",name);o.value=id;return o};
 export function mountMap(data,root=document){
  const index=indexData(data), $=id=>root.getElementById(id);
- const routeControl=$("km-route"), conceptControl=$("km-concept"), graph=$("km-map"), detail=$("km-detail"), evidence=$("km-evidence");
+ const routeControl=$("km-route"), conceptControl=$("km-concept"), searchControl=$("km-search"), searchStatus=$("km-search-status"), graph=$("km-map"), detail=$("km-detail"), evidence=$("km-evidence");
  let state=initialState(index,location.search);
  const label=id=>index.nodes.get(id).term;
  const nodeLabel=id=>label(id)+" — "+index.nodes.get(id).label;
@@ -74,7 +87,7 @@ export function mountMap(data,root=document){
    renderEvidence();
    $("km-announcement").textContent="Showing evidence for "+relationshipTitle(index.edges.get(id))+".";
  }
- function relationshipTitle(e){const from=e.type.startsWith("cessation")?"Cessation of "+label(e.from):label(e.from);const to=e.type==="cessation"?"cessation of "+label(e.to):label(e.to);return from+" "+symbols[e.type]+" "+to}
+ function relationshipTitle(e){if(e.type==="cessation-at")return "Cessation of "+label(e.from)+" in "+label(e.to);const from=e.type.startsWith("cessation")?"Cessation of "+label(e.from):label(e.from);const to=e.type==="cessation"?"cessation of "+label(e.to):label(e.to);return from+" "+symbols[e.type]+" "+to}
  function renderRoute(){
    const r=getRoute(),view=$("km-route-view"),title=$("km-route-title"),note=$("km-route-note");
    view.replaceChildren();$("km-route-wrap").hidden=!r;if(!r){
@@ -141,13 +154,20 @@ export function mountMap(data,root=document){
    }
    evidence.append(list);
  }
- function render(){
-   const r=getRoute();routeControl.value=state.route;
-   conceptControl.replaceChildren(...(r?r.nodes:[...index.nodes.keys()].sort((a,b)=>label(a).localeCompare(label(b)))).map(id=>option(id,nodeLabel(id))));
+ function renderControls(){
+   const query=searchControl?.value||"",found=filterOptions(index,query,state.route);
+   const routes=found.routes.includes(state.route)||state.route==="all"?found.routes:[state.route,...found.routes];
+   const concepts=found.concepts.includes(state.concept)?found.concepts:[state.concept,...found.concepts];
+   routeControl.replaceChildren(option("all","All mapped relationships"),...routes.map(id=>option(id,index.routes.get(id).label)));
+   routeControl.value=state.route;
+   conceptControl.replaceChildren(...concepts.map(id=>option(id,nodeLabel(id))));
    conceptControl.value=state.concept;
-   renderRoute();renderGraph();renderDetail();renderEvidence();syncUrl();
+   if(searchStatus){searchStatus.hidden=!query.trim();searchStatus.textContent=found.routes.length+" matching formulations · "+found.concepts.length+" matching concepts"+(getRoute()?" in this formulation":"")+". Current selections stay available.";}
  }
- routeControl.replaceChildren(option("all","All mapped relationships"),...Array.from(index.routes.values(),r=>option(r.id,r.label)));
+ function render(){
+   renderControls();renderRoute();renderGraph();renderDetail();renderEvidence();syncUrl();
+ }
+ searchControl?.addEventListener("input",renderControls);
  routeControl.addEventListener("change",()=>{
    state.route=routeControl.value;const r=getRoute();
    if(r&&!r.nodes.includes(state.concept))state.concept=r.nodes[0];
@@ -158,7 +178,7 @@ export function mountMap(data,root=document){
  return {index,getState:()=>({...state})};
 }
 if(typeof document!=="undefined"&&document.getElementById("km-app")){
- fetch("/assets/dhamma-knowledge-map.json?v=5",{credentials:"same-origin"})
+ fetch("/assets/dhamma-knowledge-map.json?v=10",{credentials:"same-origin"})
    .then(response=>{if(!response.ok)throw new Error("Map unavailable");return response.json()})
    .then(data=>mountMap(data))
    .catch(error=>{console.warn(error);const msg=document.getElementById("km-error");msg.textContent="The interactive map could not be loaded. The source and concept links above remain available.";msg.hidden=false});

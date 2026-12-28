@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
-import {indexData,related,initialState} from '../assets/dhamma-knowledge-map.mjs';
+import {indexData,related,initialState,filterOptions} from '../assets/dhamma-knowledge-map.mjs';
 const data=JSON.parse(await readFile(new URL('../assets/dhamma-knowledge-map.json',import.meta.url)));
 const index=indexData(data);
 assert.equal(initialState(index,'').concept,'pamojja');
@@ -66,4 +66,29 @@ assert.equal(related(index,'satipatthana','food-awakening-sa715')[0].to,'sati');
 assert.equal(related(index,'sammavayama','food-awakening-sa715')[0].to,'viriya');
 assert.equal(related(index,'dhammavicaya','ethical-awakening-sa713').length,2);
 assert.equal(related(index,'viriya','ethical-awakening-sa713').length,2);
+// Individually documented ethical directions and divergent witness formulations.
+assert.equal(index.routes.get('perception-intention-mn78').nodes.length,20);
+assert.equal(index.routes.get('perception-intention-ma179').nodes.length,20);
+for(const [id,q] of [['kama','akusala'],['byapada','akusala'],['vihimsa','akusala'],['nekkhamma','kusala'],['abyapada','kusala'],['avihimsa','kusala']]){
+  assert.ok(related(index,id+'-sanna','perception-pairs-'+q).some(e=>e.to===id+'-sankappa'&&e.type==='conditional'));
+}
+assert.ok(related(index,'chanda','motivation-conduct-sn1412').some(e=>e.from==='sankappa'));
+assert.ok(!related(index,'chanda','motivation-conduct-sn1412').some(e=>e.to==='sa458-thought'));
+assert.ok(related(index,'chanda','motivation-conduct-sa458').some(e=>e.to==='sa458-thought'));
+assert.ok(!related(index,'chanda','motivation-conduct-sa458').some(e=>e.from==='sankappa'));
+assert.ok(related(index,'vitakka','motivation-conduct-sn1412').some(e=>e.to==='sankappa'&&e.type==='continuation'));
+assert.equal(related(index,'jhana','four-jhanas-sn458').length,4);
+assert.ok(related(index,'kusala-sankappa','intention-cessation-mn78').some(e=>e.to==='second-jhana'&&e.type==='cessation-at'));
+assert.ok(!related(index,'kusala-sankappa','intention-cessation-mn78').some(e=>e.to==='fourth-jhana'));
+assert.ok(related(index,'kusala-sankappa','intention-cessation-ma179').some(e=>e.to==='fourth-jhana'&&e.type==='cessation-at'));
+assert.ok(!related(index,'kusala-sankappa','intention-cessation-ma179').some(e=>e.to==='second-jhana'));
+assert.equal(related(index,'akusala-vitakka','harmful-thoughts-sn2280').length,2);
+assert.equal(related(index,'akusala-sanna','harmful-perceptions-thoughts-sa272').length,3);
+assert.ok(filterOptions(index,'sanna').concepts.includes('sanna'));
+assert.deepEqual(filterOptions(index,'saññā').concepts,filterOptions(index,'sanna').concepts);
+assert.ok(filterOptions(index,'MN78').routes.includes('intention-cessation-mn78'));
+assert.ok(filterOptions(index,'ma179').routes.includes('intention-cessation-ma179'));
+assert.ok(filterOptions(index,'second jhana','intention-cessation-mn78').concepts.includes('second-jhana'));
+assert.ok(!filterOptions(index,'fourth jhana','intention-cessation-mn78').concepts.includes('fourth-jhana'));
+assert.deepEqual(filterOptions(index,'qzx-no-matches'),{routes:[],concepts:[]});
 console.log('Knowledge map model checks passed');

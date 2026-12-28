@@ -7,7 +7,10 @@
 .km-instruction,.km-note,.km-status{color:var(--ebs-muted);font-size:.91em;line-height:1.5}
 .km-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:1.1rem 0 1.3rem}
 .km-controls label{display:block;font:600 .77rem/1.5 var(--ebs-sans);letter-spacing:.025em;margin-bottom:5px;color:var(--ebs-muted)}
-.km-controls select{width:100%;min-width:0;border:1px solid var(--ebs-control-edge);border-radius:6px;padding:.7rem 2rem .7rem .75rem;background:var(--ebs-paper);color:var(--ebs-heading);font:1rem/1.4 var(--ebs-serif)}
+.km-controls :is(select,input){width:100%;min-width:0;border:1px solid var(--ebs-control-edge);border-radius:6px;padding:.7rem 2rem .7rem .75rem;background:var(--ebs-paper);color:var(--ebs-heading);font:1rem/1.4 var(--ebs-serif)}
+.km-search{grid-column:1/-1}
+.km-search input{padding-right:.75rem}
+.km-search .km-search-status{margin:.35rem 0 0;font-size:.8rem}
 .km-route-wrap{border-block:1px solid var(--ebs-line);padding:1rem 0;margin:0 0 1rem}
 .km-route-title{font:600 .8rem/1.4 var(--ebs-sans);color:var(--ebs-muted);margin-bottom:10px}
 .km-route{display:flex;flex-wrap:wrap;align-items:center;gap:6px;list-style:none;padding:0!important;margin:0!important}
@@ -47,7 +50,7 @@
 .km-passage{border-left:2px solid var(--ebs-left-edge);margin:.7rem 0;padding:.3rem .85rem}
 .km-passage p[lang=pi]{color:var(--ebs-heading)}
 .km-passage .km-attribution{font:.78rem/1.4 var(--ebs-sans);color:var(--ebs-muted)}
-.knowledge-map :is(button,select,a):focus-visible{outline:2px solid var(--ebs-focus);outline-offset:3px}
+.knowledge-map :is(button,select,input,a):focus-visible{outline:2px solid var(--ebs-focus);outline-offset:3px}
 .knowledge-map button:hover{border-color:var(--ebs-accent);color:var(--ebs-hover)}
 @container(max-width:480px){
  .km-controls{grid-template-columns:1fr;gap:10px}

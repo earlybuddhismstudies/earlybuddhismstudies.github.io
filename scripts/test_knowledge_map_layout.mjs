@@ -8,7 +8,7 @@ const base=process.argv[2]||'http://127.0.0.1:8765';
 const chrome=process.argv[3]||'google-chrome';
 const data=JSON.parse(await readFile('assets/dhamma-knowledge-map.json','utf8')), index=indexData(data);
 const ranked=[...index.nodes.keys()].sort((a,b)=>related(index,b).length-related(index,a).length);
-const concepts=[...new Set(['anussati','sila','atthangikamagga',...ranked.slice(0,3)])].filter(x=>index.nodes.has(x));
+const concepts=[...new Set(['anussati','sila','atthangikamagga','sanna','sankappa',...ranked.slice(0,3)])].filter(x=>index.nodes.has(x));
 const profile=await mkdtemp(join(tmpdir(),'ebs-map-layout-')),sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const browser=spawn(chrome,['--headless','--no-sandbox','--disable-gpu','--disable-dev-shm-usage','--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'],{stdio:'ignore'});
 let socket,seq=0;const pending=new Map(),reports=[];
@@ -30,6 +30,28 @@ function inspect(width,expected){
   if(g.dataset.density!=='dense'||[...g.querySelectorAll('.km-column:not(.km-column-empty)')].some(e=>e.getBoundingClientRect().top<center.bottom-2))errors.push('dense focus is not above relation groups');
  }
  return {width,concept:document.querySelector('#km-concept').value,expected,relations:edges.length,density:g.dataset.density,height:Math.round(box.height),minNodeWidth:Math.round(Math.min(...nodes.map(e=>e.getBoundingClientRect().width))),errors};
+}
+function inspectSearch(width){
+ const search=document.querySelector('#km-search'),route=document.querySelector('#km-route'),concept=document.querySelector('#km-concept'),status=document.querySelector('#km-search-status'),errors=[];
+ const type=v=>{search.value=v;search.dispatchEvent(new Event('input',{bubbles:true}))};
+ const choose=(select,v)=>{select.value=v;select.dispatchEvent(new Event('change',{bubbles:true}))};
+ const has=(select,v)=>[...select.options].some(o=>o.value===v);
+ choose(route,'all');type('MN78');
+ if(!has(route,'intention-cessation-mn78')||status.hidden)errors.push('source search failed');
+ choose(route,'intention-cessation-mn78');type('');choose(concept,'kusala-sankappa');
+ document.querySelector('[data-edge="skillful-intentions-second-jhana"]')?.click();
+ if(!document.querySelector('#km-evidence').textContent.includes('second jhāna'))errors.push('MN 78 evidence not selected');
+ choose(route,'intention-cessation-ma179');choose(concept,'kusala-sankappa');
+ document.querySelector('[data-edge="skillful-intentions-fourth-jhana"]')?.click();
+ if(!document.querySelector('#km-evidence').textContent.includes('fourth jhāna'))errors.push('MĀ 179 evidence not selected');
+ choose(route,'all');type('sanna');
+ if(!has(concept,'sanna'))errors.push('accent-insensitive concept search failed');
+ choose(concept,'sanna');type('qzx-no-matches');
+ if(!status.textContent.startsWith('0 matching formulations')||concept.value!=='sanna')errors.push('empty search lost current concept');
+ const box=search.getBoundingClientRect();
+ if(box.left<0||box.right>width+2||box.height<36||document.documentElement.scrollWidth>width+2)errors.push('search input overflow/clipping');
+ type('');choose(route,'all');
+ return {width,concept:'search and source variants',errors};
 }
 try{
  const port=await until(async()=>(await readFile(join(profile,'DevToolsActivePort'),'utf8')).split('\n')[0],'Chrome',45000);
@@ -64,6 +86,8 @@ try{
     }
    }
   }
+  const searchResult=await evaluate('('+inspectSearch.toString()+')('+width+')');
+  searchResult.theme='night';reports.push(searchResult);console.log('EBS_MAP_SEARCH '+JSON.stringify(searchResult));
  }
  await writeFile('knowledge-map-results/report.json',JSON.stringify(reports,null,2));
  const failures=reports.filter(r=>r.errors.length);
