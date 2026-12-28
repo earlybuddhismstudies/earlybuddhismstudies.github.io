@@ -2016,6 +2016,494 @@ const anthology = {
           "verse": true
         }
       ]
+    },
+    {
+      "id": "thig6.6-1.1",
+      "uid": "thig6.6",
+      "first": "1.1",
+      "last": "6.4",
+      "category": "In Praise of the Buddha",
+      "title": "This is how the Buddhas are honoured",
+      "speaker": "Mahāpajāpatī Gotamī",
+      "context": "The elder nun expresses gratitude for release from suffering, recounts the cycle of her former births, and names the accomplishment of the four truths. Her homage is not limited to words: she calls attention to disciples practising with determination and in harmony. In stanza 3, “without finding a way out” interprets anibbisaṁ in the context of wandering in saṁsāra.",
+      "parallels": [
+        [
+          "Thag 5.8:4",
+          "thag5.8/pli/ms#4.1",
+          "A closely corresponding verse about energetic and united disciples, with a different final line."
+        ],
+        [
+          "Gāndhārī Dharmapada, fragment 3, SC 25",
+          "g3dhp21-30",
+          "A partial correspondence to stanza 5; the final line is damaged. It does not preserve the whole poem."
+        ]
+      ],
+      "study": null,
+      "verse": true,
+      "quotes": [],
+      "aliases": [],
+      "blocks": [
+        {
+          "en": [
+            "Homage to you, Buddha, mighty hero,",
+            "foremost of all beings!",
+            "You freed me from suffering,",
+            "and many other people as well."
+          ],
+          "pi": [
+            "“Buddha vīra namo tyatthu,",
+            "sabbasattānamuttama;",
+            "Yo maṁ dukkhā pamocesi,",
+            "aññañca bahukaṁ janaṁ."
+          ],
+          "verse": true
+        },
+        {
+          "en": [
+            "All suffering has been fully understood;",
+            "craving, its cause, has been dried up.",
+            "The eightfold path has been developed;",
+            "cessation has been touched by me."
+          ],
+          "pi": [
+            "Sabbadukkhaṁ pariññātaṁ,",
+            "Hetutaṇhā visositā;",
+            "Bhāvito aṭṭhaṅgiko maggo,",
+            "Nirodho phusito mayā."
+          ],
+          "verse": true
+        },
+        {
+          "en": [
+            "A mother, a son, a father, a brother,",
+            "and a grandparent I have been before.",
+            "Not knowing things as they truly are,",
+            "I wandered on without finding a way out."
+          ],
+          "pi": [
+            "Mātā putto pitā bhātā,",
+            "ayyakā ca pure ahuṁ;",
+            "Yathābhuccamajānantī,",
+            "saṁsariṁhaṁ anibbisaṁ."
+          ],
+          "verse": true
+        },
+        {
+          "en": [
+            "For I have seen that Blessed One;",
+            "this is my final bodily existence.",
+            "The round of births has been exhausted;",
+            "there is now no renewed existence."
+          ],
+          "pi": [
+            "Diṭṭho hi me so bhagavā,",
+            "antimoyaṁ samussayo;",
+            "Vikkhīṇo jātisaṁsāro,",
+            "natthi dāni punabbhavo."
+          ],
+          "verse": true
+        },
+        {
+          "en": [
+            "With energy aroused and resolute,",
+            "always firm in their efforts—",
+            "see the disciples united.",
+            "This is homage to the Buddhas."
+          ],
+          "pi": [
+            "Āraddhavīriye pahitatte,",
+            "Niccaṁ daḷhaparakkame;",
+            "Samagge sāvake passe,",
+            "Esā buddhāna vandanā."
+          ],
+          "verse": true
+        },
+        {
+          "en": [
+            "Truly, for the welfare of many,",
+            "Māyā gave birth to Gotama.",
+            "For those afflicted by illness and death,",
+            "he dispelled the mass of suffering."
+          ],
+          "pi": [
+            "Bahūnaṁ vata atthāya,",
+            "Māyā janayi gotamaṁ;",
+            "Byādhimaraṇatunnānaṁ,",
+            "Dukkhakkhandhaṁ byapānudī”ti."
+          ],
+          "verse": true
+        }
+      ],
+      "translation": "ebs",
+      "sourceRevision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c"
+    },
+    {
+      "id": "sn8.7-2.2",
+      "uid": "sn8.7",
+      "first": "2.2",
+      "last": "2.6",
+      "category": "In Praise of the Buddha",
+      "title": "The discoverer of the path",
+      "speaker": "Sāriputta",
+      "context": "At the communal invitation ceremony (pavāraṇā), the Buddha asks the monks whether they find fault with his bodily or verbal conduct. Sāriputta responds by praising the discoverer of the path and inviting criticism of his own conduct. These reciprocal invitations are part of the complete speech. T 61–63 and resembling Sanskrit witnesses remain comparison leads.",
+      "parallels": [
+        [
+          "MĀ 121",
+          "ma121",
+          "T I 610a–c: Sāriputta praises the guide to release; Vaṅgīsa’s verses are expanded."
+        ],
+        [
+          "SĀ 1212",
+          "sa1212",
+          "T II 330a–c: reciprocal invitation and praise; the verses expand on liberation."
+        ],
+        [
+          "SĀ² 228",
+          "sa-2.228",
+          "T II 457a–c: related prose and praise verses; its opening describes an exception among the attained monks."
+        ],
+        [
+          "EĀ 32.5",
+          "ea32.5",
+          "T II 676b–677b: both speeches recur; Vaṅgīsa’s final four verse groups closely correspond, with wording and attainment differences."
+        ]
+      ],
+      "study": null,
+      "verse": false,
+      "quotes": [],
+      "aliases": [],
+      "blocks": [
+        {
+          "en": [
+            "Venerable sir, we find no fault at all with the Blessed One’s bodily or verbal conduct."
+          ],
+          "pi": [
+            "“na kho mayaṁ, bhante, bhagavato kiñci garahāma kāyikaṁ vā vācasikaṁ vā."
+          ],
+          "verse": false
+        },
+        {
+          "en": [
+            "For the Blessed One, venerable sir, brings forth a path that had not arisen, gives rise to a path that had not come into being, declares a path that had not been declared. He knows the path, understands the path, and is skilled in the path.",
+            "And now, venerable sir, the disciples dwell following the path, having attained it afterwards."
+          ],
+          "pi": [
+            "Bhagavā hi, bhante, anuppannassa maggassa uppādetā, asañjātassa maggassa sañjanetā, anakkhātassa maggassa akkhātā, maggaññū maggavidū maggakovido.",
+            "Maggānugā ca, bhante, etarahi sāvakā viharanti pacchā samannāgatā;"
+          ],
+          "verse": false
+        },
+        {
+          "en": [
+            "I too, venerable sir, invite the Blessed One to speak.",
+            "Does the Blessed One find any fault at all with my bodily or verbal conduct?"
+          ],
+          "pi": [
+            "ahañca kho, bhante, bhagavantaṁ pavāremi.",
+            "Na ca me bhagavā kiñci garahati kāyikaṁ vā vācasikaṁ vā”ti."
+          ],
+          "verse": false
+        }
+      ],
+      "translation": "ebs",
+      "sourceRevision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "previewBlock": 1
+    },
+    {
+      "id": "sn8.7-6.1",
+      "uid": "sn8.7",
+      "first": "6.1",
+      "last": "9.4",
+      "category": "In Praise of the Buddha",
+      "title": "The remover of the arrow of craving",
+      "speaker": "Vaṅgīsa",
+      "context": "Following the reciprocal invitation for criticism and the Buddha’s account of the assembled community, Vaṅgīsa spontaneously honours the Buddha and the liberated disciples. The Pāli says all five hundred are arahants; the Chinese accounts differ in their descriptions of the community’s attainments. T 61–63 and resembling Sanskrit witnesses are not yet compared.",
+      "parallels": [
+        [
+          "MĀ 121",
+          "ma121",
+          "T I 610a–c: Sāriputta praises the guide to release; Vaṅgīsa’s verses are expanded."
+        ],
+        [
+          "SĀ 1212",
+          "sa1212",
+          "T II 330a–c: reciprocal invitation and praise; the verses expand on liberation."
+        ],
+        [
+          "SĀ² 228",
+          "sa-2.228",
+          "T II 457a–c: related prose and praise verses; its opening describes an exception among the attained monks."
+        ],
+        [
+          "EĀ 32.5",
+          "ea32.5",
+          "T II 676b–677b: both speeches recur; Vaṅgīsa’s final four verse groups closely correspond, with wording and attainment differences."
+        ]
+      ],
+      "study": null,
+      "verse": true,
+      "quotes": [],
+      "aliases": [],
+      "blocks": [
+        {
+          "en": [
+            "Today, on the fifteenth, the day of purity,",
+            "five hundred monks have come together.",
+            "They have severed the bonds of the fetters,",
+            "sages free of distress, with renewed existence ended."
+          ],
+          "pi": [
+            "“Ajja pannarase visuddhiyā,",
+            "Bhikkhū pañcasatā samāgatā;",
+            "Saṁyojanabandhanacchidā,",
+            "Anīghā khīṇapunabbhavā isī."
+          ],
+          "verse": true
+        },
+        {
+          "en": [
+            "Just as a wheel-turning king,",
+            "surrounded by his ministers,",
+            "travels all around",
+            "this earth bounded by the ocean,"
+          ],
+          "pi": [
+            "Cakkavattī yathā rājā,",
+            "amaccaparivārito;",
+            "Samantā anupariyeti,",
+            "sāgarantaṁ mahiṁ imaṁ."
+          ],
+          "verse": true
+        },
+        {
+          "en": [
+            "so the one victorious in battle,",
+            "the unsurpassed caravan leader,",
+            "is attended by disciples",
+            "with the three knowledges, who have left death behind."
+          ],
+          "pi": [
+            "Evaṁ vijitasaṅgāmaṁ,",
+            "satthavāhaṁ anuttaraṁ;",
+            "Sāvakā payirupāsanti,",
+            "tevijjā maccuhāyino."
+          ],
+          "verse": true
+        },
+        {
+          "en": [
+            "All are children of the Blessed One;",
+            "there is no chaff among them.",
+            "To the remover of the arrow of craving",
+            "I bow, the kinsman of the sun."
+          ],
+          "pi": [
+            "Sabbe bhagavato puttā,",
+            "palāpettha na vijjati;",
+            "Taṇhāsallassa hantāraṁ,",
+            "vande ādiccabandhunan”ti."
+          ],
+          "verse": true
+        }
+      ],
+      "translation": "ebs",
+      "sourceRevision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c"
+    },
+    {
+      "id": "sn8.12-2.1",
+      "uid": "sn8.12",
+      "first": "2.1",
+      "last": "6.4",
+      "category": "The Joy of Liberation",
+      "title": "For the welfare of many",
+      "speaker": "Vaṅgīsa",
+      "context": "Having recently attained arahantship, Vaṅgīsa experiences the happiness of liberation and recounts his former life as a wandering poet, confidence on meeting the Buddha, going forth and final accomplishment. The Pāli refers to the aggregates, sense fields and elements; the Chinese witnesses also explicitly celebrate the four noble truths. The expression niyāmagataddasā (4.4) is rendered tentatively as “who see the assured course”. The collection’s closing mnemonic is not part of this speech.",
+      "parallels": [
+        [
+          "SĀ 1217",
+          "sa1217",
+          "T II 331c–332a: wandering, encounter, teaching, confidence and three knowledges recur; the teaching of the four truths is elaborated."
+        ],
+        [
+          "SĀ² 252",
+          "sa-2.252",
+          "T II 462a–b: the same broad testimony in different wording, including solitary practice and the four truths."
+        ]
+      ],
+      "study": null,
+      "verse": true,
+      "quotes": [],
+      "aliases": [],
+      "blocks": [
+        {
+          "en": [
+            "Once, intoxicated with poetry, we wandered",
+            "from village to village, town to town.",
+            "Then we saw the fully awakened one,",
+            "and confidence arose in us."
+          ],
+          "pi": [
+            "“Kāveyyamattā vicarimha pubbe,",
+            "Gāmā gāmaṁ purā puraṁ;",
+            "Athaddasāma sambuddhaṁ,",
+            "Saddhā no upapajjatha."
+          ],
+          "verse": true
+        },
+        {
+          "en": [
+            "He taught me the Dhamma:",
+            "the aggregates, sense fields and elements.",
+            "Having heard his teaching,",
+            "I went forth into homelessness."
+          ],
+          "pi": [
+            "So me dhammamadesesi,",
+            "khandhāyatanadhātuyo;",
+            "Tassāhaṁ dhammaṁ sutvāna,",
+            "pabbajiṁ anagāriyaṁ."
+          ],
+          "verse": true
+        },
+        {
+          "en": [
+            "Truly, for the welfare of many",
+            "the sage attained awakening—",
+            "for monks and nuns",
+            "who see the assured course."
+          ],
+          "pi": [
+            "Bahunnaṁ vata atthāya,",
+            "bodhiṁ ajjhagamā muni;",
+            "Bhikkhūnaṁ bhikkhunīnañca,",
+            "ye niyāmagataddasā."
+          ],
+          "verse": true
+        },
+        {
+          "en": [
+            "Truly, it was a good coming for me,",
+            "my coming into the Buddha’s presence.",
+            "The three knowledges have been attained;",
+            "the Buddha’s instruction has been fulfilled."
+          ],
+          "pi": [
+            "Svāgataṁ vata me āsi,",
+            "mama buddhassa santike;",
+            "Tisso vijjā anuppattā,",
+            "kataṁ buddhassa sāsanaṁ."
+          ],
+          "verse": true
+        },
+        {
+          "en": [
+            "I know my former lives;",
+            "the divine eye has been purified.",
+            "I possess the three knowledges and psychic powers,",
+            "and am skilled in knowing the minds of others."
+          ],
+          "pi": [
+            "Pubbenivāsaṁ jānāmi,",
+            "Dibbacakkhuṁ visodhitaṁ;",
+            "Tevijjo iddhipattomhi,",
+            "Cetopariyāyakovido”ti."
+          ],
+          "verse": true
+        }
+      ],
+      "translation": "ebs",
+      "sourceRevision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c"
+    },
+    {
+      "id": "thag5.8-2.1",
+      "uid": "thag5.8",
+      "first": "2.1",
+      "last": "5.4",
+      "category": "The Beauty of the Forest",
+      "title": "Recalling the awakened one",
+      "speaker": "Vakkali",
+      "context": "The poem opens with a question (1.1–1.4), whose speaker is not identified in the verses: “Afflicted by a wind disorder, living in the woodland forest, having entered a harsh place for alms, what will you do, monk?” The four stanzas below are the complete reply. Vakkali places recollection of the Buddha alongside joy, mindfulness and other practices; the poem does not explicitly say that recollection alone caused his joy or awakening.",
+      "parallels": [
+        [
+          "Thig 6.6:5",
+          "thig6.6/pli/ms#5.1",
+          "The opening three lines of the verse about united disciples closely correspond; the final lines differ."
+        ],
+        [
+          "Gāndhārī Dharmapada, fragment 3, SC 25",
+          "g3dhp21-30",
+          "A related verse survives only partially; not a parallel to the entire dialogue."
+        ]
+      ],
+      "study": null,
+      "verse": true,
+      "quotes": [],
+      "aliases": [],
+      "blocks": [
+        {
+          "en": [
+            "With abundant joy and happiness",
+            "pervading this body,",
+            "overcoming even harsh conditions,",
+            "I shall dwell in the woodland."
+          ],
+          "pi": [
+            "“Pītisukhena vipulena,",
+            "pharamāno samussayaṁ;",
+            "Lūkhampi abhisambhonto,",
+            "viharissāmi kānane."
+          ],
+          "verse": true
+        },
+        {
+          "en": [
+            "Developing the establishments of mindfulness,",
+            "the faculties and the powers,",
+            "and developing the factors of awakening,",
+            "I shall dwell in the woodland."
+          ],
+          "pi": [
+            "Bhāvento satipaṭṭhāne,",
+            "indriyāni balāni ca;",
+            "Bojjhaṅgāni ca bhāvento,",
+            "viharissāmi kānane."
+          ],
+          "verse": true
+        },
+        {
+          "en": [
+            "With energy aroused, resolute,",
+            "always firm in their efforts—",
+            "seeing them united and in harmony,",
+            "I shall dwell in the woodland."
+          ],
+          "pi": [
+            "Āraddhavīriye pahitatte,",
+            "Niccaṁ daḷhaparakkame;",
+            "Samagge sahite disvā,",
+            "Viharissāmi kānane."
+          ],
+          "verse": true
+        },
+        {
+          "en": [
+            "Recalling the fully awakened one,",
+            "the foremost, tamed and collected,",
+            "untiring by night and day,",
+            "I shall dwell in the woodland."
+          ],
+          "pi": [
+            "Anussaranto sambuddhaṁ,",
+            "aggaṁ dantaṁ samāhitaṁ;",
+            "Atandito rattindivaṁ,",
+            "viharissāmi kānane”ti."
+          ],
+          "verse": true
+        }
+      ],
+      "translation": "ebs",
+      "sourceRevision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "previewBlock": 3
     }
   ]
 };
@@ -2028,7 +2516,7 @@ try{const stored=JSON.parse(localStorage.getItem(storageKey)||'[]');if(Array.isA
 function save(){try{localStorage.setItem(storageKey,JSON.stringify([...favourites]));return true;}catch{return false;}}
 function fillPoem(node,entry,{preview=false,original=false}={}){
  node.replaceChildren();
- const blocks=preview?[entry.blocks[entry.id==='mn92-16.9'?2:entry.id==='mn56-30.2'?1:0]]:entry.blocks;
+ const blocks=preview?[entry.blocks[entry.previewBlock??(entry.id==='mn92-16.9'?2:entry.id==='mn56-30.2'?1:0)]]:entry.blocks;
  for(const block of blocks){
   if(block.speaker)node.append(el('span','voice-speaker',block.speaker));
   const stanza=el('span','voice-stanza'+(block.verse?'':' voice-prose'));
@@ -2075,7 +2563,7 @@ function art(path,cls){const img=el('img',cls);img.src=artRoot+path;img.alt='';i
 function artFor(entry){return entryArt[entry.id]||chapters[anthology.categories.indexOf(entry.category)][0];}
 function button(label,fn,cls=''){const b=el('button',cls,label);b.type='button';b.addEventListener('click',fn);return b;}
 function fillPreview(node,e){
- const b=e.blocks[e.id==='mn92-16.9'?2:e.id==='mn56-30.2'?1:0];
+ const b=e.blocks[e.previewBlock??(e.id==='mn92-16.9'?2:e.id==='mn56-30.2'?1:0)];
  if(b.verse){fillPoem(node,e,{preview:true});return e.blocks.length>1;}
  const first=b.en.join(' ').match(/^.*?[.!?](?=\s|$)/)?.[0]||b.en[0];node.append(el('span','voice-stanza voice-prose',first));return first!==b.en.join(' ')||e.blocks.length>1;
 }
@@ -2140,11 +2628,11 @@ function mountPage(){
 }
 function mountHome(){
  const box=$('[data-voice-home]'),quote=$('[data-voice-quote]'),creditBox=$('[data-voice-credit]');let cursor=Math.floor(Date.now()/86400000)%entries.length;
- function show(){const e=entries[cursor];fillPoem(quote,e,{preview:true});creditBox.replaceChildren(document.createTextNode((e.blocks.length>1?'Extract · ':'')),link('/voices-of-awakening.html#'+e.id,e.speaker+' · '+e.credit.split(' · ')[0]+' — Read the complete utterance'));}
+ function show(){const e=entries[cursor];fillPoem(quote,e,{preview:true});creditBox.replaceChildren(document.createTextNode((e.blocks.length>1?'Extract · ':'')),link('/voices-of-awakening.html#'+e.id,e.speaker+' · '+e.credit.split(' · ')[0]+(e.translation==='ebs'?' · EBS translation':'')+' — Read the complete utterance'));}
  box.hidden=false;box.setAttribute('aria-live','polite');$('[data-voice-next]').addEventListener('click',()=>{cursor=(cursor+1)%entries.length;show();});show();
 }
 function load(){
- entries=anthology.entries.map(m=>({...m,url:'https://suttacentral.net/'+m.uid+'/en/sujato#'+m.first,credit:m.uid.toUpperCase().replace('SNP','Snp').replace('THIG','Thig').replace('THAG','Thag').replace('UD','Ud')+':'+m.first+'–'+m.last+' · Bhikkhu Sujato'}));
+ entries=anthology.entries.map(m=>({...m,url:'https://suttacentral.net/'+m.uid+(m.translation==='ebs'?'/pli/ms#':'/en/sujato#')+m.first,credit:m.uid.toUpperCase().replace('SNP','Snp').replace('THIG','Thig').replace('THAG','Thag').replace('UD','Ud')+':'+m.first+'–'+m.last+' · '+(m.translation==='ebs'?'EBS translation':'Bhikkhu Sujato')}));
  let migrated=false;for(const e of entries){for(const id of e.aliases){if(favourites.delete(id)){favourites.add(e.id);migrated=true;}}}if(migrated)save();
  if($('#voice-list'))mountPage();if($('[data-voice-home]'))mountHome();
 }

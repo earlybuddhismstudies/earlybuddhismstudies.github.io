@@ -36,3 +36,7 @@ The 20 newly translated passages below use the original Pāli in the existing EB
 - [ dn16-5.3.9 ](../quotations.html#dn16-5.3.9)
 
 **Coverage:** 21 of 216 EBS renderings (20 newly translated, one existing); 195 published translations remain individually attributed. Next batch: continue with `data-order` 20 onward, skipping already marked EBS translations and checking original segment ranges. Voices of Awakening, its homepage excerpts and the existing studies/registers have not yet been comprehensively migrated; review them in bounded passes using the same standard. The first example of existing EBS study renderings is [AN 5.57](../texts/an5.57.html#text). 
+
+## Checkpoint: 28 December 2026 — Voices of Awakening, first EBS readings
+
+Five new complete reading units use direct EBS translations from the pinned Pāli corpus; 81 original segments were checked exactly against Mahāsaṅgīti/Bilara `f77b67d6433076bbde3649d0a7c733ca8ed5b49c`. See [the anthology checkpoint](voices-of-awakening.md#translation-and-integration-checkpoint--28-december-2026). Reading source links point to the original Pāli and identify EBS translation; the homepage extract credits EBS where applicable. Exact ranges: Thig 6.6:1.1–6.4; SN 8.7:2.2–2.6 and 6.1–9.4; SN 8.12:2.1–6.4; Thag 5.8:2.1–5.4. Coverage of the anthology: 5 of 24 EBS translations; 19 retain Bhikkhu Sujato attribution. Quotation-bank count and migration status unchanged.
