@@ -881,3 +881,13 @@ body.ps-shell.pali-context-page[data-pali-layout^=formula] .pali-language>h1+p{
  font:italic 24px/1.35 var(--wl-face)!important;color:var(--ps-soft);text-align:left;margin-inline:0
 }
 body.ps-shell.pali-context-page main .pali-local-contents .ps-label{font-size:13px}
+/* A Pāli compound is still a single lookup token, but may be wider than a
+   phone. Permit line breaks without clipping its original spelling or gloss. */
+body.ps-shell.pali-context-page[data-pali-layout=formula] main #passage .word{
+ max-width:100%;white-space:normal!important;overflow-wrap:anywhere!important;word-break:normal
+}
+body.ps-shell.pali-context-page[data-pali-layout=formula] main #passage .parallel>div{overflow-wrap:anywhere}
+body.ps-shell.pali-context-page[data-pali-layout=formula] main #pcCard{
+ grid-template-columns:minmax(0,1fr);padding-inline:10px;overflow-wrap:anywhere
+}
+body.ps-shell.pali-context-page[data-pali-layout=formula] main :is(#pcCard>*,#front,#pcAnswer,.pcExtraPrompt,.pcExtraAnswer){min-width:0;max-width:100%;overflow-wrap:anywhere}

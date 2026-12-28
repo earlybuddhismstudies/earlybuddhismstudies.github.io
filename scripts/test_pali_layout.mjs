@@ -31,6 +31,7 @@ try{
    await call('Page.navigate',{url:base+path});
    await until(()=>evaluate(`location.pathname===${JSON.stringify(path.split('#')[0])} && document.body?.classList.contains('ps-shell') && document.documentElement.dataset.ebsLayoutReady==='1'`),path+' layout');
  };
+ const failures=[];
  const staticMeasure=`(()=>{
    const body=document.body,main=document.querySelector('main'),rail=document.querySelector('body>.wl-rail'),h=main.querySelector('h1'),r=rail?.getBoundingClientRect(),m=main.getBoundingClientRect(),style=rail&&getComputedStyle(rail);
    const contents=document.querySelector('.pali-local-contents'),control=document.querySelector('.pc-reading-controls');
@@ -43,9 +44,11 @@ try{
      controls:control?.parentElement===rail?'rail':main.contains(control)?'main':null,
      originalControls:!control||['pcHidePali','pcHideEnglish','pcTranslation'].every(id=>document.querySelectorAll('#'+id).length===1),
      targets,overflow:document.documentElement.scrollWidth-document.documentElement.clientWidth,railOverflow:rail?rail.scrollWidth-rail.clientWidth:null,
-     backgroundContents:!!main.querySelector('.pali-background-mobile-contents')?.getClientRects().length};
+     backgroundContents:!!main.querySelector('.pali-background-mobile-contents')?.getClientRects().length,
+     overflowing:[...main.querySelectorAll('*')].filter(e=>{const b=e.getBoundingClientRect();return b.width&&b.right>innerWidth+2&&!e.closest('table,.pali-table-wrap,.vocab-table-wrap')}).slice(0,8).map(e=>[e.tagName,e.id,e.className?.baseVal||String(e.className),Math.round(e.getBoundingClientRect().right)])};
  })()`;
  for(const path of pages.filter(p=>p!=='/pali/study/')){
+   try{
    await width(1440);await open(path);
    await until(()=>evaluate('!!document.querySelector("body>.wl-rail")'),path+' contextual pane');
    const representative=!path.startsWith('/pali/pericopes/')||path==='/pali/pericopes/'||path.endsWith('/five-hindrances.html');
@@ -82,6 +85,7 @@ try{
      await evaluate("document.querySelector('[data-focus-mode]').click()");
    }
    console.log(path+' PASS desktop and mobile contextual layout');
+   }catch(error){failures.push(path+': '+error.message);console.error(path+' FAILED: '+error.message)}
  }
  // The studio's application owns this rail; check every view, not a second rail.
  await width(1440);await open('/pali/study/');
@@ -96,5 +100,6 @@ try{
    }
    console.log('studio #'+route+' PASS desktop and mobile');
  }
+ assert.deepEqual(failures,[],'All static language layouts must pass');
  console.log('Verified '+(pages.length-1)+' static language pages and '+studioRoutes.length+' studio routes.');
 }finally{socket?.close();chrome.kill();await rm(profile,{recursive:true,force:true}).catch(()=>{});}
