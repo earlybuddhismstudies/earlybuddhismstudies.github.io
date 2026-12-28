@@ -57,12 +57,12 @@ html[data-ebs-night] body.ps-shell.wl-site:not(.ps-focus) :is(aside.wl-rail:not(
 html[data-ebs-night] body.ps-shell>.ps-head.ps-head .ps-logo,html[data-ebs-night] body.ps-shell #ps-nav a[data-page]{color:#e9dfcc!important}
 html[data-ebs-night] body.ps-shell #ps-nav a[data-page]:is(:hover,[aria-current]){color:#e0bb7e!important}
 html[data-ebs-night] body.ps-shell .home-shell .home-hero p:first-of-type{color:#bdb29f!important}
-/* Positive-tone night illustrations: illuminate the actual drawing only.
-   This avoids a grey photographic negative or a lit rectangular sheet.
-   The original image assets are unchanged and day mode remains untouched. */
+/* Night illustrations: crisp warm copper-gold ink on the local dark surface,
+   with the pale paper removed. No grey negative, glow or paper rectangle.
+   Original image assets and day mode are unchanged. */
 html[data-ebs-night] body.ps-shell :is(img.wl-art,img[data-lotus-ink],img[src*="/assets/lotus/"],.dhamma-path img,img.simile-illustration,img.pg-illustration):not(.branch-twig){
  mix-blend-mode:normal!important;opacity:1!important;background:transparent!important;
- filter:url("/assets/lotus-paper.svg?v=night-paper-2#night-paper")!important;
+ filter:url("/assets/lotus-paper.svg?v=night-paper-3#night-paper")!important;
  mask-image:radial-gradient(ellipse farthest-corner at center,#000 58%,#000 72%,transparent 100%)!important;
 }
 @supports(mask-composite:intersect){
