@@ -323,7 +323,8 @@ export function decorate(path,language){
   narrow.addEventListener('change',placeArt);
   placeArt();
  }else if(!conceptLanding&&!body.classList.contains('early-path-hub'))rail.append(artwork(art));
- const guide=link('/project-guide.html','Read the project guide →');
+ const railArrow=home?'':' →';
+ const guide=link('/project-guide.html','Read the project guide'+railArrow);
  if(home){
   rail.append(homeQuote());
   group(rail,'New to EBS?',make('h3','','Where to begin'),make('p','','Find out how the studies connect and how to check the sources.'),guide);
@@ -368,7 +369,7 @@ export function decorate(path,language){
    }
   }
  }
- if(!language)group(rail,'Study Pāli',link('/pali/study/#course','Guided course →'),link('/pali/study/#studio','Sutta Reading →'),link('/pali/vocabulary/','Flashcards →'));
+ if(!language)group(rail,'Study Pāli',link('/pali/study/#course','Guided course'+railArrow),link('/pali/study/#studio','Sutta Reading'+railArrow),link('/pali/vocabulary/','Flashcards'+railArrow));
  if(home){
   const narrow=matchMedia('(max-width:980px)');
   const place=()=>{

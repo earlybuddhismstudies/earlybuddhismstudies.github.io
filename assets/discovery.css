@@ -98,6 +98,7 @@ body.discovery-home :is(
   .home-shell a.discovery-pillar > h3,
   .home-shell a.dhamma-path > span,
   .home-shell a[href]:not(.discovery-pillar,.dhamma-path,blockquote a),
+  .wl-rail .wl-group a[href],
   .wl-quote a[href]
 )::after {
   content:"";
@@ -128,6 +129,7 @@ body.discovery-home .home-shell a.discovery-pillar > h3::after {
     .home-shell a.discovery-pillar:is(:hover,:focus-visible) > h3,
     .home-shell a.dhamma-path:is(:hover,:focus-visible) > span,
     .home-shell a[href]:not(.discovery-pillar,.dhamma-path,blockquote a):is(:hover,:focus-visible),
+    .wl-rail .wl-group a[href]:is(:hover,:focus-visible),
     .wl-quote a[href]:is(:hover,:focus-visible)
   )::after {transform:translateX(3px) rotate(45deg);}
 }
@@ -136,6 +138,7 @@ body.discovery-home .home-shell a.discovery-pillar > h3::after {
     .home-shell a.discovery-pillar > h3,
     .home-shell a.dhamma-path > span,
     .home-shell a[href]:not(.discovery-pillar,.dhamma-path,blockquote a),
+    .wl-rail .wl-group a[href],
     .wl-quote a[href]
   )::after {transition:none;}
 }
