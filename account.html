@@ -12,8 +12,8 @@
 #study-login button{font:inherit;border:1px solid #cdb594;background:#faf4e9;color:#75421d;padding:.5rem .9rem;border-radius:2rem;cursor:pointer;margin:0 .4rem .6rem 0}
 #study-login button[type=submit]{background:#804d24;color:white}
 </style>
-<script defer src="/assets/site-navigation.js?v=reading-size-19"></script>
-<script type="module" src="/assets/research-feedback.mjs?v=reading-size-19"></script></head><body><header>EARLY BUDDHISM STUDIES</header>
+<script defer src="/assets/site-navigation.js?v=content-date-24"></script>
+<script type="module" src="/assets/research-feedback.mjs?v=content-date-24"></script></head><body><header>EARLY BUDDHISM STUDIES</header>
 <main><section id="study-login" data-no-pali-lookup>
 <h1>Study account</h1>
 <p id="account-state" role="status">Connecting to account service…</p>
@@ -52,7 +52,7 @@ if(new URLSearchParams(location.search).get('return')==='private-workspace'){
   }
 }
 try {
-  const {logoutStudyAccount}=await import('/assets/study-account.js?v=reading-size-19');
+  const {logoutStudyAccount}=await import('/assets/study-account.js?v=content-date-24');
   const {getAuth,onAuthStateChanged,signInWithEmailAndPassword,createUserWithEmailAndPassword,sendPasswordResetEmail}=await import('https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js');
   const auth=getAuth();
   import('/assets/community-dashboard.mjs?v=4').then(({mountContributions})=>mountContributions(document.querySelector('#my-contributions'),auth,onAuthStateChanged)).catch(console.warn);
