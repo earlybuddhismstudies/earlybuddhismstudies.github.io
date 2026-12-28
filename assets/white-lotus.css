@@ -451,12 +451,12 @@ body.ps-shell .ts-section > .ts-summary-takeaway {
 
 /* Thematic reading template: an opening synthesis before the full evidence.
    Shared by generated studies, Vinaya chapters and the older source registers. */
-body.ps-shell .ts-summary {
+body.ps-shell.wl-site .ts-section.ts-summary {
   margin-block:clamp(1.7rem,4vw,2.8rem);
   padding-block:clamp(1.2rem,3vw,2rem);
-  border-block:var(--wl-line);
+  border-top:var(--wl-line)!important;border-bottom:var(--wl-line)!important;
 }
-body.ps-shell .ts-summary > h2 {
+body.ps-shell.wl-site .ts-section.ts-summary > h2 {
   font-size:clamp(29px,3vw,38px)!important;
   line-height:1.18!important;font-weight:600!important;
   color:var(--ps-fg)!important;margin:0 0 1.15rem!important;
