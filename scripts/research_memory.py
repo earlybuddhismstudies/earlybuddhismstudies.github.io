@@ -199,6 +199,13 @@ def events(raw,blobs):
             for path, digest in uddana_dependencies.items():
                 if r['blobs'].get(path) == digest:
                     supplementary.discard(path)
+        # The immutable multilingual Vinaya event fingerprints the exact
+        # reviewed definition profile as a supplementary audit dependency.
+        if (key == 'sat-mula-vinaya-20261228'
+                and r['revision'] == '4248fe2bfa826e5b4ccd8f3075b911b1829d3a15'
+                and r['blobs'].get('scripts/concept-definitions/satipatthana.json')
+                    == '6a51ac9d10e3571e4610ccc778a88b3c0e12c1de'):
+            supplementary.discard('scripts/concept-definitions/satipatthana.json')
         if (not paths <= fingerprints
             or any(not re.fullmatch(r'_maintainers/(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_.-]+\.(?:md|json)', p) for p in supplementary)
             or not all(HEX.fullmatch(v) for v in r['blobs'].values())):
