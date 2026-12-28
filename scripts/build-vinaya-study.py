@@ -235,9 +235,9 @@ def render(study: dict, page: dict, number: int) -> str:
 {pagination(study, number)}
     <footer class="ts-foot">EARLY BUDDHISM STUDIES</footer>
   </main>
-  <script type="module" src="/assets/study-account.js?v=path-menu-10"></script>
-  <script defer src="/assets/site-breadcrumb.js?v=path-menu-10"></script>
-  <script defer src="/assets/site-navigation.js?v=path-menu-10"></script>
+  <script type="module" src="/assets/study-account.js?v=dhp-reading-11"></script>
+  <script defer src="/assets/site-breadcrumb.js?v=dhp-reading-11"></script>
+  <script defer src="/assets/site-navigation.js?v=dhp-reading-11"></script>
 </body>
 </html>
 '''
