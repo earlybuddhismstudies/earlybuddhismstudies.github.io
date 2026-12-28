@@ -1,0 +1,33 @@
+// Insert INSIDE match /databases/{database}/documents { ... } in the current Firestore rules.
+// Preserve all existing matches. Audit overlapping recursive matches: rules are ORed.
+match /communitySubmissions/{receipt} {
+  function signedIn() {
+    return request.auth != null;
+  }
+  function validPage(page) {
+    return page is string && page.size() <= 500 &&
+      (page == '' || page.matches('https://earlybuddhismstudies[.]github[.]io/[^?]*')) &&
+      !page.matches('https://earlybuddhismstudies[.]github[.]io/(owner-workspace|account)[.]html.*');
+  }
+  function validSubmission() {
+    let d = request.resource.data;
+    return d.keys().hasOnly(['uid','receipt','category','scope','heading','page','quote','message','createdAt','status']) &&
+      d.keys().hasAll(['uid','receipt','category','scope','heading','page','quote','message','createdAt','status']) &&
+      d.uid == request.auth.uid &&
+      d.receipt == receipt && receipt.matches('[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}') &&
+      d.category in ['question','error','improvement','hypothesis','evidence','pali','technical','other'] &&
+      d.scope in ['page','other','general'] &&
+      d.heading is string && d.heading.size() > 0 && d.heading.size() <= 160 &&
+      validPage(d.page) &&
+      d.quote is string && d.quote.size() <= 400 &&
+      d.message is string && d.message.size() >= 12 && d.message.size() <= 1800 &&
+      (d.scope != 'page' || d.page != '') &&
+      (d.scope == 'page' || d.quote == '') &&
+      (d.scope != 'general' || (d.page == '' && d.heading == 'EBS in general')) &&
+      d.createdAt == request.time && d.status == 'pending';
+  }
+  allow create: if signedIn() && validSubmission();
+  allow get, list: if signedIn() && resource.data.uid == request.auth.uid;
+  // Only maintainers using authenticated Firebase Console/IAM may edit review status or replies.
+  allow update, delete: if false;
+}

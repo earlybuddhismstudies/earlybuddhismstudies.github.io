@@ -1,5 +1,5 @@
-/* EBS Community Contributions: no credentials, no AI calls, native GitHub issue confirmation. */
-import {isReceipt,rememberPrepared} from './community-contributions.mjs?v=1';
+/* EBS Community Contributions: authenticated private inbox; legacy issue formatter retained for existing reports. */
+import {isReceipt} from './community-contributions.mjs?v=1';
 export const ISSUE_ENDPOINT = 'https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/issues/new';
 export const categories = Object.freeze({
   question:'Ask a question', error:'Report an error', improvement:'Suggest an improvement',
@@ -19,7 +19,7 @@ function publicPage(path){
   if(!path||!/^\s*(?:\/[^/]|\/(?:$|[?#])|https:\/\/)/i.test(String(path)))return '';
   try{
     const source=new URL(path,SITE);
-    if(source.origin!==SITE||source.username||source.password||/^\/owner-workspace\.html\/?$/i.test(source.pathname))return '';
+    if(source.origin!==SITE||source.username||source.password||/^\/(?:owner-workspace|account)\.html\/?$/i.test(source.pathname))return '';
     // Keep only a simple public page/section anchor. Never transmit query parameters.
     const hash=/^#[\w.-]{1,120}$/.test(source.hash)?source.hash:'';
     return SITE+source.pathname+hash;
@@ -55,12 +55,22 @@ export function issueLink({category,message,receipt,...context}){
   if(url.length>7000) throw new Error('Please shorten your contribution or selected passage before continuing.');
   return url;
 }
-function mount(){
+// Only explicit public reading context is included; the account is supplied by the backend adapter.
+export function contributionPayload(input){
+  if(!Object.hasOwn(categories,input.category))throw Error('Choose a contribution category.');
+  const message=clean(input.message,1800);
+  if(message.length<12)throw Error('Please write at least 12 characters.');
+  const target=contributionContext(input);
+  if(target.page.length>500)throw Error('The page link is too long. Choose another topic or a shorter link.');
+  if(target.scope==='page'&&!target.page)throw Error('Choose another page or topic, or EBS in general.');
+  return {category:input.category,scope:target.scope,heading:target.heading,page:target.page,quote:target.quote,message};
+}
+export function mountParticipate({loadInbox=()=>import('/assets/community-inbox-cloud.mjs?v=1')}={}){
   const existing=document.getElementById('ebs-feedback');
-  if(existing){if(existing.querySelector('#ef-scope')||existing.querySelector('dialog[open]'))return;existing.remove();}
+  if(existing){if(existing.dataset.accountInbox==='true'||existing.querySelector('dialog[open]'))return;existing.remove();}
   if(document.getElementById('ebs-feedback-launch'))return;
   const sheet=document.createElement('link');sheet.rel='stylesheet';sheet.href='/assets/research-feedback.css?v=3';document.head.append(sheet);
-  const wrap=document.createElement('div');wrap.id='ebs-feedback';wrap.dataset.noPaliLookup='';
+  const wrap=document.createElement('div');wrap.id='ebs-feedback';wrap.dataset.noPaliLookup='';wrap.dataset.accountInbox='true';
   // All HTML below is fixed application markup, never visitor content.
   wrap.innerHTML=`<button id="ebs-feedback-launch" type="button" aria-haspopup="dialog" aria-controls="ebs-feedback-dialog" title="Participate in EBS"><span aria-hidden="true">✎</span><span>Participate</span></button>
 <dialog id="ebs-feedback-dialog" aria-labelledby="ebs-feedback-heading">
@@ -82,36 +92,41 @@ function mount(){
 <label>Type of contribution<select name="category" required><option value="">Choose a type</option></select></label>
 <label>Your contribution<textarea name="message" rows="5" minlength="12" maxlength="1800" required placeholder="Describe what you noticed or would like us to consider. Include references if you have them."></textarea></label>
 <div hidden aria-hidden="true"><label>Leave blank<input name="website" tabindex="-1" autocomplete="off"></label></div>
-<p class="ef-note">Contributions are public on GitHub. Do not include personal or confidential information. A GitHub account is required; you will review and submit your contribution there.</p>
-<div id="ef-tracking"><a href="/account.html#my-contributions">My Contributions &amp; study account</a><p id="ef-account-state" class="ef-note"></p><label hidden id="ef-track-label"><input type="checkbox" name="track" checked> Track this contribution in My Contributions (this device)</label></div>
-<button class="ef-submit" type="submit">Continue to GitHub</button>
+<p class="ef-note">Your contribution is sent privately to the EBS editorial inbox. Please do not include sensitive or confidential information.</p>
+<div id="ef-tracking"><p id="ef-account-state" class="ef-note">Checking your EBS account…</p><a id="ef-signin" href="/account.html" target="_blank" rel="noopener" hidden>Sign in to EBS</a><a href="/account.html#my-contributions">My Contributions</a></div>
+<button class="ef-submit" type="submit" disabled>Send contribution</button>
 <p id="ef-status" role="status" aria-live="polite"></p>
 </form></dialog>`;
   document.body.append(wrap);
   const launch=wrap.querySelector('#ebs-feedback-launch'), dialog=wrap.querySelector('dialog'), form=wrap.querySelector('form');
-  const {category,message,selection,website,track,scope,topic,topicUrl}=form.elements;
+  const {category,message,selection,website,scope,topic,topicUrl}=form.elements;
   const status=wrap.querySelector('#ef-status'), pageLabel=wrap.querySelector('#ef-page'), pagePath=wrap.querySelector('#ef-page-path');
   const current=wrap.querySelector('#ef-current'), other=wrap.querySelector('#ef-other'), general=wrap.querySelector('#ef-general'), quoteDetails=wrap.querySelector('#ef-quote');
   for(const [key,label] of Object.entries(categories)){
     const o=document.createElement('option');o.value=key;o.textContent=label;category.append(o);
   }
-  let earlierSelection='', openedAt=0, lastPrepared=0, account=null, accountStarted=false, accountReady=false, reading=null;
+  let earlierSelection='', openedAt=0, lastSent=0, account=null,inbox=null, accountStarted=false, accountReady=false, reading=null,sending=false,receipt=null,receiptPayload=null,priorUid=null;
   function updateScope(){
     const isPage=scope.value==='page',isOther=scope.value==='other';
     current.hidden=!isPage;other.hidden=!isOther;general.hidden=scope.value!=='general';
     selection.disabled=!isPage;topic.disabled=topicUrl.disabled=!isOther;topic.required=isOther;
   }
   scope.addEventListener('change',updateScope);updateScope();
-  const accountState=wrap.querySelector('#ef-account-state'),trackLabel=wrap.querySelector('#ef-track-label');
+  const accountState=wrap.querySelector('#ef-account-state'),signIn=wrap.querySelector('#ef-signin'),send=wrap.querySelector('.ef-submit');
+  const controls=[scope,topic,topicUrl,category,message,selection];
+  function updateSend(){send.disabled=sending||!accountReady||!account?.currentUser;send.textContent=sending?'Sending…':'Send contribution';}
   function startAccount(){
     if(accountStarted)return;accountStarted=true;accountState.textContent='Checking study account…';
-    import('/assets/account-core.js?v=1').then(({auth,onAuthStateChanged})=>{
-      account=auth;
-      onAuthStateChanged(auth,user=>{
-        accountReady=true;trackLabel.hidden=!user;
-        accountState.textContent=user?'Signed in. Tracking uses a random public receipt, not your account ID.':'Sign in to your EBS study account if you want to track this contribution.';
-      },()=>{accountReady=true;accountState.textContent='Account service unavailable; you can still continue to GitHub.'});
-    }).catch(()=>{accountReady=true;accountState.textContent='Account service unavailable; you can still continue to GitHub.'});
+    loadInbox().then(service=>{
+      inbox=service;account=service.auth;
+      service.onAuthStateChanged(account,user=>{
+        const next=user?.uid??null;
+        if(priorUid&&priorUid!==next){message.value='';selection.value='';topic.value='';topicUrl.value='';receipt=null;receiptPayload=null;if(dialog.open&&!sending)dialog.close();}
+        priorUid=next;accountReady=true;signIn.hidden=!!user;
+        accountState.textContent=user?'Signed in to your EBS account.':'Sign in to your EBS account, then return here to send.';
+        updateSend();
+      },()=>{accountReady=false;accountStarted=false;accountState.textContent='Account service unavailable. Please close and reopen the form to retry.';updateSend()});
+    }).catch(()=>{accountReady=false;accountStarted=false;accountState.textContent='Account service unavailable. Please close and reopen the form to retry.';updateSend()});
   }
   function capture(){
     const s=window.getSelection();
@@ -122,7 +137,7 @@ function mount(){
   }
   launch.addEventListener('pointerdown',()=>{earlierSelection=capture()});
   launch.addEventListener('click',()=>{
-    const selected=capture()||earlierSelection;earlierSelection='';
+    const selected=capture()||earlierSelection;earlierSelection='';if(sending){dialog.showModal();return;}
     const path=location.pathname+location.hash, title=readingTitle(document.title);
     const changed=!reading||reading.path!==path||reading.title!==title;
     if(changed||!message.value.trim()){
@@ -130,6 +145,8 @@ function mount(){
     }else if(selected&&scope.value==='page'){selection.value=selected;}
     reading={path,title};
     const context=contributionContext({path,title});
+    scope.options[0].disabled=!context.page;
+    if(!context.page){scope.value='general';selection.value='';}
     pageLabel.textContent=context.heading;
     pagePath.textContent=context.page?context.page.slice(SITE.length):'';
     quoteDetails.open=!!selection.value;
@@ -138,28 +155,32 @@ function mount(){
   });
   wrap.querySelector('.ef-close').addEventListener('click',()=>dialog.close());
   dialog.addEventListener('close',()=>launch.focus());
-  form.addEventListener('submit',event=>{
+  dialog.addEventListener('cancel',e=>{if(sending)e.preventDefault()});
+  form.addEventListener('submit',async event=>{
     event.preventDefault();
+    if(sending)return;
+    if(!accountReady||!account?.currentUser||!inbox){status.textContent='Sign in to your EBS account first.';return;}
     if(website.value||Date.now()-openedAt<1200){status.textContent='Please review your contribution and try again.';return;}
-    if(Date.now()-lastPrepared<10000){status.textContent='Please wait before preparing another contribution.';return;}
+    if(Date.now()-lastSent<10000){status.textContent='Please wait before sending another contribution.';return;}
+    if(navigator.onLine===false){status.textContent='You are offline. Your message has not been sent.';return;}
     try{
-      const uid=accountReady&&track.checked?account?.currentUser?.uid:null;
-      const receipt=uid&&typeof crypto.randomUUID==='function'?crypto.randomUUID():null;
-      const input={scope:scope.value,category:category.value,message:message.value,selection:selection.value,
-        path:reading?.path,title:reading?.title,topic:topic.value,topicUrl:topicUrl.value,receipt};
-      const target=contributionContext(input),url=issueLink(input);
-      let tracking='';
-      if(receipt){try{rememberPrepared(uid,{receipt,title:target.heading,category:categories[category.value],created:Date.now()});tracking=' The receipt is saved in My Contributions on this device.'}catch{tracking=' Tracking could not be saved on this device; you may follow the public issue by number.'}}
-      else if(!accountReady)tracking=' Study-account tracking was not ready; you may follow the public issue by number.';
-      // User explicitly chooses to open GitHub. Only GitHub can confirm receipt.
-      const link=document.createElement('a');link.href=url;link.target='_blank';link.rel='noopener noreferrer';
-      link.click();lastPrepared=Date.now();
-      status.textContent='Thank you for preparing your contribution. Please select Submit new issue on GitHub to send it for review. Your contribution has not yet been submitted here.'+tracking;
-    }catch(error){status.textContent=error.message;}
+      const payload=contributionPayload({scope:scope.value,category:category.value,message:message.value,selection:selection.value,
+        path:reading?.path,title:reading?.title,topic:topic.value,topicUrl:topicUrl.value});
+      const uid=account.currentUser.uid, encoded=JSON.stringify(payload);
+      if(!receipt||receiptPayload!==encoded){receipt=crypto.randomUUID();receiptPayload=encoded;}
+      sending=true;updateSend();controls.forEach(x=>x.disabled=true);wrap.querySelector('.ef-close').disabled=true;
+      status.textContent='Sending to EBS…';
+      await inbox.submitContribution(uid,receipt,payload);
+      if(account.currentUser?.uid===uid){
+        form.reset();if(scope.options[0].disabled)scope.value='general';updateScope();receipt=null;receiptPayload=null;lastSent=Date.now();
+        status.textContent='Thank you! Your contribution has been received by EBS. You can find it in My Contributions.';
+      }else{status.textContent='The contribution was received. Sign in to the submitting account to see it.';}
+    }catch(error){status.textContent=error?.message||'Your contribution has not been confirmed. Please try again.';}
+    finally{sending=false;controls.forEach(x=>x.disabled=false);updateScope();wrap.querySelector('.ef-close').disabled=false;updateSend();}
   });
 }
 if(typeof document!=='undefined'){
-  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount,{once:true});else mount();
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>mountParticipate(),{once:true});else mountParticipate();
 }
 
 // Every published page already loads this shared entrypoint (coverage checked in CI).

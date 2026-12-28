@@ -5,8 +5,8 @@ import {rememberPrepared} from '/assets/community-contributions.mjs';
 const receipt='9f552e83-18e7-4aeb-bad3-6dd677a429df';
 const user={uid:'local-smoke-fixture'},auth={currentUser:user};
 const issue={number:123,title:'[Community] [hypothesis] Test fixture',body:'EBS receipt: '+receipt,state:'open',comments:2};
-let callback;
-const mockAuth=(a,cb)=>{callback=cb;cb(a.currentUser)};
+const callbacks=[];
+const mockAuth=(a,cb)=>{callbacks.push(cb);cb(a.currentUser)};
 const originalFetch=window.fetch;
 window.fetch=async (url,options)=>{
   if(!String(url).startsWith('https://api.github.com/repos/earlybuddhismstudies/earlybuddhismstudies.github.io/issues'))return originalFetch(url,options);
@@ -18,7 +18,7 @@ function assert(condition,message){if(!condition)throw Error(message)}
 function finish(result,error){document.body.dataset.result=result;const p=document.createElement('p');p.id='test-result';p.textContent=error||result;document.body.append(p)}
 try{
   rememberPrepared(user.uid,{receipt,title:'Prepared fixture',created:Date.now()});
-  mountContributions(document.querySelector('#my-contributions'),auth,mockAuth);
+  mountContributions(document.querySelector('#my-contributions'),auth,mockAuth,{loadInbox:async()=>({listContributions:async()=>[]})});
   for(let i=0;i<80;i++){
     if(document.querySelector('.mc-reply-text'))break;
     await new Promise(resolve=>setTimeout(resolve,25));
@@ -28,7 +28,7 @@ try{
   assert(document.querySelector('.mc-reply-text')?.textContent.includes('Reviewed fixture'),'Editorial response missing');
   assert(!document.querySelector('.mc-reply-text img'),'HTML in public reply must not execute');
   assert(document.querySelector('a[href$="/issues/123"]'),'Follow-up must link to the public issue');
-  auth.currentUser=null;callback(null);
+  auth.currentUser=null;callbacks.forEach(cb=>cb(null));
   assert(document.querySelector('#my-contributions').hidden,'Signed-out dashboard must be hidden');
   assert(!document.querySelector('.mc-card'),'Signed-out account list must be empty');
   localStorage.removeItem('ebs-community-v1:'+user.uid);
