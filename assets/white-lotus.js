@@ -244,6 +244,7 @@ const themeArt = new Map([
  ['/buddhas-world.html', 'A ferry, a village and a bodhi tree evoke the landscape of the discourses']
 ]);
 const suttaArt = new Map([
+ ["dn5","Symbolic White Lotus drawing of cattle and goats grazing freely in open grassland, recalling Kūṭadanta's release of the animals."],
  ["sn46.6","Symbolic White Lotus drawing of a monk seated cross-legged beneath a mature leafy tree, reflecting in solitude."],
 
  ["mn52","Symbolic illustration of a dwelling with open doors, recalling the simile of escape from a burning house."],
