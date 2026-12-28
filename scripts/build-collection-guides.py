@@ -22,7 +22,7 @@ def wrap(title, subtitle, desc, back, eyebrow, toc, body):
 {nav}
 {body}
 <footer class="ts-foot"><a href="/texts/library.html">Early Buddhist Texts</a> · <a href="/texts/sutta-studies.html">Textual Studies</a> · <a href="/project-guide.html#texts">Project Guide</a></footer>
-</main><script type="module" src="/assets/study-account.js?v=open-reading-8"></script><script src="/assets/site-breadcrumb.js?v=open-reading-8"></script><script defer src="/assets/site-navigation.js?v=open-reading-8"></script></body></html>
+</main><script type="module" src="/assets/study-account.js?v=masthead-alphabet-9"></script><script src="/assets/site-breadcrumb.js?v=masthead-alphabet-9"></script><script defer src="/assets/site-navigation.js?v=masthead-alphabet-9"></script></body></html>
 """
 def outputs():
     data=json.loads(DATA.read_text(encoding="utf-8")) 
