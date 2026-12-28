@@ -1,0 +1,82 @@
+{
+  "status": "open",
+  "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+  "primary_corpus": "primary-corpus-v1-fbeb9dd2b41e8c5fa748",
+  "pali_review": "Complete supplied MN 139, MN 21, MN 28 (abbreviation markers retained).",
+  "chinese_review": [
+    {
+      "id": "ma169",
+      "path": "html_text/lzh/sutta/ma/ma169.html",
+      "sha256": "070aced05198af3934a1269fa887fc8aaeb67046acf9c1be06aabb5151f09b55",
+      "review_scope": "T I 701c–703c, entire supplied text"
+    },
+    {
+      "id": "ma193",
+      "path": "html_text/lzh/sutta/ma/ma193.html",
+      "sha256": "8fe66d48da5400fa4470457a808a0fb7b2506081a4d954062d9611d759bb8408",
+      "review_scope": "T I 744a–746a, entire supplied text"
+    },
+    {
+      "id": "ma30",
+      "path": "html_text/lzh/sutta/ma/ma30.html",
+      "sha256": "74d9e5b2006d89bcd945fa258a95304920e3dfc56a94d7a72a1b9ecd7849ee6f",
+      "review_scope": "T I 464b19–467a27, entire supplied text"
+    }
+  ],
+  "relations": [
+    {
+      "seed": "mn139",
+      "targets": {
+        "ma169": "full reviewed",
+        "sht-sutta13": "unavailable original; SHT II 163a p15 A3, Anālayo 2011 vol 2 pp793–796 n174,187,188; secondary locator only",
+        "mn122#3.1": "index segment mismatch: opening group/seclusion vs MN139:13.22 sensual happiness; not counted as exact verse match",
+        "mn13#7.1-#15.1": "resembling pleasure analysis; further direct passage alignment open",
+        "mn14#6.1-#14.1": "resembling pleasure analysis; further direct passage alignment open"
+      }
+    },
+    {
+      "seed": "mn21",
+      "targets": {
+        "ma193": "full reviewed",
+        "ea50.8": "related opening, previously reviewed; not saw narrative",
+        "mn28#9.1": "direct quotation reviewed",
+        "mn28#24.1": "repetition reviewed"
+      }
+    },
+    {
+      "seed": "mn28",
+      "targets": {
+        "ma30": "full reviewed",
+        "mn21#20.1": "quoted saw passage reviewed",
+        "mn28#24.1": "internal repetition",
+        "kv22.8": "later mention, excluded as doctrinal evidence"
+      }
+    },
+    {
+      "seed": "mn61",
+      "targets": {
+        "ma14": "prior review reused",
+        "d3#cha215a": "prior review reused",
+        "sht-sutta49": "SHT V 1117 prior partial fragment review reused",
+        "t1442.24": "prior review: actual juan25 T XXIII760b16–761b17; catalogue locator mismatch",
+        "t211.31": "prior Rāhula episode targeted review",
+        "t212.14": "materialized but title 利養品; lexical screening did not locate relevant episode; not reviewed",
+        "t1509.13": "later carrier, not directly read"
+      }
+    },
+    {
+      "seed": "an5.167",
+      "targets": {
+        "sa497": "prior full review reused"
+      }
+    }
+  ],
+  "secondary_leads": [
+    "MN139: Anālayo 2011 vol 2 pp 793–796; Śamathadeva D4094 ju46a5–46b2/Q5595 tu50a2–7, T1558 XXIX 11b5, T1559 XXIX 171a24; not directly read; later carriers are not doctrinal authorities"
+  ],
+  "limits": [
+    "No full thematic occurrence-family closure",
+    "Additional non-indexed textual leads may exist",
+    "No publication readiness claim"
+  ]
+}
