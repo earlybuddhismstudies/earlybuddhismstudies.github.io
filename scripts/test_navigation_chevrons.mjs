@@ -256,12 +256,23 @@ try{
          const contextEntry=document.querySelector('#km-detail').innerText.includes('No dedicated Concept Study')&&document.querySelector('#km-detail a[href*="sn12.2/pli/ms#12.2"]');
          change(route,'renewed-existence');change(concept,'bhava');
          const fieldSeed=graph.querySelectorAll('button[data-type="support"]').length===3&&document.querySelectorAll('#km-route-view .km-route-arrow').length===0;
+         change(route,'ethics-full');change(concept,'yathabhutananadassana');
+         const full=document.querySelectorAll('#km-route-view button').length===10&&[...document.querySelectorAll('#km-route-view button')].some(b=>b.textContent==='Nibbidā–virāga')&&![...document.querySelectorAll('#km-route-view button')].some(b=>b.textContent==='Nibbidā');
+         change(route,'ethics-an11');
+         const an11=document.querySelectorAll('#km-route-view button').length===11&&![...document.querySelectorAll('#km-route-view button')].some(b=>b.textContent==='Vimutti');
+         change(route,'ethics-ma43');change(concept,'viraga');
+         graph.querySelector('button[data-edge="viraga-vimutti"]').click();
+         const ma43=document.querySelectorAll('#km-route-view button').length===12&&document.querySelector('#km-evidence').innerText.includes('485c08–10')&&document.querySelector('#km-evidence').innerText.includes('liberation');
+         change(route,'supporting-conditions');change(concept,'dukkha');
+         const upanisa=document.querySelectorAll('#km-route-view button').length===23&&graph.querySelector('button[data-edge="dukkha-saddha"]')&&graph.querySelector('button[data-edge="jati-dukkha"]')&&![...document.querySelectorAll('#km-route-view button')].some(b=>b.textContent==='Jarāmaraṇa');
+         change(concept,'yathabhutananadassana');
+         const longFit=[...document.querySelectorAll("#km-route-view button,#km-map button")].every(e=>{const r=e.getBoundingClientRect();return r.left>=-1&&r.right<=innerWidth+1&&e.scrollWidth<=e.clientWidth+3});
          change(route,'all');change(concept,'pamojja');
          const controls=[...document.querySelectorAll('#km-app select,#km-app button')].filter(e=>e.getClientRects().length);
          const fit=controls.every(e=>{const r=e.getBoundingClientRect();return r.left>=-1&&r.right<=innerWidth+1&&e.scrollWidth<=e.clientWidth+3});
-         return {all,chain,selected,ethics,evidence,definition,wisdom,deepLink,branchCount,networkArrows,branchEvidence,isolated,supports,awakening,arising,cessation,cessationFit,cessationEvidence,contextEntry:!!contextEntry,fieldSeed,fit,overflow:document.documentElement.scrollWidth>innerWidth+1};
+         return {all,chain,selected,ethics,evidence,definition,wisdom,deepLink,branchCount,networkArrows,branchEvidence,isolated,supports,awakening,arising,cessation,cessationFit,cessationEvidence,contextEntry:!!contextEntry,fieldSeed,full,an11,ma43,upanisa:!!upanisa,longFit,fit,overflow:document.documentElement.scrollWidth>innerWidth+1};
        })()`);
-       assert.ok(map.all===4&&map.chain===7&&map.selected==='sila'&&map.ethics===1&&map.evidence&&map.definition==='/study/sila/index.html#definitions'&&map.wisdom==='panna'&&map.deepLink==='panna'&&map.branchCount===2&&map.networkArrows===0&&map.branchEvidence&&map.isolated&&map.supports===3&&map.awakening&&map.arising&&map.cessation&&map.cessationFit&&map.cessationEvidence&&map.contextEntry&&map.fieldSeed&&map.fit&&!map.overflow,path+' interactive graph '+JSON.stringify(map));
+       assert.ok(map.all===5&&map.chain===7&&map.selected==='sila'&&map.ethics===1&&map.evidence&&map.definition==='/study/sila/index.html#definitions'&&map.wisdom==='panna'&&map.deepLink==='panna'&&map.branchCount===2&&map.networkArrows===0&&map.branchEvidence&&map.isolated&&map.supports===3&&map.awakening&&map.arising&&map.cessation&&map.cessationFit&&map.cessationEvidence&&map.contextEntry&&map.fieldSeed&&map.full&&map.an11&&map.ma43&&map.upanisa&&map.longFit&&map.fit&&!map.overflow,path+' interactive graph '+JSON.stringify(map));
        console.log(path+' '+width+'px PASS: relationships, routes, definition, sources, deep link and viewport');
      }
      if(path==='/texts/sutta-studies.html'){
