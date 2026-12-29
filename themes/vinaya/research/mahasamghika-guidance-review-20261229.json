@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "title": "Mahāsāṃghika guidance: choosing a teacher and cultivating wholesome qualities",
+  "date": "2026-12-29",
+  "status": "open",
+  "stage": "bounded primary-source research checkpoint; reader integration and final review outstanding",
+  "retrieval": {
+    "ebs_revision_at_checkpoint": "f5a68803a98c721e7fee2099d9856a8776ec6dcb",
+    "consulted": [
+      "themes/vinaya/content/community-and-seclusion.html",
+      "themes/vinaya/research/guidance-comparison-review.json",
+      "themes/vinaya/study.json",
+      "_research-memory/primary-sources.json",
+      "_research-memory/research-gateway.md"
+    ],
+    "gap": "Prior guidance comparison explicitly left lzh-mg-bu-pn1 and lzh-mg-bu-pn5 unreviewed. Selected Mahāsāṃghika original wording was required to test the relationship between dependence, actual mental cultivation, and choice of teacher.",
+    "method": "Current EBS source registry and previous bounded review consulted first. Accessed exact registry-pinned originals through GitHub connector, not general discovery/web search. The local current gateway/archive was not materialized in this session; no SHA-256 verification against the archive is claimed. Pinned file paths and commit references identify the editions. No raw local-only texts are redistributed.",
+    "scholarship": "Anālayo, A Comparative Study of the Majjhima-nikāya, vol. 1, pp. 132–134, notes 165–172 in the founder's supplied PDF, read for MN 17 witness identification and comparative context. Direct readings below are independent of his translations and claims.",
+    "external_general_search": false
+  },
+  "sources": [
+    {
+      "id": "lzh-mg-bu-pn5",
+      "tradition": "Mahāsāṃghika",
+      "edition": "T 1425, T XXII; Chinese Taishō text from CBETA prepared for SuttaCentral",
+      "source_url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/vinaya/lzh-mg-bu-pn/lzh-mg-bu-pn5.html",
+      "status": "complete selected sc2–4 read",
+      "units": [
+        {
+          "unit": "sc2",
+          "range": "T XXII 457b04–24",
+          "scope": "complete preceding medicine rule, ending with heading for preceptor/teacher/pupil duties"
+        },
+        {
+          "unit": "sc3",
+          "range": "457b25–460a28",
+          "scope": "complete unit across teacher eligibility, establishment of dependence, teacher types, four material/teaching cases, suppression of roots, reciprocal duties, limits of obedience, and ordinary activity including walking and sitting meditation"
+        },
+        {
+          "unit": "sc4",
+          "range": "460b07–460c10",
+          "scope": "complete subsequent unit, including termination and release from dependence, teacher qualification, and adjacent novice ordination formulas"
+        }
+      ],
+      "screening": "Whole file searched for selected Chinese dependence, years, forest, quiet and meditation vocabulary; unreviewed remainder not a complete reading."
+    },
+    {
+      "id": "lzh-mg-bu-pn1",
+      "source_url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/vinaya/lzh-mg-bu-pn/lzh-mg-bu-pn1.html",
+      "status": "literal screening only",
+      "scope": "Selected dependence, years, forest, quiet and meditation terms screened in retrieved file; no complete passage or operative provision comparison claimed."
+    },
+    {
+      "id": "mn17",
+      "source_url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/mn/mn17_root-pli-ms.json",
+      "status": "complete received original file read",
+      "scope": "1.1–26.10, retaining the abbreviations of 7–22, forest and person cases in full."
+    },
+    {
+      "id": "ma107",
+      "source_url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ma/ma107.html",
+      "status": "complete received original discourse read",
+      "scope": "T I 596c26–597c09, including four cases and abbreviated extension to other settings."
+    },
+    {
+      "id": "ma108",
+      "source_url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ma/ma108.html",
+      "status": "complete received original discourse read",
+      "scope": "T I 597c12–598b05, including four cases and abbreviated extension to other settings."
+    },
+    {
+      "id": "an9.6",
+      "source_url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an9/an9.6_root-pli-ms.json",
+      "status": "complete received original file read",
+      "scope": "1.1–11.11; speaker Sāriputta, four cases for persons, and binary criteria for robes, food, lodgings and settlements."
+    }
+  ],
+  "findings": [
+    {
+      "id": "mg-teacher-self-training",
+      "evidence": "explicit selected unit",
+      "refs": [
+        "T 1425, T XXII 457c03–10",
+        "457c10–24",
+        "458a03–10"
+      ],
+      "finding": "A one-rains monk attempting to train a newly admitted pupil is rebuked with the principle that one who has not tamed, trained, rescued or liberated oneself cannot do so for others. A ten-rains threshold is laid down; the next narrative explains why years alone are insufficient, listing ethical, collectedness and wisdom training, learning, disciplinary competence, care and aid. A lower formulation permits a ten-rains monk knowing the two disciplinary collections. The dependence-provider rule also invokes the tenfold qualifications.",
+      "limit": "Do not infer that every legally eligible preceptor is an arahant from the narrative's liberation language; preserve the actual differently formulated operative criteria. The mention of Abhidharma is a feature of the received text, not the doctrinal basis of this study."
+    },
+    {
+      "id": "mg-teacher-actual-benefit",
+      "evidence": "explicit selected unit",
+      "refs": [
+        "T XXII 458a14–27",
+        "458a28–b02"
+      ],
+      "finding": "Four teacher types for dependence are evaluated using material requisites and capacity to teach the renunciant's goal. Without either, leave without asking; with support but no such teaching, ask before leaving; with teaching but scarce requisites, stay even through hardship; with both, stay even if dismissed. The subsequent comparison ranks the teacher who expounds Dhamma well to remove craving, ill will and delusion highest, with an explicit cream/butter/ghee analogy. A list of four kinds of teacher also names a teacher in a quiet place (458a13–14).",
+      "limit": "The core criteria are the teacher's capacity and purpose, not evidence that every pupil has already abandoned the three roots, nor authorization for an unqualified monk to live independently. Quiet-place teacher is not itself a forest exception."
+    },
+    {
+      "id": "mg-reciprocal-accountability",
+      "evidence": "explicit selected unit",
+      "refs": [
+        "T XXII 458b03–458c26",
+        "458c27–459a10",
+        "459a23–29"
+      ],
+      "finding": "The teacher has duties to correct misconduct, unsuitable company, wrong views, legal problems, illness and dangers. Pupils are likewise to admonish teachers gently and help correct their offenses and wrong views. A rejected correction can justify leaving the preceptor or ending the particular dependence on a teacher and seeking another. The pupil is to carry out lawful requests, but is to gently decline an unlawful one.",
+      "limit": "The transmitted disciplinary mechanics must remain distinct from a general claim of modern organizational or hierarchical freedom. A change of teacher is not an end to all required dependence."
+    },
+    {
+      "id": "mg-meditation-during-dependence",
+      "evidence": "explicit selected unit",
+      "refs": [
+        "T XXII 460a06–08",
+        "460a09–17",
+        "460a17–28"
+      ],
+      "finding": "A pupil informs the teacher before going beyond the monastery boundary distance, and tells the teacher the location of walking or sitting meditation. In a separate large-gift discussion the teacher directs the conscientious pupil to retain useful material for medicine and to be able to meditate, recite discourses and practise the path. Another departure case distinguishes dislike of hard communal work and study from a genuine lack of teaching; the latter can be addressed by arranging instruction by another learned monk.",
+      "limit": "The locational notification is not a requirement to receive minute-by-minute meditation instruction. The passage names activities, not a specific technique, solitude duration, or attainment. Meditative training takes place before dependence ends."
+    },
+    {
+      "id": "mg-release-competence",
+      "evidence": "explicit selected unit",
+      "refs": [
+        "T XXII 460b07–24",
+        "especially 460b15–23"
+      ],
+      "finding": "The narrative distinguishes crossing a boundary temporarily from losing dependence. A series of terminating events includes death, leaving ordained life, suspension, or an overnight stay outside the boundary. Five completed rains with good knowledge of Dhamma and Vinaya permit release; inability to stand independently and establish others with lack of knowledge is grounds for lifelong dependence. Ten completed rains, competence and ability to stand and establish another permit receiving a dependent.",
+      "limit": "Termination of an arrangement, legal independence, readiness for teaching, and awakening are distinct. No clearly corresponding forest exception in the selected sc3–4 operative units; absence throughout T 1425 is not inferred."
+    },
+    {
+      "id": "mn17-ma107-ma108-conditional-environment",
+      "evidence": "bounded cross-discourse comparison",
+      "refs": [
+        "MN 17:3–6, 23–26",
+        "MĀ 107 T I 596c28–597c08",
+        "MĀ 108 T I 597c14–598b04"
+      ],
+      "finding": "All three versions compare actual spiritual progress and ease of material requisites in four cases. Lack of progress warrants departure despite comfort; progress warrants remaining despite difficulty; progress with ease supports lifelong residence. MN 17 describes the arising of mindfulness, collectedness, exhaustion of influxes and unsurpassed security from bondage; MĀ 107 explicitly includes liberation and realization of nirvāṇa in its wording; MĀ 108 uses a compressed renunciant-goal formula. Pāli extends to settlements, city, country and in full to a person; Chinese versions abbreviate their application to cemetery, settlements and person. The case order differs: the two Chinese versions place non-progress/ease first.",
+      "limit": "MN 17's person is not expressly a formal Vinaya dependence teacher. The MĀ opening ideal in each case and repeated retrospective evaluation are preserved, not treated as identical to the Pāli structure. This is a comparable evaluative pattern, not proof of direct literary borrowing or independence."
+    },
+    {
+      "id": "an9.6-ethical-criterion",
+      "evidence": "explicit Pāli discourse",
+      "refs": [
+        "AN 9.6:3.4–6.4",
+        "7.4–11.7"
+      ],
+      "finding": "Sāriputta evaluates association with a person by increase/decrease of unskillful and skillful qualities, ease of requisites, and fulfillment through cultivation of the renunciant purpose. He extends the skillful/unskillful criterion to requisites and environments. This directly complements Mahāsāṃghika's teacher-quality criterion and MN 17's spiritual-progress criterion.",
+      "limit": "These are complementary formulations, not identical technical Vinaya standards. No direct Pāli/Chinese or Sanskrit parallel collation of AN 9.6 is claimed."
+    }
+  ],
+  "synthesis": "The fifth Vinaya tradition now adds specific direct evidence that dependence provides more than institutional service: teaching should help remove craving, ill will and delusion; the dependent pupil also walks and sits in meditation. Sīla and actual mental cultivation need not be mutually exclusive chronological phases. Multiple received formulations prioritize the spiritual purpose of residence above comfort while taking material supports into account. The selected unit provides no evidence that proper conduct alone guarantees a numbered jhāna, nor a uniform trajectory from communal life to forest life.",
+  "outstanding": [
+    "Mūlasarvāstivāda Chinese and Tibetan dependence provisions and exact matching Sanskrit witnesses remain to locate and verify; existing Sanskrit kd1 was only screened in the earlier report.",
+    "Sarvāstivāda and Mahāsāṃghika forest-dependence exceptions elsewhere remain open; the latter pn1 was only screened this time.",
+    "SHT VI 1304 (p. 74), identified by Anālayo p. 133 n. 166 as a fragmentary MN 17 parallel, was not retrieved or read; EĀ 45.3 (T II 771c18 ff.), a related partial comparison, likewise remains unreviewed. Do not claim all MN 17 or AN 9.6 parallels reviewed.",
+    "Check EBS parallel/variant archive and exact source links/edition context before claiming complete textual review; diagnose any current gateway access limitations.",
+    "Integrate in a separate reader-drafting/publication pass: community-and-seclusion (teacher quality, reciprocal responsibility, meditation during dependence, competence table), overview/findings, source-context audit, relevant research findings JH-12 and ethical purification studies, Viveka and Going Forth chapters after actual dependency check. No narrative changes inferred automatically. Consider a separate textual study on MN 17 and AN 9.6 after remaining witnesses."
+  ],
+  "review": {
+    "primary_texts": "Direct AI-assisted reading of the specified received units and discourse files; no independent expert review.",
+    "publication": "Research checkpoint only. No reader pages, study dates, or research-memory event ledger modified in this pass."
+  }
+}
