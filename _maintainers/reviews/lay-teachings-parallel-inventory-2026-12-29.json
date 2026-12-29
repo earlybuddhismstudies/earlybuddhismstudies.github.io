@@ -13,10 +13,10 @@
     "resembling": 169
   },
   "status_counts": {
-    "open": 914,
+    "open": 907,
     "full-received-bodies-reviewed": 94,
-    "related-full-bodies-reviewed": 38,
-    "exact-connected-passages-reviewed": 63,
+    "related-full-bodies-reviewed": 43,
+    "exact-connected-passages-reviewed": 65,
     "locator-mismatch-reviewed": 5,
     "reused-complete-ebs-review": 22,
     "contrasting-connected-passage-reviewed": 2,
@@ -515,7 +515,10 @@
       "dn9",
       "dn17",
       "dn18",
-      "dn14"
+      "dn14",
+      "mn26",
+      "sn12.65",
+      "sn6.1"
     ],
     "pali_targeted": [
       "dn33:2.2.110–119",
@@ -639,7 +642,8 @@
       "ea48.4",
       "t2",
       "t3",
-      "t4"
+      "t4",
+      "sa287"
     ],
     "unlocated_priority": [
       "sht-sutta43",
@@ -953,6 +957,25 @@
         "source_blob": "b2154868f4f22aa6375df5d2c270a5c3cae0a7b6",
         "source_path": "sc-data html_text/san/sutta/sf/sf36.html at 9bb38e61575182ffecc36158a3a49655cdc4a6c5",
         "limits": "Composite reconstructed Sanskrit edition; not all individual fragments have been checked. First pair's destruction of influxes reported without separately narrated Dhamma eye or explicit ordination timing; retrospective going forth. Group explicitly goes forth before instruction."
+      },
+      {
+        "id": "sf30",
+        "status": "targeted-printed-article-transcriptions-reviewed",
+        "locator": "Fukita 1985 pp.547–548, §4f.1–4g.1; SHT 685 fol.97V 3–7 and SHT 399 fol.122V 3–6",
+        "url": "https://doi.org/10.4259/ibk.33.547",
+        "limits": "Reviewed article's printed Sanskrit; partially restored with Vinaya/Tibetan comparisons not independently inspected. Exceptional maternal sexual abstinence, not ordinary lay celibacy."
+      },
+      {
+        "id": "sht-sutta1:edition-targeted",
+        "status": "selected-printed-edition-transcriptions-reviewed",
+        "locator": "Fukita 2003 pp.146–151, 173, 177–180; SHT399 fol.145V/R (53–54), SHT685 fols.114R/115V (170–171), SHT2033 R (186.3–4), Hoernle 149/Add.62 R (202.4–6)",
+        "limits": "Printed transcriptions and apparatus, not manuscript photographs. āsravakṣayam verse and retrospective ordination; exact first-pair chronology unresolved. 2003 edition p.180 identifies SHT768 V, SHT603/593 and SHT604 as misattributions. Remaining original components open."
+      },
+      {
+        "id": "uf10",
+        "status": "catalogue-coverage-identified-original-open",
+        "locator": "Catalogue of Old Uyghur Manuscripts and Blockprints in Serindia Collection p.1 entry 0002 SI 1837 verso (Kr IV/298), 21 lines mixed Uyghur/Chinese, DĀ 1 T I 5a22–6b07; Shōgaito 1998 pp.374–378",
+        "limits": "Catalogue compared with pinned DĀ 1; direct Old Uyghur text/facsimile not inspected. Earlier life and ageing encounter; no first instruction. Additional catalogue-only leads SI 3858 verso and Or. 8212/1689(A)."
       }
     ],
     "third_pass_chinese_source_blobs": {
@@ -1310,6 +1333,17 @@
     },
     "sixteenth_pass_sanskrit_targeted_source_blobs": {
       "sf36": "b2154868f4f22aa6375df5d2c270a5c3cae0a7b6"
+    },
+    "seventeenth_pass_pali_source_blobs": {
+      "mn26": "13c55a047999949e081742fa770cffb971acf12b",
+      "sn12.65": "a58db149a44d813552ec0b9851adce3a1bbc34d1",
+      "sn6.1": "678289606eb3aaff1e6662774921fab3cfe6a878"
+    },
+    "seventeenth_pass_chinese_source_blobs": {
+      "sa287": "6a3ef7db4125c2b5d6acd0860618e97d35011779"
+    },
+    "seventeenth_pass_chinese_editions": {
+      "sa287": "T II 80b25–81a09"
     }
   },
   "relations": [
@@ -8499,7 +8533,8 @@
           "dn14#3.1.1-#3.7.17"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Direct comparison DN14:3.1–7 with complete SN6.1, variation in Brahmā designation, verse order."
     },
     {
       "type": "full",
@@ -9565,7 +9600,7 @@
         ]
       ],
       "status": "open",
-      "note": "Catalogue identifies SHT 3, 768, 685 (94–119V), 690, 916, 165.41, 412.34, 1592, 2009, 2032, 2033, 2034, 2172, 2446 and 2995; targeted reconstructed SF36 is recorded separately. Individual components remain unreviewed."
+      "note": "Fukita 2003 critical printed edition pp.146–151, 173, 177–180: SHT399, SHT685, SHT2033 and Hoernle 149/Add.62 targeted passages checked in printed transcription, no photo reading. SHT768 V (side116), SHT603/593 and SHT604 identified as misattributed at p.180. SHT399 is also a base component; SHT652 and g3 in recension II. Remaining components open; catalogue enumeration is not independent witness count."
     },
     {
       "type": "full",
@@ -9645,7 +9680,7 @@
         ]
       ],
       "status": "open",
-      "note": "Catalogue identification: Shōgaito 1998, Three Fragments of Uighur Āgama, in Laut/Ölmez (eds), Bahşi Ögdisi, pp.375–378. Original fragment not located for direct inspection."
+      "note": "SI 1837 verso (Kr IV/298), catalogue p.1 entry 0002; DĀ1 T I 5a22–6b07. Earlier prince/ageing, not first teaching. Shōgaito 1998 pp.374–378. Original text/facsimile not inspected; open."
     },
     {
       "type": "full",
@@ -21093,7 +21128,8 @@
           "dn14#3.1.1-#3.7.17"
         ]
       ],
-      "status": "open"
+      "status": "related-full-bodies-reviewed",
+      "note": "Direct comparison with complete MN26, especially 19–21; related rather than whole-discourse parallel."
     },
     {
       "type": "resembling",
@@ -21300,7 +21336,8 @@
           "dn14"
         ]
       ],
-      "status": "open"
+      "status": "related-full-bodies-reviewed",
+      "note": "Complete MN26; compare DN14:3.1–7 and MN26:19–21, with contrasted first audience and monastic ending."
     },
     {
       "type": "resembling",
@@ -21315,7 +21352,8 @@
           "dn14"
         ]
       ],
-      "status": "open"
+      "status": "related-full-bodies-reviewed",
+      "note": "DĀ/DN ancient-path comparison; complete SĀ287 T II 80b25–81a09. Explicit fourfold community; arising stops at consciousness, cessation extends to ignorance."
     },
     {
       "type": "resembling",
@@ -21429,7 +21467,8 @@
           "dn14"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Fukita 1985 pp.547–548, §4f.1–4g.1 printed transcription of SHT685 and SHT399; compare DN14:1.18–19, SF36 segments58–59 and T2 153a14–22. Targeted restoration, not complete independent manuscript."
     },
     {
       "type": "resembling",
@@ -21563,7 +21602,8 @@
           "dn14"
         ]
       ],
-      "status": "open"
+      "status": "related-full-bodies-reviewed",
+      "note": "Complete SN12.65; compare DN14:2.18–22 and SĀ287; SN12.65:8.24 explicit fourfold audience."
     },
     {
       "type": "resembling",
@@ -21578,7 +21618,8 @@
           "dn14"
         ]
       ],
-      "status": "open"
+      "status": "related-full-bodies-reviewed",
+      "note": "Complete SN6.1; compare DN14:3.1–7 reluctance, Brahmā request, lotus image, verse placement."
     },
     {
       "type": "resembling",
@@ -23370,5 +23411,5 @@
       "note": "Deva visit/verses vs illness/recovery."
     }
   ],
-  "scope_note": "Initial 99 seed / 1147 pair checkpoint expanded to current 109 seed / 1154 pair scope after simultaneous EBS updates to LA-012, LA-013, LA-021 and LA-022. Earlier dispositions retained. Selected-passage reviews in those entries are not counted as full-witness dispositions in this inventory. Fourth batch retains the 109-seed pinned relation scope; newly inspected non-indexed comparators and later quotations are separately recorded, and MN54/MĀ203 disposition is updated. SHT catalogue entries are still open despite identification of components. Fifth batch retains the frozen 109-seed/1,154 relation universe: 15 new complete Pāli and eight new complete received Chinese bodies (including comparators); selected DN33 and Jātaka verses kept separate. Source-specific related and exact-anchored dispositions reflect inspected material, not separate independent witnesses. AN4.62 and AN5.177 have no indexed exact direct relations within this universe, not proof of no parallel. Sixteenth batch keeps the 109-seed/1,154 relation universe: one additional complete Pāli and five additional complete received Chinese bodies; one targeted reconstructed Sanskrit edition comparison. The shorter Chinese witnesses are complete as received but do not cover the first teaching. Individual SHT-sutta1 components and UF10 remain open."
+  "scope_note": "Initial 99 seed / 1147 pair checkpoint expanded to current 109 seed / 1154 pair scope after simultaneous EBS updates to LA-012, LA-013, LA-021 and LA-022. Earlier dispositions retained. Selected-passage reviews in those entries are not counted as full-witness dispositions in this inventory. Fourth batch retains the 109-seed pinned relation scope; newly inspected non-indexed comparators and later quotations are separately recorded, and MN54/MĀ203 disposition is updated. SHT catalogue entries are still open despite identification of components. Fifth batch retains the frozen 109-seed/1,154 relation universe: 15 new complete Pāli and eight new complete received Chinese bodies (including comparators); selected DN33 and Jātaka verses kept separate. Source-specific related and exact-anchored dispositions reflect inspected material, not separate independent witnesses. AN4.62 and AN5.177 have no indexed exact direct relations within this universe, not proof of no parallel. Sixteenth batch keeps the 109-seed/1,154 relation universe: one additional complete Pāli and five additional complete received Chinese bodies; one targeted reconstructed Sanskrit edition comparison. The shorter Chinese witnesses are complete as received but do not cover the first teaching. Individual SHT-sutta1 components and UF10 remain open. Seventeenth batch retains the frozen 109-seed/1,154 relation universe: three new Pāli and one new Chinese complete received bodies; seven additional dispositions including targeted printed SF30 article. SHT-sutta1 and UF10 remain open after edition-level and catalogue checks respectively. No claim to full manuscript review."
 }
