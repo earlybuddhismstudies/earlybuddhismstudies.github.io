@@ -8,6 +8,7 @@ on:
       - '**.mjs'
       - '**.json'
       - 'scripts/check_translation_policy.py'
+      - 'scripts/check_bilingual_content.py'
       - 'scripts/test_translation_policy.py'
       - '.github/workflows/translation-quality.yml'
   pull_request:
@@ -17,6 +18,7 @@ on:
       - '**.mjs'
       - '**.json'
       - 'scripts/check_translation_policy.py'
+      - 'scripts/check_bilingual_content.py'
       - 'scripts/test_translation_policy.py'
       - '.github/workflows/translation-quality.yml'
 permissions:
@@ -48,11 +50,16 @@ jobs:
             args+=(--against "$BASE_SHA")
           fi
           python3 scripts/check_translation_policy.py "${args[@]}" --report "$RUNNER_TEMP/translation-quality/report.json"
+      - name: Inventory the gradual Swedish edition
+        if: always()
+        run: |
+          mkdir -p "$RUNNER_TEMP/translation-quality"
+          python3 scripts/check_bilingual_content.py --report-only --json > "$RUNNER_TEMP/translation-quality/bilingual-inventory.json"
       - name: Retain the current migration queue
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: ebs-translation-inventory
-          path: ${{ runner.temp }}/translation-quality/report.json
+          path: ${{ runner.temp }}/translation-quality/
           retention-days: 7
           if-no-files-found: warn

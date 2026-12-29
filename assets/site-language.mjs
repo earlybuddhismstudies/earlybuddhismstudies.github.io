@@ -1,0 +1,196 @@
+// One English/Swedish preference for EBS. Public reader only; no external translation API.
+const KEY = 'ebs.reader.language';
+const valid = value => value === 'en' || value === 'sv';
+const currentPath = () => location.pathname.replace(/\/index\.html$/, '/');
+function readPreference() {
+  const requested = new URLSearchParams(location.search).get('lang');
+  if (valid(requested)) { try { localStorage.setItem(KEY, requested); } catch {} return requested; }
+  try { const saved = localStorage.getItem(KEY); if (valid(saved)) return saved; } catch {}
+  return 'en';
+}
+const ui = {
+  'Home':'Startsida','Dhamma Studies':'Dhammastudier','The Early Buddhist Path':'Den tidiga buddhistiska vägen',
+  'Concept Studies':'Begreppsstudier','Textual Studies':'Textstudier','Thematic Studies':'Tematiska studier',
+  'Research Findings':'Forskningsresultat','Dhamma Knowledge Map':'Dhammans kunskapskarta',
+  'Texts & History':'Texter och historia','Early Buddhist Texts':'Tidiga buddhistiska texter',
+  'History of Early Buddhism':'Den tidiga buddhismens historia','Comparative Studies':'Jämförande studier',
+  'Reading & Inspiration':'Läsning och inspiration','Voices of Awakening':'Uppvaknandets röster',
+  'Similes & Metaphors':'Liknelser och metaforer','Sutta Quotations':'Citat ur suttorna',
+  'Pāli Language Studies':'Studier i pāli','Overview':'Översikt','Guided Course':'Guidad kurs',
+  'Sutta Reading':'Läs suttor','About Pāli':'Om pāli','Project':'Projektet','Project Guide':'Projektguide',
+  'About EBS':'Om EBS','Study resources':'Studieresurser','More Pāli tools':'Fler pāliverktyg',
+  'My studies':'Mina studier','My Pāli Studies':'Mina pālistudier','My knowledge':'Mina kunskaper',
+  'Reading readiness':'Läsberedskap','Texts':'Texter','Reading trainer':'Lästräning',
+  'Pericopes & Formulas':'Textavsnitt och formler','Language':'Språk','Alphabet':'Alfabetet',
+  'Personal vocabulary':'Personligt ordförråd','Grammar':'Grammatik','Inflections':'Böjningsformer',
+  'Practice':'Övning','Flashcards':'Minneskort','Sentence builder':'Bygg meningar','Translation':'Översättning',
+  'Listening':'Hörförståelse','Search EBS':'Sök i EBS','All EBS':'Hela EBS','This page':'Denna sida',
+  'Search the site':'Sök på webbplatsen','Search':'Sök','Explore EBS':'Utforska EBS',
+  'Main site navigation':'Huvudmeny','Search scope':'Sökområde','Study menu':'Studiemeny',
+  'Close menu':'Stäng menyn','Focus mode':'Fokusläge','Study account':'Studiekonto',
+  'Search Early Buddhism Studies':'Sök i Early Buddhism Studies'
+};
+const norm = value => value.replace(/\s+/gu, ' ').trim();
+const originalText = new Map(), originalAttrs = new Map();
+const originalTitle = document.title, originalLang = document.documentElement.lang || 'en';
+let lang = readPreference(), page = null, loading = null, pageLoaded = false, buttonGroup, statusNote;
+const exclusions = 'script,style,svg,[lang]:not([lang="en"]):not([lang="sv"]),[data-ebs-language-status],.wl-quote,.ebs-language-switch';
+function translate(root, strings, seen) {
+  if (!root) return;
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+  let node;
+  while ((node = walker.nextNode())) {
+    if (node.parentElement?.closest(exclusions)) continue;
+    const source = originalText.get(node) ?? node.nodeValue, key = norm(source);
+    if (!key) continue;
+    seen?.add(key);
+    if (Object.hasOwn(strings, key)) {
+      if (!originalText.has(node)) originalText.set(node, source);
+      const translated = source.replace(/\S(?:[\s\S]*\S)?/u, strings[key]);
+      if (node.nodeValue !== translated) node.nodeValue = translated;
+    }
+  }
+}
+function attribute(element, name) {
+  const key = element.getAttribute(name);
+  if (!key || !Object.hasOwn(ui, key)) return;
+  if (!originalAttrs.has(element)) originalAttrs.set(element, {});
+  const record = originalAttrs.get(element);
+  if (!(name in record)) record[name] = key;
+  element.setAttribute(name, ui[key]);
+}
+function restoreEnglish() {
+  for (const [node, value] of originalText) if (node.isConnected) node.nodeValue = value;
+  originalText.clear();
+  for (const [element, record] of originalAttrs) if (element.isConnected)
+    for (const [name, value] of Object.entries(record)) {
+      if (value === null) element.removeAttribute(name); else element.setAttribute(name, value);
+    }
+  originalAttrs.clear();
+  document.title = originalTitle;
+  document.documentElement.lang = originalLang;
+}
+function setLocale(root, value) {
+  if (!root) return;
+  if (!originalAttrs.has(root)) originalAttrs.set(root, {});
+  const record = originalAttrs.get(root);
+  if (!('lang' in record)) record.lang = root.getAttribute('lang');
+  root.setAttribute('lang', value);
+}
+async function loadPage() {
+  if (loading) return loading;
+  loading = (async () => {
+    try {
+      const result = await fetch('/assets/language/manifest.json', {cache:'no-cache'});
+      if (!result.ok) return null;
+      const manifest = await result.json();
+      const entry = manifest.pages?.[currentPath()];
+      if (!entry?.sv) return null;
+      const response = await fetch(entry.sv, {cache:'no-cache'});
+      if (!response.ok) return null;
+      return await response.json();
+    } catch { return null; }
+  })();
+  return loading;
+}
+function makeSwitch() {
+  const group = document.createElement('div');
+  group.className = 'ebs-language-switch';
+  group.setAttribute('role','group');
+  group.setAttribute('data-no-pali-lookup','');
+  for (const [value,label] of [['en','English'],['sv','Svenska']]) {
+    const button = document.createElement('button');
+    button.type = 'button'; button.dataset.locale = value; button.lang = value;
+    button.title = value === 'en' ? 'Read in English' : 'Läs på svenska';
+    const emblem = document.createElement('span'); emblem.className = 'ebs-language-emblem';
+    emblem.setAttribute('aria-hidden','true');
+    const text = document.createElement('span'); text.textContent = label;
+    button.append(emblem,text); button.addEventListener('click',()=>select(value));
+    group.append(button);
+  }
+  return group;
+}
+function updateButtons() {
+  buttonGroup?.setAttribute('aria-label',lang==='sv'?'Välj språk':'Choose language');
+  for (const button of buttonGroup?.children || []) button.setAttribute('aria-pressed',String(button.dataset.locale === lang));
+}
+function mountNote(complete) {
+  if (lang !== 'sv') { statusNote?.remove(); return; }
+  // Place directly in the reading surface, not in the fixed masthead or a control.
+  const surface = document.querySelector('body > main,body > .guide-shell,body > article,body > .wrap,body > .hub,body > .world-shell,body > .ts-shell,body > .site-shell,body > .shell,body > .concept-shell');
+  const target = surface || document.querySelector('main') || document.body;
+  if (!statusNote) {
+    statusNote = document.createElement('p'); statusNote.className = 'ebs-language-status';
+    statusNote.dataset.ebsLanguageStatus = ''; statusNote.lang='sv';
+    statusNote.setAttribute('data-no-pali-lookup','');
+  }
+  const link = document.createElement('a'); link.href='/project-guide.html#site-languages';
+  link.textContent='Om den svenska utgåvan';
+  const message = complete ? 'EBS översätts stegvis till svenska. En del länkade texter finns ännu bara på engelska. ' :
+    'Den här sidans svenska översättning är ännu inte färdig. Delar av eller hela texten visas därför på engelska. ';
+  if (statusNote.dataset.complete !== String(complete) || !statusNote.isConnected) {
+    statusNote.replaceChildren(document.createTextNode(message),link); statusNote.dataset.complete=String(complete);
+  }
+  if (!statusNote.isConnected) {
+    // The homepage's approved hero stays first.
+    const hero = target.querySelector(':scope > .home-hero');
+    if (hero) hero.after(statusNote);
+    else if (target === document.body) {
+      const header = document.querySelector('body > header'); header?.after(statusNote);
+    } else target.prepend(statusNote);
+  }
+}
+function apply() {
+  if (!document.body || location.pathname === '/owner-workspace.html') return;
+  const header = document.querySelector('body > header.ps-head');
+  if (!header) return;
+  if (!buttonGroup) buttonGroup = makeSwitch();
+  if (!header.contains(buttonGroup)) header.insertBefore(buttonGroup,header.querySelector('.ps-icons') || null);
+  updateButtons();
+  document.documentElement.dataset.ebsReaderLanguage=lang;
+  if (lang === 'en') { restoreEnglish(); mountNote(false); return; }
+  // Only the shared chrome; never change a Pāli exercise, displayed source quotation or user text.
+  for (const root of document.querySelectorAll('#ps-nav,.ebs-global-nav,.ps-head .ebs-header-search')) {
+    translate(root,ui); setLocale(root,'sv');
+    for (const el of [root,...root.querySelectorAll('[aria-label],[placeholder],[title]')])
+      for (const attr of ['aria-label','placeholder','title']) attribute(el,attr);
+  }
+  const seen = new Set();
+  const content = page && document.querySelector(page.scope);
+  if (content) translate(content,page.strings,seen);
+  const complete = Boolean(content && page.status === 'complete' &&
+    [...seen].every(key => Object.hasOwn(page.strings,key)) &&
+    Object.keys(page.strings).every(key => seen.has(key)));
+  if (complete) {
+    document.title=page.title || originalTitle;
+    document.documentElement.lang='sv';
+    for (const quote of document.querySelectorAll('.wl-quote')) setLocale(quote,'en');
+  } else document.documentElement.lang=originalLang;
+  if(pageLoaded) mountNote(complete);
+}
+function select(value) {
+  if (!valid(value)) return;
+  lang=value;
+  try { localStorage.setItem(KEY,value); } catch {}
+  const url = new URL(location.href);
+  url.searchParams.set('lang',value);
+  history.replaceState(history.state,'',url);
+  apply();
+  if (value==='sv') loadPage().then(data=>{page=data;pageLoaded=true;if(lang==='sv')apply()});
+}
+function start() {
+  if(location.pathname==='/owner-workspace.html') return;
+  const style = document.createElement('link');style.rel='stylesheet';style.href='/assets/site-language.css?v=1';
+  document.head.append(style);
+  // Shell initialization and legacy header restoration may occur asynchronously.
+  // Observe only the body/header structure, not the contents of readers or exercises.
+  const observer = new MutationObserver(apply);
+  observer.observe(document.body,{childList:true});
+  const header=document.querySelector('body > header');if(header)observer.observe(header,{childList:true,attributes:true,attributeFilter:['class']});
+  apply();
+  if(lang==='sv')loadPage().then(data=>{page=data;pageLoaded=true;if(lang==='sv')apply()});
+}
+if (!window.__ebsSiteLanguageStarted) {
+  window.__ebsSiteLanguageStarted=true;
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
+}

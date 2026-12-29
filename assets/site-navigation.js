@@ -171,3 +171,6 @@ import('/assets/source-passages.js?v=1').catch(console.warn);
 
 // Ensure controls are mounted even if an older cached layout won the shared-shell race.
 import('/assets/header-tools.mjs?v=preferences-1').catch(console.warn);
+
+// Public English/Swedish language preference and incremental locale registry.
+import('/assets/site-language.mjs?v=1').catch(console.warn);
