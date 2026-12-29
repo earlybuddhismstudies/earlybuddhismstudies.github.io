@@ -173,6 +173,7 @@ import('/assets/source-passages.js?v=1').catch(console.warn);
 import('/assets/header-tools.mjs?v=preferences-1').catch(console.warn);
 
 // Public English/Swedish language preference and incremental locale registry.
-import('/assets/site-language.mjs?v=4').catch(console.warn);
+import('/assets/site-language.mjs?v=8').catch(console.warn);
 
 import('/assets/lotus-alpha.mjs?v=1').catch(console.warn);
+
