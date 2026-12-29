@@ -13,12 +13,12 @@
     "resembling": 169
   },
   "status_counts": {
-    "open": 1004,
-    "full-received-bodies-reviewed": 66,
-    "related-full-bodies-reviewed": 34,
+    "open": 991,
+    "full-received-bodies-reviewed": 74,
+    "related-full-bodies-reviewed": 35,
     "exact-connected-passages-reviewed": 33,
     "locator-mismatch-reviewed": 5,
-    "reused-complete-ebs-review": 11,
+    "reused-complete-ebs-review": 15,
     "fragment-body-reviewed": 1
   },
   "seed_ids": [
@@ -485,7 +485,11 @@
       "sn55.37",
       "sn55.53",
       "an9.20",
-      "an3.65"
+      "an3.65",
+      "mn41",
+      "mn42",
+      "mn87",
+      "sn22.1"
     ],
     "pali_targeted": [
       "dn33:2.2.110–119",
@@ -500,7 +504,7 @@
       "an4.200:9.1–7 (self-identification formula only)",
       "AN3.70:35–40 and AN8.42:10–15 (exact verse rechecked; previous Uposatha complete-context reviews reused, not counted as new original bodies)"
     ],
-    "chinese_edition": "sc-data 9bb38e61575182ffecc36158a3a49655cdc4a6c5 received Taisho text; T65 directly from EBS pinned CBETA 7a838f655fbcc8232caccf9c155857e658452779 XML T/T01/T01n0065.xml; T72–74 likewise directly from pinned CBETA XML T/T01/T01n0072.xml, T01n0073.xml, T01n0074.xml",
+    "chinese_edition": "sc-data 9bb38e61575182ffecc36158a3a49655cdc4a6c5 received Taisho text; T65 directly from EBS pinned CBETA 7a838f655fbcc8232caccf9c155857e658452779 XML T/T01/T01n0065.xml; T72–74 likewise directly from pinned CBETA XML T/T01/T01n0072.xml, T01n0073.xml, T01n0074.xml; T91, T154.15 and T212 chapter 6 verse 1 embedded narrative likewise retrieved directly from pinned CBETA XML.",
     "chinese_full": [
       "da16",
       "ma135",
@@ -582,7 +586,15 @@
       "t72",
       "t73",
       "t74",
-      "ma16"
+      "ma16",
+      "sa1042",
+      "sa1043",
+      "ma216",
+      "ea13.3",
+      "ea13.4",
+      "sa107",
+      "t91",
+      "t154.15"
     ],
     "unlocated_priority": [
       "sht-sutta43",
@@ -594,7 +606,8 @@
     "secondary_consulted": [
       "Anālayo 2011, vol. 2, pp. 822–824 (table 15.1 and notes), project source PDF",
       "Anālayo 2011, vol. 1, pp. 393–399 (MN 73; p. 394 n. 28 identifies T 1482); vol. 2, pp. 566–570 (MN 97, p. 569 n. 204)",
-      "Anālayo 2011, vol. I, pp. 309, 313–317 (notes 1–2, 19–22 and comparative discussion), project source PDF"
+      "Anālayo 2011, vol. I, pp. 309, 313–317 (notes 1–2, 19–22 and comparative discussion), project source PDF",
+      "Anālayo 2011 vol. 1 pp. 263–265 (MN 41–42/SĀ 1042–43 comparison), vol. 2 p. 1049 (MN 87 appendix including T212 and partial T154.15), project PDFs."
     ],
     "reused_complete_review": [
       {
@@ -626,6 +639,34 @@
           "sa863"
         ],
         "note": "Prior original-language complete context assessments documented in source-by-source register and comparative table. Six catalogue relations classified from those earlier readings, including SĀ861–863 as contextual only. No new body reading counted. Shared verse checked separately in pinned revision."
+      },
+      {
+        "study": "texts/sn42.8.html",
+        "blob": "a9167eaf622327531e1187e537c8330336bb2bdf",
+        "source_ids": [
+          "sn42.8",
+          "sa916",
+          "sa-2.131"
+        ],
+        "note": "Existing full discourse comparisons, not newly reread."
+      },
+      {
+        "study": "texts/mn78.html",
+        "blob": "5a3d4f15c503de8480e2ac9a09a4d8095f4429c3",
+        "source_ids": [
+          "mn78",
+          "ma179"
+        ],
+        "note": "Full Pāli and Chinese direct witnesses reviewed in existing EBS study."
+      },
+      {
+        "study": "texts/mn44.html",
+        "blob": "ffc97fa28ca1e8f7e6e74bed486898676c882b12",
+        "source_ids": [
+          "mn44",
+          "ma210"
+        ],
+        "note": "Existing direct Pāli/Chinese comparison, targeted Tibetan not counted as complete."
       }
     ],
     "supplementary_witnesses": [
@@ -781,6 +822,14 @@
         "status": "previously-reviewed-body-rechecked",
         "locator": "SĀ1032 T II 269c–270a",
         "limits": "Nonclinging instruction, no final merit grade; adjacent to hospital/lay narratives. Already counted, no new body."
+      },
+      {
+        "id": "t212.6.1-narrative",
+        "status": "embedded-narrative-complete-context-reviewed-not-indexed",
+        "locator": "T IV 649c06–650a29, T 212 chapter 6 verse 1 prose narrative",
+        "source_blob": "9bb8520a1024dd7b1d3822f6c0690091ccd39c0c",
+        "source_path": "CBETA XML-P5 T/T04/T04n0212.xml at pin 7a838f655fbcc8232caccf9c155857e658452779",
+        "limits": "Anālayo 2011 vol. 2 p.1049 lists T 212 parallel to MN87. Full relevant narrative, not full commentary or independent early witness. No whole-ID row in current inventory."
       }
     ],
     "third_pass_chinese_source_blobs": {
@@ -989,6 +1038,32 @@
     "eleventh_pass_pali_targeted_source_blobs": {
       "an3.70": "1a96d02f49e8aca33664f65bb047fa1fa19c8550",
       "an8.42": "76ffa62c01733aaf6f59c7270b508cb632379ee1"
+    },
+    "twelfth_pass_pali_source_blobs": {
+      "mn41": "4a60e9e5520004872b352844434049768b8b910e",
+      "mn42": "87cbd684e0379b0560c29a0f1cc49282b330fc86",
+      "mn87": "b5e93ed54137851fe30df1204b72cd0c7d43e949",
+      "sn22.1": "bc20b790a87cd8e48f0cbe1f9eb9f5d7ee09934e"
+    },
+    "twelfth_pass_chinese_source_blobs": {
+      "sa1042": "0c53647116931b2eba501b8b0c2333036cd3df48",
+      "sa1043": "97a36b4afa85e447f12b550d663e75fd2ff7e1b3",
+      "ma216": "534504ee3714f78ffc32b434f3a0af80efa8c7ac",
+      "ea13.3": "c4c6b2edbc942f58e5d66012c7407fdb5c9dfa89",
+      "ea13.4": "46817c85c762f42daba506b12792e4fd15808386",
+      "sa107": "2e3c376e7f67efdc5f574ab70f5f4e9922add16e",
+      "t91": "018aa5de16df10294dccad0a992bf996920f587e",
+      "t154.15": "7553e7e57c9c0077955fcc56cfb661ec132cd55c"
+    },
+    "twelfth_pass_chinese_editions": {
+      "sa1042": "sc-data html_text/lzh/sutta/sa/sa1001-1100/sa1042.html; T II 272c19–273a27",
+      "sa1043": "sc-data html_text/lzh/sutta/sa/sa1001-1100/sa1043.html; T II 273a29–b08",
+      "ma216": "sc-data Taishō T I 800c22–802a09",
+      "ea13.3": "sc-data Taishō T II 571b29–573a01",
+      "ea13.4": "sc-data Taishō T II 573a02–b29",
+      "sa107": "sc-data html_text/lzh/sutta/sa/sa101-200/sa107.html; T II 33a07–b27",
+      "t91": "CBETA XML-P5 T/T01/T01n0091.xml at pinned 7a838f655fbcc8232caccf9c155857e658452779; T I 915a–916a",
+      "t154.15": "CBETA XML-P5 T/T03/T03n0154.xml at pinned revision; numbered story 15, T III 80c08–25"
     }
   },
   "relations": [
@@ -14160,7 +14235,8 @@
           "ea13.3"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Bereaved father, circulating misunderstanding about separation and association, Mallikā's messenger and teaching, Buddha's endorsement; variant ending."
     },
     {
       "type": "full",
@@ -14179,7 +14255,8 @@
           "ea13.4"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Shared sick-body/unafflicted-mind explanation and five aggregates, no explicit Dhamma eye in either. Apparent 心 inconsistency in EA opening not silently emended."
     },
     {
       "type": "full",
@@ -14257,7 +14334,8 @@
           "ma179"
         ]
       ],
-      "status": "open"
+      "status": "reused-complete-ebs-review",
+      "note": "Earlier full Pāli/Chinese direct witnesses in texts/mn78.html; first jhāna shared, second/fourth variant."
     },
     {
       "type": "full",
@@ -14296,7 +14374,8 @@
           "ma210"
         ]
       ],
-      "status": "open"
+      "status": "reused-complete-ebs-review",
+      "note": "Earlier direct Pāli/Chinese comparison texts/mn44.html; questioner's gender, endorsement and right-effort classification variants. Tibetan quotation not counted as complete body."
     },
     {
       "type": "full",
@@ -14315,7 +14394,8 @@
           "ma216"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Direct received bodies; father, royal controversy, king sends messenger, Mallikā teaches, royal refuge."
     },
     {
       "type": "full",
@@ -15064,7 +15144,8 @@
           "mn41"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Pinned Bilara originals directly compared to verify the abbreviated MN 42 and its common three/four/three courses, aspirations and destruction of influxes."
     },
     {
       "type": "full",
@@ -15083,7 +15164,8 @@
           "mn41"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Pinned sc-data exact grouped path now retrieved after earlier failed locator; received discourse abbreviates courses, differentiates ethical purity and sensual renunciation, explicitly names jhānas, immeasurables, noble fruits and knowledges."
     },
     {
       "type": "full",
@@ -15102,7 +15184,8 @@
           "mn41"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Received Chinese body explicit abbreviation referring to SĀ 1042; no reconstruction of omitted list."
     },
     {
       "type": "full",
@@ -15794,7 +15877,8 @@
           "mn87"
         ]
       ],
-      "status": "open"
+      "status": "related-full-bodies-reviewed",
+      "note": "Complete short numbered story in T154.15 (T III 80c08–25), father and impermanence but no royal dialogue. Anālayo marks as partial."
     },
     {
       "type": "full",
@@ -15813,7 +15897,8 @@
           "mn87"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Full CBETA T91 body; closely aligned with MĀ216, king sends messenger and explicitly takes refuge and abstains from killing."
     },
     {
       "type": "full",
@@ -15851,7 +15936,8 @@
           "sa-2.131"
         ]
       ],
-      "status": "open"
+      "status": "reused-complete-ebs-review",
+      "note": "Earlier original-context review texts/sn42.8.html: resolution, joy sequence, boundless attitudes and Dhamma eye."
     },
     {
       "type": "full",
@@ -16030,7 +16116,8 @@
           "sa107"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Shared sick-body/unafflicted-mind theme; distinct fivefold aggregate investigation plus explicit Dhamma eye in Chinese. Apparent 身 and missing negation in positive section flagged."
     },
     {
       "type": "full",
@@ -16387,7 +16474,8 @@
           "sa916"
         ]
       ],
-      "status": "open"
+      "status": "reused-complete-ebs-review",
+      "note": "Earlier original-context review texts/sn42.8.html: day-night intentional conduct review, joy sequence, collectedness and Dhamma eye."
     },
     {
       "type": "full",
