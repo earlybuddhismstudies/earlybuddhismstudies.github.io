@@ -1,5 +1,6 @@
 /* Responsive regression for the shared forward-navigation marker. */
 import assert from 'node:assert/strict';
+import {siteSections} from '../assets/white-lotus.js';
 import {illustrationAuditExpression} from './illustration-layout-audit.mjs';
 import {spawn} from 'node:child_process';
 import {mkdtemp,readFile,rm} from 'node:fs/promises';
@@ -105,14 +106,7 @@ try{
      assert.deepEqual(state.invalid,[],path+' malformed chevrons at '+width);
      if(path==='/thematic-studies.html'){assert.ok(state.themes.length>=9);assert.ok(state.themes.every(Boolean));}
      console.log(path+' '+width+'px PASS, '+state.total+' navigation cues');
-     const expected=[
-       ['', ['Home']],
-       ['Dhamma Studies',['The Early Buddhist Path','Textual Studies','Concept Studies','Thematic Studies','Research Findings','Dhamma Knowledge Map']],
-       ['Texts & History',['Early Buddhist Texts','History of Early Buddhism','Comparative Studies']],
-       ['Reading & Inspiration',['Similes & Metaphors','Voices of Awakening']],
-       ['Pāli Language Studies',['Overview','Guided Course','Sutta Reading','About Pāli']],
-       ['Project',['Project Guide','About EBS']]
-     ];
+     const expected=siteSections.map(([title,...entries])=>[title,entries.map(([,label])=>label)]);
      if(width<600){
        await evaluate(`document.querySelector('header button[aria-label="Study menu"]').click()`);
        await until(()=>evaluate('document.body.dataset.panel==="menu" && getComputedStyle(document.getElementById("ps-nav")).display!=="none"'),path+' mobile menu opens');
