@@ -1,0 +1,273 @@
+{
+  "schema": 1,
+  "concept": "uposatha",
+  "date": "2026-12-29",
+  "status": "bounded-context-review-complete-lexical-questions-open",
+  "ebs_revision": "3594e6a1495c2ebaf98a025ebbbb1901844ce050",
+  "scope": "Complete received Pāli context upgrades for DN 19 and DN 30, and independent complete received Chinese contextual comparisons with DĀ 3 and MĀ 59. The disputed lexical interpretations and all-witness coverage remain open.",
+  "retrieval": "Current EBS source records and research gateway first; retained checksum-verified primary corpus and exact registry-pinned Chinese witnesses. No external web search or new corpus build.",
+  "external_web_search": false,
+  "counts": {
+    "observance_occurrences": 197,
+    "eligible_pali_source_ids": 49,
+    "families": 16,
+    "catalogue_extracts": 77,
+    "pali_extracts": 55,
+    "chinese_extracts": 22,
+    "distinct_context_reviews_before": 66,
+    "distinct_context_reviews_after": 68
+  },
+  "preserved": {
+    "census_bilara_revision": "608381e63a2bfbcdaa81e2624ab7fa5fc39a8eb6",
+    "pali_observance_occurrences": 197,
+    "eligible_pali_source_ids": 49,
+    "semantic_families": 16,
+    "catalogue_extracts": 77,
+    "pali_extracts": 55,
+    "chinese_extracts": 22
+  },
+  "primary_witnesses": [
+    {
+      "uid": "dn19",
+      "language": "pi",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "source_path": "root/pli/ms/sutta/dn/dn19_root-pli-ms.json",
+      "source_file_sha256": "e03cb40f0fdd06a50d103bcdef4045524d601baff1a7931cbbfd306139409e20",
+      "sha256_role": "Source-file checksum from the EBS gateway catalogue; the actual reading used the verified original-text corpus.",
+      "source_url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn19_root-pli-ms.json",
+      "received_range": "dn19:0.1–62.8",
+      "segments_read_including_headings": 559,
+      "complete_received_original_read": true,
+      "existing_mapping_originals_unchanged": [
+        "dn19:2.1",
+        "dn19:47.24"
+      ]
+    },
+    {
+      "uid": "dn30",
+      "language": "pi",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "source_path": "root/pli/ms/sutta/dn/dn30_root-pli-ms.json",
+      "source_file_sha256": "f1bb8227555cb4ead68a9d9d9616a646a9773e13399fd6ee651f8881d7f95a6b",
+      "sha256_role": "Source-file checksum from the EBS gateway catalogue; the actual reading used the verified original-text corpus.",
+      "source_url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn30_root-pli-ms.json",
+      "received_range": "dn30:0.1–2.31.32",
+      "segments_read_including_headings": 721,
+      "complete_received_original_read": true,
+      "existing_mapping_originals_unchanged": [
+        "dn30:1.4.1",
+        "dn30:1.6.3",
+        "dn30:2.13.2"
+      ]
+    },
+    {
+      "uid": "da3",
+      "language": "lzh",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "source_path": "html_text/lzh/sutta/da/da3.html",
+      "source_url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da/da3.html",
+      "source_file_sha256": "b234e6344b6c1fd452536fee35036c5c2658e96205a2b09e5af1d4e7274a88ff",
+      "source_git_blob": "77a8c73c89a67da3a5bdf5d71f2ed7d8a3228653",
+      "received_range": "T I, no. 1, pp. 30b10–34b3",
+      "complete_received_original_read": true,
+      "lexical_observance_attestation": false
+    },
+    {
+      "uid": "ma59",
+      "language": "lzh",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "source_path": "html_text/lzh/sutta/ma/ma59.html",
+      "source_url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ma/ma59.html",
+      "source_file_sha256": "ac66de37e66272f114b7f9ed2c4acffd065b98ab8ca591bcca98af10021c4ffe",
+      "source_git_blob": "b674f2dbd36ec240eaaa197223689241cf41ec92",
+      "received_range": "T I, no. 26, pp. 493a26–494b8",
+      "complete_received_original_read": true,
+      "lexical_observance_attestation": false
+    }
+  ],
+  "findings": [
+    {
+      "id": "mahagovinda-lexical-comparison",
+      "heading": "Mahāgovinda: a related word in a sacrificial recollection",
+      "heading_sv": "Mahāgovinda: ett besläktat ord i återberättelsen av ett offer",
+      "statements": [
+        {
+          "text": "DN 19:47.24–31 is Mahāgovinda’s reply to King Reṇu, within Sanaṅkumāra’s account as reported by Pañcasikha. The verse combines upavutthassa with wishing to sacrifice, a burning fire and kusa grass. The earlier prose describes four rainy-season months of compassion meditation and expressly permits a food-bearer. These passages establish the narrative setting, while leaving the exact force of the related word open. They supply neither the eight observance factors nor a prescription for four months of complete abstinence from food.",
+          "text_sv": "DN 19:47.24–31 är Mahāgovindas svar till kung Reṇu, inom Sanaṅkumāras berättelse som återges av Pañcasikha. Versen förenar upavutthassa med avsikten att förrätta ett offer, en brinnande eld och kusagräs. Den tidigare löptexten beskriver fyra regnmånader med medkänslemeditation och tillåter uttryckligen en person att komma med mat. Passagerna klargör berättelsesammanhanget, medan det besläktade ordets exakta innebörd förblir öppen. De anger varken de åtta observansfaktorerna eller en föreskrift om fyra månaders fullständigt avstående från mat.",
+          "references": [
+            {
+              "url": "https://suttacentral.net/dn19/pli/ms#47.24",
+              "label": "DN 19:47.24–31"
+            },
+            {
+              "url": "https://suttacentral.net/dn19/pli/ms#39.7",
+              "label": "39.7–8"
+            },
+            {
+              "url": "https://suttacentral.net/dn19/pli/ms#43.1",
+              "label": "43.1–2"
+            }
+          ]
+        },
+        {
+          "text": "DĀ 3’s corresponding reply recalls sitting alone and reflecting in a quiet place, followed by Brahmā’s arrival with light. It supplies no explicit equivalent here for the disputed Pāli expression or the sacrificial fire. Its complete received body therefore provides a comparison, but not an independently confirmed fasting or observance meaning for upavutthassa. The separate related-form lead remains outside the 197 counted observance occurrences.",
+          "text_sv": "Den motsvarande repliken i DĀ 3 erinrar om att sitta ensam och begrunda på en stilla plats, följt av Brahmās ankomst med ljus. Den ger här ingen uttrycklig motsvarighet till det omdiskuterade pāliuttrycket eller offerelden. Den fullständiga bevarade texten ger därmed jämförelsematerial, men ingen oberoende bekräftelse av att upavutthassa betyder fasta eller observans. Den separata besläktade formen ligger fortsatt utanför de 197 räknade observansförekomsterna.",
+          "references": [
+            {
+              "url": "https://suttacentral.net/da3/lzh/taisho#t0033b05",
+              "label": "DĀ 3, T I 33b5–8"
+            }
+          ]
+        },
+        {
+          "text": "The calendar notices also belong to different narrative levels. DN 19 dates the outer divine council to the full moon of pavāraṇā. DĀ 3 places its fifteenth-day full moon at Mahāgovinda’s emergence from the four-month retreat in the inner story. Its opening places Brahmā’s arrival at the divine assembly on the previous day, without identifying that occasion as a fifteenth-day or full-moon observance. Combining these notices would manufacture a shared calendar instruction that neither passage states.",
+          "text_sv": "Kalenderuppgifterna hör också till olika berättelsenivåer. DN 19 daterar gudarnas rådslag i ramberättelsen till fullmånen vid pavāraṇā. DĀ 3 placerar sin fullmåne på den femtonde dagen när Mahāgovinda kommer ut ur den fyra månader långa avskildheten i den inre berättelsen. Inledningen förlägger Brahmās ankomst till gudaförsamlingen till föregående dag, utan att beteckna tillfället som ett iakttagande på den femtonde dagen eller vid fullmåne. Att förena dessa uppgifter skulle skapa en gemensam kalenderföreskrift som ingen av passagerna anger.",
+          "references": [
+            {
+              "url": "https://suttacentral.net/dn19/pli/ms#2.1",
+              "label": "DN 19:2.1"
+            },
+            {
+              "url": "https://suttacentral.net/da3/lzh/taisho#t0030b15",
+              "label": "DĀ 3, T I 30b15–19"
+            },
+            {
+              "url": "https://suttacentral.net/da3/lzh/taisho#t0032b17",
+              "label": "DĀ 3, T I 32b17–21"
+            }
+          ]
+        },
+        {
+          "text": "EBS’s earlier Mahāgovinda research already distinguishes the Pāli compassion meditation from DĀ 3’s four immeasurables, and records the different endings across further witnesses. Those findings are reused here without a new review of T 8 or the Sanskrit witnesses. The former path’s limitation concerns the whole training described, not a separately established uposatha technique.",
+          "text_sv": "EBS tidigare Mahāgovindaforskning skiljer redan pālitextens medkänslemeditation från DĀ 3:s fyra omätliga tillstånd och dokumenterar de olika avslutningarna i ytterligare textvittnen. Dessa resultat återanvänds här utan en ny granskning av T 8 eller sanskritvittnena. Den tidigare vägens begränsning gäller hela den beskrivna utövningen, inte en separat belagd uposathateknik.",
+          "references": [
+            {
+              "url": "/study/jhana/index.html#jh-mahagovinda-sanskrit",
+              "label": "Existing Mahāgovinda comparison"
+            },
+            {
+              "url": "https://suttacentral.net/dn19/pli/ms#61.4",
+              "label": "DN 19:61.4–9"
+            },
+            {
+              "url": "https://suttacentral.net/da3/lzh/taisho#t0034a13",
+              "label": "DĀ 3, T I 34a13–34b3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lakkhana-parallel-limit",
+      "heading": "DN 30 and MĀ 59: shared marks, different explanatory scope",
+      "heading_sv": "DN 30 och MĀ 59: gemensamma kännetecken, olika förklaringsomfång",
+      "statements": [
+        {
+          "text": "The complete received MĀ 59 describes the thirty-two marks and the two possibilities of a wheel-turning ruler or a Buddha. It does not contain DN 30’s past-action explanations, its two conduct clusters with uposathupavāsa, or the verse at DN 30:1.6.3. The catalogue’s discourse-level parallel relation is therefore retained, while this particular wording has no counterpart in the inspected MĀ 59. This establishes a difference in the received texts, not their relative date or the wording of a lost common source.",
+          "text_sv": "Den fullständiga bevarade MĀ 59 beskriver de trettiotvå kännetecknen och de två möjligheterna: en världshärskare eller en Buddha. Den innehåller inte DN 30:s förklaringar genom tidigare handlingar, dess två handlingsgrupper med uposathupavāsa eller versen i DN 30:1.6.3. Katalogens parallellrelation på diskursnivå bevaras därför, samtidigt som just denna ordalydelse saknar motsvarighet i den granskade MĀ 59. Det fastställer en skillnad mellan de bevarade texterna, inte deras relativa ålder eller ordalydelsen i en förlorad gemensam källa.",
+          "references": [
+            {
+              "url": "https://suttacentral.net/ma59/lzh/taisho#t0493a26",
+              "label": "MĀ 59, T I 493a26–494b8"
+            },
+            {
+              "url": "https://suttacentral.net/dn30/pli/ms#1.4.1",
+              "label": "DN 30:1.4.1"
+            },
+            {
+              "url": "https://suttacentral.net/dn30/pli/ms#1.6.3",
+              "label": "1.6.3"
+            },
+            {
+              "url": "https://suttacentral.net/dn30/pli/ms#2.13.2",
+              "label": "2.13.2"
+            }
+          ]
+        },
+        {
+          "text": "The exact compound soceyyasīlālayuposathesu is recognized by EBS’s retained Digital Pāḷi Dictionary data. Entry 65144 suggests purity, reliance on ethical conduct and observing uposatha. A possible analysis groups sīla with ālaya inside the compound, with the outer locative plural ending -esu. This is a dictionary-supported proposal; the retained entry supplies no detailed internal analysis or independent textual argument. The original form and the unresolved qualification are preserved, and no new verse translation is presented as settled.",
+          "text_sv": "Den exakta sammansättningen soceyyasīlālayuposathesu finns i EBS bevarade data från Digital Pāḷi Dictionary. Post 65144 föreslår en innebörd som omfattar renhet, att förlita sig på etiskt handlande och uposathaiakttagande. En möjlig analys sammanför sīla med ālaya inuti sammansättningen, med den yttre lokativändelsen -esu i plural. Detta är ett ordboksunderstött förslag; den bevarade posten ger ingen detaljerad inre analys eller oberoende textargumentation. Originalformen och förbehållet om osäkerhet bevaras, och ingen ny versöversättning presenteras som fastställd.",
+          "references": [
+            {
+              "url": "https://suttacentral.net/dn30/pli/ms#1.6.3",
+              "label": "DN 30:1.6.3"
+            },
+            {
+              "url": "/assets/dpd-fallback/73.json",
+              "label": "EBS dictionary data, DPD 65144"
+            }
+          ]
+        },
+        {
+          "text": "The existing Pīti comparison already records the DN 30/MĀ 59 pair for another passage. The present review applies that established relationship to the Uposatha question. It adds one distinct Chinese context record, not another Pāli discourse, an observance occurrence or an independent definition.",
+          "text_sv": "Den befintliga Pīti-jämförelsen dokumenterar redan paret DN 30/MĀ 59 för en annan passage. Denna granskning tillämpar den etablerade relationen på Uposathafrågan. Den tillför en distinkt kinesisk kontextpost, inte ytterligare en pālitext, en observansförekomst eller en oberoende definition.",
+          "references": [
+            {
+              "url": "/study/piti/index.html#pit-p045",
+              "label": "Existing Pīti comparison"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lexical_aid": {
+    "source_path": "assets/dpd-fallback/73.json",
+    "ebs_blob": "787df2bbc800961909b0c5aa1eced02f4b6a1e16",
+    "version": "Digital Pāḷi Dictionary v0.4.20261124",
+    "entry_id": 65144,
+    "surface": "soceyyasīlālayuposathesu",
+    "lemma": "soceyyasīlālayuposatha",
+    "grammar": "masc, comp",
+    "candidate_meaning": "purity, reliance on ethical conduct and observing the uposatha",
+    "provisional_parse": "soceyya + (sīla + ālaya) + uposatha; -esu",
+    "role": "Lexical aid only. The retained dictionary entry supplies no detailed internal-compound argument or independent original witness for the line."
+  },
+  "source_specific_limits": {
+    "dn19": "The related form at DN 19:47.24 remains outside the counted observance occurrences. No monthly eight-factor observance, four-month total fast, completed sacrifice or relative dating is established. DĀ 3’s relative opening date must be distinguished from its full-moon notice in the inner story.",
+    "da3": [
+      "The related form at DN 19:47.24 remains outside the counted observance occurrences. No monthly eight-factor observance, four-month total fast, completed sacrifice or relative dating is established. DĀ 3’s relative opening date must be distinguished from its full-moon notice in the inner story.",
+      "The retreat wording and ending comparison were already studied in EBS jhāna research. This follow-up concerns the disputed lexical expression and narrative placement; it is not a new discovery of the parallel."
+    ],
+    "dn30": "The dictionary-supported compound analysis remains provisional. MĀ 59’s discourse-level parallel relation does not supply a counterpart to these particular passages. No result is assigned to isolated uposatha alone, and no lost common wording or relative date is reconstructed.",
+    "ma59": [
+      "The dictionary-supported compound analysis remains provisional. MĀ 59’s discourse-level parallel relation does not supply a counterpart to these particular passages. No result is assigned to isolated uposatha alone, and no lost common wording or relative date is reconstructed.",
+      "The existing Pīti comparison concerns another passage. No new Pīti conclusion, lexical observance occurrence or definition follows from this contextual review."
+    ]
+  },
+  "previous_ebs_work": [
+    {
+      "records": [
+        "_maintainers/jhana/lexical-census-review-20261227.md",
+        "_maintainers/jhana/mahagovinda-sanskrit-review-20261227.md",
+        "_maintainers/jhana/mahagovinda-fragments-review-20261227.md",
+        "study/jhana/index.html#jh-mahagovinda-sanskrit"
+      ],
+      "scope": "Earlier DN 19/DĀ 3 meditation and ending comparisons are reused. Existing T 8, Sanskrit and Tibetan review records were consulted for scope; those original witnesses were not newly read in this follow-up. No new discovery of DĀ 3 as a parallel is claimed."
+    },
+    {
+      "records": [
+        "scripts/concept-reviews.json",
+        "study/piti/index.html#pit-p045",
+        "study/piti/index.html#pit-result045"
+      ],
+      "scope": "The Pīti study already registers DN 30/MĀ 59 for a different verse. The present comparison addresses the uposatha conduct clusters and compound; it changes no Pīti finding."
+    }
+  ],
+  "next_source_lead": {
+    "id": "sf292",
+    "manuscripts": [
+      "British Library Or.15003/43",
+      "British Library Or.15003/93"
+    ],
+    "edition": "Wille 2006, BLSF I, pp. 78–79",
+    "existing_record": "_maintainers/jhana/mahagovinda-fragments-review-20261227.md",
+    "scope": "The existing fragment review records overlap with DN II 242–244 and the Reṇu exchange. A targeted check must distinguish surviving letters from editorial restorations before using the fragment to interpret upavutthassa. No fresh reading of that edition occurred in this follow-up."
+  },
+  "editorial_controls": [
+    "The sacrifice is intended, not stated to have been completed.",
+    "DĀ 3 places Brahmā’s arrival at the outer divine assembly on the previous day; it does not omit all temporal information. Its explicit full moon belongs to the inner story.",
+    "MĀ 59 shares the marks and ruler/Buddha alternatives, while the relevant conduct clusters and verse are absent from its received body.",
+    "Two Pāli context records are upgraded rather than duplicated. Two Chinese contexts are added once. No new extract, definition family, observance occurrence or thesis-grade change is asserted."
+  ]
+}

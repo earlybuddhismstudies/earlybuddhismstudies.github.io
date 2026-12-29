@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "scope": "66 distinct complete-context readings, with reading language and limits explicitly recorded. All 49 eligible core Pāli source IDs in the pinned lexical screen have a context reading. SĀ1121 adds a Chinese original comparison; AN10.23 adds a separate reviewed related-form exclusion. Original-language philology, complete formulation deduplication and multilingual corpus coverage remain separate unfinished tasks. Chinese cosmological context without observance vocabulary and one English translation of a Tibetan witness are separately labelled.",
+  "scope": "68 distinct complete-context readings, with reading language and limits explicitly recorded. All 49 eligible core Pāli source IDs in the pinned lexical screen have a context reading. The bounded follow-up upgrades DN 19 and DN 30 to complete received Pāli readings and adds independently read Chinese contextual comparisons DĀ 3 and MĀ 59. These comparisons add no lexical observance occurrence or catalogue extract. Original-language philology, complete formulation deduplication and multilingual corpus coverage remain separate unfinished tasks. Chinese cosmological context without observance vocabulary and one English translation of a Tibetan witness are separately labelled.",
   "reviewed_witnesses": [
     {
       "uid": "an3.70",
@@ -448,22 +448,62 @@
     {
       "uid": "dn19",
       "label": "DN 19 — Mahāgovinda",
-      "review_language": "en (Sujato, complete displayed text) + selected pi",
+      "review_language": "pi; complete received original Pāli text read",
       "type": "context",
-      "review_status": "complete displayed English discourse read, including received abbreviations; all concept hits and selected context checked in Pāli",
-      "notes": "All displayed Sujato English text read, including Pañcasikha’s report, Sakka’s eight praises, Sanaṅkumāra’s Mahāgovinda story, the four-month compassion retreat, renunciation, Brahmā-world result, and the Buddha’s confirmation and limitation of his former practice. The pavāraṇā full-moon setting, related upavutthassa verse, retreat context and final qualification checked in Pāli. DN19:47.24 remains an unresolved related-form lead in a sacrificial/retreat context, not a securely identified monthly uposatha instruction. Received abbreviations and English compression are retained.",
+      "review_status": "Complete received Pāli discourse read, including headings, received abbreviations and colophon; independent contextual comparison with DĀ 3",
+      "notes": "The complete Pāli reading preserves Pañcasikha’s report, Sanaṅkumāra’s nested Mahāgovinda story, the four-month compassion retreat, the food-bearer, renunciation and the final limit of the former training. At 47.24–31 Mahāgovinda recalls intending to sacrifice, a burning fire and kusa grass; the verse does not state that the sacrifice was completed. DĀ 3’s corresponding reply recalls quiet seclusion and reflection without an explicit equivalent of upavutthassa. DN 19 dates the outer council to the pavāraṇā full moon; DĀ 3 places Brahmā’s arrival at the divine assembly on the previous day and its explicit fifteenth-day full moon in the inner retreat story. The exact sense of the related Pāli form remains open.",
       "url": "https://suttacentral.net/dn19",
-      "accessed_url": "https://github.com/suttacentral/bilara-data/blob/608381e63a2bfbcdaa81e2624ab7fa5fc39a8eb6/translation/en/sujato/sutta/dn/dn19_translation-en-sujato.json"
+      "review_history": [
+        {
+          "review_language": "en (Sujato, complete displayed text) + selected pi",
+          "review_status": "complete displayed English discourse read, including received abbreviations; all concept hits and selected context checked in Pāli",
+          "notes": "All displayed Sujato English text read, including Pañcasikha’s report, Sakka’s eight praises, Sanaṅkumāra’s Mahāgovinda story, the four-month compassion retreat, renunciation, Brahmā-world result, and the Buddha’s confirmation and limitation of his former practice. The pavāraṇā full-moon setting, related upavutthassa verse, retreat context and final qualification checked in Pāli. DN19:47.24 remains an unresolved related-form lead in a sacrificial/retreat context, not a securely identified monthly uposatha instruction. Received abbreviations and English compression are retained.",
+          "accessed_url": "https://github.com/suttacentral/bilara-data/blob/608381e63a2bfbcdaa81e2624ab7fa5fc39a8eb6/translation/en/sujato/sutta/dn/dn19_translation-en-sujato.json",
+          "preservation_note": "Earlier English and selected-Pāli context review retained unchanged; it is not counted as another discourse."
+        }
+      ],
+      "source_url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn19_root-pli-ms.json",
+      "source_edition": "SuttaCentral Bilara root-pli-ms, f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "source_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "direct_original_text_inspected": true,
+      "complete_received_text_read": true,
+      "segments_read_including_headings": 559,
+      "review_date": "2026-12-29",
+      "review_record": "study/uposatha/lexical-review-2026-12-29.json",
+      "limits": [
+        "The related form at DN 19:47.24 remains outside the counted observance occurrences. No monthly eight-factor observance, four-month total fast, completed sacrifice or relative dating is established. DĀ 3’s relative opening date must be distinguished from its full-moon notice in the inner story."
+      ],
+      "retrieval": "Checksum-verified EBS primary corpus; read-only original-text retrieval. The historical lexical census keeps its earlier source pin."
     },
     {
       "uid": "dn30",
       "label": "DN 30 — Lakkhaṇa",
-      "review_language": "en (Sujato, complete displayed text) + selected pi",
+      "review_language": "pi; complete received original Pāli text read",
       "type": "context",
-      "review_status": "complete displayed English discourse read, including received abbreviations; all concept hits and selected context checked in Pāli",
-      "notes": "All displayed Sujato English text read, including all thirty-two marks, their past-deed explanations, paired royal/Buddha outcomes, accompanying verses and final approval. All three uposatha segments and surrounding outcome passages checked in Pāli. Uposatha is one member of a wholesome-conduct cluster: firm undertaking and leadership are distinct variants. The whole cluster, not uposatha alone, receives the stated consequences. Received ellipses are retained; the internal segmentation of soceyyasīlālayuposathesu is not independently resolved here.",
+      "review_status": "Complete received Pāli discourse read, including headings, received abbreviations and colophon; independent contextual comparison with MĀ 59",
+      "notes": "The complete Pāli reading includes all thirty-two marks, their past-action explanations, the ruler/Buddha alternatives and the verses. Firm personal undertaking at 1.4.1 and leadership among many at 2.13.2 govern distinct wholesome-conduct clusters containing uposathupavāsa; their stated consequences belong to the whole cluster. The complete received MĀ 59 shares the marks and the ruler/Buddha alternatives but lacks these past-action explanations, conduct clusters and the verse at 1.6.3. The local dictionary entry for soceyyasīlālayuposathesu supplies a useful candidate meaning, while internal segmentation and a standalone verse translation remain provisional.",
       "url": "https://suttacentral.net/dn30",
-      "accessed_url": "https://github.com/suttacentral/bilara-data/blob/608381e63a2bfbcdaa81e2624ab7fa5fc39a8eb6/translation/en/sujato/sutta/dn/dn30_translation-en-sujato.json"
+      "review_history": [
+        {
+          "review_language": "en (Sujato, complete displayed text) + selected pi",
+          "review_status": "complete displayed English discourse read, including received abbreviations; all concept hits and selected context checked in Pāli",
+          "notes": "All displayed Sujato English text read, including all thirty-two marks, their past-deed explanations, paired royal/Buddha outcomes, accompanying verses and final approval. All three uposatha segments and surrounding outcome passages checked in Pāli. Uposatha is one member of a wholesome-conduct cluster: firm undertaking and leadership are distinct variants. The whole cluster, not uposatha alone, receives the stated consequences. Received ellipses are retained; the internal segmentation of soceyyasīlālayuposathesu is not independently resolved here.",
+          "accessed_url": "https://github.com/suttacentral/bilara-data/blob/608381e63a2bfbcdaa81e2624ab7fa5fc39a8eb6/translation/en/sujato/sutta/dn/dn30_translation-en-sujato.json",
+          "preservation_note": "Earlier English and selected-Pāli context review retained unchanged; it is not counted as another discourse."
+        }
+      ],
+      "source_url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn30_root-pli-ms.json",
+      "source_edition": "SuttaCentral Bilara root-pli-ms, f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "source_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "direct_original_text_inspected": true,
+      "complete_received_text_read": true,
+      "segments_read_including_headings": 721,
+      "review_date": "2026-12-29",
+      "review_record": "study/uposatha/lexical-review-2026-12-29.json",
+      "limits": [
+        "The dictionary-supported compound analysis remains provisional. MĀ 59’s discourse-level parallel relation does not supply a counterpart to these particular passages. No result is assigned to isolated uposatha alone, and no lost common wording or relative date is reconstructed."
+      ],
+      "retrieval": "Checksum-verified EBS primary corpus; read-only original-text retrieval. The historical lexical census keeps its earlier source pin."
     },
     {
       "uid": "an3.37",
@@ -761,6 +801,60 @@
       "limits": [
         "The contextual exclusion does not settle the historical etymology or every dictionary sense of upavāsa.",
         "This adds no core observance source or definition family."
+      ]
+    },
+    {
+      "uid": "da3",
+      "label": "DĀ 3 — Mahāgovinda: narrative and calendar comparison",
+      "review_language": "lzh; directly inspected original Chinese",
+      "type": "parallel",
+      "review_status": "Complete received Chinese discourse read independently, T I 30b10–34b3; bounded comparison with the complete received Pāli DN 19",
+      "notes": "The opening places Brahmā’s arrival at the divine assembly on the previous day, without an explicit full-moon or pavāraṇā date. A fifteenth-day full moon occurs instead when Mahāgovinda leaves the four-month retreat (32b17–21). The corresponding reply to the king recalls quiet seclusion, solitary reflection and Brahmā’s arrival with light (33b5–8), without an explicit counterpart to upavutthassa, the wish to sacrifice or the sacrificial fire in DN 19:47.24–31. The final assessment limits the former teaching to Brahmā rebirth and distinguishes present final release.",
+      "url": "https://suttacentral.net/da3/lzh/taisho",
+      "source_url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da/da3.html",
+      "source_edition": "SuttaCentral sc-data Taishō HTML, 9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "source_citation": "T I, no. 1, pp. 30b10–34b3",
+      "line_range": "0030b10–0034b03",
+      "source_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "source_sha256": "b234e6344b6c1fd452536fee35036c5c2658e96205a2b09e5af1d4e7274a88ff",
+      "source_git_blob": "77a8c73c89a67da3a5bdf5d71f2ed7d8a3228653",
+      "direct_original_text_inspected": true,
+      "bibliographic_metadata_only": false,
+      "complete_received_text_read": true,
+      "lexical_observance_attestation": false,
+      "review_date": "2026-12-29",
+      "prior_work_reused": "_maintainers/jhana/lexical-census-review-20261227.md; _maintainers/jhana/mahagovinda-sanskrit-review-20261227.md; study/jhana/index.html#jh-mahagovinda-sanskrit",
+      "review_record": "study/uposatha/lexical-review-2026-12-29.json",
+      "limits": [
+        "The related form at DN 19:47.24 remains outside the counted observance occurrences. No monthly eight-factor observance, four-month total fast, completed sacrifice or relative dating is established. DĀ 3’s relative opening date must be distinguished from its full-moon notice in the inner story.",
+        "The retreat wording and ending comparison were already studied in EBS jhāna research. This follow-up concerns the disputed lexical expression and narrative placement; it is not a new discovery of the parallel."
+      ]
+    },
+    {
+      "uid": "ma59",
+      "label": "MĀ 59 — The thirty-two marks: passage-level limits",
+      "review_language": "lzh; directly inspected original Chinese",
+      "type": "parallel",
+      "review_status": "Complete received Chinese discourse read independently, T I 493a26–494b8 including colophon; bounded comparison with the complete received Pāli DN 30",
+      "notes": "The discourse describes the thirty-two marks and the alternatives of a wheel-turning ruler or a Buddha. Its complete received body has no counterpart to DN 30’s past-action explanations, the uposathupavāsa conduct clusters at 1.4.1 and 2.13.2, or the verse at 1.6.3. This qualifies passage-level reuse of the established discourse pair without inferring which recension is earlier.",
+      "url": "https://suttacentral.net/ma59/lzh/taisho",
+      "source_url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ma/ma59.html",
+      "source_edition": "SuttaCentral sc-data Taishō HTML, 9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "source_citation": "T I, no. 26, pp. 493a26–494b8",
+      "line_range": "0493a26–0494b08",
+      "source_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "source_sha256": "ac66de37e66272f114b7f9ed2c4acffd065b98ab8ca591bcca98af10021c4ffe",
+      "source_git_blob": "b674f2dbd36ec240eaaa197223689241cf41ec92",
+      "direct_original_text_inspected": true,
+      "bibliographic_metadata_only": false,
+      "complete_received_text_read": true,
+      "lexical_observance_attestation": false,
+      "review_date": "2026-12-29",
+      "prior_work_reused": "scripts/concept-reviews.json: concept=piti, base=dn30, witness=ma59; study/piti/index.html#pit-p045",
+      "review_record": "study/uposatha/lexical-review-2026-12-29.json",
+      "limits": [
+        "The dictionary-supported compound analysis remains provisional. MĀ 59’s discourse-level parallel relation does not supply a counterpart to these particular passages. No result is assigned to isolated uposatha alone, and no lost common wording or relative date is reconstructed.",
+        "The existing Pīti comparison concerns another passage. No new Pīti conclusion, lexical observance occurrence or definition follows from this contextual review."
       ]
     }
   ]
