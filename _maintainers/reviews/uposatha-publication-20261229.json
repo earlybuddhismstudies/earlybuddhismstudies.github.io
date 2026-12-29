@@ -16,5 +16,42 @@
     ],
     "verification": "All-registers audit passes across 70 concepts; 82 identical IDs and no inconsistent copies. The three newly displayed prose nodes have Swedish equivalents."
   },
-  "csv_serialization": "Preserve literal UTF-8 bytes, including CSV line endings, when serializing files through the GitHub tree API. No source wording or counts change."
+  "csv_serialization": "Preserve literal UTF-8 bytes, including CSV line endings, when serializing files through the GitHub tree API. No source wording or counts change.",
+  "final_pages_deployment": {
+    "revision": "1f491bce30e7bc0c11cf95164d774962392d2a7a",
+    "run_id": 52604455264,
+    "conclusion": "success"
+  },
+  "live_locale_roundtrip": "After the existing reading preparation was enabled, the public definition paragraph containing the arahant reference rendered in Swedish. Switching to English restored the exact English paragraph; switching back restored Swedish. The public C022 source disclosure displays the original Chinese, Swedish translation, attribution and qualifications.",
+  "uposatha_layout_checks": {
+    "publication_revision": "08d7c4c19cc09fa5c4b4ae831949fd86158d7480",
+    "mobile_run": 52602867410,
+    "template_run": 52602867218,
+    "article_widths_passed": [
+      390,
+      1440
+    ],
+    "archive_mobile_widths_passed": [
+      320,
+      390,
+      430,
+      740
+    ],
+    "source_disclosure_checked": "UPO-P003 in CI; UPO-C022 separately in the live desktop browser",
+    "limits": "The full mobile and template workflows reported unrelated Path-guide artwork and Ānāpānasati navigation timeouts. Uposatha-specific checks passed. C022 and Swedish were inspected in the live browser, not claimed as assertions in those CI scripts."
+  },
+  "maintenance_ci": {
+    "revision": "84db3fdb14b1e129319cd323b2b0f432d1a67e4f",
+    "concept_run": 52604393432,
+    "quality": "success",
+    "sources": "success",
+    "formulations": "success",
+    "priorities": "failure at research_work.py build: JSON input exceeds the bounded file size",
+    "translation_quality_run": 52604393935,
+    "translation_quality": "success",
+    "research_memory_run": 52604393459,
+    "research_memory": "success",
+    "limits": "This is not an all-green project-wide CI claim. The queue-size failure occurs after the successful source and formulation checks. No bound, quality rule or revision guard was weakened."
+  },
+  "work_coordination": "The original Uposatha lease expired without a replacement active owner in the inspected state (revision24). No study-completion flag was set. The latest generated queue cannot be substituted for an exact current revision across the content-date commit; future work must use an actually applicable queue and explicit revalidation. Verified research results and remaining philological/non-Pāli gaps are already in the source records and research-memory event."
 }
