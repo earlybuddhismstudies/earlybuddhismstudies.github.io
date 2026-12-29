@@ -93,7 +93,7 @@ if (!document.querySelector('link[data-lotus-ink]')) {
     const inner=document.createElement('div');inner.className='ebs-global-inner';
     const links=document.createElement('div');links.className='ebs-global-links';
     // Keep the search panel and the main menu in the same order.
-    import('/assets/white-lotus.js?v=' + ebsPresentationVersion('masthead-alphabet-9-translation-1') + '-path-menu-10').then(({siteSections,siteCurrent})=>{
+    import('/assets/white-lotus.js?v=' + ebsPresentationVersion('masthead-alphabet-9-translation-1') + '-path-menu-11').then(({siteSections,siteCurrent})=>{
       for(const [, ...entries] of siteSections)for(const [href,label] of entries){
         const a=document.createElement('a');a.href=href;a.textContent=href==='/pali/'?'Pāli Language Studies':label;
         links.append(a);
