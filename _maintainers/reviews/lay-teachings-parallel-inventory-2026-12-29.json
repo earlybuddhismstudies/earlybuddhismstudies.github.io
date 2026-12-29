@@ -13,12 +13,12 @@
     "resembling": 169
   },
   "status_counts": {
-    "open": 1054,
-    "full-received-bodies-reviewed": 34,
-    "related-full-bodies-reviewed": 30,
+    "open": 1042,
+    "full-received-bodies-reviewed": 42,
+    "related-full-bodies-reviewed": 33,
     "locator-mismatch-reviewed": 5,
     "reused-complete-ebs-review": 5,
-    "exact-connected-passages-reviewed": 25,
+    "exact-connected-passages-reviewed": 26,
     "fragment-body-reviewed": 1
   },
   "seed_ids": [
@@ -458,7 +458,14 @@
       "sn55.40",
       "sn55.2",
       "sn55.11",
-      "sn55.30"
+      "sn55.30",
+      "an11.11",
+      "an11.13",
+      "an6.10",
+      "an6.25",
+      "an6.44",
+      "an10.75",
+      "sn55.54"
     ],
     "pali_targeted": [
       "dn33:2.2.110–119",
@@ -513,7 +520,17 @@
       "sa855",
       "ma128",
       "sa833",
-      "sa1127"
+      "sa1127",
+      "sa-2.157",
+      "sa932",
+      "sa858",
+      "sa-2.156",
+      "sa931",
+      "sa991",
+      "sa990",
+      "sa1122",
+      "t113",
+      "sa857"
     ],
     "unlocated_priority": [
       "sht-sutta43",
@@ -645,6 +662,18 @@
         "status": "related-full-bodies-reviewed-not-indexed",
         "locator": "SN55.11:1–2; AN5.179:3–6",
         "limits": "Same four markers addressed to nuns; not an independent AN5.179 whole-discourse parallel."
+      },
+      {
+        "id": "sa857–t113–an11.13",
+        "status": "related-full-bodies-reviewed-not-indexed",
+        "locator": "SĀ857 T II 218a19–b12; T113 T II 505b21–506c07; AN11.13:5–11",
+        "limits": "SĀ857 five joyous grounds called five-factored collectedness, including among wife and children; T113 header associates SĀ857 but body six objects and four truths; compare distinct lists without conflating them."
+      },
+      {
+        "id": "an10.75–sa990",
+        "status": "related-full-bodies-reviewed-not-indexed",
+        "locator": "AN10.75:9–27; SĀ990 T II 257b26–258a26",
+        "limits": "Both use knowledge of liberation as criterion and virtue/wisdom contrast. Different taxonomy and received abbreviations; no claim of independent complete equivalence."
       }
     ],
     "third_pass_chinese_source_blobs": {
@@ -756,6 +785,27 @@
       "ma128": "20b540d6fe8fee9dc04540c274b5b6174cdf8a35",
       "sa833": "d7f02348d680c7a440892ae9b19c491feb9c3dce",
       "sa1127": "ae619cea59ff4e7b4ce0833b84cc046294f1c5ad"
+    },
+    "eighth_pass_pali_source_blobs": {
+      "an11.11": "dc9172025b724a51a9c9d5af84d3903f8b7b020b",
+      "an11.13": "5fc791003fc16b89e11eb7f0a49fc797f9bbe2b4",
+      "an6.10": "c0cce7a37e529461426d8d9ad3e250b7cc6abb1c",
+      "an6.25": "991e779afc3acdf8f9a8c6dd1c9aacd78ae98270",
+      "an6.44": "bd8f96d7c20dbfdc1c4c40407cd9e8e8f0170680",
+      "an10.75": "668e3dde419a1704f4fc029c29fe3f2d3d439d48",
+      "sn55.54": "3282fe970869b9e3456ba0ee0f6bb5468e9107a2"
+    },
+    "eighth_pass_chinese_source_blobs": {
+      "sa-2.157": "57a487c27b776564f61c65e3007503b40654685a",
+      "sa932": "d3cae0a351fb62179119be35a426f8891501a037",
+      "sa858": "466275cbe376583cb65490e485e9b94b839092f3",
+      "sa-2.156": "1e3e86c84bb3860a4da9378daa0534c39ef454cc",
+      "sa931": "e9c967bfe251f9ff12854bbd24f30eadc4341490",
+      "sa991": "4c63d202d28f369822a7f3c9d273bc4e6fdfff79",
+      "sa990": "1e5bbf36324424529f863ad0ba9b2aa92c28f038",
+      "sa1122": "d165bcf4a1bd897ce5b6ae72a187f4a6da947e61",
+      "t113": "d8277502fb7e0d45b0839822cd41968d1ee506f1",
+      "sa857": "3aaac39316e46b70bb2dd28c0888282fb4d91b99"
     }
   },
   "relations": [
@@ -1333,7 +1383,8 @@
           "an11.11#3.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Anchored relation leads to common six-recollection exposition (AN11.11:3.10–8.12; AN6.10:2.2–7.13); opening questions and five foundations differ."
     },
     {
       "type": "full",
@@ -1352,7 +1403,8 @@
           "an11.11"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Shared robe-sewing/departure and five foundations plus six recollections. Chinese foundations are faith, virtue, learning, generosity, wisdom; Pāli faith, energy, mindfulness, collectedness, wisdom. Chinese abbreviated list, seeing Buddha/monks through practice."
     },
     {
       "type": "full",
@@ -1371,7 +1423,8 @@
           "an11.11"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Same occasion and five plus six; Chinese uses different five and explicit trainee/hen simile, not a promise of immediate nibbāna."
     },
     {
       "type": "full",
@@ -1450,7 +1503,8 @@
           "an11.13"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Nandiya at Sāvatthī for rains; Chinese supports Buddha/monks, Pāli manages affairs. Chinese six regular recollections instead of six foundations plus five recollections; Chinese explicitly names Saṅgha and virtue."
     },
     {
       "type": "full",
@@ -1469,7 +1523,8 @@
           "an11.13"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "T II 505b21–506c07: Nandiya troubled at departure; five lay qualities plus six recollections; after collectedness explicitly sees four truths. Different from AN11.13 five recollections, and from brief SĀ858. T113 heading lists SĀ857; its body also differs from that fivefold text."
     },
     {
       "type": "full",
@@ -4497,7 +4552,8 @@
           "an6.10"
         ]
       ],
-      "status": "open"
+      "status": "related-full-bodies-reviewed",
+      "note": "Same six objects but AN6.25 addresses monks; identifies escape from five sensual strands and purification, not joy-to-collectedness sequence; related formula rather than same dialogue."
     },
     {
       "type": "full",
@@ -4516,7 +4572,8 @@
           "an6.10"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Same Mahānāma and six objects, joy-to-collectedness chain; Chinese question and conclusion explicitly about trainee monks striving for arahantship; impartial toward relatives/enemies."
     },
     {
       "type": "full",
@@ -4535,7 +4592,8 @@
           "an6.10"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Same Mahānāma and six recollections; SĀ931 explicitly about trainee monks pursuing nibbāna (hunger simile, abbreviated middle); do not infer direct lay instruction on arahantship from questioner alone."
     },
     {
       "type": "full",
@@ -4592,7 +4650,8 @@
           "an6.44"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Chinese abbreviated opening/closing refer to SĀ990; unnamed monk rather than Ānanda, changed sequence of three paired types; common contrast of learning, view and episodic release; warning against judging."
     },
     {
       "type": "full",
@@ -15779,7 +15838,8 @@
           "sa1122"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Nandiya and Sakyan assembly vs Mahānāma and robe-making. SĀ explicitly includes sick laywomen, three assurances vs Pāli four; both family/desire to cessation, Chinese grouped heavenly sensuality and existence, Pāli graded heavens and Brahmā; both compare liberation to a monk's."
     },
     {
       "type": "full",
@@ -19607,7 +19667,8 @@
           "an10.75"
         ]
       ],
-      "status": "open"
+      "status": "related-full-bodies-reviewed",
+      "note": "Same narrative and culmination but ten vs six person types and different Isidatta kinship (pitāmaha vs petteyya); moral restraint and wisdom complement each other."
     },
     {
       "type": "resembling",
@@ -19947,7 +20008,8 @@
           "an6.44"
         ]
       ],
-      "status": "open"
+      "status": "related-full-bodies-reviewed",
+      "note": "SĀ990 preserves Ānanda and complete question/ending; paired types closer to AN10.75; explicitly distinguishes Pūraṇa's virtue and Isidatta's wisdom. Not a second exact AN6.44 full formulation."
     },
     {
       "type": "resembling",
