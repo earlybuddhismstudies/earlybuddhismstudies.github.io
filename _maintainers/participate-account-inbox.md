@@ -97,9 +97,8 @@ in the repository; production activation is deliberately not yet approved.
 - [ ] Authorize and deploy the private owner role and merge the live Firestore
   rules without weakening other account protections; verify owner and
   ordinary-account access and decision boundaries.
-- [ ] Decide whether to enable the proposed hourly private-inbox check (AI
-  resource use) or a secure event-driven integration. Do not start recurring
-  checks, upgrade Firebase, or create a credential without approval.
+- [x] Founder selected the secure, demand-driven Firebase-to-GitHub integration (29 December 2026). Do not activate a 15-minute polling task. No other recurring private-inbox polling schedule is authorized by this decision; keep the existing legacy public-issue and Concept tasks distinct.
+- [ ] Provision and verify the private event path described below before enabling an AI receiver. This is approval to prepare the connection, not approval of a billing upgrade, public data transfer, or a broad IAM grant.
 - [ ] Implement and verify the full private intake-to-disposition workflow:
   authenticated founder requests directly actionable; independently
   verified small visitor fixes directly actionable; uncertain or consequential
@@ -110,6 +109,15 @@ in the repository; production activation is deliberately not yet approved.
 
 This is the durable maintainer checkpoint for the future Vision & Roadmap
 revision. It contains no confidential account or submission information.
+
+
+### Event-only intake — approved direction, deployment pending (29 December 2026)
+
+Prefer a server-side event on the creation of a valid `communitySubmissions/{receipt}` document; separately consider an authenticated transition to `approved` as a new authorized work item. Do not trigger on an editorial reply or a resolved/declined status. Deduplicate deliveries durably before any AI starts, and retain pending work on failed delivery. No interval polling, including a 15-minute cron or AI task, is enabled by this change.
+
+A bridge may send only an opaque, authenticated work-available indication to a trusted private receiver. Do not transmit a submission body, quote, page, title, UID, receipt, access token, or private queue metadata to the public repository, pull-request contents, issues, public workflow logs or artifacts. The receiving reviewer must independently authenticate to the private inbox and validate the immutable record and owner role before acting. Reuse the existing disposition policy and source checks, not the legacy public-issue queue. A signal is not editorial approval or completed work. Do not relax the existing PR #6 verification or make a Firebase submission itself a public GitHub event.
+
+Production Firebase Cloud Functions require the Blaze billing plan ([Firebase deployment guide](https://firebase.google.com/docs/functions/get-started)). The existing development plan identifies the project as Spark; verify the actual plan and secure authorized admin connection before deployment. Keep Spark unless the founder explicitly approves the billing change. If a separate private, event-capable integration is available without a billing upgrade, verify its access, permissions, retry and deduplication behavior first. No credentials in source files or browser code. No public receiver or recurring automation until a synthetic event-only end-to-end test proves that one new request can wake exactly one review, an empty/unchanged inbox causes no AI start, and private data remains in Firebase. If administratively blocked, leave the editor inbox available for manually requested review and report the limitation; do not claim activation.
 
 ## Dialog interaction
 
