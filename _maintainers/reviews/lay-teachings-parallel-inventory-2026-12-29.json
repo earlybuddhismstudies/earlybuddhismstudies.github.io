@@ -13,12 +13,12 @@
     "resembling": 169
   },
   "status_counts": {
-    "open": 1070,
-    "full-received-bodies-reviewed": 26,
+    "open": 1054,
+    "full-received-bodies-reviewed": 34,
+    "related-full-bodies-reviewed": 30,
     "locator-mismatch-reviewed": 5,
     "reused-complete-ebs-review": 5,
-    "exact-connected-passages-reviewed": 24,
-    "related-full-bodies-reviewed": 23,
+    "exact-connected-passages-reviewed": 25,
     "fragment-body-reviewed": 1
   },
   "seed_ids": [
@@ -447,7 +447,18 @@
       "an4.18",
       "an4.19",
       "an4.64",
-      "an4.40"
+      "an4.40",
+      "an10.92",
+      "an9.27",
+      "sn12.41",
+      "sn55.28",
+      "an5.179",
+      "an9.28",
+      "sn55.29",
+      "sn55.40",
+      "sn55.2",
+      "sn55.11",
+      "sn55.30"
     ],
     "pali_targeted": [
       "dn33:2.2.110–119",
@@ -496,7 +507,13 @@
       "sa667",
       "sa89",
       "sa90",
-      "sa-2.90"
+      "sa-2.90",
+      "sa845",
+      "sa846",
+      "sa855",
+      "ma128",
+      "sa833",
+      "sa1127"
     ],
     "unlocated_priority": [
       "sht-sutta43",
@@ -622,6 +639,12 @@
         "status": "complete-received-poem-reviewed",
         "locator": "Thag3.5:1–3; old verse IDs 231–232 = 1–2",
         "limits": "Poem counted apart from Pāli discourses."
+      },
+      {
+        "id": "sn55.11",
+        "status": "related-full-bodies-reviewed-not-indexed",
+        "locator": "SN55.11:1–2; AN5.179:3–6",
+        "limits": "Same four markers addressed to nuns; not an independent AN5.179 whole-discourse parallel."
       }
     ],
     "third_pass_chinese_source_blobs": {
@@ -712,7 +735,28 @@
         "scope": "Two joined fragments of same leaf, transliteration r1–6 and v1–5, comparison with DN31:8–14; distinguish reconstructed text from preserved text.",
         "status": "fragment-body-reviewed-not-indexed"
       }
-    ]
+    ],
+    "seventh_pass_pali_source_blobs": {
+      "an10.92": "fa322d3a045419f7e4d1b7f00b676d25d8d0467f",
+      "an9.27": "2b1c69036a3cff8bb77af71d679aba3553a54667",
+      "sn12.41": "a6ed5a2ffca5ba4117b57b2a92c98565dfa9c177",
+      "sn55.28": "dae21eb30cda78099f9c6140652693430e54d3a1",
+      "an5.179": "1456987b94bb9bb6e0acfe05b2e5182f80c2cb02",
+      "an9.28": "fb264c741e49c2983259d3c60e6381a203877a64",
+      "sn55.29": "ea122c3ec81b6ecc1bc8cdb0ed5daaf44986f91d",
+      "sn55.40": "0ee556766e639da4256b2bae24ee874f547440a2",
+      "sn55.2": "1132dbbb697e48958565409478a2151958ab6dad",
+      "sn55.11": "5f847b3de7f8c1af2a2899646085fbf2893c5dca",
+      "sn55.30": "1e9a7fb7b553933f30e87770372cd5e479d4b923"
+    },
+    "seventh_pass_chinese_source_blobs": {
+      "sa845": "45cc889f3c49267cd1fa6d09e6ec997573a2cc8f",
+      "sa846": "565909fe82b02f6d61babae8a8a6670725809bb9",
+      "sa855": "4b4db08dedaa2fe99a9bbefcd7d0113ac2e2eb3b",
+      "ma128": "20b540d6fe8fee9dc04540c274b5b6174cdf8a35",
+      "sa833": "d7f02348d680c7a440892ae9b19c491feb9c3dce",
+      "sa1127": "ae619cea59ff4e7b4ce0833b84cc046294f1c5ad"
+    }
   },
   "relations": [
     {
@@ -886,7 +930,8 @@
           "an10.92"
         ]
       ],
-      "status": "open"
+      "status": "related-full-bodies-reviewed",
+      "note": "AN9.27:1–10 shorter nine-item lay instruction, no separate discernment item, versus three-part declaration in longer Pāli lay versions. Direct full bodies reviewed; no inference that wisdom excluded."
     },
     {
       "type": "full",
@@ -905,7 +950,8 @@
           "an10.92"
         ]
       ],
-      "status": "open"
+      "status": "related-full-bodies-reviewed",
+      "note": "SĀ846 T II 216a18–28, received abbreviated body with SĀ845 context, addresses monks; two variants, eightfold path and dependent arising (positive side explicit). Pāli counterpart addresses Anāthapiṇḍika; AN9.27 does not separately enumerate discernment. Not identical discourse or speaker/audience."
     },
     {
       "type": "full",
@@ -924,7 +970,8 @@
           "an10.92"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Three-part declaration, five fears, four qualities and dependent arising; AN10.92:6.2 reflection vs SN12.41:12.2 and SN55.28:4.2 careful appropriate attention; conditional formula order/abbreviations vary. Same lay recipient, no inference of chronology."
     },
     {
       "type": "full",
@@ -943,7 +990,8 @@
           "an10.92"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Three-part declaration, five fears, four qualities and dependent arising; AN10.92:6.2 reflection vs SN12.41:12.2 and SN55.28:4.2 careful appropriate attention; conditional formula order/abbreviations vary. Same lay recipient, no inference of chronology."
     },
     {
       "type": "full",
@@ -4106,7 +4154,8 @@
           "an5.179"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "AN5.179:1–22/MĀ128 T I 616a29–617b18: complete received bodies; self-declaration vs instruction to Sāriputta, positive mental elaboration and shared eventual nibbāna. No four formal jhānas named."
     },
     {
       "type": "full",
@@ -5006,7 +5055,8 @@
           "an9.27"
         ]
       ],
-      "status": "open"
+      "status": "related-full-bodies-reviewed",
+      "note": "SĀ846 T II 216a18–28, received abbreviated body with SĀ845 context, addresses monks; two variants, eightfold path and dependent arising (positive side explicit). Pāli counterpart addresses Anāthapiṇḍika; AN9.27 does not separately enumerate discernment. Not identical discourse or speaker/audience."
     },
     {
       "type": "full",
@@ -5025,7 +5075,8 @@
           "an9.27"
         ]
       ],
-      "status": "open"
+      "status": "related-full-bodies-reviewed",
+      "note": "AN9.27:1–10 shorter nine-item lay instruction, no separate discernment item, versus three-part declaration in longer Pāli lay versions. Direct full bodies reviewed; no inference that wisdom excluded."
     },
     {
       "type": "full",
@@ -5044,7 +5095,8 @@
           "an9.27"
         ]
       ],
-      "status": "open"
+      "status": "related-full-bodies-reviewed",
+      "note": "AN9.27:1–10 shorter nine-item lay instruction, no separate discernment item, versus three-part declaration in longer Pāli lay versions. Direct full bodies reviewed; no inference that wisdom excluded."
     },
     {
       "type": "full",
@@ -5063,7 +5115,8 @@
           "an9.28#1.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "AN9.28:1–5/SĀ845 (T II 215c25–216a17), monastic framing and shared declaration, but Pāli four qualities and Chinese three objects plus discernment differ; both bodies actually read."
     },
     {
       "type": "full",
@@ -15745,7 +15798,8 @@
           "sa1127"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "SN55.2:1–4/SĀ1127 T II 298c15–23: shared four factors; Chinese explicitly enumerates seven monastic and lay categories; Pāli verse adds vision of Dhamma."
     },
     {
       "type": "full",
@@ -15936,7 +15990,8 @@
           "sa833"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "SN55.30:1–4/SĀ833 T II 213c25–214a14: shared four qualities and inner bath; official vs elephant trainer, benefits lists differ; Chinese not explicit declaration of stream-entry."
     },
     {
       "type": "full",
@@ -15974,7 +16029,8 @@
           "sa845"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "SN55.29:1 (received abbreviation)/SĀ845 T II 215c25–216a17: monk audience; five fears and four vs three qualities and knowledge, four truths in Chinese. SN55.29 refers to preceding Pāli context."
     },
     {
       "type": "full",
@@ -15993,7 +16049,8 @@
           "sa846"
         ]
       ],
-      "status": "open"
+      "status": "related-full-bodies-reviewed",
+      "note": "SĀ846 T II 216a18–28, received abbreviated body with SĀ845 context, addresses monks; two variants, eightfold path and dependent arising (positive side explicit). Pāli counterpart addresses Anāthapiṇḍika; AN9.27 does not separately enumerate discernment. Not identical discourse or speaker/audience."
     },
     {
       "type": "full",
@@ -16012,7 +16069,8 @@
           "sa846"
         ]
       ],
-      "status": "open"
+      "status": "related-full-bodies-reviewed",
+      "note": "SĀ846 T II 216a18–28, received abbreviated body with SĀ845 context, addresses monks; two variants, eightfold path and dependent arising (positive side explicit). Pāli counterpart addresses Anāthapiṇḍika; AN9.27 does not separately enumerate discernment. Not identical discourse or speaker/audience."
     },
     {
       "type": "full",
@@ -16031,7 +16089,8 @@
           "sa855"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "SN55.40:1–6/SĀ855 T II 217c19–218a10: both lay Nandiya, shared heedlessness and seclusion/joy sequence; Chinese five faculties at opening, four qualities in body, lacks final dhammas manifestation."
     },
     {
       "type": "full",
@@ -16146,7 +16205,8 @@
           "sn12.41"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Three-part declaration, five fears, four qualities and dependent arising; AN10.92:6.2 reflection vs SN12.41:12.2 and SN55.28:4.2 careful appropriate attention; conditional formula order/abbreviations vary. Same lay recipient, no inference of chronology."
     },
     {
       "type": "full",
