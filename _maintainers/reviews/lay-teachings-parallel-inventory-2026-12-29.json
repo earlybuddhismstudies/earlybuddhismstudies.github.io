@@ -13,13 +13,13 @@
     "resembling": 169
   },
   "status_counts": {
-    "open": 920,
-    "full-received-bodies-reviewed": 92,
-    "related-full-bodies-reviewed": 35,
+    "open": 914,
+    "full-received-bodies-reviewed": 94,
+    "related-full-bodies-reviewed": 38,
     "exact-connected-passages-reviewed": 63,
     "locator-mismatch-reviewed": 5,
     "reused-complete-ebs-review": 22,
-    "contrasting-connected-passage-reviewed": 1,
+    "contrasting-connected-passage-reviewed": 2,
     "abbreviated-connected-context-reviewed": 13,
     "related-embedded-narrative-reviewed": 1,
     "related-verse-block-reviewed": 1,
@@ -514,7 +514,8 @@
       "dn21",
       "dn9",
       "dn17",
-      "dn18"
+      "dn18",
+      "dn14"
     ],
     "pali_targeted": [
       "dn33:2.2.110–119",
@@ -633,7 +634,12 @@
       "da28",
       "ma68",
       "da4",
-      "t9"
+      "t9",
+      "da1",
+      "ea48.4",
+      "t2",
+      "t3",
+      "t4"
     ],
     "unlocated_priority": [
       "sht-sutta43",
@@ -939,6 +945,14 @@
         "source_blob": "aead9f926f092fe63910353a0ac531c9e3349917",
         "source_path": "CBETA XML-P5 T/T04/T04n0203.xml at pin 7a838f655fbcc8232caccf9c155857e658452779",
         "limits": "Complete relevant story, not entire collection or independent early witness. All three former monks advance, unlike four independently transmitted long discourse bodies."
+      },
+      {
+        "id": "sf36",
+        "status": "selected-connected-passages-reviewed",
+        "locator": "Fukita 2003 pp. 142–154; SuttaCentral segments 249–283 (selected connected context, especially 262–274)",
+        "source_blob": "b2154868f4f22aa6375df5d2c270a5c3cae0a7b6",
+        "source_path": "sc-data html_text/san/sutta/sf/sf36.html at 9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+        "limits": "Composite reconstructed Sanskrit edition; not all individual fragments have been checked. First pair's destruction of influxes reported without separately narrated Dhamma eye or explicit ordination timing; retrospective going forth. Group explicitly goes forth before instruction."
       }
     ],
     "third_pass_chinese_source_blobs": {
@@ -1276,6 +1290,26 @@
       "ma68": "sc-data Taishō html_text/lzh/sutta/ma/ma68.html; T I 515b05–518b29",
       "da4": "sc-data Taishō html_text/lzh/sutta/da/da4.html; T I 34b05–36b22",
       "t9": "CBETA XML-P5 T/T01/T01n0009.xml at 7a838f655fbcc8232caccf9c155857e658452779; T I 213c26–216b03"
+    },
+    "sixteenth_pass_pali_source_blobs": {
+      "dn14": "cedafa40199a91d827c61f553a83ce99d5da03cf"
+    },
+    "sixteenth_pass_chinese_source_blobs": {
+      "da1": "4bdc868ee6d3c048bc03c2101c7326d5b5ffa6cd",
+      "ea48.4": "b4daee3c9b467c88c39aa166f7d9f66ff03d48c9",
+      "t2": "4b5142405078d9e4defa8d4410e0def70fea230a",
+      "t3": "b16fe299ff6f6aee373c6221f6f5678f179fdd5d",
+      "t4": "f4d41eb0832a66a893753ce1104b2c09cd01e153"
+    },
+    "sixteenth_pass_chinese_editions": {
+      "da1": "sc-data Taishō html_text/lzh/sutta/da/da1.html; T I 1b12–10c29 (preface excluded)",
+      "ea48.4": "sc-data Taishō html_text/lzh/sutta/ea/ea48.4.html; T II 790a07–791b29",
+      "t2": "CBETA XML-P5 T/T01/T01n0002.xml at 7a838f655fbcc8232caccf9c155857e658452779; T I 150a07–154a29",
+      "t3": "CBETA XML-P5 T/T01/T01n0003.xml at 7a838f655fbcc8232caccf9c155857e658452779; T I 154b09–159a19",
+      "t4": "CBETA XML-P5 T/T01/T01n0004.xml at 7a838f655fbcc8232caccf9c155857e658452779; T I 159a27–160a29"
+    },
+    "sixteenth_pass_sanskrit_targeted_source_blobs": {
+      "sf36": "b2154868f4f22aa6375df5d2c270a5c3cae0a7b6"
     }
   },
   "relations": [
@@ -5827,7 +5861,8 @@
           "da1"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Both complete bodies (DN14 chs 1–3; DĀ1 T I 1b12–10c29); ageing/illness/death before renunciation; names/roles differ; gradual discourse, Dhamma eye before ordination, full release after; no numbered lay jhāna stated."
     },
     {
       "type": "full",
@@ -9509,7 +9544,8 @@
           "dn14"
         ]
       ],
-      "status": "open"
+      "status": "related-full-bodies-reviewed",
+      "note": "Complete received body; seven-Buddha catalogue and future Buddha notices, no excursions or first instruction. Whole-ID catalogue relation has restricted actual overlap."
     },
     {
       "type": "full",
@@ -9528,7 +9564,8 @@
           "dn14"
         ]
       ],
-      "status": "open"
+      "status": "open",
+      "note": "Catalogue identifies SHT 3, 768, 685 (94–119V), 690, 916, 165.41, 412.34, 1592, 2009, 2032, 2033, 2034, 2172, 2446 and 2995; targeted reconstructed SF36 is recorded separately. Individual components remain unreviewed."
     },
     {
       "type": "full",
@@ -9547,7 +9584,8 @@
           "dn14"
         ]
       ],
-      "status": "open"
+      "status": "related-full-bodies-reviewed",
+      "note": "Complete received body through birth/youth; exceptional maternal five restraints, 不婬欲; no first instruction. Whole-ID catalogue relation has restricted actual overlap."
     },
     {
       "type": "full",
@@ -9566,7 +9604,8 @@
           "dn14"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Complete received two-scroll body covers excursions, awakening and first disciples, not the initial catalogue; explicit pre-ordination concentration/reflection, not numbered jhāna; four-truth insight before formal ordination, release after."
     },
     {
       "type": "full",
@@ -9585,7 +9624,8 @@
           "dn14"
         ]
       ],
-      "status": "open"
+      "status": "related-full-bodies-reviewed",
+      "note": "Complete received body; catalogue of Buddhas, householder hospitality setting and monastic audience, no first instructions. Whole-ID catalogue relation has restricted actual overlap."
     },
     {
       "type": "full",
@@ -9604,7 +9644,8 @@
           "dn14"
         ]
       ],
-      "status": "open"
+      "status": "open",
+      "note": "Catalogue identification: Shōgaito 1998, Three Fragments of Uighur Āgama, in Laut/Ölmez (eds), Bahşi Ögdisi, pp.375–378. Original fragment not located for direct inspection."
     },
     {
       "type": "full",
@@ -21483,7 +21524,8 @@
           "dn14"
         ]
       ],
-      "status": "open"
+      "status": "contrasting-connected-passage-reviewed",
+      "note": "Fukita reconstructed Sanskrit, SC249–283 targeted; first two receive three wonders, destruction of influxes; no separately narrated Dhamma eye or explicit timing of ordination until retrospective mention. Subsequent crowd goes forth prior to instruction. Manuscript component review incomplete."
     },
     {
       "type": "resembling",
@@ -23328,5 +23370,5 @@
       "note": "Deva visit/verses vs illness/recovery."
     }
   ],
-  "scope_note": "Initial 99 seed / 1147 pair checkpoint expanded to current 109 seed / 1154 pair scope after simultaneous EBS updates to LA-012, LA-013, LA-021 and LA-022. Earlier dispositions retained. Selected-passage reviews in those entries are not counted as full-witness dispositions in this inventory. Fourth batch retains the 109-seed pinned relation scope; newly inspected non-indexed comparators and later quotations are separately recorded, and MN54/MĀ203 disposition is updated. SHT catalogue entries are still open despite identification of components. Fifth batch retains the frozen 109-seed/1,154 relation universe: 15 new complete Pāli and eight new complete received Chinese bodies (including comparators); selected DN33 and Jātaka verses kept separate. Source-specific related and exact-anchored dispositions reflect inspected material, not separate independent witnesses. AN4.62 and AN5.177 have no indexed exact direct relations within this universe, not proof of no parallel."
+  "scope_note": "Initial 99 seed / 1147 pair checkpoint expanded to current 109 seed / 1154 pair scope after simultaneous EBS updates to LA-012, LA-013, LA-021 and LA-022. Earlier dispositions retained. Selected-passage reviews in those entries are not counted as full-witness dispositions in this inventory. Fourth batch retains the 109-seed pinned relation scope; newly inspected non-indexed comparators and later quotations are separately recorded, and MN54/MĀ203 disposition is updated. SHT catalogue entries are still open despite identification of components. Fifth batch retains the frozen 109-seed/1,154 relation universe: 15 new complete Pāli and eight new complete received Chinese bodies (including comparators); selected DN33 and Jātaka verses kept separate. Source-specific related and exact-anchored dispositions reflect inspected material, not separate independent witnesses. AN4.62 and AN5.177 have no indexed exact direct relations within this universe, not proof of no parallel. Sixteenth batch keeps the 109-seed/1,154 relation universe: one additional complete Pāli and five additional complete received Chinese bodies; one targeted reconstructed Sanskrit edition comparison. The shorter Chinese witnesses are complete as received but do not cover the first teaching. Individual SHT-sutta1 components and UF10 remain open."
 }
