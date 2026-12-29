@@ -62,9 +62,9 @@ jobs:
             git fetch origin main
             git checkout -B content-update-dates origin/main
             python3 scripts/content_update_dates.py
-            # Initial rollout only: flush old public presentation entry keys.
+            # Bilingual rollout: flush old public presentation entry keys.
             # The existing verified cache/template workflows own later releases.
-            if grep -Fq "VERSION = 'content-date-24'" scripts/refresh_navigation_cache.py && ! grep -Fq 'site-navigation.js?v=content-date-24' index.html; then
+            if grep -Fq "VERSION = 'bilingual-27'" scripts/refresh_navigation_cache.py && ! grep -Fq 'site-navigation.js?v=bilingual-27' index.html; then
               python3 scripts/refresh_navigation_cache.py
             fi
             if git diff --quiet; then
