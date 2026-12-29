@@ -376,7 +376,10 @@ try{
         assert.equal(visual.figures,8,name+' eight visual reading aids');
         assert.equal(visual.tables,4,name+' four evidence and glossary tables');
         assert.equal(visual.images.length,3,name+' three illustrations');
-        assert.ok(visual.images.every(([w,h])=>w===1536&&h===1024),name+' images decoded');
+        assert.equal(new Set(visual.images.map(img=>img.source)).size,3,name+' three distinct original illustrations');
+        assert.ok(visual.images.every(({source,src,w,h})=>source &&
+          (source===src ? w===1536&&h===1024 : w===1080&&h===720)),
+          name+' original or exact registered alpha illustrations decoded');
         const opening = await evaluate(conceptArtAuditExpression({ expectedSource: '/assets/lotus/anapanasati/training.webp' }));
         assert.deepEqual(opening.errors, [], name + ' existing article opening artwork: ' + JSON.stringify(opening));
         assert.equal(visual.definitionLinks,17,name+' definition map entries');
