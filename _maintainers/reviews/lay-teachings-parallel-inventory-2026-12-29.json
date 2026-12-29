@@ -13,9 +13,9 @@
     "resembling": 169
   },
   "status_counts": {
-    "open": 1106,
+    "open": 1105,
     "locator-mismatch-reviewed": 2,
-    "full-received-bodies-reviewed": 19,
+    "full-received-bodies-reviewed": 20,
     "reused-complete-ebs-review": 5,
     "exact-connected-passages-reviewed": 3,
     "related-full-bodies-reviewed": 19
@@ -420,10 +420,18 @@
       "mn73",
       "mn97",
       "sn55.21",
-      "sn55.22"
+      "sn55.22",
+      "mn51",
+      "mn53",
+      "mn54",
+      "an4.198",
+      "an7.67",
+      "sn35.243"
     ],
     "pali_targeted": [
-      "dn33:2.2.110–119"
+      "dn33:2.2.110–119",
+      "mn60:35.1–38.2 (selected four-person formula)",
+      "mn94:5.1–6.3 (selected dialogue)"
     ],
     "chinese_edition": "sc-data 9bb38e61575182ffecc36158a3a49655cdc4a6c5 received Taisho text, exact pinned file body consulted",
     "chinese_full": [
@@ -450,17 +458,22 @@
       "sa-2.198",
       "ma27",
       "sa930",
-      "sa-2.155"
+      "sa-2.155",
+      "sa1176",
+      "ma203"
     ],
     "unlocated_priority": [
       "sht-sutta43",
       "sf100",
       "sf23",
-      "sht-sutta66"
+      "sht-sutta66",
+      "sht-sutta7",
+      "sht-sutta61"
     ],
     "secondary_consulted": [
       "Anālayo 2011, vol. 2, pp. 822–824 (table 15.1 and notes), project source PDF",
-      "Anālayo 2011, vol. 1, pp. 393–399 (MN 73; p. 394 n. 28 identifies T 1482); vol. 2, pp. 566–570 (MN 97, p. 569 n. 204)"
+      "Anālayo 2011, vol. 1, pp. 393–399 (MN 73; p. 394 n. 28 identifies T 1482); vol. 2, pp. 566–570 (MN 97, p. 569 n. 204)",
+      "Anālayo 2011, vol. I, pp. 309, 313–317 (notes 1–2, 19–22 and comparative discussion), project source PDF"
     ],
     "reused_complete_review": [
       {
@@ -496,6 +509,45 @@
         "locator": "SA 930 T II 237c03–07; SN 55.21:2–3",
         "status": "related-full-bodies-reviewed-not-indexed",
         "limits": "Shared cultivated qualities/conclusion; existing whole-ID relation to SN55.22 retained."
+      },
+      {
+        "id": "mn51–an4.198",
+        "status": "related-full-bodies-reviewed-not-indexed",
+        "locator": "MN 51:5–28; AN 4.198:1–15",
+        "limits": "Shared four-person typology and gradual path, not Pessa dialogue. Related internal comparator."
+      },
+      {
+        "id": "mn51–mn60–mn94",
+        "status": "selected-connected-passages-reviewed-not-indexed",
+        "locator": "MN 60:35.1–38.2; MN 94:5.1–6.3",
+        "limits": "Householders and brahmin addressed respectively; not full-body reviews of MN60 or MN94 in this pass."
+      },
+      {
+        "id": "mn53–an7.67",
+        "status": "related-full-bodies-reviewed-not-indexed",
+        "locator": "MN 53:11–18, 23; AN 7.67:13–25",
+        "limits": "PTS AN 7:63 is SC AN 7.67, not SC AN 7.63. Seven qualities and jhānas; different setting and purpose."
+      },
+      {
+        "id": "mn53–sn35.243–sa1176",
+        "status": "related-full-bodies-reviewed-not-indexed",
+        "locator": "MN 53:2–6 and 26; SN 35.243:1–3, 8–9; SĀ 1176 T II 316a10–c22",
+        "limits": "PTS SN 35:202 = SC SN 35.243. Parallel pair SN/SĀ; MN53 shares setting only, distinct audience, speaker and subject. SĀ 1176 closes by inviting both lay and ordained transmission."
+      },
+      {
+        "id": "t1509",
+        "carrier": "Mahāprajñāpāramitā-(upadeśa-)śāstra; later treatise",
+        "status": "three-reported-quotations-inspected",
+        "source": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T25/T25n1509.xml",
+        "blob": "af335855924cb358ece8ed8050203a10e6ae44d9",
+        "locator": "T XXV 86b24–29; 173c04–09; 249c23–250a02",
+        "limits": "Reported by Anālayo p313 n20/Lamotte. Exchanges on effort; latter two name seven awakening factors and monks, last includes back pain/rest. No lay-addressed seven-good-qualities instruction, no independent MN53 early witness."
+      },
+      {
+        "id": "Pudgala-sūtra",
+        "status": "original-not-located",
+        "locator": "Melzer 2006:306–329 per Anālayo (2011) vol. I p.309 n.2",
+        "limits": "Reported complete exposition of four person types, not proof of Pessa's statement."
       }
     ],
     "third_pass_chinese_source_blobs": {
@@ -508,6 +560,20 @@
       "ma27": "32202a07e8059c958ff9e4e318ea6a1104d4bc99",
       "sa930": "2a07da4ec0a456344c135a716d03c99f96861961",
       "sa-2.155": "3b0f0d04547ab6370d9f94e75c1071140a97a328"
+    },
+    "fourth_pass_pali_source_blobs": {
+      "mn51": "a59e8f4a7847255dca3504e15b085e08657d8721",
+      "mn53": "8800aba86d671565f9e50e46dce3a234366f1a2c",
+      "mn54": "48c3f2fb494008395f6ed19bbca9c481095eac90",
+      "an4.198": "baa89ea741b6860a2e0706c72fbe6c4785cfe3c4",
+      "an7.67": "f2c68e89ef1621cb74c4cfca396ab79afd391916",
+      "sn35.243": "ff26454f27805a977a8954b93fd650006e6ee7d9",
+      "mn60": "ae24c4413285eb81e25ab5900639fc2a89c98022",
+      "mn94": "0491d9fcbc4388af248a5ae6b05a0eeaf04e7cf7"
+    },
+    "fourth_pass_chinese_source_blobs": {
+      "sa1176": "5b5c9447a1a5b7d9e7bb3cc53b1e05010a57d1da",
+      "ma203": "dbe886924a007ec187445e93047909eba3170bc9"
     }
   },
   "relations": [
@@ -13730,7 +13796,8 @@
           "ma203"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Complete received Pali and Chinese bodies reviewed. Shared inner renunciation, divergent eight conduct factors, seven vs eight sensual similes, Pali unified equanimity/three knowledges vs Chinese explicit later jhanas/destruction of influxes; only MĀ 203 reports Potaliya's Dhamma eye. No claim he attained jhanas."
     },
     {
       "type": "full",
@@ -14896,7 +14963,8 @@
           "mn51"
         ]
       ],
-      "status": "open"
+      "status": "open",
+      "note": "Catalogue identity resolved, but no original transcriptions inspected: SHT I 422 pp189–190; III 879 pp128–129, III 996 pp257–258; IV 165 fol27 pp200–203; V 1153 p152, V 1359 pp244–245. Anālayo (2011) p309 n2; https://www.dhammatalks.net/suttacentral/sc2016/sc/sht.html. Shared four-person/ascetic formulas, not established whole parallel; remains open."
     },
     {
       "type": "full",
@@ -15125,7 +15193,8 @@
           "mn54"
         ]
       ],
-      "status": "open"
+      "status": "open",
+      "note": "Legacy catalogue lists SHT 1332 and 1493; Anālayo 2011 p313 n22 reports SHT V 1332a p226, VI 1493 p161, X 3917 p217. Closing lines followed by beginning MN26 counterpart; original readings not yet inspected. Catalogue identity only, remains open."
     },
     {
       "type": "full",
@@ -22370,5 +22439,5 @@
       "note": "Deva visit/verses vs illness/recovery."
     }
   ],
-  "scope_note": "Initial 99 seed / 1147 pair checkpoint expanded to current 109 seed / 1154 pair scope after simultaneous EBS updates to LA-012, LA-013, LA-021 and LA-022. Earlier dispositions retained. Selected-passage reviews in those entries are not counted as full-witness dispositions in this inventory."
+  "scope_note": "Initial 99 seed / 1147 pair checkpoint expanded to current 109 seed / 1154 pair scope after simultaneous EBS updates to LA-012, LA-013, LA-021 and LA-022. Earlier dispositions retained. Selected-passage reviews in those entries are not counted as full-witness dispositions in this inventory. Fourth batch retains the 109-seed pinned relation scope; newly inspected non-indexed comparators and later quotations are separately recorded, and MN54/MĀ203 disposition is updated. SHT catalogue entries are still open despite identification of components."
 }
