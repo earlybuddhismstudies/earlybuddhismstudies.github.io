@@ -1038,6 +1038,28 @@
       "definitions": "/texts/mn78.html#perception",
       "studyKind": "context",
       "definitionSource": "https://suttacentral.net/sn14.12/pli/ms#9.2"
+    },
+    {
+      "id": "patisankha-bala",
+      "term": "Paṭisaṅkhānabala",
+      "label": "Power of reflection",
+      "definition": "Reflecting on consequences of bodily, verbal and mental misconduct, abandoning it and cultivating good conduct.",
+      "definitionRefs": "AN 2.11–13:1.3–8 · SĀ 661 T II 184b02–09",
+      "href": "/ethical-purification-in-early-buddhism-research.html#two-powers",
+      "definitions": "/ethical-purification-in-early-buddhism-research.html#two-powers",
+      "studyKind": "context",
+      "definitionSource": "https://suttacentral.net/an2.11/pli/ms#1.4"
+    },
+    {
+      "id": "bhavana-bala",
+      "term": "Bhāvanābala",
+      "label": "Power of cultivation",
+      "definition": "Further development expressed in different contexts as abandoning the roots, awakening factors, jhānas, establishments of mindfulness or related groups.",
+      "definitionRefs": "AN 2.11–13:2.1ff. · SĀ 661–663 T II 184b09–25",
+      "href": "/ethical-purification-in-early-buddhism-research.html#two-powers",
+      "definitions": "/ethical-purification-in-early-buddhism-research.html#two-powers",
+      "studyKind": "context",
+      "definitionSource": "https://suttacentral.net/an2.13/pli/ms#2.1"
     }
   ],
   "edges": [
@@ -6507,6 +6529,155 @@
           "href": "https://suttacentral.net/ma102/lzh/sct"
         }
       }
+    },
+    {
+      "id": "reflection-power-good-conduct",
+      "from": "patisankha-bala",
+      "to": "sucarita",
+      "type": "practice",
+      "statement": "Reflect on harmful consequences, abandon misconduct and cultivate good bodily, verbal and mental conduct.",
+      "limit": "All three domains; not a new enumeration of ten courses.",
+      "sources": [
+        "sa661-two-powers",
+        "an211-two-powers",
+        "an212-two-powers",
+        "an213-two-powers"
+      ],
+      "references": {
+        "sa661-two-powers": {
+          "label": "SĀ 661 · T II 184b02–12",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa601-700/sa661.html#t0184b02"
+        },
+        "an211-two-powers": {
+          "label": "AN 2.11 · AN 2.11:1.1–2.6",
+          "href": "https://suttacentral.net/an2.11/pli/ms#1.3"
+        },
+        "an212-two-powers": {
+          "label": "AN 2.12 · AN 2.12:1.1–2.10",
+          "href": "https://suttacentral.net/an2.12/pli/ms#1.3"
+        },
+        "an213-two-powers": {
+          "label": "AN 2.13 · AN 2.13:1.1–2.7",
+          "href": "https://suttacentral.net/an2.13/pli/ms#1.3"
+        }
+      }
+    },
+    {
+      "id": "two-powers-sa661-transition",
+      "from": "patisankha-bala",
+      "to": "bhavana-bala",
+      "type": "support",
+      "statement": "Having accomplished reflection power, the disciple subsequently obtains and fulfils cultivation power.",
+      "limit": "SĀ 661 states the developmental relation but does not define cultivation power here.",
+      "sources": [
+        "sa661-two-powers"
+      ],
+      "references": {
+        "sa661-two-powers": {
+          "label": "SĀ 661 · T II 184b02–12",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa601-700/sa661.html#t0184b02"
+        }
+      }
+    },
+    {
+      "id": "two-powers-an-continuation",
+      "from": "patisankha-bala",
+      "to": "bhavana-bala",
+      "type": "continuation",
+      "statement": "After the reflection-power exposition, the Pāli texts explain cultivation power in three ways.",
+      "limit": "Textual continuation, not a proof of an invariant causal chronology.",
+      "sources": [
+        "an211-two-powers",
+        "an212-two-powers",
+        "an213-two-powers"
+      ],
+      "references": {
+        "an211-two-powers": {
+          "label": "AN 2.11 · AN 2.11:1.1–2.6",
+          "href": "https://suttacentral.net/an2.11/pli/ms#1.3"
+        },
+        "an212-two-powers": {
+          "label": "AN 2.12 · AN 2.12:1.1–2.10",
+          "href": "https://suttacentral.net/an2.12/pli/ms#1.3"
+        },
+        "an213-two-powers": {
+          "label": "AN 2.13 · AN 2.13:1.1–2.7",
+          "href": "https://suttacentral.net/an2.13/pli/ms#1.3"
+        }
+      }
+    },
+    {
+      "id": "cultivation-power-satipatthana",
+      "from": "bhavana-bala",
+      "to": "satipatthana",
+      "type": "definition",
+      "statement": "Developing the four establishments of mindfulness is cultivation power in SĀ 663.",
+      "limit": "The abbreviation also lists alternative path groups.",
+      "sources": [
+        "sa663-two-powers"
+      ],
+      "references": {
+        "sa663-two-powers": {
+          "label": "SĀ 663 · T II 184b20–25",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa601-700/sa663.html#t0184b21"
+        }
+      }
+    },
+    {
+      "id": "cultivation-power-bojjhanga",
+      "from": "bhavana-bala",
+      "to": "bojjhanga",
+      "type": "definition",
+      "statement": "Developing the seven awakening factors is cultivation power.",
+      "limit": "Explicit AN 2.12 exposition and abbreviated SĀ 663 alternative; not exclusive.",
+      "sources": [
+        "an212-two-powers",
+        "sa663-two-powers"
+      ],
+      "references": {
+        "an212-two-powers": {
+          "label": "AN 2.12 · AN 2.12:1.1–2.10",
+          "href": "https://suttacentral.net/an2.12/pli/ms#1.3"
+        },
+        "sa663-two-powers": {
+          "label": "SĀ 663 · T II 184b20–25",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa601-700/sa663.html#t0184b21"
+        }
+      }
+    },
+    {
+      "id": "cultivation-power-jhana",
+      "from": "bhavana-bala",
+      "to": "jhana",
+      "type": "definition",
+      "statement": "Dwelling in the four jhānas is cultivation power in AN 2.13.",
+      "limit": "The Chinese pair does not give a four-jhāna exposition; not an identification of reflection with jhāna.",
+      "sources": [
+        "an213-two-powers"
+      ],
+      "references": {
+        "an213-two-powers": {
+          "label": "AN 2.13 · AN 2.13:1.1–2.7",
+          "href": "https://suttacentral.net/an2.13/pli/ms#1.3"
+        }
+      }
+    },
+    {
+      "id": "cultivation-power-abandon-akusala",
+      "from": "bhavana-bala",
+      "to": "akusala",
+      "type": "practice",
+      "statement": "A trainee relying on cultivation power abandons greed, hatred and delusion and does not pursue unskillfulness.",
+      "limit": "AN 2.11; no precise jhāna or eradication threshold specified.",
+      "sources": [
+        "an211-two-powers"
+      ],
+      "references": {
+        "an211-two-powers": {
+          "label": "AN 2.11 · AN 2.11:1.1–2.6",
+          "href": "https://suttacentral.net/an2.11/pli/ms#1.3"
+        }
+      }
     }
   ],
   "sources": [
@@ -7224,6 +7395,51 @@
       "original": "https://suttacentral.net/dn18/pli/ms#27.8",
       "comparison": "/rethinking-the-threefold-training.html#threefold-supports-dn18",
       "note": "In the same context as the seven supports, the discourse gives the Pāli progression culminating in knowledge then liberation; no explicit five–three–two assignment."
+    },
+    {
+      "id": "sa661-two-powers",
+      "label": "SĀ 661",
+      "ref": "T II 184b02–12",
+      "original": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa601-700/sa661.html#t0184b02",
+      "note": "Reflection on consequences in seclusion and threefold good conduct; explicit acquisition and fulfilment of cultivation power.",
+      "study": "/ethical-purification-in-early-buddhism-research.html#two-powers",
+      "comparison": "/ethical-purification-in-early-buddhism-research.html#two-powers"
+    },
+    {
+      "id": "sa663-two-powers",
+      "label": "SĀ 663",
+      "ref": "T II 184b20–25",
+      "original": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa601-700/sa663.html#t0184b21",
+      "note": "Abbreviates the preceding exposition; cultivation power is four establishments and alternative groups. It does not separately spell out the preceding transition.",
+      "study": "/ethical-purification-in-early-buddhism-research.html#two-powers",
+      "comparison": "/ethical-purification-in-early-buddhism-research.html#two-powers"
+    },
+    {
+      "id": "an211-two-powers",
+      "label": "AN 2.11",
+      "ref": "AN 2.11:1.1–2.6",
+      "original": "https://suttacentral.net/an2.11/pli/ms#1.3",
+      "note": "Distinguishes ethical reflection and development through abandoning the roots and non-pursuit of unskillfulness.",
+      "study": "/ethical-purification-in-early-buddhism-research.html#two-powers",
+      "comparison": "/ethical-purification-in-early-buddhism-research.html#two-powers"
+    },
+    {
+      "id": "an212-two-powers",
+      "label": "AN 2.12",
+      "ref": "AN 2.12:1.1–2.10",
+      "original": "https://suttacentral.net/an2.12/pli/ms#1.3",
+      "note": "Distinguishes ethical reflection and seven awakening factors developed towards relinquishment.",
+      "study": "/ethical-purification-in-early-buddhism-research.html#two-powers",
+      "comparison": "/ethical-purification-in-early-buddhism-research.html#two-powers"
+    },
+    {
+      "id": "an213-two-powers",
+      "label": "AN 2.13",
+      "ref": "AN 2.13:1.1–2.7",
+      "original": "https://suttacentral.net/an2.13/pli/ms#1.3",
+      "note": "Distinguishes ethical reflection and the four jhānas. Textual order does not prove a universal necessary attainment sequence.",
+      "study": "/ethical-purification-in-early-buddhism-research.html#two-powers",
+      "comparison": "/ethical-purification-in-early-buddhism-research.html#two-powers"
     }
   ],
   "routes": [
@@ -8743,6 +8959,87 @@
         "sa272-harmful-perception-thought",
         "sa272-harmful-perception-cessation-satipatthana",
         "sa272-harmful-perception-cessation-animitta-samadhi"
+      ]
+    },
+    {
+      "id": "sa661-powers",
+      "label": "Reflection and cultivation (SĀ 661)",
+      "source": "sa661-two-powers",
+      "nodes": [
+        "patisankha-bala",
+        "sucarita",
+        "bhavana-bala"
+      ],
+      "kind": "network",
+      "edges": [
+        "reflection-power-good-conduct",
+        "two-powers-sa661-transition"
+      ]
+    },
+    {
+      "id": "sa663-powers",
+      "label": "Cultivation power (SĀ 663)",
+      "source": "sa663-two-powers",
+      "nodes": [
+        "bhavana-bala",
+        "satipatthana",
+        "bojjhanga"
+      ],
+      "kind": "network",
+      "edges": [
+        "cultivation-power-satipatthana",
+        "cultivation-power-bojjhanga"
+      ]
+    },
+    {
+      "id": "an211-powers",
+      "label": "Two powers (AN 2.11)",
+      "source": "an211-two-powers",
+      "nodes": [
+        "patisankha-bala",
+        "sucarita",
+        "bhavana-bala",
+        "akusala"
+      ],
+      "kind": "network",
+      "edges": [
+        "reflection-power-good-conduct",
+        "two-powers-an-continuation",
+        "cultivation-power-abandon-akusala"
+      ]
+    },
+    {
+      "id": "an212-powers",
+      "label": "Two powers (AN 2.12)",
+      "source": "an212-two-powers",
+      "nodes": [
+        "patisankha-bala",
+        "sucarita",
+        "bhavana-bala",
+        "bojjhanga"
+      ],
+      "kind": "network",
+      "edges": [
+        "reflection-power-good-conduct",
+        "two-powers-an-continuation",
+        "cultivation-power-bojjhanga"
+      ]
+    },
+    {
+      "id": "an213-powers",
+      "label": "Two powers (AN 2.13)",
+      "source": "an213-two-powers",
+      "nodes": [
+        "patisankha-bala",
+        "sucarita",
+        "bhavana-bala",
+        "jhana"
+      ],
+      "kind": "network",
+      "edges": [
+        "reflection-power-good-conduct",
+        "two-powers-an-continuation",
+        "cultivation-power-jhana"
       ]
     }
   ],
