@@ -34,7 +34,7 @@ const norm = value => value.replace(/\s+/gu, ' ').trim();
 const originalText = new Map(), originalAttrs = new Map();
 const originalTitle = document.title, originalLang = document.documentElement.lang || 'en';
 let lang = readPreference(), page = null, loading = null, pageLoaded = false, buttonGroup, statusNote;
-const exclusions = 'script,style,svg,[lang]:not([lang="en"]):not([lang="sv"]),[data-ebs-language-status],.wl-quote,.ebs-language-switch';
+const exclusions = 'script,style,svg,[lang]:not([lang="en"]):not([lang="sv"]),[data-ebs-language-status],.wl-quote,.wl-rail,[data-ebs-content-date],.ebs-language-switch';
 function translate(root, strings, seen) {
   if (!root) return;
   const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);

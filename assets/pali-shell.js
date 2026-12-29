@@ -13,4 +13,4 @@ import('/assets/research-feedback.mjs?v=content-date-24').catch(console.warn);
 import('/assets/source-passages.js?v=1').catch(console.warn);
 
 // Public English/Swedish language preference and incremental locale registry.
-import('/assets/site-language.mjs?v=1').catch(console.warn);
+import('/assets/site-language.mjs?v=2').catch(console.warn);
