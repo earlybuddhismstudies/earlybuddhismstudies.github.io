@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-29",
+  "status": "bounded primary review; prepared for propagation after guarded publication",
+  "prior_ebs": [
+    "ethical-purification-in-early-buddhism.html",
+    "ethical-purification-in-early-buddhism-research.html",
+    "study/nivarana/index.html#niv-p007",
+    "_maintainers/reviews/ethical-purification-in-early-buddhism-2026-12-27.md"
+  ],
+  "scope": "Reused previous AN 5.162/MĀ 25 ethical purification comparison and independently reviewed its speech-specific wording. Complete supplied Pāli AN 5.161, 5.162, 5.163, 5.164, 5.65, 5.66 and Chinese MĀ 25 read. AN 5.164 retains its source abbreviation. Not a complete lexical or manuscript review.",
+  "source_revisions": {
+    "pali": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+    "chinese": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+    "parallel_index": "parallel-corpus-v1-3266c5d45ad2da61f9cc"
+  },
+  "primary_sources": [
+    "https://suttacentral.net/an5.161/pli/ms#1.3",
+    "https://suttacentral.net/an5.162/pli/ms#2.3",
+    "https://suttacentral.net/an5.162/pli/ms#3.3",
+    "https://suttacentral.net/an5.162/pli/ms#4.5",
+    "https://suttacentral.net/an5.162/pli/ms#5.9",
+    "https://suttacentral.net/an5.162/pli/ms#6.10",
+    "https://suttacentral.net/an5.162/pli/ms#8.1",
+    "https://suttacentral.net/ma25/lzh/taisho",
+    "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ma/ma25.html",
+    "https://suttacentral.net/an5.163/pli/ms#2.3",
+    "https://suttacentral.net/an5.164/pli/ms#1.4",
+    "https://suttacentral.net/an5.65/pli/ms#1.3",
+    "https://suttacentral.net/an5.66/pli/ms#1.3"
+  ],
+  "relations": {
+    "an5.161": "no indexed relationship; cannot infer absence elsewhere",
+    "an5.162-ma25": "one full relationship checked both directions",
+    "an5.163-an5.164-an5.65-an5.66": "six pairwise full relationships / 12 directed rows in index, all four supplied texts directly reviewed; shared Pāli formula, not independent traditions"
+  },
+  "findings": [
+    {
+      "id": "speech-resentment-selective-attention",
+      "evidence": "AN 5.162:2.3–12, 3.3, 4.5, 5.9–11, 6.10–13, 8.1–5; MĀ 25 T I 454a05–454c16",
+      "explicit": "Sāriputta teaches five ways to remove resentment toward mixed or wholesome conduct. When someone's conduct by speech is purified but bodily conduct is not, attend to the purified speech at that time; when speech is unpurified and bodily conduct purified, turn attention to the latter. Both versions use the discard-cloth, covered pond, hoofprint water, sick traveller and clear pond similes. Where no good is visible, cultivate compassion and wish for their ethical reform, not approval of harmful speech.",
+      "differences": "Pāli repeatedly says tasmiṁ samaye (at that time) and describes intermittent openness and confidence of mind (cetaso vivaraṁ cetaso pasādaṁ). Chinese says 心少有淨 (a little mental purity) in case three, explicitly unpurified mental conduct in case four and purified mental conduct in case five. Chinese adds explicit reliance on a good friend (善知識) and a positive heavenly destination if reform occurs, where Pāli explicitly wishes reform to avert a bad rebirth. Chinese announces the context at Jetavana; Pāli supplied discourse opens with Sāriputta addressing monks. The rag simile differs in how the cloth is handled; both preserve ethical selective attention. No equivalence of exact mental terminology is asserted.",
+      "interpretation": "Speech is both one's own ethical practice and an object of selective attention in the abandonment of resentment. This is context-specific, not a ban on noticing misconduct, speaking up, or correcting it. AN 5.161:1.3–14 independently lists goodwill, compassion, equanimity, non-attention, and ownership of kamma; it is not the same five-person list."
+    },
+    {
+      "id": "speech-dialogue-and-accomplishment",
+      "evidence": "AN 5.163:2.3–7; AN 5.164:1.4–8; AN 5.65:1.3–7; AN 5.66:1.3–7",
+      "explicit": "The five qualifications for discussion (alaṁ sākaccho) or shared life (alaṁsājīvo) repeatedly combine personal accomplishment and ability to answer questions about sīla, samādhi, paññā, vimutti and vimuttiñāṇadassana. AN 5.163–164 are attributed to Sāriputta; AN 5.65–66 use the direct address bhikkhave; AN 5.66 uses kataṁ pañhaṁ rather than āgataṁ pañhaṁ.",
+      "interpretation": "The received Pāli discourse cluster gives positive evidence for informed dialogue as part of training and shared life; mature practice and communicative competence are paired. It neither states that all practice requires verbalization nor that all liberated persons must teach. No independently preserved non-Pāli parallel is registered for these four texts in the pinned index."
+    }
+  ],
+  "propagation_targets": [
+    "speech-in-early-buddhism.html: beneficial speech / community",
+    "ethical-purification-in-early-buddhism-research.html: preserve existing resentment application, add exact cross-version distinction if absent",
+    "study/nivarana/index.html#niv-p007",
+    "pali/oral-transmission.html: dialogue qualifications",
+    "themes/vinaya/community-and-seclusion.html: shared-life qualification"
+  ],
+  "publication": "Research addendum and affected live source pages updated on main by this commit; the first Speech page request stays unchanged until its guarded publication. Public deployment not yet verified.",
+  "proposed_speech_additions": [
+    {
+      "id": "speech-selective-attention-b32",
+      "links": [
+        [
+          "https://suttacentral.net/an5.162/pli/ms#3.3",
+          "AN 5.162:3–8"
+        ],
+        [
+          "https://suttacentral.net/ma25/lzh/taisho",
+          "MĀ 25 (T I 454a05–c16)"
+        ]
+      ],
+      "en": "Both distinguish bodily from verbal conduct: attend to a person's wholesome speech when bodily conduct is unwholesome, and to wholesome bodily conduct in the reverse case. The Pāli specifies attention at that time and intermittent openness and confidence of mind; the Chinese speaks of a little mental purity and explicitly envisages good friendship and a favourable rebirth through reform. When no good is discernible, both urge compassion. This trains the response to misconduct; it does not forbid proportionate correction.",
+      "sv": "Båda skiljer kroppsligt från verbalt handlande: uppmärksamma en persons gynnsamma tal när det kroppsliga handlandet är ogynnsamt, och det gynnsamma kroppsliga handlandet i det omvända fallet. Pālitexten anger uppmärksamhet vid det tillfället och tidvis öppenhet och tillit i sinnet; kinesiskan talar om en liten grad av mental renhet och nämner uttryckligen god vänskap och gynnsam återfödelse genom förändring. När inget gott kan urskiljas uppmanar båda till medkänsla. Detta tränar svaret på ett felaktigt handlande; det förbjuder inte välavvägd tillrättavisning."
+    },
+    {
+      "id": "speech-resentment-b32",
+      "links": [
+        [
+          "https://suttacentral.net/an5.162/pli/ms#4.5",
+          "AN 5.162:4.5–6.14"
+        ],
+        [
+          "https://suttacentral.net/ma25/lzh/taisho",
+          "MĀ 25 (T I 454b03–c05)"
+        ]
+      ],
+      "en": "Sāriputta specifies a contextual change of attention: when resentment is triggered by unwholesome speech, attend to wholesome bodily conduct if present. If both are unwholesome, attend to any genuine positive mental quality; if none is apparent, cultivate compassion. Both witnesses retain the prospect of ethical reform. This is a remedy for resentment, not a declaration that conduct is harmless.",
+      "sv": "Sāriputta anger en situationsbunden förändring av uppmärksamheten: när motvilja väcks av ogynnsamt tal, uppmärksamma gynnsamt kroppsligt handlande om sådant finns. Om båda är ogynnsamma, uppmärksamma en verklig gynnsam mental egenskap; om ingen sådan framträder, odla medkänsla. Båda textvittnena bevarar möjligheten till etisk förändring. Detta är ett medel mot motvilja, inte ett påstående att handlandet är harmlöst."
+    },
+    {
+      "id": "speech-dialogue-b32",
+      "links": [
+        [
+          "https://suttacentral.net/an5.163/pli/ms#2.3",
+          "AN 5.163:2.3–7"
+        ],
+        [
+          "https://suttacentral.net/an5.65/pli/ms#1.3",
+          "AN 5.65:1.3–7"
+        ]
+      ],
+      "en": "The corresponding Pāli discussion formula pairs personal accomplishment in ethical conduct, collectedness, wisdom, liberation and knowledge and vision of liberation with the ability to answer questions on each. AN 5.164 and AN 5.66 apply the same qualifications to shared life. The four Pāli texts are related repetitions, not four independent transmission traditions; no other-language witness is registered for them in the pinned index.",
+      "sv": "Den motsvarande pāliformeln om samtal förenar personlig utveckling av etiskt handlande, samling, visdom, befrielse och kunskap och insikt om befrielse med förmågan att besvara frågor om vart och ett. AN 5.164 och AN 5.66 tillämpar samma kvalifikationer på gemensamt liv. De fyra pālitexterna är besläktade upprepningar, inte fyra självständiga traderingstraditioner; inga textvittnen på andra språk är registrerade för dem i det låsta indexet."
+    },
+    {
+      "id": "speech-shared-life-b32",
+      "links": [
+        [
+          "https://suttacentral.net/an5.164/pli/ms#1.4",
+          "AN 5.164:1.4–8"
+        ],
+        [
+          "https://suttacentral.net/an5.66/pli/ms#1.3",
+          "AN 5.66:1.3–7"
+        ]
+      ],
+      "en": "The two related Pāli discourses describe a suitable companion in the holy life as someone who combines five personal accomplishments with the ability to answer questions about each. AN 5.163 and AN 5.65 use the same formula for discussion. This supports a place for informed dialogue alongside seclusion, without making speech obligatory on every occasion.",
+      "sv": "De två besläktade pālidiskurserna beskriver en lämplig följeslagare i det heliga livet som någon som förenar fem personliga fulländningar med förmågan att besvara frågor om var och en. AN 5.163 och AN 5.65 använder samma formel för samtal. Detta ger stöd för kunnigt samtal vid sidan av avskildhet, utan att göra tal obligatoriskt vid varje tillfälle."
+    }
+  ],
+  "propagated_paths": [
+    "ethical-purification-in-early-buddhism-research.html",
+    "study/nivarana/index.html",
+    "pali/oral-transmission.html",
+    "themes/vinaya/community-and-seclusion.html"
+  ]
+}
