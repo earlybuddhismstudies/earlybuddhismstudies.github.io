@@ -31,11 +31,12 @@ const ui = {
   'Search Early Buddhism Studies':'Sök i Early Buddhism Studies',
   'AI-assisted · Not expert-reviewed · May contain errors':'AI-stött · Ej sakkunniggranskat · Kan innehålla fel',
   'AI-assisted research, not independently expert-reviewed; may contain errors. About our research.':'AI-stödd forskning, inte oberoende sakkunniggranskad; kan innehålla fel. Om vår forskning.',
-  'Content updated':'Innehållet uppdaterat','Study resources':'Studieresurser',
+  'Content updated':'Innehållet uppdaterat',
   'On this page':'På denna sida','Study contents':'Sidans innehåll','Study Pāli':'Studera pāli',
   'Guided course':'Guidad kurs','Skip to the reading':'Hoppa till läsningen',
   'Reading contents':'Läsningens innehåll','The narrative':'Berättelsen',
-  'Going Forth chapters':'Kapitel i Att gå ut i hemlöshet','Continue the story':'Fortsätt berättelsen'
+  'Going Forth chapters':'Kapitel i Att gå ut i hemlöshet','Continue the story':'Fortsätt berättelsen',
+  'Choose the EBS study or the text on SuttaCentral':'Välj EBS-studien eller texten på SuttaCentral'
 };
 const norm = value => value.replace(/\s+/gu, ' ').trim();
 const originalText = new Map(), originalAttrs = new Map();
@@ -70,14 +71,30 @@ function attribute(element, name, strings=ui) {
  // Restore only the lookup-generated wrappers; keep native inline markup and links.
 function prepareLocalizedReading(root) {
   setLocale(root,'sv');
+  const saved=originalAttrs.get(root);
+  if(!('data-ebs-language-reading' in saved)) saved['data-ebs-language-reading']=root.getAttribute('data-ebs-language-reading');
+  root.setAttribute('data-ebs-language-reading','');
   const parents=new Set();
-  for (const word of root.querySelectorAll('.ebs-pali-word[data-ebs-lookup]')) {
+  for (const word of root.querySelectorAll('.ebs-pali-word[data-ebs-lookup],a[data-ebs-auto-reference]')) {
     if (word.closest('[lang]:not([lang="en"]):not([lang="sv"])')) continue;
     const parent=word.parentNode;
     parents.add(parent);
     word.replaceWith(document.createTextNode(word.textContent));
   }
   for(const parent of parents) parent.normalize();
+}
+let readingChromeObserver, observedReading;
+function observeReadingChrome(content,pack) {
+  if(observedReading===content) return;
+  observedReading=content;
+  readingChromeObserver?.disconnect();
+  readingChromeObserver=new MutationObserver(records=>{
+    if(lang!=='sv') return;
+    if(records.some(r=>r.target.closest?.('[data-ebs-research-note]') ||
+      [...r.addedNodes].some(n=>n.nodeType===1&&(n.matches('[data-ebs-research-note]')||n.querySelector('[data-ebs-research-note]')))))
+      localizeReadingChrome(content,pack);
+  });
+  readingChromeObserver.observe(content,{childList:true,subtree:true});
 }
 function localizeReadingChrome(content, pack) {
   const strings={...ui,...pack.strings,...pack.attributes};
@@ -203,7 +220,7 @@ function apply() {
   if (!header.contains(buttonGroup)) header.insertBefore(buttonGroup,header.querySelector('.ps-icons') || null);
   updateButtons();
   document.documentElement.dataset.ebsReaderLanguage=lang;
-  if (lang === 'en') { const changed=announcedLang==='sv'; restoreEnglish(); mountNote(false); announceLocale(); if(changed && page?.prepare==='reading') window.EBSPaliLookup?.scan(document.querySelector('main')); return; }
+  if (lang === 'en') { const changed=announcedLang==='sv'; restoreEnglish(); mountNote(false); announceLocale(); if(changed && page?.prepare==='reading') { const root=document.querySelector('main'); window.EBSPaliLookup?.scan(root); window.EBSPathReferences?.scan(root); } return; }
   // Only the shared chrome; never change a Pāli exercise, displayed source quotation or user text.
   for (const root of document.querySelectorAll('#ps-nav,.ebs-global-nav,.ps-head .ebs-header-search')) {
     translate(root,ui); setLocale(root,'sv');
@@ -212,7 +229,7 @@ function apply() {
   }
   const seen = new Set();
   const content = page && document.querySelector(page.scope);
-  if (content) { if(page.prepare==='reading') prepareLocalizedReading(content); translate(content,page.strings,seen); if(page.prepare==='reading') localizeReadingChrome(content,page); }
+  if (content) { if(page.prepare==='reading') prepareLocalizedReading(content); translate(content,page.strings,seen); if(page.prepare==='reading') { localizeReadingChrome(content,page); observeReadingChrome(content,page); } }
   announceLocale();
   const complete = Boolean(content && !content.hasAttribute('data-ebs-i18n-partial') && page.status === 'complete' &&
     [...seen].every(key => Object.hasOwn(page.strings,key)) &&
@@ -252,4 +269,5 @@ if (!window.__ebsSiteLanguageStarted) {
   window.__ebsSiteLanguageStarted=true;
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
 }
+
 

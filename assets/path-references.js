@@ -81,7 +81,7 @@
 
   function linkText(node) {
     const text = node.data;
-    if (!studies.size || !/\d/.test(text)) return;
+    if (!studies.size || !/\d/.test(text) || node.parentElement?.closest('[data-ebs-language-reading]')) return;
     let end = 0, fragment;
     for (const match of text.matchAll(citationPattern)) {
       const id = citationId(match);
@@ -95,6 +95,7 @@
       fragment.append(text.slice(end,match.index));
       const a = document.createElement('a');
       a.textContent = match[0];
+      a.dataset.ebsAutoReference = '';
       const segment = match[3] && /^(mn|dn|sn|an)/.test(id) ? '/en/sujato#'+match[3] : '';
       a.href = 'https://suttacentral.net/'+id+segment;
       fragment.append(a);
@@ -107,6 +108,7 @@
           const b = document.createElement('a');
           b.href = 'https://suttacentral.net/'+second;
           b.textContent = pair[2];
+          b.dataset.ebsAutoReference = '';
           b.setAttribute('aria-label',label(second));
           fragment.append(pair[1],b);
           end += pair[0].length;
@@ -232,6 +234,8 @@
     }
     pending.forEach(linkText);
   }
+  // Explicit links remain active in localized reading; auto-generated links can be rebuilt in English.
+  window.EBSPathReferences={scan:root=>scan(root||document.body)};
   // Registers, quotations, study tools and search results can change after load.
   new MutationObserver(changes => {
     for (const change of changes) {
@@ -277,3 +281,4 @@
     }).catch(() => { /* Preserve source URLs when the directory is offline. */ });
   }
 })();
+

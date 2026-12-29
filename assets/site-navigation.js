@@ -136,7 +136,7 @@ if (ebsConceptPage) {
 }
 
 // Shared across research pages, collections and the language studio.
-import('/assets/pali-shell.js?v=' + (ebsConceptPage ? ebsTemplateAssetVersion + '-reading-position-26' : 'reading-position-26')).catch(console.warn);
+import('/assets/pali-shell.js?v=' + (ebsConceptPage ? ebsTemplateAssetVersion + '-reading-position-27' : 'reading-position-27')).catch(console.warn);
 
 /* Source quotations: keep citation and translation credit together below the text. */
 function ebsSourceQuoteFooters(){
@@ -158,7 +158,7 @@ if (/^\/study\/[a-z0-9-]+\/(?:index\.html)?$/.test(location.pathname) && documen
 }
 
 // The two entry points share one browser module instance.
-import('/assets/path-references.js?v=dn4-study-1').catch(console.warn);
+import('/assets/path-references.js?v=bilingual-reading-1').catch(console.warn);
 
 }
 
@@ -173,7 +173,8 @@ import('/assets/source-passages.js?v=1').catch(console.warn);
 import('/assets/header-tools.mjs?v=preferences-1').catch(console.warn);
 
 // Public English/Swedish language preference and incremental locale registry.
-import('/assets/site-language.mjs?v=8').catch(console.warn);
+import('/assets/site-language.mjs?v=9').catch(console.warn);
 
 import('/assets/lotus-alpha.mjs?v=1').catch(console.warn);
+
 
