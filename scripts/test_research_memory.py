@@ -105,6 +105,23 @@ class Memory(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     events(json.dumps(dict(historical, **change)), {})
 
+    def test_exact_mn122_scope_repair(self):
+        path = Path(__file__).resolve().parents[1] / '_research-memory/events.jsonl'
+        rows = [json.loads(line) for line in path.read_text().splitlines()]
+        ids = {'ethical-purification-mn122-related-propagation-20261229',
+               'ethical-purification-mn122-upayika-quotation-20261229'}
+        historical = [r for r in rows if r['id'] in ids]
+        self.assertEqual(len(historical), 2)
+        for row in historical:
+            with self.subTest(id=row['id']):
+                self.assertNotIn('limits',row)
+                result = events(json.dumps(row),row['blobs'])[0]
+                self.assertEqual(result['status'],'open')
+                self.assertTrue(result['limits'])
+                self.assertFalse(result['recheck'])
+                with self.assertRaises(ValueError):
+                    events(json.dumps(dict(row,note=row['note']+' Changed.')),row['blobs'])
+
     def historical_partial_events(self):
         path = Path(__file__).resolve().parents[1] / '_research-memory/events.jsonl'
         ids = {'collections-uddana-sanskrit-tibetan-20261228',
