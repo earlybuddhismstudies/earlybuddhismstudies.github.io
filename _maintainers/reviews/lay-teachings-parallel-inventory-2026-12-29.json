@@ -13,14 +13,14 @@
     "resembling": 169
   },
   "status_counts": {
-    "open": 900,
+    "open": 873,
     "full-received-bodies-reviewed": 94,
-    "related-full-bodies-reviewed": 43,
-    "exact-connected-passages-reviewed": 67,
-    "locator-mismatch-reviewed": 5,
+    "related-full-bodies-reviewed": 51,
+    "exact-connected-passages-reviewed": 82,
+    "locator-mismatch-reviewed": 7,
     "reused-complete-ebs-review": 22,
-    "contrasting-connected-passage-reviewed": 2,
-    "related-embedded-narrative-reviewed": 5,
+    "contrasting-connected-passage-reviewed": 3,
+    "related-embedded-narrative-reviewed": 6,
     "abbreviated-connected-context-reviewed": 14,
     "related-verse-block-reviewed": 1,
     "fragment-body-reviewed": 1
@@ -521,7 +521,14 @@
       "sn6.1",
       "an3.60",
       "sn35.28",
-      "snp1.5"
+      "snp1.5",
+      "an8.68",
+      "an8.69",
+      "an8.70",
+      "sn51.10",
+      "ud6.1",
+      "ud8.5",
+      "ud8.6"
     ],
     "pali_targeted": [
       "dn33:2.2.110–119",
@@ -1036,6 +1043,27 @@
         "locator": "Allon & Salomon 2000, pp.242–284, Manuscripts in the Schøyen Collection I",
         "source_url": "https://www.academia.edu/35761908/",
         "limits": "Only listing and catalogue checked, not original transliteration or plates."
+      },
+      {
+        "id": "t1451.35",
+        "status": "complete-received-bounded-narrative-reviewed",
+        "locator": "T XXIV 382b29–393a01, 394b14–402c04; excluded 393a02–394b13 checked separately",
+        "source_blob": "c4688ffb0b72190b31295305760380b864997d67",
+        "limits": "Supersedes nineteenth-pass partial status. Whole Vinaya and independent manuscript editions not assessed; no full Chinese-host body counted."
+      },
+      {
+        "id": "sf245",
+        "status": "selected-connected-original-edition-passages-reviewed-whole-range-open",
+        "locator": "Waldschmidt §§1.16–38, 4.3–19, 6.10–14, 9.11–21, 12.5–10, 16.8–10, 29.10–13, 32.32–42",
+        "source_blob": "fd0070f8d1b481bdb901513b5e43167056c9ba08",
+        "limits": "Digitized reconstructed text; supplied words not independent testimony; original plates and remainder of indexed §1.1–33.3 not checked."
+      },
+      {
+        "id": "pli-tv-kd6",
+        "status": "selected-connected-original-passages-reviewed",
+        "locator": "Kd6:28–30 and 40.1–3",
+        "source_blob": "18832931733c19b76d2af8baecd038b296fcae6b",
+        "limits": "Not entire Khandhaka. Four great references are contrasted rather than equated."
       }
     ],
     "third_pass_chinese_source_blobs": {
@@ -1443,6 +1471,33 @@
         "source_blob": "c4688ffb0b72190b31295305760380b864997d67",
         "source_path": "cbeta-org/xml-p5 T/T24/T24n1451.xml @ 7a838f655fbcc8232caccf9c155857e658452779",
         "scope": "selected passages only; whole indexed range open"
+      }
+    },
+    "twentieth_pass_pali_source_blobs": {
+      "an8.68": "b947ed5106f8b60be7cead42cfb0fef299eb591c",
+      "an8.69": "6d9e6837f18098b91aca8655b7a37915ed7d7363",
+      "an8.70": "8b360fbf3608f9e5bf3c8b4e3490a414632c1192",
+      "sn51.10": "a52b6ae84dee0af99d4254b5ac66cefe535683d7",
+      "ud6.1": "597eebfc87be5d5cd802a26c2d4fff7397755a5e",
+      "ud8.5": "f74c0d0de833302ad219405988083268ad7d61b0",
+      "ud8.6": "492129a5f1c266863e9bf512073b0a865e70e470"
+    },
+    "twentieth_pass_pali_targeted_source_blobs": {
+      "dn16": "639428bc657a1550d612d7f2638b127d291a6a5f",
+      "pli-tv-kd6": "18832931733c19b76d2af8baecd038b296fcae6b"
+    },
+    "twentieth_pass_chinese_editions": {
+      "t1451.35": {
+        "source_blob": "c4688ffb0b72190b31295305760380b864997d67",
+        "source_path": "cbeta-org/xml-p5 T/T24/T24n1451.xml @ 7a838f655fbcc8232caccf9c155857e658452779",
+        "scope": "indexed received narrative ranges completed over passes 19–20; intervening royal account checked separately; no complete host-text count"
+      }
+    },
+    "twentieth_pass_sanskrit_targeted_source_blobs": {
+      "sf245": {
+        "source_blob": "fd0070f8d1b481bdb901513b5e43167056c9ba08",
+        "locator": "Waldschmidt §§1.16–38, 4.3–19, 6.10–14, 9.11–21, 12.5–10, 16.8–10, 29.10–13, 32.32–42; supplied versus preserved distinguished",
+        "scope": "selected passages; broad §1.1–33.3 still open"
       }
     }
   },
@@ -5645,7 +5700,8 @@
           "an8.70#10.4"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Same four-line relinquishment verse DN16:3.10.4–7 / AN8.70:10.4–7."
     },
     {
       "type": "full",
@@ -5664,7 +5720,8 @@
           "an8.70"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "AN8.70 whole received discourse corresponds to DN16:3.1–20 (catalogue anchor extends through 4.23, beyond actual episode); includes pattayogakkhema in four assemblies and eight earthquake causes."
     },
     {
       "type": "full",
@@ -9826,7 +9883,8 @@
           "dn16#1.19.1-#2.3.7"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Kd6:28–29 shares DN16:1.19–2.3 Pāṭaligāma, ethics, city and four truths; frame differs, full verse extends beyond catalogue."
     },
     {
       "type": "full",
@@ -9845,7 +9903,8 @@
           "dn16#1.31.2-#1.31.10"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Gift-dedication verses Kd6:28.11.1–12 / DN16:1.31.2–13; identical central shared wording; anchors truncate."
     },
     {
       "type": "full",
@@ -9864,7 +9923,8 @@
           "dn16#1.31.2-#1.31.10"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN16:1.31.2–13 / Ud8.6:22–24 same three gift-dedication verses; indexed ranges truncate final lines."
     },
     {
       "type": "full",
@@ -9883,7 +9943,8 @@
           "dn16#1.34.3"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "River-crossing verse Kd6:28.13.3–6 / DN16:1.34.3–6."
     },
     {
       "type": "full",
@@ -9940,7 +10001,8 @@
           "dn16#1.34.3"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN16:1.34.3–6 / Ud8.6:30.1–4 river-crossing verse; minor bandhati/pabandhati variant."
     },
     {
       "type": "full",
@@ -10016,7 +10078,8 @@
           "dn16#2.14.1-#2.20.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Shared Ambapālī/Licchavī narrative Kd6:30.1–6 / DN16:2.14–19; actual Kd opening and park gift outside indexed subrange, and different locations. DN16:2.20 is monastic training, not same gift."
     },
     {
       "type": "full",
@@ -10073,7 +10136,8 @@
           "dn16#2.3.3-#2.3.7"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Four-truths verse Kd6:29.2.2–9 / DN16:2.3.3–10, anchors truncate full verse."
     },
     {
       "type": "full",
@@ -10168,7 +10232,8 @@
           "dn16#3.10.4"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Same four-line relinquishment verse DN16:3.10.4–7 / SN51.10:18.1–4."
     },
     {
       "type": "full",
@@ -10225,7 +10290,8 @@
           "dn16#3.10.4"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Same four-line relinquishment verse DN16:3.10.4–7 / Ud6.1:17.1–4."
     },
     {
       "type": "full",
@@ -10415,7 +10481,8 @@
           "dn16#4.13.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Opening narrative frame DN16:4.13.1–5 / Ud8.5:1.1–3; preceding Boghanagara setting differs."
     },
     {
       "type": "full",
@@ -10434,7 +10501,8 @@
           "dn16#4.20.6-#4.20.10"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN16:4.20.6–13 / Ud8.5:8–9 parallel illness verses; catalogue ranges end before complete verse."
     },
     {
       "type": "full",
@@ -10453,7 +10521,8 @@
           "dn16#4.39.1-#4.43.2"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN16:4.39–43 / Ud8.5:14–23 bath/rest, verses and reassurance to Cunda; minor readings including tired versus not tired, and order of heaven/fame."
     },
     {
       "type": "full",
@@ -10491,7 +10560,8 @@
           "dn16#4.42.1"
         ]
       ],
-      "status": "open"
+      "status": "locator-mismatch-reviewed",
+      "note": "Anchor DN16:4.42.1 is introductory speech frame, Ud8.5:20.1 is reassurance within speech. Actual counterpart DN16:4.42.5–11 / Ud8.5:20.1–7; same episode, shifted anchor."
     },
     {
       "type": "full",
@@ -10586,7 +10656,8 @@
           "dn16#4.43.2"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN16:4.43.2–5 / Ud8.5:23.1–4 same closing gift/restraint/liberation verse."
     },
     {
       "type": "full",
@@ -10948,7 +11019,8 @@
           "dn16"
         ]
       ],
-      "status": "open"
+      "status": "open",
+      "note": "Open broad range. Selected Waldschmidt edited passages directly inspected §§1.16–38, 4.3–19, 6.10–14, 9.11–21, 12.5–10, 16.8–10, 29.10–13, 32.32–42; distinguish supplied and extant wording. Full range/manuscript plates not inspected."
     },
     {
       "type": "full",
@@ -10986,8 +11058,8 @@
           "dn16"
         ]
       ],
-      "status": "open",
-      "note": "Open whole-id; selected original passages T XXIV 382c23–383a22, 384b15–29, 385b22–c23, 386c05–24, 387a03–11, 387c27–388a08, 390b05–c24, 391a14–c20, 392a04–b09, 394c19–395a29, 396a11–398c11, 399a10–15, 399b01–400a13 directly inspected; entire indexed ranges not fully reviewed."
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Both entire catalogued received Chinese ranges T XXIV 382b29–393a01, 394b14–402c04 reviewed across passes 19–20, plus gap Mahāsudarśana 393a02–394b13 separately checked. Compare relevant DN16 passages; this is a bounded Vinaya narrative, not complete T1451 or independent critical edition."
     },
     {
       "type": "full",
@@ -21037,7 +21109,8 @@
           "an8.68-70"
         ]
       ],
-      "status": "open"
+      "status": "related-full-bodies-reviewed",
+      "note": "Mixed range: AN8.68:1 truthfulness unrelated to DN16 episode, AN8.69 corresponds DN16:3.21–23; AN8.70 corresponds DN16:3.1–20. All three received bodies read."
     },
     {
       "type": "resembling",
@@ -21056,7 +21129,8 @@
           "an8.69"
         ]
       ],
-      "status": "open"
+      "status": "locator-mismatch-reviewed",
+      "note": "Catalogue DN16:3.20.1–3.21.1 starts with eighth earthquake cause; actual eight assemblies and teaching correspond DN16:3.21–23 / AN8.69:1–2. Shifted locator."
     },
     {
       "type": "resembling",
@@ -21812,7 +21886,8 @@
           "dn16#1.19.1-#2.3.7"
         ]
       ],
-      "status": "open"
+      "status": "related-full-bodies-reviewed",
+      "note": "Complete Ud8.6 corresponds DN16:1.19–34 (catalogue DN16:1.19–2.3 overextends into four truths); identical lay ethics and gift verses, minor setting/wording variants."
     },
     {
       "type": "resembling",
@@ -21888,7 +21963,8 @@
           "dn16#3.1.1-#4.23.1"
         ]
       ],
-      "status": "open"
+      "status": "related-full-bodies-reviewed",
+      "note": "Complete SN51.10 corresponds to DN16:3.1–10, not the full catalogue range 3.1–4.23; four assemblies and relinquishment; not whole DN16."
     },
     {
       "type": "resembling",
@@ -21907,7 +21983,8 @@
           "dn16#3.1.1-#4.23.1"
         ]
       ],
-      "status": "open"
+      "status": "related-full-bodies-reviewed",
+      "note": "Complete Ud6.1 corresponds to DN16:3.1–10, not the full catalogue range 3.1–4.23; four assemblies and relinquishment, not whole DN16."
     },
     {
       "type": "resembling",
@@ -22062,7 +22139,8 @@
           "dn16#4.5.1-#4.12.1"
         ]
       ],
-      "status": "open"
+      "status": "contrasting-connected-passage-reviewed",
+      "note": "Same designation four great references, distinct content: DN16:4.7–11 tests attributed teachings against sutta/Vinaya; Kd6:40.1–3 concerns application of permission/prohibition rules and food/medicine combinations. Not direct parallel."
     },
     {
       "type": "resembling",
@@ -22286,7 +22364,8 @@
           "sn51.10"
         ]
       ],
-      "status": "open"
+      "status": "related-full-bodies-reviewed",
+      "note": "Complete SN51.10 corresponds to DN16:3.1–10, not the full catalogue range 3.1–4.23; four assemblies and relinquishment; not whole DN16."
     },
     {
       "type": "resembling",
@@ -22411,7 +22490,8 @@
           "ud6.1"
         ]
       ],
-      "status": "open"
+      "status": "related-full-bodies-reviewed",
+      "note": "Complete Ud6.1 corresponds to DN16:3.1–10, not the full catalogue range 3.1–4.23; four assemblies and relinquishment, not whole DN16."
     },
     {
       "type": "resembling",
@@ -22430,7 +22510,8 @@
           "dn16"
         ]
       ],
-      "status": "open"
+      "status": "related-full-bodies-reviewed",
+      "note": "Complete Ud8.5 corresponds DN16:4.13–43 with intervening Pukkusa section not in Ud; rest/illness, Cunda reassurance and verse; not whole DN16."
     },
     {
       "type": "resembling",
@@ -22445,7 +22526,8 @@
           "ud8.6"
         ]
       ],
-      "status": "open"
+      "status": "related-full-bodies-reviewed",
+      "note": "Complete Ud8.6 corresponds DN16:1.19–34 (catalogue DN16:1.19–2.3 overextends into four truths); identical lay ethics and gift verses, minor setting/wording variants."
     },
     {
       "type": "resembling",
@@ -23521,5 +23603,5 @@
       "note": "Deva visit/verses vs illness/recovery."
     }
   ],
-  "scope_note": "Initial 99 seed / 1147 pair checkpoint expanded to current 109 seed / 1154 pair scope after simultaneous EBS updates to LA-012, LA-013, LA-021 and LA-022. Earlier dispositions retained. Selected-passage reviews in those entries are not counted as full-witness dispositions in this inventory. Fourth batch retains the 109-seed pinned relation scope; newly inspected non-indexed comparators and later quotations are separately recorded, and MN54/MĀ203 disposition is updated. SHT catalogue entries are still open despite identification of components. Fifth batch retains the frozen 109-seed/1,154 relation universe: 15 new complete Pāli and eight new complete received Chinese bodies (including comparators); selected DN33 and Jātaka verses kept separate. Source-specific related and exact-anchored dispositions reflect inspected material, not separate independent witnesses. AN4.62 and AN5.177 have no indexed exact direct relations within this universe, not proof of no parallel. Sixteenth batch keeps the 109-seed/1,154 relation universe: one additional complete Pāli and five additional complete received Chinese bodies; one targeted reconstructed Sanskrit edition comparison. The shorter Chinese witnesses are complete as received but do not cover the first teaching. Individual SHT-sutta1 components and UF10 remain open. Seventeenth batch retains the frozen 109-seed/1,154 relation universe: three new Pāli and one new Chinese complete received bodies; seven additional dispositions including targeted printed SF30 article. SHT-sutta1 and UF10 remain open after edition-level and catalogue checks respectively. No claim to full manuscript review. Eighteenth batch retains the frozen 109-seed/1,154 relation universe: two new complete received Pāli bodies, two complete received Tibetan quotations in one later carrier, and four new dispositions. SHT2085 remains open; related preceding Tibetan quote is separately recorded. Tibetan Peking folios are catalogue locators only. Nineteenth batch retains the frozen 109-seed/1,154 relation universe: one additional complete received Pāli body, two complete later Sanskrit narrative carriers and three dispositions; selected Chinese Vinaya passages recorded separately while whole-id T1451.35 and gf20 remain open."
+  "scope_note": "Initial 99 seed / 1147 pair checkpoint expanded to current 109 seed / 1154 pair scope after simultaneous EBS updates to LA-012, LA-013, LA-021 and LA-022. Earlier dispositions retained. Selected-passage reviews in those entries are not counted as full-witness dispositions in this inventory. Fourth batch retains the 109-seed pinned relation scope; newly inspected non-indexed comparators and later quotations are separately recorded, and MN54/MĀ203 disposition is updated. SHT catalogue entries are still open despite identification of components. Fifth batch retains the frozen 109-seed/1,154 relation universe: 15 new complete Pāli and eight new complete received Chinese bodies (including comparators); selected DN33 and Jātaka verses kept separate. Source-specific related and exact-anchored dispositions reflect inspected material, not separate independent witnesses. AN4.62 and AN5.177 have no indexed exact direct relations within this universe, not proof of no parallel. Sixteenth batch keeps the 109-seed/1,154 relation universe: one additional complete Pāli and five additional complete received Chinese bodies; one targeted reconstructed Sanskrit edition comparison. The shorter Chinese witnesses are complete as received but do not cover the first teaching. Individual SHT-sutta1 components and UF10 remain open. Seventeenth batch retains the frozen 109-seed/1,154 relation universe: three new Pāli and one new Chinese complete received bodies; seven additional dispositions including targeted printed SF30 article. SHT-sutta1 and UF10 remain open after edition-level and catalogue checks respectively. No claim to full manuscript review. Eighteenth batch retains the frozen 109-seed/1,154 relation universe: two new complete received Pāli bodies, two complete received Tibetan quotations in one later carrier, and four new dispositions. SHT2085 remains open; related preceding Tibetan quote is separately recorded. Tibetan Peking folios are catalogue locators only. Nineteenth batch retains the frozen 109-seed/1,154 relation universe: one additional complete received Pāli body, two complete later Sanskrit narrative carriers and three dispositions; selected Chinese Vinaya passages recorded separately while whole-id T1451.35 and gf20 remain open. Twentieth batch retains frozen 109-seed/1,154 relation universe: seven complete received Pāli bodies, completed bounded Chinese Vinaya narrative (not complete host), targeted reconstructed Sanskrit edition and Pāli Vinaya; 27 additional dispositions. Broad SF245, SHT-sutta5 and gf20 remain open."
 }
