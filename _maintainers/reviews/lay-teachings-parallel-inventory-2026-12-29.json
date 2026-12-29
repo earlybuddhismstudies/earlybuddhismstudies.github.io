@@ -13,8 +13,8 @@
     "resembling": 169
   },
   "status_counts": {
-    "open": 924,
-    "full-received-bodies-reviewed": 88,
+    "open": 920,
+    "full-received-bodies-reviewed": 92,
     "related-full-bodies-reviewed": 35,
     "exact-connected-passages-reviewed": 63,
     "locator-mismatch-reviewed": 5,
@@ -511,7 +511,10 @@
       "dn11",
       "dn12",
       "dn13",
-      "dn21"
+      "dn21",
+      "dn9",
+      "dn17",
+      "dn18"
     ],
     "pali_targeted": [
       "dn33:2.2.110–119",
@@ -528,7 +531,7 @@
       "SN35.127:4.2–10 and forty connected formula relations, exact or contrasting text vs abbreviated context; exact target locators and scope recorded per relation.",
       "SN55.26:19–24 and shared verse blocks AN4.52:5–7, AN5.47:7–9, SN11.14:4–6, Thag8.2:6–8 (full poem reviewed separately)."
     ],
-    "chinese_edition": "sc-data 9bb38e61575182ffecc36158a3a49655cdc4a6c5 received Taisho text; T65 directly from EBS pinned CBETA 7a838f655fbcc8232caccf9c155857e658452779 XML T/T01/T01n0065.xml; T72–74 likewise directly from pinned CBETA XML T/T01/T01n0072.xml, T01n0073.xml, T01n0074.xml; T91, T154.15 and T212 chapter 6 verse 1 embedded narrative likewise retrieved directly from pinned CBETA XML.; T210/211 chapter 39 verse carriers retrieved from the pinned CBETA XML, counted separately from discourse bodies.",
+    "chinese_edition": "sc-data 9bb38e61575182ffecc36158a3a49655cdc4a6c5 received Taisho text; T65 directly from EBS pinned CBETA 7a838f655fbcc8232caccf9c155857e658452779 XML T/T01/T01n0065.xml; T72–74 likewise directly from pinned CBETA XML T/T01/T01n0072.xml, T01n0073.xml, T01n0074.xml; T91, T154.15 and T212 chapter 6 verse 1 embedded narrative likewise retrieved directly from pinned CBETA XML.; T210/211 chapter 39 verse carriers retrieved from the pinned CBETA XML, counted separately from discourse bodies. T 9 and T 15 directly retrieved from pinned CBETA XML-P5 T/T01/T01n0009.xml and T01n0015.xml.",
     "chinese_full": [
       "da16",
       "ma135",
@@ -626,7 +629,11 @@
       "da26",
       "da29",
       "ma134",
-      "t15"
+      "t15",
+      "da28",
+      "ma68",
+      "da4",
+      "t9"
     ],
     "unlocated_priority": [
       "sht-sutta43",
@@ -1252,6 +1259,23 @@
       "da29": "sc-data Taishō html_text/lzh/sutta/da/da29.html; T I 112c21–114b01",
       "ma134": "sc-data Taishō html_text/lzh/sutta/ma/ma134.html; T I 632c28–638c05",
       "t15": "CBETA XML-P5 T/T01/T01n0015.xml, T I 246b07–250c06"
+    },
+    "fifteenth_pass_pali_source_blobs": {
+      "dn9": "ef2beec51a3f9910cacf0e5003d788542b7cee97",
+      "dn17": "8cc5e7e336b1386166639131f1ef02359cfdcae7",
+      "dn18": "7ae94664d69a6c7b5bba37737c5ad5774b962de6"
+    },
+    "fifteenth_pass_chinese_source_blobs": {
+      "da28": "e3c07a87d6badc2d36bfd75b825e9910fb38276f",
+      "ma68": "0989250b5d8650f2801043bdc809e2b2c2562136",
+      "da4": "67ad5d9e52121cf5450bc6efc21ffbb8eacc7e48",
+      "t9": "e60b13619d49be2dff96ed5a544a1a9d77574529"
+    },
+    "fifteenth_pass_chinese_editions": {
+      "da28": "sc-data Taishō html_text/lzh/sutta/da/da28.html; T I 109c23–112c19",
+      "ma68": "sc-data Taishō html_text/lzh/sutta/ma/ma68.html; T I 515b05–518b29",
+      "da4": "sc-data Taishō html_text/lzh/sutta/da/da4.html; T I 34b05–36b22",
+      "t9": "CBETA XML-P5 T/T01/T01n0009.xml at 7a838f655fbcc8232caccf9c155857e658452779; T I 213c26–216b03"
     }
   },
   "relations": [
@@ -6001,7 +6025,8 @@
           "da28"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "DN 9:17, 40–42, 54–56; DĀ 28 T I 109c23–112c19, especially 112a02–13 and 112c03–18. Four jhānas and conditional perceptions; differences in formless attainment/cessation and reversal of protagonists' roles at ending. Refuge and post-ordination liberation distinguished."
     },
     {
       "type": "full",
@@ -6040,7 +6065,8 @@
           "da4"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "DN 18:23–29; DĀ 4 T I 35c25–36b21. Three openings to happiness, four mindfulness establishments and seven supports for samādhi; Chinese variations in joy sequence and no explicit ten-factor progression. Fourfold transmission explicit."
     },
     {
       "type": "full",
@@ -10908,7 +10934,8 @@
           "dn17"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "DN 17:2.1–4, 2.10–16; MĀ 68 T I 516c29–518b20. Pāli four jhānas vs Chinese first jhāna four times; rejection of akusala thoughts placed before jhāna vs before immeasurables. Brahmā rebirth shared, MĀ explicitly distinguishes final liberation."
     },
     {
       "type": "full",
@@ -10965,7 +10992,8 @@
           "dn18"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "DN 18:23–29; T 9 T I 215c19–216b03. Three opportunities for happiness, order/wording varies, four truths explicit in third. Eightfold path as samādhi cultivation, not identical definition; closing audience not explicitly fourfold."
     },
     {
       "type": "full",
