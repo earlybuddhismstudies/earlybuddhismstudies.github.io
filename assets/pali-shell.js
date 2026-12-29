@@ -1,6 +1,6 @@
 // Public pages mount the shared navigation and their editorial integrations.
 // The encrypted private workspace imports only the layout module.
-export {icon,action,focusMode} from './pali-shell-layout.js?v=single-rule-24';
+export {icon,action,focusMode} from './pali-shell-layout.js?v=single-rule-25';
 
 // The two entry points share one browser module instance.
 import('/assets/path-references.js?v=dn4-study-1').catch(console.warn);

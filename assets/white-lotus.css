@@ -931,4 +931,4 @@ html body.ps-shell.wl-site .ts-section.ts-summary.ebs-joined-start{margin-top:0!
 
 /* A closing table rule already marks the chapter boundary. Preserve all
    cell borders, remove the redundant next section line, retain its spacing. */
-html body.ps-shell:is(.wl-site,.wl-language) :is(main,.home-shell,.text-shell,.world-shell,article.hub) .ebs-table-joined-start.ebs-table-joined-start.ebs-table-joined-start.ebs-table-joined-start{border-top-color:transparent!important}
+html body.ps-shell:is(.wl-site,.wl-language) :is(main,.home-shell,.text-shell,.world-shell,article.hub) .ebs-table-joined-start.ebs-table-joined-start.ebs-table-joined-start.ebs-table-joined-start{border-top-width:0!important;border-top-color:transparent!important}
