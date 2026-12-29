@@ -28,7 +28,7 @@ try{
    await until(()=>evaluate('document.readyState==="complete" && document.body.classList.contains("ps-shell") && !!document.querySelector("link[href*=white-lotus]")'),path+' shared shell');
    await until(()=>evaluate('document.querySelector("#ebs-feedback")?.dataset.accountInbox==="true"'),path+' account-only Participate panel');
    assert.equal(await evaluate('document.querySelector("#ebs-feedback .ef-submit")?.textContent.trim()'),'Send contribution',path+' must not hand off to GitHub');
-   for(const width of (path==='/'||path==='/ethical-purification-in-early-buddhism.html'||path==='/texts/sutta-studies.html'||path==='/concepts.html'||path==='/texts/dhamma-path-guide.html'?[1440,390,320]:[1440,390])){
+   for(const width of (path==='/'||path==='/ethical-purification-in-early-buddhism.html'||path==='/texts/sutta-studies.html'||path==='/concepts.html'||path==='/pali/'||path==='/texts/dhamma-path-guide.html'?[1440,390,320]:[1440,390])){
      await call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<600});
      await call('Emulation.setTouchEmulationEnabled',{enabled:width<600,maxTouchPoints:1});
      await sleep(250);
@@ -123,7 +123,24 @@ try{
      if(width<600)assert.ok(nav.links.filter(l=>l.link).every(l=>l.h>=43),path+' mobile link touch targets');
      if(path==='/texts/dhamma-path.html'||path==='/texts/dhamma-path-guide.html'||path.startsWith('/going-forth/'))assert.equal(nav.current,'/texts/dhamma-path.html',path+' path active parent');
      if(path.startsWith('/comparative/'))assert.equal(nav.current,'/comparative-buddhist-studies.html',path+' active parent');
-     if(path==='/pali/')assert.equal(nav.extra,false,'Pāli tool list stays collapsed at overview');
+     if(path==='/pali/'){
+       assert.equal(nav.extra,false,'Pāli tool list stays collapsed at overview');
+       await evaluate(`document.querySelector('#ps-nav .ps-pali-tools > summary').click()`);
+       const sub=await evaluate(`(()=>{
+         const n=document.querySelector('#ps-nav'),details=n.querySelector('.ps-pali-tools');
+         const groups=[...details.querySelectorAll(':scope > [role="group"]')];
+         return {open:details.open,fits:n.scrollWidth<=n.clientWidth+2,groups:groups.map((g,i)=>{
+           const h=g.querySelector('.ps-subheading'),links=[...g.querySelectorAll(':scope > a[data-page]')],s=getComputedStyle(h);
+           return {title:h.textContent.trim(),weight:parseInt(s.fontWeight),indent:Math.min(...links.map(a=>parseFloat(getComputedStyle(a).paddingInlineStart)))-parseFloat(s.marginInlineStart),
+             gap:i?h.getBoundingClientRect().top-groups[i-1].getBoundingClientRect().bottom:0,
+             touch:links.every(a=>a.getBoundingClientRect().height>=43)};
+         })};
+       })()`);
+       assert.ok(sub.open&&sub.fits&&sub.groups.length===4,'expanded Pāli groups fit '+JSON.stringify(sub));
+       assert.ok(sub.groups.every((g,i)=>g.weight>=600&&g.indent>=12&&(!i||g.gap>=16)),'Pāli headings are distinct and links subordinate '+JSON.stringify(sub));
+       if(width<600)assert.ok(sub.groups.every(g=>g.touch),'Pāli submenu mobile link touch targets');
+       await evaluate(`document.querySelector('#ps-nav .ps-pali-tools > summary').click()`);
+     }
      if(width<600){
        await evaluate(`document.querySelector('#ps-nav button[aria-label="Close menu"]').click()`);
        await until(()=>evaluate('document.body.dataset.panel!=="menu"'),path+' mobile menu closes');
