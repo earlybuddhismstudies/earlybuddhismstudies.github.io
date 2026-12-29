@@ -491,4 +491,25 @@ try{
    }
  }
 
+ // The featured path has one link and one illustration; its mobile/tablet
+ // reading order follows the DOM, while the desktop restores its right column.
+ await call('Page.navigate',{url:base+'/'});
+ await until(()=>evaluate('document.readyState==="complete" && !!document.querySelector(".home-path-layout") && document.documentElement.dataset.ebsLayoutReady==="1" && !!document.querySelector(".ebs-language-switch")'),'homepage feature and language controls');
+ for(const [width,touch] of [[1440,false],[390,true],[768,true],[1024,true],[1366,true]]){
+   await call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:touch});
+   await call('Emulation.setTouchEmulationEnabled',{enabled:touch,maxTouchPoints:touch?5:1});
+   await sleep(200);
+   const layout=await evaluate(`(()=>{
+     const group=document.querySelector('.home-path-layout'),p=group.querySelector('.dhamma-path'),t=group.querySelector('a[href="/thematic-studies.html"]'),r=group.querySelector('a[href="/research.html"]');
+     const b=p.getBoundingClientRect(),a=t.getBoundingClientRect(),c=r.getBoundingClientRect();
+     const buttons=[...document.querySelectorAll('.ebs-language-switch button')];
+     return {count:group.querySelectorAll('.dhamma-path').length,order:[...group.querySelectorAll('a[href]')].map(e=>e.getAttribute('href')),stacked:b.top>=a.bottom-1&&c.top>=b.bottom-1,right:b.left>=a.right-1&&b.top<c.bottom&&b.bottom>a.top,language:buttons.map(e=>({border:getComputedStyle(e).borderBottomWidth,decoration:getComputedStyle(e).textDecorationLine,pressed:e.getAttribute('aria-pressed'),weight:parseInt(getComputedStyle(e).fontWeight)}))};
+   })()`);
+   assert.equal(layout.count,1,'One featured Path link');
+   assert.deepEqual(layout.order,['/concepts.html','/texts/sutta-studies.html','/thematic-studies.html','/texts/dhamma-path.html','/research.html','/dhamma-knowledge-map.html'],'Homepage actual reading order');
+   assert.ok(touch?layout.stacked:layout.right,'Path position at '+width+'px '+JSON.stringify(layout));
+   assert.ok(layout.language.length===2&&layout.language.every(e=>e.border==='0px'&&e.decoration==='none')&&layout.language.some(e=>e.pressed==='true'&&e.weight>=600),'Language state indicated without underline');
+   console.log(width+'px PASS: featured path placement and language selector');
+ }
+
 }finally{socket?.close();chrome.kill();await rm(profile,{recursive:true,force:true}).catch(()=>{});}

@@ -173,4 +173,4 @@ import('/assets/source-passages.js?v=1').catch(console.warn);
 import('/assets/header-tools.mjs?v=preferences-1').catch(console.warn);
 
 // Public English/Swedish language preference and incremental locale registry.
-import('/assets/site-language.mjs?v=2').catch(console.warn);
+import('/assets/site-language.mjs?v=3').catch(console.warn);
