@@ -84,3 +84,8 @@ Founder request, 28 December 2026. Extend **Early Buddhist Texts** with a chrono
 ## 29 December 2026 — Remaining Vinaya recensions and manuscript-loss evidence
 
 [uddana-remaining-recensions-20261229.json](uddana-remaining-recensions-20261229.json): bounded source screening T 1425, 1428, 1435; 57 classified chapter/topic-list elements in T 1425, explicit insect-damage note at 362b24; a numerical summary in T 1435. S-V Māṇavikā 229r3/6 compared with Derge Pa 223a4–7 and T1435 405c7–9; D1 and D6 list/repair examples; SHT V 1290 c plate 85 and edition p.210 directly viewed; Hartmann 2002 folio 454v transcription. No global reconstruction. Replay with `python3 scripts/check-uddana-remaining-recensions.py --source-dir /path/to/cached/files`.
+
+
+## 29 December 2026 — Sanskrit Vinaya hierarchy and Tibetan print comparison
+
+[uddana-sanskrit-vinaya-and-blockprints-20261229.json](uddana-sanskrit-vinaya-and-blockprints-20261229.json): 348 SHA-verified Sanskrit electronic-edition HTML files, 194 lexical candidates and 178 overlapping class-marked elements. Local group-meal cue confirms the missing-rule position in T 1425; the two Sanskrit male editions share a scribe and are not independent votes. Lokottaravāda monks’ and nuns’ group summaries and Mūlasarvāstivāda nested summaries directly checked in electronic editions. Photographs of D 4094 ju 235b and Q 5595 tu 269a corroborate diagnostic Middle Collection cues, not full diplomatic identity. Updated uddāna, Vinaya, Majjhima and comparative collection guides. Replay: `python3 scripts/check-uddana-sanskrit-vinaya-blockprints.py --source-dir /path/to/pinned/sanskrit/files`. Next: Q 1737 Vinaya print comparison, precise Sanskrit manuscript shelfmarks and plates, individually adjudicate remaining candidates.
