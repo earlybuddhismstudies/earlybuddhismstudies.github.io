@@ -12,3 +12,5 @@ Adapt the shared Going Forth renderer and evidence panels. Fictional characters,
 - **Production:** use the manifest and paired fragments; regenerate with the shared story builder. Review each new chapter's sources and continuity before publication.
 
 - **Chapter 2 published manuscript:** see paired chapter fragments. Kumuda remains without declared refuge or confirmed attainment. His gift on the road and reflections on heavenly praise contain mixed motivations. See `_householder/CHAPTER-03-DRAFT.md` for the next source-reviewed working manuscript and continuity through chapter 3; chapter 3 is not published yet.
+
+- **Chapter 3 manuscript and continuity:** the paired published fragments supersede the narrative draft. Kumuda now formally declares refuge, with no confirmed noble attainment. Mālinī has attended her first discourse and wants to hear more independently. Chapter 4 is a source-reviewed working manuscript in `_householder/CHAPTER-04-DRAFT.md`, not yet a published reading page.
