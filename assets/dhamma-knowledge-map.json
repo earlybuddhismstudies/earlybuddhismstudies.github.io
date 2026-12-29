@@ -6775,6 +6775,25 @@
           "href": "https://content.staatsbibliothek-berlin.de/dc/187953066X-0104/full/full/0/default.jpg"
         }
       }
+    },
+    {
+      "id": "an662-akusala-nibbana",
+      "from": "akusala",
+      "to": "nibbana",
+      "type": "discernment",
+      "statement": "Distinguish present disappearance of unwholesome qualities from irreversible eradication of their roots.",
+      "statementSv": "Skilj oskickliga kvaliteters aktuella försvinnande från oåterkallelig utrotning av deras rötter.",
+      "limit": "The cold-coal comparison predicts final extinguishment in this life. This is a distinction of trajectories, not a causal arrow from unwholesomeness to Nibbāna or a fixed meditation sequence.",
+      "limitSv": "Liknelsen med kalla kol förutsäger slutlig utslockning i detta liv. Detta är en åtskillnad mellan utvecklingsförlopp, inte en orsakspil från oskicklighet till Nibbāna eller en fast meditationsföljd.",
+      "sources": [
+        "an662-roots"
+      ],
+      "references": {
+        "an662-roots": {
+          "label": "AN 6.62:8.4–6, 11.4–8, 12.4–7",
+          "href": "https://suttacentral.net/an6.62/pli/ms#8.4"
+        }
+      }
     }
   ],
   "sources": [
@@ -7577,6 +7596,16 @@
       "original": "https://content.staatsbibliothek-berlin.de/dc/187953066X-0104/full/full/0/default.jpg",
       "note": "The Sanskrit witness calls equanimity collectedness of mind and an escape from sensual desire and ill will; T 13 has a closely related formula. DN 34 instead calls it mind-release.",
       "noteSv": "Sanskritvittnet kallar jämnmod sinnets samling och en väg ut ur sinnesbegär och illvilja; T 13 har en närliggande formulering. DN 34 kallar den i stället sinnesbefrielse."
+    },
+    {
+      "id": "an662-roots",
+      "label": "AN 6.62 · MĀ 112 · T 58",
+      "study": "/texts/an6.62.html",
+      "ref": "AN 6.62:8.4–6, 11.4–8, 12.4–7 · MĀ 112, T I 601c26–602b14 · T 58, T I 855a14–b25",
+      "original": "https://suttacentral.net/an6.62/pli/ms#8.4",
+      "comparison": "/texts/an6.62.html#study-comparative-study",
+      "note": "The three witnesses distinguish disappeared unwholesome qualities from the possible recurrence or eradication of their roots and final extinguishment in this life. The two Chinese accounts arrange the fire images differently from Pāli. No jhāna or anusaya identity is stated.",
+      "noteSv": "De tre textvittnena skiljer försvunna oskickliga kvaliteter från möjlig återkomst eller utrotning av deras rötter och slutlig utslockning i detta liv. De två kinesiska versionerna ordnar eldbilderna annorlunda än pālitexten. Ingen identitet med jhāna eller anusaya anges."
     }
   ],
   "routes": [
@@ -9202,6 +9231,20 @@
       "kind": "network",
       "edges": [
         "sht1682-upekkha-samadhi"
+      ]
+    },
+    {
+      "id": "fire-roots-extinguishment",
+      "label": "Disappearance and eradication",
+      "labelSv": "Försvinnande och utrotning",
+      "source": "an662-roots",
+      "kind": "network",
+      "nodes": [
+        "akusala",
+        "nibbana"
+      ],
+      "edges": [
+        "an662-akusala-nibbana"
       ]
     }
   ],

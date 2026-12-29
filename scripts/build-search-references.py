@@ -74,6 +74,10 @@ def build_index(root=ROOT, overrides=None):
                 uid = url.path.lstrip('/').split('/')[0].lower()
             elif url.netloc == 'canon.pragmaticdharma.org' and url.path.startswith('/t/'):
                 uid = url.path[3:].split('/')[0].lower()
+            elif (path == 'texts/an6.62.html' and url.netloc == 'dhammatalks.net'
+                  and url.path in ('/suttacentral/sc2016/sc/lzh/ma112.html', '/suttacentral/sc2016/sc/lzh/t58.html')):
+                # Exact reviewed Chinese edition locators in the AN 6.62 study.
+                uid = Path(url.path).stem
             else:
                 continue
             if not PAT.fullmatch(uid):
@@ -81,7 +85,7 @@ def build_index(root=ROOT, overrides=None):
             record = refs.setdefault(uid, {'id': uid, 'url': href.split('#')[0], 'pages': []})
             if not any(p[0] == '/' + path for p in record['pages']):
                 # Preserve the existing reviewed companion mappings and ranking.
-                if path == f'texts/{uid}.html' or (uid == 'sn36.8' and path == 'texts/sn36.7.html') or (uid == 'ma133' and path == 'texts/mn56.html') or (uid in ('da21', 't21') and path == 'texts/dn1.html') or (uid in ('da27', 't22', 'ea43.7') and path == 'texts/dn2.html') or (uid in ('da20', 't20') and path == 'texts/dn3.html') or (uid == 'da22' and path == 'texts/dn4.html'):
+                if path == f'texts/{uid}.html' or (uid == 'sn36.8' and path == 'texts/sn36.7.html') or (uid == 'ma133' and path == 'texts/mn56.html') or (uid in ('da21', 't21') and path == 'texts/dn1.html') or (uid in ('da27', 't22', 'ea43.7') and path == 'texts/dn2.html') or (uid in ('da20', 't20') and path == 'texts/dn3.html') or (uid == 'da22' and path == 'texts/dn4.html') or (uid in ('ma112', 't58') and path == 'texts/an6.62.html'):
                     record['pages'].insert(0, ['/' + path, title])
                     del record['pages'][4:]
                 elif len(record['pages']) < 4:

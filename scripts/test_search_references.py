@@ -65,6 +65,16 @@ class SearchReferencesTests(unittest.TestCase):
         self.assertEqual(result[0]['pages'][0], ['/texts/dn1.html', 'Reviewed companion'])
         self.assertEqual(result[0]['url'], 'https://suttacentral.net/da21')
 
+    def test_an662_reviewed_legacy_chinese_companions(self):
+        self.write('a.html', page('Other', 'https://suttacentral.net/ma112'))
+        self.write('texts/an6.62.html', page('Fire comparison',
+            'https://dhammatalks.net/suttacentral/sc2016/sc/lzh/ma112.html#t0602b02',
+            'https://dhammatalks.net/suttacentral/sc2016/sc/lzh/t58.html#t0855a14'))
+        rows = {r['id']: r for r in self.builder.build_index(self.root)}
+        for uid in ('ma112', 't58'):
+            self.assertEqual(rows[uid]['pages'][0], ['/texts/an6.62.html', 'Fire comparison'])
+        self.assertEqual(rows['ma112']['url'], 'https://suttacentral.net/ma112')
+
     def test_unsafe_planned_paths_are_rejected(self):
         for path in ('../outside.html', '/absolute.html', 'texts/../a.html',
                      'texts//a.html', 'texts\\a.html', 'a.json'):
