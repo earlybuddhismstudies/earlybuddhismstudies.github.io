@@ -51,5 +51,6 @@ html body[data-branch]:not([hidden]) :is(.quotes>p.intro,.hub>h1+p,.pali-languag
 
 /* Concept directory: the disclosure owns the sole masthead line. The more
    specific legacy branch selector must not generate a second one. */
-html body[data-branch].concepts-page.wiki-directory .directory-intro:has(>p.ebs-research-note)::after{content:none!important;display:none!important}
+html body[data-branch]:not([hidden]).ps-shell.wl-site.concepts-page.wiki-directory .directory-intro:has(>p.ebs-research-note)::after{content:none!important;display:none!important}
+html body[data-branch]:not([hidden]).ps-shell.wl-site.concepts-page.wiki-directory .directory-intro>p.ebs-research-note::after{content:""!important;display:block!important;width:100%!important;height:1px!important;background:var(--ebs-editorial-fade)!important;margin:14px 0 0!important;aspect-ratio:auto!important}
 html body[data-branch] .ebs-joined-after.ebs-joined-after.ebs-joined-after.ebs-joined-after::after{content:none!important;display:none!important}
