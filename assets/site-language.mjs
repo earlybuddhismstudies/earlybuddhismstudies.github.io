@@ -162,7 +162,8 @@ function apply() {
   const seen = new Set();
   const content = page && document.querySelector(page.scope);
   if (content) translate(content,page.strings,seen);
-  const complete = Boolean(content && page.status === 'complete' &&
+  announceLocale();
+  const complete = Boolean(content && !content.hasAttribute('data-ebs-i18n-partial') && page.status === 'complete' &&
     [...seen].every(key => Object.hasOwn(page.strings,key)) &&
     (page.mode === 'interactive' || Object.keys(page.strings).every(key => seen.has(key))));
   if (complete) {
@@ -192,6 +193,7 @@ function start() {
   const observer = new MutationObserver(apply);
   observer.observe(document.body,{childList:true});
   const header=document.querySelector('body > header');if(header)observer.observe(header,{childList:true,attributes:true,attributeFilter:['class']});
+  document.addEventListener('ebs-reader-content-updated',apply);
   apply();
   if(lang==='sv')loadPage().then(data=>{page=data;pageLoaded=true;if(lang==='sv')apply()});
 }

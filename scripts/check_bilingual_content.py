@@ -31,6 +31,27 @@ class ScopeParser(HTMLParser):
             if val:
                 self.texts.add(val)
 
+def voice_migration_issues(local):
+    """Check all full utterances against their actual source version and block structure."""
+    raw = (ROOT/'assets/voices-of-awakening.js').read_text()
+    anthology, _ = json.JSONDecoder().raw_decode(raw.split('const anthology = ', 1)[1])
+    translated = local['entries']
+    missing, retired = [], []
+    for e in anthology['entries']:
+        loc = translated.get(e['id'], {})
+        signature = json.dumps([e['uid'],e['first'],e['last'],e.get('sourceRevision'),e['title'],
+            e['context'],e['parallels'],[[b['en'],b['pi'],b.get('speaker')] for b in e['blocks']]],
+            ensure_ascii=False,separators=(',',':'))
+        if (loc.get('source') != signature or not loc.get('title') or not loc.get('context')
+                or len(loc.get('notes',[])) != len(e['parallels'])
+                or any(not n.strip() for n in loc.get('notes',[]))
+                or len(loc.get('blocks',[])) != len(e['blocks'])
+                or any(len(sv) != len(b['en']) or any(not line.strip() for line in sv)
+                       for sv,b in zip(loc.get('blocks',[]),e['blocks']))):
+            missing.append('Swedish full reading: '+e['id'])
+    retired.extend('Retired Swedish full reading: '+k for k in sorted(set(translated)-{e['id'] for e in anthology['entries']}))
+    return missing, retired
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--json', action='store_true', help='Emit full machine-readable inventory')
@@ -50,6 +71,10 @@ def main():
             keys = set(local['strings'])
             missing = sorted(scope.texts-keys)
             retired = sorted(keys-scope.texts)
+            if route == '/voices-of-awakening.html':
+                extra_missing, extra_retired = voice_migration_issues(local)
+                missing.extend(extra_missing)
+                retired.extend(extra_retired)
             row = {'route':route,'source':source,'missing_strings':missing,'retired_strings':retired}
             if local['status']=='complete' and scope.texts and not missing and not retired:
                 complete.append(row)

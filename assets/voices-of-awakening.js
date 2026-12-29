@@ -2527,7 +2527,35 @@ const anthology = {
   ]
 };
 const $=(selector,root=document)=>root.querySelector(selector);
-const el=(tag,cls,content)=>{const node=document.createElement(tag);if(cls)node.className=cls;if(content!==undefined)node.textContent=content;return node;};
+let voiceLocale='en', voicePack=null, refreshFeature=null, refreshHome=null;
+const tr=value=>voiceLocale==='sv'?(voicePack?.ui?.[value]??voicePack?.strings?.[value]??value):value;
+const sourceSignature=e=>JSON.stringify([e.uid,e.first,e.last,e.sourceRevision??null,e.title,e.context,e.parallels,e.blocks.map(b=>[b.en,b.pi,b.speaker??null])]);
+function svEntry(e){
+ const data=voiceLocale==='sv'&&voicePack?.entries?.[e.id];
+ return data&&data.source===sourceSignature(e)?data:null;
+}
+const titleFor=e=>svEntry(e)?.title??e.title;
+const contextFor=e=>svEntry(e)?.context??e.context;
+const creditFor=e=>voiceLocale==='sv'?e.credit.replace('EBS translation','EBS studieöversättning'):e.credit;
+const speakerFor=e=>tr(e.speaker);
+const linesFor=(e,b,i)=>svEntry(e)?.blocks?.[i]??b.en;
+function setVoiceLanguage({lang,page}={}){
+ voiceLocale=lang==='sv'&&page?.entries?'sv':'en';voicePack=voiceLocale==='sv'?page:null;
+ if(!$('#voice-list'))return;
+ const main=$('main.voices');
+ const partial=voiceLocale==='sv'&&entries.some(e=>!svEntry(e));
+ main.toggleAttribute('data-ebs-i18n-partial',partial);
+ for(const option of $('#voice-category').options)option.textContent=tr(option.value||'All themes');
+ for(const option of $('#voice-person').options)option.textContent=tr(option.value||'All voices');
+ for(const [i,b] of [...document.querySelectorAll('[data-voice-chapter]')].entries()){
+   $('.voice-chapter-title',b).textContent=tr(anthology.categories[i]);
+   $('.voice-chapter-description',b).textContent=tr(chapters[i][1]);
+ }
+ $('.voice-modes')?.setAttribute('aria-label',tr('Reading mode'));
+ refreshFeature?.();renderList();
+ document.dispatchEvent(new Event('ebs-reader-content-updated'));
+}
+const el=(tag,cls,content)=>{const node=document.createElement(tag);if(cls)node.className=cls;if(content!==undefined)node.textContent=tr(content);return node;};
 const link=(href,label)=>{const a=el('a','',label);a.href=href;return a;};
 const storageKey='ebs-voices-favourites-v1';
 let favourites=new Set();
@@ -2535,26 +2563,26 @@ try{const stored=JSON.parse(localStorage.getItem(storageKey)||'[]');if(Array.isA
 function save(){try{localStorage.setItem(storageKey,JSON.stringify([...favourites]));return true;}catch{return false;}}
 function fillPoem(node,entry,{preview=false,original=false}={}){
  node.replaceChildren();
- const blocks=preview?[entry.blocks[entry.previewBlock??(entry.id==='mn92-16.9'?2:entry.id==='mn56-30.2'?1:0)]]:entry.blocks;
- for(const block of blocks){
+ const indices=preview?[entry.previewBlock??(entry.id==='mn92-16.9'?2:entry.id==='mn56-30.2'?1:0)]:entry.blocks.map((_,i)=>i);
+ for(const i of indices){const block=entry.blocks[i];
   if(block.speaker)node.append(el('span','voice-speaker',block.speaker));
   const stanza=el('span','voice-stanza'+(block.verse?'':' voice-prose'));
-  const lines=original?block.pi:block.en;
+  const lines=original?block.pi:linesFor(entry,block,i);
   if(block.verse){for(const line of lines)stanza.append(el('span','voice-line',line));}
   else stanza.textContent=lines.join(' ');
   node.append(stanza);
  }
 }
-function credit(entry){const p=el('p','voice-credit');p.append(document.createTextNode(entry.speaker+' · '),link(entry.url,entry.credit));return p;}
+function credit(entry){const p=el('p','voice-credit');p.append(document.createTextNode(speakerFor(entry)+' · '),link(entry.url,creditFor(entry)));return p;}
 function originalDetails(entry){
  const d=el('details','voice-details');d.append(el('summary','','Original text & parallels'));
  const f=el('figure','ebs-source-passage');
  const p=el('blockquote');p.lang='pi';fillPoem(p,entry,{original:true});
  
- const caption=el('figcaption');caption.append(link('https://suttacentral.net/'+entry.uid+'/pli/ms#'+entry.first,'Pāli · '+entry.uid+':'+entry.first+'–'+entry.last),document.createTextNode(' · '),link(entry.url,entry.credit));
+ const caption=el('figcaption');caption.append(link('https://suttacentral.net/'+entry.uid+'/pli/ms#'+entry.first,'Pāli · '+entry.uid+':'+entry.first+'–'+entry.last),document.createTextNode(' · '),link(entry.url,creditFor(entry)));
  f.append(p,caption);d.append(f);
  const ul=el('ul');
- for(const [label,source,note] of entry.parallels){const li=el('li');li.append(link('https://suttacentral.net/'+source,label),document.createTextNode(' — '+note));ul.append(li);}
+ for(const [i,[label,source,note]] of entry.parallels.entries()){const li=el('li');li.append(link('https://suttacentral.net/'+source,label),document.createTextNode(' — '+(svEntry(entry)?.notes?.[i]??note)));ul.append(li);}
  if(ul.childElementCount)d.append(ul);
  else d.append(el('p','','No eligible independent parallel has been compared for this passage in this anthology.'));
  return d;
@@ -2585,21 +2613,21 @@ function art(path,cls){const img=el('img',cls);img.src=artUrl(path);img.alt='';i
 function artFor(entry){return entryArt[entry.id]||chapters[anthology.categories.indexOf(entry.category)][0];}
 function button(label,fn,cls=''){const b=el('button',cls,label);b.type='button';b.addEventListener('click',fn);return b;}
 function fillPreview(node,e){
- const b=e.blocks[e.previewBlock??(e.id==='mn92-16.9'?2:e.id==='mn56-30.2'?1:0)];
+ const i=e.previewBlock??(e.id==='mn92-16.9'?2:e.id==='mn56-30.2'?1:0),b=e.blocks[i];
  if(b.verse){fillPoem(node,e,{preview:true});return e.blocks.length>1;}
- const first=b.en.join(' ').match(/^.*?[.!?](?=\s|$)/)?.[0]||b.en[0];node.append(el('span','voice-stanza voice-prose',first));return first!==b.en.join(' ')||e.blocks.length>1;
+ const lines=linesFor(e,b,i),joined=lines.join(' ');const first=joined.match(/^.*?[.!?](?=\s|$)/)?.[0]||lines[0];node.append(el('span','voice-stanza voice-prose',first));return first!==joined||e.blocks.length>1;
 }
 let entries=[],mode='reading',opened=null,browse=false;
 function makeEntry(entry){
  const article=el('article','voice-entry');article.id=entry.id;for(const alias of entry.aliases){const anchor=el('span','voice-alias');anchor.id=alias;article.append(anchor);}
- article.append(art(artFor(entry),'voice-reading-art'),el('h3','',entry.title),credit(entry));
+ article.append(art(artFor(entry),'voice-reading-art'),el('h3','',titleFor(entry)),credit(entry));
  const quote=el('blockquote','voice-poem');fillPoem(quote,entry);article.append(quote);
- const context=el('div','voice-context');context.append(el('h4','','About this passage'),el('p','',entry.context));
+ const context=el('div','voice-context');context.append(el('h4','','About this passage'),el('p','',contextFor(entry)));
  const actions=el('div','voice-actions');
  const fav=el('button','','');fav.type='button';fav.dataset.voiceFavourite=entry.id;
- const paint=()=>{fav.textContent=favourites.has(entry.id)?'Remove favourite':'Save favourite';fav.setAttribute('aria-pressed',String(favourites.has(entry.id)));};paint();
- fav.addEventListener('click',()=>{if(favourites.has(entry.id))favourites.delete(entry.id);else favourites.add(entry.id);const stored=save();paint();if(!stored)$('#voice-status').textContent='Favourites are available for this visit only because browser storage is unavailable.';if(!opened&&$('#voice-favourites').getAttribute('aria-pressed')==='true')renderList();});
- actions.append(fav);for(const [i,id] of entry.quotes.entries())actions.append(link('/quotations.html#'+id,entry.quotes.length===1?'Short extract in Sutta Quotations':'Short extract '+(i+1)+' in Sutta Quotations'));if(entry.study)actions.append(link(entry.study,'Read Textual Study'));
+ const paint=()=>{fav.textContent=tr(favourites.has(entry.id)?'Remove favourite':'Save favourite');fav.setAttribute('aria-pressed',String(favourites.has(entry.id)));};paint();
+ fav.addEventListener('click',()=>{if(favourites.has(entry.id))favourites.delete(entry.id);else favourites.add(entry.id);const stored=save();paint();if(!stored)$('#voice-status').textContent=tr('Favourites are available for this visit only because browser storage is unavailable.');if(!opened&&$('#voice-favourites').getAttribute('aria-pressed')==='true')renderList();});
+ actions.append(fav);for(const [i,id] of entry.quotes.entries())actions.append(link('/quotations.html#'+id,entry.quotes.length===1?'Short extract in Sutta Quotations':voiceLocale==='sv'?'Kort utdrag '+(i+1)+' bland Citat ur suttorna':'Short extract '+(i+1)+' in Sutta Quotations'));if(entry.study)actions.append(link(entry.study,'Read Textual Study'));
  const details=originalDetails(entry);details.open=mode==='study';
  if(mode==='study')article.append(context,actions,details);
  else {const notes=el('details','voice-reading-notes');notes.append(el('summary','','Context, original text & sources'),context,details);article.append(actions,notes);}
@@ -2614,7 +2642,7 @@ function scrollToList(){requestAnimationFrame(()=>$('#voice-list').scrollIntoVie
 function openReading(e){if(location.hash==='#'+e.id){reveal();}else location.hash=e.id;}
 function showCards(group){
  const grid=el('div','voice-card-grid');
- for(const e of group){const a=link('#'+e.id,'');a.className='voice-reading-card';const image=art(artFor(e),'voice-card-art');const body=el('span','voice-card-body');body.append(el('span','voice-card-title',e.title),el('span','voice-card-credit',e.speaker+' · '+e.uid.toUpperCase().replace('THIG','Thig').replace('THAG','Thag').replace('SNP','Snp').replace('UD','Ud')));a.append(image,body);grid.append(a);}
+ for(const e of group){const a=link('#'+e.id,'');a.className='voice-reading-card';const image=art(artFor(e),'voice-card-art');const body=el('span','voice-card-body');body.append(el('span','voice-card-title',titleFor(e)),el('span','voice-card-credit',speakerFor(e)+' · '+e.uid.toUpperCase().replace('THIG','Thig').replace('THAG','Thag').replace('SNP','Snp').replace('UD','Ud')));a.append(image,body);grid.append(a);}
  return grid;
 }
 function renderList(){
@@ -2625,7 +2653,7 @@ function renderList(){
   const order=group.includes(e)?group:entries,idx=order.indexOf(e);const next=el('div','voice-reading-nav voice-reading-nav-bottom');if(idx>0)next.append(button('← Previous reading',()=>openReading(order[idx-1])));if(idx<order.length-1)next.append(button('Next reading →',()=>openReading(order[idx+1])));list.append(next);$('#voice-status').textContent='';return;
  }
  if(!browse&&!category&&!person&&!fav&&mode==='reading'){$('#voice-status').textContent='';return;}
- $('#voice-status').textContent=group.length?group.length+' '+(group.length===1?'reading':'readings'):(fav?'No favourites in this selection. Save a passage to start.':'No passages in this selection.');
+ $('#voice-status').textContent=group.length?group.length+' '+(voiceLocale==='sv'?(group.length===1?'läsning':'läsningar'):(group.length===1?'reading':'readings')):tr(fav?'No favourites in this selection. Save a passage to start.':'No passages in this selection.');
  for(const c of anthology.categories){const members=group.filter(e=>e.category===c);if(!members.length)continue;
   const section=el('section','voice-chapter-readings');section.append(el('h3','voice-category-heading',c));
   if(mode==='study')for(const e of members)section.append(makeEntry(e));else section.append(showCards(members));list.append(section);
@@ -2642,10 +2670,12 @@ function mountPage(){
  select.addEventListener('change',update);person.addEventListener('change',update);fav.addEventListener('click',()=>{fav.setAttribute('aria-pressed',String(fav.getAttribute('aria-pressed')!=='true'));update();});
  $('#voice-all').addEventListener('click',()=>selectChapter(''));
  for(const m of ['reading','study'])$('#voice-'+m).addEventListener('click',()=>{mode=m;$('#voice-reading').setAttribute('aria-pressed',String(m==='reading'));$('#voice-study').setAttribute('aria-pressed',String(m==='study'));renderList();});
- const featured=$('#voice-feature'),next=$('#voice-next'),lastKey='ebs-voices-last-feature-v1';let last=null,queue=[];try{last=sessionStorage.getItem(lastKey);}catch{}
+ const featured=$('#voice-feature'),next=$('#voice-next'),lastKey='ebs-voices-last-feature-v1';let last=null,queue=[],featuredEntry=null;try{last=sessionStorage.getItem(lastKey);}catch{}
  function refill(){queue=entries.slice();for(let i=queue.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[queue[i],queue[j]]=[queue[j],queue[i]];}if(queue.length>1&&queue[0].id===last){const j=1+Math.floor(Math.random()*(queue.length-1));[queue[0],queue[j]]=[queue[j],queue[0]];}}
- function show(){if(!queue.length)refill();const e=queue.shift();if(!e)return;last=e.id;try{sessionStorage.setItem(lastKey,last);}catch{}
- const q=el('blockquote','voice-poem');const excerpt=fillPreview(q,e);const a=link('#'+e.id,'Read '+(excerpt?'the complete passage':'this passage')+' →');a.className='voice-feature-link';featured.replaceChildren(art(artFor(e),'voice-feature-art'),el('h3','',e.title),q,credit(e));if(excerpt)featured.append(el('p','voice-excerpt','Extract from the complete reading'));featured.append(a);}
+ function paintFeature(e){if(!e)return;
+ const q=el('blockquote','voice-poem');const excerpt=fillPreview(q,e);const a=link('#'+e.id,'Read '+(excerpt?'the complete passage':'this passage')+' →');a.className='voice-feature-link';featured.replaceChildren(art(artFor(e),'voice-feature-art'),el('h3','',titleFor(e)),q,credit(e));if(excerpt)featured.append(el('p','voice-excerpt','Extract from the complete reading'));featured.append(a);}
+ refreshFeature=()=>paintFeature(featuredEntry);
+ function show(){if(!queue.length)refill();featuredEntry=queue.shift();if(!featuredEntry)return;last=featuredEntry.id;try{sessionStorage.setItem(lastKey,last);}catch{}paintFeature(featuredEntry);}
  next.hidden=entries.length<2;next.addEventListener('click',show);show();renderList();window.addEventListener('hashchange',reveal);if(location.hash)reveal();
 }
 function mountHome(){
@@ -2657,6 +2687,11 @@ function load(){
  if(anthology.entries.some(m=>m.translation!=='ebs'))console.warn('Voices of Awakening: reading lacks a verified EBS translation and will not be displayed.');
  entries=anthology.entries.filter(m=>m.translation==='ebs').map(m=>({...m,url:'https://suttacentral.net/'+m.uid+'/pli/ms#'+m.first,credit:m.uid.toUpperCase().replace('SNP','Snp').replace('THIG','Thig').replace('THAG','Thag').replace('UD','Ud')+':'+m.first+'–'+m.last+' · EBS translation'}));
  let migrated=false;for(const e of entries){for(const id of e.aliases){if(favourites.delete(id)){favourites.add(e.id);migrated=true;}}}if(migrated)save();
- if($('#voice-list'))mountPage();if($('[data-voice-home]'))mountHome();
+ if($('#voice-list')){
+  mountPage();
+  document.addEventListener('ebs-reader-language',event=>setVoiceLanguage(event.detail));
+  if(window.ebsReaderLocale)setVoiceLanguage(window.ebsReaderLocale);
+ }
+ if($('[data-voice-home]'))mountHome();
 }
 try{load();}catch(error){console.warn('Voices of Awakening:',error);if($('#voice-status'))$('#voice-status').textContent='The anthology could not load.';}
