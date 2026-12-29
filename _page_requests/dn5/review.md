@@ -1,0 +1,9 @@
+# DN 5 — editorial preparation, 29 December 2026
+
+Exact art-ready request input digest: `509f068f9e180a62cbaed412174c4783eb4d95e7d1b09040fea206cf52350fb3`. Reviewed source pass: [DN 5 and DĀ 23](../../_maintainers/reviews/dn5-source-review-20261229.md); [Sanskrit follow-up](../../_maintainers/reviews/dn5-sanskrit-followup-20261229.md). Partial research coverage remains explicit: both complete received texts read independently; the SHT OCR and BLSF printed fragment edition coverage is bounded; long DĀG, SF 52 and further identified candidates remain open. No independent manuscript collation or scholarly review is implied.
+
+- Checked the teaching-first seven-section reader against the source dossiers, with exact references and six credited EBS translations. The original quotation ranges and edition pins are retained.
+- Source-language, English and comparative figure structure inspected; local translation audit recognized all six new figures without a finding. The two revised lay-study figures also pass the targeted translation audit.
+- Unique original White Lotus motif created with the site's lotus as stylistic reference. Grazing animals symbolize release rather than reconstruct a historical scene. Inspected the art and exported a 540 × 360 WebP; all four edges pass the existing white-margin validator. Registered in the canonical sutta art map, intentionally before final publication.
+- Local preview renders all seven fragments. Local Chromium executable is unavailable; the current GitHub art-ready draft browser audit must be successful at both 390 and 1280 CSS pixels before recording the desktop-mobile approval. This preparation note does **not** certify the responsive check or publish the request.
+- Cross-study follow-up at 6839755a092e113352f8040408e87277039b881c: sixteen reader/analysis pages and one legacy register follow-up plus context audit; no exhaustive graph-disposition claim. Draft still explicitly partial.
