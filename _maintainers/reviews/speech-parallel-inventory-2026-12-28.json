@@ -1001,7 +1001,7 @@
     "register": "_maintainers/reviews/speech-noble-quest-pali-and-agama-2026-12-29.json",
     "scope": "MN26/SN6.1 target roots advanced; expanded DĀ1/MĀ101 relevant loci; precise index edge and manuscript review remain open",
     "cps_register": "_maintainers/reviews/speech-cps-and-four-assemblies-2026-12-29.json",
-    "cps_status": "indexed CPS II.8 checked, SHT I769 still open"
+    "cps_status": "Wal 8 teaching-decision narrative checked; batch 28 corrects legacy II.8 indexed locus to Upaka verse; SHT I769 still open"
   },
   "batch_26": {
     "status": "bounded-review",
@@ -1025,5 +1025,35 @@
     },
     "sht769": "catalogue directly checked, transcription and manuscript image not checked",
     "scope": "No recursive or theme-wide closure; draft."
+  },
+  "batch_28": {
+    "status": "bounded-locus-review-and-index-correction",
+    "register": "_maintainers/reviews/speech-upaka-dialogue-and-seclusion-2026-12-29.json",
+    "normalized_bidirectional_unique_triples": {
+      "mn26": {
+        "full": 72,
+        "resembling": 50,
+        "mentions": 14
+      },
+      "sn6_1": {
+        "full": 38,
+        "resembling": 16,
+        "mentions": 8
+      }
+    },
+    "rechecked_complete": [
+      "iti38",
+      "iti45",
+      "t765.83",
+      "sn11.17",
+      "ea19.1"
+    ],
+    "extended": [
+      "CPS Wal10.4–11",
+      "Mvu94 SC35–48",
+      "Lal26 SC1–22",
+      "MĀ204 777a12–b29"
+    ],
+    "scope": "No new whole-discourse witness count. Legacy CPS II.8 alias and MN26/MN20 local edge not established."
   }
 }
