@@ -34,7 +34,7 @@ const norm = value => value.replace(/\s+/gu, ' ').trim();
 const originalText = new Map(), originalAttrs = new Map();
 const originalTitle = document.title, originalLang = document.documentElement.lang || 'en';
 let lang = readPreference(), page = null, loading = null, pageLoaded = false, buttonGroup, statusNote;
-const exclusions = 'script,style,svg,[lang]:not([lang="en"]):not([lang="sv"]),[data-ebs-language-status],.wl-quote,.wl-rail,[data-ebs-content-date],.ebs-language-switch';
+const exclusions = 'script,style,svg,[data-ebs-i18n-dynamic],[lang]:not([lang="en"]):not([lang="sv"]),[data-ebs-language-status],.wl-quote,.wl-rail,[data-ebs-content-date],.ebs-language-switch';
 function translate(root, strings, seen) {
   if (!root) return;
   const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
@@ -137,6 +137,13 @@ function mountNote(complete) {
     if (header && header.nextElementSibling !== statusNote) header.after(statusNote);
   } else if (target.firstElementChild !== statusNote) target.prepend(statusNote);
 }
+let announcedLang, announcedPage;
+function announceLocale() {
+  if (announcedLang === lang && announcedPage === page) return;
+  announcedLang = lang; announcedPage = page;
+  window.ebsReaderLocale = {lang, page:lang==='sv'?page:null};
+  document.dispatchEvent(new CustomEvent('ebs-reader-language',{detail:window.ebsReaderLocale}));
+}
 function apply() {
   if (!document.body || location.pathname === '/owner-workspace.html') return;
   const header = document.querySelector('body > header.ps-head');
@@ -145,7 +152,7 @@ function apply() {
   if (!header.contains(buttonGroup)) header.insertBefore(buttonGroup,header.querySelector('.ps-icons') || null);
   updateButtons();
   document.documentElement.dataset.ebsReaderLanguage=lang;
-  if (lang === 'en') { restoreEnglish(); mountNote(false); return; }
+  if (lang === 'en') { restoreEnglish(); mountNote(false); announceLocale(); return; }
   // Only the shared chrome; never change a Pāli exercise, displayed source quotation or user text.
   for (const root of document.querySelectorAll('#ps-nav,.ebs-global-nav,.ps-head .ebs-header-search')) {
     translate(root,ui); setLocale(root,'sv');
@@ -157,13 +164,14 @@ function apply() {
   if (content) translate(content,page.strings,seen);
   const complete = Boolean(content && page.status === 'complete' &&
     [...seen].every(key => Object.hasOwn(page.strings,key)) &&
-    Object.keys(page.strings).every(key => seen.has(key)));
+    (page.mode === 'interactive' || Object.keys(page.strings).every(key => seen.has(key))));
   if (complete) {
     document.title=page.title || originalTitle;
     document.documentElement.lang='sv';
     for (const quote of document.querySelectorAll('.wl-quote')) setLocale(quote,'en');
   } else document.documentElement.lang=originalLang;
   if(pageLoaded) mountNote(complete);
+  announceLocale();
 }
 function select(value) {
   if (!valid(value)) return;
