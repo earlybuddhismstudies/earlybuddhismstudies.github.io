@@ -1,7 +1,29 @@
 {
   "version": 1,
-  "locales": ["en", "sv"],
+  "locales": [
+    "en",
+    "sv"
+  ],
   "pages": {
-    "/": {"source": "index.html", "sv": "/assets/language/sv/home.json"}
+    "/": {
+      "source": "index.html",
+      "sv": "/assets/language/sv/home.json"
+    },
+    "/study/jhana/": {
+      "source": "study/jhana/index.html",
+      "sv": "/assets/language/sv/jhana.json"
+    },
+    "/study/sila/": {
+      "source": "study/sila/index.html",
+      "sv": "/assets/language/sv/sila.json"
+    },
+    "/study/panna/": {
+      "source": "study/panna/index.html",
+      "sv": "/assets/language/sv/panna.json"
+    },
+    "/ethical-purification-to-jhana-research.html": {
+      "source": "ethical-purification-to-jhana-research.html",
+      "sv": "/assets/language/sv/ethical-purification-to-jhana-research.json"
+    }
   }
 }
