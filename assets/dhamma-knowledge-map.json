@@ -6756,6 +6756,25 @@
           "href": "https://suttacentral.net/da10/lzh/sct#t0056b20"
         }
       }
+    },
+    {
+      "id": "sht1682-upekkha-samadhi",
+      "from": "upekkha",
+      "to": "samadhi",
+      "type": "classification",
+      "statement": "The cultivated equanimous attitude is named as collectedness of mind in this witness.",
+      "statementSv": "Den odlade jämnmodiga hållningen benämns sinnets samling i detta vittne.",
+      "limit": "A local expression, not a claim that every form of equanimity is samādhi, numbered jhāna or irreversible liberation.",
+      "limitSv": "En lokal formulering, inte ett påstående att alla former av jämnmod är samādhi, numrerad jhāna eller oåterkallelig befrielse.",
+      "sources": [
+        "sht1682-equanimous-collectedness"
+      ],
+      "references": {
+        "sht1682-equanimous-collectedness": {
+          "label": "SHT VII 1682 V1–4, p. 90",
+          "href": "https://content.staatsbibliothek-berlin.de/dc/187953066X-0104/full/full/0/default.jpg"
+        }
+      }
     }
   ],
   "sources": [
@@ -7547,6 +7566,17 @@
       "original": "https://suttacentral.net/da10/lzh/sct#t0056b20",
       "note": "The Chinese discourse lists the cumulative accomplishments of the holy life. The passage includes confidence and conduct, four dhyānas and eight liberations, then the ending of the influxes. It is not a threefold factor assignment.",
       "noteSv": "Den kinesiska suttan räknar upp kumulativa fulländningar av det heliga livet. Textstället innefattar tillit och etiskt handlande, fyra dhyāna och åtta befrielser, därefter inflödenas upphörande. Det är inte en trefaldig indelning av vägleden."
+    },
+    {
+      "id": "sht1682-equanimous-collectedness",
+      "label": "SHT VII 1682 · Equanimous collectedness",
+      "labelSv": "SHT VII 1682 · Jämnmodig samling",
+      "study": "/rethinking-the-threefold-training.html#threefold-dasottara-escape-20261229",
+      "comparison": "/study/upekkha/index.html#threefold-dasottara-escape-20261229",
+      "ref": "SHT VII pp. 90–91, V1–4; T 13 T I 236a18–20",
+      "original": "https://content.staatsbibliothek-berlin.de/dc/187953066X-0104/full/full/0/default.jpg",
+      "note": "The Sanskrit witness calls equanimity collectedness of mind and an escape from sensual desire and ill will; T 13 has a closely related formula. DN 34 instead calls it mind-release.",
+      "noteSv": "Sanskritvittnet kallar jämnmod sinnets samling och en väg ut ur sinnesbegär och illvilja; T 13 har en närliggande formulering. DN 34 kallar den i stället sinnesbefrielse."
     }
   ],
   "routes": [
@@ -9158,6 +9188,20 @@
         "sila",
         "jhana",
         "vimutti"
+      ]
+    },
+    {
+      "id": "sht1682-equanimous-collectedness",
+      "label": "Equanimity as collectedness (SHT VII 1682)",
+      "labelSv": "Jämnmod som samling (SHT VII 1682)",
+      "source": "sht1682-equanimous-collectedness",
+      "nodes": [
+        "upekkha",
+        "samadhi"
+      ],
+      "kind": "network",
+      "edges": [
+        "sht1682-upekkha-samadhi"
       ]
     }
   ],

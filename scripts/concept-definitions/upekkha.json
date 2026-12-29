@@ -1,8 +1,8 @@
 {
   "concept": "upekkha",
   "status": "partial",
-  "reviewed": "2026-12-27",
-  "scope": "Editorial synthesis of the existing EBS reader and textual records. No new full-discourse or independent parallel review; not a corpus-wide definition census.",
+  "reviewed": "2026-12-29",
+  "scope": "Editorial synthesis of the existing EBS reader and textual records. No new full-discourse or independent parallel review; not a corpus-wide definition census. Targeted Daśottara escape-formula comparison added 29 December 2026; no corpus-wide review.",
   "coverage": [
     {
       "tradition": "Pāli Nikāyas and early Khuddaka",
@@ -13,15 +13,15 @@
     },
     {
       "tradition": "Chinese Āgamas",
-      "status": "not-surveyed",
-      "edition": "Chinese comparison leads; independent review pending",
+      "status": "partial",
+      "edition": "Targeted DĀ 10 and T 13 original-language passages reviewed.",
       "gaps": "Full independent witness and edition review remains open.",
       "evidence": "#upekkha-cov-1"
     },
     {
       "tradition": "Sanskrit",
-      "status": "not-surveyed",
-      "edition": "No independent collation recorded",
+      "status": "partial",
+      "edition": "Targeted SHT VII 1682 printed transcription reviewed.",
       "gaps": "Further witness assessment remains open; no new manuscript collation.",
       "evidence": "#upekkha-cov-2"
     },
@@ -93,15 +93,32 @@
       "id": "def-aversion",
       "kind": "functional",
       "title": "Developing equanimity to abandon aversion",
-      "summary": "MN 62 recommends developing equanimity to abandon aversion.",
+      "summary": "MN 62 recommends developing equanimity to abandon aversion. SHT VII 1682 and T 13 describe equanimous collectedness as incompatible with sensual desire and ill will; DN 34 calls equanimous mind-release an escape from passion.",
       "limits": "This is a stated function rather than a universal definition.",
       "records": [
-        "ajjhupekkhati"
+        "ajjhupekkhati",
+        "threefold-dasottara-escape-20261229"
       ],
       "sources": [
         {
           "label": "MN 62",
           "url": "https://suttacentral.net/mn62"
+        },
+        {
+          "label": "SHT VII 1682, pp. 90–91",
+          "url": "https://content.staatsbibliothek-berlin.de/dc/187953066X-0104/full/full/0/default.jpg"
+        },
+        {
+          "label": "DN 34:1.7.34–69",
+          "url": "https://suttacentral.net/dn34/pli/ms#1.7.34"
+        },
+        {
+          "label": "DĀ 10 (T I 54b02–09)",
+          "url": "https://suttacentral.net/da10/lzh/sct#t0054b02"
+        },
+        {
+          "label": "T 13 (T I 236a13–26)",
+          "url": "https://suttacentral.net/t13/lzh/sct#t0236a13"
         }
       ]
     },
