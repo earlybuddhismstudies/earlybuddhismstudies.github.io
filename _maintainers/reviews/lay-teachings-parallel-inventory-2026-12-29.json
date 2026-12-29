@@ -13,15 +13,15 @@
     "resembling": 169
   },
   "status_counts": {
-    "open": 907,
+    "open": 903,
     "full-received-bodies-reviewed": 94,
     "related-full-bodies-reviewed": 43,
-    "exact-connected-passages-reviewed": 65,
+    "exact-connected-passages-reviewed": 66,
     "locator-mismatch-reviewed": 5,
     "reused-complete-ebs-review": 22,
     "contrasting-connected-passage-reviewed": 2,
-    "abbreviated-connected-context-reviewed": 13,
-    "related-embedded-narrative-reviewed": 1,
+    "abbreviated-connected-context-reviewed": 14,
+    "related-embedded-narrative-reviewed": 3,
     "related-verse-block-reviewed": 1,
     "fragment-body-reviewed": 1
   },
@@ -518,7 +518,9 @@
       "dn14",
       "mn26",
       "sn12.65",
-      "sn6.1"
+      "sn6.1",
+      "an3.60",
+      "sn35.28"
     ],
     "pali_targeted": [
       "dn33:2.2.110–119",
@@ -976,6 +978,35 @@
         "status": "catalogue-coverage-identified-original-open",
         "locator": "Catalogue of Old Uyghur Manuscripts and Blockprints in Serindia Collection p.1 entry 0002 SI 1837 verso (Kr IV/298), 21 lines mixed Uyghur/Chinese, DĀ 1 T I 5a22–6b07; Shōgaito 1998 pp.374–378",
         "limits": "Catalogue compared with pinned DĀ 1; direct Old Uyghur text/facsimile not inspected. Earlier life and ageing encounter; no first instruction. Additional catalogue-only leads SI 3858 verso and Or. 8212/1689(A)."
+      },
+      {
+        "id": "up2.027",
+        "status": "complete-received-embedded-quotation-reviewed",
+        "locator": "D4094 ju 62b2–65a4, including opening reference and named monk at conclusion",
+        "source_blob": "482f4e9c6f3e725ea67425279f5c3f0e69b7660a",
+        "source_path": "Esukhia/derge-tengyur text/146_མངོན་པ།_ཇུ.txt @ 174653137d62af481f53c6ae3dc842bf8629323e",
+        "limits": "Later quotation carrier, not complete independent early discourse. Peking edition and Sanskrit source not directly inspected."
+      },
+      {
+        "id": "up7.025",
+        "status": "complete-received-embedded-quotation-reviewed",
+        "locator": "D4094 nyu 62b2–64a6, including explicit cross-reference to chapter II",
+        "source_blob": "3f9e2cf8242fece0bb3649d167f54842cf84bc80",
+        "source_path": "Esukhia/derge-tengyur text/147_མངོན་པ།_ཉུ.txt @ 174653137d62af481f53c6ae3dc842bf8629323e",
+        "limits": "Instruction miracle abbreviated by reference; final episode referred to Up2.027. Two excerpts from one later carrier, not two independent discourses. Peking not inspected."
+      },
+      {
+        "id": "d4094-nyu-62a",
+        "status": "related-preceding-quotation-reviewed-not-indexed",
+        "locator": "D4094 nyu 62a1–62b2 before Up7.025, especially 62a3–62b2",
+        "source_blob": "3f9e2cf8242fece0bb3649d167f54842cf84bc80",
+        "limits": "Distinct adjacent quoted passage relates instruction miracle to fire sermon and former matted-hair ascetics; compares SN35.28; not part of Up7.025 or evidence of lay attainment."
+      },
+      {
+        "id": "sht-sutta81",
+        "status": "catalogue-identity-and-edition-located-original-open",
+        "locator": "SHT 2085; SHT IX (2004), catalogue-number range 2000–3199",
+        "limits": "Catalogue listing verified; specific edition entry, text and photos not inspected; no reading inferred."
       }
     ],
     "third_pass_chinese_source_blobs": {
@@ -1344,6 +1375,33 @@
     },
     "seventeenth_pass_chinese_editions": {
       "sa287": "T II 80b25–81a09"
+    },
+    "eighteenth_pass_pali_source_blobs": {
+      "an3.60": "0ef6470e52e4fc835a131a2271587799c55315f2",
+      "sn35.28": "982038d68cf47646198e8f2441cedcc3fa6c1466"
+    },
+    "eighteenth_pass_rechecked_pali_source_blobs": {
+      "dn11": "64192d27d51aadccf0918e76bd5380720a6adb2a",
+      "sn35.240": "d82fcd2e0004959f4d2dd0d3f9766f1f7be3b0e3"
+    },
+    "eighteenth_pass_rechecked_chinese_source_blobs": {
+      "da24": "f2878385aaf3ad37cfc41c40f0d5cb864c32d2f4"
+    },
+    "eighteenth_pass_tibetan_source_blobs": {
+      "up2.027": {
+        "repo": "Esukhia/derge-tengyur",
+        "revision": "174653137d62af481f53c6ae3dc842bf8629323e",
+        "path": "text/146_མངོན་པ།_ཇུ.txt",
+        "sha": "482f4e9c6f3e725ea67425279f5c3f0e69b7660a",
+        "locator": "D4094 vol. 146 (ju), 62b2–65a4; Q5595 tu 69a5 (catalogue only)"
+      },
+      "up7.025": {
+        "repo": "Esukhia/derge-tengyur",
+        "revision": "174653137d62af481f53c6ae3dc842bf8629323e",
+        "path": "text/147_མངོན་པ།_ཉུ.txt",
+        "sha": "3f9e2cf8242fece0bb3649d167f54842cf84bc80",
+        "locator": "D4094 vol. 147 (nyu), 62b2–64a6; Q5595 thu 105b4 (catalogue only)"
+      }
     }
   },
   "relations": [
@@ -2952,7 +3010,8 @@
           "an3.60#8.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Complete AN3.60 compared to DN11:3.8–4.2 (three wonders, psychic power); related AN3.60:9–16 supplies expanded mind reading and explicitly ranks instruction foremost; compare Up7.025."
     },
     {
       "type": "full",
@@ -7258,7 +7317,8 @@
           "dn11#9-66.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "DN11:9–66.1–3 explicitly abbreviated gradual training; SN35.240:2.1–15 turtle simile and full received sense restraint formula, already reviewed and rechecked. Not an exact unabridged match."
     },
     {
       "type": "full",
@@ -7277,7 +7337,8 @@
           "dn11"
         ]
       ],
-      "status": "open"
+      "status": "open",
+      "note": "Legacy catalogue identifies SHT 2085, in SHT IX (2004) catalogue range 2000–3199. Specific original transcription and photographs not obtained; remains open."
     },
     {
       "type": "full",
@@ -7296,7 +7357,8 @@
           "dn11"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "D4094 ju 62b2–65a4, Dergé electronic edition pinned. Full received excerpt: monk Aśvajit, deva search, correction, bird simile, concluding description of non-arising of consciousness. Compare DN11:67–85 and DĀ24 102a25–c23. Later carrier; no independent whole discourse."
     },
     {
       "type": "full",
@@ -7315,7 +7377,8 @@
           "dn11"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "D4094 nyu 62b2–64a6, Dergé electronic edition pinned. Full received excerpt of householder request, three miracles, uncover faults, conceal goodness, abbreviated instruction and explicit cross-reference to chapter II. No independent full discourse."
     },
     {
       "type": "full",
@@ -23411,5 +23474,5 @@
       "note": "Deva visit/verses vs illness/recovery."
     }
   ],
-  "scope_note": "Initial 99 seed / 1147 pair checkpoint expanded to current 109 seed / 1154 pair scope after simultaneous EBS updates to LA-012, LA-013, LA-021 and LA-022. Earlier dispositions retained. Selected-passage reviews in those entries are not counted as full-witness dispositions in this inventory. Fourth batch retains the 109-seed pinned relation scope; newly inspected non-indexed comparators and later quotations are separately recorded, and MN54/MĀ203 disposition is updated. SHT catalogue entries are still open despite identification of components. Fifth batch retains the frozen 109-seed/1,154 relation universe: 15 new complete Pāli and eight new complete received Chinese bodies (including comparators); selected DN33 and Jātaka verses kept separate. Source-specific related and exact-anchored dispositions reflect inspected material, not separate independent witnesses. AN4.62 and AN5.177 have no indexed exact direct relations within this universe, not proof of no parallel. Sixteenth batch keeps the 109-seed/1,154 relation universe: one additional complete Pāli and five additional complete received Chinese bodies; one targeted reconstructed Sanskrit edition comparison. The shorter Chinese witnesses are complete as received but do not cover the first teaching. Individual SHT-sutta1 components and UF10 remain open. Seventeenth batch retains the frozen 109-seed/1,154 relation universe: three new Pāli and one new Chinese complete received bodies; seven additional dispositions including targeted printed SF30 article. SHT-sutta1 and UF10 remain open after edition-level and catalogue checks respectively. No claim to full manuscript review."
+  "scope_note": "Initial 99 seed / 1147 pair checkpoint expanded to current 109 seed / 1154 pair scope after simultaneous EBS updates to LA-012, LA-013, LA-021 and LA-022. Earlier dispositions retained. Selected-passage reviews in those entries are not counted as full-witness dispositions in this inventory. Fourth batch retains the 109-seed pinned relation scope; newly inspected non-indexed comparators and later quotations are separately recorded, and MN54/MĀ203 disposition is updated. SHT catalogue entries are still open despite identification of components. Fifth batch retains the frozen 109-seed/1,154 relation universe: 15 new complete Pāli and eight new complete received Chinese bodies (including comparators); selected DN33 and Jātaka verses kept separate. Source-specific related and exact-anchored dispositions reflect inspected material, not separate independent witnesses. AN4.62 and AN5.177 have no indexed exact direct relations within this universe, not proof of no parallel. Sixteenth batch keeps the 109-seed/1,154 relation universe: one additional complete Pāli and five additional complete received Chinese bodies; one targeted reconstructed Sanskrit edition comparison. The shorter Chinese witnesses are complete as received but do not cover the first teaching. Individual SHT-sutta1 components and UF10 remain open. Seventeenth batch retains the frozen 109-seed/1,154 relation universe: three new Pāli and one new Chinese complete received bodies; seven additional dispositions including targeted printed SF30 article. SHT-sutta1 and UF10 remain open after edition-level and catalogue checks respectively. No claim to full manuscript review. Eighteenth batch retains the frozen 109-seed/1,154 relation universe: two new complete received Pāli bodies, two complete received Tibetan quotations in one later carrier, and four new dispositions. SHT2085 remains open; related preceding Tibetan quote is separately recorded. Tibetan Peking folios are catalogue locators only."
 }
