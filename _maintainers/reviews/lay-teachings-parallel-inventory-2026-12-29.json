@@ -13,12 +13,15 @@
     "resembling": 169
   },
   "status_counts": {
-    "open": 991,
-    "full-received-bodies-reviewed": 74,
+    "open": 938,
+    "full-received-bodies-reviewed": 82,
     "related-full-bodies-reviewed": 35,
-    "exact-connected-passages-reviewed": 33,
+    "exact-connected-passages-reviewed": 63,
     "locator-mismatch-reviewed": 5,
     "reused-complete-ebs-review": 15,
+    "contrasting-connected-passage-reviewed": 1,
+    "abbreviated-connected-context-reviewed": 13,
+    "related-verse-block-reviewed": 1,
     "fragment-body-reviewed": 1
   },
   "seed_ids": [
@@ -489,7 +492,21 @@
       "mn41",
       "mn42",
       "mn87",
-      "sn22.1"
+      "sn22.1",
+      "sn35.118",
+      "sn35.124",
+      "sn35.125",
+      "sn35.126",
+      "sn35.127",
+      "sn35.128",
+      "sn35.131",
+      "sn35.120",
+      "sn35.240",
+      "kp5",
+      "snp2.4",
+      "an4.52",
+      "an5.47",
+      "sn11.14"
     ],
     "pali_targeted": [
       "dn33:2.2.110–119",
@@ -502,9 +519,11 @@
       "mn44:7.1–8 and 14.1–21.2 (including 1.3 and 30.1–9 for audience/context; not full review in ninth pass)",
       "mn109:10.1–8 (identity-view formula only)",
       "an4.200:9.1–7 (self-identification formula only)",
-      "AN3.70:35–40 and AN8.42:10–15 (exact verse rechecked; previous Uposatha complete-context reviews reused, not counted as new original bodies)"
+      "AN3.70:35–40 and AN8.42:10–15 (exact verse rechecked; previous Uposatha complete-context reviews reused, not counted as new original bodies)",
+      "SN35.127:4.2–10 and forty connected formula relations, exact or contrasting text vs abbreviated context; exact target locators and scope recorded per relation.",
+      "SN55.26:19–24 and shared verse blocks AN4.52:5–7, AN5.47:7–9, SN11.14:4–6, Thag8.2:6–8 (full poem reviewed separately)."
     ],
-    "chinese_edition": "sc-data 9bb38e61575182ffecc36158a3a49655cdc4a6c5 received Taisho text; T65 directly from EBS pinned CBETA 7a838f655fbcc8232caccf9c155857e658452779 XML T/T01/T01n0065.xml; T72–74 likewise directly from pinned CBETA XML T/T01/T01n0072.xml, T01n0073.xml, T01n0074.xml; T91, T154.15 and T212 chapter 6 verse 1 embedded narrative likewise retrieved directly from pinned CBETA XML.",
+    "chinese_edition": "sc-data 9bb38e61575182ffecc36158a3a49655cdc4a6c5 received Taisho text; T65 directly from EBS pinned CBETA 7a838f655fbcc8232caccf9c155857e658452779 XML T/T01/T01n0065.xml; T72–74 likewise directly from pinned CBETA XML T/T01/T01n0072.xml, T01n0073.xml, T01n0074.xml; T91, T154.15 and T212 chapter 6 verse 1 embedded narrative likewise retrieved directly from pinned CBETA XML.; T210/211 chapter 39 verse carriers retrieved from the pinned CBETA XML, counted separately from discourse bodies.",
     "chinese_full": [
       "da16",
       "ma135",
@@ -594,7 +613,9 @@
       "ea13.4",
       "sa107",
       "t91",
-      "t154.15"
+      "t154.15",
+      "sa237",
+      "sa1165"
     ],
     "unlocated_priority": [
       "sht-sutta43",
@@ -830,6 +851,29 @@
         "source_blob": "9bb8520a1024dd7b1d3822f6c0690091ccd39c0c",
         "source_path": "CBETA XML-P5 T/T04/T04n0212.xml at pin 7a838f655fbcc8232caccf9c155857e658452779",
         "limits": "Anālayo 2011 vol. 2 p.1049 lists T 212 parallel to MN87. Full relevant narrative, not full commentary or independent early witness. No whole-ID row in current inventory."
+      },
+      {
+        "id": "thag8.2",
+        "status": "complete-received-poem-reviewed",
+        "locator": "Thag8.2:1–8; indexed continuous verse IDs 507–509 = stanzas 6–8",
+        "source_blob": "b66063fccb5985c13eaa171836ae86b25d41ce81",
+        "limits": "Second complete poem, counted apart from Pāli discourses."
+      },
+      {
+        "id": "t211.39",
+        "status": "complete-embedded-verse-narrative-reviewed",
+        "locator": "T IV 608c14–609b20; verse block 609a12–b14",
+        "source_blob": "ba7a758dbf5abbe25aa85677cec9db63ca258efa",
+        "source_path": "CBETA XML-P5 T/T04/T04n0211.xml, pinned revision",
+        "limits": "Related verse narrative in later host; not independent early witness or full host."
+      },
+      {
+        "id": "t210.39",
+        "status": "complete-related-verse-chapter-reviewed-not-indexed",
+        "locator": "T IV 574c29–575b09",
+        "source_blob": "94c07c935cfa7728976a24a3c4756f2491f7000e",
+        "source_path": "CBETA XML-P5 T/T04/T04n0210.xml, pinned revision",
+        "limits": "Related Maṅgala verse chapter outside indexed relation; compare T211; no independent early recension claimed."
       }
     ],
     "third_pass_chinese_source_blobs": {
@@ -1064,6 +1108,70 @@
       "sa107": "sc-data html_text/lzh/sutta/sa/sa101-200/sa107.html; T II 33a07–b27",
       "t91": "CBETA XML-P5 T/T01/T01n0091.xml at pinned 7a838f655fbcc8232caccf9c155857e658452779; T I 915a–916a",
       "t154.15": "CBETA XML-P5 T/T03/T03n0154.xml at pinned revision; numbered story 15, T III 80c08–25"
+    },
+    "thirteenth_pass_pali_source_blobs": {
+      "sn35.118": "e3c4db6c4380b4621e572767602915e8d77c74ea",
+      "sn35.124": "2dde724c18167b691f25c9561690b1258d6af5a4",
+      "sn35.125": "acefab057899bfb05423baf27581a2b04576d6a2",
+      "sn35.126": "4255a6e7473ec0559d4610a8c85bbc36d5e08ce4",
+      "sn35.127": "b73befb150a08ed279a3a693384f71bcddf643fd",
+      "sn35.128": "134294e7fc2bae29d174f321026132525b992b4c",
+      "sn35.131": "c9f2e72a03896bad3c526a67ca9cd4bd801e6d4c",
+      "sn35.120": "7e0bceeb22cebd33c8bcb5bfdb59f78283e0d7b0",
+      "sn35.240": "d82fcd2e0004959f4d2dd0d3f9766f1f7be3b0e3",
+      "kp5": "4c599480e889dbee7aa14438356beff2323de299",
+      "snp2.4": "1f9ab829abbed582a3db78f4af492f8f52957fbc",
+      "an4.52": "1c90e1e2d84910fd8d75c05a210c0eec31f40062",
+      "an5.47": "4f3bffd561aa27ac7e4231f57efe2872ca8d7801",
+      "sn11.14": "6ea6b0b9d8e4203824ba279ecab20c6af14901dc"
+    },
+    "thirteenth_pass_chinese_source_blobs": {
+      "sa237": "b9c06ce046cec623b1689f0dac3a6d22ab0ab698",
+      "sa1165": "3b22f9aa3e5862aedd596c59d56ed3300bcdea35"
+    },
+    "thirteenth_pass_chinese_editions": {
+      "sa237": "sc-data Taishō html_text/lzh/sutta/sa/sa201-300/sa237.html; T II 57b29–c14",
+      "sa1165": "sc-data Taishō html_text/lzh/sutta/sa/sa1101-1200/sa1165.html; T II 311a04–b26"
+    },
+    "thirteenth_pass_pali_targeted_source_blobs": {
+      "an10.99": "03ca7929a93e98ad6052a229fc34dbdf44ee4b4e",
+      "an11.17": "4a8bbf7ef1144b0e81ab469a22d9f9c68fcd2e96",
+      "an3.16": "1a6f51004b9329bf3edb1b8b20b8fa2a4597cbe6",
+      "an4.14": "498333bd72d1991844da964b8e87f819a067a964",
+      "an4.165": "dc54cc41d8832e220868b9040e7058ef7601d150",
+      "an4.198": "baa89ea741b6860a2e0706c72fbe6c4785cfe3c4",
+      "an4.37": "565db96a64d92906644eddbc1585f8faf6233893",
+      "an5.140": "9190037f649d34e34b8a545b5a840dfd735c22db",
+      "an5.76": "16efd2bed4e7382585f2a81e1e307a3d8af70822",
+      "dn10": "497c53f53878d37578021bbf46d80a24bb159710",
+      "dn11": "64192d27d51aadccf0918e76bd5380720a6adb2a",
+      "dn12": "26829764a76d22757785fdf19e8af332e33439fc",
+      "dn13": "a6812d86158131b9827458a8451731aa87464216",
+      "dn2": "eb373b3ecc8109896b27a424e3c00e623ad349c7",
+      "dn3": "64b3eccffa44405c2285ee75c83ecd9c94266fd7",
+      "dn4": "b32106f49cbe207f490e3f5b62143482e5881421",
+      "dn5": "f459e28ff6dd8354edfa9b9274e8cea54fe3592f",
+      "dn6": "d6066775ff00b3f0d04d96f5b792edbd25e6b1fc",
+      "dn7": "82de8f36503c6a35c5974183afc9387ee85b6f50",
+      "dn8": "59ae907052b193f56673deed5a2a1311a1171050",
+      "dn9": "ef2beec51a3f9910cacf0e5003d788542b7cee97",
+      "mn101": "28b3c405c7996d072b838dbd3e4d3aa94b1bd78f",
+      "mn107": "8330dc0d0259c7295f494d6d1c76bcdd50456d8d",
+      "mn112": "068edde91cf72997ab0290ca1abe9b2f8ea0264c",
+      "mn27": "52d897cd9d393372ea6a0117db645595ac696232",
+      "mn33": "dd9a9603e4cb6a6bd578539901653cee08351411",
+      "mn38": "6e35868d579d45c23e5e95e76aa345f81f69c687",
+      "mn39": "94eb63725f8f73f2d2fdcbf09e80edfbc93bac2d",
+      "mn51": "a59e8f4a7847255dca3504e15b085e08657d8721",
+      "mn53": "8800aba86d671565f9e50e46dce3a234366f1a2c",
+      "mn60": "ae24c4413285eb81e25ab5900639fc2a89c98022",
+      "mn76": "c50291ba5fb1c0181beb28eced14202e6597ac5d",
+      "mn79": "4bf599096bb5d326854a55e7cd519a23b30fb1d0",
+      "mn94": "0491d9fcbc4388af248a5ae6b05a0eeaf04e7cf7",
+      "sn35.120": "7e0bceeb22cebd33c8bcb5bfdb59f78283e0d7b0",
+      "sn35.240": "d82fcd2e0004959f4d2dd0d3f9766f1f7be3b0e3",
+      "sn55.26": "52d4049f80f967575d450e53336fadf4b8f68e6a",
+      "thag8.2": "b66063fccb5985c13eaa171836ae86b25d41ce81"
     }
   },
   "relations": [
@@ -1566,7 +1674,8 @@
           "an10.99#20.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pinned original an10.99:20.1–8 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel."
     },
     {
       "type": "full",
@@ -2166,7 +2275,8 @@
           "an11.17#6.1"
         ]
       ],
-      "status": "open"
+      "status": "contrasting-connected-passage-reviewed",
+      "note": "AN11.17:6.1–10 describes the negative counterpart: taking signs/details and failing to guard. Positive counterpart actually occurs at 20.1–10. Compared both without silently moving anchor."
     },
     {
       "type": "full",
@@ -2223,7 +2333,8 @@
           "an3.16#2.1-#4.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pinned original an3.16:2.1–10 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Only restraint portion is shared; adjacent food/wakefulness instructions not claimed parallel. Not a whole-discourse parallel."
     },
     {
       "type": "full",
@@ -2470,7 +2581,8 @@
           "an3.16#2.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pinned original an3.16:2.1–10 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel."
     },
     {
       "type": "full",
@@ -3053,7 +3165,8 @@
           "an4.14#1.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pinned original an4.14:1.4–12 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel."
     },
     {
       "type": "full",
@@ -3300,7 +3413,8 @@
           "an4.165#4.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pinned original an4.165:4.1–8 (abbreviated eye clause) preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel."
     },
     {
       "type": "full",
@@ -3607,7 +3721,8 @@
           "an4.198#11.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pinned original an4.198:11.1–8 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel."
     },
     {
       "type": "full",
@@ -3863,7 +3978,8 @@
           "an4.37#3.1-#5.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pinned original an4.37:3.1–10 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Only restraint portion is shared; adjacent food/wakefulness instructions not claimed parallel. Not a whole-discourse parallel."
     },
     {
       "type": "full",
@@ -4110,7 +4226,8 @@
           "an4.37#3.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pinned original an4.37:3.1–10 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel."
     },
     {
       "type": "full",
@@ -4129,7 +4246,8 @@
           "an4.52#5.1-#7.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Three stanzas (AN4.52:5–7, SN55.26:20–22) identical in wording apart from sandhi/punctuation; four qualities merit context vs sick lay donor."
     },
     {
       "type": "full",
@@ -4435,7 +4553,8 @@
           "an5.140#11.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pinned original an5.140:11.1–9 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel."
     },
     {
       "type": "full",
@@ -4551,7 +4670,8 @@
           "an5.47#7.1-#9.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Shared three stanzas following five spiritual riches; prose context distinct."
     },
     {
       "type": "full",
@@ -4798,7 +4918,8 @@
           "an5.76#18.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pinned original an5.76:18.2–10 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel."
     },
     {
       "type": "full",
@@ -6401,7 +6522,8 @@
           "dn10#2.2.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pinned original dn10:2.2.1–9 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel."
     },
     {
       "type": "full",
@@ -6933,7 +7055,8 @@
           "dn11#9-66.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pinned original dn11:9–66.1–3 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words."
     },
     {
       "type": "full",
@@ -7465,7 +7588,8 @@
           "dn12#20-55.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pinned original dn12:20–55.1–3 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words."
     },
     {
       "type": "full",
@@ -8073,7 +8197,8 @@
           "dn13#40-75.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pinned original dn13:40–75.1–4 (to abandonment of obstacles and gladness) contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words."
     },
     {
       "type": "full",
@@ -11531,7 +11656,8 @@
           "dn2#64.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pinned original dn2:64.1–9 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel."
     },
     {
       "type": "full",
@@ -12291,7 +12417,8 @@
           "dn3#2.2.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pinned original dn3:2.2.5–8 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words."
     },
     {
       "type": "full",
@@ -12905,7 +13032,8 @@
           "dn4#22.10"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pinned original dn4:23.4–7 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words."
     },
     {
       "type": "full",
@@ -13323,7 +13451,8 @@
           "dn5#27.4"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pinned original dn5:27.4–6 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words."
     },
     {
       "type": "full",
@@ -13703,7 +13832,8 @@
           "dn6#16.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pinned original dn6:16.4–7 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words."
     },
     {
       "type": "full",
@@ -13817,7 +13947,8 @@
           "dn7#1.7"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pinned original dn7:2.1–4 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words."
     },
     {
       "type": "full",
@@ -13912,7 +14043,8 @@
           "dn8#19.5"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pinned original dn8:19.9–11 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words."
     },
     {
       "type": "full",
@@ -14197,7 +14329,8 @@
           "dn9#7.6"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pinned original dn9:7.7–9.1 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words."
     },
     {
       "type": "full",
@@ -14295,7 +14428,8 @@
           "kp5"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Same Maṅgala text in two Pāli collections, minor orthographic/punctuation/footer differences; not independent recensions."
     },
     {
       "type": "full",
@@ -14512,7 +14646,8 @@
           "mn101#34.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pinned original mn101:34.1–8 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel."
     },
     {
       "type": "full",
@@ -14588,7 +14723,8 @@
           "mn107#4.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pinned original mn107:4.1–9 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel."
     },
     {
       "type": "full",
@@ -14684,7 +14820,8 @@
           "mn112#15.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pinned original mn112:15.1–8 (first-person past) preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel."
     },
     {
       "type": "full",
@@ -14878,7 +15015,8 @@
           "mn27#15.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pinned original mn27:15.1–8 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel."
     },
     {
       "type": "full",
@@ -14954,7 +15092,8 @@
           "mn33#20.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pinned original mn33:20.1–10 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel."
     },
     {
       "type": "full",
@@ -15011,7 +15150,8 @@
           "mn38#35.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pinned original mn38:35.1–8 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel."
     },
     {
       "type": "full",
@@ -15049,7 +15189,8 @@
           "mn39#8.1-#10.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pinned original mn39:8.1–10 (future undertaking) preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Only restraint portion is shared; adjacent food/wakefulness instructions not claimed parallel. Not a whole-discourse parallel."
     },
     {
       "type": "full",
@@ -15106,7 +15247,8 @@
           "mn39#8.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pinned original mn39:8.1–10 (future undertaking) preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel."
     },
     {
       "type": "full",
@@ -15416,7 +15558,8 @@
           "mn51#16.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pinned original mn51:16.1–8 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel."
     },
     {
       "type": "full",
@@ -15703,7 +15846,8 @@
           "mn53#8.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pinned original mn53:8.1–9 (noble disciple) preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel."
     },
     {
       "type": "full",
@@ -15780,7 +15924,8 @@
           "mn60#39.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pinned original mn60:40–54.1–4 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words."
     },
     {
       "type": "full",
@@ -15839,7 +15984,8 @@
           "mn76#35-42.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pinned original mn76:35–42.1–3 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words."
     },
     {
       "type": "full",
@@ -15858,7 +16004,8 @@
           "mn79#28.4"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pinned original mn79:29–36.1–37.2 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words."
     },
     {
       "type": "full",
@@ -15917,7 +16064,8 @@
           "mn94#18.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pinned original mn94:18.1–8 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel."
     },
     {
       "type": "full",
@@ -16176,7 +16324,8 @@
           "sa1165"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Both preserve Udena/Piṇḍola dialogue, kin-perception, bodily parts, sense restraint and king's own application; Chinese adds three fires and solitude; Pāli refuge vs Chinese rejoicing."
     },
     {
       "type": "full",
@@ -16195,7 +16344,8 @@
           "sa237"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Same Vesālī Ugga question and sense-related clinging/liberation; Chinese explicitly mentions not touching/attaching/grasping, then recitation instructions for Ānanda and Buddha addressing monks."
     },
     {
       "type": "full",
@@ -16553,7 +16703,8 @@
           "sn11.14#4.1-#6.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Shared three stanzas attributed to Sakka in reborn poor man's story vs Sāriputta at meal."
     },
     {
       "type": "full",
@@ -16612,7 +16763,8 @@
           "sn35.118"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Same formula to Sakka (celestial) vs Vesālī Ugga (householder). Not independent Indic tradition."
     },
     {
       "type": "full",
@@ -16631,7 +16783,8 @@
           "sn35.120#3.1-#5.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pinned original sn35.120:3.1–10 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Only restraint portion is shared; adjacent food/wakefulness instructions not claimed parallel. Not a whole-discourse parallel."
     },
     {
       "type": "full",
@@ -16650,7 +16803,8 @@
           "sn35.120#3.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pinned original sn35.120:3.1–10 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel."
     },
     {
       "type": "full",
@@ -16669,7 +16823,8 @@
           "sn35.124"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Hatthigāma Ugga and same question; received explicit expansion instruction, no reconstructed omitted formula."
     },
     {
       "type": "full",
@@ -16688,7 +16843,8 @@
           "sn35.124"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Upāli and same question; received explicit expansion instruction, no reconstructed omitted formula."
     },
     {
       "type": "full",
@@ -16707,7 +16863,8 @@
           "sn35.124"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Soṇa and same question; received expansion instruction immediately after distinct Udena dialogue; thematic link to SN35.124, not literal copying of prior discourse."
     },
     {
       "type": "full",
@@ -16726,7 +16883,8 @@
           "sn35.124"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Nakulapitā, same question and preserved body with internal sense repetitions abbreviated."
     },
     {
       "type": "full",
@@ -16745,7 +16903,8 @@
           "sn35.127#4.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pinned original sn35.240:2.5–13 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel."
     },
     {
       "type": "full",
@@ -16878,7 +17037,8 @@
           "sn55.26#20.1-#22.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Older continuous verse IDs 507–509 = Theragāthā 8.2 stanzas 6–8, checked directly; three shared stanzas attributed to Sirimitta."
     },
     {
       "type": "full",
@@ -16897,7 +17057,8 @@
           "snp2.4"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Direct T211 chapter 39 verse block and surrounding narrative T IV 608c14–609b20, reordered/expanded Chinese blessings, brahmins rather than deity; explicit nirvāṇa in prose, not identical Pāli verse block. Related T210 chapter 39 compared separately."
     },
     {
       "type": "mentions",
