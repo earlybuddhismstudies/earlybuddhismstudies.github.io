@@ -163,6 +163,15 @@ def events(raw,blobs):
                     == 'e1f271701efee90dfff896fab9cfaad9a7e5615e2e360fb6822e8a002a493590'):
             r = dict(r, sources=r['sources']+[
                 'scripts/concept-definitions/satipatthana.json'])
+        # Exact published MN61 catalogue correction fingerprints the two
+        # speech editorial fragments affected by that correction. All six
+        # blobs were verified at its declared revision; keep ledger bytes.
+        if (key == 'ethical-purification-mn61-udana-catalogue-correction-20261229'
+                and sha256(encode(r).encode()).hexdigest()
+                    == 'baa703529c37c0d962a46f354793611f3ef2c3ca892aae63abe03dbc8215ad0f'):
+            r = dict(r, sources=r['sources']+[
+                '_page_requests/speech-in-early-buddhism/coverage.fragment',
+                '_page_requests/speech-in-early-buddhism/ethical-conduct.fragment'])
         paths = {s.split('#')[0] for s in r['pages']+r['sources'] if not s.startswith('https://')}
         if any(not p.split('#')[0].endswith('.html') for p in r['pages']) or not paths:
             raise ValueError(key)
