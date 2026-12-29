@@ -36,6 +36,21 @@ class Queue(unittest.TestCase):
         self.assertEqual((row['priority'],row['detail']['witness']),(2,'da1'))
         self.assertEqual(self.build(),self.build())
 
+    def test_write_compact_index_preserves_all_values_and_hashes(self):
+        from tempfile import TemporaryDirectory
+        from pathlib import Path
+        data = self.build()
+        # JSON normalizes integer object keys, so compare decoded representations.
+        expected = json.loads(json.dumps(data, ensure_ascii=False))
+        with TemporaryDirectory() as tmp:
+            out = Path(tmp)/'queue'
+            q.write(out, data, self.impact)
+            raw = (out/'index.json').read_text(encoding='utf-8')
+            self.assertEqual(json.loads(raw), expected)
+            self.assertLess(len(raw.encode('utf-8')), len(json.dumps(data, ensure_ascii=False, indent=2).encode('utf-8')))
+            self.assertEqual(json.loads((out/'impact.json').read_text(encoding='utf-8')), self.impact)
+            self.assertTrue((out/'start.md').is_file())
+
     def test_stale(self):
         self.brief['revision'] = 'old'
         with self.assertRaises(ValueError):

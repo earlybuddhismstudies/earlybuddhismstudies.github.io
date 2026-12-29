@@ -245,8 +245,14 @@ def build(db,impact,quality,quotes,brief,ledger,source_reader=None,resource_read
 
 def write(out,data,impact):
     out.mkdir(exist_ok=True)
-    for filename,obj in [('index',data),('impact',impact)]:
-        (out/(filename+'.json')).write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n')
+    # The machine queue repeats dependency manifests across tasks. Preserve every
+    # value and hash, but omit indentation so the bounded consumer can read it.
+    index_path = out/'index.json'
+    with index_path.open('w', encoding='utf-8') as stream:
+        json.dump(data, stream, ensure_ascii=False, separators=(',', ':'), allow_nan=False)
+        stream.write('\n')
+    print(f'Research queue index bytes: {index_path.stat().st_size}')
+    (out/'impact.json').write_text(json.dumps(impact,ensure_ascii=False,indent=2)+'\n', encoding='utf-8')
     lines = ['## EBS research queue','',
              f"Revision {data['revision']}. Cumulative comparison from {data['baseline']} ({data['comparison']}).",
              f"{data['total']} open tasks. Review candidates only. Check earlier work before starting a comparison.",
