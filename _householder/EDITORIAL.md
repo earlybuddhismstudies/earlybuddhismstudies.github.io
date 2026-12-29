@@ -19,4 +19,7 @@ Adapt the shared Going Forth renderer and evidence panels. Fictional characters,
 
 - **Chapter 5 manuscript and continuity:** Kumuda declines Rohita's gambling invitation but supports him during illness. Mālinī learns Dhamma with Nandā. Kumuda's envy persists; he begins to rejoice in another's prosperity, without claiming success. No attainment is inferred. The chapter is provisionally reviewed, with Sanskrit fragments explicitly limited, and has a complete Swedish reading locale. Chapter 6 explores the four verbal courses and their positive counterparts.
 
-- **Chapter 6 working draft:** `_householder/CHAPTER-06-DRAFT.md` has the narrative and a preliminary, explicitly bounded source review. It is not public; complete its source comparison and Swedish reading before release.
+- **Chapter 6 manuscript and continuity:** the paired published fragments supersede `_householder/CHAPTER-06-DRAFT.md`. Kumuda catches himself wishing to spread an unverified rumour about Citta, corrects a young apprentice without intending humiliation, and acknowledges the pleasure he had taken in the rumour to Rohita. Nandā encourages reconciliation between two neighbours; Mālinī continues to learn and reflect independently. Speech source review is bounded; MN 58 Sanskrit opening fragment and later Chinese carriers are explicitly distinguished from the six-case Pāli analysis. Neither language edition claims confirmed attainment.
+
+- **Chapter 7 working draft:** `_householder/CHAPTER-07-DRAFT.md` develops the ten courses, mental conduct, kamma and the contrast with ritual purity. It is not public; complete its source and Swedish-language review before release.
+
