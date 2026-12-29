@@ -13,12 +13,12 @@
     "resembling": 169
   },
   "status_counts": {
-    "open": 1105,
-    "locator-mismatch-reviewed": 2,
-    "full-received-bodies-reviewed": 20,
+    "open": 1078,
+    "full-received-bodies-reviewed": 26,
+    "locator-mismatch-reviewed": 5,
     "reused-complete-ebs-review": 5,
-    "exact-connected-passages-reviewed": 3,
-    "related-full-bodies-reviewed": 19
+    "exact-connected-passages-reviewed": 17,
+    "related-full-bodies-reviewed": 23
   },
   "seed_ids": [
     "an10.46",
@@ -399,7 +399,7 @@
     ]
   },
   "original_review": {
-    "pali_edition": "Bilara MS f77b67d6433076bbde3649d0a7c733ca8ed5b49c, checksum-matched EBS corpus",
+    "pali_edition": "Bilara MS f77b67d6433076bbde3649d0a7c733ca8ed5b49c, EBS pinned corpus (first batches checksum-matched cache; fourth and fifth exact pinned original files)",
     "pali_full": [
       "dn31",
       "an8.54",
@@ -426,14 +426,32 @@
       "mn54",
       "an4.198",
       "an7.67",
-      "sn35.243"
+      "sn35.243",
+      "an4.61",
+      "an4.62",
+      "an5.41",
+      "an5.177",
+      "an10.91",
+      "an8.23",
+      "an8.24",
+      "an4.32",
+      "an4.256",
+      "an3.31",
+      "an4.63",
+      "iti106",
+      "sn7.19",
+      "an8.49",
+      "an8.50"
     ],
     "pali_targeted": [
       "dn33:2.2.110–119",
       "mn60:35.1–38.2 (selected four-person formula)",
-      "mn94:5.1–6.3 (selected dialogue)"
+      "mn94:5.1–6.3 (selected dialogue)",
+      "dn33:1.11.190–191 (four bases of cohesion; not full DN33 review)",
+      "ja532:87–92 (shared verse blocks only; Jātaka verse carrier, not independently recited lay discourse)",
+      "dn31:34.21–34 (verse rechecked; DN31 already counted)"
     ],
-    "chinese_edition": "sc-data 9bb38e61575182ffecc36158a3a49655cdc4a6c5 received Taisho text, exact pinned file body consulted",
+    "chinese_edition": "sc-data 9bb38e61575182ffecc36158a3a49655cdc4a6c5 received Taisho text; T65 directly from EBS pinned CBETA 7a838f655fbcc8232caccf9c155857e658452779 XML T/T01/T01n0065.xml",
     "chinese_full": [
       "da16",
       "ma135",
@@ -460,7 +478,15 @@
       "sa930",
       "sa-2.155",
       "sa1176",
-      "ma203"
+      "ma203",
+      "ma126",
+      "ma40",
+      "ma41",
+      "sa669",
+      "ea-2.6",
+      "t65",
+      "sa668",
+      "sa667"
     ],
     "unlocated_priority": [
       "sht-sutta43",
@@ -548,6 +574,12 @@
         "status": "original-not-located",
         "locator": "Melzer 2006:306–329 per Anālayo (2011) vol. I p.309 n.2",
         "limits": "Reported complete exposition of four person types, not proof of Pessa's statement."
+      },
+      {
+        "id": "sa667–sa668–ea-2.6",
+        "status": "related-full-bodies-reviewed-not-indexed",
+        "locator": "SĀ667 T II 184c19–185a02; SĀ668 185a03–12; EĀ²6 T II 877a05–13",
+        "limits": "SĀ667–668 complete received (abbreviated) text consulted for SĀ669 cross-reference; SĀ668/EĀ²6 share highest forms of cohesion, no evidence of Hatthaka personally practising each example."
       }
     ],
     "third_pass_chinese_source_blobs": {
@@ -574,6 +606,36 @@
     "fourth_pass_chinese_source_blobs": {
       "sa1176": "5b5c9447a1a5b7d9e7bb3cc53b1e05010a57d1da",
       "ma203": "dbe886924a007ec187445e93047909eba3170bc9"
+    },
+    "fifth_pass_pali_source_blobs": {
+      "an4.61": "dd24106a67f115ac0d1341c77cbdeabd2d9d6631",
+      "an4.62": "898276b662e0971caf99c1c4472a7f261cc4f753",
+      "an5.41": "3ed41702faa9d87f6bf98161192c87782d44e267",
+      "an5.177": "22cec9b32d78cff1257db46f2d652db575f11130",
+      "an10.91": "f8f9e205b93fd8d75c41a6cfc3042ee078559cb4",
+      "an8.23": "67bef285a25f9fb7233ff454d6f92f99d45d852b",
+      "an8.24": "f4a64b6758c9a7717366730680d48e541554250f",
+      "an4.32": "cb08e7f815cb95b87e85cefef9816bec2a04214c",
+      "an4.256": "d4bb248e5f2a3f9fe918fe7e926a87dc0d89844a",
+      "an3.31": "c79f3f367311161fecdfb91542b62e791a051773",
+      "an4.63": "44f86a67bcb62a7429d015fadc65f9d70eca7c05",
+      "iti106": "5c865a10279a5ee3f2657d3c5b93d796d41b3118",
+      "sn7.19": "aa5355134cf3e08ccfaaecb5223274467594d8ea",
+      "an8.49": "68635149e7d407ecef5191e8d6ad0df7cfe7a9da",
+      "an8.50": "a6f08cf70b6825a2b894656e1392259e28bf4102",
+      "dn33": "f89d130e88f7be1d12042272005620d4f44722d8",
+      "ja532": "995480cd3aa6527106f96b2d2485e6ff0b73f722",
+      "dn31": "e3d6db7e3cc6279394cbd4a058b997019b636278"
+    },
+    "fifth_pass_chinese_source_blobs": {
+      "ma126": "957f027345338faaa5400d64bb199feda313ac40",
+      "ma40": "d030d2306124774bb96b9aa971810016b5a364b2",
+      "ma41": "174932c26cbb3a1197cc54263af5bbe6fd034969",
+      "sa669": "d461476d6ceb3b7cd919c1deca7c3486f370aaf8",
+      "ea-2.6": "3084f7319996330f152bb246c97ea7268e335628",
+      "t65": "fac1591c6afb1350a0830e3647a6af3962ead702",
+      "sa668": "e089aa859b94db56c9af73c13b3b034b30138bd3",
+      "sa667": "a4852560354e3daeb718334efbeeb398918057f5"
     }
   },
   "relations": [
@@ -708,7 +770,8 @@
           "an10.91"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Complete original bodies reviewed. Ten sensual pleasure-seekers, same superlative last type and dairy simile. Chinese spells out family/dependants and offerings; T65 has unusual wording and middle triad lacks explicit mixed lawful/unlawful wording; both Chinese add verse on wisdom, contentment and restraint. See lay-parallel-wealth."
     },
     {
       "type": "full",
@@ -727,7 +790,8 @@
           "an10.91"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Complete original bodies reviewed. Ten sensual pleasure-seekers, same superlative last type and dairy simile. Chinese spells out family/dependants and offerings; T65 has unusual wording and middle triad lacks explicit mixed lawful/unlawful wording; both Chinese add verse on wisdom, contentment and restraint. See lay-parallel-wealth."
     },
     {
       "type": "full",
@@ -2006,7 +2070,8 @@
           "an3.31#1.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "AN3.31, AN4.63 and Iti106 complete bodies read; latter two add parents as first devas in prose, share parental-care verses. Catalogue anchored first line is not complete unit."
     },
     {
       "type": "full",
@@ -2025,7 +2090,8 @@
           "an3.31#1.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "AN3.31, AN4.63 and Iti106 complete bodies read; latter two add parents as first devas in prose, share parental-care verses. Catalogue anchored first line is not complete unit."
     },
     {
       "type": "full",
@@ -2044,7 +2110,8 @@
           "an3.31#2.1-#3.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "AN3.31, AN4.63 and Iti106 complete bodies read; latter two add parents as first devas in prose, share parental-care verses. Catalogue anchored first line is not complete unit."
     },
     {
       "type": "full",
@@ -2063,7 +2130,8 @@
           "an3.31#2.1-#3.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "AN3.31, AN4.63 and Iti106 complete bodies read; latter two add parents as first devas in prose, share parental-care verses. Catalogue anchored first line is not complete unit."
     },
     {
       "type": "full",
@@ -2082,7 +2150,8 @@
           "an3.31#2.1-#3.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "JA532:90–92 shares parental honour verses; only verse block and its connection inspected, not complete Jātaka narrative."
     },
     {
       "type": "full",
@@ -2101,7 +2170,8 @@
           "an3.31#4.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "AN3.31, AN4.63 and Iti106 complete bodies read; latter two add parents as first devas in prose, share parental-care verses. Catalogue anchored first line is not complete unit."
     },
     {
       "type": "full",
@@ -2120,7 +2190,8 @@
           "an3.31#4.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "AN3.31, AN4.63 and Iti106 complete bodies read; latter two add parents as first devas in prose, share parental-care verses. Catalogue anchored first line is not complete unit."
     },
     {
       "type": "full",
@@ -2139,7 +2210,8 @@
           "an3.31#4.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "JA532:90–92 shares parental honour verses; only verse block and its connection inspected, not complete Jātaka narrative."
     },
     {
       "type": "full",
@@ -3184,7 +3256,8 @@
           "an4.256"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "List-start anchors inspected; AN4.32:1.1–4, AN4.256:1.1–4 and DN33:1.11.190–191 give the full fourfold list. DN33 selected passage only."
     },
     {
       "type": "full",
@@ -3203,7 +3276,8 @@
           "an4.256"
         ]
       ],
-      "status": "open"
+      "status": "locator-mismatch-reviewed",
+      "note": "Catalogue start anchors not always the list: AN4.32:1.1–4, AN4.256:1.1–4, AN8.24:1.5–13, DN33:1.11.190–191. Actual fourfold list checked; DN33 selected passage only, not full-body parallel."
     },
     {
       "type": "full",
@@ -3222,7 +3296,8 @@
           "an4.32#1.1"
         ]
       ],
-      "status": "open"
+      "status": "locator-mismatch-reviewed",
+      "note": "Catalogue start anchors not always the list: AN4.32:1.1–4, AN4.256:1.1–4, AN8.24:1.5–13, DN33:1.11.190–191. Actual fourfold list checked; DN33 selected passage only, not full-body parallel."
     },
     {
       "type": "full",
@@ -3241,7 +3316,8 @@
           "an4.32#1.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "List-start anchors inspected; AN4.32:1.1–4, AN4.256:1.1–4 and DN33:1.11.190–191 give the full fourfold list. DN33 selected passage only."
     },
     {
       "type": "full",
@@ -3260,7 +3336,8 @@
           "an4.32#2.1-#4.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Shared wheel-pin/parental honour verses: AN4.32:2–4, DN31:34.21–34, JA532:87–89. Jātaka verse block only."
     },
     {
       "type": "full",
@@ -3279,7 +3356,8 @@
           "an4.32#2.1-#4.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Shared wheel-pin/parental honour verses: AN4.32:2–4, DN31:34.21–34, JA532:87–89. Jātaka verse block only."
     },
     {
       "type": "full",
@@ -3298,7 +3376,8 @@
           "an4.32"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "EĀ² 6 (T II 877a05–13) shares four bases but defines highest forms in spiritual terms, different ending and no wheel-pin verse; cf. SĀ668."
     },
     {
       "type": "full",
@@ -3317,7 +3396,8 @@
           "an4.32"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "SĀ669 received body (abbreviated cross-reference; SĀ667–668 read for context) and AN4.32 share list and verse, wheel-pin and honouring parents."
     },
     {
       "type": "full",
@@ -3621,7 +3701,8 @@
           "an4.61#13.1-#20.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Both complete bodies read. AN4.61:13–20 and AN5.41:1–9 share rightful uses and closing verse; five purposes divide friends out separately, AN5.41:6 explicitly names avippaṭisāra in both gain and loss; AN4.61 earlier wisdom and four desired outcomes not shared."
     },
     {
       "type": "full",
@@ -4458,7 +4539,8 @@
           "an8.23"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "AN8.23 narrative of modesty; MĀ41 explicit eight qualities, mindfulness of four fields and fourth jhāna, no visit narrative. Related visit narrative in MĀ40. Do not equate parallel lists."
     },
     {
       "type": "full",
@@ -4477,7 +4559,8 @@
           "an8.24#1.1"
         ]
       ],
-      "status": "open"
+      "status": "locator-mismatch-reviewed",
+      "note": "Catalogue start anchors not always the list: AN4.32:1.1–4, AN4.256:1.1–4, AN8.24:1.5–13, DN33:1.11.190–191. Actual fourfold list checked; DN33 selected passage only, not full-body parallel."
     },
     {
       "type": "full",
@@ -4496,7 +4579,8 @@
           "an8.24"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Shared Hatthaka gathering and four bases of cohesion; MĀ40 also narrates teaching his household, practising four immeasurables, protecting samādhi despite divine visitor, and modesty episode. Pāli remarks about wealth and eight-quality list differ."
     },
     {
       "type": "full",
@@ -4610,7 +4694,8 @@
           "an8.49#13.1-#15.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Complete bodies read. Closing verse repeated (AN8.49:13–16, AN8.50:11–14); recorded span endpoints abbreviate full verse. AN8.49 direct speech to Visākhā, AN8.50 to monks; wisdom definition abbreviated in both."
     },
     {
       "type": "full",
@@ -19432,7 +19517,8 @@
           "an3.31#4.1"
         ]
       ],
-      "status": "open"
+      "status": "related-full-bodies-reviewed",
+      "note": "SN7.19 full context: brahmin sustains parents by righteous begging; shared closing lines 2.3–6 (catalogue anchor 2.1 indicates verse start)."
     },
     {
       "type": "resembling",
@@ -19451,7 +19537,8 @@
           "an3.31"
         ]
       ],
-      "status": "open"
+      "status": "related-full-bodies-reviewed",
+      "note": "AN3.31, AN4.63 and Iti106 complete bodies read; latter two add parents as first devas in prose, share parental-care verses. Catalogue anchored first line is not complete unit."
     },
     {
       "type": "resembling",
@@ -19619,7 +19706,8 @@
           "an4.61#13.1-#20.1"
         ]
       ],
-      "status": "open"
+      "status": "related-full-bodies-reviewed",
+      "note": "MĀ126 shares ethical acquisition, family/dependant support and religious giving with wealth-use passages; does not reproduce five duties, danger reserve, or AN5.41:6 non-regret formula. Direct parallel to AN10.91."
     },
     {
       "type": "resembling",
@@ -19676,7 +19764,8 @@
           "an5.41"
         ]
       ],
-      "status": "open"
+      "status": "related-full-bodies-reviewed",
+      "note": "MĀ126 shares ethical acquisition, family/dependant support and religious giving with wealth-use passages; does not reproduce five duties, danger reserve, or AN5.41:6 non-regret formula. Direct parallel to AN10.91."
     },
     {
       "type": "resembling",
@@ -22439,5 +22528,5 @@
       "note": "Deva visit/verses vs illness/recovery."
     }
   ],
-  "scope_note": "Initial 99 seed / 1147 pair checkpoint expanded to current 109 seed / 1154 pair scope after simultaneous EBS updates to LA-012, LA-013, LA-021 and LA-022. Earlier dispositions retained. Selected-passage reviews in those entries are not counted as full-witness dispositions in this inventory. Fourth batch retains the 109-seed pinned relation scope; newly inspected non-indexed comparators and later quotations are separately recorded, and MN54/MĀ203 disposition is updated. SHT catalogue entries are still open despite identification of components."
+  "scope_note": "Initial 99 seed / 1147 pair checkpoint expanded to current 109 seed / 1154 pair scope after simultaneous EBS updates to LA-012, LA-013, LA-021 and LA-022. Earlier dispositions retained. Selected-passage reviews in those entries are not counted as full-witness dispositions in this inventory. Fourth batch retains the 109-seed pinned relation scope; newly inspected non-indexed comparators and later quotations are separately recorded, and MN54/MĀ203 disposition is updated. SHT catalogue entries are still open despite identification of components. Fifth batch retains the frozen 109-seed/1,154 relation universe: 15 new complete Pāli and eight new complete received Chinese bodies (including comparators); selected DN33 and Jātaka verses kept separate. Source-specific related and exact-anchored dispositions reflect inspected material, not separate independent witnesses. AN4.62 and AN5.177 have no indexed exact direct relations within this universe, not proof of no parallel."
 }
