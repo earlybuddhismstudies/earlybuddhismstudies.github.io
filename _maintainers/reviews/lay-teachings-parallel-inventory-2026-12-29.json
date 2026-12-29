@@ -13,12 +13,12 @@
     "resembling": 169
   },
   "status_counts": {
-    "open": 1029,
-    "full-received-bodies-reviewed": 48,
+    "open": 1017,
+    "full-received-bodies-reviewed": 60,
     "related-full-bodies-reviewed": 34,
+    "exact-connected-passages-reviewed": 32,
     "locator-mismatch-reviewed": 5,
     "reused-complete-ebs-review": 5,
-    "exact-connected-passages-reviewed": 32,
     "fragment-body-reviewed": 1
   },
   "seed_ids": [
@@ -475,7 +475,15 @@
       "sn41.7",
       "sn41.9",
       "sn41.10",
-      "sn22.44"
+      "sn22.44",
+      "an10.46",
+      "an8.25",
+      "sn55.3",
+      "sn55.5",
+      "sn55.7",
+      "sn55.27",
+      "sn55.37",
+      "sn55.53"
     ],
     "pali_targeted": [
       "dn33:2.2.110–119",
@@ -551,7 +559,21 @@
       "sa570",
       "sa571",
       "sa572",
-      "sa573"
+      "sa573",
+      "sa1121",
+      "sa-2.154",
+      "sa929",
+      "sa-2.152",
+      "sa927",
+      "sa1031",
+      "sa1033",
+      "sa1034",
+      "sa1044",
+      "sa843",
+      "sa103",
+      "sa1030",
+      "sa928",
+      "sa-2.153"
     ],
     "unlocated_priority": [
       "sht-sutta43",
@@ -713,6 +735,24 @@
         "status": "pinned-original-path-not-located",
         "locator": "Ud7.5:6.1 indexed relation to SN41.5:3.1",
         "limits": "Two candidate Bilara paths returned 404; remains open. Do not treat as absent or count review."
+      },
+      {
+        "id": "sa928–sa-2.153",
+        "status": "related-full-bodies-reviewed-not-indexed",
+        "locator": "SĀ928 T II 236c11–237a01; SĀ²153 T II 431b–c",
+        "limits": "Both define stream-enterer, once-returner and non-returner among lay followers; SĀ²153 supplies context to abbreviated SĀ²154. No new indexed relation."
+      },
+      {
+        "id": "sa103–sa1030–sa1031–sa1034",
+        "status": "received-bodies-and-abbreviation-context-reviewed",
+        "locator": "SĀ103; SĀ1030–1031 T II 269; SĀ1034 T II 270a18–b14",
+        "limits": "SĀ103 monk Khemaka illness contains severe pain similes, but not confirmed complete carrier of the explicit three-feeling formula or bedside arrival. Do not supply omitted details. SĀ1030 Buddha visit declares non-return; SĀ1031 Ānanda visit declares stream-entry."
+      },
+      {
+        "id": "sa1032",
+        "status": "previously-reviewed-body-rechecked",
+        "locator": "SĀ1032 T II 269c–270a",
+        "limits": "Nonclinging instruction, no final merit grade; adjacent to hospital/lay narratives. Already counted, no new body."
       }
     ],
     "third_pass_chinese_source_blobs": {
@@ -870,6 +910,33 @@
       "sa571": "6086c0a257d0801f50836dd7cec1762b35f06451",
       "sa572": "012175507552dcb7a6d26d77fa8eb6cc8035fd77",
       "sa573": "8bb91002aaf3c62ad30724d5e6a568b64889e855"
+    },
+    "tenth_pass_pali_source_blobs": {
+      "an10.46": "8c4b97d5c9ae1b3ae2e01c4ec99210ef2f018747",
+      "an8.25": "583928f66ea9a836353c9ffe964cbb6f10f14c6d",
+      "sn55.3": "cab51311b4886f6bb6cbee2ed38b24c731da925e",
+      "sn55.5": "7ce48fee3a1e6543ad55ac4f681da2ec4b1dfe59",
+      "sn55.7": "8ba1fd5e981a913dda1c15efce79e0196e7abd2b",
+      "sn55.27": "8fbe429b06e56a4c1ff20126d627949f8ddbedb6",
+      "sn55.37": "7cde24dbce6da4eeafc8c8f5c4082a0000b63b8b",
+      "sn55.53": "781938252838bdcb37671633370ab48cda67cfc5"
+    },
+    "tenth_pass_chinese_source_blobs": {
+      "sa1121": "07d70aacd21bf6955d0e570ca0464a7e9ec89075",
+      "sa-2.154": "b8f302f4365140f498ad3378ebdf67547c5a5d18",
+      "sa929": "71cd6b0555ee59941e22c34d586979be8b3fe7ff",
+      "sa-2.152": "6f137e89359bf49159abc678ee366f57efe3a04d",
+      "sa927": "a371c94490d369beb1497fb2bdbc8be13dd36c50",
+      "sa1031": "f3e721f05002c80935feebfae99255e2569236c6",
+      "sa1033": "019d05bb4c67a3113b4df001e1d38dd661d85876",
+      "sa1034": "ea6490c1ac7bb973c494f2ef4e3470620661796a",
+      "sa1044": "2a7d2a8041d6357ca868dd06da5aad452158a5a2",
+      "sa843": "4db3516d1cce0e5073bfc313feb6d193927f2f73",
+      "sa103": "1ee5eedf611e47879ab96cbefb828c6de66c79e2",
+      "sa1030": "689958e49eedd2f91e4506dd97cea8947c535928",
+      "sa928": "0c8b1306053a14a3eb986e9d8a80204dc8734d5a",
+      "sa-2.153": "5ff21d3e3d775b62eeb957db89b83a71e8c08b35",
+      "sa1032": "2e0ae06123cfe6914b0e12c1b6b627cdcdb3f0a0"
     }
   },
   "relations": [
@@ -966,7 +1033,8 @@
           "an10.46"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Shared admonition to sporadic Uposatha observers; wealth contrast, practice duration down to one day/night. AN explicitly predicts at least stream-entry for a disciple practising instruction, SĀ begins with a stream-enterer trainee and names higher two fruits and regular meditative collectedness; not an automatic guarantee by observance alone."
     },
     {
       "type": "full",
@@ -4852,7 +4920,8 @@
           "an8.25"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Self-benefit and others, eight qualities; SĀ²154 opens abbreviated, preceding SĀ²153 consulted. Chinese explicitly sequences faith to conduct, generosity, visiting, hearing, retention, considering meaning and practice; no universal compulsory chronology."
     },
     {
       "type": "full",
@@ -4871,7 +4940,8 @@
           "an8.25"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Shared eight qualities, one's own and encouraging others. Pāli refuge and five precepts; Chinese list and sixteenfold contrast, sun simile; self-only list repeats conduct, unlike subsequent sixteenfold list including faith."
     },
     {
       "type": "full",
@@ -15735,7 +15805,8 @@
           "sa-2.152"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Shared refuge and qualities; SĀ927 adds learning. SĀ²152 不婬 versus SĀ927 邪婬, no inferred universal celibacy requirement. SĀ927 住於非家 in generosity formula retained."
     },
     {
       "type": "full",
@@ -15754,7 +15825,8 @@
           "sa-2.152"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Confidence, conduct, generosity, wisdom; Chinese explicitly four truths, Pāli rising/vanishing wisdom leading to end of suffering. Ambiguous Chinese 不婬 not harmonized."
     },
     {
       "type": "full",
@@ -15773,7 +15845,8 @@
           "sa-2.154"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Eight/sixteen and sun simile; SĀ²154 opens abbreviated, has cumulative causal sequence; SĀ929 self-only list repeats conduct, sixteen list faith restored. SĀ²153 consulted."
     },
     {
       "type": "full",
@@ -15812,7 +15885,8 @@
           "sa1031"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Ānanda, Anāthapiṇḍika, four qualities, no fear and stream-entry; Chinese includes first meeting and supporting fourfold community. Adjacent SĀ1030 Buddha visit has non-return; separate narrative and conclusion; illness abbreviation not reconstructed."
     },
     {
       "type": "full",
@@ -15831,7 +15905,8 @@
           "sa1033"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Dhammadinna with 500; SN recommends deep discourses linked to emptiness, household difficulty, four qualities, stream-entry; SĀ abbreviated prior narrative, four qualities plus six recollections, non-return. Do not reconstruct omitted material."
     },
     {
       "type": "full",
@@ -15850,7 +15925,8 @@
           "sa1034"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Dīghāvu and Jotika father/grandfather, four qualities and six perceptions; first three agree, latter three differ. SN death and non-return, SĀ meal and affirmed once-return. Illness abbreviation not reconstructed."
     },
     {
       "type": "full",
@@ -15869,7 +15945,8 @@
           "sa1044"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Seven bodily/verbal forms of conduct and self-reference; Pāli threefold own abstention, encouraging and praising (abbreviated middle); Chinese repeated abbreviation and three confidences, seven existences. SN four desired qualities and self-declared stream-entry, no explicit seven rebirths."
     },
     {
       "type": "full",
@@ -16145,7 +16222,8 @@
           "sa843"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Shared four conditions of stream-entry and stream as noble eightfold path; Pāli stream-enterer endowed with path, Chinese confidence and virtue signs, distinguish conditions from attained signs."
     },
     {
       "type": "full",
@@ -16263,7 +16341,8 @@
           "sa927"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Confidence, conduct, generosity, wisdom; SĀ adds learning and explicitly four truths, Pāli arising/vanishing wisdom leading to ending suffering. Chinese 住於非家 wording preserved rather than harmonized."
     },
     {
       "type": "full",
