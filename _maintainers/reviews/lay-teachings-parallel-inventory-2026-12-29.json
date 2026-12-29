@@ -13,15 +13,15 @@
     "resembling": 169
   },
   "status_counts": {
-    "open": 863,
+    "open": 852,
     "full-received-bodies-reviewed": 94,
     "related-full-bodies-reviewed": 51,
-    "exact-connected-passages-reviewed": 89,
+    "exact-connected-passages-reviewed": 96,
     "locator-mismatch-reviewed": 7,
     "reused-complete-ebs-review": 22,
     "contrasting-connected-passage-reviewed": 3,
     "related-embedded-narrative-reviewed": 9,
-    "abbreviated-connected-context-reviewed": 14,
+    "abbreviated-connected-context-reviewed": 18,
     "related-verse-block-reviewed": 1,
     "fragment-body-reviewed": 1
   },
@@ -1071,6 +1071,13 @@
         "locator": "Traces of Gandhāran Buddhism, pp.6–9, folio 3 recto lines 1–3; translated excerpts attributed to BMSC I pp.245–248",
         "source_url": "https://hermesorder.no/docs/TracesGandharanBuddhism.pdf",
         "limits": "Partial direct original; translated fragments not equivalent to original readings, full Allon & Salomon article pp.243–273 and manuscript plates remain open. Catalogue range pp.242–284 includes other contributions."
+      },
+      {
+        "id": "Pudgala-sūtra",
+        "status": "original-not-located-renewed-access-search",
+        "locator": "Melzer 2006 pp.306–329 (Anālayo 2011 vol. I p.309 n.2); 2019 ARIRIAB XXII p.207 lists as unpublished dissertation; no direct access located",
+        "source_url": "https://iriab.soka.ac.jp/content/pdf/aririab/Vol.%20XXII%20%282019%29.pdf",
+        "limits": "Bibliographic confirmation only. Sanskrit original and SHT constituent fragments remain open; no inferred readings."
       }
     ],
     "third_pass_chinese_source_blobs": {
@@ -1534,6 +1541,22 @@
       "dn16": "639428bc657a1550d612d7f2638b127d291a6a5f",
       "dn17": "8cc5e7e336b1386166639131f1ef02359cfdcae7",
       "dn21": "04538abec3442ecb51127de5751a92ee5867833a"
+    },
+    "twenty_second_pass_sanskrit_targeted_source_blobs": {
+      "sf245": {
+        "source_blob": "fd0070f8d1b481bdb901513b5e43167056c9ba08",
+        "scope": "Wal §§5,7,8,10,11,13,15,25–28,30, all extant/edited rows of these bounded sections; supplied words not attestation; remaining broad relation open",
+        "findings": "Āmrapālī encounter and monastic audience, famine and dispersal, stūpa merit narrative (heavily supplied), Cunda four renunciants, Putkasa confidence and gift, awakening factors addressed to Ānanda, not lay instruction."
+      }
+    },
+    "twenty_second_pass_pali_targeted_source_blobs": {
+      "mn51": "a59e8f4a7847255dca3504e15b085e08657d8721",
+      "mn60": "ae24c4413285eb81e25ab5900639fc2a89c98022",
+      "mn94": "0491d9fcbc4388af248a5ae6b05a0eeaf04e7cf7",
+      "dn33": "f89d130e88f7be1d12042272005620d4f44722d8",
+      "snp1.5": "6ae149d514bf03731dfb315d20d7bdb64b35e998",
+      "an4.198": "baa89ea741b6860a2e0706c72fbe6c4785cfe3c4",
+      "dn16": "639428bc657a1550d612d7f2638b127d291a6a5f"
     }
   },
   "relations": [
@@ -4046,7 +4069,8 @@
           "an4.198#11.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Both preserve the six-door sense-restraint formula, with abbreviated middle senses; AN addresses monks."
     },
     {
       "type": "full",
@@ -4104,7 +4128,8 @@
           "an4.198#2.1-#4.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Both preserve the self-tormentor's food, clothing and austerity formula; minor segment and wording differences."
     },
     {
       "type": "full",
@@ -4123,7 +4148,8 @@
           "an4.198#5.1-#7.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Same other-tormentor occupations, royal sacrifice with coerced labour and fourth non-tormentor; no Pessa dialogue in AN."
     },
     {
       "type": "full",
@@ -11060,7 +11086,7 @@
         ]
       ],
       "status": "open",
-      "note": "Open broad range. Selected Waldschmidt edited passages directly inspected §§1.16–38, 4.3–19, 6.10–14, 9.11–21, 12.5–10, 16.8–10, 29.10–13, 32.32–42; distinguish supplied and extant wording. Full range/manuscript plates not inspected. Pass 21 additionally directly inspected §§14.1–26 and 24.1–52; broad range remains open."
+      "note": "Open broad range. Selected Waldschmidt edited passages directly inspected §§1.16–38, 4.3–19, 6.10–14, 9.11–21, 12.5–10, 16.8–10, 29.10–13, 32.32–42; distinguish supplied and extant wording. Full range/manuscript plates not inspected. Pass 21 additionally directly inspected §§14.1–26 and 24.1–52; broad range remains open. Pass 22 directly inspected all received edited rows in §§5,7,8,10,11,13,15,25–28,30. The broad range and photographs remain open."
     },
     {
       "type": "full",
@@ -13073,7 +13099,8 @@
           "dn33#1.11.204"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN33 1.11.204–209 lists all four types, including peaceful fourth; MN51 adds audience-specific dialogue."
     },
     {
       "type": "full",
@@ -15884,7 +15911,8 @@
           "mn51#16.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "MN60 39.1–2 opens fourth type; pinned received text skips §§40–54 and resumes at three knowledges §55. Sense restraint not directly visible, do not claim verbatim match."
     },
     {
       "type": "full",
@@ -15941,7 +15969,8 @@
           "mn51#16.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Same sense-restraint wording including first and last sense, middle doors abbreviated, and resultant blameless inner ease."
     },
     {
       "type": "full",
@@ -16018,7 +16047,8 @@
           "mn51#18.1-#26.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Same seclusion, hindrance abandonment, four jhānas, three knowledges up to destruction of influxes; MN94 abbreviates some rebirth formula."
     },
     {
       "type": "full",
@@ -16037,7 +16067,8 @@
           "mn51#5.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Same four types (MN60 35.1–7), direct address to householders; no Pessa dialogue."
     },
     {
       "type": "full",
@@ -16056,7 +16087,8 @@
           "mn51#8.1-#8.7"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "MN60 36.1–4 retains opening and conclusion of self-mortification formula, intervening detail abbreviated."
     },
     {
       "type": "full",
@@ -16075,7 +16107,8 @@
           "mn51#9.1-#11.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "MN60 repeats second/third/fourth types; second and royal sacrifice third explicitly abbreviated, coerced labour preserved."
     },
     {
       "type": "full",
@@ -20781,7 +20814,8 @@
           "an4.198#13.1-#14.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "AN preserves seclusion and hindrance formulas; jhāna and first two knowledges abbreviated, final knowledge explicit. Shared monastic sequence, not lay attainment evidence."
     },
     {
       "type": "resembling",
@@ -23648,5 +23682,5 @@
       "note": "Deva visit/verses vs illness/recovery."
     }
   ],
-  "scope_note": "Initial 99 seed / 1147 pair checkpoint expanded to current 109 seed / 1154 pair scope after simultaneous EBS updates to LA-012, LA-013, LA-021 and LA-022. Earlier dispositions retained. Selected-passage reviews in those entries are not counted as full-witness dispositions in this inventory. Fourth batch retains the 109-seed pinned relation scope; newly inspected non-indexed comparators and later quotations are separately recorded, and MN54/MĀ203 disposition is updated. SHT catalogue entries are still open despite identification of components. Fifth batch retains the frozen 109-seed/1,154 relation universe: 15 new complete Pāli and eight new complete received Chinese bodies (including comparators); selected DN33 and Jātaka verses kept separate. Source-specific related and exact-anchored dispositions reflect inspected material, not separate independent witnesses. AN4.62 and AN5.177 have no indexed exact direct relations within this universe, not proof of no parallel. Sixteenth batch keeps the 109-seed/1,154 relation universe: one additional complete Pāli and five additional complete received Chinese bodies; one targeted reconstructed Sanskrit edition comparison. The shorter Chinese witnesses are complete as received but do not cover the first teaching. Individual SHT-sutta1 components and UF10 remain open. Seventeenth batch retains the frozen 109-seed/1,154 relation universe: three new Pāli and one new Chinese complete received bodies; seven additional dispositions including targeted printed SF30 article. SHT-sutta1 and UF10 remain open after edition-level and catalogue checks respectively. No claim to full manuscript review. Eighteenth batch retains the frozen 109-seed/1,154 relation universe: two new complete received Pāli bodies, two complete received Tibetan quotations in one later carrier, and four new dispositions. SHT2085 remains open; related preceding Tibetan quote is separately recorded. Tibetan Peking folios are catalogue locators only. Nineteenth batch retains the frozen 109-seed/1,154 relation universe: one additional complete received Pāli body, two complete later Sanskrit narrative carriers and three dispositions; selected Chinese Vinaya passages recorded separately while whole-id T1451.35 and gf20 remain open. Twentieth batch retains frozen 109-seed/1,154 relation universe: seven complete received Pāli bodies, completed bounded Chinese Vinaya narrative (not complete host), targeted reconstructed Sanskrit edition and Pāli Vinaya; 27 additional dispositions. Broad SF245, SHT-sutta5 and gf20 remain open. Twenty-first batch retains frozen scope, ten additional dispositions (including duplicate locator variant), with targeted original Sanskrit passages, one complete received embedded royal narrative and three complete received related/fragmentary editions; partial Gāndhārī original transliteration and translated excerpts recorded, whole GF20 relation remains open. No new complete Pāli/Chinese discourse bodies counted."
+  "scope_note": "Initial 99 seed / 1147 pair checkpoint expanded to current 109 seed / 1154 pair scope after simultaneous EBS updates to LA-012, LA-013, LA-021 and LA-022. Earlier dispositions retained. Selected-passage reviews in those entries are not counted as full-witness dispositions in this inventory. Fourth batch retains the 109-seed pinned relation scope; newly inspected non-indexed comparators and later quotations are separately recorded, and MN54/MĀ203 disposition is updated. SHT catalogue entries are still open despite identification of components. Fifth batch retains the frozen 109-seed/1,154 relation universe: 15 new complete Pāli and eight new complete received Chinese bodies (including comparators); selected DN33 and Jātaka verses kept separate. Source-specific related and exact-anchored dispositions reflect inspected material, not separate independent witnesses. AN4.62 and AN5.177 have no indexed exact direct relations within this universe, not proof of no parallel. Sixteenth batch keeps the 109-seed/1,154 relation universe: one additional complete Pāli and five additional complete received Chinese bodies; one targeted reconstructed Sanskrit edition comparison. The shorter Chinese witnesses are complete as received but do not cover the first teaching. Individual SHT-sutta1 components and UF10 remain open. Seventeenth batch retains the frozen 109-seed/1,154 relation universe: three new Pāli and one new Chinese complete received bodies; seven additional dispositions including targeted printed SF30 article. SHT-sutta1 and UF10 remain open after edition-level and catalogue checks respectively. No claim to full manuscript review. Eighteenth batch retains the frozen 109-seed/1,154 relation universe: two new complete received Pāli bodies, two complete received Tibetan quotations in one later carrier, and four new dispositions. SHT2085 remains open; related preceding Tibetan quote is separately recorded. Tibetan Peking folios are catalogue locators only. Nineteenth batch retains the frozen 109-seed/1,154 relation universe: one additional complete received Pāli body, two complete later Sanskrit narrative carriers and three dispositions; selected Chinese Vinaya passages recorded separately while whole-id T1451.35 and gf20 remain open. Twentieth batch retains frozen 109-seed/1,154 relation universe: seven complete received Pāli bodies, completed bounded Chinese Vinaya narrative (not complete host), targeted reconstructed Sanskrit edition and Pāli Vinaya; 27 additional dispositions. Broad SF245, SHT-sutta5 and gf20 remain open. Twenty-first batch retains frozen scope, ten additional dispositions (including duplicate locator variant), with targeted original Sanskrit passages, one complete received embedded royal narrative and three complete received related/fragmentary editions; partial Gāndhārī original transliteration and translated excerpts recorded, whole GF20 relation remains open. No new complete Pāli/Chinese discourse bodies counted. Twenty-second batch retains frozen scope, eleven additional anchored Pāli dispositions; selected further Waldschmidt SF245 sections directly reviewed but broad range stays open. Revised search for Pudgala-sūtra edition did not produce the original; GF20 remains only partially inspected. No additional full Pāli or Chinese bodies counted."
 }
