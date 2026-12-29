@@ -13,12 +13,12 @@
     "resembling": 169
   },
   "status_counts": {
-    "open": 1017,
-    "full-received-bodies-reviewed": 60,
+    "open": 1004,
+    "full-received-bodies-reviewed": 66,
     "related-full-bodies-reviewed": 34,
-    "exact-connected-passages-reviewed": 32,
+    "exact-connected-passages-reviewed": 33,
     "locator-mismatch-reviewed": 5,
-    "reused-complete-ebs-review": 5,
+    "reused-complete-ebs-review": 11,
     "fragment-body-reviewed": 1
   },
   "seed_ids": [
@@ -483,7 +483,9 @@
       "sn55.7",
       "sn55.27",
       "sn55.37",
-      "sn55.53"
+      "sn55.53",
+      "an9.20",
+      "an3.65"
     ],
     "pali_targeted": [
       "dn33:2.2.110–119",
@@ -495,9 +497,10 @@
       "ja443:12.1–13.4 (shared moon simile only)",
       "mn44:7.1–8 and 14.1–21.2 (including 1.3 and 30.1–9 for audience/context; not full review in ninth pass)",
       "mn109:10.1–8 (identity-view formula only)",
-      "an4.200:9.1–7 (self-identification formula only)"
+      "an4.200:9.1–7 (self-identification formula only)",
+      "AN3.70:35–40 and AN8.42:10–15 (exact verse rechecked; previous Uposatha complete-context reviews reused, not counted as new original bodies)"
     ],
-    "chinese_edition": "sc-data 9bb38e61575182ffecc36158a3a49655cdc4a6c5 received Taisho text; T65 directly from EBS pinned CBETA 7a838f655fbcc8232caccf9c155857e658452779 XML T/T01/T01n0065.xml",
+    "chinese_edition": "sc-data 9bb38e61575182ffecc36158a3a49655cdc4a6c5 received Taisho text; T65 directly from EBS pinned CBETA 7a838f655fbcc8232caccf9c155857e658452779 XML T/T01/T01n0065.xml; T72–74 likewise directly from pinned CBETA XML T/T01/T01n0072.xml, T01n0073.xml, T01n0074.xml",
     "chinese_full": [
       "da16",
       "ma135",
@@ -573,7 +576,13 @@
       "sa103",
       "sa1030",
       "sa928",
-      "sa-2.153"
+      "sa-2.153",
+      "ma155",
+      "ea27.3",
+      "t72",
+      "t73",
+      "t74",
+      "ma16"
     ],
     "unlocated_priority": [
       "sht-sutta43",
@@ -598,6 +607,25 @@
           "t92"
         ],
         "note": "Full original witness comparison documented by prior EBS study; not newly reread in this batch."
+      },
+      {
+        "study": "study/uposatha/index.html#comparative-studies",
+        "blob": "1688e79a0a39fe3459faa6405a3977138080dff2",
+        "register": "study/uposatha/register.html",
+        "register_blob": "fe0a9e279f6164c0fa45918e7f6c008f150591ed",
+        "source_ids": [
+          "an3.70",
+          "an8.42",
+          "an8.43",
+          "ma202",
+          "t87",
+          "t88",
+          "t89",
+          "sa861",
+          "sa862",
+          "sa863"
+        ],
+        "note": "Prior original-language complete context assessments documented in source-by-source register and comparative table. Six catalogue relations classified from those earlier readings, including SĀ861–863 as contextual only. No new body reading counted. Shared verse checked separately in pinned revision."
       }
     ],
     "supplementary_witnesses": [
@@ -937,6 +965,30 @@
       "sa928": "0c8b1306053a14a3eb986e9d8a80204dc8734d5a",
       "sa-2.153": "5ff21d3e3d775b62eeb957db89b83a71e8c08b35",
       "sa1032": "2e0ae06123cfe6914b0e12c1b6b627cdcdb3f0a0"
+    },
+    "eleventh_pass_pali_source_blobs": {
+      "an9.20": "0997b32034ee2c00ff7211145befc823b05a9ef9",
+      "an3.65": "23f0f597f2dffc3c0b8362cb8b631e6f8ad4e630"
+    },
+    "eleventh_pass_chinese_source_blobs": {
+      "ma155": "6eff9660f476adaa593c62afed6f503ad71a36ac",
+      "ea27.3": "97b00e77e0584d69e2dbfd75e1f55271956bdb45",
+      "t72": "bf3f1039601350ccc160db3e04647f1c003a1117",
+      "t73": "3cd265df4ca995422f502ac42f354dfd938e79ac",
+      "t74": "28fb5b0dc289e01e297f5248a98515ff2544519f",
+      "ma16": "b65819c8c62d850c4fb72909252154d8088534f6"
+    },
+    "eleventh_pass_chinese_editions": {
+      "t72": "CBETA XML-P5 T/T01/T01n0072.xml at 7a838f655fbcc8232caccf9c155857e658452779; T I 878c10–879a01",
+      "t73": "CBETA XML-P5 T/T01/T01n0073.xml at same revision; T I 879a11–880a03",
+      "t74": "CBETA XML-P5 T/T01/T01n0074.xml at same revision; T I 880a13–882a16",
+      "ma155": "sc-data Taishō T I 677a10–678a21",
+      "ma16": "sc-data Taishō T I 438b14–439c21",
+      "ea27.3": "sc-data Taishō T II 644b19–645a15"
+    },
+    "eleventh_pass_pali_targeted_source_blobs": {
+      "an3.70": "1a96d02f49e8aca33664f65bb047fa1fa19c8550",
+      "an8.42": "76ffa62c01733aaf6f59c7270b508cb632379ee1"
     }
   },
   "relations": [
@@ -2579,7 +2631,8 @@
           "an3.65"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "EBS prior Textual Study cross-checked against complete pinned bodies. Both ethical roots, four immeasurables, four assurances and refuge. Pāli ten cautions absent MĀ; positive ten courses including right view, celibacy, difference in second/fourth assurances. No proof of chronology."
     },
     {
       "type": "full",
@@ -2598,7 +2651,8 @@
           "an3.70#35.1-#40.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pinned originals checked through full shared verse (AN3.70:35–40; AN8.42:10–15), virtually identical eight factors, sun/moon and wealth comparison, ethical men and women and heavenly destination. Minor spacing siṅgī suvaṇṇaṁ/siṅgīsuvaṇṇaṁ; shared verse does not establish whole-discourse equivalence."
     },
     {
       "type": "full",
@@ -2617,7 +2671,8 @@
           "an3.70"
         ]
       ],
-      "status": "open"
+      "status": "reused-complete-ebs-review",
+      "note": "Prior Uposatha complete-context reading in original languages; common three observances, eight factors, five recollections and cleansing imagery, different order and duration language. See Concept Study comparative table."
     },
     {
       "type": "full",
@@ -2636,7 +2691,8 @@
           "an3.70"
         ]
       ],
-      "status": "open"
+      "status": "reused-complete-ebs-review",
+      "note": "Prior Uposatha comparative table and source review: all three original bodies read, heavenly lifespan and destinations only, no observance teaching. Contextual correspondence, not complete parallel; aggregate catalogue ID."
     },
     {
       "type": "full",
@@ -2655,7 +2711,8 @@
           "an3.70"
         ]
       ],
-      "status": "open"
+      "status": "reused-complete-ebs-review",
+      "note": "Prior Uposatha complete-context original-language witness: three types, eight factors, five recollections, differing names, six dates, wakefulness and jewel simile."
     },
     {
       "type": "full",
@@ -4960,7 +5017,8 @@
           "an8.42"
         ]
       ],
-      "status": "open"
+      "status": "reused-complete-ebs-review",
+      "note": "Prior Uposatha original-language full-context review; shared eight factors and rewards; distinct settings (general monastic audience vs Visākhā) retained."
     },
     {
       "type": "full",
@@ -4979,7 +5037,8 @@
           "an8.43"
         ]
       ],
-      "status": "open"
+      "status": "reused-complete-ebs-review",
+      "note": "Prior Uposatha complete original-context reading: related eightfold observance and arahant emulation; explicit six dates, household instruction, honey-water, recast cleansing reflections; not word-for-word match."
     },
     {
       "type": "full",
@@ -4998,7 +5057,8 @@
           "an8.43"
         ]
       ],
-      "status": "open"
+      "status": "reused-complete-ebs-review",
+      "note": "Prior Uposatha original-context reading: related compact eight-factor undertaking, named recipient, discouraging others from transgressing and river simile; not word-for-word match."
     },
     {
       "type": "full",
@@ -5154,7 +5214,8 @@
           "an9.20"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Common coarse gifts, sincere intention and rebirth, Velāma, community housing, refuge, five precepts, compassion, contemplation. EĀ omits recipient-attainment ladder; final perception of lack of delight in world; closes with joyful unattached personal giving and aspiration for fruit."
     },
     {
       "type": "full",
@@ -5173,7 +5234,8 @@
           "an9.20"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Common donation quality, Velāma story, graded gifts, refuge/training, loving-kindness and contemplative culmination. MĀ explicitly four marks (impermanence, suffering, emptiness, non-self), grouped refuge/precepts, past-life contrast with present liberation; AN brief perception of impermanence."
     },
     {
       "type": "full",
@@ -5192,7 +5254,8 @@
           "an9.20"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Compact version; skips initial donor dialogue and grades among noble recipients; refuge explicitly giving fearlessness, five precepts, finger-snap kindness, no-delight-in-world as foremost, ending birth/death suffering and attaining Buddha path. No assumption of identical chronology."
     },
     {
       "type": "full",
@@ -5211,7 +5274,8 @@
           "an9.20"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Common coarse/fine gifts and giving manner, Velāma hierarchy, refuge/precepts, all-being kindness and contemplation of impermanence/suffering/emptiness/non-self of formations (finger snap). T73 adds ordinary recipients and seers, past-life limitations vs awakened liberation from suffering."
     },
     {
       "type": "full",
@@ -5230,7 +5294,8 @@
           "an9.20"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Common intent, massive gift, grading recipients, refuge, lifelong five restraints, kindness. T74 distinguishes right-view person from stream-enterer, skips once-return, adds feeding four-directions Saṅgha and garden; final boundless kindness without distinctions/signs, no separate impermanence step. Anāthapiṇḍika's realization described at end; distinct wording of no self/person/being/lifespan views; no grade inference."
     },
     {
       "type": "full",
