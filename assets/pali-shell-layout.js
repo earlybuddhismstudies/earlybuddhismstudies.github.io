@@ -1,8 +1,8 @@
 // One shared masthead; keep the studio's task-specific navigation and panels.
 const conceptTemplateVersion = document.querySelector('meta[name="ebs-template-version"]')?.content;
 const presentationVersion = fallback => /^[A-Za-z0-9][A-Za-z0-9._-]{0,100}$/.test(conceptTemplateVersion || '') ? conceptTemplateVersion : fallback;
-const {decorate,siteSections,siteCurrent,flower} = await import('./white-lotus.js?v=' + presentationVersion('masthead-alphabet-9') + '-style-audit-17');
-const {mountEditorialDividers} = await import('./editorial-dividers.mjs?v=single-rule-23');
+const {decorate,siteSections,siteCurrent,flower} = await import('./white-lotus.js?v=' + presentationVersion('masthead-alphabet-9') + '-style-audit-18');
+const {mountEditorialDividers} = await import('./editorial-dividers.mjs?v=single-rule-24');
 const {mountHeaderTools} = await import('./header-tools.mjs?v=preferences-1');
 const {mountResearchDisclosure} = await import('./research-disclosure.js?v=' + presentationVersion('3') + '-content-date-24');
 const paths={
@@ -117,14 +117,14 @@ function mount(){
  body.classList.add('ps-shell',language?'wl-language':'wl-site');
  if(privateWorkspace)body.dataset.branch='blossom';
  if(path.startsWith('/essays/'))body.classList.add('ebs-essay-page');
- const dividerVersion='/assets/branches-v1.css?v=' + presentationVersion('plain-line-1') + '-single-rule-23';
+ const dividerVersion='/assets/branches-v1.css?v=' + presentationVersion('plain-line-1') + '-single-rule-24';
  const divider=document.querySelector('link[href^="/assets/branches-v1.css"]');
  if(divider){
    if(divider.getAttribute('href')!==dividerVersion)divider.href=dividerVersion;
  }else{
    const link=document.createElement('link');link.rel='stylesheet';link.href=dividerVersion;document.head.append(link);
  }
- const theme=document.createElement('link');theme.rel='stylesheet';theme.href='/assets/white-lotus.css?v=' + presentationVersion('warm-rail-1') + '-single-rule-23';document.head.append(theme);
+ const theme=document.createElement('link');theme.rel='stylesheet';theme.href='/assets/white-lotus.css?v=' + presentationVersion('warm-rail-1') + '-single-rule-24';document.head.append(theme);
  const disclosureHref='/assets/research-disclosure.css?v=' + presentationVersion('1') + '-content-date-24';
  let disclosureStyle=document.querySelector('link[rel="stylesheet"][href="'+disclosureHref+'"]');
  if(!disclosureStyle){disclosureStyle=document.createElement('link');disclosureStyle.rel='stylesheet';disclosureStyle.href=disclosureHref;document.head.append(disclosureStyle);}

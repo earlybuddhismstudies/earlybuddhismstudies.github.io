@@ -6,6 +6,7 @@ import { readFile, writeFile, mkdir, mkdtemp, rm, readdir } from 'node:fs/promis
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { editorialDividerConflicts } from '../assets/editorial-dividers.mjs';
+import { siteSections } from '../assets/white-lotus.js';
 
 const args = process.argv.slice(2);
 const widths = [1440,390,320];
@@ -44,7 +45,7 @@ async function plan() {
   if(process.env.GITHUB_OUTPUT)await writeFile(process.env.GITHUB_OUTPUT,'matrix='+JSON.stringify(Array.from({length:shardCount},(_,i)=>i))+'\n',{flag:'a'});
 }
 
-function inspect(expectedWidth,night,findEditorialDividerConflicts) {
+function inspect(expectedWidth,night,findEditorialDividerConflicts,expectedMenu) {
   const issues=[], metrics={links:0,underlined:0,notes:0,diagrams:0,progress:0,figures:0};
   const add=(rule,detail)=>{if(issues.filter(x=>x.rule===rule).length<8)issues.push({rule,detail:String(detail).slice(0,240)})};
   const visible=e=>!!e&&e.getClientRects().length>0&&getComputedStyle(e).visibility!=='hidden'&&!e.closest('[hidden],[aria-hidden="true"]');
@@ -54,6 +55,12 @@ function inspect(expectedWidth,night,findEditorialDividerConflicts) {
   const root=document.documentElement;
   const main=document.querySelector('main,.home-shell,article.hub,#paper,.world-shell,.text-shell');
   if(!document.body.classList.contains('ps-shell')||!header||!document.querySelector('#ps-nav'))add('shared-shell','Shared masthead/navigation missing');
+  const menu=document.querySelector('#ps-nav');
+  if(menu){
+    const groups=[...menu.querySelectorAll(':scope > .ps-menu-section')].map(g=>[g.getAttribute('aria-label')||'',...[...g.querySelectorAll(':scope > a[data-page]')].map(a=>a.dataset.page).filter(p=>p!=='/owner-workspace.html')]);
+    if(JSON.stringify(groups)!==JSON.stringify(expectedMenu))add('shared-menu-order','Navigation groups or link order differ from the shared siteSections');
+    if(expectedWidth<600&&!header?.querySelector('[aria-controls="ps-nav"]'))add('mobile-menu-control','Mobile navigation trigger missing');
+  }
   if(![...document.querySelectorAll('link[rel=stylesheet]')].some(l=>l.href.includes('/assets/white-lotus.css')&&l.sheet))add('shared-stylesheet','White Lotus stylesheet missing or not loaded');
   if(header&&!header.querySelector('[data-ebs-night-toggle]'))add('night-control','Night mode control missing');
   if(root.hasAttribute('data-ebs-night')!==night)add('night-state','Requested theme not applied');
@@ -192,7 +199,7 @@ async function audit() {
           for(const night of [false,true]){
             await evaluate('(()=>{if(document.documentElement.hasAttribute("data-ebs-night")!=='+night+')document.querySelector("[data-ebs-night-toggle]")?.click()})()');
             await sleep(120);
-            const state=await evaluate('('+inspect.toString()+')('+width+','+night+',('+editorialDividerConflicts.toString()+'))');
+            const state=await evaluate('('+inspect.toString()+')('+width+','+night+',('+editorialDividerConflicts.toString()+'),'+JSON.stringify(siteSections.map(([title,...links])=>[title,...links.map(([href])=>href)]))+')');
             cases.push({width,theme:night?'night':'day',...state});
           }
         }

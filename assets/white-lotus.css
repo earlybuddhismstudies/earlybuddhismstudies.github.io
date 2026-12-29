@@ -923,8 +923,12 @@ html body.ps-shell progress::-moz-progress-bar{background:var(--ps-gold,#895813)
 
 /* One horizontal rule at a reading boundary. Classes are reconciled from the
    actual rendered neighbours, including responsive / hidden contents menus. */
-html body.ps-shell.wl-site :is(main,.home-shell,.text-shell,.world-shell) .ebs-joined-end.ebs-joined-end.ebs-joined-end.ebs-joined-end{border-bottom-width:0!important}
-html body.ps-shell.wl-site :is(main,.home-shell,.text-shell,.world-shell) .ebs-joined-after.ebs-joined-after.ebs-joined-after.ebs-joined-after::after{content:none!important;display:none!important}
+html body.ps-shell:is(.wl-site,.wl-language) :is(main,.home-shell,.text-shell,.world-shell) .ebs-joined-end.ebs-joined-end.ebs-joined-end.ebs-joined-end{border-bottom-width:0!important}
+html body.ps-shell:is(.wl-site,.wl-language) :is(main,.home-shell,.text-shell,.world-shell) .ebs-joined-after.ebs-joined-after.ebs-joined-after.ebs-joined-after::after{content:none!important;display:none!important}
 html body.ps-shell.wl-site .ts-hero:is(.ebs-joined-end,.ebs-joined-after){margin-bottom:0!important}
 html body.ps-shell.wl-site[data-branch] .ts-section.study-part.ts-summary.ebs-joined-start,
 html body.ps-shell.wl-site .ts-section.ts-summary.ebs-joined-start{margin-top:0!important}
+
+/* A closing table rule already marks the chapter boundary. Preserve all
+   cell borders, remove the redundant next section line, retain its spacing. */
+html body.ps-shell:is(.wl-site,.wl-language) :is(main,.home-shell,.text-shell,.world-shell,article.hub) .ebs-table-joined-start.ebs-table-joined-start.ebs-table-joined-start.ebs-table-joined-start{border-top-color:transparent!important}
