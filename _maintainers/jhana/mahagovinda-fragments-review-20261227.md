@@ -35,3 +35,9 @@ Karmaśataka Toh 340, eighth story in tenth chapter per Yao's 2017 source lead, 
 ## Decision and next step
 
 No change to JH-01, JH-03, JH-07 or JH-10. No new definition or formula should be inferred from damaged or unreviewed text. Direct early-discourse comparison remains DN 19/DĀ 3/T 8/embedded Mvu with the edition qualifications recorded in the previous checkpoint. Continue retrieval of the specifically listed original manuscript editions (especially Or.15009/568, Pelliot bleu 343, Schlingloff and Sadakata), then return to the manual Pāli census and corresponding independently available early parallels. No claim to exhaustive coverage or external specialist review.
+
+## 29 December 2026 — focused Uposatha lexical check
+
+The [Uposatha follow-up](../../study/uposatha/mahagovinda-review-2026-12-29.json) visually rechecked Wille 2006 pp. 78–79, all seven recto and seven verso lines with apparatus, for the different question of the word related to upavutthassa. Or.15003/43 and /93 are parts of one folio. Verso b and e align with DN 19:47.20 and 47.38–39, while the damaged intervening lines supply no secure full counterpart to the disputed word or ritual sequence. No original omission is inferred; apparatus quotations are not restored fragment text. This does not change the earlier numbered-dhyāna finding or any thesis grade.
+
+Den länkade Uposathauppföljningen kontrollerade visuellt Wille 2006 s. 78–79, samtliga sju rader på framsidan och sju på baksidan med apparat, för den andra frågan om ordformen besläktad med upavutthassa. Or.15003/43 och /93 är delar av samma blad. Verso b och e anknyter till DN 19:47.20 och 47.38–39, medan de skadade mellanliggande raderna inte ger någon säker fullständig motsvarighet till det omdiskuterade ordet eller ritualföljden. Ingen ursprunglig utelämning sluts av detta; apparatens citat är inte restaurerad fragmenttext. Det ändrar inte det tidigare resultatet om numrerad dhyāna eller någon tesbedömning.

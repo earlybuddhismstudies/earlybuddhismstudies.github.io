@@ -1,0 +1,544 @@
+{
+  "schema": 1,
+  "concept": "uposatha",
+  "date": "2026-12-29",
+  "status": "bounded-mahagovinda-review-complete-lexical-and-historical-questions-open",
+  "ebs_revision": "c6c4fae0ce7c77c5720c533bfdf8ff7868f31c77",
+  "heading": {
+    "en": "Mahāgovinda: calendar, ritual and related-word review",
+    "sv": "Mahāgovinda: granskning av kalender, ritual och besläktad ordform"
+  },
+  "scope": {
+    "en": "Targeted original-language checks of T 8, the Senart-based Govindīya-sūtra and SF292, plus the focal calendar and Reṇu apparatus in Marciniak’s 2019 edition. Earlier complete-context reviews are reused. A separate brief DN 30 compound check retains its provisional interpretation. This is not completion of all-witness coverage.",
+    "sv": "Riktade originalspråkskontroller av T 8, den Senartbaserade Govindīya-sūtra och SF292 samt kalender- och Reṇupassagernas apparat i Marciniaks edition från 2019. Tidigare fullständiga kontextgranskningar återanvänds. En separat kort kontroll av sammansättningen i DN 30 behåller den preliminära tolkningen. Detta innebär inte att granskningen av alla textvittnen är avslutad."
+  },
+  "retrieval_provenance": {
+    "en": "Existing EBS research, exact registered original witnesses and the retained Pāli corpus were consulted first. The exact already-registered Wille 2006 and Marciniak 2019 editions supplied the missing fragment and critical-apparatus checks. No broader external discovery or new corpus construction was needed.",
+    "sv": "Befintlig EBS-forskning, exakt registrerade originalvittnen och den bevarade pālikorpusen konsulterades först. De redan registrerade editionerna Wille 2006 och Marciniak 2019 gav underlag för de saknade fragment- och apparatkontrollerna. Ingen bredare extern källsökning eller ny korpusuppbyggnad behövdes."
+  },
+  "primary_corpus": {
+    "archive": "primary-corpus-v1-fbeb9dd2b41e8c5fa748",
+    "bilara_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+    "registry_sha256": "f774533ecb7edf0db2f7b9bfb8e9327497afda4ddf18448666dd40884094cfe1"
+  },
+  "preserved_counts": {
+    "pali_observance_occurrences": 197,
+    "eligible_pali_source_ids": 49,
+    "mapped_rows": 232,
+    "mapped_source_ids": 54,
+    "semantic_families": 16,
+    "catalogue_extracts": 77,
+    "context_reviews": 68
+  },
+  "count_effect": {
+    "en": "All listed study totals are unchanged. No new full-context register entries, catalogue extracts or definition-family members are created by this record. Focal rereading and editions of one witness do not add independent discourse counts.",
+    "sv": "Samtliga angivna studietotaler är oförändrade. Denna post skapar inga nya poster i registret över fullständiga kontextgranskningar, katalogutdrag eller medlemmar i definitionsgrupperna. Riktad omläsning och editioner av samma vittne ökar inte antalet självständiga diskurser."
+  },
+  "previous_ebs_work": [
+    {
+      "path": "study/uposatha/lexical-review-2026-12-29.json",
+      "ebs_blob": "b802b551631e9840638b6b9d86496bdeb75d9a05",
+      "scope": {
+        "en": "Earlier complete received Pāli DN 19 and DN 30 reviews, and independent complete received Chinese DĀ 3 and MĀ 59 reviews. Their findings and source limits are reused; the present record does not count them again.",
+        "sv": "Tidigare granskningar av de fullständiga bevarade pālitexterna DN 19 och DN 30 samt separata granskningar av de fullständiga bevarade kinesiska DĀ 3 och MĀ 59. Resultat och källbegränsningar återanvänds; denna post räknar dem inte på nytt."
+      }
+    },
+    {
+      "path": "_maintainers/jhana/lexical-census-review-20261227.md",
+      "ebs_blob": "e904f00a46067d5bf9a7431871d3e803ce3f4a18",
+      "scope": {
+        "en": "Earlier T 8 complete-context review and Mahāgovinda meditation comparison.",
+        "sv": "Tidigare fullständig kontextgranskning av T 8 och jämförelse av Mahāgovindas meditation."
+      }
+    },
+    {
+      "path": "_maintainers/jhana/mahagovinda-sanskrit-review-20261227.md",
+      "ebs_blob": "b079ca574eec46d8d5371c19d99b91c646c9547f",
+      "scope": {
+        "en": "Earlier complete received Senart-based Govindīya-sūtra review and T 8 context. The focal calendar and Reṇu readings are checked here without repeating that whole-discourse review.",
+        "sv": "Tidigare granskning av hela den bevarade Senartbaserade Govindīya-sūtra och sammanhanget i T 8. Här kontrolleras kalenderuppgifterna och Reṇu-passagen utan att den fullständiga granskningen upprepas."
+      }
+    },
+    {
+      "path": "_maintainers/jhana/mahagovinda-fragments-review-20261227.md",
+      "ebs_blob": "90a7462e6919c0055eec70106ce9a9ce2f24a082",
+      "scope": {
+        "en": "Earlier identification and contextual review of SF292. The present question concerns the surviving letters around the disputed verse, not discovery of a new witness.",
+        "sv": "Tidigare identifiering och kontextgranskning av SF292. Den aktuella frågan gäller de bevarade bokstäverna kring den omdiskuterade versen, inte upptäckten av ett nytt textvittne."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "dn19",
+      "language": "pi",
+      "source_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "source_path": "root/pli/ms/sutta/dn/dn19_root-pli-ms.json",
+      "source_url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn19_root-pli-ms.json",
+      "source_file_sha256": "e03cb40f0fdd06a50d103bcdef4045524d601baff1a7931cbbfd306139409e20",
+      "current_focal_read_ranges": [
+        "dn19:47.0–47.43"
+      ],
+      "reused_complete_received_range": "dn19:0.1–62.8",
+      "prior_review": "study/uposatha/lexical-review-2026-12-29.json",
+      "review_scope": {
+        "en": "Earlier complete received context reused; only the listed focal ranges were reread in this continuation. An empty focal-range list records reuse without a new original reading.",
+        "sv": "Tidigare granskning av hela den bevarade texten återanvänds; endast de angivna avgränsade passagerna har lästs om i denna fortsättning. En tom lista över nya passager innebär återanvändning utan ny läsning av originaltexten."
+      }
+    },
+    {
+      "id": "da3",
+      "language": "lzh",
+      "source_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "source_path": "html_text/lzh/sutta/da/da3.html",
+      "source_url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da/da3.html",
+      "source_file_sha256": "b234e6344b6c1fd452536fee35036c5c2658e96205a2b09e5af1d4e7274a88ff",
+      "current_focal_read_ranges": [],
+      "reused_complete_received_range": "T I, no. 1, pp. 30b10–34b3",
+      "prior_review": "study/uposatha/lexical-review-2026-12-29.json",
+      "review_scope": {
+        "en": "Earlier complete received context reused; only the listed focal ranges were reread in this continuation. An empty focal-range list records reuse without a new original reading.",
+        "sv": "Tidigare granskning av hela den bevarade texten återanvänds; endast de angivna avgränsade passagerna har lästs om i denna fortsättning. En tom lista över nya passager innebär återanvändning utan ny läsning av originaltexten."
+      }
+    },
+    {
+      "id": "dn30",
+      "language": "pi",
+      "source_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "source_path": "root/pli/ms/sutta/dn/dn30_root-pli-ms.json",
+      "source_url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn30_root-pli-ms.json",
+      "source_file_sha256": "f1bb8227555cb4ead68a9d9d9616a646a9773e13399fd6ee651f8881d7f95a6b",
+      "current_focal_read_ranges": [
+        "dn30:1.6.2–1.6.6"
+      ],
+      "reused_complete_received_range": "dn30:0.1–2.31.32",
+      "prior_review": "study/uposatha/lexical-review-2026-12-29.json",
+      "review_scope": {
+        "en": "Earlier complete received context reused; only the listed focal ranges were reread in this continuation. An empty focal-range list records reuse without a new original reading.",
+        "sv": "Tidigare granskning av hela den bevarade texten återanvänds; endast de angivna avgränsade passagerna har lästs om i denna fortsättning. En tom lista över nya passager innebär återanvändning utan ny läsning av originaltexten."
+      }
+    },
+    {
+      "id": "ma59",
+      "language": "lzh",
+      "source_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "source_path": "html_text/lzh/sutta/ma/ma59.html",
+      "source_url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ma/ma59.html",
+      "source_file_sha256": "ac66de37e66272f114b7f9ed2c4acffd065b98ab8ca591bcca98af10021c4ffe",
+      "current_focal_read_ranges": [],
+      "reused_complete_received_range": "T I, no. 26, pp. 493a26–494b8",
+      "prior_review": "study/uposatha/lexical-review-2026-12-29.json",
+      "review_scope": {
+        "en": "Earlier complete received context reused; only the listed focal ranges were reread in this continuation. An empty focal-range list records reuse without a new original reading.",
+        "sv": "Tidigare granskning av hela den bevarade texten återanvänds; endast de angivna avgränsade passagerna har lästs om i denna fortsättning. En tom lista över nya passager innebär återanvändning utan ny läsning av originaltexten."
+      }
+    },
+    {
+      "id": "t8",
+      "language": "lzh",
+      "source_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "source_path": "html_text/lzh/sutta/da-ot/t8.html",
+      "source_url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da-ot/t8.html",
+      "source_file_sha256": "cb846fcbc774e4ea2ca5a23833ce0ff9aef22063159641fa2f627c239e8c56b8",
+      "source_git_blob": "a922ec1871866586d3b22f4a65f52caceb7e3401",
+      "current_focal_read_ranges": [
+        "T I207c18–208b12 (title, attribution and opening frame)",
+        "T I210c20–211a21 (retreat, calendar and ritual)",
+        "T I212a2–212b13 (narrator change, Reṇu reply and following exchange)"
+      ],
+      "reused_complete_received_range": "T I207c18–213c19, both fascicles",
+      "prior_full_review_source": {
+        "source_revision": "7a838f655fbcc8232caccf9c155857e658452779",
+        "source_path": "T/T01/T01n0008.xml",
+        "source_url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0008.xml",
+        "review_records": [
+          "_maintainers/jhana/lexical-census-review-20261227.md",
+          "_maintainers/jhana/mahagovinda-sanskrit-review-20261227.md"
+        ]
+      },
+      "source_role": {
+        "en": "Chinese narrative witness for the Mahāgovinda comparison. The received translation is from the Song period; the date of the underlying Indic unit is not established by this check.",
+        "sv": "Kinesiskt berättelsevittne för Mahāgovindajämförelsen. Den bevarade översättningen är från Songperioden; denna kontroll fastställer inte den underliggande indiska textenhetens ålder."
+      },
+      "limits": {
+        "en": "The earlier complete CBETA-context review is reused. No new complete reading or full sc-data/CBETA edition-equivalence check is claimed. Only precise references and brief lexical forms are retained here, not another Chinese verse extract.",
+        "sv": "Den tidigare fullständiga kontextgranskningen i CBETA återanvänds. Ingen ny fullständig läsning eller heltäckande kontroll av överensstämmelsen mellan sc-data och CBETA görs gällande. Här anges exakta hänvisningar och korta ordformer, inte ett ytterligare utdrag av den kinesiska versen."
+      }
+    },
+    {
+      "id": "san-lo-mvu85",
+      "language": "san",
+      "edition": "Senart-based digital Govindīya-sūtra",
+      "source_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "source_path": "html_text/san/vinaya/san-lo-mvu/san-lo-mvu85.html",
+      "source_url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/vinaya/san-lo-mvu/san-lo-mvu85.html",
+      "source_file_sha256": "0f69c44da283d68f5b88c51b8c77abd791b50b7dd38251d78e1ee768cba417fe",
+      "source_git_blob": "8a0aeb0fed82154326eed12bbb1893604fd6e8cd",
+      "current_focal_read_ranges": [
+        "SC1–7 (opening frame)",
+        "SC22–64 (retreat, Brahmā encounter, Reṇu exchange and transition)"
+      ],
+      "reused_complete_received_review": "_maintainers/jhana/mahagovinda-sanskrit-review-20261227.md",
+      "source_role": {
+        "en": "The embedded Govindīya-sūtra is compared as a narrative unit preserved in Mahāvastu. This does not assign early status to the whole carrier or establish the unit’s date or historical independence.",
+        "sv": "Den infogade Govindīya-sūtra jämförs som en berättelseenhet bevarad i Mahāvastu. Det tilldelar inte hela verket tidig status och fastställer inte textenhetens ålder eller historiska oberoende."
+      },
+      "limits": {
+        "en": "One narrative witness examined through an older digital edition and a newer critical edition. The editions are not separate independent discourse witnesses; neither substitutes for manuscript-image collation.",
+        "sv": "Ett berättelsevittne undersöks genom en äldre digital edition och en nyare kritisk edition. Editionerna är inte separata självständiga diskursvittnen och ersätter inte kollation av manuskriptbilder."
+      }
+    },
+    {
+      "id": "mvu-marciniak2019",
+      "language": "san",
+      "edition": "Katarzyna Marciniak, The Mahāvastu: A New Edition, Vol. III (2019)",
+      "source_url": "https://iriab.soka.ac.jp/content/pdf/bppb/Vol.%20XIV%2C1.%20Katarzyna%20Marciniak%2C%20The%20Mah%C4%81vastu.%20A%20New%20Edition.%20Vol.%20III.%20%282019%29%20ISBN%20978-4-904234-18-1.pdf",
+      "source_file_sha256": "5ca4c27109474cf835c3075207153708e185d90f2cecc5dd86b1cf8fccbbb57b",
+      "source_file_bytes": 11453707,
+      "printed_pages": [
+        262,
+        263,
+        270
+      ],
+      "pdf_pages_one_based": [
+        298,
+        299,
+        306
+      ],
+      "current_review": {
+        "en": "Visual reading of the three named printed pages and their focal apparatus. Calendar comparison: p. 262 n. 14, with ritual-prose qualifications in nn. 15–20 and p. 263 n. 1. Reṇu comparison: p. 270 nn. 7–15.",
+        "sv": "Visuell läsning av de tre angivna tryckta sidorna och den berörda apparaten. Kalenderjämförelse: s. 262 not 14, med förbehåll om ritualprosan i noterna 15–20 och s. 263 not 1. Reṇujämförelse: s. 270 noterna 7–15."
+      },
+      "limits": {
+        "en": "This records the critical edition’s readings and reported manuscript variants. No manuscript photographs or complete new edition were reviewed.",
+        "sv": "Här dokumenteras den kritiska editionens läsningar och rapporterade manuskriptvarianter. Inga manuskriptfotografier eller hela den nya editionen har granskats."
+      }
+    },
+    {
+      "id": "sf292",
+      "language": "san",
+      "edition": "Klaus Wille, The Sanskrit Fragments Or.15003 in the Hoernle Collection, BLSF I (2006), pp.65–153; selected entry pp.78–79",
+      "source_url": "https://iriab.soka.ac.jp/content/pdf/blsf/BackIssues-BLSF%20%28I-III%29A______BLSF%20vol.%201.pdf#page=83",
+      "printed_pages": [
+        78,
+        79
+      ],
+      "pdf_pages_one_based": [
+        83,
+        84
+      ],
+      "manuscripts": [
+        "British Library Or.15003/43",
+        "British Library Or.15003/93"
+      ],
+      "physical_witness_count": 1,
+      "current_review": {
+        "en": "Visual reading of recto a–g and verso a–g, with the printed comparison and restoration notes: seven lines on each side. Both shelfmark components belong to the same folio. The edition identifies Or.15003/93 material in italics.",
+        "sv": "Visuell läsning av recto a–g och verso a–g, med editionens jämförelse- och restaureringsnoter: sju rader på varje sida. Båda signumdelarna hör till samma folio. Editionen anger materialet från Or.15003/93 med kursiv stil."
+      },
+      "prior_review": "_maintainers/jhana/mahagovinda-fragments-review-20261227.md",
+      "limits": {
+        "en": "Published transcription and apparatus were read, not manuscript photographs. Surviving letters, restorations and quotations from parallels must remain distinct. The same folio is not two independent recensions.",
+        "sv": "Den publicerade transkriptionen och apparaten har lästs, inte manuskriptfotografier. Bevarade bokstäver, restaureringar och citat ur paralleller måste hållas isär. Samma folio är inte två självständiga recensioner."
+      }
+    }
+  ],
+  "findings": [
+    {
+      "id": "mahagovinda-witness-comparison",
+      "heading": {
+        "en": "Related word, observance date and ritual context",
+        "sv": "Besläktad ordform, observansdatum och rituellt sammanhang"
+      },
+      "evidence_type": "cross-witness-comparison",
+      "summary": {
+        "en": "DN 19 preserves upavutthassa in a recollection of wishing to sacrifice, a kindled fire and kusa material. Mahāvastu supplies a close lexical and ritual counterpart, with opavustasya in the critical edition and upavustasya in the older digital text. T 8 explicitly dates the preceding scene by poṣadha and recounts a performed fire rite with auspicious grass. DĀ 3’s corresponding reply has a different formulation. The comparison strengthens the ritual setting but does not by itself settle the disputed word’s exact fasting or observance sense.",
+        "sv": "DN 19 bevarar upavutthassa i en återblick på avsikten att förrätta ett offer, en tänd eld och kusamaterial. Mahāvastu ger en nära språklig och rituell motsvarighet, med opavustasya i den kritiska editionen och upavustasya i den äldre digitala texten. T 8 daterar uttryckligen den föregående scenen genom poṣadha och berättar om en utförd eldritual med lyckobringande gräs. Den motsvarande repliken i DĀ 3 har en annan formulering. Jämförelsen stärker det rituella sammanhanget men avgör inte ensam det omdiskuterade ordets exakta innebörd av fasta eller observans."
+      },
+      "references": [
+        {
+          "source": "dn19",
+          "locus": "DN 19:47.24–31",
+          "url": "https://suttacentral.net/dn19/pli/ms#47.24"
+        },
+        {
+          "source": "san-lo-mvu85",
+          "locus": "SC54–55 / Senart III216",
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/vinaya/san-lo-mvu/san-lo-mvu85.html"
+        },
+        {
+          "source": "mvu-marciniak2019",
+          "locus": "p. 270, nn. 7–15"
+        },
+        {
+          "source": "t8",
+          "locus": "T I211a9–15; 212a26–29",
+          "url": "https://suttacentral.net/t8/lzh/taisho#t0212a26"
+        },
+        {
+          "source": "da3",
+          "locus": "T I33b5–8",
+          "url": "https://suttacentral.net/da3/lzh/taisho#t0033b05"
+        }
+      ],
+      "limits": {
+        "en": "A close parallel is not a definition of every use of the cognate form. No eight-factor observance, specified food restriction or four-month total fast follows. The Pāli related-form lead remains outside the 197 counted observance occurrences.",
+        "sv": "En nära parallell definierar inte varje användning av den besläktade formen. Ingen åttafaldig observans, bestämd matregel eller fyra månaders fullständig fasta följer av detta. Den besläktade pāliformen ligger fortsatt utanför de 197 räknade observansförekomsterna."
+      }
+    },
+    {
+      "id": "t8-calendar-and-performed-rite",
+      "heading": {
+        "en": "T 8 preserves both the calendar label and an enacted rite",
+        "sv": "T 8 bevarar både kalenderbeteckningen och en utförd ritual"
+      },
+      "evidence_type": "explicit-text",
+      "summary": {
+        "en": "At T I211a9–10 the narrator dates the scene after four summer months to the monks’ poṣadha on the fifteenth day of the bright fortnight. The following description specifies brahminical practice, an altar, fire worship and auspicious grass (211a10–15). The Reṇu reply recalls a performed fire rite (212a26–29). Keep the monastic calendar label without inferring that monks attended the rite or that the brahmin became ordained. The performed rite in T 8 must remain distinct from DN 19’s wording of sacrificial intention.",
+        "sv": "Vid T I211a9–10 daterar berättaren scenen efter fyra sommarmånader till munkarnas poṣadha på den ljusa månadshalvans femtonde dag. Den följande beskrivningen anger brahminisk sed, ett altare, elddyrkan och lyckobringande gräs (211a10–15). Svaret till Reṇu erinrar om en utförd eldritual (212a26–29). Bevara kalenderns munkbeteckning utan att dra slutsatsen att munkar deltog i ritualen eller att brahminen hade ordinerats. Den utförda ritualen i T 8 måste hållas isär från DN 19:s formulering om offersyfte."
+      },
+      "references": [
+        {
+          "source": "t8",
+          "locus": "T I211a9–15",
+          "url": "https://suttacentral.net/t8/lzh/taisho#t0211a09"
+        },
+        {
+          "source": "t8",
+          "locus": "T I212a25–29",
+          "url": "https://suttacentral.net/t8/lzh/taisho#t0212a25"
+        }
+      ],
+      "limits": {
+        "en": "The Chinese calendar notice and ritual account do not supply a literal lexical equivalent defining upavutthassa. Auspicious grass is the Chinese expression; identifying it with Pāli kusa is a comparison, not a reconstruction of unattested Indic wording.",
+        "sv": "Den kinesiska kalenderuppgiften och ritualberättelsen ger ingen bokstavlig ordmotsvarighet som definierar upavutthassa. Lyckobringande gräs är det kinesiska uttrycket; att jämföra det med pāli kusa är en jämförelse, inte en rekonstruktion av obelagd indisk ordalydelse."
+      }
+    },
+    {
+      "id": "mvu-calendar-edition-correction",
+      "heading": {
+        "en": "The critical edition corrects the calendar to the fifteenth day",
+        "sv": "Den kritiska editionen rättar kalenderuppgiften till femtonde dagen"
+      },
+      "evidence_type": "critical-edition-and-apparatus",
+      "readings": {
+        "older_digital": "tadaho poṣadheyaṁ caturdaśyāṁ paurṇamāsyāṁ",
+        "critical_edition": "tadaho poṣadhe pañcadaśyāṃ paurṇamāsyāṃ"
+      },
+      "summary": {
+        "en": "The older digital SC23 / Senart III210 combines fourteenth-day and full-moon wording. Marciniak p. 262 n. 14 explicitly identifies Senart’s poṣadheyaṃ caturdaśyāṃ as erroneous and unsupported by the manuscripts; the critical text has fifteenth and full moon. Preserve the older wording when identifying that edition, but do not present fourteenth versus fifteenth as an independently attested calendar difference between narrative traditions.",
+        "sv": "Den äldre digitala SC23 / Senart III210 förenar formuleringar om fjortonde dagen och fullmåne. Marciniak s. 262 not 14 anger uttryckligen att Senarts poṣadheyaṃ caturdaśyāṃ är felaktigt och saknar manuskriptstöd; den kritiska texten har femtonde dagen och fullmåne. Bevara den äldre ordalydelsen när just den editionen anges, men framställ inte fjortonde mot femtonde som en självständigt belagd kalenderskillnad mellan berättelsetraditioner."
+      },
+      "references": [
+        {
+          "source": "san-lo-mvu85",
+          "locus": "SC23 / Senart III210",
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/vinaya/san-lo-mvu/san-lo-mvu85.html"
+        },
+        {
+          "source": "mvu-marciniak2019",
+          "locus": "p. 262 n. 14; continuation p. 263"
+        }
+      ],
+      "limits": {
+        "en": "This is the critical editor’s reported manuscript assessment, not an independent collation of manuscript images. Both editions belong to the same Mahāvastu witness.",
+        "sv": "Detta är den kritiska utgivarens rapporterade manuskriptbedömning, inte en självständig kollation av manuskriptbilder. Båda editionerna hör till samma Mahāvastuvittne."
+      }
+    },
+    {
+      "id": "mvu-adopted-readings-and-conjecture",
+      "heading": {
+        "en": "Separate manuscript readings, adopted text and conjectural explanation",
+        "sv": "Skilj manuskriptläsningar, antagen text och konjektural förklaring"
+      },
+      "evidence_type": "critical-edition-and-apparatus",
+      "readings": [
+        {
+          "locus": "p. 270 n. 7",
+          "adopted": "pūrvato",
+          "reported_variants": {
+            "Sa": "sarvete",
+            "Na": "sarvaṃte",
+            "Senart": "sarvato"
+          }
+        },
+        {
+          "locus": "p. 270 n. 8",
+          "adopted": "opavustasya",
+          "older": "upavustasya"
+        },
+        {
+          "locus": "p. 270 n. 9",
+          "adopted": "kuśacīraparicchado",
+          "apparatus": {
+            "en": "Na supports the correction of Sa kuyaº.",
+            "sv": "Na stöder rättelsen av Sa kuyaº."
+          }
+        }
+      ],
+      "summary": {
+        "en": "The adopted pūrvato is not either manuscript spelling reported in p. 270 n. 7; its comparison with Pāli me pubbe must remain an editorial comparison. The related opavustasya and the intended-sacrifice, fire and kusa context survive the critical-edition check. In the preceding prose, however, p. 262 n. 19 treats śrutvānāṃ as unexplained and proposes a corruption involving kusa grass. That proposal enters the explanatory translation on p. 263 n. 1; it is not directly preserved Sanskrit merely because the translation includes grass. The short clause (ʼ)haṃ pi at p. 270 n. 11 also remains interpretively uncertain.",
+        "sv": "Det antagna pūrvato är inte någon av manuskriptstavningarna som rapporteras i s. 270 not 7; jämförelsen med pāli me pubbe måste förbli en redaktionell jämförelse. Den besläktade formen opavustasya och sammanhanget med offersyfte, eld och kusamaterial kvarstår efter kontrollen av den kritiska editionen. I den föregående prosan behandlar däremot s. 262 not 19 śrutvānāṃ som oförklarat och föreslår en korruption som rör kusagräs. Förslaget förs in i förklaringsöversättningen på s. 263 not 1; det är inte direkt bevarad sanskrit bara för att översättningen nämner gräs. Även den korta satsen (ʼ)haṃ pi på s. 270 not 11 förblir tolkningsmässigt osäker."
+      },
+      "references": [
+        {
+          "source": "mvu-marciniak2019",
+          "locus": "p. 262 nn. 15–20; p. 263 n. 1; p. 270 nn. 7–11"
+        }
+      ],
+      "limits": {
+        "en": "No complete Sanskrit passage is reconstructed from Pāli or Chinese, and no new settled verse translation is proposed.",
+        "sv": "Ingen fullständig sanskritpassage rekonstrueras från pāli eller kinesiska, och ingen ny versöversättning föreslås som fastställd."
+      }
+    },
+    {
+      "id": "narrative-levels-and-da3-difference",
+      "heading": {
+        "en": "Preserve narrative levels and the DĀ 3 difference",
+        "sv": "Bevara berättelsenivåerna och skillnaden i DĀ 3"
+      },
+      "evidence_type": "contextual-comparison",
+      "summary": {
+        "en": "DN 19’s outer divine council is dated to the full moon of pavāraṇā; this is distinct from the retreat-ending dates in the inner stories. DĀ 3’s fifteenth-day full moon belongs to Mahāgovinda’s emergence from retreat, while its corresponding Reṇu reply describes quiet reflection and Brahmā’s arrival without the same sacrificial wording. That difference is specific to the inspected DĀ 3 passage and cannot be generalized to all Chinese versions. In T 8 at 212a2–9 and Mahāvastu SC45, the Buddha identifies himself as the former brahmin and begins his retrospective account. Mahāgovinda’s replies to Reṇu at T 8 212a25–29 and Mvu SC53–55 are nested within that account.",
+        "sv": "DN 19:s yttre gudaförsamling dateras till fullmånen vid pavāraṇā; detta är skilt från datumen vid avskildhetens slut i de inre berättelserna. DĀ 3:s fullmåne på femtonde dagen hör till Mahāgovindas utträde ur avskildheten, medan motsvarande svar till Reṇu beskriver stilla begrundan och Brahmās ankomst utan samma offerordalydelse. Skillnaden gäller den granskade DĀ 3-passagen och kan inte överföras till alla kinesiska versioner. I T 8 vid 212a2–9 och Mahāvastu SC45 identifierar Buddhan sig som den tidigare brahminen och börjar återberätta sitt liv. Mahāgovindas svar till Reṇu vid T 8 212a25–29 och Mvu SC53–55 återges inom denna berättelse."
+      },
+      "references": [
+        {
+          "source": "dn19",
+          "locus": "DN 19:2.1",
+          "url": "https://suttacentral.net/dn19/pli/ms#2.1"
+        },
+        {
+          "source": "da3",
+          "locus": "T I30b15–19; 32b17–21; 33b5–8",
+          "url": "https://suttacentral.net/da3/lzh/taisho#t0032b17"
+        },
+        {
+          "source": "t8",
+          "locus": "T I212a2–9, 212a25–29",
+          "url": "https://suttacentral.net/t8/lzh/taisho#t0212a02"
+        },
+        {
+          "source": "san-lo-mvu85",
+          "locus": "SC45; SC53–55",
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/vinaya/san-lo-mvu/san-lo-mvu85.html"
+        }
+      ],
+      "limits": {
+        "en": "Do not merge the dates into a shared calendar instruction or transfer one version’s immediate narrator to another. T 8’s address to the king is not an address to Brahmā.",
+        "sv": "Slå inte samman datumen till en gemensam kalenderföreskrift och överför inte en versions omedelbara berättare till en annan. T 8:s tilltal till kungen är inte ett tilltal till Brahmā."
+      }
+    },
+    {
+      "id": "sf292-surviving-text-limit",
+      "heading": {
+        "en": "SF292 locates the dialogue but cannot settle the disputed clause",
+        "sv": "SF292 lokaliserar samtalet men kan inte avgöra den omdiskuterade satsen"
+      },
+      "evidence_type": "fragment-reading",
+      "summary": {
+        "en": "The printed fragment belongs to the surrounding Reṇu dialogue. Verso b is aligned with the nonhuman-being question at DN 19:47.20 / DN II244.1; verso e with the beryl-purity comparison at DN 19:47.38–39 / DN II244.10. The intervening damaged text does not securely preserve a complete counterpart to upavutthassa or the intended-sacrifice, fire and kusa passage. Verso c has no specific alignment note in the edition; its missing letters must not be supplied from a parallel.",
+        "sv": "Det tryckta fragmentet hör till det omgivande samtalet med Reṇu. Verso b jämförs med frågan om den icke-mänskliga varelsen vid DN 19:47.20 / DN II244.1; verso e med beryllens renhet vid DN 19:47.38–39 / DN II244.10. Den mellanliggande skadade texten bevarar inte säkert en fullständig motsvarighet till upavutthassa eller passagen om offersyfte, eld och kusamaterial. Verso c saknar en specifik parallellhänvisning i editionen; dess förlorade bokstäver får inte fyllas från en parallell."
+      },
+      "references": [
+        {
+          "source": "sf292",
+          "locus": "Wille 2006, BLSF I, pp. 78–79, especially v b–e"
+        },
+        {
+          "source": "dn19",
+          "locus": "DN 19:47.20, 47.24–31, 47.38–39",
+          "url": "https://suttacentral.net/dn19/pli/ms#47.20"
+        }
+      ],
+      "limits": {
+        "en": "The surviving fragment supplies no independent lexical confirmation of fasting or observance. Damage and missing text cannot establish that the fuller discourse omitted the passage. Comparison quotations in the apparatus are not recovered fragment text.",
+        "sv": "Det bevarade fragmentet ger ingen oberoende språklig bekräftelse av fasta eller observans. Skador och textförlust visar inte att den fullständigare diskursen utelämnade passagen. Jämförelsecitat i apparaten är inte återvunnen fragmenttext."
+      }
+    }
+  ],
+  "separate_lexical_check": {
+    "id": "dn30-compound-bounded-followup",
+    "status": "provisional-interpretation-retained",
+    "surface": "soceyyasīlālayuposathesu",
+    "primary_ref": "dn30:1.6.3",
+    "summary": {
+      "en": "The exact compound remains unresolved internally. A literal search of the retained Pāli sutta segment index found it only at DN 30:1.6.3; the consulted EBS apparatus returned no registered variant for that segment. Neither result proves that every edition agrees or that this is a historical hapax. The outer locative plural -esu does not establish the grouping of the inner elements. The dictionary-supported proposal remains provisional; no emendation or settled replacement translation follows.",
+      "sv": "Sammansättningens inre uppbyggnad är fortsatt olöst. En bokstavlig sökning i det bevarade segmentindexet för pālisuttor fann den exakta sammansättningen endast vid DN 30:1.6.3; det konsulterade EBS-variantmaterialet gav ingen registrerad variant för segmentet. Ingetdera bevisar att alla editioner överensstämmer eller att ordet historiskt bara förekommit en gång. Den yttre lokativändelsen -esu i plural fastställer inte hur de inre delarna grupperas. Det ordboksunderstödda förslaget förblir preliminärt; ingen emendation eller fastställd ersättningsöversättning följer."
+    },
+    "context": {
+      "en": "DN 30 and MĀ 59 full-context reviews are reused. The immediate stanza DN 30:1.6.2–6 was reread. AN 4.128 (received body 1.1–4.4) and AN 4.51 (1.1–8.4) were read completely as short lexical comparators; Dhp 411’s received verse was also checked. These are not aligned versions of DN 30 and are not added as Uposatha attestations or context-register entries.",
+      "sv": "De fullständiga kontextgranskningarna av DN 30 och MĀ 59 återanvänds. Den närmaste strofen DN 30:1.6.2–6 lästes om. AN 4.128 (bevarad text 1.1–4.4) och AN 4.51 (1.1–8.4) lästes i sin helhet som korta språkliga jämförelsetexter; även den bevarade versen Dhp 411 kontrollerades. Dessa är inte motsvarande versioner av DN 30 och tillförs inte som Uposathabelägg eller poster i kontextregistret."
+    },
+    "lexical_comparison": {
+      "en": "AN 4.128:1.3–4 contrasts attachment-related ālaya with anālaya; AN 4.51:7.1–4 uses ālaya in the image of the ocean as a dwelling or store of treasures. Their different contexts do not decide whether or how an ālaya element groups with sīla in DN 30’s positive list.",
+      "sv": "AN 4.128:1.3–4 ställer ālaya i ett sammanhang av bundenhet mot anālaya; AN 4.51:7.1–4 använder ālaya i bilden av havet som en boning eller förvaringsplats för skatter. De olika sammanhangen avgör inte om eller hur ett ālaya-element grupperas med sīla i DN 30:s positiva uppräkning."
+    },
+    "source_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+    "references": [
+      {
+        "source": "dn30",
+        "locus": "DN 30:1.6.2–6",
+        "url": "https://suttacentral.net/dn30/pli/ms#1.6.3"
+      },
+      {
+        "locus": "AN 4.128:1.3–4",
+        "url": "https://suttacentral.net/an4.128/pli/ms#1.3"
+      },
+      {
+        "locus": "AN 4.51:7.1–4",
+        "url": "https://suttacentral.net/an4.51/pli/ms#7.1"
+      },
+      {
+        "locus": "Dhp 411",
+        "url": "https://suttacentral.net/dhp411/pli/ms"
+      },
+      {
+        "locus": "DPD 65144",
+        "path": "assets/dpd-fallback/73.json"
+      },
+      {
+        "locus": "Retained form index",
+        "path": "assets/nikaya-forms/27.json"
+      }
+    ],
+    "limits": {
+      "en": "The searched scope was the retained Pāli sutta index, not every language, edition or manuscript. No new early aligned counterpart was read. Arv 26 remained a catalogue lead and was not used as original-text evidence. The absence of this verse in the previously reviewed MĀ 59 remains a received-text difference, not a dating argument.",
+      "sv": "Sökningen omfattade det bevarade indexet för pālisuttor, inte alla språk, editioner eller manuskript. Ingen ny tidig motsvarande vers lästes. Arv 26 förblev en kataloghänvisning och användes inte som originaltextbelägg. Att versen saknas i den tidigare granskade MĀ 59 förblir en skillnad mellan de bevarade texterna, inte ett dateringsargument."
+    }
+  },
+  "classification_limits": {
+    "en": "The explicit calendar notices provide contextual evidence relevant to the existing calendar family. The reported brahminical rites are not automatically definitions of Buddhist uposatha or interchangeable members of another ritual family. No semantic classification or thesis grade is changed here.",
+    "sv": "De uttryckliga kalenderuppgifterna ger kontextbelägg som är relevanta för den befintliga kalendergruppen. De återgivna brahminiska ritualerna är inte automatiskt definitioner av buddhistisk uposatha eller utbytbara medlemmar i en annan ritualgrupp. Ingen semantisk klassificering eller tesgradering ändras här."
+  },
+  "next_questions": [
+    {
+      "id": "related-form-semantics",
+      "status": "open",
+      "question": {
+        "en": "Which directly inspected early lexical contexts can distinguish the exact force of upavutthassa and opavustasya in this sacrificial recollection, without inferring a food regimen from the shared form alone?",
+        "sv": "Vilka direkt granskade tidiga språkliga sammanhang kan skilja den exakta innebörden av upavutthassa och opavustasya i denna offeråterblick, utan att en matregel härleds ur den gemensamma ordformen ensam?"
+      }
+    },
+    {
+      "id": "sf292-reinspection-condition",
+      "status": "conditional",
+      "question": {
+        "en": "Reopen the fragment’s lexical question only if manuscript images or materially improved readings clarify the damaged intervening lines. The present edition does not authorize reconstruction or an omission claim.",
+        "sv": "Öppna fragmentets språkfråga på nytt endast om manuskriptbilder eller väsentligt förbättrade läsningar klargör de skadade mellanliggande raderna. Den nu granskade editionen medger varken rekonstruktion eller ett påstående om utelämning."
+      }
+    },
+    {
+      "id": "dn30-compound-evidence",
+      "status": "open",
+      "question": {
+        "en": "A future parsing change requires a specifically relevant original apparatus reading, early aligned counterpart or supported grammatical argument. The bounded index and dictionary checks supply none that settles the internal grouping.",
+        "sv": "En framtida ändring av analysen kräver en specifikt relevant läsning i originalapparat, en tidig motsvarande passage eller en underbyggd grammatisk argumentation. De avgränsade index- och ordbokskontrollerna ger inget som avgör den inre grupperingen."
+      }
+    }
+  ],
+  "overall_limits": {
+    "en": "No shared lost text, historical priority, complete transmission relationship or uniform early-Buddhist ritual is reconstructed. The age of a translation or carrier is separate from the age of an embedded unit. This is a bounded internal EBS research record, not independent specialist review or a claim that the Uposatha study is complete.",
+    "sv": "Ingen gemensam förlorad text, historisk prioritet, fullständig transmissionsrelation eller enhetlig tidigbuddhistisk ritual rekonstrueras. En översättnings eller ett bärande verks ålder är skild från åldern på en infogad textenhet. Detta är en avgränsad intern EBS-forskningspost, inte oberoende specialistgranskning eller ett påstående att Uposathastudien är färdig."
+  }
+}

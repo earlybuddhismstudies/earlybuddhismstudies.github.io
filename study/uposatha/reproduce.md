@@ -8,6 +8,8 @@ The shared index records 5,764 source files. Its early-discourse core comprises 
 
 The Pāli search does not cover Vinaya, Chinese, Sanskrit or Tibetan. Chinese witnesses were located and reviewed separately; their inspection is documented in `context-reviews.json` and `review-notes.md`.
 
+The later [Mahāgovinda edition review](mahagovinda-review-2026-12-29.json) records focused T 8 and Sanskrit checks separately from this historical Pāli census. Its source checksums, exact passages, critical-edition pages and reuse of earlier complete-context readings do not change the screen or add numbered excerpts. / Den senare Mahāgovindagranskningen redovisar avgränsade T 8- och sanskritkontroller separat från denna historiska pāliinventering. Dess kontrollsummor, exakta passager, editionssidor och återanvändning av tidigare helhetsläsningar ändrar inte sökningen och tillför inga numrerade utdrag.
+
 ## Shared engine commands
 
 Starting from a Bilara checkout at the exact recorded revision, create a fresh database and output directory. Commands below run from the EBS repository root; replace the example paths with local scratch paths.
