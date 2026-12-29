@@ -13,14 +13,15 @@
     "resembling": 169
   },
   "status_counts": {
-    "open": 938,
-    "full-received-bodies-reviewed": 82,
+    "open": 924,
+    "full-received-bodies-reviewed": 88,
     "related-full-bodies-reviewed": 35,
     "exact-connected-passages-reviewed": 63,
     "locator-mismatch-reviewed": 5,
-    "reused-complete-ebs-review": 15,
+    "reused-complete-ebs-review": 22,
     "contrasting-connected-passage-reviewed": 1,
     "abbreviated-connected-context-reviewed": 13,
+    "related-embedded-narrative-reviewed": 1,
     "related-verse-block-reviewed": 1,
     "fragment-body-reviewed": 1
   },
@@ -506,7 +507,11 @@
       "snp2.4",
       "an4.52",
       "an5.47",
-      "sn11.14"
+      "sn11.14",
+      "dn11",
+      "dn12",
+      "dn13",
+      "dn21"
     ],
     "pali_targeted": [
       "dn33:2.2.110–119",
@@ -615,7 +620,13 @@
       "t91",
       "t154.15",
       "sa237",
-      "sa1165"
+      "sa1165",
+      "da14",
+      "da24",
+      "da26",
+      "da29",
+      "ma134",
+      "t15"
     ],
     "unlocated_priority": [
       "sht-sutta43",
@@ -688,6 +699,45 @@
           "ma210"
         ],
         "note": "Existing direct Pāli/Chinese comparison, targeted Tibetan not counted as complete."
+      },
+      {
+        "study": "texts/dn2.html",
+        "blob": "d8b88f248b148e9f9988188a195a7332d122818d",
+        "source_ids": [
+          "dn2",
+          "da27",
+          "ea43.7",
+          "t22"
+        ],
+        "note": "Prior EBS study explicitly documents complete original-language received discourse comparisons; reviewed comparative findings, not new independent reading. Manuscript catalogue items excluded from reused count."
+      },
+      {
+        "study": "texts/dn3.html",
+        "blob": "705fce500444aa7ecb8c4b494062a71c4263d6a8",
+        "source_ids": [
+          "dn3",
+          "da20",
+          "t20"
+        ],
+        "note": "Prior EBS study explicitly documents complete original-language received discourse comparisons; reviewed comparative findings, not new independent reading. Manuscript catalogue items excluded from reused count."
+      },
+      {
+        "study": "texts/dn4.html",
+        "blob": "59565479e24d23b085baaed6cc7199a22ac0d431",
+        "source_ids": [
+          "dn4",
+          "da22"
+        ],
+        "note": "Prior EBS study explicitly documents complete original-language received discourse comparisons; reviewed comparative findings, not new independent reading. Manuscript catalogue items excluded from reused count."
+      },
+      {
+        "study": "texts/dn5.html",
+        "blob": "623b2aca0549a0ffd8d70e8fddb23cfa36bd5682",
+        "source_ids": [
+          "dn5",
+          "da23"
+        ],
+        "note": "Prior EBS study explicitly documents complete original-language received discourse comparisons; reviewed comparative findings, not new independent reading. Manuscript catalogue items excluded from reused count."
       }
     ],
     "supplementary_witnesses": [
@@ -874,6 +924,14 @@
         "source_blob": "94c07c935cfa7728976a24a3c4756f2491f7000e",
         "source_path": "CBETA XML-P5 T/T04/T04n0210.xml, pinned revision",
         "limits": "Related Maṅgala verse chapter outside indexed relation; compare T211; no independent early recension claimed."
+      },
+      {
+        "id": "t203.73",
+        "status": "complete-numbered-embedded-narrative-reviewed",
+        "locator": "T IV 476a18–478b08",
+        "source_blob": "aead9f926f092fe63910353a0ac531c9e3349917",
+        "source_path": "CBETA XML-P5 T/T04/T04n0203.xml at pin 7a838f655fbcc8232caccf9c155857e658452779",
+        "limits": "Complete relevant story, not entire collection or independent early witness. All three former monks advance, unlike four independently transmitted long discourse bodies."
       }
     ],
     "third_pass_chinese_source_blobs": {
@@ -1172,6 +1230,28 @@
       "sn35.240": "d82fcd2e0004959f4d2dd0d3f9766f1f7be3b0e3",
       "sn55.26": "52d4049f80f967575d450e53336fadf4b8f68e6a",
       "thag8.2": "b66063fccb5985c13eaa171836ae86b25d41ce81"
+    },
+    "fourteenth_pass_pali_source_blobs": {
+      "dn11": "64192d27d51aadccf0918e76bd5380720a6adb2a",
+      "dn12": "26829764a76d22757785fdf19e8af332e33439fc",
+      "dn13": "a6812d86158131b9827458a8451731aa87464216",
+      "dn21": "04538abec3442ecb51127de5751a92ee5867833a"
+    },
+    "fourteenth_pass_chinese_source_blobs": {
+      "da14": "8ab3cf2b5bbe60a8a9c5952eff6e844142aca087",
+      "da24": "f2878385aaf3ad37cfc41c40f0d5cb864c32d2f4",
+      "da26": "536b1af7522687a118b6ba92f09519dce83af7e3",
+      "da29": "a57cf1ab9cbb10ee6c015992036aee35c7e0385f",
+      "ma134": "9a77f73de1a20e08ba17a8639e0527804ea6c4ba",
+      "t15": "02d8316157e0fb98a451db84f9ccb8ef82800947"
+    },
+    "fourteenth_pass_chinese_editions": {
+      "da14": "sc-data Taishō html_text/lzh/sutta/da/da14.html; T I 62b29–66a03",
+      "da24": "sc-data Taishō html_text/lzh/sutta/da/da24.html; T I 101b15–102c23",
+      "da26": "sc-data Taishō html_text/lzh/sutta/da/da26.html; T I 104c17–107a14",
+      "da29": "sc-data Taishō html_text/lzh/sutta/da/da29.html; T I 112c21–114b01",
+      "ma134": "sc-data Taishō html_text/lzh/sutta/ma/ma134.html; T I 632c28–638c05",
+      "t15": "CBETA XML-P5 T/T01/T01n0015.xml, T I 246b07–250c06"
     }
   },
   "relations": [
@@ -5742,7 +5822,8 @@
           "da14"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Complete received original bodies; Gopikā, conflict chain, non-harm, sense discrimination, variants in the closing insight."
     },
     {
       "type": "full",
@@ -5800,7 +5881,8 @@
           "da20"
         ]
       ],
-      "status": "open"
+      "status": "reused-complete-ebs-review",
+      "note": "Prior full original-language comparison documented in texts/dn3.html; not new direct reading."
     },
     {
       "type": "full",
@@ -5819,7 +5901,8 @@
           "da22"
         ]
       ],
-      "status": "open"
+      "status": "reused-complete-ebs-review",
+      "note": "Prior full original-language comparison documented in texts/dn4.html; not new direct reading."
     },
     {
       "type": "full",
@@ -5838,7 +5921,8 @@
           "da23"
         ]
       ],
-      "status": "open"
+      "status": "reused-complete-ebs-review",
+      "note": "Prior full original-language comparison documented in texts/dn5.html; not new direct reading."
     },
     {
       "type": "full",
@@ -5857,7 +5941,8 @@
           "da24"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Complete received bodies including Pāli abbreviations; three wonders, instruction and the search for cessation."
     },
     {
       "type": "full",
@@ -5876,7 +5961,8 @@
           "da26"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Complete received bodies including Pāli abbreviations; four immeasurables, explicit Chinese four jhānas and Dhamma-eye vs Pāli refuge."
     },
     {
       "type": "full",
@@ -5895,7 +5981,8 @@
           "da27"
         ]
       ],
-      "status": "open"
+      "status": "reused-complete-ebs-review",
+      "note": "Prior full original-language comparison documented in texts/dn2.html; not new direct reading."
     },
     {
       "type": "full",
@@ -5933,7 +6020,8 @@
           "da29"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Complete received bodies including Pāli abbreviations; withholding revenue and teaching, three teachers and four fruits."
     },
     {
       "type": "full",
@@ -11790,7 +11878,8 @@
           "dn2"
         ]
       ],
-      "status": "open"
+      "status": "reused-complete-ebs-review",
+      "note": "Prior full original-language comparison documented in texts/dn2.html; not new direct reading."
     },
     {
       "type": "full",
@@ -11847,7 +11936,8 @@
           "dn2"
         ]
       ],
-      "status": "open"
+      "status": "reused-complete-ebs-review",
+      "note": "Prior full original-language comparison documented in texts/dn2.html; not new direct reading."
     },
     {
       "type": "full",
@@ -11885,7 +11975,8 @@
           "dn21"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Complete received bodies; distinct order of practical discriminations, explicit stream-entry and refuge."
     },
     {
       "type": "full",
@@ -11923,7 +12014,8 @@
           "dn21"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Complete received bodies; ordination variant for Gopikā, different causal terms, path and precept undertaking."
     },
     {
       "type": "full",
@@ -11942,7 +12034,8 @@
           "dn21"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Entire relevant numbered story directly read in pinned CBETA original; related edited narrative, not full host or independent early witness; three advance."
     },
     {
       "type": "full",
@@ -12513,7 +12606,8 @@
           "dn3"
         ]
       ],
-      "status": "open"
+      "status": "reused-complete-ebs-review",
+      "note": "Prior full original-language comparison documented in texts/dn3.html; not new direct reading."
     },
     {
       "type": "full",
