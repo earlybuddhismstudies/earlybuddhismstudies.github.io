@@ -417,15 +417,34 @@ try{
         console.log(name+' '+width+'px PASS: chapter leads, reviewed quotations, glossary and clickable source-to-discussion steps');
 
         await evaluate("document.getElementById('ana-mind-body').scrollIntoView({block:'start',behavior:'instant'})");
-        await waitFor(()=>evaluate(`(()=>{
-          const nav=[...document.querySelectorAll('nav[aria-label="Article contents"]')];
-          return nav.length===2&&nav.every(n=>{
-            const active=n.querySelector('.ana-chapter-item > a[aria-current="location"]');
-            const sub=n.querySelector('.ana-subtoc:not([hidden]) a[aria-current="location"]');
-            return active?.hash==='#reader-research'&&sub?.hash==='#ana-mind-body'&&
-              n.querySelectorAll('.ana-subtoc:not([hidden])').length===1;
-          });
-        })()`),name+' active chapter and nested heading');
+        // Test the scroll spy at an actual, stable reading position: a late
+        // image decode or navigation expansion must not leave the target
+        // below the reading line before we assert the selected heading.
+        let nestedState;
+        try {
+          await waitFor(async()=>{
+            nestedState=await evaluate(`(()=>{
+              const target=document.getElementById('ana-mind-body');
+              const top=target.getBoundingClientRect().top;
+              const line=Math.min(240,innerHeight*.30);
+              const navs=[...document.querySelectorAll('nav[aria-label="Article contents"]')];
+              const nav=navs.map(n=>({
+                active:n.querySelector('.ana-chapter-item > a[aria-current="location"]')?.hash,
+                sub:n.querySelector('.ana-subtoc:not([hidden]) a[aria-current="location"]')?.hash,
+                expanded:n.querySelectorAll('.ana-subtoc:not([hidden])').length
+              }));
+              if(top<0||top>line){
+                target.scrollIntoView({block:'start',behavior:'instant'});
+                return {top,line,nav,settled:false};
+              }
+              return {top,line,nav,settled:true};
+            })()`);
+            return nestedState.settled&&nestedState.nav.length===2&&nestedState.nav.every(n=>
+              n.active==='#reader-research'&&n.sub==='#ana-mind-body'&&n.expanded===1);
+          },name+' active chapter and nested heading');
+        } catch(error) {
+          throw Error(error.message+' | nested navigation '+JSON.stringify(nestedState));
+        }
         assert.ok(await evaluate(`document.documentElement.scrollWidth <= innerWidth+1`),name+' horizontal page overflow');
         await evaluate("location.hash='#ANA-F106'");
         await waitFor(()=>evaluate(`document.getElementById('ANA-F106').getClientRects().length>0&&

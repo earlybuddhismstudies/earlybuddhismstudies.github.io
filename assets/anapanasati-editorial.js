@@ -1,7 +1,8 @@
 /* Highlight the active chapter and expand only its nested table of contents.
    No article text is loaded or hidden by this script. */
 (() => {
-  const navs = [...document.querySelectorAll('nav[aria-label="Article contents"]')];
+  const articleNavs = () => [...document.querySelectorAll('nav[aria-label="Article contents"]')];
+  const navs = articleNavs();
   const chapters = [...(navs[0]?.querySelectorAll('.ana-chapter-item > a') || [])]
     .map(a => ({href:a.getAttribute('href'), node:document.getElementById(a.hash.slice(1)),
       subs:[...a.parentElement.querySelectorAll('.ana-subtoc a')].map(b => ({
@@ -14,18 +15,22 @@
     heading.setAttribute('aria-level','4');
     heading.setAttribute('role','heading');
   }
-  let scheduled=false, selectedChapter=null, selectedSub=null;
+  let scheduled=false, selectedChapter=null, selectedSub=null, selectedNavs=[];
+  const reached = (node,line) => node.getClientRects().length > 0 && node.getBoundingClientRect().top <= line;
   function update() {
     scheduled=false;
     const line=Math.min(240,window.innerHeight*.30);
     let chapter=chapters[0];
-    for(const c of chapters) if(c.node.getBoundingClientRect().top<=line) chapter=c;
+    for(const c of chapters) if(reached(c.node,line)) chapter=c;
     if(!chapter)return;
     let sub=null;
-    for(const s of chapter.subs) if(s.node.getBoundingClientRect().top<=line) sub=s;
-    if(selectedChapter===chapter.href && selectedSub===sub?.href)return;
+    for(const s of chapter.subs) if(reached(s.node,line)) sub=s;
+    const currentNavs=articleNavs();
+    if(selectedChapter===chapter.href && selectedSub===sub?.href &&
+       currentNavs.length===selectedNavs.length && currentNavs.every((nav,i)=>nav===selectedNavs[i]))return;
+    selectedNavs=currentNavs;
     selectedChapter=chapter.href; selectedSub=sub?.href;
-    for(const nav of navs) {
+    for(const nav of currentNavs) {
       for(const row of nav.querySelectorAll('.ana-chapter-item')) {
         const a=row.querySelector(':scope > a'), list=row.querySelector(':scope > .ana-subtoc');
         const active=a.getAttribute('href')===selectedChapter;
@@ -47,5 +52,15 @@
   window.addEventListener('hashchange',schedule);
   document.addEventListener('toggle',schedule,true);
   window.addEventListener('load',schedule,{once:true});
+  // Image decoding, font replacement and the mobile contents disclosure can
+  // shift headings without a scroll event. Recompute from the actual layout.
+  document.addEventListener('load',schedule,true);
+  document.fonts?.ready.then(schedule);
+  if('ResizeObserver' in window) {
+    const observer=new ResizeObserver(schedule);
+    const article=document.querySelector('.ana-main-article');
+    if(article)observer.observe(article);
+    for(const c of chapters)observer.observe(c.node);
+  }
   schedule();
 })();
