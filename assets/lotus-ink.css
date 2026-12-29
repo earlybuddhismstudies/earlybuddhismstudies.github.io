@@ -81,3 +81,12 @@ body.discovery-home .dhamma-path img[data-lotus-paper="warm"] {width:100%;height
   body.ps-shell.ps-focus .history-hero > .history-illustration,
   body.ps-shell.ps-focus .history-hero > .history-illustration > img {display:block !important;}
 }
+
+/* True-alpha artwork is already prepared for its color scheme, so no SVG
+   filter, blend or browser-specific mask is necessary (including Safari). */
+html body img[data-lotus-alpha],
+html[data-ebs-night] body.ps-shell img[data-lotus-alpha][src]:not(.branch-twig){
+  background:transparent!important;filter:none!important;-webkit-filter:none!important;
+  mask-image:none!important;-webkit-mask-image:none!important;
+  mix-blend-mode:normal!important;opacity:1!important;
+}

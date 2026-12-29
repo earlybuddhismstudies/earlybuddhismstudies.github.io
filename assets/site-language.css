@@ -23,9 +23,9 @@ body.ps-shell > .ps-head .ebs-language-switch button:focus-visible {outline:2px 
 html[data-ebs-night] .ebs-language-emblem {filter:brightness(1.25) contrast(.9)}
 .ebs-language-status {
   color:var(--ps-soft,var(--ebs-muted,#665943));font:14px/1.5 Georgia,serif;
-  margin:0 0 1rem!important;padding:.5rem 0!important;max-width:76ch;text-align:left!important;
+  margin:0 0 1rem!important;padding:.5rem 0!important;max-width:none!important;text-align:left!important;text-wrap:wrap;
 }
-.ebs-language-status a {color:var(--ps-gold,var(--ebs-ochre,#895813));text-decoration:underline dotted;text-underline-offset:3px}
+.ebs-language-status a {color:var(--ps-gold,var(--ebs-ochre,#895813));text-decoration:underline dotted;text-underline-offset:3px;white-space:nowrap}
 #site-languages [lang="sv"],#site-languages [lang="en"] {display:block}
 html[data-ebs-reader-language="sv"] #site-languages [lang="en"] {display:none!important}
 html:not([data-ebs-reader-language="sv"]) #site-languages .ebs-language-full-sv {display:none!important}
@@ -48,3 +48,6 @@ html:not([data-ebs-reader-language="sv"]) #site-languages .ebs-language-full-sv 
     grid-column:1/-1;grid-row:3;justify-self:center;gap:12px;
   }
 }
+
+/* The language emblems stay unboxed in night mode, too. */
+html[data-ebs-night] body.ps-shell > .ps-head .ebs-language-switch button{background:transparent!important;box-shadow:none!important;border:0!important}

@@ -131,14 +131,11 @@ function mountNote(complete) {
   if (statusNote.dataset.complete !== String(complete) || !statusNote.isConnected) {
     statusNote.replaceChildren(document.createTextNode(message),link); statusNote.dataset.complete=String(complete);
   }
-  if (!statusNote.isConnected) {
-    // The homepage's approved hero stays first.
-    const hero = target.querySelector(':scope > .home-hero');
-    if (hero) hero.after(statusNote);
-    else if (target === document.body) {
-      const header = document.querySelector('body > header'); header?.after(statusNote);
-    } else target.prepend(statusNote);
-  }
+  // The Swedish introduction precedes the reading content, including the hero.
+  if (target === document.body) {
+    const header = document.querySelector('body > header');
+    if (header && header.nextElementSibling !== statusNote) header.after(statusNote);
+  } else if (target.firstElementChild !== statusNote) target.prepend(statusNote);
 }
 function apply() {
   if (!document.body || location.pathname === '/owner-workspace.html') return;
@@ -180,7 +177,7 @@ function select(value) {
 }
 function start() {
   if(location.pathname==='/owner-workspace.html') return;
-  const style = document.createElement('link');style.rel='stylesheet';style.href='/assets/site-language.css?v=2';
+  const style = document.createElement('link');style.rel='stylesheet';style.href='/assets/site-language.css?v=3';
   document.head.append(style);
   // Shell initialization and legacy header restoration may occur asynchronously.
   // Observe only the body/header structure, not the contents of readers or exercises.

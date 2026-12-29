@@ -12,7 +12,7 @@ const ebsPresentationVersion = fallback => ebsConceptPage ? ebsTemplateAssetVers
 if (!document.querySelector('link[data-lotus-ink]')) {
   const ink = document.createElement('link');
   ink.rel = 'stylesheet';
-  ink.href = '/assets/lotus-ink.css?v=' + ebsPresentationVersion('mobile-art-2');
+  ink.href = '/assets/lotus-ink.css?v=' + ebsPresentationVersion('alpha-paper-3');
   ink.dataset.lotusInk = '';
   document.head.append(ink);
 }
@@ -173,4 +173,6 @@ import('/assets/source-passages.js?v=1').catch(console.warn);
 import('/assets/header-tools.mjs?v=preferences-1').catch(console.warn);
 
 // Public English/Swedish language preference and incremental locale registry.
-import('/assets/site-language.mjs?v=3').catch(console.warn);
+import('/assets/site-language.mjs?v=4').catch(console.warn);
+
+import('/assets/lotus-alpha.mjs?v=1').catch(console.warn);
