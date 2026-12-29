@@ -6,12 +6,13 @@ const original=new WeakMap();
 const root=document.documentElement;
 function update(img){
  if(!(img instanceof HTMLImageElement))return;
+ let path;try {path=new URL(img.getAttribute('src')||'',location.href).pathname;} catch{return;}
  let source=original.get(img);
- if(!source){
-   try {source=new URL(img.getAttribute('src')||'',location.href).pathname;} catch{return;}
-   if(!variants[source])return;
-   original.set(img,source);
+ if(variants[path]){source=path;original.set(img,source);}
+ else if(source && ![variants[source]?.day,variants[source]?.night].some(v=>v?.split('?')[0]===path)){
+   original.delete(img);delete img.dataset.lotusAlpha;return;
  }
+ if(!source)return;
  const set=variants[source];if(!set)return;
  const night=root.hasAttribute('data-ebs-night');
  const next=night?set.night:set.day;

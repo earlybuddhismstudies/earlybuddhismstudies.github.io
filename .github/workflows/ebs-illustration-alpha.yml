@@ -1,0 +1,59 @@
+name: EBS transparent illustrations
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'assets/**/*.webp'
+      - 'assets/**/*.png'
+      - 'assets/**/*.jpg'
+      - 'assets/**/*.jpeg'
+      - '!assets/lotus/alpha/**'
+      - 'scripts/prepare-lotus-alpha.mjs'
+      - '.github/workflows/ebs-illustration-alpha.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  actions: write
+concurrency:
+  group: ebs-illustration-alpha
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Prepare real alpha assets and inventory all raster artwork
+        run: |
+          if ! command -v convert >/dev/null; then sudo apt-get update && sudo apt-get install -y imagemagick; fi
+          node scripts/prepare-lotus-alpha.mjs
+      - name: Upload review inventory
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: illustration-alpha-inventory
+          path: assets/lotus/alpha/inventory.json
+      - name: Publish only derived artwork
+        id: publish
+        run: |
+          git add assets/lotus/alpha
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Prepare transparent editorial art for day and night'
+          git pull --rebase origin main
+          git push origin HEAD:main
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Request Pages publication
+        if: steps.publish.outputs.sha != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PUBLISHED_SHA: ${{ steps.publish.outputs.sha }}
+        run: |
+          python3 scripts/request_template_pages_build.py request --repository "$GITHUB_REPOSITORY" --branch main --commit "$PUBLISHED_SHA" --output "$RUNNER_TEMP/alpha-pages.json"
