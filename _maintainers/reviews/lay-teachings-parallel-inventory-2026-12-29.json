@@ -13,12 +13,12 @@
     "resembling": 169
   },
   "status_counts": {
-    "open": 1042,
-    "full-received-bodies-reviewed": 42,
-    "related-full-bodies-reviewed": 33,
+    "open": 1029,
+    "full-received-bodies-reviewed": 48,
+    "related-full-bodies-reviewed": 34,
     "locator-mismatch-reviewed": 5,
     "reused-complete-ebs-review": 5,
-    "exact-connected-passages-reviewed": 26,
+    "exact-connected-passages-reviewed": 32,
     "fragment-body-reviewed": 1
   },
   "seed_ids": [
@@ -465,7 +465,17 @@
       "an6.25",
       "an6.44",
       "an10.75",
-      "sn55.54"
+      "sn55.54",
+      "sn41.1",
+      "sn41.2",
+      "sn41.3",
+      "sn41.4",
+      "sn41.5",
+      "sn41.6",
+      "sn41.7",
+      "sn41.9",
+      "sn41.10",
+      "sn22.44"
     ],
     "pali_targeted": [
       "dn33:2.2.110–119",
@@ -474,7 +484,10 @@
       "dn33:1.11.190–191 (four bases of cohesion; not full DN33 review)",
       "ja532:87–92 (shared verse blocks only; Jātaka verse carrier, not independently recited lay discourse)",
       "dn31:34.21–34 (verse rechecked; DN31 already counted)",
-      "ja443:12.1–13.4 (shared moon simile only)"
+      "ja443:12.1–13.4 (shared moon simile only)",
+      "mn44:7.1–8 and 14.1–21.2 (including 1.3 and 30.1–9 for audience/context; not full review in ninth pass)",
+      "mn109:10.1–8 (identity-view formula only)",
+      "an4.200:9.1–7 (self-identification formula only)"
     ],
     "chinese_edition": "sc-data 9bb38e61575182ffecc36158a3a49655cdc4a6c5 received Taisho text; T65 directly from EBS pinned CBETA 7a838f655fbcc8232caccf9c155857e658452779 XML T/T01/T01n0065.xml",
     "chinese_full": [
@@ -530,7 +543,15 @@
       "sa990",
       "sa1122",
       "t113",
-      "sa857"
+      "sa857",
+      "sa566",
+      "sa567",
+      "sa568",
+      "sa569",
+      "sa570",
+      "sa571",
+      "sa572",
+      "sa573"
     ],
     "unlocated_priority": [
       "sht-sutta43",
@@ -674,6 +695,24 @@
         "status": "related-full-bodies-reviewed-not-indexed",
         "locator": "AN10.75:9–27; SĀ990 T II 257b26–258a26",
         "limits": "Both use knowledge of liberation as criterion and virtue/wisdom contrast. Different taxonomy and received abbreviations; no claim of independent complete equivalence."
+      },
+      {
+        "id": "sn41.4–sa571",
+        "status": "related-full-bodies-reviewed-not-indexed",
+        "locator": "SN41.4:1–6; SĀ571 T II 151b12–c29",
+        "limits": "Shared junior Mahaka story and donation invitation; SĀ adds repeated refusal, heedfulness teaching and explicitly avoids support becoming hindrance. Reported miracle narrative, not Citta's attainment or instructions to imitate."
+      },
+      {
+        "id": "sn41.10",
+        "status": "full-received-body-reviewed-not-indexed",
+        "locator": "SN41.10:1–3",
+        "limits": "Citta rejects future universal kingship because impermanent; instructs family on confidence in Triple Gem and generosity. No direct counterpart identified among SĀ566–574 or scope inventory; absence elsewhere not established."
+      },
+      {
+        "id": "ud7.5#6.1",
+        "status": "pinned-original-path-not-located",
+        "locator": "Ud7.5:6.1 indexed relation to SN41.5:3.1",
+        "limits": "Two candidate Bilara paths returned 404; remains open. Do not treat as absent or count review."
       }
     ],
     "third_pass_chinese_source_blobs": {
@@ -806,6 +845,31 @@
       "sa1122": "d165bcf4a1bd897ce5b6ae72a187f4a6da947e61",
       "t113": "d8277502fb7e0d45b0839822cd41968d1ee506f1",
       "sa857": "3aaac39316e46b70bb2dd28c0888282fb4d91b99"
+    },
+    "ninth_pass_pali_source_blobs": {
+      "sn41.1": "995c1081d39cc5a01e137909491c359ad73efd6b",
+      "sn41.2": "12e3bebe87a936ae22ba90869916956e2e9ae66f",
+      "sn41.3": "a6a98a1cd4bfd9eb4e2ac94cb549304847c4e3e1",
+      "sn41.4": "181f30b9bacd7ee3a641cddd8dcf23b12fe63710",
+      "sn41.5": "3aac8537ee7e9332cd9dc9f72de73a8208c0daec",
+      "sn41.6": "5f16d1181c9a7df52e87a5259aeb8960519906d7",
+      "sn41.7": "5f45726a4e4f5dafaab41341b84a2aed87f7d22e",
+      "sn41.9": "12e581e80789d3656484d6a574f2d2c36eb0293e",
+      "sn41.10": "abbcb9a5ae73eeb03109d52fcf1e871f3e310e66",
+      "sn22.44": "cef661f49e563b2ef6eb4119d51a7376099202cb",
+      "mn44": "dea57b5a0b0c7ec84037b692046bbfa12b22e480",
+      "mn109": "e2a26a4797ab7f7f4c14cdbce09b01421f6d2604",
+      "an4.200": "9475c3713686759ebd151ad30a2422c4fc61a533"
+    },
+    "ninth_pass_chinese_source_blobs": {
+      "sa566": "68b238ad22e8979404871d1e75a9edebf6dfcb6b",
+      "sa567": "a8454c093da321db548bfa2bf0a08748a704d5b4",
+      "sa568": "9fab17e9242a63a2830e1d43a91eb60c138e92f9",
+      "sa569": "90f83bbb947d2362a274193fb43360c75013b383",
+      "sa570": "7bc40bb5a6b453eee0d4f855bc2d2598576a4418",
+      "sa571": "6086c0a257d0801f50836dd7cec1762b35f06451",
+      "sa572": "012175507552dcb7a6d26d77fa8eb6cc8035fd77",
+      "sa573": "8bb91002aaf3c62ad30724d5e6a568b64889e855"
     }
   },
   "relations": [
@@ -3419,7 +3483,8 @@
           "an4.200#9.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "AN4.200:9.1–7 shares fourfold self-identification of aggregates, labelled usseneti, addressed to monks. Not same definition label or whole discourse."
     },
     {
       "type": "full",
@@ -14346,7 +14411,8 @@
           "mn109#10.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "MN109:10.1–8 same identity-view definition addressed to questioning monk; Pāli expansion vs abbreviation."
     },
     {
       "type": "full",
@@ -14920,7 +14986,8 @@
           "mn44#14.1-#21.2"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "MN44:14.1–21.2 vs SĀ568 T II 150a21–c06: same core cluster, Chinese thought/volition not Pāli feeling, different contacts/timing and mind direction; distinct dialogue, not identical whole discourse."
     },
     {
       "type": "full",
@@ -14939,7 +15006,8 @@
           "mn44#14.1-#21.2"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Direct comparison MN44:14.1–21.2 vs SN41.6:1–9: same formations/entry/emergence/order/contacts/mind inclined to seclusion; SN additionally distinction from death and samatha-vipassanā. Different lay questioner and teacher."
     },
     {
       "type": "full",
@@ -14977,7 +15045,8 @@
           "mn44#7.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "MN44:7.1–8 near-verbatim identity-view formula; lay Visākha asks nun Dhammadinnā; different dialogue."
     },
     {
       "type": "full",
@@ -15916,7 +15985,8 @@
           "sa567"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Both Citta distinguishes four liberations and their convergence; SĀ calls them samādhi, names Nāgadatta vs Godatta, explicit mettā only vs Pāli four immeasurables; SĀ says he had not heard explanation before. Empty of grasping/permanent self, no assertion of a permanent entity."
     },
     {
       "type": "full",
@@ -15935,7 +16005,8 @@
           "sa568"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Same Citta enquiry on formations, entry/emergence from cessation, death, calm/insight. Chinese mental formation 想、思 vs Pāli saññā/vedanā; adds death verse, changes contacts and timing; Pāli questions about a monk; both explicitly calm and insight, not Citta's personal attainment."
     },
     {
       "type": "full",
@@ -15954,7 +16025,8 @@
           "sa569"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Both alms invitation and unanswered question on diversity of elements, junior Isidatta answers; SĀ enumerates eighteen; Pāli received middle abbreviation. Chinese adds earlier and later elder instruction."
     },
     {
       "type": "full",
@@ -15973,7 +16045,8 @@
           "sa570"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Both junior Isidatta explains identity-view roots of speculative views and four ways of relating self to five aggregates. Pāli names sixty-two Brahmajāla views and unseen friendship; Chinese shorter list and fathers' friendship, says patronage prevented visit to Buddha; Pāli says Isidatta left and did not return."
     },
     {
       "type": "full",
@@ -15992,7 +16065,8 @@
           "sa572"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Both Citta explains to elders: yoke of desire/lust binds sense faculty and object; Pāli begins terminology dispute and elders commend Citta; Chinese direct sense-faculty question and abbreviated six senses."
     },
     {
       "type": "full",
@@ -16011,7 +16085,8 @@
           "sa573"
         ]
       ],
-      "status": "open"
+      "status": "full-received-bodies-reviewed",
+      "note": "Both long-time lay disciple contrasts ascetic with own attainment, supports ordination, ascetic realizes arahantship. 30 years and four jhānas in Pāli vs 20+ years and explicit five lower fetters abandoned in Chinese; non-return shared, not Citta's arahantship."
     },
     {
       "type": "full",
@@ -16285,7 +16360,8 @@
           "sn22.44#1.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "SN22.44:1.4–13 and 2.1–10 share positive and negative forms, labelled way leading to arising/cessation of identity and suffering, addressed to monks."
     },
     {
       "type": "full",
@@ -22674,7 +22750,8 @@
           "sa566"
         ]
       ],
-      "status": "open"
+      "status": "related-full-bodies-reviewed",
+      "note": "Same chariot verse and lay exegesis, Nāgadatta vs Kāmabhū. Pāli chariot=body, one wheel=mindfulness; SĀ chariot=calm and insight, one spoke=body mindfulness; additional explicit no prior hearing. Shared sīla/liberation and abandonment of three roots."
     },
     {
       "type": "resembling",
