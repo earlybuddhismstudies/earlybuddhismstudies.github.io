@@ -183,6 +183,8 @@ async function quotations(){
 
 function homeQuote(){
  const box=make('div','wl-quote'),button=make('button','wl-next-quote'),source=make('a');
+ box.dataset.ebsQuoteLocalized='';
+ box.setAttribute('data-no-pali-lookup','');
  button.type='button';
  button.title='Show next quotation';
  button.setAttribute('aria-describedby','wl-quote-action');
@@ -192,12 +194,43 @@ function homeQuote(){
  current.setAttribute('aria-live','polite');
  current.setAttribute('aria-atomic','true');
  current.append(button,source,hint);
- box.append(current,link('/quotations.html','Browse quotations'));
+ const browse=link('/quotations.html','Browse quotations');
+ box.append(current,browse);
  // Draw uniformly from the remaining sources. New anthology entries join
  // the current round automatically, even if its display order changes.
  const key='ebs-sutta-quote-round-v2';
  let round={seen:[],last:null};
- let entries;
+ let entries, selected, svStrings=null, svLoading=null;
+ const norm=value=>value.replace(/\s+/gu,' ').trim();
+ function language(){
+  const active=document.documentElement.dataset.ebsReaderLanguage;
+  if(active==='sv'||active==='en')return active;
+  const requested=new URLSearchParams(location.search).get('lang');
+  if(requested==='sv'||requested==='en')return requested;
+  try{return localStorage.getItem('ebs.reader.language')==='sv'?'sv':'en'}catch{return 'en'}
+ }
+ function paint(){
+  const swedish=language()==='sv';
+  box.lang=swedish?'sv':'en';
+  button.title=hint.textContent=swedish?'Visa nästa citat':'Show next quotation';
+  browse.textContent=swedish?'Bläddra bland citaten':'Browse quotations';
+  if(!selected)return;
+  const [text,credit,url]=selected;
+  const translated=swedish&&svStrings?.[norm(text)];
+  button.lang=translated?'sv':'en';
+  source.lang=translated?'sv':'en';
+  button.textContent='“'+(translated||text)+'”';
+  source.textContent=translated?(svStrings[norm(credit)]||credit.replace('EBS translation','EBS studieöversättning')):swedish?credit+' · Engelsk text':credit;
+  source.href=url;
+ }
+ function updateLanguage(){
+  paint();
+  if(language()!=='sv'||svStrings||svLoading)return;
+  svLoading=fetch('/assets/language/sv/quotations.json',{cache:'no-cache'}).then(response=>{if(!response.ok)throw Error('Swedish quotations unavailable');return response.json()}).then(pack=>{svStrings=pack.strings||{};paint()}).catch(()=>{svLoading=null;paint()});
+ }
+ document.addEventListener('ebs-reader-language',updateLanguage);
+ // Support older cached shared-language shells that set the preference attribute without an event.
+ new MutationObserver(updateLanguage).observe(document.documentElement,{attributes:true,attributeFilter:['data-ebs-reader-language']});
  function render(){
   try{
    const saved=JSON.parse(localStorage.getItem(key));
@@ -211,13 +244,12 @@ function homeQuote(){
    choices=entries;
   }
   if(choices.length>1)choices=choices.filter(([, ,url])=>url!==round.last);
-  const [text,credit,url]=choices[Math.floor(Math.random()*choices.length)];
+  selected=choices[Math.floor(Math.random()*choices.length)];
+  const url=selected[2];
   round.last=url;
   if(!round.seen.includes(url))round.seen.push(url);
   try{localStorage.setItem(key,JSON.stringify(round))}catch{}
-  button.textContent='“'+text+'”';
-  source.textContent=credit;
-  source.href=url;
+  updateLanguage();
  }
  async function load(){
   button.disabled=true;
@@ -226,6 +258,7 @@ function homeQuote(){
   button.disabled=false;
  }
  button.addEventListener('click',()=>entries===fallback?load():render());
+ updateLanguage();
  load();
  return box;
 }

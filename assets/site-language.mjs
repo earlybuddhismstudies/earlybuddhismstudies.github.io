@@ -169,7 +169,7 @@ function apply() {
   if (complete) {
     document.title=page.title || originalTitle;
     document.documentElement.lang='sv';
-    for (const quote of document.querySelectorAll('.wl-quote')) setLocale(quote,'en');
+    for (const quote of document.querySelectorAll('.wl-quote:not([data-ebs-quote-localized])')) setLocale(quote,'en');
   } else document.documentElement.lang=originalLang;
   if(pageLoaded) mountNote(complete);
   announceLocale();
