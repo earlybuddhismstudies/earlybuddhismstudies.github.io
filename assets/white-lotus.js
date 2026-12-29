@@ -3,7 +3,7 @@ export const siteSections=[
  ['', ['/','Home']],
  ['Dhamma Studies',['/texts/dhamma-path.html','The Early Buddhist Path','book'],['/concepts.html','Concept Studies'],['/texts/sutta-studies.html','Textual Studies','book'],['/thematic-studies.html','Thematic Studies'],['/research.html','Research Findings'],['/dhamma-knowledge-map.html','Dhamma Knowledge Map']],
  ['Texts & History',['/texts/library.html','Early Buddhist Texts','pages'],['/history/','History of Early Buddhism'],['/comparative-buddhist-studies.html','Comparative Studies']],
- ['Reading & Inspiration',['/voices-of-awakening.html','Voices of Awakening','flower'],['/similes.html','Similes & Metaphors']],
+ ['Reading & Inspiration',['/voices-of-awakening.html','Voices of Awakening','flower'],['/similes.html','Similes & Metaphors'],['/quotations.html','Sutta Quotations']],
  ['Pāli Language Studies',['/pali/','Overview','alpha'],['/pali/study/#course','Guided Course'],['/pali/study/#studio','Sutta Reading'],['/pali/#background-reading','About Pāli']],
  ['Project',['/project-guide.html','Project Guide','pages'],['/about.html','About EBS']]
 ];
