@@ -13,15 +13,15 @@
     "resembling": 169
   },
   "status_counts": {
-    "open": 903,
+    "open": 900,
     "full-received-bodies-reviewed": 94,
     "related-full-bodies-reviewed": 43,
-    "exact-connected-passages-reviewed": 66,
+    "exact-connected-passages-reviewed": 67,
     "locator-mismatch-reviewed": 5,
     "reused-complete-ebs-review": 22,
     "contrasting-connected-passage-reviewed": 2,
+    "related-embedded-narrative-reviewed": 5,
     "abbreviated-connected-context-reviewed": 14,
-    "related-embedded-narrative-reviewed": 3,
     "related-verse-block-reviewed": 1,
     "fragment-body-reviewed": 1
   },
@@ -520,7 +520,8 @@
       "sn12.65",
       "sn6.1",
       "an3.60",
-      "sn35.28"
+      "sn35.28",
+      "snp1.5"
     ],
     "pali_targeted": [
       "dn33:2.2.110–119",
@@ -1007,6 +1008,34 @@
         "status": "catalogue-identity-and-edition-located-original-open",
         "locator": "SHT 2085; SHT IX (2004), catalogue-number range 2000–3199",
         "limits": "Catalogue listing verified; specific edition entry, text and photos not inspected; no reading inferred."
+      },
+      {
+        "id": "avs40",
+        "status": "complete-received-related-narrative-reviewed",
+        "locator": "Vaidya 1958 pp.101–106, AVŚ 40 Subhadra; Speyer vol.I",
+        "source_url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_avadAnazataka.htm",
+        "limits": "Later avadāna carrier; received e-text including its lacuna, not manuscript or complete early discourse."
+      },
+      {
+        "id": "avs100",
+        "status": "complete-received-related-narrative-reviewed",
+        "locator": "Vaidya 1958 pp.260–263, AVŚ 100 Saṃgīti; Speyer vol.II",
+        "source_url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_avadAnazataka.htm",
+        "limits": "Later avadāna carrier; death verses share earlier traditions but Aśoka story explicitly postdates death of Buddha."
+      },
+      {
+        "id": "t1451.35",
+        "status": "selected-connected-original-passages-reviewed-whole-id-open",
+        "locator": "T XXIV 382b29–393a01, 394b14–402c04; selected ranges in relation note",
+        "source_blob": "c4688ffb0b72190b31295305760380b864997d67",
+        "limits": "Not entire indexed range, not counted as complete received Chinese text body."
+      },
+      {
+        "id": "gf20",
+        "status": "edition-listing-located-original-open",
+        "locator": "Allon & Salomon 2000, pp.242–284, Manuscripts in the Schøyen Collection I",
+        "source_url": "https://www.academia.edu/35761908/",
+        "limits": "Only listing and catalogue checked, not original transliteration or plates."
       }
     ],
     "third_pass_chinese_source_blobs": {
@@ -1401,6 +1430,19 @@
         "path": "text/147_མངོན་པ།_ཉུ.txt",
         "sha": "3f9e2cf8242fece0bb3649d167f54842cf84bc80",
         "locator": "D4094 vol. 147 (nyu), 62b2–64a6; Q5595 thu 105b4 (catalogue only)"
+      }
+    },
+    "nineteenth_pass_pali_source_blobs": {
+      "snp1.5": "6ae149d514bf03731dfb315d20d7bdb64b35e998"
+    },
+    "nineteenth_pass_rechecked_pali_source_blobs": {
+      "dn16": "639428bc657a1550d612d7f2638b127d291a6a5f"
+    },
+    "nineteenth_pass_chinese_editions": {
+      "t1451.35": {
+        "source_blob": "c4688ffb0b72190b31295305760380b864997d67",
+        "source_path": "cbeta-org/xml-p5 T/T24/T24n1451.xml @ 7a838f655fbcc8232caccf9c155857e658452779",
+        "scope": "selected passages only; whole indexed range open"
       }
     }
   },
@@ -5840,7 +5882,8 @@
           "avs100"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Complete AVŚ 100 received Sanskrit story, Vaidya pp.260–263 GRETIL; death/funeral verses share DN16:6.10; later Aśoka/Sundara and farmer story is not a parallel to entire DN16."
     },
     {
       "type": "full",
@@ -5859,7 +5902,8 @@
           "avs40#vns40.1-#vns40.2"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Vaidya pp.102–103, AVŚ40 opening verses 1–2 (not later repeated numbering); DN16:5.27.5–15. First four lines closely agree; Sanskrit expands sīla/samādhi/caraṇa/vidyā/one-pointedness and moves the verse before the eightfold-path prose."
     },
     {
       "type": "full",
@@ -5878,7 +5922,8 @@
           "avs40"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Complete AVŚ 40 received Sanskrit story, Vaidya pp.101–106 GRETIL; shared Subhadra encounter and eightfold-path criterion; explicit Dhamma eye, admission, previous-life episodes and good-friendship discourse distinguish this narrative carrier. Compare DN16:5.23–30; T1451 396a11–398c11."
     },
     {
       "type": "full",
@@ -10883,7 +10928,8 @@
           "dn16"
         ]
       ],
-      "status": "open"
+      "status": "open",
+      "note": "Allon and Salomon 2000, pp.242–284, edition listing located; actual full transliteration and plates not inspected."
     },
     {
       "type": "full",
@@ -10940,7 +10986,8 @@
           "dn16"
         ]
       ],
-      "status": "open"
+      "status": "open",
+      "note": "Open whole-id; selected original passages T XXIV 382c23–383a22, 384b15–29, 385b22–c23, 386c05–24, 387a03–11, 387c27–388a08, 390b05–c24, 391a14–c20, 392a04–b09, 394c19–395a29, 396a11–398c11, 399a10–15, 399b01–400a13 directly inspected; entire indexed ranges not fully reviewed."
     },
     {
       "type": "full",
@@ -23474,5 +23521,5 @@
       "note": "Deva visit/verses vs illness/recovery."
     }
   ],
-  "scope_note": "Initial 99 seed / 1147 pair checkpoint expanded to current 109 seed / 1154 pair scope after simultaneous EBS updates to LA-012, LA-013, LA-021 and LA-022. Earlier dispositions retained. Selected-passage reviews in those entries are not counted as full-witness dispositions in this inventory. Fourth batch retains the 109-seed pinned relation scope; newly inspected non-indexed comparators and later quotations are separately recorded, and MN54/MĀ203 disposition is updated. SHT catalogue entries are still open despite identification of components. Fifth batch retains the frozen 109-seed/1,154 relation universe: 15 new complete Pāli and eight new complete received Chinese bodies (including comparators); selected DN33 and Jātaka verses kept separate. Source-specific related and exact-anchored dispositions reflect inspected material, not separate independent witnesses. AN4.62 and AN5.177 have no indexed exact direct relations within this universe, not proof of no parallel. Sixteenth batch keeps the 109-seed/1,154 relation universe: one additional complete Pāli and five additional complete received Chinese bodies; one targeted reconstructed Sanskrit edition comparison. The shorter Chinese witnesses are complete as received but do not cover the first teaching. Individual SHT-sutta1 components and UF10 remain open. Seventeenth batch retains the frozen 109-seed/1,154 relation universe: three new Pāli and one new Chinese complete received bodies; seven additional dispositions including targeted printed SF30 article. SHT-sutta1 and UF10 remain open after edition-level and catalogue checks respectively. No claim to full manuscript review. Eighteenth batch retains the frozen 109-seed/1,154 relation universe: two new complete received Pāli bodies, two complete received Tibetan quotations in one later carrier, and four new dispositions. SHT2085 remains open; related preceding Tibetan quote is separately recorded. Tibetan Peking folios are catalogue locators only."
+  "scope_note": "Initial 99 seed / 1147 pair checkpoint expanded to current 109 seed / 1154 pair scope after simultaneous EBS updates to LA-012, LA-013, LA-021 and LA-022. Earlier dispositions retained. Selected-passage reviews in those entries are not counted as full-witness dispositions in this inventory. Fourth batch retains the 109-seed pinned relation scope; newly inspected non-indexed comparators and later quotations are separately recorded, and MN54/MĀ203 disposition is updated. SHT catalogue entries are still open despite identification of components. Fifth batch retains the frozen 109-seed/1,154 relation universe: 15 new complete Pāli and eight new complete received Chinese bodies (including comparators); selected DN33 and Jātaka verses kept separate. Source-specific related and exact-anchored dispositions reflect inspected material, not separate independent witnesses. AN4.62 and AN5.177 have no indexed exact direct relations within this universe, not proof of no parallel. Sixteenth batch keeps the 109-seed/1,154 relation universe: one additional complete Pāli and five additional complete received Chinese bodies; one targeted reconstructed Sanskrit edition comparison. The shorter Chinese witnesses are complete as received but do not cover the first teaching. Individual SHT-sutta1 components and UF10 remain open. Seventeenth batch retains the frozen 109-seed/1,154 relation universe: three new Pāli and one new Chinese complete received bodies; seven additional dispositions including targeted printed SF30 article. SHT-sutta1 and UF10 remain open after edition-level and catalogue checks respectively. No claim to full manuscript review. Eighteenth batch retains the frozen 109-seed/1,154 relation universe: two new complete received Pāli bodies, two complete received Tibetan quotations in one later carrier, and four new dispositions. SHT2085 remains open; related preceding Tibetan quote is separately recorded. Tibetan Peking folios are catalogue locators only. Nineteenth batch retains the frozen 109-seed/1,154 relation universe: one additional complete received Pāli body, two complete later Sanskrit narrative carriers and three dispositions; selected Chinese Vinaya passages recorded separately while whole-id T1451.35 and gf20 remain open."
 }
