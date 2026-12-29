@@ -264,6 +264,7 @@ function homeQuote(){
 }
 // Individual Textual Studies. Other text pages retain the grove.
 const themeArt = new Map([
+ ["/speech-in-early-buddhism.html","Symbolic illustration of two cross-legged monastics in a grove, one speaking gently with an open hand and the other listening quietly."],
  ["/rethinking-the-threefold-training.html","A renunciant seated cross-legged beneath a mature tree beside a quiet path, in fine sepia ink and wash."],
  ["/ethical-purification-in-early-buddhism.html","Symbolic drawing of a seated man offering a bowl of water to a weary traveller beneath a broad, mature tree, while a deer drinks nearby."],
  ['/from-the-gross-to-the-subtle.html', 'A gold washer carefully separates stones and finer sediment from gold in a shallow pan beside a stream; inspired by AN 3.101'],
