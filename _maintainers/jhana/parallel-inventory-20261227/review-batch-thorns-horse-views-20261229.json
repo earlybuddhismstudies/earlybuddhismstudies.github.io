@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "date": "2026-12-29",
+  "inventory": "parallel-01.json",
+  "scope": "Seven frozen relations: six directly reviewed original-language digital texts (including previously studied thorns and horse comparisons and bounded Sanskrit SF80); one edition-linked overlap with print unverified. Three complete Pāli bases. No duplicate claim for earlier reviews or overlapping editions.",
+  "bases": [
+    {
+      "id": "an10.72",
+      "repository": "suttacentral/bilara-data",
+      "ref": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/an/an10/an10.72_root-pli-ms.json",
+      "blob": "9fbcd0fac5f8d32fdb9db0352e7649e21b3383c4",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an10/an10.72_root-pli-ms.json"
+    },
+    {
+      "id": "an11.9",
+      "repository": "suttacentral/bilara-data",
+      "ref": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/an/an11/an11.9_root-pli-ms.json",
+      "blob": "334606c4df99f6152c5078925a319b8025a03348",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an11/an11.9_root-pli-ms.json"
+    },
+    {
+      "id": "an10.93",
+      "repository": "suttacentral/bilara-data",
+      "ref": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/an/an10/an10.93_root-pli-ms.json",
+      "blob": "0efb132f44dfe226753914424100307f7528de82",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an10/an10.93_root-pli-ms.json"
+    }
+  ],
+  "pairs": [
+    {
+      "base": "an10.72",
+      "witness": "ma84",
+      "relation": "full",
+      "status": "reviewed-original-language-recheck",
+      "assessment": "Both narratives seek quiet after noisy Licchavis; Chinese additionally names solitary undisturbed seated contemplation (T I 560c06–11, c26–29). Shared four thorns at AN 10.72:6.3, T I 561a07–10: sound, thought pair, joy, breathing. MĀ 84 adds breach of ethics, adornment, anger as thorn to goodwill, alcohol and prior perceptions for the formless attainments (last Chinese label 無想處); both separate cessation of perception/feeling and three roots; MĀ explicitly says roots cut, no recurrence (561a14–17). No physiological inference or claim of awareness of sound within uninterrupted first jhāna.",
+      "edition": {
+        "repository": "suttacentral/sc-data",
+        "ref": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+        "path": "html_text/lzh/sutta/ma/ma84.html",
+        "blob": "cf40b917ee5680e7317780464fe09c176a2ea2da",
+        "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ma/ma84.html"
+      }
+    },
+    {
+      "base": "an11.9",
+      "witness": "sa926",
+      "relation": "full",
+      "status": "reviewed-original-language-recheck",
+      "assessment": "AN 11.9:2.9–16;3.8–14 contrasts hindrance-dominated activity and knowing escape; 7.1 saññā vibhūtā, no exact phenomenological assertion. SĀ 926 T II 235c27–236b11 entire; bad horse pursues attainment with hindrances, good horse knows escape and does not rely on listed objects/domains. 236a27–b03 subdues perceptions (伏); 236b08–10 Sandha Kātyāyana gains Dhamma eye, Vakkali released from influxes. Pāli lacks that narrative ending; no personal numbered attainment stated.",
+      "edition": {
+        "repository": "suttacentral/sc-data",
+        "ref": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+        "path": "html_text/lzh/sutta/sa/sa901-1000/sa926.html",
+        "blob": "c107cb38663bc9197567a05c30cd5b8c82c554c1",
+        "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa901-1000/sa926.html"
+      }
+    },
+    {
+      "base": "an11.9",
+      "witness": "sa-2.151",
+      "relation": "full",
+      "status": "reviewed-original-language-recheck",
+      "assessment": "T II 430c10–431b04 entire including mnemonic conclusion. Adds sense restraint, describes hindrance-related harm and countermeasures, meditation without reliance and deep collection. 431a13–19 contemplation of conventional names, conditional combination and emptiness; 431a28–b01 Mahākātyāyana gains Dhamma eye, Vakkali eliminates defilements and renewed existence. Not the identical formulation to SĀ 926; no numbered jhāna stipulated or ruled out.",
+      "edition": {
+        "repository": "suttacentral/sc-data",
+        "ref": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+        "path": "html_text/lzh/sutta/sa-2/sa-2.151.html",
+        "blob": "80e95468af086b7471af300fb3190d1017b549e2",
+        "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa-2/sa-2.151.html"
+      }
+    },
+    {
+      "base": "an10.93",
+      "witness": "sa968",
+      "relation": "full",
+      "status": "reviewed-original-language",
+      "assessment": "T II 248c06–249a28 entire. Opening Buddha and monks have not emerged from meditation (禪思未起), whereas Pāli says secluded. Fourteen views vs Pāli ten; conditionality, impermanence, dukkha, non-acquisition of views, no explicit Pāli threefold not-self phrase or further escape in response. Pāli pajjhāyantā in defeated wanderers (15.1–2) is not positive attainment.",
+      "edition": {
+        "repository": "suttacentral/sc-data",
+        "ref": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+        "path": "html_text/lzh/sutta/sa/sa901-1000/sa968.html",
+        "blob": "38ce47b9b1bf8d3834397f1f41cc564ad79dac43",
+        "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa901-1000/sa968.html"
+      }
+    },
+    {
+      "base": "an10.93",
+      "witness": "sa-2.202",
+      "relation": "full",
+      "status": "reviewed-original-language",
+      "assessment": "T II 448b18–449a03 entire. Buddha not yet emerged from meditation (禪定起); view list and conditioned beings/kamma, impermanence, suffering, nonself and nonattachment to views (448c10–25); no assertion Anāthapiṇḍika attained numbered jhāna.",
+      "edition": {
+        "repository": "suttacentral/sc-data",
+        "ref": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+        "path": "html_text/lzh/sutta/sa-2/sa-2.202.html",
+        "blob": "f6fc2e21066fbff4ae2b20babbbc9b724bc0826f",
+        "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa-2/sa-2.202.html"
+      }
+    },
+    {
+      "base": "an10.93",
+      "witness": "sf80",
+      "relation": "resembling",
+      "status": "reviewed-digital-edition-partial",
+      "assessment": "Hosoda 1989a pp196–201, Bl.159V2–162V1, §1–13 digital edited passage. Opening pratisaṁlīnā, as Pāli, not named numbered attainments; §7–11 conditioned views, impermanence, suffering and non-adherence; §13 breaks off during Buddha's approval. Fourteen views, closer to Chinese list. No separate print collation; passage supports clear discourse-level identity despite resembling catalogue label.",
+      "edition": {
+        "repository": "suttacentral/sc-data",
+        "ref": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+        "path": "html_text/san/sutta/sf/sf80.html",
+        "blob": "facbc8e211793ec5f1b03f2b2e0861fb4076831a",
+        "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf80.html"
+      }
+    },
+    {
+      "base": "an10.93",
+      "witness": "sf132",
+      "relation": "resembling",
+      "status": "edition-overlap-identified-print-unverified",
+      "assessment": "Catalogue SF132 Pischel 1904a pp807–827 (multiple discourses). Hosoda 1989, IBK 37.2 pp540–546, DOI 10.4259/ibk.37.540, reports Pischel's first xylographic fragment covering preserved folios 157–173 and SĀ967–972; SF80 cites both Pischel and Hosoda and its folios 159V2–162V1 fall within that range. Treat as overlapping edition/physical corpus, not independent witness; Pischel's exact passage/reading and printed plates not directly checked. Public-domain digitization identified but PDF retrieval failed. No full direct review claim.",
+      "bibliography": [
+        "https://doi.org/10.4259/ibk.37.540",
+        "https://www.dhammatalks.net/suttacentral/sc2016/sc/sf.html",
+        "https://commons.wikimedia.org/wiki/File:Sitzungsberichte_der_Königlich_Preussischen_Akademie_der_Wissenschaften_zu_Berlin_(IA_sitzungsberichte1904deut).pdf"
+      ],
+      "relatedDigitalEdition": {
+        "repository": "suttacentral/sc-data",
+        "ref": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+        "path": "html_text/san/sutta/sf/sf80.html",
+        "blob": "facbc8e211793ec5f1b03f2b2e0861fb4076831a",
+        "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf80.html"
+      }
+    }
+  ],
+  "claims": [
+    "MĀ84's narrative explicitly describes seated contemplation in quiet seclusion. Not an account of contemplation inside numbered jhāna.",
+    "The four thorn formulae and distinct cutting of roots survive in both AN10.72 and MĀ84, with differences in surrounding list.",
+    "Both Chinese trained-horse witnesses explicitly relate the teaching to distinct liberative outcomes in their concluding narrative; Pāli lacks this ending. The text does not prove or disprove prior numbered jhāna for either hearer.",
+    "AN10.93's opening seclusion/Chinese meditation does not establish a numbered attainment, while the Pāli derivative pajjhāyantā is used of discomfited opponents. SF80 and Chinese versions corroborate non-adherence rather than evidence for the householder having meditative attainments."
+  ]
+}
