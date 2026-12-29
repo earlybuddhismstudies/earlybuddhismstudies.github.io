@@ -1,3 +1,4 @@
+import {hasReloadPosition} from './reading-position.mjs?v=1';
 /* Shared concept-reading layout. Original registers and source HTML remain authoritative.
    Only landing pages are enhanced; collection pages, archive and language tools are unchanged. */
 const declaredTemplateVersion = document.querySelector('meta[name="ebs-template-version"]')?.content;
@@ -245,7 +246,7 @@ function enhance() {
   const wrap=el('div','wrap');main.before(wrap);
   wrap.append(side,main);main.replaceChildren(articleHeader,rail,body);
   document.body.classList.add('concept-article-page');
-  revealHash(true);
+  revealHash(!hasReloadPosition);
 }
 function adaptPreliminaryConcept() {
   const main=document.querySelector('body > main.text-studies-shell');
@@ -279,10 +280,10 @@ function start() {
       .catch(error=>console.error('Definition groups:',error))
       .then(()=>import('/assets/concept-magazine.js?v=' + templateAssetVersion))
       .then(({enhanceConceptMagazine})=>enhanceConceptMagazine())
-      .then(()=>{if(/\/(?:article|research)\.html$/.test(location.pathname))revealHash(true);})
+      .then(()=>{if(/\/(?:article|research)\.html$/.test(location.pathname))revealHash(!hasReloadPosition);})
       .catch(error=>console.error('Concept magazine:',error));
   };
-  if (document.body.classList.contains('concept-article-page')) { revealHash(true); ready(); return; }
+  if (document.body.classList.contains('concept-article-page')) { revealHash(!hasReloadPosition); ready(); return; }
   if (!/^\/study\/[a-z0-9-]+\/(?:index\.html)?$/.test(location.pathname)) { ready(); return; }
   try {
     adaptPreliminaryConcept();

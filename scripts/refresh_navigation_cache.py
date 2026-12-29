@@ -8,7 +8,7 @@ import argparse
 import re
 import subprocess
 
-VERSION = 'content-date-24'
+VERSION = 'reading-position-26'
 PATTERN = re.compile(r'((?:/|(?:\.\./)*)assets/(?:site-navigation|study-account|site-breadcrumb|pali-shell|pali-shell-layout)\.js|/assets/research-feedback\.mjs)(?:\?v=[A-Za-z0-9._-]+)?(?=["\x27])')
 HASH = re.compile(r'\?v=\d+\.\d+\.\d+-[a-f0-9]{16}$')
 GENERATORS = {

@@ -1,7 +1,8 @@
+import {hasReloadPosition} from './reading-position.mjs?v=1';
 // One shared masthead; keep the studio's task-specific navigation and panels.
 const conceptTemplateVersion = document.querySelector('meta[name="ebs-template-version"]')?.content;
 const presentationVersion = fallback => /^[A-Za-z0-9][A-Za-z0-9._-]{0,100}$/.test(conceptTemplateVersion || '') ? conceptTemplateVersion : fallback;
-const {decorate,siteSections,siteCurrent,flower} = await import('./white-lotus.js?v=' + presentationVersion('masthead-alphabet-9') + '-style-audit-18');
+const {decorate,siteSections,siteCurrent,flower} = await import('./white-lotus.js?v=' + presentationVersion('masthead-alphabet-9') + '-reading-position-26');
 const {mountEditorialDividers} = await import('./editorial-dividers.mjs?v=single-rule-25');
 const {mountHeaderTools} = await import('./header-tools.mjs?v=preferences-1');
 const {mountResearchDisclosure} = await import('./research-disclosure.js?v=' + presentationVersion('3') + '-content-date-24');
@@ -124,7 +125,7 @@ function mount(){
  }else{
    const link=document.createElement('link');link.rel='stylesheet';link.href=dividerVersion;document.head.append(link);
  }
- const theme=document.createElement('link');theme.rel='stylesheet';theme.href='/assets/white-lotus.css?v=' + presentationVersion('warm-rail-1') + '-single-rule-25';document.head.append(theme);
+ const theme=document.createElement('link');theme.rel='stylesheet';theme.href='/assets/white-lotus.css?v=' + presentationVersion('warm-rail-1') + '-reading-position-26';document.head.append(theme);
  const disclosureHref='/assets/research-disclosure.css?v=' + presentationVersion('1') + '-content-date-24';
  let disclosureStyle=document.querySelector('link[rel="stylesheet"][href="'+disclosureHref+'"]');
  if(!disclosureStyle){disclosureStyle=document.createElement('link');disclosureStyle.rel='stylesheet';disclosureStyle.href=disclosureHref;document.head.append(disclosureStyle);}
@@ -153,7 +154,7 @@ function mount(){
   const startChapter=()=>{
    if(document.querySelector('.chapter:target,#vagga-practice:target'))window.scrollTo({top:0,behavior:'instant'});
   };
-  theme.addEventListener('load',()=>requestAnimationFrame(startChapter),{once:true});
+  if(!hasReloadPosition)theme.addEventListener('load',()=>requestAnimationFrame(startChapter),{once:true});
   window.addEventListener('hashchange',startChapter);
  }
  const nav=document.createElement('nav');nav.id='ps-nav';nav.setAttribute('aria-label','Explore EBS');nav.setAttribute('data-no-pali-lookup','');

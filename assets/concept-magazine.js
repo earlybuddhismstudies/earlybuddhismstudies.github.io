@@ -1,3 +1,4 @@
+import {hasReloadPosition} from './reading-position.mjs?v=1';
 /* Present existing Concept Studies with the approved magazine reading rhythm.
    This module moves existing DOM nodes only. Research text, source pairs,
    stable IDs, review records and the full research disclosure stay intact. */
@@ -391,7 +392,7 @@ async function enhance() {
     await document.fonts?.ready;
   }
   await new Promise(resolve => requestAnimationFrame(() => {
-    if (hash && location.hash === hash) {
+    if (!hasReloadPosition && hash && location.hash === hash) {
       let target;
       try { target = document.getElementById(decodeURIComponent(hash.slice(1))); } catch {}
       target?.scrollIntoView({block:'start', behavior:'instant'});

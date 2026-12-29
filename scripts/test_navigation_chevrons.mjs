@@ -472,4 +472,23 @@ try{
  // Dynamically added links and semantic arrows are handled independently.
  const probe=await evaluate(`(async()=>{const div=document.createElement('div');div.innerHTML='<a href="/"><span>Example →</span><span aria-hidden="true">›</span></a><p>cause → effect</p>';document.body.append(div);await new Promise(r=>setTimeout(r,50));const a=div.querySelector('a');return {count:a.querySelectorAll('.ebs-link-chevron').length,text:a.textContent,prose:div.querySelector('p').textContent}})()`);
  assert.deepEqual(probe,{count:1,text:'Example',prose:'cause → effect'});
+ // A real reload must not accumulate the shell's late layout offsets.
+ for(const path of ['/','/study/satipatthana/#reader-section-3']){
+   for(const width of [1440,390,320]){
+     await call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<600});
+     await call('Page.navigate',{url:base+path});
+     await until(()=>evaluate(`document.readyState==="complete" && document.documentElement.dataset.ebsLayoutReady==="1" && (!document.body.classList.contains("concept-article-page")||document.documentElement.dataset.ebsConceptMagazineReady==="1")`),path+' scroll layout');
+     await evaluate(`(async()=>{await document.fonts.ready;scrollTo({top:Math.min(document.documentElement.scrollHeight-innerHeight-30,Math.max(500,scrollY+220)),behavior:'instant'});await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))})()`);
+     const y=await evaluate('scrollY');assert.ok(y>300,path+' reading position away from top');
+     for(let round=0;round<2;round++){
+       const old=await evaluate('performance.timeOrigin');
+       await call('Page.reload');
+       await until(()=>evaluate(`performance.timeOrigin!==${old} && document.documentElement.dataset.ebsScrollRestored==="1"`),path+' reload position');
+       const actual=await evaluate('scrollY');
+       assert.ok(Math.abs(actual-y)<=2,path+' '+width+'px reload '+(round+1)+' expected '+y+' got '+actual);
+     }
+     console.log(path+' '+width+'px PASS: two reloads preserve reading position');
+   }
+ }
+
 }finally{socket?.close();chrome.kill();await rm(profile,{recursive:true,force:true}).catch(()=>{});}
