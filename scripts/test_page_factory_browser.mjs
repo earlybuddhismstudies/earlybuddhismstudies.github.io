@@ -18,6 +18,12 @@ assert.ok(!fixtureMode || ['--illustration-fixture', '--concept-remodel'].includ
 const remodeling = fixtureMode === '--concept-remodel';
 const illustrationFixture = fixtureMode === '--illustration-fixture' ? await readFile(join(root, '.github/fixtures/illustration-layout-smoke.html'), 'utf8') : null;
 const customOpeningSource = '/assets/lotus/lotus.webp';
+// The artwork enhancer legitimately switches the authored drawing to its
+// registered transparent day/night derivative. Verify that exact derivative,
+// rather than accepting an unrelated replacement image.
+const customOpeningVariants = illustrationFixture
+  ? JSON.parse(await readFile(join(root, 'assets/lotus/alpha/manifest.json'), 'utf8')).images[customOpeningSource]
+  : null;
 function withCustomOpening(source) {
   // An explicitly unpublished demo variant exercises an authored opening
   // image on the ordinary template, independently of the Ana pilot exception.
@@ -194,8 +200,13 @@ try {
           returnCount:document.querySelectorAll('#ebs-back-to-top').length,
           draft:document.querySelector('meta[name="robots"]')?.content.includes('noindex') || false};
       })()`);
+      let expectedSource;
+      if (variant) {
+        const mode = await evaluate("document.documentElement.hasAttribute('data-ebs-night') ? 'night' : 'day'");
+        expectedSource = customOpeningVariants[mode].split('?')[0];
+      }
       const conceptArtwork = metrics.kind === 'concept' ? await evaluate(conceptArtAuditExpression(
-        variant ? { expectedSource: customOpeningSource } : {})) : null;
+        variant ? { expectedSource } : {})) : null;
       if (conceptArtwork) assert.deepEqual(conceptArtwork.errors, [],
         path + ' ' + variant + ' concept artwork: ' + JSON.stringify(conceptArtwork));
       if (illustrationFixture) {
