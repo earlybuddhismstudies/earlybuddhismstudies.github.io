@@ -1,0 +1,753 @@
+{
+  "schema": "ebs.uposatha.observance-semantics.v1",
+  "concept": "uposatha",
+  "date": "2026-12-29",
+  "status": "bounded-semantic-and-tibetan-review-complete-exact-ritual-open",
+  "ebs_revision_consulted": "1df1bd37c4c87b10722e18c788f4fa319dbd52b6",
+  "scope": {
+    "en": "A focused semantic comparison of already registered Pāli contexts and a bounded original Tibetan Reṇu comparison. Earlier complete-context and Sanskrit edition reviews are reused. The result supports an observance-related interpretation in DN 19 without defining its exact ritual or diet.",
+    "sv": "En avgränsad betydelsejämförelse av redan registrerade pālikontexter och en avgränsad jämförelse med det tibetanska Reṇuoriginalet. Tidigare helhets- och sanskriteditionsgranskningar återanvänds. Resultatet stöder en observansanknuten tolkning i DN 19 utan att definiera dess exakta ritual eller matregel."
+  },
+  "counts_preserved": {
+    "pali_observance_occurrences": 197,
+    "eligible_pali_source_ids": 49,
+    "mapped_rows": 232,
+    "indexed_source_ids": 54,
+    "catalogue_excerpts": 77,
+    "semantic_families": 16,
+    "context_review_records": 68,
+    "dn19_47_24_classification": "related-form-lead",
+    "note": "These are different units. Bounded rechecks and the Tibetan passage review add no full-context identities or numbered catalogue extracts."
+  },
+  "pali_source": {
+    "archive_id": "primary-corpus-v1-fbeb9dd2b41e8c5fa748",
+    "bilara_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+    "registry_sha256": "f774533ecb7edf0db2f7b9bfb8e9327497afda4ddf18448666dd40884094cfe1",
+    "historical_uposatha_census_revision_preserved": "608381e63a2bfbcdaa81e2624ab7fa5fc39a8eb6"
+  },
+  "pali_reading_scope": {
+    "complete_received_rechecks_of_existing_contexts": [
+      {
+        "uid": "an10.23",
+        "reading": "full received short discourse in pinned Pāli sutta index",
+        "first_segment": "an10.23:0.1",
+        "last_segment": "an10.23:8.22",
+        "stored_segment_count": 94,
+        "includes_metadata_and_received_abbreviation": true,
+        "reason": "Person-use negative comparator: upavāsassa next to dāsassa in the household envy comparison; confirms the existing EBS exclusion.",
+        "census_change": false
+      },
+      {
+        "uid": "an8.41",
+        "reading": "full received short discourse in pinned Pāli sutta index",
+        "first_segment": "an8.41:0.1",
+        "last_segment": "an8.41:10.2",
+        "stored_segment_count": 46,
+        "includes_metadata_and_received_abbreviation": true,
+        "reason": "Repeated upavuttho formula across all eight factors, with the food factor stated separately.",
+        "census_change": false
+      },
+      {
+        "uid": "an7.74",
+        "reading": "full received short discourse in pinned Pāli sutta index",
+        "first_segment": "an7.74:0.1",
+        "last_segment": "an7.74:12.4",
+        "stored_segment_count": 54,
+        "includes_metadata_and_received_abbreviation": true,
+        "reason": "Explicit bhattaṁ na bhuñjati with uposathika among interruptions to meals.",
+        "census_change": false
+      },
+      {
+        "uid": "sn29.3",
+        "reading": "full received short discourse in pinned Pāli sutta index",
+        "first_segment": "sn29.3:0.1",
+        "last_segment": "sn29.3:2.7",
+        "stored_segment_count": 13,
+        "includes_metadata_and_received_abbreviation": true,
+        "reason": "upavasanti with uposathaṁ in a nāga observance and conduct/rebirth narrative; no food prescription in this received discourse.",
+        "census_change": false
+      },
+      {
+        "uid": "sn10.5",
+        "reading": "full received short discourse in pinned Pāli sutta index",
+        "first_segment": "sn10.5:0.1",
+        "last_segment": "sn10.5:11.4",
+        "stored_segment_count": 50,
+        "includes_metadata_and_received_abbreviation": true,
+        "reason": "upavasanti with uposathaṁ, calendar dates and the eight-factor/brahmacariya frame; no food prescription in this received discourse.",
+        "census_change": false
+      },
+      {
+        "uid": "snp2.14",
+        "reading": "full received Pāli body rechecked, including headings and closing uddāna",
+        "first_segment": "snp2.14:0.1",
+        "last_segment": "snp2.14:32.4",
+        "stored_segment_count": 132,
+        "includes_metadata_and_received_abbreviation": true,
+        "reason": "Observance, separate food restriction, calendar and next-morning giving.",
+        "census_change": false
+      }
+    ],
+    "bounded_rereads_and_prior_context_reuse": [
+      {
+        "uid": "an3.70",
+        "refs": "an3.70:2.1–2.13",
+        "reading": "bounded original reread; prior full-context review reused",
+        "purpose": "Cowherd observance and food consumed today/tomorrow."
+      },
+      {
+        "uid": "snp2.14",
+        "refs": "snp2.14:26.1–30.4",
+        "reading": "bounded original reread; prior full-context review reused",
+        "purpose": "Calendar, food restraint and upavassuposathaṁ/upavutthuposatho."
+      },
+      {
+        "uid": "dn19",
+        "refs": [
+          "dn19:47.16–47.39",
+          "dn19:39.7–39.8",
+          "dn19:43.1–43.2"
+        ],
+        "reading": "bounded original reread; prior 559-segment full-context review reused",
+        "purpose": "Speaker syntax, intended sacrifice, fire/kusa, and the separate food-bearer provision."
+      },
+      {
+        "uid": "dn30",
+        "refs": [
+          "dn30:1.4.1",
+          "dn30:2.13.1–2.13.2"
+        ],
+        "reading": "bounded original reread; earlier full DN30 review reused",
+        "purpose": "uposathupavāse as a nominal observance comparator in ethical lists."
+      },
+      {
+        "uid": "dn17/mn116/sn22.96/mn129",
+        "refs": [
+          "dn17:1.12.2 and recorded same-name repetitions",
+          "mn116:6.32 with stored name-list frame",
+          "sn22.96 elephant-name records",
+          "mn129:36.2"
+        ],
+        "reading": "existing source-mapping/context-review exclusions reused; not a new whole-text reading",
+        "purpose": "Avoid treating elephant and paccekabuddha proper names as practice attestations."
+      }
+    ],
+    "additional_selected_reading": "DN 19:47.0–47.43 was rechecked through the complete local Reṇu exchange; AN 3.70 matching related-form segments were inspected in addition to the complete cowherd unit at 2.1–2.13.",
+    "limits": "No new complete DN 19, DN 30 or AN 3.70 reading is claimed in this pass. Earlier complete-context reading records retain their original scope and language. Complete rereads of already logged short discourses do not create new context identities."
+  },
+  "pali_findings": [
+    {
+      "id": "observance_whole",
+      "refs": [
+        "an8.41:2.1",
+        "an8.41:2.2",
+        "an8.41:2.6",
+        "an8.41:3.3",
+        "an8.41:4.3",
+        "an8.41:5.3",
+        "an8.41:6.3",
+        "an8.41:7.1",
+        "an8.41:7.2",
+        "an8.41:7.3",
+        "an8.41:8.3",
+        "an8.41:9.3"
+      ],
+      "conclusion": "upavuttho describes keeping the uposatha undertaking across all factors, while the food restrictions are independently stated. The phrase does not by itself encode only the food factor.",
+      "limit": "This wording does not establish that every occurrence in every setting carries all eight factors, and DN19 has different syntax and a sacrificial setting.",
+      "conclusion_sv": "upavuttho beskriver genomförandet av uposatha genom alla faktorer, medan matrestriktionerna anges självständigt. Uttrycket kodar inte i sig enbart matfaktorn.",
+      "limit_sv": "Detta fastställer inte att varje förekomst i varje sammanhang innefattar samtliga åtta faktorer; DN 19 har en annan grammatisk konstruktion och ett offersammanhang."
+    },
+    {
+      "id": "no_total_fast_entailed",
+      "refs": [
+        "an3.70:2.8",
+        "an3.70:2.9",
+        "an3.70:2.10",
+        "an3.70:2.11",
+        "an3.70:2.12",
+        "an3.70:2.13"
+      ],
+      "conclusion": "The cowherd-type uposathika reflects on food eaten today and planned tomorrow; that uposatha is still described as evaṁ upavuttho. A total day-long absence of food cannot be inferred solely from the participial form.",
+      "limit": "The passage criticizes covetous thought. It does not erase the possibility of partial abstention, prescribe all meal times, or adjudicate DN19’s regimen.",
+      "conclusion_sv": "Utövaren av koherdens observans tänker på mat som ätits samma dag och planeras till nästa dag; denna uposatha beskrivs ändå som evaṁ upavuttho. En hel dags fullständiga avstående från mat kan inte härledas enbart ur participformen.",
+      "limit_sv": "Passagen kritiserar det begärsfyllda tänkandet. Den utesluter inte partiell avhållsamhet, föreskriver inte alla måltidstider och avgör inte matregeln i DN 19."
+    },
+    {
+      "id": "food_omission_explicit",
+      "refs": [
+        "an7.74:11.1"
+      ],
+      "conclusion": "A meal not eaten by an uposathika is expressly stated with bhattaṁ na bhuñjati in a list of obstacles/interruptions to meals.",
+      "limit": "This does not independently say how many meals are omitted, make the omission universal for every use of uposatha, or prove that DN19 has the same regimen.",
+      "conclusion_sv": "Att en uposathika inte äter en måltid anges uttryckligen genom bhattaṁ na bhuñjati i en lista över hinder eller avbrott för måltider.",
+      "limit_sv": "Detta anger inte självständigt hur många måltider som uteblir, gör inte uteblivet födointag universellt för varje användning av uposatha och bevisar inte att DN 19 har samma regel."
+    },
+    {
+      "id": "nominal_and_verbal_observance",
+      "refs": [
+        "snp2.14:26.4",
+        "snp2.14:27.3",
+        "snp2.14:28.1",
+        "snp2.14:28.2",
+        "snp2.14:29.1",
+        "dn30:1.4.1",
+        "dn30:2.13.1",
+        "dn30:2.13.2",
+        "sn29.3:1.3",
+        "sn29.3:2.6",
+        "sn10.5:2.1",
+        "sn10.5:2.2",
+        "sn10.5:2.4",
+        "sn10.5:3.1",
+        "sn10.5:3.2"
+      ],
+      "conclusion": "The inspected related forms are used in explicit observance frames: calendar/eight factors, ethical practice, or conduct/rebirth. Sn2.14 has both upavassuposathaṁ and upavutthuposatho. DN30 has uposathupavāse.",
+      "limit": "These are bounded contextual comparators, not an exhaustive semantic census, nor evidence that all narrative agents share a single food practice.",
+      "conclusion_sv": "De granskade besläktade formerna används i uttryckliga observansramar: kalender och åtta faktorer, etisk praktik eller handlande och återfödelse. Sn 2.14 har både upavassuposathaṁ och upavutthuposatho. DN 30 har uposathupavāse.",
+      "limit_sv": "Detta är avgränsade kontextjämförelser, inte en uttömmande betydelseinventering eller belägg för att alla gestalter i berättelserna följer samma matregel."
+    },
+    {
+      "id": "person_use",
+      "refs": [
+        "an10.23:5.3",
+        "an10.23:5.4",
+        "an10.23:5.5"
+      ],
+      "conclusion": "upavāsassa denotes a person alongside a slave, envisaging the household’s lack of prosperity. The household-dependent/resident sense belongs to this sentence; it is not an observance occurrence.",
+      "limit": "A person-denoting noun does not establish a bare-verb dwelling sense for DN19’s participle.",
+      "conclusion_sv": "upavāsassa betecknar en person vid sidan av en slav som föreställer sig uteblivet välstånd för hushållet. Betydelsen underordnad eller boende i hushållet hör till denna mening; den är ingen observansförekomst.",
+      "limit_sv": "Ett personbetecknande substantiv belägger inte en fristående verbal betydelse av vistelse för participet i DN 19."
+    },
+    {
+      "id": "proper_names",
+      "refs": [
+        "dn17:1.12.2",
+        "mn116:6.32"
+      ],
+      "conclusion": "The existing EBS proper-name exclusions remain necessary. Uposatha can be an elephant’s name or a paccekabuddha’s name. SN29.3, by contrast, explicitly has nāgas performing uposathaṁ upavasanti.",
+      "limit": "Similar-looking proper names such as Upavāna are not additional root attestations merely by spelling resemblance.",
+      "conclusion_sv": "EBS tidigare undantag för egennamn är fortsatt nödvändiga. Uposatha kan vara ett elefantnamn eller namnet på en paccekabuddha. SN 29.3 har däremot uttryckligen nāgor som genomför uposathaṁ upavasanti.",
+      "limit_sv": "Liknande egennamn som Upavāna är inte ytterligare rotbelägg enbart genom stavningslikhet."
+    },
+    {
+      "id": "dn19_bounded_implication",
+      "refs": [
+        "dn19:47.24",
+        "dn19:47.25",
+        "dn19:47.26",
+        "dn19:47.27",
+        "dn19:39.7",
+        "dn19:39.8",
+        "dn19:43.1",
+        "dn19:43.2"
+      ],
+      "conclusion": "An observance-related interpretation is contextually plausible for upavutthassa me in the intended-sacrifice verse. The selected Pāli comparators do not establish its exact ritual or diet. DN19 itself separately permits one food-bringer during the four-month retreat.",
+      "limit": "upavutthassa agrees with the speaker in genitive singular; the AN8.41 formula usually has nominative upavuttho agreeing with uposatho. The prose retreat and remembered verse must not automatically be collapsed into one food regimen. This task does not directly adjudicate the BHS form opavustasya.",
+      "conclusion_sv": "En observansanknuten tolkning är kontextuellt rimlig för upavutthassa me i versen om avsett offer. De utvalda pālijämförelserna fastställer inte dess exakta ritual eller matregel. DN 19 tillåter separat en person att komma med mat under fyramånadersperioden i avskildhet.",
+      "limit_sv": "upavutthassa kongruerar med talaren i genitiv singular; AN 8.41-formeln har däremot upavuttho i nominativ kongruerande med uposatho. Prosans avskildhet och den erinrade versen får inte automatiskt slås samman till en enda matregel. Denna uppgift avgör inte direkt den buddhistiska sanskritformen opavustasya."
+    }
+  ],
+  "pali_exact_focal_segments": [
+    {
+      "ref": "an8.41:2.1",
+      "file": "an/an8/an8.41_root-pli-ms.json",
+      "scope": "core",
+      "original": "“Aṭṭhaṅgasamannāgato, bhikkhave, uposatho upavuttho mahapphalo hoti mahānisaṁso mahājutiko mahāvipphāro. "
+    },
+    {
+      "ref": "an8.41:2.2",
+      "file": "an/an8/an8.41_root-pli-ms.json",
+      "scope": "core",
+      "original": "Kathaṁ upavuttho ca, bhikkhave, aṭṭhaṅgasamannāgato uposatho mahapphalo hoti mahānisaṁso mahājutiko mahāvipphāro? "
+    },
+    {
+      "ref": "an8.41:2.6",
+      "file": "an/an8/an8.41_root-pli-ms.json",
+      "scope": "core",
+      "original": "Imināpaṅgena arahataṁ anukaromi, uposatho ca me upavuttho bhavissatī’ti. "
+    },
+    {
+      "ref": "an8.41:3.3",
+      "file": "an/an8/an8.41_root-pli-ms.json",
+      "scope": "core",
+      "original": "Imināpaṅgena arahataṁ anukaromi, uposatho ca me upavuttho bhavissatī’ti. "
+    },
+    {
+      "ref": "an8.41:4.3",
+      "file": "an/an8/an8.41_root-pli-ms.json",
+      "scope": "core",
+      "original": "Imināpaṅgena arahataṁ anukaromi, uposatho ca me upavuttho bhavissatī’ti. "
+    },
+    {
+      "ref": "an8.41:5.3",
+      "file": "an/an8/an8.41_root-pli-ms.json",
+      "scope": "core",
+      "original": "Imināpaṅgena arahataṁ anukaromi, uposatho ca me upavuttho bhavissatī’ti. "
+    },
+    {
+      "ref": "an8.41:6.3",
+      "file": "an/an8/an8.41_root-pli-ms.json",
+      "scope": "core",
+      "original": "Imināpaṅgena arahataṁ anukaromi, uposatho ca me upavuttho bhavissatī’ti. "
+    },
+    {
+      "ref": "an8.41:7.1",
+      "file": "an/an8/an8.41_root-pli-ms.json",
+      "scope": "core",
+      "original": "‘Yāvajīvaṁ arahanto ekabhattikā rattūparatā viratā vikālabhojanā. "
+    },
+    {
+      "ref": "an8.41:7.2",
+      "file": "an/an8/an8.41_root-pli-ms.json",
+      "scope": "core",
+      "original": "Ahampajja imañca rattiṁ imañca divasaṁ ekabhattiko rattūparato virato vikālabhojanā. "
+    },
+    {
+      "ref": "an8.41:7.3",
+      "file": "an/an8/an8.41_root-pli-ms.json",
+      "scope": "core",
+      "original": "Imināpaṅgena arahataṁ anukaromi, uposatho ca me upavuttho bhavissatī’ti. "
+    },
+    {
+      "ref": "an8.41:8.3",
+      "file": "an/an8/an8.41_root-pli-ms.json",
+      "scope": "core",
+      "original": "Imināpaṅgena arahataṁ anukaromi, uposatho ca me upavuttho bhavissatī’ti. "
+    },
+    {
+      "ref": "an8.41:9.3",
+      "file": "an/an8/an8.41_root-pli-ms.json",
+      "scope": "core",
+      "original": "Imināpaṅgena arahataṁ anukaromi, uposatho ca me upavuttho bhavissatī’ti. "
+    },
+    {
+      "ref": "an3.70:2.8",
+      "file": "an/an3/an3.70_root-pli-ms.json",
+      "scope": "core",
+      "original": "evamevaṁ kho, visākhe, idhekacco uposathiko iti paṭisañcikkhati: "
+    },
+    {
+      "ref": "an3.70:2.9",
+      "file": "an/an3/an3.70_root-pli-ms.json",
+      "scope": "core",
+      "original": "‘ahaṁ khvajja idañcidañca khādanīyaṁ khādiṁ, idañcidañca bhojanīyaṁ bhuñjiṁ; "
+    },
+    {
+      "ref": "an3.70:2.10",
+      "file": "an/an3/an3.70_root-pli-ms.json",
+      "scope": "core",
+      "original": "sve dānāhaṁ idañcidañca khādanīyaṁ khādissāmi, idañcidañca bhojanīyaṁ bhuñjissāmī’ti. "
+    },
+    {
+      "ref": "an3.70:2.11",
+      "file": "an/an3/an3.70_root-pli-ms.json",
+      "scope": "core",
+      "original": "So tena abhijjhāsahagatena cetasā divasaṁ atināmeti. "
+    },
+    {
+      "ref": "an3.70:2.12",
+      "file": "an/an3/an3.70_root-pli-ms.json",
+      "scope": "core",
+      "original": "Evaṁ kho, visākhe, gopālakuposatho hoti. "
+    },
+    {
+      "ref": "an3.70:2.13",
+      "file": "an/an3/an3.70_root-pli-ms.json",
+      "scope": "core",
+      "original": "Evaṁ upavuttho kho, visākhe, gopālakuposatho na mahapphalo hoti na mahānisaṁso na mahājutiko na mahāvipphāro. "
+    },
+    {
+      "ref": "an7.74:11.1",
+      "file": "an/an7/an7.74_root-pli-ms.json",
+      "scope": "core",
+      "original": "Tatrime bhattantarāyā kapimiddhopi bhattaṁ na bhuñjati, dukkhitopi bhattaṁ na bhuñjati, byādhitopi bhattaṁ na bhuñjati, uposathikopi bhattaṁ na bhuñjati, alābhakenapi bhattaṁ na bhuñjati. "
+    },
+    {
+      "ref": "snp2.14:26.4",
+      "file": "kn/snp/vagga2/snp2.14_root-pli-ms.json",
+      "scope": "core",
+      "original": "Rattiṁ na bhuñjeyya vikālabhojanaṁ. "
+    },
+    {
+      "ref": "snp2.14:27.3",
+      "file": "kn/snp/vagga2/snp2.14_root-pli-ms.json",
+      "scope": "core",
+      "original": "Etañhi aṭṭhaṅgikamāhuposathaṁ, "
+    },
+    {
+      "ref": "snp2.14:28.1",
+      "file": "kn/snp/vagga2/snp2.14_root-pli-ms.json",
+      "scope": "core",
+      "original": "Tato ca pakkhassupavassuposathaṁ, "
+    },
+    {
+      "ref": "snp2.14:28.2",
+      "file": "kn/snp/vagga2/snp2.14_root-pli-ms.json",
+      "scope": "core",
+      "original": "Cātuddasiṁ pañcadasiñca aṭṭhamiṁ; "
+    },
+    {
+      "ref": "snp2.14:29.1",
+      "file": "kn/snp/vagga2/snp2.14_root-pli-ms.json",
+      "scope": "core",
+      "original": "Tato ca pāto upavutthuposatho, "
+    },
+    {
+      "ref": "dn30:1.4.1",
+      "file": "dn/dn30_root-pli-ms.json",
+      "scope": "core",
+      "original": "Yampi, bhikkhave, tathāgato purimaṁ jātiṁ purimaṁ bhavaṁ purimaṁ niketaṁ pubbe manussabhūto samāno daḷhasamādāno ahosi kusalesu dhammesu, avatthitasamādāno kāyasucarite vacīsucarite manosucarite dānasaṁvibhāge sīlasamādāne uposathupavāse matteyyatāya petteyyatāya sāmaññatāya brahmaññatāya kule jeṭṭhāpacāyitāya aññataraññataresu ca adhikusalesu dhammesu. "
+    },
+    {
+      "ref": "dn30:2.13.1",
+      "file": "dn/dn30_root-pli-ms.json",
+      "scope": "core",
+      "original": "“Yampi, bhikkhave, tathāgato purimaṁ jātiṁ purimaṁ bhavaṁ purimaṁ niketaṁ pubbe manussabhūto samāno "
+    },
+    {
+      "ref": "dn30:2.13.2",
+      "file": "dn/dn30_root-pli-ms.json",
+      "scope": "core",
+      "original": "bahujanapubbaṅgamo ahosi kusalesu dhammesu bahujanapāmokkho kāyasucarite vacīsucarite manosucarite dānasaṁvibhāge sīlasamādāne uposathupavāse matteyyatāya petteyyatāya sāmaññatāya brahmaññatāya kule jeṭṭhāpacāyitāya aññataraññataresu ca adhikusalesu dhammesu. "
+    },
+    {
+      "ref": "sn29.3:1.3",
+      "file": "sn/sn29/sn29.3_root-pli-ms.json",
+      "scope": "core",
+      "original": "“ko nu kho, bhante, hetu, ko paccayo, yena m’idhekacce aṇḍajā nāgā uposathaṁ upavasanti vossaṭṭhakāyā ca bhavantī”ti? "
+    },
+    {
+      "ref": "sn29.3:2.6",
+      "file": "sn/sn29/sn29.3_root-pli-ms.json",
+      "scope": "core",
+      "original": "Ayaṁ kho, bhikkhu, hetu, ayaṁ paccayo, yena m’idhekacce aṇḍajā nāgā uposathaṁ upavasanti vossaṭṭhakāyā ca bhavantī”ti. "
+    },
+    {
+      "ref": "sn10.5:2.1",
+      "file": "sn/sn10/sn10.5_root-pli-ms.json",
+      "scope": "core",
+      "original": "“Cātuddasiṁ pañcadasiṁ, "
+    },
+    {
+      "ref": "sn10.5:2.2",
+      "file": "sn/sn10/sn10.5_root-pli-ms.json",
+      "scope": "core",
+      "original": "yā ca pakkhassa aṭṭhamī; "
+    },
+    {
+      "ref": "sn10.5:2.4",
+      "file": "sn/sn10/sn10.5_root-pli-ms.json",
+      "scope": "core",
+      "original": "aṭṭhaṅgasusamāgataṁ. "
+    },
+    {
+      "ref": "sn10.5:3.1",
+      "file": "sn/sn10/sn10.5_root-pli-ms.json",
+      "scope": "core",
+      "original": "Uposathaṁ upavasanti, "
+    },
+    {
+      "ref": "sn10.5:3.2",
+      "file": "sn/sn10/sn10.5_root-pli-ms.json",
+      "scope": "core",
+      "original": "brahmacariyaṁ caranti ye; "
+    },
+    {
+      "ref": "an10.23:5.3",
+      "file": "an/an10/an10.23_root-pli-ms.json",
+      "scope": "core",
+      "original": "Idha, bhikkhave, ijjhati gahapatissa vā gahapatiputtassa vā dhanena vā dhaññena vā rajatena vā jātarūpena vā. "
+    },
+    {
+      "ref": "an10.23:5.4",
+      "file": "an/an10/an10.23_root-pli-ms.json",
+      "scope": "core",
+      "original": "Tatrāññatarassa dāsassa vā upavāsassa vā evaṁ hoti: "
+    },
+    {
+      "ref": "an10.23:5.5",
+      "file": "an/an10/an10.23_root-pli-ms.json",
+      "scope": "core",
+      "original": "‘aho vatimassa gahapatissa vā gahapatiputtassa vā na ijjheyya dhanena vā dhaññena vā rajatena vā jātarūpena vā’ti. "
+    },
+    {
+      "ref": "dn17:1.12.2",
+      "file": "dn/dn17_root-pli-ms.json",
+      "scope": "core",
+      "original": "sabbaseto sattappatiṭṭho iddhimā vehāsaṅgamo uposatho nāma nāgarājā. "
+    },
+    {
+      "ref": "mn116:6.32",
+      "file": "mn/mn116_root-pli-ms.json",
+      "scope": "core",
+      "original": "Uposatho sundaro saccanāmo. "
+    },
+    {
+      "ref": "dn19:47.24",
+      "file": "dn/dn19_root-pli-ms.json",
+      "scope": "core",
+      "original": "“Upavutthassa me pubbe, "
+    },
+    {
+      "ref": "dn19:47.25",
+      "file": "dn/dn19_root-pli-ms.json",
+      "scope": "core",
+      "original": "yiṭṭhukāmassa me sato; "
+    },
+    {
+      "ref": "dn19:47.26",
+      "file": "dn/dn19_root-pli-ms.json",
+      "scope": "core",
+      "original": "Aggi pajjalito āsi, "
+    },
+    {
+      "ref": "dn19:47.27",
+      "file": "dn/dn19_root-pli-ms.json",
+      "scope": "core",
+      "original": "kusapattaparitthato. "
+    },
+    {
+      "ref": "dn19:39.7",
+      "file": "dn/dn19_root-pli-ms.json",
+      "scope": "core",
+      "original": "Icchāmahaṁ, bho, vassike cattāro māse paṭisallīyituṁ, karuṇaṁ jhānaṁ jhāyituṁ; "
+    },
+    {
+      "ref": "dn19:39.8",
+      "file": "dn/dn19_root-pli-ms.json",
+      "scope": "core",
+      "original": "namhi kenaci upasaṅkamitabbo aññatra ekena bhattābhihārenā”ti. "
+    },
+    {
+      "ref": "dn19:43.1",
+      "file": "dn/dn19_root-pli-ms.json",
+      "scope": "core",
+      "original": "Atha kho, bho, mahāgovindo brāhmaṇo puratthimena nagarassa navaṁ sandhāgāraṁ kārāpetvā vassike cattāro māse paṭisallīyi, karuṇaṁ jhānaṁ jhāyi; "
+    },
+    {
+      "ref": "dn19:43.2",
+      "file": "dn/dn19_root-pli-ms.json",
+      "scope": "core",
+      "original": "nāssudha koci upasaṅkamati aññatra ekena bhattābhihārena. "
+    }
+  ],
+  "dictionary_caution": {
+    "sources": [
+      "pali/vocabulary/data/cards-10.json",
+      "pali/vocabulary/data/cards-11.json",
+      "assets/dpd-fallback/75.json"
+    ],
+    "version": "Retained DPD-derived vocabulary v0.4.20261124",
+    "en": "The upavuttha entry uses DN 19 itself as its example. Its observance/retreat gloss is not independent primary confirmation of the target verse. AN 10.23 confirms a person-denoting upavāsa in a household comparison; it does not supply a bare-verb dwelling comparator for DN 19.",
+    "sv": "Uppslaget upavuttha använder DN 19 självt som exempel. Dess glosa om observans eller avskildhet är inte oberoende primärbelägg för målversen. AN 10.23 bekräftar ett personbetecknande upavāsa i en hushållsjämförelse; det ger inte ett jämförbart fristående verb för vistelse i DN 19."
+  },
+  "tibetan_source": {
+    "id": "d1-bhaisajyavastu-mahagovinda",
+    "carrier": "Mūlasarvāstivāda Vinaya, Bhaiṣajyavastu, D 1 / Toh 1-6, Derge Kangyur vol. 2 (Kha)",
+    "repository": "Esukhia/derge-kangyur",
+    "revision": "a582cf471b7c85a101035071078032f106a8e536",
+    "path": "text/002_འདུལ་བ།_ཁ.txt",
+    "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/002_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BC%8D_%E0%BD%81.txt",
+    "source_git_blob_reported": "4be6c8a2f8a6e8e2066db45849e0573e16bea3b3",
+    "retrieved_range": "Kha265b.3–273a.3",
+    "retrieved_source_lines": [
+      4227,
+      4347
+    ],
+    "bounded_excerpt_sha256": "c6e0d3805f164026dfe837f1cec8cd3a9dc8e2d1299d6b7d574575325a4902ae",
+    "bounded_excerpt_bytes": 71075,
+    "checksum_scope": "The SHA256 applies to the exact returned 121-line UTF-8 excerpt, not to the full volume. The Git blob SHA was reported for the source file by the GitHub connector.",
+    "source_kind": "Pinned electronic Tibetan Derge transcription; not manuscript or xylograph photographs."
+  },
+  "tibetan_actual_reading": {
+    "new_read_ranges": [
+      {
+        "folio": "Kha265b.3–265b.7",
+        "source_lines": [
+          4227,
+          4231
+        ],
+        "purpose": "Opening narrative frame and character names. The new story begins within265b.3 after the preceding story’s closing phrase."
+      },
+      {
+        "folio": "Kha268b.4–269a.7",
+        "source_lines": [
+          4276,
+          4287
+        ],
+        "purpose": "Brahmin’s reflection and request for a four-month secluded compassion retreat."
+      },
+      {
+        "folio": "Kha269b.1–270a.7",
+        "source_lines": [
+          4289,
+          4303
+        ],
+        "purpose": "Retreat timing, Brahmā’s arrival and the complete local question-and-answer sequence leading to renunciation."
+      },
+      {
+        "folio": "Kha270b.1–271a.7",
+        "source_lines": [
+          4305,
+          4319
+        ],
+        "purpose": "Renunciation decision, Brahmā’s departure, complete Reṇu dialogue and following transition/initial exchange with the six rulers."
+      },
+      {
+        "folio": "Kha273a.2–273a.3",
+        "source_lines": [
+          4346,
+          4347
+        ],
+        "purpose": "Identity and limited preparatory conclusion; the next question begins later in273a.3."
+      }
+    ],
+    "complete_focal_exchange": {
+      "folio": "Kha270b.3–271a.2",
+      "source_lines": [
+        4307,
+        4314
+      ],
+      "scope": "Reṇu’s arrival after the four months, the reciprocal verse exchange and its closing permission, up to the transition to the six rulers."
+    },
+    "not_claimed": [
+      "New complete Bhaiṣajyavastu reading",
+      "New complete reading of all121 retrieved lines",
+      "Manuscript-image collation",
+      "Second Tibetan-edition collation",
+      "Independent original Indic reconstruction"
+    ],
+    "previous_work_reused": "The earlier EBS report had already retrieved this bounded narrative and inspected selected meditation/frame/ending loci. Its source identity and broader setting are reused, but the present Reṇu lexical/calendar comparison is a new bounded original reading. That previous record is not reclassified as a complete new work review."
+  },
+  "tibetan_selected_excerpt": {
+    "locus": "Kha270b.6–7, source lines4310–4311",
+    "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/002_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BC%8D_%E0%BD%81.txt#L4310-L4311",
+    "speaker": "The brahmin Govinda / gnag lhas skyes, answering King Reṇu / rdul phran, within the Buddha’s retrospective narration to a king.",
+    "original": "སྙིང་རྗེ་ཡི་ནི་གནས་པ་ཡིས། །རབ་དབེན་བསམ་གཏན་བྱེད་པ་ན། །དེ་ནས་ཚངས་པ་མདུན་དུ་འོངས། །ཐ་དད་ཕྱོགས་ནི་སྣང་བར་བྱས། །བདག་གིས་དེ་ཡི་ཚིག་ཐོས་ནས། །ཁྱིམ་གྱི་གཞི་ལ་མི་སྤྲོའོ། །",
+    "wylie": "snying rje yi ni gnas pa yis / rab dben bsam gtan byed pa na / de nas tshangs pa mdun du 'ongs / tha dad phyogs ni snang bar byas / bdag gis de yi tshig thos nas / khyim gyi gzhi la mi spro'o /",
+    "study_rendering": {
+      "en": "As I dwelt in compassion and meditated in deep seclusion, Brahmā came before me and lit up the different directions. Having heard his words, I find no delight in household life.",
+      "sv": "När jag mediterade i djup avskildhet och vistades i medkänsla kom Brahmā inför mig och lyste upp de olika riktningarna. Efter att ha hört hans ord finner jag ingen glädje i hushållslivet."
+    },
+    "translation_credit": "EBS study translation; direct from this Tibetan passage, not a reuse or paraphrase of a published modern translation.",
+    "normalization": "Folio markers and the line break inside the verse were removed for the selected excerpt; Tibetan letters and source punctuation are otherwise preserved. Wylie is an accompanying reading aid, not source-file spelling.",
+    "translation_limits": "The rendering is a bounded internal study rendering, not independent specialist review. bsam gtan is rendered meditation here; no numbered jhāna stage is supplied. gnas pa is contextual abiding/dwelling, not converted into fasting."
+  },
+  "tibetan_findings": [
+    {
+      "id": "seclusion-and-compassion",
+      "loci": [
+        "Kha269a.1–3",
+        "Kha269b.1–2",
+        "Kha270b.6–7"
+      ],
+      "original_forms": [
+        "དབེན་པར་",
+        "སྙིང་རྗེའི་བསམ་གཏན་",
+        "སྙིང་རྗེ་ཡི་ནི་གནས་པ་ཡིས།",
+        "རབ་དབེན་བསམ་གཏན་བྱེད་པ་ན།"
+      ],
+      "finding": {
+        "en": "The prose repeatedly describes dwelling in seclusion with compassion meditation. The Reṇu verse recalls that same setting using abiding in compassion and deeply secluded meditation. These are positive wording observations, not merely a failed keyword search.",
+        "sv": "Prosan beskriver upprepade gånger vistelse i avskildhet med medkänslemeditation. Reṇu-versen erinrar om samma sammanhang genom vistelse i medkänsla och meditation i djup avskildhet. Detta är positiva iakttagelser av ordalydelsen, inte bara en misslyckad nyckelordssökning."
+      },
+      "limit": {
+        "en": "Neither the generic dwelling word nor the seclusion expression independently defines the Pāli cognate; the original Indic wording of this Tibetan version has not been recovered.",
+        "sv": "Varken det allmänna ordet för vistelse eller avskildhetsuttrycket definierar oberoende den besläktade pāliformen; denna tibetanska versions indiska originalordalydelse har inte återvunnits."
+      }
+    },
+    {
+      "id": "ritual-and-observance-limit",
+      "loci": [
+        "Kha269a.1–270b.7"
+      ],
+      "finding": {
+        "en": "The inspected retreat-and-encounter account leads from compassion meditation and concern over Brahmā’s non-arrival to his arrival and illuminating presence. The matched Reṇu reply contains no explicit fasting or observance expression, sacrificial intention, fire or grass passage. No lunar observance date is stated in this inspected account.",
+        "sv": "Den granskade berättelsen om avskildheten och mötet går från medkänslemeditation och oro över att Brahmā inte kommit till hans ankomst och ljusfyllda närvaro. Den motsvarande repliken till Reṇu innehåller inget uttryckligt faste- eller observansuttryck, offersyfte eller avsnitt om eld och gräs. Inget datum för månobservans anges i denna granskade berättelse."
+      },
+      "limit": {
+        "en": "This is a statement about the inspected received Tibetan passages, not every Bhaiṣajyavastu edition or the entire Vinaya. It does not prove which earlier wording existed, that a rite was historically absent, or that translators deliberately removed one.",
+        "sv": "Detta gäller de granskade bevarade tibetanska passagerna, inte varje Bhaiṣajyavastuedition eller hela Vinaya. Det bevisar inte vilken tidigare ordalydelse som fanns, att en ritual historiskt saknades eller att översättare medvetet avlägsnade en sådan."
+      }
+    },
+    {
+      "id": "relative-retreat-timing",
+      "loci": [
+        "Kha269b.2–5",
+        "Kha270b.3–4"
+      ],
+      "original_timing": "དབྱར་གྱི་ཟླ་བ་བཞིར་ཞག་གཅིག་གིས་མ་ལོན་པ་",
+      "finding": {
+        "en": "At269b.2 the brahmin reflects when the four summer months are one day short of completion; Brahmā then appears. At269b.5 the brahmin notices the illumination in the latter part of the night. At270b.3 the four months have elapsed when Reṇu visits. These are relative narrative times, not an explicit fifteenth-day/full-moon or poṣadha calendar notice.",
+        "sv": "Vid269b.2 tänker brahminen efter när en dag återstår av de fyra sommarmånaderna; därefter visar sig Brahmā. Vid269b.5 ser brahminen ljuset under nattens senare del. Vid270b.3 har de fyra månaderna gått när Reṇu kommer på besök. Detta är relativa tider i berättelsen, inte en uttrycklig kalenderuppgift om femtonde dagen, fullmåne eller poṣadha."
+      },
+      "limit": {
+        "en": "Do not replace this timing with T 8 or Mahāvastu’s explicit calendar notice, or with DN 19’s outer pavāraṇā frame. No inference of continuous fasting follows from the retreat duration.",
+        "sv": "Ersätt inte denna tidsangivelse med T 8:s eller Mahāvastus uttryckliga kalenderuppgift eller med DN 19:s yttre pavāraṇāram. Avskildhetens längd ger ingen slutsats om oavbruten fasta."
+      }
+    },
+    {
+      "id": "frame-and-source-role",
+      "loci": [
+        "Kha265b.3–4",
+        "Kha270b.3–271a.2",
+        "Kha273a.2–3"
+      ],
+      "finding": {
+        "en": "The checked opening addresses a king and introduces the Buddha’s earlier bodhisattva activity. The Reṇu exchange remains inside that third-person former-life account; it has no local Pañcaśikha-to-Buddha narrator transition. The closing identifies the former teacher as the Buddha and explicitly limits the activity to a cause, condition and accumulation for unsurpassed awakening, rather than its attainment.",
+        "sv": "Den kontrollerade inledningen riktar sig till en kung och presenterar Buddhans tidigare bodhisattvaverksamhet. Reṇusamtalet ligger kvar inom denna tredjepersonsberättelse om ett tidigare liv; det har ingen lokal berättarövergång från Pañcaśikha till Buddhan. Avslutningen identifierar den tidigare läraren som Buddhan och begränsar uttryckligen verksamheten till orsak, betingelse och samling inför oöverträffat uppvaknande, snarare än dess uppnående."
+      },
+      "limit": {
+        "en": "The Vinaya-hosted narrative is a related passage-level comparative witness. Its stratum’s date and historical independence are not established here; neither the whole carrier nor its bodhisattva framing is promoted into an early-sūtra definition.",
+        "sv": "Den Vinaya-infogade berättelsen är ett besläktat jämförelsevittne på passagenivå. Skiktets ålder och historiska oberoende fastställs inte här; varken hela det bärande verket eller dess bodhisattvaram upphöjs till en definition i de tidiga sūtrorna."
+      }
+    }
+  ],
+  "ebs_first_and_retrieval_scope": {
+    "prior_record": "_maintainers/jhana/mahagovinda-fragments-review-20261227.md",
+    "en": "EBS already identified the exact Tibetan revision and passage, but the available source cache did not retain the original. The gateway had no indexed body for toh1-6. Only the previously cited pinned excerpt was retrieved, after the source gap was disclosed. Retrieval scope is wider than actual reading scope; the excerpt hash does not describe the whole volume.",
+    "sv": "EBS hade redan identifierat den exakta tibetanska versionen och passagen, men den tillgängliga källcachen innehöll inte originalet. Källverktyget saknade en indexerad text för toh1-6. Endast det tidigare citerade versionsbundna utdraget hämtades, efter att källuckan hade redovisats. Hämtningsomfattningen är större än den faktiska läsomfattningen; utdragets kontrollsumma avser inte hela volymen."
+  },
+  "sanskrit_access_check": {
+    "status": "no-new-original-reading",
+    "catalogue_group_uid": "sht-sutta55",
+    "reported_manuscript_number": "SHT 1161",
+    "catalogue_relations": [
+      "an3.37-38",
+      "ea24.6",
+      "sa-2.46",
+      "sa1117"
+    ],
+    "parallel_archive": "parallel-corpus-v1-3266c5d45ad2da61f9cc",
+    "en": "The EBS catalogue still supplies no original document or exact edition/page locator for this reported manuscript lead. The group UID and manuscript number are distinct. A mechanical search of 968 retained Sanskrit rows and the held Marciniak III text layer produced no new relevant original beyond the already reviewed Mahāvastu passage. This is a bounded access result, not a Sanskrit-wide absence or hapax claim. Other fragments’ edition inspections cannot be transferred to SHT 1161.",
+    "sv": "EBS-katalogen ger fortfarande ingen originaltext eller exakt editions- och sidhänvisning för denna rapporterade manuskriptledtråd. Gruppens ID och manuskriptnumret är skilda. En mekanisk sökning i 968 lagrade sanskritrader och den befintliga Marciniak III-filens textskikt gav inget nytt relevant original utöver den redan granskade Mahāvastupassagen. Detta är ett avgränsat åtkomstresultat, inte ett påstående om frånvaro eller en enda förekomst i hela sanskritmaterialet. Editionsgranskningar av andra fragment kan inte överföras till SHT 1161."
+  },
+  "reused_reviews": [
+    "study/uposatha/lexical-review-2026-12-29.json",
+    "study/uposatha/mahagovinda-review-2026-12-29.json",
+    "study/uposatha/context-reviews.json",
+    "_maintainers/jhana/mahagovinda-fragments-review-20261227.md",
+    "_maintainers/jhana/mahagovinda-sanskrit-review-20261227.md"
+  ],
+  "reader_pages": [
+    "study/uposatha/article.html#lexical-parallel-limits",
+    "study/uposatha/article.html#tibetan-renu-reader",
+    "study/uposatha/research.html#observance-verb-and-food",
+    "study/uposatha/research.html#mahagovinda-tibetan-reply",
+    "study/uposatha/sources.html#tibetan-mahagovinda-comparison"
+  ],
+  "remaining_questions": [
+    {
+      "en": "Which independently preserved context fixes the exact ritual and food regimen intended in DN 19 / Mahāvastu, rather than only its broad observance connection?",
+      "sv": "Vilket självständigt bevarat sammanhang fastställer den exakta ritualen och matregeln i DN 19 / Mahāvastu, snarare än enbart dess breda anknytning till observans?"
+    },
+    {
+      "en": "What are the exact edition and surviving original lines of manuscript SHT 1161? Catalogue relationships alone do not supply a lexical counterpart.",
+      "sv": "Vilken är den exakta editionen och vilka originalrader är bevarade i manuskript SHT 1161? Katalogrelationer ger inte ensamma någon ordmotsvarighet."
+    },
+    {
+      "en": "Further Tibetan editions, the original of Toh333, historical strata and complete multilingual coverage remain open. No reconstructed Indic original, automatic dating of the carrier or numbered-jhāna identity follows from the present comparison.",
+      "sv": "Ytterligare tibetanska editioner, originalet till Toh333, historiska skikt och fullständig flerspråkig täckning förblir öppna. Inget rekonstruerat indiskt original, ingen automatisk datering av det bärande verket eller identitet med ett numrerat jhānastadium följer av denna jämförelse."
+    }
+  ]
+}
