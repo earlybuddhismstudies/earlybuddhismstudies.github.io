@@ -11,8 +11,8 @@
   },
   "research": {
     "status": "partial",
-    "scope": "Bounded original-language comparison of SN 22.47, SĀ 45, SĀ 63, SN 22.81 and MN 148; synthesis of existing EBS studies on conduct, mindfulness, conditionality and the threefold training. Additional bounded contextual reading of MN 19, MN 125, AN 5.26, AN 10.2 and SN 46.3; reuse of prior comparative dossiers, not a new complete review of non-Pāli witnesses. Further direct contextual review of SN 36.7–8/SĀ 1028–29, SN 47.40, SN 47.42/SĀ 609, AN 6.10/SĀ 931, AN 11.12, AN 5.57 and MN 2. Further original-language checkpoint: AN 2.11–13/SĀ 661–663, SĀ 281, SĀ 698, MN 78/MĀ 179, AN 4.14/SĀ 879, MN 10/DN 22/MĀ 98/EĀ 12.1, MN 117/MĀ 189; Anālayo, Comparative Study, vol. I pp. 425–429 and vol. II pp. 660–662. Tibetan MN 117 comparison reused from earlier dossier and scholarship; new direct retrieval unavailable. Historical-context checkpoint: original-language MN 141/MĀ 31/T 32/EĀ 27.1 (and Anālayo vol. II pp. 802–810), MN 20/MĀ 101, SN 22.5/SĀ 65, SN 22.102/SĀ 270, SN 12.61–62/SĀ 289–290, AN 3.47, MN 10/DN 22. Reception history: direct Ps 3.8, bounded Ps 1.3 and Ps 1.9, and Sujato A History of Mindfulness pp. 300–303, 326–335, 337–339. Later works are not evidence of Buddha's own teaching.",
-    "limitations": "Historical hypothesis unproven; full witness inventory, collation, chronological argument, source review, unique illustration and desktop/mobile review pending. Reception-history dating and independent Abhidhamma/commentarial collation remain incomplete; Paṭisambhidāmagga feelings-list discrepancy with Sujato requires edition collation.",
+    "scope": "Bounded original-language comparison of SN 22.47, SĀ 45, SĀ 63, SN 22.81 and MN 148; synthesis of existing EBS studies on conduct, mindfulness, conditionality and the threefold training. Additional bounded contextual reading of MN 19, MN 125, AN 5.26, AN 10.2 and SN 46.3; reuse of prior comparative dossiers, not a new complete review of non-Pāli witnesses. Further direct contextual review of SN 36.7–8/SĀ 1028–29, SN 47.40, SN 47.42/SĀ 609, AN 6.10/SĀ 931, AN 11.12, AN 5.57 and MN 2. Further original-language checkpoint: AN 2.11–13/SĀ 661–663, SĀ 281, SĀ 698, MN 78/MĀ 179, AN 4.14/SĀ 879, MN 10/DN 22/MĀ 98/EĀ 12.1, MN 117/MĀ 189; Anālayo, Comparative Study, vol. I pp. 425–429 and vol. II pp. 660–662. Tibetan MN 117 comparison reused from earlier dossier and scholarship; new direct retrieval unavailable. Historical-context checkpoint: original-language MN 141/MĀ 31/T 32/EĀ 27.1 (and Anālayo vol. II pp. 802–810), MN 20/MĀ 101, SN 22.5/SĀ 65, SN 22.102/SĀ 270, SN 12.61–62/SĀ 289–290, AN 3.47, MN 10/DN 22. Reception history: direct Ps 3.8, bounded Ps 1.3 and Ps 1.9, and Sujato A History of Mindfulness pp. 300–303, 326–335, 337–339. Later works are not evidence of Buddha's own teaching. Reception-history checkpoint: full Vb 7 and Dharmaskandha T 1537 chapter 9 (T26 475c24–479b23); direct SN 22.122/SĀ 259; Sujato pp. 253–271, 326–332. Later scholastic witnesses are analyzed historically, not as early doctrine.",
+    "limitations": "Historical hypothesis unproven; full witness inventory, collation, chronological argument, source review, unique illustration and desktop/mobile review pending. Reception-history dating and independent Abhidhamma/commentarial collation remain incomplete beyond Vb 7 and Dharmaskandha chapter 9; Śāriputrābhidharma and commentarial checks pending; Paṭisambhidāmagga feelings-list discrepancy with Sujato requires edition collation.",
     "primary_sources": [
       "https://suttacentral.net/sn46.6",
       "https://suttacentral.net/sa281",
@@ -92,7 +92,14 @@
       "https://suttacentral.net/an3.47",
       "https://suttacentral.net/ps3.8",
       "https://suttacentral.net/ps1.3",
-      "https://suttacentral.net/ps1.9"
+      "https://suttacentral.net/ps1.9",
+      "https://suttacentral.net/vb7",
+      "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/abhidhamma/vb/vb7_root-pli-ms.json",
+      "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T26/T26n1537.xml",
+      "https://suttacentral.net/sn22.122",
+      "https://suttacentral.net/sa259",
+      "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn22/sn22.122_root-pli-ms.json",
+      "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa259.html"
     ]
   },
   "sections": [
@@ -155,6 +162,11 @@
       "id": "historical-specialization",
       "title": "From discourse to scholastic systematization",
       "source": "_page_requests/from-contemplation-to-meditation-technique/historical-specialization.fragment"
+    },
+    {
+      "id": "abhidhamma-reception",
+      "title": "Three expository modes and the mapping of contemplative lists",
+      "source": "_page_requests/from-contemplation-to-meditation-technique/abhidhamma-reception.fragment"
     },
     {
       "id": "historical-test",
