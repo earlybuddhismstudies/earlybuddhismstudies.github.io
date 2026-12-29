@@ -13,12 +13,13 @@
     "resembling": 169
   },
   "status_counts": {
-    "open": 1078,
+    "open": 1070,
     "full-received-bodies-reviewed": 26,
     "locator-mismatch-reviewed": 5,
     "reused-complete-ebs-review": 5,
-    "exact-connected-passages-reviewed": 17,
-    "related-full-bodies-reviewed": 23
+    "exact-connected-passages-reviewed": 24,
+    "related-full-bodies-reviewed": 23,
+    "fragment-body-reviewed": 1
   },
   "seed_ids": [
     "an10.46",
@@ -441,7 +442,12 @@
       "iti106",
       "sn7.19",
       "an8.49",
-      "an8.50"
+      "an8.50",
+      "an4.17",
+      "an4.18",
+      "an4.19",
+      "an4.64",
+      "an4.40"
     ],
     "pali_targeted": [
       "dn33:2.2.110–119",
@@ -449,7 +455,8 @@
       "mn94:5.1–6.3 (selected dialogue)",
       "dn33:1.11.190–191 (four bases of cohesion; not full DN33 review)",
       "ja532:87–92 (shared verse blocks only; Jātaka verse carrier, not independently recited lay discourse)",
-      "dn31:34.21–34 (verse rechecked; DN31 already counted)"
+      "dn31:34.21–34 (verse rechecked; DN31 already counted)",
+      "ja443:12.1–13.4 (shared moon simile only)"
     ],
     "chinese_edition": "sc-data 9bb38e61575182ffecc36158a3a49655cdc4a6c5 received Taisho text; T65 directly from EBS pinned CBETA 7a838f655fbcc8232caccf9c155857e658452779 XML T/T01/T01n0065.xml",
     "chinese_full": [
@@ -486,11 +493,13 @@
       "ea-2.6",
       "t65",
       "sa668",
-      "sa667"
+      "sa667",
+      "sa89",
+      "sa90",
+      "sa-2.90"
     ],
     "unlocated_priority": [
       "sht-sutta43",
-      "sf100",
       "sf23",
       "sht-sutta66",
       "sht-sutta7",
@@ -580,6 +589,39 @@
         "status": "related-full-bodies-reviewed-not-indexed",
         "locator": "SĀ667 T II 184c19–185a02; SĀ668 185a03–12; EĀ²6 T II 877a05–13",
         "limits": "SĀ667–668 complete received (abbreviated) text consulted for SĀ669 cross-reference; SĀ668/EĀ²6 share highest forms of cohesion, no evidence of Hatthaka personally practising each example."
+      },
+      {
+        "id": "schoyen-ms2379-45-2376-36",
+        "status": "fragment-body-reviewed-not-indexed",
+        "locator": "Hartmann and Wille 2006:3–6; r1–6/v1–5",
+        "source": "https://epub.ub.uni-muenchen.de/21218/1/HArtmann_21218.pdf",
+        "limits": "One joined leaf; partial economic instruction; uncertain affiliation. Not a complete additional sutta."
+      },
+      {
+        "id": "sht-sutta43",
+        "status": "partial-edited-citations-inspected-original-editions-open",
+        "locator": "SHT IV 412(22–31), VI 1244, VIII 1914; also X 3354, X 4195 and 4589 reported by Hartmann and Wille 2006:3, 5–6",
+        "source": "https://epub.ub.uni-muenchen.de/21218/1/HArtmann_21218.pdf",
+        "limits": "Extracts of 412(24) and VIII 1914+3354 inspected; 412(30) supplied in Matsuda. Full component editions not read; possible shared manuscripts."
+      },
+      {
+        "id": "sf23-comparators",
+        "status": "related-full-bodies-reviewed-not-indexed",
+        "locator": "AN4.40; SĀ89 T II 22c04–23a06; SĀ90 23a07–22; SĀ²90 404b28–c19",
+        "limits": "Nonviolent sacrifice, not eightfold welfare. SĀ90 received abbreviation checked using SĀ89. SF23 Enomoto 1997:95 original unavailable, relation open."
+      },
+      {
+        "id": "dn31-mahakarmavibhanga-quotation",
+        "status": "reported-not-read",
+        "locator": "Hartmann and Wille 2006:3 citing Kudo 2004:108 and n.27 (p.253); possible further quotations 118 and n.35 (p.260)",
+        "source": "https://epub.ub.uni-muenchen.de/21218/1/HArtmann_21218.pdf",
+        "limits": "No original quotation reviewed; not counted."
+      },
+      {
+        "id": "thag3.5",
+        "status": "complete-received-poem-reviewed",
+        "locator": "Thag3.5:1–3; old verse IDs 231–232 = 1–2",
+        "limits": "Poem counted apart from Pāli discourses."
       }
     ],
     "third_pass_chinese_source_blobs": {
@@ -636,7 +678,41 @@
       "t65": "fac1591c6afb1350a0830e3647a6af3962ead702",
       "sa668": "e089aa859b94db56c9af73c13b3b034b30138bd3",
       "sa667": "a4852560354e3daeb718334efbeeb398918057f5"
-    }
+    },
+    "sixth_pass_pali_source_blobs": {
+      "an4.17": "08e09d356dceae6d7d30e4280d45ef0191e11919",
+      "an4.18": "38faf9f86813083926da5fd0ceb067e4bf4ae3bd",
+      "an4.19": "69ca6e03dd14f80170ed4586f1b8718c15cc491e",
+      "an4.64": "2817fb31e6c82e2d61ed0795e79a4f19083f8651",
+      "an4.40": "690b5fa8668f7b7eaf2d5ebdd418c305e1bc8152",
+      "thag3.5": "a2dd064d86db3d818f278a359eb687fff59e826a",
+      "ja443": "1fca6811003871beb6533c699d64a374f316762a",
+      "ja532": "995480cd3aa6527106f96b2d2485e6ff0b73f722",
+      "dn31": "e3d6db7e3cc6279394cbd4a058b997019b636278",
+      "an8.54": "8c089e6465a79ed31a61f4ac5a8624b2a9e52802"
+    },
+    "sixth_pass_chinese_source_blobs": {
+      "sa89": "aef967143f3f9e2a05b6d909d485a70f62aadacb",
+      "sa90": "e833042977b27062594fa1ee8bb50291aee3bb1b",
+      "sa-2.90": "ccdc1527100f01fe225c63615251fb297510e9d5",
+      "ma135": "c8fabe8cdcf23949693925d4f3979a1eb86ff913"
+    },
+    "sixth_pass_sanskrit_editions": [
+      {
+        "id": "sf100",
+        "edition": "Kazunobu Matsuda (1996), No.135 (vi), pp.114–116 (867–865)",
+        "url": "https://www.jstage.jst.go.jp/article/ibk1952/44/2/44_2_868/_pdf",
+        "scope": "Kathmandu Bendall folio r1–v1; received edition with lacunae and editorial emendation; verse 17 includes material from SHT 412(30). MĀ 141 on same folio is distinct.",
+        "status": "fragment-body-reviewed"
+      },
+      {
+        "id": "schoyen-ms2379-45-2376-36",
+        "edition": "Hartmann and Wille (2006), A Version of the Śikhālakasūtra/Siṅgālovādasutta, pp.3–6",
+        "url": "https://epub.ub.uni-muenchen.de/21218/1/HArtmann_21218.pdf",
+        "scope": "Two joined fragments of same leaf, transliteration r1–6 and v1–5, comparison with DN31:8–14; distinguish reconstructed text from preserved text.",
+        "status": "fragment-body-reviewed-not-indexed"
+      }
+    ]
   },
   "relations": [
     {
@@ -2876,7 +2952,8 @@
           "an4.17-18"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "AN4.17–18:1–2 and DN31:5–6 share four biases and contrasting moon verses; AN addressed to monks."
     },
     {
       "type": "full",
@@ -2895,7 +2972,8 @@
           "an4.17#2.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "AN4.17:2 and DN31:6.1–4 share waning moon verse; word order differs."
     },
     {
       "type": "full",
@@ -2914,7 +2992,8 @@
           "an4.19#3.1-#4.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "AN4.19:3–4 and DN31:6 share paired verses, not full discourses."
     },
     {
       "type": "full",
@@ -3721,7 +3800,8 @@
           "an4.64#2.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "AN4.64:2 and DN31:4 share four harmful actions verse; framing distinct."
     },
     {
       "type": "full",
@@ -11938,7 +12018,8 @@
           "dn31#14.29-#14.33"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Thag3.5:1–2 and DN31:14.29–36, first two verses directly compared; khaṇā vs atthā; third verse describes seclusion."
     },
     {
       "type": "full",
@@ -11957,7 +12038,8 @@
           "dn31#34.21-#34.31"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "JA532:87–89 and DN31:34.21–34 share cohesion and parental honour verse blocks; already read last pass, relation directly rechecked."
     },
     {
       "type": "full",
@@ -11996,7 +12078,8 @@
           "dn31"
         ]
       ],
-      "status": "open"
+      "status": "open",
+      "note": "Partial edited extracts and component locators inspected (Hartmann & Wille 2006:3,5–6; Matsuda 1996:116 n.m). Complete Turfan editions not consulted; open."
     },
     {
       "type": "full",
@@ -19997,7 +20080,8 @@
           "an8.54"
         ]
       ],
-      "status": "open"
+      "status": "open",
+      "note": "Bibliographically located Enomoto 1997:95; other catalogue comparators AN4.40, SĀ90, SĀ²90 read, SĀ89 abbreviation context consulted. Original SF23 unavailable; relationship still open."
     },
     {
       "type": "resembling",
@@ -21812,7 +21896,8 @@
           "dn31#6.1-#6.5"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "JA443:12–13 shares waxing/waning moon simile but concerns anger rather than four biases."
     },
     {
       "type": "resembling",
@@ -21831,7 +21916,8 @@
           "dn31"
         ]
       ],
-      "status": "open"
+      "status": "fragment-body-reviewed",
+      "note": "Matsuda 1996:114–116, No.135 r1–v1 and verses 1–18. Shared directions/cohesion/four shares; lost opening, lacunae and imported SHT reading explicitly distinguished. Not whole discourse."
     },
     {
       "type": "resembling",
