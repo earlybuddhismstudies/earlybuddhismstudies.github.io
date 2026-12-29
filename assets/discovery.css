@@ -142,3 +142,67 @@ body.discovery-home .home-shell a.discovery-pillar > h3::after {
     .wl-quote a[href]
   )::after {transition:none;}
 }
+
+
+/* Homepage: mirror the shared navigation groups without competing panels.
+   The approved hero and the study pages retain their existing layouts. */
+body.discovery-home .home-directory{
+ margin:clamp(22px,3vw,34px) 0 0;
+ min-width:0;
+}
+body.discovery-home .home-directory-group{
+ margin:0 0 clamp(30px,4.2vw,48px);
+ min-width:0;
+}
+body.discovery-home .home-directory-group h2{
+ font:600 .83rem/1.45 var(--ebs-sans)!important;
+ letter-spacing:.12em!important;text-transform:uppercase;
+ color:var(--ps-gold,var(--ebs-ochre))!important;
+ margin:0 0 9px!important;
+}
+body.discovery-home .home-directory-links{
+ min-width:0;
+}
+body.discovery-home .home-directory-link{
+ display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;
+ gap:clamp(10px,2vw,24px);padding:17px 0 18px!important;
+ background:none!important;border:0!important;border-radius:0!important;
+ color:var(--ps-fg,var(--ebs-ink))!important;
+ text-decoration:none!important;min-width:0;
+}
+body.discovery-home .home-directory-link+.home-directory-link{
+ border-top:1px solid var(--ebs-line)!important
+}
+body.discovery-home .home-directory-link h3{
+ margin:0!important;
+ font-family:var(--wl-face,var(--ebs-serif))!important;
+ font-size:clamp(24px,2.1vw,31px)!important;
+ font-weight:400!important;line-height:1.16!important;letter-spacing:-.02em;
+ color:var(--ps-fg,var(--ebs-heading))!important;
+ overflow-wrap:break-word;
+}
+body.discovery-home .home-directory-link p{
+ margin:6px 0 0!important;
+ font:17px/1.5 Georgia,serif!important;
+ color:var(--ps-soft,var(--ebs-muted))!important;
+ max-width:76ch;text-wrap:pretty;overflow-wrap:break-word;
+}
+body.discovery-home .home-directory-link::after{
+ justify-self:end;margin-inline:4px 5px;
+}
+body.discovery-home .home-directory-link:is(:hover,:focus-visible) h3{
+ color:var(--ps-gold,var(--ebs-ochre))!important;
+}
+body.discovery-home .home-directory-link:focus-visible{
+ outline:2px solid var(--ebs-accent);outline-offset:3px;
+}
+@media(max-width:600px){
+ body.discovery-home .home-directory-group{margin-bottom:32px}
+ body.discovery-home .home-directory-link{padding-block:15px 16px!important}
+ body.discovery-home .home-directory-link h3{font-size:clamp(23px,6.1vw,27px)!important}
+ body.discovery-home .home-directory-link p{font-size:16px!important}
+}
+
+/* The directory now contains the Project and Pāli landing pages. Keep the
+   sidebar's quotation, but don't repeat those shortcut groups on the home page. */
+body.discovery-home:has(.home-directory) .wl-rail .wl-group{display:none!important}
