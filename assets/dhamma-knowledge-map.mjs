@@ -55,6 +55,7 @@ const link=(href,text)=>{const a=el("a","",text);a.href=href;return a};
 const option=(id,name)=>{const o=el("option","",name);o.value=id;return o};
 export function mountMap(data,root=document){
  const index=indexData(data), $=id=>root.getElementById(id);
+ const local=(obj,key)=>{try{return localStorage.getItem("ebs.reader.language")==="sv"?(obj[key+"Sv"]||obj[key]):obj[key]}catch{return obj[key]}};
  const routeControl=$("km-route"), conceptControl=$("km-concept"), searchControl=$("km-search"), searchStatus=$("km-search-status"), graph=$("km-map"), detail=$("km-detail"), evidence=$("km-evidence");
  let state=initialState(index,location.search);
  const label=id=>index.nodes.get(id).term;
@@ -93,13 +94,13 @@ export function mountMap(data,root=document){
    view.replaceChildren();$("km-route-wrap").hidden=!r;if(!r){
      title.textContent="All mapped relationships";note.textContent="Choose a textual formulation to explore its connections, or choose a focus concept to explore the full local network.";return;
    }
-   const source=index.sources.get(r.source);title.replaceChildren(link(source.study,source.label));
+   const source=index.sources.get(r.source);title.replaceChildren(link(source.study,local(source,"label")));
    const network=r.kind==="network";const list=el(network?"ul":"ol","km-route");
    r.nodes.forEach((id,i)=>{
      const item=el("li");if(i&&!network){const e=[...index.edges.values()].find(e=>e.from===r.nodes[i-1]&&e.to===id&&e.sources.includes(r.source));const arrow=el("span","km-route-arrow",symbols[e.type]);arrow.setAttribute("aria-label",labels[e.type]);item.append(arrow)}
      item.append(graphNode(id,false,true));list.append(item);
    });
-   view.append(list);note.textContent=(network?"Related concepts, not successive stages. ":r.mode==="cessation"?"Read each link as cessation of a condition and cessation of what depends on it. ":"")+source.note;
+   view.append(list);note.textContent=(network?"Related concepts, not successive stages. ":r.mode==="cessation"?"Read each link as cessation of a condition and cessation of what depends on it. ":"")+local(source,"note");
  }
  function renderGraph(){
    graph.replaceChildren();
@@ -138,11 +139,11 @@ export function mountMap(data,root=document){
    const h=el("h3","","Relationship evidence");h.id="km-evidence-heading";evidence.append(h);
    const edge=index.edges.get(state.edge);
    if(!edge){evidence.append(el("p","km-note","Choose a relationship to inspect its evidence."));return}
-   evidence.append(el("p","km-route-title",relationshipTitle(edge)+" · "+labels[edge.type]),el("p","",edge.statement),el("p","km-note",edge.limit));
+   evidence.append(el("p","km-route-title",relationshipTitle(edge)+" · "+labels[edge.type]),el("p","",local(edge,"statement")),el("p","km-note",local(edge,"limit")));
    const list=el("ul","km-evidence-list"),r=getRoute();
    const ids=r?[r.source,...edge.sources.filter(s=>s!==r.source)]:edge.sources;
    for(const id of ids){
-     const s=index.sources.get(id),li=el("li"),sh=el("h4");sh.append(link(s.study,s.label));const ref=edge.references[id];const exact=el("p","km-note");exact.append(link(ref.href,ref.label));li.append(sh,exact,el("p","",s.note));
+     const s=index.sources.get(id),li=el("li"),sh=el("h4");sh.append(link(s.study,local(s,"label")));const ref=edge.references[id];const exact=el("p","km-note");exact.append(link(ref.href,ref.label));li.append(sh,exact,el("p","",local(s,"note")));
      const links=el("p","km-detail-links");links.append(link(s.comparison,"Context & comparison"));li.append(links);
      if(s.quote?.edges?.includes(edge.id)){
        const d=el("details"),sum=el("summary","","Read a source excerpt");d.append(sum);
@@ -158,7 +159,7 @@ export function mountMap(data,root=document){
    const query=searchControl?.value||"",found=filterOptions(index,query,state.route);
    const routes=found.routes.includes(state.route)||state.route==="all"?found.routes:[state.route,...found.routes];
    const concepts=found.concepts.includes(state.concept)?found.concepts:[state.concept,...found.concepts];
-   routeControl.replaceChildren(option("all","All mapped relationships"),...routes.map(id=>option(id,index.routes.get(id).label)));
+   routeControl.replaceChildren(option("all","All mapped relationships"),...routes.map(id=>option(id,local(index.routes.get(id),"label"))));
    routeControl.value=state.route;
    conceptControl.replaceChildren(...concepts.map(id=>option(id,nodeLabel(id))));
    conceptControl.value=state.concept;
@@ -168,6 +169,7 @@ export function mountMap(data,root=document){
    renderControls();renderRoute();renderGraph();renderDetail();renderEvidence();syncUrl();
  }
  searchControl?.addEventListener("input",renderControls);
+ root.addEventListener?.("ebs-reader-language",()=>render());
  routeControl.addEventListener("change",()=>{
    state.route=routeControl.value;const r=getRoute();
    if(r&&!r.nodes.includes(state.concept))state.concept=r.nodes[0];
