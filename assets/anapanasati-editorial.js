@@ -16,7 +16,14 @@
     heading.setAttribute('role','heading');
   }
   let scheduled=false, selectedChapter=null, selectedSub=null, selectedNavs=[];
-  const reached = (node,line) => node.getClientRects().length > 0 && node.getBoundingClientRect().top <= line;
+  const reached = (node,line) => {
+    if(!node.getClientRects().length)return false;
+    // scrollIntoView aligns the heading after BOTH the root scroll padding
+    // and its own scroll margin. On mobile the bilingual masthead is taller.
+    const padding=parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop)||0;
+    const margin=parseFloat(getComputedStyle(node).scrollMarginTop)||0;
+    return node.getBoundingClientRect().top <= Math.max(line,padding+margin+2);
+  };
   function update() {
     scheduled=false;
     const line=Math.min(240,window.innerHeight*.30);

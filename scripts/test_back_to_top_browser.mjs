@@ -426,7 +426,9 @@ try{
             nestedState=await evaluate(`(()=>{
               const target=document.getElementById('ana-mind-body');
               const top=target.getBoundingClientRect().top;
-              const line=Math.min(240,innerHeight*.30);
+              const padding=parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop)||0;
+              const margin=parseFloat(getComputedStyle(target).scrollMarginTop)||0;
+              const line=Math.max(Math.min(240,innerHeight*.30),padding+margin+2);
               const navs=[...document.querySelectorAll('nav[aria-label="Article contents"]')];
               const nav=navs.map(n=>({
                 active:n.querySelector('.ana-chapter-item > a[aria-current="location"]')?.hash,
