@@ -39,3 +39,7 @@
   .ebs-thematic-reader .ebs-reader-chapter {margin:1.2rem 0;padding-top:1rem}
   .ebs-thematic-reader .ebs-research-detail > summary {padding-block:.8rem}
 }
+
+/* Compact inline reference lists, not spread-out figure credits. */
+.ebs-thematic-reader p.ts-source-label.ebs-inline-sources {display:block;text-align:start;white-space:normal}
+.ebs-thematic-reader p.ts-source-label.ebs-inline-sources a {display:inline;white-space:normal}
