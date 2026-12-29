@@ -26,19 +26,19 @@ The exporter retains the exact source text, matching expressions, segment links,
 - 346 discovery rows across the two indexed scopes, of which 342 match the lexical expression.
 - 214 core non-heading lexical segments across 54 source IDs.
 - Eleven explicit proper-name exclusions: ten elephant-name segments and the paccekabuddha name in MN116:6.32.
-- Five explicit closing-summary exclusions, including AN8.20:10.4 after full-context review.
-- 198 remaining core observance candidate segments across 49 source IDs.
-- Two additional core related-form-only leads, including DN19:47.24, kept distinct from lexical occurrences.
+- Six explicit closing-summary exclusions, including AN8.20:10.4 and AN3.70:41.4 after context review.
+- 197 remaining core observance candidate segments across 49 source IDs.
+- Two additional core related-form-only matches, kept distinct from lexical occurrences: DN19:47.24 remains a lead; AN10.23:5.4 is a reviewed household-person false positive.
 
 The unmodified outputs of both shared discovery engines agree on the same 346 segment IDs and revision. Their bounded definitional cues are a review aid, not a classifier of doctrine or a completeness certificate.
 
 ## Editorial outputs and actual checks
 
-`formulations.json` and `formulations.csv` preserve 76 selected source extracts with labelled EBS renderings and contextual qualifications. The definition profile at `scripts/concept-definitions/uposatha.json` maps every extract to exactly one of sixteen semantic families. The article and source register distinguish these extracts from repeated lexical occurrences.
+`formulations.json` and `formulations.csv` preserve 77 selected source extracts with labelled EBS renderings and contextual qualifications. The definition profile at `scripts/concept-definitions/uposatha.json` maps every extract to exactly one of sixteen semantic families. The article and source register distinguish these extracts from repeated lexical occurrences.
 
-`context-reviews.json` records 64 unique complete-discourse context readings, including independently examined Chinese texts and some contextual sources outside the lexical census. All 49 eligible core Pāli source IDs overlap this log; none remains in the context-reading queue for this pinned screen. One additional record is explicitly an English translation-level review of Toh333, not Tibetan philological verification. English reading with selected Pāli checks is not represented as a full sentence-by-sentence philological review.
+`context-reviews.json` records 66 unique complete-discourse context readings, including independently examined Chinese texts and some contextual sources outside the lexical census. All 49 eligible core Pāli source IDs overlap this log; none remains in the context-reading queue for this pinned screen. One additional record is explicitly an English translation-level review of Toh333, not Tibetan philological verification. English reading with selected Pāli checks is not represented as a full sentence-by-sentence philological review.
 
-The Pāli quotation check covers 54 full-segment extracts and UPO-P039, an explicitly selected exact substring of AN7.74:11.1. The original seventeen Chinese extracts and four new Chinese excerpts have separately documented source checks. Morphological verification, full bilingual token alignment, complete deduplication and multilingual corpus coverage remain open.
+The Pāli quotation check covers 54 full-segment extracts and UPO-P039, an explicitly selected exact substring of AN7.74:11.1. The original seventeen Chinese extracts, four 24 December Chinese excerpts and UPO-C022 added on 29 December have separately documented source checks. Morphological verification, full bilingual token alignment, complete deduplication and multilingual corpus coverage remain open.
 
 Applicable repository checks include:
 
@@ -62,4 +62,12 @@ The reviewed source extracts in `formulations.json`, the separate `context-revie
 
 `followup-provenance.json` records the new reading sources, pinned revisions and hashes. The newly read Chinese witnesses use official CBETA XML-P5, file revision `7a838f655fbcc8232caccf9c155857e658452779`. SĀ862–863 are retained as context-only exclusions, not observance attestations. No later doctrinal system supplies a missing early definition. See `review-notes.md` for the precise scope and editorial consequences.
 
-`source-mappings.json` is a bounded supplement for sixteen newly context-reviewed Pāli IDs, with 45 exact rows (34 observance uses, eight names, one summary, one heading and one unresolved related-form lead). Source-level and occurrence-level family assignments, direct quotations and contextual grouping are distinct fields. This is not a complete semantic inventory for all 49 IDs.
+`source-mappings.json` now maps all 54 indexed Pāli source IDs, with 232 exact rows (197 observance uses, eleven names, six summaries, seventeen headings and one unresolved related-form lead). Its separate discovery-only list retains the five heading-only sources and the AN10.23 related-form exclusion. Source-level and occurrence-level family assignments, direct quotations and contextual grouping are distinct fields. All 197 observance candidates across the 49 eligible IDs have bounded assignments; a complete deduplicated inventory across all languages, synonyms and editions remains open.
+
+## 29 December mapping and original-witness supplement
+
+The old raw discovery outputs and corpus pin are unchanged. `uposatha-screen.csv` is the classified editorial view and now correctly marks AN3.70:41.4 as a closing summary; the exporter contains the same explicit exclusion for reproduction from the old pinned archive. Do not reproduce an old-pin census from a newer corpus while retaining the old edition label. The current-pin check records exact equality of the added mapping sentences after the declared treatment of terminal whitespace; this does not retroactively convert earlier translation-level context reviews into full Pāli philological readings.
+
+`semantic-review-2026-12-29.json` records the separately checked AN10.46/SĀ1121 original comparison and the AN10.23 exclusion. The Chinese witness was obtained through the EBS gateway at its recorded immutable sc-data revision. SĀ1121 contributes one selected passage and one unique context, while AN10.23 contributes only a context exclusion. AN10.46 was already in the context log and is not counted twice.
+
+The modern reader prose is in `scripts/uposatha-reference.html`; the detailed research prose remains in `scripts/uposatha-reader.html`. The renderer calls the existing split script and shared template. English/Swedish text-node files are registered in `assets/language/manifest.json`; partial status is intentional for the older untranslated backlog.

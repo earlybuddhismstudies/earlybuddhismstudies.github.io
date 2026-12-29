@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-29",
+  "scope": "Bounded occurrence mapping and integration of the existing EBS AN10.46/SĀ1121 comparison; overall Uposatha research remains partial.",
+  "external_web_search": "none",
+  "source_order": "Existing EBS study, work queue, research memory, lay-teachings review, checksum-verified EBS primary archive and pinned gateway witness. No external discovery search or uploaded-book reread was needed.",
+  "actual_reading": {
+    "pali": "All 81 received AN10.46 segments, including headings, canonical abbreviations and closing ordinal, read in Pāli from the checksum-verified EBS corpus.sqlite; Bilara f77b67d6433076bbde3649d0a7c733ca8ed5b49c. Complete original body, not a reconstruction of omitted repetitions.",
+    "chinese": "Complete received SĀ1121 Chinese original, T II297b19–c28, read from the exact pinned legacy HTML materialized by research_gateway.py. Bibliographic metadata and footer were not counted as discourse.",
+    "prior_work_reused": "lay-teachings.html#lay-parallel-entry-conditions and the an10.46/sa1121 full-received-bodies-reviewed relation in _maintainers/reviews/lay-teachings-parallel-inventory-2026-12-29.json.",
+    "comparison_language": "New English and Swedish excerpt renderings below were prepared from the inspected Chinese or Pāli original. The existing UPO-P026 English rendering was checked against its unchanged Pāli and retained as prior EBS work."
+  },
+  "source_provenance": {
+    "an10.46": {
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "source_path": "root/pli/ms/sutta/an/an10/an10.46_root-pli-ms.json",
+      "inventory_blob": "8c4b97d5c9ae1b3ae2e01c4ec99210ef2f018747",
+      "inventory_blob_note": "Recorded in the existing lay-teachings review; current original retrieved from the EBS SQLite archive, not a newly downloaded JSON file.",
+      "UPO-P026_check": "Exact equality after excluding the indexed segment’s terminal space; no wording change from the older 608381e source excerpt."
+    },
+    "sa1121": {
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "source_path": "html_text/lzh/sutta/sa/sa1101-1200/sa1121.html",
+      "git_blob": "07d70aacd21bf6955d0e570ca0464a7e9ec89075",
+      "sha256": "0a6aa6d157d2099ce98128936ce817ecfd090627e4e7731957076d3575529e3a",
+      "bytes": 6482,
+      "checked": "Both SHA256 and Git blob hash computed from the materialized file; match the gateway and prior EBS review.",
+      "url": "https://suttacentral.net/sa1121/lzh/taisho",
+      "source_url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa1101-1200/sa1121.html"
+    }
+  },
+  "comparative_findings": [
+    {
+      "point": "Shared admonition",
+      "pali": "AN10.46:1.1–1.5;12.10–12.11",
+      "chinese": "T II297b19–29;c24–28",
+      "finding": "Both locate the teaching at Kapilavatthu/Nigrodha and rebuke intermittent observance. Pāli names eight factors in the opening; Chinese names observance days and 神足月, with eight limbs and giving according to capacity at the end. Do not assign named months to 神足月 from this text alone."
+    },
+    {
+      "point": "Different wealth comparison",
+      "pali": "AN10.46:2.1–6.5",
+      "chinese": "T II297b29–c14",
+      "finding": "Pāli progresses through daily earnings and asks about even a short period of unmixed happiness; Chinese gives a doubling-money example and asks about joy and frequent meditative collectedness over progressively shorter periods. Preserve their different numerical and rhetorical arrangements."
+    },
+    {
+      "point": "Different practice qualifications",
+      "pali": "AN10.46:7.1–12.9",
+      "chinese": "T II297c14–23",
+      "finding": "Pāli explicitly specifies heedfulness, ardency, resolution and practice as instructed. Chinese describes an upright disciple without guile or deceit and repeated instruction by the Buddha; it also speaks of advance by the following dawn, or by dusk when instruction begins in the morning. These are related but nonidentical formulations."
+    },
+    {
+      "point": "Different starting level",
+      "pali": "AN10.46:7.2;12.9",
+      "chinese": "T II297c22–23",
+      "finding": "Pāli allows once-return or non-return, or certainly stream-entry. Chinese names the higher two fruits because the described person had already attained stream-entry. It does not expressly call the whole Sakyan audience trainees or stream-enterers."
+    },
+    {
+      "point": "Explicit meditative wording in Chinese",
+      "pali": "AN10.46 complete received body",
+      "chinese": "T II297c06–23",
+      "finding": "Chinese repeatedly says 多住禪定/禪定多住. Pāli uses ekantasukhappaṭisaṁvedī here and does not name jhāna or samādhi in this discourse. No numbered jhāna is specified by the Chinese. This is a genuine wording difference, not a basis for historical priority or excluding jhāna from either witness."
+    },
+    {
+      "point": "No mechanical checklist guarantee",
+      "pali": "AN10.46:7.1;12.9",
+      "chinese": "T II297c14–23",
+      "finding": "Both comparisons concern a qualified disciple and instruction/practice. Neither statement makes the calendar date or merely completing outward restrictions a sufficient explanation of the stated fruit."
+    }
+  ],
+  "quote_validation": "Both selected Chinese excerpts are exact contiguous text after removing HTML source-locator anchors and whitespace; original wording and punctuation unchanged.",
+  "excluded_candidates": [
+    {
+      "ref": "an3.70:41.4",
+      "original": "titthiyamūluposathoti.",
+      "classification": "closing collection summary",
+      "evidence": "AN3.70:41.0 Tassuddānaṁ introduces the title list. The observance body has already ended.",
+      "effect": "198 to 197 core observance candidates; five to six summary exclusions. Original 346-row discovery snapshot and its edition remain unchanged."
+    },
+    {
+      "ref": "an10.23:5.4",
+      "original": "Tatrāññatarassa dāsassa vā upavāsassa vā evaṁ hoti:",
+      "classification": "related-form exclusion: household person",
+      "evidence": "Complete received Pāli context read; the household comparison at 5.3–5.9 concerns the envy of a slave or dependent person, not observance.",
+      "effect": "No additional core lexical observance source, formulation or family."
+    }
+  ],
+  "scope_limits": [
+    "This closes a specific omitted direct-witness comparison for def-path, not all Uposatha parallels or semantic mapping.",
+    "Current source pins differ from the original Uposatha corpus. Preserve old discovery pin and new review provenance; do not silently rebase all 49 source reviews.",
+    "No claim of relative antiquity or historicity follows from this textual difference. The Chinese chronology of prior stream-entry must not be supplied to the Pāli.",
+    "No exact calendar identification of 神足月, no numbered jhāna alignment, no guarantee of immediate liberation from merely eight restrictions.",
+    "No diplomatic manuscript collation, no independent expert review. DN19 and DN30 compound questions remain open.",
+    "Raw complete Chinese witness stays in the local-only cache; selected attributed quotations are separate editorial excerpts."
+  ],
+  "propagation": {
+    "research.html#RV-01": "Add the Chinese starting-level and meditative-wording qualification; strong thesis status unchanged.",
+    "texts/dhamma-path-guide.html#daily": "Reviewed, no amendment needed: the existing qualifications and link remain accurate.",
+    "lay-teachings.html#lay-parallel-entry-conditions": "Prior EBS finding reused; no redundant discovery or review count."
+  },
+  "review_state": "Bounded source, data and editorial integration reviewed; publication and applicable automated checks recorded separately in review-notes.md.",
+  "integration_review": {
+    "scope": "Separate critical read of the new comparison, source original checks, exact occurrence integration and reviewed RV-01 profile synchronization.",
+    "source_review": "Full received AN10.46 Pāli and SĀ1121 Chinese read again in a separate critical pass; no further substantive blocker found. The log’s overbroad wording about excluded-only contexts was corrected.",
+    "data": "54 source IDs and 232 mapping rows plus six discovery-only rows. All 238 original strings checked against the preserved screen and current EBS corpus; no wording differences after the declared outer-whitespace handling. Raw discovery files and census source pin are unchanged.",
+    "profile_review": {
+      "card": "RV-01",
+      "previous_reviewed_revision": "dc182e4bd6a3dfca9a55b0c7ad928a98e90e140e",
+      "concurrent_revision": "f7848905a7b665f46ff781334bcdcb16ed49f4b3",
+      "new_card_sha256": "a51df8d40f2f4213f34c8bb0407a63e80a8f6faefba3ed7ddb7f98027e763666",
+      "decision": "Full current card read. The concurrent Daśottara/Śoṇatāṇḍya addition was checked against the existing EBS printed-edition review; the new SĀ1121 addition against the documented original comparison. All 26 existing Pāli source fingerprints match; DN34 comparison passages were reread. Only the card hash is synchronized; strong status, source pins, evidence roles and the other 53 profiles are unchanged.",
+      "limits": "The Sanskrit and other Chinese review was reused, not repeated or promoted to a new manuscript inspection."
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-24",
-  "scope": "64 distinct complete-context readings, with reading language and limits explicitly recorded. All 49 eligible core Pāli source IDs in the current lexical screen have a context reading. Original-language philology, complete semantic deduplication and multilingual corpus coverage remain separate unfinished tasks. Chinese cosmological context without observance vocabulary and one English translation of a Tibetan witness are separately labelled.",
+  "date": "2026-12-29",
+  "scope": "66 distinct complete-context readings, with reading language and limits explicitly recorded. All 49 eligible core Pāli source IDs in the pinned lexical screen have a context reading. SĀ1121 adds a Chinese original comparison; AN10.23 adds a separate reviewed related-form exclusion. Original-language philology, complete formulation deduplication and multilingual corpus coverage remain separate unfinished tasks. Chinese cosmological context without observance vocabulary and one English translation of a Tibetan witness are separately labelled.",
   "reviewed_witnesses": [
     {
       "uid": "an3.70",
@@ -80,7 +80,14 @@
       "review_status": "complete displayed discourse read, including received abbreviations",
       "notes": "Whole discourse reviewed in Ṭhānissaro's English; diligence and attainment related to observing uposatha.",
       "url": "https://suttacentral.net/an10.46",
-      "accessed_url": "https://www.dhammatalks.org/suttas/AN/AN10_46.html"
+      "accessed_url": "https://www.dhammatalks.org/suttas/AN/AN10_46.html",
+      "subsequent_review": {
+        "date": "2026-12-29",
+        "reading": "All 81 received AN10.46 segments, including headings, canonical abbreviations and closing ordinal, read in Pāli from the checksum-verified EBS corpus.sqlite; Bilara f77b67d6433076bbde3649d0a7c733ca8ed5b49c. Complete original body, not a reconstruction of omitted repetitions.",
+        "edition": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+        "comparison": "SĀ1121 complete original; see semantic-review-2026-12-29.json",
+        "counted_as_new_context": false
+      }
     },
     {
       "uid": "snp2.14",
@@ -711,6 +718,50 @@
       "url": "https://84000.co/translation/toh333.pdf",
       "direct_original_text_inspected": false,
       "source_edition": "84000, The Sūtra of Vasiṣṭha, Toh 333; accessed 24 December 2026"
+    },
+    {
+      "uid": "sa1121",
+      "label": "SĀ 1121 — Instruction to the Sakyans and the prior attainment of the disciple",
+      "review_language": "lzh; directly inspected original Chinese",
+      "type": "parallel",
+      "review_status": "Complete received discourse read in original Chinese, T II297b19–c28; targeted comparison with the complete received Pāli AN10.46",
+      "notes": "Both witnesses challenge irregular observance. The Chinese describes an upright disciple without guile or deceit and repeated meditative collectedness; its two higher fruits concern a person who has already attained stream-entry. This does not assign that prior attainment to all Sakyan listeners. The Pāli explicitly names heedfulness, ardency, resolution and practice as instructed, and includes assured stream-entry among its alternatives.",
+      "url": "https://suttacentral.net/sa1121/lzh/taisho",
+      "source_url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa1101-1200/sa1121.html",
+      "source_edition": "SuttaCentral sc-data Taishō HTML, 9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "source_citation": "T II, no. 99, p. 297b19–c28",
+      "line_range": "0297b19–0297c28",
+      "direct_original_text_inspected": true,
+      "bibliographic_metadata_only": false,
+      "complete_received_text_read": true,
+      "lexical_observance_attestation": true,
+      "review_date": "2026-12-29",
+      "prior_work_reused": "lay-teachings.html#lay-parallel-entry-conditions; _maintainers/reviews/lay-teachings-parallel-inventory-2026-12-29.json",
+      "limits": [
+        "No numbered jhāna or relative antiquity is established by the comparison.",
+        "The described person’s prior stream-entry is not attributed to the whole audience.",
+        "The text alone does not identify calendar months for 神足月.",
+        "No collection-wide Chinese equivalent census or diplomatic manuscript collation is claimed."
+      ]
+    },
+    {
+      "uid": "an10.23",
+      "label": "AN 10.23 — A related-form match in a household comparison",
+      "review_language": "pi; complete received Pāli original in EBS corpus.sqlite",
+      "type": "related-form-exclusion",
+      "review_status": "Complete received discourse read, including headings, abbreviations and closing ordinal; household comparison at 5.3–5.9 inspected",
+      "notes": "At AN10.23:5.4, upavāsassa occurs with dāsassa as a person in a wealthy household. That person’s wish that the household not prosper illustrates envy; the comparison then concerns requisites received by an ascetic or brahmin. This is not an observance or fasting instruction. The raw related-form discovery match remains preserved for reproducibility.",
+      "url": "https://suttacentral.net/an10.23/pli/ms#5.4",
+      "source_edition": "SuttaCentral Bilara root-pli-ms, f77b67d6433076bbde3649d0a7c733ca8ed5b49c, checksum-verified EBS primary corpus archive",
+      "source_citation": "AN10.23, especially 5.3–5.9",
+      "direct_original_text_inspected": true,
+      "complete_received_text_read": true,
+      "lexical_observance_attestation": false,
+      "review_date": "2026-12-29",
+      "limits": [
+        "The contextual exclusion does not settle the historical etymology or every dictionary sense of upavāsa.",
+        "This adds no core observance source or definition family."
+      ]
     }
   ]
 }

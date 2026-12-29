@@ -1,8 +1,8 @@
 {
   "concept": "uposatha",
-  "reviewed": "2026-12-24",
+  "reviewed": "2026-12-29",
   "status": "partial",
-  "scope": "16 source-based semantic families with 76 numbered Pāli/Chinese extracts. Separately: 346 automated candidate rows, including 198 core observance candidate segments across 49 source IDs after explicit heading, summary and proper-name exclusions. All 49 eligible core source contexts have a recorded reading; complete semantic classification, original-language philology and non-Pāli corpus coverage remain unfinished.",
+  "scope": "16 source-based semantic families with 77 numbered Pāli/Chinese extracts. The bounded register maps 232 rows across 54 indexed source IDs, including 197 observance rows across 49 eligible sources. All 49 eligible core source contexts have a recorded reading. The 346 automated discovery rows retain their historical provenance; complete semantic deduplication, original-language philology and non-Pāli corpus coverage remain unfinished.",
   "families": [
     {
       "id": "def-types",
@@ -148,8 +148,6 @@
     {
       "id": "def-verse",
       "kind": "variant",
-      "definition_role": "explicit",
-      "formulation_relation": "alternative-formulation",
       "title": "The compact eightfold verse formulation",
       "summary": "Sn 2.14 explicitly calls its compact list the eightfold observance proclaimed by the Buddha. It names ethical restraint, celibacy, food restraint, avoidance of garlands and perfume, and simple bedding in verse.",
       "limits": "The verse is not a word-for-word copy of the expanded AN prose list: dancing and musical performances, for example, are not separately spelled out. Preserve the wording rather than importing prose expansion into the quotation.",
@@ -162,13 +160,13 @@
           "url": "https://suttacentral.net/snp2.14/pli/ms#26.1"
         }
       ],
-      "details": []
+      "details": [],
+      "definition_role": "explicit",
+      "formulation_relation": "alternative-formulation"
     },
     {
       "id": "def-nine",
       "kind": "variant",
-      "definition_role": "explicit",
-      "formulation_relation": "extended-formulation",
       "title": "Nine factors: adding boundless loving-kindness",
       "summary": "AN 9.18 explicitly describes a nine-factor observance. Its ninth factor is an expansive, immeasurable mind of loving-kindness directed everywhere, without hostility or ill will.",
       "limits": "The additional factor is cultivation, not a ninth prohibition. The first eight are abbreviated in the received edition; the present quotation does not reconstruct missing repeated wording. Compassion in AN 8.41’s first factor and the ninth factor here have related but distinct roles.",
@@ -183,13 +181,13 @@
       ],
       "details": [
         "loving-kindness"
-      ]
+      ],
+      "definition_role": "explicit",
+      "formulation_relation": "extended-formulation"
     },
     {
       "id": "def-always",
       "kind": "variant",
-      "definition_role": "context",
-      "formulation_relation": "extended-usage",
       "title": "Ethical purity as an enduring observance",
       "summary": "MN 7 declares that for the pure it is always uposatha. In a response to ritual bathing, observance language is applied to clean action and safety towards beings. MĀ 93’s corresponding verse speaks of continually reciting the precepts.",
       "limits": "This ethical or figurative extension qualifies a calendar-only definition. It does not explicitly abolish special observance days or equate someone’s declaration of purity with actual purity. MĀ 93’s 說戒 wording is retained rather than made lexically identical to uposatha.",
@@ -209,7 +207,9 @@
       ],
       "details": [
         "always-uposatha"
-      ]
+      ],
+      "definition_role": "context",
+      "formulation_relation": "extended-usage"
     },
     {
       "id": "def-calendar",
@@ -275,8 +275,6 @@
     {
       "id": "def-ceremony",
       "kind": "variant",
-      "definition_role": "context",
-      "formulation_relation": "related-formulation",
       "title": "Receiving instruction and undertaking the observance",
       "summary": "EĀ 24.6 depicts asking the fourfold assembly for instruction, acknowledging wrongdoing and undertaking the eightfold observance. T89 supplies a named undertaking and includes not inducing another person to transgress.",
       "limits": "These are received procedural formulations, not proof that all valid observances require one identical ceremony or a monk alone. EĀ 24.6 includes expanded religious aspirations; the age of every distinctive feature is not established by its presence in an Āgama.",
@@ -296,7 +294,9 @@
       ],
       "details": [
         "receiving-instruction"
-      ]
+      ],
+      "definition_role": "context",
+      "formulation_relation": "related-formulation"
     },
     {
       "id": "def-community",
@@ -450,18 +450,23 @@
       "id": "def-path",
       "kind": "functional",
       "title": "The liberating path and its qualifications",
-      "summary": "AN 10.46 connects diligent practice as instructed, in a conversation about uposatha, with noble attainments. AN 3.37, AN 3.38 and SĀ1117 place the arahant’s freedom above Sakka’s still-conditioned status, with different explanations of what Sakka has not overcome.",
-      "limits": "The AN 10.46 result includes heedfulness, ardency, resolution and practice as instructed; it is not an automatic eight-rule guarantee. MN 83’s limit concerns its whole former royal practice, not every Buddhist observance. These are relationships to the path, not a lexical definition of uposatha as stream-entry.",
+      "summary": "AN 10.46 connects diligent practice as instructed with noble attainments, including assured stream-entry. Its Chinese counterpart SĀ1121 describes higher fruits for a person who has already attained stream-entry. AN 3.37, AN 3.38 and SĀ1117 place the arahant’s freedom above Sakka’s still-conditioned status, with different explanations of what Sakka has not overcome.",
+      "limits": "AN 10.46 specifies heedfulness, ardency, resolution and practice as instructed; SĀ1121 describes an upright disciple without guile or deceit. Neither gives an automatic eight-rule guarantee. The Chinese prior stream-entry applies to the person described, not every Sakyan listener, and is not supplied to the Pāli. MN 83’s limit concerns its whole former royal practice. These are relationships to the path, not a lexical definition of uposatha as stream-entry.",
       "records": [
         "UPO-P026",
         "UPO-P031",
         "UPO-P049",
-        "UPO-C015"
+        "UPO-C015",
+        "UPO-C022"
       ],
       "sources": [
         {
           "label": "AN 10.46",
           "url": "https://suttacentral.net/an10.46/pli/ms#12.9"
+        },
+        {
+          "label": "SĀ 1121",
+          "url": "https://suttacentral.net/sa1121"
         },
         {
           "label": "AN 3.37",
@@ -553,14 +558,14 @@
       "edition": "SuttaCentral Bilara root-pli-ms, 608381e63a2bfbcdaa81e2624ab7fa5fc39a8eb6; 49/49 eligible source contexts read, with actual reading languages recorded",
       "status": "partial",
       "evidence": "#coverage-pali",
-      "gaps": "Complete semantic deduplication, mappings for every repeated occurrence and independent original-language philology remain unfinished. Complete-context reading is a separate achieved milestone, not certification of every formulation or every early witness."
+      "gaps": "Every retained row in the bounded core register is mapped to a usage or exclusion. Complete semantic deduplication, independent original-language philology and all-witness coverage remain unfinished. The newer targeted original checks do not silently replace the older census edition or the recorded languages of earlier readings."
     },
     {
       "tradition": "Chinese Āgamas",
-      "edition": "SuttaCentral/CBETA Taishō Chinese texts. New original readings: SĀ862, SĀ863, SĀ1040, SĀ1325 and SĀ²324; official XML-P5 file revision 7a838f655fbcc8232caccf9c155857e658452779",
+      "edition": "SuttaCentral/CBETA Taishō Chinese texts. Original readings include SĀ862, SĀ863, SĀ1040, SĀ1325 and SĀ²324, with official XML-P5 file revision 7a838f655fbcc8232caccf9c155857e658452779. SĀ1121 is separately checked in sc-data revision 9bb38e61575182ffecc36158a3a49655cdc4a6c5",
       "status": "partial",
       "evidence": "#coverage-chinese",
-      "gaps": "The five former or newly identified leads are reviewed; SĀ862–863 supply only cosmological context. No collection-wide equivalent-term census or exhaustive independent parallel collation has been completed."
+      "gaps": "The earlier leads and the AN10.46–SĀ1121 comparison are reviewed; SĀ862–863 supply only cosmological context. No collection-wide equivalent-term census or exhaustive independent parallel collation has been completed."
     },
     {
       "tradition": "Sanskrit",

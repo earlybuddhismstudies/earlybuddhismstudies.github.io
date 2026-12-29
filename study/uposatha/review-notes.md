@@ -1,9 +1,49 @@
 # Uposatha: source and editorial review record
 
-Published and expanded 24 December 2026. This is a bounded review, not certification of exhaustive early-corpus completion. The current article records 64 distinct complete-context readings, 76 selected source extracts and 16 semantic families; those counts describe different units. All 49 eligible core Pāli source IDs have a documented context reading. Complete-discourse reading does not mean every original-language sentence received independent philological verification. The latest supplement below supersedes the older pending-source lists preserved in the historical research notes.
+Updated 29 December 2026 after the initial publication and follow-up of 24 December. This is a bounded review, not certification of exhaustive early-corpus completion. The current article records 66 distinct complete-context readings, 77 selected source extracts and 16 semantic families; those counts describe different units. All 49 eligible core Pāli source IDs have a documented context reading, and all 197 observance candidates in the pinned lexical screen now have an occurrence-to-family mapping. Complete-context reading and bounded mapping do not mean every original-language sentence received independent philological verification. The latest supplement below supersedes the older counts and pending-source lists preserved in the historical research notes.
 
 
-## Follow-up: core context queue closed, comparative work expanded
+## Follow-up, 29 December: bounded mapping and the Sakyan comparison
+
+### Reused work and actual source access
+
+The existing Uposatha context reviews, formulation catalogue, source mappings, current EBS work packet and primary-corpus archive were consulted first. The AN10.46/SĀ1121 comparison had already been documented in [the lay-teachings study](/lay-teachings.html#lay-parallel-entry-conditions) and its 29 December inventory. That result was reused and checked against the originals before integration here. **No external web search was used.** The pinned Chinese original was materialized through the existing EBS gateway; this was verification of a known source, not a new independent discovery.
+
+The complete received AN10.46 Pāli and SĀ1121 Chinese bodies were read, with abbreviations retained. The former uses the checksum-verified EBS corpus at Bilara `f77b67d6433076bbde3649d0a7c733ca8ed5b49c`; the latter uses sc-data `9bb38e61575182ffecc36158a3a49655cdc4a6c5`, T II297b19–c28. The old discovery snapshot remains pinned to Bilara `608381e63a2bfbcdaa81e2624ab7fa5fc39a8eb6`. Exact source hashes, reading bounds, translation notes and comparison points are preserved in [semantic-review-2026-12-29.json](semantic-review-2026-12-29.json). A repeat reading of AN10.46 is not counted as another distinct context.
+
+### All occurrences in the bounded core screen are now assigned
+
+The former sixteen-source mapping was extended with the remaining thirty-eight source IDs. Existing complete-context reviews were reused for sources with observance evidence, and matched original sentences and selected surrounding passages were checked. Five excluded-only sources — MN116, SN22.96, SN29.21–50, AN8.50 and Ud5.10 — received bounded checks of the relevant names, headings or closing summaries; they are not counted as complete-context readings. This is **54 indexed source IDs and 232 exact mapping rows**, comprising 197 observance uses, eleven proper names, six closing summaries, seventeen headings and one unresolved related-form lead in DN19. The 49 IDs with genuine body observance candidates remain distinct from the excluded-only IDs. The six other core discovery rows are separately retained: five headings and the AN10.23 related-form false positive.
+
+All 197 core observance candidates have source-specific semantic assignments. Exact quotation links (`quoted_in`) are distinguished from contextual grouping (`grouped_with`); repetition is not counted as another independent definition. Different speakers, narrated predictions and fulfilments, reported practices, similes and received abbreviation instructions remain visible. This completes the bounded occurrence mapping, not a deduplicated inventory of every materially distinct formulation in every language or edition.
+
+Two exclusions were clarified. [AN3.70:41.4](https://suttacentral.net/an3.70/pli/ms#41.4), `titthiyamūluposathoti.`, belongs to the collection-title list introduced by `Tassuddānaṁ` at 41.0. Correcting that classification changes 198 body candidates to **197** and five summaries to **six**, without changing the 49 eligible source IDs or any raw discovery row. The complete received [AN10.23](https://suttacentral.net/an10.23/pli/ms#5.4) was also read in Pāli: `upavāsassa` at 5.4 designates a person in the household comparison, not fasting or observance. The exclusion is contextual, not a claim to settle the word’s entire etymology. DN19:47.24 remains an unresolved related-form lead.
+
+### AN10.46 and SĀ1121: prior attainment and meditative wording
+
+Both discourses challenge intermittent observance and contrast wealth with committed practice. Their qualifications must remain separate. [AN10.46:12.9](https://suttacentral.net/an10.46/pli/ms#12.9) specifies heedfulness, ardency, resolution and practice as instructed; its alternatives include assured stream-entry. [SĀ1121, T II297c14–23](https://suttacentral.net/sa1121/lzh/taisho#t0297c14), describes an upright disciple without guile or deceit. It names repeated meditative collectedness and explains the higher two fruits by that person’s **prior stream-entry**. It does not say that all Sakyan listeners already have that attainment, or explicitly call them trainees.
+
+The Chinese wording `多住禪定`/`禪定多住` is explicit. AN10.46 does not expressly name jhāna or samādhi in this received body, but neither version specifies a numbered jhāna. The wording difference does not establish historical priority or exclude meditative absorption from either account. Neither account makes completing outward restrictions alone sufficient for the stated result. Differences in the wealth example, time sequence and 神足月 wording remain recorded without harmonization or a modern calendar assignment.
+
+The new selected Chinese sentence is **UPO-C022**, with a directly prepared, attributed EBS translation in English and Swedish. The original, edition and exact range are visible. The previously checked UPO-P026 Pāli and English remain unchanged; its new Swedish rendering was made from the inspected Pāli. The catalogue consequently has **77 excerpts: 55 Pāli and 22 Chinese**, still arranged in **16 families**. The two new distinct context records, SĀ1121 and the AN10.23 exclusion, bring the context log to **66**.
+
+### Propagation and remaining scope
+
+Research Findings RV-01 receives the narrow comparison under `rv01-uposatha-sa1121`; its `strong` thesis status remains unchanged. The relevant practical guidance in `texts/dhamma-path-guide.html#daily` was reviewed and remains accurate with its existing qualifications and link. The lay-teachings finding was reused without another discovery or review count. Existing Vinaya and Tibetan material on the reader page is preserved; this pass does not upgrade the independent Tibetan or Sanskrit reading status.
+
+Full formulation deduplication, independent Pāli philology, unresolved compounds, collection-wide non-Pāli equivalent searches, further Sanskrit witnesses and Tibetan original-language collation remain open. New and substantively revised public prose has Swedish equivalents in the shared locale system; unchanged English material remains an explicitly partial translation backlog.
+
+### Final integration checks
+
+Separate critical reading confirmed the AN10.46/SĀ1121 comparison against the complete received originals. It corrected the initial overbroad note about the five excluded-only sources; no further substantive blocker was found. All 238 original mapping rows match the preserved screen and the current EBS index, and earlier source extracts are unchanged. The concept structure audit, definition catalogue audit, source-address audit, quotation audit, translation-policy ratchet and definition-candidate tests pass. The bounded changed-node check gives Swedish equivalents to every new English passage in the five Uposatha views; original-language text and canonical references remain intact. Existing untranslated material is explicitly partial. The broader quotation audit retains legacy review flags outside this update, with no conflicting labels.
+
+RV-01 was independently read as a whole after merging concurrent EBS edits. The newly added Daśottara/Śoṇatāṇḍya section was checked against the existing published review, and its Pāli side was reread; the Sanskrit findings were reused with their original limits. All 26 existing profile source fingerprints match. Only RV-01’s card fingerprint is synchronized after this substantive review; its strong status and all other 53 profiles remain unchanged. The hypothesis audit then passes for all 54 profiles. This is a documented review, not an automatic fingerprint refresh.
+
+Live publication and browser checks are reported separately after deployment. These checks do not certify every interpretation, every CI workflow or every available early witness.
+
+---
+
+## Historical follow-up, 24 December: core context queue closed, comparative work expanded
 
 ### Actual reading scope
 
