@@ -13,14 +13,14 @@
     "resembling": 169
   },
   "status_counts": {
-    "open": 873,
+    "open": 863,
     "full-received-bodies-reviewed": 94,
     "related-full-bodies-reviewed": 51,
-    "exact-connected-passages-reviewed": 82,
+    "exact-connected-passages-reviewed": 89,
     "locator-mismatch-reviewed": 7,
     "reused-complete-ebs-review": 22,
     "contrasting-connected-passage-reviewed": 3,
-    "related-embedded-narrative-reviewed": 6,
+    "related-embedded-narrative-reviewed": 9,
     "abbreviated-connected-context-reviewed": 14,
     "related-verse-block-reviewed": 1,
     "fragment-body-reviewed": 1
@@ -1064,6 +1064,13 @@
         "locator": "Kd6:28–30 and 40.1–3",
         "source_blob": "18832931733c19b76d2af8baecd038b296fcae6b",
         "limits": "Not entire Khandhaka. Four great references are contrasted rather than equated."
+      },
+      {
+        "id": "gf20",
+        "status": "selected-original-transliteration-and-published-translation-reviewed-whole-id-open",
+        "locator": "Traces of Gandhāran Buddhism, pp.6–9, folio 3 recto lines 1–3; translated excerpts attributed to BMSC I pp.245–248",
+        "source_url": "https://hermesorder.no/docs/TracesGandharanBuddhism.pdf",
+        "limits": "Partial direct original; translated fragments not equivalent to original readings, full Allon & Salomon article pp.243–273 and manuscript plates remain open. Catalogue range pp.242–284 includes other contributions."
       }
     ],
     "third_pass_chinese_source_blobs": {
@@ -1499,6 +1506,34 @@
         "locator": "Waldschmidt §§1.16–38, 4.3–19, 6.10–14, 9.11–21, 12.5–10, 16.8–10, 29.10–13, 32.32–42; supplied versus preserved distinguished",
         "scope": "selected passages; broad §1.1–33.3 still open"
       }
+    },
+    "twenty_first_pass_sanskrit_source_blobs": {
+      "sf36": {
+        "source_blob": "b2154868f4f22aa6375df5d2c270a5c3cae0a7b6",
+        "scope": "targeted sc257–260, sc296–299"
+      },
+      "sf245": {
+        "source_blob": "fd0070f8d1b481bdb901513b5e43167056c9ba08",
+        "scope": "Wal14.1–26,24.1–52,40.29–30; complete received Mat88 §34.1–169 including merged anchors, Tibetan editorial repetitions; not full SF245"
+      },
+      "sf225": {
+        "source_blob": "3c93312a8ead49113c7efc493849735a8339ceaa",
+        "scope": "complete received Tripāṭhī Ekottarikāgama 28 edition incl missing leaf"
+      },
+      "sf102": {
+        "source_blob": "4afa6098ffb3ce12d4fccdf3563f3726f388e2c1",
+        "scope": "complete received Matsumura avadāna Mat1–24, GBM1451.8–1567.8"
+      },
+      "sf241": {
+        "source_blob": "c753973ba926676d91e800080e161e01ab43917c",
+        "scope": "complete received fragmentary Śakrapraśna edition SC1–43, internal sf236 ID differs; not whole discourse"
+      }
+    },
+    "twenty_first_pass_pali_targeted_source_blobs": {
+      "dn14": "cedafa40199a91d827c61f553a83ce99d5da03cf",
+      "dn16": "639428bc657a1550d612d7f2638b127d291a6a5f",
+      "dn17": "8cc5e7e336b1386166639131f1ef02359cfdcae7",
+      "dn21": "04538abec3442ecb51127de5751a92ee5867833a"
     }
   },
   "relations": [
@@ -8965,7 +9000,8 @@
           "dn14#3.28.2"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Fukita SF36 sc298 (sc296–299 context), DN14:3.28.2–5. Patience and nirvāṇa wording survives in part; latter half largely supplied. Monastic prātimokṣa context, not direct lay instruction."
     },
     {
       "type": "full",
@@ -9497,7 +9533,8 @@
           "dn14#3.7.2"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Fukita SF36 sc257–260, especially sc259 and Fukita 2_146; DN14:3.7.2–7. Mountain-view simile of the Buddha's compassionate view of beings, extensively supplied; decision to teach prince and priest's son is sc258, not proof the verse itself is a lay discourse."
     },
     {
       "type": "full",
@@ -10098,7 +10135,8 @@
           "dn16#2.21.1-#2.25.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Wal14.1–26 compared DN16:2.21–26; preserved portions refer to severe illness, exertion, teacher's fist, conditioned dissolution, self/Dhamma refuge, and internal/external four establishments. Much restored; list at 14.13 entirely supplied. Direct addressee Ānanda, not universal lay prescription; indexed Pāli endpoint ends early."
     },
     {
       "type": "full",
@@ -10541,7 +10579,8 @@
           "dn16#4.42.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Tripāṭhī Tri28.Y, adjacent Z1–4 and complete received SF225 reviewed incl missing leaf. Two meals of equal fruition, awakening and parinirvāṇa; no Cunda or remorse narrative in this unit; adjacent exemplary laywomen/laymen by name, addressed to monks. Restored words not counted as surviving text."
     },
     {
       "type": "full",
@@ -10714,7 +10753,8 @@
           "dn16#5.27.5"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Wal40.29–30 compared DN16:5.27.5–10. Fragmentary age/going-forth verse; Northern second stanza explicitly śīla, samādhi, caraṇa, vidyā and ekāgratā (partly supplied), unlike Pāli text. Subhadra a wanderer, not a household practitioner."
     },
     {
       "type": "full",
@@ -11000,7 +11040,7 @@
         ]
       ],
       "status": "open",
-      "note": "Allon and Salomon 2000, pp.242–284, edition listing located; actual full transliteration and plates not inspected."
+      "note": "Open full manuscript review. Directly consulted Traces of Gandhāran Buddhism pp.6–9 (publisher PDF), folio 3 recto lines 1–3 transliteration plus published English translation of Kharoṣṭhī excerpts, referencing Allon & Salomon 2000 pp.245–248. Funeral of King Mahāsudarśana, including week in oil, cloth, cremation and crossroads stūpa; compare DN16:5.11 and DN17:2.13–17. Translated fragments also preserve female lay disciples in Māra exchange; full article (pp.243–273, including plates) not accessible in consulted listing. Do not equate translation review with original folio coverage."
     },
     {
       "type": "full",
@@ -11020,7 +11060,7 @@
         ]
       ],
       "status": "open",
-      "note": "Open broad range. Selected Waldschmidt edited passages directly inspected §§1.16–38, 4.3–19, 6.10–14, 9.11–21, 12.5–10, 16.8–10, 29.10–13, 32.32–42; distinguish supplied and extant wording. Full range/manuscript plates not inspected."
+      "note": "Open broad range. Selected Waldschmidt edited passages directly inspected §§1.16–38, 4.3–19, 6.10–14, 9.11–21, 12.5–10, 16.8–10, 29.10–13, 32.32–42; distinguish supplied and extant wording. Full range/manuscript plates not inspected. Pass 21 additionally directly inspected §§14.1–26 and 24.1–52; broad range remains open."
     },
     {
       "type": "full",
@@ -11212,7 +11252,8 @@
           "dn17"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Matsumura edition §34.1–169 (HTML anchors 34.1–169, mat88; combined ranges 102–106,108–111,116–120; Tibetan editorial repetitions 159,161,163). Full received digitized section including lacunae and restorations reviewed against DN17 and existing Jhāna study. Four first-dhyāna repetitions (fourth supplied), four brahmavihāras, Brahmā rebirth, king's detachment advice; actual plates not checked. Not a complete independent sūtra."
     },
     {
       "type": "full",
@@ -22105,7 +22146,8 @@
           "sf245#wal24.1-#wal24.52"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Wal24.1–52 and DN16:4.7–11 (not all earlier travel material in indexed range), four negative then positive tests, resort to sūtras not persons; dharmatā conformity explicitly survives in 24.7,30. Monks addressed; relevant by analogy only to lay recipient's verification, not separate lay rule."
     },
     {
       "type": "resembling",
@@ -22120,7 +22162,8 @@
           "dn16#4.1.1-#4.11.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Duplicate locator variant of same Wal24.1–52 range, same comparison DN16:4.7–11. Not additional witness or reading."
     },
     {
       "type": "resembling",
@@ -22546,7 +22589,8 @@
           "dn17"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Matsumura 1988, Mat1–24, GBM1451.8–1567.8 incl Mat23 verses and ending. Complete received avadāna edition, reconstructed words and gaps; ruler addressed; repeated first dhyāna, brahmavihāra/Brahmā rebirth, gifts as conditions not sufficient for awakening. Collateral carrier, not independent early discourse."
     },
     {
       "type": "resembling",
@@ -22793,7 +22837,8 @@
           "dn21"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pinned path sf241.html, internal article ID sf236; Waldschmidt Bruchstücke I pp.60–113, SC1–43 reviewed; fragmentary Śakrapraśnasūtra not complete independent early discourse. Mixed Pāli verses sc7–11 are not Sanskrit readings. SC29–30 non-conflict joy, 37 and 39–42 stream-entry/Dhamma-eye and refuge/upāsaka; Sakka a deity, not ordinary human householder. ID discrepancy retained."
     },
     {
       "type": "resembling",
@@ -23603,5 +23648,5 @@
       "note": "Deva visit/verses vs illness/recovery."
     }
   ],
-  "scope_note": "Initial 99 seed / 1147 pair checkpoint expanded to current 109 seed / 1154 pair scope after simultaneous EBS updates to LA-012, LA-013, LA-021 and LA-022. Earlier dispositions retained. Selected-passage reviews in those entries are not counted as full-witness dispositions in this inventory. Fourth batch retains the 109-seed pinned relation scope; newly inspected non-indexed comparators and later quotations are separately recorded, and MN54/MĀ203 disposition is updated. SHT catalogue entries are still open despite identification of components. Fifth batch retains the frozen 109-seed/1,154 relation universe: 15 new complete Pāli and eight new complete received Chinese bodies (including comparators); selected DN33 and Jātaka verses kept separate. Source-specific related and exact-anchored dispositions reflect inspected material, not separate independent witnesses. AN4.62 and AN5.177 have no indexed exact direct relations within this universe, not proof of no parallel. Sixteenth batch keeps the 109-seed/1,154 relation universe: one additional complete Pāli and five additional complete received Chinese bodies; one targeted reconstructed Sanskrit edition comparison. The shorter Chinese witnesses are complete as received but do not cover the first teaching. Individual SHT-sutta1 components and UF10 remain open. Seventeenth batch retains the frozen 109-seed/1,154 relation universe: three new Pāli and one new Chinese complete received bodies; seven additional dispositions including targeted printed SF30 article. SHT-sutta1 and UF10 remain open after edition-level and catalogue checks respectively. No claim to full manuscript review. Eighteenth batch retains the frozen 109-seed/1,154 relation universe: two new complete received Pāli bodies, two complete received Tibetan quotations in one later carrier, and four new dispositions. SHT2085 remains open; related preceding Tibetan quote is separately recorded. Tibetan Peking folios are catalogue locators only. Nineteenth batch retains the frozen 109-seed/1,154 relation universe: one additional complete received Pāli body, two complete later Sanskrit narrative carriers and three dispositions; selected Chinese Vinaya passages recorded separately while whole-id T1451.35 and gf20 remain open. Twentieth batch retains frozen 109-seed/1,154 relation universe: seven complete received Pāli bodies, completed bounded Chinese Vinaya narrative (not complete host), targeted reconstructed Sanskrit edition and Pāli Vinaya; 27 additional dispositions. Broad SF245, SHT-sutta5 and gf20 remain open."
+  "scope_note": "Initial 99 seed / 1147 pair checkpoint expanded to current 109 seed / 1154 pair scope after simultaneous EBS updates to LA-012, LA-013, LA-021 and LA-022. Earlier dispositions retained. Selected-passage reviews in those entries are not counted as full-witness dispositions in this inventory. Fourth batch retains the 109-seed pinned relation scope; newly inspected non-indexed comparators and later quotations are separately recorded, and MN54/MĀ203 disposition is updated. SHT catalogue entries are still open despite identification of components. Fifth batch retains the frozen 109-seed/1,154 relation universe: 15 new complete Pāli and eight new complete received Chinese bodies (including comparators); selected DN33 and Jātaka verses kept separate. Source-specific related and exact-anchored dispositions reflect inspected material, not separate independent witnesses. AN4.62 and AN5.177 have no indexed exact direct relations within this universe, not proof of no parallel. Sixteenth batch keeps the 109-seed/1,154 relation universe: one additional complete Pāli and five additional complete received Chinese bodies; one targeted reconstructed Sanskrit edition comparison. The shorter Chinese witnesses are complete as received but do not cover the first teaching. Individual SHT-sutta1 components and UF10 remain open. Seventeenth batch retains the frozen 109-seed/1,154 relation universe: three new Pāli and one new Chinese complete received bodies; seven additional dispositions including targeted printed SF30 article. SHT-sutta1 and UF10 remain open after edition-level and catalogue checks respectively. No claim to full manuscript review. Eighteenth batch retains the frozen 109-seed/1,154 relation universe: two new complete received Pāli bodies, two complete received Tibetan quotations in one later carrier, and four new dispositions. SHT2085 remains open; related preceding Tibetan quote is separately recorded. Tibetan Peking folios are catalogue locators only. Nineteenth batch retains the frozen 109-seed/1,154 relation universe: one additional complete received Pāli body, two complete later Sanskrit narrative carriers and three dispositions; selected Chinese Vinaya passages recorded separately while whole-id T1451.35 and gf20 remain open. Twentieth batch retains frozen 109-seed/1,154 relation universe: seven complete received Pāli bodies, completed bounded Chinese Vinaya narrative (not complete host), targeted reconstructed Sanskrit edition and Pāli Vinaya; 27 additional dispositions. Broad SF245, SHT-sutta5 and gf20 remain open. Twenty-first batch retains frozen scope, ten additional dispositions (including duplicate locator variant), with targeted original Sanskrit passages, one complete received embedded royal narrative and three complete received related/fragmentary editions; partial Gāndhārī original transliteration and translated excerpts recorded, whole GF20 relation remains open. No new complete Pāli/Chinese discourse bodies counted."
 }
