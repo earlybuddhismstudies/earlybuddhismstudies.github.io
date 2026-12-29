@@ -172,6 +172,14 @@ def events(raw,blobs):
             r = dict(r, sources=r['sources']+[
                 '_page_requests/speech-in-early-buddhism/coverage.fragment',
                 '_page_requests/speech-in-early-buddhism/ethical-conduct.fragment'])
+        # Exact published blockprint comparison uses bibliographic labels in
+        # sources. All seven recorded page blobs were rechecked at its explicit
+        # revision. Preserve labels and immutable ledger; only normalize this
+        # exact historical record in the derived view.
+        if (key == 'ethical-purification-mn2-mn106-blockprints-20261229'
+                and sha256(encode(r).encode()).hexdigest() == '22cf43d559715be1a609c3cb580cde4dc3ec5b976d0830a512a14f209485d4f2'):
+            r = dict(r, legacy_source_labels=list(r['sources']),
+                     sources=[x for x in r['sources'] if x.startswith('https://')])
         paths = {s.split('#')[0] for s in r['pages']+r['sources'] if not s.startswith('https://')}
         if any(not p.split('#')[0].endswith('.html') for p in r['pages']) or not paths:
             raise ValueError(key)
