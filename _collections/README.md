@@ -79,3 +79,8 @@ Founder request, 28 December 2026. Extend **Early Buddhist Texts** with a chrono
 ## 29 December 2026 — Vinaya recitation and Dīrgha fragment sequences
 
 [uddana-vinaya-and-dirgha-20261229.json](uddana-vinaya-and-dirgha-20261229.json): 73,949 Pāli Vinaya segments; lexical uddāna scan 108 candidates, including 89 exact Tassuddānaṁ markers. T 1451 expressly describes 89 main summaries and contains 111 marked paragraphs (22 internal), with an account of their function; T 1448 medicine has four and T 1421 narrowly zero. Eight-drink and first-council narrative comparisons. Hartmann 1989 pp. 40–43 and SHT V 1290 c R7–9 (OCR of edition) distinguish mnemonic order from manuscript adjacency. Titled Middle Collection candidates remain unresolved. Replay `python3 scripts/check-vinaya-uddana.py --witness-db /path/to/witnesses.sqlite --vinaya-dir /path/to/cached/xml`. Scope is bounded; no original global order or dating asserted.
+
+
+## 29 December 2026 — Remaining Vinaya recensions and manuscript-loss evidence
+
+[uddana-remaining-recensions-20261229.json](uddana-remaining-recensions-20261229.json): bounded source screening T 1425, 1428, 1435; 57 classified chapter/topic-list elements in T 1425, explicit insect-damage note at 362b24; a numerical summary in T 1435. S-V Māṇavikā 229r3/6 compared with Derge Pa 223a4–7 and T1435 405c7–9; D1 and D6 list/repair examples; SHT V 1290 c plate 85 and edition p.210 directly viewed; Hartmann 2002 folio 454v transcription. No global reconstruction. Replay with `python3 scripts/check-uddana-remaining-recensions.py --source-dir /path/to/cached/files`.
