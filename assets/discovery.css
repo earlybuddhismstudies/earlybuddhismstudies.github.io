@@ -206,3 +206,39 @@ body.discovery-home .home-directory-link:focus-visible{
 /* The directory now contains the Project and Pāli landing pages. Keep the
    sidebar's quotation, but don't repeat those shortcut groups on the home page. */
 body.discovery-home:has(.home-directory) .wl-rail .wl-group{display:none!important}
+
+/* The Early Buddhist Path is the featured entry within Dhamma Studies.
+   The original illustration and text retain their exceptional position. */
+body.discovery-home .home-path-layout{
+ display:grid;grid-template-columns:minmax(0,1.30fr) minmax(0,1fr);
+ align-items:center;gap:clamp(20px,3vw,44px);min-width:0;
+}
+body.discovery-home .home-path-layout>.home-directory-links{grid-column:1;grid-row:1}
+body.discovery-home .home-path-layout>.dhamma-path{
+ grid-column:2;grid-row:1;display:block;text-align:center;min-width:0;
+ border:0!important;background:none!important;text-decoration:none!important;
+ padding:20px 0 24px!important;
+}
+body.discovery-home .home-path-layout>.dhamma-path h3{
+ font-family:var(--wl-face,var(--ebs-serif))!important;
+ font-size:clamp(24px,2.4vw,34px)!important;
+ font-weight:400!important;line-height:1.16!important;
+ margin:16px 0 8px!important;color:var(--ps-fg,var(--ebs-heading))!important;
+}
+body.discovery-home .home-path-layout>.dhamma-path p{
+ font:18px/1.5 Georgia,serif!important;color:var(--ps-soft,var(--ebs-muted))!important;
+ margin:0 auto 15px!important;max-width:34ch;text-wrap:balance;
+}
+body.discovery-home .home-path-layout>.dhamma-path img{
+ display:block;width:100%;height:auto;max-width:420px;margin:0 auto;
+}
+body.discovery-home .home-path-layout>.dhamma-path:is(:hover,:focus-visible) h3{
+ color:var(--ps-gold,var(--ebs-ochre))!important;
+}
+/* Read the feature first when space is narrow; never squeeze the text columns. */
+@media(max-width:740px){
+ body.discovery-home .home-path-layout{grid-template-columns:minmax(0,1fr);gap:8px}
+ body.discovery-home .home-path-layout>.dhamma-path{grid-column:1;grid-row:1;padding:12px 0 23px!important;border-bottom:1px solid var(--ebs-line)!important}
+ body.discovery-home .home-path-layout>.home-directory-links{grid-column:1;grid-row:2}
+ body.discovery-home .home-path-layout>.dhamma-path img{max-width:min(100%,360px)}
+}
