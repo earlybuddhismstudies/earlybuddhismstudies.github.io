@@ -25,7 +25,7 @@ findings and historical reconstruction. Cite primary passages and printed pages.
 Do not silently harmonize versions, infer dates from agreement alone or present
 an independently unread witness as reviewed. Keep the fourfold community visible
 as the history grows. The two chronological horizons are the early community and
-the later preservation of early material, not the whole later history of Buddhism.
+the later preservation of early material, not the whole later history of Buddhism. The Traces of Early Buddhism in Later Literature research area in Sources and Historical Method follows passage-level evidence roles A–D and bounded questions; later carriers are not reclassified as EBT.
 
 The Buddha's World remains the thematic textual atlas. Link to it instead of
 duplicating its detailed portraits and reference entries. The Early Buddhist Path
