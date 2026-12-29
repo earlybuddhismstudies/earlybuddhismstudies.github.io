@@ -233,6 +233,19 @@ class Memory(unittest.TestCase):
         self.assertEqual(name('study/sati/index.html'),'concept/sati')
         self.assertEqual(name('texts/dn1.html'),'textual/dn1')
 
+    def test_exact_accumulated_action_checkpoint(self):
+        path = Path(__file__).resolve().parents[1] / '_research-memory/events.jsonl'
+        historical = next(row for line in path.read_text().splitlines()
+                          if (row := json.loads(line))['id']
+                          == 'ethical-purification-accumulated-action-20261229')
+        derived = events(json.dumps(historical), historical['blobs'])[0]
+        self.assertEqual(derived['status'], 'open')
+        self.assertEqual(derived['legacy_source_labels'], historical['sources'])
+        self.assertEqual(derived['recheck'], [])
+        self.assertEqual(set(events(json.dumps(historical), {})[0]['recheck']), set(historical['blobs']))
+        with self.assertRaises(ValueError):
+            events(json.dumps(dict(historical, note=historical['note']+' altered')), {})
+
     def test_prepare(self):
         row = {k:v for k,v in self.row.items() if k not in ('revision','blobs')}
         raw = prepare(row,'a'*40,self.row['blobs'],'')

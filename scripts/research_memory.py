@@ -195,6 +195,15 @@ def events(raw,blobs):
                 and sha256(encode(r).encode()).hexdigest() == '22cf43d559715be1a609c3cb580cde4dc3ec5b976d0830a512a14f209485d4f2'):
             r = dict(r, legacy_source_labels=list(r['sources']),
                      sources=[x for x in r['sources'] if x.startswith('https://')])
+        # This exact open accumulated-action checkpoint contains three
+        # bibliographic labels, not local paths. All six page fingerprints
+        # were verified at ef9358709374675e997f8d4bcf4e1f45c1f527a5.
+        # Preserve its original labels and ledger; never upgrade its status.
+        if (key == 'ethical-purification-accumulated-action-20261229'
+                and sha256(encode(r).encode()).hexdigest()
+                    == '4271d4fa4303463a73a1488c56a07c69d31fc2c4dd5d31749b288f55ea27823c'):
+            r = dict(r, legacy_source_labels=list(r['sources']),
+                     sources=[x for x in r['sources'] if x.startswith('https://')])
         paths = {s.split('#')[0] for s in r['pages']+r['sources'] if not s.startswith('https://')}
         if any(not p.split('#')[0].endswith('.html') for p in r['pages']) or not paths:
             raise ValueError(key)
