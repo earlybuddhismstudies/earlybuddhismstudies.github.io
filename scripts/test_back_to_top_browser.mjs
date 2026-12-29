@@ -352,8 +352,19 @@ try{
           imgs.forEach(img=>img.loading='eager');
           await Promise.all(imgs.map(img=>img.decode()));
           const defs=[...document.querySelectorAll('.ana-visual-table a[href^="#ana-definition-family-"]')];
+          const originals=['training','crossroads','rain'].map(name=>'/assets/lotus/anapanasati/'+name+'.webp');
+          const response=await fetch('/assets/lotus/alpha/manifest.json');
+          const manifest=response.ok?await response.json():{images:{}};
+          const mode=document.documentElement.hasAttribute('data-ebs-night')?'night':'day';
+          const images=imgs.map(img=>{
+            const src=new URL(img.getAttribute('src'),location.href).pathname;
+            const source=originals.find(original=>original===src||
+              (img.dataset.lotusAlpha===mode&&manifest.images?.[original]?.[mode]&&
+               new URL(manifest.images[original][mode],location.href).pathname===src));
+            return {source,src,w:img.naturalWidth,h:img.naturalHeight};
+          });
           return {figures:figs.length, tables:document.querySelectorAll('.ana-visual-table table').length,
-            images:imgs.map(img=>[img.naturalWidth,img.naturalHeight]),
+            images,
             definitionLinks:defs.length, linked:defs.every(a=>document.querySelector(a.hash)?.tagName==='H4'),
             allFit:figs.every(f=>{
               const r=f.getBoundingClientRect();

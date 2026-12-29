@@ -86,7 +86,20 @@ export async function auditConceptArtwork(options = {}) {
   const registryImages = [...document.querySelectorAll('img[data-concept-art]')];
   if (registryImages.some(img => img !== image)) result.errors.push('A second registered concept illustration remains');
   if (options.expectedSource && source !== options.expectedSource) {
-    result.errors.push('Existing opening artwork was not preserved: expected ' + options.expectedSource);
+    // The alpha artwork is a size-optimised derivative of the same original,
+    // not a different opening image. Verify its exact manifest mapping and mode.
+    let matched = false;
+    try {
+      const response = await fetch('/assets/lotus/alpha/manifest.json');
+      if (response.ok) {
+        const manifest = await response.json();
+        const mode = document.documentElement.hasAttribute('data-ebs-night') ? 'night' : 'day';
+        const variant = manifest.images?.[options.expectedSource]?.[mode];
+        matched = Boolean(variant && image.dataset.lotusAlpha === mode &&
+          new URL(variant, location.href).pathname === source);
+      }
+    } catch { /* Missing/unreadable manifest is not proof of artwork identity. */ }
+    if (!matched) result.errors.push('Existing opening artwork was not preserved: expected ' + options.expectedSource);
   }
   if (document.documentElement.scrollWidth > innerWidth + 2) result.errors.push('Concept article overflows the viewport');
   return result;
