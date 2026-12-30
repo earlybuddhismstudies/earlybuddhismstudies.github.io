@@ -23,10 +23,10 @@ function ebsKeepIllustrationCaptions(root=document){
   const figures=[...(root.matches?.('figure.ebs-illustrated-passage')?[root]:[]),...(root.querySelectorAll?.('figure.ebs-illustrated-passage')||[])];
   // Explicit versioned component link prevents a cached parent stylesheet
   // from pairing old figure styles with current editorial markup.
-  if(figures.length&&!document.querySelector('link[data-ebs-illustrated-flow]')){
+  if((figures.length||root.matches?.('.ebs-prose-flow,.ana-prose-illustrated,.history-illustration')||root.querySelector?.('.ebs-prose-flow,.ana-prose-illustrated,.history-illustration'))&&!document.querySelector('link[data-ebs-illustrated-flow]')){
     const css=document.createElement('link');
     css.rel='stylesheet';
-    css.href='/assets/illustrated-passage.css?v='+ebsPresentationVersion('flow-20261230')+'-flow-20261230';
+    css.href='/assets/illustrated-passage.css?v='+ebsPresentationVersion('flow-20261230')+'-sitewide-flow-2';
     css.dataset.ebsIllustratedFlow='';
     document.head.append(css);
   }

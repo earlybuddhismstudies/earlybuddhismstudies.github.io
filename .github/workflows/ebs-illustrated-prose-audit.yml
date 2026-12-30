@@ -3,11 +3,18 @@ on:
   push:
     branches: [main]
     paths:
+      - '**.html'
+      - 'assets/illustrated-passage.css'
+      - 'assets/site-navigation.js'
       - 'scripts/audit_illustrated_prose.py'
+      - 'scripts/test_sitewide_illustrated_prose.mjs'
       - '.github/workflows/ebs-illustrated-prose-audit.yml'
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: ebs-sitewide-illustrated-prose-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   inventory:
     runs-on: ubuntu-latest
@@ -18,3 +25,25 @@ jobs:
         with:
           name: illustration-inventory
           path: ${{ runner.temp }}/illustration-inventory.json
+  responsive:
+    needs: inventory
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check illustrated pages at desktop, phone and tablet sizes
+        run: |
+          python3 scripts/audit_illustrated_prose.py "$RUNNER_TEMP/illustration-inventory.json" > "$RUNNER_TEMP/illustration-inventory.log"
+          python3 -m http.server 8765 > "$RUNNER_TEMP/illustration-server.log" 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          curl --retry 5 --retry-connrefused --retry-delay 1 -fsS http://127.0.0.1:8765/ >/dev/null
+          chrome=$(command -v google-chrome || command -v chromium)
+          node scripts/test_sitewide_illustrated_prose.mjs http://127.0.0.1:8765 "$chrome" "$RUNNER_TEMP/illustration-inventory.json" ${{ matrix.shard }} 8

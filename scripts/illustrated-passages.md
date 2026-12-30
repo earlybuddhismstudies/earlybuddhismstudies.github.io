@@ -30,14 +30,17 @@ stacked. Source links stay in their original paragraphs and caption.
 <h3 id="existing-topic-anchor">Existing topic heading</h3>
 <figure class="ebs-illustrated-passage">
   <div class="ebs-illustrated-passage__body">
-    <img class="ebs-illustrated-passage__image"
-         src="/assets/lotus/approved-illustration.webp"
-         width="540" height="360"
-         alt="Meaningful description of the supplied drawing."
-         loading="lazy">
+    <figure class="ebs-illustrated-passage__media">
+      <img class="ebs-illustrated-passage__image"
+           src="/assets/lotus/approved-illustration.webp"
+           width="540" height="360"
+           alt="Meaningful description of the supplied drawing."
+           loading="lazy">
+      <figcaption>Existing explanatory caption and source links.</figcaption>
+    </figure>
     <p>Source-reviewed prose, with its existing citations.</p>
+    <p class="ebs-illustrated-passage__continuation">Continuation after the illustration.</p>
   </div>
-  <figcaption>Existing explanatory caption and source links.</figcaption>
 </figure>
 ```
 
@@ -53,10 +56,8 @@ The new-page factory accepts this semantic structure in reviewed fragments.
 - At 560px of available figure width, the image floats right at 38% of the
   measure, capped at 18rem, with 1.25rem of separation. The body contains the
   float, and the next topic cannot rise alongside it.
-- The caption always follows both the image and the prose. It uses their full
-  available width instead of forming a tall narrow column under the picture.
-- Narrow columns stack all related paragraphs, the picture (up to 15rem) and
-  then the caption. Add `ebs-illustrated-passage--stacked` to the figure when an unusually
+- The caption stays immediately below its own image, aligned to the illustration width. Following prose uses the same float context; it need not clear the caption.
+- Narrow columns stack the introductory prose, the image (up to 15rem), its caption, then the continuation. Add `ebs-illustrated-passage--stacked` to the figure when an unusually
   short explanation cannot balance even the compact image at a wide width.
 - Preserve aspect ratio, source links, meaningful alt text and section IDs.
   Do not combine this component with legacy split-grid or full-figure float
@@ -77,7 +78,7 @@ other semantic structures.
 
 `scripts/illustration-layout-audit.mjs` is shared by the existing article and
 new-page browser checks. It measures actual text lines and adjacent figures,
-checks that captions follow the complete body, and detects the unfilled area
+checks that captions stay immediately below their own image, and detects the unfilled area
 that appeared in the former rain and crossroads layout. It also checks the
 component's structure, image proportions and narrow-width fit. Its report
 records rendered illustration width and height so changes to picture size can
@@ -122,3 +123,5 @@ Chromium session and saves the screenshots and geometry report as workflow
 artifacts, including when a check fails. The factory's explicit technical-demo
 run inserts the same compact fixture in each of its three unpublished page
 families; actual new-page previews are checked without inserting test content.
+
+The sitewide inventory (`scripts/audit_illustrated_prose.py`) reads every tracked public HTML file, and the responsive audit checks illustration-bearing pages. Standalone history and narrative chapter art retains its approved image placement; its caption uses the same typographic treatment and direct alignment. Uncaptioned art is not given invented captions.
