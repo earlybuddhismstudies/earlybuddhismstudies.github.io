@@ -117,6 +117,56 @@ def illustration_errors(path):
         yield f"cannot decode WebP: {exc}"
 
 
+# Calibrated against the existing monochrome White Lotus sutta illustrations.
+# This is a conservative rejection test, not proof of aesthetic quality.
+TEXTUAL_ART_REFERENCE = "assets/lotus/lotus.webp"
+TEXTUAL_ART_STANDARD = "white-lotus-linework-v1"
+TEXTUAL_ART_CHECKS = {
+    "reference-compared", "fine-sepia-linework", "open-white-space",
+    "no-color-wash-or-heavy-scenery", "source-appropriate-no-buddha",
+    "day-and-night-preview",
+}
+
+
+def textual_palette_errors(path):
+    """Reject colored washes, dense imagery, and loss of open paper."""
+    try:
+        with Image.open(path, formats=["WEBP"]) as img:
+            paper = Image.new("RGBA", img.size, "white")
+            paper.alpha_composite(img.convert("RGBA"))
+            pixels = list(paper.convert("RGB").getdata())
+            n = len(pixels)
+            if not n:
+                return
+            chromatic = sum(max(rgb) - min(rgb) > 45 for rgb in pixels) / n
+            dense = sum(min(rgb) < 220 for rgb in pixels) / n
+            light = sum(min(rgb) > 245 for rgb in pixels) / n
+            for value, threshold, label in [
+                (chromatic, .01, "strong colour (maximum 1%)"),
+                (dense, .35, "dense ink/paint (maximum 35%)"),
+                (1-light, .50, "non-white area (maximum 50%)"),
+            ]:
+                if value > threshold:
+                    yield f"White Lotus illustration: {label}; measured {value:.1%}. Redraw from the approved lotus reference."
+    except (OSError, ValueError, Image.DecompressionBombError) as exc:
+        yield f"cannot inspect White Lotus palette: {exc}"
+
+
+def textual_style_review_errors(path, review):
+    """A signed-off exact asset is required; the script cannot judge imagery."""
+    if not isinstance(review, dict):
+        yield "Missing textual illustration visual review against assets/lotus/lotus.webp"
+        return
+    if review.get("standard") != TEXTUAL_ART_STANDARD or review.get("reference") != TEXTUAL_ART_REFERENCE:
+        yield "Textual illustration must use the current White Lotus reference"
+    if review.get("method") not in {"imagegen-reference", "original-hand-drawn"}:
+        yield "Record reference-based image generation or original hand drawing"
+    if review.get("sha256") != hashlib.sha256(path.read_bytes()).hexdigest():
+        yield "Missing or stale textual illustration visual-review digest"
+    checks = review.get("checks")
+    if not isinstance(checks, list) or set(map(str, checks)) != TEXTUAL_ART_CHECKS:
+        yield "Complete the explicit White Lotus visual-review checklist"
+
 def main():
     directory = ROOT / "texts"
     entries = Study(directory / "sutta-studies.html").entries
@@ -159,6 +209,7 @@ def main():
                 errors.append(f"{path.name} — invalid or truncated WebP illustration")
             else:
                 errors.extend(f"{path.name} — {msg}" for msg in illustration_errors(image))
+                errors.extend(f"{path.name} — {msg}" for msg in textual_palette_errors(image))
             digest = hashlib.sha256(data).digest()
             if digest in seen_images:
                 errors.append(f"{path.name} — same illustration as {seen_images[digest]}")

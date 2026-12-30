@@ -24,6 +24,34 @@ margins and whether the same bytes are already used for another illustration.
 Visual style, subject appropriateness and meaningful uniqueness require actual
 editorial inspection. No artwork is synthesized or transformed by this script.
 
+**Textual illustration quality gate (mandatory).** Read the homepage lotus
+(`assets/lotus/lotus.webp`) as a direct visual reference *before* generating;
+use reference-based image generation, or original hand drawing. Do not rely on
+a text-only style prompt or a CSS filter to repair coloured landscape painting.
+Visually compare the final 540 × 360 asset against the lotus and approved sutta
+illustrations such as MN 3 and DN 6. Preserve fine warm grey-brown linework,
+sparse hatching, open white paper, no colour washes, no heavy scenery, no Buddha
+depiction, and source-appropriate motifs. Inspect actual day/night variants with
+the central alpha pipeline; inspect at desktop and mobile reading sizes.
+Set `illustration.style_review` only after this review:
+
+```json
+{
+  "standard": "white-lotus-linework-v1",
+  "reference": "assets/lotus/lotus.webp",
+  "method": "imagegen-reference",
+  "sha256": "<SHA-256 of exact WebP bytes>",
+  "checks": ["reference-compared", "fine-sepia-linework", "open-white-space",
+    "no-color-wash-or-heavy-scenery", "source-appropriate-no-buddha",
+    "day-and-night-preview"]
+}
+```
+
+The factory rejects missing/stale records and strongly coloured, dense or
+filled images. The independent Textual Studies structure workflow also rejects
+palette violations on all published sutta art, including manual page creation.
+These tests detect deviations but do not replace editorial visual review.
+
 Thematic overview pages use the existing root URL convention. Other families,
 the Vinaya chapter generator, Similes & Metaphors and existing studies keep
 their established maintenance workflows. No existing page is adopted by the
