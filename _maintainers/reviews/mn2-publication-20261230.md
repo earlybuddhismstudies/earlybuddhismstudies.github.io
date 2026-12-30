@@ -7,3 +7,6 @@ Guarded writer run 52647804169 completed its audit, but its write-stage translat
 
 ## Factory write completed
 The audit and publish jobs for [run 52648361489](https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/52648361489) completed successfully. Created page verified at `22560c186f15782c1d537573599e3d30f9a7a021`, Git blob `dc2d8a54c887d15c8451490d65555378a046d3df`; no draft banner, exact EBS translation provenance and edition-aware correction present. Twelve dependent study/register additions verified at the same revision. The actual generated page has 131 static main-text nodes and no missing Swedish mappings; the shared language manifest now registers the Swedish file. Public Pages deployment verification remains separate.
+
+## Append-only research memory integrity
+The published event `mn2-edition-aware-final-20261230` named its source dossier but omitted its blob fingerprint. The historical file was verified at event revision `22560c186f15782c1d537573599e3d30f9a7a021`: SHA `e8b8d181d33a88313250f1bd22d830e69fa0ee34`. The existing validator now recovers only that pinned fingerprint for that event/revision/page identity, keeping the event history intact. No other validation is relaxed. Two exact event rows parsed and all 13 research-memory unit tests passed.

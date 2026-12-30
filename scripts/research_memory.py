@@ -224,6 +224,17 @@ def events(raw,blobs):
             r = dict(r, blobs=dict(r['blobs'], **recovered))
             paths.difference_update('/'+path for path in recovered)
             paths.update(recovered)
+        # The MN 2 edition-aware event named its dossier as a source but omitted
+        # that exact blob from the append-only record. Recover only the verified
+        # historical dossier fingerprint, preserving the original ledger bytes.
+        if (key == 'mn2-edition-aware-final-20261230'
+                and r['revision'] == '22560c186f15782c1d537573599e3d30f9a7a021'
+                and r['blobs'].get('texts/mn2.html') == 'dc2d8a54c887d15c8451490d65555378a046d3df'
+                and '_maintainers/reviews/mn2-source-review-20261230.md' in paths
+                and '_maintainers/reviews/mn2-source-review-20261230.md' not in r['blobs']):
+            r = dict(r, blobs=dict(r['blobs'], **{
+                '_maintainers/reviews/mn2-source-review-20261230.md': 'e8b8d181d33a88313250f1bd22d830e69fa0ee34'
+            }))
         # Supplementary maintainer review records may be fingerprinted as
         # audit dependencies without treating them as original-text sources.
         fingerprints = set(r['blobs'])
@@ -454,3 +465,4 @@ if __name__=='__main__':
         lookup(sys.argv[1])
     else:
         build()
+
