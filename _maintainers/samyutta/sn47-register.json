@@ -2,7 +2,7 @@
   "schema": 1,
   "collection": "sn47",
   "date": "2026-12-30",
-  "status": "open",
+  "status": "bounded_review_complete_source_gap_open",
   "research_base": "abda762cd87c7ae6059ec4da644ff7045d86a676",
   "received_source": {
     "repository": "suttacentral/bilara-data",
@@ -14,7 +14,7 @@
     "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
     "file": "relationship/new_parallels.json",
     "blob": "e7fc70151a37a26e9046da78ac130b748d508373",
-    "scope": "complete contiguous SN47 outgoing keys; reverse-only discovery not certified; legacy grouped candidates separately retained"
+    "scope": "Complete outgoing and incoming SN47 keys, archive artifact 17926143242 (same sc-data revision); 190 unique directed records, 99 previously outgoing, 91 additional incoming, 89 exact reciprocals and 2 additional discourse-scope records whose counterpart bodies were previously read. No assertion of exhaustive discovery beyond pinned catalogue."
   },
   "prior_sources": [
     "_maintainers/satipatthana/sn47-context-review-20261228.md",
@@ -1347,9 +1347,9 @@
       "to": "sht-sutta83",
       "relation": "resembling",
       "level": "discourse",
-      "witness_context": "open",
-      "review_source": null,
-      "alignment": "relation_catalogue_lead_not_independent_certification"
+      "witness_context": "printed_fragment_context_reviewed_identity_disputed",
+      "review_source": "https://content.staatsbibliothek-berlin.de/dc/187963595X-0284/full/full/0/default.jpg",
+      "alignment": "SHT IX p.268, 2753c (p.269 n.7 identifies former IV 165 fragment 43); surviving split/faction and Dharma/ascetic fragments are more compatible with DN29:1.4–7 than DN28:2.9–11 or SN47.12:6.9–11; fragmentary, not a confirmed alignment. No four-field wording survives on fragment c. Individual manuscript not examined."
     },
     {
       "from": "sn47.12",
@@ -2532,6 +2532,17 @@
       "blob": "d3fff27a7d0055d8def51d9f21bbb86a0efb7e0f",
       "scope": "complete received unit",
       "note": "AN 2.36:2.2, 3.2 and abbreviated 4.1 (catalogue anchor 2.1) share restraint formula; discourse concerns fetters and calm conduct, not four-field practice."
+    },
+    "sht-sutta83": {
+      "source": "https://content.staatsbibliothek-berlin.de/dc/187963595X-0284/full/full/0/default.jpg",
+      "scope": "visual reading of printed transcription SHT IX p.268 c and p.269 notes, not manuscript facsimile",
+      "note": "SHT IX p.268, 2753c (p.269 n.7 identifies former IV 165 fragment 43); surviving split/faction and Dharma/ascetic fragments are more compatible with DN29:1.4–7 than DN28:2.9–11 or SN47.12:6.9–11; fragmentary, not a confirmed alignment. No four-field wording survives on fragment c. Individual manuscript not examined.",
+      "additional_sources": [
+        "https://content.staatsbibliothek-berlin.de/dc/187963595X-0285/full/full/0/default.jpg",
+        "https://adw-goe.de/fileadmin/forschungsprojekte/sanskrit_woerterbuch/bilder/konk_da_uh.pdf#page=4",
+        "https://suttacentral.net/dn29/pli/ms#1.4",
+        "https://suttacentral.net/dn28/pli/ms#2.9"
+      ]
     }
   },
   "additional_witnesses": [
@@ -2550,17 +2561,1174 @@
       "limit": "identifiable quotation in later carrier, not whole discourse"
     },
     {
-      "id": "SF61 / SHT sutta83",
+      "id": "SF61",
       "related_to": "sn47.12",
-      "status": "open_original_not_consulted",
-      "source": "_maintainers/satipatthana/sht-identity-review-20261229.md",
-      "limit": "Do not conflate DN28 Prāsādika with DN29 Prasādanīya; Hartmann pp. 242–246 inaccessible."
+      "status": "unavailable_original_not_consulted",
+      "source": "https://dhammatalks.net/suttacentral/sc2016/sc/sf61.html",
+      "limit": "Hartmann 1991 pp.242–246 located bibliographically, not obtained; no positive or negative claim."
+    },
+    {
+      "id": "SHT 2753c",
+      "related_to": "sn47.12",
+      "status": "printed_fragment_reviewed_identity_disputed",
+      "source": "https://content.staatsbibliothek-berlin.de/dc/187963595X-0284/full/full/0/default.jpg",
+      "limit": "SHT IX p.268, 2753c (p.269 n.7 identifies former IV 165 fragment 43); surviving split/faction and Dharma/ascetic fragments are more compatible with DN29:1.4–7 than DN28:2.9–11 or SN47.12:6.9–11; fragmentary, not a confirmed alignment. No four-field wording survives on fragment c. Individual manuscript not examined."
     }
   ],
   "gaps": [
-    "Full reverse/other catalogue discovery and edition reconciliation; no claim of exhaustive catalogue coverage.",
-    "Two known directed resembling candidates remain unresolved: SF 61 (Hartmann 1991 pp. 242–246) and SHT sutta 83 (identity/edition). Original not consulted; retain open. For other reviewed rows, full apparatus and genealogy remain distinct from bounded passage review.",
-    "Full cross-language lexical and semantic discovery including Gāndhārī, Tibetan and Vinaya; do not infer absence.",
-    "Check any new reading against counterevidence, source revision, and affected concept/thematic studies before closure."
-  ]
+    "SF61 original Hartmann 1991 pp.242–246 unavailable; do not claim this text reviewed.",
+    "SHT 2753c printed edition checked; likely DN29 family but fragmentary, manuscript-specific collation remains open.",
+    "Broader semantic, manuscript and Chinese apparatus discovery beyond bounded inventories remains open; no exhaustive completeness claim.",
+    "Global site quality checks still require successful rerun; publication verification distinct from scientific scope."
+  ],
+  "incoming_catalogue": [
+    {
+      "from": "dn22#22.24",
+      "to": "sn47.1#2.1",
+      "relation": "full",
+      "level": "passage",
+      "witness_context": "direct_this_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn22_root-pli-ms.json",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "kv1.9#10.1",
+      "to": "sn47.1#2.1",
+      "relation": "mentions",
+      "level": "passage",
+      "witness_context": "citation_only_not_early_parallel",
+      "review_source": null,
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "mn10#47.1",
+      "to": "sn47.1#2.1",
+      "relation": "full",
+      "level": "passage",
+      "witness_context": "direct_this_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/mn/mn10_root-pli-ms.json",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa607",
+      "to": "sn47.1",
+      "relation": "full",
+      "level": "discourse",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sn47-context-review-20261228.md",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa615",
+      "to": "sn47.10",
+      "relation": "full",
+      "level": "discourse",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sn47-context-review-20261228.md",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "cnd6#24.1-#25.1",
+      "to": "sn47.11",
+      "relation": "mentions",
+      "level": "passage",
+      "witness_context": "citation_only_not_early_parallel",
+      "review_source": null,
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa614",
+      "to": "sn47.11",
+      "relation": "full",
+      "level": "discourse",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sa605-639-context-review-20261228.md",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "da18",
+      "to": "sn47.12",
+      "relation": "resembling",
+      "level": "discourse",
+      "witness_context": "direct_this_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da/da18.html",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "dn28",
+      "to": "sn47.12",
+      "relation": "resembling",
+      "level": "discourse",
+      "witness_context": "direct_this_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn28_root-pli-ms.json",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa498",
+      "to": "sn47.12",
+      "relation": "full",
+      "level": "discourse",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sn47-context-review-20261228.md",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sf61",
+      "to": "sn47.12",
+      "relation": "resembling",
+      "level": "discourse",
+      "witness_context": "open",
+      "review_source": null,
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sht-sutta83",
+      "to": "sn47.12",
+      "relation": "resembling",
+      "level": "discourse",
+      "witness_context": "printed_fragment_context_reviewed_identity_disputed",
+      "review_source": "https://content.staatsbibliothek-berlin.de/dc/187963595X-0284/full/full/0/default.jpg",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "t18",
+      "to": "sn47.12",
+      "relation": "resembling",
+      "level": "discourse",
+      "witness_context": "direct_this_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da-ot/t18.html",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "ea26.9",
+      "to": "sn47.13",
+      "relation": "resembling",
+      "level": "discourse",
+      "witness_context": "direct_this_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea26/ea26.9.html",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa638",
+      "to": "sn47.13",
+      "relation": "full",
+      "level": "discourse",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sn47-context-review-20261228.md",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa639",
+      "to": "sn47.14",
+      "relation": "full",
+      "level": "discourse",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sn47-context-review-20261228.md",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa625",
+      "to": "sn47.15",
+      "relation": "full",
+      "level": "discourse",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sa605-639-context-review-20261228.md",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa624",
+      "to": "sn47.16",
+      "relation": "full",
+      "level": "discourse",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sa605-639-context-review-20261228.md",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa634",
+      "to": "sn47.17",
+      "relation": "full",
+      "level": "discourse",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sa605-639-context-review-20261228.md",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "cnd22#46.1",
+      "to": "sn47.18#6.1",
+      "relation": "mentions",
+      "level": "passage",
+      "witness_context": "citation_only_not_early_parallel",
+      "review_source": null,
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "cnd23#14.1",
+      "to": "sn47.18#6.1",
+      "relation": "mentions",
+      "level": "passage",
+      "witness_context": "citation_only_not_early_parallel",
+      "review_source": null,
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "mnd16#47.1",
+      "to": "sn47.18#6.1",
+      "relation": "mentions",
+      "level": "passage",
+      "witness_context": "citation_only_not_early_parallel",
+      "review_source": null,
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "ne37#516.1",
+      "to": "sn47.18#6.1",
+      "relation": "mentions",
+      "level": "passage",
+      "witness_context": "citation_only_not_early_parallel",
+      "review_source": null,
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "t212.13#vgns13.16",
+      "to": "sn47.18#6.1",
+      "relation": "full",
+      "level": "passage",
+      "witness_context": "direct_this_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/lzh-dhp/t212/t212.13.html",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "t213.12#vgns12.15",
+      "to": "sn47.18#6.1",
+      "relation": "full",
+      "level": "passage",
+      "witness_context": "direct_this_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/lzh-dhp/t213/t213.12.html",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "uv-kg12#vuv257",
+      "to": "sn47.18#6.1",
+      "relation": "full",
+      "level": "passage",
+      "witness_context": "direct_this_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/xct/sutta/uv-kg/uv-kg12.html",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "uv12#uv12.13",
+      "to": "sn47.18#6.1",
+      "relation": "full",
+      "level": "passage",
+      "witness_context": "direct_this_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/uv/uv12.html",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "uvs12#uvs12.13",
+      "to": "sn47.18#6.1",
+      "relation": "full",
+      "level": "passage",
+      "witness_context": "direct_this_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/uvs/uvs12.html",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa619",
+      "to": "sn47.19",
+      "relation": "full",
+      "level": "discourse",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sn47-context-review-20261228.md",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "mil7.3.7#1.1",
+      "to": "sn47.2#2.1",
+      "relation": "mentions",
+      "level": "passage",
+      "witness_context": "citation_only_not_early_parallel",
+      "review_source": null,
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa622",
+      "to": "sn47.2",
+      "relation": "full",
+      "level": "discourse",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sn47-context-review-20261228.md",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa623",
+      "to": "sn47.20",
+      "relation": "full",
+      "level": "discourse",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sa605-639-context-review-20261228.md",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa628",
+      "to": "sn47.21",
+      "relation": "resembling",
+      "level": "discourse",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sa605-639-context-review-20261228.md",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa629",
+      "to": "sn47.23",
+      "relation": "full",
+      "level": "discourse",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sa605-639-context-review-20261228.md",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "arv13",
+      "to": "sn47.24",
+      "relation": "full",
+      "level": "discourse",
+      "witness_context": "direct_this_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/arv/arv13.html",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa606",
+      "to": "sn47.24",
+      "relation": "full",
+      "level": "discourse",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sa605-639-context-review-20261228.md",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa627",
+      "to": "sn47.26",
+      "relation": "resembling",
+      "level": "discourse",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sa605-639-context-review-20261228.md",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa537",
+      "to": "sn47.28",
+      "relation": "full",
+      "level": "discourse",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sa-other-context-register-20261228.tsv",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa538",
+      "to": "sn47.28",
+      "relation": "resembling",
+      "level": "discourse",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sa-other-context-register-20261228.tsv",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sn52.6",
+      "to": "sn47.28",
+      "relation": "full",
+      "level": "discourse",
+      "witness_context": "direct_this_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn52/sn52.6_root-pli-ms.json",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "an8.63",
+      "to": "sn47.3",
+      "relation": "resembling",
+      "level": "discourse",
+      "witness_context": "pali_review_reused",
+      "review_source": "_maintainers/satipatthana/an-other-context-register-20261228.tsv",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "ma76",
+      "to": "sn47.3",
+      "relation": "resembling",
+      "level": "discourse",
+      "witness_context": "direct_this_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ma/ma76.html",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "ne8#6.1",
+      "to": "sn47.3#2.1",
+      "relation": "mentions",
+      "level": "passage",
+      "witness_context": "citation_only_not_early_parallel",
+      "review_source": null,
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa1038",
+      "to": "sn47.30",
+      "relation": "full",
+      "level": "discourse",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sa-other-context-register-20261228.tsv",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa608",
+      "to": "sn47.33",
+      "relation": "resembling",
+      "level": "discourse",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sa605-639-context-review-20261228.md",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa610",
+      "to": "sn47.39",
+      "relation": "full",
+      "level": "discourse",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sa605-639-context-review-20261228.md",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa621",
+      "to": "sn47.4",
+      "relation": "full",
+      "level": "discourse",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sn47-context-review-20261228.md",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa608",
+      "to": "sn47.41",
+      "relation": "resembling",
+      "level": "discourse",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sa605-639-context-review-20261228.md",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa609",
+      "to": "sn47.42",
+      "relation": "full",
+      "level": "discourse",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sn47-context-review-20261228.md",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "cnd22#46.1",
+      "to": "sn47.43#6.1",
+      "relation": "mentions",
+      "level": "passage",
+      "witness_context": "citation_only_not_early_parallel",
+      "review_source": null,
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "cnd23#14.1",
+      "to": "sn47.43#6.1",
+      "relation": "mentions",
+      "level": "passage",
+      "witness_context": "citation_only_not_early_parallel",
+      "review_source": null,
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "mnd16#47.1",
+      "to": "sn47.43#6.1",
+      "relation": "mentions",
+      "level": "passage",
+      "witness_context": "citation_only_not_early_parallel",
+      "review_source": null,
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "ne37#516.1",
+      "to": "sn47.43#6.1",
+      "relation": "mentions",
+      "level": "passage",
+      "witness_context": "citation_only_not_early_parallel",
+      "review_source": null,
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa-2.102",
+      "to": "sn47.43",
+      "relation": "full",
+      "level": "discourse",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sn47-context-review-20261228.md",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa-3.4",
+      "to": "sn47.43",
+      "relation": "full",
+      "level": "discourse",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sn47-context-review-20261228.md",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa1189",
+      "to": "sn47.43",
+      "relation": "full",
+      "level": "discourse",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sn47-context-review-20261228.md",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "t212.13#vgns13.16",
+      "to": "sn47.43#6.1",
+      "relation": "full",
+      "level": "passage",
+      "witness_context": "direct_this_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/lzh-dhp/t212/t212.13.html",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "t213.12#vgns12.15",
+      "to": "sn47.43#6.1",
+      "relation": "full",
+      "level": "passage",
+      "witness_context": "direct_this_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/lzh-dhp/t213/t213.12.html",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "uv-kg12#vuv257",
+      "to": "sn47.43#6.1",
+      "relation": "full",
+      "level": "passage",
+      "witness_context": "direct_this_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/xct/sutta/uv-kg/uv-kg12.html",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "uv12#uv12.13",
+      "to": "sn47.43#6.1",
+      "relation": "full",
+      "level": "passage",
+      "witness_context": "direct_this_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/uv/uv12.html",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "uvs12#uvs12.13",
+      "to": "sn47.43#6.1",
+      "relation": "full",
+      "level": "passage",
+      "witness_context": "direct_this_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/uvs/uvs12.html",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa611#t0171b25-#t0171b28",
+      "to": "sn47.45",
+      "relation": "full",
+      "level": "passage",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sn47-context-review-20261228.md",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa725",
+      "to": "sn47.45",
+      "relation": "resembling",
+      "level": "discourse",
+      "witness_context": "direct_this_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa701-800/sa725.html",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa767",
+      "to": "sn47.45",
+      "relation": "resembling",
+      "level": "discourse",
+      "witness_context": "direct_this_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa701-800/sa767.html",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "an2.36#2.1",
+      "to": "sn47.46#2.1",
+      "relation": "full",
+      "level": "passage",
+      "witness_context": "direct_this_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an2/an2.32-41_root-pli-ms.json",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "dn2#42.1",
+      "to": "sn47.46#2.1",
+      "relation": "full",
+      "level": "passage",
+      "witness_context": "direct_this_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn2_root-pli-ms.json",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "mil7.3.2#3.1",
+      "to": "sn47.46#2.1",
+      "relation": "mentions",
+      "level": "passage",
+      "witness_context": "citation_only_not_early_parallel",
+      "review_source": null,
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "mn6#2.1",
+      "to": "sn47.46#2.1",
+      "relation": "full",
+      "level": "passage",
+      "witness_context": "direct_this_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/mn/mn6_root-pli-ms.json",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "ne8#6.1",
+      "to": "sn47.46#3.1",
+      "relation": "mentions",
+      "level": "passage",
+      "witness_context": "citation_only_not_early_parallel",
+      "review_source": null,
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa637",
+      "to": "sn47.46",
+      "relation": "resembling",
+      "level": "discourse",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sa605-639-context-review-20261228.md",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "vb12#1.1",
+      "to": "sn47.46#2.1",
+      "relation": "mentions",
+      "level": "passage",
+      "witness_context": "citation_only_not_early_parallel",
+      "review_source": null,
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "an5.52",
+      "to": "sn47.5#1.1",
+      "relation": "full",
+      "level": "passage",
+      "witness_context": "direct_this_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an5/an5.52_root-pli-ms.json",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "ea32.2",
+      "to": "sn47.5#1.1",
+      "relation": "full",
+      "level": "passage",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sn47-context-review-20261228.md",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa611#t0171b25-#t0171b28",
+      "to": "sn47.5#2.1",
+      "relation": "full",
+      "level": "passage",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sn47-context-review-20261228.md",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa611#t0171c01-#t0171c04",
+      "to": "sn47.5#1.1",
+      "relation": "full",
+      "level": "passage",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sn47-context-review-20261228.md",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa725",
+      "to": "sn47.5",
+      "relation": "resembling",
+      "level": "discourse",
+      "witness_context": "direct_reused_discrepant_scope",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa701-800/sa725.html",
+      "alignment": "additional discourse-level direction, forward rows at passage level; body already checked"
+    },
+    {
+      "from": "sa767",
+      "to": "sn47.5",
+      "relation": "resembling",
+      "level": "discourse",
+      "witness_context": "direct_reused_discrepant_scope",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa701-800/sa767.html",
+      "alignment": "additional discourse-level direction, forward rows at passage level; body already checked"
+    },
+    {
+      "from": "mil7.2.2#7.1",
+      "to": "sn47.6#4.1",
+      "relation": "mentions",
+      "level": "passage",
+      "witness_context": "citation_only_not_early_parallel",
+      "review_source": null,
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa617",
+      "to": "sn47.6",
+      "relation": "full",
+      "level": "discourse",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sa605-639-context-review-20261228.md",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "mnd16#127.1",
+      "to": "sn47.7#3.1",
+      "relation": "mentions",
+      "level": "passage",
+      "witness_context": "citation_only_not_early_parallel",
+      "review_source": null,
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "mnd16#132.1",
+      "to": "sn47.7#4.1",
+      "relation": "mentions",
+      "level": "passage",
+      "witness_context": "citation_only_not_early_parallel",
+      "review_source": null,
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa620",
+      "to": "sn47.7",
+      "relation": "full",
+      "level": "discourse",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sa605-639-context-review-20261228.md",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sa616",
+      "to": "sn47.8",
+      "relation": "full",
+      "level": "discourse",
+      "witness_context": "reviewed_reused",
+      "review_source": "_maintainers/satipatthana/sn47-context-review-20261228.md",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "da2",
+      "to": "sn47.9",
+      "relation": "resembling",
+      "level": "discourse",
+      "witness_context": "direct_this_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da/da2.html",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "dn16#2.21.1-#2.25.1",
+      "to": "sn47.9",
+      "relation": "full",
+      "level": "passage",
+      "witness_context": "direct_this_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn16_root-pli-ms.json",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "mil5.2.2",
+      "to": "sn47.9",
+      "relation": "mentions",
+      "level": "discourse",
+      "witness_context": "citation_only_not_early_parallel",
+      "review_source": null,
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "mil5.2.7",
+      "to": "sn47.9",
+      "relation": "mentions",
+      "level": "discourse",
+      "witness_context": "citation_only_not_early_parallel",
+      "review_source": null,
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "sf245#wal14.1-#wal14.26",
+      "to": "sn47.9",
+      "relation": "full",
+      "level": "passage",
+      "witness_context": "direct_this_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf245.html",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "t1451.36",
+      "to": "sn47.9",
+      "relation": "resembling",
+      "level": "discourse",
+      "witness_context": "direct_this_pass",
+      "review_source": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T24/T24n1451.xml",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "t5",
+      "to": "sn47.9",
+      "relation": "resembling",
+      "level": "discourse",
+      "witness_context": "direct_this_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da-ot/t5.html",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    },
+    {
+      "from": "t6",
+      "to": "sn47.9",
+      "relation": "resembling",
+      "level": "discourse",
+      "witness_context": "direct_this_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da-ot/t6.html",
+      "alignment": "exact reciprocal, same witness assessment; do not double count"
+    }
+  ],
+  "apparatus_review": {
+    "pin": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+    "artifact": 17926143242,
+    "scope": "All 55 nonempty Pāli apparatus segment entries in 30 source files read; selected meaning-sensitive source roots rechecked; no manuscript-level or complete Chinese apparatus collation.",
+    "files": [
+      {
+        "path": "variant/pli/ms/sutta/sn/sn47/sn47.12_variant-pli-ms.json",
+        "blob": "c8c994357b7681fb362eabaceb0df897612347e4",
+        "refs": [
+          "sn47.12:1.1",
+          "sn47.12:4.1",
+          "sn47.12:5.1",
+          "sn47.12:6.1",
+          "sn47.12:6.3",
+          "sn47.12:6.9"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn47/sn47.14_variant-pli-ms.json",
+        "blob": "951c099d15bc497d0b8ba245afbb6969ff69c7bd",
+        "refs": [
+          "sn47.14:2.4"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn47/sn47.13_variant-pli-ms.json",
+        "blob": "54ff8926cf4096edf59f980734de45b4bdcf0d16",
+        "refs": [
+          "sn47.13:6.1"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn47/sn47.19_variant-pli-ms.json",
+        "blob": "5f43bf7ada8ed726b870c7bc394946bd57da8a3a",
+        "refs": [
+          "sn47.19:1.8"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn47/sn47.10_variant-pli-ms.json",
+        "blob": "d432a1543f7cbb98a751825e2df07a8653692522",
+        "refs": [
+          "sn47.10:0.3",
+          "sn47.10:2.1",
+          "sn47.10:5.3",
+          "sn47.10:6.4",
+          "sn47.10:6.8"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn47/sn47.11_variant-pli-ms.json",
+        "blob": "4f602806ff4be2abaaa80ed16491eadbbc227893",
+        "refs": [
+          "sn47.11:0.2"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn47/sn47.20_variant-pli-ms.json",
+        "blob": "2968426d48bf993bf5b4d17256cc1d5c8a291051",
+        "refs": [
+          "sn47.20:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn47/sn47.21_variant-pli-ms.json",
+        "blob": "652e98b6563d1e265e7317c110e45d5546e1ca3b",
+        "refs": [
+          "sn47.21:2.2"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn47/sn47.31_variant-pli-ms.json",
+        "blob": "f21228bbd74803224655a8d6219f79003f6c29e5",
+        "refs": [
+          "sn47.31:0.2",
+          "sn47.31:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn47/sn47.22_variant-pli-ms.json",
+        "blob": "40b2185a3ffe4946b5e302a6dae24293bf267a46",
+        "refs": [
+          "sn47.22:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn47/sn47.25_variant-pli-ms.json",
+        "blob": "56d78fcf36b869c6635453a83414a57112bcf038",
+        "refs": [
+          "sn47.25:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn47/sn47.2_variant-pli-ms.json",
+        "blob": "4731b56f0b098fcf242e063d87dac03035bb76a6",
+        "refs": [
+          "sn47.2:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn47/sn47.28_variant-pli-ms.json",
+        "blob": "924fa96ee3a8e7ba6c20576452d3b23d22594781",
+        "refs": [
+          "sn47.28:1.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn47/sn47.24_variant-pli-ms.json",
+        "blob": "4091694dc6d2d7e95758f38328d51a78cf207efc",
+        "refs": [
+          "sn47.24:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn47/sn47.26_variant-pli-ms.json",
+        "blob": "080d265a23a66aab65b881a29117aca49498efc6",
+        "refs": [
+          "sn47.26:1.1",
+          "sn47.26:1.4"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn47/sn47.29_variant-pli-ms.json",
+        "blob": "c534842deb71aa81decaa1c98641cbb02eeee62f",
+        "refs": [
+          "sn47.29:1.2",
+          "sn47.29:4.1"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn47/sn47.33_variant-pli-ms.json",
+        "blob": "ee55b5061abbb6d9477c6091e029cbc13ad30b01",
+        "refs": [
+          "sn47.33:1.1"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn47/sn47.4_variant-pli-ms.json",
+        "blob": "2a2641d4e90ae4364435a09ee86249f28d775803",
+        "refs": [
+          "sn47.4:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn47/sn47.35_variant-pli-ms.json",
+        "blob": "1296812bde3dd8eab01c60e332c96b8269cff514",
+        "refs": [
+          "sn47.35:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn47/sn47.46_variant-pli-ms.json",
+        "blob": "6ecfd0aa18d2f7343c76fb7962afc7a7bd9280fb",
+        "refs": [
+          "sn47.46:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn47/sn47.38_variant-pli-ms.json",
+        "blob": "6b7aaffc8304e40c2cbbd6b1a0ef9e650f38eef3",
+        "refs": [
+          "sn47.38:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn47/sn47.3_variant-pli-ms.json",
+        "blob": "67b81b88096c0616c2afbf11bd68656910d48817",
+        "refs": [
+          "sn47.3:1.4"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn47/sn47.34_variant-pli-ms.json",
+        "blob": "1f60337b5eb5a90b9d5a89bb6e77ff145c1b4377",
+        "refs": [
+          "sn47.34:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn47/sn47.44_variant-pli-ms.json",
+        "blob": "3bb50cf1368aa58d7f06a990e153a4e6cdf7cd23",
+        "refs": [
+          "sn47.44:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn47/sn47.51-62_variant-pli-ms.json",
+        "blob": "1c53dc05d685c09bc9b87032fb2786f3987e8a60",
+        "refs": [
+          "sn47.51-62:0.2",
+          "sn47.51-62:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn47/sn47.5_variant-pli-ms.json",
+        "blob": "ac8c84c0dd545ce27be5da79644b9685cb444012",
+        "refs": [
+          "sn47.5:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn47/sn47.6_variant-pli-ms.json",
+        "blob": "c5d18fd1fa3ab8d95fc47673914e4078522bf53a",
+        "refs": [
+          "sn47.6:1.3",
+          "sn47.6:1.4",
+          "sn47.6:1.7",
+          "sn47.6:2.2",
+          "sn47.6:2.3",
+          "sn47.6:2.6"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn47/sn47.8_variant-pli-ms.json",
+        "blob": "815be40e81c870b2c3bff5d2cc19dfd49fa6d331",
+        "refs": [
+          "sn47.8:1.1"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn47/sn47.7_variant-pli-ms.json",
+        "blob": "f6d69ed56e023ed48d97240335ef2333e2d672a0",
+        "refs": [
+          "sn47.7:2.13",
+          "sn47.7:2.14"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn47/sn47.9_variant-pli-ms.json",
+        "blob": "bcfb8eb265f9ad8485b6135927334e5156aab8a8",
+        "refs": [
+          "sn47.9:1.2",
+          "sn47.9:1.7",
+          "sn47.9:2.6",
+          "sn47.9:3.1",
+          "sn47.9:4.1",
+          "sn47.9:4.11",
+          "sn47.9:5.1"
+        ]
+      }
+    ],
+    "meaning_sensitive": [
+      {
+        "ref": "sn47.10:2.1",
+        "note": "sañjānantī / sampajānantīti: recognizing distinction versus clearly comprehending it; SN47.10:5.3 retains recognition; not proof of distinct meditation technique."
+      },
+      {
+        "ref": "sn47.33:1.1",
+        "note": "sya-all/mr identify noble eightfold path rather than received viraddho tesaṁ ariyo maggo wording in apparatus; compare identical missed/undertaken contrast SN52.1:1.4–5 and SN52.2:1.3–4; no silent harmonization."
+      },
+      {
+        "ref": "sn47.7:2.13",
+        "note": "Different detail of hunter's disposal/retrieval of monkey; does not change domain/contemplation lesson."
+      },
+      {
+        "ref": "sn47.9:4.11,5.1",
+        "note": "Vehicle repair vocabulary and body clause differ; refuge in four fields remains in context."
+      },
+      {
+        "ref": "sn47.12:6.9",
+        "note": "Orthographic variants of well-established mind; no difference in three-group sequence."
+      },
+      {
+        "ref": "sn47.29:4.1",
+        "note": "Alternative wording calls them jewel qualities; possession/recognition context remains in received base."
+      }
+    ]
+  },
+  "lexical_discovery": {
+    "source": "EBS primary-text-corpus artifact 17941906578",
+    "corpus_sha256": "582c49ef7398895282cc4578a9503bd76e3bd97bdd407822bc9d5e4505414039",
+    "scope": "Whole indexed Pāli corpus, exact substring screen in nonheading text; local source context of candidate loci checked; targeted rather than exhaustive semantic search. Existing independent Chinese, Gāndhārī, Tibetan and Vinaya lexical screens reused within their documented boundaries.",
+    "queries": {
+      "ekāyan": 50,
+      "attadīp": 30,
+      "kusalarāsi": 10,
+      "satipaṭṭhānā viraddhā": 4,
+      "sahassaṁ lokaṁ abhijān": 2,
+      "sakuṇagghi": 12,
+      "pañcoḍḍito": 1,
+      "uḷāraṁ pubbenāparaṁ visesa": 9,
+      "satipaṭṭhānesu suppatiṭṭhitacitt": 26
+    },
+    "links": [
+      [
+        "sn47.33:1.1–2",
+        "sn52.1:1.4–5; sn52.2:1.3–4",
+        "same missed/undertaken path formula, continuation dependent on respectively arising/cessation and internal/external modes"
+      ],
+      [
+        "sn47.12:6.9–11",
+        "an10.95:11.2; an6.57:13.5",
+        "same three-group sequence applies to beings led out of world and people of differing birth; not merely Buddha-awakening inference"
+      ],
+      [
+        "sn47.9:6",
+        "dn26:1.7–14; sn22.43:1.2–2.1",
+        "DN26 defines refuge via four; SN22.43 instead investigates origins of suffering; distinction"
+      ],
+      [
+        "sn47.1:2.1",
+        "mn12:37.5",
+        "ekāyana word used in simile of a road leading to destination, lexical comparison only"
+      ],
+      [
+        "sn47.10:2.1",
+        "mn118:2.3; mn89:12.12",
+        "shared expression for successive distinction in different settings"
+      ],
+      [
+        "sn47.10:2.1",
+        "sn22.80:8.3–6; sn52.9:2.3–8; sn52.10:2.1–7; mn51:3.7–13; an5.136:3.4–7",
+        "well-established mind formula with different outcomes and contexts; not full relationships"
+      ],
+      [
+        "sn47.9:6",
+        "sn22.52:2.1; snp3.5:19.1",
+        "related self-refuge phrase; do not infer identical definition"
+      ]
+    ],
+    "prior_scope": [
+      "_maintainers/satipatthana/chinese-lexical-context-review-20261229.md",
+      "_maintainers/satipatthana/derge-sht-scope-review-20261229.md",
+      "_maintainers/satipatthana/indic-tibetan-context-review-20261228.md",
+      "_maintainers/satipatthana/chinese-vinaya-context-review-20261228.md",
+      "_maintainers/satipatthana/vinaya-witness-review-20261228.md",
+      "_maintainers/satipatthana/mulasarvastivada-vinaya-review-20261228.md"
+    ]
+  }
 }
