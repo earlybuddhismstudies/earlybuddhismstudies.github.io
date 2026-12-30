@@ -70,7 +70,7 @@ function inspectTypography(night) {
       if(rule.constructor.name==='CSSSupportsRule'&&!CSS.supports(rule.conditionText))continue;
       const isLayer=rule.constructor.name==='CSSLayerBlockRule'&&rule.name==='ebs-typography';
       if(isLayer)layerCount++;
-      if(rule.cssRules){walk(rule.cssRules,inLayer||isLayer);continue;}
+      if(rule.cssRules&&!rule.selectorText){walk(rule.cssRules,inLayer||isLayer);continue;}
       if(!inLayer||!rule.selectorText||!rule.style)continue;
       const styles=Object.fromEntries(properties.flatMap(p=>{const v=rule.style.getPropertyValue(p);return v?[[p,v.trim()]]:[]}));
       if(!Object.keys(styles).length)continue;
