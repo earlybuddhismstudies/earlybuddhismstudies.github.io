@@ -206,7 +206,7 @@ try{
          assert.ok(result.count===expected&&result.visible===audit.checked&&result.visible===expected&&result.flow&&result.loaded&&result.cards&&(!requireCaptions||result.captions),path+' open layout '+selector+' '+JSON.stringify(result));
        };
        const checkBoth=async()=>{
-         await check('#gradual-reader','.ebs-prose-illustrated',17,true);
+         await check('#gradual-reader','.ebs-prose-illustrated',20,true);
          await evaluate("document.getElementById('previous-path-reader').open=true");
          try { await check('#previous-path-reader > article.path-guide','[data-path-illustration]',10,false); }
          finally { await evaluate("document.getElementById('previous-path-reader').open=false"); }
