@@ -38,6 +38,7 @@ def build(archive):
     table = '<div class="ebs-editorial-table-wrap"><table class="ebs-editorial-table"><caption>All '+str(len(fam))+' currently identified definition and context families</caption><thead><tr><th scope="col">Form or usage</th><th scope="col">Explanation and representative evidence</th></tr></thead><tbody>'+rows+'</tbody></table></div>'
     eight = re.search(r'<div class="ebs-editorial-table-wrap"><table class="ebs-editorial-table"><caption>The eight factors.*?</table></div>',research,re.S)[0]
     article = (ROOT/'scripts/uposatha-reference.html').read_text().replace('<!-- DEFINITION_TABLE -->',table).replace('<!-- EIGHT_TABLE -->',route(eight,'article'))
+    article=article.replace("<!-- MN7_REVIEW -->",(ROOT/"scripts/uposatha-mn7.fragment").read_text().strip())
     def quote(m):
         id=m[1]
         f=re.search(r'<details id="'+id+r'"[^>]*>.*?(<figure class="ebs-source-passage">.*?</figure>)',sources,re.S)
