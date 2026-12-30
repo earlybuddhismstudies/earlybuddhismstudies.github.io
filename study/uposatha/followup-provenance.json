@@ -355,7 +355,14 @@
   "tibetan_translation": {
     "uid": "toh333",
     "url": "https://84000.co/translation/toh333.pdf",
-    "reading": "Full English translation; no independently checked Tibetan quotation"
+    "reading": "Full English translation; no independently checked Tibetan quotation",
+    "followup_2026_12_30": {
+      "reviewed": "2026-12-30",
+      "record": "study/uposatha/toh333-review-2026-12-30.json",
+      "status": "complete-digital-witness-reviewed",
+      "en": "The complete retained Tibetan witness, Degé sa 263b.6–268a.4, has now been read at the pinned Esukhia revision. The earlier English reading above remains a historical record. The same context identity is upgraded; four original-language extracts are added, with bounded image checks and unresolved edition, calendar, name and numerical questions disclosed.",
+      "sv": "Hela det lagrade tibetanska textvittnet, Degé sa 263b.6–268a.4, har nu lästs vid den versionsbundna Esukhiarevisionen. Den tidigare engelska läsningen ovan förblir en historisk post. Samma kontextidentitet uppgraderas; fyra originalspråkliga utdrag tillkommer, med avgränsad bildkontroll och redovisade öppna frågor om editioner, kalender, namn och sifferuppgifter."
+    }
   },
   "bibliographic_leads_not_counted_as_primary_reviews": [
     {
@@ -374,5 +381,46 @@
       "source": "Anālayo, A Comparative Study of the Majjhima-nikāya, uploaded volume II, pp. 831 and 835 n. 82",
       "status": "Secondary comparison and leads only; no new Chinese, Sanskrit or Tibetan full-context reading counted from this reference."
     }
-  ]
+  ],
+  "tibetan_original_followup": {
+    "uid": "toh333",
+    "date": "2026-12-30",
+    "source_revision": "a582cf471b7c85a101035071078032f106a8e536",
+    "source_path": "text/072_མདོ་སྡེ།_ས.txt",
+    "source_url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt#L4198-L4268",
+    "source_git_blob": "d9abab24ddfc32ccd5dc65973cfbbef1dd6bd959",
+    "source_volume_sha256": "437362220fde32d7c4e4311b4aa0885a5ab76612fe5efc0d9afd62605b763041",
+    "complete_work_excerpt_sha256": "c5cc6866d8af11e35a2b502096c91c17fe45d24841d913aaa25d705df11bb5eb",
+    "source_lines": [
+      4198,
+      4268
+    ],
+    "folio_range": "sa 263b.6–268a.4",
+    "physical_file_lines": 71,
+    "marked_tibetan_text_lines": 62,
+    "folio_header_lines": 9,
+    "record": "study/uposatha/toh333-review-2026-12-30.json",
+    "formulation_ids": [
+      "UPO-T001",
+      "UPO-T002",
+      "UPO-T003",
+      "UPO-T004"
+    ],
+    "scope": {
+      "en": "Complete normalized digital Tibetan discourse and colophon read and separately reviewed; selected image checks at 263b, 264a and 268a. Four extracts are published with direct EBS English and Swedish study translations.",
+      "sv": "Hela den normaliserade digitala tibetanska sūtran och kolofonen har lästs och granskats separat; utvalda bildkontroller vid 263b, 264a och 268a. Fyra utdrag publiceras med direkta EBS studieöversättningar till engelska och svenska."
+    },
+    "limits": {
+      "en": "No full diplomatic collation, no second Tibetan edition, no correction of flagged numerals, no precise resolution of calendar vocabulary or opening name discrepancy, and no recovered Indic original or complete all-witness coverage.",
+      "sv": "Ingen fullständig diplomatisk kollation, ingen andra tibetansk edition, ingen korrigering av markerade sifferuppgifter, ingen exakt lösning av kalenderorden eller inledningens namnfråga samt inget återvunnet indiskt original eller fullständig täckning av samtliga textvittnen."
+    },
+    "count_effect": {
+      "new_context_identities": 0,
+      "context_records": 68,
+      "numbered_extracts_added": 4,
+      "numbered_extracts": 81,
+      "semantic_families": 16,
+      "pali_observance_rows": 197
+    }
+  }
 }

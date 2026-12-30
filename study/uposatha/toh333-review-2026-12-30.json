@@ -1,0 +1,504 @@
+{
+  "schema": "ebs.uposatha.toh333-review.v1",
+  "concept": "uposatha",
+  "date": "2026-12-30",
+  "reviewed": "2026-12-30",
+  "status": "complete-digital-witness-reviewed",
+  "overall_coverage": "partial",
+  "ebs_revision": "92f47f05b1068f0df4e2a41bac44f55b38b5ff8d",
+  "heading": {
+    "en": "Toh 333: the eight-factor undertaking in the received Tibetan text",
+    "sv": "Toh 333: åtagandet med åtta faktorer i den bevarade tibetanska texten"
+  },
+  "scope": {
+    "en": "The complete received Tibetan discourse and colophon, Degé sa 263b.6–268a.4, were read in the pinned normalized Esukhia transcription and separately reviewed. A bounded image check covered selected material on 263b, 264a and 268a. Four selected original-language excerpts are added to the existing catalogue; the existing Toh333 context record is upgraded rather than counted as a new discourse.",
+    "sv": "Hela den bevarade tibetanska sūtran och kolofonen, Degé sa 263b.6–268a.4, har lästs i den versionsbundna normaliserade Esukhiatranskriptionen och granskats separat. En avgränsad bildkontroll omfattade utvalda delar på 263b, 264a och 268a. Fyra utvalda originalspråkliga utdrag läggs till i den befintliga katalogen; den befintliga kontextposten för Toh333 uppgraderas och räknas inte som en ny sūtra."
+  },
+  "source_identity": {
+    "uid": "toh333",
+    "edition_id": "D 333",
+    "title": "The Sūtra of Vasiṣṭha",
+    "title_sv": "Sūtran om Vasiṣṭha",
+    "opening_title": "འཕགས་པ་གནས་འཇོག་གི་མདོ་ཞེས་བྱ་བ།",
+    "opening_title_wylie": "'phags pa gnas 'jog gi mdo zhes bya ba",
+    "closing_title": "འཕགས་པ་གནས་འཇོག་ཅེས་བྱ་བའི་མདོ་རྫོགས་སོ།",
+    "collection": "Degé Kangyur",
+    "volume": 72,
+    "division": "mdo sde",
+    "volume_syllable": "sa",
+    "folio_range": "263b.6–268a.4",
+    "boundary_note": {
+      "en": "The previous work ends at 263b.5 / source line 4197; D333 begins at 263b.6 / 4198. Its closing title runs across 268a.3–4, followed by the translation/revision colophon. D334 begins at 268a.5 / 4269. The source excerpt includes no neighboring work.",
+      "sv": "Föregående text slutar vid 263b.5 / källrad 4197; D333 börjar vid 263b.6 / 4198. Avslutningstiteln löper över 268a.3–4 och följs av översättnings- och revisionskolofonen. D334 börjar vid 268a.5 / 4269. Källutdraget innehåller ingen angränsande text."
+    }
+  },
+  "digital_source": {
+    "repository": "Esukhia/derge-kangyur",
+    "revision": "a582cf471b7c85a101035071078032f106a8e536",
+    "path": "text/072_མདོ་སྡེ།_ས.txt",
+    "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt",
+    "exact_lines_url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt#L4198-L4268",
+    "git_blob": "d9abab24ddfc32ccd5dc65973cfbbef1dd6bd959",
+    "volume_bytes": 2787425,
+    "volume_sha256": "437362220fde32d7c4e4311b4aa0885a5ab76612fe5efc0d9afd62605b763041",
+    "complete_work_excerpt_bytes": 38705,
+    "complete_work_excerpt_sha256": "c5cc6866d8af11e35a2b502096c91c17fe45d24841d913aaa25d705df11bb5eb",
+    "checksum_scope": {
+      "en": "The volume SHA-256 covers the complete volume 72 file; the separate excerpt SHA-256 covers the verbatim 71-line D333 slice. Neither fingerprint is a checksum of the four normalized display quotations.",
+      "sv": "Volymens SHA-256 omfattar hela filen för volym 72; utdragets separata SHA-256 omfattar den ordagranna D333-delen på 71 rader. Ingen av dessa kontrollsummor avser de fyra normaliserade visningscitaten."
+    },
+    "source_lines": [
+      4198,
+      4268
+    ],
+    "physical_lines": 71,
+    "marked_tibetan_text_lines": 62,
+    "folio_header_lines": 9,
+    "extraction": {
+      "en": "Verbatim source-line slice from the line carrying {D333} through the line before {D334}; original Unicode, folio markers, spacing and editorial annotations retained.",
+      "sv": "Ordagrant utsnitt av källraderna från raden med {D333} till raden före {D334}; ursprungliga Unicode-tecken, foliomarkörer, blanksteg och redaktionella anmärkningar bevaras."
+    },
+    "edition_documentation_url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/README.md",
+    "edition_character": {
+      "en": "Normalized and annotated electronic Tibetan edition based on the UVA–SOAS transcription and checked against the Library of Congress Degé reproduction, as described in the pinned repository documentation. Normalization and annotation do not make this a diplomatic facsimile transcription.",
+      "sv": "Normaliserad och annoterad elektronisk tibetansk edition baserad på UVA–SOAS-transkriptionen och kontrollerad mot Library of Congress reproduktion av Degé, enligt den versionsbundna dokumentationen. Normalisering och annotering gör den inte till en diplomatisk faksimiltranskription."
+    }
+  },
+  "actual_reading": {
+    "complete_digital_text_read": true,
+    "title_and_homage_read": true,
+    "complete_narrative_read": true,
+    "received_abbreviations_preserved": true,
+    "colophon_read": true,
+    "reading_scope": {
+      "en": "Degé sa 263b.6–268a.4, all 62 marked Tibetan text lines, including the opening, the eight-factor undertaking, merit comparisons, divine-rebirth discussion, concluding commitments and colophon. The full source volume was retrieved for provenance, but only this complete discourse is claimed as newly read.",
+      "sv": "Degé sa 263b.6–268a.4, samtliga 62 markerade tibetanska textrader, inklusive inledningen, åtagandet med åtta faktorer, förtjänstjämförelserna, framställningen av gudomlig återfödelse, de avslutande åtagandena och kolofonen. Hela källvolymen hämtades för proveniens, men endast denna fullständiga sūtra anges som nyläst."
+    },
+    "separate_review": {
+      "en": "A separate AI-assisted reading of the complete retained Tibetan witness checked the focal claims and counterlimits. This is an internal research check, not independent specialist peer review.",
+      "sv": "En separat AI-stödd läsning av hela det lagrade tibetanska textvittnet kontrollerade de aktuella påståendena och deras begränsningar. Detta är en intern forskningskontroll, inte oberoende sakkunniggranskning."
+    },
+    "modern_translation_role": {
+      "en": "The 24 December complete 84000 English reading is retained as earlier work. No modern English translation supplies the new EBS quotations or substitutes for the present Tibetan reading.",
+      "sv": "Den fullständiga läsningen av 84000:s engelska översättning den 24 december bevaras som tidigare arbete. Ingen modern engelsk översättning ligger till grund för de nya EBS-citaten eller ersätter den aktuella tibetanska läsningen."
+    }
+  },
+  "image_check": {
+    "manifest_url": "https://iiifpres.bdrc.io/vo:bdr:I1KG9198/manifest",
+    "manifest_sha256": "4b63092c37b5e5bf9a5c875b5699d1ecc2407dd879e81ba27a9cb88e464d6147",
+    "image_group": "I1KG9198",
+    "image_instance": "W4CZ5369",
+    "volume": 72,
+    "scope": {
+      "en": "Selected material on folios 263b, 264a and 268a was visually checked. This bounded comparison supports source identification and selected readings; it does not certify every letter of these pages or a complete collation of the discourse.",
+      "sv": "Utvalda delar på folierna 263b, 264a och 268a kontrollerades visuellt. Den avgränsade jämförelsen stöder källidentifieringen och utvalda läsningar; den verifierar inte varje bokstav på dessa sidor eller en fullständig kollation av sūtran."
+    },
+    "images": [
+      {
+        "folio": "263b",
+        "url": "https://iiif.bdrc.io/bdr:I1KG9198::I1KG91980531.jpg/full/max/0/default.jpg",
+        "canvas": "https://iiifpres.bdrc.io/v:bdr:I1KG9198/canvas/I1KG91980531.jpg",
+        "bytes": 612713,
+        "sha256": "a1720e7efc3979c6a115dd9bd1b67839ea408d57fcfee63f9004586ef1afd65f"
+      },
+      {
+        "folio": "264a",
+        "url": "https://iiif.bdrc.io/bdr:I1KG9198::I1KG91980532.jpg/full/max/0/default.jpg",
+        "canvas": "https://iiifpres.bdrc.io/v:bdr:I1KG9198/canvas/I1KG91980532.jpg",
+        "bytes": 654161,
+        "sha256": "564f0042daaebd1c3413f5b44350a117cfcade8ccb7a7a8e87682f8919fa7cac"
+      },
+      {
+        "folio": "268a",
+        "url": "https://iiif.bdrc.io/bdr:I1KG9198::I1KG91980540.jpg/full/max/0/default.jpg",
+        "canvas": "https://iiifpres.bdrc.io/v:bdr:I1KG9198/canvas/I1KG91980540.jpg",
+        "bytes": 642094,
+        "sha256": "596b58c3c89d3e5756644aeb11a0b4ee5e91e0d6bbe02092b56dc5414e0699af"
+      }
+    ],
+    "downloaded_not_counted_as_reviewed": [
+      "264b",
+      "265a",
+      "266b"
+    ],
+    "full_diplomatic_collation": false
+  },
+  "findings": [
+    {
+      "id": "recipient-and-undertaking",
+      "loci": [
+        {
+          "folio": "264a.5–7",
+          "source_lines": [
+            4205,
+            4207
+          ],
+          "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt#L4205-L4207"
+        }
+      ],
+      "finding": {
+        "en": "A faithful male or female participant rises in the morning and approaches a monk, a brahmin or another knowledgeable person. The named undertaking is introduced with garment, knee and joined-palms instructions. This recipient wording is broader than monks alone.",
+        "sv": "En manlig eller kvinnlig deltagare med tillit stiger upp på morgonen och går till en munk, en brahman eller en annan kunnig person. Det namngivna åtagandet inleds med instruktioner om överklädnad, knä och sammanförda handflator. Formuleringen om mottagaren omfattar fler än enbart munkar."
+      },
+      "limits": {
+        "en": "This is the received instruction of this witness, not a universal ceremony inferred for every early observance. The recipient is not identified here as an arahant or as the fourfold assembly.",
+        "sv": "Detta är instruktionen i detta textvittne, inte en allmän ceremoni som härleds för varje tidig observans. Mottagaren identifieras här varken som en arahant eller som den fyrfaldiga församlingen."
+      },
+      "catalogue_extracts": [
+        "UPO-T001"
+      ]
+    },
+    {
+      "id": "sunrise-endpoint",
+      "loci": [
+        {
+          "folio": "264a.7",
+          "source_lines": [
+            4207,
+            4207
+          ],
+          "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt#L4207"
+        },
+        {
+          "folio": "264b.3",
+          "source_lines": [
+            4211,
+            4211
+          ],
+          "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt#L4211"
+        },
+        {
+          "folio": "264b.7–265a.1",
+          "source_lines": [
+            4215,
+            4217
+          ],
+          "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt#L4215-L4217"
+        }
+      ],
+      "finding": {
+        "en": "The undertaking lasts from the present time through the coming night until sunrise tomorrow (sang nyi ma shar). The lifelong arahant model is distinguished from the observer’s bounded undertaking.",
+        "sv": "Åtagandet gäller från den aktuella stunden genom den kommande natten till soluppgången nästa dag (sang nyi ma shar). Arahanternas livslånga förebild skiljs från utövarens tidsbegränsade åtagande."
+      },
+      "limits": {
+        "en": "Sunrise is more specific than a general dawn. The text gives no exact number of hours and does not specify astronomical sunrise as the moment at which the vow must begin.",
+        "sv": "Soluppgång är mer precist än gryning i allmänhet. Texten anger inget exakt antal timmar och föreskriver inte astronomisk soluppgång som den stund då löftet måste börja."
+      },
+      "catalogue_extracts": [
+        "UPO-T002"
+      ]
+    },
+    {
+      "id": "eight-factors-and-food",
+      "loci": [
+        {
+          "folio": "264a.7–265a.2",
+          "source_lines": [
+            4207,
+            4218
+          ],
+          "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt#L4207-L4218"
+        }
+      ],
+      "finding": {
+        "en": "The first and eighth factors receive expanded wording; the middle factors are named in a compressed sequence. The order is non-killing, not taking the ungiven, celibacy, truthful speech, abstention from intoxicating drinks, entertainment/adornment restraint, high/large seating or bedding restraint, and food restraint. Food at an improper time is explicitly the eighth factor.",
+        "sv": "Den första och åttonde faktorn får en utvecklad formulering; de mellanliggande faktorerna nämns i en förkortad följd. Ordningen är icke-dödande, att inte ta det som inte är givet, celibat, sanningsenligt tal, att avstå från berusande drycker, återhållsamhet med underhållning och utsmyckning, återhållsamhet med höga och stora sitt- eller liggplatser samt matrestriktion. Föda vid olämplig tid är uttryckligen den åttonde faktorn."
+      },
+      "limits": {
+        "en": "The factor does not itself specify noon, one meal, complete abstention from all food, or permitted drinks. The compressed middle applications are not expanded into unattested quotations; the adornment vocabulary is not turned into a narrowly specified cosmetic or clothing rule.",
+        "sv": "Faktorn anger inte i sig middagstid, en enda måltid, fullständig avhållsamhet från all föda eller tillåtna drycker. De förkortade mellanliggande tillämpningarna utvecklas inte till obelagda citat; utsmyckningsorden görs inte till en snävt specificerad kosmetik- eller klädregel."
+      },
+      "catalogue_extracts": [
+        "UPO-T003"
+      ]
+    },
+    {
+      "id": "second-and-third-recitation",
+      "loci": [
+        {
+          "folio": "265a.2",
+          "source_lines": [
+            4218,
+            4218
+          ],
+          "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt#L4218"
+        }
+      ],
+      "finding": {
+        "en": "The undertaking is followed by the instruction “thus a second time; thus a third time.” The text therefore directs a total of three recitations while printing the formula once with its own received abbreviations.",
+        "sv": "Åtagandet följs av instruktionen ”så en andra gång; så en tredje gång”. Texten anvisar därmed sammanlagt tre recitationer, samtidigt som formuleringen återges en gång med sina bevarade förkortningar."
+      },
+      "limits": {
+        "en": "This is not three additional repetitions or three separately written copies. The narrative ending records a future commitment, not a new scene of the brahmin actually performing the ceremony.",
+        "sv": "Detta är inte tre ytterligare upprepningar eller tre separat utskrivna kopior. Berättelsens avslutning återger ett framtida åtagande, inte en ny scen där brahmanen faktiskt genomför ceremonin."
+      },
+      "catalogue_extracts": [
+        "UPO-T003"
+      ]
+    },
+    {
+      "id": "merit-and-rebirth",
+      "loci": [
+        {
+          "folio": "265a.2–267b.7",
+          "source_lines": [
+            4218,
+            4263
+          ],
+          "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt#L4218-L4263"
+        }
+      ],
+      "finding": {
+        "en": "The discourse praises the merit of the observance through river and ocean comparisons, values one observance above an immense hypothetical lifelong gift to arahants, and describes possible rebirth among six divine classes. The announced enjoyment of human and divine happiness retains the text’s religious meaning.",
+        "sv": "Sūtran lovprisar observansens förtjänst genom flod- och havsliknelser, värderar ett observanstillfälle högre än en väldig hypotetisk livslång gåva till arahanter och beskriver möjlig återfödelse bland sex gudaklasser. Den angivna upplevelsen av mänsklig och gudomlig lycka behåller textens religiösa innebörd."
+      },
+      "limits": {
+        "en": "Possible rebirth is not a guaranteed outcome for every participant. The human-year numerals need separate edition control; no precise corrected lifespan table is supplied. The brahmin is not reported to attain stream-entry, a numbered jhāna, the Dhamma-eye or liberation.",
+        "sv": "Möjlig återfödelse är inte ett garanterat resultat för varje deltagare. Talen i människoår kräver separat editionskontroll; ingen exakt korrigerad livslängdstabell ges. Brahmanen uppges inte uppnå ströminträde, ett numrerat jhāna, Dhammaögat eller befrielse."
+      }
+    },
+    {
+      "id": "observance-and-giving",
+      "loci": [
+        {
+          "folio": "268a.1–3",
+          "source_lines": [
+            4265,
+            4267
+          ],
+          "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt#L4265-L4267"
+        }
+      ],
+      "finding": {
+        "en": "After taking refuge, Vasiṣṭha commits according to his ability and strength to the noble eight-factor observance and also to giving. The Buddha approves this combined commitment. The earlier ranking of observance above extensive generosity therefore does not abolish giving.",
+        "sv": "Efter att ha tagit sin tillflykt åtar sig Vasiṣṭha, efter sin förmåga och kraft, den ädla observansen med åtta faktorer och även givande. Buddha godkänner detta förenade åtagande. Den tidigare rangordningen av observans över omfattande generositet avskaffar därför inte givandet."
+      },
+      "limits": {
+        "en": "Giving is not enumerated as a ninth factor here, and the conclusion does not make an unmentioned gift a prerequisite for each earlier result statement. The brahmin’s report that his former austerity yielded nothing is not generalized to every form of asceticism.",
+        "sv": "Givande räknas här inte upp som en nionde faktor, och avslutningen gör inte en tidigare onämnd gåva till förutsättning för varje föregående resultatutsaga. Brahmanens uppgift att hans tidigare askes inte gav något generaliseras inte till varje form av askes."
+      },
+      "catalogue_extracts": [
+        "UPO-T004"
+      ]
+    },
+    {
+      "id": "calendar-language",
+      "loci": [
+        {
+          "folio": "264a.2–4",
+          "source_lines": [
+            4202,
+            4204
+          ],
+          "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt#L4202-L4204"
+        },
+        {
+          "folio": "265a.3",
+          "source_lines": [
+            4219,
+            4219
+          ],
+          "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt#L4219"
+        },
+        {
+          "folio": "266b.3",
+          "source_lines": [
+            4243,
+            4243
+          ],
+          "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt#L4243"
+        },
+        {
+          "folio": "268a.1",
+          "source_lines": [
+            4265,
+            4265
+          ],
+          "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt#L4265"
+        }
+      ],
+      "finding": {
+        "en": "The brahmin’s austerity account uses dgung zla, and several exhortations use cho ’phrul gyi phyogs. The received discourse supplies no explicit list of the eighth, fourteenth and fifteenth observance dates. Its fifteen-day and thirty-day units occur in divine-lifespan calculations.",
+        "sv": "Brahmanens redogörelse för sin askes använder dgung zla, och flera uppmaningar använder cho ’phrul gyi phyogs. Den bevarade sūtran ger ingen uttrycklig lista över den åttonde, fjortonde och femtonde observansdagen. Dess enheter om femton och trettio dagar förekommer i beräkningar av gudomlig livslängd."
+      },
+      "limits": {
+        "en": "The exact calendar expressions remain unresolved; the lifespan arithmetic is not an observance schedule. No reconstructed Indic term or identification with a later festival is adopted.",
+        "sv": "De exakta kalenderuttrycken förblir olösta; livslängdsberäkningen är inget observansschema. Ingen rekonstruerad indisk term eller identifiering med en senare högtid antas."
+      }
+    },
+    {
+      "id": "frame-names-and-colophon",
+      "loci": [
+        {
+          "folio": "263b.6–264a.1",
+          "source_lines": [
+            4198,
+            4201
+          ],
+          "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt#L4198-L4201"
+        },
+        {
+          "folio": "268a.3–4",
+          "source_lines": [
+            4267,
+            4268
+          ],
+          "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt#L4267-L4268"
+        }
+      ],
+      "finding": {
+        "en": "The title and closing identify the Vasiṣṭha discourse. The opening visitor is designated the great seer Ser skya/Kapila before the seated interlocutor is called the brahmin Gnas ’jog. The closing colophon names Sarvajñādeva, Dpal brtsegs and others in the translation/revision attribution.",
+        "sv": "Titeln och avslutningen identifierar sūtran om Vasiṣṭha. Besökaren i inledningen betecknas som den store siaren Ser skya/Kapila innan den sittande samtalspartnern kallas brahmanen Gnas ’jog. Avslutningskolofonen nämner Sarvajñādeva, Dpal brtsegs och andra i attributionen för översättning och revision."
+      },
+      "limits": {
+        "en": "The unexplained opening designation change is retained. The homage and colophon are not the Buddha’s dialogue, and the colophon alone does not date every part of the received teaching or prove an extant Sanskrit original.",
+        "sv": "Det oförklarade beteckningsbytet i inledningen bevaras. Hyllningen och kolofonen är inte Buddhans dialog, och kolofonen ensam daterar inte varje del av den bevarade undervisningen eller bevisar ett bevarat sanskritoriginal."
+      }
+    }
+  ],
+  "catalogue_integration": {
+    "extract_ids": [
+      "UPO-T001",
+      "UPO-T002",
+      "UPO-T003",
+      "UPO-T004"
+    ],
+    "extracts": [
+      {
+        "id": "UPO-T001",
+        "folio": "Toh 333, Degé sa 264a.5–264a.7",
+        "source_lines": [
+          4205,
+          4207
+        ],
+        "primary_family": "def-ceremony",
+        "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt#L4205-L4207"
+      },
+      {
+        "id": "UPO-T002",
+        "folio": "Toh 333, Degé sa 264a.7",
+        "source_lines": [
+          4207,
+          4207
+        ],
+        "primary_family": "def-calendar",
+        "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt#L4207"
+      },
+      {
+        "id": "UPO-T003",
+        "folio": "Toh 333, Degé sa 265a.1–265a.2",
+        "source_lines": [
+          4217,
+          4218
+        ],
+        "primary_family": "def-eight",
+        "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt#L4217-L4218"
+      },
+      {
+        "id": "UPO-T004",
+        "folio": "Toh 333, Degé sa 268a.1–268a.3",
+        "source_lines": [
+          4265,
+          4267
+        ],
+        "primary_family": "def-fruit",
+        "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt#L4265-L4267"
+      }
+    ],
+    "normalization": {
+      "en": "For display quotations only, source folio/line labels are removed and consecutive selected text is joined. No Tibetan source letters are silently emended and no missing repetition is reconstructed. The four selected spans avoid the digital edition’s curly-bracket correction apparatus.",
+      "sv": "Endast för visningscitaten tas källans folio- och radmarkörer bort och sammanhängande utvald text sammanfogas. Inga tibetanska källbokstäver ändras tyst och ingen saknad upprepning rekonstrueras. De fyra utvalda textdelarna undviker den digitala editionens rättelseapparat inom klammerparenteser."
+    },
+    "source_data": "study/uposatha/formulations.json",
+    "context_record": "study/uposatha/context-reviews.json#toh333"
+  },
+  "count_effect": {
+    "numbered_extracts_before": 77,
+    "numbered_extracts_added": 4,
+    "numbered_extracts_after": 81,
+    "extracts_by_language_after": {
+      "pi": 55,
+      "lzh": 22,
+      "bo": 4
+    },
+    "context_records_before": 68,
+    "context_records_after": 68,
+    "new_context_identities": 0,
+    "semantic_families_before": 16,
+    "semantic_families_after": 16,
+    "pali_observance_rows": 197,
+    "eligible_pali_source_ids": 49,
+    "pali_mapped_rows": 232,
+    "pali_mapped_source_ids": 54,
+    "automated_discovery_rows": 346,
+    "explanation": {
+      "en": "Four selected passages are additional evidence records within four existing families. Toh333 already had a context record; the new complete Tibetan reading upgrades that same identity. The historical Pāli census, its pin and all Pāli occurrence classifications are unchanged.",
+      "sv": "Fyra utvalda passager är ytterligare beläggsposter inom fyra befintliga familjer. Toh333 hade redan en kontextpost; den nya fullständiga tibetanska läsningen uppgraderar samma identitet. Den historiska pāliinventeringen, dess källversion och samtliga klassificeringar av pāliförekomster är oförändrade."
+    }
+  },
+  "retrieval_provenance": {
+    "ebs_first_sources": [
+      "study/uposatha/context-reviews.json",
+      "study/uposatha/followup-provenance.json",
+      "study/uposatha/review-notes.md",
+      "study/uposatha/reproduce.md",
+      "_research-memory/primary-sources.json"
+    ],
+    "held_archives": [
+      "primary-corpus-v1-fbeb9dd2b41e8c5fa748",
+      "parallel-corpus-v1-3266c5d45ad2da61f9cc"
+    ],
+    "external_need": {
+      "en": "The EBS review and matching retained archives supplied the earlier English comparison but not this Tibetan witness or its precise edition locator. The missing original was disclosed before focused retrieval. The already used Esukhia repository revision was reused for the newly identified volume and exact complete-work range.",
+      "sv": "EBS granskning och motsvarande lagrade arkiv tillhandahöll den tidigare engelska jämförelsen men inte detta tibetanska textvittne eller dess precisa editionslokal. Det saknade originalet redovisades före den riktade hämtningen. Den redan använda Esukhiarevisionen återanvändes för den nyidentifierade volymen och det exakta intervallet för hela texten."
+    }
+  },
+  "historical_record_control": {
+    "en": "The 24 December English review is preserved in the existing Toh333 record’s review_history and in followup-provenance.json. Earlier statements that Toh333 was English-only describe that review stage. The SHT1161 and Bhaiṣajyavastu source records remain separate; their historical 77-extract counts are not retroactively changed.",
+    "sv": "Den engelska granskningen den 24 december bevaras i den befintliga Toh333-postens review_history och i followup-provenance.json. Tidigare uppgifter om att Toh333 endast var granskad på engelska beskriver det granskningsskedet. Källposterna för SHT1161 och Bhaiṣajyavastu förblir separata; deras historiska antal om 77 utdrag ändras inte retroaktivt."
+  },
+  "reading_limits": [
+    {
+      "en": "The complete received normalized digital Tibetan text was read. The image check was limited to selected material on 263b, 264a and 268a; no complete diplomatic or palaeographic collation is claimed.",
+      "sv": "Hela den bevarade normaliserade digitala tibetanska texten har lästs. Bildkontrollen begränsades till utvalda delar på 263b, 264a och 268a; ingen fullständig diplomatisk eller paleografisk kollation görs gällande."
+    },
+    {
+      "en": "The electronic transcription is a normalized and annotated representation of the Degé text. Its curly-bracket correction alternatives are editorial annotations, not words spoken in the narrative. The transcription and the related blockprint photographs are not automatically independent textual witnesses.",
+      "sv": "Den elektroniska transkriptionen är en normaliserad och annoterad återgivning av Degétexten. Dess rättelsealternativ inom klammerparenteser är redaktionella anmärkningar, inte ord som uttalas i berättelsen. Transkriptionen och de tillhörande fotografierna av blocktrycket är inte automatiskt oberoende textvittnen."
+    },
+    {
+      "en": "Stok 206, other Kangyur editions and the comparative edition apparatus have not been collated. The source does not establish a recovered Indic original, the age of every passage, or historical priority over the Pāli and Chinese formulations.",
+      "sv": "Stok 206, andra Kangyureditioner och den jämförande editionens apparat har inte kollationerats. Källan fastställer inte ett återvunnet indiskt original, varje passages ålder eller historiskt företräde framför formuleringarna på pāli och kinesiska."
+    },
+    {
+      "en": "The exact calendrical meanings of dgung zla and cho ’phrul gyi phyogs remain open. No modern festival, fixed half-month interval or later commentary explanation is imposed. The lifespan calculations do not supply an observance-date list.",
+      "sv": "De exakta kalenderbetydelserna hos dgung zla och cho ’phrul gyi phyogs förblir öppna. Ingen modern högtid, fast halvmånadsperiod eller senare kommentarförklaring förs in. Beräkningarna av livslängd ger ingen lista över observansdatum."
+    },
+    {
+      "en": "The opening changes designation from the great seer Ser skya/Kapila to the brahmin Gnas ’jog/Vasiṣṭha without explaining the transition. The two forms are preserved; no second visitor or silent name correction is supplied.",
+      "sv": "Inledningen byter beteckning från den store siaren Ser skya/Kapila till brahmanen Gnas ’jog/Vasiṣṭha utan att förklara övergången. Båda formerna bevaras; ingen andra besökare eller tyst namnkorrektion tillfogas."
+    },
+    {
+      "en": "Numerical irregularities in the human-year conversions at 266b.4, 267a.3 and 267b.2–3 are retained. This review does not certify a corrected numerical table or silently harmonize the figures with another edition.",
+      "sv": "Oregelbundenheter i omräkningarna till människoår vid 266b.4, 267a.3 och 267b.2–3 bevaras. Granskningen verifierar inte en korrigerad siffertabell och harmoniserar inte talen med en annan edition."
+    },
+    {
+      "en": "The digital text expands the first and eighth factors and abbreviates the intervening applications. The second- and third-recitation instruction is preserved without reconstructing two further copies of the complete undertaking.",
+      "sv": "Den digitala texten utvecklar den första och åttonde faktorn och förkortar de mellanliggande tillämpningarna. Instruktionen om en andra och tredje recitation bevaras utan att två ytterligare kopior av hela åtagandet rekonstrueras."
+    },
+    {
+      "en": "The new English and Swedish excerpts were prepared from the inspected Tibetan. They are EBS study translations and have not received independent specialist review; the earlier 84000 English reading retains its historical attribution.",
+      "sv": "De nya engelska och svenska utdragen har översatts från den granskade tibetanska texten. De är EBS studieöversättningar och har inte genomgått oberoende sakkunniggranskning; den tidigare läsningen av 84000:s engelska översättning behåller sin historiska attribution."
+    }
+  ],
+  "next_questions": [
+    {
+      "en": "Compare the opening designations, calendar terms and flagged numerals with other Tibetan editions and their apparatus.",
+      "sv": "Jämför inledningens beteckningar, kalendertermerna och de markerade sifferuppgifterna med andra tibetanska editioner och deras apparat."
+    },
+    {
+      "en": "Assess broader parallel relationships and historical strata only after the actual additional witnesses have been retrieved and read.",
+      "sv": "Bedöm bredare parallellrelationer och historiska skikt först när de ytterligare textvittnena faktiskt har hämtats och lästs."
+    }
+  ]
+}

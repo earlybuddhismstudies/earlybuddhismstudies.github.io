@@ -1,8 +1,8 @@
 {
   "concept": "uposatha",
-  "reviewed": "2026-12-29",
+  "reviewed": "2026-12-30",
   "status": "partial",
-  "scope": "16 source-based semantic families with 77 numbered Pāli/Chinese extracts. The bounded register maps 232 rows across 54 indexed source IDs, including 197 observance rows across 49 eligible sources. All 49 eligible core source contexts have a recorded reading. The 346 automated discovery rows retain their historical provenance; complete semantic deduplication, original-language philology and non-Pāli corpus coverage remain unfinished.",
+  "scope": "16 source-based semantic families with 81 numbered Pāli/Chinese/Tibetan extracts. The bounded register maps 232 rows across 54 indexed source IDs, including 197 observance rows across 49 eligible sources. All 49 eligible core source contexts have a recorded reading. The 346 automated discovery rows retain their historical provenance; complete semantic deduplication, original-language philology and non-Pāli corpus coverage remain unfinished.",
   "families": [
     {
       "id": "def-types",
@@ -99,7 +99,7 @@
       "id": "def-eight",
       "kind": "explicit",
       "title": "Eight factors and the arahants’ example",
-      "summary": "AN 8.41 describes eight undertakings: non-killing, non-stealing, celibacy, truthfulness, abstention from intoxicating drinks, food restraint, abstention from entertainment and adornment, and simple bedding. In each respect the observer follows the arahants for this day and night.",
+      "summary": "AN 8.41 describes eight undertakings: non-killing, non-stealing, celibacy, truthfulness, abstention from intoxicating drinks, food restraint, abstention from entertainment and adornment, and simple bedding. In each respect the observer follows the arahants for this day and night. Toh333 places food restraint eighth and then instructs a second and third recitation of the undertaking.",
       "limits": "Following their example is not a claim to have attained arahantship. Celibacy is stronger than avoidance of sexual misconduct. The final factors have different orders in Chinese witnesses; duration language varies. T87 adds wakefulness wording; T88 explicitly allows honey-water. Do not silently harmonize the variants.",
       "records": [
         "UPO-P012",
@@ -116,7 +116,8 @@
         "UPO-C005",
         "UPO-C006",
         "UPO-C010",
-        "UPO-C014"
+        "UPO-C014",
+        "UPO-T003"
       ],
       "sources": [
         {
@@ -138,11 +139,16 @@
         {
           "label": "T89",
           "url": "https://suttacentral.net/t89"
+        },
+        {
+          "label": "Toh 333, Degé sa 265a.1–265a.2",
+          "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt#L4217-L4218"
         }
       ],
       "details": [
         "eight-factors",
-        "food-and-rest"
+        "food-and-rest",
+        "toh333-original"
       ]
     },
     {
@@ -215,7 +221,7 @@
       "id": "def-calendar",
       "kind": "context",
       "title": "A recurring date and a day-and-night undertaking",
-      "summary": "Sn 2.14 names the eighth, fourteenth and fifteenth of a fortnight; T88 gives six monthly dates. Royal narratives and divine assemblies also use the date. AN 3.37 joins observance with vigilance and wider good conduct. MN 146 uses the fourteenth and fifteenth inside moon similes.",
+      "summary": "Sn 2.14 names the eighth, fourteenth and fifteenth of a fortnight; T88 gives six monthly dates. Royal narratives and divine assemblies also use the date. AN 3.37 joins observance with vigilance and wider good conduct. MN 146 uses the fourteenth and fifteenth inside moon similes. Toh333 specifies an undertaking from the present time until sunrise the following morning.",
       "limits": "Pāṭihāriyapakkha remains unresolved; no single modern calendar is established. MN 79, MN 80 and MN 146 use comparison imagery, not an observance prescription or a date for the teaching itself. DN 18 says entry into the rains; DN 19 says pavāraṇā. Preserve these differences and the speakers reporting each divine assembly. DĀ 3 places its fifteenth-day full moon in the inner retreat story; this is not the same narrative occasion as DN 19’s pavāraṇā council. T 8 expressly names the monks’ fifteenth-day poṣadha in the inner story. Mahāvastu’s critical edition also reads the fifteenth at full moon; its apparatus rejects Senart’s fourteenth-day reading. These dates do not establish an eight-factor undertaking by the brahmin.",
       "records": [
         "UPO-P023",
@@ -227,7 +233,8 @@
         "UPO-P050",
         "UPO-P051",
         "UPO-C009",
-        "UPO-C016"
+        "UPO-C016",
+        "UPO-T002"
       ],
       "sources": [
         {
@@ -277,24 +284,30 @@
         {
           "label": "Mahāvastu, Marciniak 2019, p. 262 n. 14",
           "url": "https://iriab.soka.ac.jp/content/pdf/bppb/Vol.%20XIV%2C1.%20Katarzyna%20Marciniak%2C%20The%20Mah%C4%81vastu.%20A%20New%20Edition.%20Vol.%20III.%20%282019%29%20ISBN%20978-4-904234-18-1.pdf#page=298"
+        },
+        {
+          "label": "Toh 333, Degé sa 264a.7",
+          "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt#L4207"
         }
       ],
       "details": [
         "lunar-dates",
         "calendar-contexts",
         "mahagovinda-lexical-comparison",
-        "mahagovinda-editions"
+        "mahagovinda-editions",
+        "toh333-original"
       ]
     },
     {
       "id": "def-ceremony",
       "kind": "variant",
       "title": "Receiving instruction and undertaking the observance",
-      "summary": "EĀ 24.6 depicts asking the fourfold assembly for instruction, acknowledging wrongdoing and undertaking the eightfold observance. T89 supplies a named undertaking and includes not inducing another person to transgress.",
+      "summary": "EĀ 24.6 depicts asking the fourfold assembly for instruction, acknowledging wrongdoing and undertaking the eightfold observance. T89 supplies a named undertaking and includes not inducing another person to transgress. Toh333 describes a spoken undertaking before a monk, a brahmin or another knowledgeable person.",
       "limits": "These are received procedural formulations, not proof that all valid observances require one identical ceremony or a monk alone. EĀ 24.6 includes expanded religious aspirations; the age of every distinctive feature is not established by its presence in an Āgama.",
       "records": [
         "UPO-C012",
-        "UPO-C013"
+        "UPO-C013",
+        "UPO-T001"
       ],
       "sources": [
         {
@@ -304,10 +317,15 @@
         {
           "label": "T89",
           "url": "https://suttacentral.net/t89"
+        },
+        {
+          "label": "Toh 333, Degé sa 264a.5–264a.7",
+          "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt#L4205-L4207"
         }
       ],
       "details": [
-        "receiving-instruction"
+        "receiving-instruction",
+        "toh333-original"
       ],
       "definition_role": "context",
       "formulation_relation": "related-formulation"
@@ -413,7 +431,7 @@
       "id": "def-fruit",
       "kind": "functional",
       "title": "Stated results, aspirations and cumulative karmic contexts",
-      "summary": "Sn 2.14 and T88 describe gladness and giving; AN 8.42 describes possible heavenly rebirth. Nāga narratives and Mittā’s verses preserve different aspirations. AN 3.37 and DN 30 include observance within larger clusters of good conduct, with divine, bodily or social consequences in their respective narratives.",
+      "summary": "Sn 2.14 and T88 describe gladness and giving; AN 8.42 describes possible heavenly rebirth. Nāga narratives and Mittā’s verses preserve different aspirations. AN 3.37 and DN 30 include observance within larger clusters of good conduct, with divine, bodily or social consequences in their respective narratives. Toh333 concludes by approving observance together with giving, after valuing observance above extensive gifts.",
       "limits": "Results and motivations are not extra defining factors. DN 30 distinguishes firm personal undertaking from leading others, within its account of the marks of a great man. Its consequences belong to the whole action cluster, not observance alone. Heavenly rebirth and divine assemblies remain the texts’ explicit religious claims, with different speakers and contexts. The received MĀ 59 shares the marks and ruler/Buddha alternatives, but not DN 30’s past-action explanations, observance clusters or the verse at 1.6.3.",
       "records": [
         "UPO-P024",
@@ -423,7 +441,8 @@
         "UPO-P045",
         "UPO-P046",
         "UPO-P048",
-        "UPO-C011"
+        "UPO-C011",
+        "UPO-T004"
       ],
       "sources": [
         {
@@ -457,12 +476,17 @@
         {
           "label": "MĀ 59, T I 493a26–494b8",
           "url": "https://suttacentral.net/ma59/lzh/taisho#t0493a26"
+        },
+        {
+          "label": "Toh 333, Degé sa 268a.1–268a.3",
+          "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt#L4265-L4267"
         }
       ],
       "details": [
         "heavenly-results",
         "cumulative-conduct",
-        "lakkhana-parallel-limit"
+        "lakkhana-parallel-limit",
+        "toh333-original"
       ]
     },
     {
@@ -595,10 +619,10 @@
     },
     {
       "tradition": "Tibetan",
-      "edition": "Toh333 in English (84000); D 1 Bhaiṣajyavastu retreat and Reṇu passages in Tibetan, Kha 269a.1–269b.5 and 270b.3–271a.2, Esukhia a582cf471b7c85a101035071078032f106a8e536",
+      "edition": "Toh333, complete received Tibetan text, Degé sa 263b.6–268a.4; D 1 Bhaiṣajyavastu retreat and Reṇu passages, Kha 269a.1–269b.5 and 270b.3–271a.2; Esukhia a582cf471b7c85a101035071078032f106a8e536",
       "status": "partial",
       "evidence": "#coverage-tibetan",
-      "gaps": "The Bhaiṣajyavastu check covers bounded original passages and framing, not the entire work or a newly completed context record. Toh333 remains translation-level only. Historical strata, further editions and broader Tibetan corpus coverage remain open."
+      "gaps": "Toh333 now has a complete reading of the normalized Tibetan digital text, four selected extracts and limited image checks; its earlier English reading is retained as history. This is not a full diplomatic or multi-edition collation. The Bhaiṣajyavastu check remains limited to original passages and framing. Historical strata, calendar terminology, numerical variants and broader Tibetan coverage remain open."
     },
     {
       "tradition": "Other early witnesses",
