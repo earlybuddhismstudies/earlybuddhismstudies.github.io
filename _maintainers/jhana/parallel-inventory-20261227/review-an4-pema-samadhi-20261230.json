@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-30",
+  "inventory": "parallel-01.json",
+  "scope": "Four frozen relations; source-original review; distinguish independently transmitted sutta from compilation and scholastic reception. No historical priority inferred.",
+  "source_pins": {
+    "an4.41": {
+      "repo": "suttacentral/bilara-data",
+      "ref": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/an/an4/an4.41_root-pli-ms.json",
+      "blob": "242defd76257b2925ff43690ae54516ee6bcf5f2"
+    },
+    "an4.198": {
+      "repo": "suttacentral/bilara-data",
+      "ref": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/an/an4/an4.198_root-pli-ms.json",
+      "blob": "baa89ea741b6860a2e0706c72fbe6c4785cfe3c4"
+    },
+    "an4.200": {
+      "repo": "suttacentral/bilara-data",
+      "ref": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/an/an4/an4.200_root-pli-ms.json",
+      "blob": "9475c3713686759ebd151ad30a2422c4fc61a533"
+    },
+    "arv12": {
+      "repo": "suttacentral/sc-data",
+      "ref": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "path": "html_text/san/sutta/arv/arv12.html",
+      "blob": "36f659ab281890702f4a2043d997bb08892d47d6"
+    },
+    "sa985": {
+      "repo": "suttacentral/sc-data",
+      "ref": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "path": "html_text/lzh/sutta/sa/sa901-1000/sa985.html",
+      "blob": "ee967147bec288ffbf87ac2841b808af9253fd81"
+    },
+    "t1536": {
+      "repo": "cbeta-org/xml-p5",
+      "ref": "7a838f655fbcc8232caccf9c155857e658452779",
+      "path": "T/T26/T26n1536.xml",
+      "blob": "2d301f7b7c113e90de083b26e78e8f090ffd95f0"
+    }
+  },
+  "relations": [
+    {
+      "base": "an4.200",
+      "witness": "sa985",
+      "status": "full-original-language-reviewed",
+      "base_scope": "§§1–18; uddāna excluded from doctrinal analysis",
+      "witness_scope": "T II 256b08–c26",
+      "findings": "Pāli absence at time of each jhāna vs root-cutting at influx-free release; Chinese root-cutting directly after compressed four-dhyāna sequence, with separate influx-free release. Both address retaliation and self-identification, but Chinese explicitly names I/mine craving and conceit, desire, tendency; no literal coal/embers simile.",
+      "boundary": "Specific four reactions only; no universal first-dhyāna eradication of all latent tendencies; no forced harmonization."
+    },
+    {
+      "base": "an4.41",
+      "witness": "arv12",
+      "status": "related-compilation-reviewed",
+      "base_scope": "§§1–6",
+      "witness_scope": "Arthaviniścayasūtra 12.1–12.4, Samtani edition as reproduced in pinned source",
+      "findings": "Pāli four goals pleasant dwelling, knowledge/vision, mindfulness/clear comprehension, influx destruction; Sanskrit sensual passion abandonment via body parts, pleasant dwelling via bodily joy/ease, knowledge/vision via light, wisdom via fourth dhyāna. No matching Pāli third/fourth method descriptions or Puṇṇaka stanza in Arv 12.",
+      "boundary": "Later compilation, not assumed independent early sutta evidence."
+    },
+    {
+      "base": "an4.41",
+      "witness": "t1536.5#t0395c08",
+      "status": "later-scholastic-bounded-reviewed",
+      "base_scope": "§§1–6",
+      "witness_scope": "T XXVI 395c08–396a04",
+      "findings": "Four goals interpreted as one-pointedness associated with first dhyāna, light, feelings/perceptions/vitarka/vicāra, and purified fourth-dhyāna equanimity/mindfulness, immediate path to arahantship. Different Pārāyana verse.",
+      "boundary": "Abhidharma question-and-answer framework; no inference that early jhāna necessarily requires single-object focus."
+    },
+    {
+      "base": "an4.198",
+      "witness": "t1536.5#t0406a07",
+      "status": "later-scholastic-bounded-reviewed",
+      "base_scope": "full discourse; §§7–15 gradual training",
+      "witness_scope": "T XXVI 406a07–407b17 (four person unit); 406c05–407b17 gradual training; 407a03–10 speech",
+      "findings": "Neither self- nor other-tormentor: faith, going forth, ethics, speech, sense restraint, clear comprehension, seclusion, hindrance abandonment, fourth dhyāna, influx-ending knowledge. Later host explicitly connects harsh/gentle speech with hindrance/support of collectedness; abbreviates first two knowledges and separate influx-truth analysis.",
+      "boundary": "Abhidharma reception evidence, not an independently surviving early sutta. Only bounded passage read."
+    }
+  ],
+  "propagated": [
+    "/study/jhana/index.html",
+    "/ethical-purification-to-jhana-research.html",
+    "/ethical-purification-to-jhana.html",
+    "/study/samadhi/index.html",
+    "/study/anusaya/index.html",
+    "/study/bhava/index.html",
+    "/study/nibbana/index.html",
+    "/study/panna/index.html",
+    "/ethical-purification-in-early-buddhism-research.html",
+    "/study/sila/index.html"
+  ]
+}
