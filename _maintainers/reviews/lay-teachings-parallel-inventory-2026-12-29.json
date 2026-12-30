@@ -13,17 +13,17 @@
     "resembling": 169
   },
   "status_counts": {
-    "open": 845,
+    "open": 841,
     "full-received-bodies-reviewed": 94,
     "related-full-bodies-reviewed": 51,
     "exact-connected-passages-reviewed": 98,
-    "locator-mismatch-reviewed": 7,
+    "locator-mismatch-reviewed": 8,
     "reused-complete-ebs-review": 22,
     "contrasting-connected-passage-reviewed": 3,
     "related-embedded-narrative-reviewed": 9,
     "abbreviated-connected-context-reviewed": 18,
-    "fragment-body-reviewed": 2,
-    "edition-range-reviewed": 4,
+    "fragment-body-reviewed": 3,
+    "edition-range-reviewed": 6,
     "related-verse-block-reviewed": 1
   },
   "seed_ids": [
@@ -1626,6 +1626,41 @@
       "sht30": {
         "scope": "Partial prior DN5 study, group remains open",
         "dn5_blob": "623b2aca0549a0ffd8d70e8fddb23cfa36bd5682"
+      }
+    },
+    "twenty_fifth_pass_fragment_editions": {
+      "sht61": {
+        "scope": "Direct V1–3 SHT V 1332+1476a p226; prior joined-leaf review VI1493, X3917",
+        "url": "https://content.staatsbibliothek-berlin.de/dc/187961670X-0238/full/full/0/default.jpg",
+        "sha256": "089cae4051f71a358061f3f590738a1c206fe7f1fe755efea0ed9a197814ad23",
+        "prior": {
+          "path": "_maintainers/reviews/speech-teaching-decision-extension-2026-12-28.json",
+          "blob": "bebe81649023ca9f0823c304a7be7cee98cd6819"
+        },
+        "limits": "No preserved Dhamma-eye; same leaf, not separate recensions"
+      },
+      "sht66": {
+        "scope": "Direct printed SHT VI1397 p116–117 V/R1–5, notes1–11",
+        "urls": [
+          "https://content.staatsbibliothek-berlin.de/dc/1879631806-0134/full/full/0/default.jpg",
+          "https://content.staatsbibliothek-berlin.de/dc/1879631806-0135/full/full/0/default.jpg"
+        ],
+        "sha256": [
+          "5375fbd0f71a59abf46e9f7ee4e0c7e6adcbaa650d027a0670e498c2b6a6bfb3",
+          "e12dc25ab0cb23f98bc6910732929121e8de511e409c00a0a775fffbbce1bc8d"
+        ],
+        "pali_blob": "52d4049f80f967575d450e53336fadf4b8f68e6a",
+        "chinese_blob": "558e6ddbd62b1143c120e79969e5eeb1ed8b120f",
+        "limits": "MĀ28 closest; names of fruits not preserved; MN143 resembling not exact"
+      },
+      "sht19": {
+        "scope": "Reused bounded DN6 direct printed and plate review",
+        "path": "_maintainers/reviews/dn6-source-review-20261229.md",
+        "blob": "f3335077dc80c55edfd59d687410a6c7856d55c6",
+        "limits": "DN6:3–4 only"
+      },
+      "sht7": {
+        "scope": "Printed scans located; inspection incomplete, open"
       }
     }
   },
@@ -14395,7 +14430,8 @@
           "dn6"
         ]
       ],
-      "status": "open"
+      "status": "edition-range-reviewed",
+      "note": "Reused bounded EBS printed and plate review, SHT III 805 pp10–12, V/R1–7, plate4; DN6:3–4 narrative only; no later four fruits/samādhi text. _maintainers/reviews/dn6-source-review-20261229.md blob f3335077dc80c55edfd59d687410a6c7856d55c6."
     },
     {
       "type": "full",
@@ -16204,7 +16240,7 @@
         ]
       ],
       "status": "open",
-      "note": "Catalogue identity resolved, but no original transcriptions inspected: SHT I 422 pp189–190; III 879 pp128–129, III 996 pp257–258; IV 165 fol27 pp200–203; V 1153 p152, V 1359 pp244–245. Anālayo (2011) p309 n2; https://www.dhammatalks.net/suttacentral/sc2016/sc/sht.html. Shared four-person/ascetic formulas, not established whole parallel; remains open."
+      "note": "Catalogue identity resolved, but no original transcriptions inspected: SHT I 422 pp189–190; III 879 pp128–129, III 996 pp257–258; IV 165 fol27 pp200–203; V 1153 p152, V 1359 pp244–245. Anālayo (2011) p309 n2; https://www.dhammatalks.net/suttacentral/sc2016/sc/sht.html. Shared four-person/ascetic formulas, not established whole parallel; remains open. Printed scans for listed pages located/downloaded; constituent text inspection incomplete, status remains open."
     },
     {
       "type": "full",
@@ -16434,8 +16470,8 @@
           "mn54"
         ]
       ],
-      "status": "open",
-      "note": "Legacy catalogue lists SHT 1332 and 1493; Anālayo 2011 p313 n22 reports SHT V 1332a p226, VI 1493 p161, X 3917 p217. Closing lines followed by beginning MN26 counterpart; original readings not yet inspected. Catalogue identity only, remains open."
+      "status": "edition-range-reviewed",
+      "note": "Direct printed V 1332+1476a p226 V1–3: damaged anājāneya/ājāneya, disciples, Potalaka; MN54:25.6–10 / MĀ203 T I775b04–10. Prior EBS VI1493/X3917 join review: same leaf, following lines MN26/MĀ204; not three witnesses. No Dhamma eye survives. No new plate collation."
     },
     {
       "type": "full",
@@ -17214,7 +17250,8 @@
           "sht-sutta66"
         ]
       ],
-      "status": "open"
+      "status": "fragment-body-reviewed",
+      "note": "Direct printed SHT VI1397 pp116–117 V/R1–5 and notes1–11; right knowledge, two fruits (partly supplemented), Anāthapiṇḍada, upright sitting, sick instruction, first-encounter narrative fragments. MĀ28 T I459c01–15 closest; SN55.26:17–19 has knowledge/release and pain relief, no two-fruit prediction. Names of fruits not preserved. No plate collation."
     },
     {
       "type": "full",
@@ -23443,7 +23480,8 @@
           "mn143"
         ]
       ],
-      "status": "open"
+      "status": "locator-mismatch-reviewed",
+      "note": "Related illness-instruction family but no surviving equivalent of the distinctive MN143 deathbed teaching, as SHT VI1397 edition notes indicate. Printed fragment body directly checked under SN55.26/MĀ28; no additional independent witness."
     },
     {
       "type": "resembling",
@@ -23758,5 +23796,5 @@
       "note": "Deva visit/verses vs illness/recovery."
     }
   ],
-  "scope_note": "Initial 99 seed / 1147 pair checkpoint expanded to current 109 seed / 1154 pair scope after simultaneous EBS updates to LA-012, LA-013, LA-021 and LA-022. Earlier dispositions retained. Selected-passage reviews in those entries are not counted as full-witness dispositions in this inventory. Fourth batch retains the 109-seed pinned relation scope; newly inspected non-indexed comparators and later quotations are separately recorded, and MN54/MĀ203 disposition is updated. SHT catalogue entries are still open despite identification of components. Fifth batch retains the frozen 109-seed/1,154 relation universe: 15 new complete Pāli and eight new complete received Chinese bodies (including comparators); selected DN33 and Jātaka verses kept separate. Source-specific related and exact-anchored dispositions reflect inspected material, not separate independent witnesses. AN4.62 and AN5.177 have no indexed exact direct relations within this universe, not proof of no parallel. Sixteenth batch keeps the 109-seed/1,154 relation universe: one additional complete Pāli and five additional complete received Chinese bodies; one targeted reconstructed Sanskrit edition comparison. The shorter Chinese witnesses are complete as received but do not cover the first teaching. Individual SHT-sutta1 components and UF10 remain open. Seventeenth batch retains the frozen 109-seed/1,154 relation universe: three new Pāli and one new Chinese complete received bodies; seven additional dispositions including targeted printed SF30 article. SHT-sutta1 and UF10 remain open after edition-level and catalogue checks respectively. No claim to full manuscript review. Eighteenth batch retains the frozen 109-seed/1,154 relation universe: two new complete received Pāli bodies, two complete received Tibetan quotations in one later carrier, and four new dispositions. SHT2085 remains open; related preceding Tibetan quote is separately recorded. Tibetan Peking folios are catalogue locators only. Nineteenth batch retains the frozen 109-seed/1,154 relation universe: one additional complete received Pāli body, two complete later Sanskrit narrative carriers and three dispositions; selected Chinese Vinaya passages recorded separately while whole-id T1451.35 and gf20 remain open. Twentieth batch retains frozen 109-seed/1,154 relation universe: seven complete received Pāli bodies, completed bounded Chinese Vinaya narrative (not complete host), targeted reconstructed Sanskrit edition and Pāli Vinaya; 27 additional dispositions. Broad SF245, SHT-sutta5 and gf20 remain open. Twenty-first batch retains frozen scope, ten additional dispositions (including duplicate locator variant), with targeted original Sanskrit passages, one complete received embedded royal narrative and three complete received related/fragmentary editions; partial Gāndhārī original transliteration and translated excerpts recorded, whole GF20 relation remains open. No new complete Pāli/Chinese discourse bodies counted. Twenty-second batch retains frozen scope, eleven additional anchored Pāli dispositions; selected further Waldschmidt SF245 sections directly reviewed but broad range stays open. Revised search for Pudgala-sūtra edition did not produce the original; GF20 remains only partially inspected. No additional full Pāli or Chinese bodies counted. Twenty-third batch: three further dispositions (including the cumulative edited SF245 range, not a full surviving manuscript or complete Pāli/Chinese collation); one additional complete received Pāli discourse and one complete separate Theragāthā poem; targeted DĀ2. No new complete Chinese body. The GF20 original and other unresolved manuscript witnesses remain open. Five resemblance IDs SF268, SF272, SF285, SF289 and SF54 were not retrievable at the pinned legacy source paths; no original readings counted. Twenty-fourth batch: four additional bounded dispositions (SHT IX 2085 directly rechecked in printed edition; prior EBS GF20/CKM66 digital transcription, SHT Sūtra 37 six printed entries and SHT Sūtra 56 two printed entries reused). No new full Pāli or Chinese bodies. GF20 full article/plate collation, SHT manuscript photos and other unresolved components remain separate open tasks. 845 catalogue relations remain open."
+  "scope_note": "Initial 99 seed / 1147 pair checkpoint expanded to current 109 seed / 1154 pair scope after simultaneous EBS updates to LA-012, LA-013, LA-021 and LA-022. Earlier dispositions retained. Selected-passage reviews in those entries are not counted as full-witness dispositions in this inventory. Fourth batch retains the 109-seed pinned relation scope; newly inspected non-indexed comparators and later quotations are separately recorded, and MN54/MĀ203 disposition is updated. SHT catalogue entries are still open despite identification of components. Fifth batch retains the frozen 109-seed/1,154 relation universe: 15 new complete Pāli and eight new complete received Chinese bodies (including comparators); selected DN33 and Jātaka verses kept separate. Source-specific related and exact-anchored dispositions reflect inspected material, not separate independent witnesses. AN4.62 and AN5.177 have no indexed exact direct relations within this universe, not proof of no parallel. Sixteenth batch keeps the 109-seed/1,154 relation universe: one additional complete Pāli and five additional complete received Chinese bodies; one targeted reconstructed Sanskrit edition comparison. The shorter Chinese witnesses are complete as received but do not cover the first teaching. Individual SHT-sutta1 components and UF10 remain open. Seventeenth batch retains the frozen 109-seed/1,154 relation universe: three new Pāli and one new Chinese complete received bodies; seven additional dispositions including targeted printed SF30 article. SHT-sutta1 and UF10 remain open after edition-level and catalogue checks respectively. No claim to full manuscript review. Eighteenth batch retains the frozen 109-seed/1,154 relation universe: two new complete received Pāli bodies, two complete received Tibetan quotations in one later carrier, and four new dispositions. SHT2085 remains open; related preceding Tibetan quote is separately recorded. Tibetan Peking folios are catalogue locators only. Nineteenth batch retains the frozen 109-seed/1,154 relation universe: one additional complete received Pāli body, two complete later Sanskrit narrative carriers and three dispositions; selected Chinese Vinaya passages recorded separately while whole-id T1451.35 and gf20 remain open. Twentieth batch retains frozen 109-seed/1,154 relation universe: seven complete received Pāli bodies, completed bounded Chinese Vinaya narrative (not complete host), targeted reconstructed Sanskrit edition and Pāli Vinaya; 27 additional dispositions. Broad SF245, SHT-sutta5 and gf20 remain open. Twenty-first batch retains frozen scope, ten additional dispositions (including duplicate locator variant), with targeted original Sanskrit passages, one complete received embedded royal narrative and three complete received related/fragmentary editions; partial Gāndhārī original transliteration and translated excerpts recorded, whole GF20 relation remains open. No new complete Pāli/Chinese discourse bodies counted. Twenty-second batch retains frozen scope, eleven additional anchored Pāli dispositions; selected further Waldschmidt SF245 sections directly reviewed but broad range stays open. Revised search for Pudgala-sūtra edition did not produce the original; GF20 remains only partially inspected. No additional full Pāli or Chinese bodies counted. Twenty-third batch: three further dispositions (including the cumulative edited SF245 range, not a full surviving manuscript or complete Pāli/Chinese collation); one additional complete received Pāli discourse and one complete separate Theragāthā poem; targeted DĀ2. No new complete Chinese body. The GF20 original and other unresolved manuscript witnesses remain open. Five resemblance IDs SF268, SF272, SF285, SF289 and SF54 were not retrievable at the pinned legacy source paths; no original readings counted. Twenty-fourth batch: four additional bounded dispositions (SHT IX 2085 directly rechecked in printed edition; prior EBS GF20/CKM66 digital transcription, SHT Sūtra 37 six printed entries and SHT Sūtra 56 two printed entries reused). No new full Pāli or Chinese bodies. GF20 full article/plate collation, SHT manuscript photos and other unresolved components remain separate open tasks. 845 catalogue relations remain open. Twenty-fifth batch: four further dispositions (direct SHT VI1397 and V1332+1476a V1–3; prior joined-leaf and DN6 SHT III805 bounded reviews reused; MN143 resemblance assessed as non-exact). No new full Pāli or Chinese bodies. SHT7 scans located but constituent review incomplete. 841 catalogue relations remain open."
 }
