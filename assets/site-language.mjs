@@ -254,7 +254,7 @@ function select(value) {
 }
 function start() {
   if(location.pathname==='/owner-workspace.html') return;
-  const style = document.createElement('link');style.rel='stylesheet';style.href='/assets/site-language.css?v=3';
+  const style = document.createElement('link');style.rel='stylesheet';style.href='/assets/site-language.css?v=4';
   document.head.append(style);
   // Shell initialization and legacy header restoration may occur asynchronously.
   // Observe only the body/header structure, not the contents of readers or exercises.

@@ -51,3 +51,7 @@ html:not([data-ebs-reader-language="sv"]) #site-languages .ebs-language-full-sv 
 
 /* The language emblems stay unboxed in night mode, too. */
 html[data-ebs-night] body.ps-shell > .ps-head .ebs-language-switch button{background:transparent!important;box-shadow:none!important;border:0!important}
+
+/* A complete Swedish reading pack translates the paired English-source rendering;
+   never relabel fallback English on partial pages. */
+html[lang="sv"][data-ebs-reader-language="sv"] main[data-ebs-language-reading] .ebs-source-passage:has(> :is(blockquote,p):is([lang|="pi"],[lang|="pli"])) > :is(blockquote,p)[lang|="en"]::before {content:"Svensk översättning"!important}
