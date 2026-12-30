@@ -1,5 +1,16 @@
 # 29 December 2026: Mahāgovinda edition and fragment follow-up
 
+## 30 December 2026 — SHT 1161: located edition and bounded original-fragment review
+
+The earlier edition/page gap is resolved: Sander and Waldschmidt, *Sanskrithandschriften aus den Turfanfunden*, Teil 5 (1985), no. 1161, pp. 158–160, Tafel 67. The complete printed remnant V1–4/R1–4 and relevant notes were visually read; the notation key on p. 282 was checked. The plate was inspected for object identity and damage, not independently transcribed. V3 and R2–3 support the combined defilement and birth/suffering rationales also documented in SĀ 1117. The actual modern Pāli comparison uses AN 3.37:4–9 and AN 3.38; no new PTS numbering concordance or historical direction is asserted.
+
+The damaged `po[ṣa]` opening, partly supplied calendar wording and abbreviated repetitions do not preserve a complete poṣadha word, eight-factor formula, factor list or preceding kings’ inspection scene. Editorial Pāli quotations, suffering-formula restorations and later explanatory glosses are not counted as surviving Sanskrit. Catalogue group `sht-sutta55` remains distinct from manuscript 1161; its immutable metadata is not silently rewritten. No new complete-discourse context or numbered extract is added: counts remain 197 / 77 / 16 / 68. Later supplements, independent manuscript collation and wider Sanskrit coverage remain open.
+
+**Svenska.** Den tidigare editions- och sidluckan är löst. Hela den tryckta textresten V1–4/R1–4 med relevanta noter har lästs i SHT V, s. 158–160, och teckenförklaringen på s. 282 har kontrollerats. Manuskriptbilden på Tafel 67 har granskats för identifiering och skador, utan en självständig transkription. Fragmentet bevarar båda motiveringarna i rättelsen av Sakkas vers: kvarvarande föroreningar och ofrihet från födelse och lidande. Jämförelsen med AN 3.37, AN 3.38 och tidigare granskade SĀ 1117 fastställer ingen historisk överleveransordning. Det skadade observansordet och versen ger varken en full åttafaktorsformel eller en lista över faktorerna. Kataloggrupp och manuskript hålls isär; tidigare antalsuppgifter bevaras. Supplement, självständig manuskriptkollation och bredare sanskritgranskning återstår.
+
+See [the passage comparison](research.html#sht1161-fragment), [edition and scope](sources.html#sht1161-source), and [the bilingual source record](sht1161-review-2026-12-30.json). Historical access statements below describe their original review dates and are superseded only for this exact manuscript’s edition locator and printed-fragment reading.
+
+
 ## 29 December 2026 — observance verb and Tibetan Reṇu reply
 
 The [semantic review](observance-semantics-2026-12-29.json) distinguishes the attested observance verb from the separately expressed food rules. AN 8.41 repeats `upavuttho` across the eight factors; AN 3.70:2.8–13 describes an observer who ate that day and still calls the observance `evaṁ upavuttho`; AN 7.74:11.1 expressly mentions an observer not eating a meal. These contexts support an observance-related DN 19 reading without determining its precise ritual or diet. `Upavuttho` agrees with `uposatho` in AN 8.41; `upavutthassa me` refers to Mahāgovinda in DN 19. The retained DPD entry uses DN 19 itself as its example and is not independent confirmation.
