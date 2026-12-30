@@ -21,6 +21,15 @@ if (!document.querySelector('link[data-lotus-ink]')) {
    injected by article renderers. Only the dedicated component is affected. */
 function ebsKeepIllustrationCaptions(root=document){
   const figures=[...(root.matches?.('figure.ebs-illustrated-passage')?[root]:[]),...(root.querySelectorAll?.('figure.ebs-illustrated-passage')||[])];
+  // Explicit versioned component link prevents a cached parent stylesheet
+  // from pairing old figure styles with current editorial markup.
+  if(figures.length&&!document.querySelector('link[data-ebs-illustrated-flow]')){
+    const css=document.createElement('link');
+    css.rel='stylesheet';
+    css.href='/assets/illustrated-passage.css?v='+ebsPresentationVersion('flow-20261230')+'-flow-20261230';
+    css.dataset.ebsIllustratedFlow='';
+    document.head.append(css);
+  }
   for(const figure of figures){
     const body=figure.querySelector(':scope > .ebs-illustrated-passage__body');
     const caption=figure.querySelector(':scope > figcaption');

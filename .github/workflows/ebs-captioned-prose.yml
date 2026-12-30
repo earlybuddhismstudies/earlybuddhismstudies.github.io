@@ -1,0 +1,42 @@
+name: Captioned prose responsive check
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'assets/illustrated-passage.css'
+      - 'assets/site-navigation.js'
+      - 'study/anapanasati/article.html'
+      - 'scripts/test_captioned_prose_live.mjs'
+      - '.github/workflows/ebs-captioned-prose.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  responsive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Test current source in a real browser
+        run: |
+          python3 -m http.server 8765 > "$RUNNER_TEMP/caption-server.log" 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          curl --retry 5 --retry-connrefused --retry-delay 1 -fsS http://127.0.0.1:8765/ >/dev/null
+          chrome=$(command -v google-chrome || command -v chromium)
+          node scripts/test_captioned_prose_live.mjs http://127.0.0.1:8765 "$chrome"
+      - name: Wait for published version and check the same viewports
+        run: |
+          chrome=$(command -v google-chrome || command -v chromium)
+          for attempt in $(seq 1 24); do
+            if curl -fsS "https://earlybuddhismstudies.github.io/study/anapanasati/article.html?flowcheck=$(date +%s)" | grep -q 'data-ebs-illustrated-flow'; then
+              node scripts/test_captioned_prose_live.mjs https://earlybuddhismstudies.github.io "$chrome"
+              exit $?
+            fi
+            sleep 10
+          done
+          echo "Updated layout not yet available publicly"
+          exit 1
