@@ -178,7 +178,7 @@ try{
        '/texts/dn.html':'.text-hero>h1+p','/thematic-studies.html':'.themes-heading>h1+p',
        '/history/':'.history-subtitle','/going-forth/':'.history-subtitle',
        '/study/anapanasati/article.html':'.ana-magazine-masthead .subtitle',
-       '/texts/dhamma-path-guide.html':'.path-guide .lead','/dhammapada.html':'.dhp-overview .ebs-page-subtitle','/dhammapada-study.html':'#home>h1+p','/dhammapada-vocabulary.html':'main>.ebs-page-subtitle','/study/uposatha/':'.subtitle','/study/jhana/':'.subtitle',
+       '/texts/dhamma-path-guide.html':'#gradual-reader .ebs-page-subtitle','/dhammapada.html':'.dhp-overview .ebs-page-subtitle','/dhammapada-study.html':'#home>h1+p','/dhammapada-vocabulary.html':'main>.ebs-page-subtitle','/study/uposatha/':'.subtitle','/study/jhana/':'.subtitle',
        '/pali/':'.concept-masthead .concept-description','/texts/dhamma-path.html':'.path-hub-lead',
        '/voices-of-awakening.html':'.voices-lead','/buddhas-world.html':'.world-hero>h1+p',
        '/comparative-buddhist-studies.html':'.intro>h1+.lead','/project-guide.html':'.lead',
@@ -197,18 +197,26 @@ try{
        console.log(path+' '+width+'px PASS shared italic page subtitle in both themes');
      }
      if(path==='/texts/dhamma-path-guide.html'){
-       const check=async()=>{
-         const audit=await evaluate(illustrationAuditExpression({selector:'.path-guide'}));
-         assert.deepEqual(audit.errors,[],path+' illustration layout '+width);
-         const result=await evaluate(`(()=>{const a=document.querySelector('.path-guide');const groups=[...a.querySelectorAll('[data-path-illustration]')], figures=groups.filter(g=>g.getClientRects().length).map(g=>({width:g.getBoundingClientRect().width,flow:getComputedStyle(g.querySelector('figure')).float})),cards=[...a.querySelectorAll('.pg-card')];return {count:groups.length,visible:figures.length,flow:figures.every(f=>f.width>=560?f.flow==='right':f.flow==='none'),cards:cards.every(c=>{const s=getComputedStyle(c);return s.backgroundColor==='rgba(0, 0, 0, 0)'&&s.borderRadius==='0px'&&s.borderLeftWidth==='0px'})}})()`);
-         assert.ok(result.count===10&&result.visible===audit.checked&&result.visible>0&&result.flow&&result.cards,path+' open layout '+JSON.stringify(result));
+       // Audit both the expanded reading edition and the preserved previous guide.
+       // Open the latter deliberately; closed disclosures must not count as visible prose.
+       const check=async(selector,groupSelector,expected,requireCaptions)=>{
+         const audit=await evaluate(illustrationAuditExpression({selector}));
+         assert.deepEqual(audit.errors,[],path+' illustration layout '+selector+' '+width);
+         const result=await evaluate(`(()=>{const a=document.querySelector(${JSON.stringify(selector)});const groups=[...a.querySelectorAll(${JSON.stringify(groupSelector)})], figures=groups.filter(g=>g.getClientRects().length).map(g=>{const f=g.querySelector('figure'),i=f?.querySelector('img'),c=f?.querySelector('figcaption');return {width:g.getBoundingClientRect().width,flow:getComputedStyle(f).float,loaded:!!i?.naturalWidth,caption:!!c?.textContent.trim()&&c.getBoundingClientRect().top>=i.getBoundingClientRect().bottom-2&&c.getBoundingClientRect().top-i.getBoundingClientRect().bottom<=14}}),cards=[...a.querySelectorAll('.pg-card')];return {count:groups.length,visible:figures.length,flow:figures.every(f=>f.width>=560?f.flow==='right':f.flow==='none'),loaded:figures.every(f=>f.loaded),captions:figures.every(f=>f.caption),cards:cards.every(c=>{const s=getComputedStyle(c);return s.backgroundColor==='rgba(0, 0, 0, 0)'&&s.borderRadius==='0px'&&s.borderLeftWidth==='0px'})}})()`);
+         assert.ok(result.count===expected&&result.visible===audit.checked&&result.visible===expected&&result.flow&&result.loaded&&result.cards&&(!requireCaptions||result.captions),path+' open layout '+selector+' '+JSON.stringify(result));
        };
-       await check();
+       const checkBoth=async()=>{
+         await check('#gradual-reader','.ebs-prose-illustrated',6,true);
+         await evaluate("document.getElementById('previous-path-reader').open=true");
+         try { await check('#previous-path-reader > article.path-guide','[data-path-illustration]',10,false); }
+         finally { await evaluate("document.getElementById('previous-path-reader').open=false"); }
+       };
+       await checkBoth();
        await evaluate(`document.querySelector('[data-ebs-night-toggle]').click()`);
        await until(()=>evaluate("document.documentElement.hasAttribute('data-ebs-night')"),'path night');
-       await check();
+       await checkBoth();
        await evaluate(`document.querySelector('[data-ebs-night-toggle]').click()`);
-       console.log(path+' '+width+'px PASS shared illustration placement and open reading panels in day and night');
+       console.log(path+' '+width+'px PASS current and archived illustration placement and open reading panels in day and night');
      }
      if(path==='/concepts.html'){
        const result=await evaluate(`(()=>{
