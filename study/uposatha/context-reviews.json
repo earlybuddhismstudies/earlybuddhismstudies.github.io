@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "scope": "68 distinct complete-context records, with reading language and limits explicitly recorded. All 49 eligible core Pāli source IDs in the pinned lexical screen have a context reading. The 30 December follow-up upgrades the existing Toh333 record from English translation context to a complete reading of the normalized digital Tibetan witness, Degé sa 263b.6–268a.4, without adding a discourse identity. Four selected Tibetan extracts increase the catalogue to 81; the 197 Pāli observance rows and 16 semantic families are unchanged. Original-language philology, full image collation, edition comparison and multilingual coverage remain separate unfinished tasks.",
+  "scope": "70 distinct complete-context records, including the two newly reviewed received Chinese parallels MĀ 37 and EĀ 48.2. All 49 eligible core Pāli sources retain their context reading. The 197 Pāli observance rows, 81 extracts and 16 semantic families are unchanged. Broader Chinese, Indic and Tibetan coverage, original-language philology and edition comparison remain unfinished.",
   "reviewed_witnesses": [
     {
       "uid": "an3.70",
@@ -1062,13 +1062,66 @@
         "The dictionary-supported compound analysis remains provisional. MĀ 59’s discourse-level parallel relation does not supply a counterpart to these particular passages. No result is assigned to isolated uposatha alone, and no lost common wording or relative date is reconstructed.",
         "The existing Pīti comparison concerns another passage. No new Pīti conclusion, lexical observance occurrence or definition follows from this contextual review."
       ]
+    },
+    {
+      "uid": "ma37",
+      "label": "MĀ 37 — Campā: monastic recitation and ocean comparisons",
+      "review_language": "lzh; directly inspected original Chinese",
+      "type": "parallel",
+      "review_status": "Complete received Chinese discourse read independently; T I, no. 26, 478b15–479c10",
+      "notes": "Campā setting; an unnamed monk requests recitation three times. Mahāmoggallāna removes one impure monk, after which the Buddha assigns recitation to the monks. Eight ocean analogies follow, with differences in sequence and applications from Ud 5.5. The fifteenth-day recitation is a monastic context, not a lay eight-factor formula.",
+      "url": "https://suttacentral.net/ma37/lzh/taisho#t0478b15",
+      "source_url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ma/ma37.html",
+      "source_edition": "SuttaCentral sc-data Taishō HTML, 9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "source_citation": "T I, no. 26, 478b15–479c10",
+      "source_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "source_git_blob": "c4064fb617bc5acacccc7ed9bcdb249e69f84e4a",
+      "direct_original_text_inspected": true,
+      "bibliographic_metadata_only": false,
+      "complete_received_text_read": true,
+      "review_date": "2026-12-30",
+      "review_record": "study/uposatha/monastic-parallels-review-2026-12-30.json",
+      "limits": [
+        "The original HTML witness was read, not independently collated against the printed edition or CBETA XML. The results add two context records, not Pāli lexical occurrences, catalogue extracts or definition families.",
+        "The narrative correspondence does not establish historical priority or a complete survey of Vinaya recensions."
+      ],
+      "contextual_monastic_observance_attestation": true
+    },
+    {
+      "uid": "ea48.2",
+      "label": "EĀ 48.2 — monastic recitation and the preservation of the teaching",
+      "review_language": "lzh; directly inspected original Chinese",
+      "type": "parallel",
+      "review_status": "Complete received Chinese discourse read independently; T II, no. 125, 786a26–787c02",
+      "notes": "The fifteenth-day recitation scene names two monks and assigns recitation before their removal. It specifies a senior monk, a keeper of discipline, or a fluent reciter; later it describes repeated purity questions and silence of the pure. Instead of the ocean analogies, the discourse recounts earlier Buddhas’ verse instructions, subsequent rule formation and the survival of the teaching. Historical dating is not established by this narrative.",
+      "url": "https://suttacentral.net/ea48.2/lzh/taisho#t0786a27",
+      "source_url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea48/ea48.2.html",
+      "source_edition": "SuttaCentral sc-data Taishō HTML, 9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "source_citation": "T II, no. 125, 786a26–787c02",
+      "source_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "source_git_blob": "2c1f36f7affa41c6260f11dc81e16e4fb1fc62d5",
+      "direct_original_text_inspected": true,
+      "bibliographic_metadata_only": false,
+      "complete_received_text_read": true,
+      "review_date": "2026-12-30",
+      "review_record": "study/uposatha/monastic-parallels-review-2026-12-30.json",
+      "limits": [
+        "The original HTML witness was read, not independently collated against the printed edition or CBETA XML. The results add two context records, not Pāli lexical occurrences, catalogue extracts or definition families.",
+        "The narrative correspondence does not establish historical priority or a complete survey of Vinaya recensions."
+      ],
+      "contextual_monastic_observance_attestation": true
     }
   ],
   "scope_history": [
     {
       "date": "2026-12-29",
       "scope": "68 distinct complete-context readings, with reading language and limits explicitly recorded. All 49 eligible core Pāli source IDs in the pinned lexical screen have a context reading. The bounded follow-up upgrades DN 19 and DN 30 to complete received Pāli readings and adds independently read Chinese contextual comparisons DĀ 3 and MĀ 59. These comparisons add no lexical observance occurrence or catalogue extract. Original-language philology, complete formulation deduplication and multilingual corpus coverage remain separate unfinished tasks. Chinese cosmological context without observance vocabulary and one English translation of a Tibetan witness are separately labelled."
+    },
+    {
+      "date": "2026-12-30",
+      "scope": "68 distinct complete-context records, with reading language and limits explicitly recorded. All 49 eligible core Pāli source IDs in the pinned lexical screen have a context reading. The 30 December follow-up upgrades the existing Toh333 record from English translation context to a complete reading of the normalized digital Tibetan witness, Degé sa 263b.6–268a.4, without adding a discourse identity. Four selected Tibetan extracts increase the catalogue to 81; the 197 Pāli observance rows and 16 semantic families are unchanged. Original-language philology, full image collation, edition comparison and multilingual coverage remain separate unfinished tasks.",
+      "scope_sv": "68 skilda helhetskontextposter, med granskningsspråk och begränsningar uttryckligen redovisade. Samtliga 49 relevanta pālikällor i den versionsbundna lexikala inventeringen har en kontextläsning. Uppföljningen den 30 december uppgraderar den befintliga Toh333-posten från engelsk översättningskontext till en fullständig läsning av det normaliserade digitala tibetanska textvittnet, Degé sa 263b.6–268a.4, utan att lägga till en sūtraidentitet. Fyra utvalda tibetanska utdrag ökar katalogen till 81; de 197 pāliförekomsterna av observans och 16 betydelsefamiljerna är oförändrade. Originalspråklig filologi, fullständig bildkollation, editionsjämförelse och flerspråkig täckning förblir separata oavslutade uppgifter."
     }
   ],
-  "scope_sv": "68 skilda helhetskontextposter, med granskningsspråk och begränsningar uttryckligen redovisade. Samtliga 49 relevanta pālikällor i den versionsbundna lexikala inventeringen har en kontextläsning. Uppföljningen den 30 december uppgraderar den befintliga Toh333-posten från engelsk översättningskontext till en fullständig läsning av det normaliserade digitala tibetanska textvittnet, Degé sa 263b.6–268a.4, utan att lägga till en sūtraidentitet. Fyra utvalda tibetanska utdrag ökar katalogen till 81; de 197 pāliförekomsterna av observans och 16 betydelsefamiljerna är oförändrade. Originalspråklig filologi, fullständig bildkollation, editionsjämförelse och flerspråkig täckning förblir separata oavslutade uppgifter."
+  "scope_sv": "70 skilda helhetskontextposter, inklusive de två nygranskade bevarade kinesiska parallellerna MĀ 37 och EĀ 48.2. Samtliga 49 relevanta pālikällor behåller sina kontextläsningar. De 197 pāliförekomsterna av observans, 81 utdragen och 16 betydelsefamiljerna är oförändrade. Bredare kinesisk, indisk och tibetansk täckning, originalspråklig filologi och editionsjämförelse återstår."
 }
