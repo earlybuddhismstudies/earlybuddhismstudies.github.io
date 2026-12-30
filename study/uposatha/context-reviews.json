@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "scope": "71 distinct complete-context records, including MĀ 37, EĀ 48.2 and EĀ 43.2. All 49 eligible core Pāli sources retain their context reading. The 197 Pāli observance rows, 81 extracts and 16 semantic families are unchanged. Broader Chinese, Indic and Tibetan coverage, original-language philology and edition comparison remain unfinished.",
+  "scope": "75 distinct complete-context records, including MĀ 37, EĀ 48.2, EĀ 43.2, MĀ 67, MĀ 68, MĀ 199 and EĀ 50.4. All 49 eligible core Pāli sources retain their context reading. The 197 Pāli observance rows, 81 extracts and 16 semantic families are unchanged. Broader Chinese, Indic and Tibetan coverage, original-language philology and edition comparison remain unfinished.",
   "reviewed_witnesses": [
     {
       "uid": "an3.70",
@@ -1133,6 +1133,102 @@
         "No independent collation against other editions; the discourse-level relation does not establish the age of the distinct vow and narrative.",
         "One additional context record, no new Pāli occurrence or numbered extract."
       ]
+    },
+    {
+      "uid": "ma67",
+      "label": "MĀ 67 — Mahādeva: royal discipline, generosity and observance",
+      "review_language": "lzh; directly inspected original Chinese",
+      "type": "parallel",
+      "review_status": "Complete received Chinese discourse read independently; T I, no. 26, 511c23–515b01",
+      "notes": "The fifteenth-day wheel narrative names recitation of discipline; Nimi’s righteous rule combines observance and gifts to those in need. The eighth, fourteenth and fifteenth directly introduce giving, unlike MN 83’s explicit observance dates. The ending distinguishes the earlier tradition from the noble eightfold path.",
+      "url": "https://suttacentral.net/ma67/lzh/taisho#t0511c23",
+      "source_url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ma/ma67.html",
+      "source_edition": "SuttaCentral sc-data Taishō HTML, 9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "source_citation": "T I, no. 26, 511c23–515b01",
+      "source_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "source_git_blob": "cf5b68b81673e24fb22398c42e8767abe57ec839",
+      "direct_original_text_inspected": true,
+      "bibliographic_metadata_only": false,
+      "complete_received_text_read": true,
+      "review_date": "2026-12-30",
+      "review_record": "study/uposatha/royal-observance-parallels-review-2026-12-30.json",
+      "limits": [
+        "Original HTML witness read; no independent printed-edition or XML collation. No historical priority inferred.",
+        "Adds a context record, not a new numbered extract or Pāli occurrence."
+      ],
+      "contextual_observance_attestation": "explicit ritual and ethical context"
+    },
+    {
+      "uid": "ma68",
+      "label": "MĀ 68 — Mahāsudarśana: abbreviated royal treasure narrative",
+      "review_language": "lzh; directly inspected original Chinese",
+      "type": "parallel",
+      "review_status": "Complete received Chinese discourse read independently; T I, no. 26, 515b05–518b29",
+      "notes": "The received text refers back to the seven treasures and four excellences rather than repeating their details. MĀ 67 supplies the preceding full account. This is cross-referenced context, not an independent attestation of the observance wording in MĀ 68. The king’s renunciation and Brahmā rebirth are distinguished from liberation.",
+      "url": "https://suttacentral.net/ma68/lzh/taisho#t0515b05",
+      "source_url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ma/ma68.html",
+      "source_edition": "SuttaCentral sc-data Taishō HTML, 9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "source_citation": "T I, no. 26, 515b05–518b29",
+      "source_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "source_git_blob": "0989250b5d8650f2801043bdc809e2b2c2562136",
+      "direct_original_text_inspected": true,
+      "bibliographic_metadata_only": false,
+      "complete_received_text_read": true,
+      "review_date": "2026-12-30",
+      "review_record": "study/uposatha/royal-observance-parallels-review-2026-12-30.json",
+      "limits": [
+        "Original HTML witness read; no independent printed-edition or XML collation. No historical priority inferred.",
+        "Adds a context record, not a new numbered extract or Pāli occurrence."
+      ],
+      "contextual_observance_attestation": "cross-reference only"
+    },
+    {
+      "uid": "ma199",
+      "label": "MĀ 199 — Bālapandita: compressed comparison of royal and divine pleasure",
+      "review_language": "lzh; directly inspected original Chinese",
+      "type": "parallel",
+      "review_status": "Complete received Chinese discourse read independently; T I, no. 26, 759a20–763a22",
+      "notes": "The comparison names the seven treasures and four excellences but does not individually describe the treasures, narrate the fifteenth-day wheel observance or name the elephant. Unlike MĀ 68 it does not explicitly refer back to a preceding full account. This is a non-attestation in the received comparison, not a conclusion about its original form.",
+      "url": "https://suttacentral.net/ma199/lzh/taisho#t0759a20",
+      "source_url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ma/ma199.html",
+      "source_edition": "SuttaCentral sc-data Taishō HTML, 9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "source_citation": "T I, no. 26, 759a20–763a22",
+      "source_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "source_git_blob": "9fe6c44caffb89fb28b238deec1ccff67223643d",
+      "direct_original_text_inspected": true,
+      "bibliographic_metadata_only": false,
+      "complete_received_text_read": true,
+      "review_date": "2026-12-30",
+      "review_record": "study/uposatha/royal-observance-parallels-review-2026-12-30.json",
+      "limits": [
+        "Original HTML witness read; no independent printed-edition or XML collation. No historical priority inferred.",
+        "Adds a context record, not a new numbered extract or Pāli occurrence."
+      ],
+      "contextual_observance_attestation": "non-attestation"
+    },
+    {
+      "uid": "ea50.4",
+      "label": "EĀ 50.4 — royal ethical observance on six days",
+      "review_language": "lzh; directly inspected original Chinese",
+      "type": "parallel",
+      "review_status": "Complete received Chinese discourse read independently; T II, no. 125, 806c–810b19",
+      "notes": "The king corresponding to Nimi instructs those inside and outside the palace to keep eight precepts on six observance days; neither the six dates nor the eight factors are listed. Giving, care for the people and ethical rule frame the observance. The former practice leads to Brahmā rebirth, while the present teaching leads to nirvāṇa; the close does not enumerate the eightfold path.",
+      "url": "https://suttacentral.net/ea50.4/lzh/taisho#t0806c22",
+      "source_url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea50/ea50.4.html",
+      "source_edition": "SuttaCentral sc-data Taishō HTML, 9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "source_citation": "T II, no. 125, 806c–810b19",
+      "source_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "source_git_blob": "06592293bbd17467fe85db79c59ff7cef3e30d80",
+      "direct_original_text_inspected": true,
+      "bibliographic_metadata_only": false,
+      "complete_received_text_read": true,
+      "review_date": "2026-12-30",
+      "review_record": "study/uposatha/ea50-4-royal-observance-review-2026-12-30.json",
+      "limits": [
+        "Original HTML witness read; no independent printed-edition or XML collation. No historical priority inferred.",
+        "Adds a context record, not a new numbered extract or Pāli occurrence."
+      ],
+      "contextual_observance_attestation": "explicit six-day observance"
     }
   ],
   "scope_history": [
