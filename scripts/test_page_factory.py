@@ -84,6 +84,12 @@ class PageFactoryTests(unittest.TestCase):
             for y in range(170, 179):
                 im.putpixel((x, y), colour)
         im.save(art, 'WEBP', lossless=True)
+        if family == 'textual':
+            from check_sutta_structure import TEXTUAL_ART_REFERENCE, TEXTUAL_ART_STANDARD, TEXTUAL_ART_CHECKS
+            request['illustration']['style_review'] = {
+                'standard': TEXTUAL_ART_STANDARD, 'reference': TEXTUAL_ART_REFERENCE,
+                'method': 'imagegen-reference', 'sha256': factory.sha256(art.read_bytes()),
+                'checks': sorted(TEXTUAL_ART_CHECKS)}
         if family == 'concept':
             coverage = [{'tradition': tradition, 'edition': 'Synthetic fixture only', 'status': 'not-surveyed',
                          'evidence': '#coverage-' + str(i), 'gaps': 'No real review was performed.'}
@@ -266,6 +272,25 @@ class PageFactoryTests(unittest.TestCase):
         self.approve(request, filename)
         self.assert_blocked('created request changed')
 
+    def test_created_textual_art_maintenance_preserves_original_approval(self):
+        request, filename = self.request()
+        self.assertEqual(self.execute('apply')['errors'], [])
+        art = self.root / factory.artwork_path(request)
+        old_art = factory.sha256(art.read_bytes())
+        im = Image.open(art).convert('RGB')
+        im.putpixel((230, 160), (150, 145, 130))
+        im.save(art, 'WEBP', lossless=True)
+        receipts = factory.load_receipts(self.root)
+        row = receipts['pages'][factory.output_path(request)]
+        review = dict(request['illustration']['style_review'], sha256=factory.sha256(art.read_bytes()))
+        row['artwork_maintenance'] = {'original_art_sha256': old_art,
+            'input_digest': factory.request_inputs(self.root, filename)[3], 'style_review': review}
+        self.write(factory.RECEIPTS, json.dumps(receipts))
+        self.assertEqual(self.execute('apply')['errors'], [])
+        request['summary'] = 'Unreviewed source change'
+        self.save(request, filename)
+        self.assert_blocked('created request changed')
+
     def test_missing_created_page_is_not_silently_recreated(self):
         request, _ = self.request()
         self.execute('apply')
@@ -291,6 +316,26 @@ class PageFactoryTests(unittest.TestCase):
         request, _ = self.request()
         self.write(request['sections'][0]['source'], BODY + '<p>A changed editorial claim.</p>')
         self.assert_blocked('stale approval')
+
+    def test_textual_art_style_gate(self):
+        from check_sutta_structure import textual_palette_errors
+        request, filename = self.request()
+        art = self.root / factory.artwork_path(request)
+        self.assertEqual(list(textual_palette_errors(art)), [])
+        del request['illustration']['style_review']
+        self.approve(request, filename)
+        self.assert_blocked('Missing textual illustration visual review')
+
+    def test_textual_coloured_wash_rejected(self):
+        from check_sutta_structure import textual_palette_errors
+        request, filename = self.request()
+        art = self.root / factory.artwork_path(request)
+        im = Image.new('RGB', (540, 360), 'white')
+        im.paste((225, 160, 75), (20, 20, 520, 340))
+        im.save(art, 'WEBP', lossless=True)
+        self.assertTrue(any('strong colour' in e for e in textual_palette_errors(art)))
+        self.approve(request, filename)
+        self.assert_blocked('strong colour')
 
     def test_stale_art_approval_is_rejected(self):
         request, _ = self.request()

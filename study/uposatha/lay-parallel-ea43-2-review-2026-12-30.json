@@ -1,0 +1,120 @@
+{
+  "schema": "ebs.uposatha.lay-parallel-review.v1",
+  "concept": "uposatha",
+  "date": "2026-12-30",
+  "status": "bounded-original-context-review-checkpoint",
+  "overall_coverage": "partial",
+  "heading": {
+    "en": "Lay Uposatha: AN 8.41 and EĀ 43.2",
+    "sv": "Lekmännens Uposatha: AN 8.41 och EĀ 43.2"
+  },
+  "retrieval": {
+    "ebs_first": [
+      "study/uposatha/context-reviews.json",
+      "scripts/uposatha-reader.html",
+      "research.html#RV-01-uposatha",
+      "_research-memory/primary-sources.json"
+    ],
+    "ebs_inventory_revision": "96356924d52c934d47aac088efa157239d4cc407",
+    "context_register_blob": "a46ae2cefd29a076ede8b38650966338548d7793",
+    "compact_brief": {
+      "path": "uposatha/brief.md",
+      "revision": "4316aaa7abf7ad892851087b6c86cf98248d7e1a",
+      "lead": "P1 an8.41:10.1 / ea43.2",
+      "relation": "full, bidirectional, unanchored; stage identified; no witness finding in the brief"
+    },
+    "gap": "Current EBS context register contains AN 8.41 but no ea43.2 full-context record; Chinese witness is local-only, so retrieve exactly the EBS-pinned source from upstream GitHub. Compact brief's SC Data revision differs from permanent pin; use the current permanent pin, not an assumed edition equivalence. No general external discovery.",
+    "raw_local_only_published": false
+  },
+  "sources": [
+    {
+      "uid": "an8.41",
+      "lang": "pli",
+      "repo": "suttacentral/bilara-data",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/an/an8/an8.41_root-pli-ms.json",
+      "blob": "e95dfc5595243943fdf71d3e2f0956e57b94b000",
+      "scope": "complete original discourse rechecked, including colophon",
+      "url": "https://suttacentral.net/an8.41/pli/ms"
+    },
+    {
+      "uid": "ea43.2",
+      "lang": "lzh",
+      "repo": "suttacentral/sc-data",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "path": "html_text/lzh/sutta/ea/ea43/ea43.2.html",
+      "blob": "171f5eeea8b61566e5d4176805a22f0350d1109b",
+      "scope": "complete displayed Chinese discourse independently read from opening through conclusion, T II 756c17–758c11; boundary anchor 758c12",
+      "url": "https://suttacentral.net/ea43.2/lzh/taisho#t0756c17"
+    }
+  ],
+  "findings": [
+    {
+      "id": "shared-ethical-undertaking",
+      "loci": [
+        "AN 8.41:1.2–10.1",
+        "EĀ 43.2 T II 756c17–757a06"
+      ],
+      "en": "Both begin in Jetavana and address monks; EĀ adds Upāli’s question and specifically instructs good men and women. Both present eight restraints and the arahant as the example. AN repeatedly contrasts the arahants’ lifelong conduct with the present day and night, including a concluding refrain for each factor. EĀ has an explicit verbal undertaking before a renunciant or elder monk, and instructs the monk to teach each item in sequence, especially for those who need guidance. The underlying comparison is ethical imitation, not attainment of arahantship, not formal monastic Pātimokkha recitation, and not ordination.",
+      "sv": "Båda börjar i Jetavana och riktar sig till munkar; EĀ tillför Upālis fråga och instruerar uttryckligen goda män och kvinnor. Båda presenterar åtta föreskrifter och arahanten som förebild. AN kontrasterar återkommande arahanternas livslånga levnadssätt mot den aktuella dagen och natten, med ett avslutande omkväde för varje faktor. EĀ har ett uttryckligt muntligt åtagande inför en asket eller äldre munk och instruerar munken att undervisa om varje punkt i rätt ordningsföljd, särskilt för dem som behöver vägledning. Den gemensamma praktiken är etisk efterföljelse, inte uppnådd arahantstatus, formell monastisk Pātimokkha-recitation eller ordination."
+    },
+    {
+      "id": "factor-variants",
+      "loci": [
+        "AN 8.41:2.4–9.4",
+        "EĀ 43.2 T II 756c20–24, 756c28–757a03"
+      ],
+      "en": "The received lists align in substance on the first six items (non-killing, not taking what is not given, celibacy, truthful speech, abstaining from intoxicating liquor/alcohol, untimely food). EĀ places high/wide beds seventh and entertainment/adornment eighth, reversing AN’s last two factors. AN elaborates positive non-killing, honesty and truthfulness, specifies one meal/eating once, avoiding night eating and untimely eating, and allows a simple bed or grass spread. EĀ explicitly mentions not raising a killing intention and universal benevolence in the spoken undertaking, says no alcohol and no food at improper time, and does not specify those further AN food/bedding details. These formulations have materially different specificity despite substantial agreement. Do not equate all prohibited acts ethically or import an identical list of permitted drinks, meal counts or exact bedding into every witness.",
+      "sv": "De bevarade listorna överensstämmer i sak beträffande de första sex punkterna (icke-dödande, inte ta det som inte givits, celibat, sannfärdigt tal, avstå från berusande drycker/alkohol och mat vid olämplig tid). EĀ placerar höga/breda bäddar som sjunde och underhållning/utsmyckning som åttonde, omvänt mot AN:s två sista faktorer. AN utvecklar de positiva aspekterna av icke-dödande, hederlighet och sannfärdighet, specificerar en måltid/ätande en gång, avstående från nattätande och otidsenligt ätande samt tillåter en enkel bädd eller en utbredd gräsbädd. EĀ nämner uttryckligen att inte väcka dödande avsikt och universell välvilja i det muntliga åtagandet, anger ingen alkohol och ingen mat vid olämplig tid, men specificerar inte dessa ytterligare detaljer i AN om mat och bädd. Formuleringarnas specificitet skiljer sig trots den betydande samstämmigheten. Likställ inte etiskt alla förbjudna handlingar och för inte in en identisk lista över drycker, antal måltider eller exakt bädd i varje vittne."
+    },
+    {
+      "id": "calendar-and-duration",
+      "loci": [
+        "AN 8.41:2.5–6, 9.2–3",
+        "EĀ 43.2 T II 756c25–29"
+      ],
+      "en": "EĀ explicitly names the eighth, fourteenth and fifteenth days, and instructs undertaking from morning to evening (從朝至暮). AN repeatedly says this night and this day (imañca rattiṁ imañca divasaṁ) but gives no calendar dates in this discourse. Retain the temporal variant rather than harmonizing EĀ’s wording with AN or inferring the exact schedule of every observance. The dates are direct received-text evidence, not proof of a universal schedule.",
+      "sv": "EĀ anger uttryckligen den åttonde, fjortonde och femtonde dagen, och instruerar om ett åtagande från morgon till kväll (從朝至暮). AN talar återkommande om denna natt och denna dag (imañca rattiṁ imañca divasaṁ) men anger inga kalenderdagar i denna sutta. Bevara tidsskillnaden i stället för att harmonisera EĀ:s ordalydelse med AN eller sluta sig till ett exakt schema för varje uposatha. Datumen är direkta belägg i den bevarade texten, inte bevis för ett allmängiltigt schema."
+    },
+    {
+      "id": "aspiration-divergence",
+      "loci": [
+        "EĀ 43.2 T II 757a06–25, 758c05–11",
+        "AN 8.41:2.1–2, 10.1"
+      ],
+      "en": "Upāli asks how to make an aspiration. EĀ’s long prescribed aspiration seeks avoidance of unfortunate rebirth and obstacles, hearing and reflecting upon good Dhamma, sharing merit for the benefit and awakening of beings, the three vehicles (Buddha, solitary Buddha, arahant), and meeting the future Buddha Maitreya. Upāli then asks about one who maintains the eight factors without a vow: EĀ’s Buddha answers that merit is gained but is not worth speaking of in comparison, then narrates earlier Buddhas to support the efficacy of firm vows. AN affirms great fruit/benefit/radiance/extent for the eight factors without requiring that additional vow. The two versions genuinely differ in prescription and emphasis. Do not read EĀ’s entire aspiration into AN; equally, do not claim no transmitted Buddhist witness prescribes aspiration. Possible compositional development is a hypothesis, not a date or established textual layer based on a single pair.",
+      "sv": "Upāli frågar hur en önskan eller ett löfte ska formuleras. EĀ:s långa föreskrivna löfte avser att undvika olycklig återfödelse och hinder, höra och reflektera över god Dhamma, dela förtjänst till varelsernas gagn och uppvaknande, de tre vägarna (buddha, ensamuppvaknad buddha, arahant) och möta den framtida Buddhan Maitreya. Upāli frågar därefter om den som upprätthåller de åtta faktorerna utan ett sådant löfte: EĀ:s Buddha svarar att förtjänst vinns men att den i jämförelse inte är värd att tala om, och berättar sedan om tidigare buddhor för att visa fasta löftens verkan. AN tillskriver de åtta faktorerna stor frukt/nytta/strålglans/verkan utan krav på detta ytterligare löfte. Versionerna skiljer sig faktiskt i föreskrift och betoning. För inte in hela EĀ:s löfte i AN; hävda inte heller att inget bevarat buddhistiskt vittne föreskriver ett löfte. En eventuell kompositionsutveckling är en hypotes, inte en datering eller ett säkerställt textskikt utifrån ett enda par."
+    },
+    {
+      "id": "received-past-buddha-narrative",
+      "loci": [
+        "EĀ 43.2 T II 757a26–758c11"
+      ],
+      "en": "The remainder illustrates aspirations through an elderly monk supporting lamps, a princess who supplies the material, successive Buddhas and predictions of Buddhahood, then explicitly relates the account to making vows during eight-factor observance. Nested dialogue includes sitting meditation, recitation and supporting communal duties (757b05–19), and a claim about constraints on women attaining specific roles while in female form, followed by a future prediction (757c22–758a06). These are statements within the received narrative, not independent evidence about historical practice or universally binding eligibility. Do not use the story alone as proof of the earliest doctrine, a universal ranking of meditation and study, or a historical sequence of Buddhas. Preserve the narrative's own inconsistencies/uncertain name correspondences instead of harmonizing them.",
+      "sv": "Återstoden illustrerar löften genom en äldre munk som understöder lampoffer, en prinsessa som tillhandahåller materialet, tidigare buddhor och förutsägelser om buddhaskap, och knyter sedan uttryckligen berättelsen till avläggande av löften under den åttafaldiga observansen. Inskjutna samtal behandlar sittande meditation, recitation och bistånd till gemenskapens uppgifter (757b05–19) samt ett påstående om begränsningar för kvinnor att uppnå vissa roller i kvinnlig gestalt, följt av en framtida förutsägelse (757c22–758a06). Detta är utsagor inom den bevarade berättelsen, inte oberoende belägg för historisk praktik eller allmängiltiga villkor. Använd inte berättelsen ensam som bevis för den tidigaste läran, en universell rangordning mellan meditation och studier eller en historisk följd av buddhor. Bevara berättelsens egna inkonsekvenser/osäkra namnmotsvarigheter i stället för att harmonisera dem."
+    }
+  ],
+  "integration": {
+    "state": "Integrated in bilingual concept reader/reference, definition source links and context register; publication remains subject to repository checks.",
+    "proposed_context_records": [
+      "ea43.2"
+    ],
+    "count_effect": "71 context records after incorporating EĀ 43.2 and the two earlier monastic parallels; 81 selected extracts, 197 Pāli observance rows, 16 semantic families and 49/49 eligible core Pāli context readings remain unchanged.",
+    "targets": [
+      "scripts/uposatha-reader.html: eight factors, duration/calendar, purpose and aspirations; distinguish variants and shared core",
+      "scripts/uposatha-reference.html: EĀ 43.2 independent witness and exact locators; context register and related bilingual pages regenerated rather than manually drifting",
+      "scripts/concept-definitions/uposatha.json: confirm whether calendrical and aspiration evidence needs a qualified entry",
+      "research.html#RV-01-uposatha: compare only for genuine change; EĀ does not overturn AN 3.70/MĀ 202 evidence for ethical recollection and gladness; no new thesis needed",
+      "Lay instruction study and The Early Buddhist Path: check extant teaching about observance and aspirations for actual changes; no automatic propagation of the variant's specific vow as earliest doctrine"
+    ],
+    "next": "Integrate this checked comparison into bilingual Uposatha register and reader; reconcile with open PR #25 without discarding concurrent edits; run normal quality gates. Then take the next identified unreviewed parallel from a fresh EBS brief."
+  },
+  "limits": [
+    "Internal AI-assisted comparison, not independent expert review.",
+    "Chinese received text independently read at EBS-pinned SC Data version; no collation with other Taishō editions, CBETA XML or original Indic witnesses.",
+    "Full relation in the catalogue is a lead, not proof that the entire texts are equivalent; the extensive EĀ narrative and vows lack counterparts in AN 8.41.",
+    "No assertion that the extra material is necessarily late or that other witnesses lack aspirations. Cross-language agreement does not by itself establish historical priority.",
+    "No raw local-only original is republished; only bounded findings, references and short diagnostic phrases.",
+    "No claim of concept-wide completion."
+  ]
+}

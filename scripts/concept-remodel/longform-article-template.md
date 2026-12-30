@@ -10,6 +10,8 @@ Check the whole reader article at the start of work and bring it into the latest
 
 The main concept page is a substantial, systematic, English-language encyclopedia/textbook entry, not an essay or a list of research results. It should work both as a continuous learning experience and as a browsable reference. Use informative headings, natural transitions, clear definitions, original-text quotations with attributed working renderings, and tables, lists, diagrams and existing Lotus illustrations where these explain the subject. Preserve the existing visual shell and responsive contents/research rail.
 
+Keep short, accessible, evocative quotations, verses and similes that enrich the reading experience directly visible in the main article, preferably as a source-attributed quotation integrated into the narrative. Do not put these in a disclosure or label them as research evidence merely because they come from a primary text. Reserve optional disclosures for the full passages supporting summarized definitions, detailed parallel alignments, original-language material, specialist commentary and raw research data. The substantive teaching, conclusions and necessary explanations remain visible; preserve all source credits and links. Apply this distinction editorially rather than automatically unfolding all source disclosures (approved 30 December 2026).
+
 ## Structure (adapt to the concept; do not invent irrelevant sections)
 
 1. Introduction: concise definition, importance, scope and central textual evidence.

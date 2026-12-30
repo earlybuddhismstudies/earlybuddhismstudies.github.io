@@ -85,6 +85,14 @@ function inspectTypography(night) {
   function sheet(s,inLayer=false){if(!s||seen.has(s))return;seen.add(s);try{walk(s.cssRules,inLayer)}catch{}}
   for(const s of document.styleSheets)sheet(s);
   if(!layerCount)add('Approved typography layer not loaded');
+  if(document.body.classList.contains('discovery-home')){
+    if(matches.size)add('The shared editorial type layer must not override homepage typography');
+    const group=document.querySelector('.home-directory-group h2'),link=document.querySelector('.home-directory-link h3'),desc=document.querySelector('.home-directory-link p');
+    if(!group||Math.abs(parseFloat(getComputedStyle(group).fontSize)-.83*rem)>.25||getComputedStyle(group).textTransform!=='uppercase')add('Homepage category typography changed');
+    if(!link||getComputedStyle(link).fontWeight!=='400')add('Homepage link-heading typography changed');
+    if(!desc||Math.abs(parseFloat(getComputedStyle(desc).fontSize)-(innerWidth<=600?16:17))>.25)add('Homepage description typography changed');
+    return {issues,metrics};
+  }
   const label=e=>(e.tagName+(e.id?'#'+e.id:'')+' '+(e.textContent||'').trim().replace(/\s+/g,' ').slice(0,75));
   const colorToken=v=>v?.match(/var\(--ebs-type-(ink|muted|link)\)/)?.[1];
   for(const [e,p] of matches){

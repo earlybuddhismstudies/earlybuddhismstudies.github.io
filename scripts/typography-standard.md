@@ -6,6 +6,8 @@ visual hierarchy. The relative units honor browser font scaling. Chapter
 composition, cards, navigation, diagrams, exercises and research status colors
 retain their own semantic styles. The reading text itself is uniform.
 
+**Homepage exception (founder, 30 December 2026):** `body.discovery-home` preserves the previously approved homepage typography from `discovery.css` and the White Lotus shell, including its title, italic subtitle, small uppercase category headings, link titles and descriptions. The shared reading-type layer must not match the homepage. The English and Swedish localized homepage use the same exception in day/night and at every viewport. Shared navigation, layout, palette and functional controls are not exempt. Both browser typography audits explicitly check that the homepage retains its own typography.
+
 | Role | Desktop (>1180 CSS px) | Tablet (761–1180) | Phone (≤760) |
 |---|---:|---:|---:|
 | H1 page title | 52 | 44 | 38 |
