@@ -180,7 +180,7 @@ export function mountMap(data,root=document){
  return {index,getState:()=>({...state})};
 }
 if(typeof document!=="undefined"&&document.getElementById("km-app")){
- fetch("/assets/dhamma-knowledge-map.json?v=dhatu-2",{credentials:"same-origin"})
+ fetch("/assets/dhamma-knowledge-map.json?v=truths-1",{credentials:"same-origin"})
    .then(response=>{if(!response.ok)throw new Error("Map unavailable");return response.json()})
    .then(data=>mountMap(data))
    .catch(error=>{console.warn(error);const msg=document.getElementById("km-error");msg.textContent="The interactive map could not be loaded. The source and concept links above remain available.";msg.hidden=false});

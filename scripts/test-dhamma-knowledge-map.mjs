@@ -146,3 +146,29 @@ assert.ok(index.routes.get('up1041-conceiving').nodes.includes('tanha'));
 assert.ok(index.routes.get('mn10-dhatu-body').nodes.includes('mahabhuta'));
 assert.ok(index.routes.get('ma98-dhatu-body').nodes.includes('six-constitutional-dhatu'));
 assert.ok(filterOptions(index,'kroppskontemplation').concepts.includes('body-contemplation'));
+
+// Four truths: content, distinct tasks, three turnings, and conditional inquiry.
+for(const s of ['sn5611','sa379-truths','t110-truths']){
+ const r=index.routes.get(s+'-four-tasks');
+ assert.ok(r.nodes.includes('task-parinna')&&r.nodes.includes('task-pahana')&&r.nodes.includes('task-sacchikiriya')&&r.nodes.includes('task-bhavana'));
+ assert.equal(related(index,'four-noble-truths',r.id).filter(e=>e.type==='membership').length,4);
+ assert.equal(related(index,'truth-dukkha',r.id).filter(e=>e.type==='practice')[0].to,'task-parinna');
+ assert.equal(related(index,'truth-origin',r.id).filter(e=>e.type==='practice')[0].to,'task-pahana');
+}
+assert.ok(!index.routes.has('t109-truths-four-tasks'));
+assert.ok(index.routes.get('t109-truths-truth-definitions').nodes.includes('tanha-three-spheres'));
+assert.ok(!index.routes.get('t109-truths-truth-definitions').nodes.includes('tanha-three-pali'));
+assert.ok(index.routes.get('mn141-truths-truth-definitions').nodes.includes('tanha-three-pali'));
+for(const s of ['ma31-truths','t32-truths'])assert.equal(related(index,'truths-contemplation',s+'-path-perspective').filter(e=>e.type==='practice').length,8);
+assert.ok(!index.routes.has('mn141-truths-path-perspective'));
+for(const s of ['sn1233-truths','sa356-truths']){
+ const r=index.routes.get(s+'-fourfold-knowledge');
+ assert.equal(related(index,'fourfold-knowledge',r.id).filter(e=>e.type==='object').length,11);
+ assert.ok(!r.nodes.includes('avijja'));
+}
+assert.ok(index.routes.get('sn1233-truths-fourfold-knowledge').nodes.includes('atthangikamagga'));
+assert.ok(!index.routes.get('sa356-truths-fourfold-knowledge').nodes.includes('atthangikamagga'));
+assert.ok(index.routes.get('t110-truths-three-turnings').nodes.includes('yonisomanasikara'));
+assert.ok(!index.routes.get('sn5611-three-turnings').nodes.includes('yonisomanasikara'));
+assert.ok(index.routes.get('sa2254-truths-physician-comparison').nodes.includes('eighteen-dhatu'));
+assert.ok(filterOptions(index,'pariññā').concepts.includes('task-parinna'));
