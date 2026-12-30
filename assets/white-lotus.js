@@ -278,6 +278,7 @@ const themeArt = new Map([
  ['/buddhas-world.html', 'A ferry, a village and a bodhi tree evoke the landscape of the discourses']
 ]);
 const suttaArt = new Map([
+ ["mn4","Symbolic illustration of a quiet forest clearing, fallen twig and leaves, and an empty forest dwelling."],
  ["mn3","Symbolic drawing of a simple alms bowl, a folded robe and two separate paths on a forest floor, evoking the choice of Dhamma over material gain."],
  ["mn2","Symbolic White Lotus drawing of a folded robe, alms bowl, leaf shelter and simple medicine beneath a tree, representing the four monastic requisites."],
  ["mn1","Symbolic White Lotus drawing of an earthen bowl resting on an open palm beneath a mature sāla tree, suggesting knowing without grasping."],
