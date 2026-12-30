@@ -126,9 +126,10 @@ html{-webkit-hyphens:none;hyphens:none;word-break:normal}
   /* Semantic editorial headings. Component labels, diagram headings, navigation
      and practice feedback are separate roles and keep their component styling.
      The heading markers also support older, correctly annotated h3/level-4
-     research documents until their source HTML is modernized. */
+     research documents until their source HTML is modernized. Keep this common
+     rule specificity-neutral so the approved H1/H2 role weights take precedence. */
   :where(body:not(.discovery-home)) :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.hub,.article-flow,.pali-language)
-    :is(h1,h2,h3,h4,[role=heading][aria-level="4"]):not(:where(
+    :where(h1,h2,h3,h4,[role=heading][aria-level="4"]):not(:where(
       nav *,aside *,footer *,figure *,table *,blockquote *,form *,button *,
       [role=dialog] *,[data-ebs-preserve-typography] *,
       .evidence-rail *, .wl-rail *, .study-card *, .ts-card *, .home-card *,
