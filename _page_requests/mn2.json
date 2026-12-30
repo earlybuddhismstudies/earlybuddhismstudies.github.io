@@ -5,14 +5,14 @@
   "title": "Sabbāsavasutta",
   "subtitle": "Seven ways to abandon the influxes",
   "summary": "MN 2, three Chinese recensions, a Tibetan discourse quotation and AN 6.58 illuminate how wise attention, sense restraint, daily conduct and cultivation prevent and abandon influxes.",
-  "publication": "ready",
+  "publication": "draft",
   "illustration": {
     "alt": "Symbolic White Lotus drawing of a folded robe, alms bowl, leaf shelter and simple medicine beneath a tree, representing the four monastic requisites."
   },
   "research": {
     "status": "partial",
-    "scope": "Complete MN 2 and AN 6.58 in pinned Pāli corpus; complete MĀ 10, EĀ 40.6, T 31 and the extant Up 2.069 quotation in the pinned legacy originals; nine Pāli discourse formula passages and three Vinaya formula contexts; Anālayo 2011 pp. 28–33 and EBS parallel register.",
-    "limitations": "All six identified discourse-level texts or quotations were read in the held editions. The Tibetan quotation has an incomplete seeing/restraint transition. Later Sanskrit citations and independent edition collation remain outstanding; no complete Sanskrit or Gāndhārī witness was identified in the held catalogue. Original-language readings and translations await independent expert review.",
+    "scope": "Complete MN 2 and AN 6.58 in pinned Pāli corpus; complete MĀ 10, EĀ 40.6, T 31 and the extant Up 2.069 quotation in the pinned legacy originals; nine Pāli discourse formula passages and three Vinaya formula contexts; Anālayo 2011 pp. 28–33 and EBS parallel register. Pāli MN 2 Bilara variant file, MĀ 10 and EĀ 40.6 pinned CBETA apparatus (including list variants).",
+    "limitations": "All six identified discourse-level texts or quotations were read in the held editions. The Tibetan quotation has an incomplete seeing/restraint transition. Later Sanskrit citations and T 31 apparatus and independent wider edition collation remain outstanding; no complete Sanskrit or Gāndhārī witness was identified in the held catalogue. Original-language readings and translations await independent expert review.",
     "primary_sources": [
       "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/xct/sutta/up.html#L1277-L1318",
       "https://suttacentral.net/an4.114/pli/ms#9.1",
@@ -41,7 +41,10 @@
       "https://suttacentral.net/t31/lzh/taisho",
       "https://suttacentral.net/pli-tv-bi-vb-pc71/pli/ms#1.3",
       "https://suttacentral.net/pli-tv-bu-vb-pc65/pli/ms#1.48",
-      "https://suttacentral.net/pli-tv-kd1/pli/ms#49.6.1"
+      "https://suttacentral.net/pli-tv-kd1/pli/ms#49.6.1",
+      "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T02/T02n0125.xml",
+      "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0026.xml",
+      "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/variant/pli/ms/sutta/mn/mn2_variant-pli-ms.json"
     ]
   },
   "directory": {
@@ -93,18 +96,5 @@
       "id": "study-connections",
       "source": "_page_requests/mn2/connections.fragment"
     }
-  ],
-  "approval": {
-    "input_sha256": "185696d653160f8f88ca5fbd85bc1d635780de12d36bc28d136a66874346c411",
-    "reviewed": "2026-12-30",
-    "reference": "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/52645404653",
-    "checks": [
-      "sources",
-      "full-context",
-      "parallel-status",
-      "citations",
-      "illustration",
-      "desktop-mobile"
-    ]
-  }
+  ]
 }
