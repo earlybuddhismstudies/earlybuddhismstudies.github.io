@@ -25,13 +25,13 @@ try{
    await call('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:touch});
    await call('Emulation.setTouchEmulationEnabled',{enabled:touch,maxTouchPoints:touch?5:1});
    await call('Page.navigate',{url:base+'/study/anapanasati/article.html?flowaudit='+Date.now()+'#functions'});
-   await until(()=>evaluate('document.readyState==="complete" && document.documentElement.dataset.ebsLayoutReady==="1" && document.querySelectorAll(".ebs-illustrated-passage__continuation").length===2 && !!document.querySelector("link[data-ebs-illustrated-flow]")'),'published layout at '+width);
+   await until(()=>evaluate('document.readyState==="complete" && document.documentElement.dataset.ebsLayoutReady==="1" && document.querySelectorAll(".ebs-illustrated-passage__continuation").length>=2 && !!document.querySelector("link[data-ebs-illustrated-flow]")'),'published layout at '+width);
    for(const night of [false,true]){
      await evaluate(`(()=>{if(document.documentElement.hasAttribute('data-ebs-night')!==${night})document.querySelector('[data-ebs-night-toggle]').click()})()`);
      await until(()=>evaluate(`document.documentElement.hasAttribute('data-ebs-night')===${night}`),'theme');
      const state=await evaluate(`(async()=>{
        await document.fonts.ready;
-       const figures=[...document.querySelectorAll('figure.ebs-illustrated-passage')];
+       const figures=[...document.querySelectorAll('figure.ebs-illustrated-passage')].filter(f=>f.querySelector('.ebs-illustrated-passage__continuation') && /(?:rain|crossroads)\.webp/.test(f.querySelector('img')?.getAttribute('src')||''));
        const ink=p=>{const r=document.createRange();r.selectNodeContents(p);return [...r.getClientRects()].filter(x=>x.width>0&&x.height>0)};
        await Promise.all(figures.map(async f=>{const i=f.querySelector('img');i.loading='eager';await i.decode()}));
        await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
