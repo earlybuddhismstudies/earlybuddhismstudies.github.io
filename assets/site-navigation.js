@@ -136,7 +136,7 @@ if (ebsConceptPage) {
 }
 
 // Shared across research pages, collections and the language studio.
-import('/assets/pali-shell.js?v=' + (ebsConceptPage ? ebsTemplateAssetVersion + '-reading-position-27' : 'reading-position-27')).catch(console.warn);
+import('/assets/pali-shell.js?v=' + (ebsConceptPage ? ebsTemplateAssetVersion + '-account-access-28' : 'account-access-28')).catch(console.warn);
 
 /* Source quotations: keep citation and translation credit together below the text. */
 function ebsSourceQuoteFooters(){
@@ -170,7 +170,7 @@ import('/assets/research-feedback.mjs?v=content-date-24').catch(console.warn);
 import('/assets/source-passages.js?v=1').catch(console.warn);
 
 // Ensure controls are mounted even if an older cached layout won the shared-shell race.
-import('/assets/header-tools.mjs?v=preferences-1').catch(console.warn);
+import('/assets/header-tools.mjs?v=account-access-28').catch(console.warn);
 
 // Public English/Swedish language preference and incremental locale registry.
 import('/assets/site-language.mjs?v=9').catch(console.warn);

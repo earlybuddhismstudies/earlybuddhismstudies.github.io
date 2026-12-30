@@ -10,6 +10,9 @@ body.ps-shell>.ps-head .ebs-header-suggestions a:is(:hover,[aria-selected=true])
 body.ps-shell>.ps-head .ebs-header-suggestions a:last-child{border-top:1px solid var(--ps-rule);color:var(--ps-gold)!important}
 .ebs-search-loading{padding:10px 12px;color:var(--ps-soft)}
 .ebs-search-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+/* Account access must remain reachable on every layout, including narrow phones
+   and Focus mode. The English label is a fallback for cached legacy shells. */
+html body.ps-shell>.ps-head.ps-head .ps-icons button.ps-action:is([data-ebs-account-toggle],[aria-label="Study account"]){display:inline-flex!important;flex:none}
 html body.ps-shell>.ps-head.ps-head .ps-icons button.ps-action[data-ebs-night-toggle]{display:inline-flex!important}
 html body.ps-shell>.ps-head.ps-head .ps-icons button.ps-action[data-ebs-night-toggle][aria-pressed=true]{color:var(--ps-gold)!important;background:var(--ps-light)!important}
 @media(min-width:981px){body.ps-shell>.ps-head .ps-icons{gap:10px}}

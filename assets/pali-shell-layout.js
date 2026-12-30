@@ -4,7 +4,7 @@ const conceptTemplateVersion = document.querySelector('meta[name="ebs-template-v
 const presentationVersion = fallback => /^[A-Za-z0-9][A-Za-z0-9._-]{0,100}$/.test(conceptTemplateVersion || '') ? conceptTemplateVersion : fallback;
 const {decorate,siteSections,siteCurrent,flower} = await import('./white-lotus.js?v=' + presentationVersion('masthead-alphabet-9') + '-reading-position-26');
 const {mountEditorialDividers} = await import('./editorial-dividers.mjs?v=single-rule-25');
-const {mountHeaderTools} = await import('./header-tools.mjs?v=preferences-1');
+const {mountHeaderTools} = await import('./header-tools.mjs?v=account-access-28');
 const {mountResearchDisclosure} = await import('./research-disclosure.js?v=' + presentationVersion('3') + '-content-date-24');
 const paths={
  flower:'M12 19Q3 16 3 8Q9 8 12 14Q15 8 21 8Q21 16 12 19ZM12 14Q8 8 12 3Q16 8 12 14ZM12 19H5M12 19H19',
@@ -162,6 +162,7 @@ function mount(){
  const logo=document.createElement('a');logo.href='/';logo.textContent='Early Buddhism Studies';logo.className='ps-logo';logo.insertAdjacentHTML('afterbegin',flower);
  const openSearch=()=>{body.dataset.panel='';headerTools.focus()};
  const menu=action('menu','Study menu',()=>toggle('menu')),search=action('search','Search and site navigation',openSearch),user=action('user','Study account',()=>toggle('account'));
+ user.dataset.ebsAccountToggle='';user.setAttribute('aria-controls','ps-account');
  const focus=action('focus','Focus mode',focusMode);focus.dataset.focusMode='';focus.setAttribute('aria-pressed','false');focus.classList.add('ps-mobile-focus');
  const night=action('moon','Switch to night mode',()=>{});const headerTools=mountHeaderTools(header,night,icon);
  const tools=document.createElement('div');tools.className='ps-icons';tools.append(user,focus,night);

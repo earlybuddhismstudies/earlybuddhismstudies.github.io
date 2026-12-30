@@ -1,6 +1,6 @@
 // Public pages mount the shared navigation and their editorial integrations.
 // The encrypted private workspace imports only the layout module.
-export {icon,action,focusMode} from './pali-shell-layout.js?v=reading-position-26';
+export {icon,action,focusMode} from './pali-shell-layout.js?v=account-access-28';
 
 // The two entry points share one browser module instance.
 import('/assets/path-references.js?v=bilingual-reading-1').catch(console.warn);

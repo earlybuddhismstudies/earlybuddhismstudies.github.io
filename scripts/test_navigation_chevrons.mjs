@@ -22,16 +22,43 @@ try{
  const call=(method,params={})=>new Promise((ok,no)=>{const id=++seq,timer=setTimeout(()=>{pending.delete(id);no(Error(method+' timeout'))},20000);pending.set(id,{ok,no,timer});socket.send(JSON.stringify({id,method,params}))});
  const evaluate=async expression=>{const r=await call('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.exception?.description||r.exceptionDetails.text);return r.result.value};
  await call('Page.enable');
+ const checkAccount=async(path,width)=>{
+   const account=await evaluate(`(()=>{
+     const b=document.querySelector('header [data-ebs-account-toggle]');
+     const r=b?.getBoundingClientRect();
+     return {exists:!!b,visible:!!(r?.width&&r?.height)&&getComputedStyle(b).visibility!=='hidden',
+       withinViewport:!!r&&r.left>=-1&&r.right<=innerWidth+1,controls:b?.getAttribute('aria-controls')};
+   })()`);
+   assert.ok(account.exists&&account.visible&&account.withinViewport&&account.controls==='ps-account',path+' account button accessible at '+width+' '+JSON.stringify(account));
+   await evaluate("document.querySelector('header [data-ebs-account-toggle]').click()");
+   await until(()=>evaluate(`(()=>{const panel=document.getElementById('ps-account'),link=panel?.querySelector('a[href^="/account.html"]');return document.body.dataset.panel==='account'&&!!panel?.getClientRects().length&&!!link?.getClientRects().length})()`),path+' account panel and account link '+width);
+   await evaluate("document.querySelector('header [data-ebs-account-toggle]').click()");
+   assert.notEqual(await evaluate('document.body.dataset.panel'),'account',path+' account panel closes');
+ };
  for(const path of pages){
    await call('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
    await call('Page.navigate',{url:base+path});
    await until(()=>evaluate('document.readyState==="complete" && document.body.classList.contains("ps-shell") && !!document.querySelector("link[href*=white-lotus]")'),path+' shared shell');
    await until(()=>evaluate('document.querySelector("#ebs-feedback")?.dataset.accountInbox==="true"'),path+' account-only Participate panel');
    assert.equal(await evaluate('document.querySelector("#ebs-feedback .ef-submit")?.textContent.trim()'),'Send contribution',path+' must not hand off to GitHub');
+   await until(()=>evaluate('!!document.querySelector("link[href*=header-tools]")?.sheet && !!document.querySelector(".ebs-language-switch")'),path+' header tools and language control');
+   // Include the tablet breakpoint and phone sizes where the language selector
+   // shares the masthead; verify Focus mode keeps the account accessible.
+   if(path==='/'){
+     for(const width of [834,768,640,481,430,375,320]){
+       await call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<600});
+       await sleep(120);
+       await checkAccount(path,width);
+       await evaluate("document.querySelector('[data-focus-mode]').click()");
+       await checkAccount(path+' Focus',width);
+       await evaluate("document.querySelector('[data-focus-mode]').click()");
+     }
+   }
    for(const width of (path==='/'||path==='/ethical-purification-in-early-buddhism.html'||path==='/texts/sutta-studies.html'||path==='/concepts.html'||path==='/pali/'||path==='/texts/dhamma-path-guide.html'?[1440,390,320]:[1440,390])){
      await call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<600});
      await call('Emulation.setTouchEmulationEnabled',{enabled:width<600,maxTouchPoints:1});
      await sleep(250);
+     await checkAccount(path,width);
      const state=await evaluate(`(()=>{
        const old=[],duplicates=[],invalid=[],solid=[];let total=0;
        const visible=e=>e.getClientRects().length&&getComputedStyle(e).visibility!=='hidden';
