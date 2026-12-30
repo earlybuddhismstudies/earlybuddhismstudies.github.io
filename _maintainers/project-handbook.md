@@ -215,6 +215,18 @@ Concept-led research · One of two central approaches
 
 <a href="https://earlybuddhismstudies.github.io/concepts.html" class="guide-inline">Concept Studies</a> is one of two equally central approaches to the Dhamma. Pāli headwords provide a consistent point of entry; the subject is the concept itself across the early textual traditions, including relevant witnesses in Chinese, Sanskrit and Tibetan. Rather than beginning with a fixed definition supplied by a dictionary or a later doctrinal system, each study investigates a concept through its actual use in the early sources. It asks what a term means in different contexts, what its recurring formulations reveal, and how its meanings and functions relate to other aspects of the teaching.
 
+<a id="planned-kasina-study"></a>
+
+### Kasiṇa — planned Concept Study (30 December 2026)
+
+**Status: planned; no primary-source review is claimed by this entry.** Continue the founder's existing Satipaṭṭhāna and Vīriya priorities first. Then investigate kasiṇa as a distinct concept through the EBS primary-text corpus and parallel register, checking the following questions without presupposing later systematizations:
+
+- What does the word mean in each early context, and what are the explicit definitions, classifications and distinct formulations? Inventory the tenfold list and any variants rather than assuming a uniform list or instruction across traditions.
+- What do the early passages actually describe as practice, its purpose and its results? Distinguish explicit instructions from descriptions of attainments or ranges of experience; investigate whether the texts describe objects, perceptual totality, or both.
+- How do the relevant passages relate to jhāna, samādhi, saññā, the abhibhāyatana and vimokkha lists, and the broader question of contemplative practice and meditation techniques? Seek contra-evidence as well as supporting texts.
+- Compare Pāli, Chinese Āgama, Sanskrit, Tibetan and other available early witnesses, identifying independently attested material, meaningful variants and gaps. Later meditation manuals may be considered only as separately marked reception history, not as the basis for reconstructing early doctrine.
+- Prepare the complete occurrence and formulation registers, definition catalogue, final review and English/Swedish Concept Study using the established editorial workflow. Propagate substantiated findings to the related studies.
+
 <a id="concept-definitions"></a>
 
 ### Definitions in the Early Buddhist Texts
