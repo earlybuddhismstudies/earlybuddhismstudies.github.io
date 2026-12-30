@@ -1,4 +1,4 @@
-@import url("/assets/illustrated-passage.css?v=2");
+@import url("/assets/illustrated-passage.css?v=6");
 /* Ānāpānasati magazine trial. Load after the existing four pilot stylesheets.
    All source passages, pictures, tables and navigation remain in their normal
    document order. This stylesheet is opt-in to this one article. */
@@ -222,7 +222,7 @@ body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-magazine-catalogue 
 
 /* The long opening has enough prose to wrap around the complete figure.
    Short illustrated passages use the shared ebs-illustrated-passage component
-   instead, with their caption below both prose and image. */
+   instead, with their caption directly beneath the image. */
 body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-prose-illustrated {
   display: grid;
   grid-template-columns: minmax(0, 1fr);

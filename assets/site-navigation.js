@@ -16,6 +16,34 @@ if (!document.querySelector('link[data-lotus-ink]')) {
   ink.dataset.lotusInk = '';
   document.head.append(ink);
 }
+/* Illustrated prose: move the existing credit, not a copy, into the
+   illustration column. Also covers legacy markup created by future pages or
+   injected by article renderers. Only the dedicated component is affected. */
+function ebsKeepIllustrationCaptions(root=document){
+  const figures=[...(root.matches?.('figure.ebs-illustrated-passage')?[root]:[]),...(root.querySelectorAll?.('figure.ebs-illustrated-passage')||[])];
+  for(const figure of figures){
+    const body=figure.querySelector(':scope > .ebs-illustrated-passage__body');
+    const caption=figure.querySelector(':scope > figcaption');
+    const image=body?.querySelector(':scope > img.ebs-illustrated-passage__image');
+    if(!body||!caption||!image)continue;
+    const media=document.createElement('figure');
+    media.className='ebs-illustrated-passage__media';
+    image.before(media);
+    media.append(image,caption);
+  }
+}
+function ebsMountIllustrationCaptions(){
+  ebsKeepIllustrationCaptions();
+  new MutationObserver(records=>{
+    for(const record of records){
+      const parent=record.target.closest?.('figure.ebs-illustrated-passage');
+      if(parent)ebsKeepIllustrationCaptions(parent);
+      for(const node of record.addedNodes)if(node.nodeType===1)ebsKeepIllustrationCaptions(node);
+    }
+  }).observe(document.body,{childList:true,subtree:true});
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ebsMountIllustrationCaptions,{once:true});else ebsMountIllustrationCaptions();
+
 /* Common navigation, independent of account state; existing breadcrumbs and local TOCs remain. */
 (()=>{'use strict';
   // One decorative navigation indicator; never rewrite arrows inside prose,

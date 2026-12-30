@@ -108,38 +108,43 @@ export async function auditIllustrationLayout(options = {}) {
       error(owner, 'Unbalanced ' + mode + ': ' + Math.round(gap) +
         'px empty below the prose beside a ' + Math.round(imageRect.height) +
         'px illustration at ' + metric.readingWidth +
-        'px reading width. Use the compact full-width caption or stacked variant.');
+        'px reading width. Use a compact illustration or stacked variant.');
     }
   };
   for (const figure of figures) {
     const bodies = figure.querySelectorAll(':scope > .ebs-illustrated-passage__body');
-    const captions = figure.querySelectorAll(':scope > figcaption');
-    const body = bodies[0], caption = captions[0];
-    const imgs = body?.querySelectorAll(':scope > img.ebs-illustrated-passage__image') || [];
+    const body = bodies[0];
+    const media = body?.querySelector(':scope > figure.ebs-illustrated-passage__media');
+    const captions = media?.querySelectorAll(':scope > figcaption') || [];
+    const caption = captions[0];
+    const imgs = media?.querySelectorAll(':scope > img.ebs-illustrated-passage__image') || [];
     const paragraphs = [...(body?.querySelectorAll(':scope > p') || [])];
     if (bodies.length !== 1 || captions.length !== 1 || imgs.length !== 1 ||
         !paragraphs.length || !caption?.textContent.trim() ||
-        body.nextElementSibling !== caption || figure.querySelectorAll('img').length !== 1) {
-      error(figure, 'Expected one body containing its image and prose, followed by one direct figcaption');
+        imgs[0]?.nextElementSibling !== caption || figure.querySelectorAll('img').length !== 1) {
+      error(figure, 'Expected one body containing prose and a media figure with its image immediately followed by its caption');
       continue;
     }
     if (!shown(figure)) continue;
     const img = imgs[0], imageRect = rect(img), bodyRect = rect(body), captionRect = rect(caption);
     result.checked++; result.compact++;
-    if (![figure, body, img, caption].every(fits) || !img.naturalWidth) {
+    if (![figure, body, media, img, caption].every(fits) || !img.naturalWidth) {
       error(figure, 'Illustration, prose or caption overflows its reading width or is not visible');
     }
     if (img.naturalWidth && Math.abs(imageRect.height - imageRect.width * img.naturalHeight / img.naturalWidth) > 2) {
       error(figure, 'Illustration must retain its intrinsic proportions');
     }
-    if (captionRect.top < Math.max(bodyRect.bottom, imageRect.bottom) - 2 ||
-        captionRect.width < bodyRect.width - 4 || Math.abs(captionRect.left - bodyRect.left) > 3) {
-      error(figure, 'Caption must span the reading measure below both prose and image');
+    const captionGap = captionRect.top - imageRect.bottom;
+    if (captionGap < -2 || captionGap > 12 ||
+        Math.abs(captionRect.width - imageRect.width) > 3 ||
+        Math.abs(captionRect.left - imageRect.left) > 3) {
+      error(figure, 'Caption must stay directly below and aligned with its own image (gap: ' + Math.round(captionGap) + 'px)');
     }
+    if (bodyRect.bottom < captionRect.bottom - 2) error(figure, 'Caption escapes into the following article content');
     if (imageRect.right > bodyRect.right + 2 || imageRect.left < bodyRect.left - 2) {
       error(figure, 'Image escapes the illustrated passage');
     }
-    const floated = ['left', 'right'].includes(getComputedStyle(img).getPropertyValue('float'));
+    const floated = ['left', 'right'].includes(getComputedStyle(media).getPropertyValue('float'));
     const stacked = figure.classList.contains('ebs-illustrated-passage--stacked');
     if (bodyRect.width >= 562 && !stacked && !floated) {
       error(figure, 'Shared wide-column illustration layout did not activate');
