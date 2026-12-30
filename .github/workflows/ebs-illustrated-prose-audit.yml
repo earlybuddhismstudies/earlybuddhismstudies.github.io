@@ -46,3 +46,46 @@ jobs:
           curl --retry 5 --retry-connrefused --retry-delay 1 -fsS http://127.0.0.1:8765/ >/dev/null
           chrome=$(command -v google-chrome || command -v chromium)
           node scripts/test_sitewide_illustrated_prose.mjs http://127.0.0.1:8765 "$chrome" "$RUNNER_TEMP/illustration-inventory.json" ${{ matrix.shard }} 8
+  public-verification:
+    needs: responsive
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: read
+      pages: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Request normal Pages build if new presentation not live
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          url="https://earlybuddhismstudies.github.io"
+          curl -fsS "$url/assets/illustrated-passage.css?audit=$(date +%s)" -o "$RUNNER_TEMP/public-flow.css" || true
+          if ! grep -q 'approved long opening flow' "$RUNNER_TEMP/public-flow.css"; then
+            git fetch origin main
+            head=$(git rev-parse origin/main)
+            git merge-base --is-ancestor "$GITHUB_SHA" "$head"
+            python3 scripts/request_template_pages_build.py request --repository "$GITHUB_REPOSITORY" --branch main --commit "$head" --output "$RUNNER_TEMP/presentation-pages.json"
+          fi
+      - name: Verify published representative layout families
+        run: |
+          url="https://earlybuddhismstudies.github.io"
+          for attempt in $(seq 1 36); do
+            curl -fsS "$url/assets/illustrated-passage.css?sitewide=$attempt-$(date +%s)" -o "$RUNNER_TEMP/public-flow.css" || true
+            curl -fsS "$url/ethical-purification-in-early-buddhism.html?sitewide=$attempt-$(date +%s)" -o "$RUNNER_TEMP/public-flow.html" || true
+            curl -fsS "$url/similes/cowherd-and-crops.html?sitewide=$attempt-$(date +%s)" -o "$RUNNER_TEMP/public-simile.html" || true
+            if grep -q 'approved long opening flow' "$RUNNER_TEMP/public-flow.css" && grep -q 'ebs-prose-flow' "$RUNNER_TEMP/public-flow.html" && grep -q 'ebs-prose-flow' "$RUNNER_TEMP/public-simile.html"; then
+              python3 scripts/audit_illustrated_prose.py "$RUNNER_TEMP/illustration-inventory.json" > "$RUNNER_TEMP/inventory.log"
+              chrome=$(command -v google-chrome || command -v chromium)
+              node scripts/test_sitewide_illustrated_prose.mjs "$url" "$chrome" "$RUNNER_TEMP/illustration-inventory.json" 0 1 '/ethical-purification-in-early-buddhism.html,/similes/cowherd-and-crops.html,/study/anapanasati/article.html,/going-forth/a-teacher-and-a-new-life.html,/study/uposatha/article.html,/texts/dhamma-path-guide.html'
+              exit $?
+            fi
+            sleep 10
+          done
+          echo "Updated presentation not yet live"
+          exit 1
