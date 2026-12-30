@@ -1,3 +1,4 @@
+@layer ebs-typography;
 @import url("/assets/open-editorial.css?v=source-passages-1");
 @import url("/assets/lotus-ink.css?v=paper-1");
 @import url("/assets/illustrated-passage.css?v=7");
@@ -70,5 +71,217 @@ html{-webkit-hyphens:none;hyphens:none;word-break:normal}
   }
   @keyframes ebs-layout-fail-open {
     to { opacity: 1; visibility: visible; }
+  }
+}
+
+/* Approved EBS typography system (2026-12-30).
+   The layer is declared before the imported legacy layers: important declarations
+   deliberately replace page-specific typography, without changing layout,
+   editorial content, semantic status colours, or functional controls. */
+@layer ebs-typography {
+  :root {
+    --ebs-typography-version: 1;
+    --ebs-type-ink: #302d27;
+    --ebs-type-muted: #75634e;
+    --ebs-type-link: #85512c;
+    --ebs-type-h1: 3.25rem;
+    --ebs-type-h2: 2.125rem;
+    --ebs-type-h3: 1.625rem;
+    --ebs-type-h4: 1.3125rem;
+    --ebs-type-body: 1.1875rem;
+    --ebs-type-table: 1rem;
+    --ebs-type-caption: .875rem;
+    --ebs-type-credit: .8125rem;
+    --ebs-type-leading: 1.65;
+    --ebs-type-paragraph-gap: .7rem;
+  }
+  html[data-ebs-night] {
+    --ebs-type-ink: #e9dfcc;
+    --ebs-type-muted: #bdb29f;
+    --ebs-type-link: #e0bb7e;
+  }
+  @media (max-width: 1180px) {
+    :root {
+      --ebs-type-h1: 2.75rem;
+      --ebs-type-h2: 1.9375rem;
+      --ebs-type-h3: 1.5rem;
+      --ebs-type-h4: 1.25rem;
+      --ebs-type-body: 1.15625rem;
+      --ebs-type-table: .96875rem;
+    }
+  }
+  @media (max-width: 760px) {
+    :root {
+      --ebs-type-h1: 2.375rem;
+      --ebs-type-h2: 1.75rem;
+      --ebs-type-h3: 1.4375rem;
+      --ebs-type-h4: 1.25rem;
+      --ebs-type-body: 1.125rem;
+      --ebs-type-table: .9375rem;
+    }
+  }
+
+  /* Semantic editorial headings. Component labels, diagram headings, navigation
+     and practice feedback are separate roles and keep their component styling.
+     The heading markers also support older, correctly annotated h3/level-4
+     research documents until their source HTML is modernized. */
+  :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.hub,.article-flow,.pali-language)
+    :is(h1,h2,h3,h4,[role=heading][aria-level="4"]):not(:where(
+      nav *,aside *,footer *,figure *,table *,blockquote *,form *,button *,
+      [role=dialog] *,[data-ebs-preserve-typography] *,
+      .evidence-rail *, .wl-rail *, .study-card *, .ts-card *, .home-card *,
+      .theme-entry *, .tile *, .search-result *, .voice-reading-card *,
+      .discovery-primary a *, .discovery-pillar *, .pl-personal-main *,
+      .pl-library-link *, .pl-skill-main *, .pl-reading-link *,
+      .vocab-panel *, .flashcard *, .pcGloss *, .history-series *,
+      .ts-source-quote *, .ebs-source-passage *, .research-quotation *,
+      #workspace *, #owner-workspace *
+    )),
+  :where(#workspace) :is(.ps-lesson-chapter,.ps-lesson-teaching,.ps-lesson-readback,.ps-chapter-section,.ps-chapter-reading)
+    :is(h2,h3,h4):not(:where(form *,button *,figure *,table *,aside *)) {
+    font-family: var(--wl-face,Lotus,Georgia,serif) !important;
+    font-style: normal !important;
+    font-weight: 600 !important;
+    color: var(--ebs-type-ink) !important;
+    letter-spacing: -.012em !important;
+    text-transform: none !important;
+    -webkit-text-stroke: 0 !important;
+    text-wrap: pretty;
+    overflow-wrap: break-word;
+  }
+  :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.hub,.article-flow,.pali-language) h1:not(:where(
+    nav *,aside *,footer *,figure *,table *,form *,button *,[role=dialog] *,[data-ebs-preserve-typography] *,
+    .study-card *, .ts-card *, .home-card *, .theme-entry *, .tile *, .flashcard *, #workspace *, #owner-workspace *
+  )),
+  #workspace #page-title {
+    font-size: var(--ebs-type-h1) !important;
+    line-height: 1.13 !important;
+    font-weight: 400 !important;
+    font-family: var(--wl-face,Lotus,Georgia,serif) !important;
+    color: var(--ebs-type-ink) !important;
+    -webkit-text-stroke: 0 !important;
+  }
+  :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.hub,.article-flow,.pali-language) h2:not(:where(
+    nav *,aside *,footer *,figure *,table *,blockquote *,form *,button *,[role=dialog] *,[data-ebs-preserve-typography] *,
+    .evidence-rail *, .wl-rail *, .study-card *, .ts-card *, .home-card *, .theme-entry *, .tile *,
+    .search-result *, .voice-reading-card *, .discovery-primary a *, .discovery-pillar *, .pl-personal-main *,
+    .pl-library-link *, .pl-skill-main *, .pl-reading-link *, .vocab-panel *, .flashcard *, .pcGloss *,
+    .history-series *, .ts-source-quote *, .ebs-source-passage *, .research-quotation *, #workspace *, #owner-workspace *
+  )),
+  :where(#workspace) :is(.ps-lesson-chapter,.ps-lesson-teaching,.ps-lesson-readback,.ps-chapter-section,.ps-chapter-reading) h2:not(:where(form *,button *,figure *,table *,aside *)) {
+    font-size: var(--ebs-type-h2) !important;
+    line-height: 1.22 !important;
+    font-weight: 500 !important;
+  }
+  :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.hub,.article-flow,.pali-language) h3:not([aria-level="4"]):not(:where(
+    nav *,aside *,footer *,figure *,table *,blockquote *,form *,button *,[role=dialog] *,[data-ebs-preserve-typography] *,
+    .evidence-rail *, .wl-rail *, .study-card *, .ts-card *, .home-card *, .theme-entry *, .tile *,
+    .search-result *, .voice-reading-card *, .discovery-primary a *, .discovery-pillar *, .pl-personal-main *,
+    .pl-library-link *, .pl-skill-main *, .pl-reading-link *, .vocab-panel *, .flashcard *, .pcGloss *,
+    .history-series *, .ts-source-quote *, .ebs-source-passage *, .research-quotation *, #workspace *, #owner-workspace *
+  )),
+  :where(#workspace) :is(.ps-lesson-chapter,.ps-lesson-teaching,.ps-lesson-readback,.ps-chapter-section,.ps-chapter-reading) h3:not(:where(form *,button *,figure *,table *,aside *)) {
+    font-size: var(--ebs-type-h3) !important;
+    line-height: 1.28 !important;
+    margin-block: 1.35rem .5rem !important;
+  }
+  :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.hub,.article-flow,.pali-language)
+    :is(h4,[role=heading][aria-level="4"]):not(:where(
+      nav *,aside *,footer *,figure *,table *,blockquote *,form *,button *,[role=dialog] *,[data-ebs-preserve-typography] *,
+      .evidence-rail *, .wl-rail *, .study-card *, .ts-card *, .home-card *, .theme-entry *, .tile *,
+      .search-result *, .voice-reading-card *, .discovery-primary a *, .discovery-pillar *, .pl-personal-main *,
+      .pl-library-link *, .pl-skill-main *, .pl-reading-link *, .vocab-panel *, .flashcard *, .pcGloss *,
+      .history-series *, .ts-source-quote *, .ebs-source-passage *, .research-quotation *, #workspace *, #owner-workspace *
+    )),
+  :where(#workspace) :is(.ps-lesson-chapter,.ps-lesson-teaching,.ps-lesson-readback,.ps-chapter-section,.ps-chapter-reading) h4:not(:where(form *,button *,figure *,table *,aside *)) {
+    font-size: var(--ebs-type-h4) !important;
+    line-height: 1.35 !important;
+    margin-block: 1rem .4rem !important;
+  }
+  :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.hub,.article-flow,.pali-language)
+    :where(.ana-deep-topic,.ana-subchapter,.ana-subtopic,.study-topic,.study-subchapter,.ebs-reader-chapter,.history-article section,.ts-section,.guide-section)
+    > :is(h2,h3,h4):first-child {
+    margin-block-start: 0 !important;
+  }
+
+  /* Reading text, including the narrative within a floated illustration.
+     Do not restyle subtitles, quotations, source metadata or component labels. */
+  :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.hub,.article-flow,.pali-language)
+    :where(section,article,.ana-deep-topic,.ana-subtopic,.ebs-reader-chapter,.ebs-research-detail,.research-disclosure,.reader-article,
+      .ebs-prose-flow,.ebs-illustrated-passage__body,.concept-view,.history-article,.guide-section)
+    :is(p,li,dd):not(:where(
+      nav *,aside *,footer *,figure:not(.ebs-illustrated-passage) *,table *,blockquote *,form *,
+      [role=dialog] *,[data-ebs-preserve-typography] *,
+      .evidence-rail *, .wl-rail *, .study-card *, .ts-card *, .home-card *, .theme-entry *, .tile *,
+      .search-result *, .voice-reading-card *, .discovery-primary *, .discovery-pillar *,
+      .vocab-panel *, .flashcard *, .pcGloss *, .history-series *, .ts-source-quote *, .ebs-source-passage *,
+      .research-quotation *, .lay-quote *, .w-quote *, .parallel *, .aligned-reader *, [data-reader] *, [data-pali-align] *,
+      .ana-inline-evidence *, .ana-definition-excerpts *, .ts-note *, .ana-reading-note *, .gf-scene-source *,
+      #workspace *, #owner-workspace *,
+      [lang], [role=status], [class*="meta"], [class*="label"], [class*="caption"], [class*="credit"],
+      [class*="source-label"], [class*="status"], [class*="kicker"], [class*="subtitle"],
+      .lead,.ts-lead,.concept-description,.ebs-page-subtitle,.intro,.description,.article-subtitle,.guide-subtitle,
+      h1 + p, h1 + .ebs-research-note + p,
+      .ana-chapter-lead,.concept-magazine-lead,.history-subtitle,.path-hub-lead,.voices-lead,
+      .ebs-research-note,.ts-note,.ana-reading-note,.gf-scene-source,.ts-source-label,.ana-step-guide,
+      .ebs-flow-source,.ebs-flow-sources,.ebs-flow-key,.ebs-flow-after,
+      .ts-quote-credit,.ebs-quote-credit,.ana-related-reading,.ana-topic-excerpt-body
+    )),
+  :where(#workspace) :is(.ps-lesson-chapter,.ps-lesson-teaching,.ps-lesson-readback,.ps-chapter-section,.ps-chapter-reading)
+    :is(p,li):not(:where(form *,button *,figure *,table *,aside *,blockquote *,[lang],.ps-lesson-translation,.ps-full-reading-pali)) {
+    font-family: var(--ebs-serif,Georgia,serif) !important;
+    font-size: var(--ebs-type-body) !important;
+    line-height: var(--ebs-type-leading) !important;
+    color: var(--ebs-type-ink) !important;
+  }
+  /* Only plain narrative paragraph rhythm is normalized. Special layouts keep
+     their explicit margins, including the responsive caption/float component. */
+  :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.article-flow,.pali-language)
+    :where(.ana-chapter,.ana-deep-topic,.ana-subtopic,.ana-subchapter,.ebs-reader-chapter,.ebs-research-detail,
+      .ts-section,.history-article section,.gf-narrative,.guide-section,.concept-view)
+    > p:not([class],[lang],[role]):not(:where(figure *,blockquote *,table *,aside *,nav *,.ts-source-quote *, .ebs-source-passage *, .research-quotation *)) {
+    margin-block: 0 var(--ebs-type-paragraph-gap) !important;
+  }
+
+  /* The same table typography throughout the editorial collection; vocabulary,
+     interactive drills and diagram tables retain their specialized styles. */
+  :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.article-flow,.pali-language)
+    table:not(:where(.vocab,.vocab-table,.ps-wordbank-table,.aligned-reader table,[data-pali-align] table,nav table,aside table,form table,#workspace table,#owner-workspace table))
+    :is(th,td):not(:where([class*="status"],[class*="confidence"],[class*="correct"],[class*="wrong"])) {
+    font-size: var(--ebs-type-table) !important;
+    line-height: 1.55 !important;
+  }
+
+  /* Image captions and bibliographic credits have different roles. Neither
+     rule changes the figure's float, caption width, gap, or stacking behavior. */
+  :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.hub,.article-flow,.pali-language)
+    :is(figure:has(> img),figure:has(> picture),figure.ebs-illustrated-passage__media,.history-illustration,.ana-visual-illustration)
+    > figcaption {
+    font-size: var(--ebs-type-caption) !important;
+    line-height: 1.5 !important;
+    color: var(--ebs-type-muted) !important;
+  }
+  :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.article-flow,.pali-language)
+    :is(.ts-source-label,.ts-source-quote figcaption,.ebs-source-passage figcaption,.ebs-quote-credit,.ts-quote-credit,.research-quotation figcaption,.ana-definition-source-context,.ts-source-translation small) {
+    font-size: var(--ebs-type-credit) !important;
+    line-height: 1.55 !important;
+    color: var(--ebs-type-muted) !important;
+  }
+  :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.article-flow,.pali-language)
+    :is(.ts-source-quote,.ebs-source-passage,.research-quotation,.lay-quote,.w-quote)
+    :is(blockquote[lang|="en"],p[lang|="en"],.english-quotation,.translation,.ts-source-translation > p):not(:where(.ts-source-label,.ebs-quote-credit)) {
+    font-size: var(--ebs-type-body) !important;
+    line-height: var(--ebs-type-leading) !important;
+    color: var(--ebs-type-ink) !important;
+  }
+  :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.article-flow,.pali-language)
+    :is(p,li,dd,figcaption,cite,.ts-source-label) a[href]:not(:where(nav *,aside *,footer *,form *,button *,
+      .study-card *, .ts-card *, .home-card *, .theme-entry *, .tile *, .vocab-panel *, .flashcard *, #workspace *,#owner-workspace *,
+      [class*="status"],[class*="badge"],[role=button])) {
+    color: var(--ebs-type-link) !important;
+  }
+  :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.article-flow)
+    :is(.ana-inline-evidence,.ana-definition-excerpts,.ana-definition-more,.research-disclosure,.ebs-research-detail) > summary {
+    color: var(--ebs-type-link) !important;
   }
 }

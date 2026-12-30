@@ -8,6 +8,18 @@ const ebsTemplateAssetVersion = /^[A-Za-z0-9][A-Za-z0-9._-]{0,100}$/.test(ebsDec
 
 const ebsPresentationVersion = fallback => ebsConceptPage ? ebsTemplateAssetVersion : fallback;
 
+// The shared typography is part of editorial-theme.css. Older standalone readers
+// that do not use style.css or that theme directly receive the same standard.
+if (![...document.querySelectorAll('link[rel="stylesheet"]')].some(link=>{
+  try {return /^\/assets\/(?:style|editorial-theme)\.css$/.test(new URL(link.href,location.href).pathname)} catch {return false}
+})) {
+  const editorial=document.createElement('link');
+  editorial.rel='stylesheet';
+  editorial.href='/assets/editorial-theme.css?v=11';
+  editorial.dataset.ebsEditorialTheme='';
+  document.head.append(editorial);
+}
+
 // Several entry points can mount the shell. Load illustration styling once per document.
 if (!document.querySelector('link[data-lotus-ink]')) {
   const ink = document.createElement('link');

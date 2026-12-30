@@ -1,0 +1,34 @@
+name: EBS shared typography
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'assets/editorial-theme.css'
+      - 'assets/style.css'
+      - 'assets/site-navigation.js'
+      - 'assets/white-lotus.css'
+      - 'assets/open-editorial.css'
+      - 'assets/header-tools.css'
+      - 'assets/concept-magazine.css'
+      - 'scripts/test_typography_live.mjs'
+      - '.github/workflows/ebs-typography.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  typography:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check shared typography in real desktop, phone and tablet viewports
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 > "$RUNNER_TEMP/typography-http.log" 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          curl --retry 5 --retry-connrefused --retry-delay 1 -fsS http://127.0.0.1:8765/ >/dev/null
+          chrome=$(command -v google-chrome || command -v chromium)
+          node scripts/test_typography_live.mjs http://127.0.0.1:8765 "$chrome"
