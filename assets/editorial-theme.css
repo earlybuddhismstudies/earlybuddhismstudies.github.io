@@ -121,11 +121,13 @@ html{-webkit-hyphens:none;hyphens:none;word-break:normal}
     }
   }
 
+  /* The founder-approved homepage retains its dedicated discovery/White Lotus
+     typography in both languages and themes. All reading roles below exclude it. */
   /* Semantic editorial headings. Component labels, diagram headings, navigation
      and practice feedback are separate roles and keep their component styling.
      The heading markers also support older, correctly annotated h3/level-4
      research documents until their source HTML is modernized. */
-  :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.hub,.article-flow,.pali-language)
+  :where(body:not(.discovery-home)) :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.hub,.article-flow,.pali-language)
     :where(h1,h2,h3,h4,[role=heading][aria-level="4"]):not(:where(
       nav *,aside *,footer *,figure *,table *,blockquote *,form *,button *,
       [role=dialog] *,[data-ebs-preserve-typography] *,
@@ -137,7 +139,7 @@ html{-webkit-hyphens:none;hyphens:none;word-break:normal}
       .ts-source-quote *, .ebs-source-passage *, .research-quotation *,
       #workspace *, #owner-workspace *
     )),
-  :where(#workspace) :is(.ps-lesson-chapter,.ps-lesson-teaching,.ps-lesson-readback,.ps-chapter-section,.ps-chapter-reading)
+  :where(body:not(.discovery-home)) :where(#workspace) :is(.ps-lesson-chapter,.ps-lesson-teaching,.ps-lesson-readback,.ps-chapter-section,.ps-chapter-reading)
     :is(h2,h3,h4):not(:where(form *,button *,figure *,table *,aside *)) {
     font-family: var(--wl-face,Lotus,Georgia,serif) !important;
     font-style: normal !important;
@@ -149,11 +151,11 @@ html{-webkit-hyphens:none;hyphens:none;word-break:normal}
     text-wrap: pretty;
     overflow-wrap: break-word;
   }
-  :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.hub,.article-flow,.pali-language) h1:not(:where(
+  :where(body:not(.discovery-home)) :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.hub,.article-flow,.pali-language) h1:not(:where(
     nav *,aside *,footer *,figure *,table *,form *,button *,[role=dialog] *,[data-ebs-preserve-typography] *,
     .study-card *, .ts-card *, .home-card *, .theme-entry *, .tile *, .flashcard *, #workspace *, #owner-workspace *
   )),
-  #workspace #page-title {
+  :where(body:not(.discovery-home)) #workspace #page-title {
     font-size: var(--ebs-type-h1) !important;
     line-height: 1.13 !important;
     font-weight: 400 !important;
@@ -161,31 +163,31 @@ html{-webkit-hyphens:none;hyphens:none;word-break:normal}
     color: var(--ebs-type-ink) !important;
     -webkit-text-stroke: 0 !important;
   }
-  :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.hub,.article-flow,.pali-language) h2:not(:where(
+  :where(body:not(.discovery-home)) :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.hub,.article-flow,.pali-language) h2:not(:where(
     nav *,aside *,footer *,figure *,table *,blockquote *,form *,button *,[role=dialog] *,[data-ebs-preserve-typography] *,
     .evidence-rail *, .wl-rail *, .study-card *, .ts-card *, .home-card *, .theme-entry *, .tile *,
     .search-result *, .voice-reading-card *, .discovery-primary a *, .discovery-pillar *, .pl-personal-main *,
     .pl-library-link *, .pl-skill-main *, .pl-reading-link *, .vocab-panel *, .flashcard *, .pcGloss *,
     .history-series *, .ts-source-quote *, .ebs-source-passage *, .research-quotation *, #workspace *, #owner-workspace *
   )),
-  :where(#workspace) :is(.ps-lesson-chapter,.ps-lesson-teaching,.ps-lesson-readback,.ps-chapter-section,.ps-chapter-reading) h2:not(:where(form *,button *,figure *,table *,aside *)) {
+  :where(body:not(.discovery-home)) :where(#workspace) :is(.ps-lesson-chapter,.ps-lesson-teaching,.ps-lesson-readback,.ps-chapter-section,.ps-chapter-reading) h2:not(:where(form *,button *,figure *,table *,aside *)) {
     font-size: var(--ebs-type-h2) !important;
     line-height: 1.22 !important;
     font-weight: 500 !important;
   }
-  :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.hub,.article-flow,.pali-language) h3:not([aria-level="4"]):not(:where(
+  :where(body:not(.discovery-home)) :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.hub,.article-flow,.pali-language) h3:not([aria-level="4"]):not(:where(
     nav *,aside *,footer *,figure *,table *,blockquote *,form *,button *,[role=dialog] *,[data-ebs-preserve-typography] *,
     .evidence-rail *, .wl-rail *, .study-card *, .ts-card *, .home-card *, .theme-entry *, .tile *,
     .search-result *, .voice-reading-card *, .discovery-primary a *, .discovery-pillar *, .pl-personal-main *,
     .pl-library-link *, .pl-skill-main *, .pl-reading-link *, .vocab-panel *, .flashcard *, .pcGloss *,
     .history-series *, .ts-source-quote *, .ebs-source-passage *, .research-quotation *, #workspace *, #owner-workspace *
   )),
-  :where(#workspace) :is(.ps-lesson-chapter,.ps-lesson-teaching,.ps-lesson-readback,.ps-chapter-section,.ps-chapter-reading) h3:not(:where(form *,button *,figure *,table *,aside *)) {
+  :where(body:not(.discovery-home)) :where(#workspace) :is(.ps-lesson-chapter,.ps-lesson-teaching,.ps-lesson-readback,.ps-chapter-section,.ps-chapter-reading) h3:not(:where(form *,button *,figure *,table *,aside *)) {
     font-size: var(--ebs-type-h3) !important;
     line-height: 1.28 !important;
     margin-block: 1.35rem .5rem !important;
   }
-  :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.hub,.article-flow,.pali-language)
+  :where(body:not(.discovery-home)) :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.hub,.article-flow,.pali-language)
     :is(h4,[role=heading][aria-level="4"]):not(:where(
       nav *,aside *,footer *,figure *,table *,blockquote *,form *,button *,[role=dialog] *,[data-ebs-preserve-typography] *,
       .evidence-rail *, .wl-rail *, .study-card *, .ts-card *, .home-card *, .theme-entry *, .tile *,
@@ -193,12 +195,12 @@ html{-webkit-hyphens:none;hyphens:none;word-break:normal}
       .pl-library-link *, .pl-skill-main *, .pl-reading-link *, .vocab-panel *, .flashcard *, .pcGloss *,
       .history-series *, .ts-source-quote *, .ebs-source-passage *, .research-quotation *, #workspace *, #owner-workspace *
     )),
-  :where(#workspace) :is(.ps-lesson-chapter,.ps-lesson-teaching,.ps-lesson-readback,.ps-chapter-section,.ps-chapter-reading) h4:not(:where(form *,button *,figure *,table *,aside *)) {
+  :where(body:not(.discovery-home)) :where(#workspace) :is(.ps-lesson-chapter,.ps-lesson-teaching,.ps-lesson-readback,.ps-chapter-section,.ps-chapter-reading) h4:not(:where(form *,button *,figure *,table *,aside *)) {
     font-size: var(--ebs-type-h4) !important;
     line-height: 1.35 !important;
     margin-block: 1rem .4rem !important;
   }
-  :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.hub,.article-flow,.pali-language)
+  :where(body:not(.discovery-home)) :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.hub,.article-flow,.pali-language)
     :where(.ana-deep-topic,.ana-subchapter,.ana-subtopic,.study-topic,.study-subchapter,.ebs-reader-chapter,.history-article section,.ts-section,.guide-section)
     > :is(h2,h3,h4):first-child {
     margin-block-start: 0 !important;
@@ -206,7 +208,7 @@ html{-webkit-hyphens:none;hyphens:none;word-break:normal}
 
   /* Reading text, including the narrative within a floated illustration.
      Do not restyle subtitles, quotations, source metadata or component labels. */
-  :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.hub,.article-flow,.pali-language)
+  :where(body:not(.discovery-home)) :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.hub,.article-flow,.pali-language)
     :where(section,article,.ana-deep-topic,.ana-subtopic,.ebs-reader-chapter,.ebs-research-detail,.research-disclosure,.reader-article,
       .ebs-prose-flow,.ebs-illustrated-passage__body,.concept-view,.history-article,.guide-section)
     :is(p,li,dd):not(:where(
@@ -227,7 +229,7 @@ html{-webkit-hyphens:none;hyphens:none;word-break:normal}
       .ebs-flow-source,.ebs-flow-sources,.ebs-flow-key,.ebs-flow-after,
       .ts-quote-credit,.ebs-quote-credit,.ana-related-reading,.ana-topic-excerpt-body
     )),
-  :where(#workspace) :is(.ps-lesson-chapter,.ps-lesson-teaching,.ps-lesson-readback,.ps-chapter-section,.ps-chapter-reading)
+  :where(body:not(.discovery-home)) :where(#workspace) :is(.ps-lesson-chapter,.ps-lesson-teaching,.ps-lesson-readback,.ps-chapter-section,.ps-chapter-reading)
     :is(p,li):not(:where(form *,button *,figure *,table *,aside *,blockquote *,[lang],.ps-lesson-translation,.ps-full-reading-pali)) {
     font-family: var(--ebs-serif,Georgia,serif) !important;
     font-size: var(--ebs-type-body) !important;
@@ -236,7 +238,7 @@ html{-webkit-hyphens:none;hyphens:none;word-break:normal}
   }
   /* Only plain narrative paragraph rhythm is normalized. Special layouts keep
      their explicit margins, including the responsive caption/float component. */
-  :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.article-flow,.pali-language)
+  :where(body:not(.discovery-home)) :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.article-flow,.pali-language)
     :where(.ana-chapter,.ana-deep-topic,.ana-subtopic,.ana-subchapter,.ebs-reader-chapter,.ebs-research-detail,
       .ts-section,.history-article section,.gf-narrative,.guide-section,.concept-view)
     > p:not([class],[lang],[role]):not(:where(figure *,blockquote *,table *,aside *,nav *,.ts-source-quote *, .ebs-source-passage *, .research-quotation *)) {
@@ -245,7 +247,7 @@ html{-webkit-hyphens:none;hyphens:none;word-break:normal}
 
   /* The same table typography throughout the editorial collection; vocabulary,
      interactive drills and diagram tables retain their specialized styles. */
-  :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.article-flow,.pali-language)
+  :where(body:not(.discovery-home)) :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.article-flow,.pali-language)
     table:not(:where(.vocab,.vocab-table,.ps-wordbank-table,.aligned-reader table,[data-pali-align] table,nav table,aside table,form table,#workspace table,#owner-workspace table))
     :is(th,td):not(:where([class*="status"],[class*="confidence"],[class*="correct"],[class*="wrong"])) {
     font-size: var(--ebs-type-table) !important;
@@ -254,33 +256,33 @@ html{-webkit-hyphens:none;hyphens:none;word-break:normal}
 
   /* Image captions and bibliographic credits have different roles. Neither
      rule changes the figure's float, caption width, gap, or stacking behavior. */
-  :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.hub,.article-flow,.pali-language)
+  :where(body:not(.discovery-home)) :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.hub,.article-flow,.pali-language)
     :is(figure:has(> img),figure:has(> picture),figure.ebs-illustrated-passage__media,.history-illustration,.ana-visual-illustration)
     > figcaption {
     font-size: var(--ebs-type-caption) !important;
     line-height: 1.5 !important;
     color: var(--ebs-type-muted) !important;
   }
-  :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.article-flow,.pali-language)
+  :where(body:not(.discovery-home)) :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.article-flow,.pali-language)
     :is(.ts-source-label,.ts-source-quote figcaption,.ebs-source-passage figcaption,.ebs-quote-credit,.ts-quote-credit,.research-quotation figcaption,.ana-definition-source-context,.ts-source-translation small) {
     font-size: var(--ebs-type-credit) !important;
     line-height: 1.55 !important;
     color: var(--ebs-type-muted) !important;
   }
-  :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.article-flow,.pali-language)
+  :where(body:not(.discovery-home)) :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.article-flow,.pali-language)
     :is(.ts-source-quote,.ebs-source-passage,.research-quotation,.lay-quote,.w-quote)
     :is(blockquote[lang|="en"],p[lang|="en"],.english-quotation,.translation,.ts-source-translation > p):not(:where(.ts-source-label,.ebs-quote-credit)) {
     font-size: var(--ebs-type-body) !important;
     line-height: var(--ebs-type-leading) !important;
     color: var(--ebs-type-ink) !important;
   }
-  :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.article-flow,.pali-language)
+  :where(body:not(.discovery-home)) :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.article-flow,.pali-language)
     :is(p,li,dd,figcaption,cite,.ts-source-label) a[href]:not(:where(nav *,aside *,footer *,form *,button *,
       .study-card *, .ts-card *, .home-card *, .theme-entry *, .tile *, .vocab-panel *, .flashcard *, #workspace *,#owner-workspace *,
       [class*="status"],[class*="badge"],[role=button])) {
     color: var(--ebs-type-link) !important;
   }
-  :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.article-flow)
+  :where(body:not(.discovery-home)) :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.article-flow)
     :is(.ana-inline-evidence,.ana-definition-excerpts,.ana-definition-more,.research-disclosure,.ebs-research-detail) > summary {
     color: var(--ebs-type-link) !important;
   }

@@ -466,8 +466,12 @@ try{
  await until(()=>evaluate(`document.querySelector('#word')?.textContent.trim() && document.querySelector('#dhp-study-management')`),'Dhammapada vocabulary loaded');
  assert.ok(await evaluate(`(()=>{document.querySelector('#card').click();return !document.querySelector('#answer').hidden&&!document.querySelector('#again').disabled})()`),'Dhammapada vocabulary reveal and grading');
  assert.ok(await evaluate(`(()=>{const modes=['grammarPractice','reverse','cloze'];return modes.every(id=>{const d=document.getElementById(id);d.open=true;return d.querySelector('button').getClientRects().length>0})})()`),'All three additional vocabulary practice modes remain available');
- await evaluate(`document.querySelector('#easy').click()`);
- await until(()=>evaluate(`parseInt(document.querySelector('#stats').textContent)>0`),'Dhammapada flashcard grading saves a mastered word in test profile');
+ // Reveal and grade in one browser operation: late app initialization can redraw
+ // the card after the earlier independent reveal assertion. Check persisted data
+ // as well as the UI counter, rather than merely parsing the first displayed word.
+ const gradeResult=await evaluate(`(()=>{const before=Number(document.querySelector('#progress').value);if(document.querySelector('#answer').hidden)document.querySelector('#card').click();if(document.querySelector('#easy').disabled)return {before,graded:false};document.querySelector('#easy').click();return {before,graded:true}})()`);
+ assert.ok(gradeResult.graded,'Dhammapada flashcard was revealed for grading');
+ await until(()=>evaluate(`(()=>{const state=JSON.parse(localStorage.getItem('dhp-vocab-v1')||'{}');const mastered=Object.values(state.items||{}).filter(x=>x.mastered).length;return mastered>${gradeResult.before}&&Number(document.querySelector('#progress').value)===mastered})()`),'Dhammapada flashcard grading saves a mastered word in test profile');
  for(const [start,reveal,rate] of [['gramStart','gramReveal','gramRate'],['revStart','revReveal','revRate'],['clozeStart','clozeReveal','clozeRate']]){
    assert.ok(await evaluate(`(()=>{document.getElementById('${start}').click();const b=document.getElementById('${reveal}');if(b.hidden)return false;b.click();return !document.getElementById('${rate}').hidden})()`),'Dhammapada practice reveal '+reveal);
  }

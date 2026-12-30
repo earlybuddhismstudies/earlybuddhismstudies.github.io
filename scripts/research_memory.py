@@ -107,6 +107,46 @@ def legacy_partial_event(r):
                                                                    'study/dhammavicaya/index.html': '50640dda2144ef16e895c0601b0f5e1ab14ef722',
                                                                    'study/ethical-purification-witness-review.html': '9ff4749585c3ac91939fd21466ac2dfe99417a6c',
                                                                    'texts/mn117.html': '95febfcae49412b4ce15031e359248598858c9ef'}}}
+    # MN 7: recover the verified first-publication snapshot from the exact immutable open record.
+    pins['mn7-inner-bath-purification-20261230'] = {'digest': '5bdec4a0bcdaa7780f4c06c38f9aeebd66db303047de7267aae9a72c69cf85b7',
+     'revision': 'f5f34e1c5b1a21e27993262655cbf7170c11ae20',
+     'basis': 'Exact first MN 7 propagation publication snapshot. The append-only event omitted revision '
+              'and fingerprints; verified all named local paths at this revision and retain open status and '
+              'original scope.',
+     'blobs': {'_maintainers/reviews/mn7-publication-20261230.md': 'f1b5686a12fee8cdc7e1c58a91d554c52b6f5933',
+               '_page_requests/mn7/research-review.md': 'f79cad5e9b093a6035d725157222c89d5b241503',
+               'dhamma-knowledge-map.html': '1b5c83d144c5448403dd55b9dc1ba03ba7508751',
+               'ethical-purification-in-early-buddhism-research.html': '4716ea7e37d4f5e35d86aad4db224102a1834031',
+               'ethical-purification-in-early-buddhism.html': 'f02febce11995e051e92e8633040efd8d60e8e3a',
+               'ethical-purification-to-jhana-research.html': '5db82225c97bf96ec7aa021f90dfb724f19bf41c',
+               'ethical-purification-to-jhana.html': '53002e3fbddf6658b823bb332dfe90af49087283',
+               'going-forth/alone-in-the-forest.html': 'bc273c93ea40a63e73ea890db89b1d3d5735f2ab',
+               'research.html': '862595e894ab102dc291d6cbc5f6a2c4051f4088',
+               'rethinking-the-threefold-training.html': 'e1a411aa4d76e2be3586cfbb2608de4e3ea8f152',
+               'similes.html': 'de241fee38f0ab142c682a50c166621974673459',
+               'similes/cloth-washed-in-water.html': '04737f038eac1fef27d172b76dcc13ad9a871ba8',
+               'similes/dyed-cloth.html': 'c7c3828e9919d5a2ca3d1149c47214334fd7c898',
+               'similes/gold-in-furnace.html': '85081f67c6c5815fc5eb5e0be3bf3eef2aec0d04',
+               'similes/inner-bathing.html': 'daf6d6188802fdc45f8067d40eb5215ec392e887',
+               'study/akusala/index.html': '6fcd9d0c0e14f8a842a905400aae2dda1c8ab13a',
+               'study/brahmavihara/index.html': 'ac7a2e9b4105f3b91fed959bbf14a30a0176c713',
+               'study/jhana/index.html': 'c07d60f3e56d0f04a79ee6559fb2c1703b4aa748',
+               'study/kusala/index.html': '86cd09c8990e90c28dcfb8949e5a89040a7e44cc',
+               'study/pamojja/index.html': 'e96b0909396fa0fe89ed0f0cd3eea8d602b74baa',
+               'study/passaddhi/index.html': '7d93f3dbdcf76ec50ef65c4846874e785a0bc04f',
+               'study/piti/index.html': 'e55c752d935a40160562c7859ee63918c13ba68a',
+               'study/samadhi/index.html': '5778bbaf8bc14bf14e111fba6250a0d260d510f7',
+               'study/sanna/index.html': '0d8f26cbbadec31d128d29513e1b67a88c028719',
+               'study/sila/index.html': 'e4ba0c9efab83dfcee47e232d373394b6dfaf7c6',
+               'study/sotapatti/index.html': 'a938da4281fb28f5810a15bcb8ac37dfae6b96d2',
+               'study/sukha/index.html': '33f84cb7b2aabe97a034eb0c35301db214633a84',
+               'study/uposatha/index.html': 'aa7c6a1c99c8986dcc146849c3cc7719e92521d3',
+               'texts/dhamma-path-guide.html': 'f45849e45d7633e9159f801400dcfb2f2bc7c11d',
+               'texts/mn.html': '6d301710a86e8578c8923d450889858fb109e1cb',
+               'texts/mn5.html': '0248bb0daa550a3fa9c5143ba448c0adc1f54a6a',
+               'texts/mn6.html': '37b67f9456c184f20e100b60f8287cc2ebbf818f',
+               'texts/mn7.html': 'c99d943ea89c8ceedfec178994d783c696d50279',
+               'texts/sutta-studies.html': '88a9744421328dbb2428482284559a451652d4b7'}}
     pin = pins.get(r['id'])
     if not pin or sha256(encode(r).encode()).hexdigest() != pin['digest']:
         return r

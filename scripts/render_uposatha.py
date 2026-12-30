@@ -182,6 +182,8 @@ spec={'concept':'uposatha','reviewed':'2026-12-30','status':'partial',
 summary=['<section id="definitions"><h2>Definitions in the Early Buddhist Texts</h2><p>The sources do not offer just one interchangeable meaning. The following synthesis distinguishes direct descriptions, variants, classifications, functions and contexts. Each item links to its evidence in the <a href="#definition-catalogue">Full Definition Catalogue</a>; outcomes and settings are expressly labelled rather than treated as extra definitions.</p>']
 for f in families:
     summary.append(f'<h3><a href="#{f["id"]}">{E(f["title"])}</a></h3><p><em>{f["kind"].capitalize()} description.</em> {E(f["summary"])} '+ '; '.join(a(x) for x in f['sources'])+'.</p>')
+    if f["id"] == "def-always":
+        summary.append((ROOT/"scripts/uposatha-mn7.fragment").read_text().strip())
 summary.append('<p><a href="#definition-coverage">Scope, editions and unresolved candidates →</a></p></section>')
 
 catalog=[f'<section id="definition-catalogue"><h2>Full Definition Catalogue</h2><p>These {family_count} families group the materially different meanings and functions identified in the reviewed scope. The {extract_count} numbered extracts below are evidence records, not {extract_count} independent definitions. Individual repeated lexical occurrences remain in the separate corpus screen. A complete deduplicated formulation inventory and complete parallel census are still pending.</p>']

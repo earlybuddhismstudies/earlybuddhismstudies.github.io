@@ -85,6 +85,14 @@ function inspectTypography(night) {
   function sheet(s,inLayer=false){if(!s||seen.has(s))return;seen.add(s);try{walk(s.cssRules,inLayer)}catch{}}
   for(const s of document.styleSheets)sheet(s);
   if(!layerCount)add('Approved typography layer not loaded');
+  if(document.body.classList.contains('discovery-home')){
+    if(matches.size)add('The shared editorial type layer must not override homepage typography');
+    const group=document.querySelector('.home-directory-group h2'),link=document.querySelector('.home-directory-link h3'),desc=document.querySelector('.home-directory-link p');
+    if(!group||Math.abs(parseFloat(getComputedStyle(group).fontSize)-.83*rem)>.25||getComputedStyle(group).textTransform!=='uppercase')add('Homepage category typography changed');
+    if(!link||getComputedStyle(link).fontWeight!=='400')add('Homepage link-heading typography changed');
+    if(!desc||Math.abs(parseFloat(getComputedStyle(desc).fontSize)-(innerWidth<=600?16:17))>.25)add('Homepage description typography changed');
+    return {issues,metrics};
+  }
   const label=e=>(e.tagName+(e.id?'#'+e.id:'')+' '+(e.textContent||'').trim().replace(/\s+/g,' ').slice(0,75));
   const colorToken=v=>v?.match(/var\(--ebs-type-(ink|muted|link)\)/)?.[1];
   for(const [e,p] of matches){
@@ -265,18 +273,18 @@ async function audit() {
         }
         await until(()=>evaluate('document.body.classList.contains("ps-shell")&&!!document.querySelector("link[href*=white-lotus]")?.sheet&&document.documentElement.dataset.ebsLayoutReady==="1"'),route+' shared layout',10000).catch(()=>{});
         await evaluate('Promise.race([document.fonts.ready,new Promise(r=>setTimeout(r,1500))])');
+        // This is a static computed-style audit, not a transition animation test.
+        // A lazy link can start its colour transition on its first style read, long
+        // after the theme toggle. Disable only transition timing for the audit;
+        // the production selectors, colour tokens, sizes and layout remain intact.
+        await evaluate(`(()=>{const s=document.createElement('style');s.dataset.ebsAuditSettledLinks='1';s.textContent='a[href]{transition-property:none!important;transition-duration:0s!important;transition-delay:0s!important}';document.head.append(s);})()`);
         for(const width of widths){
           await call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<=1024});
           await call('Emulation.setTouchEmulationEnabled',{enabled:width<=1024,maxTouchPoints:1});
           for(const night of [false,true]){
             await evaluate('(()=>{if(document.documentElement.hasAttribute("data-ebs-night")!=='+night+')document.querySelector("[data-ebs-night-toggle]")?.click()})()');
-            // Confirm the toggle actually applied and flush style changes before waiting.
             await until(()=>evaluate('document.documentElement.hasAttribute("data-ebs-night")==='+night),route+' theme '+night,3000);
-            await evaluate('(()=>{const a=document.querySelector("main a[href], article a[href], a[href]");return a?getComputedStyle(a).color:getComputedStyle(document.body).color})()');
-            // Measure the settled theme, not interpolated colours during the transition.
-            await evaluate(`(async()=>{await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));const transitions=document.getAnimations().filter(a=>a.constructor.name==='CSSTransition'&&a.playState==='running');await Promise.race([Promise.allSettled(transitions.map(a=>a.finished)),new Promise(r=>setTimeout(r,2000))]);await new Promise(r=>requestAnimationFrame(r));})()`);
-            // The common reading-link transition lasts 150ms. Allow it to settle even when Chromium only constructs it at the next style flush.
-            await sleep(250);
+            await evaluate('new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))');
             const state=await evaluate('('+inspect.toString()+')('+width+','+night+',('+editorialDividerConflicts.toString()+'),'+JSON.stringify(siteSections.map(([title,...links])=>[title,...links.map(([href])=>href)]))+',('+inspectTypography.toString()+'))');
             cases.push({width,theme:night?'night':'day',...state});
           }

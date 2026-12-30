@@ -22,7 +22,8 @@ const pages=[
   {path:'/quotations.html',name:'Sutta Quotes'},
   {path:'/thematic-studies.html',name:'Thematic directory'},
   {path:'/concepts.html',name:'Concept directory'},
-  {path:'/',name:'Homepage'}
+  {path:'/?lang=en',name:'Homepage (English)',home:true,locale:'en'},
+  {path:'/?lang=sv',name:'Homepage (Swedish)',home:true,locale:'sv'}
 ];
 const widths=[
  {width:1440,height:1000,touch:false,sizes:[52,34,26,21,19,16]},
@@ -71,8 +72,9 @@ try{
       try{
         await call('Emulation.setDeviceMetricsOverride',{width:device.width,height:device.height,deviceScaleFactor:1,mobile:device.touch});
         await call('Emulation.setTouchEmulationEnabled',{enabled:device.touch,maxTouchPoints:device.touch?5:1});
-        await call('Page.navigate',{url:base+page.path+'?typography='+Date.now()});
+        await call('Page.navigate',{url:base+page.path+(page.path.includes('?')?'&':'?')+'typography='+Date.now()});
         await until(()=>evaluate('document.readyState==="complete" && document.documentElement.dataset.ebsLayoutReady==="1" && getComputedStyle(document.documentElement).getPropertyValue("--ebs-typography-version").trim()==="1"'),page.name+' shared layout and typography');
+        if(page.locale)await until(()=>evaluate('document.documentElement.lang==='+JSON.stringify(page.locale)),page.name+' locale');
         for(const night of [false,true]){
           try{
             await evaluate(`(()=>{if(document.documentElement.hasAttribute('data-ebs-night')!==${night})document.querySelector('[data-ebs-night-toggle]')?.click()})()`);
@@ -88,7 +90,25 @@ try{
               // The named samples are semantic article headings, not Figure/card/UI labels.
               const title=find(selector);
               const h2=find(config.h2),h3=find(config.h3),h4=find(config.h4),p=find(config.p),caption=find(config.caption),table=find(config.table);
-              return {width:innerWidth,scrollWidth:document.documentElement.scrollWidth,rem,h1:info(title),h2:info(h2),h3:info(h3),h4:info(h4),p:info(p),caption:info(caption),table:info(table),version:root.getPropertyValue('--ebs-typography-version').trim()};
+              let home=null;
+              if(config.home){
+                const matches=[];const seen=new Set();
+                function scan(sheet,rules,inLayer=false){
+                  for(const rule of rules){
+                    if(rule.styleSheet){if(!seen.has(rule.styleSheet)){seen.add(rule.styleSheet);try{scan(rule.styleSheet,rule.styleSheet.cssRules,inLayer)}catch{}}continue;}
+                    const layer=inLayer||(rule.constructor.name==='CSSLayerBlockRule'&&rule.name==='ebs-typography');
+                    if(rule.cssRules&&!rule.selectorText){scan(sheet,rule.cssRules,layer);continue;}
+                    if(layer&&rule.selectorText&&rule.style&&['font-size','font-weight','font-family','color','line-height','margin-block'].some(p=>rule.style.getPropertyValue(p))){
+                      if(document.querySelector(rule.selectorText))matches.push(rule.selectorText);
+                    }
+                  }
+                }
+                for(const sheet of document.styleSheets){try{scan(sheet,sheet.cssRules)}catch{}}
+                const category=find('.home-directory-group h2'),link=find('.home-directory-link h3'),desc=find('.home-directory-link p');
+                const style=e=>e?{size:parseFloat(getComputedStyle(e).fontSize),weight:getComputedStyle(e).fontWeight,transform:getComputedStyle(e).textTransform,margin:getComputedStyle(e).marginTop}:null;
+                home={matches,category:style(category),link:style(link),desc:style(desc),locale:document.documentElement.lang};
+              }
+              return {home,width:innerWidth,scrollWidth:document.documentElement.scrollWidth,rem,h1:info(title),h2:info(h2),h3:info(h3),h4:info(h4),p:info(p),caption:info(caption),table:info(table),version:root.getPropertyValue('--ebs-typography-version').trim()};
             })()`);
             const expectedColor=night?'rgb(233, 223, 204)':'rgb(48, 45, 39)';
             const expectedMuted=night?'rgb(189, 178, 159)':'rgb(117, 99, 78)';
@@ -101,7 +121,14 @@ try{
             };
             // The masthead may be intentionally hidden by a page's own controls;
             // it is not optional on the named reading and directory routes.
-            exact(state.h1,device.sizes[0],'H1');
+            if(page.home){
+              if(!state.h1||!state.home||state.home.locale!==page.locale)errs.push('homepage title or locale missing');
+              if(state.home?.matches.length)errs.push('editorial typography overrides homepage: '+state.home.matches.join('; '));
+              const {category,link,desc}=state.home||{};
+              if(!category||Math.abs(category.size-.83*state.rem)>.25||category.transform!=='uppercase'||category.weight!=='400')errs.push('homepage category typography changed: '+JSON.stringify(category));
+              if(!link||link.weight!=='400'||parseFloat(link.margin)!==0)errs.push('homepage link heading typography changed');
+              if(!desc||Math.abs(desc.size-(device.width<=600?16:17))>.25)errs.push('homepage description typography changed');
+            }else exact(state.h1,device.sizes[0],'H1');
             for(const [key,index] of [['h2',1],['h3',2],['h4',3],['p',4]])if(page[key])exact(state[key],device.sizes[index],key.toUpperCase());
             if(page.caption)exact(state.caption,14,'Caption',expectedMuted);
             if(page.table&&(!state.table||Math.abs(state.table.size-device.sizes[5]*state.rem/16)>.25))errs.push('table size '+state.table?.size+' expected '+(device.sizes[5]*state.rem/16));

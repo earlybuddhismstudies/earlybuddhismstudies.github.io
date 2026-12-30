@@ -15,7 +15,7 @@ if (![...document.querySelectorAll('link[rel="stylesheet"]')].some(link=>{
 })) {
   const editorial=document.createElement('link');
   editorial.rel='stylesheet';
-  editorial.href='/assets/editorial-theme.css?v=11';
+  editorial.href='/assets/editorial-theme.css?v=12';
   editorial.dataset.ebsEditorialTheme='';
   document.head.append(editorial);
 }
