@@ -1,6 +1,6 @@
 /* Source-backed, deterministic visitor map. No AI service, account or external data request. */
-export const symbols={conditional:"→",condensed:"⇢",reciprocal:"↔",continuation:"···→",practice:"↦",discernment:"◇",support:"+",definition:"≋",cessation:"⊣","cessation-definition":"≋","cessation-at":"⊙",membership:"∈",classification:"▦",characteristic:"○",designation:"≔",object:"◎",distinction:"≠"};
-export const labels={conditional:"Conditional sequence",condensed:"Condensed connection",reciprocal:"Reciprocal relation",continuation:"Textual continuation",practice:"Practice relationship",discernment:"Discernment",support:"Path support",definition:"Textual definition",cessation:"Conditional cessation","cessation-definition":"Cessation description","cessation-at":"Cessation in context",membership:"Group membership",classification:"Classification",characteristic:"Characteristic",designation:"Condition for designation",object:"Object of a relation",distinction:"Distinction"};
+export const symbols={conditional:"→",convergence:"⋈",condensed:"⇢",reciprocal:"↔",continuation:"···→",practice:"↦",discernment:"◇",support:"+",definition:"≋",cessation:"⊣","cessation-definition":"≋","cessation-at":"⊙",membership:"∈",classification:"▦",characteristic:"○",designation:"≔",object:"◎",distinction:"≠"};
+export const labels={conditional:"Conditional sequence",convergence:"Joint convergence",condensed:"Condensed connection",reciprocal:"Reciprocal relation",continuation:"Textual continuation",practice:"Practice relationship",discernment:"Discernment",support:"Path support",definition:"Textual definition",cessation:"Conditional cessation","cessation-definition":"Cessation description","cessation-at":"Cessation in context",membership:"Group membership",classification:"Classification",characteristic:"Characteristic",designation:"Condition for designation",object:"Object of a relation",distinction:"Distinction"};
 export function indexData(data){
  if(data.schema!==1)throw new Error("Unsupported map schema");
  const nodes=new Map(data.nodes.map(n=>[n.id,n]));
@@ -159,7 +159,7 @@ export function mountMap(data,root=document){
    const query=searchControl?.value||"",found=filterOptions(index,query,state.route);
    const routes=found.routes.includes(state.route)||state.route==="all"?found.routes:[state.route,...found.routes];
    const concepts=found.concepts.includes(state.concept)?found.concepts:[state.concept,...found.concepts];
-   routeControl.replaceChildren(option("all","All mapped relationships"),...routes.map(id=>option(id,local(index.routes.get(id),"label"))));
+   routeControl.replaceChildren(option("all","All mapped relationships"),...routes.map(id=>option(id,local(index.routes.get(id),"label")+" — "+index.sources.get(index.routes.get(id).source).ref)));
    routeControl.value=state.route;
    conceptControl.replaceChildren(...concepts.map(id=>option(id,nodeLabel(id))));
    conceptControl.value=state.concept;
@@ -180,7 +180,7 @@ export function mountMap(data,root=document){
  return {index,getState:()=>({...state})};
 }
 if(typeof document!=="undefined"&&document.getElementById("km-app")){
- fetch("/assets/dhamma-knowledge-map.json?v=khandha-1",{credentials:"same-origin"})
+ fetch("/assets/dhamma-knowledge-map.json?v=ayatana-1",{credentials:"same-origin"})
    .then(response=>{if(!response.ok)throw new Error("Map unavailable");return response.json()})
    .then(data=>mountMap(data))
    .catch(error=>{console.warn(error);const msg=document.getElementById("km-error");msg.textContent="The interactive map could not be loaded. The source and concept links above remain available.";msg.hidden=false});

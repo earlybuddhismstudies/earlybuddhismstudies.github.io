@@ -108,3 +108,14 @@ assert.ok(related(index,'khandha','sn2257-three-aspects').some(e=>e.to==='nissar
 assert.ok(filterOptions(index,'khandha').concepts.includes('khandha'));
 assert.ok(filterOptions(index,'SN22.89').routes.includes('sn2289-residue'));
 console.log('Knowledge map model checks passed');
+
+// Six senses: compare the explicit joint encounter with the shorter Chinese classification.
+assert.equal(related(index,'eye-phassa','mn148-eye-encounter').filter(e=>e.type==='convergence').length,3);
+assert.equal(related(index,'eye-phassa','sa304-eye-encounter').filter(e=>e.type==='convergence').length,0);
+assert.ok(index.routes.get('mn149-four-tasks').nodes.includes('upadanakkhandha'));
+assert.ok(index.routes.get('sa305-four-tasks').nodes.includes('namarupa'));
+assert.ok(index.routes.get('up-mn149-four-tasks').nodes.includes('namarupa'));
+assert.ok(index.routes.get('ma115-senses-cognition').nodes.includes('ma115-discrimination'));
+assert.ok(!index.routes.get('ma115-senses-cognition').nodes.includes('papanca'));
+assert.ok(index.routes.get('d290-senses-living-release').nodes.includes('living-six-bases'));
+assert.ok(index.routes.get('mn148-sense-nonappropriation').nodes.includes('sakkaya'));

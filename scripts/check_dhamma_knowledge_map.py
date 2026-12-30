@@ -40,7 +40,7 @@ def validate(data,check_target=target):
             assert all(s['quote'][k] for k in ('original','translation','ref','href'))
     for e in edges.values():
         assert e['from'] in nodes and e['to'] in nodes and e['from']!=e['to']
-        assert e['type'] in {'conditional','condensed','reciprocal','continuation','practice','discernment','support','definition','cessation','cessation-definition','cessation-at','membership','classification','characteristic','designation','object','distinction'}
+        assert e['type'] in {'conditional','convergence','condensed','reciprocal','continuation','practice','discernment','support','definition','cessation','cessation-definition','cessation-at','membership','classification','characteristic','designation','object','distinction'}
         assert e['statement'] and e['limit'] and e['sources']
         assert set(e['sources']) <= sources.keys()
         assert set(e['references']) == set(e['sources'])
