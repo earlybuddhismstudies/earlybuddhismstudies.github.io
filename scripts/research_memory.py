@@ -218,6 +218,15 @@ def events(raw,blobs):
                     == 'e1f271701efee90dfff896fab9cfaad9a7e5615e2e360fb6822e8a002a493590'):
             r = dict(r, sources=r['sources']+[
                 'scripts/concept-definitions/satipatthana.json'])
+        # Exact DN 8 propagation checkpoint fingerprints its source dossier
+        # without listing it as an explicit dependency. All nine blobs were
+        # verified at the declared revision. Preserve append-only ledger bytes
+        # and the open scholarly status; admit only the original full digest.
+        if (key == 'dn8-comparative-propagation-20261230'
+                and r['revision'] == '80adaa139d51c7a449455de8b9a1dd26c168be1f'
+                and sha256(encode(r).encode()).hexdigest()
+                    == 'f1c11d9d8d8036a22f4ad1ff2f106f8d11b71b705bc31c7c09fae44b50df20a3'):
+            r = dict(r, sources=r['sources']+['_page_requests/dn8/research-review.md'])
         # Exact published MN61 catalogue correction fingerprints the two
         # speech editorial fragments affected by that correction. All six
         # blobs were verified at its declared revision; keep ledger bytes.
