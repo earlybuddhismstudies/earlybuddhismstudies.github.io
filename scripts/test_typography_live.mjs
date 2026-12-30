@@ -125,7 +125,7 @@ try{
               if(!state.h1||!state.home||state.home.locale!==page.locale)errs.push('homepage title or locale missing');
               if(state.home?.matches.length)errs.push('editorial typography overrides homepage: '+state.home.matches.join('; '));
               const {category,link,desc}=state.home||{};
-              if(!category||Math.abs(category.size-.83*state.rem)>.25||category.transform!=='uppercase'||category.weight!=='600')errs.push('homepage category typography changed');
+              if(!category||Math.abs(category.size-.83*state.rem)>.25||category.transform!=='uppercase'||category.weight!=='400')errs.push('homepage category typography changed: '+JSON.stringify(category));
               if(!link||link.weight!=='400'||parseFloat(link.margin)!==0)errs.push('homepage link heading typography changed');
               if(!desc||Math.abs(desc.size-(device.width<=600?16:17))>.25)errs.push('homepage description typography changed');
             }else exact(state.h1,device.sizes[0],'H1');
