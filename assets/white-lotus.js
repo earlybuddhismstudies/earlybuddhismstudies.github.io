@@ -278,6 +278,7 @@ const themeArt = new Map([
  ['/buddhas-world.html', 'A ferry, a village and a bodhi tree evoke the landscape of the discourses']
 ]);
 const suttaArt = new Map([
+ ["mn2","Symbolic White Lotus drawing of a folded robe, alms bowl, leaf shelter and simple medicine beneath a tree, representing the four monastic requisites."],
  ["mn1","Symbolic White Lotus drawing of an earthen bowl resting on an open palm beneath a mature sāla tree, suggesting knowing without grasping."],
  ["an6.62","Symbolic pen drawing of a fire fed with dry grass, glowing embers isolated on stone, and cold extinguished coals."],
  ["dn5","Symbolic White Lotus drawing of cattle and goats grazing freely in open grassland, recalling the release of the animals by Kūṭadanta."],
