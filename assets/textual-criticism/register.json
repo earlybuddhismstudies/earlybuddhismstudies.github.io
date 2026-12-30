@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "reviewed": "2026-12-25",
+  "reviewed": "2026-12-30",
   "scope": "Passage-level research register; full main-text review of Anālayo (2014), selective footnotes and original excerpts. No complete primary corpus collation claimed. Scholarship, primary witnesses and EBS inference are distinct. Later systems are historical comparators only.",
   "sources": {
     "dawn": {
@@ -1675,29 +1675,33 @@
       "title": "EĀ 31.1: an awakening description is not automatically an abbreviation",
       "passage": "EĀ 31.1, T II 666c14; MN 4, MN I 23–24, destruction of the influxes",
       "category": "undetermined",
-      "stage": "identified",
+      "stage": "collated",
       "phenomenon": "methodological-control",
       "hypothesis": "Preserve the Chinese description’s explicit reference to suffering without silently supplying the other three truths. Distinguish the received wording, an abbreviation hypothesis, possible loss, and the historical development of descriptions of awakening.",
       "direction": "Anālayo retracts his 2011 abbreviation assessment and proposes possible development toward fuller awakening-content formulas; EBS has not independently established a direction of change.",
-      "independence": "MN 4 and EĀ 31.1 are the discourse pair reported by the cited study. MN 19’s related awakening formula is not a separate direct parallel or independent confirmation of this passage.",
+      "independence": "MN 4 and EĀ 31.1 are complete direct discourse witnesses and were read in full in their pinned original editions. Related MN 19 is not a direct parallel. The published SHT Sanskrit fragment editions have been examined; they do not supply a continuous corresponding final knowledge passage.",
       "witnesses": [
         {
           "uid": "ea31.1",
-          "locator": "T II 666c14",
-          "url": "https://suttacentral.net/ea31.1",
-          "review": "scholar-reported",
+          "locator": "T II 666c14–19; full context 665b17–667a03",
+          "url": "https://suttacentral.net/ea31.1/lzh/taisho#t0666c14",
+          "review": "original-collated",
           "relation": "target",
           "tradition": "EĀ",
-          "reading": "Anālayo quotes the influx-ending account with explicit knowledge of suffering, without the other three truths or a clear abbreviation marker. No fresh full Chinese reading is claimed here."
+          "reading": "The Chinese received text explicitly names true knowledge of suffering and the exhaustion of the three influxes. It does not enumerate the other three truths or the analogous fourfold understanding of influxes here. The apparatus at 666c17 and c19 records grammatical variants, no explicit abbreviation marker or supplied formulas.",
+          "edition_revision": "sc-data 9bb38e61575182ffecc36158a3a49655cdc4a6c5; CBETA XML p5 7a838f655fbcc8232caccf9c155857e658452779",
+          "segment_range": "T II 665b17–667a03"
         },
         {
           "uid": "mn4",
-          "locator": "MN I 23–24, influx-ending account",
-          "url": "https://suttacentral.net/mn4",
-          "review": "scholar-reported",
+          "locator": "MN 4:31.1–33.3; full discourse 1.1–35",
+          "url": "https://suttacentral.net/mn4/pli/ms#31.1",
+          "review": "original-collated",
           "relation": "direct-parallel",
           "tradition": "Pāli",
-          "reading": "The comparison reports the full four-truth formula in the Pāli awakening account. This record has not independently collated its entire argument and manuscript variants."
+          "reading": "The received Pāli lists the four truths and fourfold knowledge of the influxes before liberation. Six nonempty Pāli apparatus entries reviewed; none changes that passage.",
+          "edition_revision": "Bilara Pāli ms f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+          "segment_range": "MN 4:1.1–35"
         }
       ],
       "scholarship": [
@@ -1715,7 +1719,7 @@
         "The four-truth teaching and its explicit use in accounts of the Buddha’s awakening are different historical questions.",
         "Anālayo notes awareness of the four-truth scheme elsewhere in EĀ; this passage cannot date or exclude the scheme across that collection."
       ],
-      "next": "Independently read MN 4 and EĀ 31.1 in full, inspect the Chinese edition and abbreviation practices, and keep the author’s retraction distinct from any demonstrated manuscript history.",
+      "next": "The direct textual difference is now verified. Investigate separately attested formula carriers, alternate Chinese editions and any surviving Sanskrit final knowledge passage; the fragments presently located cannot decide the historical direction. Preserve the distinction between the received description of awakening and the four-truth teaching.",
       "linked_cases": [
         "TC-003",
         "TC-007"
