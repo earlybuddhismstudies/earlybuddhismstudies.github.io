@@ -1,0 +1,785 @@
+{
+  "schema": "ebs.uposatha.toh333-edition-comparison.v1",
+  "concept": "uposatha",
+  "date": "2026-12-30",
+  "reviewed": "2026-12-30",
+  "status": "bounded-selected-image-review",
+  "overall_coverage": "partial",
+  "ebs_revision": "ba083a0e165fd8aa3c1060515869ae9bda704407",
+  "continues": "study/uposatha/toh333-review-2026-12-30.json",
+  "heading": {
+    "en": "Toh333: calendar language and numerical readings in Degé and Stok",
+    "sv": "Toh333: kalenderord och sifferläsningar i Degé och Stok"
+  },
+  "scope": {
+    "en": "The complete previously reviewed Degé digital discourse is reused. This follow-up checks its calendar contexts and six calculations, locates Stok S206, and reads selected Stok image passages for boundaries, calendar wording and four numerical sections. It does not claim a complete Stok image or original-text collation.",
+    "sv": "Den tidigare fullgranskade digitala Degésūtran återanvänds. Uppföljningen kontrollerar dess kalendersammanhang och sex beräkningar, lokaliserar Stok S206 och läser utvalda Stokbilder för textgränser, kalenderord och fyra sifferavsnitt. Ingen fullständig bild- eller originaltextkollation av Stok görs gällande."
+  },
+  "retrieval": {
+    "ebs_first": [
+      "study/uposatha/toh333-review-2026-12-30.json",
+      "study/uposatha/context-reviews.json",
+      "study/uposatha/followup-provenance.json",
+      "_research-memory/primary-sources.json",
+      "_research-memory/events.jsonl"
+    ],
+    "held_archives": [
+      "primary-corpus-v1-fbeb9dd2b41e8c5fa748",
+      "parallel-corpus-v1-3266c5d45ad2da61f9cc"
+    ],
+    "reused_stok_locator": "https://www.rkts.org/data/etexts/1S/072.txt",
+    "prior_locator_event": "mn121-122-kangyur-editions-20261229",
+    "external_need": {
+      "en": "EBS held the complete Degé source and its review, but no Stok S206 source file or relevant image collation. The previously registered Stok volume URL was reused after this gap was disclosed. Additional Degé images and primary rKTs/BDRC identity metadata were retrieved for the specific edition check.",
+      "sv": "EBS hade den fullständiga Degékällan och dess granskning, men ingen källfil för Stok S206 eller relevant bildkollation. Den redan registrerade Stokvolymens URL återanvändes efter att denna lucka redovisats. Ytterligare Degébilder och primära identitetsuppgifter från rKTs/BDRC hämtades för den avgränsade editionskontrollen."
+    },
+    "broad_web_search": false
+  },
+  "dege": {
+    "edition_id": "D333 / Toh333",
+    "volume": 72,
+    "volume_syllable": "sa",
+    "digital_source": {
+      "revision": "a582cf471b7c85a101035071078032f106a8e536",
+      "path": "text/072_མདོ་སྡེ།_ས.txt",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt",
+      "git_blob": "d9abab24ddfc32ccd5dc65973cfbbef1dd6bd959",
+      "volume_bytes": 2787425,
+      "volume_sha256": "437362220fde32d7c4e4311b4aa0885a5ab76612fe5efc0d9afd62605b763041",
+      "complete_work_excerpt_sha256": "c5cc6866d8af11e35a2b502096c91c17fe45d24841d913aaa25d705df11bb5eb"
+    },
+    "prior_complete_reading": "263b.6–268a.4",
+    "new_numeric_image_scope": [
+      {
+        "locus": "267a.2–3",
+        "assessment": {
+          "en": "Selected numerical components, including the fourteen-thousands term, can be followed in the image. No full line collation is claimed.",
+          "sv": "Utvalda sifferled, däribland fjorton-tusentalstermen, kan följas i bilden. Ingen full radkollation görs gällande."
+        }
+      },
+      {
+        "locus": "267b.3–5",
+        "assessment": {
+          "en": "The selected image reading supports lo stong phrag drug cu, 60,000, and the 16,000-year lifespan. The final-total region is consistent with the digital reading.",
+          "sv": "Den utvalda bildläsningen stöder lo stong phrag drug cu, 60 000, och livslängden 16 000 år. Slutbeloppets bildregion är förenlig med digitaltextens läsning."
+        }
+      },
+      {
+        "locus": "266b.4; 267b.2",
+        "assessment": {
+          "en": "The faint and merged red print does not give equally secure independent confirmation of the complete focal phrases. These Degé image readings remain qualified; clearer Stok letters do not replace them.",
+          "sv": "Det svaga och sammanflytande röda trycket ger inte lika säker självständig bekräftelse av de fullständiga aktuella fraserna. Dessa Degébildläsningar behåller sina förbehåll; tydligare Stokbokstäver ersätter dem inte."
+        }
+      }
+    ],
+    "additional_images": {
+      "manifest": "https://iiifpres.bdrc.io/vo:bdr:I1KG9198/manifest",
+      "retrieved": "2026-12-30",
+      "images": [
+        {
+          "folio": "267a",
+          "url": "https://iiif.bdrc.io/bdr:I1KG9198::I1KG91980538.jpg/full/max/0/default.jpg",
+          "canvas": "https://iiifpres.bdrc.io/v:bdr:I1KG9198/canvas/I1KG91980538.jpg",
+          "width": 4536,
+          "height": 807,
+          "http_status": 200,
+          "bytes": 689365,
+          "sha256": "3cbb2548fb8e536012aa692bc920925db9bf98f9fa4ec7de323e74a7e03e8e0f",
+          "local_file": "toh333-dege-sa-267a.jpg"
+        },
+        {
+          "folio": "267b",
+          "url": "https://iiif.bdrc.io/bdr:I1KG9198::I1KG91980539.jpg/full/max/0/default.jpg",
+          "canvas": "https://iiifpres.bdrc.io/v:bdr:I1KG9198/canvas/I1KG91980539.jpg",
+          "width": 4542,
+          "height": 812,
+          "http_status": 200,
+          "bytes": 683767,
+          "sha256": "41b395edbe8f037ae6d045419383f02b3c61333343e171cc68db387157b0365e",
+          "local_file": "toh333-dege-sa-267b.jpg"
+        }
+      ]
+    }
+  },
+  "stok": {
+    "edition_id": "S206",
+    "rKTs_id": "K333",
+    "collection": "Stog (Stok) Kanjur",
+    "volume": 72,
+    "division": "mdo sde",
+    "volume_syllable": "zha",
+    "title_wylie": "'phags pa gnas 'jog gi mdo zhes bya ba",
+    "image_instance": "W22083",
+    "instance_metadata": "MW22083",
+    "image_group": "I3779",
+    "catalogue_url": "https://www.rkts.org/data/collections/S/S.xml",
+    "catalogue_sha256": "e95e0e01c1abc7af3b65bee6a4012a63ea48bc2a32162a9a50273b5342895522",
+    "catalogue_entry": {
+      "ref": "S206",
+      "rnb": "254",
+      "rkts": "333",
+      "cat": "K",
+      "vol": "3779",
+      "sec": "mdo sde",
+      "debp": "375",
+      "debf": "b",
+      "debl": "6",
+      "finp": "382",
+      "finf": "a",
+      "finl": "5",
+      "tib": "'phags pa gnas 'jog gi mdo zhes bya ba"
+    },
+    "catalogue_discourse_range": "375b.6–382a.5",
+    "colophon_range": "382a.6–7",
+    "complete_work_range_including_colophon": "375b.6–382a.7",
+    "boundary_check": {
+      "en": "The selected images confirm the title beginning at 375b.6 and continuing on .7, the closing title at 382a.5, and the translation/revision colophon at .6–7 before S207 begins later on .7. The earlier broad 375a lead is not used as the precise opening.",
+      "sv": "De utvalda bilderna bekräftar titelns början vid 375b.6 och fortsättning på .7, avslutningstiteln vid 382a.5 och översättnings-/revisionskolofonen på .6–7 innan S207 börjar senare på .7. Den tidigare ungefärliga ledtråden 375a används inte som exakt början."
+    },
+    "raw_ocr": {
+      "url": "https://www.rkts.org/data/etexts/1S/072.txt",
+      "retrieved": "2026-12-30",
+      "bytes": 1148134,
+      "volume_sha256": "5dfbfcfb2a9f5123eb4b2048117cbc70b5193fd94a9708a048d6525734d854c9",
+      "complete_work_excerpt_sha256": "ae9047019e5ceb55693668ca17b4fb94d3fa19fdf15b03fdb67b2f410a0842ad",
+      "excerpt_bytes": 17130,
+      "source_lines_inclusive": [
+        5232,
+        5324
+      ],
+      "start_byte_offset_zero_based": 994816,
+      "end_byte_offset_exclusive": 1011946,
+      "character": {
+        "en": "Folio-marked Wylie/EWTS, uncorrected BDRC OCR as supplied by rKTs. The complete-work slice is retained as a locator; only the selected passages listed here were substantively read. The raw OCR was not silently repaired.",
+        "sv": "Foliomärkt Wylie/EWTS, okorrigerad BDRC-OCR som tillhandahålls av rKTs. Utdraget med hela texten bevaras för lokalisering; endast de utvalda passager som anges här har granskats i sak. Rå-OCR:n har inte rättats tyst."
+      },
+      "documentation_url": "https://www.rkts.org/pages/etexts_repository.html",
+      "critical_example": {
+        "en": "At 381b.1–2, OCR gives lo stong drug/ followed by corrupted N+Dal. The manuscript image, not a reconstruction of that OCR, supports drug / brgya la and therefore 1,600.",
+        "sv": "Vid 381b.1–2 ger OCR:n lo stong drug/ följt av det förvanskade N+Dal. Manuskriptbilden, inte en rekonstruktion av denna OCR, stöder drug / brgya la och därmed 1 600."
+      }
+    },
+    "image_manifest": {
+      "url": "https://iiifpres.bdrc.io/vo:bdr:I3779/manifest",
+      "sha256": "b5da3b7b18e574d05038a737603e28829d5844f98567872ca73d005b63597f20"
+    },
+    "folio_image_map": {
+      "url": "https://www.rkts.org/data/collections/S/MW22083/3779.json",
+      "sha256": "4e9f11ac5a6107015709544b99a46d7b7fe7c77dc2660bf5e4006cbad8a6426f"
+    },
+    "metadata_urls": [
+      "https://www.rkts.org/data/general/collections.json",
+      "https://ldspdi.bdrc.io/resource/MW22083.json",
+      "https://ldspdi.bdrc.io/resource/I3779.json"
+    ],
+    "images": [
+      {
+        "folio": "375b",
+        "url": "https://iiif.bdrc.io/bdr:I3779::37790784.tif/full/max/0/default.png",
+        "canvas": "https://iiifpres.bdrc.io/v:bdr:I3779/canvas/37790784.tif",
+        "sha256": "2ea580d2cb52f87053820b104d8df151ec8668f1a83516596df8078b722907fd",
+        "bytes": 28996,
+        "width": 2189,
+        "height": 456,
+        "read_scope": {
+          "en": "375b.6–7: opening title only",
+          "sv": "375b.6–7: endast öppningstiteln"
+        }
+      },
+      {
+        "folio": "376a",
+        "url": "https://iiif.bdrc.io/bdr:I3779::37790785.tif/full/max/0/default.png",
+        "canvas": "https://iiifpres.bdrc.io/v:bdr:I3779/canvas/37790785.tif",
+        "sha256": "cccacaab655545311756b318737fed97c147a1d81703cbed508e19aed7bef214",
+        "bytes": 29514,
+        "width": 2189,
+        "height": 456,
+        "read_scope": {
+          "en": "376a.4: final-ng and zlar; 376a.6–7: cho ’phrul gyi phyogs",
+          "sv": "376a.4: slut-ng och zlar; 376a.6–7: cho ’phrul gyi phyogs"
+        }
+      },
+      {
+        "folio": "380a",
+        "url": "https://iiif.bdrc.io/bdr:I3779::37790793.tif/full/max/0/default.png",
+        "canvas": "https://iiifpres.bdrc.io/v:bdr:I3779/canvas/37790793.tif",
+        "sha256": "2cbff5b41a4ea923d545ed2468e46eababdaad70212236a7af5787980a32a12e",
+        "bytes": 31088,
+        "width": 2189,
+        "height": 456,
+        "read_scope": {
+          "en": "380a.1–3: focal numerical inputs and total",
+          "sv": "380a.1–3: utvalda sifferuppgifter och totalsumma"
+        }
+      },
+      {
+        "folio": "380b",
+        "url": "https://iiif.bdrc.io/bdr:I3779::37790794.tif/full/max/0/default.png",
+        "canvas": "https://iiifpres.bdrc.io/v:bdr:I3779/canvas/37790794.tif",
+        "sha256": "adb013c178d644ab84a8e63bb597c1a16fbf3fe97bc6e1fabb15527e07a059bc",
+        "bytes": 29982,
+        "width": 2189,
+        "height": 456,
+        "read_scope": {
+          "en": "380b.3–5: focal numerical inputs and total",
+          "sv": "380b.3–5: utvalda sifferuppgifter och totalsumma"
+        }
+      },
+      {
+        "folio": "381a",
+        "url": "https://iiif.bdrc.io/bdr:I3779::37790795.tif/full/max/0/default.png",
+        "canvas": "https://iiifpres.bdrc.io/v:bdr:I3779/canvas/37790795.tif",
+        "sha256": "e9480375ce14fc1f9c22dedfd2b4fc72b55178a85dd276f7a496ab77636f7670",
+        "bytes": 30833,
+        "width": 2189,
+        "height": 456,
+        "read_scope": {
+          "en": "381a.4–6: focal numerical inputs and total",
+          "sv": "381a.4–6: utvalda sifferuppgifter och totalsumma"
+        }
+      },
+      {
+        "folio": "381b",
+        "url": "https://iiif.bdrc.io/bdr:I3779::37790796.tif/full/max/0/default.png",
+        "canvas": "https://iiifpres.bdrc.io/v:bdr:I3779/canvas/37790796.tif",
+        "sha256": "1dba68064837230968983211cf8e5b17e48d113151933d1285a5d854ca2712fb",
+        "bytes": 30245,
+        "width": 2189,
+        "height": 456,
+        "read_scope": {
+          "en": "381b.1–4: focal numerical inputs and total; 381b.7: speaker transition before 382a.1",
+          "sv": "381b.1–4: utvalda sifferuppgifter och totalsumma; 381b.7: talarövergång före 382a.1"
+        }
+      },
+      {
+        "folio": "382a",
+        "url": "https://iiif.bdrc.io/bdr:I3779::37790797.tif/full/max/0/default.png",
+        "canvas": "https://iiifpres.bdrc.io/v:bdr:I3779/canvas/37790797.tif",
+        "sha256": "858d034f74679f3187f40719c59e2f5fa9e01da50ae6a5bb033237f3c3d0e218",
+        "bytes": 27955,
+        "width": 2189,
+        "height": 456,
+        "read_scope": {
+          "en": "382a.1: dgung zla; 382a.5–7: closing title, colophon and next-work boundary",
+          "sv": "382a.1: dgung zla; 382a.5–7: avslutningstitel, kolofon och nästa texts början"
+        }
+      }
+    ]
+  },
+  "calendar_findings": [
+    {
+      "id": "dgung-zla",
+      "form": "དགུང་ཟླ་",
+      "wylie": "dgung zla",
+      "dege_loci": [
+        "264a.2",
+        "268a.1"
+      ],
+      "source_lines": [
+        4202,
+        4265
+      ],
+      "stok_loci": [
+        "376a.4",
+        "382a.1"
+      ],
+      "context": {
+        "en": "Both occurrences concern the brahmin’s reported earlier fasting and strenuous asceticism. They are not the Buddha’s observance-calendar prescription.",
+        "sv": "Båda förekomsterna gäller brahmanens uppgifter om tidigare fasta och hård askes. De är inte Buddhans kalenderföreskrift för observansen."
+      },
+      "image_finding": {
+        "en": "The selected Stok images support final ང / -ng at both loci, followed by zlar at 376a.4 and zla re rer at 382a.1. The initial prefix is less distinct at 376a.4, so no complete orthographic variant apparatus is claimed. No final-n / dgun reading is established.",
+        "sv": "De utvalda Stokbilderna stöder slut-ང / -ng på båda ställena, följt av zlar vid 376a.4 och zla re rer vid 382a.1. Det inledande prefixet är mindre tydligt vid 376a.4, så ingen fullständig ortografisk variantapparat görs gällande. Ingen läsning med slut-n / dgun är belagd."
+      }
+    },
+    {
+      "id": "cho-phrul-gyi-phyogs",
+      "form": "ཆོ་འཕྲུལ་གྱི་ཕྱོགས་",
+      "wylie": "cho ’phrul gyi phyogs",
+      "dege_loci": [
+        "264a.3",
+        "264a.4",
+        "265a.3",
+        "265b.6",
+        "266b.2",
+        "267b.7"
+      ],
+      "source_lines": [
+        4203,
+        4204,
+        4219,
+        4230,
+        4242,
+        4263
+      ],
+      "stok_ocr_loci": [
+        "376a.6",
+        "376a.7",
+        "377b.5–6",
+        "378b.6",
+        "379b.7",
+        "381b.6–7"
+      ],
+      "stok_image_checked_loci": [
+        "376a.6",
+        "376a.7"
+      ],
+      "context": {
+        "en": "The Buddha’s opening question, the brahmin’s follow-up question and four repeated exhortations concerning observance. The two selected Stok image passages support the phrase; the other Stok occurrences remain OCR locator observations in this pass.",
+        "sv": "Buddhans inledande fråga, brahmanens följdfråga och fyra upprepade uppmaningar om observansen. De två utvalda Stokbildställena stöder frasen; övriga Stokförekomster är i denna omgång endast observationer i OCR för lokalisering."
+      }
+    }
+  ],
+  "calendar_limits": {
+    "en": "The readings do not determine exact months, a fixed modern festival or an eighth/fourteenth/fifteenth observance list. Pāli pāṭihāriyapakkha and Chinese 神足月 remain lexical comparison leads. The fifteen- and thirty-day units at Degé 266b.3 belong to lifespan arithmetic, not prescribed observance dates.",
+    "sv": "Läsningarna bestämmer inte exakta månader, en bestämd modern högtid eller en observanslista med åttonde/fjortonde/femtonde dagen. Pāli pāṭihāriyapakkha och kinesiska 神足月 förblir lexikala jämförelseled. Femton- och trettiodagarsenheterna vid Degé 266b.3 hör till livslängdsberäkningen, inte till föreskrivna observansdatum."
+  },
+  "numeric_method": {
+    "en": "Use the stated human-years-per-divine-day ratio × 30 days × 12 months × the stated divine lifespan. Bye ba is parsed as ten-million units; the Thirty-three and Tuṣita rows provide two internally agreeing controls. Calculated products are not emendations, manuscript readings or historical claims.",
+    "sv": "Använd den angivna relationen människoår per gudomligt dygn × 30 dagar × 12 månader × den angivna gudomliga livslängden. Bye ba läses som tiomiljontal; raderna för de trettiotre och Tuṣita ger två inbördes överensstämmande kontroller. Beräknade produkter är inte emendationer, manuskriptläsningar eller historiska påståenden."
+  },
+  "numerical_comparison": [
+    {
+      "id": "four-great-kings",
+      "dege_locus": "266b.3–4",
+      "dege_source_lines": [
+        4243,
+        4244
+      ],
+      "dege_url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt#L4243-L4244",
+      "dege_human_years_per_divine_day": 50,
+      "divine_years": 500,
+      "days_per_divine_year": 360,
+      "dege_stated_total_human_years": 900000,
+      "dege_calculated_product": 9000000,
+      "dege_arithmetic_agrees": false,
+      "total_phrase_wylie": "lo brgya phrag dgu stong",
+      "stok_selected_image_scope": "380a.1–3",
+      "stok_total_locus": "380a.3",
+      "stok_total_phrase_image_read": true,
+      "stok_stated_total_human_years": 900000,
+      "stok_human_years_per_divine_day": 50,
+      "stok_calculated_product": 9000000,
+      "stok_arithmetic_agrees": false
+    },
+    {
+      "id": "thirty-three",
+      "dege_locus": "266b.6–7",
+      "dege_source_lines": [
+        4246,
+        4247
+      ],
+      "dege_url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt#L4246-L4247",
+      "dege_human_years_per_divine_day": 100,
+      "divine_years": 1000,
+      "days_per_divine_year": 360,
+      "dege_stated_total_human_years": 36000000,
+      "dege_calculated_product": 36000000,
+      "dege_arithmetic_agrees": true,
+      "total_phrase_wylie": "lo bye ba phrag gsum dang / lo brgya phrag stong drug cu",
+      "stok_selected_image_scope": null
+    },
+    {
+      "id": "yama",
+      "dege_locus": "267a.2–3",
+      "dege_source_lines": [
+        4250,
+        4251
+      ],
+      "dege_url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt#L4250-L4251",
+      "dege_human_years_per_divine_day": 200,
+      "divine_years": 2000,
+      "days_per_divine_year": 360,
+      "dege_stated_total_human_years": 140014000,
+      "dege_calculated_product": 144000000,
+      "dege_arithmetic_agrees": false,
+      "total_phrase_wylie": "lo bye ba phrag bcu bzhi dang / lo stong phrag bcu bzhi",
+      "stok_selected_image_scope": "380b.3–5",
+      "stok_total_locus": "380b.4–5",
+      "stok_total_phrase_image_read": true,
+      "stok_stated_total_human_years": 140014000,
+      "stok_human_years_per_divine_day": 200,
+      "stok_calculated_product": 144000000,
+      "stok_arithmetic_agrees": false
+    },
+    {
+      "id": "tusita",
+      "dege_locus": "267a.4–6",
+      "dege_source_lines": [
+        4252,
+        4254
+      ],
+      "dege_url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt#L4252-L4254",
+      "dege_human_years_per_divine_day": 400,
+      "divine_years": 4000,
+      "days_per_divine_year": 360,
+      "dege_stated_total_human_years": 576000000,
+      "dege_calculated_product": 576000000,
+      "dege_arithmetic_agrees": true,
+      "total_phrase_wylie": "lo bye ba phrag lnga bcu rtsa bdun dang / lo brgya phrag stong drug cu",
+      "stok_selected_image_scope": null
+    },
+    {
+      "id": "nirmanarati",
+      "dege_locus": "267a.7–267b.2",
+      "dege_source_lines": [
+        4255,
+        4258
+      ],
+      "dege_url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt#L4255-L4258",
+      "dege_human_years_per_divine_day": 800,
+      "divine_years": 8000,
+      "days_per_divine_year": 360,
+      "dege_stated_total_human_years": 23004000000,
+      "dege_calculated_product": 2304000000,
+      "dege_arithmetic_agrees": false,
+      "total_phrase_wylie": "lo bye ba phrag nyis stong sum brgya dang / lo brgya phrag stong bzhi bcu",
+      "stok_selected_image_scope": "381a.4–6",
+      "stok_total_locus": "381a.6",
+      "stok_total_phrase_image_read": true,
+      "stok_stated_total_human_years": 23004000000,
+      "stok_human_years_per_divine_day": 800,
+      "stok_calculated_product": 2304000000,
+      "stok_arithmetic_agrees": false
+    },
+    {
+      "id": "paranirmitavasavartin",
+      "dege_locus": "267b.3–5",
+      "dege_source_lines": [
+        4259,
+        4261
+      ],
+      "dege_url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt#L4259-L4261",
+      "dege_human_years_per_divine_day": 60000,
+      "divine_years": 16000,
+      "days_per_divine_year": 360,
+      "dege_stated_total_human_years": 9216000000,
+      "dege_calculated_product": 345600000000,
+      "dege_arithmetic_agrees": false,
+      "total_phrase_wylie": "lo bye ba phrag dgu brgya nyi shu rtsa gcig dang / lo brgya phrag stong drug cu",
+      "stok_selected_image_scope": "381b.1–4",
+      "stok_total_locus": "381b.3–4",
+      "stok_total_phrase_image_read": true,
+      "stok_stated_total_human_years": 9216000000,
+      "stok_human_years_per_divine_day": 1600,
+      "stok_calculated_product": 9216000000,
+      "stok_arithmetic_agrees": true
+    }
+  ],
+  "last_class_variant": {
+    "dege_locus": "267b.3",
+    "dege_source": "ལོ་སྟོང་ཕྲག་དྲུག་ཅུ་",
+    "dege_wylie": "lo stong phrag drug cu",
+    "dege_value": 60000,
+    "stok_loci": [
+      "381b.1",
+      "381b.2"
+    ],
+    "stok_source_by_line": [
+      "ལོ་སྟོང་དྲུག་",
+      "བརྒྱ་ལ་"
+    ],
+    "stok_wylie_by_line": [
+      "lo stong drug",
+      "brgya la"
+    ],
+    "stok_value": 1600,
+    "assessment": {
+      "en": "The Stok image supplies an attested reading that makes its last calculation agree. The focused Degé image region supports its different 60,000 reading. Both are retained. The other three irregular total phrases are also directly legible in the selected Stok images.",
+      "sv": "Stokbilden ger en belagd läsning som får dess sista beräkning att stämma. Den riktade Degébildregionen stöder dess avvikande läsning 60 000. Båda bevaras. De tre andra oregelbundna totaluttrycken är också direkt läsbara i de utvalda Stokbilderna."
+    }
+  },
+  "image_regions": {
+    "dege_numerals": [
+      {
+        "file": "dege-region-267a-line3.jpg",
+        "url": "https://iiif.bdrc.io/bdr:I1KG9198::I1KG91980538.jpg/950,285,1500,105/max/0/default.jpg",
+        "http_status": 200,
+        "bytes": 24322,
+        "sha256": "0187244e65279575ea1394ec09c0797e9a7e062a562954429bb81fb5440b6dac",
+        "region": "950,285,1500,105",
+        "source": "BDRC IIIF region, no local pixel alteration"
+      },
+      {
+        "file": "dege-region-267b-line2.jpg",
+        "url": "https://iiif.bdrc.io/bdr:I1KG9198::I1KG91980539.jpg/440,235,1850,90/max/0/default.jpg",
+        "http_status": 200,
+        "bytes": 25762,
+        "sha256": "f4e949ee88f029c479a563aacc44434207ade39466bb5ddf05b4ecf736de8b9c",
+        "region": "440,235,1850,90",
+        "source": "BDRC IIIF region, no local pixel alteration"
+      },
+      {
+        "file": "dege-region-267b-line3.jpg",
+        "url": "https://iiif.bdrc.io/bdr:I1KG9198::I1KG91980539.jpg/2750,310,1450,100/max/0/default.jpg",
+        "http_status": 200,
+        "bytes": 21210,
+        "sha256": "d00d46a399e622dba9d3b6847f25ac8c4bf83fe5c67a419bf5a63dbf334ec49d",
+        "region": "2750,310,1450,100",
+        "source": "BDRC IIIF region, no local pixel alteration"
+      },
+      {
+        "file": "dege-region-267b-line4.jpg",
+        "url": "https://iiif.bdrc.io/bdr:I1KG9198::I1KG91980539.jpg/1600,385,1700,105/max/0/default.jpg",
+        "http_status": 200,
+        "bytes": 27500,
+        "sha256": "ec6c7e4a31236dee5cc33e08267850a3592392223c0f662b2ddad52cd8bbd231",
+        "region": "1600,385,1700,105",
+        "source": "BDRC IIIF region, no local pixel alteration"
+      },
+      {
+        "file": "dege-region-267b-line5.jpg",
+        "url": "https://iiif.bdrc.io/bdr:I1KG9198::I1KG91980539.jpg/600,465,1950,110/max/0/default.jpg",
+        "http_status": 200,
+        "bytes": 32891,
+        "sha256": "9cbdc359076bdeeb3a802c69fe288744ef86267f1d1a05b3b7b0d534cabd13a5",
+        "region": "600,465,1950,110",
+        "source": "BDRC IIIF region, no local pixel alteration"
+      },
+      {
+        "file": "dege-region-267a-line2-left.jpg",
+        "url": "https://iiif.bdrc.io/bdr:I1KG9198::I1KG91980538.jpg/420,205,1350,100/max/0/default.jpg",
+        "http_status": 200,
+        "bytes": 20955,
+        "sha256": "371061560d2d89d793be9b72cbaeaec8364fd3af0b495b8af84ab855de94afb5",
+        "region": "420,205,1350,100",
+        "source": "BDRC IIIF region, no local pixel alteration"
+      },
+      {
+        "file": "dege-region-267a-line2-right.jpg",
+        "url": "https://iiif.bdrc.io/bdr:I1KG9198::I1KG91980538.jpg/2950,205,1230,100/max/0/default.jpg",
+        "http_status": 200,
+        "bytes": 18610,
+        "sha256": "e36e5c1b53988daec8be90792e5a27ba3b4c851abc97ec2f109bd8b9f6e78982",
+        "region": "2950,205,1230,100",
+        "source": "BDRC IIIF region, no local pixel alteration"
+      },
+      {
+        "file": "dege-region-267a-line7-right.jpg",
+        "url": "https://iiif.bdrc.io/bdr:I1KG9198::I1KG91980538.jpg/2750,575,1450,110/max/0/default.jpg",
+        "http_status": 200,
+        "bytes": 21455,
+        "sha256": "f66ba18c8b9f93f8918e6d71c7a13434a17f24c9de843fb798eb0ab88b03d16d",
+        "region": "2750,575,1450,110",
+        "source": "BDRC IIIF region, no local pixel alteration"
+      },
+      {
+        "file": "dege-region-267b-line1-right.jpg",
+        "url": "https://iiif.bdrc.io/bdr:I1KG9198::I1KG91980539.jpg/2500,140,1690,115/max/0/default.jpg",
+        "http_status": 200,
+        "bytes": 26935,
+        "sha256": "3de35fa98963090b77439b2d6e359639d3af651acf1dfb3036df00519fc8b624",
+        "region": "2500,140,1690,115",
+        "source": "BDRC IIIF region, no local pixel alteration"
+      },
+      {
+        "file": "dege-region-266b-line4-total.jpg",
+        "url": "https://iiif.bdrc.io/bdr:I1KG9198::I1KG91980537.jpg/1750,410,1500,105/max/0/default.jpg",
+        "http_status": 200,
+        "bytes": 24982,
+        "sha256": "2a364aebb2e7de24d379e3f90fea0b279c65b494c78bfff47b1912a9eb6a2ce3",
+        "region": "1750,410,1500,105",
+        "source": "BDRC IIIF region, no local pixel alteration"
+      }
+    ],
+    "stok_numerals": [
+      {
+        "file": "stok-region-380a-line3.png",
+        "url": "https://iiif.bdrc.io/bdr:I3779::37790793.tif/800,145,630,65/max/0/default.png",
+        "http_status": 200,
+        "bytes": 2524,
+        "sha256": "7533d8daec8ee5115fdf2eeedc9f0050d74bb4e1aee3171583d44d2ce617c47b",
+        "region": "800,145,630,65",
+        "source": "BDRC IIIF region, no local pixel alteration"
+      },
+      {
+        "file": "stok-region-380b-line4-right.png",
+        "url": "https://iiif.bdrc.io/bdr:I3779::37790794.tif/1280,220,620,75/max/0/default.png",
+        "http_status": 200,
+        "bytes": 2838,
+        "sha256": "cd7fd6b7a91b4dc84f07bfeba07f8b11970c95b0504e954d49de306a738e428f",
+        "region": "1280,220,620,75",
+        "source": "BDRC IIIF region, no local pixel alteration"
+      },
+      {
+        "file": "stok-region-380b-line5-left.png",
+        "url": "https://iiif.bdrc.io/bdr:I3779::37790794.tif/310,265,470,65/max/0/default.png",
+        "http_status": 200,
+        "bytes": 1737,
+        "sha256": "1aa226e13bb6db70aa11b643dd63038a5432eef11b116008731c8302c6663f2c",
+        "region": "310,265,470,65",
+        "source": "BDRC IIIF region, no local pixel alteration"
+      },
+      {
+        "file": "stok-region-381a-line6.png",
+        "url": "https://iiif.bdrc.io/bdr:I3779::37790795.tif/760,280,650,65/max/0/default.png",
+        "http_status": 200,
+        "bytes": 2488,
+        "sha256": "adad3f8d4d3f96954bbc02f44bb9da040a28ef1935e4d3282102e6011db5af76",
+        "region": "760,280,650,65",
+        "source": "BDRC IIIF region, no local pixel alteration"
+      },
+      {
+        "file": "stok-region-381b-line1-right.png",
+        "url": "https://iiif.bdrc.io/bdr:I3779::37790796.tif/1420,55,480,80/max/0/default.png",
+        "http_status": 200,
+        "bytes": 1445,
+        "sha256": "233979f0b655b60af8abe8bb473e3fbe7f404c5fec4622f7782e7aa41ad5b24b",
+        "region": "1420,55,480,80",
+        "source": "BDRC IIIF region, no local pixel alteration"
+      },
+      {
+        "file": "stok-region-381b-line2-left.png",
+        "url": "https://iiif.bdrc.io/bdr:I3779::37790796.tif/310,115,620,65/max/0/default.png",
+        "http_status": 200,
+        "bytes": 2488,
+        "sha256": "c27b8feb2545af4282b211ae8bf7fb150e9fe7c4f266f88f8253cc4577c6fc81",
+        "region": "310,115,620,65",
+        "source": "BDRC IIIF region, no local pixel alteration"
+      },
+      {
+        "file": "stok-region-381a-line6-right.png",
+        "url": "https://iiif.bdrc.io/bdr:I3779::37790795.tif/1320,280,570,65/max/0/default.png",
+        "http_status": 200,
+        "bytes": 2000,
+        "sha256": "60f009392ddbdfb5090e24c0ca50cbd4424ef8c41480ed134fe7b229872e309e",
+        "region": "1320,280,570,65",
+        "source": "BDRC IIIF region, no local pixel alteration"
+      },
+      {
+        "file": "stok-region-381b-line3-lifespan.png",
+        "url": "https://iiif.bdrc.io/bdr:I3779::37790796.tif/430,155,800,65/max/0/default.png",
+        "http_status": 200,
+        "bytes": 3368,
+        "sha256": "e13346d295258e2b78092c4bc0e3abc80253d26bdb667d658781c6f92bfc044f",
+        "region": "430,155,800,65",
+        "source": "BDRC IIIF region, no local pixel alteration"
+      },
+      {
+        "file": "stok-region-381b-line3-right.png",
+        "url": "https://iiif.bdrc.io/bdr:I3779::37790796.tif/1440,155,460,65/max/0/default.png",
+        "http_status": 200,
+        "bytes": 1715,
+        "sha256": "2e6ff77d1a8b0870df56a1356d14693467ff9d5e10493e48280c937f899e6e2d",
+        "region": "1440,155,460,65",
+        "source": "BDRC IIIF region, no local pixel alteration"
+      },
+      {
+        "file": "stok-region-381b-line4-left.png",
+        "url": "https://iiif.bdrc.io/bdr:I3779::37790796.tif/310,205,710,65/max/0/default.png",
+        "http_status": 200,
+        "bytes": 2998,
+        "sha256": "57a41923e930f1183f81a2473c7d1e681b21de9a623a3db03ec92d752b106372",
+        "region": "310,205,710,65",
+        "source": "BDRC IIIF region, no local pixel alteration"
+      }
+    ],
+    "stok_calendar": [
+      {
+        "file": "stok-s206-zha-376a-calendar-opening-region.png",
+        "source_filename": "37790785.tif",
+        "url": "https://iiif.bdrc.io/bdr:I3779::37790785.tif/1210,190,690,85/max/0/default.png",
+        "region": "1210,190,690,85",
+        "size": "max",
+        "status": 200,
+        "content_type": "image/png",
+        "sha256": "e84b9f844f62c2a1c035c2306c1f5660cb19282d4d03e469ea2f8c56bac68d4d",
+        "bytes": 3468,
+        "method": "Unaltered IIIF region returned by the source image server; no local image editing or generative transformation."
+      },
+      {
+        "file": "stok-s206-zha-376a-calendar-exhortation-region.png",
+        "source_filename": "37790785.tif",
+        "url": "https://iiif.bdrc.io/bdr:I3779::37790785.tif/1070,275,800,125/max/0/default.png",
+        "region": "1070,275,800,125",
+        "size": "max",
+        "status": 200,
+        "content_type": "image/png",
+        "sha256": "f4f39ee049306b269098cff8fdf399e5e3ddf0346a284c56db0c44d6c52179da",
+        "bytes": 5352,
+        "method": "Unaltered IIIF region returned by the source image server; no local image editing or generative transformation."
+      },
+      {
+        "file": "stok-s206-zha-382a-calendar-closing-region.png",
+        "source_filename": "37790797.tif",
+        "url": "https://iiif.bdrc.io/bdr:I3779::37790797.tif/930,50,680,90/max/0/default.png",
+        "region": "930,50,680,90",
+        "size": "max",
+        "status": 200,
+        "content_type": "image/png",
+        "sha256": "4d5e5f3f958769a516a7beb06f3e61c3283d5b8498f31bedaa6cc7f3343b331c",
+        "bytes": 3084,
+        "method": "Unaltered IIIF region returned by the source image server; no local image editing or generative transformation."
+      },
+      {
+        "file": "stok-s206-zha-376a-dgung-detail.png",
+        "source_filename": "37790785.tif",
+        "url": "https://iiif.bdrc.io/bdr:I3779::37790785.tif/1360,210,310,65/max/0/default.png",
+        "region": "1360,210,310,65",
+        "size": "max",
+        "status": 200,
+        "sha256": "70562293a4dcff628ce53fc5c4ac0aa607f76539706b2bde21138847ccbc9624",
+        "bytes": 1332,
+        "method": "Unaltered IIIF region at native source size; no local or generative transformation."
+      },
+      {
+        "file": "stok-s206-zha-382a-dgung-detail.png",
+        "source_filename": "37790797.tif",
+        "url": "https://iiif.bdrc.io/bdr:I3779::37790797.tif/970,65,370,75/max/0/default.png",
+        "region": "970,65,370,75",
+        "size": "max",
+        "status": 200,
+        "sha256": "ae91e199217672c5319872d8c496e3f7871710e7eb095beca95dbebb2848f8d7",
+        "bytes": 1725,
+        "method": "Unaltered IIIF region at native source size; no local or generative transformation."
+      }
+    ]
+  },
+  "rights": {
+    "statement": "http://rightsstatements.org/vocab/InC/1.0/",
+    "use": {
+      "en": "Source images and full text volumes remain in the local research cache. Public pages provide exact source links and bounded readings; no source-image mirror is published.",
+      "sv": "Källbilder och fullständiga textvolymer stannar i den lokala forskningscachen. De offentliga sidorna ger exakta källänkar och avgränsade läsningar; ingen spegling av källbilder publiceras."
+    }
+  },
+  "count_effect": {
+    "numbered_extracts_before": 81,
+    "numbered_extracts_after": 81,
+    "context_records_before": 68,
+    "context_records_after": 68,
+    "semantic_families_before": 16,
+    "semantic_families_after": 16,
+    "pali_observance_occurrences": 197,
+    "new_complete_context_records": 0
+  },
+  "limits": [
+    {
+      "en": "This is an AI-assisted internal source comparison, not independent specialist peer review. The complete Degé digital reading is reused; selected image readings do not become a complete Stok collation.",
+      "sv": "Detta är en AI-stödd intern källjämförelse, inte oberoende sakkunniggranskning. Den fullständiga digitala Degéläsningen återanvänds; utvalda bildläsningar blir inte en fullständig Stokkollation."
+    },
+    {
+      "en": "Raw OCR, its manuscript images and a normalized digital transcription have different evidential roles. No missing or damaged wording was reconstructed from a desired arithmetic answer.",
+      "sv": "Rå OCR, dess manuskriptbilder och en normaliserad digital transkription har olika beläggsroller. Ingen saknad eller skadad ordalydelse rekonstruerades utifrån ett önskat aritmetiskt svar."
+    },
+    {
+      "en": "Shared irregularities show that three phrases are not merely faults unique to the current Degé digital file. They do not establish the history of the errors, the relative age of editions or a recovered Indic original.",
+      "sv": "Delade oregelbundenheter visar att tre fraser inte bara är fel som är unika för den aktuella digitala Degéfilen. De fastställer inte felens historia, editionernas relativa ålder eller ett återvunnet indiskt original."
+    },
+    {
+      "en": "Hemis, Phukdrak and the comparative-edition apparatus remain uncollated. The exact calendar periods, the opening name change and broader historical questions remain open.",
+      "sv": "Hemis, Phukdrak och den jämförande editionens apparat är fortsatt okollationerade. De exakta kalenderperioderna, inledningens namnbyte och bredare historiska frågor förblir öppna."
+    }
+  ],
+  "propagation": {
+    "en": "Update the Uposatha reader, research, sources, current context record and coverage; preserve all 81 extract texts and the historical complete-Degé record. No unrelated ethical, attainment or calendar-date claim is upgraded.",
+    "sv": "Uppdatera Uposathas läsarsida, forskning, källor, aktuella kontextpost och täckning; bevara samtliga 81 utdragstexter och den historiska posten för den fullständiga Degéläsningen. Inget orelaterat påstående om etik, uppnåelse eller kalenderdatum uppgraderas."
+  },
+  "final_review": {
+    "date": "2026-12-30",
+    "status": "bounded-internal-checks-passed",
+    "scope": {
+      "en": "Separate internal reviews checked the public numerical claims against the source-image report, and source identity, boundaries, hashes, reading scopes, preserved history and unchanged counts against the retained evidence. No independent specialist certification is implied.",
+      "sv": "Separata interna granskningar kontrollerade de offentliga sifferpåståendena mot bildrapporten samt källidentitet, gränser, kontrollsummor, läsomfång, bevarad historik och oförändrade antal mot de lagrade beläggen. Ingen oberoende sakkunnigcertifiering görs gällande."
+    }
+  }
+}
