@@ -5,8 +5,8 @@
   "status": "partial",
   "primary_corpus_commit": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
   "relationship_commit": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
-  "relationship_count": 272,
-  "family_count": 31,
+  "relationship_count": 284,
+  "family_count": 32,
   "interpretation": "Relationship rows are directed index records, including mentions and resemblances; not counts of independent witnesses or reviewed parallels.",
   "families": {
     "sn44.10": {
@@ -124,7 +124,13 @@
     },
     "sn22.122": {
       "relationships": [],
-      "status": "prior-ebs-evidence-reused; verify remaining witnesses"
+      "status": "bounded-direct-review",
+      "reviewed": [
+        "sn22.122",
+        "sa259",
+        "ea34.1"
+      ],
+      "finding": "Three sources retain non-identification before liberation; different answers about arahant practice. Pāli names pleasant abiding and mindfulness/clear comprehension; SĀ 259 includes further attainment wording; EĀ rejects premise that arahant needs further contemplation."
     },
     "sn22.89": {
       "relationships": [
@@ -139,7 +145,12 @@
           "sa103"
         ]
       ],
-      "status": "prior-ebs-evidence-reused; verify remaining witnesses"
+      "status": "bounded-direct-review",
+      "reviewed": [
+        "sn22.89",
+        "sa103"
+      ],
+      "finding": "Both residual conceit/desire/tendency, flower/washing comparisons, aggregate rise/fall; Pāli five lower fetters and release of sixty elders, Chinese noble disciple and Dhamma eye of elders, Khemaka released in both."
     },
     "mn113": {
       "relationships": [
@@ -1549,6 +1560,78 @@
         ]
       ],
       "status": "prior-ebs-evidence-reused; verify remaining witnesses"
+    },
+    "sn5.10": {
+      "relationships": [
+        [
+          "kv1.1#343.1-#345.1",
+          "mentions",
+          "sn5.10#4.1-#6.1"
+        ],
+        [
+          "mil3.1.1#8.1",
+          "mentions",
+          "sn5.10#4.1-#6.1"
+        ],
+        [
+          "mnd15#178.1-#180.1",
+          "mentions",
+          "sn5.10#4.1-#6.1"
+        ],
+        [
+          "sa-2.218",
+          "full",
+          "sn5.10"
+        ],
+        [
+          "sa1202",
+          "full",
+          "sn5.10"
+        ],
+        [
+          "sn5.10",
+          "full",
+          "sa-2.218"
+        ],
+        [
+          "sn5.10",
+          "full",
+          "sa1202"
+        ],
+        [
+          "sn5.10",
+          "mentions",
+          "t1670b2.1"
+        ],
+        [
+          "sn5.10#4.1-#6.1",
+          "mentions",
+          "kv1.1#343.1-#345.1"
+        ],
+        [
+          "sn5.10#4.1-#6.1",
+          "mentions",
+          "mil3.1.1#8.1"
+        ],
+        [
+          "sn5.10#4.1-#6.1",
+          "mentions",
+          "mnd15#178.1-#180.1"
+        ],
+        [
+          "t1670b2.1",
+          "mentions",
+          "sn5.10"
+        ]
+      ],
+      "status": "bounded-direct-review",
+      "reviewed": [
+        "sn5.10",
+        "sa1202",
+        "sa-2.218",
+        "Up 9.014 (D 4094 nyu 82a1–82b2)"
+      ],
+      "finding": "Common chariot convention; SĀ² adds aggregates/elements/bases and karma; Up refers explicitly to conventional being dependent on clinging aggregates. Later citation leads and Peking not reviewed."
     }
   },
   "supplemental_witnesses": [
@@ -1563,7 +1646,15 @@
     {
       "family": "sn22.122",
       "id": "SĀ 259/EĀ 34.1",
-      "status": "reused comparative EBS lead; individual alignment pending"
+      "status": "direct comparison checked; catalogue relation not established"
+    },
+    {
+      "family": "sn5.10",
+      "id": "Up 9.014",
+      "edition": "Derge D 4094 nyu 82a1–82b2",
+      "source": "https://github.com/Esukhia/derge-tengyur/blob/174653137d62af481f53c6ae3dc842bf8629323e/text/147_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%89%E0%BD%B4.txt#L1287-L1296",
+      "status": "direct passage checked; Peking pending",
+      "note": "Embedded early textual witness in later compilation."
     }
   ],
   "propagation": [
