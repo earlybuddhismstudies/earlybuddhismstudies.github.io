@@ -87,12 +87,12 @@ try{
       await captureCurrent('failure-' + label.replace(/[^a-zA-Z0-9._-]+/g, '-') + '.png');
     }
     assert.deepEqual(report.errors, [], label + ' illustration geometry: ' + JSON.stringify(report));
-    if (report.checked) console.log(label + ' PASS: illustration balance and full-width captions ' + JSON.stringify(report.figures));
+    if (report.checked) console.log(label + ' PASS: illustration balance and attached captions ' + JSON.stringify(report.figures));
     return report;
   }
   // A deliberately bad whole-figure float must fail even though it fits the
   // viewport. This prevents a future no-op or overflow-only audit from passing.
-  for (const width of conceptsOnly ? [] : [390, 1440]) {
+  for (const width of conceptsOnly ? [] : [390, 768, 1024, 1440]) {
     await call('Emulation.setDeviceMetricsOverride', { width, height: 900, deviceScaleFactor: 1, mobile: false });
     await call('Page.navigate', { url: base + '/.github/fixtures/illustration-layout-smoke.html' });
     await waitFor(() => evaluate('document.readyState==="complete" && !!document.getElementById("fixture-compact")'), 'illustration regression fixture');
@@ -100,6 +100,8 @@ try{
     illustrationReports.push({ fixture: 'compact', ...good });
     assert.equal(good.compact, 1, 'Illustrated fixture actually exercises the shared component');
     assert.deepEqual(good.errors, [], 'Compact illustration fixture at ' + width + 'px: ' + JSON.stringify(good));
+    const detached = await evaluate(illustrationAuditExpression({ selector: '#fixture-detached' }));
+    assert.ok(detached.errors.some(message=>message.includes('Caption must stay directly below')), 'Geometry gate must reject detached captions: '+JSON.stringify(detached));
     if (width === 1440) {
       const bad = await evaluate(illustrationAuditExpression({ selector: '#fixture-old' }));
       illustrationReports.push({ fixture: 'old-short-float', expectedRejection: true, ...bad });

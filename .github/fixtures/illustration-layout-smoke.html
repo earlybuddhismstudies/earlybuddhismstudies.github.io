@@ -24,11 +24,20 @@ section { margin-bottom: 30px; }
 <section id="fixture-compact" class="ts-section">
 <figure class="ebs-illustrated-passage">
 <div class="ebs-illustrated-passage__body">
+<figure class="ebs-illustrated-passage__media">
 <img class="ebs-illustrated-passage__image" src="/assets/lotus/anapanasati/rain.webp" width="1536" height="1024" alt="Rain illustration used only to test layout">
-<p>This technical sample checks a compact illustration beside a short explanation. The image stays within the reading column. Its caption belongs underneath the complete composition, where it can use the available width without creating an empty column beside the paragraph. On a narrow screen, the same material stacks in a readable order.</p>
-</div>
-<figcaption>This deliberately longer caption tests the full reading measure. It describes a layout fixture, not a research claim. Its length must not increase the height of the image column or create a large vacant region below the explanation. The same image and text remain available at mobile and desktop sizes.</figcaption>
+<figcaption>Source credit for the rain illustration. The caption stays directly beneath its own drawing.</figcaption>
 </figure>
+
+<p>This technical sample checks a compact illustration beside a short explanation. The image stays within the reading column. Its caption belongs immediately beneath the drawing, not beneath the surrounding text. On a narrow screen, the same material stacks in a readable order.</p>
+</div>
+</figure>
+</section>
+<section id="fixture-detached">
+<figure class="ebs-illustrated-passage"><div class="ebs-illustrated-passage__body">
+<figure class="ebs-illustrated-passage__media"><img class="ebs-illustrated-passage__image" src="/assets/lotus/anapanasati/rain.webp" width="1536" height="1024" alt="Rain illustration"><figcaption style="margin-top:48px !important">Deliberately detached credit.</figcaption></figure>
+<p>This test deliberately introduces a large caption gap. A correct geometry audit rejects the excessive distance from the illustration even when the image and the prose fit within the available width.</p>
+</div></figure>
 </section>
 <section id="fixture-old">
 <div class="fixture-flow ana-prose-illustrated">
