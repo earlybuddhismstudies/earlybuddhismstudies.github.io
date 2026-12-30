@@ -7,7 +7,21 @@
   "summary": "Mental stains, actual relinquishment, confidence, gladness, boundless qualities and true purification compared across MN 7, four extended Chinese counterparts, two river dialogues and four verse parallels.",
   "publication": "draft",
   "illustration": {
-    "alt": "Symbolic illustration of stained and clean cloth beside a bowl of dye."
+    "alt": "Symbolic illustration of stained and clean cloth beside a bowl of dye.",
+    "style_review": {
+      "standard": "white-lotus-linework-v1",
+      "reference": "assets/lotus/lotus.webp",
+      "method": "imagegen-reference",
+      "sha256": "c9d22e038394c602a263a3ba5f03a490b5deb74182321e6d682d19aa73907546",
+      "checks": [
+        "reference-compared",
+        "fine-sepia-linework",
+        "open-white-space",
+        "no-color-wash-or-heavy-scenery",
+        "source-appropriate-no-buddha",
+        "day-and-night-preview"
+      ]
+    }
   },
   "research": {
     "status": "partial",
