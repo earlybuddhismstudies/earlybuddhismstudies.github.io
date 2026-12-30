@@ -2,19 +2,19 @@
   "concept": "dhatu",
   "status": "partial",
   "reviewed": "2026-12-30",
-  "scope": "Targeted review of the eighteen-element enumeration and its conditional formulations, including Pāli, Chinese, Tibetan and accessible Sanskrit witnesses. Earlier MN 140 and SN 14.12 records retained; not a corpus-wide definition census.",
+  "scope": "Targeted review of the eighteen-element enumeration and its conditional formulations, including Pāli, Chinese, Tibetan and accessible Sanskrit witnesses. Earlier MN 140 and SN 14.12 records retained; not a corpus-wide definition census. Targeted six-element review: MN 140, MĀ 162, T 511 and D 4094 ju 34b6–43a3; contexts MN 28/MĀ 30 and MN 10/MĀ 98.",
   "coverage": [
     {
       "tradition": "Pāli Nikāyas and early Khuddaka",
       "status": "partial",
-      "edition": "MN 115:3–12; SN 14.1–10, 35.129, 41.2, plus existing MN 140 and SN 14.12",
+      "edition": "MN 115:3–12; SN 14.1–10, 35.129, 41.2, plus existing MN 140 and SN 14.12; MN 140:7–32; MN 28:4–9; MN 10:12",
       "gaps": "Complete lexical census and remaining related formulations pending.",
       "evidence": "#dhatu-cov-0"
     },
     {
       "tradition": "Chinese Āgamas",
       "status": "partial",
-      "edition": "MĀ 181; SĀ 451–455, 460, 569; T 776; identifiable T 1537 discourse quotation",
+      "edition": "MĀ 181; SĀ 451–455, 460, 569; T 776; identifiable T 1537 discourse quotation; MĀ 162, T 511, MĀ 30, MĀ 98",
       "gaps": "Full corpus-wide collation of other formulations pending.",
       "evidence": "#dhatu-cov-1"
     },
@@ -28,7 +28,7 @@
     {
       "tradition": "Tibetan",
       "status": "partial",
-      "edition": "D 297 sha 298a–299a; D 4094 ju 29b–30b",
+      "edition": "D 297 sha 298a–299a; D 4094 ju 29b–30b; D 4094 ju 34b6–43a3",
       "gaps": "Short D 4092/D 4069 quotations and edition-level collation at list locus pending.",
       "evidence": "#dhatu-cov-3"
     },
@@ -45,15 +45,27 @@
       "id": "def-six-elements",
       "kind": "classification",
       "title": "Six-element analysis",
-      "summary": "MN 140 describes six elements including consciousness.",
-      "limits": "Preliminary orientation; not a universal definition of dhātu.",
+      "summary": "MN 140, MĀ 162 and D 4094 describe earth, water, fire, wind, space and consciousness; T 511 names mind as the sixth.",
+      "limits": "A contextual classification, not a universal definition of dhātu.",
       "records": [
-        "concept-overview"
+        "six-elements-map"
       ],
       "sources": [
         {
-          "label": "MN 140",
-          "url": "https://suttacentral.net/mn140"
+          "label": "MN 140:8.4",
+          "url": "https://suttacentral.net/mn140/pli/ms#8.4"
+        },
+        {
+          "label": "MĀ 162",
+          "url": "https://suttacentral.net/ma162/lzh/sct"
+        },
+        {
+          "label": "T 511",
+          "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T14/T14n0511.xml"
+        },
+        {
+          "label": "D 4094",
+          "url": "https://github.com/Esukhia/derge-tengyur/blob/174653137d62af481f53c6ae3dc842bf8629323e/text/146_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%87%E0%BD%B4.txt#L532-L665"
         }
       ]
     },

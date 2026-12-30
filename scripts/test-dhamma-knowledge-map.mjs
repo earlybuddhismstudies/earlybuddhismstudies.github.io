@@ -131,3 +131,18 @@ assert.ok(!index.routes.get('sa455-dhatu-motivation').nodes.includes('vedana'));
 assert.ok(index.routes.get('sn149-dhatu-motivation').nodes.includes('external-contact'));
 assert.ok(!index.routes.get('sn147-dhatu-motivation').nodes.includes('external-contact'));
 assert.equal(related(index,'eye-phassa','sa460-eye-convergence').filter(e=>e.type==='convergence').length,3);
+
+// Six-element witness specificity.
+for(const s of ['mn140','ma162','up1041','t511']) assert.equal(related(index,'six-constitutional-dhatu',s+'-six-elements').length,6);
+assert.ok(index.routes.get('t511-six-elements').nodes.includes('t511-mind-element'));
+assert.ok(!index.routes.get('t511-six-elements').nodes.includes('consciousness-dhatu'));
+assert.ok(index.routes.get('ma162-consciousness-feeling').nodes.includes('mental-pleasure-feeling'));
+assert.ok(index.routes.get('up1041-consciousness-feeling').nodes.includes('mental-distress-feeling'));
+assert.ok(!index.routes.get('mn140-consciousness-feeling').nodes.includes('mental-pleasure-feeling'));
+assert.ok(index.routes.get('mn140-equanimity').nodes.includes('no-clinging'));
+assert.ok(index.routes.get('ma162-equanimity').nodes.includes('anicca'));
+assert.ok(!index.routes.get('up1041-equanimity').nodes.includes('nonconstruction-bhava'));
+assert.ok(index.routes.get('up1041-conceiving').nodes.includes('tanha'));
+assert.ok(index.routes.get('mn10-dhatu-body').nodes.includes('mahabhuta'));
+assert.ok(index.routes.get('ma98-dhatu-body').nodes.includes('six-constitutional-dhatu'));
+assert.ok(filterOptions(index,'kroppskontemplation').concepts.includes('body-contemplation'));

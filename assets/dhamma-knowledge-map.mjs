@@ -43,8 +43,8 @@ const compactSearch=value=>normalizeSearch(value).replace(/[^\p{L}\p{N}]+/gu,"")
 export function filterOptions(index,query="",route="all"){
  const tokens=normalizeSearch(query).trim().split(/\s+/).filter(Boolean);
  const matches=values=>{const hay=normalizeSearch(values.join(" ")),compact=compactSearch(hay);return tokens.every(t=>hay.includes(t)||(compactSearch(t)&&compact.includes(compactSearch(t))))};
- const nvalues=n=>[n.id,n.term,n.label,n.definitionRefs,...(n.aliases||[])];
- const routes=[...index.routes.values()].filter(r=>{const s=index.sources.get(r.source);return matches([r.id,r.label,s.label,s.ref,...r.nodes.flatMap(id=>nvalues(index.nodes.get(id)))])}).map(r=>r.id);
+ const nvalues=n=>[n.id,n.term,n.label,n.labelSv,n.definitionRefs,...(n.aliases||[])];
+ const routes=[...index.routes.values()].filter(r=>{const s=index.sources.get(r.source);return matches([r.id,r.label,r.labelSv,s.label,s.labelSv,s.ref,...r.nodes.flatMap(id=>nvalues(index.nodes.get(id)))])}).map(r=>r.id);
  const current=index.routes.get(route);
  const candidates=current?current.nodes:[...index.nodes.keys()].sort((a,b)=>index.nodes.get(a).term.localeCompare(index.nodes.get(b).term));
  const concepts=candidates.filter(id=>matches(nvalues(index.nodes.get(id))));
@@ -59,11 +59,11 @@ export function mountMap(data,root=document){
  const routeControl=$("km-route"), conceptControl=$("km-concept"), searchControl=$("km-search"), searchStatus=$("km-search-status"), graph=$("km-map"), detail=$("km-detail"), evidence=$("km-evidence");
  let state=initialState(index,location.search);
  const label=id=>index.nodes.get(id).term;
- const nodeLabel=id=>label(id)+" — "+index.nodes.get(id).label;
+ const nodeLabel=id=>label(id)+" — "+local(index.nodes.get(id),"label");
  const graphNode=(id,focus=false,routeNode=false)=>{
    const n=index.nodes.get(id),b=el("button",routeNode?"":"km-node");
    b.type="button";b.dataset.node=id;b.setAttribute("aria-pressed",String(id===state.concept));b.setAttribute("aria-label","Explore "+nodeLabel(id));
-   if(routeNode){const title=getRoute()?.mode==="cessation"?"Cessation of "+n.term:n.term;b.textContent=title;b.setAttribute("aria-label","Explore "+title)}else b.append(el("strong","",n.term),el("span","",n.label));
+   if(routeNode){const title=getRoute()?.mode==="cessation"?"Cessation of "+n.term:n.term;b.textContent=title;b.setAttribute("aria-label","Explore "+title)}else b.append(el("strong","",n.term),el("span","",local(n,"label")));
    if(focus)b.dataset.focusNode="";
    b.addEventListener("click",()=>chooseConcept(id,routeNode?"route":"graph"));return b;
  };
@@ -129,9 +129,9 @@ export function mountMap(data,root=document){
  }
  function renderDetail(){
    const n=index.nodes.get(state.concept);detail.replaceChildren();
-   const h=el("h3","",n.term);h.id="km-detail-heading";h.append(el("small","",n.label));
+   const h=el("h3","",n.term);h.id="km-detail-heading";h.append(el("small","",local(n,"label")));
    const refs=el("p","km-note","Representative definition and usage references: "+n.definitionRefs+".");
-   const links=el("p","km-detail-links");if(n.studyKind==="context"){links.append(link(n.href,"Read the related EBS study"));detail.append(h,el("p","",n.definition),refs,el("p","km-note","Source-based map entry. No dedicated Concept Study is available yet."),links);}else{links.append(link(n.href,"Read the Concept Study"),link(n.definitions,"Definitions and textual usages"));detail.append(h,el("p","",n.definition),refs,links);}
+   const links=el("p","km-detail-links");if(n.studyKind==="context"){links.append(link(n.href,"Read the related EBS study"));detail.append(h,el("p","",local(n,"definition")),refs,el("p","km-note","Source-based map entry. No dedicated Concept Study is available yet."),links);}else{links.append(link(n.href,"Read the Concept Study"),link(n.definitions,"Definitions and textual usages"));detail.append(h,el("p","",local(n,"definition")),refs,links);}
    if(n.definitionSource)links.append(link(n.definitionSource,"Original definition passage"));
  }
  function renderEvidence(){
@@ -180,7 +180,7 @@ export function mountMap(data,root=document){
  return {index,getState:()=>({...state})};
 }
 if(typeof document!=="undefined"&&document.getElementById("km-app")){
- fetch("/assets/dhamma-knowledge-map.json?v=dhatu-1",{credentials:"same-origin"})
+ fetch("/assets/dhamma-knowledge-map.json?v=dhatu-2",{credentials:"same-origin"})
    .then(response=>{if(!response.ok)throw new Error("Map unavailable");return response.json()})
    .then(data=>mountMap(data))
    .catch(error=>{console.warn(error);const msg=document.getElementById("km-error");msg.textContent="The interactive map could not be loaded. The source and concept links above remain available.";msg.hidden=false});
