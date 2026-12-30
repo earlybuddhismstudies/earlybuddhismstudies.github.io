@@ -270,8 +270,13 @@ async function audit() {
           await call('Emulation.setTouchEmulationEnabled',{enabled:width<=1024,maxTouchPoints:1});
           for(const night of [false,true]){
             await evaluate('(()=>{if(document.documentElement.hasAttribute("data-ebs-night")!=='+night+')document.querySelector("[data-ebs-night-toggle]")?.click()})()');
+            // Confirm the toggle actually applied and flush style changes before waiting.
+            await until(()=>evaluate('document.documentElement.hasAttribute("data-ebs-night")==='+night),route+' theme '+night,3000);
+            await evaluate('(()=>{const a=document.querySelector("main a[href], article a[href], a[href]");return a?getComputedStyle(a).color:getComputedStyle(document.body).color})()');
             // Measure the settled theme, not interpolated colours during the transition.
             await evaluate(`(async()=>{await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));const transitions=document.getAnimations().filter(a=>a.constructor.name==='CSSTransition'&&a.playState==='running');await Promise.race([Promise.allSettled(transitions.map(a=>a.finished)),new Promise(r=>setTimeout(r,2000))]);await new Promise(r=>requestAnimationFrame(r));})()`);
+            // The common reading-link transition lasts 150ms. Allow it to settle even when Chromium only constructs it at the next style flush.
+            await sleep(250);
             const state=await evaluate('('+inspect.toString()+')('+width+','+night+',('+editorialDividerConflicts.toString()+'),'+JSON.stringify(siteSections.map(([title,...links])=>[title,...links.map(([href])=>href)]))+',('+inspectTypography.toString()+'))');
             cases.push({width,theme:night?'night':'day',...state});
           }
