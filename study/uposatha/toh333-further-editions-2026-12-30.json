@@ -1,0 +1,1441 @@
+{
+  "schema": "ebs.uposatha.toh333-further-edition-comparison.v1",
+  "concept": "uposatha",
+  "date": "2026-12-30",
+  "status": "bounded-selected-image-review",
+  "overall_coverage": "partial",
+  "ebs_revision_at_retrieval": "8165d81182af6226bb9eb739352f562a068071e1",
+  "continues": [
+    "study/uposatha/toh333-review-2026-12-30.json",
+    "study/uposatha/toh333-editions-2026-12-30.json"
+  ],
+  "heading": {
+    "en": "Toh333 in Hemis and Phukdrak: selected image comparison",
+    "sv": "Toh333 i Hemis och Phukdrak: jämförelse av utvalda bilder"
+  },
+  "scope": {
+    "en": "The complete earlier Degé digital reading and selected Degé–Stok comparison are reused. The new review reads selected original images in Hemis I He78.04 and Phukdrak F132 for text boundaries, calendar expressions, titles and numerical wording. It verifies the comparative edition’s bibliographic locator and actual public access restriction, without reading its withheld text or apparatus.",
+    "sv": "Den tidigare fullständiga digitala Degéläsningen och den utvalda Degé–Stokjämförelsen återanvänds. Den nya granskningen läser utvalda originalbilder i Hemis I He78.04 och Phukdrak F132 för textgränser, kalenderuttryck, titlar och sifferordalydelser. Den verifierar den jämförande editionens bibliografiska lokalisering och faktiska offentliga åtkomstbegränsning utan att läsa dess undanhållna text eller apparat."
+  },
+  "retrieval": {
+    "ebs_first": true,
+    "gateway_revision": "8165d81182af6226bb9eb739352f562a068071e1",
+    "primary_archive": "primary-corpus-v1-fbeb9dd2b41e8c5fa748",
+    "parallel_archive": "parallel-corpus-v1-3266c5d45ad2da61f9cc",
+    "gap_disclosed_before_external_retrieval": true,
+    "reason": {
+      "en": "EBS supplied earlier Degé/Stok reviews and catalogue identities, but not the relevant Hemis/Phukdrak source files and images or the comparative-edition apparatus. The exact missing editions were retrieved or their access limit verified.",
+      "sv": "EBS gav tidigare Degé-/Stokgranskningar och katalogidentiteter, men inte de aktuella Hemis-/Phukdrakkällfilerna och bilderna eller den jämförande editionens apparat. De exakt saknade editionerna hämtades eller deras åtkomstbegränsning verifierades."
+    }
+  },
+  "hemis": {
+    "identity": {
+      "collection": "Hemis I Kanjur",
+      "siglum": "He",
+      "not_same_as": "Hi / Hemis II Kanjur",
+      "metadata_instance": "MW4CZ45313",
+      "bdrc_reproduction": "W4CZ45313",
+      "volume_number": 78,
+      "volume_title": "mdo ngi",
+      "rkts_volume_ref": "4CZ75335",
+      "image_group": "I4CZ75335",
+      "catalogue_entry": {
+        "ref": "He78.04",
+        "rnb": "242",
+        "rkts": "333",
+        "cat": "K",
+        "vol": "4CZ75335",
+        "sec": "mdo",
+        "debp": "54",
+        "debf": "a",
+        "debl": "3",
+        "finp": "60",
+        "finf": "b",
+        "finl": "1",
+        "tib": "'phags pa gnas 'jog ces bya ba'i mdo"
+      },
+      "catalogue_range": "54a3–60b1",
+      "title_from_catalogue": "'phags pa gnas 'jog ces bya ba'i mdo"
+    },
+    "source_files": [
+      {
+        "requested_url": "https://www.rkts.org/data/collections/He/He.xml",
+        "effective_url": "https://www.rkts.org/data/collections/He/He.xml",
+        "status": 200,
+        "bytes": 87608,
+        "sha256": "e2404681bc9ca6c43a6c65bf98e513063e5fac870e0e36adee9a385e18e4b041",
+        "file": "rkts-He-catalogue.xml"
+      },
+      {
+        "requested_url": "https://www.rkts.org/data/etexts/1He/078.txt",
+        "effective_url": "https://www.rkts.org/data/etexts/1He/078.txt",
+        "status": 200,
+        "bytes": 840827,
+        "sha256": "393505497312cdca5fcc9dc9bc31bff44c08f708968ca8de04f21d1eb34518c7",
+        "file": "rkts-1He-078.txt"
+      },
+      {
+        "requested_url": "https://ldspdi.bdrc.io/resource/MW4CZ45313.json",
+        "effective_url": "https://ldspdi.bdrc.io/resource/MW4CZ45313.json",
+        "status": 200,
+        "bytes": 8403,
+        "sha256": "a62f07c1b4a29cb5a354534d7de95714c1f61b051740a4248e65459e169ae82c",
+        "file": "bdrc-MW4CZ45313-metadata.json"
+      },
+      {
+        "requested_url": "https://www.rkts.org/data/collections/He/MW4CZ45313/4CZ75335.json",
+        "effective_url": "https://www.rkts.org/data/collections/He/MW4CZ45313/4CZ75335.json",
+        "status": 200,
+        "bytes": 59508,
+        "sha256": "86c5c1a6d4ecf07b2e03d8874c0a3c8d73d3baa917e5fbdeb9a81ecef86a1340",
+        "file": "rkts-He-MW4CZ45313-4CZ75335.json"
+      },
+      {
+        "requested_url": "https://iiifpres.bdrc.io/vo:bdr:I4CZ75335/manifest",
+        "effective_url": "https://iiifpres.bdrc.io/vo:bdr:I4CZ75335/manifest",
+        "status": 200,
+        "bytes": 611864,
+        "sha256": "037e6b329da3a79ffd3d5808a64b978cd37c756779fa2c03b1f7e248a1158307",
+        "file": "bdrc-I4CZ75335-manifest.json"
+      },
+      {
+        "requested_url": "https://iiifpres.bdrc.io/v:bdr:I4CZ75335/manifest",
+        "effective_url": "https://iiifpres.bdrc.io/v:bdr:I4CZ75335/manifest",
+        "status": 200,
+        "bytes": 611862,
+        "sha256": "58f972557771cbb31eccebae6399b7ccf97422d3c9fca295f91e5edbf61c127e",
+        "file": "bdrc-I4CZ75335-physical-manifest.json"
+      }
+    ],
+    "images": [
+      {
+        "requested_url": "https://iiif.bdrc.io/bdr:I4CZ75335::I4CZ753350091.jpg/full/max/0/default.jpg",
+        "effective_url": "https://iiif.bdrc.io/bdr:I4CZ75335::I4CZ753350091.jpg/full/max/0/default.jpg",
+        "status": 200,
+        "bytes": 304964,
+        "sha256": "d0c33cd9b273dc5c58f9a83d749c13c49f3f9bd4db86354785079b35c4a40fe7",
+        "file": "hemis-He78.04-ngi-54a-image0091.jpg",
+        "width": 2550,
+        "height": 871,
+        "canvas": "https://iiifpres.bdrc.io/v:bdr:I4CZ75335/canvas/I4CZ753350091.jpg",
+        "labels": [
+          {
+            "@language": "en",
+            "@value": "54a"
+          },
+          {
+            "@language": "en",
+            "@value": "img. 91"
+          },
+          {
+            "@language": "bo-x-ewts",
+            "@value": "54na/"
+          },
+          {
+            "@language": "bo-x-ewts",
+            "@value": "par grangs _91"
+          }
+        ],
+        "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+        "attribution": [
+          {
+            "@language": "en",
+            "@value": "Buddhist Digital Resource Center"
+          },
+          {
+            "@language": "bo",
+            "@value": "ནང་བསྟན་དཔེ་ཚོགས་ལྟེ་གནས།"
+          },
+          {
+            "@language": "zh",
+            "@value": "佛教数字资源中心（BDRC）"
+          }
+        ]
+      },
+      {
+        "requested_url": "https://iiif.bdrc.io/bdr:I4CZ75335::I4CZ753350094.jpg/full/max/0/default.jpg",
+        "effective_url": "https://iiif.bdrc.io/bdr:I4CZ75335::I4CZ753350094.jpg/full/max/0/default.jpg",
+        "status": 200,
+        "bytes": 342452,
+        "sha256": "9d48d855cef45023550618b22e817bcdcb304c92083bc1df4c535f6ca592fe40",
+        "file": "hemis-He78.04-ngi-54b-image0094.jpg",
+        "width": 2550,
+        "height": 883,
+        "canvas": "https://iiifpres.bdrc.io/v:bdr:I4CZ75335/canvas/I4CZ753350094.jpg",
+        "labels": [
+          {
+            "@language": "en",
+            "@value": "54b"
+          },
+          {
+            "@language": "en",
+            "@value": "img. 94"
+          },
+          {
+            "@language": "bo-x-ewts",
+            "@value": "54ba/"
+          },
+          {
+            "@language": "bo-x-ewts",
+            "@value": "par grangs _94"
+          }
+        ],
+        "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+        "attribution": [
+          {
+            "@language": "en",
+            "@value": "Buddhist Digital Resource Center"
+          },
+          {
+            "@language": "bo",
+            "@value": "ནང་བསྟན་དཔེ་ཚོགས་ལྟེ་གནས།"
+          },
+          {
+            "@language": "zh",
+            "@value": "佛教数字资源中心（BDRC）"
+          }
+        ]
+      },
+      {
+        "requested_url": "https://iiif.bdrc.io/bdr:I4CZ75335::I4CZ753350101.jpg/full/max/0/default.jpg",
+        "effective_url": "https://iiif.bdrc.io/bdr:I4CZ75335::I4CZ753350101.jpg/full/max/0/default.jpg",
+        "status": 200,
+        "bytes": 324384,
+        "sha256": "e795e5ef0ef86a7980b49c63844dc06244dab1c2ee4b508dca6574afd318932c",
+        "file": "hemis-He78.04-ngi-58a-image0101.jpg",
+        "width": 2550,
+        "height": 867,
+        "canvas": "https://iiifpres.bdrc.io/v:bdr:I4CZ75335/canvas/I4CZ753350101.jpg",
+        "labels": [
+          {
+            "@language": "en",
+            "@value": "58a"
+          },
+          {
+            "@language": "en",
+            "@value": "img. 101"
+          },
+          {
+            "@language": "bo-x-ewts",
+            "@value": "58na/"
+          },
+          {
+            "@language": "bo-x-ewts",
+            "@value": "par grangs _101"
+          }
+        ],
+        "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+        "attribution": [
+          {
+            "@language": "en",
+            "@value": "Buddhist Digital Resource Center"
+          },
+          {
+            "@language": "bo",
+            "@value": "ནང་བསྟན་དཔེ་ཚོགས་ལྟེ་གནས།"
+          },
+          {
+            "@language": "zh",
+            "@value": "佛教数字资源中心（BDRC）"
+          }
+        ]
+      },
+      {
+        "requested_url": "https://iiif.bdrc.io/bdr:I4CZ75335::I4CZ753350102.jpg/full/max/0/default.jpg",
+        "effective_url": "https://iiif.bdrc.io/bdr:I4CZ75335::I4CZ753350102.jpg/full/max/0/default.jpg",
+        "status": 200,
+        "bytes": 337831,
+        "sha256": "da1ffa6e7731f9d19b681e6c280eda5980889764b482f8f46ec38158c605e352",
+        "file": "hemis-He78.04-ngi-58b-image0102.jpg",
+        "width": 2550,
+        "height": 879,
+        "canvas": "https://iiifpres.bdrc.io/v:bdr:I4CZ75335/canvas/I4CZ753350102.jpg",
+        "labels": [
+          {
+            "@language": "en",
+            "@value": "58b"
+          },
+          {
+            "@language": "en",
+            "@value": "img. 102"
+          },
+          {
+            "@language": "bo-x-ewts",
+            "@value": "58ba/"
+          },
+          {
+            "@language": "bo-x-ewts",
+            "@value": "par grangs _102"
+          }
+        ],
+        "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+        "attribution": [
+          {
+            "@language": "en",
+            "@value": "Buddhist Digital Resource Center"
+          },
+          {
+            "@language": "bo",
+            "@value": "ནང་བསྟན་དཔེ་ཚོགས་ལྟེ་གནས།"
+          },
+          {
+            "@language": "zh",
+            "@value": "佛教数字资源中心（BDRC）"
+          }
+        ]
+      },
+      {
+        "requested_url": "https://iiif.bdrc.io/bdr:I4CZ75335::I4CZ753350103.jpg/full/max/0/default.jpg",
+        "effective_url": "https://iiif.bdrc.io/bdr:I4CZ75335::I4CZ753350103.jpg/full/max/0/default.jpg",
+        "status": 200,
+        "bytes": 328241,
+        "sha256": "34dfc279066eaec8cf0758b8baa792aff870354d7ab3fcdf16672c8e9b011cb8",
+        "file": "hemis-He78.04-ngi-59a-image0103.jpg",
+        "width": 2550,
+        "height": 837,
+        "canvas": "https://iiifpres.bdrc.io/v:bdr:I4CZ75335/canvas/I4CZ753350103.jpg",
+        "labels": [
+          {
+            "@language": "en",
+            "@value": "59a"
+          },
+          {
+            "@language": "en",
+            "@value": "img. 103"
+          },
+          {
+            "@language": "bo-x-ewts",
+            "@value": "59na/"
+          },
+          {
+            "@language": "bo-x-ewts",
+            "@value": "par grangs _103"
+          }
+        ],
+        "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+        "attribution": [
+          {
+            "@language": "en",
+            "@value": "Buddhist Digital Resource Center"
+          },
+          {
+            "@language": "bo",
+            "@value": "ནང་བསྟན་དཔེ་ཚོགས་ལྟེ་གནས།"
+          },
+          {
+            "@language": "zh",
+            "@value": "佛教数字资源中心（BDRC）"
+          }
+        ]
+      },
+      {
+        "requested_url": "https://iiif.bdrc.io/bdr:I4CZ75335::I4CZ753350104.jpg/full/max/0/default.jpg",
+        "effective_url": "https://iiif.bdrc.io/bdr:I4CZ75335::I4CZ753350104.jpg/full/max/0/default.jpg",
+        "status": 200,
+        "bytes": 335432,
+        "sha256": "fe197b8361e1e9f9287b3bd1851c1401ad45519890b18cf5c0b071f0b396d655",
+        "file": "hemis-He78.04-ngi-59b-image0104.jpg",
+        "width": 2550,
+        "height": 832,
+        "canvas": "https://iiifpres.bdrc.io/v:bdr:I4CZ75335/canvas/I4CZ753350104.jpg",
+        "labels": [
+          {
+            "@language": "en",
+            "@value": "59b"
+          },
+          {
+            "@language": "en",
+            "@value": "img. 104"
+          },
+          {
+            "@language": "bo-x-ewts",
+            "@value": "59ba/"
+          },
+          {
+            "@language": "bo-x-ewts",
+            "@value": "par grangs _104"
+          }
+        ],
+        "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+        "attribution": [
+          {
+            "@language": "en",
+            "@value": "Buddhist Digital Resource Center"
+          },
+          {
+            "@language": "bo",
+            "@value": "ནང་བསྟན་དཔེ་ཚོགས་ལྟེ་གནས།"
+          },
+          {
+            "@language": "zh",
+            "@value": "佛教数字资源中心（BDRC）"
+          }
+        ]
+      },
+      {
+        "requested_url": "https://iiif.bdrc.io/bdr:I4CZ75335::I4CZ753350105.jpg/full/max/0/default.jpg",
+        "effective_url": "https://iiif.bdrc.io/bdr:I4CZ75335::I4CZ753350105.jpg/full/max/0/default.jpg",
+        "status": 200,
+        "bytes": 307507,
+        "sha256": "d78472b0ca93b81d61e939d2e8812d399e84695a24ceb4878e099b5ad1ad3d6e",
+        "file": "hemis-He78.04-ngi-60a-image0105.jpg",
+        "width": 2550,
+        "height": 795,
+        "canvas": "https://iiifpres.bdrc.io/v:bdr:I4CZ75335/canvas/I4CZ753350105.jpg",
+        "labels": [
+          {
+            "@language": "en",
+            "@value": "60a"
+          },
+          {
+            "@language": "en",
+            "@value": "img. 105"
+          },
+          {
+            "@language": "bo-x-ewts",
+            "@value": "60na/"
+          },
+          {
+            "@language": "bo-x-ewts",
+            "@value": "par grangs _105"
+          }
+        ],
+        "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+        "attribution": [
+          {
+            "@language": "en",
+            "@value": "Buddhist Digital Resource Center"
+          },
+          {
+            "@language": "bo",
+            "@value": "ནང་བསྟན་དཔེ་ཚོགས་ལྟེ་གནས།"
+          },
+          {
+            "@language": "zh",
+            "@value": "佛教数字资源中心（BDRC）"
+          }
+        ]
+      },
+      {
+        "requested_url": "https://iiif.bdrc.io/bdr:I4CZ75335::I4CZ753350106.jpg/full/max/0/default.jpg",
+        "effective_url": "https://iiif.bdrc.io/bdr:I4CZ75335::I4CZ753350106.jpg/full/max/0/default.jpg",
+        "status": 200,
+        "bytes": 336038,
+        "sha256": "473f692790516847b94af452f8884aac4a2de01334a271fd38e878b53d6c3303",
+        "file": "hemis-He78.04-ngi-60b-image0106.jpg",
+        "width": 2550,
+        "height": 852,
+        "canvas": "https://iiifpres.bdrc.io/v:bdr:I4CZ75335/canvas/I4CZ753350106.jpg",
+        "labels": [
+          {
+            "@language": "en",
+            "@value": "60b"
+          },
+          {
+            "@language": "en",
+            "@value": "img. 106"
+          },
+          {
+            "@language": "bo-x-ewts",
+            "@value": "60ba/"
+          },
+          {
+            "@language": "bo-x-ewts",
+            "@value": "par grangs _106"
+          }
+        ],
+        "rights": "http://rightsstatements.org/vocab/InC/1.0/",
+        "attribution": [
+          {
+            "@language": "en",
+            "@value": "Buddhist Digital Resource Center"
+          },
+          {
+            "@language": "bo",
+            "@value": "ནང་བསྟན་དཔེ་ཚོགས་ལྟེ་གནས།"
+          },
+          {
+            "@language": "zh",
+            "@value": "佛教数字资源中心（BDRC）"
+          }
+        ]
+      }
+    ],
+    "boundary_scope": {
+      "en": "Opening title at 54a.3; closing title at 60a.8–60b.1, followed by the next work later on 60b.1. No separate translator/reviser colophon observed at this boundary. Selected passages only.",
+      "sv": "Inledningstitel vid 54a.3; avslutningstitel vid 60a.8–60b.1, följd av nästa verk senare på 60b.1. Ingen separat översättar-/revisionskolofon observerades vid denna gräns. Endast utvalda ställen."
+    },
+    "ocr_locator_context": {
+      "file": "hemis-He78.04-ocr-locator-context.txt",
+      "sha256": "5e32284f840c8d5cf699e91e872cca13a3bc65ec2da6a9b9b71dce97633c65fe",
+      "bytes": 18705,
+      "first_source_line_1based": 699,
+      "last_source_line_1based": 817,
+      "first_source_byte_offset_0based": 105217,
+      "exclusive_last_source_byte_offset_0based": 123922
+    },
+    "numerical_scope": {
+      "en": "Four selected total or day-ratio passages were checked. The last class’s ratio, divine lifespan, units and total were checked together; the other two matching calculations in the earlier Degé table are not newly claimed as fully reviewed Hemis calculations.",
+      "sv": "Fyra utvalda total- eller dygnsrelationställen kontrollerades. Den sista klassens dygnsrelation, gudomliga livslängd, enheter och totalsumma kontrollerades tillsammans; de två övriga överensstämmande beräkningarna i den tidigare Degétabellen påstås inte vara nya fullständigt granskade Hemisberäkningar."
+    }
+  },
+  "phukdrak": {
+    "identity": {
+      "collection": "Phugbrag Kanjur",
+      "display_name": "Phukdrak",
+      "siglum": "F",
+      "instance": "MW1KG13607",
+      "volume": 65,
+      "volume_name": "mdo sde na",
+      "image_group": "I1KG14075",
+      "catalogue_entry": "F132",
+      "rkts": "333",
+      "cat": "K",
+      "catalogue_range": "317b8–323b5"
+    },
+    "source_files": [
+      {
+        "requested_url": "https://www.rkts.org/data/collections/F/F.xml",
+        "effective_url": "https://www.rkts.org/data/collections/F/F.xml",
+        "status": 200,
+        "bytes": 213396,
+        "sha256": "7a21cf435012c3f901aa5437e5ada0cb441758c5b559c36b362bde83e9e6389d",
+        "file": "phukdrak-F-catalogue.xml"
+      },
+      {
+        "requested_url": "https://www.rkts.org/data/collections/F/MW1KG13607/1KG14075.json",
+        "effective_url": "https://www.rkts.org/data/collections/F/MW1KG13607/1KG14075.json",
+        "status": 200,
+        "bytes": 66104,
+        "sha256": "0007865e8bdf86f82613d15f1621ee11481b1407e475f2f87424d4fce93ae707",
+        "file": "phukdrak-F-MW1KG13607-1KG14075-map.json"
+      },
+      {
+        "requested_url": "https://www.rkts.org/data/etexts/1F/065.txt",
+        "effective_url": "https://www.rkts.org/data/etexts/1F/065.txt",
+        "status": 200,
+        "bytes": 994030,
+        "sha256": "0ac8be6745c492965d246f392f00af4ac4aa5c6df65feb6b47f1d30418b9e11e",
+        "file": "phukdrak-1F-065-raw-ocr.txt"
+      },
+      {
+        "requested_url": "https://iiifpres.bdrc.io/vo:bdr:I1KG14075/manifest",
+        "effective_url": "https://iiifpres.bdrc.io/vo:bdr:I1KG14075/manifest",
+        "status": 200,
+        "bytes": 660959,
+        "sha256": "543059df36b609f56ecb1b14397b24074cb071a5c04b59a10b446ca297a2b061",
+        "file": "phukdrak-I1KG14075-manifest.json",
+        "folio": null
+      }
+    ],
+    "images": [
+      {
+        "requested_url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750632.jpg/full/max/0/default.jpg",
+        "effective_url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750632.jpg/full/max/0/default.jpg",
+        "status": 200,
+        "bytes": 166549,
+        "sha256": "b04865242ac699182ae4a4a061e50601567ddb430b9efe7fc0e306b77b505311",
+        "file": "phukdrak-F132-na-317b.jpg",
+        "width": 1500,
+        "height": 550,
+        "folio": "317b"
+      },
+      {
+        "requested_url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750633.jpg/full/max/0/default.jpg",
+        "effective_url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750633.jpg/full/max/0/default.jpg",
+        "status": 200,
+        "bytes": 148195,
+        "sha256": "de70ca19aa9b90b731f38d72be48cf8a9d333b51494a5106296e40c2796d0e52",
+        "file": "phukdrak-F132-na-318a.jpg",
+        "width": 1500,
+        "height": 511,
+        "folio": "318a"
+      },
+      {
+        "requested_url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750634.jpg/full/max/0/default.jpg",
+        "effective_url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750634.jpg/full/max/0/default.jpg",
+        "status": 200,
+        "bytes": 152650,
+        "sha256": "9a81bdc5da86190b8261cd0e7cc7819532f19ded82b262e42d57f78bd9c8fb89",
+        "file": "phukdrak-F132-na-318b.jpg",
+        "width": 1500,
+        "height": 550,
+        "folio": "318b"
+      },
+      {
+        "requested_url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750640.jpg/full/max/0/default.jpg",
+        "effective_url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750640.jpg/full/max/0/default.jpg",
+        "status": 200,
+        "bytes": 163300,
+        "sha256": "314ebb27f2d5e76acd0b56f4dd458bbae883c42c49b7d3635288b8b68549d226",
+        "file": "phukdrak-F132-na-321b.jpg",
+        "width": 1500,
+        "height": 550,
+        "folio": "321b"
+      },
+      {
+        "requested_url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750641.jpg/full/max/0/default.jpg",
+        "effective_url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750641.jpg/full/max/0/default.jpg",
+        "status": 200,
+        "bytes": 159965,
+        "sha256": "f483bf2bfc00a087a71ca6d02674372c6c48bce0e64366ca5dfb5a17f4e166be",
+        "file": "phukdrak-F132-na-322a.jpg",
+        "width": 1500,
+        "height": 536,
+        "folio": "322a"
+      },
+      {
+        "requested_url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750642.jpg/full/max/0/default.jpg",
+        "effective_url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750642.jpg/full/max/0/default.jpg",
+        "status": 200,
+        "bytes": 165198,
+        "sha256": "f42b2dccd3405780066f25400484e7ca632110818193032c813527cc91702deb",
+        "file": "phukdrak-F132-na-322b.jpg",
+        "width": 1500,
+        "height": 550,
+        "folio": "322b"
+      },
+      {
+        "requested_url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750643.jpg/full/max/0/default.jpg",
+        "effective_url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750643.jpg/full/max/0/default.jpg",
+        "status": 200,
+        "bytes": 158244,
+        "sha256": "f7fec4ae3261fe773420979d9f46c47ff72042e8cff8afbf607221c15c8712a9",
+        "file": "phukdrak-F132-na-323a.jpg",
+        "width": 1500,
+        "height": 532,
+        "folio": "323a"
+      },
+      {
+        "requested_url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750644.jpg/full/max/0/default.jpg",
+        "effective_url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750644.jpg/full/max/0/default.jpg",
+        "status": 200,
+        "bytes": 162102,
+        "sha256": "9a543cf61abca6f6e920a61b6ab322029b7d05995df8ffbe1632442a69ff65c3",
+        "file": "phukdrak-F132-na-323b.jpg",
+        "width": 1500,
+        "height": 550,
+        "folio": "323b"
+      }
+    ],
+    "boundary_scope": {
+      "en": "Opening title at 317b.8; closing title at 323b.4 and colophon through 323b.5; next title begins at 323b.6. Selected passages only.",
+      "sv": "Inledningstitel vid 317b.8; avslutningstitel vid 323b.4 och kolofon till 323b.5; nästa titel börjar vid 323b.6. Endast utvalda ställen."
+    },
+    "ocr_locator_excerpt": {
+      "source_url": "https://www.rkts.org/data/etexts/1F/065.txt",
+      "source_file": "phukdrak-1F-065-raw-ocr.txt",
+      "source_sha256": "0ac8be6745c492965d246f392f00af4ac4aa5c6df65feb6b47f1d30418b9e11e",
+      "excerpt_file": "phukdrak-F132-ocr-complete-excerpt.txt",
+      "excerpt_sha256": "7f21d35cb882a1858e3564646b92b645695b270aa79f2d1da24088d4fa1a4623",
+      "excerpt_bytes": 17203,
+      "source_lines_inclusive": [
+        5007,
+        5100
+      ],
+      "source_line_count": 94,
+      "first_source_marker": "317b8",
+      "last_source_marker": "323b5",
+      "source_byte_start": 869506,
+      "source_byte_end_exclusive": 886709
+    },
+    "numerical_comparison": [
+      {
+        "id": "four-great-kings",
+        "day_locus": "321b.3–4",
+        "lifespan_locus": "321b.4–5",
+        "total_locus": "321b.5",
+        "human_years_per_divine_day": 50,
+        "divine_years": 500,
+        "stated_total": 900000,
+        "total_components": [
+          {
+            "coefficient": 9000,
+            "unit": 100
+          }
+        ],
+        "total_phrase_wylie": "lo brgya phrag dgu stong",
+        "regions": [
+          "phukdrak-F132-na-321b-line5-four-kings-total.jpg"
+        ],
+        "days_per_divine_year": 360,
+        "computed_product": 9000000,
+        "arithmetic_agrees": false
+      },
+      {
+        "id": "thirty-three",
+        "day_locus": "321b.7–8",
+        "lifespan_locus": "322a.1",
+        "total_locus": "322a.1–2",
+        "human_years_per_divine_day": 100,
+        "divine_years": 1000,
+        "stated_total": 36000000,
+        "total_components": [
+          {
+            "coefficient": 3,
+            "unit": 10000000
+          },
+          {
+            "coefficient": 60000,
+            "unit": 100
+          }
+        ],
+        "total_phrase_wylie_by_line": [
+          {
+            "locus": "322a.1",
+            "text": "lo bye ba"
+          },
+          {
+            "locus": "322a.2",
+            "text": "phrag gsum la / lo brgya phrag stong drug bcu"
+          }
+        ],
+        "regions": [
+          "phukdrak-F132-na-322a-line2-thirty-three-total.jpg"
+        ],
+        "days_per_divine_year": 360,
+        "computed_product": 36000000,
+        "arithmetic_agrees": true
+      },
+      {
+        "id": "yama",
+        "day_locus": "322a.4",
+        "lifespan_locus": "322a.5",
+        "total_locus": "322a.6",
+        "human_years_per_divine_day": 200,
+        "divine_years": 2000,
+        "stated_total": 140014000,
+        "total_components": [
+          {
+            "coefficient": 14,
+            "unit": 10000000
+          },
+          {
+            "coefficient": 14,
+            "unit": 1000
+          }
+        ],
+        "total_phrase_wylie": "lo bye ba phrag bcu bzhi dang / lo stong phrag bcu bzhi",
+        "regions": [
+          "phukdrak-F132-na-322a-line6-yama-total.jpg"
+        ],
+        "days_per_divine_year": 360,
+        "computed_product": 144000000,
+        "arithmetic_agrees": false
+      },
+      {
+        "id": "tusita",
+        "day_locus": "322a.8–322b.1",
+        "lifespan_locus": "322b.2",
+        "total_locus": "322b.2",
+        "human_years_per_divine_day": 400,
+        "divine_years": 4000,
+        "stated_total": 570006000,
+        "total_components": [
+          {
+            "coefficient": 57,
+            "unit": 10000000
+          },
+          {
+            "coefficient": 60,
+            "unit": 100
+          }
+        ],
+        "total_phrase_wylie": "lo bye ba phrag lnga bcu rtsa bdun dang / lo brgya phrag drug bcu",
+        "regions": [
+          "phukdrak-F132-na-322b-line2-tusita-total.jpg"
+        ],
+        "days_per_divine_year": 360,
+        "computed_product": 576000000,
+        "arithmetic_agrees": false
+      },
+      {
+        "id": "nirmanarati",
+        "day_locus": "322b.5",
+        "lifespan_locus": "322b.6",
+        "total_locus": "322b.7",
+        "human_years_per_divine_day": 800,
+        "divine_years": 8000,
+        "stated_total": 23004000000,
+        "total_components": [
+          {
+            "coefficient": 2300,
+            "unit": 10000000
+          },
+          {
+            "coefficient": 40000,
+            "unit": 100
+          }
+        ],
+        "total_phrase_wylie": "lo bye ba phrag nyis stong sum brgya dang / lo brgya phrag stong bzhi bcu",
+        "regions": [
+          "phukdrak-F132-na-322b-line7-nirmanarati-total.jpg"
+        ],
+        "days_per_divine_year": 360,
+        "computed_product": 2304000000,
+        "arithmetic_agrees": false
+      },
+      {
+        "id": "paranirmitavasavartin",
+        "day_locus": "323a.1–2",
+        "lifespan_locus": "323a.3",
+        "total_locus": "323a.3–4",
+        "human_years_per_divine_day": 16000,
+        "divine_years": 16000,
+        "stated_total": 9216000000,
+        "total_components": [
+          {
+            "coefficient": 921,
+            "unit": 10000000
+          },
+          {
+            "coefficient": 60000,
+            "unit": 100
+          }
+        ],
+        "day_phrase_wylie_by_line": [
+          {
+            "locus": "323a.1",
+            "text": "lo stong phrag bcu"
+          },
+          {
+            "locus": "323a.2",
+            "text": "drug la"
+          }
+        ],
+        "lifespan_phrase_wylie": "lo khri drug stong",
+        "total_second_term_wylie": "lo brgya phrag stong drug bcu",
+        "regions": [
+          "phukdrak-F132-na-323a-line1-highest-day-start.jpg",
+          "phukdrak-F132-na-323a-line2-highest-day-continuation.jpg",
+          "phukdrak-F132-na-323a-lines3-4-highest-lifespan-total.jpg"
+        ],
+        "days_per_divine_year": 360,
+        "computed_product": 92160000000,
+        "arithmetic_agrees": false
+      }
+    ],
+    "numerical_scope": {
+      "en": "Both inputs and the stated totals of the six selected calculations were read in the images. Five products disagree with the stated total; the Thirty-three calculation agrees. This numerical pass is not a full-discourse collation. The highest total is recorded by its inspected numerical units, without claiming a complete diplomatic transcription of that phrase.",
+      "sv": "Båda ingångsvärdena och de angivna totalsummorna i de sex utvalda beräkningarna lästes i bilderna. Fem produkter skiljer sig från den angivna summan; beräkningen för de trettiotre stämmer. Denna siffergranskning är inte en fullständig kollation av sūtran. Den högsta totalsumman registreras genom sina granskade talenheter utan anspråk på en fullständig diplomatisk transkription av frasen."
+    }
+  },
+  "selected_readings": [
+    {
+      "id": "HE-highest-day",
+      "witness": "He78.04",
+      "locus": "ngi 59b.4",
+      "reading": "lo stong phrag bcu drug la",
+      "evidence_role": "selected-original-image-reading",
+      "numeric_value": 16000,
+      "note": {
+        "en": "A third attested day ratio, distinct from Degé 60,000 and Stok 1,600.",
+        "sv": "Ett tredje belagt antal år per dygn, skilt från Degés 60 000 och Stoks 1 600."
+      }
+    },
+    {
+      "id": "F-highest-day",
+      "witness": "F132",
+      "locus": "na 323a.1–2",
+      "reading": "lo stong phrag bcu / drug la",
+      "evidence_role": "selected-original-image-reading",
+      "numeric_value": 16000
+    },
+    {
+      "id": "HE-four-kings-total",
+      "witness": "He78.04",
+      "locus": "ngi 58a.6",
+      "reading": "lo brgya phrag dgu stong",
+      "evidence_role": "selected-original-image-reading",
+      "numeric_value": 900000
+    },
+    {
+      "id": "HE-yama-total",
+      "witness": "He78.04",
+      "locus": "ngi 58b.7",
+      "reading": "lo bye ba phrag bcu bzhi dang / lo stong phrag bcu yod do",
+      "evidence_role": "selected-original-image-reading",
+      "numeric_value": 140010000,
+      "note": {
+        "en": "The final term has ten thousands, without bzhi after bcu. Degé, Stok and the selected Phukdrak passage have fourteen thousands.",
+        "sv": "Den sista termen har tio tusental, utan bzhi efter bcu. Degé, Stok och det utvalda Phukdrakstället har fjorton tusental."
+      }
+    },
+    {
+      "id": "HE-nirmanarati-total",
+      "witness": "He78.04",
+      "locus": "ngi 59b.1–2",
+      "reading": "lo bye ba phrag nyis stong sum brgya dang / lo brgya phrag stong bzhi / bcu",
+      "evidence_role": "selected-original-image-reading",
+      "numeric_value": 23004000000
+    },
+    {
+      "id": "F-tusita-total",
+      "witness": "F132",
+      "locus": "na 322b.2",
+      "reading": "lo bye ba phrag lnga bcu rtsa bdun dang / lo brgya phrag drug bcu",
+      "evidence_role": "selected-original-image-reading",
+      "numeric_value": 570006000,
+      "note": {
+        "en": "No stong appears in the second term. This is fifty-seven ten-millions plus sixty hundreds, not the Degé total 576,000,000.",
+        "sv": "Inget stong förekommer i den andra termen. Detta är femtiosju tiomiljonstal plus sextio hundratal, inte Degés summa 576 000 000."
+      }
+    },
+    {
+      "id": "HE-calendar-opening",
+      "witness": "He78.04",
+      "locus": "ngi 54b.1",
+      "reading": "dgung zlar",
+      "evidence_role": "selected-original-image-reading",
+      "note": {
+        "en": "Provisional diplomatic reading; no exact calendar period is inferred.",
+        "sv": "Preliminär diplomatisk läsning; ingen exakt kalenderperiod härleds."
+      }
+    },
+    {
+      "id": "HE-calendar-closing",
+      "witness": "He78.04",
+      "locus": "ngi 60a.4",
+      "reading": "dgu zla re re",
+      "evidence_role": "selected-original-image-reading",
+      "note": {
+        "en": "Qualified reading: a final -ng is not securely visible. Do not silently normalize to dgung zla.",
+        "sv": "Läsning med förbehåll: ett slut-ng är inte säkert synligt. Normalisera inte tyst till dgung zla."
+      }
+    },
+    {
+      "id": "HE-cho-phrul-opening",
+      "witness": "He78.04",
+      "locus": "ngi 54b.3–4",
+      "reading": "cho 'phrul gyi phyogs",
+      "evidence_role": "selected-original-image-reading"
+    },
+    {
+      "id": "HE-cho-phrul-closing",
+      "witness": "He78.04",
+      "locus": "ngi 60a.2–3",
+      "reading": "cho 'phrul gyi / la yang",
+      "evidence_role": "selected-original-image-reading",
+      "note": {
+        "en": "No phyogs is visible between the two lines; the missing word is not supplied from another repetition.",
+        "sv": "Inget phyogs är synligt mellan de två raderna; det saknade ordet tillförs inte från en annan upprepning."
+      }
+    },
+    {
+      "id": "F-calendar-opening",
+      "witness": "F132",
+      "locus": "na 318a.5",
+      "reading": "dgung zlar",
+      "evidence_role": "selected-original-image-reading"
+    },
+    {
+      "id": "F-calendar-closing",
+      "witness": "F132",
+      "locus": "na 323a.8",
+      "reading": "dgung zla re rer",
+      "evidence_role": "selected-original-image-reading"
+    },
+    {
+      "id": "F-cho-phrul-opening",
+      "witness": "F132",
+      "locus": "na 318a.7–8",
+      "reading": "cho 'phrul gyi phyogs",
+      "evidence_role": "selected-original-image-reading"
+    },
+    {
+      "id": "F-cho-phrul-closing",
+      "witness": "F132",
+      "locus": "na 323a.7",
+      "reading": "cho 'phrul gyi phyogs",
+      "evidence_role": "selected-original-image-reading"
+    },
+    {
+      "id": "F-title-opening",
+      "witness": "F132",
+      "locus": "na 317b.8",
+      "reading": "gnas mchog",
+      "evidence_role": "selected-original-image-reading"
+    },
+    {
+      "id": "F-title-closing",
+      "witness": "F132",
+      "locus": "na 323b.4",
+      "reading": "gnas 'jog",
+      "evidence_role": "selected-original-image-reading",
+      "note": {
+        "en": "The opening/closing title difference is separate from the Kapila/Vasiṣṭha transition in the previously reviewed narrative.",
+        "sv": "Skillnaden mellan inlednings- och avslutningstiteln är skild från övergången Kapila/Vasiṣṭha i den tidigare granskade berättelsen."
+      }
+    }
+  ],
+  "highest_class_arithmetic": {
+    "witnesses": [
+      "He78.04",
+      "F132"
+    ],
+    "human_years_per_divine_day": 16000,
+    "days_per_month": 30,
+    "months_per_year": 12,
+    "divine_years": 16000,
+    "calculated_product": 92160000000,
+    "stated_human_year_total": 9216000000,
+    "loci": {
+      "He78.04": "59b.4–7",
+      "F132": "323a.1–4"
+    },
+    "assessment": {
+      "en": "Both source inputs and the stated total were read in the selected original images. The calculation is a check, not an emended manuscript reading.",
+      "sv": "Både källornas ingångsvärden och den angivna totalsumman lästes i de utvalda originalbilderna. Beräkningen är en kontroll, inte en rättad manuskriptläsning."
+    }
+  },
+  "comparative_edition": {
+    "identity": {
+      "siglum": "A",
+      "collection": "Pedurma Kanjur",
+      "instance": "MW1PD96682",
+      "reproduction": "W1PD96682",
+      "image_group": "I1PD96855",
+      "volume": 72,
+      "volume_name": "mdo sde sa"
+    },
+    "bibliographic_source": {
+      "url": "https://84000.co/translation/toh333",
+      "reference": "b.1.2",
+      "pdf_url": "https://api.84000.co/storage/v1/object/public/assets/pdf/toh333.pdf",
+      "pdf_page": 22,
+      "printed_pages": [
+        757,
+        767
+      ],
+      "publisher": "China Tibetology Publishing House",
+      "place": "Beijing",
+      "publication_years": "2006–2009"
+    },
+    "manifest": {
+      "url": "https://iiifpres.bdrc.io/vo:bdr:I1PD96855/manifest",
+      "http_status": 200,
+      "sha256": "604806c04f782ca19cd484d1876be0f55296d967238e9193665b66195de86c6a",
+      "canvas_count": 41,
+      "exposed_image_number_ranges": [
+        [
+          3,
+          22
+        ],
+        [
+          959,
+          978
+        ]
+      ],
+      "copyright_placeholder_canvas": "https://iiifpres.bdrc.io/v:bdr:I1PD96855/canvas/static::error-copyright",
+      "rights": "http://rightsstatements.org/vocab/InC/1.0/"
+    },
+    "apparatus_read": false,
+    "sigla_key_read": false,
+    "printed_page_image_offset_established": false,
+    "scope": {
+      "en": "The bibliography and actual public restriction were checked. No withheld page, primary variant apparatus or sigla key was read. The separate 84000 calendar hypotheses and numerical notes are not new independent manuscript evidence.",
+      "sv": "Bibliografin och den faktiska offentliga begränsningen kontrollerades. Ingen undanhållen sida, primär variantapparat eller siglanyckel lästes. 84000:s separata kalenderhypoteser och siffernoter är inte nya självständiga manuskriptbelägg."
+    },
+    "source_assets": [
+      {
+        "file": "84000-toh333-response.html",
+        "bytes": 624987,
+        "sha256": "938ccde1ed3bb6e6f6190a1956c478c50ed4fbe6e14dc990527f98408c1900e4"
+      },
+      {
+        "file": "84000-toh333.pdf",
+        "bytes": 378551,
+        "sha256": "52c0f0cdde31dba28fc1a77798c813c8b4ba435c653bdf6b2d1b750b756cb1f1"
+      },
+      {
+        "file": "84000-toh333.md",
+        "bytes": 57507,
+        "sha256": "4c6fd8be8271bf4300e0c4d51a8ea0a73e3786a6fad32ae117aee938da60620f"
+      },
+      {
+        "file": "rkts-A-cached-collection-record.json",
+        "bytes": 16251,
+        "sha256": "258c3e44765cbe26288e7abde119ddef7e3029e72b961bdf1c7d0d861517ee1f"
+      },
+      {
+        "file": "bdrc-MW1PD96682-metadata.json",
+        "bytes": 22445,
+        "sha256": "e9136e3383a79b673fb3c161d94a4fa78f8cb635ddbc58504f7f81079d9be80d"
+      },
+      {
+        "file": "bdrc-W1PD96682-metadata.json",
+        "bytes": 11951,
+        "sha256": "8484152da5b0e8da3f432c3e24816cda42c72b18fc1e4c8967805b0e0928ec17"
+      },
+      {
+        "file": "bdrc-I1PD96855-manifest.json",
+        "bytes": 35680,
+        "sha256": "604806c04f782ca19cd484d1876be0f55296d967238e9193665b66195de86c6a"
+      },
+      {
+        "file": "bdrc-I1PD96855-copyright-notice.png",
+        "bytes": 20999,
+        "sha256": "7ee00f8873b08ac5351f48f32fdf269ca32285c6bfac1b9d5f1b15a774b636ac"
+      }
+    ]
+  },
+  "image_regions": [
+    {
+      "effective_url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750642.jpg/720,100,720,70/max/0/default.jpg",
+      "url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750642.jpg/720,100,720,70/max/0/default.jpg",
+      "status": 200,
+      "bytes": 12294,
+      "sha256": "35d643b02f9daf9dbf396a206a4dc8f9cff2dfe4fe77d3fc67d45b724a762387",
+      "file": "phukdrak-F132-na-322b-line2-tusita-total.jpg",
+      "folio": "322b",
+      "region_xywh": [
+        720,
+        100,
+        720,
+        70
+      ],
+      "dimensions": [
+        720,
+        70
+      ]
+    },
+    {
+      "effective_url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750642.jpg/105,330,650,65/max/0/default.jpg",
+      "url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750642.jpg/105,330,650,65/max/0/default.jpg",
+      "status": 200,
+      "bytes": 10629,
+      "sha256": "3b02c4047ec8785e5eb4fb882b7d5f9083dcde1394c881b7ccc63b8554fa14b7",
+      "file": "phukdrak-F132-na-322b-line7-nirmanarati-total.jpg",
+      "folio": "322b",
+      "region_xywh": [
+        105,
+        330,
+        650,
+        65
+      ],
+      "dimensions": [
+        650,
+        65
+      ]
+    },
+    {
+      "effective_url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750643.jpg/1000,105,445,100/max/0/default.jpg",
+      "url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750643.jpg/1000,105,445,100/max/0/default.jpg",
+      "status": 200,
+      "bytes": 10920,
+      "sha256": "5793eb7ba87353057d1d6babcca29543b6d44407f61d99b19cea13fe27c2a96d",
+      "file": "phukdrak-F132-na-323a-line1-highest-day-start.jpg",
+      "folio": "323a",
+      "region_xywh": [
+        1000,
+        105,
+        445,
+        100
+      ],
+      "dimensions": [
+        445,
+        100
+      ]
+    },
+    {
+      "effective_url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750643.jpg/100,145,520,70/max/0/default.jpg",
+      "url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750643.jpg/100,145,520,70/max/0/default.jpg",
+      "status": 200,
+      "bytes": 11326,
+      "sha256": "e2a8f435e4b600a751c24b74b317423093af5e33fa29b5900d829b4854bad70a",
+      "file": "phukdrak-F132-na-323a-line2-highest-day-continuation.jpg",
+      "folio": "323a",
+      "region_xywh": [
+        100,
+        145,
+        520,
+        70
+      ],
+      "dimensions": [
+        520,
+        70
+      ]
+    },
+    {
+      "effective_url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750643.jpg/100,192,1325,110/max/0/default.jpg",
+      "url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750643.jpg/100,192,1325,110/max/0/default.jpg",
+      "status": 200,
+      "bytes": 38493,
+      "sha256": "6003f1595fd65aac4e7d865e44354f57486a6f9846b5754d0d6eaa0c14868694",
+      "file": "phukdrak-F132-na-323a-lines3-4-highest-lifespan-total.jpg",
+      "folio": "323a",
+      "region_xywh": [
+        100,
+        192,
+        1325,
+        110
+      ],
+      "dimensions": [
+        1325,
+        110
+      ]
+    },
+    {
+      "effective_url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750632.jpg/1040,345,400,85/max/0/default.jpg",
+      "url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750632.jpg/1040,345,400,85/max/0/default.jpg",
+      "status": 200,
+      "bytes": 6395,
+      "sha256": "f2777e94b06f09794a2ec7a8e1508e5df509a75748e7e71cf7df0104d3ffe226",
+      "file": "phukdrak-F132-na-317b-line8-opening-title.jpg",
+      "folio": "317b",
+      "region_xywh": [
+        1040,
+        345,
+        400,
+        85
+      ],
+      "dimensions": [
+        400,
+        85
+      ]
+    },
+    {
+      "effective_url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750633.jpg/975,270,440,70/max/0/default.jpg",
+      "url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750633.jpg/975,270,440,70/max/0/default.jpg",
+      "status": 200,
+      "bytes": 7853,
+      "sha256": "a7da4f1c4949377974b173e5f1c14fe0d8fca49114bb9ea6c9ecb117ba1fc6ad",
+      "file": "phukdrak-F132-na-318a-line5-calendar.jpg",
+      "folio": "318a",
+      "region_xywh": [
+        975,
+        270,
+        440,
+        70
+      ],
+      "dimensions": [
+        440,
+        70
+      ]
+    },
+    {
+      "effective_url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750633.jpg/925,355,490,80/max/0/default.jpg",
+      "url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750633.jpg/925,355,490,80/max/0/default.jpg",
+      "status": 200,
+      "bytes": 9283,
+      "sha256": "ea970e90d61f272c1d095f06d804ba55c4383d95c09c127beefd8b63e24edab8",
+      "file": "phukdrak-F132-na-318a-line7-calendar-exhortation.jpg",
+      "folio": "318a",
+      "region_xywh": [
+        925,
+        355,
+        490,
+        80
+      ],
+      "dimensions": [
+        490,
+        80
+      ]
+    },
+    {
+      "effective_url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750643.jpg/965,420,460,80/max/0/default.jpg",
+      "url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750643.jpg/965,420,460,80/max/0/default.jpg",
+      "status": 200,
+      "bytes": 7359,
+      "sha256": "cbf7273fb51f0746bdde9b14c340c27ce8e6db251701930f196acb0fbe84ce77",
+      "file": "phukdrak-F132-na-323a-line8-calendar.jpg",
+      "folio": "323a",
+      "region_xywh": [
+        965,
+        420,
+        460,
+        80
+      ],
+      "dimensions": [
+        460,
+        80
+      ]
+    },
+    {
+      "effective_url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750643.jpg/365,363,570,75/max/0/default.jpg",
+      "url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750643.jpg/365,363,570,75/max/0/default.jpg",
+      "status": 200,
+      "bytes": 11355,
+      "sha256": "c03026703ca176a98ade7b40a6b8ddc99e9f57fd4b9f4b367d98ed22568c21d1",
+      "file": "phukdrak-F132-na-323a-line7-calendar-exhortation.jpg",
+      "folio": "323a",
+      "region_xywh": [
+        365,
+        363,
+        570,
+        75
+      ],
+      "dimensions": [
+        570,
+        75
+      ]
+    },
+    {
+      "effective_url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750644.jpg/1070,190,360,70/max/0/default.jpg",
+      "url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750644.jpg/1070,190,360,70/max/0/default.jpg",
+      "status": 200,
+      "bytes": 7258,
+      "sha256": "53b81a097ceac8dbffabee484ec84b725bc37914ae0c1a4a027fdb6d32f2fdda",
+      "file": "phukdrak-F132-na-323b-line4-closing-title.jpg",
+      "folio": "323b",
+      "region_xywh": [
+        1070,
+        190,
+        360,
+        70
+      ],
+      "dimensions": [
+        360,
+        70
+      ]
+    },
+    {
+      "effective_url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750644.jpg/100,235,1340,95/max/0/default.jpg",
+      "url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750644.jpg/100,235,1340,95/max/0/default.jpg",
+      "status": 200,
+      "bytes": 30757,
+      "sha256": "3947d635f713465d19a575dadc927acb3f24cb2a02fb748c168b8c54b8f8ea7e",
+      "file": "phukdrak-F132-na-323b-lines5-6-work-boundary.jpg",
+      "folio": "323b",
+      "region_xywh": [
+        100,
+        235,
+        1340,
+        95
+      ],
+      "dimensions": [
+        1340,
+        95
+      ]
+    },
+    {
+      "effective_url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750640.jpg/550,230,470,75/max/0/default.jpg",
+      "url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750640.jpg/550,230,470,75/max/0/default.jpg",
+      "status": 200,
+      "bytes": 9883,
+      "sha256": "d2b4dd284d7218ae05bc030f36bb675397071fa2f6f6cc72cb6d1e4811fc9c65",
+      "file": "phukdrak-F132-na-321b-line5-four-kings-total.jpg",
+      "folio": "321b",
+      "region_xywh": [
+        550,
+        230,
+        470,
+        75
+      ],
+      "dimensions": [
+        470,
+        75
+      ]
+    },
+    {
+      "effective_url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750641.jpg/325,330,545,70/max/0/default.jpg",
+      "url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750641.jpg/325,330,545,70/max/0/default.jpg",
+      "status": 200,
+      "bytes": 9368,
+      "sha256": "f7b15c76a0d2df11a13f5041fdb6092ccb669cc2e1dea14f3385c4f90d3ef6ef",
+      "file": "phukdrak-F132-na-322a-line6-yama-total.jpg",
+      "folio": "322a",
+      "region_xywh": [
+        325,
+        330,
+        545,
+        70
+      ],
+      "dimensions": [
+        545,
+        70
+      ]
+    },
+    {
+      "effective_url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750641.jpg/60,148,540,65/max/0/default.jpg",
+      "url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750641.jpg/60,148,540,65/max/0/default.jpg",
+      "status": 200,
+      "bytes": 9618,
+      "sha256": "0272adee40bd3bcfd397df2df34760e4b2f242e31b16103ad952141fc20e34e4",
+      "file": "phukdrak-F132-na-322a-line2-thirty-three-total.jpg",
+      "folio": "322a",
+      "region_xywh": [
+        60,
+        148,
+        540,
+        65
+      ],
+      "dimensions": [
+        540,
+        65
+      ]
+    },
+    {
+      "source_url": "https://iiif.bdrc.io/bdr:I4CZ75335::I4CZ753350105.jpg/1000,300,1000,130/max/0/default.jpg",
+      "status": 200,
+      "bytes": 30852,
+      "sha256": "da9369ba349e37e080a90d7100714e0523c05482af38b1dd59c7c09e0f5a2b65",
+      "region": "1000,300,1000,130"
+    },
+    {
+      "source_url": "https://iiif.bdrc.io/bdr:I1KG14075::I1KG140750642.jpg/680,90,760,85/max/0/default.jpg",
+      "status": 200,
+      "bytes": 16511,
+      "sha256": "55302257364cbbd63672160c9ad79b7ecdb4847b11a5c603cdaf9a9e69899893",
+      "region": "680,90,760,85"
+    }
+  ],
+  "count_effect": {
+    "numbered_extracts": 81,
+    "pali_extracts": 55,
+    "chinese_extracts": 22,
+    "tibetan_extracts": 4,
+    "unique_context_records": 68,
+    "definition_and_usage_families": 16,
+    "pali_observance_occurrences": 197,
+    "counts_changed": false,
+    "new_complete_context_reviews": 0
+  },
+  "rights": {
+    "en": "Source images and full OCR volumes remain local. The publication contains locators, checksums and selected readings, with BDRC attribution and rights markers preserved. No withheld image was retrieved.",
+    "sv": "Källbilder och fullständiga OCR-volymer förblir lokala. Publiceringen innehåller lokaliseringar, kontrollsummor och utvalda läsningar med BDRC-attribution och rättighetsmarkeringar bevarade. Ingen undanhållen bild hämtades."
+  },
+  "limits": [
+    {
+      "en": "This is a bounded internal AI-assisted review, not independent specialist peer review or a complete collation of either manuscript.",
+      "sv": "Detta är en avgränsad intern AI-stödd granskning, inte oberoende sakkunniggranskning eller en fullständig kollation av något av manuskripten."
+    },
+    {
+      "en": "Raw OCR is a locator. A retained whole-file or excerpt checksum does not certify every line as read or accurately transcribed.",
+      "sv": "Rå OCR används för lokalisering. En bevarad kontrollsumma för en hel fil eller ett utdrag intygar inte att varje rad har lästs eller transkriberats korrekt."
+    },
+    {
+      "en": "Hemis OCR repeats material under 54a9–24 although the actual 54a image has eight lines. The duplicate electronic rows are not physical manuscript lines or additional attestations. No cause of the duplication is established.",
+      "sv": "Hemis OCR upprepar material under 54a9–24 trots att den faktiska 54a-bilden har åtta rader. De dubblerade elektroniska raderna är inte fysiska manuskriptrader eller ytterligare belägg. Dubbleringens orsak är inte fastställd."
+    },
+    {
+      "en": "The Hemis closing dgu zla reading remains qualified because a final -ng is not securely visible. Neither the spelling nor the local omission of phyogs determines an exact calendar period.",
+      "sv": "Hemis avslutande läsning dgu zla behåller sitt förbehåll eftersom ett slut-ng inte är säkert synligt. Varken stavningen eller den lokala utelämningen av phyogs fastställer en exakt kalenderperiod."
+    },
+    {
+      "en": "Arithmetic checks do not authorize silent emendation. Agreements and differences do not by themselves establish manuscript genealogy, historical priority or a lost Indian original.",
+      "sv": "Aritmetiska kontroller ger inte stöd för tysta texträttelser. Överensstämmelser och skillnader fastställer inte i sig manuskriptens släktskap, historiskt företräde eller en förlorad indisk förlaga."
+    },
+    {
+      "en": "The comparative edition’s pp. 757–767, variant apparatus and sigla key remain unread. The inspected manifest explicitly withholds the middle of the volume. This is an access limit, not evidence that variants are absent.",
+      "sv": "Den jämförande editionens s. 757–767, variantapparat och siglanyckel förblir olästa. Det granskade manifestet undanhåller uttryckligen volymens mittdel. Detta är en åtkomstbegränsning, inte ett belägg för frånvaro av varianter."
+    },
+    {
+      "en": "The additional selected readings do not add a complete-context review or a separate Indic recension. Historical layers, wider edition coverage and the exact calendar periods remain open.",
+      "sv": "De ytterligare utvalda läsningarna tillför ingen fullständig kontextgranskning eller separat indisk recension. Historiska skikt, bredare editionstäckning och exakta kalenderperioder förblir öppna."
+    }
+  ],
+  "propagation": {
+    "en": "The reader, research, sources, current Toh333 context record and source-context audit are updated. The existing ethical-purification finding RV-01 is unaffected by these bounded calendar and numerical variants; no doctrinal status or unrelated study is changed.",
+    "sv": "Läsarsidan, forskningen, källorna, den aktuella Toh333-kontextposten och källkontextöversikten uppdateras. Det befintliga fyndet RV-01 om etisk rening påverkas inte av dessa avgränsade kalender- och siffervarianter; ingen doktrinär status eller orelaterad studie ändras."
+  },
+  "final_review": {
+    "date": "2026-12-30",
+    "kind": "internal-ai-assisted-bounded-review",
+    "external_specialist_review": false,
+    "scope": {
+      "en": "Separate checks of Hemis readings, Phukdrak readings, apparatus-access claims and the resulting public synthesis. Exact source links and explicit limits are retained.",
+      "sv": "Separata kontroller av Hemisläsningar, Phukdrakläsningar, uppgifter om apparatåtkomst och den resulterande offentliga sammanställningen. Exakta källänkar och uttryckliga begränsningar bevaras."
+    }
+  }
+}
