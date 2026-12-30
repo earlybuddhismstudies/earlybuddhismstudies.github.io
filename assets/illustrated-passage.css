@@ -93,7 +93,7 @@ body figure.ebs-illustrated-passage > figcaption a {
     width: min(38%, 15rem);
   }
   body figure.ebs-illustrated-passage:not(.ebs-illustrated-passage--stacked) > .ebs-illustrated-passage__body > p {
-    margin: 0 0 1rem;
+    margin: 0 0 .85rem;
   }
   body figure.ebs-illustrated-passage:not(.ebs-illustrated-passage--stacked) > .ebs-illustrated-passage__body > p:last-child {
     margin-bottom: 0;
@@ -150,6 +150,14 @@ body figure.ebs-illustrated-passage figure.ebs-illustrated-passage__media > figc
   text-decoration-style: dotted;
   text-decoration-color: var(--ebs-link-dots, #a17a46);
 }
+/* The following prose shares the float on wider screens. In the stacked
+   layout it follows its image, preserving the original mobile reading order. */
+body figure.ebs-illustrated-passage > .ebs-illustrated-passage__body > p.ebs-illustrated-passage__continuation {
+  order: 2;
+  font: inherit;
+  color: inherit;
+  margin: 0;
+}
 body figure.ebs-illustrated-passage:has(figure.ebs-illustrated-passage__media) {
   margin-block-end: 1rem;
 }
@@ -161,6 +169,9 @@ body figure.ebs-illustrated-passage:has(figure.ebs-illustrated-passage__media) {
   }
   body figure.ebs-illustrated-passage.ebs-illustrated-passage--compact:not(.ebs-illustrated-passage--stacked) > .ebs-illustrated-passage__body > figure.ebs-illustrated-passage__media {
     width: min(38%, 15rem);
+  }
+  body figure.ebs-illustrated-passage:not(.ebs-illustrated-passage--stacked) > .ebs-illustrated-passage__body > p.ebs-illustrated-passage__continuation {
+    margin: 0 0 .85rem;
   }
   body figure.ebs-illustrated-passage:not(.ebs-illustrated-passage--stacked) > .ebs-illustrated-passage__body > p:last-child {
     margin-bottom: 0;

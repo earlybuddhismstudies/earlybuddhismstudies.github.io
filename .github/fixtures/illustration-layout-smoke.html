@@ -30,6 +30,7 @@ section { margin-bottom: 30px; }
 </figure>
 
 <p>This technical sample checks a compact illustration beside a short explanation. The image stays within the reading column. Its caption belongs immediately beneath the drawing, not beneath the surrounding text. On a narrow screen, the same material stacks in a readable order.</p>
+<p class="ebs-illustrated-passage__continuation">This next paragraph continues normally beside the image and its caption on a wider screen, then returns to full width. On a narrow screen it follows the caption without a forced blank gap.</p>
 </div>
 </figure>
 </section>
@@ -38,6 +39,13 @@ section { margin-bottom: 30px; }
 <figure class="ebs-illustrated-passage__media"><img class="ebs-illustrated-passage__image" src="/assets/lotus/anapanasati/rain.webp" width="1536" height="1024" alt="Rain illustration"><figcaption style="margin-top:48px !important">Deliberately detached credit.</figcaption></figure>
 <p>This test deliberately introduces a large caption gap. A correct geometry audit rejects the excessive distance from the illustration even when the image and the prose fit within the available width.</p>
 </div></figure>
+</section>
+<section id="fixture-cleared">
+<figure class="ebs-illustrated-passage"><div class="ebs-illustrated-passage__body">
+<figure class="ebs-illustrated-passage__media"><img class="ebs-illustrated-passage__image" src="/assets/lotus/anapanasati/rain.webp" width="1536" height="1024" alt="Rain illustration"><figcaption>Source credit for the drawing.</figcaption></figure>
+<p>A short preceding paragraph.</p>
+</div></figure>
+<p>This following paragraph should not be forced underneath the entire image.</p>
 </section>
 <section id="fixture-old">
 <div class="fixture-flow ana-prose-illustrated">

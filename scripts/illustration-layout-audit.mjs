@@ -150,10 +150,29 @@ export async function auditIllustrationLayout(options = {}) {
       error(figure, 'Shared wide-column illustration layout did not activate');
     }
     if (bodyRect.width < 558 && floated) error(figure, 'Narrow reading column must stack the illustration');
-    if (!floated && imageRect.top < Math.max(...paragraphs.map(p => rect(p).bottom)) - 2) {
+    const continuation = paragraphs.filter(p=>p.classList.contains('ebs-illustrated-passage__continuation'));
+    const introduction = paragraphs.filter(p=>!continuation.includes(p));
+    if (!floated && introduction.length && imageRect.top < Math.max(...introduction.map(p => rect(p).bottom)) - 2) {
       error(figure, 'Stacked illustrations must follow their related prose');
     }
-    if (floated) balance(figure, img, paragraphs, 'image/prose row');
+    if (!floated && continuation.some(p=>rect(p).top < captionRect.bottom-2)) {
+      error(figure, 'Stacked continuation must follow the image caption');
+    }
+    if (floated) {
+      const readingLine = parseFloat(getComputedStyle(paragraphs[0]).lineHeight) || 30;
+      for(let j=1;j<paragraphs.length;j++){
+        const prev=lines([paragraphs[j-1]]),next=lines([paragraphs[j]]);
+        if(prev.length&&next.length&&Math.min(...next.map(r=>r.top))-Math.max(...prev.map(r=>r.bottom))>readingLine*1.35)
+          error(figure,'Excessive gap between adjacent illustrated prose paragraphs');
+      }
+      const next=figure.nextElementSibling;
+      if(next?.matches('p:not([class],[lang],[role],[style],[hidden])')&&!figure.matches('.ebs-illustrated-passage--standalone')){
+        const before=lines(paragraphs),after=lines([next]);
+        if(before.length&&after.length&&Math.min(...after.map(r=>r.top))-Math.max(...before.map(r=>r.bottom))>readingLine*1.35)
+          error(figure,'Following prose unnecessarily clears the illustration; continue within the shared flow');
+      }
+      balance(figure, img, paragraphs, 'image/prose row');
+    }
     else result.figures.push({ id: label(figure), mode: 'stacked', readingWidth: Math.round(bodyRect.width) });
   }
   const proseFloats = flows.map(flow => ({ flow, figure: flow.querySelector(':scope > figure'),

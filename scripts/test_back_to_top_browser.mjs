@@ -102,6 +102,10 @@ try{
     assert.deepEqual(good.errors, [], 'Compact illustration fixture at ' + width + 'px: ' + JSON.stringify(good));
     const detached = await evaluate(illustrationAuditExpression({ selector: '#fixture-detached' }));
     assert.ok(detached.errors.some(message=>message.includes('Caption must stay directly below')), 'Geometry gate must reject detached captions: '+JSON.stringify(detached));
+    if(width>=768){
+      const cleared=await evaluate(illustrationAuditExpression({selector:'#fixture-cleared'}));
+      assert.ok(cleared.errors.some(message=>message.includes('Following prose unnecessarily clears')), 'Reject avoidable prose gaps: '+JSON.stringify(cleared));
+    }
     if (width === 1440) {
       const bad = await evaluate(illustrationAuditExpression({ selector: '#fixture-old' }));
       illustrationReports.push({ fixture: 'old-short-float', expectedRejection: true, ...bad });

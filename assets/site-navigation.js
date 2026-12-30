@@ -25,11 +25,23 @@ function ebsKeepIllustrationCaptions(root=document){
     const body=figure.querySelector(':scope > .ebs-illustrated-passage__body');
     const caption=figure.querySelector(':scope > figcaption');
     const image=body?.querySelector(':scope > img.ebs-illustrated-passage__image');
-    if(!body||!caption||!image)continue;
-    const media=document.createElement('figure');
-    media.className='ebs-illustrated-passage__media';
-    image.before(media);
-    media.append(image,caption);
+    if(!body)continue;
+    if(caption&&image){
+      const media=document.createElement('figure');
+      media.className='ebs-illustrated-passage__media';
+      image.before(media);
+      media.append(image,caption);
+    }
+    // Keep consecutive narrative paragraphs in the same float context.
+    // On narrow layouts CSS restores their position after the image/caption.
+    // Never cross headings, tables, quotations, or explicitly styled passages.
+    if(!body.querySelector(':scope > .ebs-illustrated-passage__media')||
+       figure.matches('.ebs-illustrated-passage--stacked,.ebs-illustrated-passage--standalone'))continue;
+    while(figure.nextElementSibling?.matches('p:not([class],[lang],[role],[style],[hidden])')){
+      const paragraph=figure.nextElementSibling;
+      paragraph.classList.add('ebs-illustrated-passage__continuation');
+      body.append(paragraph);
+    }
   }
 }
 function ebsMountIllustrationCaptions(){
@@ -38,7 +50,14 @@ function ebsMountIllustrationCaptions(){
     for(const record of records){
       const parent=record.target.closest?.('figure.ebs-illustrated-passage');
       if(parent)ebsKeepIllustrationCaptions(parent);
-      for(const node of record.addedNodes)if(node.nodeType===1)ebsKeepIllustrationCaptions(node);
+      for(const node of record.addedNodes)if(node.nodeType===1){
+        ebsKeepIllustrationCaptions(node);
+        if(node.matches('p')){
+          let previous=node.previousElementSibling;
+          while(previous?.matches('p:not([class],[lang],[role],[style],[hidden])'))previous=previous.previousElementSibling;
+          if(previous?.matches('figure.ebs-illustrated-passage'))ebsKeepIllustrationCaptions(previous);
+        }
+      }
     }
   }).observe(document.body,{childList:true,subtree:true});
 }
