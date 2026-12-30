@@ -1,42 +1,42 @@
 {
   "concept": "dhatu",
   "status": "partial",
-  "reviewed": "2026-12-27",
-  "scope": "Editorial synthesis of the existing EBS reader and textual records. No new full-discourse or independent parallel review; not a corpus-wide definition census.",
+  "reviewed": "2026-12-30",
+  "scope": "Targeted review of the eighteen-element enumeration and its conditional formulations, including Pāli, Chinese, Tibetan and accessible Sanskrit witnesses. Earlier MN 140 and SN 14.12 records retained; not a corpus-wide definition census.",
   "coverage": [
     {
       "tradition": "Pāli Nikāyas and early Khuddaka",
       "status": "partial",
-      "edition": "MN 140 and SN 14.12, preliminary EBS orientation",
-      "gaps": "Full discourse and lexical review remains pending.",
+      "edition": "MN 115:3–12; SN 14.1–10, 35.129, 41.2, plus existing MN 140 and SN 14.12",
+      "gaps": "Complete lexical census and remaining related formulations pending.",
       "evidence": "#dhatu-cov-0"
     },
     {
       "tradition": "Chinese Āgamas",
-      "status": "not-surveyed",
-      "edition": "None collated in this concept",
-      "gaps": "Independent parallel review pending.",
+      "status": "partial",
+      "edition": "MĀ 181; SĀ 451–455, 460, 569; T 776; identifiable T 1537 discourse quotation",
+      "gaps": "Full corpus-wide collation of other formulations pending.",
       "evidence": "#dhatu-cov-1"
     },
     {
       "tradition": "Sanskrit",
-      "status": "not-surveyed",
-      "edition": "None collated in this concept",
-      "gaps": "Independent parallel review pending.",
+      "status": "partial",
+      "edition": "Arthaviniścayasūtra 3, Samtani edition, complete list",
+      "gaps": "SF61 original and other fragment leads remain open; compilation is not independent proof of date.",
       "evidence": "#dhatu-cov-2"
     },
     {
       "tradition": "Tibetan",
-      "status": "not-surveyed",
-      "edition": "None collated in this concept",
-      "gaps": "Independent parallel review pending.",
+      "status": "partial",
+      "edition": "D 297 sha 298a–299a; D 4094 ju 29b–30b",
+      "gaps": "Short D 4092/D 4069 quotations and edition-level collation at list locus pending.",
       "evidence": "#dhatu-cov-3"
     },
     {
       "tradition": "Other early witnesses",
       "status": "not-surveyed",
-      "edition": "None collated in this concept",
-      "gaps": "Independent parallel review pending.",
+      "edition": "No independently aligned additional early-language witnesses established in this increment",
+      "gaps": "Further source identification pending.",
       "evidence": "#dhatu-cov-4"
     }
   ],
@@ -70,6 +70,90 @@
         {
           "label": "SN 14.12",
           "url": "https://suttacentral.net/sn14.12"
+        }
+      ]
+    },
+    {
+      "id": "def-eighteen-elements",
+      "kind": "classification",
+      "title": "Eighteen sensory elements",
+      "summary": "Six triads of internal base, external object and corresponding consciousness. Knowing and seeing these is named as skill in elements.",
+      "limits": "Not an ordered temporal sequence, nor the only enumeration of dhātu.",
+      "records": [
+        "eighteen-elements-map"
+      ],
+      "sources": [
+        {
+          "label": "MN 115:4",
+          "url": "https://suttacentral.net/mn115/pli/ms#4.2"
+        },
+        {
+          "label": "SN 14.1",
+          "url": "https://suttacentral.net/sn14.1/pli/ms#2.2"
+        },
+        {
+          "label": "MĀ 181",
+          "url": "https://suttacentral.net/ma181/lzh/sct"
+        },
+        {
+          "label": "SĀ 451",
+          "url": "https://suttacentral.net/sa451/lzh/sct"
+        },
+        {
+          "label": "Arv 3",
+          "url": "https://suttacentral.net/arv3"
+        }
+      ]
+    },
+    {
+      "id": "def-element-conditionality",
+      "kind": "functional",
+      "title": "Diversity of elements and conditioned experience",
+      "summary": "SN 14.2–5 relate internal elements to contact and feeling; SĀ 452–453 continue through craving. SN 14.7–10 and SĀ 454–455 give distinct motivational sequences.",
+      "limits": "Preserve source-specific directions and different treatment of contact, feeling, intention, desire and thought.",
+      "records": [
+        "eighteen-elements-map"
+      ],
+      "sources": [
+        {
+          "label": "SN 14.5",
+          "url": "https://suttacentral.net/sn14.5/pli/ms#1.2"
+        },
+        {
+          "label": "SN 14.9",
+          "url": "https://suttacentral.net/sn14.9/pli/ms#1.2"
+        },
+        {
+          "label": "SĀ 453",
+          "url": "https://suttacentral.net/sa453/lzh/sct"
+        },
+        {
+          "label": "SĀ 454",
+          "url": "https://suttacentral.net/sa454/lzh/sct"
+        },
+        {
+          "label": "SĀ 455",
+          "url": "https://suttacentral.net/sa455/lzh/sct"
+        }
+      ]
+    },
+    {
+      "id": "def-four-mental-elements",
+      "kind": "classification",
+      "title": "Four mental elements",
+      "summary": "Feeling, perception, formations and consciousness are additionally grouped as elements in MĀ 181, T 776, D 297 and the D 4094 and T 1537 quotations.",
+      "limits": "Absent in MN 115; distinct from the question of what constitutes name (nāma).",
+      "records": [
+        "eighteen-elements-map"
+      ],
+      "sources": [
+        {
+          "label": "MĀ 181",
+          "url": "https://suttacentral.net/ma181/lzh/sct"
+        },
+        {
+          "label": "D 297 sha 298b5",
+          "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/071_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A4.txt#L4757"
         }
       ]
     }

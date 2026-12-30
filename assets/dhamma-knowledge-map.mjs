@@ -43,7 +43,7 @@ const compactSearch=value=>normalizeSearch(value).replace(/[^\p{L}\p{N}]+/gu,"")
 export function filterOptions(index,query="",route="all"){
  const tokens=normalizeSearch(query).trim().split(/\s+/).filter(Boolean);
  const matches=values=>{const hay=normalizeSearch(values.join(" ")),compact=compactSearch(hay);return tokens.every(t=>hay.includes(t)||(compactSearch(t)&&compact.includes(compactSearch(t))))};
- const nvalues=n=>[n.id,n.term,n.label,n.definitionRefs];
+ const nvalues=n=>[n.id,n.term,n.label,n.definitionRefs,...(n.aliases||[])];
  const routes=[...index.routes.values()].filter(r=>{const s=index.sources.get(r.source);return matches([r.id,r.label,s.label,s.ref,...r.nodes.flatMap(id=>nvalues(index.nodes.get(id)))])}).map(r=>r.id);
  const current=index.routes.get(route);
  const candidates=current?current.nodes:[...index.nodes.keys()].sort((a,b)=>index.nodes.get(a).term.localeCompare(index.nodes.get(b).term));
@@ -180,7 +180,7 @@ export function mountMap(data,root=document){
  return {index,getState:()=>({...state})};
 }
 if(typeof document!=="undefined"&&document.getElementById("km-app")){
- fetch("/assets/dhamma-knowledge-map.json?v=ayatana-1",{credentials:"same-origin"})
+ fetch("/assets/dhamma-knowledge-map.json?v=dhatu-1",{credentials:"same-origin"})
    .then(response=>{if(!response.ok)throw new Error("Map unavailable");return response.json()})
    .then(data=>mountMap(data))
    .catch(error=>{console.warn(error);const msg=document.getElementById("km-error");msg.textContent="The interactive map could not be loaded. The source and concept links above remain available.";msg.hidden=false});

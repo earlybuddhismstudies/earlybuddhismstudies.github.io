@@ -119,3 +119,15 @@ assert.ok(index.routes.get('ma115-senses-cognition').nodes.includes('ma115-discr
 assert.ok(!index.routes.get('ma115-senses-cognition').nodes.includes('papanca'));
 assert.ok(index.routes.get('d290-senses-living-release').nodes.includes('living-six-bases'));
 assert.ok(index.routes.get('mn148-sense-nonappropriation').nodes.includes('sakkaya'));
+
+// Eighteen elements: no duplicate concepts and witness-specific formulations.
+for (const src of ['mn115-dhatu','ma181-dhatu','t776-dhatu','d297-dhatu','up1032-dhatu','t1537-dhatu','sn141-dhatu','sa451-dhatu','arv3-dhatu','sn412-dhatu','sa569-dhatu']) assert.equal(related(index,'eighteen-dhatu',src+'-eighteen').length,18);
+assert.ok(filterOptions(index,'cakkhudhātu','all').concepts.includes('eye-base'));
+assert.equal(index.routes.get('mn115-dhatu-wise-skills').nodes.length,5);
+assert.ok(index.routes.get('up1032-dhatu-wise-skills').nodes.includes('aggregate-skill'));
+assert.ok(index.routes.get('t1537-dhatu-wise-skills').nodes.includes('khandha'));
+assert.ok(index.routes.get('sa454-dhatu-motivation').nodes.includes('vedana'));
+assert.ok(!index.routes.get('sa455-dhatu-motivation').nodes.includes('vedana'));
+assert.ok(index.routes.get('sn149-dhatu-motivation').nodes.includes('external-contact'));
+assert.ok(!index.routes.get('sn147-dhatu-motivation').nodes.includes('external-contact'));
+assert.equal(related(index,'eye-phassa','sa460-eye-convergence').filter(e=>e.type==='convergence').length,3);
