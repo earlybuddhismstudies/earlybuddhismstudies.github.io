@@ -1,0 +1,168 @@
+{
+  "schema": "ebs.uposatha.monastic-parallels-review.v1",
+  "concept": "uposatha",
+  "date": "2026-12-30",
+  "status": "bounded-original-context-review-checkpoint",
+  "overall_coverage": "partial",
+  "heading": {
+    "en": "Monastic Uposatha: the two Chinese parallels of AN 8.20",
+    "sv": "Monastisk Uposatha: de två kinesiska parallellerna till AN 8.20"
+  },
+  "retrieval": {
+    "ebs_tree_at_inventory": "570ca956391baf8e7f7736e5ae8765a3a8993c63",
+    "ebs_first": [
+      "study/uposatha/context-reviews.json",
+      "study/uposatha/formulations.json",
+      "scripts/uposatha-reader.html",
+      "study/uposatha/article.html",
+      "_research-memory/primary-sources.json"
+    ],
+    "compact_brief": {
+      "artifact_id": 18213954790,
+      "run": 52689727419,
+      "revision": "4316aaa7abf7ad892851087b6c86cf98248d7e1a",
+      "path": "uposatha/brief.md",
+      "queue_leads": [
+        "P1 an8.20:10.4 / ea48.2",
+        "P1 an8.20:10.4 / ma37"
+      ],
+      "note": "The latest generic decision packet/dossier selected other studies; use the Uposatha-specific brief and current context register instead of treating another study’s task as a lease or reopening previously read sources."
+    },
+    "gap": "The current Uposatha context register lacks MĀ 37 and EĀ 48.2. The pinned Chinese sources are local-only; the named witnesses were retrieved at exact EBS-pinned GitHub paths, following the two candidate relations. No broad external search or new full corpus import.",
+    "raw_local_only_published": false
+  },
+  "sources": [
+    {
+      "uid": "an8.20",
+      "lang": "pli",
+      "repo": "suttacentral/bilara-data",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/an/an8/an8.20_root-pli-ms.json",
+      "blob": "e4134a05b11956671e22b664118168f4dcde04ef",
+      "scope": "complete current original text rechecked, including explicit abbreviations and separate uddāna",
+      "url": "https://suttacentral.net/an8.20/pli/ms"
+    },
+    {
+      "uid": "ud5.5",
+      "lang": "pli",
+      "repo": "suttacentral/bilara-data",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/kn/ud/vagga5/ud5.5_root-pli-ms.json",
+      "blob": "27d569fcac8d3f3c14fd933ffe772faacfe64ab4",
+      "scope": "complete current original narrative, eight comparisons and final utterance rechecked; previous EBS complete-context record reused",
+      "url": "https://suttacentral.net/ud5.5/pli/ms"
+    },
+    {
+      "uid": "ma37",
+      "lang": "lzh",
+      "repo": "suttacentral/sc-data",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "path": "html_text/lzh/sutta/ma/ma37.html",
+      "blob": "c4064fb617bc5acacccc7ed9bcdb249e69f84e4a",
+      "scope": "entire displayed Chinese discourse independently read from opening through conclusion, T I 478b15–479c10",
+      "url": "https://suttacentral.net/ma37/lzh/taisho#t0478b15"
+    },
+    {
+      "uid": "ea48.2",
+      "lang": "lzh",
+      "repo": "suttacentral/sc-data",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "path": "html_text/lzh/sutta/ea/ea48/ea48.2.html",
+      "blob": "2c1f36f7affa41c6260f11dc81e16e4fb1fc62d5",
+      "scope": "entire displayed Chinese discourse independently read from opening through concluding formula, T II 786a26–787c02; opening text starts before first inline locator at 786a27",
+      "url": "https://suttacentral.net/ea48.2/lzh/taisho#t0786a27"
+    }
+  ],
+  "findings": [
+    {
+      "id": "shared-transfer-of-recitational-responsibility",
+      "loci": [
+        "AN 8.20:1.2–6.4",
+        "Ud 5.5:1.3–8.4",
+        "MĀ 37 T I 478b16–478c22",
+        "EĀ 48.2 T II 786a27–786b13, 786b16–29"
+      ],
+      "en": "All four received texts narrate an assembly, a refusal to recite in the presence of impurity, Mahāmoggallāna’s identifying and removing the person(s) concerned, and the Buddha’s transfer of responsibility for recitation to the monks. The two Pāli versions explicitly distinguish performing uposatha and reciting the Pātimokkha; the Chinese opening frames the fifteenth day as the occasion for reciting the discipline. MĀ uses wording for reciting liberation/disciplines (說從解脫), EĀ uses reciting rules/precepts (說戒/說禁戒). In none of these passages is the procedure a lay eight-factor undertaking. The shared core is a comparison of the received versions, not a reconstruction of the original event.",
+      "sv": "Alla fyra bevarade texter berättar om en samling, vägran att recitera i en oren församling, Mahāmoggallānas identifiering och avlägsnande av den eller dem som avses samt Buddhans överlåtande av ansvaret för recitationen till munkarna. De två pāliversionerna skiljer uttryckligen mellan att genomföra uposatha och recitera Pātimokkha; de kinesiska inledningarna anger den femtonde dagen som tillfället för recitation. MĀ talar om recitation av befrielse-/disciplinregler, EĀ om recitation av föreskrifter. Ingen av passagerna beskriver lekmännens åttafaldiga åtagande. Den gemensamma kärnan är en jämförelse mellan bevarade versioner, inte en rekonstruktion av den ursprungliga händelsen."
+    },
+    {
+      "id": "reciter-competence",
+      "loci": [
+        "EĀ 48.2 T II 786b08–13",
+        "AN 8.20:6.2–4",
+        "Ud 5.5:8.2–4",
+        "MĀ 37 T I 478c17–22",
+        "MN 108:10.14–19 (existing EBS review UPO-P027)"
+      ],
+      "en": "EĀ 48.2 adds a concrete succession of reciters: the senior monk; if he is unable, a keeper of the discipline; if none is present, one fluent and competent in reciting the rules. This authorization precedes the removal scene in EĀ. The Pāli pairs and MĀ have the transfer after removal and do not give that three-level order in this episode. MN 108 already has an assembly selecting a competent reciter; treat that separate contextual attestation as complementary, not as the same episode or as confirmation of EĀ’s exact hierarchy.",
+      "sv": "EĀ 48.2 tillför en konkret ordning för recitationen: den äldste munken; om han saknar förmåga, en som behärskar disciplinen; om ingen sådan finns, en som är kunnig och flytande i recitationen. Detta tillstånd ges före avlägsnandet i EĀ. Pāliparet och MĀ överlåter recitationen efter avlägsnandet och anger inte denna trestegsordning i avsnittet. MN 108 beskriver sedan tidigare hur församlingen väljer en kunnig recitatör; det är kompletterande kontextbelägg, inte samma händelse eller en bekräftelse av EĀ:s exakta turordning."
+    },
+    {
+      "id": "narrative-variants",
+      "loci": [
+        "AN 8.20:1–6",
+        "Ud 5.5:1–8",
+        "MĀ 37 T I 478b15–478c22",
+        "EĀ 48.2 T II 786a27–786c03"
+      ],
+      "en": "AN and Ud locate the incident at the Eastern Park in Sāvatthī, with three requests by Ānanda and one unnamed person characterized as falsely claiming the holy life. MĀ locates it at Campā, has an unnamed monk make three requests, says the Buddha enters concentration and examines minds, and records the removal of one monk. EĀ locates the assembly at Sāvatthī’s Jetavana and hall, has an initial request plus three night-watch requests by Ānanda, names two monks, 馬師 and 滿宿, and records Mahāmoggallāna’s relinquishing his assembly function. MĀ and EĀ also state a sevenfold splitting of the impure person’s head if the Tathāgata were to recite there; this is a narrative supernatural consequence, not a punishment prescribed for monks to perform. These differences remain distinct; no harmonized narrative or Indic name identification is supplied.",
+      "sv": "AN och Ud förlägger händelsen till Östra parken i Sāvatthī, med tre uppmaningar av Ānanda och en namnlös person som falskt utger sig för att leva det heliga livet. MĀ förlägger den till Campā, låter en namnlös munk framföra tre uppmaningar, beskriver hur Buddhan går in i samling och undersöker sinnena, samt avlägsnandet av en munk. EĀ förlägger samlingen till Jetavana i Sāvatthī och dess samlingshall, har en inledande uppmaning och tre uppmaningar under nattvakterna av Ānanda, namnger två munkar, 馬師 och 滿宿, och berättar att Mahāmoggallāna avsäger sig sin uppgift i församlingen. MĀ och EĀ anger även att den orene personens huvud skulle delas i sju om Tathāgata reciterade där; detta är en övernaturlig följd i berättelsen, inte ett föreskrivet straff som munkarna ska utföra. Skillnaderna bevaras; ingen harmoniserad berättelse eller identifiering av indiska namn tillförs."
+    },
+    {
+      "id": "ocean-comparisons",
+      "loci": [
+        "AN 8.20:7–9",
+        "Ud 5.5:9–26",
+        "MĀ 37 T I 478c22–479c08",
+        "EĀ 48.2 T II 786c04–787b29"
+      ],
+      "en": "MĀ retains eight ocean analogies but differs in sequence and applications. It has gradual practice/training, observance of precepts for all four communities, profound Dhamma, the tastes of dispassion, awakening, cessation and the path, the thirty-seven awakening-related qualities, noble persons, the separation of false practitioners, and no increase/decrease in unshakeable liberation. Ud uses one taste of release, loss of prior caste names, and no decrease/increase in the nibbāna element without residue; AN’s marked abbreviation is not a textual absence of the omitted middle comparisons. EĀ diverges into a narrative of previous Buddhas' verse-instructions and subsequent rule formation, not an eightfold ocean list. Do not equate any of these eight analogies with the eight lay factors.",
+      "sv": "MĀ bevarar åtta havsliknelser men skiljer sig i ordningsföljd och tillämpning. Här återfinns gradvis utövning och träning, föreskrifter för de fyra gemenskaperna, lärans djup, smak av lidelsefrihet, uppvaknande, upphörande och vägen, de trettiosju egenskaperna som hör till uppvaknandet, ädla personer, avskiljandet från falska utövare samt att den orubbliga befrielsen varken ökar eller minskar. Ud har befrielsens enda smak, förlusten av tidigare kastnamn och att nibbānaelementet utan återstod varken minskar eller ökar; AN:s markerade förkortning är inte ett textbelägg för frånvaro av de utelämnade mellanleden. EĀ övergår i stället till berättelsen om tidigare buddhors versundervisning och senare uppkomst av regler, inte till åtta havsliknelser. Ingen av dessa åttafaldiga liknelser får likställas med lekmännens åtta faktorer."
+    },
+    {
+      "id": "silence-and-gradual-rule-formation",
+      "loci": [
+        "EĀ 48.2 T II 786c06–787b17",
+        "EĀ 48.2 T II 787b09–16",
+        "Ud 5.5:21.2–3,26.2",
+        "MĀ 37 T I 479b01–16",
+        "existing Uposatha article #tibetan-recitational-silence"
+      ],
+      "en": "EĀ presents successive Buddhas teaching verses during periods of purity, with additional precepts after transgressions. For the present Buddha it describes twelve years of purity, then 250 rules and formal fifteenth-day recitation. It explicitly describes a united assembly, grounds for interrupting recitation, and repeated questions about impurity after the recitation preamble, with silence for those who are pure. This is a new Chinese comparator for the existing Pāli and Tibetan recitational-silence finding; EĀ does not give a blanket prescription to remain silent about remembered misconduct. Its chronology and numerical claim are statements of the received narrative, not independently established histories of the rule collection. MĀ and Ud contrast a false practitioner with noble persons of different attainments; procedural purity does not mean all participants must be arahants.",
+      "sv": "EĀ skildrar hur tidigare buddhor undervisade med verser under perioder av renhet och hur fler föreskrifter tillkom efter överträdelser. För den nuvarande Buddhan nämns tolv års renhet, därefter 250 regler och formell recitation den femtonde dagen. Texten beskriver uttryckligen en enig församling, omständigheter då recitationen avbryts och upprepade frågor om orenhet efter recitationens inledning, med tystnad för dem som är rena. Detta är ett nytt kinesiskt jämförelsebelägg för det befintliga fyndet om recitationstystnad på pāli och tibetanska; EĀ föreskriver inte allmän tystnad om ihågkomna överträdelser. Kronologin och sifferuppgiften är utsagor i den bevarade berättelsen, inte oberoende fastställd historia över regelsamlingens uppkomst. MĀ och Ud ställer den falske utövaren mot ädla personer på olika nivåer; proceduriell renhet innebär inte att alla deltagare måste vara arahants."
+    },
+    {
+      "id": "preservation-and-decline-lead",
+      "loci": [
+        "EĀ 48.2 T II 787b17–29"
+      ],
+      "en": "The closing dialogue asks about the survival of the true teaching after the Buddhas’ deaths. EĀ contrasts earlier Buddhas’ short-lived legacy with the present Buddha’s prediction of lasting Dhamma and contrasts bodily passing with continuation of the Dharma-body. This is a distinct received-text lead for Recognizing the True Dhamma. Examine its historical strata and parallels independently before using it as a doctrinal or historical conclusion; absence from the corresponding Pāli episodes is not sufficient to date it.",
+      "sv": "Den avslutande dialogen frågar hur den sanna läran består efter buddhornas död. EĀ kontrasterar tidigare buddhors kortvariga efterlämnade lära med den nuvarande Buddhans förutsägelse om lärans bestånd och den kroppsliga bortgången med dharmakroppens fortbestånd. Detta är ett avgränsat textspår för Recognizing the True Dhamma. Textskikt och paralleller behöver bedömas separat innan det används för en doktrinär eller historisk slutsats; frånvaro i motsvarande pāliavsnitt räcker inte för datering."
+    }
+  ],
+  "integration": {
+    "state": "research-stage checkpoint; reader, generated research layers, definitions, context register, research memory and linked studies not yet edited",
+    "proposed_context_records": [
+      "ma37",
+      "ea48.2"
+    ],
+    "count_effect": "Two additional displayed original-context readings are ready for a subsequent register reconciliation; do not change the existing 68-context count or 81 extracts until that integration pass validates uniqueness, scope and locale synchronisation. AN and Ud are rechecks, not two new context records. Do not count the AN 8.20:10.4 uddāna as a discourse-body observance occurrence.",
+    "targets": [
+      "study/uposatha/article.html — monastic observance: reciter selection, Chinese procedural comparison and distinction from lay observance",
+      "scripts/uposatha-reader.html and study/uposatha/research.html — comparison with preserved differences and links",
+      "study/uposatha/context-reviews.json — two new bounded context records, preserving previous reading history",
+      "study/uposatha/source-mappings.json and relevant concept brief/review queue — exact source relation and original-context/comparison decisions",
+      "assets/language/sv/uposatha-article.json and relevant locale records — parallel EN/SV content",
+      "themes/vinaya/acknowledging-faults.html — EĀ 48.2 repeated purity questions and reciter role as supplementary evidence, after checking target context",
+      "Recognizing the True Dhamma — EĀ closing preservation dialogue as review lead only; no doctrinal upgrade",
+      "research.html — inspect RV-01 and update only if this institutional finding changes the thesis (it does not alter current AN 3.70/MĀ 202 ethical-gladness evidence)."
+    ]
+  },
+  "limits": [
+    "Internal AI-assisted comparison, not independent specialist peer review.",
+    "The received Chinese originals were read in the EBS-pinned sc-data HTML edition, not independently collated against printed Taishō or CBETA XML. No full manuscript, Chinese edition-equivalence or monastic Vinaya-wide review is claimed.",
+    "The two Pāli witnesses are rechecks, not independent traditions by themselves. The relations are close narrative comparators; EĀ does not retain the same second half.",
+    "Full-context reading of these displayed discourses does not establish historical priority, independent recensions, earliest community organization or complete Uposatha coverage.",
+    "No whole raw local-only witnesses are republished."
+  ]
+}
