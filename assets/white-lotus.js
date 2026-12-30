@@ -278,6 +278,7 @@ const themeArt = new Map([
  ['/buddhas-world.html', 'A ferry, a village and a bodhi tree evoke the landscape of the discourses']
 ]);
 const suttaArt = new Map([
+ ["dn7","Symbolic drawing of a simple wooden bowl and two empty woven reed mats."],
  ["mn8","Symbolic illustration of a smooth footpath passing beside a rough, stony route."],
  ["mn7","Symbolic illustration of stained and clean cloth beside a bowl of dye."],
  ["mn6","Symbolic illustration of a woven mat and folded ochre cloth beneath a tree beside a quiet pool."],
