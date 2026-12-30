@@ -1,0 +1,22 @@
+# MN 2 · Sabbāsavasutta — bounded original-source review
+Date: 2026-12-30. Research status: discourse-level witnesses in the held register examined; further edition and citation checks pending. Not an external expert review.
+
+## EBS first
+Research Gateway query at revision 35aa0e386f7aa3b9922bd1eaa969fd1103908375 uses primary-corpus-v1-fbeb9dd2b41e8c5fa748 and parallel-corpus-v1-3266c5d45ad2da61f9cc. Bilara f77b67d6433076bbde3649d0a7c733ca8ed5b49c; SC-data 9bb38e61575182ffecc36158a3a49655cdc4a6c5. Current revision research memory was unavailable, not a negative result. Review prior EBS Up priority entry and gateway records. No broad external search repeated; exact pinned source retrieval supplied the primary originals.
+
+- MN 2: complete 125 indexed segments including headings. AN 6.58: complete 59 indexed segments. AN 6.58 is a differently framed discourse with six methods, no seeing; not an interchangeable full recension.
+- MĀ 10 T I 431c14–432c29; EĀ 40.6 T II 740a25–741b16; T 31 T I 813a06–814b04: complete legacy Chinese originals at SC-data pin. T 31 SHA256 90b90009395ac03d3b832391aa7c1ab1944692181e5bcc9a6d458047ed7494bd. See source links in study.
+- Up 2.069: complete extant embedded quotation in D 4094, ju 91b5–94b (SC-data html_text/xct/sutta/up.html, exact line range 1277–1318; Git blob 9f1cacf175ddaa48f35ff3285df91833ffd77b30). The end beyond line 1315 completes the seven-item summary. A later carrier does not make its commentary early Buddhist teaching; only the discourse quotation is used as evidence. Opening negative reading and broken seeing/restraint transition preserved; no reconstructed passage.
+- Formula parallels reviewed directly: AN 4.114:9, AN 4.157:3, AN 4.165:3, AN 5.140:12, MN 125:30, Iti 102:2, SN 12.23:1, SN 22.101:1, SN 56.25:1. Vinaya raw Bilara contexts: pli-tv-bi-vb-pc71:1.3–4, 1.11–13; pli-tv-bu-vb-pc65:1.48–49; pli-tv-kd1:49.6.1–2. Relationship anchors nearby, not always the actual formula. All three distinguish age/maturity for ordination, not a new doctrine of suffering.
+- Anālayo, Comparative Study of the Majjhima-nikāya I (2011), pp. 28–33 consulted after primary material. Reported later Sanskrit Abhidharmakośabhāṣya quotations: Pradhan pp. 82.25, 133.18, 471.18, Chinese translations T 1558/1559. These are leads, not direct-reviewed in this pass. Later mentions Kv 2.2, Kv 2.3 and Mnd 16 also distinct. No complete Sanskrit/Gāndhārī manuscript identified in held catalogue. Independent CBETA apparatus/other edition checks outstanding; independent expert review not performed.
+ 
+## Key observations
+- MN 2:3–11 explicitly distinguishes wise and unwise attention by prevention/abandonment of sensuality, becoming and ignorance influxes; not neutral attention alone. Three fetters at 11; all influxes at 22 distinct.
+- MĀ 10 432a29–b04 and T 31 813b25–c01 explicit stream-entry. EĀ 740c21–25 three fetters without explicit four-truths formula. No corresponding complete passage in extant Up quotation.
+- MĀ 10 432b06–12 and T 31 813c04–09 use unattractiveness/impurity contemplation within sense restraint. Not a universal lexical definition of restraint.
+- MN order see, guard, use, endure, avoid, remove, develop; MĀ/T31 see, guard, avoid, use, endure, remove, develop. EĀ opening list six (missing endurance), body seven, closing list six (missing removal). Up list seven, in order seeing, restraint, avoidance, use, removal, endurance, development; earlier transition disrupted. AN six, no seeing. Variation supports functional categories, not universally fixed chronology.
+- Up 94a (lines 1310–1313): contemplation of arising and cessation of five appropriated aggregates immediately followed by cultivation of seven awakening factors. SN 12.23 and SN 22.101 independently link the knowing/seeing formula to arising and disappearance of five aggregates. Do not retroject Up addition into every recension, nor conclude that cultivation is purely intellectual. EĀ 741b10–16 adds explicit secluded practice exhortation.
+- T31 removal wording differs (殺欺盜); do not silently substitute Pāli vihiṃsāvitakka. Chinese/Tibetan strong resolve wording in endurance must be read with appropriate use and avoidance, not a recommendation to self-harm.
+
+## Pending publication validation
+Bilingual draft in seven-section page factory and unique reviewed symbolic art. Actual Chromium preview and factory gating still required; no claim of live publication until independently verified.
