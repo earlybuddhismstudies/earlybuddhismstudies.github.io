@@ -1,0 +1,196 @@
+{
+  "schema": "ebs.uposatha.ea50-4-royal-observance-review.v1",
+  "concept": "uposatha",
+  "date": "2026-12-30",
+  "status": "bounded-original-context-review-checkpoint",
+  "overall_coverage": "partial",
+  "heading": {
+    "en": "Six observance days and the royal ethical inheritance in EĀ 50.4",
+    "sv": "Sex observansdagar och det kungliga etiska arvet i EĀ 50.4"
+  },
+  "retrieval": {
+    "ebs_inventory_revision": "057873c5a9c1905db4cd0d2b5ae4ed863cf4a223",
+    "ebs_first": [
+      "study/uposatha/context-reviews.json",
+      "scripts/concept-reviews.json",
+      "_research-memory/primary-sources.json",
+      "study/uposatha/royal-observance-parallels-review-2026-12-30.json",
+      "PR #25 (head b5617a26f1d0a6ea30d345763d333739f563bb67)"
+    ],
+    "gap": "EBS has MN 83 and MĀ 67 research with full discourse contexts but no Uposatha original-context record for EĀ 50.4. The P1 lead mn83:12.3,13.17,13.5 / ea50.4 requires direct verification. Retrieve only the exact pinned original witness. No broad external search.",
+    "source": {
+      "id": "ea50.4",
+      "language": "lzh",
+      "edition": "Taishō T II no. 125, 806c–810b",
+      "repo": "suttacentral/sc-data",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "path": "html_text/lzh/sutta/ea/ea50/ea50.4.html",
+      "blob": "06592293bbd17467fe85db79c59ff7cef3e30d80",
+      "scope": "complete Chinese discourse, opening before t0806c22 through t0810b19; t0810b20 marks next discourse boundary",
+      "url": "https://suttacentral.net/ea50.4/lzh/taisho#t0806c22"
+    },
+    "reused_primary_contexts": [
+      {
+        "id": "mn83",
+        "blob": "6e5e265c344d069293bafaef4f44dfa3d8d6e065",
+        "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+        "refs": [
+          "mn83:3.3",
+          "mn83:12.3",
+          "mn83:13.5",
+          "mn83:13.17",
+          "mn83:15.10",
+          "mn83:15.15",
+          "mn83:16.4",
+          "mn83:21.10",
+          "mn83:21.11"
+        ],
+        "scope": "reuse verified comparison from previous checkpoint"
+      },
+      {
+        "id": "ma67",
+        "blob": "cf5b68b81673e24fb22398c42e8767abe57ec839",
+        "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+        "refs": [
+          "T I 514b–c",
+          "T I 515a26–27"
+        ],
+        "scope": "reuse reviewed original from royal checkpoint"
+      }
+    ]
+  },
+  "findings": [
+    {
+      "id": "ea50.4-six-observance-days",
+      "evidence_level": "explicit",
+      "refs": [
+        "T II 809a23–809b06"
+      ],
+      "original": [
+        "六齋之日，具勅內外皆持八關",
+        "首陀會天當悉來下，受其八戒"
+      ],
+      "en": "The king corresponding to Nimi commands observance of eight precepts inside and outside on six observance days. The text depicts Pure Abode devas descending to undertake/receive the eight precepts; Śakra and the Thirty-three praise generosity and purity. The discourse does not specify the six dates or enumerate the eight rules.",
+      "sv": "Kungen som motsvarar Nimi uppmanar dem inom och utanför palatset att hålla åtta träningsregler under sex observansdagar. Texten skildrar hur gudar från de rena boningarna stiger ned för att anta eller ta emot de åtta träningsreglerna; Śakra och de trettiotre prisar givmildhet och renhet. Texten anger varken de sex datumen eller räknar upp de åtta reglerna.",
+      "qualification": "Do not import T 88's six-date enumeration or EĀ 43.2's individual vow. Divine participation is a feature of this received narrative, not independent historical evidence or an attainment criterion."
+    },
+    {
+      "id": "ea50.4-royal-generosity",
+      "evidence_level": "explicit",
+      "refs": [
+        "T II 808c23–809a07",
+        "T II 809a23–809b06",
+        "T II 809b12–14",
+        "T II 809b26–28"
+      ],
+      "en": "Care for the needy, elderly and renunciants, generosity, the welfare of beings, and the instruction to preserve giving, observance and righteous administration during the king's absence frame the observance socially.",
+      "sv": "Omsorg om behövande, äldre och renuncianter, givmildhet, varelsernas välfärd och uppmaningen att bevara givande, observans och rättskaffens styre under kungens frånvaro ger observansen en samhällelig ram.",
+      "qualification": "Do not infer state enforcement or a universal command to present-day lay followers."
+    },
+    {
+      "id": "ea50.4-calendar-and-treasures",
+      "evidence_level": "comparison",
+      "refs": [
+        "T II 807a07–808a24",
+        "T II 807a21–23",
+        "T II 807a29–807b02"
+      ],
+      "en": "The earlier seven royal treasures appear on the fifteenth, when the moon is full; bathing is attested, but these episodes do not explicitly name uposatha/齋. The elephant has a different proper name (滿呼) from Pāli Uposatha and MĀ 67 于娑賀. The ten wholesome courses mentioned in the king's commands are distinct from the formal eight observance rules.",
+      "sv": "De tidigare sju kungliga skatterna visar sig på månadens femtonde dag vid fullmåne; bad omnämns men episoderna betecknas inte uttryckligen som uposatha/齋. Elefantens egennamn (滿呼) skiljer sig från pāli Uposatha och MĀ 67 于娑賀. De tio skickliga handlingsvägarna i kungens uppmaningar ska skiljas från observansens åtta regler.",
+      "qualification": "Calendar association is not proof of an explicit observance prescription; no reconstruction of Indic elephant names."
+    },
+    {
+      "id": "ea50.4-day-cadence",
+      "evidence_level": "comparison",
+      "refs": [
+        "T II 809a23–809b06",
+        "mn83:3.3",
+        "mn83:12.3",
+        "mn83:13.5",
+        "mn83:13.17",
+        "T I 514b–c"
+      ],
+      "en": "MN 83 specifies three observance days per fortnight, MĀ 67 lists three dates directly in a giving clause, and EĀ 50.4 speaks of six observance days without naming dates. The cross-tradition evidence supports periodic lay observance but not identical calendar formulas.",
+      "sv": "MN 83 anger tre observansdagar per halvmånad, MĀ 67 anger tre datum direkt i en sats om givande och EĀ 50.4 talar om sex observansdagar utan att namnge datumen. Textjämförelsen stöder återkommande lekmannaobservans men inte helt identiska kalenderformler."
+    },
+    {
+      "id": "ea50.4-heaven-and-liberation",
+      "evidence_level": "comparison",
+      "refs": [
+        "T II 809b07–810a14",
+        "T II 810b06–12",
+        "mn83:21.10–11",
+        "T I 515a26–27"
+      ],
+      "en": "The king declines residence among the Thirty-three on the grounds that it does not offer suitable conditions for renunciant practice and his inherited responsibility, but he briefly enjoys heavenly pleasures and returns. Following his going forth and cultivation of four brahmavihāras he is reborn in a Brahmā realm. The close explicitly distinguishes that former practice from the teaching that leads to nirvāṇa; unlike MN 83 and MĀ 67, the EĀ close does not enumerate the eightfold path.",
+      "sv": "Kungen avböjer att stanna bland de trettiotre eftersom det inte ger rätt förutsättningar för renunciantens utövning och han har ett ärvt ansvar, men åtnjuter en kortare tid himmelska njutningar och återvänder. Efter utträdet i hemlöshet och utvecklandet av de fyra brahmavihāra återföds han i en Brahmāvärld. Avslutningen skiljer uttryckligen den tidigare utövningen från undervisningen som leder till nirvāṇa; till skillnad från MN 83 och MĀ 67 räknar EĀ-avslutningen inte upp den åttafaldiga vägen.",
+      "qualification": "Do not equate heavenly rebirth, moral observance or Brahmā rebirth with liberation. Distinguish the narratives rather than harmonizing details."
+    },
+    {
+      "id": "ea50.4-inheritance-and-transmission",
+      "evidence_level": "explicit",
+      "refs": [
+        "T II 810a15–29",
+        "T II 810b13–19"
+      ],
+      "original": [
+        "莫增減我法"
+      ],
+      "en": "The successor abandons the ethical inheritance and the story depicts poverty, theft and harmful conduct. The Buddha entrusts Ānanda with preserving his teaching without adding or subtracting. EĀ identifies the Nimi counterpart with Ānanda and the bad successor with Devadatta, unlike the identity of the Nimi figure in other witnesses.",
+      "sv": "Efterträdaren överger det etiska arvet och berättelsen skildrar fattigdom, stöld och oskickligt handlande. Buddhan anförtror Ānanda att bevara undervisningen utan att lägga till eller dra ifrån. EĀ identifierar motsvarigheten till Nimi med Ānanda och den dålige efterträdaren med Devadatta, till skillnad från Nimis identitet i andra textvittnen.",
+      "qualification": "A transmission instruction within the received text, not proof of the historical age or textual authenticity of individual clauses. The DN 26 family is a thematic lead only, not re-reviewed."
+    }
+  ],
+  "secondary": {
+    "source": "Bhikkhu Anālayo, A Comparative Study of the Majjhima-nikāya (2011), vol. 1, pp. 466–467, 473–474 (MN 83 section, notes 129–136, 164–168)",
+    "scope": "Consulted project-supplied PDF passages; comparison and bibliographic leads only.",
+    "confirmed": "Anālayo compares the distinct Nimi figures, the heavenly episode, deterioration under the successor, and the shared liberation contrast. He identifies further related witnesses; the Sanskrit Bhaiṣajyavastu refers to Mahādeva- and Nimi-sūtras in the Madhyama-āgama's kings chapter, rather than narrating the entire tale there.",
+    "leads": [
+      {
+        "id": "ea1",
+        "ref": "T II 551b27–552b04",
+        "type": "partial narrative in collection introduction"
+      },
+      {
+        "id": "bhaiṣajyavastu-tibetan",
+        "ref": "D (1) ’dul ba, kha 53a–56b / Q (1030) ge 48b–52a",
+        "type": "combined narrative; primary not yet inspected"
+      },
+      {
+        "id": "bhaiṣajyavastu-sanskrit",
+        "ref": "Dutt 1984a: 111.20; 112.19",
+        "type": "Mahādeva/Nimi cross-references; primary not yet inspected"
+      },
+      {
+        "id": "śamathadeva-quotation",
+        "ref": "D 4094 mngon pa ju 76b2–77b4 / Q 5595 tu 86a8–87b8",
+        "type": "later commentary transmitting a discourse quotation, no Nimi story; not primary support until independently reviewed"
+      },
+      {
+        "id": "t152",
+        "ref": "T III 48b26–49b23",
+        "type": "related story; later witness, separate evidential category"
+      },
+      {
+        "id": "t211",
+        "ref": "T IV 608b8–608c12",
+        "type": "related Nimi story; separate evidential category"
+      }
+    ]
+  },
+  "editorial": {
+    "add_contexts": 1,
+    "proposed_integrated_total_if_prior_pending_three_added": 75,
+    "change_pali_occurrence_count": 0,
+    "change_extract_count": 0,
+    "change_family_count": 0,
+    "propagation_candidates": [
+      "Uposatha reader and research views (EN/SV)",
+      "Lay teaching (social generosity and observance; qualify narrative)",
+      "Recognizing the True Dhamma (transmission instruction; distinguish textual receipt from historicity)",
+      "MN 83 textual study, if present (explicit variant)"
+    ],
+    "publication": "PR #25 remains unmerged; previously passed content gates, failed global style gate. No claim of publication.",
+    "next": "Integrate the four pending original-context witnesses (MĀ 67, 68, 199 and EĀ 50.4) in a bilingual drafting pass; then test coverage and review targeted remaining witnesses starting EĀ 1 and Bhaiṣajyavastu. Recheck global publication gate, do not bypass."
+  }
+}
