@@ -764,13 +764,17 @@ try{
         await waitFor(()=>evaluate('location.pathname==="/study/anapanasati/article.html" && document.documentElement.dataset.ebsLayoutReady==="1" && getComputedStyle(document.body).visibility==="visible"'),'Ānāpānasati reference entry');
         const opening=await evaluate(conceptArtAuditExpression({expectedSource:'/assets/lotus/anapanasati/training.webp'}));
         assert.deepEqual(opening.errors,[], 'long-form opening '+width+'px');
-        assert.ok(await evaluate(`!!document.querySelector('#explore-research a[href^="sources.html"]') && !!document.querySelector('.evidence-rail a[href^="research.html"]') && !document.getElementById("original-study")`), 'main article links out to the research without embedding the archive');
+        // The comprehensive reader links to each technical register directly,
+        // rather than requiring visitors to navigate through a second article.
+        const registerIds=['definition-catalogue','unique-formulations','occurrence-register','lexical-analysis','comparative-studies','research-coverage'];
+        assert.ok(await evaluate(`(()=>{const ids=${JSON.stringify(registerIds)};return !document.getElementById('original-study') && ids.every(id=>['#explore-research','.evidence-rail .rail-desktop','.evidence-rail .rail-mobile'].every(scope=>!!document.querySelector(scope+' a[href="sources.html#'+id+'"]')))})()`), 'comprehensive article links directly to every technical register on desktop and mobile without embedding the archive');
         // Essays are temporarily unlisted; the preserved document is checked directly below.
         assert.ok(await evaluate(`document.querySelectorAll('tr[id^="ana-step-"]').length===16 && !!document.querySelector('#definitions table')`),'reference article contains all sixteen steps and definitions');
         await call('Page.navigate',{url:base+'/essays/from-a-single-breath-to-liberation.html'});
         await waitFor(()=>evaluate(`document.querySelector('h1')?.textContent==='From a single breath to liberation' && document.documentElement.dataset.ebsLayoutReady==='1' && !!document.querySelector('a[href="/study/anapanasati/article.html"]')`),'essay with reciprocal concept link');
         await call('Page.navigate',{url:base+'/study/anapanasati/sources.html#definition-catalogue'});
         await waitFor(()=>evaluate(`(()=>{const target=document.getElementById('definition-catalogue');if(!target||document.documentElement.dataset.ebsLayoutReady!=='1'||document.fonts.status!=='loaded')return false;const top=target.getBoundingClientRect().top;return target.closest('details').open&&top>=-5&&top<innerHeight*0.7})()`),'long-form source deep link settled');
+        assert.ok(await evaluate(`(${JSON.stringify(registerIds)}).every(id=>!!document.getElementById(id))`),'every linked technical register exists on the source page');
       } catch(error) {failures++;console.error('Long-form reading article FAIL: '+error.message);await captureCurrent('failure-anapanasati-reader-'+width+'.png');}
     }
   }
