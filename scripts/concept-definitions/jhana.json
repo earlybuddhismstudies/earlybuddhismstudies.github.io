@@ -2,7 +2,7 @@
   "concept": "jhana",
   "status": "partial",
   "reviewed": "2026-12-30",
-  "scope": "Expanded candidate inventory with pinned corpus editions and new original-language MN 43/MN 44/MĀ 210–211, SĀ 568 and path-formulation comparison, including Tibetan Up 1.005. Catalogue remains partial; candidate discovery is not witness verification. Further contextual review: MN 52/AN 11.16, MĀ 217 and T 92; MN 64/MĀ 205 and SĀ 864–870; AN 9.36 and AN 4.123–124.  Added original-language MN 122/MĀ 191/D 291, MN 128/MĀ 72, MN 31/MĀ 185/EĀ 24.8, MN 127/MĀ 79, and MN 125/MĀ 198 with the bounded D 4094 quotation; RS 12 identified with edition-level collation pending. See review batch; candidate inventory still open. Added original Pāli, Chinese, Tibetan and edited Sanskrit passage comparisons on progressive cessation, thorns, noble silence, graded happiness and sensory non-registration; limits retained. Further original-language review of the awakening narrative across Pāli, Chinese, digital Sanskrit Kāyabhāvanāsūtra and bounded Tibetan D 1 passages; 25 families. Collateral late-host narratives and access gaps remain separated. Targeted AN 7.4/SĀ 691 power-definition comparison added 30 December; no corpus-wide review.",
+  "scope": "Expanded candidate inventory with pinned corpus editions and new original-language MN 43/MN 44/MĀ 210–211, SĀ 568 and path-formulation comparison, including Tibetan Up 1.005. Catalogue remains partial; candidate discovery is not witness verification. Further contextual review: MN 52/AN 11.16, MĀ 217 and T 92; MN 64/MĀ 205 and SĀ 864–870; AN 9.36 and AN 4.123–124.  Added original-language MN 122/MĀ 191/D 291, MN 128/MĀ 72, MN 31/MĀ 185/EĀ 24.8, MN 127/MĀ 79, and MN 125/MĀ 198 with the bounded D 4094 quotation; RS 12 identified with edition-level collation pending. See review batch; candidate inventory still open. Added original Pāli, Chinese, Tibetan and edited Sanskrit passage comparisons on progressive cessation, thorns, noble silence, graded happiness and sensory non-registration; limits retained. Further original-language review of the awakening narrative across Pāli, Chinese, digital Sanskrit Kāyabhāvanāsūtra and bounded Tibetan D 1 passages; 25 families. Collateral late-host narratives and access gaps remain separated. Targeted AN 7.4/SĀ 691 power-definition comparison added 30 December; no corpus-wide review. Fivefold faculty and power correspondences reviewed 30 December (AN 5.14–15, SN 48.8, SĀ 646–647, SĀ 675); coverage remains partial.",
   "coverage": [
     {
       "tradition": "Pāli Nikāyas and early Khuddaka",
@@ -82,10 +82,11 @@
       "id": "def-collectedness-power",
       "kind": "classification",
       "title": "Four jhānas as the power of collectedness",
-      "summary": "AN 7.4:7 and SĀ 691 define the power of collectedness by the four jhānas among seven powers.",
+      "summary": "AN 7.4:7 and SĀ 691 define the power of collectedness by the four jhānas among seven powers. AN 5.14 gives the full formula; AN 5.15 and SĀ 675 locate this power in the four attainments.",
       "limits": "Both presentations abbreviate the attainments; the shared list is not a chronology or a specific threshold for stream-entry.",
       "records": [
-        "jh-seven-powers-20261230"
+        "jh-seven-powers-20261230",
+        "jh-five-faculties-20261230"
       ],
       "sources": [
         {
@@ -95,6 +96,46 @@
         {
           "label": "SĀ 691",
           "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa601-700/sa691.html"
+        },
+        {
+          "label": "AN 5.14",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an5/an5.14_root-pli-ms.json"
+        },
+        {
+          "label": "AN 5.15",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an5/an5.15_root-pli-ms.json"
+        },
+        {
+          "label": "SĀ 675",
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa601-700/sa675.html"
+        }
+      ]
+    },
+    {
+      "id": "def-collectedness-faculty",
+      "kind": "classification",
+      "title": "Four jhānas as the faculty of collectedness",
+      "summary": "SN 48.8 and SĀ 646 locate the faculty in the four jhānas; SĀ 647 describes the first dhyāna and abbreviated range up to the fourth as the faculty.",
+      "limits": "The correspondence is not a chronology or a minimum attainment at stream-entry. SN 48.43 identifies faculties and powers in a particular explanatory manner.",
+      "records": [
+        "jh-five-faculties-20261230"
+      ],
+      "sources": [
+        {
+          "label": "SN 48.8",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn48/sn48.8_root-pli-ms.json"
+        },
+        {
+          "label": "SĀ 646",
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa601-700/sa646.html"
+        },
+        {
+          "label": "SĀ 647",
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa601-700/sa647.html"
+        },
+        {
+          "label": "SN 48.43",
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn48/sn48.43_root-pli-ms.json"
         }
       ]
     },
