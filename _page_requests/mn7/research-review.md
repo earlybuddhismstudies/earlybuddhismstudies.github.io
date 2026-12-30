@@ -1,0 +1,34 @@
+# MN 7 · original-witness review
+30 December 2026. Comparative scope: seven discourse witnesses (five extended, two partial) and four verse parallels. All eleven originals were read in the pinned editions below. The EBS Gateway was queried first, using its pinned relationship release. Its direct MN 7 register returned MĀ 93, EĀ 13.5, T 51, SĀ 1185 and SĀ² 98. Anālayo, *A Comparative Study of the Majjhima-nikāya* I (2011), pp. 49–59, identified T 582 and the four verse witnesses; consulted the supplied PDF. Exact T 582 was absent from the EBS direct register and original corpus lookup. It and the T 51 apparatus were fetched from the already pinned CBETA edition, not a broad external search. These new results should enter EBS's research memory. Relationship scope is not a claim that every cognate formula in the canons was surveyed.
+
+## Primary original-language witnesses
+
+| ID | Coverage and edition | Evidence |
+|---|---|---|
+| MN 7 | Bilara ms, 147 segments, MN I 36–40 | Full Pāli: dye simile, 16 stains, abandonment and recognition, confidence, pāmojja → pīti → bodily calming → sukha → samādhi, rich food, four immeasurables, further escape, influx destruction, river dialogue, ordination/arahantship. |
+| MĀ 93 | CBETA T I 575a21–576a14; 575a19–576a15 including labels | Shortly after awakening near Uruvelā; 21 stains, washing (not taking dye), knowing/abandoning, four immeasurables, inner bathing at that point, river verses and lay refuge. MĀ includes wrong view and unwholesome desire, shame/concern and hindrance-like items. |
+| EĀ 13.5 | T II 573c01–575a04 | Sāvatthī, large assembly, Brahmin compares food; 21 stains and dye, observe/stop, four immeasurables each linked to gladness and straightened mind, confidence, further joy, samādhi and recollection, knowledge of other minds/death and rebirth, influx destruction through four truths, rich food, river verse, ordination/arahantship. |
+| T 51 | T I 843c16–844b05 | Near Uruvelā just after awakening; alone yet addresses monks (narrative tension), nominally 21 stains, washing, abandonment, immeasurables/inner bathing, river dialogue, lay refuge. |
+| T 582 佛說孫多耶致經 | T XIV 966b06–967a02 (heading 966b05) | Brahmin's austerity critique, nominally 21 faults including social conduct, dye image, ethical renewal, dhyāna and four attainments, compassion, lotus in mud, appropriate receiving of offerings. River dialogue, ordination, sits under tree reflecting on 21 matters, attainment of arahantship (966c25–27); final injunction to reflect (966c29–967a01). No formal four-direction brahmavihāra or threefold confidence formula. |
+| SĀ 1185 | T II 321a24–b20 | River dialogue only, ethical purity; rhetorically asks why pure person needs bathing or uposatha. Non-killing, non-stealing, sexual restraint, truthfulness, faith/giving, goodwill and compassion. |
+| SĀ² 98 | T II 408b25–c26 | River dialogue only, pure mind and regular uposatha, precepts, faith in moral consequences and non-envy; Dhamma-water. |
+| Gāndhārī Dharmapada 327 | Brough 327, gdhp322-331, Baums/Brough | śudhasa hi sada phagu / śudhasa posadhu sada; third line damaged, vada preserved in final line. |
+| Patna Dharmapada 99 | pdhp99:1–2 | Close four-line counterpart to MN 7:20.12–15, poṣatha and vrata. |
+| Sanskrit Udānavarga 16.15 | SC verse 345 | śuddhasya, phalgu, poṣatha, śucikarman, vrata. |
+| Tibetan Udānavarga 16.15 | SC verse 339; different numbering 16:14 in Anālayo p. 57 n. 152 | gso sbyoṅ; pure action and fulfilled observance. Verse parallels do not establish whole-discourse transmission. |
+
+## Editions and variants
+
+The Pāli ms root and variant file (Bilara revision f77b67d6433076bbde3649d0a7c733ca8ed5b49c) and five legacy Chinese articles, three non-Pāli verse articles (sc-data revision 9bb38e61575182ffecc36158a3a49655cdc4a6c5) and Patna JSON are directly linked in the reader sources. CBETA XML revision 7a838f655fbcc8232caccf9c155857e658452779: MĀ T01n0026, EĀ T02n0125, T51 T01n0051, T582 T14n0582, SĀ T02n0099, SĀ² T02n0100. T51 SHA256 57f798fdfdacddd0c42eb11dbb640e6eada9d72764ee5aae9c45ab41b1a5ba91; T582 b6a5263c3de7e4791496c54ef984e6c4c30ffdfd79966b61049a6672dca67039.
+
+Read nine nonempty Pāli variant entries, including title Vatthasutta/Vatthūpamasutta; spelling of madder, yato kho, yathodhi/yatopi/yatodhi, fourth direction inflection, river's supposed salvific status and river verse spelling. The textual distinction between yathodhi and yatopi merits care; do not identify the initial state with irreversible total eradication. 
+
+Read CBETA apparatus anchored to each discourse's line range (including headings/colophon): MĀ 20, EĀ 48, T51 18, T582 23, SĀ 1, SĀ² 6 (116 records; counted anchored app elements, not necessarily distinct variants). MĀ 575b18 心心/結心 affects list wording, 575c11 十/一 direction formula, 575c29 與不/不與. EĀ 573c14 and 574a02 疾/嫉, repetition variation in the directional formula, 574a25 根 omitted and differing variants of 豎; 574b21 邪見 omitted in some readings; 574b29 習/集 and 574c07 rephrasing of eradicated desire and ill will. T51 843c23 多/幻, 843c24 無 omitted and 妬嫉/嫉妬, 844a17 無/無量, 844a26 repeated 行, 844a28 水/外. T582 966b13 凝/疑, 966b17 婬 omitted, 966b23/26 潔/㲲, 966c13 好首/好前, 966c16 斷求/斷末, 966c25 惟/唯 and 霍然 variant; 966c29 惟/唯. These readings qualify fine semantic correspondence; they do not erase the presence of the cloth, moral-mental purification and river motifs. SĀ 321a24 在/住; SĀ² 408c03–04 river names, 408c15 洗/沐, 408c19 諸/眾, 408c21 孾/嬰 and 408c24 善哉 omitted.
+
+## Comparative decisions
+
+- Common ground: genuine purification through ethical and mental conduct, not water. Five extended versions list stains/faults and use cloth imagery, four extended versions include directional immeasurables; T582 describes compassion without formula. The Pāli has 16 and the Chinese nominally 21 (do not harmonize enumeration where punctuation is ambiguous).
+- Exact Pāli causal sequence belongs to MN 7; EĀ has gladness with immeasurables before confidence, and further gladness and samādhi afterwards. MĀ/T51 directly progress from abandoning to immeasurables. T582 has reflection and dhyāna. This supports ethical cultivation and collectedness without fixing a cross-tradition numbered jhāna/fruit sequence.
+- Genuine purification is contrasted with ritual efficacy; SĀ and SĀ² describe uposatha differently. The verse family supports the distinction between observance and moral purity, not abolition of observance.
+- Read Anālayo’s narrative discussion as scholarship; his cited related Sundarika encounters (SN 7.9/Snp 3.4, SĀ 1184/SĀ² 99) concern other topics and are not classified as direct MN 7 parallels. Not a claim that every related discourse is reviewed here.
+- No complete Sanskrit, Tibetan or Gāndhārī recension identified in the consulted catalogue or scholarship. Further editions and independent specialist review remain open; research status partial.
