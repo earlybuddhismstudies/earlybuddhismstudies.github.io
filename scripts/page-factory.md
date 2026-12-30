@@ -51,6 +51,13 @@ The factory rejects missing/stale records and strongly coloured, dense or
 filled images. The independent Textual Studies structure workflow also rejects
 palette violations on all published sutta art, including manual page creation.
 These tests detect deviations but do not replace editorial visual review.
+For an art-only editorial replacement on an already-created textual study,
+preserve its immutable creation approval and digest. Add an
+`artwork_maintenance` object to its creation receipt containing the original
+art SHA-256, current complete input digest, and the same new-art style_review.
+The factory reconstructs the original digest with the old asset hash to ensure
+the source request is unchanged, and verifies the replacement asset. Do not
+change original source approvals or regenerate the published study.
 
 Thematic overview pages use the existing root URL convention. Other families,
 the Vinaya chapter generator, Similes & Metaphors and existing studies keep

@@ -309,7 +309,7 @@ def artwork_path(request):
     return f'assets/lotus/{folder}/{request["id"]}.webp'
 
 
-def request_inputs(root, path):
+def request_inputs(root, path, *, artwork_digest_override=None):
     request = load_json(root, path)
     if not isinstance(request, dict) or request.get('schema_version') != 1:
         raise ValueError('Request needs schema_version 1')
@@ -355,7 +355,7 @@ def request_inputs(root, path):
             raise ValueError(source + ': ' + '; '.join(parsed.errors))
     art = artwork_path(request)
     artwork = checked_path(root, art)
-    files[art] = sha256(artwork.read_bytes()) if artwork.exists() else None
+    files[art] = artwork_digest_override if artwork_digest_override is not None else (sha256(artwork.read_bytes()) if artwork.exists() else None)
     concept = request.get('concept_inputs', {})
     profile = None
     if family == 'concept' and concept:
@@ -787,7 +787,20 @@ def plan(root):
                 if receipt.get('request') != relative or receipt.get('family') != request['family'] or receipt.get('id') != request['id']:
                     raise ValueError('Creation receipt does not match request identity')
                 if receipt['input_digest'] != digest:
-                    raise ValueError('A created request changed. Maintain its existing page through the editorial workflow; creation does not regenerate studies.')
+                    # An editorial art-only replacement preserves the original
+                    # creation digest and source approval. Prove that the
+                    # unchanged request plus its original art still matches it.
+                    maintenance = receipt.get('artwork_maintenance', {})
+                    old_art = maintenance.get('original_art_sha256', '') if isinstance(maintenance, dict) else ''
+                    if (request['family'] != 'textual' or not SHA.fullmatch(str(old_art))
+                            or maintenance.get('input_digest') != digest
+                            or request_inputs(root, relative, artwork_digest_override=old_art)[3] != receipt['input_digest']):
+                        raise ValueError('A created request changed. Maintain its existing page through the editorial workflow; creation does not regenerate studies.')
+                    from check_sutta_structure import textual_style_review_errors, textual_palette_errors
+                    art = checked_path(root, artwork_path(request))
+                    art_errors = list(textual_style_review_errors(art, maintenance.get('style_review'))) + list(textual_palette_errors(art))
+                    if art_errors:
+                        raise ValueError('Artwork maintenance: ' + '; '.join(art_errors))
                 if not target.is_file():
                     raise ValueError('A previously created page is missing; explicit recovery is required')
                 item.update(status='preserved', current_output_sha256=sha256(target.read_bytes()),
