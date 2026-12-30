@@ -3,7 +3,6 @@ on:
   push:
     branches: [main]
     paths:
-      - '**.html'
       - 'assets/illustrated-passage.css'
       - 'assets/site-navigation.js'
       - 'scripts/audit_illustrated_prose.py'
