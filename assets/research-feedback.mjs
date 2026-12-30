@@ -178,7 +178,7 @@ export function mountParticipate({loadInbox=()=>import('/assets/community-inbox-
   dialog.addEventListener('click',event=>{
     const dismiss=backdropPress&&onBackdrop(event);
     backdropPress=false;
-    if(dismiss&&!sending&&dialog.open){dialog.close();launch.focus({preventScroll:true});}
+    if(dismiss&&!sending&&dialog.open)dialog.close();
   });
   dialog.addEventListener('close',()=>{backdropPress=false;launch.focus()});
   dialog.addEventListener('cancel',e=>{if(sending)e.preventDefault()});

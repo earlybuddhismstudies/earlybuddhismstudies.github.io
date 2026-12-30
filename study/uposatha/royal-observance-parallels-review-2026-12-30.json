@@ -1,0 +1,174 @@
+{
+  "schema": "ebs.uposatha.royal-observance-review.v1",
+  "concept": "uposatha",
+  "date": "2026-12-30",
+  "status": "bounded-original-context-review-checkpoint",
+  "overall_coverage": "partial",
+  "heading": {
+    "en": "Royal observance and the wheel-treasure: three Chinese witnesses",
+    "sv": "Kunglig observans och hjultjuvelen: tre kinesiska textvittnen"
+  },
+  "retrieval": {
+    "ebs_inventory_revision": "c991ddeb44b8305d6aa53b37d1d4a798259535ef",
+    "ebs_first": [
+      "study/uposatha/context-reviews.json",
+      "scripts/concept-reviews.json: Pīti / DN 17 / MĀ 68 (pit-p030, pit-result030)",
+      "_research-memory/primary-sources.json",
+      "study/uposatha/lay-parallel-ea43-2-review-2026-12-30.json",
+      "PR #25 current integrated context log, head b5617a26f1d0a6ea30d345763d333739f563bb67"
+    ],
+    "compact_brief": {
+      "artifact_id": 18265552432,
+      "run_id": 52809589205,
+      "revision": "72d8ea561f7e137d2b4e107779041b69c8d5d705",
+      "path": "uposatha/parallels.jsonl",
+      "queue_leads": [
+        "P1 dn17:1.12.2,2.15.5 / ma68",
+        "P1 mn129:36.2 / ma199",
+        "P1 mn83:12.3,13.17,13.5 / ma67"
+      ],
+      "note": "The generic decision packet/dossier/orchestrator routes other studies; use the Uposatha-specific concept-briefs and reconcile with PR #25, rather than repeating the three Chinese witnesses listed as starting points. Exact source registry pin prevails over the brief's different SC Data snapshot."
+    },
+    "gap": "EBS has complete English contexts and selected Pāli readings for DN 17, MN 129 and MN 83, but no Uposatha original-context record for the three Chinese witnesses. Pīti independently uses MĀ 68 for a jhāna passage. Current P1 links for DN 17 and MN 129 select proper-name segments, not the actual observance clauses. MĀ 68's explicit cross-reference to the preceding account of the royal treasures creates a direct need to inspect MĀ 67, also an identified MN 83 parallel. Fetch these EBS-pinned originals only; no broad external discovery.",
+    "raw_local_only_published": false
+  },
+  "sources": [
+    {
+      "uid": "ma68",
+      "lang": "lzh",
+      "repository": "suttacentral/sc-data",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "path": "html_text/lzh/sutta/ma/ma68.html",
+      "blob": "0989250b5d8650f2801043bdc809e2b2c2562136",
+      "scope": "Entire received Chinese discourse from opening through conclusion and colophon, T I no. 26, 515b05–518b29; colophon 518c01–03.",
+      "url": "https://suttacentral.net/ma68/lzh/taisho#t0515b05"
+    },
+    {
+      "uid": "ma199",
+      "lang": "lzh",
+      "repository": "suttacentral/sc-data",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "path": "html_text/lzh/sutta/ma/ma199.html",
+      "blob": "9fe6c44caffb89fb28b238deec1ccff67223643d",
+      "scope": "Entire received Chinese discourse from opening through conclusion and colophon, T I no. 26, 759a20–763a22; colophon 763a23–24.",
+      "url": "https://suttacentral.net/ma199/lzh/taisho#t0759a20"
+    },
+    {
+      "uid": "ma67",
+      "lang": "lzh",
+      "repository": "suttacentral/sc-data",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "path": "html_text/lzh/sutta/ma/ma67.html",
+      "blob": "cf5b68b81673e24fb22398c42e8767abe57ec839",
+      "scope": "Entire received Chinese discourse from opening through conclusion and colophon, T I no. 26, 511c23–515b01; colophon 515b02–03.",
+      "url": "https://suttacentral.net/ma67/lzh/taisho#t0511c23"
+    },
+    {
+      "uid": "dn17",
+      "lang": "pli",
+      "repository": "suttacentral/bilara-data",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/dn/dn17_root-pli-ms.json",
+      "blob": "8cc5e7e336b1386166639131f1ef02359cfdcae7",
+      "scope": "Reused previous complete English context record; rechecked all original Pāli uposatha-string hits and immediate context in current pin plus selected outcome passages. No fresh full Pāli-discourse reading claimed.",
+      "url": "https://suttacentral.net/dn17/pli/ms"
+    },
+    {
+      "uid": "mn129",
+      "lang": "pli",
+      "repository": "suttacentral/bilara-data",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/mn/mn129_root-pli-ms.json",
+      "blob": "a257dad85e2e8956085af64a083ae6c8dc6edf36",
+      "scope": "Reused previous complete English context record; rechecked all original Pāli uposatha-string hits and immediate context in current pin plus selected outcome passages. No fresh full Pāli-discourse reading claimed.",
+      "url": "https://suttacentral.net/mn129/pli/ms"
+    },
+    {
+      "uid": "mn83",
+      "lang": "pli",
+      "repository": "suttacentral/bilara-data",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/mn/mn83_root-pli-ms.json",
+      "blob": "6e5e265c344d069293bafaef4f44dfa3d8d6e065",
+      "scope": "Reused previous full English context record; all original observance clauses and the final eightfold-path qualification independently rechecked in current pin. No fresh full Pāli reading claimed.",
+      "url": "https://suttacentral.net/mn83/pli/ms"
+    }
+  ],
+  "findings": [
+    {
+      "id": "proper-name-versus-practice",
+      "loci": [
+        "DN 17:1.7.3,1.7.6,1.12.2,2.5.5,2.10.11,2.11.15,2.12.12,2.14.4,2.15.5",
+        "MN 129:34.2,34.4,36.2",
+        "MĀ 67 T I 512b13–16"
+      ],
+      "en": "Current pinned Pāli original confirms two observance-bearing segments in each of DN 17 and MN 129. The DN 17 seven remaining string hits and MN 129:36.2 are the elephant's proper name, explicitly introduced by nāma nāgarājā in DN 17:1.12.2/MN 129:36.2 and repeated in DN 17. The P1 candidate refs in the current concept brief point to these name hits; do not promote them to observance evidence. MĀ 67's white elephant with seven limbs is named 于娑賀; this is a corresponding named treasure in the Chinese received narrative, but no certain Indic reconstruction from these characters is supplied. Distinguish the lexical exclusion from the actual fifteenth-day practice clauses.",
+      "sv": "Det nuvarande versionsbundna pālioriginalet bekräftar två segment med observans i vardera DN 17 och MN 129. De övriga sju strängträffarna i DN 17 och MN 129:36.2 är elefantens egennamn, uttryckligen introducerat genom nāma nāgarājā i DN 17:1.12.2/MN 129:36.2 och upprepat i DN 17. P1-hänvisningarna i den aktuella konceptsidan rör dessa namnträffar; gör dem inte till observansbelägg. MĀ 67:s vita elefant med sju lemmar heter 于娑賀; det är en motsvarande namngiven juvel i den kinesiska berättelsen, men någon säker rekonstruktion av det indiska namnet utifrån tecknen tillförs inte. Håll den lexikala uteslutningen skild från de faktiska observanspassagerna om den femtonde dagen."
+    },
+    {
+      "id": "ma68-explicit-abbreviation",
+      "loci": [
+        "DN 17:1.7.1–7,1.12.1–6",
+        "MĀ 68 T I 516a03–08",
+        "MĀ 67 T I 512a01–513b27"
+      ],
+      "en": "MĀ 68's complete received body names King Mahāsudarśana as a wheel-turner with seven treasures and four human excellences, then says 如前所說七寶、四種人如意之德 (as the seven treasures and four excellences were explained before). The detailed fifteenth-day wheel appearance and named elephant are not separately written here. The immediately preceding MĀ 67 actually contains the complete seven-treasure/four-excellence account. Thus the absence of the explicit observance frame in MĀ 68 is an abbreviated/cross-referenced presentation, not evidence that that tradition lacks the royal calendar motif. Do not copy MĀ 67's exact wording into MĀ 68 as a direct quotation or assert certain original cross-reference history.",
+      "sv": "MĀ 68:s hela bevarade text beskriver kung Mahāsudarśana som världshärskare med sju juveler och fyra mänskliga förträffligheter, och hänvisar sedan till den tidigare förklaringen av de sju juvelerna och fyra förträffligheterna (如前所說七寶、四種人如意之德). Den detaljerade framställningen av hjuljuvelens ankomst den femtonde dagen och den namngivna elefanten skrivs inte ut separat här. Den omedelbart föregående MĀ 67 innehåller faktiskt den utförliga framställningen av sju juveler och fyra förträffligheter. Följaktligen beror den uteblivna uttryckliga observansramen i MĀ 68 på en förkortad framställning med hänvisning, inte ett belägg för att traditionen saknar det kungliga kalendermotivet. Citera inte MĀ 67:s exakta ordalydelse som om den stod i MĀ 68, och hävda inte säker historia för hänvisningens uppkomst."
+    },
+    {
+      "id": "ma67-royal-recitation-and-calendar",
+      "loci": [
+        "MĀ 67 T I 512a05–16,512b13–16,514b08–21,514c01–10,515a03–06",
+        "DN 17:1.7.3–7",
+        "MN 129:34.2–5",
+        "MN 83:3.3,12.3,13.5,13.9,13.17,15.10,15.15,16.4"
+      ],
+      "en": "MĀ 67 uses the phrase 月十五日說從解脫時 for King Mahādeva's wheel appearance and repeats it in the king's recollection of what he had heard from ancients. He bathes and ascends the palace before the treasure appears. This is a close calendar/royal narrative comparator to the two Pāli wheel-treasure clauses, whose wording is tadahuposathe pannarase ... uposathikassa. The Chinese refers literally to reciting the discipline/liberation rules, not an enumerated lay eight-factor formula. The king's status means it must not be automatically identified with monastic Pātimokkha procedure. In the Nimi episode MĀ 67 explicitly links right rule, observed dharma-fast/observance (奉持法齋), the eighth, fourteenth and fifteenth days, and giving to those in need. The date phrase directly introduces giving; avoid insisting its grammatical attachment is identical to Pāli. MN 83 explicitly names observance on those three days for both Maghadeva and Nimi and describes Nimi bathed on the fifteenth-day observance when Sakka appears; the Chinese does not independently date Sakka's arrival here. Nimi's MĀ verse declines borrowed heavenly enjoyment in favour of returning to do good and make merit; MN 83:15.13–15 expressly promises continued right conduct and observance. The date is contextual and the gifts are part of wider righteous conduct, not a prescribed identical set of eight restraints.",
+      "sv": "MĀ 67 använder uttrycket 月十五日說從解脫時 när kung Mahādevas hjuljuvel framträder, och upprepar det i kungens erinring av vad han hört från de äldre. Han badar och går upp i palatset innan juvelen framträder. Detta är ett nära kungligt kalender- och berättelsebelägg i jämförelse med pālitexternas hjuljuvelpassager, där ordalydelsen är tadahuposathe pannarase ... uposathikassa. Kinesiskan talar bokstavligen om recitation av disciplin-/befrielseregler, inte en uppräknad åttafaldig lekmannaformel. Kungens ställning innebär att skildringen inte automatiskt ska likställas med munkarnas Pātimokkha-förfarande. I Nimi-avsnittet förbinder MĀ 67 uttryckligen rättfärdigt styre, observans av den rätta fastan (奉持法齋), månadens åttonde, fjortonde och femtonde dagar samt givmildhet till behövande. Datumuttrycket introducerar direkt givandet; hävda inte att dess grammatiska anknytning är identisk med pāli. MN 83 anger uttryckligen observans dessa tre dagar för både Maghadeva och Nimi och skildrar hur den badade Nimi iakttar den femtonde dagens observans när Sakka framträder; kinesiskan daterar inte självständigt Sakkas ankomst här. Nimis vers i MĀ avböjer lånad himmelsk njutning till förmån för att återvända, göra gott och förvärva förtjänst; MN 83:15.13–15 lovar uttryckligen fortsatt rättfärdighet och observans. Datumet är kontextuellt och gåvorna ingår i ett bredare rättfärdigt levnadssätt, inte i en föreskriven identisk uppsättning åtta återhållsamhetsfaktorer."
+    },
+    {
+      "id": "ma199-compressed-comparison-not-a-calendar",
+      "loci": [
+        "MN 129:33–47,34.2,34.4,36.2,48.4–49.4",
+        "MĀ 199 T I 762b24–762c25,763a06–21"
+      ],
+      "en": "MĀ 199's complete received body contrasts foolish and wise bodily, verbal and mental conduct, their present regret/gladness and future destinations. It compares a wheel-turning ruler with seven treasures and four human excellences to divine pleasure, using the stone/mountain comparison, but does not individually describe the seven treasures, recount the wheel's fifteenth-day appearance, or name the elephant. Unlike MĀ 68, the comparison does not explicitly say to supply an earlier written account. This is a non-attestation in the received MĀ 199 passage, not a conclusion about the original form or date of either recension. The text concludes with abandoning foolish conduct and taking up wise conduct, rather than promising heavenly rebirth through a royal observance alone.",
+      "sv": "MĀ 199:s hela bevarade text kontrasterar dåraktigt och vist kroppsligt, verbalt och mentalt handlande, dess nuvarande ånger/glädje och framtida destinationer. Den jämför en världshärskare med sju juveler och fyra mänskliga förträffligheter med himmelsk njutning genom jämförelsen mellan stenen och berget, men beskriver inte varje juvel för sig, berättar inte om hjulets ankomst den femtonde dagen och namnger inte elefanten. Till skillnad från MĀ 68 anger jämförelsen inte uttryckligen att en tidigare nedskriven framställning ska fyllas i. Detta är en icke-attestering i det bevarade avsnittet i MĀ 199, inte en slutsats om den ursprungliga formen eller dateringen av någon recension. Texten avslutas med att dåraktig livsföring ska överges och vis livsföring anammas, snarare än ett löfte om himmelsk återfödelse genom enbart kunglig observans."
+    },
+    {
+      "id": "liberation-boundary",
+      "loci": [
+        "MN 83:21.7–17",
+        "MĀ 67 T I 515a07–29",
+        "DN 17:2.1.1–5,2.3.1–4,2.13.3–8,2.16.1–5",
+        "MĀ 68 T I 517a01–19,518a02–518b28"
+      ],
+      "en": "MN 83 expressly limits the earlier good tradition to Brahmā-world rebirth, not dispassion, cessation, awakening or nibbāna, and contrasts it with the present noble eightfold path. MĀ 67 similarly says the earlier teaching did not reach ultimate purity, completion of the holy life or freedom from all suffering, and identifies the present succession to be protected as the eightfold noble path. In DN 17, the king attributes his wealth to a wider triad of giving, self-taming and restraint, then practises jhāna and the brahmavihāras; he is reborn in Brahmā's world and the Buddha's closing message stresses impermanence and letting go. In MĀ 68 he abandons inclination for sensuality and practises first jhāna in four chambers, then the four immeasurables, with Brahmā rebirth and an explicit former-teaching/current-liberation contrast. This is consistent with EBS's existing qualification that observance is not on its own a sufficient condition for final release. Do not convert the narrative's wider limitations into a proof that any observance, jhāna or brahmavihāra cannot form part of the liberating path.",
+      "sv": "MN 83 begränsar uttryckligen den tidigare goda traditionen till återfödelse i Brahmās värld, inte lidelsefrihet, upphörande, uppvaknande eller nibbāna, och kontrasterar den med den nuvarande ädla åttafaldiga vägen. MĀ 67 säger på motsvarande sätt att den tidigare läran inte nådde yttersta renhet, det heliga livets fullbordan eller befrielse från allt lidande, och identifierar den nuvarande traditionen som ska bevaras med den ädla åttafaldiga vägen. I DN 17 tillskriver kungen sin rikedom en bredare triad av givmildhet, självbehärskning och återhållsamhet, utövar sedan jhāna och brahmavihāra; han återföds i Brahmās värld och Buddhans avslutning betonar förgänglighet och att släppa taget. I MĀ 68 överger han inriktningen på sinnlighet och utövar första jhāna i fyra rum, sedan de fyra omätbara, med återfödelse hos Brahmā och en uttrycklig kontrast mellan den tidigare läran och nuvarande befrielse. Detta är förenligt med EBS befintliga kvalificering: observansen är inte i sig ett tillräckligt villkor för slutlig befrielse. Förvandla inte berättelsens begränsning av den bredare tidigare praktiken till ett bevis för att observans, jhāna eller brahmavihāra inte kan ingå i den befriande vägen."
+    }
+  ],
+  "integration": {
+    "state": "Research-only checkpoint; bilingual drafting and publication remain next distinct phases. PR #25 contains prior Uposatha updates; all four content/template checks passed, site-wide style gate failed (720 inventoried, 713 failed: editorial typography and viewport overflow).",
+    "proposed_context_records": [
+      "ma68",
+      "ma199",
+      "ma67"
+    ],
+    "count_effect": "Three new independently read Chinese contexts after integration; if added to PR #25's 71, total becomes 74. No new Pāli occurrence or numbered extract. Existing named elephant exclusions remain unchanged.",
+    "targets": [
+      "Uposatha calendar/context section; distinguish MĀ 68's explicit abbreviation from MĀ 199's concise non-attestation, and add positive MĀ 67 dated royal evidence.",
+      "Uposatha definition families: calendar, ritual/recitation contextual usage, fruit/path qualifications; count records separately from selected extracts.",
+      "Lay instruction thematic study: check whether its existing presentation needs the MĀ 67 evidence on right rule and generosity; distinguish dates attached to giving from explicit Pāli dates for observance.",
+      "Recognizing the True Dhamma and The Path to Liberation: evaluate the MN 83/MĀ 67 ending as supporting evidence for the eightfold-path succession, without claiming Uposatha alone is liberation.",
+      "Pīti/jhāna: reuse the existing independent MĀ 68 finding rather than creating duplicate or new claims; update only if the present contextual reading changes a conclusion."
+    ],
+    "next": "Reconcile and integrate the above three witness records with PR #25. Next bounded parallel: EĀ 50.4/MN 83, or another priority candidate after a fresh brief and the latest register."
+  },
+  "limits": [
+    "Internal AI-assisted comparison, not independent specialist peer review.",
+    "All three received Chinese originals independently read in pinned SC Data HTML; no independent printed Taishō/CBETA XML collation. Prior English full-context records for the Pāli texts explicitly retained; targeted Pāli passages rechecked, not falsely recorded as fresh full Pāli readings.",
+    "MĀ 68 cross-reference points to the seven treasures described in the immediately preceding MĀ 67 in the received collection. Do not claim that reference fixes every word of an original lost passage.",
+    "The lexical search tool's first two P1 leads were proper-name hits, not genuine observance attestations. No widening of Pāli counts or complete-corpus claim.",
+    "No raw local-only Chinese witness is republished. No inferred historical dates from variation alone."
+  ]
+}
