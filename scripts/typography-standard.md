@@ -35,4 +35,4 @@ with a documented reason. The markup and research records stay unchanged.
 
 `scripts/test_typography_live.mjs` checks representative page families in
 Chromium, using the same real browser at desktop, phone and tablet widths in both
-themes. The existing public style audit still covers the full editorial site.
+themes. The public style audit measures the computed typography of all visible elements covered by the approved semantic layer on every public document, including page titles outside the scope as an explicit failure. It checks all five desktop/tablet/phone widths (1440, 1024, 768, 390 and 320 CSS px) in day and night. The source inventory fails if a new standalone reading document has no common stylesheet or navigation entry.

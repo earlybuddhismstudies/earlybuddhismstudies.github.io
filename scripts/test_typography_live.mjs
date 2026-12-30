@@ -48,6 +48,7 @@ if(!skipLocalInventory){
     missing.push(path);
   }
   console.log('EBS_TYPOGRAPHY_INVENTORY '+JSON.stringify({direct,viaNavigation,redirectsOrFragments,standaloneWithoutSharedEntry:missing}));
+  assert.equal(missing.length,0,'Standalone pages missing the shared editorial stylesheet: '+missing.join(', '));
 }
 const profile=await mkdtemp(join(tmpdir(),'ebs-type-'));
 const chrome=spawn(executable,['--headless','--no-sandbox','--disable-gpu','--disable-dev-shm-usage','--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'],{stdio:'ignore'});

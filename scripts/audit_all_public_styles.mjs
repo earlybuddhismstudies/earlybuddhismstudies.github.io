@@ -9,7 +9,7 @@ import { editorialDividerConflicts } from '../assets/editorial-dividers.mjs';
 import { siteSections } from '../assets/white-lotus.js';
 
 const args = process.argv.slice(2);
-const widths = [1440,390,320];
+const widths = [1440,1024,768,390,320];
 const git = (...a) => execFileSync('git',a,{encoding:'utf8',maxBuffer:32*1024*1024});
 const sleep = n => new Promise(r=>setTimeout(r,n));
 const routeFor = p => '/' + p.replace(/(^|\/)index\.html$/, '$1');
@@ -45,7 +45,77 @@ async function plan() {
   if(process.env.GITHUB_OUTPUT)await writeFile(process.env.GITHUB_OUTPUT,'matrix='+JSON.stringify(Array.from({length:shardCount},(_,i)=>i))+'\n',{flag:'a'});
 }
 
-function inspect(expectedWidth,night,findEditorialDividerConflicts,expectedMenu) {
+
+/* Check the actual computed presentation of every visible element addressed by
+   the approved typography layer, not just its stylesheet or a sample heading.
+   The layer defines semantic exclusions (cards, diagrams, exercises, source
+   language, etc.); those are not silently restyled as ordinary reading text. */
+function inspectTypography(night) {
+  const issues=[], metrics={headings:0,prose:0,tables:0,captions:0,credits:0,links:0,other:0};
+  const add=(detail)=>{if(issues.length<12)issues.push({rule:'editorial-typography',detail:String(detail).slice(0,240)});};
+  const root=getComputedStyle(document.documentElement),rem=parseFloat(root.fontSize);
+  if(root.getPropertyValue('--ebs-typography-version').trim()!=='1')add('Shared editorial typography version missing');
+  const tokens={ink:night?'rgb(233, 223, 204)':'rgb(48, 45, 39)',muted:night?'rgb(189, 178, 159)':'rgb(117, 99, 78)',link:night?'rgb(224, 187, 126)':'rgb(133, 81, 44)'};
+  const width=innerWidth, sizes=width<=760?[38,28,23,20,18,15,14,13]:width<=1180?[44,31,24,20,18.5,15.5,14,13]:[52,34,26,21,19,16,14,13];
+  const typeNames=['h1','h2','h3','h4','body','table','caption','credit'];
+  const expectedSize=Object.fromEntries(typeNames.map((name,i)=>[name,sizes[i]*rem/16]));
+  const visible=e=>e.getClientRects().length>0&&getComputedStyle(e).visibility!=='hidden'&&!e.closest('[hidden],[aria-hidden="true"]');
+  const normalizeFont=s=>(s||'').replace(/["']/g,'').replace(/\s+/g,' ').replace(/\s*,\s*/g,',').trim().toLowerCase();
+  const matches=new Map(),seen=new Set();let layerCount=0;
+  const properties=['font-size','color','line-height','font-family','font-style','font-weight'];
+  function walk(rules,inLayer=false){
+    for(const rule of rules){
+      if(rule.styleSheet){sheet(rule.styleSheet,inLayer);continue;}
+      if(rule.constructor.name==='CSSMediaRule'&&!matchMedia(rule.conditionText).matches)continue;
+      if(rule.constructor.name==='CSSSupportsRule'&&!CSS.supports(rule.conditionText))continue;
+      const isLayer=rule.constructor.name==='CSSLayerBlockRule'&&rule.name==='ebs-typography';
+      if(isLayer)layerCount++;
+      if(rule.cssRules){walk(rule.cssRules,inLayer||isLayer);continue;}
+      if(!inLayer||!rule.selectorText||!rule.style)continue;
+      const styles=Object.fromEntries(properties.flatMap(p=>{const v=rule.style.getPropertyValue(p);return v?[[p,v.trim()]]:[]}));
+      if(!Object.keys(styles).length)continue;
+      let nodes;try{nodes=document.querySelectorAll(rule.selectorText)}catch{add('Unusable typography selector: '+rule.selectorText);continue;}
+      for(const node of nodes){
+        if(!visible(node))continue;
+        if(!matches.has(node))matches.set(node,{});
+        Object.assign(matches.get(node),styles);
+      }
+    }
+  }
+  function sheet(s,inLayer=false){if(!s||seen.has(s))return;seen.add(s);try{walk(s.cssRules,inLayer)}catch{}}
+  for(const s of document.styleSheets)sheet(s);
+  if(!layerCount)add('Approved typography layer not loaded');
+  const label=e=>(e.tagName+(e.id?'#'+e.id:'')+' '+(e.textContent||'').trim().replace(/\s+/g,' ').slice(0,75));
+  const colorToken=v=>v?.match(/var\(--ebs-type-(ink|muted|link)\)/)?.[1];
+  for(const [e,p] of matches){
+    const type=p['font-size']?.match(/var\(--ebs-type-(h[1-4]|body|table|caption|credit)\)/)?.[1];
+    const c=getComputedStyle(e),size=parseFloat(c.fontSize);
+    if(type){
+      const metric=/^h/.test(type)?'headings':type==='body'?'prose':type==='table'?'tables':type==='caption'?'captions':'credits';
+      metrics[metric]++;
+      if(Math.abs(size-expectedSize[type])>.25)add(label(e)+' size '+size+' expected '+expectedSize[type]);
+      const lead=p['line-height']==='var(--ebs-type-leading)'?1.65:Number(p['line-height']);
+      if(Number.isFinite(lead)&&lead>0&&Math.abs(parseFloat(c.lineHeight)/size-lead)>.035)add(label(e)+' leading '+c.lineHeight+' expected '+lead);
+    }else if(e.tagName==='A')metrics.links++;else metrics.other++;
+    const tok=colorToken(p.color);
+    if(tok&&c.color!==tokens[tok])add(label(e)+' ink '+c.color+' expected '+tokens[tok]);
+    if(p['font-family']){
+      const ref=p['font-family'].startsWith('var(--ebs-serif')?root.getPropertyValue('--ebs-serif'):p['font-family'].startsWith('var(--wl-face')?c.getPropertyValue('--wl-face')||'Lotus,Georgia,serif':null;
+      if(ref&&normalizeFont(ref)!==normalizeFont(c.fontFamily))add(label(e)+' typeface '+c.fontFamily+' expected '+ref);
+    }
+    if(p['font-style']==='normal'&&c.fontStyle!=='normal')add(label(e)+' heading is not upright');
+    if(p['font-weight']&&/^\d+$/.test(p['font-weight'])&&c.fontWeight!==p['font-weight'])add(label(e)+' weight '+c.fontWeight+' expected '+p['font-weight']);
+  }
+  // An unrecognized visible page title cannot quietly evade coverage through a
+  // new legacy wrapper. Navigation and interactive component titles are exempt.
+  for(const e of document.querySelectorAll('h1')){
+    if(!visible(e)||e.closest('header,nav,aside,footer,form,figure,table,dialog,[role=dialog],[data-ebs-preserve-typography],.flashcard,.study-card,.ts-card,.home-card,.tile,#owner-workspace')||e.closest('#workspace')&&e.id!=='page-title')continue;
+    if(!matches.has(e))add(label(e)+' page title is outside the approved typography scope');
+  }
+  return {issues,metrics};
+}
+
+function inspect(expectedWidth,night,findEditorialDividerConflicts,expectedMenu,checkTypography) {
   const issues=[], metrics={links:0,underlined:0,notes:0,diagrams:0,progress:0,figures:0};
   const add=(rule,detail)=>{if(issues.filter(x=>x.rule===rule).length<8)issues.push({rule,detail:String(detail).slice(0,240)})};
   const visible=e=>!!e&&e.getClientRects().length>0&&getComputedStyle(e).visibility!=='hidden'&&!e.closest('[hidden],[aria-hidden="true"]');
@@ -145,6 +215,8 @@ function inspect(expectedWidth,night,findEditorialDividerConflicts,expectedMenu)
       if(expectedWidth<600&&s.cssFloat!=='none')add('mobile-illustration-float',label(im));
     }
   }
+  const typography=checkTypography(night);
+  issues.push(...typography.issues);metrics.typography=typography.metrics;
   return {issues,metrics};
 }
 
@@ -194,12 +266,12 @@ async function audit() {
         await until(()=>evaluate('document.body.classList.contains("ps-shell")&&!!document.querySelector("link[href*=white-lotus]")?.sheet&&document.documentElement.dataset.ebsLayoutReady==="1"'),route+' shared layout',10000).catch(()=>{});
         await evaluate('Promise.race([document.fonts.ready,new Promise(r=>setTimeout(r,1500))])');
         for(const width of widths){
-          await call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<600});
-          await call('Emulation.setTouchEmulationEnabled',{enabled:width<600,maxTouchPoints:1});
+          await call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<=1024});
+          await call('Emulation.setTouchEmulationEnabled',{enabled:width<=1024,maxTouchPoints:1});
           for(const night of [false,true]){
             await evaluate('(()=>{if(document.documentElement.hasAttribute("data-ebs-night")!=='+night+')document.querySelector("[data-ebs-night-toggle]")?.click()})()');
             await sleep(120);
-            const state=await evaluate('('+inspect.toString()+')('+width+','+night+',('+editorialDividerConflicts.toString()+'),'+JSON.stringify(siteSections.map(([title,...links])=>[title,...links.map(([href])=>href)]))+')');
+            const state=await evaluate('('+inspect.toString()+')('+width+','+night+',('+editorialDividerConflicts.toString()+'),'+JSON.stringify(siteSections.map(([title,...links])=>[title,...links.map(([href])=>href)]))+',('+inspectTypography.toString()+'))');
             cases.push({width,theme:night?'night':'day',...state});
           }
         }
@@ -220,9 +292,13 @@ async function report(){
   for(const file of files){const data=JSON.parse(await readFile(join('style-results',file),'utf8'));if(data.commit!==cfg.commit){malformed++;continue;}for(const page of data.results){if(map.has(page.route))malformed++;map.set(page.route,page);}}
   const missing=cfg.selected.filter(p=>!map.has(p)),failed=[],redirects=[],counts={};
   let cases=0,passed=0;
+  const typographyTotals={headings:0,prose:0,tables:0,captions:0,credits:0,links:0,other:0},typographyFailures=[];
   for(const [route,p] of map){
     if(p.redirect){redirects.push({route,to:p.redirect});continue;}
     cases+=p.cases.length;
+    for(const c of p.cases){for(const [k,v] of Object.entries(c.metrics?.typography||{}))typographyTotals[k]=(typographyTotals[k]||0)+v;}
+    const typeIssues=p.cases.flatMap(c=>c.issues.filter(i=>i.rule==='editorial-typography').map(i=>({...i,width:c.width,theme:c.theme})));
+    if(typeIssues.length)typographyFailures.push({route,issues:typeIssues});
     const issues=p.cases.flatMap(c=>c.issues.map(i=>({...i,width:c.width,theme:c.theme})));
     const combinations=new Set(p.cases.map(c=>c.width+':'+c.theme));
     if(p.error||p.cases.length!==widths.length*2||widths.some(w=>['day','night'].some(t=>!combinations.has(w+':'+t)))||issues.length){
@@ -230,13 +306,13 @@ async function report(){
       for(const i of issues)counts[i.rule]=(counts[i.rule]||0)+1;
     }else passed++;
   }
-  const result={commit:cfg.commit,mode:cfg.mode,publicPages:cfg.all.length,selected:cfg.selected.length,passed,redirects,excluded:cfg.excluded,failed,missing,malformed,cases,byRule:counts};
+  const result={commit:cfg.commit,mode:cfg.mode,publicPages:cfg.all.length,selected:cfg.selected.length,passed,redirects,excluded:cfg.excluded,failed,missing,malformed,cases,byRule:counts,typography:{measurements:typographyTotals,failed:typographyFailures}};
   await writeFile('style-results/report.json',JSON.stringify(result,null,2));
   const lines=['# EBS public style quality','',
     'Commit: '+cfg.commit,'Mode: '+cfg.mode,'',
     '| Public HTML inventory | Selected | Passed | Redirects | Failed | Missing | Viewport/theme cases |','|---:|---:|---:|---:|---:|---:|---:|',
     '| '+[cfg.all.length,cfg.selected.length,passed,redirects.length,failed.length,missing.length,cases].join(' | ')+' |','',
-    'Widths: 1440, 390 and 320 CSS px, day and night. Full per-route evidence and explicitly excluded implementation files are in the JSON artifacts.','',
+    'Widths: 1440, 1024, 768, 390 and 320 CSS px, day and night. Full per-route evidence and explicitly excluded implementation files are in the JSON artifacts.','',
     '## Findings by rule',...Object.entries(counts).sort((a,b)=>b[1]-a[1]).map(([k,v])=>'- '+k+': '+v),'',
     '## Failed routes (first 80 shown)',...failed.slice(0,80).map(p=>'- '+p.route+': '+(p.error||[...new Set(p.issues.map(i=>i.rule))].join(', ')||'incomplete cases'))];
   if(missing.length)lines.push('Missing: '+missing.slice(0,30).join(', '));
@@ -245,6 +321,7 @@ async function report(){
   await writeFile('style-results/report.md',summary);
   if(process.env.GITHUB_STEP_SUMMARY)await writeFile(process.env.GITHUB_STEP_SUMMARY,summary,{flag:'a'});
   console.log('EBS_STYLE_SUMMARY '+JSON.stringify({inventory:cfg.all.length,selected:cfg.selected.length,passed,failed:failed.length,redirects:redirects.length,missing:missing.length,cases,malformed,byRule:counts}));
+  console.log('EBS_TYPE_AUDIT_SUMMARY '+JSON.stringify({selected:cfg.selected.length,cases,redirects:redirects.length,measurements:typographyTotals,failed:typographyFailures.length,missing:missing.length,examples:typographyFailures.slice(0,20).map(p=>({route:p.route,issue:p.issues[0]}))}));
   if(failed.length||missing.length||malformed)process.exitCode=1;
 }
 if(args[0]==='plan')await plan();
