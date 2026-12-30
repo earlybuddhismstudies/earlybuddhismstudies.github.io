@@ -273,12 +273,18 @@ async function audit() {
         }
         await until(()=>evaluate('document.body.classList.contains("ps-shell")&&!!document.querySelector("link[href*=white-lotus]")?.sheet&&document.documentElement.dataset.ebsLayoutReady==="1"'),route+' shared layout',10000).catch(()=>{});
         await evaluate('Promise.race([document.fonts.ready,new Promise(r=>setTimeout(r,1500))])');
+        // This is a static computed-style audit, not a transition animation test.
+        // A lazy link can start its colour transition on its first style read, long
+        // after the theme toggle. Disable only transition timing for the audit;
+        // the production selectors, colour tokens, sizes and layout remain intact.
+        await evaluate(`(()=>{const s=document.createElement('style');s.dataset.ebsAuditSettledLinks='1';s.textContent='a[href]{transition-property:none!important;transition-duration:0s!important;transition-delay:0s!important}';document.head.append(s);})()`);
         for(const width of widths){
           await call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<=1024});
           await call('Emulation.setTouchEmulationEnabled',{enabled:width<=1024,maxTouchPoints:1});
           for(const night of [false,true]){
             await evaluate('(()=>{if(document.documentElement.hasAttribute("data-ebs-night")!=='+night+')document.querySelector("[data-ebs-night-toggle]")?.click()})()');
-            await sleep(120);
+            await until(()=>evaluate('document.documentElement.hasAttribute("data-ebs-night")==='+night),route+' theme '+night,3000);
+            await evaluate('new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))');
             const state=await evaluate('('+inspect.toString()+')('+width+','+night+',('+editorialDividerConflicts.toString()+'),'+JSON.stringify(siteSections.map(([title,...links])=>[title,...links.map(([href])=>href)]))+',('+inspectTypography.toString()+'))');
             cases.push({width,theme:night?'night':'day',...state});
           }

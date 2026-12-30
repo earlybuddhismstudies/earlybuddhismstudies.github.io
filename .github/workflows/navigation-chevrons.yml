@@ -10,6 +10,11 @@ on:
       - 'scripts/test-dhamma-knowledge-map.mjs'
       - 'scripts/refresh_navigation_cache.py'
       - '.github/workflows/navigation-chevrons.yml'
+  pull_request:
+    paths:
+      - 'texts/dhamma-path-guide.html'
+      - 'scripts/test_navigation_chevrons.mjs'
+      - '.github/workflows/navigation-chevrons.yml'
   workflow_dispatch:
 permissions:
   contents: write

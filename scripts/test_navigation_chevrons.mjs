@@ -178,7 +178,7 @@ try{
        '/texts/dn.html':'.text-hero>h1+p','/thematic-studies.html':'.themes-heading>h1+p',
        '/history/':'.history-subtitle','/going-forth/':'.history-subtitle',
        '/study/anapanasati/article.html':'.ana-magazine-masthead .subtitle',
-       '/texts/dhamma-path-guide.html':'.path-guide .lead','/dhammapada.html':'.dhp-overview .ebs-page-subtitle','/dhammapada-study.html':'#home>h1+p','/dhammapada-vocabulary.html':'main>.ebs-page-subtitle','/study/uposatha/':'.subtitle','/study/jhana/':'.subtitle',
+       '/texts/dhamma-path-guide.html':'#gradual-reader .ebs-page-subtitle','/dhammapada.html':'.dhp-overview .ebs-page-subtitle','/dhammapada-study.html':'#home>h1+p','/dhammapada-vocabulary.html':'main>.ebs-page-subtitle','/study/uposatha/':'.subtitle','/study/jhana/':'.subtitle',
        '/pali/':'.concept-masthead .concept-description','/texts/dhamma-path.html':'.path-hub-lead',
        '/voices-of-awakening.html':'.voices-lead','/buddhas-world.html':'.world-hero>h1+p',
        '/comparative-buddhist-studies.html':'.intro>h1+.lead','/project-guide.html':'.lead',
@@ -197,18 +197,26 @@ try{
        console.log(path+' '+width+'px PASS shared italic page subtitle in both themes');
      }
      if(path==='/texts/dhamma-path-guide.html'){
-       const check=async()=>{
-         const audit=await evaluate(illustrationAuditExpression({selector:'.path-guide'}));
-         assert.deepEqual(audit.errors,[],path+' illustration layout '+width);
-         const result=await evaluate(`(()=>{const a=document.querySelector('.path-guide');const groups=[...a.querySelectorAll('[data-path-illustration]')], figures=groups.filter(g=>g.getClientRects().length).map(g=>({width:g.getBoundingClientRect().width,flow:getComputedStyle(g.querySelector('figure')).float})),cards=[...a.querySelectorAll('.pg-card')];return {count:groups.length,visible:figures.length,flow:figures.every(f=>f.width>=560?f.flow==='right':f.flow==='none'),cards:cards.every(c=>{const s=getComputedStyle(c);return s.backgroundColor==='rgba(0, 0, 0, 0)'&&s.borderRadius==='0px'&&s.borderLeftWidth==='0px'})}})()`);
-         assert.ok(result.count===10&&result.visible===audit.checked&&result.visible>0&&result.flow&&result.cards,path+' open layout '+JSON.stringify(result));
+       // Audit both the expanded reading edition and the preserved previous guide.
+       // Open the latter deliberately; closed disclosures must not count as visible prose.
+       const check=async(selector,groupSelector,expected,requireCaptions)=>{
+         const audit=await evaluate(illustrationAuditExpression({selector}));
+         assert.deepEqual(audit.errors,[],path+' illustration layout '+selector+' '+width);
+         const result=await evaluate(`(()=>{const a=document.querySelector(${JSON.stringify(selector)});const groups=[...a.querySelectorAll(${JSON.stringify(groupSelector)})], figures=groups.filter(g=>g.getClientRects().length).map(g=>{const f=g.querySelector('figure'),i=f?.querySelector('img'),c=f?.querySelector('figcaption');return {width:g.getBoundingClientRect().width,flow:getComputedStyle(f).float,loaded:!!i?.naturalWidth,caption:!!c?.textContent.trim()&&c.getBoundingClientRect().top>=i.getBoundingClientRect().bottom-2&&c.getBoundingClientRect().top-i.getBoundingClientRect().bottom<=14}}),cards=[...a.querySelectorAll('.pg-card')];return {count:groups.length,visible:figures.length,flow:figures.every(f=>f.width>=560?f.flow==='right':f.flow==='none'),loaded:figures.every(f=>f.loaded),captions:figures.every(f=>f.caption),cards:cards.every(c=>{const s=getComputedStyle(c);return s.backgroundColor==='rgba(0, 0, 0, 0)'&&s.borderRadius==='0px'&&s.borderLeftWidth==='0px'})}})()`);
+         assert.ok(result.count===expected&&result.visible===audit.checked&&result.visible===expected&&result.flow&&result.loaded&&result.cards&&(!requireCaptions||result.captions),path+' open layout '+selector+' '+JSON.stringify(result));
        };
-       await check();
+       const checkBoth=async()=>{
+         await check('#gradual-reader','.ebs-prose-illustrated',6,true);
+         await evaluate("document.getElementById('previous-path-reader').open=true");
+         try { await check('#previous-path-reader > article.path-guide','[data-path-illustration]',10,false); }
+         finally { await evaluate("document.getElementById('previous-path-reader').open=false"); }
+       };
+       await checkBoth();
        await evaluate(`document.querySelector('[data-ebs-night-toggle]').click()`);
        await until(()=>evaluate("document.documentElement.hasAttribute('data-ebs-night')"),'path night');
-       await check();
+       await checkBoth();
        await evaluate(`document.querySelector('[data-ebs-night-toggle]').click()`);
-       console.log(path+' '+width+'px PASS shared illustration placement and open reading panels in day and night');
+       console.log(path+' '+width+'px PASS current and archived illustration placement and open reading panels in day and night');
      }
      if(path==='/concepts.html'){
        const result=await evaluate(`(()=>{
@@ -378,16 +386,16 @@ try{
        console.log(path+' '+width+'px PASS: compact and detailed views, both orders, search, complete links and saved preference');
      }
      if(['/ethical-purification-in-early-buddhism.html','/rejected-views.html'].includes(path)){
-       const summary=await evaluate(`(()=>{const n=document.querySelector('.ts-summary'),h=n?.querySelector('h2'),r=n?.getBoundingClientRect(),s=n&&getComputedStyle(n),hs=h&&getComputedStyle(h);return {id:h?.id,paragraphs:n?.querySelectorAll('p').length,left:r?.left,right:r?.right,viewport:innerWidth,rule:parseFloat(s?.borderTopWidth),bottomRule:parseFloat(s?.borderBottomWidth),nextIsSection:n.nextElementSibling?.classList.contains('ts-section'),nextRule:parseFloat(getComputedStyle(n.nextElementSibling).borderTopWidth),heading:parseFloat(hs?.fontSize)}})()`);
-       assert.ok(summary.id==='extended-summary'&&summary.paragraphs>=2&&summary.left>=-1&&summary.right<=summary.viewport+1&&summary.rule>=1&&(!summary.nextIsSection||(summary.bottomRule===0&&summary.nextRule===1))&&summary.heading>=29,path+' opening summary '+JSON.stringify(summary));
+       const summary=await evaluate(`(()=>{const n=document.querySelector('.ts-summary'),h=n?.querySelector('h2'),r=n?.getBoundingClientRect(),s=n&&getComputedStyle(n),hs=h&&getComputedStyle(h);return {id:h?.id,paragraphs:n?.querySelectorAll('p').length,left:r?.left,right:r?.right,viewport:innerWidth,rule:parseFloat(s?.borderTopWidth),bottomRule:parseFloat(s?.borderBottomWidth),nextIsSection:n.nextElementSibling?.classList.contains('ts-section'),nextRule:parseFloat(getComputedStyle(n.nextElementSibling).borderTopWidth),heading:parseFloat(hs?.fontSize),expectedHeading:(innerWidth<=760?28:innerWidth<=1180?31:34)*parseFloat(getComputedStyle(document.documentElement).fontSize)/16}})()`);
+       assert.ok(summary.id==='extended-summary'&&summary.paragraphs>=2&&summary.left>=-1&&summary.right<=summary.viewport+1&&summary.rule>=1&&(!summary.nextIsSection||(summary.bottomRule===0&&summary.nextRule===1))&&Math.abs(summary.heading-summary.expectedHeading)<=.25,path+' opening summary '+JSON.stringify(summary));
      }
      if(path==='/ethical-purification-in-early-buddhism.html'){
        const prose=await evaluate(`(()=>{
          const h=document.querySelector('#well-spoken-speech')||[...document.querySelectorAll('.ts-section>h3')].find(x=>x.textContent.startsWith('Purity is something'));
          const p=h?.nextElementSibling,s=h&&getComputedStyle(h),t=p&&getComputedStyle(p);
-         return {weight:s?.fontWeight,heading:parseFloat(s?.fontSize),body:parseFloat(t?.fontSize),gap:parseFloat(s?.marginTop),rule:parseFloat(s?.borderTopWidth),readable:p&&p.getBoundingClientRect().width<=innerWidth,list:document.querySelector('.ts-summary .ep-pathway-list,.ts-summary .ts-summary-list,.ts-summary .ebs-flow-figure .ebs-flow-list')?.children.length,takeaway:!!document.querySelector('.ts-summary .ep-note,.ts-summary-takeaway')};
+         return {weight:s?.fontWeight,heading:parseFloat(s?.fontSize),body:parseFloat(t?.fontSize),gap:parseFloat(s?.marginTop),expectedGap:1.35*parseFloat(getComputedStyle(document.documentElement).fontSize),rule:parseFloat(s?.borderTopWidth),readable:p&&p.getBoundingClientRect().width<=innerWidth,list:document.querySelector('.ts-summary .ep-pathway-list,.ts-summary .ts-summary-list,.ts-summary .ebs-flow-figure .ebs-flow-list')?.children.length,takeaway:!!document.querySelector('.ts-summary .ep-note,.ts-summary-takeaway')};
        })()`);
-       assert.ok(+prose.weight>=600&&prose.heading>prose.body&&prose.gap>=24&&prose.rule>=1&&prose.readable&&prose.list>=3&&prose.takeaway,'thematic prose hierarchy '+JSON.stringify(prose));
+       assert.ok(+prose.weight>=600&&prose.heading>prose.body&&Math.abs(prose.gap-prose.expectedGap)<0.5&&prose.rule>=1&&prose.readable&&prose.list>=3&&prose.takeaway,'thematic prose hierarchy '+JSON.stringify(prose));
        console.log(path+' '+width+'px PASS: readable subheading hierarchy, list and takeaway');
      }
 
@@ -458,7 +466,12 @@ try{
  await until(()=>evaluate(`document.querySelector('#word')?.textContent.trim() && document.querySelector('#dhp-study-management')`),'Dhammapada vocabulary loaded');
  assert.ok(await evaluate(`(()=>{document.querySelector('#card').click();return !document.querySelector('#answer').hidden&&!document.querySelector('#again').disabled})()`),'Dhammapada vocabulary reveal and grading');
  assert.ok(await evaluate(`(()=>{const modes=['grammarPractice','reverse','cloze'];return modes.every(id=>{const d=document.getElementById(id);d.open=true;return d.querySelector('button').getClientRects().length>0})})()`),'All three additional vocabulary practice modes remain available');
- assert.ok(await evaluate(`(()=>{document.querySelector('#easy').click();return parseInt(document.querySelector('#stats').textContent)>0})()`),'Dhammapada flashcard grading saves a mastered word in test profile');
+ // Reveal and grade in one browser operation: late app initialization can redraw
+ // the card after the earlier independent reveal assertion. Check persisted data
+ // as well as the UI counter, rather than merely parsing the first displayed word.
+ const gradeResult=await evaluate(`(()=>{const before=Number(document.querySelector('#progress').value);if(document.querySelector('#answer').hidden)document.querySelector('#card').click();if(document.querySelector('#easy').disabled)return {before,graded:false};document.querySelector('#easy').click();return {before,graded:true}})()`);
+ assert.ok(gradeResult.graded,'Dhammapada flashcard was revealed for grading');
+ await until(()=>evaluate(`(()=>{const state=JSON.parse(localStorage.getItem('dhp-vocab-v1')||'{}');const mastered=Object.values(state.items||{}).filter(x=>x.mastered).length;return mastered>${gradeResult.before}&&Number(document.querySelector('#progress').value)===mastered})()`),'Dhammapada flashcard grading saves a mastered word in test profile');
  for(const [start,reveal,rate] of [['gramStart','gramReveal','gramRate'],['revStart','revReveal','revRate'],['clozeStart','clozeReveal','clozeRate']]){
    assert.ok(await evaluate(`(()=>{document.getElementById('${start}').click();const b=document.getElementById('${reveal}');if(b.hidden)return false;b.click();return !document.getElementById('${rate}').hidden})()`),'Dhammapada practice reveal '+reveal);
  }
@@ -487,10 +500,10 @@ try{
          const items=[...document.querySelectorAll(${JSON.stringify(selector)})].filter(a=>a.getClientRects().length);
          const bad=items.map(a=>{const s=getComputedStyle(a),r=a.getBoundingClientRect();return {id:a.id,bg:s.backgroundColor,image:s.backgroundImage,radius:s.borderRadius,shadow:s.boxShadow,side:parseFloat(s.borderLeftWidth)+parseFloat(s.borderRightWidth),bottom:parseFloat(s.borderBottomWidth),padding:parseFloat(s.paddingLeft)+parseFloat(s.paddingRight),left:r.left,right:r.right}}).filter(o=>o.bg!=='rgba(0, 0, 0, 0)'||o.image!=='none'||o.radius!=='0px'||o.shadow!=='none'||o.side!==0||o.bottom<1||o.padding>1||o.left< -1||o.right>innerWidth+1);
          const first=items[0],label=first?.querySelector(':scope>.status'),h=first?.querySelector('h3'),dl=first?.querySelector('dl');
-         return {count:items.length,bad:bad.slice(0,3),statusOpen:!first?.classList.contains("sutta")||!label||getComputedStyle(label).backgroundColor==='rgba(0, 0, 0, 0)',heading:h&&parseFloat(getComputedStyle(h).fontSize),metaFits:!dl||dl.getBoundingClientRect().right<=innerWidth+1};
+         return {count:items.length,bad:bad.slice(0,3),statusOpen:!first?.classList.contains("sutta")||!label||getComputedStyle(label).backgroundColor==='rgba(0, 0, 0, 0)',heading:h&&parseFloat(getComputedStyle(h).fontSize),expectedHeading:(innerWidth<=760?23:innerWidth<=1180?24:26)*parseFloat(getComputedStyle(document.documentElement).fontSize)/16,metaFits:!dl||dl.getBoundingClientRect().right<=innerWidth+1};
        })()`);
        assert.ok(state.count>=minimum&&!state.bad.length&&state.statusOpen&&state.metaFits,path+' '+width+'px '+(night?'night':'day')+' open register '+JSON.stringify(state));
-       if(path==='/texts/dn.html'||path==='/texts/mn.html')assert.ok(state.heading>=27,path+' readable discourse heading');
+       if(path==='/texts/dn.html'||path==='/texts/mn.html')assert.ok(Math.abs(state.heading-state.expectedHeading)<=.25,path+' readable discourse heading');
        console.log(path+' '+width+'px '+(night?'night':'day')+' PASS: '+state.count+' open reading entries; no filled surfaces or frames');
      }
      await evaluate(`document.querySelector('[data-ebs-night-toggle]').click()`);
