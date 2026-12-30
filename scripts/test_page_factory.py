@@ -272,6 +272,25 @@ class PageFactoryTests(unittest.TestCase):
         self.approve(request, filename)
         self.assert_blocked('created request changed')
 
+    def test_created_textual_art_maintenance_preserves_original_approval(self):
+        request, filename = self.request()
+        self.assertEqual(self.execute('apply')['errors'], [])
+        art = self.root / factory.artwork_path(request)
+        old_art = factory.sha256(art.read_bytes())
+        im = Image.open(art).convert('RGB')
+        im.putpixel((230, 160), (150, 145, 130))
+        im.save(art, 'WEBP', lossless=True)
+        receipts = factory.load_receipts(self.root)
+        row = receipts['pages'][factory.output_path(request)]
+        review = dict(request['illustration']['style_review'], sha256=factory.sha256(art.read_bytes()))
+        row['artwork_maintenance'] = {'original_art_sha256': old_art,
+            'input_digest': factory.request_inputs(self.root, filename)[3], 'style_review': review}
+        self.write(factory.RECEIPTS, json.dumps(receipts))
+        self.assertEqual(self.execute('apply')['errors'], [])
+        request['summary'] = 'Unreviewed source change'
+        self.save(request, filename)
+        self.assert_blocked('created request changed')
+
     def test_missing_created_page_is_not_silently_recreated(self):
         request, _ = self.request()
         self.execute('apply')
