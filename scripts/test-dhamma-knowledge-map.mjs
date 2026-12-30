@@ -91,4 +91,20 @@ assert.ok(filterOptions(index,'ma179').routes.includes('intention-cessation-ma17
 assert.ok(filterOptions(index,'second jhana','intention-cessation-mn78').concepts.includes('second-jhana'));
 assert.ok(!filterOptions(index,'fourth jhana','intention-cessation-mn78').concepts.includes('fourth-jhana'));
 assert.deepEqual(filterOptions(index,'qzx-no-matches'),{routes:[],concepts:[]});
+// The aggregates: qualifications, witness-specific conditions and distinct relation types.
+assert.equal(related(index,'khandha','sn2248-aggregates').length,6);
+assert.equal(related(index,'upadanakkhandha','sa55-aggregates').length,6);
+assert.equal(related(index,'rupa','sn2256-arise-form')[0].from,'ahara');
+assert.equal(related(index,'rupa','sa42-arise-form')[0].from,'rupa-delight');
+assert.equal(related(index,'rupa','mn109-designation-mahabhuta')[0].type,'designation');
+assert.equal(index.routes.get('sa42-cease-contact').mode,'cessation');
+assert.equal(index.routes.get('sa42-cease-contact').kind,'network');
+assert.equal(related(index,'phassa','sa42-cease-contact').length,3);
+assert.ok(related(index,'phassa','sa42-cease-contact').every(e=>e.type==='cessation'));
+assert.ok(!index.routes.has('sa41-cease-contact'));
+assert.ok(related(index,'asmi-residue','sn2289-residue').some(e=>e.type==='distinction'));
+assert.ok(related(index,'asmi-residue','sa103-residue').some(e=>e.type==='cessation-at'));
+assert.ok(related(index,'khandha','sn2257-three-aspects').some(e=>e.to==='nissarana'));
+assert.ok(filterOptions(index,'khandha').concepts.includes('khandha'));
+assert.ok(filterOptions(index,'SN22.89').routes.includes('sn2289-residue'));
 console.log('Knowledge map model checks passed');

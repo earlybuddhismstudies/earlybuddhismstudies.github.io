@@ -1,6 +1,6 @@
 /* Source-backed, deterministic visitor map. No AI service, account or external data request. */
-export const symbols={conditional:"→",condensed:"⇢",reciprocal:"↔",continuation:"···→",practice:"↦",discernment:"◇",support:"+",definition:"≋",cessation:"⊣","cessation-definition":"≋","cessation-at":"⊙",membership:"∈",classification:"▦"};
-export const labels={conditional:"Conditional sequence",condensed:"Condensed connection",reciprocal:"Reciprocal relation",continuation:"Textual continuation",practice:"Practice relationship",discernment:"Discernment",support:"Path support",definition:"Textual definition",cessation:"Conditional cessation","cessation-definition":"Cessation description","cessation-at":"Cessation in context",membership:"Group membership",classification:"Classification"};
+export const symbols={conditional:"→",condensed:"⇢",reciprocal:"↔",continuation:"···→",practice:"↦",discernment:"◇",support:"+",definition:"≋",cessation:"⊣","cessation-definition":"≋","cessation-at":"⊙",membership:"∈",classification:"▦",characteristic:"○",designation:"≔",object:"◎",distinction:"≠"};
+export const labels={conditional:"Conditional sequence",condensed:"Condensed connection",reciprocal:"Reciprocal relation",continuation:"Textual continuation",practice:"Practice relationship",discernment:"Discernment",support:"Path support",definition:"Textual definition",cessation:"Conditional cessation","cessation-definition":"Cessation description","cessation-at":"Cessation in context",membership:"Group membership",classification:"Classification",characteristic:"Characteristic",designation:"Condition for designation",object:"Object of a relation",distinction:"Distinction"};
 export function indexData(data){
  if(data.schema!==1)throw new Error("Unsupported map schema");
  const nodes=new Map(data.nodes.map(n=>[n.id,n]));
@@ -16,7 +16,7 @@ export function indexData(data){
    const members=new Set(r.nodes);
    const ids=r.kind==="network"?r.edges:r.nodes.slice(1).map((n,i)=>[...edges.values()].find(e=>e.from===r.nodes[i]&&e.to===n&&e.sources.includes(r.source))?.id);
    if(!ids?.length||new Set(ids).size!==ids.length||ids.some(id=>{const e=edges.get(id);return !e||!members.has(e.from)||!members.has(e.to)||!e.sources.includes(r.source)}))throw new Error("Invalid map formulation: relationships");
-   if(r.mode&&(r.mode!=="cessation"||r.kind==="network"||ids.some(id=>edges.get(id).type!=="cessation")))throw new Error("Invalid map formulation: cessation mode");
+   if(r.mode&&(r.mode!=="cessation"||ids.some(id=>edges.get(id).type!=="cessation")))throw new Error("Invalid map formulation: cessation mode");
    if(!r.mode&&ids.some(id=>edges.get(id).type==="cessation"))throw new Error("Invalid map formulation: cessation mode required");
    const connected=new Set([r.nodes[0]]);
    for(let i=0;i<r.nodes.length;i++)for(const id of ids){const e=edges.get(id);if(connected.has(e.from)||connected.has(e.to)){connected.add(e.from);connected.add(e.to)}}
@@ -100,7 +100,7 @@ export function mountMap(data,root=document){
      const item=el("li");if(i&&!network){const e=[...index.edges.values()].find(e=>e.from===r.nodes[i-1]&&e.to===id&&e.sources.includes(r.source));const arrow=el("span","km-route-arrow",symbols[e.type]);arrow.setAttribute("aria-label",labels[e.type]);item.append(arrow)}
      item.append(graphNode(id,false,true));list.append(item);
    });
-   view.append(list);note.textContent=(network?"Related concepts, not successive stages. ":r.mode==="cessation"?"Read each link as cessation of a condition and cessation of what depends on it. ":"")+local(source,"note");
+   view.append(list);note.textContent=(r.mode==="cessation"?"Read each link as cessation of a condition and cessation of what depends on it; a network is not an ordered sequence. ":network?"Related concepts, not successive stages. ":"")+local(source,"note");
  }
  function renderGraph(){
    graph.replaceChildren();
@@ -180,7 +180,7 @@ export function mountMap(data,root=document){
  return {index,getState:()=>({...state})};
 }
 if(typeof document!=="undefined"&&document.getElementById("km-app")){
- fetch("/assets/dhamma-knowledge-map.json?v=10",{credentials:"same-origin"})
+ fetch("/assets/dhamma-knowledge-map.json?v=khandha-1",{credentials:"same-origin"})
    .then(response=>{if(!response.ok)throw new Error("Map unavailable");return response.json()})
    .then(data=>mountMap(data))
    .catch(error=>{console.warn(error);const msg=document.getElementById("km-error");msg.textContent="The interactive map could not be loaded. The source and concept links above remain available.";msg.hidden=false});

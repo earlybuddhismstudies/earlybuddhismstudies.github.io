@@ -8,7 +8,7 @@ const base=process.argv[2]||'http://127.0.0.1:8765';
 const chrome=process.argv[3]||'google-chrome';
 const data=JSON.parse(await readFile('assets/dhamma-knowledge-map.json','utf8')), index=indexData(data);
 const ranked=[...index.nodes.keys()].sort((a,b)=>related(index,b).length-related(index,a).length);
-const concepts=[...new Set(['anussati','sila','atthangikamagga','sanna','sankappa',...ranked.slice(0,3)])].filter(x=>index.nodes.has(x));
+const concepts=[...new Set(['anussati','sila','atthangikamagga','sanna','sankappa','khandha','upadanakkhandha','phassa',...ranked.slice(0,3)])].filter(x=>index.nodes.has(x));
 const profile=await mkdtemp(join(tmpdir(),'ebs-map-layout-')),sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const browser=spawn(chrome,['--headless','--no-sandbox','--disable-gpu','--disable-dev-shm-usage','--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'],{stdio:'ignore'});
 let socket,seq=0;const pending=new Map(),reports=[];
