@@ -7,6 +7,10 @@ on:
       - 'assets/header-tools.mjs'
       - 'assets/pali-shell-layout.js'
       - 'assets/study-account.js'
+      - 'assets/owner-workspace-nav.mjs'
+      - 'assets/owner-workspace-shortcut-cloud.mjs'
+      - 'account.html'
+      - 'scripts/test_owner_workspace_nav.mjs'
       - 'scripts/test_account_access_browser.mjs'
       - '.github/workflows/account-access.yml'
   workflow_dispatch:
@@ -29,6 +33,7 @@ jobs:
           node-version: '22'
       - name: Check account access with current cache keys
         run: |
+          node --test scripts/test_owner_workspace_nav.mjs scripts/test_owner_workspace_crypto.mjs scripts/test_owner_workspace_session.mjs
           python3 scripts/refresh_navigation_cache.py
           git diff --check
           python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/ebs-account-server.log 2>&1 &
@@ -44,7 +49,7 @@ jobs:
           for attempt in 1 2 3; do
             git fetch origin main
             git checkout -B account-cache origin/main
-            if ! git diff --quiet "$GITHUB_SHA" HEAD -- assets/header-tools.css assets/header-tools.mjs assets/pali-shell.js assets/pali-shell-layout.js assets/pali-shell.css assets/white-lotus.css assets/site-language.css assets/site-language.mjs assets/site-navigation.js assets/study-account.js assets/site-breadcrumb.js scripts/refresh_navigation_cache.py scripts/test_account_access_browser.mjs; then
+            if ! git diff --quiet "$GITHUB_SHA" HEAD -- assets/header-tools.css assets/header-tools.mjs assets/pali-shell.js assets/pali-shell-layout.js assets/pali-shell.css assets/white-lotus.css assets/site-language.css assets/site-language.mjs assets/site-navigation.js assets/study-account.js assets/site-breadcrumb.js assets/owner-workspace-nav.mjs assets/owner-workspace-shortcut-cloud.mjs scripts/refresh_navigation_cache.py scripts/test_account_access_browser.mjs scripts/test_owner_workspace_nav.mjs; then
               echo "A newer shared presentation revision needs its own audit."
               exit 0
             fi

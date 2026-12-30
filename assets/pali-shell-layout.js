@@ -4,7 +4,7 @@ const conceptTemplateVersion = document.querySelector('meta[name="ebs-template-v
 const presentationVersion = fallback => /^[A-Za-z0-9][A-Za-z0-9._-]{0,100}$/.test(conceptTemplateVersion || '') ? conceptTemplateVersion : fallback;
 const {decorate,siteSections,siteCurrent,flower} = await import('./white-lotus.js?v=' + presentationVersion('masthead-alphabet-9') + '-reading-position-26');
 const {mountEditorialDividers} = await import('./editorial-dividers.mjs?v=single-rule-25');
-const {mountHeaderTools} = await import('./header-tools.mjs?v=account-access-28');
+const {mountHeaderTools} = await import('./header-tools.mjs?v=workspace-shortcut-29');
 const {mountResearchDisclosure} = await import('./research-disclosure.js?v=' + presentationVersion('3') + '-content-date-24');
 const paths={
  flower:'M12 19Q3 16 3 8Q9 8 12 14Q15 8 21 8Q21 16 12 19ZM12 14Q8 8 12 3Q16 8 12 14ZM12 19H5M12 19H19',
@@ -207,6 +207,7 @@ function mount(){
    for(const [id,title] of entries)addLink(group,id,title);
    toolsMenu.append(group);
  }
+ let privateGroup=null;
  for(const [title,...items] of siteSections){
    const group=document.createElement('div');
    group.className='ps-menu-section'+(title?'':' ps-menu-start');
@@ -216,29 +217,35 @@ function mount(){
    }
    for(const [id,label] of items)addLink(group,id,label);
    if(items[0][0]==='/pali/')group.append(toolsMenu);
-   // Private shortcut belongs only to the actual left navigation, not shared
-   // siteSections (also used by public search and discovery).
-   if(title==='Project'){
-     let privateLink=null;
-     import('./owner-workspace-nav.mjs?v=2').then(({watchOwnerWorkspaceShortcut})=>{
-       watchOwnerWorkspaceShortcut(visible=>{
-         if(visible&&!privateLink){
-           privateLink=addLink(group,'/owner-workspace.html','EBS Vision & Roadmap');
-           if(privateWorkspace){privateLink.setAttribute('aria-current','page');requestAnimationFrame(revealCurrent)}
-         }
-         else if(!visible&&privateLink){privateLink.remove();privateLink=null}
-       });
-     }).catch(()=>{privateLink?.remove();privateLink=null});
-   }
+   if(title==='Project')privateGroup=group;
    nav.append(group);
  }
  const secondary=document.createElement('div');secondary.className='ps-icons';
  secondary.append(action('search','Search and navigation',openSearch),action('user','Study account menu',()=>toggle('account')));nav.prepend(secondary);
  const account=document.createElement('div');account.id='ps-account';
  const login=document.createElement('a');login.href='/account.html';login.textContent='Study account';account.append(login);
- function receive(){const bar=document.querySelector('[data-ps-account]');if(bar)account.replaceChildren(bar)}
+ function receive(){const bar=document.querySelector('[data-ps-account]');if(bar&&bar.parentNode!==account){login.remove();account.prepend(bar)}}
  window.addEventListener('ps-account-ready',receive);receive();
  body.append(veil,nav,account);
+ // Keep the private shortcut handy even in Focus mode or on narrow phones.
+ // The public menu/search registry must never contain the private workspace.
+ let privateLink=null,accountLink=null;
+ import('./owner-workspace-nav.mjs?v=3').then(({subscribeOwnerWorkspaceShortcut})=>{
+   subscribeOwnerWorkspaceShortcut(visible=>{
+     if(visible){
+       if(!privateLink&&privateGroup){
+         privateLink=addLink(privateGroup,'/owner-workspace.html','EBS Vision & Roadmap');
+         if(privateWorkspace){privateLink.setAttribute('aria-current','page');requestAnimationFrame(revealCurrent)}
+       }
+       if(!accountLink){
+         accountLink=addLink(account,'/owner-workspace.html','EBS Vision & Roadmap');
+         accountLink.className='ps-workspace-shortcut';
+       }
+     }else{
+       privateLink?.remove();accountLink?.remove();privateLink=accountLink=null;
+     }
+   });
+ }).catch(()=>{privateLink?.remove();accountLink?.remove()});
  // No content inspection or secondary resource rail in the private reader.
  if(!privateWorkspace)decorate(path,language);
  function sync(){

@@ -420,3 +420,7 @@ status labels or section headings as subtitles. The Concept Studies register use
 a narrow unboxed alphabet margin in both detailed and compact modes. The first
 visible item in each diacritic-normalised letter group receives a large serif
 initial; filters and pagination recompute it. No manually maintained letter labels.
+
+### Private development roadmap shortcut (30 December 2026)
+
+Show EBS Vision & Roadmap in the Project menu, the shared Study account popup (including mobile and Focus mode), and the account page when the active authenticated account has the previous local unlock marker, the private account-scoped shortcut preference, or the existing administrator-provisioned owner role. Migrate the old marker to the private per-user study document `owner-workspace-shortcut` on a successful authenticated sync. A shortcut preference controls only navigation; never treat it as ownership, authorization to read submissions, or proof of document access. Keep the encrypted workspace, device-local non-extractable key, unlock code and existing Firebase rules unchanged. No UID, key, credential or private content belongs in public navigation data or the repository. Guests and unrelated accounts must not see the shortcut; handle unavailable cloud service and stale asynchronous account results safely.

@@ -122,3 +122,6 @@ body.ps-shell>.ps-head .ebs-page-find-bar button.ebs-page-find-close{font-size:2
 html[data-ebs-night] ::highlight(ebs-page-find-matches){background:#665020;color:#fff4d6}
 html[data-ebs-night] ::highlight(ebs-page-find-active){background:#e4b66a;color:#261c0e}
 @media(max-width:390px){body.ps-shell>.ps-head .ebs-header-search>.ebs-header-search-scope{font-size:12px;padding-left:7px;max-width:98px}body.ps-shell>.ps-head .ebs-header-search input{padding-inline:7px}}
+
+/* Private account navigation stays readable at small widths. */
+#ps-account .ps-workspace-shortcut{display:block;margin:10px 0 0;padding:10px 16px;overflow-wrap:anywhere;border-top:1px solid var(--ps-rule)}
