@@ -1402,14 +1402,14 @@
         "mn118",
         "mn118#16.1-#22.1"
       ],
-      "status": "primary-transcription-ocr-locus-reviewed",
+      "status": "primary-printed-edition-locus-reviewed",
       "ids": [
         "3091"
       ],
-      "note": "The breathing-mindfulness fragment joins SHT I 786 on the same leaf (Wille's n. 1), with hindrance removal on V and breathing, calming, gladdening/releasing the mind and the impermanence/cessation sequence on R. The editor compares MN I 425 and SN V 311–329. The preserved lines concern breathing exercises, not MN 118's awakening-factor exposition; the bracketed wording is not fully intact. SHT I 786 is not an independent extra leaf.",
+      "note": "The printed edition on pp. 347–348 and its notation key on p. 460 were image-checked on 31 December 2026. Note 1 assigns SHT I 786 to the same leaf and repeats it in bold; it is not an independent extra witness. The recto preserves fragmentary breathing instructions. Rz prints a[ni](tyānupaśyī): square brackets mark damage or uncertain reading, parentheses supply a lacuna. Its final ni is aligned with cessation through the comparison in note 6, not a wholly preserved cessation word. The inspected lines do not establish an individual investigation-factor formula or the awakening-factor exposition of MN 118. No absence is inferred for lost text; no new Brāhmī manuscript transcription was made.",
       "catalogue": "https://www.dhammatalks.net/suttacentral/sc2016/sc/sht.html",
       "decision": "DVC-S018",
-      "review_method": "Direct edition transcription via official SBB ALTO OCR, used for section and local alignment only; scan-image requests returned HTTP 429; no exact diplomatic reading or lexical-absence claim.",
+      "review_method": "Visual review of SBB scans of the printed catalogue transcription, apparatus and notation key; no fresh reading of the Brāhmī manuscript. Official page OCR was consulted as an aid, not used to override the images.",
       "sources": [
         {
           "edition": "SHT IX pp. 347–348, no. 3091",
@@ -1417,7 +1417,27 @@
           "last_page": "https://content.staatsbibliothek-berlin.de/dc/187963595X-0364/canvas",
           "ocr": "https://content.staatsbibliothek-berlin.de/dc/PPN187963595X.ocr.zip"
         }
-      ]
+      ],
+      "prior_review": {
+        "reviewed": "2026-12-27",
+        "status": "primary-transcription-ocr-locus-reviewed",
+        "method": "Direct edition transcription via official SBB ALTO OCR, used for section and local alignment only; scan-image requests returned HTTP 429; no exact diplomatic reading or lexical-absence claim.",
+        "note": "The breathing-mindfulness fragment joins SHT I 786 on the same leaf (Wille's n. 1), with hindrance removal on V and breathing, calming, gladdening/releasing the mind and the impermanence/cessation sequence on R. The editor compares MN I 425 and SN V 311–329. The preserved lines concern breathing exercises, not MN 118's awakening-factor exposition; the bracketed wording is not fully intact. SHT I 786 is not an independent extra leaf."
+      },
+      "image_review": {
+        "reviewed": "2026-12-31",
+        "pages": [
+          "347",
+          "348",
+          "460"
+        ],
+        "checkpoint": "study/anapanasati/sht84-edition-review-2026-12-31.json",
+        "sources": [
+          "https://content.staatsbibliothek-berlin.de/dms/PPN187963595X/1200/0/00000363.jpg",
+          "https://content.staatsbibliothek-berlin.de/dms/PPN187963595X/1200/0/00000364.jpg",
+          "https://content.staatsbibliothek-berlin.de/dms/PPN187963595X/1200/0/00000476.jpg"
+        ]
+      }
     },
     {
       "id": "sht-sutta68",
@@ -1542,7 +1562,7 @@
     }
   ],
   "current_status_counts": {
-    "primary-transcription-ocr-locus-reviewed": 6,
+    "primary-transcription-ocr-locus-reviewed": 5,
     "direct-partial-name": 1,
     "direct-text-reviewed": 1,
     "surviving-portions-reviewed-no-aligned-locus": 1,
@@ -1555,7 +1575,8 @@
     "catalogue-section-different-locus": 7,
     "selected-primary-loci-reviewed-editorial-supply": 2,
     "fragment-text-reviewed-partial-factor-context": 1,
-    "direct-text-reviewed-recensional-difference": 1
+    "direct-text-reviewed-recensional-difference": 1,
+    "primary-printed-edition-locus-reviewed": 1
   },
   "unresolved_candidate_decisions": 0
 }
