@@ -1,0 +1,99 @@
+{
+  "schema": "ebs.uposatha.bhaisajyavastu-peking-folio-followup.v1",
+  "concept": "uposatha",
+  "date": "2026-12-31",
+  "status": "bounded-selected-folio-check-complete",
+  "coverage": "selected folio image verification; not complete diplomatic collation",
+  "prior": {
+    "path": "study/uposatha/bhaisajyavastu-peking-edition-review-2026-12-31.json",
+    "revision": "2ecccda02ecb0aa291fc6f7df8260183c558bb5e",
+    "blob": "e408a68cf353992d52394997fc045fbb5e3b7e17"
+  },
+  "retrieval": "Reused EBS checkpoint and its exact, locally retained BDRC scans Q50b/Q52b/Q51b; verified hashes. Reused the pinned Esukhia D1 Tibetan witness, inspected lines 849–859 and 875–887. No external web search or new edition acquisition.",
+  "sources": [
+    {
+      "id": "Q50b",
+      "locator": "Q 1030, ge 50b.1–2, 5",
+      "url": "https://iiif.bdrc.io/bdr:I1PD106746::I1PD1067460101.jpg/full/max/0/default.jpg",
+      "sha256": "aafe032f3ad6c1e108ef3c0eb292d088b8013b7416a21f2a888895e107ed4d2c",
+      "reviewed_regions": [
+        "4700x365+350+265",
+        "4700x240+350+695"
+      ],
+      "scope": "Direct visual inspection of explicit repetition markers; original retained unmodified."
+    },
+    {
+      "id": "Q52b",
+      "locator": "Q 1030, ge 52b.1–2",
+      "url": "https://iiif.bdrc.io/bdr:I1PD106746::I1PD1067460105.jpg/full/max/0/default.jpg",
+      "sha256": "65495d6f84e061a2ceb6420493d9683a23ad21bac3d87fe92cfaca3e68257fe9",
+      "reviewed_regions": [
+        "4700x275+350+285"
+      ],
+      "scope": "Direct visual confirmation of conclusion and transition to the next journey."
+    },
+    {
+      "id": "Q51b",
+      "locator": "Q 1030, ge 51b.7",
+      "url": "https://iiif.bdrc.io/bdr:I1PD106746::I1PD1067460103.jpg/full/max/0/default.jpg",
+      "sha256": "2141301c13fcb42d5012606e79ce77307bde33392fdf5be749093c113834eb72",
+      "reviewed_regions": [
+        "4700x180+350+830"
+      ],
+      "scope": "Direct check of former possession of lust, hatred, delusion; confirms Q OCR in this phrase."
+    },
+    {
+      "id": "D1",
+      "locator": "D1 kha 54b.4–5, 54b.7–55a.1; 56a.3–4, 56b.5–7",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/002_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BD%8D_%E0%BD%81.txt#L849-L887",
+      "revision": "a582cf471b7c85a101035071078032f106a8e536",
+      "blob": "4be6c8a2f8a6e8e2066db45849e0573e16bea3b3",
+      "scope": "Re-inspected selected lines 849–859 and 875–887 of pinned edition."
+    }
+  ],
+  "findings": [
+    {
+      "id": "marked-internal-abbreviations",
+      "evidence_level": "explicit-image-verified",
+      "refs": [
+        "Q ge 50b.1–2, 50b.5",
+        "D kha 54b.4–5, 54b.7–55a.1"
+      ],
+      "original_marker": "ཞེས་བྱ་བའི་བར་གོང་མ་བཞིན་དུའོ།",
+      "en": "In both editions, Śakra's praise before the Thirty-three and his subsequent words to Nimi contain marked internal abbreviations referring back to the already stated material through the undertaking of ethical discipline. Q50b.2 and 50b.5 each visibly preserve the formula of reference to the preceding text. This resolves the garbled OCR, including Q50b.2's xxx/xxx, as an OCR problem rather than an omitted narrative. The underlying observance material is explicit in Q50a.8/D54b.3; its repetition is indicated, not a fully written new occurrence. Do not silently supply a new diplomatic text or count these as separate independent attestations.",
+      "sv": "I båda utgåvorna innehåller Śakras lovprisande inför de trettiotre gudarna och hans senare ord till Nimi markerade interna förkortningar som hänvisar tillbaka till tidigare återgivet material fram till åtagandet av etisk disciplin. Q50b.2 och 50b.5 bevarar synligt hänvisningsformeln. Den sönderfallna OCR:n, inklusive Q50b.2:s xxx/xxx, är därför ett OCR-problem och inte belägg för en utelämnad berättelse. Observansmaterialet står uttryckligen i Q50a.8/D54b.3; upprepningen anges men är inte ett nytt fullt utskrivet belägg. Rekonstruera inte en ny diplomatisk text och räkna inte upprepningarna som självständiga belägg."
+    },
+    {
+      "id": "former-roots",
+      "evidence_level": "explicit-image-verified",
+      "refs": [
+        "Q ge 51b.7",
+        "D kha 56a.3–4"
+      ],
+      "original": "འདོད་ཆགས་དང་བཅས། ཞེ་སྡང་དང་བཅས། གཏི་མུག་དང་བཅས",
+      "en": "Q's former possession of lust, hatred and delusion is directly visible; compare the previously image-verified present freedom in Q52a.2 and D56a.6. The agreement concerns the liberation boundary, not the historical dating of every element.",
+      "sv": "Q:s tidigare begär, illvilja och okunnighet framgår direkt av bilden; jämför den tidigare bildverifierade nuvarande friheten i Q52a.2 och D56a.6. Överensstämmelsen gäller befrielsegränsen, inte den historiska dateringen av varje beståndsdel."
+    },
+    {
+      "id": "boundary-and-preservation",
+      "evidence_level": "explicit-image-verified",
+      "refs": [
+        "Q ge 52a.8–52b.2",
+        "D kha 56b.4–7"
+      ],
+      "original": "རྒྱུན་ཆད་པར་མ་བྱེད་ཅིག",
+      "en": "Q52b.1–2 continues the admonition to Ānanda not to break continuity and not to become an inferior person; the closing speech ends in 52b.2, followed on that same line by the next journey instruction. D likewise closes in 56b.6 and continues into 56b.7. Thus the local Q passage extends through the first portion of 52b.2, notwithstanding the bibliographic reference ending at 52a. The path to be preserved in the immediate closing context is the noble eightfold path, not a simple equation with royal uposatha.",
+      "sv": "Q52b.1–2 fortsätter uppmaningen till Ānanda att inte bryta kontinuiteten och inte bli en sämre människa; talet avslutas på 52b.2, följt på samma rad av nästa reseuppmaning. Degé avslutas på motsvarande sätt på 56b.6 och fortsätter på 56b.7. Det lokala Q-avsnittet sträcker sig alltså till första delen av 52b.2 trots den bibliografiska hänvisningens slut vid 52a. Vägen att bevara i det omedelbara slutsammanhanget är den ädla åttafaldiga vägen, inte en enkel likställning med kunglig uposatha."
+    }
+  ],
+  "limits": [
+    "Same received Tibetan translation in Q and D, not independent Indic witnesses.",
+    "Targeted image checks complete for the flagged Q50b.1–2/5, Q51b.7, Q52b.1–2. No complete diplomatic transcription or all-word Q/D comparison; remaining OCR ambiguities outside this scope are not established variants.",
+    "No new new corpus context, extract, Pāli occurrence, family or core review count. Preserve 75/81/197/16/49-of-49.",
+    "PR #25 remains open and nonmergeable at head 64d3212a069f580715fb095d68df2ea8e040b94b when checked. No publication claim."
+  ],
+  "next": [
+    "Prepare compact EN/SV edition note, respecting marked abbreviation and received-translation distinction, in separate drafting phase.",
+    "Run existing deterministic publication gates against fresh base; do not bypass site-wide failures."
+  ]
+}
