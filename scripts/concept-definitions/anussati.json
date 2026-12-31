@@ -1,20 +1,20 @@
 {
   "concept": "anussati",
   "status": "partial",
-  "reviewed": "2026-12-27",
-  "scope": "Editorial synthesis of the existing EBS reader and textual records. No new full-discourse or independent parallel review; not a corpus-wide definition census.",
+  "reviewed": "2026-12-31",
+  "scope": "Editorial synthesis of the existing EBS reader and textual records. No new full-discourse or independent parallel review; not a corpus-wide definition census. Direct comparison of complete AN 6.25–26 and AN 6.29 with received SĀ 550/607 and MN 10's purpose formula; the two different sets of six are explicitly distinguished.",
   "coverage": [
     {
       "tradition": "Pāli Nikāyas and early Khuddaka",
       "status": "partial",
-      "edition": "Existing selective Pāli research",
+      "edition": "Existing selective Pāli research Complete AN 6.25–26 and AN 6.29 root texts and MN 10:2.1 checked.",
       "gaps": "Full lexical and semantic concordance remains open.",
       "evidence": "#anussati-cov-0"
     },
     {
       "tradition": "Chinese Āgamas",
       "status": "partial",
-      "edition": "Selected Chinese comparisons in existing study",
+      "edition": "Selected Chinese comparisons in existing study Complete SĀ 550 and SĀ 607 checked directly in pinned received Chinese edition.",
       "gaps": "Full independent witness and edition review remains open.",
       "evidence": "#anussati-cov-1"
     },
@@ -109,10 +109,11 @@
       "id": "def-purification",
       "kind": "functional",
       "title": "Opening amid confinement",
-      "summary": "AN 6.25–26 describes release from sensual attraction while recollecting, and a mind like space without hostility.",
-      "limits": "No implication of the attainment of infinite space or sufficiency for first fruit.",
+      "summary": "AN 6.25–26 describe release from sensual attraction while recollecting, and AN 6.26 describes a mind like space without hostility. SĀ 550 explicitly connects the six recollections with right mindfulness, clear knowledge and orientation toward Nibbāna, repeating the Chinese one-way purification formula.",
+      "limits": "The Pāli AN 6.26 shares MN 10's purpose formula but does not say ekāyano. The Chinese one-way wording does not make the four establishments identical to the six recollections, nor does either version specify attainment of infinite space.",
       "records": [
-        "ANU-R002"
+        "ANU-R002",
+        "ANU-RECOLLECTION-20261231"
       ],
       "sources": [
         {
@@ -122,6 +123,34 @@
         {
           "label": "AN 6.26",
           "url": "https://suttacentral.net/an6.26"
+        },
+        {
+          "label": "SĀ 550, T II 143b21–144a27",
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa501-600/sa550.html#t0143b21"
+        },
+        {
+          "label": "SĀ 607, T II 171a10–14",
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa601-700/sa607.html#t0171a11"
+        },
+        {
+          "label": "MN 10:2.1",
+          "url": "https://suttacentral.net/mn10/pli/ms#2.1"
+        }
+      ]
+    },
+    {
+      "id": "def-alternative-six",
+      "kind": "classification",
+      "title": "A different six recollection establishments",
+      "summary": "AN 6.29 names the first three jhānas as one establishment, perception of light, reviewing bodily parts, comparison with a corpse, fourth jhāna and mindful movements, with a specific purpose for each.",
+      "limits": "Not the six recollections of AN 6.25–26; some body instructions overlap with MN 10, but the lists are not equated. Udāyī's answer about past lives is not included in the final six.",
+      "records": [
+        "ANU-RECOLLECTION-20261231"
+      ],
+      "sources": [
+        {
+          "label": "AN 6.29:4–11",
+          "url": "https://suttacentral.net/an6.29/pli/ms#4.1"
         }
       ]
     },
