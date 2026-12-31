@@ -29,8 +29,8 @@
       "mentions": 58
     },
     "relation_status": {
-      "open": 245,
-      "reviewed_this_pass": 103,
+      "open": 216,
+      "reviewed_this_pass": 132,
       "reviewed_reused": 15,
       "later_carrier_section_reviewed": 1,
       "mention_only": 29
@@ -39,9 +39,9 @@
     "variant_ref_count": 431,
     "prior_citation_paths": 189,
     "context_status": {
-      "reviewed_this_pass": 44,
+      "reviewed_this_pass": 52,
       "reviewed_reused": 3,
-      "indexed_not_context_reviewed": 224
+      "indexed_not_context_reviewed": 216
     }
   },
   "families": [
@@ -177,6 +177,32 @@
         "an5.36",
         "an5.37",
         "an5.38"
+      ]
+    },
+    {
+      "id": "AN5-F16",
+      "label": "Rightful wealth, good household example and giving",
+      "seeds": [
+        "an5.42",
+        "an5.43",
+        "an5.44",
+        "an5.45"
+      ]
+    },
+    {
+      "id": "AN5-F17",
+      "label": "Five attainments and spiritual riches",
+      "seeds": [
+        "an5.46"
+      ]
+    },
+    {
+      "id": "AN5-F18",
+      "label": "Five impossibilities and the grief-arrow",
+      "seeds": [
+        "an5.48",
+        "an5.49",
+        "an5.50"
       ]
     }
   ],
@@ -764,9 +790,9 @@
       "nonheading_segments": 24,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.42_root-pli-ms.json",
       "source_sha256": "3d13121cd873fcd119de75a6754daf70d0680922034d3c7ee38e1fc18f154ca5",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F16",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
       "source": "https://suttacentral.net/an5.42/pli/ms"
     },
     {
@@ -778,9 +804,9 @@
       "nonheading_segments": 44,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.43_root-pli-ms.json",
       "source_sha256": "70d2b87fb01668d091ac09cd10a712f9ef2e8d8da6fab6be818176732f3631d2",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F16",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
       "source": "https://suttacentral.net/an5.43/pli/ms"
     },
     {
@@ -792,9 +818,9 @@
       "nonheading_segments": 62,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.44_root-pli-ms.json",
       "source_sha256": "01d1e7d3f67d748b72b63d1d079bfb1667c7a30dd5123dce3d53a50770ff7cbd",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F16",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
       "source": "https://suttacentral.net/an5.44/pli/ms"
     },
     {
@@ -806,9 +832,9 @@
       "nonheading_segments": 24,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.45_root-pli-ms.json",
       "source_sha256": "e7287b9cff22bbbab13ec074ea51b46a57431f5150ebeaea8ca705f7f8ce9782",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F16",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
       "source": "https://suttacentral.net/an5.45/pli/ms"
     },
     {
@@ -820,9 +846,9 @@
       "nonheading_segments": 5,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.46_root-pli-ms.json",
       "source_sha256": "93c44b5c3b23da02e5dc50d5ce19deacbd393b80f294d7984a9024e67866e8aa",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F17",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
       "source": "https://suttacentral.net/an5.46/pli/ms"
     },
     {
@@ -848,9 +874,9 @@
       "nonheading_segments": 52,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.48_root-pli-ms.json",
       "source_sha256": "16ba772a6e88302f65beb69ff58de8ac446d2ea8c53e8e4c99ef71cc68ed9f96",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F18",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
       "source": "https://suttacentral.net/an5.48/pli/ms"
     },
     {
@@ -862,9 +888,9 @@
       "nonheading_segments": 11,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.49_root-pli-ms.json",
       "source_sha256": "56e3d9790e14475e89e93bceb28e39c4cfabb2548a7f9cf60ef90a5020900eb8",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F18",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
       "source": "https://suttacentral.net/an5.49/pli/ms"
     },
     {
@@ -876,9 +902,9 @@
       "nonheading_segments": 107,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.50_root-pli-ms.json",
       "source_sha256": "3efb18a037f23e12d140c1071f49b1cdebb6e39ce1b0b84b744ee6db8084c10e",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F18",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
       "source": "https://suttacentral.net/an5.50/pli/ms"
     },
     {
@@ -10215,7 +10241,10 @@
           "an4.28#7.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
+      "note": "Gold and praise clause; different opening.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -10294,7 +10323,10 @@
           "an4.52#5.1-#7.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
+      "note": "Three shared spiritual-richness stanzas.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -10313,7 +10345,10 @@
           "an4.6#9.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
+      "note": "Gold and praise clause; different opening.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -13058,7 +13093,10 @@
           "an5.42"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
+      "note": "Four grouped recipients versus five, no cloud; related body.",
+      "assessed_scope": "whole_context_compared"
     },
     {
       "endpoints": [
@@ -13077,7 +13115,10 @@
           "an5.42#4.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
+      "note": "Four gold/praise lines shared; preceding verse has different opening.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -13096,7 +13137,10 @@
           "an5.42#4.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
+      "note": "Gāndhārī Dhp 242, anchor gdhp242, gold and praise.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -13115,7 +13159,10 @@
           "an5.42#4.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
+      "note": "Patna Dhp 287 in Bilara, gold and praise.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -13134,7 +13181,10 @@
           "an5.42#4.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
+      "note": "Praise without gold, Brahmā/Śakra.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -13153,7 +13203,10 @@
           "an5.42#4.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
+      "note": "29.42–43 adjacent verses, related praise/gold motif but not same stanza.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -13172,7 +13225,10 @@
           "an5.42#4.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
+      "note": "Question and devas/Brahmā praise, tree-root imagery instead of gold.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -13191,7 +13247,10 @@
           "an5.42#4.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
+      "note": "Tibetan vuv458: learning/wisdom/collectedness and gold, no devas/Brahmā ending.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -13210,7 +13269,10 @@
           "an5.42#4.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
+      "note": "Sanskrit 22.11: learning/wisdom/collectedness and gold, no devas/Brahmā ending.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -13229,7 +13291,10 @@
           "an5.42#4.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
+      "note": "Nakatani 287: first half preserved, second lacuna; gold not independently attested.",
+      "assessed_scope": "fragment_section_only"
     },
     {
       "endpoints": [
@@ -13248,7 +13313,10 @@
           "an5.43#10.1-#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
+      "note": "Same diligence and two-benefit verses.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -13267,7 +13335,10 @@
           "an5.43#10.1-#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
+      "note": "Shared diligence and two-benefit verses.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -13286,7 +13357,10 @@
           "an5.43#10.1-#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
+      "note": "Shared diligence and two-benefit verses.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -13305,7 +13379,10 @@
           "an5.43#10.1-#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
+      "note": "Diligence and two benefits; distinct extra nirvāṇa stanza.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -13324,7 +13401,10 @@
           "an5.47#7.1-#9.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
+      "note": "Same spiritual-richness stanzas.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -13365,7 +13445,10 @@
           "an5.47#7.1-#9.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
+      "note": "Same three spiritual-richness stanzas.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -13384,7 +13467,10 @@
           "an5.48#7.1-#10.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
+      "note": "Same grief verses; also shared full teaching with different frame.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -13403,7 +13489,10 @@
           "an5.48#7.1-#10.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
+      "note": "Four grief verses in distinct narrative setting.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -13444,7 +13533,10 @@
           "an5.50"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
+      "note": "Same royal bereavement narrative and five impossibilities, distinct list order and conclusion.",
+      "assessed_scope": "whole_context_compared"
     },
     {
       "endpoints": [
@@ -13463,7 +13555,10 @@
           "an5.50#14.1-#17.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
+      "note": "Four grief verses in distinct narrative setting.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -15274,7 +15369,10 @@
           "an4.51"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
+      "note": "Near-identical body; four requisites versus five with division of lodging; ocean simile/verses.",
+      "assessed_scope": "whole_context_compared"
     },
     {
       "endpoints": [
@@ -17260,7 +17358,10 @@
           "an5.42"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
+      "note": "Shared cloud simile and household groups; eight versus five; different closing verse.",
+      "assessed_scope": "whole_context_compared"
     },
     {
       "endpoints": [
@@ -17279,7 +17380,10 @@
           "an5.42#4.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
+      "note": "Later verse-and-commentary carrier; learned wise person and gold, no devas ending.",
+      "assessed_scope": "later_carrier_verse_section_only"
     },
     {
       "endpoints": [
@@ -17298,7 +17402,10 @@
           "an5.42#4.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
+      "note": "Later verse-and-commentary carrier; praise, release and gold wording.",
+      "assessed_scope": "later_carrier_verse_section_only"
     },
     {
       "endpoints": [
@@ -17317,7 +17424,10 @@
           "an5.42#4.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
+      "note": "Learning, wisdom, collectedness and gold, no devas ending.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -17336,7 +17446,10 @@
           "an5.48"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md",
+      "note": "Same five impossibilities, reordered; five faculties and stages instead of grief analysis.",
+      "assessed_scope": "whole_context_compared"
     },
     {
       "endpoints": [
@@ -21209,7 +21322,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.41_variant-pli-ms.json",
         "sha256": "07453648dce0d17656e82bbcf5a99fdd5db123376a2fe72e3c54dbcb25cda330",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.41:3.2": [
@@ -21217,7 +21331,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.41_variant-pli-ms.json",
         "sha256": "066d547b57cd79152200c8140c2c899d60ea39a5d1b381da58be685a1d85373d",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.41:6.6": [
@@ -21225,7 +21340,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.41_variant-pli-ms.json",
         "sha256": "bffd5d1993463a79af06bf824c98b7aff33238f519a9291c4633282bb21a2a22",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.41:7.1": [
@@ -21233,7 +21349,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.41_variant-pli-ms.json",
         "sha256": "884b1bece6ac1b3f3b10ab045db686d46e04a522d3cf011faaf341dc32adf6ee",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.41:9.1": [
@@ -21241,7 +21358,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.41_variant-pli-ms.json",
         "sha256": "30c011a9c835ec30cca66fcfebb4fd048436985ebbefe4d03d540ce7c629c338",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.41:9.4": [
@@ -21249,7 +21367,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.41_variant-pli-ms.json",
         "sha256": "f9bb4cb78e799049b35dff7f79af8a068a3fec4b68765d88ac8ca795e194a299",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.42:1.2": [
@@ -21257,7 +21376,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.42_variant-pli-ms.json",
         "sha256": "4351aa886f4f4d6d626c6be605b63f670579fd6753ab9f23ed4f2ba365559f9c",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.42:3.4": [
@@ -21265,7 +21385,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.42_variant-pli-ms.json",
         "sha256": "187a41bd853e821a50dbf252bdc1cc3ad2894b28271278dd3d433ae0b3e984ab",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.43:0.3": [
@@ -21273,7 +21394,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.43_variant-pli-ms.json",
         "sha256": "38dfbe24b529932138c7dbd45a085d059251e7fe2c7d74d2de2a9b5d092afe2a",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.43:11.1": [
@@ -21281,7 +21403,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.43_variant-pli-ms.json",
         "sha256": "ce878195917e273169ae3cf00366cde694918f2c8100f3276addf940049e4eb7",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.43:3.1": [
@@ -21289,7 +21412,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.43_variant-pli-ms.json",
         "sha256": "0a1a33436cf4adb83cbfe3b857c3bb543626b9e48277f6a7d18041b8e0cb93b3",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.43:9.3": [
@@ -21297,7 +21421,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.43_variant-pli-ms.json",
         "sha256": "7e5112084688f2376d84d2b213b6ff3faa4875607b566db2792d8d5489dd9de8",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.44:11.2": [
@@ -21305,7 +21430,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.44_variant-pli-ms.json",
         "sha256": "3ebd61207a31cf5ac26cdbbf1e64994794f25f45f57f01761de10c698274fe4a",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.44:2.3": [
@@ -21313,7 +21439,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.44_variant-pli-ms.json",
         "sha256": "5e6cddbf3992583352a3dbb29c264af2e4c087c333df11155926bc2000fb969e",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.44:3.3": [
@@ -21321,7 +21448,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.44_variant-pli-ms.json",
         "sha256": "7b139e1ee3c2d480844c5987488f5d5c1fae7fbb8abe9c23ee8002adeb44d4b8",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.44:4.3": [
@@ -21329,7 +21457,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.44_variant-pli-ms.json",
         "sha256": "184d5c615444e365321a87dd5638568398a45815b15000adac9f4182594f45c8",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.44:5.3": [
@@ -21337,7 +21466,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.44_variant-pli-ms.json",
         "sha256": "4994f33de957fbc6f43a5cdbf307eac0f978a6dd526aacf72fe75fac1996e25a",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.44:7.3": [
@@ -21345,7 +21475,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.44_variant-pli-ms.json",
         "sha256": "11ee6996eb107000b9035cde30a79028f350de3f17fa6d474a8c1af330bc5bec",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.44:8.2": [
@@ -21353,7 +21484,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.44_variant-pli-ms.json",
         "sha256": "2051b9ba59200c4ebaada61a49f37f2a8e6713fa038677fdb97b9029d5b17b48",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.44:8.3": [
@@ -21361,7 +21493,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.44_variant-pli-ms.json",
         "sha256": "7a7b05f87d2b65e39a71ed6c9f9c04581866434cd0468212c8cbd2be542a9b47",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.44:9.1": [
@@ -21369,7 +21502,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.44_variant-pli-ms.json",
         "sha256": "320149d151a3151021c9642287b0dafcf6d4020eb866427cb312ad23a8aac1c4",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.45:7.3": [
@@ -21377,7 +21511,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.45_variant-pli-ms.json",
         "sha256": "1ee42dceb4b2039fc92bc7cea6ecb43bb73ec96807d826ba2217947328ab0992",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.46:0.3": [
@@ -21385,7 +21520,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.46_variant-pli-ms.json",
         "sha256": "d69f97b7ef58b873e39439352aec9320f58bba6c319d4f91c5d7a69eb374258e",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.47:0.3": [
@@ -21393,7 +21529,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.47_variant-pli-ms.json",
         "sha256": "a3a7080ce3ff898daae2d8e296828623d9cd18dd12c3218ccc58e714c673f1eb",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.47:5.2": [
@@ -21401,7 +21538,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.47_variant-pli-ms.json",
         "sha256": "7e584ff1c47170266cee2990fe027c86817095ce0dc02a2cf39558c02392b7da",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.48:10.2": [
@@ -21409,7 +21547,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.48_variant-pli-ms.json",
         "sha256": "3a6c2e8bc31a43ed3248f93672603f97d417000b79ec6d995cfb1a35803b7470",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.48:2.3": [
@@ -21417,7 +21556,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.48_variant-pli-ms.json",
         "sha256": "614a2b261f76af98ff339975ef4968bb0dd718d6ee72bbc3a4be84f179bf0e58",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.48:2.4": [
@@ -21425,7 +21565,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.48_variant-pli-ms.json",
         "sha256": "e315e256bd555073cef3df12eb6ee022e125e0c0396d01322d921bad39de471b",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.48:4.7": [
@@ -21433,7 +21574,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.48_variant-pli-ms.json",
         "sha256": "734a4889db9bf6fb8eae43c0bc70069966f90101a772b305539fa4729b199592",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.48:9.3": [
@@ -21441,7 +21583,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.48_variant-pli-ms.json",
         "sha256": "64475cbd31926d3ffb8c1f1382c96a624503758a3eb8e752acf3a6ad24b81dd9",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.49:2.1": [
@@ -21449,7 +21592,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.49_variant-pli-ms.json",
         "sha256": "0a43217957629781e176c7309bd52f4944e43daae5a07a40f8582d72d8d28063",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.49:2.3": [
@@ -21457,7 +21601,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.49_variant-pli-ms.json",
         "sha256": "b7501436b4989d053e07de6760d2322b8859e99f0f50458ae3ca748e13403371",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.50:0.3": [
@@ -21465,7 +21610,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.50_variant-pli-ms.json",
         "sha256": "84be7231467e18614a3c747b1f549a3f458e01428ff735d95c418e4bd523d7e3",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.50:1.3": [
@@ -21473,7 +21619,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.50_variant-pli-ms.json",
         "sha256": "806de22c2b2a0de5956c5d31073d881fa0bb735d079ba6aa78b1f8050636fe10",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.50:1.4": [
@@ -21481,7 +21628,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.50_variant-pli-ms.json",
         "sha256": "b8c195912c78e14289c026de5e1d20f74fb1edb7ec23aec3bef8e6a93b376146",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.50:1.5": [
@@ -21489,7 +21637,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.50_variant-pli-ms.json",
         "sha256": "dd7b955042f0ed27b47649d12c2f700b9551dec1b175b5546330e3f68e5cf466",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.50:18.2": [
@@ -21497,7 +21646,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.50_variant-pli-ms.json",
         "sha256": "0513074bf36852000ead513c1b3c4fdeb84b050cfeae7e365d98b5bd6565f37b",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.50:18.4": [
@@ -21505,7 +21655,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.50_variant-pli-ms.json",
         "sha256": "b54690f2f415aae1eb865691d7c8545c0dd95f3323a91705ff9b31b82c1a5c1d",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.50:2.5": [
@@ -21513,7 +21664,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.50_variant-pli-ms.json",
         "sha256": "dd953b2b03788a0bf1c8aac9ca537198b77959a3afb5ffe7780baf2d02ed882e",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.50:3.4": [
@@ -21521,7 +21673,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.50_variant-pli-ms.json",
         "sha256": "6ce8b3a4b88f85f26b300fbc24445a50356e35dab835b3fb4ddfedd350aaa39f",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.50:4.4": [
@@ -21529,7 +21682,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.50_variant-pli-ms.json",
         "sha256": "bbe9b608ed197c60bc3770110eb658aa40d85b52ab86285ac95f1e51389a0cc5",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.50:7.1": [
@@ -21537,7 +21691,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.50_variant-pli-ms.json",
         "sha256": "b82cd155d2703cfc0516ce0003e23bed65a711dc7f49bc5daf5abee1c99705e2",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
       }
     ],
     "an5.51:3.1": [
@@ -22774,6 +22929,56 @@
       "method": "Pinned corpus lexical discovery or EBS earlier bounded review",
       "assessment": "section_translation_only",
       "review_source": "_maintainers/anguttara/an5-generosity-20261231.md"
+    },
+    {
+      "seed": "an5.49",
+      "witness": "an5.48:1–10",
+      "note": "Received abbreviation repeats five impossibilities and closing verses, different royal frame.",
+      "source": "https://suttacentral.net/an5.48/pli/ms",
+      "status": "reviewed_this_pass",
+      "method": "Contextual comparison in pinned EBS Pāli corpus",
+      "assessment": "section_or_formula_only",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
+    },
+    {
+      "seed": "an5.50",
+      "witness": "an5.48:1–10",
+      "note": "Full fivefold teaching and verses in different narrative frame.",
+      "source": "https://suttacentral.net/an5.48/pli/ms",
+      "status": "reviewed_this_pass",
+      "method": "Contextual comparison in pinned EBS Pāli corpus",
+      "assessment": "section_or_formula_only",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
+    },
+    {
+      "seed": "an5.46",
+      "witness": "an5.47:1–6",
+      "note": "Identical fivefold list, riches elaborated; not a new numbered practice.",
+      "source": "https://suttacentral.net/an5.47/pli/ms",
+      "status": "reviewed_this_pass",
+      "method": "Contextual comparison in pinned EBS Pāli corpus",
+      "assessment": "section_or_formula_only",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
+    },
+    {
+      "seed": "an5.48",
+      "witness": "an5.57:7–11",
+      "note": "Universalization of contemplation across all beings, different five subjects and aims.",
+      "source": "https://suttacentral.net/an5.57/pli/ms",
+      "status": "reviewed_this_pass",
+      "method": "Contextual comparison in pinned EBS Pāli corpus",
+      "assessment": "section_or_formula_only",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
+    },
+    {
+      "seed": "an5.43",
+      "witness": "an4.61:2–12",
+      "note": "Related desirable outcomes and four attainments, not identical discourse.",
+      "source": "https://suttacentral.net/an4.61/pli/ms",
+      "status": "reviewed_this_pass",
+      "method": "Contextual comparison in pinned EBS Pāli corpus",
+      "assessment": "section_or_formula_only",
+      "review_source": "_maintainers/anguttara/an5-household-and-loss-20261231.md"
     }
   ],
   "prior_citation_leads": {
@@ -24112,12 +24317,14 @@
     "AN5.26 Pāli DN33/DN34 sections are not full independent discourse reviews; further Āgama, Sanskrit and Tibetan counterparts need contextual review.",
     "T1536.6 later carrier is not independent EBT; explanatory material after the five-base passage not reviewed.",
     "AN 5.21–30: all pinned direct/reverse groups adjudicated; further independent discovery and manuscript apparatus remain open. SHT V 1108 read in printed edition, not manuscript autopsy.",
-    "AN 5.31–40: SF 130 (Pauly 1959 p.240) exact source not acquired; Toh 305 translation-only reuse, original collation open. Three indexed Chinese verse loci for AN5.36 do not match exact stanza; broader discovery and manuscript apparatus remain open. No whole-discourse parallel indexed for AN 5.33, 35, 38, 39 apart from later mention; do not conclude absence."
+    "AN 5.31–40: SF 130 (Pauly 1959 p.240) exact source not acquired; Toh 305 translation-only reuse, original collation open. Three indexed Chinese verse loci for AN5.36 do not match exact stanza; broader discovery and manuscript apparatus remain open. No whole-discourse parallel indexed for AN 5.33, 35, 38, 39 apart from later mention; do not conclude absence.",
+    "AN 5.41–50: all indexed open direct/reverse relationships assessed. Uvs 22.10 has a lacuna, T 212 verse carriers distinguish later commentary; no whole-discourse witness indexed for AN 5.44, 46, 47, 49 outside received Pāli contextual relations. Independent multilingual discovery and manuscript apparatus remain open."
   ],
   "pilot_review": "_maintainers/anguttara/an5-pilot-20261230.md",
   "batch_reviews": [
     "_maintainers/anguttara/an5-powers-20261230.md",
     "_maintainers/anguttara/an5-conditions-20261231.md",
-    "_maintainers/anguttara/an5-generosity-20261231.md"
+    "_maintainers/anguttara/an5-generosity-20261231.md",
+    "_maintainers/anguttara/an5-household-and-loss-20261231.md"
   ]
 }
