@@ -227,6 +227,15 @@ def events(raw,blobs):
                 and sha256(encode(r).encode()).hexdigest()
                     == 'f1c11d9d8d8036a22f4ad1ff2f106f8d11b71b705bc31c7c09fae44b50df20a3'):
             r = dict(r, sources=r['sources']+['_page_requests/dn8/research-review.md'])
+        # The exact 31 Dec DN 8 catalogue checkpoint included a dossier
+        # fingerprint but did not name the dossier as a source. All four
+        # fingerprints were verified at its recorded revision. Normalize the
+        # derived record only; retain every original ledger byte.
+        if (key == 'dn8-pelliot-catalogue-20261231'
+                and r['revision'] == 'd5784a50d5b9cb016cef7c703808aadfaaaf4e77'
+                and sha256(encode(r).encode()).hexdigest()
+                    == '3627059f756ee224b2d6f58f2442b7ac56aea10a7cdeb295d9964ba836df258e'):
+            r = dict(r, sources=r['sources']+['_page_requests/dn8/research-review.md'])
         # Exact published MN61 catalogue correction fingerprints the two
         # speech editorial fragments affected by that correction. All six
         # blobs were verified at its declared revision; keep ledger bytes.

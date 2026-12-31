@@ -72,6 +72,27 @@ class Memory(unittest.TestCase):
             with self.assertRaises(ValueError):
                 events(json.dumps(dict(historical, **change)), {})
 
+    def test_exact_dn8_pelliot_catalogue_dossier(self):
+        path = Path(__file__).resolve().parents[1] / '_research-memory/events.jsonl'
+        historical = next(row for line in path.read_text().splitlines()
+                          if (row := json.loads(line))['id']
+                          == 'dn8-pelliot-catalogue-20261231')
+        raw = json.dumps(historical)
+        dossier = '_page_requests/dn8/research-review.md'
+        derived = events(raw, historical['blobs'])[0]
+        self.assertEqual(derived['sources'], historical['sources']+[dossier])
+        self.assertEqual(derived['status'], historical['status'])
+        self.assertEqual(derived['recheck'], [])
+        self.assertEqual(derived['blobs'], historical['blobs'])
+        self.assertEqual(json.dumps(historical), raw)
+        current = dict(historical['blobs']); current[dossier] = 'c'*40
+        self.assertEqual(events(raw, current)[0]['recheck'], [dossier])
+        for change in (dict(note=historical['note']+' Altered.'),
+                       dict(revision='a'*40), dict(id='unrelated-event'),
+                       dict(blobs=dict(historical['blobs'], **{dossier:'c'*40}))):
+            with self.assertRaises(ValueError):
+                events(json.dumps(dict(historical, **change)), {})
+
     def historical_parallel_event(self):
         path = Path(__file__).resolve().parents[1] / '_research-memory/events.jsonl'
         return next(row for line in path.read_text().splitlines()
