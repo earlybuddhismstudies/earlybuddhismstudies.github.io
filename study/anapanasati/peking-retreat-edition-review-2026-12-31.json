@@ -1,0 +1,173 @@
+{
+  "schema": "ebs.anapanasati.peking-retreat-edition-review.v1",
+  "concept": "anapanasati",
+  "date": "2026-12-31",
+  "status": "bounded-selected-folio-check-complete",
+  "coverage": "Selected phrases in Q ge 58a6, 58b2–3 and 58b7–8 checked against original print images; not complete diplomatic collation.",
+  "prior": {
+    "event": "anapanasati-sa807-refinement-context-20261231",
+    "record": "study/anapanasati/index.html#ANA-F102",
+    "reviewed_revision": "d5df0a6788d07caffa82cd1b5b7bc96f7629a93c",
+    "publication_base": "d5df0a6788d07caffa82cd1b5b7bc96f7629a93c",
+    "edition_map_reused_from": "study/uposatha/bhaisajyavastu-peking-edition-review-2026-12-31.json",
+    "other_ebs_checkpoint_consulted": "study/uposatha/bhaisajyavastu-peking-folio-followup-2026-12-31.json"
+  },
+  "retrieval": {
+    "ebs_first": "Current ānāpānasati archive, definition profile, research-memory event and matching gateway cache; then the existing Uposatha Peking edition records.",
+    "gap": "The Q1030 ge58a6 lead had no direct ānāpānasati image review. Prior Uposatha work identified the exact collection, volume, OCR and folio map but checked different folios.",
+    "external_scope": "Targeted retrieval of those registered rKTs map/OCR files and the mapped BDRC images for ge58a and ge58b; no broad external search.",
+    "method": "OCR-guided location followed by direct image checks. A second internal AI reading checked the decisive phrases; this is not external specialist review."
+  },
+  "edition": {
+    "work": "Q1030, ’dul ba gzhi",
+    "collection": "Peking Kanjur (1737)",
+    "collection_id": "MW1PD96684",
+    "volume": 95,
+    "volume_label": "’dul ba ge",
+    "image_group": "1PD106746",
+    "lines_per_folio_face": 8,
+    "metadata_provenance": "Reused from the cited EBS Uposatha edition record; collection catalogue was not separately reread in this pass."
+  },
+  "sources": [
+    {
+      "id": "Q-volume-map",
+      "url": "https://www.rkts.org/data/collections/Q/MW1PD96684/1PD106746.json",
+      "sha256": "2023fa6af374adf1c8080b26f173f5c2e449ac2f9b67272ca85fbd3bd8f0b610",
+      "bytes": 54950,
+      "matches_ebs_record": true,
+      "scope": "Retrieved exact previously registered EBS source; checksum matches the Uposatha edition record. Actual map entries for 58a and 58b used directly; image identifiers were not inferred arithmetically."
+    },
+    {
+      "id": "Q-volume-ocr",
+      "url": "https://www.rkts.org/data/etexts/1Q/095.txt",
+      "sha256": "92458c938ade957aa7419f97e5325706e9b02cf57360115c2a775bf25e10b07d",
+      "bytes": 1210575,
+      "matches_ebs_record": true,
+      "scope": "Retrieved exact previously registered EBS source; checksum matches the Uposatha edition record. OCR lines 904–919 read in full; selected decisive phrases checked against images. OCR is not a diplomatic transcription."
+    },
+    {
+      "pagination": "58a",
+      "psection": "'dul ba",
+      "file": "bdr:I1PD106746::I1PD1067460116.jpg",
+      "map_key": "115",
+      "url": "https://iiif.bdrc.io/bdr:I1PD106746::I1PD1067460116.jpg/full/max/0/default.jpg",
+      "sha256": "307501c0f4d9ce1786daf679ee86096f257710864fd3169597fc730332cc39f7",
+      "bytes": 329219,
+      "size": [
+        5401,
+        1449
+      ],
+      "scope": "Full original image viewed; selected decisive phrases checked in enlarged source regions. Not an all-glyph collation."
+    },
+    {
+      "pagination": "58b",
+      "psection": "'dul ba",
+      "file": "bdr:I1PD106746::I1PD1067460117.jpg",
+      "map_key": "116",
+      "url": "https://iiif.bdrc.io/bdr:I1PD106746::I1PD1067460117.jpg/full/max/0/default.jpg",
+      "sha256": "833d8491c6777f73e3a12ebf7b3021cbb9f38b25c430e6d6a01946ddd4c610b3",
+      "bytes": 345797,
+      "size": [
+        5377,
+        1482
+      ],
+      "scope": "Full original image viewed; selected decisive phrases checked in enlarged source regions. Not an all-glyph collation."
+    },
+    {
+      "name": "Q-ge-58b-upper",
+      "url": "https://iiif.bdrc.io/bdr:I1PD106746::I1PD1067460117.jpg/pct:5,12,90,35/max/0/default.jpg",
+      "sha256": "fee8b568feb9acfd32721c3855965694ac762e7e105b5ce2933347a2a442f9be",
+      "bytes": 217757,
+      "scope": "Original IIIF source region directly viewed; no locally altered image used."
+    },
+    {
+      "name": "Q-ge-58b-lower",
+      "url": "https://iiif.bdrc.io/bdr:I1PD106746::I1PD1067460117.jpg/pct:5,44,90,43/max/0/default.jpg",
+      "sha256": "82b7ed75855d5ab5f9230ef279052a9e5a17fad2064daf37dda3896771ec7dff",
+      "bytes": 269854,
+      "scope": "Original IIIF source region directly viewed; no locally altered image used."
+    },
+    {
+      "name": "Q-ge-58a-middle",
+      "url": "https://iiif.bdrc.io/bdr:I1PD106746::I1PD1067460116.jpg/pct:5,39,90,37/max/0/default.jpg",
+      "sha256": "f09d5db7cd77dc7dc1a78012f0bef8150cea072efd404ca69c3204191b3b44b5",
+      "bytes": 223211,
+      "scope": "Original IIIF source region directly viewed; no locally altered image used."
+    },
+    {
+      "name": "Q-ge-58b-transition-detail",
+      "url": "https://iiif.bdrc.io/bdr:I1PD106746::I1PD1067460117.jpg/pct:45,23,30,17/max/0/default.jpg",
+      "sha256": "d4720a353dd849a884f6a68d5152ef1e382142994ea05b6deb10000a168c78a2",
+      "bytes": 37431,
+      "scope": "Original IIIF source region directly viewed; no locally altered image used."
+    }
+  ],
+  "findings": [
+    {
+      "id": "location-and-breathing-frame",
+      "evidence_level": "explicit-image-verified-selected-phrases",
+      "refs": [
+        "Q1030 ge58a6",
+        "Q1030 ge58b7–8"
+      ],
+      "original_58a6": "དབུགས་རྔུབ་པ་དང་དབུགས་འབྱུང་བ་དྲན་པའི་གནས་པས་",
+      "wylie_58a6": "dbugs rngub pa dang dbugs 'byung ba dran pa'i gnas pas",
+      "wylie_58b7": "dbugs rngub pa dang / dbugs 'byung ba'i dran pas gnas pa",
+      "en": "The earlier ge58a6 lead is confirmed: the Buddha identifies the three-month retreat through the dwelling of mindfulness of breathing in and out. The concluding explanation on 58b7–8 names that dwelling again. The OCR locates the surrounding narrative across 58a1–58b8; those exact boundaries have not received a complete diplomatic check.",
+      "sv": "Den tidigare hänvisningen ge58a6 är bekräftad: Buddhan beskriver den tre månader långa retreaten genom vistandet i medvetenhet om inandning och utandning. Avslutningen på 58b7–8 nämner åter detta vistelsesätt. OCR:n placerar den omgivande berättelsen över 58a1–58b8; dessa exakta gränser har inte genomgått en fullständig diplomatisk kontroll."
+    },
+    {
+      "id": "coarse-and-finer-dwelling",
+      "evidence_level": "explicit-image-verified-selected-phrases",
+      "refs": [
+        "Q1030 ge58b2–3"
+      ],
+      "original": "གནས་པ་རགས་པ་",
+      "wylie": "gnas pa rags pa",
+      "intention_excerpt": "bor nas ches phra ba 'dis lan mang du gnas par bya'o",
+      "performance_excerpt": "gnas pa ches phra ba 'dis lan mang du gnas so",
+      "en": "The scan calls the dwelling coarse, then states both the intention to leave that dwelling for a finer one and the actual repeated dwelling in the finer one. These are selected source-language excerpts, not a reconstruction of omitted words or a complete new transcription.",
+      "sv": "Bilden beskriver vistelsesättet som grovt och anger sedan både avsikten att lämna det för ett finare och det faktiska upprepade vistandet i det finare. Detta är utvalda utdrag på källspråket, inte en rekonstruktion av utelämnade ord eller en ny fullständig transkription."
+    },
+    {
+      "id": "ocr-corrections",
+      "evidence_level": "image-versus-ocr",
+      "corrections": [
+        {
+          "ref": "ge58b2",
+          "ocr": "rigs pa",
+          "image": "rags pa"
+        },
+        {
+          "ref": "ge58a6",
+          "ocr": "dbugs 'thung ba",
+          "image": "dbugs 'byung ba"
+        }
+      ],
+      "en": "These differences are errors in the machine-readable OCR, not established Peking-versus-Dergé textual variants. The retained OCR remains labelled as OCR.",
+      "sv": "Dessa skillnader är fel i den maskinläsbara OCR-texten, inte belagda textvarianter mellan Peking och Dergé. Den bevarade OCR-texten förblir märkt som OCR."
+    },
+    {
+      "id": "comparative-limit",
+      "evidence_level": "comparison-with-previously-reviewed-ebs-evidence",
+      "refs": [
+        "ANA-F102",
+        "D1 kha63a.3–4, 63a.7–63b.1",
+        "anapanasati-sa807-refinement-context-20261231"
+      ],
+      "en": "The selected Peking phrases confirm the previously reviewed Tibetan reading of refinement within a breathing-mindfulness narrative. Q and D are editions of the same received Tibetan translation, not additional independent Indic transmissions. The earlier contextual qualification remains: the transition does not itself repeat an in-/out-breath clause, identify a numbered jhāna or tetrad, or name a completed corrective contemplation and its withdrawal.",
+      "sv": "De utvalda Pekingfraserna bekräftar den tidigare granskade tibetanska läsningen av förfining inom en berättelse om andningsmedvetenhet. Q och D är utgåvor av samma traderade tibetanska översättning, inte ytterligare självständiga indiska överföringslinjer. Den tidigare avgränsningen kvarstår: själva övergången upprepar ingen in- eller utandningssats, anger inget numrerat jhāna eller någon fyrgrupp och namnger ingen fullgjord korrigerande kontemplation som därefter lämnas."
+    }
+  ],
+  "limits": [
+    "No complete diplomatic transcription, all-word Q/D collation, other Peking copy or other Kangyur edition reviewed.",
+    "Dergé comparison reuses the previous direct source review; this pass does not claim a new independent full Dergé reading.",
+    "No new independent witness, formulation, occurrence or definition-family count. Overall concept and Tibetan coverage remain partial.",
+    "No full-site propagation or exhaustive completion claim. The active Q lead is narrowed to the actual selected-image review; historical events are preserved.",
+    "The original bibliographical source of the old ge58a6 lead is not identified; direct location now verifies the reference itself."
+  ],
+  "next": [
+    "Retain complete diplomatic Q/D collation as an open edition task; extend it only when exact variation or a further research claim requires it.",
+    "Continue from the existing unresolved Sanskrit manuscript leads SHT Sutta 84 and SHT Sutta 11 after checking the current EBS source register; no manuscript wording is inferred from catalogue relations."
+  ]
+}
