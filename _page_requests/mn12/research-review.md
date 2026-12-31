@@ -29,3 +29,5 @@ EBS index insufficient for SHT transcription. Targeted outside lookup on the mis
 
 ## Propagation
 Effects scoped to Jhāna/Samādhi (new biographical comparison; previously verified powers findings already published), Paññā (austerity fails without noble wisdom), Nibbāna (pool and gati distinction), Upekkhā (non-malicious response distinct from failed hardships), From Contemplation to Meditation Technique, Ethical Purification and From Ethical Purification to Jhāna, Recognizing True Dhamma and The Early Buddhist Path. Do not duplicate existing findings; update only genuinely new comparative evidence. Cross-project changes should be coordinated with their active ongoing edits. Final specialist review and direct fragment collation remain open.
+
+Applied bilingual additions to Jhāna, Samādhi, Paññā, Nibbāna and Upekkhā; thematic and narrative routes remain for coordination with active editors.
