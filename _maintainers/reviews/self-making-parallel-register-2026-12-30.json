@@ -5,8 +5,8 @@
   "status": "partial",
   "primary_corpus_commit": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
   "relationship_commit": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
-  "relationship_count": 284,
-  "family_count": 32,
+  "relationship_count": 294,
+  "family_count": 39,
   "interpretation": "Relationship rows are directed index records, including mentions and resemblances; not counts of independent witnesses or reviewed parallels.",
   "families": {
     "sn44.10": {
@@ -1534,7 +1534,12 @@
           "an3.76"
         ]
       ],
-      "status": "prior-ebs-evidence-reused; verify remaining witnesses"
+      "status": "bounded-direct-review",
+      "reviewed": [
+        "an3.76:1–4",
+        "ea-2.42 T II 881c05–22"
+      ],
+      "finding": "Related three worlds and field/seed/attachment imagery; EĀ² ancient Chinese terminology compressed and not exact identical. Direct original context, not a fresh edition collation."
     },
     "sn12.38": {
       "relationships": [
@@ -1559,7 +1564,12 @@
           "ne37#274.1-#276.1"
         ]
       ],
-      "status": "prior-ebs-evidence-reused; verify remaining witnesses"
+      "status": "bounded-direct-review",
+      "reviewed": [
+        "sn12.38:1–3",
+        "sa359 T II 100a24–100b02"
+      ],
+      "finding": "Pāli distinct middle case of tendency without current intending/planning; Chinese compact. Later Nettippakaraṇa mention remains a separate unreviewed lead."
     },
     "sn5.10": {
       "relationships": [
@@ -1632,6 +1642,120 @@
         "Up 9.014 (D 4094 nyu 82a1–82b2)"
       ],
       "finding": "Common chariot convention; SĀ² adds aggregates/elements/bases and karma; Up refers explicitly to conventional being dependent on clinging aggregates. Later citation leads and Peking not reviewed."
+    },
+    "an3.34": {
+      "relationships": [],
+      "status": "bounded-direct-review",
+      "reviewed": [
+        "an3.34:1–14"
+      ],
+      "finding": "Full Pāli discourse checked: viable/burned seed comparison; beneficial-root actions abandoned when corresponding defilement disappears. No full relation in pinned index; absence of catalogue entry is not proof of no parallel."
+    },
+    "an3.111": {
+      "relationships": [
+        [
+          "an3.111#1.1",
+          "mentions",
+          "cnd7#4.1"
+        ],
+        [
+          "cnd7#4.1",
+          "mentions",
+          "an3.111#1.1"
+        ]
+      ],
+      "status": "bounded-direct-review",
+      "reviewed": [
+        "an3.111:1–2"
+      ],
+      "finding": "Explicitly calls non-greed/non-hatred/non-delusion action wholesome, blameless, with pleasant result and conducive to kamma cessation, not arising. Cūḷaniddesa is a later mention, not independent evidence; not yet checked."
+    },
+    "an3.112": {
+      "relationships": [],
+      "status": "bounded-direct-review",
+      "reviewed": [
+        "an3.112:1–7"
+      ],
+      "finding": "Thought about past/future/present objects of desire conditions desire and fettering; knowing the future consequence and discerning it turns away. No full relation listed."
+    },
+    "an3.77": {
+      "relationships": [],
+      "status": "bounded-direct-review",
+      "reviewed": [
+        "an3.77:1–4"
+      ],
+      "finding": "Parallel Pāli simile with established intention and aspiration in place of established consciousness. No cross-recension relation in pinned index."
+    },
+    "sn12.39": {
+      "relationships": [
+        [
+          "sa360",
+          "full",
+          "sn12.39"
+        ],
+        [
+          "sn12.39",
+          "full",
+          "sa360"
+        ]
+      ],
+      "status": "bounded-direct-review",
+      "reviewed": [
+        "sn12.39:1–3",
+        "sa360 T II 100b03–11"
+      ],
+      "finding": "Both entry into name-and-form; Pāli fuller downstream sequence and middle test case."
+    },
+    "sn12.40": {
+      "relationships": [
+        [
+          "sa361",
+          "full",
+          "sn12.40"
+        ],
+        [
+          "sn12.40",
+          "full",
+          "sa361"
+        ]
+      ],
+      "status": "bounded-direct-review",
+      "reviewed": [
+        "sn12.40:1–3",
+        "sa361 T II 100b12–22"
+      ],
+      "finding": "Chinese has entry into name-and-form before coming/going, Pāli inclination; Pāli middle test case not in compact Chinese."
+    },
+    "sn12.51": {
+      "relationships": [
+        [
+          "sa292",
+          "full",
+          "sn12.51"
+        ],
+        [
+          "sf159",
+          "resembling",
+          "sn12.51"
+        ],
+        [
+          "sn12.51",
+          "full",
+          "sa292"
+        ],
+        [
+          "sn12.51",
+          "resembling",
+          "sf159"
+        ]
+      ],
+      "status": "bounded-direct-review",
+      "reviewed": [
+        "sn12.51:3–24",
+        "sa292 T II 82c19–83b28",
+        "sf159 Tri 10.1–16 prepared edition"
+      ],
+      "finding": "Agreement on ignorance-conditioned productive formations and cooling hot pot; Chinese/Sanskrit start at acquisition or grasping rather than separate birth/becoming links. Sanskrit 10.11b contains editorial restorations; 10.12–13 preserves diagnostic question/negative answer. Publication edition alone, not manuscript check."
     }
   },
   "supplemental_witnesses": [
@@ -1709,5 +1833,33 @@
     "Review relevant Vinaya, Sanskrit, Tibetan and Gāndhārī witness leads beyond index; distinguish absence from unavailable witnesses.",
     "Compare Peking Up 9.031 and any additional edition witnesses.",
     "Complete bilingual rendering, illustration, page-factory validation and public publication."
+  ],
+  "last_review": "2026-12-31",
+  "research_rounds": [
+    {
+      "date": "2026-12-31",
+      "decision": "Wholesome action with pleasant result versus ignorance-conditioned action productive of renewed existence",
+      "direct_sources": [
+        "an3.34",
+        "an3.111",
+        "an3.112",
+        "an3.76",
+        "an3.77",
+        "ea-2.42",
+        "sn12.38",
+        "sn12.39",
+        "sn12.40",
+        "sa359",
+        "sa360",
+        "sa361",
+        "sn12.51",
+        "sa292",
+        "sf159"
+      ],
+      "primary_source_pin": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "relationship_pin": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "source_notes": "EBS gateway materialized six checksum-verified local-only sc-data files; Sanskrit supplied spans inspected; Pāli exact original corpus. No external web search.",
+      "conclusion": "Pleasant maturation and liberating direction can coexist (AN 3.111); no necessary identity-construction prerequisite established; productive formations conditioned by ignorance (SN 12.51 family); no universal equation of non-identification with absence of karmic result."
+    }
   ]
 }
