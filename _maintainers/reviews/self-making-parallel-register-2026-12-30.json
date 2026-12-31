@@ -76,9 +76,17 @@
       ],
       "status": "bounded-direct-review",
       "reviewed": [
-        "an3.40"
+        "an3.40:1–7",
+        "T 1548.24 T XXVIII 679c22–680a27 (role B later carrier)"
       ],
-      "finding": "Self as a governing principle for moral reflection, not an explicit metaphysical self; T1548 passage remains to be reviewed."
+      "finding": "Explicit three governing principles; ethical cultivation and concluding atammayo in Pāli. T1548 explicitly cites a Buddha-discourse and retains common structure and verse, but self-reproach/precept focus, obstacles, omission of repeated effort-mindfulness-tranquillity-collectedness formula and differing verse; no historical priority or witness independence inferred.",
+      "later_carrier": {
+        "role": "B",
+        "edition_pin": "7a838f655fbcc8232caccf9c155857e658452779",
+        "path": "T/T28/T28n1548.xml",
+        "lines": "14306–14341",
+        "review_limit": "Pinned edition range plus adjacent context, not apparatus or manuscript collation."
+      }
     },
     "sn1.25": {
       "relationships": [
@@ -118,9 +126,18 @@
         "sn1.25",
         "sa581",
         "sa582",
-        "sa-2.166"
+        "sa-2.166",
+        "T 1509.1b T XXV 64a20–25 (role B citation); 64a14–b11 (role C reception)"
       ],
-      "finding": "Conventional self-reference is compatible with not appropriating a self. SĀ² 166 uses self/not-self wording, not exact I/mine. T1509.1b is a later citation lead."
+      "finding": "Early conventional self-reference compatible with not appropriating a self. SĀ² 166 uses self/not-self wording, not exact I/mine. T1509 explicitly cites a verse from 天問經 matching opening question and reply; abbreviated quotation lacks second conceit question; three roots of speech and later ordinary/ultimate formulation are carrier's exposition, not EBT evidence.",
+      "later_carrier": {
+        "role": "B citation; C reception",
+        "edition_pin": "7a838f655fbcc8232caccf9c155857e658452779",
+        "path": "T/T25/T25n1509.xml",
+        "lines": "2671–2698",
+        "sha256": "174410a6001e4bae0265d00c699ba52f063250d672776c0288cc28e318c3cd76",
+        "review_limit": "Pinned XML text; no stand-off apparatus collation or independent transmission claim."
+      }
     },
     "sn22.122": {
       "relationships": [],
@@ -1301,7 +1318,12 @@
           "sa561"
         ]
       ],
-      "status": "prior-ebs-evidence-reused; verify remaining witnesses"
+      "status": "bounded-direct-review",
+      "reviewed": [
+        "sn51.15:1–6",
+        "sa561 T II 147a13–147b12"
+      ],
+      "finding": "Common finite goal and subsiding of specific desire, effort, directing mind and investigation; Pāli chanda both sides; Chinese explicitly relies on 欲 to abandon 愛 and adds relinquishment-directed cultivation. Pāli names arahantship; Chinese ending uses exhaustion of craving. Not cessation of all agency."
     },
     "mn78": {
       "relationships": [
@@ -1860,6 +1882,24 @@
       "relationship_pin": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
       "source_notes": "EBS gateway materialized six checksum-verified local-only sc-data files; Sanskrit supplied spans inspected; Pāli exact original corpus. No external web search.",
       "conclusion": "Pleasant maturation and liberating direction can coexist (AN 3.111); no necessary identity-construction prerequisite established; productive formations conditioned by ignorance (SN 12.51 family); no universal equation of non-identification with absence of karmic result."
+    },
+    {
+      "date": "2026-12-31",
+      "decision": "Different forms of motivation and ethical self-accountability; direct later-carrier locus review",
+      "direct_sources": [
+        "an4.159",
+        "sa564",
+        "sn51.15",
+        "sa561",
+        "an3.40",
+        "t1548.24#t0679c22-#t0680a27",
+        "sn1.25",
+        "t1509.1b"
+      ],
+      "primary_source_pin": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "relationship_pin": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "source_notes": "EBS Gateway exact reference query and checked original Pāli archive; SĀ 561 and 564 checksum-verified sc-data files; T1548 exact lines retrieved from pinned CBETA edition using EBS mapped-alias register, T1509 pinned CBETA XML located by exact verse context. No general external search. Two later-carrier leads adjudicated at passage level; apparatus and manuscript review open.",
+      "conclusion": " AN 4.159 allows craving and comparison to be used then abandoned; SĀ 561 specifically distinguishes aspiration from craving. AN 3.40 supports conventional self-accountability, ending in atammaya. Later citations preserve recognizable material without independently establishing its antiquity or mandatory self-construction."
     }
   ],
   "propagation_rounds": [
@@ -1900,6 +1940,37 @@
         "study/upadana/index.html: existing appropriation vs object distinction remains valid; no lexical change",
         "study/tanha/index.html: separate craving and motivation; no new lexical finding",
         "study/anatta/index.html: conventional self-reference vs conceit remains in force"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "status": "propagation-commit",
+      "updates": [
+        {
+          "path": "ethical-purification-in-early-buddhism-research.html",
+          "finding": "SN51.15/SĀ561 vocabulary and functional agreement, T1548/T1509 role distinctions"
+        },
+        {
+          "path": "ethical-purification-in-early-buddhism.html",
+          "finding": "Accessible account of aspiration, purpose and responsibility without required self-making"
+        },
+        {
+          "path": "study/chanda/index.html",
+          "finding": "Direct SĀ 561 comparison; extent of lexical inference limited"
+        },
+        {
+          "path": "study/anatta/index.html",
+          "finding": "T1509 explicit citation separated from its later explanatory material"
+        },
+        {
+          "path": "research.html",
+          "finding": "CO-03 cumulative evidence, revision log; unchanged evidence grade"
+        }
+      ],
+      "reviewed_unchanged": [
+        "study/tanha/index.html TAN-R004 already explicitly distinguishes SN51.15 chanda and SĀ561 欲/愛; no change needed",
+        "study/bhava/index.html earlier condition-based findings unchanged",
+        "history/sources-and-method.html existing later-carrier method applies; register records new case evidence without altering historical assessment"
       ]
     }
   ]
