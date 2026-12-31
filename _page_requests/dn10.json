@@ -7,12 +7,26 @@
   "summary": "Ānanda explains the three noble groups of the gradual training to Subha. Sanskrit fragments and the edited Gilgit extract confirm its broad pattern while revealing differences in the narrative and ending.",
   "publication": "draft",
   "illustration": {
-    "alt": "Symbolic drawing of a bird in flight carrying only its wings, representing contentment in the gradual training."
+    "alt": "Symbolic drawing of a bird in flight carrying only its wings, representing contentment in the gradual training.",
+    "style_review": {
+      "standard": "white-lotus-linework-v1",
+      "reference": "assets/lotus/lotus.webp",
+      "method": "imagegen-reference",
+      "sha256": "9316fca94d309e0964954493a6589a066836baf868262853dbf452857261c3e4",
+      "checks": [
+        "reference-compared",
+        "fine-sepia-linework",
+        "open-white-space",
+        "no-color-wash-or-heavy-scenery",
+        "source-appropriate-no-buddha",
+        "day-and-night-preview"
+      ]
+    }
   },
   "research": {
     "status": "partial",
-    "scope": "Complete received DN 10 Pāli, SHT V 1290d–e printed transcriptions, BLSF II.1 Or.15009/156 and quoted Gilgit Śukasūtra passage, with MN 77 formula comparison and earlier shared gradual-training anchor review.",
-    "limitations": "Full Gilgit text and manuscript collation, exact SF 65 locator, possible SHT f, and wider independent multilingual catalogue checks remain open. No exhaustive surviving-witness review or independent expert review is claimed.",
+    "scope": "Complete received DN 10 Pāli, SHT V 1290d–e printed transcriptions and previously reviewed SHT VII supplement (f belongs to d), BLSF II.1 Or.15009/156 and quoted Gilgit Śukasūtra passage, with MN 77 formula comparison and earlier shared gradual-training anchor review. SF 65 bibliographic record verified.",
+    "limitations": "Full Gilgit text and manuscript collation, Hartmann 1991 pp. 264–267 (SF 65) and its precise correspondence to the later edition, and wider independent multilingual catalogue checks remain open. No exhaustive surviving-witness review or independent expert review is claimed.",
     "primary_sources": [
       "https://content.staatsbibliothek-berlin.de/dc/187961670X-0223/full/full/0/default.jpg",
       "https://content.staatsbibliothek-berlin.de/dc/187961670X-0224/full/full/0/default.jpg",
@@ -42,7 +56,8 @@
       "https://suttacentral.net/dn10/pli/ms#2.5.3",
       "https://suttacentral.net/ma210",
       "https://suttacentral.net/mn44/pli/ms#11.4",
-      "https://suttacentral.net/mn77/pli/ms#30.1"
+      "https://suttacentral.net/mn77/pli/ms#30.1",
+      "https://content.staatsbibliothek-berlin.de/dc/187953066X-0303/full/full/0/default.jpg"
     ]
   },
   "directory": {

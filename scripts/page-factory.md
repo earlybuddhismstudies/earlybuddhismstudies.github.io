@@ -280,6 +280,11 @@ commit may not refresh research automatically. Read current main and the
 existing runs before dispatching a fresh applicable audit; never repeat an
 ambiguous API request blindly, force a stale commit, or claim an old queue is
 current. The workflow retains its bounded reports for inspection.
+The content-date workflow also requests the ordinary guarded factory when an
+actual bot push leaves an approved, uncreated request on the latest main. A
+no-change date run does not dispatch anything. This restores the successor
+audit that token-authenticated bot pushes do not trigger, without authorizing
+a stale writer or bypassing any publication checks.
 
 For local checks, `apply` and `verify` use the same path and input guards as CI:
 
