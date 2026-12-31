@@ -284,6 +284,18 @@ def events(raw,blobs):
             r = dict(r, blobs=dict(r['blobs'], **{
                 '_maintainers/reviews/mn2-source-review-20261230.md': 'e8b8d181d33a88313250f1bd22d830e69fa0ee34'
             }))
+        # The DN 8 reconciliation event omitted three already-published local
+        # research source fingerprints. Recover only the exact immutable event's
+        # dependencies, verified at its declared revision; do not rewrite history.
+        if (key == 'dn8-witness-reconciliation-20261231'
+                and r['revision'] == 'fb8d184b283b2f025be87ff7534684a4060992f5'
+                and sha256(encode(r).encode()).hexdigest()
+                    == '97db32aeda3f58441bacf29e46144810778319cc1b983f59a68db1d54f684dad'):
+            r = dict(r, blobs=dict(r['blobs'], **{
+                'rethinking-the-threefold-training.html': '36e337fedbe173671748275335785c78d25a0089',
+                'study/bojjhanga/index.html': '5515d3f2d5da328f29abaf1550e2356cc2f28ea8',
+                'ethical-purification-to-jhana-research.html': '560e9a5b46fb915f57070b372df9b19581b8daa0'
+            }))
         # Supplementary maintainer review records may be fingerprinted as
         # audit dependencies without treating them as original-text sources.
         fingerprints = set(r['blobs'])
