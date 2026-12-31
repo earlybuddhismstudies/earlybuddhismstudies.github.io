@@ -3159,6 +3159,45 @@
       "definitions": "/study/bhava/index.html#intention-renewal-map",
       "studyKind": "context",
       "definitionSource": "https://suttacentral.net/sn12.38/pli/ms#1.2"
+    },
+    {
+      "id": "conditional-disengagement",
+      "term": "Nibbidā, virāga, nirodha",
+      "label": "Disengagement from the conditions",
+      "labelSv": "Att släppa betingelserna",
+      "definition": "Disenchantment, dispassion and cessation directed toward the dependent-arising factors; teaching and practising for this purpose are distinguished from actual release.",
+      "definitionSv": "Desillusionering, avtagande passion och upphörande i förhållande till betingelserna; undervisning och utövning för detta syfte skiljs från faktisk befrielse.",
+      "definitionRefs": "SN 12.67:9.1–16; SĀ 288 T II 81b18–25",
+      "href": "/study/paticcasamuppada/index.html#reeds-practice-map",
+      "definitions": "/study/paticcasamuppada/index.html#reeds-practice-map",
+      "studyKind": "context",
+      "definitionSource": "https://suttacentral.net/sn12.67/pli/ms#9.1"
+    },
+    {
+      "id": "conditional-dhamma-teaching",
+      "term": "Dhammakathika",
+      "label": "Teaching towards disengagement",
+      "labelSv": "Undervisning mot frigörelse",
+      "definition": "SN 12.67 describes the Dhamma teacher as one who teaches for disenchantment, dispassion and cessation of the conditions.",
+      "definitionSv": "SN 12.67 beskriver Dhammaläraren som en som undervisar för frigörelse från passion och för upphörande av betingelserna.",
+      "definitionRefs": "SN 12.67:9.1–16; SĀ 288 T II 81b18–25",
+      "href": "/study/paticcasamuppada/index.html#reeds-practice-map",
+      "definitions": "/study/paticcasamuppada/index.html#reeds-practice-map",
+      "studyKind": "context",
+      "definitionSource": "https://suttacentral.net/sn12.67/pli/ms#9.1"
+    },
+    {
+      "id": "conditional-dhamma-practice",
+      "term": "Dhammānudhammappaṭipanna",
+      "label": "Practising in accordance with Dhamma",
+      "labelSv": "Utövning i enlighet med Dhamma",
+      "definition": "SN 12.67 distinguishes practising toward disenchantment, dispassion and cessation from teaching and from having actually attained release.",
+      "definitionSv": "SN 12.67 skiljer utövning mot frigörelse och upphörande från undervisningen och från att faktiskt ha nått befrielse.",
+      "definitionRefs": "SN 12.67:9.1–16; SĀ 288 T II 81b18–25",
+      "href": "/study/paticcasamuppada/index.html#reeds-practice-map",
+      "definitions": "/study/paticcasamuppada/index.html#reeds-practice-map",
+      "studyKind": "context",
+      "definitionSource": "https://suttacentral.net/sn12.67/pli/ms#9.1"
     }
   ],
   "edges": [
@@ -3892,7 +3931,10 @@
       "limit": "The connection belongs to this particular arising formulation; it does not establish a universally fixed temporal interval or that this one condition acts alone.",
       "sources": [
         "sn12arising",
-        "sn1223"
+        "sn1223",
+        "ea384-city",
+        "da1-conditionality",
+        "t3-conditionality"
       ],
       "references": {
         "sn12arising": {
@@ -3902,6 +3944,18 @@
         "sn1223": {
           "label": "SN 12.23:6.1",
           "href": "https://suttacentral.net/sn12.23/pli/ms#6.1"
+        },
+        "ea384-city": {
+          "label": "T II 718a17–b08",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        },
+        "da1-conditionality": {
+          "label": "T I 7b07–21",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da/da1.html"
+        },
+        "t3-conditionality": {
+          "label": "T I 155c28–156a19",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0003.xml"
         }
       }
     },
@@ -3915,7 +3969,14 @@
       "sources": [
         "sn12cessation",
         "sa287-city",
-        "sf154-city"
+        "sf154-city",
+        "t713-city",
+        "t714-city",
+        "t715-city",
+        "ea384-city",
+        "da1-conditionality",
+        "t3-conditionality",
+        "sf6-city-edition"
       ],
       "references": {
         "sn12cessation": {
@@ -3929,6 +3990,34 @@
         "sf154-city": {
           "label": "Tripāṭhī 5.4–38",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf154.html"
+        },
+        "t713-city": {
+          "label": "T XVI 826c15–827a21",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml"
+        },
+        "t714-city": {
+          "label": "T XVI 828a10–b20",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml"
+        },
+        "t715-city": {
+          "label": "T XVI 829b22–830a07",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0715.xml"
+        },
+        "ea384-city": {
+          "label": "T II 718b08–24",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        },
+        "da1-conditionality": {
+          "label": "T I 7b21–c08",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da/da1.html"
+        },
+        "t3-conditionality": {
+          "label": "T I 156a19–b18",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0003.xml"
+        },
+        "sf6-city-edition": {
+          "label": "NagSū I.16–27 (1996 reconstructed edition)",
+          "href": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm"
         }
       }
     },
@@ -3941,7 +4030,10 @@
       "limit": "The connection belongs to this particular arising formulation; it does not establish a universally fixed temporal interval or that this one condition acts alone.",
       "sources": [
         "sn12arising",
-        "sn1223"
+        "sn1223",
+        "ea384-city",
+        "da1-conditionality",
+        "t3-conditionality"
       ],
       "references": {
         "sn12arising": {
@@ -3951,6 +4043,18 @@
         "sn1223": {
           "label": "SN 12.23:6.2",
           "href": "https://suttacentral.net/sn12.23/pli/ms#6.2"
+        },
+        "ea384-city": {
+          "label": "T II 718a17–b08",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        },
+        "da1-conditionality": {
+          "label": "T I 7b07–21",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da/da1.html"
+        },
+        "t3-conditionality": {
+          "label": "T I 155c28–156a19",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0003.xml"
         }
       }
     },
@@ -3964,7 +4068,14 @@
       "sources": [
         "sn12cessation",
         "sa287-city",
-        "sf154-city"
+        "sf154-city",
+        "t713-city",
+        "t714-city",
+        "t715-city",
+        "ea384-city",
+        "da1-conditionality",
+        "t3-conditionality",
+        "sf6-city-edition"
       ],
       "references": {
         "sn12cessation": {
@@ -3978,6 +4089,34 @@
         "sf154-city": {
           "label": "Tripāṭhī 5.4–38",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf154.html"
+        },
+        "t713-city": {
+          "label": "T XVI 826c15–827a21",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml"
+        },
+        "t714-city": {
+          "label": "T XVI 828a10–b20",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml"
+        },
+        "t715-city": {
+          "label": "T XVI 829b22–830a07",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0715.xml"
+        },
+        "ea384-city": {
+          "label": "T II 718b08–24",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        },
+        "da1-conditionality": {
+          "label": "T I 7b21–c08",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da/da1.html"
+        },
+        "t3-conditionality": {
+          "label": "T I 156a19–b18",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0003.xml"
+        },
+        "sf6-city-edition": {
+          "label": "NagSū I.16–27 (1996 reconstructed edition)",
+          "href": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm"
         }
       }
     },
@@ -3995,7 +4134,15 @@
         "ma29",
         "sn1265-city",
         "sa287-city",
-        "sf154-city"
+        "sf154-city",
+        "t713-city",
+        "t714-city",
+        "t715-city",
+        "ea384-city",
+        "dn14-conditionality",
+        "da1-conditionality",
+        "t3-conditionality",
+        "sf6-city-edition"
       ],
       "references": {
         "sn12arising": {
@@ -4025,6 +4172,38 @@
         "sf154-city": {
           "label": "Tripāṭhī 5.4–38",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf154.html"
+        },
+        "t713-city": {
+          "label": "T XVI 826b13–c14",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml"
+        },
+        "t714-city": {
+          "label": "T XVI 827c06–828a09",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml"
+        },
+        "t715-city": {
+          "label": "T XVI 829a14–b21",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0715.xml"
+        },
+        "ea384-city": {
+          "label": "T II 718a17–b08",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        },
+        "dn14-conditionality": {
+          "label": "DN 14:2.18–19",
+          "href": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn14_root-pli-ms.json"
+        },
+        "da1-conditionality": {
+          "label": "T I 7b07–21",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da/da1.html"
+        },
+        "t3-conditionality": {
+          "label": "T I 155c28–156a19",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0003.xml"
+        },
+        "sf6-city-edition": {
+          "label": "NagSū I.4–15 (1996 reconstructed edition)",
+          "href": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm"
         }
       },
       "statementSv": "Medvetande betingar namn-och-form.",
@@ -4041,7 +4220,16 @@
         "sn12cessation",
         "sn1265-city",
         "sa287-city",
-        "sf154-city"
+        "sf154-city",
+        "t713-city",
+        "t714-city",
+        "t715-city",
+        "ea384-city",
+        "dn14-conditionality",
+        "da1-conditionality",
+        "t3-conditionality",
+        "sn12reeds",
+        "sf6-city-edition"
       ],
       "references": {
         "sn12cessation": {
@@ -4059,6 +4247,42 @@
         "sf154-city": {
           "label": "Tripāṭhī 5.4–38",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf154.html"
+        },
+        "t713-city": {
+          "label": "T XVI 826c15–827a21",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml"
+        },
+        "t714-city": {
+          "label": "T XVI 828a10–b20",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml"
+        },
+        "t715-city": {
+          "label": "T XVI 829b22–830a07",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0715.xml"
+        },
+        "ea384-city": {
+          "label": "T II 718b08–24",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        },
+        "dn14-conditionality": {
+          "label": "DN 14:2.20–21",
+          "href": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn14_root-pli-ms.json"
+        },
+        "da1-conditionality": {
+          "label": "T I 7b21–c08",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da/da1.html"
+        },
+        "t3-conditionality": {
+          "label": "T I 156a19–b18",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0003.xml"
+        },
+        "sn12reeds": {
+          "label": "SN 12.67:7.12–13",
+          "href": "https://suttacentral.net/sn12.67/pli/ms#7.4"
+        },
+        "sf6-city-edition": {
+          "label": "NagSū I.16–27 (1996 reconstructed edition)",
+          "href": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm"
         }
       }
     },
@@ -4076,7 +4300,15 @@
         "t124",
         "sn1265-city",
         "sa287-city",
-        "sf154-city"
+        "sf154-city",
+        "t713-city",
+        "t714-city",
+        "t715-city",
+        "ea384-city",
+        "dn14-conditionality",
+        "da1-conditionality",
+        "t3-conditionality",
+        "sf6-city-edition"
       ],
       "references": {
         "sn12arising": {
@@ -4106,6 +4338,38 @@
         "sf154-city": {
           "label": "Tripāṭhī 5.4–38",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf154.html"
+        },
+        "t713-city": {
+          "label": "T XVI 826b13–c14",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml"
+        },
+        "t714-city": {
+          "label": "T XVI 827c06–828a09",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml"
+        },
+        "t715-city": {
+          "label": "T XVI 829a14–b21",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0715.xml"
+        },
+        "ea384-city": {
+          "label": "T II 718a17–b08",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        },
+        "dn14-conditionality": {
+          "label": "DN 14:2.18–19",
+          "href": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn14_root-pli-ms.json"
+        },
+        "da1-conditionality": {
+          "label": "T I 7b07–21",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da/da1.html"
+        },
+        "t3-conditionality": {
+          "label": "T I 155c28–156a19",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0003.xml"
+        },
+        "sf6-city-edition": {
+          "label": "NagSū I.4–15 (1996 reconstructed edition)",
+          "href": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm"
         }
       }
     },
@@ -4120,7 +4384,15 @@
         "sn12cessation",
         "sn1265-city",
         "sa287-city",
-        "sf154-city"
+        "sf154-city",
+        "t713-city",
+        "t714-city",
+        "t715-city",
+        "ea384-city",
+        "dn14-conditionality",
+        "da1-conditionality",
+        "t3-conditionality",
+        "sf6-city-edition"
       ],
       "references": {
         "sn12cessation": {
@@ -4138,6 +4410,38 @@
         "sf154-city": {
           "label": "Tripāṭhī 5.4–38",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf154.html"
+        },
+        "t713-city": {
+          "label": "T XVI 826c15–827a21",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml"
+        },
+        "t714-city": {
+          "label": "T XVI 828a10–b20",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml"
+        },
+        "t715-city": {
+          "label": "T XVI 829b22–830a07",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0715.xml"
+        },
+        "ea384-city": {
+          "label": "T II 718b08–24",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        },
+        "dn14-conditionality": {
+          "label": "DN 14:2.20–21",
+          "href": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn14_root-pli-ms.json"
+        },
+        "da1-conditionality": {
+          "label": "T I 7b21–c08",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da/da1.html"
+        },
+        "t3-conditionality": {
+          "label": "T I 156a19–b18",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0003.xml"
+        },
+        "sf6-city-edition": {
+          "label": "NagSū I.16–27 (1996 reconstructed edition)",
+          "href": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm"
         }
       }
     },
@@ -4155,7 +4459,15 @@
         "t124",
         "sn1265-city",
         "sa287-city",
-        "sf154-city"
+        "sf154-city",
+        "t713-city",
+        "t714-city",
+        "t715-city",
+        "ea384-city",
+        "dn14-conditionality",
+        "da1-conditionality",
+        "t3-conditionality",
+        "sf6-city-edition"
       ],
       "references": {
         "sn12arising": {
@@ -4185,6 +4497,38 @@
         "sf154-city": {
           "label": "Tripāṭhī 5.4–38",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf154.html"
+        },
+        "t713-city": {
+          "label": "T XVI 826b13–c14",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml"
+        },
+        "t714-city": {
+          "label": "T XVI 827c06–828a09",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml"
+        },
+        "t715-city": {
+          "label": "T XVI 829a14–b21",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0715.xml"
+        },
+        "ea384-city": {
+          "label": "T II 718a17–b08",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        },
+        "dn14-conditionality": {
+          "label": "DN 14:2.18–19",
+          "href": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn14_root-pli-ms.json"
+        },
+        "da1-conditionality": {
+          "label": "T I 7b07–21",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da/da1.html"
+        },
+        "t3-conditionality": {
+          "label": "T I 155c28–156a19",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0003.xml"
+        },
+        "sf6-city-edition": {
+          "label": "NagSū I.4–15 (1996 reconstructed edition)",
+          "href": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm"
         }
       }
     },
@@ -4199,7 +4543,15 @@
         "sn12cessation",
         "sn1265-city",
         "sa287-city",
-        "sf154-city"
+        "sf154-city",
+        "t713-city",
+        "t714-city",
+        "t715-city",
+        "ea384-city",
+        "dn14-conditionality",
+        "da1-conditionality",
+        "t3-conditionality",
+        "sf6-city-edition"
       ],
       "references": {
         "sn12cessation": {
@@ -4217,6 +4569,38 @@
         "sf154-city": {
           "label": "Tripāṭhī 5.4–38",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf154.html"
+        },
+        "t713-city": {
+          "label": "T XVI 826c15–827a21",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml"
+        },
+        "t714-city": {
+          "label": "T XVI 828a10–b20",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml"
+        },
+        "t715-city": {
+          "label": "T XVI 829b22–830a07",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0715.xml"
+        },
+        "ea384-city": {
+          "label": "T II 718b08–24",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        },
+        "dn14-conditionality": {
+          "label": "DN 14:2.20–21",
+          "href": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn14_root-pli-ms.json"
+        },
+        "da1-conditionality": {
+          "label": "T I 7b21–c08",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da/da1.html"
+        },
+        "t3-conditionality": {
+          "label": "T I 156a19–b18",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0003.xml"
+        },
+        "sf6-city-edition": {
+          "label": "NagSū I.16–27 (1996 reconstructed edition)",
+          "href": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm"
         }
       }
     },
@@ -4236,7 +4620,15 @@
         "sn35107",
         "sn1265-city",
         "sa287-city",
-        "sf154-city"
+        "sf154-city",
+        "t713-city",
+        "t714-city",
+        "t715-city",
+        "ea384-city",
+        "dn14-conditionality",
+        "da1-conditionality",
+        "t3-conditionality",
+        "sf6-city-edition"
       ],
       "references": {
         "sn12arising": {
@@ -4274,6 +4666,38 @@
         "sf154-city": {
           "label": "Tripāṭhī 5.4–38",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf154.html"
+        },
+        "t713-city": {
+          "label": "T XVI 826b13–c14",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml"
+        },
+        "t714-city": {
+          "label": "T XVI 827c06–828a09",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml"
+        },
+        "t715-city": {
+          "label": "T XVI 829a14–b21",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0715.xml"
+        },
+        "ea384-city": {
+          "label": "T II 718a17–b08",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        },
+        "dn14-conditionality": {
+          "label": "DN 14:2.18–19",
+          "href": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn14_root-pli-ms.json"
+        },
+        "da1-conditionality": {
+          "label": "T I 7b07–21",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da/da1.html"
+        },
+        "t3-conditionality": {
+          "label": "T I 155c28–156a19",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0003.xml"
+        },
+        "sf6-city-edition": {
+          "label": "NagSū I.4–15 (1996 reconstructed edition)",
+          "href": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm"
         }
       }
     },
@@ -4288,7 +4712,15 @@
         "sn12cessation",
         "sn1265-city",
         "sa287-city",
-        "sf154-city"
+        "sf154-city",
+        "t713-city",
+        "t714-city",
+        "t715-city",
+        "ea384-city",
+        "dn14-conditionality",
+        "da1-conditionality",
+        "t3-conditionality",
+        "sf6-city-edition"
       ],
       "references": {
         "sn12cessation": {
@@ -4306,6 +4738,38 @@
         "sf154-city": {
           "label": "Tripāṭhī 5.4–38",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf154.html"
+        },
+        "t713-city": {
+          "label": "T XVI 826c15–827a21",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml"
+        },
+        "t714-city": {
+          "label": "T XVI 828a10–b20",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml"
+        },
+        "t715-city": {
+          "label": "T XVI 829b22–830a07",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0715.xml"
+        },
+        "ea384-city": {
+          "label": "T II 718b08–24",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        },
+        "dn14-conditionality": {
+          "label": "DN 14:2.20–21",
+          "href": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn14_root-pli-ms.json"
+        },
+        "da1-conditionality": {
+          "label": "T I 7b21–c08",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da/da1.html"
+        },
+        "t3-conditionality": {
+          "label": "T I 156a19–b18",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0003.xml"
+        },
+        "sf6-city-edition": {
+          "label": "NagSū I.16–27 (1996 reconstructed edition)",
+          "href": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm"
         }
       }
     },
@@ -4325,7 +4789,15 @@
         "sn35107",
         "sn1265-city",
         "sa287-city",
-        "sf154-city"
+        "sf154-city",
+        "t713-city",
+        "t714-city",
+        "t715-city",
+        "ea384-city",
+        "dn14-conditionality",
+        "da1-conditionality",
+        "t3-conditionality",
+        "sf6-city-edition"
       ],
       "references": {
         "sn12arising": {
@@ -4363,6 +4835,38 @@
         "sf154-city": {
           "label": "Tripāṭhī 5.4–38",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf154.html"
+        },
+        "t713-city": {
+          "label": "T XVI 826b13–c14",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml"
+        },
+        "t714-city": {
+          "label": "T XVI 827c06–828a09",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml"
+        },
+        "t715-city": {
+          "label": "T XVI 829a14–b21",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0715.xml"
+        },
+        "ea384-city": {
+          "label": "T II 718a17–b08",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        },
+        "dn14-conditionality": {
+          "label": "DN 14:2.18–19",
+          "href": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn14_root-pli-ms.json"
+        },
+        "da1-conditionality": {
+          "label": "T I 7b07–21",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da/da1.html"
+        },
+        "t3-conditionality": {
+          "label": "T I 155c28–156a19",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0003.xml"
+        },
+        "sf6-city-edition": {
+          "label": "NagSū I.4–15 (1996 reconstructed edition)",
+          "href": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm"
         }
       }
     },
@@ -4377,7 +4881,15 @@
         "sn12cessation",
         "sn1265-city",
         "sa287-city",
-        "sf154-city"
+        "sf154-city",
+        "t713-city",
+        "t714-city",
+        "t715-city",
+        "ea384-city",
+        "dn14-conditionality",
+        "da1-conditionality",
+        "t3-conditionality",
+        "sf6-city-edition"
       ],
       "references": {
         "sn12cessation": {
@@ -4395,6 +4907,38 @@
         "sf154-city": {
           "label": "Tripāṭhī 5.4–38",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf154.html"
+        },
+        "t713-city": {
+          "label": "T XVI 826c15–827a21",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml"
+        },
+        "t714-city": {
+          "label": "T XVI 828a10–b20",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml"
+        },
+        "t715-city": {
+          "label": "T XVI 829b22–830a07",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0715.xml"
+        },
+        "ea384-city": {
+          "label": "T II 718b08–24",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        },
+        "dn14-conditionality": {
+          "label": "DN 14:2.20–21",
+          "href": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn14_root-pli-ms.json"
+        },
+        "da1-conditionality": {
+          "label": "T I 7b21–c08",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da/da1.html"
+        },
+        "t3-conditionality": {
+          "label": "T I 156a19–b18",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0003.xml"
+        },
+        "sf6-city-edition": {
+          "label": "NagSū I.16–27 (1996 reconstructed edition)",
+          "href": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm"
         }
       }
     },
@@ -4414,7 +4958,15 @@
         "sn35107",
         "sn1265-city",
         "sa287-city",
-        "sf154-city"
+        "sf154-city",
+        "t713-city",
+        "t714-city",
+        "t715-city",
+        "ea384-city",
+        "dn14-conditionality",
+        "da1-conditionality",
+        "t3-conditionality",
+        "sf6-city-edition"
       ],
       "references": {
         "sn12arising": {
@@ -4452,6 +5004,38 @@
         "sf154-city": {
           "label": "Tripāṭhī 5.4–38",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf154.html"
+        },
+        "t713-city": {
+          "label": "T XVI 826b13–c14",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml"
+        },
+        "t714-city": {
+          "label": "T XVI 827c06–828a09",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml"
+        },
+        "t715-city": {
+          "label": "T XVI 829a14–b21",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0715.xml"
+        },
+        "ea384-city": {
+          "label": "T II 718a17–b08",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        },
+        "dn14-conditionality": {
+          "label": "DN 14:2.18–19",
+          "href": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn14_root-pli-ms.json"
+        },
+        "da1-conditionality": {
+          "label": "T I 7b07–21",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da/da1.html"
+        },
+        "t3-conditionality": {
+          "label": "T I 155c28–156a19",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0003.xml"
+        },
+        "sf6-city-edition": {
+          "label": "NagSū I.4–15 (1996 reconstructed edition)",
+          "href": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm"
         }
       }
     },
@@ -4468,7 +5052,15 @@
         "sn35107",
         "sn1265-city",
         "sa287-city",
-        "sf154-city"
+        "sf154-city",
+        "t713-city",
+        "t714-city",
+        "t715-city",
+        "ea384-city",
+        "dn14-conditionality",
+        "da1-conditionality",
+        "t3-conditionality",
+        "sf6-city-edition"
       ],
       "references": {
         "sn12cessation": {
@@ -4494,6 +5086,38 @@
         "sf154-city": {
           "label": "Tripāṭhī 5.4–38",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf154.html"
+        },
+        "t713-city": {
+          "label": "T XVI 826c15–827a21",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml"
+        },
+        "t714-city": {
+          "label": "T XVI 828a10–b20",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml"
+        },
+        "t715-city": {
+          "label": "T XVI 829b22–830a07",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0715.xml"
+        },
+        "ea384-city": {
+          "label": "T II 718b08–24",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        },
+        "dn14-conditionality": {
+          "label": "DN 14:2.20–21",
+          "href": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn14_root-pli-ms.json"
+        },
+        "da1-conditionality": {
+          "label": "T I 7b21–c08",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da/da1.html"
+        },
+        "t3-conditionality": {
+          "label": "T I 156a19–b18",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0003.xml"
+        },
+        "sf6-city-edition": {
+          "label": "NagSū I.16–27 (1996 reconstructed edition)",
+          "href": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm"
         }
       }
     },
@@ -4515,7 +5139,15 @@
         "sn35107",
         "sn1265-city",
         "sa287-city",
-        "sf154-city"
+        "sf154-city",
+        "t713-city",
+        "t714-city",
+        "t715-city",
+        "ea384-city",
+        "dn14-conditionality",
+        "da1-conditionality",
+        "t3-conditionality",
+        "sf6-city-edition"
       ],
       "references": {
         "sn12arising": {
@@ -4561,6 +5193,38 @@
         "sf154-city": {
           "label": "Tripāṭhī 5.4–38",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf154.html"
+        },
+        "t713-city": {
+          "label": "T XVI 826b13–c14",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml"
+        },
+        "t714-city": {
+          "label": "T XVI 827c06–828a09",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml"
+        },
+        "t715-city": {
+          "label": "T XVI 829a14–b21",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0715.xml"
+        },
+        "ea384-city": {
+          "label": "T II 718a17–b08",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        },
+        "dn14-conditionality": {
+          "label": "DN 14:2.18–19",
+          "href": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn14_root-pli-ms.json"
+        },
+        "da1-conditionality": {
+          "label": "T I 7b07–21",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da/da1.html"
+        },
+        "t3-conditionality": {
+          "label": "T I 155c28–156a19",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0003.xml"
+        },
+        "sf6-city-edition": {
+          "label": "NagSū I.4–15 (1996 reconstructed edition)",
+          "href": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm"
         }
       }
     },
@@ -4579,7 +5243,15 @@
         "sn35107",
         "sn1265-city",
         "sa287-city",
-        "sf154-city"
+        "sf154-city",
+        "t713-city",
+        "t714-city",
+        "t715-city",
+        "ea384-city",
+        "dn14-conditionality",
+        "da1-conditionality",
+        "t3-conditionality",
+        "sf6-city-edition"
       ],
       "references": {
         "sn12cessation": {
@@ -4613,6 +5285,38 @@
         "sf154-city": {
           "label": "Tripāṭhī 5.4–38",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf154.html"
+        },
+        "t713-city": {
+          "label": "T XVI 826c15–827a21",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml"
+        },
+        "t714-city": {
+          "label": "T XVI 828a10–b20",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml"
+        },
+        "t715-city": {
+          "label": "T XVI 829b22–830a07",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0715.xml"
+        },
+        "ea384-city": {
+          "label": "T II 718b08–24",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        },
+        "dn14-conditionality": {
+          "label": "DN 14:2.20–21",
+          "href": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn14_root-pli-ms.json"
+        },
+        "da1-conditionality": {
+          "label": "T I 7b21–c08",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da/da1.html"
+        },
+        "t3-conditionality": {
+          "label": "T I 156a19–b18",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0003.xml"
+        },
+        "sf6-city-edition": {
+          "label": "NagSū I.16–27 (1996 reconstructed edition)",
+          "href": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm"
         }
       }
     },
@@ -4636,7 +5340,15 @@
         "sn35107",
         "sn1265-city",
         "sa287-city",
-        "sf154-city"
+        "sf154-city",
+        "t713-city",
+        "t714-city",
+        "t715-city",
+        "ea384-city",
+        "dn14-conditionality",
+        "da1-conditionality",
+        "t3-conditionality",
+        "sf6-city-edition"
       ],
       "references": {
         "sn12arising": {
@@ -4690,6 +5402,38 @@
         "sf154-city": {
           "label": "Tripāṭhī 5.4–38",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf154.html"
+        },
+        "t713-city": {
+          "label": "T XVI 826b13–c14",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml"
+        },
+        "t714-city": {
+          "label": "T XVI 827c06–828a09",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml"
+        },
+        "t715-city": {
+          "label": "T XVI 829a14–b21",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0715.xml"
+        },
+        "ea384-city": {
+          "label": "T II 718a17–b08",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        },
+        "dn14-conditionality": {
+          "label": "DN 14:2.18–19",
+          "href": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn14_root-pli-ms.json"
+        },
+        "da1-conditionality": {
+          "label": "T I 7b07–21",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da/da1.html"
+        },
+        "t3-conditionality": {
+          "label": "T I 155c28–156a19",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0003.xml"
+        },
+        "sf6-city-edition": {
+          "label": "NagSū I.4–15 (1996 reconstructed edition)",
+          "href": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm"
         }
       }
     },
@@ -4708,7 +5452,15 @@
         "sn35107",
         "sn1265-city",
         "sa287-city",
-        "sf154-city"
+        "sf154-city",
+        "t713-city",
+        "t714-city",
+        "t715-city",
+        "ea384-city",
+        "dn14-conditionality",
+        "da1-conditionality",
+        "t3-conditionality",
+        "sf6-city-edition"
       ],
       "references": {
         "sn12cessation": {
@@ -4742,6 +5494,38 @@
         "sf154-city": {
           "label": "Tripāṭhī 5.4–38",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf154.html"
+        },
+        "t713-city": {
+          "label": "T XVI 826c15–827a21",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml"
+        },
+        "t714-city": {
+          "label": "T XVI 828a10–b20",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml"
+        },
+        "t715-city": {
+          "label": "T XVI 829b22–830a07",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0715.xml"
+        },
+        "ea384-city": {
+          "label": "T II 718b08–24",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        },
+        "dn14-conditionality": {
+          "label": "DN 14:2.20–21",
+          "href": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn14_root-pli-ms.json"
+        },
+        "da1-conditionality": {
+          "label": "T I 7b21–c08",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da/da1.html"
+        },
+        "t3-conditionality": {
+          "label": "T I 156a19–b18",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0003.xml"
+        },
+        "sf6-city-edition": {
+          "label": "NagSū I.16–27 (1996 reconstructed edition)",
+          "href": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm"
         }
       }
     },
@@ -4762,7 +5546,15 @@
         "sn35107",
         "sn1265-city",
         "sa287-city",
-        "sf154-city"
+        "sf154-city",
+        "t713-city",
+        "t714-city",
+        "t715-city",
+        "ea384-city",
+        "dn14-conditionality",
+        "da1-conditionality",
+        "t3-conditionality",
+        "sf6-city-edition"
       ],
       "references": {
         "sn12arising": {
@@ -4804,6 +5596,38 @@
         "sf154-city": {
           "label": "Tripāṭhī 5.4–38",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf154.html"
+        },
+        "t713-city": {
+          "label": "T XVI 826b13–c14",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml"
+        },
+        "t714-city": {
+          "label": "T XVI 827c06–828a09",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml"
+        },
+        "t715-city": {
+          "label": "T XVI 829a14–b21",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0715.xml"
+        },
+        "ea384-city": {
+          "label": "T II 718a17–b08",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        },
+        "dn14-conditionality": {
+          "label": "DN 14:2.18–19",
+          "href": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn14_root-pli-ms.json"
+        },
+        "da1-conditionality": {
+          "label": "T I 7b07–21",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da/da1.html"
+        },
+        "t3-conditionality": {
+          "label": "T I 155c28–156a19",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0003.xml"
+        },
+        "sf6-city-edition": {
+          "label": "NagSū I.4–15 (1996 reconstructed edition)",
+          "href": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm"
         }
       }
     },
@@ -4822,7 +5646,15 @@
         "sn35107",
         "sn1265-city",
         "sa287-city",
-        "sf154-city"
+        "sf154-city",
+        "t713-city",
+        "t714-city",
+        "t715-city",
+        "ea384-city",
+        "dn14-conditionality",
+        "da1-conditionality",
+        "t3-conditionality",
+        "sf6-city-edition"
       ],
       "references": {
         "sn12cessation": {
@@ -4856,6 +5688,38 @@
         "sf154-city": {
           "label": "Tripāṭhī 5.4–38",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf154.html"
+        },
+        "t713-city": {
+          "label": "T XVI 826c15–827a21",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml"
+        },
+        "t714-city": {
+          "label": "T XVI 828a10–b20",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml"
+        },
+        "t715-city": {
+          "label": "T XVI 829b22–830a07",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0715.xml"
+        },
+        "ea384-city": {
+          "label": "T II 718b08–24",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        },
+        "dn14-conditionality": {
+          "label": "DN 14:2.20–21",
+          "href": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn14_root-pli-ms.json"
+        },
+        "da1-conditionality": {
+          "label": "T I 7b21–c08",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da/da1.html"
+        },
+        "t3-conditionality": {
+          "label": "T I 156a19–b18",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0003.xml"
+        },
+        "sf6-city-edition": {
+          "label": "NagSū I.16–27 (1996 reconstructed edition)",
+          "href": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm"
         }
       }
     },
@@ -4865,11 +5729,16 @@
       "to": "namarupa",
       "type": "reciprocal",
       "statement": "Consciousness and name-and-form depend on one another; the reed-bundle simile illustrates this in the reeds discourse family.",
-      "limit": "SN 12.65 has the reciprocal relation in the ancient-city narrative, not the reed simile. SF 154's reverse condition is editorially supplied. Does not establish reciprocity of all twelve factors.",
+      "limit": "SN 12.65, DN 14, T 713 and T 715 give reciprocal arising in awakening narratives. SN 12.67 gives two bundles, SĀ 288 three reeds; SF 154's reverse condition is supplied. Not reciprocity of all factors.",
       "sources": [
         "sn12reeds",
         "sn1265-city",
-        "sf155-reeds"
+        "sf155-reeds",
+        "t713-city",
+        "t715-city",
+        "dn14-conditionality",
+        "sa288-reeds",
+        "sf6-city-edition"
       ],
       "references": {
         "sn12reeds": {
@@ -4883,10 +5752,30 @@
         "sf155-reeds": {
           "label": "Tripāṭhī 6.9–13",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf155.html"
+        },
+        "t713-city": {
+          "label": "T XVI 826b13–c14",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml"
+        },
+        "t715-city": {
+          "label": "T XVI 829a14–b21",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0715.xml"
+        },
+        "dn14-conditionality": {
+          "label": "DN 14:2.18–19",
+          "href": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn14_root-pli-ms.json"
+        },
+        "sa288-reeds": {
+          "label": "T II 81a23–b08",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa288.html"
+        },
+        "sf6-city-edition": {
+          "label": "NagSū I.4–15 (1996 reconstructed edition)",
+          "href": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm"
         }
       },
       "statementSv": "Medvetande och namn-och-form är ömsesidigt beroende; vassknippeliknelsen illustrerar detta i diskursfamiljen om vassknippen.",
-      "limitSv": "SN 12.65 har den ömsesidiga relationen i berättelsen om den gamla staden, inte vassliknelsen. SF 154:s omvända betingelse är redaktionellt kompletterad. Visar inte ömsesidighet för alla tolv faktorer."
+      "limitSv": "SN 12.65, DN 14, T 713 och T 715 ger ömsesidig uppkomst i uppvaknandeberättelser. SN 12.67 ger två knippen, SĀ 288 tre vassrör; SF 154:s omvända villkor är rekonstruerat. Inte ömsesidighet för alla faktorer."
     },
     {
       "id": "cetana-kamma",
@@ -25677,14 +26566,17 @@
       "type": "object",
       "statement": "The fourfold inquiry concerns this factor, its arising, cessation and the way leading to cessation.",
       "statementSv": "Den fyrfaldiga undersökningen gäller denna faktor, dess uppkomst, upphörande och vägen dit.",
-      "limit": "This is an object of knowledge, not a causal edge. The list includes eleven factors, not ignorance as a twelfth object.",
-      "limitSv": "Detta är ett kunskapsobjekt, inte ett orsakssamband. Listan omfattar elva faktorer, inte okunnighet som ett tolfte objekt.",
+      "limit": "Object of knowledge, not a causal edge. The 44-ground list in SN 12.33/SĀ 356, SN 12.65 and T 714 includes eleven factors; T 713 and EĀ 38.4 also explicitly include ignorance.",
+      "limitSv": "Kunskapsobjekt, inte orsakssamband. De 44 grunderna i SN 12.33/SĀ 356, SN 12.65 och T 714 omfattar elva faktorer; T 713 och EĀ 38.4 omfattar uttryckligen även okunnighet.",
       "sources": [
         "sn1233-truths",
         "sa356-truths",
         "sn1265-city",
         "sa287-city",
-        "sf154-city"
+        "sf154-city",
+        "t713-city",
+        "t714-city",
+        "sf6-city-edition"
       ],
       "references": {
         "sn1233-truths": {
@@ -25706,6 +26598,18 @@
         "sf154-city": {
           "label": "Tripāṭhī 5.4–38",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf154.html"
+        },
+        "t713-city": {
+          "label": "T XVI 827a22–28; b07–13",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml"
+        },
+        "t714-city": {
+          "label": "T XVI 828c13–16",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml"
+        },
+        "sf6-city-edition": {
+          "label": "NagSū I.34–37 (1996 reconstructed edition)",
+          "href": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm"
         }
       }
     },
@@ -25716,14 +26620,18 @@
       "type": "object",
       "statement": "The fourfold inquiry concerns this factor, its arising, cessation and the way leading to cessation.",
       "statementSv": "Den fyrfaldiga undersökningen gäller denna faktor, dess uppkomst, upphörande och vägen dit.",
-      "limit": "This is an object of knowledge, not a causal edge. The list includes eleven factors, not ignorance as a twelfth object.",
-      "limitSv": "Detta är ett kunskapsobjekt, inte ett orsakssamband. Listan omfattar elva faktorer, inte okunnighet som ett tolfte objekt.",
+      "limit": "Object of knowledge, not a causal edge. The 44-ground list in SN 12.33/SĀ 356, SN 12.65 and T 714 includes eleven factors; T 713 and EĀ 38.4 also explicitly include ignorance.",
+      "limitSv": "Kunskapsobjekt, inte orsakssamband. De 44 grunderna i SN 12.33/SĀ 356, SN 12.65 och T 714 omfattar elva faktorer; T 713 och EĀ 38.4 omfattar uttryckligen även okunnighet.",
       "sources": [
         "sn1233-truths",
         "sa356-truths",
         "sn1265-city",
         "sa287-city",
-        "sf154-city"
+        "sf154-city",
+        "t713-city",
+        "ea384-city",
+        "t714-city",
+        "sf6-city-edition"
       ],
       "references": {
         "sn1233-truths": {
@@ -25745,6 +26653,22 @@
         "sf154-city": {
           "label": "Tripāṭhī 5.4–38",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf154.html"
+        },
+        "t713-city": {
+          "label": "T XVI 827a22–28; b07–13",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml"
+        },
+        "ea384-city": {
+          "label": "T II 718c06–13",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        },
+        "t714-city": {
+          "label": "T XVI 828c13–16",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml"
+        },
+        "sf6-city-edition": {
+          "label": "NagSū I.34–37 (1996 reconstructed edition)",
+          "href": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm"
         }
       }
     },
@@ -25755,14 +26679,18 @@
       "type": "object",
       "statement": "The fourfold inquiry concerns this factor, its arising, cessation and the way leading to cessation.",
       "statementSv": "Den fyrfaldiga undersökningen gäller denna faktor, dess uppkomst, upphörande och vägen dit.",
-      "limit": "This is an object of knowledge, not a causal edge. The list includes eleven factors, not ignorance as a twelfth object.",
-      "limitSv": "Detta är ett kunskapsobjekt, inte ett orsakssamband. Listan omfattar elva faktorer, inte okunnighet som ett tolfte objekt.",
+      "limit": "Object of knowledge, not a causal edge. The 44-ground list in SN 12.33/SĀ 356, SN 12.65 and T 714 includes eleven factors; T 713 and EĀ 38.4 also explicitly include ignorance.",
+      "limitSv": "Kunskapsobjekt, inte orsakssamband. De 44 grunderna i SN 12.33/SĀ 356, SN 12.65 och T 714 omfattar elva faktorer; T 713 och EĀ 38.4 omfattar uttryckligen även okunnighet.",
       "sources": [
         "sn1233-truths",
         "sa356-truths",
         "sn1265-city",
         "sa287-city",
-        "sf154-city"
+        "sf154-city",
+        "t713-city",
+        "ea384-city",
+        "t714-city",
+        "sf6-city-edition"
       ],
       "references": {
         "sn1233-truths": {
@@ -25784,6 +26712,22 @@
         "sf154-city": {
           "label": "Tripāṭhī 5.4–38",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf154.html"
+        },
+        "t713-city": {
+          "label": "T XVI 827a22–28; b07–13",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml"
+        },
+        "ea384-city": {
+          "label": "T II 718c06–13",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        },
+        "t714-city": {
+          "label": "T XVI 828c13–16",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml"
+        },
+        "sf6-city-edition": {
+          "label": "NagSū I.34–37 (1996 reconstructed edition)",
+          "href": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm"
         }
       }
     },
@@ -25794,14 +26738,18 @@
       "type": "object",
       "statement": "The fourfold inquiry concerns this factor, its arising, cessation and the way leading to cessation.",
       "statementSv": "Den fyrfaldiga undersökningen gäller denna faktor, dess uppkomst, upphörande och vägen dit.",
-      "limit": "This is an object of knowledge, not a causal edge. The list includes eleven factors, not ignorance as a twelfth object.",
-      "limitSv": "Detta är ett kunskapsobjekt, inte ett orsakssamband. Listan omfattar elva faktorer, inte okunnighet som ett tolfte objekt.",
+      "limit": "Object of knowledge, not a causal edge. The 44-ground list in SN 12.33/SĀ 356, SN 12.65 and T 714 includes eleven factors; T 713 and EĀ 38.4 also explicitly include ignorance.",
+      "limitSv": "Kunskapsobjekt, inte orsakssamband. De 44 grunderna i SN 12.33/SĀ 356, SN 12.65 och T 714 omfattar elva faktorer; T 713 och EĀ 38.4 omfattar uttryckligen även okunnighet.",
       "sources": [
         "sn1233-truths",
         "sa356-truths",
         "sn1265-city",
         "sa287-city",
-        "sf154-city"
+        "sf154-city",
+        "t713-city",
+        "ea384-city",
+        "t714-city",
+        "sf6-city-edition"
       ],
       "references": {
         "sn1233-truths": {
@@ -25823,6 +26771,22 @@
         "sf154-city": {
           "label": "Tripāṭhī 5.4–38",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf154.html"
+        },
+        "t713-city": {
+          "label": "T XVI 827a22–28; b07–13",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml"
+        },
+        "ea384-city": {
+          "label": "T II 718c06–13",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        },
+        "t714-city": {
+          "label": "T XVI 828c13–16",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml"
+        },
+        "sf6-city-edition": {
+          "label": "NagSū I.34–37 (1996 reconstructed edition)",
+          "href": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm"
         }
       }
     },
@@ -25833,14 +26797,18 @@
       "type": "object",
       "statement": "The fourfold inquiry concerns this factor, its arising, cessation and the way leading to cessation.",
       "statementSv": "Den fyrfaldiga undersökningen gäller denna faktor, dess uppkomst, upphörande och vägen dit.",
-      "limit": "This is an object of knowledge, not a causal edge. The list includes eleven factors, not ignorance as a twelfth object.",
-      "limitSv": "Detta är ett kunskapsobjekt, inte ett orsakssamband. Listan omfattar elva faktorer, inte okunnighet som ett tolfte objekt.",
+      "limit": "Object of knowledge, not a causal edge. The 44-ground list in SN 12.33/SĀ 356, SN 12.65 and T 714 includes eleven factors; T 713 and EĀ 38.4 also explicitly include ignorance.",
+      "limitSv": "Kunskapsobjekt, inte orsakssamband. De 44 grunderna i SN 12.33/SĀ 356, SN 12.65 och T 714 omfattar elva faktorer; T 713 och EĀ 38.4 omfattar uttryckligen även okunnighet.",
       "sources": [
         "sn1233-truths",
         "sa356-truths",
         "sn1265-city",
         "sa287-city",
-        "sf154-city"
+        "sf154-city",
+        "t713-city",
+        "ea384-city",
+        "t714-city",
+        "sf6-city-edition"
       ],
       "references": {
         "sn1233-truths": {
@@ -25862,6 +26830,22 @@
         "sf154-city": {
           "label": "Tripāṭhī 5.4–38",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf154.html"
+        },
+        "t713-city": {
+          "label": "T XVI 827a22–28; b07–13",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml"
+        },
+        "ea384-city": {
+          "label": "T II 718c06–13",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        },
+        "t714-city": {
+          "label": "T XVI 828c13–16",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml"
+        },
+        "sf6-city-edition": {
+          "label": "NagSū I.34–37 (1996 reconstructed edition)",
+          "href": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm"
         }
       }
     },
@@ -25872,14 +26856,18 @@
       "type": "object",
       "statement": "The fourfold inquiry concerns this factor, its arising, cessation and the way leading to cessation.",
       "statementSv": "Den fyrfaldiga undersökningen gäller denna faktor, dess uppkomst, upphörande och vägen dit.",
-      "limit": "This is an object of knowledge, not a causal edge. The list includes eleven factors, not ignorance as a twelfth object.",
-      "limitSv": "Detta är ett kunskapsobjekt, inte ett orsakssamband. Listan omfattar elva faktorer, inte okunnighet som ett tolfte objekt.",
+      "limit": "Object of knowledge, not a causal edge. The 44-ground list in SN 12.33/SĀ 356, SN 12.65 and T 714 includes eleven factors; T 713 and EĀ 38.4 also explicitly include ignorance.",
+      "limitSv": "Kunskapsobjekt, inte orsakssamband. De 44 grunderna i SN 12.33/SĀ 356, SN 12.65 och T 714 omfattar elva faktorer; T 713 och EĀ 38.4 omfattar uttryckligen även okunnighet.",
       "sources": [
         "sn1233-truths",
         "sa356-truths",
         "sn1265-city",
         "sa287-city",
-        "sf154-city"
+        "sf154-city",
+        "t713-city",
+        "ea384-city",
+        "t714-city",
+        "sf6-city-edition"
       ],
       "references": {
         "sn1233-truths": {
@@ -25901,6 +26889,22 @@
         "sf154-city": {
           "label": "Tripāṭhī 5.4–38",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf154.html"
+        },
+        "t713-city": {
+          "label": "T XVI 827a22–28; b07–13",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml"
+        },
+        "ea384-city": {
+          "label": "T II 718c06–13",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        },
+        "t714-city": {
+          "label": "T XVI 828c13–16",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml"
+        },
+        "sf6-city-edition": {
+          "label": "NagSū I.34–37 (1996 reconstructed edition)",
+          "href": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm"
         }
       }
     },
@@ -25911,14 +26915,18 @@
       "type": "object",
       "statement": "The fourfold inquiry concerns this factor, its arising, cessation and the way leading to cessation.",
       "statementSv": "Den fyrfaldiga undersökningen gäller denna faktor, dess uppkomst, upphörande och vägen dit.",
-      "limit": "This is an object of knowledge, not a causal edge. The list includes eleven factors, not ignorance as a twelfth object.",
-      "limitSv": "Detta är ett kunskapsobjekt, inte ett orsakssamband. Listan omfattar elva faktorer, inte okunnighet som ett tolfte objekt.",
+      "limit": "Object of knowledge, not a causal edge. The 44-ground list in SN 12.33/SĀ 356, SN 12.65 and T 714 includes eleven factors; T 713 and EĀ 38.4 also explicitly include ignorance.",
+      "limitSv": "Kunskapsobjekt, inte orsakssamband. De 44 grunderna i SN 12.33/SĀ 356, SN 12.65 och T 714 omfattar elva faktorer; T 713 och EĀ 38.4 omfattar uttryckligen även okunnighet.",
       "sources": [
         "sn1233-truths",
         "sa356-truths",
         "sn1265-city",
         "sa287-city",
-        "sf154-city"
+        "sf154-city",
+        "t713-city",
+        "ea384-city",
+        "t714-city",
+        "sf6-city-edition"
       ],
       "references": {
         "sn1233-truths": {
@@ -25940,6 +26948,22 @@
         "sf154-city": {
           "label": "Tripāṭhī 5.4–38",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf154.html"
+        },
+        "t713-city": {
+          "label": "T XVI 827a22–28; b07–13",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml"
+        },
+        "ea384-city": {
+          "label": "T II 718c06–13",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        },
+        "t714-city": {
+          "label": "T XVI 828c13–16",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml"
+        },
+        "sf6-city-edition": {
+          "label": "NagSū I.34–37 (1996 reconstructed edition)",
+          "href": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm"
         }
       }
     },
@@ -25950,14 +26974,18 @@
       "type": "object",
       "statement": "The fourfold inquiry concerns this factor, its arising, cessation and the way leading to cessation.",
       "statementSv": "Den fyrfaldiga undersökningen gäller denna faktor, dess uppkomst, upphörande och vägen dit.",
-      "limit": "This is an object of knowledge, not a causal edge. The list includes eleven factors, not ignorance as a twelfth object.",
-      "limitSv": "Detta är ett kunskapsobjekt, inte ett orsakssamband. Listan omfattar elva faktorer, inte okunnighet som ett tolfte objekt.",
+      "limit": "Object of knowledge, not a causal edge. The 44-ground list in SN 12.33/SĀ 356, SN 12.65 and T 714 includes eleven factors; T 713 and EĀ 38.4 also explicitly include ignorance.",
+      "limitSv": "Kunskapsobjekt, inte orsakssamband. De 44 grunderna i SN 12.33/SĀ 356, SN 12.65 och T 714 omfattar elva faktorer; T 713 och EĀ 38.4 omfattar uttryckligen även okunnighet.",
       "sources": [
         "sn1233-truths",
         "sa356-truths",
         "sn1265-city",
         "sa287-city",
-        "sf154-city"
+        "sf154-city",
+        "t713-city",
+        "ea384-city",
+        "t714-city",
+        "sf6-city-edition"
       ],
       "references": {
         "sn1233-truths": {
@@ -25979,6 +27007,22 @@
         "sf154-city": {
           "label": "Tripāṭhī 5.4–38",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf154.html"
+        },
+        "t713-city": {
+          "label": "T XVI 827a22–28; b07–13",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml"
+        },
+        "ea384-city": {
+          "label": "T II 718c06–13",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        },
+        "t714-city": {
+          "label": "T XVI 828c13–16",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml"
+        },
+        "sf6-city-edition": {
+          "label": "NagSū I.34–37 (1996 reconstructed edition)",
+          "href": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm"
         }
       }
     },
@@ -25989,14 +27033,18 @@
       "type": "object",
       "statement": "The fourfold inquiry concerns this factor, its arising, cessation and the way leading to cessation.",
       "statementSv": "Den fyrfaldiga undersökningen gäller denna faktor, dess uppkomst, upphörande och vägen dit.",
-      "limit": "This is an object of knowledge, not a causal edge. The list includes eleven factors, not ignorance as a twelfth object.",
-      "limitSv": "Detta är ett kunskapsobjekt, inte ett orsakssamband. Listan omfattar elva faktorer, inte okunnighet som ett tolfte objekt.",
+      "limit": "Object of knowledge, not a causal edge. The 44-ground list in SN 12.33/SĀ 356, SN 12.65 and T 714 includes eleven factors; T 713 and EĀ 38.4 also explicitly include ignorance.",
+      "limitSv": "Kunskapsobjekt, inte orsakssamband. De 44 grunderna i SN 12.33/SĀ 356, SN 12.65 och T 714 omfattar elva faktorer; T 713 och EĀ 38.4 omfattar uttryckligen även okunnighet.",
       "sources": [
         "sn1233-truths",
         "sa356-truths",
         "sn1265-city",
         "sa287-city",
-        "sf154-city"
+        "sf154-city",
+        "t713-city",
+        "ea384-city",
+        "t714-city",
+        "sf6-city-edition"
       ],
       "references": {
         "sn1233-truths": {
@@ -26018,6 +27066,22 @@
         "sf154-city": {
           "label": "Tripāṭhī 5.4–38",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf154.html"
+        },
+        "t713-city": {
+          "label": "T XVI 827a22–28; b07–13",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml"
+        },
+        "ea384-city": {
+          "label": "T II 718c06–13",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        },
+        "t714-city": {
+          "label": "T XVI 828c13–16",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml"
+        },
+        "sf6-city-edition": {
+          "label": "NagSū I.34–37 (1996 reconstructed edition)",
+          "href": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm"
         }
       }
     },
@@ -26028,14 +27092,18 @@
       "type": "object",
       "statement": "The fourfold inquiry concerns this factor, its arising, cessation and the way leading to cessation.",
       "statementSv": "Den fyrfaldiga undersökningen gäller denna faktor, dess uppkomst, upphörande och vägen dit.",
-      "limit": "This is an object of knowledge, not a causal edge. The list includes eleven factors, not ignorance as a twelfth object.",
-      "limitSv": "Detta är ett kunskapsobjekt, inte ett orsakssamband. Listan omfattar elva faktorer, inte okunnighet som ett tolfte objekt.",
+      "limit": "Object of knowledge, not a causal edge. The 44-ground list in SN 12.33/SĀ 356, SN 12.65 and T 714 includes eleven factors; T 713 and EĀ 38.4 also explicitly include ignorance.",
+      "limitSv": "Kunskapsobjekt, inte orsakssamband. De 44 grunderna i SN 12.33/SĀ 356, SN 12.65 och T 714 omfattar elva faktorer; T 713 och EĀ 38.4 omfattar uttryckligen även okunnighet.",
       "sources": [
         "sn1233-truths",
         "sa356-truths",
         "sn1265-city",
         "sa287-city",
-        "sf154-city"
+        "sf154-city",
+        "t713-city",
+        "ea384-city",
+        "t714-city",
+        "sf6-city-edition"
       ],
       "references": {
         "sn1233-truths": {
@@ -26057,6 +27125,22 @@
         "sf154-city": {
           "label": "Tripāṭhī 5.4–38",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf154.html"
+        },
+        "t713-city": {
+          "label": "T XVI 827a22–28; b07–13",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml"
+        },
+        "ea384-city": {
+          "label": "T II 718c06–13",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        },
+        "t714-city": {
+          "label": "T XVI 828c13–16",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml"
+        },
+        "sf6-city-edition": {
+          "label": "NagSū I.34–37 (1996 reconstructed edition)",
+          "href": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm"
         }
       }
     },
@@ -26067,14 +27151,18 @@
       "type": "object",
       "statement": "The fourfold inquiry concerns this factor, its arising, cessation and the way leading to cessation.",
       "statementSv": "Den fyrfaldiga undersökningen gäller denna faktor, dess uppkomst, upphörande och vägen dit.",
-      "limit": "This is an object of knowledge, not a causal edge. The list includes eleven factors, not ignorance as a twelfth object.",
-      "limitSv": "Detta är ett kunskapsobjekt, inte ett orsakssamband. Listan omfattar elva faktorer, inte okunnighet som ett tolfte objekt.",
+      "limit": "Object of knowledge, not a causal edge. The 44-ground list in SN 12.33/SĀ 356, SN 12.65 and T 714 includes eleven factors; T 713 and EĀ 38.4 also explicitly include ignorance.",
+      "limitSv": "Kunskapsobjekt, inte orsakssamband. De 44 grunderna i SN 12.33/SĀ 356, SN 12.65 och T 714 omfattar elva faktorer; T 713 och EĀ 38.4 omfattar uttryckligen även okunnighet.",
       "sources": [
         "sn1233-truths",
         "sa356-truths",
         "sn1265-city",
         "sa287-city",
-        "sf154-city"
+        "sf154-city",
+        "t713-city",
+        "ea384-city",
+        "t714-city",
+        "sf6-city-edition"
       ],
       "references": {
         "sn1233-truths": {
@@ -26096,6 +27184,22 @@
         "sf154-city": {
           "label": "Tripāṭhī 5.4–38",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf154.html"
+        },
+        "t713-city": {
+          "label": "T XVI 827a22–28; b07–13",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml"
+        },
+        "ea384-city": {
+          "label": "T II 718c06–13",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        },
+        "t714-city": {
+          "label": "T XVI 828c13–16",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml"
+        },
+        "sf6-city-edition": {
+          "label": "NagSū I.34–37 (1996 reconstructed edition)",
+          "href": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm"
         }
       }
     },
@@ -26610,7 +27714,9 @@
       "sources": [
         "sn1265-city",
         "sa287-city",
-        "sf154-city"
+        "sf154-city",
+        "t714-city",
+        "dn14-conditionality"
       ],
       "references": {
         "sn1265-city": {
@@ -26624,6 +27730,14 @@
         "sf154-city": {
           "label": "Tripāṭhī 5.4–38",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf154.html"
+        },
+        "t714-city": {
+          "label": "T XVI 827c06–828a09; 828a10–b20",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml"
+        },
+        "dn14-conditionality": {
+          "label": "DN 14:2.18.3–43; 2.20.3–40",
+          "href": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn14_root-pli-ms.json"
         }
       }
     },
@@ -26639,7 +27753,9 @@
       "sources": [
         "sn1265-city",
         "sa287-city",
-        "sf154-city"
+        "sf154-city",
+        "t714-city",
+        "sf6-city-edition"
       ],
       "references": {
         "sn1265-city": {
@@ -26653,6 +27769,14 @@
         "sf154-city": {
           "label": "Tripāṭhī 5.4–38",
           "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf154.html"
+        },
+        "t714-city": {
+          "label": "T XVI 828c07–16",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml"
+        },
+        "sf6-city-edition": {
+          "label": "NagSū I.34–37 (1996 reconstructed edition)",
+          "href": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm"
         }
       }
     },
@@ -26663,15 +27787,25 @@
       "type": "cessation",
       "statement": "With cessation of name-and-form, consciousness ceases, and vice versa in this account.",
       "statementSv": "När namn-och-form upphör, upphör medvetande, och omvänt i denna framställning.",
-      "limit": "SN 12.65 explicitly turns back here in cessation investigation; SĀ 287 and SF 154 continue to ignorance, not the same formulation.",
-      "limitSv": "SN 12.65 vänder uttryckligen här i upphörandeundersökningen; SĀ 287 och SF 154 fortsätter till okunnighet, inte samma formulering.",
+      "limit": "Explicit in SN 12.65, DN 14 and SN 12.67; SĀ 287, SF 154, T 713–715 continue to ignorance instead. SĀ 288's simile of removed reeds expresses mutual support without the explicit reciprocal cessation formula.",
+      "limitSv": "Uttryckligt i SN 12.65, DN 14 och SN 12.67; SĀ 287, SF 154 och T 713–715 fortsätter i stället till okunnighet. SĀ 288:s liknelse med borttagna vassrör uttrycker ömsesidigt stöd utan den uttryckliga ömsesidiga upphörandeformeln.",
       "sources": [
-        "sn1265-city"
+        "sn1265-city",
+        "dn14-conditionality",
+        "sn12reeds"
       ],
       "references": {
         "sn1265-city": {
           "label": "SN 12.65:1–8",
           "href": "https://suttacentral.net/sn12.65/pli/ms#1.2"
+        },
+        "dn14-conditionality": {
+          "label": "DN 14:2.20–21",
+          "href": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn14_root-pli-ms.json"
+        },
+        "sn12reeds": {
+          "label": "SN 12.67:7.10–16",
+          "href": "https://suttacentral.net/sn12.67/pli/ms#7.4"
         }
       }
     },
@@ -26805,6 +27939,499 @@
         "t1450-first-sermon": {
           "label": "T XXIV 127c08–128a10",
           "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T24/T24n1450.xml"
+        }
+      }
+    },
+    {
+      "id": "fourfold-knowledge-avijja",
+      "from": "fourfold-knowledge",
+      "to": "avijja",
+      "type": "object",
+      "statement": "Ignorance itself is explicitly included in the fourfold inquiry: knowing it, its origin, cessation and the way.",
+      "statementSv": "Okunnigheten själv omfattas uttryckligen av den fyrfaldiga undersökningen: känna den, dess uppkomst, upphörande och vägen.",
+      "limit": "T 713 and EĀ 38.4 explicitly include this extra object; do not extend the 44-ground list automatically.",
+      "limitSv": "T 713 och EĀ 38.4 omfattar uttryckligen detta extra objekt; utvidga inte listan över 44 grunder automatiskt.",
+      "sources": [
+        "t713-city",
+        "ea384-city"
+      ],
+      "references": {
+        "t713-city": {
+          "label": "T XVI 827a22–28; b07–13",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml"
+        },
+        "ea384-city": {
+          "label": "T II 718c06–13",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html"
+        }
+      }
+    },
+    {
+      "id": "t715-ancient-path",
+      "from": "atthangikamagga",
+      "to": "dependent-arising-principle",
+      "type": "practice",
+      "statement": "The eightfold path is identified as the ancient road, armor and city, followed by the account of seeing the conditions and their cessation.",
+      "statementSv": "Den åttafaldiga vägen identifieras med den gamla vägen, rustningen och staden, följt av att betingelserna och deras upphörande ses.",
+      "limit": "T 715's imagery and narrative; does not reproduce the explicit fourfold list for each factor.",
+      "limitSv": "T 715:s bildspråk och berättelse; återger inte den uttryckliga fyrfaldiga listan för varje faktor.",
+      "sources": [
+        "t715-city"
+      ],
+      "references": {
+        "t715-city": {
+          "label": "T XVI 830a25–b05",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0715.xml"
+        }
+      }
+    },
+    {
+      "id": "t715-vinnana-formations",
+      "from": "vinnana",
+      "to": "sankhara",
+      "type": "conditional",
+      "statement": "A distinctive clause says that this consciousness as a condition can produce formations (唯此識緣能生諸行).",
+      "statementSv": "En särskild sats säger att detta medvetande som betingelse kan ge upphov till formationer (唯此識緣能生諸行).",
+      "limit": "T 715: juxtaposed with reciprocal consciousness/name-and-form, and later the usual formations-to-consciousness cessation chain. Do not treat it as the universal reversal of that chain.",
+      "limitSv": "T 715: står intill ömsesidigt medvetande/namn-och-form, och senare den vanliga upphörandekedjan från formationer till medvetande. Behandla det inte som en allmän omvändning av kedjan.",
+      "sources": [
+        "t715-city"
+      ],
+      "references": {
+        "t715-city": {
+          "label": "T XVI 829b17–18",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0715.xml"
+        }
+      }
+    },
+    {
+      "id": "t715-formations-ignorance-cessation",
+      "from": "sankhara",
+      "to": "avijja",
+      "type": "cessation",
+      "statement": "The concluding account states that after formations have ceased, ignorance also ceases.",
+      "statementSv": "I avslutningen sägs att efter formationernas upphörande upphör också okunnigheten.",
+      "limit": "T 715's preceding chain explicitly gives ignorance-to-formations cessation; keep both passages separate rather than reverse all factors.",
+      "limitSv": "T 715:s föregående kedja ger uttryckligen okunnighetens upphörande till formationernas. Håll avsnitten åtskilda i stället för att omvända samtliga faktorer.",
+      "sources": [
+        "t715-city"
+      ],
+      "references": {
+        "t715-city": {
+          "label": "T XVI 830b03–05",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0715.xml"
+        }
+      }
+    },
+    {
+      "id": "collected-conditional-inquiry",
+      "from": "samadhi",
+      "to": "dependent-arising-principle",
+      "type": "practice",
+      "statement": "The account explicitly associates collected observation or entry into samādhi with inquiry into the conditions and their cessation.",
+      "statementSv": "Berättelsen förbinder uttryckligen samlad observation eller inträde i samādhi med undersökning av betingelserna och deras upphörande.",
+      "limit": "T 715 repeats 定心觀察; T 3 repeats 入三摩地諦觀. Neither names a numbered jhāna here or says reflection and collectedness are disconnected.",
+      "limitSv": "T 715 upprepar 定心觀察; T 3 upprepar 入三摩地諦觀. Ingen anger en numrerad jhāna här eller säger att reflektion och samling är åtskilda.",
+      "sources": [
+        "t715-city",
+        "t3-conditionality"
+      ],
+      "references": {
+        "t715-city": {
+          "label": "T XVI 829a14–830a07",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0715.xml"
+        },
+        "t3-conditionality": {
+          "label": "T I 155c28–156b18",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0003.xml"
+        }
+      }
+    },
+    {
+      "id": "conditional-teaching-purpose",
+      "from": "conditional-dhamma-teaching",
+      "to": "conditional-disengagement",
+      "type": "practice",
+      "statement": "Teaching is directed towards disenchantment, dispassion and cessation.",
+      "statementSv": "Undervisningen riktas mot frigörelse från passion och upphörande.",
+      "limit": "SN 12.67 distinguishes the teacher from one practising and one released; SĀ 288 calls all three Dhamma teachers.",
+      "limitSv": "SN 12.67 skiljer läraren från den som utövar och den som är befriad; SĀ 288 kallar alla tre Dhammalärare.",
+      "sources": [
+        "sn12reeds",
+        "sa288-reeds"
+      ],
+      "references": {
+        "sn12reeds": {
+          "label": "SN 12.67:9.1–16",
+          "href": "https://suttacentral.net/sn12.67/pli/ms#7.4"
+        },
+        "sa288-reeds": {
+          "label": "T II 81b18–25",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa288.html"
+        }
+      }
+    },
+    {
+      "id": "conditional-practice-purpose",
+      "from": "conditional-dhamma-practice",
+      "to": "conditional-disengagement",
+      "type": "practice",
+      "statement": "Practising in accordance with Dhamma is directed to disenchantment, dispassion and cessation.",
+      "statementSv": "Utövningen i enlighet med Dhamma riktas mot frigörelse från passion och upphörande.",
+      "limit": "A stated purpose of practice, not an assertion that the practitioner is already released.",
+      "limitSv": "Ett uttalat syfte med utövningen, inte ett påstående att utövaren redan är befriad.",
+      "sources": [
+        "sn12reeds",
+        "sa288-reeds"
+      ],
+      "references": {
+        "sn12reeds": {
+          "label": "SN 12.67:9.1–16",
+          "href": "https://suttacentral.net/sn12.67/pli/ms#7.4"
+        },
+        "sa288-reeds": {
+          "label": "T II 81b18–25",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa288.html"
+        }
+      }
+    },
+    {
+      "id": "conditional-disengagement-release",
+      "from": "conditional-disengagement",
+      "to": "vimutti",
+      "type": "discernment",
+      "statement": "Release is described in connection with accomplished disenchantment, dispassion and cessation.",
+      "statementSv": "Befrielse beskrivs i samband med fullgjord frigörelse från passion och upphörande.",
+      "limit": "SN 12.67 explicitly says released without clinging and Nibbāna attained here and now; SĀ 288 describes no arising of influxes and well-liberated mind.",
+      "limitSv": "SN 12.67 säger uttryckligen befriad utan fasthållande och Nibbāna uppnått här och nu; SĀ 288 beskriver inga uppkommande inflöden och väl befriat sinne.",
+      "sources": [
+        "sn12reeds",
+        "sa288-reeds"
+      ],
+      "references": {
+        "sn12reeds": {
+          "label": "SN 12.67:9.1–16",
+          "href": "https://suttacentral.net/sn12.67/pli/ms#7.4"
+        },
+        "sa288-reeds": {
+          "label": "T II 81b18–25",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa288.html"
+        }
+      }
+    },
+    {
+      "id": "conditional-disengagement-avijja",
+      "from": "conditional-disengagement",
+      "to": "avijja",
+      "type": "object",
+      "statement": "The text treats this condition as an object of teaching, practice and release.",
+      "statementSv": "Texten betraktar denna betingelse som objekt för undervisning, utövning och befrielse.",
+      "limit": "SN 12.67 names twelve conditions; SĀ 288 names ten, ending at consciousness. Not a causal arrow.",
+      "limitSv": "SN 12.67 anger tolv betingelser; SĀ 288 tio, med medvetandet sist. Inte en orsakspil.",
+      "sources": [
+        "sn12reeds"
+      ],
+      "references": {
+        "sn12reeds": {
+          "label": "SN 12.67:9.1–16",
+          "href": "https://suttacentral.net/sn12.67/pli/ms#7.4"
+        }
+      }
+    },
+    {
+      "id": "conditional-disengagement-sankhara",
+      "from": "conditional-disengagement",
+      "to": "sankhara",
+      "type": "object",
+      "statement": "The text treats this condition as an object of teaching, practice and release.",
+      "statementSv": "Texten betraktar denna betingelse som objekt för undervisning, utövning och befrielse.",
+      "limit": "SN 12.67 names twelve conditions; SĀ 288 names ten, ending at consciousness. Not a causal arrow.",
+      "limitSv": "SN 12.67 anger tolv betingelser; SĀ 288 tio, med medvetandet sist. Inte en orsakspil.",
+      "sources": [
+        "sn12reeds"
+      ],
+      "references": {
+        "sn12reeds": {
+          "label": "SN 12.67:9.1–16",
+          "href": "https://suttacentral.net/sn12.67/pli/ms#7.4"
+        }
+      }
+    },
+    {
+      "id": "conditional-disengagement-vinnana",
+      "from": "conditional-disengagement",
+      "to": "vinnana",
+      "type": "object",
+      "statement": "The text treats this condition as an object of teaching, practice and release.",
+      "statementSv": "Texten betraktar denna betingelse som objekt för undervisning, utövning och befrielse.",
+      "limit": "SN 12.67 names twelve conditions; SĀ 288 names ten, ending at consciousness. Not a causal arrow.",
+      "limitSv": "SN 12.67 anger tolv betingelser; SĀ 288 tio, med medvetandet sist. Inte en orsakspil.",
+      "sources": [
+        "sn12reeds",
+        "sa288-reeds"
+      ],
+      "references": {
+        "sn12reeds": {
+          "label": "SN 12.67:9.1–16",
+          "href": "https://suttacentral.net/sn12.67/pli/ms#7.4"
+        },
+        "sa288-reeds": {
+          "label": "T II 81b18–25",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa288.html"
+        }
+      }
+    },
+    {
+      "id": "conditional-disengagement-namarupa",
+      "from": "conditional-disengagement",
+      "to": "namarupa",
+      "type": "object",
+      "statement": "The text treats this condition as an object of teaching, practice and release.",
+      "statementSv": "Texten betraktar denna betingelse som objekt för undervisning, utövning och befrielse.",
+      "limit": "SN 12.67 names twelve conditions; SĀ 288 names ten, ending at consciousness. Not a causal arrow.",
+      "limitSv": "SN 12.67 anger tolv betingelser; SĀ 288 tio, med medvetandet sist. Inte en orsakspil.",
+      "sources": [
+        "sn12reeds",
+        "sa288-reeds"
+      ],
+      "references": {
+        "sn12reeds": {
+          "label": "SN 12.67:9.1–16",
+          "href": "https://suttacentral.net/sn12.67/pli/ms#7.4"
+        },
+        "sa288-reeds": {
+          "label": "T II 81b18–25",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa288.html"
+        }
+      }
+    },
+    {
+      "id": "conditional-disengagement-salayatana",
+      "from": "conditional-disengagement",
+      "to": "salayatana",
+      "type": "object",
+      "statement": "The text treats this condition as an object of teaching, practice and release.",
+      "statementSv": "Texten betraktar denna betingelse som objekt för undervisning, utövning och befrielse.",
+      "limit": "SN 12.67 names twelve conditions; SĀ 288 names ten, ending at consciousness. Not a causal arrow.",
+      "limitSv": "SN 12.67 anger tolv betingelser; SĀ 288 tio, med medvetandet sist. Inte en orsakspil.",
+      "sources": [
+        "sn12reeds",
+        "sa288-reeds"
+      ],
+      "references": {
+        "sn12reeds": {
+          "label": "SN 12.67:9.1–16",
+          "href": "https://suttacentral.net/sn12.67/pli/ms#7.4"
+        },
+        "sa288-reeds": {
+          "label": "T II 81b18–25",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa288.html"
+        }
+      }
+    },
+    {
+      "id": "conditional-disengagement-phassa",
+      "from": "conditional-disengagement",
+      "to": "phassa",
+      "type": "object",
+      "statement": "The text treats this condition as an object of teaching, practice and release.",
+      "statementSv": "Texten betraktar denna betingelse som objekt för undervisning, utövning och befrielse.",
+      "limit": "SN 12.67 names twelve conditions; SĀ 288 names ten, ending at consciousness. Not a causal arrow.",
+      "limitSv": "SN 12.67 anger tolv betingelser; SĀ 288 tio, med medvetandet sist. Inte en orsakspil.",
+      "sources": [
+        "sn12reeds",
+        "sa288-reeds"
+      ],
+      "references": {
+        "sn12reeds": {
+          "label": "SN 12.67:9.1–16",
+          "href": "https://suttacentral.net/sn12.67/pli/ms#7.4"
+        },
+        "sa288-reeds": {
+          "label": "T II 81b18–25",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa288.html"
+        }
+      }
+    },
+    {
+      "id": "conditional-disengagement-vedana",
+      "from": "conditional-disengagement",
+      "to": "vedana",
+      "type": "object",
+      "statement": "The text treats this condition as an object of teaching, practice and release.",
+      "statementSv": "Texten betraktar denna betingelse som objekt för undervisning, utövning och befrielse.",
+      "limit": "SN 12.67 names twelve conditions; SĀ 288 names ten, ending at consciousness. Not a causal arrow.",
+      "limitSv": "SN 12.67 anger tolv betingelser; SĀ 288 tio, med medvetandet sist. Inte en orsakspil.",
+      "sources": [
+        "sn12reeds",
+        "sa288-reeds"
+      ],
+      "references": {
+        "sn12reeds": {
+          "label": "SN 12.67:9.1–16",
+          "href": "https://suttacentral.net/sn12.67/pli/ms#7.4"
+        },
+        "sa288-reeds": {
+          "label": "T II 81b18–25",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa288.html"
+        }
+      }
+    },
+    {
+      "id": "conditional-disengagement-tanha",
+      "from": "conditional-disengagement",
+      "to": "tanha",
+      "type": "object",
+      "statement": "The text treats this condition as an object of teaching, practice and release.",
+      "statementSv": "Texten betraktar denna betingelse som objekt för undervisning, utövning och befrielse.",
+      "limit": "SN 12.67 names twelve conditions; SĀ 288 names ten, ending at consciousness. Not a causal arrow.",
+      "limitSv": "SN 12.67 anger tolv betingelser; SĀ 288 tio, med medvetandet sist. Inte en orsakspil.",
+      "sources": [
+        "sn12reeds",
+        "sa288-reeds"
+      ],
+      "references": {
+        "sn12reeds": {
+          "label": "SN 12.67:9.1–16",
+          "href": "https://suttacentral.net/sn12.67/pli/ms#7.4"
+        },
+        "sa288-reeds": {
+          "label": "T II 81b18–25",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa288.html"
+        }
+      }
+    },
+    {
+      "id": "conditional-disengagement-upadana",
+      "from": "conditional-disengagement",
+      "to": "upadana",
+      "type": "object",
+      "statement": "The text treats this condition as an object of teaching, practice and release.",
+      "statementSv": "Texten betraktar denna betingelse som objekt för undervisning, utövning och befrielse.",
+      "limit": "SN 12.67 names twelve conditions; SĀ 288 names ten, ending at consciousness. Not a causal arrow.",
+      "limitSv": "SN 12.67 anger tolv betingelser; SĀ 288 tio, med medvetandet sist. Inte en orsakspil.",
+      "sources": [
+        "sn12reeds",
+        "sa288-reeds"
+      ],
+      "references": {
+        "sn12reeds": {
+          "label": "SN 12.67:9.1–16",
+          "href": "https://suttacentral.net/sn12.67/pli/ms#7.4"
+        },
+        "sa288-reeds": {
+          "label": "T II 81b18–25",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa288.html"
+        }
+      }
+    },
+    {
+      "id": "conditional-disengagement-bhava",
+      "from": "conditional-disengagement",
+      "to": "bhava",
+      "type": "object",
+      "statement": "The text treats this condition as an object of teaching, practice and release.",
+      "statementSv": "Texten betraktar denna betingelse som objekt för undervisning, utövning och befrielse.",
+      "limit": "SN 12.67 names twelve conditions; SĀ 288 names ten, ending at consciousness. Not a causal arrow.",
+      "limitSv": "SN 12.67 anger tolv betingelser; SĀ 288 tio, med medvetandet sist. Inte en orsakspil.",
+      "sources": [
+        "sn12reeds",
+        "sa288-reeds"
+      ],
+      "references": {
+        "sn12reeds": {
+          "label": "SN 12.67:9.1–16",
+          "href": "https://suttacentral.net/sn12.67/pli/ms#7.4"
+        },
+        "sa288-reeds": {
+          "label": "T II 81b18–25",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa288.html"
+        }
+      }
+    },
+    {
+      "id": "conditional-disengagement-jati",
+      "from": "conditional-disengagement",
+      "to": "jati",
+      "type": "object",
+      "statement": "The text treats this condition as an object of teaching, practice and release.",
+      "statementSv": "Texten betraktar denna betingelse som objekt för undervisning, utövning och befrielse.",
+      "limit": "SN 12.67 names twelve conditions; SĀ 288 names ten, ending at consciousness. Not a causal arrow.",
+      "limitSv": "SN 12.67 anger tolv betingelser; SĀ 288 tio, med medvetandet sist. Inte en orsakspil.",
+      "sources": [
+        "sn12reeds",
+        "sa288-reeds"
+      ],
+      "references": {
+        "sn12reeds": {
+          "label": "SN 12.67:9.1–16",
+          "href": "https://suttacentral.net/sn12.67/pli/ms#7.4"
+        },
+        "sa288-reeds": {
+          "label": "T II 81b18–25",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa288.html"
+        }
+      }
+    },
+    {
+      "id": "conditional-disengagement-jaramarana",
+      "from": "conditional-disengagement",
+      "to": "jaramarana",
+      "type": "object",
+      "statement": "The text treats this condition as an object of teaching, practice and release.",
+      "statementSv": "Texten betraktar denna betingelse som objekt för undervisning, utövning och befrielse.",
+      "limit": "SN 12.67 names twelve conditions; SĀ 288 names ten, ending at consciousness. Not a causal arrow.",
+      "limitSv": "SN 12.67 anger tolv betingelser; SĀ 288 tio, med medvetandet sist. Inte en orsakspil.",
+      "sources": [
+        "sn12reeds",
+        "sa288-reeds"
+      ],
+      "references": {
+        "sn12reeds": {
+          "label": "SN 12.67:9.1–16",
+          "href": "https://suttacentral.net/sn12.67/pli/ms#7.4"
+        },
+        "sa288-reeds": {
+          "label": "T II 81b18–25",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa288.html"
+        }
+      }
+    },
+    {
+      "id": "dn14-aggregates-arising-release",
+      "from": "upadanakkhandha",
+      "to": "vimutti",
+      "type": "discernment",
+      "statement": "Contemplating the arising and passing of the five grasping aggregates is followed by liberation of mind without clinging.",
+      "statementSv": "Betraktandet av de fem fasthållandegruppernas uppkomst och försvinnande följs av sinnets befrielse utan fasthållande.",
+      "limit": "DN 14: subsequent contemplation after the conditional inquiry; not proof of a compulsory fixed order for every practitioner.",
+      "limitSv": "DN 14: efterföljande betraktande efter betingelseundersökningen; inte bevis för en obligatorisk ordning för varje utövare.",
+      "sources": [
+        "dn14-conditionality"
+      ],
+      "references": {
+        "dn14-conditionality": {
+          "label": "DN 14:2.22.1–7",
+          "href": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn14_root-pli-ms.json"
+        }
+      }
+    },
+    {
+      "id": "t3-aggregates-arising-release",
+      "from": "khandha",
+      "to": "vimutti",
+      "type": "discernment",
+      "statement": "The five aggregates are contemplated as arising and ceasing, unstable and like illusory appearances; liberation follows.",
+      "statementSv": "De fem grupperna betraktas som uppkommande och upphörande, instabila och lika illusoriska företeelser; befrielse följer.",
+      "limit": "T 3 does not use DN 14's explicit five grasping aggregates label at this locus.",
+      "limitSv": "T 3 använder inte DN 14:s uttryckliga benämning fem fasthållandegrupper här.",
+      "sources": [
+        "t3-conditionality"
+      ],
+      "references": {
+        "t3-conditionality": {
+          "label": "T I 156b19–26",
+          "href": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0003.xml"
         }
       }
     }
@@ -27030,12 +28657,13 @@
     },
     {
       "id": "sn12reeds",
-      "label": "SN 12.67 · SĀ 288",
+      "label": "SN 12.67 · Two bundles of reeds",
       "study": "/study/paticcasamuppada/index.html#def-reciprocity",
-      "ref": "SN 12.67:7.4–6",
+      "ref": "SN 12.67:2–9",
       "original": "https://suttacentral.net/sn12.67/pli/ms#7.4",
-      "comparison": "/study/nirodha/index.html#research-findings",
-      "note": "The two bundles of reeds illustrate the mutual dependence of consciousness and name-and-form. SĀ 288 is a related witness identified in existing EBS research. The passage does not assert reciprocal dependence or simultaneity of every factor."
+      "comparison": "/study/paticcasamuppada/index.html#reeds-practice-map",
+      "note": "Two bundles of reeds stand in mutual dependence; both reciprocal arising and cessation are explicit. The final 36 grounds distinguish teaching, practice and actual release for the twelve factors; SĀ 288 gives a related ten-factor version and calls all three Dhamma teachers.",
+      "noteSv": "Två vassknippen står i ömsesidigt beroende; både uppkomst och upphörande uttrycks ömsesidigt. De avslutande 36 grunderna skiljer undervisning, utövning och faktisk befrielse för de tolv faktorerna; SĀ 288 ger en närliggande tiofaktorversion och kallar alla tre Dhammalärare."
     },
     {
       "id": "an663-kamma",
@@ -28927,6 +30555,96 @@
       "noteSv": "Vis uppmärksamhet, tre vridningar och Dhammaögat; nästa undervisning knyter utvecklingen av den åttafaldiga vägen till varje sanning. Vid 42b7–43a1 är formuleringen om upphörandet avvikande; den uttryckliga förverkligandeuppgiften vid 44b3 och den fullgjorda uppgiften vid 43a4 förtydligar kontrasten. Samma skolfamilj som T 1450 och Saṅghabhedavastu, inte oberoende traditioner.",
       "comparison": "/study/dukkha/index.html#first-sermon-witnesses-map",
       "study": "/study/dukkha/index.html#first-sermon-witnesses-map"
+    },
+    {
+      "id": "t713-city",
+      "label": "T 713 · Ancient path under the tree",
+      "ref": "T XVI 826b10–827b19",
+      "original": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0713.xml",
+      "study": "/study/paticcasamuppada/index.html#city-parallels-map",
+      "comparison": "/study/paticcasamuppada/index.html#city-parallels-map",
+      "note": "Arising turns back at consciousness and name-and-form (826c05–14); cessation continues to formations and ignorance (827a10–21). Fourfold inquiry explicitly includes ignorance (827a22–28; b07–13). The ancient path is mentioned, but the eight factors are not separately enumerated in this locus.",
+      "noteSv": "Uppkomstundersökningen vänder vid medvetande och namn-och-form (826c05–14); upphörandet fortsätter till formationer och okunnighet (827a10–21). Den fyrfaldiga undersökningen omfattar uttryckligen okunnighet (827a22–28; b07–13). Den gamla vägen nämns, men de åtta vägleden räknas inte upp här."
+    },
+    {
+      "id": "t714-city",
+      "label": "T 714 · Noble way of dependent arising",
+      "ref": "T XVI 827c01–828c26",
+      "original": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0714.xml",
+      "study": "/study/paticcasamuppada/index.html#city-parallels-map",
+      "comparison": "/study/paticcasamuppada/index.html#city-parallels-map",
+      "note": "Wise reflection repeatedly gives actual insight. The arising inquiry turns back at consciousness without explicitly giving the reverse condition (828a02–09); cessation reaches ignorance (828b09–20). The eightfold path and fourfold knowledge from ageing-and-death to formations are explicit (828c07–16).",
+      "noteSv": "Vis reflektion ger återkommande insikt. Uppkomstundersökningen vänder vid medvetandet utan uttryckligt omvänt villkor (828a02–09); upphörandet når okunnigheten (828b09–20). Den åttafaldiga vägen och fyrfaldig kunskap från åldrande och död till formationer uttrycks (828c07–16)."
+    },
+    {
+      "id": "t715-city",
+      "label": "T 715 · Simile of the old city",
+      "ref": "T XVI 829a10–830b10",
+      "original": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0715.xml",
+      "study": "/study/paticcasamuppada/index.html#city-parallels-map",
+      "comparison": "/study/paticcasamuppada/index.html#city-parallels-map",
+      "note": "Reciprocal arising at consciousness and name-and-form (829b11–21); the same wording also says consciousness can produce formations (829b17–18). Cessation reaches ignorance (830a02–07); the conclusion also speaks of cessation of formations followed by cessation of ignorance (830b03–05). The text repeatedly describes collected observation after letting go of objects of attachment. Eightfold path identified with old road, armor and city (830a25–b01). Not an explicit fourfold list for every factor.",
+      "noteSv": "Ömsesidig uppkomst vid medvetande och namn-och-form (829b11–21); samma formulering säger även att medvetande kan ge upphov till formationer (829b17–18). Upphörandet når okunnighet (830a02–07); avslutningen talar även om formationernas upphörande följt av okunnighetens upphörande (830b03–05). Texten beskriver upprepat samlad observation efter att ha släppt objekt för fasthållande. Den åttafaldiga vägen identifieras med gammal väg, rustning och stad (830a25–b01). Ingen uttrycklig fyrfaldig lista för varje faktor."
+    },
+    {
+      "id": "ea384-city",
+      "label": "EĀ 38.4 · Ancient city",
+      "ref": "T II 718a15–c15",
+      "original": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea38/ea38.4.html",
+      "study": "/study/paticcasamuppada/index.html#city-parallels-map",
+      "comparison": "/study/paticcasamuppada/index.html#city-parallels-map",
+      "note": "Both investigations reach ignorance. Consciousness is nevertheless called an original root (718b24–26); no explicit reverse name-and-form condition. Fourfold inquiry expressly lists birth through ignorance, while ageing-and-death is included in the surrounding origin/cessation inquiry; the ancient path is not enumerated as eight factors here, and cessation of the six bases is urged (718c06–15). Preserve this wording without inferring the living liberated person lacks sense faculties.",
+      "noteSv": "Båda undersökningarna når okunnighet. Medvetande kallas ändå en ursprunglig rot (718b24–26); inget uttryckligt omvänt villkor från namn-och-form. Den fyrfaldiga undersökningen listar uttryckligen födelse till okunnighet; åldrande och död ingår i den omgivande uppkomst-/upphörandeundersökningen; den gamla vägens åtta led räknas inte upp här och de sex sinnesbasernas upphörande uppmanas (718c06–15). Dra inte slutsatsen att den levande befriade saknar sinnesförmågor."
+    },
+    {
+      "id": "sa288-reeds",
+      "label": "SĀ 288 · Three reeds",
+      "ref": "T II 81a16–c03",
+      "original": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa288.html",
+      "study": "/study/paticcasamuppada/index.html#reeds-practice-map",
+      "comparison": "/study/paticcasamuppada/index.html#reeds-practice-map",
+      "note": "Rejects self-made, other-made, both or causeless origination; explicitly gives mutual dependence of consciousness and name-and-form. Three reeds (not Pāli two bundles) stand by mutual support. Teaching, practice and release are all described as grounds for calling someone a Dhamma teacher, from ageing-and-death to consciousness.",
+      "noteSv": "Avvisar självskapat, skapat av en annan, bådadera eller orsakslös uppkomst; ger uttryckligen ömsesidigt beroende mellan medvetande och namn-och-form. Tre vassrör (inte pālitextens två knippen) står med ömsesidigt stöd. Undervisning, utövning och befrielse beskrivs alla som skäl att kalla någon Dhammalärare, från åldrande och död till medvetande."
+    },
+    {
+      "id": "dn14-conditionality",
+      "label": "DN 14 · Vipassī's investigation",
+      "ref": "DN 14:2.18–22",
+      "original": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn14_root-pli-ms.json",
+      "study": "/study/paticcasamuppada/index.html#city-parallels-map",
+      "comparison": "/study/paticcasamuppada/index.html#city-parallels-map",
+      "note": "Related awakening narrative, not the same ancient-city simile. Wise attention and discernment disclose the reciprocal arising and cessation of consciousness/name-and-form. Subsequently Vipassī contemplates arising and passing away of the five grasping aggregates and the mind is liberated from influxes without clinging.",
+      "noteSv": "Närliggande uppvaknandeberättelse, inte samma liknelse om den gamla staden. Vis uppmärksamhet och urskillning visar ömsesidig uppkomst och upphörande av medvetande/namn-och-form. Därefter betraktar Vipassī uppkomst och försvinnande hos de fem fasthållandegrupperna och sinnet befrias från inflöden utan fasthållande."
+    },
+    {
+      "id": "da1-conditionality",
+      "label": "DĀ 1 · Vipassī's investigation",
+      "ref": "T I 7b04–c08; 8a03–20",
+      "original": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da/da1.html",
+      "study": "/study/paticcasamuppada/index.html#city-parallels-map",
+      "comparison": "/study/paticcasamuppada/index.html#city-parallels-map",
+      "note": "Related narrative explicitly investigates all twelve factors in arising and cessation, without mutual name-and-form to consciousness. Awakening described after knowing and seeing the twelve factors forward and backward; not an ancient-city simile.",
+      "noteSv": "Närliggande berättelse undersöker uttryckligen alla tolv faktorer i uppkomst och upphörande, utan omvänt namn-och-form till medvetande. Uppvaknande beskrivs efter att ha känt och sett tolv faktorer framåt och bakåt; inte liknelsen om den gamla staden."
+    },
+    {
+      "id": "t3-conditionality",
+      "label": "T 3 · Vipassī in collected contemplation",
+      "ref": "T I 155c25–156c07",
+      "original": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0003.xml",
+      "study": "/study/paticcasamuppada/index.html#city-parallels-map",
+      "comparison": "/study/paticcasamuppada/index.html#city-parallels-map",
+      "note": "Related narrative with all twelve factors, repeatedly specifying entry into samādhi and scrutinizing the conditional relation. The five aggregates are subsequently contemplated as arising and ceasing, unstable and like illusory appearances (156b19–26); liberation and awakening follow. No numbered jhāna stated at this locus.",
+      "noteSv": "Närliggande berättelse med alla tolv faktorer; anger återkommande inträde i samādhi och noggrann observation av betingelsen. De fem grupperna betraktas därefter som uppkommande och upphörande, instabila och lika illusoriska företeelser (156b19–26); befrielse och uppvaknande följer. Ingen numrerad jhāna anges här."
+    },
+    {
+      "id": "sf6-city-edition",
+      "label": "SF 6 · 1996 reconstructed Sanskrit edition",
+      "ref": "Bongard-Levin et al. 1996, NagSū I.4–15, 16–27, 34–37",
+      "original": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm",
+      "study": "/study/paticcasamuppada/index.html#city-parallels-map",
+      "comparison": "/study/paticcasamuppada/index.html#city-parallels-map",
+      "note": "Composite critical edition from Pelliot and Stein fragments, with editorial reconstruction; not an independent extra manuscript or school witness. I.12–15 presents reciprocal arising, I.25–27 cessation to ignorance, I.34 the eightfold path and I.36–37 fourfold knowledge. The apparatus distinguishes surviving fragments and supplied text. The later charm appendix is not used as doctrinal evidence.",
+      "noteSv": "Sammansatt kritisk edition av Pelliot- och Steinfragment med redaktionellt rekonstruerad text; inte ett ytterligare oberoende manuskript eller skolbelägg. I.12–15 återger ömsesidig uppkomst, I.25–27 upphörande till okunnighet, I.34 den åttafaldiga vägen och I.36–37 fyrfaldig kunskap. Apparaten skiljer fragmentens text från tillägg. Den senare besvärjelsebilagan används inte som lärobelägg."
     }
   ],
   "routes": [
@@ -42584,6 +44302,930 @@
         "wise-attention-truth-turnings",
         "effort-truth-turnings",
         "three-turnings-group"
+      ]
+    },
+    {
+      "id": "t713-city-arising",
+      "label": "Investigation of arising",
+      "labelSv": "Undersökning av uppkomst",
+      "source": "t713-city",
+      "nodes": [
+        "vinnana",
+        "namarupa",
+        "salayatana",
+        "phassa",
+        "vedana",
+        "tanha",
+        "upadana",
+        "bhava",
+        "jati",
+        "jaramarana"
+      ],
+      "kind": "network",
+      "edges": [
+        "da-vinnana-namarupa",
+        "da-namarupa-salayatana",
+        "da-salayatana-phassa",
+        "da-phassa-vedana",
+        "da-vedana-tanha",
+        "da-tanha-upadana",
+        "da-upadana-bhava",
+        "da-bhava-jati",
+        "da-jati-jaramarana",
+        "vinnana-namarupa-reciprocal"
+      ]
+    },
+    {
+      "id": "t713-city-cessation",
+      "label": "Investigation of cessation",
+      "labelSv": "Undersökning av upphörande",
+      "source": "t713-city",
+      "nodes": [
+        "avijja",
+        "sankhara",
+        "vinnana",
+        "namarupa",
+        "salayatana",
+        "phassa",
+        "vedana",
+        "tanha",
+        "upadana",
+        "bhava",
+        "jati",
+        "jaramarana"
+      ],
+      "kind": "network",
+      "edges": [
+        "dc-avijja-sankhara",
+        "dc-sankhara-vinnana",
+        "dc-vinnana-namarupa",
+        "dc-namarupa-salayatana",
+        "dc-salayatana-phassa",
+        "dc-phassa-vedana",
+        "dc-vedana-tanha",
+        "dc-tanha-upadana",
+        "dc-upadana-bhava",
+        "dc-bhava-jati",
+        "dc-jati-jaramarana"
+      ],
+      "mode": "cessation"
+    },
+    {
+      "id": "t714-city-arising",
+      "label": "Investigation of arising",
+      "labelSv": "Undersökning av uppkomst",
+      "source": "t714-city",
+      "nodes": [
+        "vinnana",
+        "namarupa",
+        "salayatana",
+        "phassa",
+        "vedana",
+        "tanha",
+        "upadana",
+        "bhava",
+        "jati",
+        "jaramarana"
+      ],
+      "kind": "network",
+      "edges": [
+        "da-vinnana-namarupa",
+        "da-namarupa-salayatana",
+        "da-salayatana-phassa",
+        "da-phassa-vedana",
+        "da-vedana-tanha",
+        "da-tanha-upadana",
+        "da-upadana-bhava",
+        "da-bhava-jati",
+        "da-jati-jaramarana"
+      ]
+    },
+    {
+      "id": "t714-city-cessation",
+      "label": "Investigation of cessation",
+      "labelSv": "Undersökning av upphörande",
+      "source": "t714-city",
+      "nodes": [
+        "avijja",
+        "sankhara",
+        "vinnana",
+        "namarupa",
+        "salayatana",
+        "phassa",
+        "vedana",
+        "tanha",
+        "upadana",
+        "bhava",
+        "jati",
+        "jaramarana"
+      ],
+      "kind": "network",
+      "edges": [
+        "dc-avijja-sankhara",
+        "dc-sankhara-vinnana",
+        "dc-vinnana-namarupa",
+        "dc-namarupa-salayatana",
+        "dc-salayatana-phassa",
+        "dc-phassa-vedana",
+        "dc-vedana-tanha",
+        "dc-tanha-upadana",
+        "dc-upadana-bhava",
+        "dc-bhava-jati",
+        "dc-jati-jaramarana"
+      ],
+      "mode": "cessation"
+    },
+    {
+      "id": "t715-city-arising",
+      "label": "Investigation of arising",
+      "labelSv": "Undersökning av uppkomst",
+      "source": "t715-city",
+      "nodes": [
+        "vinnana",
+        "namarupa",
+        "salayatana",
+        "phassa",
+        "vedana",
+        "tanha",
+        "upadana",
+        "bhava",
+        "jati",
+        "jaramarana"
+      ],
+      "kind": "network",
+      "edges": [
+        "da-vinnana-namarupa",
+        "da-namarupa-salayatana",
+        "da-salayatana-phassa",
+        "da-phassa-vedana",
+        "da-vedana-tanha",
+        "da-tanha-upadana",
+        "da-upadana-bhava",
+        "da-bhava-jati",
+        "da-jati-jaramarana",
+        "vinnana-namarupa-reciprocal"
+      ]
+    },
+    {
+      "id": "t715-city-cessation",
+      "label": "Investigation of cessation",
+      "labelSv": "Undersökning av upphörande",
+      "source": "t715-city",
+      "nodes": [
+        "avijja",
+        "sankhara",
+        "vinnana",
+        "namarupa",
+        "salayatana",
+        "phassa",
+        "vedana",
+        "tanha",
+        "upadana",
+        "bhava",
+        "jati",
+        "jaramarana"
+      ],
+      "kind": "network",
+      "edges": [
+        "dc-avijja-sankhara",
+        "dc-sankhara-vinnana",
+        "dc-vinnana-namarupa",
+        "dc-namarupa-salayatana",
+        "dc-salayatana-phassa",
+        "dc-phassa-vedana",
+        "dc-vedana-tanha",
+        "dc-tanha-upadana",
+        "dc-upadana-bhava",
+        "dc-bhava-jati",
+        "dc-jati-jaramarana"
+      ],
+      "mode": "cessation"
+    },
+    {
+      "id": "ea384-city-arising",
+      "label": "Investigation of arising",
+      "labelSv": "Undersökning av uppkomst",
+      "source": "ea384-city",
+      "nodes": [
+        "avijja",
+        "sankhara",
+        "vinnana",
+        "namarupa",
+        "salayatana",
+        "phassa",
+        "vedana",
+        "tanha",
+        "upadana",
+        "bhava",
+        "jati",
+        "jaramarana"
+      ],
+      "kind": "network",
+      "edges": [
+        "da-avijja-sankhara",
+        "da-sankhara-vinnana",
+        "da-vinnana-namarupa",
+        "da-namarupa-salayatana",
+        "da-salayatana-phassa",
+        "da-phassa-vedana",
+        "da-vedana-tanha",
+        "da-tanha-upadana",
+        "da-upadana-bhava",
+        "da-bhava-jati",
+        "da-jati-jaramarana"
+      ]
+    },
+    {
+      "id": "ea384-city-cessation",
+      "label": "Investigation of cessation",
+      "labelSv": "Undersökning av upphörande",
+      "source": "ea384-city",
+      "nodes": [
+        "avijja",
+        "sankhara",
+        "vinnana",
+        "namarupa",
+        "salayatana",
+        "phassa",
+        "vedana",
+        "tanha",
+        "upadana",
+        "bhava",
+        "jati",
+        "jaramarana"
+      ],
+      "kind": "network",
+      "edges": [
+        "dc-avijja-sankhara",
+        "dc-sankhara-vinnana",
+        "dc-vinnana-namarupa",
+        "dc-namarupa-salayatana",
+        "dc-salayatana-phassa",
+        "dc-phassa-vedana",
+        "dc-vedana-tanha",
+        "dc-tanha-upadana",
+        "dc-upadana-bhava",
+        "dc-bhava-jati",
+        "dc-jati-jaramarana"
+      ],
+      "mode": "cessation"
+    },
+    {
+      "id": "dn14-conditionality-arising",
+      "label": "Investigation of arising",
+      "labelSv": "Undersökning av uppkomst",
+      "source": "dn14-conditionality",
+      "nodes": [
+        "vinnana",
+        "namarupa",
+        "salayatana",
+        "phassa",
+        "vedana",
+        "tanha",
+        "upadana",
+        "bhava",
+        "jati",
+        "jaramarana"
+      ],
+      "kind": "network",
+      "edges": [
+        "da-vinnana-namarupa",
+        "da-namarupa-salayatana",
+        "da-salayatana-phassa",
+        "da-phassa-vedana",
+        "da-vedana-tanha",
+        "da-tanha-upadana",
+        "da-upadana-bhava",
+        "da-bhava-jati",
+        "da-jati-jaramarana",
+        "vinnana-namarupa-reciprocal"
+      ]
+    },
+    {
+      "id": "dn14-conditionality-cessation",
+      "label": "Investigation of cessation",
+      "labelSv": "Undersökning av upphörande",
+      "source": "dn14-conditionality",
+      "nodes": [
+        "vinnana",
+        "namarupa",
+        "salayatana",
+        "phassa",
+        "vedana",
+        "tanha",
+        "upadana",
+        "bhava",
+        "jati",
+        "jaramarana"
+      ],
+      "kind": "network",
+      "edges": [
+        "dc-vinnana-namarupa",
+        "dc-namarupa-salayatana",
+        "dc-salayatana-phassa",
+        "dc-phassa-vedana",
+        "dc-vedana-tanha",
+        "dc-tanha-upadana",
+        "dc-upadana-bhava",
+        "dc-bhava-jati",
+        "dc-jati-jaramarana",
+        "city-reciprocal-cessation"
+      ],
+      "mode": "cessation"
+    },
+    {
+      "id": "da1-conditionality-arising",
+      "label": "Investigation of arising",
+      "labelSv": "Undersökning av uppkomst",
+      "source": "da1-conditionality",
+      "nodes": [
+        "avijja",
+        "sankhara",
+        "vinnana",
+        "namarupa",
+        "salayatana",
+        "phassa",
+        "vedana",
+        "tanha",
+        "upadana",
+        "bhava",
+        "jati",
+        "jaramarana"
+      ],
+      "kind": "network",
+      "edges": [
+        "da-avijja-sankhara",
+        "da-sankhara-vinnana",
+        "da-vinnana-namarupa",
+        "da-namarupa-salayatana",
+        "da-salayatana-phassa",
+        "da-phassa-vedana",
+        "da-vedana-tanha",
+        "da-tanha-upadana",
+        "da-upadana-bhava",
+        "da-bhava-jati",
+        "da-jati-jaramarana"
+      ]
+    },
+    {
+      "id": "da1-conditionality-cessation",
+      "label": "Investigation of cessation",
+      "labelSv": "Undersökning av upphörande",
+      "source": "da1-conditionality",
+      "nodes": [
+        "avijja",
+        "sankhara",
+        "vinnana",
+        "namarupa",
+        "salayatana",
+        "phassa",
+        "vedana",
+        "tanha",
+        "upadana",
+        "bhava",
+        "jati",
+        "jaramarana"
+      ],
+      "kind": "network",
+      "edges": [
+        "dc-avijja-sankhara",
+        "dc-sankhara-vinnana",
+        "dc-vinnana-namarupa",
+        "dc-namarupa-salayatana",
+        "dc-salayatana-phassa",
+        "dc-phassa-vedana",
+        "dc-vedana-tanha",
+        "dc-tanha-upadana",
+        "dc-upadana-bhava",
+        "dc-bhava-jati",
+        "dc-jati-jaramarana"
+      ],
+      "mode": "cessation"
+    },
+    {
+      "id": "t3-conditionality-arising",
+      "label": "Investigation of arising",
+      "labelSv": "Undersökning av uppkomst",
+      "source": "t3-conditionality",
+      "nodes": [
+        "avijja",
+        "sankhara",
+        "vinnana",
+        "namarupa",
+        "salayatana",
+        "phassa",
+        "vedana",
+        "tanha",
+        "upadana",
+        "bhava",
+        "jati",
+        "jaramarana"
+      ],
+      "kind": "network",
+      "edges": [
+        "da-avijja-sankhara",
+        "da-sankhara-vinnana",
+        "da-vinnana-namarupa",
+        "da-namarupa-salayatana",
+        "da-salayatana-phassa",
+        "da-phassa-vedana",
+        "da-vedana-tanha",
+        "da-tanha-upadana",
+        "da-upadana-bhava",
+        "da-bhava-jati",
+        "da-jati-jaramarana"
+      ]
+    },
+    {
+      "id": "t3-conditionality-cessation",
+      "label": "Investigation of cessation",
+      "labelSv": "Undersökning av upphörande",
+      "source": "t3-conditionality",
+      "nodes": [
+        "avijja",
+        "sankhara",
+        "vinnana",
+        "namarupa",
+        "salayatana",
+        "phassa",
+        "vedana",
+        "tanha",
+        "upadana",
+        "bhava",
+        "jati",
+        "jaramarana"
+      ],
+      "kind": "network",
+      "edges": [
+        "dc-avijja-sankhara",
+        "dc-sankhara-vinnana",
+        "dc-vinnana-namarupa",
+        "dc-namarupa-salayatana",
+        "dc-salayatana-phassa",
+        "dc-phassa-vedana",
+        "dc-vedana-tanha",
+        "dc-tanha-upadana",
+        "dc-upadana-bhava",
+        "dc-bhava-jati",
+        "dc-jati-jaramarana"
+      ],
+      "mode": "cessation"
+    },
+    {
+      "id": "t714-city-wise-attention",
+      "label": "Wise attention and conditional inquiry",
+      "labelSv": "Vis uppmärksamhet och betingad undersökning",
+      "source": "t714-city",
+      "nodes": [
+        "yonisomanasikara",
+        "dependent-arising-principle"
+      ],
+      "kind": "network",
+      "edges": [
+        "city-wise-attention-conditions"
+      ]
+    },
+    {
+      "id": "dn14-conditionality-wise-attention",
+      "label": "Wise attention and conditional inquiry",
+      "labelSv": "Vis uppmärksamhet och betingad undersökning",
+      "source": "dn14-conditionality",
+      "nodes": [
+        "yonisomanasikara",
+        "dependent-arising-principle"
+      ],
+      "kind": "network",
+      "edges": [
+        "city-wise-attention-conditions"
+      ]
+    },
+    {
+      "id": "t713-city-fourfold-knowledge",
+      "label": "Fourfold knowledge of conditions",
+      "labelSv": "Fyrfaldig kunskap om betingelser",
+      "source": "t713-city",
+      "nodes": [
+        "fourfold-knowledge",
+        "jaramarana",
+        "jati",
+        "bhava",
+        "upadana",
+        "tanha",
+        "vedana",
+        "phassa",
+        "salayatana",
+        "namarupa",
+        "vinnana",
+        "sankhara",
+        "avijja"
+      ],
+      "kind": "network",
+      "edges": [
+        "fourfold-knowledge-jaramarana",
+        "fourfold-knowledge-jati",
+        "fourfold-knowledge-bhava",
+        "fourfold-knowledge-upadana",
+        "fourfold-knowledge-tanha",
+        "fourfold-knowledge-vedana",
+        "fourfold-knowledge-phassa",
+        "fourfold-knowledge-salayatana",
+        "fourfold-knowledge-namarupa",
+        "fourfold-knowledge-vinnana",
+        "fourfold-knowledge-sankhara",
+        "fourfold-knowledge-avijja"
+      ]
+    },
+    {
+      "id": "ea384-city-fourfold-knowledge",
+      "label": "Fourfold knowledge of conditions",
+      "labelSv": "Fyrfaldig kunskap om betingelser",
+      "source": "ea384-city",
+      "nodes": [
+        "fourfold-knowledge",
+        "jati",
+        "bhava",
+        "upadana",
+        "tanha",
+        "vedana",
+        "phassa",
+        "salayatana",
+        "namarupa",
+        "vinnana",
+        "sankhara",
+        "avijja"
+      ],
+      "kind": "network",
+      "edges": [
+        "fourfold-knowledge-jati",
+        "fourfold-knowledge-bhava",
+        "fourfold-knowledge-upadana",
+        "fourfold-knowledge-tanha",
+        "fourfold-knowledge-vedana",
+        "fourfold-knowledge-phassa",
+        "fourfold-knowledge-salayatana",
+        "fourfold-knowledge-namarupa",
+        "fourfold-knowledge-vinnana",
+        "fourfold-knowledge-sankhara",
+        "fourfold-knowledge-avijja"
+      ]
+    },
+    {
+      "id": "t714-city-fourfold-knowledge",
+      "label": "Fourfold knowledge of conditions",
+      "labelSv": "Fyrfaldig kunskap om betingelser",
+      "source": "t714-city",
+      "nodes": [
+        "fourfold-knowledge",
+        "jaramarana",
+        "jati",
+        "bhava",
+        "upadana",
+        "tanha",
+        "vedana",
+        "phassa",
+        "salayatana",
+        "namarupa",
+        "vinnana",
+        "sankhara"
+      ],
+      "kind": "network",
+      "edges": [
+        "fourfold-knowledge-jaramarana",
+        "fourfold-knowledge-jati",
+        "fourfold-knowledge-bhava",
+        "fourfold-knowledge-upadana",
+        "fourfold-knowledge-tanha",
+        "fourfold-knowledge-vedana",
+        "fourfold-knowledge-phassa",
+        "fourfold-knowledge-salayatana",
+        "fourfold-knowledge-namarupa",
+        "fourfold-knowledge-vinnana",
+        "fourfold-knowledge-sankhara"
+      ]
+    },
+    {
+      "id": "t714-city-ancient-path",
+      "label": "Ancient eightfold path and fourfold knowledge",
+      "labelSv": "Gamla åttafaldiga vägen och fyrfaldig kunskap",
+      "source": "t714-city",
+      "nodes": [
+        "atthangikamagga",
+        "fourfold-knowledge"
+      ],
+      "kind": "network",
+      "edges": [
+        "ancient-eightfold-path-knowledge"
+      ]
+    },
+    {
+      "id": "t715-city-ancient-path",
+      "label": "Old road, armor and city",
+      "labelSv": "Gammal väg, rustning och stad",
+      "source": "t715-city",
+      "nodes": [
+        "atthangikamagga",
+        "dependent-arising-principle"
+      ],
+      "kind": "network",
+      "edges": [
+        "t715-ancient-path"
+      ]
+    },
+    {
+      "id": "t715-city-formations-clause",
+      "label": "Distinct clause: consciousness and formations",
+      "labelSv": "Särskild sats: medvetande och formationer",
+      "source": "t715-city",
+      "nodes": [
+        "vinnana",
+        "sankhara"
+      ],
+      "kind": "network",
+      "edges": [
+        "t715-vinnana-formations"
+      ]
+    },
+    {
+      "id": "t715-city-concluding-cessation",
+      "label": "Distinct concluding cessation wording",
+      "labelSv": "Särskild avslutande upphörandeformulering",
+      "source": "t715-city",
+      "nodes": [
+        "sankhara",
+        "avijja"
+      ],
+      "kind": "network",
+      "edges": [
+        "t715-formations-ignorance-cessation"
+      ],
+      "mode": "cessation"
+    },
+    {
+      "id": "t715-city-collected-inquiry",
+      "label": "Collected inquiry into conditions",
+      "labelSv": "Samlad undersökning av betingelser",
+      "source": "t715-city",
+      "nodes": [
+        "samadhi",
+        "dependent-arising-principle"
+      ],
+      "kind": "network",
+      "edges": [
+        "collected-conditional-inquiry"
+      ]
+    },
+    {
+      "id": "t3-conditionality-collected-inquiry",
+      "label": "Collected inquiry into conditions",
+      "labelSv": "Samlad undersökning av betingelser",
+      "source": "t3-conditionality",
+      "nodes": [
+        "samadhi",
+        "dependent-arising-principle"
+      ],
+      "kind": "network",
+      "edges": [
+        "collected-conditional-inquiry"
+      ]
+    },
+    {
+      "id": "sa288-reeds-reciprocity",
+      "label": "Mutual dependence: three reeds",
+      "labelSv": "Ömsesidigt beroende: tre vassrör",
+      "source": "sa288-reeds",
+      "nodes": [
+        "vinnana",
+        "namarupa"
+      ],
+      "kind": "network",
+      "edges": [
+        "vinnana-namarupa-reciprocal"
+      ]
+    },
+    {
+      "id": "sn12reeds-mutual-cessation",
+      "label": "Mutual cessation: two bundles of reeds",
+      "labelSv": "Ömsesidigt upphörande: två vassknippen",
+      "source": "sn12reeds",
+      "nodes": [
+        "vinnana",
+        "namarupa"
+      ],
+      "kind": "network",
+      "edges": [
+        "city-reciprocal-cessation",
+        "dc-vinnana-namarupa"
+      ],
+      "mode": "cessation"
+    },
+    {
+      "id": "sn12reeds-disengagement",
+      "label": "Teaching, practice and release",
+      "labelSv": "Undervisning, utövning och befrielse",
+      "source": "sn12reeds",
+      "nodes": [
+        "conditional-disengagement",
+        "conditional-dhamma-teaching",
+        "conditional-dhamma-practice",
+        "vimutti",
+        "avijja",
+        "sankhara",
+        "vinnana",
+        "namarupa",
+        "salayatana",
+        "phassa",
+        "vedana",
+        "tanha",
+        "upadana",
+        "bhava",
+        "jati",
+        "jaramarana"
+      ],
+      "kind": "network",
+      "edges": [
+        "conditional-teaching-purpose",
+        "conditional-practice-purpose",
+        "conditional-disengagement-release",
+        "conditional-disengagement-avijja",
+        "conditional-disengagement-sankhara",
+        "conditional-disengagement-vinnana",
+        "conditional-disengagement-namarupa",
+        "conditional-disengagement-salayatana",
+        "conditional-disengagement-phassa",
+        "conditional-disengagement-vedana",
+        "conditional-disengagement-tanha",
+        "conditional-disengagement-upadana",
+        "conditional-disengagement-bhava",
+        "conditional-disengagement-jati",
+        "conditional-disengagement-jaramarana"
+      ]
+    },
+    {
+      "id": "sa288-reeds-disengagement",
+      "label": "Teaching, practice and release",
+      "labelSv": "Undervisning, utövning och befrielse",
+      "source": "sa288-reeds",
+      "nodes": [
+        "conditional-disengagement",
+        "conditional-dhamma-teaching",
+        "conditional-dhamma-practice",
+        "vimutti",
+        "vinnana",
+        "namarupa",
+        "salayatana",
+        "phassa",
+        "vedana",
+        "tanha",
+        "upadana",
+        "bhava",
+        "jati",
+        "jaramarana"
+      ],
+      "kind": "network",
+      "edges": [
+        "conditional-teaching-purpose",
+        "conditional-practice-purpose",
+        "conditional-disengagement-release",
+        "conditional-disengagement-vinnana",
+        "conditional-disengagement-namarupa",
+        "conditional-disengagement-salayatana",
+        "conditional-disengagement-phassa",
+        "conditional-disengagement-vedana",
+        "conditional-disengagement-tanha",
+        "conditional-disengagement-upadana",
+        "conditional-disengagement-bhava",
+        "conditional-disengagement-jati",
+        "conditional-disengagement-jaramarana"
+      ]
+    },
+    {
+      "id": "dn14-conditionality-aggregates-release",
+      "label": "Contemplation of arising and passing of aggregates",
+      "labelSv": "Betraktande av gruppernas uppkomst och försvinnande",
+      "source": "dn14-conditionality",
+      "nodes": [
+        "upadanakkhandha",
+        "vimutti"
+      ],
+      "kind": "network",
+      "edges": [
+        "dn14-aggregates-arising-release"
+      ]
+    },
+    {
+      "id": "t3-conditionality-aggregates-release",
+      "label": "Contemplation of unstable aggregates",
+      "labelSv": "Betraktande av instabila grupper",
+      "source": "t3-conditionality",
+      "nodes": [
+        "khandha",
+        "vimutti"
+      ],
+      "kind": "network",
+      "edges": [
+        "t3-aggregates-arising-release"
+      ]
+    },
+    {
+      "id": "sf6-city-edition-arising",
+      "label": "Reconstructed arising (1996 edition)",
+      "labelSv": "Rekonstruerad uppkomst (1996 års edition)",
+      "source": "sf6-city-edition",
+      "nodes": [
+        "vinnana",
+        "namarupa",
+        "salayatana",
+        "phassa",
+        "vedana",
+        "tanha",
+        "upadana",
+        "bhava",
+        "jati",
+        "jaramarana"
+      ],
+      "kind": "network",
+      "edges": [
+        "da-vinnana-namarupa",
+        "da-namarupa-salayatana",
+        "da-salayatana-phassa",
+        "da-phassa-vedana",
+        "da-vedana-tanha",
+        "da-tanha-upadana",
+        "da-upadana-bhava",
+        "da-bhava-jati",
+        "da-jati-jaramarana",
+        "vinnana-namarupa-reciprocal"
+      ]
+    },
+    {
+      "id": "sf6-city-edition-cessation",
+      "label": "Reconstructed cessation (1996 edition)",
+      "labelSv": "Rekonstruerat upphörande (1996 års edition)",
+      "source": "sf6-city-edition",
+      "nodes": [
+        "avijja",
+        "sankhara",
+        "vinnana",
+        "namarupa",
+        "salayatana",
+        "phassa",
+        "vedana",
+        "tanha",
+        "upadana",
+        "bhava",
+        "jati",
+        "jaramarana"
+      ],
+      "kind": "network",
+      "edges": [
+        "dc-avijja-sankhara",
+        "dc-sankhara-vinnana",
+        "dc-vinnana-namarupa",
+        "dc-namarupa-salayatana",
+        "dc-salayatana-phassa",
+        "dc-phassa-vedana",
+        "dc-vedana-tanha",
+        "dc-tanha-upadana",
+        "dc-upadana-bhava",
+        "dc-bhava-jati",
+        "dc-jati-jaramarana"
+      ],
+      "mode": "cessation"
+    },
+    {
+      "id": "sf6-city-edition-fourfold-path",
+      "label": "Reconstructed fourfold knowledge and path",
+      "labelSv": "Rekonstruerad fyrfaldig kunskap och väg",
+      "source": "sf6-city-edition",
+      "nodes": [
+        "fourfold-knowledge",
+        "jaramarana",
+        "jati",
+        "bhava",
+        "upadana",
+        "tanha",
+        "vedana",
+        "phassa",
+        "salayatana",
+        "namarupa",
+        "vinnana",
+        "sankhara",
+        "atthangikamagga"
+      ],
+      "kind": "network",
+      "edges": [
+        "fourfold-knowledge-jaramarana",
+        "fourfold-knowledge-jati",
+        "fourfold-knowledge-bhava",
+        "fourfold-knowledge-upadana",
+        "fourfold-knowledge-tanha",
+        "fourfold-knowledge-vedana",
+        "fourfold-knowledge-phassa",
+        "fourfold-knowledge-salayatana",
+        "fourfold-knowledge-namarupa",
+        "fourfold-knowledge-vinnana",
+        "fourfold-knowledge-sankhara",
+        "ancient-eightfold-path-knowledge"
       ]
     }
   ],

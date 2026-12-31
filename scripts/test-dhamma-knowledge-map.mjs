@@ -181,3 +181,23 @@ assert.ok(!index.routes.get('sn1265-city-cessation').nodes.includes('avijja'));
 assert.ok(index.routes.get('sa287-city-cessation').nodes.includes('avijja'));
 assert.ok(index.routes.get('sf154-city-cessation').nodes.includes('avijja'));
 assert.ok(index.routes.get('sn1238-establishment').nodes.includes('latent-tendency'));
+
+  
+// Ancient-city and related Vipassī witnesses: do not flatten differences.
+for(const s of ['t713-city','t715-city','dn14-conditionality','sf6-city-edition']) assert.ok(index.routeEdges.get(s+'-arising').has('vinnana-namarupa-reciprocal'));
+for(const s of ['t714-city','ea384-city','da1-conditionality','t3-conditionality']) assert.ok(!index.routeEdges.get(s+'-arising').has('vinnana-namarupa-reciprocal'));
+for(const s of ['t713-city','t714-city','t715-city','ea384-city','da1-conditionality','t3-conditionality','sf6-city-edition']) assert.ok(index.routes.get(s+'-cessation').nodes.includes('avijja'));
+assert.ok(index.routeEdges.get('dn14-conditionality-cessation').has('city-reciprocal-cessation'));
+assert.ok(!index.routes.get('dn14-conditionality-cessation').nodes.includes('avijja'));
+assert.equal(related(index,'fourfold-knowledge','t713-city-fourfold-knowledge').filter(e=>e.type==='object').length,12);
+assert.equal(related(index,'fourfold-knowledge','ea384-city-fourfold-knowledge').filter(e=>e.type==='object').length,11);
+assert.ok(index.routes.get('ea384-city-fourfold-knowledge').nodes.includes('avijja'));
+assert.ok(!index.routes.get('ea384-city-fourfold-knowledge').nodes.includes('jaramarana'));
+assert.ok(!index.routes.get('t714-city-fourfold-knowledge').nodes.includes('avijja'));
+assert.ok(index.routeEdges.get('t715-city-formations-clause').has('t715-vinnana-formations'));
+assert.ok(index.routeEdges.get('t715-city-concluding-cessation').has('t715-formations-ignorance-cessation'));
+for(const s of ['t715-city','t3-conditionality']) assert.ok(index.routeEdges.get(s+'-collected-inquiry').has('collected-conditional-inquiry'));
+assert.ok(!index.routes.has('dn14-conditionality-collected-inquiry'));
+assert.equal(index.routes.get('sn12reeds-disengagement').edges.filter(e=>e.startsWith('conditional-disengagement-')&&e!=='conditional-disengagement-release').length,12);
+assert.equal(index.routes.get('sa288-reeds-disengagement').edges.filter(e=>e.startsWith('conditional-disengagement-')&&e!=='conditional-disengagement-release').length,10);
+assert.match(index.sources.get('sf6-city-edition').note,/not an independent extra manuscript/);
