@@ -278,6 +278,7 @@ const themeArt = new Map([
  ['/buddhas-world.html', 'A ferry, a village and a bodhi tree evoke the landscape of the discourses']
 ]);
 const suttaArt = new Map([
+ ["mn12","Fine sepia drawing of a clear lotus pond with trees and reeds, evoking the simile of release."],
  ["dn9","Symbolic drawing of a clay milk jug and four bowls, representing the progressive transformations in the milk simile."],
  ["mn11","Fine sepia drawing of a seated Asiatic lion with its mouth open, symbolizing the lion’s roar."],
  ["mn10","Fine sepia illustration of a two-mouthed grain bag and distinct kinds of grain, representing discernment of bodily parts."],
