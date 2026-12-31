@@ -29,9 +29,9 @@
       "mentions": 58
     },
     "relation_status": {
-      "open": 283,
+      "open": 245,
+      "reviewed_this_pass": 103,
       "reviewed_reused": 15,
-      "reviewed_this_pass": 65,
       "later_carrier_section_reviewed": 1,
       "mention_only": 29
     },
@@ -39,9 +39,9 @@
     "variant_ref_count": 431,
     "prior_citation_paths": 189,
     "context_status": {
-      "reviewed_this_pass": 34,
-      "indexed_not_context_reviewed": 234,
-      "reviewed_reused": 3
+      "reviewed_this_pass": 44,
+      "reviewed_reused": 3,
+      "indexed_not_context_reviewed": 224
     }
   },
   "families": [
@@ -149,6 +149,34 @@
       "label": "Seclusion and fame",
       "seeds": [
         "an5.30"
+      ]
+    },
+    {
+      "id": "AN5-F13",
+      "label": "Merit, liberation and foremost confidence",
+      "seeds": [
+        "an5.31",
+        "an5.32"
+      ]
+    },
+    {
+      "id": "AN5-F14",
+      "label": "Household responsibility and ethical example",
+      "seeds": [
+        "an5.33",
+        "an5.39",
+        "an5.40"
+      ]
+    },
+    {
+      "id": "AN5-F15",
+      "label": "Visible fruits of giving, timely gifts and confidence",
+      "seeds": [
+        "an5.34",
+        "an5.35",
+        "an5.36",
+        "an5.37",
+        "an5.38"
       ]
     }
   ],
@@ -582,9 +610,9 @@
       "nonheading_segments": 52,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.31_root-pli-ms.json",
       "source_sha256": "0ed9b62b7f3bf602b7553d3b592888b26a1893769282d26e01156acda99c7c3f",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F13",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
       "source": "https://suttacentral.net/an5.31/pli/ms"
     },
     {
@@ -596,9 +624,9 @@
       "nonheading_segments": 43,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.32_root-pli-ms.json",
       "source_sha256": "e261853636120063750a1562601427bcdf1cad2094452131364cd0f5d334d520",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F13",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
       "source": "https://suttacentral.net/an5.32/pli/ms"
     },
     {
@@ -610,9 +638,9 @@
       "nonheading_segments": 46,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.33_root-pli-ms.json",
       "source_sha256": "05b849ec20d8c521c58c251826487d5cd34f1ffcd41aef2bb9618194c5425293",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F14",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
       "source": "https://suttacentral.net/an5.33/pli/ms"
     },
     {
@@ -624,9 +652,9 @@
       "nonheading_segments": 40,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.34_root-pli-ms.json",
       "source_sha256": "c3c5f24f40e540a203e64fefef62e2dc019bb292c1b0fa1c7104a98842d42706",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F15",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
       "source": "https://suttacentral.net/an5.34/pli/ms"
     },
     {
@@ -638,9 +666,9 @@
       "nonheading_segments": 17,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.35_root-pli-ms.json",
       "source_sha256": "b4cd48d42e68a626644ba11496282ce658b9d54ccb9ca7692026b17ae8373f2e",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F15",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
       "source": "https://suttacentral.net/an5.35/pli/ms"
     },
     {
@@ -652,9 +680,9 @@
       "nonheading_segments": 23,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.36_root-pli-ms.json",
       "source_sha256": "1abf562cd4712ce34245f0291c044ff465bbeded7505bf25d9babc97261b4c22",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F15",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
       "source": "https://suttacentral.net/an5.36/pli/ms"
     },
     {
@@ -666,9 +694,9 @@
       "nonheading_segments": 18,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.37_root-pli-ms.json",
       "source_sha256": "a1cba8470da08ac70da12323d9654423ff05b8fe3d22575fa584b0953ecfd538",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F15",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
       "source": "https://suttacentral.net/an5.37/pli/ms"
     },
     {
@@ -680,9 +708,9 @@
       "nonheading_segments": 31,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.38_root-pli-ms.json",
       "source_sha256": "9194c4e6ec9b5519e5aa78acfdc69e3820b6b61f9d389b08c3903aecf1e3270e",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F15",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
       "source": "https://suttacentral.net/an5.38/pli/ms"
     },
     {
@@ -694,9 +722,9 @@
       "nonheading_segments": 29,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.39_root-pli-ms.json",
       "source_sha256": "5a559ac22d11fa1e978f4c2cffb00438e5e47c5cf2be3af4f40ad1812031f24b",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F14",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
       "source": "https://suttacentral.net/an5.39/pli/ms"
     },
     {
@@ -708,9 +736,9 @@
       "nonheading_segments": 41,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.40_root-pli-ms.json",
       "source_sha256": "ac7f507eda6b13fd27929ea879c322c8144843740a2744500ee723020b209525",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F14",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
       "source": "https://suttacentral.net/an5.40/pli/ms"
     },
     {
@@ -9880,7 +9908,10 @@
           "an3.48#6.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an3.48#6.1: closing verse only; an5.40#5.1: closing verse only",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -10203,7 +10234,10 @@
           "an4.34"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an4.34: four foremost; no noble virtue fifth item, shared verses; an5.32#3.1-#11.1: Cundī’s five foremost objects/qualities and verses",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -12738,7 +12772,10 @@
           "an5.31#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.31#11.1: rain-cloud stanza only; sn3.24#8.1: rain-cloud stanza only",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -12757,7 +12794,10 @@
           "an5.31#9.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.31#9.1: moon-and-stars stanza only; ja515#22.1: moon-and-stars stanza only, Jātaka verse not prose",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -12776,7 +12816,10 @@
           "an5.32#3.1-#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.32#3.1-#11.1: Cundī’s five foremost objects/qualities and verses; ea21.1: T II 601c27–602b11 triple refuge, dairy simile and distinct verses",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -12795,7 +12838,10 @@
           "an5.32#3.1-#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.32#3.1-#11.1: Cundī’s five foremost objects/qualities and verses; iti90: Buddha, dispassion, Saṅgha; three rather than five, shared verses",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -12814,7 +12860,10 @@
           "an5.32#3.1-#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.32#3.1-#11.1: Cundī’s five foremost objects/qualities and verses; t765.137: Bilara 1–11; three foremost, additional concluding verse toward future realization",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -12833,7 +12882,10 @@
           "an5.34"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.34: Sīha’s four visible effects and fifth future effect; distinguishes knowledge from confidence; ea52.6: T II 826a02–c18; joy/truths fourth benefit, expanded meal and equal-giving narrative, no Pāli equivalent to that narrative",
+      "assessed_scope": "close_list_or_context_with_differences"
     },
     {
       "endpoints": [
@@ -12852,7 +12904,10 @@
           "an5.36"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.36: five timely occasions and shared merit of helpers and rejoicers; ea-2.15: T II 878a24–b01; close five times, gift before eating, different verses",
+      "assessed_scope": "close_list_or_context_with_differences"
     },
     {
       "endpoints": [
@@ -12871,7 +12926,10 @@
           "an5.36"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.36: five timely occasions and shared merit of helpers and rejoicers; ea32.12: T II 681b17–c06; close five times, different longer joy/ease/release verses",
+      "assessed_scope": "close_list_or_context_with_differences"
     },
     {
       "endpoints": [
@@ -12890,7 +12948,10 @@
           "an5.37"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.37: five gifts implicit in giving food, corresponding human/divine fruits; ea32.11: T II 681b01–15 close five gifts, aspirations and greed relinquishment",
+      "assessed_scope": "close_list_or_context_with_differences"
     },
     {
       "endpoints": [
@@ -12909,7 +12970,10 @@
           "an5.37"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.37: five gifts implicit in giving food, corresponding human/divine fruits; t132a: T II 854c05–855a11 same core five gifts, strength/ease reordered, expansions and Buddha-oriented conclusion",
+      "assessed_scope": "close_list_with_expanded_transmission_framing"
     },
     {
       "endpoints": [
@@ -12928,7 +12992,10 @@
           "an5.37"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.37: five gifts implicit in giving food, corresponding human/divine fruits; t132b: T II 855a16–b23 same core five gifts, strength/ease reordered, expansions and six perfections in Buddha-oriented conclusion",
+      "assessed_scope": "close_list_with_expanded_transmission_framing"
     },
     {
       "endpoints": [
@@ -12947,7 +13014,10 @@
           "an5.40"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.40: five qualities growing through example of householder, Himalayas/tree simile; ea50.7: T II 812b15–c01 five qualities and tree simile; differing tree parts and reliance on distinguished household, addresses men and women",
+      "assessed_scope": "close_list_or_context_with_differences"
     },
     {
       "endpoints": [
@@ -12966,7 +13036,10 @@
           "an5.40#5.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.40#5.1: closing verse only; iti107#6.1: closing verse only",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -14463,7 +14536,9 @@
           "an5.31#9.1"
         ]
       ],
-      "status": "mention_only"
+      "status": "mention_only",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "Later carrier/mention; exact verse or formula locator inspected, not independent early witness."
     },
     {
       "endpoints": [
@@ -14482,7 +14557,9 @@
           "an5.32#3.1-#11.1"
         ]
       ],
-      "status": "mention_only"
+      "status": "mention_only",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "Later carrier/mention; exact verse or formula locator inspected, not independent early witness."
     },
     {
       "endpoints": [
@@ -14501,7 +14578,9 @@
           "an5.32#3.1-#11.1"
         ]
       ],
-      "status": "mention_only"
+      "status": "mention_only",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "Later carrier/mention; exact verse or formula locator inspected, not independent early witness."
     },
     {
       "endpoints": [
@@ -14520,7 +14599,9 @@
           "an5.34#8.1"
         ]
       ],
-      "status": "mention_only"
+      "status": "mention_only",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "Later carrier/mention; exact verse or formula locator inspected, not independent early witness."
     },
     {
       "endpoints": [
@@ -14539,7 +14620,9 @@
           "an5.39"
         ]
       ],
-      "status": "mention_only"
+      "status": "mention_only",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "Later Kathāvatthu lead; exact primary-corpus locator unresolved; no reliance."
     },
     {
       "endpoints": [
@@ -15112,7 +15195,10 @@
           "an3.48"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an3.48: three qualities instead of five, tree simile and shared verses; an5.40: five qualities growing through example of householder, Himalayas/tree simile",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -16651,7 +16737,10 @@
           "an5.31"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.31: Sumanā compares equal confidence, virtue and wisdom; difference in support but not liberation; ea17.8: waxing/waning, five qualities; distinct verse about greed, hate and delusion; no Sumanā dialogue",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -16670,7 +16759,10 @@
           "an5.31"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.31: Sumanā compares equal confidence, virtue and wisdom; difference in support but not liberation; ma148: T I 660a17–b21 lunar and rain similes in longer dialogue; no equal-liberation episode",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -16689,7 +16781,10 @@
           "an5.31"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.31: Sumanā compares equal confidence, virtue and wisdom; difference in support but not liberation; sa-2.260: T II 465b07–c04 lunar growth/decline and close closing verse; different prose",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -16708,7 +16803,10 @@
           "an5.31"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.31: Sumanā compares equal confidence, virtue and wisdom; difference in support but not liberation; sa94: T II 25c03–26a04 moon simile, close moon/stars verse; different prose",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -16727,7 +16825,10 @@
           "an5.32#3.1-#11.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.32#3.1-#11.1: Cundī’s five foremost objects/qualities and verses; sa902-904: T II 225c22–226a06; abbreviated related Buddha, dispassion, Saṅgha and noble-virtue records",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -16742,7 +16843,10 @@
           "sn45.139#1.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.32#3.1-#11.1: Cundī’s five foremost objects/qualities and verses; sn45.139#1.1: foremost Buddha illustration of heedfulness, not complete discourse",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -16761,7 +16865,10 @@
           "an5.34"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.34: Sīha’s four visible effects and fifth future effect; distinguishes knowledge from confidence; an7.57: six present effects and one future; same distinction of knowledge and confidence, question-and-answer format",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -16780,7 +16887,10 @@
           "an5.34"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.34: Sīha’s four visible effects and fifth future effect; distinguishes knowledge from confidence; ea32.10: T II 680c19–681a28; differing benefits, joy/samādhi/four truths explicit",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -16799,7 +16909,9 @@
           "an5.34"
         ]
       ],
-      "status": "open"
+      "status": "open",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "Bibliographic locator: Pauly 1959, Journal Asiatique 247 p.240; pinned file absent, readable edition not acquired, keep open. https://mail.dhammatalks.net/suttacentral/sc2016/sc/an5.34.html"
     },
     {
       "endpoints": [
@@ -16818,7 +16930,10 @@
           "an5.36#4.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.36#4.1: merit as support in another world, shared stanza half only; g3dhp41-50#sc49: Gāndhārī Dharmapada fragment 3, 49/Falk42, preserved shared second half",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -16837,7 +16952,10 @@
           "an5.36#4.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.36#4.1: merit as support in another world, shared stanza half only; ja450#4.1: shared second half on merit as support in another world; different first half",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -16856,7 +16974,10 @@
           "an5.36#4.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.36#4.1: merit as support in another world, shared stanza half only; sn1.32#5.1: shared second half on merit as support in another world; different first half",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -16875,7 +16996,10 @@
           "an5.36#4.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.36#4.1: merit as support in another world, shared stanza half only; sn1.43#3.1: shared second half on merit as support in another world; different first half",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -16894,7 +17018,10 @@
           "an5.36#4.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.36#4.1: merit as support in another world, shared stanza half only; sn2.23#4.1: shared second half on merit as support in another world; different first half",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -16913,7 +17040,10 @@
           "an5.36#4.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.36#4.1: merit as support in another world, shared stanza half only; sn3.20#8.1: shared second half on merit as support in another world; different first half",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -16932,7 +17062,10 @@
           "an5.36#4.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.36#4.1: merit as support in another world, shared stanza half only; sn3.22#5.1: shared second half on merit as support in another world; different first half",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -16951,7 +17084,10 @@
           "an5.36#4.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.36#4.1: merit as support in another world, shared stanza half only; sn3.4#6.1: shared second half on merit as support in another world; different first half",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -16970,7 +17106,10 @@
           "an5.36#4.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.36#4.1: merit as support in another world, shared stanza half only; t210.24#vgns24.11: T IV 567c27–28 concerns restraining the unwholesome; not matching indexed stanza",
+      "assessed_scope": "indexed_locus_not_matching"
     },
     {
       "endpoints": [
@@ -16989,7 +17128,10 @@
           "an5.36#4.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.36#4.1: merit as support in another world, shared stanza half only; t212.6#vgns6.19: T IV 654a11–12 restraining the unwholesome; not matching indexed stanza",
+      "assessed_scope": "indexed_locus_not_matching"
     },
     {
       "endpoints": [
@@ -17008,7 +17150,10 @@
           "an5.36#4.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.36#4.1: merit as support in another world, shared stanza half only; t213.5#vgns5.20: T IV 780b03–04 restraining the unwholesome; not matching indexed stanza",
+      "assessed_scope": "indexed_locus_not_matching"
     },
     {
       "endpoints": [
@@ -17027,7 +17172,10 @@
           "an5.36#4.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.36#4.1: merit as support in another world, shared stanza half only; uv-kg5#vuv141: Tibetan Udānavarga 5.22 (vuv141); closely shared second half",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -17046,7 +17194,10 @@
           "an5.36#4.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.36#4.1: merit as support in another world, shared stanza half only; uv5#uv5.22: Sanskrit Udānavarga 5.22; shared final half",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -17065,7 +17216,10 @@
           "an5.36#4.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md",
+      "note": "an5.36#4.1: merit as support in another world, shared stanza half only; uvs5#uvs5.21: fragmentary Sanskrit fol.9r5–v1, damaged middle; partial phrase",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -20767,7 +20921,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.31_variant-pli-ms.json",
         "sha256": "3aa4f63e7cfcd36219d2c83599c074036c1280a1de6307e8cde61893cfe79538",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.31:13.3": [
@@ -20775,7 +20930,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.31_variant-pli-ms.json",
         "sha256": "2f714e58afb8c81739e57869374b714229ad0b7bf7cd4246bc544b04b9d9bd85",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.31:2.4": [
@@ -20783,7 +20939,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.31_variant-pli-ms.json",
         "sha256": "87240afc6a5c12102b643827ebd55ef509ac8db50ced8d007a9feb372cd7bfbb",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.31:6.2": [
@@ -20791,7 +20948,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.31_variant-pli-ms.json",
         "sha256": "b4ed4d9a71131516e8f32034a2c0c28e99512bdc2beee9dfd1633198557cc599",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.31:8.2": [
@@ -20799,7 +20957,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.31_variant-pli-ms.json",
         "sha256": "42c5f80b8d567b257f281557a68f2e1fc794800f6d6f2cf093144754327ff12b",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.32:5.1": [
@@ -20807,7 +20966,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.32_variant-pli-ms.json",
         "sha256": "a7198b4633af55adf9cf5a888d6896e4c58f91622f62d68f66e31dd13c4556f5",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.32:7.1": [
@@ -20815,7 +20975,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.32_variant-pli-ms.json",
         "sha256": "ce33fa7711bbb8b10ffe9575ee338273cb0af70cb0b84c0bec5a62b7448fa418",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.33:10.2": [
@@ -20823,7 +20984,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.33_variant-pli-ms.json",
         "sha256": "9b8bd1f1c81166d242e9e9bf528567c7c0c00f1351e5e54e787ec793650fb3e6",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.33:11.1": [
@@ -20831,7 +20993,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.33_variant-pli-ms.json",
         "sha256": "177a16d3ce1c6a6f9f282521f5c494bb6051d007da74d65c42df44b4d43d8bdd",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.33:11.3": [
@@ -20839,7 +21002,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.33_variant-pli-ms.json",
         "sha256": "e367a925669dceecbd2e9009127c5274c1ec50219981b3b690731bccb35b78f1",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.33:4.3": [
@@ -20847,7 +21011,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.33_variant-pli-ms.json",
         "sha256": "df5751bb61ed62b446641221929ddacdf3094805f4e79ad4993cce123dcb5921",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.33:5.2": [
@@ -20855,7 +21020,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.33_variant-pli-ms.json",
         "sha256": "254f188f1e2f025284321a5290e88351082e2be9f03efcda66d8b89a1862e32d",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.33:7.2": [
@@ -20863,7 +21029,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.33_variant-pli-ms.json",
         "sha256": "dc5cec84249432c03ebe8ce8b0239fd3f16b05257511cd628f04f923e10c0652",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.33:8.2": [
@@ -20871,7 +21038,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.33_variant-pli-ms.json",
         "sha256": "76d39f47f8e4789346bd749ded9b68cb77b6992ce0cbd9c423a9f0a5e3ffa839",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.34:10.1": [
@@ -20879,7 +21047,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.34_variant-pli-ms.json",
         "sha256": "f316979028cd715339cf3fa73fa137a6e56e4a4ec62aee508c79e556ad047dcc",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.34:10.2": [
@@ -20887,7 +21056,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.34_variant-pli-ms.json",
         "sha256": "0b5a8bdb5453da737dc1a2d8f8b00f3a4b26a5d5604e17aae36f3bf1e7da6bc6",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.34:10.6": [
@@ -20895,7 +21065,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.34_variant-pli-ms.json",
         "sha256": "a74a0ecee94c7464fa16d7d945612b1e8d0be9bb18d4f1e963e763c12cdf7d25",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.34:5.1": [
@@ -20903,7 +21074,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.34_variant-pli-ms.json",
         "sha256": "221a9a24afeba9123d2db5b7c3537ac3ad4fb2b3b40a1571e990401e65ae9008",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.34:6.2": [
@@ -20911,7 +21083,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.34_variant-pli-ms.json",
         "sha256": "4da42184373e7be2541e3a1237424d993faefb40f83b7dafe827a321ad9da177",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.34:8.2": [
@@ -20919,7 +21092,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.34_variant-pli-ms.json",
         "sha256": "03a19a86d7504ef4ab17587b87de243964dd27b8b32deae03cbfbdcc367a6ad9",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.34:9.4": [
@@ -20927,7 +21101,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.34_variant-pli-ms.json",
         "sha256": "40325fd3befa726142ddd3b98da70f52e350ca23c58c593254832ca73d62cb98",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.35:1.6": [
@@ -20935,7 +21110,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.35_variant-pli-ms.json",
         "sha256": "b62d1010552a69f88772113ebda6d19529e2e7d8f3d0e9878a1a0d37b0f01bfd",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.35:2.3": [
@@ -20943,7 +21119,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.35_variant-pli-ms.json",
         "sha256": "c430f7353e0e90aae83acc123ea0d56d28377e78f4abf32f74dca79736798f01",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.36:3.5": [
@@ -20951,7 +21128,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.36_variant-pli-ms.json",
         "sha256": "120c718f3b6da2e3a9a3ba173e915414255f1a1410bde4c4e20007eee2199c70",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.37:1.3": [
@@ -20959,7 +21137,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.37_variant-pli-ms.json",
         "sha256": "10d7a605ff2001cb4f941d14eaf0729f1bb208412c26dc21218f2ce4722f76e9",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.37:3.2": [
@@ -20967,7 +21146,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.37_variant-pli-ms.json",
         "sha256": "911aba92482250c48069df4cb0bc567e3585ada35ebcbb1031dae02af1b882db",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.38:3.1": [
@@ -20975,7 +21155,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.38_variant-pli-ms.json",
         "sha256": "3708c44a5348bbe77f9b8f9c5f69446e594550625c98d69ddce280e9181cd898",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.38:3.2": [
@@ -20983,7 +21164,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.38_variant-pli-ms.json",
         "sha256": "6f06625516d1f36260076ed50633cd0fa2592fad4de963dced333581c1525b2e",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.38:4.3": [
@@ -20991,7 +21173,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.38_variant-pli-ms.json",
         "sha256": "d241329e0b4aacb422dc1400ae339d1038e9bf1e033cb2d6b5787880610ee125",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.40:0.3": [
@@ -20999,7 +21182,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.40_variant-pli-ms.json",
         "sha256": "e929201b25ba65a321ef7e6a5dec5b8bd79a54a268a99d8869d562e743b390d9",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.40:3.2": [
@@ -21007,7 +21191,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.40_variant-pli-ms.json",
         "sha256": "a09293d42dca02170c2fff044ff2ede5ff463a6d4c92e82bdc0173ccb0fd4d62",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.40:5.2": [
@@ -21015,7 +21200,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.40_variant-pli-ms.json",
         "sha256": "be464163998adeae81cba06325b7f9992899d48675b76a598ec02cb1e8a5212b",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.41:0.3": [
@@ -22498,6 +22684,96 @@
       "note": "Previously reviewed, prīti/prasrabdhiḥ only, preceding restored prāmodyam.",
       "source": "/ethical-purification-to-jhana-research.html",
       "review_source": "_maintainers/anguttara/an5-conditions-20261231.md"
+    },
+    {
+      "seed": "an5.31",
+      "witness": "mn90:12.4–14",
+      "note": "Same liberation distinction among classes, not Sumanā dialogue",
+      "source": "https://suttacentral.net/mn90/pli/ms#12.4",
+      "status": "context_read",
+      "method": "Pinned corpus lexical discovery or EBS earlier bounded review",
+      "assessment": "section",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md"
+    },
+    {
+      "seed": "an5.31",
+      "witness": "an4.87:5–6",
+      "note": "Requisites and pleasant companionship shared; adds health, jhāna and liberation",
+      "source": "https://suttacentral.net/an4.87/pli/ms#5.1",
+      "status": "context_read",
+      "method": "Pinned corpus lexical discovery or EBS earlier bounded review",
+      "assessment": "section",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md"
+    },
+    {
+      "seed": "an5.31",
+      "witness": "an5.104:2–3",
+      "note": "Requisites and pleasant companionship shared, not giving dialogue",
+      "source": "https://suttacentral.net/an5.104/pli/ms#2.1",
+      "status": "context_read",
+      "method": "Pinned corpus lexical discovery or EBS earlier bounded review",
+      "assessment": "section",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md"
+    },
+    {
+      "seed": "an5.33",
+      "witness": "an8.49",
+      "note": "Shared duties; four worldly and four future qualities",
+      "source": "https://suttacentral.net/an8.49/pli/ms",
+      "status": "context_read",
+      "method": "Pinned corpus lexical discovery or EBS earlier bounded review",
+      "assessment": "section",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md"
+    },
+    {
+      "seed": "an5.33",
+      "witness": "an8.50",
+      "note": "Abbreviated related list",
+      "source": "https://suttacentral.net/an8.50/pli/ms",
+      "status": "context_read",
+      "method": "Pinned corpus lexical discovery or EBS earlier bounded review",
+      "assessment": "section",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md"
+    },
+    {
+      "seed": "an5.39",
+      "witness": "dn31:28",
+      "note": "Same five child duties, plus reciprocal duties of parents",
+      "source": "https://suttacentral.net/dn31/pli/ms#28.1",
+      "status": "context_read",
+      "method": "Pinned corpus lexical discovery or EBS earlier bounded review",
+      "assessment": "section",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md"
+    },
+    {
+      "seed": "an5.35",
+      "witness": "an5.38:7",
+      "note": "Identical closing verse; teaching and realization, context differs",
+      "source": "https://suttacentral.net/an5.38/pli/ms#7.1",
+      "status": "context_read",
+      "method": "Pinned corpus lexical discovery or EBS earlier bounded review",
+      "assessment": "section",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md"
+    },
+    {
+      "seed": "an5.38",
+      "witness": "an7.57:2–6",
+      "note": "Shared priority accorded to generous/confident person in compassion, visits, receiving, and teaching",
+      "source": "https://suttacentral.net/an7.57/pli/ms#2.1",
+      "status": "context_read",
+      "method": "Pinned corpus lexical discovery or EBS earlier bounded review",
+      "assessment": "section",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md"
+    },
+    {
+      "seed": "an5.32",
+      "witness": "toh305:1.2–5",
+      "note": "EBS prior review of published English translation only; three foremost objects, excellent rebirth; original Tibetan collation open.",
+      "source": "/study/nibbana/tibetan.html#NIB-392",
+      "status": "reviewed_reused",
+      "method": "Pinned corpus lexical discovery or EBS earlier bounded review",
+      "assessment": "section_translation_only",
+      "review_source": "_maintainers/anguttara/an5-generosity-20261231.md"
     }
   ],
   "prior_citation_leads": {
@@ -23835,11 +24111,13 @@
     "Complete independent multilingual lexical and thematic discovery, further editions, fragment and apparatus checks remain open.",
     "AN5.26 Pāli DN33/DN34 sections are not full independent discourse reviews; further Āgama, Sanskrit and Tibetan counterparts need contextual review.",
     "T1536.6 later carrier is not independent EBT; explanatory material after the five-base passage not reviewed.",
-    "AN 5.21–30: all pinned direct/reverse groups adjudicated; further independent discovery and manuscript apparatus remain open. SHT V 1108 read in printed edition, not manuscript autopsy."
+    "AN 5.21–30: all pinned direct/reverse groups adjudicated; further independent discovery and manuscript apparatus remain open. SHT V 1108 read in printed edition, not manuscript autopsy.",
+    "AN 5.31–40: SF 130 (Pauly 1959 p.240) exact source not acquired; Toh 305 translation-only reuse, original collation open. Three indexed Chinese verse loci for AN5.36 do not match exact stanza; broader discovery and manuscript apparatus remain open. No whole-discourse parallel indexed for AN 5.33, 35, 38, 39 apart from later mention; do not conclude absence."
   ],
   "pilot_review": "_maintainers/anguttara/an5-pilot-20261230.md",
   "batch_reviews": [
     "_maintainers/anguttara/an5-powers-20261230.md",
-    "_maintainers/anguttara/an5-conditions-20261231.md"
+    "_maintainers/anguttara/an5-conditions-20261231.md",
+    "_maintainers/anguttara/an5-generosity-20261231.md"
   ]
 }
