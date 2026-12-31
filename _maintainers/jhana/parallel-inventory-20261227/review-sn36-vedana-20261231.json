@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-31",
+  "scope": "Frozen parallel-10.json: SN 36.11, 36.15, 36.17, 36.19",
+  "status": "partial",
+  "method": "Read all bounded Pāli and Chinese discourse files at frozen pins; compare each catalogue relation with its actual textual scope. Do not equate catalogue relation with coextensive contents or claim independent specialist review.",
+  "sources": {
+    "sn36.11": {
+      "repo": "suttacentral/bilara-data",
+      "ref": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/sn/sn36/sn36.11_root-pli-ms.json",
+      "sha": "ceb2e0f6e878511a4537d3a336be469243ef1446",
+      "scope": "entire bounded discourse, original language"
+    },
+    "sn36.15": {
+      "repo": "suttacentral/bilara-data",
+      "ref": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/sn/sn36/sn36.15_root-pli-ms.json",
+      "sha": "e45de24a66686d795d0eebd8f1ece80182d24c1e",
+      "scope": "entire bounded discourse, original language"
+    },
+    "sn36.17": {
+      "repo": "suttacentral/bilara-data",
+      "ref": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/sn/sn36/sn36.17_root-pli-ms.json",
+      "sha": "b9fef601a4c549e9b2befd61781017349df1416b",
+      "scope": "entire bounded discourse, original language"
+    },
+    "sn36.19": {
+      "repo": "suttacentral/bilara-data",
+      "ref": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/sn/sn36/sn36.19_root-pli-ms.json",
+      "sha": "f05cbf2c3b394cd98f2d287a8a8417ea127cb7f4",
+      "scope": "entire bounded discourse, original language"
+    },
+    "sa473": {
+      "repo": "suttacentral/sc-data",
+      "ref": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "path": "html_text/lzh/sutta/sa/sa401-500/sa473.html",
+      "sha": "bbd2280e994026e8980c0adafb61f1b9a3a472e4",
+      "scope": "entire bounded discourse, original language"
+    },
+    "sa474": {
+      "repo": "suttacentral/sc-data",
+      "ref": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "path": "html_text/lzh/sutta/sa/sa401-500/sa474.html",
+      "sha": "90668a8b639cc0016f212ebb642deb810a4cefcf",
+      "scope": "entire bounded discourse, original language"
+    },
+    "sa476": {
+      "repo": "suttacentral/sc-data",
+      "ref": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "path": "html_text/lzh/sutta/sa/sa401-500/sa476.html",
+      "sha": "31447d170e3342d8caa3bad9dd2d7db344feb642",
+      "scope": "entire bounded discourse, original language"
+    },
+    "sa485": {
+      "repo": "suttacentral/sc-data",
+      "ref": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "path": "html_text/lzh/sutta/sa/sa401-500/sa485.html",
+      "sha": "1297c1ed93f394767d83a06ce73992fe0ec70d2c",
+      "scope": "entire bounded discourse, original language"
+    }
+  },
+  "rows": [
+    {
+      "base": "sn36.11",
+      "witness": "sa473",
+      "relations": [
+        "full"
+      ],
+      "status": "original-language-reviewed",
+      "finding": "T II 121a09–17: change and conditioned impermanence explain all feeling counted as dukkha; verse connects wisdom regarding feeling to ending influxes; no numbered attainment sequence. Related to SN 36.15/17 only on overlapping subject; no equivalent seven-question scheme here."
+    },
+    {
+      "base": "sn36.11",
+      "witness": "sa474",
+      "relations": [
+        "full"
+      ],
+      "status": "original-language-reviewed",
+      "finding": "T II 121a19–b25: adds progressive cessation and stilling as explanatory grounds, not just as separate continuation. Two ninefold lists include the formless attainments and cessation of perception and feeling; release from desire, aversion and delusion follows separately as unsurpassed stilling, not within the nine. SN 36.11 gives progressive lists after the impermanence explanation; its six stillings include final root-ending, as does SN 36.17. SN 36.15 final series explicitly resumes through formless attainments. No claim of deliberately suspending breathing or eradication of latent tendencies in ordinary jhāna."
+    },
+    {
+      "base": "sn36.15",
+      "witness": "sa473",
+      "relations": [
+        "resembling"
+      ],
+      "status": "original-language-reviewed",
+      "finding": "T II 121a09–17: change and conditioned impermanence explain all feeling counted as dukkha; verse connects wisdom regarding feeling to ending influxes; no numbered attainment sequence. Related to SN 36.15/17 only on overlapping subject; no equivalent seven-question scheme here."
+    },
+    {
+      "base": "sn36.15",
+      "witness": "sa474",
+      "relations": [
+        "resembling"
+      ],
+      "status": "original-language-reviewed",
+      "finding": "T II 121a19–b25: adds progressive cessation and stilling as explanatory grounds, not just as separate continuation. Two ninefold lists include the formless attainments and cessation of perception and feeling; release from desire, aversion and delusion follows separately as unsurpassed stilling, not within the nine. SN 36.11 gives progressive lists after the impermanence explanation; its six stillings include final root-ending, as does SN 36.17. SN 36.15 final series explicitly resumes through formless attainments. No claim of deliberately suspending breathing or eradication of latent tendencies in ordinary jhāna."
+    },
+    {
+      "base": "sn36.15",
+      "witness": "sa476",
+      "relations": [
+        "resembling"
+      ],
+      "status": "original-language-reviewed",
+      "finding": "T II 121c14–28: solitary meditative reflection (禪思), eight questions including paths to origin and cessation. Three tones; origin/cessation via contact; path to origin via delighting, praising, becoming attached and holding firmly to feeling; path to cessation the opposite (negative scope read over the coordinated expressions); gratification pleasure and joy, drawback liability to change, escape abandoning desire/lust. SN 36.15/17 retain seven questions, explicitly noble eightfold path to cessation and dukkha among drawbacks. SĀ 476 contains no numbered dhyāna, no attainment-cessation list, no explicit eightfold-path formula, no separate explicit dukkha term in the drawback clause. Conditional events and appropriative response are distinguishable; no instruction immediately to end felt experience."
+    },
+    {
+      "base": "sn36.17",
+      "witness": "sa473",
+      "relations": [
+        "resembling"
+      ],
+      "status": "original-language-reviewed",
+      "finding": "T II 121a09–17: change and conditioned impermanence explain all feeling counted as dukkha; verse connects wisdom regarding feeling to ending influxes; no numbered attainment sequence. Related to SN 36.15/17 only on overlapping subject; no equivalent seven-question scheme here."
+    },
+    {
+      "base": "sn36.17",
+      "witness": "sa474",
+      "relations": [
+        "resembling"
+      ],
+      "status": "original-language-reviewed",
+      "finding": "T II 121a19–b25: adds progressive cessation and stilling as explanatory grounds, not just as separate continuation. Two ninefold lists include the formless attainments and cessation of perception and feeling; release from desire, aversion and delusion follows separately as unsurpassed stilling, not within the nine. SN 36.11 gives progressive lists after the impermanence explanation; its six stillings include final root-ending, as does SN 36.17. SN 36.15 final series explicitly resumes through formless attainments. No claim of deliberately suspending breathing or eradication of latent tendencies in ordinary jhāna."
+    },
+    {
+      "base": "sn36.17",
+      "witness": "sa476",
+      "relations": [
+        "resembling"
+      ],
+      "status": "original-language-reviewed",
+      "finding": "T II 121c14–28: solitary meditative reflection (禪思), eight questions including paths to origin and cessation. Three tones; origin/cessation via contact; path to origin via delighting, praising, becoming attached and holding firmly to feeling; path to cessation the opposite (negative scope read over the coordinated expressions); gratification pleasure and joy, drawback liability to change, escape abandoning desire/lust. SN 36.15/17 retain seven questions, explicitly noble eightfold path to cessation and dukkha among drawbacks. SĀ 476 contains no numbered dhyāna, no attainment-cessation list, no explicit eightfold-path formula, no separate explicit dukkha term in the drawback clause. Conditional events and appropriative response are distinguishable; no instruction immediately to end felt experience."
+    },
+    {
+      "base": "sn36.19",
+      "witness": "sa485",
+      "relations": [
+        "resembling"
+      ],
+      "status": "original-language-reviewed",
+      "finding": "T II 123c21–124b17: interlocutor Bimbisāra rather than carpenter; counts 1, 2 (bodily/mental), 3, 4 (desire/form/formless/unbound), 5, 6, 18, 36, 108 and countless; SN 36.19 counts 2, 3, 5, 6, 18, 36, 108. Both use adaptable classifications to avoid disputes; SĀ 485 explicitly contrasts sensual and non-sensual feelings, begins first and second dhyāna before abbreviation, concludes comparative happiness of cessation and four named kinds of happiness (renunciation, seclusion, cessation, awakening). SN 36.19 §16 explicitly refuses to restrict happiness to pleasant feeling. Prior EBS Sukha and Vedanā already cover these findings; no duplicate public entry."
+    },
+    {
+      "base": "sn36.19",
+      "witness": "sht-sutta12",
+      "relations": [
+        "full"
+      ],
+      "edition": "SHT II 51a pp. 9–10; cf. SHT IX p. 370",
+      "status": "edition-identified-original-not-reviewed"
+    },
+    {
+      "base": "sn36.19",
+      "witness": "sht-sutta79",
+      "relations": [
+        "full"
+      ],
+      "edition": "SHT VIII 1863 p. 54",
+      "status": "edition-identified-original-not-reviewed"
+    }
+  ],
+  "additional_bibliographic_candidates": [
+    {
+      "witness": "SHT VIII 1884",
+      "locus": "p. 73, Va–b",
+      "status": "not reviewed; additional candidate identified in Anālayo 2011 p. 335 n.129"
+    },
+    {
+      "witness": "D 4094 / Q 5595",
+      "locus": "nyu 4b7 / thu 36a7 ff.",
+      "status": "not newly reviewed in this round; Anālayo 2011 p. 336 n.134 identifies the feeling enumeration; pinned Derge file path returned 404; retain separate bounded quotation for verification"
+    }
+  ],
+  "bibliography": [
+    {
+      "title": "Anālayo, A Comparative Study of the Majjhima-nikāya (2011), pp. 335–339, nn. 129, 133–134, 143, 146",
+      "status": "consulted supplied volume 1; secondary report and edition loci, not source transcription verification"
+    },
+    {
+      "url": "https://dhammatalks.net/suttacentral/sc2016/sc/sn36.19.html",
+      "status": "consulted; catalogue only; IDs SHT 12 = 51a, SHT 79 = 1863"
+    }
+  ],
+  "propagation": [
+    "study/jhana/index.html",
+    "ethical-purification-to-jhana-research.html",
+    "ethical-purification-to-jhana.html",
+    "study/vedana/index.html",
+    "study/satipatthana/index.html",
+    "study/passaddhi/index.html"
+  ],
+  "limits": "Nine catalogue relationships reviewed across eight bounded originals. Two SHT rows have bibliographic locators only; the two extra candidates are not counted as reviewed. Frozen input preserved; do not certify complete family or global inventory."
+}
