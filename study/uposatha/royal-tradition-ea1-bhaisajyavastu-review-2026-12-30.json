@@ -1,0 +1,137 @@
+{
+  "schema": "ebs.uposatha.royal-tradition-review.v1",
+  "concept": "uposatha",
+  "date": "2026-12-30",
+  "status": "bounded-original-passage-review-checkpoint",
+  "overall_coverage": "partial",
+  "heading": {
+    "en": "The royal narrative in the Ekottarika introduction and the Bhaiṣajyavastu",
+    "sv": "Den kungliga berättelsen i Ekottarika-āgamas inledning och Bhaiṣajyavastu"
+  },
+  "retrieval": {
+    "ebs_inventory_revision": "4f88e6cc10f2157f91159a4ecaf9528322cd0d70",
+    "ebs_first": [
+      "study/uposatha/ea50-4-royal-observance-review-2026-12-30.json",
+      "_research-memory/primary-sources.json",
+      "study/uposatha/context-reviews.json",
+      "scripts/concept-reviews.json",
+      "study/uposatha/mahagovinda-review-2026-12-29.json",
+      "PR #25 current head 0fa4c4e36fd1be693571be01a8ba88bb0785759f"
+    ],
+    "gap": "Anālayo's MN 83 comparison identifies EĀ 1 and the royal Bhaiṣajyavastu passages. The EBS review branch has 75 contexts but no original-context record for these passages; the existing Bhaiṣajyavastu review concerns Mahāgovinda, not Mahādeva and Nimi. Retrieve the exact SC-data and previously used Degé pins; a targeted GRETIL lookup was necessary because the exact Sanskrit passage was not located in the EBS source registry or SC-data search. Previous MN83/MĀ67/EĀ50.4 results reused, not reread in full. Anālayo 2011 vol. 1 pp. 466–467, 473–474 and notes 130, 132, 136, 164–168 are prior secondary leads, not counted as primary reviews."
+  },
+  "sources": [
+    {
+      "id": "ea1.1",
+      "language": "lzh",
+      "edition": "Taishō T II no. 125; collection introduction",
+      "repo": "suttacentral/sc-data",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "path": "html_text/lzh/sutta/ea/ea1/ea1.1.html",
+      "blob": "16bf14db833cb909c2397d103ab40028ad71aaf1",
+      "scope": "Read the entire relevant narrative T II 551b27–552b04, preceding transmission frame 551b20–26 and following recitation context 552b05–14; not a new whole-introduction review. The sc-data file covers the preface and introduction to 552c08.",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea1/ea1.1.html",
+      "original_locator": "https://suttacentral.net/ea1.1/lzh/taisho#t0551b27"
+    },
+    {
+      "id": "bhaisajyavastu-dege-royal",
+      "language": "xct",
+      "edition": "Degé Kangyur D 1, normalized Esukhia electronic edition",
+      "repo": "Esukhia/derge-kangyur",
+      "revision": "a582cf471b7c85a101035071078032f106a8e536",
+      "path": "text/002_འདུལ་བ།_ཁ.txt",
+      "blob": "4be6c8a2f8a6e8e2066db45849e0573e16bea3b3",
+      "scope": "Direct complete local narrative reading Kha 52b.7 (departure for Mithilā) through 56b.6 (closing exhortation); checked 56b.7 for next narrative boundary. Lines 823–886; not a reading of the whole Bhaiṣajyavastu or an independent manuscript collation.",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/002_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BC%8D_%E0%BD%81.txt#L823-L886"
+    },
+    {
+      "id": "bhaisajyavastu-gretil-royal",
+      "language": "san",
+      "edition": "GRETIL Bhaiṣajyavastu, Klaus Wille input based on Dutt first edition (1947), with specified corrections and re-edited portions; MSV I pp. 111–114, folio 171v1 = GBM 6.1011 marker in Nimi passage",
+      "scope": "Read both contiguous royal entries in full, GRETIL lines 631–670, including adjoining boundary and edition header (lines 28–58). Online digital edition, consulted 2026-12-30; no claim to a checksum-pinned file or independent 1947/1984 printed edition or manuscript verification.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhaiSajyavastu.htm"
+    }
+  ],
+  "findings": [
+    {
+      "id": "ea1.1-transmission-frame",
+      "evidence_level": "explicit",
+      "refs": [
+        "T II 551b20–552b04"
+      ],
+      "en": "Ānanda explains to Kāśyapa why he entrusts the Ekottarika collection to Uttara, using the royal tale as a precedent. The king Mahādeva sees grey hair as a divine messenger, hands rule to his eldest crown prince 長壽, instructs him to govern according to Dhamma, goes forth in three robes, cultivates the four immeasurables (the text lists 慈、悲、喜、護), and is reborn in a Brahmā realm. His successor maintains the rule; the text explicitly identifies Uttara with the former wheel-turning successor. This is not a Nimi episode or a list of lay observance days.",
+      "sv": "Ānanda förklarar för Kāśyapa varför han anförtror Ekottarika-samlingen åt Uttara och använder den kungliga berättelsen som förebild. Mahādeva ser grått hår som en gudomlig budbärare, överlåter styret till sin äldste kronprins 長壽 och uppmanar honom att styra enligt Dhamma. Han går ut i hemlöshet i tre dräkter, utvecklar de fyra omätliga sinneshållningarna (慈、悲、喜、護) och återföds i en Brahmāvärld. Efterträdaren bevarar styret; texten identifierar uttryckligen Uttara med den tidigare hjulvridande efterträdaren. Detta är inte en Nimi-episod eller en förteckning över lekmännens observansdagar.",
+      "limits": "No explicit uposatha/齋, eight-precept formula or calendar days in the reviewed royal narrative. Treat as partial narrative reception and evidence for the liberation/tradition theme, not a counted new Uposatha attestation."
+    },
+    {
+      "id": "ea1.1-liberation",
+      "evidence_level": "explicit",
+      "refs": [
+        "T II 552a23–552b04"
+      ],
+      "original": "雖受梵天福報，猶不至究竟；如來善業，乃名究竟安隱之處，快樂無極，天、人所敬，必得涅槃。",
+      "en": "In the introduction's framing Ānanda, not the Buddha speaking directly to the contemporary assembly, distinguishes the former king's Brahmā reward from ultimate security and nirvāṇa, and admonishes Uttara to preserve the collection without omissions. It does not enumerate the eightfold path in this local conclusion.",
+      "sv": "I inledningens ram är det Ānanda, inte Buddhan som talar direkt till den samtida församlingen, som skiljer den tidigare kungens belöning i Brahmāvärlden från den slutliga tryggheten och nirvāṇa, och uppmanar Uttara att bevara samlingen utan luckor. Den åttafaldiga vägen räknas inte upp i denna lokala avslutning.",
+      "limits": "This frame is part of the received collection introduction. Its narrative claims cannot independently establish transmission history or the earliest wording."
+    },
+    {
+      "id": "bhaisajyavastu-dege-observance",
+      "evidence_level": "explicit",
+      "refs": [
+        "D 1 Kha 54b.2–5; digital lines 850–853"
+      ],
+      "original": "བསོད་ནམས་དག་བྱེད་ཅིང་བསྙེན་གནས་ལ་གནས་ཏེ་ཚུལ་ཁྲིམས་ཡང་དག་པར་བླངས་ནས་འདུག་གོ།",
+      "en": "Nimi (Tibetan mu khyud) practises Dharma with the queen(s), princes, ministers, and other groups including villagers and country people. The passage explicitly says he gives, makes merit, dwells in observance (bsnyen gnas la gnas te) and duly undertakes ethical discipline. Śakra repeats this in praise. This supports a socially shared observance alongside generosity, not just solitary practice.",
+      "sv": "Nimi (tibetanska mu khyud) utövar Dhamma tillsammans med drottningen eller drottningarna, prinsarna, ministrarna och andra grupper, bland annat bybor och människor på landsbygden. Passagen säger uttryckligen att han ger, gör meriterande handlingar, håller observans (bsnyen gnas la gnas te) och vederbörligen åtar sig etisk disciplin. Śakra upprepar detta i sitt lovprisande. Detta stöder en gemensam observans jämsides med givmildhet, inte enbart enskild utövning.",
+      "limits": "No specific observance days or eight factors are stated in this local narrative. No exact social-group reconstruction of khrom gyi ru pa is attempted. Do not equate the Tibetan phrasing with EĀ 50.4's express royal command or infer universal compulsion."
+    },
+    {
+      "id": "bhaisajyavastu-dege-narrative-contrast",
+      "evidence_level": "comparison",
+      "refs": [
+        "D 1 Kha 53a.6–54a.6, 55b.4–56b.6; digital lines 830–846, 868–886"
+      ],
+      "en": "The seven treasures are listed at 53a.6–53b.1, without a fifteenth-day wheel-appearance episode. Nimi sees both wholesome and unwholesome karmic results and likens borrowed heavenly pleasures to borrowed goods and a chariot; he intends to return and do more good. The text passes directly from the verse to the Buddha's identification as Mahādeva, without recounting Nimi's subsequent grey hair, renunciation, brahmavihāras or Brahmā rebirth. The Buddha says that at that earlier time he was still subject to greed, hatred and delusion, and not liberated from birth, ageing, illness, death and suffering. Now he is free; his present good path is explicitly the noble eightfold path, which Ānanda is to preserve. The text thus agrees with MN 83 and MĀ 67 in the liberation boundary, but does not state their exact narrative outcome.",
+      "sv": "De sju skatterna räknas upp vid 53a.6–53b.1 utan en berättelse om hjulets framträdande på den femtonde dagen. Nimi ser resultat av såväl skickliga som oskickliga handlingar och liknar lånade himmelska njutningar vid lånade ägodelar och en vagn; han avser att återvända och göra mer gott. Texten övergår direkt från versen till Buddhans identifiering med Mahādeva, utan att återge Nimis senare grå hår, utträde i hemlöshet, brahmavihāra eller återfödelse i Brahmāvärlden. Buddhan säger att han vid den tidigare tidpunkten fortfarande var föremål för begär, illvilja och okunnighet och inte befriad från födelse, åldrande, sjukdom, död och lidande. Nu är han fri; den nuvarande goda vägen är uttryckligen den ädla åttafaldiga vägen, som Ānanda ska bevara. Texten överensstämmer därmed med MN 83 och MĀ 67 i fråga om befrielsens gräns men anger inte deras exakta berättelseresultat.",
+      "limits": "No new Toh or full-discourse record; the earlier and present paths are distinguished, not an assertion that observance or generosity can never support release."
+    },
+    {
+      "id": "bhaisajyavastu-san-cross-reference",
+      "evidence_level": "explicit",
+      "refs": [
+        "GRETIL MSV I pp. 111–112, lines 631–646"
+      ],
+      "original": [
+        "vistareṇa mahādevasūtre madhyamāgame rājasaṃyuktakanipāte",
+        "vistareṇa nimisūtre madhyamāgame rājasaṃyuktakanipāte"
+      ],
+      "en": "The Sanskrit Vinaya presents separate short Mahādeva and Nimi entries, referring in each case for the detailed account to the named sūtra in the kings chapter of the Madhyama-āgama. MĀ 67 contains the combined story in the corresponding collection context. The Sanskrit local entries do not actually specify observance dates, the eight factors or an observance term. Do not import the received Chinese or Tibetan wording or conclude that the older arrangement must have been two independent discourses.",
+      "sv": "Vinaya på sanskrit återger två korta avsnitt om Mahādeva och Nimi, med varsin hänvisning till den namngivna sūtran i Madhyama-āgamas kungakapitel för den utförliga berättelsen. MĀ 67 innehåller den sammanfogade berättelsen i motsvarande samlingssammanhang. De lokala sanskritavsnitten anger inte observansdagar, de åtta faktorerna eller någon uttrycklig observansterm. För inte in de bevarade kinesiska eller tibetanska formuleringarna i sanskrit och dra inte slutsatsen att den äldre dispositionen måste ha bestått av två självständiga suttor.",
+      "limits": "The edition header says Dutt first edition with corrections; Anālayo's 1984 page/line citations are bibliographic leads, not a checked second-edition reading."
+    },
+    {
+      "id": "bhaisajyavastu-san-generosity-awakening",
+      "evidence_level": "comparison",
+      "refs": [
+        "GRETIL MSV I pp. 112–114, lines 639–643, 652–670"
+      ],
+      "en": "The Sanskrit entries emphasize generous acts in the context of seeking unsurpassed full awakening. Nimi's borrowed-goods/chariot verse corresponds to MĀ 67 and the Tibetan verse; the text continues by depicting his return to Mithilā, giving, and further verses praising gifts across social strata and in famine. One verse says giving yields mokṣa, lordship and heaven, but the prose after both tales explicitly denies that those gifts by themselves attained unsurpassed full awakening; they were a cause, condition and accumulation for it. Retain the tension and do not silently identify the verse's mokṣa with complete awakening or treat the prose as an identical version of MN 83's eightfold-path conclusion.",
+      "sv": "Sanskritavsnitten framhäver givmildhet i samband med strävan efter oöverträffat fullständigt uppvaknande. Nimis vers om lånade ägodelar och en vagn motsvarar MĀ 67 och den tibetanska versen; texten fortsätter med hans återkomst till Mithilā, givande och ytterligare verser som prisar gåvor över samhällsgränser och under hungersnöd. En vers säger att givande leder till mokṣa, herravälde och himmel, men prosan efter båda berättelserna förnekar uttryckligen att gåvorna i sig innebar att det oöverträffade fullständiga uppvaknandet uppnåddes; de var en orsak, en förutsättning och en del av ansamlingen för detta. Bevara spänningen och jämställ inte tyst versens mokṣa med fullständigt uppvaknande eller prosan med MN 83:s avslutning om den åttafaldiga vägen.",
+      "limits": "The received Sanskrit is a different local narrative framing, not a basis for historical stratification without broader evidence."
+    }
+  ],
+  "integration": {
+    "new_targets": 3,
+    "scope": "Three bounded original-passage reviews, one explicit Tibetan observance attestation, one Chinese partial narrative without uposatha and one Sanskrit pair of cross-references with generosity material. Do not increase the complete-context count of 75, Pāli occurrence count 197, numbered extract count 81 or family count 16 merely by adding these partial passage checks. A later bilingual integration pass can add a separate targeted-witness table and source links.",
+    "propagation_candidates": [
+      "Uposatha: calendar, royal social observance, source coverage, liberation limit",
+      "MN 83 comparative/textual study if present",
+      "Recognizing the True Dhamma: contrast the transmission frames; no historical authenticity inference",
+      "Lay teaching and Ethical Purification: generosity and discipline, without making observance sufficient"
+    ],
+    "remaining": [
+      "Inspect Q (1030) ge 48b–52a and determine whether relevant differences merit a collation; compare first/second printed Sanskrit editions when accessible. Further related narrative witnesses identified by Anālayo include the quotation in Śamathadeva D 4094/Q 5595, T 152 and T 211, and separate Vinaya royal stories; keep later reception distinct from the early discourse corpus. Chinese Mūlasarvāstivāda Vinaya parallel should be identified from the source register before searching externally."
+    ],
+    "publication": "PR #25 head 0fa4c4e36fd1be693571be01a8ba88bb0785759f verified open and not mergeable; no completed workflow for this head returned. No public page change or publication claim in this research pass."
+  }
+}
