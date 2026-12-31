@@ -172,3 +172,12 @@ assert.ok(index.routes.get('t110-truths-three-turnings').nodes.includes('yonisom
 assert.ok(!index.routes.get('sn5611-three-turnings').nodes.includes('yonisomanasikara'));
 assert.ok(index.routes.get('sa2254-truths-physician-comparison').nodes.includes('eighteen-dhatu'));
 assert.ok(filterOptions(index,'pariññā').concepts.includes('task-parinna'));
+
+// First sermon and conditionality: retain the distinct witness routes.
+for (const s of ['dg-first-sermon','msv-first-sermon','t1450-first-sermon','d1-first-sermon']) assert.ok(index.routes.get(s+'-path-all-truths').nodes.includes('atthangikamagga'));
+assert.ok(index.routes.get('t1450-first-sermon-effort').nodes.includes('viriya'));
+assert.ok(!index.routes.get('d1-first-sermon-attention').nodes.includes('viriya'));
+assert.ok(!index.routes.get('sn1265-city-cessation').nodes.includes('avijja'));
+assert.ok(index.routes.get('sa287-city-cessation').nodes.includes('avijja'));
+assert.ok(index.routes.get('sf154-city-cessation').nodes.includes('avijja'));
+assert.ok(index.routes.get('sn1238-establishment').nodes.includes('latent-tendency'));
