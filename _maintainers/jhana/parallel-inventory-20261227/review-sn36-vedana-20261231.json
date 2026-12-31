@@ -159,14 +159,28 @@
         "full"
       ],
       "edition": "SHT VIII 1863 p. 54",
-      "status": "edition-identified-original-not-reviewed"
+      "status": "bounded-original-language-edition-passage-reviewed",
+      "source": {
+        "witness": "SHT VIII 1863",
+        "locus": "Klaus Wille 2000, p. 54, entry 1863, Va (Vorläufige Nr. X 278), source image scan 68",
+        "url": "https://content.staatsbibliothek-berlin.de/dc/PPN1879660768-0068/full/full/0/default.jpg",
+        "scope": "Direct visual reading of relevant printed Sanskrit line and opening editorial note. Not manuscript collation. Footnote continues onto p. 55, not consulted here.",
+        "finding": "Va visibly contains damaged wording for Udāyin, sukhāni, and niṣkramya. The editor explicitly places Va at the end of SĀ 485 and compares SHT II 51a R6. Adjacent Vb–e and R concern other discourses in the Vedanāsaṃyukta; do not extend the MN 59 / SN 36.19 parallel to those lines or restore the complete missing wording. Supports a bounded parallel in the ending, no continuous jhāna sequence."
+      }
     }
   ],
   "additional_bibliographic_candidates": [
     {
       "witness": "SHT VIII 1884",
       "locus": "p. 73, Va–b",
-      "status": "not reviewed; additional candidate identified in Anālayo 2011 p. 335 n.129"
+      "status": "bounded-original-language-edition-passage-reviewed; additional candidate",
+      "source": {
+        "witness": "SHT VIII 1884",
+        "locus": "Klaus Wille 2000, p. 73, entry 1884, Va–b (Vorläufige Nr. X 370), source image scan 87",
+        "url": "https://content.staatsbibliothek-berlin.de/dc/PPN1879660768-0087/full/full/0/default.jpg",
+        "scope": "Direct visual reading of relevant printed Sanskrit Va–b, not manuscript collation; rest of entry and commentary on p. 74 not read.",
+        "finding": "Va includes damaged śākyaputrīyā and vadant(i), Vb includes sukhaṃ idam eva saṃdhāy… with broken adjacent material. The edition identifies the fragment with SĀ 485–489 and 483; 1863 entry notes it is from a different manuscript on palaeographic grounds. Anālayo 2011 p.335 n.129 identifies Va–b as the conclusion of the same discourse family. These short damaged phrases do not independently establish a full formula or sequence; attribution of each line to a precise corresponding clause remains partial."
+      }
     },
     {
       "witness": "D 4094 / Q 5595",
@@ -192,5 +206,21 @@
     "study/satipatthana/index.html",
     "study/passaddhi/index.html"
   ],
-  "limits": "Nine catalogue relationships reviewed across eight bounded originals. Two SHT rows have bibliographic locators only; the two extra candidates are not counted as reviewed. Frozen input preserved; do not certify complete family or global inventory."
+  "limits": "Nine catalogue relationships reviewed across eight bounded Pāli/Chinese originals; one additional frozen relation (SHT 1863) reviewed in the directly read relevant printed Sanskrit line; SHT 1884 additional candidate reviewed in its bounded printed passage. SHT II 51a and Tibetan quote remain unresolved in this round; no global completeness claim. Full notes on SHT VIII pp. 55 and 74 and other editions remain to verify; no entire fragment or all variants certified.",
+  "sanskrit_followup": [
+    {
+      "witness": "SHT VIII 1863",
+      "locus": "Klaus Wille 2000, p. 54, entry 1863, Va (Vorläufige Nr. X 278), source image scan 68",
+      "url": "https://content.staatsbibliothek-berlin.de/dc/PPN1879660768-0068/full/full/0/default.jpg",
+      "scope": "Direct visual reading of relevant printed Sanskrit line and opening editorial note. Not manuscript collation. Footnote continues onto p. 55, not consulted here.",
+      "finding": "Va visibly contains damaged wording for Udāyin, sukhāni, and niṣkramya. The editor explicitly places Va at the end of SĀ 485 and compares SHT II 51a R6. Adjacent Vb–e and R concern other discourses in the Vedanāsaṃyukta; do not extend the MN 59 / SN 36.19 parallel to those lines or restore the complete missing wording. Supports a bounded parallel in the ending, no continuous jhāna sequence."
+    },
+    {
+      "witness": "SHT VIII 1884",
+      "locus": "Klaus Wille 2000, p. 73, entry 1884, Va–b (Vorläufige Nr. X 370), source image scan 87",
+      "url": "https://content.staatsbibliothek-berlin.de/dc/PPN1879660768-0087/full/full/0/default.jpg",
+      "scope": "Direct visual reading of relevant printed Sanskrit Va–b, not manuscript collation; rest of entry and commentary on p. 74 not read.",
+      "finding": "Va includes damaged śākyaputrīyā and vadant(i), Vb includes sukhaṃ idam eva saṃdhāy… with broken adjacent material. The edition identifies the fragment with SĀ 485–489 and 483; 1863 entry notes it is from a different manuscript on palaeographic grounds. Anālayo 2011 p.335 n.129 identifies Va–b as the conclusion of the same discourse family. These short damaged phrases do not independently establish a full formula or sequence; attribution of each line to a precise corresponding clause remains partial."
+    }
+  ]
 }
