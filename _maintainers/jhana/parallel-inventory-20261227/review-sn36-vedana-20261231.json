@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
   "scope": "Frozen parallel-10.json: SN 36.11, 36.15, 36.17, 36.19",
-  "status": "partial",
+  "status": "bounded-frozen-relations-reviewed; additional-edition-access-gap",
   "method": "Read all bounded Pāli and Chinese discourse files at frozen pins; compare each catalogue relation with its actual textual scope. Do not equate catalogue relation with coextensive contents or claim independent specialist review.",
   "sources": {
     "sn36.11": {
@@ -149,8 +149,21 @@
       "relations": [
         "full"
       ],
-      "edition": "SHT II 51a pp. 9–10; cf. SHT IX p. 370",
-      "status": "edition-identified-original-not-reviewed"
+      "edition": "SHT II 51a pp. 7–11; SHT IX p. 370",
+      "status": "bounded-original-language-edition-passage-reviewed",
+      "source": {
+        "scope": "Direct visual reading of introduction, relevant edited Sanskrit and notes, not manuscript collation.",
+        "urls": [
+          "https://content.staatsbibliothek-berlin.de/dms/PPN187941239X/1200/0/00000021.jpg",
+          "https://content.staatsbibliothek-berlin.de/dms/PPN187941239X/1200/0/00000022.jpg",
+          "https://content.staatsbibliothek-berlin.de/dms/PPN187941239X/1200/0/00000023.jpg",
+          "https://content.staatsbibliothek-berlin.de/dms/PPN187941239X/1200/0/00000024.jpg",
+          "https://content.staatsbibliothek-berlin.de/dms/PPN187941239X/1200/0/00000025.jpg",
+          "https://content.staatsbibliothek-berlin.de/dms/PPN187963595X/1200/0/00000386.jpg"
+        ],
+        "locus": "V3–8; R3–7; SHT IX revised R7",
+        "finding": "Partial Sanskrit sensual/renunciation happiness contrast; first and second dhyāna explicitly named in abbreviated damaged text; cessation of perception and feeling; outsider charge and final four kinds of happiness. R6–7 has awakening before nirvāṇa in edited text; the German prose summary p. 9 reverses order. SHT IX p. 370 includes refound fragments and retains restored text; compare physical survival versus restoration. Chinese SĀ 485 lists cessation then awakening. Expansion in edition notes using Mahāvyutpatti is not surviving manuscript wording. No continuous intervening sequence certified."
+      }
     },
     {
       "base": "sn36.19",
@@ -164,8 +177,9 @@
         "witness": "SHT VIII 1863",
         "locus": "Klaus Wille 2000, p. 54, entry 1863, Va (Vorläufige Nr. X 278), source image scan 68",
         "url": "https://content.staatsbibliothek-berlin.de/dc/PPN1879660768-0068/full/full/0/default.jpg",
-        "scope": "Direct visual reading of relevant printed Sanskrit line and opening editorial note. Not manuscript collation. Footnote continues onto p. 55, not consulted here.",
-        "finding": "Va visibly contains damaged wording for Udāyin, sukhāni, and niṣkramya. The editor explicitly places Va at the end of SĀ 485 and compares SHT II 51a R6. Adjacent Vb–e and R concern other discourses in the Vedanāsaṃyukta; do not extend the MN 59 / SN 36.19 parallel to those lines or restore the complete missing wording. Supports a bounded parallel in the ending, no continuous jhāna sequence."
+        "scope": "Direct visual reading of Va and editorial discussion pp. 54–55; not manuscript collation.",
+        "finding": "Va visibly contains damaged wording for Udāyin, sukhāni, and niṣkramya. The editor explicitly places Va at the end of SĀ 485 and compares SHT II 51a R6. Adjacent Vb–e and R concern other discourses in the Vedanāsaṃyukta; do not extend the MN 59 / SN 36.19 parallel to those lines or restore the complete missing wording. Supports a bounded parallel in the ending, no continuous jhāna sequence. The continuation places Va at end of SĀ 485, Vb–d within SĀ 486, Ra within the shared 488/489 material, Rc at end of 489, and Rd–e near start of 483; lost lines prevent certifying every intervening short text.",
+        "continuation_url": "https://content.staatsbibliothek-berlin.de/dms/PPN1879660768/1200/0/00000069.jpg"
       }
     }
   ],
@@ -178,14 +192,36 @@
         "witness": "SHT VIII 1884",
         "locus": "Klaus Wille 2000, p. 73, entry 1884, Va–b (Vorläufige Nr. X 370), source image scan 87",
         "url": "https://content.staatsbibliothek-berlin.de/dc/PPN1879660768-0087/full/full/0/default.jpg",
-        "scope": "Direct visual reading of relevant printed Sanskrit Va–b, not manuscript collation; rest of entry and commentary on p. 74 not read.",
-        "finding": "Va includes damaged śākyaputrīyā and vadant(i), Vb includes sukhaṃ idam eva saṃdhāy… with broken adjacent material. The edition identifies the fragment with SĀ 485–489 and 483; 1863 entry notes it is from a different manuscript on palaeographic grounds. Anālayo 2011 p.335 n.129 identifies Va–b as the conclusion of the same discourse family. These short damaged phrases do not independently establish a full formula or sequence; attribution of each line to a precise corresponding clause remains partial."
+        "scope": "Direct visual reading of Va–b and pp. 73–74 editorial continuation; not manuscript collation.",
+        "finding": "Va includes damaged śākyaputrīyā and vadant(i), Vb includes sukhaṃ idam eva saṃdhāy… with broken adjacent material. The edition identifies the fragment with SĀ 485–489 and 483; 1863 entry notes it is from a different manuscript on palaeographic grounds. Anālayo 2011 p.335 n.129 identifies Va–b as the conclusion of the same discourse family. These short damaged phrases do not independently establish a full formula or sequence; attribution of each line to a precise corresponding clause remains partial. The continuation identifies Va–b with SĀ 485 (T II 124b12ff), Vc–e with SĀ 486, probable Ra with 487, Rb–d with 488/489 and Re uncertain (possibly 483). The ekadharme phrase belongs to the next text. Do not treat Vd as part of the 485 enumeration.",
+        "continuation_url": "https://content.staatsbibliothek-berlin.de/dms/PPN1879660768/1200/0/00000088.jpg"
       }
     },
     {
-      "witness": "D 4094 / Q 5595",
-      "locus": "nyu 4b7 / thu 36a7 ff.",
-      "status": "not newly reviewed in this round; Anālayo 2011 p. 336 n.134 identifies the feeling enumeration; pinned Derge file path returned 404; retain separate bounded quotation for verification"
+      "witness": "D 4094 (Up 6007 and 6010)",
+      "status": "bounded-original-language-transcription-reviewed",
+      "repo": "Esukhia/derge-tengyur",
+      "ref": "174653137d62af481f53c6ae3dc842bf8629323e",
+      "path": "text/147_མངོན་པ།_ཉུ.txt",
+      "sha": "3f9e2cf8242fece0bb3649d167f54842cf84bc80",
+      "loci": [
+        "nyu 4b.7–6a.2",
+        "nyu 6a.2–7a.3"
+      ],
+      "urls": [
+        "https://github.com/Esukhia/derge-tengyur/blob/174653137d62af481f53c6ae3dc842bf8629323e/text/147_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%89%E0%BD%B4.txt#L53-L72",
+        "https://github.com/Esukhia/derge-tengyur/blob/174653137d62af481f53c6ae3dc842bf8629323e/text/147_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%89%E0%BD%B4.txt#L72-L89"
+      ],
+      "finding": "Up 6007 corroborates the feeling classification, including four categories sensual/form/formless/influx-free and the dispute; ends before happiness ladder. Positive dispute half lacks explicit negation in pinned D text, Dhammadinnā n.86 proposes supplying it; distinguish text and editorial emendation. Up 6010 lists four dhyānas then cessation of perception and feeling; first list 'du byed and tshor ba, second 'du shes and tshor ba. Higher cessation explicitly numbered sixth at 6b.7 and 7a.2 and defined at 7a.1 by mental release from desire, aversion, delusion; parallels six stillings in SN 36.17. Closing verse parallels SĀ 473. No named formless stages; no automatic restoration or rejection."
+    },
+    {
+      "witness": "Q 5595 (Up 6007, 6010)",
+      "loci": [
+        "thu 36a7–37b6",
+        "thu 37b6–39a5"
+      ],
+      "status": "identified; comparative published edition notes consulted; original edition not directly accessed",
+      "finding": "Dhammadinnā 2019 compares Cone, Derge (incl. comparative edition B), Golden, Narthang, Peking and reports selected variants, not a complete diplomatic transcription of Q. No claim of independent Q or all six edition collation."
     }
   ],
   "bibliography": [
@@ -196,6 +232,11 @@
     {
       "url": "https://dhammatalks.net/suttacentral/sc2016/sc/sn36.19.html",
       "status": "consulted; catalogue only; IDs SHT 12 = 51a, SHT 79 = 1863"
+    },
+    {
+      "title": "Dhammadinnā (2019), Discourses on feeling tones (vedanā) quoted in Śamathadeva's Abhidharmakośopāyikā-ṭīkā, IIJBS 20, pp. 159–184; esp. pp. 163–169 and 174–179",
+      "url": "https://www.academia.edu/38023661/Discourses_on_feeling_tones_vedan%C4%81_quoted_in_%C5%9Aamathadeva_s_Abhidharmako%C5%9Bop%C4%81yik%C4%81_%E1%B9%AD%C4%ABk%C4%81",
+      "status": "Consulted translation and critical comparative notes (secondary evidence for Q; not direct edition collation)."
     }
   ],
   "propagation": [
@@ -204,23 +245,39 @@
     "ethical-purification-to-jhana.html",
     "study/vedana/index.html",
     "study/satipatthana/index.html",
-    "study/passaddhi/index.html"
+    "study/passaddhi/index.html",
+    "study/sukha/index.html"
   ],
-  "limits": "Nine catalogue relationships reviewed across eight bounded Pāli/Chinese originals; one additional frozen relation (SHT 1863) reviewed in the directly read relevant printed Sanskrit line; SHT 1884 additional candidate reviewed in its bounded printed passage. SHT II 51a and Tibetan quote remain unresolved in this round; no global completeness claim. Full notes on SHT VIII pp. 55 and 74 and other editions remain to verify; no entire fragment or all variants certified.",
+  "limits": "Eleven frozen catalogue relations now checked across eight original-language Pāli/Chinese files and two relevant printed Sanskrit passages; SHT VIII 1884 additional candidate and D 4094 bounded quotations directly consulted. No global completeness claim; Q 5595 and independent manuscript/edition collation remain access gaps. Stated edition restorations and neighbouring texts excluded from continuous preserved witness claims.",
   "sanskrit_followup": [
+    {
+      "scope": "Direct visual reading of introduction, relevant edited Sanskrit and notes, not manuscript collation.",
+      "urls": [
+        "https://content.staatsbibliothek-berlin.de/dms/PPN187941239X/1200/0/00000021.jpg",
+        "https://content.staatsbibliothek-berlin.de/dms/PPN187941239X/1200/0/00000022.jpg",
+        "https://content.staatsbibliothek-berlin.de/dms/PPN187941239X/1200/0/00000023.jpg",
+        "https://content.staatsbibliothek-berlin.de/dms/PPN187941239X/1200/0/00000024.jpg",
+        "https://content.staatsbibliothek-berlin.de/dms/PPN187941239X/1200/0/00000025.jpg",
+        "https://content.staatsbibliothek-berlin.de/dms/PPN187963595X/1200/0/00000386.jpg"
+      ],
+      "locus": "V3–8; R3–7; SHT IX revised R7",
+      "finding": "Partial Sanskrit sensual/renunciation happiness contrast; first and second dhyāna explicitly named in abbreviated damaged text; cessation of perception and feeling; outsider charge and final four kinds of happiness. R6–7 has awakening before nirvāṇa in edited text; the German prose summary p. 9 reverses order. SHT IX p. 370 includes refound fragments and retains restored text; compare physical survival versus restoration. Chinese SĀ 485 lists cessation then awakening. Expansion in edition notes using Mahāvyutpatti is not surviving manuscript wording. No continuous intervening sequence certified."
+    },
     {
       "witness": "SHT VIII 1863",
       "locus": "Klaus Wille 2000, p. 54, entry 1863, Va (Vorläufige Nr. X 278), source image scan 68",
       "url": "https://content.staatsbibliothek-berlin.de/dc/PPN1879660768-0068/full/full/0/default.jpg",
-      "scope": "Direct visual reading of relevant printed Sanskrit line and opening editorial note. Not manuscript collation. Footnote continues onto p. 55, not consulted here.",
-      "finding": "Va visibly contains damaged wording for Udāyin, sukhāni, and niṣkramya. The editor explicitly places Va at the end of SĀ 485 and compares SHT II 51a R6. Adjacent Vb–e and R concern other discourses in the Vedanāsaṃyukta; do not extend the MN 59 / SN 36.19 parallel to those lines or restore the complete missing wording. Supports a bounded parallel in the ending, no continuous jhāna sequence."
+      "scope": "Direct visual reading of Va and editorial discussion pp. 54–55; not manuscript collation.",
+      "finding": "Va visibly contains damaged wording for Udāyin, sukhāni, and niṣkramya. The editor explicitly places Va at the end of SĀ 485 and compares SHT II 51a R6. Adjacent Vb–e and R concern other discourses in the Vedanāsaṃyukta; do not extend the MN 59 / SN 36.19 parallel to those lines or restore the complete missing wording. Supports a bounded parallel in the ending, no continuous jhāna sequence. The continuation places Va at end of SĀ 485, Vb–d within SĀ 486, Ra within the shared 488/489 material, Rc at end of 489, and Rd–e near start of 483; lost lines prevent certifying every intervening short text.",
+      "continuation_url": "https://content.staatsbibliothek-berlin.de/dms/PPN1879660768/1200/0/00000069.jpg"
     },
     {
       "witness": "SHT VIII 1884",
       "locus": "Klaus Wille 2000, p. 73, entry 1884, Va–b (Vorläufige Nr. X 370), source image scan 87",
       "url": "https://content.staatsbibliothek-berlin.de/dc/PPN1879660768-0087/full/full/0/default.jpg",
-      "scope": "Direct visual reading of relevant printed Sanskrit Va–b, not manuscript collation; rest of entry and commentary on p. 74 not read.",
-      "finding": "Va includes damaged śākyaputrīyā and vadant(i), Vb includes sukhaṃ idam eva saṃdhāy… with broken adjacent material. The edition identifies the fragment with SĀ 485–489 and 483; 1863 entry notes it is from a different manuscript on palaeographic grounds. Anālayo 2011 p.335 n.129 identifies Va–b as the conclusion of the same discourse family. These short damaged phrases do not independently establish a full formula or sequence; attribution of each line to a precise corresponding clause remains partial."
+      "scope": "Direct visual reading of Va–b and pp. 73–74 editorial continuation; not manuscript collation.",
+      "finding": "Va includes damaged śākyaputrīyā and vadant(i), Vb includes sukhaṃ idam eva saṃdhāy… with broken adjacent material. The edition identifies the fragment with SĀ 485–489 and 483; 1863 entry notes it is from a different manuscript on palaeographic grounds. Anālayo 2011 p.335 n.129 identifies Va–b as the conclusion of the same discourse family. These short damaged phrases do not independently establish a full formula or sequence; attribution of each line to a precise corresponding clause remains partial. The continuation identifies Va–b with SĀ 485 (T II 124b12ff), Vc–e with SĀ 486, probable Ra with 487, Rb–d with 488/489 and Re uncertain (possibly 483). The ekadharme phrase belongs to the next text. Do not treat Vd as part of the 485 enumeration.",
+      "continuation_url": "https://content.staatsbibliothek-berlin.de/dms/PPN1879660768/1200/0/00000088.jpg"
     }
   ]
 }
