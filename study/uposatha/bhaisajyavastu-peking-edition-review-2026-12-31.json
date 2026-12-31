@@ -1,0 +1,158 @@
+{
+  "schema": "ebs.uposatha.bhaisajyavastu-peking-edition-review.v1",
+  "concept": "uposatha",
+  "date": "2026-12-31",
+  "status": "bounded-edition-review-checkpoint",
+  "overall_coverage": "partial",
+  "prior_checkpoint": {
+    "path": "study/uposatha/royal-tradition-ea1-bhaisajyavastu-review-2026-12-30.json",
+    "revision": "5ca1dc15de5b965dcaf6d1a28165832b85f4627e",
+    "blob": "7f24bf62f8da159af7062ebd9fbc435238705511"
+  },
+  "retrieval": {
+    "ebs_first": [
+      "prior royal-tradition checkpoint",
+      "study/uposatha/toh333-further-editions-2026-12-30.json",
+      "study/uposatha/toh333-editions-2026-12-30.json",
+      "PR #25 head 64d3212a069f580715fb095d68df2ea8e040b94b"
+    ],
+    "gap": "EBS held the Degé text and Anālayo 2011 vol. 1 pp. 466–467 n. 132 reference to Peking Q 1030 ge 48b–52a, but had no Peking local collation. Hence targeted rKTs catalogue, OCR and BDRC folio image retrieval. No new broad external parallel search."
+  },
+  "sources": [
+    {
+      "id": "Q-catalogue",
+      "url": "https://www.rkts.org/data/collections/Q/Q.xml",
+      "sha256": "6d8e2757a1362ccda084ef9356d10f099f5b74a28cb5615dccf8656a4adafcde",
+      "locator": "Q1030, rnb 1083, rKTs 1, 1PD106746, 'dul ba gzhi, 1b1–294a6"
+    },
+    {
+      "id": "Q-collection",
+      "url": "https://www.rkts.org/data/general/collections.json",
+      "sha256": "4e6b14467572047be29ff222c9b1eb499243e5e19e10ce8c88b30fd909f0bf63",
+      "locator": "Q; Peking Kanjur (1737), MW1PD96684, volume 95 'dul ba ge, 1PD106746, 8 lines per folio side"
+    },
+    {
+      "id": "Q-volume-map",
+      "url": "https://www.rkts.org/data/collections/Q/MW1PD96684/1PD106746.json",
+      "sha256": "2023fa6af374adf1c8080b26f173f5c2e449ac2f9b67272ca85fbd3bd8f0b610",
+      "locator": "48b=0097, 49a=0098, 49b=0099, 50a=0100, 50b=0101, 51a=0102, 51b=0103, 52a=0104, 52b=0105"
+    },
+    {
+      "id": "Q-volume-ocr",
+      "url": "https://www.rkts.org/data/etexts/1Q/095.txt",
+      "sha256": "92458c938ade957aa7419f97e5325706e9b02cf57360115c2a775bf25e10b07d",
+      "bytes": 1210575,
+      "scope": "Read all OCR lines 757–818, Q ge 48b5–52b2; OCR frequently garbles words and names, especially Q50b1–2 and Q51a3. Not a diplomatic transcription."
+    },
+    {
+      "id": "Q-50a-folio",
+      "url": "https://iiif.bdrc.io/bdr:I1PD106746::I1PD1067460100.jpg/full/max/0/default.jpg",
+      "sha256": "f670912b6f1b301fb7f44085b7c8d30d9898ba6b2f285fe99bdd6af8b82e5252",
+      "locator": "Q ge 50a, full scan, 5373×1480; line 8 verified in crop"
+    },
+    {
+      "id": "Q-50a-l8",
+      "url": "https://iiif.bdrc.io/bdr:I1PD106746::I1PD1067460100.jpg/1200,1040,2400,220/max/0/default.jpg",
+      "sha256": "74cd2ae27f805524a3adb5d8cb3199972a7680b541b9a1bb5d06fd0bc09768e5",
+      "scope": "Direct visual check of observance term and adjoining words in red print."
+    },
+    {
+      "id": "Q-51b-folio",
+      "url": "https://iiif.bdrc.io/bdr:I1PD106746::I1PD1067460103.jpg/full/max/0/default.jpg",
+      "sha256": "2141301c13fcb42d5012606e79ce77307bde33392fdf5be749093c113834eb72",
+      "scope": "Retrieved scan, targeted ending check with crop; not full diplomatic collation."
+    },
+    {
+      "id": "Q-51b-l78",
+      "url": "https://iiif.bdrc.io/bdr:I1PD106746::I1PD1067460103.jpg/400,940,4700,300/max/0/default.jpg",
+      "sha256": "e487729c64e6baabb21cc935eec562aa183a6587ea3b8306b4ff341dfa859ae8",
+      "scope": "Directly inspected lower lines; line 7 partially clipped, no claim of fully image-verified line 7."
+    },
+    {
+      "id": "Q-52a-folio",
+      "url": "https://iiif.bdrc.io/bdr:I1PD106746::I1PD1067460104.jpg/full/max/0/default.jpg",
+      "sha256": "99d8940a6001e849e7acbdeb5df00f52d04d45825d58c36a39db34649e5bc74b",
+      "scope": "Retrieved scan, selected passages checked in crops."
+    },
+    {
+      "id": "Q-52a-l2",
+      "url": "https://iiif.bdrc.io/bdr:I1PD106746::I1PD1067460104.jpg/400,420,4600,180/max/0/default.jpg",
+      "sha256": "432aa2d0976aed5f688ec4d3328ee923431b854654d79e23c167501ea3a7459b",
+      "scope": "Direct visual verification of present freedom from lust, hatred and delusion at line 2."
+    },
+    {
+      "id": "Q-52a-l56",
+      "url": "https://iiif.bdrc.io/bdr:I1PD106746::I1PD1067460104.jpg/400,720,4600,300/max/0/default.jpg",
+      "sha256": "749c0a4872a0b695990da0f50d162be8a3bef18fcbb4470fedab45a7e8324820",
+      "scope": "Direct visual verification of eightfold path term and list at lines 5–6."
+    },
+    {
+      "id": "Q-50b-folio",
+      "url": "https://iiif.bdrc.io/bdr:I1PD106746::I1PD1067460101.jpg/full/max/0/default.jpg",
+      "sha256": "aafe032f3ad6c1e108ef3c0eb292d088b8013b7416a21f2a888895e107ed4d2c",
+      "scope": "Retrieved only, not collated."
+    },
+    {
+      "id": "Q-52b-folio",
+      "url": "https://iiif.bdrc.io/bdr:I1PD106746::I1PD1067460105.jpg/full/max/0/default.jpg",
+      "sha256": "65495d6f84e061a2ceb6420493d9683a23ad21bac3d87fe92cfaca3e68257fe9",
+      "scope": "Retrieved only, not collated."
+    },
+    {
+      "id": "D-prior",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/002_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BD%8D_%E0%BD%81.txt#L823-L886",
+      "revision": "a582cf471b7c85a101035071078032f106a8e536",
+      "blob": "4be6c8a2f8a6e8e2066db45849e0573e16bea3b3",
+      "scope": "Previously checked D1 kha 52b7–56b6; reused from prior verified checkpoint."
+    }
+  ],
+  "findings": [
+    {
+      "id": "local-boundary",
+      "evidence_level": "ocr-supported-locator",
+      "refs": [
+        "Q ge 48b5–52b2",
+        "D kha 52b7–56b6"
+      ],
+      "en": "The Q OCR locates departure for Mithilā at 48b5, arrival at 48b6, closing admonition at 52b1–2 and next departure within 52b2. This slightly extends the bibliographical end folio 52a; ending boundary still to be checked on the actual 52b scan.",
+      "sv": "Peking-OCR:n placerar avfärden till Mithilā vid 48b5, ankomsten vid 48b6, slutuppmaningen vid 52b1–2 och nästa avfärd inom 52b2. Detta går något längre än den bibliografiska slutfolion 52a; gränsen återstår att kontrollera i själva 52b-bilden."
+    },
+    {
+      "id": "observance-verified",
+      "evidence_level": "explicit-image-verified",
+      "refs": [
+        "Q ge 50a8",
+        "D kha 54b3"
+      ],
+      "original": "བསྙེན་གནས་ལ་གནས་ཏེ་",
+      "wylie": "bsnyen gnas la gnas te",
+      "ocr_error": "bstan gnas la gnas te",
+      "en": "The image reading agrees with the prior Degé observance phrase, not the OCR's bstan gnas. The same line associates Dharma practice with giving, making merit and duly undertaking ethical discipline. Nimi's collective practice is established in the adjoining context (Q50a7–8; social groups via OCR and prior D reading). No dates or eight-factor enumeration are stated in the actual observance clause. Q50b5 OCR appears to abbreviate Śakra's praise by referring back to the prior passage; direct image check pending.",
+      "sv": "Bilden överensstämmer med Degés tidigare granskade observansfras, inte OCR:ns bstan gnas. Samma rad förbinder Dhammautövning med givande, meriterande handlingar och vederbörligt åtagande av etisk disciplin. Nimis gemensamma utövning framgår av sammanhanget (Q50a7–8; socialgrupper enligt OCR och tidigare Degéläsning). Inga datum eller åtta faktorer anges i själva observansfrasen. Q50b5 tycks enligt OCR förkorta Śakras lovprisande genom hänvisning bakåt; bildkontroll återstår."
+    },
+    {
+      "id": "liberation-boundary",
+      "evidence_level": "comparison-selected-images-plus-ocr",
+      "refs": [
+        "Q ge 51b3–8, 52a2–6",
+        "D kha 56a3–56b6"
+      ],
+      "original": [
+        "འདོད་ཆགས་དང་བྲལ། ཞེ་སྡང་དང་བྲལ། གཏི་མུག་དང་བྲལ",
+        "འཕགས་པའི་ལམ་ཡན་ལག་བརྒྱད་པ"
+      ],
+      "en": "The OCR gives the same broad contrast as D: Nimi's verse of intended return to merit-making is followed by identification as Mahādeva, the former lack of freedom, and the newly liberated Buddha. Q52a2 and 52a5–6 directly confirm present freedom from lust, hatred and delusion and the noble eightfold path, with its factors listed. Distinguish the eightfold path from the eight uposatha factors. The intervening narrative details and exact Q/D differences remain provisional without full visual collation.",
+      "sv": "OCR:n återger samma övergripande kontrast som Degé: Nimis vers om att återvända för meriterande handlingar följs av identifieringen med Mahādeva, den tidigare ofriheten och den nu befriade Buddhan. Q52a2 och 52a5–6 bekräftar direkt friheten från begär, illvilja och okunnighet samt den ädla åttafaldiga vägen, med uppräknade faktorer. Skilj den åttafaldiga vägen från uposathas åtta faktorer. Mellanliggande berättelsedetaljer och exakta Q/D-varianter är preliminära utan full bildkollation."
+    }
+  ],
+  "limits": [
+    "Q and D are two editions of the received Tibetan translation, not two independent Indic witnesses.",
+    "Do not treat garbled OCR words as text variants. No full diplomatic collation, no second Peking copy (3CN1190), no other Kangyur editions reviewed.",
+    "No new whole-discourse or complete-context record. Counts remain 75 contexts, 81 extracts, 197 Pāli occurrence rows, 16 families, 49/49 eligible core context reviews; edition evidence only.",
+    "No content publication authorized by this research checkpoint; PR #25 remains separate. No claim that all remaining witnesses are reviewed."
+  ],
+  "next": [
+    "Image-check Q50b5 and Q52b1–2; full local Q/D collation only if relevant variation or remaining uncertainty merits it.",
+    "Draft bounded bilingual edition note referencing this checkpoint, keeping source counts unchanged, and run publication gates separately."
+  ]
+}
