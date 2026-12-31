@@ -230,3 +230,16 @@ assert.ok(index.routes.get('an3111-skillful').nodes.includes('kamma-cessation'))
 assert.ok(!index.routes.get('an3111-unskillful').nodes.includes('kamma-cessation'));
 assert.ok(index.routes.get('sf159-formations-cessation').nodes.includes('productive-formations'));
 assert.ok(!index.routes.has('sf159-formations-arising'));
+
+// Identity and grasping: preserve witness-specific relations and the contrast with final release.
+for(const id of ['sn2247-contact','sa45-identity','sa63-identity']) assert.ok(index.routeEdges.get(id+'-judgments').has('ignorance-contact-judgments'));
+assert.ok(!index.routeEdges.get('sn228-agitation-arising').has('alteration-following'));
+assert.ok(index.routeEdges.get('sn227-agitation-arising').has('alteration-following'));
+assert.ok(index.routeEdges.get('sa43-agitation-arising').has('alteration-following'));
+assert.ok(index.routes.get('sn227-agitation-absence').nodes.includes('aggregate-alteration'));
+assert.ok(!index.routes.get('sa259-training-fruits').nodes.includes('sila'));
+assert.ok(index.routes.get('ea341-training-fruits').nodes.includes('stream-entry'));
+assert.ok(!index.routes.has('ea341-training-arahant'));
+assert.ok(!index.routes.get('sa259-training-arahant').nodes.includes('satisampajanna'));
+assert.ok(index.routes.get('sn22122-training-arahant').nodes.includes('satisampajanna'));
+for(const id of ['an4159-motivation','sa564-motivation']) assert.ok(!index.routes.get(id+'-provisional').nodes.includes('sakkayaditthi'));
