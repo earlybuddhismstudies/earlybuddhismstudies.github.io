@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "collection": "an5",
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "status": "open",
   "research_base": "e298999650cad7393f4f4766bf9eaddbfefaf662",
   "source": {
@@ -29,9 +29,9 @@
       "mentions": 58
     },
     "relation_status": {
-      "open": 338,
+      "open": 283,
       "reviewed_reused": 15,
-      "reviewed_this_pass": 10,
+      "reviewed_this_pass": 65,
       "later_carrier_section_reviewed": 1,
       "mention_only": 29
     },
@@ -39,8 +39,8 @@
     "variant_ref_count": 431,
     "prior_citation_paths": 189,
     "context_status": {
-      "reviewed_this_pass": 26,
-      "indexed_not_context_reviewed": 242,
+      "reviewed_this_pass": 34,
+      "indexed_not_context_reviewed": 234,
       "reviewed_reused": 3
     }
   },
@@ -117,6 +117,38 @@
         "an5.18",
         "an5.19",
         "an5.20"
+      ]
+    },
+    {
+      "id": "AN5-F09",
+      "label": "Respect and supporting conditions",
+      "seeds": [
+        "an5.21",
+        "an5.22",
+        "an5.24",
+        "an5.25"
+      ]
+    },
+    {
+      "id": "AN5-F10",
+      "label": "Collectedness and review",
+      "seeds": [
+        "an5.27",
+        "an5.28"
+      ]
+    },
+    {
+      "id": "AN5-F11",
+      "label": "Walking",
+      "seeds": [
+        "an5.29"
+      ]
+    },
+    {
+      "id": "AN5-F12",
+      "label": "Seclusion and fame",
+      "seeds": [
+        "an5.30"
       ]
     }
   ],
@@ -410,9 +442,9 @@
       "nonheading_segments": 11,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.21_root-pli-ms.json",
       "source_sha256": "f52885c15057da1eba3f99929b96c821fec0378ddd9ba5e7f09b9eae75b24e05",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F09",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
       "source": "https://suttacentral.net/an5.21/pli/ms"
     },
     {
@@ -424,9 +456,9 @@
       "nonheading_segments": 11,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.22_root-pli-ms.json",
       "source_sha256": "8794b4270d2d7175903b4cacf5db427eb221386802083564876ac5298518961f",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F09",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
       "source": "https://suttacentral.net/an5.22/pli/ms"
     },
     {
@@ -452,9 +484,9 @@
       "nonheading_segments": 20,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.24_root-pli-ms.json",
       "source_sha256": "ddde478f72f45c0a7e83e3fbcd4500e2870cf759a7a6e5f90222a4c175bc3272",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F09",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
       "source": "https://suttacentral.net/an5.24/pli/ms"
     },
     {
@@ -466,9 +498,9 @@
       "nonheading_segments": 5,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.25_root-pli-ms.json",
       "source_sha256": "ae6fbf2b616cda0d1798afcb5255bfc54af90790f00ad97ca75c7ab14e284baf",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F09",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
       "source": "https://suttacentral.net/an5.25/pli/ms"
     },
     {
@@ -494,9 +526,9 @@
       "nonheading_segments": 11,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.27_root-pli-ms.json",
       "source_sha256": "907222ff459f045bc3cda521445d12ba6386e275117f04e8f30d1a67778a1bc9",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F10",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
       "source": "https://suttacentral.net/an5.27/pli/ms"
     },
     {
@@ -508,9 +540,9 @@
       "nonheading_segments": 82,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.28_root-pli-ms.json",
       "source_sha256": "ccd23ed2cc17ea769956671c806138f75909d687c12341458c1e83c7894e3fed",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F10",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
       "source": "https://suttacentral.net/an5.28/pli/ms"
     },
     {
@@ -522,9 +554,9 @@
       "nonheading_segments": 5,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.29_root-pli-ms.json",
       "source_sha256": "deac9fbcc2828aa8e4f9f18f1d5e202948943bff32f0834f6e1fd1f65d7f23d9",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F11",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
       "source": "https://suttacentral.net/an5.29/pli/ms"
     },
     {
@@ -536,9 +568,9 @@
       "nonheading_segments": 45,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.30_root-pli-ms.json",
       "source_sha256": "d1d4bb50e8ab6945d53b092d696c05b82f5994e76ce83c58f4dbdbd8ff59aa87",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F12",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
       "source": "https://suttacentral.net/an5.30/pli/ms"
     },
     {
@@ -11456,7 +11488,10 @@
           "an5.168"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.168: close five-link list; Sāriputta speaker; an5.24: five-link virtue-to-release-knowledge chain, tree foliage simile",
+      "assessed_scope": "close_list_or_context_with_differences"
     },
     {
       "endpoints": [
@@ -12301,7 +12336,10 @@
           "an5.21"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.21: respect, conduct and trainee qualities; fulfilled virtue precedes fulfilled right view and right collectedness; ma49: T I 486c23–487a13; respect and proper conduct, three aggregates then liberation and nirvāṇa",
+      "assessed_scope": "close_list_or_context_with_differences"
     },
     {
       "endpoints": [
@@ -12434,7 +12472,10 @@
           "an5.22"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.22: same respect and training opening; ends in the three training aggregates; ma50: T I 487a17–b01; respect opening, extended restraint-to-nirvāṇa chain",
+      "assessed_scope": "close_list_or_context_with_differences"
     },
     {
       "endpoints": [
@@ -12512,7 +12553,10 @@
           "an5.24"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.24: five-link virtue-to-release-knowledge chain, tree foliage simile; ma46: T I 486a23–b21; Sāriputta; longer chain and bark simile",
+      "assessed_scope": "close_list_or_context_with_differences"
     },
     {
       "endpoints": [
@@ -12531,7 +12575,10 @@
           "an5.24"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.24: five-link virtue-to-release-knowledge chain, tree foliage simile; sa495: T II 129a09–26; Sāriputta, longer chain, tree roots to fruits, ends nirvāṇa without remainder",
+      "assessed_scope": "close_list_or_context_with_differences"
     },
     {
       "endpoints": [
@@ -12609,7 +12656,10 @@
           "an5.29"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.29: five walking benefits: journey, striving, little illness, digestion, enduring collectedness; ea-2.20: T II 879a05–09; five walking benefits, strength and removal of sleep differ; collectedness easily arises and persists",
+      "assessed_scope": "close_list_or_context_with_differences"
     },
     {
       "endpoints": [
@@ -12628,7 +12678,10 @@
           "an5.29"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.29: five walking benefits: journey, striving, little illness, digestion, enduring collectedness; sht-sutta46: SHT V 1108 M588 p103 143v1–2; surviving walking list includes phlegm, fourth partly restored, fifth long-lasting collectedness; fragment only",
+      "assessed_scope": "fragment_list"
     },
     {
       "endpoints": [
@@ -14638,7 +14691,10 @@
           "an10.3"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an10.3: adds non-regret, gladness, joy, calming and ease; an5.21: respect, conduct and trainee qualities; fulfilled virtue precedes fulfilled right view and right collectedness",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -14657,7 +14713,10 @@
           "an10.3"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an10.3: adds non-regret, gladness, joy, calming and ease; an5.22: same respect and training opening; ends in the three training aggregates",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -14676,7 +14735,10 @@
           "an10.3"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an10.3: adds non-regret, gladness, joy, calming and ease; an5.24: five-link virtue-to-release-knowledge chain, tree foliage simile",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -14714,7 +14776,10 @@
           "an10.4"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an10.4: Sāriputta; expanded chain, abridged text; an5.21: respect, conduct and trainee qualities; fulfilled virtue precedes fulfilled right view and right collectedness",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -14733,7 +14798,10 @@
           "an10.4"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an10.4: Sāriputta; expanded chain, abridged text; an5.22: same respect and training opening; ends in the three training aggregates",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -14752,7 +14820,10 @@
           "an10.4"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an10.4: Sāriputta; expanded chain, abridged text; an5.24: five-link virtue-to-release-knowledge chain, tree foliage simile",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -14847,7 +14918,10 @@
           "an11.3"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an11.3: separates disenchantment and dispassion; an5.21: respect, conduct and trainee qualities; fulfilled virtue precedes fulfilled right view and right collectedness",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -14866,7 +14940,10 @@
           "an11.3"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an11.3: separates disenchantment and dispassion; an5.22: same respect and training opening; ends in the three training aggregates",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -14885,7 +14962,10 @@
           "an11.3"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an11.3: separates disenchantment and dispassion; an5.24: five-link virtue-to-release-knowledge chain, tree foliage simile",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -14923,7 +15003,10 @@
           "an11.4"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an11.4: Sāriputta; separates disenchantment and dispassion; an5.21: respect, conduct and trainee qualities; fulfilled virtue precedes fulfilled right view and right collectedness",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -14942,7 +15025,10 @@
           "an11.4"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an11.4: Sāriputta; separates disenchantment and dispassion; an5.22: same respect and training opening; ends in the three training aggregates",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -14961,7 +15047,10 @@
           "an11.4"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an11.4: Sāriputta; separates disenchantment and dispassion; an5.24: five-link virtue-to-release-knowledge chain, tree foliage simile",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -15222,7 +15311,10 @@
           "an5.168"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.168: close five-link list; Sāriputta speaker; an5.21: respect, conduct and trainee qualities; fulfilled virtue precedes fulfilled right view and right collectedness",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -15241,7 +15333,10 @@
           "an5.168"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.168: close five-link list; Sāriputta speaker; an5.22: same respect and training opening; ends in the three training aggregates",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -15730,7 +15825,10 @@
           "an5.21"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.21: respect, conduct and trainee qualities; fulfilled virtue precedes fulfilled right view and right collectedness; an5.22: same respect and training opening; ends in the three training aggregates",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -15749,7 +15847,10 @@
           "an5.21"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.21: respect, conduct and trainee qualities; fulfilled virtue precedes fulfilled right view and right collectedness; an5.24: five-link virtue-to-release-knowledge chain, tree foliage simile",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -15768,7 +15869,10 @@
           "an5.21"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.21: respect, conduct and trainee qualities; fulfilled virtue precedes fulfilled right view and right collectedness; an6.50: adds sense restraint",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -15787,7 +15891,10 @@
           "an5.21"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.21: respect, conduct and trainee qualities; fulfilled virtue precedes fulfilled right view and right collectedness; an7.65: adds conscience and concern",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -15806,7 +15913,10 @@
           "an5.21"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.21: respect, conduct and trainee qualities; fulfilled virtue precedes fulfilled right view and right collectedness; an8.81: adds mindfulness and clear comprehension",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -15825,7 +15935,10 @@
           "an5.21"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.21: respect, conduct and trainee qualities; fulfilled virtue precedes fulfilled right view and right collectedness; ma44: T I 485c23–486a03; mindfulness and right knowledge as opening",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -15844,7 +15957,10 @@
           "an5.21"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.21: respect, conduct and trainee qualities; fulfilled virtue precedes fulfilled right view and right collectedness; ma45: T I 486a07–19; conscience, concern, reverence, confidence, reflection before mindfulness",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -15863,7 +15979,10 @@
           "an5.21"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.21: respect, conduct and trainee qualities; fulfilled virtue precedes fulfilled right view and right collectedness; ma46: T I 486a23–b21; Sāriputta; longer chain and bark simile",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -15882,7 +16001,10 @@
           "an5.21"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.21: respect, conduct and trainee qualities; fulfilled virtue precedes fulfilled right view and right collectedness; ma47: T I 486b24–c01; precepts followed by non-regret and longer chain",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -15901,7 +16023,10 @@
           "an5.21"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.21: respect, conduct and trainee qualities; fulfilled virtue precedes fulfilled right view and right collectedness; ma48: T I 486c04–19; Sāriputta; longer chain, tree roots",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -15920,7 +16045,10 @@
           "an5.21"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.21: respect, conduct and trainee qualities; fulfilled virtue precedes fulfilled right view and right collectedness; ma50: T I 487a17–b01; respect opening, extended restraint-to-nirvāṇa chain",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -15939,7 +16067,10 @@
           "an5.21"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.21: respect, conduct and trainee qualities; fulfilled virtue precedes fulfilled right view and right collectedness; sa495: T II 129a09–26; Sāriputta, longer chain, tree roots to fruits, ends nirvāṇa without remainder",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -15996,7 +16127,10 @@
           "an5.22"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.22: same respect and training opening; ends in the three training aggregates; an5.24: five-link virtue-to-release-knowledge chain, tree foliage simile",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -16015,7 +16149,10 @@
           "an5.22"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.22: same respect and training opening; ends in the three training aggregates; an6.50: adds sense restraint",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -16034,7 +16171,10 @@
           "an5.22"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.22: same respect and training opening; ends in the three training aggregates; an7.65: adds conscience and concern",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -16053,7 +16193,10 @@
           "an5.22"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.22: same respect and training opening; ends in the three training aggregates; an8.81: adds mindfulness and clear comprehension",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -16072,7 +16215,10 @@
           "an5.22"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.22: same respect and training opening; ends in the three training aggregates; ma44: T I 485c23–486a03; mindfulness and right knowledge as opening",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -16091,7 +16237,10 @@
           "an5.22"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.22: same respect and training opening; ends in the three training aggregates; ma45: T I 486a07–19; conscience, concern, reverence, confidence, reflection before mindfulness",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -16110,7 +16259,10 @@
           "an5.22"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.22: same respect and training opening; ends in the three training aggregates; ma46: T I 486a23–b21; Sāriputta; longer chain and bark simile",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -16129,7 +16281,10 @@
           "an5.22"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.22: same respect and training opening; ends in the three training aggregates; ma47: T I 486b24–c01; precepts followed by non-regret and longer chain",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -16148,7 +16303,10 @@
           "an5.22"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.22: same respect and training opening; ends in the three training aggregates; ma48: T I 486c04–19; Sāriputta; longer chain, tree roots",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -16167,7 +16325,10 @@
           "an5.22"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.22: same respect and training opening; ends in the three training aggregates; ma49: T I 486c23–487a13; respect and proper conduct, three aggregates then liberation and nirvāṇa",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -16186,7 +16347,10 @@
           "an5.22"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.22: same respect and training opening; ends in the three training aggregates; sa495: T II 129a09–26; Sāriputta, longer chain, tree roots to fruits, ends nirvāṇa without remainder",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -16226,7 +16390,10 @@
           "an5.24"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.24: five-link virtue-to-release-knowledge chain, tree foliage simile; an6.50: adds sense restraint",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -16245,7 +16412,10 @@
           "an5.24"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.24: five-link virtue-to-release-knowledge chain, tree foliage simile; an7.65: adds conscience and concern",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -16264,7 +16434,10 @@
           "an5.24"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.24: five-link virtue-to-release-knowledge chain, tree foliage simile; an8.81: adds mindfulness and clear comprehension",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -16283,7 +16456,10 @@
           "an5.24"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.24: five-link virtue-to-release-knowledge chain, tree foliage simile; ma44: T I 485c23–486a03; mindfulness and right knowledge as opening",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -16302,7 +16478,10 @@
           "an5.24"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.24: five-link virtue-to-release-knowledge chain, tree foliage simile; ma45: T I 486a07–19; conscience, concern, reverence, confidence, reflection before mindfulness",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -16321,7 +16500,10 @@
           "an5.24"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.24: five-link virtue-to-release-knowledge chain, tree foliage simile; ma47: T I 486b24–c01; precepts followed by non-regret and longer chain",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -16340,7 +16522,10 @@
           "an5.24"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.24: five-link virtue-to-release-knowledge chain, tree foliage simile; ma48: T I 486c04–19; Sāriputta; longer chain, tree roots",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -16359,7 +16544,10 @@
           "an5.24"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.24: five-link virtue-to-release-knowledge chain, tree foliage simile; ma49: T I 486c23–487a13; respect and proper conduct, three aggregates then liberation and nirvāṇa",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -16378,7 +16566,10 @@
           "an5.24"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.24: five-link virtue-to-release-knowledge chain, tree foliage simile; ma50: T I 487a17–b01; respect opening, extended restraint-to-nirvāṇa chain",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -16416,7 +16607,10 @@
           "an5.30"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.30: fame and four joys, five outcomes ending in disenchantment toward grasping; an8.86: shared narrative opening, expanded social context and different conclusion",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -16435,7 +16629,10 @@
           "an5.30"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md",
+      "note": "an5.30: fame and four joys, five outcomes ending in disenchantment toward grasping; sa1250: T II 343b07–344a07; shared donors, four joys and rain simile; ending joins aggregates and six contact bases",
+      "assessed_scope": "contextual_resemblance"
     },
     {
       "endpoints": [
@@ -20160,7 +20357,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.21_variant-pli-ms.json",
         "sha256": "d691773a60bf5107d164390e99eb0e12e27902ad57330d92b09cdf7729b8a4b4",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.221:1.3": [
@@ -20248,7 +20446,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.23_variant-pli-ms.json",
         "sha256": "a7a298ac0c378c368cd121e2de0c6ca6522adfe19a30c708887daca272be5725",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.23:1.5": [
@@ -20256,7 +20455,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.23_variant-pli-ms.json",
         "sha256": "c81d0a7cd4ff4350b34118367424acf775093779913ae038958c2a18492b7810",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.23:1.6": [
@@ -20264,7 +20464,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.23_variant-pli-ms.json",
         "sha256": "a48cf250bb8b011408bee9428d2147f3d69a3f58a0e5bd4c958d0b21bffa887b",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.23:2.3": [
@@ -20272,7 +20473,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.23_variant-pli-ms.json",
         "sha256": "561a00d72c968b1d25986ed34ce4da7bfc6fc739d6f37a48a1ef64e6b3d9054a",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.23:3.1": [
@@ -20280,7 +20482,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.23_variant-pli-ms.json",
         "sha256": "c7a3fd6e63b8d85bd7abf2f5e3996921053f6a87e8569bb6d8b1a7751cb1803d",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.23:6.1": [
@@ -20288,7 +20491,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.23_variant-pli-ms.json",
         "sha256": "e66ba062fce3ce8d81f652801e1de66a3cc1457fc490a2b8fcc0bccc271affdc",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.240:3.1": [
@@ -20360,7 +20564,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.26_variant-pli-ms.json",
         "sha256": "5b755aeaf2c225cf91aa70506ba2c4ca7375602044064018c95b1e0da279839c",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.26:2.7": [
@@ -20368,7 +20573,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.26_variant-pli-ms.json",
         "sha256": "d2b9d0e05d2213701f99505ceafa4dc54769d02459134044f345500883fbf3fe",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.272:1.1": [
@@ -20400,7 +20606,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.27_variant-pli-ms.json",
         "sha256": "0a2b2e132bb5a5927994c02b9505ee3bb1f4bb6357ba891a54d0d005a461ee5b",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.27:1.7": [
@@ -20408,7 +20615,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.27_variant-pli-ms.json",
         "sha256": "7da4f3acc049dc99ce016b2fb90f09c0e8bc8d31497840084d358361e33f9afb",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.27:1.8": [
@@ -20416,7 +20624,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.27_variant-pli-ms.json",
         "sha256": "70ae2b074fa422162b7b90eb67bc97e0fcb99c2e55dbb2968ad39127693ca8a5",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.28:0.3": [
@@ -20424,7 +20633,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.28_variant-pli-ms.json",
         "sha256": "95bdcafe3dd8df2452904ec3b11cf0168ef80c522a3085d5b732eff0202e8e68",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.28:10.1": [
@@ -20432,7 +20642,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.28_variant-pli-ms.json",
         "sha256": "ff9851774df657c2d2f171797c5fb2a0e038b736fa1a31450b87c3ac3a9d92a2",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.28:2.4": [
@@ -20440,7 +20651,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.28_variant-pli-ms.json",
         "sha256": "8406c0edb280c0e1f0a36ebe7d175439c890dde05cd4de5f601e4619886d43e1",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.28:3.4": [
@@ -20448,7 +20660,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.28_variant-pli-ms.json",
         "sha256": "3d9ecd4b7b3102fbe3d3ab1eb9f8e86e5c21636938e880545de1f1b10a79939a",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.28:6.2": [
@@ -20456,7 +20669,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.28_variant-pli-ms.json",
         "sha256": "774d1a5ae4b5e39c06f98f7b7b30ac6cb3a2cedf8407ece01e4347ef6195f885",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.28:6.4": [
@@ -20464,7 +20678,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.28_variant-pli-ms.json",
         "sha256": "3f7c3f25171ba9bcd48fb39bc7b6de4a539e645bc1799ef15c36f1843459d70f",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.28:7.1": [
@@ -20472,7 +20687,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.28_variant-pli-ms.json",
         "sha256": "180c070e5875bfc69af12b0dcbfef354ad68198714a667430ac0f361571098b5",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.28:8.2": [
@@ -20480,7 +20696,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.28_variant-pli-ms.json",
         "sha256": "d667320fef3a11748de9c7d90cba21c1fd7fcf6df0144a1cd007801958ae152d",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.29:0.3": [
@@ -20488,7 +20705,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.29_variant-pli-ms.json",
         "sha256": "1224d95542b0f4a9fb53a00d4bf9c10401b0d07ab644adc37a10d46f3e0c5576",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.2:0.3": [
@@ -20522,7 +20740,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.30_variant-pli-ms.json",
         "sha256": "5eb2b3e975fb5caaa3e21b4fd643e30f57f6e2bc3ae0129b23364395dbaaa426",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.30:2.7": [
@@ -20530,7 +20749,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.30_variant-pli-ms.json",
         "sha256": "ee75873f00d853a1ab4827e53e1bb827e0e399f88b97ba051b43d792c7f57060",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.30:4.8": [
@@ -20538,7 +20758,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.30_variant-pli-ms.json",
         "sha256": "7de6c77c324ff981b6a2317a42a550a797846817f1891a6d8a8b1e27d69d7257",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "exact pinned string inspected 2026-12-31"
       }
     ],
     "an5.31:13.1": [
@@ -22187,6 +22408,96 @@
       "note": "T II 188a20–b01; seven powers; four right efforts, mindfulness establishments, dhyānas and truths.",
       "source": "https://suttacentral.net/sa691/lzh/taisho",
       "review_source": "_maintainers/anguttara/an5-powers-20261230.md"
+    },
+    {
+      "seed": "an5.25",
+      "witness": "mn43:13–14",
+      "status": "context_read",
+      "method": "Pinned primary corpus, lexical discovery, prior review or institutional edition",
+      "assessment": "close_section",
+      "note": "Five supports of right view; hearing others and wise attention as arising conditions.",
+      "source": "https://suttacentral.net/mn43/pli/ms#14.1",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md"
+    },
+    {
+      "seed": "an5.25",
+      "witness": "ma211",
+      "status": "context_read",
+      "method": "Pinned primary corpus, lexical discovery, prior review or institutional edition",
+      "assessment": "close_section",
+      "note": "T I 790c25–791a15; truth rather than discussion.",
+      "source": "https://suttacentral.net/ma211/lzh/taisho",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md"
+    },
+    {
+      "seed": "an5.27",
+      "witness": "dn34:1.6.68–75",
+      "status": "context_read",
+      "method": "Pinned primary corpus, lexical discovery, prior review or institutional edition",
+      "assessment": "close_section",
+      "note": "Five knowledges as right collectedness.",
+      "source": "https://suttacentral.net/dn34/pli/ms#1.6.68",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md"
+    },
+    {
+      "seed": "an5.27",
+      "witness": "sf107#mit5.8",
+      "status": "context_read",
+      "method": "Pinned primary corpus, lexical discovery, prior review or institutional edition",
+      "assessment": "fragment_section",
+      "note": "Four reordered items; fifth mindful entry/emergence; substantial editorial supplements.",
+      "source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf107.html#mit5.8",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md"
+    },
+    {
+      "seed": "an5.27",
+      "witness": "an3.101:2.5",
+      "status": "context_read",
+      "method": "Pinned primary corpus, lexical discovery, prior review or institutional edition",
+      "assessment": "formula",
+      "note": "Settling rather than forcing; earlier pilot reread.",
+      "source": "https://suttacentral.net/an3.101/pli/ms#2.5",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md"
+    },
+    {
+      "seed": "an5.28",
+      "witness": "dn2:75–82",
+      "status": "context_read",
+      "method": "Pinned primary corpus, lexical discovery, prior review or institutional edition",
+      "assessment": "section",
+      "note": "Four jhāna suffusion similes; not reviewing fifth development.",
+      "source": "https://suttacentral.net/dn2/pli/ms#75.1",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md"
+    },
+    {
+      "seed": "an5.29",
+      "witness": "t1428:1005c28–29",
+      "status": "context_read",
+      "method": "Pinned primary corpus, lexical discovery, prior review or institutional edition",
+      "assessment": "vinaya_list",
+      "note": "Five walking benefits; capacity for reflection instead of striving.",
+      "source": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T22/T22n1428.xml",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md"
+    },
+    {
+      "seed": "an5.30",
+      "witness": "an6.42",
+      "status": "context_read",
+      "method": "Pinned primary corpus, lexical discovery, prior review or institutional edition",
+      "assessment": "shared_opening",
+      "note": "Different endings; forest compared with urban dwelling.",
+      "source": "https://suttacentral.net/an6.42/pli/ms",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md"
+    },
+    {
+      "seed": "an5.24",
+      "witness": "SHT VI 1360 A5",
+      "status": "reviewed_reused",
+      "method": "Pinned primary corpus, lexical discovery, prior review or institutional edition",
+      "assessment": "fragment_formula",
+      "note": "Previously reviewed, prīti/prasrabdhiḥ only, preceding restored prāmodyam.",
+      "source": "/ethical-purification-to-jhana-research.html",
+      "review_source": "_maintainers/anguttara/an5-conditions-20261231.md"
     }
   ],
   "prior_citation_leads": {
@@ -23523,10 +23834,12 @@
     "Legacy groups and variant locations are metadata, not confirmation or selected readings.",
     "Complete independent multilingual lexical and thematic discovery, further editions, fragment and apparatus checks remain open.",
     "AN5.26 Pāli DN33/DN34 sections are not full independent discourse reviews; further Āgama, Sanskrit and Tibetan counterparts need contextual review.",
-    "T1536.6 later carrier is not independent EBT; explanatory material after the five-base passage not reviewed."
+    "T1536.6 later carrier is not independent EBT; explanatory material after the five-base passage not reviewed.",
+    "AN 5.21–30: all pinned direct/reverse groups adjudicated; further independent discovery and manuscript apparatus remain open. SHT V 1108 read in printed edition, not manuscript autopsy."
   ],
   "pilot_review": "_maintainers/anguttara/an5-pilot-20261230.md",
   "batch_reviews": [
-    "_maintainers/anguttara/an5-powers-20261230.md"
+    "_maintainers/anguttara/an5-powers-20261230.md",
+    "_maintainers/anguttara/an5-conditions-20261231.md"
   ]
 }
