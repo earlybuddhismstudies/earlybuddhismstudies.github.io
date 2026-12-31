@@ -201,3 +201,32 @@ assert.ok(!index.routes.has('dn14-conditionality-collected-inquiry'));
 assert.equal(index.routes.get('sn12reeds-disengagement').edges.filter(e=>e.startsWith('conditional-disengagement-')&&e!=='conditional-disengagement-release').length,12);
 assert.equal(index.routes.get('sa288-reeds-disengagement').edges.filter(e=>e.startsWith('conditional-disengagement-')&&e!=='conditional-disengagement-release').length,10);
 assert.match(index.sources.get('sf6-city-edition').note,/not an independent extra manuscript/);
+
+  
+// The Mahāvadānasūtra critical edition: distinguish prose, verse and lacuna.
+assert.ok(index.routeEdges.get('mav2003-conditionality-prose-arising').has('vinnana-namarupa-reciprocal'));
+assert.ok(!index.routes.get('mav2003-conditionality-prose-arising').nodes.includes('avijja'));
+assert.ok(index.routes.get('mav2003-conditionality-prose-cessation').nodes.includes('avijja'));
+assert.ok(index.routes.get('mav2003-conditionality-verse-upstream').nodes.includes('avijja'));
+assert.ok(!index.routeEdges.get('mav2003-conditionality-verse-upstream').has('da-upadana-bhava'));
+assert.ok(index.routes.get('mav2003-conditionality-verse-birth').nodes.includes('bhava'));
+assert.equal(related(index,'fourfold-knowledge','mav2003-conditionality-fourfold').filter(e=>e.type==='object').length,11);
+assert.ok(index.routes.get('mav2003-conditionality-aggregates').nodes.includes('khandha'));
+assert.match(index.sources.get('mav2003-conditionality').note,/1982 SF 28 edition not individually collated/);
+
+// Intention and renewal: textual variants, joint absence and different consequences.
+assert.ok(index.routes.get('an377-renewal-established').nodes.includes('established-intention'));
+assert.ok(index.routes.get('an377-renewal-established').nodes.includes('established-aspiration'));
+assert.ok(!index.routes.get('an377-renewal-established').nodes.includes('established-consciousness'));
+assert.ok(index.routes.get('sn1239-cetana-arising').nodes.includes('entry-namarupa'));
+assert.ok(index.routes.get('sn1240-cetana-arising').nodes.includes('nati-inclination'));
+assert.ok(index.routes.get('sa361-cetana-arising').nodes.includes('entry-namarupa'));
+assert.ok(!index.routes.get('sa361-cetana-arising').nodes.includes('nati-inclination'));
+for(const s of ['sa359','sa360','sa361']) assert.ok(!index.routeEdges.get(s+'-cetana-arising').has('latent-establish-consciousness'));
+for(const s of ['sn1239','sn1240']) assert.ok(index.routeEdges.get(s+'-cetana-arising').has('latent-establish-consciousness'));
+assert.ok(index.routes.get('sn1238-no-establishment').nodes.includes('no-intending-planning-tendency'));
+assert.ok(index.routes.get('an3111-skillful').nodes.includes('pleasant-kamma-fruition'));
+assert.ok(index.routes.get('an3111-skillful').nodes.includes('kamma-cessation'));
+assert.ok(!index.routes.get('an3111-unskillful').nodes.includes('kamma-cessation'));
+assert.ok(index.routes.get('sf159-formations-cessation').nodes.includes('productive-formations'));
+assert.ok(!index.routes.has('sf159-formations-arising'));
