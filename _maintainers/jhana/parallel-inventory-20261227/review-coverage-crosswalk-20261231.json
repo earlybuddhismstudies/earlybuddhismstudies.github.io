@@ -73,16 +73,16 @@
   ],
   "summary": {
     "frozen_pairs": 1219,
-    "indexed_pairs": 734,
-    "unmapped_pairs": 485,
-    "base_groups_with_index_records": 168,
-    "base_groups_all_pairs_mapped": 156,
-    "base_groups_unmapped_entirely": 53,
+    "indexed_pairs": 785,
+    "unmapped_pairs": 434,
+    "base_groups_with_index_records": 170,
+    "base_groups_all_pairs_mapped": 158,
+    "base_groups_unmapped_entirely": 51,
     "routing_classes": {
-      "review-record": 627,
-      "related-or-bounded-record": 62,
-      "unresolved-or-locator-only": 40,
-      "mixed-review-and-gap-records": 4,
+      "review-record": 645,
+      "related-or-bounded-record": 85,
+      "unresolved-or-locator-only": 47,
+      "mixed-review-and-gap-records": 7,
       "screen-only": 1
     },
     "unmatched_source_records": 25
@@ -336,6 +336,11 @@
       "blob": "1e7cee35a8adc495e8ab0d94d265f9b3a5bfc100",
       "base_revision": "c78d7acd359ef3c918f46fcd66f7dfa7359226ee",
       "scope": "34 exact frozen pair dispositions, 27 prior records/gaps and one base-only contextual check within that number, seven new bounded original checks. Immutable source references; not whole-witness completeness."
+    },
+    "review-routing-sangiti-dasottara-20261231.md": {
+      "blob": "099001fcde9c1702c695d47a8fc5eb7e0f625b50",
+      "base_revision": "ae9f8e8768904abf586d89d84fb0df2dde7ab9f6",
+      "scope": "51 exact Saṅgīti/Daśottara frozen dispositions; 23 newly checked or newly aligned comparison units (10 later reception), 28 prior/paired/gap entries. Pinned editions and actual scope, no new independent recension or complete witness collation."
     }
   },
   "review_references": [
@@ -3716,6 +3721,363 @@
       "status": "Prior SHT19 extant leaf belongs to DN6:3–4; DN7 actual Pāli is closely paralleled by DN6:15–19. No corresponding Jāliya dialogue on surviving reviewed leaf; relation is bounded contextual linkage, not proof of a separate Sanskrit DN7 source.",
       "kind": "related-or-bounded-record",
       "notes": "Previous review, recorded limitation or base-only contextual check; see dossier for exact pinned proof."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L107",
+      "status": "Complete received ARV 1 outline and aggregate list, later classification/context. Actual DN33:2.1.4–5; outline keeps dhyāna, formless and immeasurable groups separate. No numbered sequence of aggregate abandonment.",
+      "kind": "related-or-bounded-record",
+      "notes": "New or newly aligned bounded original-language/reception comparison; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L108",
+      "status": "Complete received ARV 10, four brahmavihāras/pervasion with unusual samādhi-mucya wording. DN33:1.11.51–55 appamaññā; separate from four dhyānas. Later reception, no equation of four sets.",
+      "kind": "related-or-bounded-record",
+      "notes": "New or newly aligned bounded original-language/reception comparison; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L109",
+      "status": "Complete ARV 14, four efforts; first abandon arisen then prevent unarisen, reversed from DN33:1.11.9–13. Later list, not degrees or meditative stages.",
+      "kind": "related-or-bounded-record",
+      "notes": "New or newly aligned bounded original-language/reception comparison; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L110",
+      "status": "Complete ARV 15, desire, energy, mind, investigation with balanced effort and relinquishment; DN33:1.11.14–18 places mind before energy; MN16:26 matches ARV15 order. Later reception, no early independently dated proof.",
+      "kind": "related-or-bounded-record",
+      "notes": "New or newly aligned bounded original-language/reception comparison; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L111",
+      "status": "Complete ARV 2 five appropriated aggregates parallel DN33:2.1.6–7; separate general and grasping categories. Later context only.",
+      "kind": "related-or-bounded-record",
+      "notes": "New or newly aligned bounded original-language/reception comparison; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L112",
+      "status": "Full ARV 26 later marks and attributed moral causes; previous keyword/heading only. Closing references samādhi; no direct equivalent heading in DN33 root or aligned frozen segment. Related compilation scope, not whole discourse, no meditative technique or bodily truth claim.",
+      "kind": "related-or-bounded-record",
+      "notes": "New or newly aligned bounded original-language/reception comparison; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L113",
+      "status": "Complete ARV 4 alternates six internal and six external fields; DN33:2.2.4–7 groups separately. Later classification, no inference about absence of senses.",
+      "kind": "related-or-bounded-record",
+      "notes": "New or newly aligned bounded original-language/reception comparison; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L114",
+      "status": "Prior README L14 identified ARV 8 four numbered formulas; actual complete received section rechecked against DN33:1.11.19–23. Later compilation, no new independent recension.",
+      "kind": "related-or-bounded-record",
+      "notes": "Earlier review, same-source cross-relation, base-only alignment or explicit edition gap; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L115",
+      "status": "Earlier directly checked DĀ10 (53c07–13) five mental obstacles, now aligned to actual DN33:2.1.76–83 and DN34:1.6.23–34, not hindrance list. Further shared list-group relations; exact prior evidence in Threefold.",
+      "kind": "review-record",
+      "notes": "Earlier review, same-source cross-relation, base-only alignment or explicit edition gap; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L116",
+      "status": "DĀ9 direct targeted new four formulas (T I50c18–23; third 捨念進), seven stations and nine abodes, earlier mastery/totality, supports and speech review reused. Bounded original comparison, not exhaustive DĀ9 collation.",
+      "kind": "review-record",
+      "notes": "New or newly aligned bounded original-language/reception comparison; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L117",
+      "status": "Received short EĀ37.1 complete rechecked at actual DN33:2.2.37–49. Six interpersonal principles, EĀ lacks explicit conduct→collectedness clause at this locus unlike DN33/DĀ10. Earlier Nīvaraṇa selected another group.",
+      "kind": "review-record",
+      "notes": "New or newly aligned bounded original-language/reception comparison; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L118",
+      "status": "Full received EĀ39.5, seven stations of consciousness, actual DN33:2.3.28–42 and DN34:1.8.10–26. Seclusion/diligence ending, not seven techniques; previous hindrance register noted different group.",
+      "kind": "review-record",
+      "notes": "New or newly aligned bounded original-language/reception comparison; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L119",
+      "status": "Full received EĀ44.1 and CBETA apparatus, nine abodes announced but eight printed (no separate non-percipient beings); T12 puts non-percipient at end, Pāli/DĀ9/10/11 fifth. Exact omission limited to received text; not proof of earlier omission.",
+      "kind": "review-record",
+      "notes": "New or newly aligned bounded original-language/reception comparison; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L120",
+      "status": "Full received EĀ51.4 exact two lists, confession/non-reform and heavenly aim as impediments, five different bonds, egg comparison, ending human/heavenly rebirth. DN33:2.1.76–94. Prior Nīvaraṇa scope re-aligned; no ordinal attainment.",
+      "kind": "review-record",
+      "notes": "New or newly aligned bounded original-language/reception comparison; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L121",
+      "status": "Full received MĀ206 exact lists and CBETA variants, mental stakes, different bonds, positive/negative repeated difficult phrase 自方便斷燕坐, bases plus capability and egg comparison; DN33:2.1.76–94, MN16. Not identical to Pāli; no numbered dhyāna.",
+      "kind": "review-record",
+      "notes": "New or newly aligned bounded original-language/reception comparison; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L122",
+      "status": "Pj1:8.1.17–22 actual formula at 8.1.18, DN33:1.10.114–115; purpose-specific legal definition says higher ethical conduct intended, not reallocation of the three trainings or identifier of a stage.",
+      "kind": "related-or-bounded-record",
+      "notes": "New or newly aligned bounded original-language/reception comparison; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L123",
+      "status": "Kd14:14.3.4–26 actual six dispute roots and prevention of recurrence; 14.3.3 separately names wholesome/unwholesome roots for legal issue category. DN33:2.2.50–62, prior indexed True Dhamma. No claim every procedural root is an unwholesome disposition.",
+      "kind": "related-or-bounded-record",
+      "notes": "New or newly aligned bounded original-language/reception comparison; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L124",
+      "status": "Actual shared Pāṭaligāma five harms and benefits of conduct DN33:2.1.36–57 / Kd6:28.4–5; prior Lay L335 direct review with DN16/Ud8.6/SF245/T1451, new base-only alignment. No numbered attainment.",
+      "kind": "related-or-bounded-record",
+      "notes": "Earlier review, same-source cross-relation, base-only alignment or explicit edition gap; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L125",
+      "status": "Stache-Rosen 1968 same digital composite as SF253 footer, prior and present markup checks; exact separate printed apparatus unavailable. Do not double count as independent manuscript or complete separate edition.",
+      "kind": "mixed-review-and-gap-records",
+      "notes": "Earlier review, same-source cross-relation, base-only alignment or explicit edition gap; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L126",
+      "status": "Tripāṭhī 1985 Nipāta II pp.191–199 exact printed edition not retrieved; prior access attempts identified title only. No absence inference.",
+      "kind": "unresolved-or-locator-only",
+      "notes": "Earlier review, same-source cross-relation, base-only alignment or explicit edition gap; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L127",
+      "status": "SF253 digital composite Wal4.4 SC113–116 and Wal8.9 SC283–289 exact original markup recheck: preserved first through fourth scraps vs supplied clauses, bodily beautiful liberation fragment. Earlier mastery/totality and speech records retained. Full print apparatus uninspected.",
+      "kind": "review-record",
+      "notes": "New or newly aligned bounded original-language/reception comparison; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L128",
+      "status": "Prior seven printed BLSF I fragments /34,/131,/135,/182,/198,/242,/260 all transliterations inspected, /135 recto c partial energy/joy in VII.1, others four/five/six groups. Exact scope in DVC-S014 and retrieval ledger; no newly preserved complete factor list.",
+      "kind": "review-record",
+      "notes": "Earlier review, same-source cross-relation, base-only alignment or explicit edition gap; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L129",
+      "status": "Hartmann 1991/1992 pp.246–258 dissertation exact text unavailable (earlier edition-access record). Metadata only; no source text counted.",
+      "kind": "unresolved-or-locator-only",
+      "notes": "Earlier review, same-source cross-relation, base-only alignment or explicit edition gap; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L130",
+      "status": "Hoernle 1916 pp.16–24, plate III nos.1–2, prior digitized printed recension/OCR threefold/fourfold pieces, scope rechecked in DVC-S009; not whole sevenfold/meditation formula.",
+      "kind": "related-or-bounded-record",
+      "notes": "Earlier review, same-source cross-relation, base-only alignment or explicit edition gap; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L131",
+      "status": "All 15 SHT named entries prior official edition-locus/ALTO decisions, 1414 uncertain, no diplomatic reading; 1922 catalogue fourfold dhyāna, 2214 III.47–IV.2. Later printed partial source and open loss retained.",
+      "kind": "mixed-review-and-gap-records",
+      "notes": "Earlier review, same-source cross-relation, base-only alignment or explicit edition gap; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L132",
+      "status": "Cross-family resembling relation to Daśottara; ten SHT Sūtra 22 entries prior edition/OCR and several printed transcriptions. Related lists only, no extra separate Saṅgīti recension or exact parallel sections proved.",
+      "kind": "related-or-bounded-record",
+      "notes": "Earlier review, same-source cross-relation, base-only alignment or explicit edition gap; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L133",
+      "status": "T12 four dhyānas T I228b29–c07 (one perception, pleasure/pain perception wording), seven stations T I232c12–20 and nine abodes ending with non-percipient; early mastery and totalities bounded review reused. Newly targeted original formula check, not full collation.",
+      "kind": "review-record",
+      "notes": "New or newly aligned bounded original-language/reception comparison; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L134",
+      "status": "Related Daśottara T13, exact seven stations (236b26–c08 six explicit rows, sixth omitted, irregular final perception), eight liberations (238a19–b02 difficult wording) original lines and apparatus rechecked. Related recitation, not whole DN33 parallel.",
+      "kind": "related-or-bounded-record",
+      "notes": "New or newly aligned bounded original-language/reception comparison; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L135",
+      "status": "Later scholastic original, T XXVI416b29–c21,418a13–b18 (and nearby explanation). Five mental stakes and bonds, MĀ206-like variation, seclusion/relinquishment meaning; no numbered dhyāna. One later reception host.",
+      "kind": "related-or-bounded-record",
+      "notes": "New or newly aligned bounded original-language/reception comparison; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L136",
+      "status": "Later scholastic bounded original 431a16–b25 roots of dispute and preventing recurrence,431b26–432b16 concord/equal conduct and view,434a17–435a03 six birth/action combinations, two release narratives. Prior indexed not collated; no early independent authority.",
+      "kind": "related-or-bounded-record",
+      "notes": "New or newly aligned bounded original-language/reception comparison; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L137",
+      "status": "Later scholastic bounded original 441a18–c07 gift motives and extended ethical-affective sequence + one-domain verse; effort pairs 441c08–442c05; merit-rebirths 442c06–21; eight liberations 443a26–445b13 with detailed later object stabilization and cessation interpretation. One host, not early source foundation.",
+      "kind": "related-or-bounded-record",
+      "notes": "New or newly aligned bounded original-language/reception comparison; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L138",
+      "status": "Prior targeted direct DĀ10 and DN34 source loci, including five hindrances/stakes, effort, five aggregates, brahmavihāras, stages and cessation (sound vs sensual perception), ten courses; actual shared seven stations/nine abodes confirmed here; no exhaustive collation.",
+      "kind": "review-record",
+      "notes": "Earlier review, same-source cross-relation, base-only alignment or explicit edition gap; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L139",
+      "status": "New complete received DĀ11 related five tasks per number, body mindfulness, calm/observation, three concentrations, separate five adept aggregates, nine joy roots and cessations (sound thorn first), ten right factors and adept qualities. Distinct five-by-ten framework, not equivalent whole recitation.",
+      "kind": "related-or-bounded-record",
+      "notes": "New or newly aligned bounded original-language/reception comparison; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L140",
+      "status": "Cross-recitation related DĀ9 with seven stations, nine abodes and eight liberations; exact selected DĀ9 formulas reviewed above, direct Saṅgīti not another Daśottara witness.",
+      "kind": "related-or-bounded-record",
+      "notes": "Earlier review, same-source cross-relation, base-only alignment or explicit edition gap; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L141",
+      "status": "Previously reviewed EĀ37.5 MN6/AN10.71 aspiration narrative, exact catalogue reversed range 1.7.83–1; actual DN34:1.7.83–93 six knowledges. EĀ37.5 T II712a21–b23 names aspiration to four dhyānas and other capacities, separately ethical foundation and ending influxes, not same ordered six-list or universal temporal requirement.",
+      "kind": "review-record",
+      "notes": "Earlier review, same-source cross-relation, base-only alignment or explicit edition gap; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L142",
+      "status": "Same EĀ39.5 newly aligned short source as DN33 row19; actual DN34:1.8.10–26 seven consciousness stations to fully understand. Not a second source or separate numbered meditation method.",
+      "kind": "review-record",
+      "notes": "Earlier review, same-source cross-relation, base-only alignment or explicit edition gap; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L143",
+      "status": "Same EĀ51.4 source as DN33 row21, actual DN34:1.6.23–34 five mental stakes; distinct list and correction/egg imagery, not full separate witness.",
+      "kind": "review-record",
+      "notes": "Earlier review, same-source cross-relation, base-only alignment or explicit edition gap; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L144",
+      "status": "Same directly reviewed MĀ206 source as DN33 row22, actual DN34:1.6.23–34 shared mental obstacles, different bonds and fifteen-factor framework including capability; no numbered meditation formula. No duplicate review counted.",
+      "kind": "review-record",
+      "notes": "Earlier review, same-source cross-relation, base-only alignment or explicit edition gap; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L145",
+      "status": "SF107 Mit8.7 full edited eight liberations, third partly supplied letter, 4th–7th explicit corresponding-deva comparisons; Mit9.8 first four names supplied. Prior mastery/totality reviews and later physical-print Or.15009/542 remain distinct.",
+      "kind": "review-record",
+      "notes": "New or newly aligned bounded original-language/reception comparison; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L146",
+      "status": "Pauly1957 p.281, exact text previously unavailable. Prior dated access attempts and metadata; not proof of absence.",
+      "kind": "unresolved-or-locator-only",
+      "notes": "Earlier review, same-source cross-relation, base-only alignment or explicit edition gap; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L147",
+      "status": "Pauly1959 pp.248–249 (DS1), exact printed locus unavailable; contextual later catalogue/Threefold edition notes only.",
+      "kind": "unresolved-or-locator-only",
+      "notes": "Earlier review, same-source cross-relation, base-only alignment or explicit edition gap; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L148",
+      "status": "Schlingloff1962 Daśottara IX–X, exact printed text unavailable. Other verified later fragments of IX–X not assumed exact identity or complete edition.",
+      "kind": "unresolved-or-locator-only",
+      "notes": "Earlier review, same-source cross-relation, base-only alignment or explicit edition gap; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L149",
+      "status": "Tripāṭhī1980 introduction pp.353–358, earlier exact text access unsuccessful; title and locus distinction only.",
+      "kind": "unresolved-or-locator-only",
+      "notes": "Earlier review, same-source cross-relation, base-only alignment or explicit edition gap; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L150",
+      "status": "Prior six BLSF I directly reviewed fragments /33,/46,/142,/195,/250,/254; V.9–VI, VIII, IX, X scopes and marked partial readings. Both DVC ledger and current Threefold printed follow-up retained.",
+      "kind": "review-record",
+      "notes": "Earlier review, same-source cross-relation, base-only alignment or explicit edition gap; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L151",
+      "status": "Hartmann1991/1992 pp.124–141 exact edition unavailable; separate later BLSF Daśottara pieces do not settle exact missing original edition.",
+      "kind": "unresolved-or-locator-only",
+      "notes": "Earlier review, same-source cross-relation, base-only alignment or explicit edition gap; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L152",
+      "status": "Cross-family resemblance to Saṅgīti, prior 15 individual SHT10 locus decisions and uncertain 1414, not a separately established Daśottara witness. No reconstruction from shared list themes.",
+      "kind": "related-or-bounded-record",
+      "notes": "Earlier review, same-source cross-relation, base-only alignment or explicit edition gap; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L153",
+      "status": "All ten exact SHT22 antecedent OCR/locus decisions, direct printed III915, IX2101, IX2215 and further Threefold 863/1682 etc. Prior uncertain 1646A assignment and incomplete manuscript collation retained; no completed whole recension.",
+      "kind": "mixed-review-and-gap-records",
+      "notes": "Earlier review, same-source cross-relation, base-only alignment or explicit edition gap; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L154",
+      "status": "Related Saṅgīti T12, newly checked formulas as DN33 row34 plus previously verified mastery/totalities; parallel list context, not independent whole DN34 recension.",
+      "kind": "related-or-bounded-record",
+      "notes": "Earlier review, same-source cross-relation, base-only alignment or explicit edition gap; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L155",
+      "status": "T13 prior bounded primary Daśottara checks plus newly inspected actual irregular stations and liberation wording at DN33 row35. Preserve seven stations count/line omissions, no duplicate distinct document.",
+      "kind": "review-record",
+      "notes": "Earlier review, same-source cross-relation, base-only alignment or explicit edition gap; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L156",
+      "status": "Same later T1536.6 mental-stakes group, T XXVI416b29, actual DN34:1.6.23–34, other related bonds in same host, not another independent early witness.",
+      "kind": "related-or-bounded-record",
+      "notes": "Earlier review, same-source cross-relation, base-only alignment or explicit edition gap; exact scope in dossier."
+    },
+    {
+      "source": "review-routing-sangiti-dasottara-20261231.md",
+      "locator": "L157",
+      "status": "Same T1536.9 later host as DN33 row38, DN34:2.1.84–120 effort and :190–208 eight liberations, exact extended object procedures, later interpretation not early basis.",
+      "kind": "related-or-bounded-record",
+      "notes": "Earlier review, same-source cross-relation, base-only alignment or explicit edition gap; exact scope in dossier."
     }
   ],
   "pairs": [
@@ -6880,6 +7242,618 @@
         347,
         348,
         349
+      ]
+    },
+    {
+      "base": "dn33",
+      "witness": "arv1",
+      "inventory": [
+        "parallel-05.json",
+        8
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        518
+      ]
+    },
+    {
+      "base": "dn33",
+      "witness": "arv10",
+      "inventory": [
+        "parallel-05.json",
+        9
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        519
+      ]
+    },
+    {
+      "base": "dn33",
+      "witness": "arv14",
+      "inventory": [
+        "parallel-05.json",
+        10
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        520
+      ]
+    },
+    {
+      "base": "dn33",
+      "witness": "arv15",
+      "inventory": [
+        "parallel-05.json",
+        11
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        521
+      ]
+    },
+    {
+      "base": "dn33",
+      "witness": "arv2",
+      "inventory": [
+        "parallel-05.json",
+        12
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        522
+      ]
+    },
+    {
+      "base": "dn33",
+      "witness": "arv26",
+      "inventory": [
+        "parallel-05.json",
+        13
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        523
+      ]
+    },
+    {
+      "base": "dn33",
+      "witness": "arv4",
+      "inventory": [
+        "parallel-05.json",
+        14
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        524
+      ]
+    },
+    {
+      "base": "dn33",
+      "witness": "arv8",
+      "inventory": [
+        "parallel-05.json",
+        15
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        525
+      ]
+    },
+    {
+      "base": "dn33",
+      "witness": "da10",
+      "inventory": [
+        "parallel-05.json",
+        16
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        526
+      ]
+    },
+    {
+      "base": "dn33",
+      "witness": "da9",
+      "inventory": [
+        "parallel-05.json",
+        17
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        527
+      ]
+    },
+    {
+      "base": "dn33",
+      "witness": "ea37.1",
+      "inventory": [
+        "parallel-05.json",
+        18
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        528
+      ]
+    },
+    {
+      "base": "dn33",
+      "witness": "ea39.5",
+      "inventory": [
+        "parallel-05.json",
+        19
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        529
+      ]
+    },
+    {
+      "base": "dn33",
+      "witness": "ea44.1",
+      "inventory": [
+        "parallel-05.json",
+        20
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        530
+      ]
+    },
+    {
+      "base": "dn33",
+      "witness": "ea51.4",
+      "inventory": [
+        "parallel-05.json",
+        21
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        531
+      ]
+    },
+    {
+      "base": "dn33",
+      "witness": "ma206",
+      "inventory": [
+        "parallel-05.json",
+        22
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        532
+      ]
+    },
+    {
+      "base": "dn33",
+      "witness": "pli-tv-bu-vb-pj1",
+      "inventory": [
+        "parallel-05.json",
+        23
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        533
+      ]
+    },
+    {
+      "base": "dn33",
+      "witness": "pli-tv-kd14",
+      "inventory": [
+        "parallel-05.json",
+        24
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        534
+      ]
+    },
+    {
+      "base": "dn33",
+      "witness": "pli-tv-kd6",
+      "inventory": [
+        "parallel-05.json",
+        25
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        535
+      ]
+    },
+    {
+      "base": "dn33",
+      "witness": "sf149",
+      "inventory": [
+        "parallel-05.json",
+        26
+      ],
+      "routing_class": "mixed-review-and-gap-records",
+      "refs": [
+        536
+      ]
+    },
+    {
+      "base": "dn33",
+      "witness": "sf176",
+      "inventory": [
+        "parallel-05.json",
+        27
+      ],
+      "routing_class": "unresolved-or-locator-only",
+      "refs": [
+        537
+      ]
+    },
+    {
+      "base": "dn33",
+      "witness": "sf253",
+      "inventory": [
+        "parallel-05.json",
+        28
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        538
+      ]
+    },
+    {
+      "base": "dn33",
+      "witness": "sf291",
+      "inventory": [
+        "parallel-05.json",
+        29
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        539
+      ]
+    },
+    {
+      "base": "dn33",
+      "witness": "sf62",
+      "inventory": [
+        "parallel-05.json",
+        30
+      ],
+      "routing_class": "unresolved-or-locator-only",
+      "refs": [
+        540
+      ]
+    },
+    {
+      "base": "dn33",
+      "witness": "sf70",
+      "inventory": [
+        "parallel-05.json",
+        31
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        541
+      ]
+    },
+    {
+      "base": "dn33",
+      "witness": "sht-sutta10",
+      "inventory": [
+        "parallel-05.json",
+        32
+      ],
+      "routing_class": "mixed-review-and-gap-records",
+      "refs": [
+        542
+      ]
+    },
+    {
+      "base": "dn33",
+      "witness": "sht-sutta22",
+      "inventory": [
+        "parallel-05.json",
+        33
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        543
+      ]
+    },
+    {
+      "base": "dn33",
+      "witness": "t12",
+      "inventory": [
+        "parallel-05.json",
+        34
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        544
+      ]
+    },
+    {
+      "base": "dn33",
+      "witness": "t13",
+      "inventory": [
+        "parallel-05.json",
+        35
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        545
+      ]
+    },
+    {
+      "base": "dn33",
+      "witness": "t1536.6",
+      "inventory": [
+        "parallel-05.json",
+        36
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        546
+      ]
+    },
+    {
+      "base": "dn33",
+      "witness": "t1536.7",
+      "inventory": [
+        "parallel-05.json",
+        37
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        547
+      ]
+    },
+    {
+      "base": "dn33",
+      "witness": "t1536.9",
+      "inventory": [
+        "parallel-05.json",
+        38
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        548
+      ]
+    },
+    {
+      "base": "dn34",
+      "witness": "da10",
+      "inventory": [
+        "parallel-05.json",
+        39
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        549
+      ]
+    },
+    {
+      "base": "dn34",
+      "witness": "da11",
+      "inventory": [
+        "parallel-05.json",
+        40
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        550
+      ]
+    },
+    {
+      "base": "dn34",
+      "witness": "da9",
+      "inventory": [
+        "parallel-05.json",
+        41
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        551
+      ]
+    },
+    {
+      "base": "dn34",
+      "witness": "ea37.5",
+      "inventory": [
+        "parallel-05.json",
+        42
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        552
+      ]
+    },
+    {
+      "base": "dn34",
+      "witness": "ea39.5",
+      "inventory": [
+        "parallel-05.json",
+        43
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        553
+      ]
+    },
+    {
+      "base": "dn34",
+      "witness": "ea51.4",
+      "inventory": [
+        "parallel-05.json",
+        44
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        554
+      ]
+    },
+    {
+      "base": "dn34",
+      "witness": "ma206",
+      "inventory": [
+        "parallel-05.json",
+        45
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        555
+      ]
+    },
+    {
+      "base": "dn34",
+      "witness": "sf107",
+      "inventory": [
+        "parallel-05.json",
+        46
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        556
+      ]
+    },
+    {
+      "base": "dn34",
+      "witness": "sf129",
+      "inventory": [
+        "parallel-05.json",
+        47
+      ],
+      "routing_class": "unresolved-or-locator-only",
+      "refs": [
+        557
+      ]
+    },
+    {
+      "base": "dn34",
+      "witness": "sf131",
+      "inventory": [
+        "parallel-05.json",
+        48
+      ],
+      "routing_class": "unresolved-or-locator-only",
+      "refs": [
+        558
+      ]
+    },
+    {
+      "base": "dn34",
+      "witness": "sf145",
+      "inventory": [
+        "parallel-05.json",
+        49
+      ],
+      "routing_class": "unresolved-or-locator-only",
+      "refs": [
+        559
+      ]
+    },
+    {
+      "base": "dn34",
+      "witness": "sf175",
+      "inventory": [
+        "parallel-05.json",
+        50
+      ],
+      "routing_class": "unresolved-or-locator-only",
+      "refs": [
+        560
+      ]
+    },
+    {
+      "base": "dn34",
+      "witness": "sf290",
+      "inventory": [
+        "parallel-05.json",
+        51
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        561
+      ]
+    },
+    {
+      "base": "dn34",
+      "witness": "sf50",
+      "inventory": [
+        "parallel-05.json",
+        52
+      ],
+      "routing_class": "unresolved-or-locator-only",
+      "refs": [
+        562
+      ]
+    },
+    {
+      "base": "dn34",
+      "witness": "sht-sutta10",
+      "inventory": [
+        "parallel-05.json",
+        53
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        563
+      ]
+    },
+    {
+      "base": "dn34",
+      "witness": "sht-sutta22",
+      "inventory": [
+        "parallel-05.json",
+        54
+      ],
+      "routing_class": "mixed-review-and-gap-records",
+      "refs": [
+        564
+      ]
+    },
+    {
+      "base": "dn34",
+      "witness": "t12",
+      "inventory": [
+        "parallel-05.json",
+        55
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        565
+      ]
+    },
+    {
+      "base": "dn34",
+      "witness": "t13",
+      "inventory": [
+        "parallel-05.json",
+        56
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        566
+      ]
+    },
+    {
+      "base": "dn34",
+      "witness": "t1536.6",
+      "inventory": [
+        "parallel-05.json",
+        57
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        567
+      ]
+    },
+    {
+      "base": "dn34",
+      "witness": "t1536.9",
+      "inventory": [
+        "parallel-05.json",
+        58
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        568
       ]
     },
     {
@@ -13199,16 +14173,16 @@
     {
       "base": "dn33",
       "total": 31,
-      "matched": 0,
-      "review": 0,
-      "gap": 0
+      "matched": 31,
+      "review": 27,
+      "gap": 4
     },
     {
       "base": "dn34",
       "total": 20,
-      "matched": 0,
-      "review": 0,
-      "gap": 0
+      "matched": 20,
+      "review": 14,
+      "gap": 6
     },
     {
       "base": "dn4",
@@ -14414,5 +15388,5 @@
       "sf63": "Hartmann 1991: 258–260"
     }
   },
-  "next": "Publish the seven new bounded original checks from review-routing-brahmajala-samannaphala-mahagovinda-20261231.md: DN1 Up3.050 and T1548.21, DN2 D1 and SĀ154–163, DN19 Ja460/498/509. Include the scoped DN6/DN7 base-context control only if relevant. The previous five DN3/MN12 findings were published at 5c5d3e51 and verified deployed c78d7acd. Reconcile further prose groups and retrieve accessible printed editions without duplicating whole-discourse research. Crosswalk is not a completion measure."
+  "next": "Publish the meaningful new targeted Saṅgīti/Daśottara comparisons in review-routing-sangiti-dasottara-20261231.md, explicitly distinguishing early textual witnesses, restored Sanskrit fragments and later reception. The earlier DN1/2/19 findings are already published at 3e556ae1 (deployed ae9f8e87). Reconcile further prose groups and retrieve accessible printed editions without duplicating whole-discourse research. Crosswalk is not a completion measure."
 }
