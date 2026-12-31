@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-31",
+  "status": "bounded-original-language-review-complete; two frozen relationships",
+  "scope": "Frozen parallel-11.json Snp 4.7 and 4.14. Reuse earlier Viveka VIV-F013 and VIV-F015; focus on jhā verb semantics and explicit ethical/collectedness context, not a second count of already reviewed texts.",
+  "sources": {
+    "snp4.7": {
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/kn/snp/vagga4/snp4.7_root-pli-ms.json",
+      "sha": "9e37978a97dbd6719afb56ccd99e980d94e5413b",
+      "scope": "entire bounded Pāli original",
+      "variant": {
+        "sha": "4065e2e9c3589d6a669020c3264f64aba3330dd3",
+        "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/variant/pli/ms/sutta/kn/snp/vagga4/snp4.7_variant-pli-ms.json",
+        "scope": "pinned edition variant apparatus; not independent comparison of physical editions"
+      }
+    },
+    "snp4.14": {
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/kn/snp/vagga4/snp4.14_root-pli-ms.json",
+      "sha": "f6428532ac6fb37d8a79c8db9784853ae0f35048",
+      "scope": "entire bounded Pāli original",
+      "variant": {
+        "sha": "0f5b8793d3e45eced9a0e0374a9e1255550579d0",
+        "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/variant/pli/ms/sutta/kn/snp/vagga4/snp4.14_variant-pli-ms.json",
+        "scope": "pinned edition variant apparatus; not independent comparison of physical editions"
+      }
+    },
+    "t198": {
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/lzh-art/t198.html",
+      "sha": "e75045baac452140ccca331cf624663bebb039ad",
+      "scope": "chapter 7, T IV 179a24–179c02 (verses 179b11–c01); chapter 13, T IV 183b16–184c23 (Tuvaṭaka verse unit 184b12–c22), also verified Sāriputta anchor 186c09–26; original Chinese, not full manuscript collation"
+    }
+  },
+  "rows": [
+    {
+      "base": "snp4.14",
+      "witness": "t198",
+      "relations": [
+        "full"
+      ],
+      "directions": [
+        [
+          "snp4.14",
+          "full",
+          "t198#t0184b12-#t0184c22"
+        ],
+        [
+          "t198#t0184b12-#t0184c22",
+          "full",
+          "snp4.14"
+        ]
+      ],
+      "status": "direct bounded original-language review",
+      "findings": [
+        "Pāli 1–6 inner peace, abandoning taṇhā, asmīti, esteem/comparison, ocean simile; Chinese 184b14–23 parallels but reorders comparison and knowing internal/external. Variant 3.3 thāmaṁ / mānaṁ; Chinese 強力進 at 184b19 (in altered line order) may reflect strength/effort, but no secure exact retroversion.",
+        "7.4 pātimokkhaṁ atha vāpi samādhiṁ; Chinese 184b25 諸撿式從致定. Pāli 11.1 jhāyī na pādalolassa, 11.2 virame kukkuccā nappamajjeyya, quiet sitting/lying places 11.3–4. T IV 184c03–05 常行定樂樹間, quiet seated/lying practice; no numbered attainment. 12–19 wakefulness, celibacy, non-retaliation, reject deceit, harmful speech, greed; Chinese parallels across 184c05–22. Variant 18.2 samaṇānaṁ vā puthujanānaṁ / samaṇānaṁ puthuvacanānaṁ; Chinese 184c17 從同學若凡人, distinguishes fellow practitioners and ordinary people, supports semantic contrast without establishing exact Indic reading. Chinese prose frame includes Hemavata narrative before separate Tuvaṭaka verse, not coextensive with Snp 4.14."
+      ]
+    },
+    {
+      "base": "snp4.7",
+      "witness": "t198",
+      "relations": [
+        "full"
+      ],
+      "directions": [
+        [
+          "snp4.7",
+          "full",
+          "t198#t0179b11-#t0179c01"
+        ],
+        [
+          "t198#t0179b11-#t0179c01",
+          "full",
+          "snp4.7"
+        ]
+      ],
+      "status": "direct bounded original-language review",
+      "findings": [
+        "Pāli 5.1–4 saṅkappehi pareto ... kapaṇo viya jhāyati; T IV 179b19–20 思 / 自思 and shame, not explicit dhyāna. Both share the abandoned solitary conduct/straying chariot, reputation loss, false speech, return to seclusion and no conceit. Pāli 8–10 context specifically renunciant celibacy; not generalized to household ethics.",
+        "Variant apparatus 7.3 athāpi / sa cāpi (later quoted Niddesa variant only; not doctrinal evidence); 10.4 gadhitā/gathitā; no reported variant at jhāyati. Chinese prose frame has elders, Sāriputta and Maitreya; do not identify independent history from framing."
+      ]
+    }
+  ],
+  "corrected_link": "jh-sariputta-reflection-20261231: T198 formerly #t0184c24 (next chapter title, not cited locus); actual #t0186c09. No new claim to all Snp 4.16 witnesses reviewed.",
+  "q5595_followup": {
+    "status": "edition still not directly accessed",
+    "catalogue": "https://web.otani.ac.jp/cri/twrpe/peking/volume.html",
+    "specific_catalogue_entry": "mngon pa'i bstan bcos, thu",
+    "entry_url": "https://web.otani.ac.jp/cri/twrpe/peking/tibet.php?key=peking_vol&page=0&re_num=-1&word=mngon+pa%27i+bstan+bcos%2C+thu",
+    "finding": "University volume list retrieved, linked entry inaccessible via web search. Online blockprint PDF scope advertised as Madhyamaka and Yogācāra sections, not this volume. DILA project identifies Q5595 and edition work; no direct Q text acquired. Retain prior comparative notes and direct Derge reading, no unsupported closed status."
+  },
+  "propagation": [
+    "study/jhana/index.html",
+    "ethical-purification-to-jhana-research.html",
+    "study/viveka/index.html",
+    "study/samadhi/index.html",
+    "study/sila/index.html",
+    "going-forth/alone-in-the-forest.html",
+    "ethical-purification-to-jhana.html"
+  ],
+  "limits": "Two frozen rows read in bounded context, not global parallel closure. The lexeme's negative and positive contexts do not settle the phenomenology of first jhāna, nor establish a universal induction sequence. Chinese difficult readings remain explicitly qualified; no late commentarial doctrine used."
+}
