@@ -688,7 +688,84 @@
           "sn22.59"
         ]
       ],
-      "status": "inventory-only"
+      "status": "bounded-direct-review-indexed-targets",
+      "reviewed": [
+        "sn22.59:1–12",
+        "sa33 T II 7b22–c12",
+        "sa34 T II 7c13–8a04",
+        "t102 T II 499c08–27",
+        "pli-tv-kd1:6.38–47",
+        "lzh-dg-kd1 T XXII 789a12–b04",
+        "lzh-mi-kd1 T XXII 105a15–25",
+        "san-lo-mvu95 SC6–8 Senart III 335–339",
+        "cnd19:37–41 (later citation role B/C)"
+      ],
+      "related_beyond_direct_index": [
+        "sf259 (article sf256) Wal15.1–19 composite",
+        "san-mu-kd17 SC193–194 Sbv I 138–139",
+        "T1450 T XXIV 128b16–c12 (preceding 128b12–15)",
+        "Derge D1 nga 44b.6–45b.5 (preceding 44b.5)"
+      ],
+      "finding": "Shared practical non-appropriation of all five aggregates, with variants in control test, identity relations, liberation chain and reported attainments. SĀ33 related discourse without five-monk outcome; SĀ33/34 wish polarity retained; Mahīśāsaka compresses control argument; Mahāvastu separates instruction and liberation outcomes; CPS/Sbv and Chinese/Tibetan related recension uses no appropriation/no agitation/personal nirvāṇa, reports remaining monks' release. Pāli Vinaya fuller repetition; same Pāli transmission. Cnd citation not independent early witness. No mandatory identity-building inferred.",
+      "limits": [
+        "Indexed witnesses distinct from relation count; no manuscript or apparatus collation, SHT I11 individual wording unverified",
+        "Tibetan Derge file verified by Git blob SHA from EBS manifest; Peking witness still open",
+        "Sarvāstivāda Khandhaka 1 electronic file screened for five-monk/non-self wording, no target match; not evidence of absence in wider Vinaya"
+      ],
+      "supplementary_sources": [
+        {
+          "url": "https://suttacentral.net/sn22.59/pli/ms#2.1",
+          "locator": "SN 22.59:2–12"
+        },
+        {
+          "url": "https://suttacentral.net/pli-tv-kd1/pli/ms#6.38.2",
+          "locator": "Pāli Vinaya Kd 1:6.38–47"
+        },
+        {
+          "url": "https://suttacentral.net/sa33/lzh/taisho",
+          "locator": "SĀ 33, T II 7b22–c12"
+        },
+        {
+          "url": "https://suttacentral.net/sa34/lzh/taisho",
+          "locator": "SĀ 34, T II 7c13–8a04"
+        },
+        {
+          "url": "https://suttacentral.net/t102/lzh/taisho",
+          "locator": "T 102, T II 499c08–27"
+        },
+        {
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/vinaya/lzh-dg-kd/lzh-dg-kd1.html#t0789a12",
+          "locator": "Dharmaguptaka Vinaya, T XXII 789a12–b04"
+        },
+        {
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/vinaya/lzh-mi-kd/lzh-mi-kd1.html#t0105a15",
+          "locator": "Mahīśāsaka Vinaya, T XXII 105a15–25"
+        },
+        {
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/vinaya/san-lo-mvu/san-lo-mvu95.html#sc6",
+          "locator": "Mahāvastu 95, SC 6–8; Senart III 335–339"
+        },
+        {
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf259.html#wal15.1",
+          "locator": "Catuṣpariṣatsūtra §15"
+        },
+        {
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/vinaya/san-mu-kd/san-mu-kd17.html#sc193",
+          "locator": "Saṅghabhedavastu SC 193–194; I 138–139"
+        },
+        {
+          "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T24/T24n1450.xml#L2981-L3008",
+          "locator": "T 1450, T XXIV 128b16–c12"
+        },
+        {
+          "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/004_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BC%8D_%E0%BD%84.txt#L694-L709",
+          "locator": "D 1, nga 44b.6–45b.5"
+        },
+        {
+          "url": "https://suttacentral.net/cnd19/pli/ms#37.5",
+          "locator": "Cūḷaniddesa 19:37–41"
+        }
+      ]
     },
     "mn2": {
       "relationships": [
@@ -1900,6 +1977,29 @@
       "relationship_pin": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
       "source_notes": "EBS Gateway exact reference query and checked original Pāli archive; SĀ 561 and 564 checksum-verified sc-data files; T1548 exact lines retrieved from pinned CBETA edition using EBS mapped-alias register, T1509 pinned CBETA XML located by exact verse context. No general external search. Two later-carrier leads adjudicated at passage level; apparatus and manuscript review open.",
       "conclusion": " AN 4.159 allows craving and comparison to be used then abandoned; SĀ 561 specifically distinguishes aspiration from craving. AN 3.40 supports conventional self-accountability, ending in atammaya. Later citations preserve recognizable material without independently establishing its antiquity or mandatory self-construction."
+    },
+    {
+      "date": "2026-12-31",
+      "decision": "SN 22.59 family, direct indexed witnesses and related narrative carriers",
+      "direct_sources": [
+        "sn22.59:1–12",
+        "sa33 T II 7b22–c12",
+        "sa34 T II 7c13–8a04",
+        "t102 T II 499c08–27",
+        "pli-tv-kd1:6.38–47",
+        "lzh-dg-kd1 T XXII 789a12–b04",
+        "lzh-mi-kd1 T XXII 105a15–25",
+        "san-lo-mvu95 SC6–8 Senart III 335–339",
+        "cnd19:37–41 (later citation role B/C)",
+        "sf259 (article sf256) Wal15.1–19 composite",
+        "san-mu-kd17 SC193–194 Sbv I 138–139",
+        "T1450 T XXIV 128b16–c12 (preceding 128b12–15)",
+        "Derge D1 nga 44b.6–45b.5 (preceding 44b.5)"
+      ],
+      "primary_source_pin": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "relationship_pin": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "source_notes": "EBS Gateway exact-reference query and pinned Pāli original. Nine local witness fetches verified by EBS SHA-256; additional Sbv and Sarvāstivāda Kd1 checked by the gateway. T1450 CBETA XML checksum confirmed against prior EBS review (89b8cdb22ae1629adf8a1e6b85d6a882c9320bbc9d59153a2049d325da6188f8). Tibetan Derge file 004 checked against recorded Git blob 9816aa984960641fa298451c7a053b1310f3063d at a582cf471b7c85a101035071078032f106a8e536. No general external web search; no separate manuscript inspection.",
+      "conclusion": "Shared practical non-appropriation of all five aggregates, with variants in control test, identity relations, liberation chain and reported attainments. SĀ33 related discourse without five-monk outcome; SĀ33/34 wish polarity retained; Mahīśāsaka compresses control argument; Mahāvastu separates instruction and liberation outcomes; CPS/Sbv and Chinese/Tibetan related recension uses no appropriation/no agitation/personal nirvāṇa, reports remaining monks' release. Pāli Vinaya fuller repetition; same Pāli transmission. Cnd citation not independent early witness. No mandatory identity-building inferred."
     }
   ],
   "propagation_rounds": [
