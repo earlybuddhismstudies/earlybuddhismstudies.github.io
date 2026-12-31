@@ -2155,6 +2155,35 @@
       "translations": "Swedish string maps extended for all four pages",
       "quality": "Local concept-source audit against pinned EBS primary corpus passed (70 concepts, 335 registers). Public HTTP 200 on all four pages but new anchors not yet present when checked. Workflow statuses pending or cancelled due to concurrent commits.",
       "publication_verification": "HTTP 200 and exact new anchors present on all four public pages"
+    },
+    {
+      "date": "2026-12-31",
+      "status": "propagation-commit; deployment pending at first verification",
+      "commit": "74439fbea051ec8d9553cda299ae81f0bb09186a",
+      "updates": [
+        {
+          "path": "study/anatta/index.html",
+          "finding": "SĀ 58, Pāli and Up 7.006 identity question vocabulary distinguished from Khemaka residue"
+        },
+        {
+          "path": "study/upadana/index.html",
+          "finding": "Derge explicit desire and passion as grasping; alignment and ordering"
+        },
+        {
+          "path": "study/sotapatti/index.html",
+          "finding": "SN 22.47 has no explicit stream-entry threshold for final end of self-reference"
+        },
+        {
+          "path": "ethical-purification-in-early-buddhism-research.html",
+          "finding": "Wholesome cultivation vs appropriation, continued abandonment without conflating identity-view and residual conceit"
+        },
+        {
+          "path": "research.html",
+          "finding": "Revision log; thesis status unchanged"
+        }
+      ],
+      "translations": "Swedish maps updated; Upādāna map scope widened to main for the located UPA-R002 paragraph.",
+      "quality": "Local concept-source audit against pinned EBS primary corpus passed (70 concepts, 335 registers); git diff --check passed; page factory plan renders draft, no validation errors but missing unique illustration and editorial approval. Five public targets returned HTTP 200 without new anchors on first check; workflow checks queued or in progress."
     }
   ]
 }
