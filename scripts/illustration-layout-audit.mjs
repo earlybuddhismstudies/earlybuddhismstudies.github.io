@@ -64,9 +64,23 @@ export async function auditIllustrationLayout(options = {}) {
   const images = [...new Set([...figures, ...flows, ...legacyFlows.map(item => item.figure)]
     .flatMap(node => [...node.querySelectorAll('img')]))];
   for (const img of images) img.loading = 'eager';
-  await Promise.all(images.map(img => img.decode().catch(() => {
-    result.errors.push('Illustration failed to decode: ' + img.getAttribute('src'));
-  })));
+  await Promise.all(images.map(async img => {
+    // The alpha artwork manifest may replace the original src asynchronously
+    // while decode() is pending. A rejected decode of the superseded source
+    // is not a failed decode of the image now displayed. Retry only on a
+    // source change; a stable-source failure must still fail the audit.
+    for (let attempt = 0; attempt < 3; attempt++) {
+      const source = img.getAttribute('src');
+      let decoded = false;
+      try { await img.decode(); decoded = true; } catch {}
+      await new Promise(resolve => requestAnimationFrame(resolve));
+      if (img.getAttribute('src') !== source) continue;
+      if (decoded && img.naturalWidth > 0) return;
+      result.errors.push('Illustration failed to decode: ' + source);
+      return;
+    }
+    result.errors.push('Illustration source did not stabilize: ' + img.getAttribute('src'));
+  }));
   await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
   const rect = node => node.getBoundingClientRect();
   const shown = node => node.getClientRects().length > 0 && getComputedStyle(node).visibility !== 'hidden';

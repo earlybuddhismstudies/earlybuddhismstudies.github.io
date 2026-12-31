@@ -123,32 +123,15 @@ jobs:
           --expected-revision "$GITHUB_SHA"
       - name: Confirm that a second build preserves the created pages
         run: python3 scripts/page_factory.py verify --report-dir "$RUNNER_TEMP/page-factory/replayed"
-      - name: Check existing page and research structures after actual additions
-        if: steps.result.outputs.changed == 'true'
-        run: |
-          mkdir -p "$RUNNER_TEMP/page-factory/validation"
-          cd "$RUNNER_TEMP/page-factory/validation"
-          python3 "$GITHUB_WORKSPACE/scripts/check_sutta_structure.py"
-          python3 "$GITHUB_WORKSPACE/scripts/check_concept_quality.py"
-          python3 "$GITHUB_WORKSPACE/scripts/check_concept_definitions.py"
-          python3 "$GITHUB_WORKSPACE/scripts/check_feedback_coverage.py"
-          python3 "$GITHUB_WORKSPACE/scripts/template_sync.py" --check --report-dir "$RUNNER_TEMP/page-factory/template-check"
       - uses: actions/setup-node@v4
         if: steps.scope.outputs.demo == 'true' || steps.result.outputs.changed == 'true'
         with:
           node-version: '22'
-      - name: Build technical examples of all three page families
-        if: steps.scope.outputs.demo == 'true'
-        run: python3 scripts/page_factory.py demo --report-dir "$RUNNER_TEMP/page-factory/demo"
-      - name: Check the three preview templates on desktop and mobile
-        if: steps.scope.outputs.demo == 'true'
-        run: |
-          chrome=$(command -v google-chrome || command -v chromium)
-          node scripts/test_page_factory_browser.mjs "$GITHUB_WORKSPACE" \
-            "$RUNNER_TEMP/page-factory/demo/previews" "$chrome" \
-            "$RUNNER_TEMP/page-factory/demo-browser" --illustration-fixture
+      # Draft preview evidence must remain obtainable when a different ready
+      # request is blocked by a global publication gate. This is read-only
+      # evidence, not publication approval; all global checks below remain.
       - name: Check art-ready unpublished drafts on desktop and mobile
-        if: steps.scope.outputs.demo == 'true' && steps.result.outputs.changed != 'true'
+        if: steps.scope.outputs.demo == 'true'
         run: |
           python3 - <<'PY'
           import json, os, shutil
@@ -177,6 +160,26 @@ jobs:
               "$RUNNER_TEMP/page-factory/draft-previews" "$chrome" \
               "$RUNNER_TEMP/page-factory/draft-browser"
           fi
+      - name: Check existing page and research structures after actual additions
+        if: steps.result.outputs.changed == 'true'
+        run: |
+          mkdir -p "$RUNNER_TEMP/page-factory/validation"
+          cd "$RUNNER_TEMP/page-factory/validation"
+          python3 "$GITHUB_WORKSPACE/scripts/check_sutta_structure.py"
+          python3 "$GITHUB_WORKSPACE/scripts/check_concept_quality.py"
+          python3 "$GITHUB_WORKSPACE/scripts/check_concept_definitions.py"
+          python3 "$GITHUB_WORKSPACE/scripts/check_feedback_coverage.py"
+          python3 "$GITHUB_WORKSPACE/scripts/template_sync.py" --check --report-dir "$RUNNER_TEMP/page-factory/template-check"
+      - name: Build technical examples of all three page families
+        if: steps.scope.outputs.demo == 'true'
+        run: python3 scripts/page_factory.py demo --report-dir "$RUNNER_TEMP/page-factory/demo"
+      - name: Check the three preview templates on desktop and mobile
+        if: steps.scope.outputs.demo == 'true'
+        run: |
+          chrome=$(command -v google-chrome || command -v chromium)
+          node scripts/test_page_factory_browser.mjs "$GITHUB_WORKSPACE" \
+            "$RUNNER_TEMP/page-factory/demo/previews" "$chrome" \
+            "$RUNNER_TEMP/page-factory/demo-browser" --illustration-fixture
       - name: Check the actual new pages on desktop and mobile
         if: steps.result.outputs.changed == 'true'
         run: |
