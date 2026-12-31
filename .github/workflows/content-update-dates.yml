@@ -35,6 +35,7 @@ on:
 permissions:
   contents: write
   pages: write
+  actions: write
 concurrency:
   group: ebs-content-update-dates
   cancel-in-progress: false
@@ -109,3 +110,29 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+      # A date bot push does not start push-triggered workflows. If it
+      # superseded a factory writer, let the ordinary guarded audit inspect
+      # the latest main, not the date job's potentially stale checkout.
+      - name: Retry ready study publication after the date commit
+        if: always() && steps.update.outputs.published == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git fetch origin main
+          git checkout --detach origin/main
+          pending=$(python3 - <<'PYCODE'
+          import json
+          from pathlib import Path
+          receipts = json.loads(Path('scripts/page-factory/created.json').read_text())['pages']
+          created = {entry['request'] for entry in receipts.values()}
+          ready = any(str(path) not in created and
+                      json.loads(path.read_text()).get('publication') == 'ready'
+                      for path in Path('_page_requests').glob('*.json'))
+          print('yes' if ready else 'no')
+          PYCODE
+          )
+          if [ "$pending" = yes ]; then
+            gh workflow run page-factory.yml --ref main --repo "$GITHUB_REPOSITORY"
+            echo 'Requested the guarded New study page factory. Its independent audit and publication results remain authoritative.' >> "$GITHUB_STEP_SUMMARY"
+          fi
