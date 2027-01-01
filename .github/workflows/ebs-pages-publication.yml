@@ -1,0 +1,104 @@
+name: EBS Pages publication
+
+# One active publisher. Pending requests may be coalesced, but an active
+# deployment must never be cancelled merely because another study is committed.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: ebs-pages-publisher
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check existing Pages source (do not change repository settings)
+        id: source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mode=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type)
+          case "$mode" in
+            workflow) echo 'enabled=true' >> "$GITHUB_OUTPUT" ;;
+            legacy) echo 'Legacy branch publishing remains active; switch Settings > Pages > Source to GitHub Actions to enable this publisher.' ;;
+            *) echo "::error::Unsupported Pages source: $mode"; exit 1 ;;
+          esac
+      - uses: actions/checkout@v4
+        if: steps.source.outputs.enabled == 'true'
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Select latest main and check live publication
+        id: revision
+        if: steps.source.outputs.enabled == 'true'
+        run: |
+          set -euo pipefail
+          commit=$(git rev-parse HEAD)
+          echo "commit=$commit" >> "$GITHUB_OUTPUT"
+          echo "Selected main revision: $commit" >> "$GITHUB_STEP_SUMMARY"
+          url="https://earlybuddhismstudies.github.io/ebs-publication.json?check=$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          live=$(curl --fail --silent --show-error --max-time 15 -H 'Cache-Control: no-cache' "$url" 2>/dev/null | jq -r '.commit // empty' 2>/dev/null || true)
+          if [ "$live" = "$commit" ]; then
+            echo "Already live; no new deployment needed." >> "$GITHUB_STEP_SUMMARY"
+            echo 'needed=false' >> "$GITHUB_OUTPUT"
+          else
+            echo 'needed=true' >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/configure-pages@v5
+        if: steps.revision.outputs.needed == 'true'
+      - name: Build using the GitHub Pages Jekyll renderer
+        uses: actions/jekyll-build-pages@v1
+        if: steps.revision.outputs.needed == 'true'
+        with:
+          source: ./
+          destination: ./_site
+      - name: Validate artifact and record exact source revision
+        if: steps.revision.outputs.needed == 'true'
+        env:
+          COMMIT: ${{ steps.revision.outputs.commit }}
+        run: |
+          set -euo pipefail
+          test -s _site/index.html
+          test -d _site/assets
+          jq -n --arg commit "$COMMIT" --arg run "$GITHUB_RUN_ID" --arg built_at "$(date -u +%FT%TZ)"             '{commit:$commit, workflow_run:$run, built_at:$built_at}' > _site/ebs-publication.json
+      - uses: actions/upload-pages-artifact@v4
+        if: steps.revision.outputs.needed == 'true'
+        with:
+          path: ./_site
+      - name: Deploy exact built artifact
+        id: deployment
+        uses: actions/deploy-pages@v4
+        if: steps.revision.outputs.needed == 'true'
+      - name: Verify the actual public revision
+        if: steps.revision.outputs.needed == 'true'
+        env:
+          COMMIT: ${{ steps.revision.outputs.commit }}
+        run: |
+          set -euo pipefail
+          for attempt in $(seq 1 24); do
+            url="https://earlybuddhismstudies.github.io/ebs-publication.json?check=$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT-$attempt"
+            live=$(curl --fail --silent --show-error --max-time 15 -H 'Cache-Control: no-cache' "$url" 2>/dev/null | jq -r '.commit // empty' 2>/dev/null || true)
+            if [ "$live" = "$COMMIT" ]; then
+              echo "Verified live commit: $COMMIT" >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "::error::Deployment reported success but the live revision could not be verified. Scheduled recovery will check again."
+          exit 1
