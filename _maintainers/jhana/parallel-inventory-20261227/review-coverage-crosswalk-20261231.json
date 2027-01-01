@@ -73,16 +73,16 @@
   ],
   "summary": {
     "frozen_pairs": 1219,
-    "indexed_pairs": 832,
-    "unmapped_pairs": 387,
-    "base_groups_with_index_records": 171,
-    "base_groups_all_pairs_mapped": 160,
-    "base_groups_unmapped_entirely": 50,
+    "indexed_pairs": 891,
+    "unmapped_pairs": 328,
+    "base_groups_with_index_records": 172,
+    "base_groups_all_pairs_mapped": 161,
+    "base_groups_unmapped_entirely": 49,
     "routing_classes": {
-      "review-record": 651,
-      "related-or-bounded-record": 119,
-      "unresolved-or-locator-only": 50,
-      "mixed-review-and-gap-records": 7,
+      "review-record": 678,
+      "related-or-bounded-record": 138,
+      "unresolved-or-locator-only": 61,
+      "mixed-review-and-gap-records": 9,
       "screen-only": 5
     },
     "unmatched_source_records": 25
@@ -356,6 +356,11 @@
       "blob": "c1c0f417435a2b398239907149324d9e3d177623",
       "base_revision": "0a77317fe5f1daf485a64402bf4843cb5a0e7b62",
       "scope": "13 final MN85 catalogue routes: six bounded records, four unspecific host screens, three unresolved edition references. Corrected separate Mahīśāsaka frame and same-family multilingual first-teaching review."
+    },
+    "review-dn14-20270102.md": {
+      "blob": "723366e91d706ef1c79fcb8c796b179c233bebe0",
+      "base_revision": "3cacdb6996c752c0b2705eebfe2c1bf7616bf60c",
+      "scope": "59 DN14 catalogue routes: 46 direct or bounded review dispositions, 13 unresolved or mixed dispositions. DĀ1, SF36, T3 and Nagarasūtra comparisons; distinct recitation, biographical and passage witnesses; corrected SHT768 identification; incomplete editions explicitly recorded."
     }
   },
   "review_references": [
@@ -4422,6 +4427,419 @@
       "status": "[Derge D1 nga](https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/004-tagged.txt), 39b.3–45b.5; original-language Tibetan electronic edition inspected. Brahmā, teachers' deaths, Upaka, staged instruction and release detailed below. Compare same Mūlasarvāstivāda tradition across Sanskrit, Chinese and Tibetan versions.",
       "kind": "related-or-bounded-record",
       "notes": "Direct or reused bounded original review only where recorded; gaps and screens are not confirmed parallels."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L17",
+      "status": "DĀ 1 T I7b01–c08: secluded inquiry uses wisdom (智慧觀察), full twelve links to ignorance and awakening on seeing arising and cessation. 8a28–b06 verses on aggregates as a broken cart and observation, 8b07–14 two contemplations after awakening (安隱觀, 出離觀), 8b15–c22 Brahmā request; 10a25–b07 patience, non-harm and a separate deity's verse about śamatha/vipaśyanā, truths and eightfold path. Not the Pāli reciprocal chain or all three Pāli pātimokkha verses in this passage.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L18",
+      "status": "EĀ 19.1 T II593a24–b23, root :2–9 (previous MN85 record): profound Dhamma, repeated practice/gladness, faith, lack of hearing and loss of Dharma-eye, lotus, Brahmā request and mountain image; Gotama not Vipaśyin; no explicit two hindrance-free attainment or conditioned-arising/cessation formula here.",
+      "kind": "review-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L19",
+      "status": "EĀ 38.4 T II718a13–c16 (Gotama), wise investigation and full ignorance-to-aging chain both directions, ancient path analogy and four duties applied to links; 718c12–15 clear attention to and cessation of six bases. No numbered dhyāna in this passage; a related Nagarasūtra-type account.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L20",
+      "status": "EĀ48.4 T II790a07–791b29: opening 790a09–14 and 791b03–05 describe recollection of past Buddhas' ethics, samādhi/dhyāna, wisdom, liberation (knowledge), names, lineage and lifespan; catalogue 'full' is not the entirety of Vipaśyin's awakening narrative.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L21",
+      "status": "Lalitavistara 16 SC7–12 (Ārāḍa, zeal/effort/mindfulness/samādhi/wisdom, realization and insufficiency), SC14–49 (Bimbisāra episode; SC42 relinquishes pleasures to seek awakening). This is an earlier Gotama narrative, not the Brahmā invitation of DN14:3.1–7; limited resemblance rather than confirmed exact invitation. Later literary reception only.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L22",
+      "status": "Lalitavistara 25 SC11–37,40 (the target catalogue spans verses 25.22–62; corresponding subset reviewed); repeated petition, wholesome roots of Brahmā, against-current teaching and liberation (SC24,31,33–34,40). Reuse earlier MN85 review within its bounds; expanded reception with no presumption of independent early doctrine. Full remaining verse-by-verse edition collation open.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L23",
+      "status": "MĀ204 T I777a26–778c06: choosing first recipients, Upaka, five ascetics, middle path, closing instruction including hindrances and four dhyānas. Post-awakening decision parallels broader context, not a narrated Brahmā petition in this passage; explicit positive dhyāna witness in its own teaching, not evidence that Vipaśyin's narrative necessarily prescribes four preceding dhyānas.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L24",
+      "status": "Patna Dharmapada 239, peace/patience highest austerity, nibbāṇa and non-harm of renunciant. Complete stanza, not the whole DN14 narrative.",
+      "kind": "review-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L25",
+      "status": "Patna Dharmapada 357 (root literal kuśalassa apasaṃpadā); compare upasampadā in Pāli and upasaṃpadā in other versions. Retain the unusual printed root without assuming its philological interpretation or emending it pending edition check. sacittapariyodamanaṃ. Stanza only.",
+      "kind": "review-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L26",
+      "status": "Pāli Kd1:5.1.1–5.13.1 (emergence from samādhi 5.1.1, deliberation and exact verses 5.3.2–9, 5.7.6–15, 5.12.2–5), 6.1–17 choice of recipients. Same Pāli family; DN14 transfers shared verses to past Buddha. No independent proof of a numbered dhyāna in invitation.",
+      "kind": "review-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L27",
+      "status": "SĀ287 T II80b24–81a08, direct original review reused as related Nagarasūtra: wise attention, arising/cessation, ancient city/path (compare SN12.65). Not Vipaśyin's biography.",
+      "kind": "review-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L28",
+      "status": "Sag 34, Sanskrit sarvapāpasyākaraṇaṃ, kuśalasyopasaṃpadā, svacittaparyavadamanam (edition spelling). Verse-level ethical teaching; no full jhāna formula.",
+      "kind": "review-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L29",
+      "status": "Lokottaravādin Prātimokṣa SC270–287 (SC276 target verse) separates the past Buddhas' brief recitations: patience/non-harm for Vipaśyin SC270–271; restraint, food, seclusion, adhicitta for Śikhin SC272–273; mindfulness/adhicetas SC274; avoid all evil, fulfil wholesome and purify mind for Krakucchanda SC276–277; dhyāna and wisdom together SC281–283 attributed to Kāśyapa by SC284 (the attribution follows the verse group). Same stanzas travel across contexts; compare aggregate Pāli collection of three stanzas.",
+      "kind": "review-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L30",
+      "status": "Mahāvastu 107 SC17, non-doing of all evil, fulfil wholesome, svacittaparyādāpanaṃ (edition wording). Bounded verse relation, no standardized dhyāna procedure. Related Vinaya tradition.",
+      "kind": "review-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L31",
+      "status": "Mahāvastu 94 SC6–28 and SC29–56 (previous direct MN85 review): refusal, invitation, Magadha and mountain/wisdom, gate (SC25), choosing former teachers and Upaka, first meeting. Gotama biographical context; target verse SC13 and SC25 rechecked. Expanded reception, not a whole Vipaśyin witness.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L32",
+      "status": "Mūlasarvāstivāda Prātimokṣa GBM3 SC299 patience; SC306 non-doing of all evil/wholesome undertaking and svacittaparidamanam (taming one's mind). Adjacent SC301 combines non-reviling/non-harm, restraint, moderation, remote dwelling and adhicitte samāyoga. SC304 heedfulness in heightened mind; SC305 giving, restraint, abandoning evil. Ethical and collected cultivation are connected; no explicit four dhyānas in these stanzas.",
+      "kind": "review-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L33",
+      "status": "Saṅghabhedavastu SC155–157 actually describes higher powers and mind-reading/Māra as previously checked (catalogue endpoint mismatch); correlate SC175–178 Brahmā, lotus, deathless gate and doubt, SC180–189 teachers and first instruction. Reuse MN85 source review, different Buddha/context; do not assume earlier numbered attainment in target invitation.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L34",
+      "status": "Sarvāstivāda Prātimokṣa TF11 SC283 patience partially supplied, SC285 (additional adjacent parallel) restraint, moderation, seclusion and adhicitte samāyoga; SC289 no evil/wholesome undertaking and svacittaparyavadanam, mental purification. SC290–291 body, speech and mind restraint and pure conduct; bounded stanzas, not full discourse.",
+      "kind": "review-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L35",
+      "status": "Waldschmidt 1953 MAV I–II earlier composite; Fukita 2003 newer edition consulted in SF36 and identifies corrected apparatus, but earlier edition separately not read.",
+      "kind": "unresolved-or-locator-only",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L36",
+      "status": "Fukita 1982, J History of Buddhism 24/2 pp26–43, reconstruction of pratītyasamutpāda. Later edition SF36 includes reconstruction; earlier paper not obtained.",
+      "kind": "unresolved-or-locator-only",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L37",
+      "status": "Fukita 1985a, Bukkyo Daigaku Daigakuin Kenkyū Kiyō 13 pp17–52, reconstruction ch IV–V. Earlier paper not obtained.",
+      "kind": "unresolved-or-locator-only",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L38",
+      "status": "SF296 Wille 2006 BLSF I pp94,98,144 direct visual edition check. Or.15003/89 recto, Hoernle156 unnumbered, MAV 11.23d–26b/d (damaged Krakusunda and Kanakamuni disciple/path verses), verso different Mahāparinirvāṇasūtra. Or.15003/100 r/v, MAV 6b.37–46, damaged bodily marks (e.g. kāyena, suvarṇ…, mahāmune, pṛthivīṃ). Or.15003/261 r/v MAV6b.45–7b.1, damaged Buddha, kumāra, dharmatā, aṃsena. Printed comparative restorations are not extant letters. No surviving numbered dhyāna instruction. Not three entire copies of DN14.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L39",
+      "status": "Fukita 1985b, Indogaku Bukkyōgaku Kenkyū 33.2 pp547–548, DOI 10.4259/ibk.33.547, J-STAGE article record located but PDF inaccessible from retrieval. Not read.",
+      "kind": "unresolved-or-locator-only",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L40",
+      "status": "Fukita 1987a, Bukkyō Ronsō 31 pp121–124, ch2 reconstruction note. Article not retrieved.",
+      "kind": "unresolved-or-locator-only",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L41",
+      "status": "Fukita 1987b, Bukkyō Bunka Kenkyūsho Shohō 4 pp20–19 (catalogue), SHT498 (MAV82–83) provisional report; Fukita 2003 p180 includes additional fragment498(18), note 3, not the original article. Exact earlier readings not verified.",
+      "kind": "unresolved-or-locator-only",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L42",
+      "status": "Fukita 1987c, Jōdo-shū Kyōgakuin Kenkyūsho-hō 9 pp22–26, number of first Saṅgha, reconstructed chapter10; 2003 edition discusses this research (p41 apparatus), not independent physical witness or separately examined 1987 article.",
+      "kind": "unresolved-or-locator-only",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L43",
+      "status": "Fukita 1988a Hōnen Gakkai Ronsō 6 pp5–22, common tradition and local development, specifically birth legend; not independently retrieved.",
+      "kind": "unresolved-or-locator-only",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L44",
+      "status": "SF36 Fukita 2003 composite (pinned Bilara :191–218, HTML SC259 and SC298). :194.1 and :198–201 preserve substantially legible wise-attention, arising and reciprocal consciousness/name-form; :207–211 cessation lines largely or wholly supplied, :212 partial ignorance-to-formations cessation, :213 editorially reconstructed full chain with surviving portions. :215–216 expands seeing factors and aggregates in fourfold duties; :217 knowledge/release, :218 partial impermanence and influx-exhaustion verse. :219.1 partially restored two thoughts after awakening (naiṣkramya and praviveka); distinct from four-dhyāna formula. HTML SC259 = mountain verse (first line supplied), SC298 = patience stanza (first line survives, third supplied, fourth partly supplied) at Vinaya recitation. Bilara :259 corresponds to HTML SC298, not same numbering. Physical and supplied lines kept distinct.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L45",
+      "status": "Hartmann 1991 pp198–216 DĀ text discussion; exact edition inaccessible, no inference based on other reconstructed sources.",
+      "kind": "unresolved-or-locator-only",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L46",
+      "status": "SHT Sutta 1 composite catalogue: 3, 768, 685 (94–119V), 690, 916, 165.41, 412.34, 1592, 2009, 2032, 2033, 2034, 2172, 2446, 2995, cf IX393ff. Fukita's printed manuscript concordance pp172–181 confirms e.g. 685 pp176–177, 916 pp177 (serial181–182), 2032/2033/2009/2034 pp177, 2995 p178, 1592 p179, 165(41)/2172 p180. IMPORTANT: p180 explicitly lists SHT768 (serial116) as a parallel passage of another text mistakenly identified as MAV, not a second whole witness. The collective edition SF36 consulted; not each underlying SHT physical leaf/edition, and unresolved particular catalogue items remain.",
+      "kind": "mixed-review-and-gap-records",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L47",
+      "status": "SHT Sutta 33 (997B, 33.17–28+35, 165.20–24, 180.1–2, 1361, 1373a, 2063d) = overlapping Bodharājakumāra material, see prior EBS visual edition reviews of SHT III997B, VI1361/1373a, IX2063d and other folios. Shared invitation/skills or first-teaching context only. Reuse examined folios; exact surviving Brahmā/verse locus across all listed leaves has not been established, and not every nominated leaf was collated now.",
+      "kind": "mixed-review-and-gap-records",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L48",
+      "status": "SHT Sutta 60: 1332, 1714, 1493, overlapping Sutta61; same unresolved exact target as MN85 and Iti45. Prior locator-level gap preserved; not a new independent witness.",
+      "kind": "unresolved-or-locator-only",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L49",
+      "status": "T2 T I150a07–154b (seven Buddhas; 150a27–29 common purified discipline/dhyāna/cessation teaching; 152a25–b10 attributes ethics, samādhi, wisdom and liberation to past Buddhas). General statement, not Vipaśyin's specific attainment chronology. Separate later Chinese translation, scope limited.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L50",
+      "status": "T210.22 vv9–11 T IV567a25–b02: patience, Nibbāna, non-harm; restraint, moderation, hidden abode, discerning mind; no evil, do wholesome, purify mind. Order differs from DN14 (patience, purification, heightened mind). No numbered dhyāna.",
+      "kind": "review-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L51",
+      "status": "T210.36 v1, T IV573a25–27: patience, Nibbāna, leaving household without transgressing precepts, calming mind without harm; variant of patience verse.",
+      "kind": "review-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L52",
+      "status": "T212.22 v19 T IV720b18–21: mountain/lifted vantage, freedom from sorrow and seeing birth/death; verse rather than a full invitation scene.",
+      "kind": "review-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L53",
+      "status": "T212.27 v2 T IV731a04–06: patience, nirvāṇa, non-harm; later surrounding explanatory story not counted as primary verse witness.",
+      "kind": "review-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L54",
+      "status": "T212.29 v1 T IV741b24–25: avoid evil, practise good, purify mind; verse distinct from commentary.",
+      "kind": "review-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L55",
+      "status": "T212.32 vv44–45 T IV763c05–08: catalogue v44 has preceding unrelated line and only non-harm/restraint half; v45 completes food moderation, lodgings and cultivating mind. Adjacent explanation 763c19–21 explicitly glosses 增上心, but later prose is not independent early evidence; v46 and its commentary separate. Catalogue scope corrected.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L56",
+      "status": "T213.21 v19 T IV787c29–788a02: mountain village view and tower/garden; shorter variant than Pāli.",
+      "kind": "review-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L57",
+      "status": "T213.26 v2 T IV790b18–20: patience first path, complete extinction highest, renunciant does not harm.",
+      "kind": "review-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L58",
+      "status": "T213.28 v1 T IV792a17–19: evil acts not done, wholesome acts practised, purify mind. Verse, not a numbered attainment.",
+      "kind": "review-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L59",
+      "status": "T213.31 v38 T IV796a27–b01: no harm/not stained, discipline, food moderation, lodgings, cultivation of mind. Variant of third Pāli stanza.",
+      "kind": "review-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L60",
+      "status": "T3 T I154b–159a, focus 154c28–155b14: enters concentration to reflect on aging/death during princely life; 155c22–156b18 withdrawal from crowd, mental purity, repeatedly 入三摩地諦觀此法 in the arising and cessation inquiry through all twelve links, 156b19–28 five aggregates rise and disappear like illusion, accumulated tendencies/defilements do not arise, awakening; 156b29–c07 two prior doubts and contemplation of conditioned arising/abandoning greed, hatred, delusion. T3 158a19–28 patience and seven bodily/verbal failings avoided, complete precepts, wisdom, undefiled knowledge and ending suffering. No numbered dhyāna specified in these passages; later translation does not date every detail to the earliest recension.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L61",
+      "status": "T4 T I159a24ff, 七佛父母姓字, lists Buddhas and their parents, clan/name and other biographical facts. Catalogue full relation limited to genealogy portion; no comparable awakening or dhyāna instruction in this short text.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L62",
+      "status": "T713 T XVI826b–827b, complete related ancient-city text (Gotama), question and appropriate reflection, twelve links through ignorance, cessation and four duties, 827a22–b13 old path/city and each link. Not independently Vipaśyin.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L63",
+      "status": "T714 T XVI827b27–828c24: Gotama solitary seated, 如理思 and real insight, arising chain turns at consciousness 828a05–09 (no explicit reciprocal condition in forward exposition); cessation continues through formations/ignorance 828b09–20. Eightfold old path at 828c07–23. No numbered dhyāna in these loci; retain internal asymmetry.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L64",
+      "status": "T715 T XVI829a08–830b05: Gotama repeatedly 離諸攀緣，定心觀察, leaves entangling objects and observes with collected mind; reciprocal consciousness/name-form in 829b15–21 but cessation ends with ignorance 829c25–830a07; old path/armor/city = eightfold path 830a25–b05. Explicit collected observation, not numbered dhyāna. Related narrative, not duplicate Vipaśyin witness.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L65",
+      "status": "UF10 Shōgaito 1998 pp375–378. 2024 Catalogue of Old Uyghur Manuscripts and Blockprints in Serindia Collection I entry 0002 SI1837/verso (Kr IV/298), 21 lines mixed Uyghur/Chinese, identifies extract DĀ1 T I5a22–6b07 and edition pp374–378 (recto unrelated). Precise original edition or facsimile not obtained. Identified scope is princely life and aging scene, not awakening sequence. Catalogue is not primary text.",
+      "kind": "unresolved-or-locator-only",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L66",
+      "status": "Tibetan Uv-KG 21.18 v447 mountain/wisdom and open door of deathlessness/relinquish doubt. Whole verse, joined gate line; not an entire story.",
+      "kind": "review-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L67",
+      "status": "Tibetan Uv-KG 26.2 v548 patience highest austerity, nirvāṇa supreme, harmless renunciant.",
+      "kind": "review-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L68",
+      "status": "Tibetan Uv-KG 28.1 v618 no evil, fulfill wholesome, raṅ gi sems ni yoṅs su gdul (fully tame own mind). Clear comparison with Sanskrit paridamana and Pāli purification; not a numbered dhyāna formula.",
+      "kind": "review-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L69",
+      "status": "Tibetan Uv-KG 31.50 v822 non-reviling, non-harm, restraint, food moderation, secluded abode and lhag pa’i sems la rnal ’byor bya (cultivation of heightened mind). Bounded stanza.",
+      "kind": "review-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L70",
+      "status": "Sanskrit Uv21.18 mountain, palace of Dhamma, seeing sorrow and birth/aging, compare SF36 partial verse. Not whole narrative.",
+      "kind": "review-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L71",
+      "status": "Sanskrit Uv26.2 patience austerity, nirvāṇa, non-harming renunciant.",
+      "kind": "review-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L72",
+      "status": "Sanskrit Uv28.1 no evil, wholesome undertaking, svacittaparyavadanam mental purification. Bounded verse.",
+      "kind": "review-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L73",
+      "status": "Sanskrit Uv31.50 restraint, non-reviling/non-harm, moderation, remote dwelling and adhicitte samāyoga. Independent verse context; does not define four dhyānas.",
+      "kind": "review-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L74",
+      "status": "Subaśi Uvs21.19 (f23v2), Naka281, damaged mountain, people and palace; supplied letters and absent lines distinguished.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-dn14-20270102.md",
+      "locator": "L75",
+      "status": "Subaśi Uvs26.2 Naka351, damaged but substantial kṣāntiḥ paramas tapas t[i]tīkṣā and nirvvāṇaṃ, partially surviving non-harm; not entire stanza. No inferred missing words.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
     }
   ],
   "pairs": [
@@ -6985,6 +7403,714 @@
       "routing_class": "review-record",
       "refs": [
         496
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "da1",
+      "inventory": [
+        "parallel-03.json",
+        23
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        616
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "ea19.1",
+      "inventory": [
+        "parallel-03.json",
+        24
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        617
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "ea38.4",
+      "inventory": [
+        "parallel-03.json",
+        25
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        618
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "ea48.4",
+      "inventory": [
+        "parallel-03.json",
+        26
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        619
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "lal16",
+      "inventory": [
+        "parallel-03.json",
+        27
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        620
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "lal25",
+      "inventory": [
+        "parallel-03.json",
+        28
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        621
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "ma204",
+      "inventory": [
+        "parallel-03.json",
+        29
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        622
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "pdhp239-260",
+      "inventory": [
+        "parallel-03.json",
+        30
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        623
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "pdhp342-357",
+      "inventory": [
+        "parallel-03.json",
+        31
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        624
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "pli-tv-kd1",
+      "inventory": [
+        "parallel-03.json",
+        32
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        625
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "sa287",
+      "inventory": [
+        "parallel-03.json",
+        33
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        626
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "sag",
+      "inventory": [
+        "parallel-03.json",
+        34
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        627
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "san-lo-bu-pm",
+      "inventory": [
+        "parallel-03.json",
+        35
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        628
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "san-lo-mvu107",
+      "inventory": [
+        "parallel-03.json",
+        36
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        629
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "san-lo-mvu94",
+      "inventory": [
+        "parallel-03.json",
+        37
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        630
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "san-mu-bu-pm-gbm3",
+      "inventory": [
+        "parallel-03.json",
+        38
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        631
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "san-mu-kd17",
+      "inventory": [
+        "parallel-03.json",
+        39
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        632
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "san-sarv-bu-pm-tf11",
+      "inventory": [
+        "parallel-03.json",
+        40
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        633
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "sf250",
+      "inventory": [
+        "parallel-03.json",
+        41
+      ],
+      "routing_class": "unresolved-or-locator-only",
+      "refs": [
+        634
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "sf28",
+      "inventory": [
+        "parallel-03.json",
+        42
+      ],
+      "routing_class": "unresolved-or-locator-only",
+      "refs": [
+        635
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "sf29",
+      "inventory": [
+        "parallel-03.json",
+        43
+      ],
+      "routing_class": "unresolved-or-locator-only",
+      "refs": [
+        636
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "sf296",
+      "inventory": [
+        "parallel-03.json",
+        44
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        637
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "sf30",
+      "inventory": [
+        "parallel-03.json",
+        45
+      ],
+      "routing_class": "unresolved-or-locator-only",
+      "refs": [
+        638
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "sf31",
+      "inventory": [
+        "parallel-03.json",
+        46
+      ],
+      "routing_class": "unresolved-or-locator-only",
+      "refs": [
+        639
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "sf32",
+      "inventory": [
+        "parallel-03.json",
+        47
+      ],
+      "routing_class": "unresolved-or-locator-only",
+      "refs": [
+        640
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "sf33",
+      "inventory": [
+        "parallel-03.json",
+        48
+      ],
+      "routing_class": "unresolved-or-locator-only",
+      "refs": [
+        641
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "sf34",
+      "inventory": [
+        "parallel-03.json",
+        49
+      ],
+      "routing_class": "unresolved-or-locator-only",
+      "refs": [
+        642
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "sf36",
+      "inventory": [
+        "parallel-03.json",
+        50
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        643
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "sf56",
+      "inventory": [
+        "parallel-03.json",
+        51
+      ],
+      "routing_class": "unresolved-or-locator-only",
+      "refs": [
+        644
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "sht-sutta1",
+      "inventory": [
+        "parallel-03.json",
+        52
+      ],
+      "routing_class": "mixed-review-and-gap-records",
+      "refs": [
+        645
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "sht-sutta33",
+      "inventory": [
+        "parallel-03.json",
+        53
+      ],
+      "routing_class": "mixed-review-and-gap-records",
+      "refs": [
+        646
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "sht-sutta60",
+      "inventory": [
+        "parallel-03.json",
+        54
+      ],
+      "routing_class": "unresolved-or-locator-only",
+      "refs": [
+        647
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "t2",
+      "inventory": [
+        "parallel-03.json",
+        55
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        648
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "t210.22",
+      "inventory": [
+        "parallel-03.json",
+        56
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        649
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "t210.36",
+      "inventory": [
+        "parallel-03.json",
+        57
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        650
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "t212.22",
+      "inventory": [
+        "parallel-03.json",
+        58
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        651
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "t212.27",
+      "inventory": [
+        "parallel-03.json",
+        59
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        652
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "t212.29",
+      "inventory": [
+        "parallel-03.json",
+        60
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        653
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "t212.32",
+      "inventory": [
+        "parallel-03.json",
+        61
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        654
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "t213.21",
+      "inventory": [
+        "parallel-03.json",
+        62
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        655
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "t213.26",
+      "inventory": [
+        "parallel-03.json",
+        63
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        656
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "t213.28",
+      "inventory": [
+        "parallel-03.json",
+        64
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        657
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "t213.31",
+      "inventory": [
+        "parallel-03.json",
+        65
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        658
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "t3",
+      "inventory": [
+        "parallel-03.json",
+        66
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        659
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "t4",
+      "inventory": [
+        "parallel-03.json",
+        67
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        660
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "t713",
+      "inventory": [
+        "parallel-03.json",
+        68
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        661
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "t714",
+      "inventory": [
+        "parallel-03.json",
+        69
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        662
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "t715",
+      "inventory": [
+        "parallel-03.json",
+        70
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        663
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "uf10",
+      "inventory": [
+        "parallel-03.json",
+        71
+      ],
+      "routing_class": "unresolved-or-locator-only",
+      "refs": [
+        664
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "uv-kg21",
+      "inventory": [
+        "parallel-03.json",
+        72
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        665
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "uv-kg26",
+      "inventory": [
+        "parallel-03.json",
+        73
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        666
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "uv-kg28",
+      "inventory": [
+        "parallel-03.json",
+        74
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        667
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "uv-kg31",
+      "inventory": [
+        "parallel-03.json",
+        75
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        668
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "uv21",
+      "inventory": [
+        "parallel-03.json",
+        76
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        669
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "uv26",
+      "inventory": [
+        "parallel-03.json",
+        77
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        670
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "uv28",
+      "inventory": [
+        "parallel-03.json",
+        78
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        671
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "uv31",
+      "inventory": [
+        "parallel-03.json",
+        79
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        672
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "uvs21",
+      "inventory": [
+        "parallel-03.json",
+        80
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        673
+      ]
+    },
+    {
+      "base": "dn14",
+      "witness": "uvs26",
+      "inventory": [
+        "parallel-03.json",
+        81
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        674
       ]
     },
     {
@@ -14983,9 +16109,9 @@
     {
       "base": "dn14",
       "total": 59,
-      "matched": 0,
-      "review": 0,
-      "gap": 0
+      "matched": 59,
+      "review": 46,
+      "gap": 13
     },
     {
       "base": "dn16",
@@ -16296,5 +17422,5 @@
       "sf63": "Hartmann 1991: 258–260"
     }
   },
-  "next": "Proceed with DN14 and other unmapped groups; pursue exact MN85 gaps (Catuṣpariṣatsūtra II.8, SF5, SHT60, four unspecified Vinaya host loci), MN66 SHT I186b and Q5595. Verify deployment separately; a mapped relation is not a completion measure."
+  "next": "Proceed with MN86 and Thag16.8 (related but distinct catalogue groups), MN26, and other unmapped groups. Pursue DN14 edition/folio gaps (SHT1, SHT33, SHT60, older Fukita/Wille papers, Uyghur UF10 and other entries in DN14 dossier); exact MN85 and MN66 gaps remain open. Verify deployment separately; a mapped relation is not a completion measure."
 }

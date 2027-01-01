@@ -1689,3 +1689,8 @@ The 51 frozen-pair source routing from the previous checkpoint has been propagat
 ## 1 January 2027 — MN 85 remaining frozen routes and the first-teaching Vinaya comparison
 
 [Original-source dossier](review-mn85-vinaya-20270101.md). Thirteen remaining frozen MN85 relations routed: six bounded or related, four host screens and three edition-location gaps. All 45 MN85 catalogue relations now mapped (38 review dispositions, seven gaps/screens, plus limitations within bounded records). Three same-family Mūlasarvāstivāda versions (Sanskrit Saṅghabhedavastu I 134–139, T1450 127b–128c, D1 nga42a–45b) distinguish Koṇḍañña's Dharma eye, his release and the other four disciples' Dharma eye and subsequent liberation; Pāli Kd1 presents a different sequence. Correct Mahīśāsaka cloth/meal frame T1421 74b12–74c10 instead of nominated Kd11; no technical one-pointedness inference from 一心 in the bowl-handling rule. Direct sources and outstanding editions distinguished. [Crosswalk](review-coverage-crosswalk-20261231.json) now routes 832/1219 pairs (387 unmapped); not a completion percentage. Bilingual reader and concept updates; live deployment requires separate verification.
+
+
+## DN 14 continuation — 2027-01-02
+
+59 DN14 catalogue routes: 46 direct or bounded review dispositions, 13 unresolved or mixed dispositions. DĀ1, SF36, T3 and Nagarasūtra comparisons; distinct recitation, biographical and passage witnesses; corrected SHT768 identification; incomplete editions explicitly recorded. [Original-source dossier](review-dn14-20270102.md). The crosswalk now routes 891/1219 pairs (328 unmapped); not a measure of source-review completion. Bilingual reader and dependent study updates; live deployment requires separate verification.
