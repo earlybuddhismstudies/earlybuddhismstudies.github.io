@@ -37,7 +37,21 @@
     }
   ],
   "illustration": {
-    "alt": "Proposed illustration of a quiet woodland dwelling and a path, symbolizing reflection on where to practise."
+    "alt": "Fine sepia drawing of a thatched woodland shelter with a bowl, folded cloth and a path, evoking the choice of a suitable residence.",
+    "style_review": {
+      "standard": "white-lotus-linework-v1",
+      "reference": "assets/lotus/lotus.webp",
+      "method": "imagegen-reference",
+      "sha256": "bb917e0265f8a7c5d9bb5bfeba56b6589fc8ea29e811f824b36df4b5c98e09ff",
+      "checks": [
+        "reference-compared",
+        "fine-sepia-linework",
+        "open-white-space",
+        "no-color-wash-or-heavy-scenery",
+        "source-appropriate-no-buddha",
+        "day-and-night-preview"
+      ]
+    }
   },
   "research": {
     "status": "partial",
