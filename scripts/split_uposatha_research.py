@@ -49,7 +49,7 @@ def build(archive):
     sources=route(sources,'sources')
     links=[('research.html#definitions','Detailed definitions'),('research.html#eight-factors','Eight factors and textual variants'),('research.html#recollection','Recollection and gladness'),('research.html#calendar-and-community','Calendar and communal observance'),('research.html#results-and-release','Results and liberation'),('research.html#research-findings','Research findings'),('sources.html#definition-catalogue','Full definition catalogue'),('sources.html#unique-formulations','Source extracts and translations'),('sources.html#occurrence-register','Occurrence register'),('sources.html#comparative-studies','Comparative studies'),('sources.html#lexical-analysis','Lexical analysis'),('sources.html#research-coverage','Coverage and limitations'),('register.html','Source-by-source register'),('review-notes.md','Separate source reviews'),('reproduce.md','Reproduce the corpus search'),('index.html?view=research','Complete archival study')]
     def linklist(items): return '<ul>'+''.join(f'<li><a href="{u}">{t}</a></li>' for u,t in items)+'</ul>'
-    article += '<section id="explore-research"><h2>Explore the research</h2><p>The full research remains available separately: original-language evidence, source comparisons, register records and review limits.</p>'+linklist(links)+'</section>'
+    article += '<section id="explore-research"><h2>Research documentation</h2><p>The full research remains available separately: original-language evidence, source comparisons, register records and review limits.</p>'+linklist(links)+'</section>'
     def nav(rows):
         return '<nav aria-label="Article contents"><ol class="toc">'+''.join(f'<li><a href="#{id}">{title}</a></li>' for id,title in rows)+'</ol></nav>'
     article_toc=re.findall(r'<section id="([^"]+)"><h2>(.*?)</h2>',article)
@@ -62,8 +62,8 @@ def build(archive):
         if kind=='article':
             opening_art='<figure class="concept-magazine-illustration"><img class="concept-magazine-art" src="/assets/lotus/concepts/uposatha.webp" alt="A laywoman listens to a seated monk beneath a full moon." data-concept-opening-art="shared" data-lotus-ink="native" loading="eager" decoding="async"><figcaption>Symbolic illustration of lay observance and instruction; compare <a href="https://suttacentral.net/an7.52/pli/ms#1.5">AN 7.52</a>.</figcaption></figure>'
             content=content.replace('<p class="lead">','<div class="ebs-prose-illustrated ebs-prose-flow ebs-prose-flow--opening">'+opening_art+'<p class="concept-magazine-lead">',1)
-            overview_end=content.index('</section>')
-            content=content[:overview_end]+'</div>'+content[overview_end:]
+            overview_end=content.index('<!-- OPENING_QUOTE -->') if '<!-- OPENING_QUOTE -->' in content else content.index('</section>')
+            content=content[:overview_end]+'</div>'+content[overview_end:].replace('<!-- OPENING_QUOTE -->','',1)
             content=re.sub(r'<section id="([^"]+)">',lambda m:'<section id="'+m[1]+'" class="concept-magazine-chapter'+(' concept-magazine-overview' if m[1]=='overview' else '')+'">',content)
             content=content.replace('class="ebs-editorial-table-wrap"','class="ebs-editorial-table-wrap concept-magazine-table-scroll" tabindex="0" role="region" aria-label="Study table"').replace('class="ebs-editorial-table"','class="ebs-editorial-table concept-magazine-table"')
         classes='concept-article-page'+(' concept-magazine-page' if kind=='article' else '')
