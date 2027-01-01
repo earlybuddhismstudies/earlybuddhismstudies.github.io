@@ -68,6 +68,27 @@ def inspect(content):
             errors.append('missing subject-specific teaching chapters')
     except ValueError:
         errors.append('missing required later chapter')
+    # Split reader routes must use the approved documentation rail, rather
+    # than promoting a second, competing "detailed study" as the main article.
+    if 'name="ebs-derived-concept-view" content="article"' in content:
+        rail=re.search(r'<aside id="page-links"[^>]*>[\s\S]*?</aside>',content)
+        docs=re.search(r'<section id="explore-research"[^>]*>[\s\S]*?</section>',content)
+        expected=('definition-catalogue','unique-formulations','occurrence-register',
+                  'lexical-analysis','comparative-studies','research-coverage')
+        if not rail or not docs:
+            errors.append('missing research documentation rail or chapter')
+        else:
+            rail=rail.group(0); docs=docs.group(0)
+            if ('<h2 id="evidence-title">Research documentation</h2>' not in rail
+                    or not re.search(r'<a\b[^>]*href="#explore-research"[^>]*>Explore the source data</a>',rail)
+                    or re.search(r'href="research\.html(?:#|")',rail)
+                    or 'Read the detailed study' in rail):
+                errors.append('legacy competing study navigation in reader rail')
+            if any('href="sources.html#'+anchor+'"' not in rail or
+                   'href="sources.html#'+anchor+'"' not in docs for anchor in expected):
+                errors.append('missing source-register documentation category')
+            if len(re.findall(r'<details\b[^>]*>',docs))<6 or re.search(r'<details\b[^>]*\bopen(?:\s|=|>)',docs):
+                errors.append('source documentation is not grouped into closed disclosures')
     return errors
 def main():
     directory=(ROOT/'concepts.html').read_text(encoding='utf-8')

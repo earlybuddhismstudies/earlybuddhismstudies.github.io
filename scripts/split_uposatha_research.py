@@ -49,7 +49,23 @@ def build(archive):
     sources=route(sources,'sources')
     links=[('research.html#definitions','Detailed definitions'),('research.html#eight-factors','Eight factors and textual variants'),('research.html#recollection','Recollection and gladness'),('research.html#calendar-and-community','Calendar and communal observance'),('research.html#results-and-release','Results and liberation'),('research.html#research-findings','Research findings'),('sources.html#definition-catalogue','Full definition catalogue'),('sources.html#unique-formulations','Source extracts and translations'),('sources.html#occurrence-register','Occurrence register'),('sources.html#comparative-studies','Comparative studies'),('sources.html#lexical-analysis','Lexical analysis'),('sources.html#research-coverage','Coverage and limitations'),('register.html','Source-by-source register'),('review-notes.md','Separate source reviews'),('reproduce.md','Reproduce the corpus search'),('index.html?view=research','Complete archival study')]
     def linklist(items): return '<ul>'+''.join(f'<li><a href="{u}">{t}</a></li>' for u,t in items)+'</ul>'
-    article += '<section id="explore-research"><h2>Research documentation</h2><p>The full research remains available separately: original-language evidence, source comparisons, register records and review limits.</p>'+linklist(links)+'</section>'
+    # The approved Ānāpānasati reader presents one article, not two competing
+    # levels of study. Its supporting material is grouped as source data.
+    documentation = [
+        ('sources.html#definition-catalogue','Full definition catalogue','Classification and source mapping for the '+str(len(fam))+' definition and context families.'),
+        ('sources.html#unique-formulations','Original texts and aligned formulations','Original wording, existing EBS working translations and editorial notes.'),
+        ('sources.html#occurrence-register','Occurrence register','Indexed textual occurrences and reference locations.'),
+        ('sources.html#lexical-analysis','Lexical analysis','Word forms, editions and terminology.'),
+        ('sources.html#comparative-studies','Comparative studies','Detailed parallel alignment and transmission evidence.'),
+        ('sources.html#research-coverage','Research coverage and limits','Search scope, verification methods, unresolved candidates and limits.')
+    ]
+    doc_links = [(url,label) for url,label,_ in documentation]
+    def disclosure(label, body):
+        return '<details class="ana-inline-evidence"><summary>'+label+'</summary>'+body+'</details>'
+    doc_details = ''.join(disclosure(label,'<p>'+desc+'</p><p><a href="'+url+'">Open complete register</a></p>') for url,label,desc in documentation)
+    # Keep every existing archive link reachable, but not as a second reader.
+    archive_details = disclosure('Supplementary evidence and review records','<p>Detailed textual arguments and reproducibility records remain available for source verification.</p>'+linklist(links[:6]+links[12:]))
+    article += '<section id="explore-research"><h2>Research documentation</h2><p>The article contains the substantive findings, comparisons and unresolved questions. The source register preserves the underlying multilingual records, original wording, editorial notes and corpus coverage.</p>'+doc_details+archive_details+'</section>'
     def nav(rows):
         return '<nav aria-label="Article contents"><ol class="toc">'+''.join(f'<li><a href="#{id}">{title}</a></li>' for id,title in rows)+'</ol></nav>'
     article_toc=re.findall(r'<section id="([^"]+)"><h2>(.*?)</h2>',article)
@@ -58,6 +74,11 @@ def build(archive):
     count=re.search(r'(\d+) numbered source extracts',sources)[1]
     def shell(kind, title, subtitle, toc, content):
         rail='<aside id="page-links" class="evidence-rail" aria-labelledby="evidence-title"><div class="evidence-header"><h2 id="evidence-title">Explore the research</h2><p class="evidence-caption">'+str(len(fam))+' definition and context families · '+count+' source extracts. Review limits disclosed.</p><a class="evidence-button" href="'+('research.html' if kind=='article' else 'article.html')+'">'+('Read the detailed study' if kind=='article' else 'Read the Concept Study')+'</a></div><nav class="rail-desktop" aria-label="Research materials"><div class="evidence-group"><h3>Detailed research</h3>'+linklist(links[:6])+'</div><div class="evidence-group"><h3>Original texts and registers</h3>'+linklist(links[6:])+'</div></nav><details class="rail-mobile"><summary>Explore the research</summary><nav aria-label="Research materials">'+linklist(links)+'</nav></details></aside>'
+        # Match the research-documentation rail of the approved reference article.
+        # Research and source views keep their independent archival navigation.
+        if kind=='article':
+            grouped='<div class="evidence-group">'+linklist(doc_links)+'</div>'
+            rail='<aside id="page-links" class="evidence-rail" aria-labelledby="evidence-title"><div class="evidence-header"><h2 id="evidence-title">Research documentation</h2><p class="evidence-caption">Original texts, registers and research limits.</p><a href="#explore-research" class="evidence-button">Explore the source data</a></div><nav class="rail-desktop" aria-label="Research materials">'+grouped+'</nav><details class="rail-mobile"><summary>Research documentation</summary><nav aria-label="Research materials">'+grouped+'</nav></details></aside>'
         # Shared magazine layout; use the current registry image for the article.
         if kind=='article':
             opening_art='<figure class="concept-magazine-illustration"><img class="concept-magazine-art" src="/assets/lotus/concepts/uposatha.webp" alt="A laywoman listens to a seated monk beneath a full moon." data-concept-opening-art="shared" data-lotus-ink="native" loading="eager" decoding="async"><figcaption>Symbolic illustration of lay observance and instruction; compare <a href="https://suttacentral.net/an7.52/pli/ms#1.5">AN 7.52</a>.</figcaption></figure>'
@@ -86,6 +107,16 @@ if(hash){{
  observer.observe(document.documentElement,{{attributes:true,attributeFilter:["data-ebs-layout-ready"]}});window.addEventListener("load",align,{{once:true}});}}
 }}
 </script></body></html>\n'''
+        if kind=='article':
+            # Use the same quiet, closed disclosure styling as Ānāpānasati,
+            # scoped to the research documentation of this generated reader.
+            doc_style = '''<style id="uposatha-reader-documentation-style">
+#explore-research .ana-inline-evidence{display:block;min-width:0;margin:.45rem 0 .85rem!important;padding:0!important;background:none!important;border:0!important;box-shadow:none!important;clear:both}
+#explore-research .ana-inline-evidence>summary{cursor:pointer;display:list-item;padding:.22rem 0;color:var(--ebs-ochre,var(--ebs-link,#886232));font:600 .92rem/1.5 var(--ebs-sans,system-ui,sans-serif);text-decoration:underline dotted;text-underline-offset:3px;white-space:normal}
+#explore-research .ana-inline-evidence>summary:focus-visible{outline:2px solid var(--ebs-focus,#aa763e);outline-offset:3px}
+#explore-research .ana-inline-evidence[open]>:not(summary){margin-top:.6rem;min-width:0}
+</style>'''
+            result = result.replace('</head>',doc_style+'</head>',1)
         head_end = result.index('</head>')
         main_end = result.rindex('</main>')
         return version_tags(result[:head_end])+result[head_end:main_end]+version_tags(result[main_end:])
