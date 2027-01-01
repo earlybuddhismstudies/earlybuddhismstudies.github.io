@@ -148,8 +148,9 @@ body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-reading-quote.ana-m
   color: #5b3e25;
   -webkit-text-stroke: 0;
 }
+/* Let a short quotation introduction use the full available quote width. */
 body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-magazine-pullquote .ana-quote-context {
-  max-width: 54ch;
+  max-width: 100%;
 }
 body.ana-editorial-pilot #ana-main-article.ana-magazine .ana-magazine-pullquote .ana-quote-kicker {
   letter-spacing: .08em;
