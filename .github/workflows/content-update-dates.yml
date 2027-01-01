@@ -109,7 +109,8 @@ jobs:
         if: success() && steps.update.outputs.published == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+        run: |
+          python3 scripts/request_template_pages_build.py request --repository "$GITHUB_REPOSITORY" --branch main --commit "$(git rev-parse HEAD)" --output "$RUNNER_TEMP/content-update-dates-pages.json"
       # A date bot push does not start push-triggered workflows. If it
       # superseded a factory writer, let the ordinary guarded audit inspect
       # the latest main, not the date job's potentially stale checkout.
