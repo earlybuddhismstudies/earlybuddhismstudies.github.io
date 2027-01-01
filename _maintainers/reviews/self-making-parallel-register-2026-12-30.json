@@ -1150,7 +1150,150 @@
           "mn22"
         ]
       ],
-      "status": "inventory-only"
+      "status": "bounded-direct-review-indexed-targets-and-supplemental",
+      "reviewed": [
+        "MN 22:1–47 (focus 2–16,17–41)",
+        "MĀ 200:1–93, T I 763b–766b",
+        "EĀ 43.5 T II 759c29–761b14",
+        "EĀ 50.8 T II 812c03–813b22",
+        "Pāli PC 68:1 and 2.1",
+        "Pāli Kd 11:32.1–4",
+        "Dharmaguptaka PC 68 T XXII 682a09–683a15",
+        "Mahīśāsaka PC 38 T XXII 54a07–29 (false positive)",
+        "Mahīśāsaka PC 48 T XXII 56c12–57b24 (corrected narrative)",
+        "Mahāsāṅghika PC 46 T XXII 367c13–368a13 (sequel)",
+        "Mahāsāṅghika PC 45 T XXII 367a03–c04 (corrected narrative)",
+        "Sarvāstivāda PC 55 T XXIII 106a03–b24",
+        "Mūlasarvāstivāda T 1442 PC 55 T XXIII 840b20–841b04",
+        "Kāśyapīya Prātimokṣa PC 55 T XXIV 663a09–15 (rule text)",
+        "Derge D 4094 nyu 74b.6–75a.7",
+        "Derge D 4094 nyu 94b.5–95a.2",
+        "Cnd 23:248",
+        "Mnd 6:33",
+        "Kv 1.1:348"
+      ],
+      "corrections": [
+        {
+          "indexed": "lzh-mi-bu-vb-pc38#t0054a07",
+          "review": "false positive: rule on eating after noon",
+          "correct": "lzh-mi-bu-vb-pc48 T XXII 56c12–57b24"
+        },
+        {
+          "indexed": "lzh-mg-bu-vb-pc46",
+          "review": "related sequel, associates of suspended Ariṭṭha; not the narrative of the view",
+          "correct": "lzh-mg-bu-vb-pc45 T XXII 367a03–c04"
+        },
+        {
+          "indexed": "pli-tv-bu-vb-pc68#1.32",
+          "review": "question; MN22:8.11 phrase occurs later",
+          "correct": "pli-tv-bu-vb-pc68:1.34"
+        },
+        {
+          "indexed": "pli-tv-kd11#32.3.6",
+          "review": "question; MN22:8.11 phrase occurs later",
+          "correct": "pli-tv-kd11:32.3.9"
+        },
+        {
+          "indexed": "kv1.1#348.1",
+          "review": "later debate begins here; quote actually at 348.6–12",
+          "correct": "kv1.1:348.6–12"
+        }
+      ],
+      "source_blobs": [
+        {
+          "id": "ma200",
+          "blob": "0400be97553d5b1443d486d9a8ef6485a68b0870",
+          "path": "root/lzh/sct/sutta/ma/ma200_root-lzh-sct.json",
+          "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c"
+        },
+        {
+          "id": "ea43.5",
+          "blob": "b39502fb55eeef423ec14ef2212f3077ad8216ac",
+          "path": "html_text/lzh/sutta/ea/ea43/ea43.5.html",
+          "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5"
+        },
+        {
+          "id": "ea50.8",
+          "blob": "73b946a3496c5399eab0fe561045a5ef86c4d5a2",
+          "path": "html_text/lzh/sutta/ea/ea50/ea50.8.html",
+          "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5"
+        },
+        {
+          "id": "lzh-mi-bu-vb-pc38",
+          "blob": "5d924b130db5e3e0c95d5d1f8ddbd6b91da7cdee",
+          "path": "html_text/lzh/vinaya/lzh-mi-bu-vb/lzh-mi-bu-vb-pc/lzh-mi-bu-vb-pc38.html",
+          "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5"
+        },
+        {
+          "id": "lzh-dg-bu-vb-pc68",
+          "blob": "78366192cc03e487f26156d3bd8b4519b6f48a17",
+          "path": "html_text/lzh/vinaya/lzh-dg-bu-vb/lzh-dg-bu-vb-pc/lzh-dg-bu-vb-pc68.html",
+          "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5"
+        },
+        {
+          "id": "lzh-mg-bu-vb-pc46",
+          "blob": "0cbcf5b95ac8279b2251d3f1d1ca9b606ce7fb0b",
+          "path": "html_text/lzh/vinaya/lzh-mg-bu-vb/lzh-mg-bu-vb-pc/lzh-mg-bu-vb-pc46.html",
+          "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5"
+        },
+        {
+          "id": "lzh-sarv-bu-vb-pc55",
+          "blob": "d5cd64584d2c2acf8d3c37d4dc57b72e97814549",
+          "path": "html_text/lzh/vinaya/lzh-sarv-bu-vb/lzh-sarv-bu-vb-pc/lzh-sarv-bu-vb-pc55.html",
+          "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5"
+        },
+        {
+          "id": "pli-tv-bu-vb-pc68",
+          "blob": "57eab7f61f114c1be253af3f47078f47e2d5a28b",
+          "path": "root/pli/ms/vinaya/pli-tv-bu-vb/pli-tv-bu-vb-pc/pli-tv-bu-vb-pc68_root-pli-ms.json",
+          "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c"
+        },
+        {
+          "id": "pli-tv-kd11",
+          "blob": "a41c858a541b0cf6b750fd2018f5a6fafbf55456",
+          "path": "root/pli/ms/vinaya/pli-tv-kd/pli-tv-kd11_root-pli-ms.json",
+          "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c"
+        },
+        {
+          "id": "lzh-mi-bu-vb-pc48",
+          "blob": "1073c8962d038ff371a7b3bc1cd4e0e15cce091b",
+          "path": "html_text/lzh/vinaya/lzh-mi-bu-vb/lzh-mi-bu-vb-pc/lzh-mi-bu-vb-pc48.html",
+          "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5"
+        },
+        {
+          "id": "lzh-mg-bu-vb-pc45",
+          "blob": "e384c07fc7859e1bac7ae4fad7075a8e7a39df76",
+          "path": "html_text/lzh/vinaya/lzh-mg-bu-vb/lzh-mg-bu-vb-pc/lzh-mg-bu-vb-pc45.html",
+          "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5"
+        },
+        {
+          "id": "lzh-ka-bu-pm",
+          "blob": "58ac06f601f75ca741f2ca1d59d2ef692b3db468",
+          "path": "html_text/lzh/vinaya/lzh-ka-bu-pm.html",
+          "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5"
+        },
+        {
+          "id": "T1442 PC55",
+          "blob": "ea4a672f2b9dc07178bc05bc8d2aafb36743da10",
+          "path": "T/T23/T23n1442.xml",
+          "revision": "7a838f655fbcc8232caccf9c155857e658452779",
+          "lines": "20044–20118"
+        },
+        {
+          "id": "D4094 nyu",
+          "blob": "3f9e2cf8242fece0bb3649d167f54842cf84bc80",
+          "path": "text/147_མངོན་པ།_ཉུ.txt",
+          "revision": "174653137d62af481f53c6ae3dc842bf8629323e",
+          "lines": "1172–1181; 1491–1496"
+        },
+        {
+          "id": "Kv1.1",
+          "blob": "dd26abdb30f207fc2bc1908f85a9fcaa51ff4796",
+          "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+          "passage": "348.6–12"
+        }
+      ],
+      "finding": "MN22/MĀ200 share proper use of teaching for release and the raft after crossing. EĀ50.8 has Phagguna and snake; EĀ43.5 explicitly develops raft in terms of relinquishing wholesome practice and relying on conceit to eliminate conceit, analogous to AN4.159/SĀ564; the expansion is not in MN22/MĀ200. Both full witnesses reject fear of destruction of an assumed permanent self, reverse internal/external labels, and culminate in abandoning I-am conceit; MĀ explicitly mentions I-making/mine-making and residual conceit, and its six standpoints differ. Derge excerpts corroborate raft and nonappropriation with differences. Vinaya supports narrative/legal context not full doctrinal sections, including two corrected catalogue locations. Three later Pāli references are not independent early witnesses. Peking Q5595 thu 119b7 and 143a8, Sanskrit Abhidharmakośabhāṣya 8:25 and 9 citation loci, Mūlasarvāstivāda Tibetan and all potential additional manuscript witnesses remain open. No Gāndhārī counterpart established."
     },
     "sn22.47": {
       "relationships": [
@@ -1944,6 +2087,22 @@
       "source": "https://github.com/Esukhia/derge-tengyur/blob/174653137d62af481f53c6ae3dc842bf8629323e/text/147_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%89%E0%BD%B4.txt#L1287-L1296",
       "status": "direct passage checked; Peking pending",
       "note": "Embedded early textual witness in later compilation."
+    },
+    {
+      "family": "mn22",
+      "id": "Upāyikā raft quotation (indexed Up 8.029 lead)",
+      "edition": "Derge D 4094 nyu 74b.6–75a.7",
+      "source": "https://github.com/Esukhia/derge-tengyur/blob/174653137d62af481f53c6ae3dc842bf8629323e/text/147_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BD%94%E0%BC%8D_%E0%BD%89%E0%BD%B4.txt#L1172-L1181",
+      "status": "direct passage checked; Peking not collated",
+      "note": "Embedded early discourse quotation in later compilation; identifies Ganges, crossing and leaving raft."
+    },
+    {
+      "family": "mn22",
+      "id": "Upāyikā non-self quotation",
+      "edition": "Derge D 4094 nyu 94b.5–95a.2",
+      "source": "https://github.com/Esukhia/derge-tengyur/blob/174653137d62af481f53c6ae3dc842bf8629323e/text/147_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BD%94%E0%BC%8D_%E0%BD%89%E0%BD%B4.txt#L1491-L1496",
+      "status": "direct passage checked; Peking not collated",
+      "note": "Embedded early discourse quotation; no direct formations item, retain threefold formula variant."
     }
   ],
   "propagation": [
@@ -2120,6 +2279,33 @@
       ],
       "source_notes": "EBS pinned primary corpus f77b67d6433076bbde3649d0a7c733ca8ed5b49c and parallel archive; gateway materialized SHA256 verified SĀ232 a5251d6cb6c9e0e9e04faa18cea567540aae54b1943b58d6349c1b8568b5a4ba, SĀ59 7c816d20ed6f0810f4d0a1593c154a0ac0b4117659b40c0f819c73725780f4da, SĀ60 d0b4921d74e0c875556231a80b79c98f2f744be100104cf3dd7d6275938f9064, SĀ65 d1ed52fa47d5ce736d475b40cf146f0e421fcb259b5016bbd3efef5babfd7a5a. Kv1.1 and Vb17 are outside the primary corpus; exact pinned Bilara Git blobs dd26abdb30f207fc2bc1908f85a9fcaa51ff4796 and ee7453dbc37d9db8ad0bb82014ee9edca3f41ab5 fetched for delimited later citation/formula checks only. The reciprocal SĀ65 grouping is not a new independent full relation for SN22.5 alone. No broad external search.",
       "conclusion": "Empty of self/ownership, not cessation of experience; SN35.30–32/90–91 contextual relationship of non-conceiving, change, agitation, becoming, and release; SN22.5/SĀ65 condition relishing of aggregates or feeling respectively with grasping/becoming. Neither prove every kind of pleasure is grasping nor identify bhava with momentary identity. Resolve all indexed late mention/segment loci in these three families and previous Vb17."
+    },
+    {
+      "date": "2027-01-01",
+      "decision": "MN22 family; snake, raft, not-self and Ariṭṭha discipline",
+      "direct_sources": [
+        "MN 22:1–47 (focus 2–16,17–41)",
+        "MĀ 200:1–93, T I 763b–766b",
+        "EĀ 43.5 T II 759c29–761b14",
+        "EĀ 50.8 T II 812c03–813b22",
+        "Pāli PC 68:1 and 2.1",
+        "Pāli Kd 11:32.1–4",
+        "Dharmaguptaka PC 68 T XXII 682a09–683a15",
+        "Mahīśāsaka PC 38 T XXII 54a07–29 (false positive)",
+        "Mahīśāsaka PC 48 T XXII 56c12–57b24 (corrected narrative)",
+        "Mahāsāṅghika PC 46 T XXII 367c13–368a13 (sequel)",
+        "Mahāsāṅghika PC 45 T XXII 367a03–c04 (corrected narrative)",
+        "Sarvāstivāda PC 55 T XXIII 106a03–b24",
+        "Mūlasarvāstivāda T 1442 PC 55 T XXIII 840b20–841b04",
+        "Kāśyapīya Prātimokṣa PC 55 T XXIV 663a09–15 (rule text)",
+        "Derge D 4094 nyu 74b.6–75a.7",
+        "Derge D 4094 nyu 94b.5–95a.2",
+        "Cnd 23:248",
+        "Mnd 6:33",
+        "Kv 1.1:348"
+      ],
+      "source_notes": "Pinned EBS primary and relationship corpus; exact sc-data/Bilara blobs and exact CBETA range for T1442 PC55; fetched the Derge D4094 passages from the already used pinned repository. Compared Anālayo, Comparative Study vol. 1 pp. 147–156 incl. nn. 12–15, 30 and 44–49. Later Niddesa/Kathāvatthu only for citation history. No broad external search; source identity and mislocated relationships documented rather than deleting inventory rows.",
+      "conclusion": "MN22/MĀ200 share proper use of teaching for release and the raft after crossing. EĀ50.8 has Phagguna and snake; EĀ43.5 explicitly develops raft in terms of relinquishing wholesome practice and relying on conceit to eliminate conceit, analogous to AN4.159/SĀ564; the expansion is not in MN22/MĀ200. Both full witnesses reject fear of destruction of an assumed permanent self, reverse internal/external labels, and culminate in abandoning I-am conceit; MĀ explicitly mentions I-making/mine-making and residual conceit, and its six standpoints differ. Derge excerpts corroborate raft and nonappropriation with differences. Vinaya supports narrative/legal context not full doctrinal sections, including two corrected catalogue locations. Three later Pāli references are not independent early witnesses. Peking Q5595 thu 119b7 and 143a8, Sanskrit Abhidharmakośabhāṣya 8:25 and 9 citation loci, Mūlasarvāstivāda Tibetan and all potential additional manuscript witnesses remain open. No Gāndhārī counterpart established."
     }
   ],
   "propagation_rounds": [
@@ -2251,7 +2437,7 @@
     },
     {
       "date": "2027-01-01",
-      "status": "committed; live deployment not yet verified",
+      "status": "public deployment verified in next round",
       "commit": "cb48ed8361c40bccb144ecd5bf0b3defdd11ab20",
       "updates": [
         {
@@ -2289,7 +2475,7 @@
       ],
       "translations": "Swedish maps updated for supplementary passages on all eight pages; new partial Āyatana locale registered.",
       "quality": "Local concept-source audit against pinned EBS primary corpus passed (70 concepts, 335 registers). git diff --check passed. Local bilingual audit has zero structural errors; translation-policy gate passed with zero new fingerprints or baseline allowances. Remote textual/thematic packet, translation quality, page factory, textual structure and research memory workflow checks succeeded; other workflow checks pending or cancelled. Thematic draft remains partial and lacks unique illustration and editorial review.",
-      "publication_verification": "All eight public targets returned HTTP 200 on repeat check, but none contained the new anchors; live deployment remains unverified."
+      "publication_verification": "HTTP 200 and exact new anchors present on all eight public pages, 1 Jan 2027"
     }
   ]
 }
