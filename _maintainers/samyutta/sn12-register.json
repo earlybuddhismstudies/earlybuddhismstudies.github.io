@@ -2,11 +2,11 @@
   "schema": 1,
   "collection": "sn12",
   "date": "2027-01-01",
-  "status": "inventoried_second_family_review_in_progress",
+  "status": "inventoried_third_family_review_in_progress",
   "received_source": {
     "repository": "suttacentral/bilara-data",
     "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
-    "scope": "75 received files representing 213 numbered locators, including three range files. 20 newly read + 1 previously verified. Do not count individual range members as independently read texts."
+    "scope": "75 received files representing 213 numbered locators, including three range files. 32 newly read + 1 previously verified. Do not count individual range members as independently read texts."
   },
   "received_units": [
     {
@@ -173,61 +173,81 @@
       "id": "sn12.21",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.21_root-pli-ms.json",
       "blob": "ee1266f857d66ba1f30dec1fb293145a17df8a99",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_third_pass",
+      "segments": 19,
+      "note": "Ten powers and four assurances; aggregates with arising and disappearance; conditional arising/cessation formula."
     },
     {
       "id": "sn12.22",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.22_root-pli-ms.json",
       "blob": "f88a85729d9a58374f352e5d19e5288696eae8d6",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_third_pass",
+      "segments": 34,
+      "note": "Same opening as SN12.21; open teaching, sustained effort, seclusion from unwholesome qualities, benefit for oneself/others/both and donors."
     },
     {
       "id": "sn12.23",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.23_root-pli-ms.json",
       "blob": "1ed600f89d209b36d7bfdfe3d302902350dfddbc",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_third_pass",
+      "segments": 93,
+      "note": "Knowing aggregate arising/disappearance ends influxes. Upanisā sequence from ignorance to suffering, then faith, gladness, joy, tranquility, pleasure, concentration, knowledge-and-vision, disenchantment, dispassion, liberation and knowledge of destruction; rainwater simile."
     },
     {
       "id": "sn12.24",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.24_root-pli-ms.json",
       "blob": "4a8a8a28a2591728bacf8a7b8a9e0ad2e90eb5ee",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_third_pass",
+      "segments": 107,
+      "note": "Sāriputta and Buddha explain suffering as dependently arisen through contact, rather than four agent-based alternatives. Ānanda expands the explanation from six contact bases to cessation of suffering."
     },
     {
       "id": "sn12.25",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.25_root-pli-ms.json",
       "blob": "198bfa66c3bb3a5705d22082f7f1698e9cdd57c4",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_third_pass",
+      "segments": 59,
+      "note": "Pleasure/pain depend on contact; bodily, verbal and mental volitions condition internal pleasure/pain; own/others' formations with or without clear comprehension, ignorance present; cessation of those conditions. Compare AN4.171 and SN12.19."
     },
     {
       "id": "sn12.26",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.26_root-pli-ms.json",
       "blob": "fc3ad9f02a8a20f03ac0186d17ad27a6cf64f790",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_third_pass",
+      "segments": 23,
+      "note": "Buddha's answer to Upavāṇa: suffering dependently arisen through contact; no experience independent of contact."
     },
     {
       "id": "sn12.27",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.27_root-pli-ms.json",
       "blob": "2a22cbe3c8586e5c6c4f6b73ad321c90a5d026a6",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_third_pass",
+      "segments": 38,
+      "note": "Fourfold analysis of dependencies, explicitly eightfold path for cessation; one equipped with vision has entered Dhamma stream. Aging/death detailed, formations threefold."
     },
     {
       "id": "sn12.28",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.28_root-pli-ms.json",
       "blob": "61e8bf5b477c466687181e4505065aea03abb4f7",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_third_pass",
+      "segments": 58,
+      "note": "Fourfold knowledge and eightfold path for cessation, from aging/death to formations; trainee knowledge, Dhamma stream."
     },
     {
       "id": "sn12.29",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.29_root-pli-ms.json",
       "blob": "7acd909e07111e4e2f976c5b36d0c0cdbed41805",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_third_pass",
+      "segments": 31,
+      "note": "Ascetics/brahmins distinguished by full fourfold understanding of each causal factor and direct realization of goal here and now."
     },
     {
       "id": "sn12.30",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.30_root-pli-ms.json",
       "blob": "efda1da6cc078745db81e1c21514618005f6b722",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_third_pass",
+      "segments": 35,
+      "note": "Knowing each factor and origin, cessation and path makes transcendence possible; contrast SN12.29's direct realization formula."
     },
     {
       "id": "sn12.31",
@@ -474,13 +494,17 @@
       "id": "sn12.71",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.71_root-pli-ms.json",
       "blob": "946207073a8ddd1cb30ee5a173b28a37319c21d9",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_third_pass",
+      "segments": 12,
+      "note": "SN12.71 treats aging/death, SN12.72–81 range abbreviates ten further factors ending at formations; fourfold knowledge and recognition/realization formula. Does not separately preserve each expanded discourse."
     },
     {
       "id": "sn12.72-81",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.72-81_root-pli-ms.json",
       "blob": "e0c2f2464c0ac8379027c676a840787f5bf2813d",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_third_pass",
+      "segments": 28,
+      "note": "SN12.71 treats aging/death, SN12.72–81 range abbreviates ten further factors ending at formations; fourfold knowledge and recognition/realization formula. Does not separately preserve each expanded discourse."
     },
     {
       "id": "sn12.82",
@@ -1368,28 +1392,36 @@
       "relation": "full",
       "to": "sn12.23#7.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an10/an10.61_root-pli-ms.json",
+      "alignment": "Rain simile at 4.1 and 8.1; supplies to ignorance and to knowledge/liberation, including conduct, mindfulness and awakening factors, distinct from SN12.23 chain."
     },
     {
       "from": "an10.61#8.1",
       "relation": "full",
       "to": "sn12.23#7.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an10/an10.61_root-pli-ms.json",
+      "alignment": "Rain simile at 4.1 and 8.1; supplies to ignorance and to knowledge/liberation, including conduct, mindfulness and awakening factors, distinct from SN12.23 chain."
     },
     {
       "from": "an10.62#4.1",
       "relation": "full",
       "to": "sn12.23#7.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an10/an10.62_root-pli-ms.json",
+      "alignment": "Rain simile at 4.1 and abbreviated 8.1; craving for becoming nourished by ignorance; positive sequence as AN10.61, not SN12.23's exact sequence."
     },
     {
       "from": "an10.62#8.1",
       "relation": "full",
       "to": "sn12.23#7.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an10/an10.62_root-pli-ms.json",
+      "alignment": "Rain simile at 4.1 and abbreviated 8.1; craving for becoming nourished by ignorance; positive sequence as AN10.61, not SN12.23's exact sequence."
     },
     {
       "from": "an10.92",
@@ -1403,28 +1435,36 @@
       "relation": "full",
       "to": "sn12.22#2.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an2/an2.1-10_root-pli-ms.json",
+      "alignment": "Effort formula at 1.3–1.5 and repetitions, anchor 1.1 introduces the two qualities. Dissatisfaction with wholesome qualities and persistence, not identical context."
     },
     {
       "from": "an3.95#6.1",
       "relation": "full",
       "to": "sn12.23#7.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.95_root-pli-ms.json",
+      "alignment": "Rain simile 6.1 and gladness–joy–tranquility–pleasure–concentration sequence in harmonious community, appreciative joy as liberation of mind; not same entire chain."
     },
     {
       "from": "an4.147#2.1",
       "relation": "full",
       "to": "sn12.23#7.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an4/an4.147_root-pli-ms.json",
+      "alignment": "Rain simile at 2.1: hearing Dhamma, discussion, examination and insight in due season lead gradually to destruction of influxes."
     },
     {
       "from": "an4.171#1.1-#5.1",
       "relation": "full",
       "to": "sn12.25#10.1-#14.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an4/an4.171_root-pli-ms.json",
+      "alignment": "1.1–5.3 parallels SN12.25:10–14 on volition, formations and ignorance; continues with different cases of acquisition of embodiment and post-mortem return/nonreturn."
     },
     {
       "from": "an9.27",
@@ -1468,7 +1508,8 @@
       "relation": "mentions",
       "to": "sn12.22#2.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "later_reception_not_read",
+      "alignment": "Later reception mention; not read as primary early discourse evidence."
     },
     {
       "from": "cnd5#41.1",
@@ -1530,7 +1571,9 @@
       "relation": "full",
       "to": "sn12.21",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea46/ea46.3.html",
+      "alignment": "Ten powers, lion roar, aggregates with origin, cessation and escape; causal formula omits explicit birth between becoming and death; exhortation to perseverance, seclusion, contemplation and donors, also overlaps SN12.22."
     },
     {
       "from": "ea48.4",
@@ -1560,7 +1603,9 @@
       "relation": "full",
       "to": "sn12.23#1.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/kn/iti/vagga11/iti102_root-pli-ms.json",
+      "alignment": "Opening knowing/seeing formula; object is four truths, not aggregate analysis; verses include trainee and knowledge of destruction."
     },
     {
       "from": "kv1.1#341.1",
@@ -1582,14 +1627,16 @@
       "relation": "mentions",
       "to": "sn12.23#1.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "later_reception_not_read",
+      "alignment": "Later reception mention; not read as primary early discourse evidence."
     },
     {
       "from": "kv2.3#16.1",
       "relation": "mentions",
       "to": "sn12.23#1.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "later_reception_not_read",
+      "alignment": "Later reception mention; not read as primary early discourse evidence."
     },
     {
       "from": "kv2.7#6.1",
@@ -1611,7 +1658,8 @@
       "relation": "mentions",
       "to": "sn12.25#10.1-#14.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "later_reception_not_read",
+      "alignment": "Later reception mention; not read as primary early discourse evidence."
     },
     {
       "from": "lzh-mg-bu-vb-pc41#t0362b26-#t0363b26",
@@ -1653,14 +1701,18 @@
       "relation": "full",
       "to": "sn12.23#1.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/mn/mn2_root-pli-ms.json",
+      "alignment": "Opening formula 3.1, object is wise and unwise attention; seven modes of abandoning influxes elsewhere in discourse."
     },
     {
       "from": "mn70#25.1",
       "relation": "full",
       "to": "sn12.22#2.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/mn/mn70_root-pli-ms.json",
+      "alignment": "Catalogue anchor 25.1 precedes exhortation; exact skin/sinews/bones formula at 27.6, in context of confidence and teacher's instruction."
     },
     {
       "from": "mnd15#170.1",
@@ -1674,7 +1726,8 @@
       "relation": "mentions",
       "to": "sn12.22#2.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "later_reception_not_read",
+      "alignment": "Later reception mention; not read as primary early discourse evidence."
     },
     {
       "from": "mnd2#8.1",
@@ -1688,7 +1741,8 @@
       "relation": "mentions",
       "to": "sn12.22#2.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "later_reception_not_read",
+      "alignment": "Later reception mention; not read as primary early discourse evidence."
     },
     {
       "from": "ne14#3.1-#6.1",
@@ -1937,7 +1991,9 @@
       "relation": "full",
       "to": "sn12.22",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa348.html",
+      "alignment": "Ten powers, four assurances, abbreviated causal series, true teaching manifest, sustained effort, future becoming and benefit self/others/both. No separately explicit five-aggregate opening."
     },
     {
       "from": "sa350",
@@ -1978,14 +2034,18 @@
       "relation": "full",
       "to": "sn12.29",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa354.html",
+      "alignment": "Abbreviated fourfold treatment; knowledge of six sense bases prerequisite for transcending contact through aging/death, concludes multiple abbreviated discourses. More closely aligned to possibility of transcendence in SN12.30 than realization claim in SN12.29."
     },
     {
       "from": "sa354",
       "relation": "full",
       "to": "sn12.30",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa354.html",
+      "alignment": "Abbreviated fourfold treatment; knowledge of six sense bases prerequisite for transcending contact through aging/death, concludes multiple abbreviated discourses. More closely aligned to possibility of transcendence in SN12.30 than realization claim in SN12.29."
     },
     {
       "from": "sa354",
@@ -1999,7 +2059,9 @@
       "relation": "full",
       "to": "sn12.28",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa355.html",
+      "alignment": "Fourfold knowledge from aging/death to formations, three formations and eightfold path explicitly; no Pāli concluding trainee/Dhamma-stream formula."
     },
     {
       "from": "sa356",
@@ -2376,7 +2438,9 @@
       "relation": "resembling",
       "to": "sn12.22",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf263.html",
+      "alignment": "Waldschmidt 1958 edited Daśabalasūtra, lines Wal 1–12; four assurances, abbreviated conditionality, open teaching, effort, own/others/both benefit; future birth/death and cooling/awakening. No explicit five-aggregate formula; printed apparatus not collated."
     },
     {
       "from": "sf28",
@@ -2745,7 +2809,9 @@
       "relation": "full",
       "to": "ea46.3",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea46/ea46.3.html",
+      "alignment": "Ten powers, lion roar, aggregates with origin, cessation and escape; causal formula omits explicit birth between becoming and death; exhortation to perseverance, seclusion, contemplation and donors, also overlaps SN12.22."
     },
     {
       "from": "sn12.21-22",
@@ -2773,140 +2839,175 @@
       "relation": "full",
       "to": "sa348",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa348.html",
+      "alignment": "Ten powers, four assurances, abbreviated causal series, true teaching manifest, sustained effort, future becoming and benefit self/others/both. No separately explicit five-aggregate opening."
     },
     {
       "from": "sn12.22",
       "relation": "resembling",
       "to": "sf263",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf263.html",
+      "alignment": "Waldschmidt 1958 edited Daśabalasūtra, lines Wal 1–12; four assurances, abbreviated conditionality, open teaching, effort, own/others/both benefit; future birth/death and cooling/awakening. No explicit five-aggregate formula; printed apparatus not collated."
     },
     {
       "from": "sn12.22#2.1",
       "relation": "full",
       "to": "an2.5#1.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an2/an2.1-10_root-pli-ms.json",
+      "alignment": "Effort formula at 1.3–1.5 and repetitions, anchor 1.1 introduces the two qualities. Dissatisfaction with wholesome qualities and persistence, not identical context."
     },
     {
       "from": "sn12.22#2.1",
       "relation": "full",
       "to": "mn70#25.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/mn/mn70_root-pli-ms.json",
+      "alignment": "Catalogue anchor 25.1 precedes exhortation; exact skin/sinews/bones formula at 27.6, in context of confidence and teacher's instruction."
     },
     {
       "from": "sn12.22#2.1",
       "relation": "mentions",
       "to": "cnd23#306.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "later_reception_not_read",
+      "alignment": "Later reception mention; not read as primary early discourse evidence."
     },
     {
       "from": "sn12.22#2.1",
       "relation": "mentions",
       "to": "mnd16#134.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "later_reception_not_read",
+      "alignment": "Later reception mention; not read as primary early discourse evidence."
     },
     {
       "from": "sn12.22#2.1",
       "relation": "mentions",
       "to": "mnd3#17.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "later_reception_not_read",
+      "alignment": "Later reception mention; not read as primary early discourse evidence."
     },
     {
       "from": "sn12.23#1.1",
       "relation": "full",
       "to": "iti102#2.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/kn/iti/vagga11/iti102_root-pli-ms.json",
+      "alignment": "Opening knowing/seeing formula; object is four truths, not aggregate analysis; verses include trainee and knowledge of destruction."
     },
     {
       "from": "sn12.23#1.1",
       "relation": "full",
       "to": "mn2#3.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/mn/mn2_root-pli-ms.json",
+      "alignment": "Opening formula 3.1, object is wise and unwise attention; seven modes of abandoning influxes elsewhere in discourse."
     },
     {
       "from": "sn12.23#1.1",
       "relation": "full",
       "to": "sn22.101#1.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn22/sn22.101_root-pli-ms.json",
+      "alignment": "Same aggregate arising/disappearance opening at 1.2–1.9; separate similes of cultivation."
     },
     {
       "from": "sn12.23#1.1",
       "relation": "full",
       "to": "sn56.25#1.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn56/sn56.25_root-pli-ms.json",
+      "alignment": "Knowing/seeing formula applied to four truths, not aggregate sequence."
     },
     {
       "from": "sn12.23#1.1",
       "relation": "mentions",
       "to": "kv2.2#27.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "later_reception_not_read",
+      "alignment": "Later reception mention; not read as primary early discourse evidence."
     },
     {
       "from": "sn12.23#1.1",
       "relation": "mentions",
       "to": "kv2.3#16.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "later_reception_not_read",
+      "alignment": "Later reception mention; not read as primary early discourse evidence."
     },
     {
       "from": "sn12.23#7.1",
       "relation": "full",
       "to": "an10.61#4.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an10/an10.61_root-pli-ms.json",
+      "alignment": "Rain simile at 4.1 and 8.1; supplies to ignorance and to knowledge/liberation, including conduct, mindfulness and awakening factors, distinct from SN12.23 chain."
     },
     {
       "from": "sn12.23#7.1",
       "relation": "full",
       "to": "an10.61#8.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an10/an10.61_root-pli-ms.json",
+      "alignment": "Rain simile at 4.1 and 8.1; supplies to ignorance and to knowledge/liberation, including conduct, mindfulness and awakening factors, distinct from SN12.23 chain."
     },
     {
       "from": "sn12.23#7.1",
       "relation": "full",
       "to": "an10.62#4.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an10/an10.62_root-pli-ms.json",
+      "alignment": "Rain simile at 4.1 and abbreviated 8.1; craving for becoming nourished by ignorance; positive sequence as AN10.61, not SN12.23's exact sequence."
     },
     {
       "from": "sn12.23#7.1",
       "relation": "full",
       "to": "an10.62#8.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an10/an10.62_root-pli-ms.json",
+      "alignment": "Rain simile at 4.1 and abbreviated 8.1; craving for becoming nourished by ignorance; positive sequence as AN10.61, not SN12.23's exact sequence."
     },
     {
       "from": "sn12.23#7.1",
       "relation": "full",
       "to": "an3.95#6.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.95_root-pli-ms.json",
+      "alignment": "Rain simile 6.1 and gladness–joy–tranquility–pleasure–concentration sequence in harmonious community, appreciative joy as liberation of mind; not same entire chain."
     },
     {
       "from": "sn12.23#7.1",
       "relation": "full",
       "to": "an4.147#2.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an4/an4.147_root-pli-ms.json",
+      "alignment": "Rain simile at 2.1: hearing Dhamma, discussion, examination and insight in due season lead gradually to destruction of influxes."
     },
     {
       "from": "sn12.23#7.1",
       "relation": "full",
       "to": "sn55.38",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn55/sn55.38_root-pli-ms.json",
+      "alignment": "Rain simile applied to confirmed confidence in Buddha, Dhamma, Saṅgha and noble virtue, flowing toward destruction of influxes."
     },
     {
       "from": "sn12.24-25",
@@ -2927,63 +3028,88 @@
       "relation": "full",
       "to": "an4.171#1.1-#5.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an4/an4.171_root-pli-ms.json",
+      "alignment": "1.1–5.3 parallels SN12.25:10–14 on volition, formations and ignorance; continues with different cases of acquisition of embodiment and post-mortem return/nonreturn."
     },
     {
       "from": "sn12.25#10.1-#14.1",
       "relation": "mentions",
       "to": "kv8.9#38.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "later_reception_not_read",
+      "alignment": "Later reception mention; not read as primary early discourse evidence."
     },
     {
       "from": "sn12.28",
       "relation": "full",
       "to": "sa355",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa355.html",
+      "alignment": "Fourfold knowledge from aging/death to formations, three formations and eightfold path explicitly; no Pāli concluding trainee/Dhamma-stream formula."
     },
     {
       "from": "sn12.29",
       "relation": "full",
       "to": "sa354",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa354.html",
+      "alignment": "Abbreviated fourfold treatment; knowledge of six sense bases prerequisite for transcending contact through aging/death, concludes multiple abbreviated discourses. More closely aligned to possibility of transcendence in SN12.30 than realization claim in SN12.29."
     },
     {
       "from": "sn12.29",
       "relation": "full",
       "to": "sn12.30",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn12/sn12.30_root-pli-ms.json",
+      "alignment": "Knowing each factor and origin, cessation and path makes transcendence possible; contrast SN12.29's direct realization formula."
     },
     {
       "from": "sn12.29",
       "relation": "full",
       "to": "sn12.71-81",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn12/sn12.71_root-pli-ms.json",
+      "alignment": "SN12.71 treats aging/death, SN12.72–81 range abbreviates ten further factors ending at formations; fourfold knowledge and recognition/realization formula. Does not separately preserve each expanded discourse.",
+      "review_sources": [
+        "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn12/sn12.71_root-pli-ms.json",
+        "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn12/sn12.72-81_root-pli-ms.json"
+      ]
     },
     {
       "from": "sn12.30",
       "relation": "full",
       "to": "sa354",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa354.html",
+      "alignment": "Abbreviated fourfold treatment; knowledge of six sense bases prerequisite for transcending contact through aging/death, concludes multiple abbreviated discourses. More closely aligned to possibility of transcendence in SN12.30 than realization claim in SN12.29."
     },
     {
       "from": "sn12.30",
       "relation": "full",
       "to": "sn12.29",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn12/sn12.29_root-pli-ms.json",
+      "alignment": "Ascetics/brahmins distinguished by full fourfold understanding of each causal factor and direct realization of goal here and now."
     },
     {
       "from": "sn12.30",
       "relation": "full",
       "to": "sn12.71-81",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn12/sn12.71_root-pli-ms.json",
+      "alignment": "SN12.71 treats aging/death, SN12.72–81 range abbreviates ten further factors ending at formations; fourfold knowledge and recognition/realization formula. Does not separately preserve each expanded discourse.",
+      "review_sources": [
+        "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn12/sn12.71_root-pli-ms.json",
+        "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn12/sn12.72-81_root-pli-ms.json"
+      ]
     },
     {
       "from": "sn12.31#2.1",
@@ -3658,14 +3784,26 @@
       "relation": "full",
       "to": "sn12.29",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn12/sn12.71_root-pli-ms.json",
+      "alignment": "SN12.71 treats aging/death, SN12.72–81 range abbreviates ten further factors ending at formations; fourfold knowledge and recognition/realization formula. Does not separately preserve each expanded discourse.",
+      "review_sources": [
+        "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn12/sn12.71_root-pli-ms.json",
+        "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn12/sn12.72-81_root-pli-ms.json"
+      ]
     },
     {
       "from": "sn12.71-81",
       "relation": "full",
       "to": "sn12.30",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn12/sn12.71_root-pli-ms.json",
+      "alignment": "SN12.71 treats aging/death, SN12.72–81 range abbreviates ten further factors ending at formations; fourfold knowledge and recognition/realization formula. Does not separately preserve each expanded discourse.",
+      "review_sources": [
+        "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn12/sn12.71_root-pli-ms.json",
+        "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn12/sn12.72-81_root-pli-ms.json"
+      ]
     },
     {
       "from": "sn12.83",
@@ -3686,7 +3824,9 @@
       "relation": "full",
       "to": "sn12.23#1.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn22/sn22.101_root-pli-ms.json",
+      "alignment": "Same aggregate arising/disappearance opening at 1.2–1.9; separate similes of cultivation."
     },
     {
       "from": "sn22.90",
@@ -3739,14 +3879,18 @@
       "relation": "full",
       "to": "sn12.23#7.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn55/sn55.38_root-pli-ms.json",
+      "alignment": "Rain simile applied to confirmed confidence in Buddha, Dhamma, Saṅgha and noble virtue, flowing toward destruction of influxes."
     },
     {
       "from": "sn56.25#1.1",
       "relation": "full",
       "to": "sn12.23#1.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_third_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn56/sn56.25_root-pli-ms.json",
+      "alignment": "Knowing/seeing formula applied to four truths, not aggregate sequence."
     },
     {
       "from": "snp5.2#vns1045",
@@ -4174,10 +4318,226 @@
       "path": "html_text/san/sutta/sf/sf163.html",
       "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf163.html",
       "note": "Conditionality independent of Buddhas; lists conditioned phenomena; no separate impermanence predicate per link; removes self/being/life and auspicious views."
+    },
+    {
+      "pali": "sn12.21",
+      "witness": "ea46.3",
+      "scope": "received original body",
+      "blob": "a91a050081f3ce9e03c01bc17441c19b7c9a97f3",
+      "path": "html_text/lzh/sutta/ea/ea46/ea46.3.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea46/ea46.3.html",
+      "note": "Ten powers, lion roar, aggregates with origin, cessation and escape; causal formula omits explicit birth between becoming and death; exhortation to perseverance, seclusion, contemplation and donors, also overlaps SN12.22."
+    },
+    {
+      "pali": "sn12.22",
+      "witness": "sa348",
+      "scope": "received original body",
+      "blob": "84603ced68d82c6bb5b7d3f914eed3683bc75789",
+      "path": "html_text/lzh/sutta/sa/sa301-400/sa348.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa348.html",
+      "note": "Ten powers, four assurances, abbreviated causal series, true teaching manifest, sustained effort, future becoming and benefit self/others/both. No separately explicit five-aggregate opening."
+    },
+    {
+      "pali": "sn12.22",
+      "witness": "sf263",
+      "scope": "received original body",
+      "blob": "09f898a45781b0129481aa558a7e748052cb75b4",
+      "path": "html_text/san/sutta/sf/sf263.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf263.html",
+      "note": "Waldschmidt 1958 edited Daśabalasūtra, lines Wal 1–12; four assurances, abbreviated conditionality, open teaching, effort, own/others/both benefit; future birth/death and cooling/awakening. No explicit five-aggregate formula; printed apparatus not collated."
+    },
+    {
+      "pali": "sn12.22",
+      "witness": "an2.5",
+      "scope": "catalogued passage and context",
+      "blob": "4f86d88d7d14ebe8b086c22d32719fd855c2b10d",
+      "path": "root/pli/ms/sutta/an/an2/an2.1-10_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an2/an2.1-10_root-pli-ms.json",
+      "note": "Effort formula at 1.3–1.5 and repetitions, anchor 1.1 introduces the two qualities. Dissatisfaction with wholesome qualities and persistence, not identical context."
+    },
+    {
+      "pali": "sn12.22",
+      "witness": "mn70",
+      "scope": "catalogued passage and context",
+      "blob": "daa707215acd971b286d6492cc79be162e1efadd",
+      "path": "root/pli/ms/sutta/mn/mn70_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/mn/mn70_root-pli-ms.json",
+      "note": "Catalogue anchor 25.1 precedes exhortation; exact skin/sinews/bones formula at 27.6, in context of confidence and teacher's instruction."
+    },
+    {
+      "pali": "sn12.23",
+      "witness": "iti102",
+      "scope": "catalogued passage and context",
+      "blob": "35bf2f10704c451a583fb099f4883569039b996d",
+      "path": "root/pli/ms/sutta/kn/iti/vagga11/iti102_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/kn/iti/vagga11/iti102_root-pli-ms.json",
+      "note": "Opening knowing/seeing formula; object is four truths, not aggregate analysis; verses include trainee and knowledge of destruction."
+    },
+    {
+      "pali": "sn12.23",
+      "witness": "mn2",
+      "scope": "catalogued passage and context",
+      "blob": "86d4c2a4384e0c7b933d2a047856c2784eabb7c9",
+      "path": "root/pli/ms/sutta/mn/mn2_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/mn/mn2_root-pli-ms.json",
+      "note": "Opening formula 3.1, object is wise and unwise attention; seven modes of abandoning influxes elsewhere in discourse."
+    },
+    {
+      "pali": "sn12.23",
+      "witness": "sn22.101",
+      "scope": "catalogued passage and context",
+      "blob": "093a0c91366093e7c501d6f1b8819a732afc7d0f",
+      "path": "root/pli/ms/sutta/sn/sn22/sn22.101_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn22/sn22.101_root-pli-ms.json",
+      "note": "Same aggregate arising/disappearance opening at 1.2–1.9; separate similes of cultivation."
+    },
+    {
+      "pali": "sn12.23",
+      "witness": "sn56.25",
+      "scope": "catalogued passage and context",
+      "blob": "8053a4cb415c095d7f2ced66767a7271ca9cff8e",
+      "path": "root/pli/ms/sutta/sn/sn56/sn56.25_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn56/sn56.25_root-pli-ms.json",
+      "note": "Knowing/seeing formula applied to four truths, not aggregate sequence."
+    },
+    {
+      "pali": "sn12.23",
+      "witness": "an10.61",
+      "scope": "catalogued passage and context",
+      "blob": "0755f1c2f908a63076d41bd5a48beff07b1e1d71",
+      "path": "root/pli/ms/sutta/an/an10/an10.61_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an10/an10.61_root-pli-ms.json",
+      "note": "Rain simile at 4.1 and 8.1; supplies to ignorance and to knowledge/liberation, including conduct, mindfulness and awakening factors, distinct from SN12.23 chain."
+    },
+    {
+      "pali": "sn12.23",
+      "witness": "an10.62",
+      "scope": "catalogued passage and context",
+      "blob": "344605df62fa604c52839e5bd65af1697dd02508",
+      "path": "root/pli/ms/sutta/an/an10/an10.62_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an10/an10.62_root-pli-ms.json",
+      "note": "Rain simile at 4.1 and abbreviated 8.1; craving for becoming nourished by ignorance; positive sequence as AN10.61, not SN12.23's exact sequence."
+    },
+    {
+      "pali": "sn12.23",
+      "witness": "an3.95",
+      "scope": "catalogued passage and context",
+      "blob": "b57f0a3e3ebc0a307716297df94170f1d86b8c9f",
+      "path": "root/pli/ms/sutta/an/an3/an3.95_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.95_root-pli-ms.json",
+      "note": "Rain simile 6.1 and gladness–joy–tranquility–pleasure–concentration sequence in harmonious community, appreciative joy as liberation of mind; not same entire chain."
+    },
+    {
+      "pali": "sn12.23",
+      "witness": "an4.147",
+      "scope": "catalogued passage and context",
+      "blob": "770a9fa6e5c7b6d1a370f0fb82513bdcda0e0a09",
+      "path": "root/pli/ms/sutta/an/an4/an4.147_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an4/an4.147_root-pli-ms.json",
+      "note": "Rain simile at 2.1: hearing Dhamma, discussion, examination and insight in due season lead gradually to destruction of influxes."
+    },
+    {
+      "pali": "sn12.23",
+      "witness": "sn55.38",
+      "scope": "catalogued passage and context",
+      "blob": "2ce3bc71eae4b39ada745a8b23f9f846e8347084",
+      "path": "root/pli/ms/sutta/sn/sn55/sn55.38_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn55/sn55.38_root-pli-ms.json",
+      "note": "Rain simile applied to confirmed confidence in Buddha, Dhamma, Saṅgha and noble virtue, flowing toward destruction of influxes."
+    },
+    {
+      "pali": "sn12.25",
+      "witness": "an4.171",
+      "scope": "catalogued passage and context",
+      "blob": "32b5bf24336ba656cb7c744e3c90b5f5621cea22",
+      "path": "root/pli/ms/sutta/an/an4/an4.171_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an4/an4.171_root-pli-ms.json",
+      "note": "1.1–5.3 parallels SN12.25:10–14 on volition, formations and ignorance; continues with different cases of acquisition of embodiment and post-mortem return/nonreturn."
+    },
+    {
+      "pali": "sn12.28",
+      "witness": "sa355",
+      "scope": "received original body",
+      "blob": "4038e9fe7b9a71415c7a5b8868710f310740c4ff",
+      "path": "html_text/lzh/sutta/sa/sa301-400/sa355.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa355.html",
+      "note": "Fourfold knowledge from aging/death to formations, three formations and eightfold path explicitly; no Pāli concluding trainee/Dhamma-stream formula."
+    },
+    {
+      "pali": "sn12.29",
+      "witness": "sa354",
+      "scope": "received original body",
+      "blob": "8e72c9748e0ae2b31b19e5ad9ef329c4e4222290",
+      "path": "html_text/lzh/sutta/sa/sa301-400/sa354.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa354.html",
+      "note": "Abbreviated fourfold treatment; knowledge of six sense bases prerequisite for transcending contact through aging/death, concludes multiple abbreviated discourses. More closely aligned to possibility of transcendence in SN12.30 than realization claim in SN12.29."
+    },
+    {
+      "pali": "sn12.29",
+      "witness": "sn12.30",
+      "scope": "received original body",
+      "blob": "efda1da6cc078745db81e1c21514618005f6b722",
+      "path": "root/pli/ms/sutta/sn/sn12/sn12.30_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn12/sn12.30_root-pli-ms.json",
+      "note": "Knowing each factor and origin, cessation and path makes transcendence possible; contrast SN12.29's direct realization formula."
+    },
+    {
+      "pali": "sn12.29",
+      "witness": "sn12.71",
+      "scope": "received range context",
+      "blob": "946207073a8ddd1cb30ee5a173b28a37319c21d9",
+      "path": "root/pli/ms/sutta/sn/sn12/sn12.71_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn12/sn12.71_root-pli-ms.json",
+      "note": "SN12.71 treats aging/death, SN12.72–81 range abbreviates ten further factors ending at formations; fourfold knowledge and recognition/realization formula. Does not separately preserve each expanded discourse."
+    },
+    {
+      "pali": "sn12.29",
+      "witness": "sn12.72-81",
+      "scope": "received range context",
+      "blob": "e0c2f2464c0ac8379027c676a840787f5bf2813d",
+      "path": "root/pli/ms/sutta/sn/sn12/sn12.72-81_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn12/sn12.72-81_root-pli-ms.json",
+      "note": "SN12.71 treats aging/death, SN12.72–81 range abbreviates ten further factors ending at formations; fourfold knowledge and recognition/realization formula. Does not separately preserve each expanded discourse."
+    },
+    {
+      "pali": "sn12.30",
+      "witness": "sa354",
+      "scope": "received original body",
+      "blob": "8e72c9748e0ae2b31b19e5ad9ef329c4e4222290",
+      "path": "html_text/lzh/sutta/sa/sa301-400/sa354.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa354.html",
+      "note": "Abbreviated fourfold treatment; knowledge of six sense bases prerequisite for transcending contact through aging/death, concludes multiple abbreviated discourses. More closely aligned to possibility of transcendence in SN12.30 than realization claim in SN12.29."
+    },
+    {
+      "pali": "sn12.30",
+      "witness": "sn12.29",
+      "scope": "received original body",
+      "blob": "7acd909e07111e4e2f976c5b36d0c0cdbed41805",
+      "path": "root/pli/ms/sutta/sn/sn12/sn12.29_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn12/sn12.29_root-pli-ms.json",
+      "note": "Ascetics/brahmins distinguished by full fourfold understanding of each causal factor and direct realization of goal here and now."
+    },
+    {
+      "pali": "sn12.30",
+      "witness": "sn12.71",
+      "scope": "received range context",
+      "blob": "946207073a8ddd1cb30ee5a173b28a37319c21d9",
+      "path": "root/pli/ms/sutta/sn/sn12/sn12.71_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn12/sn12.71_root-pli-ms.json",
+      "note": "SN12.71 treats aging/death, SN12.72–81 range abbreviates ten further factors ending at formations; fourfold knowledge and recognition/realization formula. Does not separately preserve each expanded discourse."
+    },
+    {
+      "pali": "sn12.30",
+      "witness": "sn12.72-81",
+      "scope": "received range context",
+      "blob": "e0c2f2464c0ac8379027c676a840787f5bf2813d",
+      "path": "root/pli/ms/sutta/sn/sn12/sn12.72-81_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn12/sn12.72-81_root-pli-ms.json",
+      "note": "SN12.71 treats aging/death, SN12.72–81 range abbreviates ten further factors ending at formations; fourfold knowledge and recognition/realization formula. Does not separately preserve each expanded discourse."
     }
   ],
   "gaps": [
-    "54 received files not yet reviewed; 246 catalogue directions unreviewed; 8 directions for SF254/255 unavailable and 4 for SF256 exact alignment pending; 4 later reception directions not read. Legacy index, apparatus, non-Pāli editions and independent discovery remain open."
+    "42 received files not yet reviewed; 188 catalogue directions unreviewed; 8 directions for SF254/255 unavailable and 4 for SF256 exact alignment pending; 16 later reception directions not read. Legacy index, apparatus, non-Pāli editions and independent discovery remain open."
   ],
   "source_gaps": [
     "SF254 and SF255: same Turfan fragment M476; Waldschmidt 1956a, Nachrichten Göttingen 1956/3 pp. 45–53; 1956b Adyar Library Bulletin 20 pp. 213–228 revised translation, not independent. Original not obtained; SLUB Dresden shelf Z.8.692-1956,3 has on-site/copy access. No inference from absence.",
