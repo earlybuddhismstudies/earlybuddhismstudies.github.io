@@ -37,7 +37,21 @@
     }
   ],
   "illustration": {
-    "alt": "Proposed symbolic illustration of a tended sala grove, evoking the removal of obstacles and care for healthy growth."
+    "alt": "Fine sepia illustration of a tended sala grove: straight saplings, an earthenware watering vessel and a pruned branch.",
+    "style_review": {
+      "standard": "white-lotus-linework-v1",
+      "reference": "assets/lotus/lotus.webp",
+      "method": "imagegen-reference",
+      "sha256": "dc2035bb4f0480cfd2431f79ec3246e57a3d56b42809b1c9412cc788200611fa",
+      "checks": [
+        "reference-compared",
+        "fine-sepia-linework",
+        "open-white-space",
+        "no-color-wash-or-heavy-scenery",
+        "source-appropriate-no-buddha",
+        "day-and-night-preview"
+      ]
+    }
   },
   "research": {
     "status": "partial",
