@@ -1,0 +1,154 @@
+{
+  "schema_version": "1.0",
+  "study": "anapanasati",
+  "date": "2027-01-01",
+  "pass": "research-only",
+  "status": "partial",
+  "base_commit": "adb4450043d60389a29fe178488d4f7c3db3384c",
+  "scope": "Contextual validation of nine previously unclassified lexical candidate rows in Dergé Kangyur; source-level identification and Chinese comparative check for one substantive passage. Not a complete Kangyur or Chinese edition collation.",
+  "prior_evidence": {
+    "archive": "study/anapanasati/index.html",
+    "candidate_register": "study/anapanasati/kangyur-candidates-20261224.csv",
+    "multilingual_candidates": "study/anapanasati/multilingual-candidates-20261224.csv",
+    "multilingual_relations": "study/anapanasati/multilingual-relations-20261224.csv",
+    "existing_counting_record": "ANA-F089 (EĀ 28.6, T II 653b13–26)",
+    "coverage": "17 families / 106 separately numbered records remain unchanged; this checkpoint is contextual and outside certified early witness coverage",
+    "sf134": "Unresolved; not revisited."
+  },
+  "source_editions": {
+    "tibetan": {
+      "repository": "Esukhia/derge-kangyur",
+      "commit": "a582cf471b7c85a101035071078032f106a8e536",
+      "identification": "D 287 Saddharmasmṛtyupasthānasūtra, colophon sha 227b.7 explicitly says Mahāyāna sūtra; following D288 begins sha 230a.1",
+      "colophon": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/071_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A4.txt#L3623-L3657",
+      "previous_volume_title": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/070_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A3.txt#L1-L5"
+    },
+    "chinese": {
+      "repository": "cbeta-org/xml-p5",
+      "commit": "7a838f655fbcc8232caccf9c155857e658452779",
+      "path": "T/T17/T17n0721.xml",
+      "title": "正法念處經",
+      "translator_attribution": "元魏 瞿曇般若流支譯",
+      "blob_sha": "b299dd12cabc2adf3162c90812def65394f15e7b",
+      "header": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T17/T17n0721.xml#L1-L25"
+    }
+  },
+  "candidate_assessments": [
+    {
+      "volume": "004",
+      "folio": "12a.1",
+      "row_rule": "breath-length",
+      "decision": "exclude: ordinary sigh",
+      "detail": "Chandaka, tearful at the departure, gives a long sigh and remains silent; not a practice instruction.",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/004_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BC%8D_%E0%BD%84.txt#L160-L180"
+    },
+    {
+      "volume": "004",
+      "folio": "25b.5",
+      "row_rule": "in-out",
+      "decision": "context only: cessation of austerity, normal breathing",
+      "detail": "Recollection of first dhyāna and recognition of the path precede freely/easily inhaling and exhaling (ci bder dbugs ...), eating substantial food, bathing. Not described as mindful breathing or counting.",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/004_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BC%8D_%E0%BD%84.txt#L385-L393"
+    },
+    {
+      "volume": "004",
+      "folio": "30a.4",
+      "row_rule": "count-breath",
+      "decision": "false positive",
+      "detail": "The bodhisattva's hand brings reassurance/relief to those afraid (skrag pa rnams la dbugs 'byin par mdzad pa); nearby numbers count merit and aeons, not breaths. Earth witness narrative.",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/004_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BC%8D_%E0%BD%84.txt#L458-L462"
+    },
+    {
+      "volume": "004",
+      "folio": "131b.3",
+      "row_rule": "out-in",
+      "decision": "context only: cessation of austerity, normal breathing",
+      "detail": "The Blessed One and Yaśodharā resume easy inhalation/exhalation, eating and bathing after the futility of austerities is understood; not meditation instruction.",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/004_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BC%8D_%E0%BD%84.txt#L2082-L2085"
+    },
+    {
+      "volume": "062",
+      "folio": "41a.4",
+      "row_rule": "count-breath",
+      "decision": "false positive",
+      "detail": "dbugs 'byin pa rnyed pa (obtaining relief) adjacent to rgya mtsho grangs med pa (countless oceans) in ornate description; not counting breaths.",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/062_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%9A.txt#L634-L638"
+    },
+    {
+      "volume": "062",
+      "folio": "41a.5",
+      "row_rule": "count-breath",
+      "decision": "false positive",
+      "detail": "Repetition of preceding wording about countless oceans and relief.",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/062_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%9A.txt#L634-L638"
+    },
+    {
+      "volume": "062",
+      "folio": "45a.4",
+      "row_rule": "count-breath",
+      "decision": "false positive",
+      "detail": "Same relief/countless-oceans wording in a list of world systems and purification; not breath counting.",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/062_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%9A.txt#L697-L703"
+    },
+    {
+      "volume": "062",
+      "folio": "53a.2",
+      "row_rule": "count-breath",
+      "decision": "false positive",
+      "detail": "Same relief/countless-oceans wording; not breath counting.",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/062_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%9A.txt#L823-L829"
+    },
+    {
+      "volume": "071",
+      "folio": "54b.7",
+      "row_rule": "count-breath,whole-body-breath",
+      "decision": "verified later comparative witness; not early discourse or additional early definition family",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/071_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A4.txt#L852-L860",
+      "chinese_url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T17/T17n0721.xml#L33800-L33807"
+    }
+  ],
+  "comparative_findings": [
+    {
+      "id": "D287-T721-daily-breath-counting",
+      "classification": "later comparative text (two translations of same work), not independent early canonical witness",
+      "tibetan_locus": "D 287, mdo sde sha 54b.5–55a.3; especially 54b.7",
+      "tibetan_excerpt": "དབུགས་དབྱུང་བ་དང་རྔུབ་པ་བགྲང་བར་གྱུར་པས་ལུས་ཀྱི་དབང་དུ་བྱས་ནས་ཀྱང་དྲན་པ་དང་ལྡན་པས་རྒྱུ་བར་བྱེད",
+      "tibetan_url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/071_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A4.txt#L852-L860",
+      "chinese_locus": "T XVII 361b11–18",
+      "chinese_excerpt": "諸根不亂，數出入息，係心身念。",
+      "chinese_url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T17/T17n0721.xml#L33800-L33807",
+      "working_rendering_en": "With the faculties undisturbed, counting the in- and out-breaths, keeping the mind attached to mindfulness of the body.",
+      "working_rendering_sv": "Med sinnesförmågorna ostörda räknar han in- och utandningarna och håller sinnet vid medveten närvaro beträffande kroppen.",
+      "context": "Second of seven supports/restraints for renunciants, mindful bodily conduct and gaze when entering donors' homes or a village. Both texts mention recollection of the Buddha's image, restraint, counting breathing and bodily mindfulness. Distinguish whole-body restraint from the early formula experiencing the whole body.",
+      "inference": "The act of counting is expressly attested in two transmissions of one later work, in ordinary monastic conduct rather than exclusively seated concentration. No number scheme, nostril location, or universal prerequisite specified. Cannot establish original Buddha teaching or date of practice. Compare but do not conflate EĀ 28.6."
+    },
+    {
+      "id": "T721-sixteen-truth-aspects",
+      "classification": "later contextual comparator; Chinese passage directly reviewed, Tibetan correspondence not yet located",
+      "locus": "T XVII 197a03–197b25",
+      "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T17/T17n0721.xml#L19090-L19142",
+      "observation": "Śakra's exposition connects mindfulness of inhalation/exhalation and four mindfulness establishments to sixteen aspects of the four noble truths (four aspects per truth), followed by warmth, summit, patience and highest worldly dharma, then stream-entry. These sixteen aspects are not the standard sixteen breathing instructions of MN 118; do not merge numerically similar lists.",
+      "limit": "Not evidence for the early path's necessary order."
+    },
+    {
+      "id": "T721-abdominal-breath-and-impermanence",
+      "classification": "later contextual comparator; Chinese passage directly reviewed, Tibetan correspondence not yet located",
+      "locus": "T XVII 268b09–23",
+      "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T17/T17n0721.xml#L25428-L25442",
+      "observation": "When awake, the monk recognizes inward/outward breathing and the abdomen's rising/diminishing, then contemplates conditioned bodily aggregates/elements/sense fields as transient, dependent, without maker or experiencer. This is not a universal location instruction and cannot establish the interpretation of sabbakāyapaṭisaṃvedī in MN 118.",
+      "limit": "Later comparator only."
+    }
+  ],
+  "verification": "Read exact Tibetan windows at pinned commit and D287 colophon; searched text extracted across XML line breaks in complete T721 (51,394 XML lines), then read exact selected line windows and header. EBS code search and existing ānāpānasati archive/CSV registers returned no D287 or T721 record. No assertion of exhaustive coverage, no fresh edition-level diplomatic collation.",
+  "propagation_next": [
+    "Add a bounded bilingual later-witness note if editorial review accepts, linked to EĀ 28.6 (ANA-F089) and distinguished from 17 early formulation families.",
+    "Review contextual comparator implications for satipaṭṭhāna, From Contemplation to Meditation Technique, and Going Forth without treating D287 as the authority for early practice.",
+    "Locate Tibetan counterparts of T721 197a–b and 268b, and inspect remaining volume 062 lexical rows and other high-priority candidates."
+  ],
+  "unresolved": [
+    "SF134/SHT I614 identification",
+    "Other Dergé lexical candidates, other Tibetan editions and Tengyur excerpts",
+    "T721 additional contexts and Tibetan counterparts; no global source-completeness claim."
+  ],
+  "public_content_changed": false
+}
