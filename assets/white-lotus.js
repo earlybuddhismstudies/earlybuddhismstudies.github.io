@@ -278,6 +278,7 @@ const themeArt = new Map([
  ['/buddhas-world.html', 'A ferry, a village and a bodhi tree evoke the landscape of the discourses']
 ]);
 const suttaArt = new Map([
+ ["mn16","Fine sepia drawing of a hen tending eggs and a chick emerging from its shell, illustrating the cultivation of conditions in MN 16."],
  ["mn15","Fine sepia drawing of a polished mirror and a bowl of clear water, evoking the simile of ethical self-examination."],
  ["mn13","Fine sepia drawing of the setting sun beside a rocky ridge with a long shadow, evoking the simile of remorse in MĀ 99 and T 53."],
  ["dn10","Symbolic drawing of a bird in flight carrying only its wings, representing contentment in the gradual training."],

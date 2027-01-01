@@ -37,12 +37,26 @@
     }
   ],
   "illustration": {
-    "alt": "Proposed illustration: a hen quietly incubating eggs, symbolizing the practice conditions described in MN 16."
+    "alt": "Fine sepia drawing of a hen tending eggs and a chick emerging from its shell, illustrating the cultivation of conditions in MN 16.",
+    "style_review": {
+      "standard": "white-lotus-linework-v1",
+      "reference": "assets/lotus/lotus.webp",
+      "method": "imagegen-reference",
+      "sha256": "936807732d1cfee13d20bd5270b692d14c00efd0080b7279a02f2eb90f6f65bc",
+      "checks": [
+        "reference-compared",
+        "fine-sepia-linework",
+        "open-white-space",
+        "no-color-wash-or-heavy-scenery",
+        "source-appropriate-no-buddha",
+        "day-and-night-preview"
+      ]
+    }
   },
   "research": {
     "status": "partial",
     "scope": "Full received MN 16, AN 10.14, MĀ 206 and EĀ 51.4; six AN sectional discourses, DN 33–34, DĀ 10, SF 107 section Mit 5.5 and MN 53:19; Anālayo 2011 pp. 127–132.",
-    "limitations": "No independent manuscript or complete edition-variant collation; later Abhidharma not counted as early-discourse evidence. Related motif occurrences reuse the existing simile register. Illustration and editorial browser approval pending.",
+    "limitations": "No independent manuscript or complete edition-variant collation; later Abhidharma not counted as early-discourse evidence. Related motif occurrences reuse the existing simile register.",
     "primary_sources": [
       "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf107.html",
       "https://suttacentral.net/an10.14/pli/ms#1.1",
