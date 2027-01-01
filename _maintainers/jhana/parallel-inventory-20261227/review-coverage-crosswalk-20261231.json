@@ -73,16 +73,16 @@
   ],
   "summary": {
     "frozen_pairs": 1219,
-    "indexed_pairs": 891,
-    "unmapped_pairs": 328,
-    "base_groups_with_index_records": 172,
-    "base_groups_all_pairs_mapped": 161,
-    "base_groups_unmapped_entirely": 49,
+    "indexed_pairs": 921,
+    "unmapped_pairs": 298,
+    "base_groups_with_index_records": 173,
+    "base_groups_all_pairs_mapped": 162,
+    "base_groups_unmapped_entirely": 48,
     "routing_classes": {
-      "review-record": 678,
-      "related-or-bounded-record": 138,
-      "unresolved-or-locator-only": 61,
-      "mixed-review-and-gap-records": 9,
+      "review-record": 698,
+      "related-or-bounded-record": 145,
+      "unresolved-or-locator-only": 62,
+      "mixed-review-and-gap-records": 11,
       "screen-only": 5
     },
     "unmatched_source_records": 25
@@ -361,6 +361,11 @@
       "blob": "723366e91d706ef1c79fcb8c796b179c233bebe0",
       "base_revision": "3cacdb6996c752c0b2705eebfe2c1bf7616bf60c",
       "scope": "59 DN14 catalogue routes: 46 direct or bounded review dispositions, 13 unresolved or mixed dispositions. DĀ1, SF36, T3 and Nagarasūtra comparisons; distinct recitation, biographical and passage witnesses; corrected SHT768 identification; incomplete editions explicitly recorded."
+    },
+    "review-mn86-20270102.md": {
+      "blob": "db355cb1f1e7609d1bf3ae4492c753f471833551",
+      "base_revision": "a1a514c2bd9370a2abc37ca7cd3748312ca595e5",
+      "scope": "30 exact frozen MN86 relation dispositions (20 review, 7 related/bounded, 1 unresolved, 2 mixed). 14 new or expanded bounded comparison units, others reused prior records or exact gaps. Correct T200.99 catalogue locator to later related T202 section, preserve original frozen ID. No reader publication or independent manuscript counts."
     }
   },
   "review_references": [
@@ -4840,6 +4845,216 @@
       "status": "Subaśi Uvs26.2 Naka351, damaged but substantial kṣāntiḥ paramas tapas t[i]tīkṣā and nirvvāṇaṃ, partially surviving non-harm; not entire stanza. No inferred missing words.",
       "kind": "related-or-bounded-record",
       "notes": "Direct or reused bounded original review only where recorded; gap or mixed records do not imply full review."
+    },
+    {
+      "source": "review-mn86-20270102.md",
+      "locator": "L17",
+      "status": "Prior complete Chinese original review reused: T II 719b20–722c22; Dharma eye after going forth (720b21–26), arahatship 721a03–10 before the birth episode. Ethical change across body, speech and mind 721b11–12. Neither the repeated training path nor the numbered four-dhyāna formula is stated in this attainment account. No new full collation.",
+      "kind": "review-record",
+      "notes": "Prior EBS review reuse or unresolved edition identification; no new full original collation."
+    },
+    {
+      "source": "review-mn86-20270102.md",
+      "locator": "L18",
+      "status": "Brough 117 = MN86:18.51–54 (wealth/heedfulness), 122 = 18.3–6 (former carelessness, sun not moon); 129 and 134 = 18.55–58 family, with variant outcomes. Brough 129 viśeṣa adhikachadi (attains distinction); 130 adjacent kṣaya dukhasa (ending suffering, not a separately catalogued relation here); 134 pranodi paramu sukhu (highest happiness). The jhāyati cognate is present but no numbered state. Prior 122 reused; newly checked 117/129/130/134 in actual Gāndhārī text, no claim of independent manuscript for each stanza.",
+      "kind": "review-record",
+      "notes": "New or expanded bounded witness alignment; does not establish a whole-discourse or independent manuscript review."
+    },
+    {
+      "source": "review-mn86-20270102.md",
+      "locator": "L19",
+      "status": "Patna 17:1–2 equals heedlessness/wealth comparison MN86:18.51–54, 20:1–2 equals former carelessness/cloud-free moon MN86:18.3–6. Pinned PTS Prakrit original directly checked, corresponding 20 already reviewed. No direct jhāna term in these stanzas.",
+      "kind": "review-record",
+      "notes": "New or expanded bounded witness alignment; does not establish a whole-discourse or independent manuscript review."
+    },
+    {
+      "source": "review-mn86-20270102.md",
+      "locator": "L20",
+      "status": "Prior original Pāli Vinaya Kd17:3.12.20–24, Vin II 196.3, same contrast between coercive and non-coercive taming in different narrative frame; MN86:18.31–34 is speaker’s retrospective self-description. Not a complete biography parallel or numbered attainment account.",
+      "kind": "related-or-bounded-record",
+      "notes": "Prior EBS review reuse or unresolved edition identification; no new full original collation."
+    },
+    {
+      "source": "review-mn86-20270102.md",
+      "locator": "L21",
+      "status": "Prior original full SĀ² 16 T II 378b17–379a22, encounter, going forth, secluded practice, awakening; 379a03–04 non-harm of body/speech/mind, 379a15 abandonment/non-repetition, 379a19–20 credits the Buddha with removing fault. No king/birth/injury narrative as in MN86; no explicit numbered jhāna.",
+      "kind": "review-record",
+      "notes": "Prior EBS review reuse or unresolved edition identification; no new full original collation."
+    },
+    {
+      "source": "review-mn86-20270102.md",
+      "locator": "L22",
+      "status": "Prior original full SĀ 1077 T II 280c18–281c02; encounter, four truths, going forth, secluded practice and awakening; 281b01–02 non-harm of body/speech/mind, 281b23–24 describes experiencing bad result. No numbered attainment in the liberation episode. SHT I R1–4 relation remains a separately limited fragment record.",
+      "kind": "review-record",
+      "notes": "Prior EBS review reuse or unresolved edition identification; no new full original collation."
+    },
+    {
+      "source": "review-mn86-20270102.md",
+      "locator": "L23",
+      "status": "Catalogue Enomoto 1994 pp22–23; exact printed Sanskrit fragment edition not obtained in this pass or earlier identified MN86 dossier. Do not equate catalogue resemblance with independent complete witness or infer its text.",
+      "kind": "unresolved-or-locator-only",
+      "notes": "Prior EBS review reuse or unresolved edition identification; no new full original collation."
+    },
+    {
+      "source": "review-mn86-20270102.md",
+      "locator": "L24",
+      "status": "Catalogue Hartmann 1998 pp358–361; prior independent Kudo 2015 pp262–263, plate13, joined Or.15009/390+510, directly inspected by separate MN86 review and distinguishes surviving standing/not-standing material and Hartmann restorations. Exact Hartmann edition alignment/folios not independently verified here; do not identify them as separate manuscripts or assume full formula.",
+      "kind": "mixed-review-and-gap-records",
+      "notes": "Prior EBS review reuse or unresolved edition identification; no new full original collation."
+    },
+    {
+      "source": "review-mn86-20270102.md",
+      "locator": "L25",
+      "status": "Catalogue SHT I160c and VI1561. Prior other source Anālayo, Saṃyukta-āgama Studies p124 nn14–15 indirectly quotes I160c R1–4 nidhāya daṇḍam / svake ca dha[rm]e; VI1561 edition Bechert–Wille p189 bibliographic only. Complete printed editions not independently read. Preserve as unresolved exact fragments, not absence.",
+      "kind": "mixed-review-and-gap-records",
+      "notes": "Prior EBS review reuse or unresolved edition identification; no new full original collation."
+    },
+    {
+      "source": "review-mn86-20270102.md",
+      "locator": "L26",
+      "status": "Prior full T II 508c–510a comparator; 509b21–26 arahantship before king and subsequent birth story; named earlier motive/teacher different, no fixed jhāna formula. Reuse earlier complete original witness, no independent re-review.",
+      "kind": "review-record",
+      "notes": "Prior EBS review reuse or unresolved edition identification; no new full original collation."
+    },
+    {
+      "source": "review-mn86-20270102.md",
+      "locator": "L27",
+      "status": "Prior full T119 T II 510–512, 511a19 arahatship before king, 511c27 directs endurance without ill will. Differing narrative chronology and source-specific details. No numbered jhāna statement in this transition.",
+      "kind": "review-record",
+      "notes": "Prior EBS review reuse or unresolved edition identification; no new full original collation."
+    },
+    {
+      "source": "review-mn86-20270102.md",
+      "locator": "L28",
+      "status": "Correct catalogue mismatch explicitly: CBETA T200 no.99 (T IV255a16–256b14, 長爪梵志緣, Dīghanakha/Śāriputra narrative; includes a distinct prior-life taming episode) is not MN86. The catalogue's T IV423b05 actually belongs to T202 no.45 (Taishō numbered 52, 無惱指鬘品), T IV423b05–427c28, later mixed/reception narrative. At 424a21–26 it describes Buddha's still, settled faculties and the other’s disturbed mind; 424a29–b03 Dharma eye before going forth, further teaching and arahatship after; 424b05–09 truth declaration after noble birth for an animal birth, 425a01 king learns of arahatship, 427c01–08 later suffering/retribution account, 427c22–28 various hearer outcomes from contemplation of four truths. No fourfold numbered formula. The expanded former-life tales are not early independent biography evidence and do not authorize victim-blaming or a universal karmic account. Both original units actually checked; preserve frozen wrong ID, add corrected locator without new pair count.",
+      "kind": "related-or-bounded-record",
+      "notes": "New or expanded bounded witness alignment; does not establish a whole-discourse or independent manuscript review."
+    },
+    {
+      "source": "review-mn86-20270102.md",
+      "locator": "L29",
+      "status": "T IV562c02–05 10.6–7: wisdom/guardedness like wealth, no greed/quarrel or liking sensual pleasure, heedful thought obtains great peace. 562c21–26 10.15–18: former heedlessness, covering evil with good (actual 10.16), young renunciant devoted to teaching, and formerly evil now desists (catalogued 10.18). Distinguish 10.16 vs the frozen 10.18 relation. Prior 10.15–18 reviewed; 10.6–7 newly checked. No numbered jhāna or explicit Chinese dhyāna verb in 10.7.",
+      "kind": "review-record",
+      "notes": "New or expanded bounded witness alignment; does not establish a whole-discourse or independent manuscript review."
+    },
+    {
+      "source": "review-mn86-20270102.md",
+      "locator": "L30",
+      "status": "Prior original T IV564a09–10 verse14.7 artisan/self-taming comparison. It is not a numbered attainment or the complete biography.",
+      "kind": "review-record",
+      "notes": "Prior EBS review reuse or unresolved edition identification; no new full original collation."
+    },
+    {
+      "source": "review-mn86-20270102.md",
+      "locator": "L31",
+      "status": "T IV572b02–04 verse34.22 uses devotion/conformity to Buddha's instruction, shining like sun unobscured. Related to MN86:18.11–14; its Chinese 少行 wording does not explicitly replicate daharo bhikkhu. Adjacent 34.21 peace and cessation; no numbered jhāna. Newly checked verse.",
+      "kind": "review-record",
+      "notes": "New or expanded bounded witness alignment; does not establish a whole-discourse or independent manuscript review."
+    },
+    {
+      "source": "review-mn86-20270102.md",
+      "locator": "L32",
+      "status": "Prior direct mixed narrative and verses T IV703a–704b 17.9–10, 704c14–15 17.12. 17.10 cover evil with good in related narrative, 17.12 young renunciant in different context. Do not count as complete early Āgama or merge narrative chronologies.",
+      "kind": "related-or-bounded-record",
+      "notes": "Prior EBS review reuse or unresolved edition identification; no new full original collation."
+    },
+    {
+      "source": "review-mn86-20270102.md",
+      "locator": "L33",
+      "status": "Prior original T IV707c27–28 18.9 artisan/self-taming image. Later collection separates the verse from Aṅgulimāla biography.",
+      "kind": "review-record",
+      "notes": "Prior EBS review reuse or unresolved edition identification; no new full original collation."
+    },
+    {
+      "source": "review-mn86-20270102.md",
+      "locator": "L34",
+      "status": "T IV639c12–14 verse4.8 foolish heedlessness vs collectedness/heedlessness guarded like wealth; 640a11–12 no greed, disputes or sensual pleasure, mindful/heedful thought obtains great peace. The surrounding host commentary 639c19–21 explicitly discusses 禪定攝思 and seated cultivation, a later explanation distinct from the transmitted verse; not early evidence for a specific technical formula. Original verse and bounded host context read.",
+      "kind": "related-or-bounded-record",
+      "notes": "New or expanded bounded witness alignment; does not establish a whole-discourse or independent manuscript review."
+    },
+    {
+      "source": "review-mn86-20270102.md",
+      "locator": "L35",
+      "status": "Prior T IV785a25–b03 16.5–8: previous heedlessness, restraint, overcoming evil through good, young renunciant and lunar image. Frozen 16.6 resemblance retained as such; no numbered attainment.",
+      "kind": "review-record",
+      "notes": "Prior EBS review reuse or unresolved edition identification; no new full original collation."
+    },
+    {
+      "source": "review-mn86-20270102.md",
+      "locator": "L36",
+      "status": "Prior original T IV785c22–23 17.10 artisan/self-taming image. Distinct from numbered jhāna.",
+      "kind": "review-record",
+      "notes": "Prior EBS review reuse or unresolved edition identification; no new full original collation."
+    },
+    {
+      "source": "review-mn86-20270102.md",
+      "locator": "L37",
+      "status": "T IV779a19–24 4.10–12 shifts verse boundaries: heedless foolish persons, 止觀不散亂 guarding as wealth, avoidance of greed/disputes/sensual pleasure, heedful remembrance obtains great peace, further line ending influxes. Explicit calming/observation in 4.11, but no fourfold numbered attainment. Do not merge neighboring verse halves. Newly checked.",
+      "kind": "review-record",
+      "notes": "New or expanded bounded witness alignment; does not establish a whole-discourse or independent manuscript review."
+    },
+    {
+      "source": "review-mn86-20270102.md",
+      "locator": "L38",
+      "status": "Previously directly checked Tibetan 16.5/vuv330 former heedlessness, sun and moon free of clouds; 16.7/vuv332 young renunciant; 16.9/vuv334 covering evil with good. New check 16.6/vuv331 depicts heedfulness/mindfulness crossing craving, not the evil-covering formula; preserve resembling relation rather than silently equating it with MN86:18.7–10.",
+      "kind": "review-record",
+      "notes": "New or expanded bounded witness alignment; does not establish a whole-discourse or independent manuscript review."
+    },
+    {
+      "source": "review-mn86-20270102.md",
+      "locator": "L39",
+      "status": "Prior original 17.10/vuv359 artisan and wise self-discipline. No numbered attainment.",
+      "kind": "review-record",
+      "notes": "Prior EBS review reuse or unresolved edition identification; no new full original collation."
+    },
+    {
+      "source": "review-mn86-20270102.md",
+      "locator": "L40",
+      "status": "Tibetan vuv92/4.10 foolish heedlessness vs wise heedfulness guarded like merchant's wealth; neighboring vuv93 (4.12ab11cd) contrasts sensual delight and heedless application with continual mindful heedfulness reaching exhaustion of influxes. This combined variant is adjacent context, not a second catalogued same-verse correspondence. Newly checked.",
+      "kind": "review-record",
+      "notes": "New or expanded bounded witness alignment; does not establish a whole-discourse or independent manuscript review."
+    },
+    {
+      "source": "review-mn86-20270102.md",
+      "locator": "L41",
+      "status": "Uv16.5, 16.7,16.9 previous original review; newly checked 16.6, first half former heedlessness, second mindful crossing of attachment (viṣaktikā), not covering evil. Preserve distinction 16.6 related vs 16.9 pithīyate exact image.",
+      "kind": "review-record",
+      "notes": "New or expanded bounded witness alignment; does not establish a whole-discourse or independent manuscript review."
+    },
+    {
+      "source": "review-mn86-20270102.md",
+      "locator": "L42",
+      "status": "Prior original Uv17.10 artisan/wise self-taming; not full narrative or technical attainment.",
+      "kind": "review-record",
+      "notes": "Prior EBS review reuse or unresolved edition identification; no new full original collation."
+    },
+    {
+      "source": "review-mn86-20270102.md",
+      "locator": "L43",
+      "status": "Uv4.10 close to MN86:18.51–54, 4.12 close to 18.55–58 but acalaṁ sukham (unshakable happiness) instead of vipulaṁ sukhaṁ (extensive happiness) and sadā dhyāyī; adjacent 4.11 combines fools' heedlessness with always meditating heedfully and ending influxes. Distinguish lexical dhyāna activity and explicit result from a numbered attainment or inevitable release. Newly checked.",
+      "kind": "review-record",
+      "notes": "New or expanded bounded witness alignment; does not establish a whole-discourse or independent manuscript review."
+    },
+    {
+      "source": "review-mn86-20270102.md",
+      "locator": "L44",
+      "status": "Subaśi Nakatani 189/fol18v4–5 (16.5) damaged beginning with later heedfulness/moon; 190/fol18v5 (16.6) partially supplied viṣaktikā and mindful crossing; 191/fol18v6 (16.7) daharo and moon survive, most middle text missing. 16.9–10 explicitly lost in this edited transcription. No help from supplied letters in proving an exact complete verse; newly bounded original check.",
+      "kind": "related-or-bounded-record",
+      "notes": "New or expanded bounded witness alignment; does not establish a whole-discourse or independent manuscript review."
+    },
+    {
+      "source": "review-mn86-20270102.md",
+      "locator": "L45",
+      "status": "Nakatani 214/fol19v6 (17.10) first two pādas badly incomplete; final two preserve carpenters bending wood and wise bending/taming themselves (namayanti, not damayanti in last pāda). Preserve supplies/unclear ā; not complete original verse. Newly checked.",
+      "kind": "related-or-bounded-record",
+      "notes": "New or expanded bounded witness alignment; does not establish a whole-discourse or independent manuscript review."
+    },
+    {
+      "source": "review-mn86-20270102.md",
+      "locator": "L46",
+      "status": "Subaśi Nakatani33 fol6r4–5 (4.10) fragmentary heedlessness and final -ti, most absent; Naka34 fol6r5 (4.11) substantial editorial restoration of prohibition and dhyāyantaḥ; a[calaṁ] unclear and last word absent. Same edited verse family as Uv4.12, numbering differs; cannot certify full manuscript reading or restore vipulaṁ/acalaṁ sukham from Pāli. Newly checked.",
+      "kind": "related-or-bounded-record",
+      "notes": "New or expanded bounded witness alignment; does not establish a whole-discourse or independent manuscript review."
     }
   ],
   "pairs": [
@@ -11472,6 +11687,366 @@
       ]
     },
     {
+      "base": "mn86",
+      "witness": "ea38.6",
+      "inventory": [
+        "parallel-08.json",
+        93
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        675
+      ]
+    },
+    {
+      "base": "mn86",
+      "witness": "gdhp97-134",
+      "inventory": [
+        "parallel-08.json",
+        94
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        676
+      ]
+    },
+    {
+      "base": "mn86",
+      "witness": "pdhp14-33",
+      "inventory": [
+        "parallel-08.json",
+        95
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        677
+      ]
+    },
+    {
+      "base": "mn86",
+      "witness": "pli-tv-kd17",
+      "inventory": [
+        "parallel-08.json",
+        96
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        678
+      ]
+    },
+    {
+      "base": "mn86",
+      "witness": "sa-2.16",
+      "inventory": [
+        "parallel-08.json",
+        97
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        679
+      ]
+    },
+    {
+      "base": "mn86",
+      "witness": "sa1077",
+      "inventory": [
+        "parallel-08.json",
+        98
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        680
+      ]
+    },
+    {
+      "base": "mn86",
+      "witness": "sf19",
+      "inventory": [
+        "parallel-08.json",
+        99
+      ],
+      "routing_class": "unresolved-or-locator-only",
+      "refs": [
+        681
+      ]
+    },
+    {
+      "base": "mn86",
+      "witness": "sf66",
+      "inventory": [
+        "parallel-09.json",
+        0
+      ],
+      "routing_class": "mixed-review-and-gap-records",
+      "refs": [
+        682
+      ]
+    },
+    {
+      "base": "mn86",
+      "witness": "sht-sutta2",
+      "inventory": [
+        "parallel-09.json",
+        1
+      ],
+      "routing_class": "mixed-review-and-gap-records",
+      "refs": [
+        683
+      ]
+    },
+    {
+      "base": "mn86",
+      "witness": "t118",
+      "inventory": [
+        "parallel-09.json",
+        2
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        684
+      ]
+    },
+    {
+      "base": "mn86",
+      "witness": "t119",
+      "inventory": [
+        "parallel-09.json",
+        3
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        685
+      ]
+    },
+    {
+      "base": "mn86",
+      "witness": "t200.99",
+      "inventory": [
+        "parallel-09.json",
+        4
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        686
+      ]
+    },
+    {
+      "base": "mn86",
+      "witness": "t210.10",
+      "inventory": [
+        "parallel-09.json",
+        5
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        687
+      ]
+    },
+    {
+      "base": "mn86",
+      "witness": "t210.14",
+      "inventory": [
+        "parallel-09.json",
+        6
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        688
+      ]
+    },
+    {
+      "base": "mn86",
+      "witness": "t210.34",
+      "inventory": [
+        "parallel-09.json",
+        7
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        689
+      ]
+    },
+    {
+      "base": "mn86",
+      "witness": "t212.17",
+      "inventory": [
+        "parallel-09.json",
+        8
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        690
+      ]
+    },
+    {
+      "base": "mn86",
+      "witness": "t212.18",
+      "inventory": [
+        "parallel-09.json",
+        9
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        691
+      ]
+    },
+    {
+      "base": "mn86",
+      "witness": "t212.4",
+      "inventory": [
+        "parallel-09.json",
+        10
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        692
+      ]
+    },
+    {
+      "base": "mn86",
+      "witness": "t213.16",
+      "inventory": [
+        "parallel-09.json",
+        11
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        693
+      ]
+    },
+    {
+      "base": "mn86",
+      "witness": "t213.17",
+      "inventory": [
+        "parallel-09.json",
+        12
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        694
+      ]
+    },
+    {
+      "base": "mn86",
+      "witness": "t213.4",
+      "inventory": [
+        "parallel-09.json",
+        13
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        695
+      ]
+    },
+    {
+      "base": "mn86",
+      "witness": "uv-kg16",
+      "inventory": [
+        "parallel-09.json",
+        14
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        696
+      ]
+    },
+    {
+      "base": "mn86",
+      "witness": "uv-kg17",
+      "inventory": [
+        "parallel-09.json",
+        15
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        697
+      ]
+    },
+    {
+      "base": "mn86",
+      "witness": "uv-kg4",
+      "inventory": [
+        "parallel-09.json",
+        16
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        698
+      ]
+    },
+    {
+      "base": "mn86",
+      "witness": "uv16",
+      "inventory": [
+        "parallel-09.json",
+        17
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        699
+      ]
+    },
+    {
+      "base": "mn86",
+      "witness": "uv17",
+      "inventory": [
+        "parallel-09.json",
+        18
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        700
+      ]
+    },
+    {
+      "base": "mn86",
+      "witness": "uv4",
+      "inventory": [
+        "parallel-09.json",
+        19
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        701
+      ]
+    },
+    {
+      "base": "mn86",
+      "witness": "uvs16",
+      "inventory": [
+        "parallel-09.json",
+        20
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        702
+      ]
+    },
+    {
+      "base": "mn86",
+      "witness": "uvs17",
+      "inventory": [
+        "parallel-09.json",
+        21
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        703
+      ]
+    },
+    {
+      "base": "mn86",
+      "witness": "uvs4",
+      "inventory": [
+        "parallel-09.json",
+        22
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        704
+      ]
+    },
+    {
       "base": "mn93",
       "witness": "ea40.9",
       "inventory": [
@@ -16669,9 +17244,9 @@
     {
       "base": "mn86",
       "total": 30,
-      "matched": 0,
-      "review": 0,
-      "gap": 0
+      "matched": 30,
+      "review": 27,
+      "gap": 3
     },
     {
       "base": "mn93",
@@ -17422,5 +17997,5 @@
       "sf63": "Hartmann 1991: 258–260"
     }
   },
-  "next": "Proceed with MN86 and Thag16.8 (related but distinct catalogue groups), MN26, and other unmapped groups. Pursue DN14 edition/folio gaps (SHT1, SHT33, SHT60, older Fukita/Wille papers, Uyghur UF10 and other entries in DN14 dossier); exact MN85 and MN66 gaps remain open. Verify deployment separately; a mapped relation is not a completion measure."
+  "next": "Route distinct Thag16.8 catalogue group, then MN26 and other unmapped groups; distinguish MN86:18.3–66, Thag16.8:6–21 and final Thag16.8:22–26. Pursue MN86 exact SF19/SF66 and SHT I160c/VI1561 editions, and open DN14, MN85 and MN66 gaps. Integrate verified findings in relevant bilingual reader studies subject to quality and live verification. Mapped relation is not a completion measure."
 }

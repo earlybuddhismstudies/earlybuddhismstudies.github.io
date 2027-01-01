@@ -1694,3 +1694,8 @@ The 51 frozen-pair source routing from the previous checkpoint has been propagat
 ## DN 14 continuation — 2027-01-02
 
 59 DN14 catalogue routes: 46 direct or bounded review dispositions, 13 unresolved or mixed dispositions. DĀ1, SF36, T3 and Nagarasūtra comparisons; distinct recitation, biographical and passage witnesses; corrected SHT768 identification; incomplete editions explicitly recorded. [Original-source dossier](review-dn14-20270102.md). The crosswalk now routes 891/1219 pairs (328 unmapped); not a measure of source-review completion. Bilingual reader and dependent study updates; live deployment requires separate verification.
+
+
+## MN 86 source routing — 2 January 2027
+
+[Original-source dossier](review-mn86-20270102.md). Thirty frozen MN86 relations mapped (27 review or bounded and three unresolved/mixed), including fourteen newly checked or expanded bounded source alignments. Gāndhārī, Sanskrit, Tibetan and Chinese verse variants distinguish heedful meditation, differing results and unnumbered collectedness; do not make a universal attainment claim. The incorrect catalogue label T200.99 is preserved while its exact page locator T IV423b05 is resolved to the later related T202 story, section 45 (Taishō 52), not a direct early witness. Old MN86 complete narrative reviews reused; SF19, SF66 and the SHT I160c/VI1561 printed editions remain open. Crosswalk now routes 921/1219 pairs (298 unmapped), not a completion percentage. Source-only record; bilingual reader integration and quality/live verification remain pending.
