@@ -160,3 +160,7 @@ Routing outcome: 51 frozen pairs. 23 newly checked or newly aligned comparison u
 
 Publish meaningful new findings with matched English and Swedish text, exact original source links, and explicit earlier/later source distinction. Prioritize direct DĀ9/T12/SF253 fourfold wording, early mental obstacles and ethical conditions, DĀ11/EĀ44.1/T13 list differences and distinctions of abode versus attainment, SF107 liberation comparison, Pj1/Kd14 scoped parallels, and historical reception of T1536 (ethical-affective giving, later single-domain eight-liberations elaboration, distinct context and no early proof). ARV list order and later compilation scope are concise corroborating reception notes only. Reconcile remaining groups and accessible editions after this reader pass. No grade or completion change.
 
+
+## 1 January 2027 — follow-up on DĀ 10 editions and Pelliot
+
+See [Threefold witness dossier](/_maintainers/reviews/threefold-witnesses-20261228.md) and [edition controls](/rethinking-the-threefold-training.html#threefold-dasottara-variant-controls-20270101). Su 2021 qualifies the complete-alignment theory; actual pinned III.3–4, IV.5–6 and DĀ11 parallel checked. Sampled Bleu 51–200 images now accessible, but historical shelfmarks not securely mapped; Bleu 182 added as a catalogue-only target. Neither SF129/131 nor other open edition rows become reviewed.
