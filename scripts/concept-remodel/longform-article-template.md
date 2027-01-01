@@ -12,49 +12,63 @@ The main concept page is a substantial, systematic, English-language encyclopedi
 
 Keep short, accessible, evocative quotations, verses and similes that enrich the reading experience directly visible in the main article, preferably as a source-attributed quotation integrated into the narrative. Do not put these in a disclosure or label them as research evidence merely because they come from a primary text. Reserve optional disclosures for the full passages supporting summarized definitions, detailed parallel alignments, original-language material, specialist commentary and raw research data. The substantive teaching, conclusions and necessary explanations remain visible; preserve all source credits and links. Apply this distinction editorially rather than automatically unfolding all source disclosures (approved 30 December 2026).
 
-## Structure (adapt to the concept; do not invent irrelevant sections)
+## Structure (practice-first reader order; adapt subject chapters)
 
-1. Introduction: concise definition, importance, scope and central textual evidence.
-2. Meaning and terminology: Pāli and attested equivalent forms, with contextual meaning and lexical register link.
-3. Definitions in early Buddhist texts: mandatory synthesis of **all identified definition and usage families** across Nikāyas, Āgamas and other relevant early witnesses; use four primary evidence groups in order: Explicit Definitions, Classifications, Functions and Supporting Conditions, Extended and Contextual Uses. Mark alternative, extended and parallel formulations or related lexical uses separately; they may belong to any evidence group. Omit empty groups; where no explicit definition is recorded, qualify the absence to the current reviewed catalogue rather than inventing one. Include a compact comparative table or list with citations and catalogue links; do not imply completeness beyond reviewed coverage.
-4. Context and supporting conditions.
-5. Main teaching or practice: systematic explanation, sequence or categories, original wording and source-linked meanings, with diagrams where useful.
-6. Functions and effects, including relevant textual similes.
-7. Relationships with other concepts and the wider path.
-8. Differences across textual traditions and unresolved questions, proportionately presented.
-9. Practical understanding grounded in the early texts, distinguished from inference.
-10. Summary and related concepts.
-11. Explore the research: deep links to the detailed analysis, definitions, original passages, occurrence register, textual comparisons, coverage limits and relevant essay, also available in the right rail and mobile disclosure.
+The current reference is the actual reader at `study/anapanasati/article.html`, not the earlier archive-first chapter outline. The founder clarified the reference order on 1 January 2027. Begin with the three reader questions in this order; move the technical term and definition catalogue after the substantive teaching, where the reader already understands its meaning. This is an editorial order, not a canonical sequence of practice.
 
-For Ānāpānasati the more detailed chapter plan is: Introduction; Meaning and terminology; Definitions; Preparation; Sixteen steps; Functions; Jhāna; Satipaṭṭhāna; Awakening factors and liberation; Textual traditions; Practical understanding; Summary and related concepts. This is a subject-specific example, not a mandatory list for every term.
+1. **What is [the concept]?** Concise definition, scope and central explanatory evidence, the source-linked opening illustration, and a short visible original-language quotation with its EBS rendering when suitable.
+2. **Why is it cultivated?** Purpose, effects, and orientation towards release; distinguish immediate functions and ultimate results.
+3. **What does the practice involve?** A concise source-based overview; link to detailed subject chapters. Do not invent a technique or sequence for concepts that are not practices; adapt the questions to the subject.
+4. **Preparation and supporting conditions.** Context, ethical training and other conditions as actually evidenced.
+5. **Subject-specific teaching and development.** Explain the main teaching or categories systematically; use original wording, source-linked explanations and appropriate shared visual aids.
+6. **Relationships and the wider path.** Develop relevant relationships and liberation without imposing an identical number of subject chapters.
+7. **Meaning and terminology.** Pāli and attested equivalent forms, contextual meaning and lexical register link.
+8. **Definitions in the early Buddhist texts.** Mandatory synthesis of **all identified definition and usage families** across relevant early witnesses; use the four primary evidence groups in order: Explicit Definitions, Classifications, Functions and Supporting Conditions, Extended and Contextual Uses. Mark alternative, extended and parallel formulations or related lexical uses separately; they may belong to any evidence group. Omit empty groups; qualify any absence of explicit definitions to reviewed coverage. Keep the summaries visible and provide expandable representative source passages (original, attributed working translation, context and stable catalogue link) using supported shared components or an existing deterministic generator. Do not make a long technical catalogue the opening explanation.
+9. **Differences between textual traditions.** Proportionate comparative synthesis; retain detailed evidence separately.
+10. **Questions of interpretation.** Explicitly address real uncertainties or common interpretive confusions using source-based reasoning. Distinguish direct evidence and inference.
+11. **Summary and related concepts**, where useful to the subject; do not force a redundant chapter when links and synthesis are already provided.
+12. **Research documentation.** A compact final chapter with grouped, expandable research links to the detailed analysis, definitions, original passages, occurrence register, textual comparisons, coverage limits and relevant essay. The right rail and mobile navigation continue to provide full direct access.
+
+The Ānāpānasati reader instantiates this architecture with the subject-specific chapters on preparation, sixteen instructions, development of the mind, jhāna and the path to liberation. It then places Meaning and terminology, Definitions, Differences between textual traditions, Questions of interpretation and Research documentation. Other concepts should follow the same pedagogical architecture with their own subject-specific chapters and stable anchors, not copy its breath-specific content or dedicated CSS.
 
 ## Semantic template
 
 ```html
 <article class="ana-main-article ana-magazine" id="ana-main-article">
   <section id="overview" class="ana-chapter ts-section study-part">
-    <h2>Introduction</h2>
+    <h2>What is [the concept]?</h2>
     <div class="ana-opening ana-prose-illustrated">
       <!-- source-linked existing Lotus illustration -->
       <p class="lead ana-chapter-lead"><!-- definition, scope, primary citations --></p>
       <!-- connected explanation -->
     </div>
+    <!-- visible, source-attributed original quotation and working translation where suitable -->
   </section>
+  <section id="functions" class="ana-chapter ts-section study-part">
+    <h2>Why is it cultivated?</h2>
+  </section>
+  <section id="practical" class="ana-chapter ts-section study-part">
+    <h2>What does the practice involve?</h2>
+  </section>
+  <!-- preparation, subject-specific teaching, development and relationships to the path -->
   <section id="terminology" class="ana-chapter ts-section study-part">
     <h2>Meaning and terminology</h2>
-    <!-- plain-language lexical explanation -->
   </section>
   <section id="definitions" class="ana-chapter ts-section study-part">
     <h2>Definitions in the early Buddhist texts</h2>
-    <!-- all reviewed families; each links to its stable catalogue record. Shared definition-groups component displays the nonempty evidence roles. -->
+    <!-- all reviewed families; visible summaries, expandable representative evidence, stable catalogue links;
+         shared definition-groups component displays the nonempty evidence roles -->
   </section>
-  <!-- subject-specific systematic chapters with explanatory prose and selective visual aids -->
-  <section id="summary" class="ana-chapter ts-section study-part">
-    <h2>Summary and related concepts</h2>
+  <section id="textual-traditions" class="ana-chapter ts-section study-part">
+    <h2>Differences between textual traditions</h2>
   </section>
+  <section id="questions-of-interpretation" class="ana-chapter ts-section study-part">
+    <h2>Questions of interpretation</h2>
+  </section>
+  <!-- summary and related concepts where appropriate -->
   <section id="explore-research" class="ana-chapter ts-section study-part">
-    <h2>Explore the research</h2>
-    <!-- consistent precise links also in desktop and mobile rail -->
+    <h2>Research documentation</h2>
+    <!-- grouped expandable research links; direct destinations also in desktop and mobile rail -->
   </section>
 </article>
 ```

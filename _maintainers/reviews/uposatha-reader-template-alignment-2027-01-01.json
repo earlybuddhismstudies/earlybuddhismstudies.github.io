@@ -1,0 +1,27 @@
+{
+  "date": "2027-01-01",
+  "scope": "Reader template alignment; no new primary-source research",
+  "supersedes": "uposatha-template-audit-2027-01-01.json",
+  "reference": {
+    "path": "study/anapanasati/article.html",
+    "blob": "d3820098099637d2c0a29697c9692f207e59132c"
+  },
+  "finding": "The older written guide placed terminology and definitions first; the current anapanasati reader leads with what, why, and practice. Use the actual reader as the controlling example.",
+  "changes": {
+    "question_led_opening": true,
+    "terminology_and_definitions_after_practice": true,
+    "representative_source_disclosures": 16,
+    "prior_anchors_and_links_preserved": true,
+    "swedish_static_text_updated": true,
+    "source_archive_unchanged": true,
+    "template_guide_updated": true
+  },
+  "verification": {
+    "generator_check": "pass",
+    "concept_structure": "pass",
+    "definition_check": "partial research status; no Uposatha errors",
+    "translation_policy": "no new fingerprints or allowances",
+    "live_visual_check": "pending",
+    "publication": "pending"
+  }
+}

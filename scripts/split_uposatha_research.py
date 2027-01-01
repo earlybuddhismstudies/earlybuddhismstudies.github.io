@@ -34,7 +34,26 @@ def build(archive):
         return re.sub(r'href="#([^"]+)"', lambda m: ('href="'+dest[m[1]]+'.html#'+m[1]+'"') if m[1] in dest and dest[m[1]]!=kind else m[0],value)
     fam = re.findall(r'<h3><a href="#(def-[^"]+)">([^<]+)</a></h3><p>(.*?)</p>',research,re.S)
     assert fam and set(x[0] for x in fam) == {i for i in ids(sources) if i.startswith('def-')}
-    rows = ''.join(f'<tr><th scope="row"><a href="sources.html#{id}">{title}</a></th><td>{p}</td></tr>' for id,title,p in fam)
+    # Like the reference reader, keep the full family summaries visible and
+    # allow the reader to expand an already reviewed original passage in place.
+    profile = json.loads((ROOT/'scripts/concept-definitions/uposatha.json').read_text())
+    family_records = {f['id']:f['records'] for f in profile['families']}
+    assert set(family_records) == {f[0] for f in fam}
+    def representative(id):
+        record = family_records[id][0]
+        if id == 'def-eight':
+            record = family_records[id][1]  # the first actual factor, not only the framing question
+        if id == 'def-ceremony':
+            # This already reviewed Tibetan passage has an exact folio locator.
+            # The Chinese records remain accessible in the complete family catalogue.
+            record = next(r for r in family_records[id] if r.startswith('UPO-T'))
+        match = re.search(r'<details id="'+record+r'"[^>]*>.*?(<figure class="ebs-source-passage">.*?</figure>)(.*?)</details>',sources,re.S)
+        assert match, record
+        context = re.search(r'<p><strong>Context and limits:</strong>.*?</p>',match[2],re.S)
+        assert context, record
+        return ('<details class="ebs-research-detail"><summary>Read representative source passage</summary>'
+                +match[1]+context[0]+f'<p><a href="sources.html#{record}">Open complete source record</a></p></details>')
+    rows = ''.join(f'<tr><th scope="row"><a href="sources.html#{id}">{title}</a></th><td>{p}{representative(id)}</td></tr>' for id,title,p in fam)
     table = '<div class="ebs-editorial-table-wrap"><table class="ebs-editorial-table"><caption>All '+str(len(fam))+' currently identified definition and context families</caption><thead><tr><th scope="col">Form or usage</th><th scope="col">Explanation and representative evidence</th></tr></thead><tbody>'+rows+'</tbody></table></div>'
     eight = re.search(r'<div class="ebs-editorial-table-wrap"><table class="ebs-editorial-table"><caption>The eight factors.*?</table></div>',research,re.S)[0]
     article = (ROOT/'scripts/uposatha-reference.html').read_text().replace('<!-- DEFINITION_TABLE -->',table).replace('<!-- EIGHT_TABLE -->',route(eight,'article'))
@@ -49,7 +68,21 @@ def build(archive):
     sources=route(sources,'sources')
     links=[('research.html#definitions','Detailed definitions'),('research.html#eight-factors','Eight factors and textual variants'),('research.html#recollection','Recollection and gladness'),('research.html#calendar-and-community','Calendar and communal observance'),('research.html#results-and-release','Results and liberation'),('research.html#research-findings','Research findings'),('sources.html#definition-catalogue','Full definition catalogue'),('sources.html#unique-formulations','Source extracts and translations'),('sources.html#occurrence-register','Occurrence register'),('sources.html#comparative-studies','Comparative studies'),('sources.html#lexical-analysis','Lexical analysis'),('sources.html#research-coverage','Coverage and limitations'),('register.html','Source-by-source register'),('review-notes.md','Separate source reviews'),('reproduce.md','Reproduce the corpus search'),('index.html?view=research','Complete archival study')]
     def linklist(items): return '<ul>'+''.join(f'<li><a href="{u}">{t}</a></li>' for u,t in items)+'</ul>'
-    article += '<section id="explore-research"><h2>Explore the research</h2><p>The full research remains available separately: original-language evidence, source comparisons, register records and review limits.</p>'+linklist(links)+'</section>'
+    # One shared, compact research-documentation chapter. Keep all existing
+    # destinations, and group detailed research rather than repeating the rail.
+    research_groups = [
+        ('Detailed study and research findings', links[:6]),
+        ('Definition catalogue and original passages', links[6:8]),
+        ('Occurrence and source registers', [links[8],links[12]]),
+        ('Lexical analysis and comparative studies', [links[10],links[9]]),
+        ('Research coverage and limits', [links[11],links[13],links[14]]),
+        ('Complete archival study', [links[15]])
+    ]
+    assert sorted(x for _,group in research_groups for x in group) == sorted(links)
+    article += ('<section id="explore-research"><h2>Research documentation</h2>'
+                '<p>The full research remains available separately: original-language evidence, source comparisons, register records and review limits.</p>'
+                +''.join('<details class="ebs-research-detail"><summary>'+title+'</summary>'+linklist(items)+'</details>' for title,items in research_groups)
+                +'</section>')
     def nav(rows):
         return '<nav aria-label="Article contents"><ol class="toc">'+''.join(f'<li><a href="#{id}">{title}</a></li>' for id,title in rows)+'</ol></nav>'
     article_toc=re.findall(r'<section id="([^"]+)"><h2>(.*?)</h2>',article)
@@ -62,8 +95,10 @@ def build(archive):
         if kind=='article':
             opening_art='<figure class="concept-magazine-illustration"><img class="concept-magazine-art" src="/assets/lotus/concepts/uposatha.webp" alt="A laywoman listens to a seated monk beneath a full moon." data-concept-opening-art="shared" data-lotus-ink="native" loading="eager" decoding="async"><figcaption>Symbolic illustration of lay observance and instruction; compare <a href="https://suttacentral.net/an7.52/pli/ms#1.5">AN 7.52</a>.</figcaption></figure>'
             content=content.replace('<p class="lead">','<div class="ebs-prose-illustrated ebs-prose-flow ebs-prose-flow--opening">'+opening_art+'<p class="concept-magazine-lead">',1)
-            overview_end=content.index('</section>')
-            content=content[:overview_end]+'</div>'+content[overview_end:]
+            # The opening quotation is a separate full-width reading passage,
+            # not part of the text wrapped around the opening illustration.
+            assert content.count('<!-- OPENING_END -->') == 1
+            content=content.replace('<!-- OPENING_END -->','</div>',1)
             content=re.sub(r'<section id="([^"]+)">',lambda m:'<section id="'+m[1]+'" class="concept-magazine-chapter'+(' concept-magazine-overview' if m[1]=='overview' else '')+'">',content)
             content=content.replace('class="ebs-editorial-table-wrap"','class="ebs-editorial-table-wrap concept-magazine-table-scroll" tabindex="0" role="region" aria-label="Study table"').replace('class="ebs-editorial-table"','class="ebs-editorial-table concept-magazine-table"')
         classes='concept-article-page'+(' concept-magazine-page' if kind=='article' else '')
