@@ -278,6 +278,8 @@ const themeArt = new Map([
  ['/buddhas-world.html', 'A ferry, a village and a bodhi tree evoke the landscape of the discourses']
 ]);
 const suttaArt = new Map([
+ ["mn22","Fine sepia illustration of a simple raft of tied branches and grass left beside the river after crossing."],
+ ["mn21","Fine sepia illustration of a tended sala grove: straight saplings, an earthenware watering vessel and a pruned branch."],
  ["mn18","Fine sepia drawing of a honeyed sweet and a broken piece on a shallow earthenware dish, evoking the honey-ball simile."],
  ["dn12","Symbolic fine-line drawing of two fields, one cultivated and one neglected, with a hoe."],
  ["dn11","Symbolic drawing of a shore-seeking bird returning to a sailing vessel."],
