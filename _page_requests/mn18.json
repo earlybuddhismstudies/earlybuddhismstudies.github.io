@@ -37,7 +37,21 @@
     }
   ],
   "illustration": {
-    "alt": "Proposed illustration of a honey-ball on a simple shallow dish, evoking the taste of the teaching."
+    "alt": "Fine sepia drawing of a honeyed sweet and a broken piece on a shallow earthenware dish, evoking the honey-ball simile.",
+    "style_review": {
+      "standard": "white-lotus-linework-v1",
+      "reference": "assets/lotus/lotus.webp",
+      "method": "imagegen-reference",
+      "sha256": "f34ed929abda23db58d49498e419328f8f590ec7964adae30b6755c9c7f27ae2",
+      "checks": [
+        "reference-compared",
+        "fine-sepia-linework",
+        "open-white-space",
+        "no-color-wash-or-heavy-scenery",
+        "source-appropriate-no-buddha",
+        "day-and-night-preview"
+      ]
+    }
   },
   "research": {
     "status": "partial",
