@@ -9,7 +9,7 @@ function readPreference() {
   return 'en';
 }
 const ui = {
-  'Home':'Startsida','Dhamma Studies':'Dhammastudier','The Early Buddhist Path':'Den tidiga buddhistiska vägen',
+  'Home':'Startsida','The Research Library':'Forskningsbiblioteket','Dhamma Studies':'Dhammastudier','The Early Buddhist Path':'Den tidiga buddhistiska vägen',
   'Concept Studies':'Begreppsstudier','Textual Studies':'Textstudier','Thematic Studies':'Tematiska studier',
   'Research Findings':'Forskningsresultat','Dhamma Knowledge Map':'Dhammans kunskapskarta',
   'Texts & History':'Texter och historia','Early Buddhist Texts':'Tidiga buddhistiska texter',
