@@ -260,3 +260,16 @@ assert.ok(!index.routes.has('an388-fetters-profile-early'));
 assert.ok(index.routeEdges.get('an388-fetters-profile-full').has('profile-three-final'));
 assert.ok(index.routeEdges.get('sn2289-five-lower-residue').has('lower-eradicated-residue'));
 assert.ok(!index.routes.has('sa103-five-lower-residue'));
+
+// Underlying tendencies: membership, witness limits and distinct practice criteria.
+assert.equal(index.routeEdges.get('an711-anusaya-seven').size,7);
+assert.equal(index.routeEdges.get('sf253-anusaya-preserved').size,1);
+assert.ok(!index.routes.get('mn44-anusaya-pleasure').nodes.includes('second-jhana'));
+assert.ok(!index.routes.get('ma210-anusaya-pleasure').nodes.includes('third-jhana'));
+assert.ok(index.routes.get('up-mn44-anusaya-pleasure').nodes.includes('third-jhana'));
+assert.ok(!index.routes.get('sa1029-anusaya-practice').nodes.includes('contact-feeling-contemplation'));
+assert.ok(index.routes.get('sn368-anusaya-practice').nodes.includes('contact-feeling-contemplation'));
+assert.ok(!index.routes.get('sa470-anusaya-darts').nodes.includes('compensatory-sensual-delight'));
+assert.ok(index.routes.get('sn366-anusaya-darts').nodes.includes('compensatory-sensual-delight'));
+assert.ok(index.routes.get('an4170-anusaya-cultivation').nodes.includes('path-repeated-cultivation'));
+assert.equal(index.edges.get('hindrances-absence-vs-uprooted').type,'distinction');
