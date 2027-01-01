@@ -1,8 +1,8 @@
 {
   "schema": "ebs-samyutta-register-v1",
   "collection": "sn46",
-  "date": "2026-12-31",
-  "status": "bounded_received_and_pinned_review_complete_source_gaps_open",
+  "date": "2027-01-01",
+  "status": "bounded_received_catalogue_and_pali_apparatus_review_complete_source_gaps_open",
   "received_source": {
     "repository": "suttacentral/bilara-data",
     "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
@@ -4529,9 +4529,9 @@
     }
   },
   "gaps": [
-    "Legacy grouped relations not yet reconciled; existing SN46.6 and Bojjhaṅga work reused with scope intact.",
+    "Legacy grouped relation inventory reconciled: 44 groups, no new endpoint pair. Existing SN46.6 and Bojjhaṅga work reused within scope.",
     "SN46.16 SF251 original edition remains uninspected; SĀ727/SF245/D6 close episode not counted as independent roots; D340 bounded contextual comparison, printed/manuscript apparatus open.",
-    "All 87 received units and all 279 directed pinned relations have recorded review dispositions. SF251 original edition missing; SF124 located in Ōkubo 1982 OCR, exact visual comparison open; same Gilgit manuscript as SF186. Legacy grouped index, independent semantic/manuscript discovery and received Pāli apparatus not exhausted. No claim of historical finality or all available editions."
+    "All 87 received units, 279 pinned directed relations, 44 legacy groups and 66 nonempty Pāli apparatus entries reviewed within recorded limits. SF251 original edition missing; SF124 located in Ōkubo 1982 OCR, exact visual comparison open; same Gilgit manuscript as SF186. Independent semantic/manuscript discovery and non-Pāli apparatus remain open. No claim of historical finality or all available editions."
   ],
   "additional_contexts": {
     "sn46.16": [
@@ -4824,5 +4824,773 @@
     "catalogue_rows_updated": 10,
     "pinned_open_rows": 0,
     "inventory_scope": "87 received units; 184 numbered locators; 279 directed rows"
+  },
+  "apparatus_review": {
+    "pin": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+    "scope": "All 66 nonempty segment entries in 45 variant files read; file blobs verified against complete directory at pin. Thirteen selected corresponding received root files consulted (SN46.2,3,6,12,30,36,39,55,56,70,72,73,76). Empty entries are not proof of manuscript agreement. No manuscript collation or full Chinese apparatus.",
+    "files": [
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.10_variant-pli-ms.json",
+        "blob": "a03b57bfa4df2617d5b0790896f85de83c06dc38",
+        "refs": [
+          "sn46.10:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.12_variant-pli-ms.json",
+        "blob": "9dad61b2616856626d7fd9ac4f473226ae49d492",
+        "refs": [
+          "sn46.12:0.3",
+          "sn46.12:1.2"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.13_variant-pli-ms.json",
+        "blob": "49d1556a2d7da055f08254adb17d15507c3c5a19",
+        "refs": [
+          "sn46.13:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.14_variant-pli-ms.json",
+        "blob": "aeff1dfbd20ebdebc38049fcf71d4d25c98cd445",
+        "refs": [
+          "sn46.14:1.2"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.17_variant-pli-ms.json",
+        "blob": "b224b63a5af8500d1650b3f343f7d999261a7e51",
+        "refs": [
+          "sn46.17:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.18_variant-pli-ms.json",
+        "blob": "54ee65fe07ab59ad5334c1de49d6a20089580daa",
+        "refs": [
+          "sn46.18:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.21_variant-pli-ms.json",
+        "blob": "65cebdebc10eeb54915f1ae9000cc780b8724e1c",
+        "refs": [
+          "sn46.21:0.2",
+          "sn46.21:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.22_variant-pli-ms.json",
+        "blob": "40dae5782065e3a9d077fb4f1837570107b2c313",
+        "refs": [
+          "sn46.22:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.23_variant-pli-ms.json",
+        "blob": "133966afd3e2dedbbba02c5a04b42fc07b201305",
+        "refs": [
+          "sn46.23:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.24_variant-pli-ms.json",
+        "blob": "f33cca47ef27b4463b57cd8d4a3dac78c276378d",
+        "refs": [
+          "sn46.24:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.26_variant-pli-ms.json",
+        "blob": "83003dd1a2c80aad2b005fcb9200ad999665725b",
+        "refs": [
+          "sn46.26:0.3",
+          "sn46.26:2.1"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.27_variant-pli-ms.json",
+        "blob": "f25d0e6b3f9e65de94241bd85ee8b6722e6c6566",
+        "refs": [
+          "sn46.27:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.28_variant-pli-ms.json",
+        "blob": "c78aac8fbefa915fecb106a1a849995965cdbbb8",
+        "refs": [
+          "sn46.28:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.2_variant-pli-ms.json",
+        "blob": "3a081d0ae49df066a6f7590c3d3b420eb1e6bc99",
+        "refs": [
+          "sn46.2:11.2",
+          "sn46.2:14.2"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.30_variant-pli-ms.json",
+        "blob": "2f9d5b85c389c3003ab580e9de190765583b8a2e",
+        "refs": [
+          "sn46.30:0.3",
+          "sn46.30:2.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.33_variant-pli-ms.json",
+        "blob": "64d72b0447524ef5ade5c7cc97cdd29e1fb7a62a",
+        "refs": [
+          "sn46.33:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.34_variant-pli-ms.json",
+        "blob": "bfb5fd8adc20cef318ded29ddaf06cabf3f409eb",
+        "refs": [
+          "sn46.34:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.35_variant-pli-ms.json",
+        "blob": "d30cb5193ff0c04214b173167dd5d332ab9f0af9",
+        "refs": [
+          "sn46.35:0.3",
+          "sn46.35:2.0"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.36_variant-pli-ms.json",
+        "blob": "4bd55fc6bb9f0cabe755962758f15b77932a11ad",
+        "refs": [
+          "sn46.36:0.3",
+          "sn46.36:1.1"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.38_variant-pli-ms.json",
+        "blob": "0dbb45291d91edf5593f75448492f82af96825ce",
+        "refs": [
+          "sn46.38:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.39_variant-pli-ms.json",
+        "blob": "7b12a27d182c00bd368adaf28537dd5ae8654795",
+        "refs": [
+          "sn46.39:0.3",
+          "sn46.39:1.2"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.3_variant-pli-ms.json",
+        "blob": "15426bbad3f78e897211c1ff0bf70c47d02e4ba5",
+        "refs": [
+          "sn46.3:1.1",
+          "sn46.3:1.8"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.45_variant-pli-ms.json",
+        "blob": "2b53fc3d8f6fbed2e1b567c1ff6b483065f267e3",
+        "refs": [
+          "sn46.45:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.46_variant-pli-ms.json",
+        "blob": "e214d9e0ca6d851b167d8fa631d8183072df3984",
+        "refs": [
+          "sn46.46:0.3",
+          "sn46.46:1.1"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.47_variant-pli-ms.json",
+        "blob": "c4a75b6197588fbe17f3cdbea9dc33b41522ed46",
+        "refs": [
+          "sn46.47:0.3",
+          "sn46.47:1.1"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.49_variant-pli-ms.json",
+        "blob": "3326b29e1476c7cc8c18140464738e93e75b0fc5",
+        "refs": [
+          "sn46.49:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.50_variant-pli-ms.json",
+        "blob": "853f50480a68fb1ccc643c380a569fd37aeef842",
+        "refs": [
+          "sn46.50:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.51_variant-pli-ms.json",
+        "blob": "d7cbd50a58e112cb2b1442e315225111b38714c1",
+        "refs": [
+          "sn46.51:0.2"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.52_variant-pli-ms.json",
+        "blob": "8e5a544d01646866d21b6b39b25c143e9d4963ad",
+        "refs": [
+          "sn46.52:11.1"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.54_variant-pli-ms.json",
+        "blob": "3692017a971371cad6427096fd00df715c434fec",
+        "refs": [
+          "sn46.54:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.55_variant-pli-ms.json",
+        "blob": "2ac140f8d5a9c79275a44eab3e88dc8455b5f829",
+        "refs": [
+          "sn46.55:6.1",
+          "sn46.55:21.1"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.56_variant-pli-ms.json",
+        "blob": "5c6ce8efda5aaf263941339a104a0c02c4447dad",
+        "refs": [
+          "sn46.56:1.6",
+          "sn46.56:1.11"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.57_variant-pli-ms.json",
+        "blob": "5b2dc132ae120dd9af728d6fc51b25baab4543de",
+        "refs": [
+          "sn46.57:0.2",
+          "sn46.57:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.58_variant-pli-ms.json",
+        "blob": "a71cfb67dd7369899c259e241622e3c9ff24e81e",
+        "refs": [
+          "sn46.58:1.1"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.65_variant-pli-ms.json",
+        "blob": "0bf21564e78355adc49d5b0f39e860ef94c320fa",
+        "refs": [
+          "sn46.65:0.3",
+          "sn46.65:1.1"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.66_variant-pli-ms.json",
+        "blob": "22292b4e3e08c973db6cb7fff66961e8290e2f9e",
+        "refs": [
+          "sn46.66:0.3",
+          "sn46.66:1.1"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.69_variant-pli-ms.json",
+        "blob": "28d4086764102154f3a94a1010c1007ef94820a5",
+        "refs": [
+          "sn46.69:0.3",
+          "sn46.69:1.1"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.6_variant-pli-ms.json",
+        "blob": "1251c8a8c181971360a392ef670f740ce5123db3",
+        "refs": [
+          "sn46.6:0.3",
+          "sn46.6:1.1",
+          "sn46.6:1.4",
+          "sn46.6:1.5"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.70_variant-pli-ms.json",
+        "blob": "6b13c240cf26afe839e5c7b5a3a20189bc1f842d",
+        "refs": [
+          "sn46.70:0.3",
+          "sn46.70:1.1"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.72_variant-pli-ms.json",
+        "blob": "7f06cbc8a4b763b4abbc4724137b0a0fdd8858ae",
+        "refs": [
+          "sn46.72:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.73_variant-pli-ms.json",
+        "blob": "279f98a59032ff89e89fe7ef69b0ca5b676cc0a3",
+        "refs": [
+          "sn46.73:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.76_variant-pli-ms.json",
+        "blob": "144ee444b882cf2685134100784fd68b0b81f97e",
+        "refs": [
+          "sn46.76:4.2"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.77-88_variant-pli-ms.json",
+        "blob": "2f3a6e35f71559ca7d4ca83361b6b5829af8e9eb",
+        "refs": [
+          "sn46.77-88:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.7_variant-pli-ms.json",
+        "blob": "27a60a649db2368c70a5e6bfaaff2f592fe76c6c",
+        "refs": [
+          "sn46.7:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn46/sn46.9_variant-pli-ms.json",
+        "blob": "56a4aeb07a71546e7600256c13294fbbb47f8742",
+        "refs": [
+          "sn46.9:0.3"
+        ]
+      }
+    ],
+    "meaning_sensitive": [
+      {
+        "ref": "sn46.2:14.2",
+        "note": "samathanimittaṁ / samādhinimittaṁ (sya-all). The base gives signs of calming and non-distraction; variant names collectedness instead of calming. Both are conditions for samādhi-sambojjhaṅga; the variant is relevant to terminology but does not erase the distinction between calming and collectedness elsewhere."
+      },
+      {
+        "ref": "sn46.3:1.8",
+        "note": "vūpakāsena vūpakaṭṭho / dvayena vūpakaṭṭho (bj, sya-all). The base and alternative both retain the immediately explicit bodily and mental seclusion; the following Dhamma recollection and thought at 1.9 are unchanged."
+      },
+      {
+        "ref": "sn46.6:1.4–5",
+        "note": "Visitor self-description varies; ayamācāro (this routine/conduct) versus ayamāhāro (this nourishment, sya-all/mr). The following description of going from park to park remains; neither reading changes the explicit nourishment chain in sections 3–9."
+      },
+      {
+        "ref": "sn46.12:1.2",
+        "note": "etaṁ nimittaṁ / pubbanimittaṁ (bj, pts1ed); good friendship as a sign or forerunner sign. Same dawn simile and conditional relation."
+      },
+      {
+        "ref": "sn46.30:2.3",
+        "note": "dhammena / dhamme (?) marks an uncertain case-form variant. Prior relationship to Dhamma and community is retained; no alteration to five-aggregate investigation or acquired-path sequence."
+      },
+      {
+        "ref": "sn46.36:1.1",
+        "note": "buddhiyā / vuḍḍhiyā (sya-all), vuddhiyā (pts1ed). Non-decline of understanding in the received base versus non-decline of growth/progress in alternate editions. SĀ 705 and 708 general non-decline are consistent with broader reading; not decisive for a sole archetype."
+      },
+      {
+        "ref": "sn46.39:1.2",
+        "note": "vipatitā senti / senti. seyyathidaṁ; alternative omits fallen and introduces list. Prior sentence retains the falling trees; metaphor and ethical contrast stand."
+      },
+      {
+        "ref": "sn46.55:6.1,21.1",
+        "note": "Water heating vocabulary varies; sya-all adds passati after pajānāti in the doubt-free positive clause. Knowledge/vision and hindrance-removal contrast remains."
+      },
+      {
+        "ref": "sn46.56:1.6,1.11",
+        "note": "appaccayo/sappaccayo with spelling and case variants; no reversal of causal denial/affirmation in the respective clauses."
+      },
+      {
+        "ref": "sn46.70,72,73,76",
+        "note": "Some alternate titles retain qualifiers (whole world; suffering in impermanence; not-self in suffering). These qualifiers already occur in received abbreviated body at 70.1.1,72.1.1,73.1.1. SN46.76:4.2 mnemonic variant differs in wording, not evidence for a new independently preserved text."
+      }
+    ]
+  },
+  "legacy_review": {
+    "pin": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+    "file": "relationship/parallels.json",
+    "blob": "9c9c617472d192aa068e6305de091888e1d240d4",
+    "scope": "All 44 legacy groups with an SN46 endpoint (39 parallel groups, 5 mention groups); ~ prefix normalized to identify endpoint, not treated as full. Every SN46-member to co-member exact endpoint pair already exists in pinned directed catalogue, allowing either direction. No additional pair lead identified; relation labels in legacy group do not establish independence.",
+    "groups": [
+      {
+        "parallels": [
+          "sn46.33",
+          "an5.23#1.1-#2.1",
+          "~an3.101",
+          "~sa1246"
+        ]
+      },
+      {
+        "parallels": [
+          "sn46.35",
+          "sn46.24",
+          "sa704",
+          "~sn46.23"
+        ]
+      },
+      {
+        "parallels": [
+          "~sn46.35",
+          "~sn46.24",
+          "~sa704",
+          "sn46.23"
+        ]
+      },
+      {
+        "parallels": [
+          "sn46.38",
+          "sa709"
+        ]
+      },
+      {
+        "parallels": [
+          "sn46.37#1.1",
+          "an5.51#2.1",
+          "sn46.39#2.1",
+          "sa707#t0189c14-#t0189c20"
+        ]
+      },
+      {
+        "parallels": [
+          "sn46.34",
+          "sn46.39#3.1",
+          "sn46.55#23.1",
+          "sn46.37#2.1",
+          "sa707#t0189c21-#t0189c25"
+        ]
+      },
+      {
+        "parallels": [
+          "sn46.39",
+          "sa708"
+        ]
+      },
+      {
+        "parallels": [
+          "an5.193",
+          "sf124",
+          "sf186",
+          "sn46.55"
+        ]
+      },
+      {
+        "parallels": [
+          "sn46.36",
+          "sa705#t0189b27-#t0189c02",
+          "sa708#t0190a26-#t0190b01"
+        ]
+      },
+      {
+        "parallels": [
+          "sn46.40",
+          "sa706",
+          "~iti87"
+        ]
+      },
+      {
+        "parallels": [
+          "sn46.6",
+          "sa281"
+        ]
+      },
+      {
+        "parallels": [
+          "sn46.10",
+          "sa731",
+          "sa732"
+        ]
+      },
+      {
+        "parallels": [
+          "sn46.16",
+          "sa727",
+          "sf245#wal30.10-#wal30.22",
+          "~ea39.6",
+          "~sf251"
+        ]
+      },
+      {
+        "parallels": [
+          "sn46.2",
+          "sa715",
+          "sn46.51"
+        ]
+      },
+      {
+        "parallels": [
+          "sn46.22",
+          "sa728"
+        ]
+      },
+      {
+        "parallels": [
+          "sn46.27",
+          "sa729"
+        ]
+      },
+      {
+        "parallels": [
+          "sn46.29",
+          "~sa716"
+        ]
+      },
+      {
+        "parallels": [
+          "sn46.3",
+          "~sa723",
+          "~sa724",
+          "~sa736",
+          "~sa740"
+        ]
+      },
+      {
+        "parallels": [
+          "sn46.4",
+          "sa718"
+        ]
+      },
+      {
+        "mentions": [
+          "sn46.4",
+          "ps2.3#39.1-#41.1"
+        ]
+      },
+      {
+        "parallels": [
+          "sn46.41",
+          "sa730"
+        ]
+      },
+      {
+        "parallels": [
+          "sn46.42",
+          "ea39.7",
+          "ma58",
+          "sa721-722",
+          "t38"
+        ]
+      },
+      {
+        "mentions": [
+          "sn46.42",
+          "kv1.9#11.1-#12.1"
+        ]
+      },
+      {
+        "parallels": [
+          "sn46.49-50",
+          "sa717"
+        ]
+      },
+      {
+        "parallels": [
+          "sn46.5",
+          "sa733",
+          "~sa737"
+        ]
+      },
+      {
+        "parallels": [
+          "sn46.52",
+          "sa713"
+        ]
+      },
+      {
+        "parallels": [
+          "sn46.53",
+          "sa714"
+        ]
+      },
+      {
+        "parallels": [
+          "sn46.54",
+          "sa743"
+        ]
+      },
+      {
+        "parallels": [
+          "sn46.56",
+          "sa711-712"
+        ]
+      },
+      {
+        "parallels": [
+          "sn46.57-76",
+          "sa747"
+        ]
+      },
+      {
+        "parallels": [
+          "sn46.62",
+          "sa744"
+        ]
+      },
+      {
+        "parallels": [
+          "sn46.66",
+          "sa746"
+        ]
+      },
+      {
+        "parallels": [
+          "sn46.67",
+          "sa741"
+        ]
+      },
+      {
+        "parallels": [
+          "sn46.68",
+          "sa742"
+        ]
+      },
+      {
+        "parallels": [
+          "sn46.8",
+          "sa719"
+        ]
+      },
+      {
+        "parallels": [
+          "dhp85",
+          "an10.117#2.1",
+          "an10.118#3.1",
+          "an10.169#3.1",
+          "an10.170#2.1",
+          "pdhp261-277#pdhp261",
+          "sn45.34#3.1",
+          "t210.14#vgns14.13",
+          "t212.30#vgns30.29",
+          "t213.29#vgns29.27",
+          "uv29#uv29.33",
+          "uv-kg29#vuv695",
+          "sn46.17#2.1"
+        ]
+      },
+      {
+        "parallels": [
+          "dhp86",
+          "an10.117#3.1",
+          "an10.118#4.1",
+          "an10.169#4.1",
+          "an10.170#3.1",
+          "pdhp261-277#pdhp262",
+          "sn45.34#4.1",
+          "t210.14#vgns14.14",
+          "t212.30#vgns30.30",
+          "t213.29#vgns29.28",
+          "uv29#uv29.34",
+          "uv-kg29#vuv696",
+          "sn46.17#3.1"
+        ]
+      },
+      {
+        "parallels": [
+          "dhp87",
+          "an10.117#4.1",
+          "an10.118#5.1",
+          "an10.169#5.1",
+          "an10.170#4.1",
+          "pdhp261-277#pdhp263",
+          "sn45.34#5.1",
+          "t210.10#vgns10.20",
+          "t210.14#vgns14.15",
+          "t212.17#vgns17.16",
+          "t213.16#vgns16.11",
+          "uv16#uv16.14",
+          "uv-kg16#vuv338",
+          "uvs16#uvs16.13",
+          "sn46.17#4.1"
+        ]
+      },
+      {
+        "parallels": [
+          "dhp88",
+          "an10.117#5.1",
+          "an10.118#6.1",
+          "an10.169#6.1",
+          "an10.170#5.1",
+          "pdhp261-277#pdhp264",
+          "sn45.34#6.1",
+          "t210.14#vgns14.16",
+          "~t210.10#vgns10.20",
+          "~t212.17#vgns17.16",
+          "~t213.16#vgns16.11",
+          "~uv16#uv16.14",
+          "~uv-kg16#vuv338",
+          "~uvs16#uvs16.13",
+          "sn46.17#5.1"
+        ]
+      },
+      {
+        "parallels": [
+          "dhp89",
+          "an10.117#6.1",
+          "an10.118#7.1",
+          "an10.169#7.1",
+          "an10.170#6.1",
+          "pdhp261-277#pdhp265",
+          "sn45.34#7.1",
+          "t210.14#vgns14.17",
+          "t212.32#vgns32.31",
+          "t213.31#vgns31.26",
+          "uv31#uv31.39",
+          "uv-kg31#vuv809",
+          "uvs31#uvs31.35",
+          "sn46.17#6.1"
+        ]
+      },
+      {
+        "parallels": [
+          "sn46.14#1.1",
+          "ud1.6#1.1"
+        ]
+      },
+      {
+        "mentions": [
+          "sn46.19",
+          "ps2.3"
+        ]
+      },
+      {
+        "mentions": [
+          "sn46.53#15.1",
+          "mil3.1.13#4.1"
+        ]
+      },
+      {
+        "mentions": [
+          "sn46.53",
+          "t1670b2.12"
+        ]
+      }
+    ],
+    "unmapped_pairs": []
+  },
+  "source_access_review": {
+    "date": "2027-01-01",
+    "sf251": {
+      "status": "bibliography_only",
+      "links": [
+        "https://katalog.slub-dresden.de/en/id/0-1070399744",
+        "https://www.dhammatalks.net/suttacentral/sc2016/sc/sf251.html"
+      ],
+      "note": "SLUB lists print holdings and photocopy service; catalogue gives 1967 reprint p244, original 1955 p7 by pagination. No accessible edition located."
+    },
+    "sf124": {
+      "status": "bounded_ocr_previous_pass",
+      "links": [
+        "https://otani.repo.nii.ac.jp/record/7387/files/BGS_035-11.pdf",
+        "https://otani.repo.nii.ac.jp/record/8928/files/EB17-1-07.pdf#page=28"
+      ],
+      "note": "Original PDF not retrievable in new access attempt; independent bibliographic confirmation in de Jong 1984, p106, records Ōkubo 1982 pp120–91. No new visual collation claimed."
+    },
+    "sf61": {
+      "status": "unpublished_source_unavailable",
+      "link": "https://hasp.ub.uni-heidelberg.de/catalog/view/1168/2202/105381#page=5",
+      "note": "Bibliography identifies Hartmann 1991 Göttingen as unpublished Habilitationsschrift. Does not verify fragment body."
+    }
   }
 }
