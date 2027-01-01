@@ -13,17 +13,17 @@
     "resembling": 169
   },
   "status_counts": {
-    "open": 833,
+    "open": 794,
     "full-received-bodies-reviewed": 94,
     "related-full-bodies-reviewed": 51,
+    "abbreviated-connected-context-reviewed": 53,
     "exact-connected-passages-reviewed": 98,
     "locator-mismatch-reviewed": 8,
     "reused-complete-ebs-review": 22,
     "contrasting-connected-passage-reviewed": 3,
     "related-embedded-narrative-reviewed": 9,
-    "edition-range-reviewed": 11,
-    "abbreviated-connected-context-reviewed": 18,
-    "fragment-body-reviewed": 6,
+    "edition-range-reviewed": 13,
+    "fragment-body-reviewed": 8,
     "related-verse-block-reviewed": 1
   },
   "seed_ids": [
@@ -2133,6 +2133,230 @@
         "Retrieval of SHT III885 pp.134–136 and V1351/1352 opening pp.239–240 returned timeouts or HTTP 503; no original reading inferred. SHT26 and SHT20 remain open. No new GF20 article/plate reading.",
         "The printed Sanskrit has damaged/restored forms, including the edition's corrections to samprajñānena and duhitṛ-saṃjñā. The classification is based on the printed edition, not independent specialist paleography."
       ]
+    },
+    "thirty_first_pass_fragment_editions": {
+      "date": "2027-01-01",
+      "scope": "Four additional partial-resemblance Sanskrit relation dispositions at printed fragment/group level; original edition pages directly inspected. Previously checked DN9 formula endpoints reused for 35 abbreviated-context relations. No new complete Pāli/Chinese bodies or whole-ID group.",
+      "edition": {
+        "citation": "Wille 2006, BLSF I pp.74–75,78,94,98,104–105,132,137,144",
+        "url": "https://iriab.soka.ac.jp/content/pdf/blsf/BackIssues-BLSF%20(I-III)A______BLSF%20vol.%201.pdf",
+        "pdf_sha256": "1d0b3f00c02ac74355f9d63af2df28792ade0e61ebcafb10d1653640a4012ead",
+        "printed_pages": [
+          74,
+          75,
+          78,
+          94,
+          98,
+          104,
+          105,
+          132,
+          137,
+          144
+        ],
+        "pdf_pages": [
+          79,
+          80,
+          83,
+          99,
+          103,
+          109,
+          110,
+          137,
+          142,
+          149
+        ]
+      },
+      "entries": [
+        {
+          "id": "sf297",
+          "findings": "Wille 2006 BLSF I p.98 (Or.15003/99, recto x–z and verso 1–3, printed scan directly rechecked; previous EBS DN9 study reused). Remnants of Gautama, Hastiśayyātiputra name, satyo/moha and audārika/rūpī, with a Tocharian gloss below recto z. Tentative DĀG fol.421v4–8 locator in edition; compare DN9:39.2–4, 48–51, especially 50.2–13, not a verbatim surviving alignment. Neither a complete teaching on self nor either protagonist's final attainment survives. Edition-level fragment-body disposition."
+        },
+        {
+          "id": "sf296",
+          "findings": "Wille 2006 BLSF I pp.94,98,144, Or.15003/89 recto a–c (reverse a–c belongs to MPS 1.7–8), /100 R/V a–d/e and /261 R/V a–c, all three cited Mahāvadānasūtra entries visually reviewed. /89 recto fragments correspond to MAV 11.23d–26b (SF36 sc322–325), cf. DĀ1 T I 10c10–17 (Krakacunda and Kanakamuni disciples; not the same wording in final DN14 prose). /100 preserves fragments of bodily marks (MAV 6b.37–46, SF36 sc102–110, DN14:1.32 and DĀ1 T I 5a26–b14); /261 bits of prediction, material requisites and prince's childhood (MAV 6b.45–7b.1, sc109–119, DN14:1.33–34). No first audience's refuge, insight or ordination survives. Group of three catalogue entries, not three complete independent sūtras."
+        },
+        {
+          "id": "sf288",
+          "findings": "Wille 2006 BLSF I p.74, Or.15003/30 R/V a–e and notes; directly inspected printed scan; compared SBV II 217.12–218.18 as indexed by Wille and earlier EBS DN2 witnesses. Recto c preserves part of Nirgrantha Jñātiputra's name; recto e part of Magadha, verso b and d pieces of speech/Vaidehīputra/Vṛjis context in edition's parallels. DN2:7,28–30 names Nigaṇṭha Nāṭaputta; the substantive different doctrines assigned to him in DN2/DĀ27/T22/EĀ43.7 are not established by this damaged leaf. Neither the Buddha's answer nor the king's confession or attainment survives. No full SBV passage collation in this pass."
+        },
+        {
+          "id": "sf289",
+          "findings": "Wille 2006 BLSF I pp.75,78,94,104–105,132,137, six cited Mahāparinirvāṇasūtra entries visually inspected: Or.15003/32 R/V a–f (MPS40.26–39; Subhadra, dharma fragment and ordination remnants, not complete training enumeration; earlier EBS review reused), /42 R1–5/V3–7 (16.4–17.3 life/earthquake), /89 V a–c (1.7–8; recto is MAV), /127 R a–d/V a–e and continuation notes p105 (4.19–5.9 householder hospitality/Pāṭaligrāma, divya-cakṣus and dwelling sites), /222 R/V a–b (1.34–2.1 Vajjian non-decline), /236 R x–z/V1–3 (3.3–9 four noble truths). Compared previously reviewed SF245 at these loci, not a new whole text or manuscript collation. No evidence that the lay hosts realize liberation; Subhadra episode belongs to going forth. Bounded six-entry edition group."
+        }
+      ],
+      "linked_context": {
+        "dn9_blob": "ef2beec51a3f9910cacf0e5003d788542b7cee97",
+        "dn14_blob": "cedafa40199a91d827c61f553a83ce99d5da03cf",
+        "dn2_blob": "eb373b3ecc8109896b27a424e3c00e623ad349c7",
+        "da1_blob": "4bdc868ee6d3c048bc03c2101c7326d5b5ffa6cd",
+        "sf36_blob": "b2154868f4f22aa6375df5d2c270a5c3cae0a7b6",
+        "sf245_blob": "fd0070f8d1b481bdb901513b5e43167056c9ba08",
+        "prior_dn9_study_blob": "c02d968915b8bdbf5d429a5262766f4329decfd0",
+        "prior_threefold_review_blob": "56b3e8ebc72abf9506bd70cd7fc4ac115ada123a",
+        "anchors": [
+          {
+            "endpoint": "an10.99#20.1",
+            "prior_status": "exact-connected-passages-reviewed"
+          },
+          {
+            "endpoint": "an11.17#6.1",
+            "prior_status": "contrasting-connected-passage-reviewed"
+          },
+          {
+            "endpoint": "an3.16#2.1",
+            "prior_status": "exact-connected-passages-reviewed"
+          },
+          {
+            "endpoint": "an4.14#1.1",
+            "prior_status": "exact-connected-passages-reviewed"
+          },
+          {
+            "endpoint": "an4.165#4.1",
+            "prior_status": "exact-connected-passages-reviewed"
+          },
+          {
+            "endpoint": "an4.198#11.1",
+            "prior_status": "exact-connected-passages-reviewed"
+          },
+          {
+            "endpoint": "an4.37#3.1",
+            "prior_status": "exact-connected-passages-reviewed"
+          },
+          {
+            "endpoint": "an5.140#11.1",
+            "prior_status": "exact-connected-passages-reviewed"
+          },
+          {
+            "endpoint": "an5.76#18.1",
+            "prior_status": "exact-connected-passages-reviewed"
+          },
+          {
+            "endpoint": "dn10#2.2.1",
+            "prior_status": "exact-connected-passages-reviewed"
+          },
+          {
+            "endpoint": "dn11#9-66.1",
+            "prior_status": "abbreviated-connected-context-reviewed"
+          },
+          {
+            "endpoint": "dn12#20-55.1",
+            "prior_status": "abbreviated-connected-context-reviewed"
+          },
+          {
+            "endpoint": "dn13#40-75.1",
+            "prior_status": "abbreviated-connected-context-reviewed"
+          },
+          {
+            "endpoint": "dn2#64.1",
+            "prior_status": "exact-connected-passages-reviewed"
+          },
+          {
+            "endpoint": "dn3#2.2.1",
+            "prior_status": "abbreviated-connected-context-reviewed"
+          },
+          {
+            "endpoint": "dn4#22.10",
+            "prior_status": "abbreviated-connected-context-reviewed"
+          },
+          {
+            "endpoint": "dn5#27.4",
+            "prior_status": "abbreviated-connected-context-reviewed"
+          },
+          {
+            "endpoint": "dn6#16.1",
+            "prior_status": "abbreviated-connected-context-reviewed"
+          },
+          {
+            "endpoint": "dn7#1.7",
+            "prior_status": "abbreviated-connected-context-reviewed"
+          },
+          {
+            "endpoint": "dn8#19.5",
+            "prior_status": "abbreviated-connected-context-reviewed"
+          },
+          {
+            "endpoint": "mn101#34.1",
+            "prior_status": "exact-connected-passages-reviewed"
+          },
+          {
+            "endpoint": "mn107#4.1",
+            "prior_status": "exact-connected-passages-reviewed"
+          },
+          {
+            "endpoint": "mn112#15.1",
+            "prior_status": "exact-connected-passages-reviewed"
+          },
+          {
+            "endpoint": "mn27#15.1",
+            "prior_status": "exact-connected-passages-reviewed"
+          },
+          {
+            "endpoint": "mn33#20.1",
+            "prior_status": "exact-connected-passages-reviewed"
+          },
+          {
+            "endpoint": "mn38#35.1",
+            "prior_status": "exact-connected-passages-reviewed"
+          },
+          {
+            "endpoint": "mn39#8.1",
+            "prior_status": "exact-connected-passages-reviewed"
+          },
+          {
+            "endpoint": "mn51#16.1",
+            "prior_status": "exact-connected-passages-reviewed"
+          },
+          {
+            "endpoint": "mn53#8.1",
+            "prior_status": "exact-connected-passages-reviewed"
+          },
+          {
+            "endpoint": "mn60#39.1",
+            "prior_status": "abbreviated-connected-context-reviewed"
+          },
+          {
+            "endpoint": "mn76#35-42.1",
+            "prior_status": "abbreviated-connected-context-reviewed"
+          },
+          {
+            "endpoint": "mn79#28.4",
+            "prior_status": "abbreviated-connected-context-reviewed"
+          },
+          {
+            "endpoint": "mn94#18.1",
+            "prior_status": "exact-connected-passages-reviewed"
+          },
+          {
+            "endpoint": "sn35.120#3.1",
+            "prior_status": "exact-connected-passages-reviewed"
+          },
+          {
+            "endpoint": "sn35.240#2.1",
+            "prior_status": "exact-connected-passages-reviewed"
+          }
+        ]
+      },
+      "additional_dn9_fragments": {
+        "edition": "Wille 2015 BLSF III.1 pp.36–37,81,87 (PDF pp.43–44,88,94)",
+        "url": "https://iriab.soka.ac.jp/content/pdf/blsf/BackIssues-BLSF%20%28I-III%29C______BLSF%20III.1%282015%29.pdf",
+        "pdf_sha256": "f395a98f63db8758e464ff17cee50b42eb24d0656543ffb81a5489fd0e2c1bc5",
+        "scope": "Printed extracted text rechecked for Or.15007/83 (Ambāṣṭa ending and Pṛṣṭhapāla beginning), /277 (liberation formula and disputed self), /299 (perceptions and training); no extra catalogue relation or complete text counted."
+      },
+      "sf59": {
+        "edition": "Anālayo 2009 p.182 n.62, selected quotation of Hartmann 1991 p.236 V2–3",
+        "url": "https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/qualities-true-recluse.pdf#page=30",
+        "scope": "Rechecked partial quoted location; full Hartmann treatment remains open."
+      },
+      "gf20": {
+        "catalogue": "https://www.schoyencollection.com/22-buddhism-collection/22-1-agama-sutras/mahaparinivanasutra-ms-2179-44",
+        "image": "https://www.schoyencollection.com/media/djcatalog2/images/mahaparinivanasutra-ms-2179-44_f.jpg",
+        "sha256": "1f0199560da26bde5ae79dbc6d8b1088925a30d9fc0a5ca28ce8d49d58066927",
+        "scope": "Direct visual inspection of public 1102×303 image bearing labels 44c and 44b on recto and verso; image layout only, text and associated labels not independently deciphered. Full Allon & Salomon article p.243–273 and other plates remain inaccessible. No new relation or independent witness."
+      },
+      "limits": [
+        "Four non-sutta connected references KV10.3, KV18.9, MND14#100.1, MND14#103.1 remain open separately; not treated as EBT doctrinal authority.",
+        "SF59 original edition and SF250 historical edition remain open. No new complete original GF20 article or full photographic collation. Six whole-ID groups still open."
+      ]
     }
   },
   "relations": [
@@ -2578,7 +2802,8 @@
           "an10.99#20.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (exact-connected-passages-reviewed): Pinned original an10.99:20.1–8 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -3179,7 +3404,8 @@
           "an11.17#6.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (contrasting-connected-passage-reviewed): AN11.17:6.1–10 describes the negative counterpart: taking signs/details and failing to guard. Positive counterpart actually occurs at 20.1–10. Compared both without silently moving anchor. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -3485,7 +3711,8 @@
           "an3.16#2.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (exact-connected-passages-reviewed): Pinned original an3.16:2.1–10 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -4070,7 +4297,8 @@
           "an4.14#1.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (exact-connected-passages-reviewed): Pinned original an4.14:1.4–12 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -4318,7 +4546,8 @@
           "an4.165#4.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (exact-connected-passages-reviewed): Pinned original an4.165:4.1–8 (abbreviated eye clause) preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -4626,7 +4855,8 @@
           "an4.198#11.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (exact-connected-passages-reviewed): Pinned original an4.198:11.1–8 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -5134,7 +5364,8 @@
           "an4.37#3.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (exact-connected-passages-reviewed): Pinned original an4.37:3.1–10 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -5461,7 +5692,8 @@
           "an5.140#11.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (exact-connected-passages-reviewed): Pinned original an5.140:11.1–9 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -5826,7 +6058,8 @@
           "an5.76#18.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (exact-connected-passages-reviewed): Pinned original an5.76:18.2–10 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -7218,7 +7451,8 @@
           "dn10#2.2.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (exact-connected-passages-reviewed): Pinned original dn10:2.2.1–9 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -7752,7 +7986,8 @@
           "dn11#9-66.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (abbreviated-connected-context-reviewed): Pinned original dn11:9–66.1–3 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -8289,7 +8524,8 @@
           "dn12#20-55.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (abbreviated-connected-context-reviewed): Pinned original dn12:20–55.1–3 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -8899,7 +9135,8 @@
           "dn13#40-75.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (abbreviated-connected-context-reviewed): Pinned original dn13:40–75.1–4 (to abandonment of obstacles and gladness) contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -11646,7 +11883,7 @@
         ]
       ],
       "status": "edition-range-reviewed",
-      "note": "Reused EBS threefold-witnesses review (blob c93efe739c54448c1c7402effcfeea9113529af7): Baums–Glass CKM 66 text 2142 item 2109, all 25 displayed lines in six parts from Allon & Salomon 2000. Earlier direct exhibition-catalogue fol.3r1–3 and translation retained. Digital transcription disposition only, supplied words and lacunae distinguished; article apparatus and plates not consulted in full; no new independent witness."
+      "note": "Reused EBS threefold-witnesses review (blob c93efe739c54448c1c7402effcfeea9113529af7): Baums–Glass CKM 66 text 2142 item 2109, all 25 displayed lines in six parts from Allon & Salomon 2000. Earlier direct exhibition-catalogue fol.3r1–3 and translation retained. Digital transcription disposition only, supplied words and lacunae distinguished; article apparatus and plates not consulted in full; no new independent witness. 1 January 2027: Schøyen catalogue full-size JPEG depicts 44c and 44b recto and verso; both sides visually inspected, no independent Kharoṣṭhī decipherment/collation or coverage of other leaves. No upgrade of digital-transcription status."
     },
     {
       "type": "full",
@@ -12393,7 +12630,8 @@
           "dn2#64.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (exact-connected-passages-reviewed): Pinned original dn2:64.1–9 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -13160,7 +13398,8 @@
           "dn3#2.2.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (abbreviated-connected-context-reviewed): Pinned original dn3:2.2.5–8 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -13778,7 +14017,8 @@
           "dn4#22.10"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (abbreviated-connected-context-reviewed): Pinned original dn4:23.4–7 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -14198,7 +14438,8 @@
           "dn5#27.4"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (abbreviated-connected-context-reviewed): Pinned original dn5:27.4–6 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -14580,7 +14821,8 @@
           "dn6#16.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (abbreviated-connected-context-reviewed): Pinned original dn6:16.4–7 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -14924,7 +15166,8 @@
           "dn7#1.7"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (abbreviated-connected-context-reviewed): Pinned original dn7:2.1–4 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -15020,7 +15263,8 @@
           "dn8#19.5"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (abbreviated-connected-context-reviewed): Pinned original dn8:19.9–11 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -15097,7 +15341,8 @@
           "dn9#7.6"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (exact-connected-passages-reviewed): Pinned original mn101:34.1–8 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -15116,7 +15361,8 @@
           "dn9#7.6"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (exact-connected-passages-reviewed): Pinned original mn107:4.1–9 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -15135,7 +15381,8 @@
           "dn9#7.6"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (exact-connected-passages-reviewed): Pinned original mn112:15.1–8 (first-person past) preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -15154,7 +15401,8 @@
           "dn9#7.6"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (exact-connected-passages-reviewed): Pinned original mn27:15.1–8 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -15173,7 +15421,8 @@
           "dn9#7.6"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (exact-connected-passages-reviewed): Pinned original mn33:20.1–10 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -15192,7 +15441,8 @@
           "dn9#7.6"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (exact-connected-passages-reviewed): Pinned original mn38:35.1–8 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -15211,7 +15461,8 @@
           "dn9#7.6"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (exact-connected-passages-reviewed): Pinned original mn39:8.1–10 (future undertaking) preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -15230,7 +15481,8 @@
           "dn9#7.6"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (exact-connected-passages-reviewed): Pinned original mn51:16.1–8 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -15249,7 +15501,8 @@
           "dn9#7.6"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (exact-connected-passages-reviewed): Pinned original mn53:8.1–9 (noble disciple) preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -15268,7 +15521,8 @@
           "dn9#7.6"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (abbreviated-connected-context-reviewed): Pinned original mn60:40–54.1–4 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -15287,7 +15541,8 @@
           "dn9#7.6"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (abbreviated-connected-context-reviewed): Pinned original mn76:35–42.1–3 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -15306,7 +15561,8 @@
           "dn9#7.6"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (abbreviated-connected-context-reviewed): Pinned original mn79:29–36.1–37.2 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -15325,7 +15581,8 @@
           "dn9#7.6"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (exact-connected-passages-reviewed): Pinned original mn94:18.1–8 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -15344,7 +15601,8 @@
           "dn9#7.6"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (exact-connected-passages-reviewed): Pinned original sn35.120:3.1–10 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -15383,7 +15641,8 @@
           "dn9#7.6"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (exact-connected-passages-reviewed): Pinned original sn35.240:2.5–13 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. This is an abbreviated-context relation, not exact textual identity with DN9."
     },
     {
       "type": "full",
@@ -22294,7 +22553,8 @@
           "dn14"
         ]
       ],
-      "status": "open"
+      "status": "edition-range-reviewed",
+      "note": "Wille 2006 BLSF I pp.94,98,144, Or.15003/89 recto a–c (reverse a–c belongs to MPS 1.7–8), /100 R/V a–d/e and /261 R/V a–c, all three cited Mahāvadānasūtra entries visually reviewed. /89 recto fragments correspond to MAV 11.23d–26b (SF36 sc322–325), cf. DĀ1 T I 10c10–17 (Krakacunda and Kanakamuni disciples; not the same wording in final DN14 prose). /100 preserves fragments of bodily marks (MAV 6b.37–46, SF36 sc102–110, DN14:1.32 and DĀ1 T I 5a26–b14); /261 bits of prediction, material requisites and prince's childhood (MAV 6b.45–7b.1, sc109–119, DN14:1.33–34). No first audience's refuge, insight or ordination survives. Group of three catalogue entries, not three complete independent sūtras."
     },
     {
       "type": "resembling",
@@ -22994,7 +23254,8 @@
           "dn16"
         ]
       ],
-      "status": "open"
+      "status": "edition-range-reviewed",
+      "note": "Wille 2006 BLSF I pp.75,78,94,104–105,132,137, six cited Mahāparinirvāṇasūtra entries visually inspected: Or.15003/32 R/V a–f (MPS40.26–39; Subhadra, dharma fragment and ordination remnants, not complete training enumeration; earlier EBS review reused), /42 R1–5/V3–7 (16.4–17.3 life/earthquake), /89 V a–c (1.7–8; recto is MAV), /127 R a–d/V a–e and continuation notes p105 (4.19–5.9 householder hospitality/Pāṭaligrāma, divya-cakṣus and dwelling sites), /222 R/V a–b (1.34–2.1 Vajjian non-decline), /236 R x–z/V1–3 (3.3–9 four noble truths). Compared previously reviewed SF245 at these loci, not a new whole text or manuscript collation. No evidence that the lay hosts realize liberation; Subhadra episode belongs to going forth. Bounded six-entry edition group."
     },
     {
       "type": "resembling",
@@ -23363,7 +23624,8 @@
           "dn2"
         ]
       ],
-      "status": "open"
+      "status": "fragment-body-reviewed",
+      "note": "Wille 2006 BLSF I p.74, Or.15003/30 R/V a–e and notes; directly inspected printed scan; compared SBV II 217.12–218.18 as indexed by Wille and earlier EBS DN2 witnesses. Recto c preserves part of Nirgrantha Jñātiputra's name; recto e part of Magadha, verso b and d pieces of speech/Vaidehīputra/Vṛjis context in edition's parallels. DN2:7,28–30 names Nigaṇṭha Nāṭaputta; the substantive different doctrines assigned to him in DN2/DĀ27/T22/EĀ43.7 are not established by this damaged leaf. Neither the Buddha's answer nor the king's confession or attainment survives. No full SBV passage collation in this pass."
     },
     {
       "type": "resembling",
@@ -23702,7 +23964,8 @@
           "dn9"
         ]
       ],
-      "status": "open"
+      "status": "fragment-body-reviewed",
+      "note": "Wille 2006 BLSF I p.98 (Or.15003/99, recto x–z and verso 1–3, printed scan directly rechecked; previous EBS DN9 study reused). Remnants of Gautama, Hastiśayyātiputra name, satyo/moha and audārika/rūpī, with a Tocharian gloss below recto z. Tentative DĀG fol.421v4–8 locator in edition; compare DN9:39.2–4, 48–51, especially 50.2–13, not a verbatim surviving alignment. Neither a complete teaching on self nor either protagonist's final attainment survives. Edition-level fragment-body disposition."
     },
     {
       "type": "resembling",
@@ -23721,7 +23984,8 @@
           "dn9"
         ]
       ],
-      "status": "open"
+      "status": "open",
+      "note": "Partial: EBS DN9 opening excerpt independently rechecked in Anālayo 2009 p.182 n.62 (Hartmann 1991 p.236, unnumbered Hoernle photo 179 V2–3): location of the one-hall Mallikā wanderers' park. No further original Hartmann pages 234–236; relation remains open."
     },
     {
       "type": "resembling",
@@ -24273,5 +24537,5 @@
       "note": "Deva visit/verses vs illness/recovery."
     }
   ],
-  "scope_note": "Initial 99 seed / 1147 pair checkpoint expanded to current 109 seed / 1154 pair scope after simultaneous EBS updates to LA-012, LA-013, LA-021 and LA-022. Earlier dispositions retained. Selected-passage reviews in those entries are not counted as full-witness dispositions in this inventory. Fourth batch retains the 109-seed pinned relation scope; newly inspected non-indexed comparators and later quotations are separately recorded, and MN54/MĀ203 disposition is updated. SHT catalogue entries are still open despite identification of components. Fifth batch retains the frozen 109-seed/1,154 relation universe: 15 new complete Pāli and eight new complete received Chinese bodies (including comparators); selected DN33 and Jātaka verses kept separate. Source-specific related and exact-anchored dispositions reflect inspected material, not separate independent witnesses. AN4.62 and AN5.177 have no indexed exact direct relations within this universe, not proof of no parallel. Sixteenth batch keeps the 109-seed/1,154 relation universe: one additional complete Pāli and five additional complete received Chinese bodies; one targeted reconstructed Sanskrit edition comparison. The shorter Chinese witnesses are complete as received but do not cover the first teaching. Individual SHT-sutta1 components and UF10 remain open. Seventeenth batch retains the frozen 109-seed/1,154 relation universe: three new Pāli and one new Chinese complete received bodies; seven additional dispositions including targeted printed SF30 article. SHT-sutta1 and UF10 remain open after edition-level and catalogue checks respectively. No claim to full manuscript review. Eighteenth batch retains the frozen 109-seed/1,154 relation universe: two new complete received Pāli bodies, two complete received Tibetan quotations in one later carrier, and four new dispositions. SHT2085 remains open; related preceding Tibetan quote is separately recorded. Tibetan Peking folios are catalogue locators only. Nineteenth batch retains the frozen 109-seed/1,154 relation universe: one additional complete received Pāli body, two complete later Sanskrit narrative carriers and three dispositions; selected Chinese Vinaya passages recorded separately while whole-id T1451.35 and gf20 remain open. Twentieth batch retains frozen 109-seed/1,154 relation universe: seven complete received Pāli bodies, completed bounded Chinese Vinaya narrative (not complete host), targeted reconstructed Sanskrit edition and Pāli Vinaya; 27 additional dispositions. Broad SF245, SHT-sutta5 and gf20 remain open. Twenty-first batch retains frozen scope, ten additional dispositions (including duplicate locator variant), with targeted original Sanskrit passages, one complete received embedded royal narrative and three complete received related/fragmentary editions; partial Gāndhārī original transliteration and translated excerpts recorded, whole GF20 relation remains open. No new complete Pāli/Chinese discourse bodies counted. Twenty-second batch retains frozen scope, eleven additional anchored Pāli dispositions; selected further Waldschmidt SF245 sections directly reviewed but broad range stays open. Revised search for Pudgala-sūtra edition did not produce the original; GF20 remains only partially inspected. No additional full Pāli or Chinese bodies counted. Twenty-third batch: three further dispositions (including the cumulative edited SF245 range, not a full surviving manuscript or complete Pāli/Chinese collation); one additional complete received Pāli discourse and one complete separate Theragāthā poem; targeted DĀ2. No new complete Chinese body. The GF20 original and other unresolved manuscript witnesses remain open. Five resemblance IDs SF268, SF272, SF285, SF289 and SF54 were not retrievable at the pinned legacy source paths; no original readings counted. Twenty-fourth batch: four additional bounded dispositions (SHT IX 2085 directly rechecked in printed edition; prior EBS GF20/CKM66 digital transcription, SHT Sūtra 37 six printed entries and SHT Sūtra 56 two printed entries reused). No new full Pāli or Chinese bodies. GF20 full article/plate collation, SHT manuscript photos and other unresolved components remain separate open tasks. 845 catalogue relations remain open. Twenty-fifth batch: four further dispositions (direct SHT VI1397 and V1332+1476a V1–3; prior joined-leaf and DN6 SHT III805 bounded reviews reused; MN143 resemblance assessed as non-exact). No new full Pāli or Chinese bodies. SHT7 scans located but constituent review incomplete. 841 catalogue relations remain open. Twenty-sixth batch: direct inspection of six SHT Sūtra 7 printed catalogue entries and selected supplements VI, VIII, X; X links four to Pudgala-sūtra 38. One bounded existing catalogue relation, no Pessa dialogue, no full new Pāli/Chinese texts. 314 dispositions, 840 open. Supplement to twenty-sixth batch: IV 165.54 p209 and VII240–241 directly inspected, linked to leaf 27; fragment 28 excluded (Māyājāla), wider lacunae; Tibetan quotation and Hoernle lead registered, not yet inspected. Counts unchanged. Twenty-seventh batch: direct inspection of SHT IV 412.22–31, VI 1244 and VIII 1914 printed editions (twelve numbered entries; 29 known only from transcription; additional joins open). One group disposition. 315 dispositions, 839 open; no new full Pāli or Chinese text bodies. Supplement to twenty-seventh batch: direct targeted scan checks X 3354 pp.50–51 and X 4195 p.310. No new relation or independent manuscript witness; counts unchanged. Additional fragments remain open. Twenty-eighth batch (31 December): bounded SHT 30, 58 and 59 at listed printed-edition group level; VII 272/289–290 and X 424 verify corrections and joins f/g; VI 1525 remains tentative. Complete received Pāli DN10 (285 segments including abbreviations) newly inspected at pinned MS revision. Prior DN2/DN5 reviews reused. 318 dispositions, 836 open, six remaining whole-ID relations. No new Chinese full body. Twenty-ninth batch (31 December): SF42 (prior EBS result directly rechecked) and SF43 printed fragment texts assessed; partial direct checks on SHT III978 and V1352 continuation; two targeted Tibetan passages in SF43 edition, not complete Tibetan texts. 320 dispositions, 834 open, six open whole-ID groups. No new full Pāli or Chinese bodies. SHT26 and 20 remain open; GF20 full article/plates unavailable. Thirtieth batch (31 December): SF69 Hoernle 1916 pp.4–8 (MS 149 x/16, O/R1–8) directly inspected in scanned printed Sanskrit edition; plate IV.1 obverse inspected, no reverse photograph or independent collation. Related monastic kin-perception and sense restraint, not Udena dialogue. 321 dispositions, 833 open; six open whole-ID groups. No new full Pāli or Chinese bodies. Additional SHT scans returned timeout/503; GF20 full article/plates remain open."
+  "scope_note": "Initial 99 seed / 1147 pair checkpoint expanded to current 109 seed / 1154 pair scope after simultaneous EBS updates to LA-012, LA-013, LA-021 and LA-022. Earlier dispositions retained. Selected-passage reviews in those entries are not counted as full-witness dispositions in this inventory. Fourth batch retains the 109-seed pinned relation scope; newly inspected non-indexed comparators and later quotations are separately recorded, and MN54/MĀ203 disposition is updated. SHT catalogue entries are still open despite identification of components. Fifth batch retains the frozen 109-seed/1,154 relation universe: 15 new complete Pāli and eight new complete received Chinese bodies (including comparators); selected DN33 and Jātaka verses kept separate. Source-specific related and exact-anchored dispositions reflect inspected material, not separate independent witnesses. AN4.62 and AN5.177 have no indexed exact direct relations within this universe, not proof of no parallel. Sixteenth batch keeps the 109-seed/1,154 relation universe: one additional complete Pāli and five additional complete received Chinese bodies; one targeted reconstructed Sanskrit edition comparison. The shorter Chinese witnesses are complete as received but do not cover the first teaching. Individual SHT-sutta1 components and UF10 remain open. Seventeenth batch retains the frozen 109-seed/1,154 relation universe: three new Pāli and one new Chinese complete received bodies; seven additional dispositions including targeted printed SF30 article. SHT-sutta1 and UF10 remain open after edition-level and catalogue checks respectively. No claim to full manuscript review. Eighteenth batch retains the frozen 109-seed/1,154 relation universe: two new complete received Pāli bodies, two complete received Tibetan quotations in one later carrier, and four new dispositions. SHT2085 remains open; related preceding Tibetan quote is separately recorded. Tibetan Peking folios are catalogue locators only. Nineteenth batch retains the frozen 109-seed/1,154 relation universe: one additional complete received Pāli body, two complete later Sanskrit narrative carriers and three dispositions; selected Chinese Vinaya passages recorded separately while whole-id T1451.35 and gf20 remain open. Twentieth batch retains frozen 109-seed/1,154 relation universe: seven complete received Pāli bodies, completed bounded Chinese Vinaya narrative (not complete host), targeted reconstructed Sanskrit edition and Pāli Vinaya; 27 additional dispositions. Broad SF245, SHT-sutta5 and gf20 remain open. Twenty-first batch retains frozen scope, ten additional dispositions (including duplicate locator variant), with targeted original Sanskrit passages, one complete received embedded royal narrative and three complete received related/fragmentary editions; partial Gāndhārī original transliteration and translated excerpts recorded, whole GF20 relation remains open. No new complete Pāli/Chinese discourse bodies counted. Twenty-second batch retains frozen scope, eleven additional anchored Pāli dispositions; selected further Waldschmidt SF245 sections directly reviewed but broad range stays open. Revised search for Pudgala-sūtra edition did not produce the original; GF20 remains only partially inspected. No additional full Pāli or Chinese bodies counted. Twenty-third batch: three further dispositions (including the cumulative edited SF245 range, not a full surviving manuscript or complete Pāli/Chinese collation); one additional complete received Pāli discourse and one complete separate Theragāthā poem; targeted DĀ2. No new complete Chinese body. The GF20 original and other unresolved manuscript witnesses remain open. Five resemblance IDs SF268, SF272, SF285, SF289 and SF54 were not retrievable at the pinned legacy source paths; no original readings counted. Twenty-fourth batch: four additional bounded dispositions (SHT IX 2085 directly rechecked in printed edition; prior EBS GF20/CKM66 digital transcription, SHT Sūtra 37 six printed entries and SHT Sūtra 56 two printed entries reused). No new full Pāli or Chinese bodies. GF20 full article/plate collation, SHT manuscript photos and other unresolved components remain separate open tasks. 845 catalogue relations remain open. Twenty-fifth batch: four further dispositions (direct SHT VI1397 and V1332+1476a V1–3; prior joined-leaf and DN6 SHT III805 bounded reviews reused; MN143 resemblance assessed as non-exact). No new full Pāli or Chinese bodies. SHT7 scans located but constituent review incomplete. 841 catalogue relations remain open. Twenty-sixth batch: direct inspection of six SHT Sūtra 7 printed catalogue entries and selected supplements VI, VIII, X; X links four to Pudgala-sūtra 38. One bounded existing catalogue relation, no Pessa dialogue, no full new Pāli/Chinese texts. 314 dispositions, 840 open. Supplement to twenty-sixth batch: IV 165.54 p209 and VII240–241 directly inspected, linked to leaf 27; fragment 28 excluded (Māyājāla), wider lacunae; Tibetan quotation and Hoernle lead registered, not yet inspected. Counts unchanged. Twenty-seventh batch: direct inspection of SHT IV 412.22–31, VI 1244 and VIII 1914 printed editions (twelve numbered entries; 29 known only from transcription; additional joins open). One group disposition. 315 dispositions, 839 open; no new full Pāli or Chinese text bodies. Supplement to twenty-seventh batch: direct targeted scan checks X 3354 pp.50–51 and X 4195 p.310. No new relation or independent manuscript witness; counts unchanged. Additional fragments remain open. Twenty-eighth batch (31 December): bounded SHT 30, 58 and 59 at listed printed-edition group level; VII 272/289–290 and X 424 verify corrections and joins f/g; VI 1525 remains tentative. Complete received Pāli DN10 (285 segments including abbreviations) newly inspected at pinned MS revision. Prior DN2/DN5 reviews reused. 318 dispositions, 836 open, six remaining whole-ID relations. No new Chinese full body. Twenty-ninth batch (31 December): SF42 (prior EBS result directly rechecked) and SF43 printed fragment texts assessed; partial direct checks on SHT III978 and V1352 continuation; two targeted Tibetan passages in SF43 edition, not complete Tibetan texts. 320 dispositions, 834 open, six open whole-ID groups. No new full Pāli or Chinese bodies. SHT26 and 20 remain open; GF20 full article/plates unavailable. Thirtieth batch (31 December): SF69 Hoernle 1916 pp.4–8 (MS 149 x/16, O/R1–8) directly inspected in scanned printed Sanskrit edition; plate IV.1 obverse inspected, no reverse photograph or independent collation. Related monastic kin-perception and sense restraint, not Udena dialogue. 321 dispositions, 833 open; six open whole-ID groups. No new full Pāli or Chinese bodies. Additional SHT scans returned timeout/503; GF20 full article/plates remain open. Thirty-first batch (1 January 2027): four further partial-resemblance Sanskrit dispositions (SF297, SF288 printed fragment; SF296 and SF289 bounded printed edition groups) and thirty-five DN9 abbreviated-context relation dispositions reusing earlier verified source endpoints. 360 dispositions, 794 open, six open whole-ID groups; 125 complete Pāli and 107 complete Chinese bodies unchanged. SF59 excerpt, additional DN9 fragments and GF20 public photograph (44b/c both sides) inspected within explicit limits; no full GF20 article or plate collation."
 }
