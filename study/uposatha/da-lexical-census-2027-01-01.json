@@ -1,0 +1,246 @@
+{
+  "schema": "ebs.uposatha.chinese-agama-lexical-census.v1",
+  "date": "2027-01-01",
+  "status": "bounded lexical census and selected-context readings; research checkpoint, not article publication",
+  "collection": "Dīrgha Āgama (T 1)",
+  "source": {
+    "pin": "7a838f655fbcc8232caccf9c155857e658452779",
+    "path": "T/T01/T01n0001.xml",
+    "sha256": "aa0781ce7d0ae061bcb5348b7df8d42e105b648f697eccb356b660ad7077554b",
+    "catalog_sha256": "f7e9eda9638109b81ab224ee27f505f00fba3fc6ca0e4cab6025e7f1c0bd4386",
+    "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0001.xml",
+    "retrieval": "Verified existing EBS parallel corpus catalogue and cached CBETA XML; EBS cbeta_pilot.iter_documents; no external search."
+  },
+  "method": {
+    "terms": [
+      "布薩",
+      "齋",
+      "八關齋",
+      "八支齋",
+      "齋日"
+    ],
+    "expanded_terms": [
+      "持齋",
+      "受齋",
+      "八齋",
+      "八戒",
+      "八關",
+      "齋戒",
+      "六齋",
+      "齋法",
+      "齋會",
+      "說戒",
+      "半月",
+      "優波婆娑",
+      "優波薩",
+      "烏波沙他",
+      "褒灑陀",
+      "布沙他",
+      "波沙陀",
+      "逋沙他",
+      "布灑他",
+      "齊日",
+      "齊戒"
+    ],
+    "matching": "Literal substring counts independently per received p/lg block, Unicode whitespace removed, editorial barriers retained; no cross-block search. Counts overlap, e.g. 齋戒 includes 齋. All candidate blocks and adjacent passage contexts checked; not a reading of all discourses. Zero hits cannot exclude other lexemes or variants.",
+    "divisions": 30,
+    "blocks": 2221,
+    "candidate_blocks": 12,
+    "relevant_blocks": 8,
+    "excluded_blocks": 4,
+    "positive_contexts": 2,
+    "counts": {
+      "說戒": 6,
+      "半月": 2,
+      "齋": 40,
+      "齋戒": 25
+    }
+  },
+  "rows": [
+    {
+      "uid": "da1",
+      "source_id": "T01n0001:0001b11:pT01p0001b1201",
+      "block": "pT01p0010a0909",
+      "terms": {
+        "說戒": 1
+      },
+      "classification": "monastic-recitation"
+    },
+    {
+      "uid": "da1",
+      "source_id": "T01n0001:0001b11:pT01p0001b1201",
+      "block": "pT01p0010a1701",
+      "terms": {
+        "說戒": 2
+      },
+      "classification": "monastic-recitation"
+    },
+    {
+      "uid": "da1",
+      "source_id": "T01n0001:0001b11:pT01p0001b1201",
+      "block": "pT01p0010a2501",
+      "terms": {
+        "說戒": 1
+      },
+      "classification": "monastic-recitation"
+    },
+    {
+      "uid": "da2",
+      "source_id": "T01n0001:0011a07:pT01p0011a0801",
+      "block": "pT01p0012a1810",
+      "terms": {
+        "說戒": 1
+      },
+      "classification": "excluded-teaches-threefold-training"
+    },
+    {
+      "uid": "da2",
+      "source_id": "T01n0001:0011a07:pT01p0011a0801",
+      "block": "pT01p0017b1801",
+      "terms": {
+        "說戒": 1
+      },
+      "classification": "excluded-teaches-threefold-training"
+    },
+    {
+      "uid": "da30",
+      "source_id": "T01n0001:0114b07:pT01p0114b0801",
+      "block": "pT01p0115b1309",
+      "terms": {
+        "半月": 1
+      },
+      "classification": "excluded-geographic-moon-shape"
+    },
+    {
+      "uid": "da30",
+      "source_id": "T01n0001:0114b07:pT01p0114b0801",
+      "block": "pT01p0134b1402",
+      "terms": {
+        "齋": 14,
+        "齋戒": 7,
+        "半月": 1
+      },
+      "classification": "lay-calendar"
+    },
+    {
+      "uid": "da30",
+      "source_id": "T01n0001:0114b07:pT01p0114b0801",
+      "block": "pT01p0134c0510",
+      "terms": {
+        "齋": 11,
+        "齋戒": 8
+      },
+      "classification": "lay-calendar"
+    },
+    {
+      "uid": "da30",
+      "source_id": "T01n0001:0114b07:pT01p0114b0801",
+      "block": "pT01p0134c2404",
+      "terms": {
+        "齋": 11,
+        "齋戒": 8
+      },
+      "classification": "lay-calendar"
+    },
+    {
+      "uid": "da30",
+      "source_id": "T01n0001:0114b07:pT01p0114b0801",
+      "block": "lgT01p0135a1401",
+      "terms": {
+        "齋": 1,
+        "齋戒": 1
+      },
+      "classification": "lay-calendar"
+    },
+    {
+      "uid": "da30",
+      "source_id": "T01n0001:0114b07:pT01p0114b0801",
+      "block": "lgT01p0135a2201",
+      "terms": {
+        "齋": 1,
+        "齋戒": 1
+      },
+      "classification": "lay-calendar"
+    },
+    {
+      "uid": "da30",
+      "source_id": "T01n0001:0114b07:pT01p0114b0801",
+      "block": "pT01p0148c2502",
+      "terms": {
+        "齋": 2
+      },
+      "classification": "excluded-personal-name"
+    }
+  ],
+  "findings": [
+    {
+      "uid": "da1",
+      "locators": [
+        "T 1, 10a03–10b08",
+        "DN 14:3.22.9–3.28.11"
+      ],
+      "links": [
+        "https://suttacentral.net/da1/lzh/taisho",
+        "https://suttacentral.net/dn14/pli/ms"
+      ],
+      "en": "In the Vipassī narrative the monks disperse and return after six years for precept recitation; the preceding recommendation uses 說具足戒, missed by the literal 說戒 match. DN 14 independently uses pātimokkhuddesa in the six-year narrative. This is not a prescription for the current community's fortnightly observance or for the lay eight factors.",
+      "sv": "I berättelsen om Vipassī sprids munkarna och återvänder efter sex år för recitation av förhållningsreglerna. Den föregående rekommendationen använder 說具足戒, som inte fångas av den bokstavliga sökningen efter 說戒. DN 14 använder pātimokkhuddesa i motsvarande sexårsberättelse. Detta är inte en föreskrift för den nuvarande gemenskapens halvmånatliga observans eller lekmännens åtta faktorer."
+    },
+    {
+      "uid": "da2",
+      "locators": [
+        "T 1, 12a18–24; 17b18–24"
+      ],
+      "en": "Both occurrences of 說戒 belong to 說戒、定、慧: teaching ethical conduct, concentration and wisdom, not technical recitation.",
+      "sv": "Båda träffarna på 說戒 tillhör 說戒、定、慧: undervisning om etiskt handlande, samling och visdom, inte teknisk regelrecitation."
+    },
+    {
+      "uid": "da30",
+      "locators": [
+        "T 1, 134b14–135a27",
+        "AN 3.37:1.1–9.2",
+        "AN 3.38:1.1–6.2"
+      ],
+      "links": [
+        "https://suttacentral.net/da30/lzh/taisho",
+        "https://suttacentral.net/an3.37/pli/ms",
+        "https://suttacentral.net/an3.38/pli/ms"
+      ],
+      "en": "The eighth, fourteenth and fifteenth form three observances per half-month; the Four Great Kings' messengers, princes and kings respectively assess respect, ethical observance and generosity to the needy. The Buddha corrects Śakra's verse: unlike the arahant he retains greed, hatred and delusion and is not freed from suffering. The bounded DĀ passage combines rationales separately transmitted in AN 3.37 and AN 3.38 (both Pāli originals rechecked in EBS); compare earlier SĀ 1117/SHT 1161 reviews, with the Sanskrit witness explicitly fragmentary. AN 3.37/38 explicitly mention eight factors in the verse; the DĀ passage neither mentions eight there nor lists them; it does not explicitly distinguish keeping vigil as AN 3.37 does. No historical priority follows. A narrative comparator within the larger cosmological text, not a claim that the whole DĀ 30 is a discourse parallel.",
+      "sv": "Den åttonde, fjortonde och femtonde dagen utgör tre observanser per halvmånad. De fyra kungarnas sändebud, söner och kungarna själva bedömer respekt, etisk observans och givmildhet till behövande. Buddhan korrigerar Śakras vers: till skillnad från arahanten har han inte övergett begär, illvilja och okunnighet och är inte befriad från lidande. Det avgränsade DĀ-avsnittet förenar skäl som AN 3.37 och AN 3.38 återger var för sig (båda pālioriginalen kontrollerade på nytt i EBS). Jämför tidigare granskningar av SĀ 1117 och SHT 1161, det sistnämnda fragmentariskt. AN-verserna nämner åtta faktorer uttryckligen, men DĀ-avsnittet gör det inte och räknar inte upp dem; det särskiljer inte heller vakar som AN 3.37. Ingen slutsats om historisk prioritet. En berättelseparallell inom ett större kosmologiskt verk, inte en parallell mellan hela diskurser."
+    },
+    {
+      "uid": "da30",
+      "locators": [
+        "T 1, 115b13–24",
+        "T 1, 148c25ff."
+      ],
+      "en": "Excluded homographs: 半月 describes a continent shaped like a half-moon; 靜齋 is a personal name in a royal genealogy.",
+      "sv": "Avförda träffar: 半月 beskriver en halvmåneformad kontinent; 靜齋 är ett personnamn i en kunglig släktlinje."
+    }
+  ],
+  "pali_verification": {
+    "source": "EBS primary corpus, Bilara root-pli-ms",
+    "pin": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+    "refs": [
+      "dn14:3.22.9–3.28.11 (targeted pātimokkha segments)",
+      "an3.37 (complete displayed original)",
+      "an3.38 (complete displayed original)"
+    ]
+  },
+  "prior_records": [
+    "study/uposatha/context-reviews.json",
+    "study/uposatha/sht1161-review-2026-12-30.json"
+  ],
+  "promotion": {
+    "complete_context_records_delta": 0,
+    "pali_occurrence_rows_delta": 0,
+    "extracts_delta": 0,
+    "semantic_families_delta": 0,
+    "reason": "No complete new discourse or full new parallel review; store separate bounded census. No claim of exhaustive Chinese coverage."
+  },
+  "next": [
+    "Expand search with discovered variants 說具足戒, 戒經, 守齋 and test additional recitation/observance terms.",
+    "Screen MĀ and SĀ using the same verified witness path; review candidates and compare existing registers, then EĀ. Integrate relevant findings in EN/SV after review and publication gates."
+  ]
+}
