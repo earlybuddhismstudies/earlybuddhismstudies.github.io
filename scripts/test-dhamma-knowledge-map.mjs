@@ -243,3 +243,20 @@ assert.ok(!index.routes.has('ea341-training-arahant'));
 assert.ok(!index.routes.get('sa259-training-arahant').nodes.includes('satisampajanna'));
 assert.ok(index.routes.get('sn22122-training-arahant').nodes.includes('satisampajanna'));
 for(const id of ['an4159-motivation','sa564-motivation']) assert.ok(!index.routes.get(id+'-provisional').nodes.includes('sakkayaditthi'));
+
+// Fetter groups are memberships, not sequential causal chains; variant editions are distinct.
+assert.equal(index.routes.get('an1013-ten').nodes.length,13);
+assert.equal(index.routeEdges.get('an1013-ten').size,12);
+assert.ok(!index.routes.has('sf253-fetters-list'));
+assert.ok(!index.routes.has('t12-fetters-higher-list'));
+assert.ok(!index.routeEdges.get('ea406-fetters-seeing').has('three-fetters-truths'));
+assert.ok(!index.routes.has('up-mn64-fetters-jhana'));
+assert.ok(index.routeEdges.get('mn64-fetters-jhana').has('jh-aggregate-insight'));
+assert.ok(!index.routeEdges.get('ma205-fetters-jhana').has('jh-aggregate-insight'));
+assert.ok(index.routeEdges.get('ma205-fetters-jhana').has('jhana-arising-insight'));
+assert.ok(!index.routeEdges.get('ma205-fetters-latency').has('escape-latent'));
+assert.ok(!index.routes.has('sa820-fetters-first-two'));
+assert.ok(!index.routes.has('an388-fetters-profile-early'));
+assert.ok(index.routeEdges.get('an388-fetters-profile-full').has('profile-three-final'));
+assert.ok(index.routeEdges.get('sn2289-five-lower-residue').has('lower-eradicated-residue'));
+assert.ok(!index.routes.has('sa103-five-lower-residue'));
