@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-01",
+  "concept": "uposatha",
+  "type": "Reader-template editorial and translation audit; not a new independent source review",
+  "template": "scripts/concept-remodel/longform-article-template.md and AGENTS.md §§ Concept article presentation standard; current shared template 1.1.1",
+  "source_revision": "c432fa67f0ff6413be40363c06e12f154f5bd4a7",
+  "scope": [
+    "Compared exact PR article, article generator, reference source, definition profile, archival index and Swedish pack against local matching blob hashes.",
+    "Editorial: introduction, terminology, all 16 families, noble observance, factors, recollection, loving-kindness, calendar/communities, fruits/path, enduring purity, traditions, practical synthesis, related concepts and research links; existing original quotations visible and attributed. Shared grouping module uses explicit, classification, functional, context roles and variant relations; profile metadata aligns. No extra card layout, opening image remains one, text-integrated, symbolic laywoman and ordinary seated monk; artwork inspected.",
+    "Existing CI template job 164677969081 on prior PR merge test revision c5541e473883a92686d802f6e8a1a2ab0d148cce succeeded: logged Uposatha opening-art desktop/mobile/desktop and Uposatha article 1440/390 px responsive checks, deterministic archival split and definition grouping pass. No fresh local browser check: installed Chromium launcher has missing binary."
+  ],
+  "findings": [
+    "EN reader presentation already follows substantive concept template, so no unnecessary restructure or shared CSS modifications.",
+    "SV pack had 244 missing unique static main-text nodes (including invariant references) in the exact English HTML. Added corresponding keys with Swedish prose and invariant references, plus 14 dynamic grouping/attribute labels, increasing pack from 271 to 529 keys. Existing translations preserved; pack status remains partial pending rendered locale verification and removal/reconciliation of stale keys. Original language and evidence unchanged."
+  ],
+  "translation_revision": "e81cf261cdfae997a33a8c2df1fae93fc4d08003",
+  "technical": {
+    "local": [
+      "Deterministic split archive ID, link scope and generated-view check pass.",
+      "Definition profile check: Uposatha partial, zero errors; concept quality structural check no errors.",
+      "Translation policy 0 new fingerprints or baseline allowances.",
+      "Static translation key check: all 244 missing unique static nodes now covered."
+    ],
+    "ci": "After locale revision, translation quality, existing concept remodeling and Textual Studies structure passed; template audit failed before browser at unrelated anusaya def-seven / anusaya-map-review and appamada def-path checks in merge snapshot (run 53181513899, audit job 164686086624). Do not alter unrelated parallel work or bypass the gate; final responsive Swedish rendering and publication remain pending."
+  },
+  "research_checkpoint": "study/uposatha/ma-lexical-census-2027-01-01.json",
+  "publication": "PR #25 open, unmerged, not mergeable at time of verification; no public publication claim.",
+  "next": "Integrate source-reviewed MĀ 122 and bounded MĀ census into central registers and reader in both languages after corroboration; reverify locale in desktop/mobile browser; satisfy real CI and merge/deployment checks."
+}
