@@ -73,14 +73,14 @@
   ],
   "summary": {
     "frozen_pairs": 1219,
-    "indexed_pairs": 785,
-    "unmapped_pairs": 434,
-    "base_groups_with_index_records": 170,
-    "base_groups_all_pairs_mapped": 158,
-    "base_groups_unmapped_entirely": 51,
+    "indexed_pairs": 789,
+    "unmapped_pairs": 430,
+    "base_groups_with_index_records": 171,
+    "base_groups_all_pairs_mapped": 159,
+    "base_groups_unmapped_entirely": 50,
     "routing_classes": {
-      "review-record": 645,
-      "related-or-bounded-record": 85,
+      "review-record": 646,
+      "related-or-bounded-record": 88,
       "unresolved-or-locator-only": 47,
       "mixed-review-and-gap-records": 7,
       "screen-only": 1
@@ -341,6 +341,11 @@
       "blob": "099001fcde9c1702c695d47a8fc5eb7e0f625b50",
       "base_revision": "ae9f8e8768904abf586d89d84fb0df2dde7ab9f6",
       "scope": "51 exact Saṅgīti/Daśottara frozen dispositions; 23 newly checked or newly aligned comparison units (10 later reception), 28 prior/paired/gap entries. Pinned editions and actual scope, no new independent recension or complete witness collation."
+    },
+    "review-mn66-20270101.md": {
+      "blob": "9a017282c4ed42793bda19dc716f95f4f852f613",
+      "base_revision": "820ef23f7c57c440de89524d7f974730a685cafa",
+      "scope": "Four frozen MN66 relations addressed, including erroneous catalogue witness and corrected control Pc38; one directly retrieved Tibetan quotation outside frozen inventory; prior complete MN66/MĀ192 and EĀ49.7 reused; edition leads remain open."
     }
   },
   "review_references": [
@@ -4078,6 +4083,34 @@
       "status": "Same T1536.9 later host as DN33 row38, DN34:2.1.84–120 effort and :190–208 eight liberations, exact extended object procedures, later interpretation not early basis.",
       "kind": "related-or-bounded-record",
       "notes": "Earlier review, same-source cross-relation, base-only alignment or explicit edition gap; exact scope in dossier."
+    },
+    {
+      "source": "review-mn66-20270101.md",
+      "locator": "L25",
+      "status": "Composite EĀ49.7 narrative and explicit 801a12–17 progression; no complete MN66 or numbered jhāna.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct or prior original-language evidence, actual source scope in dossier."
+    },
+    {
+      "source": "review-mn66-20270101.md",
+      "locator": "L26",
+      "status": "Dharmaguptaka Pc37 actual shared origin narrative and rule, no numbered jhāna.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct or prior original-language evidence, actual source scope in dossier."
+    },
+    {
+      "source": "review-mn66-20270101.md",
+      "locator": "L27",
+      "status": "Pc48 actual text Ariṣṭa, not shared origin story; corrected Pc38 available outside frozen inventory, actual text checked.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct or prior original-language evidence, actual source scope in dossier."
+    },
+    {
+      "source": "review-mn66-20270101.md",
+      "locator": "L28",
+      "status": "Prior full MN66/MĀ192 comparison, confirmed original readings and distinct final lists.",
+      "kind": "review-record",
+      "notes": "Direct or prior original-language evidence, actual source scope in dossier."
     }
   ],
   "pairs": [
@@ -9360,6 +9393,54 @@
       ]
     },
     {
+      "base": "mn66",
+      "witness": "ea49.7",
+      "inventory": [
+        "parallel-08.json",
+        33
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        569
+      ]
+    },
+    {
+      "base": "mn66",
+      "witness": "lzh-dg-bu-vb-pc37",
+      "inventory": [
+        "parallel-08.json",
+        34
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        570
+      ]
+    },
+    {
+      "base": "mn66",
+      "witness": "lzh-mi-bu-vb-pc48",
+      "inventory": [
+        "parallel-08.json",
+        35
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        571
+      ]
+    },
+    {
+      "base": "mn66",
+      "witness": "ma192",
+      "inventory": [
+        "parallel-08.json",
+        36
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        572
+      ]
+    },
+    {
       "base": "mn70",
       "witness": "ma195",
       "inventory": [
@@ -14579,8 +14660,8 @@
     {
       "base": "mn66",
       "total": 4,
-      "matched": 0,
-      "review": 0,
+      "matched": 4,
+      "review": 4,
       "gap": 0
     },
     {
@@ -15388,5 +15469,5 @@
       "sf63": "Hartmann 1991: 258–260"
     }
   },
-  "next": "Publish the meaningful new targeted Saṅgīti/Daśottara comparisons in review-routing-sangiti-dasottara-20261231.md, explicitly distinguishing early textual witnesses, restored Sanskrit fragments and later reception. The earlier DN1/2/19 findings are already published at 3e556ae1 (deployed ae9f8e87). Reconcile further prose groups and retrieve accessible printed editions without duplicating whole-discourse research. Crosswalk is not a completion measure."
+  "next": "Reconcile remaining prose groups; prioritize the large MN85 and DN14 groups and accessible editions, including the additional MN66 SHT I 186b and Q5595 locators if obtainable. Crosswalk is not a completion measure. The Saṅgīti/Dāśottara and MN66 reader integration commits require independent deployment verification."
 }
