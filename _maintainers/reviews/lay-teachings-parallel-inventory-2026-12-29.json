@@ -13,10 +13,10 @@
     "resembling": 169
   },
   "status_counts": {
-    "open": 472,
+    "open": 446,
     "full-received-bodies-reviewed": 94,
     "related-full-bodies-reviewed": 51,
-    "exact-connected-passages-reviewed": 177,
+    "exact-connected-passages-reviewed": 203,
     "abbreviated-connected-context-reviewed": 288,
     "locator-mismatch-reviewed": 9,
     "reused-complete-ebs-review": 22,
@@ -2961,6 +2961,99 @@
         "dhp179-196": "dfb1c0028f6cf1d804ee66857314804827706e18"
       },
       "limits": "No new complete Pāli/Chinese bodies, no manuscript photo collation. GF20 full article/plates and other edition leads open. SHT-sutta1, UF10 and SHT-sutta5 whole-ID groups open."
+    },
+    "thirty_fifth_pass_fragment_editions": {
+      "date": "2027-01-01",
+      "scope": "Twenty-six DN14 connected verse relations plus partial Mahāvadāna and Mahāparinirvāṇa manuscript identification",
+      "sht_printed_pages": [
+        {
+          "volume": "VIII",
+          "page": 169,
+          "sha256": "20de4d513a80064094bfdd1df98a13ffd795370cf5afb8dccdb27d07d245004a",
+          "url": "https://content.staatsbibliothek-berlin.de/dc/1879660768-0183/full/full/0/default.jpg"
+        },
+        {
+          "volume": "VIII",
+          "page": 209,
+          "sha256": "865a72e04b23dea16aa3283c58ff443975b533f0d5cc5d583b42ef7ed7f0cad3",
+          "url": "https://content.staatsbibliothek-berlin.de/dc/1879660768-0223/full/full/0/default.jpg"
+        },
+        {
+          "volume": "IX",
+          "page": 393,
+          "sha256": "b5cb9910ebdbe25ec04129f871f366e3e3d0b6dd6a07dd5305eb500a9e165502",
+          "url": "https://content.staatsbibliothek-berlin.de/dc/187963595X-0409/full/full/0/default.jpg"
+        },
+        {
+          "volume": "IX",
+          "page": 394,
+          "sha256": "e154d25482f73fd9db2f5b29c8c506a2140e500bec755074665decb433d8dc31",
+          "url": "https://content.staatsbibliothek-berlin.de/dc/187963595X-0410/full/full/0/default.jpg"
+        }
+      ],
+      "fukita_catalogue": {
+        "edition": "T. Fukita, The Mahāvadānasūtra: A New Critical Edition Based on Manuscripts Discovered in Northern Turkestan (2003)",
+        "digitized_manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00044427/manifest",
+        "consulted_list_pp": "172–181 (table and notes; catalogue reading, not the full transcriptions)",
+        "findings": "p.178 lists SHT2995 and its DĀ(U.H.) reference; p.179 lists 1592 V and its earlier edition VI p.204 with VIII correction; p.180 identifies parallel texts mistakenly assigned to MAV and lists 165(41) and 2172. Individual sides and joins are not independent witnesses."
+      },
+      "sht1": "Fukita 2003 critical printed edition pp.146–151, 173, 177–180: SHT399, SHT685, SHT2033 and Hoernle 149/Add.62 targeted passages checked in printed transcription, no photo reading. SHT768 V (side116), SHT603/593 and SHT604 identified as misattributed at p.180. SHT399 is also a base component; SHT652 and g3 in recension II. Remaining components open; catalogue enumeration is not independent witness count. Pass 35: Fukita list pp.172–181 consulted; SHT VIII p.169 reidentifies IV165.41 (A=V, B=R) at MAV6c.1–7d.1; VIII p.209 corrects VI1592 (Sg133), MAV11.25–30, recto Sanskrit, reverse Uyghur Brāhmī date formulae; not a second Uyghur canonical witness. SHT IX p.393 joins SHT399.3 with MAV Hs21/22 (6b.1–10); other fragments with number 399 belong to MPS. Full remaining catalogue components not yet directly compared.",
+      "sht5": "Pass 35 partial printed-edition inspection: SHT IX p.394 identifies 399.5 as MPS 34.29–37 (leaf 215) and 399.6 as MPS 47.12–17 (leaf 238 V5–6/R1–2, procession/litter and Malla women/girls; compare DN16:6.12–16). IX p.393 identifies 399.3 as MAV, not MPS. Other components and joins remain open. No whole discourse/photographic collation.",
+      "uf10": "SI 1837 verso (Kr IV/298), catalogue p.1 entry 0002; DĀ1 T I 5a22–6b07. Earlier prince/ageing, not first teaching. Shōgaito 1998 pp.374–378. Original text/facsimile not inspected; open. Pass 35 search located catalogue description and bibliographic reference again, not the original Shōgaito 1998 pp.374–378 transcription; remains open.",
+      "pinned_primary_blobs": {
+        "dn14": "cedafa40199a91d827c61f553a83ce99d5da03cf",
+        "t210.22": "e0a6842097b57ac5ec00d86d91e1c0c10b72c025",
+        "t212.32": "55dc9da35d8ac10009149d050b7fd4ac8a008e11",
+        "t213.31": "52b0d4c9e96e110a7cea2f0caca14824d5dfae66",
+        "ud4.6": "d5c053ea73e2c36ec9ce53e248e7821000477bd9",
+        "uv-kg31": "d14ee6f0660745406ddb125d8bcc26bfb55bf6e7",
+        "uv31": "2f54caff974d4a5733af7e3f981eca4e3e89145d",
+        "pdhp239-260": "7ee90e7632bc3b6fb1fd970cc0f0b3db96257739",
+        "san-mu-bu-pm-gbm3": "3333ab43b10aa8b0379fe5489047a0c992880ee5",
+        "san-sarv-bu-pm-tf11": "2b8d9ab884931bf64fdea803a4ad6e90d69aa6c6",
+        "t210.36": "a7d6753e350a7a7c70947175324a0a47243f804c",
+        "t212.27": "00d7bf37412f8924370d023d409ad257ab85f750",
+        "t213.26": "f97119fd40c493c7e1822dee49f01f6aeeda6805",
+        "uv-kg26": "6085e0518b89133de744080e8d9177eacbad24a8",
+        "uv26": "c7246d429d3fe781e2e47dc870bfb6122b79d806",
+        "uvs26": "a0122a516c20f104d8bcdc78214ac3cfed71d4a8",
+        "pdhp342-357": "58b00e61e504f59440d0b64af03056d52273b353",
+        "san-lo-bu-pm": "a268afeb1b053159917cc80afa93f81c38f5aa75",
+        "san-lo-mvu107": "dd4caf6062f1466bea7bb29667383df825f8ad6f",
+        "t212.29": "9652d2ae0678ba78cebbebd412799a5a09465a93",
+        "t213.28": "cc09fb695a1a4794fe9f263f2090f3907b7a378d",
+        "uv-kg28": "d505099b041084bfa09e2d6c6df5c7accdefeaa3",
+        "uv28": "8c66f85b8ed73112ea321705635e63754fb28d98"
+      },
+      "verse_endpoints": [
+        "t210.22#vgns22.10",
+        "t212.32#vgns32.44",
+        "t213.31#vgns31.38",
+        "ud4.6#4.1",
+        "uv-kg31#vuv822",
+        "uv31#uv31.50",
+        "pdhp239-260#pdhp239",
+        "san-mu-bu-pm-gbm3#sc299",
+        "san-sarv-bu-pm-tf11#sc283",
+        "t210.22#vgns22.9",
+        "t210.36#vgns36.1",
+        "t212.27#vgns27.2",
+        "t213.26#vgns26.2",
+        "uv-kg26#vuv548",
+        "uv26#uv26.2",
+        "uvs26#uvs26.2",
+        "pdhp342-357#pdhp357",
+        "san-lo-bu-pm#sc276",
+        "san-lo-mvu107#sc17",
+        "san-mu-bu-pm-gbm3#sc306",
+        "san-sarv-bu-pm-tf11#sc289",
+        "t210.22#vgns22.11",
+        "t212.29#vgns29.1",
+        "t213.28#vgns28.1",
+        "uv-kg28#vuv618",
+        "uv28#uv28.1"
+      ],
+      "limits": "No new complete discourse totals, no photographic collation. Later verse carriers not elevated to independent early witnesses. UF10 original not accessed. All three whole-ID groups remain open."
     }
   },
   "relations": [
@@ -10468,7 +10561,8 @@
           "dn14#3.28.10"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 35: DN14:3.28.1–15 and pinned t210.22#vgns22.10 (e0a6842097b57ac5ec00d86d91e1c0c10b72c025). T IV 567a25–b02, non-harm and restraint; neighbouring verses 9–11. Shared verse transmission is not an independent whole-discourse witness."
     },
     {
       "type": "full",
@@ -10487,7 +10581,8 @@
           "dn14#3.28.10"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 35: DN14:3.28.1–15 and pinned t212.32#vgns32.44 (55dc9da35d8ac10009149d050b7fd4ac8a008e11). T IV 763c05–08; locator begins other verse material; last lines of 44 and following 45 preserve the connected non-harm/restraint, food/lodging and effort verse. Later commentary excluded. Shared verse transmission is not an independent whole-discourse witness."
     },
     {
       "type": "full",
@@ -10506,7 +10601,8 @@
           "dn14#3.28.10"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 35: DN14:3.28.1–15 and pinned t213.31#vgns31.38 (52b0d4c9e96e110a7cea2f0caca14824d5dfae66). T IV 796a27–29. Shared verse transmission is not an independent whole-discourse witness."
     },
     {
       "type": "full",
@@ -10525,7 +10621,8 @@
           "dn14#3.28.10"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 35: DN14:3.28.1–15 and pinned ud4.6#4.1 (d5c053ea73e2c36ec9ce53e248e7821000477bd9). Ud 4.6:1.3–4.6, Piṇḍolabhāradvāja sitting nearby, forest-dwelling, content and devoted to higher mind. Explicit monastic exemplar. Shared verse transmission is not an independent whole-discourse witness."
     },
     {
       "type": "full",
@@ -10544,7 +10641,8 @@
           "dn14#3.28.10"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 35: DN14:3.28.1–15 and pinned uv-kg31#vuv822 (d14ee6f0660745406ddb125d8bcc26bfb55bf6e7). Shared verse in Udānavarga, not a separately identified lay-directed instruction. Shared verse transmission is not an independent whole-discourse witness."
     },
     {
       "type": "full",
@@ -10563,7 +10661,8 @@
           "dn14#3.28.10"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 35: DN14:3.28.1–15 and pinned uv31#uv31.50 (2f54caff974d4a5733af7e3f981eca4e3e89145d). Shared verse in Udānavarga, not a separately identified lay-directed instruction. Shared verse transmission is not an independent whole-discourse witness."
     },
     {
       "type": "full",
@@ -10582,7 +10681,8 @@
           "dn14#3.28.2"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 35: DN14:3.28.1–15 and pinned pdhp239-260#pdhp239 (7ee90e7632bc3b6fb1fd970cc0f0b3db96257739). Patna Dharmapada 239; verse collection, not specific lay audience. Shared verse transmission is not an independent whole-discourse witness."
     },
     {
       "type": "full",
@@ -10601,7 +10701,8 @@
           "dn14#3.28.2"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 35: DN14:3.28.1–15 and pinned san-mu-bu-pm-gbm3#sc299 (3333ab43b10aa8b0379fe5489047a0c992880ee5). Monastic prātimokṣa context, patience verse. Shared verse transmission is not an independent whole-discourse witness."
     },
     {
       "type": "full",
@@ -10620,7 +10721,8 @@
           "dn14#3.28.2"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 35: DN14:3.28.1–15 and pinned san-sarv-bu-pm-tf11#sc283 (2b8d9ab884931bf64fdea803a4ad6e90d69aa6c6). Monastic prātimokṣa context, patience verse. Shared verse transmission is not an independent whole-discourse witness."
     },
     {
       "type": "full",
@@ -10659,7 +10761,8 @@
           "dn14#3.28.2"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 35: DN14:3.28.1–15 and pinned t210.22#vgns22.9 (e0a6842097b57ac5ec00d86d91e1c0c10b72c025). T IV 567a25–b02, patience/nirvāṇa and non-harm; neighbouring verses 9–11 in different order from DN14. Shared verse transmission is not an independent whole-discourse witness."
     },
     {
       "type": "full",
@@ -10678,7 +10781,8 @@
           "dn14#3.28.2"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 35: DN14:3.28.1–15 and pinned t210.36#vgns36.1 (a7d6753e350a7a7c70947175324a0a47243f804c). T IV 573a25–27, patient endurance, leaving home and not harming others. Shared verse transmission is not an independent whole-discourse witness."
     },
     {
       "type": "full",
@@ -10697,7 +10801,8 @@
           "dn14#3.28.2"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 35: DN14:3.28.1–15 and pinned t212.27#vgns27.2 (00d7bf37412f8924370d023d409ad257ab85f750). T IV 731a05–06, verse only; later explanatory prose excluded as early evidence. Shared verse transmission is not an independent whole-discourse witness."
     },
     {
       "type": "full",
@@ -10716,7 +10821,8 @@
           "dn14#3.28.2"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 35: DN14:3.28.1–15 and pinned t213.26#vgns26.2 (f97119fd40c493c7e1822dee49f01f6aeeda6805). T IV 790b19–20. Shared verse transmission is not an independent whole-discourse witness."
     },
     {
       "type": "full",
@@ -10735,7 +10841,8 @@
           "dn14#3.28.2"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 35: DN14:3.28.1–15 and pinned uv-kg26#vuv548 (6085e0518b89133de744080e8d9177eacbad24a8). Shared verse in Udānavarga, not a separately identified lay-directed instruction. Shared verse transmission is not an independent whole-discourse witness."
     },
     {
       "type": "full",
@@ -10754,7 +10861,8 @@
           "dn14#3.28.2"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 35: DN14:3.28.1–15 and pinned uv26#uv26.2 (c7246d429d3fe781e2e47dc870bfb6122b79d806). Shared verse in Udānavarga, not a separately identified lay-directed instruction. Shared verse transmission is not an independent whole-discourse witness."
     },
     {
       "type": "full",
@@ -10773,7 +10881,8 @@
           "dn14#3.28.2"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 35: DN14:3.28.1–15 and pinned uvs26#uvs26.2 (a0122a516c20f104d8bcdc78214ac3cfed71d4a8). Fragmentary Uv(S) 26.2; surviving wording only (patience/nirvāṇa); much of verse including ending missing. No reconstruction counted as surviving text. Shared verse transmission is not an independent whole-discourse witness."
     },
     {
       "type": "full",
@@ -10792,7 +10901,8 @@
           "dn14#3.28.6"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 35: DN14:3.28.1–15 and pinned pdhp342-357#pdhp357 (58b00e61e504f59440d0b64af03056d52273b353). Patna Dharmapada 357, sacittapariyodamanaṁ; verse collection, not specific lay audience. Shared verse transmission is not an independent whole-discourse witness."
     },
     {
       "type": "full",
@@ -10830,7 +10940,8 @@
           "dn14#3.28.6"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 35: DN14:3.28.1–15 and pinned san-lo-bu-pm#sc276 (a268afeb1b053159917cc80afa93f81c38f5aa75). SC276–277: verse 4 explicitly attributed to Krakucchanda's brief prātimokṣa in the monks' community, not Vipassin in this recension; shared verse, variant attribution. Shared verse transmission is not an independent whole-discourse witness."
     },
     {
       "type": "full",
@@ -10849,7 +10960,8 @@
           "dn14#3.28.6"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 35: DN14:3.28.1–15 and pinned san-lo-mvu107#sc17 (dd4caf6062f1466bea7bb29667383df825f8ad6f). SC14–18: Buddha addresses monks about almsround conduct and what to say when receiving alms; the shared verse occurs in that exchange before the monks depart. This composite text is a verse carrier, not an independently early lay discourse. Shared verse transmission is not an independent whole-discourse witness."
     },
     {
       "type": "full",
@@ -10868,7 +10980,8 @@
           "dn14#3.28.6"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 35: DN14:3.28.1–15 and pinned san-mu-bu-pm-gbm3#sc306 (3333ab43b10aa8b0379fe5489047a0c992880ee5). Monastic prātimokṣa context; svacittaparidamanam (taming one's mind). Shared verse transmission is not an independent whole-discourse witness."
     },
     {
       "type": "full",
@@ -10887,7 +11000,8 @@
           "dn14#3.28.6"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 35: DN14:3.28.1–15 and pinned san-sarv-bu-pm-tf11#sc289 (2b8d9ab884931bf64fdea803a4ad6e90d69aa6c6). Monastic prātimokṣa context, ethical verse. Shared verse transmission is not an independent whole-discourse witness."
     },
     {
       "type": "full",
@@ -10906,7 +11020,8 @@
           "dn14#3.28.6"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 35: DN14:3.28.1–15 and pinned t210.22#vgns22.11 (e0a6842097b57ac5ec00d86d91e1c0c10b72c025). T IV 567a25–b02, avoiding evil and cultivating good; neighbouring verses 9–11. Shared verse transmission is not an independent whole-discourse witness."
     },
     {
       "type": "full",
@@ -10925,7 +11040,8 @@
           "dn14#3.28.6"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 35: DN14:3.28.1–15 and pinned t212.29#vgns29.1 (9652d2ae0678ba78cebbebd412799a5a09465a93). T IV 741b24–25, verse only; later explanatory prose excluded as early evidence. Shared verse transmission is not an independent whole-discourse witness."
     },
     {
       "type": "full",
@@ -10944,7 +11060,8 @@
           "dn14#3.28.6"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 35: DN14:3.28.1–15 and pinned t213.28#vgns28.1 (cc09fb695a1a4794fe9f263f2090f3907b7a378d). T IV 792a18–19. Shared verse transmission is not an independent whole-discourse witness."
     },
     {
       "type": "full",
@@ -10963,7 +11080,8 @@
           "dn14#3.28.6"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 35: DN14:3.28.1–15 and pinned uv-kg28#vuv618 (d505099b041084bfa09e2d6c6df5c7accdefeaa3). Tibetan Udānavarga 28.1: raṅ gi sems ni yoṅs su gdul, thoroughly tame one's own mind; compare purification vocabulary elsewhere. Shared verse transmission is not an independent whole-discourse witness."
     },
     {
       "type": "full",
@@ -10982,7 +11100,8 @@
           "dn14#3.28.6"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 35: DN14:3.28.1–15 and pinned uv28#uv28.1 (8c66f85b8ed73112ea321705635e63754fb28d98). Sanskrit Udānavarga 28.1, svacittaparyavadanam, purification of one's own mind. Shared verse transmission is not an independent whole-discourse witness."
     },
     {
       "type": "full",
@@ -11441,7 +11560,7 @@
         ]
       ],
       "status": "open",
-      "note": "Fukita 2003 critical printed edition pp.146–151, 173, 177–180: SHT399, SHT685, SHT2033 and Hoernle 149/Add.62 targeted passages checked in printed transcription, no photo reading. SHT768 V (side116), SHT603/593 and SHT604 identified as misattributed at p.180. SHT399 is also a base component; SHT652 and g3 in recension II. Remaining components open; catalogue enumeration is not independent witness count."
+      "note": "Fukita 2003 critical printed edition pp.146–151, 173, 177–180: SHT399, SHT685, SHT2033 and Hoernle 149/Add.62 targeted passages checked in printed transcription, no photo reading. SHT768 V (side116), SHT603/593 and SHT604 identified as misattributed at p.180. SHT399 is also a base component; SHT652 and g3 in recension II. Remaining components open; catalogue enumeration is not independent witness count. Pass 35: Fukita list pp.172–181 consulted; SHT VIII p.169 reidentifies IV165.41 (A=V, B=R) at MAV6c.1–7d.1; VIII p.209 corrects VI1592 (Sg133), MAV11.25–30, recto Sanskrit, reverse Uyghur Brāhmī date formulae; not a second Uyghur canonical witness. SHT IX p.393 joins SHT399.3 with MAV Hs21/22 (6b.1–10); other fragments with number 399 belong to MPS. Full remaining catalogue components not yet directly compared."
     },
     {
       "type": "full",
@@ -11521,7 +11640,7 @@
         ]
       ],
       "status": "open",
-      "note": "SI 1837 verso (Kr IV/298), catalogue p.1 entry 0002; DĀ1 T I 5a22–6b07. Earlier prince/ageing, not first teaching. Shōgaito 1998 pp.374–378. Original text/facsimile not inspected; open."
+      "note": "SI 1837 verso (Kr IV/298), catalogue p.1 entry 0002; DĀ1 T I 5a22–6b07. Earlier prince/ageing, not first teaching. Shōgaito 1998 pp.374–378. Original text/facsimile not inspected; open. Pass 35 search located catalogue description and bibliographic reference again, not the original Shōgaito 1998 pp.374–378 transcription; remains open."
     },
     {
       "type": "full",
@@ -12720,7 +12839,8 @@
           "dn16"
         ]
       ],
-      "status": "open"
+      "status": "open",
+      "note": "Pass 35 partial printed-edition inspection: SHT IX p.394 identifies 399.5 as MPS 34.29–37 (leaf 215) and 399.6 as MPS 47.12–17 (leaf 238 V5–6/R1–2, procession/litter and Malla women/girls; compare DN16:6.12–16). IX p.393 identifies 399.3 as MAV, not MPS. Other components and joins remain open. No whole discourse/photographic collation."
     },
     {
       "type": "full",
