@@ -2,11 +2,11 @@
   "schema": 1,
   "collection": "sn12",
   "date": "2027-01-01",
-  "status": "inventoried_opening_family_review_in_progress",
+  "status": "inventoried_second_family_review_in_progress",
   "received_source": {
     "repository": "suttacentral/bilara-data",
     "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
-    "scope": "75 received files representing 213 numbered locators in this edition, including three range files. 10 newly read + 1 previously verified. Do not count individual range members as independently read texts."
+    "scope": "75 received files representing 213 numbered locators, including three range files. 20 newly read + 1 previously verified. Do not count individual range members as independently read texts."
   },
   "received_units": [
     {
@@ -93,61 +93,81 @@
       "id": "sn12.11",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.11_root-pli-ms.json",
       "blob": "f1b367ae9919668aa8d49a7b4ab5f4887b63cea7",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_second_pass",
+      "segments": 32,
+      "note": "Four nutriments; craving conditions them; backward causal chain to ignorance."
     },
     {
       "id": "sn12.12",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.12_root-pli-ms.json",
       "blob": "c8bbbc04a45027a34f68c13a1d896682ac861eb9",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_second_pass",
+      "segments": 70,
+      "note": "Rejects questions framed as who feeds, contacts, feels, craves or clings; replaces them with questions about conditional relations; consciousness as nutriment for future renewed existence."
     },
     {
       "id": "sn12.13",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.13_root-pli-ms.json",
       "blob": "57847e75f6b744e418f96c41e47ae16fe36c9461",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_second_pass",
+      "segments": 29,
+      "note": "Fourfold understanding of each condition, its origin, cessation and the path to cessation; through formations."
     },
     {
       "id": "sn12.14",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.14_root-pli-ms.json",
       "blob": "3fba9904e1f9997d0546aef6ea409467dce1fa0e",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_second_pass",
+      "segments": 33,
+      "note": "Fourfold understanding of conditions through six sense bases."
     },
     {
       "id": "sn12.15",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.15_root-pli-ms.json",
       "blob": "f62b192efa378ad4d2ef11b4d24d6e1a493efaee",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_second_pass",
+      "segments": 24,
+      "note": "Avoids existence/nonexistence extremes; direct knowledge of arising and cessation of suffering, without taking a stand on self."
     },
     {
       "id": "sn12.16",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.16_root-pli-ms.json",
       "blob": "04c790973dc4f7ac86afcf4a58c4d6ff50fd6bce",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_second_pass",
+      "segments": 24,
+      "note": "Teaching, practising and liberation here and now distinguished through disenchantment, dispassion and cessation of conditions."
     },
     {
       "id": "sn12.17",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.17_root-pli-ms.json",
       "blob": "dd8349b77eeaef407b0a2023b575c12b04376c81",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_second_pass",
+      "segments": 68,
+      "note": "Rejects self-made, other-made, both and causeless suffering; distinguishes same/different agent and experiencer; Kassapa ordains and becomes arahant."
     },
     {
       "id": "sn12.18",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.18_root-pli-ms.json",
       "blob": "5b3a6828bb47d90f25ec9e4ff55808063afd110a",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_second_pass",
+      "segments": 46,
+      "note": "Same inquiry about pleasure and pain; Timbaruka takes lay refuge."
     },
     {
       "id": "sn12.19",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.19_root-pli-ms.json",
       "blob": "fc25baca26bdb24f2b0880d6df72d3bde22040c9",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_second_pass",
+      "segments": 27,
+      "note": "Both fool and wise experience feeling with a body conditioned by ignorance and craving; wise has abandoned these conditions and no new body follows death."
     },
     {
       "id": "sn12.20",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.20_root-pli-ms.json",
       "blob": "c525e8d72917d8a63411d4dd5231f85d986aa5d3",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_second_pass",
+      "segments": 64,
+      "note": "Distinguishes stable conditional relation from impermanent conditioned phenomena; direct understanding removes speculation about self in past, future or present."
     },
     {
       "id": "sn12.21",
@@ -1494,7 +1514,9 @@
       "relation": "full",
       "to": "sn12.11",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea29/ea29.3.html",
+      "alignment": "Negative scope check: discourse on four kinds of Brahmā merit, not the four nutriments; grouped catalogue relation retained without positive alignment. Four kinds of nourishment with elaborations, including sensory experiences, thought and consciousness; addresses ongoing wandering and abandonment, not same causal sequence."
     },
     {
       "from": "ea38.4",
@@ -1545,7 +1567,8 @@
       "relation": "mentions",
       "to": "sn12.15#2.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "later_reception_not_read",
+      "alignment": "Later Abhidhamma mention, retained as reception metadata, not consulted or used as primary evidence."
     },
     {
       "from": "kv1.6#98.1-#100.1",
@@ -1580,7 +1603,8 @@
       "relation": "mentions",
       "to": "sn12.20#2.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "later_reception_not_read",
+      "alignment": "Later Abhidhamma mention, retained as reception metadata, not consulted or used as primary evidence."
     },
     {
       "from": "kv8.9#38.1",
@@ -1729,7 +1753,9 @@
       "relation": "resembling",
       "to": "sn12.15",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa262.html",
+      "alignment": "Channa's difficulty despite knowing impermanence/non-self; Kaccāna teaching cited; Dhamma eye explicitly reported."
     },
     {
       "from": "sa283",
@@ -1822,14 +1848,18 @@
       "relation": "full",
       "to": "sn12.19",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa294.html",
+      "alignment": "Both fool and wise have body with consciousness and experience feeling; ending ignorance/craving prevents another body."
     },
     {
       "from": "sa296",
       "relation": "full",
       "to": "sn12.20",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa296.html",
+      "alignment": "Conditionality holds irrespective of Buddhas; lists conditioned phenomena but lacks separate impermanence predicate per link; removes self speculation and views."
     },
     {
       "from": "sa297",
@@ -1859,21 +1889,27 @@
       "relation": "full",
       "to": "sn12.15",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa301.html",
+      "alignment": "Both extremes, no self-appropriation, suffering arising and ceasing; final liberation of Kaccāna explicit, unlike Pāli."
     },
     {
       "from": "sa302",
       "relation": "full",
       "to": "sn12.17",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa302.html",
+      "alignment": "Kassapa rejects four causal alternatives; same/different feeling and experiencer; gains Dhamma eye, lay refuge, killed by cow, final attainment reported."
     },
     {
       "from": "sa303",
       "relation": "full",
       "to": "sn12.18",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa303.html",
+      "alignment": "Pleasure/pain question with abbreviation by reference to Kassapa and final declaration; not independent full narrative."
     },
     {
       "from": "sa343",
@@ -1924,14 +1960,18 @@
       "relation": "full",
       "to": "sn12.14",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa352.html",
+      "alignment": "Fourfold understanding through six senses; adds final liberation formula."
     },
     {
       "from": "sa353",
       "relation": "full",
       "to": "sn12.13",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa353.html",
+      "alignment": "Fourfold understanding; six sense bases as prerequisite for knowing downstream links through aging/death; scope differs from Pāli."
     },
     {
       "from": "sa354",
@@ -2008,7 +2048,9 @@
       "relation": "full",
       "to": "sn12.16",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa363.html",
+      "alignment": "Teaching for disenchantment/dispassion/cessation; through formations. Practice for disenchantment/dispassion/cessation; through formations. Liberation here and now; aging/death and ending influxes; separate discourse."
     },
     {
       "from": "sa366",
@@ -2038,14 +2080,18 @@
       "relation": "full",
       "to": "sn12.11",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa371.html",
+      "alignment": "Four nutriments and future birth; chain reaches six sense bases, not ignorance; cessation likewise."
     },
     {
       "from": "sa372",
       "relation": "full",
       "to": "sn12.12",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa372.html",
+      "alignment": "Conditional questions replace agent questions; includes who becomes; consciousness feeding future becoming and six senses; cessation sequence."
     },
     {
       "from": "sa373",
@@ -2175,7 +2221,9 @@
       "relation": "resembling",
       "to": "sn12.19",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf161.html",
+      "alignment": "Body with consciousness and shared experience of feeling; wise abandons ignorance/craving, no further body after death."
     },
     {
       "from": "sf162",
@@ -2189,7 +2237,9 @@
       "relation": "resembling",
       "to": "sn12.20",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf163.html",
+      "alignment": "Conditionality independent of Buddhas; lists conditioned phenomena; no separate impermanence predicate per link; removes self/being/life and auspicious views."
     },
     {
       "from": "sf164",
@@ -2219,21 +2269,27 @@
       "relation": "resembling",
       "to": "sn12.15",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf168.html",
+      "alignment": "Both extremes, independent knowledge and no self-appropriation; explicit liberation of Kaccāna; composite edited text, no apparatus collation."
     },
     {
       "from": "sf169",
       "relation": "resembling",
       "to": "sn12.17",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf169.html",
+      "alignment": "Kassapa episode: same/different feeling and experiencer, also both and no condition; Dhamma eye, refuge, death by cow, supreme declaration; no explicit eternalism/annihilationism labels."
     },
     {
       "from": "sf170",
       "relation": "resembling",
       "to": "sn12.18",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf170.html",
+      "alignment": "Two lines refer to preceding Kassapa discourse, with pleasure/pain distinction; remainder not independently preserved."
     },
     {
       "from": "sf171",
@@ -2263,42 +2319,50 @@
       "relation": "resembling",
       "to": "sn12.11",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "bibliographic_only_source_unavailable",
+      "alignment": "SF254 and SF255 are two publications of the same Turfan fragment M476 (Waldschmidt 1956a and revised 1956b translation); original text not obtained."
     },
     {
       "from": "sf254",
       "relation": "resembling",
       "to": "sn12.4-9",
       "level": "group",
-      "witness_context": "bibliographic_only_source_unavailable"
+      "witness_context": "bibliographic_only_source_unavailable",
+      "alignment": "SF254 and SF255 are two publications of the same Turfan fragment M476 (Waldschmidt 1956a and revised 1956b translation); original text not obtained."
     },
     {
       "from": "sf255",
       "relation": "resembling",
       "to": "sn12.11",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "bibliographic_only_source_unavailable",
+      "alignment": "SF254 and SF255 are two publications of the same Turfan fragment M476 (Waldschmidt 1956a and revised 1956b translation); original text not obtained."
     },
     {
       "from": "sf255",
       "relation": "resembling",
       "to": "sn12.4-9",
       "level": "group",
-      "witness_context": "bibliographic_only_source_unavailable"
+      "witness_context": "bibliographic_only_source_unavailable",
+      "alignment": "SF254 and SF255 are two publications of the same Turfan fragment M476 (Waldschmidt 1956a and revised 1956b translation); original text not obtained."
     },
     {
       "from": "sf256",
       "relation": "resembling",
       "to": "sn12.1-2",
       "level": "group",
-      "witness_context": "bibliographic_only_source_unavailable"
+      "witness_context": "edition_located_partial_context_alignment_pending",
+      "alignment": "Waldschmidt 1957, pp. 372–401, original scan located; pp. 372, 380, 382, 396 inspected, exact catalogue alignments still pending.",
+      "review_source": "https://opendata.uni-halle.de/handle/1981185920/113159"
     },
     {
       "from": "sf256",
       "relation": "resembling",
       "to": "sn12.57",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "edition_located_partial_context_alignment_pending",
+      "alignment": "Waldschmidt 1957, pp. 372–401, original scan located; pp. 372, 380, 382, 396 inspected, exact catalogue alignments still pending.",
+      "review_source": "https://opendata.uni-halle.de/handle/1981185920/113159"
     },
     {
       "from": "sf257",
@@ -2433,7 +2497,9 @@
       "relation": "resembling",
       "to": "sf256",
       "level": "group",
-      "witness_context": "bibliographic_only_source_unavailable"
+      "witness_context": "edition_located_partial_context_alignment_pending",
+      "alignment": "Waldschmidt 1957, pp. 372–401, original scan located; pp. 372, 380, 382, 396 inspected, exact catalogue alignments still pending.",
+      "review_source": "https://opendata.uni-halle.de/handle/1981185920/113159"
     },
     {
       "from": "sn12.10",
@@ -2467,168 +2533,212 @@
       "relation": "full",
       "to": "ea29.3-4",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea29/ea29.3.html",
+      "alignment": "Negative scope check: discourse on four kinds of Brahmā merit, not the four nutriments; grouped catalogue relation retained without positive alignment. Four kinds of nourishment with elaborations, including sensory experiences, thought and consciousness; addresses ongoing wandering and abandonment, not same causal sequence."
     },
     {
       "from": "sn12.11",
       "relation": "full",
       "to": "sa371",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa371.html",
+      "alignment": "Four nutriments and future birth; chain reaches six sense bases, not ignorance; cessation likewise."
     },
     {
       "from": "sn12.11",
       "relation": "resembling",
       "to": "sf254",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "bibliographic_only_source_unavailable",
+      "alignment": "SF254 and SF255 are two publications of the same Turfan fragment M476 (Waldschmidt 1956a and revised 1956b translation); original text not obtained."
     },
     {
       "from": "sn12.11",
       "relation": "resembling",
       "to": "sf255",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "bibliographic_only_source_unavailable",
+      "alignment": "SF254 and SF255 are two publications of the same Turfan fragment M476 (Waldschmidt 1956a and revised 1956b translation); original text not obtained."
     },
     {
       "from": "sn12.12",
       "relation": "full",
       "to": "sa372",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa372.html",
+      "alignment": "Conditional questions replace agent questions; includes who becomes; consciousness feeding future becoming and six senses; cessation sequence."
     },
     {
       "from": "sn12.13",
       "relation": "full",
       "to": "sa353",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa353.html",
+      "alignment": "Fourfold understanding; six sense bases as prerequisite for knowing downstream links through aging/death; scope differs from Pāli."
     },
     {
       "from": "sn12.14",
       "relation": "full",
       "to": "sa352",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa352.html",
+      "alignment": "Fourfold understanding through six senses; adds final liberation formula."
     },
     {
       "from": "sn12.15",
       "relation": "full",
       "to": "sa301",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa301.html",
+      "alignment": "Both extremes, no self-appropriation, suffering arising and ceasing; final liberation of Kaccāna explicit, unlike Pāli."
     },
     {
       "from": "sn12.15",
       "relation": "resembling",
       "to": "sa262",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa262.html",
+      "alignment": "Channa's difficulty despite knowing impermanence/non-self; Kaccāna teaching cited; Dhamma eye explicitly reported."
     },
     {
       "from": "sn12.15",
       "relation": "resembling",
       "to": "sf168",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf168.html",
+      "alignment": "Both extremes, independent knowledge and no self-appropriation; explicit liberation of Kaccāna; composite edited text, no apparatus collation."
     },
     {
       "from": "sn12.15",
       "relation": "resembling",
       "to": "sn22.90",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn22/sn22.90_root-pli-ms.json",
+      "alignment": "Channa knows impermanence/non-self verbally but disturbed by question of self; Kaccāna teaching leads to understanding; fruit not named explicitly."
     },
     {
       "from": "sn12.15#2.1",
       "relation": "mentions",
       "to": "kv1.1#341.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "later_reception_not_read",
+      "alignment": "Later Abhidhamma mention, retained as reception metadata, not consulted or used as primary evidence."
     },
     {
       "from": "sn12.16",
       "relation": "full",
       "to": "sa363-365",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa363.html",
+      "alignment": "Teaching for disenchantment/dispassion/cessation; through formations. Practice for disenchantment/dispassion/cessation; through formations. Liberation here and now; aging/death and ending influxes; separate discourse."
     },
     {
       "from": "sn12.16#2.1-#3.1",
       "relation": "full",
       "to": "sn35.155#2.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn35/sn35.155_root-pli-ms.json",
+      "alignment": "Three functions applied to sense bases; passage correspondence, not same entire discourse."
     },
     {
       "from": "sn12.17",
       "relation": "full",
       "to": "sa302",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa302.html",
+      "alignment": "Kassapa rejects four causal alternatives; same/different feeling and experiencer; gains Dhamma eye, lay refuge, killed by cow, final attainment reported."
     },
     {
       "from": "sn12.17",
       "relation": "full",
       "to": "t499",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/lzh-ssnp/t499.html",
+      "alignment": "Closely matching Chinese Kassapa account; do not count as independent attestation without transmission study."
     },
     {
       "from": "sn12.17",
       "relation": "resembling",
       "to": "sf169",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf169.html",
+      "alignment": "Kassapa episode: same/different feeling and experiencer, also both and no condition; Dhamma eye, refuge, death by cow, supreme declaration; no explicit eternalism/annihilationism labels."
     },
     {
       "from": "sn12.18",
       "relation": "full",
       "to": "sa303",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa303.html",
+      "alignment": "Pleasure/pain question with abbreviation by reference to Kassapa and final declaration; not independent full narrative."
     },
     {
       "from": "sn12.18",
       "relation": "resembling",
       "to": "sf170",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf170.html",
+      "alignment": "Two lines refer to preceding Kassapa discourse, with pleasure/pain distinction; remainder not independently preserved."
     },
     {
       "from": "sn12.19",
       "relation": "full",
       "to": "sa294",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa294.html",
+      "alignment": "Both fool and wise have body with consciousness and experience feeling; ending ignorance/craving prevents another body."
     },
     {
       "from": "sn12.19",
       "relation": "resembling",
       "to": "sf161",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf161.html",
+      "alignment": "Body with consciousness and shared experience of feeling; wise abandons ignorance/craving, no further body after death."
     },
     {
       "from": "sn12.20",
       "relation": "full",
       "to": "sa296",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa296.html",
+      "alignment": "Conditionality holds irrespective of Buddhas; lists conditioned phenomena but lacks separate impermanence predicate per link; removes self speculation and views."
     },
     {
       "from": "sn12.20",
       "relation": "resembling",
       "to": "sf163",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf163.html",
+      "alignment": "Conditionality independent of Buddhas; lists conditioned phenomena; no separate impermanence predicate per link; removes self/being/life and auspicious views."
     },
     {
       "from": "sn12.20#2.1",
       "relation": "mentions",
       "to": "kv6.2#3.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "later_reception_not_read",
+      "alignment": "Later Abhidhamma mention, retained as reception metadata, not consulted or used as primary evidence."
     },
     {
       "from": "sn12.21",
@@ -3038,14 +3148,16 @@
       "relation": "resembling",
       "to": "sf254",
       "level": "group",
-      "witness_context": "bibliographic_only_source_unavailable"
+      "witness_context": "bibliographic_only_source_unavailable",
+      "alignment": "SF254 and SF255 are two publications of the same Turfan fragment M476 (Waldschmidt 1956a and revised 1956b translation); original text not obtained."
     },
     {
       "from": "sn12.4-9",
       "relation": "resembling",
       "to": "sf255",
       "level": "group",
-      "witness_context": "bibliographic_only_source_unavailable"
+      "witness_context": "bibliographic_only_source_unavailable",
+      "alignment": "SF254 and SF255 are two publications of the same Turfan fragment M476 (Waldschmidt 1956a and revised 1956b translation); original text not obtained."
     },
     {
       "from": "sn12.40",
@@ -3227,7 +3339,9 @@
       "relation": "resembling",
       "to": "sf256",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "edition_located_partial_context_alignment_pending",
+      "alignment": "Waldschmidt 1957, pp. 372–401, original scan located; pp. 372, 380, 382, 396 inspected, exact catalogue alignments still pending.",
+      "review_source": "https://opendata.uni-halle.de/handle/1981185920/113159"
     },
     {
       "from": "sn12.57",
@@ -3579,7 +3693,9 @@
       "relation": "resembling",
       "to": "sn12.15",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn22/sn22.90_root-pli-ms.json",
+      "alignment": "Channa knows impermanence/non-self verbally but disturbed by question of self; Kaccāna teaching leads to understanding; fruit not named explicitly."
     },
     {
       "from": "sn35.106",
@@ -3607,7 +3723,9 @@
       "relation": "full",
       "to": "sn12.16#2.1-#3.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn35/sn35.155_root-pli-ms.json",
+      "alignment": "Three functions applied to sense bases; passage correspondence, not same entire discourse."
     },
     {
       "from": "sn55.28",
@@ -3672,7 +3790,9 @@
       "relation": "full",
       "to": "sn12.17",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_second_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/lzh-ssnp/t499.html",
+      "alignment": "Closely matching Chinese Kassapa account; do not count as independent attestation without transmission study."
     },
     {
       "from": "t713",
@@ -3847,12 +3967,220 @@
       "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa351.html",
       "note": "Pāli spells out dependent arising and cessation chain, questions five grounds of belief/reflective acceptance vs personal knowledge. Chinese abbreviates intermediate links, retains knowledge of cessation of becoming, denial of final arahantship and well analogy. Neither specifies a numbered attainment or the respondent's noble fruit. Pāli diṭṭhinijjhānakkhanti is epistemic reflection, not an attainment.",
       "reused_from": "_maintainers/jhana/parallel-inventory-20261227/review-sn12-14-16-20261230.json"
+    },
+    {
+      "pali": "sn12.11",
+      "witness": "sa371",
+      "scope": "received original-text body",
+      "blob": "59151bfda3267ac22200342426d009c4edb69359",
+      "path": "html_text/lzh/sutta/sa/sa301-400/sa371.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa371.html",
+      "note": "Four nutriments and future birth; chain reaches six sense bases, not ignorance; cessation likewise."
+    },
+    {
+      "pali": "sn12.11",
+      "witness": "ea29.3",
+      "scope": "whole discourse, negative scope check",
+      "blob": "688f36e3620fc4da04fd784c4ba1d1b9b68c9a4c",
+      "path": "html_text/lzh/sutta/ea/ea29/ea29.3.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea29/ea29.3.html",
+      "note": "Negative scope check: discourse on four kinds of Brahmā merit, not the four nutriments; grouped catalogue relation retained without positive alignment."
+    },
+    {
+      "pali": "sn12.11",
+      "witness": "ea29.4",
+      "scope": "received original-text body",
+      "blob": "e17e04f0b3949ac86995294763c9784bca26b91c",
+      "path": "html_text/lzh/sutta/ea/ea29/ea29.4.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea29/ea29.4.html",
+      "note": "Four kinds of nourishment with elaborations, including sensory experiences, thought and consciousness; addresses ongoing wandering and abandonment, not same causal sequence."
+    },
+    {
+      "pali": "sn12.12",
+      "witness": "sa372",
+      "scope": "received original-text body",
+      "blob": "1037f6c545c32493a1a94f514c16861885b5c52f",
+      "path": "html_text/lzh/sutta/sa/sa301-400/sa372.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa372.html",
+      "note": "Conditional questions replace agent questions; includes who becomes; consciousness feeding future becoming and six senses; cessation sequence."
+    },
+    {
+      "pali": "sn12.13",
+      "witness": "sa353",
+      "scope": "received original-text body",
+      "blob": "bebb6dfe73efe8037b016377f16875e644f8d834",
+      "path": "html_text/lzh/sutta/sa/sa301-400/sa353.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa353.html",
+      "note": "Fourfold understanding; six sense bases as prerequisite for knowing downstream links through aging/death; scope differs from Pāli."
+    },
+    {
+      "pali": "sn12.14",
+      "witness": "sa352",
+      "scope": "received original-text body",
+      "blob": "0fb77137cb5c4556f2f8af65f4e46bd615dff6fc",
+      "path": "html_text/lzh/sutta/sa/sa301-400/sa352.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa352.html",
+      "note": "Fourfold understanding through six senses; adds final liberation formula."
+    },
+    {
+      "pali": "sn12.15",
+      "witness": "sa301",
+      "scope": "received original-text body",
+      "blob": "e1dd964520430e38d3c759bd221ab549a5b55b4b",
+      "path": "html_text/lzh/sutta/sa/sa301-400/sa301.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa301.html",
+      "note": "Both extremes, no self-appropriation, suffering arising and ceasing; final liberation of Kaccāna explicit, unlike Pāli."
+    },
+    {
+      "pali": "sn12.15",
+      "witness": "sf168",
+      "scope": "received original-text body",
+      "blob": "ca990a8f86d84de3db8328b5bdbf37d8ef659324",
+      "path": "html_text/san/sutta/sf/sf168.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf168.html",
+      "note": "Both extremes, independent knowledge and no self-appropriation; explicit liberation of Kaccāna; composite edited text, no apparatus collation."
+    },
+    {
+      "pali": "sn12.15",
+      "witness": "sn22.90",
+      "scope": "received original-text body",
+      "blob": "bf49cc2a6c9e803597b84ccd410576a0d0512e75",
+      "path": "root/pli/ms/sutta/sn/sn22/sn22.90_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn22/sn22.90_root-pli-ms.json",
+      "note": "Channa knows impermanence/non-self verbally but disturbed by question of self; Kaccāna teaching leads to understanding; fruit not named explicitly."
+    },
+    {
+      "pali": "sn12.15",
+      "witness": "sa262",
+      "scope": "received original-text body",
+      "blob": "0bb1469c1bc3e75582cd1155272391f47dda2afb",
+      "path": "html_text/lzh/sutta/sa/sa201-300/sa262.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa262.html",
+      "note": "Channa's difficulty despite knowing impermanence/non-self; Kaccāna teaching cited; Dhamma eye explicitly reported."
+    },
+    {
+      "pali": "sn12.16",
+      "witness": "sa363",
+      "scope": "received original-text body",
+      "blob": "54817684c8e3fd5e63ce7ad35ab7548dea6cd180",
+      "path": "html_text/lzh/sutta/sa/sa301-400/sa363.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa363.html",
+      "note": "Teaching for disenchantment/dispassion/cessation; through formations."
+    },
+    {
+      "pali": "sn12.16",
+      "witness": "sa364",
+      "scope": "received original-text body",
+      "blob": "168c4b34620b346ea4ddcfa639f0f20daef5baeb",
+      "path": "html_text/lzh/sutta/sa/sa301-400/sa364.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa364.html",
+      "note": "Practice for disenchantment/dispassion/cessation; through formations."
+    },
+    {
+      "pali": "sn12.16",
+      "witness": "sa365",
+      "scope": "received original-text body",
+      "blob": "39571f18276c1a883f697c150f4f57a199ba1fca",
+      "path": "html_text/lzh/sutta/sa/sa301-400/sa365.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa365.html",
+      "note": "Liberation here and now; aging/death and ending influxes; separate discourse."
+    },
+    {
+      "pali": "sn12.16",
+      "witness": "sn35.155",
+      "scope": "passage 2.1 and discourse context",
+      "blob": "75abbbfbd9c757b5c31d0e572ffdf50c27104882",
+      "path": "root/pli/ms/sutta/sn/sn35/sn35.155_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn35/sn35.155_root-pli-ms.json",
+      "note": "Three functions applied to sense bases; passage correspondence, not same entire discourse."
+    },
+    {
+      "pali": "sn12.17",
+      "witness": "sa302",
+      "scope": "received original-text body",
+      "blob": "a8b90b4f4e2ec312faa16e6b467f174d9c4b02c1",
+      "path": "html_text/lzh/sutta/sa/sa301-400/sa302.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa302.html",
+      "note": "Kassapa rejects four causal alternatives; same/different feeling and experiencer; gains Dhamma eye, lay refuge, killed by cow, final attainment reported."
+    },
+    {
+      "pali": "sn12.17",
+      "witness": "t499",
+      "scope": "received original-text body",
+      "blob": "36d87ff2485fd49d3c5b7f601d6c059742f0d5cf",
+      "path": "html_text/lzh/sutta/lzh-ssnp/t499.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/lzh-ssnp/t499.html",
+      "note": "Closely matching Chinese Kassapa account; do not count as independent attestation without transmission study."
+    },
+    {
+      "pali": "sn12.17",
+      "witness": "sf169",
+      "scope": "received original-text body",
+      "blob": "35a91ffb764ac5315046e8aed5aabe9d86c4c569",
+      "path": "html_text/san/sutta/sf/sf169.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf169.html",
+      "note": "Kassapa episode: same/different feeling and experiencer, also both and no condition; Dhamma eye, refuge, death by cow, supreme declaration; no explicit eternalism/annihilationism labels."
+    },
+    {
+      "pali": "sn12.18",
+      "witness": "sa303",
+      "scope": "received original-text body",
+      "blob": "48e95e54a9ef1646292f535c8641067b06273102",
+      "path": "html_text/lzh/sutta/sa/sa301-400/sa303.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa303.html",
+      "note": "Pleasure/pain question with abbreviation by reference to Kassapa and final declaration; not independent full narrative."
+    },
+    {
+      "pali": "sn12.18",
+      "witness": "sf170",
+      "scope": "received original-text body",
+      "blob": "be98c7c2d483d30a710d9c52596a9d9cff7edacf",
+      "path": "html_text/san/sutta/sf/sf170.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf170.html",
+      "note": "Two lines refer to preceding Kassapa discourse, with pleasure/pain distinction; remainder not independently preserved."
+    },
+    {
+      "pali": "sn12.19",
+      "witness": "sa294",
+      "scope": "received original-text body",
+      "blob": "ace7650d30592ab52bf99aa0d2b507ad665f2860",
+      "path": "html_text/lzh/sutta/sa/sa201-300/sa294.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa294.html",
+      "note": "Both fool and wise have body with consciousness and experience feeling; ending ignorance/craving prevents another body."
+    },
+    {
+      "pali": "sn12.19",
+      "witness": "sf161",
+      "scope": "received original-text body",
+      "blob": "cb2047122de0d2b7e9683cabd3b20da03042e06a",
+      "path": "html_text/san/sutta/sf/sf161.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf161.html",
+      "note": "Body with consciousness and shared experience of feeling; wise abandons ignorance/craving, no further body after death."
+    },
+    {
+      "pali": "sn12.20",
+      "witness": "sa296",
+      "scope": "received original-text body",
+      "blob": "bb2835fa71a605de876d3ad1a40f755e5dd1da00",
+      "path": "html_text/lzh/sutta/sa/sa201-300/sa296.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa296.html",
+      "note": "Conditionality holds irrespective of Buddhas; lists conditioned phenomena but lacks separate impermanence predicate per link; removes self speculation and views."
+    },
+    {
+      "pali": "sn12.20",
+      "witness": "sf163",
+      "scope": "received original-text body",
+      "blob": "7bf143976597c0a7d878405f71ac5bdb120239d8",
+      "path": "html_text/san/sutta/sf/sf163.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf163.html",
+      "note": "Conditionality independent of Buddhas; lists conditioned phenomena; no separate impermanence predicate per link; removes self/being/life and auspicious views."
     }
   ],
   "gaps": [
-    "64 received files not yet reviewed in this register; 296 catalogue directions unreviewed and 6 bibliographic-only directions. Legacy index, apparatus, non-Pāli editions and independent discovery remain open."
+    "54 received files not yet reviewed; 246 catalogue directions unreviewed; 8 directions for SF254/255 unavailable and 4 for SF256 exact alignment pending; 4 later reception directions not read. Legacy index, apparatus, non-Pāli editions and independent discovery remain open."
   ],
   "source_gaps": [
-    "SF254, SF255, SF256 absent from pinned primary corpus catalogue and direct file paths return 404. Original editions still to identify and consult; no negative textual inference."
+    "SF254 and SF255: same Turfan fragment M476; Waldschmidt 1956a, Nachrichten Göttingen 1956/3 pp. 45–53; 1956b Adyar Library Bulletin 20 pp. 213–228 revised translation, not independent. Original not obtained; SLUB Dresden shelf Z.8.692-1956,3 has on-site/copy access. No inference from absence.",
+    "SF256: Waldschmidt 1957 original article pp. 372–401 located at https://opendata.uni-halle.de/handle/1981185920/113159 (DOI 10.25673/111205). Printed pp. 372 (S474 folios), 380 (Sūtra 21 abbreviation), 382 (tree simile and fragment 401), 396 (Sūtra 3, pre-awakening inquiry) inspected. Exact SN12.1–2 and SN12.57 alignment not yet collated; preserve edition identity and do not claim independent witness or complete reading."
   ]
 }
