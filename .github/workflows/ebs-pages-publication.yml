@@ -1,5 +1,6 @@
 name: EBS Pages publication
 
+
 # One active publisher. Pending requests may be coalesced, but an active
 # deployment must never be cancelled merely because another study is committed.
 on:
@@ -9,14 +10,17 @@ on:
   schedule:
     - cron: '7,22,37,52 * * * *'
 
+
 permissions:
   contents: read
   pages: write
   id-token: write
 
+
 concurrency:
   group: ebs-pages-publisher
   cancel-in-progress: false
+
 
 jobs:
   publish:
@@ -62,13 +66,20 @@ jobs:
           fi
       - uses: actions/configure-pages@v5
         if: steps.revision.outputs.needed == 'true'
+      - name: Record exact source revision before Jekyll build
+        if: steps.revision.outputs.needed == 'true'
+        env:
+          COMMIT: ${{ steps.revision.outputs.commit }}
+        run: |
+          set -euo pipefail
+          jq -n --arg commit "$COMMIT" --arg run "$GITHUB_RUN_ID" --arg built_at "$(date -u +%FT%TZ)"             '{commit:$commit, workflow_run:$run, built_at:$built_at}' > ebs-publication.json
       - name: Build using the GitHub Pages Jekyll renderer
         uses: actions/jekyll-build-pages@v1
         if: steps.revision.outputs.needed == 'true'
         with:
           source: ./
           destination: ./_site
-      - name: Validate artifact and record exact source revision
+      - name: Validate artifact and embedded revision
         if: steps.revision.outputs.needed == 'true'
         env:
           COMMIT: ${{ steps.revision.outputs.commit }}
@@ -76,7 +87,7 @@ jobs:
           set -euo pipefail
           test -s _site/index.html
           test -d _site/assets
-          jq -n --arg commit "$COMMIT" --arg run "$GITHUB_RUN_ID" --arg built_at "$(date -u +%FT%TZ)"             '{commit:$commit, workflow_run:$run, built_at:$built_at}' > _site/ebs-publication.json
+          jq -e --arg commit "$COMMIT" '.commit == $commit' _site/ebs-publication.json >/dev/null
       - uses: actions/upload-pages-artifact@v4
         if: steps.revision.outputs.needed == 'true'
         with:
