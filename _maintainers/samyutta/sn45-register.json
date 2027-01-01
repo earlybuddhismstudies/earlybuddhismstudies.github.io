@@ -2,11 +2,11 @@
   "schema": "ebs-samyutta-register-v1",
   "collection": "sn45",
   "date": "2027-01-01",
-  "status": "all_received_contexts_and_directed_relations_reviewed_apparatus_open",
+  "status": "bounded_received_catalogue_and_pali_apparatus_review_complete_source_gaps_open",
   "received_source": {
     "repository": "suttacentral/bilara-data",
     "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
-    "scope": "Complete root directory listing; 114 received units, 17 grouped ranges, 180 numbered locators; three original bodies read, 111 not yet read."
+    "scope": "Complete root directory listing; all 114 received units, including 17 grouped ranges, covering 180 numbered locators reviewed; preserve abbreviated received wording."
   },
   "received_units": [
     {
@@ -2258,7 +2258,7 @@
   },
   "gaps": [
     "All 252 directed relationships have dispositions, including four Arv7 mismatches and four Iti14/T765.1 mismatch rows; no silent substitution. SF100 printed text checked; no manuscript photograph.",
-    "All 114 received Pāli units/180 locators reviewed; received Pāli apparatus, non-Pāli editions and apparatus, independent lexical/semantic search not exhausted. Q966 alternate edition not read. Legacy transitive resemblance leads remain separate; not treated as new direct edges.",
+    "All 114 Pāli units/180 locators, 252 directed relation rows, 34 received variant files and 44 nonempty segment entries reviewed; non-Pāli apparatus and independent lexical/semantic search not exhausted. Q966 alternate edition not read. SHT43 exact editions remain separate Sigāla family leads, bibliographic and excerpt check only.",
     "Legacy mentions ne37 and pli-tv-pvr7 bounded contexts now read, not independent early witnesses. Avadānaśataka 37 remains a later-carrier literature lead, not read in Sanskrit.",
     "SF61/SF251 original edition gaps and SF124 visual collation from preceding groups retained."
   ],
@@ -5477,7 +5477,116 @@
         "from": "~sn45.141-148",
         "to": "~ea26.1-4"
       }
-    ]
+    ],
+    "final_pass": {
+      "date": "2027-01-01",
+      "scope": "13 occurrences reconciled, 10 unique unordered pair candidates, no additional direct edges inferred; 13 primary documents checked in full or bounded scope, two additional contextual concentration witnesses, SN45 internal pair compared, SHT43 identified bibliographically and through printed scholarly excerpts; full SHT43 exact edition open in Sigāla family.",
+      "contexts": {
+        "sa902": {
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa901-1000/sa902.html",
+          "blob": "1fe413bb548370376e74e9abb1818f29f776bdf7",
+          "scope": "T II 225c22–25",
+          "note": "Opening foremost Buddha among beings, abbreviated to noble conduct; no heedfulness path refrain."
+        },
+        "sa903": {
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa901-1000/sa903.html",
+          "blob": "7400aba7849908801af6befb4221139535cd5bc7",
+          "scope": "T II 225c26–226a01",
+          "note": "Earth support and foremost dispassion among conditioned/unconditioned dharmas, abbreviated to noble conduct; not heedfulness."
+        },
+        "sa904": {
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa901-1000/sa904.html",
+          "blob": "307b0743ba4638ad73270075cc562ca69f6ae030",
+          "scope": "T II 226a03–07",
+          "note": "Earth support and foremost disciple community; not heedfulness."
+        },
+        "an10.111": {
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an10/an10.111_root-pli-ms.json",
+          "blob": "56ebe1def43c4e513e2c168783763f35592e6441",
+          "scope": "1–2, complete",
+          "note": "Ten factors of non-trainee incl. knowledge and release; no dawn or wise attention simile. Not direct parallel to SN45.55."
+        },
+        "dn31": {
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn31_root-pli-ms.json",
+          "blob": "e3d6db7e3cc6279394cbd4a058b997019b636278",
+          "scope": "1–2 and search of received body for pamāda, appamāda, samādhi; six directions setting",
+          "note": "Householder six directions and conduct/loss of wealth; no matching foremost-heedfulness simile series found in bounded review."
+        },
+        "da16": {
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da/da16.html",
+          "blob": "593194c27dfb7b713238fd1170242d23e5e7023e",
+          "scope": "T I 70a20–72c07; opening, six directions 71c05–08 and targeted keyword screen",
+          "note": "Sigāla household instruction; separate family; no matching heedfulness series identified in bounded review."
+        },
+        "ma135": {
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ma/ma135.html",
+          "blob": "c8fabe8cdcf23949693925d4f3979a1eb86ff913",
+          "scope": "T I 638c08–642a22; opening, six directions 640c28ff. and targeted keyword screen",
+          "note": "Household six directions teaching and good friends; separate from MĀ141. SF100 contains tail of MĀ135 followed by MĀ141, plausible explanation of transitive linkage, not proof of catalogue compiler intent."
+        },
+        "t16": {
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da-ot/t16.html",
+          "blob": "e9a55c3901124987cb40cac758fbbf74ab1d4a9a",
+          "scope": "T I 250c14ff.; opening and targeted keyword screen",
+          "note": "Six directions, lay conduct; separate Sigāla family, not direct SN45.141–148."
+        },
+        "t17": {
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/da-ot/t17.html",
+          "blob": "b810366e76ca9f626113e23520a3d953349e0514",
+          "scope": "T I 252b–255a; six directions 254a–c and targeted keyword screen",
+          "note": "Household reciprocal responsibilities and economics; separate Sigāla family, not direct SN45.141–148."
+        },
+        "ea26.1": {
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea26/ea26.1.html",
+          "blob": "5eac1dbf1d76767c84802b1cc4206cd10655256e",
+          "scope": "T II 635b11–23",
+          "note": "Earth as ground for plants, heedfulness ground for skillful path factors; develops four right efforts, not the eightfold path refrain."
+        },
+        "ea26.2": {
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea26/ea26.2.html",
+          "blob": "d5fdc3f083a98694eb64b8b30f50effcb6e067ad",
+          "scope": "T II 635b25–c06",
+          "note": "Universal monarch, heedfulness foremost of 37 qualities, then four right efforts. Local analogy matches SN45.145, refrain differs."
+        },
+        "ea26.3": {
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea26/ea26.3.html",
+          "blob": "4bb56b87a2824b5eb1b048647195dc037862d851",
+          "scope": "T II 635c08–17",
+          "note": "Moon foremost among stars, heedfulness foremost of 37 qualities, four right efforts. Local match SN45.146, differing refrain."
+        },
+        "ea26.4": {
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea26/ea26.4.html",
+          "blob": "04c78bdeef1cb05dfb7961544a6f29298db2acdd",
+          "scope": "T II 635c19–636a05",
+          "note": "Foremost flower, heedfulness foremost of 37 qualities, four right efforts. Local match SN45.144, differing refrain."
+        },
+        "mn117": {
+          "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/mn/mn117_root-pli-ms.json",
+          "blob": "8c49c05c9f78200da4c7930e51b31d7935ce7d55",
+          "scope": "2–3",
+          "note": "All seven supports enumerated through right mindfulness in definition of noble right collectedness."
+        },
+        "ma189": {
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ma/ma189.html",
+          "blob": "c41098a617ed69fb3368211d8fbd7d36e53da893",
+          "scope": "T I 735c01–13; 736b09–24",
+          "note": "Seven supports explicitly include right mindfulness, sequence of right factors and release after collectedness; further defines right collectedness by four dhyānas and eight trainee/ten non-trainee factors. No assertion that same historical source as SN45.28."
+        },
+        "sht-sutta43": {
+          "url": "https://epub.ub.uni-muenchen.de/21218/1/HArtmann_21218.pdf#page=5",
+          "scope": "Hartmann/Wille survey p. 3; p. 5 comparison quotes (SHT IV 412(24)v4–5 and VIII 1914+3354 r2–3); catalogue and selected quoted portion, exact editions not fully read",
+          "note": "Explicitly identified as Śikhālakasūtra family, not Apramāda. Cited fragment extracts discuss the disadvantages of laziness, not SN45 similes. SHT IV 412(22–31), pp.47–64; VI 1244 pp.44–45; VIII 1914 pp.96–97 and joins/additional witnesses remain for full philological review under Sigāla studies. No direct relation inferred."
+        }
+      },
+      "internal_pair": {
+        "ids": [
+          "sn45.76",
+          "sn45.83"
+        ],
+        "note": "Wise attention shared, different cultivation refrains (ending the three roots versus fourfold seclusion etc.); not identical received texts."
+      },
+      "conclusion": "SĀ902–904 formula-level; AN10.111 not direct; SN45.76/83 internal resemblance; Sigāla family routed separately; EĀ26.1–4 direct bounded thematic correspondence with distinctly four-right-effort refrain (not new catalogue edges)."
+    }
   },
   "second_pass": {
     "date": "2027-01-01",
@@ -5520,5 +5629,285 @@
       "citation_context_checked_not_independent": 14
     },
     "source": "Pinned EBS catalog artifact plus Matsuda 1996 SF100 printed edition"
+  },
+  "apparatus_review": {
+    "pin": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+    "scope": "Complete directory: 34 files, all 44 nonempty segment entries read and matched to pinned metadata. Selected received roots compared; contextual MN117 and MĀ189 checked. Empty or missing apparatus does not imply manuscript agreement; no manuscript or complete non-Pāli apparatus collation.",
+    "files": [
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.11_variant-pli-ms.json",
+        "blob": "b778abece44b0ed373720d722b86449a54596bfe",
+        "refs": [
+          "sn45.11:2.13"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.12_variant-pli-ms.json",
+        "blob": "a5cffb67fbacdab0aa111f94c58e51bef495915c",
+        "refs": [
+          "sn45.12:2.19"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.139_variant-pli-ms.json",
+        "blob": "e7364dc63a692085a871c3e6079f6e57eb4a951d",
+        "refs": [
+          "sn45.139:0.2",
+          "sn45.139:1.2"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.13_variant-pli-ms.json",
+        "blob": "354279122345e8ea17676caa87ae2b290d3d52b6",
+        "refs": [
+          "sn45.13:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.141-145_variant-pli-ms.json",
+        "blob": "9e80ae1c5c73a2216b8530cccf446c990d31cf50",
+        "refs": [
+          "sn45.141:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.146-148_variant-pli-ms.json",
+        "blob": "ce96d9b0872b31a0159478111be3734f72d413e6",
+        "refs": [
+          "sn45.146-148:0.3",
+          "sn45.146-148:1.1"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.151_variant-pli-ms.json",
+        "blob": "e6ce8162b0b7dd1eb8611d89938627ca684cf06e",
+        "refs": [
+          "sn45.151:1.2"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.152_variant-pli-ms.json",
+        "blob": "2b061e798c0d473c3bc8ef108243dc16354f6adf",
+        "refs": [
+          "sn45.152:1.2"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.154_variant-pli-ms.json",
+        "blob": "29b9fe8d0b9d1fa64794b1cec7fea4abe79e482d",
+        "refs": [
+          "sn45.154:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.158_variant-pli-ms.json",
+        "blob": "f43d785280a5b54470bfe2bd09c0104bbb5e37bd",
+        "refs": [
+          "sn45.158:1.1"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.177_variant-pli-ms.json",
+        "blob": "963c2cc9b7e0de2bbf5cad73de61f238f7550f07",
+        "refs": [
+          "sn45.177:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.178_variant-pli-ms.json",
+        "blob": "112856f062c41d8a6d214ae26ae04bd4e98ad8e2",
+        "refs": [
+          "sn45.178:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.179_variant-pli-ms.json",
+        "blob": "cd1e071310ed376053768b36ea7d8761f8510472",
+        "refs": [
+          "sn45.179:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.180_variant-pli-ms.json",
+        "blob": "f1d753f52aa0513e6e806f059e644643a2470358",
+        "refs": [
+          "sn45.180:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.1_variant-pli-ms.json",
+        "blob": "9b7bccab50cf358ed8a4ef5f37a61a2c46ec0919",
+        "refs": [
+          "sn45.1:2.1"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.28_variant-pli-ms.json",
+        "blob": "f24ff9c742332e6af4a55e1c4c9b14bfa846263b",
+        "refs": [
+          "sn45.28:1.5",
+          "sn45.28:1.6"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.2_variant-pli-ms.json",
+        "blob": "825b082203fb62087337afee99ecb21f46d32d97",
+        "refs": [
+          "sn45.2:1.2"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.30_variant-pli-ms.json",
+        "blob": "5d3a149a865373518c09a9f6158562c12bfccc84",
+        "refs": [
+          "sn45.30:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.32_variant-pli-ms.json",
+        "blob": "e790098998d97d55bc693a2b0f8cfd646b361bd4",
+        "refs": [
+          "sn45.32:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.41_variant-pli-ms.json",
+        "blob": "5842b07cd221a33ffaf0c34458e432c27369b477",
+        "refs": [
+          "sn45.41:0.2",
+          "sn45.41:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.42-47_variant-pli-ms.json",
+        "blob": "3ffce3cf37c93765db1406a38dbca3ff98e75c45",
+        "refs": [
+          "sn45.42-47:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.48_variant-pli-ms.json",
+        "blob": "792fd8a68df9a354ad55ccb081876988e57dfafc",
+        "refs": [
+          "sn45.48:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.49_variant-pli-ms.json",
+        "blob": "11e0bb6c88a3e20075ab6caf52ba3ee15b187d90",
+        "refs": [
+          "sn45.49:0.2"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.4_variant-pli-ms.json",
+        "blob": "8c22f53fbfdd79d1058c4f356e0ff0a5f47ec521",
+        "refs": [
+          "sn45.4:0.3",
+          "sn45.4:1.3",
+          "sn45.4:8.2",
+          "sn45.4:9.3",
+          "sn45.4:10.1",
+          "sn45.4:10.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.50-54_variant-pli-ms.json",
+        "blob": "d9854e01b820be0b4f8834221dde70552a36d394",
+        "refs": [
+          "sn45.50-54:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.55_variant-pli-ms.json",
+        "blob": "654f00fcb7e0c49c318a306f8453b87fa4ef9aca",
+        "refs": [
+          "sn45.55:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.5_variant-pli-ms.json",
+        "blob": "09432f853a77a6db7ac29d532e932ef356bcad7a",
+        "refs": [
+          "sn45.5:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.62_variant-pli-ms.json",
+        "blob": "d0ab563eb97722b9f7007617ff95aacd95e89bf4",
+        "refs": [
+          "sn45.62:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.6_variant-pli-ms.json",
+        "blob": "11664cbf41bf53c1d05098c65e7f8eb3b009a56e",
+        "refs": [
+          "sn45.6:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.70_variant-pli-ms.json",
+        "blob": "9b98435e4fd36a7e55265615733d8a10595001c6",
+        "refs": [
+          "sn45.70:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.77_variant-pli-ms.json",
+        "blob": "b2bf2dcb451867159527f057efa66fcea4539762",
+        "refs": [
+          "sn45.77:0.2"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.7_variant-pli-ms.json",
+        "blob": "a1a22b6096761f825d0b70381babca39b84126b9",
+        "refs": [
+          "sn45.7:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.91_variant-pli-ms.json",
+        "blob": "805e5fed89cf0d6f3d3faec4dc75924e80baa7cb",
+        "refs": [
+          "sn45.91:0.3"
+        ]
+      },
+      {
+        "path": "variant/pli/ms/sutta/sn/sn45/sn45.9_variant-pli-ms.json",
+        "blob": "e5504706a4e6b74651749e5c948a9759f9d3b7ec",
+        "refs": [
+          "sn45.9:0.3",
+          "sn45.9:1.2"
+        ]
+      }
+    ],
+    "meaning_sensitive": [
+      {
+        "ref": "sn45.4:8.2,10.3",
+        "note": "Base sadā dhuraṁ (always at the yoke/shaft) vs saddhā dhuraṁ (sya-all, faith as draught/shaft); faith and wisdom already in 8.1. Base cammasannāho (leather armour), bj vammasannāho (armour), sya-all/pts1ed dhammasannāho (Dhamma armour). Distinct imagery, not alteration of eightfold path instruction."
+      },
+      {
+        "ref": "sn45.11:2.13; sn45.12:2.19",
+        "note": "āyāmaṁ versus vāyāmaṁ, bj vāyāmo in 45.11. All preserve effort for attaining what is not attained and feeling conditioned by that situation. SN45.12 separately specifies feeling conditioned by subsiding right/wrong factors, desire, thought and perception. Does not itself equate all feeling with craving."
+      },
+      {
+        "ref": "sn45.28:1.5–6",
+        "note": "Received abbreviated range right view … right mindfulness; bj, sya-all, km, mr endpoint right collectedness. Next segment still explicitly says seven factors, mental unification equipped with them. MN117:3.2 and MĀ189 T I 735c04–07 enumerate all seven through mindfulness. Possible abbreviation/endpoint variant, no silent correction; alternative pāli readings do not establish eight supports or a distinct taxonomy. saparikkhāratā versus saparikkhatā or saparikkhārā does not remove supports."
+      },
+      {
+        "ref": "sn45.151:1.2; sn45.152:1.2; sn45.158:1.1",
+        "note": "Watercourse/small pools and great ocean wording varies; tree root-cut construction variants; uncertain pariyādāya alternatives in boat passage (bj/mr pariyātāya, pts1ed pariyenāya, uncertain pariyāhatāya). Do not settle precise boat construction/navigation lexical detail. Ethical and cultivation application retained."
+      },
+      {
+        "ref": "sn45.9:1.2; sn45.139:1.2; sn45.146-148:1.1",
+        "note": "Awn spelling and future verb form, spelling of two/many-footed beings and moonlight; no altered functional conclusion."
+      },
+      {
+        "ref": "chapter and range headings",
+        "note": "Variant titles sometimes name final item of series (SN45.141–145 rājasuttāni; SN45.146–148 vatthasuttāni; SN45.50–54 appamāda). Do not infer different preserved body, independent sutta or enumeration."
+      }
+    ]
   }
 }
