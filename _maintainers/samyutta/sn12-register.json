@@ -2,11 +2,11 @@
   "schema": 1,
   "collection": "sn12",
   "date": "2027-01-02",
-  "status": "inventoried_fifth_family_review_in_progress",
+  "status": "inventoried_sixth_family_review_in_progress",
   "received_source": {
     "repository": "suttacentral/bilara-data",
     "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
-    "scope": "75 received files representing 213 numbered locators, including three range files. 52 newly read + 1 previously verified. Do not count individual range members as independently read texts."
+    "scope": "75 received files representing 213 numbered locators, including three range files. 62 newly read + 1 previously verified. Do not count individual range members as independently read texts."
   },
   "received_units": [
     {
@@ -413,61 +413,81 @@
       "id": "sn12.51",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.51_root-pli-ms.json",
       "blob": "3a6e6f179aa53cbfa8736c368d87eea8d0a095da",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_sixth_pass",
+      "segments": 92,
+      "note": "Investigates causes and corresponding path to cessation backwards from aging/death to ignorance. Distinguishes merit, demerit and imperturbable formations conditioned by ignorance; liberated person still feels all three feeling tones without appropriation or delight; vessel cooling simile and final cessation at death."
     },
     {
       "id": "sn12.52",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.52_root-pli-ms.json",
       "blob": "b4c4d090350c7e3bec34b11a6d1deaeb723a9fcd",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_sixth_pass",
+      "segments": 29,
+      "note": "Contemplating gratification in graspable phenomena grows craving; contemplating danger ends craving. Fire fed with fuel vs extinguished as old fuel is consumed and no new fuel added."
     },
     {
       "id": "sn12.53",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.53_root-pli-ms.json",
       "blob": "f86402246eabaf66383c654a9f48eb622aad442b",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_sixth_pass",
+      "segments": 32,
+      "note": "Same contrast for fetterable phenomena, oil lamp replenished vs not replenished."
     },
     {
       "id": "sn12.54",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.54_root-pli-ms.json",
       "blob": "b4fe70414f2aa55154ab6be973466e2970ba4187",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_sixth_pass",
+      "segments": 17,
+      "note": "Oil-lamp simile precedes corresponding causal clauses; abbreviated counterpart of SN12.53."
     },
     {
       "id": "sn12.55",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.55_root-pli-ms.json",
       "blob": "c20b8407d15d84a57aeeef98a2084a7701e78b44",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_sixth_pass",
+      "segments": 29,
+      "note": "Great tree sustained by sap from roots vs uprooted and destroyed beyond regrowth; gratification/danger in graspable phenomena conditions growth/cessation of craving."
     },
     {
       "id": "sn12.56",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.56_root-pli-ms.json",
       "blob": "5059ec0aedf1d8edac92b3cc2390cc2e40156f67",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_sixth_pass",
+      "segments": 19,
+      "note": "Great-tree simile precedes teaching, abbreviated counterpart to SN12.55."
     },
     {
       "id": "sn12.57",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.57_root-pli-ms.json",
       "blob": "249c8efcb35c946386d4d1e35e5c40be65ca787a",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_sixth_pass",
+      "segments": 24,
+      "note": "Young tree tended vs uprooted beyond regrowth; gratification/danger in fetterable phenomena increases/ends craving."
     },
     {
       "id": "sn12.58",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.58_root-pli-ms.json",
       "blob": "501c830b5b939c41f33f3beb0427ba5c32cbbdb0",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_sixth_pass",
+      "segments": 21,
+      "note": "Great tree with name-and-form entry (avakkanti) rather than craving as initial result of gratification; cessation after non-entry."
     },
     {
       "id": "sn12.59",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.59_root-pli-ms.json",
       "blob": "ade376d8371740911abffd789bd52dca7b53bcdf",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_sixth_pass",
+      "segments": 20,
+      "note": "Great tree with consciousness entry (avakkanti) leading to name-and-form; danger contemplation leads to non-entry."
     },
     {
       "id": "sn12.60",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.60_root-pli-ms.json",
       "blob": "aa21b283f8a9fd2f205c04b6359e4d9a4ad978de",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_sixth_pass",
+      "segments": 49,
+      "note": "Ānanda dialogue on depth of conditionality and tangled saṃsāra; great-tree illustration, gratification/danger in graspable phenomena."
     },
     {
       "id": "sn12.61",
@@ -1816,7 +1836,8 @@
       "relation": "mentions",
       "to": "sn12.55#2.1-#4.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "later_reception_not_read",
+      "alignment": "Later reception mention; retained as metadata, not consulted as primary early discourse evidence."
     },
     {
       "from": "ne5#37.1",
@@ -1875,7 +1896,9 @@
       "relation": "full",
       "to": "sn12.57",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_sixth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa283.html",
+      "alignment": "Young tree fed and uprooted; fetterable phenomena; explicitly impermanence, arising/ceasing, dispassion, cessation and relinquishment, no fixation; craving ceases. Also explicitly withholds nourishment before root destruction."
     },
     {
       "from": "sa284",
@@ -1889,7 +1912,9 @@
       "relation": "resembling",
       "to": "sn12.58",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_sixth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa284.html",
+      "alignment": "Great tree; graspable phenomena, mind runs after name-and-form and in cessation consciousness no longer pursues it, not Pāli avakkanti wording. Expanded contemplations including impermanence, arising/ceasing, dispassion, cessation, disenchantment (later repetition no fixation)."
     },
     {
       "from": "sa285",
@@ -1912,7 +1937,9 @@
       "relation": "full",
       "to": "sn12.52",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_sixth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa286.html",
+      "alignment": "Fire fuel simile matches; Chinese abbreviates opening by reference to preceding account of pre-awakening solitary investigation. Explicit contemplation of impermanence, arising/ceasing, dispassion, cessation and relinquishment; Pāli danger contemplation."
     },
     {
       "from": "sa287",
@@ -1954,7 +1981,9 @@
       "relation": "full",
       "to": "sn12.51",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_sixth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa292.html",
+      "alignment": "Backwards inquiry starts suffering→grasping, not aging/death→birth→becoming; same path practice, three formations conditioned by ignorance and cooling vessel, final feeling cessation at death. Chinese does not spell out three feeling tones here; some links specify cessation of desire for them."
     },
     {
       "from": "sa294",
@@ -2284,7 +2313,9 @@
       "relation": "resembling",
       "to": "sn12.57",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_sixth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf150.html",
+      "alignment": "Tri 1.1–11, young tree; graspable rather than fetterable phenomena; expanded sequence impermanence, decay (vibhava is doubtful restoration in Waldschmidt 1957 p386 n2), dispassion, cessation, relinquishment. Fragmentary, not all terms independently preserved."
     },
     {
       "from": "sf151",
@@ -2298,7 +2329,9 @@
       "relation": "resembling",
       "to": "sn12.58",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_sixth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf151.html",
+      "alignment": "Tri 2.1–11, great tree; graspable phenomena, hārakaṃ vijñānaṃ in nāmarūpa (consciousness bringing name-and-form), and non-occurrence; expanded contemplations with vibhava conjecture. Distinct from Pāli name-and-form entry."
     },
     {
       "from": "sf152",
@@ -2356,7 +2389,9 @@
       "relation": "resembling",
       "to": "sn12.51",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_sixth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf159.html",
+      "alignment": "Tri 10.1–16, fragmentary, many supplied readings. Starts suffering→upadhi→craving rather than aging/death→birth; three formations and cessation with knowledge, cooling vessel and body/life-limited feelings. Same Sūtra 10 as SĀ292, distinguish supplied text."
     },
     {
       "from": "sf161",
@@ -2498,7 +2533,7 @@
       "to": "sn12.1-2",
       "level": "group",
       "witness_context": "edition_located_partial_context_alignment_pending",
-      "alignment": "Waldschmidt 1957, pp. 372–401, original scan located; pp. 372, 380, 382, 396 inspected, exact catalogue alignments still pending.",
+      "alignment": "Waldschmidt 1957a p.379 identifies Sūtra 16 (SĀ298) with SN12.2, discussing ādi and vibhaṅga; descriptive summary reviewed on scan, not Sanskrit transcription here. Corresponding Tripāṭhī Sūtra 16 is SF165, avoid counting independent witness. Direct edition alignment remains pending.",
       "review_source": "https://opendata.uni-halle.de/handle/1981185920/113159"
     },
     {
@@ -2506,8 +2541,8 @@
       "relation": "resembling",
       "to": "sn12.57",
       "level": "discourse",
-      "witness_context": "edition_located_partial_context_alignment_pending",
-      "alignment": "Waldschmidt 1957, pp. 372–401, original scan located; pp. 372, 380, 382, 396 inspected, exact catalogue alignments still pending.",
+      "witness_context": "direct_sixth_pass_external_fragment",
+      "alignment": "Waldschmidt 1957a, pp. 382–383 diplomatic transcription S474 fol. 1 and manuscript 401; pp. 383–388 restored Sūtra 1. Young tree, roots, gratification and cessation/relinquishment contemplation survive in fragments; impermanence survives in 401 V4. Full list is editorially restored; vibhava explicitly doubtful (p.386 n.2). Same textual material as Tripāṭhī Sūtra 1, SF150; not an additional independent witness. Scans pp.382,383,386,388 visually inspected.",
       "review_source": "https://opendata.uni-halle.de/handle/1981185920/113159"
     },
     {
@@ -2515,7 +2550,13 @@
       "relation": "resembling",
       "to": "sn12.57",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "bibliographic_mismatch_pending",
+      "review_source": "https://doi.org/10.1017/S0041977X00062133",
+      "review_sources": [
+        "https://dhammatalks.net/suttacentral/sc2016/sc/sf257.html",
+        "https://opendata.uni-halle.de/handle/1981185920/113159"
+      ],
+      "alignment": "Catalogue SF257 cites Waldschmidt 1957b Sūtra 25, pp.569–579, same manuscript S474. Waldschmidt 1957a p.381 identifies Sūtra 25 with SĀ346 and AN10.76, not the young-tree discourse Sūtra 1. Article abstract and catalogue entry inspected, full 1957b text not obtained. Suspected mislink, retain record pending original edition verification; no independent support counted."
     },
     {
       "from": "sf263",
@@ -2646,7 +2687,7 @@
       "to": "sf256",
       "level": "group",
       "witness_context": "edition_located_partial_context_alignment_pending",
-      "alignment": "Waldschmidt 1957, pp. 372–401, original scan located; pp. 372, 380, 382, 396 inspected, exact catalogue alignments still pending.",
+      "alignment": "Waldschmidt 1957a p.379 identifies Sūtra 16 (SĀ298) with SN12.2, discussing ādi and vibhaṅga; descriptive summary reviewed on scan, not Sanskrit transcription here. Corresponding Tripāṭhī Sūtra 16 is SF165, avoid counting independent witness. Direct edition alignment remains pending.",
       "review_source": "https://opendata.uni-halle.de/handle/1981185920/113159"
     },
     {
@@ -3526,21 +3567,27 @@
       "relation": "full",
       "to": "sa292",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_sixth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa292.html",
+      "alignment": "Backwards inquiry starts suffering→grasping, not aging/death→birth→becoming; same path practice, three formations conditioned by ignorance and cooling vessel, final feeling cessation at death. Chinese does not spell out three feeling tones here; some links specify cessation of desire for them."
     },
     {
       "from": "sn12.51",
       "relation": "resembling",
       "to": "sf159",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_sixth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf159.html",
+      "alignment": "Tri 10.1–16, fragmentary, many supplied readings. Starts suffering→upadhi→craving rather than aging/death→birth; three formations and cessation with knowledge, cooling vessel and body/life-limited feelings. Same Sūtra 10 as SĀ292, distinguish supplied text."
     },
     {
       "from": "sn12.52",
       "relation": "full",
       "to": "sa286",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_sixth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa286.html",
+      "alignment": "Fire fuel simile matches; Chinese abbreviates opening by reference to preceding account of pre-awakening solitary investigation. Explicit contemplation of impermanence, arising/ceasing, dispassion, cessation and relinquishment; Pāli danger contemplation."
     },
     {
       "from": "sn12.53-54",
@@ -3561,7 +3608,8 @@
       "relation": "mentions",
       "to": "ne37#334.1-#335.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "later_reception_not_read",
+      "alignment": "Later reception mention; retained as metadata, not consulted as primary early discourse evidence."
     },
     {
       "from": "sn12.55-56",
@@ -3582,29 +3630,39 @@
       "relation": "resembling",
       "to": "sn12.58",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_sixth_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn12/sn12.55_root-pli-ms.json",
+      "review_sources": [
+        "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn12/sn12.56_root-pli-ms.json",
+        "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn12/sn12.58_root-pli-ms.json"
+      ],
+      "alignment": "Great tree simile shared; SN12.55–56 begin at craving, SN12.58 at entry of name-and-form. Both original files and counterpart reviewed."
     },
     {
       "from": "sn12.57",
       "relation": "full",
       "to": "sa283",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_sixth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa283.html",
+      "alignment": "Young tree fed and uprooted; fetterable phenomena; explicitly impermanence, arising/ceasing, dispassion, cessation and relinquishment, no fixation; craving ceases. Also explicitly withholds nourishment before root destruction."
     },
     {
       "from": "sn12.57",
       "relation": "resembling",
       "to": "sf150",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_sixth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf150.html",
+      "alignment": "Tri 1.1–11, young tree; graspable rather than fetterable phenomena; expanded sequence impermanence, decay (vibhava is doubtful restoration in Waldschmidt 1957 p386 n2), dispassion, cessation, relinquishment. Fragmentary, not all terms independently preserved."
     },
     {
       "from": "sn12.57",
       "relation": "resembling",
       "to": "sf256",
       "level": "discourse",
-      "witness_context": "edition_located_partial_context_alignment_pending",
-      "alignment": "Waldschmidt 1957, pp. 372–401, original scan located; pp. 372, 380, 382, 396 inspected, exact catalogue alignments still pending.",
+      "witness_context": "direct_sixth_pass_external_fragment",
+      "alignment": "Waldschmidt 1957a, pp. 382–383 diplomatic transcription S474 fol. 1 and manuscript 401; pp. 383–388 restored Sūtra 1. Young tree, roots, gratification and cessation/relinquishment contemplation survive in fragments; impermanence survives in 401 V4. Full list is editorially restored; vibhava explicitly doubtful (p.386 n.2). Same textual material as Tripāṭhī Sūtra 1, SF150; not an additional independent witness. Scans pp.382,383,386,388 visually inspected.",
       "review_source": "https://opendata.uni-halle.de/handle/1981185920/113159"
     },
     {
@@ -3612,28 +3670,44 @@
       "relation": "resembling",
       "to": "sf257",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "bibliographic_mismatch_pending",
+      "review_source": "https://doi.org/10.1017/S0041977X00062133",
+      "review_sources": [
+        "https://dhammatalks.net/suttacentral/sc2016/sc/sf257.html",
+        "https://opendata.uni-halle.de/handle/1981185920/113159"
+      ],
+      "alignment": "Catalogue SF257 cites Waldschmidt 1957b Sūtra 25, pp.569–579, same manuscript S474. Waldschmidt 1957a p.381 identifies Sūtra 25 with SĀ346 and AN10.76, not the young-tree discourse Sūtra 1. Article abstract and catalogue entry inspected, full 1957b text not obtained. Suspected mislink, retain record pending original edition verification; no independent support counted."
     },
     {
       "from": "sn12.58",
       "relation": "resembling",
       "to": "sa284",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_sixth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa284.html",
+      "alignment": "Great tree; graspable phenomena, mind runs after name-and-form and in cessation consciousness no longer pursues it, not Pāli avakkanti wording. Expanded contemplations including impermanence, arising/ceasing, dispassion, cessation, disenchantment (later repetition no fixation)."
     },
     {
       "from": "sn12.58",
       "relation": "resembling",
       "to": "sf151",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_sixth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf151.html",
+      "alignment": "Tri 2.1–11, great tree; graspable phenomena, hārakaṃ vijñānaṃ in nāmarūpa (consciousness bringing name-and-form), and non-occurrence; expanded contemplations with vibhava conjecture. Distinct from Pāli name-and-form entry."
     },
     {
       "from": "sn12.58",
       "relation": "resembling",
       "to": "sn12.55-56",
       "level": "group",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_sixth_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn12/sn12.55_root-pli-ms.json",
+      "review_sources": [
+        "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn12/sn12.56_root-pli-ms.json",
+        "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn12/sn12.58_root-pli-ms.json"
+      ],
+      "alignment": "Great tree simile shared; SN12.55–56 begin at craving, SN12.58 at entry of name-and-form. Both original files and counterpart reviewed."
     },
     {
       "from": "sn12.61",
@@ -4899,13 +4973,100 @@
       "path": "html_text/lzh/sutta/sa/sa801-900/sa844.html",
       "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa801-900/sa844.html",
       "note": "Adjacent independent testimony: confidence in three jewels and noble virtues. Not a whole-discourse parallel."
+    },
+    {
+      "pali": "sn12.51",
+      "witness": "sa292",
+      "scope": "received original-text body",
+      "blob": "65bb5b886f87e79f72259875bf39bfc988642968",
+      "path": "html_text/lzh/sutta/sa/sa201-300/sa292.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa292.html",
+      "note": "Backwards inquiry starts suffering→grasping, not aging/death→birth→becoming; same path practice, three formations conditioned by ignorance and cooling vessel, final feeling cessation at death. Chinese does not spell out three feeling tones here; some links specify cessation of desire for them."
+    },
+    {
+      "pali": "sn12.51",
+      "witness": "sf159",
+      "scope": "received Sanskrit edition with marked lacunae and supplements",
+      "blob": "c9243d8af044127b207138431b2522d5d2e95856",
+      "path": "html_text/san/sutta/sf/sf159.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf159.html",
+      "note": "Tri 10.1–16, fragmentary, many supplied readings. Starts suffering→upadhi→craving rather than aging/death→birth; three formations and cessation with knowledge, cooling vessel and body/life-limited feelings. Same Sūtra 10 as SĀ292, distinguish supplied text."
+    },
+    {
+      "pali": "sn12.52",
+      "witness": "sa286",
+      "scope": "received original-text body",
+      "blob": "74a4139c259692206a85a8142a95522aa984a35c",
+      "path": "html_text/lzh/sutta/sa/sa201-300/sa286.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa286.html",
+      "note": "Fire fuel simile matches; Chinese abbreviates opening by reference to preceding account of pre-awakening solitary investigation. Explicit contemplation of impermanence, arising/ceasing, dispassion, cessation and relinquishment; Pāli danger contemplation."
+    },
+    {
+      "pali": "sn12.57",
+      "witness": "sa283",
+      "scope": "received original-text body",
+      "blob": "37a40abd7708528e8bcb05b0a6b531cca8b08673",
+      "path": "html_text/lzh/sutta/sa/sa201-300/sa283.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa283.html",
+      "note": "Young tree fed and uprooted; fetterable phenomena; explicitly impermanence, arising/ceasing, dispassion, cessation and relinquishment, no fixation; craving ceases. Also explicitly withholds nourishment before root destruction."
+    },
+    {
+      "pali": "sn12.57",
+      "witness": "sf150",
+      "scope": "received Sanskrit edition with marked lacunae and supplements",
+      "blob": "e4b69679a42afdf4ef0139bf59d83df25370c9ba",
+      "path": "html_text/san/sutta/sf/sf150.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf150.html",
+      "note": "Tri 1.1–11, young tree; graspable rather than fetterable phenomena; expanded sequence impermanence, decay (vibhava is doubtful restoration in Waldschmidt 1957 p386 n2), dispassion, cessation, relinquishment. Fragmentary, not all terms independently preserved."
+    },
+    {
+      "pali": "sn12.58",
+      "witness": "sa284",
+      "scope": "received original-text body",
+      "blob": "7b7061937cf90a9b101f66a4f8bd6fb8e05cc43c",
+      "path": "html_text/lzh/sutta/sa/sa201-300/sa284.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa284.html",
+      "note": "Great tree; graspable phenomena, mind runs after name-and-form and in cessation consciousness no longer pursues it, not Pāli avakkanti wording. Expanded contemplations including impermanence, arising/ceasing, dispassion, cessation, disenchantment (later repetition no fixation)."
+    },
+    {
+      "pali": "sn12.58",
+      "witness": "sf151",
+      "scope": "received Sanskrit edition with marked lacunae and supplements",
+      "blob": "fb32ebfbb72ff23c227d1d527af5c5f2b7279fab",
+      "path": "html_text/san/sutta/sf/sf151.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf151.html",
+      "note": "Tri 2.1–11, great tree; graspable phenomena, hārakaṃ vijñānaṃ in nāmarūpa (consciousness bringing name-and-form), and non-occurrence; expanded contemplations with vibhava conjecture. Distinct from Pāli name-and-form entry."
+    },
+    {
+      "pali": "sn12.57",
+      "witness": "sf256",
+      "scope": "external edition, diplomatic fragments and editorial restoration distinguished",
+      "url": "https://opendata.uni-halle.de/handle/1981185920/113159",
+      "note": "Waldschmidt 1957a, pp. 382–383 diplomatic transcription S474 fol. 1 and manuscript 401; pp. 383–388 restored Sūtra 1. Young tree, roots, gratification and cessation/relinquishment contemplation survive in fragments; impermanence survives in 401 V4. Full list is editorially restored; vibhava explicitly doubtful (p.386 n.2). Same textual material as Tripāṭhī Sūtra 1, SF150; not an additional independent witness. Scans pp.382,383,386,388 visually inspected."
+    },
+    {
+      "pali": "sn12.58",
+      "witness": "sf256",
+      "scope": "additional contextual alignment not a directed catalogue record",
+      "url": "https://opendata.uni-halle.de/handle/1981185920/113159",
+      "note": "S474 fol.1 R and 401 V/R pp.382–383 preserve fragments of Sūtra 2 including hārakaṃ vijñānam and nāmarūpa; restored text begins p.388. Corresponds to SF151; do not double count."
+    },
+    {
+      "pali": "sn12.52",
+      "witness": "sa285",
+      "scope": "full received original-text body, contextual abbreviation antecedent, not an extra catalogue relation",
+      "blob": "58d08b52cecaa0763922fce8ef9104c2b555293c",
+      "path": "html_text/lzh/sutta/sa/sa201-300/sa285.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa285.html",
+      "note": "Pre-awakening solitary meditative inquiry into causes of aging/death down to craving and relinquishment; lamp simile, explicit five contemplations and no mental fixation. Supplies opening abbreviated in SĀ286; also contextual to SN12.53–54 lamp simile, not a new catalogue verdict."
     }
   ],
   "gaps": [
-    "22 received files not yet reviewed; 130 catalogue directions unreviewed; 8 directions for SF254/255 unavailable and 4 for SF256 exact alignment pending; 30 later reception directions not read. Legacy index, apparatus, non-Pāli editions and independent discovery remain open."
+    "12 received files not yet reviewed; 110 catalogue directions unreviewed; 8 directions SF254/255 unavailable and 2 SF256 opening-group exact alignment pending; 2 SF257 suspected bibliographic mislink pending; 32 later reception directions not read. Legacy index, apparatus, non-Pāli editions and independent discovery remain open."
   ],
   "source_gaps": [
     "SF254 and SF255: same Turfan fragment M476; Waldschmidt 1956a, Nachrichten Göttingen 1956/3 pp. 45–53; 1956b Adyar Library Bulletin 20 pp. 213–228 revised translation, not independent. Original not obtained; SLUB Dresden shelf Z.8.692-1956,3 has on-site/copy access. No inference from absence.",
-    "SF256: Waldschmidt 1957 original article pp. 372–401 located at https://opendata.uni-halle.de/handle/1981185920/113159 (DOI 10.25673/111205). Printed pp. 372 (S474 folios), 380 (Sūtra 21 abbreviation), 382 (tree simile and fragment 401), 396 (Sūtra 3, pre-awakening inquiry) inspected. Exact SN12.1–2 and SN12.57 alignment not yet collated; preserve edition identity and do not claim independent witness or complete reading."
+    "SF256: Waldschmidt 1957a pp.372–401, DOI 10.25673/111205. SN12.57 alignment verified by diplomatic transcription pp.382–383 and restoration pp.383–388 (scans pp.382,383,386,388 inspected); SF150 is subsequent edition of same text, not independent. P.379 identifies Sūtra 16 with SĀ298 and SN12.2 but direct Sanskrit alignment for SN12.1–2 remains pending. Sūtra 2 fragments additionally match SN12.58/SF151. Editorial vibhava uncertain (p.386 n.2).",
+    "SF257: legacy catalogue cites Waldschmidt 1957b, Sūtra 25 of the Nidānasaṃyukta, BSOAS 20:569–579, DOI 10.1017/S0041977X00062133. 1957a p.381 identifies Sūtra 25 with SĀ346 and AN10.76, not SN12.57. Full 1957b article not accessed; metadata mismatch pending, do not treat as additional independent witness."
   ]
 }
