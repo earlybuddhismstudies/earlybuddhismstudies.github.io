@@ -215,11 +215,17 @@ Concept-led research · One of two central approaches
 
 <a href="https://earlybuddhismstudies.github.io/concepts.html" class="guide-inline">Concept Studies</a> is one of two equally central approaches to the Dhamma. Pāli headwords provide a consistent point of entry; the subject is the concept itself across the early textual traditions, including relevant witnesses in Chinese, Sanskrit and Tibetan. Rather than beginning with a fixed definition supplied by a dictionary or a later doctrinal system, each study investigates a concept through its actual use in the early sources. It asks what a term means in different contexts, what its recurring formulations reveal, and how its meanings and functions relate to other aspects of the teaching.
 
+<a id="planned-anupubbisikkha-study"></a>
+
+### Anupubbisikkhā — planned Concept Study (30 December 2026)
+
+**Status: planned; no primary-source review is claimed by this entry.** Complete Satipaṭṭhāna and Vīriya first, then Anupubbisikkhā before Kasiṇa. Investigate the explicit gradual-training formulations and their relationship to gradual activity, gradual practice (anupubbakiriyā, anupubbapaṭipadā) and gradual instruction (anupubbikathā), without assuming they are identical. Begin with the existing EBS gradual-training evidence, including the MN 107/MĀ comparison where available, and inventory comparable differing sequences of ethical restraint, sense restraint, mindfulness and clear comprehension, seclusion, contemplation, collectedness and liberation. Check whether a sequence is descriptive, pedagogical, or explicitly necessary; examine abbreviated accounts, lay audiences and counterexamples. Review all available early parallel traditions, document differences and inaccessible witnesses, and prepare the bilingual Concept Study and final internal editorial assessment. Propagate substantiated results to Going Forth, Sīla, Satipaṭṭhāna, Vīriya, Jhāna and other related studies. No new recurring AI schedule.
+
 <a id="planned-kasina-study"></a>
 
 ### Kasiṇa — planned Concept Study (30 December 2026)
 
-**Status: planned; no primary-source review is claimed by this entry.** Continue the founder's existing Satipaṭṭhāna and Vīriya priorities first. Then investigate kasiṇa as a distinct concept through the EBS primary-text corpus and parallel register, checking the following questions without presupposing later systematizations:
+**Status: planned; no primary-source review is claimed by this entry.** Complete the founder's Satipaṭṭhāna, Vīriya and Anupubbisikkhā priorities first, in that order. Then investigate kasiṇa as a distinct concept through the EBS primary-text corpus and parallel register, checking the following questions without presupposing later systematizations:
 
 - What does the word mean in each early context, and what are the explicit definitions, classifications and distinct formulations? Inventory the tenfold list and any variants rather than assuming a uniform list or instruction across traditions.
 - What do the early passages actually describe as practice, its purpose and its results? Distinguish explicit instructions from descriptions of attainments or ranges of experience; investigate whether the texts describe objects, perceptual totality, or both.
@@ -1186,7 +1192,7 @@ The [20 December follow-up](https://github.com/earlybuddhismstudies/earlybuddhis
 
 - MN 43 has a candidate starting point at ju 165a4 for UP 3.064. The [Saññā study](https://earlybuddhismstudies.github.io/study/sanna/mn.html#mn43-tibetan) compares the embedded question and answer directly. Two other references at nyu 95a3 and 81a3 remain ambiguous for UP 9.008 (Anālayo, vol. 1, pp. 269–271).
 - For MN 22, nyu 74b6 is a lead for UP 8.029 in another volume (p. 152).
-- The opening of [UP 4.081](https://suttacentral.net/up4.081/en/dhammadinna) concerns accumulated actions. [MN 15](https://suttacentral.net/mn15/pli/ms#2.2) addresses receptiveness to correction. Hold the full-parallel label for review.
+- UP 4.081 / MN 15: the original-content conflict was confirmed on 1 January 2027 by reading [D 4094 ju 236b1–238b5](https://github.com/Esukhia/derge-tengyur/blob/174653137d62af481f53c6ae3dc842bf8629323e/text/146_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%87%E0%BD%B4.txt#L3759-L3795). The quotation concerns accumulated actions, ten courses of action and the immeasurable attitudes, not [MN 15](https://suttacentral.net/mn15/pli/ms#2.2) on receptiveness to correction. Exclude it from accepted direct MN 15 witnesses; retain the imported catalogue edge with the [editorial adjudication](../_research-memory/source-reviews/mn15-up4.081.json). The Peking edition has not been independently reviewed.
 - The English translation of [UP 6.005](https://suttacentral.net/up6.005/en/dhammadinna) offers a comparison with [MN 35:9.6–7](https://suttacentral.net/mn35/pli/ms#9.6). The catalogue points to 9.1, the opening of the exchange. This checks a translation only.
 
 Across 21 links to 19 identifiers, 11 ranges and two starts have been located. Three links refer to another volume, one is ambiguous, one has conflicting content and one relies on a translation. The two shorter links to MN 18 and MN 38 still lack coordinates.

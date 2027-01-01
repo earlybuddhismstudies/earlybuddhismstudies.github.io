@@ -278,6 +278,16 @@ const themeArt = new Map([
  ['/buddhas-world.html', 'A ferry, a village and a bodhi tree evoke the landscape of the discourses']
 ]);
 const suttaArt = new Map([
+ ["mn15","Fine sepia drawing of a polished mirror and a bowl of clear water, evoking the simile of ethical self-examination."],
+ ["mn13","Fine sepia drawing of the setting sun beside a rocky ridge with a long shadow, evoking the simile of remorse in MĀ 99 and T 53."],
+ ["dn10","Symbolic drawing of a bird in flight carrying only its wings, representing contentment in the gradual training."],
+ ["mn12","Fine sepia drawing of a clear lotus pond with trees and reeds, evoking the simile of release."],
+ ["dn9","Symbolic drawing of a clay milk jug and four bowls, representing the progressive transformations in the milk simile."],
+ ["mn11","Fine sepia drawing of a seated Asiatic lion with its mouth open, symbolizing the lion’s roar."],
+ ["mn10","Fine sepia illustration of a two-mouthed grain bag and distinct kinds of grain, representing discernment of bodily parts."],
+ ["mn9","Symbolic botanical drawing of a young plant with visible branching roots, representing the roots of skillful action."],
+ ["dn8","Symbolic drawing of a resting lion in profile on open white paper, representing the lion’s roar."],
+ ["dn7","Symbolic drawing of a simple wooden bowl and two empty woven reed mats."],
  ["mn8","Symbolic illustration of a smooth footpath passing beside a rough, stony route."],
  ["mn7","Symbolic illustration of stained and clean cloth beside a bowl of dye."],
  ["mn6","Symbolic illustration of a woven mat and folded ochre cloth beneath a tree beside a quiet pool."],

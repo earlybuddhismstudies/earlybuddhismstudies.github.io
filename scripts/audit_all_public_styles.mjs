@@ -279,6 +279,9 @@ async function audit() {
           for(const night of [false,true]){
             await evaluate('(()=>{if(document.documentElement.hasAttribute("data-ebs-night")!=='+night+')document.querySelector("[data-ebs-night-toggle]")?.click()})()');
             await sleep(120);
+            // Measure the settled palette, not a frame of the intentional 150ms link colour transition.
+            // Preserve all existing typography, overflow and navigation assertions.
+            await evaluate('Promise.race([Promise.allSettled(document.getAnimations().filter(a=>a.constructor.name==="CSSTransition").map(a=>a.finished)), new Promise(r=>setTimeout(r,1000))])');
             const state=await evaluate('('+inspect.toString()+')('+width+','+night+',('+editorialDividerConflicts.toString()+'),'+JSON.stringify(siteSections.map(([title,...links])=>[title,...links.map(([href])=>href)]))+',('+inspectTypography.toString()+'))');
             cases.push({width,theme:night?'night':'day',...state});
           }

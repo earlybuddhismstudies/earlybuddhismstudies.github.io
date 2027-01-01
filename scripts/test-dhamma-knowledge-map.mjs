@@ -146,3 +146,117 @@ assert.ok(index.routes.get('up1041-conceiving').nodes.includes('tanha'));
 assert.ok(index.routes.get('mn10-dhatu-body').nodes.includes('mahabhuta'));
 assert.ok(index.routes.get('ma98-dhatu-body').nodes.includes('six-constitutional-dhatu'));
 assert.ok(filterOptions(index,'kroppskontemplation').concepts.includes('body-contemplation'));
+
+// Four truths: content, distinct tasks, three turnings, and conditional inquiry.
+for(const s of ['sn5611','sa379-truths','t110-truths']){
+ const r=index.routes.get(s+'-four-tasks');
+ assert.ok(r.nodes.includes('task-parinna')&&r.nodes.includes('task-pahana')&&r.nodes.includes('task-sacchikiriya')&&r.nodes.includes('task-bhavana'));
+ assert.equal(related(index,'four-noble-truths',r.id).filter(e=>e.type==='membership').length,4);
+ assert.equal(related(index,'truth-dukkha',r.id).filter(e=>e.type==='practice')[0].to,'task-parinna');
+ assert.equal(related(index,'truth-origin',r.id).filter(e=>e.type==='practice')[0].to,'task-pahana');
+}
+assert.ok(!index.routes.has('t109-truths-four-tasks'));
+assert.ok(index.routes.get('t109-truths-truth-definitions').nodes.includes('tanha-three-spheres'));
+assert.ok(!index.routes.get('t109-truths-truth-definitions').nodes.includes('tanha-three-pali'));
+assert.ok(index.routes.get('mn141-truths-truth-definitions').nodes.includes('tanha-three-pali'));
+for(const s of ['ma31-truths','t32-truths'])assert.equal(related(index,'truths-contemplation',s+'-path-perspective').filter(e=>e.type==='practice').length,8);
+assert.ok(!index.routes.has('mn141-truths-path-perspective'));
+for(const s of ['sn1233-truths','sa356-truths']){
+ const r=index.routes.get(s+'-fourfold-knowledge');
+ assert.equal(related(index,'fourfold-knowledge',r.id).filter(e=>e.type==='object').length,11);
+ assert.ok(!r.nodes.includes('avijja'));
+}
+assert.ok(index.routes.get('sn1233-truths-fourfold-knowledge').nodes.includes('atthangikamagga'));
+assert.ok(!index.routes.get('sa356-truths-fourfold-knowledge').nodes.includes('atthangikamagga'));
+assert.ok(index.routes.get('t110-truths-three-turnings').nodes.includes('yonisomanasikara'));
+assert.ok(!index.routes.get('sn5611-three-turnings').nodes.includes('yonisomanasikara'));
+assert.ok(index.routes.get('sa2254-truths-physician-comparison').nodes.includes('eighteen-dhatu'));
+assert.ok(filterOptions(index,'pariññā').concepts.includes('task-parinna'));
+
+// First sermon and conditionality: retain the distinct witness routes.
+for (const s of ['dg-first-sermon','msv-first-sermon','t1450-first-sermon','d1-first-sermon']) assert.ok(index.routes.get(s+'-path-all-truths').nodes.includes('atthangikamagga'));
+assert.ok(index.routes.get('t1450-first-sermon-effort').nodes.includes('viriya'));
+assert.ok(!index.routes.get('d1-first-sermon-attention').nodes.includes('viriya'));
+assert.ok(!index.routes.get('sn1265-city-cessation').nodes.includes('avijja'));
+assert.ok(index.routes.get('sa287-city-cessation').nodes.includes('avijja'));
+assert.ok(index.routes.get('sf154-city-cessation').nodes.includes('avijja'));
+assert.ok(index.routes.get('sn1238-establishment').nodes.includes('latent-tendency'));
+
+  
+// Ancient-city and related Vipassī witnesses: do not flatten differences.
+for(const s of ['t713-city','t715-city','dn14-conditionality','sf6-city-edition']) assert.ok(index.routeEdges.get(s+'-arising').has('vinnana-namarupa-reciprocal'));
+for(const s of ['t714-city','ea384-city','da1-conditionality','t3-conditionality']) assert.ok(!index.routeEdges.get(s+'-arising').has('vinnana-namarupa-reciprocal'));
+for(const s of ['t713-city','t714-city','t715-city','ea384-city','da1-conditionality','t3-conditionality','sf6-city-edition']) assert.ok(index.routes.get(s+'-cessation').nodes.includes('avijja'));
+assert.ok(index.routeEdges.get('dn14-conditionality-cessation').has('city-reciprocal-cessation'));
+assert.ok(!index.routes.get('dn14-conditionality-cessation').nodes.includes('avijja'));
+assert.equal(related(index,'fourfold-knowledge','t713-city-fourfold-knowledge').filter(e=>e.type==='object').length,12);
+assert.equal(related(index,'fourfold-knowledge','ea384-city-fourfold-knowledge').filter(e=>e.type==='object').length,11);
+assert.ok(index.routes.get('ea384-city-fourfold-knowledge').nodes.includes('avijja'));
+assert.ok(!index.routes.get('ea384-city-fourfold-knowledge').nodes.includes('jaramarana'));
+assert.ok(!index.routes.get('t714-city-fourfold-knowledge').nodes.includes('avijja'));
+assert.ok(index.routeEdges.get('t715-city-formations-clause').has('t715-vinnana-formations'));
+assert.ok(index.routeEdges.get('t715-city-concluding-cessation').has('t715-formations-ignorance-cessation'));
+for(const s of ['t715-city','t3-conditionality']) assert.ok(index.routeEdges.get(s+'-collected-inquiry').has('collected-conditional-inquiry'));
+assert.ok(!index.routes.has('dn14-conditionality-collected-inquiry'));
+assert.equal(index.routes.get('sn12reeds-disengagement').edges.filter(e=>e.startsWith('conditional-disengagement-')&&e!=='conditional-disengagement-release').length,12);
+assert.equal(index.routes.get('sa288-reeds-disengagement').edges.filter(e=>e.startsWith('conditional-disengagement-')&&e!=='conditional-disengagement-release').length,10);
+assert.match(index.sources.get('sf6-city-edition').note,/not an independent extra manuscript/);
+
+  
+// The Mahāvadānasūtra critical edition: distinguish prose, verse and lacuna.
+assert.ok(index.routeEdges.get('mav2003-conditionality-prose-arising').has('vinnana-namarupa-reciprocal'));
+assert.ok(!index.routes.get('mav2003-conditionality-prose-arising').nodes.includes('avijja'));
+assert.ok(index.routes.get('mav2003-conditionality-prose-cessation').nodes.includes('avijja'));
+assert.ok(index.routes.get('mav2003-conditionality-verse-upstream').nodes.includes('avijja'));
+assert.ok(!index.routeEdges.get('mav2003-conditionality-verse-upstream').has('da-upadana-bhava'));
+assert.ok(index.routes.get('mav2003-conditionality-verse-birth').nodes.includes('bhava'));
+assert.equal(related(index,'fourfold-knowledge','mav2003-conditionality-fourfold').filter(e=>e.type==='object').length,11);
+assert.ok(index.routes.get('mav2003-conditionality-aggregates').nodes.includes('khandha'));
+assert.match(index.sources.get('mav2003-conditionality').note,/1982 SF 28 edition not individually collated/);
+
+// Intention and renewal: textual variants, joint absence and different consequences.
+assert.ok(index.routes.get('an377-renewal-established').nodes.includes('established-intention'));
+assert.ok(index.routes.get('an377-renewal-established').nodes.includes('established-aspiration'));
+assert.ok(!index.routes.get('an377-renewal-established').nodes.includes('established-consciousness'));
+assert.ok(index.routes.get('sn1239-cetana-arising').nodes.includes('entry-namarupa'));
+assert.ok(index.routes.get('sn1240-cetana-arising').nodes.includes('nati-inclination'));
+assert.ok(index.routes.get('sa361-cetana-arising').nodes.includes('entry-namarupa'));
+assert.ok(!index.routes.get('sa361-cetana-arising').nodes.includes('nati-inclination'));
+for(const s of ['sa359','sa360','sa361']) assert.ok(!index.routeEdges.get(s+'-cetana-arising').has('latent-establish-consciousness'));
+for(const s of ['sn1239','sn1240']) assert.ok(index.routeEdges.get(s+'-cetana-arising').has('latent-establish-consciousness'));
+assert.ok(index.routes.get('sn1238-no-establishment').nodes.includes('no-intending-planning-tendency'));
+assert.ok(index.routes.get('an3111-skillful').nodes.includes('pleasant-kamma-fruition'));
+assert.ok(index.routes.get('an3111-skillful').nodes.includes('kamma-cessation'));
+assert.ok(!index.routes.get('an3111-unskillful').nodes.includes('kamma-cessation'));
+assert.ok(index.routes.get('sf159-formations-cessation').nodes.includes('productive-formations'));
+assert.ok(!index.routes.has('sf159-formations-arising'));
+
+// Identity and grasping: preserve witness-specific relations and the contrast with final release.
+for(const id of ['sn2247-contact','sa45-identity','sa63-identity']) assert.ok(index.routeEdges.get(id+'-judgments').has('ignorance-contact-judgments'));
+assert.ok(!index.routeEdges.get('sn228-agitation-arising').has('alteration-following'));
+assert.ok(index.routeEdges.get('sn227-agitation-arising').has('alteration-following'));
+assert.ok(index.routeEdges.get('sa43-agitation-arising').has('alteration-following'));
+assert.ok(index.routes.get('sn227-agitation-absence').nodes.includes('aggregate-alteration'));
+assert.ok(!index.routes.get('sa259-training-fruits').nodes.includes('sila'));
+assert.ok(index.routes.get('ea341-training-fruits').nodes.includes('stream-entry'));
+assert.ok(!index.routes.has('ea341-training-arahant'));
+assert.ok(!index.routes.get('sa259-training-arahant').nodes.includes('satisampajanna'));
+assert.ok(index.routes.get('sn22122-training-arahant').nodes.includes('satisampajanna'));
+for(const id of ['an4159-motivation','sa564-motivation']) assert.ok(!index.routes.get(id+'-provisional').nodes.includes('sakkayaditthi'));
+
+// Fetter groups are memberships, not sequential causal chains; variant editions are distinct.
+assert.equal(index.routes.get('an1013-ten').nodes.length,13);
+assert.equal(index.routeEdges.get('an1013-ten').size,12);
+assert.ok(!index.routes.has('sf253-fetters-list'));
+assert.ok(!index.routes.has('t12-fetters-higher-list'));
+assert.ok(!index.routeEdges.get('ea406-fetters-seeing').has('three-fetters-truths'));
+assert.ok(!index.routes.has('up-mn64-fetters-jhana'));
+assert.ok(index.routeEdges.get('mn64-fetters-jhana').has('jh-aggregate-insight'));
+assert.ok(!index.routeEdges.get('ma205-fetters-jhana').has('jh-aggregate-insight'));
+assert.ok(index.routeEdges.get('ma205-fetters-jhana').has('jhana-arising-insight'));
+assert.ok(!index.routeEdges.get('ma205-fetters-latency').has('escape-latent'));
+assert.ok(!index.routes.has('sa820-fetters-first-two'));
+assert.ok(!index.routes.has('an388-fetters-profile-early'));
+assert.ok(index.routeEdges.get('an388-fetters-profile-full').has('profile-three-final'));
+assert.ok(index.routeEdges.get('sn2289-five-lower-residue').has('lower-eradicated-residue'));
+assert.ok(!index.routes.has('sa103-five-lower-residue'));

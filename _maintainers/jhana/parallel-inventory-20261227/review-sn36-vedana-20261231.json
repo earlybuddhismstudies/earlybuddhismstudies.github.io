@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-31",
+  "scope": "Frozen parallel-10.json: SN 36.11, 36.15, 36.17, 36.19",
+  "status": "bounded-frozen-relations-reviewed; additional-edition-access-gap",
+  "method": "Read all bounded Pāli and Chinese discourse files at frozen pins; compare each catalogue relation with its actual textual scope. Do not equate catalogue relation with coextensive contents or claim independent specialist review.",
+  "sources": {
+    "sn36.11": {
+      "repo": "suttacentral/bilara-data",
+      "ref": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/sn/sn36/sn36.11_root-pli-ms.json",
+      "sha": "ceb2e0f6e878511a4537d3a336be469243ef1446",
+      "scope": "entire bounded discourse, original language"
+    },
+    "sn36.15": {
+      "repo": "suttacentral/bilara-data",
+      "ref": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/sn/sn36/sn36.15_root-pli-ms.json",
+      "sha": "e45de24a66686d795d0eebd8f1ece80182d24c1e",
+      "scope": "entire bounded discourse, original language"
+    },
+    "sn36.17": {
+      "repo": "suttacentral/bilara-data",
+      "ref": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/sn/sn36/sn36.17_root-pli-ms.json",
+      "sha": "b9fef601a4c549e9b2befd61781017349df1416b",
+      "scope": "entire bounded discourse, original language"
+    },
+    "sn36.19": {
+      "repo": "suttacentral/bilara-data",
+      "ref": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/sn/sn36/sn36.19_root-pli-ms.json",
+      "sha": "f05cbf2c3b394cd98f2d287a8a8417ea127cb7f4",
+      "scope": "entire bounded discourse, original language"
+    },
+    "sa473": {
+      "repo": "suttacentral/sc-data",
+      "ref": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "path": "html_text/lzh/sutta/sa/sa401-500/sa473.html",
+      "sha": "bbd2280e994026e8980c0adafb61f1b9a3a472e4",
+      "scope": "entire bounded discourse, original language"
+    },
+    "sa474": {
+      "repo": "suttacentral/sc-data",
+      "ref": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "path": "html_text/lzh/sutta/sa/sa401-500/sa474.html",
+      "sha": "90668a8b639cc0016f212ebb642deb810a4cefcf",
+      "scope": "entire bounded discourse, original language"
+    },
+    "sa476": {
+      "repo": "suttacentral/sc-data",
+      "ref": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "path": "html_text/lzh/sutta/sa/sa401-500/sa476.html",
+      "sha": "31447d170e3342d8caa3bad9dd2d7db344feb642",
+      "scope": "entire bounded discourse, original language"
+    },
+    "sa485": {
+      "repo": "suttacentral/sc-data",
+      "ref": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "path": "html_text/lzh/sutta/sa/sa401-500/sa485.html",
+      "sha": "1297c1ed93f394767d83a06ce73992fe0ec70d2c",
+      "scope": "entire bounded discourse, original language"
+    }
+  },
+  "rows": [
+    {
+      "base": "sn36.11",
+      "witness": "sa473",
+      "relations": [
+        "full"
+      ],
+      "status": "original-language-reviewed",
+      "finding": "T II 121a09–17: change and conditioned impermanence explain all feeling counted as dukkha; verse connects wisdom regarding feeling to ending influxes; no numbered attainment sequence. Related to SN 36.15/17 only on overlapping subject; no equivalent seven-question scheme here."
+    },
+    {
+      "base": "sn36.11",
+      "witness": "sa474",
+      "relations": [
+        "full"
+      ],
+      "status": "original-language-reviewed",
+      "finding": "T II 121a19–b25: adds progressive cessation and stilling as explanatory grounds, not just as separate continuation. Two ninefold lists include the formless attainments and cessation of perception and feeling; release from desire, aversion and delusion follows separately as unsurpassed stilling, not within the nine. SN 36.11 gives progressive lists after the impermanence explanation; its six stillings include final root-ending, as does SN 36.17. SN 36.15 final series explicitly resumes through formless attainments. No claim of deliberately suspending breathing or eradication of latent tendencies in ordinary jhāna."
+    },
+    {
+      "base": "sn36.15",
+      "witness": "sa473",
+      "relations": [
+        "resembling"
+      ],
+      "status": "original-language-reviewed",
+      "finding": "T II 121a09–17: change and conditioned impermanence explain all feeling counted as dukkha; verse connects wisdom regarding feeling to ending influxes; no numbered attainment sequence. Related to SN 36.15/17 only on overlapping subject; no equivalent seven-question scheme here."
+    },
+    {
+      "base": "sn36.15",
+      "witness": "sa474",
+      "relations": [
+        "resembling"
+      ],
+      "status": "original-language-reviewed",
+      "finding": "T II 121a19–b25: adds progressive cessation and stilling as explanatory grounds, not just as separate continuation. Two ninefold lists include the formless attainments and cessation of perception and feeling; release from desire, aversion and delusion follows separately as unsurpassed stilling, not within the nine. SN 36.11 gives progressive lists after the impermanence explanation; its six stillings include final root-ending, as does SN 36.17. SN 36.15 final series explicitly resumes through formless attainments. No claim of deliberately suspending breathing or eradication of latent tendencies in ordinary jhāna."
+    },
+    {
+      "base": "sn36.15",
+      "witness": "sa476",
+      "relations": [
+        "resembling"
+      ],
+      "status": "original-language-reviewed",
+      "finding": "T II 121c14–28: solitary meditative reflection (禪思), eight questions including paths to origin and cessation. Three tones; origin/cessation via contact; path to origin via delighting, praising, becoming attached and holding firmly to feeling; path to cessation the opposite (negative scope read over the coordinated expressions); gratification pleasure and joy, drawback liability to change, escape abandoning desire/lust. SN 36.15/17 retain seven questions, explicitly noble eightfold path to cessation and dukkha among drawbacks. SĀ 476 contains no numbered dhyāna, no attainment-cessation list, no explicit eightfold-path formula, no separate explicit dukkha term in the drawback clause. Conditional events and appropriative response are distinguishable; no instruction immediately to end felt experience."
+    },
+    {
+      "base": "sn36.17",
+      "witness": "sa473",
+      "relations": [
+        "resembling"
+      ],
+      "status": "original-language-reviewed",
+      "finding": "T II 121a09–17: change and conditioned impermanence explain all feeling counted as dukkha; verse connects wisdom regarding feeling to ending influxes; no numbered attainment sequence. Related to SN 36.15/17 only on overlapping subject; no equivalent seven-question scheme here."
+    },
+    {
+      "base": "sn36.17",
+      "witness": "sa474",
+      "relations": [
+        "resembling"
+      ],
+      "status": "original-language-reviewed",
+      "finding": "T II 121a19–b25: adds progressive cessation and stilling as explanatory grounds, not just as separate continuation. Two ninefold lists include the formless attainments and cessation of perception and feeling; release from desire, aversion and delusion follows separately as unsurpassed stilling, not within the nine. SN 36.11 gives progressive lists after the impermanence explanation; its six stillings include final root-ending, as does SN 36.17. SN 36.15 final series explicitly resumes through formless attainments. No claim of deliberately suspending breathing or eradication of latent tendencies in ordinary jhāna."
+    },
+    {
+      "base": "sn36.17",
+      "witness": "sa476",
+      "relations": [
+        "resembling"
+      ],
+      "status": "original-language-reviewed",
+      "finding": "T II 121c14–28: solitary meditative reflection (禪思), eight questions including paths to origin and cessation. Three tones; origin/cessation via contact; path to origin via delighting, praising, becoming attached and holding firmly to feeling; path to cessation the opposite (negative scope read over the coordinated expressions); gratification pleasure and joy, drawback liability to change, escape abandoning desire/lust. SN 36.15/17 retain seven questions, explicitly noble eightfold path to cessation and dukkha among drawbacks. SĀ 476 contains no numbered dhyāna, no attainment-cessation list, no explicit eightfold-path formula, no separate explicit dukkha term in the drawback clause. Conditional events and appropriative response are distinguishable; no instruction immediately to end felt experience."
+    },
+    {
+      "base": "sn36.19",
+      "witness": "sa485",
+      "relations": [
+        "resembling"
+      ],
+      "status": "original-language-reviewed",
+      "finding": "T II 123c21–124b17: interlocutor Bimbisāra rather than carpenter; counts 1, 2 (bodily/mental), 3, 4 (desire/form/formless/unbound), 5, 6, 18, 36, 108 and countless; SN 36.19 counts 2, 3, 5, 6, 18, 36, 108. Both use adaptable classifications to avoid disputes; SĀ 485 explicitly contrasts sensual and non-sensual feelings, begins first and second dhyāna before abbreviation, concludes comparative happiness of cessation and four named kinds of happiness (renunciation, seclusion, cessation, awakening). SN 36.19 §16 explicitly refuses to restrict happiness to pleasant feeling. Prior EBS Sukha and Vedanā already cover these findings; no duplicate public entry."
+    },
+    {
+      "base": "sn36.19",
+      "witness": "sht-sutta12",
+      "relations": [
+        "full"
+      ],
+      "edition": "SHT II 51a pp. 7–11; SHT IX p. 370",
+      "status": "bounded-original-language-edition-passage-reviewed",
+      "source": {
+        "scope": "Direct visual reading of introduction, relevant edited Sanskrit and notes, not manuscript collation.",
+        "urls": [
+          "https://content.staatsbibliothek-berlin.de/dms/PPN187941239X/1200/0/00000021.jpg",
+          "https://content.staatsbibliothek-berlin.de/dms/PPN187941239X/1200/0/00000022.jpg",
+          "https://content.staatsbibliothek-berlin.de/dms/PPN187941239X/1200/0/00000023.jpg",
+          "https://content.staatsbibliothek-berlin.de/dms/PPN187941239X/1200/0/00000024.jpg",
+          "https://content.staatsbibliothek-berlin.de/dms/PPN187941239X/1200/0/00000025.jpg",
+          "https://content.staatsbibliothek-berlin.de/dms/PPN187963595X/1200/0/00000386.jpg"
+        ],
+        "locus": "V3–8; R3–7; SHT IX revised R7",
+        "finding": "Partial Sanskrit sensual/renunciation happiness contrast; first and second dhyāna explicitly named in abbreviated damaged text; cessation of perception and feeling; outsider charge and final four kinds of happiness. R6–7 has awakening before nirvāṇa in edited text; the German prose summary p. 9 reverses order. SHT IX p. 370 includes refound fragments and retains restored text; compare physical survival versus restoration. Chinese SĀ 485 lists cessation then awakening. Expansion in edition notes using Mahāvyutpatti is not surviving manuscript wording. No continuous intervening sequence certified."
+      }
+    },
+    {
+      "base": "sn36.19",
+      "witness": "sht-sutta79",
+      "relations": [
+        "full"
+      ],
+      "edition": "SHT VIII 1863 p. 54",
+      "status": "bounded-original-language-edition-passage-reviewed",
+      "source": {
+        "witness": "SHT VIII 1863",
+        "locus": "Klaus Wille 2000, p. 54, entry 1863, Va (Vorläufige Nr. X 278), source image scan 68",
+        "url": "https://content.staatsbibliothek-berlin.de/dc/PPN1879660768-0068/full/full/0/default.jpg",
+        "scope": "Direct visual reading of Va and editorial discussion pp. 54–55; not manuscript collation.",
+        "finding": "Va visibly contains damaged wording for Udāyin, sukhāni, and niṣkramya. The editor explicitly places Va at the end of SĀ 485 and compares SHT II 51a R6. Adjacent Vb–e and R concern other discourses in the Vedanāsaṃyukta; do not extend the MN 59 / SN 36.19 parallel to those lines or restore the complete missing wording. Supports a bounded parallel in the ending, no continuous jhāna sequence. The continuation places Va at end of SĀ 485, Vb–d within SĀ 486, Ra within the shared 488/489 material, Rc at end of 489, and Rd–e near start of 483; lost lines prevent certifying every intervening short text.",
+        "continuation_url": "https://content.staatsbibliothek-berlin.de/dms/PPN1879660768/1200/0/00000069.jpg"
+      }
+    }
+  ],
+  "additional_bibliographic_candidates": [
+    {
+      "witness": "SHT VIII 1884",
+      "locus": "p. 73, Va–b",
+      "status": "bounded-original-language-edition-passage-reviewed; additional candidate",
+      "source": {
+        "witness": "SHT VIII 1884",
+        "locus": "Klaus Wille 2000, p. 73, entry 1884, Va–b (Vorläufige Nr. X 370), source image scan 87",
+        "url": "https://content.staatsbibliothek-berlin.de/dc/PPN1879660768-0087/full/full/0/default.jpg",
+        "scope": "Direct visual reading of Va–b and pp. 73–74 editorial continuation; not manuscript collation.",
+        "finding": "Va includes damaged śākyaputrīyā and vadant(i), Vb includes sukhaṃ idam eva saṃdhāy… with broken adjacent material. The edition identifies the fragment with SĀ 485–489 and 483; 1863 entry notes it is from a different manuscript on palaeographic grounds. Anālayo 2011 p.335 n.129 identifies Va–b as the conclusion of the same discourse family. These short damaged phrases do not independently establish a full formula or sequence; attribution of each line to a precise corresponding clause remains partial. The continuation identifies Va–b with SĀ 485 (T II 124b12ff), Vc–e with SĀ 486, probable Ra with 487, Rb–d with 488/489 and Re uncertain (possibly 483). The ekadharme phrase belongs to the next text. Do not treat Vd as part of the 485 enumeration.",
+        "continuation_url": "https://content.staatsbibliothek-berlin.de/dms/PPN1879660768/1200/0/00000088.jpg"
+      }
+    },
+    {
+      "witness": "D 4094 (Up 6007 and 6010)",
+      "status": "bounded-original-language-transcription-reviewed",
+      "repo": "Esukhia/derge-tengyur",
+      "ref": "174653137d62af481f53c6ae3dc842bf8629323e",
+      "path": "text/147_མངོན་པ།_ཉུ.txt",
+      "sha": "3f9e2cf8242fece0bb3649d167f54842cf84bc80",
+      "loci": [
+        "nyu 4b.7–6a.2",
+        "nyu 6a.2–7a.3"
+      ],
+      "urls": [
+        "https://github.com/Esukhia/derge-tengyur/blob/174653137d62af481f53c6ae3dc842bf8629323e/text/147_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%89%E0%BD%B4.txt#L53-L72",
+        "https://github.com/Esukhia/derge-tengyur/blob/174653137d62af481f53c6ae3dc842bf8629323e/text/147_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%89%E0%BD%B4.txt#L72-L89"
+      ],
+      "finding": "Up 6007 corroborates the feeling classification, including four categories sensual/form/formless/influx-free and the dispute; ends before happiness ladder. Positive dispute half lacks explicit negation in pinned D text, Dhammadinnā n.86 proposes supplying it; distinguish text and editorial emendation. Up 6010 lists four dhyānas then cessation of perception and feeling; first list 'du byed and tshor ba, second 'du shes and tshor ba. Higher cessation explicitly numbered sixth at 6b.7 and 7a.2 and defined at 7a.1 by mental release from desire, aversion, delusion; parallels six stillings in SN 36.17. Closing verse parallels SĀ 473. No named formless stages; no automatic restoration or rejection."
+    },
+    {
+      "witness": "Q 5595 (Up 6007, 6010)",
+      "loci": [
+        "thu 36a7–37b6",
+        "thu 37b6–39a5"
+      ],
+      "status": "identified; comparative published edition notes consulted; original edition not directly accessed",
+      "finding": "Dhammadinnā 2019 compares Cone, Derge (incl. comparative edition B), Golden, Narthang, Peking and reports selected variants, not a complete diplomatic transcription of Q. No claim of independent Q or all six edition collation."
+    }
+  ],
+  "bibliography": [
+    {
+      "title": "Anālayo, A Comparative Study of the Majjhima-nikāya (2011), pp. 335–339, nn. 129, 133–134, 143, 146",
+      "status": "consulted supplied volume 1; secondary report and edition loci, not source transcription verification"
+    },
+    {
+      "url": "https://dhammatalks.net/suttacentral/sc2016/sc/sn36.19.html",
+      "status": "consulted; catalogue only; IDs SHT 12 = 51a, SHT 79 = 1863"
+    },
+    {
+      "title": "Dhammadinnā (2019), Discourses on feeling tones (vedanā) quoted in Śamathadeva's Abhidharmakośopāyikā-ṭīkā, IIJBS 20, pp. 159–184; esp. pp. 163–169 and 174–179",
+      "url": "https://www.academia.edu/38023661/Discourses_on_feeling_tones_vedan%C4%81_quoted_in_%C5%9Aamathadeva_s_Abhidharmako%C5%9Bop%C4%81yik%C4%81_%E1%B9%AD%C4%ABk%C4%81",
+      "status": "Consulted translation and critical comparative notes (secondary evidence for Q; not direct edition collation)."
+    }
+  ],
+  "propagation": [
+    "study/jhana/index.html",
+    "ethical-purification-to-jhana-research.html",
+    "ethical-purification-to-jhana.html",
+    "study/vedana/index.html",
+    "study/satipatthana/index.html",
+    "study/passaddhi/index.html",
+    "study/sukha/index.html",
+    "study/nirodha/index.html",
+    "study/dukkha/index.html"
+  ],
+  "limits": "Eleven frozen catalogue relations now checked across eight original-language Pāli/Chinese files and two relevant printed Sanskrit passages; SHT VIII 1884 additional candidate and D 4094 bounded quotations directly consulted. No global completeness claim; Q 5595 and independent manuscript/edition collation remain access gaps. Stated edition restorations and neighbouring texts excluded from continuous preserved witness claims.",
+  "sanskrit_followup": [
+    {
+      "scope": "Direct visual reading of introduction, relevant edited Sanskrit and notes, not manuscript collation.",
+      "urls": [
+        "https://content.staatsbibliothek-berlin.de/dms/PPN187941239X/1200/0/00000021.jpg",
+        "https://content.staatsbibliothek-berlin.de/dms/PPN187941239X/1200/0/00000022.jpg",
+        "https://content.staatsbibliothek-berlin.de/dms/PPN187941239X/1200/0/00000023.jpg",
+        "https://content.staatsbibliothek-berlin.de/dms/PPN187941239X/1200/0/00000024.jpg",
+        "https://content.staatsbibliothek-berlin.de/dms/PPN187941239X/1200/0/00000025.jpg",
+        "https://content.staatsbibliothek-berlin.de/dms/PPN187963595X/1200/0/00000386.jpg"
+      ],
+      "locus": "V3–8; R3–7; SHT IX revised R7",
+      "finding": "Partial Sanskrit sensual/renunciation happiness contrast; first and second dhyāna explicitly named in abbreviated damaged text; cessation of perception and feeling; outsider charge and final four kinds of happiness. R6–7 has awakening before nirvāṇa in edited text; the German prose summary p. 9 reverses order. SHT IX p. 370 includes refound fragments and retains restored text; compare physical survival versus restoration. Chinese SĀ 485 lists cessation then awakening. Expansion in edition notes using Mahāvyutpatti is not surviving manuscript wording. No continuous intervening sequence certified."
+    },
+    {
+      "witness": "SHT VIII 1863",
+      "locus": "Klaus Wille 2000, p. 54, entry 1863, Va (Vorläufige Nr. X 278), source image scan 68",
+      "url": "https://content.staatsbibliothek-berlin.de/dc/PPN1879660768-0068/full/full/0/default.jpg",
+      "scope": "Direct visual reading of Va and editorial discussion pp. 54–55; not manuscript collation.",
+      "finding": "Va visibly contains damaged wording for Udāyin, sukhāni, and niṣkramya. The editor explicitly places Va at the end of SĀ 485 and compares SHT II 51a R6. Adjacent Vb–e and R concern other discourses in the Vedanāsaṃyukta; do not extend the MN 59 / SN 36.19 parallel to those lines or restore the complete missing wording. Supports a bounded parallel in the ending, no continuous jhāna sequence. The continuation places Va at end of SĀ 485, Vb–d within SĀ 486, Ra within the shared 488/489 material, Rc at end of 489, and Rd–e near start of 483; lost lines prevent certifying every intervening short text.",
+      "continuation_url": "https://content.staatsbibliothek-berlin.de/dms/PPN1879660768/1200/0/00000069.jpg"
+    },
+    {
+      "witness": "SHT VIII 1884",
+      "locus": "Klaus Wille 2000, p. 73, entry 1884, Va–b (Vorläufige Nr. X 370), source image scan 87",
+      "url": "https://content.staatsbibliothek-berlin.de/dc/PPN1879660768-0087/full/full/0/default.jpg",
+      "scope": "Direct visual reading of Va–b and pp. 73–74 editorial continuation; not manuscript collation.",
+      "finding": "Va includes damaged śākyaputrīyā and vadant(i), Vb includes sukhaṃ idam eva saṃdhāy… with broken adjacent material. The edition identifies the fragment with SĀ 485–489 and 483; 1863 entry notes it is from a different manuscript on palaeographic grounds. Anālayo 2011 p.335 n.129 identifies Va–b as the conclusion of the same discourse family. These short damaged phrases do not independently establish a full formula or sequence; attribution of each line to a precise corresponding clause remains partial. The continuation identifies Va–b with SĀ 485 (T II 124b12ff), Vc–e with SĀ 486, probable Ra with 487, Rb–d with 488/489 and Re uncertain (possibly 483). The ekadharme phrase belongs to the next text. Do not treat Vd as part of the 485 enumeration.",
+      "continuation_url": "https://content.staatsbibliothek-berlin.de/dms/PPN1879660768/1200/0/00000088.jpg"
+    }
+  ],
+  "q5595_catalogue_followup": {
+    "status": "edition still not directly accessed",
+    "catalogue": "https://web.otani.ac.jp/cri/twrpe/peking/volume.html",
+    "specific_catalogue_entry": "mngon pa'i bstan bcos, thu",
+    "entry_url": "https://web.otani.ac.jp/cri/twrpe/peking/tibet.php?key=peking_vol&page=0&re_num=-1&word=mngon+pa%27i+bstan+bcos%2C+thu",
+    "finding": "University volume list retrieved, linked entry inaccessible via web search. Online blockprint PDF scope advertised as Madhyamaka and Yogācāra sections, not this volume. DILA project identifies Q5595 and edition work; no direct Q text acquired. Retain prior comparative notes and direct Derge reading, no unsupported closed status."
+  }
+}

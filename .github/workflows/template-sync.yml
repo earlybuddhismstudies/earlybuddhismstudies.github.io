@@ -63,7 +63,10 @@ env:
 jobs:
   audit:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    # A shared registry change can require the complete desktop/mobile/large
+    # viewport suite across all concept readers. The previous eight-minute
+    # budget cut that suite short; keep every assertion and allow it to finish.
+    timeout-minutes: 18
     outputs:
       changed: ${{ steps.result.outputs.changed }}
       patch_sha256: ${{ steps.result.outputs.patch_sha256 }}
