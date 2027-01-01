@@ -73,17 +73,17 @@
   ],
   "summary": {
     "frozen_pairs": 1219,
-    "indexed_pairs": 819,
-    "unmapped_pairs": 400,
+    "indexed_pairs": 832,
+    "unmapped_pairs": 387,
     "base_groups_with_index_records": 171,
-    "base_groups_all_pairs_mapped": 159,
+    "base_groups_all_pairs_mapped": 160,
     "base_groups_unmapped_entirely": 50,
     "routing_classes": {
       "review-record": 651,
-      "related-or-bounded-record": 113,
-      "unresolved-or-locator-only": 47,
+      "related-or-bounded-record": 119,
+      "unresolved-or-locator-only": 50,
       "mixed-review-and-gap-records": 7,
-      "screen-only": 1
+      "screen-only": 5
     },
     "unmatched_source_records": 25
   },
@@ -351,6 +351,11 @@
       "blob": "11ab75d49157e7b6ed4ad8ba6840bc2cd4962708",
       "base_revision": "fec1f15eaa0923dede1e8263e1c3c72891206f03",
       "scope": "Thirty bounded or direct MN85 routes, including reused original awakening checks; thirteen remain unmapped, and mapped bounded edition gaps remain explicit. Previously closed SHT VI/VIII editions retained; revision corrects stale historical TODO."
+    },
+    "review-mn85-vinaya-20270101.md": {
+      "blob": "c1c0f417435a2b398239907149324d9e3d177623",
+      "base_revision": "0a77317fe5f1daf485a64402bf4843cb5a0e7b62",
+      "scope": "13 final MN85 catalogue routes: six bounded records, four unspecific host screens, three unresolved edition references. Corrected separate Mahīśāsaka frame and same-family multilingual first-teaching review."
     }
   },
   "review_references": [
@@ -4326,6 +4331,97 @@
       "status": "Subaši Uvs21.1 (f22v3 partial ṣṇ…-kṣay…muk-taḥ, restored letters), 21.4 cooling/nirvṛti, 21.5 surviving first half and second missing, 21.19 heavily damaged mountain and palace, last two lines not surviving. Supports constrained reading rather than fully preserved verses; do not treat reconstructions as manuscript letters.",
       "kind": "related-or-bounded-record",
       "notes": "Direct or reused original-language evidence; bounded source scope and physical/editorial distinction recorded in dossier."
+    },
+    {
+      "source": "review-mn85-vinaya-20270101.md",
+      "locator": "L17",
+      "status": "Catuṣpariṣatsūtra II.8: exact edition/locating convention remains unverified. MN85:49.24–27 is the Upaka victory verse. SF259 Wal10.8 is entirely supplied, so cannot close this separate reference. Targeted external edition search did not return the specific original.",
+      "kind": "unresolved-or-locator-only",
+      "notes": "Direct or reused bounded original review only where recorded; gaps and screens are not confirmed parallels."
+    },
+    {
+      "source": "review-mn85-vinaya-20270101.md",
+      "locator": "L18",
+      "status": "Lal17a is a combined catalogue reference to Lalitavistara 17 and 22, Vaidya 1958b pp181–193 and 250–253 (catalogue), Lefmann 1902 pp246–264 and 343–350. Rechecked Vaidya [17](https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/lal/lal17.html) SC1–7 (formless attainment, faith, effort, mindfulness, samādhi, wisdom and insufficiency) and [22](https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/lal/lal22.html) SC1–4 (four dhyānas and variant order of higher knowledges). Reuse rows 55, 58 and prior awakening reviews; not a new independent witness or complete collation of every verse within catalogue ranges.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct or reused bounded original review only where recorded; gaps and screens are not confirmed parallels."
+    },
+    {
+      "source": "review-mn85-vinaya-20270101.md",
+      "locator": "L19",
+      "status": "[Dharmaguptaka Kd15](https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/vinaya/lzh-dg-kd/lzh-dg-kd15.html), T XXII909b08ff, actual schism chapter; 910a16–b16 includes a royal archery story in a different narrative. The catalogue supplies no target segment. Host inspected but no precise MN85 equivalent established; not a negative finding about the entire tradition.",
+      "kind": "screen-only",
+      "notes": "Direct or reused bounded original review only where recorded; gaps and screens are not confirmed parallels."
+    },
+    {
+      "source": "review-mn85-vinaya-20270101.md",
+      "locator": "L20",
+      "status": "[Mahīśāsaka Kd11](https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/vinaya/lzh-mi-kd/lzh-mi-kd11.html), T XXII164a20ff, actual schism chapter; five ascetic rules at 164a26–b02 are not MN85's five striving qualities. Target segment unspecified. The corrected, separate Bodhi-cloth match is T1421 74b12–74c10 below. Keep its positive comparison outside the frozen relation; do not silently substitute one host for another.",
+      "kind": "screen-only",
+      "notes": "Direct or reused bounded original review only where recorded; gaps and screens are not confirmed parallels."
+    },
+    {
+      "source": "review-mn85-vinaya-20270101.md",
+      "locator": "L21",
+      "status": "[Mūlasarvāstivāda T1450](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T24/T24n1450.xml), XXIV125c29–128c12, with first-teaching passage 127b24–128c12. Original CBETA text checked; opening, wise attention, Dharma-eye and release sequence detailed below. Same textual tradition as Sanskrit SBV and Tibetan D1; not three independent transmissions. Row83 overlaps this witness.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct or reused bounded original review only where recorded; gaps and screens are not confirmed parallels."
+    },
+    {
+      "source": "review-mn85-vinaya-20270101.md",
+      "locator": "L22",
+      "status": "[Sarvāstivāda Kd16](https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/vinaya/lzh-sarv-kd/lzh-sarv-kd16.html), T XXIII257a07ff, schism context, 257a24–27 advice against supernatural display and about impermanence. Target segment not specified; scope screen only, no verified positive corresponding locus.",
+      "kind": "screen-only",
+      "notes": "Direct or reused bounded original review only where recorded; gaps and screens are not confirmed parallels."
+    },
+    {
+      "source": "review-mn85-vinaya-20270101.md",
+      "locator": "L23",
+      "status": "[Pāli Kd17](https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/vinaya/pli-tv-kd/pli-tv-kd17_root-pli-ms.json), beginning 1.1.1ff, different account of the Sakyan princes and Bhaddiya. Search within root for Bodhi, kokanada, pañcavagg, ārāḷ, upaka and rājakumāra did not identify a target locus. Catalogue supplies none. Host screen only, not a finding of complete absence.",
+      "kind": "screen-only",
+      "notes": "Direct or reused bounded original review only where recorded; gaps and screens are not confirmed parallels."
+    },
+    {
+      "source": "review-mn85-vinaya-20270101.md",
+      "locator": "L24",
+      "status": "SF47, Hartmann 1991 no.12 p.77, identity with Hoernle 149/280 = Or.15009/106 established through Anālayo I 478 n.187; Kudo 2009 BLSF II.1 pp172–173, visual printed-edition review reused from README (f.185 r1–7/v1–7). Damaged striving, skill and ending-influx expressions, no surviving numbered dhyāna formula. Hartmann edition itself not separately retrieved; no duplicate physical witness.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct or reused bounded original review only where recorded; gaps and screens are not confirmed parallels."
+    },
+    {
+      "source": "review-mn85-vinaya-20270101.md",
+      "locator": "L25",
+      "status": "SF5, Bongard-Levin, Three New Fragments of the Bodharājakumārasūtra from Eastern Turkestan, JAOS 109 (1989), 509–512, DOI [10.2307/604072](https://doi.org/10.2307/604072). Anālayo I pp478–484 nn187,203,212 identifies SI B/14 1B (invitation), 2A4+B2 and 3A1+B4 (five qualities), 3A3 (even one quality). Published article record confirmed but edition text not obtained. Secondary report is not direct reading; retain source gap.",
+      "kind": "unresolved-or-locator-only",
+      "notes": "Direct or reused bounded original review only where recorded; gaps and screens are not confirmed parallels."
+    },
+    {
+      "source": "review-mn85-vinaya-20270101.md",
+      "locator": "L26",
+      "status": "SHT Sutta 28 = SHT III 931 and 997A. Reuse earlier direct visual printed-edition checks: 931a pp186–187, damaged dry-wood material and separation from unwholesome qualities; 997A pp258–259 damaged safety simile and related context; 997B separately has Bodha-palace opening. See README exact scans. Shared physical item, not two independent witnesses; not surviving full dhyāna formula.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct or reused bounded original review only where recorded; gaps and screens are not confirmed parallels."
+    },
+    {
+      "source": "review-mn85-vinaya-20270101.md",
+      "locator": "L27",
+      "status": "SHT Sutta 60 = SHT 1332, 1714, 1493, as pinned catalogue metadata; Sutta 61 overlaps 1332 and 1493. Anālayo's concordance to MN26 provides an edition lead but no verified original for these exact portions. Targeted searches did not retrieve actual pages. Keep relation to MN85:43–54 open; no inferred absence or separate witness counts.",
+      "kind": "unresolved-or-locator-only",
+      "notes": "Direct or reused bounded original review only where recorded; gaps and screens are not confirmed parallels."
+    },
+    {
+      "source": "review-mn85-vinaya-20270101.md",
+      "locator": "L28",
+      "status": "T1450.5 catalogue starts XXIV125c29. [CBETA original](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T24/T24n1450.xml) 125c29–128c12 checked within the relevant passage crossing juan 5/6. Mucilinda/seclusion, conditioned arising, Brahmā, teachers, Upaka and first instruction. Not a second source distinct from row65.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct or reused bounded original review only where recorded; gaps and screens are not confirmed parallels."
+    },
+    {
+      "source": "review-mn85-vinaya-20270101.md",
+      "locator": "L29",
+      "status": "[Derge D1 nga](https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/004-tagged.txt), 39b.3–45b.5; original-language Tibetan electronic edition inspected. Brahmā, teachers' deaths, Upaka, staged instruction and release detailed below. Compare same Mūlasarvāstivāda tradition across Sanskrit, Chinese and Tibetan versions.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct or reused bounded original review only where recorded; gaps and screens are not confirmed parallels."
     }
   ],
   "pairs": [
@@ -9711,6 +9807,18 @@
     },
     {
       "base": "mn85",
+      "witness": "Catuṣpariṣatsūtra II.8",
+      "inventory": [
+        "parallel-08.json",
+        48
+      ],
+      "routing_class": "unresolved-or-locator-only",
+      "refs": [
+        603
+      ]
+    },
+    {
+      "base": "mn85",
       "witness": "divy27",
       "inventory": [
         "parallel-08.json",
@@ -9795,6 +9903,18 @@
     },
     {
       "base": "mn85",
+      "witness": "lal17a",
+      "inventory": [
+        "parallel-08.json",
+        56
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        604
+      ]
+    },
+    {
+      "base": "mn85",
       "witness": "lal18",
       "inventory": [
         "parallel-08.json",
@@ -9855,6 +9975,18 @@
     },
     {
       "base": "mn85",
+      "witness": "lzh-dg-kd15",
+      "inventory": [
+        "parallel-08.json",
+        62
+      ],
+      "routing_class": "screen-only",
+      "refs": [
+        605
+      ]
+    },
+    {
+      "base": "mn85",
       "witness": "lzh-mi-kd1",
       "inventory": [
         "parallel-08.json",
@@ -9863,6 +9995,42 @@
       "routing_class": "related-or-bounded-record",
       "refs": [
         585
+      ]
+    },
+    {
+      "base": "mn85",
+      "witness": "lzh-mi-kd11",
+      "inventory": [
+        "parallel-08.json",
+        64
+      ],
+      "routing_class": "screen-only",
+      "refs": [
+        606
+      ]
+    },
+    {
+      "base": "mn85",
+      "witness": "lzh-mu-kd17",
+      "inventory": [
+        "parallel-08.json",
+        65
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        607
+      ]
+    },
+    {
+      "base": "mn85",
+      "witness": "lzh-sarv-kd16",
+      "inventory": [
+        "parallel-08.json",
+        66
+      ],
+      "routing_class": "screen-only",
+      "refs": [
+        608
       ]
     },
     {
@@ -9899,6 +10067,18 @@
       "routing_class": "review-record",
       "refs": [
         588
+      ]
+    },
+    {
+      "base": "mn85",
+      "witness": "pli-tv-kd17",
+      "inventory": [
+        "parallel-08.json",
+        70
+      ],
+      "routing_class": "screen-only",
+      "refs": [
+        609
       ]
     },
     {
@@ -9975,6 +10155,30 @@
     },
     {
       "base": "mn85",
+      "witness": "sf47",
+      "inventory": [
+        "parallel-08.json",
+        77
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        610
+      ]
+    },
+    {
+      "base": "mn85",
+      "witness": "sf5",
+      "inventory": [
+        "parallel-08.json",
+        78
+      ],
+      "routing_class": "unresolved-or-locator-only",
+      "refs": [
+        611
+      ]
+    },
+    {
+      "base": "mn85",
       "witness": "sf68",
       "inventory": [
         "parallel-08.json",
@@ -9987,6 +10191,18 @@
     },
     {
       "base": "mn85",
+      "witness": "sht-sutta28",
+      "inventory": [
+        "parallel-08.json",
+        80
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        612
+      ]
+    },
+    {
+      "base": "mn85",
       "witness": "sht-sutta33",
       "inventory": [
         "parallel-08.json",
@@ -9995,6 +10211,30 @@
       "routing_class": "related-or-bounded-record",
       "refs": [
         182
+      ]
+    },
+    {
+      "base": "mn85",
+      "witness": "sht-sutta60",
+      "inventory": [
+        "parallel-08.json",
+        82
+      ],
+      "routing_class": "unresolved-or-locator-only",
+      "refs": [
+        613
+      ]
+    },
+    {
+      "base": "mn85",
+      "witness": "t1450.5",
+      "inventory": [
+        "parallel-08.json",
+        83
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        614
       ]
     },
     {
@@ -10094,6 +10334,18 @@
       ]
     },
     {
+      "base": "mn85",
+      "witness": "xct-mu-kd17",
+      "inventory": [
+        "parallel-08.json",
+        92
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        615
+      ]
+    },
+    {
       "base": "mn93",
       "witness": "ea40.9",
       "inventory": [
@@ -10127,6 +10379,32 @@
       "routing_class": "review-record",
       "refs": [
         183
+      ]
+    },
+    {
+      "base": "mn98",
+      "witness": "Uttarādhyayanasūtra 19",
+      "inventory": [
+        "parallel-09.json",
+        32
+      ],
+      "routing_class": "unresolved-or-locator-only",
+      "refs": [
+        456,
+        457
+      ]
+    },
+    {
+      "base": "mn98",
+      "witness": "Uttarādhyayanasūtra 25",
+      "inventory": [
+        "parallel-09.json",
+        33
+      ],
+      "routing_class": "unresolved-or-locator-only",
+      "refs": [
+        458,
+        457
       ]
     },
     {
@@ -10192,32 +10470,6 @@
       "refs": [
         464,
         460
-      ]
-    },
-    {
-      "base": "mn98",
-      "witness": "Uttarādhyayanasūtra 19",
-      "inventory": [
-        "parallel-09.json",
-        32
-      ],
-      "routing_class": "unresolved-or-locator-only",
-      "refs": [
-        456,
-        457
-      ]
-    },
-    {
-      "base": "mn98",
-      "witness": "Uttarādhyayanasūtra 25",
-      "inventory": [
-        "parallel-09.json",
-        33
-      ],
-      "routing_class": "unresolved-or-locator-only",
-      "refs": [
-        458,
-        457
       ]
     },
     {
@@ -11896,6 +12148,18 @@
     },
     {
       "base": "snp1.3",
+      "witness": "Mūlasarvāstivādivinaya (Gilgit III.ii.185)",
+      "inventory": [
+        "parallel-10.json",
+        97
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        238
+      ]
+    },
+    {
+      "base": "snp1.3",
       "witness": "gf5b",
       "inventory": [
         "parallel-10.json",
@@ -11940,18 +12204,6 @@
       "routing_class": "review-record",
       "refs": [
         239
-      ]
-    },
-    {
-      "base": "snp1.3",
-      "witness": "Mūlasarvāstivādivinaya (Gilgit III.ii.185)",
-      "inventory": [
-        "parallel-10.json",
-        97
-      ],
-      "routing_class": "review-record",
-      "refs": [
-        238
       ]
     },
     {
@@ -12376,6 +12628,30 @@
     },
     {
       "base": "snp3.9",
+      "witness": "Uttarādhyayanasūtra 19",
+      "inventory": [
+        "parallel-11.json",
+        37
+      ],
+      "routing_class": "unresolved-or-locator-only",
+      "refs": [
+        244
+      ]
+    },
+    {
+      "base": "snp3.9",
+      "witness": "Uttarādhyayanasūtra 25",
+      "inventory": [
+        "parallel-11.json",
+        38
+      ],
+      "routing_class": "unresolved-or-locator-only",
+      "refs": [
+        244
+      ]
+    },
+    {
+      "base": "snp3.9",
       "witness": "gdhp1-50",
       "inventory": [
         "parallel-11.json",
@@ -12432,30 +12708,6 @@
       "routing_class": "review-record",
       "refs": [
         245
-      ]
-    },
-    {
-      "base": "snp3.9",
-      "witness": "Uttarādhyayanasūtra 19",
-      "inventory": [
-        "parallel-11.json",
-        37
-      ],
-      "routing_class": "unresolved-or-locator-only",
-      "refs": [
-        244
-      ]
-    },
-    {
-      "base": "snp3.9",
-      "witness": "Uttarādhyayanasūtra 25",
-      "inventory": [
-        "parallel-11.json",
-        38
-      ],
-      "routing_class": "unresolved-or-locator-only",
-      "refs": [
-        244
       ]
     },
     {
@@ -12736,18 +12988,6 @@
     },
     {
       "base": "thag15.2",
-      "witness": "ma118",
-      "inventory": [
-        "parallel-11.json",
-        68
-      ],
-      "routing_class": "review-record",
-      "refs": [
-        252
-      ]
-    },
-    {
-      "base": "thag15.2",
       "witness": "Uttarādhyayanasūtra 25",
       "inventory": [
         "parallel-11.json",
@@ -12756,6 +12996,18 @@
       "routing_class": "unresolved-or-locator-only",
       "refs": [
         251
+      ]
+    },
+    {
+      "base": "thag15.2",
+      "witness": "ma118",
+      "inventory": [
+        "parallel-11.json",
+        68
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        252
       ]
     },
     {
@@ -15284,9 +15536,9 @@
     {
       "base": "mn85",
       "total": 45,
-      "matched": 32,
-      "review": 32,
-      "gap": 0
+      "matched": 45,
+      "review": 38,
+      "gap": 7
     },
     {
       "base": "mn86",
@@ -16044,5 +16296,5 @@
       "sf63": "Hartmann 1991: 258–260"
     }
   },
-  "next": "Reconcile remaining prose groups; prioritize the large MN85 and DN14 groups and accessible editions, including the additional MN66 SHT I 186b and Q5595 locators if obtainable. Crosswalk is not a completion measure. The Saṅgīti/Dāśottara and MN66 reader integration commits require independent deployment verification."
+  "next": "Proceed with DN14 and other unmapped groups; pursue exact MN85 gaps (Catuṣpariṣatsūtra II.8, SF5, SHT60, four unspecified Vinaya host loci), MN66 SHT I186b and Q5595. Verify deployment separately; a mapped relation is not a completion measure."
 }
