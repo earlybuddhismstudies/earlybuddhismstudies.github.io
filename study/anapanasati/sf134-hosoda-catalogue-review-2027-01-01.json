@@ -1,0 +1,385 @@
+{
+  "id": "anapanasati-sf134-hosoda-catalogue-review-20270101",
+  "reviewed": "2027-01-01",
+  "status": "historical-comparison-located-catalogue-scope-unresolved",
+  "ebs_base_revision": "080a63cec7caa7367898c79736bd4ffcead5a3a2",
+  "scope": "SF134 catalogue provenance, the older SĀ813 identification of SHT I614, and the distinct training fragment SHT I613. No new breathing-formula attestation.",
+  "ebs_first": {
+    "reused": [
+      "study/anapanasati/sht614-sf134-edition-review-2027-01-01.json",
+      "scripts/concept-reviews.json: anapanasati/sn54.10/sa813",
+      "study/anapanasati/index.html#four-approaches",
+      "_maintainers/reviews/threefold-witnesses-20261228.md",
+      "_maintainers/jhana/parallel-inventory-20261227/review-batch-thorns-horse-views-20261229.json"
+    ],
+    "missing": "EBS held the SF134 relation but neither its exact Sanskrit locus nor its editorial origin. Its earlier Hosoda reuse concerned the separate folios157–173, not the IV/SĀ813 discussion.",
+    "external_scope": "Exact pinned catalogue files and selected historical snapshots; official SHT I613 page images; publisher PDF of Hosoda1989. No broad discovery search.",
+    "uploaded_literature": [
+      "Sujato, A History of Mindfulness, printed197 §56: SN54.10/SA813/Skt; printed64 n4 refers to SuttaCentral tables. These references do not identify a preserved SF134 passage.",
+      "Anālayo, Comparative Study vol1, printed76 n254: SHT I614/Pischel1143 and Hosoda1989a:544; the volume2 bibliography separates an 1989a item on pp185–206. The article reviewed here is cited by title, journal, pages and DOI rather than silently normalizing the year-letter discrepancy."
+    ]
+  },
+  "catalogue": {
+    "repository": "suttacentral/sc-data",
+    "pin": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+    "records": [
+      {
+        "uid": "sf134",
+        "acronym": "SF 134",
+        "alt_acronym": null,
+        "volpage": "Pischel 1904b",
+        "alt_volpage": null,
+        "alt_name": null,
+        "biblio_uid": "plis1904b"
+      },
+      {
+        "uid": "sf135",
+        "acronym": "SF 135",
+        "alt_acronym": null,
+        "volpage": "Pischel 1904b: 1141",
+        "alt_volpage": null,
+        "alt_name": null,
+        "biblio_uid": "plis1904b"
+      }
+    ],
+    "sf134_relations": {
+      "parallels": [
+        "sf134",
+        "~an3.84",
+        "~sa829",
+        "~an3.91",
+        "~sa830-831",
+        "~sn54.10",
+        "~sa813",
+        "~an10.83",
+        "~sa966"
+      ]
+    },
+    "limits": [
+      "SF134 has an unpaginated article reference; this does not prove that the catalogue intended the whole article as one text witness.",
+      "The relation objects provide no passage anchor, scholarly citation or explanatory note for the SN54.10/SA813 link.",
+      "The text records use plis1904b while the bibliography defines pis1904b. This identifier mismatch does not demonstrate that the relation itself is wrong."
+    ],
+    "retrieval": [
+      {
+        "pin": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+        "path": "structure/text_extra_info.json",
+        "url": "https://raw.githubusercontent.com/suttacentral/sc-data/9bb38e61575182ffecc36158a3a49655cdc4a6c5/structure/text_extra_info.json",
+        "blob_sha": "58ab4e2851252b9e8737735a17ac16767942aac8",
+        "git_blob_verified": true,
+        "sha256": "ba3f4fcbb60e0b2875a17d1e4d78b7046e8cad455e02c14a508aed0b06e32c79",
+        "bytes": 3037855,
+        "http_status": 200,
+        "tls_verified": true
+      },
+      {
+        "pin": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+        "path": "structure/tree/sutta/sf-tree.json",
+        "url": "https://raw.githubusercontent.com/suttacentral/sc-data/9bb38e61575182ffecc36158a3a49655cdc4a6c5/structure/tree/sutta/sf-tree.json",
+        "blob_sha": "b8b7a6f1c8726dfafb352db606a55c5fd8b3bec4",
+        "git_blob_verified": true,
+        "sha256": "44758010834e0fc16183c745ca8e4344712a1cdb43d5a253f2ebb92612f4cc83",
+        "bytes": 3861,
+        "http_status": 200,
+        "tls_verified": true
+      },
+      {
+        "pin": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+        "path": "structure/README.md",
+        "url": "https://raw.githubusercontent.com/suttacentral/sc-data/9bb38e61575182ffecc36158a3a49655cdc4a6c5/structure/README.md",
+        "blob_sha": "bd5db6d57c9ffa05e5e3aec87a8c98ff7c90d9c0",
+        "git_blob_verified": true,
+        "sha256": "72ee82081355a0c2e9e2091e0e8160af0d2c18d8a1b7dbc1e64f66118ac86981",
+        "bytes": 1460,
+        "http_status": 200,
+        "tls_verified": true
+      },
+      {
+        "pin": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+        "path": "additional-info/notes.json",
+        "url": "https://raw.githubusercontent.com/suttacentral/sc-data/9bb38e61575182ffecc36158a3a49655cdc4a6c5/additional-info/notes.json",
+        "blob_sha": "8928198a3852c47bdd7b81561b8c8b95718e9df4",
+        "git_blob_verified": true,
+        "sha256": "7bb02930543f0effe69461ae727f5ddd91b4c429c893148890370843efb5787c",
+        "bytes": 12644,
+        "http_status": 200,
+        "tls_verified": true
+      }
+    ]
+  },
+  "bounded_history": {
+    "catalogue_snapshots": [
+      {
+        "stage": "pre-migration",
+        "commit": "3f6795c91b62a91f31d0780bbe53f2f025a6d3ea",
+        "path": "structure/sutta.json",
+        "url": "https://raw.githubusercontent.com/suttacentral/sc-data/3f6795c91b62a91f31d0780bbe53f2f025a6d3ea/structure/sutta.json",
+        "uid_line_numbers": [
+          146286,
+          146297
+        ],
+        "entries": [
+          {
+            "name": "",
+            "uid": "sf134",
+            "subdivision_uid": "sf",
+            "vagga_number": "",
+            "number_in_vagga": "",
+            "language": "san",
+            "acronym": "SF 134",
+            "volpage": "Pischel 1904b",
+            "biblio_uid": "plis1904b"
+          },
+          {
+            "name": "",
+            "uid": "sf135",
+            "subdivision_uid": "sf",
+            "vagga_number": "",
+            "number_in_vagga": "",
+            "language": "san",
+            "acronym": "SF 135",
+            "volpage": "Pischel 1904b: 1141",
+            "biblio_uid": "plis1904b"
+          }
+        ]
+      },
+      {
+        "stage": "introduction",
+        "commit": "a8da89536723e0c4f4a9212df8fc78d4ae03d6d2",
+        "path": "structure/text_extra_info.json",
+        "url": "https://raw.githubusercontent.com/suttacentral/sc-data/a8da89536723e0c4f4a9212df8fc78d4ae03d6d2/structure/text_extra_info.json",
+        "uid_line_numbers": [
+          116598,
+          116607
+        ],
+        "entries": [
+          {
+            "uid": "sf134",
+            "acronym": "SF 134",
+            "alt_acronym": null,
+            "volpage": "Pischel 1904b",
+            "alt_volpage": null,
+            "alt_name": null,
+            "biblio_uid": "plis1904b"
+          },
+          {
+            "uid": "sf135",
+            "acronym": "SF 135",
+            "alt_acronym": null,
+            "volpage": "Pischel 1904b: 1141",
+            "alt_volpage": null,
+            "alt_name": null,
+            "biblio_uid": "plis1904b"
+          }
+        ]
+      },
+      {
+        "stage": "bibliography-completion",
+        "commit": "e9fae14b51162a69996c3886514c3e6f60ab881a",
+        "path": "structure/text_extra_info.json",
+        "url": "https://raw.githubusercontent.com/suttacentral/sc-data/e9fae14b51162a69996c3886514c3e6f60ab881a/structure/text_extra_info.json",
+        "uid_line_numbers": [
+          117273,
+          117282
+        ],
+        "entries": [
+          {
+            "uid": "sf134",
+            "acronym": "SF 134",
+            "alt_acronym": null,
+            "volpage": "Pischel 1904b",
+            "alt_volpage": null,
+            "alt_name": null,
+            "biblio_uid": "plis1904b"
+          },
+          {
+            "uid": "sf135",
+            "acronym": "SF 135",
+            "alt_acronym": null,
+            "volpage": "Pischel 1904b: 1141",
+            "alt_volpage": null,
+            "alt_name": null,
+            "biblio_uid": "plis1904b"
+          }
+        ]
+      },
+      {
+        "stage": "current-pin",
+        "commit": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+        "path": "structure/text_extra_info.json",
+        "url": "https://raw.githubusercontent.com/suttacentral/sc-data/9bb38e61575182ffecc36158a3a49655cdc4a6c5/structure/text_extra_info.json",
+        "uid_line_numbers": [
+          117228,
+          117237
+        ],
+        "entries": [
+          {
+            "uid": "sf134",
+            "acronym": "SF 134",
+            "alt_acronym": null,
+            "volpage": "Pischel 1904b",
+            "alt_volpage": null,
+            "alt_name": null,
+            "biblio_uid": "plis1904b"
+          },
+          {
+            "uid": "sf135",
+            "acronym": "SF 135",
+            "alt_acronym": null,
+            "volpage": "Pischel 1904b: 1141",
+            "alt_volpage": null,
+            "alt_name": null,
+            "biblio_uid": "plis1904b"
+          }
+        ]
+      }
+    ],
+    "result": "The unpaginated SF134 reference and the SF135:1141 locator already occur before the November2020 catalogue migration and remain unchanged in the selected introduction, December2020 and current snapshots. No exact locator was lost in that migration.",
+    "earliest_checked_relation": {
+      "commit": "5970ea8137a8ece8b974c9420b6baccd6eb34baf",
+      "date": "2017-08-30",
+      "url": "https://raw.githubusercontent.com/suttacentral/sc-data/5970ea8137a8ece8b974c9420b6baccd6eb34baf/relationship/parallels.json",
+      "bytes": 1187900,
+      "sha256": "67a17297373271a5865aeddeea7fc60b6740464a86428b2f51bf485452f61b27",
+      "record": {
+        "parallels": [
+          "sf134",
+          "~an3.84",
+          "~sa829",
+          "~an3.91",
+          "~sa830-831",
+          "~sn54.10",
+          "~sa813",
+          "~an10.83",
+          "~sa966"
+        ]
+      },
+      "result": "The selected SF134 relation group is identical to the current pinned group."
+    },
+    "limit": "Selected snapshots were read, not every intermediate revision or the pre-2017 origin of the relationship. Commit-history dates date these records, not the scholarly identification."
+  },
+  "sht613": {
+    "identity": {
+      "catalogue": "SHT I 613",
+      "inventory": "D 719 (T I D)",
+      "printed_pages": [
+        270,
+        271,
+        272
+      ],
+      "physical_description": "Middle portion of a leaf; Pustaka format; 10.6 × 26 cm; five lines on each side; northern Turkestan Brahmi type b; block print; Schrifttypus VI.",
+      "find_place": "Xočo (purchased), first Turfan expedition.",
+      "bibliography": "R. Pischel, Neue Bruchstücke aus Idykutšari, pp.1139–1142; facsimile plate X (printed catalogue p.271).",
+      "assessment": "The catalogue identifies the same Pischel page range, contents and plate as the previously reviewed Blockdruck III. Its inventory differs from SHT I614 / D720 / Pischel IV.",
+      "access_note": "Catalogue p.271 note1 says the original had not been found again after relocation; this historical statement does not establish its present location or destruction."
+    },
+    "edition_division": [
+      {
+        "locus": "p.270, 613 heading; p.271 V1–5",
+        "content": "Ending of the discourse designated tac ca bhikṣunā, an editorial title taken from the uddana. The passage praises a new monk who wishes to train; the printed text is incomplete at line margins."
+      },
+      {
+        "locus": "p.270 heading; p.271 R1",
+        "content": "Uddana. Note6 identifies it as a summary of ten preceding sutras, in sloka metre. The surviving line is damaged; the note supplies a metrical presentation separately."
+      },
+      {
+        "locus": "p.270 heading; p.271 R2–5",
+        "content": "Opening of the siksa discourse: partial higher-training terms and ethical-training definition, then fragments of first/second dhyana formula wording. No complete wisdom-training definition is preserved here."
+      }
+    ],
+    "catalogue_notes": [
+      {
+        "locus": "p.271 note2",
+        "observation": "Identification credited to Waldschmidt. Pischel had found Anguttara parallels and considered the fragment probably Ekottaragama; influenced by the Pali ordering, he treated the front as the reverse. The catalogue reprints the transcription and discusses the identification and side order."
+      },
+      {
+        "locus": "p.271 note3",
+        "observation": "V identified with Chinese Samyuktagama831 (T II213b–c), substantially repeating830 (213a–b). 830 concerns an elder, 831 a monk of short membership (navaka at V2 and V5). Pali Anguttara I236–239, Pankadha, combines elder, middle and new-monk cases; the relevant new-monk comparison is I239."
+      },
+      {
+        "locus": "p.271 note4; p.272 note8",
+        "observation": "R identified with Samyuktagama832 (T II213c), compared to Pali Anguttara I235, old no.88, on the three trainings. Note8 quotes the Pali parallel and says the Sanskrit wording largely agrees. Preserve historical numbering instead of silently assigning a current UID."
+      },
+      {
+        "locus": "p.271 note5",
+        "observation": "Provides a Pali comparison to V2–5 from Anguttara I239 about praising a new monk and others following his view for welfare and happiness."
+      },
+      {
+        "locus": "p.271 note6 continuing on p.272",
+        "observation": "Calls R1 an uddana of ten preceding sutras. The gardabha, Vrjiputra, Pankaja and tac ca bhiksuna cues identify Chinese828–831. It relates the first surviving hen-eggs cue to Chinese827; several saiksa variants precede in Chinese, suggesting a somewhat different order. The editor concludes the leaf comes from a Samyuktagama print or part of one. This is the catalogue’s comparative identification, not an independently completed modern Chinese collation."
+      },
+      {
+        "locus": "p.272 note7",
+        "observation": "Corrects Pischel’s Pankada reading (influenced by Pali Pankadha) to Pankaja; says the print clearly has ja and Chinese phonetic transcription confirms it."
+      }
+    ],
+    "review_method": "All three official printed page images270–272 were viewed by the primary reviewer and a second reviewer. No fresh decipherment of the block print or new reading of Pischel plateX.",
+    "images": [
+      {
+        "page": "271",
+        "url": "https://content.staatsbibliothek-berlin.de/dc/1879627078-0357/full/full/0/default.jpg",
+        "canvas": "https://content.staatsbibliothek-berlin.de/dc/1879627078-0357/canvas",
+        "bytes": 890251,
+        "sha256": "d78a33bccc8b4b54fdad1a14aa74734423362b103cb9923052da25611e10d4b5"
+      },
+      {
+        "page": "272",
+        "url": "https://content.staatsbibliothek-berlin.de/dc/1879627078-0358/full/full/0/default.jpg",
+        "canvas": "https://content.staatsbibliothek-berlin.de/dc/1879627078-0358/canvas",
+        "bytes": 863917,
+        "sha256": "8f150b0db3c098047cbf522bf8c005b2af7ca020be550ef182120810c0d06677"
+      },
+      {
+        "page": "270",
+        "url": "https://content.staatsbibliothek-berlin.de/dc/1879627078-0356/full/full/0/default.jpg",
+        "canvas": "https://content.staatsbibliothek-berlin.de/dc/1879627078-0356/canvas",
+        "bytes": 756440,
+        "sha256": "4aef02b6a95db7ba411097b616eee47644a8d9a7ae5984766c3b657eacc24bcc"
+      }
+    ],
+    "limit": "The preserved lines do not supply a complete wisdom-training definition or a breathing instruction. The catalogue does not use SF134/SF135 identifiers. Its Chinese and Pāli identifications are reported as catalogue comparisons, not a fresh complete collation of those texts."
+  },
+  "hosoda": {
+    "bibliography": {
+      "author": "Noriaki Hosoda",
+      "journal": "Indogaku Bukkyogaku Kenkyu",
+      "volume": "37.2",
+      "year": 1989,
+      "pages": "540–546",
+      "doi": "10.4259/ibk.37.540"
+    },
+    "retrieval": {
+      "url": "https://www.jstage.jst.go.jp/article/ibk1952/37/2/37_2_540/_pdf/-char/ja",
+      "final": "https://www.jstage.jst.go.jp/article/ibk1952/37/2/37_2_540/_pdf/-char/ja",
+      "sha256": "49f57c8a4e9edd2806dfbcc9cd21850bf5c28c53b31afbef728ee643c2afd61a",
+      "bytes": 781868,
+      "tls_verified": true
+    },
+    "pages_viewed": [
+      543,
+      544,
+      546
+    ],
+    "historical_identification": "On pp543–544 Hosoda reports earlier Japanese identification of IV/SHT I614 with SĀ813, then criticizes the assumed Āgama attribution and the reliance on four-mindfulness-establishment wording.",
+    "alternative_hypothesis": "On p544 he proposes a numerical Dharma manual, using Pischel’s report of a marginal13 and an analogy with Arthaviniścaya. Hosoda explicitly says he cannot read the numeral from the plate; he also records the catalogue’s possible folio-number interpretation. Neither a work identification nor a genre or date is thereby established.",
+    "reconstruction_limit": "His p544 restored text uses SHT V1180 and proposes12–14 missing lines between a and b. Those supplied words and the estimated gap are comparative reconstruction, not surviving I614 text.",
+    "source_chain_limit": "This is a documented historical SĀ813 comparison and counterargument. No explicit SF134 identifier or SN54.10 citation was found in the inspected sections. A direct derivation of the SuttaCentral relationship from Hosoda or his predecessors is not established; the predecessors have not been independently reviewed."
+  },
+  "assessment": {
+    "directly_established": "SHT I613 = Pischel III; SHT I614 = Pischel IV, as already established for614. The unanchored SF134 metadata and the older disputed SĀ813 identification are now separately documented.",
+    "inference": "The preserved mindfulness refrain supports a formula comparison. It does not by itself establish the specific breathing discourse or an independent early Āgama witness.",
+    "not_established": "SF134’s exact material scope, the original source of its SN54.10/SA813 relation, a surviving breathing instruction in614, or a secure genre/date for614.",
+    "existing_breathing_comparison": "The independently registered SN54.10/SĀ813 comparison remains in place. Its evidence is not supplied by the SF134 lead.",
+    "counts": {
+      "definition_families": 17,
+      "formulations": 106,
+      "changed": false
+    },
+    "coverage": "partial"
+  },
+  "follow_up": [
+    "Locate the original Japanese identification reported by Hosoda and its precise fragment argument; do not infer its identity solely from his general reference to earlier research.",
+    "Seek a documented provenance for SuttaCentral’s SF134 relationship, keeping it distinct from the fragment’s physical identity.",
+    "Treat any reconstructed wording or genre proposal as such; retain the gap rather than adding an attested breathing formulation."
+  ]
+}
