@@ -2248,6 +2248,48 @@
       "translations": "Swedish maps updated; Upādāna map scope widened to main for the located UPA-R002 paragraph.",
       "quality": "Local concept-source audit against pinned EBS primary corpus passed (70 concepts, 335 registers); git diff --check passed; page factory plan renders draft, no validation errors but missing unique illustration and editorial approval. Five public targets returned HTTP 200 without new anchors on first check; workflow checks queued or in progress.",
       "publication_verification": "HTTP 200 and exact new anchors present on all five public pages, 1 Jan 2027"
+    },
+    {
+      "date": "2027-01-01",
+      "status": "committed; live deployment not yet verified",
+      "commit": "cb48ed8361c40bccb144ecd5bf0b3defdd11ab20",
+      "updates": [
+        {
+          "path": "study/anatta/index.html",
+          "finding": "SN 35.85 and SĀ 232, conditional sense experience without appropriation"
+        },
+        {
+          "path": "study/upadana/index.html",
+          "finding": "SN 22.5–6 and SĀ 65: distinction of relishing and grasping, conditional becoming"
+        },
+        {
+          "path": "study/bhava/index.html",
+          "finding": "SN 35.31 and 35.91; relishing becoming and change of conceived phenomena"
+        },
+        {
+          "path": "study/phassa/index.html",
+          "finding": "SN 35.85 and SĀ 232 include contact and all three feeling tones"
+        },
+        {
+          "path": "study/ayatana/index.html",
+          "finding": "Sense-field emptiness in Pāli and Chinese, including conditional feeling"
+        },
+        {
+          "path": "study/samadhi/index.html",
+          "finding": "SN 22.5–6 and SĀ 65; distinct openings, shared conditional examination"
+        },
+        {
+          "path": "ethical-purification-in-early-buddhism-research.html",
+          "finding": "Distinguish ethical cultivation and wholesome pleasure from appropriative relishing"
+        },
+        {
+          "path": "research.html",
+          "finding": "Revision log of comparative findings and limits"
+        }
+      ],
+      "translations": "Swedish maps updated for supplementary passages on all eight pages; new partial Āyatana locale registered.",
+      "quality": "Local concept-source audit against pinned EBS primary corpus passed (70 concepts, 335 registers). git diff --check passed. Local bilingual audit has zero structural errors; translation-policy gate passed with zero new fingerprints or baseline allowances. Remote textual/thematic packet, translation quality, page factory, textual structure and research memory workflow checks succeeded; other workflow checks pending or cancelled. Thematic draft remains partial and lacks unique illustration and editorial review.",
+      "publication_verification": "All eight public targets returned HTTP 200 on repeat check, but none contained the new anchors; live deployment remains unverified."
     }
   ]
 }
