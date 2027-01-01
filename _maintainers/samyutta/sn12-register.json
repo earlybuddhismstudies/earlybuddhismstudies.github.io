@@ -2,11 +2,11 @@
   "schema": 1,
   "collection": "sn12",
   "date": "2027-01-02",
-  "status": "inventoried_fourth_family_review_in_progress",
+  "status": "inventoried_fifth_family_review_in_progress",
   "received_source": {
     "repository": "suttacentral/bilara-data",
     "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
-    "scope": "75 received files representing 213 numbered locators, including three range files. 42 newly read + 1 previously verified. Do not count individual range members as independently read texts."
+    "scope": "75 received files representing 213 numbered locators, including three range files. 52 newly read + 1 previously verified. Do not count individual range members as independently read texts."
   },
   "received_units": [
     {
@@ -333,61 +333,81 @@
       "id": "sn12.41",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.41_root-pli-ms.json",
       "blob": "a6ed5a2ffca5ba4117b57b2a92c98565dfa9c177",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_fifth_pass",
+      "segments": 37,
+      "note": "Five fears and hostilities calmed by ethical abstention; four factors of stream-entry and noble method discerned by wise attention to dependent arising and cessation; household audience."
     },
     {
       "id": "sn12.42",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.42_root-pli-ms.json",
       "blob": "da37c84f526b158a0efdd5de362516f47fe7c9e3",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_fifth_pass",
+      "segments": 25,
+      "note": "Abbreviated monastic counterpart to SN12.41; no separately indexed external witness in pinned catalogue."
     },
     {
       "id": "sn12.43",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.43_root-pli-ms.json",
       "blob": "8141698c7acb7e6a62e56b8d1a95c17e95e264b1",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_fifth_pass",
+      "segments": 45,
+      "note": "Six sense bases, contact, feeling and craving; arising stops at craving, cessation proceeds from craving through clinging, becoming, birth and suffering."
     },
     {
       "id": "sn12.44",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.44_root-pli-ms.json",
       "blob": "deb636a47da1fbfdbbb6e8f84b6ea95675c90dc2",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_fifth_pass",
+      "segments": 45,
+      "note": "World arising and cessation in six sense fields: contact, feeling and craving, followed by clinging, becoming, birth and death."
     },
     {
       "id": "sn12.45",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.45_root-pli-ms.json",
       "blob": "c5a04852e5db9ed074f4ed1230e35ff83f713bfc",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_fifth_pass",
+      "segments": 43,
+      "note": "Secluded Buddha utters six-field conditionality and tells overhearing monk to learn, master and retain it as fundamental to spiritual life."
     },
     {
       "id": "sn12.46",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.46_root-pli-ms.json",
       "blob": "fbb4f69be717bf289866ec2717c2d5a9740d13e5",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_fifth_pass",
+      "segments": 21,
+      "note": "Same actor/experiencer and different actor/experiencer are extremes; dependent arising is the middle teaching."
     },
     {
       "id": "sn12.47",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.47_root-pli-ms.json",
       "blob": "dbab6c0b5fb982ef385be8a1c3a038c4377dee7b",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_fifth_pass",
+      "segments": 20,
+      "note": "Everything exists and everything does not exist are extremes; conditionality is the middle teaching."
     },
     {
       "id": "sn12.48",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.48_root-pli-ms.json",
       "blob": "b173ad1275b99e1c2cddc48cf8b070c14a035d30",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_fifth_pass",
+      "segments": 25,
+      "note": "Existence/nonexistence, unity/plurality rejected, followed by middle teaching; text retains wording about both extremes after four positions."
     },
     {
       "id": "sn12.49",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.49_root-pli-ms.json",
       "blob": "31209dba846400b2b2e5d4033e3ea51325c20c92",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_fifth_pass",
+      "segments": 41,
+      "note": "Noble disciple knows causal relations of arising and cessation of world independently of another; does not remain uncertain about them."
     },
     {
       "id": "sn12.50",
       "path": "root/pli/ms/sutta/sn/sn12/sn12.50_root-pli-ms.json",
       "blob": "1ed30fcf36ac9e67e2f0d23d4039d6fe344377fa",
-      "pali_context": "not_reviewed"
+      "pali_context": "direct_read_fifth_pass",
+      "segments": 48,
+      "note": "Trainee knows causal relations and arising/cessation of world, having reached the stream of Dhamma; knowledge independent of another."
     },
     {
       "id": "sn12.51",
@@ -1448,7 +1468,9 @@
       "relation": "full",
       "to": "sn12.41",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_fifth_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an10/an10.92_root-pli-ms.json",
+      "alignment": "Same five fears, four qualities and discernment of noble method; expressly reflects (paṭisañcikkhati), with full arising sequence."
     },
     {
       "from": "an2.5#1.1",
@@ -1491,7 +1513,9 @@
       "relation": "full",
       "to": "sn12.41",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_fifth_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an9/an9.27_root-pli-ms.json",
+      "alignment": "Five fears and four qualities with declaration of stream-entry, omits separate noble-method/conditionality section; omission does not show insight unnecessary."
     },
     {
       "from": "arv5",
@@ -1719,7 +1743,9 @@
       "relation": "resembling",
       "to": "sn12.44#2.1-#3.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_fifth_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/mn/mn148_root-pli-ms.json",
+      "alignment": "Passage 7.1 with surrounding 7–9, 16–27 and later tendency passages; contact, feeling, craving, identification/nonidentification and responses to feeling; not a whole-discourse parallel."
     },
     {
       "from": "mn2#3.1",
@@ -1822,14 +1848,18 @@
       "relation": "full",
       "to": "sn12.43",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_fifth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa218.html",
+      "alignment": "Explicitly starts cessation at cessation of contact, then feeling and craving; spells out longer arising through birth/aging/death. Pāli starts cessation at craving."
     },
     {
       "from": "sa233",
       "relation": "full",
       "to": "sn12.44",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_fifth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa233.html",
+      "alignment": "Six internal sense bases are world; origin is craving for future becoming with delight and lust; cessation is abandoning this craving; eightfold path leads to cessation. Different organization."
     },
     {
       "from": "sa262",
@@ -1965,7 +1995,9 @@
       "relation": "full",
       "to": "sn12.46",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_fifth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa300.html",
+      "alignment": "Both questions undeclared; explicitly explains eternalism and annihilation, then conditionality. Kuru venue; Brahmin rejoices and leaves."
     },
     {
       "from": "sa301",
@@ -2215,7 +2247,12 @@
       "relation": "full",
       "to": "sn12.41",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_fifth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa801-900/sa846.html",
+      "alignment": "Abbreviated by reference to SĀ 845; two successive variants specify eightfold path and twelve-link arising respectively as noble knowledge/vision; cessation chain not written out here.",
+      "review_sources": [
+        "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa801-900/sa845.html"
+      ]
     },
     {
       "from": "sag#sag39.9",
@@ -2369,7 +2406,9 @@
       "relation": "resembling",
       "to": "sn12.46",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_fifth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf167.html",
+      "alignment": "Tripāṭhī 1962 Tri18.1–7 extant Sanskrit: both questions avyākṛta, explicit eternalism/annihilation and conditionality; no venue or refuge conclusion preserved."
     },
     {
       "from": "sf168",
@@ -3369,84 +3408,111 @@
       "relation": "full",
       "to": "an10.92",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_fifth_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an10/an10.92_root-pli-ms.json",
+      "alignment": "Same five fears, four qualities and discernment of noble method; expressly reflects (paṭisañcikkhati), with full arising sequence."
     },
     {
       "from": "sn12.41",
       "relation": "full",
       "to": "an9.27",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_fifth_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an9/an9.27_root-pli-ms.json",
+      "alignment": "Five fears and four qualities with declaration of stream-entry, omits separate noble-method/conditionality section; omission does not show insight unnecessary."
     },
     {
       "from": "sn12.41",
       "relation": "full",
       "to": "sa846",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_fifth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa801-900/sa846.html",
+      "alignment": "Abbreviated by reference to SĀ 845; two successive variants specify eightfold path and twelve-link arising respectively as noble knowledge/vision; cessation chain not written out here.",
+      "review_sources": [
+        "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa801-900/sa845.html"
+      ]
     },
     {
       "from": "sn12.41",
       "relation": "full",
       "to": "sn55.28",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_fifth_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn55/sn55.28_root-pli-ms.json",
+      "alignment": "Abbreviated Pāli counterpart retaining noble method."
     },
     {
       "from": "sn12.43",
       "relation": "full",
       "to": "sa218",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_fifth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa218.html",
+      "alignment": "Explicitly starts cessation at cessation of contact, then feeling and craving; spells out longer arising through birth/aging/death. Pāli starts cessation at craving."
     },
     {
       "from": "sn12.43",
       "relation": "full",
       "to": "sn35.106",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_fifth_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn35/sn35.106_root-pli-ms.json",
+      "alignment": "Pāli counterpart with six sense-field sequence and craving-cessation branch."
     },
     {
       "from": "sn12.44",
       "relation": "full",
       "to": "sa233",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_fifth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa233.html",
+      "alignment": "Six internal sense bases are world; origin is craving for future becoming with delight and lust; cessation is abandoning this craving; eightfold path leads to cessation. Different organization."
     },
     {
       "from": "sn12.44",
       "relation": "full",
       "to": "sn35.107",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_fifth_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn35/sn35.107_root-pli-ms.json",
+      "alignment": "Pāli counterpart with six-field arising/cessation from craving."
     },
     {
       "from": "sn12.44#2.1-#3.1",
       "relation": "resembling",
       "to": "mn148#7.1",
       "level": "passage",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_fifth_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/mn/mn148_root-pli-ms.json",
+      "alignment": "Passage 7.1 with surrounding 7–9, 16–27 and later tendency passages; contact, feeling, craving, identification/nonidentification and responses to feeling; not a whole-discourse parallel."
     },
     {
       "from": "sn12.45",
       "relation": "full",
       "to": "sn35.113",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_fifth_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn35/sn35.113_root-pli-ms.json",
+      "alignment": "Pāli counterpart: secluded utterance, overhearing and instruction to learn/retain."
     },
     {
       "from": "sn12.46",
       "relation": "full",
       "to": "sa300",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_fifth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa300.html",
+      "alignment": "Both questions undeclared; explicitly explains eternalism and annihilation, then conditionality. Kuru venue; Brahmin rejoices and leaves."
     },
     {
       "from": "sn12.46",
       "relation": "resembling",
       "to": "sf167",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_fifth_pass",
+      "review_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf167.html",
+      "alignment": "Tripāṭhī 1962 Tri18.1–7 extant Sanskrit: both questions avyākṛta, explicit eternalism/annihilation and conditionality; no venue or refuge conclusion preserved."
     },
     {
       "from": "sn12.49-50",
@@ -3914,21 +3980,27 @@
       "relation": "full",
       "to": "sn12.43",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_fifth_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn35/sn35.106_root-pli-ms.json",
+      "alignment": "Pāli counterpart with six sense-field sequence and craving-cessation branch."
     },
     {
       "from": "sn35.107",
       "relation": "full",
       "to": "sn12.44",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_fifth_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn35/sn35.107_root-pli-ms.json",
+      "alignment": "Pāli counterpart with six-field arising/cessation from craving."
     },
     {
       "from": "sn35.113",
       "relation": "full",
       "to": "sn12.45",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_fifth_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn35/sn35.113_root-pli-ms.json",
+      "alignment": "Pāli counterpart: secluded utterance, overhearing and instruction to learn/retain."
     },
     {
       "from": "sn35.155#2.1",
@@ -3944,7 +4016,9 @@
       "relation": "full",
       "to": "sn12.41",
       "level": "discourse",
-      "witness_context": "not_reviewed"
+      "witness_context": "direct_fifth_pass",
+      "review_source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn55/sn55.28_root-pli-ms.json",
+      "alignment": "Abbreviated Pāli counterpart retaining noble method."
     },
     {
       "from": "sn55.38",
@@ -4699,10 +4773,136 @@
       "path": "html_text/lzh/sutta/sa/sa301-400/sa361.html",
       "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa361.html",
       "note": "Entry into name-and-form and coming/going and birth/death before future suffering; Pāli SN12.40 has inclination and death/reappearance rather than explicit name-and-form. No independent middle case."
+    },
+    {
+      "pali": "sn12.41",
+      "witness": "an10.92",
+      "scope": "received original-text body",
+      "blob": "fa322d3a045419f7e4d1b7f00b676d25d8d0467f",
+      "path": "root/pli/ms/sutta/an/an10/an10.92_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an10/an10.92_root-pli-ms.json",
+      "note": "Same five fears, four qualities and discernment of noble method; expressly reflects (paṭisañcikkhati), with full arising sequence."
+    },
+    {
+      "pali": "sn12.41",
+      "witness": "an9.27",
+      "scope": "received original-text body",
+      "blob": "2b1c69036a3cff8bb77af71d679aba3553a54667",
+      "path": "root/pli/ms/sutta/an/an9/an9.27_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an9/an9.27_root-pli-ms.json",
+      "note": "Five fears and four qualities with declaration of stream-entry, omits separate noble-method/conditionality section; omission does not show insight unnecessary."
+    },
+    {
+      "pali": "sn12.41",
+      "witness": "sa846",
+      "scope": "received original-text body",
+      "blob": "565909fe82b02f6d61babae8a8a6670725809bb9",
+      "path": "html_text/lzh/sutta/sa/sa801-900/sa846.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa801-900/sa846.html",
+      "note": "Abbreviated by reference to SĀ 845; two successive variants specify eightfold path and twelve-link arising respectively as noble knowledge/vision; cessation chain not written out here."
+    },
+    {
+      "pali": "sn12.41",
+      "witness": "sn55.28",
+      "scope": "received original-text body",
+      "blob": "dae21eb30cda78099f9c6140652693430e54d3a1",
+      "path": "root/pli/ms/sutta/sn/sn55/sn55.28_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn55/sn55.28_root-pli-ms.json",
+      "note": "Abbreviated Pāli counterpart retaining noble method."
+    },
+    {
+      "pali": "sn12.43",
+      "witness": "sa218",
+      "scope": "received original-text body",
+      "blob": "eedd8fff47009debc31486584da16dd90da59866",
+      "path": "html_text/lzh/sutta/sa/sa201-300/sa218.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa218.html",
+      "note": "Explicitly starts cessation at cessation of contact, then feeling and craving; spells out longer arising through birth/aging/death. Pāli starts cessation at craving."
+    },
+    {
+      "pali": "sn12.43",
+      "witness": "sn35.106",
+      "scope": "received original-text body",
+      "blob": "6f65de8229ddfbf443d1e6cc9e0bc87a9ff45e12",
+      "path": "root/pli/ms/sutta/sn/sn35/sn35.106_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn35/sn35.106_root-pli-ms.json",
+      "note": "Pāli counterpart with six sense-field sequence and craving-cessation branch."
+    },
+    {
+      "pali": "sn12.44",
+      "witness": "sa233",
+      "scope": "received original-text body",
+      "blob": "cf0a49c9de8cd2a5c19411093a9eb6e1c10ddf65",
+      "path": "html_text/lzh/sutta/sa/sa201-300/sa233.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa233.html",
+      "note": "Six internal sense bases are world; origin is craving for future becoming with delight and lust; cessation is abandoning this craving; eightfold path leads to cessation. Different organization."
+    },
+    {
+      "pali": "sn12.44",
+      "witness": "sn35.107",
+      "scope": "received original-text body",
+      "blob": "0a65b7de58c84fbd87591bc5a1c46f7d84bc838a",
+      "path": "root/pli/ms/sutta/sn/sn35/sn35.107_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn35/sn35.107_root-pli-ms.json",
+      "note": "Pāli counterpart with six-field arising/cessation from craving."
+    },
+    {
+      "pali": "sn12.44",
+      "witness": "mn148",
+      "scope": "original-text passage with extended context, not whole discourse",
+      "blob": "7e4e09dfb1c555abde64a677ab84fdcdb3bf17ac",
+      "path": "root/pli/ms/sutta/mn/mn148_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/mn/mn148_root-pli-ms.json",
+      "note": "Passage 7.1 with surrounding 7–9, 16–27 and later tendency passages; contact, feeling, craving, identification/nonidentification and responses to feeling; not a whole-discourse parallel."
+    },
+    {
+      "pali": "sn12.45",
+      "witness": "sn35.113",
+      "scope": "received original-text body",
+      "blob": "04f2af1675217397dabffb44edc27773cb058c5d",
+      "path": "root/pli/ms/sutta/sn/sn35/sn35.113_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn35/sn35.113_root-pli-ms.json",
+      "note": "Pāli counterpart: secluded utterance, overhearing and instruction to learn/retain."
+    },
+    {
+      "pali": "sn12.46",
+      "witness": "sa300",
+      "scope": "received original-text body",
+      "blob": "7617c9d7a33b076ed44c6c3af5631cee74e655a8",
+      "path": "html_text/lzh/sutta/sa/sa201-300/sa300.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa300.html",
+      "note": "Both questions undeclared; explicitly explains eternalism and annihilation, then conditionality. Kuru venue; Brahmin rejoices and leaves."
+    },
+    {
+      "pali": "sn12.46",
+      "witness": "sf167",
+      "scope": "extant Sanskrit edition, Tri18.1–7",
+      "blob": "f18787edee22b64cddf552243475c8c90c412daf",
+      "path": "html_text/san/sutta/sf/sf167.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf167.html",
+      "note": "Tripāṭhī 1962 Tri18.1–7 extant Sanskrit: both questions avyākṛta, explicit eternalism/annihilation and conditionality; no venue or refuge conclusion preserved."
+    },
+    {
+      "pali": "sn12.41",
+      "witness": "sa845",
+      "scope": "received original-text body, contextual",
+      "blob": "45cc889f3c49267cd1fa6d09e6ec997573a2cc8f",
+      "path": "html_text/lzh/sutta/sa/sa801-900/sa845.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa801-900/sa845.html",
+      "note": "Context for abbreviation SĀ 846: five fears, three confidence qualities and four truths as noble-path knowledge; not an extra catalogue relation."
+    },
+    {
+      "pali": "sn12.41",
+      "witness": "sa844",
+      "scope": "received original-text body, contextual",
+      "blob": "7098c1eac239e4ed5d4fda628e7bad0de1861509",
+      "path": "html_text/lzh/sutta/sa/sa801-900/sa844.html",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa801-900/sa844.html",
+      "note": "Adjacent independent testimony: confidence in three jewels and noble virtues. Not a whole-discourse parallel."
     }
   ],
   "gaps": [
-    "32 received files not yet reviewed; 154 catalogue directions unreviewed; 8 directions for SF254/255 unavailable and 4 for SF256 exact alignment pending; 30 later reception directions not read. Legacy index, apparatus, non-Pāli editions and independent discovery remain open."
+    "22 received files not yet reviewed; 130 catalogue directions unreviewed; 8 directions for SF254/255 unavailable and 4 for SF256 exact alignment pending; 30 later reception directions not read. Legacy index, apparatus, non-Pāli editions and independent discovery remain open."
   ],
   "source_gaps": [
     "SF254 and SF255: same Turfan fragment M476; Waldschmidt 1956a, Nachrichten Göttingen 1956/3 pp. 45–53; 1956b Adyar Library Bulletin 20 pp. 213–228 revised translation, not independent. Original not obtained; SLUB Dresden shelf Z.8.692-1956,3 has on-site/copy access. No inference from absence.",
