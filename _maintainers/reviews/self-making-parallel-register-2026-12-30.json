@@ -1170,7 +1170,12 @@
         "Derge D 4094 nyu 94b.5–95a.2",
         "Cnd 23:248",
         "Mnd 6:33",
-        "Kv 1.1:348"
+        "Kv 1.1:348",
+        "Peking Q 5595 thu 119b.7–120a.8 (BDRC I1KG13327 images 0242–0243, bounded image review)",
+        "Peking Q 5595 thu 143a.8–143b.8 (BDRC I1KG13327 images 0289–0290, bounded image review)",
+        "Abhidharmakośabhāṣya GRETIL 449.17–18 and 472.8–9 (later allusion/citation)",
+        "T 1558 T XXIX 149c23–24 and 156c16–17 (later allusion/citation)",
+        "T 1559 T XXIX 301b12–13 (later allusion)"
       ],
       "corrections": [
         {
@@ -1291,9 +1296,54 @@
           "blob": "dd26abdb30f207fc2bc1908f85a9fcaa51ff4796",
           "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
           "passage": "348.6–12"
+        },
+        {
+          "id": "T1558",
+          "blob": "a50fd88415f75058c9a1063b13105c8a20e5d724",
+          "path": "T/T29/T29n1558.xml",
+          "revision": "7a838f655fbcc8232caccf9c155857e658452779",
+          "lines": "13760–13765; 14384–14391"
+        },
+        {
+          "id": "T1559",
+          "blob": "fe32240329f41c444bdb9217f3815fd429783fe7",
+          "path": "T/T29/T29n1559.xml",
+          "revision": "7a838f655fbcc8232caccf9c155857e658452779",
+          "lines": "12869–12875"
         }
       ],
-      "finding": "MN22/MĀ200 share proper use of teaching for release and the raft after crossing. EĀ50.8 has Phagguna and snake; EĀ43.5 explicitly develops raft in terms of relinquishing wholesome practice and relying on conceit to eliminate conceit, analogous to AN4.159/SĀ564; the expansion is not in MN22/MĀ200. Both full witnesses reject fear of destruction of an assumed permanent self, reverse internal/external labels, and culminate in abandoning I-am conceit; MĀ explicitly mentions I-making/mine-making and residual conceit, and its six standpoints differ. Derge excerpts corroborate raft and nonappropriation with differences. Vinaya supports narrative/legal context not full doctrinal sections, including two corrected catalogue locations. Three later Pāli references are not independent early witnesses. Peking Q5595 thu 119b7 and 143a8, Sanskrit Abhidharmakośabhāṣya 8:25 and 9 citation loci, Mūlasarvāstivāda Tibetan and all potential additional manuscript witnesses remain open. No Gāndhārī counterpart established."
+      "finding": "MN22/MĀ200 share proper use of teaching for release and the raft after crossing. EĀ50.8 has Phagguna and snake; EĀ43.5 explicitly develops raft in terms of relinquishing wholesome practice and relying on conceit to eliminate conceit, analogous to AN4.159/SĀ564; the expansion is not in MN22/MĀ200. Both full witnesses reject fear of destruction of an assumed permanent self, reverse internal/external labels, and culminate in abandoning I-am conceit; MĀ explicitly mentions I-making/mine-making and residual conceit, and its six standpoints differ. Derge excerpts corroborate raft and nonappropriation with differences. Vinaya supports narrative/legal context not full doctrinal sections, including two corrected catalogue locations. Three later Pāli references are not independent early witnesses. Peking Q5595 thu 119b.7–120a.8 and 143a.8–143b.8 now checked directly in BDRC scans at key loci, confirming Derge's sequence and self/own relation. Later GRETIL Sanskrit and CBETA Chinese citation loci checked; the raft allusion is abbreviated and the self/own citation gives only the forward relation, Chinese explicitly phrasing it as grasping. Sanskrit print/manuscript apparatus, Mūlasarvāstivāda Tibetan Vinaya and other potential manuscript witnesses remain open. No Gāndhārī counterpart established.",
+      "edition_witnesses": [
+        {
+          "id": "Q5595",
+          "source": "BDRC I1KG13327",
+          "images": [
+            {
+              "url": "https://iiif.bdrc.io/bdr:I1KG13327::I1KG133270242.jpg/full/3400,/0/default.jpg",
+              "sha256": "6eb031a37b891a2ba865e1072928cd82bb8363c48da4402a352f48620ab81111"
+            },
+            {
+              "url": "https://iiif.bdrc.io/bdr:I1KG13327::I1KG133270243.jpg/full/3400,/0/default.jpg",
+              "sha256": "c708764d8f1478f5d78843040e2eba8e8110ab86dfe45de5e268c08a0005dbe3"
+            },
+            {
+              "url": "https://iiif.bdrc.io/bdr:I1KG13327::I1KG133270289.jpg/full/3400,/0/default.jpg",
+              "sha256": "c78a79352d9f285af6c139ca96d960d122025cd979af1735809151340233bc2f"
+            },
+            {
+              "url": "https://iiif.bdrc.io/bdr:I1KG13327::I1KG133270290.jpg/full/3400,/0/default.jpg",
+              "sha256": "4a263843419b3862d27c9ac00b0512a6f00abba2f6d1500d6680c7aebd6ca6f0"
+            }
+          ],
+          "scope": "bounded image review, no diplomatic transcription; same Tibetan translation as Derge"
+        },
+        {
+          "id": "Abhidharmakośabhāṣya",
+          "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vasubandhu-abhidharmakozabhASya.htm",
+          "edition": "GRETIL, revised Pradhan 1975 / Shastri 1998",
+          "scope": "pp. 449.17–18 and 472.8–9; later reception evidence only; not 1967 print or manuscript collation"
+        }
+      ]
     },
     "sn22.47": {
       "relationships": [
@@ -2093,16 +2143,30 @@
       "id": "Upāyikā raft quotation (indexed Up 8.029 lead)",
       "edition": "Derge D 4094 nyu 74b.6–75a.7",
       "source": "https://github.com/Esukhia/derge-tengyur/blob/174653137d62af481f53c6ae3dc842bf8629323e/text/147_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BD%94%E0%BC%8D_%E0%BD%89%E0%BD%B4.txt#L1172-L1181",
-      "status": "direct passage checked; Peking not collated",
-      "note": "Embedded early discourse quotation in later compilation; identifies Ganges, crossing and leaving raft."
+      "status": "direct Derge passage and corresponding Peking image loci checked",
+      "note": "Embedded early discourse quotation in later compilation; identifies Ganges, crossing and leaving raft.",
+      "peking": {
+        "edition": "Q5595 thu 119b.7–120a.8",
+        "sources": [
+          "https://iiif.bdrc.io/bdr:I1KG13327::I1KG133270242.jpg/full/3400,/0/default.jpg",
+          "https://iiif.bdrc.io/bdr:I1KG13327::I1KG133270243.jpg/full/3400,/0/default.jpg"
+        ]
+      }
     },
     {
       "family": "mn22",
       "id": "Upāyikā non-self quotation",
       "edition": "Derge D 4094 nyu 94b.5–95a.2",
       "source": "https://github.com/Esukhia/derge-tengyur/blob/174653137d62af481f53c6ae3dc842bf8629323e/text/147_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BD%94%E0%BC%8D_%E0%BD%89%E0%BD%B4.txt#L1491-L1496",
-      "status": "direct passage checked; Peking not collated",
-      "note": "Embedded early discourse quotation; no direct formations item, retain threefold formula variant."
+      "status": "direct Derge passage and corresponding Peking image loci checked",
+      "note": "Embedded early discourse quotation; no direct formations item, retain threefold formula variant.",
+      "peking": {
+        "edition": "Q5595 thu 143a.8–143b.8",
+        "sources": [
+          "https://iiif.bdrc.io/bdr:I1KG13327::I1KG133270289.jpg/full/3400,/0/default.jpg",
+          "https://iiif.bdrc.io/bdr:I1KG13327::I1KG133270290.jpg/full/3400,/0/default.jpg"
+        ]
+      }
     }
   ],
   "propagation": [
@@ -2306,6 +2370,19 @@
       ],
       "source_notes": "Pinned EBS primary and relationship corpus; exact sc-data/Bilara blobs and exact CBETA range for T1442 PC55; fetched the Derge D4094 passages from the already used pinned repository. Compared Anālayo, Comparative Study vol. 1 pp. 147–156 incl. nn. 12–15, 30 and 44–49. Later Niddesa/Kathāvatthu only for citation history. No broad external search; source identity and mislocated relationships documented rather than deleting inventory rows.",
       "conclusion": "MN22/MĀ200 share proper use of teaching for release and the raft after crossing. EĀ50.8 has Phagguna and snake; EĀ43.5 explicitly develops raft in terms of relinquishing wholesome practice and relying on conceit to eliminate conceit, analogous to AN4.159/SĀ564; the expansion is not in MN22/MĀ200. Both full witnesses reject fear of destruction of an assumed permanent self, reverse internal/external labels, and culminate in abandoning I-am conceit; MĀ explicitly mentions I-making/mine-making and residual conceit, and its six standpoints differ. Derge excerpts corroborate raft and nonappropriation with differences. Vinaya supports narrative/legal context not full doctrinal sections, including two corrected catalogue locations. Three later Pāli references are not independent early witnesses. Peking Q5595 thu 119b7 and 143a8, Sanskrit Abhidharmakośabhāṣya 8:25 and 9 citation loci, Mūlasarvāstivāda Tibetan and all potential additional manuscript witnesses remain open. No Gāndhārī counterpart established."
+    },
+    {
+      "date": "2027-01-01",
+      "decision": "MN22 Peking edition and later Sanskrit/Chinese citation loci",
+      "direct_sources": [
+        "Peking Q 5595 thu 119b.7–120a.8 (BDRC I1KG13327 images 0242–0243, bounded image review)",
+        "Peking Q 5595 thu 143a.8–143b.8 (BDRC I1KG13327 images 0289–0290, bounded image review)",
+        "Abhidharmakośabhāṣya GRETIL 449.17–18 and 472.8–9 (later allusion/citation)",
+        "T 1558 T XXIX 149c23–24 and 156c16–17 (later allusion/citation)",
+        "T 1559 T XXIX 301b12–13 (later allusion)"
+      ],
+      "source_notes": "Direct image review used BDRC volume I1KG13327, images 0242–0243 and 0289–0290. The comparison checked the wording and sequence relevant to the raft and non-appropriation, not every orthographic feature or a diplomatic transcription. Peking and Derge are editions of the same Tibetan translation, not two independent Indic witnesses. The Sanskrit electronic text follows revised Pradhan (1975) and Shastri (1998); this does not establish a direct collation of Pradhan's 1967 print or its manuscript apparatus. The parallel loci are documented by Anālayo, Comparative Study, vol. 1, p. 152 n. 30 and p. 155 n. 44. The two Chinese translations of the raft allusion and Xuanzang's self/own citation were directly checked in pinned CBETA XML.",
+      "conclusion": "The Peking edition of the same Tibetan quotation (Q 5595, thu 119b.7–120a.8) preserves the named Ganges, reliance on the raft to reach the far shore, and leaving it behind rather than carrying it further. The later Sanskrit Abhidharmakośabhāṣya (GRETIL, p. 449.17–18) and the Chinese T 1558 (149c23–24) and T 1559 (301b12–13) only allude to the path being left behind like a raft. These are witnesses to the reception of the simile, not additional complete early discourses or evidence for the later analytical framework as early doctrine. In the Peking scan (Q 5595, thu 143a.8–143b.8) the same self/own reciprocal question and threefold non-appropriation of experience are recognizable as in Derge. The later Sanskrit Abhidharmakośabhāṣya (GRETIL, p. 472.8–9) quotes only the forward relation, ātmani ca satyātmīyaṃ bhavati: if there is self, there is what belongs to self. Its Chinese counterpart T 1558 (156c16–17) explicitly phrases this as grasping a self and grasping what belongs to it (若執有我便執我所). The Chinese phrasing foregrounds appropriation; it does not license treating the later treatise's entire argument as an early discourse."
     }
   ],
   "propagation_rounds": [
@@ -2513,7 +2590,28 @@
       ],
       "translations": "Swedish maps updated for six existing public pages and Self-making draft. Recognizing the True Dhamma has no Swedish map at present; added English passage remains in its draft.",
       "quality": "Local concept-source audit against pinned EBS corpus passed (70 concepts, 335 registers). git diff --check passed; bilingual audit no structural errors; translation-policy gate 0 new fingerprints or baseline allowances. Page factory draft plan rendered with zero errors. Concurrent updates merged before committed. CI workflows queued/pending at time of verification.",
-      "publication_verification": "Six live target pages returned HTTP 200 without new anchors on first check; deployment remains unverified."
+      "publication_verification": "Repeat check on 1 January 2027: six HTTP 200 responses, but exact new anchors still missing. Committed content exists on main; live deployment unverified."
+    },
+    {
+      "date": "2027-01-01",
+      "status": "edition review, prepared for main; publication pending",
+      "updates": [
+        {
+          "path": "study/upadana/index.html",
+          "finding": "Peking raft scan confirmation and later Sanskrit/Chinese allusions."
+        },
+        {
+          "path": "study/anatta/index.html",
+          "finding": "Peking self/own reciprocal and later one-way Sanskrit/Chinese citation distinction."
+        },
+        {
+          "path": "research.html",
+          "finding": "Edition-review log; no thesis change."
+        }
+      ],
+      "translations": "Swedish maps updated for all three and thematic draft.",
+      "quality": "git diff --check passed; bilingual audit zero structural errors; translation-policy gate zero new fingerprints or baseline allowances; concept-source audit 70 concepts and 335 registers; page-factory plan zero validation errors, thematic draft still requires complete translation, illustration and editorial review.",
+      "publication_verification": "Pending."
     }
   ]
 }
