@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "study": "anapanasati",
+  "date": "2027-01-01",
+  "pass": "research-only",
+  "status": "open",
+  "base_commit": "befaddf5d5db189a1c4163ff2ef1b4c7965a020b",
+  "predecessor": "study/anapanasati/derge-d287-t721-counting-context-review-2027-01-01.json",
+  "scope": "Resolve two Tibetan correspondences previously open in D287/T721; classify source-level similarities and limits without migrating later evidence into early-text counts.",
+  "retrieval": {
+    "ebs_checked": [
+      "AGENTS.md",
+      "scripts/research-context-selection.json",
+      "study/anapanasati/index.html",
+      "study/anapanasati/kangyur-candidates-20261224.csv",
+      "study/anapanasati/derge-d287-t721-counting-context-review-2027-01-01.json",
+      "_research-memory/primary-sources.json"
+    ],
+    "external_reason": "EBS records the Chinese passages and candidate folios but does not contain their aligned Tibetan context. Existing pinned Dergé and CBETA source copies used; no broad web search. The compact selection points to SN8.4 and SN11.9, not this study.",
+    "method": "Screened Dergé volumes 065–070 for breath terms and contextual markers; compared exact Tibetan windows 069 lines 4067–4092 and 070 lines 1845–1855 with T721 197a03–197b25 and 268b09–23. No claim of complete reading of all six volumes, other editions, or all D287 passages."
+  },
+  "editions": {
+    "tibetan": {
+      "repo": "Esukhia/derge-kangyur",
+      "commit": "a582cf471b7c85a101035071078032f106a8e536",
+      "volumes": [
+        {
+          "path": "text/069_མདོ་སྡེ།_ར.txt",
+          "sha": "72f5341da1b3cc530aaee364016974ca6c1ecb6d",
+          "heading": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/069_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A2.txt#L1-L4"
+        },
+        {
+          "path": "text/070_མདོ་སྡེ།_ལ.txt",
+          "sha": "a539ca94372dc3a8f311578dc1f9cbd2881c0869",
+          "heading": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/070_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A3.txt#L1-L4"
+        }
+      ],
+      "identification": "D287, both volume headings explicitly name 'phags pa dam pa'i chos dran pa nye bar gzhag pa; previously reviewed colophon in volume 071 sha 227b.7."
+    },
+    "chinese": {
+      "repo": "cbeta-org/xml-p5",
+      "commit": "7a838f655fbcc8232caccf9c155857e658452779",
+      "path": "T/T17/T17n0721.xml",
+      "sha": "b299dd12cabc2adf3162c90812def65394f15e7b",
+      "title": "正法念處經"
+    }
+  },
+  "findings": [
+    {
+      "id": "D287-T721-sixteen-truth-aspects",
+      "previous_id": "T721-sixteen-truth-aspects",
+      "relation": "close corresponding passage, two translations of same later work",
+      "tibetan_locus": "D287 mdo sde ra 255b.3–257a.4",
+      "tibetan_url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/069_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A2.txt#L4067-L4092",
+      "chinese_locus": "T XVII 197a03–197b25",
+      "chinese_url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T17/T17n0721.xml#L19090-L19142",
+      "tibetan_excerpt": "དབུགས་རྔུབ་པ་དང་འབྱུང་བ་དྲན་པ་རྣམ་པ་བཅུ་དྲུག་པོ",
+      "chinese_excerpt": "十六法，阿那般那出入息法，分別四聖諦",
+      "observations": [
+        "Both present Śakra teaching the devas and call breath mindfulness the gateway to the city of liberation; instruction connects breath to each of four truths distinguished into four aspects.",
+        "Both describe tying monkey-like mind to the body, one-pointed mind, contemplating body, feelings and dhammas and name four establishments of mindfulness. Neither has a separately identifiable explicit citta-contemplation formula in this local passage; do not reconstruct it or infer absence from the overall work. Tibetan 255b.7 expressly applies defiled, undefiled and indeterminate to 'body'; Chinese 197a14 has compressed ambiguous phrasing.",
+        "Tibetan 256a.5 explicitly identifies discernment of sixteen aspects of the four truths, followed by immediate fourfold enumeration of dukkha, origin, cessation and path at 256a.6–256b.3. In both, first truth is considered impermanent, suffering, empty and not-self.",
+        "Both proceed from warmth to summit/peak, acceptance/patience and highest worldly dharma, then stream-entry; smoke and heat before fire are used as analogies. The Tibetan uses dro ba (warmth), spyi bo (summit), bzod pa (acceptance), 'jig rten pa'i chos kyi mchog (highest worldly dharma).",
+        "Tibetan 257a.3 calls the whole instruction sixteenfold breath mindfulness again, so the shared label is explicit, not an inference from Chinese alone."
+      ],
+      "conclusion": "The label sixteenfold breathing mindfulness is attached to the four-truth aspects in this later presentation; its actual enumerated contents differ from the sixteen breathing training clauses in MN118/SN54.1. Not a new early formula family or proof of historical chronological change in the early discourses.",
+      "counterevidence_limit": "The passage retains close integration of breath, mindfulness and insight; one-pointedness is explicitly mentioned, so not evidence that a focal training element was always absent. No claim that sixteen truth aspects displaced the sixteen early steps throughout the tradition."
+    },
+    {
+      "id": "D287-T721-abdominal-breath-and-impermanence",
+      "previous_id": "T721-abdominal-breath-and-impermanence",
+      "relation": "close corresponding passage, two translations of same later work",
+      "tibetan_locus": "D287 mdo sde la 116b.5–117a.6",
+      "tibetan_url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/070_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A3.txt#L1845-L1854",
+      "chinese_locus": "T XVII 268b09–23",
+      "chinese_url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T17/T17n0721.xml#L25428-L25442",
+      "tibetan_excerpt": "དབུགས་འབྱུང་བ་དང་འཇུག་པ་སྐད་ཅིག་པ་རྐྱེན་གྱིས་ངེས་པར་མྱོང་",
+      "chinese_excerpt": "出入二息在我腹內，是故我腹若起若減",
+      "observations": [
+        "Chinese 268b10–13 and Tibetan 116b.5–7 situate this in mindfulness of time, continuous body mindfulness, day/night and wakefulness; not a new numbered breath exercise.",
+        "Both attest abdominal motion/expansion with inhalation/exhalation (Tibetan 117a.1 uses gsus pa rgyas pa, belly expansion, with low/high wording; Chinese is more explicit rising/diminishing). Do not impose Chinese syntax on the Tibetan.",
+        "Both shift to momentary dependent arising and ceasing of conditioned phenomena, named aggregates/elements/sense fields, suffering or harm, absence of an agent and experiencer, and bodily processes as mutually conditioned. Tibetan 117a.2 also mentions closing/opening the eyes; no claim that breath is the only object.",
+        "Both witness the sequence of direct bodily observation and discernment of change and non-self. Neither states that the abdomen must always be the focus of breathing mindfulness."
+      ],
+      "conclusion": "Abdominal awareness with insight is corroborated by the Tibetan correspondence; these are two witnesses of a later work, not independent early discourse witnesses and not evidence for a universal reading of sabbakāyapaṭisaṃvedī or the earliest practice."
+    }
+  ],
+  "candidate_dispositions": [
+    {
+      "volume": "069",
+      "folios": [
+        "255b.3",
+        "255b.5",
+        "257a.3",
+        "257a.5"
+      ],
+      "classification": "same Śakra exposition and adjacent transition; one contextual passage not four discourses",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/069_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A2.txt#L4067-L4093"
+    },
+    {
+      "volume": "070",
+      "folios": [
+        "116b.7"
+      ],
+      "classification": "abdominal-breath/time mindfulness contextual passage",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/070_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A3.txt#L1845-L1854"
+    }
+  ],
+  "early_coverage_unchanged": {
+    "families": 17,
+    "source_context_records": 106,
+    "reason": "D287/T721 treated as later comparative material; not counted as new early primary records. No public text edited."
+  },
+  "next": [
+    "Carry both findings into bounded bilingual drafting of later-comparison note; explicitly distinguish sixteen truth-aspects from MN118's practice formula and mention local omission of explicit mind contemplation without claiming historical priority.",
+    "Retain relation with EĀ28.6 from predecessor; distinguish daily counting, abdominal mindfulness and later truth-aspect interpretation.",
+    "Continue remaining Kangyur and Tengyur candidates; SF134 identification remains open. No new claim requiring change to research.html thesis status."
+  ]
+}
