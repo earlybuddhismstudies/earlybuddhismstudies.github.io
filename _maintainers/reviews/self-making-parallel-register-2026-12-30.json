@@ -2476,6 +2476,44 @@
       "translations": "Swedish maps updated for supplementary passages on all eight pages; new partial Āyatana locale registered.",
       "quality": "Local concept-source audit against pinned EBS primary corpus passed (70 concepts, 335 registers). git diff --check passed. Local bilingual audit has zero structural errors; translation-policy gate passed with zero new fingerprints or baseline allowances. Remote textual/thematic packet, translation quality, page factory, textual structure and research memory workflow checks succeeded; other workflow checks pending or cancelled. Thematic draft remains partial and lacks unique illustration and editorial review.",
       "publication_verification": "HTTP 200 and exact new anchors present on all eight public pages, 1 Jan 2027"
+    },
+    {
+      "date": "2027-01-01",
+      "status": "committed; live deployment not yet verified",
+      "commit": "42aa9a3a08d8d1618cd10116b3845a78cc219e6d",
+      "updates": [
+        {
+          "path": "study/upadana/index.html",
+          "finding": "Raft purpose and relinquishment; MĀ200/EĀ43.5 and Derge quotation."
+        },
+        {
+          "path": "study/anatta/index.html",
+          "finding": "MN22/MĀ200 fear and conceit, Derge non-self extract."
+        },
+        {
+          "path": "study/sammaditthi/index.html",
+          "finding": "Proper use of right view versus holding it as identity."
+        },
+        {
+          "path": "ethical-purification-in-early-buddhism-research.html",
+          "finding": "Two kinds of relinquishment; EĀ43.5 confirms instrumental conceit but not universal requirement."
+        },
+        {
+          "path": "vinaya-ethical-purification.html",
+          "finding": "Ariṭṭha legal narrative and correction of catalogue entries."
+        },
+        {
+          "path": "research.html",
+          "finding": "Revision log; thesis status unchanged."
+        },
+        {
+          "path": "_page_requests/recognizing-the-true-dhamma/preservation.fragment",
+          "finding": "Draft addition: examine meaning and practice rather than disputation."
+        }
+      ],
+      "translations": "Swedish maps updated for six existing public pages and Self-making draft. Recognizing the True Dhamma has no Swedish map at present; added English passage remains in its draft.",
+      "quality": "Local concept-source audit against pinned EBS corpus passed (70 concepts, 335 registers). git diff --check passed; bilingual audit no structural errors; translation-policy gate 0 new fingerprints or baseline allowances. Page factory draft plan rendered with zero errors. Concurrent updates merged before committed. CI workflows queued/pending at time of verification.",
+      "publication_verification": "Six live target pages returned HTTP 200 without new anchors on first check; deployment remains unverified."
     }
   ]
 }
