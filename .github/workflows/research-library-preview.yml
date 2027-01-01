@@ -1,0 +1,31 @@
+name: Research Library preview (read-only)
+on:
+  pull_request:
+    paths:
+      - 'research-library.html'
+      - 'assets/research-library.*'
+      - 'scripts/test_research_library_browser.mjs'
+      - '.github/workflows/research-library-preview.yml'
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Test three viewport widths
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/ebs-library-server.log 2>&1 &
+          node scripts/test_research_library_browser.mjs "$(command -v google-chrome || command -v chromium)"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: research-library-preview
+          path: research-library-preview/
+          if-no-files-found: warn

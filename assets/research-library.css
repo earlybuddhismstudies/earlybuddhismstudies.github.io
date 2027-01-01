@@ -1,0 +1,18 @@
+/* Scoped to the library; use the White Lotus palette and editorial typography. */
+.rl-shell{box-sizing:border-box;width:100%;max-width:980px;margin:0 auto;padding:clamp(20px,4vw,48px) clamp(16px,3vw,34px) 48px;min-width:0}
+.rl-shell h1{margin:0 0 .45em;text-align:left;font-size:clamp(35px,4.2vw,54px);line-height:1.13}
+.rl-intro p{max-width:68ch;color:var(--ebs-muted);font-size:clamp(16px,1.8vw,20px)}
+.rl-shell section{margin-top:30px;padding-top:22px;border-top:1px solid var(--ebs-line)}
+.rl-shell h2{margin:0 0 12px;text-align:left}
+.rl-collections{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px}
+.rl-shell .rl-entry{display:block;min-width:0;padding:13px 20px 13px 0;border:0;border-bottom:1px solid var(--ebs-line);border-radius:0;background:none;box-shadow:none;text-decoration:none}
+.rl-entry h3{margin:0 0 5px;line-height:1.25;font-size:clamp(19px,2vw,24px)}
+.rl-entry p{margin:0;color:var(--ebs-muted);font-size:14px;line-height:1.5}
+.rl-shell .site-search-form{grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:12px;gap:12px}
+.rl-shell .site-search-form button{grid-column:1/-1;width:max-content;min-width:110px}
+.rl-shell .site-search-form :is(input,select){min-width:0;max-width:100%}
+#rl-results{overflow-wrap:anywhere}
+#rl-results h2{font-size:22px}
+#rl-status{color:var(--ebs-muted);font-size:14px}
+@media(max-width:680px){.rl-collections,.rl-shell .site-search-form{grid-template-columns:1fr}.rl-shell .site-search-form button{width:100%}}
+@media(min-width:981px) and (max-width:1350px){.rl-collections,.rl-shell .site-search-form{grid-template-columns:1fr}}
