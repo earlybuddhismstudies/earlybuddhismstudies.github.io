@@ -72,6 +72,11 @@ class Page(HTMLParser):
             section, used = self.sections[-1] if self.sections else ('', False)
             if self.sections:
                 self.sections[-1][1] = True
+            # The approved reader titles retain their original semantic IDs.
+            if section in ('concept-overview', 'overview') and title.startswith('what is ') and title.endswith('?'):
+                title = 'overview'
+            elif section == 'lexical-analysis' and title == 'meaning and terminology':
+                title = 'lexical analysis'
             primary = not used and (not section or section in (
                 title.replace(' ', '-'), 'concept-overview', 'occurrence-register', 'related-concepts-new'))
             if title in SECTIONS and primary:
@@ -193,6 +198,9 @@ def main():
     Path('concept-quality.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n')
     if not PILOTS <= paths or totals['errors']:
         raise SystemExit('Indexed structure or local links need repair')
+    from check_concept_reader_structure import main as reader_structure_main
+    if reader_structure_main():
+        raise SystemExit('Concept reader chapter order needs repair')
 
 
 if __name__ == '__main__':
