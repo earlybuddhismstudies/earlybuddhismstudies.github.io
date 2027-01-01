@@ -161,15 +161,105 @@ function paragraphsBesideArtwork(article, overview) {
   integrateOpeningArtwork(overview, figure);
 }
 
+// Reader chapters and research documentation have different roles. Adapt the
+// existing DOM, not the source archive: all IDs, links and source text remain
+// available to fragment navigation and the research registers.
+const researchSections = new Set([
+  'unique-formulations', 'occurrence-register', 'complete-occurrence-register',
+  'comparative-studies', 'research-findings', 'definition-catalogue',
+  'definition-coverage', 'research-coverage'
+]);
+const researchLinks = new Set(['reader-research', 'explore-research', 'ss-explore']);
+const referenceSections = new Set(['reader-references', 'article-references',
+  'references', 'reader-further-study', 'article-related', ...researchLinks]);
+function organizeReader(article) {
+  const overview = article.querySelector(':scope > section#concept-overview, :scope > section#overview');
+  const definitions = article.querySelector(':scope > section#definitions');
+  const terminology = article.querySelector(':scope > section#lexical-analysis');
+  // Canonical source headings and their order remain unchanged in the HTML.
+  // Reader navigation follows the actual reading order and display headings.
+  if (overview && definitions && terminology &&
+      (definitions.compareDocumentPosition(terminology) & Node.DOCUMENT_POSITION_FOLLOWING))
+    definitions.before(terminology);
+
+  // Later research propagation may append a new substantive chapter after
+  // a summary or reference list. Keep the teaching continuous and collect
+  // the existing end matter at the end of the visible reader, without
+  // altering any article source or the order within each reference list.
+  const direct = [...article.children];
+  const endMatter = direct.filter(node => node.tagName === 'SECTION' &&
+    (referenceSections.has(node.id) || node.id === 'related-concepts' ||
+      /(?:^|-)summary$/.test(node.id)));
+  const endRank = node => researchLinks.has(node.id) ? 4 :
+    /(?:^|-)summary$/.test(node.id) ? 0 :
+    /references$/.test(node.id) || node.id === 'references' ? 3 :
+    node.id === 'related-concepts' || node.id === 'article-related' ? 1 : 2;
+  for (const section of endMatter.sort((a,b) => endRank(a)-endRank(b))) article.append(section);
+  const archival = direct.filter(node => node.tagName === 'SECTION' && researchSections.has(node.id));
+  const links = direct.find(node => node.tagName === 'SECTION' && researchLinks.has(node.id));
+  if (archival.length && !article.querySelector(':scope > details[data-concept-research]')) {
+    const disclosure = document.createElement('details');
+    disclosure.className = 'research-disclosure concept-reader-documentation';
+    disclosure.dataset.conceptResearch = '';
+    disclosure.id = 'concept-reader-documentation';
+    if (document.getElementById(disclosure.id)) return;
+    const summary = document.createElement('summary');
+    summary.textContent = 'Full research materials';
+    disclosure.append(summary);
+    // Keep reader-level related concepts and summaries visible before research.
+    article.append(disclosure);
+    for (const section of archival) disclosure.append(section);
+    if (links) disclosure.before(links);
+    else {
+      const section = document.createElement('section');
+      section.id = 'concept-explore-research';
+      section.className = 'concept-magazine-reference';
+      const heading = document.createElement('h2');
+      heading.textContent = 'Explore the research';
+      const list = document.createElement('ul');
+      for (const source of archival) {
+        const title = source.querySelector(':scope > h2');
+        if (!title) continue;
+        const row = document.createElement('li');
+        const a = document.createElement('a');
+        a.href = '#' + encodeURIComponent(source.id);
+        a.textContent = title.textContent.trim();
+        row.append(a); list.append(row);
+      }
+      section.append(heading,list);
+      disclosure.before(section);
+    }
+    // A linked source must still be reachable on initial page load, even
+    // though the base shell resolved its fragment before this enhancement.
+    let target;
+    try { target = document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch {}
+    if (target && disclosure.contains(target)) disclosure.open = true;
+  }
+  for (const [section, old, label] of [
+    [overview, 'overview', 'Introduction'],
+    [terminology, 'lexical analysis', 'Meaning and terminology']
+  ]) {
+    const h = section?.querySelector(':scope > h2');
+    if (!h || h.textContent.trim().toLowerCase() !== old || h.children.length) continue;
+    h.textContent = label;
+    for (const a of document.querySelectorAll('nav[aria-label="Article contents"] a')) {
+      try {
+        if (a.hash && decodeURIComponent(a.hash.slice(1)) === section.id) a.textContent = label;
+      } catch { /* malformed legacy fragment */ }
+    }
+  }
+}
+
 function chapters(article) {
   const sections = [...article.children].filter(node => node.tagName === 'SECTION' && node.querySelector(':scope > h2'));
   let number = 0;
   for (const [index, section] of sections.entries()) {
     section.classList.add('concept-magazine-chapter');
     const overview = index === 0;
-    const compact = !overview && section.id !== 'definitions' && words(section) < 65 &&
-      !section.querySelector('blockquote, table, figure, h3, h4, ol, dl');
-    if (compact) section.classList.add('concept-magazine-reference');
+    const compact = !overview && (referenceSections.has(section.id) ||
+      section.id === 'concept-explore-research');
+    section.classList.toggle('concept-magazine-reference', compact);
+    if (compact) section.style.removeProperty('--concept-chapter-folio');
     else section.style.setProperty('--concept-chapter-folio', '"' + String(++number).padStart(2, '0') + '"');
     if (overview) section.classList.add('concept-magazine-overview');
   }
@@ -230,10 +320,8 @@ function contents(article, sections) {
   // A remodeled reader adds real direct subject sections without rewriting
   // the original source navigation. Index those sections on both navigation
   // surfaces, preserving the original research rows and their nested links.
-  const subjects = [...article.querySelectorAll(':scope > section[data-concept-remodel-chapter][id]')];
-  if (subjects.length) {
-    const research = article.querySelector(':scope > section#reader-research');
-    const additions = research ? [...subjects, research] : subjects;
+  const additions = [...article.querySelectorAll(':scope > section[id]')];
+  if (additions.length) {
     for (const nav of navs) {
       const list = nav.querySelector('.toc');
       if (!list) continue;
@@ -348,7 +436,7 @@ function contents(article, sections) {
 
 async function enhance() {
   const root = document.documentElement;
-  if (!/^\/study\/[a-z0-9-]+\/(?:index\.html)?$/.test(location.pathname)) {
+  if (!/^\/study\/[a-z0-9-]+\/(?:index\.html|article\.html)?$/.test(location.pathname)) {
     root.dataset.ebsConceptMagazineReady = 'not-applicable';
     return;
   }
@@ -363,27 +451,18 @@ async function enhance() {
     return;
   }
   await stylesheet();
-  if (document.body.classList.contains('concept-magazine-page')) {
-    // A previous module version may already have completed the presentation.
-    // Reuse it and protect its existing artwork without duplicating any nodes.
-    for (const figure of document.querySelectorAll('.concept-magazine-illustration')) {
-      const image = figure.querySelector('img[data-concept-art]');
-      if (image) preserveArtworkPlacement(image, figure);
-    }
-    const overview = [...article.children].find(node => node.tagName === 'SECTION');
-    paragraphsBesideArtwork(article, overview);
-    // Reuse earlier subnav lists, but install the current reading-line update.
-    contents(article);
-  } else {
-    document.body.classList.add('concept-magazine-page');
-    article.classList.add('concept-magazine-article');
-    masthead.classList.add('concept-magazine-masthead');
-    for (const toc of document.querySelectorAll('details.mobile-toc')) toc.open = false;
-    const sections = chapters(article);
-    quotations(article);
-    tables(article);
-    contents(article, sections);
-  }
+  document.body.classList.add('concept-magazine-page');
+  article.classList.add('concept-magazine-article');
+  masthead.classList.add('concept-magazine-masthead');
+  for (const toc of document.querySelectorAll('details.mobile-toc')) toc.open = false;
+  // A split concept's canonical index is its research archive. Do not
+  // rearrange that archive when visitors explicitly request it or follow a
+  // legacy deep link. Its separate article receives the shared reader style.
+  if (!document.querySelector('script[data-ebs-concept-entry]')) organizeReader(article);
+  const sections = chapters(article);
+  quotations(article);
+  tables(article);
+  contents(article, sections);
   const hash = location.hash;
   if (hash) {
     // The shell can still change the reading width after the article exists.

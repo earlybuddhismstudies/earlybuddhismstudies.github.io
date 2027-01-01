@@ -599,6 +599,24 @@ try{
           await evaluate('document.querySelector("header button[aria-label=\\"Focus mode\\"]").click()');
           await waitFor(()=>evaluate('!document.body.classList.contains("ps-focus")'),path+' Focus restored');
         }
+        // The magazine reader must distinguish narrative chapters from
+        // full registers without losing their stable destinations. Split
+        // canonical research views deliberately retain their archive.
+        const arrangement = await evaluate(`(() => {
+          const article=document.querySelector('.concept-magazine-article');
+          if(!article||document.querySelector('script[data-ebs-concept-entry]'))return null;
+          const docs=article.querySelector(':scope > details[data-concept-research]');
+          const technical=['unique-formulations','occurrence-register','complete-occurrence-register',
+            'comparative-studies','research-findings','definition-catalogue','definition-coverage','research-coverage'];
+          return {direct:technical.filter(id=>article.querySelector(':scope > section#'+id)),
+            disclosure:!!docs, open:docs?.open, duplicate:article.querySelectorAll(':scope > details[data-concept-research]').length>1,
+            pointers:docs?[...article.querySelectorAll('a[href^="#"]')].filter(a=>docs.contains(document.getElementById(a.hash.slice(1)))).length:0};
+        })()`);
+        if(arrangement){
+          assert.deepEqual(arrangement.direct,[],path+' technical registers stay outside reader chapters');
+          assert.ok(!arrangement.duplicate,path+' only one generated research disclosure');
+          if(arrangement.disclosure)assert.ok(!arrangement.open&&arrangement.pointers>0,path+' research remains accessible but initially collapsed');
+        }
         // Adjacent prose chapters must not accumulate section margins, padding
         // and a trailing paragraph margin. Inspect the actual rendered gap.
         const gaps = await evaluate(`(() => {
@@ -785,6 +803,8 @@ try{
         await call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<600});
         await call('Page.navigate',{url:base+'/study/uposatha/index.html'});
         await waitFor(()=>evaluate('location.pathname==="/study/uposatha/article.html" && document.documentElement.dataset.ebsLayoutReady==="1" && getComputedStyle(document.body).visibility==="visible"'),'Uposatha reference entry');
+        await waitFor(()=>evaluate('document.documentElement.dataset.ebsConceptMagazineReady==="1"'),'Uposatha shared magazine ready');
+        assert.ok(await evaluate(`[...document.querySelectorAll('.concept-magazine-chapter:not(.concept-magazine-reference) > h2')].every((h,i)=>getComputedStyle(h,'::before').content===JSON.stringify(String(i+1).padStart(2,'0')))`),'Uposatha follows the same consecutive chapter folios');
         await checkDefinitionGroups('/study/uposatha/article.html');
         await checkDesktopSidebar('Uposatha article',width);
         const opening=await evaluate(conceptArtAuditExpression({expectedSource:'/assets/lotus/concepts/uposatha.webp'}));
