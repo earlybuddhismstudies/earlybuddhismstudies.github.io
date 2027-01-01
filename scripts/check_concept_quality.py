@@ -33,6 +33,7 @@ class Page(HTMLParser):
         self.active = self.heading = None
         self.hidden = self.depth = self.level = 0
         self.sections = []
+        self.section_headings = []
         self.feed(html)
         self.close()
 
@@ -72,6 +73,13 @@ class Page(HTMLParser):
             section, used = self.sections[-1] if self.sections else ('', False)
             if self.sections:
                 self.sections[-1][1] = True
+            self.section_headings.append((section, title))
+            # Reader-facing titles can differ from legacy audit labels. Match
+            # the stable semantic section and the exact approved title.
+            if section == 'concept-overview' and title == 'what is anattā?':
+                title = 'overview'
+            elif section == 'lexical-analysis' and title == 'meaning and terminology':
+                title = 'lexical analysis'
             primary = not used and (not section or section in (
                 title.replace(' ', '-'), 'concept-overview', 'occurrence-register', 'related-concepts-new'))
             if title in SECTIONS and primary:
@@ -121,6 +129,35 @@ def inspect(path, page):
                       if path == 'study/anapanasati/index.html' else SECTIONS)
     if set(page.headings) == set(SECTIONS) and tuple(page.headings) != expected_order:
         errors.append('section order or repetition')
+    if path == 'study/anatta/index.html':
+        expected_reader = (
+            ('concept-overview', 'what is anattā?'),
+            ('anatta-functions', 'why is it cultivated?'),
+            ('anatta-practical', 'what does the practice involve?'),
+            ('anatta-support', 'preparation and supporting conditions'),
+            ('lexical-analysis', 'meaning and terminology'),
+            ('definitions', 'definitions in the early buddhist texts'),
+            ('anatta-textual-traditions', 'differences between textual traditions'),
+            ('anatta-interpretation', 'questions of interpretation'),
+            ('reader-research', 'research documentation'))
+        matched = [item for item in page.section_headings
+                   if item[0] in {key for key, _ in expected_reader}]
+        if tuple(matched) != expected_reader:
+            errors.append('Anattā practice-first reader order or chapter title')
+        for ident, _ in expected_reader:
+            if ident in page.concealed_ids:
+                errors.append('concealed Anattā reader chapter - ' + ident)
+        # A subject chapter, not the technical catalogue, must follow the
+        # supporting conditions, and the final documentation must follow them all.
+        chapter_ids = [key for key, _ in page.section_headings]
+        for ident in ('reader-section-1', 'reader-section-2', 'reader-section-3',
+                      'facets-mindfulness', 'six-element-nonidentification',
+                      'identity-residue-map'):
+            if not all(key in chapter_ids for key in ('anatta-support', ident, 'lexical-analysis')) or not (
+                chapter_ids.index('anatta-support') < chapter_ids.index(ident)
+                < chapter_ids.index('lexical-analysis')
+            ):
+                errors.append('missing or misplaced Anattā subject chapter - ' + ident)
     if path == 'study/anapanasati/index.html':
         # The pilot must not quietly revert to hiding the narrative.
         narrative = ('reader-overview', 'definitions', 'reader-training', 'preparation',
