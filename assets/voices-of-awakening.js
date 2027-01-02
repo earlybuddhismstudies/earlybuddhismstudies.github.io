@@ -2044,7 +2044,7 @@ const anthology = {
       "category": "In Praise of the Buddha",
       "title": "This is how the Buddhas are honoured",
       "speaker": "Mahāpajāpatī Gotamī",
-      "context": "The elder nun expresses gratitude for release from suffering, recounts the cycle of her former births, and names the accomplishment of the four truths. Her homage is not limited to words: she calls attention to disciples practising with determination and in harmony. In stanza 3, “without finding a way out” interprets anibbisaṁ in the context of wandering in saṁsāra.",
+      "context": "The elder nun expresses gratitude for release from suffering, recounts the cycle of her former births, and names the accomplishment of the four truths. Her homage is not limited to words: she calls attention to disciples practising with determination and in harmony. In stanza 3, “without finding a way out” interprets anibbisaṁ in the context of wandering in saṁsāra. The same homage stanza is embedded in the Tibetan Kṣudrakavastu (D 6 tha 111a6), while the Chinese T 1451 248b5–12 has corresponding harmony in prose and a shorter narrative verse. EĀ 18.8 and the literary Thi-ap 17.72–78 transmit it in different settings.",
       "parallels": [
         [
           "Thag 5.8:4",
@@ -2055,6 +2055,16 @@ const anthology = {
           "Gāndhārī Dharmapada, fragment 3, SC 25",
           "g3dhp21-30",
           "A partial correspondence to stanza 5; the final line is damaged. It does not preserve the whole poem."
+        ],
+        [
+          "EĀ 18.8 (T 125 592c17–21)",
+          "ea18.8/lzh/taisho",
+          "A short exchange about true homage: perseverance and equal regard toward disciples."
+        ],
+        [
+          "Thi-ap 17.72–78",
+          "thi-ap17/pli/ms#72.1",
+          "A literary parallel to the sneeze episode and homage stanza, not the whole Therīgāthā poem."
         ]
       ],
       "study": null,
