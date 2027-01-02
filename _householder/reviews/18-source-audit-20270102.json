@@ -2,15 +2,16 @@
   "schema": 1,
   "chapter": 18,
   "date": "2027-01-02",
-  "status": "partial-bounded-audit-remaining-loci-pending",
-  "scope": "148 one-hop catalogue relation-pairs, not independent recensions. 91 bounded (47 inherited, 43 direct, 1 later carrier), one nonfocal, eight open (6 Upāli editions, 2 SF260 apparatus links), 48 pending. This pass is a checkpoint, not chapter closure. Sources retrieved through pinned repository connector during local executor outage; Git blob identifiers recorded, not independently recomputed SHA256. Directly reviewed focal passages only; some additional files retrieved but not yet reviewed and not counted.",
+  "status": "bounded-catalogue-audit-open-editions",
+  "scope": "All 148 one-hop catalogue relation-pairs dispositioned; 126 bounded (47 inherited, 66 direct, 13 later carriers), 12 nonfocal, 10 open (six Upāli other-locus links, two SF260 printed-apparatus links, one SHT60/I769 reference, one Chinese catalogue UID with no identified received edition). No pending unclassified pair. Not independent recension counts or exhaustive inventory. Connected passages only, with original-language pinned digital readings; previous EBS print reviews reused explicitly. Local executor unavailable, so Git blob identifiers recorded rather than independent SHA256; image checks and full edition collation open.",
   "total_triggered_pairs": 148,
   "counts": {
     "chapter-18-reused-documented-ebs-review": 47,
-    "pending": 48,
-    "chapter-18-later-carrier-not-primary-evidence": 1,
-    "chapter-18-direct-connected-passages-reviewed": 43,
-    "chapter-18-nonfocal-other-locus-of-Kd16": 1,
+    "chapter-18-direct-connected-passages-reviewed": 66,
+    "chapter-18-later-carrier-not-primary-evidence": 13,
+    "chapter-18-nonfocal-other-locus-of-Kd16": 12,
+    "chapter-18-open-catalogue-no-identified-chinese-edition": 1,
+    "chapter-18-bounded-original-open-print-apparatus": 1,
     "chapter-18-open-other-locus-bibliographically-located": 6,
     "chapter-18-bounded-digital-open-print-apparatus": 2
   },
@@ -48,7 +49,10 @@
         "pli-tv-kd16#4.4.11-#4.4.15"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-direct-connected-passages-reviewed",
+      "chapter_18_note": "AN3.35 §§8–9 and Kd16:4.4.11–18 share the two sleep verses virtually verbatim in pinned Pāli. AN3.35 §§1–7 identifies the speaker as Hatthaka of Āḷavī and explicitly contrasts comfort with heat caused by greed, aversion and delusion; the verse is not a Sudatta attainment notice.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -112,7 +116,10 @@
         "sn55.29"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-direct-connected-passages-reviewed",
+      "chapter_18_note": "AN9.28 §§1–5 directly reread: five fears and four qualities; SN55.29 §1.2–3 abbreviated formula additionally requires penetration of the noble principle with discernment as in SN55.28/SN12.41. Not identical self-declaration formula.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -181,7 +188,10 @@
         "pli-tv-kd16#6.3.28"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-nonfocal-other-locus-of-Kd16",
+      "chapter_18_note": "Kd16:6.3.28ff verse venerating elders; no first-encounter teaching. Pāli anchor screened directly; counterpart not collated for this excluded locus. No other chapter seed applies.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -286,7 +296,10 @@
         "pli-tv-kd16"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-open-catalogue-no-identified-chinese-edition",
+      "chapter_18_note": "SC catalogue UID lzh-mu-kd15; no text in pinned SC-data Chinese Vinaya directory and no EBS code-search result (search incomplete). Frauwallner 1956, appendix 'The Vinaya of the Mūlasarvāstivādin', numbered 15 lists Śayanāsanavastu without a Chinese Taishō translation, unlike seven named translated vastus; Schopen, 'Hierarchy and Housing', introduction pp92–93, confirms incomplete Chinese transmission. No separate received Chinese edition identified; do not infer nonexistence of every quotation or parallel narrative. Sanskrit and Tibetan separately reviewed.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -400,7 +413,10 @@
         "pli-tv-kd16#13.1.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-nonfocal-other-locus-of-Kd16",
+      "chapter_18_note": "Kd16:13.1.1 introductory praise of Upāli for Vinaya learning; not the householder Upāli's breakthrough or Sudatta's encounter. Pāli anchor screened directly; counterpart not collated for this excluded locus. No other chapter seed applies.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -409,7 +425,10 @@
         "pli-tv-kd16#18.1.7"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-nonfocal-other-locus-of-Kd16",
+      "chapter_18_note": "Kd16:18.1.7 monks sit on ground due to scruples about carrying seating; not encounter. Pāli anchor screened directly; counterpart not collated for this excluded locus. No other chapter seed applies.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -418,7 +437,10 @@
         "pli-tv-kd16#4.8.8-#4.9.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-nonfocal-other-locus-of-Kd16",
+      "chapter_18_note": "Kd16:4.8.8–4.9.1 Sudatta inspects site for monastery after encounter; connected biography but not the focal initial teaching. Pāli anchor screened directly; counterpart not collated for this excluded locus. No other chapter seed applies.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -523,7 +545,10 @@
         "t212.31#vgns31.33-#vgns31.34"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-direct-connected-passages-reviewed",
+      "chapter_18_note": "T212.31 verses 31.33–34 T IV756c09–12; the adjoining prose 756c13–757a04 gives Sudatta's request for safe sleep and Buddha's answer, not subsequent Dhamma-eye passage. Composite verse and prose carrier, not independent whole early sutta.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -532,7 +557,10 @@
         "t213.30#vgns30.29-#vgns30.30"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-direct-connected-passages-reviewed",
+      "chapter_18_note": "T213.30 vv30.29–30 T IV794c24–27; near Chinese verse parallel, no narrative in the two verses.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -541,7 +569,10 @@
         "uv-kg30#vuv745-#vuv746"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-direct-connected-passages-reviewed",
+      "chapter_18_note": "Tibetan Uv-kg30 vuv745–746 / vvuv30.28–29: brāhmaṇa past suffering, untainted by desire and released, cutting craving, dispelling heart heat; text has 'craving' rather than all attachments in second verse. Verse collection, not independent encounter.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -550,7 +581,10 @@
         "uv30#uv30.28-#uv30.29"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-direct-connected-passages-reviewed",
+      "chapter_18_note": "Sanskrit Uv30.28–29: nirāsrava instead of nirūpadhi; āśāstayaś and hṛdayajvaram; shared two-verse formula, no narrative.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -559,7 +593,10 @@
         "uvs30#uvs30.29-#uvs30.30"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-direct-connected-passages-reviewed",
+      "chapter_18_note": "Sanskrit Uvs30.29–30 Naka423–424 folio361-4/3615 as printed digital labels; nir- upadhi typed niropadhiḥ; verse 30.30 extensively supplied and gap in second line. Do not equate complete restoration with manuscript attestation.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -752,7 +789,10 @@
         "kv1.4#23.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-later-carrier-not-primary-evidence",
+      "chapter_18_note": "Kv1.4 §§23.3–10 quotes AN3.94 eye and three fetters in argument about partial abandonment. Direct pinned Pāli connected locus; not used as doctrinal authority or independent early witness.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -761,7 +801,10 @@
         "kv2.2#33.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-later-carrier-not-primary-evidence",
+      "chapter_18_note": "Kv2.2 §§33.3–10 quotes AN3.94 eye and three fetters in argument on arahant ignorance. Direct pinned Pāli connected locus; not used as doctrinal authority or independent early witness.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -770,7 +813,10 @@
         "sn56.11"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-later-carrier-not-primary-evidence",
+      "chapter_18_note": "Kv20.6 §§2.4–21 quotes three rounds/tasks in debate on twelvefold knowledge. Direct pinned Pāli connected locus; not used as doctrinal authority or independent early witness.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -779,7 +825,10 @@
         "t109"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-later-carrier-not-primary-evidence",
+      "chapter_18_note": "Kv20.6 §§2.4–21 quotes Pāli three-round wording; catalogue relates it to T109's first-discourse recension but not evidence of Chinese text dependence. Direct pinned Pāli connected locus; not used as doctrinal authority or independent early witness.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -788,7 +837,10 @@
         "pli-tv-kd16#9.2.14"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-nonfocal-other-locus-of-Kd16",
+      "chapter_18_note": "Kd16:9.2.14 verse exhorting construction of pleasant dwellings; not the first encounter. Pāli anchor screened directly; counterpart not collated for this excluded locus. No other chapter seed applies.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -797,7 +849,10 @@
         "sn56.11"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-later-carrier-not-primary-evidence",
+      "chapter_18_note": "Ne14 §§16–20 quotes truths, tasks and completions, adds knowledge and faculty classifications in 17 and 19. Direct pinned Pāli connected locus; not used as doctrinal authority or independent early witness.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -806,7 +861,10 @@
         "t109"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-later-carrier-not-primary-evidence",
+      "chapter_18_note": "Ne14 §§16–20 Pāli analytical quotation of three rounds related to T109; not an independent Chinese recension. Direct pinned Pāli connected locus; not used as doctrinal authority or independent early witness.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -815,7 +873,10 @@
         "sn56.11"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-later-carrier-not-primary-evidence",
+      "chapter_18_note": "Ne4 §§31–33 quotes wheel description keyed to four truths then exposition of terms. Direct pinned Pāli connected locus; not used as doctrinal authority or independent early witness.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -824,7 +885,10 @@
         "t109"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-later-carrier-not-primary-evidence",
+      "chapter_18_note": "Ne4 §§31–33 Pāli wheel citation only; thematic link to T109, not a quotation of Chinese text. Direct pinned Pāli connected locus; not used as doctrinal authority or independent early witness.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -833,7 +897,10 @@
         "sn56.11"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-later-carrier-not-primary-evidence",
+      "chapter_18_note": "Ps2.6 §§1–15 quotes Pāli first sermon through Koṇḍañña's eye at 12.1–2 and name at 15.4; later analytical exposition at §16 onward. Direct pinned Pāli connected locus; not used as doctrinal authority or independent early witness.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -842,7 +909,10 @@
         "t109"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-later-carrier-not-primary-evidence",
+      "chapter_18_note": "Ps2.6 §§1–15 Pāli full sermon quotation; catalogue relation to T109 is not another early independent transmission. Direct pinned Pāli connected locus; not used as doctrinal authority or independent early witness.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -851,7 +921,10 @@
         "sn56.11"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-later-carrier-not-primary-evidence",
+      "chapter_18_note": "Ps2.7 §§1–14 cites abbreviated first sermon and analyses eye, knowledge, discernment, knowledge/light and wheel; also develops other factors later. Direct pinned Pāli connected locus; not used as doctrinal authority or independent early witness.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -860,7 +933,10 @@
         "t109"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-later-carrier-not-primary-evidence",
+      "chapter_18_note": "Ps2.7 §§1–14 Pāli analytical quotation; relation to T109's sermon not independent provenance. Direct pinned Pāli connected locus; not used as doctrinal authority or independent early witness.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -965,7 +1041,10 @@
         "lal16"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-direct-connected-passages-reviewed",
+      "chapter_18_note": "Lalitavistara 16 SC6–12 Vaidya pp174–175 recounts Ārāḍa training before awakening, rejected teaching not leading to cessation of suffering; SC13–48 Bimbisāra setting. The received chapter is pre-awakening; EĀ24.5 T II618a28–b18 names teachers after awakening, not same scene. Later expanded biography, not eye evidence.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -974,7 +1053,10 @@
         "ma204"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-direct-connected-passages-reviewed",
+      "chapter_18_note": "MĀ204 T I777a19–778a10 vs EĀ24.5 T II618a28–619b25; both choose teachers, Upaga, five and alternating instruction. MĀ204 fourteen days since Udraka's death, not previous night; it reports middle way and later liberation, no initial eye. EĀ gives truths/eye and three rounds but not individually enumerated four tasks.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -983,7 +1065,10 @@
         "mn26"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-direct-connected-passages-reviewed",
+      "chapter_18_note": "MN26 §§22–30 actual connected portion (not whole-discourse collation) vs EĀ24.5 618a28–619b25: teachers deceased, Upaka, five, alternating instruction and final release; MN26 does not narrate initial four-truth eye there.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -992,7 +1077,10 @@
         "mn26#22.1-#30.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-direct-connected-passages-reviewed",
+      "chapter_18_note": "MN26 §§22–30 compared to EĀ24.5 T II618a28–619b25; same contextual sequence, MN26 does not specify initial four-truth sermon or distinct eye event.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -1001,7 +1089,10 @@
         "mn85#46.1-#54.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-direct-connected-passages-reviewed",
+      "chapter_18_note": "MN85 §§46–54 and EĀ24.5 T II618a28–619b25; teacher selection, encounter with Upaka, five and alternating instruction, culminating in liberation; MN85 lacks separate initial eye notice.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -1010,7 +1101,10 @@
         "pli-tv-kd1#6.1.1-#6.17.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-direct-connected-passages-reviewed",
+      "chapter_18_note": "Kd1:6.1–17 compared to EĀ24.5 T II618a28–619b25. Comparable deceased teachers/Upaka/five; Kd1:6.16.9 marks willingness to listen before middle way; its eye formula occurs later §6.29.4–5. EĀ24.5 619a20–b06 reports knowing and three rounds asserted, not individually printed tasks/completions.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -1019,7 +1113,10 @@
         "san-lo-mvu94#sc29-#sc56"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-direct-connected-passages-reviewed",
+      "chapter_18_note": "Mahāvastu94 SC29–56 Senart III322–330: teacher order reversed (Udraka seven days, Ārāḍa three), extensive divine prelude, Upaka SC35–50, arrival at five SC56; does not span sermon/eye (Mvu95 separately reviewed). EĀ24.5 contextual overlap only.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -1028,7 +1125,10 @@
         "san-mu-kd17#sc175-#sc186"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-direct-connected-passages-reviewed",
+      "chapter_18_note": "Saṅghabhedavastu SC175–186 Gnoli I128–134 vs EĀ24.5 T II618a28–619a08: wish to teach, deceased teachers, Upaga, five; extra Brahmā plea rather than EĀ seven-day tree gaze. Earlier EBS T1450 T XXIV126b11–127b24 comparison also relevant. No eye in this anchor.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -1037,7 +1137,10 @@
         "san-mu-kd17#sc175-#sc189"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-direct-connected-passages-reviewed",
+      "chapter_18_note": "Saṅghabhedavastu SC175–189 adds middle way, alternating instruction, explicit yoniśo manasi kurvataś and complete truth-task series; eye follows at SC190 (earlier reviewed). EĀ24.5 619a09–b19 has truths and eye, three rounds asserted but differing exposition. Not evidence of identical procedure.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -1046,7 +1149,10 @@
         "sht-sutta60"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-bounded-original-open-print-apparatus",
+      "chapter_18_note": "Earlier EBS speech witness review consulted SHT V1714 pp266–267 V1–4 Upaga verses, reverse different text; SHT V1332+1476a VI1493 X3917 same leaf opening Raṃbhaka, not journey; SHT X3920 pp218–219 joins SHT I769 (teacher selection/five, no eye). Earlier standalone I769 transcription still not checked. Gāndhārī G3dhp21 in earlier dossier related Upaga verse only, not eye. No new print collation; preserve remaining I769 edition check.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -1055,7 +1161,10 @@
         "ma28"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-direct-connected-passages-reviewed",
+      "chapter_18_note": "MĀ28 T I458c01–461b15 recovery after Sāriputta's ten assurances and first-encounter recollection; EĀ51.8 T II819b12–820c02 Sāriputta with Ānanda, three recollections, nonattachment/dependent arising, death and birth among Thirty-three gods. No first-encounter narrative there.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -1064,7 +1173,10 @@
         "pli-tv-kd16#6.3.28"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-nonfocal-other-locus-of-Kd16",
+      "chapter_18_note": "Kd16:6.3.28ff verse venerating elders; no first-encounter teaching. Pāli anchor screened directly; counterpart not collated for this excluded locus. No other chapter seed applies.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -1271,7 +1383,10 @@
         "sn56.11"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-direct-connected-passages-reviewed",
+      "chapter_18_note": "MĀ204 T I777c26–778a10 gives middle way, eightfold path and subsequent release, not initial four truths/eye; 778b11–21 includes truth/influx knowledge in generic full-release practice. SN56.11 has the explicit first-sermon truth/tasks/eye narrative; partial context resemblance.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -1280,7 +1395,10 @@
         "t109"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-direct-connected-passages-reviewed",
+      "chapter_18_note": "MĀ204 T I777c26–778a10 middle way and subsequent release, no initial eye; 778b11–21 generic full-release knowledge. T109 T II503b12–c22 explicitly gives four truths and breakthrough (chapter18 earlier direct review). Related but not identical locus.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -1324,7 +1442,10 @@
         "sa-2.187"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-direct-connected-passages-reviewed",
+      "chapter_18_note": "MĀ28 T I459a13–c09 recovery after ten qualities vs SĀ²187 T II441a28–442a18 Buddha visit, established four confidence, six recollections already cultivated, meal then death and deva praising Sāriputta; no initial meeting.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -1333,7 +1454,10 @@
         "sa1032"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-direct-connected-passages-reviewed",
+      "chapter_18_note": "SĀ1032 T II269c09–270a07 Sāriputta and Ānanda, nonattachment to faculties, objects, elements, aggregates; layman asks for deep teaching, offers meal; no death or earlier first encounter reported. MĀ28 T I459c09–460c09 remembers encounter after recovering.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -1354,7 +1478,10 @@
         "sa593"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-direct-connected-passages-reviewed",
+      "chapter_18_note": "SĀ593 T II158b25–159a01 death after illness, Tusita birth and verses praising Sāriputta, no first meeting; MĀ28 T I459c05–c10 recovery and retrospective account. Distinct outcomes.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -1375,7 +1502,10 @@
         "sn2.20"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-direct-connected-passages-reviewed",
+      "chapter_18_note": "SN2.20 §§1–13 deva praising Jetavana, conduct/knowledge not lineage or wealth, investigation and Sāriputta; no illness or initial encounter described. MĀ28 T I459c05–461b15 recovery, retrospective account; not a death-visit narrative.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -1498,7 +1628,10 @@
         "t212.6#vgns6.22"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-nonfocal-other-locus-of-Kd16",
+      "chapter_18_note": "Kd16:6.3.28ff verse venerating elders; not the sleep verse or first-encounter teaching. Pāli anchor screened directly; counterpart not collated for this excluded locus. No other chapter seed applies.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -1507,7 +1640,10 @@
         "t213.5#vgns5.23"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-nonfocal-other-locus-of-Kd16",
+      "chapter_18_note": "Kd16:6.3.28ff verse venerating elders; not the sleep verse or first-encounter teaching. Pāli anchor screened directly; counterpart not collated for this excluded locus. No other chapter seed applies.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -1516,7 +1652,10 @@
         "uv-kg5#vuv144"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-nonfocal-other-locus-of-Kd16",
+      "chapter_18_note": "Kd16:6.3.28ff verse venerating elders; not the sleep verse or first-encounter teaching. Pāli anchor screened directly; counterpart not collated for this excluded locus. No other chapter seed applies.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -1525,7 +1664,10 @@
         "uv5#uv5.25"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-nonfocal-other-locus-of-Kd16",
+      "chapter_18_note": "Kd16:6.3.28ff verse venerating elders; not the sleep verse or first-encounter teaching. Pāli anchor screened directly; counterpart not collated for this excluded locus. No other chapter seed applies.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -1534,7 +1676,10 @@
         "uvs5#uvs5.24"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_18_status": "chapter-18-nonfocal-other-locus-of-Kd16",
+      "chapter_18_note": "Kd16:6.3.28ff verse venerating elders; not the sleep verse or first-encounter teaching. Pāli anchor screened directly; counterpart not collated for this excluded locus. No other chapter seed applies.",
+      "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -1837,6 +1982,174 @@
       "ref": "ac7a080e3910255247c6846a684bcab21698449e",
       "git_blob_sha": "4140bd1ba798151bc5d60620a85378a2eb4631bc",
       "url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/003-tagged.txt"
+    },
+    {
+      "path": "html_text/lzh/sutta/ea/ea24/ea24.5.html",
+      "ref": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "git_blob_sha": "fdae4fd2bbc46b2443e909698e4583c4d4bec4d5",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea24/ea24.5.html"
+    },
+    {
+      "path": "html_text/lzh/sutta/ea/ea51/ea51.8.html",
+      "ref": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "git_blob_sha": "91e04c8d9d9321bd3e5365037654cf6a584dccaa",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea51/ea51.8.html"
+    },
+    {
+      "path": "html_text/lzh/sutta/sa/sa501-600/sa593.html",
+      "ref": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "git_blob_sha": "7533460df22c0c6f16437b579d3def0da037d9a1",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa501-600/sa593.html"
+    },
+    {
+      "path": "html_text/lzh/sutta/sa/sa1001-1100/sa1032.html",
+      "ref": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "git_blob_sha": "2e0ae06123cfe6914b0e12c1b6b627cdcdb3f0a0",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa1001-1100/sa1032.html"
+    },
+    {
+      "path": "html_text/lzh/sutta/sa/sa501-600/sa592.html",
+      "ref": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "git_blob_sha": "f3634671aa21c61a922d0cc0b625291d43c622f9",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa501-600/sa592.html"
+    },
+    {
+      "path": "html_text/lzh/sutta/ma/ma28.html",
+      "ref": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "git_blob_sha": "558e6ddbd62b1143c120e79969e5eeb1ed8b120f",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ma/ma28.html"
+    },
+    {
+      "path": "html_text/lzh/sutta/ma/ma204.html",
+      "ref": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "git_blob_sha": "787de6964293e79e8419a277de6b365848b7ac98",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ma/ma204.html"
+    },
+    {
+      "path": "html_text/lzh/sutta/sa-2/sa-2.187.html",
+      "ref": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "git_blob_sha": "a2dd97e3fce69e26c94cbc2c056493a4164bf7c9",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa-2/sa-2.187.html"
+    },
+    {
+      "path": "html_text/lzh/sutta/lzh-dhp/t212/t212.31.html",
+      "ref": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "git_blob_sha": "c0075d3b6adb3886beec2d4b97bcf23ae36d09fb",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/lzh-dhp/t212/t212.31.html"
+    },
+    {
+      "path": "html_text/lzh/sutta/lzh-dhp/t213/t213.30.html",
+      "ref": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "git_blob_sha": "5a95e9ea1b2475a76f2a97781addb57258a32244",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/lzh-dhp/t213/t213.30.html"
+    },
+    {
+      "path": "html_text/san/sutta/uv/uv30.html",
+      "ref": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "git_blob_sha": "9f80d3e800993786911af9afba44432837421c33",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/uv/uv30.html"
+    },
+    {
+      "path": "html_text/san/sutta/uvs/uvs30.html",
+      "ref": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "git_blob_sha": "1b38de4275db0c9dde144180a544e1a7b719b19c",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/uvs/uvs30.html"
+    },
+    {
+      "path": "html_text/xct/sutta/uv-kg/uv-kg30.html",
+      "ref": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "git_blob_sha": "34979c77c27347f2db9fc28fcdba27aee9575ca2",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/xct/sutta/uv-kg/uv-kg30.html"
+    },
+    {
+      "path": "html_text/san/sutta/lal/lal16.html",
+      "ref": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "git_blob_sha": "f1c2c2f4d1fd6769835470ca9f0d176495430ba1",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/lal/lal16.html"
+    },
+    {
+      "path": "html_text/san/vinaya/san-lo-mvu/san-lo-mvu94.html",
+      "ref": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "git_blob_sha": "e9d6e9000c607e059e355ddca152a096c4bbe355",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/vinaya/san-lo-mvu/san-lo-mvu94.html"
+    },
+    {
+      "path": "root/pli/ms/sutta/mn/mn26_root-pli-ms.json",
+      "ref": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "git_blob_sha": "13c55a047999949e081742fa770cffb971acf12b",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/mn/mn26_root-pli-ms.json"
+    },
+    {
+      "path": "root/pli/ms/sutta/mn/mn85_root-pli-ms.json",
+      "ref": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "git_blob_sha": "d937da92a2cfc7c942e5afc95a909d08599fc689",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/mn/mn85_root-pli-ms.json"
+    },
+    {
+      "path": "root/pli/ms/sutta/sn/sn2/sn2.20_root-pli-ms.json",
+      "ref": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "git_blob_sha": "548712784bdb9da04b4a738471c27fca0f2ea266",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn2/sn2.20_root-pli-ms.json"
+    },
+    {
+      "path": "root/pli/ms/sutta/an/an3/an3.35_root-pli-ms.json",
+      "ref": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "git_blob_sha": "c973767f277e9257f87b32ab09cb5272a63b6f69",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.35_root-pli-ms.json"
+    },
+    {
+      "path": "root/pli/ms/sutta/an/an9/an9.28_root-pli-ms.json",
+      "ref": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "git_blob_sha": "fb264c741e49c2983259d3c60e6381a203877a64",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an9/an9.28_root-pli-ms.json"
+    },
+    {
+      "path": "root/pli/ms/sutta/sn/sn55/sn55.29_root-pli-ms.json",
+      "ref": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "git_blob_sha": "ea122c3ec81b6ecc1bc8cdb0ed5daaf44986f91d",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn55/sn55.29_root-pli-ms.json"
+    },
+    {
+      "path": "root/pli/ms/abhidhamma/kv/kv1/kv1.4_root-pli-ms.json",
+      "ref": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "git_blob_sha": "84d738c8b0598f92a92addafcee05dbdc5079547",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/abhidhamma/kv/kv1/kv1.4_root-pli-ms.json"
+    },
+    {
+      "path": "root/pli/ms/abhidhamma/kv/kv2/kv2.2_root-pli-ms.json",
+      "ref": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "git_blob_sha": "a1d2aed7ffcf3dcaf406a796cb064f9aca3e89c0",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/abhidhamma/kv/kv2/kv2.2_root-pli-ms.json"
+    },
+    {
+      "path": "root/pli/ms/abhidhamma/kv/kv20/kv20.6_root-pli-ms.json",
+      "ref": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "git_blob_sha": "5f25ce5ef736746bb8f9910484a30c4ff9c86922",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/abhidhamma/kv/kv20/kv20.6_root-pli-ms.json"
+    },
+    {
+      "path": "root/pli/ms/sutta/kn/ne/ne14_root-pli-ms.json",
+      "ref": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "git_blob_sha": "b4f896f07152ac7077dc9f75d0eb462aa9e80475",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/kn/ne/ne14_root-pli-ms.json"
+    },
+    {
+      "path": "root/pli/ms/sutta/kn/ne/ne4_root-pli-ms.json",
+      "ref": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "git_blob_sha": "13bed0fc5d81a47a92b017492e449e9f33c967a8",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/kn/ne/ne4_root-pli-ms.json"
+    },
+    {
+      "path": "root/pli/ms/sutta/kn/ps/ps2.6_root-pli-ms.json",
+      "ref": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "git_blob_sha": "33192b2e550f3a9c6241ea31d75f180561c9b9f2",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/kn/ps/ps2.6_root-pli-ms.json"
+    },
+    {
+      "path": "root/pli/ms/sutta/kn/ps/ps2.7_root-pli-ms.json",
+      "ref": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "git_blob_sha": "0c4f8171f07a906bdc1ecd48293747b9340b347f",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/kn/ps/ps2.7_root-pli-ms.json"
     }
   ],
   "external_source_checks": [
@@ -1859,6 +2172,16 @@
       "source": "Publisher",
       "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112734933/html",
       "scope": "Bibliographic information, public frontmatter only; actual pp144–158 not retrieved."
+    },
+    {
+      "id": "lzh-mu-kd15",
+      "scope": "SC metadata plus absent Chinese directory in pinned archive; incomplete EBS code search no hit. Bibliographic control only, no original Chinese text located.",
+      "references": [
+        "https://github.com/suttacentral/sc-data/tree/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/vinaya",
+        "https://tidipa.github.io/books/frauwallner---the-earliest-vinaya-1956/",
+        "https://www.shin-ibs.edu/documents/BL2/02Schopen.pdf"
+      ],
+      "note": "Frauwallner appendix lists Śayanāsanavastu 15 without Chinese designation; Schopen introduction pp92–93 incomplete Chinese translation. Not evidence of absolute absence of all embedded Chinese parallels."
     }
   ],
   "counterevidence": [
@@ -1866,13 +2189,18 @@
     "A further counterpoint concerns the timing of insight. SN 56.30:2.3–6 connects seeing any one truth with seeing the other three, whereas SĀ 435 (T II 112c22–113a10) explicitly describes gradual penetration of the four truths, not all at once. These statements should be preserved rather than made into a single theory of a moment of attainment. The fictional scene depicts recognition during a teaching; it does not prescribe or specify its microscopic temporal structure.",
     "The Vinaya parallels add a particularly useful lay control. The Sanskrit Śayanāsanavastu (SC 40–42, manuscript folio 319a–b) and its Tibetan counterpart D 1, ga 197a.4–198a.3 preserve the sleep greeting, gradual instruction, a mind free of hindrances, penetration of the four truths in the same sitting, the cloth simile and refuge; they name Sudatta after the insight, not before. They describe the insight without the exact Pāli eye sentence. T 1428 (T XXII 939a10–21) reports the eye after varied instruction and joy, without an explicit four-truth list there; T 1421 (T XXII 167a04–10) reports the eye, fruit and five precepts, while T 1435 (T XXIII 244b08–19) gives the gradual teaching, truths, cloth and independence without the explicit eye expression. No numbered jhāna for the householder before his realization is separately narrated in these passages.",
     "D31 colophon limits independence; D337 is close to Mūlasarvāstivāda narrative and SĀ379. Mahāvastu 95 SC3 prints inconsistent completion/task clauses; Lal26 SC55 first protasis positive. Do not repair by harmonisation.",
-    "SN56.12 gives generic Tathāgatas’ tasks without narrative of hearer’s eye. EĀ19.2 gives middle path with Buddha's vision but not the four truths or a hearer's eye. Neither is evidence for universal phenomenology."
+    "SN56.12 gives generic Tathāgatas’ tasks without narrative of hearer’s eye. EĀ19.2 gives middle path with Buddha's vision but not the four truths or a hearer's eye. Neither is evidence for universal phenomenology.",
+    "EĀ24.5 T II619a09–b19 states three rounds/twelve modes but does not individually enumerate the tasks and completions as Pāli/Sanskrit do; MĀ204 T I777c26–778a10 reports the middle way and later liberation without an explicit initial Dharma-eye, although its generic full-release description T I778b11–21 includes knowledge of the truths. MN26 and MN85 likewise do not separately narrate the eye in the connected episode. Later analytical carriers quote or interpret first-sermon formulae but are not independent early witnesses.",
+    "Shared sleep verses AN3.35 §§8–9, Kd16:4.4.11–18, Uv30.28–29, Uvs30.29–30 (partly restored), Tibetan uv-kg30 vuv745–746, T212.31 and T213.30 do not independently establish a first-encounter Dhamma-eye. T212 adds a Sudatta narrative but not the subsequent breakthrough at the linked locus.",
+    "MĀ28 tells an illness followed by recovery and a retrospect of first insight; EĀ51.8 and SĀ²187 describe different dying narratives, SĀ1032 an illness teaching without narrated death, SĀ593 and SN2.20 postmortem praise. Do not combine these into a single sequence or infer that the first insight occurred at the deathbed."
   ],
   "remaining": [
-    "48 unresolved relation-pairs (listed by absent chapter_18_status): additional near-context and verse/quotation links, Kd16 other anchors, MĀ28 death-related recensions, EA24.5 pre-sermon witnesses and lzh-mu-kd15; continue from exact rows.",
-    "SF260 printed critical apparatus pp144–158 (digitized normalized text screened); three SF Upāli other-locus editions still open from chapter2.",
+    "Six Upāli other-locus links (three manuscripts/editions), SF260 printed critical apparatus pp144–158 (two links).",
+    "SHT60: earlier print SHT X3920 reviewed, SHT I769 separate transcription remains unchecked; manuscript join means not independent. Earlier EBS speech witness review _maintainers/reviews/speech-teaching-decision-extension-2026-12-28.json.",
+    "lzh-mu-kd15 catalogue UID no received Chinese edition identified (bibliographic control above); not claimed read.",
     "Tibetan D31/D337 and D1 ga independent edition/image checks; specific Toh31 translation genealogy to verify; no independent early Indic status inferred.",
-    "No verified Gāndhārī counterpart established for the focal insight passage by this checkpoint. Retain distinction from catalogued shared verse witnesses."
+    "No verified Gāndhārī counterpart established for the focal insight passage; G3dhp21 related Upaga verse checked previously in EBS speech witness audit, not a first-insight witness. Independent printed apparatus still open.",
+    "Series-wide inventory, further parallel identifications and public verification remain open."
   ],
   "fiction_boundary": "Kumuda’s stream-entry is explicit fiction informed by textual accounts, not historical testimony or a claim that the same experience is prescribed for everyone. Mālinī's attainment is not asserted. No later analytical text is used as the basis of the narrative."
 }
