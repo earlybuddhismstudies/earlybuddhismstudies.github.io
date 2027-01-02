@@ -29,19 +29,19 @@
       "mentions": 58
     },
     "relation_status": {
-      "open": 54,
-      "reviewed_this_pass": 292,
+      "reviewed_this_pass": 323,
       "reviewed_reused": 15,
-      "later_carrier_section_reviewed": 3,
+      "open": 19,
+      "later_carrier_section_reviewed": 7,
       "mention_only": 29
     },
     "legacy_groups": 145,
     "variant_ref_count": 431,
     "prior_citation_paths": 189,
     "context_status": {
-      "reviewed_this_pass": 197,
+      "reviewed_this_pass": 207,
       "reviewed_reused": 3,
-      "indexed_not_context_reviewed": 71
+      "indexed_not_context_reviewed": 61
     }
   },
   "families": [
@@ -654,6 +654,40 @@
       "label": "Five elements of escape",
       "seeds": [
         "an5.200"
+      ]
+    },
+    {
+      "id": "AN5-F70",
+      "label": "Respect and hearing",
+      "seeds": [
+        "an5.201",
+        "an5.202"
+      ]
+    },
+    {
+      "id": "AN5-F71",
+      "label": "Character and training powers",
+      "seeds": [
+        "an5.203",
+        "an5.204"
+      ]
+    },
+    {
+      "id": "AN5-F72",
+      "label": "Mental stumps and bonds",
+      "seeds": [
+        "an5.205",
+        "an5.206"
+      ]
+    },
+    {
+      "id": "AN5-F73",
+      "label": "Monastic daily care and recitation",
+      "seeds": [
+        "an5.207",
+        "an5.208",
+        "an5.209",
+        "an5.210"
       ]
     }
   ],
@@ -3467,9 +3501,9 @@
       "nonheading_segments": 9,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.201_root-pli-ms.json",
       "source_sha256": "36a72ba2540d79cebac264b11d00ff81896863bf479807be109f66454b0009ed",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F70",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
       "source": "https://suttacentral.net/an5.201/pli/ms"
     },
     {
@@ -3481,9 +3515,9 @@
       "nonheading_segments": 5,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.202_root-pli-ms.json",
       "source_sha256": "43d618f2cc53b27efab1b8a161f1a67699b2cd848cda0a6dc09f9532a40f1524",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F70",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
       "source": "https://suttacentral.net/an5.202/pli/ms"
     },
     {
@@ -3495,9 +3529,9 @@
       "nonheading_segments": 9,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.203_root-pli-ms.json",
       "source_sha256": "e1647bfa72ae0838bd670e5b647b417e72ca8b4fcf90412706eb3a147a89fc35",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F71",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
       "source": "https://suttacentral.net/an5.203/pli/ms"
     },
     {
@@ -3509,9 +3543,9 @@
       "nonheading_segments": 5,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.204_root-pli-ms.json",
       "source_sha256": "b2ade2e9bf6261b4bc65795269654c898cfa6dad81a56d13679517ec04869325",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F71",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
       "source": "https://suttacentral.net/an5.204/pli/ms"
     },
     {
@@ -3523,9 +3557,9 @@
       "nonheading_segments": 13,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.205_root-pli-ms.json",
       "source_sha256": "6322d889f4120b44af8f700b69f6d4b503504490701f6c7473adb4b464381b34",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F72",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
       "source": "https://suttacentral.net/an5.205/pli/ms"
     },
     {
@@ -3537,9 +3571,9 @@
       "nonheading_segments": 13,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.206_root-pli-ms.json",
       "source_sha256": "803fd631828bbe03436f19086c4cf8c13242a8d35b49883061533b0d5b1d0b20",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F72",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
       "source": "https://suttacentral.net/an5.206/pli/ms"
     },
     {
@@ -3551,9 +3585,9 @@
       "nonheading_segments": 5,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.207_root-pli-ms.json",
       "source_sha256": "290c71bf98d12f22bba064312a83a46b33464b127f841ea687c156e1d89f5a94",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F73",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
       "source": "https://suttacentral.net/an5.207/pli/ms"
     },
     {
@@ -3565,9 +3599,9 @@
       "nonheading_segments": 9,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.208_root-pli-ms.json",
       "source_sha256": "e6c42b4d4b0b60b5adeb564599a9da958f80885f0ac6ccf12ae7f92f21119853",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F73",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
       "source": "https://suttacentral.net/an5.208/pli/ms"
     },
     {
@@ -3579,9 +3613,9 @@
       "nonheading_segments": 6,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.209_root-pli-ms.json",
       "source_sha256": "79ed69bdb24953f854944e51c8a89816b4774f2fcf7886a4d4d2e76510d65950",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F73",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
       "source": "https://suttacentral.net/an5.209/pli/ms"
     },
     {
@@ -3593,9 +3627,9 @@
       "nonheading_segments": 15,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.210_root-pli-ms.json",
       "source_sha256": "601735c80cf8cfd49d7c8c9d184bcd68efaae561511db49a8efa16684b8791ea",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F73",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
       "source": "https://suttacentral.net/an5.210/pli/ms"
     },
     {
@@ -10233,7 +10267,10 @@
           "an10.14#2.1-#3.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "section_or_formula_only",
+      "note": "AN 10.14:2.1–3.7, same five stumps and noninclination formula; paired decline/growth and moon simile in larger discourse."
     },
     {
       "endpoints": [
@@ -10252,7 +10289,10 @@
           "an10.14#4.1-#5.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "section_or_formula_only",
+      "note": "AN 10.14:4.1–5.7, same five bonds and noninclination; larger discourse contrasts growth/decline."
     },
     {
       "endpoints": [
@@ -12703,7 +12743,10 @@
           "an5.202"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "whole_received_context",
+      "note": "EĀ 36.1 T II 702c23–703a01 full: timely hearing, new material, repeating heard, straight view, no doubt, understanding profound meaning instead of mind's confidence; exhortation."
     },
     {
       "endpoints": [
@@ -12722,7 +12765,10 @@
           "an5.205"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "whole_received_context",
+      "note": "AN 9.71:1–3.1 same five stumps plus four satipaṭṭhānas for abandonment."
     },
     {
       "endpoints": [
@@ -12741,7 +12787,10 @@
           "an5.205"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "section_or_formula_only",
+      "note": "DĀ 10 T I 53c07–13 five decline factors; doubt Buddha, defective/impure conduct toward law/community/precepts and disrespect, hostile speech to practitioners."
     },
     {
       "endpoints": [
@@ -12760,7 +12809,10 @@
           "an5.205"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "section_or_formula_only",
+      "note": "DN 33:2.1.76–83 same five stumps and formula in collective recitation."
     },
     {
       "endpoints": [
@@ -12779,7 +12831,10 @@
           "an5.205"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "section_or_formula_only",
+      "note": "DN 34:1.6.23–35 same five stumps and formula classified as decline factors."
     },
     {
       "endpoints": [
@@ -12798,7 +12853,10 @@
           "an5.205"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "section_or_formula_only",
+      "note": "EĀ 51.4 T II 817a16–b05; doubts Buddha/Dhamma/community, unrepented breach and heaven-directed practice; fifth differs and list does not reproduce Pāli."
     },
     {
       "endpoints": [
@@ -12817,7 +12875,10 @@
           "an5.205"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "section_or_formula_only",
+      "note": "MĀ 206 T I 780b19–26: Buddha, teaching, precepts, instruction, abuse of praised practitioners; no separate Saṅgha doubtful item."
     },
     {
       "endpoints": [
@@ -12836,7 +12897,10 @@
           "an5.205"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "section_or_formula_only",
+      "note": "MN 16:3–7.4 and 15–19.4, five stumps and positive reversal; extension to 15 conditions for awakening."
     },
     {
       "endpoints": [
@@ -12855,7 +12919,10 @@
           "an5.205"
         ]
       ],
-      "status": "open"
+      "status": "later_carrier_section_reviewed",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "later_carrier_section_reviewed",
+      "note": "T XXVI 416b29–c21 later Saṅgītiparyāya analytical list: Buddha, Dhamma, training rule, instruction, abusive reproach; parallels MĀ rather than exact Pāli. Expanded explanations through 418a12; not independent early sutta evidence."
     },
     {
       "endpoints": [
@@ -12874,7 +12941,10 @@
           "an5.205"
         ]
       ],
-      "status": "open"
+      "status": "later_carrier_section_reviewed",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "later_carrier_section_reviewed",
+      "note": "Vb 17:240.1–3 later analytical carrier repeats five list without noninclination refrain; not early doctrinal authority."
     },
     {
       "endpoints": [
@@ -12893,7 +12963,10 @@
           "an5.206"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "whole_received_context",
+      "note": "AN 9.72:1–3.7 same five bonds; four satipaṭṭhānas developed for abandonment."
     },
     {
       "endpoints": [
@@ -12912,7 +12985,10 @@
           "an5.206"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "whole_received_context",
+      "note": "AN 9.82:1–2.7 compressed bonds and four right efforts; retains abbreviated list, does not independently supply missing repetitions."
     },
     {
       "endpoints": [
@@ -12931,7 +13007,10 @@
           "an5.206"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "whole_received_context",
+      "note": "AN 9.92:1–2.7 compressed bonds and four bases of spiritual power; distinct practice framing."
     },
     {
       "endpoints": [
@@ -12950,7 +13029,10 @@
           "an5.206"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "section_or_formula_only",
+      "note": "DN 33:2.1.84–94 same five bonds incl. heaven-directed practice."
     },
     {
       "endpoints": [
@@ -12969,7 +13051,10 @@
           "an5.206"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "section_or_formula_only",
+      "note": "EĀ 51.4 T II 817b05–15: laziness, sleep, unsettled mind, unguarded faculties, preference for marketplace rather than quiet. Very different list; no full equivalence."
     },
     {
       "endpoints": [
@@ -12988,7 +13073,10 @@
           "an5.206"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "section_or_formula_only",
+      "note": "MĀ 206 T I 780b26–c25: attachment to body and sensual things, nonreceptiveness to suitable teachings, distracting social gathering, contentment with small attainment; not AN exact list."
     },
     {
       "endpoints": [
@@ -13007,7 +13095,10 @@
           "an5.206"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "section_or_formula_only",
+      "note": "MN 16:8–12.4 and 20–24.4, five bonds and positive reversal; distinct further cultivation."
     },
     {
       "endpoints": [
@@ -13026,7 +13117,10 @@
           "an5.206"
         ]
       ],
-      "status": "open"
+      "status": "later_carrier_section_reviewed",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "later_carrier_section_reviewed",
+      "note": "T XXVI 418a13–b18 later carrier: body, sensual objects, social mixing, nonreceptive hearing, stopping at small attainment (3/4 order differs from MĀ); not independent early sutta evidence."
     },
     {
       "endpoints": [
@@ -13045,7 +13139,10 @@
           "an5.206"
         ]
       ],
-      "status": "open"
+      "status": "later_carrier_section_reviewed",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "later_carrier_section_reviewed",
+      "note": "Vb 17:241.1–7 later analytical carrier repeats Pāli five without repeated noninclination."
     },
     {
       "endpoints": [
@@ -13064,7 +13161,10 @@
           "an5.207"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "section_or_formula_only",
+      "note": "Kd 6:24.6.1–16 adds five benefits of giving gruel before the five of drinking it; verse and monastic food context. Historical physiology, not dietary advice."
     },
     {
       "endpoints": [
@@ -13083,7 +13183,10 @@
           "an5.208"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "whole_received_context",
+      "note": "EĀ 36.3 T II 703a10–17 concerns donating tooth sticks, lists wind, saliva, digestion, breath, eyes; gift framing and lists differ."
     },
     {
       "endpoints": [
@@ -13102,7 +13205,10 @@
           "an5.208"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "section_or_formula_only",
+      "note": "Kd 15:31.1.1–10 same positive and negative lists; concrete complaint and permission for tooth sticks."
     },
     {
       "endpoints": [
@@ -13121,7 +13227,10 @@
           "an5.209"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "section_or_formula_only",
+      "note": "Kd 15:3.1.1–15 same five drawbacks and minor offence for drawn-out song; 3.2.1–3 expressly allows sarabhañña recitation."
     },
     {
       "endpoints": [
@@ -13162,7 +13271,10 @@
           "an5.210"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "section_or_formula_only",
+      "note": "Kd 8:16.3.1–7 same five negative/positive sleep clauses, permission for sitting cloth protecting body, robes and lodging."
     },
     {
       "endpoints": [
@@ -15469,7 +15581,10 @@
           "an5.210"
         ]
       ],
-      "status": "mention_only"
+      "status": "mention_only",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "mention_section_read_later_carrier",
+      "note": "Kv 2.1:42.1–10 later debate quotes that virtuous mindful clearly comprehending ordinary monks and passionless outsiders do not emit, then argues impossibility for arahants. Not the AN fivefold list, not independent doctrine or a physiological guarantee."
     },
     {
       "endpoints": [
@@ -16230,7 +16345,10 @@
           "an4.112"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "related_context_read",
+      "note": "AN 4.112:1–2 same horse/monk comparison in four factors; no maddava (gentleness/pliancy)."
     },
     {
       "endpoints": [
@@ -16839,7 +16957,10 @@
           "an5.201"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "related_context_read",
+      "note": "AN 6.40:1.1–2.4 same Kimila question, four common respects plus diligence and hospitality rather than reciprocal respect; different grove."
     },
     {
       "endpoints": [
@@ -16858,7 +16979,10 @@
           "an5.201"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "related_context_read",
+      "note": "AN 7.59:1–3 both four common respects and collectedness, diligence, hospitality; different grove and no reciprocal-respect item."
     },
     {
       "endpoints": [
@@ -16873,7 +16997,10 @@
           "an5.205"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "related_context_read",
+      "note": "Full EĀ 51.4 T II 817a16–c18 read (both lists, negative/positive hen care, growth/decline, human/heavenly rebirth rather than fifteen-factor path)."
     },
     {
       "endpoints": [
@@ -16888,7 +17015,10 @@
           "an5.205"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "related_context_read",
+      "note": "Full MĀ 206 T I 780b16–781b19 read (both lists, positive reversal, fifteen factors, hen simile and strong nirvāṇa statement)."
     },
     {
       "endpoints": [
@@ -16903,7 +17033,10 @@
           "an5.205"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "related_context_read",
+      "note": "Full MN16 pinned root consulted; stumps and bonds with reversal, four bases of spiritual power plus exertion; capability of awakening, hen simile. Earlier EBS MN16 comparison reused."
     },
     {
       "endpoints": [
@@ -16918,7 +17051,10 @@
           "an5.206"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "related_context_read",
+      "note": "Full EĀ 51.4 T II 817a16–c18 read (both lists, negative/positive hen care, growth/decline, human/heavenly rebirth rather than fifteen-factor path)."
     },
     {
       "endpoints": [
@@ -16933,7 +17069,10 @@
           "an5.206"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "related_context_read",
+      "note": "Full MĀ 206 T I 780b16–781b19 read (both lists, positive reversal, fifteen factors, hen simile and strong nirvāṇa statement)."
     },
     {
       "endpoints": [
@@ -16948,7 +17087,10 @@
           "an5.206"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+      "assessed_scope": "related_context_read",
+      "note": "Full MN16 pinned root consulted; stumps and bonds with reversal, four bases of spiritual power plus exertion; capability of awakening, hen simile. Earlier EBS MN16 comparison reused."
     },
     {
       "endpoints": [
@@ -28517,6 +28659,110 @@
       "source": "https://suttacentral.net/an6.13",
       "status": "section_read",
       "method": "_maintainers/anguttara/an5-brahmins-discernment-and-escape-20270102.md"
+    },
+    {
+      "seed": "an5.205",
+      "witness": "sf107#mit5.5",
+      "source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf107.html#mit5.5",
+      "status": "section_read",
+      "note": "Reuses earlier MN16 evidence; Mit 5.5 surviving vicikitsati, nādhimucyate na saṁ-, and words concerning fellow practitioners and reproach. Header and much wording supplied; fragment no complete five stumps.",
+      "method": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md"
+    },
+    {
+      "seed": "an5.200",
+      "witness": "sf107#mit5.7",
+      "source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf107.html#mit5.7",
+      "status": "section_read",
+      "note": "New retroactive exact locus: Mit 5.7–5.7.5 has partly preserved niḥsaraṇīyā dhātavaḥ, recalling sensual pleasures, mind not inclining/settling/released and sinew/fire image, and compressed partly supplied ill will/non-ill-will, harm/nonharm, form/formless, satkāya/cessation. Stronger than SF253 lexical fragment, not entire five pairs independently preserved, no complete AN coda.",
+      "method": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md"
+    },
+    {
+      "seed": "an5.207",
+      "witness": "t1428-fasc59-1005c26-28",
+      "source": "https://cbetaonline.dila.edu.tw/zh/T1428_059",
+      "status": "section_read",
+      "note": "New unindexed Dharmaguptaka Vinaya T XXII 1005c26–28 five benefits of eating gruel: hunger, thirst, digestion, excretion, wind. Related fivefold list, differences in terminology.",
+      "method": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md"
+    },
+    {
+      "seed": "an5.208",
+      "witness": "t1428-fasc59-1005c24-26",
+      "source": "https://cbetaonline.dila.edu.tw/zh/T1428_059",
+      "status": "section_read",
+      "note": "New Dharmaguptaka parallel T XXII 1005c24–26: five drawbacks of not chewing a tooth stick, closely related order/content of mouth odor, taste, humoral digestion, appetite, eyes; positive abbreviated as inverse.",
+      "method": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md"
+    },
+    {
+      "seed": "an5.209",
+      "witness": "t1428-fasc35-chanting",
+      "source": "https://tripitaka.zensoul.org/T/T1428/35",
+      "status": "section_read",
+      "note": "New Dharmaguptaka parallel T1428 fascicle 35: initial permission for melodic recitation followed by five drawbacks of excessive song; speaker/listener attachment, imitation, lay criticism and remembered voice disrupts collectedness. Exact Taishō line locator still open; read received Chinese passage.",
+      "method": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md"
+    },
+    {
+      "seed": "an5.210",
+      "witness": "t1428-fasc59-1005c11-13",
+      "source": "https://21dzk.l.u-tokyo.ac.jp/SAT/ddb-sat3.php?kaeri=1&mode=detail&nonum=&useid=1428_%2C22%2C1001",
+      "status": "section_read",
+      "note": "T XXII 1005c11–13 five drawbacks of distracted sleep: bad dreams, no deva protection, not reflecting on Dhamma, not directing mind to light, emission; positive abbreviated. Pāli's sleeping/waking unpleasantness replaced.",
+      "method": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md"
+    },
+    {
+      "seed": "an5.204",
+      "witness": "an5.1-2",
+      "source": "https://suttacentral.net/an5.2/pli/ms",
+      "status": "section_read",
+      "note": "Same five powers (confidence, conscience, concern, energy, wisdom); AN5.2 definitions, not alternative five faculties.",
+      "method": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md"
+    },
+    {
+      "seed": "an5.202",
+      "witness": "mn95#20.2",
+      "source": "https://suttacentral.net/mn95/pli/ms#20.2",
+      "status": "section_read",
+      "note": "Hearing followed by retaining, examining meaning, reflective acceptance, motivation, effort and verification; not assurance of attainment from hearing alone.",
+      "method": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md"
+    },
+    {
+      "seed": "an5.210",
+      "witness": "mn53#10.4",
+      "source": "https://suttacentral.net/mn53/pli/ms#10.4",
+      "status": "section_read",
+      "note": "Mindful, clearly comprehending lion's posture and intention to rise during middle watch. Context comparator, no identical five benefits.",
+      "method": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md"
+    },
+    {
+      "seed": "an5.201",
+      "witness": "ea51.5",
+      "source": "https://suttacentral.net/ea51.5",
+      "status": "section_read",
+      "note": "EĀ 51.5 T II 817c19–818a08 links decline of true Dhamma with declining precepts and growth of misconduct, and reverse; distinct contextual comparison, no identical Kimila dialogue.",
+      "method": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md"
+    },
+    {
+      "seed": "an5.205",
+      "witness": "an9.81",
+      "source": "https://suttacentral.net/an9.81/pli/ms",
+      "status": "open",
+      "note": "Numbered index indicates cetokhila/right effort; individual pinned root unavailable, range file not located and public source JS-only. Do not claim read.",
+      "method": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md"
+    },
+    {
+      "seed": "an5.205",
+      "witness": "an9.91",
+      "source": "https://suttacentral.net/an9.91/pli/ms",
+      "status": "open",
+      "note": "Numbered index indicates cetokhila/iddhipāda; individual pinned root unavailable and public source JS-only. Exact received carrier not located.",
+      "method": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md"
+    },
+    {
+      "seed": "an5.209",
+      "witness": "t1435-fasc37-chanting-lead",
+      "source": "https://www.wenshuapp.com/books/sanzang/T1435-02.html",
+      "status": "open",
+      "note": "Secondary lead in older study to Sarvāstivāda T1435 fascicle 37; search did not locate exact phrase in accessible Chinese text; not reviewed.",
+      "method": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md"
     }
   ],
   "prior_citation_leads": {
@@ -29871,7 +30117,8 @@
     "AN 5.161–170: 20 previously open indexed groups adjudicated; seven already reviewed groups reread or retained with provenance, twelve legacy clusters covered at seed-relevant scope. Nine MĀ and three SĀ exact Chinese documents read and catalogue SHA-256 verified. 22 variant strings verified. AN 6.86–88 full contexts now read as cross-family follow-up. No new direct Sanskrit, Tibetan or Gāndhārī witness established. Unindexed multilingual discovery and independent edition collation remain open.",
     "AN 5.171–180: seven new received units plus three retained prior reviews, all ten originals and 27 variant strings checked; twelve open indexed groups adjudicated including one later analytical carrier, two mentions read and two previous full comparisons retained. Eight legacy clusters covered at seed-relevant scope including Gāndhārī verse Brough 211, Sanskrit Uv 28.29 and fragmentary UvS 28.29, Tibetan Uv 28.29, Chinese verses. No new whole-discourse multilingual witness established; fragment lacunae not reconstructed. T 1537 exact locus available, later carrier. Independent edition collation and wider unindexed multilingual discovery open.",
     "AN 5.181–190: ten exact MS root checks, six variant strings verified. Zero open indexed groups, two later Parivāra mention groups actually read (Pvr 17:126–127 and Pvr 7:65); no legacy group. Pāli contextual comparators read; earlier EBS MN113 Chinese comparative results reused. Wider independent multilingual search, independent manuscript collation and full-corpus local QA deferred while executor offline. No new direct Chinese, Sanskrit, Tibetan or Gāndhārī counterpart established.",
-    "AN 5.191–200: ten received roots and 32 variants checksum verified; ten open indexed groups adjudicated, SF124 original-edition OCR bounded and still open for image collation, earlier AN5.143 relation retained. Four legacy clusters addressed; SF124 and SF186 editions of one manuscript, not independent witnesses. Extra exact DN33/DN34, DĀ9/DĀ10/T12 and SF253 passages for AN5.200; SF253 Wal 5.24 largely supplied. T190 III 728a27–b09 later biographical dream passage read directly, Lal14 exact five-dream locus not established. No new Tibetan/Gāndhārī counterpart established; broader independent discovery and manuscript collation open; local full test runner offline."
+    "AN 5.191–200: ten received roots and 32 variants checksum verified; ten open indexed groups adjudicated, SF124 original-edition OCR bounded and still open for image collation, earlier AN5.143 relation retained. Four legacy clusters addressed; SF124 and SF186 editions of one manuscript, not independent witnesses. Extra exact DN33/DN34, DĀ9/DĀ10/T12 and SF253 passages for AN5.200; SF253 Wal 5.24 largely supplied. T190 III 728a27–b09 later biographical dream passage read directly, Lal14 exact five-dream locus not established. No new Tibetan/Gāndhārī counterpart established; broader independent discovery and manuscript collation open; local full test runner offline.",
+    "AN 5.201–210: 10 pinned MS roots and 13 variant strings checksum matched; 35 open indexed groups adjudicated (31 early discourse/Vinaya/context, four later analytical carriers); one mention read separately. 13 legacy clusters covered at seed-relevant scope. Additional T1428 fascicles 35/59 (four exact related loci, fasc35 Taisho line open), reused SF107 Mit5.5 plus newly read Mit5.7 for AN5.200; EĀ51.5, AN5.1–2, MN95, MN53 contextual. AN9.81/91 individual received root unlocated; T1435 fasc37 chanting lead not located, wider Vinaya/Tibetan/Gāndhārī discovery and independent collation remain open. No full local QA claim."
   ],
   "pilot_review": "_maintainers/anguttara/an5-pilot-20261230.md",
   "batch_reviews": [
@@ -29893,6 +30140,7 @@
     "_maintainers/anguttara/an5-resentment-correction-and-conditions-20270102.md",
     "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md",
     "_maintainers/anguttara/an5-ascetic-practices-and-motives-20270102.md",
-    "_maintainers/anguttara/an5-brahmins-discernment-and-escape-20270102.md"
+    "_maintainers/anguttara/an5-brahmins-discernment-and-escape-20270102.md",
+    "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md"
   ]
 }
