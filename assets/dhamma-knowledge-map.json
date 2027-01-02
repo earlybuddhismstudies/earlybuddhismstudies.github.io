@@ -4966,6 +4966,32 @@
       "href": "/texts/anguttara-studies.html#an5-231-232",
       "definitions": "/texts/anguttara-studies.html#an5-231-232",
       "studyKind": "context"
+    },
+    {
+      "id": "an5-245-abiding-true-dhamma",
+      "term": "Saddhamme patiṭṭhāti",
+      "label": "Established in true Dhamma",
+      "labelSv": "Etablerad i sann Dhamma",
+      "definition": "Good conduct is contrasted with departing from true Dhamma and being established in false Dhamma.",
+      "definitionSv": "Gott handlande kontrasteras mot att lämna sann Dhamma och etablera sig i falsk Dhamma.",
+      "definitionRefs": "AN 5.245:2.6–7",
+      "definitionSource": "https://suttacentral.net/an5.245/pli/ms",
+      "href": "/texts/anguttara-studies.html#an5-245-248",
+      "definitions": "/texts/anguttara-studies.html#an5-245-248",
+      "studyKind": "context"
+    },
+    {
+      "id": "an5-250-person-dependence",
+      "term": "Puggalappasāda",
+      "label": "Person-dependent confidence",
+      "labelSv": "Personberoende tillit",
+      "definition": "Reliance on a favoured person can interrupt association with other monastics and hearing true Dhamma when that person is lost.",
+      "definitionSv": "Beroende av en omtyckt person kan avbryta umgänge med andra försakare och lyssnande till sann Dhamma när personen försvinner.",
+      "definitionRefs": "AN 5.250:1.3–3.8 · SĀ 837",
+      "definitionSource": "https://suttacentral.net/an5.250/pli/ms",
+      "href": "/texts/anguttara-studies.html#an5-250",
+      "definitions": "/texts/anguttara-studies.html#an5-250",
+      "studyKind": "context"
     }
   ],
   "edges": [
@@ -40114,6 +40140,73 @@
           "href": "https://suttacentral.net/an5.232/pli/ms"
         }
       }
+    },
+    {
+      "id": "an5-245-sila-true-dhamma",
+      "from": "sila",
+      "to": "an5-245-abiding-true-dhamma",
+      "type": "support",
+      "statement": "AN 5.245 names establishment in true Dhamma as a benefit of good conduct.",
+      "statementSv": "AN 5.245 anger etablering i sann Dhamma som följd av gott handlande.",
+      "limit": "Not a claim of irreversibility or a named attainment.",
+      "limitSv": "Inte ett påstående om oåterkallelighet eller ett namngivet förverkligande.",
+      "sources": [
+        "an5-245-true-dhamma"
+      ],
+      "references": {
+        "an5-245-true-dhamma": {
+          "label": "AN 5.245:1.3–7; 2.3–7",
+          "href": "https://suttacentral.net/an5.245/pli/ms"
+        }
+      }
+    },
+    {
+      "id": "an5-250-dependence-hearing",
+      "from": "an5-250-person-dependence",
+      "to": "saddhammassavana",
+      "type": "distinction",
+      "statement": "Exclusive reliance can interrupt hearing true Dhamma after the favoured person's loss.",
+      "statementSv": "Exklusivt beroende kan avbryta lyssnande till sann Dhamma efter förlusten av den omtyckta personen.",
+      "limit": "Negative, conditional relation; not an assertion that all confidence or grief disrupts hearing.",
+      "limitSv": "Negativ, betingad relation; inte ett påstående att all tillit eller sorg stör lyssnandet.",
+      "sources": [
+        "an5-250-person-confidence",
+        "ea2-23-person-confidence",
+        "sa837-person-confidence"
+      ],
+      "references": {
+        "an5-250-person-confidence": {
+          "label": "AN 5.250:1.3–3.8",
+          "href": "https://suttacentral.net/an5.250/pli/ms"
+        },
+        "ea2-23-person-confidence": {
+          "label": "T II 879b02–17",
+          "href": "https://suttacentral.net/ea-2.23"
+        },
+        "sa837-person-confidence": {
+          "label": "T II 214b21–c24",
+          "href": "https://suttacentral.net/sa837"
+        }
+      }
+    },
+    {
+      "id": "sa837-confidence-ethical-remedy",
+      "from": "an5-250-person-dependence",
+      "to": "unshakable-confidence-four",
+      "type": "distinction",
+      "statement": "SĀ 837 counters person-dependent confidence with confidence in Buddha, Dhamma and Saṅgha and noble ethics.",
+      "statementSv": "SĀ 837 motverkar personberoende tillit med tillit till Buddha, Dhamma och Saṅgha samt ädel etik.",
+      "limit": "Chinese fourfold list should not be read as the four factors for entering the stream in SN 55.5.",
+      "limitSv": "Den kinesiska fyrfaldiga listan ska inte läsas som de fyra inträdesfaktorerna i SN 55.5.",
+      "sources": [
+        "sa837-person-confidence"
+      ],
+      "references": {
+        "sa837-person-confidence": {
+          "label": "T II 214b21–c24",
+          "href": "https://suttacentral.net/sa837"
+        }
+      }
     }
   ],
   "sources": [
@@ -43849,6 +43942,66 @@
       "noteSv": "Besläktade Vinayalistor om långvarigt bofast liv och ständigt kringvandrande; inget uttryckligt samādhi i kringvandringslistan.",
       "study": "/texts/anguttara-studies.html#an5-d7-residence-followup",
       "comparison": "/texts/anguttara-studies.html#an5-d7-residence-followup"
+    },
+    {
+      "id": "an5-241-consequences",
+      "label": "AN 5.241–244 · Consequences of conduct",
+      "ref": "AN 5.241:1.3–7; 2.3–7",
+      "original": "https://suttacentral.net/an5.241/pli/ms",
+      "note": "Good conduct, absence of self-reproach and clarity at death; distinct consequences.",
+      "noteSv": "Gott handlande, frånvaro av självklander och klarhet vid döden; skilda följder.",
+      "study": "/texts/anguttara-studies.html#an5-241-244",
+      "comparison": "/texts/anguttara-studies.html#an5-241-244"
+    },
+    {
+      "id": "ea2-22-ethical-consequences",
+      "label": "EĀ² 22 · Ethical consequences",
+      "ref": "T II 879a18–b02",
+      "original": "https://suttacentral.net/ea-2.22",
+      "note": "Related list, no explicit bewilderment at death.",
+      "noteSv": "Närbesläktad lista, ingen uttrycklig förvirring vid döden.",
+      "study": "/texts/anguttara-studies.html#an5-241-244",
+      "comparison": "/texts/anguttara-studies.html#an5-241-244"
+    },
+    {
+      "id": "an5-245-true-dhamma",
+      "label": "AN 5.245–248 · True Dhamma and conduct",
+      "ref": "AN 5.245:1.3–7; 2.3–7",
+      "original": "https://suttacentral.net/an5.245/pli/ms",
+      "note": "Good conduct, leaving false Dhamma and establishing oneself in true Dhamma.",
+      "noteSv": "Gott handlande, att lämna falsk Dhamma och etablera sig i sann Dhamma.",
+      "study": "/texts/anguttara-studies.html#an5-245-248",
+      "comparison": "/texts/anguttara-studies.html#an5-245-248"
+    },
+    {
+      "id": "an5-250-person-confidence",
+      "label": "AN 5.250 · Person-dependent confidence",
+      "ref": "AN 5.250:1.3–3.8",
+      "original": "https://suttacentral.net/an5.250/pli/ms",
+      "note": "Loss of association and hearing through dependence on a favoured person.",
+      "noteSv": "Förlust av umgänge och lyssnande genom beroende av en omtyckt person.",
+      "study": "/texts/anguttara-studies.html#an5-250",
+      "comparison": "/texts/anguttara-studies.html#an5-250"
+    },
+    {
+      "id": "ea2-23-person-confidence",
+      "label": "EĀ² 23 · Person-dependent confidence",
+      "ref": "T II 879b02–17",
+      "original": "https://suttacentral.net/ea-2.23",
+      "note": "Related fivefold danger list; difficult final expression, not explicitly death.",
+      "noteSv": "Närbesläktad femfaldig risklista; svårtolkat avslutande uttryck, inte uttryckligen död.",
+      "study": "/texts/anguttara-studies.html#an5-250",
+      "comparison": "/texts/anguttara-studies.html#an5-250"
+    },
+    {
+      "id": "sa837-person-confidence",
+      "label": "SĀ 837 · Person-dependent confidence and remedy",
+      "ref": "T II 214b21–c24",
+      "original": "https://suttacentral.net/sa837",
+      "note": "Fivefold dangers and explicit three-jewel confidence and noble ethics; differing second circumstance.",
+      "noteSv": "Femfaldiga faror och uttrycklig tillit till de tre juvelerna och ädel etik; annan andra omständighet.",
+      "study": "/texts/anguttara-studies.html#an5-250",
+      "comparison": "/texts/anguttara-studies.html#an5-250"
     }
   ],
   "routes": [
