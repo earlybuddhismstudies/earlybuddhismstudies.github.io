@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "study": "Recognizing the True Dhamma",
+  "date": "2027-01-02",
+  "scope": "Consolidated access/status reconciliation, not fresh manuscript collation or exhaustive cross-corpus concordance. Supersedes only earlier access-status labels where later registers explicitly document the change. The reader input digest cb20202b7c5e149631bac97b8674c079a94c63bb6a4f3ce06af785049421be01 is unchanged. Earlier witness-specific readings and exact loci remain authoritative.",
+  "basis": {
+    "manifest": {
+      "path": "_page_requests/recognizing-the-true-dhamma.json",
+      "git_blob": "874fdac7f227e36e1fedadcb15b68e5bae9404f9"
+    },
+    "sources": [
+      {
+        "path": "_maintainers/reviews/true-dhamma-dasabalasutra-parallels-20270102.json",
+        "git_blob": "27377cd781f3257f8c7a0dac5d0641cd6efde5c2"
+      },
+      {
+        "path": "_maintainers/reviews/true-dhamma-prasadaniya-mps-fragments-20270102.json",
+        "git_blob": "cc660eaf62e79ef51f2091e1f09f34a8b4b5cb47"
+      },
+      {
+        "path": "_maintainers/reviews/true-dhamma-sa-t99-census-20270102.json",
+        "git_blob": "694356eddffa2f46ba4ee06f9fbf91d4d6317f08"
+      },
+      {
+        "path": "_maintainers/reviews/true-dhamma-sa-t99-priority-parallels-20270102.json",
+        "git_blob": "e5a0fa4f493a89c8226c9d05682b365483ed3d21"
+      },
+      {
+        "path": "_maintainers/reviews/true-dhamma-saddhamma-census-20270102.json",
+        "git_blob": "80aa38797643eca08564ab65cea9ef2122e8d82d"
+      },
+      {
+        "path": "_maintainers/reviews/true-dhamma-shore-verses-satipatthana-20270102.json",
+        "git_blob": "d325cf126782940b86907edc1d6db56679ac676a"
+      },
+      {
+        "path": "_maintainers/reviews/true-dhamma-sht-sutta36-20270102.json",
+        "git_blob": "487ef32a8059e8fbbcc510117b5dfdcf2b4ee03e"
+      },
+      {
+        "path": "_maintainers/reviews/true-dhamma-pelliot-blsf-raksa-20270102.json",
+        "git_blob": "791dfa8c91b2f99013d6248c169bd54905f655ca"
+      },
+      {
+        "path": "_maintainers/reviews/true-dhamma-chung-pelliot-transcriptions-20270102.json",
+        "git_blob": "4198fa062f2fecba9216d3b90667608f2d01fdac"
+      }
+    ]
+  },
+  "evidence_key": {
+    "B": "Direct bounded received text or edition reading, not independent manuscript collation.",
+    "C": "Catalogue, tentative identification, restoration or inaccessible exact edition; not independent positive textual evidence.",
+    "H": "Historical bibliographic or reception material, not proof of early doctrine."
+  },
+  "resolved_or_superseded": [
+    {
+      "id": "SF243 / Waldschmidt 1932, pp.207–225",
+      "previous": "Original unavailable; legacy route 404.",
+      "current": "DbSū1 relevant portions directly read in GRETIL, combining sources; original 1932 print/reprint pp.403–421 remains inaccessible.",
+      "grade": "B/C",
+      "source": "true-dhamma-dasabalasutra-parallels-20270102.json; true-dhamma-pelliot-blsf-raksa-20270102.json"
+    },
+    {
+      "id": "SF261/262/263 / Waldschmidt 1958, pp.382–405",
+      "previous": "Indexed leads only.",
+      "current": "DbSū1 and DbSū2 relevant portions directly read from composite GRETIL edition; distinguish pp.382–387,397–403 from 388–392,395–396 and the overlapping SF262/263 locators. Original print and plates uncollated; no distinct witness count.",
+      "grade": "B/C",
+      "source": "true-dhamma-dasabalasutra-parallels-20270102.json; true-dhamma-sht-sutta36-20270102.json"
+    },
+    {
+      "id": "SF141 / Sander 1987, pp.179–192",
+      "previous": "Indexed only.",
+      "current": "SHT VI 1543/1564 later partial editions visually checked, including the later correction tied to Sander p.191. Original article still uncollated.",
+      "grade": "B/C",
+      "source": "true-dhamma-sht-sutta36-20270102.json; true-dhamma-pelliot-blsf-raksa-20270102.json"
+    },
+    {
+      "id": "SHT-sutta36",
+      "previous": "Eight components initially indexed and not examined.",
+      "current": "All eight focal edition loci reviewed, eight IV/VI/IX print pages visually and other passages via OCR. 32.41–57, 500.5, 1102, 1543, 1564, 2018, 2066, 2162. Published edition checks do not equal diplomatic manuscript collation; SHT V1102 plate41 not verified.",
+      "grade": "B/C",
+      "source": "true-dhamma-sht-sutta36-20270102.json; true-dhamma-pelliot-blsf-raksa-20270102.json"
+    },
+    {
+      "id": "SF95/96 / P.Skt. Rouge 14.7 fol.119",
+      "previous": "Only original bibliographic locator; original unavailable.",
+      "current": "Later Chung 2009 pp.4–7, incl. 119v2, directly reviewed in print for Rouge 14.4–7 + IOL San 364; overlap exact original Lévi 1910 pp.440–444 (SF96 pp.443–444) not independently checked. One folio/edition overlap, not two extra complete witnesses.",
+      "grade": "B/C",
+      "source": "true-dhamma-chung-pelliot-transcriptions-20270102.json; true-dhamma-sht-sutta36-20270102.json"
+    },
+    {
+      "id": "P.Skt. Bleu 444 / Or.15009/421 / Or.15009/378",
+      "previous": "Catalogue leads and incomplete digital edition.",
+      "current": "Chung 2009 pp.7–8,17–27 direct edition readings; Hirabayashi 2015 pp.289–291 alternative edition of same Or.15009/421; Or.15009/378 still not uniquely SĀ702 vs703. No independent manuscript image collation.",
+      "grade": "B/C",
+      "source": "true-dhamma-chung-pelliot-transcriptions-20270102.json; true-dhamma-pelliot-blsf-raksa-20270102.json"
+    },
+    {
+      "id": "T757",
+      "previous": "Only first fascicle relevant scope checked.",
+      "current": "Selected focal passages across all three fascicles directly checked; not whole discourse parallel collation. T780 has a prefatory record and one discourse, not two independent discourses.",
+      "grade": "B",
+      "source": "Current request manifest; true-dhamma-dasabalasutra-parallels-20270102.json; true-dhamma-sa-t99-priority-parallels-20270102.json"
+    },
+    {
+      "id": "SF174 / Nidānasaṃyukta 25",
+      "previous": "Digital text stops at 25.17.",
+      "current": "Or.15007/69 printed fragment provides partial ending beyond digital text, not restored whole. Original Tripāṭhī edition/manuscript uncollated.",
+      "grade": "B/C",
+      "source": "Current request manifest; true-dhamma-pelliot-blsf-raksa-20270102.json"
+    },
+    {
+      "id": "SHT II559 b, 1968 pp.34–35, plate99; SF285 / Wille 2002 pp.17–24",
+      "previous": "Exact editions not fully accessible.",
+      "current": "SHT II559 b direct print and facsimile checked; opening MN65 only, not later decline locus. SF285 five fragment groups/four manuscripts directly read in print and notes; physical surfaces uncollated.",
+      "grade": "B",
+      "source": "Current request manifest; reader-coverage.fragment"
+    },
+    {
+      "id": "SN47.23/SĀ629, SN47.24/SĀ606/Arv13; AN10.170 verse relations",
+      "previous": "Loose grouping of endurance and decline; incomplete verse dispositions.",
+      "current": "Current register distinguishes long endurance (47.22/25), personal non-regression counterpart (SĀ629), concise formula (47.24/SĀ606) and later expanded carrier. All specific indexed An10.170 verse rows received bounded dispositions; no Gāndhārī row, no nonexistence inference.",
+      "grade": "B/C/H",
+      "source": "true-dhamma-shore-verses-satipatthana-20270102.json"
+    }
+  ],
+  "remaining_separate": [
+    {
+      "id": "SF49, SF54, SF58 (Hartmann 1991); SF272 (Waldschmidt 1968)",
+      "status": "exact original edition access unresolved",
+      "action": "Obtain the exact edition; compare against earlier bounded/re-edited evidence without upgrading before inspection.",
+      "grade": "C"
+    },
+    {
+      "id": "DĀG15/full Prāsādika; Kāmaṭhika; DĀG fols. 283–284",
+      "status": "institution-restricted full DiSimone 2024 edition; quoted tentative excerpt only",
+      "action": "Authorized full edition access. Or.15007/20 is Kūṭatāṇḍya, not direct Kāmaṭhika.",
+      "grade": "C"
+    },
+    {
+      "id": "SHT I399 fol.180 / SF122; Waldschmidt MPS original apparatus",
+      "status": "character-level collation and related SF122 unresolved; SF122 not exact parallel",
+      "action": "Original Teil II §§19,24 pp.222–225,238–253 and manuscript surfaces; preserve earlier bounded photo results.",
+      "grade": "C"
+    },
+    {
+      "id": "SF172 Tripāṭhī 1962 pp.187–197a; Chung/Fukita 2020",
+      "status": "digital restorations available; original edition/apparatus inaccessible",
+      "action": "Exact print and apparatus; distinguish restorations.",
+      "grade": "C"
+    },
+    {
+      "id": "MN60 Sanskrit; Pelliot bleu 190",
+      "status": "bounded fragment/partial prior edition coverage; no continuous Sanskrit witness",
+      "action": "New access only; no direct Sanskrit attestation of saddhammasaññatti claimed.",
+      "grade": "B/C"
+    },
+    {
+      "id": "SF16 Enomoto 1985 p.88; SF132 Pischel 1904a; SF80",
+      "status": "exact first two loci inaccessible; SF80 heavily restored; independent Pischel/Hosoda mapping open",
+      "action": "Obtain named originals and qualify restored material.",
+      "grade": "C"
+    },
+    {
+      "id": "SF95/96 original print and other Pelliot catalogue leads",
+      "status": "additional targeted lookup 2027-01-02 did not obtain original; later Chung excerpts available",
+      "action": "Authorized copy of Lévi 1910 pages 440–444 or exact 1911 offprint, then direct comparison; separately obtain manuscript/edition for Bleu 189.1–2,373,437,439,442–443; Petit 1024+1334 and other listed catalogue loci unless earlier verified.",
+      "grade": "C"
+    },
+    {
+      "id": "SF141, SF243, SF261/262/263 original prints and SHT V1102 plate41",
+      "status": "later editions read, original apparatus/plate unavailable or uncollated",
+      "action": "Do not repeat verified later readings; exact print or plate separately.",
+      "grade": "C"
+    },
+    {
+      "id": "DbSū4 §§7.8–10/8; Or.15015/266",
+      "status": "§7.8 editorial completion; §§7.9–10/8 not extant; tiny Or.15015/266 tentative §24.5–41, reconstructed repetition does not identify side",
+      "action": "Keep lacunae and tentative identifications; no speculative completion.",
+      "grade": "C"
+    },
+    {
+      "id": "Standalone Chinese Mūlasarvāstivāda dispute chapter; Q1035 ne298b4; Kṣudrakavastu Peking",
+      "status": "not obtained/uncollated; related Chinese T1453, T1452, T1442 not substitute; other groups direct bounded D/C readings",
+      "action": "Obtain specific missing carriers or Peking print; no full-recension or independent Sanskrit/Gāndhārī claim.",
+      "grade": "C"
+    },
+    {
+      "id": "Other manuscript surfaces",
+      "status": "independent diplomatic/palaeographic collation not performed for all witnesses; some printed photographs visually inspected",
+      "action": "Only upgrade if new actual surfaces and qualified reading obtained.",
+      "grade": "C"
+    },
+    {
+      "id": "Cross-language semantic concordance and further indexed related witnesses",
+      "status": "Pāli 618 segments/193 groups, T99 126 groups/343 hits contextual screen; not exhaustive cross-corpus semantic search. Further related witnesses not read are retained in registers.",
+      "action": "Preserve fixed thematic scope, scholarly limitations and distinguish related formulas from genuine full parallels; new studies only on identified relevant witnesses.",
+      "grade": "C"
+    }
+  ],
+  "new_bibliographic_controls": [
+    {
+      "citation": "Bulletin de l’École française d’Extrême-Orient 10 (1910), Notes bibliographiques, p.729",
+      "url": "https://www.persee.fr/doc/befeo_0336-1519_1910_num_10_1_2069",
+      "observed": "Contemporary notice identifies Lévi’s Journal Asiatique November–December 1910 article from p.433 and its seven leaves including Daśabala material. No primary Sanskrit passage reproduced/read here.",
+      "grade": "H"
+    },
+    {
+      "citation": "Institut national d’histoire de l’art, AGORHA offprint bibliographic entry",
+      "url": "https://agorha.inha.fr/ark:/54721/cf1fca46-5473-4596-861e-329d75ff3f9a",
+      "observed": "1911 Paris Imprimerie Nationale separate book confirmed; no page images on entry.",
+      "grade": "C"
+    },
+    {
+      "citation": "Google Play separate 1910 Journal asiatique listing",
+      "url": "https://play.google.com/store/books/details/Journal_asiatique?id=g9k4AAAAIAAJ",
+      "observed": "614-page listing, semester not verified, Google Books page 433/443 inaccessible; no direct scan consulted.",
+      "grade": "C"
+    },
+    {
+      "citation": "Société Asiatique documentary resources",
+      "url": "https://aibl.fr/societe-asiatique/bibliotheque-archives/ressources-documentaires/",
+      "observed": "Existing EBS access record confirms missing 10th series XVI 1910 second semester from Gallica. Original volume physically held; no public scan found.",
+      "grade": "C"
+    }
+  ],
+  "current_conclusion": "No doctrinal conclusion changed. New bibliographic corroboration is not an early-text witness. The consolidated register makes previously resolved and unresolved access distinctions explicit without reopening reader input digest. Do not equate catalogue counts, repeated editions or partial overlap with independent witnesses. Final browser review, approval and publication remain pending."
+}
