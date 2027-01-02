@@ -10465,7 +10465,7 @@
         },
         "d1": {
           "status": "prior-bounded-owner-review-reused",
-          "basis": "D1 nga258a.6–285b.1 received electronic unit, focal 276a.5–278b.7 and 283b.7–285b.1; direct owner review (IP-68, Jhāna routing), recognition/relief, four formulas, steady lamp, final knowledge. No full Pāli chain at transition. Peking ce238a unavailable."
+          "basis": "D1 nga258a.6–285b.1 received electronic unit, focal 276a.5–278b.7 and 283b.7–285b.1; direct owner review (IP-68, Jhāna routing), recognition/relief, four formulas, steady lamp, final knowledge. No full Pāli chain at transition. Peking ce238a unavailable. Direct continuation now read at nga285a.5–286a.3 (and start following narrative 286a.3–4): counterfactual four truths, meal, instruction/rejoicing followed by rootless faith; prior 285b.1 endpoint reflects focal interview bounds, not entire unit. Peking and Stog remain uncollated. https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/004-tagged.txt#L4535-L4557"
         },
         "sht-sutta58": {
           "status": "prior-bounded-owner-review-reused",
@@ -10476,8 +10476,8 @@
           "basis": "Or.15003/30 Wille 2006 BLSF I p.74 recto a–e verso a–e; king/rival-teacher narrative, not jhāna passage."
         },
         "sanskrit-da44": {
-          "status": "edition-not-directly-checked",
-          "basis": "Sanskrit Dīrghāgama 44 Rājā bibliographic lead; full direct source not established."
+          "status": "direct-bounded-published-excerpts-reviewed-focal-formulas-unavailable",
+          "basis": "Allon 2021 p72 DĀ *435r7–v1 partly reconstructed and compared with SBhV II216.15–20, plus Allon 2024 p9 *435r8. Actual Sanskrit opening excerpt read; variant sensory entertainment. Wu 2025 pp49–50 nn28,34 locates fols (435)r5–441,446–447v2 and uddāna rājā 454v2 (not explicit title). Closing edition Tournier/Sferra 2024 p335, diplomatic pp341 fols446v2–447v2 identified but not accessed. Wu's 477r3–8 is inconsistent with folio range. No full edition or focal jhāna formulas directly read. https://www.buddhismuskunde.uni-hamburg.de/pdf/4-publikationen/hamburg-buddhist-studies/17-allon.pdf#page=85 https://doi.org/10.1163/15728536-06704003"
         },
         "sanghabhedavastu-dn2": {
           "status": "prior-bounded-owner-review-reused",
@@ -10514,6 +10514,22 @@
         "mn94": {
           "status": "prior-bounded-owner-review-reused",
           "basis": "MN94:18.1–9 shared formula context; not full DN2. IP documented direct sectional comparison and relevant Jhāna owner register, not new original collation."
+        },
+        "senior2-rs2": {
+          "status": "direct-published-original-excerpts-narrative-only",
+          "basis": "Allon 2024 pp2–4,9–18. Senior2, 36 lines recto and 37 verso; ends incomplete at 73. Excerpts read (line10 initial secular question,18–19 further partially restored mental-peace question,30–32 tentative quiet,58–60 reassurance,63–66 community calm; p11 ending), not full transcription or photograph. No training discourse survives. https://www.academia.edu/126513768/Notes_on_a_Gandhari_Version_of_the_Discourse_on_the_Fruits_of_Living_the_Ascetic_Life_Pali_S%C4%81ma%C3%B1%C3%B1aphala_sutta_Sanskrit_%C5%9Ar%C4%81ma%E1%B9%87yaphala_s%C5%ABtra_Robert_Senior_Kharoshthi_Manuscript_RS_2"
+        },
+        "t1450-dn2": {
+          "status": "direct-received-incomplete-vinaya-narrative",
+          "basis": "CBETA 7a838f6 T24n1450.xml blob deb7a8df9add2733ca10870e77e6b803fa720c57, T XXIV205a09–206a14. Opening, king's question and reports of rival teachers; ends before Buddha's reply. Ming note 206a14 sends remaining answer to Vinaya Miscellaneous Matters; targeted T1451 search did not locate continuation. No focal formula or denial. https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T24/T24n1450.xml"
+        },
+        "sammitiya-samannaphala-2024": {
+          "status": "identified-edition-not-directly-accessible",
+          "basis": "Tournier and Sferra 2024 pp305–350, DOI 10.1163/15728536-06704003. One edited closing leaf, Middle Indic Saṃmitīya; abstract/metadata and Wu 2025 p50 n33 (p334 reported Dharma-eye obstruction) read, original not accessed. No focal formula adjudication."
+        },
+        "stog-s1-dn2": {
+          "status": "identified-edition-not-directly-checked",
+          "basis": "Wu 2025 p49 n30, Stog Palace manuscript Bka' 'gyur S1 'dul ba nga353b.2–394b.3 BDRC W22083. Same Tibetan Vinaya route as D1, not separate recension or direct reading. https://library.bdrc.io/show/bdr:W22083"
         }
       },
       "edges": [
@@ -10690,12 +10706,32 @@
         {
           "source": "sanskrit-da44",
           "target": "dn2",
-          "relation": "bibliographic-identified-discourse"
+          "relation": "bounded-published-original-opening-excerpt identified-closing-edition"
         },
         {
           "source": "sanghabhedavastu-dn2",
           "target": "dn2",
           "relation": "identified-vinaya-parallel"
+        },
+        {
+          "source": "senior2-rs2",
+          "target": "dn2",
+          "relation": "partial-manuscript-narrative-parallel"
+        },
+        {
+          "source": "t1450-dn2",
+          "target": "dn2",
+          "relation": "received-incomplete-vinaya-parallel"
+        },
+        {
+          "source": "sammitiya-samannaphala-2024",
+          "target": "dn2",
+          "relation": "identified-partial-closing-edition"
+        },
+        {
+          "source": "stog-s1-dn2",
+          "target": "d1",
+          "relation": "alternate-tibetan-edition-same-route"
         }
       ]
     },
@@ -12464,7 +12500,7 @@
     "families": 65,
     "family_edge_records": 1304,
     "unique_directed_catalogue_triples": 1287,
-    "manual_relation_records": 83,
+    "manual_relation_records": 87,
     "initial_reference_rows_crosswalked": 178,
     "initial_reference_rows_provenance_open": 11,
     "initial_reference_rows_remaining": 11,
