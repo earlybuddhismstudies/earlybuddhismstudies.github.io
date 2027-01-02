@@ -1,0 +1,121 @@
+{
+  "date": "2027-01-02",
+  "status": "Chinese second local group reviewed in full; Tibetan rule blocks and selected narrative controls directly reviewed; full Tibetan narrative, Peking and other recension controls pending",
+  "prior_record": "_collections/uddana-ksudrakavastu-opening-20270102.json",
+  "scope": {
+    "derge": "D 6 tha 8a7–31a4, source lines 110–475, marker 10:110:127",
+    "chinese": "T 1451, T XXIV 209b4–217b19, next marker 217b20",
+    "reviewed_derge_ranges": [
+      "110–178 (8a7–12b3)",
+      "260–284 (17b5–19a5)",
+      "300–326 (20a5–21b7)",
+      "375–392 (25a–26a1)",
+      "459–475 (30a4–31a4)"
+    ],
+    "not_yet_read_derge_ranges": [
+      "179–259",
+      "285–299",
+      "327–374",
+      "393–458"
+    ],
+    "note": "Ranges include folio labels and context; 156 source lines in these five ranges (including 475 ending/next-marker line). No claim to full prose collation or print collation."
+  },
+  "sources": [
+    {
+      "edition": "Derge Toh 6, tha, Kṣudrakavastu",
+      "url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/010-tagged.txt#L110-L475",
+      "git_blob": "76dcdb302a5e205daa6f6958e4b67d0031710d33"
+    },
+    {
+      "edition": "Chinese T 1451, Yijing, T XXIV",
+      "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T24/T24n1451.xml",
+      "git_blob": "c4688ffb0b72190b31295305760380b864997d67",
+      "range": "209b4–217b19; consulted electronic transcription, not manuscript/print"
+    }
+  ],
+  "mnemonic": {
+    "derge": "སྡོམ་ནི། སེན་མོ་འབྲེག་དང་བྱི་དོར་དང་། །ཨ་མྲ་དང་ནི་སྐྱུ་རུ་ར། །ལྷུང་བཟེད་བརྒྱད་པོ་བཀག་པ་དང་། །རྗེས་སུ་གནང་བ་གཉིས་ཡིན་ནོ། །",
+    "derge_gloss": "Nail cutting and polishing; mango and āmalaka; eight almsbowls prohibited and two permitted.",
+    "chinese": "第一門第二子攝頌曰：剪瓜髮揩光、春時飡小果、渴聽五種藥、廣說火生緣。",
+    "chinese_gloss": "First door, second child summary: nail/hair clipping and polishing; eating small fruit in spring; five medicines allowed for thirst; extensive account of Fire-born.",
+    "textual_note": "Retain CBETA's 剪瓜髮 as transcribed rather than silently emend; compare nail-clipping prose. Chinese list groups and describes selectively; D names both restricted and permitted bowl categories but not Fire-born. Both retain bowl prose and larger narrative."
+  },
+  "comparisons": [
+    {
+      "unit": "Nail cutting",
+      "d": "8b1–9a6",
+      "c": "209b7–209c2",
+      "result": "Upananda detains barber; ornate shapes then simple trim; prohibition followed by practical permission for two shapes. Same sequence and legal adjustment."
+    },
+    {
+      "unit": "Nail polishing",
+      "d": "9a6–9b6",
+      "c": "209c3–17",
+      "result": "Repeated setup, decorative polishing prohibited, cleaning soiled nails permitted. C expressly excludes polishing merely for beauty/shine."
+    },
+    {
+      "unit": "Mango",
+      "d": "9b6–11a6",
+      "c": "209c18–210b7",
+      "result": "Bimbisāra donates orchard; unripe mangoes consumed; visiting envoy finds none; festival public protest; prohibition qualified by formation of pit and ripe fruit. D preserves detailed exchange; Chinese local cue generalizes fruit/season."
+    },
+    {
+      "unit": "Five fruit medicines",
+      "d": "11a6–12a3",
+      "c": "210b8–27",
+      "result": "Illness/thirst after ghee; successive allowances for holding in mouth, chewing, swallowing. Both list āmalaka, harītakī, vibhītaka, pippalī and pepper; permitted at permitted or unpermitted times, sick or well. Historical received rule, not medical guidance."
+    },
+    {
+      "unit": "Fire-born (Me skyes/火生), prediction and context",
+      "d": "12a3–12b3 (opening only)",
+      "c": "210c7–212b6 (210c7 explicit continuation heading)",
+      "result": "Opening prediction and rival ascetic's concern align; Chinese includes extended praise, emitted rays, verses and other narrative expansions. Remaining D passage pending."
+    },
+    {
+      "unit": "Fire-born, rescue and conversion list",
+      "d": "17b5–19a5",
+      "c": "212b7–213a19 (selected direct alignment rescue and aftermath)",
+      "result": "Birth from lotus, Jīvaka, Bimbisāra, naming, audience outcomes. D 18b4–6 and C 213a10–14 include four fruits, warmth/summit/patience categories and aspirations for śrāvaka, pratyekabuddha and unsurpassed awakening. Shared received recensional narrative, not independent proof of earliest teaching or a date."
+    },
+    {
+      "unit": "Return, monastery and bowl",
+      "d": "20a5–21b4",
+      "c": "213a16–213c27",
+      "result": "Father/king handover and later monastery, precious sandalwood bowl offered for miraculous retrieval, Daśabala Kāśyapa extends arm, public display prohibited, bowl-material restrictions. Four precious bowls not accepted or retained: gold, silver, vaidūrya, crystal. Four more not newly accepted, already-held vessels may serve for medicine: brass, copper, bell-metal/white copper (material correspondence need lexical check), wood. Iron and earthenware permitted. D mnemonic indexes exactly this embedded rule rather than naming person. Narrative continues after rule."
+    },
+    {
+      "unit": "Tax/bell, wealth and royal conflict",
+      "d": "21b4–7; 25a1–4 (selected)",
+      "c": "213c28–215b23",
+      "result": "Both contain supernatural tax bell and later royal conflict; full Tibetan intermediate account pending."
+    },
+    {
+      "unit": "Going forth and arahant formula",
+      "d": "25a4–25b7",
+      "c": "215b24–215c17",
+      "result": "Jyotiṣka relinquishes wealth and goes forth after danger from Ajātaśatru; ehi bhikṣu, miraculous appearance; exertion/contemplation of transience of conditioned formations and arahantship. Shared formula; accessory attainment descriptors require detailed comparison, no universal liberation sequence inferred."
+    },
+    {
+      "unit": "Past deed and aspiration",
+      "d": "25b6–26a1; 30a4–31a4 (opening and ending controls)",
+      "c": "215c18–217b19",
+      "result": "Narrative associates insulting a king in Vipassī's time with repeated burning and generosity/aspiration with wealth and eventual liberation. Both close with dark/white deed formula (D complete, C refers above). Recount received attribution, not an independently verifiable causal claim."
+    }
+  ],
+  "counterevidence": [
+    "Two lists index divergent aspects of the same prose: a legal numeral and permissible types versus the named framing story. No missing rule or narrative follows from missing cue.",
+    "The mnemonic is prospective at this position but the rule is nested well inside a much longer story, so cue order/occasion cannot be treated as an exhaustive text inventory.",
+    "Explicit received awakening-aspiration and scholastic categories in both textual witnesses warrant stratigraphic caution; their co-occurrence with a legal rule is not a date for either, or proof of separate independent origins.",
+    "Shared rules and sequence can result from common Mūlasarvāstivāda transmission, not independent evidence for the historical Buddha's precise wording.",
+    "The story's critique of public display sits inside a miraculous narrative. That is a distinction between the transmitted legal scope and narrative genre, not a basis to suppress either.",
+    "The Chinese first fascicle ends at 210b28; the second fascicle explicitly resumes the remainder of the same second child summary at 210c7. This is direct evidence a book/fascicle boundary need not be a mnemonic boundary."
+  ],
+  "next": [
+    "Complete D 6 second group at source lines 179–259, 285–299, 327–374, 393–458; align each with exact Chinese spans.",
+    "Compare Peking Q equivalent, selected print folios including D tha 8a–b and 21b; check lexical and edition differences, and potential cross-recension bowl narratives (Pāli and other Chinese Vinayas) using EBS source registry first.",
+    "Then D 6 tha 31a4 (10:475:155), Chinese T XXIV 217b20 third child list; maintain formal versus substantive coverage separately.",
+    "Review related Vinaya/Going Forth references to bowl material, lay display, and ethical correction as needed, separating direct evidence from independent cross-recension claims."
+  ],
+  "summary_sv": "Andra lokala minneslistan väljer delvis olika saker: i D 6 tha 8a7–8b1 nämns nagelvård, mango, āmalaka och åtta förbjudna/två tillåtna skåltyper. T 1451, 209b4–6 nämner i stället fem läkemedel och berättelsen om den eldfödde 火生. Båda bevarar skålregeln inne i den långa berättelsen (D 21b1–4; T 213c21–27). En utelämnad ledtråd bevisar därför inte en förlorad regel. De fyra första sakavsnitten och valda berättelseställen är direkt jämförda; hela kinesiska gruppen är genomläst, men inte hela tibetanska berättelsen.",
+  "limits": "Executor offline; pinned electronic sources retrieved directly following EBS register. No newly inspected Peking witness, facsimile or complete Tibetan prose review. No new formal candidate count. Generator and complete local QC unavailable. Do not equate electronic text with manuscript image or absolute earliest textual layer."
+}
