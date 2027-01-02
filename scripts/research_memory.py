@@ -161,6 +161,72 @@ def legacy_partial_event(r):
                 sources=sorted(pin['blobs'])+[s for s in r['sources'] if s.startswith('https://')])
 
 
+def legacy_january2_checkpoint(r):
+    # These exact published 2 January checkpoints used the old finding/next/
+    # publication fields and sometimes an unsupported "verified" status or
+    # non-HTML dossier entries in pages. All recorded blobs were compared
+    # against their declared revision trees. This is technical provenance
+    # repair only, not re-review of their scholarly claims. No ledger rewrite,
+    # no general schema bypass and no promotion to reviewed.
+    pins = {
+        'mn140-adhitthana-reception-20270102': (
+            'ef97077e50961b436a4750f55dcdf51d7037151a',
+            'f8445915016edbefb9084cbac366f1cab657173a21969920bf4ffbf1a617dab2'),
+        'mn140-title-formula-reception-20270102': (
+            '3d16740f027f7df1c79d3ba178a20aabe12979ed',
+            '1a55106c06e1d3a5a1dbfa623a83077b19d8885c0d38f73f75577df26de7ef54'),
+        'an361-ma13-ethical-agency-20270102': (
+            '6ff3802323620e5f9f09ab615e1de897868d5a46',
+            '6e7d169ea699f15659dd9c7ac86f4bfc705e58a7b7f92e05eeccca030b368c86'),
+        'mn140-bendall-original-20270102': (
+            'ae5c17cfb10c072eda67cd67aeb25b33354c1cb7',
+            '2d4511d619906ee5ae8be47a51e81cba179baf834a1a4bce76048039fc3f76d7'),
+        'dn5-hoernle580-edition-20270102': (
+            '05187fb4ff941b3a0db8c1e538abca88948dbedc',
+            '780d5e392130fff98aca35089d52c5eb5ed27144b723fcef6414cca53d26e6f3'),
+        'dn5-sht3789-toch784-20270102': (
+            'ae79d3be1daa43d5f5995f9ab3ee95954f68f425',
+            'f65a44f021985f199a97c31ff2784420cae01d962119fe6f4e49ff71eac68146'),
+        'dn5-sht3789-uddana-propagation-20270102': (
+            '456420a784f73998615fd747b376f488e5b1dd6d',
+            '922a8a8d408e96dd35c096392e9c32746f03736cf24203c10c711c23d7d2548f'),
+        'jh-dn27-mn99-witness-families-20270102': (
+            '1c51ebe8f34994ba0c8de5bf531cdfe275a2645d',
+            '8178a59ef9a97ee8fed75e8a8fca7a0b9327172f348aa3217eed87151ec606a9'),
+        'sn321-light-dark-20270102': (
+            '579ce6bd07ca068e6aad2913a0831cb65873570c',
+            'ce04a230a77b9d6aa0496d7bba922cf185d28fcf68ffa98cb1e2fa5591ef250d'),
+        'jh-dn22-mn56-derge-sf286-20270102': (
+            '1cd23306480c58d2935e8807ffbd8f7e356fd78e',
+            'fc78f53928bf7a613039ed3fc3036b094a412fcb59ce52eebdc8c75d1374f81b'),
+        'sn321-sangiti-countercheck-20270102': (
+            '7cfe88dc1f50ea1a6ceeffb8e38b2cdddebacb6c',
+            'b3c7a354e33589831272b091fcd09c898897032ff302a2e0056b3d09b8b34a13'),
+    }
+    pin = pins.get(r['id'])
+    if (not pin or r.get('revision') != pin[0]
+            or sha256(encode(r).encode()).hexdigest() != pin[1]):
+        return r
+    limits = ('Original checkpoint did not supply a separate limits field. '
+              'Retained as open; the recorded finding is not independently '
+              're-reviewed by this technical compatibility repair.')
+    if r.get('next'):
+        limits += ' Original next step: ' + r['next']
+    if r.get('publication'):
+        limits += ' Original publication note: ' + r['publication']
+    # Preserve the original separate bibliographic labels and page labels.
+    # All local dependencies are the exact historical fingerprinted paths,
+    # not asserted to be original-text sources. Retain any supplied HTTPS.
+    return dict(r, status='open', original_status=r['status'],
+                note=r['finding'], limits=limits,
+                legacy_scope_basis='Exact canonical checkpoint and declared revision; all named blob fingerprints verified.',
+                legacy_source_labels=list(r['sources']),
+                legacy_page_labels=list(r['pages']),
+                legacy_source_basis='Original HTTPS source locators and exact fingerprinted local publication dependencies; bibliographic labels separately retained.',
+                sources=sorted(r['blobs'])+[s for s in r['sources'] if s.startswith('https://')],
+                pages=[p for p in r['pages'] if p.split('#')[0].endswith('.html')])
+
+
 def events(raw,blobs):
     seen, retired = {}, set()
     for line in raw.splitlines():
@@ -168,7 +234,7 @@ def events(raw,blobs):
         key = r['id']
         if not re.fullmatch('[a-z0-9-]+',key) or key in seen or r['kind'] not in KINDS:
             raise ValueError('Invalid or duplicate event '+key)
-        r = legacy_partial_event(r)
+        r = legacy_january2_checkpoint(legacy_partial_event(r))
         # Published collection checkpoint used partial and mixed bibliographic
         # labels. Preserve the ledger bytes and pin its exact canonical digest;
         # every fingerprint was checked against the declared revision.
