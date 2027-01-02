@@ -367,3 +367,7 @@ AN9.66:1.3–2.1 explicitly gives the five aggregates subject to grasping as the
 ### IP-164 — Aggregate/field truth bridge, register reconciliation
 
 SN22.48/SĀ55 distinguish aggregates and grasping aggregates (SĀ55 explicitly connects the latter to defilements). MN28/MĀ30 connect the conditioned aggregate assembly to seeing dependent arising and to non-hostility, but their closing sequences differ (attachment cessation vs disenchantment and liberation). SN56.13/14 change the first-truth object while retaining the other three definitions; compare structural, not direct, SĀ71/SĀ233. SĀ71's concluding ten-member list links AN10.20/EĀ46.2, with divergent definitions. Source pins and dispositions: integrated-path register IP-164. No identity of all methods or unconditioned aggregates inferred.
+
+### IP-165 — MN38 gradual-training context and conditional sensory response
+
+MN38:30/40 contrasts appropriation and nonappropriation of all three kinds of feeling across sense experience; 31–39 details gradual training, not present as intervening sequence in MĀ201. EĀ21.3 concerns conception only; SHT V1114/1166 preserve opening dispute, not later complete sequence (IP-49/53 exact printed/supplemented and limited facsimile readings reused). Related formula groups now dispositioned, not counted as whole parallels. AN10.99:25/27/29 explicitly distinguishes jhāna from completion; AN4.198:13–14 shows four truths/influx knowledge following jhāna. Neither universal fixed sequence nor mere single technique inferred. See integrated-path IP-165.

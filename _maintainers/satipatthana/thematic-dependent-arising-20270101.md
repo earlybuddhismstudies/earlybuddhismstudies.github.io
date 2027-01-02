@@ -256,3 +256,7 @@ AN9.66:1.3–2.1 explicitly gives the five aggregates subject to grasping as the
 ### IP-164 — Cross-study aggregate and contact control
 
 SN22.48/SĀ55 preserve aggregate/grasping-aggregate distinction. MN28:9/24/28/38 and MĀ30 T I464c18–465a24, 467a09–24 bind conditional contact, impermanence, non-hostility and concentration to conditioned aggregate contemplation. MĀ30 expands compassionate mettā and ends in liberation; MN28 explicitly frames attachment and its removal as origin and cessation. Neither supplies every satipaṭṭhāna subexercise or declares the four establishments identical to a fixed twelve-link recitation. See integrated-path IP-164; prior source-owner reviews reused, selected pinned loci rechecked.
+
+### IP-165 — MN38 gradual-training context and conditional sensory response
+
+MN38:30/40 contrasts appropriation and nonappropriation of all three kinds of feeling across sense experience; 31–39 details gradual training, not present as intervening sequence in MĀ201. EĀ21.3 concerns conception only; SHT V1114/1166 preserve opening dispute, not later complete sequence (IP-49/53 exact printed/supplemented and limited facsimile readings reused). Related formula groups now dispositioned, not counted as whole parallels. AN10.99:25/27/29 explicitly distinguishes jhāna from completion; AN4.198:13–14 shows four truths/influx knowledge following jhāna. Neither universal fixed sequence nor mere single technique inferred. See integrated-path IP-165.
