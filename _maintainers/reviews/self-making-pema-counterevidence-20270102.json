@@ -1,0 +1,151 @@
+{
+  "date": "2027-01-02",
+  "status": "direct received texts and CBETA apparatus review, not new independent manuscript collation",
+  "pali": {
+    "source": "https://suttacentral.net/an4.200/pli/ms#6.1",
+    "scope": "AN 4.200:1–18",
+    "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c"
+  },
+  "chinese": {
+    "source": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T02/T02n0099.xml#L23699-L23747",
+    "scope": "T II 256b08–c26",
+    "revision": "7a838f655fbcc8232caccf9c155857e658452779",
+    "sha256": "f3feac589d7714d819c78934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+    "apparatus": [
+      {
+        "note": "0256013",
+        "variants": "已【大】，〔－〕【宋】"
+      },
+      {
+        "note": "0256014",
+        "variants": "未【大】，來【聖】"
+      },
+      {
+        "note": "0256c0801",
+        "variants": "不還舉【CB】，［－］【大】",
+        "finding": "Inserted summary label; explanation on 256c13–17 remains."
+      },
+      {
+        "note": "0256015",
+        "variants": "謂【大】，謂於【宋】【元】【明】，謂尊者【聖】"
+      },
+      {
+        "note": "0256016",
+        "variants": "知【大】，如【宋】【元】"
+      }
+    ]
+  },
+  "relation_inventory": [
+    {
+      "other": "mn109",
+      "relation": "full",
+      "source": "an4.200#9.1",
+      "target": "mn109#10.1"
+    },
+    {
+      "other": "mn109",
+      "relation": "full",
+      "source": "mn109#10.1",
+      "target": "an4.200#9.1"
+    },
+    {
+      "other": "mn44",
+      "relation": "full",
+      "source": "an4.200#9.1",
+      "target": "mn44#7.1"
+    },
+    {
+      "other": "mn44",
+      "relation": "full",
+      "source": "mn44#7.1",
+      "target": "an4.200#9.1"
+    },
+    {
+      "other": "sa985",
+      "relation": "full",
+      "source": "an4.200",
+      "target": "sa985"
+    },
+    {
+      "other": "sa985",
+      "relation": "full",
+      "source": "sa985",
+      "target": "an4.200"
+    },
+    {
+      "other": "sn22.44",
+      "relation": "full",
+      "source": "an4.200#9.1",
+      "target": "sn22.44#1.1"
+    },
+    {
+      "other": "sn22.44",
+      "relation": "full",
+      "source": "sn22.44#1.1",
+      "target": "an4.200#9.1"
+    },
+    {
+      "other": "sn41.3",
+      "relation": "full",
+      "source": "an4.200#9.1",
+      "target": "sn41.3#5.1"
+    },
+    {
+      "other": "sn41.3",
+      "relation": "full",
+      "source": "sn41.3#5.1",
+      "target": "an4.200#9.1"
+    },
+    {
+      "other": "ne20",
+      "relation": "mentions",
+      "source": "an4.200#9.1",
+      "target": "ne20#4.1"
+    },
+    {
+      "other": "ne20",
+      "relation": "mentions",
+      "source": "ne20#4.1",
+      "target": "an4.200#9.1"
+    },
+    {
+      "other": "ps1.2",
+      "relation": "mentions",
+      "source": "an4.200#9.1",
+      "target": "ps1.2#65.1"
+    },
+    {
+      "other": "ps1.2",
+      "relation": "mentions",
+      "source": "ps1.2#65.1",
+      "target": "an4.200#9.1"
+    },
+    {
+      "other": "vb17",
+      "relation": "mentions",
+      "source": "an4.200#9.1",
+      "target": "vb17#136.1"
+    },
+    {
+      "other": "vb17",
+      "relation": "mentions",
+      "source": "vb17#136.1",
+      "target": "an4.200#9.1"
+    }
+  ],
+  "disposition": "Full pair directly rechecked; same-Pāli formula loci MN109:10, MN44:7, SN22.44:1, SN41.3:5 previously verified; Ne20:4, Ps1.2:65 and Vb17:136 later formula reuse already verified. No new count for overlapping 16 directed rows.",
+  "finding": "AN 4.200 and SĀ 985 distinguish partisan attraction and aversion from general goodwill. Both connect release with not construing the aggregates as self, not retaliating against hostility, and ending self-related projections and residual I-conceit. The Pāli says the four interpersonal reactions are absent at the time of each jhāna and uprooted at influx-free release. The Chinese instead places irreversible uprooting of these four reactions immediately after its compressed four-dhyāna account and then separately describes influx-free liberation, explicitly naming I-conceit, desire and underlying tendency. The common distinction between the particular reactive patterns and final liberation must not be turned into a claim that every jhāna merely suppresses every unwholesome tendency, or that first dhyāna alone ends all conceit.",
+  "reused": "_maintainers/jhana/parallel-inventory-20261227/review-an4-pema-samadhi-20261230.json",
+  "limitations": "Independent Chinese manuscript images not collated; CBETA named edition variants read as apparatus. None of the three outstanding separate original-source leads was resolved in this pass.",
+  "additional_access_attempt": {
+    "witness": "Senior 5 (CKM 237), Glass 2007 p.136 ll.18–19",
+    "date": "2027-01-02",
+    "method": "Targeted public search for alternate 2006 dissertation title Connected Discourses in Gandhāra: A Study, Edition, and Translation of Four Saṃyuktāgama-Type Sūtras from the Senior Collection, author and University of Washington ResearchWorks/ProQuest; former author page corroborated by bibliographies. No discoverable full text or exact locus was returned. This is a search result, not a proof of absence from an archive.",
+    "locators": [
+      "https://www.andrewglass.org/phd.php",
+      "https://asian.washington.edu/ebmp-project-contributors-contact-and-funding-information",
+      "https://www.themindingcentre.org/dharmafarer/wp-content/uploads/2019/10/SD-01-SD-Guide.pdf#page=76"
+    ],
+    "disposition": "access gap remains; no Gāndhārī wording reconstructed."
+  }
+}
