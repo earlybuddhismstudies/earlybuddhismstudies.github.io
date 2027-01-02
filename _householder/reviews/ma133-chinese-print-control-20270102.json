@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "date": "2027-01-02",
+  "status": "direct-focal-print-comparison-not-diplomatic",
+  "scope": "Supplementary same-translation witnesses, not disposition of SF281 or other Sanskrit editions.",
+  "ebs_first": "Chapter 2 and later chapter audits, previous MN56 dossier, digitised SHT print reviews and secondary Su 2022 reviewed first. Original Waldschmidt 1979/1989 source still not obtained (SLUB 1979/1989 holdings and CiNii, OpenLibrary ISBN 3515046143 only). The unresolved Chinese textual variant was tested using direct CBETA TEI apparatus and named print facsimiles.",
+  "cbeta": {
+    "source": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0026.xml",
+    "revision": "7a838f655fbcc8232caccf9c155857e658452779",
+    "blob": "4e71dc255731518b4ad13f24f43bf02631fd543e",
+    "sha256": "898e6c22a994cd098c73d62f01dc84ae87c2eb78c69ebeec35adda7c7dfb43f0",
+    "apparatus": [
+      "0632014",
+      "0632015",
+      "0632016",
+      "0632017",
+      "0632018",
+      "0632019",
+      "0632020",
+      "0632021",
+      "0630009"
+    ],
+    "loci": [
+      "T I629b25–28",
+      "630b28–c16",
+      "632b02–c20"
+    ]
+  },
+  "facsimile": [
+    {
+      "name": "Zōjōji Song Sixi",
+      "catalogue": "046/263/02, juan 32",
+      "manifest": "https://jodoshuzensho.jp/zojoji/sung/manifests/046/263/02/046_263_02.json",
+      "focused": [
+        {
+          "image": "13",
+          "sha256": "f69cbaf09034087081968ba5fd39fb6a8745054a5183dca735a13ec664d27875",
+          "locus": "T I630b20–c13, gradual teaching, readiness, four truths, cloth, insight"
+        },
+        {
+          "image": "14",
+          "sha256": "67d56d71bf0965cad9f01b4e5af04b686d2d399ff4fc5821b666ecddd664a028",
+          "locus": "T I630c13–16, fruit and third refuge"
+        },
+        {
+          "image": "21",
+          "sha256": "a7f8520a6da7064b59075858c7de326ba77aa1f1ecb7c268235beafa65b1f610",
+          "locus": "T I632b02 onward, praise"
+        },
+        {
+          "image": "22",
+          "sha256": "0549f213445b94cc079da6bb2e8777907dd288036189a799e5979ebdf838b88c",
+          "locus": "T I632c01–20, reciter lines and closing eye, colophon"
+        }
+      ],
+      "image_template": "https://jodoshuzensho.jp/iipsrv/iipsrv.fcgi?IIIF=/sung/046/263/02/046_263_02_063_{image padded to 4}.tif/full/max/0/default.jpg",
+      "access_note": "Initial 046/260/02 is juan 2 (not focal); title index establishes 046/263/02 juan32. Other visually viewed context faces 15,16,17 not new textual conclusions."
+    },
+    {
+      "name": "Zōjōji Yuan Puning",
+      "catalogue": "132/263/02, juan 32",
+      "manifest": "https://jodoshuzensho.jp/zojoji/yuan/manifests/132/263/02/132_263_02.json",
+      "focused": [
+        {
+          "image": "13",
+          "sha256": "ad0ac750c39aadabea1bf1540c794bf2cc41de5f34f9e59956adfc61ce9adcac",
+          "locus": "T I630b20–c13, gradual teaching, unhindered mind, four truths, white cloth and crossing doubt"
+        },
+        {
+          "image": "14",
+          "sha256": "3c31074b12b442599e1961b473ef3eae024a8574940a53c2f69da7a40dcda71f",
+          "locus": "T I630c13–16, opening fruit and third refuge"
+        },
+        {
+          "image": "21",
+          "sha256": "1620d05083bdc2b75b317c682d54b5a1aae174f683025c9473a749651ffe8de0",
+          "locus": "T I632b02 onward, praise"
+        },
+        {
+          "image": "22",
+          "sha256": "68f6d792a3ae57e16d5bd7f4fcf55ca44d3207e162a3d2f03dd3f4dece4187c4",
+          "locus": "T I632c01–20, reciter lines and closing eye, colophon"
+        }
+      ],
+      "image_template": "https://sandaizo.jp/iipsrv/iipsrv.fcgi?IIIF=/yuan/132/263/02/132_263_02_002_{image padded to 4}.tif/full/max/0/native.jpg",
+      "access_note": "Default-quality URL returned 256px thumbnail; native quality yielded legible images. Earlier image 13 also retrieved at native quality and inspected."
+    },
+    {
+      "name": "UTokyo Jiaxing (Wanli)",
+      "catalogue": "74th bundle, 3rd booklet, juan 32",
+      "manifest": "https://dzkimgs.l.u-tokyo.ac.jp/kakouzou/074_3/manifest3.json",
+      "record": "https://da.dl.itc.u-tokyo.ac.jp/portal/assets/b3d47d96-8b46-4d4b-9332-ad9e9af5f55c",
+      "focused": [
+        {
+          "image": "29",
+          "sha256": "57317dd3cf18012207c888ad420419692c80cef65d037a32e3b295a4eadf2e10",
+          "locus": "T I630b22–c16, gradual teaching, four truths, fruit and refuge"
+        },
+        {
+          "image": "36",
+          "sha256": "b3959e514e04187f2a7f4a234bb19dbf97dba26454724e25d472871f75ef8e98",
+          "locus": "T I632c01–20, reciter verse and closing eye"
+        }
+      ],
+      "image_template": "https://candra.dhii.jp/iipsrv/iipsrv.fcgi?IIIF=/kakouzou_pub/074_3/{image padded to 4}s.tif/full/{2400, for 29; full for 36}/0/default.jpg",
+      "access_note": "Other context faces 30–33 visually viewed; 35 requested but not relied on (not required for conclusion)."
+    }
+  ],
+  "findings": "Directly retrieved the full CBETA TEI P5 T01n0026.xml at commit 7a838f655fbcc8232caccf9c155857e658452779 (git blob 4e71dc255731518b4ad13f24f43bf02631fd543e, SHA256 898e6c22a994cd098c73d62f01dc84ae87c2eb78c69ebeec35adda7c7dfb43f0). At T I632c07 apparatus 0632014 / T01.0632c07.04, CBETA selects 歎 with provider Su Jinkun 2022 (entry dated 2024-11-11); Taishō original 難, original note 難＝歎【三】【聖】; apparatus attributes 歎 to Song, Yuan, Ming, Shōgōzō and names three printed copies with precise locators. Direct visual review confirms 此是百歎佛 in Zojoji Sixi Song 046/263/02 juan 32 image 22, Puning Yuan 132/263/02 image 22, and UTokyo Jiaxing 074_3 image 36 (not three independent translations). At adjacent T I632c09 all three visibly read 識 rather than Taishō 諸 and 父 rather than 人; Shōgōzō 文 for the last variant is apparatus only. The shared additional reciter lines, praise, garland simile and 遠塵離垢諸法法眼生 at the narrative close are present. Song p22 adds 第三念誦 after the discourse colophon; Yuan p22 has the discourse colophon without it, Jiaxing p36 closes the fascicle without that discourse title. In Song image 21 and Yuan image 21 the first praise stanza explicitly has 學戒禪智慧 and a later stanza 正去禪思惟; these are the teacher’s qualities, not evidence that Upāli attained jhāna. Direct Song and Yuan image 13 (and 14 opening) and Jiaxing image 29 show giving/conduct/heaven, dangers of desire and impurity of saṃsāra, desirability of freedom from desire, readiness including absence of hindrances, same-seat perception of the four truths, clean-cloth simile and fruit language followed by the third refuge. Song has 苦習滅道, Yuan and Jiaxing 苦集滅道 (CBETA app 0630009 records Yuan and Ming 集); semantic difference is terminological, not two teachings. Yuan image 13 directly confirms 無蓋心 followed by four-truth instruction, same-seat perception, the white-cloth simile and crossing doubt; image 14 starts 已住果證 and the third refuge. These focal print readings confirm that the explicit closing eye formula and earlier reported insight coexist within the one Chinese transmitted discourse, not evidence for two attainments. No numbered jhāna in the reviewed readiness sequence; absence of specification does not prove that no jhāna occurred or settle universal necessity. No complete diplomatic collation, physical Taishō or Shōgōzō image read.",
+  "limitations": [
+    "No physical Taishō or Shōgōzō images and no full diplomatic comparison. Copies belong to the same Chinese translation, not fresh independent recensions.",
+    "No Sanskrit original SF281, SF109 or SF97 obtained. No promotion of catalogue flags."
+  ],
+  "flagged_before": 20,
+  "flagged_after": 20
+}
