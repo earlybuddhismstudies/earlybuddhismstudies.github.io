@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "date": "2027-01-02",
+  "status": "chapter-02-bounded-direct-alternate-printed-edition",
+  "source": {
+    "citation": "Jin-il Chung (2009), Ein drittes und ein viertes Daśabala-Sūtra, pp6–7",
+    "url": "https://www.jstage.jst.go.jp/article/sankobunkakenkyujyo/40/0/40_1_2/_pdf/-char/ja",
+    "sha256": "d6ed885451e6b633076fae9b813940d8b5c0d2e3dd36bdfc35f0f085b73a7bfb",
+    "exact_folio": "P.Skt. Rouge 14.7, (119) recto 1–6, verso 1–2",
+    "method": "Direct visual read of printed pp6 and7, corroborated prior verified EBS file; adjacent fol118 only contextual, separate scope."
+  },
+  "scope": "The exact P.Skt. Rouge 14.7 fol.(119) recto 1–6, verso 1–2 is directly examined in Chung 2009, printed pp.6–7 (same checksum as earlier EBS review). P6 R1 ends negative conduct case with narakeṣūpapadyante, then begins positive case. P7 R1 bodily conduct fragment with lacuna; R2 not maligning noble ones and right view; R3 body breaking up, good destination, heaven and devas; R4 divine-eye formula abbreviated pūrvavat and ninth-power number partly restored. R5 ending āsravas, non-influxed mind-release (damaged c. t.) and wisdom-release here and now; R6 ended birth partly restored, holy life lived and tasks accomplished, truncated final phrase. V1 broken closing power formula; V2 rejoicing and explicit Daśabalasūtra colophon. P6 adjoining fol.(118) r1 ends power7, r2–v2 recollection as power8, v3–6 starts power9 (bad conduct and bad view); not part of SF96 itself. Compare pinned MN12 §§17–19 (same order; §19 does not contain the ended-birth formula) and T757 T XVII593a15–b12 (divine eye eighth, recollection ninth, ending influxes tenth; no corresponding ended-birth declaration). Neither new gati enumeration nor new doctrinal attainment for Kumuda. The 1910 Lévi edition remains uninspected: correct Google Books volume _tk4AAAAIAAJ TOC confirms p433, actual p443/444 image requests returned 626-byte unavailable placeholders, PDF 429 and OCR text 403; IA query returned no identified 1910 volume, Gallica Rouge collection btv1b6000206v manifest 403 (catalogue/collection only). This is one exact folio in the modern direct printed critical edition, not a reading of Lévi's edition nor manuscript images. Both catalogue relations bounded as witness review; separate original 1910 edition obligation explicitly remains. SF91 separate leaf of same manuscript.",
+  "ebs_prior": "_maintainers/reviews/true-dhamma-chung-pelliot-transcriptions-20270102.json",
+  "comparisons": [
+    {
+      "source": "MN12:17.1–19.1",
+      "repository": "suttacentral/bilara-data",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "blob": "56ae6cd78b5af98c854154408e4af9ad2cae738a"
+    },
+    {
+      "source": "T757 T XVII593a15–b12",
+      "repository": "suttacentral/sc-data",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "blob": "7e083e16bde58212dfade28c3ff7f2822d63be0c"
+    }
+  ],
+  "access_attempts": [
+    {
+      "url": "https://books.google.com/books/about/Journal_asiatique.html?id=_tk4AAAAIAAJ",
+      "outcome": "correct serial volume; TOC p433 article; download 429; p443–4 image unavailable placeholder; no readable primary pages"
+    },
+    {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%22Journal+asiatique%22+AND+year%3A1910",
+      "outcome": "no records; broader title/identifier queries did not identify volume XVI"
+    },
+    {
+      "url": "https://gallica.bnf.fr/ark:/12148/btv1b6000206v",
+      "outcome": "Rouge collection identified; manifest and page 403; large collection without secure folio map"
+    }
+  ],
+  "remaining": "Lévi 1910 pp443–444 original and manuscript photographs remain separately open; SF95 broader pp440–444 not claimed complete; no actual new independent recensional vote."
+}
