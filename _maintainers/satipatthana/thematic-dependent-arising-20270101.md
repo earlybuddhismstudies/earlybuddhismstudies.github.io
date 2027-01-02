@@ -143,3 +143,7 @@ SN45.8:9.2–5 defines right mindfulness as four fields; SĀ784 T II203a15–16 
 
 ### #90 cross-study checkpoint 32
 T7 T I204a03–b04 separates eightfold-path instruction/Dharma eye, ordination, teaching four truths and arahant. This supports a shared liberating orientation without establishing that all path descriptions are identical practices or an exclusively twelve-link definition of satipaṭṭhāna. IP-114.
+
+
+### #90 cross-study checkpoint 33
+MN43:13–17, MĀ211 T I790c25–791a27 and Up9.008 D4094 nyu81a4–b4 support integration of right view/truth knowledge, ethical conduct, stillness/insight, dependent arising and sense experience. MĀ211 explicitly contact conditions feeling; SĀ251 T II60c01–12 knowledge of six contact fields as impermanent and arising/ceasing. None explicitly defines satipaṭṭhāna exclusively as twelve-link contemplation; MN43:6.4 cultivation and full understanding are distinct tasks despite conjoined phenomena. IP-116.
