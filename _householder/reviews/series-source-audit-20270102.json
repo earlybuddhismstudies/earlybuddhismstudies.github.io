@@ -9,8 +9,9 @@
     "out_of_scope": 959,
     "bounded_candidate_universe": 684,
     "flagged_before": 38,
-    "flagged_after": 25,
-    "additional_dispositions": 13
+    "flagged_after": 24,
+    "additional_dispositions": 14,
+    "documented_unavailable_catalogue_entries": 1
   },
   "direct_originals": [
     {
@@ -303,6 +304,13 @@
       "status": "direct-focused-visual-derge-facsimile",
       "reference": "_householder/reviews/derge-upayika-print-20270102.json",
       "scope": "Direct targeted visual examination of 27 printed Derge faces ju 6b–7b, 246a–248b, 259b–262a, 262b–268a. Confirms identity contrast, Upāli intention anomaly, MN64 infant and doubt wording and MN136 shared anomalies; focal reading, central Q6a–9a and full diplomatic collation incomplete; no change to 25 flagged relations."
+    },
+    {
+      "repository": "DILA-edu/cbeta-normal-text",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T23/T23n1441/003.txt",
+      "blob": "2ffd5df6ff2df93e3e970c59601a505cc61f1a12",
+      "locus": "T XXIII 578a02–04, 582a08–15 (adjacent distinct dispute inquiry 582a16–24)"
     }
   ],
   "supplemental_relations": {
@@ -377,7 +385,9 @@
     "sf96": "Hartmann & Wille 1997 p171 identifies Pelliot Sanskrit Rouge 14.7 fol119, Daśabalasūtra through verso 2, as another leaf of Dunhuang MS 3510 (SF91); verso 2–6 is Nagaropamasūtra, not the ten powers. Original Lévi 1910 pp443–44 still not read; AIBL confirms the relevant Journal asiatique issue is absent from Gallica. https://epub.ub.uni-muenchen.de/21375/1/21375.pdf#page=44",
     "sf97": "AIBL's Journal asiatique digitization inventory confirms the 1925 vol206 part1 issue (Lévi Notes Indiennes pp27–30) absent from Gallica. Original remains not retrieved; selected apparatus citations in SHT X4193 not a substitute. https://aibl.fr/societe-asiatique/bibliotheque-archives/ressources-documentaires/",
     "sf176": "Tripāṭhī1985 pp191–199 title identifies Nipāta II, twofold class; not sixfold target. Earlier EBS access review could not retrieve print edition. Bibliographic scope decision only, no original text claimed. Corrected host volume from SC methodology: Bechert (ed.), Zur Schulzugehörigkeit von Werken der Hīnayāna-Literatur I (1985), p191 onward, directly confirmed by the volume contents reproduced in Hartmann offprint https://epub.ub.uni-muenchen.de/21121/1/21121.pdf#page=2. English translation 1989, Amalā Prajñā, pp87–96 inferred from the listed next contribution p97; translation confirmed by BSR14.1 (1997) obituary and NTU catalogue. Both actual texts remain unretrieved; not a new independent witness.",
-    "mn64-peking": "Direct focal review Q5595 thu1b1–4a8. Previous metadata thu1a1–4a8 retained as bibliographic locator; image 0005 blank/cover. Noncatalogued witness, 30 catalogue flags unchanged."
+    "mn64-peking": "Direct focal review Q5595 thu1b1–4a8. Previous metadata thu1a1–4a8 retained as bibliographic locator; image 0005 blank/cover. Noncatalogued witness, 30 catalogue flags unchanged.",
+    "sf149_sf253": "Stache-Rosen 1968, Teil I text processing starts p41; Teil II notes on six-group pp120–134 (next group p135). Publisher tables of contents directly accessed; actual critical text and apparatus not accessible. https://www.degruyterbrill.com/document/doi/10.1515/9783112740293/html ; https://www.degruyterbrill.com/de/document/doi/10.1515/9783112740279/html . SLUB holdings catalogue confirms restricted copy service/in-house access, not retrieved: https://katalog.slub-dresden.de/id/0-1138372560 and https://katalog.slub-dresden.de/id/0-1152541560 . No purchase or copy order made.",
+    "sf260": "Waldschmidt 1957 CPS II publisher table/public frontmatter of the reprint accessed, confirming original publication; actual critical pp144–158 not retrieved. https://www.degruyterbrill.com/document/doi/10.1515/9783112734933/html . No new primary reading claimed."
   },
   "access_notes": [
     "La Vallée Poussin 1911 article: Cambridge DOI 10.1017/S0035869X00042350 provides extract/access prompt; public scan located at https://en.wikisource.org/wiki/File:Journal_of_the_Royal_Asiatic_Society_of_Great_Britain_and_Ireland_1911.djvu but individual printed pages not directly accessible in current session. Do not mark the edition intrinsically inaccessible.",
@@ -385,14 +395,6 @@
     "SHT I769 separately identified in earlier EBS direct review of SHT I p334 catalogue and X3920 join. Waldschmidt 1952 p48 and plate CLXV c–d not retrieved; not a nominated SHT60 locus."
   ],
   "remaining_flagged_relations": [
-    {
-      "relation": [
-        "full",
-        "lzh-mu-kd15",
-        "pli-tv-kd16"
-      ],
-      "audit_status": "chapter-18-open-catalogue-no-identified-chinese-edition"
-    },
     {
       "relation": [
         "resembling",
@@ -600,7 +602,7 @@
     }
   ],
   "remaining_gates": [
-    "Consolidate chapter-specific additional witnesses and independent editions outside these rows; 25 flagged catalogue relation-pairs remain.",
+    "Consolidate chapter-specific additional witnesses and independent editions outside these rows; 24 open edition/metadata catalogue relation-pairs remain; one further relation is documented unavailable, not counted as reviewed.",
     "Continuous bilingual narrative read-through complete, historical/source limits remain chapter-specific; complete remaining source gates and dependent checks.",
     "Actual householder-only CLI, 21 scoped Swedish packs, 847 same-origin link occurrences, 190 anchors and 21 image references validated. Runtime browser (Chromium binary absent), full repository quality checks and live current bilingual verification remain open.",
     "Derge Upāyikā focal print verification complete at four nominated quotations, but central Q6a–9a and broad diplomatic collation remain incomplete."
@@ -614,5 +616,17 @@
     "previous_all_exact": "370301e8c17e7408920ec40263d28a301e9dd21e",
     "report": "_householder/reviews/series-static-quality-20270102.json",
     "limits": "Public check before this Derge Upāyikā update: 38/42 exact; chapter10 and chapter18 HTML and Swedish locale bytes older. New live check is required; executor disconnected."
-  }
+  },
+  "documented_unavailable_catalogue_relations": [
+    {
+      "relation": [
+        "full",
+        "lzh-mu-kd15",
+        "pli-tv-kd16"
+      ],
+      "audit_status": "chapter-18-documented-unavailable-no-separately-received-edition-identified",
+      "note": "Catalogue UID lzh-mu-kd15 has no separately identified received Chinese Śayanāsanavastu edition. Earlier pinned SC-data directory and EBS checks, Frauwallner 1956 appendix no.15 and Schopen's discussion of incomplete Chinese transmission are supplemented by direct reading of T 1441 (T XXIII 578a02–04, 582a08–15), a Sarvāstivāda Vinaya Mātṛkā attributed to Saṅghavarman, not a received translation of this entire vastu. Its bounded bedding inquiry gives seniority in bedding use, sharing a ground mat with a not fully ordained person, and reverence exceptions for visiting monks; the heading and explicit ending delimit the unit. It contains neither Sudatta's conversion nor gradual instruction, four truths or Dhamma eye. Sanskrit Śayanāsanavastu SC40–42 (folio 319a–b, MSV 3.3 pp142–143) directly reread; entirely different focal narrative. The related Chinese rules are not an independent witness to that narrative or proof of lineage. Documented unavailable catalogue entry; no claim that the missing edition was read or that no embedded parallels exist.",
+      "reference": "_householder/reviews/18-source-audit-20270102.json"
+    }
+  ]
 }
