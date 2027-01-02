@@ -2,7 +2,7 @@
   "schema_version": 1,
   "study": "one-path-many-perspectives",
   "issue": 90,
-  "scope": "Endpoint disposition audit for 40 explicitly bounded families or related-target subfamilies; not all project families. Exact frozen keys, both directions, body and sectional relations included; duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation. Zero pending does not imply unread separate editions or future discovery are exhausted.",
+  "scope": "Endpoint disposition audit for 42 explicitly bounded families or related-target subfamilies; not all project families. Exact frozen keys, both directions, body and sectional relations included; duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation. Zero pending does not imply unread separate editions or future discovery are exhausted.",
   "parallel_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
   "primary_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
   "status_vocabulary": {
@@ -3701,15 +3701,144 @@
           "scope": "Published exact folio locators (Anālayo 2019 pp38–40 nn67–75) only; G19 direct IIIF candidate image168 inaccessible, shell 502; no original edition read."
         }
       ]
+    },
+    {
+      "seeds": [
+        "sn56.7",
+        "sn56.8",
+        "sn56.9",
+        "sn56.10",
+        "sn56.41"
+      ],
+      "notes": "Reused G17 original owner checks, frozen five exact body/range objects then shared chatter section and later mentions; relation row 2215–2265 as specified in owner, no duplicate independent count.",
+      "endpoints": [
+        {
+          "id": "sn56.7 / sa409-410",
+          "relationship": "full range",
+          "status": "bounded",
+          "evidence": "IP-137",
+          "scope": "Actual Pāli :1–2 and SĀ409 T II109b19–c03 redirect desire/ill-will/harming thoughts toward four truths; SĀ410 109c04–06 related abbreviated text uses kin/populace/not-dying thoughts. Range alias not additional witness."
+        },
+        {
+          "id": "sn56.8 / sa408",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-137",
+          "scope": "Owner direct Pāli and T II109a27–b18 redirect metaphysical speculation toward four truths, Chinese actual conversation/expanded topics."
+        },
+        {
+          "id": "sn56.9 / sa412",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-137",
+          "scope": "Owner direct Pāli and T II109c22–110a03 competitive Dhamma/Vinaya disputes; Chinese abbreviated, full positive replacement not preserved."
+        },
+        {
+          "id": "sn56.10 / sa411",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-137",
+          "scope": "Owner direct Pāli and T II109c07–22 ordinary monastic chatter redirected to truths; Chinese Buddha hears talk in collectedness. Not general prohibition of lay practical speech."
+        },
+        {
+          "id": "sn56.41 / sa407",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-137",
+          "scope": "Owner direct Pāli :1–6 and T II108c28–109a27 devā/asura story and rejection of world-speculation not conducive to awakening; positive thought toward truths, not ban on all recollection of other realms."
+        },
+        {
+          "id": "an10.69#1.1 / dn1#1.17.1 / dn2#52.1 / mn76#4.1 / pli-tv-bu-vb-pc85#1.1 / pli-tv-kd5#6.3.1",
+          "relationship": "shared formula",
+          "status": "bounded",
+          "evidence": "IP-137",
+          "scope": "G17 row5860 direct selected chatter list, distinct audiences/context and rule origin. AN10.69:4 ten constructive topics, not full parallel."
+        },
+        {
+          "id": "cnd23#161.1 / mnd14#128.1 / mil7.3.8#4.1 / mil7.3.5#4.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-137",
+          "scope": "Later mentions, Milinda selected excerpts owner read; no EBT independent witness or doctrinal authority."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "sn56.1",
+        "sn56.2",
+        "sn56.30",
+        "sn56.31",
+        "sn56.32"
+      ],
+      "notes": "Exact frozen objects checked including reverse SĀ435. G17 direct selected source checks; IP-24 and IP-28 earlier full Pāli SN56.1 and SN56.30. No chronology imposed.",
+      "endpoints": [
+        {
+          "id": "sn56.1 / sa429",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-137",
+          "scope": "IP-24 full Pāli and direct Chinese T II112a25–b03 reused; collectedness for knowing truths, Chinese adds immeasurable samādhi/focus/right mindfulness; proper purpose not exclusive technique."
+        },
+        {
+          "id": "sn56.2 / sa428",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-137",
+          "scope": "G17 Pāli and T II112a18–25 seclusion to know as it is, Chinese diligent dhyāna/contemplation, right effort, inward stillness."
+        },
+        {
+          "id": "sn56.30",
+          "relationship": "seed; later mention only",
+          "status": "reviewed",
+          "evidence": "IP-137",
+          "scope": "IP-28 full Pāli already read, mutual entailment of seeing truths, no precise time scale or identity of tasks."
+        },
+        {
+          "id": "sn56.31 / sa404",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-137",
+          "scope": "G17 handful of leaves, T II108a24–b13 selected liberating teaching, four truths in Chinese conclusion."
+        },
+        {
+          "id": "sn56.32 / sa397",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-137",
+          "scope": "G17 SN56.32 penetration of all four to end suffering, receptacle of leaves; SĀ397 T II107a03–28 first three before fourth."
+        },
+        {
+          "id": "sa435",
+          "relationship": "resembling",
+          "status": "bounded",
+          "evidence": "IP-137",
+          "scope": "G17 T II112c21–113a12 asks gradual/sudden, explicitly gradual/not sudden, first truth required for other three. Preserve order divergence with SĀ397, no micro-temporal mechanism."
+        },
+        {
+          "id": "an11.2#7.1 / sn22.5#1.1 / sn35.99#1.1",
+          "relationship": "shared formula",
+          "status": "bounded",
+          "evidence": "IP-137",
+          "scope": "Owner G17 row5905 and IP-24: collectedness leading to knowing conditional aggregates, sensory experience, truths in differing contexts; AN11.2 does not require intending knowledge when collected."
+        },
+        {
+          "id": "mil3.1.14#3.1 / ne14#8.1 / pe5#51.1 / mil7.6.5#1.1 / kv2.9#26.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-137",
+          "scope": "Later reception, selected excerpts read by G17, not independent early witnesses."
+        }
+      ]
     }
   ],
   "counts": {
-    "families": 40,
+    "families": 42,
     "endpoint_dispositions_including_seed_groups_aliases_and_exclusions": {
-      "reviewed": 180,
-      "bounded": 192,
+      "reviewed": 182,
+      "bounded": 203,
       "unavailable": 50,
-      "excluded": 46,
+      "excluded": 48,
       "pending": 0
     }
   },
@@ -3723,6 +3852,7 @@
     "SN22.56/SĀ41, SN12.43–44/SN35.106–107 and SN46.3/68 direct comparison and owner reuse IP-118–120; remaining edition access and wider families still open.",
     "SN22.33–34/SN35.101–102/138–139/SĀ269/274 and MN109/SN22.82/SĀ58/Up7.006 checked IP-121–122; Peking Q5595 thu95a3 edition uncollated. SF289 exact page fragment URLs and screenshot reattempt insufficient; no new plate findings.",
     "IP-128: 35 previously pending SHT/SF289 constituent entries now individually documented unavailable in current access environment (30 SHT, five exact BLSF printed pages), not reviewed; reopen only with restored image/PDF access or original edition supplied. Zero pending dispositions in scoped register does not exhaust later discovery, exact edition gaps or independent specialist collation.",
-    "IP-133–135: SF285 exact print gap closed by owner; SF268 alias digital §25 bounded, print still inaccessible; T6 context and city/RS20.1 owner G19 reused, Q5595 edition access open."
+    "IP-133–135: SF285 exact print gap closed by owner; SF268 alias digital §25 bounded, print still inaccessible; T6 context and city/RS20.1 owner G19 reused, Q5595 edition access open.",
+    "IP-137: G17 owner truth-oriented thought, speech, collectedness and gradual/non-gradual penetration; grouped exact body/formula and later mention dispositions. No new physical edition access."
   ]
 }
