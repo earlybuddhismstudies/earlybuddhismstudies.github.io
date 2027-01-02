@@ -1,0 +1,22 @@
+# CO-10 — bounded propagation draft: SF 59 and the two caravans
+
+Research handoffs: _maintainers/reviews/gross-to-subtle-sf59-simile-handoff-20270102.md (merged PR 148) and _maintainers/reviews/gross-to-subtle-rs5-review-20270102.md (merged PR 156). Editorial PR 169 remains separate and open when this batch was drafted. Use base a1c46e2df93c927cfc68da00bf28b8d991621894; reconcile with live main before eventual publication. No new source collation or claim of publication.
+
+## Targeted reader-page changes
+
+- texts/dn9.html: document the two published setting fragments of the same SF 59 item (Anālayo 2009 n. 62, and Hartmann/Wille 1992 p. 42 entry 179f/n. 82 at https://epub.ub.uni-muenchen.de/21376/1/21376.pdf#page=37); compare DN 9:4.7–5.1. Preserve the lack of full edition and clarify that Phur tsham 2026 edits Kevaṭṭa, not the identified Saindhavī Poṭṭhapāda discourse. The page's canonical Swedish scope remains complete. The original factory creation request, inputs and receipt are intentionally untouched under scripts/page-factory.md preservation/recovery policy.
+- ethical-purification-in-early-buddhism.html, ethical-purification-in-early-buddhism-research.html, texts/dhamma-path-guide.html: add the complementary DN 23 two-caravan motif, with exact DN 23:23.52 link, and distinguish relinquishing appropriation from dropping a still-needed ethical condition. Research edition includes the three Chinese loci and the T 45 rescue variant. No change to a thesis grade or claim that the simile directly teaches a meditative ladder.
+- ethical-purification-to-jhana.html: retain the existing accurate received SN 22.101/SĀ 263 and Senior 5 comparison, adding earlier CKM 237 lines 33–40 scope and the published quotation locator; same witness, not a new independent source. No claim that cultivation of jhāna is optional or automatic.
+
+All new reader text has English and Swedish strings. Existing partial Swedish locales remain partial. No source index update is staged in this draft; after core PR 169 integration, regenerate/check the DN 23 source-index entry on current main, retaining unrelated manually maintained records.
+
+## Checked relevant dependency contexts for next pass
+
+- study/jhana/index.html#gandhari-eight-groups and study/satipatthana/index.html#SAT-INDIC-20261228 already accurately identify the separate four-jhāna group and line 39 electronic edition evidence, without imposing chronological stages. The published quotation offers a useful additional access locator; add it without duplicating previous doctrinal claims or downgrading the prior direct passage review.
+- study/bojjhanga/index.html already explicitly notes Senior 5's separately listed four jhānas in coordinated training groups, not a numbered sequence. Proposed no doctrinal change after inspecting that paragraph.
+- rethinking-the-threefold-training.html already compares DĀ 17's eighth group with DN 29/MN 104 and previously checked Senior 5, and explicitly rejects the inference that shorter lists omit actual jhāna practice. Proposed no doctrinal change after inspecting that paragraph.
+- one-path-many-perspectives.html directly discusses SN 22.101/SĀ 263 as coordinated development with the common goal rather than one fixed method; integrate a compact link to the Senior 5 comparative source record in the next pass.
+- study/sanna/index.html distinguishes perception, appropriation and cultivation through SN 22.48, SN 22.7–8, SN 22.81, SN 22.5 and SN 22.101. Its statement about the seven Pāli groups is not an absolute cross-recensional claim; the new SF 59 setting fragment contains no new perception doctrine. Proposed no doctrinal change at the reviewed paragraph, subject to the source-specific dependency inventory.
+- Anattā, Upādāna, Vedanā, the Knowledge Map, Similes & Metaphors and other broader source-linked contexts require their own targeted dispositions. No bulk no-change marking; actual reviewed graph snapshots still required. Two distinct DN 23 motif entries and illustration work remain open.
+
+After draft upload, validate changed paths, reconcile fresh base, run the applicable full translation gate or verifiable CI, update search references, publish and verify exact main/public content. Append research-memory events only against exact verified revisions/blobs; record propagation snapshots only after obtaining the post-edit artifact. Do not mark the wider CO-10 study complete.
