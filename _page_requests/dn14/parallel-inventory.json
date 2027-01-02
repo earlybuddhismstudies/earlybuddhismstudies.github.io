@@ -2861,11 +2861,12 @@
     },
     {
       "id": "ckd510-niya-or8211-1388",
-      "status": "related-partial-verse-transcription-reviewed-in-comparative-publication",
-      "scope": "Niya wooden tablet, British Library Or.8211/1388. Hasuike 1997 pp859–858 comparative printed transcription visually read; groups 1,3,6 correspond to DN14:3.28.2–5, 3.28.10–15, 3.28.6–9. Damaged, disputed readings, different attribution. 1927 original edition and direct IDP/CKD images not obtained. Not a whole DN14 witness.",
-      "edition": "Hasuike 1997; Salomon 2023 pp305–313; Boyer/Rapson/Senart 1927 pp184–185 locator-only",
+      "status": "related-partial-verse-comparative-print-reviewed-first-edition-OCR-partly-checked",
+      "scope": "Niya wooden tablet, British Library Or.8211/1388. Hasuike 1997 pp859–858 comparative printed transcription visually read; groups 1,3,6 correspond to DN14:3.28.2–5, 3.28.10–15, 3.28.6–9. Damaged, disputed readings, different attribution. 1927 original edition and direct IDP/CKD images not obtained. Not a whole DN14 witness. Follow-up: partial first-edition p184 indexed OCR (combined 1929 print), item 510 Plate VII, N. xxiv. v. 1; p185 and plate not accessed. Direct Stein Serindia I p257 catalogue description crosschecked; direct CKD/IDP image unavailable. The earlier 'not obtained' statement refers to preceding review.",
+      "edition": "Hasuike 1997; Salomon 2023 pp305–313; Boyer/Rapson/Senart 1927 pp184–185 locator-only; 1929 combined print p184 index only; Stein Serindia I p257 directly checked catalogue",
       "source": "https://www.jstage.jst.go.jp/article/ibk1952/45/2/45_2_860/_pdf/-char/ja",
-      "pointer": "patna-gandhari-verse-review.json"
+      "pointer": "patna-gandhari-verse-review.json",
+      "followup": "chinese-seven-buddha-verse-review.md"
     },
     {
       "id": "frame22-gandhari-pratimoksa-uddana",
@@ -2874,6 +2875,58 @@
       "edition": "Salomon 2023, The Prātimokṣa Verses of the Seven Buddhas in a New Gandharan Manuscript, pp303–318, plate29",
       "source": "https://iriab.soka.ac.jp/content/pdf/bppb/Vol.%20XV.%20Noriyuki%20Kudo%2C%20%C5%9A%C4%81ntamati%E1%B8%A5%E2%80%93Manuscripts%20for%20Life%20%282023%29%20ISBN%20978-4-904234-21-1.pdf#page=339",
       "pointer": "patna-gandhari-verse-review.json"
+    },
+    {
+      "id": "ea48.2-seven-buddha-recitation",
+      "status": "related-verse-and-uposatha-narrative-original-checked",
+      "scope": "EĀ 48.2 T786c12–13, T787a01–03 and T787b01–02: Vipaśyin patience, Viśvabhū non-harm and concentration, Kāśyapa avoid evil/undertake good/purify mind; separate Uposatha narrative. Complete three stanza equivalents but not complete DN14. SC HTML and CBETA XML checked.",
+      "source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea48/ea48.2.html",
+      "source_blob": "2c1f36f7affa41c6260f11dc81e16e4fb1fc62d5",
+      "crosscheck": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T02/T02n0125.xml",
+      "crosscheck_blob": "9c3a47e4baf35b2f54023ec25b096b012a4bbe74",
+      "pointer": "chinese-seven-buddha-verse-review.md"
+    },
+    {
+      "id": "ea1.1-introduction-verse",
+      "status": "related-verse-in-collection-introduction-original-checked",
+      "scope": "T551a13–27, Ānanda recitation and introduction's explicit explanation of purity of conduct/mind, elimination of distortions, 37 factors; not independently attributed to historical Gotama, not full sutta parallel.",
+      "source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea1/ea1.1.html",
+      "source_blob": "16bf14db833cb909c2397d103ab40028ad71aaf1",
+      "crosscheck": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T02/T02n0125.xml",
+      "crosscheck_blob": "9c3a47e4baf35b2f54023ec25b096b012a4bbe74",
+      "pointer": "chinese-seven-buddha-verse-review.md"
+    },
+    {
+      "id": "t1442-seven-buddha-recitation",
+      "status": "related-verse-and-discipline-original-checked",
+      "scope": "T904b20–22 Vipaśyin, b26–29 Viśvabhū, c12–20 Śākyamuni. Additional first-12-years short recitation T628a03–13, stanza a06–07. Same Vinaya carrier, one source record, two loci. Mūlasarvāstivāda group; not complete discourse or independent school from T1443/T1454/T1455.",
+      "source": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T23/T23n1442.xml",
+      "source_blob": "ea4a672f2b9dc07178bc05bc8d2aafb36743da10",
+      "pointer": "chinese-seven-buddha-verse-review.md"
+    },
+    {
+      "id": "t1443-seven-buddha-recitation",
+      "status": "related-verse-and-discipline-original-checked",
+      "scope": "T1019c17–19 Vipaśyin, c23–26 Viśvabhū, T1020a09–17 Śākyamuni. Nuns' Vinaya context. Same Mūlasarvāstivāda group, not another full discourse or independent school.",
+      "source": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T23/T23n1443.xml",
+      "source_blob": "81ee7484f777601447b58df154bbe7af6d771999",
+      "pointer": "chinese-seven-buddha-verse-review.md"
+    },
+    {
+      "id": "t1454-seven-buddha-recitation",
+      "status": "related-verse-pratimoksa-original-checked",
+      "scope": "T507b27–29 Vipaśyin, c04–07 Viśvabhū, c19–27 Śākyamuni. Monks' rule-recitation. Same Mūlasarvāstivāda group, not another full discourse or independent school.",
+      "source": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T24/T24n1454.xml",
+      "source_blob": "8ce53ca295fb31bbbe8b37f494fa6ff0f0f07612",
+      "pointer": "chinese-seven-buddha-verse-review.md"
+    },
+    {
+      "id": "t1455-seven-buddha-recitation",
+      "status": "related-verse-pratimoksa-edition-variant-original-checked",
+      "scope": "T517a07–09 Vipaśyin, a13–16 Viśvabhū, a27–29 Kāśyapa in Taishō base. Notes 0517005/0517006 report Palace edition replacing Koṇāgamuni by Kāśyapa at a26 and omitting Kāśyapa attribution a29, so final grouping corresponds on those points to T1442/T1443/T1454. This is a carrier/edition variant, not another independent tradition. Physical prints not inspected.",
+      "source": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T24/T24n1455.xml",
+      "source_blob": "39e105603e96dff7b48db5fd590242da3840c335",
+      "pointer": "chinese-seven-buddha-verse-review.md"
     }
   ],
   "additional_witness_review_basis": {
@@ -2895,5 +2948,23 @@
     ]
   },
   "pali_anchor_review": "pali-anchor-review.json",
-  "tibetan_vinaya_upayika_review": "tibetan-vinaya-and-upayika-review.json"
+  "tibetan_vinaya_upayika_review": "tibetan-vinaya-and-upayika-review.json",
+  "chinese_seven_buddha_recitation_review": {
+    "scope": "Additional bounded source anchors beyond the frozen relation graph; no new whole-discourse recension and no increase in independent school count.",
+    "pointer": "chinese-seven-buddha-verse-review.md",
+    "source_pins": {
+      "sc_data": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "cbeta": "7a838f655fbcc8232caccf9c155857e658452779"
+    },
+    "sources": [
+      "ea48.2-seven-buddha-recitation",
+      "ea1.1-introduction-verse",
+      "t1442-seven-buddha-recitation",
+      "t1443-seven-buddha-recitation",
+      "t1454-seven-buddha-recitation",
+      "t1455-seven-buddha-recitation"
+    ],
+    "niya_followup": "Partial first-edition p184 OCR and original field catalogue, not letter or plate review.",
+    "edition_counterevidence": "T1455 base and Palace apparatus differ in assignment of avoidance-of-evil verse; EĀ 48.2 assigns to Kāśyapa; DN14 all three to Vipassī."
+  }
 }
