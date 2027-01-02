@@ -191,3 +191,7 @@ IP-142 four further BLSF III.1 fragments bounded via indexed edition transcripti
 
 ### #90 cross-study checkpoint 49
 IP-143 TT VIII G U6862a leaf C Vc p161 direct printed visual inspection: partial Sanskrit term for mindfulness establishments; full §38.20 four/cultivation wording not extant on fragment. Other bilingual leaves preserve ethical reflection and effort obstacles; not an exclusive definition or a full conditional chain. IP-144 other catalogue access gaps.
+
+
+### #90 cross-study checkpoint 50
+IP-146 recovered F Phug brag na338r6–338v6 printed passage (Alekseev2024 p39 table1): ten non-trainee qualities, purification of bodily formations, liberation of mind/wisdom, final sensory non-accumulation and cessation without reconnection; five object classes explicit, no complete twelve-link chain or satipaṭṭhāna definition. Later Mongolian PK/MK demonstrate transmission of the ending, not independent early authority. Supports coordinated release, not formula identity. IP-145 exact access dispositions, no pending endpoints within #90 scoped register.
