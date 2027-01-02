@@ -13,18 +13,18 @@
     "resembling": 169
   },
   "status_counts": {
-    "open": 446,
+    "open": 366,
     "full-received-bodies-reviewed": 94,
     "related-full-bodies-reviewed": 51,
-    "exact-connected-passages-reviewed": 203,
-    "abbreviated-connected-context-reviewed": 288,
-    "locator-mismatch-reviewed": 9,
+    "exact-connected-passages-reviewed": 262,
+    "abbreviated-connected-context-reviewed": 290,
+    "locator-mismatch-reviewed": 12,
     "reused-complete-ebs-review": 22,
-    "contrasting-connected-passage-reviewed": 7,
-    "related-embedded-narrative-reviewed": 9,
+    "contrasting-connected-passage-reviewed": 9,
+    "related-embedded-narrative-reviewed": 19,
     "edition-range-reviewed": 16,
     "fragment-body-reviewed": 8,
-    "related-verse-block-reviewed": 1
+    "related-verse-block-reviewed": 5
   },
   "seed_ids": [
     "an10.46",
@@ -3054,6 +3054,207 @@
         "uv28#uv28.1"
       ],
       "limits": "No new complete discourse totals, no photographic collation. Later verse carriers not elevated to independent early witnesses. UF10 original not accessed. All three whole-ID groups remain open."
+    },
+    "thirty_sixth_pass_fragment_editions": {
+      "date": "2027-01-02",
+      "scope": "DN14 and DN16: 80 direct connected relations and two additional original SHT printed fragment entries; exact anchors, variants and source-context boundaries",
+      "corpus": {
+        "archive": "primary-corpus-v1-fbeb9dd2b41e8c5fa748",
+        "pali_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+        "corpus_sha256": "582c49ef7398895282cc4578a9503bd76e3bd97bdd407822bc9d5e4505414039",
+        "witnesses_sha256": "a75dbd2a292487caf5b1097693c7fd18391042214fbc8e82c600add704f28119",
+        "verified": "Both SQLite checksums matched manifest; direct original segments, Vinaya and surrounding contexts consulted."
+      },
+      "sc_data_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "primary_source_checksums": [
+        {
+          "id": "sag",
+          "sha256": "07754dcc7a1682f9e0a4db65174f3236e9aa9fd68a495e7c4b3b7d3d7580cefe",
+          "path": "html_text/san/sutta/ybs/sag.html",
+          "method": "verified retrieval"
+        },
+        {
+          "id": "san-lo-mvu94",
+          "sha256": "03959c31fdcc4e4767c2e3fc9fce91f3da80101dcc1fdc65e8ec9e8490883eaf",
+          "path": "html_text/san/vinaya/san-lo-mvu/san-lo-mvu94.html",
+          "method": "verified retrieval"
+        },
+        {
+          "id": "san-mu-kd17",
+          "sha256": "ce351fe0d2e79af55683b9d152f657573a3750b48df9b65a45253ef9e5b94ee6",
+          "path": "html_text/san/vinaya/san-mu-kd/san-mu-kd17.html",
+          "method": "verified local"
+        },
+        {
+          "id": "uv-kg21",
+          "sha256": "4bc5c834e05671bcf8fdd243fd125c08a5b2714b1244f0fe4e7ee7f1ca4a5e57",
+          "path": "html_text/xct/sutta/uv-kg/uv-kg21.html",
+          "method": "verified retrieval"
+        },
+        {
+          "id": "uv21",
+          "sha256": "982b11e79df665c8dd2ebe32138e217ae4d76bd8a417e52667b4aaecf7f4f3a5",
+          "path": "html_text/san/sutta/uv/uv21.html",
+          "method": "verified local"
+        },
+        {
+          "id": "uvs21",
+          "sha256": "75d1c7a1af43f6692c89a083ebfad2c528878c372098f71ba270623b072f43a5",
+          "path": "html_text/san/sutta/uvs/uvs21.html",
+          "method": "verified local"
+        },
+        {
+          "id": "t212.22",
+          "sha256": "4159363d5247f7f90cbc8e297b0b449b00b7eea61656575b3ef16f606735edcc",
+          "path": "html_text/lzh/sutta/lzh-dhp/t212/t212.22.html",
+          "method": "verified retrieval"
+        },
+        {
+          "id": "t213.21",
+          "sha256": "4ba76caa95242481d4e1ec2200463adc4a92ed6d9df843eb19b3c6c478a591a7",
+          "path": "html_text/lzh/sutta/lzh-dhp/t213/t213.21.html",
+          "method": "verified retrieval"
+        },
+        {
+          "id": "uv17",
+          "sha256": "4c1c2243b6b8c50f7b7a4c5482532acfd52106bc75167199acdfeb84ef076639",
+          "path": "html_text/san/sutta/uv/uv17.html",
+          "method": "verified retrieval"
+        },
+        {
+          "id": "uvs17",
+          "sha256": "5f704ac3fc3dfccea04da4eba7e5efc97eccc555480d89db4ba9414a56fd1bb8",
+          "path": "html_text/san/sutta/uvs/uvs17.html",
+          "method": "verified retrieval"
+        },
+        {
+          "id": "uv-kg17",
+          "sha256": "2197da9272f094cbeb768cdec05309f3c940d6fd55b76938d2ebc9c6d711029b",
+          "path": "html_text/xct/sutta/uv-kg/uv-kg17.html",
+          "method": "verified retrieval"
+        },
+        {
+          "id": "t212.18",
+          "sha256": "a005dbe2a667e5895e83b727267768cbf77585b496ca4a1637fbb573a3e317be",
+          "path": "html_text/lzh/sutta/lzh-dhp/t212/t212.18.html",
+          "method": "verified retrieval"
+        },
+        {
+          "id": "t213.17",
+          "sha256": "c7e6798680d4f20c3c8f855771cfb77261c3b4179691028ea7089b1d7a710c28",
+          "path": "html_text/lzh/sutta/lzh-dhp/t213/t213.17.html",
+          "method": "verified retrieval"
+        },
+        {
+          "id": "uv26",
+          "sha256": "2bfe113cc75bbba738db4a39a13e1217e0a446b2daefac6787551bfbf721119a",
+          "path": "html_text/san/sutta/uv/uv26.html",
+          "method": "verified retrieval"
+        },
+        {
+          "id": "uv-kg26",
+          "sha256": "462c551fb9232b855733e21956082588f665cfba7eb5b404eebdb26cef88b96d",
+          "path": "html_text/xct/sutta/uv-kg/uv-kg26.html",
+          "method": "verified retrieval"
+        },
+        {
+          "id": "t212.27",
+          "sha256": "96834f903bb88d247f623aba84ff0f926f0b8caabc8ab83be9096ce88651255d",
+          "path": "html_text/lzh/sutta/lzh-dhp/t212/t212.27.html",
+          "method": "verified retrieval"
+        },
+        {
+          "id": "t213.26",
+          "sha256": "947b6f8cff58dbb475a717b4a10fe208105c5432d2ac3f36f9ef1a7df44b7cd0",
+          "path": "html_text/lzh/sutta/lzh-dhp/t213/t213.26.html",
+          "method": "verified retrieval"
+        },
+        {
+          "id": "uv28",
+          "sha256": "10db48ebb458215148f8584d938f650634bc71d75e8b6842a0a256f50a3311f9",
+          "path": "html_text/san/sutta/uv/uv28.html",
+          "method": "verified retrieval"
+        },
+        {
+          "id": "uv-kg28",
+          "sha256": "a4bf5b78d82f8646e60158b3daa716840e5f764923848c2640d419dcdf314e5e",
+          "path": "html_text/xct/sutta/uv-kg/uv-kg28.html",
+          "method": "verified retrieval"
+        },
+        {
+          "id": "t212.29",
+          "sha256": "48b9e179aa825a4bf04c9b62d1f00a8ab66cb731194aff463c31d0e9f30a199a",
+          "path": "html_text/lzh/sutta/lzh-dhp/t212/t212.29.html",
+          "method": "verified retrieval"
+        },
+        {
+          "id": "t213.28",
+          "sha256": "421f3bb56d6d8b3e0c1272a66176a0b112a49af3cc72fc6dbecef8932738a7a6",
+          "path": "html_text/lzh/sutta/lzh-dhp/t213/t213.28.html",
+          "method": "verified retrieval"
+        },
+        {
+          "id": "san-mu-bu-pm-gbm3",
+          "sha256": "7b3464056674f64d6ca838183c3ba27d2ed38a1cba5caaaf54f529cbc980a37f",
+          "path": "html_text/san/vinaya/san-mu-bu-pm-gbm3.html",
+          "method": "verified retrieval"
+        },
+        {
+          "id": "lzh-dg-kd21",
+          "sha256": "1e4f87bde9c8b507577a2b6db1d1b78c2e156784ecf9da09988b4d9eaa604841",
+          "path": "html_text/lzh/vinaya/lzh-dg-kd/lzh-dg-kd21.html",
+          "method": "verified retrieval"
+        },
+        {
+          "id": "sf36",
+          "sha256": "8dc9121f4b00bc3f777c54d195eb7192a6b6d7c3bc7c583248a44a0e6e814eeb",
+          "path": "html_text/san/sutta/sf/sf36.html",
+          "method": "verified local"
+        },
+        {
+          "id": "sf245",
+          "sha256": "55fb27d436dafa0b30873cd5adcf94c192a95d67536e5cbc5d14c2ece6b53589",
+          "path": "html_text/san/sutta/sf/sf245.html",
+          "method": "verified local"
+        }
+      ],
+      "additional_sources": [
+        {
+          "id": "da2",
+          "path": "html_text/lzh/sutta/da/da2.html",
+          "sha256": "cc8a7b468ce3cc1e66fca75e16c7834797bb0d2f330bee9ebbaa06b625b5d162"
+        },
+        {
+          "id": "ma36",
+          "path": "html_text/lzh/sutta/ma/ma36.html",
+          "sha256": "1ccec8b650bbbab69f7fe5de6a8ace884f0683ac375dfa306b59da52fd995e64"
+        },
+        {
+          "id": "ea19.1; ea42.5",
+          "repository": "cbeta-org/xml-p5",
+          "revision": "7a838f655fbcc8232caccf9c155857e658452779",
+          "path": "T/T02/T02n0125.xml",
+          "sha256": "844d1acba6bc73cd04ddbf09283f98d16c0ca18d8497821dc562b2013d087487",
+          "loci": "593a24–b23; 753c11–754a11"
+        }
+      ],
+      "sht_printed_pages": [
+        {
+          "volume": "IV",
+          "page": 207,
+          "sha256": "260cb17bf5b0c90b81aaa1cd8fb7ae942ccb38827ad60f12ba0b397aeb458e8d",
+          "url": "https://content.staatsbibliothek-berlin.de/dc/1879614596-0221/full/full/0/default.jpg"
+        },
+        {
+          "volume": "VI",
+          "page": 204,
+          "sha256": "c32f954fa16f211055f602e76a8c52939aa724d3cfaf7eae75e8b38e3e300a71",
+          "url": "https://content.staatsbibliothek-berlin.de/dc/1879631806-0222/full/full/0/default.jpg"
+        }
+      ],
+      "sht1": "Fukita 2003 critical printed edition pp.146–151, 173, 177–180: SHT399, SHT685, SHT2033 and Hoernle 149/Add.62 targeted passages checked in printed transcription, no photo reading. SHT768 V (side116), SHT603/593 and SHT604 identified as misattributed at p.180. SHT399 is also a base component; SHT652 and g3 in recension II. Remaining components open; catalogue enumeration is not independent witness count. Pass 35: Fukita list pp.172–181 consulted; SHT VIII p.169 reidentifies IV165.41 (A=V, B=R) at MAV6c.1–7d.1; VIII p.209 corrects VI1592 (Sg133), MAV11.25–30, recto Sanskrit, reverse Uyghur Brāhmī date formulae; not a second Uyghur canonical witness. SHT IX p.393 joins SHT399.3 with MAV Hs21/22 (6b.1–10); other fragments with number 399 belong to MPS. Full remaining catalogue components not yet directly compared. Pass 36: SHT IV p.207 (165.41 Aa–c/Ba–c) and VI p.204 (1592 V1–5, Sg133) original printed editions directly checked against VIII pp.169/209 and Fukita SF36 sc114–123 and sc324–329. The former retains only a handful of letters and the editor's corrected saptāhajātasya and paśyati divā, infancy narrative; the latter retains fragments including vaiśravaṇam, tathāgato vyupaśa-, pañca, kāmabh- and vihā-, associated with the pure-abode verses. Neither gives direct lay advice. V in the edition is Sanskrit, R is the other-language side; no reading of missing portions as preserved. Other catalogue components remain open.",
+      "supplementary": "Mūlasarvāstivāda Saṅghabhedavastu SC165–166 merchant gift + refuge (including prospective Sangha) and verses on giving, prosperity and effort with noble wisdom/insight leading to ending suffering. Pāli Kd1:4.2–5 merchants Tapussa and Bhallika take two refuges, gift for long-term welfare; no equivalent extended verse in that Pāli episode. Related Vinaya narrative of mixed development, not independent early proof or a quantitative tally. SC175–179 corrects linked SC155–157.",
+      "limits": "Three whole-ID groups remain open; T1536.9 remains unreviewed and later Abhidharma not an independent doctrinal basis. Three Śarīrārthagāthā verses are later verse carriers, not early source claims; Jātaka poem only. No new complete discourse totals (selected connected contexts counted); no photographic collation."
     }
   },
   "relations": [
@@ -3074,7 +3275,8 @@
           "an1.439#1.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: First mastery of perception of external forms, AN1.439:1.1–4 and DN16:3.24–25. The AN entry is one item, not the entire eightfold list. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -3093,7 +3295,8 @@
           "an10.176#1.1"
         ]
       ],
-      "status": "open"
+      "status": "contrasting-connected-passage-reviewed",
+      "note": "Pass 36: AN10.176:1.1–4 and DN16:4.13–14 share Pāvā, Cunda the smith’s son and mango grove; AN’s topic is purification, DN’s is the invitation/meal. Related setting, not equivalent whole teaching. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -4837,7 +5040,8 @@
           "an4.1#4.1-#5.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: AN4.1:4–5 and DN16:4.3.3–10 identical verses on virtue, concentration, wisdom, unsurpassed liberation, explicitly taught to monks. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -6275,7 +6479,8 @@
           "an4.76#2.1-#6.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: AN4.76:2–6 and DN16:6.5–6.6 invitation to raise doubts; AN repeats explicitly where DN uses abbreviation. Both speak of the least advanced of 500 monks as stream-enterer, not lay audience. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -7049,7 +7254,8 @@
           "an7.27"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 36: AN7.27:1–3 and DN16:1.10.2–12 seven perceptions leading to non-decline, both with received abbreviations; monks, not prescribed household routine. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -7068,7 +7274,8 @@
           "an7.66#15.1-#16.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: AN7.66:15–16 and DN16:4.3.3–10 same verse of the four qualities (sīla, samādhi, paññā, vimutti), in distinct narrative settings. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -7087,7 +7294,8 @@
           "an8.119#1.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 36: AN8.119:1.1–13 and DN16:3.24–32 eight masteries; AN explicitly frames them as development for understanding passion and abbreviates color items. Compare whole set, not a lay attainment. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -7346,7 +7554,8 @@
           "an8.66"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: AN8.66:1–9 and DN16:3.33.1–19 eight liberations; same sequence, both monastic interlocutors. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -7781,7 +7990,8 @@
           "da2#t0025b04-#t0025b06"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: DĀ2 T I25b04–07 and DN16:5.27.5–10 shared age at going forth and five decades; Chinese names morality, concentration, wisdom, seclusion/reflection; Pāli says fifty-plus years since going forth. Subhadda is an outside wanderer in this episode, not identified lay disciple. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -10351,7 +10561,8 @@
           "dn14#2.18.1-#2.22.1"
         ]
       ],
-      "status": "open"
+      "status": "contrasting-connected-passage-reviewed",
+      "note": "Pass 36: DN14:2.18–22’s investigation of dependent origination turns at reciprocal consciousness/name-and-form (2.19.4); SN12.4:11–13 continues to formations and ignorance. Same Vipaśyī awakening narrative and causal inquiry, differing sequence; no harmonization. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -10370,7 +10581,8 @@
           "dn14#3.1.1-#3.7.17"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 36: EĀ19.1 T II593a24–b23, complete short body, Buddha’s reluctance followed by Brahmā's appeal; lotus comparison uttered by Brahmā (b09–14), whereas DN14 has the Buddha's survey; mountain/opening verse spoken by Buddha in EĀ (b17–20), not Brahmā as in DN14. Shared readiness/compassion theme. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -10389,7 +10601,8 @@
           "dn14#3.1.1-#3.7.17"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 36: MN26:19–21 and DN14:3.1–7 hesitation, difficult dependent arising/cessation, Brahmā’s plea, lotus survey and acceptance; MN26 narrates Gotama's awakening to monks; DN14 narrates Vipassin. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -10408,7 +10621,8 @@
           "dn14#3.1.1-#3.7.17"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 36: MN85:43–45 and DN14:3.1–7 same teaching-decision narrative and substantially common verses; MN85 explicitly addresses Prince Bodhi (rājakumāra), DN14 addresses monks. The narrative is not itself a detailed lay meditation instruction. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -10427,7 +10641,8 @@
           "dn14#3.1.1-#3.7.17"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 36: Mahāvastu SC6–28 includes parallel profound Dhamma and teaching reluctance, multiple versions of invitation, Śakra as additional actor, lotus simile and distinct classifications of beings (SC24), plus shared invitation/reply verses. Composite carrier; no independent early whole-discourse inference. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -10446,7 +10661,8 @@
           "dn14#3.1.1-#3.7.17"
         ]
       ],
-      "status": "open"
+      "status": "locator-mismatch-reviewed",
+      "note": "Pass 36: Indexed SC155–157 describes awakening knowledges, Māra’s defeat and reports of awakening, not teaching decision. Correct nearby teaching-decision SC175–179 (and invitation verse SC162), directly read; Sanskrit versions of reluctance/lotus/reply differ (SC178 asks hearers to dispel doubt). Locator mismatch. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -10485,7 +10701,8 @@
           "dn14#3.2.2-#3.2.6"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: MN26:19.8–15 and DN14:3.2.2–9 difficulty of teaching against the stream to passion/delusion; same verse. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -10504,7 +10721,8 @@
           "dn14#3.2.2-#3.2.6"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: MN85:43.8–15 and DN14:3.2.2–9 same verse; MN85 told to prince. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -10523,7 +10741,8 @@
           "dn14#3.2.2-#3.2.6"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: Pāli Vinaya Kd1:5.3.2–9 and DN14:3.2.2–9 same reluctance verse; Gotama vs Vipassin. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -10542,7 +10761,8 @@
           "dn14#3.2.2-#3.2.6"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: SN6.1:2.1–3.4 and DN14:3.2.2–9 same reluctance verse. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -10921,7 +11141,8 @@
           "dn14#3.28.6"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 36: Śarīrārthagāthā 34 (Enomoto 1989), identical shared ethical verse pattern, svacittaparyavadamanam. Canonical verse carrier in later Yogācārabhūmi, not independent early historical witness or doctrinal authority. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -11120,7 +11341,8 @@
           "dn14#3.7.13"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: MN26:21.6–9, DN14:3.7.13–16 open doors to deathlessness, hearers urged to release/bring forth faith; same reply verse. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -11139,7 +11361,8 @@
           "dn14#3.7.13"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: MN85:45.6–9 and DN14:3.7.13–16 same reply verse, retold to Prince Bodhi. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -11158,7 +11381,8 @@
           "dn14#3.7.13"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: Vinaya Kd1:5.12.2–5 and DN14:3.7.13–16 same reply verse. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -11177,7 +11401,8 @@
           "dn14#3.7.13"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: Mahāvastu SC25 within SC24–26 has opening of doors to deathlessness, hearers' faith and variant last lines; composite Vinaya carrier, no new independent early claim. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -11196,7 +11421,8 @@
           "dn14#3.7.13"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: SN6.1:10.1–4 shares DN14:3.7.13–16 reply verse. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -11215,7 +11441,8 @@
           "dn14#3.7.2"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: Iti38:8.1ff, mountain summit/Dhamma tower simile as speaker’s general verse, compare DN14:3.7.2–7. Same motif/verse, no new lay addressee. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -11234,7 +11461,8 @@
           "dn14#3.7.2"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: MN26:20.14–19 and DN14:3.7.2–7 mountain/Dhamma palace simile, Brahmā’s verse. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -11253,7 +11481,8 @@
           "dn14#3.7.2"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: MN85:44.14–19 and DN14:3.7.2–7 same mountain/Dhamma palace simile, told to Prince Bodhi. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -11272,7 +11501,8 @@
           "dn14#3.7.2"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: Vinaya Kd1:5.7.6–11 and DN14:3.7.2–7 shared mountain verse. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -11311,7 +11541,8 @@
           "dn14#3.7.2"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: SN6.1:7.1–6 and DN14:3.7.2–7 shared mountain verse. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -11330,7 +11561,8 @@
           "dn14#3.7.2"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: T212 verse 22.19 T IV720b19–21, summit and viewing human settlements, Dhamma contemplation, grief and birth/death. Verse carrier only, explanatory commentary excluded. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -11349,7 +11581,8 @@
           "dn14#3.7.2"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: T213 verse 21.19 T IV788a01–02 summit and viewing villages, Dhamma inspection/simile; shorter than Pāli. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -11368,7 +11601,8 @@
           "dn14#3.7.2"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: Tibetan Uv21.18 vuv447, summit/Dhamma palace simile, birth/ageing, opens gates to deathlessness and removes doubt for those who wish to listen, expanded verse. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -11387,7 +11621,8 @@
           "dn14#3.7.2"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: Sanskrit Uv21.18 (Bernhard), summit/Dhamma palace, seeing grief and birth/ageing; verse collection not same narrative frame. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -11406,7 +11641,8 @@
           "dn14#3.7.2"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: Uv(S) 21.19 (Nakatani 281, fol.23v2) preserves fragmentary summit, people and palace wording; remainder missing. No reconstruction counted. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -11425,7 +11661,8 @@
           "dn14#3.7.8"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: MN26:20.20–23 and DN14:3.7.8–11 shared invitation to teach and people who will understand. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -11444,7 +11681,8 @@
           "dn14#3.7.8"
         ]
       ],
-      "status": "open"
+      "status": "locator-mismatch-reviewed",
+      "note": "Pass 36: MN85:44.18–19 finishes previous summit verse; shared invitation actually begins 44.20–23. Connected passage confirmed, precise anchor offset by two lines. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -11463,7 +11701,8 @@
           "dn14#3.7.8"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: Vinaya Kd1:5.7.12–15 and DN14:3.7.8–11 shared invitation verse. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -11482,7 +11721,8 @@
           "dn14#3.7.8"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: Mahāvastu SC13 repeats invitation to teach; variant pūrṇabharo, addressee Sugata. SC12–14 attribution to Mahābrahmā; SC11 another verse by Śakra. Composite Vinaya carrier. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -11501,7 +11741,8 @@
           "dn14#3.7.8"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: SN11.17:3.2–4.4, Brahmā instructs Sakka how to venerate tathāgatas using same invitation verse, distinct framing. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -11520,7 +11761,8 @@
           "dn14#3.7.8"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: SN6.1:8.1–4 and DN14:3.7.8–11 share invitation verse. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -11560,7 +11802,7 @@
         ]
       ],
       "status": "open",
-      "note": "Fukita 2003 critical printed edition pp.146–151, 173, 177–180: SHT399, SHT685, SHT2033 and Hoernle 149/Add.62 targeted passages checked in printed transcription, no photo reading. SHT768 V (side116), SHT603/593 and SHT604 identified as misattributed at p.180. SHT399 is also a base component; SHT652 and g3 in recension II. Remaining components open; catalogue enumeration is not independent witness count. Pass 35: Fukita list pp.172–181 consulted; SHT VIII p.169 reidentifies IV165.41 (A=V, B=R) at MAV6c.1–7d.1; VIII p.209 corrects VI1592 (Sg133), MAV11.25–30, recto Sanskrit, reverse Uyghur Brāhmī date formulae; not a second Uyghur canonical witness. SHT IX p.393 joins SHT399.3 with MAV Hs21/22 (6b.1–10); other fragments with number 399 belong to MPS. Full remaining catalogue components not yet directly compared."
+      "note": "Fukita 2003 critical printed edition pp.146–151, 173, 177–180: SHT399, SHT685, SHT2033 and Hoernle 149/Add.62 targeted passages checked in printed transcription, no photo reading. SHT768 V (side116), SHT603/593 and SHT604 identified as misattributed at p.180. SHT399 is also a base component; SHT652 and g3 in recension II. Remaining components open; catalogue enumeration is not independent witness count. Pass 35: Fukita list pp.172–181 consulted; SHT VIII p.169 reidentifies IV165.41 (A=V, B=R) at MAV6c.1–7d.1; VIII p.209 corrects VI1592 (Sg133), MAV11.25–30, recto Sanskrit, reverse Uyghur Brāhmī date formulae; not a second Uyghur canonical witness. SHT IX p.393 joins SHT399.3 with MAV Hs21/22 (6b.1–10); other fragments with number 399 belong to MPS. Full remaining catalogue components not yet directly compared. Pass 36: SHT IV p.207 (165.41 Aa–c/Ba–c) and VI p.204 (1592 V1–5, Sg133) original printed editions directly checked against VIII pp.169/209 and Fukita SF36 sc114–123 and sc324–329. The former retains only a handful of letters and the editor's corrected saptāhajātasya and paśyati divā, infancy narrative; the latter retains fragments including vaiśravaṇam, tathāgato vyupaśa-, pañca, kāmabh- and vihā-, associated with the pure-abode verses. Neither gives direct lay advice. V in the edition is Sanskrit, R is the other-language side; no reading of missing portions as preserved. Other catalogue components remain open."
     },
     {
       "type": "full",
@@ -11659,7 +11901,8 @@
           "dn15#35.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: DN15:35.1–19 and DN16:3.33.1–19 same eight liberations in discussion with Ānanda. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -11758,7 +12001,8 @@
           "dn16#1.34.3"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: T212 verse 18.6 T IV707b22–23, raft crossing and the wise crossing, imagery variant; commentary not used. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -11777,7 +12021,8 @@
           "dn16#1.34.3"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: T213 verse 17.7 T IV785c17–18, raft/crossing and the wise; compare DN16:1.34.3–6. Same motif, no lay-specific obligation. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -11816,7 +12061,8 @@
           "dn16#1.34.3"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: Tibetan Uv17.7 vuv355, crossing sea/river, building raft and wise crossing. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -11835,7 +12081,8 @@
           "dn16#1.34.3"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: Sanskrit Uv17.7 Bernhard, raft and crossing sea/river, variants in the wording; same comparison. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -11854,7 +12101,8 @@
           "dn16#1.34.3"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: Uv(S) 17.7 Nakatani 211 fol.19v4, fragment preserves ocean, pond, raft and wise crossing, gaps not filled. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -11913,7 +12161,8 @@
           "dn16#2.21.1-#2.25.1"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 36: SN47.9:1–4.1 and DN16:2.21–25.1 share Beluva rainy retreat, severe illness borne mindfully, concern for attendants and Saṅgha; SN47.9 continues through 6.7 and DN16 beyond this locator to refuge/self-reliance and satipaṭṭhāna. Monastic setting. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -11952,7 +12201,8 @@
           "dn16#2.3.3-#2.3.7"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: SN56.21:4.1–5.4 and DN16:2.3.3–10 four truths not seen, long wandering, uprooting craving for renewed becoming; same poem. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -11971,7 +12221,8 @@
           "dn16#3.1.1-#4.23.1"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 36: EĀ42.5 T II753c11–754a11 and DN16:3.13–20 (within broad locator), eight earthquake causes arranged differently; Chinese adds kings' warfare/famine and divine rebirth, lacks separate first teaching and relinquishment of life formation in this list. Monastic cosmological narrative, not practical household instruction. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -11990,7 +12241,8 @@
           "dn16#3.1.1-#4.23.1"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 36: MĀ36 T I477b23–478b12, directly read whole short body; list has three earthquake causes at 477c08–27 versus DN16:3.13–20 eight. Teaching to assemblies including householders at 478a09–18 matches DN16:3.21–23, MĀ names more celestial gatherings. Bounded embedded passages, not full DN16 parallel. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -12009,7 +12261,8 @@
           "dn16#3.10.4"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 36: Śarīrārthagāthā 28 shares verse of relinquishing formation of becoming and shell/egg simile; later Yogācārabhūmi verse carrier only. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -12048,7 +12301,8 @@
           "dn16#3.10.4"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: T212 verse 27.30 T IV735c03–04, relinquishment of becoming formation and breaking egg membrane; verse only, not commentary. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -12067,7 +12321,8 @@
           "dn16#3.10.4"
         ]
       ],
-      "status": "open"
+      "status": "locator-mismatch-reviewed",
+      "note": "Pass 36: T213 26.34 T IV791a26–27 is a different verse; corresponding egg/membrane verse is 26.35 at 791a28–29, directly verified. Locator offset. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -12106,7 +12361,8 @@
           "dn16#3.10.4"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: Tibetan Uv26.30 vuv578: abandonment of becoming formation, inwardly composed, egg-shell image. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -12125,7 +12381,8 @@
           "dn16#3.10.4"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: Sanskrit Uv26.30, abandonment of bhavasaṁskāra and shell/egg (kośam ivāṇḍasaṁbhavam) versus Pāli kavacamivattasambhavan; shared verse with imagery variation, avoid doctrinal inference beyond context. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -12144,7 +12401,8 @@
           "dn16#3.24.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: MN77:23.1–34 and DN16:3.24–32 shared eight masteries, including colour comparisons; MN77 narrated to wanderer Udāyī, not explicit lay attainment. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -12163,7 +12421,8 @@
           "dn16#3.33.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: DN33:3.1.168–184 and DN16:3.33.1–19 list eight liberations. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -12182,7 +12441,8 @@
           "dn16#3.33.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: DN34:2.1.190–207 and DN16:3.33.1–19 eight liberations as things to realize. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -12201,7 +12461,8 @@
           "dn16#3.33.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: MN77:22.1–18 and DN16:3.33.1–19 eight liberations, MN77 says many disciples develop them; audience not shown to be householders. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -12379,7 +12640,8 @@
           "dn16#4.43.2"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 36: Śarīrārthagāthā 33 (Enomoto 1989) shares giving, restraint, abandoning evil, nirvāṇa with destruction of afflictions; later canonical verse carrier not independent early proof. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -12398,7 +12660,8 @@
           "dn16#4.43.2"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: Mūlasarvāstivāda prātimokṣa SC305 verse 7: giving increases merit, restraint prevents accumulation of enmity, wholesome person abandons evil, exhaustion of afflictions is nirvāṇa. Monastic recitation; same Cunda verse in DN16. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -12417,7 +12680,8 @@
           "dn16#4.43.2"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: T212 verse 29.2 T IV741c14–15 giving, merit, no anger, goodness extinguishes evil, greed/anger/delusion without remainder; explanatory prose excluded. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -12436,7 +12700,8 @@
           "dn16#4.43.2"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: T213 verse 28.2 T IV792a20–21 same four clauses as T212. DN16 narrative venue is Cunda, Chinese anthology lacks that frame. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -12475,7 +12740,8 @@
           "dn16#4.43.2"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: Tibetan Uv28.2 vuv619: merit through giving, enemies not produced by restraint, wholesome practitioner abandons evil, exhaustion of afflictions and nirvāṇa. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -12494,7 +12760,8 @@
           "dn16#4.43.2"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: Sanskrit Uv28.2: merit increases through giving, enmity not made by restraint, abandoning evil and nirvāṇa from rāga-dveṣa-moha destruction. Same distinction as DN16:4.42–43; no claim generosity alone liberates. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -12533,7 +12800,8 @@
           "dn16#6.10.10"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: DN17:2.17.5–8 and DN16:6.10.10–13 same impermanence verse, Buddha vs Sakka as speaker, different narrative frame. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -12552,7 +12820,8 @@
           "dn16#6.10.10"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 36: Jātaka 95 received standalone four-line verse shares DN16:6.10.10–13 wording. No later Jātaka prose used or counted as early. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -12571,7 +12840,8 @@
           "dn16#6.10.10"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: SN1.11:5.1–6 includes 5.3–6 shared impermanence verse; deities in dialogue, distinct setting. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -12590,7 +12860,8 @@
           "dn16#6.10.10"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: SN15.20:8.1–4 and DN16:6.10.10–13 share impermanence verse after long saṁsāra/bones narrative, distinct setting. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -12609,7 +12880,8 @@
           "dn16#6.10.10"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: SN6.15:6.1–4 and DN16:6.10.10–13 same Sakka verse at parinibbāna. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -12628,7 +12900,8 @@
           "dn16#6.10.10"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: Theragāthā 20.1:20.1–4 (traditional verse 1168) shares impermanence verse; prior 19.1–4 refers to Sāriputta’s passing. Distinct context, not lay address. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -12647,7 +12920,8 @@
           "dn16#6.10.15-#6.10.19"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: SN6.15:10.1–11.4 and DN16:6.10.15–22 Anuruddha's verses on no breath, stable mind, endurance and lamp extinguishing, variant 10.4. No inference that meditative technique is household prescription. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -12666,7 +12940,8 @@
           "dn16#6.10.15-#6.10.19"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: Theragāthā 16.9:14.1–15.4 (traditional 905–906) Anuruddha's same verses with minor variants. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -12685,7 +12960,8 @@
           "dn16#6.10.24"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: SN6.15:8.1–4 and DN16:6.10.24–27 Ānanda’s verse on awe at passing. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -12704,7 +12980,8 @@
           "dn16#6.10.24"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: Theragāthā 17.3:33.1–4 (traditional 1049), same Ānanda verse, minor spacing differences. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -12723,7 +13000,8 @@
           "dn16#6.10.3"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 36: SN6.15:4.1–6 and DN16:6.10.3–8 Brahmā’s verse all beings lay down the body; same speaker/narrative. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -12742,7 +13020,8 @@
           "dn16#6.19.1-#6.20.1"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 36: Pāli Kd21:1.1.4–25 and DN16:6.19–20, Kassapa encounters wanderer with flower, grieving vs composed monks, Subhadda; Kd recollects Kassapa's consolation before Subhadda, DN16 after. Same embedded event, not advice to householders. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -12761,7 +13040,8 @@
           "dn16#6.19.1-#6.20.10"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 36: Dharmaguptaka Vinaya T1428 T XXII966b04–21 and DN16:6.19–20; wandering outsider identified as Nirgrantha, bereavement, objection to discipline uttered by 跋難陀釋子, distinct personal name from Pāli Subhadda. Shared narrative, no claim of identity or lay instruction. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
@@ -12780,7 +13060,8 @@
           "dn16#6.21.1-#6.21.11"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 36: Dharmaguptaka Vinaya T1428 T XXII966a24–b03 and DN16:6.21.1–11, Malla leaders' cremation attempt deferred by deities until Kassapa arrives; Chinese makes active extinguishing of fires explicit. Audience/ritual context, not a universal lay ethical rule. Bounded connected-locus assessment, not an additional whole-discourse witness."
     },
     {
       "type": "full",
