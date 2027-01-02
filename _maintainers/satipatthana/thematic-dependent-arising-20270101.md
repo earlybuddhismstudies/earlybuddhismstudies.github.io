@@ -135,3 +135,7 @@ T6 T I187c09–19 directly distinguishes right view (truths and ordinary kamma),
 
 ### #90 cross-study checkpoint 30
 AN4.14 cultivation = seven awakening factors; SĀ879 cultivation = four fields (with abbreviated alternatives), order and first endeavour differ. MN33:17–27 distinguishes eightfold route and four-field pasture; T123 T II546b23–28;547a14–19 also identifies crossing water with four truths. SĀ1249 and EĀ49.1 retain different pairings. Supports functional integration, not equivalence of lists or an exclusive twelve-link explanation. See IP-108–109.
+
+
+### #90 cross-study checkpoint 31
+SN45.8:9.2–5 defines right mindfulness as four fields; SĀ784 T II203a15–16 remembering without confusion, SĀ785 T II204a02–05 noble mindfulness associated with truth contemplation, T112 T II505b10 links it to increase of 37 qualities. SĀ785 applies truth contemplation to all eight noble factors; distinguish shared diagnostic orientation from identity of practice. SĀ1165 T II311b16–22 confirms guarding in ordinary activity, even palace, contrasted with unguarded solitude. SF69 monastic almsround related formula, not independent discourse. IP-111–112.

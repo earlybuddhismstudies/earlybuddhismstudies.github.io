@@ -2,7 +2,7 @@
   "schema_version": 1,
   "study": "one-path-many-perspectives",
   "issue": 90,
-  "scope": "Incremental endpoint disposition audit for twenty-eight explicitly bounded families or related-target subfamilies; not all project families. Exact frozen keys, both directions, body and sectional relations included; duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation.",
+  "scope": "Incremental endpoint disposition audit for thirty explicitly bounded families or related-target subfamilies; not all project families. Exact frozen keys, both directions, body and sectional relations included; duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation.",
   "parallel_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
   "primary_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
   "status_vocabulary": {
@@ -2982,7 +2982,7 @@
       "seeds": [
         "an4.14"
       ],
-      "notes": "Targeted body witness subset; 88 exact directed records, eight body rows. Other 80 sectional rows remain to inventory individually; not closure.",
+      "notes": "88 directed exact rows: 8 body, 72 formula (36 pairs), 8 later mentions (4 pairs). All accounted within received scope; common target list IP-107, replace self AN4.14 with MN107 and omit MN125.",
       "endpoints": [
         {
           "id": "an4.14",
@@ -3006,11 +3006,11 @@
           "scope": "EĀ² 11 original Chinese, four endeavours order and cultivation factors; difficult wording not harmonized"
         },
         {
-          "id": "sht 1445+1447",
+          "id": "sht-sutta47 / SHT V 1445+1447",
           "relationship": "Sanskrit related witness",
           "status": "bounded",
-          "evidence": "IP-108; Viriya owner",
-          "scope": "SHT V pp258–259, V1–R5 joined text; partial, no plates newly inspected"
+          "evidence": "IP-108; Viriya owner; IP-110",
+          "scope": "SHT V pp258–259, V1–R5 joined text; partial, no plates newly inspected; 2016 catalogue precisely confirms these two joined pieces only; not four fragments."
         },
         {
           "id": "CKM14 / GF10",
@@ -3019,21 +3019,33 @@
           "evidence": "IP-108; Viriya/Dhammavicaya owner",
           "scope": "BL Kharoṣṭhī 12+14 lines38–73, Allon 2001 pp124–125; lines64–73 partial cultivation, dharmavicaya65–66, no reconstructed abandoning or new manuscript photo"
         }
-      ]
+      ],
+      "sectional_mapping": {
+        "reference_family": "mn107",
+        "evidence": "IP-110",
+        "scope": "Formula target IDs match IP-107 except MN125 absent; include MN107:4.1 itself, exclude each seed's own anchor; MN33 and AN11.17 include each other's anchor. Reuse dispositions rather than counting repeated texts as new witnesses.",
+        "formula_pairs_per_seed": 36,
+        "excluded_later_mentions": [
+          "kv10.3#6.1",
+          "kv18.9#4.1",
+          "mnd14#100.1",
+          "mnd14#103.1"
+        ]
+      }
     },
     {
       "seeds": [
         "mn33",
         "an11.17"
       ],
-      "notes": "Targeted body/related subset; MN33 94 exact directed rows including ten body; AN11.17 92 including twelve body; remaining sectional and other exact target IDs not closed.",
+      "notes": "MN33 94 (10 body, 72 formula, 12 later mentions); AN11.17 92 (12 body,72 formula,8 later mentions). Each 36 formula pairs mapped to common register IP-107, with self excluded and MN107 included, omit MN125. All exact IDs accounted for, including asymmetric negative/positive guard. Later carriers not independently read.",
       "endpoints": [
         {
           "id": "mn33 / an11.17",
           "relationship": "seed / related body",
-          "status": "bounded",
-          "evidence": "IP-109",
-          "scope": "MN33:17–27 positive and AN11.17 negative/positive guard; relevant Pāli passages directly read"
+          "status": "reviewed",
+          "evidence": "IP-109–110",
+          "scope": "Complete respective received Pāli texts, negative and positive sections; internal abbreviations retained. Related same-language repetitions, not independent traditions."
         },
         {
           "id": "sa1249",
@@ -3070,24 +3082,187 @@
           "evidence": "IP-109",
           "scope": "Later Mahāprajñāpāramitāśāstra carrier; metadata, no text reading claimed; not independent early discourse"
         }
+      ],
+      "sectional_mapping": {
+        "reference_family": "mn107",
+        "evidence": "IP-110",
+        "scope": "Formula target IDs match IP-107 except MN125 absent; include MN107:4.1 itself, exclude each seed's own anchor; MN33 and AN11.17 include each other's anchor. Reuse dispositions rather than counting repeated texts as new witnesses.",
+        "formula_pairs_per_seed": 36,
+        "excluded_later_mentions": [
+          "kv10.3#6.1",
+          "kv18.9#4.1",
+          "mnd14#100.1",
+          "mnd14#103.1",
+          "kv12.1#7.1 (MN33 only)",
+          "kv14.4#2.1 (MN33 only)"
+        ]
+      }
+    },
+    {
+      "seeds": [
+        "sn45.8",
+        "sn45.21"
+      ],
+      "notes": "10 directed exact body rows for each seed, overlapping mutual pair; both target sets accounted here. SĀ785 and Arv19 contextual corrections included without relabelling them as direct index hits. SN45 owner context audit reused, originals checked selectively/full as stated.",
+      "endpoints": [
+        {
+          "id": "sn45.8 / sn45.21",
+          "relationship": "seed / resembling",
+          "status": "reviewed",
+          "evidence": "IP-111",
+          "scope": "Full received Pāli from pinned root, including ellipses; SN45.8 defines four truths, four efforts, four fields, four jhānas; SN45.21 opposing lists only."
+        },
+        {
+          "id": "sa770",
+          "relationship": "resembling SN45.8 / full SN45.21",
+          "status": "reviewed",
+          "evidence": "IP-111",
+          "scope": "T II201a10–24 abandon wrong, cultivate right factors, repeated by abbreviation; no detailed analytical definitions."
+        },
+        {
+          "id": "sa784",
+          "relationship": "resembling SN45.8 / full SN45.21",
+          "status": "reviewed",
+          "evidence": "IP-86,111",
+          "scope": "T II203a02–19 complete original; moral right view, mindfulness remembering, collectedness stable unified mind; no four-field or jhāna enumeration here."
+        },
+        {
+          "id": "t112",
+          "relationship": "resembling SN45.8 / full SN45.21",
+          "status": "reviewed",
+          "evidence": "IP-111",
+          "scope": "CBETA T II504c29–505b13 complete original, two rounds; second explicitly links effort and mindfulness to 37 qualities, archaic wording; not all thirty-seven named separately."
+        },
+        {
+          "id": "arv7",
+          "relationship": "full SN45.8 / resembling SN45.21 (misidentified)",
+          "status": "excluded",
+          "evidence": "IP-111",
+          "scope": "Displayed Samtani §7 is 22 faculties, no path exposition. Not silent substitution."
+        },
+        {
+          "id": "arv19",
+          "relationship": "contextual corrective locus",
+          "status": "bounded",
+          "evidence": "IP-111",
+          "scope": "Direct Sanskrit §19 full received section, moral right view, distinct intention/action/effort/mindfulness, four dhyānas; compilation chronological status uncertain; no early-date inference."
+        },
+        {
+          "id": "sa785",
+          "relationship": "contextual (MN117 owner)",
+          "status": "reviewed",
+          "evidence": "IP-86,111",
+          "scope": "T II203a20–204a15, right view and all remaining noble factors explicitly associated with contemplation of four truths. Earlier owner original verified; #90 direct reread."
+        }
       ]
+    },
+    {
+      "seeds": [
+        "sn35.127",
+        "sn35.240"
+      ],
+      "notes": "92 exact directed rows SN35.127 (4 body + 80 formula +8 later mentions); 94 SN35.240 (2 body+80 formula+8 later mentions+2 direct verse+2 later verse mention). All exact targets accounted for within received-text scopes. Common formula set reuses IP-107, four wider ranges directly read IP-113.",
+      "endpoints": [
+        {
+          "id": "sn35.127 / sn35.240",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-107,112",
+          "scope": "Whole received Pāli previously read; contextual protection, king's ordinary-life report, turtle simile."
+        },
+        {
+          "id": "sa1165",
+          "relationship": "full SN35.127",
+          "status": "reviewed",
+          "evidence": "IP-112",
+          "scope": "T II311a04–b25 complete received original; three alternatives, failed perceptions, guarding and king's example."
+        },
+        {
+          "id": "sa1167",
+          "relationship": "full SN35.240",
+          "status": "reviewed",
+          "evidence": "IP-112",
+          "scope": "T II311c10–26 complete received original; turtle six limbs/six objects, guard in sense activity, Chinese verse variants."
+        },
+        {
+          "id": "sf69",
+          "relationship": "resembling SN35.127 / SĀ1165",
+          "status": "bounded",
+          "evidence": "IP-112",
+          "scope": "Hoernle1916 pp5–8, p6 reverse lines5–7 monastic regulations, OCR Sanskrit plus editor p8 translation; related almsround formula, not Pindola dialogue. Physical manuscript/printed image not independently inspected; OCR letter-level readings unverified."
+        },
+        {
+          "id": "an3.16#2.1-#4.1",
+          "relationship": "full section",
+          "status": "bounded",
+          "evidence": "IP-113",
+          "scope": "Direct frozen Pāli; 2.1–4.5 threefold guarding, moderation, wakefulness; towards destruction of taints"
+        },
+        {
+          "id": "an4.37#3.1-#5.1",
+          "relationship": "full section",
+          "status": "bounded",
+          "evidence": "IP-113",
+          "scope": "Direct frozen Pāli; 3.1–5.7 same sequence after conduct, near nibbāna"
+        },
+        {
+          "id": "mn39#8.1-#10.1",
+          "relationship": "full section",
+          "status": "bounded",
+          "evidence": "IP-113",
+          "scope": "Direct frozen Pāli; 8.1–10.10 three commitments; repeatedly not sufficient alone"
+        },
+        {
+          "id": "sn35.120#3.1-#5.1",
+          "relationship": "full section",
+          "status": "bounded",
+          "evidence": "IP-113",
+          "scope": "Direct frozen Pāli; 3.1–5.10 three factors followed by shared training commitment"
+        },
+        {
+          "id": "sn1.17#3.1",
+          "relationship": "full section",
+          "status": "bounded",
+          "evidence": "IP-113",
+          "scope": "Direct frozen Pāli; 1–3 whole received original; same concluding stanza as SN35.240:3.1–4; thoughts gathered in, unrelied, not harming, at peace; no identical whole narrative"
+        }
+      ],
+      "sectional_mapping": {
+        "reference_family": "mn107",
+        "evidence": "IP-110,113",
+        "scope": "Each seed: common formula pairs, remove self and MN125, include MN107; four additional range pairs below (same texts, expanded context). Four common later mention pairs excluded without collation; SN35.240 adds verse pair SN1.17:3.1 and later Milinda mention excluded.",
+        "formula_pairs_per_seed": 40,
+        "range_anchors": [
+          "an3.16#2.1-#4.1",
+          "an4.37#3.1-#5.1",
+          "mn39#8.1-#10.1",
+          "sn35.120#3.1-#5.1"
+        ],
+        "excluded_later_mentions": [
+          "kv10.3#6.1",
+          "kv18.9#4.1",
+          "mnd14#100.1",
+          "mnd14#103.1",
+          "mil7.2.6#7.1 (SN35.240 only)"
+        ]
+      }
     }
   ],
   "counts": {
-    "families": 28,
+    "families": 30,
     "endpoint_dispositions_including_seed_groups_aliases_and_exclusions": {
-      "reviewed": 132,
-      "bounded": 176,
+      "reviewed": 141,
+      "bounded": 182,
       "unavailable": 15,
-      "excluded": 42,
+      "excluded": 43,
       "pending": 36
     }
   },
   "next_scope": [
-    "MN107 sectional restraint formula 37 done within received scope; AN4.14, MN33/AN11.17 remaining exact body/section target IDs; DN16 AvS40 exact verse and remaining sectional spokes.",
+    "AN4.14/MN33/AN11.17/SN35.127/SN35.240 exact relation sets now mapped IP-107/110/113; DN16 AvS40 exact verse and remaining sectional spokes.",
     "DN16 remaining sectional edges beyond illness; SHT-sutta5 constituent editions, SF289 BLSF I pp78,94,104,132,137; exact SF268 and SF285 editions, SF54 and SF272 larger editions.",
     "SHT690b exact Tripāṭhī pp75,96–97 and other accessible physical plates/edition apparatus (bounded group disposition is not full collation); Eimer critical Tibetan edition exact pp260–301 not yet obtained",
-    "Remaining path-group and gradual-training families, including SN45.8/related exact targets, DN16 seven-group locus and recension-specific Sanskrit/Tibetan/Chinese inventory, MN107/MN70 and related source registers.",
+    "Remaining path-group and gradual-training families, DN16 seven-group locus and recension-specific Sanskrit/Tibetan/Chinese inventory; SN45.8/SN45.21 body sets accounted IP-111; wider target discovery remains.",
     "SF134 secondary training spokes (not breathing witness); wider manuscript/edition identity gaps"
   ]
 }
