@@ -2,7 +2,7 @@
   "schema_version": 1,
   "study": "one-path-many-perspectives",
   "issue": 90,
-  "scope": "Endpoint disposition audit for 55 explicitly bounded families or related-target subfamilies, including contextual Arthavistara inventory; not all project families. Exact frozen keys, both directions, body and sectional relations included where indexed; newly identified owner leads explicitly labeled. Duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation. Dispositions are not a count of independent recensions. All currently inventoried AvDh edition leads have dispositions; unread separate editions, wider target discovery and independent specialist collation are not exhausted.",
+  "scope": "Endpoint disposition audit for 59 explicitly bounded families or related-target subfamilies, including contextual Arthavistara inventory; not all project families. Exact frozen keys, both directions, body and sectional relations included where indexed; newly identified owner leads explicitly labeled. Duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation. Dispositions are not a count of independent recensions. All currently inventoried AvDh edition leads have dispositions; unread separate editions, wider target discovery and independent specialist collation are not exhausted.",
   "parallel_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
   "primary_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
   "status_vocabulary": {
@@ -2051,6 +2051,13 @@
           "status": "excluded",
           "evidence": "IP-100 frozen metadata",
           "scope": "Later Kathāvatthu citation; passage not inspected"
+        },
+        {
+          "id": "RS 5 / CKM 237 (fourth discourse)",
+          "relationship": "additional Gāndhārī counterpart SN22.101/SĀ263 (not in frozen index)",
+          "status": "bounded",
+          "evidence": "IP-169; SAT-INDIC-20261228 and CO10 owner",
+          "scope": "Electronic transcription lines33–35/38–40 directly reviewed by Satipaṭṭhāna concept owner; first four-jhāna expression partly reconstructed, repeated cadoṇa jaṇaṇa l39 unmarked; eight groups instead of Pāli/Chinese seven. Glass2007 p142 quoted by Anālayo pp150–151 n63 corroborates same witness, not new manuscript. Critical print/photographs not collated; no historical priority or eight sequential stages inferred."
         }
       ]
     },
@@ -5396,13 +5403,179 @@
           "scope": "Direct D4094 nyu77b.5–7, Esukhia pin174653137d62af481f53c6ae3dc842bf8629323e blob3f9e2cf8242fece0bb3649d167f54842cf84bc80 lines1219–1221 within catalogued 77b4–7 / Q thu123a3–7. Not-self of past/future/present, past equanimity, future non-delight, present disenchantment/dispassion. 77b.7 repeats form after naming other four; preserve wording. No explicit cessation clause in this closing formula or impermanence label; not emended. Published apparatus CO10 reports Q/N pa vs BCDG par mi; Q print not directly read. Earlier CO10 direct reading reused and focal electronic original reread."
         }
       ]
+    },
+    {
+      "seeds": [
+        "sn12.33",
+        "sa356"
+      ],
+      "notes": "Exact frozen row1572. SN12 owner whole received readings and Knowledge Map direct assessment reused. Structural fourfold analysis, not 44 successive stages.",
+      "endpoints": [
+        {
+          "id": "sn12.33",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-169; SN12 owner register f87949ae9bdd387eb0a6be98e66935cd64a7baa3; earlier IP-13/27",
+          "scope": "Pāli blob ae6fa7a0ab12281b88068740b54e646ee92d0a0f, 66 segments; §§2–14, four knowledge aspects for each of eleven factors, eightfold path, direct knowledge and inference, trainee designation. No separate ignorance object."
+        },
+        {
+          "id": "sa356",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-169; SN12 owner register f87949ae9bdd387eb0a6be98e66935cd64a7baa3; earlier IP-13/27",
+          "scope": "Chinese blob9fbd1e5f1cae108338a1161184efcb610721b604 T II99c20–25 direct whole received, 44 kinds of knowledge, concise list eleven factors, no explicit path enumeration, direct/inferential distinction or trainee conclusion."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "sn12.41",
+        "an10.92",
+        "an9.27",
+        "sn55.28",
+        "sa846"
+      ],
+      "notes": "Exact row5892, plus related SĀ845 abbreviation and row6329 separately contextual; SĀ844 neighboring confidence account. Do not equate omission with rejection of understanding.",
+      "endpoints": [
+        {
+          "id": "sn12.41",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-169; SN12 owner register f87949ae9bdd387eb0a6be98e66935cd64a7baa3; earlier IP-13/27",
+          "scope": "Pāli blob a6ed5a2ffca5ba4117b57b2a92c98565dfa9c177, 37 segments; five calmed fears/hostilities, four stream-entry qualities, noble method known through conditional arising/cessation; householder audience."
+        },
+        {
+          "id": "an10.92",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-169; SN12 owner register f87949ae9bdd387eb0a6be98e66935cd64a7baa3; earlier IP-13/27",
+          "scope": "Pāli blob fa322d3a045419f7e4d1b7f00b676d25d8d0467f; same five fears, four qualities, noble method, explicit reflection paṭisañcikkhati and full arising chain."
+        },
+        {
+          "id": "an9.27",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-169; SN12 owner register f87949ae9bdd387eb0a6be98e66935cd64a7baa3; earlier IP-13/27",
+          "scope": "Pāli blob2b1c69036a3cff8bb77af71d679aba3553a54667; five fears and four qualities with stream-entry declaration, omits separate conditionality exposition."
+        },
+        {
+          "id": "sn55.28",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-169; SN12 owner register f87949ae9bdd387eb0a6be98e66935cd64a7baa3; earlier IP-13/27",
+          "scope": "Pāli blobdae21eb30cda78099f9c6140652693430e54d3a1; abbreviated Pāli retains noble method."
+        },
+        {
+          "id": "sa846",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-169; SN12 owner register f87949ae9bdd387eb0a6be98e66935cd64a7baa3; earlier IP-13/27",
+          "scope": "Chinese blob565909fe82b02f6d61babae8a8a6670725809bb9; T II216a19–26, abbreviated by reference to SĀ845; successive variants explicitly specify noble eightfold path and twelve-link arising. Cessation not written out."
+        },
+        {
+          "id": "sa845",
+          "relationship": "contextual abbreviation base; row6329",
+          "status": "reviewed",
+          "evidence": "IP-169; SN12 owner register f87949ae9bdd387eb0a6be98e66935cd64a7baa3; earlier IP-13/27",
+          "scope": "Chinese blob45cc889f3c49267cd1fa6d09e6ec997573a2cc8f, T II216a09–11; five fears, three confidence qualities and four truths as knowing/seeing, not same wording as Pāli fourth quality."
+        },
+        {
+          "id": "an9.28#1.1",
+          "relationship": "row6329 sectional comparator",
+          "status": "bounded",
+          "evidence": "IP-169 direct pinned Pāli original",
+          "scope": "Direct complete received root fb264c741e49c2983259d3c60e6381a203877a64. 1.1–5.2 five fears and four stream-entry qualities, declaration; audience monks; no separate noble-method section. Catalogue link sectional; body consulted to avoid extrapolation."
+        },
+        {
+          "id": "sn55.29",
+          "relationship": "row6329 whole comparator",
+          "status": "reviewed",
+          "evidence": "IP-169 direct pinned Pāli original",
+          "scope": "Direct received root ea122c3ec81b6ecc1bc8cdb0ed5daaf44986f91d. 1.1–4 highly abbreviated, retains explicit noble method in declaration condition, no expanded chain in this received body."
+        },
+        {
+          "id": "sa844",
+          "relationship": "adjacent contextual comparison",
+          "status": "bounded",
+          "evidence": "IP-169; SN12 owner register f87949ae9bdd387eb0a6be98e66935cd64a7baa3; earlier IP-13/27",
+          "scope": "SN12 owner direct received Chinese blob7098c1eac239e4ed5d4fda628e7bad0de1861509; confidence in three jewels and noble virtues. No exact frozen SN12.41 relation."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "sn22.122–123",
+        "sa259",
+        "ea34.1"
+      ],
+      "notes": "Exact frozen row1728; EĀ34.1 and SHT IV30e owner identified outside this row. Bounded Sanskrit print includes editorial restorations and separate adjacent Sūtra260.",
+      "endpoints": [
+        {
+          "id": "sn22.122",
+          "relationship": "seed range member",
+          "status": "reviewed",
+          "evidence": "IP-169; IP-13; CO10 owner",
+          "scope": "IP-13 original received §§1–5; virtuous monk, eleven aspects, five grasping aggregates for continued cultivation, stages as possible fruit, arahant no further task, pleasant abiding/sati and comprehension."
+        },
+        {
+          "id": "sn22.123",
+          "relationship": "seed range member",
+          "status": "reviewed",
+          "evidence": "IP-169 direct pinned Pāli original",
+          "scope": "Direct received root c129b35d16b44badc58c0eb92e0b390f43a28234; learned monk replaces virtuous, §§2–3 abbreviated, §4.2 eleven aspects explicit; §4.3–4 no task for arahant, cultivation pleasant abiding/sati-sampajañña."
+        },
+        {
+          "id": "sa259",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-169 IP-13; CO10 printed fragment audit",
+          "scope": "IP-13 original T II65b05–c10; eight aspects, opening different, transition lacuna with CBETA insertion witnesses #wit6/7; affirmative 65c09–10 obtaining what not yet obtained and pleasant abiding, no apparatus negation; K/Q originals not independently collated."
+        },
+        {
+          "id": "ea34.1",
+          "relationship": "additional related witness",
+          "status": "reviewed",
+          "evidence": "IP-169 IP-13; CO10 owner",
+          "scope": "IP-13 direct relevant Chinese prose T II689c17–690a11; first result stream-entry path, further fruits, final arahant question dismissed, task complete."
+        },
+        {
+          "id": "SHT IV 30e",
+          "relationship": "additional Sanskrit fragment of Sūtra259",
+          "status": "bounded",
+          "evidence": "IP-169 CO10 source-context-audit#sht30e-printed-20270102",
+          "scope": "CO10 owner direct printed Sander/Waldschmidt1980 pp83–85, V1–R6; V2 only vedanā legible (n10), V4 reviser (n11), V5/V10 five grasping aggregates, V8/R3 characteristics, R2 damaged result, arhatā at R4 supplied (n19), R6 present-life pleasant abiding. R7 onward distinct Sūtra260. SBB p85 scan0099; original physical manuscript not collated."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "sn47.4",
+        "sa621"
+      ],
+      "notes": "Exact frozen row2105. Prior direct owner original assessment reused; no additional frozen matches for these seeds.",
+      "endpoints": [
+        {
+          "id": "sn47.4",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-169 earlier #90 original review",
+          "scope": "Earlier direct received §§2–4: four establishments for newly ordained, trainees and arahants, knowing as it is/full understanding/detachment, calm and collectedness."
+        },
+        {
+          "id": "sa621",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-169 earlier #90 original review",
+          "scope": "Earlier direct complete received original, new ordinands/trainees/arahants, calm and collectedness, purposes including separation; not exact Pāli purpose triad."
+        }
+      ]
     }
   ],
   "counts": {
-    "families": 55,
+    "families": 59,
     "endpoint_dispositions_including_seed_groups_aliases_and_exclusions": {
-      "reviewed": 242,
-      "bounded": 350,
+      "reviewed": 257,
+      "bounded": 354,
       "unavailable": 42,
       "excluded": 55,
       "pending": 0
@@ -5443,6 +5616,7 @@
     "IP-165: MN38/MĀ201/EĀ21.3/SHT-sutta48 whole/resembling family and exact 13 frozen body/formula/mention rows reconciled; IP-49/53 print, supplement and limited facsimile access already resolved, not new rereads. Eleven pinned Pāli roots consulted at selected sections; MN148/MN107 family crossreferences. 51 groups, 655 dispositions. No pending within inventory; later quotation leads not independent early parallels. Further exact edition access and final cross-study QA/live publication remain open.",
     "IP-166: Heidelberg IIIF manifest and explicit full JPEGs recovered (pp75,76,78,100–106); visual reading pp100–104 complete for relevant composite scope. Read individual transcription pp75/76/78 and remaining pp105–106 after executor returns, then independently assign SHT I616/617/692/693. No status change for four; 51 families/655 dispositions. Earlier bot-challenge access result superseded, not erased.",
     "IP-167: AN5.57 related family frozen rows 310/490 and bounded fifth-reflection/Tocharian contextual controls dispositioned (owner original reviews reused, not fresh manuscript collation). DN14/DĀ1 and AvDh cross-referenced without duplicate counts. 52 families, 664 dispositions (222 reviewed,347 bounded,40 unavailable,55 excluded). SHT edition source pages remain inaccessible through current executor/browser/web; no source status promotion.",
-    "IP-168: three aggregate families, frozen rows1072–1074/1727/1767–1768/1799/2383, 25 new dispositions (20 reviewed,3 bounded,2 unavailable). CO10 direct originals reused; D4094 Up9.001 electronic focal reread. SHT IV30a and Kha ii9a excerpts bounded, H150/69 and Zhang1996 original access gaps. Preserve Up9.001 not-self, temporal response variants, repeated form and no silent emendation. No independent manuscript collation. 55 families/689 dispositions; Tripāṭhī exact constituent review and live/visual QA remain open."
+    "IP-168: three aggregate families, frozen rows1072–1074/1727/1767–1768/1799/2383, 25 new dispositions (20 reviewed,3 bounded,2 unavailable). CO10 direct originals reused; D4094 Up9.001 electronic focal reread. SHT IV30a and Kha ii9a excerpts bounded, H150/69 and Zhang1996 original access gaps. Preserve Up9.001 not-self, temporal response variants, repeated form and no silent emendation. No independent manuscript collation. 55 families/689 dispositions; Tripāṭhī exact constituent review and live/visual QA remain open.",
+    "IP-169: four new groups and one existing-family Gāndhārī witness; 19 added dispositions (15 reviewed,4 bounded), 59 families/708 entries. Frozen rows1572/1728/2105/5892/6329 and earlier SN22.101 rows553/1720/6787. Reader-link reconciliation detects remaining contextual source IDs; not all are missing reviews, reconcile by documented owner and exact relation scope. Tripāṭhī originals still await working executor; publication and visual QA open."
   ]
 }
