@@ -13,18 +13,18 @@
     "resembling": 169
   },
   "status_counts": {
-    "exact-connected-passages-reviewed": 327,
-    "contrasting-connected-passage-reviewed": 29,
+    "exact-connected-passages-reviewed": 346,
+    "contrasting-connected-passage-reviewed": 30,
     "full-received-bodies-reviewed": 94,
     "related-full-bodies-reviewed": 51,
-    "abbreviated-connected-context-reviewed": 449,
-    "locator-mismatch-reviewed": 17,
+    "abbreviated-connected-context-reviewed": 452,
+    "locator-mismatch-reviewed": 19,
     "reused-complete-ebs-review": 22,
-    "related-embedded-narrative-reviewed": 25,
+    "related-embedded-narrative-reviewed": 47,
     "edition-range-reviewed": 18,
     "fragment-body-reviewed": 9,
-    "related-verse-block-reviewed": 38,
-    "open": 75
+    "related-verse-block-reviewed": 43,
+    "open": 23
   },
   "seed_ids": [
     "an10.46",
@@ -3753,6 +3753,155 @@
       "method": "Distinguish named citation, generic stock formula, compressed Pāli locus (only surviving abbreviated wording counted), contrasting or rejected view, overlapping verse or narrative, and actual locator mismatch. Kv/Vb/Pp were absent from the published EBS corpus; retrieved 23 supplementary pinned Pāli original files strictly to determine later citation relationships, not to infer the Buddha's teaching from Abhidhamma. Niddesa, Nettippakaraṇa, Peṭakopadesa, Paṭisambhidāmagga, Milindapañha, Buddhavaṁsa and Apadāna checked in checksum-matched corpus. DĀ21 and T21 directly rechecked from pinned source checksums. No new complete discourse totals.",
       "counterevidence": "MN78:5.1–3 outsider’s four rules do not constitute full perfection (8.2–11). 10.1–19 traces unwholesome conduct to greed/hatred/delusion and develops wholesome counterparts; 11.1–19 describes ethical conduct without being made of/defined by it. Same MĀ179 comparison already in EBS, no fresh Chinese full-text count. MN53:7.2 monastic Pātimokkha formula remains a limit on generalizing instruction to Sakyans. DN16:4.42–43 connects donor reassurance and giving/restraint/abandonment/extinction, not identity of giving and liberation.",
       "limits": "Only bounded relationships; no addition to complete early-body totals. SHT Sūtra 16 mention remains open, alongside 3 whole-ID and 71 resembling relations: still 75 open. Original Gāndhārī article/plates and additional Sanskrit fragment editions have not been obtained; not counted as reviewed. No comprehensive closure or external expert validation."
+    },
+    "fortieth_pass_fragment_editions": {
+      "date": "2027-01-02",
+      "scope": "52 resembling relationship dispositions; 23 remain open (three whole-ID, one mention and 19 resembling relations). No new received whole-discourse totals or new manuscript photographic readings.",
+      "corpus": {
+        "archive": "primary-corpus-v1-fbeb9dd2b41e8c5fa748",
+        "pali_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+        "corpus_sha256": "582c49ef7398895282cc4578a9503bd76e3bd97bdd407822bc9d5e4505414039",
+        "witnesses_sha256": "a75dbd2a292487caf5b1097693c7fd18391042214fbc8e82c600add704f28119",
+        "verified": "Both SQLite checksums matched; connected original Pāli segments directly consulted. Whole received body totals unchanged."
+      },
+      "pali_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "sc_data_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "cbeta_revision": "7a838f655fbcc8232caccf9c155857e658452779",
+      "primary_source_checksums": [
+        {
+          "id": "lal25",
+          "sha256": "5feb41955bdcb4c37ffe4c54680fa9daddf51e41d5635a420e42048987f7b346",
+          "path": "html_text/san/sutta/lal/lal25.html",
+          "method": "EBS archive checksum-matched original, bounded recheck"
+        },
+        {
+          "id": "da2",
+          "sha256": "cc8a7b468ce3cc1e66fca75e16c7834797bb0d2f330bee9ebbaa06b625b5d162",
+          "path": "html_text/lzh/sutta/da/da2.html",
+          "method": "EBS archive checksum-matched original, bounded recheck"
+        },
+        {
+          "id": "t5",
+          "sha256": "a491cbc66753b7ce527f93a7082358c8fc10373eb43c7e280edb43f57c52a3ba",
+          "path": "html_text/lzh/sutta/da-ot/t5.html",
+          "method": "EBS archive checksum-matched original, bounded recheck"
+        },
+        {
+          "id": "t6",
+          "sha256": "789fd5732337b86fe162c7c0da0ba37713efec7456053627696c78db69e51cf9",
+          "path": "html_text/lzh/sutta/da-ot/t6.html",
+          "method": "EBS archive checksum-matched original, bounded recheck"
+        },
+        {
+          "id": "t7",
+          "sha256": "876eb95a77b9f73f861480e01bdea9e94c252a5204dd1b3140bb98258415d4e6",
+          "path": "html_text/lzh/sutta/da-ot/t7.html",
+          "method": "EBS archive checksum-matched original, bounded recheck"
+        },
+        {
+          "id": "sa154",
+          "sha256": "bb1ba56fd20a96af79f8dc7b805d17ab17f0736cefd713eb8479e5f9e09509e4",
+          "path": "html_text/lzh/sutta/sa/sa101-200/sa154.html",
+          "method": "EBS archive checksum-matched original, bounded recheck"
+        },
+        {
+          "id": "sa155",
+          "sha256": "26e9a79711c17bcb8126db5c2279eb42f7f6f2a5d90fc2e38aab604c89e8e48a",
+          "path": "html_text/lzh/sutta/sa/sa101-200/sa155.html",
+          "method": "EBS archive checksum-matched original, bounded recheck"
+        },
+        {
+          "id": "sa156",
+          "sha256": "9a4b3853fb72c243bd6df8e2e15caf02510a8c9d144863a81a7dca867c7939e3",
+          "path": "html_text/lzh/sutta/sa/sa101-200/sa156.html",
+          "method": "EBS archive checksum-matched original, bounded recheck"
+        },
+        {
+          "id": "sa157",
+          "sha256": "cd2574127fea44f8acd70f7c65605066a01e20ea0512583ef03a2a6ca24137e2",
+          "path": "html_text/lzh/sutta/sa/sa101-200/sa157.html",
+          "method": "EBS archive checksum-matched original, bounded recheck"
+        },
+        {
+          "id": "sa158",
+          "sha256": "5274cd682e5d108b05e67879082cfa36a371fc1239ad3efafc90e584f6bcb72b",
+          "path": "html_text/lzh/sutta/sa/sa101-200/sa158.html",
+          "method": "EBS archive checksum-matched original, bounded recheck"
+        },
+        {
+          "id": "sa159",
+          "sha256": "5ef52a020f93d867afb42536006ffdc806984ee190099867ba722c762f5cda88",
+          "path": "html_text/lzh/sutta/sa/sa101-200/sa159.html",
+          "method": "EBS archive checksum-matched original, bounded recheck"
+        },
+        {
+          "id": "sa160",
+          "sha256": "e250251c82e14571796de965079faa73dcfa7e7cbbdceac259b91190a27edff5",
+          "path": "html_text/lzh/sutta/sa/sa101-200/sa160.html",
+          "method": "EBS archive checksum-matched original, bounded recheck"
+        },
+        {
+          "id": "sa161",
+          "sha256": "81507ef9b07b47aaa5ced62578172c276366b0afe743276bb1dafa91baaffaf4",
+          "path": "html_text/lzh/sutta/sa/sa101-200/sa161.html",
+          "method": "EBS archive checksum-matched original, bounded recheck"
+        },
+        {
+          "id": "sa162",
+          "sha256": "2c2ed2d4f4371543680a317886ea096858ccf0a6516dee13dc39c49b63ad275b",
+          "path": "html_text/lzh/sutta/sa/sa101-200/sa162.html",
+          "method": "EBS archive checksum-matched original, bounded recheck"
+        },
+        {
+          "id": "sa163",
+          "sha256": "3b54955a44c128542cc1d8483a3904bc2425ece6ca8ce0e5239c02b0465185a6",
+          "path": "html_text/lzh/sutta/sa/sa101-200/sa163.html",
+          "method": "EBS archive checksum-matched original, bounded recheck"
+        },
+        {
+          "id": "t1451",
+          "sha256": "2a26900fd9c4ab898761493a8dd73e36bf0f285ceb78878d0ca2396a35018257",
+          "path": "https://raw.githubusercontent.com/cbeta-org/xml-p5/7a838f655fbcc8232caccf9c155857e658452779/T/T24/T24n1451.xml",
+          "method": "Supplementary pinned CBETA original, bounded selected passages"
+        },
+        {
+          "id": "t1442",
+          "sha256": "34d2e332de023526bdbe4d36de34a978a31c3266e6033ab2708cd97d3893f506",
+          "path": "https://raw.githubusercontent.com/cbeta-org/xml-p5/7a838f655fbcc8232caccf9c155857e658452779/T/T23/T23n1442.xml",
+          "method": "Supplementary pinned CBETA original, bounded selected passages"
+        },
+        {
+          "id": "t1444",
+          "sha256": "01df6b5823e417c4738b98d2603f51ad7a94468776269feb0c9f7c44cce52340",
+          "path": "https://raw.githubusercontent.com/cbeta-org/xml-p5/7a838f655fbcc8232caccf9c155857e658452779/T/T23/T23n1444.xml",
+          "method": "Supplementary pinned CBETA original, bounded selected passages"
+        },
+        {
+          "id": "t1450",
+          "sha256": "89b8cdb22ae1629adf8a1e6b85d6a882c9320bbc9d59153a2049d325da6188f8",
+          "path": "https://raw.githubusercontent.com/cbeta-org/xml-p5/7a838f655fbcc8232caccf9c155857e658452779/T/T24/T24n1450.xml",
+          "method": "Supplementary pinned CBETA original, bounded selected passages"
+        },
+        {
+          "id": "t1509",
+          "sha256": "174410a6001e4bae0265d00c699ba52f063250d672776c0288cc28e318c3cd76",
+          "path": "https://raw.githubusercontent.com/cbeta-org/xml-p5/7a838f655fbcc8232caccf9c155857e658452779/T/T25/T25n1509.xml",
+          "method": "Supplementary pinned CBETA original, bounded selected passages"
+        },
+        {
+          "id": "t1521",
+          "sha256": "6473bab8b7865f7b6bba8eceb7ad38d784f70a4c2a95e736c7ae01eb737bed08",
+          "path": "https://raw.githubusercontent.com/cbeta-org/xml-p5/7a838f655fbcc8232caccf9c155857e658452779/T/T26/T26n1521.xml",
+          "method": "Supplementary pinned CBETA original, bounded selected passages"
+        }
+      ],
+      "reused": [
+        "_maintainers/jhana/parallel-inventory-20261227/review-batch-vinaya-royal-20261227.json (DN2/DN17 related Vinaya and Chinese narrative locators; direct original rechecks now)",
+        "_maintainers/jhana/parallel-inventory-20261227/review-dn14-20270102.md (distinguishing Buddha biographies and edition overlap)"
+      ],
+      "method": "Use checksum-matched Pāli segment contexts including grouped AN individual IDs, compare original Chinese line-boundaries of composite parinirvāṇa/royal-story narratives, inspect bounded sections of six supplementary pinned CBETA documents after locating missing source material in EBS. Later T1509/T1521 citations not early doctrinal authorities. Distinguish shared formulas and corrected locators, not an independent-witness count.",
+      "counterevidence": "T6 I 187a03–14 directly connects five household qualities to future welfare and nibbāna; compare AN8.54 and AN5.179, retaining variant and speaker context. MN14:4–14 and MN139:9 reject sensual dependence as final well-being while distinguishing non-sensual joy; AN8.54's prudent wealth management remains practical advice, not a goal of liberation. DN17 royal narrative emphasizes relinquishment; T1451.37's first-dhyāna wording differs from DN17 and must not be harmonized. T5 illness passage lacks the explicit four-observation formulation in T6, DĀ2 and T1451.36; no reconstruction. MN58's criteria for speech qualify later abridged Abhaya citations.",
+      "limits": "Remaining 23 register entries are Sanskrit/Turfan edition leads and UF10; no closure based on catalogue presence alone. Digital transcription GF20 is bounded; original publication and plates unavailable. Earlier true source limitations remain. No comprehensive manuscript collation or expert validation. No unaccessed texts treated as reviewed."
     }
   },
   "relations": [
@@ -23472,7 +23621,8 @@
           "an1.447-454"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 40: AN1.447–454:1.1 each and DN16:3.33.1–20: the eight liberation headings (forms, beautiful, four formless and cessation) match in order; AN abbreviated, no expanded practice imported. Different setting, no direct household attainment claim."
     },
     {
       "type": "resembling",
@@ -23531,7 +23681,8 @@
           "an2.6"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 40: AN2.6:1.3–2.3 contrasts delight in fettering things with disenchantment and abandoning greed, hatred and delusion. MN41:5–14 gives detailed household conduct and mental roots, with consequences through 44. Related teaching, not the same list or a full parallel."
     },
     {
       "type": "resembling",
@@ -23546,7 +23697,8 @@
           "dn16#6.1.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 40: AN3.125:2.1–6 teaches from direct knowledge, with grounds and efficacy; DN16:6.1.1–5 leaves the taught Dhamma and prescribed Vinaya as teacher. Different claims and occasions, complementary not duplicate evidence."
     },
     {
       "type": "resembling",
@@ -23881,7 +24033,8 @@
           "an6.63#8.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 40: AN6.63:8.1–13 and MN14:6.1–14.2 share five strands of sensual pleasure and call for understanding danger; AN gives designation/contact/cessation/path, MN addresses Mahānāma and details labour, worry over wealth, quarrels and conduct. Not a complete parallel."
     },
     {
       "type": "resembling",
@@ -23900,7 +24053,8 @@
           "an7.22-27"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 40: AN7.22–27 directly read as individual corpus IDs; DN16:1.1–1.10. AN7.22 parallels Vajjian political non-decline; 23–27 extend to monastic meetings, avoiding distraction, qualities, awakening factors and perceptions. Separate civic and monastic lists, not seven lists of domestic instructions."
     },
     {
       "type": "resembling",
@@ -24159,7 +24313,8 @@
           "da2#t0011a08-#t0021b08"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 40: DĀ2 T I 11a08–21b08 original pinned text directly checked in bounded range, journey from Ajātaśatru/Vajjis through final illness/approach to death. DĀ2 has an embedded royal story beginning at 21b08, not a second independent whole witness. DN16 corresponding sections; compare 15a27–b13, 17b29–18a22; no new full-body count."
     },
     {
       "type": "resembling",
@@ -24178,7 +24333,8 @@
           "da2#t0017b29-#t0018a23"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 40: DĀ2 T I 17b29–18a22 and DN16:4.1–11: four authorities (Buddha, community, several elders, one elder), test the report against teaching and discipline; Chinese 依經、依律、依法. Acceptance conditional on agreement, not merely prestige; translated formulation differs."
     },
     {
       "type": "resembling",
@@ -24197,7 +24353,8 @@
           "da2#t0021b08-#t0024b26"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 40: DĀ2 T I 21b08–24b25 directly inspected embedded Mahāsudarśana narrative, Ānanda objects to small city, past royal prosperity, cultivation, impermanence and final relinquishment. DN17 independent Pāli discourse; same story embedded, not a second standalone copy. DĀ2 23c18–28 four attainments and immeasurables corroborate previous EBS bounded review."
     },
     {
       "type": "resembling",
@@ -24216,7 +24373,8 @@
           "da2#t0024b26-#t0030a15"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 40: DĀ2 T I 24b26–30a14: Mallas and families invited to ask, final teaching, death, funeral, relic division. Resumes parinirvāṇa after embedded royal narrative; compare DN16:5–6. Differences in narrative detail and stūpa enumeration, not independent text."
     },
     {
       "type": "resembling",
@@ -24235,7 +24393,8 @@
           "da2"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 40: DĀ2 T I 15a27–b13: no claim to control Saṅgha, fully taught, old cart, 無想定 during illness, self/Dhamma as lamp/refuge, internal/external body, feeling, mind and dhammas with effort and recollection removing greed/distress. DN16:2.24–25 uses animitta cetosamādhi and corresponding four establishments; Chinese terminology not silently equated."
     },
     {
       "type": "resembling",
@@ -24290,7 +24449,8 @@
           "dn14#3.1.1-#3.7.17"
         ]
       ],
-      "status": "open"
+      "status": "locator-mismatch-reviewed",
+      "note": "Pass 40: Pinned Sanskrit Lalitavistara ch.25 received text has vns25.1–36, not a vns22–62 series. Actual vv25.22–36 (SC40ff) checked: Brahmā appeals to compassion, suffering beings, opportunity to teach; 25.36 resolve to turn wheel. DN14:3.1–7 teaches Vipaśyin and Brahmā request; later composite biography of Gotama, not independent early household teaching. The unavailable exact vns22–62 endpoint is a numbering mismatch, not alleged verses 37–62."
     },
     {
       "type": "resembling",
@@ -24341,7 +24501,8 @@
           "dn14#3.1.1-#3.7.17"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 40: DN14:3.1–7 reluctance/request/choice of first listeners; MN26:22–30 starts choice after request (21.9); Gotama seeks former teachers then five ascetics, who attain release. DN14:3.8.1 and MN26:22.1 share first-listener question beyond the supplied DN anchor. Distinct Buddha narratives; not whole parallel."
     },
     {
       "type": "resembling",
@@ -24356,7 +24517,8 @@
           "dn14#3.1.1-#3.7.17"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 40: MN85:43.1–45.9 matches DN14:3.4.4–3.7.17 on profound teaching, attachment, cessation, request and survey of faculties. MN85 is dialogue to a prince including Gotama's former quest and five ascetics; DN14 about Vipaśyin. Bounded narrative overlap, not full discourse or lay attainment report."
     },
     {
       "type": "resembling",
@@ -24371,7 +24533,8 @@
           "dn14#3.1.1-#3.7.17"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 40: MN85:46–54 follows request at 43–45, selecting former teachers and five ascetics; DN14:3.1–7 is earlier request, shared first-listener phrase at 3.8.1 just beyond anchor. Actual overlap qualified, not parallel of entire anchor or proof the first listeners were householders."
     },
     {
       "type": "resembling",
@@ -24390,7 +24553,8 @@
           "dn14#3.1.1-#3.7.17"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 40: Pāli Kd1:5.1–5.13 and DN14:3.1–7: 5.8.2–6 profound Dhamma, cessation; 5.11.1 survey differentiated faculties, lotus simile. Buddha biographies different, narrative formula direct. Compare prior EBS MN26/Vinaya dossiers."
     },
     {
       "type": "resembling",
@@ -24405,7 +24569,8 @@
           "dn14#3.1.1-#3.7.17"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 40: Kd1:6.1–6.17 (first listener search and teaching five) after Brahmā request at 5.8–13; DN14:3.8.1 shared question lies just beyond registered 3.7.17. Compare preceding request and subsequent different first listeners. Not exact full anchored parallel."
     },
     {
       "type": "resembling",
@@ -24933,7 +25098,8 @@
           "dn16#2.21.1-#2.25.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 40: CBETA T1451 juan36 T XXIV 387a19–b29 directly inspected: illness and signless samādhi (無相三昧), already taught four establishments through eightfold path, no concealed instruction, old cart, 自為洲渚自為歸依，法為洲渚法為歸依, and internal/external observation of body, feeling, mind and dhammas. Compare DN16:2.24–25. Specific monastic setting, not blanket lay obligation; bounded Vinaya passage."
     },
     {
       "type": "resembling",
@@ -24952,7 +25118,8 @@
           "dn16#2.21.1-#2.25.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 40: T5 T I 164c05–14 directly checked: serious illness, Ānanda asks Buddha to wait; instruction already in scriptures and discipline, practise them, Buddha's power treats illness and mind no longer attends to illness. The Dhamma-refuge/satipaṭṭhāna formula is not expressed in this exact unit as in DN16:2.25; variant, do not restore."
     },
     {
       "type": "resembling",
@@ -24971,7 +25138,8 @@
           "dn16#2.21.1-#2.25.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 40: T6 T I 180a12–b09 directly checked: illness, thought-free samādhi idiom (不念眾想之定), already taught all, old cart, lamp/refuge and four observations (body, pain/feeling, mind, dhamma). DN16:2.24–25; difference in phrasing and efficacy. No new complete witness."
     },
     {
       "type": "resembling",
@@ -25102,7 +25270,8 @@
           "dn16#3.33.1"
         ]
       ],
-      "status": "open"
+      "status": "locator-mismatch-reviewed",
+      "note": "Pass 40: DN16:3.33 eight liberations; MN137:25.1 introduces incomparable trainer, actual analogous eight directions/list at 26.5–27.17 (rūpī rūpāni passati etc.). Correct adjacent locator; different pedagogical metaphor and audience."
     },
     {
       "type": "resembling",
@@ -25213,7 +25382,8 @@
           "dn16#6.1.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 40: Kd21:1.9.1–1.11.1: Ānanda reports permission to abolish minor rules, debated and Mahākassapa proposes keeping all because lay people know monastic rules (1.9.22–29). DN16:6.1–3 deathbed provisions; 6.1.5 Dhamma-Vinaya teacher, 6.3 minor rules. Post-death reception, not a generalized lay precept."
     },
     {
       "type": "resembling",
@@ -25232,7 +25402,8 @@
           "dn16#6.10.24"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 40: DN16:6.10.24–27 and Ja547:155.1–4 share fear/awe refrain tadāsi yaṁ bhiṁsanakaṁ, tadāsi lomahaṁsanaṁ; the Jātaka applies it to great gift and earth trembling, DN16 to Buddha's parinibbāna. Different narrative settings; later narrative comparison only, not endorsement of giving people or independent early lay advice."
     },
     {
       "type": "resembling",
@@ -25251,7 +25422,8 @@
           "dn16#6.10.24"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 40: DN16:6.10.24–27 and Ja547:19.1–4 share fear/awe refrain tadāsi yaṁ bhiṁsanakaṁ, tadāsi lomahaṁsanaṁ; the Jātaka applies it to elephant gift and earth trembling, DN16 to Buddha's parinibbāna. Different narrative settings; later narrative comparison only, not endorsement of giving people or independent early lay advice."
     },
     {
       "type": "resembling",
@@ -25270,7 +25442,8 @@
           "dn16#6.10.24"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 40: DN16:6.10.24–27 and Ja547:472.1–4 share fear/awe refrain tadāsi yaṁ bhiṁsanakaṁ, tadāsi lomahaṁsanaṁ; the Jātaka applies it to gift of children and earth trembling, DN16 to Buddha's parinibbāna. Different narrative settings; later narrative comparison only, not endorsement of giving people or independent early lay advice."
     },
     {
       "type": "resembling",
@@ -25289,7 +25462,8 @@
           "dn16#6.10.24"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 40: DN16:6.10.24–27 and Ja547:635.1–4 share fear/awe refrain tadāsi yaṁ bhiṁsanakaṁ, tadāsi lomahaṁsanaṁ; the Jātaka applies it to giving away Maddī and earth trembling, DN16 to Buddha's parinibbāna. Different narrative settings; later narrative comparison only, not endorsement of giving people or independent early lay advice."
     },
     {
       "type": "resembling",
@@ -25424,7 +25598,8 @@
           "dn16"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 40: T5 T I 160b08–169c13 original bounded ranges directly inspected, Vajjian political opening, journey, illness 164c05–14, four audiences 169c08–13. Corresponds to part of DN16 received narrative, with differences in ordering. The embedded royal story is separately registered; these are not additional independent witnesses or full new texts."
     },
     {
       "type": "resembling",
@@ -25443,7 +25618,8 @@
           "dn16"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 40: T5 T I 171a26–175c22 original bounded ranges directly inspected, resumes Mallas/final questions and parinirvāṇa; final Maitreya and other expanded narrative details. Corresponds to part of DN16 received narrative, with differences in ordering. The embedded royal story is separately registered; these are not additional independent witnesses or full new texts."
     },
     {
       "type": "resembling",
@@ -25462,7 +25638,8 @@
           "dn16"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 40: T6 T I 176a05–185b13 original bounded ranges directly inspected, Vajjian opening, four classes 180b23–c05, illness/refuge 180a12–b09. Corresponds to part of DN16 received narrative, with differences in ordering. The embedded royal story is separately registered; these are not additional independent witnesses or full new texts."
     },
     {
       "type": "resembling",
@@ -25481,7 +25658,8 @@
           "dn16"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 40: T6 T I 186c16–191a19 original bounded ranges directly inspected, funeral directions, prince/families' five qualities 187a03–14, last teaching and council extension. Corresponds to part of DN16 received narrative, with differences in ordering. The embedded royal story is separately registered; these are not additional independent witnesses or full new texts."
     },
     {
       "type": "resembling",
@@ -25500,7 +25678,8 @@
           "dn16"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 40: T7 T I 191b05–200c21 original bounded ranges directly inspected, starts at Vesālī rather than Vajjian opening, last journey, Ānanda encouraged to maintain and practise all teaching 200c17–21. Corresponds to part of DN16 received narrative, with differences in ordering. The embedded royal story is separately registered; these are not additional independent witnesses or full new texts."
     },
     {
       "type": "resembling",
@@ -25515,7 +25694,8 @@
           "t7#t0203a21-#t0207c12"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 40: T7 T I 203a21–207c12 original bounded ranges directly inspected, resumes Mallas invitation, final teaching and relic distribution, three-basket council c11. Corresponds to part of DN16 received narrative, with differences in ordering. The embedded royal story is separately registered; these are not additional independent witnesses or full new texts."
     },
     {
       "type": "resembling",
@@ -25606,7 +25786,8 @@
           "dn17"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 40: T1451 juan37 T XXIV 393a02–394b07: king's prosperity, gift before personal use, after reflection withdrawal and (variant) 除去尋伺證入初禪 at 393c15–18, four immeasurables 394b01–07, Brahmā rebirth. DN17 parallel episode, embedded Vinaya witness; variant in first dhyāna formula preserved, not silently harmonized. CBETA pinned original rechecked, previous EBS bounded review reused."
     },
     {
       "type": "resembling",
@@ -25625,7 +25806,8 @@
           "dn17"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 40: T5 T I 169c13–171a26 directly inspected: royal prosperity followed by relinquishment and concentration on emptiness/signlessness at 171a23–25, no four numbered jhānas in corresponding bounded unit. DN17 related embedded narrative, not distinct standalone witness; boundaries include transitional words."
     },
     {
       "type": "resembling",
@@ -25644,7 +25826,8 @@
           "dn17"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 40: T6 T I 185b13–186c16 directly inspected: Mahāsudarśana as 大快見; reflection on aging/death, abandon attachment and greed/hatred/delusion at 186a13–18, first dhyāna in preceding EBS bounded review; former king and final birth narrative. DN17 related embedded narrative, not distinct standalone witness; boundaries include transitional words."
     },
     {
       "type": "resembling",
@@ -25663,7 +25846,8 @@
           "dn17"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 40: T7 T I 200c21–203a21 directly inspected: Mahāsudarśana, four abbreviated attainments and four immeasurables (202a16–22 in prior EBS review), then return to present. DN17 related embedded narrative, not distinct standalone witness; boundaries include transitional words."
     },
     {
       "type": "resembling",
@@ -25682,7 +25866,8 @@
           "dn18#10.6"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 40: DN18:10.6–9 (Janavasabha/Bimbisāra) and Thag16.9:24.1–4 (Anuruddha, verse numbering v915) share fourteen existences, recollection of past dwellings; same verse motif dissimilar speakers. Exact EBS Pāli segment number rather than absent vns anchor; no identical attainment claim."
     },
     {
       "type": "resembling",
@@ -25701,7 +25886,8 @@
           "dn2"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 40: SĀ154–163 T II 43c22–45a01: directly read all ten received abbreviated texts; no gift/kamma (154), determinism (155/157–159/163), annihilationism (156), generic question (160), seven bodies (161), denial of moral efficacy (162). Refrains omitted in received text, not restored; match rival doctrine blocks in DN2:16–32, not gradual monastic training. Clear contrast to MN41 household ethical efficacy."
     },
     {
       "type": "resembling",
@@ -25759,7 +25945,8 @@
           "dn2"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 40: T1442 juan13 T XXIII 692b24–c29, 695a14–b02: prince 実力子 seeking renunciation asks six masters about fruit of holy life, first teacher attributed no gift/kamma and annihilation doctrine. Compare DN2 rival-school reports; names/forms differ (DN2 assigns annihilationism to Ajita). Narrative not corresponding full monastic gradual path; earlier EBS review reused and rechecked from pinned CBETA."
     },
     {
       "type": "resembling",
@@ -25778,7 +25965,8 @@
           "dn2"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 40: T1444 juan1 T XXIII 1024c29–1026a10: Śāriputra/Maudgalyāyana before ordination question six teachers about fruit of holy life. First teacher no gift and annihilation; second determinism; later other doctrines, including past-kamma view. As in DN2, not endorsed by Buddha; assignment to named masters varies, no full numbered training at this locus. Pinned CBETA original."
     },
     {
       "type": "resembling",
@@ -25797,7 +25985,8 @@
           "dn2"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 40: T1450 juan10 T XXIV 147c06–15: after Buddha taught Ajātaśatru, king gains previously unrooted confidence and directs access for four assemblies; the reported teaching itself not reproduced at this locus. Related sequel, not evidence for omitted gradual training. Pinned CBETA original."
     },
     {
       "type": "resembling",
@@ -25892,7 +26081,8 @@
           "mn36"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 40: DN3 received 437 segments and MN36 360 corpus segments compared in earlier whole-body coverage and this round's connected context: Brahmin Ambaṭṭha's status/knowledge-conduct dispute vs Saccaka's body/mind and awakening narrative. Shared dialogue and knowledge/attainment formulas (DN3:2.2ff; MN36:32ff), no common episode; related teaching at formula level. No new complete body count."
     },
     {
       "type": "resembling",
@@ -25971,7 +26161,8 @@
           "dn4#6.1-#6.35"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 40: DN4:6.1–35 and MN95:9.1–25 share brahmins' argument that eminent Gautama should be visited, birth, renunciation, speech and teacher reputation; interlocutors Soṇadaṇḍa vs Caṅkī. This is a recurring reception narrative, not epistemic proof from reputation (MN95:13–20)."
     },
     {
       "type": "resembling",
@@ -25986,7 +26177,8 @@
           "mn36"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 40: DN4 compared with MN36: DN4:21.4–11 ethics/wisdom mutually purifying, 23ff gradual training; MN36:4ff body/mind development and awakening journey. Same broad cultivation topic and stock dialogue conventions but not same encounter, no new whole-body count."
     },
     {
       "type": "resembling",
@@ -26025,7 +26217,8 @@
           "dn5#7.1-#7.35"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 40: DN5:7.1–35 and MN95:9.1–25 contain almost identical praise of Buddha by interlocutors Kūṭadanta and Caṅkī; shared deference/reception formula. The praise does not establish truth; MN95 distinguishes faith from realization. Different discourse questions."
     },
     {
       "type": "resembling",
@@ -26064,7 +26257,8 @@
           "dn6"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 40: DN6:16.4–18.9 and DN7:2.1–5.1 directly compared: Jāliya and companion's body/life question, gradual training from ethics to jhāna and knowledge, refusing either extreme as appropriate statement for one who knows/sees; DN6 embeds substantially the same episode found in DN7. Not a second independent doctrinal argument or lay-specific attainment."
     },
     {
       "type": "resembling",
@@ -26203,7 +26397,8 @@
           "mn139#9.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 40: MN139:9.1–19 and MN14:6.1–14.2 share five strands and pleasure, with MN139:9.14–19 explicit renunciation/seclusion/jhāna pleasure to develop; MN14 addresses Mahānāma and 4–5 states even discernment does not prevent returning to sensuality without non-sensual joy or something more peaceful. Contexts and audience differ."
     },
     {
       "type": "resembling",
@@ -26222,7 +26417,8 @@
           "mn14#15.1"
         ]
       ],
-      "status": "open"
+      "status": "contrasting-connected-passage-reviewed",
+      "note": "Pass 40: MN14:15.1 opens another episode; actual 17.2–3 Nigaṇṭha Nāṭaputta reported as omniscient continuously; MN71:5.4–5 rejects that same allegation about Gotama, three knowledges given at 6–9. Correct offset; no claim to omniscience transferred."
     },
     {
       "type": "resembling",
@@ -26241,7 +26437,8 @@
           "mn14#6.1-#14.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 40: MN14:6.1–11 and SN36.19:6.1–7 share five strands (abbreviated in SN) and pleasure arising dependent on them; SN36.19 distinguishes higher happiness, including cessation; MN14:4–5 also explicitly non-sensual joy. Shared formula, different contexts."
     },
     {
       "type": "resembling",
@@ -26260,7 +26457,8 @@
           "mn14#6.1-#14.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 40: SN36.20:2.1 abbreviates five strands; MN14:6.1–11 gives expanded list, SN36.20:2.2–7 specifically distinguishes happiness from pleasant feeling in cessation. No silent reconstruction of abbreviation, no direct lay attainment in SN36.20."
     },
     {
       "type": "resembling",
@@ -26419,7 +26617,8 @@
           "mn16#26.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 40: MN16:26.1–27.3 and MN53:19.1–5 share chick/egg simile and phrase capable of awakening; prerequisites differ: MN16 four bases of accomplishment and exertion following elimination of obstacles, MN53 ethical conduct, restraint, moderation, wakefulness, seven good qualities, four jhānas. MN53 addresses Sakyans but monastic discipline at 7.2 limits generalization."
     },
     {
       "type": "resembling",
@@ -26498,7 +26697,8 @@
           "mn58"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 40: T1509 juan35 T XXV 321b10–25 quotes Abhaya prince and child analogy under analysis of four response modes, with compassionate corrective speech and later benefit. Compare MN58:6–9 actual truth/benefit/timing criterion; this later treatise excerpt is not an independent early discourse or blanket right to harsh speech. Pinned CBETA."
     },
     {
       "type": "resembling",
@@ -26517,7 +26717,8 @@
           "mn58"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "Pass 40: T1521 juan11 T XXVI 79b04–08 explicitly cites Abhaya prince discourse 無畏王子經, shortened benefit and nurse extracting object simile. Compare MN58:6–9; later commentary citation, not independent early body or full sixfold speech test. Pinned CBETA."
     },
     {
       "type": "resembling",
