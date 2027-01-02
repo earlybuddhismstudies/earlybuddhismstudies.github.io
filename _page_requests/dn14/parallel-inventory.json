@@ -399,6 +399,14 @@
       "prior_jhana_review": {
         "row": 41,
         "status": "unresolved-or-locator-only"
+      },
+      "current_review": {
+        "date": "2027-01-02",
+        "status": "earlier-edition-difference-reported-by-later-critical-edition",
+        "scope": "Fukita 2003 p132 n1 explicitly reports Waldschmidt tenfold cessation reconstruction versus his twelvefold restoration. Earlier whole edition itself remains not directly reviewed.",
+        "dossiers": [
+          "sanskrit-recensions-and-nonsht-review.md"
+        ]
       }
     },
     {
@@ -521,13 +529,14 @@
       "current_review": {
         "date": "2027-01-02",
         "status": "edited-primary-loci-comparison-ongoing",
-        "scope": "Main narrative compared at selected loci through §§280; physical constituent leaves, complete edition/apparatus examination and supplied readings remain open. Full 2003 print PDF retrieved; pp172–181 concordance OCR-screened and selected constituent SHT original editions directly checked. Full critical apparatus and recension distinctions still open.",
+        "scope": "Main narrative compared at selected loci through §§280; physical constituent leaves, complete edition/apparatus examination and supplied readings remain open. Full 2003 print PDF retrieved; pp172–181 concordance OCR-screened and selected constituent SHT original editions directly checked. Full critical apparatus and recension distinctions still open. All 48 printed Recension II line entries on ten apparatus pages directly checked, non-SHT serial 195–225 OCR screen and targeted direct visual checks. Tenfold reciprocal arising versus twelvefold cessation specifically reassessed; initial §9c.12 refrain explicitly tentative. Original plates and remaining Rec I apparatus still open.",
         "dossiers": [
           "research-review.md",
           "birth-and-childhood-review.md",
           "excursions-and-awakening-review.md",
           "dispersion-and-recitation-review.md",
-          "sanskrit-sht-edition-review.md"
+          "sanskrit-sht-edition-review.md",
+          "sanskrit-recensions-and-nonsht-review.md"
         ]
       }
     },
@@ -557,11 +566,12 @@
       "current_review": {
         "date": "2027-01-02",
         "status": "bounded-printed-edition-review-physical-and-critical-apparatus-open",
-        "scope": "SHT II pp40–56 official ALTO read, pp49–50 and 55 printed scans directly inspected; SHT I p312 and IV p67 directly inspected. Leaf index and fragment catalogue disposition saved; original plates, separate publications and physical joins not fully checked. I768 rejected; I687a distinct from I685.",
+        "scope": "SHT II pp40–56 official ALTO read, pp49–50 and 55 printed scans directly inspected; SHT I p312 and IV p67 directly inspected. Leaf index and fragment catalogue disposition saved; original plates, separate publications and physical joins not fully checked. I768 rejected; I687a distinct from I685. Rec II SHT652 subgroups checked in Fukita pp43–83, joins and distinct other-text fragments recorded.",
         "dossiers": [
           "research-review.md",
           "short-chinese-and-uyghur-review.md",
-          "sanskrit-sht-edition-review.md"
+          "sanskrit-sht-edition-review.md",
+          "sanskrit-recensions-and-nonsht-review.md"
         ]
       }
     },
@@ -2612,11 +2622,25 @@
       "status": "catalogue-cross-reference-identity-open",
       "scope": "IDP discovery metadata identifies Sogdian/Chinese, not positively Uyghur; direct record reopen blocked and image not inspected.",
       "edition": "Serindia catalogue no.0001; IDP discovery metadata"
+    },
+    {
+      "id": "uv32.82",
+      "status": "related-bounded-verse-original-checked",
+      "scope": "Fukita p168 note1 cites verse parallel to MAV 11.30. Pinned Bernhard HTML first line matches bearing discontent/delight, middle two lines lost, last fragment uprooting latent lust. No independent lodging/heedfulness wording. Not direct whole discourse.",
+      "edition": "Bernhard 1965 Uv32.82; Fukita 2003 pp168–169",
+      "source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/uv/uv32.html#uv32.82"
     }
   ],
   "additional_witness_review_basis": {
     "source": "https://iriab.soka.ac.jp/content/pdf/aririab/Vol.%20XXVIII%20%282025%29.pdf#page=249",
     "dossier": "short-chinese-and-uyghur-review.md",
     "note": "Additional leads independent of frozen SC adjacency counts; corpus identities and overlaps remain open, do not add them to verified independent recension count."
+  },
+  "sanskrit_constituent_review": {
+    "source": "https://www.ebharatisampat.in/pdfs/ebharati-pdf-1622615296MahavadanaSutra-Based-on-Manuscipts-Discovered-in-Turkestan-2007_compressed.pdf",
+    "dossier": "sanskrit-recensions-and-nonsht-review.md",
+    "structured_receipts": "sanskrit-recensions-and-nonsht-review.json",
+    "status": "bounded; 48 Recension II line entries checked, 16 non-SHT object groups screened, direct selected transcriptions; no count of new complete witnesses",
+    "not_added_to_frozen_counts": true
   }
 }

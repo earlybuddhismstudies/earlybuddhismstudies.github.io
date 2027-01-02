@@ -161,6 +161,10 @@ class Memory(unittest.TestCase):
             'sn321-light-dark-20270102',
             'jh-dn22-mn56-derge-sf286-20270102',
             'sn321-sangiti-countercheck-20270102',
+            'jh-dn21-mn100-auditory-emergence-20270102',
+            'mn135-suka-karmavibhanga-20270102',
+            'mn135-khotanese-kudo-20270102',
+            'mn135-nepal-schoyen-20270102',
         }
         historic = [r for line in path.read_text().splitlines()
                     if (r := json.loads(line))['id'] in expected]

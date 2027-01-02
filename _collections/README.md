@@ -138,3 +138,7 @@ Founder request, 28 December 2026. Extend **Early Buddhist Texts** with a chrono
 ## 2 January 2027 — Hierarchy and exceptional gaps
 
 [uddana-uttaragrantha-hierarchy-20270102.json](uddana-uttaragrantha-hierarchy-20270102.json) records twenty alternative-form paired electronic contexts, two extended gaps and mātṛkā transitions, with direct controls on D/Q folios. The post-ending statement that gtam gyi dngos po has no sdom summary verse is a counter-control for hypothetical lost lists. No new independent count or absolute historical dating is inferred.
+
+## 2 January 2027 — Numbered doors
+
+[uddana-uttaragrantha-numbered-doors-20270102.json](uddana-uttaragrantha-numbered-doors-20270102.json): independent roster of 86 Derge numbered closures, 83 ordinary local openings, three exceptional opening arrangements, and Q76b7 ordinal omission. Other Q closure candidates await print confirmation.

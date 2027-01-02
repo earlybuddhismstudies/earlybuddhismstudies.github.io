@@ -1,0 +1,17 @@
+# Recognizing the True Dhamma — editorial continuation, 2027-01-02
+
+## Verified in this pass
+- EBS pinned Pāli corpus (Bilara MS f77b67d6433076bbde3649d0a7c733ca8ed5b49c): normalized `saddhamm-` search returned 618 segments / 193 text groups (core 518 / 143; scope-review 100 / 50). Candidate screen only, not a 193-text doctrinal collation.
+- Direct AN 5.201, 6.40, 7.59, 5.250, 10.31, 10.61–62; MN 65:30–31 / MĀ 194 T I 749a09–23. Previous complete EĀ 49.7 and T 1425 Pācittiya 36 context reviews reused. SHT Sūtra 15 (SHT II 559) lacks independent edition review.
+- Complete EĀ² 23 (T II 879b03–17), EĀ 46.1 (T II 775c08–17), Sarvāstivāda Vinaya Ekottara 10b (T XXIII 373a04–07, 373b07–373c06), T 36 (T I 819c22–820b16), T 37 (820b24–821a12). Previously inspected MĀ 51–53 retained. Exact non-Pāli wording and source distinctions in [bilingual source audit](/study/source-context-audit.html#true-dhamma-rules-teachers-20270102). Indexed full/related/mention relations explicitly differentiated. T 36/37 are distinct received Chinese texts; their genealogical independence is not established.
+- Thematic opening summary expanded; request ID now extended-summary, final Connections section installed. All remain draft.
+- Added matching updates to research findings, Satipaṭṭhāna, Ethical Purification and the Dhamma Knowledge Map three existing support edges, Vinaya source chapter and the From Contemplation to Meditation Technique manuscript. Vinaya generator/live and broader publication verification remain pending. No grade promotion.
+
+## Illustration checked
+Canonical image `assets/lotus/themes/recognizing-the-true-dhamma.webp`, 540 × 360, SHA256 041cac2bbfeca844e12f0c3a99ffac35b0d0ccda8d22cfb1e8a6a075b5acbdde, Git blob 35855660d4106f70ebf165f0beb62642dcdeddb2, commit 2c0b213c596c0f9ba92c078274ef972cedc4027d. Generated using actual homepage lotus and approved Speech thematic vignette as style references. Symbolic repaired drum and manuscript bundle, not archaeological reconstruction. Final resized raster reviewed; central EBS alpha script on a one-image preview reported prepared, and both day and night composited variants visually inspected. Full article desktop/mobile reading preview and canonical alpha deployment still pending. No Buddha depiction.
+
+## Carry-forward editorial order
+1. Keep finite candidate inventory with exact lexical and parallel dispositions. Earlier fragment reviews are already in the source audit; do not repeat inaccessible source searches without a new access path. In particular SHT II 559, Hartmann 1991 SF49/54/58 original editions, Waldschmidt 1968 SF272, entire DĀG15/Kāmaṭhika, print apparatus of SF285, and character-level SHT fol. 180 collation remain limited; partial and related materials are already recorded separately. An exact-source-access gap is not a negative finding.
+2. Consolidate repeatedly superseded scope/limitations in request metadata. Turn long additive research sections into a coherent reader-facing synthesis with detailed evidence retained in source and coverage register; no loss of citations or uncertainty.
+3. Build Swedish reader edition on exact text-node policy, inspect full rendered preview and check source links. No approval or ready flag until actual desktop/mobile inspection, bilingual and required design gates.
+4. Trigger ordinary factory workflow, verify receipt, quality audits, actual Pages deployment, canonical EN/SV route, alpha variants and dependent study changes. No completed-goal claim until verified.
