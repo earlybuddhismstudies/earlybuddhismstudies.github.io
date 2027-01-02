@@ -122,3 +122,7 @@ Founder request, 28 December 2026. Extend **Early Buddhist Texts** with a chrono
 ## 2 January 2027 — Direct D/Q prose controls
 
 [uddana-uttaragrantha-peking-prose-20270102.json](uddana-uttaragrantha-peking-prose-20270102.json) records seven selected diagnostics on seven distinct D groups, 26 scans available and 22 targeted image inspections (not full diplomatic collation). Includes a received-edition answer variance, local omission, counterexamples and multiple recovered Q OCR omissions. The Speech in Early Buddhism dependency is flagged for legal-reception review only.
+
+## 2 January 2027 — Systematic explicit-question screen
+
+[uddana-uttaragrantha-peking-prose-screen-20270102.json](uddana-uttaragrantha-peking-prose-screen-20270102.json) records 130/192 eligible candidate groups, 1,574 approximate pairs, 1,086 recognizable answer incipits on both sides, two diagnostic candidates and five direct print checks. Replayed against existing EBS registers with identical results. 62 groups and unclassified or unmatched responses remain open; a class match is not a full-text match.
