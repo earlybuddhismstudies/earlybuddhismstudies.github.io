@@ -188,3 +188,32 @@ MN 64 edition handoff: the earlier EBS stage 3 audit reports direct SHT IX 2155 
 - [Detailed Householder source audit](../../_householder/reviews/16-source-audit-20270102.json), blob bc0e6863cd569deac6924685eacd8a489c5079c8 (PR #393; Q folios with images and hashes, SHT joined-leaf print review, Up1.005 identity distinction).
 
 65 families, 1304 family edges, 1287 unique directed catalogue triples and 66 manual records unchanged. Bounded comparisons, no additional independent witness count. Public deployment not claimed.
+
+## Checkpoint 13 — original Derge aggregate and seed passages
+
+Directly read the bounded received Derge e-text of D 4094, Esukhia 174653137d62af481f53c6ae3dc842bf8629323e: ju blob 482f4e9c6f3e725ea67425279f5c3f0e69b7660a, Up 1.009 lines 169–177 (12a.3–12b.3; quotation ends 12b.2), Up 1.024 lines 367–369 (24b.1–3), Up 3.012 lines 1693–1697 (107a.7–107b.3), Up 4.084 lines 3800–3828 (239a.2–240b.6); nyu blob 3f9e2cf8242fece0bb3649d167f54842cf84bc80, Up 6.019 lines 143–163 (10b.1–11b.5; quotation actually ends 11b.3), Up 7.006 lines 839–888 (54a.1–57a.2), Up 8.006 lines 1111–1113 (71a.1–3). Distinguish complete received embedded quotation from host references and adjacent quotations, not complete underlying recension. No independent print-image inspection. Compare SN 22.53–54, 22.82, 12.67 and 22.48 (Bilara f77b67d), MN 44:6, and SĀ 39–40, 55, 58 and 265 (SC legacy 9bb38e6); exact blob ledger in the crosswalk. The richer SĀ 39 and Tibetan seed test contrasts one condition missing at a time; the Pāli contrasts both absent with both present. The Tibetan seed image specifies appropriated consciousness and concludes with cessation of appropriation and no designation of destination; distinguish lexical and release formula variants. Up 7.006 explicitly ties clinging to desire and passion, conditions of designation, future desires and release from all five. No aggregate ladder established. Electronic variants: ju239b.1 lacks explicit past term for feeling; nyu11a.7 apparently positive growth followed by negative expansion, nyu56a.3–5 repeats bdag gi ma yin. No silent reconstruction.
+
+Edition limits: EBS already inspected the bounded quotations of de La Vallée Poussin 1913 pp. 574, 578–579 in Dhammadinnā 2014; the publisher's record DOI 10.1017/S0035869X00045135 identifies the Khadalik birch-bark fragment edition (pp. 569–580), but the full article requires access and its focal pages were not read here. SF 256 is a group-level record for Waldschmidt 1957a, pp. 372–401, related to several discourses; S 474 is SHT I 381, as documented in the EBS source audit for MN 9. The 1957a original print was previously checked at pp. 374, 379 and 381 only for scope; the Halle viewer and Heidelberg edition DOI 10.11588/diglit.34750 were inaccessible through the present route. No new focal SF 256 clause, Tripāṭhī apparatus, or Chung/Fukita 2020 text was obtained. Distinguish access gap from non-survival. D and Q print checks for the new Derge electronic readings and manuscript-level collation remain separate tasks.
+
+- sn22.53: Pinned Bilara f77b67d root/pli/ms/sutta/sn/sn22/sn22.53_root-pli-ms.json blob c4dddf4a5256c0e055c1d9cf2179eb89da42fb78.
+- sn22.82: Pinned Bilara f77b67d root/pli/ms/sutta/sn/sn22/sn22.82_root-pli-ms.json blob 64e9f125a610d89e71a450a2fefa965957acae1f.
+- sn12.67: Pinned Bilara f77b67d root/pli/ms/sutta/sn/sn12/sn12.67_root-pli-ms.json blob 7695f3b15963f9f41e97ed40d390e246df8fb68a.
+- sn22.95: Pinned Bilara f77b67d root/pli/ms/sutta/sn/sn22/sn22.95_root-pli-ms.json blob 9af4d08d42945bc3060a2732582dfa47ab2125fd.
+- sn22.54: Pinned Bilara f77b67d root/pli/ms/sutta/sn/sn22/sn22.54_root-pli-ms.json blob 6b755e3556d0dfbbd2b2bd84455357ba62d78128.
+- mn44: Pinned Bilara f77b67d root/pli/ms/sutta/mn/mn44_root-pli-ms.json blob dea57b5a0b0c7ec84037b692046bbfa12b22e480.
+- sa39: Pinned sc-data 9bb38e6 html_text/lzh/sutta/sa/sa1-100/sa39.html blob 3354ceb93d05ba95abb7ec9e0cc03f78c0a45d75.
+- sa58: Pinned sc-data 9bb38e6 html_text/lzh/sutta/sa/sa1-100/sa58.html blob b3c1d3721881abfc02ba62fb6109ed3e5cad47b6.
+- sa265: Pinned sc-data 9bb38e6 html_text/lzh/sutta/sa/sa201-300/sa265.html blob 7b227dc610fb755d4e62028e210cab909957cb56.
+- sa55: Pinned sc-data 9bb38e6 html_text/lzh/sutta/sa/sa1-100/sa55.html blob 1ffdc0c732bdf203754e7fc830a0523954cad813.
+- sa40: Pinned sc-data 9bb38e6 html_text/lzh/sutta/sa/sa1-100/sa40.html blob 7a85546f908b6594045ca0418ad352ed64fb1674.
+- sn22.48: Pinned Bilara f77b67d root/pli/ms/sutta/sn/sn22/sn22.48_root-pli-ms.json blob 67e29ae30cab698ce75daf817087c3c6edb5723e.
+
+- up1.009: Esukhia 174653137d62af481f53c6ae3dc842bf8629323e ju blob 482f4e9c6f3e725ea67425279f5c3f0e69b7660a lines 169–177.
+- up1.024: Esukhia 174653137d62af481f53c6ae3dc842bf8629323e ju blob 482f4e9c6f3e725ea67425279f5c3f0e69b7660a lines 367–369.
+- up3.012: Esukhia 174653137d62af481f53c6ae3dc842bf8629323e ju blob 482f4e9c6f3e725ea67425279f5c3f0e69b7660a lines 1693–1697.
+- up8.006: Esukhia 174653137d62af481f53c6ae3dc842bf8629323e nyu blob 3f9e2cf8242fece0bb3649d167f54842cf84bc80 lines 1111–1113.
+- up6.019: Esukhia 174653137d62af481f53c6ae3dc842bf8629323e nyu blob 3f9e2cf8242fece0bb3649d167f54842cf84bc80 lines 143–163.
+- up7.006: Esukhia 174653137d62af481f53c6ae3dc842bf8629323e nyu blob 3f9e2cf8242fece0bb3649d167f54842cf84bc80 lines 839–888.
+- up4.084: Esukhia 174653137d62af481f53c6ae3dc842bf8629323e ju blob 482f4e9c6f3e725ea67425279f5c3f0e69b7660a lines 3800–3828.
+
+65 families, 1304 family edges, 1287 unique catalogue triples and 66 manual records unchanged. All new reviews are existing witness entries. No publication claim.
