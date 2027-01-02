@@ -1,0 +1,3773 @@
+{
+  "date": "2027-01-02",
+  "study": "Self-making and the Path to Liberation",
+  "audit_basis": {
+    "ref": "597bb54e277efd85b5add44b79b06d2133974ba7",
+    "register_blob": "a0852118e54f719393633951bfb77134eb491634",
+    "method": "Deduplicate exact [from, relation, to] strings in each recorded family. Preserve family assignments and relationship classifications. This provides traceability to existing family-level source assessments; it does not claim each row is an independent witness or newly collated text."
+  },
+  "summary": {
+    "family_count": 39,
+    "family_assigned_rows": 314,
+    "unique_directed_triples": 310,
+    "counts_by_catalogue_type": {
+      "full": 180,
+      "mentions": 76,
+      "resembling": 54
+    },
+    "reciprocal_pairs": 153,
+    "unpaired_directed_rows": 4,
+    "unique_unoriented_triples": 157,
+    "zero_index_families": [
+      "sn35.30",
+      "an3.34",
+      "an3.112",
+      "an3.77"
+    ]
+  },
+  "duplicate_assignments": [
+    {
+      "relation": [
+        "an9.36#2.1-#9.1",
+        "full",
+        "mn52#4.1-#14.1"
+      ],
+      "family_records": [
+        "an9.36",
+        "mn52"
+      ]
+    },
+    {
+      "relation": [
+        "mn52#4.1-#14.1",
+        "full",
+        "an9.36#2.1-#9.1"
+      ],
+      "family_records": [
+        "an9.36",
+        "mn52"
+      ]
+    },
+    {
+      "relation": [
+        "mn109",
+        "full",
+        "sn22.82"
+      ],
+      "family_records": [
+        "sn22.82",
+        "mn109"
+      ]
+    },
+    {
+      "relation": [
+        "sn22.82",
+        "full",
+        "mn109"
+      ],
+      "family_records": [
+        "sn22.82",
+        "mn109"
+      ]
+    }
+  ],
+  "nonreciprocal_rows": [
+    [
+      "lzh-mi-bu-vb-pc38#t0054a07",
+      "resembling",
+      "mn22"
+    ],
+    [
+      "mn22",
+      "resembling",
+      "lzh-dg-bu-vb-pc68"
+    ],
+    [
+      "mn22",
+      "resembling",
+      "lzh-mg-bu-vb-pc46"
+    ],
+    [
+      "mn22",
+      "resembling",
+      "lzh-sarv-bu-vb-pc55"
+    ]
+  ],
+  "source_reuse_reconciliation": {
+    "family": "sn12.15",
+    "ids": [
+      "sn22.90",
+      "sa262"
+    ],
+    "prior_register": "_maintainers/samyutta/sn12-register.json",
+    "exact_blobs": [
+      "bf49cc2a6c9e803597b84ccd410576a0d0512e75",
+      "0bb1469c1bc3e75582cd1155272391f47dda2afb"
+    ],
+    "reason": "Family reviewed list omitted two already-covered resembling witnesses, although both were discussed in active thematic conditionality text and Anattā. Added explicit reuse reference. No new reading claimed."
+  },
+  "family_assessments": [
+    {
+      "family": "sn44.10",
+      "assigned_rows": 4,
+      "status": "bounded-direct-review; Peking focal edition check",
+      "reviewed_loci": [
+        "sn44.10",
+        "sa961",
+        "sa-2.195",
+        "Up 9.031 (D 4094 nyu 88b4–89a6)",
+        "Up 9.031, Peking Q 5595 thu 136a2–136b5 (focal scan review)"
+      ],
+      "reused": null,
+      "remaining": null
+    },
+    {
+      "family": "an4.159",
+      "assigned_rows": 2,
+      "status": "bounded-direct-review",
+      "reviewed_loci": [
+        "an4.159",
+        "sa564"
+      ],
+      "reused": null,
+      "remaining": null
+    },
+    {
+      "family": "an3.40",
+      "assigned_rows": 2,
+      "status": "bounded-direct-review",
+      "reviewed_loci": [
+        "an3.40:1–7",
+        "T 1548.24 T XXVIII 679c22–680a27 (role B later carrier)"
+      ],
+      "reused": null,
+      "remaining": null
+    },
+    {
+      "family": "sn1.25",
+      "assigned_rows": 6,
+      "status": "bounded-direct-review",
+      "reviewed_loci": [
+        "sn1.25",
+        "sa581",
+        "sa582",
+        "sa-2.166",
+        "T 1509.1b T XXV 64a20–25 (role B citation); 64a14–b11 (role C reception)"
+      ],
+      "reused": null,
+      "remaining": null
+    },
+    {
+      "family": "sn22.122",
+      "assigned_rows": 2,
+      "status": "bounded-direct-review",
+      "reviewed_loci": [
+        "sn22.122",
+        "sa259",
+        "ea34.1",
+        "SN 22.123:1–4 (direct full received Pāli text, EBS pinned corpus)"
+      ],
+      "reused": null,
+      "remaining": null
+    },
+    {
+      "family": "sn22.89",
+      "assigned_rows": 2,
+      "status": "bounded-direct-review",
+      "reviewed_loci": [
+        "sn22.89",
+        "sa103"
+      ],
+      "reused": null,
+      "remaining": null
+    },
+    {
+      "family": "mn113",
+      "assigned_rows": 6,
+      "status": "bounded-direct-review; indexed citation/parallel loci checked; prior EBS evidence where noted",
+      "reviewed_loci": [
+        "MN 113:21, 28–29",
+        "MĀ 85 T I 561a22–562a18",
+        "T 48 T I 837c24–838c29",
+        "EĀ 17.9 T II 585a19–c03",
+        "texts/mn113.html (prior comparative review)"
+      ],
+      "reused": null,
+      "remaining": null
+    },
+    {
+      "family": "mn106",
+      "assigned_rows": 4,
+      "status": "bounded-direct-review; indexed citation/parallel loci checked; prior EBS evidence where noted",
+      "reviewed_loci": [
+        "texts/mn106.html (prior full MN 106, MĀ 75, Up D4094 ju 227b.7–230b.2)",
+        "Kv 19.2:5.5",
+        "Reused exact prior EBS facsimile review cited by texts/mn106.html: Derge ju 229b.7–230a.2 and Peking tu 262b.3–4/263a.3–4; no fresh image collation."
+      ],
+      "reused": null,
+      "remaining": null
+    },
+    {
+      "family": "mn140",
+      "assigned_rows": 20,
+      "status": "bounded-direct passage checks and documented EBS full received review; additional editions/reception remain",
+      "reviewed_loci": [
+        "MN 140:10.1–11; DN 33:2.2.24–42 (beginning inspected)",
+        "AN 6.1:2.1–9; Cnd 8:15.1–4; Mnd 13:126.1–9; Ps 3.2:24.1–9",
+        "MN 140:31.1–5; SN 35.248:3.1–4; Mnd 6:89.1–10",
+        "T 1536 T XXVI 394a24–b15 (direct focal read; EBS research memory mn140-bounded-quotations-20270102)",
+        "T 211 T IV 580c19 onward (Pukkusāti narrative; later reception)"
+      ],
+      "reused": "texts/mn140.html: full received MN140, MĀ162, T511 and Derge Up 1.041; selected Peking Q5595 tu 38a2–46b5 image comparison, not full collation. EBS source reviews mn140-adhitthana-reception-20270102, mn140-title-formula-reception-20270102, mn140-bendall-original-20270102 and an361-ma13-ethical-agency-20270102.",
+      "remaining": [
+        "S510 R1 Stache-Rosen p24 original print unavailable; EBS research memory an361-ma13-ethical-agency-20270102 reports Berlin scans rate-limited. No independent manuscript collation claimed."
+      ]
+    },
+    {
+      "family": "mn151",
+      "assigned_rows": 4,
+      "status": "bounded-direct-review; indexed citation/parallel loci checked; prior EBS evidence where noted",
+      "reviewed_loci": [
+        "MN 151:2–3.7",
+        "SĀ 236 T II 57b3–27",
+        "EĀ 45.6 T II 773b20–c19"
+      ],
+      "reused": null,
+      "remaining": null
+    },
+    {
+      "family": "mn1",
+      "assigned_rows": 8,
+      "status": "bounded-direct-review; indexed citation/parallel loci checked; prior EBS evidence where noted",
+      "reviewed_loci": [
+        "texts/mn1.html (prior full review MN 1, EĀ 44.6, MĀ 106, T 56)",
+        "Kv 9.2:13.5"
+      ],
+      "reused": null,
+      "remaining": null
+    },
+    {
+      "family": "sn12.15",
+      "assigned_rows": 10,
+      "status": "bounded-direct-review; indexed citation/parallel loci checked; prior EBS evidence where noted",
+      "reviewed_loci": [
+        "sn12.15",
+        "sa301",
+        "sf168",
+        "Kv 1.1:341.5–7",
+        "SN 22.90 and SĀ 262 — reused verified complete received original-text bodies and exact four reciprocal resembling rows from _maintainers/samyutta/sn12-register.json (second pass). Already reflected in conditionality.fragment and Anattā; this is a register cross-reference correction, not new primary collation."
+      ],
+      "reused": "_maintainers/samyutta/sn12-register.json: direct_context SN22.90 blob bf49cc2a6c9e803597b84ccd410576a0d0512e75 and SĀ262 blob 0bb1469c1bc3e75582cd1155272391f47dda2afb; exact four resembling relations explicitly reviewed.",
+      "remaining": null
+    },
+    {
+      "family": "an9.36",
+      "assigned_rows": 12,
+      "status": "bounded-direct-review-indexed-targets",
+      "reviewed_loci": [
+        "AN 9.36:1–10 (received Pāli)",
+        "MN 64:9–15 (shared aggregate scrutiny)",
+        "MN 52:4–14 (shared alternative release/non-return formula, constructed attainment)",
+        "AN 11.16:4–9 (parallel to MN 52)",
+        "T 1537.15, T XXVI 493c28–494b5 (identified embedded discourse, later carrier role B)",
+        "Cnd 15:7.5 and Mnd 14:11.3 (later formula reuse, role C)"
+      ],
+      "reused": null,
+      "remaining": null
+    },
+    {
+      "family": "mn52",
+      "assigned_rows": 14,
+      "status": "bounded-direct-review; indexed citation/parallel loci checked; prior EBS evidence where noted",
+      "reviewed_loci": [
+        "texts/mn52.html (prior full MN 52/AN 11.16/MĀ 217/T 92)",
+        "AN 9.36; MN 64; T 1537 (prior direct comparison)"
+      ],
+      "reused": null,
+      "remaining": null
+    },
+    {
+      "family": "sn22.59",
+      "assigned_rows": 16,
+      "status": "bounded-direct-review-indexed-targets",
+      "reviewed_loci": [
+        "sn22.59:1–12",
+        "sa33 T II 7b22–c12",
+        "sa34 T II 7c13–8a04",
+        "t102 T II 499c08–27",
+        "pli-tv-kd1:6.38–47",
+        "lzh-dg-kd1 T XXII 789a12–b04",
+        "lzh-mi-kd1 T XXII 105a15–25",
+        "san-lo-mvu95 SC6–8 Senart III 335–339",
+        "cnd19:37–41 (later citation role B/C)"
+      ],
+      "reused": null,
+      "remaining": [
+        "Indexed witnesses distinct from relation count; no manuscript or apparatus collation, SHT I11 individual wording unverified",
+        "Tibetan Derge file verified by Git blob SHA; Peking Q 1030 focal image review complete, not full diplomatic collation; same Tibetan translation",
+        "Sarvāstivāda Khandhaka 1 electronic file screened for five-monk/non-self wording, no target match; not evidence of absence in wider Vinaya"
+      ]
+    },
+    {
+      "family": "mn2",
+      "assigned_rows": 40,
+      "status": "bounded-direct passage checks and documented EBS full received review; additional editions/reception remain",
+      "reviewed_loci": [
+        "MN 2:3.1–5; Iti 102:2.1–4; SN 56.25:1.1–4; SN 12.23:1.2–9; SN 22.101:1.2–9",
+        "Kv 2.2:27.3–10; Kv 2.3:16.3–8",
+        "MN 2:18.1–4; AN 4.114:9.1–3; AN 4.157:3.1–4; AN 4.165:3.1–3; AN 5.140:12.1–3; MN 125:30.1–2; AN 6.58:5.1–4",
+        "Pāli Bhikkhunī Pāc 71:1.3–4, 1.11–14; Bhikkhu Pāc 65:1.48–50; Kd 1:49.6.1–2",
+        "Mnd 16:217.1",
+        "Mnd 16:217–220",
+        "AKBh GRETIL [082|27–083|02], [133|19–134|02], [471|19–23] and T1558/T1559 corresponding passages",
+        "T1536 T XXVI 394c01–395a09",
+        "T1545 T XXVII 246b14 onward; 713b29–c",
+        "T1509 T XXV 243b29",
+        "T1579 T XXX 412b19–c (later speculation listing)",
+        "D4094 nyu 94a4–94b2 electronic quote, Q5595 thu 142b–143a focal image",
+        "Prior EBS Q5595 tu104b,105b opening/transition comparison"
+      ],
+      "reused": "texts/mn2.html: MN2, MĀ10, T31, EĀ40.6, Up2.069 and differently framed AN6.58; existing Song/Yuan/Ming and targeted Tibetan edition distinction.",
+      "remaining": [
+        "Tibetan short quotation full diplomatic collation; T1579 Sanskrit Śrāvakabhūmi edition and wider Vinaya witness comparison if relevant; note no reconstructed missing Up 2.069 transition."
+      ]
+    },
+    {
+      "family": "mn19",
+      "assigned_rows": 4,
+      "status": "bounded-direct-review; indexed citation/parallel loci checked; prior EBS evidence where noted",
+      "reviewed_loci": [
+        "texts/mn19.html (prior full MN 19/MĀ 102 comparison)",
+        "Kv 1.1:220.5"
+      ],
+      "reused": null,
+      "remaining": null
+    },
+    {
+      "family": "mn22",
+      "assigned_rows": 30,
+      "status": "bounded-direct-review-indexed-targets-and-supplemental",
+      "reviewed_loci": [
+        "MN 22:1–47 (focus 2–16,17–41)",
+        "MĀ 200:1–93, T I 763b–766b",
+        "EĀ 43.5 T II 759c29–761b14",
+        "EĀ 50.8 T II 812c03–813b22",
+        "Pāli PC 68:1 and 2.1",
+        "Pāli Kd 11:32.1–4",
+        "Dharmaguptaka PC 68 T XXII 682a09–683a15",
+        "Mahīśāsaka PC 38 T XXII 54a07–29 (false positive)",
+        "Mahīśāsaka PC 48 T XXII 56c12–57b24 (corrected narrative)",
+        "Mahāsāṅghika PC 46 T XXII 367c13–368a13 (sequel)",
+        "Mahāsāṅghika PC 45 T XXII 367a03–c04 (corrected narrative)",
+        "Sarvāstivāda PC 55 T XXIII 106a03–b24",
+        "Mūlasarvāstivāda T 1442 PC 55 T XXIII 840b20–841b04",
+        "Kāśyapīya Prātimokṣa PC 55 T XXIV 663a09–15 (rule text)",
+        "Derge D 4094 nyu 74b.6–75a.7",
+        "Derge D 4094 nyu 94b.5–95a.2",
+        "Cnd 23:248",
+        "Mnd 6:33",
+        "Kv 1.1:348",
+        "Peking Q 5595 thu 119b.7–120a.8 (BDRC I1KG13327 images 0242–0243, bounded image review)",
+        "Peking Q 5595 thu 143a.8–143b.8 (BDRC I1KG13327 images 0289–0290, bounded image review)",
+        "Abhidharmakośabhāṣya GRETIL 449.17–18 and 472.8–9 (later allusion/citation)",
+        "T 1558 T XXIX 149c23–24 and 156c16–17 (later allusion/citation)",
+        "T 1559 T XXIX 301b12–13 (later allusion)"
+      ],
+      "reused": null,
+      "remaining": null
+    },
+    {
+      "family": "sn22.47",
+      "assigned_rows": 4,
+      "status": "bounded-direct-review-indexed-targets",
+      "reviewed_loci": [
+        "SN 22.47:1–3",
+        "SĀ 45 T II 11b01–20",
+        "SĀ 63 T II 16b13–c03"
+      ],
+      "reused": null,
+      "remaining": null
+    },
+    {
+      "family": "sn35.85",
+      "assigned_rows": 10,
+      "status": "bounded-direct-review-indexed-targets",
+      "reviewed_loci": [
+        "SN 35.85:1",
+        "SĀ 232 T II 56b21–c01",
+        "Cnd 19:50",
+        "Mnd 15:183",
+        "Ps 2.10:1–3",
+        "Kv 1.1:347.1–14 (later citation)"
+      ],
+      "reused": null,
+      "remaining": null
+    },
+    {
+      "family": "sn22.5",
+      "assigned_rows": 16,
+      "status": "bounded-direct-review-indexed-targets-and-supplemental",
+      "reviewed_loci": [
+        "SN 22.5:1–12",
+        "SN 22.6:1",
+        "SĀ 59 T II 15b10–21",
+        "SĀ 60 T II 15b22–c13",
+        "SĀ 65 T II 17a23–b15 (reciprocal group sn22.5-6)",
+        "AN 11.2:7",
+        "SN 35.99:1",
+        "SN 56.1:1",
+        "Mil 3.1.14:3",
+        "Ne 14:8",
+        "Pe 5:51"
+      ],
+      "reused": null,
+      "remaining": null
+    },
+    {
+      "family": "an6.63",
+      "assigned_rows": 14,
+      "status": "bounded-direct-review; indexed citation/parallel loci checked; prior EBS evidence where noted",
+      "reviewed_loci": [
+        "AN 6.63:8–14, 33–38",
+        "MĀ 111 T I 599b10–600b27",
+        "T 57 T I 851c01–853c16",
+        "MN 13:7–15; MN 14:6–14 focal related passages",
+        "SN 1.34:4.1–4",
+        "Kv 8.9:37.4–5; Kv 8.4:4.1–5"
+      ],
+      "reused": null,
+      "remaining": null
+    },
+    {
+      "family": "sn51.15",
+      "assigned_rows": 2,
+      "status": "bounded-direct-review",
+      "reviewed_loci": [
+        "sn51.15:1–6",
+        "sa561 T II 147a13–147b12"
+      ],
+      "reused": null,
+      "remaining": null
+    },
+    {
+      "family": "mn78",
+      "assigned_rows": 6,
+      "status": "bounded-direct-review; indexed citation/parallel loci checked; prior EBS evidence where noted",
+      "reviewed_loci": [
+        "texts/mn78.html (prior full MN 78/MĀ 179)",
+        "Mnd 13:25.2–5; Mnd 4:22.3–7"
+      ],
+      "reused": null,
+      "remaining": null
+    },
+    {
+      "family": "an3.101",
+      "assigned_rows": 6,
+      "status": "bounded-direct-review-indexed-targets",
+      "reviewed_loci": [
+        "AN 3.101:1–8 (complete received Pāli)",
+        "SĀ 1246 T II 341b25–342a03 (complete received Chinese)",
+        "AN 5.23:1–8 (resembles; five impurities/hindrances)",
+        "SN 46.33:1–2 (resembles; five impurities/hindrances)"
+      ],
+      "reused": null,
+      "remaining": null
+    },
+    {
+      "family": "sn35.30",
+      "assigned_rows": 0,
+      "status": "bounded-direct-review-no-indexed-parallel",
+      "reviewed_loci": [
+        "SN 35.30:1",
+        "SN 35.31:1",
+        "SN 35.32:1–29",
+        "SN 35.90:1–4",
+        "SN 35.91:1–4"
+      ],
+      "reused": null,
+      "remaining": null
+    },
+    {
+      "family": "sn22.82",
+      "assigned_rows": 6,
+      "status": "bounded-direct-review-indexed-targets",
+      "reviewed_loci": [
+        "SN 22.82:1–16",
+        "MN 109:1–18",
+        "SĀ 58 T II 14b12–15b01",
+        "Up 7.006 D 4094 nyu 54a.1–57a.2"
+      ],
+      "reused": null,
+      "remaining": null
+    },
+    {
+      "family": "mn109",
+      "assigned_rows": 20,
+      "status": "bounded-direct-review; Peking focal edition check",
+      "reviewed_loci": [
+        "SN 22.82:1–16",
+        "MN 109:1–18",
+        "SĀ 58 T II 14b12–15b01",
+        "Up 7.006 D 4094 nyu 54a.1–57a.2",
+        "AN 4.200:9",
+        "MN 44:7",
+        "SN 22.44:1",
+        "SN 41.3:5",
+        "Ne 20:4 (later formula reuse)",
+        "Ps 1.2:65 (later formula reuse)",
+        "Vb 17:135–138, especially 136 (later formula reuse; no independent early witness)",
+        "Up 7.006, Peking Q 5595 thu 95b8–96a1, 97a7–97b5, 98a3–8 (focal scan review)",
+        "SN 41.3:1–8 (complete body; prior lay-study and new exact recheck)",
+        "SĀ 570 T II 151a09–b11 (complete received body; supplemental full counterpart to SN 41.3, not MN 109)",
+        "SN 22.44:1–2 (complete body rechecked)"
+      ],
+      "reused": null,
+      "remaining": null
+    },
+    {
+      "family": "sn12.2",
+      "assigned_rows": 16,
+      "status": "bounded-direct received text and original-print identification; SF256 edition scope established",
+      "reviewed_loci": [
+        "SN 12.1–2 (prior full EBS, SN12 register)",
+        "SĀ 298 T II 85a12–b21",
+        "T 124 T II 547b06–548a09",
+        "SF 165 Tri 16.11–14",
+        "SF 238 SC 11–14",
+        "D 211 124b3–5",
+        "EĀ 49.5 T II 797c10–13",
+        "Arthaviniścaya §5 (focal loci and EBS full context)",
+        "SF 256 Waldschmidt 1957a original scan pp.374, 379, 381 (mnemonic and identification, not Sūtra 16 body)"
+      ],
+      "reused": null,
+      "remaining": [
+        "Original S 474 folio body and full diplomatic manuscript apparatus not independently collated; SF 256 focal edition scope established; Tripāṭhī SF165 directly reviewed. No additional independent witness."
+      ]
+    },
+    {
+      "family": "an3.76",
+      "assigned_rows": 2,
+      "status": "bounded-direct-review",
+      "reviewed_loci": [
+        "an3.76:1–4",
+        "ea-2.42 T II 881c05–22"
+      ],
+      "reused": null,
+      "remaining": null
+    },
+    {
+      "family": "sn12.38",
+      "assigned_rows": 4,
+      "status": "bounded-direct-review; indexed citation/parallel loci checked; prior EBS evidence where noted",
+      "reviewed_loci": [
+        "sn12.38:1–3",
+        "sa359 T II 100a24–100b02",
+        "Ne 37:274–276"
+      ],
+      "reused": null,
+      "remaining": null
+    },
+    {
+      "family": "sn5.10",
+      "assigned_rows": 12,
+      "status": "bounded-direct-review; indexed citation/parallel loci checked; prior EBS evidence where noted",
+      "reviewed_loci": [
+        "sn5.10",
+        "sa1202",
+        "sa-2.218",
+        "Up 9.014 (D 4094 nyu 82a1–82b2)",
+        "Up 9.014, Peking Q 5595 thu 128b1–3 (focal scan review)",
+        "Mil 3.1.1:8.1–4",
+        "Mnd 15:178–180",
+        "Kv 1.1:342–345",
+        "T 1670B T XXXII 706a10–b15",
+        "T 1670A T XXXII 696a05–b04"
+      ],
+      "reused": null,
+      "remaining": null
+    },
+    {
+      "family": "an3.34",
+      "assigned_rows": 0,
+      "status": "bounded-direct-review",
+      "reviewed_loci": [
+        "an3.34:1–14"
+      ],
+      "reused": null,
+      "remaining": null
+    },
+    {
+      "family": "an3.111",
+      "assigned_rows": 2,
+      "status": "bounded-direct-review; indexed citation/parallel loci checked; prior EBS evidence where noted",
+      "reviewed_loci": [
+        "an3.111:1–2",
+        "Cnd 7:4.2–6",
+        "AN 6.39:1.10–11, 2.3–12 (counterevidence)"
+      ],
+      "reused": null,
+      "remaining": null
+    },
+    {
+      "family": "an3.112",
+      "assigned_rows": 0,
+      "status": "bounded-direct-review",
+      "reviewed_loci": [
+        "an3.112:1–7"
+      ],
+      "reused": null,
+      "remaining": null
+    },
+    {
+      "family": "an3.77",
+      "assigned_rows": 0,
+      "status": "bounded-direct-review",
+      "reviewed_loci": [
+        "an3.77:1–4"
+      ],
+      "reused": null,
+      "remaining": null
+    },
+    {
+      "family": "sn12.39",
+      "assigned_rows": 2,
+      "status": "bounded-direct-review",
+      "reviewed_loci": [
+        "sn12.39:1–3",
+        "sa360 T II 100b03–11"
+      ],
+      "reused": null,
+      "remaining": null
+    },
+    {
+      "family": "sn12.40",
+      "assigned_rows": 2,
+      "status": "bounded-direct-review",
+      "reviewed_loci": [
+        "sn12.40:1–3",
+        "sa361 T II 100b12–22"
+      ],
+      "reused": null,
+      "remaining": null
+    },
+    {
+      "family": "sn12.51",
+      "assigned_rows": 4,
+      "status": "bounded-direct-review",
+      "reviewed_loci": [
+        "sn12.51:3–24",
+        "sa292 T II 82c19–83b28",
+        "sf159 Tri 10.1–16 prepared edition"
+      ],
+      "reused": null,
+      "remaining": null
+    }
+  ],
+  "relation_index": [
+    {
+      "relation": [
+        "sa-2.195",
+        "full",
+        "sn44.10"
+      ],
+      "family_records": [
+        "sn44.10"
+      ]
+    },
+    {
+      "relation": [
+        "sa961",
+        "full",
+        "sn44.10"
+      ],
+      "family_records": [
+        "sn44.10"
+      ]
+    },
+    {
+      "relation": [
+        "sn44.10",
+        "full",
+        "sa-2.195"
+      ],
+      "family_records": [
+        "sn44.10"
+      ]
+    },
+    {
+      "relation": [
+        "sn44.10",
+        "full",
+        "sa961"
+      ],
+      "family_records": [
+        "sn44.10"
+      ]
+    },
+    {
+      "relation": [
+        "an4.159",
+        "full",
+        "sa564"
+      ],
+      "family_records": [
+        "an4.159"
+      ]
+    },
+    {
+      "relation": [
+        "sa564",
+        "full",
+        "an4.159"
+      ],
+      "family_records": [
+        "an4.159"
+      ]
+    },
+    {
+      "relation": [
+        "an3.40",
+        "full",
+        "t1548.24#t0679c22-#t0680a27"
+      ],
+      "family_records": [
+        "an3.40"
+      ]
+    },
+    {
+      "relation": [
+        "t1548.24#t0679c22-#t0680a27",
+        "full",
+        "an3.40"
+      ],
+      "family_records": [
+        "an3.40"
+      ]
+    },
+    {
+      "relation": [
+        "sa-2.166",
+        "full",
+        "sn1.25"
+      ],
+      "family_records": [
+        "sn1.25"
+      ]
+    },
+    {
+      "relation": [
+        "sa581-582",
+        "full",
+        "sn1.25"
+      ],
+      "family_records": [
+        "sn1.25"
+      ]
+    },
+    {
+      "relation": [
+        "sn1.25",
+        "full",
+        "sa-2.166"
+      ],
+      "family_records": [
+        "sn1.25"
+      ]
+    },
+    {
+      "relation": [
+        "sn1.25",
+        "full",
+        "sa581-582"
+      ],
+      "family_records": [
+        "sn1.25"
+      ]
+    },
+    {
+      "relation": [
+        "sn1.25",
+        "full",
+        "t1509.1b"
+      ],
+      "family_records": [
+        "sn1.25"
+      ]
+    },
+    {
+      "relation": [
+        "t1509.1b",
+        "full",
+        "sn1.25"
+      ],
+      "family_records": [
+        "sn1.25"
+      ]
+    },
+    {
+      "relation": [
+        "sa259",
+        "full",
+        "sn22.122-123"
+      ],
+      "family_records": [
+        "sn22.122"
+      ]
+    },
+    {
+      "relation": [
+        "sn22.122-123",
+        "full",
+        "sa259"
+      ],
+      "family_records": [
+        "sn22.122"
+      ]
+    },
+    {
+      "relation": [
+        "sa103",
+        "full",
+        "sn22.89"
+      ],
+      "family_records": [
+        "sn22.89"
+      ]
+    },
+    {
+      "relation": [
+        "sn22.89",
+        "full",
+        "sa103"
+      ],
+      "family_records": [
+        "sn22.89"
+      ]
+    },
+    {
+      "relation": [
+        "ea17.9",
+        "full",
+        "mn113"
+      ],
+      "family_records": [
+        "mn113"
+      ]
+    },
+    {
+      "relation": [
+        "ma85",
+        "full",
+        "mn113"
+      ],
+      "family_records": [
+        "mn113"
+      ]
+    },
+    {
+      "relation": [
+        "mn113",
+        "full",
+        "ea17.9"
+      ],
+      "family_records": [
+        "mn113"
+      ]
+    },
+    {
+      "relation": [
+        "mn113",
+        "full",
+        "ma85"
+      ],
+      "family_records": [
+        "mn113"
+      ]
+    },
+    {
+      "relation": [
+        "mn113",
+        "full",
+        "t48"
+      ],
+      "family_records": [
+        "mn113"
+      ]
+    },
+    {
+      "relation": [
+        "t48",
+        "full",
+        "mn113"
+      ],
+      "family_records": [
+        "mn113"
+      ]
+    },
+    {
+      "relation": [
+        "kv19.2#5.1",
+        "mentions",
+        "mn106#7.1"
+      ],
+      "family_records": [
+        "mn106"
+      ]
+    },
+    {
+      "relation": [
+        "ma75",
+        "full",
+        "mn106"
+      ],
+      "family_records": [
+        "mn106"
+      ]
+    },
+    {
+      "relation": [
+        "mn106",
+        "full",
+        "ma75"
+      ],
+      "family_records": [
+        "mn106"
+      ]
+    },
+    {
+      "relation": [
+        "mn106#7.1",
+        "mentions",
+        "kv19.2#5.1"
+      ],
+      "family_records": [
+        "mn106"
+      ]
+    },
+    {
+      "relation": [
+        "an6.1#2.1",
+        "full",
+        "mn140#10.1"
+      ],
+      "family_records": [
+        "mn140"
+      ]
+    },
+    {
+      "relation": [
+        "cnd8#15.1",
+        "mentions",
+        "mn140#10.1"
+      ],
+      "family_records": [
+        "mn140"
+      ]
+    },
+    {
+      "relation": [
+        "dn33#2.2.24",
+        "full",
+        "mn140#10.1"
+      ],
+      "family_records": [
+        "mn140"
+      ]
+    },
+    {
+      "relation": [
+        "ma162",
+        "full",
+        "mn140"
+      ],
+      "family_records": [
+        "mn140"
+      ]
+    },
+    {
+      "relation": [
+        "mn140",
+        "full",
+        "ma162"
+      ],
+      "family_records": [
+        "mn140"
+      ]
+    },
+    {
+      "relation": [
+        "mn140",
+        "full",
+        "t511"
+      ],
+      "family_records": [
+        "mn140"
+      ]
+    },
+    {
+      "relation": [
+        "mn140",
+        "full",
+        "up1.041"
+      ],
+      "family_records": [
+        "mn140"
+      ]
+    },
+    {
+      "relation": [
+        "mn140#10.1",
+        "full",
+        "an6.1#2.1"
+      ],
+      "family_records": [
+        "mn140"
+      ]
+    },
+    {
+      "relation": [
+        "mn140#10.1",
+        "full",
+        "dn33#2.2.24"
+      ],
+      "family_records": [
+        "mn140"
+      ]
+    },
+    {
+      "relation": [
+        "mn140#10.1",
+        "mentions",
+        "cnd8#15.1"
+      ],
+      "family_records": [
+        "mn140"
+      ]
+    },
+    {
+      "relation": [
+        "mn140#10.1",
+        "mentions",
+        "mnd13#126.1"
+      ],
+      "family_records": [
+        "mn140"
+      ]
+    },
+    {
+      "relation": [
+        "mn140#10.1",
+        "mentions",
+        "ps3.2#24.1"
+      ],
+      "family_records": [
+        "mn140"
+      ]
+    },
+    {
+      "relation": [
+        "mn140#30.1",
+        "full",
+        "sn35.248#3.1"
+      ],
+      "family_records": [
+        "mn140"
+      ]
+    },
+    {
+      "relation": [
+        "mn140#30.1",
+        "mentions",
+        "mnd6#89.1"
+      ],
+      "family_records": [
+        "mn140"
+      ]
+    },
+    {
+      "relation": [
+        "mnd13#126.1",
+        "mentions",
+        "mn140#10.1"
+      ],
+      "family_records": [
+        "mn140"
+      ]
+    },
+    {
+      "relation": [
+        "mnd6#89.1",
+        "mentions",
+        "mn140#30.1"
+      ],
+      "family_records": [
+        "mn140"
+      ]
+    },
+    {
+      "relation": [
+        "ps3.2#24.1",
+        "mentions",
+        "mn140#10.1"
+      ],
+      "family_records": [
+        "mn140"
+      ]
+    },
+    {
+      "relation": [
+        "sn35.248#3.1",
+        "full",
+        "mn140#30.1"
+      ],
+      "family_records": [
+        "mn140"
+      ]
+    },
+    {
+      "relation": [
+        "t511",
+        "full",
+        "mn140"
+      ],
+      "family_records": [
+        "mn140"
+      ]
+    },
+    {
+      "relation": [
+        "up1.041",
+        "full",
+        "mn140"
+      ],
+      "family_records": [
+        "mn140"
+      ]
+    },
+    {
+      "relation": [
+        "ea45.6",
+        "resembling",
+        "mn151"
+      ],
+      "family_records": [
+        "mn151"
+      ]
+    },
+    {
+      "relation": [
+        "mn151",
+        "full",
+        "sa236"
+      ],
+      "family_records": [
+        "mn151"
+      ]
+    },
+    {
+      "relation": [
+        "mn151",
+        "resembling",
+        "ea45.6"
+      ],
+      "family_records": [
+        "mn151"
+      ]
+    },
+    {
+      "relation": [
+        "sa236",
+        "full",
+        "mn151"
+      ],
+      "family_records": [
+        "mn151"
+      ]
+    },
+    {
+      "relation": [
+        "ea44.6",
+        "full",
+        "mn1"
+      ],
+      "family_records": [
+        "mn1"
+      ]
+    },
+    {
+      "relation": [
+        "kv9.2#13.1",
+        "mentions",
+        "mn1#26.1"
+      ],
+      "family_records": [
+        "mn1"
+      ]
+    },
+    {
+      "relation": [
+        "ma106",
+        "resembling",
+        "mn1"
+      ],
+      "family_records": [
+        "mn1"
+      ]
+    },
+    {
+      "relation": [
+        "mn1",
+        "full",
+        "ea44.6"
+      ],
+      "family_records": [
+        "mn1"
+      ]
+    },
+    {
+      "relation": [
+        "mn1",
+        "resembling",
+        "ma106"
+      ],
+      "family_records": [
+        "mn1"
+      ]
+    },
+    {
+      "relation": [
+        "mn1",
+        "resembling",
+        "t56"
+      ],
+      "family_records": [
+        "mn1"
+      ]
+    },
+    {
+      "relation": [
+        "mn1#26.1",
+        "mentions",
+        "kv9.2#13.1"
+      ],
+      "family_records": [
+        "mn1"
+      ]
+    },
+    {
+      "relation": [
+        "t56",
+        "resembling",
+        "mn1"
+      ],
+      "family_records": [
+        "mn1"
+      ]
+    },
+    {
+      "relation": [
+        "kv1.1#341.1",
+        "mentions",
+        "sn12.15#2.1"
+      ],
+      "family_records": [
+        "sn12.15"
+      ]
+    },
+    {
+      "relation": [
+        "sa262",
+        "resembling",
+        "sn12.15"
+      ],
+      "family_records": [
+        "sn12.15"
+      ]
+    },
+    {
+      "relation": [
+        "sa301",
+        "full",
+        "sn12.15"
+      ],
+      "family_records": [
+        "sn12.15"
+      ]
+    },
+    {
+      "relation": [
+        "sf168",
+        "resembling",
+        "sn12.15"
+      ],
+      "family_records": [
+        "sn12.15"
+      ]
+    },
+    {
+      "relation": [
+        "sn12.15",
+        "full",
+        "sa301"
+      ],
+      "family_records": [
+        "sn12.15"
+      ]
+    },
+    {
+      "relation": [
+        "sn12.15",
+        "resembling",
+        "sa262"
+      ],
+      "family_records": [
+        "sn12.15"
+      ]
+    },
+    {
+      "relation": [
+        "sn12.15",
+        "resembling",
+        "sf168"
+      ],
+      "family_records": [
+        "sn12.15"
+      ]
+    },
+    {
+      "relation": [
+        "sn12.15",
+        "resembling",
+        "sn22.90"
+      ],
+      "family_records": [
+        "sn12.15"
+      ]
+    },
+    {
+      "relation": [
+        "sn12.15#2.1",
+        "mentions",
+        "kv1.1#341.1"
+      ],
+      "family_records": [
+        "sn12.15"
+      ]
+    },
+    {
+      "relation": [
+        "sn22.90",
+        "resembling",
+        "sn12.15"
+      ],
+      "family_records": [
+        "sn12.15"
+      ]
+    },
+    {
+      "relation": [
+        "an11.16#4.1-#9.1",
+        "full",
+        "an9.36#2.1-#9.1"
+      ],
+      "family_records": [
+        "an9.36"
+      ]
+    },
+    {
+      "relation": [
+        "an9.36#2.1",
+        "mentions",
+        "cnd15#7.1"
+      ],
+      "family_records": [
+        "an9.36"
+      ]
+    },
+    {
+      "relation": [
+        "an9.36#2.1",
+        "mentions",
+        "mnd14#11.1"
+      ],
+      "family_records": [
+        "an9.36"
+      ]
+    },
+    {
+      "relation": [
+        "an9.36#2.1-#9.1",
+        "full",
+        "an11.16#4.1-#9.1"
+      ],
+      "family_records": [
+        "an9.36"
+      ]
+    },
+    {
+      "relation": [
+        "an9.36#2.1-#9.1",
+        "full",
+        "mn52#4.1-#14.1"
+      ],
+      "family_records": [
+        "an9.36",
+        "mn52"
+      ]
+    },
+    {
+      "relation": [
+        "an9.36#2.1-#9.1",
+        "full",
+        "mn64#9.1-#15.1"
+      ],
+      "family_records": [
+        "an9.36"
+      ]
+    },
+    {
+      "relation": [
+        "an9.36#2.1-#9.1",
+        "full",
+        "t1537.15#t0493c07"
+      ],
+      "family_records": [
+        "an9.36"
+      ]
+    },
+    {
+      "relation": [
+        "cnd15#7.1",
+        "mentions",
+        "an9.36#2.1"
+      ],
+      "family_records": [
+        "an9.36"
+      ]
+    },
+    {
+      "relation": [
+        "mn52#4.1-#14.1",
+        "full",
+        "an9.36#2.1-#9.1"
+      ],
+      "family_records": [
+        "an9.36",
+        "mn52"
+      ]
+    },
+    {
+      "relation": [
+        "mn64#9.1-#15.1",
+        "full",
+        "an9.36#2.1-#9.1"
+      ],
+      "family_records": [
+        "an9.36"
+      ]
+    },
+    {
+      "relation": [
+        "mnd14#11.1",
+        "mentions",
+        "an9.36#2.1"
+      ],
+      "family_records": [
+        "an9.36"
+      ]
+    },
+    {
+      "relation": [
+        "t1537.15#t0493c07",
+        "full",
+        "an9.36#2.1-#9.1"
+      ],
+      "family_records": [
+        "an9.36"
+      ]
+    },
+    {
+      "relation": [
+        "an11.16",
+        "full",
+        "mn52"
+      ],
+      "family_records": [
+        "mn52"
+      ]
+    },
+    {
+      "relation": [
+        "an11.16#4.1-#9.1",
+        "full",
+        "mn52#4.1-#14.1"
+      ],
+      "family_records": [
+        "mn52"
+      ]
+    },
+    {
+      "relation": [
+        "ma217",
+        "full",
+        "mn52"
+      ],
+      "family_records": [
+        "mn52"
+      ]
+    },
+    {
+      "relation": [
+        "mn52",
+        "full",
+        "an11.16"
+      ],
+      "family_records": [
+        "mn52"
+      ]
+    },
+    {
+      "relation": [
+        "mn52",
+        "full",
+        "ma217"
+      ],
+      "family_records": [
+        "mn52"
+      ]
+    },
+    {
+      "relation": [
+        "mn52",
+        "full",
+        "t92"
+      ],
+      "family_records": [
+        "mn52"
+      ]
+    },
+    {
+      "relation": [
+        "mn52#4.1-#14.1",
+        "full",
+        "an11.16#4.1-#9.1"
+      ],
+      "family_records": [
+        "mn52"
+      ]
+    },
+    {
+      "relation": [
+        "mn52#4.1-#14.1",
+        "full",
+        "mn64#9.1-#15.1"
+      ],
+      "family_records": [
+        "mn52"
+      ]
+    },
+    {
+      "relation": [
+        "mn52#4.1-#14.1",
+        "full",
+        "t1537.15#t0493c07"
+      ],
+      "family_records": [
+        "mn52"
+      ]
+    },
+    {
+      "relation": [
+        "mn64#9.1-#15.1",
+        "full",
+        "mn52#4.1-#14.1"
+      ],
+      "family_records": [
+        "mn52"
+      ]
+    },
+    {
+      "relation": [
+        "t1537.15#t0493c07",
+        "full",
+        "mn52#4.1-#14.1"
+      ],
+      "family_records": [
+        "mn52"
+      ]
+    },
+    {
+      "relation": [
+        "t92",
+        "full",
+        "mn52"
+      ],
+      "family_records": [
+        "mn52"
+      ]
+    },
+    {
+      "relation": [
+        "cnd19#37.1-#41.1",
+        "mentions",
+        "sn22.59#2.1-#5.1"
+      ],
+      "family_records": [
+        "sn22.59"
+      ]
+    },
+    {
+      "relation": [
+        "lzh-dg-kd1#t0789a12",
+        "full",
+        "sn22.59"
+      ],
+      "family_records": [
+        "sn22.59"
+      ]
+    },
+    {
+      "relation": [
+        "lzh-mi-kd1#t0105a15",
+        "full",
+        "sn22.59"
+      ],
+      "family_records": [
+        "sn22.59"
+      ]
+    },
+    {
+      "relation": [
+        "pli-tv-kd1#6.38.2-#6.41.1",
+        "full",
+        "sn22.59#2.1-#5.1"
+      ],
+      "family_records": [
+        "sn22.59"
+      ]
+    },
+    {
+      "relation": [
+        "sa33",
+        "resembling",
+        "sn22.59"
+      ],
+      "family_records": [
+        "sn22.59"
+      ]
+    },
+    {
+      "relation": [
+        "sa34",
+        "full",
+        "sn22.59"
+      ],
+      "family_records": [
+        "sn22.59"
+      ]
+    },
+    {
+      "relation": [
+        "san-lo-mvu95",
+        "resembling",
+        "sn22.59"
+      ],
+      "family_records": [
+        "sn22.59"
+      ]
+    },
+    {
+      "relation": [
+        "sn22.59",
+        "full",
+        "lzh-dg-kd1#t0789a12"
+      ],
+      "family_records": [
+        "sn22.59"
+      ]
+    },
+    {
+      "relation": [
+        "sn22.59",
+        "full",
+        "lzh-mi-kd1#t0105a15"
+      ],
+      "family_records": [
+        "sn22.59"
+      ]
+    },
+    {
+      "relation": [
+        "sn22.59",
+        "full",
+        "sa34"
+      ],
+      "family_records": [
+        "sn22.59"
+      ]
+    },
+    {
+      "relation": [
+        "sn22.59",
+        "full",
+        "t102"
+      ],
+      "family_records": [
+        "sn22.59"
+      ]
+    },
+    {
+      "relation": [
+        "sn22.59",
+        "resembling",
+        "sa33"
+      ],
+      "family_records": [
+        "sn22.59"
+      ]
+    },
+    {
+      "relation": [
+        "sn22.59",
+        "resembling",
+        "san-lo-mvu95"
+      ],
+      "family_records": [
+        "sn22.59"
+      ]
+    },
+    {
+      "relation": [
+        "sn22.59#2.1-#5.1",
+        "full",
+        "pli-tv-kd1#6.38.2-#6.41.1"
+      ],
+      "family_records": [
+        "sn22.59"
+      ]
+    },
+    {
+      "relation": [
+        "sn22.59#2.1-#5.1",
+        "mentions",
+        "cnd19#37.1-#41.1"
+      ],
+      "family_records": [
+        "sn22.59"
+      ]
+    },
+    {
+      "relation": [
+        "t102",
+        "full",
+        "sn22.59"
+      ],
+      "family_records": [
+        "sn22.59"
+      ]
+    },
+    {
+      "relation": [
+        "an4.114#9.1",
+        "full",
+        "mn2#18.1"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "an4.157#3.1",
+        "full",
+        "mn2#18.1"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "an4.165#3.1",
+        "full",
+        "mn2#18.1"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "an5.140#12.1",
+        "full",
+        "mn2#18.1"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "an6.58",
+        "full",
+        "mn2"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "ea40.6",
+        "full",
+        "mn2"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "iti102#2.1",
+        "full",
+        "mn2#3.1"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "kv2.2#27.1",
+        "mentions",
+        "mn2#3.1"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "kv2.3#16.1",
+        "mentions",
+        "mn2#3.1"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "ma10",
+        "full",
+        "mn2"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "mn125#30.1",
+        "full",
+        "mn2#18.1"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "mn2",
+        "full",
+        "an6.58"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "mn2",
+        "full",
+        "ea40.6"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "mn2",
+        "full",
+        "ma10"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "mn2",
+        "full",
+        "t31"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "mn2",
+        "full",
+        "up2.069"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "mn2",
+        "mentions",
+        "mnd16#217.1"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "mn2#18.1",
+        "full",
+        "an4.114#9.1"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "mn2#18.1",
+        "full",
+        "an4.157#3.1"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "mn2#18.1",
+        "full",
+        "an4.165#3.1"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "mn2#18.1",
+        "full",
+        "an5.140#12.1"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "mn2#18.1",
+        "full",
+        "mn125#30.1"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "mn2#18.1",
+        "full",
+        "pli-tv-bi-vb-pc71#1.5"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "mn2#18.1",
+        "full",
+        "pli-tv-bu-vb-pc65#1.39"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "mn2#18.1",
+        "full",
+        "pli-tv-kd1#49.5.1"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "mn2#3.1",
+        "full",
+        "iti102#2.1"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "mn2#3.1",
+        "full",
+        "sn12.23#1.1"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "mn2#3.1",
+        "full",
+        "sn22.101#1.1"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "mn2#3.1",
+        "full",
+        "sn56.25#1.1"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "mn2#3.1",
+        "mentions",
+        "kv2.2#27.1"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "mn2#3.1",
+        "mentions",
+        "kv2.3#16.1"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "mnd16#217.1",
+        "mentions",
+        "mn2"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "pli-tv-bi-vb-pc71#1.5",
+        "full",
+        "mn2#18.1"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "pli-tv-bu-vb-pc65#1.39",
+        "full",
+        "mn2#18.1"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "pli-tv-kd1#49.5.1",
+        "full",
+        "mn2#18.1"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "sn12.23#1.1",
+        "full",
+        "mn2#3.1"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "sn22.101#1.1",
+        "full",
+        "mn2#3.1"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "sn56.25#1.1",
+        "full",
+        "mn2#3.1"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "t31",
+        "full",
+        "mn2"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "up2.069",
+        "full",
+        "mn2"
+      ],
+      "family_records": [
+        "mn2"
+      ]
+    },
+    {
+      "relation": [
+        "kv1.1#220.1",
+        "mentions",
+        "mn19#20.1"
+      ],
+      "family_records": [
+        "mn19"
+      ]
+    },
+    {
+      "relation": [
+        "ma102",
+        "full",
+        "mn19"
+      ],
+      "family_records": [
+        "mn19"
+      ]
+    },
+    {
+      "relation": [
+        "mn19",
+        "full",
+        "ma102"
+      ],
+      "family_records": [
+        "mn19"
+      ]
+    },
+    {
+      "relation": [
+        "mn19#20.1",
+        "mentions",
+        "kv1.1#220.1"
+      ],
+      "family_records": [
+        "mn19"
+      ]
+    },
+    {
+      "relation": [
+        "cnd23#248.1",
+        "mentions",
+        "mn22#8.11"
+      ],
+      "family_records": [
+        "mn22"
+      ]
+    },
+    {
+      "relation": [
+        "ea43.5",
+        "resembling",
+        "mn22"
+      ],
+      "family_records": [
+        "mn22"
+      ]
+    },
+    {
+      "relation": [
+        "ea50.8",
+        "resembling",
+        "mn22"
+      ],
+      "family_records": [
+        "mn22"
+      ]
+    },
+    {
+      "relation": [
+        "kv1.1#348.1",
+        "mentions",
+        "mn22#25.1-#25.8"
+      ],
+      "family_records": [
+        "mn22"
+      ]
+    },
+    {
+      "relation": [
+        "lzh-mi-bu-vb-pc38#t0054a07",
+        "mentions",
+        "mn22"
+      ],
+      "family_records": [
+        "mn22"
+      ]
+    },
+    {
+      "relation": [
+        "lzh-mi-bu-vb-pc38#t0054a07",
+        "resembling",
+        "mn22"
+      ],
+      "family_records": [
+        "mn22"
+      ]
+    },
+    {
+      "relation": [
+        "ma200",
+        "full",
+        "mn22"
+      ],
+      "family_records": [
+        "mn22"
+      ]
+    },
+    {
+      "relation": [
+        "mn22",
+        "full",
+        "ma200"
+      ],
+      "family_records": [
+        "mn22"
+      ]
+    },
+    {
+      "relation": [
+        "mn22",
+        "mentions",
+        "lzh-mi-bu-vb-pc38#t0054a07"
+      ],
+      "family_records": [
+        "mn22"
+      ]
+    },
+    {
+      "relation": [
+        "mn22",
+        "resembling",
+        "ea43.5"
+      ],
+      "family_records": [
+        "mn22"
+      ]
+    },
+    {
+      "relation": [
+        "mn22",
+        "resembling",
+        "ea50.8"
+      ],
+      "family_records": [
+        "mn22"
+      ]
+    },
+    {
+      "relation": [
+        "mn22",
+        "resembling",
+        "lzh-dg-bu-vb-pc68"
+      ],
+      "family_records": [
+        "mn22"
+      ]
+    },
+    {
+      "relation": [
+        "mn22",
+        "resembling",
+        "lzh-mg-bu-vb-pc46"
+      ],
+      "family_records": [
+        "mn22"
+      ]
+    },
+    {
+      "relation": [
+        "mn22",
+        "resembling",
+        "lzh-sarv-bu-vb-pc55"
+      ],
+      "family_records": [
+        "mn22"
+      ]
+    },
+    {
+      "relation": [
+        "mn22",
+        "resembling",
+        "t1442.39"
+      ],
+      "family_records": [
+        "mn22"
+      ]
+    },
+    {
+      "relation": [
+        "mn22",
+        "resembling",
+        "up8.029"
+      ],
+      "family_records": [
+        "mn22"
+      ]
+    },
+    {
+      "relation": [
+        "mn22#1.1-#6.1",
+        "full",
+        "pli-tv-bu-vb-pc68#1.1-#1.32"
+      ],
+      "family_records": [
+        "mn22"
+      ]
+    },
+    {
+      "relation": [
+        "mn22#1.1-#6.1",
+        "full",
+        "pli-tv-kd11#32.1.1-#32.3.6"
+      ],
+      "family_records": [
+        "mn22"
+      ]
+    },
+    {
+      "relation": [
+        "mn22#22.1",
+        "mentions",
+        "mnd6#33.1"
+      ],
+      "family_records": [
+        "mn22"
+      ]
+    },
+    {
+      "relation": [
+        "mn22#25.1-#25.8",
+        "mentions",
+        "kv1.1#348.1"
+      ],
+      "family_records": [
+        "mn22"
+      ]
+    },
+    {
+      "relation": [
+        "mn22#8.11",
+        "full",
+        "pli-tv-bu-vb-pc68#1.32"
+      ],
+      "family_records": [
+        "mn22"
+      ]
+    },
+    {
+      "relation": [
+        "mn22#8.11",
+        "full",
+        "pli-tv-kd11#32.3.6"
+      ],
+      "family_records": [
+        "mn22"
+      ]
+    },
+    {
+      "relation": [
+        "mn22#8.11",
+        "mentions",
+        "cnd23#248.1"
+      ],
+      "family_records": [
+        "mn22"
+      ]
+    },
+    {
+      "relation": [
+        "mnd6#33.1",
+        "mentions",
+        "mn22#22.1"
+      ],
+      "family_records": [
+        "mn22"
+      ]
+    },
+    {
+      "relation": [
+        "pli-tv-bu-vb-pc68#1.1-#1.32",
+        "full",
+        "mn22#1.1-#6.1"
+      ],
+      "family_records": [
+        "mn22"
+      ]
+    },
+    {
+      "relation": [
+        "pli-tv-bu-vb-pc68#1.32",
+        "full",
+        "mn22#8.11"
+      ],
+      "family_records": [
+        "mn22"
+      ]
+    },
+    {
+      "relation": [
+        "pli-tv-kd11#32.1.1-#32.3.6",
+        "full",
+        "mn22#1.1-#6.1"
+      ],
+      "family_records": [
+        "mn22"
+      ]
+    },
+    {
+      "relation": [
+        "pli-tv-kd11#32.3.6",
+        "full",
+        "mn22#8.11"
+      ],
+      "family_records": [
+        "mn22"
+      ]
+    },
+    {
+      "relation": [
+        "t1442.39",
+        "resembling",
+        "mn22"
+      ],
+      "family_records": [
+        "mn22"
+      ]
+    },
+    {
+      "relation": [
+        "up8.029",
+        "resembling",
+        "mn22"
+      ],
+      "family_records": [
+        "mn22"
+      ]
+    },
+    {
+      "relation": [
+        "sa45",
+        "full",
+        "sn22.47"
+      ],
+      "family_records": [
+        "sn22.47"
+      ]
+    },
+    {
+      "relation": [
+        "sa63",
+        "full",
+        "sn22.47"
+      ],
+      "family_records": [
+        "sn22.47"
+      ]
+    },
+    {
+      "relation": [
+        "sn22.47",
+        "full",
+        "sa45"
+      ],
+      "family_records": [
+        "sn22.47"
+      ]
+    },
+    {
+      "relation": [
+        "sn22.47",
+        "full",
+        "sa63"
+      ],
+      "family_records": [
+        "sn22.47"
+      ]
+    },
+    {
+      "relation": [
+        "cnd19#50.1",
+        "mentions",
+        "sn35.85"
+      ],
+      "family_records": [
+        "sn35.85"
+      ]
+    },
+    {
+      "relation": [
+        "kv1.1#347.1",
+        "mentions",
+        "sn35.85"
+      ],
+      "family_records": [
+        "sn35.85"
+      ]
+    },
+    {
+      "relation": [
+        "mnd15#183.1",
+        "mentions",
+        "sn35.85"
+      ],
+      "family_records": [
+        "sn35.85"
+      ]
+    },
+    {
+      "relation": [
+        "ps2.10#2.1",
+        "mentions",
+        "sn35.85"
+      ],
+      "family_records": [
+        "sn35.85"
+      ]
+    },
+    {
+      "relation": [
+        "sa232",
+        "full",
+        "sn35.85"
+      ],
+      "family_records": [
+        "sn35.85"
+      ]
+    },
+    {
+      "relation": [
+        "sn35.85",
+        "full",
+        "sa232"
+      ],
+      "family_records": [
+        "sn35.85"
+      ]
+    },
+    {
+      "relation": [
+        "sn35.85",
+        "mentions",
+        "cnd19#50.1"
+      ],
+      "family_records": [
+        "sn35.85"
+      ]
+    },
+    {
+      "relation": [
+        "sn35.85",
+        "mentions",
+        "kv1.1#347.1"
+      ],
+      "family_records": [
+        "sn35.85"
+      ]
+    },
+    {
+      "relation": [
+        "sn35.85",
+        "mentions",
+        "mnd15#183.1"
+      ],
+      "family_records": [
+        "sn35.85"
+      ]
+    },
+    {
+      "relation": [
+        "sn35.85",
+        "mentions",
+        "ps2.10#2.1"
+      ],
+      "family_records": [
+        "sn35.85"
+      ]
+    },
+    {
+      "relation": [
+        "an11.2#7.1",
+        "full",
+        "sn22.5#1.1"
+      ],
+      "family_records": [
+        "sn22.5"
+      ]
+    },
+    {
+      "relation": [
+        "mil3.1.14#3.1",
+        "mentions",
+        "sn22.5#1.1"
+      ],
+      "family_records": [
+        "sn22.5"
+      ]
+    },
+    {
+      "relation": [
+        "ne14#8.1",
+        "mentions",
+        "sn22.5#1.1"
+      ],
+      "family_records": [
+        "sn22.5"
+      ]
+    },
+    {
+      "relation": [
+        "pe5#51.1",
+        "mentions",
+        "sn22.5#1.1"
+      ],
+      "family_records": [
+        "sn22.5"
+      ]
+    },
+    {
+      "relation": [
+        "sa59-60",
+        "resembling",
+        "sn22.5"
+      ],
+      "family_records": [
+        "sn22.5"
+      ]
+    },
+    {
+      "relation": [
+        "sa65",
+        "full",
+        "sn22.5-6"
+      ],
+      "family_records": [
+        "sn22.5"
+      ]
+    },
+    {
+      "relation": [
+        "sn22.5",
+        "resembling",
+        "sa59-60"
+      ],
+      "family_records": [
+        "sn22.5"
+      ]
+    },
+    {
+      "relation": [
+        "sn22.5#1.1",
+        "full",
+        "an11.2#7.1"
+      ],
+      "family_records": [
+        "sn22.5"
+      ]
+    },
+    {
+      "relation": [
+        "sn22.5#1.1",
+        "full",
+        "sn35.99#1.1"
+      ],
+      "family_records": [
+        "sn22.5"
+      ]
+    },
+    {
+      "relation": [
+        "sn22.5#1.1",
+        "full",
+        "sn56.1#1.1"
+      ],
+      "family_records": [
+        "sn22.5"
+      ]
+    },
+    {
+      "relation": [
+        "sn22.5#1.1",
+        "mentions",
+        "mil3.1.14#3.1"
+      ],
+      "family_records": [
+        "sn22.5"
+      ]
+    },
+    {
+      "relation": [
+        "sn22.5#1.1",
+        "mentions",
+        "ne14#8.1"
+      ],
+      "family_records": [
+        "sn22.5"
+      ]
+    },
+    {
+      "relation": [
+        "sn22.5#1.1",
+        "mentions",
+        "pe5#51.1"
+      ],
+      "family_records": [
+        "sn22.5"
+      ]
+    },
+    {
+      "relation": [
+        "sn22.5-6",
+        "full",
+        "sa65"
+      ],
+      "family_records": [
+        "sn22.5"
+      ]
+    },
+    {
+      "relation": [
+        "sn35.99#1.1",
+        "full",
+        "sn22.5#1.1"
+      ],
+      "family_records": [
+        "sn22.5"
+      ]
+    },
+    {
+      "relation": [
+        "sn56.1#1.1",
+        "full",
+        "sn22.5#1.1"
+      ],
+      "family_records": [
+        "sn22.5"
+      ]
+    },
+    {
+      "relation": [
+        "an6.63",
+        "full",
+        "ma111"
+      ],
+      "family_records": [
+        "an6.63"
+      ]
+    },
+    {
+      "relation": [
+        "an6.63",
+        "full",
+        "t57"
+      ],
+      "family_records": [
+        "an6.63"
+      ]
+    },
+    {
+      "relation": [
+        "an6.63#33.1",
+        "mentions",
+        "kv8.9#37.1"
+      ],
+      "family_records": [
+        "an6.63"
+      ]
+    },
+    {
+      "relation": [
+        "an6.63#8.1",
+        "resembling",
+        "mn13#7.1-#15.1"
+      ],
+      "family_records": [
+        "an6.63"
+      ]
+    },
+    {
+      "relation": [
+        "an6.63#8.1",
+        "resembling",
+        "mn14#6.1-#14.1"
+      ],
+      "family_records": [
+        "an6.63"
+      ]
+    },
+    {
+      "relation": [
+        "an6.63#8.10",
+        "mentions",
+        "kv8.4#4.1"
+      ],
+      "family_records": [
+        "an6.63"
+      ]
+    },
+    {
+      "relation": [
+        "an6.63#8.10",
+        "resembling",
+        "sn1.34#4.1"
+      ],
+      "family_records": [
+        "an6.63"
+      ]
+    },
+    {
+      "relation": [
+        "kv8.4#4.1",
+        "mentions",
+        "an6.63#8.10"
+      ],
+      "family_records": [
+        "an6.63"
+      ]
+    },
+    {
+      "relation": [
+        "kv8.9#37.1",
+        "mentions",
+        "an6.63#33.1"
+      ],
+      "family_records": [
+        "an6.63"
+      ]
+    },
+    {
+      "relation": [
+        "ma111",
+        "full",
+        "an6.63"
+      ],
+      "family_records": [
+        "an6.63"
+      ]
+    },
+    {
+      "relation": [
+        "mn13#7.1-#15.1",
+        "resembling",
+        "an6.63#8.1"
+      ],
+      "family_records": [
+        "an6.63"
+      ]
+    },
+    {
+      "relation": [
+        "mn14#6.1-#14.1",
+        "resembling",
+        "an6.63#8.1"
+      ],
+      "family_records": [
+        "an6.63"
+      ]
+    },
+    {
+      "relation": [
+        "sn1.34#4.1",
+        "resembling",
+        "an6.63#8.10"
+      ],
+      "family_records": [
+        "an6.63"
+      ]
+    },
+    {
+      "relation": [
+        "t57",
+        "full",
+        "an6.63"
+      ],
+      "family_records": [
+        "an6.63"
+      ]
+    },
+    {
+      "relation": [
+        "sa561",
+        "full",
+        "sn51.15"
+      ],
+      "family_records": [
+        "sn51.15"
+      ]
+    },
+    {
+      "relation": [
+        "sn51.15",
+        "full",
+        "sa561"
+      ],
+      "family_records": [
+        "sn51.15"
+      ]
+    },
+    {
+      "relation": [
+        "ma179",
+        "full",
+        "mn78"
+      ],
+      "family_records": [
+        "mn78"
+      ]
+    },
+    {
+      "relation": [
+        "mn78",
+        "full",
+        "ma179"
+      ],
+      "family_records": [
+        "mn78"
+      ]
+    },
+    {
+      "relation": [
+        "mn78#4.1",
+        "mentions",
+        "mnd13#25.1"
+      ],
+      "family_records": [
+        "mn78"
+      ]
+    },
+    {
+      "relation": [
+        "mn78#4.1",
+        "mentions",
+        "mnd4#22.1"
+      ],
+      "family_records": [
+        "mn78"
+      ]
+    },
+    {
+      "relation": [
+        "mnd13#25.1",
+        "mentions",
+        "mn78#4.1"
+      ],
+      "family_records": [
+        "mn78"
+      ]
+    },
+    {
+      "relation": [
+        "mnd4#22.1",
+        "mentions",
+        "mn78#4.1"
+      ],
+      "family_records": [
+        "mn78"
+      ]
+    },
+    {
+      "relation": [
+        "an3.101",
+        "full",
+        "sa1246"
+      ],
+      "family_records": [
+        "an3.101"
+      ]
+    },
+    {
+      "relation": [
+        "an3.101",
+        "resembling",
+        "an5.23#1.1-#2.1"
+      ],
+      "family_records": [
+        "an3.101"
+      ]
+    },
+    {
+      "relation": [
+        "an3.101",
+        "resembling",
+        "sn46.33"
+      ],
+      "family_records": [
+        "an3.101"
+      ]
+    },
+    {
+      "relation": [
+        "an5.23#1.1-#2.1",
+        "resembling",
+        "an3.101"
+      ],
+      "family_records": [
+        "an3.101"
+      ]
+    },
+    {
+      "relation": [
+        "sa1246",
+        "full",
+        "an3.101"
+      ],
+      "family_records": [
+        "an3.101"
+      ]
+    },
+    {
+      "relation": [
+        "sn46.33",
+        "resembling",
+        "an3.101"
+      ],
+      "family_records": [
+        "an3.101"
+      ]
+    },
+    {
+      "relation": [
+        "mn109",
+        "full",
+        "sn22.82"
+      ],
+      "family_records": [
+        "sn22.82",
+        "mn109"
+      ]
+    },
+    {
+      "relation": [
+        "sa58",
+        "full",
+        "sn22.82"
+      ],
+      "family_records": [
+        "sn22.82"
+      ]
+    },
+    {
+      "relation": [
+        "sn22.82",
+        "full",
+        "mn109"
+      ],
+      "family_records": [
+        "sn22.82",
+        "mn109"
+      ]
+    },
+    {
+      "relation": [
+        "sn22.82",
+        "full",
+        "sa58"
+      ],
+      "family_records": [
+        "sn22.82"
+      ]
+    },
+    {
+      "relation": [
+        "sn22.82",
+        "full",
+        "up7.006"
+      ],
+      "family_records": [
+        "sn22.82"
+      ]
+    },
+    {
+      "relation": [
+        "up7.006",
+        "full",
+        "sn22.82"
+      ],
+      "family_records": [
+        "sn22.82"
+      ]
+    },
+    {
+      "relation": [
+        "an4.200#9.1",
+        "full",
+        "mn109#10.1"
+      ],
+      "family_records": [
+        "mn109"
+      ]
+    },
+    {
+      "relation": [
+        "mn109",
+        "full",
+        "sa58"
+      ],
+      "family_records": [
+        "mn109"
+      ]
+    },
+    {
+      "relation": [
+        "mn109",
+        "full",
+        "up7.006"
+      ],
+      "family_records": [
+        "mn109"
+      ]
+    },
+    {
+      "relation": [
+        "mn109#10.1",
+        "full",
+        "an4.200#9.1"
+      ],
+      "family_records": [
+        "mn109"
+      ]
+    },
+    {
+      "relation": [
+        "mn109#10.1",
+        "full",
+        "mn44#7.1"
+      ],
+      "family_records": [
+        "mn109"
+      ]
+    },
+    {
+      "relation": [
+        "mn109#10.1",
+        "full",
+        "sn22.44#1.1"
+      ],
+      "family_records": [
+        "mn109"
+      ]
+    },
+    {
+      "relation": [
+        "mn109#10.1",
+        "full",
+        "sn41.3#5.1"
+      ],
+      "family_records": [
+        "mn109"
+      ]
+    },
+    {
+      "relation": [
+        "mn109#10.1",
+        "mentions",
+        "ne20#4.1"
+      ],
+      "family_records": [
+        "mn109"
+      ]
+    },
+    {
+      "relation": [
+        "mn109#10.1",
+        "mentions",
+        "ps1.2#65.1"
+      ],
+      "family_records": [
+        "mn109"
+      ]
+    },
+    {
+      "relation": [
+        "mn109#10.1",
+        "mentions",
+        "vb17#136.1"
+      ],
+      "family_records": [
+        "mn109"
+      ]
+    },
+    {
+      "relation": [
+        "mn44#7.1",
+        "full",
+        "mn109#10.1"
+      ],
+      "family_records": [
+        "mn109"
+      ]
+    },
+    {
+      "relation": [
+        "ne20#4.1",
+        "mentions",
+        "mn109#10.1"
+      ],
+      "family_records": [
+        "mn109"
+      ]
+    },
+    {
+      "relation": [
+        "ps1.2#65.1",
+        "mentions",
+        "mn109#10.1"
+      ],
+      "family_records": [
+        "mn109"
+      ]
+    },
+    {
+      "relation": [
+        "sa58",
+        "full",
+        "mn109"
+      ],
+      "family_records": [
+        "mn109"
+      ]
+    },
+    {
+      "relation": [
+        "sn22.44#1.1",
+        "full",
+        "mn109#10.1"
+      ],
+      "family_records": [
+        "mn109"
+      ]
+    },
+    {
+      "relation": [
+        "sn41.3#5.1",
+        "full",
+        "mn109#10.1"
+      ],
+      "family_records": [
+        "mn109"
+      ]
+    },
+    {
+      "relation": [
+        "up7.006",
+        "full",
+        "mn109"
+      ],
+      "family_records": [
+        "mn109"
+      ]
+    },
+    {
+      "relation": [
+        "vb17#136.1",
+        "mentions",
+        "mn109#10.1"
+      ],
+      "family_records": [
+        "mn109"
+      ]
+    },
+    {
+      "relation": [
+        "arv5",
+        "resembling",
+        "sn12.1-2"
+      ],
+      "family_records": [
+        "sn12.2"
+      ]
+    },
+    {
+      "relation": [
+        "d211",
+        "resembling",
+        "sn12.1-2"
+      ],
+      "family_records": [
+        "sn12.2"
+      ]
+    },
+    {
+      "relation": [
+        "ea49.5",
+        "resembling",
+        "sn12.1-2"
+      ],
+      "family_records": [
+        "sn12.2"
+      ]
+    },
+    {
+      "relation": [
+        "sa298",
+        "full",
+        "sn12.1-2"
+      ],
+      "family_records": [
+        "sn12.2"
+      ]
+    },
+    {
+      "relation": [
+        "sf165",
+        "resembling",
+        "sn12.1-2"
+      ],
+      "family_records": [
+        "sn12.2"
+      ]
+    },
+    {
+      "relation": [
+        "sf238",
+        "resembling",
+        "sn12.1-2"
+      ],
+      "family_records": [
+        "sn12.2"
+      ]
+    },
+    {
+      "relation": [
+        "sf256",
+        "resembling",
+        "sn12.1-2"
+      ],
+      "family_records": [
+        "sn12.2"
+      ]
+    },
+    {
+      "relation": [
+        "sn12.1-2",
+        "full",
+        "sa298"
+      ],
+      "family_records": [
+        "sn12.2"
+      ]
+    },
+    {
+      "relation": [
+        "sn12.1-2",
+        "full",
+        "t124"
+      ],
+      "family_records": [
+        "sn12.2"
+      ]
+    },
+    {
+      "relation": [
+        "sn12.1-2",
+        "resembling",
+        "arv5"
+      ],
+      "family_records": [
+        "sn12.2"
+      ]
+    },
+    {
+      "relation": [
+        "sn12.1-2",
+        "resembling",
+        "d211"
+      ],
+      "family_records": [
+        "sn12.2"
+      ]
+    },
+    {
+      "relation": [
+        "sn12.1-2",
+        "resembling",
+        "ea49.5"
+      ],
+      "family_records": [
+        "sn12.2"
+      ]
+    },
+    {
+      "relation": [
+        "sn12.1-2",
+        "resembling",
+        "sf165"
+      ],
+      "family_records": [
+        "sn12.2"
+      ]
+    },
+    {
+      "relation": [
+        "sn12.1-2",
+        "resembling",
+        "sf238"
+      ],
+      "family_records": [
+        "sn12.2"
+      ]
+    },
+    {
+      "relation": [
+        "sn12.1-2",
+        "resembling",
+        "sf256"
+      ],
+      "family_records": [
+        "sn12.2"
+      ]
+    },
+    {
+      "relation": [
+        "t124",
+        "full",
+        "sn12.1-2"
+      ],
+      "family_records": [
+        "sn12.2"
+      ]
+    },
+    {
+      "relation": [
+        "an3.76",
+        "full",
+        "ea-2.42"
+      ],
+      "family_records": [
+        "an3.76"
+      ]
+    },
+    {
+      "relation": [
+        "ea-2.42",
+        "full",
+        "an3.76"
+      ],
+      "family_records": [
+        "an3.76"
+      ]
+    },
+    {
+      "relation": [
+        "ne37#274.1-#276.1",
+        "mentions",
+        "sn12.38"
+      ],
+      "family_records": [
+        "sn12.38"
+      ]
+    },
+    {
+      "relation": [
+        "sa359",
+        "full",
+        "sn12.38"
+      ],
+      "family_records": [
+        "sn12.38"
+      ]
+    },
+    {
+      "relation": [
+        "sn12.38",
+        "full",
+        "sa359"
+      ],
+      "family_records": [
+        "sn12.38"
+      ]
+    },
+    {
+      "relation": [
+        "sn12.38",
+        "mentions",
+        "ne37#274.1-#276.1"
+      ],
+      "family_records": [
+        "sn12.38"
+      ]
+    },
+    {
+      "relation": [
+        "kv1.1#343.1-#345.1",
+        "mentions",
+        "sn5.10#4.1-#6.1"
+      ],
+      "family_records": [
+        "sn5.10"
+      ]
+    },
+    {
+      "relation": [
+        "mil3.1.1#8.1",
+        "mentions",
+        "sn5.10#4.1-#6.1"
+      ],
+      "family_records": [
+        "sn5.10"
+      ]
+    },
+    {
+      "relation": [
+        "mnd15#178.1-#180.1",
+        "mentions",
+        "sn5.10#4.1-#6.1"
+      ],
+      "family_records": [
+        "sn5.10"
+      ]
+    },
+    {
+      "relation": [
+        "sa-2.218",
+        "full",
+        "sn5.10"
+      ],
+      "family_records": [
+        "sn5.10"
+      ]
+    },
+    {
+      "relation": [
+        "sa1202",
+        "full",
+        "sn5.10"
+      ],
+      "family_records": [
+        "sn5.10"
+      ]
+    },
+    {
+      "relation": [
+        "sn5.10",
+        "full",
+        "sa-2.218"
+      ],
+      "family_records": [
+        "sn5.10"
+      ]
+    },
+    {
+      "relation": [
+        "sn5.10",
+        "full",
+        "sa1202"
+      ],
+      "family_records": [
+        "sn5.10"
+      ]
+    },
+    {
+      "relation": [
+        "sn5.10",
+        "mentions",
+        "t1670b2.1"
+      ],
+      "family_records": [
+        "sn5.10"
+      ]
+    },
+    {
+      "relation": [
+        "sn5.10#4.1-#6.1",
+        "mentions",
+        "kv1.1#343.1-#345.1"
+      ],
+      "family_records": [
+        "sn5.10"
+      ]
+    },
+    {
+      "relation": [
+        "sn5.10#4.1-#6.1",
+        "mentions",
+        "mil3.1.1#8.1"
+      ],
+      "family_records": [
+        "sn5.10"
+      ]
+    },
+    {
+      "relation": [
+        "sn5.10#4.1-#6.1",
+        "mentions",
+        "mnd15#178.1-#180.1"
+      ],
+      "family_records": [
+        "sn5.10"
+      ]
+    },
+    {
+      "relation": [
+        "t1670b2.1",
+        "mentions",
+        "sn5.10"
+      ],
+      "family_records": [
+        "sn5.10"
+      ]
+    },
+    {
+      "relation": [
+        "an3.111#1.1",
+        "mentions",
+        "cnd7#4.1"
+      ],
+      "family_records": [
+        "an3.111"
+      ]
+    },
+    {
+      "relation": [
+        "cnd7#4.1",
+        "mentions",
+        "an3.111#1.1"
+      ],
+      "family_records": [
+        "an3.111"
+      ]
+    },
+    {
+      "relation": [
+        "sa360",
+        "full",
+        "sn12.39"
+      ],
+      "family_records": [
+        "sn12.39"
+      ]
+    },
+    {
+      "relation": [
+        "sn12.39",
+        "full",
+        "sa360"
+      ],
+      "family_records": [
+        "sn12.39"
+      ]
+    },
+    {
+      "relation": [
+        "sa361",
+        "full",
+        "sn12.40"
+      ],
+      "family_records": [
+        "sn12.40"
+      ]
+    },
+    {
+      "relation": [
+        "sn12.40",
+        "full",
+        "sa361"
+      ],
+      "family_records": [
+        "sn12.40"
+      ]
+    },
+    {
+      "relation": [
+        "sa292",
+        "full",
+        "sn12.51"
+      ],
+      "family_records": [
+        "sn12.51"
+      ]
+    },
+    {
+      "relation": [
+        "sf159",
+        "resembling",
+        "sn12.51"
+      ],
+      "family_records": [
+        "sn12.51"
+      ]
+    },
+    {
+      "relation": [
+        "sn12.51",
+        "full",
+        "sa292"
+      ],
+      "family_records": [
+        "sn12.51"
+      ]
+    },
+    {
+      "relation": [
+        "sn12.51",
+        "resembling",
+        "sf159"
+      ],
+      "family_records": [
+        "sn12.51"
+      ]
+    }
+  ],
+  "limitations": "Not a certification of exhaustive collation or original availability beyond the existing source records. Senior5, S510 R1, SHT I11/TM639 and S474 manuscript alignment remain limited; separate MN2, MN106 and SHT V1141/1347 edition questions explicitly remain in register and dossiers. No actual publication or exact latest rendered review is claimed."
+}
