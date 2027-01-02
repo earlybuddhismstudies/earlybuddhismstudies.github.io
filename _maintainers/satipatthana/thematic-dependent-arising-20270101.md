@@ -234,3 +234,6 @@ IP-153: SHT I427 is monastic non-decline, not bojjhaṅga; SHT431 overlaps embed
 
 
 **IP-159 (One Path, Many Perspectives #90):** H322 293b5–294b6, N303 300a5–301a5 and Q984 201a–b directly document twenty-two recurrent renunciant reflections combining conduct, aggregates, mortality, separation and kamma ownership; H/N separately name breath and mindfulness establishments (H295b4–296a1/N302a3–b1) and joy-to-collection sequence. Same Tibetan translation family, bounded reading, not an identical AN 5.57/10.48 list or universal satipaṭṭhāna equivalence. See [IP-159](../integrated-path/thematic-one-path-many-perspectives-20270102.md) for precise source boundaries and new unresolved editions.
+
+
+**IP-160 (#90):** Chizhing Cz089-011 447b7–448b7 e-text supports recurring monastic review of conduct, seclusion, aggregate impermanence/corelessness, birth, aging, illness, death, separation and ownership of actions; 450a1 separately names breath mindfulness and mindfulness establishments. Tashiyangtse 416a–b and Ulaanbaatar 365b–366a selected original manuscript images corroborate mortality and kamma reflections, not an identical list or a universal satipaṭṭhāna identity. Seven original edition images show shorter conclusion; Chizhing transcription ending unverified. Exact witness ledger in IP-160.
