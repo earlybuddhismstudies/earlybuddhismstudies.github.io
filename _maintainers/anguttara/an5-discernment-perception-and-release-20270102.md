@@ -65,6 +65,10 @@ All ten received Pāli units including AN 5.150 uddāna and paṇṇāsaka endin
 
 | AN 5.150 | [an8.79](https://suttacentral.net/an8.79) | whole_context_compared | 1–2: six shared factors from AN 6.31 plus entanglement and proliferation; trainee context. |
 
+## Indirect witness and edition qualification
+
+The received Pāli reading of MN 29 is asamayavimokkha/asamayavimutti; Anālayo (2011, vol. 1, p. 199 n. 287) reports samaya variants in PTS and Siamese editions. Even with this variant, the received text explicitly excludes decline and calls the goal unshakeable; the previously reviewed EĀ 43.4 (T II 759a29–c28) has different tree imagery and emphasizes wisdom, with a warning that powers obtained through jhāna do not reach the ultimate goal. The shared functional distinction must not be made into an identical technical terminology. The prior EBS [source context audit](/study/source-context-audit.html#heartwood-and-supporting-conditions-20270102) documents the Chinese original, the CBETA apparatus and the reported edition variant; these are reused rather than claiming new facsimile collation.
+
 ## Text variants
 
 - an5.141:1.3: ādheyyamukho → ādiyyamūkho (bj); ādeyyamukho (sya-all, km); ādiyamukho (pts1ed) | momūho hoti → mando hoti momūho (bj)
