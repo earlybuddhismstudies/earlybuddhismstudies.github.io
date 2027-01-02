@@ -1,0 +1,191 @@
+{
+  "checkpoint": 31,
+  "base": "01c02d7374c33cc24fc22749fd19ef370e4c7762",
+  "source": "EBS DN11 full received comparative study reused; DN11 first prior anchor only in CO-10, now explicit family",
+  "new_family": {
+    "family": "kevatta-consciousness-and-gradual-training",
+    "roots": [
+      "dn11",
+      "da24"
+    ],
+    "basis": "Existing EBS DN11 textual study reused; frozen catalogue parallel-03.json zero-based rows 17–20 (8 directed records). Saindhavī critical verse and instruction abbreviation independently rechecked in Phur tsham 2026 web transcription at §§7,21; not manuscript image collation.",
+    "directed_edge_count": 8,
+    "witnesses": {
+      "dn11": {
+        "status": "prior-complete-received-original-reviewed-reused",
+        "basis": "EBS /texts/dn11.html prior full comparative review at 01c02d7374c33cc24fc22749fd19ef370e4c7762; DN11:8–9,67,85.18–27, DN I 214–215,222–223: instructional gradual formula and cessation-of-consciousness line. Prior root review."
+      },
+      "da24": {
+        "status": "prior-complete-received-original-and-pinned-apparatus-reviewed-reused",
+        "basis": "EBS /texts/dn11.html prior full comparative review at 01c02d7374c33cc24fc22749fd19ef370e4c7762; T I 101b–102c, 102c18–19 explicitly ends with consciousness ceasing; no variant omitting the clause in pinned CBETA apparatus."
+      },
+      "sht-sutta81": {
+        "status": "prior-printed-fragment-reviewed-reused",
+        "basis": "EBS /texts/dn11.html prior full comparative review at 01c02d7374c33cc24fc22749fd19ef370e4c7762; SHT IX 2085, X 2039 pp93–94, Brahmā dialogue and taking monk by arm; fragment does not preserve final verse or full teaching. No fresh scan collation."
+      },
+      "up2.027": {
+        "status": "prior-complete-received-derge-quotation-reviewed-reused",
+        "basis": "EBS /texts/dn11.html prior full comparative review at 01c02d7374c33cc24fc22749fd19ef370e4c7762; D4094 ju62b2–65a4, heavenly search and verse; non-arising. Selected Peking loci only. Complementary quotation with Up7.025."
+      },
+      "up7.025": {
+        "status": "prior-complete-received-derge-quotation-reviewed-reused",
+        "basis": "EBS /texts/dn11.html prior full comparative review at 01c02d7374c33cc24fc22749fd19ef370e4c7762; D4094 nyu62b2–64a6, opening and instruction with training cross-reference; complementary quotation, selected Peking loci only."
+      },
+      "saindhavi-kevatta-zx0165-yb15": {
+        "status": "prior-complete-received-edited-text-reviewed-focal-clause-rechecked",
+        "basis": "Phur tsham 2026 pp43–60, edited §7 fol85v8–86r1 and §21 fol88r1–3 directly rechecked in Academia web transcription lines23 and72; previous EBS DN11 review all 21 sections. Refers to Aṃbaṭṭha for instruction, no explicit four-jhāna formula here; verse ends with name-and-form cessation followed by monk named Aśśacī, no separate consciousness-cessation clause. No manuscript images independently collated."
+      },
+      "gilgit-kaivartin": {
+        "status": "prior-published-fragment-excerpts-reviewed-original-full-edition-open",
+        "basis": "EBS /texts/dn11.html prior full comparative review at 01c02d7374c33cc24fc22749fd19ef370e4c7762; Hartmann 2002 p147 identification fol386r1–390v1; Anālayo Levitation p14 n12 published quotation pṛthum neither explicit luminosity nor full closing clause; Zhou 2008 full unpublished edition unavailable."
+      },
+      "an3.60": {
+        "status": "prior-related-original-reviewed-reused",
+        "basis": "EBS /texts/dn11.html prior full comparative review at 01c02d7374c33cc24fc22749fd19ef370e4c7762; own narrative about three wonders, not full equivalent. Prior received comparison."
+      },
+      "t1545-kevatta-quote": {
+        "status": "prior-bounded-early-discourse-quotation-reviewed-reused-later-host",
+        "basis": "EBS /texts/dn11.html prior full comparative review at 01c02d7374c33cc24fc22749fd19ef370e4c7762; T1545 531c06–532a12 early quoted injunction alone; no later host doctrine used."
+      }
+    },
+    "edges": [
+      {
+        "source": "da24",
+        "catalogue_relation": "full",
+        "target": "dn11",
+        "disposition": "full discourse pair, received bodies previously reviewed"
+      },
+      {
+        "source": "dn11",
+        "catalogue_relation": "full",
+        "target": "da24",
+        "disposition": "full discourse pair, received bodies previously reviewed"
+      },
+      {
+        "source": "dn11",
+        "catalogue_relation": "full",
+        "target": "sht-sutta81",
+        "disposition": "catalogue full relation at fragment level; preserved focal Brahma dialogue, not full discourse or concluding verse"
+      },
+      {
+        "source": "sht-sutta81",
+        "catalogue_relation": "full",
+        "target": "dn11",
+        "disposition": "catalogue full relation at fragment level; preserved focal Brahma dialogue, not full discourse or concluding verse"
+      },
+      {
+        "source": "dn11",
+        "catalogue_relation": "full",
+        "target": "up2.027",
+        "disposition": "complementary bounded Upāyikā quotation; not independent complete discourse"
+      },
+      {
+        "source": "up2.027",
+        "catalogue_relation": "full",
+        "target": "dn11",
+        "disposition": "complementary bounded Upāyikā quotation; not independent complete discourse"
+      },
+      {
+        "source": "dn11",
+        "catalogue_relation": "full",
+        "target": "up7.025",
+        "disposition": "complementary bounded Upāyikā quotation; not independent complete discourse"
+      },
+      {
+        "source": "up7.025",
+        "catalogue_relation": "full",
+        "target": "dn11",
+        "disposition": "complementary bounded Upāyikā quotation; not independent complete discourse"
+      }
+    ],
+    "manual_relations": [
+      {
+        "source": "dn11",
+        "target": "saindhavi-kevatta-zx0165-yb15",
+        "relation": "full-received-edited-discourse-with-ancient-abbreviation-and-variant-ending"
+      },
+      {
+        "source": "dn11",
+        "target": "gilgit-kaivartin",
+        "relation": "identified-full-edited-text-unavailable-bounded-published-excerpts"
+      },
+      {
+        "source": "dn11",
+        "target": "an3.60",
+        "relation": "related-three-wonders-not-full-parallel"
+      },
+      {
+        "source": "dn11",
+        "target": "t1545-kevatta-quote",
+        "relation": "early-injunction-quotation-later-carrier"
+      },
+      {
+        "source": "up2.027",
+        "target": "up7.025",
+        "relation": "complementary-discourse-quotations-not-independent-full-witnesses"
+      }
+    ]
+  },
+  "counts": {
+    "families": 68,
+    "family_edge_records": 1316,
+    "unique_directed_catalogue_triples": 1299,
+    "manual_relation_records": 158,
+    "initial_reference_rows_crosswalked": 178,
+    "initial_reference_rows_provenance_open": 11,
+    "initial_reference_rows_remaining": 11,
+    "initial_reference_rows_awaiting_disposition": 0,
+    "initial_reference_rows_substantively_adjudicated": 189,
+    "provenance_open_originals_content_reviewed": 11
+  },
+  "external_access": {
+    "stog": [
+      {
+        "url": "https://archive.org/details/bdrc-W22083",
+        "result": "109 volumes, public domain and stream-only, access-restricted-item; direct focal page inaccessible"
+      },
+      {
+        "url": "https://huggingface.co/datasets/openpecha/stok",
+        "result": "806 page image/transcription sample, no focal volume/locus identified; viewer ClientConnectionError and search endpoint inaccessible"
+      }
+    ],
+    "saindhavi": {
+      "url": "https://www.academia.edu/171795642/The_Saindhav%C4%AB_Keva%E1%B9%A9%E1%B9%ADamah%C4%81s%C5%ABtra_from_S%C4%81%E1%B9%83m%C4%ABtiya_D%C4%ABrgh%C4%81gama_Preserved_in_Xizang",
+      "read": "Phur tsham 2026 pp43–45, §7 and §21 focal clauses and adjacent Pāli comparison; prior full EBS DN11 review reused. No original photograph. Poṭṭhapāda not edited here."
+    }
+  },
+  "propagation": {
+    "updated": [
+      "from-the-gross-to-the-subtle.html",
+      "research.html",
+      "study/source-context-audit.html",
+      "self-making-and-the-path-to-liberation.html",
+      "texts/dn11.html"
+    ],
+    "already_confirmed_current": [
+      "/study/nibbana/",
+      "/study/samadhi/"
+    ],
+    "notes": "The latter already explicitly discuss these DN11 comparisons; no redundant parallel-review claim or edits. CO10 and Self-making link into the checked EBS textual study."
+  },
+  "remaining": [
+    "Stog and Poṭṭhapāda original unavailable via current routes; full Zhou Gilgit edition, original pictures, full Peking collation open; earlier CO-10 access/provenance gaps remain.",
+    "Browser and executor failed to start, no actual visual/CI test; prior Pages and translation workflows pending at check."
+  ],
+  "conclusion": "Variant endings do not justify eternal consciousness and do not establish a fixed aggregate ladder. A lack of one final clause is not evidence that the contrary clause belongs to all recensions.",
+  "concurrent_owner_review": {
+    "repository_commit": "5579f9765c3b9452fa85c50e6b00059253326d04",
+    "scope": "Senior5 BML all surviving lines and two plates; RS22.2 BML/Allon; Tibetan D6 20 original-image focal witness editions, 3 electronic-only, 2 access gaps; narrative carrier T190 and Avadānaśataka 96. Prior owner review reused; not independently repeated vision in this checkpoint.",
+    "related_roots": [
+      "sn22.33",
+      "sn22.34",
+      "sa269",
+      "sn22.146",
+      "sn22.147",
+      "sa47",
+      "sa48"
+    ],
+    "limits": "Glass critical print/apparatus, Hi and Dr still open; no new independent Tibetan translation; count variants and apparatus discrepancies remain.",
+    "sf1": "Existing EBS Bapat 1949 p113 §9 author quotation/report in OCR, no full fragment print or photo; classified as related, not full jhāna sequence. Marked Sanskrit SBV supplied vs retained formula boundary reused."
+  }
+}

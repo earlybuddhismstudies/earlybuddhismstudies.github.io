@@ -1,6 +1,6 @@
 {
   "study": "CO-10",
-  "checkpoint": 30,
+  "checkpoint": 31,
   "base_commit": "fb216d3ff61f68db336a0058dea7be10d4e83ffa",
   "review_method": "Static extraction of eligible normalized HTML text nodes, matching the exact-key Swedish language overlay as closely as possible without browser runtime; not a visual or complete DOM test.",
   "baseline": {
@@ -13,7 +13,7 @@
     "baseline_missing_nodes_now_covered": 938,
     "baseline_missing_nodes_still_untranslated": 0,
     "remaining_baseline_english_characters": 0,
-    "locale_keys": 1236,
+    "locale_keys": 1298,
     "locale_status": "complete",
     "changed_or_added_keys": 946,
     "obsolete_removed_keys": [
@@ -45,9 +45,9 @@
       }
     ],
     "static_final": {
-      "source_main_unique_text_nodes": 1318,
-      "reader_eligible_unique_nodes": 1236,
-      "translated_or_identity_reference_keys": 1236,
+      "source_main_unique_text_nodes": 1380,
+      "reader_eligible_unique_nodes": 1298,
+      "translated_or_identity_reference_keys": 1298,
       "preserved_original_language_nodes": 82,
       "missing_reader_keys": 0,
       "retired_reader_keys": 0,
@@ -60,7 +60,7 @@
         "bo": 7,
         "zh-Hant": 18
       },
-      "method": "JS static HTML token traversal of unchanged source with exact normalization, using the EBS reader's exclusion rules and mirroring the Python inventory; no live DOM or Python test execution."
+      "method": "Checkpoint 31 fresh JS static HTML token traversal of rebased source, including concurrent Senior 5 and Kṣudrakavastu owner updates, exact normalization and EBS reader's exclusion rules. No live DOM, original-source image, or Python execution claim."
     }
   },
   "internal_link_audit": {
@@ -412,7 +412,7 @@
     "Executor unavailable; no actual browser runtime, visual testing or local Python test execution. Public Pages deployment not verified. Locale marked complete for exact static text coverage only; live reader and CI still need checking."
   ],
   "remaining_baseline_text_nodes": [],
-  "next": "Verify runtime completeness, visual layout and GitHub translation quality/Pages publication; continue remaining source-access and provenance work. Preserve all original language passages.",
+  "next": "Verify runtime and CI/Pages; seek outstanding source editions and provenance. Retain original language passages.",
   "previous_checkpoint_base": "5fb0cb552c03729ddb4cc99c263a99f6b0da9503",
-  "current_commit_base": "61ec5bdc4b540124168e3d601590cfc60feb1bc3"
+  "current_commit_base": "5579f9765c3b9452fa85c50e6b00059253326d04"
 }
