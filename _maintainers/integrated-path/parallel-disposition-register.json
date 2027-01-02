@@ -2,7 +2,7 @@
   "schema_version": 1,
   "study": "one-path-many-perspectives",
   "issue": 90,
-  "scope": "Endpoint disposition audit for 42 explicitly bounded families or related-target subfamilies; not all project families. Exact frozen keys, both directions, body and sectional relations included; duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation. Zero pending does not imply unread separate editions or future discovery are exhausted.",
+  "scope": "Endpoint disposition audit for 44 explicitly bounded families or related-target subfamilies, including contextual Arthavistara inventory; not all project families. Exact frozen keys, both directions, body and sectional relations included where indexed; newly identified owner leads explicitly labeled. Duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation. Dispositions are not a count of independent recensions. Pending AvDh leads require owner review; unread separate editions or future discovery are not exhausted.",
   "parallel_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
   "primary_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
   "status_vocabulary": {
@@ -3867,16 +3867,262 @@
           "scope": "Exact Peking printed corresponding locus not collated in owner review; no independent variant claim"
         }
       ]
+    },
+    {
+      "seeds": [
+        "Arthavistara-dharmaparyāya (D318/T97/T98)"
+      ],
+      "notes": "Explicit contextual family, not a purported full parallel to one Pāli path list. IP-140/141 owner comparisons and newly inventoried fragments. Pending exact leads transparently tracked; owner continuing, do not duplicate or assume access. Shelfmark aliases not reconciled; counts not independent witnesses.",
+      "endpoints": [
+        {
+          "id": "d318",
+          "relationship": "full received witness, contextual family",
+          "status": "bounded",
+          "evidence": "IP-140–141",
+          "scope": "Derge sa188b6–189a6,190a3–191a1,192b1–193b7 owner original comparison; not whole discourse here"
+        },
+        {
+          "id": "t97",
+          "relationship": "full received witness, contextual family",
+          "status": "bounded",
+          "evidence": "IP-140–141",
+          "scope": "T I919c9–920a17;920a29–c1;921b13–922a23 owner original comparison"
+        },
+        {
+          "id": "t98",
+          "relationship": "full received witness, contextual family",
+          "status": "bounded",
+          "evidence": "IP-140–141",
+          "scope": "T I922b20–923a13;923a26–b26;924b1–c28 owner original comparison"
+        },
+        {
+          "id": "d4060#shi23a3–23b2",
+          "relationship": "partial quotation in later carrier",
+          "status": "bounded",
+          "evidence": "IP-140–141",
+          "scope": "IP-140 owner direct paired list locus; no sequel"
+        },
+        {
+          "id": "Or.15003/323",
+          "relationship": "fragment",
+          "status": "bounded",
+          "evidence": "IP-140–141",
+          "scope": "BLSF III.1 p7 r a–e/v a–e AvDh §§11–27(?) owner read; damaged, no restored lists"
+        },
+        {
+          "id": "Or.15007/71",
+          "relationship": "fragment",
+          "status": "bounded",
+          "evidence": "IP-140–141",
+          "scope": "BLSF III.1 pp32–33 r t–z/v1–7 §§37.15–41.1 owner read, partial smṛtyupasthāna expression and prāmodyam; not complete lists"
+        },
+        {
+          "id": "Hoernle unnumbered 172/172a top middle",
+          "relationship": "fragment",
+          "status": "bounded",
+          "evidence": "IP-140–141",
+          "scope": "Hartmann pp44–45 V1–4 directly read by owner; following lines Saṅgītisūtra, not AvDh"
+        },
+        {
+          "id": "Q984",
+          "relationship": "Peking edition",
+          "status": "unavailable",
+          "evidence": "IP-140–141",
+          "scope": "Catalogue only in IP-140, exact print not obtained by owner"
+        },
+        {
+          "id": "Hartmann 1991 AvDh full edition",
+          "relationship": "edition apparatus",
+          "status": "unavailable",
+          "evidence": "IP-140–141",
+          "scope": "Full edition not consulted; §5 reconstructed secondary quotation only"
+        },
+        {
+          "id": "SHT 6 (TM 582, two pieces)",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "SHT 164d (K 452)",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "SHT 168 (K 484, 26)",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "SHT 177 (K 528, six)",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "SHT 186 (K 905, three)",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "SHT 505 (S 473)",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "SHT 652 (X 420)",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "SHT 866b–c (K 445, two)",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "SHT 869 (K 453)",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "SHT 1136a (SG 788)",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "T III M 162–3 (TTT VIII pp51–52)",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "Gilgit facsimile 10 nos3239–3240 (one leaf)",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "Hoernle 149/201",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "Hoernle 149/259",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "Hoernle frame174 top second right",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "Hoernle frame178 second row second left",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "Hoernle frame178 bottom right",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "Hoernle 149/Add.20",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "Hoernle 149/Add.30",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "Or.15007/211ra–va",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "Or.15007/334v",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "Or.15007/540",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "Or.15007/570",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "Phug brag no137 vol65 na330b3–338b6",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "sTog / Tokyo / Mongolian Kanjur reported versions",
+          "relationship": "related edition/transmission leads",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Secondary reports only; exact loci/edition identity and direct comparison open; no independent EBT count"
+        }
+      ]
     }
   ],
   "counts": {
-    "families": 43,
+    "families": 44,
     "endpoint_dispositions_including_seed_groups_aliases_and_exclusions": {
       "reviewed": 184,
-      "bounded": 204,
-      "unavailable": 51,
+      "bounded": 211,
+      "unavailable": 53,
       "excluded": 48,
-      "pending": 0
+      "pending": 25
     }
   },
   "next_scope": [
@@ -3891,6 +4137,7 @@
     "IP-128: 35 previously pending SHT/SF289 constituent entries now individually documented unavailable in current access environment (30 SHT, five exact BLSF printed pages), not reviewed; reopen only with restored image/PDF access or original edition supplied. Zero pending dispositions in scoped register does not exhaust later discovery, exact edition gaps or independent specialist collation.",
     "IP-133–135: SF285 exact print gap closed by owner; SF268 alias digital §25 bounded, print still inaccessible; T6 context and city/RS20.1 owner G19 reused, Q5595 edition access open.",
     "IP-137: G17 owner truth-oriented thought, speech, collectedness and gradual/non-gradual penetration; grouped exact body/formula and later mention dispositions. No new physical edition access.",
-    "IP-139: SN22.102/SĀ270 bounded D4060 quotation identified by ethical-purification owner; Q5561 printed edition open. IP-140 Arthavistara contextual learning support, owner full AvDh edition/fragment work continuing; not an asserted path-list parallel."
+    "IP-139: SN22.102/SĀ270 bounded D4060 quotation identified by ethical-purification owner; Q5561 printed edition open. IP-140 Arthavistara contextual learning support, owner full AvDh edition/fragment work continuing; not an asserted path-list parallel.",
+    "IP-141 AvDh owner inventory and three bounded primary edition readings; pending shelfmarks and exact edition leads now registered, pending owner review. Not a full Pāli path-list parallel."
   ]
 }
