@@ -348,3 +348,8 @@ IP-153: SHT I427 is monastic non-decline, not bojjhaṅga; SHT431 overlaps embed
 
 
 **IP-160 (#90):** Chizhing Cz089-011 447b7–448b7 e-text supports recurring monastic review of conduct, seclusion, aggregate impermanence/corelessness, birth, aging, illness, death, separation and ownership of actions; 450a1 separately names breath mindfulness and mindfulness establishments. Tashiyangtse 416a–b and Ulaanbaatar 365b–366a selected original manuscript images corroborate mortality and kamma reflections, not an identical list or a universal satipaṭṭhāna identity. Seven original edition images show shorter conclusion; Chizhing transcription ending unverified. Exact witness ledger in IP-160.
+
+
+### IP-161 — Tibetan Arthavistara contextual source review
+
+The integrated-path dossier now records selected original-image readings in Chizhing, Dodedrak, Dongkarla, Neyphug, Phajoding Ogmin and Khangsang, and the modern Pedurma comparative print. Chizhing's original 451a continues beyond its e-text cutoff into the non-trainee factors and compact closing; Dongkarla's exact final folio remains unmapped. Berlin and Dragon exact originals remain unavailable. This contextual family supports differentiated coordinated cultivation, not an identity of mindfulness establishments, dependent arising and all other frameworks. See [integrated path IP-161](/one-path-many-perspectives.html#avdh-tibetan-round63) and its witness register; no additional independent early recension or full collation is claimed.
