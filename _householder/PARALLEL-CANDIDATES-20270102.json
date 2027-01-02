@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkpoint": "2027-01-02; chapter 1 bounded audit in progress; chapters 2–20 provisional",
+  "checkpoint": "Chapter 2 interim bounded audit; chapter 1 checkpoint preserved; further fragment and cross-chapter work pending.",
   "status": "open",
   "method": "Direct one-hop registered relations whose endpoint parent UID matches a chapter seed. Directed duplicates collapsed by sorted exact endpoints and relation type. Anchored relations are not necessarily full discourse parallels; mentions may be quotation carriers. A prior inherited record is not a new inspection. A candidate absent from the archive is not necessarily lost or nonexistent. Additional independently identified witnesses remain in scope. Ne 37 is an excerpt reference restricted to 211–214; other anchored loci triggered only by the carrier are retained for transparency but excluded from the bounded candidates.",
   "summary": {
@@ -15,12 +15,15 @@
     "already_inherited": 253,
     "new_unresolved_relations": 1390,
     "audit_status_counts": {
-      "candidate-pending-connected-locus-review": 684,
-      "inherited-record-not-independently-reaudited": 195,
+      "candidate-pending-connected-locus-review": 614,
+      "inherited-record-not-independently-reaudited": 176,
+      "chapter-02-reused-documented-ebs-review": 38,
+      "chapter-02-direct-connected-passages-reviewed": 49,
       "chapter-01-reused-documented-ebs-review": 24,
       "chapter-20-connected-passages-reviewed": 21,
       "chapter-01-direct-connected-passages-reviewed": 8,
       "chapter-01-bounded-original-and-inherited-edition-comparison": 8,
+      "chapter-02-bounded-original-and-inherited-edition-comparison": 2,
       "out-of-scope-other-locus-of-Ne37-quotation-carrier": 696,
       "chapter-19-connected-passages-reviewed": 4,
       "chapter-20-reused-printed-edition-review": 2,
@@ -136,7 +139,8 @@
         "mn12#9.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -478,7 +482,8 @@
         "mn12#44.1-#45.7"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -532,7 +537,8 @@
         "ea24.6"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -577,7 +583,8 @@
         "ma202"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -586,7 +593,8 @@
         "sa861-863"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -595,7 +603,8 @@
         "t87"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -724,7 +733,8 @@
         "mn56#8.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -751,7 +761,8 @@
         "mn12#44.1-#45.7"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -1248,7 +1259,8 @@
         "mn12#9.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -1410,7 +1422,8 @@
         "an8.43"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -1419,7 +1432,8 @@
         "t88"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -1428,7 +1442,8 @@
         "t89"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -1437,7 +1452,8 @@
         "t88"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -1446,7 +1462,8 @@
         "t89"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -2111,7 +2128,8 @@
         "mn12#44.1-#45.7"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -2855,7 +2873,8 @@
         "mn12#44.1-#45.7"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -2909,7 +2928,8 @@
         "sa-2.46"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -2918,7 +2938,8 @@
         "sa1117"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -2927,7 +2948,8 @@
         "sht-sutta55"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -2981,7 +3003,8 @@
         "mn12#50.7"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -3206,7 +3229,8 @@
         "mn56"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -3344,7 +3368,8 @@
         "sa861-863"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -3353,7 +3378,8 @@
         "t87"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -3479,7 +3505,8 @@
         "sht-sutta36"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-bounded-original-and-inherited-edition-comparison",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -3488,7 +3515,8 @@
         "t757#t0591c16-#t0597c25"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -3497,7 +3525,8 @@
         "mn45#5.1-#5.8"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -3506,7 +3535,8 @@
         "mn51#8.1-#8.7"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -3515,7 +3545,8 @@
         "mn60#36.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -3758,7 +3789,8 @@
         "mn42"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -3767,7 +3799,8 @@
         "sa1042"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -3776,7 +3809,8 @@
         "sa1043"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -3794,7 +3828,8 @@
         "sa1042"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -3803,7 +3838,8 @@
         "sa1043"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -4468,7 +4504,8 @@
         "sa1043"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -4613,7 +4650,8 @@
         "t87"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -4694,7 +4732,8 @@
         "t757#t0591c16-#t0597c25"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-bounded-original-and-inherited-edition-comparison",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -4814,7 +4853,8 @@
         "t89"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -5408,7 +5448,8 @@
         "mn12#37.1-#42.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -7007,7 +7048,8 @@
         "mn12#50.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -7026,7 +7068,8 @@
         "mnd15#68.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -7044,7 +7087,8 @@
         "ps2.9#29.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -12830,7 +12874,8 @@
         "mn12"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -12839,7 +12884,8 @@
         "t757#t0591c16-#t0597c25"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -12848,7 +12894,8 @@
         "mn41"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -12857,7 +12904,8 @@
         "mn42"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -12866,7 +12914,8 @@
         "sa1042"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -12875,7 +12924,8 @@
         "sa1043"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -12902,7 +12952,8 @@
         "an8.42"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -12911,7 +12962,8 @@
         "an8.43"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -12920,7 +12972,8 @@
         "ea24.6"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -12929,7 +12982,8 @@
         "t88"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -12938,7 +12992,8 @@
         "t89"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -12974,7 +13029,8 @@
         "mn12"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -12983,7 +13039,8 @@
         "t757#t0591c16-#t0597c25"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -13109,7 +13166,8 @@
         "ma202"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -13118,7 +13176,8 @@
         "sa861-863"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -13127,7 +13186,8 @@
         "t87"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -13136,7 +13196,8 @@
         "ma202"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -13145,7 +13206,8 @@
         "sa861-863"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -13154,7 +13216,8 @@
         "t87"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -13239,7 +13302,8 @@
         "mn12"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -13248,7 +13312,8 @@
         "t757#t0591c16-#t0597c25"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -13827,7 +13892,8 @@
         "ma202"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -13836,7 +13902,8 @@
         "sa861-863"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -13845,7 +13912,8 @@
         "t87"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -13854,7 +13922,8 @@
         "mn12"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -13863,7 +13932,8 @@
         "t757#t0591c16-#t0597c25"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -13872,7 +13942,8 @@
         "mn12"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -13881,7 +13952,8 @@
         "t757#t0591c16-#t0597c25"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -13935,7 +14007,8 @@
         "mn12"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -13944,7 +14017,8 @@
         "t757#t0591c16-#t0597c25"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -13953,7 +14027,8 @@
         "mn12"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -13962,7 +14037,8 @@
         "t757#t0591c16-#t0597c25"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -14314,7 +14390,8 @@
         "t88"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -14323,7 +14400,8 @@
         "t89"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -14467,7 +14545,8 @@
         "sa684"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -14476,7 +14555,8 @@
         "sa701"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -14575,7 +14655,8 @@
         "t780b"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -14584,7 +14665,8 @@
         "t781"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -14593,7 +14675,8 @@
         "t802"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -15190,7 +15273,8 @@
         "t757#t0591c16-#t0597c25"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -15199,7 +15283,8 @@
         "t757#t0591c16-#t0597c25"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -15226,7 +15311,8 @@
         "t88"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -15235,7 +15321,8 @@
         "t89"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -15516,7 +15603,8 @@
         "t780b"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -15525,7 +15613,8 @@
         "t781"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -15534,7 +15623,8 @@
         "t802"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -15543,7 +15633,8 @@
         "t88"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     },
     {
       "relation": [
@@ -15552,7 +15643,8 @@
         "t89"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
     }
   ]
 }
