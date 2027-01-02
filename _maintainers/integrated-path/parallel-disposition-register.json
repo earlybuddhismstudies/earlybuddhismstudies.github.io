@@ -2,7 +2,7 @@
   "schema_version": 1,
   "study": "one-path-many-perspectives",
   "issue": 90,
-  "scope": "Endpoint disposition audit for 52 explicitly bounded families or related-target subfamilies, including contextual Arthavistara inventory; not all project families. Exact frozen keys, both directions, body and sectional relations included where indexed; newly identified owner leads explicitly labeled. Duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation. Dispositions are not a count of independent recensions. All currently inventoried AvDh edition leads have dispositions; unread separate editions, wider target discovery and independent specialist collation are not exhausted.",
+  "scope": "Endpoint disposition audit for 55 explicitly bounded families or related-target subfamilies, including contextual Arthavistara inventory; not all project families. Exact frozen keys, both directions, body and sectional relations included where indexed; newly identified owner leads explicitly labeled. Duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation. Dispositions are not a count of independent recensions. All currently inventoried AvDh edition leads have dispositions; unread separate editions, wider target discovery and independent specialist collation are not exhausted.",
   "parallel_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
   "primary_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
   "status_vocabulary": {
@@ -5189,14 +5189,221 @@
           "scope": "Ethical Purification owner Tamai2015 and CEToM, 7K b5–7L a3 overlapping death contemplation and restraint, δ group; no independent early discourse claim."
         }
       ]
+    },
+    {
+      "seeds": [
+        "sn22.24",
+        "sn22.29",
+        "sa3–7"
+      ],
+      "notes": "Frozen rows1073/1074; connective SĀ5 has both modules. Direct owner original reviews reused, not fresh manuscript collation. SHT IV30a spans related material through SĀ8; counted once here. Additional edition leads not independent recensions.",
+      "endpoints": [
+        {
+          "id": "sn22.24",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-168; CO-10 source-context audit checkpoints 23/24; Anicca ANI-R001/R005",
+          "scope": "CO10 owner direct received §1.2–11; knowing directly, fully understanding, dispassion and abandoning each aggregate; explicit pajahaṃ/appajahaṃ."
+        },
+        {
+          "id": "sa3",
+          "relationship": "full (range sa3-6)",
+          "status": "reviewed",
+          "evidence": "IP-168; CO-10 source-context audit checkpoints 23/24; Anicca ANI-R001/R005",
+          "scope": "CO10 owner direct T II1a–b; knows/understands, abandons/dispassion; ending suffering."
+        },
+        {
+          "id": "sa4",
+          "relationship": "full (range sa3-6)",
+          "status": "reviewed",
+          "evidence": "IP-168; CO-10 source-context audit checkpoints 23/24; Anicca ANI-R001/R005",
+          "scope": "CO10 owner direct T II1a–b; knowing, understanding, abandoning/dispassion, overcoming fear of birth/ageing/illness/death."
+        },
+        {
+          "id": "sa5",
+          "relationship": "full (range sa3-6); delight module related to SN22.29",
+          "status": "reviewed",
+          "evidence": "IP-168; CO-10 source-context audit checkpoints 23/24; Anicca ANI-R001/R005",
+          "scope": "CO10 owner direct T II1b–c; combines non-delight and understanding modules; dispassion from desire and passion, liberation of mind."
+        },
+        {
+          "id": "sa6",
+          "relationship": "full (range sa3-6)",
+          "status": "reviewed",
+          "evidence": "IP-168; CO-10 source-context audit checkpoints 23/24; Anicca ANI-R001/R005",
+          "scope": "CO10 owner direct T II1b–c; desire/passion relinquishment, liberation, overcoming fear of birth/ageing/illness/death."
+        },
+        {
+          "id": "sn22.29",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-168; CO-10 source-context audit checkpoints 23/24; Anicca ANI-R001/R005",
+          "scope": "CO10 owner direct; non-delight module, not whole SĀ5 combined length."
+        },
+        {
+          "id": "sa7",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-168; CO-10 source-context audit checkpoints 23/24; Anicca ANI-R001/R005",
+          "scope": "CO10 owner direct T II1c; closest to non-delight discourse SN22.29."
+        },
+        {
+          "id": "SHT IV 30a",
+          "relationship": "additional original-language excerpt sequence related SĀ3–8",
+          "status": "bounded",
+          "evidence": "IP-168; CO-10 source-context audit checkpoints 23/24; Anicca ANI-R001/R005",
+          "scope": "CO10 owner Anālayo2012 pp6–14 nn6–9,18,20–22,28–29,31–36,38–43 original-language excerpts; V1–4 SĀ3–4, V4–7 SĀ5, V8–10 SĀ6, R2–3 SĀ7, R4–7 SĀ8. R5 partial cessation, R6 past-consciousness, R7 suffering/emptiness/not-self extension. Exact Sander/Waldschmidt1980 pp77–78 SBB scans0091–0093 and ALTO92 inaccessible. Not full original manuscript or page collation."
+        },
+        {
+          "id": "H 150/69 (Or.15002/13)",
+          "relationship": "additional edition lead",
+          "status": "unavailable",
+          "evidence": "IP-168; CO-10 source-context audit checkpoints 23/24; Anicca ANI-R001/R005",
+          "scope": "CO10 owner Anālayo2012 nn16,19,24,30 Av–w/Ax–z/Az–B3/B3–5; BLSF II.1 2009 pp14–15 consignment only, focal original text not retrieved."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "sn22.12–14",
+        "sn22.51–52",
+        "sa1–2",
+        "sa-3.12"
+      ],
+      "notes": "Frozen exact rows1072/1727/1767/1768; split numbered range entries individually; compare scope not chronology; SĀ1/2 additional extensions and divergent uddāna.",
+      "endpoints": [
+        {
+          "id": "sn22.12",
+          "relationship": "seed; full with SN22.51/SĀ³12 group",
+          "status": "reviewed",
+          "evidence": "IP-168; CO-10 source-context audit checkpoints 23/24; Anicca ANI-R001/R005",
+          "scope": "CO10/Anicca direct received impermanence applied to five, disenchantment and dispassion/release."
+        },
+        {
+          "id": "sn22.13",
+          "relationship": "seed range member",
+          "status": "reviewed",
+          "evidence": "IP-168; CO-10 source-context audit checkpoints 23/24; Anicca ANI-R001/R005",
+          "scope": "CO10 direct received suffering applied to five."
+        },
+        {
+          "id": "sn22.14",
+          "relationship": "seed range member",
+          "status": "reviewed",
+          "evidence": "IP-168; CO-10 source-context audit checkpoints 23/24; Anicca ANI-R001/R005",
+          "scope": "CO10 direct received not-self applied to five."
+        },
+        {
+          "id": "sn22.51",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-168; CO-10 source-context audit checkpoints 23/24; Anicca ANI-R001/R005",
+          "scope": "CO10 direct received seeing impermanence/right view, reciprocal ending delight/passion."
+        },
+        {
+          "id": "sn22.52",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-168; CO-10 source-context audit checkpoints 23/24; Anicca ANI-R001/R005",
+          "scope": "CO10 direct received appropriate attention, seeing impermanence as it is, release, reciprocal ending delight/passion."
+        },
+        {
+          "id": "sa1",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "evidence": "IP-168; CO-10 source-context audit checkpoints 23/24; Anicca ANI-R001/R005",
+          "scope": "CO10 direct T II1a; impermanence and letting go, extensions suffering/emptiness/not-self, no reciprocal formula of SN22.51."
+        },
+        {
+          "id": "sa2",
+          "relationship": "full SN22.52",
+          "status": "reviewed",
+          "evidence": "IP-168; CO-10 source-context audit checkpoints 23/24; Anicca ANI-R001/R005",
+          "scope": "CO10 direct T II1a; appropriate reflection, knowing impermanence, abandoning passion/release; received extension and uddāna scope distinguished."
+        },
+        {
+          "id": "sa-3.12",
+          "relationship": "full SN22.51 group; resembling SĀ1",
+          "status": "reviewed",
+          "evidence": "IP-168; CO-10 source-context audit checkpoints 23/24; Anicca ANI-R001/R005",
+          "scope": "CO10 direct T II496b23–c02; impermanence and release, does not repeat exact Pāli reciprocal formula."
+        },
+        {
+          "id": "Kha ii 9a",
+          "relationship": "additional original-language excerpt",
+          "status": "bounded",
+          "evidence": "IP-168; CO-10 source-context audit checkpoints 23/24; Anicca ANI-R001/R005",
+          "scope": "CO10 owner Anālayo2020 pp66–68 quotes 1913 p580, 9a2+4 abbreviation/not-self; original Khadalik edition page not inspected. No complete source body."
+        },
+        {
+          "id": "Zhang 1996 Old Uyghur SA fragment",
+          "relationship": "additional edition lead SĀ1–3/5/8",
+          "status": "unavailable",
+          "evidence": "IP-168; CO-10 source-context audit checkpoints 23/24; Anicca ANI-R001/R005",
+          "scope": "CO10 owner Zhang1996 pp348–355 focal350–351; Anālayo2012 nn2,9,11,16,24,38 and 2020 p66 n22, fragment A18 associated SĀ1 extra characteristics. Original print and physical manuscript identity unverified; one bibliographic group, not five witnesses, not C57."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "sn22.9–11",
+        "sa8",
+        "sa79",
+        "up9.001"
+      ],
+      "notes": "Frozen rows1799/2383; SN22.9–11 and SĀ8/79 owner originals; Up9.001 electronic quotation independently reread here; SHT IV30a and Old Uyghur overlap documented above without new count.",
+      "endpoints": [
+        {
+          "id": "sn22.9",
+          "relationship": "seed range member",
+          "status": "reviewed",
+          "evidence": "IP-168; CO-10 source-context audit checkpoints 23/24; Anicca ANI-R001/R005",
+          "scope": "CO10 direct; impermanence past/future/present; different response to each time, not ontology of time."
+        },
+        {
+          "id": "sn22.10",
+          "relationship": "seed range member",
+          "status": "reviewed",
+          "evidence": "IP-168; CO-10 source-context audit checkpoints 23/24; Anicca ANI-R001/R005",
+          "scope": "CO10 direct; same temporal responses with suffering."
+        },
+        {
+          "id": "sn22.11",
+          "relationship": "seed range member",
+          "status": "reviewed",
+          "evidence": "IP-168; CO-10 source-context audit checkpoints 23/24; Anicca ANI-R001/R005",
+          "scope": "CO10 direct; same temporal responses with not-self."
+        },
+        {
+          "id": "sa8",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-168; CO-10 source-context audit checkpoints 23/24; Anicca ANI-R001/R005",
+          "scope": "CO10 direct T II1c23–2a1; impermanence then suffering/emptiness/not-self abbreviated extension, non-delight and cessation."
+        },
+        {
+          "id": "sa79",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-168; CO-10 source-context audit checkpoints 23/24; Anicca ANI-R001/R005",
+          "scope": "CO10 direct T II20a11–24; extended temporal explanation; T II20a20 CBETA 有 vs Taishō 欲 (ANI-R005), not a metaphysical claim."
+        },
+        {
+          "id": "up9.001",
+          "relationship": "resembling; quotation of related not-self discourse",
+          "status": "bounded",
+          "evidence": "IP-168; direct pinned original and CO10 checkpoint23",
+          "scope": "Direct D4094 nyu77b.5–7, Esukhia pin174653137d62af481f53c6ae3dc842bf8629323e blob3f9e2cf8242fece0bb3649d167f54842cf84bc80 lines1219–1221 within catalogued 77b4–7 / Q thu123a3–7. Not-self of past/future/present, past equanimity, future non-delight, present disenchantment/dispassion. 77b.7 repeats form after naming other four; preserve wording. No explicit cessation clause in this closing formula or impermanence label; not emended. Published apparatus CO10 reports Q/N pa vs BCDG par mi; Q print not directly read. Earlier CO10 direct reading reused and focal electronic original reread."
+        }
+      ]
     }
   ],
   "counts": {
-    "families": 52,
+    "families": 55,
     "endpoint_dispositions_including_seed_groups_aliases_and_exclusions": {
-      "reviewed": 222,
-      "bounded": 347,
-      "unavailable": 40,
+      "reviewed": 242,
+      "bounded": 350,
+      "unavailable": 42,
       "excluded": 55,
       "pending": 0
     }
@@ -5235,6 +5442,7 @@
     "IP-164: MN28/MĀ30, SN22.48/SĀ55 and SN56.13–14/SN22.105/SĀ71 contextual group added; exact frozen relation rows 175/895/1723/1762/6795/6806/7187 and cross-reference 1876. 50 groups, 637 dispositions; no pending scoped entries, no new manuscript access. Distinguish grasping aggregates, structural truth analogy and formula parallels. MN38 related family and remaining exact edition/cross-study closure still open.",
     "IP-165: MN38/MĀ201/EĀ21.3/SHT-sutta48 whole/resembling family and exact 13 frozen body/formula/mention rows reconciled; IP-49/53 print, supplement and limited facsimile access already resolved, not new rereads. Eleven pinned Pāli roots consulted at selected sections; MN148/MN107 family crossreferences. 51 groups, 655 dispositions. No pending within inventory; later quotation leads not independent early parallels. Further exact edition access and final cross-study QA/live publication remain open.",
     "IP-166: Heidelberg IIIF manifest and explicit full JPEGs recovered (pp75,76,78,100–106); visual reading pp100–104 complete for relevant composite scope. Read individual transcription pp75/76/78 and remaining pp105–106 after executor returns, then independently assign SHT I616/617/692/693. No status change for four; 51 families/655 dispositions. Earlier bot-challenge access result superseded, not erased.",
-    "IP-167: AN5.57 related family frozen rows 310/490 and bounded fifth-reflection/Tocharian contextual controls dispositioned (owner original reviews reused, not fresh manuscript collation). DN14/DĀ1 and AvDh cross-referenced without duplicate counts. 52 families, 664 dispositions (222 reviewed,347 bounded,40 unavailable,55 excluded). SHT edition source pages remain inaccessible through current executor/browser/web; no source status promotion."
+    "IP-167: AN5.57 related family frozen rows 310/490 and bounded fifth-reflection/Tocharian contextual controls dispositioned (owner original reviews reused, not fresh manuscript collation). DN14/DĀ1 and AvDh cross-referenced without duplicate counts. 52 families, 664 dispositions (222 reviewed,347 bounded,40 unavailable,55 excluded). SHT edition source pages remain inaccessible through current executor/browser/web; no source status promotion.",
+    "IP-168: three aggregate families, frozen rows1072–1074/1727/1767–1768/1799/2383, 25 new dispositions (20 reviewed,3 bounded,2 unavailable). CO10 direct originals reused; D4094 Up9.001 electronic focal reread. SHT IV30a and Kha ii9a excerpts bounded, H150/69 and Zhang1996 original access gaps. Preserve Up9.001 not-self, temporal response variants, repeated form and no silent emendation. No independent manuscript collation. 55 families/689 dispositions; Tripāṭhī exact constituent review and live/visual QA remain open."
   ]
 }
