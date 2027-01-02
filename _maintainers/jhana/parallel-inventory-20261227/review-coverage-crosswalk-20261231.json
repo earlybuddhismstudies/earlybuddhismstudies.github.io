@@ -73,14 +73,14 @@
   ],
   "summary": {
     "frozen_pairs": 1219,
-    "indexed_pairs": 1214,
-    "unmapped_pairs": 5,
+    "indexed_pairs": 1215,
+    "unmapped_pairs": 4,
     "base_groups_with_index_records": 221,
-    "base_groups_all_pairs_mapped": 216,
+    "base_groups_all_pairs_mapped": 217,
     "base_groups_unmapped_entirely": 0,
     "routing_classes": {
       "review-record": 755,
-      "related-or-bounded-record": 344,
+      "related-or-bounded-record": 345,
       "unresolved-or-locator-only": 78,
       "mixed-review-and-gap-records": 32,
       "screen-only": 5
@@ -486,6 +486,11 @@
       "blob": "b8f65905f230eb8c7454ac94c93039b92d97ce62",
       "base_revision": "ed7f69fb46c4bb995a1bbad5c63b3c49634fdc7f",
       "scope": "Direct Wille p83/135 print pages with pinned focal Pāli clauses; three exact Hartmann catalog-only gaps."
+    },
+    "review-mn152-sht1226-20270102.md": {
+      "blob": "9257a81aaa663df3a7d138835e0b4f58c06b6c8c",
+      "base_revision": "6278759042671a94b1c876dfd8b680754f3c6b7a",
+      "scope": "Direct SHT VI 1226 printed Sanskrit fragment 22–24 pp. 19, 33–34; Pāli focal clauses and bounded reuse of prior SĀ 282 assessment."
     }
   },
   "review_references": [
@@ -7240,6 +7245,13 @@
       "kind": "unresolved-or-locator-only",
       "status": "exact-edition-unavailable",
       "notes": "Hartmann 1991 pp228–234; not read."
+    },
+    {
+      "source": "review-mn152-sht1226-20270102.md",
+      "locator": "L1",
+      "kind": "related-or-bounded-record",
+      "status": "direct-original-language-fragment-bounded",
+      "notes": "Faculty development and equanimity, empty dwelling closing; no surviving numbered dhyāna formula. Distinguish adjoining SĀ 281/304 fragments."
     }
   ],
   "pairs": [
@@ -21961,6 +21973,18 @@
       "refs": [
         999
       ]
+    },
+    {
+      "base": "mn152",
+      "witness": "sht-sutta70",
+      "inventory": [
+        "parallel-07.json",
+        2
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        1000
+      ]
     }
   ],
   "base_routing": [
@@ -22709,8 +22733,8 @@
     {
       "base": "mn152",
       "total": 2,
-      "matched": 1,
-      "review": 1,
+      "matched": 2,
+      "review": 2,
       "gap": 0
     },
     {
