@@ -36,3 +36,8 @@
 @container (max-width: 600px) {
   #simile-list .simile-index-ref { text-align: left; }
 }
+
+/* Source-linked individual motif illustrations. */
+.simile-study-figure{max-width:540px;margin:1.15rem auto;text-align:center}
+.simile-study-figure img{display:block;width:100%;height:auto;max-width:100%;aspect-ratio:3/2;object-fit:contain}
+.simile-study-figure figcaption{margin-top:.35rem}
