@@ -80,9 +80,9 @@
     "base_groups_unmapped_entirely": 0,
     "routing_classes": {
       "review-record": 755,
-      "related-or-bounded-record": 382,
-      "unresolved-or-locator-only": 49,
-      "mixed-review-and-gap-records": 33
+      "related-or-bounded-record": 384,
+      "unresolved-or-locator-only": 48,
+      "mixed-review-and-gap-records": 32
     },
     "unmatched_source_records": 25
   },
@@ -570,6 +570,11 @@
       "blob": "2210ca15061c7d5075c0e80b830ddb9dc6b0ca82",
       "base_revision": "e705b9f9ca7b67d89ee861c0a95fc3fcb5a182b7",
       "scope": "Reused current EBS direct owner print readings: MN64 SHT57, MN38 SHT48, DN29 SHT39, DN34 SHT22; exact original access gaps superseded at printed scope. SF272 bounded quotation/faded image, full print gap remains. Four bounded route promotions, one mixed."
+    },
+    "review-cangi-brekke-sht25-and-sf58-20270102.md": {
+      "blob": "ef6c8d27199a16875b5b17c237e97ebf911135d5",
+      "base_revision": "05ba5bca8af27a40e38b0821c43027cfae7fec9b",
+      "scope": "Direct prior owner Brekke earlier edition and SHT25 print rechecks verified; exact frozen catalogue group identity. Hartmann 2000 bounded reprint of Hoernle 1991 fragment131, SF58 full edition open. Two bounded routes, one mixed."
     }
   },
   "review_references": [
@@ -7835,6 +7840,27 @@
       "kind": "mixed-review-and-gap-records",
       "status": "SHT V1024 M377 catalogue p8 and faded plate3 inspected by owner; actual Waldschmidt 1968 pp8–9 bounded Sanskrit quotation in Ito 2025 examined with supplied sections. Eightfold path among seven groups, no stage/factor assignment. Full edition pp3–16 and school affiliation remain unresolved.",
       "notes": "Reuse directly documented owner reading at precise scope, not fresh or independent whole-witness inspection. Earlier flags superseded only as stated."
+    },
+    {
+      "source": "review-cangi-brekke-sht25-and-sf58-20270102.md",
+      "locator": "MN95 → SF7",
+      "kind": "related-or-bounded-record",
+      "status": "EBS Ethical Purification direct Brekke 2000 p55 group1 and II.1 both sides; p60 6v6 gladness after reflection, pp60–61 and II.7 tiny uncertain fragments; Hartmann 2002 same manuscript. Original focal print/image access superseded; no numbered jhāna or new independent witness.",
+      "notes": "Direct originally documented owner evidence reused; preserve material damage and distinct separate edition gaps."
+    },
+    {
+      "source": "review-cangi-brekke-sht25-and-sf58-20270102.md",
+      "locator": "MN95 → SHT Sūtra 25",
+      "kind": "related-or-bounded-record",
+      "status": "Pinned exact group 883, IV165.29–31, V1025A all previously direct print; VII p241,274 corrections, III883a/V1025 photos, IV165.42 reassignment. 883b uncertain and extra 177 n5 full FakSHT print remains open outside nominated group. SF49 separate. No numbered stage.",
+      "notes": "Direct originally documented owner evidence reused; preserve material damage and distinct separate edition gaps."
+    },
+    {
+      "source": "review-cangi-brekke-sht25-and-sf58-20270102.md",
+      "locator": "DN29 → SF58",
+      "kind": "mixed-review-and-gap-records",
+      "status": "Previously directly examined Hartmann 2000 pp362–366 reprinted bounded Hoernle 1991 fragment131, final-item mnemonic. Original 1991 pp228–234 and full DĀG15 remain open; preliminary title/filiation distinction; no full jhāna passage.",
+      "notes": "Direct originally documented owner evidence reused; preserve material damage and distinct separate edition gaps."
     }
   ],
   "pairs": [
@@ -21608,9 +21634,10 @@
         "parallel-09.json",
         30
       ],
-      "routing_class": "mixed-review-and-gap-records",
+      "routing_class": "related-or-bounded-record",
       "refs": [
-        914
+        914,
+        1073
       ]
     },
     {
@@ -21620,9 +21647,10 @@
         "parallel-09.json",
         31
       ],
-      "routing_class": "mixed-review-and-gap-records",
+      "routing_class": "related-or-bounded-record",
       "refs": [
-        915
+        915,
+        1074
       ]
     },
     {
@@ -22619,9 +22647,10 @@
         "parallel-04.json",
         99
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "mixed-review-and-gap-records",
       "refs": [
-        999
+        999,
+        1075
       ]
     },
     {
@@ -23692,8 +23721,8 @@
       "base": "mn95",
       "total": 5,
       "matched": 5,
-      "review": 2,
-      "gap": 3
+      "review": 4,
+      "gap": 1
     },
     {
       "base": "mn98",
@@ -24423,5 +24452,5 @@
       "sf63": "Hartmann 1991: 258–260"
     }
   },
-  "next": "MN13, MN113, MN140: 9 frozen rows routed; direct focal Chinese rechecks and prior complete original EBS comparisons reused, including Derge Up1.041 with Peking and citation limits. 59 remaining unmapped rows. MN119/MN138/MN32/SN22.95/SN6.15: all 20 frozen rows routed; SHT V1141 and 1346 direct bounded print; SHT V1347 additional direct contextual witness, T154.16 direct chapter, SHT11 reused print. Remaining 59 unmapped rows. Revisit earlier access gaps and uncollated editions. SHT IX2753 print now acquired: fragment c examined, title identification explicit; VIII supplement and exact corresponding locus remain open. DN28/MN38/MN50/MN95: all 20 frozen routes accounted with direct SHT42 and Hartmann 2002 MN95 Sanskrit evidence; exact SF61, SF49, SHT48 supplements, SHT25 supplements and earlier Brekke print remain open. MN35 all six frozen routes accounted; Bongard-Levin 1989 fragment IA p.509 and Schøyen 2372/1/1 original edition availability remain open, Peking Q5595 thu36a2–6 not yet directly compared. Continue 59 unmapped rows. Dhp27, MN141 and MN146: all 18 frozen routes accounted using previous directly documented EBS original readings; MN141 SHT Sūtra 11 group exact related locus and apparatus still open. MN35 subsequently routed. DN21/MN100 all 14 remaining frozen relations routed; SF139, SHT54 (Wille p.8 identity only), SF63, further SHT33/40 leaf and SF241 original print apparatus remain open. No numbered stage identified in sound/emergence episodes. Continue 59 unmapped relations in largest uncovered groups, while revisiting source-access gaps. DN22 and MN56 all 16 frozen rows routed, not all reviewed; SF109, SF281, SF72, SF97 and SHT17 remain independent edition gaps, SHT11 damaged readings/identity bounded. Derge Up4.096 and Up3.104 read directly; Peking tu 281a4 and tu 216b7 not collated. Next 59 unmapped rows: next largest uncovered families after checking EBS research. DN27 and MN99 all 18 frozen rows routed; SHT 1583, SHT 1210, Peking Up3.104 (tu 216b7), and SF277 printed apparatus/identity remain open; do not count as complete. DN16 all 42 frozen rows routed; do not close research until SF272 M377 edition, SF54 Hartmann pp166–194, SF285 complete Wille edition, SHT Sūtra 5 remaining components, GF20 article/plates and other earlier source limits resolved where possible. Continue remaining 59 unmapped rows, prioritize largest uncovered base families, and reuse existing EBS work. Exact SF268 alias and SF285 partial original found; related lay record synchronized. Resolve MN128 reader-branch register-copy and environment checks and integrate without overwriting concurrent research; then verify deployment. MN22 all frozen rows routed; Senior 5 CKM237 original Glass 2007 p.136 ll.18–19 remains unreviewed. Continue remaining unmapped groups (next large groups after checking existing research). The Gilgit electronic edition and printed SHT VI1384 evidence are recovered; exact print apparatus or recurrent occurrence remains qualified. Pursue exact Catuṣpariṣatsūtra II.8, SF259 Wal10.8 printed edition, SHT33 nominated loci, SHT V pp.266f (VII1714 reference), MN86 exact Enomoto 1994, SHT I160c and VI1561; DN14, MN85 and MN66 edition gaps remain open. Verify deployment separately; a mapped relation is not a completion measure. SF288 direct print recovered and MN36/SHT40 exact listed loci reconciled; 106 unresolved/mixed frozen routes, alongside 25 separately reconciled historical unmatched records (see legacy-source-dispositions-20270102.json, including two edition gaps). Official RS12 original transcription and printed Liu Kāyabhāvanasūtra collation remain open; do not count editorial summaries as reading. Seven Jain resembling routes now directly read in Prakrit, with Thag15.2 25.17/25.27 locator correction; related only, not Buddhist witnesses, no independent historical or edition count. Current 99 frozen route gaps. Latest checkpoint supersedes historical counts: 1,219/1,219 indexed, 755 review, 370 bounded, 58 unresolved and 36 mixed (94 open). SF40 named Sanskrit quotation read; Hahn pp205–224 and Tibetan quote open. SF1/SF91/SF95/SF96 print gaps remain. No publication or final acceptance inferred. Latest count supersedes earlier checkpoints: 1,219 routed, 755 review, 371 bounded, 52 unresolved, 41 mixed (93 open). SF32 complete bounded earlier report; SF29 partial printed, SF250 reproduced earlier excerpt, SHT60 three directions have bounded prior original comparison plus target gaps; SF259 supplied-text correction. No new independent manuscript count or publication claim. MN86 edition handoff: both SHT I160c and VI1561 printed pages directly documented by Path, SHT I160c and Hoernle joined leaf photographs checked; D341 and T202 focal comparison with later Schmidt/Peking prints. Enomoto 1994 pp22–23, Mouton plate, VI1561 photo and alignment, remaining edition comparisons open. Counts unchanged: 93 open frozen routes. History #134 direct SHT60 printed-entry handoff resolves exact nominated edition access for MN26, MN85, DN14 and Iti45; bounded contextual/Upaga loci, not specific target passages or new counted manuscripts. TITUS Bernhard Uv9.13–15 rechecked; SF3 print p174 still open, now mixed. Prior printed CPS II.8 and other original gaps remain. Latest count: 1219 routed / 755 review / 375 bounded / 51 unresolved / 38 mixed = 89 open. Publication unverified. Vaidya numbering (7) provides a direct alternate electronic edition locus for SN45.8/ARV7, with separate [19] definition and unresolved print/apparatus/citation genealogy; now bounded, not independent early evidence. SF132 exact Pischel 1904a print still inaccessible. Latest 1219 routed / 755 review / 376 bounded / 51 unresolved / 37 mixed = 88 open. Publication unverified. Waldschmidt 1970 p43 n3 establishes SF277=SHT1583 (formerly S489), one physical source; exact print extracted text and marked electronic restoration boundaries checked. New directly checked D3 ca 48b.3–49b.2 Vinaya counterpart, distinct from Up3.104. Peking edition, catalogue print, reprint and original material not visually collated. Latest 1219 routed / 755 review / 378 bounded / 50 unresolved / 36 mixed = 86 open. Publication unverified. SF109 actual two-sided facsimile visually examined in Scherrer-Schaub 2016 p165 fig8.4; readable Sanskrit transcription remains open. Authorized same-edition Uv9.13–15,17 checked, no new independent text; SF3 print p174 open. SF132 distinct 1904b found, 1904a remains open. Counts unchanged, 86 open. No publication verification. MN56 Up4.096 Peking Q5595 tu281a.4–283b.1 owner visual comparison reused with exact source/image hashes; no numerical change, prior edition gap superseded at these loci. Up3.104 tu216b.7 and Derge printed folios still open. Exact EBS direct owner handoffs: MN64 SHT57 joined pieces, MN38 SHT48 supplements/photographic identity, DN29 SHT39 all three nominated prints, DN34 SHT22 all ten nominated prints bounded. SF272 bounded source quotation and actual faded image previously inspected, full print gap now mixed. 1219 routed / 755 review / 382 bounded / 49 unresolved / 33 mixed = 82 open. No full independent manuscript count or publication claim."
+  "next": "MN13, MN113, MN140: 9 frozen rows routed; direct focal Chinese rechecks and prior complete original EBS comparisons reused, including Derge Up1.041 with Peking and citation limits. 59 remaining unmapped rows. MN119/MN138/MN32/SN22.95/SN6.15: all 20 frozen rows routed; SHT V1141 and 1346 direct bounded print; SHT V1347 additional direct contextual witness, T154.16 direct chapter, SHT11 reused print. Remaining 59 unmapped rows. Revisit earlier access gaps and uncollated editions. SHT IX2753 print now acquired: fragment c examined, title identification explicit; VIII supplement and exact corresponding locus remain open. DN28/MN38/MN50/MN95: all 20 frozen routes accounted with direct SHT42 and Hartmann 2002 MN95 Sanskrit evidence; exact SF61, SF49, SHT48 supplements, SHT25 supplements and earlier Brekke print remain open. MN35 all six frozen routes accounted; Bongard-Levin 1989 fragment IA p.509 and Schøyen 2372/1/1 original edition availability remain open, Peking Q5595 thu36a2–6 not yet directly compared. Continue 59 unmapped rows. Dhp27, MN141 and MN146: all 18 frozen routes accounted using previous directly documented EBS original readings; MN141 SHT Sūtra 11 group exact related locus and apparatus still open. MN35 subsequently routed. DN21/MN100 all 14 remaining frozen relations routed; SF139, SHT54 (Wille p.8 identity only), SF63, further SHT33/40 leaf and SF241 original print apparatus remain open. No numbered stage identified in sound/emergence episodes. Continue 59 unmapped relations in largest uncovered groups, while revisiting source-access gaps. DN22 and MN56 all 16 frozen rows routed, not all reviewed; SF109, SF281, SF72, SF97 and SHT17 remain independent edition gaps, SHT11 damaged readings/identity bounded. Derge Up4.096 and Up3.104 read directly; Peking tu 281a4 and tu 216b7 not collated. Next 59 unmapped rows: next largest uncovered families after checking EBS research. DN27 and MN99 all 18 frozen rows routed; SHT 1583, SHT 1210, Peking Up3.104 (tu 216b7), and SF277 printed apparatus/identity remain open; do not count as complete. DN16 all 42 frozen rows routed; do not close research until SF272 M377 edition, SF54 Hartmann pp166–194, SF285 complete Wille edition, SHT Sūtra 5 remaining components, GF20 article/plates and other earlier source limits resolved where possible. Continue remaining 59 unmapped rows, prioritize largest uncovered base families, and reuse existing EBS work. Exact SF268 alias and SF285 partial original found; related lay record synchronized. Resolve MN128 reader-branch register-copy and environment checks and integrate without overwriting concurrent research; then verify deployment. MN22 all frozen rows routed; Senior 5 CKM237 original Glass 2007 p.136 ll.18–19 remains unreviewed. Continue remaining unmapped groups (next large groups after checking existing research). The Gilgit electronic edition and printed SHT VI1384 evidence are recovered; exact print apparatus or recurrent occurrence remains qualified. Pursue exact Catuṣpariṣatsūtra II.8, SF259 Wal10.8 printed edition, SHT33 nominated loci, SHT V pp.266f (VII1714 reference), MN86 exact Enomoto 1994, SHT I160c and VI1561; DN14, MN85 and MN66 edition gaps remain open. Verify deployment separately; a mapped relation is not a completion measure. SF288 direct print recovered and MN36/SHT40 exact listed loci reconciled; 106 unresolved/mixed frozen routes, alongside 25 separately reconciled historical unmatched records (see legacy-source-dispositions-20270102.json, including two edition gaps). Official RS12 original transcription and printed Liu Kāyabhāvanasūtra collation remain open; do not count editorial summaries as reading. Seven Jain resembling routes now directly read in Prakrit, with Thag15.2 25.17/25.27 locator correction; related only, not Buddhist witnesses, no independent historical or edition count. Current 99 frozen route gaps. Latest checkpoint supersedes historical counts: 1,219/1,219 indexed, 755 review, 370 bounded, 58 unresolved and 36 mixed (94 open). SF40 named Sanskrit quotation read; Hahn pp205–224 and Tibetan quote open. SF1/SF91/SF95/SF96 print gaps remain. No publication or final acceptance inferred. Latest count supersedes earlier checkpoints: 1,219 routed, 755 review, 371 bounded, 52 unresolved, 41 mixed (93 open). SF32 complete bounded earlier report; SF29 partial printed, SF250 reproduced earlier excerpt, SHT60 three directions have bounded prior original comparison plus target gaps; SF259 supplied-text correction. No new independent manuscript count or publication claim. MN86 edition handoff: both SHT I160c and VI1561 printed pages directly documented by Path, SHT I160c and Hoernle joined leaf photographs checked; D341 and T202 focal comparison with later Schmidt/Peking prints. Enomoto 1994 pp22–23, Mouton plate, VI1561 photo and alignment, remaining edition comparisons open. Counts unchanged: 93 open frozen routes. History #134 direct SHT60 printed-entry handoff resolves exact nominated edition access for MN26, MN85, DN14 and Iti45; bounded contextual/Upaga loci, not specific target passages or new counted manuscripts. TITUS Bernhard Uv9.13–15 rechecked; SF3 print p174 still open, now mixed. Prior printed CPS II.8 and other original gaps remain. Latest count: 1219 routed / 755 review / 375 bounded / 51 unresolved / 38 mixed = 89 open. Publication unverified. Vaidya numbering (7) provides a direct alternate electronic edition locus for SN45.8/ARV7, with separate [19] definition and unresolved print/apparatus/citation genealogy; now bounded, not independent early evidence. SF132 exact Pischel 1904a print still inaccessible. Latest 1219 routed / 755 review / 376 bounded / 51 unresolved / 37 mixed = 88 open. Publication unverified. Waldschmidt 1970 p43 n3 establishes SF277=SHT1583 (formerly S489), one physical source; exact print extracted text and marked electronic restoration boundaries checked. New directly checked D3 ca 48b.3–49b.2 Vinaya counterpart, distinct from Up3.104. Peking edition, catalogue print, reprint and original material not visually collated. Latest 1219 routed / 755 review / 378 bounded / 50 unresolved / 36 mixed = 86 open. Publication unverified. SF109 actual two-sided facsimile visually examined in Scherrer-Schaub 2016 p165 fig8.4; readable Sanskrit transcription remains open. Authorized same-edition Uv9.13–15,17 checked, no new independent text; SF3 print p174 open. SF132 distinct 1904b found, 1904a remains open. Counts unchanged, 86 open. No publication verification. MN56 Up4.096 Peking Q5595 tu281a.4–283b.1 owner visual comparison reused with exact source/image hashes; no numerical change, prior edition gap superseded at these loci. Up3.104 tu216b.7 and Derge printed folios still open. Exact EBS direct owner handoffs: MN64 SHT57 joined pieces, MN38 SHT48 supplements/photographic identity, DN29 SHT39 all three nominated prints, DN34 SHT22 all ten nominated prints bounded. SF272 bounded source quotation and actual faded image previously inspected, full print gap now mixed. 1219 routed / 755 review / 382 bounded / 49 unresolved / 33 mixed = 82 open. No full independent manuscript count or publication claim. MN95 SF7 Brekke original focal edition/plates and SHT25 exact named group plus supplements verified from earlier EBS direct owner audits; two bounded promotions. DN29 SF58 Hartmann 2000 excerpt of Hoernle 1991 fragment131 verified, exact earlier full print remains mixed. 1219 routed / 755 review / 384 bounded / 48 unresolved / 32 mixed = 80 open. No publication claim."
 }
