@@ -226,3 +226,7 @@ IP-89–92 (#90): SN12.65 family and Gilgit Vinaya fol44v–46r; ancient eightfo
 
 ### Integrated-path round25 — Tibetan and Gilgit ancient-path witnesses
 D1 ka109a–112a and Gilgit fol44v–46r directly support separate arising (consciousness→name-and-form onward), cessation (ignorance onward), wise attention, fourfold-knowledge-through-formations and ancient-eightfold-path routes. Tibetan 109b2 anomalous becoming in place of craving, normal 110a2 summary. T1444 1036c01–03 is a title-only parallel in same Vinaya narrative, not underlying chain evidence. See [IP-93–95](integrated-path/thematic-one-path-many-perspectives-20270102.md).
+
+
+### Integrated-path #90 checkpoint 26 — conditional rather than identical practice groups
+SN46.2/51–53 with SĀ715,713,714 (owner register): distinguish **nourishes** from **is defined as** and **adapts to present state**. SĀ715 specifies four establishments, four right efforts and four dhyānas as nourishment; Pāli nourishment descriptions are broader. SN46.53/SĀ714 explicitly vary cultivation with sluggishness or agitation. Existing SN48.43 equivalence and SN51.13 effort-task inclusion remain separate edge types; AN5.1/2 trainee powers are not the standard five-power list. See #90 IP-96–98.
