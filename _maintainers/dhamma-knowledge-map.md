@@ -298,3 +298,7 @@ IP-141 owner D318/T97/T98 and bounded Or.15003/323, Or.15007/71, Hoernle 172/172
 
 ### Integrated-path #90 checkpoint 48 — further bounded Arthavistara Sanskrit evidence
 IP-142 four indexed printed-transcription readings Or.15007/211,334,540,570 (BLSF III.1 pp63,98,141,149–150), no PDF/facsimile access. Partial learning, cultivation, happiness, thorn, mortality and renewed existence; adjacent Daśottara/Saṅgītisūtra portions not AvDh. No complete reconstructed sequence, new graph edge, or grade. Remaining 21 owner leads open.
+
+
+### Integrated-path #90 checkpoint 49 — bilingual Arthavistara
+IP-143 revised TT VIII G Blatt A/B/C printed original transcriptions Hartmann–Maue1996 pp155–161, visually checked key pages. U6862a Vc partial Sanskrit plural establishment term; whole four/cultivation phrase supplied by comparative locus. Other damaged leaves preserve ethical reflection, impediments, joy and painful renewed existence; variant/abbreviated sequences, not identical lists or techniques. IP-144 exact catalogue access dispositions; no new graph edge or grade.
