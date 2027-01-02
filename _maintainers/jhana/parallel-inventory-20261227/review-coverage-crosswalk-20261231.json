@@ -80,10 +80,9 @@
     "base_groups_unmapped_entirely": 0,
     "routing_classes": {
       "review-record": 755,
-      "related-or-bounded-record": 352,
+      "related-or-bounded-record": 356,
       "unresolved-or-locator-only": 74,
-      "mixed-review-and-gap-records": 34,
-      "screen-only": 4
+      "mixed-review-and-gap-records": 34
     },
     "unmatched_source_records": 25
   },
@@ -501,6 +500,11 @@
       "blob": "49f4a714ed0ac26cf40bf8a848377d4c7fa498b3",
       "base_revision": "df632ede81fcc77314631f5ee647735d5f4a8801",
       "scope": "Complete T20 contextual read and Lal16 focal comparison; catalogue resolution and exact EBS prior bounded original/print reuse, preserve historical gaps explicitly."
+    },
+    "review-mn85-schism-host-context-20270102.md": {
+      "blob": "d7ae47da66d138e9ef0d155486f0145c4857ce95",
+      "base_revision": "97e3b72be767e82bdd678e9ab37bb7f936326c81",
+      "scope": "Complete available T1428 and T1421 schism chapter contextual reads, direct focal T1435 and Pāli Vinaya contexts; explicit worldly dhyāna counterevidence, catalogue relationship remains bounded."
     }
   },
   "review_references": [
@@ -7360,6 +7364,34 @@
       "status": "direct-complete-host-contextual-review",
       "kind": "related-or-bounded-record",
       "notes": "Five joys and aggregate passage is not four dhyānas; critique of other religious training only. DN3 family."
+    },
+    {
+      "source": "review-mn85-schism-host-context-20270102.md",
+      "locator": "L5",
+      "status": "direct-original-host-contextual-review-not-equivalent",
+      "kind": "related-or-bounded-record",
+      "notes": "Full available Chinese schism host; archery, elephant imitation, benevolence-collectedness, Dharma-eye context; not MN85 exact."
+    },
+    {
+      "source": "review-mn85-schism-host-context-20270102.md",
+      "locator": "L9",
+      "status": "direct-original-host-contextual-review-not-equivalent",
+      "kind": "related-or-bounded-record",
+      "notes": "Full available Chinese schism host; distinct five austerities, five supernormal powers, elephant and archery skill stories, Dharma-eye."
+    },
+    {
+      "source": "review-mn85-schism-host-context-20270102.md",
+      "locator": "L13",
+      "status": "direct-original-host-contextual-review-not-equivalent",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct focal Chinese worldly four dhyānas T XXIII257b17–19; motive/abilities distinguish, other narrative skill and austerity material; no exact MN85."
+    },
+    {
+      "source": "review-mn85-schism-host-context-20270102.md",
+      "locator": "L19",
+      "status": "direct-original-host-contextual-review-not-equivalent",
+      "kind": "related-or-bounded-record",
+      "notes": "Pāli focal Bhaddiya fearlessness/pleasantness; Devadatta ordinary-person supernormal ability and its loss; no numbered jhāna in those units."
     }
   ],
   "pairs": [
@@ -14248,9 +14280,10 @@
         "parallel-08.json",
         62
       ],
-      "routing_class": "screen-only",
+      "routing_class": "related-or-bounded-record",
       "refs": [
-        605
+        605,
+        1015
       ]
     },
     {
@@ -14272,9 +14305,10 @@
         "parallel-08.json",
         64
       ],
-      "routing_class": "screen-only",
+      "routing_class": "related-or-bounded-record",
       "refs": [
-        606
+        606,
+        1016
       ]
     },
     {
@@ -14296,9 +14330,10 @@
         "parallel-08.json",
         66
       ],
-      "routing_class": "screen-only",
+      "routing_class": "related-or-bounded-record",
       "refs": [
-        608
+        608,
+        1017
       ]
     },
     {
@@ -14344,9 +14379,10 @@
         "parallel-08.json",
         70
       ],
-      "routing_class": "screen-only",
+      "routing_class": "related-or-bounded-record",
       "refs": [
-        609
+        609,
+        1018
       ]
     },
     {
@@ -23131,8 +23167,8 @@
       "base": "mn85",
       "total": 45,
       "matched": 45,
-      "review": 38,
-      "gap": 7
+      "review": 42,
+      "gap": 3
     },
     {
       "base": "mn86",
