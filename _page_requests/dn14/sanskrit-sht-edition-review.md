@@ -1,0 +1,40 @@
+# DN 14 — SHT printed Sanskrit witness review (2027-01-02)
+
+Status: bounded original-edition assessment, not final DN 14 review. Reuses `_maintainers/reviews/lay-teachings-round41-sht-editions-20270102.md` and the earlier DN14/Jhāna and lay inventories; no new independent witness count inferred from catalogue rows. Official Staatsbibliothek zu Berlin ALTO for SHT I–IX (same hashed files as lay round 41) consulted. For SHT II, pp.40–56 all printed transcriptions were read in official ALTO, with direct scan checks pp.49–50 and 55; this is not diplomatic verification of every damaged akṣara or of the manuscript plates. SHT IV p.67 directly inspected in print. SHT I p.312 directly inspected. Fukita 2003 complete 255-page print scan acquired (SHA-256 `3cca1f86a9c2d342a872c84828f621c9517bec365e2df948d4b4a54330de25f1`), concordance pp.172–181 OCR-screened; separate original publications, plates and full critical apparatus remain distinct work. Earlier visually verified passages reused, not counted as new checks. The accompanying JSON records source URLs and receipt hashes.
+
+## Materially new direct checks
+
+* **SHT 685, X679**: I pp.311–312; II pp.40–55, transcription Tripāṭhī–Waldschmidt nos.133–179, leaves 94–119V. Some numbered leaves are missing (101, 107), others extremely fragmentary. The volume explicitly distinguishes the five texts in this manuscript. At fol.119V the Mahāvadāna ending continues; at fol.119R the transcription is labelled **MPS 1.1–7**, no.180 (II p.55), with Ajātaśatru and Vṛjis. This is actual manuscript adjacency, not a reconstruction of collection chronology or of every school's Dīrghāgama. Do not count 119R as MAV. I3 is a second bounded mixed manuscript, catalogue bR transition CPS → MAV and c opening; not a whole independent recension.
+* II p.49, fol.109R (MAV 9a.2–9b.1): damaged upright body, establishing smṛti, not breaking the seated posture and effort until liberation. This is posture and commitment, not an instruction specifying a universal attentional object or a detailed meditation technique.
+* II pp.49–50, fol.[110]V (MAV 9b.5–8), [110]R (9b.14–9c.2), fol.111V/R (9c.2–12): the extant print includes conditional questioning about bhava and upādāna, appropriately directed attention (yoniśo manasi kurvataḥ, partly supplied), insight, origination and cessation. The printed fol.111R line 6 expressly includes avidyā and saṃskārā, but portions are restored, and other lines are lost. Compare DN14:2.18–22 (Pāli inquiry turns at consciousness/name-and-form; do not extend that version without qualification). This Sanskrit recension's fuller cessation sequence is counterevidence against making the Pāli terminus a universal fixed formula. The causal investigation is not merely a list, but the fragments cannot establish the one obligatory order or technique for all practitioners.
+* **SHT IV 412.34, Lü28**, p.67, V1–6/R1–6, directly checked; Waldschmidt no.121/122 p.50, MAV 9c.34–9d.4 pp.144–147 cited by the catalogue. V1 preserves parts of presence/absence conditionality, V2 the end of searching elsewhere and self-knowledge, V3 damaged knowledge of suffering, its origin and quieting, citta/caitasika and impermanence; R3 names conditions, R4 explicitly contains partially restored saṃskāra cessation and the path, R4–5 form/feeling/perception/formations/consciousness and arising/cessation, R6 damaged awakening/completion language. Compare Pāli DN14:2.18–22 and MN/SN aggregate teachings; this is a partial manuscript attestation of the same discourse tradition linking causal and aggregate inquiry (not a complete passage nor proof that satipaṭṭhāna, aggregates and all other contemplations are identical). The adjacent fragment **412.33 is Saṅgīti**, not MAV. Square/round brackets and lacunae in the edition must not be elevated to independently preserved letters.
+* **Correction to lay round 41:** I p.312 entry **687a X715a**, fol.110, is the catalogue's Buddha/Dharma/Saṅgha recollection notice (fol.109 breathing mindfulness). It does not belong to I685 X679. SHT II pp.49–50 establish the true content of I685 fol.[110]. This invalidates an attribution, not the general recollection doctrine. Correct the earlier maintained record; no new DN14 recollection evidence.
+
+## Folio coverage (SHT II, printed pp.40–55)
+
+Read as ALTO, except direct scan checks indicated above; section ranges from the editors (not continuous preserved words). This is a leaf-level locating index, not a new complete transcription.
+
+| Leaf | MAV numbers and section range | Contents |
+|---|---|---|
+| 94–95 | 133–136; 3c.6–4a.1 | foremost disciples, attendants, families, past Buddhas |
+| 96–98 | 137–142; 4a.2–5h.6 | conception, radiance, protection, mother, birth, streams, care |
+| 99–100 | 143–146; 5h.6–6b.19 | prediction, king's jewels, marks |
+| 102–103 | 147–150; 6b.44–8a.14 | marks, childhood, voice, old man |
+| 104–106 | 151–156; 8a.16–8g.6 | age, illness, death, intensified sensuality, renunciant |
+| 108–109 | 157–160; 8g.6–9b.1 | renunciation, wandering, seated resolve |
+| 110–112 | 161–166; 9b.5–9c.31 | conditional inquiry, arising and cessation, verse |
+| 113–114 | 167–170; 9c.31–10c.10 | cessation and aggregate verse, teaching decision, Khaṇḍa/Tiṣya |
+| 115–116 | 171–174; 10d.1–10j.3 | going forth, displays, disciples, dispersion, recitation |
+| 117–119V | 175–179; 10k.1–11.28 | teaching verse, pure abodes, testimony |
+| 119R–120 | 180; MPS 1.1–14 | another discourse, not MAV |
+
+## Additional fragment catalogue dispositions
+
+- I3 TM363, pp.1–2: mixed CPS/MAV opening; I686 X683 p.312: bounded MAV 6b.46–7c.2 (Waldschmidt nos.117–118); I690a X727 p.313, II p.56: tentative MAV 9b.13 on a few letters, not b/c (Nidānasaṃyukta). I768 X682 p.333: older MAV classification, Fukita p.180 rejects it; do not treat as full or independent direct witness. These are catalogue/ALTO and concordance assessments, not physical manuscript verification.
+- III916 K764 pp.171–172: damaged renunciation and verse (8g.14–16 and related verses). IV165.41 and VIII correction: reuse earlier lay visual check. VI1592 and VIII correction: Sanskrit pure abodes, Uyghur Brāhmī date formula, not an independent Uyghur canonical counterpart; reuse earlier visual check.
+- IX2009 pp.7–8: fragmentary 10c teaching/display language; IX2032 p.60: partial jewel/radiance, 4c.3–5a.1; IX2033 pp.60–61: Tiṣya/teaching displays, 10c; IX2034 p.61: jewel/sense/palace vocabulary, 6a.9–14. IX2172 pp.122–123: bounded 10e–f.5, saṃgha/return/benefit words fragmentary; no recoverable entire formula assumed. IX2446 pp.205–206: physical join to I177 (MAV90/91, 98/99); not another independent manuscript. IX2995 p.322 already visually checked in lay round 41, intensified sensory provision. IX399.3 pp.393–394 joins MAV21/22; 399.5/6 are MPS. These are official catalogue/ALTO screens or explicitly reused older checks, not all new visual collations.
+- Fukita pp.172–181 identifies further Hoernle, Pelliot and St Petersburg fragments and rejected identifications (incl. 768, 603, 593, 604) and a second recension (incl. SHT652 and g3). Exact physical joins, independent manuscript IDs, original publications and every relevant apparatus entry still require reconciliation. SF30 original 1985 pp.547–548 was already read by the lay project; reuse that record, don't claim inaccessible. SF28/SF29/SF250 prior separate-original restrictions remain, although later print or bounded excerpt exists.
+
+## Propagation and limits
+
+Correct maintained lay inventory and round 41 note; update One Path with the fragment-backed causal/aggregate association (not textual identity). Collection guide may use the mixed-manuscript adjacency evidence, without asserting a uniform collection order. Next: reconcile Fukita critical edition/restored vs extant Sanskrit across its independently identified witnesses, especially separate recension and non-SHT fragments, and the remaining non-Sanskrit related witnesses. DN14 remains open; research memory events/graph issue #128 remains under separate repair. No completed publication claim.
