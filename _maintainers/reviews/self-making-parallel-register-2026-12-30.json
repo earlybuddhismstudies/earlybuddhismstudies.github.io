@@ -529,7 +529,25 @@
           "an9.36#2.1-#9.1"
         ]
       ],
-      "status": "inventory-only"
+      "status": "bounded-direct-review-indexed-targets",
+      "reviewed": [
+        "AN 9.36:1–10 (received Pāli)",
+        "MN 64:9–15 (shared aggregate scrutiny)",
+        "MN 52:4–14 (shared alternative release/non-return formula, constructed attainment)",
+        "AN 11.16:4–9 (parallel to MN 52)",
+        "T 1537.15, T XXVI 493c28–494b5 (identified embedded discourse, later carrier role B)",
+        "Cnd 15:7.5 and Mnd 14:11.3 (later formula reuse, role C)"
+      ],
+      "finding": "AN 9.36:2–10 supplies the complementary evidence. Based on first jhāna and successively refined attainments, the practitioner contemplates the associated aggregates as impermanent, afflicting, empty and not-self, turns away from them and inclines the mind toward the deathless. MN 64 shares this scrutiny; MN 52 and AN 11.16 instead emphasize the intentional construction and cessation-bound nature of the attainment, including the immeasurable dwellings in their own sequence. AN 9.36, MN 64, MN 52 and AN 11.16 give a non-return outcome involving Dhamma-directed passion and delight when the influxes are not exhausted. This wording does not determine whether every such inclination is appropriation or what alone prevents final release. In the Chinese discourse quotation preserved in T 1537 (T XXVI 493c28–494b5), turning toward the deathless follows examining the attained aggregates instead of attending to the features of the initial attainment; it gives release from the three influxes, not the Pāli alternative non-return outcome. Its closing instruction to enter and emerge repeatedly from the two highest states parallels AN 9.36:10 but must not be made an instruction for every attainment. The later host treatise is not an independent authority for early doctrine. The catalogue T 1537 locator 493c07 concerns tranquility; relevant excerpt begins 493c28 after the question at 493c27. Cnd 15:7.1 and Mnd 14:11.1 indexed text leads correspond to the peace formula at 7.5 and 11.3; citations do not establish reuse of the whole discourse.",
+      "sources": [
+        "https://suttacentral.net/an9.36/pli/ms#2.1",
+        "https://suttacentral.net/mn64/pli/ms#9.3",
+        "https://suttacentral.net/mn52/pli/ms#4.3",
+        "https://suttacentral.net/an11.16/pli/ms#4.3",
+        "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T26/T26n1537.xml#L3997-L4034",
+        "https://suttacentral.net/cnd15/pli/ms#7.5",
+        "https://suttacentral.net/mnd14/pli/ms#11.3"
+      ]
     },
     "mn52": {
       "relationships": [
@@ -1693,7 +1711,20 @@
           "an3.101"
         ]
       ],
-      "status": "inventory-only"
+      "status": "bounded-direct-review-indexed-targets",
+      "reviewed": [
+        "AN 3.101:1–8 (complete received Pāli)",
+        "SĀ 1246 T II 341b25–342a03 (complete received Chinese)",
+        "AN 5.23:1–8 (resembles; five impurities/hindrances)",
+        "SN 46.33:1–2 (resembles; five impurities/hindrances)"
+      ],
+      "finding": "AN 3.101:2.1–8 compares progressive purification to washing and refining gold. First misconduct in body, speech and mind is removed, then thoughts of sensuality, ill will and harm, then subtler thoughts about kin, locality and not being disparaged. Dhamma thoughts remain (dhammavitakkā); only subsequently does collectedness become peaceful and no longer maintained through effortful restraint. SĀ 1246 (T II 341c8–26) instead includes wrong views in the coarse group, names thoughts of relatives, people and heavenly rebirth among finer disturbances, and explicitly removes thoughts of wholesome qualities (善法覺) like an impurity resembling gold. Its reference to the stilling of thought and examination and the second through fourth dhyānas comes later in the exposition. Neither witness identifies the cessation of these thoughts with the ending of self-making or specifies a first-jhāna threshold for that event. AN 5.23 and SN 46.33 use five metallic impurities and five hindrances, not the same graded list; AN 5.23 explicitly adds the positive pliable-mind formula and higher knowledges. Neither identifies a pure self. Reuses SN46 registry and ethical-purification witness studies; received primary passages rechecked.",
+      "sources": [
+        "https://suttacentral.net/an3.101/pli/ms#2.1",
+        "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa1201-1300/sa1246.html#t0341c08",
+        "https://suttacentral.net/an5.23/pli/ms#2.1",
+        "https://suttacentral.net/sn46.33/pli/ms"
+      ]
     },
     "sn35.30": {
       "relationships": [],
@@ -2255,12 +2286,12 @@
     }
   ],
   "remaining": [
-    "Verify every indexed relation by witness and passage, including status of fragments and later citation leads.",
+    "Every inventoried family now has a bounded review or prior evidence; verify the remaining family-specific witnesses, later citation leads and manuscript/edition apparatus rather than treating inventory coverage as exhaustive.",
     "Review relevant Vinaya, Sanskrit, Tibetan and Gāndhārī witness leads beyond index; distinguish absence from unavailable witnesses.",
     "Compare remaining Tibetan edition witnesses and full manuscript/orthographic apparatus if accessible; focal Peking Up 9.031, 9.014 and 7.006 checks complete.",
     "Complete bilingual rendering, illustration, page-factory validation and public publication."
   ],
-  "last_review": "2027-01-01",
+  "last_review": "2027-01-02",
   "research_rounds": [
     {
       "date": "2026-12-31",
@@ -2432,6 +2463,33 @@
       ],
       "source_notes": "Direct BDRC I1KG13327 image review, images 0194–0195, 0197–0199, 0260 and 0275–0276; compared with pinned Derge and the existing EBS Pāli/Chinese record. Same Tibetan translation, no additional independent Indic recensions. Not a complete diplomatic collation.",
       "conclusion": "1 January 2027 — Direct Peking scan checks of Up 9.031, Up 9.014 and Up 7.006 confirm the reversed Vaccha reading, the aggregates of clinging in the chariot verse, and the full-moon discourse's distinction between desire and passion, self-relations and the rejected karmic objection. This is focal edition review, not three additional independent witnesses or full diplomatic collation. No thesis grade or count change. The Peking edition of Up 7.006 (Q 5595, thu 95b8–96a1, 97a7–97b5 and 98a3–8) confirms the focal Derge readings: grasping is desire and passion, not an additional aggregate; the question about what is called self introduces the four relations to the aggregates; and the mistaken inference that non-self invalidates the fruition of actions is rejected. The last response returns to the impermanence of the aggregates. These passages support separating appropriation from conditioned experience and from ethical accountability. The Peking scan check is bounded, not a diplomatic collation of every line in thu 95a3–99a1."
+    },
+    {
+      "date": "2027-01-02",
+      "decision": "Gold-refining and attainment scrutiny: complete the two inventory-only family records",
+      "direct_sources": [
+        "https://suttacentral.net/an3.101/pli/ms#2.1",
+        "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa1201-1300/sa1246.html#t0341c08",
+        "https://suttacentral.net/an5.23/pli/ms#2.1",
+        "https://suttacentral.net/sn46.33/pli/ms",
+        "https://suttacentral.net/an9.36/pli/ms#2.1",
+        "https://suttacentral.net/mn64/pli/ms#9.3",
+        "https://suttacentral.net/mn52/pli/ms#4.3",
+        "https://suttacentral.net/an11.16/pli/ms#4.3",
+        "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T26/T26n1537.xml#L3997-L4034",
+        "https://suttacentral.net/cnd15/pli/ms#7.5",
+        "https://suttacentral.net/mnd14/pli/ms#11.3"
+      ],
+      "reused_sources": [
+        "ethical-purification-in-early-buddhism-research.html#gold-like-impurity",
+        "ethical-purification-to-jhana-research.html",
+        "_maintainers/samyutta/sn46-register.json",
+        "_maintainers/satipatthana/source-gap-review-20261229.md",
+        "texts/mn52.html",
+        "study/jhana/index.html#def-insight-bases"
+      ],
+      "conclusion": "The comparison thus distinguishes three tasks: abandoning unwholesome conduct and intentions; letting deliberate wholesome reflection subside when it has served its function; and relinquishing appropriation of even a refined experience through seeing its conditioned nature. These tasks can support one another, but neither a quiet mind nor the absence of deliberate thought proves that conceit or clinging has ended. SN 22.89 and MN 113 remain controls: conceit may persist after identity-view has gone, and an actual attainment can become the occasion for self-exaltation. The gold analogy illustrates refinement, not a metaphysical pure self concealed under impurities.",
+      "source_notes": "Received Pāli from EBS pinned corpus; Chinese received SĀ 1246 from pinned SC data and T 1537 from pinned CBETA, no new independent Tibetan/Sanskrit/Gāndhārī witness established. Two later Niddesa formula loci directly checked, not whole-discourse evidence. No unexamined manuscripts claimed."
     }
   ],
   "propagation_rounds": [
@@ -2643,7 +2701,7 @@
     },
     {
       "date": "2027-01-01",
-      "status": "edition review, prepared for main; publication pending",
+      "status": "public companion updates verified; thematic draft remains",
       "updates": [
         {
           "path": "study/upadana/index.html",
@@ -2660,7 +2718,7 @@
       ],
       "translations": "Swedish maps updated for all three and thematic draft.",
       "quality": "git diff --check passed; bilingual audit zero structural errors; translation-policy gate zero new fingerprints or baseline allowances; concept-source audit 70 concepts and 335 registers; page-factory plan zero validation errors, thematic draft still requires complete translation, illustration and editorial review.",
-      "publication_verification": "Pending."
+      "publication_verification": "2027-01-02: HTTP 200 and exact previous public anchors verified for Anattā, Upādāna and research.html (both MN22 and three-extract reviews)."
     },
     {
       "date": "2027-01-01",
@@ -2680,6 +2738,26 @@
         }
       ],
       "translations": "Swedish maps updated for all three and thematic draft",
+      "publication_verification": "Pending."
+    },
+    {
+      "date": "2027-01-02",
+      "status": "prepared for main; public verification pending",
+      "updates": [
+        {
+          "path": "ethical-purification-in-early-buddhism-research.html",
+          "finding": "Three different tasks, gold refining and aggregate contemplation."
+        },
+        {
+          "path": "study/jhana/index.html",
+          "finding": "AN 9.36/T 1537 control on non-appropriation vs attainment."
+        },
+        {
+          "path": "research.html",
+          "finding": "Scope and completion of two inventory-only families."
+        }
+      ],
+      "translations": "Swedish maps updated for all three and thematic draft.",
       "publication_verification": "Pending."
     }
   ]
