@@ -302,3 +302,7 @@ IP-142 four indexed printed-transcription readings Or.15007/211,334,540,570 (BLS
 
 ### Integrated-path #90 checkpoint 49 — bilingual Arthavistara
 IP-143 revised TT VIII G Blatt A/B/C printed original transcriptions Hartmann–Maue1996 pp155–161, visually checked key pages. U6862a Vc partial Sanskrit plural establishment term; whole four/cultivation phrase supplied by comparative locus. Other damaged leaves preserve ethical reflection, impediments, joy and painful renewed existence; variant/abbreviated sequences, not identical lists or techniques. IP-144 exact catalogue access dispositions; no new graph edge or grade.
+
+
+### Integrated-path #90 checkpoint 50 — recovered Arthavistara conclusion
+IP-146 directly read published F Phug brag na338r6–338v6 (Alekseev2024 p39 table1), linking acquired non-trainee qualities, bodily formation purification, mind/wisdom release, non-accumulation through five named sense objects and cessation without reconnection. Later PK preserves conclusion; later MK stops before it. No satipaṭṭhāna or twelve-link chain in this excerpt, no new graph identity or grade. IP-145: all scoped catalogue/access leads dispositioned, exact missing originals recorded; broader discovery not exhausted.
