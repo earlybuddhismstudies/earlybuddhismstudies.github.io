@@ -10,7 +10,7 @@ Previous verified checkpoint: aa599a51479c666851b4850c1bb52ce59f8c763b. Pinned p
 Register: `_maintainers/reviews/true-dhamma-prasadaniya-mps-fragments-20270102.json`. PDF hash and exact loci recorded there. EBS retained edition used first. Publisher/catalogue access check for original Waldschmidt and full DiSimone did not yield text. Earlier EBS direct context checks retained. No independent manuscript surface, original apparatus or complete DĀG collation claimed. No chronological direction or hypothesis confirmation solely from numeric variance.
 
 ## Propagation
-English reader coverage and preservation, full coverage dossier, manifest and Swedish locale; From Contemplation reader/dossier, manifest and existing Swedish reader locale, comparative with Swedish keys. Source-context audit propagation is prepared but deferred owing to concurrent changes; reapply the new section and matching Swedish keys to a fresh main snapshot. Preserve previous coverage. 
+English reader coverage and preservation, full coverage dossier, manifest and Swedish locale; From Contemplation reader/dossier, manifest and existing Swedish reader locale, comparative with Swedish keys. Source-context audit propagation is included in this follow-up, using a fresh main snapshot to preserve concurrent changes. Preserve previous coverage. 
 
 ## Next
 Prioritize scope closure and actual page-review evidence. Review the current draft with desktop/mobile and editorial checks using a real browser artifact, and supply actual publication approval against exact current digest; no fabricated review. Earlier inaccessible edition/fragment leads remain explicitly classified. Recheck live public deployment and relevant dependencies. The EBS page remains a draft pending verified approval.
