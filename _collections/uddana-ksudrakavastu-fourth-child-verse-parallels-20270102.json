@@ -1,0 +1,230 @@
+{
+  "date": "2027-01-02",
+  "status": "direct verse-family comparison; broader fourth-child review remains open",
+  "prior": "_collections/uddana-ksudrakavastu-second-door-fourth-group-20270102.json",
+  "method": "EBS first: current Dhammapada-study verses 15–18 and _maintainers/dhammapada-translation-variants-1-128.json; AN5 register and _maintainers/anguttara/an5-travel-residence-and-household-relations-20270102.md already directly reviewed D/T1444/T1451 and AN5.229–230, so reused. Existing verse notes named only Patna 3–4, GDhp205–206 and Uv28.34–35, with no cross-Vinaya alignment or partial 17–18 analogues. Targeted pinned primary editions retrieved to fill those gaps; no duplicate count of prior AN5 research.",
+  "sources": [
+    {
+      "edition": "Derge D 6",
+      "source": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/010-tagged.txt",
+      "blob": "76dcdb302a5e205daa6f6958e4b67d0031710d33",
+      "range": "86b1–88b4 royal succession, death and moral narrative; 96b3–4; 99b3–4 teaching verses"
+    },
+    {
+      "edition": "T1451 juan 8",
+      "source": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T24/T24n1451/008.txt",
+      "blob": "881dfb072cd8fdec6e0de2f9dd0ddac367cdc555",
+      "range": "238c1–239b18; compare D 86b–88b"
+    },
+    {
+      "edition": "T1451 juan 9",
+      "source": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T24/T24n1451/009.txt",
+      "blob": "4d6a3802eab00bad728ca9afb31745b104809e66",
+      "range": "242b27–c4; 244a2–6"
+    },
+    {
+      "edition": "Pāli Dhp",
+      "path": "root/pli/ms/sutta/kn/dhp/dhp1-20_root-pli-ms.json",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "blob": "4815d2ccc074f62495382f75beed6a12bf0f0e7d",
+      "source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/kn/dhp/dhp1-20_root-pli-ms.json",
+      "range": "15–18 all four verses, not story headings"
+    },
+    {
+      "edition": "Patna Dharmapada",
+      "path": "root/pra/pts/sutta/pdhp/pdhp1-13_root-pra-pts.json",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "blob": "602c718685b9a318476d1e7ff4ec1ae800b0f7e1",
+      "source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pra/pts/sutta/pdhp/pdhp1-13_root-pra-pts.json",
+      "range": "3–4, verse 4 damaged/reconstructed wording in received edition"
+    },
+    {
+      "edition": "Gāndhārī Dharmapada Brough",
+      "path": "html_text/pgd/sutta/gdhp/gdhp201-223.html",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "blob": "d670f75da8091941b95c6bd7fac04c9a6ac9bdf7",
+      "source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/pgd/sutta/gdhp/gdhp201-223.html",
+      "range": "203–206 all four verses; adjacent 207–208 distinct"
+    },
+    {
+      "edition": "Sanskrit Udānavarga Bernhard",
+      "path": "html_text/san/sutta/uv/uv28.html",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "blob": "8c66f85b8ed73112ea321705635e63754fb28d98",
+      "source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/uv/uv28.html",
+      "range": "28.30–38, especially 34–38"
+    },
+    {
+      "edition": "Sanskrit Subaši Udānavarga Nakatani",
+      "path": "html_text/san/sutta/uvs/uvs28.html",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "blob": "cac24ee12f52826859f25ccb34513acc32a1df19",
+      "source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/uvs/uvs28.html",
+      "range": "28.29–34; Naka397 folio32r4 partial with supplied/unclear graphemes, no lost lines reconstructed here"
+    },
+    {
+      "edition": "Tibetan Udānavarga",
+      "path": "html_text/xct/sutta/uv-kg/uv-kg28.html",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "blob": "d505099b041084bfa09e2d6c6df5c7accdefeaa3",
+      "source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/xct/sutta/uv-kg/uv-kg28.html",
+      "range": "SC verses 647–656, especially 650, 652, 653, 655–656; local verse numbering differs from Sanskrit"
+    },
+    {
+      "edition": "T210 Dharmapada",
+      "path": "html_text/lzh/sutta/lzh-dhp/t210/t210.9.html",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "blob": "72fc90abbc19c3f38922a0a35213d5785d3b5ebb",
+      "source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/lzh-dhp/t210/t210.9.html",
+      "range": "9.17–20 T IV 562b8–13"
+    },
+    {
+      "edition": "T211 Dharmapada story collection",
+      "path": "html_text/lzh/sutta/lzh-dhp/t211/t211.9.html",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "blob": "e8e2d51e63766cffe93737d16c1f6b63d28ccb37",
+      "source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/lzh-dhp/t211/t211.9.html",
+      "range": "9.3–6 T IV 583b3–15; story context 583a13–b19"
+    },
+    {
+      "edition": "T212 Udānavarga commentary carrier",
+      "path": "html_text/lzh/sutta/lzh-dhp/t212/t212.29.html",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "blob": "9652d2ae0678ba78cebbebd412799a5a09465a93",
+      "source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/lzh-dhp/t212/t212.29.html",
+      "range": "29.30–37 especially 29.32–35, T IV 746b29–747a6; related narrative between 29.33 and 29.34"
+    },
+    {
+      "edition": "T213 Dharmapada collection",
+      "path": "html_text/lzh/sutta/lzh-dhp/t213/t213.28.html",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "blob": "cc09fb695a1a4794fe9f263f2090f3907b7a378d",
+      "source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/lzh-dhp/t213/t213.28.html",
+      "range": "28.30–34 especially 28.31–33 T IV 792c21–26"
+    },
+    {
+      "edition": "Gāndhārī Lenz",
+      "path": "html_text/pgd/sutta/g2dhp1-61.html",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "blob": "61d3d4b90e12536a7431da1aff31c4f0728b69f1",
+      "source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/pgd/sutta/g2dhp1-61.html",
+      "range": "61 verses screened for diagnostic lexical forms only; no matching form"
+    },
+    {
+      "edition": "Gāndhārī Falk",
+      "path": "html_text/pgd/sutta/g3dhp/g3dhp1-10.html",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "blob": "9abb12e8f6d759e42b633b7f445988476eda976e",
+      "source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/pgd/sutta/g3dhp/g3dhp1-10.html",
+      "range": "bounded lexical screen, not line-by-line collation"
+    },
+    {
+      "edition": "Gāndhārī Falk",
+      "path": "html_text/pgd/sutta/g3dhp/g3dhp11-20.html",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "blob": "caf0e8e45cf94fd7d1f3c31b22b31cafa51fdd63",
+      "source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/pgd/sutta/g3dhp/g3dhp11-20.html",
+      "range": "bounded lexical screen, not line-by-line collation"
+    },
+    {
+      "edition": "Gāndhārī Falk",
+      "path": "html_text/pgd/sutta/g3dhp/g3dhp21-30.html",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "blob": "2073d07172c59edf8eed7cf328f8e05549559fe8",
+      "source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/pgd/sutta/g3dhp/g3dhp21-30.html",
+      "range": "bounded lexical screen, not line-by-line collation"
+    },
+    {
+      "edition": "Gāndhārī Falk",
+      "path": "html_text/pgd/sutta/g3dhp/g3dhp31-40.html",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "blob": "e531639651f3c8b14dc808422874baa1df84f161",
+      "source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/pgd/sutta/g3dhp/g3dhp31-40.html",
+      "range": "bounded lexical screen, not line-by-line collation"
+    },
+    {
+      "edition": "Gāndhārī Falk",
+      "path": "html_text/pgd/sutta/g3dhp/g3dhp41-50.html",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "blob": "8175855e5dead6593b55fe941b4bcff843bec4ed",
+      "source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/pgd/sutta/g3dhp/g3dhp41-50.html",
+      "range": "bounded lexical screen, not line-by-line collation"
+    },
+    {
+      "edition": "Gāndhārī Falk",
+      "path": "html_text/pgd/sutta/g3dhp/g3dhp51-60.html",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "blob": "a7625b2ee2a570b4f9280e6dc1b93a98fb4f1a89",
+      "source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/pgd/sutta/g3dhp/g3dhp51-60.html",
+      "range": "bounded lexical screen, not line-by-line collation"
+    },
+    {
+      "edition": "Gāndhārī Falk",
+      "path": "html_text/pgd/sutta/g3dhp/g3dhp61-70.html",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "blob": "dd8e7b29bf7b09195120d237c721c278d8ce77ff",
+      "source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/pgd/sutta/g3dhp/g3dhp61-70.html",
+      "range": "bounded lexical screen, not line-by-line collation"
+    },
+    {
+      "edition": "Gāndhārī Falk",
+      "path": "html_text/pgd/sutta/g3dhp/g3dhp71-80.html",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "blob": "50a9021dcf8d712fc89b4f4f6b65d9abf52cf43e",
+      "source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/pgd/sutta/g3dhp/g3dhp71-80.html",
+      "range": "bounded lexical screen, not line-by-line collation"
+    },
+    {
+      "edition": "Gāndhārī Falk",
+      "path": "html_text/pgd/sutta/g3dhp/g3dhp81-90.html",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "blob": "1a4ac2639a380f8f46ec063742997d15ae346566",
+      "source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/pgd/sutta/g3dhp/g3dhp81-90.html",
+      "range": "bounded lexical screen, not line-by-line collation"
+    }
+  ],
+  "local_continuity": {
+    "D": "86b1–88b4 and C238c1–239b18 share succession narrative, Pasenadi/Prasenajit death and past harsh-speech explanation. D 87b6–88a1 expands conditional ripening formula: not external elements but aggregates, elements and sense fields; C239a24–25 abbreviates the already stated formula. C239b14–17 explicitly ends the residual karmic account and exhorts abandoning dark/mixed action and cultivating white; D88b3–4 refers back with abbreviation. These are literary explanations, not medical or historical verdicts or proof that all suffering is karmic retribution.",
+    "carry_pending": "D 88b5–99b3 remaining continuous narrative outside diagnostic passages; full prose alignment not claimed. No operational historical attack details needed for structural question."
+  },
+  "verse_alignment": [
+    {
+      "unit": "Dhp 15 / 16",
+      "Pali": "Dhp15.1–4 contrasts grief on seeing impure action; 16 joy on seeing purity (MS kammavisuddhim attano; existing EBS edition other reading noted).",
+      "Patna": "3–4 parallel; received 4 has disrupted third-line text.",
+      "Gandhari": "Brough 205–206 align closely with Dhp15–16; conduct noun rather than Pāli agent in negative verse. 203–204 also retain the same closing two lines as 205–206.",
+      "Sanskrit": "Uv28.34–35 closely align; in 35 nandati differs from Pāli modati. Tibetan SC650 (local label 28.33) and 652 (28.35) retain seeing defiled/pure actions with altered line order.",
+      "Chinese": "T210 9.17–18; T211 9.5/9.3; T212 29.32–33; T213 28.31–32; T212/T213 emphasize receiving results as well as seeing actions."
+    },
+    {
+      "unit": "Dhp 17 / 18",
+      "Pali": "17–18 begin here/afterward plus direct thought that evil/merit was done; closing greater suffering or joy at bad/good destination.",
+      "Gandhari": "Brough 203–204 begin with direct recollection of evil/merit and explicit greater grief/joy at adverse/fortunate destination, corresponding to Pāli 17–18 lines 3–4; close with conduct recognition lines matching Dhp15–16. Positive evidence of recombination; not four-line identity. 203–204 occur immediately before 205–206.",
+      "Sanskrit": "Uv28.36–38 retain increased grief/joy at bad/good destination as fourth line but differ in earlier lines (old/distant/secret action). Nakatani Subaši Uvs28.34 Naka397 folio32r4 prints partially supplied/unclear pāpaṁ me kṛtaṁ ti śocati and damaged following line; not a fully preserved verse; Uvs28.31 analogous partially restored merit clause with different verb. No inference from numeric matches across editions.",
+      "Tibetan": "Uv SC653 and 655 use old/distant/private deed and karmic result instead of destination clause; 656 uses purity-related line. Thus the Pāli/Gāndhārī destination is not universally present.",
+      "Chinese": "T210 9.19–20 lines share paired regret/joy and consequence; T211 9.6/9.4. T212 29.35/T213 28.33 share negative heat imagery but distinct endings; no positive exact four-line equivalent in corresponding T213 consecutive sequence."
+    },
+    {
+      "unit": "D/C Vinaya positive then negative pairs",
+      "D": "96b3–4 positive, 99b3–4 negative; joy/delight and heat/grief respectively, each first two lines here/afterward and both, followed by seeing one's own karmic result and destination.",
+      "C": "T1451 242b27–c1 positive, 244a2–5 negative; same pairs, knowing the experience due to actions and subsequent destination. Earlier Pāli two negative/positive alternations differ from D/C positive-positive negative-negative group.",
+      "related": "T211 9.3–6 puts both positive verses first then both negative within related royal narrative (V 9.3–4, 9.5–6; T IV 583a13–b19). T212 29.33–35 has positive duplicate, positive then negative in related narrative (746c8–747a6), but uses different endings. The carriers differ in wording/order and narrative elaboration. D/C introduce teaching verses, not formal heading; no addition to 948 formal marker count."
+    }
+  ],
+  "counterevidence": [
+    "Existing EBS Dhammapada 17–18 note's no-listed-counterpart statement was a limitation of a particular comparison table, not a valid general absence: GDhp203–204 and Uv28.36–38 preserve partial parallels, T210/T211 display all four related verses. Correct the public note rather than treating Pāli as unique or assuming chronology.",
+    "T211 and T212 narrative contexts are evidence of literary transmission, not independent proof of event details or an early doctrinal source; T212 includes commentary. Shared ruler/verse association does not establish borrowing direction. Sanskrit Subaši fragment partly supplied; no facsimile or independent reading verified.",
+    "Prior EBS AN5.229–230 study explicitly identifies D6 tha78b4–5 and da134b3–4, T1444 1028c26–1029a02, T1451 235c19–24 and counters essentializing gender using SN5.2, MN73/SĀ964/SĀ²198, AN4.7 and AN5.57. Reused, not counted as new parallel review. Pāli 229 different list. No universal gender claim."
+  ],
+  "limits": [
+    "Direct electronic readings, not manuscript facsimile collation. Gāndhārī Lenz 61 verses and Falk 90 verses only lexical diagnostic screens; no extra target found, not corpus-wide absence.",
+    "Patna 3–4 read; independent Patna-wide screening and full relationship index adjudication not completed. T211/T212 focus bounded to relevant verses and associated narrative; additional sources may remain.",
+    "Remaining fourth-child continuous D narrative, legal adornment comparisons across other Vinayas, exact Peking and original manuscript surfaces remain open.",
+    "No new SN/SĀ architectural inference."
+  ],
+  "next": [
+    "Complete fourth-child remaining D/C continuity and compare adornment rules in Pāli and other Chinese Vinayas (plus Sanskrit lists); identify mnemonic locations and distinct legal scope.",
+    "Check remaining verse index relationships if available, verify images with exact locators instead of assuming electronic edition is diplomatic; continue fifth child after bounded closure."
+  ],
+  "summary_sv": "Dhp 15–18 har partiella och varierande motsvarigheter i Gāndhārī Dharmapada 203–206, Patna 3–4, Udānavarga 28.34–38 med flera vittnen, T210 9.17–20, T211 9.3–6, T212 29.32–35, T213 28.31–33 och Kṣudrakavastu. Gāndhārī 203–204 sammanför delar motsvarande Dhp 17–18 och 15–16. T211 bevarar positivt par före negativt par i närbesläktad berättelse, liksom Vinayan. Detta är inte formella uddāna."
+}
