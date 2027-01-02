@@ -306,3 +306,9 @@ IP-143 revised TT VIII G Blatt A/B/C printed original transcriptions Hartmann–
 
 ### Integrated-path #90 checkpoint 50 — recovered Arthavistara conclusion
 IP-146 directly read published F Phug brag na338r6–338v6 (Alekseev2024 p39 table1), linking acquired non-trainee qualities, bodily formation purification, mind/wisdom release, non-accumulation through five named sense objects and cessation without reconnection. Later PK preserves conclusion; later MK stops before it. No satipaṭṭhāna or twelve-link chain in this excerpt, no new graph identity or grade. IP-145: all scoped catalogue/access leads dispositioned, exact missing originals recorded; broader discovery not exhausted.
+
+
+### Integrated-path #90 checkpoint 51 — owner reconciliation and reader audit
+IP-147 corrects SHT VII1699 to bounded (earlier SAT/ANA owner edition reading), adds overlapping IX3058, revised Wille catalogue and bounded Hartmann1992 p317 secondary quote. Distinct Chinese lists and Tibetan unnumbered establishment clause support coordinated cultivation, not identical methods or obligatory order. Non-trainee/ten-dwellings relation is bounded; Pāli five hindrances explicit, AvDh five unspecified. No new graph identity or grade. Reader preserves open synthesis and expandable evidence; no new independent corpus review.
+
+IP-148 CO-10 direct owner contact conjunction/succession controls: SĀ273, SĀ214, SN35.93; Up3.064 already IP-116. Related formulations, differing order; no universal microchronology or new graph identity.
