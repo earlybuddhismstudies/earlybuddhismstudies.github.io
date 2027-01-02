@@ -111,3 +111,7 @@ SĀ810 T II208b16–c08 explicitly links the four establishments, seven awakenin
 
 ### Integrated-path cross-check 24 (#90, IP-89–92)
 Gilgit Pravrajyāvastu fol44v–46r and Nagaropamasūtra I.5–40 strengthen the contextual link between causal investigation, fourfold knowledge and ancient eightfold path; they do not explicitly define every satipaṭṭhāna as a twelve-link contemplation. Gilgit/SĀ287/T714 turn at consciousness, EĀ38.4 reaches all twelve in both directions; cessation and fourfold scope vary. See [#90 research checkpoint 24](../integrated-path/thematic-one-path-many-perspectives-20270102.md) and original [Gilgit](https://gretil.sub.uni-goettingen.de/gretil_elib/VoW014__Vogel_Wille_The_Pravrajyavastu_of_the_Mulasarvastivada_Vinaya.pdf#page=115), [Nagaropamasūtra](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/nagsu_tu.htm).
+
+
+### Integrated-path cross-check 25 (#90, IP-93–95)
+[D1 ka109a.2–112a.3](https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/001-tagged.txt) directly preserves the Nagaropama discourse inside Pravrajyāvastu, including wise attention, consciousness terminus, ignorance in cessation, eight factors and fourfold knowledge through formations. T1444 1036c01–03 only names the discourse; cannot impute full exposition. Same Vinaya lineage; no textual definition of all satipaṭṭhānas as a single twelve-link exercise. See [#90 checkpoint 25](../integrated-path/thematic-one-path-many-perspectives-20270102.md).

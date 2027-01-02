@@ -222,3 +222,7 @@ The related SĀ 784 defines right collectedness by stability, non-distraction an
 
 ### Integrated-path round 24 — conditionality, truths and path
 IP-89–92 (#90): SN12.65 family and Gilgit Vinaya fol44v–46r; ancient eightfold path and fourfold knowledge of conditions link investigation to cultivation. No invariant twelve-link formula; preserve SĀ287/T714/Gilgit vs EĀ38.4 differences, and distinguish editorial restorations from fragment evidence. Mahāvadāna fragment inventory remains only contextual unless a target passage is identified. [Evidence](integrated-path/thematic-one-path-many-perspectives-20270102.md).
+
+
+### Integrated-path round25 — Tibetan and Gilgit ancient-path witnesses
+D1 ka109a–112a and Gilgit fol44v–46r directly support separate arising (consciousness→name-and-form onward), cessation (ignorance onward), wise attention, fourfold-knowledge-through-formations and ancient-eightfold-path routes. Tibetan 109b2 anomalous becoming in place of craving, normal 110a2 summary. T1444 1036c01–03 is a title-only parallel in same Vinaya narrative, not underlying chain evidence. See [IP-93–95](integrated-path/thematic-one-path-many-perspectives-20270102.md).
