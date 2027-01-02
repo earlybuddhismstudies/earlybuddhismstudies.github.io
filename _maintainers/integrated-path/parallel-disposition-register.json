@@ -2,7 +2,7 @@
   "schema_version": 1,
   "study": "one-path-many-perspectives",
   "issue": 90,
-  "scope": "Endpoint disposition audit for 69 explicitly bounded families or related-target subfamilies, including contextual Arthavistara inventory; not all project families. Exact frozen keys, both directions, body and sectional relations included where indexed; newly identified owner leads explicitly labeled. Duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation. Dispositions are not a count of independent recensions. All currently inventoried AvDh edition leads have dispositions; unread separate editions, wider target discovery and independent specialist collation are not exhausted.",
+  "scope": "Endpoint disposition audit for 74 explicitly bounded families or related-target subfamilies, including contextual Arthavistara inventory; not all project families. Exact frozen keys, both directions, body and sectional relations included where indexed; newly identified owner leads explicitly labeled. Duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation. Dispositions are not a count of independent recensions. All currently inventoried AvDh edition leads have dispositions; unread separate editions, wider target discovery and independent specialist collation are not exhausted.",
   "parallel_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
   "primary_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
   "status_vocabulary": {
@@ -6439,15 +6439,343 @@
           "scope": "Owner T II780a17–28 full received passage; ten perceptions differ incl bones, discoloration, swelling, undigested food, blood, being eaten, 有常無常想, greed for food, death, non-delight in world; latter paramount. Preserve compound without normalization."
         }
       ]
+    },
+    {
+      "seeds": [
+        "sn22.5",
+        "sn22.6",
+        "sa65"
+      ],
+      "notes": "Frozen rows1132/1764 (SĀ59–60 resembling), 1765 grouped SN22.5–6/SĀ65. Formula row5905 and later row5907 already IP-137; no duplicate count. Full earlier originals IP-24 reused.",
+      "endpoints": [
+        {
+          "id": "sn22.5",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-173 reuse IP-24 direct Pāli/CBETA",
+          "scope": "Full received Pāli IP-24; collectedness for true understanding of arising/cessation, delight applied directly to each aggregate."
+        },
+        {
+          "id": "sn22.6",
+          "relationship": "grouped body",
+          "status": "reviewed",
+          "evidence": "IP-173 reuse IP-24 direct Pāli/CBETA",
+          "scope": "Full received abbreviated Pāli; seclusion rather than collectedness, preserve textual abbreviation."
+        },
+        {
+          "id": "sa65",
+          "relationship": "grouped full",
+          "status": "reviewed",
+          "evidence": "IP-173 reuse IP-24 direct Pāli/CBETA",
+          "scope": "CBETA T II17a23–b, inner stilling, five aggregates, three feeling tones, origination, cessation, gratification/danger/escape, delight and conditional suffering."
+        },
+        {
+          "id": "sa59",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "evidence": "IP-173 reuse IP-24 direct Pāli/CBETA",
+          "scope": "CBETA T II15b10–21, differentiated delight/craving, contact, name-and-form as aggregate conditions."
+        },
+        {
+          "id": "sa60",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "evidence": "IP-173 reuse IP-24 direct Pāli/CBETA",
+          "scope": "CBETA T II15b22–c, nonappropriation and release."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "sn35.99",
+        "sn35.160",
+        "sa207"
+      ],
+      "notes": "Frozen row1900 full group. Row5905 formula and row5908 later mention already grouped IP-137; SN56.1/SĀ429 separate family. Scope is not proof of same entire discourse across three collections.",
+      "endpoints": [
+        {
+          "id": "sn35.99",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-173 reuse IP-24 direct Pāli/CBETA",
+          "scope": "Full received Pāli, collectedness and true knowing in six-sense context."
+        },
+        {
+          "id": "sn35.160",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-173 reuse IP-24 direct Pāli/CBETA",
+          "scope": "Full received Pāli, appearance wording in six-sense context."
+        },
+        {
+          "id": "sa207",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-173 reuse IP-24 direct Pāli/CBETA",
+          "scope": "CBETA T II52b29–c, mindfulness and immeasurable samādhi, abbreviated; phenomena impermanent and conditioned, closer to SN35.160."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "an10.2",
+        "an11.2",
+        "ma43"
+      ],
+      "notes": "Frozen rows174/234/5824, later mentions5825/5826. Row5905 and 5906 already IP-137. Full earlier direct reviews reused.",
+      "endpoints": [
+        {
+          "id": "an10.2",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-173 reuse IP-24 direct Pāli/CBETA",
+          "scope": "Full Pāli IP-24, ethical conduct through knowing and seeing, combines disenchantment/dispassion."
+        },
+        {
+          "id": "an11.2",
+          "relationship": "full / resembling",
+          "status": "reviewed",
+          "evidence": "IP-173 reuse IP-24 direct Pāli/CBETA",
+          "scope": "Full Pāli IP-24; separates disenchantment/dispassion, no forcing by wish."
+        },
+        {
+          "id": "ma43",
+          "relationship": "full AN11.2, resembling AN10.2",
+          "status": "reviewed",
+          "evidence": "IP-173 reuse IP-24 direct Pāli/CBETA",
+          "scope": "CBETA T I485b19–c18, distinguishes release and knowledge of release."
+        },
+        {
+          "id": "ne37#165.1",
+          "relationship": "later mention",
+          "status": "excluded",
+          "evidence": "IP-173 reuse IP-24 direct Pāli/CBETA",
+          "scope": "Rows5825/5826 same later locus not independent EBT witness; no new reading claimed."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "mn2"
+      ],
+      "notes": "Frozen row880 body, 356 endurance formula, 881–886 later mentions, 6787 shared opening already IP-169 (SN22.101 family), 6788 later mentions. Owner exact complete comparison and variants reused, not fresh original collation. Later Abhidharmakośabhāṣya citations and T1558/1559 leads not asserted read; outside early-disourse foundation.",
+      "endpoints": [
+        {
+          "id": "mn2",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-173 reuse MN2 owner e8b8d181d33a88313250f1bd22d830e69fa0ee34",
+          "scope": "Owner complete 125 segments and Pāli variant file; wise/unwise attention and seven abandonment methods, seeing three fetters distinct from all influxes."
+        },
+        {
+          "id": "an6.58",
+          "relationship": "full indexed relation",
+          "status": "reviewed",
+          "evidence": "IP-173 reuse MN2 owner e8b8d181d33a88313250f1bd22d830e69fa0ee34",
+          "scope": "Owner complete 59 segments; six methods, no seeing; distinct discourse framing."
+        },
+        {
+          "id": "ma10",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-173 reuse MN2 owner e8b8d181d33a88313250f1bd22d830e69fa0ee34",
+          "scope": "Owner complete T I431c14–432c29 and apparatus; explicit stream-entry, impurity in restraint, differing order."
+        },
+        {
+          "id": "t31",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-173 reuse MN2 owner e8b8d181d33a88313250f1bd22d830e69fa0ee34",
+          "scope": "Owner complete T I813a06–814b04 and apparatus, explicit stream-entry, removal lexical variants."
+        },
+        {
+          "id": "ea40.6",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-173 reuse MN2 owner e8b8d181d33a88313250f1bd22d830e69fa0ee34",
+          "scope": "Owner complete T II740a25–741b16 and CBETA apparatus; base lists six, actual body seven, Song/Yuan/Ming variants restore omitted labels; three fetters without explicit truths formula."
+        },
+        {
+          "id": "up2.069",
+          "relationship": "full indexed embedded discourse",
+          "status": "bounded",
+          "evidence": "IP-173 reuse MN2 owner e8b8d181d33a88313250f1bd22d830e69fa0ee34",
+          "scope": "Owner complete extant quotation D4094 ju91b5–94b lines1277–1318; later host excluded; broken opening/transition, aggregate rise/cessation then seven factors 94a lines1310–1313."
+        },
+        {
+          "id": "mn125#30.1",
+          "relationship": "section or formula",
+          "status": "bounded",
+          "evidence": "IP-173 reuse MN2 owner e8b8d181d33a88313250f1bd22d830e69fa0ee34",
+          "scope": "Owner actual §30, nearby formulas, not whole discourse parallel."
+        },
+        {
+          "id": "an4.114#9.1",
+          "relationship": "section or formula",
+          "status": "bounded",
+          "evidence": "IP-173 reuse MN2 owner e8b8d181d33a88313250f1bd22d830e69fa0ee34",
+          "scope": "Owner §9 directly compared."
+        },
+        {
+          "id": "an4.157#3.1",
+          "relationship": "section or formula",
+          "status": "bounded",
+          "evidence": "IP-173 reuse MN2 owner e8b8d181d33a88313250f1bd22d830e69fa0ee34",
+          "scope": "Owner §3 directly compared."
+        },
+        {
+          "id": "an4.165#3.1",
+          "relationship": "section or formula",
+          "status": "bounded",
+          "evidence": "IP-173 reuse MN2 owner e8b8d181d33a88313250f1bd22d830e69fa0ee34",
+          "scope": "Owner §3 directly compared; distinct from existing MN107 §4.1 relation."
+        },
+        {
+          "id": "an5.140#12.1",
+          "relationship": "section or formula",
+          "status": "bounded",
+          "evidence": "IP-173 reuse MN2 owner e8b8d181d33a88313250f1bd22d830e69fa0ee34",
+          "scope": "Owner §12 directly compared; distinct from existing MN107 §11.1 relation."
+        },
+        {
+          "id": "pli-tv-kd1#49.5.1",
+          "relationship": "section or formula",
+          "status": "bounded",
+          "evidence": "IP-173 reuse MN2 owner e8b8d181d33a88313250f1bd22d830e69fa0ee34",
+          "scope": "Owner raw Bilara actual 49.6.1–2 nearby; age/maturity for ordination."
+        },
+        {
+          "id": "pli-tv-bu-vb-pc65#1.39",
+          "relationship": "section or formula",
+          "status": "bounded",
+          "evidence": "IP-173 reuse MN2 owner e8b8d181d33a88313250f1bd22d830e69fa0ee34",
+          "scope": "Owner actual 1.48–49 nearby; age/maturity context."
+        },
+        {
+          "id": "pli-tv-bi-vb-pc71#1.5",
+          "relationship": "section or formula",
+          "status": "bounded",
+          "evidence": "IP-173 reuse MN2 owner e8b8d181d33a88313250f1bd22d830e69fa0ee34",
+          "scope": "Owner actual 1.3–4,1.11–13 nearby; age/maturity context."
+        },
+        {
+          "id": "mnd16#217.1",
+          "relationship": "later mentions",
+          "status": "excluded",
+          "evidence": "IP-173 reuse MN2 owner e8b8d181d33a88313250f1bd22d830e69fa0ee34",
+          "scope": "Frozen rows881–886 one common later locus; not independent early witness."
+        },
+        {
+          "id": "kv2.3#16.1 / kv2.2#27.1",
+          "relationship": "later mentions",
+          "status": "excluded",
+          "evidence": "IP-173 reuse MN2 owner e8b8d181d33a88313250f1bd22d830e69fa0ee34",
+          "scope": "Frozen row6788; later carriers not independent early witnesses."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "dn18",
+        "da4",
+        "t9"
+      ],
+      "notes": "Frozen row670 and verse rows6289/6290. SHT-sutta37 grouped six constituent exact print readings owner reused. No full manuscript or whole discourse claim for bounded DN18/Chinese sections; no inferred chronology.",
+      "endpoints": [
+        {
+          "id": "dn18",
+          "relationship": "seed",
+          "status": "bounded",
+          "evidence": "IP-173 reuse IP-72 and Threefold owner 713bef21c33312f8c44ef1c3f4fe0fb9d5fda66b",
+          "scope": "Original §§24–25,27.4–8 previously read; §10.6–9 directly rechecked current round, seven equipment and ten progression, narrative verse."
+        },
+        {
+          "id": "da4",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-173 reuse IP-72 and Threefold owner 713bef21c33312f8c44ef1c3f4fe0fb9d5fda66b",
+          "scope": "Original T I36a04–17,36a25–b17, seven supports then four accomplishment bases, different three routes."
+        },
+        {
+          "id": "t9",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-173 reuse IP-72 and Threefold owner 713bef21c33312f8c44ef1c3f4fe0fb9d5fda66b",
+          "scope": "Original T I215c19–216a22 all eight as requisites, reverses first two routes, third deeper knowledge; no full ten-factor causal list there."
+        },
+        {
+          "id": "sn45.28",
+          "relationship": "context beyond exact index",
+          "status": "reviewed",
+          "evidence": "IP-173 reuse IP-72 and Threefold owner 713bef21c33312f8c44ef1c3f4fe0fb9d5fda66b",
+          "scope": "Full short Pāli IP-72, seven supports."
+        },
+        {
+          "id": "an7.45",
+          "relationship": "context beyond exact index",
+          "status": "reviewed",
+          "evidence": "IP-173 reuse IP-72 and Threefold owner 713bef21c33312f8c44ef1c3f4fe0fb9d5fda66b",
+          "scope": "Full short Pāli IP-72, seven supports."
+        },
+        {
+          "id": "SHT IV32.58",
+          "relationship": "sht-sutta37 constituent",
+          "status": "bounded",
+          "evidence": "IP-173 reuse IP-72 and Threefold owner 713bef21c33312f8c44ef1c3f4fe0fb9d5fda66b",
+          "scope": "Print pp144–145 V1–6/R1–6 ethical/joy/knowing/wise-attention remnants, supplied readings retained; not complete support formula."
+        },
+        {
+          "id": "SHT IV32.59",
+          "relationship": "sht-sutta37 constituent",
+          "status": "bounded",
+          "evidence": "IP-173 reuse IP-72 and Threefold owner 713bef21c33312f8c44ef1c3f4fe0fb9d5fda66b",
+          "scope": "Print pp145–147 V1–6/R1–6 restored stream-entry and non-downfall, Magadhan disciples, rebirth; different scribe R."
+        },
+        {
+          "id": "SHT IV32.60",
+          "relationship": "sht-sutta37 constituent tentative",
+          "status": "bounded",
+          "evidence": "IP-173 reuse IP-72 and Threefold owner 713bef21c33312f8c44ef1c3f4fe0fb9d5fda66b",
+          "scope": "Print p147 small king/address/teaching fragments, tentative assignment."
+        },
+        {
+          "id": "SHT IV165.17",
+          "relationship": "sht-sutta37 constituent",
+          "status": "bounded",
+          "evidence": "IP-173 reuse IP-72 and Threefold owner 713bef21c33312f8c44ef1c3f4fe0fb9d5fda66b",
+          "scope": "Print p192 A5–9/B1–5 Ānanda/Magadha context, B rebirth wording."
+        },
+        {
+          "id": "SHT IV165.18",
+          "relationship": "sht-sutta37 constituent",
+          "status": "bounded",
+          "evidence": "IP-173 reuse IP-72 and Threefold owner 713bef21c33312f8c44ef1c3f4fe0fb9d5fda66b",
+          "scope": "Print p192 V a–d closing Janarṣabha, V e begins Mahāgovinda, do not conflate."
+        },
+        {
+          "id": "SHT VIII1872",
+          "relationship": "sht-sutta37 constituent",
+          "status": "bounded",
+          "evidence": "IP-173 reuse IP-72 and Threefold owner 713bef21c33312f8c44ef1c3f4fe0fb9d5fda66b",
+          "scope": "Print p63 V a–e/R a–e X331, non-return, Aṅga-Magadha divine rebirth; not seven or ten-factor formula."
+        },
+        {
+          "id": "thag16.9#vns915",
+          "relationship": "resembling verse",
+          "status": "bounded",
+          "evidence": "IP-173 direct primary",
+          "scope": "Direct pinned Pāli Thag16.9:24.1–4 vs DN18:10.6–9; first two lines same fourteen rebirths, third verb and fourth wording differ; Anuruddha vs Janavasabha, not path formula."
+        }
+      ]
     }
   ],
   "counts": {
-    "families": 69,
+    "families": 74,
     "endpoint_dispositions_including_seed_groups_aliases_and_exclusions": {
-      "reviewed": 338,
-      "bounded": 378,
+      "reviewed": 356,
+      "bounded": 397,
       "unavailable": 42,
-      "excluded": 60,
+      "excluded": 63,
       "pending": 0
     }
   },
@@ -6490,6 +6818,7 @@
     "IP-169: four new groups and one existing-family Gāndhārī witness; 19 added dispositions (15 reviewed,4 bounded), 59 families/708 entries. Frozen rows1572/1728/2105/5892/6329 and earlier SN22.101 rows553/1720/6787. Reader-link reconciliation detects remaining contextual source IDs; not all are missing reviews, reconcile by documented owner and exact relation scope. Tripāṭhī originals still await working executor; publication and visual QA open.",
     "IP-170: five added groups and one existing-family contextual MA222; 59 dispositions, mainly exact prior owner/direct review reuse. SN43.1–44/SĀ890; SN46.54/57–76/SĀ741–747 (avoid duplicate SN46.68/SĀ742); SN47.46/SĀ637 and sectional/later relations; SN47.13–14/SĀ638–639/EĀ26.9; SN22.43/SĀ36 direct originals reread. 64 groups/767 entries. No new physical collation, four Tripāṭhī exact transcriptions and final render/live QA open.",
     "IP-171: shared shore verses owner review + direct SĀ771; AN10.60/D38 exact received owner review, contextual SN45.155/SN48.54/SN45.140 reconciled. 66 families/793 dispositions. No new physical collation; Q754 printed edition uncollated. Remaining reader-link reconciliation (flexible perception and illness next), Tripāṭhī exact constituent transcriptions and final render/live QA open.",
-    "IP-172: flexible perception, illness and serial perception lists (three groups); SĀ536 original directly read, SHT VI1226 fr22Vc–24V exact prior jhāna print witness reused, four Pāli short units directly rechecked. 69 families/818 dispositions; no new physical collation; next reader-link reconciliation, Tripāṭhī exact constituent transcriptions and final render/live QA open."
+    "IP-172: flexible perception, illness and serial perception lists (three groups); SĀ536 original directly read, SHT VI1226 fr22Vc–24V exact prior jhāna print witness reused, four Pāli short units directly rechecked. 69 families/818 dispositions; no new physical collation; next reader-link reconciliation, Tripāṭhī exact constituent transcriptions and final render/live QA open.",
+    "IP-173: five groups: aggregate/sense collectedness, AN10.2/11.2/MĀ43, MN2 body/formula, DN18 support/progression with six exact SHT-sutta37 print constituents and directly reread verse. 74 families/858 dispositions; no new physical collation; further reader-link reconciliation and remaining Tripāṭhī exact transcriptions/live QA."
   ]
 }

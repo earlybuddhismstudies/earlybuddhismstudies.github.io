@@ -276,3 +276,6 @@ MN38:30/40 contrasts appropriation and nonappropriation of all three kinds of fe
 
 
 - IP-172 handoff: SĀ536 T II139b26–c10 directly read, three evaluative responses in all four satipaṭṭhānas (internal/external/both), SN52.1 five and arising/passing; MN152/SĀ282 and SHT VI1226 22Vc–24V (prior exact jhāna-owner printed review) related faculty development. Preserve missing Sanskrit words and adjacent fragment boundaries. AN5.121–122 and AN4.163/169 distinguish illness-adapted contemplations and difficult/pleasant practice modes; shared strengths/faculties, no exclusive jhāna claim. AN5.61/7.48/9.16/10.56 and EĀ46.9 variants retained. Cross-study source record IP-172, no new graph grade or manuscript collation.
+
+
+- IP-173 handoff: IP-24 collectedness/knowing cross-family source registers reconciled (SN22.5–6/SĀ59–60/65, SN35.99/160/SĀ207, AN10.2/11.2/MĀ43); shared formula with SN56.1/SĀ429 already registered separately. MN2 body/section/variant review reused, AN6.58 six methods; EĀ40.6 base six/body seven and Song/Yuan/Ming restore missing labels; Tibetan Up2.069 aggregate arising/cessation then seven factors. DN18/DĀ4/T9 support/progression difference, SHT-sutta37 six prior print constituents and newly checked narrative verse relation. No new graph grade, independent manuscript or complete corpus claim.
