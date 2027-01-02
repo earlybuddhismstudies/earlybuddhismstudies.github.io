@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkpoint": "Chapter 2 extended direct printed Upāli fragments and related MN12 connected loci; chapter 1 checkpoint preserved; further fragment and cross-chapter work pending.",
+  "checkpoint": "Chapters 1–5 bounded connected-locus catalogue audit; chapter 2 named SHT and remaining SF leads; monastic-adapted five-fears, cross-Vinaya Sīha and Tibetan/Chinese friendship re-audit.",
   "status": "open",
   "method": "Direct one-hop registered relations whose endpoint parent UID matches a chapter seed. Directed duplicates collapsed by sorted exact endpoints and relation type. Anchored relations are not necessarily full discourse parallels; mentions may be quotation carriers. A prior inherited record is not a new inspection. A candidate absent from the archive is not necessarily lost or nonexistent. Additional independently identified witnesses remain in scope. Ne 37 is an excerpt reference restricted to 211–214; other anchored loci triggered only by the carrier are retained for transparency but excluded from the bounded candidates.",
   "summary": {
@@ -15,13 +15,16 @@
     "already_inherited": 253,
     "new_unresolved_relations": 1390,
     "audit_status_counts": {
-      "candidate-pending-connected-locus-review": 569,
-      "inherited-record-not-independently-reaudited": 165,
+      "candidate-pending-connected-locus-review": 556,
+      "inherited-record-not-independently-reaudited": 146,
       "chapter-02-direct-connected-passages-reviewed": 66,
       "chapter-02-reused-documented-ebs-review": 44,
+      "chapter-04-direct-connected-passages-reviewed": 13,
       "chapter-01-reused-documented-ebs-review": 24,
       "chapter-20-connected-passages-reviewed": 21,
+      "chapter-03-direct-connected-passages-reviewed": 13,
       "chapter-01-direct-connected-passages-reviewed": 8,
+      "chapter-05-direct-connected-passages-reviewed": 6,
       "chapter-01-bounded-original-and-inherited-edition-comparison": 8,
       "chapter-02-bounded-original-and-inherited-edition-comparison": 4,
       "out-of-scope-other-locus-of-Ne37-quotation-carrier": 696,
@@ -258,7 +261,9 @@
         "an9.27"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-04-direct-connected-passages-reviewed",
+      "chapter_04_status": "chapter-04-direct-connected-passages-reviewed",
+      "chapter_04_note": "AN10.92 §§2–7 vs AN9.27 §§2–10: same five fears and four qualities; AN10.92 includes direct penetration of noble principle via dependent arising, AN9.27 does not separately list that criterion."
     },
     {
       "relation": [
@@ -267,7 +272,9 @@
         "sa846"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-04-direct-connected-passages-reviewed",
+      "chapter_04_status": "chapter-04-direct-connected-passages-reviewed",
+      "chapter_04_note": "AN10.92 §§2–7 vs SĀ846 T II216a17–27 (abbreviates SĀ845): five fears, three certainties, discernment expressed as eightfold path or twelve links. Pāli four qualities incl noble virtue plus conditional arising and cessation; SĀ846 explicitly arises only in surviving variant."
     },
     {
       "relation": [
@@ -276,7 +283,9 @@
         "sn12.41"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-04-direct-connected-passages-reviewed",
+      "chapter_04_status": "chapter-04-direct-connected-passages-reviewed",
+      "chapter_04_note": "AN10.92 §§2–7 and SN12.41 §§2–13: five fears, four qualities and penetration of conditionality; Pāli SN12.41 §§12.3–10 spells four conditional formulas, AN10.92 §§6.3–18 gives arising/collapse with abbreviation."
     },
     {
       "relation": [
@@ -285,7 +294,9 @@
         "sn55.28"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-04-direct-connected-passages-reviewed",
+      "chapter_04_status": "chapter-04-direct-connected-passages-reviewed",
+      "chapter_04_note": "AN10.92 §§2–7 and SN55.28 §§1–5 same architecture, varying abbreviation and wording of conditions."
     },
     {
       "relation": [
@@ -1344,7 +1355,9 @@
         "lzh-dg-kd7#t0871b07"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-03-direct-connected-passages-reviewed",
+      "chapter_03_status": "chapter-03-direct-connected-passages-reviewed",
+      "chapter_03_note": "AN8.12 §§25–33 and Dharmaguptaka Vinaya T22 871b7–872b18: reflective advice after first refuge/precepts, continued giving after second (872a1–12), insight before third (872a13–17), then meal and Vinaya meat rule. Pāli third refuge before insight (§§27–28). DG additionally explicit five precepts, compassion/giving food to creatures, greater gift fruit for virtuous recipients; no inference all gifts identical."
     },
     {
       "relation": [
@@ -1353,7 +1366,9 @@
         "lzh-mi-kd7#t0149b27"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-03-direct-connected-passages-reviewed",
+      "chapter_03_status": "chapter-03-direct-connected-passages-reviewed",
+      "chapter_03_note": "AN8.12 §§25–33 vs Mahīśāsaka Vinaya T22 149b27–149c25: abbreviated visit, four truths, Dhamma eye, meal and meat accusation/rule. No three refuge declarations, inquiry or continued support advice explicit in the passage."
     },
     {
       "relation": [
@@ -1362,7 +1377,9 @@
         "ma18"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-03-direct-connected-passages-reviewed",
+      "chapter_03_status": "chapter-03-direct-connected-passages-reviewed",
+      "chapter_03_note": "AN8.12 §§25–29 vs MĀ18 T I 442b11–28: three declarations, MĀ Sīha declares ending former confidence/respect; no injunction to investigate or continue alms, no explicit Dhamma eye or meal. Both preceded by action/nonaction argument; MĀ T I441c15–442a19 adds expanded austerity contrast. Faith/respect break not necessarily refusal of all alms."
     },
     {
       "relation": [
@@ -1371,7 +1388,9 @@
         "pli-tv-kd6#31.1.1-#31.13.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-03-direct-connected-passages-reviewed",
+      "chapter_03_status": "chapter-03-direct-connected-passages-reviewed",
+      "chapter_03_note": "AN8.12 §§25–33 and Pāli Vinaya Kd6 §§31.10–13 directly checked within catalogue 31.1–13. Three refuges, investigation, continued giving; Kd6 31.12.2 abridges gradual discourse, not independent full Dhamma-eye wording. Meal charge follows."
     },
     {
       "relation": [
@@ -1398,7 +1417,9 @@
         "sa-2.154"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-03-direct-connected-passages-reviewed",
+      "chapter_03_status": "chapter-03-direct-connected-passages-reviewed",
+      "chapter_03_note": "AN8.25 §§1–4 compared SĀ²154 T II431c12–432b13. SĀ² opening abbreviated, preceding SĀ²153 T II431b24–c11 supplies refuge context and distinct noble attainments; causal progression 432a14–19, 8/16 and sun simile."
     },
     {
       "relation": [
@@ -1407,7 +1428,9 @@
         "sa929"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-03-direct-connected-passages-reviewed",
+      "chapter_03_status": "chapter-03-direct-connected-passages-reviewed",
+      "chapter_03_note": "AN8.25 §§1–4 and SĀ929 T II237a1–b20: refuge, eight and sixteen qualities; SĀ progressive completeness and sun simile; self-only list repeats conduct at 237a22–23, positive 16 list includes confidence."
     },
     {
       "relation": [
@@ -1605,7 +1628,9 @@
         "sa846"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-04-direct-connected-passages-reviewed",
+      "chapter_04_status": "chapter-04-direct-connected-passages-reviewed",
+      "chapter_04_note": "AN9.27 §§2–10 and SĀ846 with SĀ845 T II215c24–216a27: five fears, Pāli four qualities (incl virtue), Chinese three certainties plus knowing path/eightfold path/dependent arising. No universal equation of all criteria."
     },
     {
       "relation": [
@@ -1614,7 +1639,9 @@
         "sn12.41"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-04-direct-connected-passages-reviewed",
+      "chapter_04_status": "chapter-04-direct-connected-passages-reviewed",
+      "chapter_04_note": "AN9.27 §§2–10 vs SN12.41 §§2–13: first lacks separated noble-principle criterion which latter articulates."
     },
     {
       "relation": [
@@ -1623,7 +1650,9 @@
         "sn55.28"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-04-direct-connected-passages-reviewed",
+      "chapter_04_status": "chapter-04-direct-connected-passages-reviewed",
+      "chapter_04_note": "AN9.27 §§2–10 vs SN55.28 §§1–5: latter gives penetration of the noble principle in addition to fears and four factors."
     },
     {
       "relation": [
@@ -1632,7 +1661,9 @@
         "sa845"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-04-direct-connected-passages-reviewed",
+      "chapter_04_status": "chapter-04-direct-connected-passages-reviewed",
+      "chapter_04_note": "AN9.28 §§1–5 explicitly addresses monks, like SĀ845 T II215c24–216a16; five fears and four qualities in Pāli, three certainties and four truths in Chinese. Corrects any categorical claim Pāli versions alone address householders."
     },
     {
       "relation": [
@@ -1812,7 +1843,9 @@
         "sa726"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-05-direct-connected-passages-reviewed",
+      "chapter_05_status": "chapter-05-direct-connected-passages-reviewed",
+      "chapter_05_note": "Legacy Tibetan D300 digital text Degé 71.305a.1–7 (direct read: starts in correction, not full opening) and SĀ726 T II195b10–28: half/whole friendship, Chinese seven awakening factors; Tibetan liberation wording and explicit bad friends; no factor list. Complete 84000 translation reused, note 6 textual correction."
     },
     {
       "relation": [
@@ -1821,7 +1854,9 @@
         "sa768"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-05-direct-connected-passages-reviewed",
+      "chapter_05_status": "chapter-05-direct-connected-passages-reviewed",
+      "chapter_05_note": "D300 71.305a.1–7 and SĀ768 T II200c3–10: half/whole contrast, Tibetan liberation and good/bad companions, Chinese eightfold path. Different wording, digital Tibetan opening incomplete."
     },
     {
       "relation": [
@@ -1830,7 +1865,9 @@
         "sn45.2"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-05-direct-connected-passages-reviewed",
+      "chapter_05_status": "chapter-05-direct-connected-passages-reviewed",
+      "chapter_05_note": "D300 71.305a.1–7 and SN45.2 §§1–4: half/whole and liberation, Pāli explicitly Buddha as spiritual friend and eightfold path, Tibetan བཤེས་གཉེན and དལ་བརྟེན at 305a.3; rely on previously checked 84000 note 6 for variant, no new independent Tibetan philological translation or correction."
     },
     {
       "relation": [
@@ -3110,7 +3147,9 @@
         "ma18"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-03-direct-connected-passages-reviewed",
+      "chapter_03_status": "chapter-03-direct-connected-passages-reviewed",
+      "chapter_03_note": "DG T22 871b8–872a17 shares action debate and three refuges with MĀ18 T I440c22–442b28, adds five precepts, reflection, continuing donations and breakthrough preceding third; MĀ lacks these and ends with rejection of former confidence."
     },
     {
       "relation": [
@@ -3146,7 +3185,9 @@
         "ma18"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-03-direct-connected-passages-reviewed",
+      "chapter_03_status": "chapter-03-direct-connected-passages-reviewed",
+      "chapter_03_note": "MI T22 149b27–c25 has abbreviated encounter, eye, meal and food rule; MĀ18 has debate and three refuge declarations, no meal or eye explicit. Not interchangeable accounts."
     },
     {
       "relation": [
@@ -3406,7 +3447,9 @@
         "pli-tv-kd6#31.1.1-#31.13.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-03-direct-connected-passages-reviewed",
+      "chapter_03_status": "chapter-03-direct-connected-passages-reviewed",
+      "chapter_03_note": "MĀ18 T I442b11–28 vs Kd6 31.10–12: MĀ third refuge ends former confidence, Kd6 explicitly commends inquiry/continued giving before refuge and abridged gradual discourse."
     },
     {
       "relation": [
@@ -4391,7 +4434,9 @@
         "sa927"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-03-direct-connected-passages-reviewed",
+      "chapter_03_status": "chapter-03-direct-connected-passages-reviewed",
+      "chapter_03_note": "SĀ²152 431b5–23 vs SĀ927 236b12–c10: householder refuge, faith, precepts, generosity and four truths; SĀ927 additionally learning; 不婬 vs 邪婬, non-household wording in giving passage of SĀ927 is ambiguous."
     },
     {
       "relation": [
@@ -4400,7 +4445,9 @@
         "sn55.37"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-03-direct-connected-passages-reviewed",
+      "chapter_03_status": "chapter-03-direct-connected-passages-reviewed",
+      "chapter_03_note": "SĀ²152 T II431b5–23 and SN55.37 §§2–6: refuge, confidence, precepts, generosity and wisdom; Chinese four truths, Pāli arising/vanishing wisdom; confidence wording stronger in Chinese, no compulsory celibacy inference."
     },
     {
       "relation": [
@@ -4409,7 +4456,9 @@
         "sa929"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-03-direct-connected-passages-reviewed",
+      "chapter_03_status": "chapter-03-direct-connected-passages-reviewed",
+      "chapter_03_note": "SĀ²154 T II431c12–432b13 and SĀ929 T II237a1–b20: 8/16, sun simile, qualities for self and other. SĀ² explicitly causal progression and abbreviated opening; SĀ repeated conduct in negative list."
     },
     {
       "relation": [
@@ -4602,7 +4651,9 @@
         "sn55.7"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-04-direct-connected-passages-reviewed",
+      "chapter_04_status": "chapter-04-direct-connected-passages-reviewed",
+      "chapter_04_note": "SĀ1044 T II273b9–c7 and SN55.7 §§2–12: shared sevenfold reciprocal reflection; Chinese calls seven noble virtues and compresses formula, Pāli distinct noble virtue, encouragement/praise, household/heaven aspirations and ending refuge."
     },
     {
       "relation": [
@@ -4665,7 +4716,9 @@
         "sa768"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-05-direct-connected-passages-reviewed",
+      "chapter_05_status": "chapter-05-direct-connected-passages-reviewed",
+      "chapter_05_note": "SĀ726 T II195b10–28 and SĀ768 T II200c3–10: both secluded Ānanda, Buddha good friend, seclusion, fading, cessation and relinquishment; lists seven awakening factors vs eightfold path."
     },
     {
       "relation": [
@@ -4674,7 +4727,9 @@
         "sn45.2"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-05-direct-connected-passages-reviewed",
+      "chapter_05_status": "chapter-05-direct-connected-passages-reviewed",
+      "chapter_05_note": "SĀ726 T II195b10–28 and SN45.2 §§1–4: common half/whole; SĀ seven awakening factors, Pāli eightfold path and liberation passage; settings differ."
     },
     {
       "relation": [
@@ -4683,7 +4738,9 @@
         "sn45.2"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-05-direct-connected-passages-reviewed",
+      "chapter_05_status": "chapter-05-direct-connected-passages-reviewed",
+      "chapter_05_note": "SĀ768 T II200c3–10 and SN45.2 §§1–4: common half/whole and eightfold path, SĀ abridges list and omits particular Pāli liberation ending."
     },
     {
       "relation": [
@@ -4702,7 +4759,9 @@
         "sn55.29"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-04-direct-connected-passages-reviewed",
+      "chapter_04_status": "chapter-04-direct-connected-passages-reviewed",
+      "chapter_04_note": "SĀ845 T II215c24–216a16 and SN55.29 §§1.1–4 both monastic. SN55.29 abridged reference to five fears, four factors, noble principle (see SN55.28); SĀ three certainties and four truths."
     },
     {
       "relation": [
@@ -4711,7 +4770,9 @@
         "sn12.41"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-04-direct-connected-passages-reviewed",
+      "chapter_04_status": "chapter-04-direct-connected-passages-reviewed",
+      "chapter_04_note": "SĀ846 T II216a17–27 and SN12.41 §§2–13: twelve-link variant and eightfold-path variant in Chinese; Pāli four confidences incl noble virtue and both arising/cessation explicitly."
     },
     {
       "relation": [
@@ -4720,7 +4781,9 @@
         "sn55.28"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-04-direct-connected-passages-reviewed",
+      "chapter_04_status": "chapter-04-direct-connected-passages-reviewed",
+      "chapter_04_note": "SĀ846 T II216a17–27 and SN55.28 §§1–5: conditional arising variant, but different criterion count; Chinese monastic, Pāli Anāthapiṇḍika."
     },
     {
       "relation": [
@@ -4759,7 +4822,9 @@
         "sn55.37"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-03-direct-connected-passages-reviewed",
+      "chapter_03_status": "chapter-03-direct-connected-passages-reviewed",
+      "chapter_03_note": "SĀ927 T II236b12–c10 and SN55.37 §§2–6: SĀ additional learning, directly knowing four truths and explicit lifelong declaration. SĀ questionable non-household residence wording vs Pāli agāraṁ ajjhāvasati; no inference obligatory homelessness."
     },
     {
       "relation": [
@@ -4881,7 +4946,9 @@
         "sn55.28"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-04-direct-connected-passages-reviewed",
+      "chapter_04_status": "chapter-04-direct-connected-passages-reviewed",
+      "chapter_04_note": "SN12.41 §§2–13 vs SN55.28 §§1–5: parallel Anāthapiṇḍika discourses, differences in abbreviations and formula detail."
     },
     {
       "relation": [
