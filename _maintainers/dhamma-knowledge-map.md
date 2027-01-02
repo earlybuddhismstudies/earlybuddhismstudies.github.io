@@ -266,3 +266,15 @@ SN22.56 four rounds for each clinging aggregate and explicit eightfold cessation
 
 ### Integrated-path #90 checkpoint 35 — relinquishment in aggregate and sensory frameworks
 SN22.33–34, SN35.101–102/138–139, SĀ269 T II70b–c and SĀ274 T II73a present identical relinquishment rationale across aggregates/internal fields/external fields/expanded sensory sequence, differing local scope. Chinese explicitly impermanence → suffering/change → nonself/non-owned → non-appropriation/non-clinging → nirvāṇa. MN109/SN22.82/SĀ58/Up7.006 D4094 nyu54a–57a: clinging = desire/lust in aggregates, neither identical nor separate; conditional designation → gratification/danger/escape, identity appropriation, release and critique of wrong kamma inference. SĀ58 T II15a24 explicitly right view from non-self/non-owned insight. Relations: shared operation, different objects, conditional and diagnostic functions, not strict list identity. IP-121–122.
+
+
+### Integrated-path #90 checkpoint 36 — stages of non-identification
+SN22.89/SĀ103 distinguish no self/self-owned in the aggregates from remaining I-am conceit, desire and tendency; further contemplation of arising and cessation uproots them. Pāli explicitly five lower fetters gone and elders liberated, Chinese does not specify those fetters and elders obtain Dharma-eye. SN22.45/SĀ84 impermanence/dukkha/nonself to nonappropriation and release; SN35.85/SĀ232 empty world through sense-contact-conditioned feeling, Chinese adds explicit emptiness of permanence/constancy/invariance. Relations: staged task differentiation, shared nonappropriation, different domains and wording. IP-124–126.
+
+
+### Integrated-path #90 checkpoint 37 — coverage access
+IP-128 confirms individually failed original-text routes for 30 SHT entries and five exact SF289 print pages. These are unavailable in current environment, not inspected and not negative evidence; no new doctrinal edge or grade change. Scoped evidence register has no pending disposition, but further edition access and wider discovery remain open. IP-129 live deployment not verified.
+
+
+### Integrated-path #90 checkpoint 38 — consolidated adjudication
+Strong coordinated-training thesis, qualified functional diagnostic/conditional/contemplative/developmental synthesis, no exclusive twelve-link definition of satipaṭṭhāna. SN22.56/SĀ41, SN22.89/SĀ103, SN45.155/SN47.40 and MN149/SĀ305 maintain distinct scope, stages and explicit fulfilment. Research Findings RV-02, CP-06, CO-01, CO-02, CO-10 and Early Buddhist Path guide now carry bounded source-linked updates. Public map already distinguishes conditionality, designation, appropriation and remaining I-am; no graph-edge or grade promotion. IP-130–132.

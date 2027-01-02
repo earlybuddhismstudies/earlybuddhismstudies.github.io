@@ -155,3 +155,15 @@ SN22.56:1–15 explicitly applies fourfold aggregate/arising/cessation/path unde
 
 ### #90 cross-study checkpoint 35
 SN22.33/SĀ269 and SN35.101/138/SĀ274 apply same nonownership simile and relinquishment instruction to aggregates and sensory domains; Chinese explicitly contemplation of impermanence/suffering/nonself → non-appropriation → liberation. MN109/SN22.82/SĀ58/Up7.006 clarify nonidentity of clinging and aggregates (desire/lust relation), conditional designation and seeing not-self/not-owned; SĀ58 names right view, 15a24. This shows shared liberating task without all texts identifying this practice as satipaṭṭhāna or necessarily enumerating twelve links. IP-121–122.
+
+
+### #90 cross-study checkpoint 36
+SN22.89:11–12/SĀ103 T II30b27–c04 explicitly continuing observation of five clinging aggregates' arising and cessation removes residual I-am conceit/desire/tendency despite nonself/nonmine insight. Pāli states lower fetters abandoned; Chinese not explicit. SN22.45/SĀ84 connects impermanence/nonself contemplation to release; SN35.85/SĀ232 identifies sensory world as empty of self-owned, includes contact-conditioned feeling. These are direct functional bridges to conditional contemplation but no exclusive satipaṭṭhāna identification or mandatory twelve-link formula. IP-124–126.
+
+
+### #90 cross-study checkpoint 37
+IP-128: the 30 SHT-sutta5 catalogue constituents and five SF289 printed pages still unread have explicit unavailable-in-current-environment statuses after the individual access audit; not negative evidence. No new satipaṭṭhāna relationship or reinterpretation of existing primary-text results.
+
+
+### #90 cross-study checkpoint 38 — consolidated assessment
+Conditional contemplation is a major function of the four establishments, not an exclusive definition as twelve-link contemplation. The aggregate and sensory domains provide directly overlapping objects/functions in selected texts; MN149/SĀ305 differs in full understanding object; SN22.89/SĀ103 differentiates remaining conceit and attainment. MN118/SĀ810 and SN47.42/SĀ609 preserve distinct objects and conditions. Parent summary and Research Findings CP-06/CO-01 now reflect qualified adjudication; #82 retains its source ownership and unresolved access gaps. IP-130–132.
