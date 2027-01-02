@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "date": "2027-01-02",
+  "base": "65ec6219148f7bdaba46b1de2054a4794a42acca",
+  "stage": "static technical and localization reconciliation, not live browser verification",
+  "method": "Read actual shared scripts/build-going-forth.mjs at base, extracted reviewed pure render(manifest,read,id) function and executed in JS with repository-fetched source fragments. The 82 chapter/intro/search-index files, the rendered contents page and its locale, and supporting metadata were retrieved at pinned base. Checked path and anchor existence in recursive repository tree and actual target HTML. Compared rendered bytes as UTF-8 strings. Main scope text nodes normalized as site-language.mjs does, and alt/aria-label/title attributes checked; no interactive browser or local CLI available.",
+  "before": {
+    "builder_outputs": 22,
+    "exact": 20,
+    "stale": [
+      "householder/the-five-precepts.html",
+      "householder/the-things-we-do-not-say.html"
+    ],
+    "cause": "Concurrent AN research propagated paragraphs to rendered files without updating paired source evidence; Swedish translations existed.",
+    "locale": "Missing chapter 18 split text node despite full-paragraph translation key; chapter 10 period missing. All 21 locales lacked image alt and three navigation aria-label translations."
+  },
+  "repairs": {
+    "chapter4": {
+      "dossier": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md",
+      "blob": "8590c4313d47886c93963aaf776f16780f63f7a1",
+      "scope": "Reused existing EBS AN5.171–174 context review and related SN37.33, AN8.39; fear and enmity specifically caused by misconduct, short restraints do not by themselves establish stream-entry. AN5.174 related later carrier T1537 T XXVI453c06–454a14 and verse relations noted in AN dossier, not claimed independent early authorities or additional complete parallels.",
+      "disposition": "The later EBS research propagation was already in rendered chapter and Swedish locale; synchronized to paired evidence fragment. No change to prior frozen catalogue pair counts or fictional status."
+    },
+    "chapter6": {
+      "dossier": "_maintainers/anguttara/an5-resentment-correction-and-conditions-20270102.md",
+      "blob": "31de371bb84f8ee53ecd84547da04f5e51abf0d4",
+      "scope": "Reused prior EBS directly reviewed AN5.167 and SĀ497 T II129b25–130c06, focusing on five criteria and justified/unjustified reproach. Pāli §7.1–7 identifies corrective regret; Chinese T II130a06–19 urges not becoming regretful/disheartened. No universal equation of regret with unskillfulness; context monastic, not additional lay precept.",
+      "disposition": "The propagated note had been in the rendered chapter and Swedish locale but not the source fragment. Synchronized and added explicit counterevidence qualification in both languages; catalogue counts unchanged."
+    },
+    "locales": "21 interactive locale files: main-scope alt and nav labels translated, chapter 18 broken combined text key split preserving prior translation, chapter 10 punctuation covered, chapter 6 counterevidence text updated."
+  },
+  "after": {
+    "builder_outputs": 22,
+    "byte_exact_or_updated": 22,
+    "english_pages": 21,
+    "swedish_locale_files": 21,
+    "unique_scoped_text_keys_summed": 2472,
+    "unique_scoped_alt_aria_title_keys_summed": 84,
+    "internal_href_occurrences": 929,
+    "internal_target_anchor_occurrences": 42,
+    "image_references": 21,
+    "missing_internal_target_or_anchor": 0,
+    "missing_image_path": 0,
+    "missing_scoped_text_or_attr_keys": 0
+  },
+  "limitations": [
+    "Pure renderer and static path/anchor verification, not execution of actual CLI filesystem check or all repository CI.",
+    "No live HTTP or browser check of current deployment, Swedish page rendering, accessibility tree or current day/night actual images; alt/caption/asset metadata checked, not visual content.",
+    "External citation links not automatically tested; previously identified unavailable witnesses remain documented.",
+    "No independent peer review or claim of full critical edition collation. Narrative continuity and terminology final editorial review remains open. All chapters remain provisional."
+  ],
+  "remaining_flagged_catalogue_pairs": 32
+}
