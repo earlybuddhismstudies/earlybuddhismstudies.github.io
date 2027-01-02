@@ -80,8 +80,8 @@
     "base_groups_unmapped_entirely": 33,
     "routing_classes": {
       "review-record": 712,
-      "related-or-bounded-record": 310,
-      "unresolved-or-locator-only": 76,
+      "related-or-bounded-record": 311,
+      "unresolved-or-locator-only": 75,
       "mixed-review-and-gap-records": 28,
       "screen-only": 5
     },
@@ -428,9 +428,9 @@
       "scope": "Six MN35 rows: two complete Chinese received-original comparisons, three bounded related originals (SĀ 9/10, Up6.005 newly located and read), one mixed Sanskrit print/remaining access record. Full Pāli original and two CBETA apparatus loci verified."
     },
     "review-dn28-mn38-mn50-mn95-20270102.md": {
-      "blob": "f8428fcf4f4cfef51989f6554325fb0cec175255",
+      "blob": "9c858dc79f5c64dd0bf5874528095f5dc34e9e08",
       "base_revision": "abf7c2855c766da65e8b6951b204624099e8d8e9",
-      "scope": "20 frozen rows; direct original / reused direct EBS records / bounded fragment and edition gaps."
+      "scope": "20 frozen rows; direct original / reused direct EBS records / bounded fragment and edition gaps.; SHT IX2753 exact printed fragment recovered and directly reviewed."
     }
   },
   "review_references": [
@@ -6597,6 +6597,13 @@
       "status": "New direct SHT III883A pp.132–133 (damaged sudṛṣṭiniddhyā, faith/claims, preserving truth, blind chain and sages), IV165 fr29–31 pp.203–205 (Upasālā, approach to Buddha, interlocutor) and V1025 p.9 A4–5 Upasālā. VII pp.241,274f, IX p.379 fr42, possible SHT177 n5, and Pelliot bleu18,2 exact tentative identity remain open. No numbered jhāna in preserved passages.",
       "kind": "mixed-review-and-gap-records",
       "notes": "Direct or reused original, bounded relation, or exact unresolved edition; see source dossier."
+    },
+    {
+      "source": "review-dn28-mn38-mn50-mn95-20270102.md",
+      "locator": "L52",
+      "status": "Direct printed Sanskrit SHT IX 2753, pp.267–269, provisional X1775, Qizil Red-domed room, identified earlier SHT IV165 fr43–51. Editor expressly assigns c (= IV165 fr43) alone to Dīrghāgama Prasādanīyasūtra, referring to SHT VIII supplement 165 fr43; a,b,d–i remain unidentified. c Vc [p]āyāṃ varṣā, Vd [y]ā bhinnā [dv]ai; Rb ṣu dvaidhajā, Rc [kh]yātād=dharma, Rd .. ḥ śrama. Text damaged, no preserved numbered dhyāna formula; exact matching passage and VIII supplement not independently collated. Do not equate group as a complete independent parallel or assign unidentified fragments to DN28. Original facsimile uncollated.",
+      "kind": "related-or-bounded-record",
+      "notes": "Supersedes prior print access gap; printed fragment directly reviewed."
     }
   ],
   "pairs": [
@@ -20125,9 +20132,10 @@
         "parallel-04.json",
         96
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "related-or-bounded-record",
       "refs": [
-        899
+        899,
+        916
       ]
     },
     {
@@ -20825,8 +20833,8 @@
       "base": "dn28",
       "total": 5,
       "matched": 5,
-      "review": 3,
-      "gap": 2
+      "review": 4,
+      "gap": 1
     },
     {
       "base": "dn29",
@@ -22060,5 +22068,5 @@
       "sf63": "Hartmann 1991: 258–260"
     }
   },
-  "next": "DN28/MN38/MN50/MN95: all 20 frozen routes accounted with direct SHT42 and Hartmann 2002 MN95 Sanskrit evidence; exact SF61, SF49, SHT2753, SHT48 supplements, SHT25 supplements and earlier Brekke print remain open. MN35 all six frozen routes accounted; Bongard-Levin 1989 fragment IA p.509 and Schøyen 2372/1/1 original edition availability remain open, Peking Q5595 thu36a2–6 not yet directly compared. Continue 88 unmapped rows. Dhp27, MN141 and MN146: all 18 frozen routes accounted using previous directly documented EBS original readings; MN141 SHT Sūtra 11 group exact related locus and apparatus still open. MN35 subsequently routed. DN21/MN100 all 14 remaining frozen relations routed; SF139, SHT54 (Wille p.8 identity only), SF63, further SHT33/40 leaf and SF241 original print apparatus remain open. No numbered stage identified in sound/emergence episodes. Continue 88 unmapped relations in largest uncovered groups, while revisiting source-access gaps. DN22 and MN56 all 16 frozen rows routed, not all reviewed; SF109, SF281, SF72, SF97 and SHT17 remain independent edition gaps, SHT11 damaged readings/identity bounded. Derge Up4.096 and Up3.104 read directly; Peking tu 281a4 and tu 216b7 not collated. Next 88 unmapped rows: next largest uncovered families after checking EBS research. DN27 and MN99 all 18 frozen rows routed; SHT 1583, SHT 1210, Peking Up3.104 (tu 216b7), and SF277 printed apparatus/identity remain open; do not count as complete. DN16 all 42 frozen rows routed; do not close research until SF272 M377 edition, SF54 Hartmann pp166–194, SF285 complete Wille edition, SHT Sūtra 5 remaining components, GF20 article/plates and other earlier source limits resolved where possible. Continue remaining 88 unmapped rows, prioritize largest uncovered base families, and reuse existing EBS work. Exact SF268 alias and SF285 partial original found; related lay record synchronized. Resolve MN128 reader-branch register-copy and environment checks and integrate without overwriting concurrent research; then verify deployment. MN22 all frozen rows routed; Senior 5 CKM237 original Glass 2007 p.136 ll.18–19 remains unreviewed. Continue remaining unmapped groups (next large groups after checking existing research). The Gilgit electronic edition and printed SHT VI1384 evidence are recovered; exact print apparatus or recurrent occurrence remains qualified. Pursue exact Catuṣpariṣatsūtra II.8, SF259 Wal10.8 printed edition, SHT33 nominated loci, SHT V pp.266f (VII1714 reference), MN86 exact Enomoto 1994, SHT I160c and VI1561; DN14, MN85 and MN66 edition gaps remain open. Verify deployment separately; a mapped relation is not a completion measure."
+  "next": "SHT IX2753 print now acquired: fragment c examined, title identification explicit; VIII supplement and exact corresponding locus remain open. DN28/MN38/MN50/MN95: all 20 frozen routes accounted with direct SHT42 and Hartmann 2002 MN95 Sanskrit evidence; exact SF61, SF49, SHT48 supplements, SHT25 supplements and earlier Brekke print remain open. MN35 all six frozen routes accounted; Bongard-Levin 1989 fragment IA p.509 and Schøyen 2372/1/1 original edition availability remain open, Peking Q5595 thu36a2–6 not yet directly compared. Continue 88 unmapped rows. Dhp27, MN141 and MN146: all 18 frozen routes accounted using previous directly documented EBS original readings; MN141 SHT Sūtra 11 group exact related locus and apparatus still open. MN35 subsequently routed. DN21/MN100 all 14 remaining frozen relations routed; SF139, SHT54 (Wille p.8 identity only), SF63, further SHT33/40 leaf and SF241 original print apparatus remain open. No numbered stage identified in sound/emergence episodes. Continue 88 unmapped relations in largest uncovered groups, while revisiting source-access gaps. DN22 and MN56 all 16 frozen rows routed, not all reviewed; SF109, SF281, SF72, SF97 and SHT17 remain independent edition gaps, SHT11 damaged readings/identity bounded. Derge Up4.096 and Up3.104 read directly; Peking tu 281a4 and tu 216b7 not collated. Next 88 unmapped rows: next largest uncovered families after checking EBS research. DN27 and MN99 all 18 frozen rows routed; SHT 1583, SHT 1210, Peking Up3.104 (tu 216b7), and SF277 printed apparatus/identity remain open; do not count as complete. DN16 all 42 frozen rows routed; do not close research until SF272 M377 edition, SF54 Hartmann pp166–194, SF285 complete Wille edition, SHT Sūtra 5 remaining components, GF20 article/plates and other earlier source limits resolved where possible. Continue remaining 88 unmapped rows, prioritize largest uncovered base families, and reuse existing EBS work. Exact SF268 alias and SF285 partial original found; related lay record synchronized. Resolve MN128 reader-branch register-copy and environment checks and integrate without overwriting concurrent research; then verify deployment. MN22 all frozen rows routed; Senior 5 CKM237 original Glass 2007 p.136 ll.18–19 remains unreviewed. Continue remaining unmapped groups (next large groups after checking existing research). The Gilgit electronic edition and printed SHT VI1384 evidence are recovered; exact print apparatus or recurrent occurrence remains qualified. Pursue exact Catuṣpariṣatsūtra II.8, SF259 Wal10.8 printed edition, SHT33 nominated loci, SHT V pp.266f (VII1714 reference), MN86 exact Enomoto 1994, SHT I160c and VI1561; DN14, MN85 and MN66 edition gaps remain open. Verify deployment separately; a mapped relation is not a completion measure."
 }
