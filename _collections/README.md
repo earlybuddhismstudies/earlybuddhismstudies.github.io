@@ -170,3 +170,7 @@ Founder request, 28 December 2026. Extend **Early Buddhist Texts** with a chrono
 ## 2 January 2027 — Third Mātṛkā division, cues 1–38
 
 [uddana-uttaragrantha-matrka-third-expansion-20270102.json](uddana-uttaragrantha-matrka-third-expansion-20270102.json): 38/118 D cues reviewed in both editions, 18 selected print surfaces, three OCR placeholder lines with actual print text, ethical/institutional distinction, duties, meal contemplation of conditions/dependent arising, forest study of sūtra/Vinaya/Mātṛkā. Resume at cue 39 (D line 4611 and Q line 4367).
+
+## 2 January 2027 — Third Mātṛkā complete and subsequent colophon
+
+[uddana-uttaragrantha-matrka-third-complete-20270102.json](uddana-uttaragrantha-matrka-third-complete-20270102.json): remaining 80/118 cues reviewed in both editions, selected 13 print surfaces, substantive alignment, differentiated recitation and practice, four truths as local list. Separate retrospective synopsis and Tibetan colophon on missing material and book versus conceptual order. Exact OCR/diplomatic collation, independent historical witnesses and direct study propagation remain open.

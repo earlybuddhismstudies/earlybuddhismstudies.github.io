@@ -73,16 +73,16 @@
   ],
   "summary": {
     "frozen_pairs": 1219,
-    "indexed_pairs": 1204,
-    "unmapped_pairs": 15,
-    "base_groups_with_index_records": 219,
-    "base_groups_all_pairs_mapped": 213,
-    "base_groups_unmapped_entirely": 2,
+    "indexed_pairs": 1214,
+    "unmapped_pairs": 5,
+    "base_groups_with_index_records": 221,
+    "base_groups_all_pairs_mapped": 216,
+    "base_groups_unmapped_entirely": 0,
     "routing_classes": {
       "review-record": 755,
-      "related-or-bounded-record": 338,
-      "unresolved-or-locator-only": 75,
-      "mixed-review-and-gap-records": 31,
+      "related-or-bounded-record": 344,
+      "unresolved-or-locator-only": 78,
+      "mixed-review-and-gap-records": 32,
       "screen-only": 5
     },
     "unmatched_source_records": 25
@@ -476,6 +476,16 @@
       "blob": "00d9763081e664ed164dc3c5aae3ea1badd026e5",
       "base_revision": "da5497ffbb290ba98341898303d1c35f9f4c7c51",
       "scope": "Direct SHT V editions with bounded scope, two mixed routes; no reconstructed formulas counted."
+    },
+    "review-reuse-pudgala-apannaka-sandaka-20270102.md": {
+      "blob": "8d56ab68a9b747eaa1f506f80d07307d68643976",
+      "base_revision": "8579b6904f8e5d09977f3d1ae4454203d340daa9",
+      "scope": "Prior EBS exact edition assessments reused; pinned Pāli clauses checked; distinction between full, bounded and gap."
+    },
+    "review-sf298-sf294-and-hartmann-locators-20270102.md": {
+      "blob": "b8f65905f230eb8c7454ac94c93039b92d97ce62",
+      "base_revision": "ed7f69fb46c4bb995a1bbad5c63b3c49634fdc7f",
+      "scope": "Direct Wille p83/135 print pages with pinned focal Pāli clauses; three exact Hartmann catalog-only gaps."
     }
   },
   "review_references": [
@@ -7160,6 +7170,76 @@
       "kind": "mixed-review-and-gap-records",
       "status": "mixed",
       "notes": "SHT V 1352 a+b directly read but old Lohitya grouping does not establish affiliation; 495c,1918,2330 reused from EBS DN12 review; 806(?),1413 remain, plus separate expanded inventory 5038/Gilgit II."
+    },
+    {
+      "source": "review-reuse-pudgala-apannaka-sandaka-20270102.md",
+      "locator": "L14",
+      "kind": "related-or-bounded-record",
+      "status": "reused-direct-edition-bounded",
+      "notes": "All six prior reviewed Pudgala fragments, V1153 fourth dhyāna positively preserved; family not complete MN51 witness."
+    },
+    {
+      "source": "review-reuse-pudgala-apannaka-sandaka-20270102.md",
+      "locator": "L17",
+      "kind": "related-or-bounded-record",
+      "status": "reused-direct-edition-bounded",
+      "notes": "All catalogue entries assessed in EBS Vīriya/MN60; no numbered jhāna block in these parts."
+    },
+    {
+      "source": "review-reuse-pudgala-apannaka-sandaka-20270102.md",
+      "locator": "L20",
+      "kind": "related-or-bounded-record",
+      "status": "reused-direct-edition-bounded",
+      "notes": "Wille pp79–80 Or.15003/44 causal/fruit wording."
+    },
+    {
+      "source": "review-reuse-pudgala-apannaka-sandaka-20270102.md",
+      "locator": "L23",
+      "kind": "mixed-review-and-gap-records",
+      "status": "reused-quotation-plus-inaccessible-edition",
+      "notes": "Three Pelliot bleu 190 excerpts; Hartmann 1991 pp62–64 not read."
+    },
+    {
+      "source": "review-reuse-pudgala-apannaka-sandaka-20270102.md",
+      "locator": "L26",
+      "kind": "related-or-bounded-record",
+      "status": "reused-direct-edition-bounded",
+      "notes": "III 886 uncertain and III 942 Sandaka; not numbered jhāna passage."
+    },
+    {
+      "source": "review-sf298-sf294-and-hartmann-locators-20270102.md",
+      "locator": "L5",
+      "kind": "related-or-bounded-record",
+      "status": "direct-original-language-fragment-bounded",
+      "notes": "Or.15003/230 mental corruption of gods; no numbered dhyāna."
+    },
+    {
+      "source": "review-sf298-sf294-and-hartmann-locators-20270102.md",
+      "locator": "L8",
+      "kind": "related-or-bounded-record",
+      "status": "direct-original-language-fragment-bounded",
+      "notes": "Or.15003/53 reasoning teacher and brahmacarya; no later jhāna formula."
+    },
+    {
+      "source": "review-sf298-sf294-and-hartmann-locators-20270102.md",
+      "locator": "L11",
+      "kind": "unresolved-or-locator-only",
+      "status": "exact-edition-unavailable",
+      "notes": "Hartmann 1991 pp70–75; not read."
+    },
+    {
+      "source": "review-sf298-sf294-and-hartmann-locators-20270102.md",
+      "locator": "L14",
+      "kind": "unresolved-or-locator-only",
+      "status": "exact-edition-unavailable",
+      "notes": "Hartmann 1991 pp220–226,232–233; not read."
+    },
+    {
+      "source": "review-sf298-sf294-and-hartmann-locators-20270102.md",
+      "locator": "L17",
+      "kind": "unresolved-or-locator-only",
+      "status": "exact-edition-unavailable",
+      "notes": "Hartmann 1991 pp228–234; not read."
     }
   ],
   "pairs": [
@@ -21761,6 +21841,126 @@
       "refs": [
         989
       ]
+    },
+    {
+      "base": "mn51",
+      "witness": "sht-sutta7",
+      "inventory": [
+        "parallel-08.json",
+        8
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        990
+      ]
+    },
+    {
+      "base": "mn60",
+      "witness": "sht-sutta29",
+      "inventory": [
+        "parallel-08.json",
+        26
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        991
+      ]
+    },
+    {
+      "base": "mn60",
+      "witness": "sf293",
+      "inventory": [
+        "parallel-08.json",
+        24
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        992
+      ]
+    },
+    {
+      "base": "mn60",
+      "witness": "sf44",
+      "inventory": [
+        "parallel-08.json",
+        25
+      ],
+      "routing_class": "mixed-review-and-gap-records",
+      "refs": [
+        993
+      ]
+    },
+    {
+      "base": "mn76",
+      "witness": "sht-sutta27",
+      "inventory": [
+        "parallel-08.json",
+        41
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        994
+      ]
+    },
+    {
+      "base": "dn24",
+      "witness": "sf298",
+      "inventory": [
+        "parallel-04.json",
+        75
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        995
+      ]
+    },
+    {
+      "base": "mn76",
+      "witness": "sf294",
+      "inventory": [
+        "parallel-08.json",
+        40
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        996
+      ]
+    },
+    {
+      "base": "dn24",
+      "witness": "sf46",
+      "inventory": [
+        "parallel-04.json",
+        76
+      ],
+      "routing_class": "unresolved-or-locator-only",
+      "refs": [
+        997
+      ]
+    },
+    {
+      "base": "mn102",
+      "witness": "sf57",
+      "inventory": [
+        "parallel-06.json",
+        10
+      ],
+      "routing_class": "unresolved-or-locator-only",
+      "refs": [
+        998
+      ]
+    },
+    {
+      "base": "dn29",
+      "witness": "sf58",
+      "inventory": [
+        "parallel-04.json",
+        99
+      ],
+      "routing_class": "unresolved-or-locator-only",
+      "refs": [
+        999
+      ]
     }
   ],
   "base_routing": [
@@ -22236,9 +22436,9 @@
     {
       "base": "dn24",
       "total": 4,
-      "matched": 1,
-      "review": 1,
-      "gap": 0
+      "matched": 3,
+      "review": 2,
+      "gap": 1
     },
     {
       "base": "dn25",
@@ -22271,9 +22471,9 @@
     {
       "base": "dn29",
       "total": 3,
-      "matched": 1,
+      "matched": 2,
       "review": 1,
-      "gap": 0
+      "gap": 1
     },
     {
       "base": "dn3",
@@ -22383,9 +22583,9 @@
     {
       "base": "mn102",
       "total": 3,
-      "matched": 1,
+      "matched": 2,
       "review": 1,
-      "gap": 0
+      "gap": 1
     },
     {
       "base": "mn106",
@@ -22635,8 +22835,8 @@
     {
       "base": "mn51",
       "total": 1,
-      "matched": 0,
-      "review": 0,
+      "matched": 1,
+      "review": 1,
       "gap": 0
     },
     {
@@ -22670,9 +22870,9 @@
     {
       "base": "mn60",
       "total": 3,
-      "matched": 0,
-      "review": 0,
-      "gap": 0
+      "matched": 3,
+      "review": 2,
+      "gap": 1
     },
     {
       "base": "mn64",
@@ -22705,8 +22905,8 @@
     {
       "base": "mn76",
       "total": 4,
-      "matched": 2,
-      "review": 2,
+      "matched": 4,
+      "review": 4,
       "gap": 0
     },
     {

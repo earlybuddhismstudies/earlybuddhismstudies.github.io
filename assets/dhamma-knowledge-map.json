@@ -4719,6 +4719,32 @@
       "href": "/texts/anguttara-studies.html#an5-168",
       "definitions": "/texts/anguttara-studies.html#an5-168",
       "studyKind": "context"
+    },
+    {
+      "id": "an5-174-fear-enmity-settled",
+      "term": "bhaya-vera-vūpasama",
+      "label": "Settled fear and enmity",
+      "labelSv": "Stillad rädsla och fiendskap",
+      "definition": "Settling the particular fear, hostility and mental distress arising dependent on harmful action, not elimination of every fear.",
+      "definitionSv": "Stillandet av den särskilda rädsla, fiendskap och mentala plåga som uppstår betingat av skadlig handling, inte utplånandet av all rädsla.",
+      "definitionRefs": "AN 5.174:4.1–8.2",
+      "definitionSource": "https://suttacentral.net/an5.174/pli/ms#4.1",
+      "href": "/texts/anguttara-studies.html#an5-171-174",
+      "definitions": "/texts/anguttara-studies.html#an5-171-174",
+      "studyKind": "context"
+    },
+    {
+      "id": "an8-39-gift-safety",
+      "term": "abhaya-dāna",
+      "label": "Giving safety",
+      "labelSv": "Att ge trygghet",
+      "definition": "The particular ethical gift of safety, non-enmity and non-affliction to other beings by restraint.",
+      "definitionSv": "Den särskilda etiska gåvan av trygghet, frånvaro av fiendskap och frånvaro av plåga till andra varelser genom avstående.",
+      "definitionRefs": "AN 8.39:3–7",
+      "definitionSource": "https://suttacentral.net/an8.39/pli/ms#3.1",
+      "href": "/texts/anguttara-studies.html#an5-171-174",
+      "definitions": "/texts/anguttara-studies.html#an5-171-174",
+      "studyKind": "context"
     }
   ],
   "edges": [
@@ -39220,6 +39246,44 @@
           "href": "https://suttacentral.net/sa495/lzh/taisho#t0129a18"
         }
       }
+    },
+    {
+      "id": "an5-174-fear-enmity-edge-1",
+      "from": "sila",
+      "to": "an5-174-fear-enmity-settled",
+      "type": "conditional",
+      "statement": "Abstaining from each of the five harmful actions settles the corresponding fear and hostility.",
+      "statementSv": "Avstående från var och en av de fem skadliga handlingarna stillar motsvarande rädsla och fiendskap.",
+      "limit": "The discourse concerns consequences specifically conditioned by the conduct, not all suffering or a stand-alone stream-entry criterion.",
+      "limitSv": "Suttan avser konsekvenser som särskilt betingas av handlandet, inte allt lidande eller ett fristående ströminträdeskriterium.",
+      "sources": [
+        "an5-174-fear-enmity"
+      ],
+      "references": {
+        "an5-174-fear-enmity": {
+          "label": "AN 5.174:4.1–8.2",
+          "href": "https://suttacentral.net/an5.174/pli/ms#4.1"
+        }
+      }
+    },
+    {
+      "id": "an8-39-restraint-safety-edge-1",
+      "from": "sila",
+      "to": "an8-39-gift-safety",
+      "type": "conditional",
+      "statement": "Each restraint is a gift of safety, non-enmity and non-affliction to innumerable beings.",
+      "statementSv": "Varje avstående är en gåva av trygghet, frånvaro av fiendskap och frånvaro av plåga till otaliga varelser.",
+      "limit": "This is a specific ethical gift, not a guarantee of immunity from unrelated harms.",
+      "limitSv": "Detta är en särskild etisk gåva, inte en garanti mot orelaterade skador.",
+      "sources": [
+        "an8-39-restraint-safety"
+      ],
+      "references": {
+        "an8-39-restraint-safety": {
+          "label": "AN 8.39:3–7",
+          "href": "https://suttacentral.net/an8.39/pli/ms#3.1"
+        }
+      }
     }
   ],
   "sources": [
@@ -42655,6 +42719,26 @@
       "noteSv": "Sāriputtas positiva trädröttersföljd omfattar tillit/glädje (信樂), glädje (歡喜), stillning, välbefinnande, fridfull samling, kunskap och seende såsom det är, avsmak, lidelsefrihet, befrielse och snabbt nibbāna utan återstod. Den har inget uttryckligt ångerord; de kinesiska affektiva noderna bevaras separat.",
       "study": "/texts/anguttara-studies.html#an5-168",
       "comparison": "/texts/anguttara-studies.html#an5-168"
+    },
+    {
+      "id": "an5-174-fear-enmity",
+      "label": "AN 5.174 · Settling fear and enmity",
+      "ref": "AN 5.174:4.1–8.2",
+      "original": "https://suttacentral.net/an5.174/pli/ms#4.1",
+      "note": "Five specific harmful acts produce fear, enmity and mental distress now and later; restraining each settles its corresponding consequences. Not an assertion of freedom from every kind of distress.",
+      "noteSv": "Fem särskilda skadliga handlingar frambringar rädsla, fiendskap och mental plåga nu och senare; avstående stillar motsvarande konsekvenser. Inget påstående om frihet från all slags plåga.",
+      "study": "/texts/anguttara-studies.html#an5-171-174",
+      "comparison": "/texts/anguttara-studies.html#an5-171-174"
+    },
+    {
+      "id": "an8-39-restraint-safety",
+      "label": "AN 8.39 · Restraint as a gift of safety",
+      "ref": "AN 8.39:3–7",
+      "original": "https://suttacentral.net/an8.39/pli/ms#3.1",
+      "note": "Each of the five restraints is described as giving safety, non-enmity and non-affliction to countless beings.",
+      "noteSv": "Var och en av de fem träningsreglerna beskrivs som en gåva av trygghet, frånvaro av fiendskap och frånvaro av plåga till otaliga varelser.",
+      "study": "/texts/anguttara-studies.html#an5-171-174",
+      "comparison": "/texts/anguttara-studies.html#an5-171-174"
     }
   ],
   "routes": [
@@ -62480,6 +62564,26 @@
         "viraga",
         "vimutti",
         "nibbana"
+      ]
+    },
+    {
+      "id": "an5-174-fear-enmity-route",
+      "label": "Restraint settles corresponding fear and enmity",
+      "labelSv": "Avstående stillar motsvarande rädsla och fiendskap",
+      "source": "an5-174-fear-enmity",
+      "nodes": [
+        "sila",
+        "an5-174-fear-enmity-settled"
+      ]
+    },
+    {
+      "id": "an8-39-restraint-safety-route",
+      "label": "Restraint as giving safety to others",
+      "labelSv": "Avstående som gåva av trygghet till andra",
+      "source": "an8-39-restraint-safety",
+      "nodes": [
+        "sila",
+        "an8-39-gift-safety"
       ]
     }
   ],
