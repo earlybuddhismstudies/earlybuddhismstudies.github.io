@@ -73,16 +73,16 @@
   ],
   "summary": {
     "frozen_pairs": 1219,
-    "indexed_pairs": 1004,
-    "unmapped_pairs": 215,
+    "indexed_pairs": 1019,
+    "unmapped_pairs": 200,
     "base_groups_with_index_records": 176,
     "base_groups_all_pairs_mapped": 166,
     "base_groups_unmapped_entirely": 45,
     "routing_classes": {
       "review-record": 686,
-      "related-or-bounded-record": 235,
+      "related-or-bounded-record": 249,
       "unresolved-or-locator-only": 62,
-      "mixed-review-and-gap-records": 16,
+      "mixed-review-and-gap-records": 17,
       "screen-only": 5
     },
     "unmatched_source_records": 25
@@ -381,6 +381,11 @@
       "blob": "369122e4345d8a7da2fcb3a1eecefda30ac1b9a4",
       "base_revision": "5b2c07964798654a3034191c2feafeee35122d6e",
       "scope": "11 MN22 frozen relations; one full received comparison, ten bounded related/corrected routes. Prior original reviews reused; new exact archived alias proofs for T1442.39 and Up8.029, not additional direct text collation. Senior 5 catalogued, actual lines remain open."
+    },
+    "review-dn16-verses-20270102.md": {
+      "blob": "38abdf979badd579196a04f844c55410fda05165",
+      "base_revision": "fdaf25421f7e691948502076aca96aa446c94899",
+      "scope": "15 additional bounded DN16 verse relations, all original documents consulted at exact verse + adjacent context; one partial physical Subaśi verse and one corrected Chinese verse locator. Three verse families distinct from prior narrative reviews."
     }
   },
   "review_references": [
@@ -5651,6 +5656,111 @@
       "status": "Archived 2016 SuttaCentral index: nyu 74b6/thu 119b7. Precisely matches existing direct Derge D4094 nyu74b6–75a7 and Peking Q5595 thu119b7–120a8 (BDRC I1KG13327 images 0242–0243); raft quotation. The other quotation D4094 nyu94b5–95a2/Peking thu143a8–143b8 is distinct. Two editions of one translation, not two independent Indic witnesses.",
       "kind": "related-or-bounded-record",
       "notes": "Earlier original-language source record traced to exact frozen relation; new catalogue identification when specified. No new complete edition collation."
+    },
+    {
+      "source": "review-dn16-verses-20270102.md",
+      "locator": "L17",
+      "status": "T IV 707b22–23, vgns18.6: river, securely binding raft, contrast purported crossing and crossing by wise. Later explanation 707b24–c04 distinguishes physical river from desire's abyss; narrative begins 707c05–; separate reception, not a new numbered jhāna statement.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct specified original verse and immediate context. Editions/restorations and later reception distinguished, not complete discourse."
+    },
+    {
+      "source": "review-dn16-verses-20270102.md",
+      "locator": "L18",
+      "status": "T IV 735c03–04 vgns27.30: knowing measure or not, the foremost abandons formations of becoming; inward reflection (內自思惟行), like breaking an egg membrane. Later explanation 735c05–13 refers to samādhi and undefiled conduct; not equivalent to original verse or evidence for a new numbered jhāna.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct specified original verse and immediate context. Editions/restorations and later reception distinguished, not complete discourse."
+    },
+    {
+      "source": "review-dn16-verses-20270102.md",
+      "locator": "L19",
+      "status": "T IV 741c14–15 vgns29.2: giving yields merit, no stored anger, by good extinguish evil, desire/anger/delusion without remainder. Later prose 741c16ff has a separate giving story; not primary verse formulation.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct specified original verse and immediate context. Editions/restorations and later reception distinguished, not complete discourse."
+    },
+    {
+      "source": "review-dn16-verses-20270102.md",
+      "locator": "L20",
+      "status": "T IV 785c17–18 vgns17.7 (縛 corrected from 縳 in the digital apparatus); same river/secure raft and wise crossing contrast. Adjacent vgns17.8 at 785c19–20 has Buddha already crossed; vgns17.9 at 785c21–22 has uprooting craving. Do not equate exact words with Pāli.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct specified original verse and immediate context. Editions/restorations and later reception distinguished, not complete discourse."
+    },
+    {
+      "source": "review-dn16-verses-20270102.md",
+      "locator": "L21",
+      "status": "Catalogued vgns26.34 T IV 791a26–27 is adjacent verse about highest cessation and severing attachment to perceptions; actual close verse vgns26.35 T IV 791a28–29 matches T212.27.30 (知節不知節, 捨有行, 內自思惟行, 卵壞其膜). Preserve corrected locator and adjacent control.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct specified original verse and immediate context. Editions/restorations and later reception distinguished, not complete discourse."
+    },
+    {
+      "source": "review-dn16-verses-20270102.md",
+      "locator": "L22",
+      "status": "T IV 792a20–21 vgns28.2 identical to T212.29.2 at received wording; adjacent 28.1 avoiding evil, undertaking good, purifying mind. Do not count as two independent Indic texts.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct specified original verse and immediate context. Editions/restorations and later reception distinguished, not complete discourse."
+    },
+    {
+      "source": "review-dn16-verses-20270102.md",
+      "locator": "L23",
+      "status": "Derge Udānavarga vuv355 = vvuv17.7: embankment, ocean/flood, raft prepared, wise crosses. Adjacent vuv356 Buddha already crossed, disciples fashion raft. Translation witness, not independent full narrative.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct specified original verse and immediate context. Editions/restorations and later reception distinguished, not complete discourse."
+    },
+    {
+      "source": "review-dn16-verses-20270102.md",
+      "locator": "L24",
+      "status": "Derge Uv-KG vuv578 = vvuv26.30: comparable/incomparable arising; sage abandons formations; inward collectedness and joy; emerging after splitting egg shell (sgo ṅa’i sbubs). Not a numbered state.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct specified original verse and immediate context. Editions/restorations and later reception distinguished, not complete discourse."
+    },
+    {
+      "source": "review-dn16-verses-20270102.md",
+      "locator": "L25",
+      "status": "Uv-KG vuv619 = vvuv28.2: sbyin pas bsod nams rab tu ’phel (giving, merit increases), restraint, possessing good abandons evil, nirvāṇa with afflictions exhausted (ñon moṅs zad pas). General afflictions, not specifically the three Pāli terms.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct specified original verse and immediate context. Editions/restorations and later reception distinguished, not complete discourse."
+    },
+    {
+      "source": "review-dn16-verses-20270102.md",
+      "locator": "L26",
+      "status": "Bernhard Uv17.7 SC361: ārṇavaṁ nityaṁ, kolaṁ baddhvā, contrast those not crossing stream with wise already crossed; several uncertain letters (janāḥ, taranti, medhāvino). Unlike Pāli, received edition has no explicit bridge/puddles. Adjacent 17.8 Buddha crossed and others bind raft.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct specified original verse and immediate context. Editions/restorations and later reception distinguished, not complete discourse."
+    },
+    {
+      "source": "review-dn16-verses-20270102.md",
+      "locator": "L27",
+      "status": "Bernhard Uv26.30 SC595: tulyam atulyaṁ ca saṁbhavaṁ, bhavasaṁskāram avāsṛjan muniḥ, ādhyātmarataḥ samāhito, breaking covering like egg-born being (kośam ivāṇḍasaṁbhavam; uncertain letters). The Pāli has kavacam ivattasambhavan rather than unambiguous egg wording. No equation with named jhāna.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct specified original verse and immediate context. Editions/restorations and later reception distinguished, not complete discourse."
+    },
+    {
+      "source": "review-dn16-verses-20270102.md",
+      "locator": "L28",
+      "status": "Bernhard Uv28.2 SC652: giving increases merit, restraint prevents enmity being made, kuśalī abandons evil, nirvṛtiḥ through exhaustion of passion, hatred and delusion. Adjacent 28.1 explicitly undertaking good and purifying one's mind, not a claim that wholesome cultivation is merely passive.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct specified original verse and immediate context. Editions/restorations and later reception distinguished, not complete discourse."
+    },
+    {
+      "source": "review-dn16-verses-20270102.md",
+      "locator": "L29",
+      "status": "Subaśi Uvs17.7 Naka211 fol19v4: ye tara(unclear)nti ārṇṇavaṁ sa[raḥ]; two initial gaps and supplied kṛ before unclear t, visṛjya palvalāni; kolaṁ hi jana(unclear ḥ), prabandhati partly supplied; final pāda largely supplied/damaged, janāḥ missing. Closer to Pāli bridge/puddles wording than Bernhard Uv17.7, but no complete independent reconstruction. Adjacent Uvs17.8 severely lost.",
+      "kind": "mixed-review-and-gap-records",
+      "notes": "Direct specified original verse and immediate context. Editions/restorations and later reception distinguished, not complete discourse."
+    },
+    {
+      "source": "review-dn16-verses-20270102.md",
+      "locator": "L30",
+      "status": "Śarīrārthagāthā (Sag) 28: inward delight and collectedness (adhyātmarataḥ samāhita), shell of an egg; Sag33: merit increases from giving, restraint, skillful abandons evil, exhaustion of kleśa (not specifically three). Later anthology host; identifiable verse only. Nearby Sag34 undertaking wholesome and purification; no numbered jhāna in these two verses.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct specified original verse and immediate context. Editions/restorations and later reception distinguished, not complete discourse."
+    },
+    {
+      "source": "review-dn16-verses-20270102.md",
+      "locator": "L31",
+      "status": "Mūlasarvāstivāda Prātimokṣa Gilgit SC305, stanza 7: same giving/merit, restraint/not accumulating hostility, kuśalī abandons evil and afflictions exhausted; manuscript edition kṣayatas, Banerjee variant kṣayitas. Adjacent SC306 undertaking good and disciplining one's mind; SC307–308 bodily/verbal/mental restraint. Discipline context, not independent full discourse.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct specified original verse and immediate context. Editions/restorations and later reception distinguished, not complete discourse."
     }
   ],
   "pairs": [
@@ -17850,6 +17960,186 @@
       "refs": [
         787
       ]
+    },
+    {
+      "base": "dn16",
+      "witness": "t212.18",
+      "inventory": [
+        "parallel-04.json",
+        8
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        788
+      ]
+    },
+    {
+      "base": "dn16",
+      "witness": "t212.27",
+      "inventory": [
+        "parallel-04.json",
+        9
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        789
+      ]
+    },
+    {
+      "base": "dn16",
+      "witness": "t212.29",
+      "inventory": [
+        "parallel-04.json",
+        10
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        790
+      ]
+    },
+    {
+      "base": "dn16",
+      "witness": "t213.17",
+      "inventory": [
+        "parallel-04.json",
+        11
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        791
+      ]
+    },
+    {
+      "base": "dn16",
+      "witness": "t213.26",
+      "inventory": [
+        "parallel-04.json",
+        12
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        792
+      ]
+    },
+    {
+      "base": "dn16",
+      "witness": "t213.28",
+      "inventory": [
+        "parallel-04.json",
+        13
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        793
+      ]
+    },
+    {
+      "base": "dn16",
+      "witness": "uv-kg17",
+      "inventory": [
+        "parallel-04.json",
+        17
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        794
+      ]
+    },
+    {
+      "base": "dn16",
+      "witness": "uv-kg26",
+      "inventory": [
+        "parallel-04.json",
+        18
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        795
+      ]
+    },
+    {
+      "base": "dn16",
+      "witness": "uv-kg28",
+      "inventory": [
+        "parallel-04.json",
+        19
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        796
+      ]
+    },
+    {
+      "base": "dn16",
+      "witness": "uv17",
+      "inventory": [
+        "parallel-04.json",
+        20
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        797
+      ]
+    },
+    {
+      "base": "dn16",
+      "witness": "uv26",
+      "inventory": [
+        "parallel-04.json",
+        21
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        798
+      ]
+    },
+    {
+      "base": "dn16",
+      "witness": "uv28",
+      "inventory": [
+        "parallel-04.json",
+        22
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        799
+      ]
+    },
+    {
+      "base": "dn16",
+      "witness": "uvs17",
+      "inventory": [
+        "parallel-04.json",
+        23
+      ],
+      "routing_class": "mixed-review-and-gap-records",
+      "refs": [
+        800
+      ]
+    },
+    {
+      "base": "dn16",
+      "witness": "sag",
+      "inventory": [
+        "parallel-03.json",
+        95
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        801
+      ]
+    },
+    {
+      "base": "dn16",
+      "witness": "san-mu-bu-pm-gbm3",
+      "inventory": [
+        "parallel-03.json",
+        96
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        802
+      ]
     }
   ],
   "base_routing": [
@@ -18283,9 +18573,9 @@
     {
       "base": "dn16",
       "total": 42,
-      "matched": 7,
-      "review": 7,
-      "gap": 0
+      "matched": 22,
+      "review": 21,
+      "gap": 1
     },
     {
       "base": "dn17",
@@ -19589,5 +19879,5 @@
       "sf63": "Hartmann 1991: 258–260"
     }
   },
-  "next": "Resolve MN128 reader-branch register-copy and environment checks and integrate without overwriting concurrent research; then verify deployment. MN22 all frozen rows routed; Senior 5 CKM237 original Glass 2007 p.136 ll.18–19 remains unreviewed. Continue remaining unmapped groups (DN16 next large group after checking existing research). The Gilgit electronic edition and printed SHT VI1384 evidence are recovered; exact print apparatus or recurrent occurrence remains qualified. Pursue exact Catuṣpariṣatsūtra II.8, SF259 Wal10.8 printed edition, SHT33 nominated loci, SHT V pp.266f (VII1714 reference), MN86 exact Enomoto 1994, SHT I160c and VI1561; DN14, MN85 and MN66 edition gaps remain open. Verify deployment separately; a mapped relation is not a completion measure."
+  "next": "Continue DN16's 20 remaining frozen relation rows; compare already reviewed narrative sources before fresh retrieval. Exact T213.26.35 and damaged Subaśi 17.7 are qualified. Resolve MN128 reader-branch register-copy and environment checks and integrate without overwriting concurrent research; then verify deployment. MN22 all frozen rows routed; Senior 5 CKM237 original Glass 2007 p.136 ll.18–19 remains unreviewed. Continue remaining unmapped groups (DN16 next large group after checking existing research). The Gilgit electronic edition and printed SHT VI1384 evidence are recovered; exact print apparatus or recurrent occurrence remains qualified. Pursue exact Catuṣpariṣatsūtra II.8, SF259 Wal10.8 printed edition, SHT33 nominated loci, SHT V pp.266f (VII1714 reference), MN86 exact Enomoto 1994, SHT I160c and VI1561; DN14, MN85 and MN66 edition gaps remain open. Verify deployment separately; a mapped relation is not a completion measure."
 }
