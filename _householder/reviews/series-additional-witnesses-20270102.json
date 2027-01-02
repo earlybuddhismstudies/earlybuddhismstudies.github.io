@@ -5,7 +5,7 @@
   "base": "52c6c44f62aee8dd1c8387b2c5cb9822d7203b1a",
   "method": "Read all twenty current chapter-specific audits. Preserve their original limitations and group repeated catalogue rows and edition gaps without counting them again as independent witnesses. Chapter 1 updated in same checkpoint. This is an open-lead index, not a claim that inaccessible material is lost or that all additional witnesses were discovered.",
   "catalogue_reference": "_householder/reviews/series-source-audit-20270102.json",
-  "flagged_catalogue_pairs": 32,
+  "flagged_catalogue_pairs": 30,
   "chapter_flags": [
     {
       "chapter": 1,
@@ -232,9 +232,9 @@
       "flags": {
         "outstanding": [
           "Peking Q5595 thu1a1–4a8 for MN64 + source images, including 261a3 and fifth infant clause.",
-          "Independent Peking Up1.005 identity section and images (earlier path division was directly checked separately).",
           "MN2 wider Peking collation and later Sanskrit quotation leads retained from EBS MN2 study.",
-          "SHT manuscript images not independently collated; no complete manuscript claimed."
+          "SHT manuscript images not independently collated; no complete manuscript claimed.",
+          "Up1.005 Q5595 tu7b3–8a8 focal identity locus checked; wider dialogue and Derge identity woodblock not newly collated."
         ]
       }
     },
@@ -330,7 +330,7 @@
         18
       ],
       "status": "Derge-direct-bounded-Peking-edition-open",
-      "scope": "D4094 ju247a.1; Q5595 thu4b8–11b2; Q5595 thu1a1–4a8; Q5595 Up1.005 identities; Up4.096 and print images. Prior EBS Q map source and image scheme in _maintainers/contemplation-to-meditation-technique/q5595-sensory-wisdom-review-20270102.md; e-text paths 157/158 tested 404 for other loci, no global absence."
+      "scope": "D4094 ju247a.1; Q5595 thu4b8–11b2; Q5595 thu1a1–4a8; Q5595 Up1.005 identities; Up4.096 and print images. Prior EBS Q map source and image scheme in _maintainers/contemplation-to-meditation-technique/q5595-sensory-wisdom-review-20270102.md; e-text paths 157/158 tested 404 for other loci, no global absence. Update: Q5595 tu7b3–8a8 identity locus directly inspected; wider dialogue and Derge printed identity locus remain distinct open checks. Other Peking loci remain open."
     },
     {
       "group": "Śuka/Subha wider D338/Q1005 and SF87",
@@ -534,5 +534,28 @@
     "scope": "Scanned printed edition directly visually read, not manuscript photograph. Catalogue labels text undetermined, source provenance not determined. A1–4 fragmentary monastic setting, A5 partial first watch of night. B1 partial departure from Teacher, B2 monks and Dharma talk, B3 partial name Śāriputra, B4 side wording. Note2 supplies/corrects right-side lying formula with MPS 27.9,30.8,32.10; supplied parts are not preserved. No six-recollection list or confirmed Saṅgīti assignment. This bounds the surviving text, not its identity, and does not infer a complete missing text.",
     "other_access": "SHT VII1646A pp60–61 official images: curl first timed out, retry returned HTTP429; no direct image read. SHT I769 CPS 1952 p48 still not retrieved: SBB scan 1879627078-0134 is SHT I catalogue p48 entries85–86, not the CPS publication; no substitute claimed.",
     "status": "1414 printed locus now directly bounded, identity remains uncertain; 32 flagged catalogue pairs retained pending classification and independent open material."
+  },
+  "peking_identity_checkpoint": {
+    "source": "Q5595 tu 7b3–8a8, 8b1–5 context (Up1.005)",
+    "access": "Direct visual inspection of digitized Peking woodblock, original images downloaded; folio assignment checked against rKTs map. Contrast crop used for reading; original images hashed.",
+    "images": [
+      {
+        "folio": "7b",
+        "url": "https://iiif.bdrc.io/bdr:I1KG13326::I1KG133260018.jpg/full/max/0/default.jpg",
+        "sha256": "abc5d8806c28edd92967c9dd2e1c6f7e59edac53e629c6c0a18967614066a81b"
+      },
+      {
+        "folio": "8a",
+        "url": "https://iiif.bdrc.io/bdr:I1KG13326::I1KG133260019.jpg/full/max/0/default.jpg",
+        "sha256": "59e6f36ea51452cdad143e0c31bdca4ce3285b9a678495a9b19d4977ab4a6bf7"
+      },
+      {
+        "folio": "8b",
+        "url": "https://iiif.bdrc.io/bdr:I1KG13326::I1KG133260020.jpg/full/max/0/default.jpg",
+        "sha256": "5e3678a034ca8d4f472713825ad178808efaadaefbc6a6b5e6e111193d0419e4"
+      }
+    ],
+    "findings": "D4094 ju6b3–7b2 electronic Derge, and directly visually inspected printed Peking Q5595 tu7b3–8a8 (I1KG13326 scans 18–19, next page 8b scan 20 also checked): identity as five appropriated aggregates 7b4–5; origination/cessation 7b5–7; four self-relations 7b7–8a4; ordinary vs appropriated aggregates 8a5–8, with/without influxes and appropriation 8a7–8. Aligns MĀ210 T I788b17–23 rather than question in MN44 §6 clinging vs aggregates subject to clinging. Two printed editions of the same quotation, no separate early discourse; limited focal reading, not diplomatic collation.",
+    "limits": "Focal reading; not all graph forms transcribed, no full dialogue collation. Derge identity section is electronic, not newly checked in woodblock. Q MN64 and MN136 downloaded but not yet visually checked."
   }
 }
