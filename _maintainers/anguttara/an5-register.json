@@ -3,7 +3,7 @@
   "collection": "an5",
   "date": "2026-12-31",
   "status": "open",
-  "research_base": "e298999650cad7393f4f4766bf9eaddbfefaf662",
+  "research_base": "9ab555ae36ae26a7812711d4bd0f39ab67f528c0",
   "source": {
     "primary_archive": "primary-corpus-v1-fbeb9dd2b41e8c5fa748",
     "bilara_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
@@ -29,9 +29,9 @@
       "mentions": 58
     },
     "relation_status": {
-      "reviewed_this_pass": 330,
+      "reviewed_this_pass": 332,
       "reviewed_reused": 17,
-      "open": 10,
+      "open": 8,
       "later_carrier_section_reviewed": 7,
       "mention_only": 29
     },
@@ -39,9 +39,9 @@
     "variant_ref_count": 431,
     "prior_citation_paths": 189,
     "context_status": {
-      "reviewed_this_pass": 226,
+      "reviewed_this_pass": 236,
       "reviewed_reused": 14,
-      "indexed_not_context_reviewed": 31
+      "indexed_not_context_reviewed": 21
     }
   },
   "families": [
@@ -808,6 +808,40 @@
       "seeds": [
         "an5.239",
         "an5.240"
+      ]
+    },
+    {
+      "id": "AN5-F89",
+      "label": "Consequences of ethical conduct",
+      "seeds": [
+        "an5.241",
+        "an5.242",
+        "an5.243",
+        "an5.244"
+      ]
+    },
+    {
+      "id": "AN5-F90",
+      "label": "Ethical conduct and abiding in true Dhamma",
+      "seeds": [
+        "an5.245",
+        "an5.246",
+        "an5.247",
+        "an5.248"
+      ]
+    },
+    {
+      "id": "AN5-F91",
+      "label": "Cemetery simile and ethical association",
+      "seeds": [
+        "an5.249"
+      ]
+    },
+    {
+      "id": "AN5-F92",
+      "label": "Person-dependent confidence and hearing Dhamma",
+      "seeds": [
+        "an5.250"
       ]
     }
   ],
@@ -4181,9 +4215,9 @@
       "nonheading_segments": 17,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.241_root-pli-ms.json",
       "source_sha256": "dafe92f48c4e11d5229e00a0caaef267af642b8ab21fe7e35ac8d0e55eea21a8",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F89",
+      "review_source": "_maintainers/anguttara/an5-ethical-conduct-and-personal-confidence-20270102.md",
       "source": "https://suttacentral.net/an5.241/pli/ms"
     },
     {
@@ -4195,9 +4229,9 @@
       "nonheading_segments": 2,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.242_root-pli-ms.json",
       "source_sha256": "1e81553125a9e5d860c43ba17d27bb6d28bbf240c9b42a69fdaba9f135fe3c08",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F89",
+      "review_source": "_maintainers/anguttara/an5-ethical-conduct-and-personal-confidence-20270102.md",
       "source": "https://suttacentral.net/an5.242/pli/ms"
     },
     {
@@ -4209,9 +4243,9 @@
       "nonheading_segments": 2,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.243_root-pli-ms.json",
       "source_sha256": "e4b649e7644fdfddc9c829d54f284dd26ee0999d0a6acce57820eb436dfe006b",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F89",
+      "review_source": "_maintainers/anguttara/an5-ethical-conduct-and-personal-confidence-20270102.md",
       "source": "https://suttacentral.net/an5.243/pli/ms"
     },
     {
@@ -4223,9 +4257,9 @@
       "nonheading_segments": 9,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.244_root-pli-ms.json",
       "source_sha256": "16736b45c9eed1bf28ba8c0c8f1f52013b6bbec3c7557aed127294ec334fa66b",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F89",
+      "review_source": "_maintainers/anguttara/an5-ethical-conduct-and-personal-confidence-20270102.md",
       "source": "https://suttacentral.net/an5.244/pli/ms"
     },
     {
@@ -4237,9 +4271,9 @@
       "nonheading_segments": 17,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.245_root-pli-ms.json",
       "source_sha256": "e9b2547c96567f34dc0f21be2f4f91a5a075626bd70425aeb9ff8a8c60075796",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F90",
+      "review_source": "_maintainers/anguttara/an5-ethical-conduct-and-personal-confidence-20270102.md",
       "source": "https://suttacentral.net/an5.245/pli/ms"
     },
     {
@@ -4251,9 +4285,9 @@
       "nonheading_segments": 2,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.246_root-pli-ms.json",
       "source_sha256": "34540eff29edae0d3a7446935624e96c2eb43df722b488863fda7d81aba6540c",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F90",
+      "review_source": "_maintainers/anguttara/an5-ethical-conduct-and-personal-confidence-20270102.md",
       "source": "https://suttacentral.net/an5.246/pli/ms"
     },
     {
@@ -4265,9 +4299,9 @@
       "nonheading_segments": 2,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.247_root-pli-ms.json",
       "source_sha256": "472cf4ec3fd37b3bf3f1a7847b8c84a9aecb7da2649dd376c27d45def4649778",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F90",
+      "review_source": "_maintainers/anguttara/an5-ethical-conduct-and-personal-confidence-20270102.md",
       "source": "https://suttacentral.net/an5.247/pli/ms"
     },
     {
@@ -4279,9 +4313,9 @@
       "nonheading_segments": 9,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.248_root-pli-ms.json",
       "source_sha256": "aa8cf4484ce4d960f7ffd44e119e55d34dcf7f1e063af7b9989c5a9f9a42f46b",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F90",
+      "review_source": "_maintainers/anguttara/an5-ethical-conduct-and-personal-confidence-20270102.md",
       "source": "https://suttacentral.net/an5.248/pli/ms"
     },
     {
@@ -4293,9 +4327,9 @@
       "nonheading_segments": 31,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.249_root-pli-ms.json",
       "source_sha256": "3c9429f765f67156f68a08819488656c00a38afde4d7c0a8d189376efb96a375",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F91",
+      "review_source": "_maintainers/anguttara/an5-ethical-conduct-and-personal-confidence-20270102.md",
       "source": "https://suttacentral.net/an5.249/pli/ms"
     },
     {
@@ -4307,9 +4341,9 @@
       "nonheading_segments": 34,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.250_root-pli-ms.json",
       "source_sha256": "5563ac9f89e43dbaab254399e4d54f55fa157ce8049ee287cc6e704d6dda4f9f",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F92",
+      "review_source": "_maintainers/anguttara/an5-ethical-conduct-and-personal-confidence-20270102.md",
       "source": "https://suttacentral.net/an5.250/pli/ms"
     },
     {
@@ -13654,7 +13688,10 @@
           "an5.250"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-ethical-conduct-and-personal-confidence-20270102.md",
+      "assessed_scope": "whole_context_compared",
+      "note": "T II 879b02–17. Whole contexts compared; first four circumstances align broadly, fifth Chinese 自坐愁失名 difficult and does not explicitly name death. Separate SĀ 837 witness now registered."
     },
     {
       "endpoints": [
@@ -18019,7 +18056,10 @@
           "an5.241-244"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-ethical-conduct-and-personal-confidence-20270102.md",
+      "assessed_scope": "whole_context_compared",
+      "note": "T II 879a18–b02. Compound AN 5.241–244; EĀ² 22 whole context compared. Related ethical consequences, differing first three and no explicit bewilderment at death. Neither list harmonized."
     },
     {
       "endpoints": [
@@ -29268,6 +29308,38 @@
       "method": "Direct pinned D318, CBETA T97/T98 and Hartmann–Maue 1996 edition; U6862/Mainz645 photos visually checked (not independent transcription); Pāli pinned",
       "assessment": "section_or_formula_only",
       "review_source": "ethical-purification-in-early-buddhism-research.html#arthavistara-turfan-bilingual-reflections-20270102"
+    },
+    {
+      "seed": "an5.250",
+      "witness": "sa837",
+      "source": "https://suttacentral.net/sa837",
+      "status": "section_reviewed",
+      "note": "T II 214b21–c24: independent full fivefold counterpart not in pinned direct index, second disciplinary circumstance differs, explicit death and remedy. Alternative enumeration 1140 is not SC SĀ1140.",
+      "method": "_maintainers/anguttara/an5-ethical-conduct-and-personal-confidence-20270102.md"
+    },
+    {
+      "seed": "an5.249",
+      "witness": "t1428-fasc59-1005b",
+      "source": "https://www.dazangjing.org/read/zh-hant/T1428_059.html",
+      "status": "section_reviewed",
+      "note": "XXII 1005b, corpse simile, closely related section, different last two comparisons; precise line crosswalk remains open.",
+      "method": "_maintainers/anguttara/an5-ethical-conduct-and-personal-confidence-20270102.md"
+    },
+    {
+      "seed": "an5.241",
+      "witness": "d7-pa-91a6-b1",
+      "source": "https://github.com/Esukhia/derge-kangyur/blob/master/text/013_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BD%96%E0%BC%8D_%E0%BD%94.txt",
+      "status": "section_reviewed",
+      "note": "Ten consequences of fallen ethics in gift-use context, original Derge D7 pa read; not identical five list.",
+      "method": "_maintainers/anguttara/an5-ethical-conduct-and-personal-confidence-20270102.md"
+    },
+    {
+      "seed": "an5.250",
+      "witness": "d7-pa-294a5-295a4",
+      "source": "https://github.com/Esukhia/derge-kangyur/blob/master/text/013_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BD%96%E0%BC%8D_%E0%BD%94.txt",
+      "status": "section_reviewed",
+      "note": "Contextual counterevidence: respectful hearing and assessment/correction of teaching; not a direct parallel.",
+      "method": "_maintainers/anguttara/an5-ethical-conduct-and-personal-confidence-20270102.md"
     }
   ],
   "prior_citation_leads": {
@@ -30626,7 +30698,8 @@
     "AN 5.201–210: 10 pinned MS roots and 13 variant strings checksum matched; 35 open indexed groups adjudicated (31 early discourse/Vinaya/context, four later analytical carriers); one mention read separately. 13 legacy clusters covered at seed-relevant scope. Additional T1428 fascicles 35/59 (four exact related loci, fasc35 Taisho line open), reused SF107 Mit5.5 plus newly read Mit5.7 for AN5.200; EĀ51.5, AN5.1–2, MN95, MN53 contextual. AN9.81/91 individual received root unlocated; T1435 fasc37 chanting lead not located, wider Vinaya/Tibetan/Gāndhārī discovery and independent collation remain open. No full local QA claim.",
     "AN 5.211–220: seven newly contextualized plus three earlier complete Pāli reviews reread, ten roots and four variant strings checksum matched; seven previously open indexed groups adjudicated (five new comparisons and two prior comparisons reread), five legacy mirrors. DĀ2 and SF245 Wal4.6–17 read at exact loci, Sanskrit heading differs and editorial supplies retained. T1428 fasc59 exact sectional witnesses for 211, 213, 216, 217, 219; T5/T6 gate context and T7 Ambapālī ethical passage compared. Exact T5–7 Taishō line crosswalk and Tibetan corresponding locus remain open; independent manuscripts and wider multilingual discovery remain open. No full local QA claim.",
     "AN 5.221–230: ten roots and four variant checksum matches; two open indexed groups adjudicated, two legacy mirrors. EĀ33.7, 33.8 and 33.9 originals read (compound 404). T1428 1005c04–10, EĀ18.2 and Vinaya/Pāli contextual witnesses compared. Additional T1444 XXIII 1028c26–1029a02, T1451 XXIV 235c19–24 and Tibetan D6 tha 78b4–5, da 134b3–4 compared; two D6 loci explicitly qualify as some women. Exact D1-1 Tibetan corresponding locus, Chinese second D6 context, wider Sanskrit/Gāndhārī discovery and independent collation open; no exact counterpart of 228/229 established. Full local QA unavailable.",
-    "AN 5.231–240: two new contextualizations, eight complete prior contexts reused and all ten roots and eight variant strings checksum matched. No direct/reverse or legacy indexed groups touch these seeds. Newly compared D7 pa 55b7–56a3, 240a1–3, T1428 fasc44 and Pāli Kd9; exact Chinese Taishō line crosswalk for T1428 and corresponding Sanskrit/Tibetan Campā narrative remain open. DĀ9 T I 51b23–24 exact list restores prior substantiated finding. SHT-sutta10 remains unlocated; no newly established direct Sanskrit or Gāndhārī counterpart. Wider lexical discovery and independent apparatus collation remain open; no full local QA claim."
+    "AN 5.231–240: two new contextualizations, eight complete prior contexts reused and all ten roots and eight variant strings checksum matched. No direct/reverse or legacy indexed groups touch these seeds. Newly compared D7 pa 55b7–56a3, 240a1–3, T1428 fasc44 and Pāli Kd9; exact Chinese Taishō line crosswalk for T1428 and corresponding Sanskrit/Tibetan Campā narrative remain open. DĀ9 T I 51b23–24 exact list restores prior substantiated finding. SHT-sutta10 remains unlocated; no newly established direct Sanskrit or Gāndhārī counterpart. Wider lexical discovery and independent apparatus collation remain open; no full local QA claim.",
+    "AN 5.241–250: ten new contexts, ten pinned MS file and three variant-string SHA-256 matches; two open indexed groups adjudicated including compound AN5.241–244/EĀ²22 (three legacy mirrors). Separately identified SĀ 837 and T1428 fasc59 corpse simile, Tibetan D7 pa 91a6–b1 and 294a5–295a4. EĀ²23 fifth expression unresolved; T1428 precise line crosswalk, new Sanskrit/Gāndhārī counterpart discovery and full edition/manuscript collation remain open. No full local QA claim."
   ],
   "pilot_review": "_maintainers/anguttara/an5-pilot-20261230.md",
   "batch_reviews": [
@@ -30652,6 +30725,7 @@
     "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
     "_maintainers/anguttara/an5-ethical-conduct-patience-and-confidence-20270102.md",
     "_maintainers/anguttara/an5-travel-residence-and-household-relations-20270102.md",
-    "_maintainers/anguttara/an5-resident-monks-compassion-and-discernment-20270102.md"
+    "_maintainers/anguttara/an5-resident-monks-compassion-and-discernment-20270102.md",
+    "_maintainers/anguttara/an5-ethical-conduct-and-personal-confidence-20270102.md"
   ]
 }
