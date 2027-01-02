@@ -336,3 +336,6 @@ IP-153: SHT I427 is monastic non-decline, not bojjhaṅga; SHT431 overlaps embed
 
 
 - IP-156 / #90: SN12.68:1–14 and SĀ351 T II98c01–99a05 (pinned EBS owner and direct original reread) distinguish personal conditional knowledge and knowledge that cessation of becoming is nibbāna from arahantship; well simile. Do not equate seeing with final liberation, assign unnamed fruit or derive a universal chronology. SHT VI1512 MPS34.125–135 traces chanda in royal appeal to value life, distinct from motivational vocabulary of right effort; no graph identity. SHT I680a NidSa30 catalogue only, exact text unavailable.
+
+
+- IP-157 / #90: SHT II680a pp36–40 preserves Sanskrit personal conditional knowledge, bhavanirodha/nirvāṇa wording, and the well simile through the damaged bodily-touch phrase; denial/ending not intact, Chinese/Pāli supplementation. No identity between conditional insight and final liberation, no inferred named attainment. SHT II685 fol119R–120 civic non-decline, not bojjhaṅga; SHT III866b–c monastic repeated reflection (twenty dharmas trace), 869 joy/collectedness traces, VII1654/IX2981 bounded AvDh and distinct Saṅgīti loci. No graph identity or fixed chronology.
