@@ -2015,11 +2015,11 @@
       ],
       "final_audit": "bounded-55-of-55-catalogue-relations-dispositioned-additional-edition-gaps-open",
       "final_audit_reference": "_householder/reviews/16-source-audit-20270102.json",
-      "latest_scope_note": "The bounded chapter audit records 55 catalogue relation-pairs, not 55 independent witnesses. All 55 have bounded dispositions; two links to the same MN 44 Tibetan quotation are now supported by direct Peking focal-locus inspection as well as Derge. There is no claim of a full Tibetan collation. The MN 64 Tibetan quotation and the two physically joined Sanskrit fragments were additionally reviewed in the available Derge transcription and printed editions. Peking Q 5595 thu 1a1–4a8 and source images remain outstanding. Previously documented MN 2, MN 6 and MN 19 editions are reused at their connected loci; later quotation carriers were checked as reception, not a basis for early doctrine. No verified Gāndhārī counterpart has been established by the focal inventory. The fictional characters have no confirmed noble attainment. The next chapter addresses readiness to listen, not yet the opening of the Dhamma eye.",
+      "latest_scope_note": "The bounded chapter audit records 55 catalogue relation-pairs, not 55 independent witnesses. All 55 have bounded dispositions; two links to the same MN 44 Tibetan quotation are now supported by direct Peking focal-locus inspection as well as Derge. There is no claim of a full Tibetan collation. The MN 64 Tibetan quotation and the two physically joined Sanskrit fragments were additionally reviewed in the Derge transcription, Peking woodblock scans (Q 5595 thu 1b1–4a8) and the Sanskrit printed editions. Derge woodblock and Sanskrit manuscript-image checks remain distinct limits. Previously documented MN 2, MN 6 and MN 19 editions are reused at their connected loci; later quotation carriers were checked as reception, not a basis for early doctrine. No verified Gāndhārī counterpart has been established by the focal inventory. The fictional characters have no confirmed noble attainment. The next chapter addresses readiness to listen, not yet the opening of the Dhamma eye.",
       "additional_related_witnesses": [
         {
           "uid": "D4094-ju259b7",
-          "scope": "MN64 quotation D4094 ju259b7–262a2; Q5595 thu1a1–4a8 remains open; UID not assumed as archive seed"
+          "scope": "MN64 quotation D4094 ju259b7–262a2 and direct printed Q5595 thu1b1–4a8. Q2b8 and 3a8 share the distinctive doubt readings; Q4a3–7 confirms abandonment with tendencies. One quotation; no UID assumed as archive seed."
         },
         {
           "uid": "sht-sutta57",
@@ -2028,6 +2028,10 @@
         {
           "uid": "up1.005",
           "scope": "D4094 ju6b3–7b2 electronic Derge, and directly visually inspected printed Peking Q5595 tu7b3–8a8 (I1KG13326 scans 18–19, next page 8b scan 20 also checked): identity as five appropriated aggregates 7b4–5; origination/cessation 7b5–7; four self-relations 7b7–8a4; ordinary vs appropriated aggregates 8a5–8, with/without influxes and appropriation 8a7–8. Aligns MĀ210 T I788b17–23 rather than question in MN44 §6 clinging vs aggregates subject to clinging. Two printed editions of the same quotation, no separate early discourse; limited focal reading, not diplomatic collation."
+        },
+        {
+          "uid": "Q5595-thu1b1",
+          "scope": "Direct Peking printed comparison; no new counted relation or independent discourse."
         }
       ]
     },
@@ -5394,7 +5398,7 @@
     "status": "complete-static-main-text-and-attributes-checked",
     "files": 21,
     "main_text_keys": 2473,
-    "live_verification": "42-http200-15-exact-27-older-than-pr372-expected; Pages run 53299113140 failed before jobs appeared",
+    "live_verification": "42 HTTP200 and 40 exact against main 59eee952 before MN64 update; chapter16 English and Swedish PR389 bytes not yet deployed. Earlier main 370301e all 42 exact.",
     "note": "All 21 rendered English pages (including index) and all 21 Swedish locale JSON files returned HTTP 200 and matched the local verified snapshot byte for byte; this verification predates further chapter audit changes. The English source remains provisional and matching bytes do not establish scholarly peer review. At 65ec6219148f7bdaba46b1de2054a4794a42acca all 21 locales checked and corrected against the reconciled pure-generated pages (2472 scoped unique text keys, 84 scoped attributes), not a live check. Direct HTTPS recheck following PR372 recorded in series-static-quality-20270102.json. 15/42 matched current expected hashes, 27 did not. No live current revision claim. Subsequent chapter 11 print-source paragraph has matching Swedish key; static prior count +1. Recent public verification is against PR372, not the subsequent chapter 11 change.",
     "main_attribute_keys": 84
   },
