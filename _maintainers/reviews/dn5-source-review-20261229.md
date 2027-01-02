@@ -50,3 +50,8 @@ Project PDFs checked for direct occurrences: Anālayo, *A Comparative Study of t
 ### Visual follow-up — 29 December 2026
 
 SHT V [plate 84 (1290 b V/R)](https://content.staatsbibliothek-berlin.de/dc/187961670X-0472/full/full/0/default.jpg), [plate 85 (1290 c V/R)](https://content.staatsbibliothek-berlin.de/dc/187961670X-0473/full/full/0/default.jpg) and printed pp. 207–210 visually inspected. Abrasion and lost edges are pronounced. P. 208 b V8 reads `cittam eva prasādayatu`; n. 41 reports the right-knowledge phrase written below the line; b V10 `avi(prat)[isā]ram` is partly supplied. P. 209 c V8 explicitly preserves suffering, origin, cessation and path. No new diplomatic transcription, no assertion that all twelve lines are legible, and no new full-list reconstruction. This resolves the photographic gap for b and c only.
+
+
+### dn5-hoernle580-edition-20270102
+
+Or.15009/580 (H.149.add.57), Jundo Nagashima, [BLSF III.1 pp. 403–404](https://iriab.soka.ac.jp/content/pdf/blsf/BackIssues-BLSF%20%28I-III%29C______BLSF%20III.1%282015%29.pdf#page=410), PDF 410–411: printed edition directly inspected, eight fragmentary recto/verso lines; r2 samāhite citte, r3 [c]akṣuṣā viśuddhenā, r4 vigatopakleśe, r5 abbreviation, r7 sixteen requisites; verso partial dye, seen-Dhamma, upper garment and upāsaka language in order. Pāli comparator printed beneath is not Sanskrit. Compare DN5:27–30 and SHT1290c; no prior jhāna of recipient inferred, no join asserted. Additional DĀG 406v8–407r1 comparator in BLSF p19 note r4 to Or.15007/24 (Mahāsudarśana; not DN5). Pelliot leaf images not accessible, SHT X 3789 and IOL Toch 784 open. See [dossier](../../ethical-purification-in-early-buddhism-research.html#dn5-hoernle580-edition-20270102).
