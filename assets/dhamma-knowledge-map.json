@@ -4745,6 +4745,32 @@
       "href": "/texts/anguttara-studies.html#an5-171-174",
       "definitions": "/texts/anguttara-studies.html#an5-171-174",
       "studyKind": "context"
+    },
+    {
+      "id": "an5-181-outward-observance",
+      "term": "āraññika",
+      "label": "Outward ascetic observance",
+      "labelSv": "Yttre asketisk livsföring",
+      "definition": "The same outward observance can be adopted for different motives; the chapter starts with forest residence and applies the distinction to ten practices.",
+      "definitionSv": "Samma yttre levnadssätt kan väljas utifrån olika motiv; kapitlet börjar med skogsboende och tillämpar skillnaden på tio levnadssätt.",
+      "definitionRefs": "AN 5.181:1–2; AN 5.190:1–2",
+      "definitionSource": "https://suttacentral.net/an5.181/pli/ms#1.1",
+      "href": "/texts/anguttara-studies.html#an5-181-190",
+      "definitions": "/texts/anguttara-studies.html#an5-181-190",
+      "studyKind": "context"
+    },
+    {
+      "id": "an5-181-purposeful-observance",
+      "term": "appicchatā · santuṭṭhi · sallekha · paviveka · idamatthitā",
+      "label": "Purposeful simplicity",
+      "labelSv": "Ändamålsenlig enkelhet",
+      "definition": "The highest-ranked motivation for the observance relies on few wishes, contentment, simplification, seclusion and purpose.",
+      "definitionSv": "Det högst värderade motivet för levnadssättet bygger på få önskningar, förnöjsamhet, förenkling, avskildhet och syfte.",
+      "definitionRefs": "AN 5.181:1–2; AN 5.190:1–2",
+      "definitionSource": "https://suttacentral.net/an5.181/pli/ms#1.1",
+      "href": "/texts/anguttara-studies.html#an5-181-190",
+      "definitions": "/texts/anguttara-studies.html#an5-181-190",
+      "studyKind": "context"
     }
   ],
   "edges": [
@@ -39284,6 +39310,25 @@
           "href": "https://suttacentral.net/an8.39/pli/ms#3.1"
         }
       }
+    },
+    {
+      "id": "an5-181-purposeful-observance-edge",
+      "from": "an5-181-outward-observance",
+      "to": "an5-181-purposeful-observance",
+      "type": "classification",
+      "statement": "The same observance is evaluated by motive; the fifth motivation is ranked foremost.",
+      "statementSv": "Samma levnadssätt bedöms utifrån motiv; det femte motivet värderas högst.",
+      "limit": "Classification of motives, not a causal chain, necessary austerity or attainment criterion.",
+      "limitSv": "Klassificering av motiv, inte en orsakskedja, nödvändig askes eller uppnåendekriterium.",
+      "sources": [
+        "an5-181-motives"
+      ],
+      "references": {
+        "an5-181-motives": {
+          "label": "AN 5.181:1–2; AN 5.190:1–2",
+          "href": "https://suttacentral.net/an5.181/pli/ms#1.1"
+        }
+      }
     }
   ],
   "sources": [
@@ -42739,6 +42784,16 @@
       "noteSv": "Var och en av de fem träningsreglerna beskrivs som en gåva av trygghet, frånvaro av fiendskap och frånvaro av plåga till otaliga varelser.",
       "study": "/texts/anguttara-studies.html#an5-171-174",
       "comparison": "/texts/anguttara-studies.html#an5-171-174"
+    },
+    {
+      "id": "an5-181-motives",
+      "label": "AN 5.181–190 · Motives for observance",
+      "ref": "AN 5.181:1–2; AN 5.190:1–2",
+      "original": "https://suttacentral.net/an5.181/pli/ms#1.1",
+      "note": "The five motives are ranked; the fifth is foremost. Not a causal sequence of training or compulsory list of observances. Parivāra analytical carriers are separate.",
+      "noteSv": "De fem motiven rangordnas; det femte är främst. Inte en kausal träningsföljd eller en obligatorisk lista över levnadssätt. Parivāras analytiska textbärare är separata.",
+      "study": "/texts/anguttara-studies.html#an5-181-190",
+      "comparison": "/texts/anguttara-studies.html#an5-181-190"
     }
   ],
   "routes": [
@@ -62584,6 +62639,16 @@
       "nodes": [
         "sila",
         "an8-39-gift-safety"
+      ]
+    },
+    {
+      "id": "an5-181-purposeful-observance-route",
+      "label": "Outward practice evaluated by motive",
+      "labelSv": "Yttre utövning bedömd efter motiv",
+      "source": "an5-181-motives",
+      "nodes": [
+        "an5-181-outward-observance",
+        "an5-181-purposeful-observance"
       ]
     }
   ],
