@@ -7465,7 +7465,7 @@
         },
         "sf238": {
           "status": "direct-edited-sanskrit-related-focal-clause-reviewed",
-          "basis": "Pinned sc-data 9bb38e6 html_text/san/sutta/sf/sf238.html blob b4bf7dc16f6671340a573fdb0ce07e4d58f92855. Vaidya 1961 §7 four non-material aggregates, correction rūpam marked; distinct edited text from SF165, independence not asserted. No manuscript collation."
+          "basis": "Pinned sc-data 9bb38e6 html_text/san/sutta/sf/sf238.html blob b4bf7dc16f6671340a573fdb0ce07e4d58f92855. Vaidya 1961 §7 four non-material aggregates, correction rūpam marked; distinct edited text from SF165, independence not asserted. No manuscript collation. Vaidya 1961 introduction ppXI–XII explicitly associates this sūtra with Nālandā A/B and Dunhuang fragment; Sastri 1950 pp21–23 similar. Treat as associated edition route; exact dependence not determined, not independent additional manuscript."
         },
         "sf256": {
           "status": "prior-printed-scope-reviewed-focal-name-form-clause-unverified",
@@ -7474,6 +7474,26 @@
         "jakarta-7861-a-b-h": {
           "status": "direct-printed-original-focal-clause-reviewed-late-inscription-related-discourse",
           "basis": "Boechari and Wibowo 1985–86 printed pp224–227,234–235 (PDF pp114–115,119, visual inspection https://www.wayanjarrah.com/_files/ugd/aed333_8fe18123bc0549b98b3deba62750f9f0.pdf#page=115; https://www.wayanjarrah.com/_files/ugd/aed333_8fe18123bc0549b98b3deba62750f9f0.pdf#page=119); inventory 7861a verso5–6 four mental skandhas feeling, formations, perception, consciousness, reverse middle pair relative SF165/SF238. 7861b recto6–9 craving kāma/bhava/vibhava distinct from kāma/rūpa/arūpya bhava; h recto1–2 closure then commentary. Skilling pp31–32 https://api.pageplace.de/preview/DT0400.9789814519076_A38590718/preview-9789814519076_A38590718.pdf#page=42 reports de Casparis 650–800 CE estimate, uncertain exact provenance and school. Later material witness, not manuscript surface collation, no explicit practice ranking. De Casparis 1956 pp47–167 digital carrier identified but inaccessible. Exclude commentary/verses/symbols as separate EBT witnesses."
+        },
+        "nalanda-brick-b": {
+          "status": "direct-edited-original-focal-clause-reviewed-not-physical-collation",
+          "basis": "Chung 2017 IJBTC 27.1 pp107–136 DOI 10.16893/IJBTC.27.01.04, author input GRETIL 2018 https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/psupvibhs_tu.htm, 2020 TextGrid https://www.textgridrep.org/browse/49mdj.0, §7aβ normal middle order, §11b kāma/rūpa/ārūpya cravings, §12b four graspings, §13b three bhavas, body §§0a–19. Same edition electronic carriers. Chakravarti 1932 EI XXI pp197–199, p198 l11 marks k restored in saṃjñā-skandha; read digitized transcription https://indike.org/pramana/inp.epigraphy.north.varia.two-brick-inscriptions-from-nalanda-brick-b-with-variants and print OCR https://jainqq.org/pagetext/Epigraphia_Indica_Vol_21/032575/237. Article reports B 23 lines and better preservation. Full 1932 photographic print and full 2017 apparatus not retrieved; do not infer all letters preserved. Related same recension family SF238."
+        },
+        "nalanda-brick-a": {
+          "status": "published-variant-apparatus-bounded-focal-clause-not-independently-collated",
+          "basis": "Chakravarti 1932 EI XXI p194 A 31 lines, partly damaged; p195 reports colophon; edition pp197–199 uses B text with A variants. No separate unabridged A text or focal clause surface collation retrieved; no independent focal order count. Two physical objects, same related recension family."
+        },
+        "sastri-1950-nalanda-edition": {
+          "status": "direct-printed-original-text-extraction-reviewed-edition-route",
+          "basis": "Sastri 1950 Pratītyasamutpādādivibhaṅganirdeśa pp21n1,22–23 https://www.ebharatisampat.in/pdfs/ebharati-pdf-1622118719Arya-Salistamba-Sutra-Aiya-Swami-Shastr-N.pdf#page=65; explicitly identifies A/B and Dunhuang, title supplied from Tibetan, standard four-nonmaterial aggregate order and realm cravings. Text extraction, not page image. Edition route, not independent manuscript."
+        },
+        "dunhuang-minzhou-pillar": {
+          "status": "direct-reproduced-transcription-fragment-bounded-no-focal-enumeration",
+          "basis": "Gokhale 1944 Sino-Indian Studies I.1 pp18–22 article identified; Xiang Da Chinese report reproduces 11 lines https://www.fjdh.cn/wumin/2009/04/15443157556.html; lines5–6 transition from nā to six bases with intervening text not preserved in reproduction, line7 three realm cravings and begins four graspings. Reported mid-5th-c. palaeography. Diacritics defective; original article/rubbing/stone not independently retrieved. Adjacent Chinese portion not reviewed."
+        },
+        "nalanda-brick-gupta-197": {
+          "status": "direct-published-original-ocr-scope-reviewed-basic-arising-cessation-only",
+          "basis": "Ghosh EI XXIV pp19–22 https://jainqq.org/booktext/Epigraphia_Indica_Vol_24/032578, lines4–15 with explicit restored brackets; Gupta197 = 516–517 CE as interpreted p21. Arising/cessation described as āchaya/apachaya, no analytical definition. Related conditional formula, not additional focal aggregate witness. Original image not inspected."
         }
       },
       "edges": [
@@ -7669,6 +7689,31 @@
           "source": "jakarta-7861-a-b-h",
           "target": "sf165",
           "relation": "related-discourse-late-epigraphic-recension-focal-original-print-reviewed"
+        },
+        {
+          "source": "nalanda-brick-b",
+          "target": "sf238",
+          "relation": "related-recension-direct-edited-epigraphic-original"
+        },
+        {
+          "source": "nalanda-brick-a",
+          "target": "nalanda-brick-b",
+          "relation": "duplicate-recension-reported-variants-focal-reading-unverified"
+        },
+        {
+          "source": "sastri-1950-nalanda-edition",
+          "target": "nalanda-brick-b",
+          "relation": "edition-route-not-independent-witness"
+        },
+        {
+          "source": "dunhuang-minzhou-pillar",
+          "target": "nalanda-brick-b",
+          "relation": "related-fragment-no-focal-enumeration"
+        },
+        {
+          "source": "nalanda-brick-gupta-197",
+          "target": "sn12.1-2",
+          "relation": "related-basic-conditional-formula-not-analytical-definition"
         }
       ]
     },
@@ -12521,7 +12566,7 @@
     "families": 65,
     "family_edge_records": 1304,
     "unique_directed_catalogue_triples": 1287,
-    "manual_relation_records": 90,
+    "manual_relation_records": 95,
     "initial_reference_rows_crosswalked": 178,
     "initial_reference_rows_provenance_open": 11,
     "initial_reference_rows_remaining": 11,
