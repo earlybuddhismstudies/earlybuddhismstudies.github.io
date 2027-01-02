@@ -49,7 +49,7 @@
     "External citation links not automatically tested; previously identified unavailable witnesses remain documented.",
     "No independent peer review or claim of full critical edition collation. Narrative continuity and terminology final editorial review remains open. All chapters remain provisional."
   ],
-  "remaining_flagged_catalogue_pairs": 30,
+  "remaining_flagged_catalogue_pairs": 25,
   "live_checkpoint": {
     "commit": "b20026053092f5189dcdf0ef086d76c3e00f9a2c",
     "method": "Public HTTPS GET, compared SHA1 Git blob hashes against expected bytes for 21 HTML and 21 locale JSON files.",
@@ -970,6 +970,308 @@
         }
       ],
       "limits": "Two chapter16 files remain at pre-PR389 bytes; no claim that latest MN64 update is deployed."
+    },
+    "after_PR419": {
+      "commit": "47b6a82bb077af7349f2b98c2bb429edc27a3d16",
+      "http200": 42,
+      "exact": 22,
+      "results": [
+        {
+          "path": "householder/a-day-of-uposatha.html",
+          "status": "200",
+          "match": true,
+          "actual": "53b0da48a4e761ac766e85e8b305d1178e90aa29",
+          "expected": "53b0da48a4e761ac766e85e8b305d1178e90aa29"
+        },
+        {
+          "path": "householder/a-different-kind-of-security.html",
+          "status": "200",
+          "match": true,
+          "actual": "3cb87252b2d275c55ced7692a130224a9d72aa6a",
+          "expected": "3cb87252b2d275c55ced7692a130224a9d72aa6a"
+        },
+        {
+          "path": "householder/a-friend-worth-having.html",
+          "status": "200",
+          "match": false,
+          "actual": "a5f6cc9fdb7270b59eed512be49cb4db296422c0",
+          "expected": "0e7e9dfda5a81f41d0d29b9718ca9222a800284b"
+        },
+        {
+          "path": "householder/at-home-again.html",
+          "status": "200",
+          "match": true,
+          "actual": "8e8192f277875bea9f192a79cd409a01cb159ff4",
+          "expected": "8e8192f277875bea9f192a79cd409a01cb159ff4"
+        },
+        {
+          "path": "householder/away-from-the-market.html",
+          "status": "200",
+          "match": true,
+          "actual": "c485800b9e75cac2fa2d9f1ad27a5651b49fb249",
+          "expected": "c485800b9e75cac2fa2d9f1ad27a5651b49fb249"
+        },
+        {
+          "path": "householder/beyond-a-single-lifetime.html",
+          "status": "200",
+          "match": false,
+          "actual": "e356af556f39606fb9308fba987ab020006e6ce0",
+          "expected": "ca94e79784c0090773cf0c4aeec26458c1d00622"
+        },
+        {
+          "path": "householder/five-things-to-remember.html",
+          "status": "200",
+          "match": false,
+          "actual": "3cce2e696dcf115af7d6135745be05e8c4d84fee",
+          "expected": "f3681b4db13b5ad83947f35904af5b410ce9e8b7"
+        },
+        {
+          "path": "householder/hearing-with-a-ready-mind.html",
+          "status": "200",
+          "match": false,
+          "actual": "e3179fa95a7d1150ccb9382e3a6f9cc16988c2dd",
+          "expected": "e1464f1eefa8ab7507f9b8ef7bb1fcbe915b9c2d"
+        },
+        {
+          "path": "householder/index.html",
+          "status": "200",
+          "match": true,
+          "actual": "178f0bcc95fa017855d54f86fb7f1c6b5b858eb9",
+          "expected": "178f0bcc95fa017855d54f86fb7f1c6b5b858eb9"
+        },
+        {
+          "path": "householder/remembering-the-good.html",
+          "status": "200",
+          "match": false,
+          "actual": "47de64d897dcdc3aff47081f7eafe97cc4a63a1e",
+          "expected": "e420e2d793477b63e8845adbea5ed4cdf0ed7dbb"
+        },
+        {
+          "path": "householder/taking-refuge.html",
+          "status": "200",
+          "match": false,
+          "actual": "d0d92f13769d5df7a678f3e54f5c20b824432f95",
+          "expected": "08bd94230dfa8c7c47661c7bd4ef30fbbd20f82e"
+        },
+        {
+          "path": "householder/the-five-precepts.html",
+          "status": "200",
+          "match": true,
+          "actual": "55c3cfa5b4e1448f4cc81e4526624769b0a6a77a",
+          "expected": "55c3cfa5b4e1448f4cc81e4526624769b0a6a77a"
+        },
+        {
+          "path": "householder/the-happiness-of-blamelessness.html",
+          "status": "200",
+          "match": true,
+          "actual": "03f07cf8ff4be1f7eb5082c0c9e9a793097b708b",
+          "expected": "03f07cf8ff4be1f7eb5082c0c9e9a793097b708b"
+        },
+        {
+          "path": "householder/the-opening-of-the-dhamma-eye.html",
+          "status": "200",
+          "match": false,
+          "actual": "30bfe099ce9d4949b44b5b0fe69a4b85a333b0a3",
+          "expected": "87a33a9d8d56b0111955c7f9fb02425e8301069d"
+        },
+        {
+          "path": "householder/the-price-of-a-piece-of-cloth.html",
+          "status": "200",
+          "match": true,
+          "actual": "e11609519ac33ac4348f711fad72ab4da4d742ff",
+          "expected": "e11609519ac33ac4348f711fad72ab4da4d742ff"
+        },
+        {
+          "path": "householder/the-strangers-teaching.html",
+          "status": "200",
+          "match": false,
+          "actual": "8ce20572e2d00089a7021e359584a6c71857e48f",
+          "expected": "f8934f992970fbc14250bb86c6114f781ea9126e"
+        },
+        {
+          "path": "householder/the-ten-courses-of-action.html",
+          "status": "200",
+          "match": false,
+          "actual": "dfd1472047b1c5945870cfab4f35261b2300af81",
+          "expected": "6fe11a0f0b58dca075303f430322b2cc0fd48368"
+        },
+        {
+          "path": "householder/the-things-we-do-not-say.html",
+          "status": "200",
+          "match": true,
+          "actual": "0e1a5c7a5a4972b2c207e039cd2ea2bee4f38096",
+          "expected": "0e1a5c7a5a4972b2c207e039cd2ea2bee4f38096"
+        },
+        {
+          "path": "householder/what-pleasure-cannot-give.html",
+          "status": "200",
+          "match": true,
+          "actual": "0891aa7e76ef2b5ed44b39536116f259e55f3318",
+          "expected": "0891aa7e76ef2b5ed44b39536116f259e55f3318"
+        },
+        {
+          "path": "householder/what-still-binds-the-mind.html",
+          "status": "200",
+          "match": false,
+          "actual": "625ab64f22e4777fda020d21f6cb16b25457d73b",
+          "expected": "59b83833e4c9000bb1e38326a62e265ad0ebf6da"
+        },
+        {
+          "path": "householder/what-we-own-what-we-give.html",
+          "status": "200",
+          "match": true,
+          "actual": "17664157b89989759a1305811a9ee309d3beb47f",
+          "expected": "17664157b89989759a1305811a9ee309d3beb47f"
+        },
+        {
+          "path": "assets/language/sv/householder-01.json",
+          "status": "200",
+          "match": true,
+          "actual": "75178590b6d824446d261c430cbb18fd2964cc82",
+          "expected": "75178590b6d824446d261c430cbb18fd2964cc82"
+        },
+        {
+          "path": "assets/language/sv/householder-02.json",
+          "status": "200",
+          "match": false,
+          "actual": "aa134bc48255f9a22f1a3cd0fbd88e00f2f4d4c9",
+          "expected": "aefd9f8345f94bdef22040726dd357b7fcda6bab"
+        },
+        {
+          "path": "assets/language/sv/householder-03.json",
+          "status": "200",
+          "match": false,
+          "actual": "635faef0f02420f8205f53e74aaa0378e45a514a",
+          "expected": "e9cdc35835fb4520828b6dd5b2ddbf7f97c22261"
+        },
+        {
+          "path": "assets/language/sv/householder-04.json",
+          "status": "200",
+          "match": true,
+          "actual": "0adbea44ea8395e53611549e1163b53731cda7a2",
+          "expected": "0adbea44ea8395e53611549e1163b53731cda7a2"
+        },
+        {
+          "path": "assets/language/sv/householder-05.json",
+          "status": "200",
+          "match": false,
+          "actual": "cd73a1cc7604b88d38886efecb6f89ddaeb81eee",
+          "expected": "7baaa55053ad58ad3e15389684c30d46a9c73a84"
+        },
+        {
+          "path": "assets/language/sv/householder-06.json",
+          "status": "200",
+          "match": true,
+          "actual": "e61c804c617aebee26b2ae8c3ad37a9edf22c161",
+          "expected": "e61c804c617aebee26b2ae8c3ad37a9edf22c161"
+        },
+        {
+          "path": "assets/language/sv/householder-07.json",
+          "status": "200",
+          "match": false,
+          "actual": "a56499a6a459819117c8944e3ba4d409b4174361",
+          "expected": "1c579fe8f359a923847549d04b586541d5ac6e0e"
+        },
+        {
+          "path": "assets/language/sv/householder-08.json",
+          "status": "200",
+          "match": true,
+          "actual": "095d59844cb54b844993126472d289c847fb2844",
+          "expected": "095d59844cb54b844993126472d289c847fb2844"
+        },
+        {
+          "path": "assets/language/sv/householder-09.json",
+          "status": "200",
+          "match": true,
+          "actual": "c61668d1f7ebb5062894ef899d297a7e3211666d",
+          "expected": "c61668d1f7ebb5062894ef899d297a7e3211666d"
+        },
+        {
+          "path": "assets/language/sv/householder-10.json",
+          "status": "200",
+          "match": false,
+          "actual": "645ac4335802e36e5df5675bbddb7dfb9c36762a",
+          "expected": "324dc702054110ee9333c65085b8099ea01fc1c1"
+        },
+        {
+          "path": "assets/language/sv/householder-11.json",
+          "status": "200",
+          "match": false,
+          "actual": "e5b1a3d35ae73b3380d4e0206663657d26978936",
+          "expected": "512d5fa16babb875e6e8a7350d89be513f1a7e08"
+        },
+        {
+          "path": "assets/language/sv/householder-12.json",
+          "status": "200",
+          "match": true,
+          "actual": "92678ea3e8472783c18adb211324faecbc21730f",
+          "expected": "92678ea3e8472783c18adb211324faecbc21730f"
+        },
+        {
+          "path": "assets/language/sv/householder-13.json",
+          "status": "200",
+          "match": true,
+          "actual": "3e86b56ea61ab3aaa6e7af41f832c2454176de10",
+          "expected": "3e86b56ea61ab3aaa6e7af41f832c2454176de10"
+        },
+        {
+          "path": "assets/language/sv/householder-14.json",
+          "status": "200",
+          "match": true,
+          "actual": "5a5b3d2f225058b21187f58f4d482ecb2e506d41",
+          "expected": "5a5b3d2f225058b21187f58f4d482ecb2e506d41"
+        },
+        {
+          "path": "assets/language/sv/householder-15.json",
+          "status": "200",
+          "match": false,
+          "actual": "ab82ad500f4c182ccc1859bd59170a992840adb4",
+          "expected": "349bb378d2f08e59064e0aef5971fa780adb3663"
+        },
+        {
+          "path": "assets/language/sv/householder-16.json",
+          "status": "200",
+          "match": false,
+          "actual": "367112fc7f0cb510c7eac328ce16b7aef6453946",
+          "expected": "84f02b25a72f1825ba381d5d4ad96453bc831c86"
+        },
+        {
+          "path": "assets/language/sv/householder-17.json",
+          "status": "200",
+          "match": false,
+          "actual": "60e34888fec4b93a3ba637621ef61de4be7c5210",
+          "expected": "927a506116bdca7e4a3dcaf83aa0bb7a051c75b0"
+        },
+        {
+          "path": "assets/language/sv/householder-18.json",
+          "status": "200",
+          "match": false,
+          "actual": "f3f71be624dee1637fd42fdf368a931a9d319e9e",
+          "expected": "0321abba3b96572374dd113b705808907b667f91"
+        },
+        {
+          "path": "assets/language/sv/householder-19.json",
+          "status": "200",
+          "match": true,
+          "actual": "e9de09e41c9ed3588758de21214ebbbd1a48c30b",
+          "expected": "e9de09e41c9ed3588758de21214ebbbd1a48c30b"
+        },
+        {
+          "path": "assets/language/sv/householder-20.json",
+          "status": "200",
+          "match": true,
+          "actual": "2e679568dc03ec771ebadd1b03c8af747e38dbca",
+          "expected": "2e679568dc03ec771ebadd1b03c8af747e38dbca"
+        },
+        {
+          "path": "assets/language/sv/householder-index.json",
+          "status": "200",
+          "match": true,
+          "actual": "0d8f5a6214632b39a850654882816d9ba9307959",
+          "expected": "0d8f5a6214632b39a850654882816d9ba9307959"
+        }
+      ],
+      "limits": "Public check after PR419, before SHT60 reconciliation. HTTP200 alone does not establish current deployment."
     }
   }
 }

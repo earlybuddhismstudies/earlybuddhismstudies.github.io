@@ -5,7 +5,7 @@
   "base": "52c6c44f62aee8dd1c8387b2c5cb9822d7203b1a",
   "method": "Read all twenty current chapter-specific audits. Preserve their original limitations and group repeated catalogue rows and edition gaps without counting them again as independent witnesses. Chapter 1 updated in same checkpoint. This is an open-lead index, not a claim that inaccessible material is lost or that all additional witnesses were discovered.",
   "catalogue_reference": "_householder/reviews/series-source-audit-20270102.json",
-  "flagged_catalogue_pairs": 26,
+  "flagged_catalogue_pairs": 25,
   "chapter_flags": [
     {
       "chapter": 1,
@@ -278,13 +278,14 @@
       "flags": {
         "remaining": [
           "Six Upāli other-locus links (three manuscripts/editions), SF260 printed critical apparatus pp144–158 (two links).",
-          "SHT60: earlier print SHT X3920 reviewed, SHT I769 separate transcription remains unchecked; manuscript join means not independent. Earlier EBS speech witness review _maintainers/reviews/speech-teaching-decision-extension-2026-12-28.json.",
+          "SHT60 nominated print loci now bounded by earlier EBS direct readings. Separate SHT I769 (joined X3920) Waldschmidt 1952 p48 transcription and apparatus, plate CLXV c–d and manuscript images remain open; see _maintainers/jhana/parallel-inventory-20261227/review-sht60-history-handoff-and-sf3-20270102.md.",
           "lzh-mu-kd15 catalogue UID no received Chinese edition identified (bibliographic control above); not claimed read.",
           "Tibetan D31/D337 and D1 ga independent edition/image checks; specific Toh31 translation genealogy to verify; no independent early Indic status inferred.",
           "No verified Gāndhārī counterpart established for the focal insight passage; G3dhp21 related Upaga verse checked previously in EBS speech witness audit, not a first-insight witness. Independent printed apparatus still open.",
           "Series-wide inventory, further parallel identifications and public verification remain open."
         ]
-      }
+      },
+      "superseded_in_this_checkpoint": true
     },
     {
       "chapter": 19,
@@ -391,7 +392,7 @@
         18
       ],
       "status": "bounded-digital/original-other-edition-open",
-      "scope": "Waldschmidt 1957d pp144–158 apparatus, earlier X3920 joined I769 (not independent), unknown received Chinese edition for lzh-mu-kd15, Peking and image checks; D31 translation genealogy."
+      "scope": "Waldschmidt 1957d pp144–158 apparatus, earlier X3920 joined I769 (not independent), unknown received Chinese edition for lzh-mu-kd15, Peking and image checks; D31 translation genealogy. SHT60 exact nominated entries all previously directly checked in print (V1332, V1714, VI1493); I769 additional leaf and separate CPS apparatus remain open, not a reason to flag the nominated group."
     },
     {
       "group": "Broader facsimile and independent critical apparatus checks",
@@ -762,5 +763,10 @@
       }
     ],
     "limits": "Exact source identities of VI1414 and VII1646 remain open; no new manuscript image or full apparatus. XI OCR download timed out after 3.7MB; only p453 of supplement identification list directly inspected. Earlier chapter 11 VI1414 printed check reused, not reread in this batch."
+  },
+  "sht60_handoff_checkpoint": {
+    "reference": "_maintainers/jhana/parallel-inventory-20261227/review-sht60-history-handoff-and-sf3-20270102.md",
+    "reference_blob": "54031a458051fb71e2da6e00557fbe717e583871",
+    "scope": "Reused direct visual print readings consolidated in _maintainers/jhana/parallel-inventory-20261227/review-sht60-history-handoff-and-sf3-20270102.md: frozen text_extra_info.json (58ab4e2851252b9e8737735a17ac16767942aac8) nominates SHT V1332+1476a pp226–227 and VI1493 p161 (same opening leaf, joined X3917 p217), and V1714 pp266–267 (four damaged earlier Upaga declaration lines, reverse separate unidentified text). None preserves the first insight formula. EĀ24.5's received connected passage already checked in chapter 18. I769 (X692, SHT I p334) joined X3920 pp218–219 is an additional biographical leaf, not a nominated SHT60 item; Waldschmidt 1952 p48 apparatus and plate CLXV c–d remain unconsulted. Earlier G3dhp21 related Upaga verse is not an insight witness. This bounds the catalogue relationship, not lost text, full apparatus or manuscript facsimiles."
   }
 }
