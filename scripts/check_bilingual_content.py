@@ -15,11 +15,13 @@ class ScopeParser(HTMLParser):
         self.scope = scope
         self.stack = []
         self.texts = set()
+        self.originals = set()
+        self.readable = set()
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         matched = tag == self.scope or (self.scope.startswith('.') and self.scope[1:] in attrs.get('class','').split()) or (self.scope.startswith('#') and attrs.get('id') == self.scope[1:])
         if tag not in {'meta','link','img','br','hr','input','source','area','base','col','embed','param','track','wbr'}:
-            self.stack.append((tag, matched, tag in {'script','style','svg'}))
+            self.stack.append((tag, matched, tag in {'script','style','svg'}, 'lang' in attrs and attrs['lang'] not in {'en','sv'}))
     def handle_endtag(self, tag):
         for i in range(len(self.stack)-1,-1,-1):
             if self.stack[i][0] == tag:
@@ -30,6 +32,25 @@ class ScopeParser(HTMLParser):
             val = normalize(data)
             if val:
                 self.texts.add(val)
+                (self.originals if any(s[3] for s in self.stack) else self.readable).add(val)
+
+def coverage_keys(local, scope):
+    """Count explicitly retained original-language nodes without adding unused runtime keys.
+
+    Other locale packs keep the existing inventory behavior. A retained original
+    must occur under a non-English/non-Swedish lang attribute and must not also
+    occur as a readable node, because the reader skips foreign-language ancestors.
+    """
+    keys = set(local['strings'])
+    preserved = local.get('preservedOriginals', [])
+    if not isinstance(preserved, list) or any(not isinstance(k, str) or not k.strip() for k in preserved):
+        raise ValueError('preservedOriginals must be a list of non-empty original text nodes')
+    retained = set(preserved)
+    if len(retained) != len(preserved) or retained & keys:
+        raise ValueError('preservedOriginals contains duplicate or translated keys')
+    if retained - (scope.originals - scope.readable):
+        raise ValueError('preservedOriginals contains a missing or reader-visible text node')
+    return keys | retained
 
 def voice_migration_issues(local):
     """Check all full utterances against their actual source version and block structure."""
@@ -68,7 +89,7 @@ def main():
             local = json.loads((ROOT/entry['sv'].lstrip('/')).read_text())
             scope = ScopeParser(local['scope'])
             scope.feed(content)
-            keys = set(local['strings'])
+            keys = coverage_keys(local, scope)
             missing = sorted(scope.texts-keys)
             retired = sorted(keys-scope.texts)
             if route == '/voices-of-awakening.html':
