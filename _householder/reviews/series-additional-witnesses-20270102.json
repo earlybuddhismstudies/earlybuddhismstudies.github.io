@@ -5,7 +5,7 @@
   "base": "52c6c44f62aee8dd1c8387b2c5cb9822d7203b1a",
   "method": "Read all twenty current chapter-specific audits. Preserve their original limitations and group repeated catalogue rows and edition gaps without counting them again as independent witnesses. Chapter 1 updated in same checkpoint. This is an open-lead index, not a claim that inaccessible material is lost or that all additional witnesses were discovered.",
   "catalogue_reference": "_householder/reviews/series-source-audit-20270102.json",
-  "flagged_catalogue_pairs": 22,
+  "flagged_catalogue_pairs": 20,
   "chapter_flags": [
     {
       "chapter": 1,
@@ -24,7 +24,7 @@
       "source": "_householder/reviews/02-source-audit-20270102.json",
       "read_base_blob": "7c38a7fd01e9abd819ac730303b9cd6dcb6f48ed",
       "flags": {
-        "remaining": "SF23 carried over; Upāli SF109/281/97, MN12 SF142/60/96, independent print comparison for SF244/262 composite, Derge and Peking focal print comparison completed; wider diplomatic collation remains open. No identified whole Gāndhārī counterpart in consulted EBS search (not evidence of absence). All 11 inherited chapter 2 pairs directly reaudited."
+        "remaining": "SF23 carried over; Upāli SF109/281/97, MN12 SF142/60 and separate SF96 1910 print, independent print comparison for SF244/262 composite, Derge and Peking focal print comparison completed; wider diplomatic collation remains open. No identified whole Gāndhārī counterpart in consulted EBS search (not evidence of absence). All 11 inherited chapter 2 pairs directly reaudited."
       },
       "superseded_in_this_checkpoint": true
     },
@@ -337,7 +337,7 @@
         2
       ],
       "status": "original-editions-or-apparatus-unretrieved",
-      "scope": "SF142 Sander 1987 pp181–182,185–192; SF60 Hartmann 1991 pp237–241; SF91 original print directly checked; SF96 still open, different leaf of same Dunhuang MS3510. GRETIL composite read, independent Waldschmidt printed editions open."
+      "scope": "SF142 Sander 1987 pp181–182,185–192; SF60 Hartmann 1991 pp237–241; SF91 original print directly checked; SF96 exact folio directly read in Chung 2009 pp6–7; separate Lévi 1910 print and physical manuscript remain uninspected, different leaf of same Dunhuang MS3510. GRETIL composite read, independent Waldschmidt printed editions open."
     },
     {
       "group": "Tibetan Upāli, MN136, MN64 and MN44 Peking / images",
@@ -1014,5 +1014,10 @@
     "reference": "_householder/reviews/sf91-poussin-1911-print-20270102.json",
     "scope": "Direct visual reading of La Vallée Poussin 1911, printed pp1063–1064 (Wikimedia/HathiTrust scan images 1152–1153). Ch.VII 001 D, paper folio; opening already broken. P1063 end power1 possibility, power2 kamma past/future/present with conditions and result. P1064 power3 dhyāna/vimokṣa/samādhi/samāpatti with saṃkleśa/vyavadāna/vyavasthāna/viśuddhi, 4 faculties, 5 dispositions, 6 elements, 7 begins sarvatragāminīṃ pratipadam, ends prajānā[ti. Distinct from MN12 §§10–16 order (1,2,7,6,5,4,3 when mapped to Pāli order) and T757 T XVII592c02–593a14. Neither a full powers list, destination enumeration, nor meditation instruction. Editor uses abbreviation pūrvavat and yāvad; damaged text/restoration not new evidence. Adjacent plate captions other manuscripts, not Ch.VII001D. SF96 other leaf same codex, still open. See _householder/reviews/sf91-poussin-1911-print-20270102.json.",
     "remaining_flagged_pairs": 22
+  },
+  "sf96_alternate_print_checkpoint": {
+    "reference": "_householder/reviews/sf96-chung-2009-exact-folio-20270102.json",
+    "scope": "The exact P.Skt. Rouge 14.7 fol.(119) recto 1–6, verso 1–2 is directly examined in Chung 2009, printed pp.6–7 (same checksum as earlier EBS review). P6 R1 ends negative conduct case with narakeṣūpapadyante, then begins positive case. P7 R1 bodily conduct fragment with lacuna; R2 not maligning noble ones and right view; R3 body breaking up, good destination, heaven and devas; R4 divine-eye formula abbreviated pūrvavat and ninth-power number partly restored. R5 ending āsravas, non-influxed mind-release (damaged c. t.) and wisdom-release here and now; R6 ended birth partly restored, holy life lived and tasks accomplished, truncated final phrase. V1 broken closing power formula; V2 rejoicing and explicit Daśabalasūtra colophon. P6 adjoining fol.(118) r1 ends power7, r2–v2 recollection as power8, v3–6 starts power9 (bad conduct and bad view); not part of SF96 itself. Compare pinned MN12 §§17–19 (same order; §19 does not contain the ended-birth formula) and T757 T XVII593a15–b12 (divine eye eighth, recollection ninth, ending influxes tenth; no corresponding ended-birth declaration). Neither new gati enumeration nor new doctrinal attainment for Kumuda. The 1910 Lévi edition remains uninspected: correct Google Books volume _tk4AAAAIAAJ TOC confirms p433, actual p443/444 image requests returned 626-byte unavailable placeholders, PDF 429 and OCR text 403; IA query returned no identified 1910 volume, Gallica Rouge collection btv1b6000206v manifest 403 (catalogue/collection only). This is one exact folio in the modern direct printed critical edition, not a reading of Lévi's edition nor manuscript images. Both catalogue relations bounded as witness review; separate original 1910 edition obligation explicitly remains. SF91 separate leaf of same manuscript.",
+    "remaining_flagged_pairs": 20
   }
 }
