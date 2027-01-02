@@ -4836,6 +4836,45 @@
       "href": "/texts/anguttara-studies.html#an5-209-210",
       "definitions": "/texts/anguttara-studies.html#an5-209-210",
       "studyKind": "context"
+    },
+    {
+      "id": "an5-213-heedfulness",
+      "term": "Appamāda",
+      "label": "Heedfulness and ethical effects",
+      "labelSv": "Vaksamhet och etiska följder",
+      "definition": "AN 5.213 links ethical conduct with heedfulness for wealth; SF 245 headings explicitly concern heedfulness and heedlessness.",
+      "definitionSv": "AN 5.213 förbinder etisk vandel med vaksamhet för rikedom; SF 245:s rubriker gäller uttryckligen vaksamhet och försumlighet.",
+      "definitionRefs": "AN 5.213:1.3, 6.3; SF 245 Wal 4.6–17",
+      "definitionSource": "https://suttacentral.net/an5.213/pli/ms",
+      "href": "/texts/anguttara-studies.html#an5-213",
+      "definitions": "/texts/anguttara-studies.html#an5-213",
+      "studyKind": "context"
+    },
+    {
+      "id": "an5-216-patience",
+      "term": "Khanti",
+      "label": "Patience",
+      "labelSv": "Tålamod",
+      "definition": "Patient conduct is associated with non-cruelty and non-regret; impatience with harshness and later regret in Chinese witnesses.",
+      "definitionSv": "Tålmodigt handlande förknippas med frånvaro av grymhet och ånger; otålighet med hårdhet och senare ånger i kinesiska vittnen.",
+      "definitionRefs": "AN 5.216:1.3, 2.3; EĀ(-2) 25; T1428 XXII 1005b28–c02",
+      "definitionSource": "https://suttacentral.net/an5.216/pli/ms",
+      "href": "/texts/anguttara-studies.html#an5-214-216",
+      "definitions": "/texts/anguttara-studies.html#an5-214-216",
+      "studyKind": "context"
+    },
+    {
+      "id": "an5-218-inspiring-conduct",
+      "term": "Pāsādika",
+      "label": "Confidence-inspiring conduct",
+      "labelSv": "Förtroendeingivande handlande",
+      "definition": "Conduct fulfils the instruction and inspires others, and later generations imitate it; one's mind gains confidence.",
+      "definitionSv": "Handlande uppfyller undervisningen och väcker förtroende hos andra; senare generationer efterliknar det och det egna sinnet får förtroende.",
+      "definitionRefs": "AN 5.218:1.3, 2.3",
+      "definitionSource": "https://suttacentral.net/an5.218/pli/ms",
+      "href": "/texts/anguttara-studies.html#an5-217-218",
+      "definitions": "/texts/anguttara-studies.html#an5-217-218",
+      "studyKind": "context"
     }
   ],
   "edges": [
@@ -39627,6 +39666,87 @@
           "href": "https://suttacentral.net/an5.210/pli/ms"
         }
       }
+    },
+    {
+      "id": "an5-213-virtue-heedfulness",
+      "from": "sila",
+      "to": "an5-213-heedfulness",
+      "type": "support",
+      "statement": "The ethical list connects ethical accomplishment with heedfulness.",
+      "statementSv": "Den etiska listan förbinder fullgod etisk vandel med vaksamhet.",
+      "limit": "Not a lexical identity or guarantee of prosperity.",
+      "limitSv": "Inte begreppslig identitet eller garanti om välstånd.",
+      "sources": [
+        "an5-213-sila-appamada",
+        "sf245-heedfulness"
+      ],
+      "references": {
+        "an5-213-sila-appamada": {
+          "label": "AN 5.213:1.3, 6.3; DN16:1.23–24; DĀ2 T I 12b16–24",
+          "href": "https://suttacentral.net/an5.213/pli/ms"
+        },
+        "sf245-heedfulness": {
+          "label": "SF 245 Wal 4.6–17",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf245.html#wal4.6"
+        }
+      }
+    },
+    {
+      "id": "sf245-heedfulness-regret",
+      "from": "an5-213-heedfulness",
+      "to": "avippatisara",
+      "type": "support",
+      "statement": "The Sanskrit list associates heedfulness with non-regret at death.",
+      "statementSv": "Sanskritlistan förknippar vaksamhet med frånvaro av ånger vid döden.",
+      "limit": "Pāli AN 5.213 instead speaks of non-confusion at death; do not harmonize.",
+      "limitSv": "Pāli AN 5.213 talar i stället om frånvaro av förvirring vid döden; harmonisera inte.",
+      "sources": [
+        "sf245-heedfulness"
+      ],
+      "references": {
+        "sf245-heedfulness": {
+          "label": "SF 245 Wal 4.6–17",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf245.html#wal4.6"
+        }
+      }
+    },
+    {
+      "id": "an5-216-khanti-avippatisara",
+      "from": "an5-216-patience",
+      "to": "avippatisara",
+      "type": "support",
+      "statement": "Patience is given as a condition associated with non-regret; impatience with later regret.",
+      "statementSv": "Tålamod anges som en betingelse förknippad med frånvaro av ånger; otålighet med senare ånger.",
+      "limit": "Not the only condition or a prescribed suppression of appropriate remorse.",
+      "limitSv": "Inte den enda betingelsen eller ett krav på undanträngning av befogad ånger.",
+      "sources": [
+        "an5-216-patience-regret"
+      ],
+      "references": {
+        "an5-216-patience-regret": {
+          "label": "AN 5.216:1.3, 2.3; EĀ(-2)25 T II 879b26–30; T1428 XXII 1005b28–c02",
+          "href": "https://suttacentral.net/an5.216/pli/ms"
+        }
+      }
+    },
+    {
+      "id": "an5-218-conduct-confidence",
+      "from": "an5-218-inspiring-conduct",
+      "to": "saddha",
+      "type": "support",
+      "statement": "Inspiring conduct can strengthen confidence of others and of one's own mind.",
+      "statementSv": "Förtroendeingivande handlande kan stärka andras och det egna sinnets förtroende.",
+      "limit": "Pasāda here is not an attainment test or identical to all uses of saddhā.",
+      "limitSv": "Pasāda här är inget uppnåendetest eller identiskt med alla användningar av saddhā.",
+      "sources": [
+        "an5-218-conduct-example"
+      ],
+      "references": {
+        "an5-218-conduct-example": {
+          "label": "AN 5.218:1.3, 2.3",
+          "href": "https://suttacentral.net/an5.218/pli/ms"
+        }
+      }
     }
   ],
   "sources": [
@@ -43202,6 +43322,46 @@
       "noteSv": "Delvis bevarad erinran om sinnlighet, utebliven böjelse, sena/eld-bild och förkortade kontraster; redaktionella kompletteringar förhindrar självständig fullständig rekonstruktion.",
       "study": "/texts/anguttara-studies.html#an5-200",
       "comparison": "/texts/anguttara-studies.html#an5-200"
+    },
+    {
+      "id": "an5-213-sila-appamada",
+      "label": "AN 5.213 · Ethical conduct and heedfulness",
+      "ref": "AN 5.213:1.3, 6.3; DN16:1.23–24; DĀ2 T I 12b16–24",
+      "original": "https://suttacentral.net/an5.213/pli/ms",
+      "note": "The Pāli list expressly connects ethical conduct and heedfulness for wealth; DĀ2 has a differently formulated list.",
+      "noteSv": "Pālilistan förbinder uttryckligen etisk vandel och vaksamhet för rikedom; DĀ2 har en annorlunda formulerad lista.",
+      "study": "/texts/anguttara-studies.html#an5-213",
+      "comparison": "/texts/anguttara-studies.html#an5-213"
+    },
+    {
+      "id": "sf245-heedfulness",
+      "label": "SF 245 · Heedfulness and regret",
+      "ref": "SF 245 Wal 4.6–17",
+      "original": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf245.html#wal4.6",
+      "note": "Heedfulness/heedlessness headings, regret/non-regret at death; some supplied portions explicitly marked; no manuscript autopsy.",
+      "noteSv": "Rubrikerna vaksamhet/försumlighet, ånger/frånvaro av ånger vid döden; vissa uttryckligen markerade kompletteringar; inga manuskriptbilder granskade.",
+      "study": "/texts/anguttara-studies.html#an5-213",
+      "comparison": "/texts/anguttara-studies.html#an5-213"
+    },
+    {
+      "id": "an5-216-patience-regret",
+      "label": "AN 5.216 · Patience and non-regret",
+      "ref": "AN 5.216:1.3, 2.3; EĀ(-2)25 T II 879b26–30; T1428 XXII 1005b28–c02",
+      "original": "https://suttacentral.net/an5.216/pli/ms",
+      "note": "Patience linked with non-regret; Chinese versions retain later regret and hostile behaviour, not identical lists.",
+      "noteSv": "Tålamod förbundet med frånvaro av ånger; kinesiska versioner bevarar senare ånger och fientligt handlande, inte identiska listor.",
+      "study": "/texts/anguttara-studies.html#an5-214-216",
+      "comparison": "/texts/anguttara-studies.html#an5-214-216"
+    },
+    {
+      "id": "an5-218-conduct-example",
+      "label": "AN 5.218 · Inspiring conduct and example",
+      "ref": "AN 5.218:1.3, 2.3",
+      "original": "https://suttacentral.net/an5.218/pli/ms",
+      "note": "Conduct, fulfilment of instruction, confidence of own mind and others, future imitation.",
+      "noteSv": "Handlande, uppfyllelse av undervisningen, det egna sinnets och andras förtroende, senare efterliknande.",
+      "study": "/texts/anguttara-studies.html#an5-217-218",
+      "comparison": "/texts/anguttara-studies.html#an5-217-218"
     }
   ],
   "routes": [

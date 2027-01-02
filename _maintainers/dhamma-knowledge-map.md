@@ -290,3 +290,11 @@ G17 original owner SN56.7/SĀ409–410, SN56.8/SĀ408, SN56.10/SĀ411, SN56.41/S
 
 ### Integrated-path #90 checkpoint 44 — Tibetan impermanence and learning
 IP-139 D4060 shi22a5–23a3 partial quotation matches SĀ270 eight ordered similes/six abandoned items; SN22.102 different lists; quotation does not preserve closing aggregate contemplation instructions. IP-140 D318/T97/T98 learning toward confidence, joy, collectedness and removal of doubt; D4060 paired list excerpt omits sequel; later efforts/conduct/questions distinguish from passive acceptance. Contextual functional links, not identity or new universal sequence. Owner ethical-purification review; no graph-edge or grade promotion.
+
+
+### Integrated-path #90 checkpoint 47 — Arthavistara differentiated cultivation
+IP-141 owner D318/T97/T98 and bounded Or.15003/323, Or.15007/71, Hoernle 172/172a. T97 lists breathing, unattractiveness, four establishments and four truths together; other versions differ. Ethical recollection/gladness/collectedness and ten non-trainee factors connected, not AN10.2 fixed timetable. Or.15007/71 partial, no full sequence. Relations functional support/differentiation, neither identity nor avoidance of deliberate cultivation. Exact remaining edition inventory pending owner; no graph-edge or grade promotion.
+
+
+### Integrated-path #90 checkpoint 48 — further bounded Arthavistara Sanskrit evidence
+IP-142 four indexed printed-transcription readings Or.15007/211,334,540,570 (BLSF III.1 pp63,98,141,149–150), no PDF/facsimile access. Partial learning, cultivation, happiness, thorn, mortality and renewed existence; adjacent Daśottara/Saṅgītisūtra portions not AvDh. No complete reconstructed sequence, new graph edge, or grade. Remaining 21 owner leads open.

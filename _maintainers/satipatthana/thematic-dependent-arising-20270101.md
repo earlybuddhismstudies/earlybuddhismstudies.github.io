@@ -179,3 +179,11 @@ G17 direct owner SN56.7/SĀ409–410 and SN56.10/SĀ411 show redirection of thou
 
 ### #90 cross-study checkpoint 44
 IP-139: D4060 shi22a5–23a3 partial Tibetan quotation correlates strongly with SĀ270 six abandoned items and eight similes in order; SN22.102 has different lists. Full Pāli/Chinese concluding practice aggregate arising/disappearance or impermanence IP-31 not preserved in Tibetan quotation. Supports conditional contemplation and relinquishment; no unique twelve-link or satipaṭṭhāna identity. IP-140 Arthavistara listening toward confidence, joy, collectedness and ending doubt in D318/T97/T98, not D4060 excerpt sequel; other training context not labelled satipaṭṭhāna. Source owner retains exact edition gaps.
+
+
+### #90 cross-study checkpoint 47
+IP-141 owner D318 sa192b1–193a6/T97 921b13–c14/T98 924b1–27 and bounded Sanskrit Or.15007/71 pp32–33. T97 explicitly groups breathing, unattractiveness, four satipaṭṭhāna and four truths; D318 and T98 lists differ. Partly restored Sanskrit establishment expression is not full list. Supports deliberate cultivation in ethical/reflective context, counterevidence to exclusive identity and rejection of mental regulation. Owner retains other fragments and edition leads; no new exclusive definition.
+
+
+### #90 cross-study checkpoint 48
+IP-142 four further BLSF III.1 fragments bounded via indexed edition transcription; no additional complete satipaṭṭhāna list or definition, no new grade. Adjacent Daśottara/Saṅgītisūtra portions not AvDh; further exact edition access open.
