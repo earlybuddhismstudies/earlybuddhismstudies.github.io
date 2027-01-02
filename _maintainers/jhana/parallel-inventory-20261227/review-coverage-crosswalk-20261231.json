@@ -73,13 +73,13 @@
   ],
   "summary": {
     "frozen_pairs": 1219,
-    "indexed_pairs": 1195,
-    "unmapped_pairs": 24,
+    "indexed_pairs": 1197,
+    "unmapped_pairs": 22,
     "base_groups_with_index_records": 218,
-    "base_groups_all_pairs_mapped": 206,
+    "base_groups_all_pairs_mapped": 207,
     "base_groups_unmapped_entirely": 3,
     "routing_classes": {
-      "review-record": 753,
+      "review-record": 755,
       "related-or-bounded-record": 333,
       "unresolved-or-locator-only": 75,
       "mixed-review-and-gap-records": 29,
@@ -456,6 +456,11 @@
       "blob": "4dae64c644be52027644de5863338586e53189ce",
       "base_revision": "e1f3ae4b4c50fcc69ef8ce201c7e814c6119f372",
       "scope": "8 frozen relations: one direct Tibetan/Pāli focal review, seven bounded Vinaya or later textual carrier comparisons; exact locations and historical limits."
+    },
+    "review-mn59-sht12-sht79-reuse-20270102.md": {
+      "blob": "9ec3801f0687e36c9791fdef42650bd9bf59f292",
+      "base_revision": "fd98dfa2732f2e35ca4c886f3904424751322f3e",
+      "scope": "Direct MN59 Pāli text and reuse of earlier bounded original-language SHT edition records; no fresh Sanskrit collation."
     }
   },
   "review_references": [
@@ -7077,6 +7082,20 @@
       "status": "MN77:22.1–18 eight liberations (not the same as the four jhānas at :25–28). Sarvāstivāda Abhidharma Saṅgītiparyāya/T1536 T XXVI443a26–445b13 received passage directly checked: opening eightfold definition at 443a26–b05 corresponds to MN77:22.1–17; followed by expanded analytic and technical descriptions (e.g. 443b26–444a07 colour-sign training with one-pointed attention, 444a19–21 fixing attention on infinite space, 445a22 onward temporariness of cessation of perception and feeling). Later Abhidharma carrier is examined only for textual history/strata, not a primary EBT explanation of early teaching. Neither technical expansions nor later classifications can be retrojected into MN77. Catalogued full correlation only at MN77:22.1, not full discourse or fourfold jhāna parallel.",
       "kind": "related-or-bounded-record",
       "notes": "Direct focal original reading with scope, carrier or contextual comparison explicitly bounded."
+    },
+    {
+      "source": "review-mn59-sht12-sht79-reuse-20270102.md",
+      "locator": "L6",
+      "kind": "review-record",
+      "status": "bounded-original-language-edition-review-reused-with-direct-base-comparison",
+      "notes": "Earlier direct SHT edition review under SN 36.19; MN59 Pāli separately read; no continuous reconstruction."
+    },
+    {
+      "source": "review-mn59-sht12-sht79-reuse-20270102.md",
+      "locator": "L7",
+      "kind": "review-record",
+      "status": "bounded-original-language-edition-review-reused-with-direct-base-comparison",
+      "notes": "Earlier direct SHT edition review under SN 36.19; MN59 Pāli separately read; no continuous reconstruction."
     }
   ],
   "pairs": [
@@ -21570,6 +21589,30 @@
       "refs": [
         980
       ]
+    },
+    {
+      "base": "mn59",
+      "witness": "sht-sutta12",
+      "inventory": [
+        "parallel-08.json",
+        21
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        981
+      ]
+    },
+    {
+      "base": "mn59",
+      "witness": "sht-sutta79",
+      "inventory": [
+        "parallel-08.json",
+        22
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        982
+      ]
     }
   ],
   "base_routing": [
@@ -22465,8 +22508,8 @@
     {
       "base": "mn59",
       "total": 3,
-      "matched": 1,
-      "review": 1,
+      "matched": 3,
+      "review": 3,
       "gap": 0
     },
     {
