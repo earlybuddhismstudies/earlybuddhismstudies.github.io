@@ -246,3 +246,7 @@ DN16:2.2–3/SN56.21/Kd6:29.2 and DN16:4.2–3/AN4.1 use related long-wandering/
 
 ### Integrated-path #90 checkpoint 30 — restraint, four endeavours and cowherd
 AN4.14:1–4 identifies guarding, abandoning, cultivation of awakening factors and keeping favourable concentration themes; SĀ879 makes the first task the four standard right efforts and cultivation the four fields with alternatives; EĀ²11 cultivation of awakening factors. MN33:17–27/T123 T II546b–547a distinguish eightfold route and four-field pasture; T123 additionally four truths as crossing. Relation: practical coordination, not interchangeable list names or invariant order. SN35.127:1–5 lay application; SN35.240:2 turtle. See IP-107–109.
+
+
+### Integrated-path #90 checkpoint 31 — path formulations and ordinary-life guarding
+SN45.8:3,8–10 distinguishes truth knowledge, four efforts, four fields and four jhānas; SĀ784 T II203a defines remembering and stable collectedness; T112 T II505b09–10 links effort/mindfulness to 37 qualities; SĀ785 T II203a20–204a15 associates all eight noble factors with contemplation of truths. SĀ1165 T II311b16–22 king's unguarded solitude versus guarded palace; SĀ1167 T II311c10–26 turtle. SF69 Hoernle1916 pp5–8 monastic regulations, related kinship perception/guarding, OCR-level reading only. Functional inclusion, relation and contrast rather than equivalence. IP-110–112.
