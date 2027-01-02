@@ -114,3 +114,7 @@ Founder request, 28 December 2026. Extend **Early Buddhist Texts** with a chrono
 ## 2 January 2027 — Peking Uttaragrantha edition control
 
 [uddana-uttaragrantha-peking-20270102.json](uddana-uttaragrantha-peking-20270102.json) pins rKTs Q1036/Q1037 volumes 105–106, catalogue, OCR, image maps, 13 retrieved scans and 11 selected-clause image inspections. Four paired controls corroborate the short/long Derge differences and agreement; OCR errors and edition dependence explicitly distinguished. Replay: python3 scripts/check-uddana-uttaragrantha-peking.py --source-dir /path/to/sources --images (omit --images if scans unavailable). Full diplomatic and cross-language collation still open.
+
+## 2 January 2027 — Peking mnemonic locator and image corrections
+
+[uddana-uttaragrantha-peking-alignment-20270102.json](uddana-uttaragrantha-peking-alignment-20270102.json) records 193 candidate locations, 40 retrieved scans and 15 targeted marker/cue controls. Candidates are not confirmed textual parallels; especially inspect the recovered short #70 and long #60/#62/#63/#74. Reproduce locator (not image review) with scripts/uddana-q-locator-first.py and scripts/uddana-q-locator-second.py, each taking the pinned D register, Q105 OCR and same scratch output directory as arguments.
