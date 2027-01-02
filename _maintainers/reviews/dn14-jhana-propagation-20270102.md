@@ -1,0 +1,16 @@
+# DN14 — bounded lexical and posture propagation, 2027-01-02
+
+**Propagation pass; no final DN14 research or release approval.** Reuse the primary material reviewed and recorded in #212, #229, #241: `_page_requests/dn14/nonsht-apparatus-followup.md`, `edition-and-catalogue-access-review.md`, and `_maintainers/reviews/dn14-draft-followup-20270102.md`. No new independent manuscript inspection claimed. The exact source review confirms DN14:2.2.12 and 2.3.15 (pajjhāyati), Fukita 2003 p99 MS205.x and 217.v (karuṇāni dhyāti; compare 217.w), DĀ1 T I6c02 (the father), and p125 MS160.1–3 / 108.3–6 (seated resolve). The two ageing fragment groups are in the same Recension I. The original catalogue 59-row subset is not the expanded 80 UID / 223 directed relation inventory. Preserve the earlier version and limitations. The physical SHT/Pelliot distinction and T3 explicit collectedness are positive counterevidence to a claim that intentional seated cultivation is excluded.
+
+## Target dispositions in this batch
+
+| Target | Action |
+|---|---|
+| `study/jhana/index.html#jh-dn14-20270102` | Add `jh-dn14-sorrowful-dhyati-20270102` and `jh-dn14-seated-resolve-20270102`; retain distinct `jh-sf36-causal-inquiry-20261229` and positive MĀ204 counterevidence. |
+| `ethical-purification-to-jhana-research.html#epj-dn14-20270102` | Label 59-row register as earlier subset and 80/223 as expanded bounded directed inventory, not independent surviving texts; add `epj-dn14-lexical-and-posture-20270102` with exact sources and qualifications. |
+| `ethical-purification-to-jhana.html#epj-dn14-reader-20270102` | Add concise reader explanation `epj-dn14-reflection-and-seated-practice-20270102`; link to precise research anchor. |
+| `_page_requests/from-contemplation-to-meditation-technique/wise-attention-as-inquiry.fragment#dn14-inquiry-20270102` | Add `dn14-inquiry-lexical-and-posture-20270102` and exact original links as reused reviewed evidence; the target is unpublished, not a missing or newly created public page. |
+
+All new text nodes in this pass have matching Swedish strings; changed node counts 8 + 9 (one replaced old node) + 3 + 7 = 27. Deterministic scope parser comparison, exact IDs, non-removal of existing IDs and anchor guard pass; existing untranslated material is not altered or claimed complete. Locale changes are restricted to changed prose and labels; direct passage text not modified. Rebased concurrent updates to the Jhāna page, research page and draft Swedish locale on main 82026b05e41f4349864239da0cb89d98d43b80d4; checked all nine base blob identities at this snapshot and reran all 27 changed-node tests. The research-memory runs for 525715ad7 and 09b54c9 were queued at check; no matching successful propagation artifact available in this pass. Earlier issue #128 remains open; do not generate or append malformed replacement events. This records targeted dispositions, not a graph-wide closure. Prior eight pairs of live changes verified in #229; current new pages require live content-marker verification after merge. 
+   
+Pending: further primary-edition/plate and related-anchor gaps, new causal turning-back qualification if relevant to dependent arising/One Path, maternal wording and collection-path dependencies, and a matching full propagation artifact. DN14 remains a draft.
