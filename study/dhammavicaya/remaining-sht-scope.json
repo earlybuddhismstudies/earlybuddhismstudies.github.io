@@ -929,7 +929,7 @@
       "id": "1414",
       "locus": "catalogue undetermined; compare MPS 27.9, 30.8, 32.10 in editorial note",
       "status": "uncertain-assignment-not-target-established",
-      "note": "The footnote concerns lying on right side, not a factor. No confirmed Saṅg target reading in OCR.",
+      "note": "The footnote concerns lying on right side, not a factor. No confirmed Saṅg target reading in OCR. Direct visual printed-edition check of both pages now verifies the note, A/B 1–5, and the explicit unidentified status. No six-recollection or seven-factor locus survives. Printed evidence bounded for the Householder focal chapter; fragment identity remains uncertain.",
       "pages": [
         {
           "volume": 6,
@@ -944,7 +944,23 @@
           "url": "https://content.staatsbibliothek-berlin.de/dc/1879631806-0146/canvas"
         }
       ],
-      "evidence_level": "official catalogue text and available edition transcription through ALTO OCR; catalogue alignment is not diplomatic collation"
+      "evidence_level": "Direct visual reading of official scanned printed edition pp127–128, not manuscript image; assignment still uncertain.",
+      "direct_print_review": {
+        "edition": "SHT VI 1414 (preliminary no. X 349), printed pp127–128; transcription A/B 1–5, footnotes 1–2",
+        "source": [
+          {
+            "url": "https://content.staatsbibliothek-berlin.de/dc/1879631806-0145/full/full/0/default.jpg",
+            "sha256": "e769b8a64069c13b4968891a4fb348450b91356fba81940061144b918e91d19a"
+          },
+          {
+            "url": "https://content.staatsbibliothek-berlin.de/dc/1879631806-0146/full/full/0/default.jpg",
+            "sha256": "c02e9b19a9ac77a3cf263df6d59776c07804addca2f9b9968dcbe2d08c7bb677"
+          }
+        ],
+        "scope": "Scanned printed edition directly visually read, not manuscript photograph. Catalogue labels text undetermined, source provenance not determined. A1–4 fragmentary monastic setting, A5 partial first watch of night. B1 partial departure from Teacher, B2 monks and Dharma talk, B3 partial name Śāriputra, B4 side wording. Note2 supplies/corrects right-side lying formula with MPS 27.9,30.8,32.10; supplied parts are not preserved. No six-recollection list or confirmed Saṅgīti assignment. This bounds the surviving text, not its identity, and does not infer a complete missing text.",
+        "other_access": "SHT VII1646A pp60–61 official images: curl first timed out, retry returned HTTP429; no direct image read. SHT I769 CPS 1952 p48 still not retrieved: SBB scan 1879627078-0134 is SHT I catalogue p48 entries85–86, not the CPS publication; no substitute claimed.",
+        "status": "1414 printed locus now directly bounded, identity remains uncertain; 32 flagged catalogue pairs retained pending classification and independent open material."
+      }
     },
     {
       "group": "sht-sutta10",
@@ -1171,7 +1187,7 @@
       "id": "1646A",
       "locus": "initially unidentified; fragment A five hindrances",
       "status": "uncertain-assignment-not-target-established",
-      "note": "Printed A specifically pairs sloth/torpor and restlessness; no identified seven-factor name. Catalogue direct assignment to Daśo not independently resolved in available edition.",
+      "note": "Printed A specifically pairs sloth/torpor and restlessness; no identified seven-factor name. Catalogue direct assignment to Daśo not independently resolved in available edition. Printed evidence bounded for the Householder focal chapter; fragment identity remains uncertain. SHT VII 1646 (K1710, T III MQR), Qizil Red Dome room, paper left-half fragment 3.7 × 6.6 cm, two lines each side, Northern Turkestan Brāhmī a. Direct visual print review p60 (SBB scan74) and adjacent p61 (scan75 confirms new entries, not continuation). A1 ya styānaṃ tad=api nivaraṇaṃ yad=api middhaṃ ///; A2 tatra yad=auddhat[yaṃ] (ta)d=api nivara[ṇa]ṃ ya[d=a]pi kau ///; n2 supplies kaukṛtyaṃ. B y–z damaged, n3 likely different scribe; catalogue Noch nicht bestimmt, no six-recollection or seven-factor list. Direct original SF107 Mit10.4.5–6 and 10.4.7–8 parallels formula (some supplied letters); SN46.52:9.6–9 and SĀ713 TII191b16–18 also split sloth/torpor and restlessness/remorse. Shared formula, not secure Daśottara identity. Prior Threefold directly checked print in _maintainers/reviews/threefold-witnesses-20261228.md, so new direct rereading confirms, not first EBS print review. SHT XI p453 list of later identified earlier volumes from XI supplements does not enumerate either VII1646 or VI1414; not a global index of all corrections. Focal non-attestation in surviving print only, identity and manuscript photographs remain open separately.",
       "pages": [
         {
           "volume": 7,
@@ -1186,7 +1202,47 @@
           "url": "https://content.staatsbibliothek-berlin.de/dc/187953066X-0075/canvas"
         }
       ],
-      "evidence_level": "official catalogue text and available edition transcription through ALTO OCR; catalogue alignment is not diplomatic collation"
+      "evidence_level": "Direct visual reading of official scanned printed edition p60 (p61 adjacent), original-language comparison; not manuscript image; assignment uncertain.",
+      "direct_print_review": {
+        "source": "SHT VII 1646A, p. 60 (B side also printed); SHT XI p453",
+        "access": "Direct visual original-language printed transcription, not manuscript photograph. SBB alternate DMS images.",
+        "images": [
+          {
+            "page": "VII p60",
+            "url": "https://content.staatsbibliothek-berlin.de/dms/PPN187953066X/1500/0/00000074.jpg",
+            "sha256": "677370a58d3934124921cb3d5c4a518d70d809e242e17bbd09a21dd0f4c3b573"
+          },
+          {
+            "page": "VII p61",
+            "url": "https://content.staatsbibliothek-berlin.de/dms/PPN187953066X/1500/0/00000075.jpg",
+            "sha256": "f8d1611a9ee0b53ff9f9a1f2376414879b283046c191c0fe66ee773c9b338f9a"
+          },
+          {
+            "page": "XI p453",
+            "url": "https://content.staatsbibliothek-berlin.de/dms/PPN1879428830/1500/0/00000469.jpg",
+            "sha256": "f50bea8c7b02018b874aafa9c07d9626fbe48e2c34f8e7c7496fb427fd7f8eca"
+          }
+        ],
+        "findings": "SHT VII 1646 (K1710, T III MQR), Qizil Red Dome room, paper left-half fragment 3.7 × 6.6 cm, two lines each side, Northern Turkestan Brāhmī a. Direct visual print review p60 (SBB scan74) and adjacent p61 (scan75 confirms new entries, not continuation). A1 ya styānaṃ tad=api nivaraṇaṃ yad=api middhaṃ ///; A2 tatra yad=auddhat[yaṃ] (ta)d=api nivara[ṇa]ṃ ya[d=a]pi kau ///; n2 supplies kaukṛtyaṃ. B y–z damaged, n3 likely different scribe; catalogue Noch nicht bestimmt, no six-recollection or seven-factor list. Direct original SF107 Mit10.4.5–6 and 10.4.7–8 parallels formula (some supplied letters); SN46.52:9.6–9 and SĀ713 TII191b16–18 also split sloth/torpor and restlessness/remorse. Shared formula, not secure Daśottara identity. Prior Threefold directly checked print in _maintainers/reviews/threefold-witnesses-20261228.md, so new direct rereading confirms, not first EBS print review. SHT XI p453 list of later identified earlier volumes from XI supplements does not enumerate either VII1646 or VI1414; not a global index of all corrections. Focal non-attestation in surviving print only, identity and manuscript photographs remain open separately.",
+        "other_sources": [
+          {
+            "source": "SF107 Mit10.4.5–8",
+            "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+            "blob": "88e612b2a558b6a7eaf1bc259ef117c136133e2c"
+          },
+          {
+            "source": "SN46.52:9.6–9",
+            "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+            "blob": "8a7abde626ffb31552a97941d7294edd3188bcd3"
+          },
+          {
+            "source": "SĀ713 TII191b16–18",
+            "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+            "blob": "14128a3fa2e673d491ecad522c0027fd7b5c38a1"
+          }
+        ],
+        "limits": "Exact source identities of VI1414 and VII1646 remain open; no new manuscript image or full apparatus. XI OCR download timed out after 3.7MB; only p453 of supplement identification list directly inspected. Earlier chapter 11 VI1414 printed check reused, not reread in this batch."
+      }
     },
     {
       "group": "sht-sutta22",

@@ -1,0 +1,284 @@
+{
+  "date": "2027-01-02",
+  "status": "direct whole received eighth and ninth children in D/C; bounded controls in five other major lineages; Sanskrit summary only; Peking and manuscript surfaces open",
+  "prior": "_collections/uddana-ksudrakavastu-second-door-seventh-group-20270102.json",
+  "ebs_first": {
+    "consulted": [
+      "_collections/README.md",
+      "_collections/uddana-ksudrakavastu-second-door-seventh-group-20270102.json",
+      "_collections/manifest.json",
+      "themes/vinaya/content/training-and-jhana.html",
+      "themes/vinaya/content/community-and-seclusion.html",
+      "_going-forth/content/19-evidence.fragment"
+    ],
+    "gap": "No whole D/C eighth–ninth child source crosswalk in the prior register. Reused the pinned electronic primary texts and comparator editions already retrieved in preceding research; no new external search. No newly accessed independent Peking or Sanskrit manuscript image."
+  },
+  "scope": {
+    "D": "D 6 tha 115b7–118b4; electronic lines 1830–1875 inclusive (46 entries, including folio markers and shared boundaries); eighth 1830–1841, ninth 1841–1875; tenth heading on final shared line only",
+    "C": "T1451 juan 10 250a4–250c14 (69 line entries): eighth 250a4–18 (15), ninth 250a19–250c14 (54), next heading 250c15–17 inspected separately",
+    "coverage": "Read every line of both groups in the two electronic editions; the other witnesses are not whole-recension reviews."
+  },
+  "sources": [
+    {
+      "edition": "Derge Toh 6 Kṣudrakavastu",
+      "revision": "ac7a080e3910255247c6846a684bcab21698449e",
+      "path": "derge-kangyur-tags/010-tagged.txt",
+      "git_blob": "76dcdb302a5e205daa6f6958e4b67d0031710d33",
+      "url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/010-tagged.txt",
+      "ranges": [
+        "tha 115b7–118b4 (electronic lines 1830–1875)"
+      ],
+      "mode": "direct bounded reading"
+    },
+    {
+      "edition": "Mūlasarvāstivāda T1451 juan 10",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T24/T24n1451/010.txt",
+      "git_blob": "1714ef9be892745b9dacf34b64ae8e90364dd571",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T24/T24n1451/010.txt",
+      "ranges": [
+        "250a4–250c14",
+        "250c15–17 next heading"
+      ],
+      "mode": "direct bounded reading"
+    },
+    {
+      "edition": "Theravāda Pāli Kd16",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/vinaya/pli-tv-kd/pli-tv-kd16_root-pli-ms.json",
+      "git_blob": "a1769f71efbe55f1f8bea36156f481204cae5adb",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/vinaya/pli-tv-kd/pli-tv-kd16_root-pli-ms.json",
+      "ranges": [
+        "2.1.1–2.2.14 doors/windows",
+        "2.3.1–34 bedding",
+        "15.2.13–20 and 16.2.26–32 inalienability/indivisibility",
+        "21.3.49–74 uddāna"
+      ],
+      "mode": "direct bounded reading"
+    },
+    {
+      "edition": "Theravāda Pāli Kd15",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/vinaya/pli-tv-kd/pli-tv-kd15_root-pli-ms.json",
+      "git_blob": "bced814870ab8a0a29f7badc440dd11b0f7808e4",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/vinaya/pli-tv-kd/pli-tv-kd15_root-pli-ms.json",
+      "ranges": [
+        "14.3.1–39 bathhouse doors and facilities"
+      ],
+      "mode": "direct bounded reading"
+    },
+    {
+      "edition": "Theravāda Pāli Kd6",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/vinaya/pli-tv-kd/pli-tv-kd6_root-pli-ms.json",
+      "git_blob": "18832931733c19b76d2af8baecd038b296fcae6b",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/vinaya/pli-tv-kd/pli-tv-kd6_root-pli-ms.json",
+      "ranges": [
+        "14.2.1–14.4.6 medical allowances for Pilindavaccha",
+        "40.3.22–27 uddāna"
+      ],
+      "mode": "direct bounded reading"
+    },
+    {
+      "edition": "Sarvāstivāda T1435 juan 38",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T23/T23n1435/038.txt",
+      "git_blob": "0e84f7028786cc609ec86c01ab05cd105e5a5256",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T23/T23n1435/038.txt",
+      "ranges": [
+        "277a3–b9 furniture, medical articles, warm water and tools"
+      ],
+      "mode": "direct bounded reading"
+    },
+    {
+      "edition": "Dharmaguptaka T1428 juan 50",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T22/T22n1428/050.txt",
+      "git_blob": "f6cb737945b1d46e5286d875420a1e8c4df2a35f",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T22/T22n1428/050.txt",
+      "ranges": [
+        "937c2–20 doors/security/light/birds",
+        "941c26–942a9 bathhouse",
+        "943b23–943c21 communal objects and prohibited private division"
+      ],
+      "mode": "direct bounded reading"
+    },
+    {
+      "edition": "Mahīśāsaka T1421 juan 26",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T22/T22n1421/026.txt",
+      "git_blob": "2caaf5de7d6540c8b5e410a8fe71590b28191900",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T22/T22n1421/026.txt",
+      "ranges": [
+        "171c8–27 food and vessels; Visākhā and care priority",
+        "176b22–176c19 miscellaneous topics including keys, vermin and robe dye"
+      ],
+      "mode": "direct bounded reading"
+    },
+    {
+      "edition": "Mahāsaṅghika T1425 juan 34",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T22/T22n1425/034.txt",
+      "git_blob": "64d357516122d8e98cb775357efd36ef7299cd0c",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T22/T22n1425/034.txt",
+      "ranges": [
+        "503a15–503b5 room and bed distribution/maintenance"
+      ],
+      "mode": "direct bounded reading"
+    },
+    {
+      "edition": "Lokottaravāda Sanskrit Bhikṣu-prakīrṇaka third summary (SC 1)",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "path": "html_text/san/vinaya/san-lo-bu-pn/san-lo-bu-pn3.html",
+      "git_blob": "b8b08188004b8aceebd7dc09fdbbd5f59b0815e7",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/vinaya/san-lo-bu-pn/san-lo-bu-pn3.html",
+      "ranges": [
+        "topics 30–34, including vihāra and śayyāsana"
+      ],
+      "mode": "direct summary only, no corresponding prose or manuscript surface"
+    },
+    {
+      "edition": "Lokottaravāda Sanskrit Bhikṣu-prakīrṇaka fifth summary (SC 1)",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "path": "html_text/san/vinaya/san-lo-bu-pn/san-lo-bu-pn5.html",
+      "git_blob": "5bdc5b98d2c33f223f67fcc7fd7bb1bbd97accea",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/vinaya/san-lo-bu-pn/san-lo-bu-pn5.html",
+      "ranges": [
+        "topics 43–54, including glāna, bhaiṣajya and pātra"
+      ],
+      "mode": "direct summary only, no corresponding prose or manuscript surface"
+    }
+  ],
+  "mnemonics": [
+    {
+      "group": 8,
+      "D": "Door handle, window net, lower/upper attachment, bolt, forked/tongs-like implement (provisional lexical interpretation); first line shared with seventh child.",
+      "C": "Door leaf, knob/holes, leather shim, middle window, broad inside/net/shutter/pivot, opening latch and goat-claw implement.",
+      "assessment": "Same sequence of objects broadly but Chinese explicitly cues leather, height and shape where D prose supplies them; distinct mnemonic compression."
+    },
+    {
+      "group": 9,
+      "D": "gsor (boring implement), iron thu lum, vessel, wooden ash shovel, vessel/pot, bed, rgyab rten (back support), axe, chisel.",
+      "C": "Iron hammer, small 鎗子 vessel, iron and wooden spades, pots/beds/stoves 500, axe/chisel allowed for the community.",
+      "assessment": "D begins with a distinct door-boring episode (cf C knob/keyhole in eighth child); C cues iron shovel explicitly and the group of 500; D clearly names back support, C stove. Both end with axe and chisel but the legal wording differs."
+    }
+  ],
+  "local": [
+    {
+      "D": "116a1–3",
+      "C": "250a7–10",
+      "finding": "Both permit doors to address disruption; D describes brahmins and householders seeing people engaged in meditation (bsam gtan) and recitation ('don pa), approaching and conversing, so one-pointedness (sems rtse gcig pa) was not attained. C summarizes lack of door leaf as interfering with cultivating still concentration (廢修寂定); no explicit lay dialogue/recitation. D handle/ring and C knob/keyhole."
+    },
+    {
+      "D": "116a4–6",
+      "C": "250a10–14",
+      "finding": "Both reduce opening noise with leather and permit windows for light; low windows invite theft. D high window repeats the disadvantage without specifying it, C expressly repeats darkness. Both prescribe median height and wider inside than outside; D adds a comparison of shape; birds enter."
+    },
+    {
+      "D": "116a6–116b2",
+      "C": "250a14–18",
+      "finding": "Nets and shutters serve different protective purposes, with pests entering despite net. D sequential lower and upper attachments, C compressed pivot; both wind/latch and opening tool. C parenthetical 250a18 likens an iron fork to a goat hoof; treat as printed gloss rather than assign it an ancient textual date."
+    },
+    {
+      "D": "116b3–5",
+      "C": "250a9–10 (previous group; partial analogy)",
+      "finding": "D ninth begins with split door and boring implement; C ninth begins directly with Pilindavatsa, although previous group expressly names keyhole/knob. Not an exact episode match or proof of loss."
+    },
+    {
+      "D": "116b5–117a6",
+      "C": "250a22–250b11",
+      "finding": "Pilindavatsa’s illness, permitted heat-related care, vessel and handling problems, impurity/clean-water order. C opens the first episode in Rājagṛha, D in Śrāvastī; second D Rājagṛha and C 'same place'. C expressly adds a transgression penalty (250b6) not in D 117a3. D separately permits medicine vessel, C confines small warming vessel to ill monks. Historical reports only, not medical guidance."
+    },
+    {
+      "D": "117a6–117b2",
+      "C": "250b12–16",
+      "finding": "Lay donor provides bath/heating house; ash/embers and metal tools; wooden alternative for forest monks lacking iron, then coating. D details thick head and rural availability; C makes fire damage explicit. Distinguish practical adaptation from medical prescription."
+    },
+    {
+      "D": "117b3–7",
+      "C": "250b17–25",
+      "finding": "Physician and borrowed vessel offered by donor; permission to retain; Visākhā Migāramātā’s 500 iron vessels and seniority-based distribution, clay vessels for juniors who receive none. No independent proof of literal count or date."
+    },
+    {
+      "D": "118a1–3",
+      "C": "250b26–250c3",
+      "finding": "Bed borrowed when monk unwell on ground, gift accepted later, donor gives 500 beds, seniority allocation; C expressly mentions cold ground, D does not. Shared repeated loan-return-gift pattern."
+    },
+    {
+      "D": "118a4–6",
+      "C": "250c4–7",
+      "finding": "Similar borrowed article, permission, Visākhā's 500 and allocation, materially different object: D rgyab rten (back support) versus C 竈 (stove). Do not harmonize or decide which reading is older."
+    },
+    {
+      "D": "118a7–118b4",
+      "C": "250c8–14",
+      "finding": "Axe needed for robe processing and chisel for bed repair; borrowed items become permitted. C expressly conditions accepting them on benefit of the community; D permission says the monk may keep them without this explicit clause. Distinguish use, acceptance, and title."
+    }
+  ],
+  "comparative": [
+    {
+      "witness": "Pāli Kd16.2.1–3; 21.3.53–66",
+      "result": "Door/window/bed topics in comparable order and closing uddāna. Door motive is intrusion of snakes/scorpions/centipedes, not conversation; window rationale poor light/odor, pests and alternative window designs. No local lay dialogue, leather shim or median height in this range. Bed motive dust, pests and bodily discomfort rather than the D/C gift sequence. Shared topics not same local mnemonic."
+    },
+    {
+      "witness": "Pāli Kd16.15.2.13–20; 16.2.26–32; T1428 943b23–c21",
+      "result": "Furniture, metal vessels, axes/chisels included in restrictions on alienation/division, with explicit communal property context. Compare C acceptance on behalf of community; D permission without such wording. Allocation/use and private alienation are different legal acts."
+    },
+    {
+      "witness": "Pāli Kd6.14.2–4 and 40.3.22–27",
+      "result": "Same named monk Pilindavaccha and assortment of permitted care/vessels. It indexes these in Bhesajjakkhandhaka, with a different sequence and no identical iron implement narrative in selected range."
+    },
+    {
+      "witness": "Pāli Kd15.14.3.1–39",
+      "result": "Bathhouse and door fixtures, fire and floor facilities in a separately organized cluster; no D/C ninth-child mnemonic match."
+    },
+    {
+      "witness": "T1435 277a3–b9",
+      "result": "Adjacent bed repair, heating vessels, warm-water care and woodworking tools; Śāriputra and Subhūti rather than Pilindavatsa in selected stories. Woodworking-tools permission after Buddha repairs a lintel. Different local series, not same wording; adjacent relation to prior T1435 greeting unit does not establish common order."
+    },
+    {
+      "witness": "T1428 937c2–20; 941c26–942a9",
+      "result": "Close material control: doors, pivots, lock, opening tools, light, window barriers, pests and security; motive theft and vermin, not recitation; bathhouse permits doors/windows in other local context."
+    },
+    {
+      "witness": "T1421 171c8–27; 176b22–c19",
+      "result": "Visākhā supports porridge at residence, pots permitted in multiple materials, sick given priority when no separate porridge; lock permission after theft near miscellaneous animal control. No three sets of 500 or paired ninth-child sequence in selected portions."
+    },
+    {
+      "witness": "T1425 503a15–b5",
+      "result": "Seasonal room and bedding allocations and maintenance after finding damage; not the matching origin narrative. Bounded controls only."
+    },
+    {
+      "witness": "Sanskrit Lokottaravāda pn3 and pn5, SC 1",
+      "result": "Lodging and furniture in third summary; illness, medicine and vessel in fifth. Positive evidence of topical grouping but not matching detailed prose or ninth group; Roth via DSBC/SC edition not manuscript image."
+    }
+  ],
+  "assessment": {
+    "shared": "Detailed local D/C agreement in ordering of door/window fixes and borrowing-gift stories; recurrent maintenance/health concerns in multiple lineages; practical conditions for mental cultivation explicitly occur in D/C.",
+    "counterevidence": "Door motivation differs across recensions; summary/prose coverage differs even within D/C, and back support versus stove, awl boundary, place, offense and communal wording vary. Pāli and Dharmaguptaka restrictions relate to communal property title, not a simple equivalent of distributing donated articles. Pāli medicine and lodging motifs reside in different Khandhakas. Neither current group boundary nor sequence establishes the original Vinaya structure.",
+    "inference": "Useful evidence for local transmission and mnemonic selection, not dates, universal legal permissions, historicity of all stories, or a specific meditation method. Meditation and recitation are named separately; D connects uninterrupted activity to one-pointedness without equating them."
+  },
+  "coverage": {
+    "new_formal_D_candidates": 0,
+    "open": [
+      "Tenth child D 118b4 / T1451 250c15 onward (heading only reviewed).",
+      "Intervening fourth-child D 88b5–99b3 remains open beyond samples.",
+      "Peking/Otani and manuscript surfaces, SHT III 994b–d, SHT 638aa IX, Sanskrit/Gāndhārī narrative witnesses and more detailed cross-recension controls remain open. No new access to these witnesses in this round.",
+      "Exact technical object identifications (especially D thu lum, gsor and window attachments) and potential alternative readings remain provisional."
+    ]
+  },
+  "summary_sv": "D 6 tha 115b7–118b4 och T 1451 250a4–250c14 genomlästa. D uttrycker hur samtal stör meditation och recitation, C sammanfattar störd koncentration; Pāli och T1428 förklarar liknande byggnadsregler främst med säkerhet och praktiska problem. Nionde gruppen har sjukvårdsrelaterade redskap, gåvor och fördelning, med ryggstöd i D mot eldstad i C och olika rättsliga villkor. Även Pāli, T1435, T1428, T1421, T1425 och två sanskritiska sammanfattningar granskade inom avgränsade enheter. Ingen ny formell träff; ingen rekonstruktion av ursprunglig ordning.",
+  "propagation": [
+    "uddāna, Vinaya, comparative collections and witnesses bilingual guides",
+    "Vinaya thematic training and jhāna, community and seclusion",
+    "Going Forth chapter 19 evidence note",
+    "Jhāna concept, practice conditions; Viveka Vinaya source page"
+  ],
+  "screen_only": [
+    "No newly reviewed manuscript surfaces or Peking textual witness; Sanskrit pn3/pn5 only direct summary. All other comparators bounded."
+  ],
+  "followup": {
+    "record": "_collections/uddana-ksudrakavastu-second-door-tenth-nanda-opening-20270102.json",
+    "status": "tenth child opening and closing bounded only; independent Nanda narrative controls; resume womb-entry discourse"
+  }
+}

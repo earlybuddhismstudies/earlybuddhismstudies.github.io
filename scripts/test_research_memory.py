@@ -194,6 +194,119 @@ class Memory(unittest.TestCase):
                     with self.assertRaises(ValueError):
                         events(json.dumps(dict(row, **modification)), row['blobs'])
 
+    def test_exact_later_january2_checkpoint_compatibility(self):
+        path = Path(__file__).resolve().parents[1] / '_research-memory/events.jsonl'
+        expected = {
+            'jh-mn119-mn138-mn32-sn2295-sn615-20270102',
+            'mn135-tibetan-narthang-lhasa-20270102',
+            'an5-151-160-hearing-preserving-dhamma-20270102',
+            'mn135-tibetan-accumulated-action-20270102',
+            'jh-mn45-mn101-mn27-mn107-mn112-20270102',
+            'mn135-tocharian-remorse-20270102',
+            'mn135-khotanese-expanded-review-20270102',
+            'jh-dn26-dn25-path-t112-20270102',
+            'mn135-sogdian-turfan-20270102',
+            'jh-mn102-d294-vinaya-carriers-20270102',
+            'mn135-tocharian-cetom-review-20270102',
+            'jh-mn59-mn139-sht-reuse-20270102',
+            'mn135-tocharian-huard-opening-20270102',
+            'an5-161-170-resentment-correction-conditions-20270102',
+            'mn135-tocharian-maitreya-scope-20270102',
+            'mn135-tibetan-rkts-expanded-inventory-20270102',
+            'jh-sht-v-latency-vinaya-1204-20270102',
+            'mn135-gondhla-namgyal-collation-20270102',
+            'an5-171-180-householder-conduct-and-progression-20270102',
+            'mn135-lang-manuscript-method-20270102',
+            'jhana-frozen-inventory-routing-complete-20270102',
+            'mn135-sogdian-l93-titus-20270102',
+            'mn135-edition-and-sce-controls-20270102',
+            'an5-181-190-ascetic-practice-motivation-20270102',
+            'jhana-worldly-dhyana-vinaya-counterevidence-and-awakening-routes-20270102',
+            'mn135-fukita-cambridge-edition-20270102',
+            'mn61-vyakhyayuktitika-20270102',
+            'jhana-sf288-exact-sht40-and-legacy-dispositions-20270102',
+            'd4060-ethical-excerpts-20270102',
+            'an5-191-200-brahmins-discernment-and-escape-20270102',
+            'd4060-conduct-conflict-conceit-20270102',
+            'jhana-jain-originals-bounded-locator-reconciliation-20270102',
+            'd4060-equanimity-faith-20270102',
+            'd4060-impermanence-similes-20270102',
+            'jhana-householder-ethical-fragment-reconciliation-20270102',
+            'an5-201-210-respect-obstructions-and-daily-practice-20270102',
+            'd4060-arthavistara-listening-20270102',
+            'arthavistara-fragments-joy-20270102',
+            'an5-211-220-ethical-conduct-patience-and-confidence-20270102',
+            'arthavistara-four-london-fragments-20270102',
+            'jhana-sf40-quoted-sanskrit-reconciliation-20270102',
+            'arthavistara-turfan-inventory-gilgit-20270102',
+            'd4060-nonretaliation-recollection-ocean-20270102',
+            'an5-221-230-travel-residence-and-household-relations-20270102',
+            'd4060-balanced-effort-seed-20270102',
+            'd4060-final-folio-gradual-discourse-20270102',
+            'an5-231-240-resident-monks-compassion-and-discernment-20270102',
+            'arthavistara-turfan-bilingual-reflections-20270102',
+        }
+        revised = {
+            'an5-151-160-hearing-preserving-dhamma-20270102': 'ae91e07795558da973b2e097108d0461ea112e93',
+            'mn135-gondhla-namgyal-collation-20270102': '59e384cd15d2c6781c3cb10c1c0097043967ba7f',
+            'jhana-frozen-inventory-routing-complete-20270102': 'cf489cb706122f7653dcd66c0d4efb0417848892',
+            'jhana-worldly-dhyana-vinaya-counterevidence-and-awakening-routes-20270102': '342c926d4410877f066c978c4024cefc06efdf3e',
+            'd4060-equanimity-faith-20270102': 'ce9282504c09aa417a9b5eb7fe98caa1445583a9',
+            'd4060-impermanence-similes-20270102': 'd16d12405be0e94941bd7eb26c070102d7bdaeb7',
+            'd4060-arthavistara-listening-20270102': 'ce4dbca48ad06e30d9cdc0fb99a1467990d8f6b4',
+            'd4060-nonretaliation-recollection-ocean-20270102': 'cec6bc0d17c3f6f3a9027f9f8a473cdf108c76e4',
+        }
+        corrections = {
+            'jh-mn102-d294-vinaya-carriers-20270102': {
+                'from-the-gross-to-the-subtle.html': 'f0f7ffd48f13fd3d9b06654a7bd889a66142e5f9',
+            },
+            'an5-161-170-resentment-correction-conditions-20270102': {
+                'one-path-many-perspectives.html': '861331edef8ae27f19490b44867ab5fc979ff9b3',
+                'assets/language/sv/one-path-many-perspectives.json': 'ac8f9b73b9a19574a65300bb0a4b441beb25c8d3',
+            },
+            'd4060-conduct-conflict-conceit-20270102': {
+                'ethical-purification-in-early-buddhism-research.html': 'c9fdaefe62da11b6e9683397b7fa8ef2fa9f9988',
+            },
+            'arthavistara-fragments-joy-20270102': {
+                'ethical-purification-in-early-buddhism-research.html': '26f81c2e5fa4825f083ca92d6f4a68828a6697e1',
+                'ethical-purification-in-early-buddhism.html': '56ac5578b95d2914d441789d6e9ecb6762f426be',
+                'assets/language/sv/ethical-purification-in-early-buddhism.json': 'd74d80824f92465ed1317a0d0dafa0dae90e170b',
+                'assets/language/sv/ethical-purification-in-early-buddhism-research.json': '4c09e8fbe8bcd03a5c63e778fba1c4394b16eb02',
+            },
+        }
+        rows = [r for line in path.read_text().splitlines()
+                if (r := json.loads(line))['id'] in expected]
+        self.assertEqual({r['id'] for r in rows}, expected)
+        for row in rows:
+            key = row['id']
+            with self.subTest(id=key):
+                raw = json.dumps(row)
+                blobs = {p: v['sha'] if isinstance(v, dict) else v
+                         for p, v in row['blobs'].items()}
+                blobs.update(corrections.get(key, {}))
+                derived = events(raw, blobs)[0]
+                self.assertEqual(derived['revision'], revised.get(key, row['revision']))
+                self.assertEqual(derived['blobs'], blobs)
+                self.assertEqual(derived['status'], 'open')
+                self.assertEqual(derived['note'], row['finding'])
+                self.assertTrue(derived['limits'])
+                self.assertEqual(derived['legacy_source_labels'], row['sources'])
+                self.assertEqual(derived['legacy_page_labels'], row.get('pages', row.get('targets')))
+                self.assertEqual(derived['recheck'], [])
+                self.assertEqual(json.dumps(row), raw)
+                if key in revised:
+                    self.assertEqual(derived['legacy_original_revision'], row['revision'])
+                if blobs != row['blobs']:
+                    self.assertEqual(derived['legacy_original_blobs'], row['blobs'])
+                first = next(iter(blobs))
+                changed = dict(blobs, **{first: 'c'*40})
+                self.assertEqual(events(raw, changed)[0]['recheck'], [first])
+                for modification in (dict(finding=row['finding']+' Altered.'),
+                                     dict(revision='a'*40), dict(id='unrelated-event'),
+                                     dict(blobs=changed), dict(unknown_field=True)):
+                    with self.assertRaises(ValueError):
+                        events(json.dumps(dict(row, **modification)), blobs)
+
     def test_exact_mn122_scope_repair(self):
         path = Path(__file__).resolve().parents[1] / '_research-memory/events.jsonl'
         rows = [json.loads(line) for line in path.read_text().splitlines()]

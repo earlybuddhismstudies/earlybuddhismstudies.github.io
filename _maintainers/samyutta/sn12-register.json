@@ -550,7 +550,7 @@
       "path": "root/pli/ms/sutta/sn/sn12/sn12.68_root-pli-ms.json",
       "blob": "4eed4cc1ba541a316392f86e2576bbeb1ee10ea8",
       "pali_context": "prior_verified_context",
-      "note": "Pāli spells out dependent arising and cessation chain, questions five grounds of belief/reflective acceptance vs personal knowledge. Chinese abbreviates intermediate links, retains knowledge of cessation of becoming, denial of final arahantship and well analogy. Neither specifies a numbered attainment or the respondent's noble fruit. Pāli diṭṭhinijjhānakkhanti is epistemic reflection, not an attainment."
+      "note": "Pāli spells out dependent arising and cessation chain, questions five grounds of belief/reflective acceptance vs personal knowledge. Chinese abbreviates intermediate links, retains knowledge of cessation of becoming, denial of final arahantship and well analogy. Neither specifies a numbered attainment or the respondent's noble fruit. Pāli diṭṭhinijjhānakkhanti is epistemic reflection, not an attainment. SHT II680a X502 fol95 pp36–40 directly read in IP-157: bounded Sanskrit positive/negative causal knowledge, bhavanirodha/nirvāṇa and well simile through damaged bodily-touch verb; explicit denial and ending not intact, editor supplies synopsis from Chinese/Pāli. No named stage."
     },
     {
       "id": "sn12.69",
@@ -4422,8 +4422,38 @@
     {
       "path": "study/paticcasamuppada/index.html#city-parallels-map",
       "scope": "Reuse of SF6 composite original-text review. MAV2003 related but not exact Fukita 1982 SF28; no certification of that edition."
+    },
+    {
+      "path": "_collections/uddana-garbhavakranti-opening-six-witnesses-20270102.json",
+      "scope": "Bounded independent teaching control for SN12.2 name-and-form, not a catalogued full parallel; comparison of D6, T1451/T310(14), D57, D58, T310(13), T317 and direct SN12.2/SĀ298/MN38/MĀ201/DN15. No change to parallel counts."
     }
   ],
+  "gaps": [
+    "All 75 received Pāli files read/reused. 14 catalogue directions unreviewed; 8 SF254/255 unavailable, 2 SF256 opening-group original-print scope assessed (no separate body at that locus), 2 SF257 suspected bibliographic mislink, 44 later reception directions not read. Legacy endpoint reconciliation complete (73 groups / 179 endpoint comparisons, zero unmatched); apparatus, non-Pāli editions and independent discovery remain open."
+  ],
+  "source_gaps": [
+    "SF254 and SF255: same Turfan fragment M476; Waldschmidt 1956a, Nachrichten Göttingen 1956/3 pp. 45–53; 1956b Adyar Library Bulletin 20 pp. 213–228 revised translation, not independent. Original not obtained; SLUB Dresden shelf Z.8.692-1956,3 has on-site/copy access. No inference from absence.",
+    "SF256: Waldschmidt 1957a pp.372–401, DOI 10.25673/111205. SN12.57 alignment verified by diplomatic transcription pp.382–383 and restoration pp.383–388 (scans pp.382,383,386,388 inspected); SF150 is subsequent edition of same text, not independent. Original scans pp.374, 379, 381 verified: Sūtra16 is identified and mnemonic ādinā printed; detailed section II treats Sūtras1–4, not Sūtra16. SF165 remains the directly checked Sūtra16 text; original S474 manuscript collation open. Sūtra 2 fragments additionally match SN12.58/SF151. Editorial vibhava uncertain (p.386 n.2).",
+    "SF257: legacy catalogue cites Waldschmidt 1957b, Sūtra 25 of the Nidānasaṃyukta, BSOAS 20:569–579, DOI 10.1017/S0041977X00062133. 1957a p.381 identifies Sūtra 25 with SĀ346 and AN10.76, not SN12.57. Full 1957b article not accessed; metadata mismatch pending, do not treat as additional independent witness.",
+    "SN12.65 remaining editions: SF10 Cooper 1980 Pali Buddhist Review 5.3:53–58; SF28 Fukita 1982 Bukkyō Shigaku Kenkyū 24/2:26–43 (bibliography https://dlbs.liberal.ntu.edu.tw/jp/search/search_detail.jsp?seq=224216); SF35 Fukita 1988b Sankō Bunka Kenkyūsho Nenpō 20:27–49; SF94 Lévi 1910 Journal Asiatique 16:438–440; SHT Sutta 1 multi-fragment inventory; UF10 Shōgaito 1998:375–378. Catalogue metadata read via SuttaCentral API, no edition texts obtained in this pass. UF10 modern catalogue identifies SI1837/verso as DĀ1 T I 5a22–6b7, earlier than the causal inquiry T I 7b04–c08; exact source edition needed before verdict. See https://toyo-bunko.repo.nii.ac.jp/record/7510 (Catalogue of the Old Uyghur Manuscripts, vol 1, entry 0002). SF94 overlaps with Tripāṭhī's SF154 edition; no new manuscript count until diplomatic source collation.",
+    "SN12.21–22: SHT-Sutta36 not examined; MN12 and T757 targeted lion's-roar formula evaluated as resemblance. SĀ367/368 group catalogue alignment to SN12.83/84 is only thematic; assess additional SN12.93–213 contextual relations without fabricating catalogue links.",
+    "SF94 and SF10: identified underlying witness more precisely. Hartmann & Wille, Die nordturkistanischen Sanskrit-Handschriften der Sammlung Pelliot, p.171, maps Lévi 1910 pp.438–440 to P. Skt. Rouge 14.7 fol.119v2–6 and 14.10–11 fols.122–123, corresponding NagSū 1996 pp.38,40–41,76,78–80: https://epub.ub.uni-muenchen.de/21375/1/21375.pdf. Anālayo, Chinese Madhyama-āgama and Pāli Majjhima-nikāya comparison, n.39, specifically identifies Rouge 14(7)v3 across Lévi p.438, Tripāṭhī p.95, Bongard-Levin p.38, and Cooper p.55: https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/chinese-ma-pali-mn.pdf. Confirms overlapping edition/translation, not independent witnesses. Neither original Lévi nor Cooper edition has been read in full.",
+    "SHT Sutta 1: catalogue is a Mahāvadāna-family multi-fragment inventory, not specifically a city discourse: https://mail.dhammatalks.net/suttacentral/sc2016/sc/sht-sutta1.html ; SHT Sutta 36 lists 32.41–57, 500.5, 1102, 1543, 1564, 2018, 2066, 2162 in the MN12/T757 family: https://dhammatalks.net/suttacentral/sc2016/sc/sht-sutta36.html. Individual original fragment alignment remains open. SF28 bibliographic entry links to Mahāvadāna family; newer SF36 composite checked as related text, not substitute for direct 1982 edition collation. Halle archive access challenged on return; SF256 opening-group exact transcription still open.",
+    "IP-91–92: SF10/28/35/94/UF10 exact print unavailable; alternate composite/cat. scopes recorded. SHT Sutta 1 inventory is Mahāvadāna, 13 constituents pending, I399.3/I498.1/I498.18 B original SHT IX pp393–397 checked as earlier narrative only. See #90 parallel-disposition register.",
+    "IP-94: all 13 SHT Sutta 1 constituent dispositions reconciled from DN14 owner and targeted printed originals; individual plates remain open. 768 rejected, 690 split tentative MAV a vs direct NidSa5 b/c, 2446 physically joins I177. Eimer1983 Tibetan exact critical edition still not obtained; electronic Derge original read.",
+    "Nidānasaṃyukta Sūtras 1–25: catalogue verification of Chung and Fukita, A New Edition of the First 25 Sūtras of the Nidānasaṃyukta (Tokyo, 2020), ISBN 9784796303316, https://ci.nii.ac.jp/ncid/BC01995792. Text and apparatus not obtained. This is a new edition of the same manuscript collection, not an additional independent witness. Tripāṭhī 1962 original print DOI https://doi.org/10.11588/diglit.34750 (Heidelberg access limited), principal S 474 = SHT I 381 p. 171 (bibliographic confirmation in Chung's review, pp. 308–309 n. 5). Existing pinned digital Tripāṭhī reviews remain valid with restoration qualifications; no relation count or review grade changed. True Dhamma source audit /study/source-context-audit.html#true-dhamma-sf172-edition-access-20270102."
+  ],
+  "legacy_reconciliation": {
+    "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+    "file": "relationship/parallels.json",
+    "blob": "9c9c617472d192aa068e6305de091888e1d240d4",
+    "groups": 73,
+    "parallel_groups": 59,
+    "mention_groups": 14,
+    "sn12_endpoint_comparisons": 179,
+    "unmatched": 0,
+    "method": "For each SN12 endpoint in a legacy group, compare each other endpoint after stripping legacy ~ marker; accept presence in either direction in current register. Endpoint presence only, not validation of relation type, direction, or textual substance."
+  },
   "direct_context": [
     {
       "pali": "sn12.1-2",
@@ -5834,32 +5864,13 @@
       "url": "https://content.staatsbibliothek-berlin.de/dms/PPN187941239X/3000/0/00000153.jpg",
       "note": "No independent diplomatic reading of damaged/faded brāhmī; received SF165 wording previously reviewed. No additional independent witness. Tripāṭhī 1962 print and Chung/Fukita apparatus remain unavailable.",
       "reused_from": "_maintainers/reviews/self-making-sht-yamaka-20270102.json"
+    },
+    {
+      "pali": "sn12.68",
+      "witness": "SHT II 680a (X502 fol95, NidSa30)",
+      "scope": "SHT II pp36–40, V2–R10",
+      "url": "https://content.staatsbibliothek-berlin.de/dc/187941239X-0053/full/full/0/default.jpg",
+      "note": "Direct SHT II pp36–40 (1968), X502 fol95, https://content.staatsbibliothek-berlin.de/dc/187941239X-0050/full/full/0/default.jpg through https://content.staatsbibliothek-berlin.de/dc/187941239X-0054/full/full/0/default.jpg. V1 belongs to NidSa11, V2 uddāna tail and new discourse. V2–10 names Mūṣila, Nārada, Śreṣṭha, Ānanda, damaged Pāṭaliputra, repeated personal knowledge (saṃmyakpratyātmajñāna), positive causal links birth/aging-death, upādāna/bhava, feeling/craving and six bases/contact; middle links partly preserved, full twelve inferred by editor not intact. R1–4 cessation links, written satyām in R1 requires editorial correction to asatyām; phrase bhavanirodhād ... śāṃtaṃ nirvvāṇaṃ. R5–8 interlocutor Śreṣṭha, contrast with arhān kṣīṇāśrava and challenge of consistency; explicit negative response in lacuna, editor supplies from Chinese/Pāli; R9–10 well on wilderness road, knows water exists and cannot touch with body (final verb damaged). Ending lost; p38 note1 explicitly says rest of synopsis from Chinese. Neither a full Sanskrit received text nor named attainment/fruit. SHT II pl140–141 not independently collated."
     }
-  ],
-  "gaps": [
-    "All 75 received Pāli files read/reused. 14 catalogue directions unreviewed; 8 SF254/255 unavailable, 2 SF256 opening-group original-print scope assessed (no separate body at that locus), 2 SF257 suspected bibliographic mislink, 44 later reception directions not read. Legacy endpoint reconciliation complete (73 groups / 179 endpoint comparisons, zero unmatched); apparatus, non-Pāli editions and independent discovery remain open."
-  ],
-  "source_gaps": [
-    "SF254 and SF255: same Turfan fragment M476; Waldschmidt 1956a, Nachrichten Göttingen 1956/3 pp. 45–53; 1956b Adyar Library Bulletin 20 pp. 213–228 revised translation, not independent. Original not obtained; SLUB Dresden shelf Z.8.692-1956,3 has on-site/copy access. No inference from absence.",
-    "SF256: Waldschmidt 1957a pp.372–401, DOI 10.25673/111205. SN12.57 alignment verified by diplomatic transcription pp.382–383 and restoration pp.383–388 (scans pp.382,383,386,388 inspected); SF150 is subsequent edition of same text, not independent. Original scans pp.374, 379, 381 verified: Sūtra16 is identified and mnemonic ādinā printed; detailed section II treats Sūtras1–4, not Sūtra16. SF165 remains the directly checked Sūtra16 text; original S474 manuscript collation open. Sūtra 2 fragments additionally match SN12.58/SF151. Editorial vibhava uncertain (p.386 n.2).",
-    "SF257: legacy catalogue cites Waldschmidt 1957b, Sūtra 25 of the Nidānasaṃyukta, BSOAS 20:569–579, DOI 10.1017/S0041977X00062133. 1957a p.381 identifies Sūtra 25 with SĀ346 and AN10.76, not SN12.57. Full 1957b article not accessed; metadata mismatch pending, do not treat as additional independent witness.",
-    "SN12.65 remaining editions: SF10 Cooper 1980 Pali Buddhist Review 5.3:53–58; SF28 Fukita 1982 Bukkyō Shigaku Kenkyū 24/2:26–43 (bibliography https://dlbs.liberal.ntu.edu.tw/jp/search/search_detail.jsp?seq=224216); SF35 Fukita 1988b Sankō Bunka Kenkyūsho Nenpō 20:27–49; SF94 Lévi 1910 Journal Asiatique 16:438–440; SHT Sutta 1 multi-fragment inventory; UF10 Shōgaito 1998:375–378. Catalogue metadata read via SuttaCentral API, no edition texts obtained in this pass. UF10 modern catalogue identifies SI1837/verso as DĀ1 T I 5a22–6b7, earlier than the causal inquiry T I 7b04–c08; exact source edition needed before verdict. See https://toyo-bunko.repo.nii.ac.jp/record/7510 (Catalogue of the Old Uyghur Manuscripts, vol 1, entry 0002). SF94 overlaps with Tripāṭhī's SF154 edition; no new manuscript count until diplomatic source collation.",
-    "SN12.21–22: SHT-Sutta36 not examined; MN12 and T757 targeted lion's-roar formula evaluated as resemblance. SĀ367/368 group catalogue alignment to SN12.83/84 is only thematic; assess additional SN12.93–213 contextual relations without fabricating catalogue links.",
-    "SF94 and SF10: identified underlying witness more precisely. Hartmann & Wille, Die nordturkistanischen Sanskrit-Handschriften der Sammlung Pelliot, p.171, maps Lévi 1910 pp.438–440 to P. Skt. Rouge 14.7 fol.119v2–6 and 14.10–11 fols.122–123, corresponding NagSū 1996 pp.38,40–41,76,78–80: https://epub.ub.uni-muenchen.de/21375/1/21375.pdf. Anālayo, Chinese Madhyama-āgama and Pāli Majjhima-nikāya comparison, n.39, specifically identifies Rouge 14(7)v3 across Lévi p.438, Tripāṭhī p.95, Bongard-Levin p.38, and Cooper p.55: https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/chinese-ma-pali-mn.pdf. Confirms overlapping edition/translation, not independent witnesses. Neither original Lévi nor Cooper edition has been read in full.",
-    "SHT Sutta 1: catalogue is a Mahāvadāna-family multi-fragment inventory, not specifically a city discourse: https://mail.dhammatalks.net/suttacentral/sc2016/sc/sht-sutta1.html ; SHT Sutta 36 lists 32.41–57, 500.5, 1102, 1543, 1564, 2018, 2066, 2162 in the MN12/T757 family: https://dhammatalks.net/suttacentral/sc2016/sc/sht-sutta36.html. Individual original fragment alignment remains open. SF28 bibliographic entry links to Mahāvadāna family; newer SF36 composite checked as related text, not substitute for direct 1982 edition collation. Halle archive access challenged on return; SF256 opening-group exact transcription still open.",
-    "IP-91–92: SF10/28/35/94/UF10 exact print unavailable; alternate composite/cat. scopes recorded. SHT Sutta 1 inventory is Mahāvadāna, 13 constituents pending, I399.3/I498.1/I498.18 B original SHT IX pp393–397 checked as earlier narrative only. See #90 parallel-disposition register.",
-    "IP-94: all 13 SHT Sutta 1 constituent dispositions reconciled from DN14 owner and targeted printed originals; individual plates remain open. 768 rejected, 690 split tentative MAV a vs direct NidSa5 b/c, 2446 physically joins I177. Eimer1983 Tibetan exact critical edition still not obtained; electronic Derge original read.",
-    "Nidānasaṃyukta Sūtras 1–25: catalogue verification of Chung and Fukita, A New Edition of the First 25 Sūtras of the Nidānasaṃyukta (Tokyo, 2020), ISBN 9784796303316, https://ci.nii.ac.jp/ncid/BC01995792. Text and apparatus not obtained. This is a new edition of the same manuscript collection, not an additional independent witness. Tripāṭhī 1962 original print DOI https://doi.org/10.11588/diglit.34750 (Heidelberg access limited), principal S 474 = SHT I 381 p. 171 (bibliographic confirmation in Chung's review, pp. 308–309 n. 5). Existing pinned digital Tripāṭhī reviews remain valid with restoration qualifications; no relation count or review grade changed. True Dhamma source audit /study/source-context-audit.html#true-dhamma-sf172-edition-access-20270102."
-  ],
-  "legacy_reconciliation": {
-    "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
-    "file": "relationship/parallels.json",
-    "blob": "9c9c617472d192aa068e6305de091888e1d240d4",
-    "groups": 73,
-    "parallel_groups": 59,
-    "mention_groups": 14,
-    "sn12_endpoint_comparisons": 179,
-    "unmatched": 0,
-    "method": "For each SN12 endpoint in a legacy group, compare each other endpoint after stripping legacy ~ marker; accept presence in either direction in current register. Endpoint presence only, not validation of relation type, direction, or textual substance."
-  }
+  ]
 }

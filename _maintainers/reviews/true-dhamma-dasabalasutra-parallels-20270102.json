@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "study": "Recognizing the True Dhamma",
+  "date": "2027-01-02",
+  "checkpoint_parent": "true-dhamma-sa-t99-priority-checkpoint-20270102.md",
+  "method": "EBS-first: existing audit and earlier source register consulted; five previously inaccessible leads not present with original edition loci. External catalogue and GRETIL/Chung retrieval necessary. Original-language focal passages, digital critical editions and selected printed pages read directly; manuscript readings not independently collated. Evidence grades A = direct agreement at a bounded locus; B = direct received-carrier or critical-edition variant with restoration/recensional limitation; C = catalogue or indirect identification only. Not grades of historicity.",
+  "sources": {
+    "gretil": {
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/dbsu1-4u.htm",
+      "sha256": "8ba90b20a2bb4cf8aa88eff7be1da3b9119bf31e9c048f577af260bb397ce5d1",
+      "alternate_tei_url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_dazabalasUtra-1-4.htm",
+      "alternate_sha256": "6c2f155a22195ee343e88d67a744ee961eabcc9fb00fd0bad4b3e2ed5bcf86e1",
+      "method": "Read DbSū1–4 directly in digitized composite; italic letters are restorations, not readings. Two HTML renderings are not independent witnesses."
+    },
+    "chung": {
+      "citation": "Jin-il Chung (2009), Ein drittes und ein viertes Daśabala-Sūtra, Sanko Bunka Kenkyūjo Nenpo 40, pp. 1–32",
+      "doi": "10.82756/sankobunkakenkyujyo.40.0_1_2",
+      "pdf": "https://www.jstage.jst.go.jp/article/sankobunkakenkyujyo/40/0/40_1_2/_pdf/-char/ja",
+      "sha256": "d6ed885451e6b633076fae9b813940d8b5c0d2e3dd36bdfc35f0f085b73a7bfb",
+      "visually_inspected_pages": [
+        1,
+        2,
+        10,
+        11,
+        28,
+        29
+      ],
+      "limitations": "No independent manuscript photographs or complete printed apparatus review. The later paper is an edition, not a basis for doctrinal interpretation."
+    },
+    "sn12_22": {
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn12/sn12.22_root-pli-ms.json",
+      "blob": "f88a85729d9a58374f352e5d19e5288696eae8d6",
+      "segments": "1.2–3.12"
+    },
+    "sa348": {
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T02/T02n0099/014.txt",
+      "anchor": "T II 98a13–b05"
+    },
+    "sa684_703": {
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T02/T02n0099/026.txt",
+      "anchors": [
+        "186b26–187b06",
+        "189a20–b09"
+      ]
+    },
+    "t757": [
+      {
+        "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T17/T17n0757/001.txt",
+        "blob": "e627981428debf0397480d0994164eb4f6428317",
+        "scope": "previous round upper fascicle"
+      },
+      {
+        "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T17/T17n0757/002.txt",
+        "blob": "7bf8d4dad52fbc2df6c8f92fbf0fba72a11f2cbc",
+        "scope": "selected contexts in 594b17–597b13"
+      },
+      {
+        "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T17/T17n0757/003.txt",
+        "blob": "9856992e6335b4d3cb1b1bfc6a9e45397437590f",
+        "scope": "selected contexts in 597b16–600b02; focal 599a05–b28"
+      }
+    ]
+  },
+  "indexed_leads": [
+    {
+      "id": "SF141",
+      "catalogue": "https://suttacentral.net/api/suttaplex/sf141",
+      "sha256": "7d3c4960da75827b0c6867468797f368b664c2d99807a32fd734c33c81687ea8",
+      "edition": "Lore Sander 1987, Nachträge zu Kleinere Sanskrit-Texte Hefte III–V, 179–192",
+      "grade": "C",
+      "status": "bibliographically identified, original print not obtained; exact overlap not verified"
+    },
+    {
+      "id": "SF243",
+      "catalogue": "https://suttacentral.net/api/suttaplex/sf243",
+      "sha256": "a473f6e652618b376689fcc257056f882c39359ab696ef03e5d8dea0095916ba",
+      "edition": "Waldschmidt 1932, Bruchstücke buddhistischer Sūtras I, 207–225",
+      "grade": "B",
+      "status": "DbSū1 in GRETIL incorporates this edition plus 1958 additions; direct digital reading, independent original print and plates uncollated"
+    },
+    {
+      "id": "SF261",
+      "catalogue": "https://suttacentral.net/api/suttaplex/sf261",
+      "sha256": "bedbe528131c82bcdbe215aedfae2232efcb29d46efe730728adc30ff9ad66f5",
+      "edition": "Waldschmidt 1958, Ein Zweites Daśabalasūtra, MIO 6, 382–405",
+      "grade": "B",
+      "status": "article-level index. DbSū1 incorporates 382–387, 397–403; DbSū2 388–392, 395–396. Do not equate all article pages or separate index IDs with independent witnesses."
+    },
+    {
+      "id": "SF95",
+      "catalogue": "https://suttacentral.net/api/suttaplex/sf95",
+      "sha256": "2160da8c7f3abf13657554d015fbe2b84689de0a08fb814bde059b489b6af30c",
+      "edition": "Sylvain Lévi 1910, Journal Asiatique 10(16), 433–456; catalogue locus 440–444",
+      "grade": "C",
+      "status": "Chung p. 2 fn 7 identifies P.Skt. Rouge 14.7 fol.119 (Lévi pp.443f.) as a contribution to DbSū1, alongside another leaf of same manuscript edited by La Vallée Poussin. Independent Lévi edition & exact range not accessed. IA candidate metadata empty; advanced title/year search no hits; indexed search found bibliography, not scan."
+    },
+    {
+      "id": "SHT-sutta36",
+      "catalogue": "https://suttacentral.net/api/suttaplex/sht-sutta36",
+      "sha256": "664fee093813ccce7cefd73439d498770f535995dfd44549157ba79ba08f29eb",
+      "edition": "SHT 32.41–57, 500.5, 1102, 1543, 1564, 2018, 2066, 2162",
+      "grade": "C",
+      "status": "indexed MN12-related collection, individual edition pages and manuscript relations not yet collated"
+    }
+  ],
+  "comparisons": [
+    {
+      "family": "DbSū1/SĀ684/AN10.21",
+      "loci": "DbSū1 §§ 3–7, 9; SĀ684 186c23–187a28; previous AN10.21/MN12 reading",
+      "grade": "B",
+      "observation": "Order of powers 3–7 dhyāna, faculties, dispositions, elements, paths matches SĀ684, T780/T781 and differs from Pāli order. §9 moral conduct of body, speech and mind, view and rebirth. Some restored letters. Digital composite, no direction of change."
+    },
+    {
+      "family": "DbSū2/SĀ348/SN12.22",
+      "loci": "DbSū2 §§ 2–11; SĀ348 98a13–b05; SN12.22:1–3",
+      "grade": "A/B",
+      "observation": "Ten powers/four assurances introduce dependent arising without enumerating the powers. After dependent arising, Pāli and Sanskrit explicitly describe teaching as open and manifest; SĀ348 98a18–20 says true instruction manifest and cutting flow of birth/death. The Pāli additionally has arising/cessation of five aggregates, absent at corresponding loci in Chinese and Sanskrit. Shared diligence in abandoning unskillful states associated with future suffering and welfare for self, other and both. Sanskrit partial restoration §4, more secure opening of §5; no identity of exact adjectives inferred. §9–11 goal peace/Nirvāṇa/awakening and fruitful practice. Formula introduces substantive exposition, not proof of no further instructions."
+    },
+    {
+      "family": "DbSū3/SĀ684",
+      "loci": "Chung pp.10–11 §§7–15, GRETIL §§7–16; T II186c06–16,187b04–06",
+      "grade": "B",
+      "observation": "The edited Sanskrit §8 begins with four right efforts; six groups, not seven, whereas Chinese has four mindfulness establishments first. §13 Sanskrit faith/energy/hrī/avatrāpya/wisdom; Chinese faith/energy/mindfulness/collectedness/wisdom. §7,9–11 share discovery of path and disciples following. §15.3–7 same order. §16 has no Sanskrit counterpart to Chinese statement of the ten powers exclusive to Tathāgata. Source page §8 has localized restorations, no blank for satipaṭṭhāna printed. Do not infer exclusion from Sanskrit tradition, interpolation or historical direction."
+    },
+    {
+      "family": "DbSū4/SĀ703/AN6.64/T802",
+      "loci": "Chung pp.28–29 §§7.1–8; T II189a20–b09 (explicit 189b06–08); related AN6.64:13; T XVII748c03–22",
+      "grade": "A/B",
+      "observation": "SĀ703 begins with instruction of sincere disciple, knowing true as true, then collectedness is right path. Sanskrit §§7.1–7 affirm samāhitasya ... nāsamāhitasya with restored letters, §7.8 editorial completion by analogy per fn123, §§7.9–7.10/8/9 not extant. Sanskrit cannot be cited as preserving final path/nonpath clause. Related Pāli six-power and later T802 clause are further controls; neither dictates a particular technique."
+    },
+    {
+      "family": "T757/MN12",
+      "loci": "T XVII599a05–21,599b11–28; MN12:56.1–3 (related MN36 narrative not newly collated)",
+      "grade": "B",
+      "observation": "T757 narrative recalls first dhyāna after rejecting self-mortification and describes all four before faculties of knowledge; MN12 at corresponding locus emphasizes insufficiency of austere practices without noble liberating wisdom. Must accommodate jhāna; does not establish historical priority or a shared precise technique."
+    }
+  ],
+  "remaining": [
+    "independent SF141 original, SF95 exact original print, SHT-sutta36 item-level catalogue/editions and collation",
+    "Waldschmidt 1932/1958 print/apparatus, restorations and manuscript surface collation; Chung 2009 only specified pages reviewed",
+    "older outstanding edition gaps retained in earlier checkpoint and coverage; do not treat as resolved or repeat verified witnesses"
+  ],
+  "propagation": [
+    "From Contemplation to Meditation Technique English draft: local variant, open teaching, jhāna counter-control",
+    "Queue: Comparative Studies; Satipaṭṭhāna as Contemplation of Dependent Arising; One Path, Many Perspectives; The Early Buddhist Path; Jhāna and Rethinking Threefold Training; Ethical Purification and From Ethical Purification to Jhāna; SN12.22 and SĀ348/684/703 Textual Studies. Preserve review gates and avoid duplication."
+  ]
+}

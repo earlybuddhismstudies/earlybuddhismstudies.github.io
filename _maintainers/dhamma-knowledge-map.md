@@ -290,3 +290,92 @@ G17 original owner SN56.7/SĀ409–410, SN56.8/SĀ408, SN56.10/SĀ411, SN56.41/S
 
 ### Integrated-path #90 checkpoint 44 — Tibetan impermanence and learning
 IP-139 D4060 shi22a5–23a3 partial quotation matches SĀ270 eight ordered similes/six abandoned items; SN22.102 different lists; quotation does not preserve closing aggregate contemplation instructions. IP-140 D318/T97/T98 learning toward confidence, joy, collectedness and removal of doubt; D4060 paired list excerpt omits sequel; later efforts/conduct/questions distinguish from passive acceptance. Contextual functional links, not identity or new universal sequence. Owner ethical-purification review; no graph-edge or grade promotion.
+
+
+### Integrated-path #90 checkpoint 47 — Arthavistara differentiated cultivation
+IP-141 owner D318/T97/T98 and bounded Or.15003/323, Or.15007/71, Hoernle 172/172a. T97 lists breathing, unattractiveness, four establishments and four truths together; other versions differ. Ethical recollection/gladness/collectedness and ten non-trainee factors connected, not AN10.2 fixed timetable. Or.15007/71 partial, no full sequence. Relations functional support/differentiation, neither identity nor avoidance of deliberate cultivation. Exact remaining edition inventory pending owner; no graph-edge or grade promotion.
+
+
+### Integrated-path #90 checkpoint 48 — further bounded Arthavistara Sanskrit evidence
+IP-142 four indexed printed-transcription readings Or.15007/211,334,540,570 (BLSF III.1 pp63,98,141,149–150), no PDF/facsimile access. Partial learning, cultivation, happiness, thorn, mortality and renewed existence; adjacent Daśottara/Saṅgītisūtra portions not AvDh. No complete reconstructed sequence, new graph edge, or grade. Remaining 21 owner leads open.
+
+
+### Integrated-path #90 checkpoint 49 — bilingual Arthavistara
+IP-143 revised TT VIII G Blatt A/B/C printed original transcriptions Hartmann–Maue1996 pp155–161, visually checked key pages. U6862a Vc partial Sanskrit plural establishment term; whole four/cultivation phrase supplied by comparative locus. Other damaged leaves preserve ethical reflection, impediments, joy and painful renewed existence; variant/abbreviated sequences, not identical lists or techniques. IP-144 exact catalogue access dispositions; no new graph edge or grade.
+
+
+### Integrated-path #90 checkpoint 50 — recovered Arthavistara conclusion
+IP-146 directly read published F Phug brag na338r6–338v6 (Alekseev2024 p39 table1), linking acquired non-trainee qualities, bodily formation purification, mind/wisdom release, non-accumulation through five named sense objects and cessation without reconnection. Later PK preserves conclusion; later MK stops before it. No satipaṭṭhāna or twelve-link chain in this excerpt, no new graph identity or grade. IP-145: all scoped catalogue/access leads dispositioned, exact missing originals recorded; broader discovery not exhausted.
+
+
+### Integrated-path #90 checkpoint 51 — owner reconciliation and reader audit
+IP-147 corrects SHT VII1699 to bounded (earlier SAT/ANA owner edition reading), adds overlapping IX3058, revised Wille catalogue and bounded Hartmann1992 p317 secondary quote. Distinct Chinese lists and Tibetan unnumbered establishment clause support coordinated cultivation, not identical methods or obligatory order. Non-trainee/ten-dwellings relation is bounded; Pāli five hindrances explicit, AvDh five unspecified. No new graph identity or grade. Reader preserves open synthesis and expandable evidence; no new independent corpus review.
+
+IP-148 CO-10 direct owner contact conjunction/succession controls: SĀ273, SĀ214, SN35.93; Up3.064 already IP-116. Related formulations, differing order; no universal microchronology or new graph identity.
+
+
+### Integrated-path #90 checkpoint 52 — feeling and paired contemplation
+IP-149/150 G20 owner original EBT comparison: Snp3.12 explicitly integrates four truths, paired conditional arising/cessation, and seeing feeling pass at repeated contact; MN137/MĀ163 deliberate ethical-affective supersession and reversed local sequence, MN10 feeling pairs and distinct SN36.31 usage. Contextual support for integrated contemplation/development; no exclusive technique, identity or new graph edge/grade. Exact nine verse relations individually dispositioned, no verified additional nutriment stanza. No reliance on later doctrinal commentary, no independent new manuscript reading.
+
+### Integrated-path #90 checkpoint 53 — SF289 edition access
+IP-151 direct printed transcription and apparatus: Or.15003/236 BLSF I p137 preserves damaged truth/cessation/renewed-existence wording; other SF289 page loci narrative or preservation context. No new graph identity, grade or seven-group enumeration. Five formerly unavailable page entries bounded; retain editorial restorations and unknown gaps.
+
+
+### Integrated-path #90 checkpoint 54 — Sanskrit printed evidence
+IP-152: SHT I 588/592 (pp261,263) bounded printed Mahāsudarśana evidence associates mortality/abandonment of attachment with goodwill and equanimity; not explicit jhāna or complete fourfold list. SHT790 distinguishes Vṛji non-decline from awakening groups; SHT789 tentative attribution and restorations prevent inference of three-round truths. No graph identity, new doctrinal grade or fixed sequence. Nine formerly unavailable entries reopened, two newly identified correction-volume constituents bounded.
+
+
+### Integrated-path #90 checkpoint 55 — differentiated numbered lists
+IP-153: SHT I427 is monastic non-decline, not bojjhaṅga; SHT431 overlaps embedded Mahāsudarśana mortality/attachment/pervasion with SHT588/592 but exact repeated locus and missing name unknown; SHT585 eight earthquake causes, not eightfold path. SHT425 giving/heaven and SHT513 crossing context, no complete path list. No doctrinal grade or new graph identity. Source: SHT I pp191–194,224–225,258–259; see IP-153. No new graph edge.
+
+
+- IP-154 / #90: SHT I618 pp274–275 (MPS14.16–24,28.46–29.4) juxtaposes effort, pain, signless concentration, conditioned separation and refuge; no surviving four-field answer or twelve-link series. SHT I694 pp314–315 (MPS42.13–44.5) preserves distinct attainment narrative and damaged arising/decay verse. No identity edge or causal clinical assertion. Four Nagarasūtra constituent catalogue gaps recorded separately from composite SF154; no independent recensions added.
+
+
+- IP-155 / #90: SHT III1002 p261 probable MPS10.8–14 preserves damaged motivation/contemplation expressions, full sequences in comparative notes only; no identity edge. SHT III967b p227 belongs to CPS27d.6–e.4, not MPS; traces of arising/decay and self-attribution, full rūpa formula in comparative note only. SHT1001 contextual nourishment/hindrances fragment and SHT IX2509 contextual grounds of liberation separately bounded, discourse identities not established. SHT IX2491 cart episode and 2508 nimitta traces not named attainment formulas. No new graph equation or temporal ordering.
+
+
+- IP-156 / #90: SN12.68:1–14 and SĀ351 T II98c01–99a05 (pinned EBS owner and direct original reread) distinguish personal conditional knowledge and knowledge that cessation of becoming is nibbāna from arahantship; well simile. Do not equate seeing with final liberation, assign unnamed fruit or derive a universal chronology. SHT VI1512 MPS34.125–135 traces chanda in royal appeal to value life, distinct from motivational vocabulary of right effort; no graph identity. SHT I680a NidSa30 catalogue only, exact text unavailable.
+
+
+- IP-157 / #90: SHT II680a pp36–40 preserves Sanskrit personal conditional knowledge, bhavanirodha/nirvāṇa wording, and the well simile through the damaged bodily-touch phrase; denial/ending not intact, Chinese/Pāli supplementation. No identity between conditional insight and final liberation, no inferred named attainment. SHT II685 fol119R–120 civic non-decline, not bojjhaṅga; SHT III866b–c monastic repeated reflection (twenty dharmas trace), 869 joy/collectedness traces, VII1654/IX2981 bounded AvDh and distinct Saṅgīti loci. No graph identity or fixed chronology.
+
+
+- IP-158 / #90: SHT VIII1875 p66 directly preserves subsidiary-defilement abandonment, collecting mind, damaged formation-calming/emptiness/craving and aggregate-hollowness traces, wisdom maturation and abandoning unwholesome/purifying wholesome qualities. Four-truths wording damaged and partly interlinear. No full satipaṭṭhāna or twelve-link formula. SHT IX3097+3494+4564 pp349–350 preserves partial recurring monastic review, aggregate decay (3097), illness/mortality and ownership of actions in joined materials. AN5.57/10.48 thematic comparison, not direct list equivalence. IX2215 physically juxtaposes Daśottara and AvDh as separate discourses. No identity edge or mandatory chronology. See IP-158 for OCR-only early-volume entries and limits.
+
+
+**IP-159 (One Path, Many Perspectives #90):** H322 293b5–294b6, N303 300a5–301a5 and Q984 201a–b directly document twenty-two recurrent renunciant reflections combining conduct, aggregates, mortality, separation and kamma ownership; H/N separately name breath and mindfulness establishments (H295b4–296a1/N302a3–b1) and joy-to-collection sequence. Same Tibetan translation family, bounded reading, not an identical AN 5.57/10.48 list or universal satipaṭṭhāna equivalence. See [IP-159](integrated-path/thematic-one-path-many-perspectives-20270102.md) for precise source boundaries and new unresolved editions.
+
+
+**IP-160 (#90):** Chizhing Cz089-011 447b7–448b7 e-text supports recurring monastic review of conduct, seclusion, aggregate impermanence/corelessness, birth, aging, illness, death, separation and ownership of actions; 450a1 separately names breath mindfulness and mindfulness establishments. Tashiyangtse 416a–b and Ulaanbaatar 365b–366a selected original manuscript images corroborate mortality and kamma reflections, not an identical list or a universal satipaṭṭhāna identity. Seven original edition images show shorter conclusion; Chizhing transcription ending unverified. Exact witness ledger in IP-160.
+
+
+### IP-161 — Tibetan Arthavistara contextual source review
+
+The integrated-path dossier now records selected original-image readings in Chizhing, Dodedrak, Dongkarla, Neyphug, Phajoding Ogmin and Khangsang, and the modern Pedurma comparative print. Chizhing's original 451a continues beyond its e-text cutoff into the non-trainee factors and compact closing; Dongkarla's exact final folio remains unmapped. Berlin and Dragon exact originals remain unavailable. This contextual family supports differentiated coordinated cultivation, not an identity of mindfulness establishments, dependent arising and all other frameworks. See [integrated path IP-161](/one-path-many-perspectives.html#avdh-tibetan-round63) and its witness register; no additional independent early recension or full collation is claimed.
+
+
+### IP-162 — Peking edition control of city and impermanence texts
+
+Q5595 thu80b3–83a7 and Q5561 sha24a5–25a5 directly checked from e-text and selected original images. City mapping distinguishes six sense fields, four consciousness stations, body-directed mindfulness, calm/insight, four truths, eightfold path; preceding answers separately treat contact fields, elements, food and appropriated aggregates. Adjacent discourse 83a8–83b4 separately names seven supporting factors for right collectedness. Q5561 confirms the six abandoned qualities and eight similes in D4060/SĀ270 but does not include full Pāli/Chinese aggregate instructions. See [city edition check](/one-path-many-perspectives.html#peking-city-round64) and [impermanence edition check](/one-path-many-perspectives.html#peking-impermanence-round64). No independent early recension or identity of all frameworks inferred.
+
+
+### IP-163 — aggregate contemplation and three practice groups
+
+AN9.66:1.3–2.1 explicitly gives the five aggregates subject to grasping as the target of abandonment through four establishments of mindfulness. AN9.76 and 9.86 occur in received abbreviated range instructions AN9.74–81 and AN9.84–91, applying the corresponding four right efforts and bases to the same target. AN9.92:3.1–4 confirms corresponding application. This is shared functional direction, not identical definitions or an exclusive method; AN9.73:2.3–6 also explicitly generates and maintains kusala, AN9.83/92 name collectedness and striving. Preserve khandha/upādānakkhandha distinction (SN22.48/SĀ55), MN28/MĀ30, Chinese obstruction-list variation (MĀ206/EĀ51.4). See [integrated path IP-163](/one-path-many-perspectives.html#an9-aggregates-shared-training-round65). The newly added research-register family includes exact 16 received Pāli units and 3 pinned legacy rows, not 30 independent texts.
+
+### IP-164 — Aggregate/field truth bridge, register reconciliation
+
+SN22.48/SĀ55 distinguish aggregates and grasping aggregates (SĀ55 explicitly connects the latter to defilements). MN28/MĀ30 connect the conditioned aggregate assembly to seeing dependent arising and to non-hostility, but their closing sequences differ (attachment cessation vs disenchantment and liberation). SN56.13/14 change the first-truth object while retaining the other three definitions; compare structural, not direct, SĀ71/SĀ233. SĀ71's concluding ten-member list links AN10.20/EĀ46.2, with divergent definitions. Source pins and dispositions: integrated-path register IP-164. No identity of all methods or unconditioned aggregates inferred.
+
+### IP-165 — MN38 gradual-training context and conditional sensory response
+
+MN38:30/40 contrasts appropriation and nonappropriation of all three kinds of feeling across sense experience; 31–39 details gradual training, not present as intervening sequence in MĀ201. EĀ21.3 concerns conception only; SHT V1114/1166 preserve opening dispute, not later complete sequence (IP-49/53 exact printed/supplemented and limited facsimile readings reused). Related formula groups now dispositioned, not counted as whole parallels. AN10.99:25/27/29 explicitly distinguishes jhāna from completion; AN4.198:13–14 shows four truths/influx knowledge following jhāna. Neither universal fixed sequence nor mere single technique inferred. See integrated-path IP-165.
+
+**IP-166 / #90 — source access checkpoint:** Direct printed composite Tripāṭhī 1962 NidSa §§5.20–35 (pp100–104) corroborates cessation/path but extends inquiry through formations to ignorance (p101 n6 expressly contrasts Pāli reciprocal consciousness/name-and-form); distinguish this from SF6 apparatus and SN12.65. Four constituent transcriptions remain unverified; no independent witness count. See #90 IP-166.
+
+**IP-167 / #90 — recurring ethical and existential reflection:** AN5.57 §§1–6 abandonment/weakening of intoxication, desire and misconduct; §§7–11 noble disciple universalizes each subject and cultivates arising path. AN3.39/MĀ117 overlap in vulnerability and reversal of revulsion; MĀ117 first jhāna precedes reflection; EĀ22.8 seeks deathless, no fivefold formula. MN135/MĀ170 and partial Tocharian formula/verse context are distinct thematic relationships. No identity with satipaṭṭhāna or fixed sequence. Frozen rows310/490, EBS owner reviews reused. See IP-167.
+
+**IP-168 / #90 — aggregate contemplative applications:** Frozen rows1072–1074/1727/1767–1768/1799/2383 connect explicit knowing/understanding/dispassion/abandonment (SN22.24/SĀ3–6), non-delight (SN22.29/SĀ7), wise attention and impermanence (SN22.51–52/SĀ1–2), and past/future/present practice (SN22.9–11/SĀ8/79/Up9.001). Direct Tibetan D4094 nyu77b.5–7 uses not-self with past equanimity, future non-delight, present disenchantment/dispassion; repeated form after other four retained. Shared goal, distinct received formula; no aggregate ladder. Anicca and CO10 owner comparison. SHT IV30a/Kha ii9a bounded excerpts; H150/69/Zhang1996 exact originals inaccessible. See IP-168.
+
+**IP-169 / #90 — stream-entry and stage-specific functions:** SN12.33/SĀ356 fourfold knowledge of eleven links, SN12.41/AN10.92/SN55.28 and SĀ845/846 three frameworks; AN9.27/28 omit separate noble-method exposition, SN55.29 retains it in abbreviated form. SN22.122/123/SĀ259/EĀ34.1/SHT IV30e plus SN47.4/SĀ621 distinguish repeated objects from stage-specific functions; no further fruit or fixed aggregate ladder. RS5 CKM237 fourth discourse adds explicit four jhānas to seven groups, not an eight-stage progression. See IP-169 register and owner provenance.

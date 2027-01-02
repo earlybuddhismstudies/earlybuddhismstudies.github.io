@@ -24,4 +24,7 @@ A specific later criterion of accomplishment is attested across Sanskrit, Chines
 
 ## Open
 
-Peking direct folio images, original Sanskrit print/apparatus, the exact D 4091 catalogue/translation genealogy, and T 1605 Sanskrit/Tibetan loci remain open, not negative results. Other later edition families remain in G21. Route to Satipaṭṭhāna, Paṭiccasamuppāda, Vedanā/Phassa as relevant and Comparative Studies; only reception claims may use these treatises as authorities. No physical manuscript collation. 
+Peking direct folio images, original Sanskrit print/apparatus, the exact D 4091 catalogue/translation genealogy, and T 1605 Sanskrit/Tibetan loci remain open, not negative results. Other later edition families remain in G21. Route to Satipaṭṭhāna, Paṭiccasamuppāda, Vedanā/Phassa as relevant and Comparative Studies; only reception claims may use these treatises as authorities. No physical manuscript collation.
+
+## G21b follow-up
+Hirakawa's [1978 index](https://prajnaquest.fr/downloads/BookofDzyan/Sanskrit%20Buddhist%20Texts/abhidharmakosa_bhasya_index_tib-skt_1978.pdf), guide p. iii and entries skad cig mar (kṣaṇikatas), skad cig ma drug cu rtsa lña and se gol, identifies Q 5591 ngu 14a.3 and gu 177b.6. Index-based, not direct images. [Kotani 2020 abstract](https://doi.org/10.4259/ibk.69.1_418) identifies D 4091/P 5592 as the concise Sūtrānurūpā commentary ascribed to Saṃghabhadra and argues for summary rather than pre-Bhāṣya status based on an internal cross-reference. See [G21b](abhidharmasamuccaya-samadhi-edition-review-20270102.md). No new chronology of the atomic criterion inferred.

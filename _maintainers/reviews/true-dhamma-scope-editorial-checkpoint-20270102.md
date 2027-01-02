@@ -1,0 +1,37 @@
+# Recognizing the True Dhamma — scope and reader editorial checkpoint, 2027-01-02
+
+Parent verified checkpoint: `c571ef7dcc7a6370d1402d0ed639c7d627bc3c12`. Reused EBS original-language evidence, notably the already maintained [prediction review](/study/source-context-audit.html#true-dhamma-prediction-20270101) and [additional relationship witnesses](/study/source-context-audit.html#true-dhamma-transmission-layers-20270101). This is a bounded editorial synthesis, not another full corpus collation. No external web search was necessary. Directly rechecked the pinned Roth §§9–12, T 60 T I 857c28–858a01, T 1428 T XXII 923c09–11 and T 1451 T XXIV 352a21–b01 to confirm the new reader phrasing. Other exact loci reused from the EBS direct review.
+
+## Scope map and counter-controls
+
+| Research question | Reused directly documented EBS family / witness class | Required caution |
+|---|---|---|
+| Authority and practical validation | DN 16/AN 4.180/DĀ 2/SF 245/T 5–7/EĀ 28.5/D4094 and Kṣudrakavastu; AN 3.65/MĀ 16; MN 95; AN 7.83, AN 8.53; Vinaya dispute procedure | Do not equate agreement, provenance and practical fruit; separate other-recension and later carriers. |
+| Right and false Dhamma | AN 10.191/SĀ 1052; AN 10.189/170/SĀ 1051; SĀ 1060–1061; MN 9/SĀ 344/MĀ 29/SF 172; AN 10.147/134; MN 60 and partial Sanskrit | Not proof that ten action courses alone exhaust training; tenfold path, collectedness and release explicit. |
+| Preservation, replacement, misunderstanding | SN 20.7/SĀ 1258; SN 16.13/SĀ 906/SĀ² 121; AN 2.20, AN 2.41, AN 5.88, MN 70/MĀ 195; lexical Pāli and Chinese registers; Vinaya teaching and recitation duties | Distinguish variants, actual mishearing, later editorial explanations and hypothesized chronology. |
+| Decline and duration | SN 47.25 and related group/SĀ 629; AN 5.79; AN 8.51/MĀ 116 and related Gotamī witnesses | Received predictions vary; not a shared precise calendar or historical cause. Remaining indexed Gotamī relationship loci have bounded dispositions in 1 January's EBS dossier, including T 1425, T 1461, T 156.7, T 196.9 and Lokottaravāda guru-dharma files. Not independent full Vinaya/manuscript collation. |
+| Study and cultivation | AN 5.26, AN 5.73–74, MN 75/MĀ 153; MPS illness and signless collectedness; Daśabalasūtra 4/SĀ 703/AN 6.64; DN 29/DĀ 17; T 1451/D1 administrative case | Study alone not sufficient; collectedness and concrete methods cannot be removed from the early evidence. |
+
+## Access limitations carried forward, not repeated searches
+- Original Hartmann 1991 SF 49/54/58, Enomoto 1985 SF 16, Pischel 1904a SF 132 and Pischel/Hosoda mapping for SF 80, Waldschmidt 1968 SF 272, 1951 apparatus/SHT I 399 fol.180 and related SF 122: editions or independent collation not obtained; available partial/readable editions and images separately documented. SF 285 checked in print; no independent surface collation.
+- DĀG 15 and Kāmaṭhika full editions remain inaccessible; tentative DĀG excerpts, related fragment and mnemonic comparisons recorded. Do not equate a quoted provisional passage with complete witness access.
+- Original Lévi 1910 SF 95/96 and SF 141 print, Tripāṭhī 1962 SF 172/174 and Chung/Fukita 2020 apparatus remain uncollated; later print/digital partial evidence distinguished. Additional indexed fragment leads and manuscript surfaces remain explicitly qualified, including SHT IV 32.66 side-label discrepancy and Or.15015/266 tentative attribution.
+- Wider Vinaya: Peking separate collation, Sanskrit manuscript surfaces and standalone Chinese Mūlasarvāstivāda dispute-chapter access remain unresolved. No statement that unavailable witnesses are absent or support the hypothesis.
+- Corpus screens: Pāli 618 segments / 193 groups; Chinese T99 343 occurrences / 126 groups; T100/T101 46 occurrences / 23 groups. Earlier dispositions retained. These are bounded research screens, not exhaustive cross-language semantic concordances. All exact EBS source references remain in the full dossier; not declaring all possible new parallels discovered.
+
+## Editorial promotion of already checked evidence
+The numerical prediction is not stable across the founding accounts. Pāli Kd 20:1.6.4–14, T 60 (T I 857c28–858a01) and the Mahīśāsaka Vinaya (T XXII 186a) retain the thousand-to-five-hundred-year reduction. The Dharmaguptaka Vinaya (T XXII 923c09–11) instead says that without women going forth the teaching would endure five hundred years, without stating that reduction. The corresponding Tibetan Mūlasarvāstivāda account (D 1 da 121a.6–7) states a thousand years without defect or decline but lacks the explicit five-hundred-year reduction at that locus. The witnesses do not give one consistent timetable. They cannot establish that the presence of women caused historical decline.
+
+A distinctive version of the Lokottaravāda Bhikṣuṇī Vinaya (Roth §§9–12) affirms that women can attain all four fruits. In §12 the Buddha's reflected concern is that repeatedly refusing Ānanda could change his mind and that the teachings he had heard could become confused or forgotten (sammoha, sammoṣa). The narrative thus explicitly introduces the preservation of learned Dhamma into its treatment of the numerical prediction. This is a local narrative variant, not proof of the historical cause of any later doctrinal change.
+
+A related administrative case is even more concrete. The Chinese Mūlasarvāstivāda Vinaya T 1451 (T XXIV 352a26–b01) says that repeated joint communal transactions became so numerous that they obstructed instruction, reading and recitation, and reflection (教授讀誦思惟). The remedy was to conduct most business separately while retaining specified shared procedures. The Tibetan counterpart (D 1 da 121b.1–3) likewise records the obstruction of study and cultivation. The practical concern is to protect time for learning and practice, not to reject discipline or to blame one of the communities.
+
+The reader now states the evidence levels, links primary edition loci and distinguishes documented obstruction of learning from hypothesized institutional degeneration. Dependent From Contemplation and Early Buddhism and Theravāda receive the administrative case and Swedish translation; the source-context audit already contains the full review. The evidence does not establish an unbroken or broken genealogy of a later method.
+
+## Editorial illustration check
+Inspected the exact current illustration `assets/lotus/themes/recognizing-the-true-dhamma.webp`, SHA256 `041cac2bbfeca844e12f0c3a99ffac35b0d0ccda8d22cfb1e8a6a075b5acbdde`, 540×360. It depicts a repaired wooden drum, tied palm leaves and spare pegs; restrained sepia linework, open background, no representation of Buddha. Content and visual-art style correspond to study topic. This does not substitute for actual responsive day/night review in the browser.
+
+## Publication state
+Draft until genuine responsive review. Preserve input digest and actual workflow evidence; exact HTTPS review reference must be the genuine reviewed artifact/review. No approval or live-publication claims before verification.
+
+Local page-factory plan: draft preview digest `4be2de0a47d8d4400f7ed32cd46439bdde43c9346ce3715219f832910e32e838`; no content or primary-source blockers. ScopeParser: 413 texts, 411 Swedish keys, zero retired, two deliberately English draft-only notices. The four approval requirements remain; no responsive approval claimed. Dependent full-workspace quality not tested by this partial local checkout.

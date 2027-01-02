@@ -1,0 +1,487 @@
+{
+  "date": "2027-01-02",
+  "status": "direct bounded six-version Garbhāvakrānti opening comparison across collections; associated Pāli/Āgama controls; no new formal mnemonic",
+  "prior": "_collections/uddana-ksudrakavastu-second-door-tenth-nanda-opening-20270102.json",
+  "ebs_first": {
+    "consulted": [
+      "_collections/README.md",
+      "_collections/uddana-ksudrakavastu-second-door-tenth-nanda-opening-20270102.json",
+      "_research-memory/primary-sources.json",
+      "_maintainers/samyutta/sn12-register.json",
+      "study/paticcasamuppada/index.html"
+    ],
+    "gap": "No crosswalk between embedded Garbhāvakrānti and standalone Ratnakūṭa/T317 versions in the EBS collections register; existing SN12 register already documents different name-and-form definitions. External search limited to identification of standalone sources, edition boundaries, source dependence and surviving Sanskrit evidence. Reused EBS primary edition pins."
+  },
+  "scope": {
+    "D6": "D 6 tha 125a3–129b2 (electronic entries 1978–2049 inclusive, 72 incl folio markers; final shared line begins first week). 125a3–126b6 previously previewed; now read as continuous unit. Resume at 129b2 (shared line).",
+    "C1451": "T1451 juan 11 253a23–254a29 (opening through five-aggregate reflection, 94 Taishō line entries; earlier preview overlaps). Resume 254b1.",
+    "D57": "D 57 dkon brtsegs ga 205b1–7 (title/opening sample), 210b6–214a6 (57 electronic entries including markers, main teaching opening) plus 236b1–7 (ending sample). Resume 214a7 for weekly sequence; preceding narrative between opening and discourse not continuously reviewed.",
+    "D58": "D 58 ga 237a1–239b2 (42 electronic entries incl markers, title and opening) and 248a1–7 (ending sample). Resume 239b3. Next title T59 at 248b1 confirms boundary.",
+    "C310_13": "T310 juan55 322a15–323a8 (opening through five-aggregate reflection), 326a24–326b4 (ending sample); resume 323a9.",
+    "C310_14": "T310 juan56 326b11–29 (title/opening sample) and 328a4–329a16 (main teaching, resume 329a17); juan57 336c8–20 (ending sample). No continuous narrative between samples.",
+    "T317": "T317 886a3–887a20 (title through reflection; 886a6–887a20 main text) and 890b24–29 (ending sample); resume 887a21.",
+    "limit": "Seven electronic placements of six transmitted translations (C1451/C310[14] one translation in two placements). Only selected openings and closing samples; no entire Garbhāvakrānti witness certified. No independent Sanskrit copy or physical image reviewed."
+  },
+  "sources": [
+    {
+      "edition": "D 6 Vinaya Kṣudrakavastu",
+      "revision": "ac7a080e3910255247c6846a684bcab21698449e",
+      "path": "derge-kangyur-tags/010-tagged.txt",
+      "git_blob": "76dcdb302a5e205daa6f6958e4b67d0031710d33",
+      "url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/010-tagged.txt",
+      "ranges": [
+        "tha 125a3–129b2 (1978–2049)"
+      ],
+      "mode": "direct bounded reading"
+    },
+    {
+      "edition": "T1451 juan11",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T24/T24n1451/011.txt",
+      "git_blob": "84bd9d08eda5fb57c6a938f6a5792669d727736b",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T24/T24n1451/011.txt",
+      "ranges": [
+        "253a23–254a29"
+      ],
+      "mode": "direct bounded reading"
+    },
+    {
+      "edition": "D 57 Tibetan Ratnakūṭa chapter 13",
+      "revision": "ac7a080e3910255247c6846a684bcab21698449e",
+      "path": "derge-kangyur-tags/041-tagged.txt",
+      "git_blob": "5a478c7282ec0d254e9909824149017f94f5b19d",
+      "url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/041-tagged.txt",
+      "ranges": [
+        "ga 205b1–7",
+        "210b6–214a6 (3365–3421)",
+        "236b1–7"
+      ],
+      "mode": "direct bounded reading"
+    },
+    {
+      "edition": "D 58 Tibetan Ratnakūṭa chapter 14",
+      "revision": "ac7a080e3910255247c6846a684bcab21698449e",
+      "path": "derge-kangyur-tags/041-tagged.txt",
+      "git_blob": "5a478c7282ec0d254e9909824149017f94f5b19d",
+      "url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/041-tagged.txt",
+      "ranges": [
+        "ga 237a1–239b2 (3784–3825)",
+        "248a1–7; next title 248b1"
+      ],
+      "mode": "direct bounded reading"
+    },
+    {
+      "edition": "T310 (13) Bodhiruci, juan55",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T11/T11n0310/055.txt",
+      "git_blob": "f85cf3f2416466c5b0f77bc3638626c04d5721b7",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T11/T11n0310/055.txt",
+      "ranges": [
+        "322a15–323a8",
+        "326a24–326b4"
+      ],
+      "mode": "direct bounded reading"
+    },
+    {
+      "edition": "T310 (14) Yijing, juan56",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T11/T11n0310/056.txt",
+      "git_blob": "cf4f167e2c0421a26a6c2c2bd325694e83d0a2ce",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T11/T11n0310/056.txt",
+      "ranges": [
+        "326b11–29",
+        "328a4–329a16"
+      ],
+      "mode": "direct bounded reading"
+    },
+    {
+      "edition": "T310 (14) Yijing, juan57",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T11/T11n0310/057.txt",
+      "git_blob": "5a410d33cbf3c1a65c3f4599eb06518ba31e78d1",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T11/T11n0310/057.txt",
+      "ranges": [
+        "336c8–20"
+      ],
+      "mode": "direct bounded reading"
+    },
+    {
+      "edition": "T317 Dharmarakṣa",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T11/T11n0317/001.txt",
+      "git_blob": "6c3ac9bd9a6d5715895fca71b7e23e36fa4b5c92",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T11/T11n0317/001.txt",
+      "ranges": [
+        "886a3–887a20",
+        "890b24–29"
+      ],
+      "mode": "direct bounded reading"
+    },
+    {
+      "edition": "Pāli MN38",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/mn/mn38_root-pli-ms.json",
+      "git_blob": "6e35868d579d45c23e5e95e76aa345f81f69c687",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/mn/mn38_root-pli-ms.json",
+      "ranges": [
+        "26.1–27.4",
+        "28.1–2 context"
+      ],
+      "mode": "direct bounded teaching control"
+    },
+    {
+      "edition": "MĀ 201",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "path": "html_text/lzh/sutta/ma/ma201.html",
+      "git_blob": "7d9b77928f20bd4d5f37662e6fa8176ef3d26eed",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ma/ma201.html",
+      "ranges": [
+        "T I 769b23–769c11"
+      ],
+      "mode": "direct bounded teaching control"
+    },
+    {
+      "edition": "Pāli DN15",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/dn/dn15_root-pli-ms.json",
+      "git_blob": "5a4fa6ea98d32c1b77c8e20b8fa1877bf4e8c5fc",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn15_root-pli-ms.json",
+      "ranges": [
+        "21.1–22.6"
+      ],
+      "mode": "direct bounded teaching control"
+    },
+    {
+      "edition": "Pāli SN12.2",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/sn/sn12/sn12.2_root-pli-ms.json",
+      "git_blob": "22fcfa11b9b556a038c35a3a5063023ed42921db",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn12/sn12.2_root-pli-ms.json",
+      "ranges": [
+        "11.1–7"
+      ],
+      "mode": "direct bounded definition control"
+    },
+    {
+      "edition": "SĀ298",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "path": "html_text/lzh/sutta/sa/sa201-300/sa298.html",
+      "git_blob": "f98410046e847d57b4660ecb613e04050e2692e5",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa201-300/sa298.html",
+      "ranges": [
+        "T II 85a28–85b2"
+      ],
+      "mode": "direct bounded definition control; EBS SN12 register already documents"
+    },
+    {
+      "edition": "Pāli SN10.1",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/sn/sn10/sn10.1_root-pli-ms.json",
+      "git_blob": "4db4df3f6e2fd21e6f0230a87bf0fa5e8dcb694d",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn10/sn10.1_root-pli-ms.json",
+      "ranges": [
+        "whole short verse discourse"
+      ],
+      "mode": "direct bounded developmental-stage control; further week crosswalk open"
+    }
+  ],
+  "secondary": [
+    {
+      "author": "Robert Kritzer",
+      "title": "Tibetan Texts of Garbhāvakrāntisūtra: Differences and Borrowings",
+      "publication": "ARIRIAB XV (2012), 131–145",
+      "url": "https://www.academia.edu/6315789/Tibetan_Texts_of_Garbh%C4%81vakr%C4%81ntis%C5%ABtra_Differences_and_Borrowings",
+      "consulted": "selected article introduction, comparison/possible borrowing discussion and reference ranges only; not full review",
+      "observation": "Chinese derivation of D57/D58, possible cross-borrowing; Peking 760 (14), wi 248a3–282b4 (long version); physical print checks remain open."
+    },
+    {
+      "author": "Robert Kritzer / 84000",
+      "title": "The Teaching to the Venerable Nanda on Entry into the Womb, Toh 58",
+      "url": "https://84000.co/translation/fa9f5570-ea36-4fcf-b394-bf5109190105",
+      "consulted": "introduction and bibliography; not translation of whole discourse",
+      "observation": "Identifies T317 as early Chinese translation, T310 (13) and (14), T1451/T310(14) extraction, D57/58 Chinese-derived and D6 Sanskrit-derived; no extant whole Sanskrit manuscript known, quotations in later works. Later doctrinal sources are transmission evidence only."
+    }
+  ],
+  "local": [
+    {
+      "topic": "Physical and collection placement",
+      "D6": "tha 124b6–129b2; titled teaching in a Vinaya narrative previously read",
+      "C1451": "253a16–254a29; title 入母胎經 embedded within Nanda cause-story",
+      "D57": "ga 205b1–7 title as chapter 13, long Nanda story Kapilavastu; 210b6–211a2 Campā discourse",
+      "C31014": "326b11–29 chapter 14 opens with heard formula and Nanda story Kapilavastu; 328a4–11 Campā discourse",
+      "D58": "237a1–6 chapter 14; shorter independent Śrāvastī discourse with Nanda and 500 monks",
+      "C31013": "322a15–23 chapter 13; Śrāvastī, Ānanda and 500 monks",
+      "T317": "886a3–12 Śrāvastī, Nanda, 500 monks; changes the name to Ānanda at 886b3",
+      "result": "D/C Ratnakūṭa reverse long and short chapters. T1451 identifies the tenth child, T310 gives a free-standing opening. D57/58 add Mahāyāna invocatory/title framing, not evidence that the underlying srāvaka narrative first originated there. Different collection placement and headings do not prove chronological sequence."
+    },
+    {
+      "topic": "Three conditions and intermediate existence",
+      "D6": "125a3–7 parent union, suitable mother and gandharva present/ready; explicitly glosses dri za as intermediate being; colors/limbs/destinations; no directional detail",
+      "C1451": "253a23–253b6 intermediate aggregates, direction of travel by destination",
+      "D57": "211a2–211b2 intermediate aggregates, directions as C; D58 237a6–237b1 has conditions, no colors or directions in this unit",
+      "C31014": "328a11–23 matches C1451; C31013 322a24–29 shorter opening",
+      "T317": "886a13–17, 26–b3 uses old translation terms 來神/精神; not automatically metaphysical self; no detailed color classification here",
+      "control": "MN38:26.1–4 and MĀ201 769b23–26 give three conditions with gandhabba/香陰, but do not define intermediate-being taxonomy in that selected formula. DN15:21–22 relates consciousness and name/form in womb and mutual support without naming gandharva. Do not equate all received terms or infer that the whole detailed doctrine is present in early formula."
+    },
+    {
+      "topic": "Ancient conception obstacles and cyclic details",
+      "D6": "125b1–126a7: three/five/seven days, soil simile, dual purity/physical obstacle and matched power/kamma list; explicit positive repeated list 126b1–6",
+      "C1451": "253b7–27: three/five/half month/month, soil simile, compressed obstacle/matched status list",
+      "D57": "211b2–212a5 matches C numerical scheme and direction, D58 237b1–6 shorter obstacle list without soil simile",
+      "C31014": "328a24–328b15 same family; C31013 322a24–322b9 shorter list",
+      "T317": "886a13–b3 varying terminology, claims matched status and intention",
+      "result": "Specific medical, social and gender assumptions vary; no clinical authority or judgement about infertility, social rank, pregnancy or gender. Positive repetition in D6 against concise C is material transmission evidence, not proof which is original."
+    },
+    {
+      "topic": "Misapprehension and refuge imagery",
+      "D6": "126b7–127a3 two groups of ten erroneous perceptions (weather/noise, then shelter); no explicit opposite-parent attraction/aversion pair here, earlier names two possible dispositions",
+      "C1451": "253b28–253c9 explicit sex-specific attraction/aversion, shorter weather series plus ten shelter perceptions",
+      "D57": "212a5–212b4 close to Chinese, D58 237b6–238a7 distinguishes attraction/aversion and two merit groups imagining poor or luxurious shelter",
+      "C31014": "328b16–26 close to C1451; C31013 322b10–27 two merit groups same as D58",
+      "T317": "886b3–10 changes interlocutor name; poor/rich shelter contrast",
+      "result": "The same shelter motifs can be sorted as numbered cues or two qualitative groups; neither such doctrinal enumeration nor title is a formal uddāna. No modern psychological claim about fetal mental states."
+    },
+    {
+      "topic": "Conditional arising, four similes and elements",
+      "D6": "127a4–129a5: butter, four color/insect similes each expanded, four elements, dry flour/ash, water/oil, decomposing meat, blown sugar using lotus root, seed and fire. Body not identical to or independent from parents, joint conditions rather than single cause.",
+      "C1451": "253c10–254a21 abbreviated fourth insect simile; explicitly consciousness has parental material as support, interdependent causes give rise to consciousness; blown sugar hollow like lotus root; seed and fire",
+      "D57": "212b4–214a2 close to C with abbreviated fourth comparison; D58 238b1–239a7 groups four insect bases in one condensed statement, seed simile dialogue about gradual growth",
+      "C31014": "328b27–329a9 close to T1451; C31013 322b27–323a5 grouped four and seed dialogue",
+      "T317": "886b11–887a14 butter, four insect sources with wheat instead of dung and fruit name, lotus flower/wind instead of blown sugar, seed and fire",
+      "result": "A stable causal teaching is elaborated or compressed by witness. Ancient spontaneous-generation analogies are not scientific assertions endorsed here. No claim that these passages present the full twelvefold chain."
+    },
+    {
+      "topic": "Name and form; non-praise of becoming",
+      "D6": "129a5–129b2 name four mental aggregates, form early body; does not praise becoming; birth, dwelling, arising associated with suffering/illness/aging and death; no explicit five clinging-aggregate label in this bounded wording",
+      "C1451": "254a21–29 name four mental aggregates, form kalala; five clinging aggregates explicitly; birth=suffering, dwelling=illness, growth and decay=age/death",
+      "D57": "214a2–6 same four mental and five clinging aggregates; D58 239b1–2 same four mental and five clinging aggregates but shorter denunciation",
+      "C31014": "329a9–16 close C1451; C31013 323a5–8 four mental aggregates and condensed non-praise",
+      "T317": "887a13–20 old idiom 色、痛痒、思想、生死之識 / 名色, non-praise, exact segmentation less clear than later translations; do not normalize it uncritically",
+      "controls": "SĀ298 T II 85a28–85b2 four non-material aggregates as name, whereas SN12.2:11.2–3 feeling, perception, volition, contact, attention. Reuse earlier EBS MN9/MĀ29 comparison and SN12 register; not proof of relative antiquity or of a single necessary interpretive scheme."
+    },
+    {
+      "topic": "Ending samples",
+      "D57": "236b1–7 prior aspiration as sense-restraint foremost and black/white/mixed actions; C31014 336c8–20 same ending as prior T1451 262a7–19",
+      "D58": "248a1–7 examination of not-self and release; Nanda Dhamma eye, 500 monks liberated, chapter 14 ends",
+      "C31013": "326a24–326b4 Ānanda Dhamma eye, 500 liberated; T317 890b24–29 Ānanda Dhamma eye, 500 liberated",
+      "result": "Short and long closure differ; T317 shifts from Nanda to Ānanda. Do not transfer the assembly's release to Nanda in short versions or prejudge intervening long narrative. Continuous ending not yet read."
+    }
+  ],
+  "mechanical_crosscheck": {
+    "method": "select inclusive Taishō line anchors, strip punctuation/spacing only, trim before 雖有母胎, Levenshtein code-unit edit distance",
+    "A": {
+      "witness": "T1451",
+      "range": "253a23–254a29",
+      "length": 1559
+    },
+    "B": {
+      "witness": "T310 (14)",
+      "range": "328a11–329a16",
+      "length": 1558
+    },
+    "distance": 22,
+    "edits": [
+      [
+        321,
+        321,
+        "若",
+        "",
+        "便難燥云何不入若父精出時母精不",
+        "即便難燥云何不入父精出時母精不"
+      ],
+      [
+        344,
+        343,
+        "入",
+        "受",
+        "出若俱不出皆不入胎若母不淨父淨",
+        "出若俱不出皆不受胎若母不淨父淨"
+      ],
+      [
+        368,
+        367,
+        "根",
+        "陰",
+        "淨亦不受胎若母根門為風病所持或",
+        "淨亦不受胎若母陰處為風病所持或"
+      ],
+      [
+        369,
+        368,
+        "門",
+        "處",
+        "亦不受胎若母根門為風病所持或有",
+        "亦不受胎若母陰處為風病所持或有"
+      ],
+      [
+        479,
+        478,
+        "虫",
+        "蟲",
+        "高下凹凸或內有虫食爛壞不淨若母",
+        "高下凹凸或內有蟲食爛壞不淨若母"
+      ],
+      [
+        667,
+        666,
+        "鬧",
+        "閙",
+        "雲霧想或聞大眾鬧聲作此想已隨業",
+        "雲霧想或聞大眾閙聲作此想已隨業"
+      ],
+      [
+        746,
+        745,
+        "胎",
+        "生",
+        "即入母胎應知受胎名羯羅藍父精母",
+        "即入母胎應知受生名羯羅藍父精母"
+      ],
+      [
+        828,
+        827,
+        "虫",
+        "蟲",
+        "當善聽如依青草虫乃得生草非是虫",
+        "當善聽如依青草蟲乃得生草非是蟲"
+      ],
+      [
+        835,
+        834,
+        "虫",
+        "蟲",
+        "虫乃得生草非是虫虫非離草然依於",
+        "蟲乃得生草非是蟲蟲非離草然依於"
+      ],
+      [
+        836,
+        835,
+        "虫",
+        "蟲",
+        "乃得生草非是虫虫非離草然依於草",
+        "乃得生草非是蟲蟲非離草然依於草"
+      ],
+      [
+        848,
+        847,
+        "虫",
+        "蟲",
+        "依於草因緣和合虫乃得生身作青色",
+        "依於草因緣和合蟲乃得生身作青色"
+      ],
+      [
+        885,
+        884,
+        "虫",
+        "蟲",
+        "根生如依牛糞生虫糞非是虫虫非離",
+        "根生如依牛糞生蟲糞非是蟲蟲非離"
+      ],
+      [
+        889,
+        888,
+        "虫",
+        "蟲",
+        "牛糞生虫糞非是虫虫非離糞然依於",
+        "牛糞生蟲糞非是蟲蟲非離糞然依於"
+      ],
+      [
+        890,
+        889,
+        "虫",
+        "蟲",
+        "糞生虫糞非是虫虫非離糞然依於糞",
+        "糞生蟲糞非是蟲蟲非離糞然依於糞"
+      ],
+      [
+        902,
+        901,
+        "虫",
+        "蟲",
+        "依於糞因緣和合虫乃得生身作黃色",
+        "依於糞因緣和合蟲乃得生身作黃色"
+      ],
+      [
+        938,
+        937,
+        "虫",
+        "蟲",
+        "種根生如依棗生虫棗非是虫虫非離",
+        "種根生如依棗生蟲棗非是蟲蟲非離"
+      ],
+      [
+        942,
+        941,
+        "虫",
+        "蟲",
+        "依棗生虫棗非是虫虫非離棗然依於",
+        "依棗生蟲棗非是蟲蟲非離棗然依於"
+      ],
+      [
+        943,
+        942,
+        "虫",
+        "蟲",
+        "棗生虫棗非是虫虫非離棗然依於棗",
+        "棗生蟲棗非是蟲蟲非離棗然依於棗"
+      ],
+      [
+        955,
+        954,
+        "虫",
+        "蟲",
+        "依於棗因緣和合虫乃得生身作赤色",
+        "依於棗因緣和合蟲乃得生身作赤色"
+      ],
+      [
+        991,
+        990,
+        "虫",
+        "蟲",
+        "種根生如依酪生虫身作白色廣說乃",
+        "種根生如依酪生蟲身作白色廣說乃"
+      ],
+      [
+        1322,
+        1321,
+        "芽",
+        "牙",
+        "澤因緣和合方有芽莖枝葉花果次第",
+        "澤因緣和合方有牙莖枝葉花果次第"
+      ],
+      [
+        1342,
+        1341,
+        "芽",
+        "牙",
+        "之種子非離緣合芽等得生如是應知",
+        "之種子非離緣合牙等得生如是應知"
+      ]
+    ]
+  },
+  "assessment": {
+    "direct": "D57/C310(14) long and D58/C310(13) short align strongly; both collections preserve adjacent but reversed order. Normalized T1451/C310(14) bounded passage has distance 22 in 1559/1558 code units; mostly 虫/蟲 variants, plus lexical 根門/陰處 and 入/受 etc. Thus no independent witness-count inflation. C1451 and C310(14) have different physical placements and openings, not independent translations.",
+    "counterevidence": "D6 differs in chronological numbers, intermediate-being gloss/orientation, and mnemonic-style enumerations; D57/58 possible translation borrowing means do not automatically count Tibetan readings as independent Sanskrit evidence. Short versions have explicit separate merit groups and a distinct narrative close. MN38/MĀ201 three-condition formula is narrower; SN12.2 and SĀ298 definitions differ. T317 oldest Chinese translation by attribution not necessarily original text; no stemma proven.",
+    "inference": "Strong example of extract/recontextualization between Vinaya and discourse collection, and of reordered neighboring discourse versions, not a reconstruction of SN/SĀ or early canonical chronology. Explicit names/counts for internal teachings not formal uddāna. Read purpose of reflection in context, not ancient embryology as factual medicine."
+  },
+  "coverage": {
+    "new_formal_D_candidates": 0,
+    "formal_inventory_unchanged": 948,
+    "open": [
+      "Resume weekly sequence at D6 129b2, C1451 254b1, D57 214a7, D58 239b3, C31013 323a9, C31014 329a17, T317 887a21; compare SN10.1 and Chinese/Sanskrit verse parallels. Remaining week-by-week, birth, aging, release, intervening longer narrative unreviewed.",
+      "Peking/Otani Q760 distinct order and actual blockprint surfaces, other Tibetan editions and Sanskrit quotation transmission (later sources not doctrinal authorities); no extant complete Sanskrit manuscript reported in consulted secondary source. Earlier fourth-child D prose still open.",
+      "T317 old terminology, physical manuscript and variant apparatus; resolve variant readings via source edition, not speculative normalization."
+    ]
+  },
+  "summary_sv": "Sex överförda översättningar i sju textplaceringar, med D 57/58 och T310(13)/(14) i omvänd lång/kort ordning. D 6 och T1451:s inledning till lärotalet jämförd med de fristående versionernas inledningar och avslutande stickprov. T1451/T310(14) har endast 22 editoperationer i avsnitt på 1559/1558 kodtecken efter borttagning av interpunktion och blanksteg. D 6 och de andra skiljer i termval, ordningsformler, villkor och metaforer. Fyra mentala aggregat i namn jämförda med SN12.2 och SĀ298. Veckosekvensen och återstående berättelse, Peking och manuskriptytor inte granskade.",
+  "propagation": [
+    "four bilingual collection guides",
+    "Paṭiccasamuppāda concept bounded source note",
+    "prior register and collections index",
+    "Going Forth chapter 20 evidence source/render and partial Swedish mapping; fiction unchanged"
+  ],
+  "followup": {
+    "record": "_collections/uddana-garbhavakranti-weeks-1-14-20270102.json",
+    "scope": "All seven placements through week 14; SN10.1, SĀ1300, SĀ²298 checked; later weeks remain open."
+  }
+}

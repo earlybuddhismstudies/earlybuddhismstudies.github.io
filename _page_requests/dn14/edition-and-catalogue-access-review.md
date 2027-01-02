@@ -48,3 +48,11 @@ Hartmann and Wille (1997), *Die nordturkistanischen Sanskrit-Handschriften der S
 ## Research propagation and release checkpoint
 
 Verified prior #177/#192 changes by fetching the actual eight unique live English pages and eight Swedish localization files in the preceding pass: Dīgha, Udāna, Lay Teachings, Sīla, Paṭiccasamuppāda, One Path, Ethical Purification to Jhāna and Vinaya Ethical Purification. All returned HTTP 200 **and** contained expected new content markers in the respective locale. This retrospective checkpoint updates the status in the earlier draft note, not the draft quality or approval. Memory issue [#128](https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/issues/128) remains open at check this pass. Do not bypass historical validation; graph-wide completion is not certified. The new manuscript-location correction principally affects the DN14 witness inventory and draft source hierarchy; assess related birth/lay and textual transmission claims in the next propagation pass. Reuse earlier full textual and counterevidence results rather than changing doctrine due to a codicological correction. DN14 remains unlaunched.
+
+## Follow-up: six-discourse labels and precise Peking locator
+
+See [the direct electronic Dergé and printed-source review](upayika-six-discourse-locators.md). Honjō 1985 p. 781 identifies Q5595 thu102a8 onward; Peking original remains open. No new independent DN14 witness counted.
+
+## SF 296 original printed edition recovered
+
+Wille 2006, BLSF I, pp.94, 98, 144, three fragment objects, 21 printed line entries, directly inspected. See [detailed text and related-anchor review](sf296-and-related-anchor-review.md). Or.15003/89 gives local Mahāvadāna–Mahāparinirvāṇa adjacency; photographs remain unchecked. No additional catalogue target counted.
