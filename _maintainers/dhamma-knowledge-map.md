@@ -230,3 +230,7 @@ D1 ka109a–112a and Gilgit fol44v–46r directly support separate arising (cons
 
 ### Integrated-path #90 checkpoint 26 — conditional rather than identical practice groups
 SN46.2/51–53 with SĀ715,713,714 (owner register): distinguish **nourishes** from **is defined as** and **adapts to present state**. SĀ715 specifies four establishments, four right efforts and four dhyānas as nourishment; Pāli nourishment descriptions are broader. SN46.53/SĀ714 explicitly vary cultivation with sluggishness or agitation. Existing SN48.43 equivalence and SN51.13 effort-task inclusion remain separate edge types; AN5.1/2 trainee powers are not the standard five-power list. See #90 IP-96–98.
+
+
+### Integrated-path #90 checkpoint 27 — distinct tasks and relinquishment
+MN77:15–23 distinguishes seven groups, eight liberations and eight mastery domains; MĀ207 T I 783b16–22 omits these catalogues and names recollection/influx-ending knowledge. Sectional spokes to DN34:2.1.159–206 distinguish directly knowing mastery domains and realizing liberations. AN10.29:14 explicitly turns even highest mastery perception toward disenchantment/dispassion; see From the Gross to the Subtle. AN7.71 shares SN22.101's seven-group cultivation/similes but lacks aggregate opening. MN149:10–11 explicitly distinguishes full understanding of aggregates, abandoning ignorance/craving for existence, cultivating calm/insight, and realizing knowledge/release. Record functional relations, not equivalences (IP-99–101).
