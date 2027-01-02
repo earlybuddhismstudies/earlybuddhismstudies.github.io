@@ -245,3 +245,5 @@ Completed the remaining 210 Derge source lines; all 366 lines including boundary
 - [Garbhāvakrānti: destinations, animal catalogues, fire and striving (round 65)](uddana-garbhavakranti-destinations-fire-and-striving-20270102.json) — four longer placements, nine local Nikāya/Āgama controls; continuation remains open.
 
 - [Garbhāvakrānti: refuge and two intermediate summary forms (round 66)](uddana-garbhavakranti-refuge-and-intermediate-summaries-20270102.json) — four longer placements, 15 local controls, supplementary exact reversed-label screen of thirteen Derge volumes, two direct mnemonic boundaries.
+
+- [Garbhāvakrānti: aggregate dialogue and prose boundaries (round 67)](uddana-garbhavakranti-aggregate-dialogue-20270102.json) — four longer and three shorter placements; three/four/distinct self-relation clauses, differentiated outcomes, verse continuation pending; no new formal count.
