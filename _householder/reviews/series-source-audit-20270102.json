@@ -9,8 +9,8 @@
     "out_of_scope": 959,
     "bounded_candidate_universe": 684,
     "flagged_before": 38,
-    "flagged_after": 26,
-    "additional_dispositions": 12
+    "flagged_after": 25,
+    "additional_dispositions": 13
   },
   "direct_originals": [
     {
@@ -308,7 +308,12 @@
     "sht-sutta22": [
       "chapter-11-bounded-print-uncertain-identity-nonfocal",
       "SHT VII 1646 (K1710, T III MQR), Qizil Red Dome room, paper left-half fragment 3.7 × 6.6 cm, two lines each side, Northern Turkestan Brāhmī a. Direct visual print review p60 (SBB scan74) and adjacent p61 (scan75 confirms new entries, not continuation). A1 ya styānaṃ tad=api nivaraṇaṃ yad=api middhaṃ ///; A2 tatra yad=auddhat[yaṃ] (ta)d=api nivara[ṇa]ṃ ya[d=a]pi kau ///; n2 supplies kaukṛtyaṃ. B y–z damaged, n3 likely different scribe; catalogue Noch nicht bestimmt, no six-recollection or seven-factor list. Direct original SF107 Mit10.4.5–6 and 10.4.7–8 parallels formula (some supplied letters); SN46.52:9.6–9 and SĀ713 TII191b16–18 also split sloth/torpor and restlessness/remorse. Shared formula, not secure Daśottara identity. Prior Threefold directly checked print in _maintainers/reviews/threefold-witnesses-20261228.md, so new direct rereading confirms, not first EBS print review. SHT XI p453 list of later identified earlier volumes from XI supplements does not enumerate either VII1646 or VI1414; not a global index of all corrections. Focal non-attestation in surviving print only, identity and manuscript photographs remain open separately."
-    ]
+    ],
+    "sht-sutta60": {
+      "status": "bounded-reused-printed-edition-nominated-loci",
+      "scope": "Reused direct visual print readings consolidated in _maintainers/jhana/parallel-inventory-20261227/review-sht60-history-handoff-and-sf3-20270102.md: frozen text_extra_info.json (58ab4e2851252b9e8737735a17ac16767942aac8) nominates SHT V1332+1476a pp226–227 and VI1493 p161 (same opening leaf, joined X3917 p217), and V1714 pp266–267 (four damaged earlier Upaga declaration lines, reverse separate unidentified text). None preserves the first insight formula. EĀ24.5's received connected passage already checked in chapter 18. I769 (X692, SHT I p334) joined X3920 pp218–219 is an additional biographical leaf, not a nominated SHT60 item; Waldschmidt 1952 p48 apparatus and plate CLXV c–d remain unconsulted. Earlier G3dhp21 related Upaga verse is not an insight witness. This bounds the catalogue relationship, not lost text, full apparatus or manuscript facsimiles.",
+      "reference": "_maintainers/jhana/parallel-inventory-20261227/review-sht60-history-handoff-and-sf3-20270102.md"
+    }
   },
   "bibliographic_checks": {
     "sf23": "BZA comparative catalogue associates Enomoto 1997:95 with SĀ/SĀ² 90 (sacrifice) and 95* with SĀ/SĀ² 91 (householder welfare). Distinguish the catalogued starred locator from an established same physical fragment. No direct Enomoto Sanskrit text obtained; no new reading claimed. https://bza.dila.edu.tw/bzaComCatWebOrig.html",
@@ -321,7 +326,7 @@
   "access_notes": [
     "La Vallée Poussin 1911 article: Cambridge DOI 10.1017/S0035869X00042350 provides extract/access prompt; public scan located at https://en.wikisource.org/wiki/File:Journal_of_the_Royal_Asiatic_Society_of_Great_Britain_and_Ireland_1911.djvu but individual printed pages not directly accessible in current session. Do not mark the edition intrinsically inaccessible.",
     "AIBL issue inventory confirms absence on Gallica, not proof of unavailability everywhere.",
-    "SHT I 769 printed text: Anālayo 2011 p170 n134 gives Waldschmidt 1952 p48, join X3920. SBB volume PPN1879627078 located, page image unavailable to current tool; no original I769 reading claimed."
+    "SHT I769 separately identified in earlier EBS direct review of SHT I p334 catalogue and X3920 join. Waldschmidt 1952 p48 and plate CLXV c–d not retrieved; not a nominated SHT60 locus."
   ],
   "remaining_flagged_relations": [
     {
@@ -382,14 +387,6 @@
         "sf62"
       ],
       "audit_status": "chapter-11-open-original-not-retrieved"
-    },
-    {
-      "relation": [
-        "resembling",
-        "ea24.5",
-        "sht-sutta60"
-      ],
-      "audit_status": "chapter-18-bounded-original-open-print-apparatus"
     },
     {
       "relation": [
@@ -553,12 +550,12 @@
   ],
   "static_quality": "_householder/reviews/series-static-quality-20270102.json",
   "publication_checkpoint": {
-    "tested_merge": "59eee95236b392b8480f3594396a90db6e32b74c",
+    "tested_merge": "47b6a82bb077af7349f2b98c2bb429edc27a3d16",
     "all_http200": 42,
-    "exact": 40,
-    "not_current": 2,
+    "exact": 22,
+    "not_current": 20,
     "previous_all_exact": "370301e8c17e7408920ec40263d28a301e9dd21e",
     "report": "_householder/reviews/series-static-quality-20270102.json",
-    "limits": "Live verification predates present MN64 changes."
+    "limits": "Public check after PR419, before SHT60 reconciliation. HTTP200 alone does not establish current deployment."
   }
 }
