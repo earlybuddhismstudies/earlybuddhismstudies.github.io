@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "study": "Recognizing the True Dhamma",
+  "date": "2027-01-02",
+  "checkpoint_parent": "_maintainers/reviews/true-dhamma-scope-editorial-checkpoint-20270102.md",
+  "method": "EBS-first: previously indexed open Kd 20:5.1.1–11 exact parallel (earlier audit). Direct full Pāli AN8.53, AN7.83 and Vinaya passage checked against EBS-pinned Bilara revision f77b67d6433076bbde3649d0a7c733ca8ed5b49c; adjacent Vinaya 4.1.1–6 and 6.1.1–3 checked. Pinned relationship index 9bb38e61575182ffecc36158a3a49655cdc4a6c5 directly checked. No new external search.",
+  "witnesses": [
+    {
+      "id": "AN 8.53",
+      "grade": "A – directly read complete received text",
+      "locus": "1.1–3.12; request 2.1; eight opposing directions 2.3–10 and 3.2–9; verdicts 2.12 and 3.11",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an8/an8.53_root-pli-ms.json",
+      "sha": "cbfd05579fa11582fcaa1da424cfbf97bc90a440"
+    },
+    {
+      "id": "Kd 20:5",
+      "grade": "B – directly read complete indexed passage within larger received Vinaya chapter",
+      "locus": "5.1.1–11; request 5.1.3; eight negative and positive contrasts 5.1.5, 5.1.9; verdicts 5.1.7 and 5.1.11; surrounding training questions 4.1.1–6 and Pātimokkha recitation 6.1.1–3",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/vinaya/pli-tv-kd/pli-tv-kd20_root-pli-ms.json",
+      "sha": "f8f14b6cec02e837bf04713dac8af8b2928ad40b"
+    },
+    {
+      "id": "AN 7.83",
+      "grade": "A – directly read complete received text; contextual control, not exact parallel",
+      "locus": "1.1–2.10; request 2.1; seven directions 2.3, 2.7; verdict 2.5, 2.9",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an7/an7.83_root-pli-ms.json",
+      "sha": "66c3c08389d4ed9b394c2d8635e1d5e4eeb18ae1"
+    }
+  ],
+  "index": {
+    "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/relationship/parallels.json",
+    "exact": [
+      "an8.53",
+      "pli-tv-kd20#5.1.1-#5.1.11"
+    ],
+    "AN7_83": "No exact locator in this pinned index; not a claim of absence."
+  },
+  "findings": [
+    "The previously indexed Pāli Vinaya counterpart to AN 8.53 has now been checked in full at Kd 20:5.1.1–11. The request to hear a brief teaching and practice alone, heedfully and ardently, and the same eight opposed directions recur in the same order. AN 8.53 writes saṁyogāya/visaṁyogāya, while Kd 20 writes saññogāya/visaññogāya; this does not change the practical opposition between bondage and disentangling. The Vinaya places the instruction between Gotamī's questions about shared and separate training rules (Kd 20:4.1.1–6) and the institution of the nuns' Pātimokkha recitation (6.1.1–3). The shared practical criterion thus appears inside an explicit disciplinary context. These are two textual placements in the received Pāli tradition, not two independent recensions.",
+    "AN 7.83:2.1–9 gives Upāli the same request frame and the same verdict distinguishing Dhamma, Vinaya and the Teacher's instruction from their opposites. Instead of the eight contrasts it lists seven directions ending in nibbāna. The plural dhamme/dhammā in the tests concerns the states, qualities or practices whose consequences are discerned; it is broader than a mere claim about the wording of a text. The singular dhammo in the verdict identifies authentic instruction. The sevenfold and eightfold formulations converge in practical direction without requiring all instructions to fit a single numerical list. The pinned relationship index records the AN 8.53/Kd 20 parallel only, not an exact AN 7.83 counterpart. No claim is made that the index exhausts all possible parallels."
+  ],
+  "caution": "Different list counts concern distinct formulations, not a variant of the exact same pair across schools; no historical direction inferred. No formal procedure is taught in these short criteria, but they do not exclude collectedness or concrete methods in other texts."
+}
