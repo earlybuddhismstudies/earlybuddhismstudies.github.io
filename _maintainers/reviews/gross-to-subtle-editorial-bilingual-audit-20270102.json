@@ -1,0 +1,3202 @@
+{
+  "study": "CO-10",
+  "checkpoint": 28,
+  "base_commit": "fb216d3ff61f68db336a0058dea7be10d4e83ffa",
+  "review_method": "Static extraction of eligible normalized HTML text nodes, matching the exact-key Swedish language overlay as closely as possible without browser runtime; not a visual or complete DOM test.",
+  "baseline": {
+    "eligible_unique_text_nodes": 1229,
+    "missing_unique_text_nodes": 938,
+    "missing_characters": 92518,
+    "locale_keys": 297
+  },
+  "current": {
+    "baseline_missing_nodes_now_covered": 231,
+    "baseline_missing_nodes_still_untranslated": 707,
+    "remaining_baseline_english_characters": 74947,
+    "locale_keys": 536,
+    "locale_status": "partial",
+    "changed_or_added_keys": 239,
+    "obsolete_removed_keys": [],
+    "assessment_and_source_limits": "New and revised English assessment and scope/limits statements provided with corresponding Swedish strings."
+  },
+  "internal_link_audit": {
+    "scope": "links from study at pinned main; exact target file and anchor checked",
+    "references": 67,
+    "verified": 67,
+    "nonverified": [],
+    "results": [
+      {
+        "path": "thematic-studies.html",
+        "ref": "/thematic-studies.html",
+        "status": "verified"
+      },
+      {
+        "path": "study/nivarana/index.html",
+        "ref": "/study/nivarana/index.html#NIV-R002",
+        "status": "verified"
+      },
+      {
+        "path": "study/source-context-audit.html",
+        "ref": "/study/source-context-audit.html#co10-upadana-sense-audit-20270102",
+        "status": "verified"
+      },
+      {
+        "path": "study/source-context-audit.html",
+        "ref": "/study/source-context-audit.html#co10-khandha-pts-1890-20270102",
+        "status": "verified"
+      },
+      {
+        "path": "study/source-context-audit.html",
+        "ref": "/study/source-context-audit.html#co10-sal-vdn-edition-illness-20270102",
+        "status": "verified"
+      },
+      {
+        "path": "study/source-context-audit.html",
+        "ref": "/study/source-context-audit.html#co10-aggregate-understanding-20270102",
+        "status": "verified"
+      },
+      {
+        "path": "study/source-context-audit.html",
+        "ref": "/study/source-context-audit.html#co10-dunhuang-gokhale-20270102",
+        "status": "verified"
+      },
+      {
+        "path": "study/source-context-audit.html",
+        "ref": "/study/source-context-audit.html#co10-nalanda-epigraphic-review-20270102",
+        "status": "verified"
+      },
+      {
+        "path": "study/source-context-audit.html",
+        "ref": "/study/source-context-audit.html#co10-jakarta-gold-plates-20270102",
+        "status": "verified"
+      },
+      {
+        "path": "study/source-context-audit.html",
+        "ref": "/study/source-context-audit.html#gross-to-subtle-dec24-middle",
+        "status": "verified"
+      },
+      {
+        "path": "study/source-context-audit.html",
+        "ref": "/study/source-context-audit.html#gross-to-subtle-dec24-variants",
+        "status": "verified"
+      },
+      {
+        "path": "study/source-context-audit.html",
+        "ref": "/study/source-context-audit.html#mn138-pts-edition-check-20270102",
+        "status": "verified"
+      },
+      {
+        "path": "study/source-context-audit.html",
+        "ref": "/study/source-context-audit.html#change-without-appropriation-20270101",
+        "status": "verified"
+      },
+      {
+        "path": "study/source-context-audit.html",
+        "ref": "/study/source-context-audit.html#knowing-without-appropriation-20270102",
+        "status": "verified"
+      },
+      {
+        "path": "study/source-context-audit.html",
+        "ref": "/study/source-context-audit.html#identification-grasping-becoming-20270102",
+        "status": "verified"
+      },
+      {
+        "path": "study/source-context-audit.html",
+        "ref": "/study/source-context-audit.html#underlying-tendencies-and-reckoning-20270102",
+        "status": "verified"
+      },
+      {
+        "path": "study/source-context-audit.html",
+        "ref": "/study/source-context-audit.html#sht30e-printed-20270102",
+        "status": "verified"
+      },
+      {
+        "path": "study/source-context-audit.html",
+        "ref": "/study/source-context-audit.html#co10-fragment-review-20270102",
+        "status": "verified"
+      },
+      {
+        "path": "study/source-context-audit.html",
+        "ref": "/study/source-context-audit.html#gross-to-subtle-dec24-fruits",
+        "status": "verified"
+      },
+      {
+        "path": "study/source-context-audit.html",
+        "ref": "/study/source-context-audit.html#hemp-to-gold-20270101",
+        "status": "verified"
+      },
+      {
+        "path": "study/source-context-audit.html",
+        "ref": "/study/source-context-audit.html#co10-jain-source-20270102",
+        "status": "verified"
+      },
+      {
+        "path": "study/source-context-audit.html",
+        "ref": "/study/source-context-audit.html#heartwood-and-supporting-conditions-20270102",
+        "status": "verified"
+      },
+      {
+        "path": "study/source-context-audit.html",
+        "ref": "/study/source-context-audit.html#gross-to-subtle-dec24-cessations",
+        "status": "verified"
+      },
+      {
+        "path": "study/source-context-audit.html",
+        "ref": "/study/source-context-audit.html#feeling-faculties-prints-20270101",
+        "status": "verified"
+      },
+      {
+        "path": "study/source-context-audit.html",
+        "ref": "/study/source-context-audit.html#co10-pali-edition-check-20270102",
+        "status": "verified"
+      },
+      {
+        "path": "study/source-context-audit.html",
+        "ref": "/study/source-context-audit.html#feeling-faculty-carriers-20270101",
+        "status": "verified"
+      },
+      {
+        "path": "study/source-context-audit.html",
+        "ref": "/study/source-context-audit.html#signless-feeling-20270101",
+        "status": "verified"
+      },
+      {
+        "path": "study/source-context-audit.html",
+        "ref": "/study/source-context-audit.html#feeling-faculties-dec24",
+        "status": "verified"
+      },
+      {
+        "path": "study/source-context-audit.html",
+        "ref": "/study/source-context-audit.html#co10-mn64-tibetan-20270102",
+        "status": "verified"
+      },
+      {
+        "path": "study/source-context-audit.html",
+        "ref": "/study/source-context-audit.html#gross-to-subtle-dec24-expanded",
+        "status": "verified"
+      },
+      {
+        "path": "study/source-context-audit.html",
+        "ref": "/study/source-context-audit.html#gross-to-subtle-dec24-reciprocal",
+        "status": "verified"
+      },
+      {
+        "path": "study/source-context-audit.html",
+        "ref": "/study/source-context-audit.html#co10-dn2-witness-audit-20270102",
+        "status": "verified"
+      },
+      {
+        "path": "texts/sn36.7.html",
+        "ref": "/texts/sn36.7.html",
+        "status": "verified"
+      },
+      {
+        "path": "dhamma-knowledge-map.html",
+        "ref": "/dhamma-knowledge-map.html?concept=purified-upekkha&route=mn140-equanimity",
+        "status": "verified"
+      },
+      {
+        "path": "texts/mn140.html",
+        "ref": "/texts/mn140.html#six-elements-map",
+        "status": "verified"
+      },
+      {
+        "path": "texts/mn140.html",
+        "ref": "/texts/mn140.html",
+        "status": "verified"
+      },
+      {
+        "path": "one-path-many-perspectives.html",
+        "ref": "/one-path-many-perspectives.html#mn77-attainment-round27",
+        "status": "verified"
+      },
+      {
+        "path": "texts/dn9.html",
+        "ref": "/texts/dn9.html",
+        "status": "verified"
+      },
+      {
+        "path": "study/anatta/index.html",
+        "ref": "/study/anatta/index.html#conventional-self-reference",
+        "status": "verified"
+      },
+      {
+        "path": "study/anatta/index.html",
+        "ref": "/study/anatta/index.html",
+        "status": "verified"
+      },
+      {
+        "path": "study/jhana/index.html",
+        "ref": "/study/jhana/index.html#jh-mn138-attachment-20270102",
+        "status": "verified"
+      },
+      {
+        "path": "study/jhana/index.html",
+        "ref": "/study/jhana/index.html#jh-dn16-final-transition-20270102",
+        "status": "verified"
+      },
+      {
+        "path": "study/jhana/index.html",
+        "ref": "/study/jhana/index.html",
+        "status": "verified"
+      },
+      {
+        "path": "study/jhana/index.html",
+        "ref": "/study/jhana/index.html#jh-sht51a-20261231",
+        "status": "verified"
+      },
+      {
+        "path": "texts/mn113.html",
+        "ref": "/texts/mn113.html",
+        "status": "verified"
+      },
+      {
+        "path": "texts/mn1.html",
+        "ref": "/texts/mn1.html",
+        "status": "verified"
+      },
+      {
+        "path": "study/satipatthana/index.html",
+        "ref": "/study/satipatthana/index.html#SAT-INDIC-20261228",
+        "status": "verified"
+      },
+      {
+        "path": "ethical-purification-in-early-buddhism-research.html",
+        "ref": "/ethical-purification-in-early-buddhism-research.html#d4060-impermanence-similes-20270102",
+        "status": "verified"
+      },
+      {
+        "path": "ethical-purification-in-early-buddhism-research.html",
+        "ref": "/ethical-purification-in-early-buddhism-research.html#d4060-equanimity-faith-20270102",
+        "status": "verified"
+      },
+      {
+        "path": "research.html",
+        "ref": "/research.html#source-arbel-book",
+        "status": "verified"
+      },
+      {
+        "path": "research.html",
+        "ref": "/research.html#CO-10",
+        "status": "verified"
+      },
+      {
+        "path": "texts/mn137.html",
+        "ref": "/texts/mn137.html#parallels",
+        "status": "verified"
+      },
+      {
+        "path": "texts/mn137.html",
+        "ref": "/texts/mn137.html",
+        "status": "verified"
+      },
+      {
+        "path": "study/vedana/index.html",
+        "ref": "/study/vedana/index.html#VED-R004",
+        "status": "verified"
+      },
+      {
+        "path": "similes/hemp-carriers.html",
+        "ref": "/similes/hemp-carriers.html",
+        "status": "verified"
+      },
+      {
+        "path": "similes/hemp-carriers.html",
+        "ref": "/similes/hemp-carriers.html#jain-iron-carrier-20270102",
+        "status": "verified"
+      },
+      {
+        "path": "similes/two-caravans.html",
+        "ref": "/similes/two-caravans.html",
+        "status": "verified"
+      },
+      {
+        "path": "texts/mn106.html",
+        "ref": "/texts/mn106.html#mn106-blockprints-20261229",
+        "status": "verified"
+      },
+      {
+        "path": "texts/an5.176.html",
+        "ref": "/texts/an5.176.html",
+        "status": "verified"
+      },
+      {
+        "path": "texts/anguttara-studies.html",
+        "ref": "/texts/anguttara-studies.html#an5-200",
+        "status": "verified"
+      },
+      {
+        "path": "texts/anguttara-studies.html",
+        "ref": "/texts/anguttara-studies.html#an5-205-206",
+        "status": "verified"
+      },
+      {
+        "path": "texts/mn44.html",
+        "ref": "/texts/mn44.html#formation-witnesses",
+        "status": "verified"
+      },
+      {
+        "path": "ethical-purification-to-jhana.html",
+        "ref": "/ethical-purification-to-jhana.html",
+        "status": "verified"
+      },
+      {
+        "path": "texts/dhamma-path.html",
+        "ref": "/texts/dhamma-path.html#release",
+        "status": "verified"
+      },
+      {
+        "path": "study/kammapatha/index.html",
+        "ref": "/study/kammapatha/index.html",
+        "status": "verified"
+      },
+      {
+        "path": "study/anusaya/index.html",
+        "ref": "/study/anusaya/index.html",
+        "status": "verified"
+      },
+      {
+        "path": "study/sotapatti/index.html",
+        "ref": "/study/sotapatti/index.html",
+        "status": "verified"
+      }
+    ]
+  },
+  "access_limits": [
+    "No additional focal original edition obtained for Senior 5 (CKM 237) via catalogue/corpus or NTU metadata; exact-title Library/Drive searches did not locate the requested editions.",
+    "No new original witness promoted. Existing bounded published quotations and gaps retain their previous status.",
+    "No actual browser runtime or visual testing; public Pages deployment not verified.",
+    "The locale remains partial until the remaining text and final runtime/QA checks are complete."
+  ],
+  "remaining_baseline_text_nodes": [
+    {
+      "key": "Comparative working study · Gāndhārī, Sanskrit, Chinese and Tibetan follow-up · 24 December 2026 · Interpretation updated 25 December 2026",
+      "tag": "p"
+    },
+    {
+      "key": "The standard sequence is",
+      "tag": "p"
+    },
+    {
+      "key": ". In",
+      "tag": "p"
+    },
+    {
+      "key": "SN 22.95",
+      "tag": "a"
+    },
+    {
+      "key": ", the Buddha asks the monks to examine each with the care of a person who looks closely at an apparently substantial object.",
+      "tag": "p"
+    },
+    {
+      "key": "Aggregate",
+      "tag": "th"
+    },
+    {
+      "key": "Simile",
+      "tag": "th"
+    },
+    {
+      "key": "What the comparison invites us to notice",
+      "tag": "th"
+    },
+    {
+      "key": "— form",
+      "tag": "th"
+    },
+    {
+      "key": "River foam",
+      "tag": "td"
+    },
+    {
+      "key": "Apparent volume without a durable core.",
+      "tag": "td"
+    },
+    {
+      "key": "— feeling",
+      "tag": "th"
+    },
+    {
+      "key": "Water bubble",
+      "tag": "td"
+    },
+    {
+      "key": "Rapid arising and disappearance.",
+      "tag": "td"
+    },
+    {
+      "key": "— perception",
+      "tag": "th"
+    },
+    {
+      "key": "Mirage",
+      "tag": "td"
+    },
+    {
+      "key": "The appearance is not the substance it suggests.",
+      "tag": "td"
+    },
+    {
+      "key": "— formations",
+      "tag": "th"
+    },
+    {
+      "key": "Plantain trunk",
+      "tag": "td"
+    },
+    {
+      "key": "Peeling away layers reveals no heartwood.",
+      "tag": "td"
+    },
+    {
+      "key": "— consciousness",
+      "tag": "th"
+    },
+    {
+      "key": "Conjurer's illusion",
+      "tag": "td"
+    },
+    {
+      "key": "Examination reveals no lasting essence behind the display.",
+      "tag": "td"
+    },
+    {
+      "key": "SIMILES:",
+      "tag": "p"
+    },
+    {
+      "key": "SN 22.95:2–10",
+      "tag": "a"
+    },
+    {
+      "key": "SĀ 265",
+      "tag": "a"
+    },
+    {
+      "key": ". The final column is an explanatory reading, not a second canonical list.",
+      "tag": "p"
+    },
+    {
+      "key": "The first and last similes lend themselves to a movement from visible physical appearance towards the most elusive object of self-identification. But each receives essentially the same test for substance. The refrain and final verses direct examination towards all five rather than prescribing five successive attainments. Both the Pāli and Chinese versions explicitly admit coarse and fine phenomena within each aggregate.",
+      "tag": "p"
+    },
+    {
+      "key": "Whether coarse or subtle.",
+      "tag": "p"
+    },
+    {
+      "key": "SN 22.48:1.5–9",
+      "tag": "a"
+    },
+    {
+      "key": "(with grammatical variations across the aggregates).",
+      "tag": "figcaption"
+    },
+    {
+      "key": "This is direct counterevidence to a strict ranking: there is subtle form and coarse consciousness. Likewise in",
+      "tag": "p"
+    },
+    {
+      "key": "SN 22.59",
+      "tag": "a"
+    },
+    {
+      "key": "the Buddha teaches the five monks to see every aggregate as unsuitable for identification; all five are examined within one teaching and the five monks become liberated. The customary sequence is compatible with a pedagogical transition from the more tangible towards the mental, but there is no explicit requirement to complete the not-self contemplation of form before attending to feeling.",
+      "tag": "p"
+    },
+    {
+      "key": "Moreover,",
+      "tag": "p"
+    },
+    {
+      "key": "SN 22.82:4–5",
+      "tag": "a"
+    },
+    {
+      "key": "distinguishes the aggregates from grasping, while allowing different desires directed towards them. It is desire and passion in relation to the aggregates that constitute grasping. A practitioner's current attachment may be stronger in a domain other than the one the list puts first or last.",
+      "tag": "p"
+    },
+    {
+      "key": "The standard list is remarkably widespread, but its recurrence does not by itself tell us why it was arranged that way. The foam discourse and the not-self parallels preserve the list; other witnesses distinguish coarse and refined forms within each of its five categories.",
+      "tag": "p"
+    },
+    {
+      "key": "The strongest indication of a movement toward subtler appropriation is the contrast between body and consciousness, not a demonstration that feeling, perception and formations form three universal successive stages. The evidence below includes both positive analogues and counterexamples.",
+      "tag": "p"
+    },
+    {
+      "key": "Explore the complete textual comparison",
+      "tag": "summary"
+    },
+    {
+      "key": "Four propositions must be tested separately: a stable inherited sequence; an outward-to-inward tendency in that sequence; an explicit ranking of all five categories by subtlety; and a prescribed chronology of release. Shared list order establishes the first, but not automatically the other three.",
+      "tag": "p"
+    },
+    {
+      "key": "In addition to the Pāli and SĀ 265, two separate Chinese translations and a Tibetan discourse quotation preserve the same sequence of aggregates and similes. They are witnesses to transmission of the discourse, not five independent historical attestations of its origin.",
+      "tag": "p"
+    },
+    {
+      "key": "Witness",
+      "tag": "th"
+    },
+    {
+      "key": "Order and significant differences",
+      "tag": "th"
+    },
+    {
+      "key": "Implication",
+      "tag": "th"
+    },
+    {
+      "key": ", Pāli",
+      "tag": "th"
+    },
+    {
+      "key": "Foam, bubble, mirage, plantain trunk, illusion. Each aggregate can be coarse or subtle. Prose and verses culminate in release.",
+      "tag": "td"
+    },
+    {
+      "key": "Common examination of all five.",
+      "tag": "td"
+    },
+    {
+      "key": ", T 99 II 68b29–69b3",
+      "tag": "th"
+    },
+    {
+      "key": "Same five images; conjured troops in the last. Each is impermanent, suffering, empty and not-self; the coarse/fine pair is applied to all.",
+      "tag": "td"
+    },
+    {
+      "key": "Shared order and critique of substance.",
+      "tag": "td"
+    },
+    {
+      "key": "T 105",
+      "tag": "a"
+    },
+    {
+      "key": ", T II 501a4 ff.",
+      "tag": "th"
+    },
+    {
+      "key": "Same order, with the old Chinese term 痛 for feeling. Includes imagery of illness, bonds and deception, and the transience and emptiness of the aggregates. Coarse/fine extends to all five; illusion involves armies.",
+      "tag": "td"
+    },
+    {
+      "key": "No five-stage attainment sequence.",
+      "tag": "td"
+    },
+    {
+      "key": "T 106",
+      "tag": "a"
+    },
+    {
+      "key": ", T II 501c8–502b6",
+      "tag": "th"
+    },
+    {
+      "key": "Same order, concise emptiness and lack-of-essence refrain; some formula pairs abbreviated or absent. Coarse/fine retained across the aggregates; magician's illusion not specified as troops.",
+      "tag": "td"
+    },
+    {
+      "key": "Same analytical purpose despite shorter wording.",
+      "tag": "td"
+    },
+    {
+      "key": "Up 4.084",
+      "tag": "a"
+    },
+    {
+      "key": ", Tibetan",
+      "tag": "th"
+    },
+    {
+      "key": "D 4094 ju 239a2–240b6 / Q 5595 tu 273a3–275a4. Same order, coarse/fine for each, conjured troops; concluding verses urge examination of the aggregates and stilling formations. Separate prose release conclusion absent, as in SĀ 265.",
+      "tag": "td"
+    },
+    {
+      "key": "The inherited list and no-essence refrain are preserved outside Pāli and Chinese.",
+      "tag": "td"
+    },
+    {
+      "key": "Tibetan primary discourse quotation: Dhammadinnā's translation, 2013, Dharma Drum Journal of Buddhist Studies 12, pp. 72–79 (includes editorial emendations). Chinese texts read in their available complete forms. See",
+      "tag": "p"
+    },
+    {
+      "key": "parallel catalogue",
+      "tag": "a"
+    },
+    {
+      "key": "The sequence begins and ends with images that can be read as an increasingly elusive appearance. However, the physical plantain trunk appears fourth, after the mirage. The imagery is therefore not a demonstrable scale of increasing immateriality or imperceptibility. It serves the common test of finding no durable core. The cross-recension agreement confirms the sequence, not a particular explanation of its origin.",
+      "tag": "p"
+    },
+    {
+      "key": "The definition of an aggregate in",
+      "tag": "p"
+    },
+    {
+      "key": "SN 22.48",
+      "tag": "a"
+    },
+    {
+      "key": "is confirmed by",
+      "tag": "p"
+    },
+    {
+      "key": "SĀ 55",
+      "tag": "a"
+    },
+    {
+      "key": "(T II 13b13 ff.) and the complete Tibetan quotation",
+      "tag": "p"
+    },
+    {
+      "key": "Up 1.009",
+      "tag": "a"
+    },
+    {
+      "key": "(D 4094 ju 12a3–12b3 / Q 5595 tu 13a7–13b8; Dhammadinnā 2014, pp. 100–101). In all three, temporal, spatial and qualitative ranges encompass form, feeling, perception, formations and consciousness; each may be coarse or subtle. The distinctions between aggregates and aggregates subject to clinging are expressed with somewhat different formulae of defilement, desire and adhesion. None defines consciousness exclusively as subtle.",
+      "tag": "p"
+    },
+    {
+      "key": "The same fivefold order and common not-self examination appear in",
+      "tag": "p"
+    },
+    {
+      "key": "SĀ 33",
+      "tag": "a"
+    },
+    {
+      "key": "(related, general instruction),",
+      "tag": "p"
+    },
+    {
+      "key": "SĀ 34",
+      "tag": "a"
+    },
+    {
+      "key": "(the five monks) and the separate translation",
+      "tag": "p"
+    },
+    {
+      "key": "T 102",
+      "tag": "a"
+    },
+    {
+      "key": "(T II 499c5 ff.). SĀ 33 and 34 and T 102 retain the coarse/fine range; T 102 also expands the treatment of suffering. The early sermons embedded in the",
+      "tag": "p"
+    },
+    {
+      "key": "Mahīśāsaka Vinaya",
+      "tag": "a"
+    },
+    {
+      "key": "(T 1421 XXII 105a15–25) and",
+      "tag": "p"
+    },
+    {
+      "key": "Dharmaguptaka Vinaya",
+      "tag": "a"
+    },
+    {
+      "key": "(T 1428 XXII 789a12–b4) preserve the same order, applying not-self to all five and narrating their collective liberation. The former gives a shortened range without coarse/fine; the latter includes it for form and repeats by abbreviation for the others. These are sermon passages, not reviews of the entire Vinayas.",
+      "tag": "p"
+    },
+    {
+      "key": "The rejection of identity view also encompasses all five in",
+      "tag": "p"
+    },
+    {
+      "key": "MN 44",
+      "tag": "a"
+    },
+    {
+      "key": "MĀ 210",
+      "tag": "a"
+    },
+    {
+      "key": "(T I 788a16–790b6) and the Tibetan discourse of Dhammadinnā,",
+      "tag": "p"
+    },
+    {
+      "key": "Up 1.005",
+      "tag": "a"
+    },
+    {
+      "key": "(D 4094 ju 6b2–11a5 / Q 5595 tu 7a7–12b1; Anālayo 2011, §§2, 6–8). The Chinese and Tibetan versions were checked in the relevant passage, with the Chinese read in full. Identity view does not mean merely identification with the first aggregate.",
+      "tag": "p"
+    },
+    {
+      "key": "The Gāndhārī",
+      "tag": "p"
+    },
+    {
+      "key": "Aṇatvalakṣaṇa Sutra",
+      "tag": "a"
+    },
+    {
+      "key": "(Robert Senior scroll 22, text 2, recto lines 8–30, birch bark, dated approximately 140 CE) provides particularly valuable manuscript evidence. In the complete surviving sermon as edited and translated by Allon (2020, pp. 230–233, §§ VI.2–3), form is treated first, then the three middle terms are expressly listed by abbreviation, and consciousness is treated in full. At line 24 the remaining three after form and feeling are abbreviated in their conventional sequence. The same order governs disenchantment in lines 25–26.",
+      "tag": "p"
+    },
+    {
+      "key": "So too feeling, perception and formations. Consciousness, monks, is not-self.",
+      "tag": "p"
+    },
+    {
+      "key": "EBS rendering of RS 22.02, line 14; Allon,",
+      "tag": "figcaption"
+    },
+    {
+      "key": "2020, p. 230",
+      "tag": "a"
+    },
+    {
+      "key": "; digital edition by Allon, Majcher and McCrabb, DOI 10.30722/JGBT.2020.001.",
+      "tag": "figcaption"
+    },
+    {
+      "key": "The Gāndhārī version ends with the five monks' release through non-clinging. Its surviving text lacks the comprehensive past/future and coarse/fine range found in many other versions (section D of the edition); neither that absent formula nor a subtlety-ranking can be attributed to this witness. The same remedy is applied to all five; abbreviation is not a chronology of successive liberation. The manuscript's age dates this physical witness, not the original formulation or the historical reason for its ordering.",
+      "tag": "p"
+    },
+    {
+      "key": "The early not-self sermon embedded in the Mūlasarvāstivāda",
+      "tag": "p"
+    },
+    {
+      "key": "Saṅghabhedavastu",
+      "tag": "a"
+    },
+    {
+      "key": "(Gnoli, vol. I, 138.10–139.17, GRETIL) likewise reads",
+      "tag": "p"
+    },
+    {
+      "key": "after form, tests impermanence and inability to control the aggregates, and ends with the remaining monks' non-clinging liberation after Kauṇḍinya's earlier attainment. In this Sanskrit edition the coarse/fine extension to the four mental aggregates is editorially supplied; the explicitly preserved middle order is not dependent on that supplement. This confirms the list, not a hierarchy. The Catuṣpariṣatsūtra and this Vinaya sermon are closely related witnesses, not automatically independent attestations.",
+      "tag": "p"
+    },
+    {
+      "key": "The two Chinese Mūlasarvāstivāda Vinaya witnesses and their Tibetan counterparts have now been read in their complete available not-self sermon units:",
+      "tag": "p"
+    },
+    {
+      "key": "Middle order and narrative",
+      "tag": "th"
+    },
+    {
+      "key": "Chinese Saṅghabhedavastu,",
+      "tag": "th"
+    },
+    {
+      "key": "T 1450 XXIV 128b16–c12",
+      "tag": "a"
+    },
+    {
+      "key": "受想行識, feeling, perception, formations, consciousness; the four remaining monks are instructed after Kauṇḍinya's release and attain liberation.",
+      "tag": "td"
+    },
+    {
+      "key": "Tibetan Saṅghabhedavastu,",
+      "tag": "th"
+    },
+    {
+      "key": "D 1, ’dul ba nga 44b6–45b5",
+      "tag": "a"
+    },
+    {
+      "key": "Identical four mental terms in sequence; full coarse/fine range for both form and mental aggregates; remaining monks liberated without clinging.",
+      "tag": "td"
+    },
+    {
+      "key": "Chinese Kṣudrakavastu,",
+      "tag": "th"
+    },
+    {
+      "key": "T 1451 XXIV 407a23–b18",
+      "tag": "a"
+    },
+    {
+      "key": "受想行識; the third sermon recited by Ānanda at the council, addressed to five monks. It includes a threefold suffering formula (苦苦壞苦行苦).",
+      "tag": "td"
+    },
+    {
+      "key": "Tibetan Kṣudrakavastu,",
+      "tag": "th"
+    },
+    {
+      "key": "D 6, ’dul ba da 313a3–314a2",
+      "tag": "a"
+    },
+    {
+      "key": "The same four mental terms in order; the parallel council recitation addresses four remaining monks and records their release.",
+      "tag": "td"
+    },
+    {
+      "key": "Feeling, perception, formations and consciousness.",
+      "tag": "p"
+    },
+    {
+      "key": "D 1 nga 45a1, 45a5, 45b1–2",
+      "tag": "a"
+    },
+    {
+      "key": "; compare",
+      "tag": "figcaption"
+    },
+    {
+      "key": "D 6 da 313b2–3, 313b5",
+      "tag": "a"
+    },
+    {
+      "key": "The Chinese versions express four forms of self-appropriation in the interrogation; Tibetan D 1 uses three. All four witnesses apply the not-self inquiry to the five aggregates and conclude with non-clinging release, without a comparative ranking of the middle aggregates. D 6's electronic reading at 313b4–5 is noteworthy: the comprehensive range for form is followed by affirmative self-related wording, although its earlier reply rejects identification and its conclusion explicitly states absence of self and what belongs to self (313b6). The Chinese counterpart states not-self in the corresponding range. The anomaly is recorded without silently supplying a negation; further edition/manuscript comparison is needed. The two Chinese and two Tibetan sermons are related Mūlasarvāstivāda witnesses alongside the Sanskrit sermon, not four extra independent transmission families. Only their early embedded discourse material is used here.",
+      "tag": "p"
+    },
+    {
+      "key": "SN 4.16 (Patta)",
+      "tag": "a"
+    },
+    {
+      "key": "the Buddha is teaching the five aggregates subject to clinging when Māra appears as a bull near the monks' bowls. The Buddha recognizes Māra and addresses him in verse:",
+      "tag": "p"
+    },
+    {
+      "key": "Form, what is felt, perception, consciousness and whatever is conditioned.",
+      "tag": "p"
+    },
+    {
+      "key": "SN 4.16, Pāli text",
+      "tag": "a"
+    },
+    {
+      "key": "The Chinese",
+      "tag": "p"
+    },
+    {
+      "key": "(",
+      "tag": "p"
+    },
+    {
+      "key": "complete Chinese text",
+      "tag": "a"
+    },
+    {
+      "key": ") introduces the teaching as the arising and cessation of the five aggregates of clinging, but gives the conventional verse sequence",
+      "tag": "p"
+    },
+    {
+      "key": ", form, feeling, perception, formations, consciousness. Both reject appropriation. The Pāli verse places consciousness before",
+      "tag": "p"
+    },
+    {
+      "key": "(conditioned or constructed), not the exact technical plural",
+      "tag": "p"
+    },
+    {
+      "key": "; it also uses",
+      "tag": "p"
+    },
+    {
+      "key": "(what is felt). Thus the verse is a real variation of the aggregate-related enumeration, not a fully identical technical prose list in a different order. Verse metre is one possible explanation, not a demonstrated cause. The relative order of the three middle items is unchanged. This is counterevidence to a claim that consciousness must always stand last, but not against a conventional pedagogical tendency.",
+      "tag": "p"
+    },
+    {
+      "key": "Another direct comparison explains the categories by their conditions.",
+      "tag": "p"
+    },
+    {
+      "key": "MN 109",
+      "tag": "a"
+    },
+    {
+      "key": "SN 22.82:7",
+      "tag": "a"
+    },
+    {
+      "key": "SĀ 58",
+      "tag": "a"
+    },
+    {
+      "key": "and the Tibetan quotation",
+      "tag": "p"
+    },
+    {
+      "key": "Up 7.006",
+      "tag": "a"
+    },
+    {
+      "key": "(D 4094 nyu 54a1–57a2 / Q 5595 thu 95a3–99a1; Dhammadinnā 2014, pp. 112–121) agree on the following answer to the question about the conditions of the aggregates:",
+      "tag": "p"
+    },
+    {
+      "key": "Aggregate(s)",
+      "tag": "th"
+    },
+    {
+      "key": "Condition stated in the discourse",
+      "tag": "th"
+    },
+    {
+      "key": "Form (1)",
+      "tag": "th"
+    },
+    {
+      "key": "The four great elements.",
+      "tag": "td"
+    },
+    {
+      "key": "Feeling, perception, volitional formations (2–4)",
+      "tag": "th"
+    },
+    {
+      "key": "Contact.",
+      "tag": "td"
+    },
+    {
+      "key": "Consciousness (5)",
+      "tag": "th"
+    },
+    {
+      "key": "Name-and-form.",
+      "tag": "td"
+    },
+    {
+      "key": "Thus the middle three are grouped together by conditionality, not graded against each other. These witnesses also teach that each aggregate may be coarse or subtle and is not to be appropriated. The Chinese and Tibetan versions differ from the Pāli in how they formulate some questions about desire and the relationship between aggregates, but share the conditional structure and the correction of the monk who misunderstands not-self and the consequences of deeds. Published Sanskrit fragment readings from the related discourse preserve coarse/fine terminology for form and consciousness (",
+      "tag": "p"
+    },
+    {
+      "key": "; Kha ii 8c/viii 11n, de La Vallée Poussin 1913, pp. 578–579, quoted in Dhammadinnā 2014, nn. 120, 123); these are fragmentary attestations, not a full-text collation.",
+      "tag": "p"
+    },
+    {
+      "key": "SĀ 240",
+      "tag": "a"
+    },
+    {
+      "key": "SN 35.110",
+      "tag": "a"
+    },
+    {
+      "key": "SN 35.123",
+      "tag": "a"
+    },
+    {
+      "key": "SĀ 8",
+      "tag": "a"
+    },
+    {
+      "key": "SĀ 79",
+      "tag": "a"
+    },
+    {
+      "key": "SN 22.11",
+      "tag": "a"
+    },
+    {
+      "key": "SN 22.25",
+      "tag": "a"
+    },
+    {
+      "key": "SN 22.26",
+      "tag": "a"
+    },
+    {
+      "key": "SN 22.24",
+      "tag": "a"
+    },
+    {
+      "key": "SN 22.29",
+      "tag": "a"
+    },
+    {
+      "key": "SN 22.52",
+      "tag": "a"
+    },
+    {
+      "key": "SĀ 3",
+      "tag": "a"
+    },
+    {
+      "key": "SĀ 5",
+      "tag": "a"
+    },
+    {
+      "key": "SĀ 6",
+      "tag": "a"
+    },
+    {
+      "key": "SĀ 59",
+      "tag": "a"
+    },
+    {
+      "key": "), for which the consulted catalogue gives no Pāli parallel, extends this grouped explanation to cessation as well as arising:",
+      "tag": "p"
+    },
+    {
+      "key": "(the arising of contact is the arising of feeling, perception and formations; cessation of contact is their cessation). It gives delight/craving as the condition for material form and name-and-form for consciousness. Its common condition for the middle group does not imply that one must uproot clinging to each in succession, nor that all ordinary mental activity ceases upon abandoning attachment.",
+      "tag": "p"
+    },
+    {
+      "key": "SN 22.53",
+      "tag": "a"
+    },
+    {
+      "key": "SN 22.54",
+      "tag": "a"
+    },
+    {
+      "key": ", consciousness can become established and grow in dependence on form, feeling, perception and formations, with delight as nourishment. The seed discourse compares the other four to soil, consciousness to seed and delight to water. Its Chinese and Tibetan parallels,",
+      "tag": "p"
+    },
+    {
+      "key": "SĀ 39",
+      "tag": "a"
+    },
+    {
+      "key": "Up 6.019",
+      "tag": "a"
+    },
+    {
+      "key": "(D 4094 nyu 10b1–11b5 / Q 5595 thu 43a7–44b7; Dhammadinnā 2014, pp. 77–80), preserve the functional distinction of four supports and consciousness. All reject explaining consciousness' coming, going, establishment or growth apart from the other four. SĀ 39 and Up 6.019 do not separately enumerate dispassion towards consciousness in the final series in the way SN 22.54 does; their conclusion nevertheless describes release and the ending of establishment. The abbreviated",
+      "tag": "p"
+    },
+    {
+      "key": "SĀ 40",
+      "tag": "a"
+    },
+    {
+      "key": "explicitly includes dispassion towards all five and uses the same four supports.",
+      "tag": "p"
+    },
+    {
+      "key": "This is a further plausible explanation of why the list places consciousness last: four experiential supports are considered before the consciousness that depends on them. This is an inference from the structure, not an explicit explanation of the conventional list given by the Buddha, and it can coexist with a gross-to-subtle teaching tendency. Nor does it mean the first four form a simple causal chain ending in an independent fifth entity.",
+      "tag": "p"
+    },
+    {
+      "key": "Dhammadinnā's",
+      "tag": "p"
+    },
+    {
+      "key": "2014 edition, pp. 77–79, notes 5–8, 11–12",
+      "tag": "a"
+    },
+    {
+      "key": ", clarifies the status of the other Tibetan catalogue entries: Up 1.024 (D 4094 ju 24b1–3), Up 3.012 (ju 107a7–107b3) and Up 8.006 (nyu 71a2) are cross-references or a short canonical citation, not three further complete discourse quotations. The first refers to consciousness with clinging as the seeds; the second points to the same seed discourse and the four establishments compared to a field; the third quotes name-and-form conditioned by consciousness. The available Sanskrit readings of Kha ii 6a2–6 (de La Vallée Poussin 1913, p. 574, reproduced in Dhammadinnā's notes) preserve details of intact seeds and the beginning of their comparison, but do not independently preserve the whole interpretive series. These fragments and references cannot be counted as independent full-text confirmations. Only the early discourse material, not its later host's explanations, is used as evidence.",
+      "tag": "p"
+    },
+    {
+      "key": "SN 12.67",
+      "tag": "a"
+    },
+    {
+      "key": "puts the explanation in Sāriputta's mouth in response to Mahākoṭṭhita;",
+      "tag": "p"
+    },
+    {
+      "key": "SĀ 288",
+      "tag": "a"
+    },
+    {
+      "key": "and Sanskrit",
+      "tag": "p"
+    },
+    {
+      "key": "Nidānasaṃyukta 6.1–22",
+      "tag": "a"
+    },
+    {
+      "key": "(SF 155, Tripāṭhī 1962) reverse their roles. All three explicitly teach that name-and-form and consciousness condition one another, likened to mutually supporting reeds (Pāli and Sanskrit: two bundles; Chinese: three reeds). The Pāli explicitly extends the simile to their cessation and the cessation of suffering; the Chinese and Sanskrit close with mutual commendation and instructions concerning disenchantment, dispassion and cessation. The edited Sanskrit has gaps/restorations, and does not present the Pāli's full explicit cessation-chain extension in that passage.",
+      "tag": "p"
+    },
+    {
+      "key": "Name-and-form is conditioned by consciousness; consciousness is conditioned by name-and-form.",
+      "tag": "p"
+    },
+    {
+      "key": "NidSa 6.13",
+      "tag": "a"
+    },
+    {
+      "key": "(normalized spacing) · compare",
+      "tag": "figcaption"
+    },
+    {
+      "key": "There is a noteworthy difference in the definition of",
+      "tag": "p"
+    },
+    {
+      "key": "SN 12.2",
+      "tag": "a"
+    },
+    {
+      "key": "lists feeling, perception, intention, contact and attention.",
+      "tag": "p"
+    },
+    {
+      "key": "SĀ 298",
+      "tag": "a"
+    },
+    {
+      "key": "(T II,",
+      "tag": "p"
+    },
+    {
+      "key": "Chinese text",
+      "tag": "a"
+    },
+    {
+      "key": ") and",
+      "tag": "p"
+    },
+    {
+      "key": "NidSa 16.7",
+      "tag": "a"
+    },
+    {
+      "key": "instead specify the four non-material aggregates, in the conventional order — feeling, perception, formations and consciousness — before defining form. This is a second arrangement of these categories when the subject is name-and-form, not a variant order of the formal five-aggregate list. The fourfold mental sequence is preserved; no ranking of its members is stated. The definitions and reed simile qualify a purely linear reading: even if consciousness is listed last for pedagogical or functional reasons, the early texts do not describe an independently existing consciousness produced at the end of a one-way chain. No attempt is made here to harmonize the different definitions or decide their chronological priority.",
+      "tag": "p"
+    },
+    {
+      "key": "MN 140:13–22",
+      "tag": "a"
+    },
+    {
+      "key": "progressively examines earth, water, fire, air and space as not-self and cultivates dispassion towards each. Only then does the discourse consider pure, bright consciousness; it knows pleasant, painful and neutral feeling, whose dependence on contact is examined. Refined equanimity remains, and the practitioner declines to fashion further becoming even in the formless realms. The discourse describes liberation without taking any experience as a possession.",
+      "tag": "p"
+    },
+    {
+      "key": "Then only consciousness remains, purified and bright.",
+      "tag": "p"
+    },
+    {
+      "key": "MN 140:19.1",
+      "tag": "a"
+    },
+    {
+      "key": "The complete Chinese",
+      "tag": "p"
+    },
+    {
+      "key": "(T I 690a19–692b; especially 691b) explicitly uses",
+      "tag": "p"
+    },
+    {
+      "key": ", “only consciousness remains”, after the same five physical and spatial elements have been understood. It then examines feeling arising from contact, and the non-construction of refined formless experience. The separate Chinese",
+      "tag": "p"
+    },
+    {
+      "key": "T 511",
+      "tag": "a"
+    },
+    {
+      "key": "(T XIV 779a6–781a) gives a differently arranged account with the remaining part identified as mind (",
+      "tag": "p"
+    },
+    {
+      "key": "), purification of mind, the refusal of refined heavenly becoming and the goldsmith simile.",
+      "tag": "p"
+    },
+    {
+      "key": "It includes a much expanded narrative of Bimbisāra and Pukkusāti; MN 140 and T 511 report non-returning, whereas MĀ 162 ends with the Dharma-eye and apology without the Pāli death narrative. The Tibetan parallel",
+      "tag": "p"
+    },
+    {
+      "key": "Up 1.041",
+      "tag": "a"
+    },
+    {
+      "key": "(D 4094 ju 34b6–43a3 / Q 5595 tu 38a ff.) has now also been read in its complete available",
+      "tag": "p"
+    },
+    {
+      "key": "Derge Tibetan discourse quotation",
+      "tag": "a"
+    },
+    {
+      "key": ". See the next passage for its distinct treatment of feeling and liberation.",
+      "tag": "p"
+    },
+    {
+      "key": "The discourse quotation opens with the Buddha's encounter with Pukkusāti in the potter's dwelling, presents the six elements, six bases of contact, eighteen mental approaches and four foundations, and analyzes the five material/spatial elements (D 4094 ju 34b6–38b6). Immediately after dispassion towards and freedom from those five elements it turns to purified consciousness; its wording is not identical to the Pāli “only remains” formula.",
+      "tag": "p"
+    },
+    {
+      "key": "Having become dispassionate towards these five elements and freed from them …",
+      "tag": "p"
+    },
+    {
+      "key": "EBS rendering of the selected clause ·",
+      "tag": "figcaption"
+    },
+    {
+      "key": "D 4094 ju 38b6–7",
+      "tag": "a"
+    },
+    {
+      "key": ". The ensuing clause describes distinctive, purified and clear consciousness.",
+      "tag": "figcaption"
+    },
+    {
+      "key": "Unlike MN 140's threefold classification, the Tibetan witness, like MĀ 162, distinguishes bodily pleasure and pain, mental joy and displeasure, and equanimous feeling (38b7–39a7). After dispassion and release in relation to the first four, the text explicitly describes equanimous feeling (",
+      "tag": "p"
+    },
+    {
+      "key": "), the goldsmith simile and possible application to the four formless dimensions (39b1–40a2). The practitioner sees the conditioned nature of those possibilities and becomes dispassionate towards them (40a2–5); the wording about formative activity and existence/nonexistence at 40a6 is difficult and is not a literal equivalent of MN 140:22.10–11.",
+      "tag": "p"
+    },
+    {
+      "key": "Feeling is still discussed in relation to the body and lifespan; the text uses a lamp simile, describes freedom from the influxes, then elaborates the four foundations and the end of conceit and proliferation (40a6–41b6). This is more than an excerpt comparison: the closing account describes Pukkusāti's Dharma-eye, apology, and death, and reports arahant parinirvāṇa (42a1–43a3), contrasting with the non-returning of MN 140 and the shorter close of MĀ 162. Compare the uploaded Anālayo,",
+      "tag": "p"
+    },
+    {
+      "key": "A Comparative Study of the Majjhima-nikāya",
+      "tag": "i"
+    },
+    {
+      "key": ", vol. 2, pp. 797–801, used for locating and checking the passage.",
+      "tag": "p"
+    },
+    {
+      "key": "The remaining equanimous feeling is crucial: feeling is not simply a coarse phenomenon left behind before consciousness. The discourse refines feeling",
+      "tag": "p"
+    },
+    {
+      "key": "within its own domain",
+      "tag": "em"
+    },
+    {
+      "key": "even after the physical elements have been relinquished. This counterexample concerns meditative refinement, not whether the generic list can be arranged pedagogically.",
+      "tag": "p"
+    },
+    {
+      "key": "Here the movement beyond material appropriation to an examination of consciousness is explicit and shared by the Pāli, Chinese MĀ 162 and the Tibetan Up 1.041. It is the strongest positive evidence for the proposed pedagogical direction. Yet the six elements are not the five aggregates: feeling is examined",
+      "tag": "p"
+    },
+    {
+      "key": "after",
+      "tag": "em"
+    },
+    {
+      "key": "consciousness in this passage. Pure consciousness is a refined point of inquiry, not declared to be the self, an unconditioned substance, or the final liberation. The passage supports the general progression, not a ranking of all five aggregates.",
+      "tag": "p"
+    },
+    {
+      "key": "DN 9",
+      "tag": "a"
+    },
+    {
+      "key": "DĀ 28",
+      "tag": "a"
+    },
+    {
+      "key": "(T I 109c ff.) explain the arising and cessation of perceptions with different stages of training. The Chinese uses gross and fine perceptions (",
+      "tag": "p"
+    },
+    {
+      "key": "). The discourses also discuss differing conceptions or acquisitions of self, from embodied to formless, without establishing these as actual everlasting selves. DĀ 28's account distinguishes a wider set of realms than the threefold Pāli account. This is explicit pedagogical refinement within the domain of perception itself, not proof that perception is always subtler than feeling and coarser than formations. The",
+      "tag": "p"
+    },
+    {
+      "key": "lists SF 59 and SF 297. Further surviving Sanskrit material is now available from a Dīrghāgama manuscript and additional fragments; see below.",
+      "tag": "p"
+    },
+    {
+      "key": "The available edited Sanskrit passage of the Dīrghāgama",
+      "tag": "p"
+    },
+    {
+      "key": "Pṛṣṭhapālasūtra",
+      "tag": "i"
+    },
+    {
+      "key": "(Daniel M. Stuart,",
+      "tag": "p"
+    },
+    {
+      "key": "Thinking About Cessation",
+      "tag": "a"
+    },
+    {
+      "key": ", 2013, synoptic edition, pp. 49–86; §§23–25, pp. 64–67) supplies the most pertinent additional evidence. The text considers whether intending and constructing would cause a more coarse perception to arise in place of a subtle one. At the decisive point:",
+      "tag": "p"
+    },
+    {
+      "key": "He does not intend and does not construct.",
+      "tag": "p"
+    },
+    {
+      "key": "Pṛṣṭhapālasūtra §23, p. 65",
+      "tag": "a"
+    },
+    {
+      "key": ". The following clause contains editorial emendations; the repeated formulation is also in §25.",
+      "tag": "figcaption"
+    },
+    {
+      "key": "DN 9 agrees: if one were to intend and generate formations, the subtle perceptions would cease and coarse ones arise; when one refrains, the subtle perceptions cease without new coarse ones arising. DĀ 28 similarly stills mental activity and thinking, with subtle perception ceasing and no coarse perception arising, culminating in",
+      "tag": "p"
+    },
+    {
+      "key": ". The Sanskrit edited §24 calls the topic",
+      "tag": "p"
+    },
+    {
+      "key": "(emended/restored; note 124); do not treat the reconstructed compound as wholly manuscript-attested.",
+      "tag": "p"
+    },
+    {
+      "key": "The Chinese 知 need not mean the consciousness aggregate here. The detailed formless ladder in the Pāli and Chinese is not given in the edited Sanskrit synoptic §§18–22. The three versions share the pertinent direction of cessation despite differences in detail. This is a case where intention and volitional construction are relinquished",
+      "tag": "p"
+    },
+    {
+      "key": "before",
+      "tag": "em"
+    },
+    {
+      "key": "the remaining subtle perception ceases, not the reverse. It concerns a specific attainment and functions associated with formations, not demonstrated extinction of the entire formations aggregate or final liberation.",
+      "tag": "p"
+    },
+    {
+      "key": "Sanskrit witness / locator",
+      "tag": "th"
+    },
+    {
+      "key": "Surviving material and limits",
+      "tag": "th"
+    },
+    {
+      "key": "SF 297 · Or.15003/99",
+      "tag": "th"
+    },
+    {
+      "key": "Wille, BLSF I (2006), p. 98",
+      "tag": "a"
+    },
+    {
+      "key": ", both sides of fragment read; partial",
+      "tag": "td"
+    },
+    {
+      "key": "(coarse),",
+      "tag": "td"
+    },
+    {
+      "key": "(having form) and the self-view discussion. The tentative comparison to DĀG fol. 421v4–8 is editorial. No surviving list or relative middle-aggregate order.",
+      "tag": "td"
+    },
+    {
+      "key": "Or.15007/83",
+      "tag": "th"
+    },
+    {
+      "key": "Wille, BLSF III.1 (2015), pp. 36–37",
+      "tag": "a"
+    },
+    {
+      "key": ", recto end of Ambāṣṭa and beginning of Pṛṣṭhapāla, verso incomplete reference to cessation (",
+      "tag": "td"
+    },
+    {
+      "key": "); compare DĀG(M) 36.1–12. No three-aggregate ordering.",
+      "tag": "td"
+    },
+    {
+      "key": "Or.15007/277",
+      "tag": "th"
+    },
+    {
+      "key": "BLSF III.1, p. 81",
+      "tag": "a"
+    },
+    {
+      "key": ", DĀG(M) 36.76–90: fragments of the liberation declaration, staircase simile and self-view dialogue. No attested middle ranking.",
+      "tag": "td"
+    },
+    {
+      "key": "Or.15007/299",
+      "tag": "th"
+    },
+    {
+      "key": "BLSF III.1, p. 87",
+      "tag": "a"
+    },
+    {
+      "key": ", DĀG(M) 36.14–22: fragments concerning perception, its cessation and training. It preserves partial wording related to perceptions arising and ceasing through training, not a comparison of the three aggregates.",
+      "tag": "td"
+    },
+    {
+      "key": "The 2015 catalogue prints Or.15007, not Or.15009, for these three fragments. The full Melzer DĀG edition was not obtained; Stuart's available synoptic edition covers the selected discourse portion, not the entire Sanskrit sūtra. Manuscript gaps, supplied letters and editor's reconstructions have not been treated as additional intact witnesses.",
+      "tag": "p"
+    },
+    {
+      "key": "The",
+      "tag": "p"
+    },
+    {
+      "key": "Catuṣpariṣatsūtra §15.1–19",
+      "tag": "a"
+    },
+    {
+      "key": "(Waldschmidt's edited Sanskrit, TITUS) gives the familiar sequence in its surviving words:",
+      "tag": "p"
+    },
+    {
+      "key": "(§15.10). After material form, it applies the same not-self and impermanence inquiry to the other four. §15.16–17 transmits the coarse/subtle formula with partially restored wording, culminating in non-appropriation and liberation of the five monks. This is an additional early Sanskrit attestation of the middle order, not an explicit explanation of it. Compare",
+      "tag": "p"
+    },
+    {
+      "key": ". The whole available sermon unit was checked, not the entire biographical sūtra.",
+      "tag": "p"
+    },
+    {
+      "key": "In the standard technical enumeration the first aggregate concerns material form, the last consciousness. SN 4.16 / SĀ 1102 demonstrate variation in an aggregate-related verse. The former can be easier to recognize as changing, the latter can be especially tenaciously appropriated; conditionality also gives consciousness a distinctive place. There is substantial comparative support for this underlying distinction. The texts support context-dependent functional relationships of feeling, perception and mental activity, including an alternate sequence of feeling, intention and perception (SN 35.93 / SĀ 214), but do not establish the two middle pairwise rankings by subtlety or an obligatory order of abandoning clinging. They support refining insight into all five, including the subtlest forms of each.",
+      "tag": "p"
+    },
+    {
+      "key": "SĀ 289",
+      "tag": "a"
+    },
+    {
+      "key": "Feeling, perception and thinking can be related in a definite order in a particular teaching. The honeycake discourse is a clear example. Other accounts, however, describe different functional relations or emphasize how mental qualities occur together.",
+      "tag": "p"
+    },
+    {
+      "key": "We should therefore ask what each passage is explaining rather than turn its order into a fixed scale of subtlety.",
+      "tag": "p"
+    },
+    {
+      "key": "Three claims require separate tests: (1) the middle order is an inherited enumeration, (2) feeling, perception and activity have a functional relationship that can account for that order, and (3) each is intrinsically subtler or more tenaciously appropriated than the former. The Chinese and Tibetan not-self sermons strengthen (1); the honeycake and sensory-duality witnesses support context-dependent relationships in (2), while showing that a single universal functional order and (3) are not established.",
+      "tag": "p"
+    },
+    {
+      "key": "What one feels, one perceives; what one perceives, one thinks about.",
+      "tag": "p"
+    },
+    {
+      "key": "MN 18:16.1",
+      "tag": "a"
+    },
+    {
+      "key": "MN 18",
+      "tag": "a"
+    },
+    {
+      "key": ", after the encounter with Daṇḍapāṇi and the Buddha's brief teaching on the end of conflict, Mahākaccāna elaborates: sense faculty, object and consciousness meet as contact; dependent on contact comes feeling, then perceiving, thinking and proliferation. The Buddha endorses the explanation. The Chinese",
+      "tag": "p"
+    },
+    {
+      "key": "MĀ 115",
+      "tag": "a"
+    },
+    {
+      "key": "(T I 603b9 ff.) preserves the same opening relationship, then adds a further description of mental activity:",
+      "tag": "p"
+    },
+    {
+      "key": "(what is felt is perceived, what is perceived is thought about, then mentally attended/recollected and discriminated; EBS rendering). The",
+      "tag": "p"
+    },
+    {
+      "key": "EĀ 40.10",
+      "tag": "a"
+    },
+    {
+      "key": "(T II 743a4–c29, especially b18–25;",
+      "tag": "p"
+    },
+    {
+      "key": "SAT text",
+      "tag": "a"
+    },
+    {
+      "key": ") also has contact (",
+      "tag": "p"
+    },
+    {
+      "key": "), feeling (",
+      "tag": "p"
+    },
+    {
+      "key": "), an additional",
+      "tag": "p"
+    },
+    {
+      "key": ", perception (",
+      "tag": "p"
+    },
+    {
+      "key": "), assessment and attachment-related thoughts. It differs from the Pāli in its intermediate terms; the Buddha endorses Mahākaccāna in all three. This is significant comparative support for the functional placement of feeling before perception, and perception before further mental elaboration.",
+      "tag": "p"
+    },
+    {
+      "key": "But",
+      "tag": "p"
+    },
+    {
+      "key": "here is thinking, not an explicit designation of all",
+      "tag": "p"
+    },
+    {
+      "key": "SN 22.56",
+      "tag": "a"
+    },
+    {
+      "key": ", the formations aggregate is defined as six classes of intention (",
+      "tag": "p"
+    },
+    {
+      "key": "); perception concerns six classes of objects and feeling is born of sixfold contact.",
+      "tag": "p"
+    },
+    {
+      "key": "SN 22.79",
+      "tag": "a"
+    },
+    {
+      "key": "distinguishes feeling pleasure/pain/neutrality, recognition of colours, and formations that construct conditioned phenomena. The progression from hedonic tone to recognition to constructive activity is an intelligible functional reading of those definitions. It is not a canonical declaration that all intention is more subtle than all perception. In MN 18 consciousness already occurs before contact, so the five-item list cannot simply be the chronology of this sense process.",
+      "tag": "p"
+    },
+    {
+      "key": "The same limit applies to the scope of the fourth aggregate. Anālayo points to",
+      "tag": "p"
+    },
+    {
+      "key": "SĀ 41",
+      "tag": "a"
+    },
+    {
+      "key": "(T II 9c8) alongside SN 22.56 for the sixfold volition definition. His account of its later expansion into a category for otherwise unclassified factors is a historical interpretation. It gives no textual basis for treating the early fivefold list as five progressively subtler containers into which all experience must fit. The relevant early evidence concerns volition and appropriation; a fixed rank among feeling, perception and formations still needs its own evidence. This SĀ 41 comparison follows the book and is not a new independent full-discourse review.",
+      "tag": "p"
+    },
+    {
+      "key": "Anālayo,",
+      "tag": "a"
+    },
+    {
+      "key": "Studies in Āgama and Vinaya Literature",
+      "tag": "cite"
+    },
+    {
+      "key": "(2023), pp. 98–101",
+      "tag": "a"
+    },
+    {
+      "key": "SN 35.93 (Dutiyadvaya)",
+      "tag": "a"
+    },
+    {
+      "key": "explains how consciousness depends on a pair, sense faculty and its object, and contact is the meeting of three. Unlike the honeycake discourse, it puts intention before perceiving, in a series of three activities each independently related to contact:",
+      "tag": "p"
+    },
+    {
+      "key": "On contact one feels, on contact one intends, on contact one perceives.",
+      "tag": "p"
+    },
+    {
+      "key": "SN 35.93, Pāli text",
+      "tag": "a"
+    },
+    {
+      "key": "(repeated with each sense domain).",
+      "tag": "figcaption"
+    },
+    {
+      "key": "Its direct Chinese parallel",
+      "tag": "p"
+    },
+    {
+      "key": "(T II 54a22 ff.;",
+      "tag": "p"
+    },
+    {
+      "key": "Chinese and Pāli texts",
+      "tag": "a"
+    },
+    {
+      "key": ") instead gives a sequence with each activity phrased as following the previous:",
+      "tag": "p"
+    },
+    {
+      "key": "After contact, feeling; after feeling, intention/thought; after intention/thought, perception.",
+      "tag": "p"
+    },
+    {
+      "key": "EBS rendering · SĀ 214. 思 corresponds here to Pāli ceteti.",
+      "tag": "figcaption"
+    },
+    {
+      "key": "The Pāli does not state that intention must occur temporally before perception, whereas the Chinese wording is sequential. Both preserve this alternative relative order in the discourse on sensory conditionality. Since SN 22.56 defines the formations aggregate through intentions, this is particularly relevant to the hypothesis. It provides genuine cross-recension evidence against identifying the standard aggregate sequence with a universal process in which perception necessarily precedes all intention. The activity of",
+      "tag": "p"
+    },
+    {
+      "key": "in MN 18 is not identical to",
+      "tag": "p"
+    },
+    {
+      "key": "here. Neither text explicitly reorders a formal five-aggregate list or ranks intention and perception by subtlety. The alternative sequence is best treated as a context-dependent description, not a replacement hierarchy.",
+      "tag": "p"
+    },
+    {
+      "key": "MN 43:9",
+      "tag": "a"
+    },
+    {
+      "key": ", Sāriputta tells Mahākoṭṭhita that feeling, perception and consciousness are conjoined: what one feels one perceives, and what one perceives one cognizes. He says they cannot be separated for a full description of their difference. In the Chinese",
+      "tag": "p"
+    },
+    {
+      "key": "MĀ 211",
+      "tag": "a"
+    },
+    {
+      "key": "(T I 790b ff.,",
+      "tag": "p"
+    },
+    {
+      "key": "text",
+      "tag": "a"
+    },
+    {
+      "key": "), the speakers are reversed and Mahākoṭṭhita says:",
+      "tag": "p"
+    },
+    {
+      "key": "Feeling, perception, and thought/intention: these three are joined, not separate; they cannot be separately designated.",
+      "tag": "p"
+    },
+    {
+      "key": "EBS rendering · MĀ 211, after the question concerning the three feelings; the final term is 思, not the Pāli version's viññāṇa.",
+      "tag": "figcaption"
+    },
+    {
+      "key": "The source further says what is felt is what is perceived and thought/intended. This preserves the first two functions in the same order, but explicitly stresses their inseparability; the Chinese third term 思 can signify thinking or intention in context, not necessarily every formation in the aggregate. Together with the common contact condition in MN 109 / SĀ 58 / Up 7.006, the pair encourages an integrated rather than a mechanically serial account.",
+      "tag": "p"
+    },
+    {
+      "key": "SĀ 273",
+      "tag": "a"
+    },
+    {
+      "key": "Up 3.064",
+      "tag": "a"
+    },
+    {
+      "key": "Up 9.008",
+      "tag": "a"
+    },
+    {
+      "key": "AN 4.175",
+      "tag": "a"
+    },
+    {
+      "key": "SĀ 251",
+      "tag": "a"
+    },
+    {
+      "key": "The Sanskrit Pṛṣṭhapāla, DN 9 and DĀ 28 reveal a different order when the task is stilling activity: refraining from intentional construction allows subtle perception to cease.",
+      "tag": "p"
+    },
+    {
+      "key": "AN 9.31",
+      "tag": "a"
+    },
+    {
+      "key": "also sets the cessation of thinking and examination well before the final cessation of perception and feeling; MN 140 / MĀ 162 / Up 1.041 describe highly refined equanimous feeling after material and spatial analysis and purified consciousness. Neither proves a universal reversal of the list. They do establish that the specific order of meditative cessation is not deducible from the conventional order of aggregates.",
+      "tag": "p"
+    },
+    {
+      "key": "Proposition",
+      "tag": "th"
+    },
+    {
+      "key": "Current evidential assessment",
+      "tag": "th"
+    },
+    {
+      "key": "Vedanā before saññā",
+      "tag": "th"
+    },
+    {
+      "key": "Saññā before saṅkhārā",
+      "tag": "th"
+    },
+    {
+      "key": "Fixed sequence of relinquishment",
+      "tag": "th"
+    },
+    {
+      "key": "Not established; the Pṛṣṭhapāla witnesses place cessation of intentional activity before subtle perceptions cease; equanimous feeling persists at a refined stage in the six-element analysis.",
+      "tag": "td"
+    },
+    {
+      "key": "Compare the",
+      "tag": "p"
+    },
+    {
+      "key": "source-context audit for this follow-up",
+      "tag": "a"
+    },
+    {
+      "key": ". This middle-order model is an editorial inference from early discourses, not a formulation attributed to the Buddha.",
+      "tag": "p"
+    },
+    {
+      "key": "Latest review scope and variant evidence",
+      "tag": "a"
+    },
+    {
+      "key": "provides unusually direct support for the original observation. The uninstructed person may become disenchanted with the body composed of the four great elements because its changes are visible. But mind, mentality and consciousness are long appropriated as oneself. The Buddha says that identifying the body as self would be preferable to identifying mind as self: the body visibly lasts for years, whereas mental events change continually. A monkey letting go of one branch only to seize the next illustrates that succession.",
+      "tag": "p"
+    },
+    {
+      "key": "What is called mind, mentality or consciousness: by night and by day, one thing arises and another ceases.",
+      "tag": "p"
+    },
+    {
+      "key": "SN 12.61:4.1",
+      "tag": "a"
+    },
+    {
+      "key": "The comparative statement is a criticism of mental self-identification, not a recommendation to accept body as self. The conclusion turns to dependent arising and to disenchantment with all five aggregates. Hence the text supports an asymmetry between attachment to body and to mind but does not identify consciousness as a universally last fetter.",
+      "tag": "p"
+    },
+    {
+      "key": "SN 12.61:5–6",
+      "tag": "a"
+    },
+    {
+      "key": "DN 1:2.13",
+      "tag": "a"
+    },
+    {
+      "key": "a reported partial-eternalist position treats bodily sense faculties as impermanent but mind, mentality and consciousness as the enduring self. It is a view the Buddha examines and transcends, not his own view. There is a striking contrast with the same three expressions in SN 12.61; a direct literary response between the discourses is possible but not established. In",
+      "tag": "p"
+    },
+    {
+      "key": "MN 38:2–8",
+      "tag": "a"
+    },
+    {
+      "key": "the Buddha also corrects the monk Sāti's claim that the very same consciousness wanders through rebirth: consciousness arises dependent on conditions. These texts document precisely the kind of identification under investigation. They do not establish that all other religions hold that view.",
+      "tag": "p"
+    },
+    {
+      "key": "DN 1:2.13.3–4",
+      "tag": "a"
+    },
+    {
+      "key": "DĀ 21, T I 91a6–10",
+      "tag": "a"
+    },
+    {
+      "key": "T 21, T I 266c1–8",
+      "tag": "a"
+    },
+    {
+      "key": "D 4094, ju 145b.5–146a.4",
+      "tag": "a"
+    },
+    {
+      "key": "SN 12.61:2–4",
+      "tag": "a"
+    },
+    {
+      "key": "DN 9:39–53",
+      "tag": "a"
+    },
+    {
+      "key": "the Buddha distinguishes three acquisitions of self (",
+      "tag": "p"
+    },
+    {
+      "key": "): coarse and material, mind-made and material, and formless. The training is taught for relinquishment in relation to all three. Their distinctions are useful conventional descriptions, not an affirmation of three eternal selves or a compulsory route from one to the next.",
+      "tag": "p"
+    },
+    {
+      "key": "MN 44:7–8",
+      "tag": "a"
+    },
+    {
+      "key": "distinguishes four ways of treating each aggregate as self: treating it as the self, the self as possessing it, it as existing in the self, or the self as existing in it. These twenty possibilities are included in identity view (",
+      "tag": "p"
+    },
+    {
+      "key": "). Its absence therefore applies to all five aggregates, not just form.",
+      "tag": "p"
+    },
+    {
+      "key": ", the ill monk Khemaka explains that he no longer identifies any of the five aggregates as self or as belonging to self, yet is not an arahant. He rejects the elders' suggestions that his remaining “I am” must refer to one particular aggregate or to something apart from it. The fragrance of a flower cannot properly be assigned to any individual part. The simile explains a lingering appropriation, not an invisible self beyond the aggregates.",
+      "tag": "p"
+    },
+    {
+      "key": "The conceit “I am”, the desire “I am”, and the underlying tendency “I am” are not yet uprooted.",
+      "tag": "p"
+    },
+    {
+      "key": "SN 22.89:11.1",
+      "tag": "a"
+    },
+    {
+      "key": "Khemaka explicitly says that even after the five lower fetters have been relinquished, this residual conceit, desire and tendency may remain. Continued examination of each aggregate's arising and passing away eradicates the remainder. His second simile, a clean cloth that still carries the smell of washing, illustrates the distinction between an earlier cleansing and its last lingering trace. In the Pāli conclusion all sixty elders and Khemaka attain liberation through non-grasping.",
+      "tag": "p"
+    },
+    {
+      "key": "SN 1.25",
+      "tag": "a"
+    },
+    {
+      "key": "SĀ 581",
+      "tag": "a"
+    },
+    {
+      "key": "SĀ 582",
+      "tag": "a"
+    },
+    {
+      "key": "SĀ² 166",
+      "tag": "a"
+    },
+    {
+      "key": "Distinction",
+      "tag": "th"
+    },
+    {
+      "key": "What is relinquished",
+      "tag": "th"
+    },
+    {
+      "key": "Evidence",
+      "tag": "th"
+    },
+    {
+      "key": "Identity view",
+      "tag": "th"
+    },
+    {
+      "key": "Regarding any aggregate in one of four self-related ways.",
+      "tag": "td"
+    },
+    {
+      "key": "Stream-entry",
+      "tag": "th"
+    },
+    {
+      "key": "Understanding the origin, disappearance, attraction, drawback and escape of all five grasping aggregates.",
+      "tag": "td"
+    },
+    {
+      "key": "SN 22.109",
+      "tag": "a"
+    },
+    {
+      "key": "Higher work",
+      "tag": "th"
+    },
+    {
+      "key": "After lower fetters have fallen away, the residue of “I am” still requires uprooting by seeing rise and fall.",
+      "tag": "td"
+    },
+    {
+      "key": "AN 10.13",
+      "tag": "a"
+    },
+    {
+      "key": "The twofold distinction is more directly supported than the proposition that identification with the aggregates is eliminated in five successive steps. It also locates the work beyond stream-entry without reducing stream-entry to a first insight into bodily impermanence. The Chinese",
+      "tag": "p"
+    },
+    {
+      "key": "SĀ 103",
+      "tag": "a"
+    },
+    {
+      "key": "preserves both similes and the distinction without the explicit five-lower-fetters qualification; Khemaka is liberated, whereas the elders obtain the Dharma eye. Neither witness locates the final residue exclusively in consciousness.",
+      "tag": "p"
+    },
+    {
+      "key": "MN 138:10–23",
+      "tag": "a"
+    },
+    {
+      "key": "MĀ 164, 694b–696a",
+      "tag": "a"
+    },
+    {
+      "key": "SHT V 1347, p. 234",
+      "tag": "a"
+    },
+    {
+      "key": "SN 22.110",
+      "tag": "a"
+    },
+    {
+      "key": "offer an especially precise contrast. Both refer to knowing the origin, disappearance, attraction, drawback and escape of all five grasping aggregates as they really are. The second additionally describes liberation through non-clinging after knowing them. The difference is not a switch from bodily form to a new mental object, but the depth and result of understanding. A related Chinese discourse,",
+      "tag": "p"
+    },
+    {
+      "key": "SĀ 61",
+      "tag": "a"
+    },
+    {
+      "key": ", defines the five and distinguishes faith-follower, Dharma-follower, stream-enterer and arahant with reference to them, including the abandonment of three fetters at stream-entry. Compare",
+      "tag": "p"
+    },
+    {
+      "key": "SN 25.10",
+      "tag": "a"
+    },
+    {
+      "key": ", which distinguishes faith or acceptance with wisdom from direct knowing and seeing the impermanence of all five. These related formulations are not treated here as a single identical text.",
+      "tag": "p"
+    },
+    {
+      "key": "SN 22.122",
+      "tag": "a"
+    },
+    {
+      "key": "Sāriputta explains to Mahākoṭṭhita that a virtuous monk should wisely attend to the five grasping aggregates as impermanent, painful, diseased, alien, empty and not-self (eleven aspects in total). The same instruction is repeated for the stream-enterer, once-returner and non-returner, with the next fruit as the possible result.",
+      "tag": "p"
+    },
+    {
+      "key": "SN 22.123",
+      "tag": "a"
+    },
+    {
+      "key": "substitutes a learned monk for the virtuous monk and abbreviates the continuation. These two Pāli versions belong to one closely related textual family; compare the Chinese witnesses and Sanskrit fragment.",
+      "tag": "p"
+    },
+    {
+      "key": "These five grasping aggregates should be wisely attended to as impermanent … and not-self.",
+      "tag": "p"
+    },
+    {
+      "key": "EBS rendering, abbreviated ·",
+      "tag": "figcaption"
+    },
+    {
+      "key": "SN 22.122:2.2",
+      "tag": "a"
+    },
+    {
+      "key": "What is attested",
+      "tag": "th"
+    },
+    {
+      "key": "Variation and limits",
+      "tag": "th"
+    },
+    {
+      "key": "All five at each stage, through non-returning to arahantship.",
+      "tag": "td"
+    },
+    {
+      "key": "Eleven aspects; continues to recommend contemplation to the arahant for pleasant abiding, mindfulness and clear comprehension, not another attainment.",
+      "tag": "td"
+    },
+    {
+      "key": "SĀ 259",
+      "tag": "a"
+    },
+    {
+      "key": "All five from before comprehension of Dhamma through higher fruits; eight aspects including impermanence, suffering, emptiness and not-self.",
+      "tag": "td"
+    },
+    {
+      "key": "A lacuna in the transition from once-returning is restored in a modern edition, with support from the Sanskrit fragment. The transmitted wording of the arahant ending (為得未得故，證未證故) is affirmative; some renderings supply negation or construe it retrospectively. Pleasant abiding is explicit. Do not silently harmonize the ending.",
+      "tag": "td"
+    },
+    {
+      "key": "EĀ 34.1",
+      "tag": "a"
+    },
+    {
+      "key": "(T II 689c–690a)",
+      "tag": "th"
+    },
+    {
+      "key": "Sāriputta answers monks; all five throughout the progression.",
+      "tag": "td"
+    },
+    {
+      "key": "The first result is worded as the path of stream-entry; later fruits are named. The final question concerning an arahant is dismissed: the necessary work is done. No recommendation to continue the same practice is stated.",
+      "tag": "td"
+    },
+    {
+      "key": "Surviving Sanskrit lines refer to the five grasping aggregates, stream-enterer, subsequent fruits and the non-returner, with impermanence, suffering, emptiness and not-self.",
+      "tag": "td"
+    },
+    {
+      "key": "The surviving Sanskrit wording",
+      "tag": "p"
+    },
+    {
+      "key": "(V8, editorial restorations preserved) aligns with the impermanence, suffering, emptiness and not-self instruction. R6 preserves",
+      "tag": "p"
+    },
+    {
+      "key": ", pleasant abiding here and now. These are surviving readings, not a reconstruction of the complete discourse. The witnesses agree on the central point despite differences in opening, qualifications, aspects and ending. They provide direct counterevidence to a required five-stage sequence in which an aggregate once relinquished ceases to be an object of insight.",
+      "tag": "p"
+    },
+    {
+      "key": "SN 22.101",
+      "tag": "a"
+    },
+    {
+      "key": "SĀ 263",
+      "tag": "a"
+    },
+    {
+      "key": "connect knowing the arising and cessation of five grasping aggregates with cultivation of the thirty-seven awakening-related qualities (four foundations of mindfulness, four right efforts, four bases of power, five faculties, five powers, seven awakening factors and the noble eightfold path). The similes of incubated eggs, a worn tool handle and weathered ship bindings show that the result depends on cultivation rather than mere wishing. The practitioner cannot quantify how much was worn away each day but recognizes when it is worn away; SĀ 263 speaks of gradual liberation (漸得解脫). It ends with sixty monks liberated, unlike the Pāli narrative ending. This is a model of progressive attrition of the defilements, not a daily measure of realization.",
+      "tag": "p"
+    },
+    {
+      "key": "D 4060 shi 22a5–23a3 confirms the six targets of SĀ 270, including formless craving and restlessness, and all eight similes in the same order. SN 22.102 has a different list and ten similes. The Tibetan excerpt does not preserve the distinct practical closing instructions of the complete discourses.",
+      "tag": "p"
+    },
+    {
+      "key": "Compare the historical witnesses",
+      "tag": "a"
+    },
+    {
+      "key": "SN 22.102",
+      "tag": "a"
+    },
+    {
+      "key": "(Mahāsaṅgīti reading) says that cultivated perception of impermanence consumes sensual desire, desire for form, desire for existence and ignorance and uproots the conceit “I am”. Its practice examines the arising and passing of all five aggregates.",
+      "tag": "p"
+    },
+    {
+      "key": "SĀ 270",
+      "tag": "a"
+    },
+    {
+      "key": "likewise relates contemplation of the impermanence of all five to the abandonment of sensual, form and formless desire, restlessness, conceit and ignorance. It explicitly links perception of impermanence to perception of not-self and release from self-conceit. The lists differ, and are not presented as a temporal sequence. Nevertheless both connect the same contemplative field with the removal of increasingly refined kinds of attachment. Compare the lower and higher fetters in",
+      "tag": "p"
+    },
+    {
+      "key": "; their ordering should not be transferred to the aggregate list.",
+      "tag": "p"
+    },
+    {
+      "key": "Revised interpretation:",
+      "tag": "strong"
+    },
+    {
+      "key": "The progression is in the refinement of experience and the depth of relinquishment. The same five categories remain relevant to insight across noble stages. A comparatively late residue of “I am” need not be an identification with consciousness alone. This strengthens the original gross-to-subtle principle while restricting the claim about a fixed order of the five aggregates.",
+      "tag": "p"
+    },
+    {
+      "key": "Review scope and textual limitations.",
+      "tag": "a"
+    },
+    {
+      "key": "Refinement does not end when ordinary sensory pleasure has been left behind. The discourses also distinguish increasingly peaceful experiences and the cessation of particular functions. Yet even very refined equanimity or formless experience may be appropriated.",
+      "tag": "p"
+    },
+    {
+      "key": "The question is no longer simply which state is more peaceful, but whether experience is being grasped. The comparative evidence distinguishes meditative cessation, changes in feeling and liberation through non-clinging.",
+      "tag": "p"
+    },
+    {
+      "key": "Udāyī expresses gratitude for the Buddha's training concerning meals. The Buddha first explains that a seemingly trivial bond can be binding to one who refuses to relinquish it, whereas even a strong tether may be easy for a powerful elephant to break. Thus difficulty is relational. The same discourse describes three people who respectively tolerate attachment-related thoughts, abandon them when they arise, or abandon them rapidly after an occasional lapse of mindfulness; all three are still called fettered.",
+      "tag": "p"
+    },
+    {
+      "key": "Only the person in whom attachment has ended is called free (MN 66:13–17). This is a distinction between the frequency or duration of an occurrence and uprooting its cause. In its later teaching, the discourse praises the pleasure of the four",
+      "tag": "p"
+    },
+    {
+      "key": ", distinguishes the remaining disturbances in each, and explicitly directs the practitioner beyond each attainment, including infinite consciousness and the most refined formless attainment. What is cultivated as a wholesome pleasure need not be the final destination.",
+      "tag": "p"
+    },
+    {
+      "key": "MN 66:20–34",
+      "tag": "a"
+    },
+    {
+      "key": "enumerates the corresponding progressive cessations (",
+      "tag": "p"
+    },
+    {
+      "key": "). Read the text's precise account rather than projecting the order of the aggregates onto it.",
+      "tag": "p"
+    },
+    {
+      "key": "Attainment",
+      "tag": "th"
+    },
+    {
+      "key": "What has ceased in the account",
+      "tag": "th"
+    },
+    {
+      "key": "First jhāna",
+      "tag": "th"
+    },
+    {
+      "key": "Sensual perceptions.",
+      "tag": "td"
+    },
+    {
+      "key": "Second jhāna",
+      "tag": "th"
+    },
+    {
+      "key": "(thought and examination).",
+      "tag": "td"
+    },
+    {
+      "key": "Third jhāna",
+      "tag": "th"
+    },
+    {
+      "key": "Rapture (",
+      "tag": "td"
+    },
+    {
+      "key": "Fourth jhāna",
+      "tag": "th"
+    },
+    {
+      "key": "In-breath and out-breath (as stated in this text).",
+      "tag": "td"
+    },
+    {
+      "key": "Infinite space",
+      "tag": "th"
+    },
+    {
+      "key": "Perception of form.",
+      "tag": "td"
+    },
+    {
+      "key": "Infinite consciousness",
+      "tag": "th"
+    },
+    {
+      "key": "Perception of infinite space.",
+      "tag": "td"
+    },
+    {
+      "key": "Nothingness",
+      "tag": "th"
+    },
+    {
+      "key": "Perception of infinite consciousness.",
+      "tag": "td"
+    },
+    {
+      "key": "Neither perception nor non-perception",
+      "tag": "th"
+    },
+    {
+      "key": "Perception of nothingness.",
+      "tag": "td"
+    },
+    {
+      "key": "Cessation of perception and feeling",
+      "tag": "th"
+    },
+    {
+      "key": "Perception and feeling.",
+      "tag": "td"
+    },
+    {
+      "key": "AN 9.31:1.1–12",
+      "tag": "a"
+    },
+    {
+      "key": ". The statement about breathing is a textual description of an attainment, not an instruction to stop breathing. Cessation within an attainment is not by itself irreversible eradication of a fetter.",
+      "tag": "p"
+    },
+    {
+      "key": ", the Buddha moves through the material and spatial elements, then considers pure and bright consciousness in relation to feeling. Pure, bright equanimity remains. The practitioner recognizes that directing it towards the four formless dimensions would produce conditioned developments and does not fabricate further becoming. The discourse describes liberation through non-grasping. This supplies a concrete instance of disengaging from even highly refined possibilities, without positing a new permanent consciousness or requiring every practitioner to attain all the formless states. See also",
+      "tag": "p"
+    },
+    {
+      "key": "the EBS study of MN 140",
+      "tag": "a"
+    },
+    {
+      "key": "MN 24:13–15",
+      "tag": "a"
+    },
+    {
+      "key": "MĀ 9",
+      "tag": "a"
+    },
+    {
+      "key": "EĀ 39.10",
+      "tag": "a"
+    },
+    {
+      "key": "Arbel's analysis of MN 137 adds a useful distinction to the language of refinement. Some wholesome qualities can support one another, while a further development may require another beneficial quality to subside. Renunciation-based gladness helps overcome renunciation-based distress, and renunciation-based equanimity in turn helps overcome that gladness. The point is not that gladness has become morally unwholesome, but that its developmental function differs from that of the equanimity now cultivated. Her application to the jhānas is interpretive; the Pāli sequence of affective supports is explicit.",
+      "tag": "p"
+    },
+    {
+      "key": "Arbel, ch. 6, §III, nn. 33–40",
+      "tag": "a"
+    },
+    {
+      "key": "MN 137:16.9–11",
+      "tag": "a"
+    },
+    {
+      "key": "the Chinese sequence's qualification",
+      "tag": "a"
+    },
+    {
+      "key": "This helps distinguish two questions that a single gross-to-subtle scale can obscure. DN 2 describes rapture fading while pleasure remains; MN 140 asks how already purified equanimity would be developed and whether its conditioned possibilities are appropriated. The first concerns a change in the qualities of a dwelling, the second the understanding and use of a refined support. Neither requires that an entire aggregate be discarded before the next can be investigated. Refinement of experience and release from appropriation remain connected but distinguishable dimensions of the inquiry.",
+      "tag": "p"
+    },
+    {
+      "key": "DN 2:79.1–2",
+      "tag": "a"
+    },
+    {
+      "key": "MN 140:20–22",
+      "tag": "a"
+    },
+    {
+      "key": "MĀ 200, T I 764b20–c14",
+      "tag": "a"
+    },
+    {
+      "key": "D 4094 nyu 74b6–75a7",
+      "tag": "a"
+    },
+    {
+      "key": "EĀ 43.5, T II 760a3–761a19",
+      "tag": "a"
+    },
+    {
+      "key": "SN 36.11",
+      "tag": "a"
+    },
+    {
+      "key": "(SN IV 216–218) an unnamed monk asks how the Buddha can teach three feelings and also include whatever is felt within suffering. The answer appeals to the impermanence and change of formations. The full Chinese",
+      "tag": "p"
+    },
+    {
+      "key": "SĀ 474",
+      "tag": "a"
+    },
+    {
+      "key": "(T II 121a19–b) places Ānanda in the role of questioner and explicitly appeals both to impermanence and to the gradual cessation and stilling of formations. The two versions agree on all nine attainments and the particular function or perception that ceases. Both distinguish the final release from lust, hatred and delusion.",
+      "tag": "p"
+    },
+    {
+      "key": "Further, monk, I have explained the successive cessation of formations.",
+      "tag": "p"
+    },
+    {
+      "key": "SN 36.11:2.15",
+      "tag": "a"
+    },
+    {
+      "key": "· compare SĀ 474 漸次諸行寂滅.",
+      "tag": "figcaption"
+    },
+    {
+      "key": "SN 36.11 and SĀ 474",
+      "tag": "th"
+    },
+    {
+      "key": "Speech",
+      "tag": "td"
+    },
+    {
+      "key": "Sensual perception",
+      "tag": "td"
+    },
+    {
+      "key": "Thought and examination (vitakka–vicāra; 覺觀)",
+      "tag": "td"
+    },
+    {
+      "key": "Rapture",
+      "tag": "td"
+    },
+    {
+      "key": "In- and out-breathing",
+      "tag": "td"
+    },
+    {
+      "key": "Perception of form",
+      "tag": "td"
+    },
+    {
+      "key": "Perception of infinite space",
+      "tag": "td"
+    },
+    {
+      "key": "Perception of infinite consciousness",
+      "tag": "td"
+    },
+    {
+      "key": "Perception of nothingness",
+      "tag": "td"
+    },
+    {
+      "key": "Perception and feeling together",
+      "tag": "td"
+    },
+    {
+      "key": "Arahant / unsurpassed stilling",
+      "tag": "th"
+    },
+    {
+      "key": "Lust, hatred, delusion (Chinese: disinterest and release from them, distinguished from the nine)",
+      "tag": "td"
+    },
+    {
+      "key": "Not part of this ninefold enumeration",
+      "tag": "td"
+    },
+    {
+      "key": "Textual description, not breath-control instructions.",
+      "tag": "p"
+    },
+    {
+      "key": "and the SN/SĀ pair highlight different features of first jhāna; they need not be contradictory.",
+      "tag": "p"
+    },
+    {
+      "key": "The other Chinese direct parallel",
+      "tag": "p"
+    },
+    {
+      "key": "SĀ 473",
+      "tag": "a"
+    },
+    {
+      "key": "(T II 121a) shares the question of an unnamed monk and the explanation through impermanence and change, but ends with verses on knowing feeling and destroying the influxes, not the cessation list.",
+      "tag": "p"
+    },
+    {
+      "key": "SN 36.15",
+      "tag": "a"
+    },
+    {
+      "key": "–",
+      "tag": "p"
+    },
+    {
+      "key": "18",
+      "tag": "a"
+    },
+    {
+      "key": "repeat the Pāli lists in abbreviated or expanded form, after defining the origin and cessation of feeling through contact and its escape as removal of desire and lust with respect to feeling.",
+      "tag": "p"
+    },
+    {
+      "key": "SN 36.15 explicitly includes the formless perceptions in its final stilling series; SN 36.17 and SN 36.11 have six stillings in their final list. SN 36.16/18 are abbreviated recensional repetitions, not independent traditions. The related",
+      "tag": "p"
+    },
+    {
+      "key": "SN 36.1",
+      "tag": "a"
+    },
+    {
+      "key": "supplies a brief verse on knowing feeling, its origin and cessation;",
+      "tag": "p"
+    },
+    {
+      "key": "SN 36.23",
+      "tag": "a"
+    },
+    {
+      "key": "SĀ 476",
+      "tag": "a"
+    },
+    {
+      "key": "present the analysis of feeling and escape without the attainments sequence. SĀ 476 distinguishes the pathway to arising as delight and attachment, and the pathway to cessation as their absence; the Pāli names craving and the eightfold path.",
+      "tag": "p"
+    },
+    {
+      "key": "The designation “formations” here covers a range of conditioned activities and experiences, not just the fourth aggregate. In the Pāli",
+      "tag": "p"
+    },
+    {
+      "key": "MN 44:14–19",
+      "tag": "a"
+    },
+    {
+      "key": ", breath is bodily formation, thought and examination verbal formation, and perception and feeling mental formation. The verbal formation stops before bodily and mental formation in the entry into cessation, and the reverse order is given for emergence.",
+      "tag": "p"
+    },
+    {
+      "key": "The Tibetan",
+      "tag": "p"
+    },
+    {
+      "key": "instead defines mental formation as perception and intention; MĀ 210 lacks these exchanges. These accounts must therefore be distinguished before drawing a common model.",
+      "tag": "p"
+    },
+    {
+      "key": "(2023), pp. 51–57",
+      "tag": "a"
+    },
+    {
+      "key": ". This is not a chronology of the permanent abandonment of the five aggregates. In particular, sensual perception can cease already in first jhāna, while equanimous feeling and other perceptions remain; perception and feeling are explicitly paired in the Pāli description of cessation. Nothing in these lists ranks all feeling as coarser than all perception or all formations.",
+      "tag": "p"
+    },
+    {
+      "key": "MN 111:3–16",
+      "tag": "a"
+    },
+    {
+      "key": "praises Sāriputta's discernment of the qualities of four jhānas and the first three formless dimensions. The text repeatedly retains contact, feeling, perception, volition and mind (",
+      "tag": "p"
+    },
+    {
+      "key": "), alongside desire, determination, effort, mindfulness, equanimity and attention. The term in this list is",
+      "tag": "p"
+    },
+    {
+      "key": "citta",
+      "tag": "i"
+    },
+    {
+      "key": ", not the formal aggregate term",
+      "tag": "p"
+    },
+    {
+      "key": "viññāṇa",
+      "tag": "i"
+    },
+    {
+      "key": ". It is therefore a functional list, not a verbatim five-aggregate enumeration. Even in the dimension of infinite consciousness, feeling, perception and volition are named. Sāriputta knows arising, presence and disappearance and discerns a further escape. At neither perception nor non-perception and cessation the text expressly describes his review after emerging (18–20); at cessation it reports destruction of the influxes through seeing with wisdom. It does not say that every meditator must follow Sāriputta's complete itinerary or resolve the timing of the earlier analyses.",
+      "tag": "p"
+    },
+    {
+      "key": "MN 111 has no identified independent parallel in the reviewed catalogue and Anālayo's supplied comparative study (vol. 2, p. 635). Its expanded analytic description is accordingly assigned less comparative weight than MN 64 / AN 9.36 and SĀ 474. Lack of a parallel alone does not establish a date. The interpretation relies only on the discourse.",
+      "tag": "p"
+    },
+    {
+      "key": "AN 7.55 and MĀ 6 distinguish equanimity and insight into a higher peace from its complete realization. D 4060 shi 21b1–3 preserves the same distinctive opening and progression, including non-attachment; its short quotation does not specify the remaining underlying tendencies.",
+      "tag": "p"
+    },
+    {
+      "key": "MN 52 / AN 11.16 list eleven supports for release, and MĀ 217 / T 92 twelve, by including neither perception nor non-perception. The variant cautions against inferring a fixed, universally transmitted final inventory of subtle attainments. AN 9.36:10.1 distinguishes the highest attainment's mode of knowledge, and MN 106:13 distinguishes refinement from absence of appropriation. These comparisons concern meditative bases, not a newly established hierarchy of the five aggregates.",
+      "tag": "p"
+    },
+    {
+      "key": "Primary-witness collation, 28 December 2026.",
+      "tag": "strong"
+    },
+    {
+      "key": "The full Pāli and Chinese discourses and the entire preserved",
+      "tag": "p"
+    },
+    {
+      "key": "D 4094, ju 229b.7–230a.7",
+      "tag": "a"
+    },
+    {
+      "key": "sūtra excerpt were rechecked. The first nothingness approach in MĀ 75 (T I 542c15–17) retains two references to imperturbability (不動) despite its nothingness frame; both sc-data and CBETA electronic readings agree. The Tibetan electronic Derge has the inconsistent affirmative grasping reading in its negative clause noted below; no silent emendation is made. Peking Q 5595 is another edition of the same Tibetan witness; the targeted print comparison now finds the same anomalous wording. The Pāli-only explicit statement that consciousness depends upon clung-to equanimity should not be attributed verbatim to MĀ 75.",
+      "tag": "p"
+    },
+    {
+      "key": "29 December facsimile review",
+      "tag": "a"
+    },
+    {
+      "key": "confirms that the problematic phrase is present in both printed Derge and Peking. The contextual contrast between the refinement of equanimity and the relinquishment of appropriation remains supported by MN 106, MĀ 75 and the concluding Tibetan formula. The prints do not establish which reading the Indic source originally had.",
+      "tag": "p"
+    },
+    {
+      "key": "MN 106",
+      "tag": "a"
+    },
+    {
+      "key": "(MN II 261–266) gives three approaches to imperturbability, three to nothingness and one to neither perception nor non-perception. Its Chinese counterpart",
+      "tag": "p"
+    },
+    {
+      "key": "MĀ 75",
+      "tag": "a"
+    },
+    {
+      "key": "(T I 542b–543b) preserves the whole sequence. The Tibetan discourse quotation",
+      "tag": "p"
+    },
+    {
+      "key": "D 4094, ju 227b.7–230b.2",
+      "tag": "a"
+    },
+    {
+      "key": "begins only with the second approach to imperturbability, and extends through the final instruction to meditate. Read the sūtra excerpt itself, excluding the surrounding later commentary; the corresponding Peking location Q 5595 tu 260a4–263a6 is identified in the supplied Anālayo II, pp. 613–617, but not independently collated.",
+      "tag": "p"
+    },
+    {
+      "key": "Theme",
+      "tag": "th"
+    },
+    {
+      "key": "Pāli",
+      "tag": "th"
+    },
+    {
+      "key": "Chinese",
+      "tag": "th"
+    },
+    {
+      "key": "Tibetan excerpt",
+      "tag": "th"
+    },
+    {
+      "key": "Initial approach",
+      "tag": "th"
+    },
+    {
+      "key": "Sensuality and sensual perceptions as obstacles; expanded mind.",
+      "tag": "td"
+    },
+    {
+      "key": "Sensuality and forms; expanded mind.",
+      "tag": "td"
+    },
+    {
+      "key": "Not preserved in the quotation.",
+      "tag": "td"
+    },
+    {
+      "key": "Material elements",
+      "tag": "th"
+    },
+    {
+      "key": "Form consists of the four elements and what derives from them.",
+      "tag": "td"
+    },
+    {
+      "key": "Elements also impermanent, painful, subject to cessation.",
+      "tag": "td"
+    },
+    {
+      "key": "Elements impermanent, conditioned, intentionally produced, dependently arisen (227b.7–228a.1).",
+      "tag": "td"
+    },
+    {
+      "key": "Perceptions",
+      "tag": "th"
+    },
+    {
+      "key": "Impermanent; not worth delighting in or appropriating.",
+      "tag": "td"
+    },
+    {
+      "key": "Impermanent, painful and subject to cessation.",
+      "tag": "td"
+    },
+    {
+      "key": "Impermanent, conditioned, intentionally produced, dependently arisen (228a.3–5).",
+      "tag": "td"
+    },
+    {
+      "key": "Nothingness / neither perception nor non-perception",
+      "tag": "th"
+    },
+    {
+      "key": "Cessation of the previously listed perceptions is peaceful and sublime; two other approaches to nothingness involve emptiness and non-possession.",
+      "tag": "td"
+    },
+    {
+      "key": "Applies the same impermanence analysis to widening sets of perceptions; emptiness also of permanence. The fourth formless attainment is abbreviated as 無想 in the approach, with 有想無想 in the dialogue.",
+      "tag": "td"
+    },
+    {
+      "key": "Extends conditionality analysis to additional perceptions (228a.7–229a.6); reverses order of the two other approaches, placing “no I/mine” before emptiness of permanence, self and possessions (228b.4–229a.2).",
+      "tag": "td"
+    },
+    {
+      "key": "Liberation",
+      "tag": "th"
+    },
+    {
+      "key": "Consciousness depends on clung-to equanimity; non-clinging is liberation.",
+      "tag": "td"
+    },
+    {
+      "key": "Delight, attachment and abiding in equanimity prevent final release; their absence permits it.",
+      "tag": "td"
+    },
+    {
+      "key": "Clinging to equanimity prevents release; the supreme clinging concerns residual formations at the highest formless attainment. The negative-attachment passage has an inconsistent affirmative clinging phrase at 229b.7–230a.1; the summary explicitly states release without clinging (230a.2, 7).",
+      "tag": "td"
+    },
+    {
+      "key": "The Tibetan qualifier is directly attested in the electronic Derge text:",
+      "tag": "p"
+    },
+    {
+      "key": "These perceptions are impermanent, conditioned, intentionally produced and dependently arisen.",
+      "tag": "p"
+    },
+    {
+      "key": "EBS rendering · D 4094 ju 228a.4–5; line break normalized.",
+      "tag": "figcaption"
+    },
+    {
+      "key": "Read the decisive question in context: Ānanda asks whether one who develops equanimity through contemplation of relinquishment necessarily attains final extinguishment. The Buddha says not necessarily. In MN 106:10–12 a monk who relishes equanimity has consciousness dependent on it; the highest object of clinging is neither perception nor non-perception. One who does not relish it is liberated without clinging. MĀ 75 distinguishes the same attachment and non-attachment and calls what is clung to residual formations. In Derge 229b.4–6, the phrase",
+      "tag": "p"
+    },
+    {
+      "key": "(remaining formations) likewise specifies the object of supreme clinging; the affirmative clinging formula in the subsequent contrasting sentence is not silently corrected. The surrounding question, lack of relish and final summary support a contrast between non-release with clinging and liberation without clinging; the targeted print comparison finds the discrepant wording in both editions, so the original wording remains unresolved.",
+      "tag": "p"
+    },
+    {
+      "key": "This is the foremost object of clinging, Ānanda: the dimension of neither perception nor non-perception.",
+      "tag": "p"
+    },
+    {
+      "key": "MN 106:11.5–6",
+      "tag": "a"
+    },
+    {
+      "key": "MN 106:13.9–11 concludes that even such perceptions are within",
+      "tag": "p"
+    },
+    {
+      "key": "sakkāya",
+      "tag": "i"
+    },
+    {
+      "key": ", and defines the deathless as liberation of mind through non-clinging. The Chinese and Tibetan versions also connect identity/existence with birth, aging, illness and death. The Pāli expressly describes crossing the flood by successive supports (13.2); that expression is absent in the two parallels. This is direct evidence for progressively refined objects of appropriation, with the highest attachment defined by an attainment and its equanimity rather than simply the consciousness aggregate. The allusions to consciousness should not be read as an affirmation of consciousness beyond conditionality.",
+      "tag": "p"
+    },
+    {
+      "key": "SN 36.19",
+      "tag": "a"
+    },
+    {
+      "key": "the Buddha resolves a disagreement between Udāyin and the carpenter Pañcakaṅga by recognizing several classifications of feeling. The discourse then calls each of the attainments more excellent than the previous one, even cessation of perception and feeling; it explains that happiness is not restricted to pleasant feeling. The related",
+      "tag": "p"
+    },
+    {
+      "key": "SĀ 485",
+      "tag": "a"
+    },
+    {
+      "key": "Source-context review.",
+      "tag": "a"
+    },
+    {
+      "key": "SN 48.36",
+      "tag": "a"
+    },
+    {
+      "key": "38",
+      "tag": "a"
+    },
+    {
+      "key": "the Buddha distinguishes",
+      "tag": "p"
+    },
+    {
+      "key": "sukhindriya",
+      "tag": "i"
+    },
+    {
+      "key": "(bodily pleasure),",
+      "tag": "p"
+    },
+    {
+      "key": "dukkhindriya",
+      "tag": "i"
+    },
+    {
+      "key": "(bodily pain),",
+      "tag": "p"
+    },
+    {
+      "key": "somanassindriya",
+      "tag": "i"
+    },
+    {
+      "key": "(mental pleasure),",
+      "tag": "p"
+    },
+    {
+      "key": "domanassindriya",
+      "tag": "i"
+    },
+    {
+      "key": "(mental displeasure), and",
+      "tag": "p"
+    },
+    {
+      "key": "upekkhindriya",
+      "tag": "i"
+    },
+    {
+      "key": "(neither, whether bodily or mental). The last two discourses combine the first and third as pleasant feeling, the second and fourth as painful feeling and the fifth as neutral feeling. SN 48.38 explicitly allows the five to become three, or the three five, according to the mode of exposition.",
+      "tag": "p"
+    },
+    {
+      "key": "SN 48.39",
+      "tag": "a"
+    },
+    {
+      "key": "relates each faculty to its particular contact, and illustrates its cessation by the heat produced and extinguished when sticks are rubbed together and separated.",
+      "tag": "p"
+    },
+    {
+      "key": "Thus, monks, these five faculties, being five, become three; being three, they become five, according to the mode of exposition.",
+      "tag": "p"
+    },
+    {
+      "key": "SN 48.38:7.4",
+      "tag": "a"
+    },
+    {
+      "key": "SN 48.40",
+      "tag": "a"
+    },
+    {
+      "key": "changes the enumeration to a sequence of cessation. Each arisen faculty is understood to have a sign, source, formation and condition; the monk understands its arising, cessation and the state in which it ceases without remainder, and directs the mind toward that end. This is a more differentiated progression within feeling itself, not just the second item of a five-aggregate ladder.",
+      "tag": "p"
+    },
+    {
+      "key": "D 4094, ju 198a.2–199b.2",
+      "tag": "th"
+    },
+    {
+      "key": "Named Sanskrit sūtra excerpt",
+      "tag": "th"
+    },
+    {
+      "key": "yid mi bde ba'i dbang po — mental displeasure (198a.7–b.1)",
+      "tag": "td"
+    },
+    {
+      "key": "Not preserved in the inspected extract",
+      "tag": "td"
+    },
+    {
+      "key": "sdug bsngal gyi dbang po — pain (198b.5–7)",
+      "tag": "td"
+    },
+    {
+      "key": "yid bde ba'i dbang po — mental pleasure (199a.2–4)",
+      "tag": "td"
+    },
+    {
+      "key": "saumanasyendriya",
+      "tag": "td"
+    },
+    {
+      "key": "bde ba'i dbang po — pleasure (199a.4–6)",
+      "tag": "td"
+    },
+    {
+      "key": "sukhendriya",
+      "tag": "td"
+    },
+    {
+      "key": "Beyond fourth jhāna",
+      "tag": "th"
+    },
+    {
+      "key": "upekkhindriya at cessation of perception and feeling",
+      "tag": "td"
+    },
+    {
+      "key": "btang snyoms kyi dbang po; the final concentration formula is uncertain in this electronic witness (199a.7–b.2)",
+      "tag": "td"
+    },
+    {
+      "key": "Sources:",
+      "tag": "p"
+    },
+    {
+      "key": "SN 48.40:1–5",
+      "tag": "a"
+    },
+    {
+      "key": "(Esukhia electronic Derge, complete surviving quotation);",
+      "tag": "p"
+    },
+    {
+      "key": "Aviparītakasūtra, Sanskrit quotation preserved at Abhidharmakośabhāṣya, Pradhan ed. p. 440, GRETIL 440.18–20",
+      "tag": "a"
+    },
+    {
+      "key": ". A distinct Tibetan definition discourse at ju 51b.6–52a.4 describes pain and pleasure in relation to both body and mind while distinguishing the expressly mental pair, so the narrow bodily senses of SN 48.36 must not be imposed without qualification on the Tibetan terminology.",
+      "tag": "p"
+    },
+    {
+      "key": "The Tibetan discourse is set at Śrāvastī. The first two paragraphs are substantially preserved; the following faculties abbreviate repetitions. It asks whether the conditions producing a feeling faculty can be permanent and directs contemplation of impermanence, cessation and stilling; the mind is collected where each faculty is extinguished. Both pairs reverse the order found in the Pāli, while the progression from unpleasant to pleasant to neutral is retained.",
+      "tag": "p"
+    },
+    {
+      "key": "Here the faculty of mental displeasure ceases completely, without remainder …",
+      "tag": "p"
+    },
+    {
+      "key": "EBS rendering of",
+      "tag": "figcaption"
+    },
+    {
+      "key": "D 4094, ju 198b.1",
+      "tag": "a"
+    },
+    {
+      "key": ", immediately following the first-dhyāna formula at ju 198a.7.",
+      "tag": "figcaption"
+    },
+    {
+      "key": "D 4094, nyu 74a.4–7",
+      "tag": "a"
+    },
+    {
+      "key": "explicitly names the discourse",
+      "tag": "p"
+    },
+    {
+      "key": "rnam par sgyur ba'i mdo",
+      "tag": "i"
+    },
+    {
+      "key": "and cross-refers to the earlier quotation under the cessation of pain; its short fourth-dhyāna excerpt confirms cessation of the pleasure faculty. The printed Sanskrit title in GRETIL is",
+      "tag": "p"
+    },
+    {
+      "key": "Aviparītakasūtra",
+      "tag": "i"
+    },
+    {
+      "key": "; the Tibetan title does not settle the Sanskrit title variant. These references identify a related discourse family, not several independent Sanskrit or Tibetan full texts.",
+      "tag": "p"
+    },
+    {
+      "key": "Here the arisen faculty of mental pleasure ceases without remainder; and in the fourth dhyāna the pleasure faculty ceases.",
+      "tag": "p"
+    },
+    {
+      "key": "EBS rendering, with the quotation's preceding frame explicitly identifying the third dhyāna ·",
+      "tag": "figcaption"
+    },
+    {
+      "key": "Sanskrit early sūtra quotation, GRETIL p. 440.18–20",
+      "tag": "a"
+    },
+    {
+      "key": ". Compare its Chinese transmission",
+      "tag": "figcaption"
+    },
+    {
+      "key": "T 1558, XXIX 147c–148a",
+      "tag": "a"
+    },
+    {
+      "key": "(辯顛倒契經, third: 喜; fourth: 樂). The surrounding scholastic arguments are not used as Dhamma evidence.",
+      "tag": "figcaption"
+    },
+    {
+      "key": "An unnamed early sūtra quotation preserved in the Chinese",
+      "tag": "p"
+    },
+    {
+      "key": "T 1646, XXXII 285b, chapter 83",
+      "tag": "a"
+    },
+    {
+      "key": "also assigns mental displeasure to the first, mental pleasure to the third, pleasure to the fourth, and the neutral faculty to cessation attainment. It is quoted by a questioner whose appeal to it is challenged in the host text; it is not the host author's affirmed teaching and is not securely identified as the same sūtra.",
+      "tag": "p"
+    },
+    {
+      "key": "The second stage is not stated in that quotation. The Chinese",
+      "tag": "p"
+    },
+    {
+      "key": "T 1579, XXX 331a",
+      "tag": "a"
+    },
+    {
+      "key": "introduces fragments attributed to the 無倒經: knowing arisen mental displeasure, its causes and conditions, directing the mind to escape, and complete cessation. The surrounding host summary lists the same four stages and signlessness as the fifth; since this is not a continuous direct discourse quotation, the fifth is only a textual lead here, not a basis for a doctrinal conclusion.",
+      "tag": "p"
+    },
+    {
+      "key": "The standard formulas within SN 48.40 itself create a tension with its labels: third jhāna explicitly involves experiencing pleasure with the body (",
+      "tag": "p"
+    },
+    {
+      "key": "sukhañca kāyena paṭisaṁvedeti",
+      "tag": "i"
+    },
+    {
+      "key": "), and fourth begins with the abandonment of pleasure and pain and the prior disappearance of mental pleasure and displeasure (",
+      "tag": "p"
+    },
+    {
+      "key": "pubbeva somanassadomanassānaṁ atthaṅgamā",
+      "tag": "i"
+    },
+    {
+      "key": "). The Tibetan ordering of the positive faculties and the Sanskrit named quotation fit these clauses more directly. That does not prove which historical wording came first or that the Pāli is corrupt; different senses of",
+      "tag": "p"
+    },
+    {
+      "key": "sukha",
+      "tag": "i"
+    },
+    {
+      "key": "or degrees of cessation merit testing. Nor does agreement prove that pīti and somanassa are interchangeable in all contexts.",
+      "tag": "p"
+    },
+    {
+      "key": "AN 5.176",
+      "tag": "a"
+    },
+    {
+      "key": "the Buddha encourages Anāthapiṇḍika and his fellow lay followers to cultivate the joy of seclusion rather than rest content with material support of the Saṅgha. Sāriputta lists pain and distress associated with sensuality, unwholesome states and wholesome states, and pleasure and joy associated with sensuality or unwholesome states, as absent during that joy. The Buddha expressly endorses this account. It is not explicitly a definition of first jhāna, nor a statement that all possible bodily pain ceases at a numbered stage. It supports the relationship of seclusion, ethical quality and the absence of particular distress, not a universal four-stage correction.",
+      "tag": "p"
+    },
+    {
+      "key": "SN 36.6",
+      "tag": "a"
+    },
+    {
+      "key": "gives a related counterexample to body-first necessity: a learned noble disciple struck by painful feeling does not add the second, mental arrow. This is not a jhāna description.",
+      "tag": "p"
+    },
+    {
+      "key": "Result:",
+      "tag": "strong"
+    },
+    {
+      "key": "Both versions support progressive refinement within a single aggregate; they do not supply a stable scale of body-before-mind, even within feeling. The category of feeling can span the initial painful experience and a highly refined neutral tone. The distinction between conditioned cessation of a faculty, release from craving for feeling (",
+      "tag": "p"
+    },
+    {
+      "key": "), and abandonment of the entire aggregate remains essential. The evidence says nothing explicit about a ranked order of vedanā, saññā and saṅkhārā.",
+      "tag": "p"
+    },
+    {
+      "key": "Source-context audit and limitations.",
+      "tag": "a"
+    },
+    {
+      "key": "MN 64:9–16",
+      "tag": "a"
+    },
+    {
+      "key": "AN 9.36:2–10",
+      "tag": "a"
+    },
+    {
+      "key": "present a particularly important test. In MN 64, Māluṅkyaputta's initial answer about the five lower fetters is corrected by the Buddha's infant simile: underlying tendencies may remain without manifesting. To Ānanda the Buddha then describes the path to abandoning the fetters. In each of the four jhānas all five aggregates (more precisely, the phenomena pertaining to them) are contemplated as impermanent, suffering, empty and not-self. At infinite space, infinite consciousness and nothingness the same investigation lists all four mental aggregates, omitting form.",
+      "tag": "p"
+    },
+    {
+      "key": "Whatever phenomena there pertain to feeling, perception, formations and consciousness …",
+      "tag": "p"
+    },
+    {
+      "key": "MN 64:13.2",
+      "tag": "a"
+    },
+    {
+      "key": ", with repetition abbreviated in the Pāli; compare",
+      "tag": "figcaption"
+    },
+    {
+      "key": "AN 9.36:6.4",
+      "tag": "a"
+    },
+    {
+      "key": "In both accounts the practitioner turns away from those phenomena and inclines the mind toward the deathless. They may realize the destruction of the influxes or attain non-returning. AN 9.36 closes by separately treating the two highest attainments, which skilled meditators explain after entering and emerging. There is no instruction to discard each mental aggregate in turn. Indeed, the presence of feeling, perception and formations even in the dimension of infinite consciousness is a specific warning against identifying that experience with an isolated pure knower. This does not deny the successive cessation of particular functions in other instructions, or decide precisely when the contemplation occurs relative to each attainment.",
+      "tag": "p"
+    },
+    {
+      "key": "The full Chinese parallel",
+      "tag": "p"
+    },
+    {
+      "key": "MĀ 205",
+      "tag": "a"
+    },
+    {
+      "key": "(T I 778c–780b;",
+      "tag": "p"
+    },
+    {
+      "key": ") preserves the first four absorptions and the first three formless attainments as bases for insight, but does not employ the aggregate scheme in that section. Instead, it repeatedly contemplates arising and decline; it describes further progress if the influxes do not end at a given degree, and at nothingness examines feeling as impermanent and subject to cessation.",
+      "tag": "p"
+    },
+    {
+      "key": "The complete available Tibetan discourse quotation",
+      "tag": "p"
+    },
+    {
+      "key": "(D 4094 ju 6b2–11a5, Q 5595 tu 7a7–12b1;",
+      "tag": "p"
+    },
+    {
+      "key": "Anālayo 2011, pp. 8–20, §§1–31",
+      "tag": "a"
+    },
+    {
+      "key": ") has now been checked in published translation from the opening interview to the Buddha's endorsement. In §6 Dhammadinnā distinguishes five aggregates with influxes and clinging from aggregates without influxes and clinging; the Pāli",
+      "tag": "p"
+    },
+    {
+      "key": "instead answers a closely related question about clinging as desire and lust for the five. The Tibetan testimony makes the distinction between relinquishing appropriation and ceasing the phenomena particularly clear.",
+      "tag": "p"
+    },
+    {
+      "key": "In §§13–19 the Tibetan discourse defines mental formations as perception and intention (",
+      "tag": "p"
+    },
+    {
+      "key": "), whereas MN 44 identifies perception and feeling. It describes verbal formations ceasing first, then bodily and mental formations when entering cessation, with mental formations arising first on emergence.",
+      "tag": "p"
+    },
+    {
+      "key": "lacks both the three-formations definition and the cessation-order exchange; the related",
+      "tag": "p"
+    },
+    {
+      "key": "puts bodily before verbal before mental formations in entry, as already noted in the parallel study.",
+      "tag": "p"
+    },
+    {
+      "key": "Here “formations” refers to the three specific functions in the cessation dialogue, not the entirety of the fourth aggregate. The Tibetan also states that consciousness does not depart the body during cessation, unlike death (§15); the Pāli and Chinese counterparts do not make precisely that claim. This is a recension-specific statement about a reversible attainment, not evidence for a permanent unconditioned consciousness.",
+      "tag": "p"
+    },
+    {
+      "key": "The later collected study confirms the definition and order differences and specifies that MĀ 211 has bodily formations arise last (T I 792a9, 792a15):",
+      "tag": "p"
+    },
+    {
+      "key": ". This new check uses the book’s translation and comparison; it does not add an independent Tibetan original-language collation to the earlier translation review.",
+      "tag": "p"
+    },
+    {
+      "key": "The Tibetan dialogue (§§22–29) further distinguishes feelings that feed defilements from feelings that help remove them: the pleasures of the first three absorptions and the equanimous feeling of the fourth are explicit examples. MN 44 and MĀ 210 give the first and fourth absorptions as examples. This gives another concrete reason not to regard feeling as intrinsically coarse or to interpret progressive relinquishment as eliminating all feeling before perception and consciousness.",
+      "tag": "p"
+    },
+    {
+      "key": "(2023), pp. 61–63",
+      "tag": "a"
+    },
+    {
+      "key": "The Chinese parallels are especially valuable in testing these distinctions independently of the Pāli transmission. They confirm several kinds of progressive relinquishment: the refining of gold, the relinquishment of appropriation and the removal of residual conceit. Their agreement does not turn the five aggregates into a single ladder.",
+      "tag": "p"
+    },
+    {
+      "key": "The Chinese goldsmith discourse preserves the sequence of washing coarse stones and fine impurities, then refining the gold until it is workable. Its application differs in details: coarse stains include unskillful deeds and wrong views; intermediate stains include sensual, malicious and harming thought; finer stains include thoughts of relatives, crowds and heavenly rebirth. It then expressly describes stilling wholesome thoughts (",
+      "tag": "p"
+    },
+    {
+      "key": "), the distinction between effort-supported and unforced collectedness, and the second through fourth absorptions after the quieting of thought and examination (",
+      "tag": "p"
+    },
+    {
+      "key": "). This independently attests progressive purification, without establishing an identical chronology of the transition.",
+      "tag": "p"
+    },
+    {
+      "key": "SĀ 1246, T 99 II 341b25–342a2",
+      "tag": "a"
+    },
+    {
+      "key": "Both witnesses contrast the visible growth and decline of the four-element body with the ordinary person's long-standing attachment to mind. The Chinese has the three terms",
+      "tag": "p"
+    },
+    {
+      "key": ", and the same monkey comparison. Both end with disenchantment towards all five aggregates and liberation. Their intervening conditionality teachings differ: the Pāli gives the standard arising and cessation chain, while the Chinese elaborates feeling conditioned by the different kinds of contact, and its cessation as contact ceases. Thus the core asymmetry is shared, but the path explanation has a meaningful variant. Neither text says liberation requires completing five separate aggregate stages.",
+      "tag": "p"
+    },
+    {
+      "key": "SĀ 289, T 99 II 81c4 ff.",
+      "tag": "a"
+    },
+    {
+      "key": "The surviving Sanskrit Nidānasaṃyukta text (SF 156,",
+      "tag": "p"
+    },
+    {
+      "key": "Tripāṭhī 1962, discourse 7.1–14, pp. 115–120",
+      "tag": "a"
+    },
+    {
+      "key": ") also contrasts the changing four-element body with the ordinary person's prolonged appropriation of mind, mentality and consciousness. The comparison prefers bodily over mental self-identification only relatively, describes swift mental change, and uses the monkey image. The contact-conditioned feeling analysis agrees with SĀ 289 rather than the Pāli's twelve-link explanation. It ends with the full aggregate sequence and release. This is substantial additional support for the shared body–mind contrast. The accessible Sanskrit edition is an editorial reconstruction from fragments; restored text is not treated as independently surviving wording.",
+      "tag": "p"
+    },
+    {
+      "key": "The related",
+      "tag": "p"
+    },
+    {
+      "key": "EĀ 9.3",
+      "tag": "a"
+    },
+    {
+      "key": "EĀ 9.4",
+      "tag": "a"
+    },
+    {
+      "key": "(T II 562c2–17) preserve the theme of swiftly changing mind and the monkey comparison in the Taishō text, with emphasis on training the mind. They do not preserve the body-versus-mind comparison or five-aggregate conclusion. The monkey passage of EĀ 9.3 is missing in some Chinese witnesses (Song, Yuan and Ming); EĀ 9.4 retains it. These adjacent, closely related texts are not counted as two independent confirmations of the asymmetry.",
+      "tag": "p"
+    },
+    {
+      "key": "The Chinese Khemaka discourse explicitly distinguishes contemplating the five aggregates as not self and not belonging to self from residual conceit, desire and underlying tendency (",
+      "tag": "p"
+    },
+    {
+      "key": "). Its cloth and flower similes make the same point, and the continued examination of arising and cessation removes the residue. Unlike SN 22.89:11.1, the Chinese formulation does not expressly specify prior abandonment of the five lower fetters. The narrative ending also differs: the elders gain the Dharma-eye, Khemaka attains liberation and his illness resolves; the Pāli reports liberation for all. The diagnostic distinction is shared, while the exact stage and narrative outcome must not be homogenized.",
+      "tag": "p"
+    },
+    {
+      "key": "SĀ 103, T 99 II 29c6 ff.",
+      "tag": "a"
+    },
+    {
+      "key": "Anālayo's translation",
+      "tag": "a"
+    },
+    {
+      "key": "Both versions retain the same five simile types in the same order. SĀ 265 repeats coarse/fine (",
+      "tag": "p"
+    },
+    {
+      "key": ") for every aggregate and explicitly describes each as impermanent, suffering, empty and not-self. Its final simile concretely represents the magician's illusion as conjured troops. The shared refrain strengthens the evidence for corelessness and against a strict hierarchy of subtlety. The two recensions do not establish the author's reason for arranging the list in that order.",
+      "tag": "p"
+    },
+    {
+      "key": "SĀ 265, T 99 II 68b29–69b3",
+      "tag": "a"
+    },
+    {
+      "key": "Chinese text and English translation",
+      "tag": "a"
+    },
+    {
+      "key": "The Chinese discourse uses a fly caught in sticky material rather than the Pāli quail caught in a weak creeper. Both contrast a dependent small animal with an elephant able to break strong tethers, and a poor person unable to let go with a wealthy person able to relinquish much. Both distinguish sensual pleasure from the cultivable happiness of the four absorptions; the Chinese also moves through the formless attainments and closes by challenging the notion of an unabandonnable fetter. The explicit cessation-of-perception-and-feeling culmination in MN 66 is not spelled out at that point in MĀ 192. This preserves the principle while qualifying the shared endpoint.",
+      "tag": "p"
+    },
+    {
+      "key": "MĀ 192, T 26 I 740c15 ff.",
+      "tag": "a"
+    },
+    {
+      "key": "Comparative scope: the five original Chinese witnesses have now been supplemented with the Sanskrit SF 156 edited reconstruction, the related EĀ 9.3–4, further Chinese and Tibetan aggregate discourses, and the six-element and perception-analysis parallels described",
+      "tag": "p"
+    },
+    {
+      "key": "above",
+      "tag": "a"
+    },
+    {
+      "key": ". See the",
+      "tag": "p"
+    },
+    {
+      "key": "expanded source-context audit",
+      "tag": "a"
+    }
+  ],
+  "next": "Continue translation in exact-node batches, preserving source texts, then audit final coverage and rendering. Recheck public Pages deployment and remaining original-edition access."
+}
