@@ -1,0 +1,416 @@
+{
+  "date": "2027-01-02",
+  "status": "Eighth local Kṣudrakavastu group: full bounded D/C reading, Sarvāstivāda and Theravāda cases, previously reviewed bowl-law controls, verse witnesses in five languages, related discourse controls; original images and Peking remain open",
+  "prior": [
+    "uddana-ksudrakavastu-seventh-group-20270102.json",
+    "uddana-bowl-cross-recensions-20270102.json"
+  ],
+  "scope": {
+    "D": "Toh 6 tha 55b3–60a3, inclusive source lines 866–938 (73 lines including folio/boundary labels; next group begins within 938)",
+    "C": "T1451 T XXIV 227b9–228c19 juan 5 lines 284–410 (127 lines); juan 5 colophon 228c20, juan 6 next group starts 228c27",
+    "inventory": "948 formal candidates unchanged, not a count of reviewed texts"
+  },
+  "sources": [
+    {
+      "edition": "Derge Toh 6 Kṣudrakavastu",
+      "revision": "ac7a080e3910255247c6846a684bcab21698449e",
+      "path": "derge-kangyur-tags/010-tagged.txt",
+      "git_blob": "76dcdb302a5e205daa6f6958e4b67d0031710d33",
+      "url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/010-tagged.txt",
+      "ranges": [
+        "55b3–60a3 inclusive lines 866–938; next group starts 60a3"
+      ]
+    },
+    {
+      "edition": "Mūlasarvāstivāda T1451 juan 5",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T24/T24n1451/005.txt",
+      "git_blob": "244d19ea17e75a9aa96d8527fa211c1cb4e7f025",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T24/T24n1451/005.txt",
+      "ranges": [
+        "227b9–228c19 lines 284–410; 228c20 colophon"
+      ]
+    },
+    {
+      "edition": "Mūlasarvāstivāda T1451 juan 6",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T24/T24n1451/006.txt",
+      "git_blob": "67aa047073e1f0803582a861559ba9097e25999c",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T24/T24n1451/006.txt",
+      "ranges": [
+        "228c23–27 fascicle header and ninth local cue"
+      ]
+    },
+    {
+      "edition": "Sarvāstivāda T1435 juan 38",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T23/T23n1435/038.txt",
+      "git_blob": "0e84f7028786cc609ec86c01ab05cd105e5a5256",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T23/T23n1435/038.txt",
+      "ranges": [
+        "273b23–273c24, then 273c25–274a13 next-topic controls"
+      ]
+    },
+    {
+      "edition": "Theravāda Pāli Kd6",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/vinaya/pli-tv-kd/pli-tv-kd6_root-pli-ms.json",
+      "git_blob": "18832931733c19b76d2af8baecd038b296fcae6b",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/vinaya/pli-tv-kd/pli-tv-kd6_root-pli-ms.json",
+      "ranges": [
+        "16.2.1–7 complete; 33.2–5 complete; 40.3.35–44"
+      ]
+    },
+    {
+      "edition": "Theravāda Pāli Kd15",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/vinaya/pli-tv-kd/pli-tv-kd15_root-pli-ms.json",
+      "git_blob": "bced814870ab8a0a29f7badc440dd11b0f7808e4",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/vinaya/pli-tv-kd/pli-tv-kd15_root-pli-ms.json",
+      "ranges": [
+        "9.1.1–17; retrospective cue 37.1.27–30, prior directly reviewed"
+      ]
+    },
+    {
+      "edition": "Pāli Pc37",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/vinaya/pli-tv-bu-vb/pli-tv-bu-vb-pc/pli-tv-bu-vb-pc37_root-pli-ms.json",
+      "git_blob": "c1c380d62cd90b686ad834d4c5f92f3fc0629ec4",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/vinaya/pli-tv-bu-vb/pli-tv-bu-vb-pc/pli-tv-bu-vb-pc37_root-pli-ms.json",
+      "ranges": [
+        "1.1–12; 2.2–3"
+      ]
+    },
+    {
+      "edition": "Pāli Pc40",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/vinaya/pli-tv-bu-vb/pli-tv-bu-vb-pc/pli-tv-bu-vb-pc40_root-pli-ms.json",
+      "git_blob": "40eb0bf323b51d0b143dbf88fb8b66901a131485",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/vinaya/pli-tv-bu-vb/pli-tv-bu-vb-pc/pli-tv-bu-vb-pc40_root-pli-ms.json",
+      "ranges": [
+        "1.1–11; 2.1–3; 3.2.1–3"
+      ]
+    },
+    {
+      "edition": "Pāli Pc11",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/vinaya/pli-tv-bu-vb/pli-tv-bu-vb-pc/pli-tv-bu-vb-pc11_root-pli-ms.json",
+      "git_blob": "99669a4b571a288a96688b5cf6e218bb0550b373",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/vinaya/pli-tv-bu-vb/pli-tv-bu-vb-pc/pli-tv-bu-vb-pc11_root-pli-ms.json",
+      "ranges": [
+        "1.1–12; 2.3.1–8"
+      ]
+    },
+    {
+      "edition": "Mahīśāsaka T1421 juan 26",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T22/T22n1421/026.txt",
+      "git_blob": "2caaf5de7d6540c8b5e410a8fe71590b28191900",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T22/T22n1421/026.txt",
+      "ranges": [
+        "169c14–170a8"
+      ]
+    },
+    {
+      "edition": "EBS previously reviewed bowl-law comparison",
+      "path": "_collections/uddana-bowl-cross-recensions-20270102.json",
+      "git_blob": "d58255cc4644f25ea0a6db75c605cf16a77e78cf",
+      "ranges": [
+        "T1428 951c21–952c23; T1425 461b19–462c5; T1435 268c12–269b14"
+      ],
+      "access": "Reused reviewed record, not full new reading of those primary passages."
+    },
+    {
+      "edition": "Pāli SN56.30",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/sn/sn56/sn56.30_root-pli-ms.json",
+      "git_blob": "0aeab1cb92fbe496c64225be1781d7b97e4f0842",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn56/sn56.30_root-pli-ms.json",
+      "ranges": [
+        "complete 1–3, especially 2.3–6 and tassuddānaṁ 3.1–4"
+      ]
+    },
+    {
+      "edition": "Pāli Thag1.38",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/kn/thag/thag1.38_root-pli-ms.json",
+      "git_blob": "8940179dbf56b116e9681844d53a7cf1210883cc",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/kn/thag/thag1.38_root-pli-ms.json",
+      "ranges": [
+        "complete verse 1.1–5"
+      ]
+    },
+    {
+      "edition": "Chinese EĀ4.1",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T02/T02n0125/003.txt",
+      "git_blob": "4a7809bfbd05fae0f7b1f5e66877cae79b983916",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T02/T02n0125/003.txt",
+      "ranges": [
+        "T II 557a17–557b03, including mnemonic"
+      ]
+    },
+    {
+      "edition": "Chinese SĀ262",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T02/T02n0099/010.txt",
+      "git_blob": "ac3ab6592ad58b5f794850918e09bc9e15fe54e3",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T02/T02n0099/010.txt",
+      "ranges": [
+        "66b6–67a15; three phrases at 66b13–16, 66c6–10,21–22; dependent arising 66c25–67a9"
+      ]
+    },
+    {
+      "edition": "Pāli SN22.90",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/sn/sn22/sn22.90_root-pli-ms.json",
+      "git_blob": "bf49cc2a6c9e803597b84ccd410576a0d0512e75",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn22/sn22.90_root-pli-ms.json",
+      "ranges": [
+        "2.1–3.17, 5–6; compared initial statements versus response mentioning cessation"
+      ]
+    },
+    {
+      "edition": "Pāli AN3.136",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/an/an3/an3.136_root-pli-ms.json",
+      "git_blob": "e0a34d5f7802b2a6d89350b9347d4ced9bd3124a",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.136_root-pli-ms.json",
+      "ranges": [
+        "1.1–16 complete"
+      ]
+    },
+    {
+      "edition": "Chinese EĀ26.8, 26.9",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T02/T02n0125/018.txt",
+      "git_blob": "a3e9da7bbd675734fe76cdb1fee549e21fca1d9d",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T02/T02n0125/018.txt",
+      "ranges": [
+        "639a1–11 complete short discourse; 640b3–19 selected Sāriputta farewell teaching"
+      ]
+    },
+    {
+      "edition": "Pāli Dhp277–279",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/kn/dhp/dhp273-289_root-pli-ms.json",
+      "git_blob": "c502d649864f921a0319640fbb8571ab510acfce",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/kn/dhp/dhp273-289_root-pli-ms.json",
+      "ranges": [
+        "all three verses"
+      ]
+    },
+    {
+      "edition": "Sanskrit Udānavarga",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "path": "html_text/san/sutta/uv/uv12.html",
+      "git_blob": "d5eeed494b08b1b406d15e649f8565bf55f888de",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/uv/uv12.html",
+      "ranges": [
+        "12.5–8"
+      ]
+    },
+    {
+      "edition": "Tibetan Udānavarga",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "path": "html_text/xct/sutta/uv-kg/uv-kg12.html",
+      "git_blob": "54fb9e7de2f60aefb0fcdf1c0f7472ad7a1023c0",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/xct/sutta/uv-kg/uv-kg12.html",
+      "ranges": [
+        "12.5–8, D vp 219b2–220a1 boundary context (SC Wylie e-text)"
+      ]
+    },
+    {
+      "edition": "Chinese T213 juan 2 (Uv carrier)",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T04/T04n0213/002.txt",
+      "git_blob": "83dbe7d7c29e218d778a2746d6f710f49fafb1ec",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T04/T04n0213/002.txt",
+      "ranges": [
+        "783a26–783b4"
+      ]
+    },
+    {
+      "edition": "Chinese T210 juan 2",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T04/T04n0210/002.txt",
+      "git_blob": "ab6216de655399a4b8509258ede5bcd18458ed3e",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T04/T04n0210/002.txt",
+      "ranges": [
+        "569b19–25"
+      ]
+    },
+    {
+      "edition": "Gāndhārī Dharmapada 106–108; Patna Dharmapada 373–374",
+      "url": "https://ancient-buddhist-texts.net/Buddhist-Texts/C3-Comparative-Dhammapada/CD-20-Magga.htm",
+      "ranges": [
+        "verses displayed in comparative edition, lines 125–203"
+      ],
+      "access": "Ānandajoti normalized comparative transcription, not Brough 1962 print p.134 or Cone 1989 apparatus independently checked; no manuscript image read."
+    },
+    {
+      "edition": "Pāli MN57",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/mn/mn57_root-pli-ms.json",
+      "git_blob": "8507f962072ca4450402c50555c01c271c39c03c",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/mn/mn57_root-pli-ms.json",
+      "ranges": [
+        "7.1–6, 11.1–4"
+      ]
+    },
+    {
+      "edition": "Pāli AN4.232",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/an/an4/an4.232_root-pli-ms.json",
+      "git_blob": "85595b2f9b7fa77ece87a9909b2f0be79b108076",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an4/an4.232_root-pli-ms.json",
+      "ranges": [
+        "1.3–6"
+      ]
+    },
+    {
+      "edition": "Pāli AN3.100",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/an/an3/an3.100_root-pli-ms.json",
+      "git_blob": "40402d907916869f15db56d5328314158df2ccfb",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an3/an3.100_root-pli-ms.json",
+      "ranges": [
+        "1.1–5.2 including salt analogy; MĀ11 comparison reused from EBS ethical-purification review"
+      ]
+    },
+    {
+      "edition": "EBS prior ethical-purification comparison",
+      "path": "_page_requests/ethical-purification-in-early-buddhism/review.fragment",
+      "git_blob": "8cff37ac36616abbc343318ba9ae3d0bc31c72ac",
+      "ranges": [
+        "MĀ11 T I 433a15–b12,434a05–09; SĀ916 and SĀ²131 recognition and restraint"
+      ],
+      "access": "Reused existing direct result, not fresh Chinese reading."
+    }
+  ],
+  "mnemonics": {
+    "D": {
+      "range": "55b3",
+      "cues": [
+        "beans",
+        "unsuitable place",
+        "regurgitating and eating",
+        "selecting food",
+        "scruple (regret)",
+        "copper bowl"
+      ]
+    },
+    "C": {
+      "range": "227b9–11",
+      "cues": [
+        "beans and unsuitable place",
+        "regurgitated food",
+        "pointing and asking",
+        "copper vessel forbidden",
+        "salt etc. allowed"
+      ]
+    },
+    "assessment": "C compresses first subjects in one line and expressly lists allowable copper exceptions. D cue on 'scruple' is followed by a specific case of dropped food in bowl/stand; C has no such separate exposition between choice and copper-vessels in this bounded group. Both have shared order on main topics, not exact cue and case enumeration. C juan 5/6 boundary coincides with next local group; D no bam po break at 60a3."
+  },
+  "content_comparison": [
+    {
+      "D": "55b3–56a1",
+      "C": "227b12–24",
+      "shared": "D nam gru kh(u) phr(i)g can / C many-doubting Revata (頡離跋底), bean sprout seen in latrine, fear of violation, refusal spreads through followers and community; response distinguishes hard-to-cook/fully cooked seed and permits food.",
+      "differences": "D steam/cooked criterion; C says some types can still sprout after lengthy cooking, eating cooked seed is no fault. Not a modern food-handling instruction. Pāli Kd6.16.2 preserves close plot with Kaṅkhārevata at roadside dung, refusal spreads, permission; T1435 places sprouting beans in soup, praises rule observance and requires further cooking or making allowable. Exact botanical identification and history of rule not inferred."
+    },
+    {
+      "D": "56a2–5",
+      "C": "227b25–227c1",
+      "shared": "Upāli's four combinations of fruit origin on legally allowable or non-allowable ground and where fruit falls. Both prohibit non-allowable→non-allowable; allow allowable→allowable; allow allowable→non-allowable if no overnight lapse.",
+      "differences": "Non-allowable→allowable: D explicitly forbids (56a2–3); C explicitly permits (227b27–28). The order of first two cases differs. Legal status of ground (kappiyabhūmi-related category), not hygienic cleanliness. T1435 273c3–4 only prohibits formal creation of allowable ground at this locus; Pāli Kd6.33 includes institutional designation and later prohibition/restoration depending on circumstances; no identical fruit matrix proven. Do not silently harmonize; Peking and Derge print outstanding."
+    },
+    {
+      "D": "56a6–57a7",
+      "C": "227c2–24",
+      "shared": "Brahmin's released bull trapped in mud; Sāriputta rescues it, instructs on impermanence of formations, non-self of all dhammas, peace/bliss of cessation, encourages confidence/disenchantment with animal birth. Bull dies, narrative rebirth in Brahmin household, becomes monk Gavampati and arahant.",
+      "differences": "D 56b1–2 says nirvāṇa is peace (mya ngan las ’das pa ni zhi ba); C 227c10 says quiescence is bliss (寂滅為樂). D does not enumerate five precepts in corresponding 56b4–5; C 227c18 explicitly refuge and five precepts. C abbreviates birth/ordination biography by referring to preceding story, D narrates 21-day naming feast and detailed accomplishment; genre distinction from legal passage and early discourse."
+    },
+    {
+      "D": "57a7–57b3",
+      "C": "227c24–228a4",
+      "shared": "Received narrative links Gavampati's exceptional regurgitation to bodily condition and adaptation of meal-time rule; other monks with food returning may rinse mouth without offence. Historical literary accommodation; not dietary instruction or claim of literal physiology.",
+      "differences": "Sāriputta relation, two throats and resultant weakness narrated, not independent historical/medical evidence. T1435 273c5–11 shorter case emphasizes residual habit, not two-throat or full rebirth and penance story; private conduct and no false allegation. Pāli Pc37 bounded rule and exceptions lack this narrative."
+    },
+    {
+      "D": "57b4–58a1",
+      "C": "228a4–13",
+      "shared": "Lay prejudice against appearance, Buddha recognizes disciple's accomplishment, sends him to border region; foremost in frontier lodgings.",
+      "differences": "D/C received status differs from EĀ4.1 where 牛跡 is foremost in heavenly dwelling not among humans; Thag1.38 praises liberation, celestial homage and mastery of river, SN56.30 names doctrinal speaker. Text's accommodation and prejudice both recorded; bodily appearance is not evidence of wrongdoing or spiritual status."
+    },
+    {
+      "D": "58a1–59a6",
+      "C": "228a14–228b24",
+      "shared": "Retrospective past-life account. Younger monk insults elderly arahant teacher after bowl-washing and recitation delay; teacher waits for anger to subside and then asks about statement, calls for acknowledgement; negative consequences and aspiration for later accomplishment/foremost designation. Both narrate 500 births as cattle; treat as literary narrative, not quantified causal teaching verified in early texts.",
+      "differences": "D 58a2–4 includes explicit long karmic-result exposition and verse, C 228a17–18 abbreviates it. D teacher advises confession to lessen/exhaust harmful act (58b3–4); C 228b6–7 says repent so harmful deed can be eliminated, yet subsequent effects remain. C 228b10–11 explicitly attributes later arahantship to prior recitation; D has aspiration and lifetime practice but no corresponding explicit causal clause at this point. D 59a5 explicitly enumerates black, white and mixed, exhorts abandoning black and mixed and striving for white; C 228b24 refers elliptically to earlier exposition. MN57:7,11 and AN4.232 explicitly add a fourth action leading to ending kamma; AN3.100/ MĀ11 oppose mechanical identical results. No diagnosis of disability as past misconduct, no promise confession cancels results."
+    },
+    {
+      "D": "59a6–7",
+      "C": "228b25–29",
+      "shared": "Six monks select/request specific foods, disrupt serving order; restriction on selective demands.",
+      "differences": "C adds exceptions for raw/cooked food in relation to fire capacity, D bounded parallel not explicit. Distinguish fair service from modern nutrition."
+    },
+    {
+      "D": "59b1–3",
+      "C": null,
+      "shared": "D case only within eighth group: dropped food into bowl or its base/stand, four combinations treated as received if attention/intention to receive maintained.",
+      "differences": "C lacks corresponding separate case between food choice and copper bowls in this block; T1435 273c12–21 has different Bodhi-donor meal episode about spilled food on leaves or ground, not four identical bowl/stand combinations. Pāli Pc40 requires receipt except water/tooth cleaner and has different origin; no four-case matrix in bounded checked passage."
+    },
+    {
+      "D": "59b4–60a3",
+      "C": "228c1–19",
+      "shared": "Upananda commissions seven nested copper bowls, five-coloured net and novice carrying them; lay criticism, prohibition on copper bowls with exemptions.",
+      "differences": "D mentions first flour, oil cakes, rice and vegetables; C enumerates seven separate foods. D exceptions ladle, salt container and donated/offer-type drinking cup; C copper spoon, salt plate and drinking cup, plus use of others' property (228c19) not explicit in D. T1435 simpler six-monks copper-vessel origin, Pāli Kd15.9.1 luxury list includes bronze and copper and two permitted materials, already reviewed other lineages preserve variant taxonomies."
+    }
+  ],
+  "cross_collection_controls": [
+    {
+      "witness": "SN56.30 1–3; EĀ4.1 557a17–b3; Thag1.38",
+      "finding": "Gavampati is indexed by name in SN56.30's explicit tassuddānaṁ and EĀ4.1's name-summary 牛跡, with separate content: all four truths mutually seen, foremost in heavenly residence, and verse of liberated sage respectively. D/C eighth mnemonic indexes the functional issue of eating, not the biographical name. Strong demonstration of different indexing of a traditional person; no direct narrative parallel or inference about relative age. The 2016 SuttaCentral SN56 index lists no parallel for SN56.30; pending expanded parallel search."
+    },
+    {
+      "witness": "SĀ262 T II66b13–16,66c6–10,21–22 and SN22.90 2.12–13,3.11–15,5.13,6.8–12",
+      "finding": "SĀ's three clauses correspond closely in content to D/C Sāriputta instruction, in a different Channa setting; Pāli Channa gives two maxim clauses (impermanence, non-self) and immediately expresses difficulty with settling/cessation/nibbāna. Both appeal to dependent arising with Ānanda. Do not infer the Pāli excludes nibbāna or that SĀ clause added at known date."
+    },
+    {
+      "witness": "AN3.136; Dhp277–279; EĀ26.8/9",
+      "finding": "AN and Pāli verse triad impermanent formations, suffering formations, all dhammas non-self; EĀ has four phrases including nibbāna rest, and uses 'all formations' for non-self in its received wording. EĀ26.9 attributes four to Tathāgata in Sāriputta farewell, not identical story. Three and four item doctrinal classifications share components; not mutually exclusive schools' doctrines or a determined historical sequence."
+    },
+    {
+      "witness": "Sanskrit Uv12.5–8, Tibetan Uv-KG12.5–8, T213 783a26–b4, T210 569b20–23, GDhp106–108, Patna373–374",
+      "finding": "Sanskrit, Tibetan and T213 preserve four-verse sequence with an additional emptiness verse before non-self. Sanskrit and T213 non-self 'all dhammas'; Tibetan Wylie 12.8 has 'all formations' (’du byed thams cad) rather than chos, as in EĀ's formulation; must verify print/other edition, not silently harmonize. T210 gives empty, suffering, not-self formations, in that order; no explicit impermanence stanza in this bounded run. Gāndhārī has three 106–108, variant verbs see/grasp and 'one with eyes' in 108; Patna 373 and 374 retain impermanence and non-self but comparative edition has no corresponding intervening suffering verse. These are verse witnesses to formulas, not Gavampati plot; no age of innovation established. Normalizations and printed manuscript apparatus outstanding."
+    }
+  ],
+  "research_leads": [
+    {
+      "edition": "Salomon (1999) Ancient Buddhist Scrolls from Gandhāra, pp.35–37, especially p.36",
+      "url": "https://religiopoliticaltalk.com/wp-content/uploads/2023/12/Ancient-Buddhist-Scrolls-from-Gandhara-the-British-Library-Khar-1_nodrm.pdf#page=60",
+      "finding": "Directly read discussion on abbreviated/numerically sequenced avadāna recitation outlines and fragment 4 mentioning Gavāṃpati among known names; preliminary report says story content unlike then-known works. This is a material-history lead, not direct Gāndhārī text or confirmed counterpart. Relevant original leaf/edition not located; gandhari.org corpus endpoint inaccessible. Do not confuse BL fragment 4 with catalogue ID CKM0004."
+    },
+    {
+      "edition": "2016 SC legacy SN56 index",
+      "url": "https://dhammatalks.net/suttacentral/sc2016/sc/sn56.html",
+      "finding": "SN56.30 row has no registered Chinese parallel; not proof of absence."
+    }
+  ],
+  "historical_assessment": [
+    "Shared order through different collections and lineages does not fix a single original list: five/six cues, added/absent cases, opposite legal ruling, and different story lengths distinct types of variation.",
+    "Number, word choice, position, mnemonic label, story identity and doctrinal formula need separate coding. Narrative instruction of three phrases, verse groups of 2/3/4, four-truths discourse and corresponding name cues show several modes of textual compression, not identical function; no macro-order extrapolation.",
+    "Do not conflate an actual rule with ethically illustrative avadāna-style narrative or later body/kamma explanations. Direct source context and early discourse counter-controls take precedence."
+  ],
+  "limits": [
+    "Full received D/C eighth-group reading, bounded other recensions and formula witnesses only. T1428 and T1425 bowl results reused, other matching food cases not comprehensively screened. No claim all six have same plot.",
+    "Q/Peking Kṣudrakavastu and independent print/manuscript images not accessed; D fruit polarity and Tibetan verse non-self scope high-priority controls. Gāndhārī verse electronic transcription directly read, Brough 1962 original print/plate and manuscript not collated; no direct Sanskrit or Gāndhārī Gavampati narrative witness read.",
+    "No new formal count, no chronological direction asserted. Sanskrit, Gāndhārī, Tibetan and Chinese verse parallels do not identify a shared Vinaya mnemonic. No modern medical, dietary, disability or deterministic past-life diagnosis inferred."
+  ],
+  "next": [
+    "Ninth local group begins D 6 tha 60a3 source line 938, C T1451 228c27 juan 6; includes footwashing/scratching, fans etc. Compare T1435 273c25–274a13 already read.",
+    "Check D/Q fruit ruling and Uv12.8 scope; find Gāndhārī BL fragment 4 story edition and Brough original; expand other-recension food and Gavampati witness searches. Prior D326 final polarity still open."
+  ],
+  "summary_sv": "Hela åttonde gruppen i D/C läst. Bönhistorien ligger nära Pāli Kd6.16.2, där egen minnesvers nämner mugga; D/C ger olika domslut för frukt från otillåten till tillåten plats. D har ett separat fyrfall om mottagen mat som C saknar här; T1435 har annan spilld-mat-berättelse. Gavampati är namnledtråd i SN56.30 och EĀ4.1 men regelrelaterad i Vinaya; de tre satserna jämförda med SĀ262/SN22.90, AN3.136, EĀ26.8–9 och versversioner. Tibetan Uv12.8 säger alla formationer, sanskrit och T213 alla dhamma; Peking/tryck kontroll återstår. Avgränsade kontroller, inte full kanongranskning, ny träffräkning eller direkt manuskriptbild."
+}
