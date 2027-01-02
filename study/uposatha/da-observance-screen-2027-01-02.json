@@ -1,0 +1,231 @@
+{
+  "schema": "ebs.uposatha.da-bounded-screen.v1",
+  "date": "2027-01-02",
+  "status": "bounded-screen-and-targeted-original-review-complete",
+  "source": {
+    "edition": "CBETA XML, EBS checksum-verified local source archive",
+    "revision": "7a838f655fbcc8232caccf9c155857e658452779",
+    "path": "T/T01/T01n0001.xml",
+    "sha256": "aa0781ce7d0ae061bcb5348b7df8d42e105b648f697eccb356b660ad7077554b",
+    "catalog_sha256": "f7e9eda9638109b81ab224ee27f505f00fba3fc6ca0e4cab6025e7f1c0bd4386",
+    "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0001.xml",
+    "access": "local-only; no raw witness republished",
+    "catalog_status": "source-only; discourse boundary review pending"
+  },
+  "method": {
+    "divisions": 30,
+    "blocks": 2221,
+    "terms": [
+      "布薩",
+      "齋",
+      "八關齋",
+      "八支齋",
+      "齋日",
+      "持齋",
+      "受齋",
+      "八齋",
+      "八戒",
+      "八關",
+      "齋戒",
+      "六齋",
+      "齋法",
+      "齋會",
+      "說戒",
+      "半月",
+      "優波婆娑",
+      "優波薩",
+      "烏波沙他",
+      "褒灑陀",
+      "布沙他",
+      "波沙陀",
+      "逋沙他",
+      "布灑他",
+      "齊日",
+      "齊戒"
+    ],
+    "normalization": "Remove Unicode whitespace only; preserve XML editorial barriers; no cross-block search. Counts of overlapping strings are not independent lexemes. The entire pinned file was screened; all twelve candidate blocks read with adjacent context, not all thirty discourses read in full.",
+    "external_search": false
+  },
+  "candidate_counts": {
+    "related-monastic-recitation": 3,
+    "excluded-teaching-ethics-concentration-wisdom": 2,
+    "excluded-geographic-half-moon": 1,
+    "explicit-calendar-ethical-observance": 5,
+    "excluded-personal-name": 1
+  },
+  "rows": [
+    {
+      "uid": "da1",
+      "source_id": "T01n0001:0001b11:pT01p0001b1201",
+      "block": "pT01p0010a0909",
+      "terms": {
+        "說戒": 1
+      },
+      "classification": "related-monastic-recitation"
+    },
+    {
+      "uid": "da1",
+      "source_id": "T01n0001:0001b11:pT01p0001b1201",
+      "block": "pT01p0010a1701",
+      "terms": {
+        "說戒": 2
+      },
+      "classification": "related-monastic-recitation"
+    },
+    {
+      "uid": "da1",
+      "source_id": "T01n0001:0001b11:pT01p0001b1201",
+      "block": "pT01p0010a2501",
+      "terms": {
+        "說戒": 1
+      },
+      "classification": "related-monastic-recitation"
+    },
+    {
+      "uid": "da2",
+      "source_id": "T01n0001:0011a07:pT01p0011a0801",
+      "block": "pT01p0012a1810",
+      "terms": {
+        "說戒": 1
+      },
+      "classification": "excluded-teaching-ethics-concentration-wisdom"
+    },
+    {
+      "uid": "da2",
+      "source_id": "T01n0001:0011a07:pT01p0011a0801",
+      "block": "pT01p0017b1801",
+      "terms": {
+        "說戒": 1
+      },
+      "classification": "excluded-teaching-ethics-concentration-wisdom"
+    },
+    {
+      "uid": "da30",
+      "source_id": "T01n0001:0114b07:pT01p0114b0801",
+      "block": "pT01p0115b1309",
+      "terms": {
+        "半月": 1
+      },
+      "classification": "excluded-geographic-half-moon"
+    },
+    {
+      "uid": "da30",
+      "source_id": "T01n0001:0114b07:pT01p0114b0801",
+      "block": "pT01p0134b1402",
+      "terms": {
+        "齋": 14,
+        "齋戒": 7,
+        "半月": 1
+      },
+      "classification": "explicit-calendar-ethical-observance"
+    },
+    {
+      "uid": "da30",
+      "source_id": "T01n0001:0114b07:pT01p0114b0801",
+      "block": "pT01p0134c0510",
+      "terms": {
+        "齋": 11,
+        "齋戒": 8
+      },
+      "classification": "explicit-calendar-ethical-observance"
+    },
+    {
+      "uid": "da30",
+      "source_id": "T01n0001:0114b07:pT01p0114b0801",
+      "block": "pT01p0134c2404",
+      "terms": {
+        "齋": 11,
+        "齋戒": 8
+      },
+      "classification": "explicit-calendar-ethical-observance"
+    },
+    {
+      "uid": "da30",
+      "source_id": "T01n0001:0114b07:pT01p0114b0801",
+      "block": "lgT01p0135a1401",
+      "terms": {
+        "齋": 1,
+        "齋戒": 1
+      },
+      "classification": "explicit-calendar-ethical-observance"
+    },
+    {
+      "uid": "da30",
+      "source_id": "T01n0001:0114b07:pT01p0114b0801",
+      "block": "lgT01p0135a2201",
+      "terms": {
+        "齋": 1,
+        "齋戒": 1
+      },
+      "classification": "explicit-calendar-ethical-observance"
+    },
+    {
+      "uid": "da30",
+      "source_id": "T01n0001:0114b07:pT01p0114b0801",
+      "block": "pT01p0148c2502",
+      "terms": {
+        "齋": 2
+      },
+      "classification": "excluded-personal-name"
+    }
+  ],
+  "pali_comparison": {
+    "edition": "EBS gateway, Bilara root-pli-ms",
+    "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+    "read": [
+      "AN 3.37 complete returned original segments",
+      "AN 3.38 complete returned original segments",
+      "DN 14:3.22.9–3.28.1 selected original segments"
+    ]
+  },
+  "findings": [
+    {
+      "id": "da30-calendar",
+      "refs": [
+        "T I 134b14–134c; 134c24–135a14",
+        "AN 3.37:1.1–3.5"
+      ],
+      "en": "DĀ 30 explicitly states three observance days per fortnight, the eighth, fourteenth and fifteenth. The messenger, royal son and kings inspect conduct on these days; the Chinese account expressly associates observance with generosity to the needy, alongside respect for parents and elders. The Pāli account mentions observance, wakefulness and making merit. Neither text confines ethical conduct to the named dates.",
+      "sv": "DĀ 30 anger uttryckligen tre observansdagar per halvmånad: den åttonde, fjortonde och femtonde. Budbärarna, kungasonen och kungarna granskar människornas handlande dessa dagar. Den kinesiska berättelsen nämner uttryckligen generositet mot behövande, jämsides med respekt för föräldrar och äldre. Pāliversionen nämner observans, vakthållning och att göra förtjänstfulla handlingar. Ingen av texterna begränsar etiskt handlande till dessa dagar."
+    },
+    {
+      "id": "da30-correction",
+      "refs": [
+        "T I 135a14–26",
+        "AN 3.37:5–9",
+        "AN 3.38:2–6"
+      ],
+      "en": "DĀ 30 presents the same verse first as Śakra’s and then as appropriate for an arahant; the Buddha explicitly rejects the former use and approves the latter. The explanation brings together the persistence or cessation of lust, hatred and delusion and bondage to or freedom from birth, ageing, illness, death and distress. The corresponding Pāli discourses separate the two reasons. DĀ 30’s verse names three dates; unlike the Pāli verse, it does not explicitly say eight factors or name pāṭihāriyapakkha. The comparison concerns this passage, not the age or independence of the whole DĀ 30 compilation.",
+      "sv": "DĀ 30 återger samma vers först som Śakras utsaga och sedan som lämplig för en arahant. Buddhan avvisar uttryckligen det första bruket och godkänner det andra. Förklaringen sammanför kvarstående respektive upphörande begär, illvilja och okunnighet samt bundenhet vid respektive frihet från födelse, åldrande, sjukdom, död och plåga. De motsvarande pālisuttorna skiljer på de två motiveringarna. DĀ 30:s vers anger tre datum men nämner, till skillnad från pāliversen, varken åtta faktorer uttryckligen eller pāṭihāriyapakkha. Jämförelsen gäller detta avsnitt, inte åldern eller självständigheten hos hela DĀ 30-samlingen."
+    },
+    {
+      "id": "da1-monastic",
+      "refs": [
+        "T I 10a3–29",
+        "DN 14:3.22.9–3.28.1"
+      ],
+      "en": "DĀ 1 and DN 14 narrate monks returning after six years for instruction or recitation of discipline in the story of the former Buddha Vipassī. DĀ 1 uses 說具足戒, 說戒 and 戒經; DN 14 uses pātimokkhuddesāya. This is a related monastic recitation context, not an instruction to laypeople or evidence for a six-year present-day Uposatha cycle.",
+      "sv": "DĀ 1 och DN 14 berättar att munkar återvänder efter sex år för undervisning eller recitation av träningsreglerna i berättelsen om den tidigare buddhan Vipassī. DĀ 1 använder 說具足戒, 說戒 och 戒經; DN 14 använder pātimokkhuddesāya. Detta är ett närliggande sammanhang för klosterrecitation, inte en instruktion till lekmän eller belägg för en nutida sexårig uposathacykel."
+    },
+    {
+      "id": "da-exclusions",
+      "refs": [
+        "DĀ 2, T I 12a18–24; 17b18–24",
+        "DĀ 30, T I 115b13–24; 148c25–149a16"
+      ],
+      "en": "In DĀ 2, 說戒 belongs to the sequence of teaching ethics, concentration and wisdom. In DĀ 30, 半月 describes a landmass shaped like a half-moon and 靜齋 is a ruler’s personal name. Neither is counted as observance. The counts are candidate blocks with nested term matches, not word or formulation totals.",
+      "sv": "I DĀ 2 ingår 說戒 i undervisningen om etik, samling och visdom. I DĀ 30 beskriver 半月 en landmassas halvmåneform, medan 靜齋 är en härskares personnamn. Ingetdera räknas som observans. Antalen gäller kandidatblock med överlappande termträffar, inte ord eller unika formuleringar."
+    }
+  ],
+  "limits": [
+    "The census uses this fixed term list and edition only; no exhaustive semantic paraphrase or edition census.",
+    "No complete original-language review of DĀ 1, DĀ 2 or DĀ 30 is claimed. Passage-level reviews are not added to the 75 complete-context records.",
+    "No new counted Pāli occurrence, numbered extract or definition family. Existing counts 75/81/197/16 and 49/49 unchanged.",
+    "Internal AI-assisted comparison, not independent philological peer review.",
+    "The 30 divisions follow the EBS catalogue; its DĀ discourse-boundary review remains pending. They are not certified independently against all editions."
+  ],
+  "next": [
+    "Screen the remaining MĀ candidate sets and classify contextual terms; distinguish recitation and non-observance matches.",
+    "Investigate the DĀ 30 passage in other cosmological witnesses when the local EBS catalogue supports retrieval."
+  ]
+}

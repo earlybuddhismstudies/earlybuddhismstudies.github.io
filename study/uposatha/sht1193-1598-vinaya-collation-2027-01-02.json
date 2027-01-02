@@ -1,0 +1,55 @@
+{
+  "schema": "ebs.uposatha.sht-vinaya-collation.v1",
+  "date": "2027-01-02",
+  "status": "bounded-printed-edition-and-parallel-review-complete",
+  "scope": "Printed Sanskrit transcriptions and notes visually read; not independent manuscript decipherment. Counts of complete discourse-context records (127), numbered source extracts (81), semantic families (16), and Pāli observance occurrences (197) unchanged.",
+  "sources": [
+    {
+      "uid": "sf16 / SHT 1193",
+      "identity": "SHT V, Sander and Waldschmidt 1985, catalogue 1193, p. 187, Sg 1901 (T II S), fragment of a Chinese scroll with Chinese front, one Sogdian and seven Brāhmī lines on reverse; Sāngim",
+      "identity_source": "BZA concordance https://bza.dila.edu.tw/cluster.xql?base=bza228; Enomoto 1985 p. 88 bibliographic identification; Tze-fu Kuan, The Pavāraṇā Sutta and Liberation in Both Ways, p. 50 n. 5",
+      "original_edition": "https://content.staatsbibliothek-berlin.de/dc/187961670X-0199/full/full/0/default.jpg",
+      "read": "Visually inspected printed p. 187, R2–8 and notes; front Chinese described but not printed; manuscript facsimile Tafel 80 not yet read.",
+      "original_focus": "R2 poṣathe [p](aṃca)daśyāṃ pravāraṇāyāṃ; brackets and parentheses retained as editor marks; no complete manuscript claim.",
+      "compare": "SN 8.7:1.2 tadahuposathe pannarase pavāraṇāya; the calendar/invitation combination matches, not a separate eight-factor definition. R4–8 physician, remover of darts, sons of Dhamma are distinct from the opening speech in SN 8.7."
+    },
+    {
+      "uid": "SHT 1598",
+      "identity": "SHT VI, Bechert and Wille 1989, catalogue 1598, p. 207, Vorl.Nr. Sg 1755 (T II S), right corner, 7.6 × 5.7 cm, four lines each side; Sāngim",
+      "original_edition": "https://content.staatsbibliothek-berlin.de/dc/PPN1879631806-0225/full/full/0/default.jpg",
+      "read": "Printed page 207 visually read, V1–4 / R1–4 and notes. R3 closes discourse; R4 next text unidentified. No folio facsimile collated.",
+      "compare": "Vāgīśa and remnants of fetters/influxes/guide praise compared by editor to Hoernle MR 9, SF73. No explicit poṣadha in the surviving lines. Editorial comparisons not manuscript wording."
+    },
+    {
+      "uid": "san-mu-kd14 SC29",
+      "original_edition": "https://archive.org/download/gilgitmanuscript014821mbp/gilgitmanuscript014821mbp.pdf#page=144",
+      "location": "Dutt, Gilgit Manuscripts III.3 (1943), printed 114; PDF page 144",
+      "read": "Printed devanāgarī visually inspected at 100–110% zoom.",
+      "digital_reading": "paśyati na tair ... evaṁ pārājiko na bhavati",
+      "printed_reading": "paśyati tair ... evaṁ pārājiko bhavati",
+      "tibetan": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/003_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BD%8D_%E0%BD%82.txt#L2948-L2949",
+      "tibetan_location": "Derge D1 ga 185b.4–5 (lines 2948–2949), witness text checked directly",
+      "assessment": "Both negatives absent in the printed edition; Tibetan positive sense agrees; discrepancy localized to digital transmission compared with printed edition. Manuscript 313v and critical collation not inspected. Do not silently modify pinned digital source."
+    }
+  ],
+  "remaining": [
+    "Enomoto 1985 p. 88 article itself not obtained; original printed SHT 1193 transcription independently verified.",
+    "Old Turkish–Chinese bilingual Pravāraṇāsūtra fragment (Zieme 1988, A Green Leaf, pp. 445–453), identified bibliographically in Kuan p. 50; original edition not yet read.",
+    "Review further EĀ lexical control candidates, cross-project evidence and manuscript/edition limits."
+  ],
+  "propagation": {
+    "updated": [
+      "Uposatha English/Swedish article, research and source records",
+      "Vinaya: Acknowledging Faults, English and Swedish"
+    ],
+    "reused": [
+      "Speech SHT VII 1655 and Or.15004/1 prior comparative findings carried into Uposatha"
+    ],
+    "next": [
+      "Speech in Early Buddhism",
+      "Going Forth",
+      "Ethical Purification",
+      "SN 8.7 and linked textual studies; confirm dependencies and update relevant passages only"
+    ]
+  }
+}

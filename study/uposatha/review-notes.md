@@ -1,3 +1,15 @@
+# 2 January 2027 — SHT 1193, SHT 1598 and SC 29 verification
+
+SF 16 har nu identifierats som SHT V, nr 1193, s. 187 (Enomoto 1985, s. 88). Den tryckta originalspråkliga transkriptionen R2–8 och noterna har granskats visuellt: R2 bevarar uttryckligen poṣathe och den delvis skadade formuleringen om inbjudan till tillrättavisning den femtonde dagen; jämför SN 8.7:1.2. Följande rader beskriver Buddha som brahman, läkare och den som avlägsnar pilar, samt munkarna som hans söner. Detta skiljer sig från det inledande talet i SN 8.7. Ingen åttafaldig lista eller fullständig sutta har bevarats.
+
+SHT VI, nr 1598, s. 207, är ett separat fragment av Pravāraṇāsūtra (V1–4, R1–3; R4 hör till en oidentifierad efterföljande text). Det bevarar delar av Vāgīśas verser och avslutningsformeln. Utgivarens jämförelser med Hoernle MR 9 är inte sammanhängande bevarad text, och de bevarade raderna innehåller ingen uttrycklig form av poṣadha. Det är inte ett andra direkt belägg för observanstermen.
+
+Den tidigare textkritiska svårigheten i SC 29 kan nu lokaliseras till den elektroniska texten: Dutt-utgåvans tryckta s. 114 (PDF-sida 144) har en positiv läsart, paśyati tair ākārais … evaṁ pārājiko bhavati, utan de två oväntade negationerna i den bevarade digitaltexten. Derge D 1, ga, 185b.4–5 bekräftar oberoende den positiva innebörden inom samma Vinayatradition. Skillnaden behålls i källregistret; själva Gilgitmanuskriptet har inte kollationerats.
+
+See [the exact source record](sht1193-1598-vinaya-collation-2027-01-02.json) for English descriptions, editions, locations and remaining scope limits. These targeted fragment readings do not change the discourse-context or Pāli counts.
+
+---
+
 # 30 December 2026 — Toh 333: complete digital Tibetan reading
 
 ## English — result and actual reading scope
@@ -645,3 +657,65 @@ The comparative edition’s volume-72 locator was verified bibliographically. It
 **Svenska:** Inventeringen började i EBS och återanvände den fullständiga Degégranskningen, jämförelsen av utvalda Stokbilder och katalogmetadata. De saknade Hemis- och Phukdrakställena hämtades först sedan den faktiska källluckan hade redovisats. Separata avgränsade källkontroller läste de utvalda titel-, kalender- och sifferbilderna; en andra granskning kontrollerade de resulterande offentliga påståendena. Hemis 59b.4 och Phukdrak 323a.1–2 bevarar 16 000 människoår per gudomligt dygn, vid sidan av Degés 60 000 och Stoks 1 600. Hemis 58b.7 har 140 010 000; Phukdrak 322b.2 har 570 006 000. Ingen av dem rättas tyst. De sex Phukdrakberäkningarna kontrollerades, inklusive den överensstämmande kontrollen för de trettiotre. Hemis läsning dgu zla med förbehåll, lokala utelämning av phyogs och begränsningarna hos OCR-dubbleringen förblir uttryckliga. Varianten mellan Phukdraks inlednings- och avslutningstitel är skild från den äldre namnövergången i berättelsen.
 
 Den jämförande editionens lokalisering i volym 72 verifierades bibliografiskt. Dess offentliga BDRC-manifest undanhåller de aktuella sidorna i mitten; primärapparaten och dess siglanyckel förblir olästa. 84000:s utvalda noter förblir tillskrivna vetenskapliga jämförelser. Ingen fullständig Hemis-/Phukdrakgranskning av sūtran, separat indisk recension eller övergripande färdigstatus görs gällande. Exakta källdata och åtkomstredovisning finns i `toh333-further-editions-2026-12-30.json`. Befintlig kontexthistorik och alla tidigare corpusantal bevaras. Ny offentlig prosa utarbetades på engelska och svenska; den äldre svenska översättningsresten förblir partiell.
+
+
+## Dīrgha Āgama bounded lexical and context review, 2 January 2027
+
+DĀ 30 explicitly states three observance days per fortnight, the eighth, fourteenth and fifteenth. The messenger, royal son and kings inspect conduct on these days; the Chinese account expressly associates observance with generosity to the needy, alongside respect for parents and elders. The Pāli account mentions observance, wakefulness and making merit. Neither text confines ethical conduct to the named dates. (T I 134b14–134c; 134c24–135a14; AN 3.37:1.1–3.5.)
+
+DĀ 30 presents the same verse first as Śakra’s and then as appropriate for an arahant; the Buddha explicitly rejects the former use and approves the latter. The explanation brings together the persistence or cessation of lust, hatred and delusion and bondage to or freedom from birth, ageing, illness, death and distress. The corresponding Pāli discourses separate the two reasons. DĀ 30’s verse names three dates; unlike the Pāli verse, it does not explicitly say eight factors or name pāṭihāriyapakkha. The comparison concerns this passage, not the age or independence of the whole DĀ 30 compilation. (T I 135a14–26; AN 3.37:5–9; AN 3.38:2–6.)
+
+DĀ 1 and DN 14 narrate monks returning after six years for instruction or recitation of discipline in the story of the former Buddha Vipassī. DĀ 1 uses 說具足戒, 說戒 and 戒經; DN 14 uses pātimokkhuddesāya. This is a related monastic recitation context, not an instruction to laypeople or evidence for a six-year present-day Uposatha cycle. (T I 10a3–29; DN 14:3.22.9–3.28.1.)
+
+In DĀ 2, 說戒 belongs to the sequence of teaching ethics, concentration and wisdom. In DĀ 30, 半月 describes a landmass shaped like a half-moon and 靜齋 is a ruler’s personal name. Neither is counted as observance. The counts are candidate blocks with nested term matches, not word or formulation totals. (DĀ 2, T I 12a18–24; 17b18–24; DĀ 30, T I 115b13–24; 148c25–149a16.)
+
+**Svenska:**
+
+DĀ 30 anger uttryckligen tre observansdagar per halvmånad: den åttonde, fjortonde och femtonde. Budbärarna, kungasonen och kungarna granskar människornas handlande dessa dagar. Den kinesiska berättelsen nämner uttryckligen generositet mot behövande, jämsides med respekt för föräldrar och äldre. Pāliversionen nämner observans, vakthållning och att göra förtjänstfulla handlingar. Ingen av texterna begränsar etiskt handlande till dessa dagar. (T I 134b14–134c; 134c24–135a14; AN 3.37:1.1–3.5.)
+
+DĀ 30 återger samma vers först som Śakras utsaga och sedan som lämplig för en arahant. Buddhan avvisar uttryckligen det första bruket och godkänner det andra. Förklaringen sammanför kvarstående respektive upphörande begär, illvilja och okunnighet samt bundenhet vid respektive frihet från födelse, åldrande, sjukdom, död och plåga. De motsvarande pālisuttorna skiljer på de två motiveringarna. DĀ 30:s vers anger tre datum men nämner, till skillnad från pāliversen, varken åtta faktorer uttryckligen eller pāṭihāriyapakkha. Jämförelsen gäller detta avsnitt, inte åldern eller självständigheten hos hela DĀ 30-samlingen. (T I 135a14–26; AN 3.37:5–9; AN 3.38:2–6.)
+
+DĀ 1 och DN 14 berättar att munkar återvänder efter sex år för undervisning eller recitation av träningsreglerna i berättelsen om den tidigare buddhan Vipassī. DĀ 1 använder 說具足戒, 說戒 och 戒經; DN 14 använder pātimokkhuddesāya. Detta är ett närliggande sammanhang för klosterrecitation, inte en instruktion till lekmän eller belägg för en nutida sexårig uposathacykel. (T I 10a3–29; DN 14:3.22.9–3.28.1.)
+
+I DĀ 2 ingår 說戒 i undervisningen om etik, samling och visdom. I DĀ 30 beskriver 半月 en landmassas halvmåneform, medan 靜齋 är en härskares personnamn. Ingetdera räknas som observans. Antalen gäller kandidatblock med överlappande termträffar, inte ord eller unika formuleringar. (DĀ 2, T I 12a18–24; 17b18–24; DĀ 30, T I 115b13–24; 148c25–149a16.)
+
+Exactly twelve candidate blocks are documented in the separate source record. No new complete-context or Pāli counts. See [the structured review](da-observance-screen-2027-01-02.json).
+
+
+## Madhyama Āgama bounded lexical classification, 2 January 2027
+
+MĀ 145 and MN 108 describe reliance on the Dhamma rather than an individual. On the fifteenth day the monks assemble, invite a knowledgeable monk to speak and address impurity according to the teaching. MĀ 145 explicitly describes a pure assembly joyfully following the speaker’s teaching. (MĀ 145, T I 654b15–29; MN 108:10.1–19.)
+
+MĀ 122 shares the Campā fifteenth-day recitation narrative with MĀ 37 and Ud 5.5. Its continuation warns about the appearance of disciplined conduct without genuine purity, using the analogies of weeds in grain, winnowing and testing wood, also found in AN 8.10. AN 8.10 instead opens with a monk challenged about an offence, without the fifteenth-day setting. MĀ 37 and MĀ 122 do not constitute separate transmission lineages merely because both occur in MĀ. (MĀ 122, T I 610c24–611c25; MĀ 37, T I 478b15–478c27; AN 8.10:1–11; Ud 5.5.)
+
+MĀ 69 describes the assembly on the fifteenth-day recitation as silent, awake and free of hindrances, without naming a particular jhāna. MĀ 121 mentions recitation and mutual invitation together and urges disciples to instruct and admonish each other. SN 8.7 explicitly names the invitation, pavāraṇā, on the fifteenth-day Uposatha. The communal acts should remain distinguishable. (MĀ 69, T I 518c11–19; MĀ 121, T I 610a10–b; SN 8.7:1–4.)
+
+MĀ 116 asks nuns to receive instruction from monks each fortnight. AN 8.51 explicitly names both inquiry about Uposatha and coming for instruction. The first phrase is not explicit in the Chinese formulation; it must not be silently supplied. (MĀ 116, T I 606a7–10, 606b13–16; AN 8.51:13.1–3.)
+
+MĀ 70 uses fifteenth-day recitation wording for the wheel-turning ruler and associates righteous rule with dharma observance and gifts to the needy. DN 26 explicitly uses Pāli observing-Uposatha wording for the wheel episode and requires giving resources to the poor. The wheel is tied to conduct in the larger narrative, not observance alone. (MĀ 70, T I 520c22–522a; DN 26:4.9, 5.4, 5.11–14.)
+
+MĀ 160 lists a meal not eaten on an observance day among interruptions of eating in an account of short human life. AN 7.74 likewise includes an observer among people missing a meal. Neither passage specifies every food rule; MĀ 160 concludes by urging heedful practice. (MĀ 160, T I 684b23–c8; AN 7.74:11.1–4.)
+
+MĀ 136 uses fifteenth-day recitation wording as a date in the story of merchants and a rescuing horse, without listing the eight factors or an undertaking by the merchants. This is narrative calendar usage. (MĀ 136, T I 643c16–644b16.)
+
+References to sacrificial merit, food offerings, teaching ethics, restraint according to the code, ordinary durations and adherence to rules do not automatically attest Uposatha. MĀ 71 includes disputed arguments and regular giving language; these are not silently converted into a standard eight-factor observance. MĀ 207 associates occasional fortnightly attendance with purification of Dhamma, without explicitly naming recitation. (MĀ 15–16, 20, 28, 38, 71, 134, 154, 189, 205, 207 (block locators in register).)
+
+**Svenska:**
+
+MĀ 145 och MN 108 beskriver hur gemenskapen förlitar sig på Dhamma snarare än en enskild person. På den femtonde dagen samlas munkarna, ber en kunnig munk undervisa och hanterar orenhet enligt läran. MĀ 145 beskriver uttryckligen hur en ren församling med glädje följer talarens undervisning. (MĀ 145, T I 654b15–29; MN 108:10.1–19.)
+
+MĀ 122 delar berättelsen om recitationen i Campā på den femtonde dagen med MĀ 37 och Ud 5.5. Fortsättningen varnar för skenbart disciplinerat uppträdande utan verklig renhet och använder liknelserna om ogräs bland säd, rensning av säd och prövning av trä, som också återfinns i AN 8.10. AN 8.10 börjar i stället med att en munk tillrättavisas för en förseelse, utan dateringen till den femtonde dagen. MĀ 37 och MĀ 122 utgör inte skilda texttraditioner enbart för att båda finns i MĀ. (MĀ 122, T I 610c24–611c25; MĀ 37, T I 478b15–478c27; AN 8.10:1–11; Ud 5.5.)
+
+MĀ 69 beskriver församlingen vid recitationen på den femtonde dagen som tyst, vaken och fri från hinder utan att namnge någon särskild jhāna. MĀ 121 nämner recitation och ömsesidig inbjudan tillsammans och uppmanar lärjungarna att undervisa och tillrättavisa varandra. SN 8.7 namnger uttryckligen inbjudan, pavāraṇā, på den femtonde dagens uposatha. De gemensamma handlingarna bör hållas isär. (MĀ 69, T I 518c11–19; MĀ 121, T I 610a10–b; SN 8.7:1–4.)
+
+MĀ 116 säger att nunnor ska ta emot undervisning av munkar varje halvmånad. AN 8.51 nämner uttryckligen både förfrågan om uposatha och att söka sig till undervisning. Den första frasen är inte uttrycklig i den kinesiska formuleringen och får inte fyllas i tyst. (MĀ 116, T I 606a7–10, 606b13–16; AN 8.51:13.1–3.)
+
+MĀ 70 använder ordalydelsen om recitation på den femtonde dagen för den hjulvridande härskaren och förbinder rättfärdigt styre med dhammaobservans och gåvor till behövande. DN 26 använder uttrycklig pāliordalydelse om uposathaobservans i hjulets berättelse och kräver resurser till den fattige. Hjulet knyts till handlandet i hela berättelsen, inte enbart till observansen. (MĀ 70, T I 520c22–522a; DN 26:4.9, 5.4, 5.11–14.)
+
+MĀ 160 nämner en måltid som inte intas på en observansdag bland avbrott i ätandet i en skildring av människolivets korthet. AN 7.74 nämner likaså observansutövaren bland personer som avstår från en måltid. Ingetdera avsnittet anger samtliga matregler. MĀ 160 avslutar med en uppmaning till omsorgsfull utövning. (MĀ 160, T I 684b23–c8; AN 7.74:11.1–4.)
+
+MĀ 136 använder uttrycket för recitation på den femtonde dagen som tidsangivelse i berättelsen om köpmän och en räddande häst, utan att ange de åtta faktorerna eller ett åtagande av köpmännen. Det är ett berättande kalenderbruk. (MĀ 136, T I 643c16–644b16.)
+
+Hänvisningar till förtjänst genom offer, matgåvor, undervisning om etik, återhållsamhet enligt träningsreglerna, vanliga tidsperioder och fasthållande vid regler belägger inte automatiskt uposatha. MĀ 71 innehåller omstridda argument och ordalydelse om regelbundet givande; avsnitten omtolkas inte tyst till en standardiserad åttafaldig observans. MĀ 207 förbinder tillfällig närvaro vid halvmånaden med Dhammas renhet utan att uttryckligen namnge recitation. (MĀ 15–16, 20, 28, 38, 71, 134, 154, 189, 205, 207 (block locators in register).)
+
+[All 121 candidate classifications and provenance](ma-observance-screen-2027-01-02.json). The 75 complete-context log records are not inflated by these targeted checks.
