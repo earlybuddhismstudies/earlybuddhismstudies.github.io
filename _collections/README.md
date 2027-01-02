@@ -150,3 +150,7 @@ Founder request, 28 December 2026. Extend **Early Buddhist Texts** with a chrono
 ## 2 January 2027 — Maṇavikā two-door print and content control
 
 [uddana-uttaragrantha-manavika-20270102.json](uddana-uttaragrantha-manavika-20270102.json): all 26 local heading pairs directly checked; 11 + 15, with opening legal question/content controls. Retrospective verse count differs from first local heading count; the parent indexes all eleven. Corrected Q 220a2 for row 418 and noted chapter boundary within the second door. Remaining dialogue and other recensions open.
+
+## 2 January 2027 — Mātṛkā catalogues and content checks
+
+[uddana-uttaragrantha-matrka-20270102.json](uddana-uttaragrantha-matrka-20270102.json): all three catalogue spans visually screened in D/Q; 350 provisional D cue segments, automated D question and Q catalogue candidates, three print-controlled first-catalogue discrepancies, OCR and historical/authentication controls. Full expansion review and comparative witnesses remain open.
