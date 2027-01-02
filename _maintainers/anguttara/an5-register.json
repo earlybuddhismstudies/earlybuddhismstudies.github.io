@@ -29,19 +29,19 @@
       "mentions": 58
     },
     "relation_status": {
-      "open": 76,
-      "reviewed_this_pass": 272,
+      "open": 64,
+      "reviewed_this_pass": 283,
       "reviewed_reused": 15,
-      "later_carrier_section_reviewed": 1,
+      "later_carrier_section_reviewed": 2,
       "mention_only": 29
     },
     "legacy_groups": 145,
     "variant_ref_count": 431,
     "prior_citation_paths": 189,
     "context_status": {
-      "reviewed_this_pass": 170,
+      "reviewed_this_pass": 177,
       "reviewed_reused": 3,
-      "indexed_not_context_reviewed": 98
+      "indexed_not_context_reviewed": 91
     }
   },
   "families": [
@@ -579,6 +579,31 @@
       "seeds": [
         "an5.169",
         "an5.170"
+      ]
+    },
+    {
+      "id": "AN5-F62",
+      "label": "Ethical restraint, safety and destinations",
+      "seeds": [
+        "an5.171",
+        "an5.172",
+        "an5.173",
+        "an5.174",
+        "an5.178"
+      ]
+    },
+    {
+      "id": "AN5-F63",
+      "label": "Lay identity, confidence and action",
+      "seeds": [
+        "an5.175"
+      ]
+    },
+    {
+      "id": "AN5-F64",
+      "label": "Further training and mutual encouragement",
+      "seeds": [
+        "an5.180"
       ]
     }
   ],
@@ -2972,9 +2997,9 @@
       "nonheading_segments": 15,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.171_root-pli-ms.json",
       "source_sha256": "6cb9a414ed02826bb8fe66c390c2c084fcc5d15a103e0a035b37d705886631f2",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F62",
+      "review_source": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md",
       "source": "https://suttacentral.net/an5.171/pli/ms"
     },
     {
@@ -2986,9 +3011,9 @@
       "nonheading_segments": 9,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.172_root-pli-ms.json",
       "source_sha256": "dfe3531937fcbbebf3befe987ca666fa9e2d3b332b99be9506b9896348844880",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F62",
+      "review_source": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md",
       "source": "https://suttacentral.net/an5.172/pli/ms"
     },
     {
@@ -3000,9 +3025,9 @@
       "nonheading_segments": 9,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.173_root-pli-ms.json",
       "source_sha256": "c3d6cf3222055929f619c459c01a3148efab124102be0b17a210bec8ed78fac5",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F62",
+      "review_source": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md",
       "source": "https://suttacentral.net/an5.173/pli/ms"
     },
     {
@@ -3014,9 +3039,9 @@
       "nonheading_segments": 37,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.174_root-pli-ms.json",
       "source_sha256": "7fe092e890b79e6e9062d959ecb27255c8d793949d0bb44295f6101726aafe05",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F62",
+      "review_source": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md",
       "source": "https://suttacentral.net/an5.174/pli/ms"
     },
     {
@@ -3028,9 +3053,9 @@
       "nonheading_segments": 17,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.175_root-pli-ms.json",
       "source_sha256": "fc9e1eb75414f9031254af94eb9fb9f514eeb71d78875ae0b9a76ba2b5979a10",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F63",
+      "review_source": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md",
       "source": "https://suttacentral.net/an5.175/pli/ms"
     },
     {
@@ -3070,9 +3095,9 @@
       "nonheading_segments": 74,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.178_root-pli-ms.json",
       "source_sha256": "8ecd2021f7d73f9086791a634fecfd62dc4e1700c1f22ad0411f13d1595faf6a",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F62",
+      "review_source": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md",
       "source": "https://suttacentral.net/an5.178/pli/ms"
     },
     {
@@ -3098,9 +3123,9 @@
       "nonheading_segments": 93,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.180_root-pli-ms.json",
       "source_sha256": "e2a92cc4cbdd47e8aab3c42f638faff2280803f3a2bbd9583453667748732566",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F64",
+      "review_source": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md",
       "source": "https://suttacentral.net/an5.180/pli/ms"
     },
     {
@@ -12253,7 +12278,10 @@
           "an5.174"
         ]
       ],
-      "status": "open"
+      "status": "later_carrier_section_reviewed",
+      "review_source": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md",
+      "reviewed_scope": "later_carrier_section_reviewed",
+      "note": "T XXVI 453c06–454a14, Dharmaskandha citation located in pinned CBETA XML. Both five fears/enmities, misconduct/restraint and destination with contrasted verses; Chinese addresses monks at Jetavana rather than Anāthapiṇḍika, adds reproach/praise, self-injury/protection, blame/merit and explicit heaven; differs from Pāli explicit mental distress. Evidence of transmission, not independent early doctrinal authority."
     },
     {
       "endpoints": [
@@ -12272,7 +12300,10 @@
           "an5.174#9.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md",
+      "reviewed_scope": "section_or_formula_only",
+      "note": "Dhp 246:1–4 identical first four lines except Loke adinnamādiyati versus Loke adinnaṁ ādiyati. No entire prosaic discourse."
     },
     {
       "endpoints": [
@@ -12291,7 +12322,10 @@
           "an5.174#9.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md",
+      "reviewed_scope": "section_or_formula_only",
+      "note": "T IV 568c02–03 killing, falsehood, taking not given, another’s wife; four-item verse closely matches AN 5.174:9.1–4."
     },
     {
       "endpoints": [
@@ -15265,7 +15299,10 @@
           "an5.174#9.1"
         ]
       ],
-      "status": "mention_only"
+      "status": "mention_only",
+      "review_source": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md",
+      "reviewed_scope": "later_quotation_read",
+      "note": "Pe 2:108–109 quotes first eight AN lines in analytical kamma discussion; Pe 3:10–11 quotes ten lines, then interprets through dosa. Later analytical carriers, not independent early-discourse proof."
     },
     {
       "endpoints": [
@@ -15284,7 +15321,10 @@
           "an5.174#9.1"
         ]
       ],
-      "status": "mention_only"
+      "status": "mention_only",
+      "review_source": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md",
+      "reviewed_scope": "later_quotation_read",
+      "note": "Pe 2:108–109 quotes first eight AN lines in analytical kamma discussion; Pe 3:10–11 quotes ten lines, then interprets through dosa. Later analytical carriers, not independent early-discourse proof."
     },
     {
       "endpoints": [
@@ -16513,7 +16553,10 @@
           "an5.174#10.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md",
+      "reviewed_scope": "section_or_formula_only",
+      "note": "Last two lines match AN 5.174:10.3–4 exactly; house-burning first half occurs in nonviolence and ten consequences context, not five precepts."
     },
     {
       "endpoints": [
@@ -16532,7 +16575,10 @@
           "an5.174#10.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md",
+      "reviewed_scope": "section_or_formula_only",
+      "note": "T IV 565b13–14 house burning and death into hell, explicitly tenth consequence; only destination formula overlaps AN 5.174."
     },
     {
       "endpoints": [
@@ -16551,7 +16597,10 @@
           "an5.174#10.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md",
+      "reviewed_scope": "section_or_formula_only",
+      "note": "T IV 746b05–06 fire and wisdomless breaking of body, tenth kind of consequence; no five-restraint framing."
     },
     {
       "endpoints": [
@@ -16570,7 +16619,10 @@
           "an5.174#10.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md",
+      "reviewed_scope": "section_or_formula_only",
+      "note": "T IV 792c15–16 fire and wisdomless death, tenth consequence; shared terminal imagery, different setting."
     },
     {
       "endpoints": [
@@ -16589,7 +16641,10 @@
           "an5.174#10.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md",
+      "reviewed_scope": "section_or_formula_only",
+      "note": "Tibetan Uv 28.29, vuv646: house burned by great fire, foolish one dies and goes to tenth bad destination; resemblance of final clause, not discourse parallel."
     },
     {
       "endpoints": [
@@ -16608,7 +16663,10 @@
           "an5.174#10.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md",
+      "reviewed_scope": "section_or_formula_only",
+      "note": "Sanskrit Uv 28.29: atha vāsyāpy agārāṇi ... bhedāt kāyasya cāprājño daśamāṁ durgatiṁ vrajet; shares death/foolishness/bad-destination ending with AN, not five enmities."
     },
     {
       "endpoints": [
@@ -16627,7 +16685,10 @@
           "an5.174#10.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md",
+      "reviewed_scope": "fragment_section_compared",
+      "note": "UvS 28.29 Naka 393 folio 321-1: incomplete agārāṇi, agnir ddahati [pāvaka]ḥ, kāyasya bhedā duṣprajña, supplied daśamāṁ and gap; only surviving and supplied text compared, no reconstruction of ending."
     },
     {
       "endpoints": [
@@ -16646,7 +16707,10 @@
           "an5.174#9.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md",
+      "reviewed_scope": "section_or_formula_only",
+      "note": "First two lines match AN 5.174:9.5–6; different conclusion, digging up one’s own root here and now."
     },
     {
       "endpoints": [
@@ -16665,7 +16729,10 @@
           "an5.174#9.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md",
+      "reviewed_scope": "section_or_formula_only",
+      "note": "T IV 568c03–04 combines breach of conduct, intoxication and digging up one’s root over successive lives; shares intoxication motif, not AN closing lines."
     },
     {
       "endpoints": [
@@ -20834,7 +20901,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.175_variant-pli-ms.json",
         "sha256": "64055979b9e98e6c6025a82cae5e2e6cc3fb82429f1cf8bff0757c929bb335b2",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
       }
     ],
     "an5.175:1.1": [
@@ -20842,7 +20910,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.175_variant-pli-ms.json",
         "sha256": "0254f8686701f1462b5d3cbc980c115b2ac74375dc32695a004abbed8bc7d2b6",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
       }
     ],
     "an5.175:2.1": [
@@ -20850,7 +20919,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.175_variant-pli-ms.json",
         "sha256": "6c182578ef99a52937ba32a49a9950ea3fe2b64465925fa5fa278058924c5ede",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
       }
     ],
     "an5.176:3.16": [
@@ -20858,7 +20928,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.176_variant-pli-ms.json",
         "sha256": "036113b0102830fe5bfee05ac528ee6aad5adc58a205caf2be56b29526fe16f1",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
       }
     ],
     "an5.176:4.8": [
@@ -20866,7 +20937,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.176_variant-pli-ms.json",
         "sha256": "f844e119998e84970700f8f28a4996717f5dbb73885c8c85fd9e4a535764fb79",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
       }
     ],
     "an5.178:0.3": [
@@ -20874,7 +20946,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.178_variant-pli-ms.json",
         "sha256": "c504775c94937ce3cf77f7825e81b989a5e105b82db57ed0ec00ed2a6cd42821",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
       }
     ],
     "an5.178:1.10": [
@@ -20882,7 +20955,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.178_variant-pli-ms.json",
         "sha256": "ccc39e2dc8e9af96a0800b6d691dc3882a0280a323813a7a2338a7007955776c",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
       }
     ],
     "an5.178:1.11": [
@@ -20890,7 +20964,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.178_variant-pli-ms.json",
         "sha256": "6122b77eeaf4884c1c1ca1d838dcce3c8d4f0610e39ba90ceebf73bc2641e5cc",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
       }
     ],
     "an5.178:1.14": [
@@ -20898,7 +20973,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.178_variant-pli-ms.json",
         "sha256": "3d8b993d0a81e7c1d412064975e777098c5f1e8b8c55737b8bbef769714e0884",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
       }
     ],
     "an5.178:1.3": [
@@ -20906,7 +20982,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.178_variant-pli-ms.json",
         "sha256": "5be5c23fd18ee0c9de27c3b0a7d2d553197b6273469740caadd1a9bfed8e6597",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
       }
     ],
     "an5.178:2.11": [
@@ -20914,7 +20991,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.178_variant-pli-ms.json",
         "sha256": "58dac974d318d89fda44b659a14b93ea5401d0b18288591550170463d1c34b0c",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
       }
     ],
     "an5.178:3.11": [
@@ -20922,7 +21000,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.178_variant-pli-ms.json",
         "sha256": "1690a527c51c2175d224afd7e5fa686254ff200794fb16a84bf028e18a616a46",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
       }
     ],
     "an5.178:4.11": [
@@ -20930,7 +21009,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.178_variant-pli-ms.json",
         "sha256": "b7ff81f8bd8bca4565e7613309372ae79e13ca29309b6dc2aa45afaa46a6f545",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
       }
     ],
     "an5.178:5.11": [
@@ -20938,7 +21018,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.178_variant-pli-ms.json",
         "sha256": "14150fc7f3f0e37a95d29b686759e37e64ff8a48e7f6bba7b7a88e9207e3ba66",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
       }
     ],
     "an5.178:5.12": [
@@ -20946,7 +21027,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.178_variant-pli-ms.json",
         "sha256": "792fa6fdb65f02afd2605cb50a011035a87c473f2bd1eb6dff8f6a33943e05f6",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
       }
     ],
     "an5.178:5.13": [
@@ -20954,7 +21036,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.178_variant-pli-ms.json",
         "sha256": "4ae1ced017c7f89de6503030131d4993bc17f21b199fc28f594ef588972c974e",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
       }
     ],
     "an5.179:1.3": [
@@ -20962,7 +21045,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.179_variant-pli-ms.json",
         "sha256": "059a8ea71420a6d518e74dde9996bacf97657515e3649ed0bbef45c4996f796b",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
       }
     ],
     "an5.179:10.2": [
@@ -20970,7 +21054,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.179_variant-pli-ms.json",
         "sha256": "625598ac28ab4dac1f459d1cca2506f664d2f4e4b9409c8ce331a20fbec09a9c",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
       }
     ],
     "an5.179:11.3": [
@@ -20978,7 +21063,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.179_variant-pli-ms.json",
         "sha256": "d3752455f01ad86d6c7c6de2c38ad7392879656eb92739ee54811cb71222ef8f",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
       }
     ],
     "an5.179:12.2": [
@@ -20986,7 +21072,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.179_variant-pli-ms.json",
         "sha256": "c548d090aae51b4005f0654786f8cf12d51b82648512c0d59fd5aea8cda9449d",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
       }
     ],
     "an5.17:0.3": [
@@ -21004,7 +21091,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.180_variant-pli-ms.json",
         "sha256": "a709fe5233bfec3a4d865766db0f26b7d9b8181a1532f1ab9c65e4e75f77b6c2",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
       }
     ],
     "an5.180:10.1": [
@@ -21012,7 +21100,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.180_variant-pli-ms.json",
         "sha256": "e0886a85aedbd60f4bd0b1d8a0a5caa35f40026b11810fd4a8ac5cf31ae57404",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
       }
     ],
     "an5.180:3.4": [
@@ -21020,7 +21109,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.180_variant-pli-ms.json",
         "sha256": "3b79b5275f483d7dea6bbd9331622849a8ac5dc2ecf8414fe23c0036d47b3e5d",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
       }
     ],
     "an5.180:3.6": [
@@ -21028,7 +21118,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.180_variant-pli-ms.json",
         "sha256": "420695a85978f477b7b2478c17005238203304adff588e0b3a3f132769a1bd24",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
       }
     ],
     "an5.180:4.6": [
@@ -21036,7 +21127,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.180_variant-pli-ms.json",
         "sha256": "a685ba693aba4548a4bc8de09a7286426325b38a43f8f89e28449922961421cf",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
       }
     ],
     "an5.180:5.10": [
@@ -21044,7 +21136,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.180_variant-pli-ms.json",
         "sha256": "bf6039567cb37b0a84c6f68baae0826331f70132d303878e5394c418e1fff347",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
       }
     ],
     "an5.180:9.4": [
@@ -21052,7 +21145,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.180_variant-pli-ms.json",
         "sha256": "fbd314a05914412161d8efbbde43b8a903550d8cb9cb72eb16b16717d41f5014",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
       }
     ],
     "an5.181:0.2": [
@@ -27849,6 +27943,214 @@
       "method": "EBS pinned source/context comparison; directness limited to named scope",
       "assessment": "whole_context_compared",
       "review_source": "_maintainers/anguttara/an5-resentment-correction-and-conditions-20270102.md"
+    },
+    {
+      "seed": "an5.171",
+      "witness": "an5.158",
+      "note": "Same unease/confidence contrast in monastic context but five factors differ: confidence, conduct, learning, energy and discernment.",
+      "source": "https://suttacentral.net/an5.158",
+      "status": "reviewed_reused",
+      "method": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
+    },
+    {
+      "seed": "an5.172",
+      "witness": "sn37.33",
+      "note": "Same five restraints and visārado agāraṁ ajjhāvasati applied explicitly to women.",
+      "source": "https://suttacentral.net/sn37.33",
+      "status": "whole_context_read",
+      "method": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
+    },
+    {
+      "seed": "an5.172",
+      "witness": "sn37.25",
+      "note": "Five powers include appearance, wealth, relatives, children and conduct. Different list, showing domestic confidence is contextual.",
+      "source": "https://suttacentral.net/sn37.25",
+      "status": "whole_context_read",
+      "method": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
+    },
+    {
+      "seed": "an5.173",
+      "witness": "an5.145",
+      "note": "Prior AN review of five restraints and destinations; distinct from entry into stream.",
+      "source": "https://suttacentral.net/an5.145",
+      "status": "reviewed_reused",
+      "method": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
+    },
+    {
+      "seed": "an5.174",
+      "witness": "sn12.41",
+      "note": "3–7 exact five fears/enmities and mental distress; 8–13 adds four stream-entry factors and penetration of conditioned arising/cessation.",
+      "source": "https://suttacentral.net/sn12.41",
+      "status": "section_read",
+      "method": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
+    },
+    {
+      "seed": "an5.174",
+      "witness": "sn12.42",
+      "note": "Abbreviated bhikkhu-addressed counterpart retaining the three criteria. Not separate complete wording reconstructed.",
+      "source": "https://suttacentral.net/sn12.42",
+      "status": "section_read",
+      "method": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
+    },
+    {
+      "seed": "an5.174",
+      "witness": "sn55.28",
+      "note": "2–4 same five, plus four established factors and noble principle; stream-entry recognition distinct from good destination.",
+      "source": "https://suttacentral.net/sn55.28",
+      "status": "section_read",
+      "method": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
+    },
+    {
+      "seed": "an5.174",
+      "witness": "sn55.29",
+      "note": "Received abbreviated bhikkhu-addressed counterpart, context tied to SN 55.28.",
+      "source": "https://suttacentral.net/sn55.29",
+      "status": "section_read",
+      "method": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
+    },
+    {
+      "seed": "an5.174",
+      "witness": "an9.27",
+      "note": "3–5 same fears; 6–10 four factors, no explicit separate noble-principle formula as in AN 10.92.",
+      "source": "https://suttacentral.net/an9.27",
+      "status": "section_read",
+      "method": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
+    },
+    {
+      "seed": "an5.174",
+      "witness": "an9.28",
+      "note": "2–3 same fears, 4–5 four factors, addressed to monks.",
+      "source": "https://suttacentral.net/an9.28",
+      "status": "section_read",
+      "method": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
+    },
+    {
+      "seed": "an5.174",
+      "witness": "an10.92",
+      "note": "3–4 same fears, 5–7 adds four factors and direct discernment of conditionality.",
+      "source": "https://suttacentral.net/an10.92",
+      "status": "section_read",
+      "method": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
+    },
+    {
+      "seed": "an5.174",
+      "witness": "an8.39",
+      "note": "3–7 each restraint is a great gift of safety, non-enmity and non-affliction to countless beings, not only personal confidence.",
+      "source": "https://suttacentral.net/an8.39",
+      "status": "section_read",
+      "method": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
+    },
+    {
+      "seed": "an5.174",
+      "witness": "gdhp201-223#jb211",
+      "note": "Brough 211: bad bodily, verbal and mental kamma, fool goes to hell; related terminal formula, different preceding content.",
+      "source": "https://suttacentral.net/gdhp201-223#jb211",
+      "status": "section_read",
+      "method": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
+    },
+    {
+      "seed": "an5.174",
+      "witness": "iti30",
+      "note": "3–4 regrets for omitted good and performed evil; same last two lines.",
+      "source": "https://suttacentral.net/iti30",
+      "status": "section_read",
+      "method": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
+    },
+    {
+      "seed": "an5.174",
+      "witness": "iti64",
+      "note": "3–4 three kinds misconduct, same last two lines as AN 5.174:10.3–4.",
+      "source": "https://suttacentral.net/iti64",
+      "status": "section_read",
+      "method": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
+    },
+    {
+      "seed": "an5.174",
+      "witness": "t765.65#7.0",
+      "note": "Pinned Chinese Itivuttaka 65:5–7 remorse at death, past evil and absence of merit; related bad destination but distinct verse.",
+      "source": "https://suttacentral.net/t765.65#7.0",
+      "status": "section_read",
+      "method": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
+    },
+    {
+      "seed": "an5.175",
+      "witness": "snp1.7",
+      "note": "24,30 explicitly status is by action not birth; contrast social vocabulary in AN 5.175.",
+      "source": "https://suttacentral.net/snp1.7",
+      "status": "section_read",
+      "method": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
+    },
+    {
+      "seed": "an5.175",
+      "witness": "mn84",
+      "note": "6–7 equal ethical consequences across four classes; not caste exclusion.",
+      "source": "https://suttacentral.net/mn84",
+      "status": "section_read",
+      "method": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
+    },
+    {
+      "seed": "an5.175",
+      "witness": "an4.85",
+      "note": "2–5 favorable/unfavorable destinations independent of advantaged/disadvantaged birth if conduct differs; historical socioeconomic language remains.",
+      "source": "https://suttacentral.net/an4.85",
+      "status": "section_read",
+      "method": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
+    },
+    {
+      "seed": "an5.175",
+      "witness": "mn56",
+      "note": "17.1–11 Buddha explicitly encourages continued alms for former Nigaṇṭha recipients; 18.1–8 gradual talk and Dhamma-eye. Counterevidence to blanket prohibition of generosity outside Buddhist community.",
+      "source": "https://suttacentral.net/mn56",
+      "status": "section_read",
+      "method": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
+    },
+    {
+      "seed": "an5.175",
+      "witness": "an8.25",
+      "note": "1–2 refuge defines upāsaka; five restraints define ethical upāsaka, so AN 5.175 is evaluative rather than sole membership definition.",
+      "source": "https://suttacentral.net/an8.25",
+      "status": "section_read",
+      "method": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
+    },
+    {
+      "seed": "an5.175",
+      "witness": "an6.63",
+      "note": "33–37 intention as kamma, conditions, consequences and cessation; AN 5.175 confidence in action not omen.",
+      "source": "https://suttacentral.net/an6.63",
+      "status": "section_read",
+      "method": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
+    },
+    {
+      "seed": "an5.179",
+      "witness": "ma128",
+      "note": "Whole Chinese reread, 616c–617a explicit recollection, removal of evil desire and distress, gladness; verse 不樂他人妻 corroborates negative nārame apparatus at AN 5.179:10.2, not positive received ārame.",
+      "source": "https://suttacentral.net/ma128",
+      "status": "reviewed_reused",
+      "method": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
+    },
+    {
+      "seed": "an5.180",
+      "witness": "an8.25",
+      "note": "3–4 distinguishes self-benefit from both self and others through encouragement including conduct and practice.",
+      "source": "https://suttacentral.net/an8.25",
+      "status": "section_read",
+      "method": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
+    },
+    {
+      "seed": "an5.180",
+      "witness": "an4.99",
+      "note": "2–5 distinguishes personal observance and encouragement of others; complements Gavesī’s example.",
+      "source": "https://suttacentral.net/an4.99",
+      "status": "section_read",
+      "method": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
+    },
+    {
+      "seed": "an5.180",
+      "witness": "an8.43",
+      "note": "1–2,7–8 celibacy and meal-time restraint within eightfold uposatha for a day/night, not universal five-precept requirements.",
+      "source": "https://suttacentral.net/an8.43",
+      "status": "section_read",
+      "method": "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
     }
   ],
   "prior_citation_leads": {
@@ -29200,7 +29502,8 @@
     "AN 5.131–140: 56 indexed groups (50 newly adjudicated, 2 earlier source records retained, 4 later-carrier mentions; two Niddesa loci read and two KV mentions not materialized). Nine matching legacy groups. Abbreviated training anchors reviewed as received, not expanded quotations. EĀ² 26 and Mahāsaṅghika PC69 read; AN3.14 discovered as near whole Pāli counterpart outside direct index. SF253 Wal 5.17 editorially supplied; no independent Sanskrit attestation there. Indirect T1536.8 and SHT-sutta62 locus-specific comparisons, further independent Indic/Tibetan discovery remain open; KV mentions not used doctrinally.",
     "AN 5.141–150: three indexed full/sectional groups adjudicated; three indexed later-carrier mentions not materialized (two distinct loci). Three matching legacy groups. EĀ² 16 read at T II 878b03–26; SĀ 282, DĀ 18, T 18, SĀ 743 directly compared in related MN 152/DN 28/SN 46.54 contexts. No claimed new direct Indic/Tibetan/Gāndhārī witness; unindexed multilingual discovery and full edition collation remain open. Puggalapaññatti and Kathāvatthu excluded as doctrinal grounds. Eighteen variants verified.",
     "AN 5.151–160: two indexed groups adjudicated including EĀ² 17 (T II 878b27–c13) and AN 4.160 section, two legacy mirrors; eleven variants checked. No new direct Sanskrit, Tibetan or Gāndhārī witness established. Lexical retrieval identified matching capacity formula in AN 6.86–88; complete context remains to be compared in further AN 6 research. Unindexed multilingual discovery and independent edition collation remain open.",
-    "AN 5.161–170: 20 previously open indexed groups adjudicated; seven already reviewed groups reread or retained with provenance, twelve legacy clusters covered at seed-relevant scope. Nine MĀ and three SĀ exact Chinese documents read and catalogue SHA-256 verified. 22 variant strings verified. AN 6.86–88 full contexts now read as cross-family follow-up. No new direct Sanskrit, Tibetan or Gāndhārī witness established. Unindexed multilingual discovery and independent edition collation remain open."
+    "AN 5.161–170: 20 previously open indexed groups adjudicated; seven already reviewed groups reread or retained with provenance, twelve legacy clusters covered at seed-relevant scope. Nine MĀ and three SĀ exact Chinese documents read and catalogue SHA-256 verified. 22 variant strings verified. AN 6.86–88 full contexts now read as cross-family follow-up. No new direct Sanskrit, Tibetan or Gāndhārī witness established. Unindexed multilingual discovery and independent edition collation remain open.",
+    "AN 5.171–180: seven new received units plus three retained prior reviews, all ten originals and 27 variant strings checked; twelve open indexed groups adjudicated including one later analytical carrier, two mentions read and two previous full comparisons retained. Eight legacy clusters covered at seed-relevant scope including Gāndhārī verse Brough 211, Sanskrit Uv 28.29 and fragmentary UvS 28.29, Tibetan Uv 28.29, Chinese verses. No new whole-discourse multilingual witness established; fragment lacunae not reconstructed. T 1537 exact locus available, later carrier. Independent edition collation and wider unindexed multilingual discovery open."
   ],
   "pilot_review": "_maintainers/anguttara/an5-pilot-20261230.md",
   "batch_reviews": [
@@ -29219,6 +29522,7 @@
     "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
     "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md",
     "_maintainers/anguttara/an5-hearing-and-preserving-dhamma-20270102.md",
-    "_maintainers/anguttara/an5-resentment-correction-and-conditions-20270102.md"
+    "_maintainers/anguttara/an5-resentment-correction-and-conditions-20270102.md",
+    "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
   ]
 }
