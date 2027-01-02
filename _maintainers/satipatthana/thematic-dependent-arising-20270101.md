@@ -127,3 +127,7 @@ SN22.101/SĀ263 connect knowledge of aggregate arising/disappearance with cultiv
 
 ### #90 cross-study checkpoint 28
 DN16:2.25–26 and SN47.9 define own/Dhamma refuge via the four establishments; the separate DN16:3.50 enumeration does not collapse all groups into satipaṭṭhāna. T6 T I181a–c explicitly relates mindfulness to four establishments and wisdom to four truths; T5–7 differ in local organization. No exclusive definition of all satipaṭṭhāna as twelve-link contemplation follows. See IP-102.
+
+
+### #90 cross-study checkpoint 29
+T6 T I187c09–19 directly distinguishes right view (truths and ordinary kamma), right mindfulness (four fields and impermanence, suffering, not-self and impurity), and right collectedness (four dhyānas). T5 T I163b11–24 has explicit arising/cessation in a separate narrative about lay deaths; T7 195b22–25 names ignorance and craving together as suffering's roots. Strong functional integration, not proof of an exclusive twelve-link definition for satipaṭṭhāna. IP-105.

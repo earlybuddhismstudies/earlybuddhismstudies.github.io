@@ -2,7 +2,7 @@
   "schema_version": 1,
   "study": "one-path-many-perspectives",
   "issue": 90,
-  "scope": "Incremental endpoint disposition audit for twenty-three explicitly bounded families or related-target subfamilies; not all project families. Exact frozen keys, both directions, body and sectional relations included; duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation.",
+  "scope": "Incremental endpoint disposition audit for twenty-six explicitly bounded families or related-target subfamilies; not all project families. Exact frozen keys, both directions, body and sectional relations included; duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation.",
   "parallel_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
   "primary_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
   "status_vocabulary": {
@@ -2491,19 +2491,506 @@
           "scope": "Exact Wille2006 printed page identified; image not adequately read; inspect original"
         }
       ]
+    },
+    {
+      "seeds": [
+        "dn16 (selected non-decline, truths, training, standards, Subhadra loci)"
+      ],
+      "notes": "Matching directed exact records for 1.1–10,1.31,2.3,4.1–11,4.3,4.5–12,5.27 shown in frozen index; contextual recensional passages additionally recorded. Distinct from body subfamily; not all 309 records. Some continued pending sections.",
+      "endpoints": [
+        {
+          "id": "dn16:1.1–10; 2.2–3; 4.2–11; 5.27",
+          "relationship": "seed",
+          "status": "bounded",
+          "scope": "Received original target clauses; other sectional spokes remain open",
+          "evidence": "IP-105"
+        },
+        {
+          "id": "an7.22–27",
+          "relationship": "resembling / full section AN7.27",
+          "status": "reviewed",
+          "scope": "Six whole received originals; public/monastic non-decline, seven faith etc, seven factors, seven perceptions; not same list",
+          "evidence": "IP-105"
+        },
+        {
+          "id": "sn56.21",
+          "relationship": "full section",
+          "status": "reviewed",
+          "scope": "Complete Pāli: four truths and identical concluding verse",
+          "evidence": "IP-105"
+        },
+        {
+          "id": "an4.1",
+          "relationship": "full section",
+          "status": "reviewed",
+          "scope": "Complete Pāli: four noble qualities and identical concluding verse",
+          "evidence": "IP-105"
+        },
+        {
+          "id": "an7.66#15.1–#16.1",
+          "relationship": "full section",
+          "status": "bounded",
+          "scope": "Identical verse on conduct, collection, wisdom, release; not whole discourse",
+          "evidence": "IP-105"
+        },
+        {
+          "id": "pli-tv-kd6#29.2.2–#29.2.6",
+          "relationship": "full section",
+          "status": "bounded",
+          "scope": "Original 29.2.1–9 parallels truth formula and verse; same Pāli transmission",
+          "evidence": "IP-105"
+        },
+        {
+          "id": "pli-tv-kd6#28.11.1–#28.11.9 / ud8.6#22.1–#24.1",
+          "relationship": "full sections",
+          "status": "bounded",
+          "scope": "Direct original Pāli verses on generosity to virtuous renunciants, deities; separate topic",
+          "evidence": "IP-105"
+        },
+        {
+          "id": "an4.180",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "scope": "Complete original four authorities, no uncritical acceptance/rejection; compare sutta and vinaya",
+          "evidence": "IP-105"
+        },
+        {
+          "id": "ea28.5",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "scope": "Complete original T II652b14–653a17; standards include Sūtra/Vinaya/Abhidharma/precepts and meaning/wording, four directions; later textual category not doctrinal authority",
+          "evidence": "IP-105"
+        },
+        {
+          "id": "da2#t0017b29–#t0018a23",
+          "relationship": "resembling",
+          "status": "bounded",
+          "scope": "Direct T I17c27–18a09 includes checking against sūtra, vinaya, Dharma; 13a02–08 four noble qualities at Koṭigāma; 25a26–b02 four fruits, eightfold way",
+          "evidence": "IP-105"
+        },
+        {
+          "id": "sf245#wal24.1–24.52",
+          "relationship": "resembling",
+          "status": "bounded",
+          "scope": "Direct Wal24.1–15 partially preserved, sūtrāntapratisaraṇa vs person, dharmatā; Wal24.16–52 not newly reviewed",
+          "evidence": "IP-105"
+        },
+        {
+          "id": "pli-tv-kd6#40.1.1–#40.3.7",
+          "relationship": "resembling",
+          "status": "bounded",
+          "scope": "Direct Vinaya original four standards for permitted/prohibited items, not same as discourse verification",
+          "evidence": "IP-105"
+        },
+        {
+          "id": "sf245#wal40.29–#wal40.30",
+          "relationship": "full section",
+          "status": "bounded",
+          "scope": "Direct Wal40.29–35 marked supplements; 40.30 preserved śīlaṃ samā and ending; 40.31–32 eightfold way and four fruits partially preserved; 40.33 list extensively supplied",
+          "evidence": "IP-105"
+        },
+        {
+          "id": "sf245 Wal3.3–9",
+          "relationship": "contextual recension passage",
+          "status": "bounded",
+          "scope": "3.3 fully supplied, 3.4 almost wholly, 3.5–6 partial actual words including truths and end of becoming; 3.8–9 unmarked verse fragments",
+          "evidence": "IP-105"
+        },
+        {
+          "id": "da2#t0025b04–#t0025b06",
+          "relationship": "full section",
+          "status": "bounded",
+          "scope": "Contextual prose T I25a26–b02 directly read; exact verse pending",
+          "evidence": "IP-105"
+        },
+        {
+          "id": "avs40#vns40.1–#vns40.2",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Prior owner narrative reviewed, exact verse not read here; legacy path attempt 404",
+          "evidence": "IP-105"
+        },
+        {
+          "id": "t5 contextual loci",
+          "relationship": "recension target passages",
+          "status": "bounded",
+          "scope": "T I162b01–19 four pains birth/ageing/illness/death + eight counsels, 163b11–24 twelve-link arising and cessation; 171c–172a22 eight faults/precepts, not simply eightfold list",
+          "evidence": "IP-105"
+        },
+        {
+          "id": "t6 contextual loci",
+          "relationship": "recension target passages",
+          "status": "bounded",
+          "scope": "T I177b07–c02 four truths (five grasping aggregates) and distinct eight practical duties; 187b25–c19 explicitly wrong/right eightfold way, right view includes kamma and truths, mindfulness four fields and contemplation, collection four dhyānas; seventh factor written 正志.",
+          "evidence": "IP-105"
+        },
+        {
+          "id": "t7 contextual loci",
+          "relationship": "recension target passages",
+          "status": "bounded",
+          "scope": "T I195b07–c04 four qualities, four truths, ignorance AND craving as causes of eight sufferings, nonstandard order of eight path factors; 204a03–b04 Subhadra path and truths",
+          "evidence": "IP-105"
+        },
+        {
+          "id": "ne37#368.1–#369.1 / kv1.5#25.1–#26.1 / kv20.5#10.1 / mil5.1.7#1.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "scope": "Later reception, passages not freshly reviewed",
+          "evidence": "IP-105"
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "mn70"
+      ],
+      "notes": "12 directed exact index records: one body parallel, two formula overlaps, three later mentions. Reuse IP-36–38 original review.",
+      "endpoints": [
+        {
+          "id": "mn70",
+          "relationship": "seed",
+          "status": "reviewed",
+          "scope": "Owner direct whole received Pāli, variants on trainees retained",
+          "evidence": "IP-36–38"
+        },
+        {
+          "id": "ma195",
+          "relationship": "full",
+          "status": "reviewed",
+          "scope": "Owner whole T I749c01–752c04",
+          "evidence": "IP-36–38"
+        },
+        {
+          "id": "an2.5",
+          "relationship": "full section",
+          "status": "reviewed",
+          "scope": "Owner complete original, shared resolve formula",
+          "evidence": "IP-38"
+        },
+        {
+          "id": "sn12.22",
+          "relationship": "full section",
+          "status": "reviewed",
+          "scope": "Owner complete original, aggregate arising/disappearance, conditional arising, resolve formula",
+          "evidence": "IP-38"
+        },
+        {
+          "id": "cnd23#306.1 / mnd16#134.1 / mnd3#17.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "scope": "Later textual citations, no independent early parallel",
+          "evidence": "IP-106"
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "mn107"
+      ],
+      "notes": "90 directed exact records (37 formula pairs, two body pairs and six later mention pairs); exact first segment of each 37 read in frozen corpus, remainder of individual formula passage pending unless earlier owner review already verified. Received abbreviations cannot be expanded on assumed equivalence.",
+      "endpoints": [
+        {
+          "id": "mn107",
+          "relationship": "seed",
+          "status": "reviewed",
+          "scope": "Owner whole received body",
+          "evidence": "IP-22"
+        },
+        {
+          "id": "ma144",
+          "relationship": "full",
+          "status": "reviewed",
+          "scope": "Owner whole Chinese, four fields after conduct and repeated later",
+          "evidence": "IP-22"
+        },
+        {
+          "id": "t70",
+          "relationship": "full",
+          "status": "reviewed",
+          "scope": "Owner comparative complete T I875a–876b, four fields before sense restraint",
+          "evidence": "Earlier targeted CBETA review"
+        },
+        {
+          "id": "an10.99#20.1",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "an11.17#6.1",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "an3.16#2.1",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "an4.14#1.1",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "an4.165#4.1",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "an4.198#11.1",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "an4.37#3.1",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "an5.140#11.1",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "an5.76#18.1",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "dn10#2.2.1",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "dn11#9-66.1",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "dn12#20-55.1",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "dn13#40-75.1",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "dn2#64.1",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "dn3#2.2.1",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "dn4#22.10",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "dn5#27.4",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "dn6#16.1",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "dn7#1.7",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "dn8#19.5",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "dn9#7.6",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "mn101#34.1",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "mn112#15.1",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "mn125#16.1",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "mn27#15.1",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "mn33#20.1",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "mn38#35.1",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "mn39#8.1",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "mn51#16.1",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "mn53#8.1",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "mn60#39.1",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "mn76#35-42.1",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "mn79#28.4",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "mn94#18.1",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "sn35.120#3.1",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "sn35.127#4.1",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "sn35.240#2.1",
+          "relationship": "full section",
+          "status": "pending",
+          "scope": "Exact first segment directly checked in frozen Pāli; complete local formula scope still to verify against MN107; not separate full recension",
+          "evidence": "IP-106"
+        },
+        {
+          "id": "cnd9#31.1 / mnd2#34.1 / mnd14#100.1 / mnd14#103.1 / kv10.3#6.1 / kv18.9#4.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "scope": "Later mentions, no passage reading claimed",
+          "evidence": "IP-106"
+        }
+      ]
     }
   ],
   "counts": {
-    "families": 23,
+    "families": 26,
     "endpoint_dispositions_including_seed_groups_aliases_and_exclusions": {
-      "reviewed": 116,
-      "bounded": 120,
+      "reviewed": 128,
+      "bounded": 133,
       "unavailable": 15,
-      "excluded": 38,
-      "pending": 35
+      "excluded": 41,
+      "pending": 73
     }
   },
   "next_scope": [
+    "MN107 37 sectional sense-restraint formula overlaps: exact first segments checked, complete local scope pending; DN16 AvS40 exact verse and remaining sectional spokes; earliest source owner updated.",
     "DN16 remaining sectional edges beyond illness; SHT-sutta5 constituent editions, SF289 BLSF I pp78,94,104,132,137; exact SF268 and SF285 editions, SF54 and SF272 larger editions.",
     "SHT690b exact Tripāṭhī pp75,96–97 and other accessible physical plates/edition apparatus (bounded group disposition is not full collation); Eimer critical Tibetan edition exact pp260–301 not yet obtained",
     "Remaining path-group and gradual-training families, including SN45.8/related exact targets, DN16 seven-group locus and recension-specific Sanskrit/Tibetan/Chinese inventory, MN107/MN70 and related source registers.",
