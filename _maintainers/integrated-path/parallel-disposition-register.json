@@ -1,0 +1,510 @@
+{
+  "schema_version": 1,
+  "study": "one-path-many-perspectives",
+  "issue": 90,
+  "scope": "Incremental endpoint disposition audit for six explicitly bounded families; not all project families. Exact frozen keys, both directions, body and sectional relations included; duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation.",
+  "parallel_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+  "primary_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+  "status_vocabulary": {
+    "reviewed": "Direct relevant original text read or reused documented original review; scope in notes and evidence",
+    "bounded": "Particular relevant section, fragment or owner record read; not whole carrier",
+    "unavailable": "Known exact source inaccessible; no collation claim",
+    "excluded": "Later mention, not independent early discourse witness"
+  },
+  "families": [
+    {
+      "seeds": [
+        "sn56.11",
+        "sn56.12"
+      ],
+      "notes": "Exact keys 46 and 26 directed rows, respectively. D337 aliases reconciled. The first-teaching T1450 precise owner-locus remains a follow-up despite prior bounded review.",
+      "endpoints": [
+        {
+          "id": "sn56.11 / sn56.12",
+          "relationship": "seed / resembling",
+          "status": "reviewed",
+          "evidence": "IP-27–28, IP-74",
+          "scope": "Pāli distinct definitions and task formulations"
+        },
+        {
+          "id": "arv6",
+          "relationship": "full section",
+          "status": "bounded",
+          "evidence": "IP-75",
+          "scope": "definitions only"
+        },
+        {
+          "id": "d31",
+          "relationship": "full / resembling",
+          "status": "reviewed",
+          "evidence": "IP-79",
+          "scope": "complete Tibetan received text, not earlier excerpt alone"
+        },
+        {
+          "id": "d337 / d337#sa275a6-#sa277a4",
+          "relationship": "resembling / full",
+          "status": "reviewed",
+          "evidence": "IP-79",
+          "scope": "one Tibetan text; complete received unit"
+        },
+        {
+          "id": "lal26",
+          "relationship": "full / resembling",
+          "status": "bounded",
+          "evidence": "IP-79",
+          "scope": "SC54–55 prose; SC58–66 verses as contextual later carrier, no age inference"
+        },
+        {
+          "id": "lzh-dg-kd1#t0788a06-#t0788c08",
+          "relationship": "full / resembling",
+          "status": "bounded",
+          "evidence": "IP-74",
+          "scope": "788a06–789b04 including aggregate sequel"
+        },
+        {
+          "id": "lzh-mi-kd1#t0104b23",
+          "relationship": "full / resembling",
+          "status": "bounded",
+          "evidence": "IP-74",
+          "scope": "104b23–c24"
+        },
+        {
+          "id": "pli-tv-kd1#6.17.1-#6.31.4",
+          "relationship": "full / resembling",
+          "status": "bounded",
+          "evidence": "IP-74",
+          "scope": "6.17–31"
+        },
+        {
+          "id": "san-mu-kd17#sc186-#sc194",
+          "relationship": "full / resembling",
+          "status": "bounded",
+          "evidence": "IP-74",
+          "scope": "SC186–194"
+        },
+        {
+          "id": "t109",
+          "relationship": "full / resembling",
+          "status": "reviewed",
+          "evidence": "map four-truth entry; IP-28",
+          "scope": "T II503b05–c23"
+        },
+        {
+          "id": "t1450.6",
+          "relationship": "full / resembling",
+          "status": "bounded",
+          "evidence": "map source-context audit; IP-76",
+          "scope": "Previously reviewed bounded locus; precise location to reconcile with Vinaya owner, no independent full review"
+        },
+        {
+          "id": "ea19.2",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "evidence": "IP-78",
+          "scope": "T II593b24–c12"
+        },
+        {
+          "id": "lzh-sarv-kd18#t0448b19",
+          "relationship": "resembling / full",
+          "status": "bounded",
+          "evidence": "IP-75",
+          "scope": "448b19–449a07"
+        },
+        {
+          "id": "ma204",
+          "relationship": "resembling",
+          "status": "bounded",
+          "evidence": "IP-75",
+          "scope": "777c26–778c06"
+        },
+        {
+          "id": "sa379",
+          "relationship": "resembling / full",
+          "status": "reviewed",
+          "evidence": "IP-28",
+          "scope": "T II103c14–104a29"
+        },
+        {
+          "id": "san-lo-mvu95",
+          "relationship": "resembling",
+          "status": "bounded",
+          "evidence": "IP-75",
+          "scope": "SC1–9"
+        },
+        {
+          "id": "sf260",
+          "relationship": "resembling",
+          "status": "unavailable",
+          "evidence": "IP-54, IP-76",
+          "scope": "CPS II pp144–158 exact pages not obtained; public front matter only"
+        },
+        {
+          "id": "t110",
+          "relationship": "resembling / full",
+          "status": "reviewed",
+          "evidence": "IP-28",
+          "scope": "T II504a07–b22"
+        },
+        {
+          "id": "kv20.6#2.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-76",
+          "scope": "later mention, not independent EBT witness"
+        },
+        {
+          "id": "ne14#16.1-#20.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-76",
+          "scope": "later mention, not independent EBT witness"
+        },
+        {
+          "id": "ne4#31.1-#33.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-76",
+          "scope": "later mention, not independent EBT witness"
+        },
+        {
+          "id": "ps2.6#1.1-#15.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-76",
+          "scope": "later mention, not independent EBT witness"
+        },
+        {
+          "id": "ps2.7",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-76",
+          "scope": "later mention, not independent EBT witness"
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "sn35.28",
+        "sn22.61"
+      ],
+      "notes": "10 directed rows per key; no extra witness inferred from identical reciprocal links.",
+      "endpoints": [
+        {
+          "id": "sn35.28 / sn22.61",
+          "relationship": "seed / full",
+          "status": "reviewed",
+          "evidence": "IP-25, IP-77",
+          "scope": "whole received Pāli"
+        },
+        {
+          "id": "pli-tv-kd1#21.2.2",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-77, IP-80",
+          "scope": "21.1–4 including exit sequence"
+        },
+        {
+          "id": "sa197",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-77",
+          "scope": "T II50b15–c06"
+        },
+        {
+          "id": "sf270",
+          "relationship": "resembling",
+          "status": "unavailable",
+          "evidence": "IP-54, IP-76",
+          "scope": "CPS III p322 not obtained"
+        },
+        {
+          "id": "kv2.8#3.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-77",
+          "scope": "later mention"
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "sn22.57"
+      ],
+      "notes": "8 directed rows; EĀ-2 1 and 3 treated as dislocated received components.",
+      "endpoints": [
+        {
+          "id": "sn22.57",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-11",
+          "scope": "Pāli original"
+        },
+        {
+          "id": "sa42",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-11",
+          "scope": "T II10a04–10c18"
+        },
+        {
+          "id": "sa-3.27",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "round 03 addendum",
+          "scope": "T101 498c19–499c01"
+        },
+        {
+          "id": "ea-2.1 / ea-2.1#t0875b04-#t0875c16",
+          "relationship": "resembling",
+          "status": "bounded",
+          "evidence": "round 03 addendum",
+          "scope": "first portion through partial perception with intrusive text"
+        },
+        {
+          "id": "ea-2.3 / ea-2.3#t0876b01-#t0876c07",
+          "relationship": "resembling",
+          "status": "bounded",
+          "evidence": "round 03 addendum",
+          "scope": "continues displaced aggregate analysis; same underlying discourse, not independent full text"
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "sn22.59"
+      ],
+      "notes": "16 directed rows; no conflation of difficult control polarity in SĀ with Pāli.",
+      "endpoints": [
+        {
+          "id": "sn22.59",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-12",
+          "scope": "Pāli full received"
+        },
+        {
+          "id": "lzh-dg-kd1#t0789a12",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-74, IP-80",
+          "scope": "T1428 789a12–b04"
+        },
+        {
+          "id": "lzh-mi-kd1#t0105a15",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-80",
+          "scope": "T1421 105a15–25"
+        },
+        {
+          "id": "pli-tv-kd1#6.38.2-#6.41.1",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-80",
+          "scope": "whole episode 6.38–47"
+        },
+        {
+          "id": "sa34",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-12, IP-80",
+          "scope": "T II7c13–8a04, difficult control wording"
+        },
+        {
+          "id": "t102",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-80",
+          "scope": "T II499c08–27"
+        },
+        {
+          "id": "sa33",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "evidence": "IP-80",
+          "scope": "T II7b22–c12"
+        },
+        {
+          "id": "san-lo-mvu95",
+          "relationship": "resembling",
+          "status": "bounded",
+          "evidence": "IP-75",
+          "scope": "SC6–9, different release narrative"
+        },
+        {
+          "id": "cnd19#37.1-#41.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-80",
+          "scope": "later mention"
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "mn148"
+      ],
+      "notes": "28 directed rows; relation grade retained even when meaningful scope is narrower.",
+      "endpoints": [
+        {
+          "id": "mn148",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-14, #82",
+          "scope": "whole primary text"
+        },
+        {
+          "id": "arv4",
+          "relationship": "resembling",
+          "status": "bounded",
+          "evidence": "IP-80",
+          "scope": "whole definitions section, only twelve bases"
+        },
+        {
+          "id": "mn18#16.1-#18.1",
+          "relationship": "resembling",
+          "status": "bounded",
+          "evidence": "map direct MN18 review, #82",
+          "scope": "conditional sensory proliferation passage"
+        },
+        {
+          "id": "mn38#8.1-#8.8",
+          "relationship": "resembling",
+          "status": "bounded",
+          "evidence": "IP-33–35, IP-49",
+          "scope": "condition-specific consciousness"
+        },
+        {
+          "id": "sa323-327",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "evidence": "map direct original review; #82",
+          "scope": "grouped related discourses, not complete MN148"
+        },
+        {
+          "id": "sa330",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "evidence": "map direct original review; #82",
+          "scope": "related sensory examination"
+        },
+        {
+          "id": "sf18",
+          "relationship": "resembling",
+          "status": "bounded",
+          "evidence": "IP-14",
+          "scope": "legible Sanskrit fragment"
+        },
+        {
+          "id": "sn12.44#2.1-#3.1",
+          "relationship": "resembling",
+          "status": "bounded",
+          "evidence": "#82",
+          "scope": "sensory conditional formula"
+        },
+        {
+          "id": "sa304",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-14, #82",
+          "scope": "received entire Chinese"
+        },
+        {
+          "id": "sht-sutta71",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-48",
+          "scope": "SHT VI1226 fr24R/25 printed; no photo"
+        },
+        {
+          "id": "sn35.60",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "#82",
+          "scope": "received whole Pāli, abbreviated and shorter"
+        },
+        {
+          "id": "up3.059",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "#82",
+          "scope": "D4094 ju159a4–161a6 direct Tibetan quotation"
+        },
+        {
+          "id": "kv6.7#3.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-81",
+          "scope": "later mention"
+        },
+        {
+          "id": "mnd11#86.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-81",
+          "scope": "later mention"
+        },
+        {
+          "id": "ne4#1.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-81",
+          "scope": "later mention"
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "sn47.42",
+        "sn47.40"
+      ],
+      "notes": "2 directed rows for SN47.42; no exact SN47.40 key; Tibetan explicitly kept beyond frozen index.",
+      "endpoints": [
+        {
+          "id": "sn47.42",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-05, #82",
+          "scope": "Pāli"
+        },
+        {
+          "id": "sa609",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-05, #82",
+          "scope": "T II171a27–b13"
+        },
+        {
+          "id": "sn47.40",
+          "relationship": "seed; no exact key",
+          "status": "reviewed",
+          "evidence": "IP-57",
+          "scope": "Pāli whole"
+        },
+        {
+          "id": "D4094 nyu15a6–15b6",
+          "relationship": "additional unindexed owner witness",
+          "status": "bounded",
+          "evidence": "IP-05, #82",
+          "scope": "direct Tibetan quotient passage"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "families": 6,
+    "endpoint_dispositions_including_seed_groups_aliases_and_exclusions": {
+      "reviewed": 24,
+      "bounded": 25,
+      "unavailable": 2,
+      "excluded": 10
+    }
+  },
+  "next_scope": [
+    "MN10/DN22 and related formula sections",
+    "MN9/MN117/MN44",
+    "MN118/SN54",
+    "SN12.65 extended fragment family",
+    "remaining path-group and gradual-training families; reconcile project owner registers"
+  ]
+}
