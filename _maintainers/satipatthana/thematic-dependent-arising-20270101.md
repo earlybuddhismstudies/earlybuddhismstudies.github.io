@@ -187,3 +187,7 @@ IP-141 owner D318 sa192b1–193a6/T97 921b13–c14/T98 924b1–27 and bounded Sa
 
 ### #90 cross-study checkpoint 48
 IP-142 four further BLSF III.1 fragments bounded via indexed edition transcription; no additional complete satipaṭṭhāna list or definition, no new grade. Adjacent Daśottara/Saṅgītisūtra portions not AvDh; further exact edition access open.
+
+
+### #90 cross-study checkpoint 49
+IP-143 TT VIII G U6862a leaf C Vc p161 direct printed visual inspection: partial Sanskrit term for mindfulness establishments; full §38.20 four/cultivation wording not extant on fragment. Other bilingual leaves preserve ethical reflection and effort obstacles; not an exclusive definition or a full conditional chain. IP-144 other catalogue access gaps.
