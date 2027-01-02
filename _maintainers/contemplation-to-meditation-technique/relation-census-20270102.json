@@ -1,0 +1,7367 @@
+{
+  "schema": "ebs.thematic.relation-census.v1",
+  "theme": "From Contemplation to Meditation Technique",
+  "base_revision": "385c017e64a82c6b61cf608604d2251a17b691f1",
+  "relationship_source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/relationship/parallels.json",
+  "method": "Extract directly identifiable Pāli sutta and Vinaya IDs from the 564 registered URLs in the draft; include exact relation tokens (strip related ~ prefix and section anchor) in legacy source array. Excludes undetected range keys, Chinese-only starting points, sources absent from legacy file and non-EBT starting points. Zero-based row indices refer to original pinned array. A group may include several kinds of relations; 'mentions' not a parallel. Presence in register does not qualify as reviewed.",
+  "root_count": 176,
+  "roots": [
+    "an2.11",
+    "an2.12",
+    "an2.13",
+    "an3.39",
+    "an3.47",
+    "an3.70",
+    "an3.101",
+    "an4.6",
+    "an4.11",
+    "an4.12",
+    "an4.14",
+    "an4.41",
+    "an4.94",
+    "an4.160",
+    "an4.163",
+    "an4.169",
+    "an4.170",
+    "an4.191",
+    "an4.236",
+    "an4.237",
+    "an5.26",
+    "an5.27",
+    "an5.57",
+    "an5.69",
+    "an5.70",
+    "an5.73",
+    "an5.74",
+    "an5.79",
+    "an5.154",
+    "an5.155",
+    "an5.156",
+    "an5.161",
+    "an5.162",
+    "an6.10",
+    "an6.26",
+    "an6.29",
+    "an6.43",
+    "an6.46",
+    "an6.109",
+    "an6.110",
+    "an6.111",
+    "an7.48",
+    "an7.49",
+    "an7.83",
+    "an8.53",
+    "an8.65",
+    "an8.71",
+    "an9.1",
+    "an9.4",
+    "an9.34",
+    "an9.36",
+    "an9.41",
+    "an9.42",
+    "an10.2",
+    "an10.20",
+    "an10.24",
+    "an10.25",
+    "an10.26",
+    "an10.29",
+    "an10.56",
+    "an10.60",
+    "an10.61",
+    "an11.12",
+    "dn16",
+    "dn22",
+    "dn33",
+    "dn34",
+    "iti94",
+    "iti110",
+    "iti111",
+    "mn2",
+    "mn7",
+    "mn10",
+    "mn19",
+    "mn20",
+    "mn22",
+    "mn28",
+    "mn43",
+    "mn44",
+    "mn50",
+    "mn62",
+    "mn66",
+    "mn70",
+    "mn77",
+    "mn78",
+    "mn95",
+    "mn107",
+    "mn117",
+    "mn118",
+    "mn119",
+    "mn121",
+    "mn125",
+    "mn128",
+    "mn133",
+    "mn134",
+    "mn138",
+    "mn141",
+    "mn148",
+    "mn149",
+    "mn151",
+    "mn152",
+    "sn1.23",
+    "sn9.10",
+    "sn12.10",
+    "sn12.16",
+    "sn12.37",
+    "sn12.52",
+    "sn12.53",
+    "sn12.54",
+    "sn12.61",
+    "sn12.62",
+    "sn12.63",
+    "sn12.65",
+    "sn16.13",
+    "sn20.7",
+    "sn22.5",
+    "sn22.7",
+    "sn22.39",
+    "sn22.40",
+    "sn22.41",
+    "sn22.42",
+    "sn22.47",
+    "sn22.59",
+    "sn22.81",
+    "sn22.102",
+    "sn22.115",
+    "sn22.116",
+    "sn22.122",
+    "sn35.94",
+    "sn35.96",
+    "sn35.97",
+    "sn35.98",
+    "sn35.132",
+    "sn35.146",
+    "sn35.154",
+    "sn35.155",
+    "sn35.156",
+    "sn35.243",
+    "sn35.244",
+    "sn35.245",
+    "sn35.247",
+    "sn36.7",
+    "sn36.8",
+    "sn36.21",
+    "sn43.1",
+    "sn43.2",
+    "sn43.12",
+    "sn45.1",
+    "sn45.8",
+    "sn45.21",
+    "sn46.3",
+    "sn46.6",
+    "sn46.38",
+    "sn46.42",
+    "sn46.51",
+    "sn46.52",
+    "sn47.2",
+    "sn47.4",
+    "sn47.5",
+    "sn47.10",
+    "sn47.20",
+    "sn47.35",
+    "sn47.40",
+    "sn47.42",
+    "sn48.10",
+    "sn48.50",
+    "sn51.13",
+    "sn51.20",
+    "sn54.10",
+    "sn54.13",
+    "sn55.5",
+    "sn55.40",
+    "sn56.11",
+    "sn56.30",
+    "sn56.32",
+    "snp3.12"
+  ],
+  "relationship_row_count": 535,
+  "counts": {
+    "parallels": 432,
+    "mentions": 103
+  },
+  "rows": [
+    {
+      "index": 30,
+      "parallels": [
+        "sag#sag14.2",
+        "an10.26#2.1",
+        "sn4.25#14.1"
+      ],
+      "matched_root_ids": [
+        "an10.26"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 50,
+      "parallels": [
+        "uv26#uv26.30",
+        "t212.27#vgns27.30",
+        "t213.26#vgns26.34",
+        "sag#sag28",
+        "uv-kg26#vuv578",
+        "ud6.1#17.1",
+        "dn16#3.10.4",
+        "an8.70#10.4",
+        "sn51.10#18.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 56,
+      "parallels": [
+        "uv28#uv28.2",
+        "t212.29#vgns29.2",
+        "t213.28#vgns28.2",
+        "sag#sag33",
+        "uv-kg28#vuv619",
+        "ud8.5#23.1",
+        "dn16#4.43.2",
+        "san-mu-bu-pm-gbm3#sc305"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 93,
+      "parallels": [
+        "sag#sag41.1",
+        "mn131#3.1-#3.5",
+        "mn132#3.2-#3.6",
+        "mn133#5.1-#5.5",
+        "mn134#3.1-#3.5"
+      ],
+      "matched_root_ids": [
+        "mn133",
+        "mn134"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 102,
+      "parallels": [
+        "sn46.33",
+        "an5.23#1.1-#2.1",
+        "~an3.101",
+        "~sa1246"
+      ],
+      "matched_root_ids": [
+        "an3.101"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 103,
+      "parallels": [
+        "~sn46.33",
+        "~an5.23#1.1-#2.1",
+        "an3.101"
+      ],
+      "matched_root_ids": [
+        "an3.101"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 107,
+      "parallels": [
+        "sn46.38",
+        "sa709"
+      ],
+      "matched_root_ids": [
+        "sn46.38"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 117,
+      "parallels": [
+        "sn47.5#1.1",
+        "an5.52",
+        "ea32.2",
+        "~sa725",
+        "~sa767",
+        "sa611#t0171c01-#t0171c04"
+      ],
+      "matched_root_ids": [
+        "sn47.5"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 118,
+      "parallels": [
+        "sn47.5#2.1",
+        "sn47.45",
+        "~sa725",
+        "~sa767",
+        "sa611#t0171b25-#t0171b28"
+      ],
+      "matched_root_ids": [
+        "sn47.5"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 119,
+      "parallels": [
+        "sa725",
+        "~sn47.5",
+        "~an5.52",
+        "~sn47.45",
+        "~ea32.2",
+        "~sa767",
+        "~sa611"
+      ],
+      "matched_root_ids": [
+        "sn47.5"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 120,
+      "parallels": [
+        "sa767",
+        "~sn47.5",
+        "~an5.52",
+        "~sn47.45",
+        "~ea32.2",
+        "~sa725",
+        "~sa611"
+      ],
+      "matched_root_ids": [
+        "sn47.5"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 174,
+      "parallels": [
+        "an10.2",
+        "~an11.2",
+        "~ma43"
+      ],
+      "matched_root_ids": [
+        "an10.2"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 175,
+      "parallels": [
+        "an10.20",
+        "ea46.2",
+        "~sa71",
+        "~sn22.105"
+      ],
+      "matched_root_ids": [
+        "an10.20"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 183,
+      "parallels": [
+        "an10.24",
+        "ma90"
+      ],
+      "matched_root_ids": [
+        "an10.24"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 184,
+      "parallels": [
+        "an10.25",
+        "t1536.11#t0447a24"
+      ],
+      "matched_root_ids": [
+        "an10.25"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 185,
+      "parallels": [
+        "an10.26",
+        "sa549"
+      ],
+      "matched_root_ids": [
+        "an10.26"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 189,
+      "parallels": [
+        "an10.29",
+        "ma215"
+      ],
+      "matched_root_ids": [
+        "an10.29"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 199,
+      "parallels": [
+        "an10.56",
+        "ea46.9",
+        "~an5.61",
+        "~an7.48",
+        "~an9.16"
+      ],
+      "matched_root_ids": [
+        "an10.56",
+        "an7.48"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 203,
+      "parallels": [
+        "an10.60",
+        "d38"
+      ],
+      "matched_root_ids": [
+        "an10.60"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 204,
+      "parallels": [
+        "an10.61",
+        "~an10.62",
+        "~ma51",
+        "~ma52",
+        "~ma53",
+        "~t36",
+        "~t37"
+      ],
+      "matched_root_ids": [
+        "an10.61"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 205,
+      "parallels": [
+        "an10.62",
+        "ma52",
+        "ma53",
+        "~ma51",
+        "~an10.61",
+        "~t36",
+        "~t37"
+      ],
+      "matched_root_ids": [
+        "an10.61"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 206,
+      "parallels": [
+        "~an10.62",
+        "~ma52",
+        "~ma53",
+        "ma51",
+        "~an10.61"
+      ],
+      "matched_root_ids": [
+        "an10.61"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 207,
+      "parallels": [
+        "~an10.62",
+        "~ma52",
+        "~ma53",
+        "t36",
+        "~an10.61"
+      ],
+      "matched_root_ids": [
+        "an10.61"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 208,
+      "parallels": [
+        "~an10.62",
+        "~ma52",
+        "~ma53",
+        "t37",
+        "~an10.61"
+      ],
+      "matched_root_ids": [
+        "an10.61"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 216,
+      "parallels": [
+        "an10.8",
+        "~an8.71"
+      ],
+      "matched_root_ids": [
+        "an8.71"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 229,
+      "parallels": [
+        "an11.12",
+        "sa933"
+      ],
+      "matched_root_ids": [
+        "an11.12"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 234,
+      "parallels": [
+        "an11.2",
+        "ma43",
+        "~an10.2"
+      ],
+      "matched_root_ids": [
+        "an10.2"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 245,
+      "parallels": [
+        "an2.11",
+        "sa-3.16",
+        "sa661"
+      ],
+      "matched_root_ids": [
+        "an2.11"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 247,
+      "parallels": [
+        "an2.12",
+        "t1536.3#t0372a25-#t0372b14"
+      ],
+      "matched_root_ids": [
+        "an2.12"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 283,
+      "parallels": [
+        "an3.101",
+        "sa1246"
+      ],
+      "matched_root_ids": [
+        "an3.101"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 310,
+      "parallels": [
+        "an3.39",
+        "ma117",
+        "~ea22.8",
+        "~an5.57"
+      ],
+      "matched_root_ids": [
+        "an3.39",
+        "an5.57"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 327,
+      "parallels": [
+        "an3.70",
+        "ma202",
+        "sa861-863",
+        "t87",
+        "~an8.42",
+        "~an8.43",
+        "~ea24.6",
+        "~t88",
+        "~t89"
+      ],
+      "matched_root_ids": [
+        "an3.70"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 351,
+      "parallels": [
+        "an4.11",
+        "iti110"
+      ],
+      "matched_root_ids": [
+        "an4.11",
+        "iti110"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 356,
+      "parallels": [
+        "mn2#18.1",
+        "mn125#30.1",
+        "an4.114#9.1",
+        "an4.157#3.1",
+        "an4.165#3.1",
+        "an5.140#12.1",
+        "pli-tv-kd1#49.5.1",
+        "pli-tv-bu-vb-pc65#1.39",
+        "pli-tv-bi-vb-pc71#1.5"
+      ],
+      "matched_root_ids": [
+        "mn2",
+        "mn125"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 357,
+      "parallels": [
+        "mn125#16.1",
+        "mn107#4.1-#6.1"
+      ],
+      "matched_root_ids": [
+        "mn125",
+        "mn107"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 367,
+      "parallels": [
+        "an4.14",
+        "ea-2.11",
+        "sa879",
+        "sht-sutta47",
+        "~gf10"
+      ],
+      "matched_root_ids": [
+        "an4.14"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 380,
+      "parallels": [
+        "an4.180",
+        "ea28.5",
+        "~da2#t0017b29-#t0018a23",
+        "~dn16#4.1.1-#4.11.1",
+        "~pli-tv-kd6#40.1.1-#40.3.7",
+        "sf245#wal24.1-24.52"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 416,
+      "parallels": [
+        "an4.41",
+        "arv12",
+        "t1536.5#t0395c08"
+      ],
+      "matched_root_ids": [
+        "an4.41"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 430,
+      "parallels": [
+        "an4.76",
+        "~dn16#6.1.1-#6.5.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 431,
+      "parallels": [
+        "lzh-dg-kd21#t0966a24-#t0966b03",
+        "dn16#6.21.1-#6.21.11"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 432,
+      "parallels": [
+        "lzh-dg-kd21#t0966b04-#t0966b21",
+        "dn16#6.19.1-#6.20.10"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 451,
+      "parallels": [
+        "an5.162",
+        "ma25"
+      ],
+      "matched_root_ids": [
+        "an5.162"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 465,
+      "parallels": [
+        "an5.205",
+        "dn33#2.1.76",
+        "an9.71",
+        "mn16#3.1-#7.1",
+        "dn34#1.6.23",
+        "da10#t0053c07-#t0053c13",
+        "an10.14#2.1-#3.1",
+        "t1536.6#t0416b29",
+        "vb17#240.1",
+        "ea51.4#t0817a17-#t0817b04",
+        "ma206#t0780b19-#t0780b26"
+      ],
+      "matched_root_ids": [
+        "dn33",
+        "dn34"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 466,
+      "parallels": [
+        "an5.206",
+        "dn33#2.1.84",
+        "an9.72",
+        "mn16#8.1-#12.1",
+        "an10.14#4.1-#5.1",
+        "t1536.6#t0418a13",
+        "an9.82",
+        "an9.92",
+        "vb17#241.1",
+        "ea51.4#t0817b05-#t0817b13",
+        "ma206#t0780b27-#t0780c25"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 477,
+      "parallels": [
+        "an5.26",
+        "t1536.6#t0424a04"
+      ],
+      "matched_root_ids": [
+        "an5.26"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 490,
+      "parallels": [
+        "an5.57",
+        "~ma117",
+        "~an3.39"
+      ],
+      "matched_root_ids": [
+        "an5.57",
+        "an3.39"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 491,
+      "parallels": [
+        "an5.61",
+        "~an10.56",
+        "~an7.48",
+        "~an9.16",
+        "~ea46.9"
+      ],
+      "matched_root_ids": [
+        "an10.56",
+        "an7.48"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 498,
+      "parallels": [
+        "an6.10",
+        "an6.25",
+        "sa-2.156",
+        "sa931",
+        "t1536.7#t0433a02-#t0433b08",
+        "t1537.15#t0492c06-#t0493b27"
+      ],
+      "matched_root_ids": [
+        "an6.10"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 502,
+      "parallels": [
+        "an6.26",
+        "sa550"
+      ],
+      "matched_root_ids": [
+        "an6.26"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 513,
+      "parallels": [
+        "an6.43",
+        "ma118"
+      ],
+      "matched_root_ids": [
+        "an6.43"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 532,
+      "parallels": [
+        "an7.22-27",
+        "~dn16#1.1.1-#1.10.12"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 539,
+      "parallels": [
+        "an7.48",
+        "~an10.56",
+        "~an9.16",
+        "~an5.61",
+        "~ea46.9"
+      ],
+      "matched_root_ids": [
+        "an7.48",
+        "an10.56"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 559,
+      "parallels": [
+        "an8.120",
+        "an1.447-454",
+        "~mn137#25.1",
+        "~an8.66",
+        "~dn16#3.33.1",
+        "~t1536.9#t0443a26-#t0445b13",
+        "~dn15#35.1",
+        "~mn77#22.1",
+        "~dn34#2.1.190-#2.1.206",
+        "~dn33#3.1.168-#3.1.183"
+      ],
+      "matched_root_ids": [
+        "dn16",
+        "mn77",
+        "dn34",
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 569,
+      "parallels": [
+        "avs40#vns40.1-#vns40.2",
+        "sf245#wal40.29-#wal40.30",
+        "da2#t0025b04-#t0025b06",
+        "dn16#5.27.5"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 577,
+      "parallels": [
+        "an8.43",
+        "an8.42",
+        "t88",
+        "t89",
+        "~an3.70",
+        "~ma202",
+        "~t87",
+        "~sa861-863"
+      ],
+      "matched_root_ids": [
+        "an3.70"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 585,
+      "parallels": [
+        "an8.65",
+        "t1536.9#t0445b22-#t0446a18",
+        "~dn16#3.30.1-#3.33.1"
+      ],
+      "matched_root_ids": [
+        "an8.65",
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 586,
+      "parallels": [
+        "an8.66",
+        "dn16#3.33.1",
+        "t1536.9#t0443a26-#t0445b13",
+        "dn15#35.1",
+        "mn77#22.1",
+        "dn34#2.1.190-#2.1.206",
+        "dn33#3.1.168-#3.1.183",
+        "~an8.120",
+        "~an1.447-454",
+        "~mn137#25.1"
+      ],
+      "matched_root_ids": [
+        "dn16",
+        "mn77",
+        "dn34",
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 587,
+      "parallels": [
+        "an8.68-70",
+        "~dn16",
+        "~avs100",
+        "~avs40",
+        "~gf20",
+        "~sf245#wal1.1-#wal33.3",
+        "~sht-sutta5",
+        "~t1451.35"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 588,
+      "parallels": [
+        "an8.69",
+        "ea42.7",
+        "~dn16#3.20.1-#3.21.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 589,
+      "parallels": [
+        "an8.71",
+        "~an10.8",
+        "~an9.4"
+      ],
+      "matched_root_ids": [
+        "an8.71",
+        "an9.4"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 598,
+      "parallels": [
+        "an9.1",
+        "ma57"
+      ],
+      "matched_root_ids": [
+        "an9.1"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 603,
+      "parallels": [
+        "an9.16",
+        "~an10.56",
+        "~an5.61",
+        "~an7.48",
+        "~ea46.9"
+      ],
+      "matched_root_ids": [
+        "an10.56",
+        "an7.48"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 613,
+      "parallels": [
+        "an9.4",
+        "~an8.71"
+      ],
+      "matched_root_ids": [
+        "an9.4",
+        "an8.71"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 619,
+      "parallels": [
+        "arv1",
+        "dn33#2.1.4"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 620,
+      "parallels": [
+        "arv14",
+        "dn33#1.11.9"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 621,
+      "parallels": [
+        "arv15",
+        "dn33#1.11.14"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 623,
+      "parallels": [
+        "arv2",
+        "dn33#2.1.6"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 624,
+      "parallels": [
+        "arv20",
+        "~sn54.1",
+        "~mn118#16.1-#22.1",
+        "~mn62#24.1-#30.3",
+        "~pli-tv-bu-vb-pj3#1.3.4-#1.3.19",
+        "~sa803"
+      ],
+      "matched_root_ids": [
+        "mn118",
+        "mn62"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 627,
+      "parallels": [
+        "arv26",
+        "~dn33",
+        "~ma59",
+        "~da9",
+        "~sht-sutta10",
+        "~t12",
+        "~dn30"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 632,
+      "parallels": [
+        "arv4",
+        "~dn33#2.2.4-#2.2.6",
+        "~mn137#4.1-#5.1",
+        "~mn148#4.1-#5.1"
+      ],
+      "matched_root_ids": [
+        "dn33",
+        "mn148"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 634,
+      "parallels": [
+        "arv6",
+        "sn56.11#4.1"
+      ],
+      "matched_root_ids": [
+        "sn56.11"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 636,
+      "mentions": [
+        "dn33#1.11.19",
+        "pp1.1#7.1",
+        "vb18#7.1",
+        "vb5#1.1"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 637,
+      "parallels": [
+        "arv8",
+        "dn33#1.11.19"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 638,
+      "parallels": [
+        "da11",
+        "~dn34",
+        "~da10",
+        "~sht-sutta22",
+        "~t13"
+      ],
+      "matched_root_ids": [
+        "dn34"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 639,
+      "parallels": [
+        "da2#t0011a08-#t0021b08",
+        "~dn16",
+        "~avs100",
+        "~avs40",
+        "~gf20",
+        "~sf245#wal1.1-#wal33.3",
+        "~sht-sutta5",
+        "~t1451.35"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 640,
+      "parallels": [
+        "da2#t0017b29-#t0018a23",
+        "~an4.180",
+        "~ea28.5",
+        "~sf245#wal24.1-#wal24.52",
+        "~pli-tv-kd6#40.1.1-#40.3.7",
+        "~dn16#4.1.1-#4.11.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 642,
+      "parallels": [
+        "da2#t0024b26-#t0030a15",
+        "~dn16",
+        "~avs100",
+        "~avs40",
+        "~gf20",
+        "~sf245#wal1.1-#wal33.3",
+        "~sht-sutta5",
+        "~t1451.35"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 643,
+      "parallels": [
+        "da2",
+        "~sn47.9",
+        "~dn16#2.21.1-#2.25.1",
+        "~sf245#wal14.1-#wal14.26"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 655,
+      "parallels": [
+        "dn14",
+        "da1",
+        "ea48.4",
+        "sht-sutta1",
+        "t2",
+        "t3",
+        "t4",
+        "uf10",
+        "~sf250",
+        "~sf28",
+        "~sf29",
+        "~sf296",
+        "~sf30",
+        "~sf31",
+        "~sf32",
+        "~sf33",
+        "~sf34",
+        "~sf36",
+        "~sf56",
+        "~sn12.65",
+        "~san-lo-mvu94"
+      ],
+      "matched_root_ids": [
+        "sn12.65"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 657,
+      "parallels": [
+        "dn16#1.1.1-#1.10.12",
+        "~an7.22-27"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 658,
+      "parallels": [
+        "dn16#3.20.1-#3.21.1",
+        "~an8.69",
+        "~ea42.7"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 659,
+      "parallels": [
+        "dn16#3.30.1-#3.33.1",
+        "~an8.65",
+        "~t1536.9#t0445b22-#t0446a18"
+      ],
+      "matched_root_ids": [
+        "dn16",
+        "an8.65"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 660,
+      "parallels": [
+        "dn16#4.1.1-#4.11.1",
+        "~an4.180",
+        "~ea28.5",
+        "~sf245#wal24.1-#wal24.52",
+        "~da2#t0017b29-#t0018a23"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 661,
+      "parallels": [
+        "dn16#4.42.1",
+        "ud8.5#20.1",
+        "sf225#tri28.Y"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 662,
+      "mentions": [
+        "dn16#4.42.1",
+        "~mil5.3.6#6.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 665,
+      "parallels": [
+        "dn16#6.1.1-#6.5.1",
+        "~an4.76"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 666,
+      "parallels": [
+        "dn16",
+        "avs100",
+        "avs40",
+        "gf20",
+        "sf245#wal1.1-#wal33.3",
+        "sht-sutta5",
+        "t1451.35",
+        "~an8.68-70",
+        "~da2#t0011a08-#t0021b08",
+        "~da2#t0024b26-#t0030a15",
+        "~sf268",
+        "~sf272",
+        "~sf285",
+        "~sf289",
+        "~sf54",
+        "~t5#t0160b08-#t0169c13",
+        "~t5#t0171a26-#t0175c22",
+        "~t6#t0176a05-#t0185b13",
+        "~t6#t0186c16-#t0191a19",
+        "~t7#t0191b05-#t0200c21",
+        "~t7#t0203a21-#t0207c12",
+        "~ud6.1",
+        "~ud8.5",
+        "~ud8.6",
+        "~sn51.10"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 677,
+      "parallels": [
+        "dn22#18.1",
+        "~mn141",
+        "~ea27.1",
+        "~ma31",
+        "~t32"
+      ],
+      "matched_root_ids": [
+        "dn22",
+        "mn141"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 678,
+      "parallels": [
+        "dn22",
+        "ea12.1",
+        "ma98",
+        "mn10",
+        "sht-sutta11",
+        "~ma31",
+        "~mn119",
+        "~t32",
+        "~ma81"
+      ],
+      "matched_root_ids": [
+        "dn22",
+        "mn10",
+        "mn119"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 690,
+      "parallels": [
+        "dn33#2.2.4-#2.2.6",
+        "~arv4"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 691,
+      "parallels": [
+        "dn33",
+        "da9",
+        "sht-sutta10",
+        "t12",
+        "~dn34",
+        "~sf149",
+        "~sf176",
+        "~sf253",
+        "~sf291",
+        "~sf62",
+        "~sf70",
+        "~arv26",
+        "~da10",
+        "~sht-sutta22"
+      ],
+      "matched_root_ids": [
+        "dn33",
+        "dn34"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 692,
+      "parallels": [
+        "dn34",
+        "da10",
+        "sht-sutta22",
+        "t13",
+        "~da11",
+        "~sf107",
+        "~sf129",
+        "~sf131",
+        "~sf145",
+        "~sf175",
+        "~sf290",
+        "~sf50",
+        "~dn33",
+        "~da9",
+        "~sht-sutta10",
+        "~t12"
+      ],
+      "matched_root_ids": [
+        "dn34",
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 700,
+      "parallels": [
+        "d313",
+        "~mn133",
+        "~ma165"
+      ],
+      "matched_root_ids": [
+        "mn133"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 701,
+      "parallels": [
+        "d617",
+        "~mn133",
+        "~ma165"
+      ],
+      "matched_root_ids": [
+        "mn133"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 702,
+      "parallels": [
+        "d974",
+        "~mn133",
+        "~ma165"
+      ],
+      "matched_root_ids": [
+        "mn133"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 719,
+      "parallels": [
+        "ea19.2",
+        "~sn56.11",
+        "~pli-tv-kd1#6.17.1-#6.31.4",
+        "~d31",
+        "~lal26",
+        "~san-mu-kd17#sc186-#sc194",
+        "~t109",
+        "~lzh-mi-kd1#t0104b23",
+        "~lzh-dg-kd1#t0788a06-#t0788c08",
+        "~t1450.6"
+      ],
+      "matched_root_ids": [
+        "sn56.11"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 724,
+      "parallels": [
+        "ea22.8",
+        "~an3.39",
+        "~ma117"
+      ],
+      "matched_root_ids": [
+        "an3.39"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 751,
+      "parallels": [
+        "ea38.8",
+        "~sn35.247",
+        "~sa1170-1171"
+      ],
+      "matched_root_ids": [
+        "sn35.247"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 760,
+      "parallels": [
+        "ea43.5",
+        "~mn22",
+        "~ma200"
+      ],
+      "matched_root_ids": [
+        "mn22"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 763,
+      "parallels": [
+        "ea45.6",
+        "~mn151",
+        "~sa236"
+      ],
+      "matched_root_ids": [
+        "mn151"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 766,
+      "parallels": [
+        "ea49.7",
+        "~mn65",
+        "~ma194",
+        "~sht-sutta15",
+        "~mn66",
+        "~ma192"
+      ],
+      "matched_root_ids": [
+        "mn66"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 768,
+      "parallels": [
+        "ea50.8",
+        "~mn21",
+        "~ma193",
+        "~mn22",
+        "~ma200"
+      ],
+      "matched_root_ids": [
+        "mn22"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 770,
+      "parallels": [
+        "gf10",
+        "~an4.14",
+        "~ea-2.11",
+        "~sa879",
+        "~sht-sutta47",
+        "~an4.36",
+        "~sa-2.267",
+        "~sa101"
+      ],
+      "matched_root_ids": [
+        "an4.14"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 772,
+      "parallels": [
+        "ja371",
+        "~mn128",
+        "~ma72",
+        "~sht-sutta75"
+      ],
+      "matched_root_ids": [
+        "mn128"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 782,
+      "parallels": [
+        "lzh-dg-kd9#t0880b01",
+        "~mn128",
+        "~ma72",
+        "~sht-sutta75"
+      ],
+      "matched_root_ids": [
+        "mn128"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 783,
+      "parallels": [
+        "lzh-mg-bu-vb-pc4#t0335a01",
+        "~mn128",
+        "~ma72",
+        "~sht-sutta75"
+      ],
+      "matched_root_ids": [
+        "mn128"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 784,
+      "parallels": [
+        "lzh-mi-bu-vb-pc38#t0054a07",
+        "~mn22",
+        "~ma200"
+      ],
+      "matched_root_ids": [
+        "mn22"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 785,
+      "parallels": [
+        "lzh-mi-kd10b#t0159a02-#t0160b04",
+        "~mn128",
+        "~ma72",
+        "~sht-sutta75"
+      ],
+      "matched_root_ids": [
+        "mn128"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 789,
+      "parallels": [
+        "ma204",
+        "~sn56.11",
+        "~pli-tv-kd1#6.17.1-#6.31.4",
+        "~d31",
+        "~lal26",
+        "~san-mu-kd17#sc186-#sc194",
+        "~t109",
+        "~lzh-mi-kd1#t0104b23",
+        "~lzh-dg-kd1#t0788a06-#t0788c08",
+        "~t1450.6"
+      ],
+      "matched_root_ids": [
+        "sn56.11"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 790,
+      "parallels": [
+        "ma211",
+        "~an4.175",
+        "~sa251",
+        "~mn43"
+      ],
+      "matched_root_ids": [
+        "mn43"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 800,
+      "parallels": [
+        "mn107",
+        "ma144",
+        "t70"
+      ],
+      "matched_root_ids": [
+        "mn107"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 810,
+      "parallels": [
+        "mn117",
+        "ma189",
+        "sht-sutta51",
+        "up6.080",
+        "~sa785"
+      ],
+      "matched_root_ids": [
+        "mn117"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 811,
+      "parallels": [
+        "mn118",
+        "sa815",
+        "sht-sutta84",
+        "~sa803",
+        "~sa810-812",
+        "~sn54.13-16"
+      ],
+      "matched_root_ids": [
+        "mn118"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 812,
+      "parallels": [
+        "mn119",
+        "ma81",
+        "~dn22",
+        "~ea12.1",
+        "~ma98",
+        "~mn10",
+        "~sht-sutta11"
+      ],
+      "matched_root_ids": [
+        "mn119",
+        "dn22",
+        "mn10"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 815,
+      "parallels": [
+        "mn121",
+        "ma190",
+        "d290"
+      ],
+      "matched_root_ids": [
+        "mn121"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 819,
+      "parallels": [
+        "mn125",
+        "ma198"
+      ],
+      "matched_root_ids": [
+        "mn125"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 822,
+      "parallels": [
+        "mn128",
+        "ma72",
+        "sht-sutta75",
+        "~ea24.8",
+        "~ja371",
+        "~ja428",
+        "~pli-tv-kd10#2.2.8-#4.5.1",
+        "~sf13",
+        "~lzh-mi-kd10b#t0159a02-#t0160b04",
+        "~lzh-mg-bu-vb-pc4#t0335a01",
+        "~lzh-dg-kd9#t0880b01",
+        "~t212.15"
+      ],
+      "matched_root_ids": [
+        "mn128"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 831,
+      "parallels": [
+        "mn133",
+        "ma165",
+        "~d313",
+        "~d617",
+        "~d974",
+        "~t1362"
+      ],
+      "matched_root_ids": [
+        "mn133"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 832,
+      "parallels": [
+        "mn134",
+        "ma166",
+        "t77"
+      ],
+      "matched_root_ids": [
+        "mn134"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 835,
+      "parallels": [
+        "mn137#25.1",
+        "~an1.447-454",
+        "~an8.120",
+        "~an8.66",
+        "~dn16#3.33.1",
+        "~t1536.9#t0443a26-#t0445b13",
+        "~dn15#35.1",
+        "~mn77#22.1",
+        "~dn34#2.1.190-#2.1.206",
+        "~dn33#3.1.168-#3.1.183"
+      ],
+      "matched_root_ids": [
+        "dn16",
+        "mn77",
+        "dn34",
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 838,
+      "parallels": [
+        "mn138",
+        "ma164",
+        "sht-sutta52"
+      ],
+      "matched_root_ids": [
+        "mn138"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 842,
+      "parallels": [
+        "mn141",
+        "ea27.1",
+        "ma31",
+        "t32",
+        "~dn22#18.1",
+        "~ea12.1",
+        "~ma98",
+        "~mn10",
+        "~sht-sutta11"
+      ],
+      "matched_root_ids": [
+        "mn141",
+        "dn22",
+        "mn10"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 862,
+      "parallels": [
+        "mn148#4.1-#5.1",
+        "~arv4"
+      ],
+      "matched_root_ids": [
+        "mn148"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 863,
+      "parallels": [
+        "mn148",
+        "sa304",
+        "sht-sutta71",
+        "up3.059",
+        "sn35.60",
+        "~sa323-327",
+        "~sa330",
+        "~sf18",
+        "~mn38#8.1-#8.8",
+        "~mn18#16.1-#18.1"
+      ],
+      "matched_root_ids": [
+        "mn148"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 864,
+      "mentions": [
+        "mn148",
+        "~kv6.7#3.1",
+        "~mnd11#86.1"
+      ],
+      "matched_root_ids": [
+        "mn148"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 869,
+      "parallels": [
+        "mn149",
+        "sa305"
+      ],
+      "matched_root_ids": [
+        "mn149"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 872,
+      "parallels": [
+        "sn46.6",
+        "sa281"
+      ],
+      "matched_root_ids": [
+        "sn46.6"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 873,
+      "parallels": [
+        "mn151",
+        "sa236",
+        "~ea45.6"
+      ],
+      "matched_root_ids": [
+        "mn151"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 874,
+      "parallels": [
+        "mn152",
+        "sa282",
+        "sht-sutta70"
+      ],
+      "matched_root_ids": [
+        "mn152"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 875,
+      "parallels": [
+        "mn16",
+        "ea51.4",
+        "ma206",
+        "~an5.205",
+        "~dn33#2.1.76",
+        "~an9.71",
+        "~dn34#1.6.23",
+        "~da10#t0053c07-#t0053c13",
+        "~an10.14#2.1-#3.1",
+        "~t1536.6#t0416b29",
+        "~vb17#240.1",
+        "~an5.206",
+        "~dn33#2.1.84",
+        "~an9.72",
+        "~an10.14#4.1-#5.1",
+        "~t1536.6#t0418a13",
+        "~an9.82",
+        "~an9.92",
+        "~vb17#241.1"
+      ],
+      "matched_root_ids": [
+        "dn33",
+        "dn34"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 877,
+      "parallels": [
+        "mn18#16.1-#18.1",
+        "~mn148",
+        "~sa304",
+        "~sht-sutta71",
+        "~up3.059",
+        "~sn35.60"
+      ],
+      "matched_root_ids": [
+        "mn148"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 879,
+      "parallels": [
+        "mn19",
+        "ma102"
+      ],
+      "matched_root_ids": [
+        "mn19"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 880,
+      "parallels": [
+        "mn2",
+        "an6.58",
+        "ea40.6",
+        "ma10",
+        "t31",
+        "up2.069"
+      ],
+      "matched_root_ids": [
+        "mn2"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 881,
+      "mentions": [
+        "mn2",
+        "~mnd16#217.1"
+      ],
+      "matched_root_ids": [
+        "mn2"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 888,
+      "parallels": [
+        "mn22",
+        "ma200",
+        "~ea43.5",
+        "~ea50.8",
+        "~lzh-mg-bu-vb-pc46",
+        "~lzh-dg-bu-vb-pc68",
+        "~lzh-sarv-bu-vb-pc55",
+        "~t1442.39",
+        "~up8.029"
+      ],
+      "matched_root_ids": [
+        "mn22"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 889,
+      "mentions": [
+        "mn22",
+        "~lzh-mi-bu-vb-pc38#t0054a07"
+      ],
+      "matched_root_ids": [
+        "mn22"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 895,
+      "parallels": [
+        "mn28",
+        "ma30"
+      ],
+      "matched_root_ids": [
+        "mn28"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 905,
+      "parallels": [
+        "mn38#8.1-#8.8",
+        "~mn148",
+        "~sa304",
+        "~sht-sutta71",
+        "~up3.059",
+        "~sn35.60"
+      ],
+      "matched_root_ids": [
+        "mn148"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 911,
+      "parallels": [
+        "mn43",
+        "~ma211",
+        "~up3.064",
+        "~up9.008"
+      ],
+      "matched_root_ids": [
+        "mn43"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 912,
+      "parallels": [
+        "mn44",
+        "ma210",
+        "~up1.005"
+      ],
+      "matched_root_ids": [
+        "mn44"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 918,
+      "parallels": [
+        "mn50",
+        "ma131",
+        "sht-sutta42",
+        "t66",
+        "t67",
+        "~sf279"
+      ],
+      "matched_root_ids": [
+        "mn50"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 931,
+      "parallels": [
+        "mn62",
+        "ea17.1"
+      ],
+      "matched_root_ids": [
+        "mn62"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 938,
+      "parallels": [
+        "mn66",
+        "ma192",
+        "~ea49.7",
+        "~lzh-mi-bu-vb-pc48",
+        "~lzh-dg-bu-vb-pc37"
+      ],
+      "matched_root_ids": [
+        "mn66"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 939,
+      "mentions": [
+        "mn66",
+        "lzh-mg-bu-vb-pc36#t0359b26"
+      ],
+      "matched_root_ids": [
+        "mn66"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 944,
+      "parallels": [
+        "mn7",
+        "ea13.5",
+        "ma93",
+        "t51",
+        "~sa-2.98",
+        "~sa1185"
+      ],
+      "matched_root_ids": [
+        "mn7"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 945,
+      "parallels": [
+        "mn70",
+        "ma195"
+      ],
+      "matched_root_ids": [
+        "mn70"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 951,
+      "parallels": [
+        "mn77",
+        "ma207"
+      ],
+      "matched_root_ids": [
+        "mn77"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 952,
+      "parallels": [
+        "mn78",
+        "ma179"
+      ],
+      "matched_root_ids": [
+        "mn78"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 991,
+      "parallels": [
+        "mn95",
+        "sht-sutta25",
+        "~sf49",
+        "~sf67",
+        "~sf7"
+      ],
+      "matched_root_ids": [
+        "mn95"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 997,
+      "parallels": [
+        "pli-tv-kd10#2.2.8-#4.5.1",
+        "~mn128",
+        "~ma72",
+        "~sht-sutta75"
+      ],
+      "matched_root_ids": [
+        "mn128"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1057,
+      "parallels": [
+        "sa-2.346",
+        "~sn48.50",
+        "~sa659"
+      ],
+      "matched_root_ids": [
+        "sn48.50"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1068,
+      "parallels": [
+        "sa-2.98",
+        "~mn7",
+        "~ea13.5",
+        "~ma93",
+        "~t51"
+      ],
+      "matched_root_ids": [
+        "mn7"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1081,
+      "parallels": [
+        "sa1185",
+        "~mn7",
+        "~ea13.5",
+        "~ma93",
+        "~t51"
+      ],
+      "matched_root_ids": [
+        "mn7"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1094,
+      "parallels": [
+        "sa188",
+        "~sn35.156"
+      ],
+      "matched_root_ids": [
+        "sn35.156"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1104,
+      "parallels": [
+        "sa277",
+        "~sn35.97"
+      ],
+      "matched_root_ids": [
+        "sn35.97"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1106,
+      "parallels": [
+        "sa285",
+        "~sn12.10",
+        "~san-mu-kd17#sc172",
+        "~sn12.53-54"
+      ],
+      "matched_root_ids": [
+        "sn12.10"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1107,
+      "parallels": [
+        "sa323-327",
+        "~mn148",
+        "~sa304",
+        "~sht-sutta71",
+        "~up3.059",
+        "~sn35.60"
+      ],
+      "matched_root_ids": [
+        "mn148"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1108,
+      "parallels": [
+        "sa33",
+        "~sn22.59",
+        "~sa34",
+        "~t102",
+        "~lzh-mi-kd1#t0105a15",
+        "~lzh-dg-kd1#t0789a12"
+      ],
+      "matched_root_ids": [
+        "sn22.59"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1109,
+      "parallels": [
+        "sa330",
+        "~mn148",
+        "~sa304",
+        "~sht-sutta71",
+        "~up3.059",
+        "~sn35.60"
+      ],
+      "matched_root_ids": [
+        "mn148"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1121,
+      "parallels": [
+        "sa435",
+        "~sn56.32",
+        "~sa397"
+      ],
+      "matched_root_ids": [
+        "sn56.32"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1132,
+      "parallels": [
+        "sa59-60",
+        "~sn22.5"
+      ],
+      "matched_root_ids": [
+        "sn22.5"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1140,
+      "parallels": [
+        "sa655",
+        "~sn48.10"
+      ],
+      "matched_root_ids": [
+        "sn48.10"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1142,
+      "parallels": [
+        "sa658",
+        "~sn48.10"
+      ],
+      "matched_root_ids": [
+        "sn48.10"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1147,
+      "parallels": [
+        "sa723",
+        "~sn46.3"
+      ],
+      "matched_root_ids": [
+        "sn46.3"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1148,
+      "parallels": [
+        "sa724",
+        "~sn46.3"
+      ],
+      "matched_root_ids": [
+        "sn46.3"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1150,
+      "parallels": [
+        "sa736",
+        "~sn46.3"
+      ],
+      "matched_root_ids": [
+        "sn46.3"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1154,
+      "parallels": [
+        "sa740",
+        "~sn46.3"
+      ],
+      "matched_root_ids": [
+        "sn46.3"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1162,
+      "parallels": [
+        "sa785",
+        "~sa784",
+        "~mn117"
+      ],
+      "matched_root_ids": [
+        "mn117"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1163,
+      "parallels": [
+        "sa810-812",
+        "~mn118",
+        "~sa815",
+        "~sht-sutta84"
+      ],
+      "matched_root_ids": [
+        "mn118"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1170,
+      "parallels": [
+        "sa953",
+        "~sn22.95",
+        "~sa265",
+        "~t105",
+        "~t106",
+        "~sn48.50",
+        "~sa659"
+      ],
+      "matched_root_ids": [
+        "sn48.50"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1177,
+      "parallels": [
+        "sf10",
+        "~sn12.65",
+        "~ea38.4",
+        "~sa287",
+        "~t713",
+        "~t714",
+        "~t715"
+      ],
+      "matched_root_ids": [
+        "sn12.65"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1186,
+      "parallels": [
+        "sf107",
+        "~dn34",
+        "~da10",
+        "~sht-sutta22",
+        "~t13"
+      ],
+      "matched_root_ids": [
+        "dn34"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1207,
+      "parallels": [
+        "sf129",
+        "~dn34",
+        "~da10",
+        "~sht-sutta22",
+        "~t13"
+      ],
+      "matched_root_ids": [
+        "dn34"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1208,
+      "parallels": [
+        "sf13",
+        "~mn128",
+        "~ma72",
+        "~sht-sutta75"
+      ],
+      "matched_root_ids": [
+        "mn128"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1212,
+      "parallels": [
+        "sf131",
+        "~dn34",
+        "~da10",
+        "~sht-sutta22",
+        "~t13"
+      ],
+      "matched_root_ids": [
+        "dn34"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1215,
+      "parallels": [
+        "sf134",
+        "~an3.84",
+        "~sa829",
+        "~an3.91",
+        "~sa830-831",
+        "~sn54.10",
+        "~sa813",
+        "~an10.83",
+        "~sa966"
+      ],
+      "matched_root_ids": [
+        "sn54.10"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1226,
+      "parallels": [
+        "sf145",
+        "~dn34",
+        "~da10",
+        "~sht-sutta22",
+        "~t13"
+      ],
+      "matched_root_ids": [
+        "dn34"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1229,
+      "parallels": [
+        "sf149",
+        "~dn33",
+        "~da9",
+        "~sht-sutta10",
+        "~t12"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1233,
+      "parallels": [
+        "sf152",
+        "~sn12.10",
+        "~san-mu-kd17#sc172",
+        "~sn12.53-54"
+      ],
+      "matched_root_ids": [
+        "sn12.10"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1234,
+      "parallels": [
+        "sf154",
+        "~sn12.65",
+        "~ea38.4",
+        "~sa287",
+        "~t713",
+        "~t714",
+        "~t715"
+      ],
+      "matched_root_ids": [
+        "sn12.65"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1236,
+      "parallels": [
+        "sf156",
+        "~sn12.61",
+        "~ea9.3-4",
+        "~sa289"
+      ],
+      "matched_root_ids": [
+        "sn12.61"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1237,
+      "parallels": [
+        "sf157",
+        "~sn12.62",
+        "~sa290"
+      ],
+      "matched_root_ids": [
+        "sn12.62"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1242,
+      "parallels": [
+        "sf162",
+        "~sn12.37",
+        "~sa358"
+      ],
+      "matched_root_ids": [
+        "sn12.37"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1255,
+      "parallels": [
+        "sf175",
+        "~dn34",
+        "~da10",
+        "~sht-sutta22",
+        "~t13"
+      ],
+      "matched_root_ids": [
+        "dn34"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1256,
+      "parallels": [
+        "sf176",
+        "~dn33",
+        "~da9",
+        "~sht-sutta10",
+        "~t12"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1257,
+      "parallels": [
+        "sf18",
+        "~mn148",
+        "~sa304",
+        "~sht-sutta71",
+        "~up3.059",
+        "~sn35.60"
+      ],
+      "matched_root_ids": [
+        "mn148"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1276,
+      "parallels": [
+        "sf253",
+        "~dn33",
+        "~da9",
+        "~sht-sutta10",
+        "~t12"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1287,
+      "parallels": [
+        "sf260",
+        "~sn56.11",
+        "~pli-tv-kd1#6.17.1-#6.31.4",
+        "~d31",
+        "~lal26",
+        "~san-mu-kd17#sc186-#sc194",
+        "~t109",
+        "~lzh-mi-kd1#t0104b23",
+        "~lzh-dg-kd1#t0788a06-#t0788c08",
+        "~t1450.6"
+      ],
+      "matched_root_ids": [
+        "sn56.11"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1294,
+      "parallels": [
+        "sf268",
+        "~dn16",
+        "~avs100",
+        "~avs40",
+        "~gf20",
+        "~sf245#wal1.1-#wal33.3",
+        "~sht-sutta5",
+        "~t1451.35"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1297,
+      "parallels": [
+        "sf272",
+        "~dn16",
+        "~avs100",
+        "~avs40",
+        "~gf20",
+        "~sf245#wal1.1-#wal33.3",
+        "~sht-sutta5",
+        "~t1451.35"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1303,
+      "parallels": [
+        "sf279",
+        "~mn50",
+        "~ma131",
+        "~sht-sutta42",
+        "~t66",
+        "~t67"
+      ],
+      "matched_root_ids": [
+        "mn50"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1304,
+      "parallels": [
+        "sf28",
+        "~dn14",
+        "~da1",
+        "~ea48.4",
+        "~sht-sutta1",
+        "~t2",
+        "~t3",
+        "~t4",
+        "~uf10",
+        "~sn12.65",
+        "~ea38.4",
+        "~sa287",
+        "~t713",
+        "~t714",
+        "~t715"
+      ],
+      "matched_root_ids": [
+        "sn12.65"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1305,
+      "parallels": [
+        "sf280",
+        "~sn35.243",
+        "~sa1176"
+      ],
+      "matched_root_ids": [
+        "sn35.243"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1309,
+      "parallels": [
+        "sf285",
+        "~dn16",
+        "~avs100",
+        "~avs40",
+        "~gf20",
+        "~sf245#wal1.1-#wal33.3",
+        "~sht-sutta5",
+        "~t1451.35"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1313,
+      "parallels": [
+        "sf289",
+        "~dn16",
+        "~avs100",
+        "~avs40",
+        "~gf20",
+        "~sf245#wal1.1-#wal33.3",
+        "~sht-sutta5",
+        "~t1451.35"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1315,
+      "parallels": [
+        "sf290",
+        "~dn34",
+        "~da10",
+        "~sht-sutta22",
+        "~t13"
+      ],
+      "matched_root_ids": [
+        "dn34"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1316,
+      "parallels": [
+        "sf291",
+        "~dn33",
+        "~da9",
+        "~sht-sutta10",
+        "~t12"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1330,
+      "parallels": [
+        "sf35",
+        "~sn12.65",
+        "~ea38.4",
+        "~sa287",
+        "~t713",
+        "~t714",
+        "~t715"
+      ],
+      "matched_root_ids": [
+        "sn12.65"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1343,
+      "parallels": [
+        "sf49",
+        "~mn95",
+        "~sht-sutta25"
+      ],
+      "matched_root_ids": [
+        "mn95"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1345,
+      "parallels": [
+        "sf50",
+        "~dn34",
+        "~da10",
+        "~sht-sutta22",
+        "~t13"
+      ],
+      "matched_root_ids": [
+        "dn34"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1349,
+      "parallels": [
+        "sf54",
+        "~dn16",
+        "~avs100",
+        "~avs40",
+        "~gf20",
+        "~sf245#wal1.1-#wal33.3",
+        "~sht-sutta5",
+        "~t1451.35"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1354,
+      "parallels": [
+        "sf6",
+        "~sn12.65",
+        "~ea38.4",
+        "~sa287",
+        "~t713",
+        "~t714",
+        "~t715"
+      ],
+      "matched_root_ids": [
+        "sn12.65"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1356,
+      "parallels": [
+        "sf62",
+        "~dn33",
+        "~da9",
+        "~sht-sutta10",
+        "~t12"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1361,
+      "parallels": [
+        "sf67",
+        "~mn95",
+        "~sht-sutta25"
+      ],
+      "matched_root_ids": [
+        "mn95"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1364,
+      "parallels": [
+        "sf7",
+        "~mn95",
+        "~sht-sutta25"
+      ],
+      "matched_root_ids": [
+        "mn95"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1365,
+      "parallels": [
+        "sf70",
+        "~dn33",
+        "~da9",
+        "~sht-sutta10",
+        "~t12"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1390,
+      "parallels": [
+        "sf94",
+        "~sn12.65",
+        "~ea38.4",
+        "~sa287",
+        "~t713",
+        "~t714",
+        "~t715"
+      ],
+      "matched_root_ids": [
+        "sn12.65"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1432,
+      "parallels": [
+        "san-lo-mvu95",
+        "~sn22.59",
+        "~sn56.11"
+      ],
+      "matched_root_ids": [
+        "sn22.59",
+        "sn56.11"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1553,
+      "parallels": [
+        "sn12.10",
+        "san-mu-kd17#sc172",
+        "~sa285",
+        "~sf152"
+      ],
+      "matched_root_ids": [
+        "sn12.10"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1559,
+      "parallels": [
+        "sn12.16",
+        "sa363-365"
+      ],
+      "matched_root_ids": [
+        "sn12.16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1575,
+      "parallels": [
+        "sn12.37",
+        "sa358",
+        "~sf162"
+      ],
+      "matched_root_ids": [
+        "sn12.37"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1576,
+      "mentions": [
+        "sn12.37",
+        "cnd19#42.1",
+        "mnd15#170.1"
+      ],
+      "matched_root_ids": [
+        "sn12.37"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1584,
+      "parallels": [
+        "sn12.52",
+        "sa286"
+      ],
+      "matched_root_ids": [
+        "sn12.52"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1589,
+      "parallels": [
+        "sn12.61",
+        "ea9.3-4",
+        "sa289",
+        "~sf156"
+      ],
+      "matched_root_ids": [
+        "sn12.61"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1590,
+      "parallels": [
+        "sn12.62",
+        "sa290",
+        "~sf157"
+      ],
+      "matched_root_ids": [
+        "sn12.62"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1591,
+      "parallels": [
+        "sn12.63",
+        "sa373"
+      ],
+      "matched_root_ids": [
+        "sn12.63"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1593,
+      "parallels": [
+        "sn12.65",
+        "ea38.4",
+        "sa287",
+        "t713",
+        "t714",
+        "t715",
+        "~sf10",
+        "~sf154",
+        "~sf28",
+        "~sf35",
+        "~sf6",
+        "~sf94",
+        "~dn14",
+        "~da1",
+        "~ea48.4",
+        "~sht-sutta1",
+        "~t2",
+        "~t3",
+        "~t4",
+        "~uf10"
+      ],
+      "matched_root_ids": [
+        "sn12.65"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1634,
+      "parallels": [
+        "sn16.13",
+        "sa-2.121",
+        "sa906"
+      ],
+      "matched_root_ids": [
+        "sn16.13"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1686,
+      "parallels": [
+        "sn2.7#2.1",
+        "an9.42#2.1"
+      ],
+      "matched_root_ids": [
+        "an9.42"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1699,
+      "parallels": [
+        "sn20.7",
+        "sa1258"
+      ],
+      "matched_root_ids": [
+        "sn20.7"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1721,
+      "parallels": [
+        "sn22.102",
+        "sa270"
+      ],
+      "matched_root_ids": [
+        "sn22.102"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1723,
+      "parallels": [
+        "sn22.105",
+        "sa71",
+        "~an10.20",
+        "~ea46.2"
+      ],
+      "matched_root_ids": [
+        "an10.20"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1761,
+      "parallels": [
+        "sn22.47",
+        "sa45",
+        "sa63"
+      ],
+      "matched_root_ids": [
+        "sn22.47"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1764,
+      "parallels": [
+        "sn22.5",
+        "~sa59-60"
+      ],
+      "matched_root_ids": [
+        "sn22.5"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1776,
+      "parallels": [
+        "sn22.59",
+        "sa34",
+        "t102",
+        "lzh-mi-kd1#t0105a15",
+        "lzh-dg-kd1#t0789a12",
+        "~sa33",
+        "~san-lo-mvu95"
+      ],
+      "matched_root_ids": [
+        "sn22.59"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1783,
+      "parallels": [
+        "sn22.7",
+        "sa43",
+        "sa66",
+        "mn138#20.1-#21.1"
+      ],
+      "matched_root_ids": [
+        "sn22.7",
+        "mn138"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1791,
+      "parallels": [
+        "sn22.81",
+        "sa57"
+      ],
+      "matched_root_ids": [
+        "sn22.81"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1877,
+      "parallels": [
+        "mn148#7.1",
+        "~sn12.44#2.1-#3.1"
+      ],
+      "matched_root_ids": [
+        "mn148"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1878,
+      "parallels": [
+        "~mn148#7.1",
+        "sn12.44#2.1-#3.1"
+      ],
+      "matched_root_ids": [
+        "mn148"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1890,
+      "parallels": [
+        "sn35.132",
+        "sa255"
+      ],
+      "matched_root_ids": [
+        "sn35.132"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1898,
+      "parallels": [
+        "sn35.156",
+        "~sa188"
+      ],
+      "matched_root_ids": [
+        "sn35.156"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1921,
+      "parallels": [
+        "sn35.243",
+        "sa1176",
+        "~sf280"
+      ],
+      "matched_root_ids": [
+        "sn35.243"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1922,
+      "mentions": [
+        "sn35.243",
+        "cnd23#269.1-#274.1"
+      ],
+      "matched_root_ids": [
+        "sn35.243"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1924,
+      "parallels": [
+        "sn35.244",
+        "sa1173"
+      ],
+      "matched_root_ids": [
+        "sn35.244"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1925,
+      "parallels": [
+        "sn35.245",
+        "sa1175"
+      ],
+      "matched_root_ids": [
+        "sn35.245"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1929,
+      "parallels": [
+        "sn35.247",
+        "sa1170-1171",
+        "~ea38.8"
+      ],
+      "matched_root_ids": [
+        "sn35.247"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1949,
+      "parallels": [
+        "sn35.94",
+        "sa279"
+      ],
+      "matched_root_ids": [
+        "sn35.94"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1951,
+      "parallels": [
+        "sn35.96",
+        "sa278"
+      ],
+      "matched_root_ids": [
+        "sn35.96"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1952,
+      "parallels": [
+        "sn35.97",
+        "~sa277",
+        "~t107"
+      ],
+      "matched_root_ids": [
+        "sn35.97"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1966,
+      "parallels": [
+        "sn36.21",
+        "sa-2.211",
+        "sa977"
+      ],
+      "matched_root_ids": [
+        "sn36.21"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1976,
+      "parallels": [
+        "sn36.7",
+        "sa1028"
+      ],
+      "matched_root_ids": [
+        "sn36.7"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 1977,
+      "parallels": [
+        "sn36.8",
+        "sa1029"
+      ],
+      "matched_root_ids": [
+        "sn36.8"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2033,
+      "parallels": [
+        "sn45.1",
+        "sa749"
+      ],
+      "matched_root_ids": [
+        "sn45.1"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2038,
+      "parallels": [
+        "sn45.21",
+        "sa770",
+        "sa784",
+        "t112",
+        "~sn45.8",
+        "~arv7"
+      ],
+      "matched_root_ids": [
+        "sn45.21",
+        "sn45.8"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2052,
+      "parallels": [
+        "sn45.8",
+        "arv7",
+        "~sa784",
+        "~t112",
+        "~sn45.21",
+        "~sa770"
+      ],
+      "matched_root_ids": [
+        "sn45.8",
+        "sn45.21"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2056,
+      "parallels": [
+        "sn46.2",
+        "sa715",
+        "sn46.51"
+      ],
+      "matched_root_ids": [
+        "sn46.51"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2060,
+      "parallels": [
+        "sn46.3",
+        "~sa723",
+        "~sa724",
+        "~sa736",
+        "~sa740"
+      ],
+      "matched_root_ids": [
+        "sn46.3"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2065,
+      "parallels": [
+        "sn46.42",
+        "ea39.7",
+        "ma58",
+        "sa721-722",
+        "t38"
+      ],
+      "matched_root_ids": [
+        "sn46.42"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2066,
+      "mentions": [
+        "sn46.42",
+        "kv1.9#11.1-#12.1"
+      ],
+      "matched_root_ids": [
+        "sn46.42"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2073,
+      "parallels": [
+        "sn46.52",
+        "sa713"
+      ],
+      "matched_root_ids": [
+        "sn46.52"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2084,
+      "parallels": [
+        "sn47.10",
+        "sa615"
+      ],
+      "matched_root_ids": [
+        "sn47.10"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2095,
+      "parallels": [
+        "sn47.2",
+        "sa622"
+      ],
+      "matched_root_ids": [
+        "sn47.2"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2096,
+      "parallels": [
+        "sn47.20",
+        "sa623"
+      ],
+      "matched_root_ids": [
+        "sn47.20"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2105,
+      "parallels": [
+        "sn47.4",
+        "sa621"
+      ],
+      "matched_root_ids": [
+        "sn47.4"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2107,
+      "parallels": [
+        "sn47.42",
+        "sa609"
+      ],
+      "matched_root_ids": [
+        "sn47.42"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2113,
+      "parallels": [
+        "sn47.9",
+        "dn16#2.21.1-#2.25.1",
+        "sf245#wal14.1-#wal14.26",
+        "~da2",
+        "~t1451.36",
+        "~t5",
+        "~t6"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2115,
+      "mentions": [
+        "dn16#2.21.1-#2.25.1",
+        "~mil5.2.2",
+        "~mil5.2.7"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2118,
+      "parallels": [
+        "sn48.10",
+        "~sa655",
+        "~sa658"
+      ],
+      "matched_root_ids": [
+        "sn48.10"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2127,
+      "parallels": [
+        "sn48.50",
+        "sa659",
+        "~sa-2.346",
+        "~sa953"
+      ],
+      "matched_root_ids": [
+        "sn48.50"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2157,
+      "parallels": [
+        "sn54.10",
+        "sa813",
+        "~sf134"
+      ],
+      "matched_root_ids": [
+        "sn54.10"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2160,
+      "parallels": [
+        "sn54.13",
+        "sa810"
+      ],
+      "matched_root_ids": [
+        "sn54.13"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2161,
+      "parallels": [
+        "sn54.13-16",
+        "~mn118",
+        "~sa815",
+        "~sht-sutta84"
+      ],
+      "matched_root_ids": [
+        "mn118"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2195,
+      "parallels": [
+        "sn55.40",
+        "sa855"
+      ],
+      "matched_root_ids": [
+        "sn55.40"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2202,
+      "parallels": [
+        "sn55.5",
+        "sa843"
+      ],
+      "matched_root_ids": [
+        "sn55.5"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2218,
+      "parallels": [
+        "sn56.11",
+        "pli-tv-kd1#6.17.1-#6.31.4",
+        "d31",
+        "lal26",
+        "san-mu-kd17#sc186-#sc194",
+        "t109",
+        "lzh-mi-kd1#t0104b23",
+        "lzh-dg-kd1#t0788a06-#t0788c08",
+        "t1450.6",
+        "~d337#sa275a6-#sa277a4",
+        "~ea19.2",
+        "~ma204",
+        "~sa379",
+        "~sf260",
+        "~sn56.12",
+        "~t110",
+        "~lzh-sarv-kd18#t0448b19",
+        "~san-lo-mvu95"
+      ],
+      "matched_root_ids": [
+        "sn56.11"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2219,
+      "mentions": [
+        "sn56.11",
+        "~ps2.7",
+        "~kv20.6#2.1",
+        "~ne14#16.1-#20.1",
+        "~ne4#31.1-#33.1",
+        "ps2.6#1.1-#15.1"
+      ],
+      "matched_root_ids": [
+        "sn56.11"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2228,
+      "parallels": [
+        "sn56.12",
+        "d337",
+        "t110",
+        "lzh-sarv-kd18#t0448b19",
+        "sa379",
+        "~sn56.11",
+        "~pli-tv-kd1#6.17.1-#6.31.4",
+        "~d31",
+        "~lal26",
+        "~san-mu-kd17#sc186-#sc194",
+        "~t109",
+        "~lzh-mi-kd1#t0104b23",
+        "~lzh-dg-kd1#t0788a06-#t0788c08",
+        "~t1450.6"
+      ],
+      "matched_root_ids": [
+        "sn56.11"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2243,
+      "parallels": [
+        "sn56.32",
+        "sa397",
+        "~sa435"
+      ],
+      "matched_root_ids": [
+        "sn56.32"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2307,
+      "parallels": [
+        "sn9.10",
+        "sa-2.357",
+        "sa1337"
+      ],
+      "matched_root_ids": [
+        "sn9.10"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2321,
+      "parallels": [
+        "t107",
+        "~sn35.97"
+      ],
+      "matched_root_ids": [
+        "sn35.97"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2328,
+      "parallels": [
+        "t1362",
+        "~mn133",
+        "~ma165"
+      ],
+      "matched_root_ids": [
+        "mn133"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2330,
+      "parallels": [
+        "t1442.39",
+        "~mn22",
+        "~ma200"
+      ],
+      "matched_root_ids": [
+        "mn22"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2333,
+      "parallels": [
+        "t1451.36",
+        "~sn47.9",
+        "~dn16#2.21.1-#2.25.1",
+        "~sf245#wal14.1-#wal14.26"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2345,
+      "parallels": [
+        "t212.15",
+        "~mn128",
+        "~ma72",
+        "~sht-sutta75"
+      ],
+      "matched_root_ids": [
+        "mn128"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2347,
+      "parallels": [
+        "t5#t0160b08-#t0169c13",
+        "~dn16",
+        "~avs100",
+        "~avs40",
+        "~gf20",
+        "~sf245#wal1.1-#wal33.3",
+        "~sht-sutta5",
+        "~t1451.35"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2349,
+      "parallels": [
+        "t5#t0171a26-#t0175c22",
+        "~dn16",
+        "~avs100",
+        "~avs40",
+        "~gf20",
+        "~sf245#wal1.1-#wal33.3",
+        "~sht-sutta5",
+        "~t1451.35"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2350,
+      "parallels": [
+        "t5",
+        "~sn47.9",
+        "~dn16#2.21.1-#2.25.1",
+        "~sf245#wal14.1-#wal14.26"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2353,
+      "parallels": [
+        "t6#t0176a05-#t0185b13",
+        "~dn16",
+        "~avs100",
+        "~avs40",
+        "~gf20",
+        "~sf245#wal1.1-#wal33.3",
+        "~sht-sutta5",
+        "~t1451.35"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2355,
+      "parallels": [
+        "t6#t0186c16-#t0191a19",
+        "~dn16",
+        "~avs100",
+        "~avs40",
+        "~gf20",
+        "~sf245#wal1.1-#wal33.3",
+        "~sht-sutta5",
+        "~t1451.35"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2356,
+      "parallels": [
+        "t6",
+        "~sn47.9",
+        "~dn16#2.21.1-#2.25.1",
+        "~sf245#wal14.1-#wal14.26"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2357,
+      "parallels": [
+        "t7#t0191b05-#t0200c21",
+        "~dn16",
+        "~avs100",
+        "~avs40",
+        "~gf20",
+        "~sf245#wal1.1-#wal33.3",
+        "~sht-sutta5",
+        "~t1451.35"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2362,
+      "parallels": [
+        "thag15.2",
+        "an6.43#5.1-#20.1",
+        "ma118#t0608b25"
+      ],
+      "matched_root_ids": [
+        "an6.43"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2368,
+      "parallels": [
+        "sn51.10",
+        "ud6.1",
+        "~avs100",
+        "~avs40",
+        "~gf20",
+        "~sf245#wal1.1-#wal33.3",
+        "~sht-sutta5",
+        "~t1451.35",
+        "~an8.70",
+        "~ma36",
+        "~ea42.5",
+        "~dn16#3.1.1-#4.23.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2371,
+      "parallels": [
+        "ud8.5",
+        "~dn16",
+        "~avs100",
+        "~avs40",
+        "~gf20",
+        "~sf245#wal1.1-#wal33.3",
+        "~sht-sutta5",
+        "~t1451.35"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2372,
+      "parallels": [
+        "ud8.6",
+        "~dn16#1.19.1-#2.3.7",
+        "~pli-tv-kd6#28.1.1-#29.2.6",
+        "~avs100",
+        "~avs40",
+        "~gf20",
+        "~sf245#wal1.1-#wal33.3",
+        "~sht-sutta5",
+        "~t1451.35"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2373,
+      "parallels": [
+        "up1.005",
+        "~mn44",
+        "~ma210"
+      ],
+      "matched_root_ids": [
+        "mn44"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2378,
+      "parallels": [
+        "up3.064",
+        "~mn43"
+      ],
+      "matched_root_ids": [
+        "mn43"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2382,
+      "parallels": [
+        "up8.029",
+        "~mn22",
+        "~ma200"
+      ],
+      "matched_root_ids": [
+        "mn22"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 2385,
+      "parallels": [
+        "up9.008",
+        "~mn43"
+      ],
+      "matched_root_ids": [
+        "mn43"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 4053,
+      "parallels": [
+        "dhp230",
+        "an4.28#7.1",
+        "an4.6#9.1",
+        "an5.42#4.1",
+        "gdhp224-242#jb242",
+        "pdhp278-305#pdhp287",
+        "t210.25#vgns25.11",
+        "t213.29#vgns29.42",
+        "ud7.6#4.1",
+        "uv22#uv22.11",
+        "~t212.23#vgns23.10",
+        "~t212.30#vgns30.38",
+        "~t213.22#vgns22.10",
+        "uv-kg22#vuv458",
+        "uvs22#uvs22.10"
+      ],
+      "matched_root_ids": [
+        "an4.6"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 4285,
+      "parallels": [
+        "dhp3",
+        "Mūlasarvāstivādivinaya (Gilgit III.ii.184)",
+        "ja371#4.1",
+        "ja428#3.1",
+        "mn128#6.9",
+        "pdhp1-13#pdhp5",
+        "pli-tv-kd10#3.1.11",
+        "t212.15#vgns15.9",
+        "t213.14#vgns14.10",
+        "uv14#uv14.9",
+        "uv-kg14#vuv291"
+      ],
+      "matched_root_ids": [
+        "mn128"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 4391,
+      "parallels": [
+        "dhp328",
+        "Mūlasarvāstivādivinaya (Gilgit III.ii.185)",
+        "ja428#8.1",
+        "mn128#6.30",
+        "pdhp1-13#pdhp9",
+        "pli-tv-kd10#3.1.32",
+        "snp1.3#vns45",
+        "t210.31#vgns31.9",
+        "t212.15#vgns15.11",
+        "t213.14#vgns14.11",
+        "uv14#uv14.13",
+        "uv-kg14#vuv295",
+        "gf5b#salo25",
+        "ma72#t0535c09-#t0535c10",
+        "lzh-dg-kd9#t0882c19-#t0882c20"
+      ],
+      "matched_root_ids": [
+        "mn128"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 4395,
+      "mentions": [
+        "mn128#6.30",
+        "cnd23#134.1",
+        "tha-ap2#20.1"
+      ],
+      "matched_root_ids": [
+        "mn128"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 4407,
+      "parallels": [
+        "dhp329",
+        "Mūlasarvāstivādivinaya (Gilgit III.ii.185)",
+        "ja428#9.1",
+        "mn128#6.34",
+        "pdhp1-13#pdhp10",
+        "pli-tv-kd10#3.1.36",
+        "snp1.3#vns46",
+        "t210.31#vgns31.10",
+        "t212.15#vgns15.12",
+        "t213.14#vgns14.12-#vgns14.13",
+        "uv14#uv14.14",
+        "uv-kg14#vuv296",
+        "gf5b#salo26",
+        "ma72#t0535c11-#t0535c12",
+        "lzh-dg-kd9#t0882c21-#t0882c22"
+      ],
+      "matched_root_ids": [
+        "mn128"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 4411,
+      "mentions": [
+        "mn128#6.34",
+        "cnd23#140.1",
+        "tha-ap2#21.1"
+      ],
+      "matched_root_ids": [
+        "mn128"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 4424,
+      "parallels": [
+        "dhp330",
+        "Mūlasarvāstivādivinaya (Gilgit III.ii.185)",
+        "ja428#10.1",
+        "mn128#6.38",
+        "pdhp1-13#pdhp11",
+        "pli-tv-kd10#3.1.40",
+        "t210.2#vgns2.14",
+        "t210.31#vgns31.11",
+        "t212.15#vgns15.21",
+        "t213.14#vgns14.14",
+        "uv14#uv14.16",
+        "uv-kg14#vuv298",
+        "uvs14#uvs14.16"
+      ],
+      "matched_root_ids": [
+        "mn128"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 4653,
+      "parallels": [
+        "dhp4",
+        "Mūlasarvāstivādivinaya (Gilgit III.ii.184)",
+        "ja371#5.1",
+        "ja428#4.1",
+        "mn128#6.13",
+        "pdhp1-13#pdhp6",
+        "pli-tv-kd10#3.1.15",
+        "uv14#uv14.10",
+        "~t212.15#vgns15.9",
+        "~t213.14#vgns14.10",
+        "uv-kg14#vuv292",
+        "uvs14#uvs14.10"
+      ],
+      "matched_root_ids": [
+        "mn128"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 4727,
+      "parallels": [
+        "dhp5",
+        "Mūlasarvāstivādivinaya (Gilgit III.ii.184)",
+        "ja371#6.1",
+        "ja428#5.1",
+        "mn128#6.17",
+        "pdhp239-260#pdhp253",
+        "pli-tv-kd10#3.1.19",
+        "t210.9#vgns9.5",
+        "t212.15#vgns15.10",
+        "t213.14#vgns14.9",
+        "uv14#uv14.11",
+        "uv-kg14#vuv293"
+      ],
+      "matched_root_ids": [
+        "mn128"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 4779,
+      "parallels": [
+        "dhp6",
+        "Mūlasarvāstivādivinaya (Gilgit III.ii.183)",
+        "ja428#6.1",
+        "mn128#6.21",
+        "pdhp239-260#pdhp254",
+        "pli-tv-kd10#3.1.23",
+        "t210.9#vgns9.6",
+        "t213.14#vgns14.7",
+        "thag4.3#vns275",
+        "thag8.1#vns498",
+        "uv14#uv14.8",
+        "uv-kg14#vuv290"
+      ],
+      "matched_root_ids": [
+        "mn128"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5022,
+      "parallels": [
+        "t212.15#vgns15.9",
+        "~dhp4",
+        "~Mūlasarvāstivādivinaya (Gilgit III.ii.184)",
+        "~ja371#5.1",
+        "~ja428#4.1",
+        "~mn128#6.13",
+        "~pdhp1-13#pdhp6",
+        "~pli-tv-kd10#3.1.15",
+        "~uv14#uv14.10",
+        "~uv-kg14#vuv292",
+        "~uvs14#uvs14.10"
+      ],
+      "matched_root_ids": [
+        "mn128"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5024,
+      "parallels": [
+        "t212.23#vgns23.10",
+        "~dhp230",
+        "~an4.28#7.1",
+        "~an4.6#9.1",
+        "~an5.42#4.1",
+        "~gdhp224-242#jb242",
+        "~pdhp278-305#pdhp287",
+        "~t210.25#vgns25.11",
+        "~t213.29#vgns29.42",
+        "~ud7.6#4.1",
+        "~uv22#uv22.11",
+        "~uv-kg22#vuv458",
+        "~uvs22#uvs22.10"
+      ],
+      "matched_root_ids": [
+        "an4.6"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5027,
+      "parallels": [
+        "t212.30#vgns30.38",
+        "~dhp230",
+        "~an4.28#7.1",
+        "~an4.6#9.1",
+        "~an5.42#4.1",
+        "~gdhp224-242#jb242",
+        "~pdhp278-305#pdhp287",
+        "~t210.25#vgns25.11",
+        "~t213.29#vgns29.42",
+        "~ud7.6#4.1",
+        "~uv22#uv22.11",
+        "~uv-kg22#vuv458",
+        "~uvs22#uvs22.10"
+      ],
+      "matched_root_ids": [
+        "an4.6"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5072,
+      "parallels": [
+        "t213.14#vgns14.10",
+        "~dhp4",
+        "~Mūlasarvāstivādivinaya (Gilgit III.ii.184)",
+        "~ja371#5.1",
+        "~ja428#4.1",
+        "~mn128#6.13",
+        "~pdhp1-13#pdhp6",
+        "~pli-tv-kd10#3.1.15",
+        "~uv14#uv14.10",
+        "~uv-kg14#vuv292",
+        "~uvs14#uvs14.10"
+      ],
+      "matched_root_ids": [
+        "mn128"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5094,
+      "parallels": [
+        "t213.22#vgns22.10",
+        "~dhp230",
+        "~an4.28#7.1",
+        "~an4.6#9.1",
+        "~an5.42#4.1",
+        "~gdhp224-242#jb242",
+        "~pdhp278-305#pdhp287",
+        "~t210.25#vgns25.11",
+        "~t213.29#vgns29.42",
+        "~ud7.6#4.1",
+        "~uv22#uv22.11",
+        "~uv-kg22#vuv458",
+        "~uvs22#uvs22.10"
+      ],
+      "matched_root_ids": [
+        "an4.6"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5217,
+      "parallels": [
+        "uv14#uv14.7",
+        "uv-kg14#vuv289-#vuv290",
+        "ud5.9#3.1",
+        "mn128#6.5",
+        "ja428#2.1",
+        "pli-tv-kd10#3.1.7"
+      ],
+      "matched_root_ids": [
+        "mn128"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5254,
+      "parallels": [
+        "uv17#uv17.7",
+        "t212.18#vgns18.6",
+        "t213.17#vgns17.7",
+        "uv-kg17#vuv355",
+        "uvs17#uvs17.7",
+        "ud8.6#30.1",
+        "dn16#1.34.3",
+        "pli-tv-kd6#28.13.3"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5255,
+      "parallels": [
+        "ud8.6#22.1-#24.1",
+        "dn16#1.31.2-#1.31.10",
+        "pli-tv-kd6#28.11.1-#28.11.9"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5315,
+      "parallels": [
+        "uv22#uv22.10",
+        "t210.2#vgns2.23",
+        "t212.23#vgns23.9",
+        "t213.22#vgns22.11",
+        "uv-kg22#vuv457",
+        "uvs22#uvs22.9",
+        "an4.6#8.1"
+      ],
+      "matched_root_ids": [
+        "an4.6"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5323,
+      "parallels": [
+        "uv22#uv22.7",
+        "t212.23#vgns23.6",
+        "t213.22#vgns22.6",
+        "uv-kg22#vuv454",
+        "uvs22#uvs22.6",
+        "an4.6#7.1"
+      ],
+      "matched_root_ids": [
+        "an4.6"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5324,
+      "parallels": [
+        "uv22#uv22.8",
+        "t212.23#vgns23.7",
+        "t213.22#vgns22.7",
+        "uv-kg22#vuv455",
+        "uvs22#uvs22.7",
+        "an4.6#6.1"
+      ],
+      "matched_root_ids": [
+        "an4.6"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5325,
+      "parallels": [
+        "uv22#uv22.9",
+        "t210.2#vgns2.24",
+        "t212.23#vgns23.8",
+        "t213.22#vgns22.8",
+        "uv-kg22#vuv456",
+        "uvs22#uvs22.8",
+        "an4.6#5.1"
+      ],
+      "matched_root_ids": [
+        "an4.6"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5571,
+      "parallels": [
+        "iti73#3.1",
+        "snp3.12#vns760",
+        "sn5.6#5.1"
+      ],
+      "matched_root_ids": [
+        "snp3.12"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5572,
+      "parallels": [
+        "iti73#4.1",
+        "snp3.12#vns761"
+      ],
+      "matched_root_ids": [
+        "snp3.12"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5573,
+      "parallels": [
+        "iti41#3.1",
+        "~snp3.12#vns762"
+      ],
+      "matched_root_ids": [
+        "snp3.12"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5574,
+      "parallels": [
+        "~iti41#3.1",
+        "snp3.12#vns762"
+      ],
+      "matched_root_ids": [
+        "snp3.12"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5576,
+      "parallels": [
+        "uv32#uv32.47",
+        "t212.33#vgns33.33",
+        "t213.32#vgns32.30",
+        "uv-kg32#vuv875",
+        "uvs32#uvs32.43",
+        "ud4.9#4.1",
+        "snp3.12#vns752"
+      ],
+      "matched_root_ids": [
+        "snp3.12"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5729,
+      "parallels": [
+        "uv6#uv6.8",
+        "t212.7#vgns7.12",
+        "t213.6#vgns6.10",
+        "~g3dhp1-10#sc7",
+        "uv-kg6#vuv154",
+        "uvs6#uvs6.8",
+        "sn7.6#3.1",
+        "sn1.23#2.1"
+      ],
+      "matched_root_ids": [
+        "sn1.23"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5731,
+      "parallels": [
+        "~ja497#23.1",
+        "sn1.23#3.1",
+        "~sn11.19#4.1",
+        "sn7.6#4.1"
+      ],
+      "matched_root_ids": [
+        "sn1.23"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5732,
+      "parallels": [
+        "ja497#23.1",
+        "~sn1.23#3.1",
+        "~sn11.19#4.1",
+        "~sn7.6#4.1"
+      ],
+      "matched_root_ids": [
+        "sn1.23"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5733,
+      "parallels": [
+        "~ja497#23.1",
+        "~sn1.23#3.1",
+        "sn11.19#4.1",
+        "~sn7.6#4.1"
+      ],
+      "matched_root_ids": [
+        "sn1.23"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5791,
+      "parallels": [
+        "an1.439#1.1",
+        "dn16#3.24.1",
+        "mn77#23.1",
+        "an8.119#1.1",
+        "~an10.29#6.1",
+        "~an8.65#1.1"
+      ],
+      "matched_root_ids": [
+        "dn16",
+        "mn77",
+        "an10.29",
+        "an8.65"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5799,
+      "mentions": [
+        "dn16#6.28.17",
+        "bv29#12.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5810,
+      "parallels": [
+        "an10.106#1.1",
+        "dn34#2.3.111"
+      ],
+      "matched_root_ids": [
+        "dn34"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5816,
+      "parallels": [
+        "an10.176#1.1",
+        "dn16#4.13.1",
+        "ud8.5#1.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5820,
+      "parallels": [
+        "an10.19#1.1",
+        "dn33#3.3.50",
+        "dn34#2.3.67"
+      ],
+      "matched_root_ids": [
+        "dn33",
+        "dn34"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5822,
+      "mentions": [
+        "dn33#3.3.50",
+        "mnd1#81.1"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5823,
+      "mentions": [
+        "dn34#2.3.67",
+        "mnd1#81.1"
+      ],
+      "matched_root_ids": [
+        "dn34"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5824,
+      "parallels": [
+        "an10.2#1.1",
+        "an11.2#1.1"
+      ],
+      "matched_root_ids": [
+        "an10.2"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5825,
+      "mentions": [
+        "an10.2#1.1",
+        "ne37#165.1"
+      ],
+      "matched_root_ids": [
+        "an10.2"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5834,
+      "parallels": [
+        "an10.25#1.1",
+        "an10.29#4.1",
+        "dn33#3.3.35",
+        "dn34#2.3.35"
+      ],
+      "matched_root_ids": [
+        "an10.25",
+        "an10.29",
+        "dn33",
+        "dn34"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5835,
+      "parallels": [
+        "an10.29#6.1",
+        "an8.65#1.1",
+        "dn33#3.1.142",
+        "dn34#2.1.159",
+        "~an1.439#1.1",
+        "~dn16#3.24.1",
+        "~mn77#23.1",
+        "~an8.119#1.1"
+      ],
+      "matched_root_ids": [
+        "an10.29",
+        "an8.65",
+        "dn33",
+        "dn34",
+        "dn16",
+        "mn77"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5859,
+      "parallels": [
+        "an10.61#4.1",
+        "an3.95#6.1",
+        "an10.61#8.1",
+        "an10.62#4.1",
+        "an10.62#8.1",
+        "an4.147#2.1",
+        "sn55.38",
+        "sn12.23#7.1"
+      ],
+      "matched_root_ids": [
+        "an10.61"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5870,
+      "parallels": [
+        "an4.12#6.1-#8.1",
+        "iti111#8.1-#10.1"
+      ],
+      "matched_root_ids": [
+        "an4.12",
+        "iti111"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5871,
+      "parallels": [
+        "an4.12",
+        "~iti111"
+      ],
+      "matched_root_ids": [
+        "an4.12",
+        "iti111"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5872,
+      "parallels": [
+        "iti111",
+        "~an4.12"
+      ],
+      "matched_root_ids": [
+        "iti111",
+        "an4.12"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5873,
+      "parallels": [
+        "an10.71#2.1",
+        "an4.12#1.1",
+        "iti111#2.1",
+        "an10.17#1.1",
+        "dn33#3.3.4",
+        "dn34#2.3.2"
+      ],
+      "matched_root_ids": [
+        "an4.12",
+        "iti111",
+        "dn33",
+        "dn34"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5878,
+      "parallels": [
+        "an10.79#1.1",
+        "an9.29#1.1",
+        "an10.80#1.1",
+        "an9.30#1.1",
+        "dn33#3.2.4",
+        "dn34#2.2.34"
+      ],
+      "matched_root_ids": [
+        "dn33",
+        "dn34"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5883,
+      "mentions": [
+        "dn33#3.2.4",
+        "cnd7#62.1",
+        "ds2.3.2#87.1",
+        "mnd10#17.1",
+        "vb17#308.1",
+        "vb17#316.1"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5884,
+      "mentions": [
+        "dn34#2.2.34",
+        "cnd7#62.1",
+        "ds2.3.2#87.1",
+        "mnd10#17.1",
+        "vb17#308.1",
+        "vb17#316.1"
+      ],
+      "matched_root_ids": [
+        "dn34"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5898,
+      "parallels": [
+        "an11.11#3.1",
+        "an6.10#2.1"
+      ],
+      "matched_root_ids": [
+        "an6.10"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5900,
+      "mentions": [
+        "an6.10#2.1",
+        "ne13#8.1"
+      ],
+      "matched_root_ids": [
+        "an6.10"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5901,
+      "parallels": [
+        "an11.12#4.1",
+        "an6.8#1.1",
+        "dn33#2.2.112"
+      ],
+      "matched_root_ids": [
+        "an11.12",
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5905,
+      "parallels": [
+        "an11.2#7.1",
+        "sn22.5#1.1",
+        "sn35.99#1.1",
+        "sn56.1#1.1"
+      ],
+      "matched_root_ids": [
+        "sn22.5"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5907,
+      "mentions": [
+        "sn22.5#1.1",
+        "mil3.1.14#3.1",
+        "ne14#8.1",
+        "pe5#51.1"
+      ],
+      "matched_root_ids": [
+        "sn22.5"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5915,
+      "parallels": [
+        "an2.5#1.1",
+        "mn70#25.1",
+        "sn12.22#2.1"
+      ],
+      "matched_root_ids": [
+        "mn70"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5917,
+      "mentions": [
+        "mn70#25.1",
+        "mnd16#134.1",
+        "mnd3#17.1",
+        "cnd23#306.1"
+      ],
+      "matched_root_ids": [
+        "mn70"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5968,
+      "parallels": [
+        "an3.47",
+        "~ea22.5"
+      ],
+      "matched_root_ids": [
+        "an3.47"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5969,
+      "mentions": [
+        "an3.47",
+        "kv1.1#319.1-#320.1"
+      ],
+      "matched_root_ids": [
+        "an3.47"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5975,
+      "parallels": [
+        "an3.67#1.1",
+        "dn33#1.10.134"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5977,
+      "mentions": [
+        "dn33#1.10.134",
+        "kv15.3#7.1"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5978,
+      "parallels": [
+        "an3.69#1.1",
+        "sn45.1#2.1"
+      ],
+      "matched_root_ids": [
+        "sn45.1"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5980,
+      "mentions": [
+        "sn45.1#2.1",
+        "ne37#479.1",
+        "~pli-tv-pvr7#33.1"
+      ],
+      "matched_root_ids": [
+        "sn45.1"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5981,
+      "parallels": [
+        "an3.69#9.1",
+        "sn45.1#3.1"
+      ],
+      "matched_root_ids": [
+        "sn45.1"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5983,
+      "mentions": [
+        "sn45.1#3.1",
+        "ne37#471.1",
+        "~pli-tv-pvr7#33.1"
+      ],
+      "matched_root_ids": [
+        "sn45.1"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5984,
+      "mentions": [
+        "an3.70#29.1",
+        "vb18#181.1"
+      ],
+      "matched_root_ids": [
+        "an3.70"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 5985,
+      "parallels": [
+        "an3.70#35.1-#40.1",
+        "an8.42#10.1-#15.1"
+      ],
+      "matched_root_ids": [
+        "an3.70"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6012,
+      "parallels": [
+        "an4.160#4.1-#11.1",
+        "an5.156#1.1-#9.1"
+      ],
+      "matched_root_ids": [
+        "an4.160",
+        "an5.156"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6014,
+      "parallels": [
+        "an4.17#1.1",
+        "dn33#1.11.127"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6016,
+      "mentions": [
+        "dn33#1.11.127",
+        "pli-tv-pvr7#52.1",
+        "vb17#223.1"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6020,
+      "parallels": [
+        "an4.170",
+        "sa560"
+      ],
+      "matched_root_ids": [
+        "an4.170"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6021,
+      "mentions": [
+        "an4.170",
+        "ps2.1#1.1-#7.1"
+      ],
+      "matched_root_ids": [
+        "an4.170"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6027,
+      "mentions": [
+        "an4.191#1.1",
+        "pe8#268.1"
+      ],
+      "matched_root_ids": [
+        "an4.191"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6034,
+      "parallels": [
+        "an4.200#9.1",
+        "mn109#10.1",
+        "mn44#7.1",
+        "sn22.44#1.1",
+        "sn41.3#5.1"
+      ],
+      "matched_root_ids": [
+        "mn44"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6037,
+      "mentions": [
+        "mn44#7.1",
+        "ne20#4.1",
+        "ps1.2#65.1",
+        "vb17#136.1"
+      ],
+      "matched_root_ids": [
+        "mn44"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6040,
+      "parallels": [
+        "mn44#14.1-#21.2",
+        "sn41.6",
+        "sa568"
+      ],
+      "matched_root_ids": [
+        "mn44"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6046,
+      "parallels": [
+        "an4.232",
+        "dn33#1.11.153",
+        "mn57#7.1"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6048,
+      "mentions": [
+        "dn33#1.11.153",
+        "ne37#305.1"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6056,
+      "parallels": [
+        "an4.250#1.1",
+        "dn33#1.11.196"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6058,
+      "mentions": [
+        "dn33#1.11.196",
+        "pli-tv-pvr7#47.1",
+        "vb17#225.1"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6059,
+      "parallels": [
+        "an4.256",
+        "an4.32#1.1",
+        "an8.24#1.1",
+        "dn33#1.11.190"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6063,
+      "parallels": [
+        "an4.28#1.1-#3.1",
+        "dn33#1.11.63-#1.11.68"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6065,
+      "mentions": [
+        "dn33#1.11.63-#1.11.68",
+        "mnd16#222.1-#224.1"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6067,
+      "parallels": [
+        "an4.30#8.1",
+        "mn117#37.1",
+        "sn22.62#13.1"
+      ],
+      "matched_root_ids": [
+        "mn117"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6069,
+      "mentions": [
+        "mn117#37.1",
+        "kv1.6#94.1"
+      ],
+      "matched_root_ids": [
+        "mn117"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6079,
+      "parallels": [
+        "sn35.120#3.1",
+        "dn2#64.1",
+        "dn3#2.2.1",
+        "dn4#22.10",
+        "dn5#27.4",
+        "dn6#16.1",
+        "dn7#1.7",
+        "dn8#19.5",
+        "dn9#7.6",
+        "dn10#2.2.1",
+        "dn11#9-66.1",
+        "dn12#20-55.1",
+        "dn13#40-75.1",
+        "mn27#15.1",
+        "mn38#35.1",
+        "mn51#16.1",
+        "mn53#8.1",
+        "mn60#39.1",
+        "mn76#35-42.1",
+        "mn79#28.4",
+        "mn94#18.1",
+        "mn101#34.1",
+        "mn107#4.1",
+        "mn112#15.1",
+        "an4.14#1.1",
+        "an4.165#4.1",
+        "an4.198#11.1",
+        "an5.76#18.1",
+        "an5.140#11.1",
+        "an10.99#20.1",
+        "an11.17#6.1",
+        "mn39#8.1",
+        "sn35.127#4.1",
+        "sn35.240#2.1",
+        "an3.16#2.1",
+        "an4.37#3.1",
+        "mn33#20.1"
+      ],
+      "matched_root_ids": [
+        "mn107",
+        "an4.14"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6102,
+      "mentions": [
+        "mn107#4.1",
+        "mnd14#100.1",
+        "mnd14#103.1",
+        "kv18.9#4.1",
+        "kv10.3#6.1"
+      ],
+      "matched_root_ids": [
+        "mn107"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6104,
+      "mentions": [
+        "an4.14#1.1",
+        "mnd14#100.1",
+        "mnd14#103.1",
+        "kv18.9#4.1",
+        "kv10.3#6.1"
+      ],
+      "matched_root_ids": [
+        "an4.14"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6153,
+      "parallels": [
+        "an4.76#2.1-#6.1",
+        "dn16#6.5.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6160,
+      "parallels": [
+        "an4.9#2.1",
+        "iti105#3.1",
+        "iti15#3.1",
+        "snp3.12#vns746",
+        "sf199#tri14.92",
+        "t765.2#4.0"
+      ],
+      "matched_root_ids": [
+        "snp3.12"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6161,
+      "parallels": [
+        "an4.9#3.1",
+        "iti105#4.1",
+        "iti15#4.1",
+        "snp3.12#vns747",
+        "sf199#tri14.93",
+        "ja493#22.1",
+        "t765.2#6.0"
+      ],
+      "matched_root_ids": [
+        "snp3.12"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6170,
+      "parallels": [
+        "an5.130",
+        "dn33#2.1.28-#2.1.32"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6173,
+      "mentions": [
+        "dn33#2.1.28-#2.1.32",
+        "~pli-tv-pvr7#63.1",
+        "pli-tv-pvr17#142.1-#143.1"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6180,
+      "parallels": [
+        "an5.192#3.1",
+        "dn13#13.1",
+        "dn13#20.1",
+        "dn3#2.8.1",
+        "mn95#12.7",
+        "pli-tv-kd6#35.1.1"
+      ],
+      "matched_root_ids": [
+        "mn95"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6186,
+      "parallels": [
+        "an5.213",
+        "dn33#2.1.36-#2.1.47",
+        "pli-tv-kd6#28.4.2-#28.5.1",
+        "ud8.6#4.1-#13.1"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6187,
+      "parallels": [
+        "an5.213",
+        "~dn16#1.19.1-#2.3.7",
+        "~pli-tv-kd6#28.1.1-#29.2.6"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6197,
+      "parallels": [
+        "an6.1#2.1",
+        "dn33#2.2.24",
+        "mn140#10.1"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6199,
+      "mentions": [
+        "dn33#2.2.24",
+        "ps3.2#24.1",
+        "mnd13#126.1",
+        "cnd8#15.1"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6201,
+      "parallels": [
+        "an6.11",
+        "dn33#2.2.37-#2.2.48",
+        "an6.12",
+        "ea37.1",
+        "t1536.7#t0431b26-#t0432b16"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6203,
+      "mentions": [
+        "dn33#2.2.37-#2.2.48",
+        "pli-tv-pvr4#18.1-#23.1"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6207,
+      "parallels": [
+        "an6.2",
+        "ea37.5",
+        "dn34#1.7.83-#1.7.1"
+      ],
+      "matched_root_ids": [
+        "dn34"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6208,
+      "parallels": [
+        "an6.36",
+        "t1536.7#t0431a16-#t0431b25",
+        "dn33#2.2.50-#2.2.57",
+        "mn104#6.1-#7-11.1",
+        "pli-tv-kd14#14.3.1-#14.3.15"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6211,
+      "mentions": [
+        "dn33#2.2.50-#2.2.57",
+        "pli-tv-pvr4#14.1-#15.1"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6221,
+      "parallels": [
+        "an6.57",
+        "t1536.7#t0434a17-#t0435a03",
+        "~dn33#2.2.120"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6234,
+      "parallels": [
+        "an7.20#1.1",
+        "an7.42#5.1",
+        "dn33#2.3.16"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6235,
+      "parallels": [
+        "an7.27",
+        "dn16#1.10.2-#1.10.12"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6238,
+      "parallels": [
+        "an7.44",
+        "ea39.5",
+        "dn33#2.3.28-#2.3.41",
+        "dn34#1.8.1-#1.8.24"
+      ],
+      "matched_root_ids": [
+        "dn33",
+        "dn34"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6241,
+      "mentions": [
+        "dn33#2.3.28-#2.3.41",
+        "cnd18#22.1-#28.1"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6242,
+      "mentions": [
+        "dn34#1.8.1-#1.8.24",
+        "cnd18#22.1-#28.1"
+      ],
+      "matched_root_ids": [
+        "dn34"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6243,
+      "parallels": [
+        "an7.58#2.1-#3.1",
+        "dn33#1.10.62"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6245,
+      "mentions": [
+        "dn33#1.10.62",
+        "mil5.3.4#1.1"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6258,
+      "parallels": [
+        "an7.66#15.1-#16.1",
+        "dn16#4.3.3-#4.3.7",
+        "an4.1#4.1-#5.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6260,
+      "mentions": [
+        "dn16#4.3.3-#4.3.7",
+        "kv1.5#25.1-#26.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6286,
+      "parallels": [
+        "an8.29#1.1-#10.1",
+        "dn34#2.1.121-#2.1.145"
+      ],
+      "matched_root_ids": [
+        "dn34"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6287,
+      "parallels": [
+        "an8.30#1.1",
+        "dn34#2.1.149"
+      ],
+      "matched_root_ids": [
+        "dn34"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6291,
+      "parallels": [
+        "an8.31",
+        "t1536.9#t0441a18-#t0441c07",
+        "dn33#3.1.94"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6293,
+      "parallels": [
+        "an8.35",
+        "t1536.9#t0442c06-#t0442c22",
+        "dn33#3.1.97-#3.1.128"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6296,
+      "parallels": [
+        "an8.5#1.1",
+        "dn33#3.1.140"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6299,
+      "mentions": [
+        "dn33#3.1.140",
+        "ne37#326.1"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6305,
+      "parallels": [
+        "an8.53",
+        "pli-tv-kd20#5.1.1-#5.1.11"
+      ],
+      "matched_root_ids": [
+        "an8.53"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6312,
+      "parallels": [
+        "an8.65#1.1",
+        "~an1.439#1.1",
+        "~dn16#3.24.1",
+        "~mn77#23.1",
+        "~an8.119#1.1"
+      ],
+      "matched_root_ids": [
+        "an8.65",
+        "dn16",
+        "mn77"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6316,
+      "parallels": [
+        "an8.70",
+        "ma36",
+        "ea42.5",
+        "dn16#3.1.1-#4.23.1",
+        "~sn51.10",
+        "~ud6.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6320,
+      "mentions": [
+        "dn16#3.1.1-#4.23.1",
+        "~mil5.1.10",
+        "~kv11.5#6.1",
+        "~mil5.1.4#1.1-#2.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6321,
+      "parallels": [
+        "an8.80",
+        "t1536.9#t0441c08-#t0442c05",
+        "dn33#3.1.52-#3.1.89",
+        "dn34#2.1.84-#2.1.115"
+      ],
+      "matched_root_ids": [
+        "dn33",
+        "dn34"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6328,
+      "parallels": [
+        "an9.24",
+        "ea44.1",
+        "dn33#3.2.24-#3.2.41"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6330,
+      "parallels": [
+        "an9.31",
+        "dn33#3.2.82"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6332,
+      "mentions": [
+        "dn33#3.2.82",
+        "kv2.5#44.1"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6333,
+      "parallels": [
+        "an9.32",
+        "dn34#2.2.1-#2.2.5",
+        "~dn33#3.2.82"
+      ],
+      "matched_root_ids": [
+        "dn34",
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6334,
+      "parallels": [
+        "mn64#9.1-#15.1",
+        "mn52#4.1-#14.1",
+        "an9.36#2.1-#9.1",
+        "an11.16#4.1-#9.1",
+        "t1537.15#t0493c07"
+      ],
+      "matched_root_ids": [
+        "an9.36"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6335,
+      "mentions": [
+        "an9.36#2.1",
+        "mnd14#11.1",
+        "cnd15#7.1"
+      ],
+      "matched_root_ids": [
+        "an9.36"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6393,
+      "parallels": [
+        "dn10#2.23.1-#2.24.1",
+        "mn77#30.1"
+      ],
+      "matched_root_ids": [
+        "mn77"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6395,
+      "mentions": [
+        "mn77#30.1",
+        "ps3.2#16.1"
+      ],
+      "matched_root_ids": [
+        "mn77"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6426,
+      "mentions": [
+        "dn16#3.10.4",
+        "ne14#22.1",
+        "pe3#38.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6429,
+      "mentions": [
+        "dn16#3.42.1",
+        "~kv18.1#3.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6430,
+      "parallels": [
+        "dn16#4.5.1-#4.12.1",
+        "~pli-tv-kd6#40.1.1-#40.3.7"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6431,
+      "parallels": [
+        "dn16#4.20.6-#4.20.10",
+        "ud8.5#8.1-#9.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6432,
+      "mentions": [
+        "dn16#4.20.6-#4.20.10",
+        "~mil5.3.6#2.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6434,
+      "parallels": [
+        "dn16#4.39.1-#4.43.2",
+        "ud8.5#14.1-#23.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6435,
+      "mentions": [
+        "dn16#4.39.1-#4.43.2",
+        "~mil5.3.6#3.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6443,
+      "mentions": [
+        "dn16#4.43.2",
+        "pe2#30.1",
+        "~pe8#281.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6445,
+      "mentions": [
+        "dn16#5.10.1",
+        "~mil5.3.7#1.1",
+        "~mil7.7.2#2.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6446,
+      "mentions": [
+        "dn16#5.14.1",
+        "~mnd6#34.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6447,
+      "parallels": [
+        "dn16#5.17.1",
+        "~dn17#1.1.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6448,
+      "mentions": [
+        "dn16#5.27.1",
+        "~kv20.5#10.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6449,
+      "mentions": [
+        "dn16#5.27.11",
+        "~mil5.1.7#1.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6450,
+      "parallels": [
+        "dn16#6.1.1",
+        "~pli-tv-kd21#1.9.1-#1.11.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6451,
+      "mentions": [
+        "dn16#6.1.1",
+        "~mil5.1.1#12.1",
+        "~mil5.2.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6452,
+      "mentions": [
+        "dn16#6.8.1",
+        "~kv22.3#4.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6453,
+      "parallels": [
+        "dn16#6.10.15-#6.10.19",
+        "sn6.15#10.1-#11.1",
+        "thag16.9#vns905-#vns906"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6454,
+      "parallels": [
+        "dn16#6.19.1-#6.20.1",
+        "pli-tv-kd21#1.1.4-#1.1.22"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6455,
+      "parallels": [
+        "dn16#1.19.1-#2.3.7",
+        "pli-tv-kd6#28.1.1-#29.2.6",
+        "~ud8.6",
+        "~dn33#2.1.36-#2.1.47",
+        "~an5.213"
+      ],
+      "matched_root_ids": [
+        "dn16",
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6456,
+      "mentions": [
+        "dn16#1.19.1-#2.3.7",
+        "~kv5.8#5.1",
+        "~ne37#367.1-#369.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6458,
+      "parallels": [
+        "dn16#2.14.1-#2.20.1",
+        "pli-tv-kd6#30.3.1-#30.6.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6459,
+      "parallels": [
+        "dn17#1.1.1",
+        "~dn16#5.17.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6476,
+      "parallels": [
+        "dn22#22.24",
+        "mn10#47.1",
+        "sn47.1#2.1"
+      ],
+      "matched_root_ids": [
+        "dn22",
+        "mn10"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6477,
+      "mentions": [
+        "dn22#22.24",
+        "kv1.9#10.1"
+      ],
+      "matched_root_ids": [
+        "dn22"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6478,
+      "mentions": [
+        "mn10#47.1",
+        "kv1.9#10.1"
+      ],
+      "matched_root_ids": [
+        "mn10"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6480,
+      "parallels": [
+        "dn22#5.1",
+        "mn10#10.1"
+      ],
+      "matched_root_ids": [
+        "dn22",
+        "mn10"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6481,
+      "mentions": [
+        "dn22#5.1",
+        "ne17#22.1",
+        "vb7#2.1"
+      ],
+      "matched_root_ids": [
+        "dn22"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6482,
+      "mentions": [
+        "mn10#10.1",
+        "ne17#22.1",
+        "vb7#2.1"
+      ],
+      "matched_root_ids": [
+        "mn10"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6483,
+      "parallels": [
+        "dn22#17.1",
+        "mn10#44.1",
+        "mn9#14-18.1"
+      ],
+      "matched_root_ids": [
+        "dn22",
+        "mn10"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6484,
+      "parallels": [
+        "dn22#18.1-#21.31",
+        "~mn9#14-18.1"
+      ],
+      "matched_root_ids": [
+        "dn22"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6485,
+      "mentions": [
+        "dn22#18.1-#21.31",
+        "ps1.1#180.1-#202.1",
+        "vb4#2.1-#51.1",
+        "~mnd6#39.1"
+      ],
+      "matched_root_ids": [
+        "dn22"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6486,
+      "parallels": [
+        "dn22#19.1",
+        "~pli-tv-kd1#6.20.1"
+      ],
+      "matched_root_ids": [
+        "dn22"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6487,
+      "mentions": [
+        "dn22#19.1",
+        "~kv13.10#6.1",
+        "~kv13.9#8.1"
+      ],
+      "matched_root_ids": [
+        "dn22"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6504,
+      "parallels": [
+        "dn33#1.11.51",
+        "arv10"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6505,
+      "mentions": [
+        "dn33#1.11.51",
+        "cnd23#94.1"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6507,
+      "parallels": [
+        "dn33#2.1.36-#2.1.47",
+        "~dn16#1.19.1-#2.3.7",
+        "~pli-tv-kd6#28.1.1-#29.2.6"
+      ],
+      "matched_root_ids": [
+        "dn33",
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6508,
+      "mentions": [
+        "dn33#2.2.20-#2.2.22",
+        "~pli-tv-pvr7#81.1"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6509,
+      "parallels": [
+        "dn33#2.2.120",
+        "~an6.57",
+        "~t1536.7#t0434a17-#t0435a03"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6510,
+      "mentions": [
+        "dn33#2.3.10-#2.3.12",
+        "pli-tv-pvr7#105.1-#106.1"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6511,
+      "parallels": [
+        "dn33#3.2.82",
+        "~an9.32",
+        "~dn34#2.2.1-#2.2.5"
+      ],
+      "matched_root_ids": [
+        "dn33",
+        "dn34"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6512,
+      "parallels": [
+        "dn33#3.3.1",
+        "mn108#13.1"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6513,
+      "parallels": [
+        "dn33#1.10.12",
+        "~dn34#1.4.5"
+      ],
+      "matched_root_ids": [
+        "dn33",
+        "dn34"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6514,
+      "mentions": [
+        "dn33#1.10.58",
+        "pe2#37.1",
+        "kv21.7#2.1",
+        "kv21.8#2.1",
+        "ne21#27.1"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6515,
+      "parallels": [
+        "dn33#1.10.114",
+        "pli-tv-bu-vb-pj1#8.1.17"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6516,
+      "mentions": [
+        "dn34#1.3.5-#1.3.11",
+        "pe6#27.1"
+      ],
+      "matched_root_ids": [
+        "dn34"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6517,
+      "parallels": [
+        "dn34#1.4.5",
+        "~dn33#1.10.12"
+      ],
+      "matched_root_ids": [
+        "dn34",
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6518,
+      "mentions": [
+        "dn34#1.4.5",
+        "kv18.7#16.1",
+        "kv9.7#3.1"
+      ],
+      "matched_root_ids": [
+        "dn34"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6519,
+      "parallels": [
+        "dn4#6.1-#6.35",
+        "dn5#7.1-#7.35",
+        "~mn95#9.1-#9.25"
+      ],
+      "matched_root_ids": [
+        "mn95"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6532,
+      "parallels": [
+        "ea22.5",
+        "~an3.47"
+      ],
+      "matched_root_ids": [
+        "an3.47"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6533,
+      "parallels": [
+        "ea24.8",
+        "~mn31",
+        "~ma185",
+        "~mn128",
+        "~ma72",
+        "~sht-sutta75"
+      ],
+      "matched_root_ids": [
+        "mn128"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6534,
+      "parallels": [
+        "mn31#1.1-#10.1",
+        "mn128#8.1-#15.1"
+      ],
+      "matched_root_ids": [
+        "mn128"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6591,
+      "parallels": [
+        "ja371#4.1-#6.1",
+        "~mn128#5.1-#6.38",
+        "~ja428",
+        "~pli-tv-kd10#3.1.1-#3.1.40"
+      ],
+      "matched_root_ids": [
+        "mn128"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6702,
+      "parallels": [
+        "ja95",
+        "dn17#2.17.5",
+        "dn16#6.10.10",
+        "sn15.20#8.1",
+        "sn6.15#6.1",
+        "thag20.1#vns1168",
+        "sn1.11#5.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6703,
+      "parallels": [
+        "dn16#6.10.3",
+        "sn6.15#4.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6704,
+      "parallels": [
+        "dn16#6.10.24",
+        "sn6.15#8.1",
+        "thag17.3#vns1049",
+        "~ja547#155.1",
+        "~ja547#19.1",
+        "~ja547#472.1",
+        "~ja547#635.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6705,
+      "parallels": [
+        "ja547#155.1",
+        "ja547#19.1",
+        "ja547#472.1",
+        "ja547#635.1",
+        "~dn16#6.10.24",
+        "~sn6.15#8.1",
+        "~thag17.3#vns1049"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6709,
+      "mentions": [
+        "dn16#6.10.10",
+        "tha-ap21#4.1",
+        "tha-ap429#13.1",
+        "tha-ap341#13.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6728,
+      "parallels": [
+        "mn100#6.1-#39.1",
+        "mn26#14.1-#16.11",
+        "mn36#4.1-#42.1",
+        "~mn85",
+        "~mn20",
+        "~mn4#22-26.1-#31.1",
+        "~ma101"
+      ],
+      "matched_root_ids": [
+        "mn20"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6740,
+      "mentions": [
+        "mn107#14.29",
+        "cnd9#31.1",
+        "mnd2#34.1"
+      ],
+      "matched_root_ids": [
+        "mn107"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6743,
+      "parallels": [
+        "mn118#16.1-#22.1",
+        "mn62#24.1-#30.3",
+        "pli-tv-bu-vb-pj3#1.3.4-#1.3.19",
+        "sn54.1",
+        "sa803",
+        "~sa-3.15",
+        "~sa815",
+        "~sht-sutta84",
+        "~arv20"
+      ],
+      "matched_root_ids": [
+        "mn118",
+        "mn62"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6749,
+      "parallels": [
+        "mn128#1.1",
+        "pli-tv-kd10#2.2.1"
+      ],
+      "matched_root_ids": [
+        "mn128"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6750,
+      "parallels": [
+        "mn128#5.1-#6.38",
+        "ja428",
+        "pli-tv-kd10#3.1.1-#3.1.40",
+        "~ja371#4.1-#6.1",
+        "~ma72",
+        "~sht-sutta75"
+      ],
+      "matched_root_ids": [
+        "mn128"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6761,
+      "mentions": [
+        "mn133#5.1-#5.13",
+        "ne37#216.1-#219.1",
+        "tha-ap550#20.1-#23.1"
+      ],
+      "matched_root_ids": [
+        "mn133"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6762,
+      "mentions": [
+        "mn134#3.1-#3.13",
+        "ne37#216.1-#219.1",
+        "tha-ap550#20.1-#23.1"
+      ],
+      "matched_root_ids": [
+        "mn134"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6763,
+      "parallels": [
+        "mn131#3.1-#3.13",
+        "mn132#3.2-#3.14",
+        "mn133#5.1-#5.13",
+        "mn134#3.1-#3.13",
+        "~ja538#121.1"
+      ],
+      "matched_root_ids": [
+        "mn133",
+        "mn134"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6764,
+      "parallels": [
+        "~mn131#3.1-#3.13",
+        "~mn132#3.2-#3.14",
+        "~mn133#5.1-#5.13",
+        "~mn134#3.1-#3.13",
+        "ja538#121.1"
+      ],
+      "matched_root_ids": [
+        "mn133",
+        "mn134"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6767,
+      "mentions": [
+        "mn133#15.1",
+        "~mnd10#13.1"
+      ],
+      "matched_root_ids": [
+        "mn133"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6783,
+      "mentions": [
+        "mn148#1.1",
+        "ne4#1.1"
+      ],
+      "matched_root_ids": [
+        "mn148"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6784,
+      "mentions": [
+        "mn149#10.1",
+        "kv20.5#9.1"
+      ],
+      "matched_root_ids": [
+        "mn149"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6785,
+      "mentions": [
+        "mn152#16.1",
+        "ps3.2#19.1"
+      ],
+      "matched_root_ids": [
+        "mn152"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6786,
+      "mentions": [
+        "mn19#20.1",
+        "kv1.1#220.1"
+      ],
+      "matched_root_ids": [
+        "mn19"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6787,
+      "parallels": [
+        "mn2#3.1",
+        "sn12.23#1.1",
+        "iti102#2.1",
+        "sn22.101#1.1",
+        "sn56.25#1.1"
+      ],
+      "matched_root_ids": [
+        "mn2"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6788,
+      "mentions": [
+        "mn2#3.1",
+        "kv2.3#16.1",
+        "kv2.2#27.1"
+      ],
+      "matched_root_ids": [
+        "mn2"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6793,
+      "parallels": [
+        "mn20#7.1",
+        "~mn85#20.1"
+      ],
+      "matched_root_ids": [
+        "mn20"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6794,
+      "parallels": [
+        "mn20",
+        "ma101",
+        "~mn100#6.1-#39.1",
+        "~mn26#14.1-#16.11",
+        "~mn36#4.1-#42.1"
+      ],
+      "matched_root_ids": [
+        "mn20"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6795,
+      "parallels": [
+        "mn21#20.1",
+        "mn28#24.1",
+        "mn28#9.1"
+      ],
+      "matched_root_ids": [
+        "mn28"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6796,
+      "parallels": [
+        "mn22#1.1-#6.1",
+        "pli-tv-bu-vb-pc68#1.1-#1.32",
+        "pli-tv-kd11#32.1.1-#32.3.6"
+      ],
+      "matched_root_ids": [
+        "mn22"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6797,
+      "parallels": [
+        "mn22#8.11",
+        "pli-tv-bu-vb-pc68#1.32",
+        "pli-tv-kd11#32.3.6"
+      ],
+      "matched_root_ids": [
+        "mn22"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6798,
+      "mentions": [
+        "mn22#8.11",
+        "cnd23#248.1"
+      ],
+      "matched_root_ids": [
+        "mn22"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6801,
+      "mentions": [
+        "mn22#22.1",
+        "mnd6#33.1"
+      ],
+      "matched_root_ids": [
+        "mn22"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6802,
+      "mentions": [
+        "mn22#25.1-#25.8",
+        "kv1.1#348.1"
+      ],
+      "matched_root_ids": [
+        "mn22"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6806,
+      "mentions": [
+        "mn28#26.1",
+        "kv22.8#2.1-#3.1"
+      ],
+      "matched_root_ids": [
+        "mn28"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6817,
+      "parallels": [
+        "mn50#24.1",
+        "thag20.1#vns1196"
+      ],
+      "matched_root_ids": [
+        "mn50"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6830,
+      "parallels": [
+        "mn60#35.1",
+        "mn51#5.1",
+        "dn33#1.11.204"
+      ],
+      "matched_root_ids": [
+        "dn33"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6832,
+      "parallels": [
+        "mn54#18.1",
+        "sn35.244#3.1"
+      ],
+      "matched_root_ids": [
+        "sn35.244"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6835,
+      "mentions": [
+        "mn62#17.1",
+        "~mil7.4.6#6.1"
+      ],
+      "matched_root_ids": [
+        "mn62"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6836,
+      "mentions": [
+        "mn62#15.1",
+        "~mil7.4.3#6.1"
+      ],
+      "matched_root_ids": [
+        "mn62"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6837,
+      "mentions": [
+        "mn66#1.1",
+        "kv16.3#3.1"
+      ],
+      "matched_root_ids": [
+        "mn66"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6847,
+      "mentions": [
+        "mn77#9.1",
+        "mil5.5.2#1.1"
+      ],
+      "matched_root_ids": [
+        "mn77"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6848,
+      "mentions": [
+        "mn78#4.1",
+        "mnd13#25.1",
+        "mnd4#22.1"
+      ],
+      "matched_root_ids": [
+        "mn78"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6856,
+      "parallels": [
+        "mn85#20.1",
+        "~mn20#7.1"
+      ],
+      "matched_root_ids": [
+        "mn20"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6877,
+      "parallels": [
+        "mn9#14-18.1",
+        "~dn22#18.1-#21.31"
+      ],
+      "matched_root_ids": [
+        "dn22"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 6886,
+      "parallels": [
+        "mn95#9.1-#9.25",
+        "~dn4#6.1-#6.35",
+        "~dn5#7.1-#7.35"
+      ],
+      "matched_root_ids": [
+        "mn95"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 7008,
+      "parallels": [
+        "pli-tv-kd1#6.20.1",
+        "~dn22#19.1"
+      ],
+      "matched_root_ids": [
+        "dn22"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 7048,
+      "parallels": [
+        "pli-tv-kd21#1.9.1-#1.11.1",
+        "an3.125#2.1",
+        "~dn16#6.1.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 7052,
+      "parallels": [
+        "pli-tv-kd6#40.1.1-#40.3.7",
+        "~an4.180",
+        "~dn16#4.5.1-#4.12.1",
+        "~ea28.5",
+        "~sf245#wal24.1-#wal24.52",
+        "~da2#t0017b29-#t0018a23"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 7075,
+      "parallels": [
+        "sa-3.15",
+        "~mn118#16.1-#22.1",
+        "~mn62#24.1-#30.3",
+        "~pli-tv-bu-vb-pj3#1.3.4-#1.3.19",
+        "~sn54.1",
+        "~sa803"
+      ],
+      "matched_root_ids": [
+        "mn118",
+        "mn62"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 7121,
+      "parallels": [
+        "sn12.16#2.1-#3.1",
+        "sn35.155#2.1"
+      ],
+      "matched_root_ids": [
+        "sn12.16",
+        "sn35.155"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 7127,
+      "mentions": [
+        "sn12.61#4.1",
+        "kv2.7#6.1"
+      ],
+      "matched_root_ids": [
+        "sn12.61"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 7129,
+      "mentions": [
+        "sn12.65#7.1",
+        "~mil5.5.4#1.1"
+      ],
+      "matched_root_ids": [
+        "sn12.65"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 7197,
+      "parallels": [
+        "sn22.59#2.1-#5.1",
+        "pli-tv-kd1#6.38.2-#6.41.1"
+      ],
+      "matched_root_ids": [
+        "sn22.59"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 7198,
+      "mentions": [
+        "sn22.59#2.1-#5.1",
+        "cnd19#37.1-#41.1"
+      ],
+      "matched_root_ids": [
+        "sn22.59"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 7231,
+      "parallels": [
+        "sn35.136#2.1-#9.1",
+        "snp3.12#vns765-#vns772"
+      ],
+      "matched_root_ids": [
+        "snp3.12"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 7290,
+      "mentions": [
+        "sn36.21#2.1-#3.1",
+        "mil5.1.8#12.1-#13.1"
+      ],
+      "matched_root_ids": [
+        "sn36.21"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 7324,
+      "mentions": [
+        "sn47.2#2.1",
+        "mil7.3.7#1.1"
+      ],
+      "matched_root_ids": [
+        "sn47.2"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 7345,
+      "parallels": [
+        "sn56.21#4.1-#5.1",
+        "dn16#2.3.3-#2.3.7",
+        "pli-tv-kd6#29.2.2-#29.2.6"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 7347,
+      "mentions": [
+        "dn16#2.3.3-#2.3.7",
+        "ne37#368.1-#369.1"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 7349,
+      "mentions": [
+        "sn56.30#2.1",
+        "kv2.9#26.1"
+      ],
+      "matched_root_ids": [
+        "sn56.30"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 7367,
+      "parallels": [
+        "sn7.6#2.1-#5.1",
+        "sn1.23",
+        "sa-2.173",
+        "sa599"
+      ],
+      "matched_root_ids": [
+        "sn1.23"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 7374,
+      "mentions": [
+        "sn1.23#2.1",
+        "pe2#69.1",
+        "mil3.1.9#6.1"
+      ],
+      "matched_root_ids": [
+        "sn1.23"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 7493,
+      "mentions": [
+        "snp3.12#vns752",
+        "pe1#112.1"
+      ],
+      "matched_root_ids": [
+        "snp3.12"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 7853,
+      "parallels": [
+        "snp5.4#vns1055",
+        "an3.32#6.1",
+        "an4.41#6.1"
+      ],
+      "matched_root_ids": [
+        "an4.41"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 7856,
+      "mentions": [
+        "an4.41#6.1",
+        "cnd2#17.1",
+        "cnd7#57.1"
+      ],
+      "matched_root_ids": [
+        "an4.41"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    },
+    {
+      "index": 7944,
+      "parallels": [
+        "thag3.13#vns257",
+        "sn6.14#7.1",
+        "dn16#3.51.17"
+      ],
+      "matched_root_ids": [
+        "dn16"
+      ],
+      "disposition": "route-to-existing-review-or-examine"
+    }
+  ]
+}
