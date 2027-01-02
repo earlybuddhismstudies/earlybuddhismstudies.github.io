@@ -166,3 +166,7 @@ Founder request, 28 December 2026. Extend **Early Buddhist Texts** with a chrono
 ## 2 January 2027 — Second Mātṛkā division content review completed
 
 [uddana-uttaragrantha-matrka-second-complete-20270102.json](uddana-uttaragrantha-matrka-second-complete-20270102.json): all 99 provisional D cues, 98 substantive relations in both editions; cue 48 combined monk/novice heading without independent monk answer; cue 49 recovered; 38 selected print surfaces examined, seven OCR placeholder lines confirmed present in print. Fortnightly ethical review, consent, mutual dependence and correction, practical rules and two types of schism. Third division and other recensions remain open.
+
+## 2 January 2027 — Third Mātṛkā division, cues 1–38
+
+[uddana-uttaragrantha-matrka-third-expansion-20270102.json](uddana-uttaragrantha-matrka-third-expansion-20270102.json): 38/118 D cues reviewed in both editions, 18 selected print surfaces, three OCR placeholder lines with actual print text, ethical/institutional distinction, duties, meal contemplation of conditions/dependent arising, forest study of sūtra/Vinaya/Mātṛkā. Resume at cue 39 (D line 4611 and Q line 4367).
