@@ -5,7 +5,7 @@
   "status": "partial",
   "primary_corpus_commit": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
   "relationship_commit": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
-  "relationship_count": 310,
+  "relationship_count": 314,
   "family_count": 39,
   "interpretation": "Relationship rows are directed index records, including mentions and resemblances; not counts of independent witnesses or reviewed parallels.",
   "families": {
@@ -141,14 +141,26 @@
       }
     },
     "sn22.122": {
-      "relationships": [],
+      "relationships": [
+        [
+          "sa259",
+          "full",
+          "sn22.122-123"
+        ],
+        [
+          "sn22.122-123",
+          "full",
+          "sa259"
+        ]
+      ],
       "status": "bounded-direct-review",
       "reviewed": [
         "sn22.122",
         "sa259",
-        "ea34.1"
+        "ea34.1",
+        "SN 22.123:1–4 (direct full received Pāli text, EBS pinned corpus)"
       ],
-      "finding": "Three sources retain non-identification before liberation; different answers about arahant practice. Pāli names pleasant abiding and mindfulness/clear comprehension; SĀ 259 includes further attainment wording; EĀ rejects premise that arahant needs further contemplation."
+      "finding": "Three sources retain non-identification before liberation; different answers about arahant practice. Pāli names pleasant abiding and mindfulness/clear comprehension; SĀ 259 includes further attainment wording; EĀ rejects premise that arahant needs further contemplation. Catalogue reciprocal range keys now explicitly recorded; not additional Chinese independent witnesses. The paired discourse SN 22.123 takes the well-instructed monk (sutavā) rather than the ethically disciplined monk (sīlavā) as its starting point. The same wise attention to the five grasping aggregates can lead to stream-entry, and the same contemplation continues through the remaining fruits. The arahant has no further task or accumulation; cultivation is for pleasant abiding here and now and mindfulness with clear comprehension. SĀ 259 is indexed to the pair SN 22.122–123, not to two independent Chinese witnesses."
     },
     "sn22.89": {
       "relationships": [
@@ -354,10 +366,10 @@
         "T 1536 T XXVI 394a24–b15 (direct focal read; EBS research memory mn140-bounded-quotations-20270102)",
         "T 211 T IV 580c19 onward (Pukkusāti narrative; later reception)"
       ],
-      "reused": "texts/mn140.html: full received MN140, MĀ162, T511 and Derge Up 1.041; selected Peking Q5595 tu 38a2–46b5 image comparison, not full collation.",
-      "finding": "MN 140:31, SN 35.248:3 and later Mnd 6:89 overlap the nine conceivings but differ in conclusion. AN 6.1 and the later three six-domain equanimity formulas correspond more closely to each other than MN140:10; DN33 shares exploration formula. EBS direct reviewed T1536 attributed four maxima, AKBh, Chinese and Tibetan comparison, T1545 and Śikṣāsamuccaya distinct Pitṛputrasamāgama. T211 later narrative begins royal exchange, not independent full early sutta. No historical priority claim.",
+      "reused": "texts/mn140.html: full received MN140, MĀ162, T511 and Derge Up 1.041; selected Peking Q5595 tu 38a2–46b5 image comparison, not full collation. EBS source reviews mn140-adhitthana-reception-20270102, mn140-title-formula-reception-20270102, mn140-bendall-original-20270102 and an361-ma13-ethical-agency-20270102.",
+      "finding": "MN 140:31, SN 35.248:3 and later Mnd 6:89 overlap the nine conceivings but differ in conclusion. AN 6.1 and the later three six-domain equanimity formulas correspond more closely to each other than MN140:10; DN33 shares exploration formula. EBS direct reviewed T1536 attributed four maxima, AKBh, Chinese and Tibetan comparison, T1545 and Śikṣāsamuccaya distinct Pitṛputrasamāgama. T211 later narrative begins royal exchange, not independent full early sutta. No historical priority claim. EBS verified the Bendall 1902 printed edition of the distinct six-element quotation and reviewed MN 140 related four-foundation material in DN 33, DĀ 9 and SF 253. The latter is fragmentary: wisdom and partial truth are preserved, relinquishment supplied. The D 4115 title attestation, Rudrāyaṇa narrative and T 310 / D 60 material are reception or thematic analogues, not additional complete MN 140 recensions.",
       "remaining": [
-        "Title attestations and additional edition/manuscript leads in EBS mn140-bounded-quotations-20270102; further Sūtra context comparison if relevant."
+        "S510 R1 Stache-Rosen p24 original print unavailable; EBS research memory an361-ma13-ethical-agency-20270102 reports Berlin scans rate-limited. No independent manuscript collation claimed."
       ]
     },
     "mn151": {
@@ -1429,7 +1441,20 @@
           "edition": "GRETIL, revised Pradhan 1975 / Shastri 1998",
           "scope": "pp. 449.17–18 and 472.8–9; later reception evidence only; not 1967 print or manuscript collation"
         }
-      ]
+      ],
+      "source_access_update": {
+        "id": "Senior 5 (CKM237), Glass 2007 p136 ll18–19",
+        "status": "catalogue and secondary description only; original edition lines inaccessible",
+        "attempts": [
+          "https://gandhari.org/main/plugins/catalog/?search=CKM0237&section=manuscripts",
+          "https://books.google.com/books?id=2Y-_pqi2wYAC&pg=PA136",
+          "https://books.google.com/books?id=2Y-_pqi2wYAC&pg=PA175",
+          "https://www.andrewglass.org/phd.php",
+          "https://andrewglass.org/phd.php",
+          "https://asian.washington.edu/ebmp-publications",
+          "https://www.academia.edu/35761884/Introduction_The_Senior_Manuscripts_In_Andrew_Glass_Four_G%C4%81ndh%C4%81r%C4%AB_Sa%E1%B9%83yukt%C4%81gama_S%C5%ABtras_Senior_Kharo%E1%B9%A3%E1%B9%ADh%C4%AB_Fragment_5_2007"
+        ]
+      }
     },
     "sn22.47": {
       "relationships": [
@@ -1554,6 +1579,11 @@
           "sn22.5"
         ],
         [
+          "sa65",
+          "full",
+          "sn22.5-6"
+        ],
+        [
           "sn22.5",
           "resembling",
           "sa59-60"
@@ -1589,6 +1619,11 @@
           "pe5#51.1"
         ],
         [
+          "sn22.5-6",
+          "full",
+          "sa65"
+        ],
+        [
           "sn35.99#1.1",
           "full",
           "sn22.5#1.1"
@@ -1613,7 +1648,7 @@
         "Ne 14:8",
         "Pe 5:51"
       ],
-      "finding": "Pāli relishing of each aggregate is grasping and conditions becoming; SĀ65 analyses all three feeling tones and relishing/attachment, grasping and becoming; SN22.6 explicitly refers back to the preceding exposition. SĀ59 separates different origin conditions; SĀ60 stresses non-attachment and release. Segment relations and late citations share opening, not entire chain. No universal lexical equivalence between pleasure and relishing inferred."
+      "finding": "Pāli relishing of each aggregate is grasping and conditions becoming; SĀ65 analyses all three feeling tones and relishing/attachment, grasping and becoming; SN22.6 explicitly refers back to the preceding exposition. SĀ59 separates different origin conditions; SĀ60 stresses non-attachment and release. Segment relations and late citations share opening, not entire chain. No universal lexical equivalence between pleasure and relishing inferred. Catalogue reciprocal range keys now explicitly recorded; not additional Chinese independent witnesses."
     },
     "an6.63": {
       "relationships": [
@@ -2511,10 +2546,10 @@
     }
   ],
   "remaining": [
-    "39 families with bounded direct or reused review; the SN12.1–2 range adds 16 directed catalogue records to SN12.2 (sum now 310). Indexed locus work complete within received scope except SF256 diplomatic Sūtra16 alignment; continue related title/reception leads, broader Indic witnesses, and edition/manuscript checks. Do not equate catalogue coverage with exhaustive collation.",
+    "39 families with bounded direct or reused review; all exact, segment, and numeric range keys audited (314 directed catalogue records). SN 22.123 directly checked in pinned corpus. Indexed loci covered within received scope; SF256 diplomatic Sūtra16 alignment, S510 R1 original print, Senior 5 original lines, SHT I11 individual wording and Peking D1 edition still unresolved. Do not equate catalogue coverage with exhaustive collation.",
     "Review relevant Vinaya, Sanskrit, Tibetan and Gāndhārī witness leads beyond index; distinguish absence from unavailable witnesses.",
     "Compare remaining Tibetan edition witnesses and full manuscript/orthographic apparatus if accessible; focal Peking Up 9.031, 9.014 and 7.006 checks complete.",
-    "Complete bilingual rendering, illustration, page-factory validation and public publication."
+    "Illustration generated, converted to unique EBS 540 × 360 WebP, local image validation passed. Complete bilingual rendering, editorial review, page-factory validation and public publication."
   ],
   "last_review": "2027-01-02",
   "research_rounds": [
@@ -2792,6 +2827,21 @@
       ],
       "conclusion": "The received versions of the SN 12.1–2 analytical family distinguish four forms of clinging, including adherence to a doctrine of self, from three domains of existence: sensual, form and formless. SĀ 298, T 124, SF 165, SF 238 and D 211 explicitly preserve these classifications and the transition from clinging through existence to birth of beings. EĀ 49.5 and the extended Arthaviniścaya section likewise describe three domains, although their definitions and framing vary. The four kinds of clinging are a broader category than self-doctrine alone, and birth is not defined simply as the formation of a momentary identity. This is strong counterevidence to reducing bhava to conscious identity-making while leaving open how appropriation sustains renewed existence in practice. MN 2:7–11 links speculative views about self to unwise attention and directs the disciple instead towards the four truths. SN 12.20:5, SĀ 296 and SF 163 link the ending of similar speculations to insight into dependent arising and conditioned phenomena. The distinction is pedagogical, not proof that only one contemplative framework works. The Sanskrit Abhidharmakośabhāṣya passage at GRETIL [133|19–134|02] and its Chinese counterparts actually cite the latter conditionality formulation, not uniquely MN 2. Its nearby momentary account of the chain is a later scholastic explanation, not an early discourse statement. The separate Tibetan citation (D 4094 nyu 94a4–94b2) and T 1545 explicitly preserve the six-view exposition from MN 2-related material. The Derge transcription repeats the negative self-view in its first two entries; a focal inspection of the faded Peking Q 5595 thu 142b image also appears to show both negative readings. These are tentative edition readings, not a reconstruction of the lost Indic source. The direct Pāli and Chinese discourse witnesses distinguish both affirmative and negative self-views. The explicitly attributed extracts in T 1536 (T XXVI 394c01–395a09) preserve four practical categories from the discourse on restraining influxes: prudent avoidance, use of needed requisites, removal of sensual, hostile and harmful thoughts, and endurance. The four requisites and the active effort formula are more detailed than a bare list; they do not establish that every kind of restraint on its own ends all influxes. Mnd 16:217–220 likewise preserves all four requisite reflections, as later formula reuse. The later T 1509 mentions seven methods but does not quote their content at this locus; T 1545 cites the seven and discusses them in its own system. MN 2 and its complete discourse counterparts remain the early evidence. T 1536 separately quotes the four maxima of MN 140-related material (394a24–b15): penetrative knowledge, unshakeable release, relinquishing appropriation and ending greed, hatred and delusion. The parallel reinforces the distinction between practical purification and its culmination.",
       "source_notes": "SF256 source retrieval challenge at Halle handle and API, historic MENAdoc link redirects; prior descriptive identification retained. No additional independent Sanskrit version counted. T1509 and T1579 Chinese later contexts directly read, not authority for early doctrine. Selected Tibetan print image only."
+    },
+    {
+      "date": "2027-01-02",
+      "decision": "Complete exact/segment/numeric range key audit, SN 22.123 direct read, reuse EBS MN140 and agency reviews, Senior 5 access attempt",
+      "direct_sources": [
+        "https://suttacentral.net/sn22.123/pli/ms#2.1"
+      ],
+      "reused_sources": [
+        "mn140-adhitthana-reception-20270102",
+        "mn140-title-formula-reception-20270102",
+        "mn140-bendall-original-20270102",
+        "an361-ma13-ethical-agency-20270102"
+      ],
+      "conclusion": "The paired discourse SN 22.123 takes the well-instructed monk (sutavā) rather than the ethically disciplined monk (sīlavā) as its starting point. The same wise attention to the five grasping aggregates can lead to stream-entry, and the same contemplation continues through the remaining fruits. The arahant has no further task or accumulation; cultivation is for pleasant abiding here and now and mindfulness with clear comprehension. SĀ 259 is indexed to the pair SN 22.122–123, not to two independent Chinese witnesses. The comparative AN 3.61 and MĀ 13 review also rules out reading conditionality as fatalism: the Buddha challenges explanations that make past action, a creator or lack of causes responsible for everything experienced. Both received traditions connect conditional experience with discernment and practice; their lists and exposition differ. This is compatible with agency without a permanent controller, not an assertion of unconditioned free will.",
+      "source_notes": "The Gāndhārī Senior 5 (CKM 237) vegetation-simile lead remains a related partial passage, not a complete MN 22 parallel. The catalogue, editor’s introduction and publication details identify the discourse; the original lines in Glass 2007 p. 136 ll. 18–19 could not be retrieved through the catalogue, Google Books page preview or the author’s formerly listed dissertation page. Do not equate that bibliographic confirmation with direct reading. The S510 R1 and SF256 original editions and individual SHT I11 manuscript wording remain separately logged limitations."
     }
   ],
   "propagation_rounds": [
@@ -3064,7 +3114,7 @@
     },
     {
       "date": "2027-01-02",
-      "status": "committed to main; new public anchors not yet verified",
+      "status": "published; public anchor verification completed",
       "updates": [
         {
           "path": "study/anatta/index.html",
@@ -3088,11 +3138,11 @@
         }
       ],
       "translations": "English and Swedish paragraph maps updated; thematic study remains draft.",
-      "publication_verification": "Commit ccd1d74ffdf42b02999d4d66ae83ffb3a18a12a1, five HTTP 200 pages but absent new anchors on 2 Jan 2027. EBS Pages publication run for exact commit cancelled; later main publication needs verification."
+      "publication_verification": "Five exact live anchors verified in prior continuation (commit ccd1d74ffdf42b02999d4d66ae83ffb3a18a12a1)."
     },
     {
       "date": "2027-01-02",
-      "status": "prepared for main; public verification pending",
+      "status": "published; public anchor verification completed",
       "updates": [
         {
           "path": "study/bhava/index.html",
@@ -3113,6 +3163,22 @@
         {
           "path": "research.html",
           "anchor": "selfmaking-range-witnesses-20270102"
+        }
+      ],
+      "translations": "English and Swedish paragraph maps; thematic draft remains unpublished.",
+      "publication_verification": "Commit 8695b792f7ec024e0b626d0eb2fccd398987ae1f: all five HTTP 200 pages contained the exact new anchors on 2 Jan 2027, after factory recovery."
+    },
+    {
+      "date": "2027-01-02",
+      "status": "prepared for main; public verification pending",
+      "updates": [
+        {
+          "path": "study/anatta/index.html",
+          "anchor": "sutavanta-range-20270102"
+        },
+        {
+          "path": "research.html",
+          "anchor": "selfmaking-range-audit-20270102"
         }
       ],
       "translations": "English and Swedish paragraph maps; thematic draft remains unpublished.",
