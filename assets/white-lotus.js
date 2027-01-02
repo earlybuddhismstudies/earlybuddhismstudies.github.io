@@ -264,6 +264,7 @@ function homeQuote(){
 }
 // Individual Textual Studies. Other text pages retain the grove.
 const themeArt = new Map([
+ ["/self-making-and-the-path-to-liberation.html","Symbolic sepia drawing of a quiet woodland path and a fallen leaf floating freely downstream."],
  ["/one-path-many-perspectives.html","Symbolic drawing of a mound of earth approached by four paths at a crossroads."],
  ["/speech-in-early-buddhism.html","Symbolic illustration of two cross-legged monastics in a grove, one speaking gently with an open hand and the other listening quietly."],
  ["/rethinking-the-threefold-training.html","A renunciant seated cross-legged beneath a mature tree beside a quiet path, in fine sepia ink and wash."],

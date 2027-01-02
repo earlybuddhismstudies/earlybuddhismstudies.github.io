@@ -1,0 +1,993 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-02",
+  "study": "self-making-and-the-path-to-liberation",
+  "scope": "Focal Pedurma critical notes in original-language OCR; four additional received manuscript edition loci; preliminary RKTS handlist screen and exact-source access, not diplomatic collation.",
+  "ebs_first": [
+    "_maintainers/reviews/self-making-ksudraka-editions-20270102.json",
+    "_maintainers/reviews/self-making-pravrajyavastu-pedurma-urga-20270102.json",
+    "prior source catalogue RKTS collections and OpenPecha pin"
+  ],
+  "pedurma": {
+    "base": [
+      {
+        "name": "A6-base",
+        "url": "https://raw.githubusercontent.com/OpenPecha-Data/IADF3F6EC/1526cd0a66165c15315b0ea3901005de159cdc69/IADF3F6EC.opf/base/6003.txt",
+        "status": 200,
+        "bytes": 4243772,
+        "sha256": "08d1839df9f329ed86e32031836b142c4dabb1871b398cd211447ebf2295a6de"
+      },
+      {
+        "name": "A6-pages",
+        "url": "https://raw.githubusercontent.com/OpenPecha-Data/IADF3F6EC/1526cd0a66165c15315b0ea3901005de159cdc69/IADF3F6EC.opf/layers/6003/Pagination.yml?full=1",
+        "status": 200,
+        "bytes": 132531,
+        "sha256": "eedcf9cf26851be950323e52f06c10860534587e864719156d91b9cd48c934d3"
+      }
+    ],
+    "apparatus_print_page": 967,
+    "note_base_pages": "756–758",
+    "image": 984,
+    "offsets": [
+      1472520,
+      1474679
+    ],
+    "note_to_p758_literal": "༩ «གཡུང་»«ལི་»«པེ་»«སྣར་»«ཅོ་»ལྔ།",
+    "finding": "The Pedurma comparative notes (vol. 11, printed p. 967, notes to pp. 756–758; pinned OpenPecha OCR, image 984) preserve an especially useful control. The note to p. 758 lists 'five' for Yongle, Lithang, Peking, Narthang and Cone, whereas A's Derge-based body gives four. The actual J Lithang folio 312a.3 and RKTS transcription give four; retain that discrepancy with the apparatus, not a harmonized edition label. The note to p. 756 and preceding narrative are pertinent: D da 312b.6–7/313a.1 reports Kauṇḍinya released and four others obtaining the Dhamma eye, then four released at the third recitation. Q ne 295b.7–8 reads five already in the earlier report. J da 311a.1–3 reads five earlier and four at the later address/release; H da 477b.3–6 reads five then four in its two earlier reports, then four in the later passage. The figures therefore vary within editions as well as across them; neither numeric consistency nor the oldest reading may be inferred by majority vote. The Pedurma original apparatus scan returned 401, so exact note numerals and all minor readings remain OCR-level.",
+    "image_access": {
+      "name": "A-apparatus.jpg",
+      "url": "https://iiif.bdrc.io/bdr:I1PD96794::I1PD967940984.jpg/full/max/0/default.jpg",
+      "error": "HTTP Error 401: Unauthorized"
+    }
+  },
+  "prior_editions": {
+    "source_images": [
+      {
+        "name": "D312b.jpg",
+        "url": "https://iiif.bdrc.io/bdr:I0896::08960626.tif/full/max/0/default.jpg",
+        "status": 200,
+        "sha256": "3a2dec90ed785a5cb63c1de890643899d1cc2b45c2e6c8909e9fea24ad74d6bd",
+        "size": [
+          2100,
+          327
+        ]
+      },
+      {
+        "name": "D313a.jpg",
+        "url": "https://iiif.bdrc.io/bdr:I0896::08960627.tif/full/max/0/default.jpg",
+        "status": 200,
+        "sha256": "56aec5c62b19fd0068602a81c8cd86a933d67a835d195886e389e776a12f4914",
+        "size": [
+          2075,
+          322
+        ]
+      },
+      {
+        "name": "Q295b.jpg",
+        "url": "https://iiif.bdrc.io/bdr:I1PD106755::I1PD1067550593.jpg/full/max/0/default.jpg",
+        "status": 200,
+        "sha256": "09c26ff263944528a8f6e2550bc2914184b8465f3ea27a21817c11e88de45d65",
+        "size": [
+          5402,
+          1489
+        ]
+      },
+      {
+        "name": "H477b.jpg",
+        "url": "https://iiif.bdrc.io/bdr:I4037::40370958.tif/full/max/0/default.jpg",
+        "status": 200,
+        "sha256": "a00d18458e4b7029ad92d26dd2cbea0083021b0cbf098186a3090e4c0d26530c",
+        "size": [
+          1646,
+          425
+        ]
+      },
+      {
+        "name": "H478a.jpg",
+        "url": "https://iiif.bdrc.io/bdr:I4037::40370959.tif/full/max/0/default.jpg",
+        "status": 200,
+        "sha256": "37e9a15f99362b6751080e052ad999a27bc5bd68dabc7eec78c3bfd11377f2ef",
+        "size": [
+          1646,
+          425
+        ]
+      },
+      {
+        "name": "J311a.jpg",
+        "url": "https://iiif.bdrc.io/bdr:I1KG9878::I1KG98780623.jpg/full/max/0/default.jpg",
+        "status": 200,
+        "sha256": "c1dccdbcafa9891096a063a8738bba95e8d1c85a21838bfcf2c364b4ac0a965a",
+        "size": [
+          2808,
+          954
+        ]
+      },
+      {
+        "name": "S458a.jpg",
+        "url": "https://iiif.bdrc.io/bdr:I3717::37170923.tif/full/max/0/default.jpg",
+        "status": 200,
+        "sha256": "6adcd3792e857ed40544d5069ac890a93569a58b4e8375a5cc26f51506311d93",
+        "size": [
+          2189,
+          456
+        ]
+      }
+    ],
+    "J312a.3": "Focal scan recropped; lHag ma bzhi po visible. J311a first-report scan inspected but faded, exact first counts taken from RKTS. Apparatus lists lnga for Lithang.",
+    "D": "312b.6–7 and 313a.1 scans inspected, count four; previous D314a.1 reused.",
+    "H": "477b image inspected, five/ four visible; H478a downloaded not separately inspected; e-text 478a.3 counts four.",
+    "Q": "295b scan inspected, count based on e-text because low contrast; prior 296b.6 scan five.",
+    "S": "458a scan inspected, both earlier counts e-text five.",
+    "L326b.7": "Recropped image supports five; C366a.7 worn, N673a.5 obscured, neither glyph independently certified."
+  },
+  "handlists": {
+    "access": [
+      {
+        "name": "Cz-handlist",
+        "url": "https://www.rkts.org/data/collections/Cz/Cz.xml",
+        "status": 200,
+        "bytes": 293121,
+        "sha256": "6b9b4dc222d2bd1be93f44c4be1e68bd515c18b71dda3d53c90cd69e91fb3629"
+      },
+      {
+        "name": "Dd-handlist",
+        "url": "https://www.rkts.org/data/collections/Dd/Dd.xml",
+        "status": 200,
+        "bytes": 295979,
+        "sha256": "0312afb90922a7ef5670b6c67a15d6823d81fa0a9189262639d08ba1a5b2e8db"
+      },
+      {
+        "name": "Dk-handlist",
+        "url": "https://www.rkts.org/data/collections/Dk/Dk.xml",
+        "status": 200,
+        "bytes": 291226,
+        "sha256": "3f0f0a23a67e947e7f22654c6b77708b65eeee85533eed0a4e3b6182fdd929ae"
+      },
+      {
+        "name": "Dr-handlist",
+        "url": "https://www.rkts.org/data/collections/Dr/Dr.xml",
+        "status": 200,
+        "bytes": 299087,
+        "sha256": "008af617d56cf157c86c0d7ba0d5c308f2757aab74de44ebc3e21bf94020dcdb"
+      },
+      {
+        "name": "F-handlist",
+        "url": "https://www.rkts.org/data/collections/F/F.xml",
+        "status": 200,
+        "bytes": 213396,
+        "sha256": "7a21cf435012c3f901aa5437e5ada0cb441758c5b559c36b362bde83e9e6389d"
+      },
+      {
+        "name": "Gt-handlist",
+        "url": "https://www.rkts.org/data/collections/Gt/Gt.xml",
+        "status": 200,
+        "bytes": 233795,
+        "sha256": "27618f939089b13285c79d1c3281fba6fc5fc9eb30c73b7fe0b68b2bf2d53c35"
+      },
+      {
+        "name": "He-handlist",
+        "url": "https://www.rkts.org/data/collections/He/He.xml",
+        "status": 200,
+        "bytes": 87608,
+        "sha256": "e2404681bc9ca6c43a6c65bf98e513063e5fac870e0e36adee9a385e18e4b041"
+      },
+      {
+        "name": "Hi-handlist",
+        "url": "https://www.rkts.org/data/collections/Hi/Hi.xml",
+        "status": 200,
+        "bytes": 45745,
+        "sha256": "91dcc5666d04dd177120aa4e8602894a89cc7bba12601b6afe15695233c2f5f3"
+      },
+      {
+        "name": "Np-handlist",
+        "url": "https://www.rkts.org/data/collections/Np/Np.xml",
+        "status": 200,
+        "bytes": 231724,
+        "sha256": "34f16e58ddb59fc895055086cf25a911018e8ca77567209a21b5fe5535445173"
+      },
+      {
+        "name": "Pj-handlist",
+        "url": "https://www.rkts.org/data/collections/Pj/Pj.xml",
+        "status": 200,
+        "bytes": 310530,
+        "sha256": "bc3d137481235a1f36e3aca3c0121bce0b6256a0e87c384aea5b5f853971714c"
+      },
+      {
+        "name": "Pz-handlist",
+        "url": "https://www.rkts.org/data/collections/Pz/Pz.xml",
+        "status": 200,
+        "bytes": 306518,
+        "sha256": "ae6bf8e60ef0aa17454d5e4d62a0ddadadf12b57cf53b787b5c9701498066278"
+      },
+      {
+        "name": "T-handlist",
+        "url": "https://www.rkts.org/data/collections/T/T.xml",
+        "status": 200,
+        "bytes": 15747,
+        "sha256": "99383b635340402cd0f9a5c855c1bf1b45a5812389df992166592447a26e9ba5"
+      },
+      {
+        "name": "Ts-handlist",
+        "url": "https://www.rkts.org/data/collections/Ts/Ts.xml",
+        "status": 200,
+        "bytes": 27715,
+        "sha256": "298f380baeb852b2cfc143774949fc658124785ad14c6205ccb151764a041644"
+      },
+      {
+        "name": "Ty-handlist",
+        "url": "https://www.rkts.org/data/collections/Ty/Ty.xml",
+        "status": 200,
+        "bytes": 229435,
+        "sha256": "f462b2e9cc2ec3e41db4b767b0e91cb9a4b6d655e1cdf554e7aa65eead407072"
+      },
+      {
+        "name": "Z-handlist",
+        "url": "https://www.rkts.org/data/collections/Z/Z.xml",
+        "status": 200,
+        "bytes": 217109,
+        "sha256": "b99e792d34f2df7b361f38565d83b9f8a6c10a131482edb02fa6f15c27b5d05f"
+      }
+    ],
+    "results": {
+      "Cz": {
+        "records": 855,
+        "matches": [
+          {
+            "ref": "Cz032-001",
+            "rnb": "57",
+            "rkts": "6",
+            "cat": "K",
+            "vol": "EAP570-4-1-32",
+            "sec": "'dul ba",
+            "debp": "1",
+            "debf": "b",
+            "debl": "1",
+            "finp": "427",
+            "finf": "a",
+            "finl": "7",
+            "tib": "'dul ba phran tshegs kyi gzhi"
+          },
+          {
+            "ref": "Cz032-001",
+            "rnb": "57",
+            "rkts": "6",
+            "cat": "K",
+            "vol": "EAP570-4-1-33",
+            "sec": "'dul ba",
+            "debp": "1",
+            "debf": "b",
+            "debl": "1",
+            "finp": "479",
+            "finf": "a",
+            "finl": "6",
+            "tib": "'dul ba phran tshegs kyi gzhi"
+          }
+        ]
+      },
+      "Dd": {
+        "records": 1151,
+        "matches": [
+          {
+            "ref": "Dd023-001",
+            "rkts": "6",
+            "cat": "K",
+            "vol": "EAP570-5-1-23",
+            "sec": "'dul ba",
+            "debp": "1",
+            "debf": "b",
+            "debl": "1",
+            "finp": "407",
+            "finf": "a",
+            "finl": "6",
+            "tib": "'dul ba phran tshegs kyi gzhi"
+          },
+          {
+            "ref": "Dd023-001",
+            "rkts": "6",
+            "cat": "K",
+            "vol": "EAP570-5-1-24",
+            "sec": "'dul ba",
+            "debp": "1",
+            "debf": "b",
+            "debl": "1",
+            "finp": "420",
+            "finf": "a",
+            "finl": "5",
+            "tib": "'dul ba phran tshegs kyi gzhi"
+          }
+        ]
+      },
+      "Dk": {
+        "records": 848,
+        "matches": [
+          {
+            "ref": "Dk016-001",
+            "rnb": "56",
+            "rkts": "6",
+            "cat": "K",
+            "vol": "EAP570-1-1-16",
+            "sec": "'dul ba",
+            "debp": "1",
+            "debf": "b",
+            "debl": "1",
+            "finp": "576",
+            "finf": "a",
+            "finl": "6",
+            "tib": "'dul ba phran tshegs kyi gzhi"
+          },
+          {
+            "ref": "Dk016-001",
+            "rnb": "56",
+            "rkts": "6",
+            "cat": "K",
+            "vol": "EAP570-1-1-17",
+            "sec": "'dul ba",
+            "debp": "1",
+            "debf": "b",
+            "debl": "1",
+            "finp": "527",
+            "finf": "a",
+            "finl": "6",
+            "tib": "'dul ba phran tshegs kyi gzhi"
+          }
+        ]
+      },
+      "Dr": {
+        "records": 1140,
+        "matches": [
+          {
+            "ref": "Dr1037",
+            "rnb": "1085",
+            "rkts": "6",
+            "cat": "K",
+            "vol": "NPM103",
+            "sec": "'dul ba",
+            "debp": "11123",
+            "debf": "a",
+            "debl": "7",
+            "finp": "396",
+            "finf": "a",
+            "finl": "8",
+            "tib": "'dul ba phran tshegs kyi gzhi"
+          },
+          {
+            "ref": "Dr1037",
+            "rnb": "1085",
+            "rkts": "6",
+            "cat": "K",
+            "vol": "NPM104",
+            "sec": "'dul ba",
+            "debp": "2",
+            "debf": "a",
+            "debl": "1",
+            "finp": "396",
+            "finf": "a",
+            "finl": "8",
+            "tib": "'dul ba phran tshegs kyi gzhi"
+          },
+          {
+            "ref": "Dr1037",
+            "rnb": "1085",
+            "rkts": "6",
+            "cat": "K",
+            "vol": "NPM105",
+            "sec": "'dul ba",
+            "debp": "2",
+            "debf": "a",
+            "debl": "1",
+            "finp": "340",
+            "finf": "a",
+            "finl": "7",
+            "tib": "'dul ba phran tshegs kyi gzhi"
+          }
+        ]
+      },
+      "F": {
+        "records": 818,
+        "matches": [
+          {
+            "ref": "F3",
+            "rnb": "3",
+            "rkts": "6",
+            "cat": "K",
+            "vol": "1KG14019",
+            "sec": "'dul ba",
+            "debp": "1",
+            "debf": "b",
+            "debl": "1",
+            "finp": "458",
+            "finf": "a",
+            "finl": "7",
+            "tib": "'dul ba phran tshegs kyi gzhi"
+          },
+          {
+            "ref": "F3",
+            "rnb": "3",
+            "rkts": "6",
+            "cat": "K",
+            "vol": "1KG14020",
+            "sec": "'dul ba",
+            "debp": "1",
+            "debf": "b",
+            "debl": "1",
+            "finp": "425",
+            "finf": "a",
+            "finl": "6",
+            "tib": "'dul ba phran tshegs kyi gzhi"
+          }
+        ]
+      },
+      "Gt": {
+        "records": 851,
+        "matches": [
+          {
+            "ref": "Gt096-001",
+            "rnb": "807",
+            "rkts": "6",
+            "cat": "K",
+            "vol": "EAP039-1-1-10-9",
+            "sec": "'dul ba",
+            "debp": "1",
+            "debf": "b",
+            "debl": "1",
+            "finp": "426",
+            "finf": "a",
+            "finl": "6",
+            "tib": "'dul ba phran tshegs kyi gzhi"
+          },
+          {
+            "ref": "Gt096-001",
+            "rnb": "807",
+            "rkts": "6",
+            "cat": "K",
+            "vol": "EAP039-1-1-10-10",
+            "sec": "'dul ba",
+            "debp": "1",
+            "debf": "b",
+            "debl": "1",
+            "finp": "456",
+            "finf": "a",
+            "finl": "7",
+            "tib": "'dul ba phran tshegs kyi gzhi"
+          }
+        ]
+      },
+      "He": {
+        "records": 339,
+        "matches": [
+          {
+            "ref": "He9.1",
+            "rnb": "4",
+            "rkts": "6",
+            "cat": "K",
+            "vol": "4CZ75266",
+            "sec": "'dul ba",
+            "debp": "1",
+            "debf": "b",
+            "debl": "1",
+            "finp": "362",
+            "finf": "a",
+            "finl": "8",
+            "tib": null
+          },
+          {
+            "ref": "He9.1",
+            "rnb": "4",
+            "rkts": "6",
+            "cat": "K",
+            "vol": "4CZ75267",
+            "sec": "'dul ba",
+            "debp": "1",
+            "debf": "b",
+            "debl": "1",
+            "finp": "311",
+            "finf": "a",
+            "finl": "5",
+            "tib": null
+          }
+        ]
+      },
+      "Hi": {
+        "records": 186,
+        "matches": [
+          {
+            "ref": "Hi09.01",
+            "rnb": "4",
+            "rkts": "6",
+            "cat": "K",
+            "vol": "I1BL117",
+            "sec": "'dul ba",
+            "debp": "24",
+            "debf": "a",
+            "debl": "1",
+            "finp": "356",
+            "finf": "b",
+            "finl": "7",
+            "tib": null
+          }
+        ]
+      },
+      "Np": {
+        "records": 849,
+        "matches": [
+          {
+            "ref": "Np067-001",
+            "rnb": "738",
+            "rkts": "6",
+            "cat": "K",
+            "vol": "EAP310-2-1-67",
+            "sec": "'dul ba",
+            "debp": "1",
+            "debf": "b",
+            "debl": "1",
+            "finp": "501",
+            "finf": "a",
+            "finl": "6",
+            "tib": "'dul ba phran tshegs kyi gzhi"
+          },
+          {
+            "ref": "Np067-001",
+            "rnb": "738",
+            "rkts": "6",
+            "cat": "K",
+            "vol": "EAP310-2-1-68",
+            "sec": "'dul ba",
+            "debp": "1",
+            "debf": "b",
+            "debl": "1",
+            "finp": "510",
+            "finf": "a",
+            "finl": "7",
+            "tib": "'dul ba phran tshegs kyi gzhi"
+          }
+        ]
+      },
+      "Pj": {
+        "records": 1145,
+        "matches": [
+          {
+            "ref": "Pj029-001",
+            "rnb": "57",
+            "rkts": "6",
+            "cat": "K",
+            "vol": "EAP570-6-1-29",
+            "sec": "'dul ba",
+            "debp": "1",
+            "debf": "b",
+            "debl": "1",
+            "finp": "346",
+            "finf": "a",
+            "finl": "7",
+            "tib": "'dul ba phran tshegs kyi gzhi"
+          },
+          {
+            "ref": "Pj029-001",
+            "rnb": "57",
+            "rkts": "6",
+            "cat": "K",
+            "vol": "EAP570-6-1-30",
+            "sec": "'dul ba",
+            "debp": "1",
+            "debf": "b",
+            "debl": "1",
+            "finp": "380",
+            "finf": "a",
+            "finl": "7",
+            "tib": "'dul ba phran tshegs kyi gzhi"
+          }
+        ]
+      },
+      "Pz": {
+        "records": 1138,
+        "matches": [
+          {
+            "ref": "Pz030-001",
+            "rnb": "53",
+            "rkts": "6",
+            "cat": "K",
+            "vol": "EAP570-7-1-30",
+            "sec": "'dul ba",
+            "debp": "1",
+            "debf": "b",
+            "debl": "1",
+            "finp": "367",
+            "finf": "a",
+            "finl": "7",
+            "tib": "'dul ba phran tshegs kyi gzhi"
+          },
+          {
+            "ref": "Pz030-001",
+            "rnb": "53",
+            "rkts": "6",
+            "cat": "K",
+            "vol": "EAP570-7-1-31",
+            "sec": "'dul ba",
+            "debp": "1",
+            "debf": "b",
+            "debl": "1",
+            "finp": "333",
+            "finf": "a",
+            "finl": "7",
+            "tib": "'dul ba phran tshegs kyi gzhi"
+          }
+        ]
+      },
+      "T": {
+        "records": 54,
+        "matches": []
+      },
+      "Ts": {
+        "records": 108,
+        "matches": []
+      },
+      "Ty": {
+        "records": 852,
+        "matches": [
+          {
+            "ref": "Ty009-001",
+            "rnb": "6",
+            "rkts": "6",
+            "cat": "K",
+            "vol": "2KG209871",
+            "sec": "'dul ba",
+            "debp": "1",
+            "debf": "b",
+            "debl": "1",
+            "finp": "452",
+            "finf": "a",
+            "finl": "7",
+            "tib": "'dul ba phran tshegs kyi gzhi"
+          },
+          {
+            "ref": "Ty009-001",
+            "rnb": "6",
+            "rkts": "6",
+            "cat": "K",
+            "vol": "2KG209872",
+            "sec": "'dul ba",
+            "debp": "1",
+            "debf": "b",
+            "debl": "1",
+            "finp": "456",
+            "finf": "a",
+            "finl": "7",
+            "tib": "'dul ba phran tshegs kyi gzhi"
+          },
+          {
+            "ref": "Ty011-001",
+            "rnb": "7",
+            "rkts": "6",
+            "cat": "K",
+            "vol": "2KG209873",
+            "sec": "'dul ba",
+            "debp": "1",
+            "debf": "b",
+            "debl": "1",
+            "finp": "126",
+            "finf": "b",
+            "finl": "4",
+            "tib": "'dul ba gzhung bla ma"
+          }
+        ]
+      },
+      "Z": {
+        "records": 815,
+        "matches": [
+          {
+            "ref": "Z6",
+            "rnb": "6",
+            "rkts": "6",
+            "cat": "K",
+            "vol": "1PD127468",
+            "sec": "'dul ba",
+            "debp": "1",
+            "debf": "b",
+            "debl": "1",
+            "finp": "487",
+            "finf": "a",
+            "finl": "7",
+            "tib": "'dul ba phran tshegs kyi gzhi"
+          },
+          {
+            "ref": "Z6",
+            "rnb": "6",
+            "rkts": "6",
+            "cat": "K",
+            "vol": "1PD127469",
+            "sec": "'dul ba",
+            "debp": "1",
+            "debf": "b",
+            "debl": "1",
+            "finp": "522",
+            "finf": "a",
+            "finl": "8",
+            "tib": "'dul ba phran tshegs kyi gzhi"
+          }
+        ]
+      }
+    },
+    "additional_positive_image_routing_pending": [
+      "Dd",
+      "Dk",
+      "Dr",
+      "Gt",
+      "Hi",
+      "Np",
+      "Pj",
+      "Pz",
+      "Z"
+    ],
+    "no_record_in_supplied_handlist": [
+      "T",
+      "Ts"
+    ],
+    "warning": "No record is not proof of absent text. Y and other collections without handlists not claimably checked; Y via Pedurma apparatus only."
+  },
+  "electronic_access": [
+    {
+      "name": "Cz-32-etext",
+      "url": "https://www.rkts.org/data/etexts/1Cz/032.txt",
+      "status": 200,
+      "bytes": 1070957,
+      "sha256": "adab6a1139afc049a89fa45f58dc62ab336824ad684af2cffd110e1754754d9a"
+    },
+    {
+      "name": "Cz-33-etext",
+      "url": "https://www.rkts.org/data/etexts/1Cz/033.txt",
+      "status": 200,
+      "bytes": 1197483,
+      "sha256": "92e68902b50b115b2e14a00be3993a226cd4cb90fbd7a3e6131ea937c9bcc19c"
+    },
+    {
+      "name": "F-9-etext",
+      "url": "https://www.rkts.org/data/etexts/1F/009.txt",
+      "status": 200,
+      "bytes": 1296067,
+      "sha256": "ecbb53604d0de497cfcfa8a3b60a127206529e37067b93a5f4641af88ffd77f9"
+    },
+    {
+      "name": "F-10-etext",
+      "url": "https://www.rkts.org/data/etexts/1F/010.txt",
+      "status": 200,
+      "bytes": 1259028,
+      "sha256": "f6b9e1d838f5d0033659e07575dacd9f892cf75323a6e0e0c3fda70dc818afb0"
+    },
+    {
+      "name": "He-9-etext",
+      "url": "https://www.rkts.org/data/etexts/1He/009.txt",
+      "status": 200,
+      "bytes": 986480,
+      "sha256": "815565f9d5cfb2662e2b4598fc09df42cb2bc1a0ba0f4ec645e03e2df6973a67"
+    },
+    {
+      "name": "He-10-etext",
+      "url": "https://www.rkts.org/data/etexts/1He/010.txt",
+      "status": 200,
+      "bytes": 899913,
+      "sha256": "6f234b49d262f4be8177af5fe17dbf66c5276dced6fc510ff122e20d55512fab"
+    },
+    {
+      "name": "Ty-9-etext",
+      "url": "https://www.rkts.org/data/etexts/1Ty/009.txt",
+      "status": 200,
+      "bytes": 1263009,
+      "sha256": "97daccb1b992c75ddb463951229d8da962b35297882bcc2e23b1e684c17fa3e4"
+    },
+    {
+      "name": "Ty-10-etext",
+      "url": "https://www.rkts.org/data/etexts/1Ty/010.txt",
+      "status": 200,
+      "bytes": 1338196,
+      "sha256": "d16726dc37a37e037a29ad201af55fcd4ff6f96019d9d8697d8f43dddf634cd5"
+    },
+    {
+      "name": "Ty-11-etext",
+      "url": "https://www.rkts.org/data/etexts/1Ty/011.txt",
+      "status": 200,
+      "bytes": 1158827,
+      "sha256": "eda57845312e380c9ea5a751e23510a44b7726f9927b68f5708e751930961edb"
+    }
+  ],
+  "image_metadata_access": [
+    {
+      "name": "Cz-33-meta",
+      "url": "https://www.rkts.org/data/collections/Cz/MWEAP570-4-1/EAP570-4-1-33.json",
+      "status": 200,
+      "bytes": 81284,
+      "sha256": "60ac2def7679480a950466560478380da3de1d53586bc4854c10c1c089d82649"
+    },
+    {
+      "name": "F-10-meta",
+      "url": "https://www.rkts.org/data/collections/F/MW1KG13607/1KG14020.json",
+      "status": 200,
+      "bytes": 77792,
+      "sha256": "a3a3335fa4dac4e62638d6dbbd989192b79b1fb4e1da669bbd45bded8bab8a4a"
+    },
+    {
+      "name": "He-10-meta",
+      "url": "https://www.rkts.org/data/collections/He/MW4CZ45313/4CZ75267.json",
+      "status": 200,
+      "bytes": 56206,
+      "sha256": "778d83cc899bd13b511be8aec3e7af770d2d7de92a02673c689437189967a6c0"
+    },
+    {
+      "name": "Ty-10-meta",
+      "url": "https://www.rkts.org/data/collections/Ty/MW2KG209840/2KG209872.json",
+      "status": 200,
+      "bytes": 85258,
+      "sha256": "7116349bbd6c557cb82a8c8beeafa2404f2aebbfb555dbfd85bec20706349c03"
+    }
+  ],
+  "image_access": [
+    {
+      "name": "F-10-398a.jpg",
+      "url": "https://iiif.bdrc.io/bdr:I1KG14020::I1KG140200797.jpg/full/max/0/default.jpg",
+      "status": 200,
+      "sha256": "84708fee2675b01090f48d086e53975689544039d66ab490683befab2aaece5f",
+      "bytes": 134718,
+      "size": [
+        1500,
+        489
+      ]
+    },
+    {
+      "name": "F-10-398b.jpg",
+      "url": "https://iiif.bdrc.io/bdr:I1KG14020::I1KG140200798.jpg/full/max/0/default.jpg",
+      "status": 200,
+      "sha256": "aa14e3d8ee62aa367697fd49d24ca7b41ebee5d911d0a52160e464c241baecae",
+      "bytes": 149547,
+      "size": [
+        1500,
+        550
+      ]
+    },
+    {
+      "name": "F-10-399a.jpg",
+      "url": "https://iiif.bdrc.io/bdr:I1KG14020::I1KG140200799.jpg/full/max/0/default.jpg",
+      "status": 200,
+      "sha256": "d8b0ec54b7911d324cf205b8d6c47920074b13e0267ae0100041551e75236fd9",
+      "bytes": 134125,
+      "size": [
+        1500,
+        485
+      ]
+    },
+    {
+      "name": "F-10-399b.jpg",
+      "url": "https://iiif.bdrc.io/bdr:I1KG14020::I1KG140200800.jpg/full/max/0/default.jpg",
+      "status": 200,
+      "sha256": "b7d55bc52af6d5e9d7de428a3d89a0e9553d8b8e89a0df05df69f8b4ed9c00aa",
+      "bytes": 145628,
+      "size": [
+        1500,
+        550
+      ]
+    },
+    {
+      "name": "He-10-289b.jpg",
+      "url": "https://iiif.bdrc.io/bdr:I4CZ75267::I4CZ752670552.jpg/full/max/0/default.jpg",
+      "status": 200,
+      "sha256": "ff4ebd78f1ca55d94ba55be58fac75ceb48257768decc786602f0206f4acbba8",
+      "bytes": 331658,
+      "size": [
+        2550,
+        780
+      ]
+    },
+    {
+      "name": "He-10-290a.jpg",
+      "url": "https://iiif.bdrc.io/bdr:I4CZ75267::I4CZ752670553.jpg/full/max/0/default.jpg",
+      "status": 200,
+      "sha256": "7e21c461a9c17937174b46b3a242da42a009f2bbada85b51422d9a01e303fe2d",
+      "bytes": 355603,
+      "size": [
+        2550,
+        815
+      ]
+    },
+    {
+      "name": "Ty-10-429a.jpg",
+      "url": "https://iiif.bdrc.io/bdr:I2KG209872::I2KG2098720861.jpg/full/max/0/default.jpg",
+      "status": 200,
+      "sha256": "aa77a96de4094f537a1510c42cfc836e10f35887677492b1df6ef3e19f69ff86",
+      "bytes": 452093,
+      "size": [
+        3500,
+        966
+      ]
+    },
+    {
+      "name": "Ty-10-429b.jpg",
+      "url": "https://iiif.bdrc.io/bdr:I2KG209872::I2KG2098720862.jpg/full/max/0/default.jpg",
+      "status": 200,
+      "sha256": "4620815c47a480a692c59d5620ca1000bf51167be418af9564223e516efcd75f",
+      "bytes": 439252,
+      "size": [
+        3500,
+        975
+      ]
+    },
+    {
+      "name": "Ty-10-430a.jpg",
+      "url": "https://iiif.bdrc.io/bdr:I2KG209872::I2KG2098720863.jpg/full/max/0/default.jpg",
+      "status": 200,
+      "sha256": "4416339129bd0f6de9e61d1c27e19821ef39ec225a0ee057992339236d882e82",
+      "bytes": 489164,
+      "size": [
+        3500,
+        966
+      ]
+    },
+    {
+      "name": "Cz-file-page",
+      "url": "https://eap.bl.uk/archive-file/EAP570-4-1-33",
+      "status": 202,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "name": "A-apparatus.jpg",
+      "url": "https://iiif.bdrc.io/bdr:I1PD96794::I1PD967940984.jpg/full/max/0/default.jpg",
+      "error": "HTTP Error 401: Unauthorized"
+    }
+  ],
+  "additional_Cz_attempts": [
+    {
+      "name": "Cz-451-BDRC",
+      "url": "https://iiif.bdrc.io/bdr:IEAP570-4-1-33::451.jp2/full/max/0/default.jpg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "Cz-452-BDRC",
+      "url": "https://iiif.bdrc.io/bdr:IEAP570-4-1-33::452.jp2/full/max/0/default.jpg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "Cz-manifest",
+      "url": "https://iiif.bdrc.io/bdr:IEAP570-4-1-33/manifest",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "Cz-rkts-ui",
+      "url": "https://www.rkts.org/",
+      "status": 200,
+      "bytes": 9488,
+      "sha256": "2aa3fa7f8493ed9b5a012d5d2d211fd9239c1a444c80736ccf0f0bd68f18eafa"
+    }
+  ],
+  "additional_loci": [
+    {
+      "id": "Cz-33",
+      "formula": "451b.6",
+      "absence_count": "452a.1 electronic placeholder, no later text; no inference of physical loss",
+      "scope": "direct e-text positive, no exact original scan"
+    },
+    {
+      "id": "F-10",
+      "formula": "399a.3–4",
+      "absence": "399a.6–7 bdag gir med, no appropriation",
+      "count": "399b.1 lhag ma rnams, no number; opening 398a.8 five in OCR; three focal images 398a/399a/399b inspected, 398b downloaded only",
+      "scope": "focal scan and electronic comparison; crossout on 399a.4 not independently deciphered"
+    },
+    {
+      "id": "He-10",
+      "formula": "290a.2–3",
+      "absence": "290a.5–6",
+      "count": "290a.7 five; 290a focal image inspected; 289b downloaded only",
+      "scope": "focal scan and noisy OCR"
+    },
+    {
+      "id": "Ty-10",
+      "formula": "429b.5–6",
+      "absence": "430a.1–2",
+      "count": "430a.3–4 five; 429b/430a focal scans inspected; 429a downloaded only",
+      "scope": "focal scan and e-text"
+    }
+  ],
+  "finding": "A broader RKTS handlist screen added four electronically accessible manuscript-edition loci: Chizhing Cz, tha 451b.6 (affirmative formula; 452a electronic text is missing, so absence and release count are unverified), Phugbrag F, tha 399a.3–7/399b.1 (affirmative wording, seeing non-possession and no appropriation, remaining monks released without explicit number), Hemis I He, tha 290a.2–7 (affirmative wording, absence and no clinging, five remaining monks), and Tashiyangtse Ty, tha 429b.5–6/430a.1–4 (affirmative wording, absence and five remaining monks). F/He/Ty original manuscript images were inspected: F's closing phrase names the remaining monks without a number, He and Ty preserve five; He’s electronic OCR is particularly noisy. In F, the manuscript-image line speaks of absence of what belongs to self, not an independently explicit full pair as in D. The Cz EAP source page returned an empty 202 response and attempted BDRC identifiers failed; do not infer missing manuscript text from the missing electronic folio. All four are additional witnesses to the Tibetan translation, not separate linguistic families. Nine other handlist-positive collections require exact-image routing; two supplied handlists have no RKTS 6 record and cannot establish absence.",
+  "limits": [
+    "A OCR apparatus image HTTP401; note numbers noisy, not fully certified; J apparatus/scan discrepancy retained.",
+    "Cz 452a electronic gap, archive 202 empty, candidate BDRC 404. Nine additional handlist-positive collections remain exact-locus open: Dd, Dk, Dr, Gt, Hi, Np, Pj, Pz, Z. T and Ts supplied handlists are partial/no record; other uncatalogued collections are not excluded.",
+    "39 original families, 314 assignments and 310 unique directed triples unchanged. This is supplementary same-translation edition evidence; no new family."
+  ]
+}
