@@ -2,13 +2,13 @@
   "schema_version": 1,
   "study": "one-path-many-perspectives",
   "issue": 90,
-  "scope": "Incremental endpoint disposition audit for thirty explicitly bounded families or related-target subfamilies; not all project families. Exact frozen keys, both directions, body and sectional relations included; duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation.",
+  "scope": "Endpoint disposition audit for 42 explicitly bounded families or related-target subfamilies; not all project families. Exact frozen keys, both directions, body and sectional relations included; duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation. Zero pending does not imply unread separate editions or future discovery are exhausted.",
   "parallel_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
   "primary_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
   "status_vocabulary": {
     "reviewed": "Direct relevant original text read or reused documented original review; scope in notes and evidence",
     "bounded": "Particular relevant section, fragment or owner record read; not whole carrier",
-    "unavailable": "Known exact source inaccessible; no collation claim",
+    "unavailable": "Known exact catalogue identifier or edition locus whose original text is not accessible through tested routes in current environment; no collation claim; reopen when access changes",
     "excluded": "Later mention or demonstrably misidentified relation, not an independent early target-discourse witness",
     "pending": "Identified individual carrier with a plausible access route; target passage not yet inspected"
   },
@@ -2094,8 +2094,8 @@
           "id": "t6",
           "relationship": "resembling section aliases",
           "status": "bounded",
-          "evidence": "IP-102",
-          "scope": "T I 181a25–c05 eight groups, efforts/mindfulness/collection/wisdom correspond to efforts/establishments/dhyānas/truths; faith 四喜"
+          "evidence": "IP-102, IP-134",
+          "scope": "T I 181a25–c05 eight groups, efforts/mindfulness/collection/wisdom correspond to efforts/establishments/dhyānas/truths; faith 四喜; owner G18 direct T I178c27–179a21 Ambapālī encounter: four efforts, four inner/outer contemplations and discernment of what should/should not be done explicitly applied to concrete encounter. Different placement in DN16:2.12–13; monastic anti-lust setting, no universal exclusive sense-contact definition. T I176b29–c01 seated collectedness positive evidence."
         },
         {
           "id": "t7",
@@ -2170,9 +2170,9 @@
         {
           "id": "sf268",
           "relationship": "resembling",
-          "status": "unavailable",
-          "evidence": "IP-103",
-          "scope": "Waldschmidt1961a Reliquien pp375–385/reprint417–427. SLUB catalogue https://katalog.slub-dresden.de/id/0-1070065110 copy access/login; exact edition not obtained. Melzer composite shrine context not substitute"
+          "status": "bounded",
+          "evidence": "IP-103, IP-133",
+          "scope": "Owner DN16 final routing explicitly identifies SF268 as MPS Sondertext I / SF245 Wal25; §§25.1–24 GRETIL and pinned original examined directly by owner. Relic/caitya and confidence merits, not independent additional manuscript or proof that devotion alone suffices. Exact Waldschmidt 1961a printed article and apparatus remain inaccessible."
         },
         {
           "id": "sf272",
@@ -2185,8 +2185,8 @@
           "id": "sf285",
           "relationship": "resembling",
           "status": "bounded",
-          "evidence": "IP-103",
-          "scope": "New official exhibition catalogue https://hermesorder.no/docs/TracesGandharanBuddhism.pdf pp7–9, p9 original folio2 recto r1–3 life formation, Ānanda, drums/eight causes. Exact Wille2002 BMSC II pp17–24 not obtained; no list in extant printed three lines"
+          "evidence": "IP-103, IP-133",
+          "scope": "Prior exhibition excerpt plus EBS True Dhamma owner direct digital transcription and full printed Wille 2002 BMSC II pp17–24 (PDF pp32–39), five groups across four manuscripts, notes/apparatus. MS2379/uf4/5c non-decline fragments; MS2380/2,12 earthquake; MS2380/54b Putkasa partial conduct, heaven, merit and path-to-cessation terms; MS2382/uf37/3d and /67 Mahāsudarśana context and damaged collectedness/joy/pleasure language. Exact print access gap resolved, no full gradual formula or independent diplomatic collation."
         },
         {
           "id": "sf289",
@@ -2215,42 +2215,42 @@
       "seeds": [
         "sht-sutta5 and SF289 (constituent access queue)"
       ],
-      "notes": "Catalogue IDs as displayed including uncertain 789?; owner screen reused, not full text review. Five remaining BLSF pages tracked individually. Parent alias already counted above; not independent witnesses.",
+      "notes": "Catalogue IDs as displayed including uncertain 789?; owner screen reused, not full text review. Five remaining BLSF pages tracked individually. Parent alias already counted above; not independent witnesses. Round37 all 31 individual lookup links for 30 SHT entries (685.119R and 120 separate links) tested; JS-only, no original. Five exact BLSF pages tested IP-123, uploaded edition search IP-127 yielded references only. Now unavailable in current access environment; not globally inaccessible, not reviewed.",
       "endpoints": [
         {
           "id": "SHT 370",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Owner catalogue locus screened; individual original edition or plate not yet inspected in #90; no negative inference"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Exact SHT catalogue identifier 370; https://suttacentral.net/sht-lookup/370 individually opened and returned JavaScript-only shell, no original text. SBB catalogue/ALTO route previously inaccessible in current web extraction; original scans require restored executor or separately supplied edition. Original page/plate not inspected; no inference about extant wording. Reopen when access changes."
         },
         {
           "id": "SHT 402",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Owner catalogue locus screened; individual original edition or plate not yet inspected in #90; no negative inference"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Exact SHT catalogue identifier 402; https://suttacentral.net/sht-lookup/402 individually opened and returned JavaScript-only shell, no original text. SBB catalogue/ALTO route previously inaccessible in current web extraction; original scans require restored executor or separately supplied edition. Original page/plate not inspected; no inference about extant wording. Reopen when access changes."
         },
         {
           "id": "SHT 425",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Owner catalogue locus screened; individual original edition or plate not yet inspected in #90; no negative inference"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Exact SHT catalogue identifier 425; https://suttacentral.net/sht-lookup/425 individually opened and returned JavaScript-only shell, no original text. SBB catalogue/ALTO route previously inaccessible in current web extraction; original scans require restored executor or separately supplied edition. Original page/plate not inspected; no inference about extant wording. Reopen when access changes."
         },
         {
           "id": "SHT 427",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Owner catalogue locus screened; individual original edition or plate not yet inspected in #90; no negative inference"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Exact SHT catalogue identifier 427; https://suttacentral.net/sht-lookup/427 individually opened and returned JavaScript-only shell, no original text. SBB catalogue/ALTO route previously inaccessible in current web extraction; original scans require restored executor or separately supplied edition. Original page/plate not inspected; no inference about extant wording. Reopen when access changes."
         },
         {
           "id": "SHT 431",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Owner catalogue locus screened; individual original edition or plate not yet inspected in #90; no negative inference"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Exact SHT catalogue identifier 431; https://suttacentral.net/sht-lookup/431 individually opened and returned JavaScript-only shell, no original text. SBB catalogue/ALTO route previously inaccessible in current web extraction; original scans require restored executor or separately supplied edition. Original page/plate not inspected; no inference about extant wording. Reopen when access changes."
         },
         {
           "id": "SHT 498",
@@ -2262,44 +2262,44 @@
         {
           "id": "SHT 513",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Owner catalogue locus screened; individual original edition or plate not yet inspected in #90; no negative inference"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Exact SHT catalogue identifier 513; https://suttacentral.net/sht-lookup/513 individually opened and returned JavaScript-only shell, no original text. SBB catalogue/ALTO route previously inaccessible in current web extraction; original scans require restored executor or separately supplied edition. Original page/plate not inspected; no inference about extant wording. Reopen when access changes."
         },
         {
           "id": "SHT 585",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Owner catalogue locus screened; individual original edition or plate not yet inspected in #90; no negative inference"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Exact SHT catalogue identifier 585; https://suttacentral.net/sht-lookup/585 individually opened and returned JavaScript-only shell, no original text. SBB catalogue/ALTO route previously inaccessible in current web extraction; original scans require restored executor or separately supplied edition. Original page/plate not inspected; no inference about extant wording. Reopen when access changes."
         },
         {
           "id": "SHT 587",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Owner catalogue locus screened; individual original edition or plate not yet inspected in #90; no negative inference"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Exact SHT catalogue identifier 587; https://suttacentral.net/sht-lookup/587 individually opened and returned JavaScript-only shell, no original text. SBB catalogue/ALTO route previously inaccessible in current web extraction; original scans require restored executor or separately supplied edition. Original page/plate not inspected; no inference about extant wording. Reopen when access changes."
         },
         {
           "id": "SHT 588",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Owner catalogue locus screened; individual original edition or plate not yet inspected in #90; no negative inference"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Exact SHT catalogue identifier 588; https://suttacentral.net/sht-lookup/588 individually opened and returned JavaScript-only shell, no original text. SBB catalogue/ALTO route previously inaccessible in current web extraction; original scans require restored executor or separately supplied edition. Original page/plate not inspected; no inference about extant wording. Reopen when access changes."
         },
         {
           "id": "SHT 592",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Owner catalogue locus screened; individual original edition or plate not yet inspected in #90; no negative inference"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Exact SHT catalogue identifier 592; https://suttacentral.net/sht-lookup/592 individually opened and returned JavaScript-only shell, no original text. SBB catalogue/ALTO route previously inaccessible in current web extraction; original scans require restored executor or separately supplied edition. Original page/plate not inspected; no inference about extant wording. Reopen when access changes."
         },
         {
           "id": "SHT 618",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Owner catalogue locus screened; individual original edition or plate not yet inspected in #90; no negative inference"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Exact SHT catalogue identifier 618; https://suttacentral.net/sht-lookup/618 individually opened and returned JavaScript-only shell, no original text. SBB catalogue/ALTO route previously inaccessible in current web extraction; original scans require restored executor or separately supplied edition. Original page/plate not inspected; no inference about extant wording. Reopen when access changes."
         },
         {
           "id": "SHT 619",
@@ -2311,44 +2311,44 @@
         {
           "id": "SHT 684",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Owner catalogue locus screened; individual original edition or plate not yet inspected in #90; no negative inference"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Exact SHT catalogue identifier 684; https://suttacentral.net/sht-lookup/684 individually opened and returned JavaScript-only shell, no original text. SBB catalogue/ALTO route previously inaccessible in current web extraction; original scans require restored executor or separately supplied edition. Original page/plate not inspected; no inference about extant wording. Reopen when access changes."
         },
         {
           "id": "SHT 694",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Owner catalogue locus screened; individual original edition or plate not yet inspected in #90; no negative inference"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Exact SHT catalogue identifier 694; https://suttacentral.net/sht-lookup/694 individually opened and returned JavaScript-only shell, no original text. SBB catalogue/ALTO route previously inaccessible in current web extraction; original scans require restored executor or separately supplied edition. Original page/plate not inspected; no inference about extant wording. Reopen when access changes."
         },
         {
           "id": "SHT 788",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Owner catalogue locus screened; individual original edition or plate not yet inspected in #90; no negative inference"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Exact SHT catalogue identifier 788; https://suttacentral.net/sht-lookup/788 individually opened and returned JavaScript-only shell, no original text. SBB catalogue/ALTO route previously inaccessible in current web extraction; original scans require restored executor or separately supplied edition. Original page/plate not inspected; no inference about extant wording. Reopen when access changes."
         },
         {
           "id": "SHT 789?",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Owner catalogue locus screened; individual original edition or plate not yet inspected in #90; no negative inference"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Exact SHT catalogue identifier 789?; https://suttacentral.net/sht-lookup/789 individually opened and returned JavaScript-only shell, no original text. SBB catalogue/ALTO route previously inaccessible in current web extraction; original scans require restored executor or separately supplied edition. Tentative assignment as catalogued. Original page/plate not inspected; no inference about extant wording. Reopen when access changes."
         },
         {
           "id": "SHT 790",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Owner catalogue locus screened; individual original edition or plate not yet inspected in #90; no negative inference"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Exact SHT catalogue identifier 790; https://suttacentral.net/sht-lookup/790 individually opened and returned JavaScript-only shell, no original text. SBB catalogue/ALTO route previously inaccessible in current web extraction; original scans require restored executor or separately supplied edition. Original page/plate not inspected; no inference about extant wording. Reopen when access changes."
         },
         {
           "id": "SHT 791",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Owner catalogue locus screened; individual original edition or plate not yet inspected in #90; no negative inference"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Exact SHT catalogue identifier 791; https://suttacentral.net/sht-lookup/791 individually opened and returned JavaScript-only shell, no original text. SBB catalogue/ALTO route previously inaccessible in current web extraction; original scans require restored executor or separately supplied edition. Original page/plate not inspected; no inference about extant wording. Reopen when access changes."
         },
         {
           "id": "SHT 399",
@@ -2360,30 +2360,30 @@
         {
           "id": "SHT 685.119R–120",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Owner catalogue locus screened; individual original edition or plate not yet inspected in #90; no negative inference"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Exact SHT catalogue identifier 685.119R–120; https://suttacentral.net/sht-lookup/685.119R and https://suttacentral.net/sht-lookup/120 individually opened and returned JavaScript-only shell, no original text. SBB catalogue/ALTO route previously inaccessible in current web extraction; original scans require restored executor or separately supplied edition. Original page/plate not inspected; no inference about extant wording. Reopen when access changes."
         },
         {
           "id": "SHT 967",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Owner catalogue locus screened; individual original edition or plate not yet inspected in #90; no negative inference"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Exact SHT catalogue identifier 967; https://suttacentral.net/sht-lookup/967 individually opened and returned JavaScript-only shell, no original text. SBB catalogue/ALTO route previously inaccessible in current web extraction; original scans require restored executor or separately supplied edition. Original page/plate not inspected; no inference about extant wording. Reopen when access changes."
         },
         {
           "id": "SHT 1002",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Owner catalogue locus screened; individual original edition or plate not yet inspected in #90; no negative inference"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Exact SHT catalogue identifier 1002; https://suttacentral.net/sht-lookup/1002 individually opened and returned JavaScript-only shell, no original text. SBB catalogue/ALTO route previously inaccessible in current web extraction; original scans require restored executor or separately supplied edition. Original page/plate not inspected; no inference about extant wording. Reopen when access changes."
         },
         {
           "id": "SHT 412.62",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Owner catalogue locus screened; individual original edition or plate not yet inspected in #90; no negative inference"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Exact SHT catalogue identifier 412.62; https://suttacentral.net/sht-lookup/412.62 individually opened and returned JavaScript-only shell, no original text. SBB catalogue/ALTO route previously inaccessible in current web extraction; original scans require restored executor or separately supplied edition. SHT IV 412.62, identification VIII p174 per catalogue. Original page/plate not inspected; no inference about extant wording. Reopen when access changes."
         },
         {
           "id": "SHT 1024",
@@ -2395,100 +2395,100 @@
         {
           "id": "SHT 1271",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Owner catalogue locus screened; individual original edition or plate not yet inspected in #90; no negative inference"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Exact SHT catalogue identifier 1271; https://suttacentral.net/sht-lookup/1271 individually opened and returned JavaScript-only shell, no original text. SBB catalogue/ALTO route previously inaccessible in current web extraction; original scans require restored executor or separately supplied edition. Original page/plate not inspected; no inference about extant wording. Reopen when access changes."
         },
         {
           "id": "SHT 1508",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Owner catalogue locus screened; individual original edition or plate not yet inspected in #90; no negative inference"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Exact SHT catalogue identifier 1508; https://suttacentral.net/sht-lookup/1508 individually opened and returned JavaScript-only shell, no original text. SBB catalogue/ALTO route previously inaccessible in current web extraction; original scans require restored executor or separately supplied edition. Original page/plate not inspected; no inference about extant wording. Reopen when access changes."
         },
         {
           "id": "SHT 1512",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Owner catalogue locus screened; individual original edition or plate not yet inspected in #90; no negative inference"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Exact SHT catalogue identifier 1512; https://suttacentral.net/sht-lookup/1512 individually opened and returned JavaScript-only shell, no original text. SBB catalogue/ALTO route previously inaccessible in current web extraction; original scans require restored executor or separately supplied edition. Original page/plate not inspected; no inference about extant wording. Reopen when access changes."
         },
         {
           "id": "SHT 1650",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Owner catalogue locus screened; individual original edition or plate not yet inspected in #90; no negative inference"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Exact SHT catalogue identifier 1650; https://suttacentral.net/sht-lookup/1650 individually opened and returned JavaScript-only shell, no original text. SBB catalogue/ALTO route previously inaccessible in current web extraction; original scans require restored executor or separately supplied edition. Original page/plate not inspected; no inference about extant wording. Reopen when access changes."
         },
         {
           "id": "SHT 2305",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Owner catalogue locus screened; individual original edition or plate not yet inspected in #90; no negative inference"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Exact SHT catalogue identifier 2305; https://suttacentral.net/sht-lookup/2305 individually opened and returned JavaScript-only shell, no original text. SBB catalogue/ALTO route previously inaccessible in current web extraction; original scans require restored executor or separately supplied edition. Original page/plate not inspected; no inference about extant wording. Reopen when access changes."
         },
         {
           "id": "SHT 2491",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Owner catalogue locus screened; individual original edition or plate not yet inspected in #90; no negative inference"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Exact SHT catalogue identifier 2491; https://suttacentral.net/sht-lookup/2491 individually opened and returned JavaScript-only shell, no original text. SBB catalogue/ALTO route previously inaccessible in current web extraction; original scans require restored executor or separately supplied edition. Original page/plate not inspected; no inference about extant wording. Reopen when access changes."
         },
         {
           "id": "SHT 2508",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Owner catalogue locus screened; individual original edition or plate not yet inspected in #90; no negative inference"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Exact SHT catalogue identifier 2508; https://suttacentral.net/sht-lookup/2508 individually opened and returned JavaScript-only shell, no original text. SBB catalogue/ALTO route previously inaccessible in current web extraction; original scans require restored executor or separately supplied edition. Original page/plate not inspected; no inference about extant wording. Reopen when access changes."
         },
         {
           "id": "SHT 2616",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Owner catalogue locus screened; individual original edition or plate not yet inspected in #90; no negative inference"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Exact SHT catalogue identifier 2616; https://suttacentral.net/sht-lookup/2616 individually opened and returned JavaScript-only shell, no original text. SBB catalogue/ALTO route previously inaccessible in current web extraction; original scans require restored executor or separately supplied edition. Original page/plate not inspected; no inference about extant wording. Reopen when access changes."
         },
         {
           "id": "SHT 2976",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Owner catalogue locus screened; individual original edition or plate not yet inspected in #90; no negative inference"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Exact SHT catalogue identifier 2976; https://suttacentral.net/sht-lookup/2976 individually opened and returned JavaScript-only shell, no original text. SBB catalogue/ALTO route previously inaccessible in current web extraction; original scans require restored executor or separately supplied edition. Original page/plate not inspected; no inference about extant wording. Reopen when access changes."
         },
         {
           "id": "SF289 BLSF I p78",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Exact Wille2006 printed page identified; image not adequately read; inspect original"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Wille 2006, BLSF I printed p78, publisher PDF https://iriab.soka.ac.jp/content/pdf/blsf/BackIssues-BLSF%20%28I-III%29A______BLSF%20vol.%201.pdf#page=83; exact page requested, extractor strips fragment and screenshot inaccessible (IP-123). No target printed transcription or plate read. Reopen when access changes."
         },
         {
           "id": "SF289 BLSF I p94",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Exact Wille2006 printed page identified; image not adequately read; inspect original"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Wille 2006, BLSF I printed p94, publisher PDF https://iriab.soka.ac.jp/content/pdf/blsf/BackIssues-BLSF%20%28I-III%29A______BLSF%20vol.%201.pdf#page=99; exact page requested, extractor strips fragment and screenshot inaccessible (IP-123). No target printed transcription or plate read. Reopen when access changes."
         },
         {
           "id": "SF289 BLSF I p104",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Exact Wille2006 printed page identified; image not adequately read; inspect original"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Wille 2006, BLSF I printed p104, publisher PDF https://iriab.soka.ac.jp/content/pdf/blsf/BackIssues-BLSF%20%28I-III%29A______BLSF%20vol.%201.pdf#page=109; exact page requested, extractor strips fragment and screenshot inaccessible (IP-123). No target printed transcription or plate read. Reopen when access changes."
         },
         {
           "id": "SF289 BLSF I p132",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Exact Wille2006 printed page identified; image not adequately read; inspect original"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Wille 2006, BLSF I printed p132, publisher PDF https://iriab.soka.ac.jp/content/pdf/blsf/BackIssues-BLSF%20%28I-III%29A______BLSF%20vol.%201.pdf#page=137; exact page requested, extractor strips fragment and screenshot inaccessible (IP-123). No target printed transcription or plate read. Reopen when access changes."
         },
         {
           "id": "SF289 BLSF I p137",
           "relationship": "catalogue constituent",
-          "status": "pending",
-          "evidence": "IP-104",
-          "scope": "Exact Wille2006 printed page identified; image not adequately read; inspect original"
+          "status": "unavailable",
+          "evidence": "IP-104, IP-117, IP-123, IP-127, IP-128",
+          "scope": "Wille 2006, BLSF I printed p137, publisher PDF https://iriab.soka.ac.jp/content/pdf/blsf/BackIssues-BLSF%20%28I-III%29A______BLSF%20vol.%201.pdf#page=142; exact page requested, extractor strips fragment and screenshot inaccessible (IP-123). No target printed transcription or plate read. Reopen when access changes."
         }
       ]
     },
@@ -3657,16 +3657,189 @@
           "scope": "Later reception, not independent early witnesses."
         }
       ]
+    },
+    {
+      "seeds": [
+        "sn35.245",
+        "sa1175"
+      ],
+      "notes": "G19 owner direct full received SN35.245 and SĀ1175 (legacy row 1925), Up6078 D4094 nyu41b.4–43b.7 direct full discourse quotation missing from that row. Gāndhārī RS20.1 distinct related city-contact simile; other context families routed in G19, not duplicate full parallels. Peking exact locators published but original edition not inspected.",
+      "endpoints": [
+        {
+          "id": "sn35.245",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-135",
+          "scope": "Owner G19 direct Pāli full received: city/body, six internal fields/gates, sati/guard, four elements/crossroads, consciousness/owner, nibbāna/message, paired samatha-vipassanā messengers and eightfold path."
+        },
+        {
+          "id": "sa1175",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-135",
+          "scope": "Owner G19 T II315b08–316a08 full: seated secluded reflection, four mindfulness guards, four consciousness stations/gates, inner fields/crossroads, right view/wall, four truths/message; 316a04 received 正觀 versus editorial 止觀, do not silently emend. Reports arahantship after diligent reflection."
+        },
+        {
+          "id": "up6.078 (D4094 nyu41b.4–43b.7)",
+          "relationship": "full quotation (manual)",
+          "status": "bounded",
+          "evidence": "IP-135",
+          "scope": "Owner G19 direct full quotation in later carrier: inner equipoise, four consciousness stations/gates, right view/wall, internal/external fields/streets, body-directed mindfulness guard, four truths/message, calm and insight pair/messengers. Q5595 thu80b6/82b1–2/83a2–4 published locators only, candidate scan inaccessible. Not another independent manuscript merely by edition."
+        },
+        {
+          "id": "RS20.1 (Suhadukha-sūtra)",
+          "relationship": "related simile (manual, not full parallel)",
+          "status": "bounded",
+          "evidence": "IP-135",
+          "scope": "Owner G19 Marino edited Gāndhārī transcription pp265–269 I.2–3 read: pleasure/pain conditioned at six bases, six-gate city, guard inference, lay refuge at lines10–11. No named satipaṭṭhāna, paired messengers or truth mapping. Not direct parallel to SN35.245; no fresh manuscript collation."
+        },
+        {
+          "id": "Q5595 thu80b6/82b1–2/83a2–4",
+          "relationship": "separate edition of Up6.078",
+          "status": "unavailable",
+          "evidence": "IP-135",
+          "scope": "Published exact folio locators (Anālayo 2019 pp38–40 nn67–75) only; G19 direct IIIF candidate image168 inaccessible, shell 502; no original edition read."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "sn56.7",
+        "sn56.8",
+        "sn56.9",
+        "sn56.10",
+        "sn56.41"
+      ],
+      "notes": "Reused G17 original owner checks, frozen five exact body/range objects then shared chatter section and later mentions; relation row 2215–2265 as specified in owner, no duplicate independent count.",
+      "endpoints": [
+        {
+          "id": "sn56.7 / sa409-410",
+          "relationship": "full range",
+          "status": "bounded",
+          "evidence": "IP-137",
+          "scope": "Actual Pāli :1–2 and SĀ409 T II109b19–c03 redirect desire/ill-will/harming thoughts toward four truths; SĀ410 109c04–06 related abbreviated text uses kin/populace/not-dying thoughts. Range alias not additional witness."
+        },
+        {
+          "id": "sn56.8 / sa408",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-137",
+          "scope": "Owner direct Pāli and T II109a27–b18 redirect metaphysical speculation toward four truths, Chinese actual conversation/expanded topics."
+        },
+        {
+          "id": "sn56.9 / sa412",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-137",
+          "scope": "Owner direct Pāli and T II109c22–110a03 competitive Dhamma/Vinaya disputes; Chinese abbreviated, full positive replacement not preserved."
+        },
+        {
+          "id": "sn56.10 / sa411",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-137",
+          "scope": "Owner direct Pāli and T II109c07–22 ordinary monastic chatter redirected to truths; Chinese Buddha hears talk in collectedness. Not general prohibition of lay practical speech."
+        },
+        {
+          "id": "sn56.41 / sa407",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-137",
+          "scope": "Owner direct Pāli :1–6 and T II108c28–109a27 devā/asura story and rejection of world-speculation not conducive to awakening; positive thought toward truths, not ban on all recollection of other realms."
+        },
+        {
+          "id": "an10.69#1.1 / dn1#1.17.1 / dn2#52.1 / mn76#4.1 / pli-tv-bu-vb-pc85#1.1 / pli-tv-kd5#6.3.1",
+          "relationship": "shared formula",
+          "status": "bounded",
+          "evidence": "IP-137",
+          "scope": "G17 row5860 direct selected chatter list, distinct audiences/context and rule origin. AN10.69:4 ten constructive topics, not full parallel."
+        },
+        {
+          "id": "cnd23#161.1 / mnd14#128.1 / mil7.3.8#4.1 / mil7.3.5#4.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-137",
+          "scope": "Later mentions, Milinda selected excerpts owner read; no EBT independent witness or doctrinal authority."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "sn56.1",
+        "sn56.2",
+        "sn56.30",
+        "sn56.31",
+        "sn56.32"
+      ],
+      "notes": "Exact frozen objects checked including reverse SĀ435. G17 direct selected source checks; IP-24 and IP-28 earlier full Pāli SN56.1 and SN56.30. No chronology imposed.",
+      "endpoints": [
+        {
+          "id": "sn56.1 / sa429",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-137",
+          "scope": "IP-24 full Pāli and direct Chinese T II112a25–b03 reused; collectedness for knowing truths, Chinese adds immeasurable samādhi/focus/right mindfulness; proper purpose not exclusive technique."
+        },
+        {
+          "id": "sn56.2 / sa428",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-137",
+          "scope": "G17 Pāli and T II112a18–25 seclusion to know as it is, Chinese diligent dhyāna/contemplation, right effort, inward stillness."
+        },
+        {
+          "id": "sn56.30",
+          "relationship": "seed; later mention only",
+          "status": "reviewed",
+          "evidence": "IP-137",
+          "scope": "IP-28 full Pāli already read, mutual entailment of seeing truths, no precise time scale or identity of tasks."
+        },
+        {
+          "id": "sn56.31 / sa404",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-137",
+          "scope": "G17 handful of leaves, T II108a24–b13 selected liberating teaching, four truths in Chinese conclusion."
+        },
+        {
+          "id": "sn56.32 / sa397",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-137",
+          "scope": "G17 SN56.32 penetration of all four to end suffering, receptacle of leaves; SĀ397 T II107a03–28 first three before fourth."
+        },
+        {
+          "id": "sa435",
+          "relationship": "resembling",
+          "status": "bounded",
+          "evidence": "IP-137",
+          "scope": "G17 T II112c21–113a12 asks gradual/sudden, explicitly gradual/not sudden, first truth required for other three. Preserve order divergence with SĀ397, no micro-temporal mechanism."
+        },
+        {
+          "id": "an11.2#7.1 / sn22.5#1.1 / sn35.99#1.1",
+          "relationship": "shared formula",
+          "status": "bounded",
+          "evidence": "IP-137",
+          "scope": "Owner G17 row5905 and IP-24: collectedness leading to knowing conditional aggregates, sensory experience, truths in differing contexts; AN11.2 does not require intending knowledge when collected."
+        },
+        {
+          "id": "mil3.1.14#3.1 / ne14#8.1 / pe5#51.1 / mil7.6.5#1.1 / kv2.9#26.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-137",
+          "scope": "Later reception, selected excerpts read by G17, not independent early witnesses."
+        }
+      ]
     }
   ],
   "counts": {
-    "families": 39,
+    "families": 42,
     "endpoint_dispositions_including_seed_groups_aliases_and_exclusions": {
-      "reviewed": 178,
-      "bounded": 189,
-      "unavailable": 15,
-      "excluded": 46,
-      "pending": 35
+      "reviewed": 182,
+      "bounded": 203,
+      "unavailable": 50,
+      "excluded": 48,
+      "pending": 0
     }
   },
   "next_scope": [
@@ -3677,6 +3850,9 @@
     "SF134 secondary training spokes (not breathing witness); wider manuscript/edition identity gaps",
     "MN43/MĀ211, Up3.064/9.008 and contextual AN4.175/SĀ251/AN5.25 checked IP-116; Peking exact quotation edition not collated. SHT physical-page access remains open; 2016 catalogue confirmed and SBB ALTO URLs inaccessible in web-only mode, not a new text reading.",
     "SN22.56/SĀ41, SN12.43–44/SN35.106–107 and SN46.3/68 direct comparison and owner reuse IP-118–120; remaining edition access and wider families still open.",
-    "SN22.33–34/SN35.101–102/138–139/SĀ269/274 and MN109/SN22.82/SĀ58/Up7.006 checked IP-121–122; Peking Q5595 thu95a3 edition uncollated. SF289 exact page fragment URLs and screenshot reattempt insufficient; no new plate findings."
+    "SN22.33–34/SN35.101–102/138–139/SĀ269/274 and MN109/SN22.82/SĀ58/Up7.006 checked IP-121–122; Peking Q5595 thu95a3 edition uncollated. SF289 exact page fragment URLs and screenshot reattempt insufficient; no new plate findings.",
+    "IP-128: 35 previously pending SHT/SF289 constituent entries now individually documented unavailable in current access environment (30 SHT, five exact BLSF printed pages), not reviewed; reopen only with restored image/PDF access or original edition supplied. Zero pending dispositions in scoped register does not exhaust later discovery, exact edition gaps or independent specialist collation.",
+    "IP-133–135: SF285 exact print gap closed by owner; SF268 alias digital §25 bounded, print still inaccessible; T6 context and city/RS20.1 owner G19 reused, Q5595 edition access open.",
+    "IP-137: G17 owner truth-oriented thought, speech, collectedness and gradual/non-gradual penetration; grouped exact body/formula and later mention dispositions. No new physical edition access."
   ]
 }

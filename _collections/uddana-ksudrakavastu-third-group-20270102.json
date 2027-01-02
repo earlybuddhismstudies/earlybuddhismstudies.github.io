@@ -1,0 +1,177 @@
+{
+  "date": "2027-01-02",
+  "status": "third local group complete substantive D/C review; additional bounded distinct-recension and manuscript-transcription controls; ongoing",
+  "prior": [
+    "uddana-ksudrakavastu-second-group-20270102.json",
+    "uddana-bowl-cross-recensions-20270102.json"
+  ],
+  "scope": "D 6 tha 31a4 (after previous closure)–33a2 (before next cue), source lines 475–505 inclusive; 31 lines including four folio labels and boundary context. T 1451 T XXIV 217b20–218a20, 59 line-numbered lines, next marker 218a21. Complete local prose and mnemonic in both received Mūlasarvāstivāda versions, not diplomatic print collation.",
+  "sources": [
+    {
+      "edition": "Derge Toh 6, Kṣudrakavastu",
+      "revision": "ac7a080e3910255247c6846a684bcab21698449e",
+      "path": "derge-kangyur-tags/010-tagged.txt",
+      "git_blob": "76dcdb302a5e205daa6f6958e4b67d0031710d33",
+      "url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/010-tagged.txt#L475-L505"
+    },
+    {
+      "edition": "Chinese T 1451 juan 3, line-numbered CBETA normal text",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T24/T24n1451/003.txt",
+      "git_blob": "3c0a1375f38ed4edbbaea6a30b08f67105eb79a3",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T24/T24n1451/003.txt#L208-L266",
+      "note": "Alternative electronic representation of CBETA T 1451; earlier EBS XML pin 7a838f655fbcc8232caccf9c155857e658452779; not a new independent witness."
+    },
+    {
+      "edition": "Theravāda Kd 15 Pāli",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "git_blob": "bced814870ab8a0a29f7badc440dd11b0f7808e4",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/vinaya/pli-tv-kd/pli-tv-kd15_root-pli-ms.json",
+      "ranges": [
+        "11.1–11.7 complete",
+        "37.1.39–57 selected retrospective mnemonic; 9.2–10.2.9 context rechecked"
+      ]
+    },
+    {
+      "edition": "Theravāda NP 22",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "git_blob": "02b698533444600b3cdbbb7fb5596dcf6b7d5adc",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/vinaya/pli-tv-bu-vb/pli-tv-bu-vb-np/pli-tv-bu-vb-np22_root-pli-ms.json",
+      "ranges": [
+        "whole root text, three origin stages, rule, definitions, procedure and casuistic matrix/exceptions"
+      ]
+    },
+    {
+      "edition": "Dharmaguptaka T 1428 juan 52",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "git_blob": "c8e90a2fc6d935002e4278a7528e07b3138adb5e",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T22/T22n1428/052.txt",
+      "ranges": [
+        "953c9–954a27, previously pinned source reused; sewing through bowl repair"
+      ]
+    },
+    {
+      "edition": "Sarvāstivāda T 1435 juan 37",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "git_blob": "685411517528afbadfbb932bb2baa2c94858a4dc",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T23/T23n1435/037.txt",
+      "ranges": [
+        "269b5–14, previous source reread; specific bowl repair"
+      ]
+    }
+  ],
+  "mnemonics": {
+    "derge": {
+      "range": "31a4–5",
+      "translation": "Bowl mending, tools, small knife, needle, needle case, frame(s), many; great sage permitted.",
+      "cue_terms": [
+        "ལྷུང་བཟེད་གླན",
+        "སྤྱད",
+        "གྲིའུ",
+        "ཁབ",
+        "ཁབ་རལ",
+        "གཏན་པ",
+        "མང་པོ"
+      ],
+      "note": "Prose explains many frames; count not a separate broad category of items."
+    },
+    "chinese": {
+      "range": "217b20–22",
+      "cue_terms": [
+        "綴鉢",
+        "畜資具",
+        "刀子",
+        "針筩",
+        "衣楨有三"
+      ],
+      "translation": "Mending bowls, keeping tools, small knife and needle case, three robe frames; permitted by the great sage.",
+      "note": "Needle itself not a distinct catchword, but needle rules present in 218a3–9. Three frames explicit in mnemonic and prose."
+    }
+  },
+  "content_comparison": [
+    {
+      "topic": "Bowl repairs",
+      "derge": "31a5–31b4",
+      "chinese": "217b23–217c12",
+      "common": "Unpaid smith deliberately delays repair; monastic friend skilled in craft, permission to repair in private; shared communal smithing tools authorized.",
+      "difference": "Chinese explicitly permits borrowing from Saṅgha and returning after use, and explains private repair in terms of avoiding public criticism; D has communal purpose and private place, no corresponding explicit borrow-and-return sentence in this passage. Chinese adds smith's fear of ongoing unpaid work if repairs attract other monks. The origin narrative is literary, not evidence that all artisans behaved in this way."
+    },
+    {
+      "topic": "Robe cutting / knife",
+      "derge": "31b4–32a5 and 32b5–6",
+      "chinese": "217c13–218a2",
+      "common": "Hand tearing damages cloth; knife permission, lay donor allows borrowed knife to be retained; precious ornamental handles disallowed after criticism, practical iron tool permitted; three size categories with similar finger-width numbers.",
+      "difference": "The small-tool shape instruction follows needle storage in D but concludes knife subsection before needle origin in Chinese. Bird/beak/feather comparisons differ; do not identify exact implement shape or produce a normative equipment specification."
+    },
+    {
+      "topic": "Needles and storage",
+      "derge": "32a5–32b6",
+      "chinese": "218a3–12",
+      "common": "Bamboo strip/bird implement damages cloth, permission to use needles, rejects precious materials, four named metals, rust leads to needle case, two case forms.",
+      "difference": "D adds separate borrowing, return and gift of needle prior to precious needle case; C goes directly from permission to ornate needles. D metal terms ra gan, zang(s), khar ba, lcags; C 銅、鐵、鍮石、赤銅. Exact alloy mapping unresolved. D discusses damage to case by knife; C permits storing two knives in tube to prevent rust. C cue names needle case rather than separate needle."
+    },
+    {
+      "topic": "Robe frames",
+      "derge": "32b6–33a2",
+      "chinese": "218a13–20",
+      "common": "Cloth on ground gets dirty and damaged by insects; wooden/bamboo frame, holes/cords to prevent tearing; different robe sizes need suitable frames.",
+      "difference": "D final permission is many frames (echoing mnemonic); C specifically three frames by robe size. Both agree on three robe sizes. This is a quantity/formulation contrast, not proof of later addition or greater severity."
+    }
+  ],
+  "distinct_recension_controls": [
+    {
+      "witness": "Pāli Kd 15.11.1–11.7 and 37.1.41–57",
+      "result": "Hand tearing, permission for cutting implements, precious handles prohibited after criticism, other materials explicitly allowed (11.1.14) unlike simpler D/C iron wording. Bird feather/bamboo strip sewing, needle and rust/cylinder allowances (11.2); frame, cords and practical fixes (11.3), storage and workshop extension (11.4–7). Retrospective mnemonic 37.1.41–42 cues tearing, handle/ornament, feather and strip, tube rather than an exhaustive inventory; the feather cue patte is not a bowl. Kd 15.11.3–7 extends far beyond matching D/C local section. Shared sequence and diagnostic details, different boundary and cue choices."
+    },
+    {
+      "witness": "Dharmaguptaka T 1428 953c9–954a27",
+      "result": "Robe repair and frame instructions with pegs and wood precede needle permissions; bird feather or pin retained for some tasks, copper/iron needles, precious materials disallowed, loss prompts needle case (954a10–15), rust subsequent. Different tool bags/requisites. Bowl repair follows sewing tools (954a19–27), with methods differentiated by iron, Sumā and black bowl, whereas D/C put bowl mending first. Same practical domains, different sequence and origin context."
+    },
+    {
+      "witness": "Sarvāstivāda T 1435 269b8–14",
+      "result": "Earthenware bowl breaks after material-rule enumeration; permits joining with fiber, then experienced copper smith requests iron/copper fastenings due to infestation and repeated care. Different origin and repair materials, no matching communal tool borrowing story in the short block."
+    },
+    {
+      "witness": "Pāli NP 22",
+      "result": "Entire rule passage read, 1.1–1.3 potter's livelihood harmed by excessive requests, further permission when bowl lost/broken, then minor damage misuse; 1.3.17–20 fewer than five joinings rule and forfeiture; 2.1.5–10 definitions, 2.1.27–51 fair appointed bowl distributor and care, 2.2.65.1–74 exceptions. Parallel concern with demands on artisans, preserving usable bowl and institutional responsibility; not direct narrative identity or a match to the Khandhaka mnemonic. An ethical/procedural control, not universal ban on new bowls."
+    }
+  ],
+  "additional_manuscript_control": {
+    "scope": "Additional witness lead to already reviewed second child group (not the third mnemonic), located by targeted external search after EBS search found no exact manuscript. The reported text transcription read and independently aligned to EBS D and T; plate image not yet inspected.",
+    "identity": "Giessen Hs 108, Adrian 1840 p. 44 no. CVIII, old shelf B.G. (3) 125.4, Tibetan paper fragment in silver ink, Noellner donation. Catalog entry directly read from library scan OCR. Original not currently extant according to Crowther, likely loss in WWII; exact fate and attributed Ablai Keyid provenance not certain.",
+    "catalogue_url": "https://jlupub.ub.uni-giessen.de/server/api/core/bitstreams/82017dda-f982-4d51-8706-af77a99dcff2/content",
+    "bibliography": "Alice Crowther, Forgotten Fragments From the Oirat Monasteries of the Irtysh Valley Once Held by Giessen University Library (2026), in Around the Altai, pp. 97–115, pp. 103, 106–109 and fig. 3; doi:10.17875/gup2026-3278. Primary lithograph Adrian 1840 Plate IV:1, reproduced in fig. 3.",
+    "doi": "https://doi.org/10.17875/gup2026-3278",
+    "transcription_source": "https://univerlag.uni-goettingen.de/bitstream/handle/3/isbn-978-3-86395-651-6/reckel_altai.pdf?isAllowed=y&sequence=1#page=111",
+    "comparison": "Crowther's transcription of two short lines (not full folio) aligns with D 6 tha 24b4 (source line 371), within Fire-born's narrative: patricide, self-coronation and summoning Fire-born. Chinese T 1451 215b3–6 gives the corresponding sequence. D directly checked; orthographic differences reported and compared: phral+nas vs phral nas, rang gi vs rang gis (agent particle). No substantive divergence in this extant short text and no local mnemonic preserved. The D and C correspondence does not identify this as an independent Indic transmission.",
+    "image_attempts": {
+      "catalogue": "https://digisam.ub.uni-giessen.de/ubg-ihd-hb/content/titleinfo/373905",
+      "manifest": "https://digisam.ub.uni-giessen.de/i3f/v20/373905/manifest",
+      "result": "Plate sequence I–VIII identified; Plate I image retrieved as route check, not relevant. Article figure accessible as transcription and textual image description, but PDF screenshot failed; attempted plausible plate URLs and HAL article failed. Plate IV image not retrieved or visually inspected. Do not mark palaeography complete. Original manuscript not retrieved."
+    }
+  },
+  "sanskrit_access": {
+    "gap": "No specific Sanskrit witness to the bowl/needle/local mnemonic identified in EBS's existing registers; targeted bibliographic search for Kṣudrakavastu fragments.",
+    "result": "Shayne Clarke, A Preliminary Survey of Viśākha(deva)'s Bhikṣuvinayakārikākusumasraj, printed p.156 n.10, reports no published direct Sanskrit manuscript/fragments known to him, mentions possible extraction, reported Ṣha-lu manuscript of Vinayakṣudraka and quotations/paraphrases. This is a witness-access assessment, not proof no fragment exists. No Sanskrit primary reading in this round; later commentarial quotations may support transmission history only, not the teaching or date of early rules.",
+    "url": "https://www.academia.edu/50398023/A_Preliminary_Survey_of_Vi%C5%9B%C4%81kha_deva_s_Bhik%E1%B9%A3uvinayak%C4%81rik%C4%81kusumasraj",
+    "next": "Trace Clarke 2015 p.76 and Sāṅkṛtyāyana 1937 no.350; distinguish direct manuscripts from quotations. No Gāndhārī witness located."
+  },
+  "historical_controls": [
+    "Omission of needle cue in Chinese does not entail missing material; both preserve detailed needle allowance.",
+    "Number in cue is not count of independent legal cases (D many frames vs C three, same size rationale).",
+    "Pāli relative order of robe tools partly agrees but Dharmaguptaka placement of bowl repair reverses D/C; neither provides a unique earliest collection order.",
+    "A similar artisan burden can frame distinct legal concerns (Mūlasarvāstivāda repair versus Pāli excessive procurement). Shared practical dilemma is not proof of copying, same original story or chronology.",
+    "Lost physical manuscript may survive partially in a 19th-century reproduction; short transcribed prose verifies limited wording but not whole folio order, list history, or source genealogy."
+  ],
+  "next": [
+    "Fourth local group reviewed in uddana-ksudrakavastu-fourth-group-20270102.json; next fifth group D tha 39a6 and T 220c18.",
+    "Check Peking P 1035/Q exact edition and actual folios; original Q text/print still unavailable. Reattempt Plate IV and published Tibetan study facsimile through accessible environment.",
+    "Continue Sanskrit and Gāndhārī direct witnesses and alternative forms, and other remaining cross-recension controls."
+  ],
+  "limits": [
+    "Executor recheck 502, no local generator/full QC. Peking OCR/print unavailable. No new formal count.",
+    "Compared electronic texts, not all variant readings or original manuscript surfaces. Manuscript bibliographic and transcription evidence only; no new manuscript image inspection relevant to the passage.",
+    "No comprehensive negative claims outside the bounded readings."
+  ],
+  "summary_sv": "Tredje lokala minneslistan och hela gruppens innehåll kontrollerat i Derge och kinesiska T 1451. D anger nålen som separat minnesord; kinesiska anger nålfodral men innehåller även nålregler. D tillåter många dräktramar, C nämner tre; båda utgår från tre dräktstorlekar. C uttrycker att de gemensamma smidesredskapen ska lånas och återlämnas. Pāli har motsvarande klädredskap och annan minneskompression, Dharmaguptaka placerar skållagning efter klädredskap i stället för före. NP 22 innehåller annan berättelse om hantverkares försörjning och måttfullhet. En ny bibliografisk träff är Giessen Hs 108, bevarad som kort litografisk återgivning från 1840: Crowthers transkription motsvarar D 24b4 och T 1451 215b3–6 (andra gruppen). Original saknas och bilden har ännu inte direkt granskats. Sanskritkatalogspår är inte nya lästa primärkällor."
+}

@@ -80,9 +80,9 @@
     "base_groups_unmapped_entirely": 0,
     "routing_classes": {
       "review-record": 755,
-      "related-or-bounded-record": 358,
-      "unresolved-or-locator-only": 73,
-      "mixed-review-and-gap-records": 33
+      "related-or-bounded-record": 370,
+      "unresolved-or-locator-only": 59,
+      "mixed-review-and-gap-records": 35
     },
     "unmatched_source_records": 25
   },
@@ -515,6 +515,16 @@
       "blob": "f06f959106f5486ed7172dfabb19d79c6100c4cd",
       "base_revision": "d90d7f6cea8ad3158184710053b38777983b747b",
       "scope": "All 25 legacy unmatched records separately reconciled, including aliases, additional bounded source records and two edition-gap records; historical unmatched count unchanged."
+    },
+    "review-jain-resemblance-originals-20270102.md": {
+      "blob": "f5d2bfed8899c7e0afc5f8e6bbb16435403c659a",
+      "base_revision": "8df8e4130cde016c1c869099d3818576f1ed676d",
+      "scope": "Seven previously unreviewed exact Jain resembling directions; GRETIL original-language passages, two edition presentations at nominated Uttarajjhayaṇa verses, corrected Thag15.2 lotus locator; not Buddhist witness count."
+    },
+    "review-householder-fragment-reconciliation-20270102.md": {
+      "blob": "dd9b7a5eb533c5a6ce64fdc1e2cdf5ac3ba87181",
+      "base_revision": "9c51ae8f7c69de89dd2b8a174bc196cebdb61da8",
+      "scope": "Verified cross-project reuse of exact direct printed Sanskrit fragment readings from Householder and Ethical Purification; direct Pāli/Chinese base loci; seven frozen routes reconciled, five bounded and two mixed print gaps."
     }
   },
   "review_references": [
@@ -7416,6 +7426,104 @@
       "status": "verified-prior-edition-reconciliation",
       "kind": "related-or-bounded-record",
       "notes": "All exact frozen listed printed loci previously inspected and classified bounded, consistent with MN100. Other edition/collation gaps preserved separately; no new manuscript reading."
+    },
+    {
+      "source": "review-jain-resemblance-originals-20270102.md",
+      "locator": "L5-L6",
+      "status": "direct-prakrit-related-context-not-buddhist-witness",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct Prakrit Uttarajjhayaṇa19.89 and vv86–98 context (Charpentier e-text; 1977 presentation focal). Shared moving/stationary beings; Pāli MN98:11.39–42 nonviolence; no numbered jhāna, distinct Jain tradition."
+    },
+    {
+      "source": "review-jain-resemblance-originals-20270102.md",
+      "locator": "L8-L9",
+      "status": "direct-prakrit-related-context-not-buddhist-witness",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct Jain25.17 moon/praise comparison with MN98:7.19–22; 25.19–33 related ethical redefinition, not numbered attainment or Buddhist source."
+    },
+    {
+      "source": "review-jain-resemblance-originals-20270102.md",
+      "locator": "L5-L6",
+      "status": "direct-prakrit-related-context-not-buddhist-witness",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct same Jain19.89 and context; Snp3.9:41 (vns635), same Pāli family; not additional witness."
+    },
+    {
+      "source": "review-jain-resemblance-originals-20270102.md",
+      "locator": "L8-L9",
+      "status": "direct-prakrit-related-context-not-buddhist-witness",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct Jain25.17 in context; compare Snp3.9:10 (vns604), same MN98 Pāli family; not independent witness."
+    },
+    {
+      "source": "review-jain-resemblance-originals-20270102.md",
+      "locator": "L14-L15",
+      "status": "direct-prakrit-related-context-not-buddhist-witness",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct Prakrit38.6 and vv1–17; five asleep/wake image and previous sense-context, Snp4.16:20–21 five defilements. Jain Sātiputta attribution not Buddhist transmission. No sensory shutdown or fourfold attainment inferred."
+    },
+    {
+      "source": "review-jain-resemblance-originals-20270102.md",
+      "locator": "L11-L12",
+      "status": "direct-prakrit-related-context-not-buddhist-witness",
+      "kind": "related-or-bounded-record",
+      "notes": "Exact frozen Jain25.17 inspected: moon/praise, not lotus. Actual lotus comparison at 25.27 (both edition presentations), Thag15.2:12–13. Catalogue anomaly retained; corrected related locus, no claim of editorial intent."
+    },
+    {
+      "source": "review-jain-resemblance-originals-20270102.md",
+      "locator": "L17-L18",
+      "status": "direct-prakrit-related-context-not-buddhist-witness",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct Sūyagaḍa I.2.2.11 and context; honour and subtle dart image, Thag18.1:3, surrounding collectedness/seclusion. Bounded comparative only."
+    },
+    {
+      "source": "review-householder-fragment-reconciliation-20270102.md",
+      "locator": "L11",
+      "status": "reused-verified-direct-printed-edition-bounded",
+      "kind": "related-or-bounded-record",
+      "notes": "Reused verified original printed Hoernle 1916 p29 obv4–5 Buddha dhyā- epithet; no numbered Upāli attainment. OCR confirms locator but lost italics; prior visual evidence governs."
+    },
+    {
+      "source": "review-householder-fragment-reconciliation-20270102.md",
+      "locator": "L12",
+      "status": "reused-verified-direct-printed-edition-bounded",
+      "kind": "related-or-bounded-record",
+      "notes": "Reused direct printed inspection all eleven named catalogue entries; X4193 additional. Nonperformance and later dialogue/praise, not gradual sermon; fragmentary and co-manuscript grouping."
+    },
+    {
+      "source": "review-householder-fragment-reconciliation-20270102.md",
+      "locator": "L13",
+      "status": "reused-verified-direct-printed-edition-bounded",
+      "kind": "related-or-bounded-record",
+      "notes": "Reused printed IV32 fr41–57, IV500 fr5, V1102, VI1543/1564, IX2018+2019/2066/2162; partial destinations, asceticism, powers 9–10; no complete jhāna purification clause."
+    },
+    {
+      "source": "review-householder-fragment-reconciliation-20270102.md",
+      "locator": "L14",
+      "status": "reused-verified-direct-printed-edition-bounded",
+      "kind": "related-or-bounded-record",
+      "notes": "Same SHT printed components, bounded powers-formula comparison to AN10.21 §9.1; no full seventh-power clause or additional independent manuscript."
+    },
+    {
+      "source": "review-householder-fragment-reconciliation-20270102.md",
+      "locator": "L15",
+      "status": "reused-composite-edition-gap",
+      "kind": "mixed-review-and-gap-records",
+      "notes": "GRETIL composite family reused from documented EBS audit; independent Waldschmidt 1932 pp209–225 print remains uncollated."
+    },
+    {
+      "source": "review-householder-fragment-reconciliation-20270102.md",
+      "locator": "L16",
+      "status": "reused-composite-edition-gap",
+      "kind": "mixed-review-and-gap-records",
+      "notes": "GRETIL composite family reused from documented EBS audit; independent Waldschmidt 1958 pp383–405 print remains uncollated."
+    },
+    {
+      "source": "review-householder-fragment-reconciliation-20270102.md",
+      "locator": "L18",
+      "status": "reused-verified-direct-printed-edition-bounded",
+      "kind": "related-or-bounded-record",
+      "notes": "Ethical Purification visually checked SHT VI1210 pp5–6; non-giving/taking and encouraging, inquiry and attending to wise people, related MN135/MĀ170 karma classification not MN99 jhāna. Correct volume VI, no manuscript photo."
     }
   ],
   "pairs": [
@@ -7558,9 +7666,10 @@
         "parallel-01.json",
         11
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "related-or-bounded-record",
       "refs": [
-        11
+        11,
+        1031
       ]
     },
     {
@@ -12568,10 +12677,11 @@
         "parallel-06.json",
         34
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "mixed-review-and-gap-records",
       "refs": [
         422,
-        421
+        421,
+        1032
       ]
     },
     {
@@ -12581,10 +12691,11 @@
         "parallel-06.json",
         35
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "mixed-review-and-gap-records",
       "refs": [
         423,
-        421
+        421,
+        1033
       ]
     },
     {
@@ -12633,11 +12744,12 @@
         "parallel-06.json",
         39
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "related-or-bounded-record",
       "refs": [
         427,
         428,
-        429
+        429,
+        1030
       ]
     },
     {
@@ -15078,10 +15190,11 @@
         "parallel-09.json",
         32
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "related-or-bounded-record",
       "refs": [
         456,
-        457
+        457,
+        1021
       ]
     },
     {
@@ -15091,10 +15204,11 @@
         "parallel-09.json",
         33
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "related-or-bounded-record",
       "refs": [
         458,
-        457
+        457,
+        1022
       ]
     },
     {
@@ -17323,9 +17437,10 @@
         "parallel-11.json",
         37
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "related-or-bounded-record",
       "refs": [
-        244
+        244,
+        1023
       ]
     },
     {
@@ -17335,9 +17450,10 @@
         "parallel-11.json",
         38
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "related-or-bounded-record",
       "refs": [
-        244
+        244,
+        1024
       ]
     },
     {
@@ -17455,9 +17571,10 @@
         "parallel-11.json",
         48
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "related-or-bounded-record",
       "refs": [
-        247
+        247,
+        1025
       ]
     },
     {
@@ -17683,9 +17800,10 @@
         "parallel-11.json",
         67
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "related-or-bounded-record",
       "refs": [
-        251
+        251,
+        1026
       ]
     },
     {
@@ -18559,9 +18677,10 @@
         "parallel-12.json",
         40
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "related-or-bounded-record",
       "refs": [
-        256
+        256,
+        1027
       ]
     },
     {
@@ -20204,9 +20323,10 @@
         "parallel-09.json",
         45
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "related-or-bounded-record",
       "refs": [
-        835
+        835,
+        1034
       ]
     },
     {
@@ -20420,9 +20540,10 @@
         "parallel-08.json",
         16
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "related-or-bounded-record",
       "refs": [
-        853
+        853,
+        1028
       ]
     },
     {
@@ -20444,9 +20565,10 @@
         "parallel-08.json",
         18
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "related-or-bounded-record",
       "refs": [
-        855
+        855,
+        1029
       ]
     },
     {
@@ -22227,8 +22349,8 @@
       "base": "an10.21",
       "total": 15,
       "matched": 15,
-      "review": 12,
-      "gap": 3
+      "review": 13,
+      "gap": 2
     },
     {
       "base": "an10.26",
@@ -22885,8 +23007,8 @@
       "base": "mn12",
       "total": 22,
       "matched": 22,
-      "review": 15,
-      "gap": 7
+      "review": 16,
+      "gap": 6
     },
     {
       "base": "mn122",
@@ -23102,8 +23224,8 @@
       "base": "mn56",
       "total": 8,
       "matched": 8,
-      "review": 3,
-      "gap": 5
+      "review": 5,
+      "gap": 3
     },
     {
       "base": "mn59",
@@ -23228,15 +23350,15 @@
       "base": "mn98",
       "total": 10,
       "matched": 10,
-      "review": 8,
-      "gap": 2
+      "review": 10,
+      "gap": 0
     },
     {
       "base": "mn99",
       "total": 9,
       "matched": 9,
-      "review": 8,
-      "gap": 1
+      "review": 9,
+      "gap": 0
     },
     {
       "base": "sn1.35",
@@ -23592,8 +23714,8 @@
       "base": "snp3.9",
       "total": 10,
       "matched": 10,
-      "review": 8,
-      "gap": 2
+      "review": 10,
+      "gap": 0
     },
     {
       "base": "snp4.14",
@@ -23606,8 +23728,8 @@
       "base": "snp4.16",
       "total": 2,
       "matched": 2,
-      "review": 1,
-      "gap": 1
+      "review": 2,
+      "gap": 0
     },
     {
       "base": "snp4.7",
@@ -23641,8 +23763,8 @@
       "base": "thag15.2",
       "total": 2,
       "matched": 2,
-      "review": 1,
-      "gap": 1
+      "review": 2,
+      "gap": 0
     },
     {
       "base": "thag16.7",
@@ -23676,8 +23798,8 @@
       "base": "thag18.1",
       "total": 2,
       "matched": 2,
-      "review": 1,
-      "gap": 1
+      "review": 2,
+      "gap": 0
     },
     {
       "base": "thag19.1",
@@ -23952,5 +24074,5 @@
       "sf63": "Hartmann 1991: 258–260"
     }
   },
-  "next": "MN13, MN113, MN140: 9 frozen rows routed; direct focal Chinese rechecks and prior complete original EBS comparisons reused, including Derge Up1.041 with Peking and citation limits. 59 remaining unmapped rows. MN119/MN138/MN32/SN22.95/SN6.15: all 20 frozen rows routed; SHT V1141 and 1346 direct bounded print; SHT V1347 additional direct contextual witness, T154.16 direct chapter, SHT11 reused print. Remaining 59 unmapped rows. Revisit earlier access gaps and uncollated editions. SHT IX2753 print now acquired: fragment c examined, title identification explicit; VIII supplement and exact corresponding locus remain open. DN28/MN38/MN50/MN95: all 20 frozen routes accounted with direct SHT42 and Hartmann 2002 MN95 Sanskrit evidence; exact SF61, SF49, SHT48 supplements, SHT25 supplements and earlier Brekke print remain open. MN35 all six frozen routes accounted; Bongard-Levin 1989 fragment IA p.509 and Schøyen 2372/1/1 original edition availability remain open, Peking Q5595 thu36a2–6 not yet directly compared. Continue 59 unmapped rows. Dhp27, MN141 and MN146: all 18 frozen routes accounted using previous directly documented EBS original readings; MN141 SHT Sūtra 11 group exact related locus and apparatus still open. MN35 subsequently routed. DN21/MN100 all 14 remaining frozen relations routed; SF139, SHT54 (Wille p.8 identity only), SF63, further SHT33/40 leaf and SF241 original print apparatus remain open. No numbered stage identified in sound/emergence episodes. Continue 59 unmapped relations in largest uncovered groups, while revisiting source-access gaps. DN22 and MN56 all 16 frozen rows routed, not all reviewed; SF109, SF281, SF72, SF97 and SHT17 remain independent edition gaps, SHT11 damaged readings/identity bounded. Derge Up4.096 and Up3.104 read directly; Peking tu 281a4 and tu 216b7 not collated. Next 59 unmapped rows: next largest uncovered families after checking EBS research. DN27 and MN99 all 18 frozen rows routed; SHT 1583, SHT 1210, Peking Up3.104 (tu 216b7), and SF277 printed apparatus/identity remain open; do not count as complete. DN16 all 42 frozen rows routed; do not close research until SF272 M377 edition, SF54 Hartmann pp166–194, SF285 complete Wille edition, SHT Sūtra 5 remaining components, GF20 article/plates and other earlier source limits resolved where possible. Continue remaining 59 unmapped rows, prioritize largest uncovered base families, and reuse existing EBS work. Exact SF268 alias and SF285 partial original found; related lay record synchronized. Resolve MN128 reader-branch register-copy and environment checks and integrate without overwriting concurrent research; then verify deployment. MN22 all frozen rows routed; Senior 5 CKM237 original Glass 2007 p.136 ll.18–19 remains unreviewed. Continue remaining unmapped groups (next large groups after checking existing research). The Gilgit electronic edition and printed SHT VI1384 evidence are recovered; exact print apparatus or recurrent occurrence remains qualified. Pursue exact Catuṣpariṣatsūtra II.8, SF259 Wal10.8 printed edition, SHT33 nominated loci, SHT V pp.266f (VII1714 reference), MN86 exact Enomoto 1994, SHT I160c and VI1561; DN14, MN85 and MN66 edition gaps remain open. Verify deployment separately; a mapped relation is not a completion measure. SF288 direct print recovered and MN36/SHT40 exact listed loci reconciled; 106 unresolved/mixed frozen routes, alongside 25 separately reconciled historical unmatched records (see legacy-source-dispositions-20270102.json, including two edition gaps). Official RS12 original transcription and printed Liu Kāyabhāvanasūtra collation remain open; do not count editorial summaries as reading."
+  "next": "MN13, MN113, MN140: 9 frozen rows routed; direct focal Chinese rechecks and prior complete original EBS comparisons reused, including Derge Up1.041 with Peking and citation limits. 59 remaining unmapped rows. MN119/MN138/MN32/SN22.95/SN6.15: all 20 frozen rows routed; SHT V1141 and 1346 direct bounded print; SHT V1347 additional direct contextual witness, T154.16 direct chapter, SHT11 reused print. Remaining 59 unmapped rows. Revisit earlier access gaps and uncollated editions. SHT IX2753 print now acquired: fragment c examined, title identification explicit; VIII supplement and exact corresponding locus remain open. DN28/MN38/MN50/MN95: all 20 frozen routes accounted with direct SHT42 and Hartmann 2002 MN95 Sanskrit evidence; exact SF61, SF49, SHT48 supplements, SHT25 supplements and earlier Brekke print remain open. MN35 all six frozen routes accounted; Bongard-Levin 1989 fragment IA p.509 and Schøyen 2372/1/1 original edition availability remain open, Peking Q5595 thu36a2–6 not yet directly compared. Continue 59 unmapped rows. Dhp27, MN141 and MN146: all 18 frozen routes accounted using previous directly documented EBS original readings; MN141 SHT Sūtra 11 group exact related locus and apparatus still open. MN35 subsequently routed. DN21/MN100 all 14 remaining frozen relations routed; SF139, SHT54 (Wille p.8 identity only), SF63, further SHT33/40 leaf and SF241 original print apparatus remain open. No numbered stage identified in sound/emergence episodes. Continue 59 unmapped relations in largest uncovered groups, while revisiting source-access gaps. DN22 and MN56 all 16 frozen rows routed, not all reviewed; SF109, SF281, SF72, SF97 and SHT17 remain independent edition gaps, SHT11 damaged readings/identity bounded. Derge Up4.096 and Up3.104 read directly; Peking tu 281a4 and tu 216b7 not collated. Next 59 unmapped rows: next largest uncovered families after checking EBS research. DN27 and MN99 all 18 frozen rows routed; SHT 1583, SHT 1210, Peking Up3.104 (tu 216b7), and SF277 printed apparatus/identity remain open; do not count as complete. DN16 all 42 frozen rows routed; do not close research until SF272 M377 edition, SF54 Hartmann pp166–194, SF285 complete Wille edition, SHT Sūtra 5 remaining components, GF20 article/plates and other earlier source limits resolved where possible. Continue remaining 59 unmapped rows, prioritize largest uncovered base families, and reuse existing EBS work. Exact SF268 alias and SF285 partial original found; related lay record synchronized. Resolve MN128 reader-branch register-copy and environment checks and integrate without overwriting concurrent research; then verify deployment. MN22 all frozen rows routed; Senior 5 CKM237 original Glass 2007 p.136 ll.18–19 remains unreviewed. Continue remaining unmapped groups (next large groups after checking existing research). The Gilgit electronic edition and printed SHT VI1384 evidence are recovered; exact print apparatus or recurrent occurrence remains qualified. Pursue exact Catuṣpariṣatsūtra II.8, SF259 Wal10.8 printed edition, SHT33 nominated loci, SHT V pp.266f (VII1714 reference), MN86 exact Enomoto 1994, SHT I160c and VI1561; DN14, MN85 and MN66 edition gaps remain open. Verify deployment separately; a mapped relation is not a completion measure. SF288 direct print recovered and MN36/SHT40 exact listed loci reconciled; 106 unresolved/mixed frozen routes, alongside 25 separately reconciled historical unmatched records (see legacy-source-dispositions-20270102.json, including two edition gaps). Official RS12 original transcription and printed Liu Kāyabhāvanasūtra collation remain open; do not count editorial summaries as reading. Seven Jain resembling routes now directly read in Prakrit, with Thag15.2 25.17/25.27 locator correction; related only, not Buddhist witnesses, no independent historical or edition count. Current 99 frozen route gaps."
 }

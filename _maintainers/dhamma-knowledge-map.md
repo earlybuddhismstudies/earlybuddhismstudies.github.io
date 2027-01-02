@@ -270,3 +270,19 @@ SN22.33–34, SN35.101–102/138–139, SĀ269 T II70b–c and SĀ274 T II73a pr
 
 ### Integrated-path #90 checkpoint 36 — stages of non-identification
 SN22.89/SĀ103 distinguish no self/self-owned in the aggregates from remaining I-am conceit, desire and tendency; further contemplation of arising and cessation uproots them. Pāli explicitly five lower fetters gone and elders liberated, Chinese does not specify those fetters and elders obtain Dharma-eye. SN22.45/SĀ84 impermanence/dukkha/nonself to nonappropriation and release; SN35.85/SĀ232 empty world through sense-contact-conditioned feeling, Chinese adds explicit emptiness of permanence/constancy/invariance. Relations: staged task differentiation, shared nonappropriation, different domains and wording. IP-124–126.
+
+
+### Integrated-path #90 checkpoint 37 — coverage access
+IP-128 confirms individually failed original-text routes for 30 SHT entries and five exact SF289 print pages. These are unavailable in current environment, not inspected and not negative evidence; no new doctrinal edge or grade change. Scoped evidence register has no pending disposition, but further edition access and wider discovery remain open. IP-129 live deployment not verified.
+
+
+### Integrated-path #90 checkpoint 38 — consolidated adjudication
+Strong coordinated-training thesis, qualified functional diagnostic/conditional/contemplative/developmental synthesis, no exclusive twelve-link definition of satipaṭṭhāna. SN22.56/SĀ41, SN22.89/SĀ103, SN45.155/SN47.40 and MN149/SĀ305 maintain distinct scope, stages and explicit fulfilment. Research Findings RV-02, CP-06, CO-01, CO-02, CO-10 and Early Buddhist Path guide now carry bounded source-linked updates. Public map already distinguishes conditionality, designation, appropriation and remaining I-am; no graph-edge or grade promotion. IP-130–132.
+
+
+### Integrated-path #90 checkpoint 39 — owner reconciliation
+SF285 Wille2002 pp17–24 exact print access resolved by True Dhamma owner, bounded five groups/four manuscripts; SF268 aliases MPS §25 digital original, print open. T6 Ambapālī instruction explicitly four efforts/four contemplations/ethical discernment, also seated collectedness; DN16 different placement. SN35.245/SĀ1175/Up6078 city mapping varies, received Chinese 正觀 vs editorial 止觀; related RS20.1 six sensory gates/conditioned feelings/guard inference, not full counterpart. Relations: functional integration, context, differentiated metaphor; no identity or universal order. IP-133–135.
+
+
+### Integrated-path #90 checkpoint 40 — four truths as practical orientation
+G17 original owner SN56.7/SĀ409–410, SN56.8/SĀ408, SN56.10/SĀ411, SN56.41/SĀ407 redirect thought and talk toward four truths; SN56.1/SĀ429 and SN56.2/SĀ428 collectedness/seclusion for truth knowledge. SN56.30 mutual entailment, SN56.32/SĀ397 and SĀ435 differing gradual penetration forms. Relations: practical orientation, cultivation support and diagnostic interdependence; no universal timing, sequence, exclusive object or erasure of distinct tasks. IP-137.

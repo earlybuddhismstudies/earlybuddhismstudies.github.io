@@ -166,7 +166,7 @@ def legacy_january2_checkpoint(r):
     # publication fields and sometimes an unsupported "verified" status or
     # non-HTML dossier entries in pages. All recorded blobs were compared
     # against their declared or explicitly documented integration revision trees.
-    # Two exact concurrent-addition cases retain distinct original fingerprints.
+    # Three exact concurrent-addition cases retain distinct original fingerprints.
     # This is technical provenance
     # repair only, not re-review of their scholarly claims. No ledger rewrite,
     # no general schema bypass and no promotion to reviewed.
@@ -321,13 +321,34 @@ def legacy_january2_checkpoint(r):
         'jhana-sf288-exact-sht40-and-legacy-dispositions-20270102': (
             'f0a9de182e82bc1169d1914c4b7eabd40a08ae51',
             '989b5b255fd963cb1e40794e593e0e73b10594bb09e736a84525aabefa74b883'),
+        'd4060-ethical-excerpts-20270102': (
+            'cbdb021595b01b63aaa7f62ea60744a2a4d9a0a4',
+            '779251091b6a54b01eb803f70ee5e4d6c76e5a9259df34f967665024ebdd3329'),
+        'an5-191-200-brahmins-discernment-and-escape-20270102': (
+            '1b960cf343f5e973348246e68369c58a2ac102d7',
+            'b7be4fd26782d65a1e975d2d308197fcf3b235141c70ef2ad212f5cc70fd3aca'),
+        'd4060-conduct-conflict-conceit-20270102': (
+            '2b70972ef7c9536495609e80af57fae26c071782',
+            '7962e83042f502eb5c9a4b577f6014f1e232294628587752fb999bec94bbf864'),
+        'jhana-jain-originals-bounded-locator-reconciliation-20270102': (
+            '5b02a967a3f44dd030b8d93b21eeb80e73ffa1f7',
+            '257a06995a64fb966ec0678241cbfd2ae7b881984c0d0000f571f3490f5d5f0f'),
+        'd4060-equanimity-faith-20270102': (
+            '801577e178b26c7fb1b622646addb4cc063b75ec',
+            '3bc93634984a935e43186498279d98493d056b9c041970fa04ac3386192ef72c'),
+        'd4060-impermanence-similes-20270102': (
+            '3228c384df71932bed61cbd6c8e1aba9c35fcf3e',
+            '5c7cdd8105aa214c3109e640880e982d1ecf5f51e059eefc5eaa4b076c431b59'),
+        'jhana-householder-ethical-fragment-reconciliation-20270102': (
+            'c117059ce98c6d80e7ad081092760b656cd11564',
+            '3ac5d3ba1e299e5afd733d1a4f27566cc63ac7c789ea8d6c328c97c5e0aab00e'),
     }
     pin = pins.get(r['id'])
     if (not pin or r.get('revision') != pin[0]
             or sha256(encode(r).encode()).hexdigest() != pin[1]):
         return r
     # Only the exact canonical rows pinned above reach this compatibility
-    # path. Later legacy writers stored verified SHA objects and, on three
+    # path. Later legacy writers stored verified SHA objects and on some
     # AN records, target labels instead of pages. Never accept those formats
     # for newly prepared events. Retain the immutable historical inputs.
     revision_corrections = {
@@ -337,12 +358,14 @@ def legacy_january2_checkpoint(r):
         'mn135-gondhla-namgyal-collation-20270102': '59e384cd15d2c6781c3cb10c1c0097043967ba7f',
         'jhana-frozen-inventory-routing-complete-20270102': 'cf489cb706122f7653dcd66c0d4efb0417848892',
         'jhana-worldly-dhyana-vinaya-counterevidence-and-awakening-routes-20270102': '342c926d4410877f066c978c4024cefc06efdf3e',
+        'd4060-equanimity-faith-20270102': 'ce9282504c09aa417a9b5eb7fe98caa1445583a9',
+        'd4060-impermanence-similes-20270102': 'd16d12405be0e94941bd7eb26c070102d7bdaeb7',
     }
-    # Two distinct concurrent-edit cases have no single declared tree
-    # containing the recorded mixed snapshots. The original fingerprints
-    # exist at 70aa558f / 0d995a9e respectively; the declared tree preserves
-    # their research text with only the unrelated AN10.29 / DN16 additions.
-    # See #129 issue comments for exact comparisons. Keep the original hashes.
+    # Three distinct concurrent-edit cases retain mixed snapshots. The original
+    # fingerprints exist at 70aa558f / 0d995a9e / fca77b33 respectively;
+    # the declared trees preserve their research text with only unrelated
+    # AN10.29 / DN16 / Jain comparison additions. See #129 issue comments
+    # for exact comparisons. Keep all original hashes.
     blob_corrections = {
         'jh-mn102-d294-vinaya-carriers-20270102': {
             'from-the-gross-to-the-subtle.html': 'f0f7ffd48f13fd3d9b06654a7bd889a66142e5f9',
@@ -350,6 +373,9 @@ def legacy_january2_checkpoint(r):
         'an5-161-170-resentment-correction-conditions-20270102': {
             'one-path-many-perspectives.html': '861331edef8ae27f19490b44867ab5fc979ff9b3',
             'assets/language/sv/one-path-many-perspectives.json': 'ac8f9b73b9a19574a65300bb0a4b441beb25c8d3',
+        },
+        'd4060-conduct-conflict-conceit-20270102': {
+            'ethical-purification-in-early-buddhism-research.html': 'c9fdaefe62da11b6e9683397b7fa8ef2fa9f9988',
         },
     }
     original_blobs = r['blobs']

@@ -3,7 +3,7 @@
   "created": "2027-01-02",
   "status": "open",
   "series": "The Life of a Householder / En lekmans liv",
-  "checkpoint": "Twenty bilingual chapters previously published; bounded chapter 1–18 catalogue audits (chapter18 126 bounded, 12 nonfocal, 10 open). Chapters 19–20 and series-wide source/publication checks open.",
+  "checkpoint": "All twenty bilingual chapter scoped audits recorded; series-wide open witness and edition inventory, editorial QC and live deployment remain.",
   "method": "Chapter evidence citations are inventory seeds, not proof of direct consultation. Reuse earlier EBS scoped reviews only with identifiable editions and loci. Distinguish full, partial, resembling and mention relations; compare actual connected passages. Record inaccessible or unlocated material without treating it as reviewed. Include relevant contrary readings; document changes and remaining limits. Parallel inventory is not yet exhaustive. DN33 chapter 11 scope restricted to the six recollections and related unsurpassed list; non-focal records retained. MN60 chapter 15 scope excludes anchored non-focal §§35–39 relations only globally when no other chapter seed applies; all retained. Kd16 chapter 18 scope is Sudatta's first encounter; 12 other loci remain listed but excluded from global bounded candidates where no other chapter seed applies.",
   "prior_relation_register": "_maintainers/reviews/lay-teachings-parallel-inventory-2026-12-29.json",
   "counts": {
@@ -12,11 +12,11 @@
     "inherited_relations_subset": 253,
     "seeds_without_inherited_relation_in_subset": 95,
     "direct_archive_relations": 1643,
-    "bounded_direct_archive_candidates": 691,
-    "excluded_other_quotation_loci": 696,
-    "excluded_other_dn33_list_loci": 146,
+    "bounded_direct_archive_candidates": 684,
+    "excluded_other_quotation_loci": 701,
+    "excluded_other_dn33_list_loci": 147,
     "excluded_other_mn60_loci": 50,
-    "excluded_other_dn3_loci": 48,
+    "excluded_other_dn3_loci": 49,
     "excluded_other_kd16_loci": 12
   },
   "chapters": [
@@ -2288,7 +2288,7 @@
     {
       "chapter": 19,
       "title": "A Different Kind of Security",
-      "status": "provisional-chapter-review",
+      "status": "bounded-catalogue-audit",
       "evidence_path": "_householder/content/19-evidence.fragment",
       "seed_ids": [
         "ea41.1",
@@ -2343,7 +2343,8 @@
         }
       ],
       "existing_scope_notes": [
-        "Original-language passages of SN 55.21, SN 55.22, SĀ 930, SĀ² 155, EĀ 41.1, SN 55.40 and SĀ 855 were consulted in the registered editions. The scope of the comparison is their relevant sections, not a fresh collation of every canonical or later quotation carrier. Kumuda’s responses are fiction. The assurances cited concern the path and future destiny, not an absence of danger, distress or further work in this life. The review does not certify Mālinī’s attainment."
+        "All 13 registered connected relation-pairs classified: 5 direct, 4 reused documented connected-locus reviews, 4 later quotation carriers. Not independent recension counts or exhaustive inventory. Original-language pinned digital readings plus documented inherited EBS chapter14 evidence. No new physical edition collation. Git blob identifiers recorded; local executor unavailable.",
+        "Kumuda’s and Mālinī’s actions, conversations and emotional responses are fictional. Assurance addresses path/destiny, not immunity to fear or external danger or certification of another character’s attainment."
       ],
       "dependency_links": [
         "/householder/the-opening-of-the-dhamma-eye.html",
@@ -2351,12 +2352,18 @@
         "/lay-teachings.html#LA-026",
         "/study/sotapatti/"
       ],
-      "final_audit": "pending"
+      "final_audit": "_householder/reviews/19-source-audit-20270102.json",
+      "audit_counts": {
+        "chapter-19-final-direct-connected-passage": 5,
+        "chapter-19-reused-documented-ebs-review": 4,
+        "chapter-19-later-carrier-not-primary-evidence": 4
+      },
+      "review_note": "All 13 registered connected relation-pairs classified; no remaining chapter-specific open pair."
     },
     {
       "chapter": 20,
       "title": "At Home Again",
-      "status": "provisional-chapter-review",
+      "status": "bounded-catalogue-audit",
       "evidence_path": "_householder/content/20-evidence.fragment",
       "seed_ids": [
         "an5.179",
@@ -2478,18 +2485,27 @@
         }
       ],
       "existing_scope_notes": [
-        "The original Pāli and received Chinese passages cited above were consulted for the relevant comparisons, including the related verse loci and the abbreviated or adjacent Chinese templates. The Sanskrit SHT VI 1397 reading is reused from the documented EBS edition review, supported by Anālayo’s identification; no new inspection of its printed leaf or the Saṅghabhedavastu comparator is claimed. The ethical scenes echo chapters 1, 5, 8, 10 and 13 and their own evidence: honesty, reciprocal care, non-injurious generosity, mortality and opportunity for seclusion. Kumuda’s story is fiction; a particular temptation not arising on one occasion does not establish irreversible removal of every unwholesome tendency. The story ends after his fictional stream-entry and does not present it as final liberation or as a deadline, nor does it determine Mālinī’s attainment."
+        "769 catalogue-triggered pairs, 696 already excluded for other Ne37 quotation loci, 73 remaining explicitly classified (12 chapter-specific nonfocal; 61 focal). Prior originals directly read in chapter18/20 or reused EBS printed review; direct digital reading is not manuscript collation. No exhaustive corpus or independent recension count.",
+        "Kumuda and Mālinī's return, family discussions and their practice are invented. The named historical literary figures anchor source notes, not a declaration of fictional characters' attainment or a promise to recover from illness."
       ],
       "dependency_links": [
         "/lay-teachings.html#LA-024",
         "/lay-teachings.html#LA-025",
         "/lay-teachings.html#lay-parallel-sht-lay-advice"
       ],
-      "final_audit": "pending",
-      "review_note": "SHT VI 1397 (sht-sutta66) is an inherited printed-edition review; no new printed-sheet collation claimed. Saṅghabhedavastu I 166.15ff is a related comparator, not yet directly inspected.",
+      "final_audit": "_householder/reviews/20-source-audit-20270102.json",
+      "review_note": "All 61 focal pairs bounded; 708 nonfocal chapter scope exclusions, seven retained elsewhere. New direct Sanskrit digital Saṅghabhedavastu SC232–241 first-meeting comparator, earlier SHT printed review reused.",
       "carrier_scope": {
         "ne37": "211–214 only; unrelated loci of this quotation carrier are excluded unless linked independently by another chapter seed."
-      }
+      },
+      "audit_counts": {
+        "chapter-20-final-direct-connected-passage": 44,
+        "chapter-20-reused-printed-edition-review": 8,
+        "chapter-20-out-of-scope-other-locus": 12,
+        "chapter-20-later-carrier-not-primary-evidence": 5,
+        "chapter-20-reused-documented-ebs-review": 4
+      },
+      "additional_comparator": "Saṅghabhedavastu I 166.15–171, SC232–241 directly inspected in pinned Sanskrit edition: first encounter in third person; Madhuskandha deity, unhindered approach, sleep verses, gradual discourse, four truths, cloth comparison and refuge, then invitation. Editorial supplementation and minor gaps marked. Supports MĀ28 recalled first encounter, not SHT fragment reconstruction or identical deathbed narrative. Other independent editions not freshly collated."
     }
   ],
   "inherited_relations": [
@@ -2502,7 +2518,7 @@
       "scope": "anchored",
       "prior_status": "contrasting-connected-passage-reviewed",
       "prior_note": "Pass 36: AN10.176:1.1–4 and DN16:4.13–14 share Pāvā, Cunda the smith’s son and mango grove; AN’s topic is purification, DN’s is the invitation/meal. Related setting, not equivalent whole teaching. Bounded connected-locus assessment, not an additional whole-discourse witness.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-06-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -2513,7 +2529,7 @@
       "scope": "anchored",
       "prior_status": "contrasting-connected-passage-reviewed",
       "prior_note": "AN10.176:5.1–3 gives impurity (asoceyya), MN41:11.1 gives good and even conduct; both use 3 bodily/4 verbal/3 mental structure. Positive equivalent occurs AN10.176:24.1–3, not the linked negative anchor.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-02-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -2524,7 +2540,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "AN10.176:5.1–3 and MN41:7.1: three bodily, four verbal, three mental modes of impurity or misconduct; wording differs (asoceyya vs adhammacariyāvisamacariyā).",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-02-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -2535,7 +2551,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Shared admonition to sporadic Uposatha observers; wealth contrast, practice duration down to one day/night. AN explicitly predicts at least stream-entry for a disciple practising instruction, SĀ begins with a stream-enterer trainee and names higher two fruits and regular meditative collectedness; not an automatic guarantee by observance alone.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-09-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -2546,7 +2562,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Complete original bodies reviewed. Ten sensual pleasure-seekers, same superlative last type and dairy simile. Chinese spells out family/dependants and offerings; T65 has unusual wording and middle triad lacks explicit mixed lawful/unlawful wording; both Chinese add verse on wisdom, contentment and restraint. See lay-parallel-wealth.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-08-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -2557,7 +2573,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Complete original bodies reviewed. Ten sensual pleasure-seekers, same superlative last type and dairy simile. Chinese spells out family/dependants and offerings; T65 has unusual wording and middle triad lacks explicit mixed lawful/unlawful wording; both Chinese add verse on wisdom, contentment and restraint. See lay-parallel-wealth.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-08-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -2568,7 +2584,7 @@
       "scope": "whole-id",
       "prior_status": "related-full-bodies-reviewed",
       "prior_note": "AN9.27:1–10 shorter nine-item lay instruction, no separate discernment item, versus three-part declaration in longer Pāli lay versions. Direct full bodies reviewed; no inference that wisdom excluded.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-04-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -2579,7 +2595,7 @@
       "scope": "whole-id",
       "prior_status": "related-full-bodies-reviewed",
       "prior_note": "SĀ846 T II 216a18–28, received abbreviated body with SĀ845 context, addresses monks; two variants, eightfold path and dependent arising (positive side explicit). Pāli counterpart addresses Anāthapiṇḍika; AN9.27 does not separately enumerate discernment. Not identical discourse or speaker/audience.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-04-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -2590,7 +2606,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Three-part declaration, five fears, four qualities and dependent arising; AN10.92:6.2 reflection vs SN12.41:12.2 and SN55.28:4.2 careful appropriate attention; conditional formula order/abbreviations vary. Same lay recipient, no inference of chronology.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-04-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -2601,7 +2617,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Three-part declaration, five fears, four qualities and dependent arising; AN10.92:6.2 reflection vs SN12.41:12.2 and SN55.28:4.2 careful appropriate attention; conditional formula order/abbreviations vary. Same lay recipient, no inference of chronology.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-04-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -2612,7 +2628,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; an10.99#20.1 (exact-connected-passages-reviewed): Pinned original an10.99:20.1–8 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. | dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -2623,7 +2639,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "AN11.10:6–8 and DN3:1.28.2–8 reproduce Brahmā Sanaṅkumāra's verse: khattiya highest among those valuing lineage; knowledge and conduct highest among gods and humans.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -2634,7 +2650,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "Anchored relation leads to common six-recollection exposition (AN11.11:3.10–8.12; AN6.10:2.2–7.13); opening questions and five foundations differ.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-08-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -2645,7 +2661,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Shared robe-sewing/departure and five foundations plus six recollections. Chinese foundations are faith, virtue, learning, generosity, wisdom; Pāli faith, energy, mindfulness, collectedness, wisdom. Chinese abbreviated list, seeing Buddha/monks through practice.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-11-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -2656,7 +2672,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Same occasion and five plus six; Chinese uses different five and explicit trainee/hen simile, not a promise of immediate nibbāna.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-11-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -2667,7 +2683,7 @@
       "scope": "anchored",
       "prior_status": "locator-mismatch-reviewed",
       "prior_note": "AN 6.8 concerns six unsurpassed things; not the AN 11.12 household recollection narrative.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-11-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -2678,7 +2694,7 @@
       "scope": "anchored",
       "prior_status": "locator-mismatch-reviewed",
       "prior_note": "Exact DN 33 locus is six unsurpassed things; six recollections listed at 2.2.114–115; only targeted DN 33 context checked.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-11-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -2689,7 +2705,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Six foundations and liberation conclusion in Chinese; distinct Pāli settings and process.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-11-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -2700,7 +2716,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "AN11.16:4–9 and MN64:9–15 share attainment followed by insight, destruction of taints or non-returning. MN64 details aggregates and deathless orientation and its seven attainments, AN11.16 adds brahmavihāras. Distinguish lay listener from subject of example.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-16-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -2711,7 +2727,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; an11.17#6.1 (contrasting-connected-passage-reviewed): AN11.17:6.1–10 describes the negative counterpart: taking signs/details and failing to guard. Positive counterpart actually occurs at 20.1–10. Compared both without silently moving anchor. | dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -2722,7 +2738,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; an3.16#2.1 (exact-connected-passages-reviewed): Pinned original an3.16:2.1–10 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. | dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -2733,7 +2749,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "AN3.28:1.4–6 and MN41:9.1–2 share knowingly false testimony for self, another or material gain. AN continues with truthful and pleasant speakers; MN lists four wrong verbal acts.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-02-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -2744,7 +2760,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "AN3.65:4 and AN4.193:3 share caution against accepting hearsay, tradition, textual collection, reasoning etc alone and test what one personally knows to be unskilful/harmful; respective lay interlocutors are Kālāmas and Bhaddiya.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-15-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -2755,7 +2771,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "EBS prior Textual Study cross-checked against complete pinned bodies. Both ethical roots, four immeasurables, four assurances and refuge. Pāli ten cautions absent MĀ; positive ten courses including right view, celibacy, difference in second/fourth assurances. No proof of chronology.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-15-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -2766,7 +2782,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "Pinned originals checked through full shared verse (AN3.70:35–40; AN8.42:10–15), virtually identical eight factors, sun/moon and wealth comparison, ethical men and women and heavenly destination. Minor spacing siṅgī suvaṇṇaṁ/siṅgīsuvaṇṇaṁ; shared verse does not establish whole-discourse equivalence.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-02-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -2777,7 +2793,7 @@
       "scope": "whole-id",
       "prior_status": "reused-complete-ebs-review",
       "prior_note": "Prior Uposatha complete-context reading in original languages; common three observances, eight factors, five recollections and cleansing imagery, different order and duration language. See Concept Study comparative table.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-02-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -2788,7 +2804,7 @@
       "scope": "whole-id",
       "prior_status": "reused-complete-ebs-review",
       "prior_note": "Prior Uposatha comparative table and source review: all three original bodies read, heavenly lifespan and destinations only, no observance teaching. Contextual correspondence, not complete parallel; aggregate catalogue ID.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-02-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -2799,7 +2815,7 @@
       "scope": "whole-id",
       "prior_status": "reused-complete-ebs-review",
       "prior_note": "Prior Uposatha complete-context original-language witness: three types, eight factors, five recollections, differing names, six dates, wakefulness and jewel simile.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-02-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -2810,7 +2826,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; an4.14#1.1 (exact-connected-passages-reviewed): Pinned original an4.14:1.4–12 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. | dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -2821,7 +2837,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; an4.165#4.1 (exact-connected-passages-reviewed): Pinned original an4.165:4.1–8 (abbreviated eye clause) preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. | dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -2832,7 +2848,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "AN4.17–18:1–2 and DN31:5–6 share four biases and contrasting moon verses; AN addressed to monks.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-01-reused-documented-ebs-review"
     },
     {
       "type": "full",
@@ -2843,7 +2859,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "AN4.17:2 and DN31:6.1–4 share waning moon verse; word order differs.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-01-reused-documented-ebs-review"
     },
     {
       "type": "full",
@@ -2854,7 +2870,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "AN4.19:3–4 and DN31:6 share paired verses, not full discourses.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-01-reused-documented-ebs-review"
     },
     {
       "type": "full",
@@ -2865,7 +2881,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; an4.198#11.1 (exact-connected-passages-reviewed): Pinned original an4.198:11.1–8 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. | dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -2876,7 +2892,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "AN4.200:9 and MN44:7 share four modes of identifying each aggregate with self; AN terms this usseneti, MN44 explains sakkāyadiṭṭhi to Visākha.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-16-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -2887,7 +2903,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "List-start anchors inspected; AN4.32:1.1–4, AN4.256:1.1–4 and DN33:1.11.190–191 give the full fourfold list. DN33 selected passage only.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-list-of-DN33"
     },
     {
       "type": "full",
@@ -2898,7 +2914,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "Shared wheel-pin/parental honour verses: AN4.32:2–4, DN31:34.21–34, JA532:87–89. Jātaka verse block only.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-01-reused-documented-ebs-review"
     },
     {
       "type": "full",
@@ -2909,7 +2925,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; an4.37#3.1 (exact-connected-passages-reviewed): Pinned original an4.37:3.1–10 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. | dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -2920,7 +2936,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "Both complete bodies read. AN4.61:13–20 and AN5.41:1–9 share rightful uses and closing verse; five purposes divide friends out separately, AN5.41:6 explicitly names avippaṭisāra in both gain and loss; AN4.61 earlier wisdom and four desired outcomes not shared.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-08-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -2931,7 +2947,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "AN4.64:2 and DN31:4 share four harmful actions verse; framing distinct.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-01-reused-documented-ebs-review"
     },
     {
       "type": "full",
@@ -2942,7 +2958,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; an5.140#11.1 (exact-connected-passages-reviewed): Pinned original an5.140:11.1–9 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. | dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -2953,7 +2969,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Beyond giving; five absent and five developed qualities; no explicit first jhāna.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-13-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -2964,7 +2980,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "AN5.179:1–22/MĀ128 T I 616a29–617b18: complete received bodies; self-declaration vs instruction to Sāriputta, positive mental elaboration and shared eventual nibbāna. No four formal jhānas named.",
-      "householder_audit": "chapter-20-connected-passages-reviewed"
+      "householder_audit": "chapter-20-final-direct-connected-passage"
     },
     {
       "type": "full",
@@ -2975,7 +2991,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "AN5.192:3 and DN3:2.8 preserve list of ancient seers/mantra transmission; DN3 distinguishes learning from actual attainment, AN5.192 describes brahmin categories.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -2986,7 +3002,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; an5.76#18.1 (exact-connected-passages-reviewed): Pinned original an5.76:18.2–10 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. | dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -2997,7 +3013,7 @@
       "scope": "whole-id",
       "prior_status": "related-full-bodies-reviewed",
       "prior_note": "Same six objects but AN6.25 addresses monks; identifies escape from five sensual strands and purification, not joy-to-collectedness sequence; related formula rather than same dialogue.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-08-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -3008,7 +3024,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Same Mahānāma and six objects, joy-to-collectedness chain; Chinese question and conclusion explicitly about trainee monks striving for arahantship; impartial toward relatives/enemies.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-08-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -3019,7 +3035,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Same Mahānāma and six recollections; SĀ931 explicitly about trainee monks pursuing nibbāna (hunger simile, abbreviated middle); do not infer direct lay instruction on arahantship from questioner alone.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-08-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -3030,7 +3046,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Pass 38: T1536 T26 433a02–b08 directly inspected: six recollections and explanatory gloss; generosity free of stinginess, divine recollection founded on one's confidence, virtue, learning, generosity and wisdom. No named Mahānāma at this locus. AN6.10:2–7 standard recollection and collectedness chain; no independent early-status inference from scholastic carrier.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-08-later-carrier-not-primary-evidence"
     },
     {
       "type": "full",
@@ -3041,7 +3057,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Pass 38: T1537 T26 492c06–493b27: direct named Mahānāma quotation, recollection removes greed, hatred and delusion, upright mind, joy, calm, ease and collectedness. The subsequent stream-entry/ultimate nirvāṇa statement and explanatory context must not be retrojected into AN6.10, whose repeated chain at 2.7–7.11 ends in samādhi. Later transmission carrier only.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-08-later-carrier-not-primary-evidence"
     },
     {
       "type": "full",
@@ -3052,7 +3068,7 @@
       "scope": "anchored",
       "prior_status": "locator-mismatch-reviewed",
       "prior_note": "Catalogue start anchors not always the list: AN4.32:1.1–4, AN4.256:1.1–4, AN8.24:1.5–13, DN33:1.11.190–191. Actual fourfold list checked; DN33 selected passage only, not full-body parallel.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-list-of-DN33"
     },
     {
       "type": "full",
@@ -3063,7 +3079,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Self-benefit and others, eight qualities; SĀ²154 opens abbreviated, preceding SĀ²153 consulted. Chinese explicitly sequences faith to conduct, generosity, visiting, hearing, retention, considering meaning and practice; no universal compulsory chronology.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-03-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -3074,7 +3090,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Shared eight qualities, one's own and encouraging others. Pāli refuge and five precepts; Chinese list and sixteenfold contrast, sun simile; self-only list repeats conduct, unlike subsequent sixteenfold list including faith.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-03-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -3085,7 +3101,7 @@
       "scope": "whole-id",
       "prior_status": "reused-complete-ebs-review",
       "prior_note": "Prior Uposatha original-language full-context review; shared eight factors and rewards; distinct settings (general monastic audience vs Visākhā) retained.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-02-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -3096,7 +3112,7 @@
       "scope": "whole-id",
       "prior_status": "reused-complete-ebs-review",
       "prior_note": "Prior Uposatha complete original-context reading: related eightfold observance and arahant emulation; explicit six dates, household instruction, honey-water, recast cleansing reflections; not word-for-word match.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-02-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -3107,7 +3123,7 @@
       "scope": "whole-id",
       "prior_status": "reused-complete-ebs-review",
       "prior_note": "Prior Uposatha original-context reading: related compact eight-factor undertaking, named recipient, discouraging others from transgressing and river simile; not word-for-word match.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-02-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -3118,7 +3134,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "AN 8.75 complete list and verse repeat the formula.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-01-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -3129,7 +3145,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Present and future welfare; wisdom and balance variants.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-01-reused-documented-ebs-review"
     },
     {
       "type": "full",
@@ -3140,7 +3156,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Present and future welfare; wisdom and balance variants.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-01-reused-documented-ebs-review"
     },
     {
       "type": "full",
@@ -3151,7 +3167,7 @@
       "scope": "whole-id",
       "prior_status": "related-full-bodies-reviewed",
       "prior_note": "SĀ846 T II 216a18–28, received abbreviated body with SĀ845 context, addresses monks; two variants, eightfold path and dependent arising (positive side explicit). Pāli counterpart addresses Anāthapiṇḍika; AN9.27 does not separately enumerate discernment. Not identical discourse or speaker/audience.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-04-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -3162,7 +3178,7 @@
       "scope": "whole-id",
       "prior_status": "related-full-bodies-reviewed",
       "prior_note": "AN9.27:1–10 shorter nine-item lay instruction, no separate discernment item, versus three-part declaration in longer Pāli lay versions. Direct full bodies reviewed; no inference that wisdom excluded.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-04-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -3173,7 +3189,7 @@
       "scope": "whole-id",
       "prior_status": "related-full-bodies-reviewed",
       "prior_note": "AN9.27:1–10 shorter nine-item lay instruction, no separate discernment item, versus three-part declaration in longer Pāli lay versions. Direct full bodies reviewed; no inference that wisdom excluded.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-04-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -3184,7 +3200,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "AN9.28:1–5/SĀ845 (T II 215c25–216a17), monastic framing and shared declaration, but Pāli four qualities and Chinese three objects plus discernment differ; both bodies actually read.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-04-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -3195,7 +3211,7 @@
       "scope": "anchored",
       "prior_status": "edition-range-reviewed",
       "prior_note": "Pass 38: Reuse prior directly reviewed D1 kha63b.2–86a.5, not bare catalogue anchor kha63a; teacher's gradual instruction at kha85b.2–86a.5 includes giving, ethical teaching, four truths, refuge. See _maintainers/jhana/parallel-inventory-20261227/review-routing-and-ambastha-mahasihanada-20261231.md. Bounded reuse, not new full review.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-17-bounded-original-and-inherited-edition-comparison"
     },
     {
       "type": "full",
@@ -3206,7 +3222,7 @@
       "scope": "anchored",
       "prior_status": "locator-mismatch-reviewed",
       "prior_note": "Pass 38: Prior direct D6 review found preceding meal at da191a; Ambaṣṭha narrative is da199a.6–221a.3, teacher's gradual teaching/refuge da220b.1–221a.3. See _maintainers/jhana/parallel-inventory-20261227/review-routing-and-ambastha-mahasihanada-20261231.md. Locator corrected without assuming jhāna for the lay recipient.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-17-bounded-original-and-inherited-edition-comparison"
     },
     {
       "type": "full",
@@ -3217,7 +3233,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Six directions, livelihood and duties of religious teachers; differences retained.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-01-reused-documented-ebs-review"
     },
     {
       "type": "full",
@@ -3228,7 +3244,7 @@
       "scope": "whole-id",
       "prior_status": "reused-complete-ebs-review",
       "prior_note": "Prior full original-language comparison documented in texts/dn3.html; not new direct reading.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-17-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -3239,7 +3255,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; dn10#2.2.1 (exact-connected-passages-reviewed): DN10:2.1.1–2.3.1; Ānanda reports the Buddha's teaching to Subha, with eye and mind restraint spelled out, other senses abbreviated; the practitioner is a bhikkhu. | dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -3250,7 +3266,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; dn10#2.2.1 (exact-connected-passages-reviewed): DN10:2.1.1–2.3.1; Ānanda reports the Buddha's teaching to Subha, with eye and mind restraint spelled out, other senses abbreviated; the practitioner is a bhikkhu. | mn60#39.1 (abbreviated-connected-context-reviewed): Pinned original mn60:40–54.1–4 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-MN60"
     },
     {
       "type": "full",
@@ -3261,7 +3277,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; dn11#9-66.1 (abbreviated-connected-context-reviewed): Pinned original dn11:9–66.1–3 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words. | dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -3272,7 +3288,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-third pass: pinned source contexts rechecked; dn11#9-66.1 (abbreviated-connected-context-reviewed): DN11:8.2–9-66.12: instruction miracle explains what to think/abandon/enter; subsequent monk's training abbreviated, four jhānas and final knowledge named; audience Kevaṭṭa householder's son, no written-out restraint at this locus. | mn60#39.1 (abbreviated-connected-context-reviewed): Pinned original mn60:40–54.1–4 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words. Abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-MN60"
     },
     {
       "type": "full",
@@ -3283,7 +3299,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; dn12#20-55.1 (abbreviated-connected-context-reviewed): DN12:19.3–20-55.5, 56-62 and 63-77; the monk's gradual training is abbreviated, with jhānas and final knowledge named within a discussion of blameless teachers; Lohicca's attainment is not asserted. | dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -3294,7 +3310,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; dn12#20-55.1 (abbreviated-connected-context-reviewed): DN12:19.3–20-55.5, 56-62 and 63-77; the monk's gradual training is abbreviated, with jhānas and final knowledge named within a discussion of blameless teachers; Lohicca's attainment is not asserted. | mn60#39.1 (abbreviated-connected-context-reviewed): Pinned original mn60:40–54.1–4 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-MN60"
     },
     {
       "type": "full",
@@ -3305,7 +3321,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "DN13:13 and DN3:2.8 share ancient seers and mantra formula; knowing recitation does not establish actual vision/attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -3316,7 +3332,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "DN13:13 and MN95:13.9–13 (linked lead-in 12.7) enumerate same seers; DN asks about Brahmā, MN about claiming exclusive truth.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-15-reused-documented-ebs-review"
     },
     {
       "type": "full",
@@ -3327,7 +3343,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "DN13:20 and DN3:2.8 share seer list and inherited mantra formula, differently applied.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -3338,7 +3354,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "DN13:20 and MN95:13.14–24 (lead-in 12.7) compare inherited claims and lack of direct vision; Brahmā vs exclusive truth.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-15-reused-documented-ebs-review"
     },
     {
       "type": "full",
@@ -3349,7 +3365,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; dn13#40-75.1 (abbreviated-connected-context-reviewed): DN13:40-75.1–4 and 76–79; abbreviated monastic training, explicit hindrance-abandonment to samādhi sequence, then brahmavihāras and fellowship with Brahmā; no explicit jhāna enumeration here. | dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -3360,7 +3376,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; dn13#40-75.1 (abbreviated-connected-context-reviewed): DN13:40-75.1–4 and 76–79; abbreviated monastic training, explicit hindrance-abandonment to samādhi sequence, then brahmavihāras and fellowship with Brahmā; no explicit jhāna enumeration here. | mn60#39.1 (abbreviated-connected-context-reviewed): Pinned original mn60:40–54.1–4 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-MN60"
     },
     {
       "type": "full",
@@ -3371,7 +3387,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "Pass 36: DN33:3.1.168–184 and DN16:3.33.1–19 list eight liberations. Bounded connected-locus assessment, not an additional whole-discourse witness.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-list-of-DN33"
     },
     {
       "type": "full",
@@ -3382,7 +3398,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "DN2:42.1 and MN6:2.1 share Pātimokkha restraint, conduct/resort, danger in minute offences and training rules; explicitly monastic.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-16-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -3393,7 +3409,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; dn2#64.1 (exact-connected-passages-reviewed): DN2:64.1–11 and 65.1–3; the Buddha explains the monk's restraint to the king, eye and mind clauses spelled out, intermediate senses abbreviated. | dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -3404,7 +3420,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; dn2#64.1 (exact-connected-passages-reviewed): DN2:64.1–11 and 65.1–3; the Buddha explains the monk's restraint to the king, eye and mind clauses spelled out, intermediate senses abbreviated. | mn60#39.1 (abbreviated-connected-context-reviewed): Pinned original mn60:40–54.1–4 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-MN60"
     },
     {
       "type": "full",
@@ -3415,7 +3431,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "DN27:32.2–8 and DN3:1.28.2–8 preserve same Sanaṅkumāra verse, lineage contrasted with knowledge and conduct.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -3426,7 +3442,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "DN3:1.28.2–8 and MN53:25.3–7 same Sanaṅkumāra verse, latter spoken in instruction to Mahānāma.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -3437,7 +3453,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. | dn4#22.10 (abbreviated-connected-context-reviewed): DN4:22.10–23.14; question about ethics and wisdom, followed by abbreviated monk's training including four jhānas; restraint formula is not written out. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -3448,7 +3464,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. | dn5#27.4 (abbreviated-connected-context-reviewed): DN5:27.2–16; abbreviated monastic training and jhānas presented as increasingly fruitful sacrifice; sense-restraint wording is not written out. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -3459,7 +3475,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. | dn6#16.1 (abbreviated-connected-context-reviewed): DN6:15.4–17.4; nested dialogue with two renunciants, not Mahāli's own practice; abbreviated monastic course with named jhānas, no written-out sense-restraint formula. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -3470,7 +3486,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. | dn7#1.7 (abbreviated-connected-context-reviewed): Pinned original dn7:2.1–4 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -3481,7 +3497,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. | dn8#19.5 (abbreviated-connected-context-reviewed): Pinned original dn8:19.9–11 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -3492,7 +3508,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (abbreviated-connected-context-reviewed): Pinned original dn3:2.2.5–8 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words. This is an abbreviated-context relation, not exact textual identity with DN9.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -3503,7 +3519,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. | mn101#34.1 (exact-connected-passages-reviewed): Pinned original mn101:34.1–8 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -3514,7 +3530,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. | mn107#4.1 (exact-connected-passages-reviewed): Pinned original mn107:4.1–9 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -3525,7 +3541,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. | mn112#15.1 (exact-connected-passages-reviewed): Pinned original mn112:15.1–8 (first-person past) preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -3536,7 +3552,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. | mn27#15.1 (exact-connected-passages-reviewed): Pinned original mn27:15.1–8 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -3547,7 +3563,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. | mn33#20.1 (exact-connected-passages-reviewed): Pinned original mn33:20.1–10 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -3558,7 +3574,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. | mn38#35.1 (exact-connected-passages-reviewed): Pinned original mn38:35.1–8 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -3569,7 +3585,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. | mn39#8.1 (exact-connected-passages-reviewed): Pinned original mn39:8.1–10 (future undertaking) preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -3580,7 +3596,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. | mn51#16.1 (exact-connected-passages-reviewed): Pinned original mn51:16.1–8 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -3591,7 +3607,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. | mn53#8.1 (exact-connected-passages-reviewed): Pinned original mn53:8.1–9 (noble disciple) preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -3602,7 +3618,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. | mn60#39.1 (abbreviated-connected-context-reviewed): Pinned original mn60:40–54.1–4 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -3613,7 +3629,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. | mn76#35-42.1 (abbreviated-connected-context-reviewed): Pinned original mn76:35–42.1–3 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -3624,7 +3640,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. | mn79#28.4 (abbreviated-connected-context-reviewed): Pinned original mn79:29–36.1–37.2 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -3635,7 +3651,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. | mn94#18.1 (exact-connected-passages-reviewed): Pinned original mn94:18.1–8 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -3646,7 +3662,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. | sn35.120#3.1 (exact-connected-passages-reviewed): Pinned original sn35.120:3.1–10 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -3657,7 +3673,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Pinned original dn3:2.2.5–8 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -3668,7 +3684,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; dn3#2.2.1 (abbreviated-connected-context-reviewed): DN3:2.2.1–18; question about conduct and knowledge, householder hears teaching then abbreviated training, followed by explicit monk's four jhānas; restraint is not written out. | sn35.240#2.1 (exact-connected-passages-reviewed): Pinned original sn35.240:2.5–13 preserves the connected restraint formula with grammar/context variants; compared SN35.127:4.2–10. Not a whole-discourse parallel. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -3679,7 +3695,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "DN3:2.8 and MN95:13.9–24 (lead-in 12.7) same seer roster and inherited mantras; learning or tradition not equivalent to direct knowledge.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-15-reused-documented-ebs-review"
     },
     {
       "type": "full",
@@ -3690,7 +3706,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "DN3:2.8 and Kd6:35.2.2–3 (lead-in 35.1.1) same ancient seer list and mantra formula; latter concerns Keṇiya's drinks, not evidence that seers attained liberation.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "full",
@@ -3701,7 +3717,7 @@
       "scope": "whole-id",
       "prior_status": "edition-range-reviewed",
       "prior_note": "Partial: directly inspected III978 pp.239–240 V5–R6, with V1–4 preceding discourse distinguished. Prior pass V1290c R9 onwards opening reused. SF43/SHT4314 separate print-edition review; Hartmann 1989 p61 tentatively associates it with IV495b. III885 pp134–136 located but timed out/429; IV495b and V1351 not inspected. Group stays open. 1 January: direct printed scan SHT V1351 p240 R2–6: named Puṣkarasāri in his seat, four noble truths (verb supplied by editor, n9), penetration of Dharma, overcoming uncertainty, no dependence on another, praise and beginning of refuge formula; ends with homage, circumambulation, departure and Ambāṣṭa colophon. Compare DN3:2.21–22, not a fully surviving threefold refuge or upāsaka formula. V1351 opening p239 and III885 text pp135–136 remain unavailable; III885 p134 catalogue description (K624, fol.95) directly checked but no text on that page. IV495b remains open. 1 January (pass 33): directly inspected III885 p135 V/R1–7 (p136 begins next entry; four alternative routes, V3 leaves vs Pāli roots/fruits, V6 mantras/texts vs fire ritual, R2–4 meritorious hospitality fragments), IV495b p17 A/B1–5 (Puṣkarasāri name, Gautama etc., identification tentative, no verbatim DN3 counterpart), V1351 p239 V/R1–5/1 including context of rank/honour, māna-prahāṇa (verb partly supplied), dhamma talk and prepared mind, cessation/path/four truths; p240 R2–6 previous pass. Compare DN3:2.3,2.21–22, DĀ20 T I87c18–28,88a14–24 and DN4:26.3–13. III978 and V1290c previous reviewed relevant printed portions reused. All five listed SHT catalogue entries now dispositioned at bounded printed relevant-fragment level; IV495b remains probable, SF43 separately reviewed and proposed physical join unproved. No complete Sanskrit text or photograph collation. V1290c pp209–210 directly rechecked: p209 V1–8 and p210 V9–12/R1–8 are preceding Kūṭatāṇḍya narrative, including realization and refuge fragments, not Puṣkarasāri. R9–12 names Puṣkarasāri, reports Gautama’s awakening; overlaps III978. Same fragment preserves adjacent recitation order, not a second lay attainment for Puṣkarasāri.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-17-bounded-original-and-inherited-edition-comparison"
     },
     {
       "type": "full",
@@ -3712,7 +3728,7 @@
       "scope": "whole-id",
       "prior_status": "reused-complete-ebs-review",
       "prior_note": "Prior full original-language comparison documented in texts/dn3.html; not new direct reading.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-17-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -3723,7 +3739,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "Thag3.5:1–2 and DN31:14.29–36, first two verses directly compared; khaṇā vs atthā; third verse describes seclusion.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-01-reused-documented-ebs-review"
     },
     {
       "type": "full",
@@ -3734,7 +3750,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "JA532:87–89 and DN31:34.21–34 share cohesion and parental honour verse blocks; already read last pass, relation directly rechecked.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-01-reused-documented-ebs-review"
     },
     {
       "type": "full",
@@ -3745,7 +3761,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Six directions, livelihood and duties of religious teachers; differences retained.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-01-reused-documented-ebs-review"
     },
     {
       "type": "full",
@@ -3756,7 +3772,7 @@
       "scope": "whole-id",
       "prior_status": "edition-range-reviewed",
       "prior_note": "SHT IV 412.22–31 pp.47–64; VI 1244 pp.44–45; VIII 1914 pp.96–97 inspected in printed editions. Household conduct, harmful habits, friendship and relationships, fourfold division of wealth partly preserved; Chinese-based restorations not counted as independent evidence (IV 26, 29). IV 29 survives in transcription only. X 3354 pp.50–51 (join to VIII 1914) and X 4195 p.310 (same manuscript, different leaf) subsequently checked directly; additional fragments remain open. No continuous Sanskrit discourse or photographic manuscript collation.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-01-reused-documented-ebs-review"
     },
     {
       "type": "full",
@@ -3767,7 +3783,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Six directions, livelihood and duties of religious teachers; differences retained.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-01-reused-documented-ebs-review"
     },
     {
       "type": "full",
@@ -3778,7 +3794,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Six directions, livelihood and duties of religious teachers; differences retained.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-01-reused-documented-ebs-review"
     },
     {
       "type": "full",
@@ -3789,7 +3805,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "DN33 1.11.204–209 lists all four types, including peaceful fourth; MN51 adds audience-specific dialogue.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-list-of-DN33"
     },
     {
       "type": "full",
@@ -3800,7 +3816,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; dn4#22.10 (abbreviated-connected-context-reviewed): DN4:22.10–23.14; question about ethics and wisdom, followed by abbreviated monk's training including four jhānas; restraint formula is not written out. | mn60#39.1 (abbreviated-connected-context-reviewed): Pinned original mn60:40–54.1–4 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-MN60"
     },
     {
       "type": "full",
@@ -3811,7 +3827,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; dn5#27.4 (abbreviated-connected-context-reviewed): DN5:27.2–16; abbreviated monastic training and jhānas presented as increasingly fruitful sacrifice; sense-restraint wording is not written out. | mn60#39.1 (abbreviated-connected-context-reviewed): Pinned original mn60:40–54.1–4 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-MN60"
     },
     {
       "type": "full",
@@ -3822,7 +3838,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-second pass: pinned Dīgha source context rechecked; dn6#16.1 (abbreviated-connected-context-reviewed): DN6:15.4–17.4; nested dialogue with two renunciants, not Mahāli's own practice; abbreviated monastic course with named jhānas, no written-out sense-restraint formula. | mn60#39.1 (abbreviated-connected-context-reviewed): Pinned original mn60:40–54.1–4 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words. The connection is an abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-MN60"
     },
     {
       "type": "full",
@@ -3833,7 +3849,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Directly checked pinned DN9:7.6–8: question about training, then explicit abbreviation (…pe…) through ethical completion; the sense-restraint wording is not written out here. Reused independently checked linked SN35.127:4.1 relation for the other endpoint (abbreviated-connected-context-reviewed): Pinned original mn60:40–54.1–4 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words. This is an abbreviated-context relation, not exact textual identity with DN9.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-MN60"
     },
     {
       "type": "full",
@@ -3844,7 +3860,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Shared opening, costs and happiness comparison; both seeing and happiness vary in MĀ, not isolated causal contrast.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-14-bounded-original-and-inherited-edition-comparison"
     },
     {
       "type": "full",
@@ -3855,7 +3871,7 @@
       "scope": "whole-id",
       "prior_status": "reused-complete-ebs-review",
       "prior_note": "Earlier direct Pāli/Chinese comparison texts/mn44.html; questioner's gender, endorsement and right-effort classification variants. Tibetan quotation not counted as complete body.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-16-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -3866,7 +3882,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Illness/recovery and tenfold exposition; MĀ explicitly stream-entry, further potential and gradual instruction.",
-      "householder_audit": "chapter-20-connected-passages-reviewed"
+      "householder_audit": "chapter-20-final-direct-connected-passage"
     },
     {
       "type": "full",
@@ -3877,7 +3893,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "MN109:10 and MN44:7 share formula for identity views regarding five aggregates; monk's question vs Visākha's inquiry.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-16-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -3888,7 +3904,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "MN114:6.8ff and MN41:9 share wrong verbal behaviour and false-testimony formula, difference of evaluation frame.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-02-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -3899,7 +3915,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "MN12:44–45 and MN51:8 share ascetic self-mortification details; autobiographical past practices vs typology.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-02-reused-documented-ebs-review"
     },
     {
       "type": "full",
@@ -3910,7 +3926,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "MN13:7–15 and MN14:6–14 share gratification and danger of sensual pleasures, including livelihood and conflict; MN14 speaks to Mahānāma and MN13 to monks, different total scope.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-14-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -3921,7 +3937,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Shared Mahānāma and sensual drawbacks; different ending with five precepts, no exact Pāli two-condition contrast.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-14-bounded-original-and-inherited-edition-comparison"
     },
     {
       "type": "full",
@@ -3932,7 +3948,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Shared opening and dangers; both seeing and happiness vary, repeated contrast at end.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-14-bounded-original-and-inherited-edition-comparison"
     },
     {
       "type": "full",
@@ -3943,7 +3959,7 @@
       "scope": "anchored",
       "prior_status": "contrasting-connected-passage-reviewed",
       "prior_note": "MN41:7.1 and 11.1 are opposite tenfold conduct headings within the same discourse; one unwholesome, one wholesome, not two witnesses.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-02-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -3954,7 +3970,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Pinned Bilara originals directly compared to verify the abbreviated MN 42 and its common three/four/three courses, aspirations and destruction of influxes.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-02-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -3965,7 +3981,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Pinned sc-data exact grouped path now retrieved after earlier failed locator; received discourse abbreviates courses, differentiates ethical purity and sensual renunciation, explicitly names jhānas, immeasurables, noble fruits and knowledges.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-02-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -3976,7 +3992,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Received Chinese body explicit abbreviation referring to SĀ 1042; no reconstruction of omitted list.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-02-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -3987,7 +4003,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "MN44:14.1–21.2 vs SĀ568 T II 150a21–c06: same core cluster, Chinese thought/volition not Pāli feeling, different contacts/timing and mind direction; distinct dialogue, not identical whole discourse.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-16-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -3998,7 +4014,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "Direct comparison MN44:14.1–21.2 vs SN41.6:1–9: same formations/entry/emergence/order/contacts/mind inclined to seclusion; SN additionally distinction from death and samatha-vipassanā. Different lay questioner and teacher.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-16-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -4009,7 +4025,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "MN44:7 and SN22.44:1.5–10 (lead-in 1.1) repeat fourfold identity view of each aggregate; latter frames this as way to arising of identity.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-16-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -4020,7 +4036,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "MN44:7.1–8 near-verbatim identity-view formula; lay Visākha asks nun Dhammadinnā; different dialogue.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-16-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -4031,7 +4047,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "MN60 39.1–2 opens fourth type; pinned received text skips §§40–54 and resumes at three knowledges §55. Sense restraint not directly visible, do not claim verbatim match.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-MN60"
     },
     {
       "type": "full",
@@ -4042,7 +4058,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "Same four types (MN60 35.1–7), direct address to householders; no Pessa dialogue.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-MN60"
     },
     {
       "type": "full",
@@ -4053,7 +4069,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "MN60 36.1–4 retains opening and conclusion of self-mortification formula, intervening detail abbreviated.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-MN60"
     },
     {
       "type": "full",
@@ -4064,7 +4080,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "MN60 repeats second/third/fourth types; second and royal sacrifice third explicitly abbreviated, coerced labour preserved.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-MN60"
     },
     {
       "type": "full",
@@ -4075,7 +4091,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "MN52:4–14 and MN64:9–15 agree on jhāna/immaterial attainments as bases for insight and liberation/non-return; MN52 adds brahmavihāras, emphasizes conditioned attainment; MN64 details aggregate insight/deathless.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-16-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -4086,7 +4102,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Thirty-third pass: pinned source contexts rechecked; mn53#8.1 (exact-connected-passages-reviewed): MN53:4–8.10; Buddha asks Ānanda to instruct the Sakyans, addressing Mahānāma; noble disciple formula with eye and mind explicit, intermediate senses abbreviated. Preceding pātimokkha restraint indicates monastic model; lay audience does not establish lay jhāna or ordination status. | mn60#39.1 (abbreviated-connected-context-reviewed): Pinned original mn60:40–54.1–4 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words. Abbreviated context, not identical extant wording. No new independent witness or lay attainment.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-MN60"
     },
     {
       "type": "full",
@@ -4097,7 +4113,7 @@
       "scope": "anchored",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Pinned original mn60:40–54.1–4 contains explicit gradual-training abbreviation; sense restraint not separately written out. Related context assessed, not exact textual match or reconstructed words.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-MN60"
     },
     {
       "type": "full",
@@ -4108,7 +4124,7 @@
       "scope": "whole-id",
       "prior_status": "reused-complete-ebs-review",
       "prior_note": "Earlier original-context review texts/sn42.8.html: resolution, joy sequence, boundless attitudes and Dhamma eye.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-12-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -4119,7 +4135,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Shared refuge and qualities; SĀ927 adds learning. SĀ²152 不婬 versus SĀ927 邪婬, no inferred universal celibacy requirement. SĀ927 住於非家 in generosity formula retained.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-03-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -4130,7 +4146,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Confidence, conduct, generosity, wisdom; Chinese explicitly four truths, Pāli rising/vanishing wisdom leading to end of suffering. Ambiguous Chinese 不婬 not harmonized.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-03-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -4141,7 +4157,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Eight/sixteen and sun simile; SĀ²154 opens abbreviated, has cumulative causal sequence; SĀ929 self-only list repeats conduct, sixteen list faith restored. SĀ²153 consulted.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-03-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -4152,7 +4168,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Shared fear and leaning tree; shorter assurance, no explicit four qualities.",
-      "householder_audit": "chapter-19-connected-passages-reviewed"
+      "householder_audit": "chapter-19-final-direct-connected-passage"
     },
     {
       "type": "full",
@@ -4163,7 +4179,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Seven bodily/verbal forms of conduct and self-reference; Pāli threefold own abstention, encouraging and praising (abbreviated middle); Chinese repeated abbreviation and three confidences, seven existences. SN four desired qualities and self-declared stream-entry, no explicit seven rebirths.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-04-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -4174,7 +4190,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Shared four conditions of stream-entry and stream as noble eightfold path; Pāli stream-enterer endowed with path, Chinese confidence and virtue signs, distinguish conditions from attained signs.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-01-reused-documented-ebs-review"
     },
     {
       "type": "full",
@@ -4185,7 +4201,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "SN55.29:1 (received abbreviation)/SĀ845 T II 215c25–216a17: monk audience; five fears and four vs three qualities and knowledge, four truths in Chinese. SN55.29 refers to preceding Pāli context.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-04-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -4196,7 +4212,7 @@
       "scope": "whole-id",
       "prior_status": "related-full-bodies-reviewed",
       "prior_note": "SĀ846 T II 216a18–28, received abbreviated body with SĀ845 context, addresses monks; two variants, eightfold path and dependent arising (positive side explicit). Pāli counterpart addresses Anāthapiṇḍika; AN9.27 does not separately enumerate discernment. Not identical discourse or speaker/audience.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-04-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -4207,7 +4223,7 @@
       "scope": "whole-id",
       "prior_status": "related-full-bodies-reviewed",
       "prior_note": "SĀ846 T II 216a18–28, received abbreviated body with SĀ845 context, addresses monks; two variants, eightfold path and dependent arising (positive side explicit). Pāli counterpart addresses Anāthapiṇḍika; AN9.27 does not separately enumerate discernment. Not identical discourse or speaker/audience.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-04-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -4218,7 +4234,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "SN55.40:1–6/SĀ855 T II 217c19–218a10: both lay Nandiya, shared heedlessness and seclusion/joy sequence; Chinese five faculties at opening, four qualities in body, lacks final dhammas manifestation.",
-      "householder_audit": "chapter-19-connected-passages-reviewed"
+      "householder_audit": "chapter-19-final-direct-connected-passage"
     },
     {
       "type": "full",
@@ -4229,7 +4245,7 @@
       "scope": "whole-id",
       "prior_status": "reused-complete-ebs-review",
       "prior_note": "Earlier original-context review texts/sn42.8.html: day-night intentional conduct review, joy sequence, collectedness and Dhamma eye.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-12-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -4240,7 +4256,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Confidence, conduct, generosity, wisdom; SĀ adds learning and explicitly four truths, Pāli arising/vanishing wisdom leading to ending suffering. Chinese 住於非家 wording preserved rather than harmonized.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-03-direct-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -4251,7 +4267,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Shared fear, leaning tree; SĀ also has five cultivated qualities of SN 55.21 and heavenly rebirth.",
-      "householder_audit": "chapter-19-connected-passages-reviewed"
+      "householder_audit": "chapter-19-final-direct-connected-passage"
     },
     {
       "type": "full",
@@ -4262,7 +4278,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Three-part declaration, five fears, four qualities and dependent arising; AN10.92:6.2 reflection vs SN12.41:12.2 and SN55.28:4.2 careful appropriate attention; conditional formula order/abbreviations vary. Same lay recipient, no inference of chronology.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-04-direct-connected-passages-reviewed"
     },
     {
       "type": "mentions",
@@ -4272,7 +4288,7 @@
       ],
       "scope": "mentions",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-11-later-carrier-not-primary-evidence"
     },
     {
       "type": "mentions",
@@ -4282,7 +4298,7 @@
       ],
       "scope": "mentions",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-02-later-carrier-not-primary-evidence"
     },
     {
       "type": "mentions",
@@ -4292,7 +4308,7 @@
       ],
       "scope": "mentions",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-08-later-carrier-not-primary-evidence"
     },
     {
       "type": "mentions",
@@ -4302,7 +4318,7 @@
       ],
       "scope": "mentions",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-02-later-carrier-not-primary-evidence"
     },
     {
       "type": "mentions",
@@ -4312,7 +4328,7 @@
       ],
       "scope": "mentions",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-14-later-carrier-not-primary-evidence"
     },
     {
       "type": "mentions",
@@ -4322,7 +4338,7 @@
       ],
       "scope": "mentions",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "mentions",
@@ -4332,7 +4348,7 @@
       ],
       "scope": "mentions",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "mentions",
@@ -4342,7 +4358,7 @@
       ],
       "scope": "mentions",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "mentions",
@@ -4352,7 +4368,7 @@
       ],
       "scope": "mentions",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "mentions",
@@ -4362,7 +4378,7 @@
       ],
       "scope": "mentions",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-01-reused-documented-ebs-review"
     },
     {
       "type": "mentions",
@@ -4372,7 +4388,7 @@
       ],
       "scope": "mentions",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-01-reused-documented-ebs-review"
     },
     {
       "type": "mentions",
@@ -4382,7 +4398,7 @@
       ],
       "scope": "mentions",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-01-reused-documented-ebs-review"
     },
     {
       "type": "mentions",
@@ -4392,7 +4408,7 @@
       ],
       "scope": "mentions",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-01-reused-documented-ebs-review"
     },
     {
       "type": "mentions",
@@ -4402,7 +4418,7 @@
       ],
       "scope": "mentions",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-14-later-carrier-not-primary-evidence"
     },
     {
       "type": "mentions",
@@ -4412,7 +4428,7 @@
       ],
       "scope": "mentions",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-14-later-carrier-not-primary-evidence"
     },
     {
       "type": "mentions",
@@ -4422,7 +4438,7 @@
       ],
       "scope": "mentions",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-02-later-carrier-not-primary-evidence"
     },
     {
       "type": "mentions",
@@ -4432,7 +4448,7 @@
       ],
       "scope": "mentions",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-02-later-carrier-not-primary-evidence"
     },
     {
       "type": "mentions",
@@ -4442,7 +4458,7 @@
       ],
       "scope": "mentions",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-02-later-carrier-not-primary-evidence"
     },
     {
       "type": "mentions",
@@ -4452,7 +4468,7 @@
       ],
       "scope": "mentions",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-16-later-carrier-not-primary-evidence"
     },
     {
       "type": "mentions",
@@ -4462,7 +4478,7 @@
       ],
       "scope": "mentions",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-16-later-carrier-not-primary-evidence"
     },
     {
       "type": "mentions",
@@ -4472,7 +4488,7 @@
       ],
       "scope": "mentions",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-16-later-carrier-not-primary-evidence"
     },
     {
       "type": "mentions",
@@ -4482,7 +4498,7 @@
       ],
       "scope": "mentions",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-19-later-carrier-not-primary-evidence"
     },
     {
       "type": "mentions",
@@ -4492,7 +4508,7 @@
       ],
       "scope": "mentions",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-19-later-carrier-not-primary-evidence"
     },
     {
       "type": "resembling",
@@ -4502,7 +4518,7 @@
       ],
       "scope": "resembling",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-02-direct-connected-passages-reviewed"
     },
     {
       "type": "resembling",
@@ -4513,7 +4529,7 @@
       "scope": "resembling",
       "prior_status": "related-full-bodies-reviewed",
       "prior_note": "Three vulnerabilities; not full five reflections.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-10-direct-connected-passages-reviewed"
     },
     {
       "type": "resembling",
@@ -4524,7 +4540,7 @@
       "scope": "resembling",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Pass 38: AN3.70's three uposathas and ariya eightfold observance compared with AN8.42:1–8 eightfold observance and imitation of arahants, monk audience. Shared formula in distinct presentations.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-02-direct-connected-passages-reviewed"
     },
     {
       "type": "resembling",
@@ -4535,7 +4551,7 @@
       "scope": "resembling",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Pass 38: AN3.70 and AN8.43:1–8 address Visākhā; the latter specifically eightfold observance and heaven comparisons, without all three types and recollection framework of AN3.70.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-02-direct-connected-passages-reviewed"
     },
     {
       "type": "resembling",
@@ -4546,7 +4562,7 @@
       "scope": "resembling",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Pass 38: EĀ24.6 T625a28–625c03 explicitly includes good men and women requesting eightfold observance from fourfold assembly, until next dawn; variation in confession, formula and calendar. Compare AN3.70; earlier Uposatha register UPO-C013 used, matching source directly checked.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-02-direct-connected-passages-reviewed"
     },
     {
       "type": "resembling",
@@ -4557,7 +4573,7 @@
       "scope": "resembling",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Pass 38: T88 T912a18–b10 Dasaka and seven daughters-in-law, six observance days; household abstains from alcohol, disputes and wealth talk on observance day. AN3.70 different audience and three kinds, related eightfold observance; do not make festival-day prohibition everyday advice.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-02-direct-connected-passages-reviewed"
     },
     {
       "type": "resembling",
@@ -4568,7 +4584,7 @@
       "scope": "resembling",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Pass 38: T89 T913a20–b27 monk instructs believing households to imitate arahants, includes avoiding having others kill and river simile. Related eightfold observance with textual differences; not a whole AN3.70 narrative.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-02-direct-connected-passages-reviewed"
     },
     {
       "type": "resembling",
@@ -4579,7 +4595,7 @@
       "scope": "resembling",
       "prior_status": "related-full-bodies-reviewed",
       "prior_note": "MĀ126 shares ethical acquisition, family/dependant support and religious giving with wealth-use passages; does not reproduce five duties, danger reserve, or AN5.41:6 non-regret formula. Direct parallel to AN10.91.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-08-direct-connected-passages-reviewed"
     },
     {
       "type": "resembling",
@@ -4590,7 +4606,7 @@
       "scope": "resembling",
       "prior_status": "related-full-bodies-reviewed",
       "prior_note": "MĀ126 shares ethical acquisition, family/dependant support and religious giving with wealth-use passages; does not reproduce five duties, danger reserve, or AN5.41:6 non-regret formula. Direct parallel to AN10.91.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-08-direct-connected-passages-reviewed"
     },
     {
       "type": "resembling",
@@ -4601,7 +4617,7 @@
       "scope": "resembling",
       "prior_status": "related-full-bodies-reviewed",
       "prior_note": "Autobiographical context; first jhāna; not full five-reflection instruction.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-10-direct-connected-passages-reviewed"
     },
     {
       "type": "resembling",
@@ -4611,7 +4627,7 @@
       ],
       "scope": "resembling",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-07-direct-connected-passages-reviewed"
     },
     {
       "type": "resembling",
@@ -4622,7 +4638,7 @@
       "scope": "resembling",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Pass 38: MĀ202 earlier verified Uposatha comparison, title/three kinds and noble observance; AN8.43 is narrower eightfold observance to Visākhā. Reuse earlier bounded record, not another full reading.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-02-direct-connected-passages-reviewed"
     },
     {
       "type": "resembling",
@@ -4633,7 +4649,7 @@
       "scope": "resembling",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Pass 38: SĀ861–863 actual three brief texts compare heavenly lifespans; AN8.43 gives heavenly lifespans in context of eightfold observance. No observance instructions in the three short SĀ texts themselves.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-02-direct-connected-passages-reviewed"
     },
     {
       "type": "resembling",
@@ -4644,7 +4660,7 @@
       "scope": "resembling",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Pass 38: T87 T911a03–15 three types of observance, noble observance beyond competing forms, corresponding broadly to AN3.70; AN8.43 shares eightfold part but not all introductory narrative. Prior Uposatha context and direct Chinese opening rechecked.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-02-direct-connected-passages-reviewed"
     },
     {
       "type": "resembling",
@@ -4655,7 +4671,7 @@
       "scope": "resembling",
       "prior_status": "related-full-bodies-reviewed",
       "prior_note": "Common eight qualities; audience differs.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-01-reused-documented-ebs-review"
     },
     {
       "type": "resembling",
@@ -4666,7 +4682,7 @@
       "scope": "resembling",
       "prior_status": "related-full-bodies-reviewed",
       "prior_note": "Related to Dīghajāṇu, closer in audience to AN 8.55; not an identical narrative.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-01-reused-documented-ebs-review"
     },
     {
       "type": "resembling",
@@ -4677,7 +4693,7 @@
       "scope": "resembling",
       "prior_status": "related-full-bodies-reviewed",
       "prior_note": "Related to Dīghajāṇu, closer in audience to AN 8.55; not an identical narrative.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-01-reused-documented-ebs-review"
     },
     {
       "type": "resembling",
@@ -4688,7 +4704,7 @@
       "scope": "resembling",
       "prior_status": "open",
       "prior_note": "Bibliographically located Enomoto 1997:95; other catalogue comparators AN4.40, SĀ90, SĀ²90 read, SĀ89 abbreviation context consulted. Original SF23 unavailable; relationship still open.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-01-open-original-not-retrieved"
     },
     {
       "type": "resembling",
@@ -4699,7 +4715,7 @@
       "scope": "resembling",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "Pass 38: DN16:1.19–2.3 and DN33:2.1.36–55 share lists of five dangers of deficient virtue and five ethical benefits. Household address versus collected list.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-list-of-DN33"
     },
     {
       "type": "resembling",
@@ -4710,7 +4726,7 @@
       "scope": "resembling",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "Pass 38: DN33:3.1.142–146 and DN16:3.24–25 eight mastery opening and first mastery formula; bounded list comparison.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-list-of-DN33"
     },
     {
       "type": "resembling",
@@ -4721,7 +4737,7 @@
       "scope": "resembling",
       "prior_status": "related-verse-block-reviewed",
       "prior_note": "Pass 38: DN3:1.28.2–11 and SN21.11:3.1–4 same four-line verse on lineage and accomplishment in knowledge and conduct; speaker/context differ.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "resembling",
@@ -4732,7 +4748,7 @@
       "scope": "resembling",
       "prior_status": "related-verse-block-reviewed",
       "prior_note": "Pass 38: DN3:1.28.2–11 and SN6.11:2.1–4 same verse explicitly ascribed to Brahmā Sanaṅkumāra. No whole discourse identity.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-DN3"
     },
     {
       "type": "resembling",
@@ -4742,7 +4758,7 @@
       ],
       "scope": "resembling",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-17-direct-connected-passages-reviewed"
     },
     {
       "type": "resembling",
@@ -4753,7 +4769,7 @@
       "scope": "resembling",
       "prior_status": "fragment-body-reviewed",
       "prior_note": "Hartmann 1989 pp.61–67: SHT 4314 fol.104 V/R1–5 complete printed fragment; also selected Peking-edition Bhaisajyavastu ge76v5–77v1 and Ksudrakavastu ne209v2–210r7 in parallel columns on pp.65–67. V5 farewell shared with Pāli, R2–3 distinct from Pāli and close to Tibetan narrative; neither pupil's attainment nor teacher's later Dhamma-eye/refuge preserved. Suggested relationship to IV495b remains tentative. No complete Sanskrit text, no full Tibetan discourse or photo collation.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-17-reused-documented-ebs-review"
     },
     {
       "type": "resembling",
@@ -4764,7 +4780,7 @@
       "scope": "resembling",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "JA443:12–13 shares waxing/waning moon simile but concerns anger rather than four biases.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-01-reused-documented-ebs-review"
     },
     {
       "type": "resembling",
@@ -4775,7 +4791,7 @@
       "scope": "resembling",
       "prior_status": "fragment-body-reviewed",
       "prior_note": "Matsuda 1996:114–116, No.135 r1–v1 and verses 1–18. Shared directions/cohesion/four shares; lost opening, lacunae and imported SHT reading explicitly distinguished. Not whole discourse.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-01-reused-documented-ebs-review"
     },
     {
       "type": "resembling",
@@ -4785,7 +4801,7 @@
       ],
       "scope": "resembling",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-15-reused-documented-ebs-review"
     },
     {
       "type": "resembling",
@@ -4795,7 +4811,7 @@
       ],
       "scope": "resembling",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-15-reused-documented-ebs-review"
     },
     {
       "type": "resembling",
@@ -4806,7 +4822,7 @@
       "scope": "resembling",
       "prior_status": "related-full-bodies-reviewed",
       "prior_note": "Shares happiness comparison; EĀ attributes pain-to-happiness claim to Buddha, contrasting Pāli attribution to ascetics.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-14-direct-connected-passages-reviewed"
     },
     {
       "type": "resembling",
@@ -4817,7 +4833,7 @@
       "scope": "resembling",
       "prior_status": "related-full-bodies-reviewed",
       "prior_note": "Mahānāma fears death; shared ghee-pot simile, different framing and teachings.",
-      "householder_audit": "chapter-19-connected-passages-reviewed"
+      "householder_audit": "chapter-19-final-direct-connected-passage"
     },
     {
       "type": "resembling",
@@ -4828,7 +4844,7 @@
       "scope": "resembling",
       "prior_status": "related-full-bodies-reviewed",
       "prior_note": "Separate illness and recovery, not same non-clinging instruction; MĀ 28 parallels SN 55.26.",
-      "householder_audit": "chapter-20-connected-passages-reviewed"
+      "householder_audit": "chapter-20-final-direct-connected-passage"
     },
     {
       "type": "resembling",
@@ -4838,7 +4854,7 @@
       ],
       "scope": "resembling",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-14-direct-connected-passages-reviewed"
     },
     {
       "type": "resembling",
@@ -4848,7 +4864,7 @@
       ],
       "scope": "resembling",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-14-direct-connected-passages-reviewed"
     },
     {
       "type": "resembling",
@@ -4858,7 +4874,7 @@
       ],
       "scope": "resembling",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-14-direct-connected-passages-reviewed"
     },
     {
       "type": "resembling",
@@ -4868,7 +4884,7 @@
       ],
       "scope": "resembling",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-14-direct-connected-passages-reviewed"
     },
     {
       "type": "resembling",
@@ -4879,7 +4895,7 @@
       "scope": "resembling",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Pass 38: Reuse prior direct D4094 ju8a.3–4 in _maintainers/satipatthana/vinaya-witness-review-20261228.md: wholesome unification, four mindfulness foundations as marks, four efforts as strength. MN44/MĀ210 comparison; MĀ210 extra four bases absent in quotation. Upāyikā later carrier, no new whole EBT witness.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-16-bounded-original-open-independent-edition"
     },
     {
       "type": "resembling",
@@ -4889,7 +4905,7 @@
       ],
       "scope": "resembling",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-06-later-carrier-not-primary-evidence"
     },
     {
       "type": "resembling",
@@ -4899,7 +4915,7 @@
       ],
       "scope": "resembling",
       "prior_status": "open",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-06-later-carrier-not-primary-evidence"
     },
     {
       "type": "full",
@@ -4910,7 +4926,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "Three stanzas (AN4.52:5–7, SN55.26:20–22) identical in wording apart from sandhi/punctuation; four qualities merit context vs sick lay donor.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-20-final-direct-connected-passage"
     },
     {
       "type": "full",
@@ -4921,7 +4937,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "Shared three stanzas following five spiritual riches; prose context distinct.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-20-final-direct-connected-passage"
     },
     {
       "type": "full",
@@ -4932,7 +4948,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Common non-dependence, different lists; EĀ recollection and dependent arising; no explicit lay request, different heaven.",
-      "householder_audit": "chapter-20-connected-passages-reviewed"
+      "householder_audit": "chapter-20-final-direct-connected-passage"
     },
     {
       "type": "full",
@@ -4943,7 +4959,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "Shared verse unit; indexed span does not include every line of fourth stanza.",
-      "householder_audit": "chapter-20-connected-passages-reviewed"
+      "householder_audit": "chapter-20-final-direct-connected-passage"
     },
     {
       "type": "full",
@@ -4954,7 +4970,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "Shared verse unit; exact indexed spans not entire four-stanza unit.",
-      "householder_audit": "chapter-20-connected-passages-reviewed"
+      "householder_audit": "chapter-20-final-direct-connected-passage"
     },
     {
       "type": "full",
@@ -4965,7 +4981,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Ānanda, Anāthapiṇḍika, four qualities, no fear and stream-entry; Chinese includes first meeting and supporting fourfold community. Adjacent SĀ1030 Buddha visit has non-return; separate narrative and conclusion; illness abbreviation not reconstructed.",
-      "householder_audit": "chapter-20-connected-passages-reviewed"
+      "householder_audit": "chapter-20-final-direct-connected-passage"
     },
     {
       "type": "full",
@@ -4976,7 +4992,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Dhammadinna with 500; SN recommends deep discourses linked to emptiness, household difficulty, four qualities, stream-entry; SĀ abbreviated prior narrative, four qualities plus six recollections, non-return. Do not reconstruct omitted material.",
-      "householder_audit": "chapter-20-connected-passages-reviewed"
+      "householder_audit": "chapter-20-final-direct-connected-passage"
     },
     {
       "type": "full",
@@ -4987,7 +5003,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Dīghāvu and Jotika father/grandfather, four qualities and six perceptions; first three agree, latter three differ. SN death and non-return, SĀ meal and affirmed once-return. Illness abbreviation not reconstructed.",
-      "householder_audit": "chapter-20-connected-passages-reviewed"
+      "householder_audit": "chapter-20-final-direct-connected-passage"
     },
     {
       "type": "full",
@@ -5009,7 +5025,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "Shared three stanzas attributed to Sakka in reborn poor man's story vs Sāriputta at meal.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-20-final-direct-connected-passage"
     },
     {
       "type": "full",
@@ -5020,7 +5036,7 @@
       "scope": "anchored",
       "prior_status": "exact-connected-passages-reviewed",
       "prior_note": "Older continuous verse IDs 507–509 = Theragāthā 8.2 stanzas 6–8, checked directly; three shared stanzas attributed to Sirimitta.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-20-final-direct-connected-passage"
     },
     {
       "type": "mentions",
@@ -5031,7 +5047,7 @@
       "scope": "mentions",
       "prior_status": "open",
       "prior_note": "",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-Ne37-quotation-carrier"
     },
     {
       "type": "mentions",
@@ -5042,7 +5058,7 @@
       "scope": "mentions",
       "prior_status": "open",
       "prior_note": "",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-Ne37-quotation-carrier"
     },
     {
       "type": "mentions",
@@ -5053,7 +5069,7 @@
       "scope": "mentions",
       "prior_status": "open",
       "prior_note": "",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-Ne37-quotation-carrier"
     },
     {
       "type": "mentions",
@@ -5064,7 +5080,7 @@
       "scope": "mentions",
       "prior_status": "open",
       "prior_note": "",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-Ne37-quotation-carrier"
     },
     {
       "type": "mentions",
@@ -5075,7 +5091,7 @@
       "scope": "mentions",
       "prior_status": "open",
       "prior_note": "",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "out-of-scope-other-locus-of-Ne37-quotation-carrier"
     },
     {
       "type": "mentions",
@@ -5086,7 +5102,7 @@
       "scope": "mentions",
       "prior_status": "open",
       "prior_note": "",
-      "householder_audit": "chapter-20-connected-passages-reviewed"
+      "householder_audit": "chapter-20-later-carrier-not-primary-evidence"
     },
     {
       "type": "mentions",
@@ -5097,7 +5113,7 @@
       "scope": "mentions",
       "prior_status": "open",
       "prior_note": "",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-20-later-carrier-not-primary-evidence"
     },
     {
       "type": "mentions",
@@ -5108,7 +5124,7 @@
       "scope": "mentions",
       "prior_status": "open",
       "prior_note": "",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-20-later-carrier-not-primary-evidence"
     },
     {
       "type": "resembling",
@@ -5119,7 +5135,7 @@
       "scope": "resembling",
       "prior_status": "related-full-bodies-reviewed",
       "prior_note": "Related sick donor context; different instruction, end and outcome.",
-      "householder_audit": "chapter-20-connected-passages-reviewed"
+      "householder_audit": "chapter-20-final-direct-connected-passage"
     },
     {
       "type": "resembling",
@@ -5130,7 +5146,7 @@
       "scope": "resembling",
       "prior_status": "related-full-bodies-reviewed",
       "prior_note": "Illness, death and verse overlap; Buddha visits and six recollections, not non-clinging.",
-      "householder_audit": "chapter-20-connected-passages-reviewed"
+      "householder_audit": "chapter-20-final-direct-connected-passage"
     },
     {
       "type": "resembling",
@@ -5141,7 +5157,7 @@
       "scope": "resembling",
       "prior_status": "related-full-bodies-reviewed",
       "prior_note": "Shared non-clinging and explicit lay teaching request; meal ending, not death.",
-      "householder_audit": "chapter-20-connected-passages-reviewed"
+      "householder_audit": "chapter-20-final-direct-connected-passage"
     },
     {
       "type": "resembling",
@@ -5152,7 +5168,7 @@
       "scope": "resembling",
       "prior_status": "related-full-bodies-reviewed",
       "prior_note": "Death, Tusita and verses only; no bedside instruction.",
-      "householder_audit": "chapter-20-connected-passages-reviewed"
+      "householder_audit": "chapter-20-final-direct-connected-passage"
     },
     {
       "type": "resembling",
@@ -5174,7 +5190,7 @@
       "scope": "resembling",
       "prior_status": "related-full-bodies-reviewed",
       "prior_note": "Shared stanzas, not full bedside discourse.",
-      "householder_audit": "chapter-20-connected-passages-reviewed"
+      "householder_audit": "chapter-20-final-direct-connected-passage"
     },
     {
       "type": "resembling",
@@ -5185,7 +5201,7 @@
       "scope": "resembling",
       "prior_status": "related-full-bodies-reviewed",
       "prior_note": "Related deva visit and verses, not full bedside discourse.",
-      "householder_audit": "chapter-20-connected-passages-reviewed"
+      "householder_audit": "chapter-20-final-direct-connected-passage"
     },
     {
       "type": "resembling",
@@ -5196,7 +5212,7 @@
       "scope": "resembling",
       "prior_status": "related-full-bodies-reviewed",
       "prior_note": "Different illness narratives and instruction; recovery vs death.",
-      "householder_audit": "chapter-20-connected-passages-reviewed"
+      "householder_audit": "chapter-20-final-direct-connected-passage"
     },
     {
       "type": "resembling",
@@ -5207,7 +5223,7 @@
       "scope": "resembling",
       "prior_status": "related-full-bodies-reviewed",
       "prior_note": "Related confidence and illness; different visitor and ending.",
-      "householder_audit": "chapter-20-connected-passages-reviewed"
+      "householder_audit": "chapter-20-final-direct-connected-passage"
     },
     {
       "type": "resembling",
@@ -5218,7 +5234,7 @@
       "scope": "resembling",
       "prior_status": "related-full-bodies-reviewed",
       "prior_note": "Related illness visit, different non-clinging instruction and conclusion.",
-      "householder_audit": "chapter-20-connected-passages-reviewed"
+      "householder_audit": "chapter-20-final-direct-connected-passage"
     },
     {
       "type": "resembling",
@@ -5229,7 +5245,7 @@
       "scope": "resembling",
       "prior_status": "related-full-bodies-reviewed",
       "prior_note": "Related donor character but death/deva episode vs recovery.",
-      "householder_audit": "chapter-20-connected-passages-reviewed"
+      "householder_audit": "chapter-20-final-direct-connected-passage"
     },
     {
       "type": "resembling",
@@ -5240,7 +5256,7 @@
       "scope": "resembling",
       "prior_status": "related-full-bodies-reviewed",
       "prior_note": "Deva visit/verses vs illness/recovery.",
-      "householder_audit": "chapter-20-connected-passages-reviewed"
+      "householder_audit": "chapter-20-final-direct-connected-passage"
     }
   ],
   "seeds_without_inherited_relation_in_subset": [
@@ -5341,12 +5357,10 @@
     "t757"
   ],
   "remaining_gates": [
-    "Chapter 20 manuscript and contextual SĀ 1033 source comparison complete provisionally; verify live chapter 20, then whole-series source audit.",
-    "Expand and refine candidate inventory from pinned source catalog for non-Pāli editions and fragment/quotation carriers where relevant; classify the 20 chapters as a connected-locus audit. Add independently identified witnesses such as the related Saṅghabhedavastu comparator if relevant.",
-    "Review each relationship at the connected locus or reuse a verified existing review explicitly; record source edition, location, comparison, status, limitations and contrary evidence.",
-    "Check narrative-wide historical and doctrinal continuity and all source claims; distinguish fictional events from textual evidence.",
-    "Recheck Swedish/English terminology and display for index and all 20 chapters; all localizations are present and exact-scope checked. Regenerate outputs and audit dependent studies/search/knowledge register.",
-    "Final review and live English/Swedish publication verification; do not close while meaningful accessible source work remains."
+    "Consolidate all existing chapter-specific open original/edition and uncertain assignments; inspect available sources, record exact unavailability and attempts, avoid conflating witnesses and relation-pairs.",
+    "Audit independently identified relevant parallels beyond direct pinned catalogue edges; inspect seeds without archive relation and previously documented sources, using EBS resources first.",
+    "Final historical and doctrinal narrative continuity and source-vs-fiction checks; bilingual terminology, image standards and consistency.",
+    "Run builder, repository quality and dependent-page checks; verify current English and Swedish public bytes/versions for all 42 files."
   ],
   "candidate_register": "_householder/PARALLEL-CANDIDATES-20270102.json",
   "seeds_without_direct_archive_relation": [

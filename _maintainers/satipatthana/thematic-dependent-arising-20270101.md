@@ -159,3 +159,19 @@ SN22.33/SĀ269 and SN35.101/138/SĀ274 apply same nonownership simile and relinq
 
 ### #90 cross-study checkpoint 36
 SN22.89:11–12/SĀ103 T II30b27–c04 explicitly continuing observation of five clinging aggregates' arising and cessation removes residual I-am conceit/desire/tendency despite nonself/nonmine insight. Pāli states lower fetters abandoned; Chinese not explicit. SN22.45/SĀ84 connects impermanence/nonself contemplation to release; SN35.85/SĀ232 identifies sensory world as empty of self-owned, includes contact-conditioned feeling. These are direct functional bridges to conditional contemplation but no exclusive satipaṭṭhāna identification or mandatory twelve-link formula. IP-124–126.
+
+
+### #90 cross-study checkpoint 37
+IP-128: the 30 SHT-sutta5 catalogue constituents and five SF289 printed pages still unread have explicit unavailable-in-current-environment statuses after the individual access audit; not negative evidence. No new satipaṭṭhāna relationship or reinterpretation of existing primary-text results.
+
+
+### #90 cross-study checkpoint 38 — consolidated assessment
+Conditional contemplation is a major function of the four establishments, not an exclusive definition as twelve-link contemplation. The aggregate and sensory domains provide directly overlapping objects/functions in selected texts; MN149/SĀ305 differs in full understanding object; SN22.89/SĀ103 differentiates remaining conceit and attainment. MN118/SĀ810 and SN47.42/SĀ609 preserve distinct objects and conditions. Parent summary and Research Findings CP-06/CO-01 now reflect qualified adjudication; #82 retains its source ownership and unresolved access gaps. IP-130–132.
+
+
+### #90 cross-study checkpoint 39
+T6 T I178c27–179a21 owner G18 directly connects four efforts, four internal/external contemplations and distinguishing what should/should not be done with a concrete sensory encounter, monastic anti-lust setting; T6 also positively names seated collectedness. SN35.245/SĀ1175/Up6078 G19 shows contrasting city-simile assignments and seated reflection or inner equipoise; SĀ received 正觀 separate from editorial 止觀; related Gāndhārī RS20.1 lacks explicit establishment or messenger mapping. Do not equate all sense contemplation with an exclusive twelve-link or passive/technical definition. IP-134–135.
+
+
+### #90 cross-study checkpoint 40
+G17 direct owner SN56.7/SĀ409–410 and SN56.10/SĀ411 show redirection of thought and speech toward four truths; SN56.1/SĀ429 and SN56.2/SĀ428 collectedness and seclusion expressly cultivated toward truth knowledge. Distinct from universal satipaṭṭhāna definition. SN56.30 truth entailment and SN56.32/SĀ397/SĀ435 differ in gradual penetration wording; do not identify entailment with timed simultaneity. IP-137.

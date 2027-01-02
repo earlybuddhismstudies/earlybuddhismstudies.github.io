@@ -225,12 +225,21 @@ class Memory(unittest.TestCase):
             'mn135-fukita-cambridge-edition-20270102',
             'mn61-vyakhyayuktitika-20270102',
             'jhana-sf288-exact-sht40-and-legacy-dispositions-20270102',
+            'd4060-ethical-excerpts-20270102',
+            'an5-191-200-brahmins-discernment-and-escape-20270102',
+            'd4060-conduct-conflict-conceit-20270102',
+            'jhana-jain-originals-bounded-locator-reconciliation-20270102',
+            'd4060-equanimity-faith-20270102',
+            'd4060-impermanence-similes-20270102',
+            'jhana-householder-ethical-fragment-reconciliation-20270102',
         }
         revised = {
             'an5-151-160-hearing-preserving-dhamma-20270102': 'ae91e07795558da973b2e097108d0461ea112e93',
             'mn135-gondhla-namgyal-collation-20270102': '59e384cd15d2c6781c3cb10c1c0097043967ba7f',
             'jhana-frozen-inventory-routing-complete-20270102': 'cf489cb706122f7653dcd66c0d4efb0417848892',
             'jhana-worldly-dhyana-vinaya-counterevidence-and-awakening-routes-20270102': '342c926d4410877f066c978c4024cefc06efdf3e',
+            'd4060-equanimity-faith-20270102': 'ce9282504c09aa417a9b5eb7fe98caa1445583a9',
+            'd4060-impermanence-similes-20270102': 'd16d12405be0e94941bd7eb26c070102d7bdaeb7',
         }
         corrections = {
             'jh-mn102-d294-vinaya-carriers-20270102': {
@@ -239,6 +248,9 @@ class Memory(unittest.TestCase):
             'an5-161-170-resentment-correction-conditions-20270102': {
                 'one-path-many-perspectives.html': '861331edef8ae27f19490b44867ab5fc979ff9b3',
                 'assets/language/sv/one-path-many-perspectives.json': 'ac8f9b73b9a19574a65300bb0a4b441beb25c8d3',
+            },
+            'd4060-conduct-conflict-conceit-20270102': {
+                'ethical-purification-in-early-buddhism-research.html': 'c9fdaefe62da11b6e9683397b7fa8ef2fa9f9988',
             },
         }
         rows = [r for line in path.read_text().splitlines()

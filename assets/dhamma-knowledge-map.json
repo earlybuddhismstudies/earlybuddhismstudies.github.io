@@ -4771,6 +4771,71 @@
       "href": "/texts/anguttara-studies.html#an5-181-190",
       "definitions": "/texts/anguttara-studies.html#an5-181-190",
       "studyKind": "context"
+    },
+    {
+      "id": "an5-200-escape-pairs",
+      "term": "Nissaraṇiyā dhātuyo",
+      "label": "Five elements of escape",
+      "labelSv": "Fem frigörelseelement",
+      "definition": "Contrasts sensuality with renunciation, ill will with non-ill-will, harming with non-harming, form with the formless, and identity with cessation of identity. The mind inclines towards the latter.",
+      "definitionSv": "Ställer sinnlighet mot försakelse, illvilja mot icke-illvilja, skadande mot icke-skadande, form mot det formlösa och sakkāya mot sakkāyas upphörande. Sinnet riktas mot det senare.",
+      "definitionRefs": "AN 5.200; DN 33–34; DĀ 9–10; T 12",
+      "definitionSource": "https://suttacentral.net/an5.200/pli/ms",
+      "href": "/texts/anguttara-studies.html#an5-200",
+      "definitions": "/texts/anguttara-studies.html#an5-200",
+      "studyKind": "context"
+    },
+    {
+      "id": "an5-200-release-coda",
+      "term": "Niranusaya",
+      "label": "Release coda",
+      "labelSv": "Befrielseformulering",
+      "definition": "The AN discourse concludes with absence of underlying tendencies, ending of craving and fetters and comprehension of conceit.",
+      "definitionSv": "AN-texten avslutar med frånvaro av underliggande tendenser, begärets och bojornas upphörande samt förståelse av självhävdelse.",
+      "definitionRefs": "AN 5.200",
+      "definitionSource": "https://suttacentral.net/an5.200/pli/ms",
+      "href": "/texts/anguttara-studies.html#an5-200",
+      "definitions": "/texts/anguttara-studies.html#an5-200",
+      "studyKind": "context"
+    },
+    {
+      "id": "an5-205-mental-stumps",
+      "term": "Cetokhilā",
+      "label": "Five mental stumps",
+      "labelSv": "Fem förhårdnader",
+      "definition": "Doubt that disables engagement toward teacher, Dhamma, Saṅgha and training, and anger toward fellow practitioners.",
+      "definitionSv": "Tvivel som hämmar engagemanget gentemot lärare, Dhamma, Saṅgha och träning samt vrede mot medutövare.",
+      "definitionRefs": "AN 5.205; MN 16:3–7",
+      "definitionSource": "https://suttacentral.net/an5.205/pli/ms",
+      "href": "/texts/anguttara-studies.html#an5-205-206",
+      "definitions": "/texts/anguttara-studies.html#an5-205-206",
+      "studyKind": "context"
+    },
+    {
+      "id": "an5-206-mental-bonds",
+      "term": "Cetasovinibandhā",
+      "label": "Five mental bonds",
+      "labelSv": "Fem bindningar",
+      "definition": "Attachment to sensuality, body and form; overindulgence in food and sleep; undertaking the holy life for heavenly rebirth.",
+      "definitionSv": "Fasthållande vid sinnlighet, kropp och form; överdriven mat och sömn; det heliga livet för himmelsk återfödelse.",
+      "definitionRefs": "AN 5.206; MN 16:8–12",
+      "definitionSource": "https://suttacentral.net/an5.206/pli/ms",
+      "href": "/texts/anguttara-studies.html#an5-205-206",
+      "definitions": "/texts/anguttara-studies.html#an5-205-206",
+      "studyKind": "context"
+    },
+    {
+      "id": "an5-210-mindful-sleep",
+      "term": "Niddaṁ okkamayato",
+      "label": "Mindful falling asleep",
+      "labelSv": "Medvetet insomnande",
+      "definition": "Mindfulness established and clear comprehension while falling asleep, as opposed to forgetfulness. The named benefits differ between Pāli and Dharmaguptaka formulations.",
+      "definitionSv": "Etablerad medveten närvaro och klar förståelse vid insomnandet, till skillnad från glömska. Angivna fördelar skiljer sig mellan pāli- och dharmaguptakaformuleringar.",
+      "definitionRefs": "AN 5.210; Kd 8:16.3; T1428 XXII 1005c11–13",
+      "definitionSource": "https://suttacentral.net/an5.210/pli/ms",
+      "href": "/texts/anguttara-studies.html#an5-209-210",
+      "definitions": "/texts/anguttara-studies.html#an5-209-210",
+      "studyKind": "context"
     }
   ],
   "edges": [
@@ -39329,6 +39394,239 @@
           "href": "https://suttacentral.net/an5.181/pli/ms#1.1"
         }
       }
+    },
+    {
+      "id": "an5-200-escape-classification",
+      "from": "nissarana",
+      "to": "an5-200-escape-pairs",
+      "type": "classification",
+      "statement": "AN 5.200 enumerates five elements of escape in contrasted directions of inclination.",
+      "statementSv": "AN 5.200 anger fem frigörelseelement i form av motsatta böjelser.",
+      "limit": "The list is not a mandatory attainment sequence; parallel lists differ in some terms.",
+      "limitSv": "Listan är inte en obligatorisk följd av uppnåenden; parallellernas ordval skiljer sig delvis.",
+      "sources": [
+        "an5-200-escape",
+        "sf107-escape"
+      ],
+      "references": {
+        "an5-200-escape": {
+          "label": "AN 5.200",
+          "href": "https://suttacentral.net/an5.200/pli/ms"
+        },
+        "sf107-escape": {
+          "label": "SF 107 Mit 5.7–5.7.5",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf107.html#mit5.7"
+        }
+      }
+    },
+    {
+      "id": "an5-200-pairs-coda-distinction",
+      "from": "an5-200-escape-pairs",
+      "to": "an5-200-release-coda",
+      "type": "distinction",
+      "statement": "Distinguish the five contrasted inclinations from the discourse's concluding claim of release.",
+      "statementSv": "Skilj de fem motsatta böjelserna från textens avslutande utsaga om befrielse.",
+      "limit": "Do not infer irreversible release from experiencing an isolated favourable inclination; the compact parallels lack this coda.",
+      "limitSv": "Härled inte oåterkallelig befrielse från en enskild gynnsam böjelse; de korta parallellerna saknar denna avslutning.",
+      "sources": [
+        "an5-200-escape"
+      ],
+      "references": {
+        "an5-200-escape": {
+          "label": "AN 5.200",
+          "href": "https://suttacentral.net/an5.200/pli/ms"
+        }
+      }
+    },
+    {
+      "id": "an5-193-hindrances-discernment",
+      "from": "nivarana",
+      "to": "panna",
+      "type": "conditional",
+      "statement": "With hindrances present, knowing and seeing one's own and others' benefit and remembering learned material are obstructed; their absence removes the stated obstruction.",
+      "statementSv": "Med hindren närvarande försvåras vetandet och seendet av eget och andras gagn samt minnet av det inlärda; deras frånvaro undanröjer det beskrivna hindret.",
+      "limit": "This is a contextual condition, not an equation of unhindered recollection with liberating wisdom.",
+      "limitSv": "Detta är ett villkor i sammanhanget, inte ett likställande av ohindrat minne och befriande visdom.",
+      "sources": [
+        "an5-193-water"
+      ],
+      "references": {
+        "an5-193-water": {
+          "label": "AN 5.193; SN 46.55",
+          "href": "https://suttacentral.net/an5.193/pli/ms"
+        }
+      }
+    },
+    {
+      "id": "an5-194-hearing-gladness",
+      "from": "saddhammassavana",
+      "to": "pamojja",
+      "type": "conditional",
+      "statement": "The narrated hearing of teaching gives rise to gladness.",
+      "statementSv": "Hörandet av undervisningen väcker glädje i den berättade situationen.",
+      "limit": "Neither gladness nor the refuge declaration establishes a particular attainment.",
+      "limitSv": "Varken glädjen eller tillflyktsförklaringen belägger ett visst uppnående.",
+      "sources": [
+        "an5-194-hearing"
+      ],
+      "references": {
+        "an5-194-hearing": {
+          "label": "AN 5.194",
+          "href": "https://suttacentral.net/an5.194/pli/ms"
+        }
+      }
+    },
+    {
+      "id": "an5-205-stumps-effort",
+      "from": "an5-205-mental-stumps",
+      "to": "viriya",
+      "type": "conditional",
+      "statement": "The unremoved stumps obstruct inclination to ardour, application, continuity and exertion.",
+      "statementSv": "Icke övergivna förhårdnader hämmar böjelse mot ihärdighet, engagemang, kontinuitet och ansträngning.",
+      "limit": "This is a contextual obstruction, not identification with the five nīvaraṇāni.",
+      "limitSv": "Detta är ett hinder i sammanhanget, inte likställande med de fem nīvaraṇāni.",
+      "sources": [
+        "an5-205-stumps"
+      ],
+      "references": {
+        "an5-205-stumps": {
+          "label": "AN 5.205; MN 16:3–7",
+          "href": "https://suttacentral.net/an5.205/pli/ms"
+        }
+      }
+    },
+    {
+      "id": "an5-206-bonds-effort",
+      "from": "an5-206-mental-bonds",
+      "to": "viriya",
+      "type": "conditional",
+      "statement": "Unremoved bonds obstruct inclination toward effort.",
+      "statementSv": "Icke övergivna bindningar hämmar böjelse mot ansträngning.",
+      "limit": "Ordinary sleep or every wholesome aspiration is not thereby forbidden.",
+      "limitSv": "Vanlig sömn eller varje skicklig aspiration förbjuds inte av detta.",
+      "sources": [
+        "an5-206-bonds"
+      ],
+      "references": {
+        "an5-206-bonds": {
+          "label": "AN 5.206; MN 16:8–12",
+          "href": "https://suttacentral.net/an5.206/pli/ms"
+        }
+      }
+    },
+    {
+      "id": "an9-71-stumps-satipatthana",
+      "from": "satipatthana",
+      "to": "an5-205-mental-stumps",
+      "type": "practice",
+      "statement": "Develop four establishments of mindfulness for abandoning the stumps.",
+      "statementSv": "Utveckla fyra etableringar av medveten närvaro för att överge förhårdnaderna.",
+      "limit": "The source describes a purpose, not identity or instantaneous removal.",
+      "limitSv": "Källan beskriver ett syfte, inte identitet eller omedelbart övergivande.",
+      "sources": [
+        "an9-71-72-abandon"
+      ],
+      "references": {
+        "an9-71-72-abandon": {
+          "label": "AN 9.71:3.1; 9.72:3.1–7",
+          "href": "https://suttacentral.net/an9.72/pli/ms#3.1"
+        }
+      }
+    },
+    {
+      "id": "an9-72-bonds-satipatthana",
+      "from": "satipatthana",
+      "to": "an5-206-mental-bonds",
+      "type": "practice",
+      "statement": "Develop four establishments of mindfulness for abandoning the bonds.",
+      "statementSv": "Utveckla fyra etableringar av medveten närvaro för att överge bindningarna.",
+      "limit": "Compare other fourfold practice groups; no exclusive method is asserted here.",
+      "limitSv": "Jämför andra fyrfaldiga praktikgrupper; ingen exklusiv metod hävdas här.",
+      "sources": [
+        "an9-71-72-abandon"
+      ],
+      "references": {
+        "an9-71-72-abandon": {
+          "label": "AN 9.71:3.1; 9.72:3.1–7",
+          "href": "https://suttacentral.net/an9.72/pli/ms#3.1"
+        }
+      }
+    },
+    {
+      "id": "an9-82-bonds-right-efforts",
+      "from": "four-right-efforts",
+      "to": "an5-206-mental-bonds",
+      "type": "practice",
+      "statement": "Develop the four right efforts for abandoning the bonds.",
+      "statementSv": "Utveckla fyra rätta ansträngningar för att överge bindningarna.",
+      "limit": "The formula includes generation and maintenance of wholesome qualities, not mere non-obstruction.",
+      "limitSv": "Formeln innefattar frambringande och bevarande av skickliga egenskaper, inte blott frånvaro av hinder.",
+      "sources": [
+        "an9-82-bonds"
+      ],
+      "references": {
+        "an9-82-bonds": {
+          "label": "AN 9.82:2.1–7",
+          "href": "https://suttacentral.net/an9.82/pli/ms#2.1"
+        }
+      }
+    },
+    {
+      "id": "an9-92-bonds-bases",
+      "from": "four-bases-accomplishment",
+      "to": "an5-206-mental-bonds",
+      "type": "practice",
+      "statement": "Develop the four bases of accomplishment for abandoning the bonds.",
+      "statementSv": "Utveckla fyra grunder för uppnående för att överge bindningarna.",
+      "limit": "A shared aim does not make the groups identical or fix their order.",
+      "limitSv": "Ett gemensamt mål gör inte grupperna identiska eller fastställer deras ordning.",
+      "sources": [
+        "an9-92-bonds"
+      ],
+      "references": {
+        "an9-92-bonds": {
+          "label": "AN 9.92:2.1–7",
+          "href": "https://suttacentral.net/an9.92/pli/ms#2.1"
+        }
+      }
+    },
+    {
+      "id": "an5-202-hearing-confidence",
+      "from": "saddhammassavana",
+      "to": "saddha",
+      "type": "support",
+      "statement": "Hearing Dhamma is described as clarifying and giving confidence of mind.",
+      "statementSv": "Hörande av Dhamma beskrivs som klargörande och tillitsskapande.",
+      "limit": "Not an attainment or guarantee; EĀ 36.1 ends with understanding deep meaning.",
+      "limitSv": "Inte ett uppnående eller garanti; EĀ 36.1 avslutar med förståelse av djup innebörd.",
+      "sources": [
+        "an5-202-hearing"
+      ],
+      "references": {
+        "an5-202-hearing": {
+          "label": "AN 5.202:1.3; EĀ 36.1",
+          "href": "https://suttacentral.net/an5.202/pli/ms#1.3"
+        }
+      }
+    },
+    {
+      "id": "an5-210-sati-sleep",
+      "from": "satisampajanna",
+      "to": "an5-210-mindful-sleep",
+      "type": "practice",
+      "statement": "Mindfulness and clear comprehension apply to falling asleep.",
+      "statementSv": "Medveten närvaro och klar förståelse tillämpas vid insomnandet.",
+      "limit": "Historical benefits differ in traditions; not a medical promise.",
+      "limitSv": "Historiska fördelar skiljer sig mellan traditioner; inget medicinskt löfte.",
+      "sources": [
+        "an5-210-sleep"
+      ],
+      "references": {
+        "an5-210-sleep": {
+          "label": "AN 5.210:1–2; Kd 8:16.3; T1428 XXII 1005c11–13",
+          "href": "https://suttacentral.net/an5.210/pli/ms"
+        }
+      }
     }
   ],
   "sources": [
@@ -42794,6 +43092,116 @@
       "noteSv": "De fem motiven rangordnas; det femte är främst. Inte en kausal träningsföljd eller en obligatorisk lista över levnadssätt. Parivāras analytiska textbärare är separata.",
       "study": "/texts/anguttara-studies.html#an5-181-190",
       "comparison": "/texts/anguttara-studies.html#an5-181-190"
+    },
+    {
+      "id": "an5-200-escape",
+      "label": "AN 5.200 · Five elements of escape",
+      "ref": "AN 5.200",
+      "original": "https://suttacentral.net/an5.200/pli/ms",
+      "note": "Five contrasting inclinations, followed by a release coda. DN 33–34, DĀ 9–10 and T 12 bear related lists with differences; not a fixed sequence of absorptions.",
+      "noteSv": "Fem motsatta böjelser, följda av en befrielseformulering. DN 33–34, DĀ 9–10 och T 12 bär närstående listor med variationer; inte en fast följd av absorptioner.",
+      "study": "/texts/anguttara-studies.html#an5-200",
+      "comparison": "/texts/anguttara-studies.html#an5-200"
+    },
+    {
+      "id": "an5-193-water",
+      "label": "AN 5.193 · Hindrances and discernment",
+      "ref": "AN 5.193; SN 46.55",
+      "original": "https://suttacentral.net/an5.193/pli/ms",
+      "note": "Five paired water similes compare obscured and unobscured knowing and remembering; the SN version adds an awakening-factor coda. SF 186 preserves a partial witness; SF 124 is the same manuscript, with image-level collation open.",
+      "noteSv": "Fem par vattenliknelser jämför fördunklat och ofördunklat vetande och minne; SN-versionen tillägger en avslutning om uppvaknandefaktorerna. SF 186 är ett fragmentariskt vittne; SF 124 är samma manuskript, med bildbaserad kollation kvar.",
+      "study": "/texts/anguttara-studies.html#an5-193",
+      "comparison": "/texts/anguttara-studies.html#an5-193"
+    },
+    {
+      "id": "an5-194-hearing",
+      "label": "AN 5.194 · Hearing and gladness",
+      "ref": "AN 5.194",
+      "original": "https://suttacentral.net/an5.194/pli/ms",
+      "note": "Hearing the teaching brings gladness in this narrated encounter; the declared refuge is not itself a stream-entry formula.",
+      "noteSv": "Hörandet av undervisningen väcker glädje i detta berättade möte; den uttalade tillflykten är inte i sig en formel för ströminträde.",
+      "study": "/texts/anguttara-studies.html#an5-194-195",
+      "comparison": "/texts/anguttara-studies.html#an5-194-195"
+    },
+    {
+      "id": "an5-205-stumps",
+      "label": "AN 5.205 · Five mental stumps",
+      "ref": "AN 5.205; MN 16:3–7",
+      "original": "https://suttacentral.net/an5.205/pli/ms",
+      "note": "Disabling doubt and anger toward fellow practitioners; obstacles to sustained effort; MĀ 206 and EĀ 51.4 vary the lists.",
+      "noteSv": "Hämmande tvivel och vrede mot medutövare; hinder för ihärdig ansträngning; MĀ 206 och EĀ 51.4 varierar listorna.",
+      "study": "/texts/anguttara-studies.html#an5-205-206",
+      "comparison": "/texts/anguttara-studies.html#an5-205-206"
+    },
+    {
+      "id": "an5-206-bonds",
+      "label": "AN 5.206 · Five mental bonds",
+      "ref": "AN 5.206; MN 16:8–12",
+      "original": "https://suttacentral.net/an5.206/pli/ms",
+      "note": "Five bonds obstruct inclination toward effort; not the five hindrances or a prohibition of all wholesome aspiration.",
+      "noteSv": "Fem bindningar hämmar böjelse mot ansträngning; inte de fem hindren eller ett förbud mot all skicklig aspiration.",
+      "study": "/texts/anguttara-studies.html#an5-205-206",
+      "comparison": "/texts/anguttara-studies.html#an5-205-206"
+    },
+    {
+      "id": "an9-71-72-abandon",
+      "label": "AN 9.71–72 · Four establishments for abandonment",
+      "ref": "AN 9.71:3.1; 9.72:3.1–7",
+      "original": "https://suttacentral.net/an9.72/pli/ms#3.1",
+      "note": "Four satipaṭṭhānas to be developed for abandoning stumps and bonds.",
+      "noteSv": "Fyra satipaṭṭhāna ska utvecklas för att överge förhårdnader och bindningar.",
+      "study": "/texts/anguttara-studies.html#an5-205-206",
+      "comparison": "/texts/anguttara-studies.html#an5-205-206"
+    },
+    {
+      "id": "an9-82-bonds",
+      "label": "AN 9.82 · Right efforts for abandoning bonds",
+      "ref": "AN 9.82:2.1–7",
+      "original": "https://suttacentral.net/an9.82/pli/ms#2.1",
+      "note": "Four right efforts for abandoning bonds, including generating and maintaining wholesome qualities.",
+      "noteSv": "Fyra rätta ansträngningar för att överge bindningar, inklusive att frambringa och bevara skickliga egenskaper.",
+      "study": "/texts/anguttara-studies.html#an5-205-206",
+      "comparison": "/texts/anguttara-studies.html#an5-205-206"
+    },
+    {
+      "id": "an9-92-bonds",
+      "label": "AN 9.92 · Bases for abandoning bonds",
+      "ref": "AN 9.92:2.1–7",
+      "original": "https://suttacentral.net/an9.92/pli/ms#2.1",
+      "note": "Four bases of accomplishment for abandoning the bonds; no fixed sequence of groups stipulated.",
+      "noteSv": "Fyra grunder för uppnående för att överge bindningarna; ingen fast ordningsföljd mellan grupperna anges.",
+      "study": "/texts/anguttara-studies.html#an5-205-206",
+      "comparison": "/texts/anguttara-studies.html#an5-205-206"
+    },
+    {
+      "id": "an5-202-hearing",
+      "label": "AN 5.202 · Benefits of hearing",
+      "ref": "AN 5.202:1.3; EĀ 36.1",
+      "original": "https://suttacentral.net/an5.202/pli/ms#1.3",
+      "note": "Hearing straightens view and clarifies the mind; EĀ 36.1 includes understanding deep meaning.",
+      "noteSv": "Hörande rätar upp synsätt och klargör sinnet; EĀ 36.1 nämner förståelse av djup innebörd.",
+      "study": "/texts/anguttara-studies.html#an5-202-204",
+      "comparison": "/texts/anguttara-studies.html#an5-202-204"
+    },
+    {
+      "id": "an5-210-sleep",
+      "label": "AN 5.210 · Mindful falling asleep",
+      "ref": "AN 5.210:1–2; Kd 8:16.3; T1428 XXII 1005c11–13",
+      "original": "https://suttacentral.net/an5.210/pli/ms",
+      "note": "Sati and clear comprehension at falling asleep; lists in Pāli and Dharmaguptaka differ. Historical statements, not clinical guarantees.",
+      "noteSv": "Sati och klar förståelse vid insomnandet; pāli- och dharmaguptakalistor skiljer sig. Historiska utsagor, inte kliniska garantier.",
+      "study": "/texts/anguttara-studies.html#an5-209-210",
+      "comparison": "/texts/anguttara-studies.html#an5-209-210"
+    },
+    {
+      "id": "sf107-escape",
+      "label": "SF 107 · Daśottara escape fragment",
+      "ref": "SF 107 Mit 5.7–5.7.5",
+      "original": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf107.html#mit5.7",
+      "note": "Partly surviving sensual recollection, noninclination, sinew/fire image and compressed contrasted elements; editorial supplies prevent full independent reconstruction.",
+      "noteSv": "Delvis bevarad erinran om sinnlighet, utebliven böjelse, sena/eld-bild och förkortade kontraster; redaktionella kompletteringar förhindrar självständig fullständig rekonstruktion.",
+      "study": "/texts/anguttara-studies.html#an5-200",
+      "comparison": "/texts/anguttara-studies.html#an5-200"
     }
   ],
   "routes": [
@@ -62649,6 +63057,17 @@
       "nodes": [
         "an5-181-outward-observance",
         "an5-181-purposeful-observance"
+      ]
+    },
+    {
+      "id": "an5-200-escape-distinction-route",
+      "label": "Escape elements and release coda",
+      "labelSv": "Frigörelseelement och befrielseformulering",
+      "source": "an5-200-escape",
+      "nodes": [
+        "nissarana",
+        "an5-200-escape-pairs",
+        "an5-200-release-coda"
       ]
     }
   ],
