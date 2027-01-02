@@ -405,7 +405,17 @@
     "sf176": "Tripāṭhī1985 pp191–199 title identifies Nipāta II, twofold class; not sixfold target. Earlier EBS access review could not retrieve print edition. Bibliographic scope decision only, no original text claimed. Corrected host volume from SC methodology: Bechert (ed.), Zur Schulzugehörigkeit von Werken der Hīnayāna-Literatur I (1985), p191 onward, directly confirmed by the volume contents reproduced in Hartmann offprint https://epub.ub.uni-muenchen.de/21121/1/21121.pdf#page=2. English translation 1989, Amalā Prajñā, pp87–96 inferred from the listed next contribution p97; translation confirmed by BSR14.1 (1997) obituary and NTU catalogue. Both actual texts remain unretrieved; not a new independent witness.",
     "mn64-peking": "Direct focal review Q5595 thu1b1–4a8. Previous metadata thu1a1–4a8 retained as bibliographic locator; image 0005 blank/cover. Noncatalogued witness, 30 catalogue flags unchanged.",
     "sf149_sf253": "Stache-Rosen 1968, Teil I text processing starts p41; Teil II notes on six-group pp120–134 (next group p135). Publisher tables of contents directly accessed; actual critical text and apparatus not accessible. https://www.degruyterbrill.com/document/doi/10.1515/9783112740293/html ; https://www.degruyterbrill.com/de/document/doi/10.1515/9783112740279/html . SLUB holdings catalogue confirms restricted copy service/in-house access, not retrieved: https://katalog.slub-dresden.de/id/0-1138372560 and https://katalog.slub-dresden.de/id/0-1152541560 . No purchase or copy order made.",
-    "sf260": "Waldschmidt 1957 CPS II publisher table/public frontmatter of the reprint accessed, confirming original publication; actual critical pp144–158 not retrieved. https://www.degruyterbrill.com/document/doi/10.1515/9783112734933/html . No new primary reading claimed."
+    "sf260": "Waldschmidt 1957 CPS II publisher table/public frontmatter of the reprint accessed, confirming original publication; actual critical pp144–158 not retrieved. https://www.degruyterbrill.com/document/doi/10.1515/9783112734933/html . No new primary reading claimed.",
+    "sf142": {
+      "status": "publication-identity-verified-original-edition-unaccessed",
+      "detail": "SF142: the exact Sander 1987 locator (pp.185–192; catalogue also identifies pp.181–182) is the Nachträge zu “Kleinere Sanskrit-Texte, Hefte III–V”, compiled by Lore Sander in the combined Helmut Hoffmann Āṭānāṭikasūtra reprint, Monographien zur indischen Archäologie, Kunst und Philologie vol.3, Stuttgart: Franz Steiner, 1987, ISBN 9783515047517 / 3515047514. The Waldschmidt Foundation publication list, CiNii BA12870772 and NTU bibliographic record confirm identity/holdings. Archive.org advanced searches for exact ISBN and title yielded zero matches; no full-text or relevant page images obtained. SF141 overlaps in pagination but is a separate catalogue lead, not proof of the same textual locus. The SF142 links remain open with no new textual assertion.",
+      "reference": "_householder/reviews/uyghur-dasabala-witness-inventory-20270102.json"
+    },
+    "uyghur_dasabala": {
+      "status": "two-catalogued-folia-primary-text-open",
+      "reference": "_householder/reviews/uyghur-dasabala-witness-inventory-20270102.json",
+      "detail": "Anālayo 2011 p.111 n.64 points to Shōgaito, Masahiro (2002), “Fragments of Uighur Daśabala Sūtra”, in Ölmez and Raschmann (eds.), Splitter aus der Gegend von Turfan, Istanbul/Berlin, pp.291–297. The Japanese Toyo Bunko repository copy of the Serindia Old Uyghur catalogue vol.1, printed p.67, nos.0155–0156, directly read as catalogue text, identifies SI5713 (2 Kr/1-1, Krotkov/Turfan, 16.7 × 5.7 cm, four lines each face, verso foliation 36, lion illustration on recto, Shōgaito plates XIV–XV, Zieme 2013b pict.14) and SI5714 (2 Kr/1-3, 14.8 × 5.8 cm, five lines each face, verso foliation 58, significant abrasion, plates XVI–XVII). Hartmann & Wille 2010 pp.366–367 and n.5 refer to Shōgaito p.292 and plate XV using the older SI 2Kr/1b locator and discuss a protective interpretation of lion illustrations; this is secondary evidence of manuscript reception, not a reading of either Uyghur folio. The catalogue and older citation use different side/locator descriptions; do not reconcile without the facsimiles. Actual source texts, photos and dating/transmission remain unverified. No article scan obtained from institutional author/bibliography queries, Indiana and CiNii book holdings, or Archive.org exact-title search (zero results). Do not presume both folios belong to one or two codices or independently corroborate a destination list."
+    }
   },
   "access_notes": [
     "La Vallée Poussin 1911 article: Cambridge DOI 10.1017/S0035869X00042350 provides extract/access prompt; public scan located at https://en.wikisource.org/wiki/File:Journal_of_the_Royal_Asiatic_Society_of_Great_Britain_and_Ireland_1911.djvu but individual printed pages not directly accessible in current session. Do not mark the edition intrinsically inaccessible.",
@@ -592,13 +602,17 @@
   ],
   "static_quality": "_householder/reviews/series-static-quality-20270102.json",
   "publication_checkpoint": {
-    "tested_merge": "c12d762047412143e4df3bf152671c0436a1cf23",
+    "tested_merge": "1946f9fa93629ceb616c0a051aa97d09ad9ccdc6",
     "all_http200": 42,
-    "exact": 40,
-    "not_current": 2,
-    "previous_all_exact": "370301e8c17e7408920ec40263d28a301e9dd21e",
+    "exact": 38,
+    "not_current": [
+      "assets/language/sv/householder-02.json",
+      "assets/language/sv/householder-10.json",
+      "householder/five-things-to-remember.html",
+      "householder/the-strangers-teaching.html"
+    ],
     "report": "_householder/reviews/series-static-quality-20270102.json",
-    "limits": "Actual HTTP checks after PR471 and before SF96 alternate-print update. Ch02 HTML and SV locale still older; no claim of current deployment."
+    "limits": "Actual HTTP fetch against pinned main before this update; current chapter2 and concurrent chapter10 changes not yet deployed."
   },
   "documented_unavailable_catalogue_relations": [
     {
