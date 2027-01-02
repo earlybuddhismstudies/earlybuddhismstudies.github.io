@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-02",
+  "study": "self-making-and-the-path-to-liberation",
+  "scope": "Focal City Discourse continuation, not a complete diplomatic collation",
+  "ebs_first": {
+    "previous": "_maintainers/reviews/self-making-pravrajyavastu-further-editions-20270102.json",
+    "missing": "A/U focal pages and Eimer apparatus"
+  },
+  "method": "BDRC metadata linked versioned OpenPecha text layers and pagination; consulted four focal Urga original folios from two scans; A text and apparatus OCR read separately from inaccessible images. No access bypass. Prior images and comparison reused without counting as new.",
+  "editions": [
+    {
+      "edition": "Pedurma A 1 (modern comparative edition)",
+      "loci": "pp. 255–258; apparatus p. 758, entries for pp. 256–258",
+      "status": "version-pinned electronic OCR reviewed; every relevant original image request HTTP 401",
+      "catalogue": "https://purl.bdrc.io/resource/IE0OPIADF3F6EC.ttl",
+      "electronic_source": {
+        "url": "https://raw.githubusercontent.com/Openpecha-Data/IADF3F6EC/1526cd0a66165c15315b0ea3901005de159cdc69/IADF3F6EC.opf/base/7C7A.txt",
+        "sha256": "1f1866010858311bbb640f2b1aeed1384c2ad2209979cb78a7a4da0800f62c32",
+        "pagination": "https://raw.githubusercontent.com/Openpecha-Data/IADF3F6EC/1526cd0a66165c15315b0ea3901005de159cdc69/IADF3F6EC.opf/layers/7C7A/Pagination.yml",
+        "pagination_sha256": "e200d8eda9bc0f03c42d78aea5ddf2cd6d0836bb075d308c7dc8f7960cdd52ab",
+        "commit": "1526cd0a66165c15315b0ea3901005de159cdc69"
+      },
+      "readings": {
+        "p256": "tshor ba yod na srid pa … tshor ba’i rkyen gyis srid pa; OCR only",
+        "p257": "nga’i yid rnam par shes pa nas phyir log … de phan chad; summary sred pa with apparent doubled segment in OCR",
+        "apparatus_p758": "OCR labels at p256: apparent note 7 lists gyung, li, pe, snar, co, khu, zhol with sred; apparent note 8 lists gyung, pe, snar, khu, zhol with sred. Also OCR records snar omission (’di ltar sred pa … yid la byed pa na), precise note/lemma uncertain. p257 apparatus reports snar and khu srid; phan tshun variant in snar/zhol. Do not equate catalogue sigla automatically to separate lineages or treat OCR marker assignments as confirmed. Comparison with J/C/N images required; possible differences in printer witnesses or uncertain image/OCR readings not resolved."
+      },
+      "images": [
+        {
+          "locator": "A255",
+          "url": "https://iiif.bdrc.io/bdr:I1PD96784::I1PD967840272.jpg/full/max/0/default.jpg",
+          "error": "HTTP Error 401: Unauthorized"
+        },
+        {
+          "locator": "A256",
+          "url": "https://iiif.bdrc.io/bdr:I1PD96784::I1PD967840273.jpg/full/max/0/default.jpg",
+          "error": "HTTP Error 401: Unauthorized"
+        },
+        {
+          "locator": "A257",
+          "url": "https://iiif.bdrc.io/bdr:I1PD96784::I1PD967840274.jpg/full/max/0/default.jpg",
+          "error": "HTTP Error 401: Unauthorized"
+        },
+        {
+          "locator": "A258",
+          "url": "https://iiif.bdrc.io/bdr:I1PD96784::I1PD967840275.jpg/full/max/0/default.jpg",
+          "error": "HTTP Error 401: Unauthorized"
+        },
+        {
+          "locator": "A apparatus 758",
+          "url": "https://iiif.bdrc.io/bdr:I1PD96784::I1PD967840775.jpg/full/max/0/default.jpg",
+          "error": "HTTP Error 401: Unauthorized"
+        }
+      ],
+      "interpretation": "Modern derivative comparison, not separate transmission; no normalized reconstruction."
+    },
+    {
+      "edition": "Urga U 1",
+      "loci": "109b1–2; 110a1–2",
+      "status": "original focal lines inspected in two image series; poor OCR ancillary only",
+      "catalogue": "https://purl.bdrc.io/resource/IE0OPI704BE77A.ttl",
+      "electronic_source": {
+        "url": "https://raw.githubusercontent.com/Openpecha-Data/I704BE77A/901dbab9140a88914a7d869551a99abbe5a47e35/I704BE77A.opf/base/I5295.txt",
+        "sha256": "d4dc337abfec7b92086256ecf08476c056aa3f36d08d928dcd1e2fd21dca6bd7",
+        "pagination": "https://raw.githubusercontent.com/Openpecha-Data/I704BE77A/901dbab9140a88914a7d869551a99abbe5a47e35/I704BE77A.opf/layers/I5295/Pagination.yml",
+        "pagination_sha256": "3ba21719e56f68eb8fe4132ecf5533c35fc59a841049cb65c4f51dcac2add01d",
+        "commit": "901dbab9140a88914a7d869551a99abbe5a47e35"
+      },
+      "readings": {
+        "109b2": "sred pa twice appears to be the reading; second also readable in OCR; distinguish tentative vowel resolution from exact diplomatic transcription",
+        "110a1": "nga’i yid; turn back from consciousness; de phan chad",
+        "110a2": "craving/clinging/becoming distinction visible"
+      },
+      "images": [
+        {
+          "locator": "U109b",
+          "url": "https://iiif.bdrc.io/bdr:I5295::52950220.tif/full/max/0/default.jpg",
+          "sha256": "bf0063e09d431c48136af248889d569f7c868879b4f3734fb12c778a93def103",
+          "size": [
+            7200,
+            1360
+          ]
+        },
+        {
+          "locator": "U110a",
+          "url": "https://iiif.bdrc.io/bdr:I5295::52950221.tif/full/max/0/default.jpg",
+          "sha256": "70e3c0a471d795765cedb37125eda6540f45e9b7a33f51b7d493734f85f2e294",
+          "size": [
+            7200,
+            1360
+          ]
+        },
+        {
+          "locator": "U2109b",
+          "url": "https://iiif.bdrc.io/bdr:I1BL221::I1BL2210218.jpg/full/max/0/default.jpg",
+          "sha256": "fd1be939b4e7091d389738f01ad47e834cb89070673806cc87b3addfc6fa8263",
+          "size": [
+            3500,
+            740
+          ]
+        },
+        {
+          "locator": "U2110a",
+          "url": "https://iiif.bdrc.io/bdr:I1BL221::I1BL2210219.jpg/full/max/0/default.jpg",
+          "sha256": "9ea7bc67e01acbd865f56ea0cae7b8625709db87a956e42ba8b263836b2c2fce",
+          "size": [
+            3500,
+            740
+          ]
+        }
+      ],
+      "interpretation": "Two scans of the same setting, not independent recensions; physical exemplar identity not established."
+    },
+    {
+      "edition": "Helmut Eimer, Rab tu ’byung ba, 1983, ISBN 3447022906; vols I–II",
+      "status": "catalogue only; critical apparatus not accessed",
+      "attempts": [
+        {
+          "url": "https://openlibrary.org/isbn/3447022906.json",
+          "sha256": "fb0f307fadcc270aae7afea9d0f437cf8b357ed1a7941ac709068bbe291d54f6",
+          "result": "bibliographic record OL2580704M, no ocaid"
+        },
+        {
+          "url": "https://lccn.loc.gov/85128328/marcxml",
+          "sha256": "e352a3418a63665e1a47977bd133f426471607954af1cb7a74035b870a824890",
+          "result": "catalogue record"
+        },
+        {
+          "url": "https://archive.org/advancedsearch.php?q=isbn%3A3447022906&output=json",
+          "sha256": "1f9a3a9cf2d790881fdaf9d4c0b927f1816071d852160f7cf9aeac7fb45b5042",
+          "result": "numFound 0"
+        },
+        {
+          "url": "https://www.googleapis.com/books/v1/volumes?q=isbn:3447022906",
+          "result": "HTTP 429"
+        }
+      ],
+      "limit": "Catalogue lookup is not textual collation. No inference of absence from unsuccessful digital searches."
+    }
+  ],
+  "findings": [
+    "The Urga edition (U 109b2; 110a1–2) was located through BDRC-linked pagination data and inspected in two scans of the same setting. The two vowels in the feeling-conditioned answer appear to read sred pa (craving), including the second occurrence identified by the poor OCR; the matching scans are corroboration of the same printing, not two independent witnesses. At 110a1 the mind turns back from consciousness; 110a2 preserves the usual distinction between craving, clinging and becoming. The newly located witnesses do not add an I-making link to the chain.",
+    "The modern comparative Pedurma edition, A 1 pp. 255–258, is available as a version-pinned BDRC-linked OCR text. Page 256 reads srid pa twice in the feeling-conditioned answer, as in the Derge base text; p. 257 preserves the mind-turn and the conventional craving/clinging summary (with an apparent OCR duplication). Its apparatus at p. 758 (entries for pp. 256–258) reports several sred variants, including what appear to be notes 7 and 8 for p. 256, a possible omission in Narthang, and srid for Narthang and Khu in the p. 257 summary. Note markers and links to the lemma are not fully reliable in this OCR; the apparent distribution of variants must not override earlier directly inspected images. The original images for pp. 255–258 and 758 all returned HTTP 401. Pedurma is a modern comparative edition, not an independent transmission. Eimer 1983 was identified in bibliographic catalogues, but its original text and critical apparatus were not obtained; the printed apparatus remains unverified."
+  ],
+  "limits": [
+    "No count change: 39 families, 314 assignments, 310 unique directed triples.",
+    "A apparatus OCR not image-verified; precise lemma/edition assignment remains tentative.",
+    "Urga focal vowels interpreted from image comparison; no full diplomatic transcription.",
+    "Eimer print unavailable; V image, C/N uncertain loci and broader manuscript/variant collation remain unresolved."
+  ],
+  "publication": "Draft; final bilingual browser and public verification pending."
+}
