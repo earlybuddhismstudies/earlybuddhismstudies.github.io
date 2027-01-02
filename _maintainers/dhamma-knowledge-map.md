@@ -274,3 +274,7 @@ SN22.89/SĀ103 distinguish no self/self-owned in the aggregates from remaining I
 
 ### Integrated-path #90 checkpoint 37 — coverage access
 IP-128 confirms individually failed original-text routes for 30 SHT entries and five exact SF289 print pages. These are unavailable in current environment, not inspected and not negative evidence; no new doctrinal edge or grade change. Scoped evidence register has no pending disposition, but further edition access and wider discovery remain open. IP-129 live deployment not verified.
+
+
+### Integrated-path #90 checkpoint 38 — consolidated adjudication
+Strong coordinated-training thesis, qualified functional diagnostic/conditional/contemplative/developmental synthesis, no exclusive twelve-link definition of satipaṭṭhāna. SN22.56/SĀ41, SN22.89/SĀ103, SN45.155/SN47.40 and MN149/SĀ305 maintain distinct scope, stages and explicit fulfilment. Research Findings RV-02, CP-06, CO-01, CO-02, CO-10 and Early Buddhist Path guide now carry bounded source-linked updates. Public map already distinguishes conditionality, designation, appropriation and remaining I-am; no graph-edge or grade promotion. IP-130–132.
