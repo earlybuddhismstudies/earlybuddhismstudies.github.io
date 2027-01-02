@@ -2,7 +2,7 @@
   "schema_version": 1,
   "study": "one-path-many-perspectives",
   "issue": 90,
-  "scope": "Endpoint disposition audit for 66 explicitly bounded families or related-target subfamilies, including contextual Arthavistara inventory; not all project families. Exact frozen keys, both directions, body and sectional relations included where indexed; newly identified owner leads explicitly labeled. Duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation. Dispositions are not a count of independent recensions. All currently inventoried AvDh edition leads have dispositions; unread separate editions, wider target discovery and independent specialist collation are not exhausted.",
+  "scope": "Endpoint disposition audit for 69 explicitly bounded families or related-target subfamilies, including contextual Arthavistara inventory; not all project families. Exact frozen keys, both directions, body and sectional relations included where indexed; newly identified owner leads explicitly labeled. Duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation. Dispositions are not a count of independent recensions. All currently inventoried AvDh edition leads have dispositions; unread separate editions, wider target discovery and independent specialist collation are not exhausted.",
   "parallel_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
   "primary_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
   "status_vocabulary": {
@@ -6234,15 +6234,220 @@
           "scope": "IP-64 received electronic Dergé 34 276b1–279a2, opening mid-sentence in display, blob f5a246e7d5707c5d55b121ed34bd20de86907b85; ninth impermanence; calm and insight explicitly; apparent merged dispassion/cessation, no distinct ill-will clause securely identified."
         }
       ]
+    },
+    {
+      "seeds": [
+        "an5.144",
+        "sn52.1",
+        "mn152"
+      ],
+      "notes": "Frozen rows874,1126,2149,6785; cross-reference already adjudicated SN46.54/SĀ743 IP-170 (Chinese no explicit five-mode exercise); prior SHT-sutta70 locator gap superseded by exact jhāna owner print reading, no fresh manuscript collation. DN28/DĀ18/T18 selected parallels only, not full MN152 witnesses.",
+      "endpoints": [
+        {
+          "id": "an5.144",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-172 / AN5 owner discernment review 81bf2481cacaf27ea6597deb69e10cdee0b98786",
+          "scope": "AN5 owner all received Pāli; §§2–7 reasons preventing passion, ill will, delusion; five responses and final equanimity."
+        },
+        {
+          "id": "sn52.1",
+          "relationship": "related formula / satipaṭṭhāna",
+          "status": "reviewed",
+          "evidence": "IP-172 / AN5 owner discernment review 81bf2481cacaf27ea6597deb69e10cdee0b98786",
+          "scope": "SAT-52-D01 complete context and owner original recheck §§3–10: arises/disappears, internal/external/both and five modes."
+        },
+        {
+          "id": "sa536",
+          "relationship": "resembling SN52.1",
+          "status": "reviewed",
+          "evidence": "IP-172 direct primary",
+          "scope": "New direct original pinned sc-data html_text/lzh/sutta/sa/sa501-600/sa536.html T II139b26–c10; three explicit perception modes (厭離想、不厭離想、俱捨想) with mindfulness and clear knowledge across four fields internal/external/both; no explicit five-mode mixed-object clauses, no explicit arising/passing clause in this received discourse."
+        },
+        {
+          "id": "mn152",
+          "relationship": "related formula / full relation with SĀ282 and SHT",
+          "status": "reviewed",
+          "evidence": "IP-172 / AN5 owner discernment review 81bf2481cacaf27ea6597deb69e10cdee0b98786",
+          "scope": "Received original read and owner §§2–4,11–18 compared; sensory avoidance rejected, five modes in developed faculties; middle senses abbreviated."
+        },
+        {
+          "id": "sa282",
+          "relationship": "full MN152 / formula",
+          "status": "bounded",
+          "evidence": "IP-172 / AN5 owner discernment review 81bf2481cacaf27ea6597deb69e10cdee0b98786",
+          "scope": "T II78a29–79a08, owner checked selected comparison: five responses T II78b09–17, six-faculty cessation 78b22–79a08."
+        },
+        {
+          "id": "sht-sutta70",
+          "relationship": "full indexed relation; surviving fragment",
+          "status": "bounded",
+          "evidence": "IP-172 / jhāna owner print review 9257a81aaa663df3a7d138835e0b4f58c06b6c8c",
+          "scope": "SHT VI1226 fr22Vc–24V, pp33–34 scans51–52, identification p19 scan37, directly visually reviewed by jhāna owner. Damaged introductory not hearing, equanimity, similes, empty dwellings; no secure jhāyatha verb or numbered attainment, no complete five modes securely preserved; fr22Va–b SĀ281, fr24R–25 SĀ304/MN148 excluded from this witness."
+        },
+        {
+          "id": "dn28",
+          "relationship": "related formula only",
+          "status": "bounded",
+          "evidence": "IP-172 / AN5 owner discernment review 81bf2481cacaf27ea6597deb69e10cdee0b98786",
+          "scope": "§18.9–15 noble iddhi, five analogous abilities; reversed ordering, contrasted with ordinary magical feats."
+        },
+        {
+          "id": "da18",
+          "relationship": "related formula only",
+          "status": "bounded",
+          "evidence": "IP-172 / AN5 owner discernment review 81bf2481cacaf27ea6597deb69e10cdee0b98786",
+          "scope": "T I78c05–12 three noble powers, no exact fivefold list."
+        },
+        {
+          "id": "t18",
+          "relationship": "related formula only",
+          "status": "bounded",
+          "evidence": "IP-172 / AN5 owner discernment review 81bf2481cacaf27ea6597deb69e10cdee0b98786",
+          "scope": "T I256b21–26 shorter related form, not exact fivefold list."
+        },
+        {
+          "id": "ps3.2#19.1",
+          "relationship": "later mention row6785",
+          "status": "excluded",
+          "evidence": "IP-172 frozen relation row",
+          "scope": "Index mention only; not read as independent EBT witness; no doctrinal evidence."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "an5.121",
+        "an5.122"
+      ],
+      "notes": "Frozen row6169 sectional AN5.121#3.1/AN9.16#1.1; AN9.16 disposition in next group; additional contextual owner relations, not additional direct illness counterparts. Preserve different framing and perception of all formations vs generic impermanence; not clinical advice or efficacy claim.",
+      "endpoints": [
+        {
+          "id": "an5.121",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-172 / AN5 owner illness and perceptions reviews",
+          "scope": "Complete Pāli owner; seriously weakened monk, five contemplations of body, food, world, all formations, death."
+        },
+        {
+          "id": "an5.122",
+          "relationship": "related context",
+          "status": "reviewed",
+          "evidence": "IP-172 / AN5 owner illness and perceptions reviews",
+          "scope": "Complete Pāli owner; established inward mindfulness with wisdom seeing arising/passing replaces death; monk or nun; final knowledge or non-return."
+        },
+        {
+          "id": "an5.69",
+          "relationship": "same five formulations contextual",
+          "status": "reviewed",
+          "evidence": "IP-172 / AN5 owner illness and perceptions reviews",
+          "scope": "Disenchantment to nibbāna; prior AN owner full received read."
+        },
+        {
+          "id": "an5.70",
+          "relationship": "same five formulations contextual",
+          "status": "reviewed",
+          "evidence": "IP-172 / AN5 owner illness and perceptions reviews",
+          "scope": "Ending influxes; prior AN owner full received read."
+        },
+        {
+          "id": "an5.71",
+          "relationship": "same five formulations contextual",
+          "status": "reviewed",
+          "evidence": "IP-172 / AN5 owner illness and perceptions reviews",
+          "scope": "Liberation of mind and wisdom; prior AN owner full received read."
+        },
+        {
+          "id": "an4.163",
+          "relationship": "counterevidence / contextual",
+          "status": "reviewed",
+          "evidence": "IP-172 / AN5 owner illness and perceptions reviews",
+          "scope": "Owner §§2–5 difficult five contemplations vs pleasant four jhānas; shared powers/faculties, strength conditions outcome."
+        },
+        {
+          "id": "an4.169",
+          "relationship": "counterevidence / contextual",
+          "status": "reviewed",
+          "evidence": "IP-172 / AN5 owner illness and perceptions reviews",
+          "scope": "Owner §§2–5 related difficult/pleasant distinction; no inference contemplation excludes jhāna."
+        },
+        {
+          "id": "da9",
+          "relationship": "contextual formula",
+          "status": "bounded",
+          "evidence": "IP-172 / AN5 owner illness and perceptions reviews",
+          "scope": "T I51b25–27 five corresponding perceptions in changed order, no illness context."
+        },
+        {
+          "id": "sn55.3",
+          "relationship": "contextual illness",
+          "status": "reviewed",
+          "evidence": "IP-172 / AN5 owner illness and perceptions reviews",
+          "scope": "Owner §§3–5 seriously ill Dīghāvu already four stream-entry factors; six perceptions and non-return."
+        },
+        {
+          "id": "sa1034",
+          "relationship": "full SN55.3 / contextual illness",
+          "status": "reviewed",
+          "evidence": "IP-172 / AN5 owner illness and perceptions reviews",
+          "scope": "Owner T II270a18–b16 six perceptions differ (food, world, death), familial relationship child/grandfather instead of son/father."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "an9.16",
+        "an10.56",
+        "an5.61",
+        "an7.48"
+      ],
+      "notes": "Frozen rows199/491/539/603 and sectional row6169 with AN5.121. Direct recheck four Pāli; EĀ owner primary review reused. No historical direction of serial expansion or invariant order inferred. Related AN5.303–1152 already IP-163; AN10.60/D38 IP-171.",
+      "endpoints": [
+        {
+          "id": "an5.61",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "evidence": "IP-172 direct pinned Bilara f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+          "scope": "Direct received five: unattractiveness, death, danger, food, world."
+        },
+        {
+          "id": "an7.48",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "evidence": "IP-172 direct pinned Bilara f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+          "scope": "Direct seven: four shared first group without danger, then impermanence, dukkha in impermanence, not-self in dukkha."
+        },
+        {
+          "id": "an9.16",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-172 direct pinned Bilara f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+          "scope": "Direct nine: seven list plus abandonment and dispassion; no illness setting."
+        },
+        {
+          "id": "an10.56",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "evidence": "IP-172 direct pinned Bilara f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+          "scope": "Direct ten: nine list plus cessation; same purpose deathless."
+        },
+        {
+          "id": "ea46.9",
+          "relationship": "full AN10.56; resembling other lists",
+          "status": "reviewed",
+          "evidence": "IP-172 / AN5 owner illness and perceptions reviews",
+          "scope": "Owner T II780a17–28 full received passage; ten perceptions differ incl bones, discoloration, swelling, undigested food, blood, being eaten, 有常無常想, greed for food, death, non-delight in world; latter paramount. Preserve compound without normalization."
+        }
+      ]
     }
   ],
   "counts": {
-    "families": 66,
+    "families": 69,
     "endpoint_dispositions_including_seed_groups_aliases_and_exclusions": {
-      "reviewed": 320,
-      "bounded": 372,
+      "reviewed": 338,
+      "bounded": 378,
       "unavailable": 42,
-      "excluded": 59,
+      "excluded": 60,
       "pending": 0
     }
   },
@@ -6284,6 +6489,7 @@
     "IP-168: three aggregate families, frozen rows1072–1074/1727/1767–1768/1799/2383, 25 new dispositions (20 reviewed,3 bounded,2 unavailable). CO10 direct originals reused; D4094 Up9.001 electronic focal reread. SHT IV30a and Kha ii9a excerpts bounded, H150/69 and Zhang1996 original access gaps. Preserve Up9.001 not-self, temporal response variants, repeated form and no silent emendation. No independent manuscript collation. 55 families/689 dispositions; Tripāṭhī exact constituent review and live/visual QA remain open.",
     "IP-169: four new groups and one existing-family Gāndhārī witness; 19 added dispositions (15 reviewed,4 bounded), 59 families/708 entries. Frozen rows1572/1728/2105/5892/6329 and earlier SN22.101 rows553/1720/6787. Reader-link reconciliation detects remaining contextual source IDs; not all are missing reviews, reconcile by documented owner and exact relation scope. Tripāṭhī originals still await working executor; publication and visual QA open.",
     "IP-170: five added groups and one existing-family contextual MA222; 59 dispositions, mainly exact prior owner/direct review reuse. SN43.1–44/SĀ890; SN46.54/57–76/SĀ741–747 (avoid duplicate SN46.68/SĀ742); SN47.46/SĀ637 and sectional/later relations; SN47.13–14/SĀ638–639/EĀ26.9; SN22.43/SĀ36 direct originals reread. 64 groups/767 entries. No new physical collation, four Tripāṭhī exact transcriptions and final render/live QA open.",
-    "IP-171: shared shore verses owner review + direct SĀ771; AN10.60/D38 exact received owner review, contextual SN45.155/SN48.54/SN45.140 reconciled. 66 families/793 dispositions. No new physical collation; Q754 printed edition uncollated. Remaining reader-link reconciliation (flexible perception and illness next), Tripāṭhī exact constituent transcriptions and final render/live QA open."
+    "IP-171: shared shore verses owner review + direct SĀ771; AN10.60/D38 exact received owner review, contextual SN45.155/SN48.54/SN45.140 reconciled. 66 families/793 dispositions. No new physical collation; Q754 printed edition uncollated. Remaining reader-link reconciliation (flexible perception and illness next), Tripāṭhī exact constituent transcriptions and final render/live QA open.",
+    "IP-172: flexible perception, illness and serial perception lists (three groups); SĀ536 original directly read, SHT VI1226 fr22Vc–24V exact prior jhāna print witness reused, four Pāli short units directly rechecked. 69 families/818 dispositions; no new physical collation; next reader-link reconciliation, Tripāṭhī exact constituent transcriptions and final render/live QA open."
   ]
 }
