@@ -333,3 +333,6 @@ IP-153: SHT I427 is monastic non-decline, not bojjhaṅga; SHT431 overlaps embed
 
 
 - IP-155 / #90: SHT III1002 p261 probable MPS10.8–14 preserves damaged motivation/contemplation expressions, full sequences in comparative notes only; no identity edge. SHT III967b p227 belongs to CPS27d.6–e.4, not MPS; traces of arising/decay and self-attribution, full rūpa formula in comparative note only. SHT1001 contextual nourishment/hindrances fragment and SHT IX2509 contextual grounds of liberation separately bounded, discourse identities not established. SHT IX2491 cart episode and 2508 nimitta traces not named attainment formulas. No new graph equation or temporal ordering.
+
+
+- IP-156 / #90: SN12.68:1–14 and SĀ351 T II98c01–99a05 (pinned EBS owner and direct original reread) distinguish personal conditional knowledge and knowledge that cessation of becoming is nibbāna from arahantship; well simile. Do not equate seeing with final liberation, assign unnamed fruit or derive a universal chronology. SHT VI1512 MPS34.125–135 traces chanda in royal appeal to value life, distinct from motivational vocabulary of right effort; no graph identity. SHT I680a NidSa30 catalogue only, exact text unavailable.

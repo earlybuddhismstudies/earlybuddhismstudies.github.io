@@ -222,3 +222,6 @@ IP-153: SHT I427 is monastic non-decline, not bojjhaṅga; SHT431 overlaps embed
 
 
 - Cross-study IP-155 (#90): SHT III1002 p261 tentatively MPS10.8–14; Vz (ccha)ndaṃ janaya and R1–4 damaged contemplation wording. Editor compares MPS10.10/10.14/14.25, including abandoning arisen unwholesome states and removal of covetousness/distress; full phrases supplied in apparatus. Supports bounded adjacency of effort and contemplation, not full formula or dependent-arising identity. SHT III1001 distinct nourishment/hindrances fragment, unresolved discourse; SHT IX2508 pp223–224 preserves only nimitta traces, not complete signless concentration expression. SHT III967b is CPS (not MPS), damaged arising/decay and self-attribution traces; entire rūpa formula only comparative note.
+
+
+- Cross-study IP-156 (#90): SN12.68:1–14 and SĀ351 T II98c01–99a05 directly reread from owner pins. Personal knowledge of conditional arising and cessation is distinct from merely believing but also does not necessarily mean ending all taints. Well simile: knowing/seeing water without touching it. No specified noble fruit or attainment, no claim of a satipaṭṭhāna formula here. Chinese shorter intermediate chain; SHT I680a NidSa30 exact textual access remains unavailable. SHT VI1512 motivational language differs from right effort context; retain object/function distinctions.
