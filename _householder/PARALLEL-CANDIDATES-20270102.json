@@ -15,22 +15,22 @@
     "already_inherited": 253,
     "new_unresolved_relations": 1390,
     "audit_status_counts": {
-      "candidate-pending-connected-locus-review": 590,
-      "inherited-record-not-independently-reaudited": 176,
-      "chapter-02-reused-documented-ebs-review": 40,
-      "chapter-02-direct-connected-passages-reviewed": 60,
+      "candidate-pending-connected-locus-review": 569,
+      "inherited-record-not-independently-reaudited": 165,
+      "chapter-02-direct-connected-passages-reviewed": 66,
+      "chapter-02-reused-documented-ebs-review": 44,
       "chapter-01-reused-documented-ebs-review": 24,
       "chapter-20-connected-passages-reviewed": 21,
       "chapter-01-direct-connected-passages-reviewed": 8,
       "chapter-01-bounded-original-and-inherited-edition-comparison": 8,
-      "chapter-02-partial-direct-witness-family-review": 2,
-      "chapter-02-bounded-original-and-inherited-edition-comparison": 2,
+      "chapter-02-bounded-original-and-inherited-edition-comparison": 4,
       "out-of-scope-other-locus-of-Ne37-quotation-carrier": 696,
       "chapter-19-connected-passages-reviewed": 4,
       "chapter-20-reused-printed-edition-review": 2,
+      "chapter-02-later-carrier-not-primary-evidence": 10,
       "chapter-01-open-original-not-retrieved": 1,
-      "chapter-02-open-other-locus-bibliographically-located": 6,
-      "chapter-02-later-carrier-not-primary-evidence": 2,
+      "chapter-02-other-locus-not-directly-reviewed": 6,
+      "chapter-02-open-other-locus-bibliographically-located": 14,
       "chapter-02-other-locus-directly-reviewed": 1
     },
     "bounded_candidates": 947,
@@ -107,7 +107,9 @@
         "mn41#11.1"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "Direct original Pāli, Bilara f77b67d6433076bbde3649d0a7c733ca8ed5b49c. AN10.176 §§5.1–3 lists negative bodily, verbal and mental impurity (MN41 §7.1); the actual positive counterpart of MN41 §11.1 is AN10.176 §§24.1–3. Catalogue anchor mismatch explicitly retained."
     },
     {
       "relation": [
@@ -116,7 +118,9 @@
         "mn41#7.1"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "Direct original Pāli, Bilara f77b67d6433076bbde3649d0a7c733ca8ed5b49c. AN10.176 §§5.1–3 and MN41 §7.1: same three bodily, four verbal, three mental faults."
     },
     {
       "relation": [
@@ -144,7 +148,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -487,7 +493,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -523,7 +531,9 @@
         "mn41#9.1"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "Direct original Pāli, Bilara f77b67d6433076bbde3649d0a7c733ca8ed5b49c. AN3.28 §1.5 and MN41 §9.2 share witness false-speech formula; not the other three speech faults."
     },
     {
       "relation": [
@@ -542,7 +552,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "EBS Uposatha study and SHT 1161 review (SHT V pp.158–160, V1–4/R1–4): AN 3.37–38 and guardian kings/Śakra themes; SHT 1161 is partial guardian-kings teaching, not lifespan evidence. EĀ 24.6 directly reread here."
     },
     {
       "relation": [
@@ -588,7 +600,9 @@
       ],
       "prior_review_inherited": true,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "AN 3.70 §§28–30; AN 8.42–43 §§3–5; MĀ 202 T I 772b13–c23; T87 911c18–912a07; T88 912c22–913a11; T89 913b20–27. Shared observance and contrast with earthly sovereignty, numeric lifespans absent in T88–89; catalogue labels not proof of full equivalence."
     },
     {
       "relation": [
@@ -598,7 +612,9 @@
       ],
       "prior_review_inherited": true,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "SĀ 861–863 T II 219b04–27: cosmological higher-heaven lifespans and ordinary/noble disciple distinction, not observance. The numerical lifespans are not in EĀ 24.6, T88 or T89."
     },
     {
       "relation": [
@@ -608,7 +624,9 @@
       ],
       "prior_review_inherited": true,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "AN 3.70 §§28–30; AN 8.42–43 §§3–5; MĀ 202 T I 772b13–c23; T87 911c18–912a07; T88 912c22–913a11; T89 913b20–27. Shared observance and contrast with earthly sovereignty, numeric lifespans absent in T88–89; catalogue labels not proof of full equivalence."
     },
     {
       "relation": [
@@ -617,7 +635,9 @@
         "an8.42#10.1-#15.1"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "Direct original Pāli, Bilara f77b67d6433076bbde3649d0a7c733ca8ed5b49c. AN3.70 §§35–40 and AN8.42 §§10–15 share verses on eight-factor observance, worldly riches contrasted with heavenly outcome, minor compound spacing difference."
     },
     {
       "relation": [
@@ -738,7 +758,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "AN4.193#2.1 / MN56#8.1: same allegation of magic conversion, outside gradual discourse; no evidence for chapter's sermon."
     },
     {
       "relation": [
@@ -766,7 +788,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -1264,7 +1288,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -1427,7 +1453,9 @@
       ],
       "prior_review_inherited": true,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "AN 3.70 §§28–30; AN 8.42–43 §§3–5; MĀ 202 T I 772b13–c23; T87 911c18–912a07; T88 912c22–913a11; T89 913b20–27. Shared observance and contrast with earthly sovereignty, numeric lifespans absent in T88–89; catalogue labels not proof of full equivalence."
     },
     {
       "relation": [
@@ -1437,7 +1465,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "AN 3.70 §§28–30; AN 8.42–43 §§3–5; MĀ 202 T I 772b13–c23; T87 911c18–912a07; T88 912c22–913a11; T89 913b20–27. Shared observance and contrast with earthly sovereignty, numeric lifespans absent in T88–89; catalogue labels not proof of full equivalence."
     },
     {
       "relation": [
@@ -1447,7 +1477,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "AN 3.70 §§28–30; AN 8.42–43 §§3–5; MĀ 202 T I 772b13–c23; T87 911c18–912a07; T88 912c22–913a11; T89 913b20–27. Shared observance and contrast with earthly sovereignty, numeric lifespans absent in T88–89; catalogue labels not proof of full equivalence."
     },
     {
       "relation": [
@@ -1457,7 +1489,9 @@
       ],
       "prior_review_inherited": true,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "AN 3.70 §§28–30; AN 8.42–43 §§3–5; MĀ 202 T I 772b13–c23; T87 911c18–912a07; T88 912c22–913a11; T89 913b20–27. Shared observance and contrast with earthly sovereignty, numeric lifespans absent in T88–89; catalogue labels not proof of full equivalence."
     },
     {
       "relation": [
@@ -1467,7 +1501,9 @@
       ],
       "prior_review_inherited": true,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "AN 3.70 §§28–30; AN 8.42–43 §§3–5; MĀ 202 T I 772b13–c23; T87 911c18–912a07; T88 912c22–913a11; T89 913b20–27. Shared observance and contrast with earthly sovereignty, numeric lifespans absent in T88–89; catalogue labels not proof of full equivalence."
     },
     {
       "relation": [
@@ -2133,7 +2169,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -2878,7 +2916,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -2933,7 +2973,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "EĀ 24.6 guardian kings days, SĀ 1117 T II 295c11–296a23 and SĀ² 46 389a11–b07 carry guardian kings and corrected Śakra verse. Related narrative unit, not a lifespan counterpart."
     },
     {
       "relation": [
@@ -2943,7 +2985,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "EĀ 24.6 guardian kings days, SĀ 1117 T II 295c11–296a23 and SĀ² 46 389a11–b07 carry guardian kings and corrected Śakra verse. Related narrative unit, not a lifespan counterpart."
     },
     {
       "relation": [
@@ -2953,7 +2997,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "EBS Uposatha study and SHT 1161 review (SHT V pp.158–160, V1–4/R1–4): AN 3.37–38 and guardian kings/Śakra themes; SHT 1161 is partial guardian-kings teaching, not lifespan evidence. EĀ 24.6 directly reread here."
     },
     {
       "relation": [
@@ -3008,7 +3054,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -3234,7 +3282,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "MN56 §18 and MĀ133 T I 630b28–c10: gradual discourse, cloth simile, four truths, Pāli Dhamma eye arising/cessation, Chinese explicit seeing four truths. No attainment attributed to fictional learner."
     },
     {
       "relation": [
@@ -3243,9 +3293,9 @@
         "sht-sutta17"
       ],
       "prior_review_inherited": false,
-      "audit_status": "chapter-02-partial-direct-witness-family-review",
-      "chapter_02_note": "Printed SHT III 804/872/1007, VI 1291/1302/1522, VIII 1802/1913, IX 2047/2932 directly checked alongside IV 412 fr17–21; opening debate, later visit/similes/praise, not gradual sermon. III804 and IX2047 preserve negative action wording, confirming MĀ133 against Pāli affirmative performance. III804, VI1291 and VIII1802 are plausibly one manuscript (VIII p3 n1); not independent votes. X4193 remains unlocated here; SF72 independently checked.",
-      "chapter_02_status": "chapter-02-partial-direct-witness-family-review"
+      "audit_status": "chapter-02-bounded-original-and-inherited-edition-comparison",
+      "chapter_02_note": "Printed SHT III 804/872/1007, VI 1291/1302/1522, VIII 1802/1913, IX 2047/2932 directly checked alongside IV 412 fr17–21; opening debate, later visit/similes/praise, not gradual sermon. III804 and IX2047 preserve negative action wording, confirming MĀ133 against Pāli affirmative performance. III804, VI1291 and VIII1802 are plausibly one manuscript (VIII p3 n1); not independent votes. SHT X4193 pp.308–309 now directly read: earlier seer-power/Nāḍakanthā debate; same manuscript as VIII1913 (p.309 n.1). All twelve catalogued SHT components directly checked in print; SF72 independently checked, SF97 readings cited in apparatus only. No manuscript-photo or independent SF97 edition collation.",
+      "chapter_02_status": "chapter-02-bounded-original-and-inherited-edition-comparison"
     },
     {
       "relation": [
@@ -3375,7 +3425,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "SĀ 861–863 T II 219b04–27: cosmological higher-heaven lifespans and ordinary/noble disciple distinction, not observance. The numerical lifespans are not in EĀ 24.6, T88 or T89."
     },
     {
       "relation": [
@@ -3385,7 +3437,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "AN 3.70 §§28–30; AN 8.42–43 §§3–5; MĀ 202 T I 772b13–c23; T87 911c18–912a07; T88 912c22–913a11; T89 913b20–27. Shared observance and contrast with earthly sovereignty, numeric lifespans absent in T88–89; catalogue labels not proof of full equivalence."
     },
     {
       "relation": [
@@ -3502,7 +3556,9 @@
         "mn41#9.1"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "Direct original Pāli, Bilara f77b67d6433076bbde3649d0a7c733ca8ed5b49c. MN114 §§6.6–15 compares all four kinds of unwholesome/wholesome speech and increase/decrease of unskillful/skillful qualities; MN41 §9 gives negative conduct."
     },
     {
       "relation": [
@@ -3512,7 +3568,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-bounded-original-and-inherited-edition-comparison",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-bounded-original-and-inherited-edition-comparison",
+      "chapter_02_note": "SHT IV cat.32 fragments 41–57 pp.137–142 (intro pp.134–136), direct printed transcription; specifically fr.43–54 pp.137–141 (MN I73–76). Partial preta/human/deva in fr.43 R2–4, animal in fr.45 V?3, preta in fr.48 Ba, divine in fr.51 B5–6; fr.46/49/50 and 52–54 uncertain in different respects. No intact fivefold list or asura absence; no manuscript photo review. T757/MN12 actual text examined; other SHT sutta36 components open."
     },
     {
       "relation": [
@@ -3522,7 +3580,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "MN12 §§35–42, T757 T XVII 594b04–595c28, EĀ50.6 T II 811b02–13,812a22–b07: five gati vs six with asuras; liberation here and now distinct from rebirth. EĀ50.6 reread in original."
     },
     {
       "relation": [
@@ -3532,7 +3592,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -3542,7 +3604,9 @@
       ],
       "prior_review_inherited": true,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -3552,7 +3616,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -3796,7 +3862,9 @@
       ],
       "prior_review_inherited": true,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "MN41/42 §§5–14; SĀ1042 T II 272c19–273a27 abbreviates first/last item of ten courses, links conduct with rebirth and aspirations; SĀ1043 273a29–b09 explicitly refers back and situates visiting brahmins. No fixed result from one act."
     },
     {
       "relation": [
@@ -3806,7 +3874,9 @@
       ],
       "prior_review_inherited": true,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "MN41/42 §§5–14; SĀ1042 T II 272c19–273a27 abbreviates first/last item of ten courses, links conduct with rebirth and aspirations; SĀ1043 273a29–b09 explicitly refers back and situates visiting brahmins. No fixed result from one act."
     },
     {
       "relation": [
@@ -3816,7 +3886,9 @@
       ],
       "prior_review_inherited": true,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "MN41/42 §§5–14; SĀ1042 T II 272c19–273a27 abbreviates first/last item of ten courses, links conduct with rebirth and aspirations; SĀ1043 273a29–b09 explicitly refers back and situates visiting brahmins. No fixed result from one act."
     },
     {
       "relation": [
@@ -3825,7 +3897,9 @@
         "mn41#7.1"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "Direct original Pāli, Bilara f77b67d6433076bbde3649d0a7c733ca8ed5b49c. Opposing summaries of positive and negative conduct within one discourse, not independent witnesses."
     },
     {
       "relation": [
@@ -3835,7 +3909,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "MN41/42 §§5–14; SĀ1042 T II 272c19–273a27 abbreviates first/last item of ten courses, links conduct with rebirth and aspirations; SĀ1043 273a29–b09 explicitly refers back and situates visiting brahmins. No fixed result from one act."
     },
     {
       "relation": [
@@ -3845,7 +3921,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "MN41/42 §§5–14; SĀ1042 T II 272c19–273a27 abbreviates first/last item of ten courses, links conduct with rebirth and aspirations; SĀ1043 273a29–b09 explicitly refers back and situates visiting brahmins. No fixed result from one act."
     },
     {
       "relation": [
@@ -3953,9 +4031,9 @@
         "sht-sutta17"
       ],
       "prior_review_inherited": false,
-      "audit_status": "chapter-02-partial-direct-witness-family-review",
-      "chapter_02_note": "Printed SHT III 804/872/1007, VI 1291/1302/1522, VIII 1802/1913, IX 2047/2932 directly checked alongside IV 412 fr17–21; opening debate, later visit/similes/praise, not gradual sermon. III804 and IX2047 preserve negative action wording, confirming MĀ133 against Pāli affirmative performance. III804, VI1291 and VIII1802 are plausibly one manuscript (VIII p3 n1); not independent votes. X4193 remains unlocated here; SF72 independently checked.",
-      "chapter_02_status": "chapter-02-partial-direct-witness-family-review"
+      "audit_status": "chapter-02-bounded-original-and-inherited-edition-comparison",
+      "chapter_02_note": "Printed SHT III 804/872/1007, VI 1291/1302/1522, VIII 1802/1913, IX 2047/2932 directly checked alongside IV 412 fr17–21; opening debate, later visit/similes/praise, not gradual sermon. III804 and IX2047 preserve negative action wording, confirming MĀ133 against Pāli affirmative performance. III804, VI1291 and VIII1802 are plausibly one manuscript (VIII p3 n1); not independent votes. SHT X4193 pp.308–309 now directly read: earlier seer-power/Nāḍakanthā debate; same manuscript as VIII1913 (p.309 n.1). All twelve catalogued SHT components directly checked in print; SF72 independently checked, SF97 readings cited in apparatus only. No manuscript-photo or independent SF97 edition collation.",
+      "chapter_02_status": "chapter-02-bounded-original-and-inherited-edition-comparison"
     },
     {
       "relation": [
@@ -4513,7 +4591,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "MN41/42 §§5–14; SĀ1042 T II 272c19–273a27 abbreviates first/last item of ten courses, links conduct with rebirth and aspirations; SĀ1043 273a29–b09 explicitly refers back and situates visiting brahmins. No fixed result from one act."
     },
     {
       "relation": [
@@ -4659,7 +4739,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "SĀ 861–863 T II 219b04–27: cosmological higher-heaven lifespans and ordinary/noble disciple distinction, not observance. The numerical lifespans are not in EĀ 24.6, T88 or T89."
     },
     {
       "relation": [
@@ -4741,7 +4823,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-bounded-original-and-inherited-edition-comparison",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-bounded-original-and-inherited-edition-comparison",
+      "chapter_02_note": "SHT IV cat.32 fragments 41–57 pp.137–142 (intro pp.134–136), direct printed transcription; specifically fr.43–54 pp.137–141 (MN I73–76). Partial preta/human/deva in fr.43 R2–4, animal in fr.45 V?3, preta in fr.48 Ba, divine in fr.51 B5–6; fr.46/49/50 and 52–54 uncertain in different respects. No intact fivefold list or asura absence; no manuscript photo review. T757/MN12 actual text examined; other SHT sutta36 components open."
     },
     {
       "relation": [
@@ -4862,7 +4946,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "AN 3.70 §§28–30; AN 8.42–43 §§3–5; MĀ 202 T I 772b13–c23; T87 911c18–912a07; T88 912c22–913a11; T89 913b20–27. Shared observance and contrast with earthly sovereignty, numeric lifespans absent in T88–89; catalogue labels not proof of full equivalence."
     },
     {
       "relation": [
@@ -5145,7 +5231,9 @@
         "vb18#181.1"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-02-later-carrier-not-primary-evidence",
+      "chapter_02_status": "chapter-02-later-carrier-not-primary-evidence",
+      "chapter_02_note": "Direct original Pāli, Bilara f77b67d6433076bbde3649d0a7c733ca8ed5b49c. AN3.70 §§29.1–4 and Vb18 §§181.1–7 share 50 human years per Four Kings day/night and lifespan 500 divine years; Vb adds nine million human years. Vb is a later Abhidhamma carrier, not independent early teaching."
     },
     {
       "relation": [
@@ -5457,7 +5545,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -5525,7 +5615,9 @@
         "mn41#9.1"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-02-later-carrier-not-primary-evidence",
+      "chapter_02_status": "chapter-02-later-carrier-not-primary-evidence",
+      "chapter_02_note": "Direct original Pāli, Bilara f77b67d6433076bbde3649d0a7c733ca8ed5b49c. Cnd22 §§7.1–12 shares the MN41 §9.2 witness formula in later exegetical context."
     },
     {
       "relation": [
@@ -6926,7 +7018,9 @@
         "mn12#35.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-later-carrier-not-primary-evidence",
+      "chapter_02_status": "chapter-02-later-carrier-not-primary-evidence",
+      "chapter_02_note": "Catalogue anchor only; later carrier not used to establish early passage; original linked segment not retrieved; explicitly not reviewed."
     },
     {
       "relation": [
@@ -7057,7 +7151,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -7077,7 +7173,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -7086,7 +7184,9 @@
         "pp2.4#110.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-later-carrier-not-primary-evidence",
+      "chapter_02_status": "chapter-02-later-carrier-not-primary-evidence",
+      "chapter_02_note": "Catalogue anchor only; later carrier not used to establish early passage; original linked segment not retrieved; explicitly not reviewed."
     },
     {
       "relation": [
@@ -7096,7 +7196,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -7105,7 +7207,9 @@
         "vb16#171.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-later-carrier-not-primary-evidence",
+      "chapter_02_status": "chapter-02-later-carrier-not-primary-evidence",
+      "chapter_02_note": "Catalogue anchor only; later carrier not used to establish early passage; original linked segment not retrieved; explicitly not reviewed."
     },
     {
       "relation": [
@@ -7258,7 +7362,9 @@
         "mnd14#202.1"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-02-later-carrier-not-primary-evidence",
+      "chapter_02_status": "chapter-02-later-carrier-not-primary-evidence",
+      "chapter_02_note": "Direct original Pāli, Bilara f77b67d6433076bbde3649d0a7c733ca8ed5b49c. Mnd14 §§202.1–18 includes abbreviated witness formula and extended before/during/after intention; later exegetical context."
     },
     {
       "relation": [
@@ -7267,7 +7373,9 @@
         "mnd7#48.1"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-02-later-carrier-not-primary-evidence",
+      "chapter_02_status": "chapter-02-later-carrier-not-primary-evidence",
+      "chapter_02_note": "Direct original Pāli, Bilara f77b67d6433076bbde3649d0a7c733ca8ed5b49c. Mnd7 §§48.1–10 contains abbreviated witness formula and intention exposition; later exegetical context."
     },
     {
       "relation": [
@@ -7276,7 +7384,9 @@
         "pp2.3#15.1"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-02-later-carrier-not-primary-evidence",
+      "chapter_02_status": "chapter-02-later-carrier-not-primary-evidence",
+      "chapter_02_note": "Direct original Pāli, Bilara f77b67d6433076bbde3649d0a7c733ca8ed5b49c. Pp2.3 §§15.1–9 shares witness false-speech formula in Abhidhamma dung-speaking typology; no independent EBT support."
     },
     {
       "relation": [
@@ -12883,7 +12993,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -12893,7 +13005,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -12903,7 +13017,9 @@
       ],
       "prior_review_inherited": true,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "AN2.6 contrasts contemplation of gratification in fettering things with dispassion letting go of roots; related moral-causal theme, not same ten-course exposition."
     },
     {
       "relation": [
@@ -12913,7 +13029,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "AN2.6 contrasts contemplation of gratification in fettering things with dispassion letting go of roots; related moral-causal theme, not same ten-course exposition."
     },
     {
       "relation": [
@@ -12923,7 +13041,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "AN2.6 contrasts contemplation of gratification in fettering things with dispassion letting go of roots; related moral-causal theme, not same ten-course exposition."
     },
     {
       "relation": [
@@ -12933,7 +13053,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "AN2.6 contrasts contemplation of gratification in fettering things with dispassion letting go of roots; related moral-causal theme, not same ten-course exposition."
     },
     {
       "relation": [
@@ -12961,7 +13083,9 @@
       ],
       "prior_review_inherited": true,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "AN 3.70 §§28–30; AN 8.42–43 §§3–5; MĀ 202 T I 772b13–c23; T87 911c18–912a07; T88 912c22–913a11; T89 913b20–27. Shared observance and contrast with earthly sovereignty, numeric lifespans absent in T88–89; catalogue labels not proof of full equivalence."
     },
     {
       "relation": [
@@ -12971,7 +13095,9 @@
       ],
       "prior_review_inherited": true,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "AN 3.70 §§28–30; AN 8.42–43 §§3–5; MĀ 202 T I 772b13–c23; T87 911c18–912a07; T88 912c22–913a11; T89 913b20–27. Shared observance and contrast with earthly sovereignty, numeric lifespans absent in T88–89; catalogue labels not proof of full equivalence."
     },
     {
       "relation": [
@@ -12981,7 +13107,9 @@
       ],
       "prior_review_inherited": true,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "EĀ 24.6 T II 625c09–626a24: observance, aspirations, heavenly comparison without numerical lifespan; includes aspirations not to be born in certain lofty worlds and three-vehicle formulations."
     },
     {
       "relation": [
@@ -12991,7 +13119,9 @@
       ],
       "prior_review_inherited": true,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "AN 3.70 §§28–30; AN 8.42–43 §§3–5; MĀ 202 T I 772b13–c23; T87 911c18–912a07; T88 912c22–913a11; T89 913b20–27. Shared observance and contrast with earthly sovereignty, numeric lifespans absent in T88–89; catalogue labels not proof of full equivalence."
     },
     {
       "relation": [
@@ -13001,7 +13131,9 @@
       ],
       "prior_review_inherited": true,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "AN 3.70 §§28–30; AN 8.42–43 §§3–5; MĀ 202 T I 772b13–c23; T87 911c18–912a07; T88 912c22–913a11; T89 913b20–27. Shared observance and contrast with earthly sovereignty, numeric lifespans absent in T88–89; catalogue labels not proof of full equivalence."
     },
     {
       "relation": [
@@ -13038,7 +13170,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -13048,7 +13182,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -13175,7 +13311,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "AN 3.70 §§28–30; AN 8.42–43 §§3–5; MĀ 202 T I 772b13–c23; T87 911c18–912a07; T88 912c22–913a11; T89 913b20–27. Shared observance and contrast with earthly sovereignty, numeric lifespans absent in T88–89; catalogue labels not proof of full equivalence."
     },
     {
       "relation": [
@@ -13185,7 +13323,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "SĀ 861–863 T II 219b04–27: cosmological higher-heaven lifespans and ordinary/noble disciple distinction, not observance. The numerical lifespans are not in EĀ 24.6, T88 or T89."
     },
     {
       "relation": [
@@ -13195,7 +13335,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "AN 3.70 §§28–30; AN 8.42–43 §§3–5; MĀ 202 T I 772b13–c23; T87 911c18–912a07; T88 912c22–913a11; T89 913b20–27. Shared observance and contrast with earthly sovereignty, numeric lifespans absent in T88–89; catalogue labels not proof of full equivalence."
     },
     {
       "relation": [
@@ -13205,7 +13347,9 @@
       ],
       "prior_review_inherited": true,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "AN 3.70 §§28–30; AN 8.42–43 §§3–5; MĀ 202 T I 772b13–c23; T87 911c18–912a07; T88 912c22–913a11; T89 913b20–27. Shared observance and contrast with earthly sovereignty, numeric lifespans absent in T88–89; catalogue labels not proof of full equivalence."
     },
     {
       "relation": [
@@ -13215,7 +13359,9 @@
       ],
       "prior_review_inherited": true,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "SĀ 861–863 T II 219b04–27: cosmological higher-heaven lifespans and ordinary/noble disciple distinction, not observance. The numerical lifespans are not in EĀ 24.6, T88 or T89."
     },
     {
       "relation": [
@@ -13225,7 +13371,9 @@
       ],
       "prior_review_inherited": true,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "AN 3.70 §§28–30; AN 8.42–43 §§3–5; MĀ 202 T I 772b13–c23; T87 911c18–912a07; T88 912c22–913a11; T89 913b20–27. Shared observance and contrast with earthly sovereignty, numeric lifespans absent in T88–89; catalogue labels not proof of full equivalence."
     },
     {
       "relation": [
@@ -13311,7 +13459,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -13321,7 +13471,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -13484,7 +13636,9 @@
         "t757#t0598a04-#t0599c18"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-other-locus-not-directly-reviewed",
+      "chapter_02_status": "chapter-02-other-locus-not-directly-reviewed",
+      "chapter_02_note": "Anchor T757 598a04–599c18 awakening narrative, outside chapter's gati passage. Related evidence to be handled in awakening/other chapter research; no new collation claimed."
     },
     {
       "relation": [
@@ -13901,7 +14055,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "EĀ 24.6 T II 625c09–626a24: observance, aspirations, heavenly comparison without numerical lifespan; includes aspirations not to be born in certain lofty worlds and three-vehicle formulations."
     },
     {
       "relation": [
@@ -13911,7 +14067,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "SĀ 861–863 T II 219b04–27: cosmological higher-heaven lifespans and ordinary/noble disciple distinction, not observance. The numerical lifespans are not in EĀ 24.6, T88 or T89."
     },
     {
       "relation": [
@@ -13921,7 +14079,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "EĀ 24.6 T II 625c09–626a24: observance, aspirations, heavenly comparison without numerical lifespan; includes aspirations not to be born in certain lofty worlds and three-vehicle formulations."
     },
     {
       "relation": [
@@ -13931,7 +14091,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -13941,7 +14103,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -13951,7 +14115,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -13961,7 +14127,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -14016,7 +14184,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -14026,7 +14196,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -14036,7 +14208,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "MN12 §§35–42, T757 T XVII 594b04–595c28, EĀ50.6 T II 811b02–13,812a22–b07: five gati vs six with asuras; liberation here and now distinct from rebirth. EĀ50.6 reread in original."
     },
     {
       "relation": [
@@ -14046,7 +14220,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "MN12 §§35–42, T757 T XVII 594b04–595c28, EĀ50.6 T II 811b02–13,812a22–b07: five gati vs six with asuras; liberation here and now distinct from rebirth. EĀ50.6 reread in original."
     },
     {
       "relation": [
@@ -14154,7 +14330,9 @@
         "t757#t0598a04-#t0599c18"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-other-locus-not-directly-reviewed",
+      "chapter_02_status": "chapter-02-other-locus-not-directly-reviewed",
+      "chapter_02_note": "Anchor T757 598a04–599c18 awakening narrative, outside chapter's gati passage. Related evidence to be handled in awakening/other chapter research; no new collation claimed."
     },
     {
       "relation": [
@@ -14245,7 +14423,8 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-open-other-locus-bibliographically-located",
-      "chapter_02_note": "Nakatani 1986 BEI 4:305–319 pp.313–314; located bibliographically in EBS jhāna dossier, edition not read."
+      "chapter_02_note": "Nakatani 1986 BEI 4:305–319 pp.313–314; located bibliographically in EBS jhāna dossier, edition not read.",
+      "chapter_02_status": "chapter-02-open-other-locus-bibliographically-located"
     },
     {
       "relation": [
@@ -14255,7 +14434,8 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-open-other-locus-bibliographically-located",
-      "chapter_02_note": "Waldschmidt 1979 Varṇaśatam pp.1–19 (reprint 329–345): praise epithets; edition located, not independently read."
+      "chapter_02_note": "Waldschmidt 1979 Varṇaśatam pp.1–19 (reprint 329–345): praise epithets; edition located, not independently read. Secondary bibliographic lead describes composite with already read SHT IV412/III872 and Hoernle 1916; original composite edition not independently read.",
+      "chapter_02_status": "chapter-02-open-other-locus-bibliographically-located"
     },
     {
       "relation": [
@@ -14265,7 +14445,8 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "chapter_02_note": "Reused exact EBS jhāna review _maintainers/jhana/parallel-inventory-20261227/review-dn22-mn56-20270102.md: Wille 2006 pp.71–72, PDF pp.76–77, Or.15003/23. Prior direct printed transcription of six damaged line groups each side; not gradual discourse or complete readiness formula. No new inspection in householder audit."
+      "chapter_02_note": "Reused exact EBS jhāna review _maintainers/jhana/parallel-inventory-20261227/review-dn22-mn56-20270102.md: Wille 2006 pp.71–72, PDF pp.76–77, Or.15003/23. Prior direct printed transcription of six damaged line groups each side; not gradual discourse or complete readiness formula. No new inspection in householder audit.",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review"
     },
     {
       "relation": [
@@ -14286,7 +14467,8 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-open-other-locus-bibliographically-located",
-      "chapter_02_note": "Lévi 1925 Notes Indiennes, Journal Asiatique 206 pp.27–30; located bibliographically, original edition not obtained."
+      "chapter_02_note": "Lévi 1925 Notes Indiennes, Journal Asiatique 206 pp.27–30; located bibliographically, original edition not obtained. SHT X4193 pp.308–309 apparatus cites selected SF97 parallel readings; no independent edition read.",
+      "chapter_02_status": "chapter-02-open-other-locus-bibliographically-located"
     },
     {
       "relation": [
@@ -14296,7 +14478,8 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "chapter_02_note": "Direct bounded review of Upāyikā D4094, Degé ju 246a.6–248b.2, pinned Esukhia transcription lines 3916–3952. Order of walking/water cases and reflective pause agree with MĀ133; a missing or anomalous negative in the unintentional-harm case (247a.1) must not be silently corrected. Ends with confidence in Gotama; no refuge, gradual discourse or Dhamma eye in this excerpt. Other editions and manuscript/print images not collated."
+      "chapter_02_note": "Direct bounded review of Upāyikā D4094, Degé ju 246a.6–248b.2, pinned Esukhia transcription lines 3916–3952. Order of walking/water cases and reflective pause agree with MĀ133; a missing or anomalous negative in the unintentional-harm case (247a.1) must not be silently corrected. Ends with confidence in Gotama; no refuge, gradual discourse or Dhamma eye in this excerpt. Other editions and manuscript/print images not collated.",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed"
     },
     {
       "relation": [
@@ -14406,7 +14589,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "AN 3.70 §§28–30; AN 8.42–43 §§3–5; MĀ 202 T I 772b13–c23; T87 911c18–912a07; T88 912c22–913a11; T89 913b20–27. Shared observance and contrast with earthly sovereignty, numeric lifespans absent in T88–89; catalogue labels not proof of full equivalence."
     },
     {
       "relation": [
@@ -14416,7 +14601,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "AN 3.70 §§28–30; AN 8.42–43 §§3–5; MĀ 202 T I 772b13–c23; T87 911c18–912a07; T88 912c22–913a11; T89 913b20–27. Shared observance and contrast with earthly sovereignty, numeric lifespans absent in T88–89; catalogue labels not proof of full equivalence."
     },
     {
       "relation": [
@@ -14563,7 +14750,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -14573,7 +14762,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -14582,7 +14773,9 @@
         "sf142"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-open-other-locus-bibliographically-located",
+      "chapter_02_status": "chapter-02-open-other-locus-bibliographically-located",
+      "chapter_02_note": "Legacy parallel catalogue bibliographic locator Sander 1987 pp.185–192; edition not retrieved. Catalogue connection to MN12/T757 is not independent proof of a destination list."
     },
     {
       "relation": [
@@ -14591,7 +14784,9 @@
         "sf244"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "Reused EBS review-batch-ten-powers-20261229.json of the GRETIL composite Daśabalasūtra I/II: DbSū I §§3,10, DbSū II conditionality/exertion. Same composite source is not two independently collated print editions; no complete MN12 destination list."
     },
     {
       "relation": [
@@ -14600,7 +14795,9 @@
         "sf262"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "Reused EBS review-batch-ten-powers-20261229.json of the GRETIL composite Daśabalasūtra I/II: DbSū I §§3,10, DbSū II conditionality/exertion. Same composite source is not two independently collated print editions; no complete MN12 destination list."
     },
     {
       "relation": [
@@ -14609,7 +14806,9 @@
         "sf60"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-open-other-locus-bibliographically-located",
+      "chapter_02_status": "chapter-02-open-other-locus-bibliographically-located",
+      "chapter_02_note": "Legacy parallel catalogue bibliographic locator Hartmann 1991 pp.237–241; edition not retrieved. Catalogue connection to MN12/T757 is not independent proof of a destination list."
     },
     {
       "relation": [
@@ -14618,7 +14817,9 @@
         "sf91"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-open-other-locus-bibliographically-located",
+      "chapter_02_status": "chapter-02-open-other-locus-bibliographically-located",
+      "chapter_02_note": "Legacy parallel catalogue bibliographic locator de La Vallée Poussin 1911 pp.1063–1064; edition not retrieved. Catalogue connection to MN12/T757 is not independent proof of a destination list."
     },
     {
       "relation": [
@@ -14627,7 +14828,9 @@
         "sf96"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-open-other-locus-bibliographically-located",
+      "chapter_02_status": "chapter-02-open-other-locus-bibliographically-located",
+      "chapter_02_note": "Legacy parallel catalogue bibliographic locator Lévi 1910 pp.443–444; edition not retrieved. Catalogue connection to MN12/T757 is not independent proof of a destination list."
     },
     {
       "relation": [
@@ -14681,7 +14884,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -14691,7 +14896,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -14701,7 +14908,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -14908,7 +15117,9 @@
         "t757#t0598a04-#t0599c18"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-other-locus-not-directly-reviewed",
+      "chapter_02_status": "chapter-02-other-locus-not-directly-reviewed",
+      "chapter_02_note": "Anchor T757 598a04–599c18 awakening narrative, outside chapter's gati passage. Related evidence to be handled in awakening/other chapter research; no new collation claimed."
     },
     {
       "relation": [
@@ -14927,7 +15138,8 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-open-other-locus-bibliographically-located",
-      "chapter_02_note": "Nakatani 1986 BEI 4:305–319 pp.313–314; located bibliographically in EBS jhāna dossier, edition not read."
+      "chapter_02_note": "Nakatani 1986 BEI 4:305–319 pp.313–314; located bibliographically in EBS jhāna dossier, edition not read.",
+      "chapter_02_status": "chapter-02-open-other-locus-bibliographically-located"
     },
     {
       "relation": [
@@ -14937,7 +15149,8 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-open-other-locus-bibliographically-located",
-      "chapter_02_note": "Waldschmidt 1979 Varṇaśatam pp.1–19 (reprint 329–345): praise epithets; edition located, not independently read."
+      "chapter_02_note": "Waldschmidt 1979 Varṇaśatam pp.1–19 (reprint 329–345): praise epithets; edition located, not independently read. Secondary bibliographic lead describes composite with already read SHT IV412/III872 and Hoernle 1916; original composite edition not independently read.",
+      "chapter_02_status": "chapter-02-open-other-locus-bibliographically-located"
     },
     {
       "relation": [
@@ -14947,7 +15160,8 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "chapter_02_note": "Reused exact EBS jhāna review _maintainers/jhana/parallel-inventory-20261227/review-dn22-mn56-20270102.md: Wille 2006 pp.71–72, PDF pp.76–77, Or.15003/23. Prior direct printed transcription of six damaged line groups each side; not gradual discourse or complete readiness formula. No new inspection in householder audit."
+      "chapter_02_note": "Reused exact EBS jhāna review _maintainers/jhana/parallel-inventory-20261227/review-dn22-mn56-20270102.md: Wille 2006 pp.71–72, PDF pp.76–77, Or.15003/23. Prior direct printed transcription of six damaged line groups each side; not gradual discourse or complete readiness formula. No new inspection in householder audit.",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review"
     },
     {
       "relation": [
@@ -14968,7 +15182,8 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-open-other-locus-bibliographically-located",
-      "chapter_02_note": "Lévi 1925 Notes Indiennes, Journal Asiatique 206 pp.27–30; located bibliographically, original edition not obtained."
+      "chapter_02_note": "Lévi 1925 Notes Indiennes, Journal Asiatique 206 pp.27–30; located bibliographically, original edition not obtained. SHT X4193 pp.308–309 apparatus cites selected SF97 parallel readings; no independent edition read.",
+      "chapter_02_status": "chapter-02-open-other-locus-bibliographically-located"
     },
     {
       "relation": [
@@ -14978,7 +15193,8 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "chapter_02_note": "Direct bounded review of Upāyikā D4094, Degé ju 246a.6–248b.2, pinned Esukhia transcription lines 3916–3952. Order of walking/water cases and reflective pause agree with MĀ133; a missing or anomalous negative in the unintentional-harm case (247a.1) must not be silently corrected. Ends with confidence in Gotama; no refuge, gradual discourse or Dhamma eye in this excerpt. Other editions and manuscript/print images not collated."
+      "chapter_02_note": "Direct bounded review of Upāyikā D4094, Degé ju 246a.6–248b.2, pinned Esukhia transcription lines 3916–3952. Order of walking/water cases and reflective pause agree with MĀ133; a missing or anomalous negative in the unintentional-harm case (247a.1) must not be silently corrected. Ends with confidence in Gotama; no refuge, gradual discourse or Dhamma eye in this excerpt. Other editions and manuscript/print images not collated.",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed"
     },
     {
       "relation": [
@@ -15308,7 +15524,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -15318,7 +15536,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -15346,7 +15566,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "SĀ 861–863 T II 219b04–27: cosmological higher-heaven lifespans and ordinary/noble disciple distinction, not observance. The numerical lifespans are not in EĀ 24.6, T88 or T89."
     },
     {
       "relation": [
@@ -15356,7 +15578,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "SĀ 861–863 T II 219b04–27: cosmological higher-heaven lifespans and ordinary/noble disciple distinction, not observance. The numerical lifespans are not in EĀ 24.6, T88 or T89."
     },
     {
       "relation": [
@@ -15365,7 +15589,9 @@
         "t757#t0598a04-#t0599c18"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-other-locus-not-directly-reviewed",
+      "chapter_02_status": "chapter-02-other-locus-not-directly-reviewed",
+      "chapter_02_note": "Anchor T757 598a04–599c18 awakening narrative, outside chapter's gati passage. Related evidence to be handled in awakening/other chapter research; no new collation claimed."
     },
     {
       "relation": [
@@ -15392,7 +15618,9 @@
         "t757#t0598a04-#t0599c18"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-other-locus-not-directly-reviewed",
+      "chapter_02_status": "chapter-02-other-locus-not-directly-reviewed",
+      "chapter_02_note": "Anchor T757 598a04–599c18 awakening narrative, outside chapter's gati passage. Related evidence to be handled in awakening/other chapter research; no new collation claimed."
     },
     {
       "relation": [
@@ -15430,7 +15658,9 @@
         "t757#t0591c16-#t0597c25"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-open-other-locus-bibliographically-located",
+      "chapter_02_status": "chapter-02-open-other-locus-bibliographically-located",
+      "chapter_02_note": "Legacy parallel catalogue bibliographic locator Sander 1987 pp.185–192; edition not retrieved. Catalogue connection to MN12/T757 is not independent proof of a destination list."
     },
     {
       "relation": [
@@ -15439,7 +15669,9 @@
         "t757#t0591c16-#t0597c25"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "Reused EBS review-batch-ten-powers-20261229.json of the GRETIL composite Daśabalasūtra I/II: DbSū I §§3,10, DbSū II conditionality/exertion. Same composite source is not two independently collated print editions; no complete MN12 destination list."
     },
     {
       "relation": [
@@ -15466,7 +15698,9 @@
         "t757#t0591c16-#t0597c25"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "Reused EBS review-batch-ten-powers-20261229.json of the GRETIL composite Daśabalasūtra I/II: DbSū I §§3,10, DbSū II conditionality/exertion. Same composite source is not two independently collated print editions; no complete MN12 destination list."
     },
     {
       "relation": [
@@ -15475,7 +15709,9 @@
         "t757#t0591c16-#t0597c25"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-open-other-locus-bibliographically-located",
+      "chapter_02_status": "chapter-02-open-other-locus-bibliographically-located",
+      "chapter_02_note": "Legacy parallel catalogue bibliographic locator Hartmann 1991 pp.237–241; edition not retrieved. Catalogue connection to MN12/T757 is not independent proof of a destination list."
     },
     {
       "relation": [
@@ -15484,7 +15720,9 @@
         "t757#t0591c16-#t0597c25"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-open-other-locus-bibliographically-located",
+      "chapter_02_status": "chapter-02-open-other-locus-bibliographically-located",
+      "chapter_02_note": "Legacy parallel catalogue bibliographic locator de La Vallée Poussin 1911 pp.1063–1064; edition not retrieved. Catalogue connection to MN12/T757 is not independent proof of a destination list."
     },
     {
       "relation": [
@@ -15493,7 +15731,9 @@
         "t757#t0591c16-#t0597c25"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-open-other-locus-bibliographically-located",
+      "chapter_02_status": "chapter-02-open-other-locus-bibliographically-located",
+      "chapter_02_note": "Legacy parallel catalogue bibliographic locator Lévi 1910 pp.443–444; edition not retrieved. Catalogue connection to MN12/T757 is not independent proof of a destination list."
     },
     {
       "relation": [
@@ -15502,7 +15742,9 @@
         "t757#t0598a04-#t0599c18"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-02-other-locus-not-directly-reviewed",
+      "chapter_02_status": "chapter-02-other-locus-not-directly-reviewed",
+      "chapter_02_note": "Anchor T757 598a04–599c18 awakening narrative, outside chapter's gati passage. Related evidence to be handled in awakening/other chapter research; no new collation claimed."
     },
     {
       "relation": [
@@ -15646,7 +15888,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -15656,7 +15900,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -15666,7 +15912,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-reused-documented-ebs-review",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-reused-documented-ebs-review",
+      "chapter_02_note": "MN12 source dossier _page_requests/mn12/research-review.md: documented original review for powers, austerity, related verse/carrier and fearlessness formulas; not gati or gradual discourse. SĀ684/701/T780b/781/802 reused earlier powers-formula research in Jhāna/Samādhi. For Mil/Mnd/Ps see separately recorded direct Pāli quote boundaries; later carriers not independent early witnesses."
     },
     {
       "relation": [
@@ -15676,7 +15924,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "AN 3.70 §§28–30; AN 8.42–43 §§3–5; MĀ 202 T I 772b13–c23; T87 911c18–912a07; T88 912c22–913a11; T89 913b20–27. Shared observance and contrast with earthly sovereignty, numeric lifespans absent in T88–89; catalogue labels not proof of full equivalence."
     },
     {
       "relation": [
@@ -15686,7 +15936,9 @@
       ],
       "prior_review_inherited": false,
       "audit_status": "chapter-02-direct-connected-passages-reviewed",
-      "audit_reference": "_householder/reviews/02-source-audit-20270102.json"
+      "audit_reference": "_householder/reviews/02-source-audit-20270102.json",
+      "chapter_02_status": "chapter-02-direct-connected-passages-reviewed",
+      "chapter_02_note": "AN 3.70 §§28–30; AN 8.42–43 §§3–5; MĀ 202 T I 772b13–c23; T87 911c18–912a07; T88 912c22–913a11; T89 913b20–27. Shared observance and contrast with earthly sovereignty, numeric lifespans absent in T88–89; catalogue labels not proof of full equivalence."
     }
   ]
 }
