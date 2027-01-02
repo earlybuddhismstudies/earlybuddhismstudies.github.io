@@ -5,7 +5,7 @@
   "base": "52c6c44f62aee8dd1c8387b2c5cb9822d7203b1a",
   "method": "Read all twenty current chapter-specific audits. Preserve their original limitations and group repeated catalogue rows and edition gaps without counting them again as independent witnesses. Chapter 1 updated in same checkpoint. This is an open-lead index, not a claim that inaccessible material is lost or that all additional witnesses were discovered.",
   "catalogue_reference": "_householder/reviews/series-source-audit-20270102.json",
-  "flagged_catalogue_pairs": 28,
+  "flagged_catalogue_pairs": 26,
   "chapter_flags": [
     {
       "chapter": 1,
@@ -148,9 +148,10 @@
       "read_base_blob": "76c9dbc3f1812a531b9bf2f8b47327f3a119655b",
       "flags": {
         "open": [
-          "SF149/SF253 same composite, separate 1968 print apparatus not retrieved; do not claim independent full manuscript reading. SF62 Hartmann dissertation unavailable. SHT10 1414 and SHT22 1646A uncertain assignment; prior mapped ranges of other identified fragments not six-recollection loci. SF176 print not accessible, but identified Nipāta II scope only. Broader Tibetan/Gāndhārī/Sanskrit witness census not established. CKM17 line321 lexical detail directly checked in publication; complete context and full sixfold passage remain unretrieved. SF176 host volume and 1989 translation identified, not the text."
+          "SF149/SF253 same composite, separate 1968 print apparatus not retrieved; do not claim independent full manuscript reading. SF62 Hartmann dissertation unavailable. SHT10 1414 and SHT22 1646A surviving print now bounded for focal relevance; exact identity and manuscript photographs remain separately open, as do missing texts. Prior mapped ranges of other identified fragments not six-recollection loci. SF176 print not accessible, but identified Nipāta II scope only. Broader Tibetan/Gāndhārī/Sanskrit witness census not established. CKM17 line321 lexical detail directly checked in publication; complete context and full sixfold passage remain unretrieved. SF176 host volume and 1989 translation identified, not the text."
         ]
-      }
+      },
+      "superseded_in_this_checkpoint": true
     },
     {
       "chapter": 12,
@@ -366,7 +367,7 @@
         11
       ],
       "status": "uncertain-attribution-or-print-apparatus-open",
-      "scope": "SF149+253 same composite, digital seen; separate original print; SF176 metadata twofold not focal; SF62 Hartmann dissertation. Exact SHT assignments uncertain. SF176 host-volume contents confirmed correct Bechert 1985 and English 1989 translation located bibliographically; texts not obtained. CKM17/BL15 line321 partial published manuscript detail and editor's reading directly inspected; full list not verified; see new checkpoint."
+      "scope": "SF149+253 same composite, digital seen; separate original print; SF176 metadata twofold not focal; SF62 Hartmann dissertation. Exact SHT assignments uncertain. SF176 host-volume contents confirmed correct Bechert 1985 and English 1989 translation located bibliographically; texts not obtained. CKM17/BL15 line321 partial published manuscript detail and editor's reading directly inspected; full list not verified; see new checkpoint. Update: both VI1414 and VII1646A original printed loci directly confirmed nonfocal for six recollections, exact identities and manuscript photos left unresolved. VII1646A close shared hindrance wording checked against SF107, SN46.52 and SĀ713. Two focal catalogue rows now bounded, not secure text attributions."
     },
     {
       "group": "MN13/14 separate comparators",
@@ -721,5 +722,45 @@
       }
     ],
     "limits": "Focal reading across all six relevant folio faces, not a diplomatic transcription of every syllable. No physical Derge check. Two further downloaded images 284a/b belong after quotation boundary and not read. Two catalogue links already bounded; no change to 28 flagged."
+  },
+  "sht1646_print_checkpoint": {
+    "source": "SHT VII 1646A, p. 60 (B side also printed); SHT XI p453",
+    "access": "Direct visual original-language printed transcription, not manuscript photograph. SBB alternate DMS images.",
+    "images": [
+      {
+        "page": "VII p60",
+        "url": "https://content.staatsbibliothek-berlin.de/dms/PPN187953066X/1500/0/00000074.jpg",
+        "sha256": "677370a58d3934124921cb3d5c4a518d70d809e242e17bbd09a21dd0f4c3b573"
+      },
+      {
+        "page": "VII p61",
+        "url": "https://content.staatsbibliothek-berlin.de/dms/PPN187953066X/1500/0/00000075.jpg",
+        "sha256": "f8d1611a9ee0b53ff9f9a1f2376414879b283046c191c0fe66ee773c9b338f9a"
+      },
+      {
+        "page": "XI p453",
+        "url": "https://content.staatsbibliothek-berlin.de/dms/PPN1879428830/1500/0/00000469.jpg",
+        "sha256": "f50bea8c7b02018b874aafa9c07d9626fbe48e2c34f8e7c7496fb427fd7f8eca"
+      }
+    ],
+    "findings": "SHT VII 1646 (K1710, T III MQR), Qizil Red Dome room, paper left-half fragment 3.7 × 6.6 cm, two lines each side, Northern Turkestan Brāhmī a. Direct visual print review p60 (SBB scan74) and adjacent p61 (scan75 confirms new entries, not continuation). A1 ya styānaṃ tad=api nivaraṇaṃ yad=api middhaṃ ///; A2 tatra yad=auddhat[yaṃ] (ta)d=api nivara[ṇa]ṃ ya[d=a]pi kau ///; n2 supplies kaukṛtyaṃ. B y–z damaged, n3 likely different scribe; catalogue Noch nicht bestimmt, no six-recollection or seven-factor list. Direct original SF107 Mit10.4.5–6 and 10.4.7–8 parallels formula (some supplied letters); SN46.52:9.6–9 and SĀ713 TII191b16–18 also split sloth/torpor and restlessness/remorse. Shared formula, not secure Daśottara identity. Prior Threefold directly checked print in _maintainers/reviews/threefold-witnesses-20261228.md, so new direct rereading confirms, not first EBS print review. SHT XI p453 list of later identified earlier volumes from XI supplements does not enumerate either VII1646 or VI1414; not a global index of all corrections. Focal non-attestation in surviving print only, identity and manuscript photographs remain open separately.",
+    "other_sources": [
+      {
+        "source": "SF107 Mit10.4.5–8",
+        "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+        "blob": "88e612b2a558b6a7eaf1bc259ef117c136133e2c"
+      },
+      {
+        "source": "SN46.52:9.6–9",
+        "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+        "blob": "8a7abde626ffb31552a97941d7294edd3188bcd3"
+      },
+      {
+        "source": "SĀ713 TII191b16–18",
+        "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+        "blob": "14128a3fa2e673d491ecad522c0027fd7b5c38a1"
+      }
+    ],
+    "limits": "Exact source identities of VI1414 and VII1646 remain open; no new manuscript image or full apparatus. XI OCR download timed out after 3.7MB; only p453 of supplement identification list directly inspected. Earlier chapter 11 VI1414 printed check reused, not reread in this batch."
   }
 }
