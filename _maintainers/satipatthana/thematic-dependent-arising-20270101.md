@@ -87,3 +87,7 @@ Exact catalogue [SHT-sutta11](https://www.dhammatalks.net/suttacentral/sc2016/sc
 ### Parent #90 round 15 — path to the development of mindfulness
 
 SN43.1–44 full received Pāli checked (331 segments); SĀ890 full and CBETA textual apparatus directly read. In SN43.5 and 43.12:5.2–11 the four establishments and individual fields are path to the unconditioned, along with other factors; SĀ890 names the eightfold way only. Common root-exhaustion goal, distinct received formulations. SN45.155:1.3–6 whole-way development fulfils the six other groups; converse complementary relation SN47.40:3.1–4 explicitly names whole eightfold way leading to satipaṭṭhāna development (2.1–6 arising, falling away, both). Prior SAT-SN-F01 reused; no complete-equivalence or fixed timeline claim. See parent IP-55–57 for precise provenance.
+
+### Parent #90 round 18 — conduct as the foundation of satipaṭṭhāna
+
+SN47.46:2.4–5,3.6 full Pāli and received abbreviated SĀ637 T II176b21–28 directly rechecked; both expressly connect conduct/training rules with developing the four establishments. DĀ20 T I85a6–b18 features four fields, everyday mindfulness and secluded hindrance/jhāna progression; T20 T I261c19–262a9 instead applies relief similes to aggregates and five joys. Distinct frames, not a universal four-field-to-twelve-link mapping or identical techniques. Reuse SN47-F01. See parent IP-66–69 for precise pins and DN2/DN3 cross-family controls.
