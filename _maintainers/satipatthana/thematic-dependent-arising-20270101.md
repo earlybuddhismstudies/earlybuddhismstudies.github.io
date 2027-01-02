@@ -285,3 +285,6 @@ MN38:30/40 contrasts appropriation and nonappropriation of all three kinds of fe
 
 
 - IP-175 handoff: MN115/MĀ181/T776/D297 and quotations, prior exact original and Q963/Q5595 selected printed reviews reused; AN1.268–277 and DN28 §19/MN115 §14 direct recheck, not element-list counterparts. MĀ181 hindrances/four establishments/seven factors/awakening, Tibetan negative-clause variance; MN115 ending differs. MN112/MĀ187 distinct analytical schemes with verification of release. DN26/DĀ6/MĀ70 differentiated functions, SHT V1333/1334 exact prior print not jhāna block; D1 contextual refuge; MĀ36/EĀ42.5 earthquake not assembly list. No new graph grade or full manuscript collation. Later short quotation access gaps retained.
+
+
+- IP-176 handoff: DN2/DN3/DN8 frozen body families and AN3.21 contextual comparison, prior owners and exact print reviews reused. DN2/DĀ27 counterfactual vs T22 positive Dharma-eye; DĀ20 explicit four fields vs DN3 abbreviated conduct, Tibetan Toh1-6 translation extends conduct beyond dhyānas; T20 five joys/aggregates; DN8 eightfold vs DĀ25 seven awakening factors and damaged Sanskrit no intact list. No identical classifications, no new independent Tibetan or manuscript collation. Exact edition/locus gaps retained.
