@@ -1,0 +1,19 @@
+# Recognizing the True Dhamma — Pelliot, additional British Library fragments and historical reuse (2027-01-02)
+
+Previous verified checkpoint: PR #433, merge `47530880bd916e61ea4fb1210e2e4149a5164ae7`, `_maintainers/reviews/true-dhamma-sht-sutta36-checkpoint-20270102.md`.
+
+## Verified this round
+
+- Read Hartmann & Wille 1997 catalogue pp.141, 143, 145, 156, 163, 171 and 179. Exact Rouge 14.4–7, Stein Ch.VII 001 D and transition at fol.119v2 recorded; opening variance reported by catalogue only. Société Asiatique excludes 10th series XVI 1910 second semester from Gallica; matching Google Books UC record exists but full text inaccessible; JSTOR related Poussin 1911 PDF returned HTML. The Heidelberg digitization of Waldschmidt 1932 reprint was identified but automated PDF and web screenshot access denied. Sander original remains uncollated.
+- New direct edition-based canonical loci: BLSF II.1 p.90 Or.15004/68+77 (one leaf); BLSF III.1 pp.30–31 Or.15007/64, pp.32–33 Or.15007/69 (newly available tail of NidSa 25 / SĀ 346), and Kudo 2015 pp.254–255 Or.15009/378. Last is related to SĀ 702 or 703, indeterminate. Partial wording of diligence and established mindfulness in Or.15007/69 complements SF174's endpoint; Chinese SĀ346 T II 96b01–24 directly checked. These are bounded printed transcriptions, not complete diplomatic readings.
+- SHT X 4300 (Hartmann & Wille 2010 pp.365–374, fragments 1–17): printed edition directly consulted, p.370 visually checked including photo. Fragment 2b explicitly bears a protection formula, and 3b homage. This demonstrates refunctionalization of doctrinal list material in an identifiable historical manuscript, not that any particular modern meditation method emerged that way, nor that all recitation is degeneration. Compare MN12:9–19 and DbSū1. Historical carrier distinguished from EBT doctrine.
+- SHT VI pp.183,190 and IX pp.41–42 visually inspected. SHT IX 2018+2019 V1 bodily good conduct independently preserved, speech and mind wording largely editorially restored. Explicit correction to preceding register. SHT V plate 41 attempted image route timed out; independent manuscript surfaces uncollated.
+- Updated bilingual reader drafts (preservation, decline, fruits, coverage), English From Contemplation to Meditation Technique draft and previous SHT register. All additions include review limits; new source register: `_maintainers/reviews/true-dhamma-pelliot-blsf-raksa-20270102.json`.
+- Local page-factory plan zero errors; one draft, no auto-publication. Input digest `e19f9e01723a634518407010f91d66d1bb4c997a341d365c52204de67fc7878d`. Exact Swedish reader coverage 387/387 keys, zero retired, two intentional preview notices. Four approval/readiness blockers still apply; no actual responsive visual review or live publication.
+
+## Next bounded work
+
+1. Follow the remaining Pelliot/Hoernle catalogue leads listed in the register, prioritize IOL San 364, Or.15009/421, Rouge 14.4–7, Pelliot Bleu 444 group and the SF141 original source. Seek SHT X4300 pp.354–360 and SHT I765/II plate172 for the historical reuse comparison, and record inaccessible sites without assuming their content. Also check SHT V 1102 plate41 actual location. Related historical carriers are not to be counted as canonical parallels.
+2. Propagate newly verified Or.15007/69 to AN10/SĀ346 and ethical purification studies, SHT X 4300 to transmission/history/comparative studies. Check current approved/public sources and approval digests; preserve previously verified work. Earlier unresolved edition gaps are still recorded, not silently closed.
+3. Complete editorial and responsive visual review of both versions and illustration, then record approval and actual public verification; keep goal active until verified. No claim of comprehensive manuscript or original-print collation.
+
