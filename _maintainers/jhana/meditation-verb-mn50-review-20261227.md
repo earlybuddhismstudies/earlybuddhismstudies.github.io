@@ -16,3 +16,7 @@ Targeted continuation of praised-meditation-review-20261227.md. EBS-first check:
 
 ## Findings and follow-up
 JH-01: strengthen lexical distinction: hostile satire uses broad terminology, not affirmed technical definitions. JH-10: four immeasurables explicitly practiced in collected meditation in T 67; right ethical response to conditions, not identity with numbered jhānas. Preserve MN 52's separate enumeration and grades. Additional witnesses not historically ranked. Link Jhāna and Brahmavihāra studies, Research Findings and source-context audit. No full definition grouping claim. Next: broader figurative vs technical lexeme classification, then independent SHT folio review when obtainable.
+
+## 2027-01-02 printed-source follow-up
+
+The earlier lack of independent printed SHT readings is superseded to the following extent: SHT IV 412 fr8–11 pp.26–31, V 1070 pp.61–62, V 1424 p.253 and X 4022 p.248 have now been directly read in digitized printed editions. IV 412 8R preserves multiple prefixed dhyā forms in hostile animal satire; 9V and V1070 V preserve loving-kindness wording. Complete sequence, supplied letters and original facsimile collation remain qualified. See [parallel review](parallel-inventory-20261227/review-dn28-mn38-mn50-mn95-20270102.md) for exact readings and scan fingerprints. No independent complete Sanskrit recension is claimed.

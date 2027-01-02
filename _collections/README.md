@@ -142,3 +142,11 @@ Founder request, 28 December 2026. Extend **Early Buddhist Texts** with a chrono
 ## 2 January 2027 — Numbered doors
 
 [uddana-uttaragrantha-numbered-doors-20270102.json](uddana-uttaragrantha-numbered-doors-20270102.json): independent roster of 86 Derge numbered closures, 83 ordinary local openings, three exceptional opening arrangements, and Q76b7 ordinal omission. Other Q closure candidates await print confirmation.
+
+## 2 January 2027 — Direct print verification of numbered series
+
+[uddana-uttaragrantha-numbered-print-20270102.json](uddana-uttaragrantha-numbered-print-20270102.json): all 86 Peking boundary locations on 85 images checked; 85 ordinal endings retained, one absent label with adjacent material preserved. Both-print controls of three exceptional openings; corrected Maṇavikā side; selected parent/cue/content counterexamples. Full prose and historical cross-recension review remain open.
+
+## 2 January 2027 — Maṇavikā two-door print and content control
+
+[uddana-uttaragrantha-manavika-20270102.json](uddana-uttaragrantha-manavika-20270102.json): all 26 local heading pairs directly checked; 11 + 15, with opening legal question/content controls. Retrospective verse count differs from first local heading count; the parent indexes all eleven. Corrected Q 220a2 for row 418 and noted chapter boundary within the second door. Remaining dialogue and other recensions open.

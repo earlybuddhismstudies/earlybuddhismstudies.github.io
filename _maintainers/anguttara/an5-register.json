@@ -29,8 +29,8 @@
       "mentions": 58
     },
     "relation_status": {
-      "open": 101,
-      "reviewed_this_pass": 247,
+      "open": 98,
+      "reviewed_this_pass": 250,
       "reviewed_reused": 15,
       "later_carrier_section_reviewed": 1,
       "mention_only": 29
@@ -39,9 +39,9 @@
     "variant_ref_count": 431,
     "prior_citation_paths": 189,
     "context_status": {
-      "reviewed_this_pass": 140,
+      "reviewed_this_pass": 150,
       "reviewed_reused": 3,
-      "indexed_not_context_reviewed": 128
+      "indexed_not_context_reviewed": 118
     }
   },
   "families": [
@@ -471,6 +471,40 @@
       "label": "Royal elephant and five practical capacities",
       "seeds": [
         "an5.140"
+      ]
+    },
+    {
+      "id": "AN5-F49",
+      "label": "Discernment, regret, and rare jewels",
+      "seeds": [
+        "an5.141",
+        "an5.142",
+        "an5.143"
+      ]
+    },
+    {
+      "id": "AN5-F50",
+      "label": "Flexible perception and relinquishment",
+      "seeds": [
+        "an5.144"
+      ]
+    },
+    {
+      "id": "AN5-F51",
+      "label": "Ethical restraint, friendship and giving",
+      "seeds": [
+        "an5.145",
+        "an5.146",
+        "an5.147",
+        "an5.148"
+      ]
+    },
+    {
+      "id": "AN5-F52",
+      "label": "Decline and preservation of time-dependent release",
+      "seeds": [
+        "an5.149",
+        "an5.150"
       ]
     }
   ],
@@ -2444,9 +2478,9 @@
       "nonheading_segments": 25,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.141_root-pli-ms.json",
       "source_sha256": "57e93677ce57df6044be17abbda89c65388933caa224301f53ec07637e463de2",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F49",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md",
       "source": "https://suttacentral.net/an5.141/pli/ms"
     },
     {
@@ -2458,9 +2492,9 @@
       "nonheading_segments": 34,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.142_root-pli-ms.json",
       "source_sha256": "c78dcf255283aeeb400fe390f94f0c458edfe1bf40c8c2f549f79c85bb7d8aa9",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F49",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md",
       "source": "https://suttacentral.net/an5.142/pli/ms"
     },
     {
@@ -2472,9 +2506,9 @@
       "nonheading_segments": 33,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.143_root-pli-ms.json",
       "source_sha256": "5404228dd22e81bc99967c488d3f9dc5ebc2262f9ba748ef07fb19fa94116a16",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F49",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md",
       "source": "https://suttacentral.net/an5.143/pli/ms"
     },
     {
@@ -2486,9 +2520,9 @@
       "nonheading_segments": 26,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.144_root-pli-ms.json",
       "source_sha256": "42fc63b66f4d6213e99d2ab4ff03578b93d06bdac6b5c5de999283e0c1e2946f",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F50",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md",
       "source": "https://suttacentral.net/an5.144/pli/ms"
     },
     {
@@ -2500,9 +2534,9 @@
       "nonheading_segments": 9,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.145_root-pli-ms.json",
       "source_sha256": "51bce12107d6eb35e1e1827264f38bc5fb1fe8b7962ebc056a7e399d4dec004c",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F51",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md",
       "source": "https://suttacentral.net/an5.145/pli/ms"
     },
     {
@@ -2514,9 +2548,9 @@
       "nonheading_segments": 9,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.146_root-pli-ms.json",
       "source_sha256": "04e5b5dbf248f4945c21606cbf5c8e3657ac0cce63d3839536e3cf7504a0203c",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F51",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md",
       "source": "https://suttacentral.net/an5.146/pli/ms"
     },
     {
@@ -2528,9 +2562,9 @@
       "nonheading_segments": 9,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.147_root-pli-ms.json",
       "source_sha256": "8ef2f9fd1e2cf549b1e521505b95f410216def509f523afff09d6fd50ef8bcd1",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F51",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md",
       "source": "https://suttacentral.net/an5.147/pli/ms"
     },
     {
@@ -2542,9 +2576,9 @@
       "nonheading_segments": 14,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.148_root-pli-ms.json",
       "source_sha256": "f949c90bb2c0e772fc70f47f81c0e576d25b9fdbe840910fdd7b9886615b78af",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F51",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md",
       "source": "https://suttacentral.net/an5.148/pli/ms"
     },
     {
@@ -2556,9 +2590,9 @@
       "nonheading_segments": 9,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.149_root-pli-ms.json",
       "source_sha256": "4b2cedfaadb85b89833b8803599125a6a724b29c1189621711c48e1a21ed83b0",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F52",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md",
       "source": "https://suttacentral.net/an5.149/pli/ms"
     },
     {
@@ -2570,9 +2604,9 @@
       "nonheading_segments": 16,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.150_root-pli-ms.json",
       "source_sha256": "ef042f1cb8e3249bcf1620b6a2349df4ee747cd9ade6ef71ade9d57c5a184ce2",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F52",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md",
       "source": "https://suttacentral.net/an5.150/pli/ms"
     },
     {
@@ -11790,7 +11824,10 @@
           "an5.143#5.1"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md",
+      "note": "Actual 5.2–9 of AN 5.195 preserves all five spiritual jewels, including gratitude. Different narrative: Piṅgiyānī’s praise and gift of robes; AN 5.143 redirects the Licchavis’ discussion of worldly treasures. Not whole-discourse equivalence.",
+      "assessed_scope": "section_or_formula_only"
     },
     {
       "endpoints": [
@@ -11809,7 +11846,10 @@
           "an5.148"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md",
+      "note": "T II 878b03–26, whole received Chinese counterpart read. Five kinds: 信與, 多與, 自手與, 時與, 不侵他人與; only confidence, timing and non-infringement overlap directly; Pāli has respectful care and supportive intention, Chinese abundance and personal giving. Result expansions differ. Both describe material fruits, not sufficient conditions for awakening.",
+      "assessed_scope": "whole_context_compared"
     },
     {
       "endpoints": [
@@ -11828,7 +11868,10 @@
           "an5.149"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md",
+      "note": "Both complete units preserve work-, talk- and sleep-delight, then AN 5.149 company-delight and review of mind as freed, AN 5.150 sense guarding and moderation in food. Same context of possible decline/non-decline, distinct latter two.",
+      "assessed_scope": "whole_context_compared"
     },
     {
       "endpoints": [
@@ -15055,7 +15098,10 @@
           "an5.142#6.1-#9.1"
         ]
       ],
-      "status": "mention_only"
+      "status": "mention_only",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md",
+      "note": "Indexed later Puggalapaññatti carrier only; EBS gateway did not return a materialized exact file and attempted pinned Bilara path returned 404. Not consulted or used as doctrinal evidence.",
+      "assessed_scope": "unavailable_mention"
     },
     {
       "endpoints": [
@@ -15074,7 +15120,10 @@
           "an5.149"
         ]
       ],
-      "status": "mention_only"
+      "status": "mention_only",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md",
+      "note": "Indexed later Kathāvatthu carrier only; EBS gateway did not return a materialized exact witness and attempted pinned Bilara path returned 404; not consulted or used for doctrine.",
+      "assessed_scope": "unavailable_mention"
     },
     {
       "endpoints": [
@@ -15093,7 +15142,10 @@
           "an5.150"
         ]
       ],
-      "status": "mention_only"
+      "status": "mention_only",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md",
+      "note": "Same later Kathāvatthu locus as AN 5.149, not materialized. Do not equate catalogue mention with independent recension or doctrinal evidence.",
+      "assessed_scope": "unavailable_mention"
     },
     {
       "endpoints": [
@@ -20153,7 +20205,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.141_variant-pli-ms.json",
         "sha256": "bbf08e19adb88f9a7e04b4c11aeaebe59cb86d737232e8aaf303296f4605bba3",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
       }
     ],
     "an5.141:4.2": [
@@ -20161,7 +20214,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.141_variant-pli-ms.json",
         "sha256": "eb149c105b147af3f837b27d3886975141516b729784fe58a281745545ae4e3c",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
       }
     ],
     "an5.142:0.3": [
@@ -20169,7 +20223,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.142_variant-pli-ms.json",
         "sha256": "724884402742c395de6370367e7dfcdfb6a37392e441ce499ab1131f1fe25f52",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
       }
     ],
     "an5.142:2.1": [
@@ -20177,7 +20232,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.142_variant-pli-ms.json",
         "sha256": "218bf1d9ab55e758b8e21b8c90dfad84ba7e5ee04cf90a28bac39653ecf3871a",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
       }
     ],
     "an5.142:6.4": [
@@ -20185,7 +20241,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.142_variant-pli-ms.json",
         "sha256": "e7515e1c92a1193b50f28048c270db27fe5130fc2e983806362af3dd5b5f8f1d",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
       }
     ],
     "an5.143:2.1": [
@@ -20193,7 +20250,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.143_variant-pli-ms.json",
         "sha256": "32c7050df317da8e9d3f9a70a065eee6a24087eefd9bb2eddd8182574cdb5403",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
       }
     ],
     "an5.143:2.2": [
@@ -20201,7 +20259,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.143_variant-pli-ms.json",
         "sha256": "be61ed0563fc35396b7000e95408eceae313c938a04eb7ef9c262ca79870b46d",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
       }
     ],
     "an5.143:5.1": [
@@ -20209,7 +20268,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.143_variant-pli-ms.json",
         "sha256": "7c5b07bda0b17a0b26cd2a4a92b0cee90eb8a6f3c733cc199b75cb52dfd2028a",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
       }
     ],
     "an5.143:5.6": [
@@ -20217,7 +20277,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.143_variant-pli-ms.json",
         "sha256": "d56b44d494a7866651a90fabb177bf39108fb2ef52ad4ce493a2ac2c52b9a936",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
       }
     ],
     "an5.144:2.1": [
@@ -20225,7 +20286,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.144_variant-pli-ms.json",
         "sha256": "1f4ae8b76b563dd71cf4e0cf0ce00ada63619c133de837e6352bac34da8c16f8",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
       }
     ],
     "an5.144:3.1": [
@@ -20233,7 +20295,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.144_variant-pli-ms.json",
         "sha256": "23333bc6fbdc64835c639878f033b315592b6d615ded1dd3e09a055667007868",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
       }
     ],
     "an5.144:7.2": [
@@ -20241,7 +20304,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.144_variant-pli-ms.json",
         "sha256": "34d7422359b4ebf1c7bdd88b18322f0b2027990c2eaa2d32a7d8040631d65bba",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
       }
     ],
     "an5.146:0.3": [
@@ -20249,7 +20313,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.146_variant-pli-ms.json",
         "sha256": "7ca4c0a2c58f665b4f40dcd6c3f6de2ba6d1ce619b47c6bfe638c4109f705e3c",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
       }
     ],
     "an5.146:1.3": [
@@ -20257,7 +20322,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.146_variant-pli-ms.json",
         "sha256": "2b136bb07b185de09dc9964088087b249ebf15cd10c0c4ffd21701134574f5eb",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
       }
     ],
     "an5.147:1.3": [
@@ -20265,7 +20331,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.147_variant-pli-ms.json",
         "sha256": "5594c7b8334d52486dc5a9f06f9319a0b3fde03135a03f71298c9b1f3d5256a1",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
       }
     ],
     "an5.148:1.3": [
@@ -20273,7 +20340,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.148_variant-pli-ms.json",
         "sha256": "ae363efcceef2dfe83b5c5ff05ef9a84cb4cd79674fa75a52960899a774cdc32",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
       }
     ],
     "an5.148:3.2": [
@@ -20281,7 +20349,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.148_variant-pli-ms.json",
         "sha256": "4b00afeb6e3750ba9bb541227faa035bac1fc184da493ac9dde7b0a45cd6f67c",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
       }
     ],
     "an5.148:6.2": [
@@ -20289,7 +20358,8 @@
         "path": "variant/pli/ms/sutta/an/an5/an5.148_variant-pli-ms.json",
         "sha256": "64204c2a0de53161ec41382dbf8d3ee8aa54062e8a4f01a33a185f09dbee7eb2",
         "source": "bilara",
-        "status": "exact-root-ref"
+        "status": "exact-root-ref",
+        "context_review": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
       }
     ],
     "an5.14:0.3": [
@@ -26726,6 +26796,356 @@
       "method": "EBS pinned source/context comparison; directness limited to named scope",
       "assessment": "reviewed_reused",
       "review_source": "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    },
+    {
+      "seed": "an5.141",
+      "witness": "mn95",
+      "note": "MN 95:14–16,20 distinguishes safeguards of truth from discovery, confidence and oral tradition may turn out true or false; compare AN 5.141:4–6 credulity, unstable confidence and lack of ethical discernment.",
+      "source": "https://suttacentral.net/mn95",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "section_or_formula_only",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.141",
+      "witness": "an3.65",
+      "note": "Kālāma context, evaluation of greed, ill will and delusion and effects of conduct; no blanket rejection of teaching or authority. Related test of ethical discernment.",
+      "source": "https://suttacentral.net/an3.65",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "whole_context_compared",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.142",
+      "witness": "an5.167",
+      "note": "Earlier Avippaṭisāra context review 2026-12-26: admonishment criteria, restraint and abandoning blameworthy conduct, not absence of all corrective awareness.",
+      "source": "https://suttacentral.net/an5.167",
+      "status": "reviewed_reused",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "reviewed_reused",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.142",
+      "witness": "an5.168",
+      "note": "Earlier Avippaṭisāra context review: distinction of response to proper admonition; AN 5.142:4,9 directly requires further cultivation of mind and wisdom even in absence of regret.",
+      "source": "https://suttacentral.net/an5.168",
+      "status": "reviewed_reused",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "reviewed_reused",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.142",
+      "witness": "an10.2",
+      "note": "Conditional sequence: remorse-freedom conditions gladness and onward development; does not by itself amount to release.",
+      "source": "https://suttacentral.net/an10.2",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "whole_context_compared",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.143",
+      "witness": "an5.195",
+      "note": "Actual five spiritual jewels are at 5.2–9, different story at 1–4, both with Licchavis.",
+      "source": "https://suttacentral.net/an5.195",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "section_or_formula_only",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.144",
+      "witness": "mn152",
+      "note": "11–16: five flexible perceptions for the noble one with developed faculties, after teaching on conditioned pleasing and displeasing responses and swift equanimity. Middle senses abbreviated in received text.",
+      "source": "https://suttacentral.net/mn152",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "section_or_formula_only",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.144",
+      "witness": "sa282",
+      "note": "T II 78b09–17: eye/form/consciousness and five responses, including both evaluative modes and relinquishing them in equanimity, mindfulness and clear knowledge; 78b22–79a08 swift cessation of pleasing/displeasing feelings at six faculties. Significant independent related witness, not whole AN 5.144 parallel.",
+      "source": "https://suttacentral.net/sa282",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "section_or_formula_only",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.144",
+      "witness": "dn28",
+      "note": "18.9–15: five analogous abilities as noble iddhi without influxes/acquisitions, contrasted with ordinary magical feats. Reversed first two and paired ordering relative to AN 5.144.",
+      "source": "https://suttacentral.net/dn28",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "section_or_formula_only",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.144",
+      "witness": "da18",
+      "note": "T I 78c05–12: three related noble powers, not becoming attached to pleasing form, not disliking unpleasing form, relinquishing both with equanimity and sustained mindfulness. No exact five-mode list.",
+      "source": "https://suttacentral.net/da18",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "section_or_formula_only",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.144",
+      "witness": "t18",
+      "note": "T I 256b21–26: responsiveness to attractive forms and relinquishment of both kinds, followed by liberation/attainment passages; not the Pāli fivefold formulation.",
+      "source": "https://suttacentral.net/t18",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "section_or_formula_only",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.144",
+      "witness": "sn46.54",
+      "note": "12–15: the five modes in development of awakening factors with the four immeasurables; related liberation/attainment possibilities explicitly limited where no higher release is penetrated.",
+      "source": "https://suttacentral.net/sn46.54",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "section_or_formula_only",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.144",
+      "witness": "sa743",
+      "note": "T II 197b20–c13: related outgroup question and four immeasurable culminations, not the five flexible perception modes. Preserve difference rather than reconstructing them.",
+      "source": "https://suttacentral.net/sa743",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "section_or_formula_only",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.144",
+      "witness": "sn52.1",
+      "note": "3–10: five flexible modes in context of arising and passing, internally/externally/both in four satipaṭṭhānas; original reread; SAT-52-D01 complete-context review. Does not reduce satipaṭṭhāna to perception exercise.",
+      "source": "https://suttacentral.net/sn52.1",
+      "status": "reviewed_reused",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "reviewed_reused",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.145",
+      "witness": "an5.174",
+      "note": "2–3: abandoning five dangers and enmities, ethical conduct and favorable destination; same five actions.",
+      "source": "https://suttacentral.net/an5.174",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "whole_context_compared",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.145",
+      "witness": "an5.179",
+      "note": "1–7: five precepts plus four pleasant abidings, not five precepts alone as stream-entry criterion.",
+      "source": "https://suttacentral.net/an5.179",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "whole_context_compared",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.146",
+      "witness": "an5.221",
+      "note": "Disadvantages of continual travel include failing to learn/clarify and lacking friends; balanced travel contrasted.",
+      "source": "https://suttacentral.net/an5.221",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "whole_context_compared",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.146",
+      "witness": "an5.222",
+      "note": "Similar travel contrast: lack and loss of attainment and friends; no automatic prohibition on travel.",
+      "source": "https://suttacentral.net/an5.222",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "whole_context_compared",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.146",
+      "witness": "sn45.2",
+      "note": "2–4: good friendship supports development of entire noble eightfold path; not identical list.",
+      "source": "https://suttacentral.net/sn45.2",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "whole_context_compared",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.146",
+      "witness": "an5.86",
+      "note": "Earlier family review: competence at appropriate communal tasks is a positive quality, so excessive work absorption is not all service.",
+      "source": "https://suttacentral.net/an5.86",
+      "status": "reviewed_reused",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "reviewed_reused",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.147",
+      "witness": "an9.20",
+      "note": "2.5, 3.2: exactly same five defects/positive qualities, result elaboration, within Velāma narrative and graduated comparisons.",
+      "source": "https://suttacentral.net/an9.20",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "section_or_formula_only",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.147",
+      "witness": "mn110",
+      "note": "12.2, 23.2 same five virtues/defects, personal giving before respect in list; part of longer ethical comparison.",
+      "source": "https://suttacentral.net/mn110",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "section_or_formula_only",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.148",
+      "witness": "an5.36",
+      "note": "Timely gifts specified for traveler, sick, famine and new crops, different list; earlier chapter review retained.",
+      "source": "https://suttacentral.net/an5.36",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "whole_context_compared",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.148",
+      "witness": "an5.159",
+      "note": "2.8 same non-harm of self and others wording in teaching Dhamma, distinct application.",
+      "source": "https://suttacentral.net/an5.159",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "section_or_formula_only",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.148",
+      "witness": "an6.37",
+      "note": "Six qualities of giver and recipients, distinguishes joy before/during/after and recipient qualities; not a universal identical giving formula.",
+      "source": "https://suttacentral.net/an6.37",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "whole_context_compared",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.149",
+      "witness": "an5.89",
+      "note": "1–2: exact five factors and their opposites, but addressed to the trainee (sekha) rather than samayavimutta; prior chapter reread. Shared list does not identify the two statuses.",
+      "source": "https://suttacentral.net/an5.89",
+      "status": "reviewed_reused",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "reviewed_reused",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.149",
+      "witness": "mn29",
+      "note": "6.38–39, 7.1–3 explicitly distinguishes enduring release (asamayavimutti) as non-declinable and unshakeable liberation as heartwood, rather than collectedness or knowledge as final goal. The received Pāli reading of MN 29 is asamayavimokkha/asamayavimutti; Anālayo (2011, vol. 1, p. 199 n. 287) reports samaya variants in PTS and Siamese editions. Even with this variant, the received text explicitly excludes decline and calls the goal unshakeable; the previously reviewed EĀ 43.4 (T II 759a29–c28) has different tree imagery and emphasizes wisdom, with a warning that powers obtained through jhāna do not reach the ultimate goal. The shared functional distinction must not be made into an identical technical terminology.",
+      "source": "https://suttacentral.net/mn29",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "section_or_formula_only",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.149",
+      "witness": "an11.13",
+      "note": "10.3: simile of a monk asamayavimutta who sees no task left to do or repeat; context of Nandiya’s recollection. Not precise classification of samayavimutta.",
+      "source": "https://suttacentral.net/an11.13",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "section_or_formula_only",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.149",
+      "witness": "an5.95",
+      "note": "1.3: reviewing mind as released alongside four discriminations, different context. Reviewing release is not identical to attaining final irreversibility.",
+      "source": "https://suttacentral.net/an5.95",
+      "status": "reviewed_reused",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "reviewed_reused",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.150",
+      "witness": "an5.89",
+      "note": "First three dangers shared; AN 5.89/149 otherwise review of freedom/company, AN 5.150 food and faculties.",
+      "source": "https://suttacentral.net/an5.89",
+      "status": "reviewed_reused",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "reviewed_reused",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.149",
+      "witness": "an6.21",
+      "note": "2–4: three common distractions approved and repeated, followed by three additional factors.",
+      "source": "https://suttacentral.net/an6.21",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "section_or_formula_only",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.150",
+      "witness": "an6.31",
+      "note": "Same five factors as AN 5.150 plus delight in company; trainee context rather than samayavimutta.",
+      "source": "https://suttacentral.net/an6.31",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "whole_context_compared",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.150",
+      "witness": "an7.28",
+      "note": "1.6–2: six shared dangers with AN 6.31 and additional reflective assessment when communal work arises; not all work is rejected.",
+      "source": "https://suttacentral.net/an7.28",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "section_or_formula_only",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.150",
+      "witness": "an8.79",
+      "note": "1–2: six shared factors from AN 6.31 plus entanglement and proliferation; trainee context.",
+      "source": "https://suttacentral.net/an8.79",
+      "status": "reviewed_this_pass",
+      "method": "EBS pinned source/context comparison; directness limited to named scope",
+      "assessment": "whole_context_compared",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
+    },
+    {
+      "seed": "an5.149",
+      "witness": "ea43.4",
+      "note": "EBS prior direct whole-context witness record (study/source-context-audit.html#heartwood-and-supporting-conditions-20270102) reused: T II 759a29–c28, differently structured heartwood and wisdom foremost, warning against taking attainment powers as goal. Related via MN 29, not indexed direct AN 5.149 parallel.",
+      "source": "https://suttacentral.net/ea43.4",
+      "status": "reviewed_reused",
+      "method": "EBS earlier precise original-language witness review and reported edition variant; no independent new facsimile inspection",
+      "assessment": "reviewed_reused",
+      "review_source": "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
     }
   ],
   "prior_citation_leads": {
@@ -28074,7 +28494,8 @@
     "AN 5.101–110: four open indexed groups reviewed, three mentions retained (Mnd16 and Pvr7 actually read, Vb12 metadata only). SHT-sutta45 via AN 3.57 is a separate indirect lead, no exact source file returned; unindexed Indic and Tibetan searches and manuscript collation remain open. Fourteen MS variant strings verified. AN 5.102:1.1 PTS1ed kuppadhammopi differs substantially from received akuppadhammopi; do not harmonize.",
     "AN 5.111–120: zero direct, reverse or legacy indexed relation groups; targeted formula and indirect witness comparison, not absence of parallels. SF253 Wal 5.4 / SC 175 is wholly editorially supplied; SHT-sutta10 has no exact gateway file, and prior locus reviews do not establish this fivefold list. New direct Sanskrit, Tibetan and Gāndhārī discovery and independent collation remain open. Ten variant strings in six files checked. Gateway current-memory build failed with unrelated missing event scope; reused pinned archives and repository ledgers directly.",
     "AN 5.121–130: four indexed full/sectional relations reviewed, two Parivāra list mentions read at their actual loci; legacy groups mirror four. SF253 Wal 5.13–14 entirely supplied, not independent manuscript evidence. Indirect MN115 Tibetan D297, Up1.032, T776 and T1537.20 not newly checked for grave deeds; additional textual discovery and independent collation remain open. No modern clinical prediction inferred.",
-    "AN 5.131–140: 56 indexed groups (50 newly adjudicated, 2 earlier source records retained, 4 later-carrier mentions; two Niddesa loci read and two KV mentions not materialized). Nine matching legacy groups. Abbreviated training anchors reviewed as received, not expanded quotations. EĀ² 26 and Mahāsaṅghika PC69 read; AN3.14 discovered as near whole Pāli counterpart outside direct index. SF253 Wal 5.17 editorially supplied; no independent Sanskrit attestation there. Indirect T1536.8 and SHT-sutta62 locus-specific comparisons, further independent Indic/Tibetan discovery remain open; KV mentions not used doctrinally."
+    "AN 5.131–140: 56 indexed groups (50 newly adjudicated, 2 earlier source records retained, 4 later-carrier mentions; two Niddesa loci read and two KV mentions not materialized). Nine matching legacy groups. Abbreviated training anchors reviewed as received, not expanded quotations. EĀ² 26 and Mahāsaṅghika PC69 read; AN3.14 discovered as near whole Pāli counterpart outside direct index. SF253 Wal 5.17 editorially supplied; no independent Sanskrit attestation there. Indirect T1536.8 and SHT-sutta62 locus-specific comparisons, further independent Indic/Tibetan discovery remain open; KV mentions not used doctrinally.",
+    "AN 5.141–150: three indexed full/sectional groups adjudicated; three indexed later-carrier mentions not materialized (two distinct loci). Three matching legacy groups. EĀ² 16 read at T II 878b03–26; SĀ 282, DĀ 18, T 18, SĀ 743 directly compared in related MN 152/DN 28/SN 46.54 contexts. No claimed new direct Indic/Tibetan/Gāndhārī witness; unindexed multilingual discovery and full edition collation remain open. Puggalapaññatti and Kathāvatthu excluded as doctrinal grounds. Eighteen variants verified."
   ],
   "pilot_review": "_maintainers/anguttara/an5-pilot-20261230.md",
   "batch_reviews": [
@@ -28090,6 +28511,7 @@
     "_maintainers/anguttara/an5-communal-life-and-seclusion-20270102.md",
     "_maintainers/anguttara/an5-relationships-and-training-20270102.md",
     "_maintainers/anguttara/an5-illness-and-wellbeing-20270102.md",
-    "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md"
+    "_maintainers/anguttara/an5-royal-similes-and-training-20270102.md",
+    "_maintainers/anguttara/an5-discernment-perception-and-release-20270102.md"
   ]
 }
