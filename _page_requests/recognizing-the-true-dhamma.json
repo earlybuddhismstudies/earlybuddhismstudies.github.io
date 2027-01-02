@@ -7,7 +7,21 @@
   "summary": "How the early discourses test reported teachings, discern their fruits, preserve understanding and warn against decline — and how comparative research can help recover their earlier meaning.",
   "publication": "draft",
   "illustration": {
-    "alt": "Proposed sepia ink and wash of an ancient wooden drum with replacement pegs beside a quiet forest hermitage and palm-leaf manuscripts; no depiction of the Buddha."
+    "alt": "A symbolic sepia line drawing of a repaired wooden drum, spare pegs and a tied palm-leaf manuscript bundle, illustrating gradual change and transmission.",
+    "style_review": {
+      "standard": "white-lotus-linework-v1",
+      "reference": "assets/lotus/lotus.webp",
+      "method": "imagegen-reference",
+      "sha256": "041cac2bbfeca844e12f0c3a99ffac35b0d0ccda8d22cfb1e8a6a075b5acbdde",
+      "checks": [
+        "reference-compared",
+        "fine-sepia-linework",
+        "open-white-space",
+        "no-color-wash-or-heavy-scenery",
+        "source-appropriate-no-buddha",
+        "day-and-night-preview"
+      ]
+    }
   },
   "research": {
     "status": "partial",
