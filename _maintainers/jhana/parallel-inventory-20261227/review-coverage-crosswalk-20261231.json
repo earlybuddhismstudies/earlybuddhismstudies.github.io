@@ -81,8 +81,8 @@
     "routing_classes": {
       "review-record": 755,
       "related-or-bounded-record": 384,
-      "unresolved-or-locator-only": 46,
-      "mixed-review-and-gap-records": 34
+      "unresolved-or-locator-only": 40,
+      "mixed-review-and-gap-records": 40
     },
     "unmatched_source_records": 25
   },
@@ -585,6 +585,11 @@
       "blob": "4437c1d28e4cc84dabc2d1b104ec89834253c77b",
       "base_revision": "b85348699bd41d68b02e642e7bc8de825fc50069",
       "scope": "Hartmann/Wille 1997 p171: same Dunhuang 3510 codex, distinct London/Paris leaves and overlapping SF95/96. Hartmann/Wille 2010 pp369–374 direct supplemental ritual SHT X4300, fragment 4c incomplete meditation compound, not numbered dhyānas or canonical progression. No frozen route promotions. Reused current RTD and MN12 owner proof, exact print gaps retained."
+    },
+    "review-hartmann-concordance-pancatraya-sangiti-20270102.md": {
+      "blob": "59bc57d1701216dd3bd746fd80945ef533db73c3",
+      "base_revision": "503a4ef032b200f75c8024be71a9a7bfd13b3fb9",
+      "scope": "Exact DĀ(UH) Academy concordance plus direct later original Sanskrit BLSF Or.15009/642, /148; Or.15007/368 supplementary; joined /693+/91. Reuse verified EBS BLSF nos133/134,136,62/63/67, and tentative SHT III882b later edition. Original Hartmann and SHT prints remain partly open; six locator→mixed, zero gap closure."
     }
   },
   "review_references": [
@@ -7955,6 +7960,55 @@
       "kind": "related-or-bounded-record",
       "status": "Reused exact direct MN12 source audit; all nominated prints already bounded. RTD locator record requires reconciliation.",
       "notes": "Direct published bibliography, bounded adjacent source, or already documented owner evidence only; no new exact original edition closure."
+    },
+    {
+      "source": "review-hartmann-concordance-pancatraya-sangiti-20270102.md",
+      "locator": "mn102 / sf57",
+      "kind": "mixed-review-and-gap-records",
+      "status": "Direct BLSF III.1 pp444–445 /642 no126 exact older pp221–222; II.1 p196 /148 no127. Nos125,128,131 and older print open.",
+      "notes": "Direct published later-edition reading, reuse or precise bibliographic source only. Exact original print gaps maintained."
+    },
+    {
+      "source": "review-hartmann-concordance-pancatraya-sangiti-20270102.md",
+      "locator": "mn102 / sht-sutta24",
+      "kind": "mixed-review-and-gap-records",
+      "status": "Reuse direct Olalde Rico 2022 pp209–210 SHT III882b printed later transcription, tentative Brahmajāla/Pañcatraya, original lost; SHT IV32.1–6 pp109–110,33.1–7 pp155–158 and VII p233 remain unread.",
+      "notes": "Direct published later-edition reading, reuse or precise bibliographic source only. Exact original print gaps maintained."
+    },
+    {
+      "source": "review-hartmann-concordance-pancatraya-sangiti-20270102.md",
+      "locator": "mn12 / sf60",
+      "kind": "mixed-review-and-gap-records",
+      "status": "Academy concordance + Anālayo 2011 p105 n34 establishes nos133,134,135; prior EBS BLSF direct /144,/65 (nos133,134), /409 no135 and older pages remain uncollated.",
+      "notes": "Direct published later-edition reading, reuse or precise bibliographic source only. Exact original print gaps maintained."
+    },
+    {
+      "source": "review-hartmann-concordance-pancatraya-sangiti-20270102.md",
+      "locator": "dn28 / sf61",
+      "kind": "mixed-review-and-gap-records",
+      "status": "Academy concordance DĀ(UH) 136=/137,137=/408; reuse verified EBS direct BLSF II.1 pp189–190 no136 explicitly identified. No137 and old print open.",
+      "notes": "Direct published later-edition reading, reuse or precise bibliographic source only. Exact original print gaps maintained."
+    },
+    {
+      "source": "review-hartmann-concordance-pancatraya-sangiti-20270102.md",
+      "locator": "dn34 / sf50",
+      "kind": "mixed-review-and-gap-records",
+      "status": "Academy concordance nos62=/164,63=/379,67=/542 plus Anālayo exact pp135f,140. Reuse prior EBS direct later BLSF text, other items and original print open.",
+      "notes": "Direct published later-edition reading, reuse or precise bibliographic source only. Exact original print gaps maintained."
+    },
+    {
+      "source": "review-hartmann-concordance-pancatraya-sangiti-20270102.md",
+      "locator": "dn33 / sf62",
+      "kind": "mixed-review-and-gap-records",
+      "status": "DĀ(UH) no144 exact physical Or.15009/91 direct BLSF II.1 p160, joined Or.15007/693+/91 BLSF III.1 p177. Other nos138–143,145–146 and old print open.",
+      "notes": "Direct published later-edition reading, reuse or precise bibliographic source only. Exact original print gaps maintained."
+    },
+    {
+      "source": "review-hartmann-concordance-pancatraya-sangiti-20270102.md",
+      "locator": "mn39 / sht-sutta9",
+      "kind": "unresolved-or-locator-only",
+      "status": "Anālayo p256 n254 precise source locators I562 p250, VI1392 p113 and secondary correspondence to gradual training; no original printed page accessed. Remains locator.",
+      "notes": "Direct published later-edition reading, reuse or precise bibliographic source only. Exact original print gaps maintained."
     }
   ],
   "pairs": [
@@ -12116,9 +12170,10 @@
         "parallel-05.json",
         30
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "mixed-review-and-gap-records",
       "refs": [
-        540
+        540,
+        1093
       ]
     },
     {
@@ -12380,9 +12435,10 @@
         "parallel-05.json",
         52
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "mixed-review-and-gap-records",
       "refs": [
-        562
+        562,
+        1092
       ]
     },
     {
@@ -13156,11 +13212,12 @@
         "parallel-06.json",
         36
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "mixed-review-and-gap-records",
       "refs": [
         424,
         421,
-        1081
+        1081,
+        1090
       ]
     },
     {
@@ -21546,9 +21603,10 @@
         "parallel-04.json",
         95
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "mixed-review-and-gap-records",
       "refs": [
-        898
+        898,
+        1091
       ]
     },
     {
@@ -22741,9 +22799,10 @@
         "parallel-06.json",
         10
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "mixed-review-and-gap-records",
       "refs": [
-        998
+        998,
+        1088
       ]
     },
     {
@@ -22805,7 +22864,8 @@
       ],
       "routing_class": "unresolved-or-locator-only",
       "refs": [
-        1003
+        1003,
+        1094
       ]
     },
     {
@@ -22815,9 +22875,10 @@
         "parallel-06.json",
         11
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "mixed-review-and-gap-records",
       "refs": [
-        1004
+        1004,
+        1089
       ]
     }
   ],
