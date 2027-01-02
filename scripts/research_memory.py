@@ -177,6 +177,21 @@ def events(raw,blobs):
             r = dict(r, status='open', original_status=r['status'],
                      legacy_source_labels=list(r['sources']),
                      sources=sorted(r['blobs'])+[x for x in r['sources'] if x.startswith('https://')])
+        # Exact published reception/agency records used finding/next and
+        # bibliographic labels rather than note/limits and local source paths.
+        # Every recorded page blob was checked at its declared revision.
+        # Preserve immutable bytes/open status and original source labels.
+        reception_pins = {
+            'mn140-adhitthana-reception-20270102': ('ef97077e50961b436a4750f55dcdf51d7037151a', 'f8445915016edbefb9084cbac366f1cab657173a21969920bf4ffbf1a617dab2'),
+            'mn140-title-formula-reception-20270102': ('3d16740f027f7df1c79d3ba178a20aabe12979ed', '1a55106c06e1d3a5a1dbfa623a83077b19d8885c0d38f73f75577df26de7ef54'),
+            'an361-ma13-ethical-agency-20270102': ('6ff3802323620e5f9f09ab615e1de897868d5a46', '6e7d169ea699f15659dd9c7ac86f4bfc705e58a7b7f92e05eeccca030b368c86'),
+            'mn140-bendall-original-20270102': ('ae5c17cfb10c072eda67cd67aeb25b33354c1cb7', '2d4511d619906ee5ae8be47a51e81cba179baf834a1a4bce76048039fc3f76d7'),
+        }
+        pin = reception_pins.get(key)
+        if pin and r['revision'] == pin[0] and sha256(encode(r).encode()).hexdigest() == pin[1]:
+            r = dict(r, status='open', original_status=r['status'], note=r['finding'], limits=r.get('next', 'Printed edition only; underlying manuscripts not checked.'),
+                     legacy_source_labels=list(r['sources']),
+                     sources=sorted(r['blobs'])+[x for x in r['sources'] if x.startswith('https://')])
         if r['status'] not in ('open','reviewed','withdrawn') or not HEX.fullmatch(r['revision']):
             raise ValueError(key)
         # Two exact published open MN 122 checkpoints omitted the scope
