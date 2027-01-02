@@ -216,3 +216,6 @@ IP-152: SHT I 588/592 (pp261,263) bounded printed Mahāsudarśana evidence assoc
 
 ### #90 cross-study checkpoint 55 — further Sanskrit fragments
 IP-153: SHT I427 is monastic non-decline, not bojjhaṅga; SHT431 overlaps embedded Mahāsudarśana mortality/attachment/pervasion with SHT588/592 but exact repeated locus and missing name unknown; SHT585 eight earthquake causes, not eightfold path. SHT425 giving/heaven and SHT513 crossing context, no complete path list. No doctrinal grade or new graph identity. No new four-field/twelve-link equation. SHT582 catalogue lead (SĀ369–371) awaits EBS mapping and original Sanskrit reading; not an independent proof.
+
+
+- Cross-study IP-154 (#90): SHT I614 p273 reread confirms adjacency of dharma contemplation heading and four right efforts, but preceding explanation is lost. SHT I618 pp274–275 MPS14.16–24 contains conditioned fragility, signless concentration and island/refuge wording, but not the surviving four-field answer: distinguish overlap from identity and do not infer missing wording. SHT I694 pp314–315 preserves a distinct attainment context; no additional dependent-arising chain. Four exact Nagarasūtra constituent catalogues identified, underlying constituent text uninspected; SF154 composite already reviewed with limits.
