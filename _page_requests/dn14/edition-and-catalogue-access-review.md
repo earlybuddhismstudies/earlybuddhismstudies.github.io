@@ -56,3 +56,7 @@ See [the direct electronic Dergé and printed-source review](upayika-six-discour
 ## SF 296 original printed edition recovered
 
 Wille 2006, BLSF I, pp.94, 98, 144, three fragment objects, 21 printed line entries, directly inspected. See [detailed text and related-anchor review](sf296-and-related-anchor-review.md). Or.15003/89 gives local Mahāvadāna–Mahāparinirvāṇa adjacency; photographs remain unchecked. No additional catalogue target counted.
+
+## Related Fukita 1986 summary (Jhāna research handoff)
+
+[The publisher PDF](https://www.jstage.jst.go.jp/article/ibk1952/35/1/35_1_490/_pdf/-char/ja) (pp. 490–488) was directly examined through text extraction, with the [marked original Sanskrit control](https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/san/sutta/sf/sf36_root-san.json) SF36:35–46,72.3–6. The article explicitly calls itself a summary of a work on common tradition and local development, citing Hōnen Gakkai Ronso no. 7 (1986), whereas [SF34 metadata](https://cir.nii.ac.jp/crid/2120870839759501568?lang=en) gives no. 6 (1988), pp. 5–22. Do not equate the editions without resolving that discrepancy. The birth and marks passages compare lexical forms and grouped versus repeated formulas, with supply/damage limits; neither a numbered dhyāna nor a new manuscript is established. Exact SF34 remains outstanding; no visual reading of the original pages or manuscripts. [Detailed cross-project handoff](../../_maintainers/jhana/parallel-inventory-20261227/review-dn14-fukita-1986-summary-20270102.md).

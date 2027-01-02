@@ -2,7 +2,7 @@
   "schema_version": 1,
   "study": "one-path-many-perspectives",
   "issue": 90,
-  "scope": "Endpoint disposition audit for 74 explicitly bounded families or related-target subfamilies, including contextual Arthavistara inventory; not all project families. Exact frozen keys, both directions, body and sectional relations included where indexed; newly identified owner leads explicitly labeled. Duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation. Dispositions are not a count of independent recensions. All currently inventoried AvDh edition leads have dispositions; unread separate editions, wider target discovery and independent specialist collation are not exhausted.",
+  "scope": "Endpoint disposition audit for 78 explicitly bounded families or related-target subfamilies, including contextual Arthavistara inventory; not all project families. Exact frozen keys, both directions, body and sectional relations included where indexed; newly identified owner leads explicitly labeled. Duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation. Dispositions are not a count of independent recensions. All currently inventoried AvDh edition leads have dispositions; unread separate editions, wider target discovery and independent specialist collation are not exhausted.",
   "parallel_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
   "primary_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
   "status_vocabulary": {
@@ -6767,15 +6767,327 @@
           "scope": "Direct pinned Pāli Thag16.9:24.1–4 vs DN18:10.6–9; first two lines same fourteen rebirths, third verb and fourth wording differ; Anuruddha vs Janavasabha, not path formula."
         }
       ]
+    },
+    {
+      "seeds": [
+        "an5.21",
+        "an5.22",
+        "an5.24",
+        "an5.168",
+        "an6.50",
+        "an7.65",
+        "an8.81",
+        "an10.3",
+        "an10.4",
+        "an11.3",
+        "an11.4"
+      ],
+      "notes": "Frozen rows190/235/468/471/474/517/594 exact nineteen unique bodies, full/resembling subgroups. All earlier owner reviews reused at received-text scope, not fresh collation. AN10.2/11.2/MĀ43 IP-173 distinct family; no silent interpolation.",
+      "endpoints": [
+        {
+          "id": "an5.21",
+          "relationship": "seed / indexed full and resembling clusters",
+          "status": "reviewed",
+          "evidence": "IP-174 AN5 owner conditions b5a08c0bbb3c8d148a15ec718a476e5258439f2c and resentment 31de371bb84f8ee53ecd84547da04f5e51abf0d4",
+          "scope": "Owner direct received Pāli. Respect, proper conduct, trainee qualities, fulfilled conduct/right view/right collectedness."
+        },
+        {
+          "id": "an5.22",
+          "relationship": "seed / indexed full and resembling clusters",
+          "status": "reviewed",
+          "evidence": "IP-174 AN5 owner conditions b5a08c0bbb3c8d148a15ec718a476e5258439f2c and resentment 31de371bb84f8ee53ecd84547da04f5e51abf0d4",
+          "scope": "Owner direct received Pāli. Respect series, ending three aggregates conduct/collectedness/wisdom."
+        },
+        {
+          "id": "an5.24",
+          "relationship": "seed / indexed full and resembling clusters",
+          "status": "reviewed",
+          "evidence": "IP-174 AN5 owner conditions b5a08c0bbb3c8d148a15ec718a476e5258439f2c and resentment 31de371bb84f8ee53ecd84547da04f5e51abf0d4",
+          "scope": "Owner direct received Pāli. Short conduct, right collectedness, knowing as it is, disenchantment/dispassion, knowledge/vision release; tree foliage."
+        },
+        {
+          "id": "an5.168",
+          "relationship": "seed / indexed full and resembling clusters",
+          "status": "reviewed",
+          "evidence": "IP-174 AN5 owner conditions b5a08c0bbb3c8d148a15ec718a476e5258439f2c and resentment 31de371bb84f8ee53ecd84547da04f5e51abf0d4",
+          "scope": "Owner direct received Pāli. Same short series, Sāriputta, no ellipsis marking shorter transition."
+        },
+        {
+          "id": "an6.50",
+          "relationship": "seed / indexed full and resembling clusters",
+          "status": "reviewed",
+          "evidence": "IP-174 AN5 owner conditions b5a08c0bbb3c8d148a15ec718a476e5258439f2c and resentment 31de371bb84f8ee53ecd84547da04f5e51abf0d4",
+          "scope": "Owner direct received Pāli. Adds sense restraint backwards."
+        },
+        {
+          "id": "an7.65",
+          "relationship": "seed / indexed full and resembling clusters",
+          "status": "reviewed",
+          "evidence": "IP-174 AN5 owner conditions b5a08c0bbb3c8d148a15ec718a476e5258439f2c and resentment 31de371bb84f8ee53ecd84547da04f5e51abf0d4",
+          "scope": "Owner direct received Pāli. Adds moral conscience and concern."
+        },
+        {
+          "id": "an8.81",
+          "relationship": "seed / indexed full and resembling clusters",
+          "status": "reviewed",
+          "evidence": "IP-174 AN5 owner conditions b5a08c0bbb3c8d148a15ec718a476e5258439f2c and resentment 31de371bb84f8ee53ecd84547da04f5e51abf0d4",
+          "scope": "Owner direct received Pāli. Adds mindfulness and clear comprehension."
+        },
+        {
+          "id": "an10.3",
+          "relationship": "seed / indexed full and resembling clusters",
+          "status": "reviewed",
+          "evidence": "IP-174 AN5 owner conditions b5a08c0bbb3c8d148a15ec718a476e5258439f2c and resentment 31de371bb84f8ee53ecd84547da04f5e51abf0d4",
+          "scope": "Owner direct received Pāli. Affective sequence from non-regret through gladness, joy, calming, happiness."
+        },
+        {
+          "id": "an10.4",
+          "relationship": "seed / indexed full and resembling clusters",
+          "status": "reviewed",
+          "evidence": "IP-174 AN5 owner conditions b5a08c0bbb3c8d148a15ec718a476e5258439f2c and resentment 31de371bb84f8ee53ecd84547da04f5e51abf0d4",
+          "scope": "Owner direct received Pāli. Sāriputta counterpart, abbreviated received version."
+        },
+        {
+          "id": "an11.3",
+          "relationship": "seed / indexed full and resembling clusters",
+          "status": "reviewed",
+          "evidence": "IP-174 AN5 owner conditions b5a08c0bbb3c8d148a15ec718a476e5258439f2c and resentment 31de371bb84f8ee53ecd84547da04f5e51abf0d4",
+          "scope": "Owner direct received Pāli. Elevenfold, separates disenchantment/dispassion."
+        },
+        {
+          "id": "an11.4",
+          "relationship": "seed / indexed full and resembling clusters",
+          "status": "reviewed",
+          "evidence": "IP-174 AN5 owner conditions b5a08c0bbb3c8d148a15ec718a476e5258439f2c and resentment 31de371bb84f8ee53ecd84547da04f5e51abf0d4",
+          "scope": "Owner direct received Pāli. Sāriputta counterpart, separates disenchantment/dispassion."
+        },
+        {
+          "id": "ma44",
+          "relationship": "indexed full and resembling clusters",
+          "status": "reviewed",
+          "evidence": "IP-174 AN5 owner conditions b5a08c0bbb3c8d148a15ec718a476e5258439f2c and resentment 31de371bb84f8ee53ecd84547da04f5e51abf0d4",
+          "scope": "Owner original Chinese whole received document. T I485c23–486a03 forgetting/lack of right knowledge or opposites."
+        },
+        {
+          "id": "ma45",
+          "relationship": "indexed full and resembling clusters",
+          "status": "reviewed",
+          "evidence": "IP-174 AN5 owner conditions b5a08c0bbb3c8d148a15ec718a476e5258439f2c and resentment 31de371bb84f8ee53ecd84547da04f5e51abf0d4",
+          "scope": "Owner original Chinese whole received document. T I486a07–19 conscience/concern, love/reverence, confidence, right reflection, mindfulness/right knowledge."
+        },
+        {
+          "id": "ma46",
+          "relationship": "indexed full and resembling clusters",
+          "status": "reviewed",
+          "evidence": "IP-174 AN5 owner conditions b5a08c0bbb3c8d148a15ec718a476e5258439f2c and resentment 31de371bb84f8ee53ecd84547da04f5e51abf0d4",
+          "scope": "Owner original Chinese whole received document. T I486a23–b21 Sāriputta, bark simile, non-regret and affective intermediates."
+        },
+        {
+          "id": "ma47",
+          "relationship": "indexed full and resembling clusters",
+          "status": "reviewed",
+          "evidence": "IP-174 AN5 owner conditions b5a08c0bbb3c8d148a15ec718a476e5258439f2c and resentment 31de371bb84f8ee53ecd84547da04f5e51abf0d4",
+          "scope": "Owner original Chinese whole received document. T I486b24–c01 starts precepts."
+        },
+        {
+          "id": "ma48",
+          "relationship": "indexed full and resembling clusters",
+          "status": "reviewed",
+          "evidence": "IP-174 AN5 owner conditions b5a08c0bbb3c8d148a15ec718a476e5258439f2c and resentment 31de371bb84f8ee53ecd84547da04f5e51abf0d4",
+          "scope": "Owner original Chinese whole received document. T I486c04–19 Sāriputta, roots simile and affective intermediates."
+        },
+        {
+          "id": "ma49",
+          "relationship": "indexed full and resembling clusters",
+          "status": "reviewed",
+          "evidence": "IP-174 AN5 owner conditions b5a08c0bbb3c8d148a15ec718a476e5258439f2c and resentment 31de371bb84f8ee53ecd84547da04f5e51abf0d4",
+          "scope": "Owner original Chinese whole received document. T I486c23–487a13 respect/proper conduct, training, virtue, collectedness, wisdom, liberation, knowledge/vision."
+        },
+        {
+          "id": "ma50",
+          "relationship": "indexed full and resembling clusters",
+          "status": "reviewed",
+          "evidence": "IP-174 AN5 owner conditions b5a08c0bbb3c8d148a15ec718a476e5258439f2c and resentment 31de371bb84f8ee53ecd84547da04f5e51abf0d4",
+          "scope": "Owner original Chinese whole received document. Owner full received context in MĀ44–50; corresponding respect and training family, distinct series."
+        },
+        {
+          "id": "sa495",
+          "relationship": "indexed full and resembling clusters",
+          "status": "reviewed",
+          "evidence": "IP-174 AN5 owner conditions b5a08c0bbb3c8d148a15ec718a476e5258439f2c and resentment 31de371bb84f8ee53ecd84547da04f5e51abf0d4",
+          "scope": "Owner original Chinese whole received document. T II129a09–26 confidence/delight and rejoicing, no explicit regret term, ends nirvāṇa without remainder; different tree parts."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "an5.134",
+        "an5.135",
+        "an5.136"
+      ],
+      "notes": "No exact frozen index rows for these three seeds; contextual owner comparisons, not full parallels. AN5.121/AN10.2 already separately registered; distinguish reasonable aspiration from sufficiency.",
+      "endpoints": [
+        {
+          "id": "an5.134",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-174 direct Pāli recheck + AN5 royal-similes owner 1c6c2d7155acc9062c61ca0a19d9d0d9fdf785cb",
+          "scope": "Direct pinned Pāli §3.3–12 conduct, learning, energy, wisdom ripen in fifth liberation; wisdom sees arising/passing."
+        },
+        {
+          "id": "an5.135",
+          "relationship": "related context",
+          "status": "reviewed",
+          "evidence": "IP-174 direct Pāli recheck + AN5 royal-similes owner 1c6c2d7155acc9062c61ca0a19d9d0d9fdf785cb",
+          "scope": "Direct Pāli §3.3–8/4: confidence, health suited to striving, honesty, energy, wisdom."
+        },
+        {
+          "id": "an5.136",
+          "relationship": "related context",
+          "status": "reviewed",
+          "evidence": "IP-174 direct Pāli recheck + AN5 royal-similes owner 1c6c2d7155acc9062c61ca0a19d9d0d9fdf785cb",
+          "scope": "Direct Pāli §3.3–7/4: conduct, learning, mind firmly established in four satipaṭṭhānas, energy, wisdom."
+        },
+        {
+          "id": "an5.53",
+          "relationship": "contextual formula",
+          "status": "reviewed",
+          "evidence": "IP-174 direct Pāli recheck + AN5 royal-similes owner 1c6c2d7155acc9062c61ca0a19d9d0d9fdf785cb",
+          "scope": "Owner whole received five factors of striving, exact formula AN5.135, not full parallel."
+        },
+        {
+          "id": "mn85#58.1–9",
+          "relationship": "contextual formula",
+          "status": "bounded",
+          "evidence": "IP-174 direct Pāli recheck + AN5 royal-similes owner 1c6c2d7155acc9062c61ca0a19d9d0d9fdf785cb",
+          "scope": "Owner earlier AN5.53 same five factors; particular section only."
+        },
+        {
+          "id": "mn90#10.6–14",
+          "relationship": "contextual formula",
+          "status": "bounded",
+          "evidence": "IP-174 direct Pāli recheck + AN5 royal-similes owner 1c6c2d7155acc9062c61ca0a19d9d0d9fdf785cb",
+          "scope": "Owner earlier AN5.53 same five, equal capacity independent of caste."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "an5.115",
+        "an5.256"
+      ],
+      "notes": "No frozen exact AN5.115/256 edge. Selected formula context DN33/DĀ9/T12/SF253 row691/1276 broad collection-level, not a whole-collection audit. SĀ/DĀ and other fragments not assumed to preserve exact formula; AN9.69 already IP-163. SF253 Wal5.4 entire supplied, excluded as independent surviving wording. DĀ9 selected different locus from IP-172.",
+      "endpoints": [
+        {
+          "id": "an5.115",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-174 AN5 relationships and training f31a69253b25f3c6b804fd233134ad724e6c9709, ordination 5b4ddda719e28be1e1afe1b101759e231cd1cb6b; direct Pāli recheck AN5.115/256",
+          "scope": "Direct original §§1–2 five stinginesses, nuns and favorable/unfavorable rebirth."
+        },
+        {
+          "id": "an5.224",
+          "relationship": "related context",
+          "status": "reviewed",
+          "evidence": "IP-174 AN5 relationships and training f31a69253b25f3c6b804fd233134ad724e6c9709, ordination 5b4ddda719e28be1e1afe1b101759e231cd1cb6b; direct Pāli recheck AN5.115/256",
+          "scope": "Owner §§1–2 dangers too long residence vs moderate stay."
+        },
+        {
+          "id": "an5.240",
+          "relationship": "related context",
+          "status": "reviewed",
+          "evidence": "IP-174 AN5 relationships and training f31a69253b25f3c6b804fd233134ad724e6c9709, ordination 5b4ddda719e28be1e1afe1b101759e231cd1cb6b; direct Pāli recheck AN5.115/256",
+          "scope": "Owner §§1–2 resident monk, same rebirth contrast."
+        },
+        {
+          "id": "an5.254",
+          "relationship": "related context",
+          "status": "reviewed",
+          "evidence": "IP-174 AN5 relationships and training f31a69253b25f3c6b804fd233134ad724e6c9709, ordination 5b4ddda719e28be1e1afe1b101759e231cd1cb6b; direct Pāli recheck AN5.115/256",
+          "scope": "Owner §§1.3–5 five, Dhamma withholding especially blameworthy."
+        },
+        {
+          "id": "an5.255",
+          "relationship": "related context",
+          "status": "reviewed",
+          "evidence": "IP-174 AN5 relationships and training f31a69253b25f3c6b804fd233134ad724e6c9709, ordination 5b4ddda719e28be1e1afe1b101759e231cd1cb6b; direct Pāli recheck AN5.115/256",
+          "scope": "Owner §§1–5 holy life for abandonment/cutting off five."
+        },
+        {
+          "id": "an5.256",
+          "relationship": "related context",
+          "status": "reviewed",
+          "evidence": "IP-174 AN5 relationships and training f31a69253b25f3c6b804fd233134ad724e6c9709, ordination 5b4ddda719e28be1e1afe1b101759e231cd1cb6b; direct Pāli recheck AN5.115/256",
+          "scope": "Direct Pāli §§1–2 abandoning necessary to capacity (bhabbo), not sufficient or permanent eradication."
+        },
+        {
+          "id": "an5.257-263",
+          "relationship": "received abbreviated range",
+          "status": "reviewed",
+          "evidence": "IP-174 AN5 relationships and training f31a69253b25f3c6b804fd233134ad724e6c9709, ordination 5b4ddda719e28be1e1afe1b101759e231cd1cb6b; direct Pāli recheck AN5.115/256",
+          "scope": "Owner received range extends to three further jhānas and four fruits; retain received abbreviated form."
+        },
+        {
+          "id": "dn33#2.1.16–17",
+          "relationship": "formula context",
+          "status": "bounded",
+          "evidence": "IP-174 AN5 relationships and training f31a69253b25f3c6b804fd233134ad724e6c9709, ordination 5b4ddda719e28be1e1afe1b101759e231cd1cb6b; direct Pāli recheck AN5.115/256",
+          "scope": "Owner exact recitation formula, no gender restriction or rebirth statement."
+        },
+        {
+          "id": "da9#T I51b23–24",
+          "relationship": "formula context",
+          "status": "bounded",
+          "evidence": "IP-174 AN5 relationships and training f31a69253b25f3c6b804fd233134ad724e6c9709, ordination 5b4ddda719e28be1e1afe1b101759e231cd1cb6b; direct Pāli recheck AN5.115/256",
+          "scope": "Owner exact five corresponding possessive jealousies, not IP-172's following perception list."
+        },
+        {
+          "id": "t12#T I230a24–25",
+          "relationship": "formula context",
+          "status": "bounded",
+          "evidence": "IP-174 AN5 relationships and training f31a69253b25f3c6b804fd233134ad724e6c9709, ordination 5b4ddda719e28be1e1afe1b101759e231cd1cb6b; direct Pāli recheck AN5.115/256",
+          "scope": "Owner first two food/drink and good affairs; do not harmonize."
+        },
+        {
+          "id": "sf253#wal5.4",
+          "relationship": "editorial restoration only",
+          "status": "excluded",
+          "evidence": "IP-174 AN5 relationships and training f31a69253b25f3c6b804fd233134ad724e6c9709, ordination 5b4ddda719e28be1e1afe1b101759e231cd1cb6b; direct Pāli recheck AN5.115/256",
+          "scope": "Owner SC175 fully supplied span, varṇa before lābha; not surviving independent wording."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "an5.170",
+        "sa484"
+      ],
+      "notes": "Frozen row454 full direct group; direct Pāli recheck with earlier complete Chinese owner original. Refined attainments not identical to release; temporal comparison not silently normalized.",
+      "endpoints": [
+        {
+          "id": "an5.170",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-174 AN5 owner conditions b5a08c0bbb3c8d148a15ec718a476e5258439f2c and resentment 31de371bb84f8ee53ecd84547da04f5e51abf0d4",
+          "scope": "Direct Pāli §§1–5 incl uddāna, Bhaddaji's initial answers and Ānanda's redirect, §4 anantarā influx extinction upon seeing/hearing/pleasure/perception/existence."
+        },
+        {
+          "id": "sa484",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-174 AN5 owner conditions b5a08c0bbb3c8d148a15ec718a476e5258439f2c and resentment 31de371bb84f8ee53ecd84547da04f5e51abf0d4",
+          "scope": "Owner T II123b20–c20, five experiences, 次第 (successively) and final observation as it is; preserve distinction."
+        }
+      ]
     }
   ],
   "counts": {
-    "families": 74,
+    "families": 78,
     "endpoint_dispositions_including_seed_groups_aliases_and_exclusions": {
-      "reviewed": 356,
-      "bounded": 397,
+      "reviewed": 388,
+      "bounded": 402,
       "unavailable": 42,
-      "excluded": 63,
+      "excluded": 64,
       "pending": 0
     }
   },
@@ -6819,6 +7131,7 @@
     "IP-170: five added groups and one existing-family contextual MA222; 59 dispositions, mainly exact prior owner/direct review reuse. SN43.1–44/SĀ890; SN46.54/57–76/SĀ741–747 (avoid duplicate SN46.68/SĀ742); SN47.46/SĀ637 and sectional/later relations; SN47.13–14/SĀ638–639/EĀ26.9; SN22.43/SĀ36 direct originals reread. 64 groups/767 entries. No new physical collation, four Tripāṭhī exact transcriptions and final render/live QA open.",
     "IP-171: shared shore verses owner review + direct SĀ771; AN10.60/D38 exact received owner review, contextual SN45.155/SN48.54/SN45.140 reconciled. 66 families/793 dispositions. No new physical collation; Q754 printed edition uncollated. Remaining reader-link reconciliation (flexible perception and illness next), Tripāṭhī exact constituent transcriptions and final render/live QA open.",
     "IP-172: flexible perception, illness and serial perception lists (three groups); SĀ536 original directly read, SHT VI1226 fr22Vc–24V exact prior jhāna print witness reused, four Pāli short units directly rechecked. 69 families/818 dispositions; no new physical collation; next reader-link reconciliation, Tripāṭhī exact constituent transcriptions and final render/live QA open.",
-    "IP-173: five groups: aggregate/sense collectedness, AN10.2/11.2/MĀ43, MN2 body/formula, DN18 support/progression with six exact SHT-sutta37 print constituents and directly reread verse. 74 families/858 dispositions; no new physical collation; further reader-link reconciliation and remaining Tripāṭhī exact transcriptions/live QA."
+    "IP-173: five groups: aggregate/sense collectedness, AN10.2/11.2/MĀ43, MN2 body/formula, DN18 support/progression with six exact SHT-sutta37 print constituents and directly reread verse. 74 families/858 dispositions; no new physical collation; further reader-link reconciliation and remaining Tripāṭhī exact transcriptions/live QA.",
+    "IP-174: four groups AN5.168 family 19 bodies, AN5.134–136 contextual aspirations, AN5.115/256 stinginess with selected Chinese/formula and SF253 supplied exclusion, AN5.170/SĀ484. Six pinned Pāli units directly rechecked; remaining prior direct owner originals reused. 78 families/896 dispositions; open MN115 body and other reader-link reconciliation, Tripāṭhī exact edition/visual/live QA."
   ]
 }

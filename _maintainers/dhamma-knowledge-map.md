@@ -390,3 +390,6 @@ MN38:30/40 contrasts appropriation and nonappropriation of all three kinds of fe
 
 
 - IP-173 handoff: IP-24 collectedness/knowing cross-family source registers reconciled (SN22.5–6/SĀ59–60/65, SN35.99/160/SĀ207, AN10.2/11.2/MĀ43); shared formula with SN56.1/SĀ429 already registered separately. MN2 body/section/variant review reused, AN6.58 six methods; EĀ40.6 base six/body seven and Song/Yuan/Ming restore missing labels; Tibetan Up2.069 aggregate arising/cessation then seven factors. DN18/DĀ4/T9 support/progression difference, SHT-sutta37 six prior print constituents and newly checked narrative verse relation. No new graph grade, independent manuscript or complete corpus claim.
+
+
+- IP-174 handoff: AN5.168/5.24 ethical support family exact 19-body network rows190/235/468/471/474/517/594, earlier owner originals reused; MĀ46/48 bark/roots and SĀ495 no explicit regret term, short Pāli not ellipsis. AN5.134–136 aspiration vs fruit, AN5.121 illness countercontrol; AN5.115/256 stinginess abandonment necessary for capacity, AN9.69 satipaṭṭhāna, DĀ9/T12 variants, SF253 Wal5.4 supplied only; AN5.170/SĀ484 anantarā/次第 and liberating function. No new graph grade, physical collation or exhaustive source claim.
