@@ -316,3 +316,6 @@ IP-148 CO-10 direct owner contact conjunction/succession controls: SĀ273, SĀ21
 
 ### Integrated-path #90 checkpoint 52 — feeling and paired contemplation
 IP-149/150 G20 owner original EBT comparison: Snp3.12 explicitly integrates four truths, paired conditional arising/cessation, and seeing feeling pass at repeated contact; MN137/MĀ163 deliberate ethical-affective supersession and reversed local sequence, MN10 feeling pairs and distinct SN36.31 usage. Contextual support for integrated contemplation/development; no exclusive technique, identity or new graph edge/grade. Exact nine verse relations individually dispositioned, no verified additional nutriment stanza. No reliance on later doctrinal commentary, no independent new manuscript reading.
+
+### Integrated-path #90 checkpoint 53 — SF289 edition access
+IP-151 direct printed transcription and apparatus: Or.15003/236 BLSF I p137 preserves damaged truth/cessation/renewed-existence wording; other SF289 page loci narrative or preservation context. No new graph identity, grade or seven-group enumeration. Five formerly unavailable page entries bounded; retain editorial restorations and unknown gaps.
