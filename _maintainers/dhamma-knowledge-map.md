@@ -330,3 +330,6 @@ IP-153: SHT I427 is monastic non-decline, not bojjhaṅga; SHT431 overlaps embed
 
 
 - IP-154 / #90: SHT I618 pp274–275 (MPS14.16–24,28.46–29.4) juxtaposes effort, pain, signless concentration, conditioned separation and refuge; no surviving four-field answer or twelve-link series. SHT I694 pp314–315 (MPS42.13–44.5) preserves distinct attainment narrative and damaged arising/decay verse. No identity edge or causal clinical assertion. Four Nagarasūtra constituent catalogue gaps recorded separately from composite SF154; no independent recensions added.
+
+
+- IP-155 / #90: SHT III1002 p261 probable MPS10.8–14 preserves damaged motivation/contemplation expressions, full sequences in comparative notes only; no identity edge. SHT III967b p227 belongs to CPS27d.6–e.4, not MPS; traces of arising/decay and self-attribution, full rūpa formula in comparative note only. SHT1001 contextual nourishment/hindrances fragment and SHT IX2509 contextual grounds of liberation separately bounded, discourse identities not established. SHT IX2491 cart episode and 2508 nimitta traces not named attainment formulas. No new graph equation or temporal ordering.
