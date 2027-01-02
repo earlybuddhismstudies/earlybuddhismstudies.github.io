@@ -1,0 +1,19 @@
+# Recognizing the True Dhamma — Prasādanīya and Mahāparinirvāṇa fragments, 2027-01-02
+
+Previous verified checkpoint: aa599a51479c666851b4850c1bb52ce59f8c763b. Pinned parent at this pass: 5a88b1aada2dcaefa159ee3e9a82530968a85f7e.
+
+## Findings and scope
+- Prasādanīya offers a concrete numerical variation. Or.15009/565 (Nagashima 2015, pp. 393–395), verso 2, reads katame saptaḥ (which seven?), corresponding to the seven benefits declared in DĀ 17 (T I 75a27–b3), whereas DN 29:25 (DN III 132.12–29) enumerates four fruits. SHT IV 32, fragment 66, likewise preserves saptaphalā in the mnemonic summary. The Sanskrit recto preserves parts of a contrast involving sense pleasures, abandonment and seclusion; it does not preserve the complete jhāna formula. The Pāli and Chinese discourse contexts affirm wholesome pleasure while rejecting harmful pleasure. The difference in numerical grouping does not establish chronological priority, corruption or the origin of a separate meditation procedure.
+- Or.15009/406 (Hirabayashi 2015, pp. 277–278) preserves parts of mindfulness and views passages, followed by mnemonic material; the verso belongs to the Pañcatrayasūtra. Hirabayashi's printed comparison of SHT IV 32, fragment 66, labels the discourse and mnemonic side 66r and the subsequent protective invocation 66v. These distinct manuscript continuations show different textual juxtapositions, not a demonstrated historical sequence of doctrinal change. The earlier EBS side labels differ from Hirabayashi's; this review cites his edition explicitly rather than resolving the orientation without further collation.
+- The extremely small Or.15015/266 (Wille 2015, p. 531) is a tentative Mahāparinirvāṇa §24.5–41 identification. Repeated wording prevents the editor from assigning recto and verso; the longer comparison passages are his reconstructions based on Waldschmidt. This is a grade-C lead, not a separate full witness to either acceptance or rejection under the great standards. DĀG fols. 283–284 are cited only through Nagashima's tentative comparison (note 64); the full DiSimone edition and original Waldschmidt apparatus remain inaccessible in this review.
+
+Register: `_maintainers/reviews/true-dhamma-prasadaniya-mps-fragments-20270102.json`. PDF hash and exact loci recorded there. EBS retained edition used first. Publisher/catalogue access check for original Waldschmidt and full DiSimone did not yield text. Earlier EBS direct context checks retained. No independent manuscript surface, original apparatus or complete DĀG collation claimed. No chronological direction or hypothesis confirmation solely from numeric variance.
+
+## Propagation
+English reader coverage and preservation, full coverage dossier, manifest and Swedish locale; From Contemplation reader/dossier, manifest and existing Swedish reader locale, comparative with Swedish keys. Source-context audit propagation is prepared but deferred owing to concurrent changes; reapply the new section and matching Swedish keys to a fresh main snapshot. Preserve previous coverage. 
+
+## Next
+Prioritize scope closure and actual page-review evidence. Review the current draft with desktop/mobile and editorial checks using a real browser artifact, and supply actual publication approval against exact current digest; no fabricated review. Earlier inaccessible edition/fragment leads remain explicitly classified. Recheck live public deployment and relevant dependencies. The EBS page remains a draft pending verified approval.
+
+## Local quality check
+Page factory generated the draft preview with input digest `56dcb7be1169d1e794761e2e199900f20875a1fee41a5dc43d7e60cade052944`. Only the four actual approval requirements remain; no content or source blockers. ScopeParser: 401 texts, 399 Swedish keys, no retired keys, two deliberately English preview-only notices. This does not certify the full workspace, dependent page, visual or public deployment.
