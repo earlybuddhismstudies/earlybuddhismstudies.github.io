@@ -2,7 +2,7 @@
   "schema_version": 1,
   "study": "one-path-many-perspectives",
   "issue": 90,
-  "scope": "Endpoint disposition audit for 39 explicitly bounded families or related-target subfamilies; not all project families. Exact frozen keys, both directions, body and sectional relations included; duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation. Zero pending does not imply unread separate editions or future discovery are exhausted.",
+  "scope": "Endpoint disposition audit for 40 explicitly bounded families or related-target subfamilies; not all project families. Exact frozen keys, both directions, body and sectional relations included; duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation. Zero pending does not imply unread separate editions or future discovery are exhausted.",
   "parallel_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
   "primary_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
   "status_vocabulary": {
@@ -2094,8 +2094,8 @@
           "id": "t6",
           "relationship": "resembling section aliases",
           "status": "bounded",
-          "evidence": "IP-102",
-          "scope": "T I 181a25–c05 eight groups, efforts/mindfulness/collection/wisdom correspond to efforts/establishments/dhyānas/truths; faith 四喜"
+          "evidence": "IP-102, IP-134",
+          "scope": "T I 181a25–c05 eight groups, efforts/mindfulness/collection/wisdom correspond to efforts/establishments/dhyānas/truths; faith 四喜; owner G18 direct T I178c27–179a21 Ambapālī encounter: four efforts, four inner/outer contemplations and discernment of what should/should not be done explicitly applied to concrete encounter. Different placement in DN16:2.12–13; monastic anti-lust setting, no universal exclusive sense-contact definition. T I176b29–c01 seated collectedness positive evidence."
         },
         {
           "id": "t7",
@@ -2170,9 +2170,9 @@
         {
           "id": "sf268",
           "relationship": "resembling",
-          "status": "unavailable",
-          "evidence": "IP-103",
-          "scope": "Waldschmidt1961a Reliquien pp375–385/reprint417–427. SLUB catalogue https://katalog.slub-dresden.de/id/0-1070065110 copy access/login; exact edition not obtained. Melzer composite shrine context not substitute"
+          "status": "bounded",
+          "evidence": "IP-103, IP-133",
+          "scope": "Owner DN16 final routing explicitly identifies SF268 as MPS Sondertext I / SF245 Wal25; §§25.1–24 GRETIL and pinned original examined directly by owner. Relic/caitya and confidence merits, not independent additional manuscript or proof that devotion alone suffices. Exact Waldschmidt 1961a printed article and apparatus remain inaccessible."
         },
         {
           "id": "sf272",
@@ -2185,8 +2185,8 @@
           "id": "sf285",
           "relationship": "resembling",
           "status": "bounded",
-          "evidence": "IP-103",
-          "scope": "New official exhibition catalogue https://hermesorder.no/docs/TracesGandharanBuddhism.pdf pp7–9, p9 original folio2 recto r1–3 life formation, Ānanda, drums/eight causes. Exact Wille2002 BMSC II pp17–24 not obtained; no list in extant printed three lines"
+          "evidence": "IP-103, IP-133",
+          "scope": "Prior exhibition excerpt plus EBS True Dhamma owner direct digital transcription and full printed Wille 2002 BMSC II pp17–24 (PDF pp32–39), five groups across four manuscripts, notes/apparatus. MS2379/uf4/5c non-decline fragments; MS2380/2,12 earthquake; MS2380/54b Putkasa partial conduct, heaven, merit and path-to-cessation terms; MS2382/uf37/3d and /67 Mahāsudarśana context and damaged collectedness/joy/pleasure language. Exact print access gap resolved, no full gradual formula or independent diplomatic collation."
         },
         {
           "id": "sf289",
@@ -3657,13 +3657,57 @@
           "scope": "Later reception, not independent early witnesses."
         }
       ]
+    },
+    {
+      "seeds": [
+        "sn35.245",
+        "sa1175"
+      ],
+      "notes": "G19 owner direct full received SN35.245 and SĀ1175 (legacy row 1925), Up6078 D4094 nyu41b.4–43b.7 direct full discourse quotation missing from that row. Gāndhārī RS20.1 distinct related city-contact simile; other context families routed in G19, not duplicate full parallels. Peking exact locators published but original edition not inspected.",
+      "endpoints": [
+        {
+          "id": "sn35.245",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-135",
+          "scope": "Owner G19 direct Pāli full received: city/body, six internal fields/gates, sati/guard, four elements/crossroads, consciousness/owner, nibbāna/message, paired samatha-vipassanā messengers and eightfold path."
+        },
+        {
+          "id": "sa1175",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-135",
+          "scope": "Owner G19 T II315b08–316a08 full: seated secluded reflection, four mindfulness guards, four consciousness stations/gates, inner fields/crossroads, right view/wall, four truths/message; 316a04 received 正觀 versus editorial 止觀, do not silently emend. Reports arahantship after diligent reflection."
+        },
+        {
+          "id": "up6.078 (D4094 nyu41b.4–43b.7)",
+          "relationship": "full quotation (manual)",
+          "status": "bounded",
+          "evidence": "IP-135",
+          "scope": "Owner G19 direct full quotation in later carrier: inner equipoise, four consciousness stations/gates, right view/wall, internal/external fields/streets, body-directed mindfulness guard, four truths/message, calm and insight pair/messengers. Q5595 thu80b6/82b1–2/83a2–4 published locators only, candidate scan inaccessible. Not another independent manuscript merely by edition."
+        },
+        {
+          "id": "RS20.1 (Suhadukha-sūtra)",
+          "relationship": "related simile (manual, not full parallel)",
+          "status": "bounded",
+          "evidence": "IP-135",
+          "scope": "Owner G19 Marino edited Gāndhārī transcription pp265–269 I.2–3 read: pleasure/pain conditioned at six bases, six-gate city, guard inference, lay refuge at lines10–11. No named satipaṭṭhāna, paired messengers or truth mapping. Not direct parallel to SN35.245; no fresh manuscript collation."
+        },
+        {
+          "id": "Q5595 thu80b6/82b1–2/83a2–4",
+          "relationship": "separate edition of Up6.078",
+          "status": "unavailable",
+          "evidence": "IP-135",
+          "scope": "Published exact folio locators (Anālayo 2019 pp38–40 nn67–75) only; G19 direct IIIF candidate image168 inaccessible, shell 502; no original edition read."
+        }
+      ]
     }
   ],
   "counts": {
-    "families": 39,
+    "families": 40,
     "endpoint_dispositions_including_seed_groups_aliases_and_exclusions": {
-      "reviewed": 178,
-      "bounded": 189,
+      "reviewed": 180,
+      "bounded": 192,
       "unavailable": 50,
       "excluded": 46,
       "pending": 0
@@ -3678,6 +3722,7 @@
     "MN43/MĀ211, Up3.064/9.008 and contextual AN4.175/SĀ251/AN5.25 checked IP-116; Peking exact quotation edition not collated. SHT physical-page access remains open; 2016 catalogue confirmed and SBB ALTO URLs inaccessible in web-only mode, not a new text reading.",
     "SN22.56/SĀ41, SN12.43–44/SN35.106–107 and SN46.3/68 direct comparison and owner reuse IP-118–120; remaining edition access and wider families still open.",
     "SN22.33–34/SN35.101–102/138–139/SĀ269/274 and MN109/SN22.82/SĀ58/Up7.006 checked IP-121–122; Peking Q5595 thu95a3 edition uncollated. SF289 exact page fragment URLs and screenshot reattempt insufficient; no new plate findings.",
-    "IP-128: 35 previously pending SHT/SF289 constituent entries now individually documented unavailable in current access environment (30 SHT, five exact BLSF printed pages), not reviewed; reopen only with restored image/PDF access or original edition supplied. Zero pending dispositions in scoped register does not exhaust later discovery, exact edition gaps or independent specialist collation."
+    "IP-128: 35 previously pending SHT/SF289 constituent entries now individually documented unavailable in current access environment (30 SHT, five exact BLSF printed pages), not reviewed; reopen only with restored image/PDF access or original edition supplied. Zero pending dispositions in scoped register does not exhaust later discovery, exact edition gaps or independent specialist collation.",
+    "IP-133–135: SF285 exact print gap closed by owner; SF268 alias digital §25 bounded, print still inaccessible; T6 context and city/RS20.1 owner G19 reused, Q5595 edition access open."
   ]
 }
