@@ -7,12 +7,26 @@
   "summary": "The life of Vipassī in DN 14 and its parallels connects recognition of ageing, sickness and death with causal inquiry, aggregate contemplation, awakening and teaching. The transmissions preserve important differences in the narrative and the practice.",
   "publication": "draft",
   "illustration": {
-    "alt": "Planned symbolic illustration of seven footprints and a tree; no figure of the Buddha."
+    "alt": "Symbolic fine-line drawing of seven footprints leading toward a tree, evoking the past Buddhas and the path to awakening.",
+    "style_review": {
+      "standard": "white-lotus-linework-v1",
+      "reference": "assets/lotus/lotus.webp",
+      "method": "imagegen-reference",
+      "sha256": "9177f8c20eff14c35b290579194f9e9ea7e14442f2a31426a937d6447b32069c",
+      "checks": [
+        "reference-compared",
+        "fine-sepia-linework",
+        "open-white-space",
+        "no-color-wash-or-heavy-scenery",
+        "source-appropriate-no-buddha",
+        "day-and-night-preview"
+      ]
+    }
   },
   "research": {
     "status": "partial",
-    "scope": "Complete received DN 14, DĀ 1, T 2, T 3, T 4 and EĀ 48.4; Sanskrit SF 36 §§1–280 in a lacunose critical edition, targeted manuscript and earlier-edition checks, Tibetan Mahāvadāna quotation, Vinaya birth parallels, published Uyghur fragment and related EBT passages; 80 connected identifiers assessed with bounded dispositions.",
-    "limitations": "Some earlier Sanskrit editions and non-SHT fragments, UF 10 printed edition, Peking Upāyikā, and remaining related anchors still require verification. No full separate Gāndhārī counterpart identified. No independent exhaustive manuscript review or final publication approval claimed.",
+    "scope": "Received DN 14, DĀ 1, T 2, T 3, T 4 and EĀ 48.4 compared at relevant loci, including the available digital Chinese apparatus; Sanskrit SF 36 §§1–280 in a lacunose critical edition, Recension II and non-SHT printed fragment apparatus, targeted earlier-edition and catalogue checks, Tibetan Mahāvadāna quotation, Vinaya birth parallels, published Uyghur fragment and related EBT passages; 80 connected identifiers assessed with bounded dispositions.",
+    "limitations": "Some earlier Sanskrit editions and original plates, the remaining Recension I apparatus, UF 10 printed edition, Brāhmī bilingual excerpts, Peking Upāyikā and some related anchors still require verification. No full separate Gāndhārī counterpart identified. No independent exhaustive manuscript review or final publication approval claimed.",
     "primary_sources": [
       "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn14_root-pli-ms.json",
       "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0001.xml",
@@ -30,7 +44,11 @@
       "https://iriab.soka.ac.jp/content/pdf/aririab/Vol.%20XXVIII%20%282025%29.pdf#page=249",
       "https://suttacentral.net/sn12.4/pli/ms",
       "https://suttacentral.net/sn12.65/pli/ms",
-      "https://suttacentral.net/ud4.6/pli/ms"
+      "https://suttacentral.net/ud4.6/pli/ms",
+      "https://archives.bukkyo-u.ac.jp/rp-contents/BP/0004/BP00040L020.pdf",
+      "https://content.staatsbibliothek-berlin.de/dms/PPN187953066X/1500/0/00000269.jpg",
+      "https://epub.ub.uni-muenchen.de/21376/1/21376.pdf",
+      "https://epub.ub.uni-muenchen.de/21375/1/21375.pdf"
     ]
   },
   "directory": {

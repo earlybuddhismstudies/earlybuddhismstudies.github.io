@@ -131,3 +131,7 @@ DN16:2.25–26 and SN47.9 define own/Dhamma refuge via the four establishments; 
 
 ### #90 cross-study checkpoint 29
 T6 T I187c09–19 directly distinguishes right view (truths and ordinary kamma), right mindfulness (four fields and impermanence, suffering, not-self and impurity), and right collectedness (four dhyānas). T5 T I163b11–24 has explicit arising/cessation in a separate narrative about lay deaths; T7 195b22–25 names ignorance and craving together as suffering's roots. Strong functional integration, not proof of an exclusive twelve-link definition for satipaṭṭhāna. IP-105.
+
+
+### #90 cross-study checkpoint 30
+AN4.14 cultivation = seven awakening factors; SĀ879 cultivation = four fields (with abbreviated alternatives), order and first endeavour differ. MN33:17–27 distinguishes eightfold route and four-field pasture; T123 T II546b23–28;547a14–19 also identifies crossing water with four truths. SĀ1249 and EĀ49.1 retain different pairings. Supports functional integration, not equivalence of lists or an exclusive twelve-link explanation. See IP-108–109.
