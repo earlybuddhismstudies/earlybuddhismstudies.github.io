@@ -37,7 +37,7 @@ class SectionSpans(HTMLParser):
         self.feed(page)
         self.close()
 
-    def offset(self):
+    def source_offset(self):
         line, column = self.getpos()
         return self.offsets[line - 1] + column
 
@@ -47,7 +47,7 @@ class SectionSpans(HTMLParser):
         name = dict(attrs).get('id')
         if name is not None:
             self.starts[name] += 1
-        self.stack.append((name, self.offset() + len(self.get_starttag_text())))
+        self.stack.append((name, self.source_offset() + len(self.get_starttag_text())))
 
     def handle_startendtag(self, tag, attrs):
         # A self-closing section cannot be a container for reviewed material.
@@ -60,7 +60,7 @@ class SectionSpans(HTMLParser):
         if tag == 'section' and self.stack:
             name, start = self.stack.pop()
             if name is not None:
-                self.spans[name] = (start, self.offset())
+                self.spans[name] = (start, self.source_offset())
 
 
 @lru_cache(maxsize=16)
