@@ -171,3 +171,7 @@ Conditional contemplation is a major function of the four establishments, not an
 
 ### #90 cross-study checkpoint 39
 T6 T I178c27–179a21 owner G18 directly connects four efforts, four internal/external contemplations and distinguishing what should/should not be done with a concrete sensory encounter, monastic anti-lust setting; T6 also positively names seated collectedness. SN35.245/SĀ1175/Up6078 G19 shows contrasting city-simile assignments and seated reflection or inner equipoise; SĀ received 正觀 separate from editorial 止觀; related Gāndhārī RS20.1 lacks explicit establishment or messenger mapping. Do not equate all sense contemplation with an exclusive twelve-link or passive/technical definition. IP-134–135.
+
+
+### #90 cross-study checkpoint 40
+G17 direct owner SN56.7/SĀ409–410 and SN56.10/SĀ411 show redirection of thought and speech toward four truths; SN56.1/SĀ429 and SN56.2/SĀ428 collectedness and seclusion expressly cultivated toward truth knowledge. Distinct from universal satipaṭṭhāna definition. SN56.30 truth entailment and SN56.32/SĀ397/SĀ435 differ in gradual penetration wording; do not identify entailment with timed simultaneity. IP-137.

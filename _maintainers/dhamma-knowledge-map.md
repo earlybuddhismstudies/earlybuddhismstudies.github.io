@@ -282,3 +282,7 @@ Strong coordinated-training thesis, qualified functional diagnostic/conditional/
 
 ### Integrated-path #90 checkpoint 39 — owner reconciliation
 SF285 Wille2002 pp17–24 exact print access resolved by True Dhamma owner, bounded five groups/four manuscripts; SF268 aliases MPS §25 digital original, print open. T6 Ambapālī instruction explicitly four efforts/four contemplations/ethical discernment, also seated collectedness; DN16 different placement. SN35.245/SĀ1175/Up6078 city mapping varies, received Chinese 正觀 vs editorial 止觀; related RS20.1 six sensory gates/conditioned feelings/guard inference, not full counterpart. Relations: functional integration, context, differentiated metaphor; no identity or universal order. IP-133–135.
+
+
+### Integrated-path #90 checkpoint 40 — four truths as practical orientation
+G17 original owner SN56.7/SĀ409–410, SN56.8/SĀ408, SN56.10/SĀ411, SN56.41/SĀ407 redirect thought and talk toward four truths; SN56.1/SĀ429 and SN56.2/SĀ428 collectedness/seclusion for truth knowledge. SN56.30 mutual entailment, SN56.32/SĀ397 and SĀ435 differing gradual penetration forms. Relations: practical orientation, cultivation support and diagnostic interdependence; no universal timing, sequence, exclusive object or erasure of distinct tasks. IP-137.
