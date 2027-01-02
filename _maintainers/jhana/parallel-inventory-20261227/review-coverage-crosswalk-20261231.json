@@ -80,10 +80,10 @@
     "base_groups_unmapped_entirely": 0,
     "routing_classes": {
       "review-record": 755,
-      "related-or-bounded-record": 345,
-      "unresolved-or-locator-only": 81,
-      "mixed-review-and-gap-records": 33,
-      "screen-only": 5
+      "related-or-bounded-record": 352,
+      "unresolved-or-locator-only": 74,
+      "mixed-review-and-gap-records": 34,
+      "screen-only": 4
     },
     "unmatched_source_records": 25
   },
@@ -496,6 +496,11 @@
       "blob": "f02fdd3c71c127a627449f40bcb030ea66a2fe2e",
       "base_revision": "0901b8acd364c3d80c5e3d43ac903827dba1190e",
       "scope": "Catalogue routing, explicitly open edition readings; reuse SHT VIII 1870 prior EBS assessment."
+    },
+    "review-mn36-open-route-reconciliation-20270102.md": {
+      "blob": "49f4a714ed0ac26cf40bf8a848377d4c7fa498b3",
+      "base_revision": "df632ede81fcc77314631f5ee647735d5f4a8801",
+      "scope": "Complete T20 contextual read and Lal16 focal comparison; catalogue resolution and exact EBS prior bounded original/print reuse, preserve historical gaps explicitly."
     }
   },
   "review_references": [
@@ -7285,6 +7290,76 @@
       "kind": "unresolved-or-locator-only",
       "status": "catalogue-locator-only-editions-not-read",
       "notes": "SHT 882b tentative, 32.1–6, 33.1–7 open"
+    },
+    {
+      "source": "review-mn36-open-route-reconciliation-20270102.md",
+      "locator": "L17",
+      "status": "prior-original-bounded-host-and-locator-control",
+      "kind": "related-or-bounded-record",
+      "notes": "D6 da191a meal context, actual DN3 gradual-training unit da199a.6–221a.3; no MN36 autobiography at marker."
+    },
+    {
+      "source": "review-mn36-open-route-reconciliation-20270102.md",
+      "locator": "L9",
+      "status": "direct-focal-and-prior-complete-host-reuse",
+      "kind": "related-or-bounded-record",
+      "notes": "Catalogued verses 16.1–14 Bimbisāra narrative and Ārāḍa context; later literary resemblance."
+    },
+    {
+      "source": "review-mn36-open-route-reconciliation-20270102.md",
+      "locator": "L13",
+      "status": "prior-original-combined-catalogue-reference",
+      "kind": "related-or-bounded-record",
+      "notes": "Vaidya chapters 17 and 22; reused bounded readings, no separate witness; printed range collation open."
+    },
+    {
+      "source": "review-mn36-open-route-reconciliation-20270102.md",
+      "locator": "L21",
+      "status": "prior-direct-print-exact-edition-gap-superseded",
+      "kind": "related-or-bounded-record",
+      "notes": "Wille 2006 p72 Or15003/24; damaged feeling/development wording, non-numbered."
+    },
+    {
+      "source": "review-mn36-open-route-reconciliation-20270102.md",
+      "locator": "L33",
+      "status": "prior-direct-print-with-unread-editions",
+      "kind": "mixed-review-and-gap-records",
+      "notes": "III978 prior opening review; 885,495,1290c,1351 still require exact review."
+    },
+    {
+      "source": "review-mn36-open-route-reconciliation-20270102.md",
+      "locator": "L25",
+      "status": "prior-direct-print-two-catalogue-fragments",
+      "kind": "related-or-bounded-record",
+      "notes": "SHT III 931a and 997A all relevant printed fragment bounds reviewed; old access gap superseded."
+    },
+    {
+      "source": "review-mn36-open-route-reconciliation-20270102.md",
+      "locator": "L37",
+      "status": "prior-direct-print-with-unread-editions",
+      "kind": "mixed-review-and-gap-records",
+      "notes": "Bodha fragment reviews reused; not all named original loci collated."
+    },
+    {
+      "source": "review-mn36-open-route-reconciliation-20270102.md",
+      "locator": "L41",
+      "status": "prior-direct-print-with-unread-editions",
+      "kind": "mixed-review-and-gap-records",
+      "notes": "Śaṅkaraka fragment reviews reused; further edition/locus gaps retained."
+    },
+    {
+      "source": "review-mn36-open-route-reconciliation-20270102.md",
+      "locator": "L29",
+      "status": "prior-direct-print-two-catalogue-fragments",
+      "kind": "related-or-bounded-record",
+      "notes": "SHT V1251,1352c DN4 criteria and reputation; bounded context only."
+    },
+    {
+      "source": "review-mn36-open-route-reconciliation-20270102.md",
+      "locator": "L5",
+      "status": "direct-complete-host-contextual-review",
+      "kind": "related-or-bounded-record",
+      "notes": "Five joys and aggregate passage is not four dhyānas; critique of other religious training only. DN3 family."
     }
   ],
   "pairs": [
@@ -13342,9 +13417,10 @@
         "parallel-07.json",
         61
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "related-or-bounded-record",
       "refs": [
-        142
+        142,
+        1005
       ]
     },
     {
@@ -13414,9 +13490,10 @@
         "parallel-07.json",
         67
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "related-or-bounded-record",
       "refs": [
-        148
+        148,
+        1006
       ]
     },
     {
@@ -13438,9 +13515,10 @@
         "parallel-07.json",
         69
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "related-or-bounded-record",
       "refs": [
-        150
+        150,
+        1007
       ]
     },
     {
@@ -13510,10 +13588,11 @@
         "parallel-07.json",
         75
       ],
-      "routing_class": "mixed-review-and-gap-records",
+      "routing_class": "related-or-bounded-record",
       "refs": [
         156,
-        157
+        157,
+        1008
       ]
     },
     {
@@ -13547,9 +13626,10 @@
         "parallel-07.json",
         78
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "mixed-review-and-gap-records",
       "refs": [
-        160
+        160,
+        1009
       ]
     },
     {
@@ -13559,10 +13639,11 @@
         "parallel-07.json",
         79
       ],
-      "routing_class": "mixed-review-and-gap-records",
+      "routing_class": "related-or-bounded-record",
       "refs": [
         161,
-        162
+        162,
+        1010
       ]
     },
     {
@@ -13572,9 +13653,10 @@
         "parallel-07.json",
         80
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "mixed-review-and-gap-records",
       "refs": [
-        163
+        163,
+        1011
       ]
     },
     {
@@ -13584,9 +13666,10 @@
         "parallel-07.json",
         81
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "mixed-review-and-gap-records",
       "refs": [
-        164
+        164,
+        1012
       ]
     },
     {
@@ -13596,9 +13679,10 @@
         "parallel-07.json",
         82
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "related-or-bounded-record",
       "refs": [
-        165
+        165,
+        1013
       ]
     },
     {
@@ -13608,9 +13692,10 @@
         "parallel-07.json",
         83
       ],
-      "routing_class": "screen-only",
+      "routing_class": "related-or-bounded-record",
       "refs": [
-        166
+        166,
+        1014
       ]
     },
     {
@@ -22885,8 +22970,8 @@
       "base": "mn36",
       "total": 25,
       "matched": 25,
-      "review": 13,
-      "gap": 12
+      "review": 20,
+      "gap": 5
     },
     {
       "base": "mn38",
