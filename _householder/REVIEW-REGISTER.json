@@ -3,14 +3,17 @@
   "created": "2027-01-02",
   "status": "open",
   "series": "The Life of a Householder / En lekmans liv",
-  "checkpoint": "chapter 19 provisional; 20 draft",
+  "checkpoint": "chapter 20 provisional; all 20 chapters have manuscripts; whole-series audit open",
   "method": "Chapter evidence citations are inventory seeds, not proof of direct consultation. Reuse earlier EBS scoped reviews only with identifiable editions and loci. Distinguish full, partial, resembling and mention relations; compare actual connected passages. Record inaccessible or unlocated material without treating it as reviewed. Include relevant contrary readings; document changes and remaining limits. Parallel inventory is not yet exhaustive.",
   "prior_relation_register": "_maintainers/reviews/lay-teachings-parallel-inventory-2026-12-29.json",
   "counts": {
     "chapters": 20,
-    "cited_or_draft_seeds": 187,
-    "inherited_relations_subset": 222,
-    "seeds_without_inherited_relation_in_subset": 96
+    "cited_or_draft_seeds": 202,
+    "inherited_relations_subset": 253,
+    "seeds_without_inherited_relation_in_subset": 95,
+    "direct_archive_relations": 1643,
+    "bounded_direct_archive_candidates": 947,
+    "excluded_other_quotation_loci": 696
   },
   "chapters": [
     {
@@ -2256,15 +2259,140 @@
     {
       "chapter": 20,
       "title": "At Home Again",
-      "status": "manuscript-draft",
-      "draft": "_householder/CHAPTER-20-DRAFT.md",
+      "status": "provisional-chapter-review",
+      "evidence_path": "_householder/content/20-evidence.fragment",
       "seed_ids": [
-        "sn55.53",
-        "sa1033",
         "an5.179",
-        "ma128"
+        "ea51.8",
+        "ma128",
+        "ma28",
+        "mn143",
+        "ne37",
+        "sa-2.187",
+        "sa1030",
+        "sa1031",
+        "sa1032",
+        "sa1033",
+        "sa1034",
+        "sa593",
+        "sht-sutta66",
+        "sn1.48",
+        "sn2.20",
+        "sn55.26",
+        "sn55.27",
+        "sn55.3",
+        "sn55.53"
       ],
-      "note": "Sources read for initial dossier; full chapter-specific review pending."
+      "source_links": [
+        {
+          "uid": "sn55.53",
+          "url": "https://suttacentral.net/sn55.53",
+          "label": "SN 55.53"
+        },
+        {
+          "uid": "sa1033",
+          "url": "https://suttacentral.net/sa1033",
+          "label": "SĀ 1033"
+        },
+        {
+          "uid": "sa1030",
+          "url": "https://suttacentral.net/sa1030",
+          "label": "SĀ 1030"
+        },
+        {
+          "uid": "sa1031",
+          "url": "https://suttacentral.net/sa1031",
+          "label": "SĀ 1031"
+        },
+        {
+          "uid": "sn55.27",
+          "url": "https://suttacentral.net/sn55.27",
+          "label": "SN 55.27"
+        },
+        {
+          "uid": "an5.179",
+          "url": "https://suttacentral.net/an5.179",
+          "label": "AN 5.179"
+        },
+        {
+          "uid": "ma128",
+          "url": "https://suttacentral.net/ma128",
+          "label": "MĀ 128"
+        },
+        {
+          "uid": "sn55.3",
+          "url": "https://suttacentral.net/sn55.3",
+          "label": "SN 55.3"
+        },
+        {
+          "uid": "sa1034",
+          "url": "https://suttacentral.net/sa1034",
+          "label": "SĀ 1034"
+        },
+        {
+          "uid": "mn143",
+          "url": "https://suttacentral.net/mn143",
+          "label": "MN 143"
+        },
+        {
+          "uid": "sa1032",
+          "url": "https://suttacentral.net/sa1032",
+          "label": "SĀ 1032"
+        },
+        {
+          "uid": "ea51.8",
+          "url": "https://suttacentral.net/ea51.8",
+          "label": "EĀ 51.8"
+        },
+        {
+          "uid": "sn55.26",
+          "url": "https://suttacentral.net/sn55.26",
+          "label": "SN 55.26"
+        },
+        {
+          "uid": "ma28",
+          "url": "https://suttacentral.net/ma28",
+          "label": "MĀ 28"
+        },
+        {
+          "uid": "sn2.20",
+          "url": "https://suttacentral.net/sn2.20",
+          "label": "SN 2.20"
+        },
+        {
+          "uid": "sa593",
+          "url": "https://suttacentral.net/sa593",
+          "label": "SĀ 593"
+        },
+        {
+          "uid": "sa-2.187",
+          "url": "https://suttacentral.net/sa-2.187",
+          "label": "SĀ² 187"
+        },
+        {
+          "uid": "sn1.48",
+          "url": "https://suttacentral.net/sn1.48",
+          "label": "SN 1.48"
+        },
+        {
+          "uid": "ne37",
+          "url": "https://suttacentral.net/ne37",
+          "label": "Ne 37"
+        }
+      ],
+      "existing_scope_notes": [
+        "The original Pāli and received Chinese passages cited above were consulted for the relevant comparisons, including the related verse loci and the abbreviated or adjacent Chinese templates. The Sanskrit SHT VI 1397 reading is reused from the documented EBS edition review, supported by Anālayo’s identification; no new inspection of its printed leaf or the Saṅghabhedavastu comparator is claimed. The ethical scenes echo chapters 1, 5, 8, 10 and 13 and their own evidence: honesty, reciprocal care, non-injurious generosity, mortality and opportunity for seclusion. Kumuda’s story is fiction; a particular temptation not arising on one occasion does not establish irreversible removal of every unwholesome tendency. The story ends after his fictional stream-entry and does not present it as final liberation or as a deadline, nor does it determine Mālinī’s attainment."
+      ],
+      "dependency_links": [
+        "/lay-teachings.html#LA-024",
+        "/lay-teachings.html#LA-025",
+        "/lay-teachings.html#lay-parallel-sht-lay-advice"
+      ],
+      "final_audit": "pending",
+      "review_note": "SHT VI 1397 (sht-sutta66) is an inherited printed-edition review; no new printed-sheet collation claimed. Saṅghabhedavastu I 166.15ff is a related comparator, not yet directly inspected.",
+      "carrier_scope": {
+        "ne37": "211–214 only; unrelated loci of this quotation carrier are excluded unless linked independently by another chapter seed."
+      }
     }
   ],
   "inherited_relations": [
@@ -2739,7 +2867,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "AN5.179:1–22/MĀ128 T I 616a29–617b18: complete received bodies; self-declaration vs instruction to Sāriputta, positive mental elaboration and shared eventual nibbāna. No four formal jhānas named.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-20-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -3641,7 +3769,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Illness/recovery and tenfold exposition; MĀ explicitly stream-entry, further potential and gradual instruction.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-20-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -3927,7 +4055,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Shared fear and leaning tree; shorter assurance, no explicit four qualities.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-19-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -3993,7 +4121,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "SN55.40:1–6/SĀ855 T II 217c19–218a10: both lay Nandiya, shared heedlessness and seclusion/joy sequence; Chinese five faculties at opening, four qualities in body, lacks final dhammas manifestation.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-19-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -4026,7 +4154,7 @@
       "scope": "whole-id",
       "prior_status": "full-received-bodies-reviewed",
       "prior_note": "Shared fear, leaning tree; SĀ also has five cultivated qualities of SN 55.21 and heavenly rebirth.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-19-connected-passages-reviewed"
     },
     {
       "type": "full",
@@ -4592,7 +4720,7 @@
       "scope": "resembling",
       "prior_status": "related-full-bodies-reviewed",
       "prior_note": "Mahānāma fears death; shared ghee-pot simile, different framing and teachings.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-19-connected-passages-reviewed"
     },
     {
       "type": "resembling",
@@ -4603,7 +4731,7 @@
       "scope": "resembling",
       "prior_status": "related-full-bodies-reviewed",
       "prior_note": "Separate illness and recovery, not same non-clinging instruction; MĀ 28 parallels SN 55.26.",
-      "householder_audit": "inherited-record-not-independently-reaudited"
+      "householder_audit": "chapter-20-connected-passages-reviewed"
     },
     {
       "type": "resembling",
@@ -4675,6 +4803,347 @@
       "scope": "resembling",
       "prior_status": "open",
       "householder_audit": "inherited-record-not-independently-reaudited"
+    },
+    {
+      "type": "full",
+      "endpoints": [
+        "an4.52#5.1-#7.1",
+        "sn55.26#20.1-#22.1"
+      ],
+      "scope": "anchored",
+      "prior_status": "exact-connected-passages-reviewed",
+      "prior_note": "Three stanzas (AN4.52:5–7, SN55.26:20–22) identical in wording apart from sandhi/punctuation; four qualities merit context vs sick lay donor.",
+      "householder_audit": "inherited-record-not-independently-reaudited"
+    },
+    {
+      "type": "full",
+      "endpoints": [
+        "an5.47#7.1-#9.1",
+        "sn55.26#20.1-#22.1"
+      ],
+      "scope": "anchored",
+      "prior_status": "exact-connected-passages-reviewed",
+      "prior_note": "Shared three stanzas following five spiritual riches; prose context distinct.",
+      "householder_audit": "inherited-record-not-independently-reaudited"
+    },
+    {
+      "type": "full",
+      "endpoints": [
+        "ea51.8",
+        "mn143"
+      ],
+      "scope": "whole-id",
+      "prior_status": "full-received-bodies-reviewed",
+      "prior_note": "Common non-dependence, different lists; EĀ recollection and dependent arising; no explicit lay request, different heaven.",
+      "householder_audit": "chapter-20-connected-passages-reviewed"
+    },
+    {
+      "type": "full",
+      "endpoints": [
+        "mn143#17.3-#17.15",
+        "sn1.48"
+      ],
+      "scope": "anchored",
+      "prior_status": "exact-connected-passages-reviewed",
+      "prior_note": "Shared verse unit; indexed span does not include every line of fourth stanza.",
+      "householder_audit": "chapter-20-connected-passages-reviewed"
+    },
+    {
+      "type": "full",
+      "endpoints": [
+        "mn143#17.3-#17.15",
+        "sn2.20#2.1-#5.1"
+      ],
+      "scope": "anchored",
+      "prior_status": "exact-connected-passages-reviewed",
+      "prior_note": "Shared verse unit; exact indexed spans not entire four-stanza unit.",
+      "householder_audit": "chapter-20-connected-passages-reviewed"
+    },
+    {
+      "type": "full",
+      "endpoints": [
+        "sa1031",
+        "sn55.27"
+      ],
+      "scope": "whole-id",
+      "prior_status": "full-received-bodies-reviewed",
+      "prior_note": "Ānanda, Anāthapiṇḍika, four qualities, no fear and stream-entry; Chinese includes first meeting and supporting fourfold community. Adjacent SĀ1030 Buddha visit has non-return; separate narrative and conclusion; illness abbreviation not reconstructed.",
+      "householder_audit": "chapter-20-connected-passages-reviewed"
+    },
+    {
+      "type": "full",
+      "endpoints": [
+        "sa1033",
+        "sn55.53"
+      ],
+      "scope": "whole-id",
+      "prior_status": "full-received-bodies-reviewed",
+      "prior_note": "Dhammadinna with 500; SN recommends deep discourses linked to emptiness, household difficulty, four qualities, stream-entry; SĀ abbreviated prior narrative, four qualities plus six recollections, non-return. Do not reconstruct omitted material.",
+      "householder_audit": "chapter-20-connected-passages-reviewed"
+    },
+    {
+      "type": "full",
+      "endpoints": [
+        "sa1034",
+        "sn55.3"
+      ],
+      "scope": "whole-id",
+      "prior_status": "full-received-bodies-reviewed",
+      "prior_note": "Dīghāvu and Jotika father/grandfather, four qualities and six perceptions; first three agree, latter three differ. SN death and non-return, SĀ meal and affirmed once-return. Illness abbreviation not reconstructed.",
+      "householder_audit": "chapter-20-connected-passages-reviewed"
+    },
+    {
+      "type": "full",
+      "endpoints": [
+        "sht-sutta66",
+        "sn55.26"
+      ],
+      "scope": "whole-id",
+      "prior_status": "fragment-body-reviewed",
+      "prior_note": "Direct printed SHT VI1397 pp116–117 V/R1–5 and notes1–11; right knowledge, two fruits (partly supplemented), Anāthapiṇḍada, upright sitting, sick instruction, first-encounter narrative fragments. MĀ28 T I459c01–15 closest; SN55.26:17–19 has knowledge/release and pain relief, no two-fruit prediction. Names of fruits not preserved. No plate collation.",
+      "householder_audit": "chapter-20-reused-printed-edition-review"
+    },
+    {
+      "type": "full",
+      "endpoints": [
+        "sn11.14#4.1-#6.1",
+        "sn55.26#20.1-#22.1"
+      ],
+      "scope": "anchored",
+      "prior_status": "exact-connected-passages-reviewed",
+      "prior_note": "Shared three stanzas attributed to Sakka in reborn poor man's story vs Sāriputta at meal.",
+      "householder_audit": "inherited-record-not-independently-reaudited"
+    },
+    {
+      "type": "full",
+      "endpoints": [
+        "sn55.26#20.1-#22.1",
+        "thag8.2#vns507-#vns509"
+      ],
+      "scope": "anchored",
+      "prior_status": "exact-connected-passages-reviewed",
+      "prior_note": "Older continuous verse IDs 507–509 = Theragāthā 8.2 stanzas 6–8, checked directly; three shared stanzas attributed to Sirimitta.",
+      "householder_audit": "inherited-record-not-independently-reaudited"
+    },
+    {
+      "type": "mentions",
+      "endpoints": [
+        "dn14#3.28.6",
+        "ne37#397.1"
+      ],
+      "scope": "mentions",
+      "prior_status": "open",
+      "prior_note": "",
+      "householder_audit": "inherited-record-not-independently-reaudited"
+    },
+    {
+      "type": "mentions",
+      "endpoints": [
+        "dn14#3.28.6",
+        "ne37#501.1"
+      ],
+      "scope": "mentions",
+      "prior_status": "open",
+      "prior_note": "",
+      "householder_audit": "inherited-record-not-independently-reaudited"
+    },
+    {
+      "type": "mentions",
+      "endpoints": [
+        "dn16#1.19.1-#2.3.7",
+        "ne37#367.1-#369.1"
+      ],
+      "scope": "mentions",
+      "prior_status": "open",
+      "prior_note": "",
+      "householder_audit": "inherited-record-not-independently-reaudited"
+    },
+    {
+      "type": "mentions",
+      "endpoints": [
+        "dn16#2.3.3-#2.3.7",
+        "ne37#368.1-#369.1"
+      ],
+      "scope": "mentions",
+      "prior_status": "open",
+      "prior_note": "",
+      "householder_audit": "inherited-record-not-independently-reaudited"
+    },
+    {
+      "type": "mentions",
+      "endpoints": [
+        "dn21#2.4.1-#2.4.24",
+        "ne37#503.1-#507.1"
+      ],
+      "scope": "mentions",
+      "prior_status": "open",
+      "prior_note": "",
+      "householder_audit": "inherited-record-not-independently-reaudited"
+    },
+    {
+      "type": "mentions",
+      "endpoints": [
+        "mn143#17.3-#17.15",
+        "ne37#211.1-#214.1"
+      ],
+      "scope": "mentions",
+      "prior_status": "open",
+      "prior_note": "",
+      "householder_audit": "chapter-20-connected-passages-reviewed"
+    },
+    {
+      "type": "mentions",
+      "endpoints": [
+        "pe3#57.1-#59.1",
+        "sn55.26#20.1-#22.1"
+      ],
+      "scope": "mentions",
+      "prior_status": "open",
+      "prior_note": "",
+      "householder_audit": "inherited-record-not-independently-reaudited"
+    },
+    {
+      "type": "mentions",
+      "endpoints": [
+        "sn55.26#20.1-#22.1",
+        "tha-ap65#3.1"
+      ],
+      "scope": "mentions",
+      "prior_status": "open",
+      "prior_note": "",
+      "householder_audit": "inherited-record-not-independently-reaudited"
+    },
+    {
+      "type": "resembling",
+      "endpoints": [
+        "ea51.8",
+        "sn55.26"
+      ],
+      "scope": "resembling",
+      "prior_status": "related-full-bodies-reviewed",
+      "prior_note": "Related sick donor context; different instruction, end and outcome.",
+      "householder_audit": "chapter-20-connected-passages-reviewed"
+    },
+    {
+      "type": "resembling",
+      "endpoints": [
+        "mn143",
+        "sa-2.187"
+      ],
+      "scope": "resembling",
+      "prior_status": "related-full-bodies-reviewed",
+      "prior_note": "Illness, death and verse overlap; Buddha visits and six recollections, not non-clinging.",
+      "householder_audit": "chapter-20-connected-passages-reviewed"
+    },
+    {
+      "type": "resembling",
+      "endpoints": [
+        "mn143",
+        "sa1032"
+      ],
+      "scope": "resembling",
+      "prior_status": "related-full-bodies-reviewed",
+      "prior_note": "Shared non-clinging and explicit lay teaching request; meal ending, not death.",
+      "householder_audit": "chapter-20-connected-passages-reviewed"
+    },
+    {
+      "type": "resembling",
+      "endpoints": [
+        "mn143",
+        "sa593"
+      ],
+      "scope": "resembling",
+      "prior_status": "related-full-bodies-reviewed",
+      "prior_note": "Death, Tusita and verses only; no bedside instruction.",
+      "householder_audit": "chapter-20-connected-passages-reviewed"
+    },
+    {
+      "type": "resembling",
+      "endpoints": [
+        "mn143",
+        "sht-sutta66"
+      ],
+      "scope": "resembling",
+      "prior_status": "locator-mismatch-reviewed",
+      "prior_note": "Related illness-instruction family but no surviving equivalent of the distinctive MN143 deathbed teaching, as SHT VI1397 edition notes indicate. Printed fragment body directly checked under SN55.26/MĀ28; no additional independent witness.",
+      "householder_audit": "chapter-20-reused-printed-edition-review"
+    },
+    {
+      "type": "resembling",
+      "endpoints": [
+        "mn143",
+        "sn1.48"
+      ],
+      "scope": "resembling",
+      "prior_status": "related-full-bodies-reviewed",
+      "prior_note": "Shared stanzas, not full bedside discourse.",
+      "householder_audit": "chapter-20-connected-passages-reviewed"
+    },
+    {
+      "type": "resembling",
+      "endpoints": [
+        "mn143",
+        "sn2.20"
+      ],
+      "scope": "resembling",
+      "prior_status": "related-full-bodies-reviewed",
+      "prior_note": "Related deva visit and verses, not full bedside discourse.",
+      "householder_audit": "chapter-20-connected-passages-reviewed"
+    },
+    {
+      "type": "resembling",
+      "endpoints": [
+        "mn143",
+        "sn55.26"
+      ],
+      "scope": "resembling",
+      "prior_status": "related-full-bodies-reviewed",
+      "prior_note": "Different illness narratives and instruction; recovery vs death.",
+      "householder_audit": "chapter-20-connected-passages-reviewed"
+    },
+    {
+      "type": "resembling",
+      "endpoints": [
+        "sa-2.187",
+        "sn55.26"
+      ],
+      "scope": "resembling",
+      "prior_status": "related-full-bodies-reviewed",
+      "prior_note": "Related confidence and illness; different visitor and ending.",
+      "householder_audit": "chapter-20-connected-passages-reviewed"
+    },
+    {
+      "type": "resembling",
+      "endpoints": [
+        "sa1032",
+        "sn55.26"
+      ],
+      "scope": "resembling",
+      "prior_status": "related-full-bodies-reviewed",
+      "prior_note": "Related illness visit, different non-clinging instruction and conclusion.",
+      "householder_audit": "chapter-20-connected-passages-reviewed"
+    },
+    {
+      "type": "resembling",
+      "endpoints": [
+        "sa593",
+        "sn55.26"
+      ],
+      "scope": "resembling",
+      "prior_status": "related-full-bodies-reviewed",
+      "prior_note": "Related donor character but death/deva episode vs recovery.",
+      "householder_audit": "chapter-20-connected-passages-reviewed"
+    },
+    {
+      "type": "resembling",
+      "endpoints": [
+        "sn2.20",
+        "sn55.26"
+      ],
+      "scope": "resembling",
+      "prior_status": "related-full-bodies-reviewed",
+      "prior_note": "Deva visit/verses vs illness/recovery.",
+      "householder_audit": "chapter-20-connected-passages-reviewed"
     }
   ],
   "seeds_without_inherited_relation_in_subset": [
@@ -4738,7 +5207,7 @@
     "sa-3.16",
     "sa1024",
     "sa103",
-    "sa1033",
+    "sa1030",
     "sa1039",
     "sa281",
     "sa344",
@@ -4767,7 +5236,6 @@
     "sn45.8",
     "sn46.38",
     "sn46.6",
-    "sn55.53",
     "sn56.11",
     "snp2.14",
     "t109",
@@ -4776,11 +5244,34 @@
     "t757"
   ],
   "remaining_gates": [
-    "Finish chapter 20, including abbreviated SĀ 1033 context; verify publication of chapters 18–20.",
-    "Expand inventory from EBS primary-source registry and pinned parallel archive for all cited and draft seeds, including non-Pāli editions and fragment/quotation carriers where relevant.",
+    "Chapter 20 manuscript and contextual SĀ 1033 source comparison complete provisionally; verify live chapter 20, then whole-series source audit.",
+    "Expand and refine candidate inventory from pinned source catalog for non-Pāli editions and fragment/quotation carriers where relevant; classify the 20 chapters as a connected-locus audit. Add independently identified witnesses such as the related Saṅghabhedavastu comparator if relevant.",
     "Review each relationship at the connected locus or reuse a verified existing review explicitly; record source edition, location, comparison, status, limitations and contrary evidence.",
     "Check narrative-wide historical and doctrinal continuity and all source claims; distinguish fictional events from textual evidence.",
     "Complete Swedish migration for index and chapters 1–4 if still absent, review bilingual wording and links, regenerate outputs and audit necessary dependent studies/search/knowledge register.",
     "Final review and live English/Swedish publication verification; do not close while meaningful accessible source work remains."
+  ],
+  "candidate_register": "_householder/PARALLEL-CANDIDATES-20270102.json",
+  "seeds_without_direct_archive_relation": [
+    "an2.13",
+    "an4.183",
+    "an4.62",
+    "an5.151",
+    "an5.152",
+    "an5.198",
+    "an7.52",
+    "an8.21",
+    "an8.26",
+    "sa1030",
+    "sa396",
+    "sa662",
+    "sa663",
+    "sa710",
+    "sa861",
+    "sa862",
+    "sa863",
+    "sn25.1",
+    "sn45.179",
+    "snp2.14"
   ]
 }
