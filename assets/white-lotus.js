@@ -279,6 +279,7 @@ const themeArt = new Map([
  ['/buddhas-world.html', 'A ferry, a village and a bodhi tree evoke the landscape of the discourses']
 ]);
 const suttaArt = new Map([
+ ["mn25","Fine sepia linework of deer leaving a patch of grass in a quiet clearing."],
  ["dn13","Symbolic fine-line drawing of a conch trumpet, illustrating the simile of the sound reaching the four directions."],
  ["mn24","Fine sepia linework of an empty wooden relay chariot by a quiet path."],
  ["mn23","Fine sepia linework of a natural termite mound with sparse grass and open ground."],
