@@ -73,14 +73,14 @@
   ],
   "summary": {
     "frozen_pairs": 1219,
-    "indexed_pairs": 1198,
-    "unmapped_pairs": 21,
+    "indexed_pairs": 1200,
+    "unmapped_pairs": 19,
     "base_groups_with_index_records": 218,
-    "base_groups_all_pairs_mapped": 208,
+    "base_groups_all_pairs_mapped": 209,
     "base_groups_unmapped_entirely": 3,
     "routing_classes": {
       "review-record": 755,
-      "related-or-bounded-record": 334,
+      "related-or-bounded-record": 336,
       "unresolved-or-locator-only": 75,
       "mixed-review-and-gap-records": 29,
       "screen-only": 5
@@ -466,6 +466,11 @@
       "blob": "9a6f070f882a7dad615b82264ab0b8f45b7642db",
       "base_revision": "c00bad084a83375489dcf1a1128c1823417c1c15",
       "scope": "Direct printed edition transcription A/B, editorial reconstruction kept separate; focal Pāli comparison."
+    },
+    "review-an1030-d6-t1451-8-mn89-20270102.md": {
+      "blob": "740c0f16ee52cabb1062089aa2807e130f12453c",
+      "base_revision": "707821b1ab38851fd11d8a8e5b538daa4431925d",
+      "scope": "Direct bounded Tibetan and Chinese Vinaya and Pāli AN10.30/MN89 comparison; shared narrative setting, not equivalent list."
     }
   },
   "review_references": [
@@ -7108,6 +7113,20 @@
       "kind": "related-or-bounded-record",
       "status": "direct-original-language-fragment-bounded-non-jhana-passage",
       "notes": "SHT II 163a language usage, no surviving jhāna block; no inference about lost text."
+    },
+    {
+      "source": "review-an1030-d6-t1451-8-mn89-20270102.md",
+      "locator": "L5",
+      "kind": "related-or-bounded-record",
+      "status": "direct-original-language-carrier-bounded-variant-discourse",
+      "notes": "Closer to MN89 than AN10.30 list; closed-door practice not numbered dhyana."
+    },
+    {
+      "source": "review-an1030-d6-t1451-8-mn89-20270102.md",
+      "locator": "L6",
+      "kind": "related-or-bounded-record",
+      "status": "direct-original-language-carrier-bounded-variant-discourse",
+      "notes": "Closer to MN89 than AN10.30 list; closed-door practice not numbered dhyana."
     }
   ],
   "pairs": [
@@ -21637,6 +21656,30 @@
       "refs": [
         983
       ]
+    },
+    {
+      "base": "an10.30",
+      "witness": "d6",
+      "inventory": [
+        "parallel-01.json",
+        19
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        984
+      ]
+    },
+    {
+      "base": "an10.30",
+      "witness": "t1451.8",
+      "inventory": [
+        "parallel-01.json",
+        22
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        985
+      ]
     }
   ],
   "base_routing": [
@@ -21664,8 +21707,8 @@
     {
       "base": "an10.30",
       "total": 4,
-      "matched": 2,
-      "review": 2,
+      "matched": 4,
+      "review": 4,
       "gap": 0
     },
     {
