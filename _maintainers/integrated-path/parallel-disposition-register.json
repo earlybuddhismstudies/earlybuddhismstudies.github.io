@@ -2,7 +2,7 @@
   "schema_version": 1,
   "study": "one-path-many-perspectives",
   "issue": 90,
-  "scope": "Endpoint disposition audit for 78 explicitly bounded families or related-target subfamilies, including contextual Arthavistara inventory; not all project families. Exact frozen keys, both directions, body and sectional relations included where indexed; newly identified owner leads explicitly labeled. Duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation. Dispositions are not a count of independent recensions. All currently inventoried AvDh edition leads have dispositions; unread separate editions, wider target discovery and independent specialist collation are not exhausted.",
+  "scope": "Endpoint disposition audit for 81 explicitly bounded families or related-target subfamilies, including contextual Arthavistara inventory; not all project families. Exact frozen keys, both directions, body and sectional relations included where indexed; newly identified owner leads explicitly labeled. Duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation. Dispositions are not a count of independent recensions. All currently inventoried AvDh edition leads have dispositions; unread separate editions, wider target discovery and independent specialist collation are not exhausted.",
   "parallel_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
   "primary_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
   "status_vocabulary": {
@@ -2292,6 +2292,27 @@
           "status": "excluded",
           "evidence": "IP-102",
           "scope": "Later reception, not independent early witness; no fresh passage reading"
+        },
+        {
+          "id": "ma36",
+          "relationship": "resembling earthquake episode",
+          "status": "reviewed",
+          "evidence": "IP-175 reuse IP-43/61",
+          "scope": "IP-43/61 whole Chinese T I477b24–478b12 blob b67711773c0dddeb2b9b7f7703fbe96ae1b68c07; three earthquake causes, no four-base lifespan formula or assembly-list attestation."
+        },
+        {
+          "id": "ea42.5",
+          "relationship": "resembling earthquake episode",
+          "status": "reviewed",
+          "evidence": "IP-175 reuse IP-43/61",
+          "scope": "IP-43/61 whole Chinese T II753c11–754a11 blob 210ae539dea463e1406315e876877d1ff084223b; eight causes differ order/membership, powers but no lifespan instruction or path-group count."
+        },
+        {
+          "id": "mil5.1.10 / kv11.5#6.1 / mil5.1.4#1.1–#2.1",
+          "relationship": "later mentions",
+          "status": "excluded",
+          "evidence": "IP-175 frozen relation review",
+          "scope": "Rows6318/6319 related later carriers not independent EBT; no new reading claimed."
         }
       ]
     },
@@ -2792,6 +2813,13 @@
           "status": "excluded",
           "scope": "Later textual citations, no independent early parallel",
           "evidence": "IP-106"
+        },
+        {
+          "id": "an3.21",
+          "relationship": "contextual comparator",
+          "status": "reviewed",
+          "evidence": "IP-37 direct Pāli",
+          "scope": "IP-37 entire original §§1–12; confidence/collectedness/wisdom relative prominence, refuses unconditional ranking; no exact body edge."
         }
       ]
     },
@@ -7079,15 +7107,635 @@
           "scope": "Owner T II123b20–c20, five experiences, 次第 (successively) and final observation as it is; preserve distinction."
         }
       ]
+    },
+    {
+      "seeds": [
+        "mn115",
+        "ma181",
+        "t776",
+        "d297"
+      ],
+      "notes": "Frozen rows133/629/631/808/1601/2337/5782/5785/6742; exact prior owner original and new direct Pāli. Later D4092 gu50b4/Q5593 cu58b7 and D4069 si273b1/Q5570 i157a8 short quotation leads identified by owner but not retrieved; not asserted early or list attestations; revisit exact loci. SF61 and DiSimone full critical edition gap reported by owner, not exact MN115 direct index row. Preserve positive/negative clause variants and mental element/aggregate skill differences. No full print/recension claim.",
+      "endpoints": [
+        {
+          "id": "mn115",
+          "relationship": "seed",
+          "status": "bounded",
+          "evidence": "IP-175 EBS map Eighteen elements 2026-12-30; #82 owner 594b1e1608fcbb955498a661b8f546ddacc56428; AN5.129 owner a24f5a80b3d5342829f7dabe96b32d18191a5d89",
+          "scope": "Prior direct §§3–13,19–20 and new §§14–16; four skills, eighteen and other element groups, conditions, possibilities, no hindrances/four establishments/seven factors in received ending."
+        },
+        {
+          "id": "ma181",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-175 EBS map Eighteen elements 2026-12-30; #82 owner 594b1e1608fcbb955498a661b8f546ddacc56428; AN5.129 owner a24f5a80b3d5342829f7dabe96b32d18191a5d89",
+          "scope": "IP-21 full Chinese reread; T I723b08–c24 element and other skills, 724a02–29 ethical possibilities, 724b12–26 hindrances, four establishments, seven factors, awakening/end suffering."
+        },
+        {
+          "id": "t776",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-175 EBS map Eighteen elements 2026-12-30; #82 owner 594b1e1608fcbb955498a661b8f546ddacc56428; AN5.129 owner a24f5a80b3d5342829f7dabe96b32d18191a5d89",
+          "scope": "T XVII712c05–713a15 four skills; 713b26–c08 ethical possibilities, 713c09–22 root/subsidiary afflictions, understanding four, seven, nibbāna; Ming compression explicit."
+        },
+        {
+          "id": "d297",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-175 EBS map Eighteen elements 2026-12-30; #82 owner 594b1e1608fcbb955498a661b8f546ddacc56428; AN5.129 owner a24f5a80b3d5342829f7dabe96b32d18191a5d89",
+          "scope": "D sha298a3–299a7 skills, 300b2–6 ethical, 300b6–301a7 practice; malformed negative pairs retain affirmative firmly placing wording. Prior exact e-text and selected loci, not whole."
+        },
+        {
+          "id": "Q963 lu329b4–330a8",
+          "relationship": "edition of D297",
+          "status": "bounded",
+          "evidence": "IP-175 EBS map Eighteen elements 2026-12-30; #82 owner 594b1e1608fcbb955498a661b8f546ddacc56428; AN5.129 owner a24f5a80b3d5342829f7dabe96b32d18191a5d89",
+          "scope": "Prior owner exact printed Peking images; 6 explicit-four clauses, preserves malformed negative pairs; not separate early recension."
+        },
+        {
+          "id": "up1.032 / D4094",
+          "relationship": "full indexed embedded discourse",
+          "status": "bounded",
+          "evidence": "IP-175 EBS map Eighteen elements 2026-12-30; #82 owner 594b1e1608fcbb955498a661b8f546ddacc56428; AN5.129 owner a24f5a80b3d5342829f7dabe96b32d18191a5d89",
+          "scope": "D4094 ju29b1–30b7,32a5–33b1 direct earlier element/ethical/practice quotation; aggregate knowledge added, repeated ill-will retained; Up identifier not independently crosswalked for exact preceding ethical sublocus, later host not authority."
+        },
+        {
+          "id": "Q5595 tu35b4–36b5",
+          "relationship": "edition of D4094 excerpt",
+          "status": "bounded",
+          "evidence": "IP-175 EBS map Eighteen elements 2026-12-30; #82 owner 594b1e1608fcbb955498a661b8f546ddacc56428; AN5.129 owner a24f5a80b3d5342829f7dabe96b32d18191a5d89",
+          "scope": "Prior #82 direct selected Peking images, first two pairs firm establishment wording, second impossibility clause does not negate it, subsequent clauses negate cultivation; not whole quotation or independent recension."
+        },
+        {
+          "id": "t1537.20",
+          "relationship": "full indexed embedded discourse",
+          "status": "bounded",
+          "evidence": "IP-175 EBS map Eighteen elements 2026-12-30; #82 owner 594b1e1608fcbb955498a661b8f546ddacc56428; AN5.129 owner a24f5a80b3d5342829f7dabe96b32d18191a5d89",
+          "scope": "T XXVI501c10–502a27 elements/aggregate skill; 502b20–c15 ethical/practice excerpts, deliberate cutting sentient life, training breach, seven factors; later quotation not host doctrine."
+        },
+        {
+          "id": "an1.268-277",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "evidence": "IP-175 direct Pāli",
+          "scope": "Direct pinned complete ten received units; accomplished view and impossibilities: permanence/pleasure/self, grave deeds, other teacher, one Buddha world-system. Not eighteen-element list."
+        },
+        {
+          "id": "arv3",
+          "relationship": "section / resembling",
+          "status": "bounded",
+          "evidence": "IP-175 EBS map Eighteen elements 2026-12-30; #82 owner 594b1e1608fcbb955498a661b8f546ddacc56428; AN5.129 owner a24f5a80b3d5342829f7dabe96b32d18191a5d89",
+          "scope": "Map owner directly read complete Sanskrit enumeration in Samtani edition; later carrier, no independent whole discourse."
+        },
+        {
+          "id": "sn14.1",
+          "relationship": "resembling section",
+          "status": "reviewed",
+          "evidence": "IP-175 EBS map Eighteen elements 2026-12-30; #82 owner 594b1e1608fcbb955498a661b8f546ddacc56428; AN5.129 owner a24f5a80b3d5342829f7dabe96b32d18191a5d89",
+          "scope": "Map owner direct full Pāli SN14.1–10, here §1 eighteen elements as distinct formula."
+        },
+        {
+          "id": "sa451",
+          "relationship": "resembling section/full SN14.1",
+          "status": "bounded",
+          "evidence": "IP-175 EBS map Eighteen elements 2026-12-30; #82 owner 594b1e1608fcbb955498a661b8f546ddacc56428; AN5.129 owner a24f5a80b3d5342829f7dabe96b32d18191a5d89",
+          "scope": "Map T II115c28–116a04 direct comparison, eighteen elements, no claim of full MN115 parallel."
+        },
+        {
+          "id": "dn28#19.5",
+          "relationship": "section",
+          "status": "bounded",
+          "evidence": "IP-175 direct Pāli",
+          "scope": "Direct pinned §§19.5–22 actual one simultaneous Buddha clause §19.20, compared MN115:14.1 and AN1.277:1.1; not elements/path formula."
+        },
+        {
+          "id": "t1509.24a",
+          "relationship": "later related carrier",
+          "status": "excluded",
+          "evidence": "IP-175 EBS map Eighteen elements 2026-12-30; #82 owner 594b1e1608fcbb955498a661b8f546ddacc56428; AN5.129 owner a24f5a80b3d5342829f7dabe96b32d18191a5d89",
+          "scope": "Index rows133/808/2337; map notes citation concerns other portion, no independent early list; exact pinned guessed HTML paths returned 404, original locus not claimed read; retain access gap."
+        },
+        {
+          "id": "pp1.1#5.1",
+          "relationship": "later mention",
+          "status": "excluded",
+          "evidence": "IP-175 EBS map Eighteen elements 2026-12-30; #82 owner 594b1e1608fcbb955498a661b8f546ddacc56428; AN5.129 owner a24f5a80b3d5342829f7dabe96b32d18191a5d89",
+          "scope": "Row631 indexed later Puggalapaññatti mention; no independent early witness, not read anew."
+        },
+        {
+          "id": "mil6.1.1#1.1 / ne21#16.1 / vb16#355.1",
+          "relationship": "later mentions",
+          "status": "excluded",
+          "evidence": "IP-175 EBS map Eighteen elements 2026-12-30; #82 owner 594b1e1608fcbb955498a661b8f546ddacc56428; AN5.129 owner a24f5a80b3d5342829f7dabe96b32d18191a5d89",
+          "scope": "Row5785 later loci concerning possibility, not independent early witnesses."
+        },
+        {
+          "id": "kv1.1#315.1",
+          "relationship": "later mention",
+          "status": "excluded",
+          "evidence": "IP-175 EBS map Eighteen elements 2026-12-30; #82 owner 594b1e1608fcbb955498a661b8f546ddacc56428; AN5.129 owner a24f5a80b3d5342829f7dabe96b32d18191a5d89",
+          "scope": "Row6742 later Kathāvatthu mention, not independent early witness."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "mn112",
+        "ma187"
+      ],
+      "notes": "Frozen row804 body and 6079/6103 shared formula/mentions previously IP-107 MN107 group; no duplicate anchors. Prior focal original reviews reused, not full new reading.",
+      "endpoints": [
+        {
+          "id": "mn112",
+          "relationship": "seed",
+          "status": "bounded",
+          "evidence": "IP-175 Jhāna owner 8a790bfb5d05816dbd15116de5d2784a35d437f0 and IP-107",
+          "scope": "Owner MN112 §§3–20 four expressions, grasping aggregates, six elements, six internal/external fields, conduct/restraint/hindrances/four jhānas, influx extinction and uprooting I-making/latent conceit."
+        },
+        {
+          "id": "ma187",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-175 Jhāna owner 8a790bfb5d05816dbd15116de5d2784a35d437f0 and IP-107",
+          "scope": "Owner T I732a24–734a24, different order incl four nutriments, four statements, six bases/elements, 733c14–734a19 ethical satisfaction, restraint, secluded sitting, abbreviated four, knowledge/end influxes, uprooted I/mine and conceit."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "dn26",
+        "da6",
+        "ma70"
+      ],
+      "notes": "Frozen row682. Prior direct focal readings of DN26/DĀ6/MĀ70 and both SHT-sutta62 print constituents (from coverage crosswalk ref986) reused; no complete manuscript claim. D1 kha99b6–100b7 contextual refuge not full DN26 parallel.",
+      "endpoints": [
+        {
+          "id": "dn26",
+          "relationship": "seed",
+          "status": "bounded",
+          "evidence": "IP-175 Jhāna owner eb7c3cd3e87af89f96878335b90e2a9faf442fcb; self-refuge owner 751a3d1e51feeaea715f5263777127f4af74a1b0",
+          "scope": "Prior direct §1.7–16 refuge/four establishments and §28.3–27 four iddhipādas longevity, conduct beauty, four numbered jhānas happiness, four immeasurables wealth, influx-free release strength."
+        },
+        {
+          "id": "da6",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-175 Jhāna owner eb7c3cd3e87af89f96878335b90e2a9faf442fcb; self-refuge owner 751a3d1e51feeaea715f5263777127f4af74a1b0",
+          "scope": "T I39a24–b04 self-refuge burning/shining language and four fields; T I42a22–b17 five functions, four numbered and four immeasurables distinct."
+        },
+        {
+          "id": "ma70",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-175 Jhāna owner eb7c3cd3e87af89f96878335b90e2a9faf442fcb; self-refuge owner 751a3d1e51feeaea715f5263777127f4af74a1b0",
+          "scope": "T I524c relevant conclusion, four bases, ethical beauty, jhāna happiness and release strength, no wealth or four immeasurables slot."
+        },
+        {
+          "id": "SHT V1333",
+          "relationship": "sht-sutta62 constituent",
+          "status": "bounded",
+          "evidence": "IP-175 prior exact print owner",
+          "scope": "Owner review-sht-v-1279-1332-1476-1333-1334-1352 direct pp228–229 V1–6/R1–6, moral decline and lifespan, misconduct and three tendencies with first partly restored; no jhāna block in fragments."
+        },
+        {
+          "id": "SHT V1334",
+          "relationship": "sht-sutta62 constituent",
+          "status": "bounded",
+          "evidence": "IP-175 prior exact print owner",
+          "scope": "Owner exact pp229–230 V1–6/R1–6 declining lifespan and moral/social decline and food conditions; not recovery or jhāna block; no inference lost content denies it."
+        },
+        {
+          "id": "D1 kha99b6–100b7",
+          "relationship": "contextual refuge",
+          "status": "bounded",
+          "evidence": "IP-175 Jhāna owner eb7c3cd3e87af89f96878335b90e2a9faf442fcb; self-refuge owner 751a3d1e51feeaea715f5263777127f4af74a1b0",
+          "scope": "Prior satipaṭṭhāna Mūlasarvāstivāda-Vinaya original refuge passage, not full DN26 counterpart."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "dn2",
+        "da27",
+        "t22",
+        "ea43.7"
+      ],
+      "notes": "Frozen row674 and reverse rows1092/1176/1312/2329/2331/2332. Body scope only; formula row6079 IP-107. Prior direct root and print reuse.",
+      "endpoints": [
+        {
+          "id": "dn2",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Full Pāli; §§74–75 relief chain, §§100–102 confession vs obstructed Dhamma eye."
+        },
+        {
+          "id": "da27",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Full Chinese, T I109b7–11 abbreviates gradual training, ending counterfactual."
+        },
+        {
+          "id": "t22",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Full Chinese, T I274b13–c22 reflection after anger, distinctive relief and first dhyāna, 276a13–16 Dharma-eye positively."
+        },
+        {
+          "id": "ea43.7",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Full Chinese; rearranged account, rootless faith and obstructed first fruit."
+        },
+        {
+          "id": "d1#nga258a",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Electronic complete unit nga258a.6–285b.1, selected direct training 276a.5–278a.5, ending 283b.7–285b.1 four truths counterfactual."
+        },
+        {
+          "id": "Q ce238a",
+          "relationship": "edition",
+          "status": "unavailable",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Exact Peking edition not acquired per IP-68/owner."
+        },
+        {
+          "id": "san-mu-kd17#sc866-#sc916",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Digital SBV SC866–968, relevant 907–965 unproofread, variant third formula; no full Pāli relief chain."
+        },
+        {
+          "id": "sht-sutta58",
+          "relationship": "catalogue group",
+          "status": "bounded",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Exact printed constituents below; not complete discourse."
+        },
+        {
+          "id": "SHT V1290a",
+          "relationship": "constituent",
+          "status": "bounded",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "pp204–207 opening/visit and occupational question before training."
+        },
+        {
+          "id": "SHT VII289a",
+          "relationship": "constituent",
+          "status": "bounded",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Prior print correction aV3 opening context."
+        },
+        {
+          "id": "SHT VI1525",
+          "relationship": "possible constituent",
+          "status": "bounded",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "p174 R3–5 probable introduction uncertain."
+        },
+        {
+          "id": "sa154",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Prior complete Chinese received unit; SĀ160 abbreviated; alternate teachers/doctrines not independent training witnesses."
+        },
+        {
+          "id": "sa155",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Prior complete Chinese received unit; SĀ160 abbreviated; alternate teachers/doctrines not independent training witnesses."
+        },
+        {
+          "id": "sa156",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Prior complete Chinese received unit; SĀ160 abbreviated; alternate teachers/doctrines not independent training witnesses."
+        },
+        {
+          "id": "sa157",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Prior complete Chinese received unit; SĀ160 abbreviated; alternate teachers/doctrines not independent training witnesses."
+        },
+        {
+          "id": "sa158",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Prior complete Chinese received unit; SĀ160 abbreviated; alternate teachers/doctrines not independent training witnesses."
+        },
+        {
+          "id": "sa159",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Prior complete Chinese received unit; SĀ160 abbreviated; alternate teachers/doctrines not independent training witnesses."
+        },
+        {
+          "id": "sa160",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Prior complete Chinese received unit; SĀ160 abbreviated; alternate teachers/doctrines not independent training witnesses."
+        },
+        {
+          "id": "sa161",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Prior complete Chinese received unit; SĀ160 abbreviated; alternate teachers/doctrines not independent training witnesses."
+        },
+        {
+          "id": "sa162",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Prior complete Chinese received unit; SĀ160 abbreviated; alternate teachers/doctrines not independent training witnesses."
+        },
+        {
+          "id": "sa163",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Prior complete Chinese received unit; SĀ160 abbreviated; alternate teachers/doctrines not independent training witnesses."
+        },
+        {
+          "id": "sf1",
+          "relationship": "resembling",
+          "status": "unavailable",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Bapat1949 pp244–245 and plates I(a),I(b) unavailable per Lay pass42; metadata not primary."
+        },
+        {
+          "id": "sf288",
+          "relationship": "resembling",
+          "status": "bounded",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Or.15003/30 Wille BLSF I p74 R/V a–e prior print; Nirgrantha, Magadha, no training or specific doctrine."
+        },
+        {
+          "id": "t1442.13",
+          "relationship": "resembling",
+          "status": "bounded",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "T XXIII692b25/695a23 other renunciation."
+        },
+        {
+          "id": "t1444.1",
+          "relationship": "resembling",
+          "status": "bounded",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "T XXIII1025b–1026a other teachers."
+        },
+        {
+          "id": "t1450.10",
+          "relationship": "resembling",
+          "status": "bounded",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "T XXIV147c6–15 teaching not reproduced."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "dn3",
+        "da20",
+        "t20"
+      ],
+      "notes": "Frozen row687 and reverse1337; row903 MN36 ascetic resemblance not full DN3 body. Owner DN3 exact previous complete and fragment reviews reused; Tibetan translation not root.",
+      "endpoints": [
+        {
+          "id": "dn3",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Full Pāli §2.2 individual jhānas as caraṇa, abbreviated training and teacher Dhamma-eye."
+        },
+        {
+          "id": "da20",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Full Chinese T I83c4–86c16; explicit four fields T I85a6–10 then everyday mindfulness and dhyānas; later non-returning teacher."
+        },
+        {
+          "id": "t20",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Full Chinese T I261c19–262a9 relief images applied to aggregates and five joys, 262b19–c04, different final pupil outcome."
+        },
+        {
+          "id": "d1#kha63a",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Complete embedded Toh1-6 §§6.9–176, rule §177 in English translation prior owner; conduct continues through knowledge of other minds §§6.106–127, three knowledges §§128–134; not original Tibetan collation."
+        },
+        {
+          "id": "d6#da191a",
+          "relationship": "full",
+          "status": "unavailable",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Owner identifies another Tibetan Vinaya locus; no actual original/translation acquired for exact locus in reviewed dossier."
+        },
+        {
+          "id": "sht-sutta26",
+          "relationship": "catalogue group",
+          "status": "bounded",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "All five constituent print entries bounded in DN3 owner, see exact rows."
+        },
+        {
+          "id": "SHT III978",
+          "relationship": "constituent",
+          "status": "bounded",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "V5–R6 introductory reputation formula."
+        },
+        {
+          "id": "SHT III885",
+          "relationship": "constituent",
+          "status": "bounded",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "p135 V/R1–7 inadequate alternatives rather than liberating training."
+        },
+        {
+          "id": "SHT IV495b",
+          "relationship": "tentative constituent",
+          "status": "bounded",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "p17 brahmin name, no verbatim DN3 match; join SF43 not demonstrated."
+        },
+        {
+          "id": "SHT V1290c",
+          "relationship": "constituent",
+          "status": "bounded",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "pp209–210 R9–12 opening; prior lines Kūṭatāṇḍya."
+        },
+        {
+          "id": "SHT V1351",
+          "relationship": "constituent",
+          "status": "bounded",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "pp239–240 V1–5/R1–6 status concern, prepared mind, four truths, penetration/doubt/refuge/farewell; supplied realization verb; no full Dharma-eye formula."
+        },
+        {
+          "id": "sf43",
+          "relationship": "resembling",
+          "status": "bounded",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "SHT4314 Hartmann1989 pp61–67 fol104 V/R1–5 pupil inspection/return, no teacher insight; tentative IV495b association."
+        },
+        {
+          "id": "mn36",
+          "relationship": "resembling",
+          "status": "bounded",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Owner contextual ascetic comparison; no full DN3 narrative; wider row903 distinct."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "dn8",
+        "da25"
+      ],
+      "notes": "Frozen rows697/1320/1346. Exact prior printed witnesses and owner corrections reused; differing practical groups and incomplete Sanskrit preservation.",
+      "endpoints": [
+        {
+          "id": "dn8",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Full Pāli §13.1–7 eightfold path for personally verifying reliable speech."
+        },
+        {
+          "id": "da25",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Full Chinese T I103a17–b23 seven awakening factors depending on cessation, dispassion, escape."
+        },
+        {
+          "id": "sht-sutta50",
+          "relationship": "full catalogue group",
+          "status": "bounded",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Two joined leaves, not duplicate recensions; exact constituent rows."
+        },
+        {
+          "id": "SHT V1119a/b+VIII1874",
+          "relationship": "joined constituent",
+          "status": "bounded",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "pp113–114 and p65 prior direct visual owner printed transcriptions; cessation/relinquishment, personal knowing, timely speech, mindfulness/collectedness remnants; no intact list."
+        },
+        {
+          "id": "SHT VI1296+X3656",
+          "relationship": "joined constituent",
+          "status": "bounded",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Prior both printed editions of joined leaf, lion roar."
+        },
+        {
+          "id": "DĀG46 fol451",
+          "relationship": "Sanskrit discourse fragment",
+          "status": "bounded",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Olalde2022 pp145–160 opening only."
+        },
+        {
+          "id": "Or.15009/433",
+          "relationship": "Sanskrit fragment",
+          "status": "bounded",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Prior BLSF print partial ethical/truth assembly."
+        },
+        {
+          "id": "Or.15009/612",
+          "relationship": "Sanskrit fragment",
+          "status": "bounded",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Prior BLSF print partial ethical/truth assembly."
+        },
+        {
+          "id": "Or.15007/295+296",
+          "relationship": "Sanskrit fragment",
+          "status": "bounded",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Prior BLSF print partial ethical/truth assembly."
+        },
+        {
+          "id": "sf295",
+          "relationship": "resembling",
+          "status": "bounded",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Or.15003/77 Wille2006 pp89–90 direct prior print, damaged tentative."
+        },
+        {
+          "id": "sf51",
+          "relationship": "resembling catalogue group",
+          "status": "bounded",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Hartmann collected fragment work, not separate discourse; Pelliot entries below."
+        },
+        {
+          "id": "Pelliot bleu98",
+          "relationship": "tentative fragment",
+          "status": "unavailable",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "BnF group scans not securely mapped to this shelfmark, complete edition not acquired."
+        },
+        {
+          "id": "Pelliot bleu340",
+          "relationship": "probable fragment",
+          "status": "bounded",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Olalde2022 p151 n825 R5–6 and prior V apparatus excerpts direct; whole edition Hartmann1992 fr73 unavailable; no age reconstruction."
+        },
+        {
+          "id": "Pelliot bleu377",
+          "relationship": "probable fragment",
+          "status": "unavailable",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Hartmann1992 fr71 exact edition not acquired or scan securely mapped."
+        },
+        {
+          "id": "ZX0165-YB15",
+          "relationship": "Saindhavī counterpart",
+          "status": "bounded",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "2024 direct report fol30r6 colophon, Tibetan marginal title, 2026 report one lost folio; not entire counterpart."
+        },
+        {
+          "id": "Dimitrov2020 pp189–190",
+          "relationship": "Saindhavī exact edition",
+          "status": "unavailable",
+          "evidence": "IP-176 prior IP-66–69/71 and owner pages at a79e5e9dc90bd4bb9ef13955a0e76e655fd33ddd",
+          "scope": "Restricted JSTOR chapter; lines1–6 practice locus reported, not directly read."
+        }
+      ]
     }
   ],
   "counts": {
-    "families": 78,
+    "families": 84,
     "endpoint_dispositions_including_seed_groups_aliases_and_exclusions": {
-      "reviewed": 388,
-      "bounded": 402,
-      "unavailable": 42,
-      "excluded": 64,
+      "reviewed": 413,
+      "bounded": 450,
+      "unavailable": 48,
+      "excluded": 69,
       "pending": 0
     }
   },
@@ -7132,6 +7780,8 @@
     "IP-171: shared shore verses owner review + direct SĀ771; AN10.60/D38 exact received owner review, contextual SN45.155/SN48.54/SN45.140 reconciled. 66 families/793 dispositions. No new physical collation; Q754 printed edition uncollated. Remaining reader-link reconciliation (flexible perception and illness next), Tripāṭhī exact constituent transcriptions and final render/live QA open.",
     "IP-172: flexible perception, illness and serial perception lists (three groups); SĀ536 original directly read, SHT VI1226 fr22Vc–24V exact prior jhāna print witness reused, four Pāli short units directly rechecked. 69 families/818 dispositions; no new physical collation; next reader-link reconciliation, Tripāṭhī exact constituent transcriptions and final render/live QA open.",
     "IP-173: five groups: aggregate/sense collectedness, AN10.2/11.2/MĀ43, MN2 body/formula, DN18 support/progression with six exact SHT-sutta37 print constituents and directly reread verse. 74 families/858 dispositions; no new physical collation; further reader-link reconciliation and remaining Tripāṭhī exact transcriptions/live QA.",
-    "IP-174: four groups AN5.168 family 19 bodies, AN5.134–136 contextual aspirations, AN5.115/256 stinginess with selected Chinese/formula and SF253 supplied exclusion, AN5.170/SĀ484. Six pinned Pāli units directly rechecked; remaining prior direct owner originals reused. 78 families/896 dispositions; open MN115 body and other reader-link reconciliation, Tripāṭhī exact edition/visual/live QA."
+    "IP-174: four groups AN5.168 family 19 bodies, AN5.134–136 contextual aspirations, AN5.115/256 stinginess with selected Chinese/formula and SF253 supplied exclusion, AN5.170/SĀ484. Six pinned Pāli units directly rechecked; remaining prior direct owner originals reused. 78 families/896 dispositions; open MN115 body and other reader-link reconciliation, Tripāṭhī exact edition/visual/live QA.",
+    "IP-175: MN115 family with original-owner reuse, AN1.268–277 and DN28/MN115 sections direct, Q963/Q5595 limited prior printed checks; MN112/MĀ187, DN26/DĀ6/MĀ70 and SHT V1333/1334 exact prior print, MĀ36/EĀ42.5 earthquake context. 81 families/924 dispositions. Short later quotation leads and exact T1509 locus unreviewed, no early list attestation claim; remaining reader-link groups DN2, DN3/DN8, AN3.21, plus exact Tripāṭhī and visual/live final QA.",
+    "IP-176: DN2/DN3/DN8 source-link body groups, exact known print constituents and AN3.21 contextual owner review reconciled. Preserve differing king/teacher outcomes and distinct lists; no new original Tibetan or manuscript collation. Exact D6 da191a, Peking ce238a, SF1, full Pelliot and Saindhavī text remain unavailable or unacquired in prior dossiers. Re-audit current reader links and final bilingual/live QA."
   ]
 }
