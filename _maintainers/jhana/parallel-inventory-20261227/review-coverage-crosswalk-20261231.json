@@ -80,9 +80,9 @@
     "base_groups_unmapped_entirely": 0,
     "routing_classes": {
       "review-record": 755,
-      "related-or-bounded-record": 385,
-      "unresolved-or-locator-only": 33,
-      "mixed-review-and-gap-records": 46
+      "related-or-bounded-record": 386,
+      "unresolved-or-locator-only": 30,
+      "mixed-review-and-gap-records": 48
     },
     "unmatched_source_records": 25
   },
@@ -620,6 +620,11 @@
       "blob": "b555788982084af1bb8aa77743660766a9bb0ec1",
       "base_revision": "dd62eb726d7a2ff0f0b8661856af3ce4f2dede5f",
       "scope": "Direct GRETIL PTS-derived MN II212 and BJT756, pinned Bilara MN100; edition variant distinction. SF63 original-language quotation reproduced in Anālayo 2011 p583 n269 and older note; exact original uncollated. SF132 digitized volume locator only."
+    },
+    "review-sf91-sf96-owner-editions-20270102.md": {
+      "blob": "b8d1d6dabc66d06db470f3afda7421cf272a2e61",
+      "base_revision": "a5fded22a40f0361e3a77e405412a55cc765095e",
+      "scope": "Exact Poussin 1911 SF91 and Chung 2009 SF96/SF95 overlap owner receipts, remaining Lévi original print and broader SF95 range."
     }
   },
   "review_references": [
@@ -8193,6 +8198,27 @@
       "kind": "unresolved-or-locator-only",
       "status": "Exact candidate first-half Pischel 1904a volume scan identified Commons IA sitzungsberichte1904deutsch SHA1 ee695ddfe299454e3aab8f39919c76e73ed22c8a, raw access failed; pp807–827/plates not read. Same Grünwedel xylograph related SF92/93, not retrieved.",
       "notes": "Precise access locator only, no positive text."
+    },
+    {
+      "source": "review-sf91-sf96-owner-editions-20270102.md",
+      "locator": "mn12/sf91",
+      "kind": "related-or-bounded-record",
+      "status": "Poussin 1911 pp1063–1064 directly visually read by owner; related partial p1–7 formula. Exact original print gap superseded, manuscript not collated.",
+      "notes": "Reused directly documented owner edition reading; older locator status superseded only in stated scope. No new independent manuscript count."
+    },
+    {
+      "source": "review-sf91-sf96-owner-editions-20270102.md",
+      "locator": "mn12/sf96",
+      "kind": "mixed-review-and-gap-records",
+      "status": "Chung 2009 pp6–7 exact fol119r1–6/v1–2 directly visually read by owner; power9–10 partial and colophon. Lévi 1910 original print, physical folio and broader SF95 range remain open.",
+      "notes": "Reused directly documented owner edition reading; older locator status superseded only in stated scope. No new independent manuscript count."
+    },
+    {
+      "source": "review-sf91-sf96-owner-editions-20270102.md",
+      "locator": "an10.21/sf95",
+      "kind": "mixed-review-and-gap-records",
+      "status": "Chung 2009 pp6–7 exact fol119r1–6/v1–2 directly visually read by owner; power9–10 partial and colophon. Lévi 1910 original print, physical folio and broader SF95 range remain open.",
+      "notes": "Reused directly documented owner edition reading; older locator status superseded only in stated scope. No new independent manuscript count."
     }
   ],
   "pairs": [
@@ -8324,11 +8350,12 @@
         "parallel-01.json",
         10
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "mixed-review-and-gap-records",
       "refs": [
         10,
         1078,
-        1105
+        1105,
+        1119
       ]
     },
     {
@@ -13425,11 +13452,12 @@
         "parallel-06.json",
         37
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "related-or-bounded-record",
       "refs": [
         425,
         421,
-        1079
+        1079,
+        1117
       ]
     },
     {
@@ -13439,12 +13467,13 @@
         "parallel-06.json",
         38
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "mixed-review-and-gap-records",
       "refs": [
         426,
         421,
         1080,
-        1106
+        1106,
+        1118
       ]
     },
     {
@@ -23759,8 +23788,8 @@
       "base": "mn12",
       "total": 22,
       "matched": 22,
-      "review": 16,
-      "gap": 6
+      "review": 17,
+      "gap": 5
     },
     {
       "base": "mn122",
