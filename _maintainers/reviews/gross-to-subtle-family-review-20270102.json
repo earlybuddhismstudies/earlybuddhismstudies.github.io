@@ -7461,7 +7461,7 @@
         },
         "sf165": {
           "status": "direct-edited-sanskrit-focal-clause-reviewed-same-nidsa16",
-          "basis": "Pinned sc-data 9bb38e6 html_text/san/sutta/sf/sf165.html blob 0056cda6b6fe6c5101e9a29ff550c3551fca0ae3. Tri16.7 explicit four non-material aggregates; C.B. Tripathi 1962 GRETIL electronic preparation, same edited text as NidSa16, not additional independent witness. No manuscript collation."
+          "basis": "Pinned sc-data 9bb38e6 html_text/san/sutta/sf/sf165.html blob 0056cda6b6fe6c5101e9a29ff550c3551fca0ae3. Tri16.7 explicit four non-material aggregates; C.B. Tripathi 1962 GRETIL electronic preparation, same edited text as NidSa16, not additional independent witness. No manuscript collation. SC HTML tri16.7 supplies iti only in that paragraph; the four listed names are not marked supplied there. GRETIL 2020 header states italic text is supplemented; the underlying 1962 printed apparatus (pp157–164) still inaccessible, no physical-preservation inference."
         },
         "sf238": {
           "status": "direct-edited-sanskrit-related-focal-clause-reviewed",
@@ -7469,7 +7469,11 @@
         },
         "sf256": {
           "status": "prior-printed-scope-reviewed-focal-name-form-clause-unverified",
-          "basis": "EBS #selfmaking-edition-scope-20270102: Waldschmidt 1957a pp.374,379,381 distinguish mnemonic/identification from S474 Sūtras1–4; no demonstrated name-and-form focal clause. SC legacy 9bb38e6 html_text/san/sutta/sf/sf256.html returns 404; not evidence of global unavailability. Focal printed reading still needed. Catalogue publication group Waldschmidt 1957a pp372–401 links multiple discourse families. S474=SHT I381, EBS MN9 audit confirms Chung pp308–309 n5; prior print pp374,379,381 scope only. Current Halle/Heidelberg access failed, no exact SF256 focal clause/Tripathi apparatus/2020 edition verified. Not separate from S474 by mere catalogue ID."
+          "basis": "EBS #selfmaking-edition-scope-20270102: Waldschmidt 1957a pp.374,379,381 distinguish mnemonic/identification from S474 Sūtras1–4; no demonstrated name-and-form focal clause. SC legacy 9bb38e6 html_text/san/sutta/sf/sf256.html returns 404; not evidence of global unavailability. Focal printed reading still needed. Catalogue publication group Waldschmidt 1957a pp372–401 links multiple discourse families. S474=SHT I381, EBS MN9 audit confirms Chung pp308–309 n5; prior print pp374,379,381 scope only. Current Halle/Heidelberg access failed, no exact SF256 focal clause/Tripathi apparatus/2020 edition verified. Not separate from S474 by mere catalogue ID. 2027-01-02 recheck: EBS owner visually inspected pp374–381, including Sūtra16 identification at p379; 1967 reprint pp288–317 bibliographically located, not read. No separate focal clause or manuscript collation."
+        },
+        "jakarta-7861-a-b-h": {
+          "status": "direct-printed-original-focal-clause-reviewed-late-inscription-related-discourse",
+          "basis": "Boechari and Wibowo 1985–86 printed pp224–227,234–235 (PDF pp114–115,119, visual inspection https://www.wayanjarrah.com/_files/ugd/aed333_8fe18123bc0549b98b3deba62750f9f0.pdf#page=115; https://www.wayanjarrah.com/_files/ugd/aed333_8fe18123bc0549b98b3deba62750f9f0.pdf#page=119); inventory 7861a verso5–6 four mental skandhas feeling, formations, perception, consciousness, reverse middle pair relative SF165/SF238. 7861b recto6–9 craving kāma/bhava/vibhava distinct from kāma/rūpa/arūpya bhava; h recto1–2 closure then commentary. Skilling pp31–32 https://api.pageplace.de/preview/DT0400.9789814519076_A38590718/preview-9789814519076_A38590718.pdf#page=42 reports de Casparis 650–800 CE estimate, uncertain exact provenance and school. Later material witness, not manuscript surface collation, no explicit practice ranking. De Casparis 1956 pp47–167 digital carrier identified but inaccessible. Exclude commentary/verses/symbols as separate EBT witnesses."
         }
       },
       "edges": [
@@ -7660,6 +7664,11 @@
           "source": "nid-sa16",
           "target": "sa298",
           "relation": "bounded-edited-sanskrit-correspondence"
+        },
+        {
+          "source": "jakarta-7861-a-b-h",
+          "target": "sf165",
+          "relation": "related-discourse-late-epigraphic-recension-focal-original-print-reviewed"
         }
       ]
     },
@@ -12512,7 +12521,7 @@
     "families": 65,
     "family_edge_records": 1304,
     "unique_directed_catalogue_triples": 1287,
-    "manual_relation_records": 89,
+    "manual_relation_records": 90,
     "initial_reference_rows_crosswalked": 178,
     "initial_reference_rows_provenance_open": 11,
     "initial_reference_rows_remaining": 11,
