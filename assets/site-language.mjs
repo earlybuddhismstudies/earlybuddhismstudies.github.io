@@ -31,6 +31,20 @@ const ui = {
   'Search Early Buddhism Studies':'Sök i Early Buddhism Studies',
   'AI-assisted · Not expert-reviewed · May contain errors':'AI-stött · Ej sakkunniggranskat · Kan innehålla fel',
   'AI-assisted research, not independently expert-reviewed; may contain errors. About our research.':'AI-stödd forskning, inte oberoende sakkunniggranskad; kan innehålla fel. Om vår forskning.',
+  'Research documentation':'Forskningsdokumentation','Explore the source data':'Utforska källdata',
+  'Original texts, registers and research limits.':'Originaltexter, register och forskningens begränsningar.',
+  'Full definition catalogue':'Fullständig definitionskatalog','Original texts and aligned formulations':'Originaltexter och jämförda formuleringar',
+  'Occurrence register':'Förekomstregister','Lexical analysis':'Lexikal analys','Comparative studies':'Jämförande studier',
+  'Research coverage and limits':'Forskningens omfattning och begränsningar','Research materials':'Forskningsmaterial',
+  'The article presents the current study. The linked registers and editorial records preserve the supporting evidence and indicate the scope and limits of the research.':'Artikeln presenterar den aktuella studien. De länkade registren och redaktionella anteckningarna bevarar textbeläggen och visar forskningens omfattning och begränsningar.',
+  'Classification and source mapping for the definition and usage families.':'Klassificering och källhänvisningar för definitioner och användningsområden.',
+  'Original wording, existing EBS working translations and editorial notes.':'Originalformuleringar, befintliga EBS-arbetsöversättningar och redaktionella anteckningar.',
+  'Indexed textual occurrences and reference locations.':'Indexerade textförekomster och hänvisningar.',
+  'Word forms, editions and terminology.':'Ordformer, textutgåvor och terminologi.',
+  'Detailed parallel alignment and transmission evidence.':'Detaljerade parallelljämförelser och belägg för textöverföring.',
+  'Search scope, verification methods, unresolved candidates and limits.':'Sökningens omfattning, verifieringsmetoder, olösta frågor och begränsningar.',
+  'Open the original research archive':'Öppna det ursprungliga forskningsarkivet',
+  'Open register':'Öppna registret','Supplementary evidence and review records':'Kompletterande textbelägg och granskningsmaterial',
   'Content updated':'Innehållet uppdaterat',
   'On this page':'På denna sida','Study contents':'Sidans innehåll','Study Pāli':'Studera pāli',
   'Guided course':'Guidad kurs','Skip to the reading':'Hoppa till läsningen',
@@ -230,6 +244,12 @@ function apply() {
   const seen = new Set();
   const content = page && document.querySelector(page.scope);
   if (content) { if(page.prepare==='reading') prepareLocalizedReading(content); translate(content,page.strings,seen); if(page.prepare==='reading') { localizeReadingChrome(content,page); observeReadingChrome(content,page); } }
+  // Research controls are shared chrome, including on concept pages without a
+  // completed Swedish article pack. Do not translate any preserved source notes.
+  for (const root of document.querySelectorAll('[data-ebs-concept-doc-chrome]')) {
+    translate(root,ui);
+    for (const el of [root,...root.querySelectorAll('[aria-label]')]) attribute(el,'aria-label');
+  }
   announceLocale();
   const complete = Boolean(content && !content.hasAttribute('data-ebs-i18n-partial') && page.status === 'complete' &&
     [...seen].every(key => Object.hasOwn(page.strings,key)) &&

@@ -417,3 +417,28 @@ body.concept-article-page.concept-magazine-page:not(.ana-editorial-pilot) .conce
 .reader-article-source .textual-data-panel .data-links a{font-weight:600}
 .reader-article-source #concept-article .sequence p:last-child{margin-bottom:0}
 @media(max-width:540px){.reader-article-source .reading-levels a{padding:.45rem .7rem}.reader-article-source .textual-data-panel{padding:.85rem}}
+
+/* Research documentation follows the approved Ānāpānasati reader. Keep
+   archival content in closed disclosures; do not restyle nested source data. */
+body.concept-article-page .ebs-concept-docs > .ana-inline-evidence {
+  display:block; min-width:0; margin:.45rem 0 .85rem!important; padding:0!important;
+  background:none!important; border:0!important; box-shadow:none!important; clear:both;
+}
+body.concept-article-page .ebs-concept-docs > .ana-inline-evidence > summary {
+  cursor:pointer; display:list-item; padding:.22rem 0;
+  color:var(--ebs-ochre,var(--ebs-link,#886232));
+  font:600 .92rem/1.5 var(--ebs-sans,system-ui,sans-serif);
+  text-decoration:underline dotted; text-underline-offset:3px; white-space:normal;
+}
+body.concept-article-page .ebs-concept-docs > .ana-inline-evidence > summary:focus-visible {
+  outline:2px solid var(--ebs-focus,#aa763e); outline-offset:3px;
+}
+body.concept-article-page .ebs-concept-docs > .ana-inline-evidence[open] > :not(summary) {
+  margin-top:.6rem; min-width:0;
+}
+
+/* The archival sibling preserves the original study layout and source nodes.
+   It becomes visible when reached through a source or documentation link. */
+body.concept-article-page:has(.ebs-concept-docs) #original-study:not([open]) {
+  display:none;
+}
