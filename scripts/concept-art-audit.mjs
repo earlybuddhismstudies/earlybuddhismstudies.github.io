@@ -38,8 +38,17 @@ export async function auditConceptArtwork(options = {}) {
     result.documentation={chapter:docs?.id,railTitle:header?.querySelector('h2')?.textContent,
       groups:details.length, desktopLinks:rail?.querySelectorAll(':scope > .rail-desktop a').length,
       mobileLinks:rail?.querySelectorAll(':scope > .rail-mobile a').length};
-    if (!docs || docs!==[...article.querySelectorAll(':scope > section[id]')].at(-1))
+    const chapters=[...article.querySelectorAll(':scope > section[id]')];
+    const headings=chapters.map(section=>section.querySelector(':scope > h2')?.textContent.trim()||'');
+    const technical=['Meaning and terminology','Definitions in the early Buddhist texts','Differences between textual traditions','Questions of interpretation','Research documentation'];
+    const order=technical.map(heading=>headings.indexOf(heading));
+    if (!docs || docs!==chapters.at(-1))
       result.errors.push('Research documentation must be the final reader chapter');
+    if (!headings[0]?.startsWith('What is ') ||
+        !['Why is it cultivated?','Why does it matter?'].includes(headings[1]) ||
+        !['What does the practice involve?','What does understanding it involve?'].includes(headings[2]) ||
+        order[0]<4 || order.some((index,i)=>index<0 || (i>0 && index<=order[i-1])))
+      result.errors.push('The rendered chapter order must match the approved practice-first reader model');
     if (header?.querySelector('h2')?.textContent.trim()!=='Research documentation' ||
         cta?.textContent.trim()!=='Explore the source data' || cta?.getAttribute('href')!=='#'+docs?.id ||
         header?.querySelectorAll('a').length!==1)
