@@ -1,3 +1,15 @@
+# 2 January 2027 — SHT 1193, SHT 1598 and SC 29 verification
+
+SF 16 har nu identifierats som SHT V, nr 1193, s. 187 (Enomoto 1985, s. 88). Den tryckta originalspråkliga transkriptionen R2–8 och noterna har granskats visuellt: R2 bevarar uttryckligen poṣathe och den delvis skadade formuleringen om inbjudan till tillrättavisning den femtonde dagen; jämför SN 8.7:1.2. Följande rader beskriver Buddha som brahman, läkare och den som avlägsnar pilar, samt munkarna som hans söner. Detta skiljer sig från det inledande talet i SN 8.7. Ingen åttafaldig lista eller fullständig sutta har bevarats.
+
+SHT VI, nr 1598, s. 207, är ett separat fragment av Pravāraṇāsūtra (V1–4, R1–3; R4 hör till en oidentifierad efterföljande text). Det bevarar delar av Vāgīśas verser och avslutningsformeln. Utgivarens jämförelser med Hoernle MR 9 är inte sammanhängande bevarad text, och de bevarade raderna innehåller ingen uttrycklig form av poṣadha. Det är inte ett andra direkt belägg för observanstermen.
+
+Den tidigare textkritiska svårigheten i SC 29 kan nu lokaliseras till den elektroniska texten: Dutt-utgåvans tryckta s. 114 (PDF-sida 144) har en positiv läsart, paśyati tair ākārais … evaṁ pārājiko bhavati, utan de två oväntade negationerna i den bevarade digitaltexten. Derge D 1, ga, 185b.4–5 bekräftar oberoende den positiva innebörden inom samma Vinayatradition. Skillnaden behålls i källregistret; själva Gilgitmanuskriptet har inte kollationerats.
+
+See [the exact source record](sht1193-1598-vinaya-collation-2027-01-02.json) for English descriptions, editions, locations and remaining scope limits. These targeted fragment readings do not change the discourse-context or Pāli counts.
+
+---
+
 # 30 December 2026 — Toh 333: complete digital Tibetan reading
 
 ## English — result and actual reading scope
