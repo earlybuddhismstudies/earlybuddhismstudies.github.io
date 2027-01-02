@@ -2,7 +2,7 @@
   "schema": 1,
   "chapter": 16,
   "date": "2027-01-02",
-  "status": "bounded-connected-locus-audit-with-unresolved-independent-editions",
+  "status": "bounded-all-catalogue-pairs-additional-edition-gaps-open",
   "scope": "55 exact one-hop catalogue pairs; no count of independent recensions. Additional noncatalogued MN64 Tibetan quote and SHT joined physical leaf directly checked in connected available edition; no complete manuscript collation.",
   "source_revisions": {
     "pali": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
@@ -17,7 +17,7 @@
     "chapter-16-direct-connected-passages-reviewed": 21,
     "chapter-16-reused-documented-ebs-review": 9,
     "chapter-16-later-carrier-not-primary-evidence": 11,
-    "chapter-16-bounded-original-open-independent-edition": 2
+    "chapter-16-direct-edition-comparison-bounded": 2
   },
   "relations": [
     {
@@ -614,9 +614,9 @@
         "up1.005"
       ],
       "prior_review_inherited": false,
-      "audit_status": "chapter-16-bounded-original-open-independent-edition",
-      "chapter_16_status": "chapter-16-bounded-original-open-independent-edition",
-      "chapter_16_note": "New direct Derge Up1.005 D4094 ju6b3–7b2 (Esukhia rev 1746531): five appropriated aggregates as identity 6b6–7, four relations 7a2–5, ordinary vs appropriated aggregates 7a6–7b2 distinguished by influxes and appropriation, aligns MĀ210 788b17–23 rather than MN44 §6 clinging vs clinging aggregates. Prior EBS printed Derge/Peking path division at D7b3–7, Qtu8b4–5 only; independent Peking identity locus and images remain open."
+      "audit_status": "chapter-16-direct-edition-comparison-bounded",
+      "chapter_16_status": "chapter-16-direct-edition-comparison-bounded",
+      "chapter_16_note": "D4094 ju6b3–7b2 electronic Derge, and directly visually inspected printed Peking Q5595 tu7b3–8a8 (I1KG13326 scans 18–19, next page 8b scan 20 also checked): identity as five appropriated aggregates 7b4–5; origination/cessation 7b5–7; four self-relations 7b7–8a4; ordinary vs appropriated aggregates 8a5–8, with/without influxes and appropriation 8a7–8. Aligns MĀ210 T I788b17–23 rather than question in MN44 §6 clinging vs aggregates subject to clinging. Two printed editions of the same quotation, no separate early discourse; limited focal reading, not diplomatic collation."
     },
     {
       "relation": [
@@ -625,9 +625,9 @@
         "up1.005"
       ],
       "prior_review_inherited": true,
-      "audit_status": "chapter-16-bounded-original-open-independent-edition",
-      "chapter_16_status": "chapter-16-bounded-original-open-independent-edition",
-      "chapter_16_note": "New direct Derge Up1.005 D4094 ju6b3–7b2 (Esukhia rev 1746531): five appropriated aggregates as identity 6b6–7, four relations 7a2–5, ordinary vs appropriated aggregates 7a6–7b2 distinguished by influxes and appropriation, aligns MĀ210 788b17–23 rather than MN44 §6 clinging vs clinging aggregates. Prior EBS printed Derge/Peking path division at D7b3–7, Qtu8b4–5 only; independent Peking identity locus and images remain open."
+      "audit_status": "chapter-16-direct-edition-comparison-bounded",
+      "chapter_16_status": "chapter-16-direct-edition-comparison-bounded",
+      "chapter_16_note": "D4094 ju6b3–7b2 electronic Derge, and directly visually inspected printed Peking Q5595 tu7b3–8a8 (I1KG13326 scans 18–19, next page 8b scan 20 also checked): identity as five appropriated aggregates 7b4–5; origination/cessation 7b5–7; four self-relations 7b7–8a4; ordinary vs appropriated aggregates 8a5–8, with/without influxes and appropriation 8a7–8. Aligns MĀ210 T I788b17–23 rather than question in MN44 §6 clinging vs aggregates subject to clinging. Two printed editions of the same quotation, no separate early discourse; limited focal reading, not diplomatic collation."
     }
   ],
   "additional_witnesses": [
@@ -640,6 +640,29 @@
       "source": "D4094 ju259b7–262a2",
       "access": "complete held electronic quotation",
       "findings": "260a3–5 list order; 260a6–260b2 first four infant underlying clauses, 260b3 doubt differs and does not repeat explicit clause; 261a3 anomalous affirmative after negative context, 261a4–261b4 root/tree, 261b5–262a1 abandonment including underlying tendencies. Ends before river and jhāna. No correction without independent edition."
+    },
+    {
+      "source": "Q5595 tu 7b3–8a8, 8b1–5 context (Up1.005)",
+      "access": "Direct visual inspection of digitized Peking woodblock, original images downloaded; folio assignment checked against rKTs map. Contrast crop used for reading; original images hashed.",
+      "images": [
+        {
+          "folio": "7b",
+          "url": "https://iiif.bdrc.io/bdr:I1KG13326::I1KG133260018.jpg/full/max/0/default.jpg",
+          "sha256": "abc5d8806c28edd92967c9dd2e1c6f7e59edac53e629c6c0a18967614066a81b"
+        },
+        {
+          "folio": "8a",
+          "url": "https://iiif.bdrc.io/bdr:I1KG13326::I1KG133260019.jpg/full/max/0/default.jpg",
+          "sha256": "59e6f36ea51452cdad143e0c31bdca4ce3285b9a678495a9b19d4977ab4a6bf7"
+        },
+        {
+          "folio": "8b",
+          "url": "https://iiif.bdrc.io/bdr:I1KG13326::I1KG133260020.jpg/full/max/0/default.jpg",
+          "sha256": "5e3678a034ca8d4f472713825ad178808efaadaefbc6a6b5e6e111193d0419e4"
+        }
+      ],
+      "findings": "D4094 ju6b3–7b2 electronic Derge, and directly visually inspected printed Peking Q5595 tu7b3–8a8 (I1KG13326 scans 18–19, next page 8b scan 20 also checked): identity as five appropriated aggregates 7b4–5; origination/cessation 7b5–7; four self-relations 7b7–8a4; ordinary vs appropriated aggregates 8a5–8, with/without influxes and appropriation 8a7–8. Aligns MĀ210 T I788b17–23 rather than question in MN44 §6 clinging vs aggregates subject to clinging. Two printed editions of the same quotation, no separate early discourse; limited focal reading, not diplomatic collation.",
+      "limits": "Focal reading; not all graph forms transcribed, no full dialogue collation. Derge identity section is electronic, not newly checked in woodblock. Q MN64 and MN136 downloaded but not yet visually checked."
     }
   ],
   "counterevidence": [
@@ -650,9 +673,9 @@
   ],
   "outstanding": [
     "Peking Q5595 thu1a1–4a8 for MN64 + source images, including 261a3 and fifth infant clause.",
-    "Independent Peking Up1.005 identity section and images (earlier path division was directly checked separately).",
     "MN2 wider Peking collation and later Sanskrit quotation leads retained from EBS MN2 study.",
-    "SHT manuscript images not independently collated; no complete manuscript claimed."
+    "SHT manuscript images not independently collated; no complete manuscript claimed.",
+    "Up1.005 Q5595 tu7b3–8a8 focal identity locus checked; wider dialogue and Derge identity woodblock not newly collated."
   ],
-  "fiction_boundary": "The bounded chapter audit records 55 catalogue relation-pairs, not 55 independent witnesses. Fifty-three have bounded dispositions; two links to the same MN 44 Tibetan quotation retain the open independent Peking identity-locus check. The MN 64 Tibetan quotation and the two physically joined Sanskrit fragments were additionally reviewed in the available Derge transcription and printed editions. Peking Q 5595 thu 1a1–4a8 and source images remain outstanding. Previously documented MN 2, MN 6 and MN 19 editions are reused at their connected loci; later quotation carriers were checked as reception, not a basis for early doctrine. No verified Gāndhārī counterpart has been established by the focal inventory. The fictional characters have no confirmed noble attainment. The next chapter addresses readiness to listen, not yet the opening of the Dhamma eye."
+  "fiction_boundary": "The bounded chapter audit records 55 catalogue relation-pairs, not 55 independent witnesses. All 55 have bounded dispositions; two links to the same MN 44 Tibetan quotation are now supported by direct Peking focal-locus inspection as well as Derge. There is no claim of a full Tibetan collation. The MN 64 Tibetan quotation and the two physically joined Sanskrit fragments were additionally reviewed in the available Derge transcription and printed editions. Peking Q 5595 thu 1a1–4a8 and source images remain outstanding. Previously documented MN 2, MN 6 and MN 19 editions are reused at their connected loci; later quotation carriers were checked as reception, not a basis for early doctrine. No verified Gāndhārī counterpart has been established by the focal inventory. The fictional characters have no confirmed noble attainment. The next chapter addresses readiness to listen, not yet the opening of the Dhamma eye."
 }

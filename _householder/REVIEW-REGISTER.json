@@ -3,7 +3,7 @@
   "created": "2027-01-02",
   "status": "open",
   "series": "The Life of a Householder / En lekmans liv",
-  "checkpoint": "Twenty chapter scopes classified; 32 restricted catalogue rows still flagged. Static shared-renderer and localization reconciliation completed for all 22 outputs and 21 Swedish locale files; source propagation gaps in chapters 4 and 6 repaired. Final narrative/editorial and live checks pending.",
+  "checkpoint": "Twenty chapter scopes classified; 30 restricted catalogue rows still flagged. Static shared-renderer and localization reconciliation completed for all 22 outputs and 21 Swedish locale files; source propagation gaps in chapters 4 and 6 repaired. Final narrative/editorial and live checks pending.",
   "method": "Chapter evidence citations are inventory seeds, not proof of direct consultation. Reuse earlier EBS scoped reviews only with identifiable editions and loci. Distinguish full, partial, resembling and mention relations; compare actual connected passages. Record inaccessible or unlocated material without treating it as reviewed. Include relevant contrary readings; document changes and remaining limits. Parallel inventory is not yet exhaustive. DN33 chapter 11 scope restricted to the six recollections and related unsurpassed list; non-focal records retained. MN60 chapter 15 scope excludes anchored non-focal §§35–39 relations only globally when no other chapter seed applies; all retained. Kd16 chapter 18 scope is Sudatta's first encounter; 12 other loci remain listed but excluded from global bounded candidates where no other chapter seed applies.",
   "prior_relation_register": "_maintainers/reviews/lay-teachings-parallel-inventory-2026-12-29.json",
   "counts": {
@@ -18,7 +18,7 @@
     "excluded_other_mn60_loci": 50,
     "excluded_other_dn3_loci": 49,
     "excluded_other_kd16_loci": 12,
-    "series_flagged_catalogue_pairs": 32
+    "series_flagged_catalogue_pairs": 30
   },
   "chapters": [
     {
@@ -2013,9 +2013,9 @@
         "/texts/mn6.html",
         "/study/source-context-audit.html"
       ],
-      "final_audit": "bounded-53-of-55-catalogue-relations-dispositioned-2-open-independent-edition",
+      "final_audit": "bounded-55-of-55-catalogue-relations-dispositioned-additional-edition-gaps-open",
       "final_audit_reference": "_householder/reviews/16-source-audit-20270102.json",
-      "latest_scope_note": "The bounded chapter audit records 55 catalogue relation-pairs, not 55 independent witnesses. Fifty-three have bounded dispositions; two links to the same MN 44 Tibetan quotation retain the open independent Peking identity-locus check. The MN 64 Tibetan quotation and the two physically joined Sanskrit fragments were additionally reviewed in the available Derge transcription and printed editions. Peking Q 5595 thu 1a1–4a8 and source images remain outstanding. Previously documented MN 2, MN 6 and MN 19 editions are reused at their connected loci; later quotation carriers were checked as reception, not a basis for early doctrine. No verified Gāndhārī counterpart has been established by the focal inventory. The fictional characters have no confirmed noble attainment. The next chapter addresses readiness to listen, not yet the opening of the Dhamma eye.",
+      "latest_scope_note": "The bounded chapter audit records 55 catalogue relation-pairs, not 55 independent witnesses. All 55 have bounded dispositions; two links to the same MN 44 Tibetan quotation are now supported by direct Peking focal-locus inspection as well as Derge. There is no claim of a full Tibetan collation. The MN 64 Tibetan quotation and the two physically joined Sanskrit fragments were additionally reviewed in the available Derge transcription and printed editions. Peking Q 5595 thu 1a1–4a8 and source images remain outstanding. Previously documented MN 2, MN 6 and MN 19 editions are reused at their connected loci; later quotation carriers were checked as reception, not a basis for early doctrine. No verified Gāndhārī counterpart has been established by the focal inventory. The fictional characters have no confirmed noble attainment. The next chapter addresses readiness to listen, not yet the opening of the Dhamma eye.",
       "additional_related_witnesses": [
         {
           "uid": "D4094-ju259b7",
@@ -2024,6 +2024,10 @@
         {
           "uid": "sht-sutta57",
           "scope": "SHT V1279 and IX2155 same joined leaf; printed editions read pp201–203 and 116–117"
+        },
+        {
+          "uid": "up1.005",
+          "scope": "D4094 ju6b3–7b2 electronic Derge, and directly visually inspected printed Peking Q5595 tu7b3–8a8 (I1KG13326 scans 18–19, next page 8b scan 20 also checked): identity as five appropriated aggregates 7b4–5; origination/cessation 7b5–7; four self-relations 7b7–8a4; ordinary vs appropriated aggregates 8a5–8, with/without influxes and appropriation 8a7–8. Aligns MĀ210 T I788b17–23 rather than question in MN44 §6 clinging vs aggregates subject to clinging. Two printed editions of the same quotation, no separate early discourse; limited focal reading, not diplomatic collation."
         }
       ]
     },
@@ -4896,7 +4900,7 @@
       "scope": "resembling",
       "prior_status": "abbreviated-connected-context-reviewed",
       "prior_note": "Pass 38: Reuse prior direct D4094 ju8a.3–4 in _maintainers/satipatthana/vinaya-witness-review-20261228.md: wholesome unification, four mindfulness foundations as marks, four efforts as strength. MN44/MĀ210 comparison; MĀ210 extra four bases absent in quotation. Upāyikā later carrier, no new whole EBT witness.",
-      "householder_audit": "chapter-16-bounded-original-open-independent-edition"
+      "householder_audit": "chapter-16-direct-edition-comparison-bounded"
     },
     {
       "type": "resembling",
