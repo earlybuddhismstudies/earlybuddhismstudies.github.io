@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "date": "2027-01-02",
+  "status": "bounded primary-source reading; bilingual reader integration and local checks",
+  "title": "Mūlasarvāstivāda Pravrajyāvastu: guided training and release for travel",
+  "ebs_revision": "950b65d910f1b93b47884d5db2534fd6d18eeda8",
+  "prior_record": "themes/vinaya/research/guidance-comparison-review.json",
+  "retrieval": {
+    "gateway_routes": {
+      "lzh-mu-kd1": 0,
+      "xct-mu-kd1": 0
+    },
+    "gap": "Exact original documents missing from Gateway candidate result; registered pinned CBETA and Esukhia source files retrieved directly.",
+    "general_web_search": false,
+    "hash_scope": "SHA-256 computed on retrieved files, not compared to archive checksum; digital originals only."
+  },
+  "sources": [
+    {
+      "id": "lzh-mu-kd1",
+      "edition": "CBETA T 1444 (Yijing), T XXIII",
+      "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T23/T23n1444.xml",
+      "sha256": "01df6b5823e417c4738b98d2603f51ad7a94468776269feb0c9f7c44cce52340",
+      "units": [
+        {
+          "range": "1030b16–1031a01",
+          "scope": "ordination and reciprocal duties"
+        },
+        {
+          "range": "1031a09–1031c17",
+          "scope": "Upasena, teacher eligibility, senior dependence"
+        },
+        {
+          "range": "1032a26–1032b21",
+          "scope": "release for travel; five years and five competencies"
+        }
+      ]
+    },
+    {
+      "id": "xct-mu-kd1",
+      "edition": "Esukhia Degé D 1 ka, Vinayavastu, Pravrajyāvastu",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/001_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BC%8D_%E0%BD%80.txt",
+      "sha256": "d674db022f71315d7e9779b9d19fc24bdfae4dbb54619d1b0f4d0c88f7729e3a",
+      "units": [
+        {
+          "range": "62b.5–65b.4",
+          "lines": [
+            981,
+            1028
+          ],
+          "scope": "post-admission training and reciprocal duties"
+        },
+        {
+          "range": "65b.4–70a.7",
+          "lines": [
+            1028,
+            1103
+          ],
+          "scope": "Upasena and teacher eligibility"
+        },
+        {
+          "range": "70a.7–71b.7",
+          "lines": [
+            1103,
+            1127
+          ],
+          "scope": "release for travel and cases, including three knowledges and abandoned three stains"
+        }
+      ]
+    }
+  ],
+  "findings": [
+    "D 1 ka 63b.1–3 enumerates aggregates, elements, sense fields, dependent arising, possible/impossible, and continued effort. T 1444 has abbreviated instruction, does not independently attest this list.",
+    "Reciprocal care and correction; separate duty exceptions in each.",
+    "D 1 ka 67b.4–7 expressly includes own training and guiding pupils in the three higher trainings; Chinese list arrangement differs.",
+    "Five years and five competencies for travel; D 1 ka 71b.3–6 exceptional spiritual accomplishments do not override lacking both tenure and competence. Legal permission is not proof of spiritual attainment, and travel is not identical to solitude."
+  ],
+  "remaining": [
+    "Other Mūlasarvāstivāda Vinayavastu units concerning exceptions for forest residence",
+    "Sanskrit Pravrajyāvastu exact operative units; earlier screening is not direct reading",
+    "Other Tibetan editions, folio images and Chinese apparatus collation",
+    "Chronology of individual provisions and independent transmission not established"
+  ],
+  "public_scope": "/study/source-context-audit.html#mula-guidance-scope-20270102",
+  "reader_anchor": "/themes/vinaya/community-and-seclusion.html#mula-guidance-20270102",
+  "dependencies": [
+    "/ethical-purification-in-early-buddhism.html",
+    "/ethical-purification-to-jhana-research.html",
+    "/ethical-purification-to-jhana.html",
+    "/going-forth/a-teacher-and-a-new-life.html",
+    "/going-forth/alone-in-the-forest.html",
+    "/going-forth/caring-for-the-sick.html",
+    "/going-forth/full-ordination-upasampada.html",
+    "/going-forth/learning-the-training-rules.html",
+    "/going-forth/learning-to-live-independently.html",
+    "/going-forth/making-mistakes.html",
+    "/going-forth/teaching-the-next-generation.html",
+    "/going-forth/the-monks-who-quarrelled.html",
+    "/going-forth/the-rains-retreat.html",
+    "/one-path-many-perspectives.html",
+    "/research.html",
+    "/rethinking-the-threefold-training.html",
+    "/speech-in-early-buddhism.html",
+    "/study/source-context-audit.html",
+    "/study/viveka/vinaya.html",
+    "/texts/dhamma-path-guide.html",
+    "/themes/vinaya/community-and-seclusion.html",
+    "/themes/vinaya/findings.html",
+    "/themes/vinaya/training-and-jhana.html",
+    "/vinaya-ethical-purification.html"
+  ]
+}
