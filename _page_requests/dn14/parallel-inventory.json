@@ -27,7 +27,7 @@
     {
       "uid": "da1",
       "relation_rows": 2,
-      "scope_status": "direct main Chinese counterpart; opening directly checked; further full comparison required",
+      "scope_status": "direct main Chinese counterpart; received narrative compared at selected loci through ending; matched digital app groups reviewed; physical editions and full segment-by-segment verse collation not certified",
       "catalogue_relations": {
         "full": 2
       },
@@ -37,14 +37,17 @@
       },
       "current_review": {
         "date": "2027-01-02",
-        "status": "primary-loci-comparison-ongoing",
-        "scope": "Opening, birth, excursions, awakening, teaching and ending passages reviewed; verse/prose full apparatus remains incomplete.",
+        "status": "received-digital-context-and-anchored-apparatus-reviewed",
+        "scope": "Opening through conclusion compared in successive dossiers (selected original loci, not claimed exhaustive verse-by-verse); entire first-jing 195 matched stand-off app reading sets (105 prose, 90 verse), including 30 previously reviewed opening anchors; selected contextual comparison. Physical edition images uninspected.",
         "dossiers": [
           "research-review.md",
           "birth-and-childhood-review.md",
           "excursions-and-awakening-review.md",
-          "dispersion-and-recitation-review.md"
-        ]
+          "dispersion-and-recitation-review.md",
+          "long-chinese-apparatus-review.md",
+          "long-chinese-apparatus-review.json"
+        ],
+        "prior_status": "primary-loci-comparison-ongoing"
       }
     },
     {
@@ -611,7 +614,7 @@
     {
       "uid": "t2",
       "relation_rows": 2,
-      "scope_status": "direct independent Chinese candidate; locator and scope need full direct review",
+      "scope_status": "complementary Chinese opening/birth/childhood; complete received body and matched digital apparatus reviewed; not whole discourse or proven independent recension",
       "catalogue_relations": {
         "full": 2
       },
@@ -621,11 +624,14 @@
       },
       "current_review": {
         "date": "2027-01-02",
-        "status": "full-received-digital-text-reviewed",
-        "scope": "T I150a04–154a29 complete available digital body; complementary opening/birth and childhood scope, not whole narrative. Physical/Chinese apparatus review outstanding.",
+        "status": "received-digital-context-and-anchored-apparatus-reviewed",
+        "scope": "T I150a04–154a29 complete available received body in existing dossier; 28 matched CBETA stand-off app reading sets (24 discourse, 4 paratext) at exact pin reviewed, selected contextual comparison. Complementary opening/birth and childhood scope, not whole narrative. Physical edition images uninspected.",
         "dossiers": [
-          "excursions-and-awakening-review.md"
-        ]
+          "excursions-and-awakening-review.md",
+          "long-chinese-apparatus-review.md",
+          "long-chinese-apparatus-review.json"
+        ],
+        "prior_status": "full-received-digital-text-reviewed"
       }
     },
     {
@@ -751,7 +757,7 @@
     {
       "uid": "t3",
       "relation_rows": 2,
-      "scope_status": "direct long Chinese counterpart; earlier bounded study reuses key passage; whole text open",
+      "scope_status": "complementary long Chinese narrative beginning with illness; complete received body and matched digital apparatus reviewed; same named translator as T2, not proven independent Indic recension",
       "catalogue_relations": {
         "full": 2
       },
@@ -761,12 +767,15 @@
       },
       "current_review": {
         "date": "2027-01-02",
-        "status": "full-received-digital-text-reviewed",
-        "scope": "T I154b06–159a19 both fascicles; excursions beginning with illness through closing testimony. Complementary to T2 and same named translator; physical/Chinese apparatus review outstanding.",
+        "status": "received-digital-context-and-anchored-apparatus-reviewed",
+        "scope": "T I154b06–159a19 both received fascicles in existing dossier; 16 matched CBETA stand-off app reading sets (12 discourse, 4 paratext) at exact pin reviewed, selected contextual comparison. Complementary to T2 and same named translator. Physical edition images uninspected.",
         "dossiers": [
           "excursions-and-awakening-review.md",
-          "dispersion-and-recitation-review.md"
-        ]
+          "dispersion-and-recitation-review.md",
+          "long-chinese-apparatus-review.md",
+          "long-chinese-apparatus-review.json"
+        ],
+        "prior_status": "full-received-digital-text-reviewed"
       }
     },
     {
