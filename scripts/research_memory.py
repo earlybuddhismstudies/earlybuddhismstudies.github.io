@@ -202,6 +202,15 @@ def legacy_january2_checkpoint(r):
         'sn321-sangiti-countercheck-20270102': (
             '7cfe88dc1f50ea1a6ceeffb8e38b2cdddebacb6c',
             'b3c7a354e33589831272b091fcd09c898897032ff302a2e0056b3d09b8b34a13'),
+        'jh-dn21-mn100-auditory-emergence-20270102': (
+            'b76697914fb6f495e214991102e505b8b03b09e6',
+            'dcf3b05c085ecf403a0d8b29db923bf4e16ca8c78220d623232b2eacda67b8d2'),
+        'mn135-suka-karmavibhanga-20270102': (
+            '619b931b714e683ffc4fbf1601e97fa7f20d9302',
+            '5cd6f73681efb8a7ac41e9888b3d57b2f8844e02f745f49140f2f926fc47005c'),
+        'mn135-khotanese-kudo-20270102': (
+            '49526619bea8af080b760d9d5a5e927089c26456',
+            'f02e5d6ba7562f65788c47d8fe63c93246457d657246c647079c154b158ebe94'),
     }
     pin = pins.get(r['id'])
     if (not pin or r.get('revision') != pin[0]
