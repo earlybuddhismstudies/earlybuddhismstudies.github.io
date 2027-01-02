@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "study": "Recognizing the True Dhamma",
+  "date": "2027-01-02",
+  "checkpoint_parent": "_maintainers/reviews/true-dhamma-pelliot-blsf-raksa-checkpoint-20270102.md",
+  "method": {
+    "EBS_first": "Prior main PR #439 register and retained EBS research PDFs consulted. No new external search. Printed pages directly inspected through rendered PDF images. Bounded readings only; independent manuscript surfaces not collated.",
+    "grade": "B: direct bounded edition readings; C: editorial restoration or catalogue identification; H: historical reception, not direct EBT evidence."
+  },
+  "sources": {
+    "chung": {
+      "citation": "Jin-il Chung (2009), Ein drittes und ein viertes Daśabala-Sūtra, pp. 3–8, 17–27 (visually read); compare previously inspected pp. 1–2, 10–11, 28–29.",
+      "url": "https://www.jstage.jst.go.jp/article/sankobunkakenkyujyo/40/0/40_1_2/_pdf/-char/ja",
+      "sha256": "d6ed885451e6b633076fae9b813940d8b5c0d2e3dd36bdfc35f0f085b73a7bfb",
+      "witnesses": [
+        {
+          "id": "P.Skt. Rouge 14.4–7 + IOL San 364 (Stein Ch. VII 001 D)",
+          "locus": "pp. 4–7; fols. 115v3–119v2; 116r5–6 and v4–6 (teaching groups and trainee powers); 117r1–v6 (Stein folio); 119v2 colophon",
+          "grade": "B",
+          "findings": "115v3 has previous Pravāraṇāsūtra colophon and beginning of next sūtra; 116r5 after damaged lead retains the four right efforts as first preserved group, then powers, awakening factors, noble eightfold path; 116v5 moral shame and moral concern; 117r6 dhyānavimokṣasamādhisamāpattīnāṃ and saṃkleśavyavadānavyavasthānaviśuddhin; 119v2 Daśabalasūtra colophon before next text. The print supersedes the earlier catalogue-only status for these passages. Original Lévi 1910 pages not consulted."
+        },
+        {
+          "id": "Or.15009/421",
+          "locus": "pp. 7–8, fol.117r1–6 v1–6",
+          "grade": "B",
+          "findings": "r3 śaikṣabalaṃ vīryabalaṃ hrībalaṃ a[v]..trā; v1 retains dhyānavimokṣasamādhisamāpattīnāṃ; several power names and rebirth recollection remain. The five trainee powers are incomplete in this leaf. Chung fn.18 suggests possible same manuscript as Or.15009/378, not established."
+        },
+        {
+          "id": "P.Skt. Bleu 444.4–6, 444.1–2, 444.7+3",
+          "locus": "pp.17–21, comparison pp.22–27; 444.7+3 r3–5 v1–5",
+          "grade": "B",
+          "findings": "444.4–6 preserves eighth to tenth powers with unskillful bodily/verbal/mental conduct and wrong view, rebirth; positive conduct and right view; direct liberation formula; 444.1–2 and 444.7+3 retain questions about powers. 444.7+3r3 preserves samāhi[ta], r4 partly restored nāsamā[h]itasya and samāhitasya, r5 partly restored adjacent powers; v1–5 related clause remnants. Compare SĀ 703 T II 189b06–08 and AN 6.64:14. This is a bounded fragment, not entire conclusion or a technical meditation instruction."
+        },
+        {
+          "id": "Or.15009/378",
+          "locus": "p.22, r1–6/v1–6",
+          "grade": "B",
+          "findings": "r1 partly restored right-view wording, r3 ninth power, r6 vimukti and prajñāvimukti; v1 tenth power, v4–6 own-action knowledge/questions. Cannot identify SĀ 702 vs 703 from shared surviving passage; fn.97 possible manuscript connection with Or.15009/421."
+        }
+      ]
+    },
+    "hirabayashi": {
+      "citation": "Jiro Hirabayashi (2015), Or.15009/401–450, BLSF III.1, pp. 289–291 (PDF pp. 296–298).",
+      "url": "https://iriab.soka.ac.jp/content/pdf/blsf/BackIssues-BLSF%20%28I-III%29C______BLSF%20III.1%282015%29.pdf#page=296",
+      "sha256": "f395a98f63db8758e464ff17cee50b42eb24d0656543ffb81a5489fd0e2c1bc5",
+      "grade": "B",
+      "findings": "Or.15009/421 alternate edition; same leaf, not another manuscript. r3 śaikṣabalaṃ vīryabalaṃ hrībalaṃ a[v]atrā. v1 dhyānavimokṣasamādhisamāpattīnāṃ. The adjacent Chinese/Sanskrit comparison incorporates cited Chung readings and supplied parts, including the missing fourth-power passage."
+    }
+  },
+  "counterevidence": [
+    "Local lists differ; the direction of change not established.",
+    "Early collectedness, jhāna and knowledge remain explicit in the broader tradition and here in the direct Sanskrit fragment. This controls the stronger thesis that the contemplative model makes samādhi unnecessary.",
+    "Multiple shelfmarks and multiple editions need not be distinct manuscript witnesses; no inference of unbroken or broken lineage from the list variants."
+  ],
+  "remaining": [
+    "Lévi 1910 original pages SF95/96 and SF141 original print; original manuscript surfaces and other previously unresolved cases carried forward unchanged.",
+    "Earlier source registers remain the governing corpus and accessible/unavailable distinction. Additional catalogue-only leads separately recorded; no claim of exhaustive diplomatic collation.",
+    "Actual preview at desktop/mobile, editorial review record, approval digest, public page and live publication verification pending."
+  ],
+  "propagation": [
+    "Recognizing the True Dhamma English and Swedish reader chapters and research manifest.",
+    "From Contemplation to Meditation Technique English draft and manifest; no Swedish locale exists yet; carry exact Swedish paragraph in checkpoint for integration.",
+    "Comparative Studies Early Buddhism and Theravāda and Source-context audit updated in both languages; preserve existing partial locale labels."
+  ]
+}
