@@ -1,5 +1,5 @@
 {
-  "scope": "Bounded family-level crosswalk, not exhaustive CO-10 clearance. Catalogue relations are directed and are not counts of independent witnesses.",
+  "scope": "Bounded family-level crosswalk, not exhaustive CO-10 clearance. Catalogue relations are directed and are not counts of independent witnesses. Manual relations are tracked separately from pinned catalogue edges; prior original/translation/fragment review status and access gaps retained.",
   "catalogue_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
   "inventory_reference_count": 189,
   "inventory_reconciliation": [
@@ -89,7 +89,7 @@
     },
     {
       "reference": "ea34.1",
-      "status": "not-yet-crosswalked-here"
+      "status": "bounded-family-crosswalk"
     },
     {
       "reference": "ea39.10",
@@ -313,7 +313,7 @@
     },
     {
       "reference": "sa103",
-      "status": "not-yet-crosswalked-here"
+      "status": "bounded-family-crosswalk"
     },
     {
       "reference": "sa107",
@@ -341,7 +341,7 @@
     },
     {
       "reference": "sa259",
-      "status": "not-yet-crosswalked-here"
+      "status": "bounded-family-crosswalk"
     },
     {
       "reference": "sa261",
@@ -349,11 +349,11 @@
     },
     {
       "reference": "sa263",
-      "status": "not-yet-crosswalked-here"
+      "status": "bounded-family-crosswalk"
     },
     {
       "reference": "sa265",
-      "status": "not-yet-crosswalked-here"
+      "status": "bounded-family-crosswalk"
     },
     {
       "reference": "sa270",
@@ -373,11 +373,11 @@
     },
     {
       "reference": "sa33",
-      "status": "not-yet-crosswalked-here"
+      "status": "bounded-family-crosswalk"
     },
     {
       "reference": "sa34",
-      "status": "not-yet-crosswalked-here"
+      "status": "bounded-family-crosswalk"
     },
     {
       "reference": "sa39",
@@ -425,7 +425,7 @@
     },
     {
       "reference": "sa55",
-      "status": "not-yet-crosswalked-here"
+      "status": "bounded-family-crosswalk"
     },
     {
       "reference": "sa561",
@@ -493,7 +493,7 @@
     },
     {
       "reference": "sn22.101",
-      "status": "not-yet-crosswalked-here"
+      "status": "bounded-family-crosswalk"
     },
     {
       "reference": "sn22.102",
@@ -509,15 +509,15 @@
     },
     {
       "reference": "sn22.122",
-      "status": "not-yet-crosswalked-here"
+      "status": "bounded-family-crosswalk"
     },
     {
       "reference": "sn22.122-123",
-      "status": "not-yet-crosswalked-here"
+      "status": "bounded-family-crosswalk"
     },
     {
       "reference": "sn22.123",
-      "status": "not-yet-crosswalked-here"
+      "status": "bounded-family-crosswalk"
     },
     {
       "reference": "sn22.35",
@@ -529,7 +529,7 @@
     },
     {
       "reference": "sn22.48",
-      "status": "not-yet-crosswalked-here"
+      "status": "bounded-family-crosswalk"
     },
     {
       "reference": "sn22.5",
@@ -557,7 +557,7 @@
     },
     {
       "reference": "sn22.59",
-      "status": "not-yet-crosswalked-here"
+      "status": "bounded-family-crosswalk"
     },
     {
       "reference": "sn22.60",
@@ -581,11 +581,11 @@
     },
     {
       "reference": "sn22.89",
-      "status": "not-yet-crosswalked-here"
+      "status": "bounded-family-crosswalk"
     },
     {
       "reference": "sn22.95",
-      "status": "not-yet-crosswalked-here"
+      "status": "bounded-family-crosswalk"
     },
     {
       "reference": "sn25.10",
@@ -705,15 +705,15 @@
     },
     {
       "reference": "t102",
-      "status": "not-yet-crosswalked-here"
+      "status": "bounded-family-crosswalk"
     },
     {
       "reference": "t105",
-      "status": "not-yet-crosswalked-here"
+      "status": "bounded-family-crosswalk"
     },
     {
       "reference": "t106",
-      "status": "not-yet-crosswalked-here"
+      "status": "bounded-family-crosswalk"
     },
     {
       "reference": "t511",
@@ -1400,16 +1400,16 @@
           "basis": "DN 23 Pāli original; two caravans and hemp carriers reread for PR #239"
         },
         "ja91": {
-          "status": "catalogued-other-passage",
-          "basis": "Dice verse link at DN 23:27.14; outside paired similes, no new direct review"
+          "status": "prior-passage-original-reviewed-not-relevant-to-paired-similes",
+          "basis": "Earlier family review: Ja 91:1.1–4 corresponds to DN 23:27.14–17 dice verse; not hemp/caravan. Not reread in crosswalk."
         },
         "ma71": {
           "status": "passage-original-reviewed",
           "basis": "MĀ 71 T I 529b19–c18 and 529c25–530b21"
         },
         "mil5.4.5": {
-          "status": "later-reception-metadata-only",
-          "basis": "Milindapañha mention; not an independent EBT witness"
+          "status": "prior-passage-original-screened-later-reception",
+          "basis": "Earlier family review: Mil 5.4.5:3.5 cites DN23:13.34, catalogue anchor mismatch; not independent EBT witness."
         },
         "pf10": {
           "status": "metadata-only-comparator",
@@ -1473,19 +1473,19 @@
           "source": "dn23#13.26",
           "catalogue_relation": "mentions",
           "target": "mil5.4.5#3.1",
-          "disposition": "reception-metadata-only"
+          "disposition": "later-reception-prior-original-screened"
         },
         {
           "source": "dn23#27.14",
           "catalogue_relation": "full",
           "target": "ja91",
-          "disposition": "other-passage-catalogued-not-reread"
+          "disposition": "other-passage-prior-original-reviewed"
         },
         {
           "source": "ja91",
           "catalogue_relation": "full",
           "target": "dn23#27.14",
-          "disposition": "other-passage-catalogued-not-reread"
+          "disposition": "other-passage-prior-original-reviewed"
         },
         {
           "source": "ma71",
@@ -1515,7 +1515,7 @@
           "source": "mil5.4.5#3.1",
           "catalogue_relation": "mentions",
           "target": "dn23#13.26",
-          "disposition": "reception-metadata-only"
+          "disposition": "later-reception-prior-original-screened"
         },
         {
           "source": "pf10",
@@ -1566,6 +1566,826 @@
           "disposition": "non-buddhist-comparator-metadata-only"
         }
       ]
+    },
+    {
+      "family": "continued-contemplation",
+      "roots": [
+        "sn22.122",
+        "sn22.122-123",
+        "sn22.123",
+        "sa259",
+        "ea34.1"
+      ],
+      "witnesses": {
+        "sn22.122": {
+          "status": "prior-full-original-reviewed",
+          "basis": "SN 22.122:2.2, 5.1–4; all aggregates at successive fruits; no further task, present pleasant abiding."
+        },
+        "sn22.123": {
+          "status": "prior-full-original-reviewed",
+          "basis": "SN 22.123:4.1–4; received abbreviations; learned monk."
+        },
+        "sn22.122-123": {
+          "status": "catalogue-combined-range-not-extra-witness",
+          "basis": "Combined catalogue range for the two Pāli discourses."
+        },
+        "sa259": {
+          "status": "prior-full-original-reviewed-edition-gap",
+          "basis": "T II 65b05–c11: affirmative ending; K/Q direct access unavailable; CBETA apparatus examined."
+        },
+        "ea34.1": {
+          "status": "prior-full-original-reviewed",
+          "basis": "T II 689c–690a; earlier direct review, completed-task conclusion; manual parallel outside empty catalogue row."
+        },
+        "sht-iv-30e-sutra259": {
+          "status": "prior-full-surviving-printed-transcription-reviewed",
+          "basis": "Sander and Waldschmidt 1980 pp.83–85, V1–R6; damaged fragment, editorial restorations distinguished, manuscript images unavailable."
+        }
+      },
+      "manual_relations": [
+        {
+          "source": "ea34.1",
+          "target": "sn22.122-123",
+          "relation": "full-related-discourse-family-manual"
+        },
+        {
+          "source": "sht-iv-30e-sutra259",
+          "target": "sa259",
+          "relation": "fragmentary-parallel-manual"
+        }
+      ],
+      "basis": "CO-10 thematic comparative table; gross-to-subtle-closeout-20270102.md and gross-to-subtle-related-controls-20270102.md",
+      "edges": [
+        {
+          "source": "sa259",
+          "catalogue_relation": "full",
+          "target": "sn22.122-123",
+          "disposition": "combined-range-correspondence-not-extra-witness"
+        },
+        {
+          "source": "sn22.122-123",
+          "catalogue_relation": "full",
+          "target": "sa259",
+          "disposition": "combined-range-correspondence-not-extra-witness"
+        }
+      ],
+      "directed_edge_count": 2
+    },
+    {
+      "family": "gradual-attrition",
+      "roots": [
+        "sn22.101",
+        "sa263"
+      ],
+      "witnesses": {
+        "sn22.101": {
+          "status": "prior-full-original-reviewed",
+          "basis": "SN 22.101:1–6, esp. 2.6, 4.6, 6.1–8."
+        },
+        "sa263": {
+          "status": "prior-full-original-reviewed",
+          "basis": "T II 67a22–c3, esp. 67a29–b1, 67b19–29."
+        },
+        "an7.71": {
+          "status": "prior-full-original-reviewed",
+          "basis": "AN 7.71:1.1–6.3; related three similes and seven development groups; not full independent counterpart."
+        },
+        "rs5.4": {
+          "status": "prior-bounded-electronic-original-and-quoted-excerpt",
+          "basis": "CKM 237 lines 33–40; Glass 2007 p.142 quotation; full edition and images unavailable; one scroll four units."
+        },
+        "mn2": {
+          "status": "formula-location-identified-not-full-review-here",
+          "basis": "MN 2:3.1 shared opening; see prior RS5 note. Original full-discourse context not claimed in this bounded crosswalk."
+        },
+        "sn12.23": {
+          "status": "formula-location-identified-not-full-review-here",
+          "basis": "SN 12.23:1.1 shared opening."
+        },
+        "sn56.25": {
+          "status": "formula-location-identified-not-full-review-here",
+          "basis": "SN 56.25:1.1 shared opening."
+        },
+        "iti102": {
+          "status": "formula-location-identified-not-full-review-here",
+          "basis": "Iti 102:2.1 shared opening."
+        },
+        "kv2.2": {
+          "status": "later-reception-metadata-only",
+          "basis": "Kathāvatthu mention, not independent early discourse witness."
+        },
+        "kv2.3": {
+          "status": "later-reception-metadata-only",
+          "basis": "Kathāvatthu mention, not independent early discourse witness."
+        }
+      },
+      "manual_relations": [
+        {
+          "source": "rs5.4",
+          "target": "sn22.101",
+          "relation": "fragmentary-parallel-manual"
+        }
+      ],
+      "basis": "gross-to-subtle-rs5-review-20270102.md; gross-to-subtle-related-controls-20270102.md",
+      "edges": [
+        {
+          "source": "an7.71",
+          "catalogue_relation": "resembling",
+          "target": "sa263",
+          "disposition": "related-not-full"
+        },
+        {
+          "source": "an7.71",
+          "catalogue_relation": "resembling",
+          "target": "sn22.101",
+          "disposition": "related-not-full"
+        },
+        {
+          "source": "iti102#2.1",
+          "catalogue_relation": "full",
+          "target": "sn22.101#1.1",
+          "disposition": "shared-formula-only"
+        },
+        {
+          "source": "kv2.2#27.1",
+          "catalogue_relation": "mentions",
+          "target": "sn22.101#1.1",
+          "disposition": "reception-metadata-only"
+        },
+        {
+          "source": "kv2.3#16.1",
+          "catalogue_relation": "mentions",
+          "target": "sn22.101#1.1",
+          "disposition": "reception-metadata-only"
+        },
+        {
+          "source": "mn2#3.1",
+          "catalogue_relation": "full",
+          "target": "sn22.101#1.1",
+          "disposition": "shared-formula-only"
+        },
+        {
+          "source": "sa263",
+          "catalogue_relation": "full",
+          "target": "sn22.101",
+          "disposition": "full-discourse-catalogue-relation"
+        },
+        {
+          "source": "sa263",
+          "catalogue_relation": "resembling",
+          "target": "an7.71",
+          "disposition": "related-not-full"
+        },
+        {
+          "source": "sn12.23#1.1",
+          "catalogue_relation": "full",
+          "target": "sn22.101#1.1",
+          "disposition": "shared-formula-only"
+        },
+        {
+          "source": "sn22.101",
+          "catalogue_relation": "full",
+          "target": "sa263",
+          "disposition": "full-discourse-catalogue-relation"
+        },
+        {
+          "source": "sn22.101",
+          "catalogue_relation": "resembling",
+          "target": "an7.71",
+          "disposition": "related-not-full"
+        },
+        {
+          "source": "sn22.101#1.1",
+          "catalogue_relation": "full",
+          "target": "iti102#2.1",
+          "disposition": "shared-formula-only"
+        },
+        {
+          "source": "sn22.101#1.1",
+          "catalogue_relation": "full",
+          "target": "mn2#3.1",
+          "disposition": "shared-formula-only"
+        },
+        {
+          "source": "sn22.101#1.1",
+          "catalogue_relation": "full",
+          "target": "sn12.23#1.1",
+          "disposition": "shared-formula-only"
+        },
+        {
+          "source": "sn22.101#1.1",
+          "catalogue_relation": "full",
+          "target": "sn56.25#1.1",
+          "disposition": "shared-formula-only"
+        },
+        {
+          "source": "sn22.101#1.1",
+          "catalogue_relation": "mentions",
+          "target": "kv2.2#27.1",
+          "disposition": "reception-metadata-only"
+        },
+        {
+          "source": "sn22.101#1.1",
+          "catalogue_relation": "mentions",
+          "target": "kv2.3#16.1",
+          "disposition": "reception-metadata-only"
+        },
+        {
+          "source": "sn56.25#1.1",
+          "catalogue_relation": "full",
+          "target": "sn22.101#1.1",
+          "disposition": "shared-formula-only"
+        }
+      ],
+      "directed_edge_count": 18
+    },
+    {
+      "family": "residual-conceit",
+      "roots": [
+        "sn22.89",
+        "sa103"
+      ],
+      "witnesses": {
+        "sn22.89": {
+          "status": "prior-original-reviewed",
+          "basis": "SN 22.89:11.1, preceding and following flower/cloth similes; five lower fetters explicitly named, no particular aggregate is self."
+        },
+        "sa103": {
+          "status": "prior-text-and-translation-reviewed",
+          "basis": "CO-10 comparative section; SĀ 103 preserves both similes and Khemaka's release; elders obtain Dharma eye; explicit five-lower-fetters clause absent. Review uses Chinese received text and Anālayo translation; exact edition collation not claimed here."
+        }
+      },
+      "basis": "CO-10 comparative section (residual conceit) and method",
+      "edges": [
+        {
+          "source": "sa103",
+          "catalogue_relation": "full",
+          "target": "sn22.89",
+          "disposition": "full-discourse-catalogue-relation"
+        },
+        {
+          "source": "sn22.89",
+          "catalogue_relation": "full",
+          "target": "sa103",
+          "disposition": "full-discourse-catalogue-relation"
+        }
+      ],
+      "directed_edge_count": 2
+    },
+    {
+      "family": "foam-and-bubble",
+      "roots": [
+        "sn22.95",
+        "sa265",
+        "t105",
+        "t106"
+      ],
+      "witnesses": {
+        "sn22.95": {
+          "status": "prior-original-reviewed",
+          "basis": "SN 22.95; five similes, each aggregate coarse/fine."
+        },
+        "sa265": {
+          "status": "prior-full-original-reviewed",
+          "basis": "T II 68b29–69b3; same five images, impermanence/suffering/emptiness/not-self."
+        },
+        "t105": {
+          "status": "prior-full-original-reviewed",
+          "basis": "T II 501a4 ff.; same order, old Chinese feeling term and coarse/fine."
+        },
+        "t106": {
+          "status": "prior-full-original-reviewed",
+          "basis": "T II 501c8–502b6; same order, shorter refrain."
+        },
+        "up4.084": {
+          "status": "prior-complete-published-translation-reviewed",
+          "basis": "D 4094 ju 239a2–240b6 / Q 5595 tu 273a3–275a4; Dhammadinnā 2013 pp.72–79, translation with editorial emendations; not diplomatic original edition collation."
+        },
+        "sa953": {
+          "status": "new-full-chinese-original-reviewed-via-online-text",
+          "basis": "T II 243a13–20; https://agama.buddhason.org/SA/SA0953.htm and https://samyukta-agama.org/sutras/SA0946; bubble image concerns beginningless birth/death under ignorance and craving, urging cessation of becoming."
+        },
+        "sa-2.346": {
+          "status": "new-full-chinese-original-reviewed-via-online-text",
+          "basis": "T II 488b06–11; https://agama.buddhason.org/SA/SA0953.htm; indexed CBETA https://cbetaonline.dila.edu.tw/T02n0100_016. Rain bubbles and rapid birth/death; abandon becoming; full counterpart to SĀ 953, not SN 22.95."
+        },
+        "sn48.50": {
+          "status": "new-full-pali-original-reviewed-via-online-edition",
+          "basis": "PTS SN V 225–227; BJT ed. online https://obo.genaud.net/dhamma-vinaya/pali/sn/05_mv/sn05.48.050.pali.bd.htm; beginningless saṃsāra/ignorance/craving theme, no rain/bubble image; faith, energy, mindfulness, concentration directed to relinquishment, wisdom and confirmed faith. Related in legacy SĀ 953 catalogue only, not a full parallel."
+        }
+      },
+      "manual_relations": [
+        {
+          "source": "up4.084",
+          "target": "sn22.95",
+          "relation": "full-quotation-manual-translation-reviewed"
+        },
+        {
+          "source": "sa-2.346",
+          "target": "sa953",
+          "relation": "full-parallel-manual-original-reviewed"
+        },
+        {
+          "source": "sn48.50",
+          "target": "sa953",
+          "relation": "legacy-resembling-catalogue-not-full"
+        }
+      ],
+      "basis": "CO-10 five-witness table; direct online text checks (Buddhason Chinese side-by-side, CBETA-derived SĀ 953, BJT Pāli); dynamic SuttaCentral and CBETA direct opens did not render source text. Not full edition collation.",
+      "edges": [
+        {
+          "source": "sa265",
+          "catalogue_relation": "full",
+          "target": "sn22.95",
+          "disposition": "full-discourse-catalogue-relation"
+        },
+        {
+          "source": "sa265",
+          "catalogue_relation": "full",
+          "target": "t105",
+          "disposition": "full-discourse-catalogue-relation"
+        },
+        {
+          "source": "sa265",
+          "catalogue_relation": "full",
+          "target": "t106",
+          "disposition": "full-discourse-catalogue-relation"
+        },
+        {
+          "source": "sa265",
+          "catalogue_relation": "resembling",
+          "target": "sa953",
+          "disposition": "related-not-full"
+        },
+        {
+          "source": "sa953",
+          "catalogue_relation": "resembling",
+          "target": "sa265",
+          "disposition": "related-not-full"
+        },
+        {
+          "source": "sa953",
+          "catalogue_relation": "resembling",
+          "target": "sn22.95",
+          "disposition": "related-not-full"
+        },
+        {
+          "source": "sa953",
+          "catalogue_relation": "resembling",
+          "target": "t105",
+          "disposition": "related-not-full"
+        },
+        {
+          "source": "sa953",
+          "catalogue_relation": "resembling",
+          "target": "t106",
+          "disposition": "related-not-full"
+        },
+        {
+          "source": "sn22.95",
+          "catalogue_relation": "full",
+          "target": "sa265",
+          "disposition": "full-discourse-catalogue-relation"
+        },
+        {
+          "source": "sn22.95",
+          "catalogue_relation": "full",
+          "target": "t105",
+          "disposition": "full-discourse-catalogue-relation"
+        },
+        {
+          "source": "sn22.95",
+          "catalogue_relation": "full",
+          "target": "t106",
+          "disposition": "full-discourse-catalogue-relation"
+        },
+        {
+          "source": "sn22.95",
+          "catalogue_relation": "resembling",
+          "target": "sa953",
+          "disposition": "related-not-full"
+        },
+        {
+          "source": "t105",
+          "catalogue_relation": "full",
+          "target": "sa265",
+          "disposition": "full-discourse-catalogue-relation"
+        },
+        {
+          "source": "t105",
+          "catalogue_relation": "full",
+          "target": "sn22.95",
+          "disposition": "full-discourse-catalogue-relation"
+        },
+        {
+          "source": "t105",
+          "catalogue_relation": "full",
+          "target": "t106",
+          "disposition": "full-discourse-catalogue-relation"
+        },
+        {
+          "source": "t105",
+          "catalogue_relation": "resembling",
+          "target": "sa953",
+          "disposition": "related-not-full"
+        },
+        {
+          "source": "t106",
+          "catalogue_relation": "full",
+          "target": "sa265",
+          "disposition": "full-discourse-catalogue-relation"
+        },
+        {
+          "source": "t106",
+          "catalogue_relation": "full",
+          "target": "sn22.95",
+          "disposition": "full-discourse-catalogue-relation"
+        },
+        {
+          "source": "t106",
+          "catalogue_relation": "full",
+          "target": "t105",
+          "disposition": "full-discourse-catalogue-relation"
+        },
+        {
+          "source": "t106",
+          "catalogue_relation": "resembling",
+          "target": "sa953",
+          "disposition": "related-not-full"
+        }
+      ],
+      "directed_edge_count": 20
+    },
+    {
+      "family": "aggregate-definition-and-not-self",
+      "roots": [
+        "sn22.48",
+        "sa55",
+        "sn22.59",
+        "sa34",
+        "sa33",
+        "t102"
+      ],
+      "witnesses": {
+        "sn22.48": {
+          "status": "prior-original-reviewed",
+          "basis": "SN 22.48, definition of each as coarse/fine and aggregates subject to clinging."
+        },
+        "sa55": {
+          "status": "prior-original-reviewed",
+          "basis": "T II 13b13 ff., corresponding definition."
+        },
+        "up1.009": {
+          "status": "prior-complete-published-translation-reviewed",
+          "basis": "D 4094 ju 12a3–12b3 / Q tu 13a7–13b8; Dhammadinnā 2014 pp.100–101; no diplomatic original collation claim."
+        },
+        "sn22.59": {
+          "status": "prior-original-reviewed",
+          "basis": "SN 22.59, five aggregates and non-self common inquiry."
+        },
+        "sa33": {
+          "status": "prior-original-reviewed",
+          "basis": "SĀ 33, related general instruction; not full five monks narrative."
+        },
+        "sa34": {
+          "status": "prior-original-reviewed",
+          "basis": "SĀ 34, five monks narrative and coarse/fine range."
+        },
+        "t102": {
+          "status": "prior-original-reviewed",
+          "basis": "T II 499c5 ff.; expanded treatment of suffering."
+        },
+        "lzh-mi-kd1": {
+          "status": "prior-embedded-sermon-original-reviewed",
+          "basis": "Mahīśāsaka Vinaya T 1421 XXII 105a15–25; shorter range, no coarse/fine."
+        },
+        "lzh-dg-kd1": {
+          "status": "prior-embedded-sermon-original-reviewed",
+          "basis": "Dharmaguptaka Vinaya T 1428 XXII 789a12–b4; coarse/fine for form and repeats abbreviated."
+        },
+        "pli-tv-kd1": {
+          "status": "catalogue-embedded-sermon-location-not-reread-in-this-crosswalk",
+          "basis": "Pāli Vinaya Kd1:6.38.2–6.41.1; bounded counterpart; review status not inferred from catalogue alone."
+        },
+        "san-lo-mvu95": {
+          "status": "related-catalogue-original-review-not-established-here",
+          "basis": "Mahāvastu related lead; original review not established in cited dossier; inspect available text and separate from Mūlasarvāstivāda."
+        },
+        "cnd19": {
+          "status": "later-reception-metadata-only",
+          "basis": "Cnd 19 mention; not independent early discourse witness."
+        },
+        "kv1.6": {
+          "status": "later-reception-metadata-only",
+          "basis": "Kathāvatthu mention; not independent early discourse witness."
+        },
+        "rs22.02": {
+          "status": "prior-surviving-edited-original-reviewed",
+          "basis": "Allon 2020 pp.230–233, recto ll.8–30, no comprehensive coarse/fine formula preserved."
+        },
+        "t1450": {
+          "status": "prior-complete-embedded-sermon-original-reviewed",
+          "basis": "T XXIV 128b16–c12."
+        },
+        "d1": {
+          "status": "prior-complete-embedded-sermon-original-reviewed",
+          "basis": "’dul ba nga 44b6–45b5."
+        },
+        "t1451": {
+          "status": "prior-complete-embedded-sermon-original-reviewed",
+          "basis": "T XXIV 407a23–b18."
+        },
+        "d6": {
+          "status": "prior-complete-embedded-sermon-original-reviewed-edition-gap",
+          "basis": "’dul ba da 313a3–314a2; anomaly 313b4–5 affirmative self wording; other editions not checked."
+        },
+        "cps15": {
+          "status": "prior-edited-sanskrit-sermon-reviewed",
+          "basis": "Edited CPS §15 (CO-10 outstanding research); distinction from SHT-sutta11 catalogue lead to MN10; printed manuscript collation not claimed."
+        }
+      },
+      "manual_relations": [
+        {
+          "source": "up1.009",
+          "target": "sn22.48",
+          "relation": "full-quotation-manual-translation-reviewed"
+        },
+        {
+          "source": "rs22.02",
+          "target": "sn22.59",
+          "relation": "surviving-gandhari-sermon-manual"
+        },
+        {
+          "source": "t1450",
+          "target": "sn22.59",
+          "relation": "embedded-sermon"
+        },
+        {
+          "source": "d1",
+          "target": "t1450",
+          "relation": "related-mulasarvastivada-sermon"
+        },
+        {
+          "source": "t1451",
+          "target": "sn22.59",
+          "relation": "embedded-sermon"
+        },
+        {
+          "source": "d6",
+          "target": "t1451",
+          "relation": "related-mulasarvastivada-sermon"
+        },
+        {
+          "source": "cps15",
+          "target": "sn22.59",
+          "relation": "edited-sanskrit-sermon"
+        }
+      ],
+      "basis": "CO-10 comparative and Vinaya tables, exact original and translation scope as recorded; Mahāvastu and Pāli Vinaya review not certified in this crosswalk.",
+      "edges": [
+        {
+          "source": "cnd19#37.1-#41.1",
+          "catalogue_relation": "mentions",
+          "target": "sn22.59#2.1-#5.1",
+          "disposition": "reception-metadata-only"
+        },
+        {
+          "source": "kv1.6#90.1",
+          "catalogue_relation": "mentions",
+          "target": "sn22.48#1.1",
+          "disposition": "reception-metadata-only"
+        },
+        {
+          "source": "lzh-dg-kd1#t0789a12",
+          "catalogue_relation": "full",
+          "target": "sa34",
+          "disposition": "embedded-sermon-correspondence"
+        },
+        {
+          "source": "lzh-dg-kd1#t0789a12",
+          "catalogue_relation": "full",
+          "target": "sn22.59",
+          "disposition": "embedded-sermon-correspondence"
+        },
+        {
+          "source": "lzh-dg-kd1#t0789a12",
+          "catalogue_relation": "full",
+          "target": "t102",
+          "disposition": "embedded-sermon-correspondence"
+        },
+        {
+          "source": "lzh-dg-kd1#t0789a12",
+          "catalogue_relation": "resembling",
+          "target": "sa33",
+          "disposition": "related-not-full"
+        },
+        {
+          "source": "lzh-mi-kd1#t0105a15",
+          "catalogue_relation": "full",
+          "target": "sa34",
+          "disposition": "embedded-sermon-correspondence"
+        },
+        {
+          "source": "lzh-mi-kd1#t0105a15",
+          "catalogue_relation": "full",
+          "target": "sn22.59",
+          "disposition": "embedded-sermon-correspondence"
+        },
+        {
+          "source": "lzh-mi-kd1#t0105a15",
+          "catalogue_relation": "full",
+          "target": "t102",
+          "disposition": "embedded-sermon-correspondence"
+        },
+        {
+          "source": "lzh-mi-kd1#t0105a15",
+          "catalogue_relation": "resembling",
+          "target": "sa33",
+          "disposition": "related-not-full"
+        },
+        {
+          "source": "pli-tv-kd1#6.38.2-#6.41.1",
+          "catalogue_relation": "full",
+          "target": "sn22.59#2.1-#5.1",
+          "disposition": "embedded-sermon-correspondence"
+        },
+        {
+          "source": "sa33",
+          "catalogue_relation": "resembling",
+          "target": "lzh-dg-kd1#t0789a12",
+          "disposition": "related-not-full"
+        },
+        {
+          "source": "sa33",
+          "catalogue_relation": "resembling",
+          "target": "lzh-mi-kd1#t0105a15",
+          "disposition": "related-not-full"
+        },
+        {
+          "source": "sa33",
+          "catalogue_relation": "resembling",
+          "target": "sa34",
+          "disposition": "related-not-full"
+        },
+        {
+          "source": "sa33",
+          "catalogue_relation": "resembling",
+          "target": "sn22.59",
+          "disposition": "related-not-full"
+        },
+        {
+          "source": "sa33",
+          "catalogue_relation": "resembling",
+          "target": "t102",
+          "disposition": "related-not-full"
+        },
+        {
+          "source": "sa34",
+          "catalogue_relation": "full",
+          "target": "lzh-dg-kd1#t0789a12",
+          "disposition": "embedded-sermon-correspondence"
+        },
+        {
+          "source": "sa34",
+          "catalogue_relation": "full",
+          "target": "lzh-mi-kd1#t0105a15",
+          "disposition": "embedded-sermon-correspondence"
+        },
+        {
+          "source": "sa34",
+          "catalogue_relation": "full",
+          "target": "sn22.59",
+          "disposition": "full-discourse-catalogue-relation"
+        },
+        {
+          "source": "sa34",
+          "catalogue_relation": "full",
+          "target": "t102",
+          "disposition": "full-discourse-catalogue-relation"
+        },
+        {
+          "source": "sa34",
+          "catalogue_relation": "resembling",
+          "target": "sa33",
+          "disposition": "related-not-full"
+        },
+        {
+          "source": "sa34",
+          "catalogue_relation": "resembling",
+          "target": "san-lo-mvu95",
+          "disposition": "related-not-full"
+        },
+        {
+          "source": "sa55",
+          "catalogue_relation": "full",
+          "target": "sn22.48",
+          "disposition": "full-discourse-catalogue-relation"
+        },
+        {
+          "source": "san-lo-mvu95",
+          "catalogue_relation": "resembling",
+          "target": "sn22.59",
+          "disposition": "related-not-full"
+        },
+        {
+          "source": "sn22.48",
+          "catalogue_relation": "full",
+          "target": "sa55",
+          "disposition": "full-discourse-catalogue-relation"
+        },
+        {
+          "source": "sn22.48#1.1",
+          "catalogue_relation": "mentions",
+          "target": "kv1.6#90.1",
+          "disposition": "reception-metadata-only"
+        },
+        {
+          "source": "sn22.59",
+          "catalogue_relation": "full",
+          "target": "lzh-dg-kd1#t0789a12",
+          "disposition": "embedded-sermon-correspondence"
+        },
+        {
+          "source": "sn22.59",
+          "catalogue_relation": "full",
+          "target": "lzh-mi-kd1#t0105a15",
+          "disposition": "embedded-sermon-correspondence"
+        },
+        {
+          "source": "sn22.59",
+          "catalogue_relation": "full",
+          "target": "sa34",
+          "disposition": "full-discourse-catalogue-relation"
+        },
+        {
+          "source": "sn22.59",
+          "catalogue_relation": "full",
+          "target": "t102",
+          "disposition": "full-discourse-catalogue-relation"
+        },
+        {
+          "source": "sn22.59",
+          "catalogue_relation": "resembling",
+          "target": "sa33",
+          "disposition": "related-not-full"
+        },
+        {
+          "source": "sn22.59",
+          "catalogue_relation": "resembling",
+          "target": "san-lo-mvu95",
+          "disposition": "related-not-full"
+        },
+        {
+          "source": "sn22.59#2.1-#5.1",
+          "catalogue_relation": "full",
+          "target": "pli-tv-kd1#6.38.2-#6.41.1",
+          "disposition": "embedded-sermon-correspondence"
+        },
+        {
+          "source": "sn22.59#2.1-#5.1",
+          "catalogue_relation": "mentions",
+          "target": "cnd19#37.1-#41.1",
+          "disposition": "reception-metadata-only"
+        },
+        {
+          "source": "t102",
+          "catalogue_relation": "full",
+          "target": "lzh-dg-kd1#t0789a12",
+          "disposition": "embedded-sermon-correspondence"
+        },
+        {
+          "source": "t102",
+          "catalogue_relation": "full",
+          "target": "lzh-mi-kd1#t0105a15",
+          "disposition": "embedded-sermon-correspondence"
+        },
+        {
+          "source": "t102",
+          "catalogue_relation": "full",
+          "target": "sa34",
+          "disposition": "full-discourse-catalogue-relation"
+        },
+        {
+          "source": "t102",
+          "catalogue_relation": "full",
+          "target": "sn22.59",
+          "disposition": "full-discourse-catalogue-relation"
+        },
+        {
+          "source": "t102",
+          "catalogue_relation": "resembling",
+          "target": "sa33",
+          "disposition": "related-not-full"
+        },
+        {
+          "source": "t102",
+          "catalogue_relation": "resembling",
+          "target": "san-lo-mvu95",
+          "disposition": "related-not-full"
+        }
+      ],
+      "directed_edge_count": 40
     }
-  ]
+  ],
+  "manual_witness_note": "Supplemental witnesses not indexed at the designated root are explicitly inventoried under the relevant family; manual relations are not included in directed catalogue counts."
 }
