@@ -3581,15 +3581,91 @@
           "scope": "Later texts, metadata only, not independent early witnesses."
         }
       ]
+    },
+    {
+      "seeds": [
+        "sn22.89",
+        "sa103"
+      ],
+      "notes": "Frozen full pair only; both original texts read. Different ending and explicit staging; no identical attainment claim.",
+      "endpoints": [
+        {
+          "id": "sn22.89",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-124",
+          "scope": "Whole Pāli 1–14; residual I-am conceit/desire/tendency even after five lower fetters abandoned, uprooted by contemplation of arising and passing of five clinging aggregates; Khemaka and about sixty elders liberated."
+        },
+        {
+          "id": "sa103",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-124",
+          "scope": "Whole T II29c06–30c11; nonself/nonmine but residual 我慢、我欲、我使; further contemplation of arising and cessation removes them. Elders obtain Dharma-eye, Khemaka liberated and illness relieved; stage of five lower fetters not explicit."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "sn22.45",
+        "sa84"
+      ],
+      "notes": "Frozen full pair only; same orientation, different wording; not explicitly satipaṭṭhāna or twelve links.",
+      "endpoints": [
+        {
+          "id": "sn22.45",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-125",
+          "scope": "Whole 1.1–21: impermanence, dukkha, nonself, right wisdom seeing not mine/not I/not self, dispassion and release without clinging, ending birth."
+        },
+        {
+          "id": "sa84",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-125",
+          "scope": "Whole T II21c05–14: same progression, four self relations negated, right contemplation, non-appropriation/nonattachment, personally realizes nirvāṇa."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "sn35.85",
+        "sa232"
+      ],
+      "notes": "Frozen full pair and duplicated later mentions; Chinese specifies permanence, not identical Pāli wording.",
+      "endpoints": [
+        {
+          "id": "sn35.85",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-126",
+          "scope": "Whole 1.1–10: world empty of self/self-owned across sensory process including contact-conditioned feelings; received ellipses not reconstructed."
+        },
+        {
+          "id": "sa232",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-126",
+          "scope": "Whole T II56b21–c01: Samiddhi question, eye and sensory sequence empty of permanence, invariance and self-owned (常、恒、不變易法空，我所空); other fields abbreviated. No release narrative."
+        },
+        {
+          "id": "mnd15#183.1 / cnd19#50.1 / kv1.1#347.1 / ps2.10#2.1",
+          "relationship": "mentions (duplicate metadata)",
+          "status": "excluded",
+          "evidence": "IP-126",
+          "scope": "Later reception, not independent early witnesses."
+        }
+      ]
     }
   ],
   "counts": {
-    "families": 36,
+    "families": 39,
     "endpoint_dispositions_including_seed_groups_aliases_and_exclusions": {
-      "reviewed": 172,
+      "reviewed": 178,
       "bounded": 189,
       "unavailable": 15,
-      "excluded": 45,
+      "excluded": 46,
       "pending": 35
     }
   },

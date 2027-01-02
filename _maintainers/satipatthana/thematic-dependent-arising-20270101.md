@@ -155,3 +155,7 @@ SN22.56:1–15 explicitly applies fourfold aggregate/arising/cessation/path unde
 
 ### #90 cross-study checkpoint 35
 SN22.33/SĀ269 and SN35.101/138/SĀ274 apply same nonownership simile and relinquishment instruction to aggregates and sensory domains; Chinese explicitly contemplation of impermanence/suffering/nonself → non-appropriation → liberation. MN109/SN22.82/SĀ58/Up7.006 clarify nonidentity of clinging and aggregates (desire/lust relation), conditional designation and seeing not-self/not-owned; SĀ58 names right view, 15a24. This shows shared liberating task without all texts identifying this practice as satipaṭṭhāna or necessarily enumerating twelve links. IP-121–122.
+
+
+### #90 cross-study checkpoint 36
+SN22.89:11–12/SĀ103 T II30b27–c04 explicitly continuing observation of five clinging aggregates' arising and cessation removes residual I-am conceit/desire/tendency despite nonself/nonmine insight. Pāli states lower fetters abandoned; Chinese not explicit. SN22.45/SĀ84 connects impermanence/nonself contemplation to release; SN35.85/SĀ232 identifies sensory world as empty of self-owned, includes contact-conditioned feeling. These are direct functional bridges to conditional contemplation but no exclusive satipaṭṭhāna identification or mandatory twelve-link formula. IP-124–126.
