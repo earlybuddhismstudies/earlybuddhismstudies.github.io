@@ -29,9 +29,9 @@
       "mentions": 58
     },
     "relation_status": {
-      "reviewed_this_pass": 323,
-      "reviewed_reused": 15,
-      "open": 19,
+      "reviewed_this_pass": 328,
+      "reviewed_reused": 17,
+      "open": 12,
       "later_carrier_section_reviewed": 7,
       "mention_only": 29
     },
@@ -39,9 +39,9 @@
     "variant_ref_count": 431,
     "prior_citation_paths": 189,
     "context_status": {
-      "reviewed_this_pass": 207,
-      "reviewed_reused": 3,
-      "indexed_not_context_reviewed": 61
+      "reviewed_this_pass": 214,
+      "reviewed_reused": 6,
+      "indexed_not_context_reviewed": 51
     }
   },
   "families": [
@@ -688,6 +688,46 @@
         "an5.208",
         "an5.209",
         "an5.210"
+      ]
+    },
+    {
+      "id": "AN5-F74",
+      "label": "Abuse and quarrelling",
+      "seeds": [
+        "an5.211",
+        "an5.212"
+      ]
+    },
+    {
+      "id": "AN5-F75",
+      "label": "Ethical conduct and heedfulness",
+      "seeds": [
+        "an5.213"
+      ]
+    },
+    {
+      "id": "AN5-F76",
+      "label": "Measured speech and patience",
+      "seeds": [
+        "an5.214",
+        "an5.215",
+        "an5.216"
+      ]
+    },
+    {
+      "id": "AN5-F77",
+      "label": "Confidence and conduct",
+      "seeds": [
+        "an5.217",
+        "an5.218"
+      ]
+    },
+    {
+      "id": "AN5-F78",
+      "label": "Daily conditions and travel",
+      "seeds": [
+        "an5.219",
+        "an5.220"
       ]
     }
   ],
@@ -3641,9 +3681,9 @@
       "nonheading_segments": 5,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.211_root-pli-ms.json",
       "source_sha256": "163bb075120b7bf18cc83a9e3d001400fc204db2f17e509828af1124273bd29f",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F74",
+      "review_source": "_maintainers/anguttara/an5-ethical-conduct-patience-and-confidence-20270102.md",
       "source": "https://suttacentral.net/an5.211/pli/ms"
     },
     {
@@ -3655,9 +3695,9 @@
       "nonheading_segments": 5,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.212_root-pli-ms.json",
       "source_sha256": "8e1f809281c616a80e4272a735c03fbd7992f932e5f2f3bde23d7de3ce4d4fb9",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F74",
+      "review_source": "_maintainers/anguttara/an5-ethical-conduct-patience-and-confidence-20270102.md",
       "source": "https://suttacentral.net/an5.212/pli/ms"
     },
     {
@@ -3669,9 +3709,9 @@
       "nonheading_segments": 27,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.213_root-pli-ms.json",
       "source_sha256": "9ed67742f20e3ec1803e965ccc7fd71155c9578c24eec780453d8b31aa1ae61f",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F75",
+      "review_source": "_maintainers/anguttara/an5-ethical-conduct-patience-and-confidence-20270102.md",
       "source": "https://suttacentral.net/an5.213/pli/ms"
     },
     {
@@ -3683,9 +3723,9 @@
       "nonheading_segments": 9,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.214_root-pli-ms.json",
       "source_sha256": "148a5df52da0ea4ce0a365a95082e3489e359f80bf73629e85f6131fea9453c5",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_reused",
+      "family": "AN5-F76",
+      "review_source": "_maintainers/anguttara/an5-ethical-conduct-patience-and-confidence-20270102.md",
       "source": "https://suttacentral.net/an5.214/pli/ms"
     },
     {
@@ -3697,9 +3737,9 @@
       "nonheading_segments": 9,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.215_root-pli-ms.json",
       "source_sha256": "daa52d6b2e9cda506037f50c164eaae6150c57e76317d32a10827ed026d4f114",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_reused",
+      "family": "AN5-F76",
+      "review_source": "_maintainers/anguttara/an5-ethical-conduct-patience-and-confidence-20270102.md",
       "source": "https://suttacentral.net/an5.215/pli/ms"
     },
     {
@@ -3711,9 +3751,9 @@
       "nonheading_segments": 9,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.216_root-pli-ms.json",
       "source_sha256": "0b95fcb3d564d4ab003239680aad1f657d3c4b144b0cbcc1d7c1f0cc0a034072",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_reused",
+      "family": "AN5-F76",
+      "review_source": "_maintainers/anguttara/an5-ethical-conduct-patience-and-confidence-20270102.md",
       "source": "https://suttacentral.net/an5.216/pli/ms"
     },
     {
@@ -3725,9 +3765,9 @@
       "nonheading_segments": 17,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.217_root-pli-ms.json",
       "source_sha256": "1f9cf6ef4ebd4ebb24c08c41dad2247630da7089386f43c13c5760e0d724a20d",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F77",
+      "review_source": "_maintainers/anguttara/an5-ethical-conduct-patience-and-confidence-20270102.md",
       "source": "https://suttacentral.net/an5.217/pli/ms"
     },
     {
@@ -3739,9 +3779,9 @@
       "nonheading_segments": 9,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.218_root-pli-ms.json",
       "source_sha256": "8f5e2e5d5e843df03a21a1fd967f52d16c4caff1f536331ba8315f39aeec7e20",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F77",
+      "review_source": "_maintainers/anguttara/an5-ethical-conduct-patience-and-confidence-20270102.md",
       "source": "https://suttacentral.net/an5.218/pli/ms"
     },
     {
@@ -3753,9 +3793,9 @@
       "nonheading_segments": 5,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.219_root-pli-ms.json",
       "source_sha256": "2a934bcedb60be7d2127e0babe38934cde4ec7f8eb464705313b193461c78f01",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F78",
+      "review_source": "_maintainers/anguttara/an5-ethical-conduct-patience-and-confidence-20270102.md",
       "source": "https://suttacentral.net/an5.219/pli/ms"
     },
     {
@@ -3767,9 +3807,9 @@
       "nonheading_segments": 11,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.220_root-pli-ms.json",
       "source_sha256": "e525d2fdcf44374376e312351c53fd2610d860ba429d3bc0ff39e1d0b110655e",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F78",
+      "review_source": "_maintainers/anguttara/an5-ethical-conduct-patience-and-confidence-20270102.md",
       "source": "https://suttacentral.net/an5.220/pli/ms"
     },
     {
@@ -13293,7 +13333,10 @@
           "an5.213"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-ethical-conduct-patience-and-confidence-20270102.md",
+      "note": "DN33 2.1.36–57: full five drawbacks and five benefits in collective recitation; indexed end marks start of the favourable list. Compared extended whole list.",
+      "assessed_scope": "sectional_context_compared"
     },
     {
       "endpoints": [
@@ -13312,7 +13355,10 @@
           "an5.213"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-ethical-conduct-patience-and-confidence-20270102.md",
+      "note": "Kd6 28.4.1–28.5.13: five drawbacks and benefits at Pāṭaligāma, householder audience, same list; no full Khandhaka equivalence.",
+      "assessed_scope": "sectional_context_compared"
     },
     {
       "endpoints": [
@@ -13331,7 +13377,10 @@
           "an5.213"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-ethical-conduct-patience-and-confidence-20270102.md",
+      "note": "Ud8.6 4.1–13.3: householder discourse in Pāṭaligāma; exact five and five list with narrative/verse context, not whole-discourse equivalence.",
+      "assessed_scope": "sectional_context_compared"
     },
     {
       "endpoints": [
@@ -13350,7 +13399,10 @@
           "an5.215"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_reused",
+      "review_source": "_maintainers/anguttara/an5-ethical-conduct-patience-and-confidence-20270102.md",
+      "note": "T II 879b19–25: five negatives and positives: enmity, slander, social dislike, reputation, destination. Death clarity and exact vajja are not identical; prior EBS speech review reread.",
+      "assessed_scope": "whole_context_compared"
     },
     {
       "endpoints": [
@@ -13369,7 +13421,10 @@
           "an5.216"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-ethical-conduct-patience-and-confidence-20270102.md",
+      "note": "T II 879b26–30: harshness, quick temper, later regret, lack of love/much hate, hell; favourable side abbreviated as reverse (倒是為淨). Corroborates regret, not explicit death clarity.",
+      "assessed_scope": "whole_context_compared"
     },
     {
       "endpoints": [
@@ -17373,7 +17428,10 @@
           "an5.213"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_reused",
+      "review_source": "_maintainers/anguttara/an5-ethical-conduct-patience-and-confidence-20270102.md",
+      "note": "DN16 1.19.1–2.3.7, especially 1.23–24: same 5+5 with Pāṭaligāma householder setting, city-building and separate four-truth teaching; earlier lay report and fresh source reread.",
+      "assessed_scope": "sectional_context_compared"
     },
     {
       "endpoints": [
@@ -17392,7 +17450,10 @@
           "an5.213"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-ethical-conduct-patience-and-confidence-20270102.md",
+      "note": "Kd6 28.1.1–29.2.6: contextual larger narrative contains 28.4–5 list and next four-truth teaching. Overlaps same Kd6 file as full relation; not an additional independent witness.",
+      "assessed_scope": "sectional_context_compared"
     },
     {
       "endpoints": [
@@ -28763,6 +28824,94 @@
       "status": "open",
       "note": "Secondary lead in older study to Sarvāstivāda T1435 fascicle 37; search did not locate exact phrase in accessible Chinese text; not reviewed.",
       "method": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md"
+    },
+    {
+      "seed": "an5.213",
+      "witness": "da2#t0012b16",
+      "source": "https://suttacentral.net/da2/lzh/taisho",
+      "status": "section_reviewed",
+      "note": "T I 12b16–24: five/five ethical effects; acquisition and protection split, assembly/respect and reputation, heaven/hell. No explicit death-clarity counterpart.",
+      "method": "_maintainers/anguttara/an5-ethical-conduct-patience-and-confidence-20270102.md"
+    },
+    {
+      "seed": "an5.213",
+      "witness": "sf245#wal4.6-wal4.17",
+      "source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf245.html#wal4.6",
+      "status": "section_reviewed",
+      "note": "Waldschmidt 4.6–17: heading pramāda/apramāda; loss/nonloss, assemblies before reputation, regret/nonregret at death, destination. Extant clauses with marked editorial supplies, not manuscript autopsy.",
+      "method": "_maintainers/anguttara/an5-ethical-conduct-patience-and-confidence-20270102.md"
+    },
+    {
+      "seed": "an5.213",
+      "witness": "t1428-1005c19-24",
+      "source": "https://21dzk.l.u-tokyo.ac.jp/SAT/ddb-sat3.php?kaeri=1&mode=detail&nonum=&useid=1428_,22,1001",
+      "status": "section_reviewed",
+      "note": "Dharmaguptaka Vinaya fasc59: second ethical list loss/acquisition and protection, embarrassment in assemblies, public censure, bad destiny; inverse abbreviated.",
+      "method": "_maintainers/anguttara/an5-ethical-conduct-patience-and-confidence-20270102.md"
+    },
+    {
+      "seed": "an5.213",
+      "witness": "t5-fasc1-gate-narrative",
+      "source": "https://deerpark.app/cbeta/T0005/1",
+      "status": "context_reviewed",
+      "note": "At gate naming episode (CBETA fasc1 lines 104ff), official is advised to abandon five attitudes, not AN 5.213 list. Bounded corresponding narrative only.",
+      "method": "_maintainers/anguttara/an5-ethical-conduct-patience-and-confidence-20270102.md"
+    },
+    {
+      "seed": "an5.213",
+      "witness": "t6-fasc1-gate-narrative",
+      "source": "https://deerpark.app/cbeta/T0006/1",
+      "status": "context_reviewed",
+      "note": "At gate-naming episode (CBETA fasc1 line 42), admonition to officer: five undesirable attitudes, absence of remorse, heavenly rebirth; no same list here.",
+      "method": "_maintainers/anguttara/an5-ethical-conduct-patience-and-confidence-20270102.md"
+    },
+    {
+      "seed": "an5.213",
+      "witness": "t7-fasc1-ambapali-ethical-effects",
+      "source": "https://deerpark.app/cbeta/T0007/1",
+      "status": "section_reviewed",
+      "note": "Ambapālī episode (CBETA fasc1 line 229), related non-numbered ethical outcomes: reputation, standing in assemblies, spirit protection, clarity at death and destiny. No wealth item; different narrative and not full AN parallel. Taishō line exact not verified.",
+      "method": "_maintainers/anguttara/an5-ethical-conduct-patience-and-confidence-20270102.md"
+    },
+    {
+      "seed": "an5.211",
+      "witness": "t1428-1005b03-06",
+      "source": "https://cbetaonline.dila.edu.tw/zh/T1428_059",
+      "status": "context_reviewed",
+      "note": "Five conditions for offence through disparagement, inverse no offence; correction for teaching/disciplines distinguished. Not exact AN list.",
+      "method": "_maintainers/anguttara/an5-ethical-conduct-patience-and-confidence-20270102.md"
+    },
+    {
+      "seed": "an5.216",
+      "witness": "t1428-1005b28-c02",
+      "source": "https://cbetaonline.dila.edu.tw/zh/T1428_059",
+      "status": "section_reviewed",
+      "note": "Five impatience drawbacks: harshness, later remorse, unliked, bad reputation, bad destiny. Positive abbreviated inversion; close to AN5.216/EĀ(-2)25 but distinct.",
+      "method": "_maintainers/anguttara/an5-ethical-conduct-patience-and-confidence-20270102.md"
+    },
+    {
+      "seed": "an5.217",
+      "witness": "t1428-1005c17-19",
+      "source": "https://cbetaonline.dila.edu.tw/zh/T1428_059",
+      "status": "section_reviewed",
+      "note": "Five ethical breach drawbacks: self-harm, wise censure, reputation, remorse at death, destiny; positive abbreviated inversion. Not quite self-reproach or confusion at death; different heading.",
+      "method": "_maintainers/anguttara/an5-ethical-conduct-patience-and-confidence-20270102.md"
+    },
+    {
+      "seed": "an5.219",
+      "witness": "t1428-1005c02-04",
+      "source": "https://cbetaonline.dila.edu.tw/zh/T1428_059",
+      "status": "section_reviewed",
+      "note": "Five drawbacks of warming at fire: loss of complexion, strength, dim eyesight, gatherings, worldly discussion. Same themes different order.",
+      "method": "_maintainers/anguttara/an5-ethical-conduct-patience-and-confidence-20270102.md"
+    },
+    {
+      "seed": "an5.213",
+      "witness": "tibetan-parinirvana-locus",
+      "source": "",
+      "status": "open",
+      "note": "Exact Tibetan corresponding passage not established; no direct collation or reading claimed. Wider Sanskrit manuscript, Gāndhārī and Vinaya discovery also open.",
+      "method": "_maintainers/anguttara/an5-ethical-conduct-patience-and-confidence-20270102.md"
     }
   ],
   "prior_citation_leads": {
@@ -30118,7 +30267,8 @@
     "AN 5.171–180: seven new received units plus three retained prior reviews, all ten originals and 27 variant strings checked; twelve open indexed groups adjudicated including one later analytical carrier, two mentions read and two previous full comparisons retained. Eight legacy clusters covered at seed-relevant scope including Gāndhārī verse Brough 211, Sanskrit Uv 28.29 and fragmentary UvS 28.29, Tibetan Uv 28.29, Chinese verses. No new whole-discourse multilingual witness established; fragment lacunae not reconstructed. T 1537 exact locus available, later carrier. Independent edition collation and wider unindexed multilingual discovery open.",
     "AN 5.181–190: ten exact MS root checks, six variant strings verified. Zero open indexed groups, two later Parivāra mention groups actually read (Pvr 17:126–127 and Pvr 7:65); no legacy group. Pāli contextual comparators read; earlier EBS MN113 Chinese comparative results reused. Wider independent multilingual search, independent manuscript collation and full-corpus local QA deferred while executor offline. No new direct Chinese, Sanskrit, Tibetan or Gāndhārī counterpart established.",
     "AN 5.191–200: ten received roots and 32 variants checksum verified; ten open indexed groups adjudicated, SF124 original-edition OCR bounded and still open for image collation, earlier AN5.143 relation retained. Four legacy clusters addressed; SF124 and SF186 editions of one manuscript, not independent witnesses. Extra exact DN33/DN34, DĀ9/DĀ10/T12 and SF253 passages for AN5.200; SF253 Wal 5.24 largely supplied. T190 III 728a27–b09 later biographical dream passage read directly, Lal14 exact five-dream locus not established. No new Tibetan/Gāndhārī counterpart established; broader independent discovery and manuscript collation open; local full test runner offline.",
-    "AN 5.201–210: 10 pinned MS roots and 13 variant strings checksum matched; 35 open indexed groups adjudicated (31 early discourse/Vinaya/context, four later analytical carriers); one mention read separately. 13 legacy clusters covered at seed-relevant scope. Additional T1428 fascicles 35/59 (four exact related loci, fasc35 Taisho line open), reused SF107 Mit5.5 plus newly read Mit5.7 for AN5.200; EĀ51.5, AN5.1–2, MN95, MN53 contextual. AN9.81/91 individual received root unlocated; T1435 fasc37 chanting lead not located, wider Vinaya/Tibetan/Gāndhārī discovery and independent collation remain open. No full local QA claim."
+    "AN 5.201–210: 10 pinned MS roots and 13 variant strings checksum matched; 35 open indexed groups adjudicated (31 early discourse/Vinaya/context, four later analytical carriers); one mention read separately. 13 legacy clusters covered at seed-relevant scope. Additional T1428 fascicles 35/59 (four exact related loci, fasc35 Taisho line open), reused SF107 Mit5.5 plus newly read Mit5.7 for AN5.200; EĀ51.5, AN5.1–2, MN95, MN53 contextual. AN9.81/91 individual received root unlocated; T1435 fasc37 chanting lead not located, wider Vinaya/Tibetan/Gāndhārī discovery and independent collation remain open. No full local QA claim.",
+    "AN 5.211–220: seven newly contextualized plus three earlier complete Pāli reviews reread, ten roots and four variant strings checksum matched; seven previously open indexed groups adjudicated (five new comparisons and two prior comparisons reread), five legacy mirrors. DĀ2 and SF245 Wal4.6–17 read at exact loci, Sanskrit heading differs and editorial supplies retained. T1428 fasc59 exact sectional witnesses for 211, 213, 216, 217, 219; T5/T6 gate context and T7 Ambapālī ethical passage compared. Exact T5–7 Taishō line crosswalk and Tibetan corresponding locus remain open; independent manuscripts and wider multilingual discovery remain open. No full local QA claim."
   ],
   "pilot_review": "_maintainers/anguttara/an5-pilot-20261230.md",
   "batch_reviews": [
@@ -30141,6 +30291,7 @@
     "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md",
     "_maintainers/anguttara/an5-ascetic-practices-and-motives-20270102.md",
     "_maintainers/anguttara/an5-brahmins-discernment-and-escape-20270102.md",
-    "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md"
+    "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md",
+    "_maintainers/anguttara/an5-ethical-conduct-patience-and-confidence-20270102.md"
   ]
 }
