@@ -243,6 +243,8 @@ class Memory(unittest.TestCase):
             'an5-221-230-travel-residence-and-household-relations-20270102',
             'd4060-balanced-effort-seed-20270102',
             'd4060-final-folio-gradual-discourse-20270102',
+            'an5-231-240-resident-monks-compassion-and-discernment-20270102',
+            'arthavistara-turfan-bilingual-reflections-20270102',
         }
         revised = {
             'an5-151-160-hearing-preserving-dhamma-20270102': 'ae91e07795558da973b2e097108d0461ea112e93',
