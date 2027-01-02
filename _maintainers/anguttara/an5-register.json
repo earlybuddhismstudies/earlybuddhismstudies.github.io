@@ -24815,7 +24815,7 @@
     {
       "seed": "an5.53",
       "witness": "sht-sutta10 / sht-sutta22",
-      "note": "Exact source for five-factor list not materialized; earlier catalogue leads remain open.",
+      "note": "Exact source for five-factor list not materialized; earlier catalogue leads remain open. Source-owner ledger study/dhammavicaya/remaining-sht-scope.json places all 15 named SHT10 fragments outside Wal 5.17 or uncertain; all ten named SHT22 fragments are outside Mit 5.1 or uncertain. This is a catalogue/locus control, not a new manuscript collation. Exact SF107 Mit 5.1 separately reviewed; SHT group remains unresolved at this locus.",
       "source": "_maintainers/reviews/speech-sangiti-sanskrit-evidence-2026-12-29.json",
       "status": "open",
       "method": "Targeted EBS context comparison or verified earlier review",
@@ -29053,18 +29053,18 @@
     {
       "seed": "an5.205",
       "witness": "an9.81",
-      "source": "https://suttacentral.net/an9.81/pli/ms",
-      "status": "open",
-      "note": "Numbered index indicates cetokhila/right effort; individual pinned root unavailable, range file not located and public source JS-only. Do not claim read.",
-      "method": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md"
+      "source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an9/an9.74-81_root-pli-ms.json",
+      "status": "section_read",
+      "note": "Exact received range instruction an9.74-81:1.1 has now been read. It directs expansion as in the satipaṭṭhāna chapter using four right efforts; AN 9.71:1–3 gives the ninth object (five stumps), first and last anchors and AN 9.92:3.1–4 confirm the repeated series. an9.81 is a numbered abbreviated member, not an independently surviving full text.",
+      "method": "_maintainers/anguttara/an5-205-an9-repeated-training-and-open-leads-20270102.md"
     },
     {
       "seed": "an5.205",
       "witness": "an9.91",
-      "source": "https://suttacentral.net/an9.91/pli/ms",
-      "status": "open",
-      "note": "Numbered index indicates cetokhila/iddhipāda; individual pinned root unavailable and public source JS-only. Exact received carrier not located.",
-      "method": "_maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md"
+      "source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an9/an9.84-91_root-pli-ms.json",
+      "status": "section_read",
+      "note": "Exact received range instruction an9.84-91:1.1 has now been read. It directs expansion as in the satipaṭṭhāna chapter using four bases of spiritual power; AN 9.71:1–3 gives the ninth object (five stumps), first and last anchors and AN 9.92:3.1–4 confirm the repeated series. an9.91 is a numbered abbreviated member, not an independently surviving full text.",
+      "method": "_maintainers/anguttara/an5-205-an9-repeated-training-and-open-leads-20270102.md"
     },
     {
       "seed": "an5.209",
@@ -29867,6 +29867,56 @@
       "status": "section_read_later_carrier",
       "note": "Sanskrit edition quotation explicitly ascribed to Ekottarika, Buddha foremost among beings, including four-footed; iti vistaraḥ marks abbreviation. Does not preserve the whole triad; later commentary does not identify exact Ekottarika recension. Subsequent verse and prose discuss confidence and results, not full AN5.32.",
       "method": "_maintainers/anguttara/an5-32-avadana-and-protective-carriers-20270102.md"
+    },
+    {
+      "seed": "an5.205",
+      "witness": "an9.71",
+      "source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an9/an9.71_root-pli-ms.json",
+      "status": "section_read",
+      "note": "1–3: same five stumps; explicitly four satipaṭṭhānas for abandonment.",
+      "method": "_maintainers/anguttara/an5-205-an9-repeated-training-and-open-leads-20270102.md"
+    },
+    {
+      "seed": "an5.206",
+      "witness": "an9.72",
+      "source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an9/an9.72_root-pli-ms.json",
+      "status": "section_read",
+      "note": "1–3: same five bonds; four satipaṭṭhānas, with mnemonic 4.1–4.4.",
+      "method": "_maintainers/anguttara/an5-205-an9-repeated-training-and-open-leads-20270102.md"
+    },
+    {
+      "seed": "an5.206",
+      "witness": "an9.82",
+      "source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an9/an9.82_root-pli-ms.json",
+      "status": "section_read",
+      "note": "1–2: bonds in abbreviated list, four right efforts explicitly described.",
+      "method": "_maintainers/anguttara/an5-205-an9-repeated-training-and-open-leads-20270102.md"
+    },
+    {
+      "seed": "an5.206",
+      "witness": "an9.92",
+      "source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an9/an9.92_root-pli-ms.json",
+      "status": "section_read",
+      "note": "1–2: bonds in abbreviated list, four bases explicitly described; closing mnemonic 3.1–4 instructs corresponding application.",
+      "method": "_maintainers/anguttara/an5-205-an9-repeated-training-and-open-leads-20270102.md"
+    },
+    {
+      "seed": "an5.53",
+      "witness": "sf107#mit5.1",
+      "source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf107.html#mit5.1",
+      "status": "section_read",
+      "note": "Mit 5.1–5.1.4: heading wholly supplied; surviving Tathāgata/confidence words and small portions of digestion formula. Honesty, energy and wisdom are not independently established by this surviving locus; gaps kept.",
+      "method": "_maintainers/anguttara/an5-205-an9-repeated-training-and-open-leads-20270102.md",
+      "assessment": "fragment_section_only"
+    },
+    {
+      "seed": "an5.53",
+      "witness": "sf253#wal5.17",
+      "source": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf253.html#wal5.17",
+      "status": "section_read",
+      "note": "Wal 5.17–5.17.4 / SC 201–204: all displayed words supplied, including heading, confidence and determination. Editorial reconstruction, not surviving Sanskrit evidence for the list.",
+      "method": "_maintainers/anguttara/an5-205-an9-repeated-training-and-open-leads-20270102.md",
+      "assessment": "editorial_reconstruction_only"
     }
   ],
   "prior_citation_leads": {
@@ -31230,7 +31280,8 @@
     "AN5.251–271: nine received units (six complete previous contexts reused, three new; two abbreviated ranges retained), nine root and three variant SHA-256 matches. One open sectional indexed group adjudicated, one legacy mirror. Exact Pāli Kd1:36.2–5 and wider 35–37, Chinese T1428/1421/1435/1444 and Tibetan D1 ka, newly read Mahāsāṃghika T1425 457c18–24; 458a08–10. Mūlasarvāstivāda trainee and non-trainee lists are explicit. Sanskrit Pravrajyāvastu pinned fragment transcription screened, no exact teacher qualification locus established; not full review or evidence of absence. DĀ9/T12/SF253 bounded earlier evidence reused; SHT-sutta10 remains unlocated. No direct independent non-Pāli counterpart for eight attainments stinginess/gratitude ranges established; wider multilingual discovery and independent apparatus collation open. No full local QA claim.",
     "AN5.272–1152: all twelve remaining received root files and five variant strings matched pinned SHA-256; ten newly contextualized, two earlier reviews reused. All 271 received units now covered; 1,152 locators are not 1,152 surviving texts. Five earlier open groups adjudicated; two indexed fragment groups remain open (SF124 exact edition collation and SF130 readable edition). Parivāra mention read, classification retained. Related Vinaya sources across five Chinese recensions and Tibetan Mūlasarvāstivāda read at exact loci, not one-to-one whole counterparts. No exact non-Pāli whole counterpart established for the last two repetition chapters; independent wider fragment discovery and apparatus collation remain open. Research is not final multilingual closure.",
     "AN5.32 supplementary discovery: SHT V 1318a and VI 1591 rc edition fragments still unacquired; D343 two exact Tibetan narrative/formula passages and D563 protective carrier now read; Chinese T200 narrative controls and Sanskrit KVU quote separately reviewed. Manuscript images and independent recensional apparatus open. No change to 393 indexed relation groups; SF124 and SF130 remain open.",
-    "AN5.32: exact D343, D563 and T200 original passages reviewed and Sanskrit Avś 9/57 context expanded. KVU 153.10–13 quote reviewed in Kudo 2009. SHT V1318a R3 secondary fragment quotation located, no full fragment collation; SHT VI1591 only reported isolated term. Pauly 1959 SF130 edition not acquired, SF124 image collation remains unavailable. D305 variant ni/na reported across editions, actual D305 and D343 transcriptions checked; no independent image collation."
+    "AN5.32: exact D343, D563 and T200 original passages reviewed and Sanskrit Avś 9/57 context expanded. KVU 153.10–13 quote reviewed in Kudo 2009. SHT V1318a R3 secondary fragment quotation located, no full fragment collation; SHT VI1591 only reported isolated term. Pauly 1959 SF130 edition not acquired, SF124 image collation remains unavailable. D305 variant ni/na reported across editions, actual D305 and D343 transcriptions checked; no independent image collation.",
+    "AN5.205 range recovery: the two open AN9.81 and 9.91 supplementary leads are now resolved at received-range scope, not as full texts. AN9.63–72 and AN9.73–92 received anchors/ranges directly consulted. AN5.53 SF107 Mit5.1 partial primary wording and SF253 Wal5.17 entirely supplied distinguished; named SHT10/22 catalogue loci checked but no exact SHT fragment of this list identified. SF124/SF130, other SHT and remaining Tibetan/Vinaya acquisitions still open."
   ],
   "pilot_review": "_maintainers/anguttara/an5-pilot-20261230.md",
   "batch_reviews": [
@@ -31262,6 +31313,7 @@
     "_maintainers/anguttara/an5-repetitions-and-register-completion-20270102.md",
     "_maintainers/anguttara/an5-fragment-retrieval-and-verse-comparison-20270102.md",
     "_maintainers/anguttara/an5-32-agraprajnapti-tibetan-sanskrit-and-vinaya-20270102.md",
-    "_maintainers/anguttara/an5-32-avadana-and-protective-carriers-20270102.md"
+    "_maintainers/anguttara/an5-32-avadana-and-protective-carriers-20270102.md",
+    "_maintainers/anguttara/an5-205-an9-repeated-training-and-open-leads-20270102.md"
   ]
 }
