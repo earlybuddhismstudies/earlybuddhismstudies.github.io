@@ -14,17 +14,17 @@
   },
   "status_counts": {
     "exact-connected-passages-reviewed": 327,
-    "contrasting-connected-passage-reviewed": 11,
+    "contrasting-connected-passage-reviewed": 29,
     "full-received-bodies-reviewed": 94,
     "related-full-bodies-reviewed": 51,
-    "abbreviated-connected-context-reviewed": 344,
-    "locator-mismatch-reviewed": 15,
+    "abbreviated-connected-context-reviewed": 449,
+    "locator-mismatch-reviewed": 17,
     "reused-complete-ebs-review": 22,
-    "related-embedded-narrative-reviewed": 24,
+    "related-embedded-narrative-reviewed": 25,
     "edition-range-reviewed": 18,
     "fragment-body-reviewed": 9,
-    "related-verse-block-reviewed": 9,
-    "open": 230
+    "related-verse-block-reviewed": 38,
+    "open": 75
   },
   "seed_ids": [
     "an10.46",
@@ -3581,6 +3581,178 @@
         ]
       },
       "limits": "No new complete discourse totals. Later Abhidharma quotations are carriers, not independent evidence for early teaching. SHT Sūtra 5 remains open; other scans timed out. Gāndhārī full article/plate remains open; Sanskrit and other fragment and indirect-relation leads remain. No comprehensive closure or expert validation."
+    },
+    "thirty_ninth_pass_fragment_editions": {
+      "date": "2027-01-02",
+      "scope": "155 of 156 remaining mention relationships assessed; most are later Pāli citation/exposition carriers, duplicated formula leads and indirect references, not independent early witnesses. SHT Sūtra 16 remains open.",
+      "corpus": {
+        "archive": "primary-corpus-v1-fbeb9dd2b41e8c5fa748",
+        "pali_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+        "corpus_sha256": "582c49ef7398895282cc4578a9503bd76e3bd97bdd407822bc9d5e4505414039",
+        "witnesses_sha256": "a75dbd2a292487caf5b1097693c7fd18391042214fbc8e82c600add704f28119",
+        "verified": "Both SQLite checksums matched; connected original Pāli segments directly consulted. Whole received body totals unchanged."
+      },
+      "pali_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "sc_data_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "primary_source_checksums": [
+        {
+          "id": "kv1.5",
+          "sha256": "ce8b073e93ec34798a8f1a2baf3a392a6acefba778c1da31d02634d5c6872499",
+          "path": "root/pli/ms/abhidhamma/kv/kv1/kv1.5_root-pli-ms.json",
+          "method": "pinned Bilara original, supplementary later carrier not in EBS release"
+        },
+        {
+          "id": "kv1.6",
+          "sha256": "7d2020556be53d85c3acafdf6d6646c243582bc81d84c039b258b0b26e09aab6",
+          "path": "root/pli/ms/abhidhamma/kv/kv1/kv1.6_root-pli-ms.json",
+          "method": "pinned Bilara original, supplementary later carrier not in EBS release"
+        },
+        {
+          "id": "kv10.3",
+          "sha256": "3f5b37ca153568d318a5fb071f5807dd83385d6a7438c7b4ba6e6ed2eeea8a19",
+          "path": "root/pli/ms/abhidhamma/kv/kv10/kv10.3_root-pli-ms.json",
+          "method": "pinned Bilara original, supplementary later carrier not in EBS release"
+        },
+        {
+          "id": "kv11.5",
+          "sha256": "43a2d3d8543d4f554b009ee29af20d2c4010a646a5aaffcd0a25566305c5ee14",
+          "path": "root/pli/ms/abhidhamma/kv/kv11/kv11.5_root-pli-ms.json",
+          "method": "pinned Bilara original, supplementary later carrier not in EBS release"
+        },
+        {
+          "id": "kv11.6",
+          "sha256": "e121eb23820aab1001d6ca8ec6f19167ff6877bfa216343c15e9dbe404886c8f",
+          "path": "root/pli/ms/abhidhamma/kv/kv11/kv11.6_root-pli-ms.json",
+          "method": "pinned Bilara original, supplementary later carrier not in EBS release"
+        },
+        {
+          "id": "kv13.5",
+          "sha256": "305803a522b780a5ff15055f5d4b9eff17f868e8f05a1a9da8e2d81f8050fb01",
+          "path": "root/pli/ms/abhidhamma/kv/kv13/kv13.5_root-pli-ms.json",
+          "method": "pinned Bilara original, supplementary later carrier not in EBS release"
+        },
+        {
+          "id": "kv14.8",
+          "sha256": "6e758ac849514752e90a842791ad2846ce7b42905cbf48caec9a07187f3dcc73",
+          "path": "root/pli/ms/abhidhamma/kv/kv14/kv14.8_root-pli-ms.json",
+          "method": "pinned Bilara original, supplementary later carrier not in EBS release"
+        },
+        {
+          "id": "kv17.4",
+          "sha256": "452349fc8f1cf1739e8228676d9a79a0e37341675f2a43df89e78632dadace8a",
+          "path": "root/pli/ms/abhidhamma/kv/kv17/kv17.4_root-pli-ms.json",
+          "method": "pinned Bilara original, supplementary later carrier not in EBS release"
+        },
+        {
+          "id": "kv18.1",
+          "sha256": "749daf01c5249fbc7a23412f3f9113a50fff478d712739a72b7bedebafcc5813",
+          "path": "root/pli/ms/abhidhamma/kv/kv18/kv18.1_root-pli-ms.json",
+          "method": "pinned Bilara original, supplementary later carrier not in EBS release"
+        },
+        {
+          "id": "kv18.9",
+          "sha256": "928d2f4bddec0132148b194757ee43e86d98351c5c7ccd1088d7414efe7d8824",
+          "path": "root/pli/ms/abhidhamma/kv/kv18/kv18.9_root-pli-ms.json",
+          "method": "pinned Bilara original, supplementary later carrier not in EBS release"
+        },
+        {
+          "id": "kv19.8",
+          "sha256": "0833b79f108492982fa7f0a02e3c8c36bbfd07642a89bbbbcf0c117b11ac6228",
+          "path": "root/pli/ms/abhidhamma/kv/kv19/kv19.8_root-pli-ms.json",
+          "method": "pinned Bilara original, supplementary later carrier not in EBS release"
+        },
+        {
+          "id": "kv2.3",
+          "sha256": "772a61be236f0286987c38b4cb8b5633a1c95381379921aa7a528018ee7ed279",
+          "path": "root/pli/ms/abhidhamma/kv/kv2/kv2.3_root-pli-ms.json",
+          "method": "pinned Bilara original, supplementary later carrier not in EBS release"
+        },
+        {
+          "id": "kv20.5",
+          "sha256": "098a03489b46bd968d091c3c33f0484cd2485b03ddfc097028c65126db8c56b8",
+          "path": "root/pli/ms/abhidhamma/kv/kv20/kv20.5_root-pli-ms.json",
+          "method": "pinned Bilara original, supplementary later carrier not in EBS release"
+        },
+        {
+          "id": "kv22.3",
+          "sha256": "a0ebe7e43683cb1d9981ff5386c972b00ba3519e178a43342c6bc515794cca7d",
+          "path": "root/pli/ms/abhidhamma/kv/kv22/kv22.3_root-pli-ms.json",
+          "method": "pinned Bilara original, supplementary later carrier not in EBS release"
+        },
+        {
+          "id": "kv3.4",
+          "sha256": "2f315950c653c33f499e86143c361e4e9885b267b0d0a170cd1b4ab8d2adfb28",
+          "path": "root/pli/ms/abhidhamma/kv/kv3/kv3.4_root-pli-ms.json",
+          "method": "pinned Bilara original, supplementary later carrier not in EBS release"
+        },
+        {
+          "id": "kv5.8",
+          "sha256": "00f4a71f8fa225081371332d45fb92c310632a6570f9f96411b6a7168d8671e2",
+          "path": "root/pli/ms/abhidhamma/kv/kv5/kv5.8_root-pli-ms.json",
+          "method": "pinned Bilara original, supplementary later carrier not in EBS release"
+        },
+        {
+          "id": "kv7.3",
+          "sha256": "16171f8e21082590c6c20e0dc7521de2dd608137111fb806a083f8b7ee54f0e9",
+          "path": "root/pli/ms/abhidhamma/kv/kv7/kv7.3_root-pli-ms.json",
+          "method": "pinned Bilara original, supplementary later carrier not in EBS release"
+        },
+        {
+          "id": "kv8.3",
+          "sha256": "ec42f9b899ec272244150740a0457d85e8fea693e76249cb8b161fd6da5990b4",
+          "path": "root/pli/ms/abhidhamma/kv/kv8/kv8.3_root-pli-ms.json",
+          "method": "pinned Bilara original, supplementary later carrier not in EBS release"
+        },
+        {
+          "id": "pp2.3",
+          "sha256": "148c15eb10ef36b3929445b2454191df75ef69bb0f5bbbb618790ddd13d42075",
+          "path": "root/pli/ms/abhidhamma/pp/pp2/pp2.3_root-pli-ms.json",
+          "method": "pinned Bilara original, supplementary later carrier not in EBS release"
+        },
+        {
+          "id": "pp2.4",
+          "sha256": "57b3f1613f65a445a784003532dec5158a63072f775d9832342a431d810260de",
+          "path": "root/pli/ms/abhidhamma/pp/pp2/pp2.4_root-pli-ms.json",
+          "method": "pinned Bilara original, supplementary later carrier not in EBS release"
+        },
+        {
+          "id": "vb12",
+          "sha256": "25f0570202c28fef88a32d0fb5df6516780098e03fc033b3a9fc34b6ab170fdb",
+          "path": "root/pli/ms/abhidhamma/vb/vb12_root-pli-ms.json",
+          "method": "pinned Bilara original, supplementary later carrier not in EBS release"
+        },
+        {
+          "id": "vb17",
+          "sha256": "54079b74f21ae8663498632e98d592c27a833be7049152132bb410c20e383696",
+          "path": "root/pli/ms/abhidhamma/vb/vb17_root-pli-ms.json",
+          "method": "pinned Bilara original, supplementary later carrier not in EBS release"
+        },
+        {
+          "id": "vb18",
+          "sha256": "ebd2aa895296be188388824845a253cf1dee208782c7d1d3ba70a0d65cfb8e1a",
+          "path": "root/pli/ms/abhidhamma/vb/vb18_root-pli-ms.json",
+          "method": "pinned Bilara original, supplementary later carrier not in EBS release"
+        },
+        {
+          "id": "t21",
+          "sha256": "1224ad5957347b54657b952832ceda91f2ef15c38da701387c5608276929f17f",
+          "path": "html_text/lzh/sutta/da-ot/t21.html",
+          "method": "EBS registered checksum matched, earlier downloaded original rechecked"
+        },
+        {
+          "id": "da21",
+          "sha256": "51a3657138f7df93de8dea4ba163012564a405156ffd169488eded3eddfd121f",
+          "path": "html_text/lzh/sutta/da/da21.html",
+          "method": "EBS registered checksum matched, earlier downloaded original rechecked"
+        }
+      ],
+      "reused": [
+        "Up3.050 D4094 ju141b.4–153b.6 in _maintainers/jhana/parallel-inventory-20261227/review-routing-brahmajala-samannaphala-mahagovinda-20261231.md",
+        "MN78/MĀ179 ethical purification comparison in ethical-purification-in-early-buddhism-research.html and texts/mn78.html; later Samaṇamuṇḍikāputta quotations checked now against Pāli original"
+      ],
+      "method": "Distinguish named citation, generic stock formula, compressed Pāli locus (only surviving abbreviated wording counted), contrasting or rejected view, overlapping verse or narrative, and actual locator mismatch. Kv/Vb/Pp were absent from the published EBS corpus; retrieved 23 supplementary pinned Pāli original files strictly to determine later citation relationships, not to infer the Buddha's teaching from Abhidhamma. Niddesa, Nettippakaraṇa, Peṭakopadesa, Paṭisambhidāmagga, Milindapañha, Buddhavaṁsa and Apadāna checked in checksum-matched corpus. DĀ21 and T21 directly rechecked from pinned source checksums. No new complete discourse totals.",
+      "counterevidence": "MN78:5.1–3 outsider’s four rules do not constitute full perfection (8.2–11). 10.1–19 traces unwholesome conduct to greed/hatred/delusion and develops wholesome counterparts; 11.1–19 describes ethical conduct without being made of/defined by it. Same MĀ179 comparison already in EBS, no fresh Chinese full-text count. MN53:7.2 monastic Pātimokkha formula remains a limit on generalizing instruction to Sakyans. DN16:4.42–43 connects donor reassurance and giving/restraint/abandonment/extinction, not identity of giving and liberation.",
+      "limits": "Only bounded relationships; no addition to complete early-body totals. SHT Sūtra 16 mention remains open, alongside 3 whole-ID and 71 resembling relations: still 75 open. Original Gāndhārī article/plates and additional Sanskrit fragment editions have not been obtained; not counted as reviewed. No comprehensive closure or external expert validation."
     }
   },
   "relations": [
@@ -20121,7 +20293,8 @@
           "an11.11#3.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: AN11.11:4.2 (offset from 3.1) Dhamma recollection stock formula; Ne13:8.1 quotes formula, 8.2 supplies further epithets of cessation. Later exposition, not the complete Mahānāma discourse. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20140,7 +20313,8 @@
           "an3.66#47.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: AN3.66:47.2–4 Nandaka's account of earlier greed, hatred and delusion now absent; Kv1.6:97.3–5 explicitly quotes Nandaka in dispute about existence of the past. Later disputed application, not early doctrine about time. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20159,7 +20333,8 @@
           "an3.70#29.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: AN3.70:29.1–4 heavenly lifespan for Four Great Kings; Vb18:181.1–5 reproduces numerical formula, without Visākhā and observance context. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20178,7 +20353,8 @@
           "an6.10#2.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: AN6.10:3.1–8 (offset from 2.1, Buddha recollection) quotes Dhamma recollection formula; Ne13:8.1–2 quotes and expands it, not full recollection chain. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20197,7 +20373,8 @@
           "bv29#12.1"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 39: DN16:6.28.17–20 and Bv29:12.1–4 same four-line relic-distribution stanza with small orthographic difference. Later Buddhavaṁsa carrier, no independent early witness. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20216,7 +20393,8 @@
           "cnd19#14.1-#15.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN14:3.6.1–4 and 3.7.2–7: Vipaśyin survey and Brahmā’s mountain verse; Cnd19:14–15 expounds Buddha-eye and quotes mountain verse. Later exegesis, generic rather than a second Vipaśyin narrative. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20235,7 +20413,8 @@
           "cnd19#15.1"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 39: DN14:3.7.2–7 and Cnd19:15.1ff mountain/wisdom verse. Same stanza contextually later quoted, not a separate invitation narrative. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20254,7 +20433,8 @@
           "cnd22#7.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: MN41:9.2 false testimony and intentional falsehood; Cnd22:7.6–12 reproduces definition in exegesis of why tell lies. No new fourfold speech discourse. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20273,7 +20453,8 @@
           "cnd23#161.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN2:52.1–4 list of unedifying talk by renunciants, Cnd23:161.2–5 same topics in explanation of companionhood; connected list, not full DN2. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20292,7 +20473,8 @@
           "cnd23#166.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: MN14:6.1–9 five strands of sensual pleasure and gratification; Cnd23:166.8–15 quotes five strands in exegesis distinguishing objects and defilements. Its twofold taxonomy is later. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20311,7 +20493,8 @@
           "da21"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: SN41.3:2.4,3.6,4.12 names sixty-two Brahmajāla views; DĀ21 T89c20–90a07,93c10–28 explicitly enumerates sixty-two. Different narratives, not a parallel of the Citta visit. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20330,7 +20513,8 @@
           "dn1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: SN41.3:2.4,3.6,4.12 names the sixty-two Brahmajāla views; DN1:3.29.1–2,3.44.1,3.57.1 explicit list summary and conditionality. Reference, not overlapping whole body. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20349,7 +20533,8 @@
           "dn10#2.2.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN10:2.2.1–3: explicit positive restraint. Kv10.3:6.4–5 quotes positive eye/sense restraint in debate on five consciousnesses and path cultivation. Same connected restraint formula, not a quotation uniquely traceable to this discourse. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20368,7 +20553,8 @@
           "dn10#2.2.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN10:2.2.1–3: explicit positive restraint. Kv18.9:4.5–7 quotes perception through eye/body, but not the complete positive-restraint formula; scholastic debate on whether eye sees. Related sensory wording, not verbatim full restraint formula. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20387,7 +20573,8 @@
           "dn10#2.2.1"
         ]
       ],
-      "status": "open"
+      "status": "contrasting-connected-passage-reviewed",
+      "note": "Pass 39: DN10:2.2.1–3: explicit positive restraint. Mnd14:100.1–2 describes grasping signs and failing to guard the eye, the negative counterpart to DN2:64 positive restraint. Contrasting formula rather than literal quotation. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20406,7 +20593,8 @@
           "dn10#2.2.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN10:2.2.1–3: explicit positive restraint. Mnd14:103.1–2 reproduces positive eye restraint. Connected formula, not independent whole-discourse evidence. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20425,7 +20613,8 @@
           "dn10#2.23.1-#2.24.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN10:2.23.1–2 mind-made body; Ps3.2:16.1–2 reproduces body-from-body formula in its higher-power taxonomy. Later classification, not whole discourse. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20444,7 +20633,8 @@
           "dn11#3.8-#4.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN11:3.8–10 distinguishes three wonders, Ps3.6:1–2 quotes the same three categories; later analysis, no new lay dialogue. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20463,7 +20653,8 @@
           "dn11#6.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN11:6.1–3 mind-reading wonder; Kv7.3:7.3–5 explicitly quotes Kevatta wording to argue about mental factors. Late polemic does not establish early ontology. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20482,7 +20673,8 @@
           "dn11#9-66.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN11:9–66.1–12: compressed gradual-training block; restraint not separately written in the locus. Kv10.3:6.4–5 quotes positive eye/sense restraint in debate on five consciousnesses and path cultivation. Only an indirect shared training-formula relation; do not expand ellipsis as surviving wording. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20501,7 +20693,8 @@
           "dn11#9-66.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN11:9–66.1–12: compressed gradual-training block; restraint not separately written in the locus. Kv18.9:4.5–7 quotes perception through eye/body, but not the complete positive-restraint formula; scholastic debate on whether eye sees. Indirect thematic connection through the abbreviated training template. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20520,7 +20713,8 @@
           "dn11#9-66.1"
         ]
       ],
-      "status": "open"
+      "status": "contrasting-connected-passage-reviewed",
+      "note": "Pass 39: DN11:9–66.1–12: compressed gradual-training block; restraint not separately written in the locus. Mnd14:100.1–2 describes grasping signs and failing to guard the eye, the negative counterpart to DN2:64 positive restraint. The compressed locus cannot be counted as a preserved negative or positive formula. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20539,7 +20733,8 @@
           "dn11#9-66.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN11:9–66.1–12: compressed gradual-training block; restraint not separately written in the locus. Mnd14:103.1–2 reproduces positive eye restraint. Connected abbreviated training context, not independently surviving full wording. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20558,7 +20753,8 @@
           "dn12#20-55.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN12:20–55.1–5: compressed gradual-training block; restraint not separately written in the locus. Kv10.3:6.4–5 quotes positive eye/sense restraint in debate on five consciousnesses and path cultivation. Only an indirect shared training-formula relation; do not expand ellipsis as surviving wording. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20577,7 +20773,8 @@
           "dn12#20-55.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN12:20–55.1–5: compressed gradual-training block; restraint not separately written in the locus. Kv18.9:4.5–7 quotes perception through eye/body, but not the complete positive-restraint formula; scholastic debate on whether eye sees. Indirect thematic connection through the abbreviated training template. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20596,7 +20793,8 @@
           "dn12#20-55.1"
         ]
       ],
-      "status": "open"
+      "status": "contrasting-connected-passage-reviewed",
+      "note": "Pass 39: DN12:20–55.1–5: compressed gradual-training block; restraint not separately written in the locus. Mnd14:100.1–2 describes grasping signs and failing to guard the eye, the negative counterpart to DN2:64 positive restraint. The compressed locus cannot be counted as a preserved negative or positive formula. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20615,7 +20813,8 @@
           "dn12#20-55.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN12:20–55.1–5: compressed gradual-training block; restraint not separately written in the locus. Mnd14:103.1–2 reproduces positive eye restraint. Connected abbreviated training context, not independently surviving full wording. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20634,7 +20833,8 @@
           "dn13#40-75.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN13:40–75.1–4: compressed training from virtue to hindrance abandonment and collectedness; restraint not separately written. Kv10.3:6.4–5 quotes positive eye/sense restraint in debate on five consciousnesses and path cultivation. Only an indirect shared training-formula relation; do not expand ellipsis as surviving wording. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20653,7 +20853,8 @@
           "dn13#40-75.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN13:40–75.1–4: compressed training from virtue to hindrance abandonment and collectedness; restraint not separately written. Kv18.9:4.5–7 quotes perception through eye/body, but not the complete positive-restraint formula; scholastic debate on whether eye sees. Indirect thematic connection through the abbreviated training template. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20672,7 +20873,8 @@
           "dn13#40-75.1"
         ]
       ],
-      "status": "open"
+      "status": "contrasting-connected-passage-reviewed",
+      "note": "Pass 39: DN13:40–75.1–4: compressed training from virtue to hindrance abandonment and collectedness; restraint not separately written. Mnd14:100.1–2 describes grasping signs and failing to guard the eye, the negative counterpart to DN2:64 positive restraint. The compressed locus cannot be counted as a preserved negative or positive formula. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20691,7 +20893,8 @@
           "dn13#40-75.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN13:40–75.1–4: compressed training from virtue to hindrance abandonment and collectedness; restraint not separately written. Mnd14:103.1–2 reproduces positive eye restraint. Connected abbreviated training context, not independently surviving full wording. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20710,7 +20913,8 @@
           "dn14#3.1.1-#3.7.17"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN14:3.6.1–4 Vipaśyin surveys qualities of beings; Kv19.8:9.3–4 quotes generic first-person Buddha survey in dispute on worldly faculties. No Vipaśyin identification in quotation. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20729,7 +20933,8 @@
           "dn14#3.1.1-#3.7.17"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN14:3.1–7 Vipaśyin hesitates to teach; Mil5.5.10:1–2 argues about Gotama's reluctance after long preparation. Similar invitation motif, later dilemma and different protagonist. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20748,7 +20953,8 @@
           "dn14#3.1.1-#3.7.17"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Mnd14:65.1–2 explains the Buddha-eye, survey matching DN14:3.6.1–4, generic Buddha rather than entire Vipaśyin episode. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20767,7 +20973,8 @@
           "dn14#3.1.1-#3.7.17"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Mnd16:31.1–32.1 Buddha-eye exposition and mountain verse; DN14:3.6–7 survey and invitation. Later connected exposition. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20786,7 +20993,8 @@
           "dn14#3.28.6"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 39: Ne10:11.1–4 quotes no evil, cultivating wholesome and purifying mind, as DN14:3.28.6–9. Later exposition/verse circulation, no independent early narrative. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20805,7 +21013,8 @@
           "dn14#3.28.6"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 39: Ne19:4.1–4 quotes no evil, cultivating wholesome and purifying mind, as DN14:3.28.6–9. Later exposition/verse circulation, no independent early narrative. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20824,7 +21033,8 @@
           "dn14#3.28.6"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 39: Ne37:397.1–4 quotes no evil, cultivating wholesome and purifying mind, as DN14:3.28.6–9. Later exposition/verse circulation, no independent early narrative. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20843,7 +21053,8 @@
           "dn14#3.28.6"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 39: Ne37:501.1–4 quotes no evil, cultivating wholesome and purifying mind, as DN14:3.28.6–9. Later exposition/verse circulation, no independent early narrative. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20862,7 +21073,8 @@
           "dn14#3.28.6"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 39: Pe2:157.1–4 quotes no evil, cultivating wholesome and purifying mind, as DN14:3.28.6–9. Later exposition/verse circulation, no independent early narrative. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20881,7 +21093,8 @@
           "dn14#3.29.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN14:3.29.1 opening at Ukkaṭṭhā; Kv18.1:3.4–5 quotes location in debate about Buddha in human world. A homonymous narrative opening, not full narrative evidence. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20900,7 +21113,8 @@
           "dn14#3.7.2"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 39: Mnd14:66.1ff mountain verse following Buddha-eye exposition; DN14:3.7.2ff same verse. Later quotation carrier. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20919,7 +21133,8 @@
           "dn14#3.7.2"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 39: Mnd16:32.1ff mountain verse following Buddha-eye exposition; DN14:3.7.2ff same verse. Later quotation carrier. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20938,7 +21153,8 @@
           "dn16#1.19.1-#2.3.7"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Kv5.8:5.4–5 quotes three dangers to Pāṭaliputta from DN16:1.28.8, within the broad 1.19–2.3 range; debate about future knowledge not a parallel of ethical risks/benefits. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20957,7 +21173,8 @@
           "dn16#1.19.1-#2.3.7"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Ne37:367–369 quotes four truths and verse (DN16:2.2.2–2.3.7); broad anchor includes unrelated householders' ethics. No new full discourse. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20976,7 +21193,8 @@
           "dn16#2.21.1-#2.25.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Mil5.2.2:1.1–7,2.1 quotes DN16:2.25.3 no teacher’s closed fist, then later dilemma on unanswered questions. No evidence that this commentary’s categories belong to DN16. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -20995,7 +21213,8 @@
           "dn16#2.21.1-#2.25.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Mil5.2.7:1.1–6 quotes DN16:2.25.7 not owning/leading the community, contrasts another statement on future Buddha. Later dilemma, not independent early comparator. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21014,7 +21233,8 @@
           "dn16#2.3.3-#2.3.7"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 39: Ne37:368–369 repeats DN16:2.3.3–7 verse on not seeing four truths and severing becoming; later carrier. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21033,7 +21253,8 @@
           "dn16#3.1.1-#4.23.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Kv11.5:6.4–5 explicitly cites DN16:3.3.1 four bases of spiritual power and lifespan/kappa in later dispute; broad anchored narrative is not quoted in entirety. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21052,7 +21273,8 @@
           "dn16#3.1.1-#4.23.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Mil5.1.10:1–3 cites DN16:3.3.2 and discusses lifespan/powers; later reasoning not early standalone evidence. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21071,7 +21293,8 @@
           "dn16#3.1.1-#4.23.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Mil5.1.4:1.1–2 cites eight causes of earth movement; DN16:3.13–20 lists eight. Later dilemma; no new complete text. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21090,7 +21313,8 @@
           "dn16#3.10.4"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 39: Ne14:22.1–4 and DN16:3.10.4–7 same verse on releasing the formation of becoming; later explanatory framework is distinct. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21109,7 +21333,8 @@
           "dn16#3.10.4"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 39: Pe3:38.1–4 and DN16:3.10.4–7 same verse on releasing formation of becoming; later carrier. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21128,7 +21353,8 @@
           "dn16#3.42.1"
         ]
       ],
-      "status": "open"
+      "status": "locator-mismatch-reviewed",
+      "note": "Pass 39: Kv18.1:3.5–9 cites Ukkaṭṭhā, Uruvelā, Rājagaha Veḷuvana, Sāvatthī and Vesālī in debate on human-world presence. DN16:3.42.1ff recaps Rājagaha Gotamanigrodha, Corapapāta, Vebhāra and other dwelling sites, not the quoted five-site list. Related location motif but no verified direct quote at indexed locus. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21147,7 +21373,8 @@
           "dn16#4.20.6-#4.20.10"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 39: Mil5.3.6:1–2 quotes DN16:4.20.6–10 Cunda meal/illness verse as premise in later dilemma. Does not itself prove causal culpability. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21166,7 +21393,8 @@
           "dn16#4.3.3-#4.3.7"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Kv1.5:24.9–26 quotes four qualities and verse on virtue, collectedness, wisdom, liberation; DN16:4.3.3–7 same qualities. Later polemical use not early evidence. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21185,7 +21413,8 @@
           "dn16#4.39.1-#4.43.2"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Mil5.3.6:3.1–5 quotes DN16:4.42.8–11 two meals equally fruitful; context of removing Cunda’s remorse 4.42.2–13 is primary. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21204,7 +21433,8 @@
           "dn16#4.42.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Mil5.3.6:6.1–4 repeats DN16:4.42.8–11 two meals; earlier quotation within same Milinda dilemma counted as another relation, not another witness. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21223,7 +21453,8 @@
           "dn16#4.43.2"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 39: Pe2:30.1–4 quotes all four lines DN16:4.43.2–5: giving, restraint, abandoning evil, extinguishing greed hatred delusion. Later classification not early teaching basis. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21242,7 +21473,8 @@
           "dn16#4.43.2"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 39: Pe8:281–283 quotes and divides DN16:4.43.2–5 into later path/fruit categories; primary verse itself makes no such formal classification. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21261,7 +21493,8 @@
           "dn16#5.10.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Mil5.3.7:1.1 quotes DN16:5.10.2 injunction to Ānanda not to occupy himself with body worship; later dilemma contrasts relic worship verse. DN16:5.10.4 assigns role to faithful householders. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21280,7 +21513,8 @@
           "dn16#5.10.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Mil7.7.2:2.1 names Parinibbānasutta and quotes DN16:5.10.3 earnest striving. Context is instructions to monastics. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21299,7 +21533,8 @@
           "dn16#5.14.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Mnd6:34.3ff quotes DN16:5.14.2–4 teaching to grieving Ānanda about separation from everything dear. Context of exposition on separation. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21318,7 +21553,8 @@
           "dn16#5.27.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Kv20.5:10.3–5 quotes DN16:5.27.1–2 noble eightfold path and four types of renunciant, as later rebuttal of fivefold path. Do not equate scholastic argument with early text. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21337,7 +21573,8 @@
           "dn16#5.27.11"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Mil5.1.7:1.3–4 quotes DN16:5.27.4/15 as premise in later dilemma on decline of true Dhamma. Repeated locator, no independent witness. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21356,7 +21593,8 @@
           "dn16#6.1.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Mil5.1.1:12.1–2 quotes DN16:6.1.2–5 Dhamma and Vinaya after teacher's death, later argument about gifts after parinibbāna. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21375,7 +21613,8 @@
           "dn16#6.1.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Mil5.2.1:1.3–4 quotes DN16:6.3.1 minor rules, not 6.1.1 proper; later interpretation of minor rules not retrojected into DN16. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21394,7 +21633,8 @@
           "dn16#6.10.10"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 39: Tha-ap21:4.1–4 quotes impermanence of formations stanza also transmitted in DN16:6.10.10–13. Later verse carrier; same poem may be linked to both discourses, no independent narrative. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21413,7 +21653,8 @@
           "dn16#6.10.10"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 39: Tha-ap341:13.1–4 quotes impermanence of formations stanza also transmitted in DN16:6.10.10–13. Later verse carrier; same poem may be linked to both discourses, no independent narrative. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21432,7 +21673,8 @@
           "dn16#6.10.10"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 39: Tha-ap429:13.1–4 quotes impermanence of formations stanza also transmitted in DN16:6.10.10–13. Later verse carrier; same poem may be linked to both discourses, no independent narrative. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21451,7 +21693,8 @@
           "dn16#6.8.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Kv22.3:4.1–5 cites emerging from fourth jhāna and immediate parinibbāna, DN16:6.9.1 following 6.8.1 reverse sequence. Later polemical application, not direct lay instruction. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21470,7 +21713,8 @@
           "dn17#2.17.5"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 39: Tha-ap21:4.1–4 quotes impermanence of formations stanza also transmitted in DN17:2.17.5–8. Later verse carrier; same poem may be linked to both discourses, no independent narrative. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21489,7 +21733,8 @@
           "dn17#2.17.5"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 39: Tha-ap341:13.1–4 quotes impermanence of formations stanza also transmitted in DN17:2.17.5–8. Later verse carrier; same poem may be linked to both discourses, no independent narrative. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21508,7 +21753,8 @@
           "dn17#2.17.5"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 39: Tha-ap429:13.1–4 quotes impermanence of formations stanza also transmitted in DN17:2.17.5–8. Later verse carrier; same poem may be linked to both discourses, no independent narrative. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21527,7 +21773,8 @@
           "dn2#42.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Mil7.3.2:3.1–4 lotus simile followed by quotation of fear in minute faults and undertaking training rules, DN2:42.1 stock formula. Later simile not in DN2. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21546,7 +21793,8 @@
           "dn2#42.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Vb12:1.1–4.1 monastic discipline, restraint, moderation, mindfulness and seclusion; DN2:42.1 training summary. Later systematic exposition, not whole discourse. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21565,7 +21813,8 @@
           "dn2#52.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Mnd14:128.1–5 wandering in monastery and unedifying talk list; DN2:52.1–4 corresponding topics, different narrative/discipline setting. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21584,7 +21833,8 @@
           "dn2#64.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN2:64.1–6: explicit positive restraint. Kv10.3:6.4–5 quotes positive eye/sense restraint in debate on five consciousnesses and path cultivation. Same connected restraint formula, not a quotation uniquely traceable to this discourse. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21603,7 +21853,8 @@
           "dn2#64.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN2:64.1–6: explicit positive restraint. Kv18.9:4.5–7 quotes perception through eye/body, but not the complete positive-restraint formula; scholastic debate on whether eye sees. Related sensory wording, not verbatim full restraint formula. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21622,7 +21873,8 @@
           "dn2#64.1"
         ]
       ],
-      "status": "open"
+      "status": "contrasting-connected-passage-reviewed",
+      "note": "Pass 39: DN2:64.1–6: explicit positive restraint. Mnd14:100.1–2 describes grasping signs and failing to guard the eye, the negative counterpart to DN2:64 positive restraint. Contrasting formula rather than literal quotation. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21641,7 +21893,8 @@
           "dn2#64.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN2:64.1–6: explicit positive restraint. Mnd14:103.1–2 reproduces positive eye restraint. Connected formula, not independent whole-discourse evidence. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21660,7 +21913,8 @@
           "dn2#75.1"
         ]
       ],
-      "status": "open"
+      "status": "contrasting-connected-passage-reviewed",
+      "note": "Pass 39: Pe6:60.1–2 later enumerates nine successive attainments (four jhānas, four formless and cessation); DN2:75.1 first jhāna, subsequent four jhānas and higher knowledge but not that ninefold enumeration. Bounded contrast, not quotation. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21679,7 +21933,8 @@
           "dn2#87.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Ps1.1:505.1ff power formula, DN2:87.1ff higher powers. Later analytical subdivision not independent discourse evidence. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21698,7 +21953,8 @@
           "dn2#87.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Ps3.2:7.1–2 cites generic many powers, DN2:87.1ff. Later taxonomy, no new body. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21717,7 +21973,8 @@
           "dn2#98.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Kv13.5:4.3–4 quotes DN2:98.2 purified collected mind directed to extinction of taints, used in later dispute on hindrances. DN2 remains primary. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21736,7 +21993,8 @@
           "dn2#98.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Kv3.4:7.4–5 quotes DN2:98.5 ending three taints in debate about liberated versus liberation in progress. Distinct doctrinal purpose. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21755,7 +22013,8 @@
           "dn21#1.12.65"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 39: Kv2.3:26.1ff precedes matching stanza at 27.1–4; DN21:1.12.65–68 praise of doubt overcome. Minor orthographic variance, later quotation. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21774,7 +22033,8 @@
           "dn21#2.4.1-#2.4.24"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Ne37:503–507 quotes DN21:2.4.3–24 advice on conduct to be practiced or not; later classification leaves early context distinct. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21853,7 +22113,8 @@
           "dn3#2.2.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN3:2.2.1–8: compressed gradual-training block; restraint not separately written. Kv10.3:6.4–5 quotes positive eye/sense restraint in debate on five consciousnesses and path cultivation. Only an indirect shared training-formula relation; do not expand ellipsis as surviving wording. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21872,7 +22133,8 @@
           "dn3#2.2.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN3:2.2.1–8: compressed gradual-training block; restraint not separately written. Kv18.9:4.5–7 quotes perception through eye/body, but not the complete positive-restraint formula; scholastic debate on whether eye sees. Indirect thematic connection through the abbreviated training template. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21891,7 +22153,8 @@
           "dn3#2.2.1"
         ]
       ],
-      "status": "open"
+      "status": "contrasting-connected-passage-reviewed",
+      "note": "Pass 39: DN3:2.2.1–8: compressed gradual-training block; restraint not separately written. Mnd14:100.1–2 describes grasping signs and failing to guard the eye, the negative counterpart to DN2:64 positive restraint. The compressed locus cannot be counted as a preserved negative or positive formula. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21910,7 +22173,8 @@
           "dn3#2.2.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN3:2.2.1–8: compressed gradual-training block; restraint not separately written. Mnd14:103.1–2 reproduces positive eye restraint. Connected abbreviated training context, not independently surviving full wording. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21929,7 +22193,8 @@
           "dn31#6.1-#6.5"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 39: Ne37:8.1–4 quotes verse on transgressing through desire, hate, fear, delusion as DN31:6.1–4; two overlapping catalogue anchors are not distinct witnesses. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21948,7 +22213,8 @@
           "dn31#6.1-#6.5"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 39: Pe3:22.1–4 quotes verse on transgressing through desire, hate, fear, delusion as DN31:6.1–4; two overlapping catalogue anchors are not distinct witnesses. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21967,7 +22233,8 @@
           "dn31#6.1"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 39: Ne37:8.1–4 quotes verse on transgressing through desire, hate, fear, delusion as DN31:6.1–4; two overlapping catalogue anchors are not distinct witnesses. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -21986,7 +22253,8 @@
           "dn31#6.1"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 39: Pe3:22.1–4 quotes verse on transgressing through desire, hate, fear, delusion as DN31:6.1–4; two overlapping catalogue anchors are not distinct witnesses. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22005,7 +22273,8 @@
           "dn4#22.10"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN4:22.10–23.15: virtue/wisdom question followed by compressed gradual-training block; no explicit restraint formula here. Kv10.3:6.4–5 quotes positive eye/sense restraint in debate on five consciousnesses and path cultivation. Only an indirect shared training-formula relation; do not expand ellipsis as surviving wording. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22024,7 +22293,8 @@
           "dn4#22.10"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN4:22.10–23.15: virtue/wisdom question followed by compressed gradual-training block; no explicit restraint formula here. Kv18.9:4.5–7 quotes perception through eye/body, but not the complete positive-restraint formula; scholastic debate on whether eye sees. Indirect thematic connection through the abbreviated training template. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22043,7 +22313,8 @@
           "dn4#22.10"
         ]
       ],
-      "status": "open"
+      "status": "contrasting-connected-passage-reviewed",
+      "note": "Pass 39: DN4:22.10–23.15: virtue/wisdom question followed by compressed gradual-training block; no explicit restraint formula here. Mnd14:100.1–2 describes grasping signs and failing to guard the eye, the negative counterpart to DN2:64 positive restraint. The compressed locus cannot be counted as a preserved negative or positive formula. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22062,7 +22333,8 @@
           "dn4#22.10"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN4:22.10–23.15: virtue/wisdom question followed by compressed gradual-training block; no explicit restraint formula here. Mnd14:103.1–2 reproduces positive eye restraint. Connected abbreviated training context, not independently surviving full wording. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22081,7 +22353,8 @@
           "dn5#27.4"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN5:27.4–6: compressed gradual-training block; restraint not separately written. Kv10.3:6.4–5 quotes positive eye/sense restraint in debate on five consciousnesses and path cultivation. Only an indirect shared training-formula relation; do not expand ellipsis as surviving wording. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22100,7 +22373,8 @@
           "dn5#27.4"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN5:27.4–6: compressed gradual-training block; restraint not separately written. Kv18.9:4.5–7 quotes perception through eye/body, but not the complete positive-restraint formula; scholastic debate on whether eye sees. Indirect thematic connection through the abbreviated training template. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22119,7 +22393,8 @@
           "dn5#27.4"
         ]
       ],
-      "status": "open"
+      "status": "contrasting-connected-passage-reviewed",
+      "note": "Pass 39: DN5:27.4–6: compressed gradual-training block; restraint not separately written. Mnd14:100.1–2 describes grasping signs and failing to guard the eye, the negative counterpart to DN2:64 positive restraint. The compressed locus cannot be counted as a preserved negative or positive formula. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22138,7 +22413,8 @@
           "dn5#27.4"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN5:27.4–6: compressed gradual-training block; restraint not separately written. Mnd14:103.1–2 reproduces positive eye restraint. Connected abbreviated training context, not independently surviving full wording. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22157,7 +22433,8 @@
           "dn6#16.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN6:16.1–7: compressed gradual-training block; restraint not separately written. Kv10.3:6.4–5 quotes positive eye/sense restraint in debate on five consciousnesses and path cultivation. Only an indirect shared training-formula relation; do not expand ellipsis as surviving wording. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22176,7 +22453,8 @@
           "dn6#16.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN6:16.1–7: compressed gradual-training block; restraint not separately written. Kv18.9:4.5–7 quotes perception through eye/body, but not the complete positive-restraint formula; scholastic debate on whether eye sees. Indirect thematic connection through the abbreviated training template. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22195,7 +22473,8 @@
           "dn6#16.1"
         ]
       ],
-      "status": "open"
+      "status": "contrasting-connected-passage-reviewed",
+      "note": "Pass 39: DN6:16.1–7: compressed gradual-training block; restraint not separately written. Mnd14:100.1–2 describes grasping signs and failing to guard the eye, the negative counterpart to DN2:64 positive restraint. The compressed locus cannot be counted as a preserved negative or positive formula. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22214,7 +22493,8 @@
           "dn6#16.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN6:16.1–7: compressed gradual-training block; restraint not separately written. Mnd14:103.1–2 reproduces positive eye restraint. Connected abbreviated training context, not independently surviving full wording. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22233,7 +22513,8 @@
           "dn9#7.6"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN9:7.6–8: compressed training block; restraint not separately written. Kv10.3:6.4–5 quotes positive eye/sense restraint in debate on five consciousnesses and path cultivation. Only an indirect shared training-formula relation; do not expand ellipsis as surviving wording. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22252,7 +22533,8 @@
           "dn9#7.6"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN9:7.6–8: compressed training block; restraint not separately written. Kv18.9:4.5–7 quotes perception through eye/body, but not the complete positive-restraint formula; scholastic debate on whether eye sees. Indirect thematic connection through the abbreviated training template. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22271,7 +22553,8 @@
           "dn9#7.6"
         ]
       ],
-      "status": "open"
+      "status": "contrasting-connected-passage-reviewed",
+      "note": "Pass 39: DN9:7.6–8: compressed training block; restraint not separately written. Mnd14:100.1–2 describes grasping signs and failing to guard the eye, the negative counterpart to DN2:64 positive restraint. The compressed locus cannot be counted as a preserved negative or positive formula. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22290,7 +22573,8 @@
           "dn9#7.6"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: DN9:7.6–8: compressed training block; restraint not separately written. Mnd14:103.1–2 reproduces positive eye restraint. Connected abbreviated training context, not independently surviving full wording. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22309,7 +22593,8 @@
           "kv10.3#6.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: MN51:16.1–3 explicit positive sense restraint; Kv10.3:6.4–5 quotes generic restraint in later path-cultivation debate, not distinctive discourse provenance. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22328,7 +22613,8 @@
           "kv10.3#6.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: MN53:8.1–9 explicit positive sense restraint; Kv10.3:6.4–5 quotes generic restraint in later path-cultivation debate, not distinctive discourse provenance. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22347,7 +22633,8 @@
           "kv10.3#6.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: SN35.127:4.1–3 explicit positive sense restraint; Kv10.3:6.4–5 quotes generic restraint in later path-cultivation debate, not distinctive discourse provenance. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22366,7 +22653,8 @@
           "kv11.6#4.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Kv11.6:4.4–5 quotes Buddha's seven days/nights of pleasure without bodily motion or speaking, MN14:21.3–19 (question to Nigganthas then reply). Later samādhi debate not definition of early jhāna. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22385,7 +22673,8 @@
           "kv14.8#5.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Kv14.8:5.3–4 quotes MN73:5.10 wrong view unwholesome/right view wholesome, offset from 5.1. Later dispute not early ontological evidence. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22404,7 +22693,8 @@
           "kv17.4#4.1"
         ]
       ],
-      "status": "open"
+      "status": "locator-mismatch-reviewed",
+      "note": "Pass 39: SN22.1:9–18 describes aggregates changing and grief conditioned by identification; Kv17.4:4.3–4 invokes whatever impermanent is suffering and debates non-faculty-bound objects. No verbatim statement in received SN22.1, bounded thematic resemblance not direct quotation. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22423,7 +22713,8 @@
           "kv18.9#4.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: MN51:16.1–3 positive sense restraint; Kv18.9:4.5–7 quotes seeing/touching wording in later dispute, not the full restraint instructions. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22442,7 +22733,8 @@
           "kv18.9#4.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: MN53:8.1–9 positive sense restraint; Kv18.9:4.5–7 quotes seeing/touching wording in later dispute, not the full restraint instructions. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22461,7 +22753,8 @@
           "kv18.9#4.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: SN35.127:4.1–3 positive sense restraint; Kv18.9:4.5–7 quotes seeing/touching wording in later dispute, not the full restraint instructions. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22480,7 +22773,8 @@
           "kv8.3#9.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Kv8.3:9.4–5ff quotes five strands of sensual pleasure; MN14:6.2–9 shares formula, later debate on sensual realm not identical with Mahānāma's discussion. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22499,7 +22793,8 @@
           "mn143#17.3-#17.15"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Ne37:211–214 quotes Anāthapiṇḍika's Jetavana verses MN143:17.3–15, later categorization not independent early narrative. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22518,7 +22813,8 @@
           "mn41#9.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Mnd14:202.1–5 quotes abbreviated intentional false speech including motive for material reward; MN41:9.2 gives full worldly example. Later extra taxonomy not original. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22537,7 +22833,8 @@
           "mn41#9.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Mnd7:48.3–10 quotes false testimony definition as MN41:9.2. Connected formula. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22556,7 +22853,8 @@
           "mn41#9.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Pp2.3:15.1–5ff quotes false-witness formula MN41:9.2 under category gūthabhāṇī (foul speaker). Later classification not early household discourse. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22575,7 +22873,8 @@
           "mn44#7.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Ne20:4.8–12 cites twenty aggregate-self views, MN44:7.2–7.5; earlier locator at 4.1 introduces later reversal taxonomy. No independent Dhammadinnā narrative. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22594,7 +22893,8 @@
           "mn44#7.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Ps1.2:65.1–5ff twenty views, MN44:7.2–7.5. Later systematic exposition; not separate early witness. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22613,7 +22913,8 @@
           "mn44#7.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Vb17:136.1–5ff twenty views aggregate/self formula same as MN44:7.2–7.5, later analytical classification. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22632,7 +22933,8 @@
           "mn51#16.1"
         ]
       ],
-      "status": "open"
+      "status": "contrasting-connected-passage-reviewed",
+      "note": "Pass 39: MN51:16.1–3 positive sense restraint contrasted Mnd14:100.1–2 grasping signs and failing to restrain eye. Not a literal parallel of the full discourse. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22651,7 +22953,8 @@
           "mn51#16.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: MN51:16.1–3 positive sense restraint and Mnd14:103.1–2 positive formula; latter is generic later exposition, no additional independent early discourse. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22670,7 +22973,8 @@
           "mn51#18.1-#26.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Pp2.4:127–131 reproduces seclusion, hindrance abandonment and jhāna within person taxonomy; MN51:18–26 gradual training, distinct rhetorical setting, later carrier. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22689,7 +22993,8 @@
           "mn51#8.1-#8.7"
         ]
       ],
-      "status": "open"
+      "status": "contrasting-connected-passage-reviewed",
+      "note": "Pass 39: Mnd15:68.1–2ff describes naked self-mortification practices, MN51:8.1–7 explicitly identifies them as self-torment. Later exposition not evidence for Buddhist endorsement. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22708,7 +23013,8 @@
           "mn51#8.1-#8.7"
         ]
       ],
-      "status": "open"
+      "status": "contrasting-connected-passage-reviewed",
+      "note": "Pass 39: Pp2.4:110.1–5ff self-torment, naked asceticism formula as MN51:8.1–7. Later classifying people, not a positive Buddhist method. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22727,7 +23033,8 @@
           "mn53#8.1"
         ]
       ],
-      "status": "open"
+      "status": "contrasting-connected-passage-reviewed",
+      "note": "Pass 39: MN53:8.1–9 positive sense restraint contrasted Mnd14:100.1–2 grasping signs and failing to restrain eye. Not a literal parallel of the full discourse. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22746,7 +23053,8 @@
           "mn53#8.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: MN53:8.1–9 positive sense restraint and Mnd14:103.1–2 positive formula; latter is generic later exposition, no additional independent early discourse. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22765,7 +23073,8 @@
           "mn54#15.7"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Mnd1:23.8–21 later enumerates similes including bare bone at 23.11, MN54:15.7–11 bone simile addressed to householder Potaliya. Later suppression/uprooting terminology not read into early text. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22784,7 +23093,8 @@
           "mn54#15.7"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Mnd1:76.6–14 later abbreviated account, bone simile 76.9; MN54:15.7–11. Repeated connected simile, not a second independent early variant. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22803,7 +23113,8 @@
           "mn78#4.1"
         ]
       ],
-      "status": "open"
+      "status": "contrasting-connected-passage-reviewed",
+      "note": "Pass 39: Mnd13:25.1–5 expressly cites Samaṇamuṇḍikāputta's four criteria; MN78:5.1–3 is the outsider's position and Buddha rejects sufficiency in MN78:8.2–11. Later citation preserves rejected view, not a Buddhist ideal. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22822,7 +23133,8 @@
           "mn78#4.1"
         ]
       ],
-      "status": "open"
+      "status": "contrasting-connected-passage-reviewed",
+      "note": "Pass 39: Mnd4:22.1–5 cites Samaṇamuṇḍikāputta's claim within critique of mere moral purity; MN78:5.1–3 and 8.2–11 reject sufficiency. Keep speaker attribution. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22841,7 +23153,8 @@
           "mn87#7.1-#22.1"
         ]
       ],
-      "status": "open"
+      "status": "related-embedded-narrative-reviewed",
+      "note": "Pass 39: Mnd15:71–75 quotes MN87:8–22 bereavement narratives including family separation; later exegesis of grief, not independent full early text. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22860,7 +23173,8 @@
           "mnd14#100.1"
         ]
       ],
-      "status": "open"
+      "status": "contrasting-connected-passage-reviewed",
+      "note": "Pass 39: SN35.127:4.1–3 positive sense restraint contrasted Mnd14:100.1–2 grasping signs and failing to restrain eye. Not a literal parallel of the full discourse. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22879,7 +23193,8 @@
           "mnd14#103.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: SN35.127:4.1–3 positive sense restraint and Mnd14:103.1–2 positive formula; latter is generic later exposition, no additional independent early discourse. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22898,7 +23213,8 @@
           "ne20#4.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Ne20:4.8–12 twenty aggregate-self views; SN41.3:5.2–6 same formula. Later Ne20 explanatory context not early Citta story. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22917,7 +23233,8 @@
           "ne37#67.1-#68.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Ne37:67–68 recalls Mahānāma’s anxiety amid Kapilavatthu bustle, SN55.22:1.4ff, with abbreviated teaching. Later carrier. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22936,7 +23253,8 @@
           "pe2#119.1"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 39: Pe2:119.1–4 quotes chariot verse, followed by another stanza; SN41.5:3.1–4 Citta explains chariot. Later quotation does not preserve Citta's explanation. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22955,7 +23273,8 @@
           "pe3#57.1-#59.1"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 39: Pe3:57–59 quotes Sāriputta confidence/virtue verse in SN55.26:20–22. Later taxonomy not additional independent early text. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22974,7 +23293,8 @@
           "pe8#55.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Pe8:55.1–5 explicitly names Mahānāma and abbreviated long-cultivated confidence, virtue, learning, generosity, wisdom, SN55.21:2.3–5. Later exposition about death; do not add unspoken mechanism. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -22993,7 +23313,8 @@
           "pli-tv-kd21#1.8.7"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Pāli Vinaya Kd21:1.8.7–11 council names Brahmajāla; SN41.3:2.4 names its 62 views. Indirect shared reference, not Citta parallel. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -23012,7 +23333,8 @@
           "ps1.2#65.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Ps1.2:65.1–5ff twenty views as SN41.3:5.2ff. Later analytical formulation. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -23050,7 +23372,8 @@
           "sn41.3#5.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Vb17:136.1–5ff definition of identity view, SN41.3:5.2ff aggregate-self views. Later carrier alone. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -23069,7 +23392,8 @@
           "sn41.3"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: T21 T270b27–c12 has 18 + 44 = 62 views; SN41.3:2.4,3.6,4.12 names Brahmajāla. Reference to another discourse not the Citta narrative. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -23088,7 +23412,8 @@
           "sn41.3"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Reuse EBS directly reviewed Up3.050 D4094 ju141b.4–153b.6 Buddhist Brahmajāla quotation, _maintainers/jhana/parallel-inventory-20261227/review-routing-brahmajala-samannaphala-mahagovinda-20261231.md. SN41.3:2.4 references Brahmajāla's 62 views; no independent Citta dialogue. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -23107,7 +23432,8 @@
           "sn41.3"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Pass 39: Vb17:21.3 explicitly names 62 Brahmajāla views, SN41.3:2.4 same reference. Later carrier distinct from early story. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "mentions",
@@ -23126,7 +23452,8 @@
           "sn55.26#20.1-#22.1"
         ]
       ],
-      "status": "open"
+      "status": "related-verse-block-reviewed",
+      "note": "Pass 39: Tha-ap65:3.1–2 shares opening confidence verse SN55.26:20.1–2, but continuation (confidence and avoiding bad destination) differs from SN verse on virtue. Later partial verse carrier, not identical whole stanza. Bounded source-context assessment; later carriers are not foundational early evidence."
     },
     {
       "type": "resembling",
