@@ -177,6 +177,32 @@ def events(raw,blobs):
             r = dict(r, status='open', original_status=r['status'],
                      legacy_source_labels=list(r['sources']),
                      sources=sorted(r['blobs'])+[x for x in r['sources'] if x.startswith('https://')])
+        # Exact published reception/agency records used finding/next and
+        # bibliographic labels rather than note/limits and local source paths.
+        # Every recorded page blob was checked at its declared revision.
+        # Preserve immutable bytes/open status and original source labels.
+        reception_pins = {
+            'mn140-adhitthana-reception-20270102': ('ef97077e50961b436a4750f55dcdf51d7037151a', 'f8445915016edbefb9084cbac366f1cab657173a21969920bf4ffbf1a617dab2'),
+            'mn140-title-formula-reception-20270102': ('3d16740f027f7df1c79d3ba178a20aabe12979ed', '1a55106c06e1d3a5a1dbfa623a83077b19d8885c0d38f73f75577df26de7ef54'),
+            'an361-ma13-ethical-agency-20270102': ('6ff3802323620e5f9f09ab615e1de897868d5a46', '6e7d169ea699f15659dd9c7ac86f4bfc705e58a7b7f92e05eeccca030b368c86'),
+            'mn140-bendall-original-20270102': ('ae5c17cfb10c072eda67cd67aeb25b33354c1cb7', '2d4511d619906ee5ae8be47a51e81cba179baf834a1a4bce76048039fc3f76d7'),
+        }
+        reception_pins.update({
+            'dn5-hoernle580-edition-20270102': ('05187fb4ff941b3a0db8c1e538abca88948dbedc', '780d5e392130fff98aca35089d52c5eb5ed27144b723fcef6414cca53d26e6f3'),
+            'dn5-sht3789-toch784-20270102': ('ae79d3be1daa43d5f5995f9ab3ee95954f68f425', 'f65a44f021985f199a97c31ff2784420cae01d962119fe6f4e49ff71eac68146'),
+            'dn5-sht3789-uddana-propagation-20270102': ('456420a784f73998615fd747b376f488e5b1dd6d', '922a8a8d408e96dd35c096392e9c32746f03736cf24203c10c711c23d7d2548f'),
+        })
+        reception_pins.update({
+            'jh-dn27-mn99-witness-families-20270102': ('1c51ebe8f34994ba0c8de5bf531cdfe275a2645d', '8178a59ef9a97ee8fed75e8a8fca7a0b9327172f348aa3217eed87151ec606a9'),
+            'sn321-light-dark-20270102': ('579ce6bd07ca068e6aad2913a0831cb65873570c', 'ce04a230a77b9d6aa0496d7bba922cf185d28fcf68ffa98cb1e2fa5591ef250d'),
+        })
+        pin = reception_pins.get(key)
+        if pin and r['revision'] == pin[0] and sha256(encode(r).encode()).hexdigest() == pin[1]:
+            r = dict(r, status='open', original_status=r['status'], note=r['finding'], limits=r.get('next', r['finding'] if key.startswith(('dn5-', 'sn321-')) else 'Printed edition only; underlying manuscripts not checked.'),
+                     pages=[p for p in r['pages'] if p.split('#')[0].endswith('.html')],
+                     legacy_page_labels=list(r['pages']),
+                     legacy_source_labels=list(r['sources']),
+                     sources=sorted(r['blobs'])+[x for x in r['sources'] if x.startswith('https://')])
         if r['status'] not in ('open','reviewed','withdrawn') or not HEX.fullmatch(r['revision']):
             raise ValueError(key)
         # Two exact published open MN 122 checkpoints omitted the scope
