@@ -1,0 +1,90 @@
+# G17 — Four truths in thinking, conversation, collectedness and reception (2027-01-02)
+
+Base d4a3cf31a05164a8b072a96ce0a8cf6cb367a7d8. EBS first: reused the integrated-path source dossier IP-52–54 (printed SHT V 1168 and 1305, corrections VII p. 284) and IP-74–82 (first sermon and Vinaya witnesses), threefold training and Knowledge Map registers. These prior reviews are not new independent manuscript readings. No broad external search repeated; the previously inaccessible printed loci remain access gaps. Direct checks used EBS-pinned Bilara and sc-data (including Taishō locations); range screen of the pinned CBETA T99, T II 103c14–113a12. Distinguish primary EBT from later reception.
+
+## The orientation of thought and speech
+
+- SN 56.1:1 and SĀ 429 (T II 112a25–b03): cultivate collectedness, know the four truths; Chinese immeasurable samādhi, concentrated mind/right mindfulness, truths manifest. SN 56.2 and SĀ 428 (112a18–25): delight in seclusion, know as it is; Chinese specifically urges diligent dhyāna/contemplation (禪思), right effort, inward stillness. Affirmative evidence for cultivation, not physical instructions or an exclusive method.
+- SN 56.3–6 purpose of going forth, awakening and communicating the four truths. SĀ 393 (106a17–b24) related to SN 56.3–4 in legacy row 1115 (range ID not originally extracted), extends to stream-entry through awakening. SĀ 390–392 (105b22–106a16) related purpose/true ascetic and release; no claim exact parallel to SN56.5–6. Abbreviation 391 explicitly refers back; do not reconstruct silently.
+- SN 56.7:1–2 and SĀ 409 (109b19–c03) replace desire, ill-will and harming thoughts with the four truths. In SĀ 409 monks gathered in dining hall and Buddha instructs them to redirect thinking, right mindfulness, effort. SĀ 410 (109c04–06) abbreviated related discourse substitutes thoughts of kin, country/populace and 不死覺 (literally thought of not dying; interpretation cautious). This is an instruction about thought, not just theory.
+- SN 56.8 and SĀ 408 (109a27–b18): purposeless metaphysical speculation replaced by the four truths. Chinese actual communal conversation, expanded topics. SN 56.41:1–6/SĀ 407 (108c28–109a27) recount the man seeing the devā/asura battle; both accept the reported sight but reject world speculation that does not conduce to awakening, directing thought to the truths. The issue is relevance to liberation, not a ban on all rebirth/devā reflection (compare AN 5.57).
+- SN 56.9 and SĀ 412 (109c22–110a03): avoid competitive dispute about mastery of Dhamma/Vinaya; Chinese abbreviation does not preserve the full explicit Pāli positive replacement. SN 56.10 and SĀ 411 (109c07–22): ordinary chatter among monks redirected toward the truths. SĀ 411 Buddha in collectedness hears conversation; AN10.69:4 has ten constructive topics, including conduct, samādhi, wisdom and release. Row 5860 shared chatter list in AN10.69:1, DN1:1.17, DN2:52, MN76:4 (wandering ascetics), Pc85:1 rule origin, Kd5:6.3 noisy footwear; distinct contexts, not full parallels or a general ban on practical lay speech.
+- SN 56.31/SĀ 404 (108a24–b13): handful of leaves; teaching selected for liberation, four truths specified (Chinese conclusion).
+- Shared collectedness introduction row 5905: AN11.2:7.1–3 does not require collected person to intend knowing as it is; SN22.5:1.4–7 aggregate arising/ending, SN35.99:1.1–15 sense contact and feeling impermanent, SN56.1 four truths. Distinct objects/functions; no chronological or lexical identity asserted.
+
+## Tasks, gradual and non-gradual penetration
+
+- SN56.11 and SN56.12 both present truth, task, completion for each truth. SN56.11 additionally gives middle way, path and three rounds/twelve aspects; SN56.12 is compact and speaks of Tathāgatas. SĀ379 T II 103c14–104a29, T109, T110 directly rechecked: SĀ379 has 正思惟 (correct reflection), T110 如理作意 (wise attention to heard teaching), tasks distinct; T109 has different detailed definitions and three rounds/twelve, archaic difficult wording and no equally explicit separate task list. No direction of interpolation inferred.
+- Prior IP-74–82 reused: Pāli Kd1, T1421 104b23–c24, T1435 448b19–449a07, Mvu95, MĀ204, Arv6, D31, D337, Lal26; SBV san-mu-kd17 SC186–194 (especially SC192), Dharmaguptaka T1428 T XXII788a06–789b04 and T1450 T XXIV128b02–15 specify development of the eightfold path in relation to the different tasks. T1450 128b16–c12 nonself, impermanence, nonclinging, no fear and release. The Sanskrit and Chinese Mūlasarvāstivāda versions are related, not independent. EĀ19.2 T II593b24–c12 directly rechecked, closes prior fetch gap: middle way/eight factors, not separate four-truth/three-round twelve-aspect exposition. No reconstruction.
+- SN56.30 sees any one truth and thereby sees the other three; no time scale. SN56.32 requires penetration of all four to end suffering, receptacle of leaves. SĀ397 107a03–28 requires penetration of first three before the fourth; SĀ435 112c21–113a12 asks gradual or sudden; Buddha replies explicitly gradual, not sudden (漸次無間，非頓無間等) and gives leaf receptacle simile, the first truth required for the other three. Related variants, no micro-temporal mechanism or historical priority established. Difference should not be flattened into identical modern positions.
+
+## Later reception only
+
+- Kathāvatthu 2.9:22.6 and 26.1–12 debates gradual vs non-gradual realization, invokes gradual training in argument and SN56.30 Gavampati in counterargument. Do not equate doctrinal controversies with direct Buddha utterances. Kv20.6:1–2 debates whether the twelve-aspect knowledge is supramundane, not a list of twelve exercises.
+- Netti 14:16–21 explicitly maps first round to wisdom born of hearing/learning, second task round to thinking-born wisdom, third completed round to cultivation-born wisdom. Ne4:31–33 allows different expressions for common meaning of truths. A later structured exegesis can preserve contemplation; no single linear decline established.
+- Paṭisambhidāmagga 2.6:1–15 embeds first sermon; :16–19 explains eye/knowledge/wisdom/knowledge/light and their objects; 2.7:2–6 expands wheel language to faculties. No temporal atomism established here. Mil7.3.8:4 and 7.3.5:4 quote negative and positive instructions respectively in different simile explanations. These are later reception, not independent EBT parallels. Other later citations below routed but not directly read here.
+
+## Relation disposition (zero-based legacy index)
+
+11 frozen focal: 634,719,789,1287,1432,2218,2219,2228 (first-sermon family), 1121,2243 (leaf simile), 7349 (Kv mention). Supplemental 16: 2215,2216,2231,2242,2263,2264,2265,5860,5905,1115,2252 (11 primary or shared-formula groups); 5866,5909,7344,7352,7353 (5 later mention groups, Mil7.3.5/8 and Ne14 checked; Cnd23, Mnd14, Mil3.1.14, Pe5, Mil7.6.5 not freshly read; not independent discourse witnesses). SĀ390–392 were identified by local screen, no exact separate relation claimed. Rows are routing records, not independent recension counts.
+
+Remaining gaps: SF260 CPS II 1957 pp144–158 (prior target unavailable); SF270 CPS III 1962 p322 is relevant fire discourse, not first-sermon witness; prior target unavailable. SHT V1168/1305 prior printed portions only, no complete original manuscript collation. Retain all other prior G17 gaps and later mention limitations. No proof of listed practices' chronology or historical loss of understanding. A stronger case is evidence of explicit contemplative redirection and collectedness in shared early teachings, alongside later diverse exegesis.
+
+## Direct source inventory
+
+- sn56.1: https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn56/sn56.1_root-pli-ms.json (blob 3dcbf19e8884a926eacda9fb35618712beba27e4)
+- sa397: https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa397.html (blob d51d3d294cc5902013597ee122bc01beb08416d7)
+- sn56.31: https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn56/sn56.31_root-pli-ms.json (blob 8a954c2601fddd18d154ae8b2f3612956d58827f)
+- sn56.12: https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn56/sn56.12_root-pli-ms.json (blob 57d5fa978d3898e334243cea283166e6a617e424)
+- sn56.30: https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn56/sn56.30_root-pli-ms.json (blob 0aeab1cb92fbe496c64225be1781d7b97e4f0842)
+- t110: https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa-ot/t110.html (blob a0a7308b98a62ca6f1d40a7f5413a2d6a81826fc)
+- sn56.9: https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn56/sn56.9_root-pli-ms.json (blob d405867818ea261da85eaae7f1920310e969d93c)
+- sn56.4: https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn56/sn56.4_root-pli-ms.json (blob f8ac5d7492f78598adc1cf17d7c2daf219c4e895)
+- t109: https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa-ot/t109.html (blob 398e4edcb4ef84bc011610ad612354bb0ae9c006)
+- sn56.7: https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn56/sn56.7_root-pli-ms.json (blob a90126996f642c18081fcdc76569e1ae5dbebffc)
+- sn56.32: https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn56/sn56.32_root-pli-ms.json (blob c22b64c4a3a99b0e6ad4de590d88ad7265a619db)
+- sa435: https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa401-500/sa435.html (blob 7db351211f2f5814d0edb36d3435960d3686782c)
+- ea19.2: https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea19/ea19.2.html (blob e81e74f119730b076ad0984641a5d25718d45306)
+- sa379: https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa379.html (blob d6e047507938a175c4f5957eb0df3c932da464ae)
+- sn56.8: https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn56/sn56.8_root-pli-ms.json (blob be72cc1737617a4629e1c1718409d38d1ec985eb)
+- sn56.2: https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn56/sn56.2_root-pli-ms.json (blob 2b3217cdb16e4d891e7c069c5c4ca04186568846)
+- sn56.6: https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn56/sn56.6_root-pli-ms.json (blob af7940097aa47cd20f7b3db106dca5c653d49e62)
+- sn56.3: https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn56/sn56.3_root-pli-ms.json (blob 5035361fd9c6b385e81ec12a9859ec78b3673578)
+- sn56.5: https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn56/sn56.5_root-pli-ms.json (blob 762b6c08663332298827311cbe075e47b0513dda)
+- sn56.10: https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn56/sn56.10_root-pli-ms.json (blob ccb278fc8aaec8b853d3d38d0af0ed3119883e1e)
+- sn56.11: https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn56/sn56.11_root-pli-ms.json (blob 08be6e7ef45f2ade92cf1a74383b89d7f7b8500b)
+- sa412: https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa401-500/sa412.html (blob 04ed84037e4db3a140a688e6c04895be94357669)
+- sa411: https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa401-500/sa411.html (blob 8970640493e0789b61e58a61a6bd7d854a9537dc)
+- sa408: https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa401-500/sa408.html (blob 13ba728db0d28f2b8c3e022280fa2806ce51ab93)
+- sa410: https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa401-500/sa410.html (blob ba60241283d23b8ff3e768bdf17cb1a9e061531b)
+- sa429: https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa401-500/sa429.html (blob edb17e9bee5fa63e3fdffddf0717bac054290775)
+- sa404: https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa401-500/sa404.html (blob f3d84b296fceaeec411389600bcfd4378c3a94c6)
+- sa409: https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa401-500/sa409.html (blob 04d842dbbc0c48b12577f9501a353ce7229ca8ba)
+- sa428: https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa401-500/sa428.html (blob e6ec421d6d9f10e08c6fd8b6ffdeac384c1a3be4)
+- an11.2: https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an11/an11.2_root-pli-ms.json (blob 121b54382b6a18f8a41ef7ff3e1e25b9d4cc656f)
+- dn1: https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn1_root-pli-ms.json (blob 024817255924dfd96c5ddc149054f9952baa117f)
+- mn76: https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/mn/mn76_root-pli-ms.json (blob c50291ba5fb1c0181beb28eced14202e6597ac5d)
+- sn35.99: https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn35/sn35.99_root-pli-ms.json (blob 95d1df0615006a53e7858fadf56f52808466e930)
+- an10.69: https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an10/an10.69_root-pli-ms.json (blob 42a3ed45650320410052c7ce1a945570d2105f30)
+- ps2.6: https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/kn/ps/ps2.6_root-pli-ms.json (blob 33192b2e550f3a9c6241ea31d75f180561c9b9f2)
+- pli-tv-bu-vb-pc85: https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/vinaya/pli-tv-bu-vb/pli-tv-bu-vb-pc/pli-tv-bu-vb-pc85_root-pli-ms.json (blob 6e9ec2341b4d3a103d51f940fe1fcb7c17b38744)
+- sn22.5: https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn22/sn22.5_root-pli-ms.json (blob f703d1baa330940de5c50fc3ee687d6cd1228f9e)
+- dn2: https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn2_root-pli-ms.json (blob eb373b3ecc8109896b27a424e3c00e623ad349c7)
+- ps2.7: https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/kn/ps/ps2.7_root-pli-ms.json (blob 0c4f8171f07a906bdc1ecd48293747b9340b347f)
+- pli-tv-kd5: https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/vinaya/pli-tv-kd/pli-tv-kd5_root-pli-ms.json (blob 1faf30de054d8335b6e6bc6a47817ff0c51809bd)
+- ne14: https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/kn/ne/ne14_root-pli-ms.json (blob b4f896f07152ac7077dc9f75d0eb462aa9e80475)
+- kv20.6: https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/abhidhamma/kv/kv20/kv20.6_root-pli-ms.json (blob 5f25ce5ef736746bb8f9910484a30c4ff9c86922)
+- mil7.3.5: https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/kn/mil/mil7.3.5_root-pli-ms.json (blob 7cc0187c1d695918486fbf6f9dfe474ccf2ef401)
+- ne4: https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/kn/ne/ne4_root-pli-ms.json (blob 13bed0fc5d81a47a92b017492e449e9f33c967a8)
+- mil7.3.8: https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/kn/mil/mil7.3.8_root-pli-ms.json (blob 50585ee044d05f314583efe95515f61430e2e59e)
+- kv2.9: https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/abhidhamma/kv/kv2/kv2.9_root-pli-ms.json (blob 7bd7e0e864ca3bfa5c900d3ce949240be30a1c21)
+- sa393: https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa393.html (blob e6c978ea1ecb553c2add4f69418d6ab9c9b0eeb4)
+- sa390: https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa390.html (blob c784b2865ae1ad29fc7f0713999464160b494761)
+- sa391: https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa391.html (blob 65ab7c15fb041c16a1b187785f5d1fe929191ffc)
+- sa392: https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa301-400/sa392.html (blob 92cef10ff72447d5223653d24bc6b96589a92b07)
+- sa407: https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/sa/sa401-500/sa407.html (blob 64db540893b72ff95a6fe0eface605def503ea11)
+- sn56.41: https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn56/sn56.41_root-pli-ms.json (blob 7ad673ac4668a6189e050cbf65b4f9d172f104d7)
+
+## Propagation
+
+Update thematic fragments and Swedish strings; route to #130, #82 and #90. Relevant downstream Satipaṭṭhāna, Samādhi, Sati, Sammādiṭṭhi, four truths, Ethical Purification, Speech, Recognizing True Dhamma, Comparative Studies and The Early Buddhist Path. Separate downstream edits and deployment verification remain pending (concurrent projects editing them).
