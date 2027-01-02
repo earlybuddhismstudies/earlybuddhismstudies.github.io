@@ -2,7 +2,7 @@
   "schema_version": 1,
   "study": "one-path-many-perspectives",
   "issue": 90,
-  "scope": "Incremental endpoint disposition audit for six explicitly bounded families; not all project families. Exact frozen keys, both directions, body and sectional relations included; duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation.",
+  "scope": "Incremental endpoint disposition audit for nine explicitly bounded families; not all project families. Exact frozen keys, both directions, body and sectional relations included; duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation.",
   "parallel_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
   "primary_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
   "status_vocabulary": {
@@ -93,8 +93,8 @@
           "id": "t1450.6",
           "relationship": "full / resembling",
           "status": "bounded",
-          "evidence": "map source-context audit; IP-76",
-          "scope": "Previously reviewed bounded locus; precise location to reconcile with Vinaya owner, no independent full review"
+          "evidence": "IP-82",
+          "scope": "T XXIV128b02–c12 exact original, preceding owner locus 127c14–128a14; same Mūlasarvāstivāda lineage as SBV; bounded narrative"
         },
         {
           "id": "ea19.2",
@@ -489,20 +489,325 @@
           "scope": "direct Tibetan quotient passage"
         }
       ]
+    },
+    {
+      "seeds": [
+        "mn10",
+        "dn22",
+        "sht-sutta11"
+      ],
+      "notes": "Frozen keys 34, 52 and 18 directed rows; grouped duplicate relation anchors, four constituent records kept separate; additional owner-identified fragment/quotation tracked separately.",
+      "endpoints": [
+        {
+          "id": "mn10 / dn22",
+          "relationship": "seed / full / sectional",
+          "status": "reviewed",
+          "evidence": "MN10 owner; IP-83",
+          "scope": "MN10:10.1,44.1,47.1; DN22:5.1,17.1,18–21,22.24 rechecked, complete received frameworks previously compared"
+        },
+        {
+          "id": "ma98",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "MN10 owner; #82",
+          "scope": "complete received discourse"
+        },
+        {
+          "id": "ea12.1",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "MN10 owner; #82",
+          "scope": "complete received discourse"
+        },
+        {
+          "id": "sht-sutta11 / SHT I 614",
+          "relationship": "group constituent",
+          "status": "bounded",
+          "evidence": "IP-51, IP-83",
+          "scope": "pp272–273; mindfulness close to four right efforts"
+        },
+        {
+          "id": "SHT III 862",
+          "relationship": "group constituent",
+          "status": "bounded",
+          "evidence": "IP-51",
+          "scope": "p111, dependent arising adjacent body formula, syntax incomplete"
+        },
+        {
+          "id": "SHT V 1180",
+          "relationship": "group constituent",
+          "status": "bounded",
+          "evidence": "IP-51",
+          "scope": "p174; VII p286 correction"
+        },
+        {
+          "id": "SHT IX 3039",
+          "relationship": "group constituent",
+          "status": "bounded",
+          "evidence": "IP-51",
+          "scope": "p333; tentative effort identification not established"
+        },
+        {
+          "id": "SHT I 11 (TM639)",
+          "relationship": "misidentified catalogue alias",
+          "status": "excluded",
+          "evidence": "IP-83",
+          "scope": "not SHT-sutta11; CPS aggregate/non-self locus"
+        },
+        {
+          "id": "Hoernle photo176 item l",
+          "relationship": "owner fragment",
+          "status": "unavailable",
+          "evidence": "MN10 owner; IP-83",
+          "scope": "catalogue p40, no transcription/facsimile located"
+        },
+        {
+          "id": "SHT V 1104",
+          "relationship": "later commentarial carrier",
+          "status": "excluded",
+          "evidence": "MN10 owner",
+          "scope": "not independent early discourse; actual excerpt not newly checked"
+        },
+        {
+          "id": "D4094 nyu12b3–13a1 / nyu49b3 / ju43a6–b4",
+          "relationship": "owner quotation",
+          "status": "bounded",
+          "evidence": "MN10 owner; IP-07",
+          "scope": "bounded quotation loci only"
+        },
+        {
+          "id": "mn9#14-18.1",
+          "relationship": "section",
+          "status": "bounded",
+          "evidence": "IP-84",
+          "scope": "truth-task application"
+        },
+        {
+          "id": "sn47.1#2.1 / sa607",
+          "relationship": "section / comparative parallel",
+          "status": "reviewed",
+          "evidence": "IP-83",
+          "scope": "complete brief four-field formula, SĀ omits explicit nibbāna clause"
+        },
+        {
+          "id": "ea27.1 / ma31 / mn141 / t32",
+          "relationship": "resembling",
+          "status": "bounded",
+          "evidence": "IP-26; IP-84",
+          "scope": "truth definition comparanda; not four-field discourse"
+        },
+        {
+          "id": "ma81 / mn119",
+          "relationship": "resembling",
+          "status": "bounded",
+          "evidence": "IP-83; #82",
+          "scope": "body mindfulness, active replacement and restraint, not identical procedure"
+        },
+        {
+          "id": "pli-tv-kd1#6.20.1",
+          "relationship": "resembling",
+          "status": "bounded",
+          "evidence": "IP-74",
+          "scope": "truth definitions in first-teaching narrative"
+        },
+        {
+          "id": "kv1.9#10.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-83",
+          "scope": "later mention; not independent early discourse"
+        },
+        {
+          "id": "kv13.10#6.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-83",
+          "scope": "later mention; not independent early discourse"
+        },
+        {
+          "id": "kv13.9#8.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-83",
+          "scope": "later mention; not independent early discourse"
+        },
+        {
+          "id": "mnd6#39.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-83",
+          "scope": "later mention; not independent early discourse"
+        },
+        {
+          "id": "ne17#22.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-83",
+          "scope": "later mention; not independent early discourse"
+        },
+        {
+          "id": "ps1.1#180.1-#202.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-83",
+          "scope": "later mention; not independent early discourse"
+        },
+        {
+          "id": "vb4#2.1-#51.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-83",
+          "scope": "later mention; not independent early discourse"
+        },
+        {
+          "id": "vb7#2.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-83",
+          "scope": "later mention; not independent early discourse"
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "mn9"
+      ],
+      "notes": "14 directed rows; seed and sectional aliases consolidated.",
+      "endpoints": [
+        {
+          "id": "mn9",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "MN9 owner; IP-84",
+          "scope": "14–18 direct recheck"
+        },
+        {
+          "id": "an9.13",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-84",
+          "scope": "complete text; four truths goal, not alteration of kamma timing or nature"
+        },
+        {
+          "id": "ma29 / sf172",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "MN9 owner",
+          "scope": "previously reviewed original scope; no new manuscript collation"
+        },
+        {
+          "id": "dn22#18.1-#21.31 / dn22#17.1 / mn10#44.1",
+          "relationship": "section",
+          "status": "bounded",
+          "evidence": "IP-83–84",
+          "scope": "truth contemplation/definitions"
+        },
+        {
+          "id": "sa344",
+          "relationship": "resembling",
+          "status": "bounded",
+          "evidence": "MN9 owner",
+          "scope": "original owner comparative record"
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "mn44"
+      ],
+      "notes": "Section edges and cessation-attainment parallels; not a claim of full-carrier equivalence.",
+      "endpoints": [
+        {
+          "id": "mn44 / ma210",
+          "relationship": "seed / full",
+          "status": "reviewed",
+          "evidence": "MN44 owner; IP-85",
+          "scope": "four establishments, efforts and collectedness distinctions; received discourse review"
+        },
+        {
+          "id": "an4.200#9.1",
+          "relationship": "full section",
+          "status": "bounded",
+          "evidence": "IP-85",
+          "scope": "four self-view relations for each aggregate"
+        },
+        {
+          "id": "mn109#10.1",
+          "relationship": "full section",
+          "status": "bounded",
+          "evidence": "IP-85",
+          "scope": "four self-view relations"
+        },
+        {
+          "id": "sn22.44#1.1",
+          "relationship": "full section",
+          "status": "bounded",
+          "evidence": "IP-85",
+          "scope": "self-view relations explicitly arising of suffering"
+        },
+        {
+          "id": "sn41.3#5.1",
+          "relationship": "full section",
+          "status": "bounded",
+          "evidence": "IP-85",
+          "scope": "self-view relations"
+        },
+        {
+          "id": "sa568",
+          "relationship": "full section",
+          "status": "reviewed",
+          "evidence": "IP-85",
+          "scope": "complete T II150a18–c08, cessation and mental formation variation"
+        },
+        {
+          "id": "sn41.6",
+          "relationship": "full section",
+          "status": "reviewed",
+          "evidence": "IP-85",
+          "scope": "complete cessation attainment entry/exit, calm and insight"
+        },
+        {
+          "id": "up1.005",
+          "relationship": "resembling",
+          "status": "bounded",
+          "evidence": "IP-07",
+          "scope": "identified quotation scope"
+        },
+        {
+          "id": "ne20#4.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-85",
+          "scope": "later mention, not independent early discourse"
+        },
+        {
+          "id": "ps1.2#65.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-85",
+          "scope": "later mention, not independent early discourse"
+        },
+        {
+          "id": "vb17#136.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-85",
+          "scope": "later mention, not independent early discourse"
+        }
+      ]
     }
   ],
   "counts": {
-    "families": 6,
+    "families": 9,
     "endpoint_dispositions_including_seed_groups_aliases_and_exclusions": {
-      "reviewed": 24,
-      "bounded": 25,
-      "unavailable": 2,
-      "excluded": 10
+      "reviewed": 33,
+      "bounded": 42,
+      "unavailable": 3,
+      "excluded": 23
     }
   },
   "next_scope": [
-    "MN10/DN22 and related formula sections",
-    "MN9/MN117/MN44",
+    "MN117 (including SHT-sutta51 constituent reconciliation)",
     "MN118/SN54",
     "SN12.65 extended fragment family",
     "remaining path-group and gradual-training families; reconcile project owner registers"
