@@ -1698,3 +1698,7 @@ The 51 frozen-pair source routing from the previous checkpoint has been propagat
 ## MN 86 / Thag 16.8 continuation — 2027-01-02
 
 51 MN86/Thag16.8 frozen catalogue rows (49 direct or bounded review dispositions, two mixed gaps); overlapping witnesses counted as relation rows, not independent sources. Catalogue correction T200.99/T202 chapter 45, separate narrative/verse/fragment relations, exact source locators and edition gaps. [Original-source dossier](review-mn86-thag16-8-20270102.md). The crosswalk now routes 942/1219 pairs (277 unmapped); not a measure of source-review completion. Bilingual reader and dependent study updates; live deployment requires separate verification.
+
+## MN 26 continuation — 2027-01-02
+
+[Original-source dossier](review-mn26-20270102.md). All 29 frozen MN26 relation rows routed (25 direct or bounded records, four unresolved or mixed). MN26 and MĀ204 distinguish genuine formless attainments from liberation; MĀ204 concludes with four dhyānas and discernment, not the four formless steps. SHT VI1493 p.161 joined leaf and SHT VII1714 p.137 reference verified; SHT V pp.266f, exact Catuṣpariṣatsūtra II.8 and remaining SHT33 loci remain open. Crosswalk now routes 971/1219 pairs (248 unmapped), not a completion measure. Bilingual dependent studies updated; live deployment requires separate verification.
