@@ -250,3 +250,11 @@ AN4.14:1–4 identifies guarding, abandoning, cultivation of awakening factors a
 
 ### Integrated-path #90 checkpoint 31 — path formulations and ordinary-life guarding
 SN45.8:3,8–10 distinguishes truth knowledge, four efforts, four fields and four jhānas; SĀ784 T II203a defines remembering and stable collectedness; T112 T II505b09–10 links effort/mindfulness to 37 qualities; SĀ785 T II203a20–204a15 associates all eight noble factors with contemplation of truths. SĀ1165 T II311b16–22 king's unguarded solitude versus guarded palace; SĀ1167 T II311c10–26 turtle. SF69 Hoernle1916 pp5–8 monastic regulations, related kinship perception/guarding, OCR-level reading only. Functional inclusion, relation and contrast rather than equivalence. IP-110–112.
+
+
+### Integrated-path #90 checkpoint 32 — Subhadra
+DN16:5.23–30, DĀ2 T I25a–b, AvS40 verses 40.1–2, D6 da281a–b and T1451 T XXIV396c–397a juxtapose eightfold way/four ascetics with differing biographical training formulations. SF245 Wal40.30 middle list editorially supplied. T7 T I204a–b distinguishes path instruction and Dharma eye from later truths teaching and liberation. Relations: shared goal, contextual complementarity, distinct stages, not identity or invariant sequence. IP-114–115.
+
+
+### Integrated-path #90 checkpoint 33 — right view supported, different meanings convergence
+MN43:13–14/AN5.25 five supports right view: conduct, hearing, discussion, stillness, insight; MĀ211 T I791a05–13 truth, conduct, learning, stillness, insight. MN43:6.4 differentiated tasks of wisdom and consciousness, conjoined; Up9.008 D4094 nyu81a4–b4 wisdom includes dependent arising, consciousness six sense objects; Up3.064 ju165a–b four conjoined mental phenomena; MĀ211 791a26–27 contact conditions feeling; SĀ251 T II60c knowledge of impermanence/arising/ceasing at six contact fields. MN43:29.5–37.5 pariyāya explicitly differentiates practice-specific meanings and convergence in unshakeable liberation; MĀ211 792a23–26 distinct meanings and wording for three terms. Relations: support, task differentiation, conditionality, perspective-specific equivalence; not universal equivalence. IP-116.

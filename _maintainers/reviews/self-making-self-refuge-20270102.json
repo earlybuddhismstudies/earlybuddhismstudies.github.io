@@ -1,0 +1,71 @@
+{
+  "date": "2027-01-02",
+  "status": "direct supplemental received-text and edition-apparatus review, contextual EBS reuse",
+  "pali": {
+    "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+    "scope": "complete 1.1–3.10 in pinned EBS corpus",
+    "variant_blob": "93a94dd0c1c23ddc8b7b8bcda9dc0b63e3e1fc05",
+    "variant_locator": "3.1, vipariṇāmaṁ virāgaṁ nirodhaṁ → vipariṇāmavirāganirodhaṁ (bj)"
+  },
+  "chinese": {
+    "scope": "complete T II 8a21–b12; attached uddāna 8b13–14; four app anchors read",
+    "revision": "7a838f655fbcc8232caccf9c155857e658452779",
+    "sha256": "f3feac589d7714d819c38934b674e232a7a0bbe55d35dc4ea337487cb862019e",
+    "apparatus": [
+      [
+        "0008007",
+        "T 住於; Song/Yuan/Ming omit"
+      ],
+      [
+        "0008a2601",
+        "CBETA 因; T 四"
+      ],
+      [
+        "0008008",
+        "T 色; Song/Yuan/Ming 色色"
+      ],
+      [
+        "0008b0601",
+        "CBETA 苦; T 已"
+      ]
+    ],
+    "identification_notes": [
+      "0008004 identifies SN22.43",
+      "0008005 自洲 Attadīpa",
+      "0008006 自依 Attasaraṇa",
+      "0008009 mnemonic cross-reference, not an edition reading"
+    ]
+  },
+  "catalogue_rows": [
+    [
+      "sn22.43",
+      "resembling",
+      "sa36"
+    ],
+    [
+      "sa36",
+      "resembling",
+      "sn22.43"
+    ]
+  ],
+  "primary_sources": [
+    "https://suttacentral.net/sn22.43/pli/ms#1.2",
+    "https://suttacentral.net/sa36/lzh/taisho#t0008a23",
+    "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/variant/pli/ms/sutta/sn/sn22/sn22.43_variant-pli-ms.json",
+    "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T02/T02n0099.xml#L1402-L1425"
+  ],
+  "findings": [
+    "SN 22.43:1.2–3.9 offers a direct test of the language of self-reliance. It instructs the monks to have themselves and the Dhamma as island and refuge (attadīpā, attasaraṇā; dhammadīpā, dhammasaraṇā), then investigate the origin of sorrow and distress. The instruction is followed by the four ways of viewing each aggregate in relation to self. Distress arises when what has been regarded in this way changes; seeing impermanence, fading and cessation with right wisdom allows the distress to be abandoned. SĀ 36 (T II 8a23–b12) preserves the island/refuge language (自洲、自依; 法洲、法依), but explains sorrow more generally through dependence on and attachment to the aggregates rather than enumerating the four identity formulas. It concludes with non-attachment and peaceful dwelling and adds that sixteen monks attained influx-free release. This is a particularly clear argument against treating every reflexive use of self as self-making: taking responsibility for practice is not an instruction to appropriate the aggregates.",
+    "The same opening instruction is not tied to only one analytical framework. The previously reviewed SN 47.9, 47.13 and 47.14 (compare SĀ 638 and 639), DN 26/DĀ 6 and the Tibetan Mūlasarvāstivāda account D 1, kha 99b.6–100b.7 explain self-and-Dhamma refuge in terms of the four establishments of mindfulness or connect it to non-appropriation of the aggregates and their contemplation. SN 22.43 instead immediately asks about the origin of sorrow in relation to the aggregates; SĀ 36 explicitly asks about attachment. These are complementary received explanations, not grounds for making the frameworks identical in every detail. DĀ 6 uses burning/shining language and refuge; SĀ 36 expressly uses island (洲). The variants of metaphor do not establish an enduring self, and taking refuge in one's own practice does not mean dispensing with instruction or good friendship.",
+    "A related distinction concerns quenching language. SN 22.43:3.1–9 describes knowing the aggregates as impermanent, suffering and subject to change, abandoning the resulting distress, not being agitated, and dwelling happily; it calls one tadaṅganibbuta, quenched in that respect. SĀ 36 (T II 8b06–12) describes cutting off aggregate-conditioned sorrow, non-attachment and peaceful dwelling, calling this nirvāṇa, and adds that sixteen monks realized influx-free release. The Pāli qualifier and the Chinese narrative outcome must both be retained: neither peaceful dwelling alone nor a single cessation of distress automatically establishes that all underlying tendencies are eradicated."
+  ],
+  "reused_sources": [
+    "_maintainers/samyutta/sn47-register.json",
+    "_maintainers/satipatthana/sn47-context-review-20261228.md",
+    "_maintainers/satipatthana/dn-kn-context-review-20261228.md",
+    "_maintainers/satipatthana/mulasarvastivada-vinaya-review-20261228.md",
+    "_maintainers/anguttara/an5-householder-conduct-and-progression-20270102.md"
+  ],
+  "log": "2 January 2027 — Supplemental SN 22.43/SĀ 36 review outside the frozen 39-family, 314-directed-record inventory. Complete received Pāli SN 22.43:1.1–3.10 read in the EBS pinned primary corpus (f77b67d6433076bbde3649d0a7c733ca8ed5b49c); complete SĀ 36 T II 8a21–b12 and its attached mnemonic at b13–14 read in the same pinned CBETA T 99 XML (SHA-256 f3feac589d7714d819c38934b674e232a7a0bbe55d35dc4ea337487cb862019e). The frozen relation index gives two reciprocal resembling records, not a full relation. The only indexed Pāli variant, 3.1 vipariṇāmaṁ virāgaṁ nirodhaṁ versus vipariṇāmavirāganirodhaṁ (BJ), was checked in the exact pinned variant file; it does not change the refuge formula or tadaṅganibbuta. CBETA four apparatus entries: 0008007 (Song/Yuan/Ming omit 住於), 0008a2601 (CBETA 因 versus Taishō 四), 0008008 (色/色色), 0008b0601 (CBETA 苦 versus Taishō 已); 0008005 and 0008006 are explanatory identification notes, not variants. The self/Dhamma island and refuge wording and the final non-attachment and liberation wording are untouched. Earlier EBS direct reviews of SN 47.9, 47.13, 47.14, SĀ 638, SĀ 639, DN 26/DĀ 6, SF 245 and D 1 kha 99b.6–100b.7 are reused as contextual comparisons; not counted as new independent SN 22.43 witnesses. The concurrently integrated AN 5.180 Gavesī case is likewise reused from the EBS AN 5 register: complete Pāli received body reviewed there, no indexed discourse counterpart, the three AN 8.25/4.99/8.43 loci are related passages only. Prior apparatus review identifies BJ na at 4.6 and individual seclusion in sya/km at 9.4; initial self-comparison and final aspiration for companions remain distinguishable. No new AN 5.180 collation is claimed.",
+  "limitations": "No new independent manuscript collation. SĀ 36 is indexed as resembling, not full. Other self-refuge formulas are contextual comparisons, not newly inventoried SN22.43 witnesses. The source does not identify a fixed self or prove all defilements end at a given moment. AN5.180 added in concurrent AN research and reused only."
+}

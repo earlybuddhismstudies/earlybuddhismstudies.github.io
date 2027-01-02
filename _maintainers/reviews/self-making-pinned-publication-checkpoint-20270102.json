@@ -1,0 +1,65 @@
+{
+  "date": "2027-01-02",
+  "study": "Self-making and the Path to Liberation",
+  "status": "input fingerprint and asset inspected; not a publication approval",
+  "snapshot": {
+    "id": "self-making-and-the-path-to-liberation",
+    "ref": "759d2e53d68597213546a0409d052de84bdd6ab3",
+    "requestBlob": "ebbf72f5e929593a2056a7ebeb71556fafb3e551",
+    "changedMotivationBlob": "5516f021dbfc3dcd69cc736363587c4c4921b13c",
+    "files": {
+      "_page_requests/self-making-and-the-path-to-liberation/extended-summary.fragment": "86ab5da94f2b7e267eee2d93a029e460366a515b1c92b317b455a847750bf439",
+      "_page_requests/self-making-and-the-path-to-liberation/silence.fragment": "3af6df0432ac38e845dec977f4fc07bc35a990c37675e1bdef35a52b55c9ac9d",
+      "_page_requests/self-making-and-the-path-to-liberation/distinctions.fragment": "bc6ad36670cfbd5012bc17d9e6ed163330e69221a9fd68d0a8d7a15f08fc8f97",
+      "_page_requests/self-making-and-the-path-to-liberation/motivation.fragment": "d46536ed27fbc0ee91d8f703881afa2bdf292fba4d504fd6ed3913d9627cfecb",
+      "_page_requests/self-making-and-the-path-to-liberation/qualities.fragment": "7f5bec03916d9bed971d72547c3d4652461818c1044a4881ca891d14b8ef05cb",
+      "_page_requests/self-making-and-the-path-to-liberation/path.fragment": "a6db1ff6446edbcba0265486c064b937647e789f63b45f96c6595eac3567dc74",
+      "_page_requests/self-making-and-the-path-to-liberation/conditionality.fragment": "7653a5be99b8b1ecb8e6862ce53a0145c619d8b95ca77b84f7e70e7bf98155a4",
+      "_page_requests/self-making-and-the-path-to-liberation/kamma-cessation.fragment": "8c054615ea7059327f08cd0555654e5131c4e09dae5de00ec776a32d4d276ee8",
+      "_page_requests/self-making-and-the-path-to-liberation/research.fragment": "82a44db28c712dc01e82b5d370a055f43b954aa250ec988c901616b343317b33",
+      "_page_requests/self-making-and-the-path-to-liberation/connections.fragment": "70129fd81118b358c87d6c5327f9dbf6d24d4879109efe8de317d9cb4ecbb760",
+      "assets/lotus/themes/self-making-and-the-path-to-liberation.webp": "351eb3c6d80b2ff8ea7aeb34e729eeb5c247137428557f2994f329d83cf68e1b"
+    },
+    "digest": "0d1af719b2fb710a8db895be8b20755e58afe0bbcfb631280cb99babc73b7fbd",
+    "publication": "draft",
+    "method": "Equivalent canonical sorted compact JSON and SHA-256 over GitHub base64 decoded input bytes; compared diff from 04e2431f: only motivation fragment and non-digest Swedish locale changed."
+  },
+  "control": {
+    "id": "Speech in Early Buddhism",
+    "revision": "32cdaffa307415d3f555c844aca8f33df1e5e02f",
+    "computed": "510983a27714f972bc16d9b770298b65888de094809654631dfe210170f31c0a",
+    "creation_receipt": "510983a27714f972bc16d9b770298b65888de094809654631dfe210170f31c0a",
+    "match": true,
+    "verification": "Replicated request_inputs metadata/files canonical JSON, exact base64-decoded source bytes; SHA256 abc test vector passed and prior real receipt matched. This independently validates digest computation, not a local execution of page_factory.py or its other checks."
+  },
+  "inventory": {
+    "pr": 271,
+    "unique_directed_triples": 310,
+    "family_assignments": 314,
+    "source": "_maintainers/reviews/self-making-final-inventory-reconciliation-20270102.json"
+  },
+  "artwork": {
+    "path": "assets/lotus/themes/self-making-and-the-path-to-liberation.webp",
+    "blob": "281fc8ff95edd0590cd835541afe579071a9ca13",
+    "sha256": "351eb3c6d80b2ff8ea7aeb34e729eeb5c247137428557f2994f329d83cf68e1b",
+    "review": "Visually inspected exact GitHub WebP at 540 x 360 via image display, compared with homepage lotus and the existing Ethical Purification and One Path theme artworks. Symbolic woodland path and fallen leaf in stream, light warm sepia/watercolor tone (warmer than pure linework reference), open pale edges, no Buddha depiction. Previously inspected old draft opening at 390 and 1280 widths; current full page, Swedish reader and night layout not re-rendered."
+  },
+  "concurrent_evidence": {
+    "id": "AN 5.181–190",
+    "status": "Concurrent AN study's motivation paragraph and corresponding Swedish translation inspected in repository at pinned snapshot; prior AN source dossier documents ten exact Pāli roots and two later-carrier groups; no new primary collation claimed here.",
+    "reference": "/texts/anguttara-studies.html#an5-181-190"
+  },
+  "technical_repair": {
+    "pr": 265,
+    "result": "exact original Speech input fragments restored, the other request inputs and current canonical/locale propagation preserved; creation receipt digest reproduced independently"
+  },
+  "pending": {
+    "run_ids": [
+      53282703090,
+      53284751296,
+      53285897732
+    ],
+    "observed": "all three queued, zero artifacts at checkpoint; current local executor returns 502 on reconnect; previous live web lookup unable to access EBS actual page. No claims of latest preview approval, factory checks passed, or actual deployment.",
+    "next": "Obtain the exact current revision's preview and real desktop/mobile visual checks, verify relevant current locale and quality gates, attach approved review only after actual checks, then set ready and verify live page and dependent anchors. Recompute snapshot fingerprint if inputs have changed. No need to invent further source research merely to keep the goal active."
+  }
+}

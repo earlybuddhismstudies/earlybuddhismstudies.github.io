@@ -174,3 +174,11 @@ Founder request, 28 December 2026. Extend **Early Buddhist Texts** with a chrono
 ## 2 January 2027 — Third Mātṛkā complete and subsequent colophon
 
 [uddana-uttaragrantha-matrka-third-complete-20270102.json](uddana-uttaragrantha-matrka-third-complete-20270102.json): remaining 80/118 cues reviewed in both editions, selected 13 print surfaces, substantive alignment, differentiated recitation and practice, four truths as local list. Separate retrospective synopsis and Tibetan colophon on missing material and book versus conceptual order. Exact OCR/diplomatic collation, independent historical witnesses and direct study propagation remain open.
+
+## 2 January 2027 — Direct propagation and opening Kṣudrakavastu comparison
+
+Updated Speech, Uposatha and Going Forth chapters 9/14/15 with Swedish locale additions, and English/SV draft source updates where available; see the third Mātṛkā register. [uddana-ksudrakavastu-opening-20270102.json](uddana-ksudrakavastu-opening-20270102.json) records refreshed formal coverage: 421 pre-ending candidates outside Uttaragrantha (not 421 known unreviewed), 110 in D 6. Compared D 6 tha 1b2–8a7 and T XXIV 207a7–209b3 directly, three nested list positions and complete first local group. Chinese bezoar cue retained as prose but not clear separate cue in D; rubbing implement differs in order/material. Resume D tha 8a7 and T 1451 209b4. Local executor unavailable, exact pinned sources acquired via GitHub connector; full generator/QC check and guide Swedish integration pending.
+
+## 2 January 2027 — Second Kṣudrakavastu local group: narrative and law
+
+[uddana-ksudrakavastu-second-group-20270102.json](uddana-ksudrakavastu-second-group-20270102.json): D 6 tha 8a7–31a4 and T 1451 209b4–217b19. Entire Chinese group read, Tibetan opening rules and selected narrative loci directly compared. Different mnemonic labels (eight prohibited/two permitted bowls versus Fire-born narrative) index shared prose, including the rule embedded at D 21b1–4 / T 213c21–27. Shared three aspirations at D 18b4–6 / T 213a10–14 counsel against conflating legal content and narrative dating. Full Tibetan narrative, Q and print control remain open; precise unread ranges and next marker in register. No new count or publication claim.

@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "scope": "Internal editorial critical reading of received draft and its frozen research register; not specialist review or new source collation. 39 families/314 directed relations unchanged.",
+  "scope": "Internal editorial critical reading of received draft and its frozen research register; not specialist review or new source collation. 39 families/314 family assignments (310 unique directed relation triples after deduplication).",
   "evidence_grades": [
     {
       "claim": "Finite instrumental use of craving and conceit",
@@ -75,6 +75,17 @@
         "https://suttacentral.net/sa497/lzh/taisho"
       ],
       "limits": "Pāli permits corrective regret; Chinese rightly reproached formula differs; CBETA versus Taishō variant at 129c25 concerns wrongly accused and should not be confused with 130a09–11. Self-reference not diagnostic of I-making."
+    },
+    {
+      "claim": "Self-and-Dhamma refuge is an instruction for practice, not appropriation of a self; distinct qualified quenching and broader liberation wording",
+      "status": "direct complete received-text comparison with named apparatus variants; contextual EBS evidence reused",
+      "sources": [
+        "https://suttacentral.net/sn22.43/pli/ms#1.2",
+        "https://suttacentral.net/sa36/lzh/taisho#t0008a23",
+        "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/variant/pli/ms/sutta/sn/sn22/sn22.43_variant-pli-ms.json",
+        "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T02/T02n0099.xml#L1402-L1425"
+      ],
+      "limits": "Two reciprocal resembling records, not full relation; SĀ 36 general attachment language differs from Pāli four identity formulas and adds sixteen monks' influx-free release. No claim about every calm state or manuscript priority."
     }
   ],
   "reader_improvements": [
@@ -198,5 +209,16 @@
       "Official Playwright headless-shell install attempted; CDN HTTP 403, installation failed"
     ],
     "status": "no current revision visual approval; prior draft screenshots independently reviewed per parallel register"
+  },
+  "self_refuge_followup": {
+    "dossier": "_maintainers/reviews/self-making-self-refuge-20270102.json",
+    "scope": "final additional discriminating test; prior AN 5.180 counterevidence preserved",
+    "publication": "pending exact revision review"
+  },
+  "inventory_reconciliation": {
+    "dossier": "_maintainers/reviews/self-making-final-inventory-reconciliation-20270102.json",
+    "family_assignments": 314,
+    "unique_directed_triples": 310,
+    "disposition": "Corrected reader counts and explicit SN12.15 cross-reference to already reviewed Channa witnesses. No change to source interpretation, earlier access limits, or publication status."
   }
 }

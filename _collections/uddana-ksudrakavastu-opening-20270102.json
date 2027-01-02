@@ -1,0 +1,162 @@
+{
+  "date": "2027-01-02",
+  "status": "open",
+  "scope": "First three summary levels in Mūlasarvāstivāda Kṣudrakavastu D 6 tha 1b2–1b4 and T 1451 T XXIV 207a7–20; complete first local group prose D tha 1b4–8a7 and T 1451 207a21–209b3; second local marker only D 8a7/T 209b4–5. Electronic edition comparison, no new print collation.",
+  "why": "EBS registers give formal locators but not full semantic cue/prose comparison. Executor/local EBS source cache became unavailable. Direct exact pinned GitHub source intervals retrieved via connector, not general search. No new whole-file SHA-256 verified.",
+  "sources": [
+    {
+      "edition": "Derge Toh 6, tha, Kṣudrakavastu",
+      "url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/010-tagged.txt#L1-L111",
+      "git_blob": "76dcdb302a5e205daa6f6958e4b67d0031710d33",
+      "range": "source lines 1–111, tha 1b–8a7"
+    },
+    {
+      "edition": "Chinese T 1451, Yijing, T XXIV",
+      "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T24/T24n1451.xml#L701-L1200",
+      "git_blob": "c4688ffb0b72190b31295305760380b864997d67",
+      "range": "T XXIV 207a7–209b4; only first local group compared, rest of retrieved segment not claimed reviewed"
+    }
+  ],
+  "earlier_registers": [
+    "uddana-derge-variants-20270102.json",
+    "uddana-vinaya-and-dirgha-20261229.json",
+    "uddana-remaining-recensions-20261229.json",
+    "uddana-uttaragrantha-matrka-third-complete-20270102.json"
+  ],
+  "formal_inventory": {
+    "groups": {
+      "T1": {
+        "formal": 122,
+        "pre_ending": 122
+      },
+      "T2": {
+        "formal": 21,
+        "pre_ending": 21
+      },
+      "T3": {
+        "formal": 69,
+        "pre_ending": 69
+      },
+      "T4": {
+        "formal": 34,
+        "pre_ending": 34
+      },
+      "T5": {
+        "formal": 65,
+        "pre_ending": 65
+      },
+      "T6": {
+        "formal": 113,
+        "pre_ending": 110
+      },
+      "T7": {
+        "formal": 96,
+        "pre_ending": 96
+      },
+      "T7a": {
+        "formal": 428,
+        "pre_ending": 427
+      }
+    },
+    "pre_ending_outside_T7_T7a": 421,
+    "meaning": "Counts of formal candidates only; 421 includes previously reviewed selected diagnostics, not 421 proven untouched lists. T6=110 pre-ending and three quoted colophon refs; T1451=111 marked paragraphs under a different detection rule. Counts have different denominators."
+  },
+  "list_comparison": [
+    {
+      "D": "tha 1b2, 10:4:15",
+      "C": "T XXIV 207a12–14",
+      "level": "outer",
+      "finding": "Both open with brick/rubbing, robes, elder and sinew themes. Later cues differ in wording and grouping; Chinese eight-branch scheme explicitly explained at 207a7–11, D first verse is a differently phrased general mnemonic, not automatically the same eight exact divisions. Compare later branch boundaries."
+    },
+    {
+      "D": "tha 1b3, 10:5:10",
+      "C": "T XXIV 207a15–17",
+      "level": "branch/condensed",
+      "finding": "Multiple clear common motifs: brick, nail cutting, bowl, mirror, water filter, beans/pellets, foot washing, garment knot. Cue segmentation and exact intermediate words (e.g. skyes, lam phran and Chinese 生支蹈衣) require subsequent prose comparison."
+    },
+    {
+      "D": "tha 1b3–4, 10:5:134",
+      "C": "T XXIV 207a18–20",
+      "level": "local",
+      "finding": "Related local lists: brick/rubbing, white earth, fragrance, pillar, threads, ornaments and seal. Chinese expressly has 牛黃 (bovine bezoar) and benefit to eyes; D does not clearly index bezoar independently, but explicitly includes gi'u wang in prose 3b5–4a6. Chinese stone/pumice occurs immediately after brick rule; D shell (nya phyis) occurs after white earth and bezoar in prose. Neither precise lexical identity nor identical subcase order should be assumed."
+    }
+  ],
+  "prose_comparison": [
+    {
+      "D": "1b4–3a4",
+      "C": "207a21–207c6",
+      "topic": "Brick bathing",
+      "relation": "Shared six monks in Licchavi garden near Vaiśālī, musical sound of rubbing, criticism, prohibition and subsequent permission to rub feet because of cracking/dirt. Chinese pumice follow-on 207c5–6; D shell follow-on later 4a6–7."
+    },
+    {
+      "D": "3a4–3b4",
+      "C": "207c7–23",
+      "topic": "White-earth mark",
+      "relation": "Shared imitation of brahmin marks for alms, mistaken identity, ban and medical exception. C explicitly white earth or ash; D white earth."
+    },
+    {
+      "D": "3b4–4a6",
+      "C": "207c24–208a11",
+      "topic": "Bovine bezoar",
+      "relation": "Both mimic forehead mark to obtain food, prohibition and physician-directed exception for wound. C list explicitly includes cue; D prose gi'u wang unmistakable despite absence of separate unequivocal mnemonic cue."
+    },
+    {
+      "D": "4a6–7",
+      "C": "207c5–6",
+      "topic": "Shell / pumice",
+      "relation": "Related secondary rubbing prohibition, differing material translation and local order; do not identify shell and floating stone without Indic evidence."
+    },
+    {
+      "D": "4a7–5b3",
+      "C": "208a12–208b19",
+      "topic": "Scent and donors",
+      "relation": "Both prohibit ornament, make illness/physician exception, restrict teaching/lay visits while scented until recovery and washing, accept donor gift without contempt, redirect use from stūpa to dwelling, avoid misleading placement. Both mention benefit to eyes as a received historical claim, not modern medical advice."
+    },
+    {
+      "D": "5b3–6a3",
+      "C": "208b20–208c6",
+      "topic": "Striking pillars",
+      "relation": "Shared episode of Bodhi prince’s building, Upananda's striking, criticism and progressive prohibition expanded to other means/objects. Distinct rhetorical details and residence/building names."
+    },
+    {
+      "D": "6a3–6b2",
+      "C": "208c7–14",
+      "topic": "Brahmin thread",
+      "relation": "Same sequence of imitation for alms and prohibition."
+    },
+    {
+      "D": "6b2–7b2",
+      "C": "208c15–209a8",
+      "topic": "Five-colour thread",
+      "relation": "Both distinguish ostentation from physician-directed use, constrain position and disposal after recovery; details and period cultural medical beliefs not modern guidance."
+    },
+    {
+      "D": "7b2–6",
+      "C": "209a9–16",
+      "topic": "Ornaments",
+      "relation": "Shared bracelets/anklets, rebuke and prohibition."
+    },
+    {
+      "D": "7b6–8a7",
+      "C": "209a17–209b3",
+      "topic": "Ring and seal",
+      "relation": "Theft prompts permission for seals; ornate ring seals prohibited; both list five allowed materials and distinguish communal wheel/flanking deer with donor name from personal skeleton/skull. Chinese expressly gives purpose of arousing disenchantment at end; D at this locus simply prescribes images."
+    }
+  ],
+  "counterevidence": [
+    "An explicitly indexed cue in one witness may survive only in prose in the other, so missing cue is not missing content.",
+    "A local order difference may reflect grouping or translation, not necessarily different original texts.",
+    "The colophon reports repairs; Chinese introduction reports 89 main summaries. Distinguish translator/editorial description, physical edition, received text and earlier Indic structure."
+  ],
+  "next": {
+    "D": "tha 8a7 onward, source line 110 onward",
+    "C": "T XXIV 209b4 onward",
+    "marker_scope": "remaining 107 pre-ending D6 formal candidates outside the first three reviewed list positions; C corresponding marker count 108, not necessarily one-to-one"
+  },
+  "summary_sv": "D 6 och T 1451 har besläktade minneslistor på tre nivåer. Den kinesiska minnesversen nämner uttryckligen oxgallsten, medan den tibetanska listan inte tydligt anger ett separat minnesord för detta trots att prosan i båda behandlar ämnet. Ett sekundärt gnidningsredskap (skal i tibetanskan, pimpsten i kinesiskan) står på olika plats i prosan; det kan återspegla gruppering eller översättning. Det visar att minnesordens antal, ordning och ordalydelse inte i sig är tillräckliga för att rekonstruera textinnehållet. Den första lokala gruppen i båda elektroniska editionerna har granskats. Tryckkontroll och övriga grupper återstår.",
+  "limits": [
+    "No new print or manuscript image access in this sub-round; electronic direct-source comparison only.",
+    "Only first local prose group completed. No full coverage of higher-level summary expansions, other recensions, D7 unanswered prose cases or all 948 markers.",
+    "EBS local generator and full bilingual locale integration unavailable during executor outage. Swedish new synthesis in register; guides remain incremental English translation backlog."
+  ]
+}
