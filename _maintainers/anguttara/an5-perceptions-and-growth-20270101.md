@@ -41,3 +41,6 @@ Nine variant-reference strings in eight texts hash-checked and inspected: AN 5.6
 - [t67](https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ma-ot/t67.html) — SHA-256 `0343b725fb1f345ea168d57b72851f4b3a5aade2cf9c675f90216e4738e4f0a4`.
 - [sf279](https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf279.html) — SHA-256 `c80872bc87f9ade3205cf764d67d077bd17547e5f5998423c2177f9e124b969b`.
 - [ea45.4](https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/lzh/sutta/ea/ea45/ea45.4.html) — SHA-256 `6b2c536a040e6d9eccfc28de34d7ceb8c8d0b41059f28e2631dbe12ac5c85989`.
+
+## Evidence-grade correction (2027-01-02)
+The earlier statement that SF279 B.1 preserves impermanence and relinquishment is superseded: both key terms are editorially supplied in the electronic transcription. IV412 10V1 preserves the partly damaged contemplation verb and abbreviation only. The existing EBS printed SHT42 dossier now supplies the original-edition scope, not an intact list or independent full witness. See [an5-sanghabhedavastu-dreams-and-sht42-reconciliation-20270102.md](an5-sanghabhedavastu-dreams-and-sht42-reconciliation-20270102.md). The Pāli/Chinese comparison is unchanged.
