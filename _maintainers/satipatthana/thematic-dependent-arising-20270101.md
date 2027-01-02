@@ -163,3 +163,7 @@ SN22.89:11–12/SĀ103 T II30b27–c04 explicitly continuing observation of five
 
 ### #90 cross-study checkpoint 37
 IP-128: the 30 SHT-sutta5 catalogue constituents and five SF289 printed pages still unread have explicit unavailable-in-current-environment statuses after the individual access audit; not negative evidence. No new satipaṭṭhāna relationship or reinterpretation of existing primary-text results.
+
+
+### #90 cross-study checkpoint 38 — consolidated assessment
+Conditional contemplation is a major function of the four establishments, not an exclusive definition as twelve-link contemplation. The aggregate and sensory domains provide directly overlapping objects/functions in selected texts; MN149/SĀ305 differs in full understanding object; SN22.89/SĀ103 differentiates remaining conceit and attainment. MN118/SĀ810 and SN47.42/SĀ609 preserve distinct objects and conditions. Parent summary and Research Findings CP-06/CO-01 now reflect qualified adjudication; #82 retains its source ownership and unresolved access gaps. IP-130–132.
