@@ -13,17 +13,17 @@
     "resembling": 169
   },
   "status_counts": {
-    "open": 366,
+    "exact-connected-passages-reviewed": 318,
+    "contrasting-connected-passage-reviewed": 11,
     "full-received-bodies-reviewed": 94,
     "related-full-bodies-reviewed": 51,
-    "exact-connected-passages-reviewed": 262,
-    "abbreviated-connected-context-reviewed": 290,
+    "abbreviated-connected-context-reviewed": 317,
     "locator-mismatch-reviewed": 12,
+    "open": 280,
     "reused-complete-ebs-review": 22,
-    "contrasting-connected-passage-reviewed": 9,
     "related-embedded-narrative-reviewed": 19,
     "edition-range-reviewed": 16,
-    "fragment-body-reviewed": 8,
+    "fragment-body-reviewed": 9,
     "related-verse-block-reviewed": 5
   },
   "seed_ids": [
@@ -3255,6 +3255,127 @@
       "sht1": "Fukita 2003 critical printed edition pp.146–151, 173, 177–180: SHT399, SHT685, SHT2033 and Hoernle 149/Add.62 targeted passages checked in printed transcription, no photo reading. SHT768 V (side116), SHT603/593 and SHT604 identified as misattributed at p.180. SHT399 is also a base component; SHT652 and g3 in recension II. Remaining components open; catalogue enumeration is not independent witness count. Pass 35: Fukita list pp.172–181 consulted; SHT VIII p.169 reidentifies IV165.41 (A=V, B=R) at MAV6c.1–7d.1; VIII p.209 corrects VI1592 (Sg133), MAV11.25–30, recto Sanskrit, reverse Uyghur Brāhmī date formulae; not a second Uyghur canonical witness. SHT IX p.393 joins SHT399.3 with MAV Hs21/22 (6b.1–10); other fragments with number 399 belong to MPS. Full remaining catalogue components not yet directly compared. Pass 36: SHT IV p.207 (165.41 Aa–c/Ba–c) and VI p.204 (1592 V1–5, Sg133) original printed editions directly checked against VIII pp.169/209 and Fukita SF36 sc114–123 and sc324–329. The former retains only a handful of letters and the editor's corrected saptāhajātasya and paśyati divā, infancy narrative; the latter retains fragments including vaiśravaṇam, tathāgato vyupaśa-, pañca, kāmabh- and vihā-, associated with the pure-abode verses. Neither gives direct lay advice. V in the edition is Sanskrit, R is the other-language side; no reading of missing portions as preserved. Other catalogue components remain open.",
       "supplementary": "Mūlasarvāstivāda Saṅghabhedavastu SC165–166 merchant gift + refuge (including prospective Sangha) and verses on giving, prosperity and effort with noble wisdom/insight leading to ending suffering. Pāli Kd1:4.2–5 merchants Tapussa and Bhallika take two refuges, gift for long-term welfare; no equivalent extended verse in that Pāli episode. Related Vinaya narrative of mixed development, not independent early proof or a quantitative tally. SC175–179 corrects linked SC155–157.",
       "limits": "Three whole-ID groups remain open; T1536.9 remains unreviewed and later Abhidharma not an independent doctrinal basis. Three Śarīrārthagāthā verses are later verse carriers, not early source claims; Jātaka poem only. No new complete discourse totals (selected connected contexts counted); no photographic collation."
+    },
+    "thirty_seventh_pass_fragment_editions": {
+      "date": "2027-01-02",
+      "scope": "86 connected relations, Pāli formulae and cross-language verse witnesses; direct printed SHT Sūtra 5 partial control.",
+      "corpus": {
+        "archive": "primary-corpus-v1-fbeb9dd2b41e8c5fa748",
+        "pali_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+        "corpus_sha256": "582c49ef7398895282cc4578a9503bd76e3bd97bdd407822bc9d5e4505414039",
+        "witnesses_sha256": "a75dbd2a292487caf5b1097693c7fd18391042214fbc8e82c600add704f28119",
+        "verified": "Both SQLite checksums matched manifest; direct original segments, Vinaya and surrounding contexts consulted."
+      },
+      "sc_data_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "primary_source_checksums": [
+        {
+          "id": "uv-kg27",
+          "sha256": "76b619b9fe43a1f0e3575a18fee29bf627452b1b14735a8099f3898af24995c2",
+          "path": "html_text/xct/sutta/uv-kg/uv-kg27.html",
+          "method": "EBS registered checksum matched"
+        },
+        {
+          "id": "uv27",
+          "sha256": "039b4ae294f1757b1c7ab7823731087b6170ad3eaef5585cd785489534f436a0",
+          "path": "html_text/san/sutta/uv/uv27.html",
+          "method": "EBS registered checksum matched"
+        },
+        {
+          "id": "t212.28",
+          "sha256": "d4bf4ea543e6f442ccc1ecc6024c0278f9ee1e847bb41fc7ffa4a892ec513130",
+          "path": "html_text/lzh/sutta/lzh-dhp/t212/t212.28.html",
+          "method": "EBS registered checksum matched"
+        },
+        {
+          "id": "t213.27",
+          "sha256": "c5e010679748040b0946a1c66b179b37126949d25dd6966bcaa0085c3fdccc22",
+          "path": "html_text/lzh/sutta/lzh-dhp/t213/t213.27.html",
+          "method": "EBS registered checksum matched"
+        },
+        {
+          "id": "san-mu-kd17",
+          "sha256": "ce351fe0d2e79af55683b9d152f657573a3750b48df9b65a45253ef9e5b94ee6",
+          "path": "html_text/san/vinaya/san-mu-kd/san-mu-kd17.html",
+          "method": "EBS registered checksum matched"
+        },
+        {
+          "id": "sf245",
+          "sha256": "55fb27d436dafa0b30873cd5adcf94c192a95d67536e5cbc5d14c2ece6b53589",
+          "path": "html_text/san/sutta/sf/sf245.html",
+          "method": "EBS registered checksum matched"
+        },
+        {
+          "id": "uvs27",
+          "sha256": "7bdcffb2bbcc9eecb62967448c97af4ae0723c79c21798c00dd4cebb1952129d",
+          "path": "html_text/san/sutta/uvs/uvs27.html",
+          "method": "additional pinned retrieval, not in prior EBS checksum register"
+        }
+      ],
+      "sht_catalogue_reuse": {
+        "path": "study/dhammavicaya/remaining-sht-scope.json",
+        "blob_sha": "be16321d9f9c5abe43857bafb8201b49cfa7d72b",
+        "scope": "34 MPS catalogue entries with prior edition-locus checks, not 34 independent texts or full original reviews; reuse for scope only."
+      },
+      "sht_printed_pages": [
+        {
+          "id": "402",
+          "volume": 1,
+          "scan": 268,
+          "url": "https://content.staatsbibliothek-berlin.de/dc/1879627078-0268/full/full/0/default.jpg",
+          "page": 182,
+          "sha256": "3c93ab336e9666c3428a491a87ac709869360ef0b33cba525cd59f28788175b"
+        },
+        {
+          "id": "425",
+          "volume": 1,
+          "scan": 277,
+          "url": "https://content.staatsbibliothek-berlin.de/dc/1879627078-0277/full/full/0/default.jpg",
+          "page": 191,
+          "sha256": "9b69c2ca0b5d740aa55d7b5a5950b0aa3a0e51df398c9ebb18d8606388b5fcc6"
+        },
+        {
+          "id": "425",
+          "volume": 1,
+          "scan": 278,
+          "url": "https://content.staatsbibliothek-berlin.de/dc/1879627078-0278/full/full/0/default.jpg",
+          "page": 192,
+          "sha256": "fabb5612fab77bb97bf99adbdd2acf71f21b2d1997f7947472ca731988d01db3"
+        },
+        {
+          "id": "498",
+          "volume": 1,
+          "scan": 304,
+          "url": "https://content.staatsbibliothek-berlin.de/dc/1879627078-0304/full/full/0/default.jpg",
+          "page": 218,
+          "sha256": "80c8a579be4f70c467234cb6fe4a26c1b0721ed88b11f5982e838157d6c5086e"
+        },
+        {
+          "id": "587",
+          "volume": 1,
+          "scan": 346,
+          "url": "https://content.staatsbibliothek-berlin.de/dc/1879627078-0346/full/full/0/default.jpg",
+          "page": 260,
+          "sha256": "805314a32006806cec76f01b6385b93aacba89f447285a5f775e0d04c12d6a77"
+        },
+        {
+          "id": "587",
+          "volume": 1,
+          "scan": 347,
+          "url": "https://content.staatsbibliothek-berlin.de/dc/1879627078-0347/full/full/0/default.jpg",
+          "page": 261,
+          "sha256": "ac69adc1d5c1f17ff8296d96a03dc288ef53178246a55459682641f5ad7019a8"
+        },
+        {
+          "id": "618",
+          "volume": 1,
+          "scan": 360,
+          "url": "https://content.staatsbibliothek-berlin.de/dc/1879627078-0360/full/full/0/default.jpg",
+          "page": 274,
+          "sha256": "263b9ad1b6a8ce2a86f31e97769358617abcbc99c0f8c39af0765c9e0e93a3f4"
+        }
+      ],
+      "sht5": "Directly read SHT I425 pp.191–192, V1–6/R1–6 (§12.1–13.4), Āmrapālī meal, donor blessing/verse fragments and departure; SHT I587 pp.260–261, V1–5/R1–5 (§26.5–16), Pāpā Mallans receive teaching, Cunda invites and serves; compare DN16:2.19 and 4.14–19. SHT I588 p.261 §34.130–144, Mahāsudarśana's spouse and renunciation of attachment (compare DN17 ending). These catalogue transcriptions were not available to the original MPS edition; fragmentary material must not be reconstructed from Pāli. Only partial pages for I402 (p.182, metadata; following scan unavailable), I498 (p.218 Subhadra §§40.18–33), I618 (p.274, Ānanda, illness and impermanence §14.16–24; second page unavailable). SF245 Wal26.15 and 26.30 additionally reviewed. Several requested scans timed out; whole SHT-sutta5 entry remains open. SHT V1271 request was incorrectly addressed to volume VI; no result counted. No manuscript photographic collation.",
+      "limits": "86 dispositions are bounded relations, not newly read complete discourse bodies. Eight residual anchored relations (five later Abhidharma-carrier entries and three Tibetan fragment/citation locators) remain open; the Gāndhārī article/plate and other whole-ID leads still open. Uvs27.30 Naka386 has lacunae; no restoration. No expert validation or comprehensive closure."
     }
   },
   "relations": [
@@ -3315,7 +3436,8 @@
           "an10.176#5.1"
         ]
       ],
-      "status": "open"
+      "status": "contrasting-connected-passage-reviewed",
+      "note": "AN10.176:5.1–3 gives impurity (asoceyya), MN41:11.1 gives good and even conduct; both use 3 bodily/4 verbal/3 mental structure. Positive equivalent occurs AN10.176:24.1–3, not the linked negative anchor."
     },
     {
       "type": "full",
@@ -3334,7 +3456,8 @@
           "an10.176#5.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "AN10.176:5.1–3 and MN41:7.1: three bodily, four verbal, three mental modes of impurity or misconduct; wording differs (asoceyya vs adhammacariyāvisamacariyā)."
     },
     {
       "type": "full",
@@ -3373,7 +3496,8 @@
           "an10.69#1.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "AN10.69:1.2–3 and DN2:52.1–3 share the list of unsuitable talk; AN narrative concerns monks, DN describes renunciant virtue to the king. Not a universal lay prohibition."
     },
     {
       "type": "full",
@@ -3512,7 +3636,8 @@
           "an10.99#19.1-#30.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "AN10.99:19–30 and DN2:63–81 connected renunciant gradual training, from contentment/sense restraint and clear comprehension to overcoming hindrances and jhāna, with order/detail/abbreviation variation. Lay audience does not establish lay observance."
     },
     {
       "type": "full",
@@ -3791,7 +3916,8 @@
           "an10.99#8.1-#18.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "AN10.99:8–18 and DN2:39–45 share the Buddha appearance, teaching, faith, going forth and monastic moral training sequence; scope/abbreviation differs."
     },
     {
       "type": "full",
@@ -3810,7 +3936,8 @@
           "an11.10#6.1-#8.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "AN11.10:6–8 and DN3:1.28.2–8 reproduce Brahmā Sanaṅkumāra's verse: khattiya highest among those valuing lineage; knowledge and conduct highest among gods and humans."
     },
     {
       "type": "full",
@@ -3829,7 +3956,8 @@
           "an11.10#6.1-#8.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "AN11.10:6–8 and MN53:25.3–7 preserve the same Sanaṅkumāra verse. MN53 addresses Mahānāma; verse concludes a training account, not a hereditary superiority claim."
     },
     {
       "type": "full",
@@ -4008,7 +4136,8 @@
           "an11.16#4.1-#9.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "AN11.16:4–9 and AN9.36:2–9 agree on liberation or non-returning from attained jhāna reflected upon; AN11.16 addresses Dasama and emphasizes conditioned/impermanent/cessation-bound attainment; AN9.36 addresses monks and details aggregates, turning to deathless. Not identical enumerations."
     },
     {
       "type": "full",
@@ -4027,7 +4156,8 @@
           "an11.16#4.1-#9.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "AN11.16:4–9 and MN52:4–14 are received versions of Ānanda's explanation to Dasama of four jhānas, four immeasurables and three immaterial attainments as approaches to liberation; abbreviated in different places, both explicitly describe a bhikkhu's practice."
     },
     {
       "type": "full",
@@ -4046,7 +4176,8 @@
           "an11.16#4.1-#9.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "AN11.16:4–9 and MN64:9–15 share attainment followed by insight, destruction of taints or non-returning. MN64 details aggregates and deathless orientation and its seven attainments, AN11.16 adds brahmavihāras. Distinguish lay listener from subject of example."
     },
     {
       "type": "full",
@@ -4404,7 +4535,8 @@
           "an2.36#2.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "AN2.36:2.1ff and DN2:42.1 share Pātimokkha restraint, good conduct and resort, seeing danger in minute faults and undertaking training rules: explicitly monastic."
     },
     {
       "type": "full",
@@ -4423,7 +4555,8 @@
           "an3.156-162#2.1-#4.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "Grouped locator AN3.156–162 resolved to AN3.156:2–4 (remaining group abbreviated); same self-mortification catalogue as MN51:8, framed as burning practice vs self-tormentor; not a recommendation."
     },
     {
       "type": "full",
@@ -4722,7 +4855,8 @@
           "an3.28#1.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "AN3.28:1.4–6 and MN41:9.1–2 share knowingly false testimony for self, another or material gain. AN continues with truthful and pleasant speakers; MN lists four wrong verbal acts."
     },
     {
       "type": "full",
@@ -4921,7 +5055,8 @@
           "an3.65#4.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "AN3.65:4 and AN4.193:3 share caution against accepting hearsay, tradition, textual collection, reasoning etc alone and test what one personally knows to be unskilful/harmful; respective lay interlocutors are Kālāmas and Bhaddiya."
     },
     {
       "type": "full",
@@ -5940,7 +6075,8 @@
           "an4.200#9.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "AN4.200:9 and MN44:7 share four modes of identifying each aggregate with self; AN terms this usseneti, MN44 explains sakkāyadiṭṭhi to Visākha."
     },
     {
       "type": "full",
@@ -6799,7 +6935,8 @@
           "an5.192#3.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "AN5.192:3 and DN13:13 share the ancient Vedic seers' list and inherited mantra formula; applications differ (five kinds of brahmin vs lack of direct knowledge of Brahmā)."
     },
     {
       "type": "full",
@@ -6818,7 +6955,8 @@
           "an5.192#3.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "AN5.192:3 and DN13:20 preserve the same roster of seers/inherited mantra formula; DN13 uses absence of direct vision of Brahmā, AN5.192 a brahmin classification."
     },
     {
       "type": "full",
@@ -6837,7 +6975,8 @@
           "an5.192#3.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "AN5.192:3 and DN3:2.8 preserve list of ancient seers/mantra transmission; DN3 distinguishes learning from actual attainment, AN5.192 describes brahmin categories."
     },
     {
       "type": "full",
@@ -7794,7 +7933,8 @@
           "an9.36#2.1-#9.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "AN9.36:2–9 and MN52:4–14: meditative attainments as conditioned basis for insight and liberation or non-return. AN9.36 applies detailed aggregate analysis and turning to deathless; MN52 includes four brahmavihāras and is addressed to Dasama, with bhikkhu as exemplar."
     },
     {
       "type": "full",
@@ -8250,7 +8390,8 @@
           "dn1#1.17.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN1:1.17 and DN2:52 preserve the same unsuitable conversation catalogue in renunciant moral discipline."
     },
     {
       "type": "full",
@@ -8809,7 +8950,8 @@
           "dn10#2.23.1-#2.24.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN10:2.23–24 and MN77:30 share the mind-made body formula (form, mind-made and complete faculties) and extraction similes; not a specific lay practice recommendation."
     },
     {
       "type": "full",
@@ -9948,7 +10090,8 @@
           "dn13#13.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN13:13 and 20 repeat the ancient seers and lack of direct vision of Brahmā within one discourse, not independent witnesses."
     },
     {
       "type": "full",
@@ -9967,7 +10110,8 @@
           "dn13#13.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN13:13 and DN3:2.8 share ancient seers and mantra formula; knowing recitation does not establish actual vision/attainment."
     },
     {
       "type": "full",
@@ -9986,7 +10130,8 @@
           "dn13#13.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN13:13 and MN95:13.9–13 (linked lead-in 12.7) enumerate same seers; DN asks about Brahmā, MN about claiming exclusive truth."
     },
     {
       "type": "full",
@@ -10005,7 +10150,8 @@
           "dn13#13.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN13:13 and Kd6:35.2.2–3 (lead-in 35.1.1) share list of seers and mantra formula; Kd6 uses it in Keṇiya's beverage episode, not epistemic proof."
     },
     {
       "type": "full",
@@ -10024,7 +10170,8 @@
           "dn13#20.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN13:20 and DN3:2.8 share seer list and inherited mantra formula, differently applied."
     },
     {
       "type": "full",
@@ -10043,7 +10190,8 @@
           "dn13#20.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN13:20 and MN95:13.14–24 (lead-in 12.7) compare inherited claims and lack of direct vision; Brahmā vs exclusive truth."
     },
     {
       "type": "full",
@@ -10062,7 +10210,8 @@
           "dn13#20.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN13:20 and Kd6:35.2.2–3 (lead-in 35.1.1) same ten seer names and mantra transmission; unlike DN13 this Vinaya account concerns permissible drinks."
     },
     {
       "type": "full",
@@ -13160,7 +13309,8 @@
           "dn17#2.17.5"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN17:2.17.5–8 and Jātaka 95 preserve verse of impermanence of formations and happiness of stilling; poem only, not later prose commentary."
     },
     {
       "type": "full",
@@ -13179,7 +13329,8 @@
           "dn17#2.17.5"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN17:2.17.5–8 and SN1.11:5.1ff share impermanence/stilling verse in different narrative settings."
     },
     {
       "type": "full",
@@ -13198,7 +13349,8 @@
           "dn17#2.17.5"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN17:2.17.5–8 and SN15.20:8.1ff share impermanence/stilling verse, different context."
     },
     {
       "type": "full",
@@ -13217,7 +13369,8 @@
           "dn17#2.17.5"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN17:2.17.5–8 and SN6.15:6.1ff same impermanence verse, latter spoken by Sakka after parinibbāna."
     },
     {
       "type": "full",
@@ -13236,7 +13389,8 @@
           "dn17#2.17.5"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN17:2.17.5–8 and Thag20.1:20.1–4 (vns1168 alias) same verse; rechecked in EBS corpus."
     },
     {
       "type": "full",
@@ -13255,7 +13409,8 @@
           "dn17#2.5.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN17:2.5.1 and SN22.96:3.1ff share Mahāsudassana royal cities/palaces list, latter underscores impermanence of acquired existence."
     },
     {
       "type": "full",
@@ -13354,7 +13509,8 @@
           "dn2#16.1-#18.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN2:16–18 and Snp3.6:2–5 overlap six-teacher narrative and unanswered question motif, different questioners Ajātasattu and Sabhiya; not equivalent doctrinal responses."
     },
     {
       "type": "full",
@@ -13373,7 +13529,8 @@
           "dn2#26.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN2:26.1 and MN76:16.1ff share seven eternal bodies teaching attributed to Pakudha in DN2, here criticised as unfit for holy life."
     },
     {
       "type": "full",
@@ -13392,7 +13549,8 @@
           "dn2#26.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN2:26.1 and SN24.8:1.3ff (lead-in 1.1) share seven eternally fixed bodies as a wrong view to investigate, not Buddha's own teaching."
     },
     {
       "type": "full",
@@ -13411,7 +13569,8 @@
           "dn2#39.5-#45.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "DN2:39–45 and MN101:30–32 share Tathāgata's appearance, teaching and going forth/monastic moral training sequence; varying degree of abbreviation and scope. No implication of monastic rules for all laity."
     },
     {
       "type": "full",
@@ -13430,7 +13589,8 @@
           "dn2#39.5-#45.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "DN2:39–45 and MN27:11–13 share Tathāgata's appearance, teaching and going forth/monastic moral training sequence; varying degree of abbreviation and scope. No implication of monastic rules for all laity."
     },
     {
       "type": "full",
@@ -13449,7 +13609,8 @@
           "dn2#39.5-#45.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "DN2:39–45 and MN38:31–33 share Tathāgata's appearance, teaching and going forth/monastic moral training sequence; varying degree of abbreviation and scope. No implication of monastic rules for all laity."
     },
     {
       "type": "full",
@@ -13468,7 +13629,8 @@
           "dn2#39.5-#45.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "DN2:39–45 and MN76:35–42 share Tathāgata's appearance, teaching and going forth/monastic moral training sequence; varying degree of abbreviation and scope. No implication of monastic rules for all laity."
     },
     {
       "type": "full",
@@ -13487,7 +13649,8 @@
           "dn2#39.5-#45.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "DN2:39–45 and MN94:13–16 share Tathāgata's appearance, teaching and going forth/monastic moral training sequence; varying degree of abbreviation and scope. No implication of monastic rules for all laity."
     },
     {
       "type": "full",
@@ -13506,7 +13669,8 @@
           "dn2#42.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN2:42.1 and MN6:2.1 share Pātimokkha restraint, conduct/resort, danger in minute offences and training rules; explicitly monastic."
     },
     {
       "type": "full",
@@ -13525,7 +13689,8 @@
           "dn2#42.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN2:42.1 and SN47.46:2.4 (lead-in 2.1) same monastic restraint formula; SN makes this foundation of satipaṭṭhāna."
     },
     {
       "type": "full",
@@ -13544,7 +13709,8 @@
           "dn2#52.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN2:52 and MN76:4.1ff same unsuitable speech catalogue, MN narrative describes wanderers; do not make a blanket lay rule."
     },
     {
       "type": "full",
@@ -13563,7 +13729,8 @@
           "dn2#52.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN2:52 and Pācittiya 85:1.1ff share unsuitable conversation list; Vinaya origin account concerns monks entering village at wrong time."
     },
     {
       "type": "full",
@@ -13582,7 +13749,8 @@
           "dn2#52.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN2:52 and Kd5:6.3.1ff share unsuitable talk list; Vinaya narrative of noisy monks and wooden footwear."
     },
     {
       "type": "full",
@@ -13601,7 +13769,8 @@
           "dn2#52.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN2:52 and SN56.10:1.1ff both prohibit unsuitable talk among monks; SN directs conversation instead to four noble truths."
     },
     {
       "type": "full",
@@ -13620,7 +13789,8 @@
           "dn2#63.1-#81.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "DN2:63–81 and MN101:34–41 overlap selected gradual training stages (sense restraint, clear comprehension, seclusion, hindrance removal and/or jhāna); sequence, extent, abbreviation vary; linked passage not a complete discourse parallel."
     },
     {
       "type": "full",
@@ -13639,7 +13809,8 @@
           "dn2#63.1-#81.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "DN2:63–81 and MN27:14–22 overlap selected gradual training stages (sense restraint, clear comprehension, seclusion, hindrance removal and/or jhāna); sequence, extent, abbreviation vary; linked passage not a complete discourse parallel."
     },
     {
       "type": "full",
@@ -13658,7 +13829,8 @@
           "dn2#63.1-#81.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "DN2:63–81 and MN38:34–39 overlap selected gradual training stages (sense restraint, clear comprehension, seclusion, hindrance removal and/or jhāna); sequence, extent, abbreviation vary; linked passage not a complete discourse parallel."
     },
     {
       "type": "full",
@@ -13677,7 +13849,8 @@
           "dn2#63.1-#81.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "DN2:63–81 and MN76:35–46 overlap selected gradual training stages (sense restraint, clear comprehension, seclusion, hindrance removal and/or jhāna); sequence, extent, abbreviation vary; linked passage not a complete discourse parallel."
     },
     {
       "type": "full",
@@ -13696,7 +13869,8 @@
           "dn2#63.1-#81.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "DN2:63–81 and MN94:17–22 overlap selected gradual training stages (sense restraint, clear comprehension, seclusion, hindrance removal and/or jhāna); sequence, extent, abbreviation vary; linked passage not a complete discourse parallel."
     },
     {
       "type": "full",
@@ -14175,7 +14349,8 @@
           "dn2#67.1-#74.4"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "DN2:67–74 and MN39:12–14 share seclusion and hindrance abandonment and relief similes, with distinct framing and compression."
     },
     {
       "type": "full",
@@ -14194,7 +14369,8 @@
           "dn2#93.1-#97.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "DN2:93–97 and MN101:42–44 share the three higher knowledges after collected mind (past lives, death/rebirth, taint destruction); abbreviation and narrative frame differ; practice description refers to bhikkhus."
     },
     {
       "type": "full",
@@ -14213,7 +14389,8 @@
           "dn2#93.1-#97.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "DN2:93–97 and MN27:23–25 share the three higher knowledges after collected mind (past lives, death/rebirth, taint destruction); abbreviation and narrative frame differ; practice description refers to bhikkhus."
     },
     {
       "type": "full",
@@ -14232,7 +14409,8 @@
           "dn2#93.1-#97.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "DN2:93–97 and MN76:47–49 share the three higher knowledges after collected mind (past lives, death/rebirth, taint destruction); abbreviation and narrative frame differ; practice description refers to bhikkhus."
     },
     {
       "type": "full",
@@ -14251,7 +14429,8 @@
           "dn2#93.1-#97.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "DN2:93–97 and MN94:26–28 share the three higher knowledges after collected mind (past lives, death/rebirth, taint destruction); abbreviation and narrative frame differ; practice description refers to bhikkhus."
     },
     {
       "type": "full",
@@ -14290,7 +14469,8 @@
           "dn2"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "DN2 and Sanskrit Saṅghabhedavastu SC866–916 overlap royal visit, six rival teachers, occupational rewards, former servant/householder receiving respect on going forth, monastic virtue. Sanskrit reassigns several rival doctrines (Pūraṇa teaches no gift/no fruit SC879–882) and does not reach rest of gradual path within linked interval. Later portions not claimed here."
     },
     {
       "type": "full",
@@ -14349,7 +14529,8 @@
           "dn21#1.13.5"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN21:1.13.5–8 and Snp3.6:10.1–4 (vns518 alias) share invitation to ask any question with different addressee Vāsava versus Sabhiya."
     },
     {
       "type": "full",
@@ -14448,7 +14629,8 @@
           "dn25#8.4"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN25:8.4ff and MN51:8 share ascetic self-mortification catalogue, not endorsement."
     },
     {
       "type": "full",
@@ -14467,7 +14649,8 @@
           "dn27#32.2-#32.8"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN27:32.2–8 and DN3:1.28.2–8 preserve same Sanaṅkumāra verse, lineage contrasted with knowledge and conduct."
     },
     {
       "type": "full",
@@ -14486,7 +14669,8 @@
           "dn27#32.2-#32.8"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN27:32.2–8 and MN53:25.3–7 preserve same Sanaṅkumāra verse; separate settings and interlocutors."
     },
     {
       "type": "full",
@@ -14505,7 +14689,8 @@
           "dn3#1.28.2-#1.28.8"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN3:1.28.2–8 and MN53:25.3–7 same Sanaṅkumāra verse, latter spoken in instruction to Mahānāma."
     },
     {
       "type": "full",
@@ -14964,7 +15149,8 @@
           "dn3#2.8.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN3:2.8 and MN95:13.9–24 (lead-in 12.7) same seer roster and inherited mantras; learning or tradition not equivalent to direct knowledge."
     },
     {
       "type": "full",
@@ -14983,7 +15169,8 @@
           "dn3#2.8.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN3:2.8 and Kd6:35.2.2–3 (lead-in 35.1.1) same ancient seer list and mantra formula; latter concerns Keṇiya's drinks, not evidence that seers attained liberation."
     },
     {
       "type": "full",
@@ -15602,7 +15789,8 @@
           "dn4#6.1-#6.35"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN4:6.1–35 and DN5:7.1–35 share Buddha qualities praised by Soṇadaṇḍa and Kūṭadanta, including social standing and virtues; not independent testimony of historical particulars."
     },
     {
       "type": "full",
@@ -16541,7 +16729,8 @@
           "dn8#14.1-#14.10"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "DN8:14.3–13 and MN51:8 share ascetic practice catalogue, with repeated labels in DN8; description not recommendation."
     },
     {
       "type": "full",
@@ -17260,7 +17449,8 @@
           "mn101#36.1-#44.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "MN101:36–44 and MN51:18–26 share monastic clear comprehension, secluded practice, hindrance removal and jhāna; longer compared ranges continue through higher knowledges, but MN38:37–39 does not cover those. Contexts and extent differ."
     },
     {
       "type": "full",
@@ -17339,7 +17529,8 @@
           "mn109#10.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "MN109:10 and MN44:7 share formula for identity views regarding five aggregates; monk's question vs Visākha's inquiry."
     },
     {
       "type": "full",
@@ -17438,7 +17629,8 @@
           "mn114#6.8"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "MN114:6.8ff and MN41:9 share wrong verbal behaviour and false-testimony formula, difference of evaluation frame."
     },
     {
       "type": "full",
@@ -17457,7 +17649,8 @@
           "mn12#44.1-#45.7"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "MN12:44–45 and MN51:8 share ascetic self-mortification details; autobiographical past practices vs typology."
     },
     {
       "type": "full",
@@ -17476,7 +17669,8 @@
           "mn13#7.1-#15.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "MN13:7–15 and MN14:6–14 share gratification and danger of sensual pleasures, including livelihood and conflict; MN14 speaks to Mahānāma and MN13 to monks, different total scope."
     },
     {
       "type": "full",
@@ -17635,7 +17829,8 @@
           "mn27#17.1-#25.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "MN27:17–25 and MN51:18–26 share monastic clear comprehension, secluded practice, hindrance removal and jhāna; longer compared ranges continue through higher knowledges, but MN38:37–39 does not cover those. Contexts and extent differ."
     },
     {
       "type": "full",
@@ -17774,7 +17969,8 @@
           "mn38#37.1-#39.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "MN38:37–39 and MN51:18–26 share monastic clear comprehension, secluded practice, hindrance removal and jhāna; longer compared ranges continue through higher knowledges, but MN38:37–39 does not cover those. Contexts and extent differ."
     },
     {
       "type": "full",
@@ -17873,7 +18069,8 @@
           "mn41#11.1"
         ]
       ],
-      "status": "open"
+      "status": "contrasting-connected-passage-reviewed",
+      "note": "MN41:7.1 and 11.1 are opposite tenfold conduct headings within the same discourse; one unwholesome, one wholesome, not two witnesses."
     },
     {
       "type": "full",
@@ -17992,7 +18189,8 @@
           "mn44#7.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "MN44:7 and SN22.44:1.5–10 (lead-in 1.1) repeat fourfold identity view of each aggregate; latter frames this as way to arising of identity."
     },
     {
       "type": "full",
@@ -18031,7 +18229,8 @@
           "mn45#5.1-#5.8"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "MN45:5 and MN51:8 share catalogue of self-mortification; present and future pain vs self-tormentor."
     },
     {
       "type": "full",
@@ -18310,7 +18509,8 @@
           "mn52#4.1-#14.1"
         ]
       ],
-      "status": "open"
+      "status": "abbreviated-connected-context-reviewed",
+      "note": "MN52:4–14 and MN64:9–15 agree on jhāna/immaterial attainments as bases for insight and liberation/non-return; MN52 adds brahmavihāras, emphasizes conditioned attainment; MN64 details aggregate insight/deathless."
     },
     {
       "type": "full",
@@ -18508,7 +18708,8 @@
           "mn54#18.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "MN54:18 and SN35.244:3 share glowing charcoal pit simile: danger of sensual pleasures; MN54 addresses Potaliya. Does not imply all householder responsibility abandoned."
     },
     {
       "type": "full",
@@ -19547,7 +19748,8 @@
           "sn41.5#3.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "SN41.5:3.1–4 and T212 28.27 (T0740b01–02) share garment/cover, one wheel and release from binding imagery; Chinese variant differs; verse only, no claim of preserving Citta dialogue."
     },
     {
       "type": "full",
@@ -19566,7 +19768,8 @@
           "sn41.5#3.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "SN41.5:3.1–4 and T213 27.24 (T0791c22–23) share chariot/white cover/one wheel and severing bonds, with variation in impurity and release language; no Citta dialogue."
     },
     {
       "type": "full",
@@ -19585,7 +19788,8 @@
           "sn41.5#3.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "SN41.5:3.1–4 and Ud7.5:6.1–4 same Pāli chariot verse; Ud context is Buddha observing Liberated Lakuntaka Bhaddiya, SN Citta explains symbolism to Kāmabhū."
     },
     {
       "type": "full",
@@ -19604,7 +19808,8 @@
           "sn41.5#3.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "SN41.5:3.1–4 and Tibetan Uv 27.30 (vuv607) preserve chariot/spokes, white cloth and release imagery, variant imperative to cut bonds; verse parallel, not Citta's explanation."
     },
     {
       "type": "full",
@@ -19623,7 +19828,8 @@
           "sn41.5#3.1"
         ]
       ],
-      "status": "open"
+      "status": "exact-connected-passages-reviewed",
+      "note": "SN41.5:3.1–4 and Uv27.30 (SC639) share Sanskrit nelāṅga, white covering, one wheel, unharmed and unbound; Sanskrit chinnayoktra (cut yoke/strap) vs Pāli chinnasota (cut stream). Verse only."
     },
     {
       "type": "full",
@@ -19642,7 +19848,8 @@
           "sn41.5#3.1"
         ]
       ],
-      "status": "open"
+      "status": "fragment-body-reviewed",
+      "note": "Uvs27.30 Naka386: directly consulted pinned digital transcription, nailāṅgaḥ śveta-pracchanna / ekāro followed by lacunae. Only first terms survive; no reconstructing missing lines or Citta context. Not a new photo collation."
     },
     {
       "type": "full",
