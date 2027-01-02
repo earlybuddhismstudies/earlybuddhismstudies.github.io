@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "study": "Recognizing the True Dhamma",
+  "date": "2027-01-02",
+  "checkpoint_parent": "_maintainers/reviews/true-dhamma-sht-sutta36-checkpoint-20270102.md",
+  "method": {
+    "EBS_first": "Prior registers reviewed from main PR #433; focal original prints, Pelliot catalogue identification and images unavailable in EBS. EBS code searches SHT X 4300, Or.15004/68, Or.15007/64, Apotropäisches von der Seidenstraße and Rouge 14.4 returned no matches after discovering these leads in the targeted external catalogue search. Prior verified Pāli, Chinese, GRETIL and SHT findings reused.",
+    "grade": "B: direct bounded edition readings, not independent palaeographic decipherment; C: catalogue only or editorial restoration; H: historical reception evidence, not EBT doctrine."
+  },
+  "sources": {
+    "pelliot": {
+      "citation": "Jens-Uwe Hartmann and Klaus Wille (1997), Die nordturkistanischen Sanskrit-Handschriften der Sammlung Pelliot. Untersuchungen zur buddhistischen Literatur, Zweite Folge, pp.131–182.",
+      "url": "https://epub.ub.uni-muenchen.de/21375/1/21375.pdf",
+      "sha256": "db5be41b6744dc1d9564d4a92dd05d41d57d43ed34ebcf9557c41bb11db01f5d",
+      "read_loci": "pp.141, 143, 145, 156, 163, 171, 179 (local PDF text layer; not independent manuscript)",
+      "findings": [
+        "Rouge 14.4–5 fol.115v3–116, Stein Ch. VII 001 D fol.117, Rouge 14.6 fol.118, Rouge 14.7 fol.119 to v2. Manuscript 3510, Dunhuang; follows Pravāraṇāsūtra, continues Nagaropamasūtra at 119v2. Lévi 1910 pp.443–444 listed as edition of 14.7; opening differs substantially from DbSū(1). The Nagaropamasūtra part of 14.7 is separately indexed at Lévi p.438. These are catalogue identifications, not independently read Sanskrit.",
+        "Other catalogue targets: Bleu 189.1–2 (DbSū1 §§2–5 uncertain), 373 (§7 uncertain), 437 side B (§5–6), 439 side A (§4 or 5), 442 (§4–5), 443 (§3–6), 444.1–6 (variation in formula), 444.7 uncertain; Petit 1024 +1334 (introduction–§2). See pp.141, 143, 145, 156 and summary 179. No separate manuscript count implied."
+      ],
+      "grade": "C"
+    },
+    "archive": {
+      "source": "https://aibl.fr/societe-asiatique/bibliotheque-archives/ressources-documentaires/",
+      "description": "Official library availability list lines 475–484 explicitly excludes 10th series XVI 1910 second semester from Gallica. Original print remains held by Société Asiatique. Matching Google Books University of California scan record (digitized 2007) lists Lévi article at 433; page request 443 returned catalogue, volume metadata has_scanned_text false/can_download_pdf false/is_browsable false. No actual page read.",
+      "google_record": "https://books.google.com/books?id=_tk4AAAAIAAJ",
+      "google_page_attempt": "https://books.google.com/books?id=_tk4AAAAIAAJ&pg=PA443",
+      "google_response_sha256": "9a5989bda90c045585b8325b5bb76b74c33f33e2bfec2fe1ce916c2573a631de",
+      "grade": "C"
+    },
+    "raksa": {
+      "citation": "Hartmann and Wille 2010, Apotropäisches von der Seidenstraße: eine zweite 'Löwenhandschrift', From Turfan to Ajanta I, pp.365–388. DOI 10.5282/ubm/epub.21228",
+      "url": "https://epub.ub.uni-muenchen.de/21228/1/Hartmann_21228.pdf",
+      "sha256": "ad38570997b0f26a6c56ef0435a2e0b149e894ab8ef9859be272c32cd067da41",
+      "read_loci": "pp.365–374, fragments 1–17; p.370 visually checked alongside published photos. Also read p.367 n.9 and pp.383–384 relevant appendix loci. Primary text in printed edition; not diplomatic manuscript transcription.",
+      "direct_loci": [
+        {
+          "locus": "frag.2b, p.370",
+          "finding": "[na]dati 1 || rakṣaṃ bhavati .. ..; protection formula directly legible in edition; lion photograph visually checked."
+        },
+        {
+          "locus": "frag.3b p.370",
+          "finding": "namaḥ idaṃ dvītīyaṃ ta[th](ā) ...; reverence before second power."
+        },
+        {
+          "locus": "frag.4b–c p.370",
+          "finding": "Partial protection formula and partial term for liberation/concentration in third power designation; not detailed practice method."
+        },
+        {
+          "locus": "frags.5, 7, 8 pp.370–371",
+          "finding": "Partial designations of fourth, seventh and eighth powers with formula; bracketed/restored text kept distinct."
+        },
+        {
+          "locus": "frags.6, 9–17 pp.371–374",
+          "finding": "Lion and protection formulas with personal names in several cases; positions not all assigned to individual powers. Designations 5,6,9,10 not preserved; number nine in fragment10 is not its content. Sequence of all 41 fragments cannot be determined."
+        }
+      ],
+      "comparison": "MN 12:9–19 and DbSū1–4 provide canonical expositions; SHT X4300 bears direct historical evidence of abbreviation, homage and protective adaptation. SHT I765 is a related lion manuscript, no explicit protective formula according to the editors; Uyghur witness SI 2Kr/1b identified as lead only. SHT X4300 is not a further canonical MN12 parallel and cannot establish how modern meditation arose.",
+      "grade": "H — direct edition + photograph for received object; B for directly printed partial formula, C for restored wording and inferred amulet use.",
+      "visual_photo_sha256": "0e0a7f4f70458ec7340035c3cd0a994aed3efc5bdc871d9d68afd3582373c32e"
+    },
+    "blsf2": {
+      "citation": "Klaus Wille 2009, British Library Sanskrit Fragments II.1, p.90",
+      "url": "https://iriab.soka.ac.jp/content/pdf/blsf/BackIssues-BLSF%20%28I-III%29B______BLSF%20II.1%20Texts%20%282009%2C%20IRIAB%29.pdf",
+      "sha256": "91074d79b477ad134b8fbe54fac314ba93d18d750603559208643d8bfc3663c3",
+      "witness": "Or.15004/68 +77 (one leaf, not two independent witnesses)",
+      "read_loci": "recto a–c, verso a–d, notes. PDF page 95; local printed text layer.",
+      "finding": "b svargaloka partially retained, c yāvat abbreviation, verso b partial pravedayati context identified, verso c tathāgatabala partial. Ninth and tenth powers; full threefold good conduct is conjectured by editor in ra, not preserved independently.",
+      "grade": "B/C"
+    },
+    "blsf3": {
+      "citation": "Klaus Wille 2015, The Sanskrit Fragments Or.15007 in the Hoernle Collection, BLSF III.1 pp.13–198",
+      "url": "https://iriab.soka.ac.jp/content/pdf/blsf/BackIssues-BLSF%20%28I-III%29C______BLSF%20III.1%282015%29.pdf",
+      "sha256": "f395a98f63db8758e464ff17cee50b42eb24d0656543ffb81a5489fd0e2c1bc5",
+      "witnesses": [
+        {
+          "id": "Or.15007/64",
+          "locus": "pp.30–31, recto v–z and verso 1–5, notes (PDF 37–38)",
+          "finding": "Partly preserved powers 4–8; wheel formula, knowledge, sixth number, path and former-life wording. No claim that full restored formula is independently preserved.",
+          "grade": "B/C"
+        },
+        {
+          "id": "Or.15007/69",
+          "locus": "pp.32–33, recto/verso 1–6 (PDF 39–40)",
+          "finding": "Wille identifies end of NidSa 25 (Abhavyasūtra; compare SF174 25.17). Remnants of positive sequence of triplets; V2 [a]pramatto [bhava]..., V4 [u]pasthita[s]mṛtir [bhava]... partial, V5 broken and reconstructed, V6 partial colophon. SĀ 346 T II 96b01–24 gives complete positive chain; AN10.76 and previous SF174 locus reused. This extends evidence beyond digital SF174, but does not restore all missing text.",
+          "grade": "B/C"
+        }
+      ]
+    },
+    "kudo": {
+      "citation": "Noriyuki Kudo 2015, Or.15009/351–400, BLSF III.1, pp.254–255",
+      "url": "https://iriab.soka.ac.jp/content/pdf/kudo/Kudo2015c-BLSF%20III.1%2815009.351-400%29.pdf",
+      "sha256": "b27c54f9f0dd924679211e76fd172daf780496922ca997a1e202a7000ff252a0",
+      "witness": "Or.15009/378",
+      "loci": "recto 1–6 and verso 1–6; PDF 31–32; direct local edition text",
+      "finding": "R1 partial right view; R5–6 parts of liberation declaration and prajñāvimukti; V3 partial samyag evābhisaṃbuddhaṃ, V4 knowledge/seen/known, V5–6 question/answer wording. Reconstructed fuller sequence supplied in edition using parallels; strong local evidence of answering on the basis of realization, not independent proof of all restorations. Identified as SĀ 702 or 703, undetermined.",
+      "grade": "B/C"
+    },
+    "shtVisual": {
+      "description": "Additional print page visual checks: VI 183, 190, IX 41–42. Previous register corrigendum clarifies printed restoration.",
+      "pages": [
+        {
+          "url": "https://content.staatsbibliothek-berlin.de/dc/1879631806-0201/full/full/0/default.jpg",
+          "sha256": "97de5ebd5139a023992b2d4089e7292df260fdcbadb12dbe3c5efdb0e81d8f74",
+          "note": "1543 A repeating phrases, B power 3; Sander p.191 reference."
+        },
+        {
+          "url": "https://content.staatsbibliothek-berlin.de/dc/1879631806-0208/full/full/0/default.jpg",
+          "sha256": "28f1db0af9ec2b3116d6aa42cadcdffecffcf224ab912e62326dab2dab90ed2e",
+          "note": "1564 powers 2–4 and explicit correction of Sander 1987 p.191 in edition."
+        },
+        {
+          "url": "https://content.staatsbibliothek-berlin.de/dc/187963595X-0057/full/full/0/default.jpg",
+          "sha256": "4c7007785a8f88007b8bfe74cbf783c733393a8d9417a96f87fe0941b5b52bdb",
+          "note": "a,b,d1–3,e,f attributed; c,d4–5,g undetermined. V1 bodily conduct preserved; speech and mind mostly supplied restorations."
+        },
+        {
+          "url": "https://content.staatsbibliothek-berlin.de/dc/187963595X-0058/full/full/0/default.jpg",
+          "sha256": "bd4d6857694c1d9433279257d7a1e29fbf0e3ead6c54ca07268ba5439552eb71",
+          "note": "V5 speech/mind mostly restored; R3–5 partial liberation wording. No full formula independently read."
+        }
+      ]
+    }
+  },
+  "counterevidence": [
+    "Historical reuse with protective intent does not support a universal claim that Buddhists lost the meaning of Dhamma or that the canonical ten powers were originally not recited. It proves one particular list adaptation and shows that continuity of terminology need not imply identical function.",
+    "The positive SĀ346/NidSa chain includes mindfulness/diligence and conduct; it does not prove that practice has no specific methods. The Or.15009/378 witness mentions liberation and answering with knowledge; neither intellectual study alone nor any exclusive technique follows."
+  ],
+  "remaining": [
+    {
+      "ids": "SF95/96",
+      "status": "Exact volume and folio located; original inaccessible via Google Books and not in Gallica. Société Asiatique physical holdings, 1911 separate offprint bibliographically seen; no full text. Stein related 1911 journal pp.1063–1064 indexed JSTOR 25189955; PDF endpoint returned HTML access page. Do not treat as read."
+    },
+    {
+      "ids": "SF243 (Waldschmidt 1932 original/reprint)",
+      "status": "1979 reprint digital copy identified, DOI 10.11588/hasp.1070; attempted direct PDF returned anti-bot page, web screenshot denied. No focal p.207–225 (reprint pp.403–421) read in this reprint."
+    },
+    {
+      "ids": "SF141",
+      "status": "Catalogue 1987, later corrected SHT VI edition checked visually, original still uncollated."
+    },
+    {
+      "ids": "SF261/262/263",
+      "status": "GRETIL composite prior, original 1958 print, 1967 reprint and plates not separately read."
+    },
+    {
+      "ids": "SHT V 1102 plate 41",
+      "status": "Manifest gives plate range; image route tested possible canvases 427–430 timed out, canvas 388 blank verso. Actual plate location and surface remain unverified."
+    },
+    {
+      "ids": "Additional leads",
+      "status": "From Hartmann & Wille 2010 p.367 n.9 and 1997 catalogue: Pelliot Bleu 189.1–2,373,437,439,442–444 and Petit 1024+1334, Rouge 14.4–7, Stein IOL San 364, Or.15009/421, SHT IV 30b, SHT X4300 printed SHT X pp.354–360, SHT I765/II plate172, Uyghur SI 2Kr/1b, SHT IX 2210; individually not yet read unless earlier register verifies. Prior unrelated missing editions remain open."
+    }
+  ],
+  "propagation": {
+    "updated": [
+      "Recognizing the True Dhamma English and Swedish text",
+      "From Contemplation to Meditation Technique English draft",
+      "SHT-sutta36 register corrigendum"
+    ],
+    "pending": [
+      "approved and published dependent studies; history and textual studies for list/ritual reuse, AN10 and SĀ346 for newly available fragment; maintain approval integrity",
+      "actual visual and editorial final review",
+      "verified live public delivery"
+    ]
+  }
+}
