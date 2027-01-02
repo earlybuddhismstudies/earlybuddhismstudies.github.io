@@ -28,3 +28,7 @@ The pinned [SF259 Wal10.4–11](https://github.com/suttacentral/sc-data/blob/9bb
 ## Limits and implication
 
 No new claim about necessary or sufficient conditions for jhāna. These corrections improve source hierarchy and protect the distinction between ordinary lay discipline, exceptional narrative detail, and monastic renunciation. MN64's new Tibetan quotation is separate from the still-unreviewed SHT IX2155 (see CO-10 dossier); it cannot be substituted to close that Sanskrit fragment. Keep publication and quality validation separate from this research checkpoint.
+
+## SHT60 edition-access update (2027-01-02)
+
+[The follow-up History handoff](review-sht60-history-handoff-and-sf3-20270102.md) supersedes older SHT60 printed-access descriptions: all exact nominated V1332+1476 a, V1714 and VI1493 printed loci have been directly examined in EBS. Opening and separate damaged Upaga declarations are bounded, not full parallel or numbered jhāna evidence. Four frozen SHT60 routes (MN26, MN85, DN14, Iti45) are now bounded, not complete manuscript collation. Exact narrower victory passage, physical material limits and unexamined original editions remain explicit; CPS II.8/SF259 gaps are not closed.
