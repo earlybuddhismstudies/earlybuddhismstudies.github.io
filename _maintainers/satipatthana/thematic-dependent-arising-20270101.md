@@ -195,3 +195,9 @@ IP-143 TT VIII G U6862a leaf C Vc p161 direct printed visual inspection: partial
 
 ### #90 cross-study checkpoint 50
 IP-146 recovered F Phug brag na338r6–338v6 printed passage (Alekseev2024 p39 table1): ten non-trainee qualities, purification of bodily formations, liberation of mind/wisdom, final sensory non-accumulation and cessation without reconnection; five object classes explicit, no complete twelve-link chain or satipaṭṭhāna definition. Later Mongolian PK/MK demonstrate transmission of the ending, not independent early authority. Supports coordinated release, not formula identity. IP-145 exact access dispositions, no pending endpoints within #90 scoped register.
+
+
+### #90 cross-study checkpoint 51
+IP-147 reconciles the parent inventory with SAT-SHT-20261229 and ANA-F106: SHT VII1699 p111 and overlapping IX3058 p339 already directly edition-read by owner (damaged establishment expression, partial swift-settling list). T97 item19 and T98 item10 differ; D318 sa193a1–4 clause unnumbered. Correct earlier parent unavailable status; no new reading or exclusive definition. Ethical Purification owner inventory/secondary Gilgit excerpt preserved separately; no full manuscript collation. Parent static source inventory complete within scope, browser/Pages verification pending.
+
+IP-148 CO-10 contextual owner contact-conjunction and succession comparisons preserved; no fixed microscopic sequence or new satipaṭṭhāna identity.
