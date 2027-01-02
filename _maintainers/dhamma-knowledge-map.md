@@ -242,3 +242,7 @@ DN16:3.50, DĀ2, T5–7 differ in grouping, with T6 explicit mapping to efforts,
 
 ### Integrated-path #90 checkpoint 29 — four truths and four qualities
 DN16:2.2–3/SN56.21/Kd6:29.2 and DN16:4.2–3/AN4.1 use related long-wandering/end-of-becoming formulas for four truths and four noble qualities; DĀ2 T I13a02–08 places four qualities at earlier locus. T5 162b,163b distinguishes four pains, eight practical counsel and twelve-link arising/cessation; T7 195b names ignorance AND craving as roots; T6 187c15–17 includes four fields under mindfulness and four dhyānas under collectedness. Relations: shared result, diagnostic function, inclusion; no pairwise equivalence. See IP-105–106.
+
+
+### Integrated-path #90 checkpoint 30 — restraint, four endeavours and cowherd
+AN4.14:1–4 identifies guarding, abandoning, cultivation of awakening factors and keeping favourable concentration themes; SĀ879 makes the first task the four standard right efforts and cultivation the four fields with alternatives; EĀ²11 cultivation of awakening factors. MN33:17–27/T123 T II546b–547a distinguish eightfold route and four-field pasture; T123 additionally four truths as crossing. Relation: practical coordination, not interchangeable list names or invariant order. SN35.127:1–5 lay application; SN35.240:2 turtle. See IP-107–109.
