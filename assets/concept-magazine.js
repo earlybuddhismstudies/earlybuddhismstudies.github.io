@@ -219,6 +219,149 @@ function tables(article) {
   }
 }
 
+
+/* The reader owns one research documentation chapter. Register-oriented
+   landing pages retain every original register and link, but no longer
+   advertise a competing synthesis or archive in the primary navigation. */
+const researchCategories = [
+  ['definition-catalogue','Full definition catalogue','Classification and source mapping for the definition and usage families.'],
+  ['unique-formulations','Original texts and aligned formulations','Original wording, existing EBS working translations and editorial notes.'],
+  ['occurrence-register','Occurrence register','Indexed textual occurrences and reference locations.'],
+  ['lexical-analysis','Lexical analysis','Word forms, editions and terminology.'],
+  ['comparative-studies','Comparative studies','Detailed parallel alignment and transmission evidence.'],
+  ['research-coverage','Research coverage and limits','Search scope, verification methods, unresolved candidates and limits.']
+];
+function alignResearchDocumentation(article) {
+  // The two split articles already have this structure in their generated HTML.
+  if (document.querySelector('meta[name="ebs-derived-concept-view"]') ||
+      (/^\/study\/(?:anapanasati|uposatha)\//.test(location.pathname) && new URLSearchParams(location.search).get('view')==='research')) return;
+  const docs = [...article.querySelectorAll(':scope > section[id]')].find(section =>
+    ['reader-research','reader-further-study','reader-documentation','ss-explore','explore-research'].includes(section.id));
+  const rail = document.querySelector('.wrap .evidence-rail');
+  if (!docs || !rail || docs.dataset.ebsResearchDocumentation) return;
+  const make = (tag, cls, text) => {
+    const node = document.createElement(tag);
+    if (cls) node.className = cls;
+    if (text) node.textContent = text;
+    return node;
+  };
+  const makeLink = (href, label) => {
+    const a=make('a',null,label); a.setAttribute('href',href); return a;
+  };
+  const fragment = id => '#' + encodeURIComponent(id);
+  const targetOf = a => {
+    try { return a.hash ? document.getElementById(decodeURIComponent(a.hash.slice(1))) : null; }
+    catch { return null; }
+  };
+  const heading = docs.querySelector(':scope > h2');
+  if (!heading) return;
+  const chrome = node => { node.dataset.ebsConceptDocChrome=''; return node; };
+  const rows = researchCategories.map(([id,label,description]) => {
+    const target = document.getElementById(id) ||
+      (id === 'occurrence-register' ? document.getElementById('complete-occurrence-register') : null);
+    return {href:target ? fragment(target.id) : null,label,description};
+  });
+  // Missing source sections are not silently represented as complete registers.
+  // Leave the previous documentation intact if this is a non-conforming study.
+  if (rows.some(row => !row.href)) return;
+  const oldNodes=[...docs.childNodes].filter(node=>node!==heading);
+  const originalArchive=document.getElementById('original-study');
+  const controls=[...rail.querySelectorAll(':scope > .evidence-header, :scope > .rail-desktop, :scope > .rail-mobile')];
+  const oldHeader=rail.querySelector(':scope > .evidence-header');
+  const legacyLinks=controls.flatMap(node=>[...node.querySelectorAll('a[href]')]);
+  const chapterIds=new Set([...article.querySelectorAll(':scope > section[id]')].map(section=>section.id));
+  const navs=[...document.querySelectorAll('nav[aria-label="Article contents"]')].filter(nav=>
+    !docs.contains(nav) && !originalArchive?.contains(nav));
+  for (const nav of navs) {
+    for (const row of nav.querySelectorAll('.toc > li')) {
+      const a=row.querySelector(':scope > a');
+      if (a && !chapterIds.has(targetOf(a)?.id)) {
+        legacyLinks.push(a); row.remove();
+      }
+    }
+  }
+  const supplementary=make('details','ana-inline-evidence');
+  supplementary.append(chrome(make('summary',null,'Supplementary evidence and review records')));
+  // Keep the earlier reader documentation and its original DOM nodes, including
+  // any archived source material, coverage qualifications and stable IDs.
+  const legacy=make('div','ebs-concept-legacy-documentation');
+  legacy.append(...oldNodes);
+  supplementary.append(legacy);
+  const preservedLinks = new Set([...rows.map(row=>row.href), ...legacy.querySelectorAll('a[href]')].map(item=>
+    typeof item==='string'?item:item.getAttribute('href')));
+  if (originalArchive && !docs.contains(originalArchive)) {
+    const archiveId=fragment(originalArchive.id);
+    // Keep the archive outside the reading article: source tables and IDs
+    // retain their archival semantics and layout. Its closed surface is reached
+    // from this documentation chapter rather than from a competing TOC row.
+    const p=make('p'); p.append(makeLink(archiveId,'Open the original research archive'));
+    supplementary.append(chrome(p)); preservedLinks.add(archiveId);
+  }
+  const status=oldHeader?.querySelector('.evidence-status')?.textContent.trim();
+  const caption=oldHeader?.querySelector('.evidence-caption')?.textContent.trim();
+  const count=oldHeader?.querySelector('.evidence-number')?.textContent.trim();
+  if (count) supplementary.prepend(make('p',null,count+' register entries'));
+  if (caption) supplementary.append(make('p',null,caption));
+  if (status) supplementary.append(make('p',null,status));
+  // Connect the retained documentation before resolving its former navigation links.
+  docs.classList.remove('concept-magazine-reference');
+  docs.classList.add('ebs-concept-docs');
+  chrome(heading);
+  docs.append(chrome(make('p',null,'The article presents the current study. The linked registers and editorial records preserve the supporting evidence and indicate the scope and limits of the research.')));
+  for (const row of rows) {
+    const detail=make('details','ana-inline-evidence');
+    const p=make('p'); p.append(makeLink(row.href,'Open register'));
+    detail.append(make('summary',null,row.label),make('p',null,row.description),p);
+    docs.append(chrome(detail));
+  }
+  docs.append(supplementary);
+  docs.dataset.ebsResearchDocumentation='1';
+  const more=make('ul');
+  for (const a of legacyLinks) {
+    const href=a.getAttribute('href');
+    if (!href || preservedLinks.has(href) || href===fragment(docs.id)) continue;
+    const target=targetOf(a);
+    // A former TOC chapter/subchapter link remains in the reader, not the archive.
+    if (href.startsWith('#') && (!target || (article.contains(target) && !docs.contains(target)))) continue;
+    const label=a.textContent.replace(/\s*→\s*$/u,'').trim();
+    if (!label) continue;
+    const item=make('li');
+    item.append(makeLink(href,label)); more.append(item); preservedLinks.add(href);
+  }
+  if (more.children.length) supplementary.append(more);
+
+  // Do not replace the rail itself: the shared shell owns the article navigation
+  // and related concepts inside it. Only the obsolete research controls change.
+  rail.id ||= 'page-links';
+  rail.setAttribute('aria-labelledby','evidence-title');
+  const header=make('div','evidence-header');
+  const title=make('h2',null,'Research documentation'); title.id='evidence-title';
+  const cta=makeLink(fragment(docs.id),'Explore the source data'); cta.className='evidence-button';
+  header.append(title,make('p','evidence-caption','Original texts, registers and research limits.'),cta);
+  const createNav=cls=>{
+    const nav=make('nav',cls); nav.setAttribute('aria-label','Research materials');
+    const group=make('div','evidence-group'), ul=make('ul');
+    for (const row of rows) {
+      const li=make('li'); li.append(makeLink(row.href,row.label));ul.append(li);
+    }
+    group.append(ul);nav.append(group);return nav;
+  };
+  const mobile=make('details','rail-mobile');
+  mobile.append(make('summary',null,'Research documentation'),createNav());
+  const before=controls[0] || rail.querySelector(':scope > .wl-related-concepts');
+  rail.insertBefore(chrome(header),before || null);
+  header.after(chrome(createNav('rail-desktop')),chrome(mobile));
+  for (const old of controls) old.remove();
+  // Preserve direct hash entry on cold reload even if the archive has moved
+  // since the initial layout pass opened its original enclosing details.
+  if (location.hash) {
+    let target;
+    try { target=document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch {}
+    for (let node=target; node; node=node.parentElement) if (node.tagName==='DETAILS') node.open=true;
+  }
+  document.dispatchEvent(new Event('ebs-reader-content-updated'));
+}
+
 function contents(article, sections) {
   const navs = [...document.querySelectorAll('nav[aria-label="Article contents"]')];
   const targets = [];
@@ -230,7 +373,7 @@ function contents(article, sections) {
   // A remodeled reader adds real direct subject sections without rewriting
   // the original source navigation. Index those sections on both navigation
   // surfaces, preserving the original research rows and their nested links.
-  const practiceFirst = !!article.querySelector(':scope > section:is(#reader-purpose,#anatta-functions)');
+  const practiceFirst = !!article.querySelector(':scope > section:is(#reader-purpose,#anatta-functions,[data-ebs-research-documentation])');
   const subjects = practiceFirst ? sections.filter(section => section.id) :
     [...article.querySelectorAll(':scope > section[data-concept-remodel-chapter][id]')];
   if (subjects.length) {
@@ -379,12 +522,14 @@ async function enhance() {
     const overview = [...article.children].find(node => node.tagName === 'SECTION');
     paragraphsBesideArtwork(article, overview);
     // Reuse earlier subnav lists, but install the current reading-line update.
-    contents(article);
+    alignResearchDocumentation(article);
+    contents(article, [...article.querySelectorAll(':scope > section[id]')]);
   } else {
     document.body.classList.add('concept-magazine-page');
     article.classList.add('concept-magazine-article');
     masthead.classList.add('concept-magazine-masthead');
     for (const toc of document.querySelectorAll('details.mobile-toc')) toc.open = false;
+    alignResearchDocumentation(article);
     const sections = chapters(article);
     quotations(article);
     tables(article);
