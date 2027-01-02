@@ -1722,3 +1722,8 @@ The 51 frozen-pair source routing from the previous checkpoint has been propagat
 ## DN 16 — additional narrative, discipline and fragment comparison, 2027-01-02
 
 [Original-source checkpoint](review-dn16-narratives-20270102.md). Twelve new bounded frozen rows: Avs40/100 later anthology hosts, EĀ28.5/42.5/42.7, MĀ36, Jātaka verses, Pāli and Dharmaguptaka Vinaya and SF225 fragment. Subhadra recheck against already mapped SF245 and DĀ2: Wal40.30 ekāgratā is supplied in the fragment edition; Wal40.35 Dharma-eye phrase substantially survives, and Avs40 distinguishes this from subsequent personal effort and release. DN16 and DĀ2 do not separately name that intermediate episode. Do not equate reported teacher practice with listener attainment. DN16 34/42 rows mapped, overall 1031/1219 with 188 unmapped; remaining editions identified as gaps, not completion percentage. Bilingual Jhāna, Citt'ekaggatā and Sotāpatti updated. Authentication and ethics dependency checks remain; verify live deployment separately.
+
+
+## DN 16 — verified prior fragment reviews reused, 2027-01-02
+
+[Reuse and dependencies](review-dn16-reused-fragments-20270102.md): GF20 CKM66 (25 displayed lines reviewed previously) and SF289 (six printed entries reviewed previously); no new original inspection or new witness count. GF20 full article and plates remain open. Existing Recognizing the True Dhamma and lay-teaching notes already cover authentication, Kd6 and SF225 findings; no duplicate reader passages. DN16 36/42 routed; overall 1033/1219, 186 unmapped. Six frozen DN16 rows remain, plus existing edition limitations. Verify live deployment separately.

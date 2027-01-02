@@ -73,14 +73,14 @@
   ],
   "summary": {
     "frozen_pairs": 1219,
-    "indexed_pairs": 1031,
-    "unmapped_pairs": 188,
+    "indexed_pairs": 1033,
+    "unmapped_pairs": 186,
     "base_groups_with_index_records": 176,
     "base_groups_all_pairs_mapped": 166,
     "base_groups_unmapped_entirely": 45,
     "routing_classes": {
       "review-record": 686,
-      "related-or-bounded-record": 261,
+      "related-or-bounded-record": 263,
       "unresolved-or-locator-only": 62,
       "mixed-review-and-gap-records": 17,
       "screen-only": 5
@@ -391,6 +391,11 @@
       "blob": "f279336a3a4f833b4cf6ff9831eb02323b730c52",
       "base_revision": "4673a67c95a98e9a87d8153dc124a3a1e5569a68",
       "scope": "Twelve bounded original-language relations, including later anthology hosts, Vinaya, Chinese narrative variants and Sanskrit fragment scope. Supplemental DĀ2 and SF245 rechecks are already mapped. Not whole-witness completeness."
+    },
+    "review-dn16-reused-fragments-20270102.md": {
+      "blob": "df43ba1dd7151cf23ea6f25f7458e08899c81f47",
+      "base_revision": "0586f519f25ae7fc734f0ee2d0132d6c618ed42e",
+      "scope": "Two reused original-source bounded records from other EBS projects, not fresh inspections; exact records and bibliography, limits and dependent project verification."
     }
   },
   "review_references": [
@@ -5850,6 +5855,20 @@
       "status": "Gilgit Sanskrit Ekottarikāgama 28, Tripāṭhī 1995, Tri28.Y, verse of two equally fruitful meal gifts before awakening and final nirvāṇa, cf. DN16:4.42.8–11 rather than just 4.42.1. Previous leaf explicitly missing; dvau, i in piṇḍakau and part of nirvāṇadhātu ending supplied. Most meal/awakening wording physically attested in published transcription; no claim complete leaf. Tri28.1A separately pairs skill in attainment and emergence, calm and insight, dissatisfaction with wholesome qualities and persistence in abandoning; not part of Cunda's sentence.",
       "kind": "related-or-bounded-record",
       "notes": "Direct specified original encounter, verse or narrative scope only; later host and fragment supplies remain qualified."
+    },
+    {
+      "source": "review-dn16-reused-fragments-20270102.md",
+      "locator": "L7",
+      "status": "GF20 CKM66 all 25 displayed lines previously directly reviewed; complete article/plates not obtained. Six parts, separate royal and community episodes; no aligned three-training formula.",
+      "kind": "related-or-bounded-record",
+      "notes": "Reused previous direct original source review at pinned EBS revision; not a new inspection."
+    },
+    {
+      "source": "review-dn16-reused-fragments-20270102.md",
+      "locator": "L8",
+      "status": "SF289 six Wille 2006 printed fragment entries previously directly reviewed, damaged and bounded Vajjian, householder, four truths, journey, Subhadra. No photo collation or full discourse; /89 reverse separate from SF296 recto.",
+      "kind": "related-or-bounded-record",
+      "notes": "Reused previous direct original source review at pinned EBS revision; not a new inspection."
     }
   ],
   "pairs": [
@@ -18373,6 +18392,30 @@
       "refs": [
         814
       ]
+    },
+    {
+      "base": "dn16",
+      "witness": "gf20",
+      "inventory": [
+        "parallel-03.json",
+        88
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        815
+      ]
+    },
+    {
+      "base": "dn16",
+      "witness": "sf289",
+      "inventory": [
+        "parallel-04.json",
+        2
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        816
+      ]
     }
   ],
   "base_routing": [
@@ -18806,8 +18849,8 @@
     {
       "base": "dn16",
       "total": 42,
-      "matched": 34,
-      "review": 33,
+      "matched": 36,
+      "review": 35,
       "gap": 1
     },
     {
@@ -20112,5 +20155,5 @@
       "sf63": "Hartmann 1991: 258–260"
     }
   },
-  "next": "Continue DN16's eight remaining frozen relation rows: gf20, sf268, sf272, sf285, sf289, sf54, sht-sutta5, t1536.9. Compare already reviewed narrative sources and exact editions before fresh retrieval. Propagate EĀ28.5 authentication variation to Recognizing the True Dhamma and Kd6 ethics/giving to dependent registers where not already present. Exact T213.26.35 and damaged Subaśi 17.7 are qualified. Resolve MN128 reader-branch register-copy and environment checks and integrate without overwriting concurrent research; then verify deployment. MN22 all frozen rows routed; Senior 5 CKM237 original Glass 2007 p.136 ll.18–19 remains unreviewed. Continue remaining unmapped groups (DN16 next large group after checking existing research). The Gilgit electronic edition and printed SHT VI1384 evidence are recovered; exact print apparatus or recurrent occurrence remains qualified. Pursue exact Catuṣpariṣatsūtra II.8, SF259 Wal10.8 printed edition, SHT33 nominated loci, SHT V pp.266f (VII1714 reference), MN86 exact Enomoto 1994, SHT I160c and VI1561; DN14, MN85 and MN66 edition gaps remain open. Verify deployment separately; a mapped relation is not a completion measure."
+  "next": "Continue DN16's six remaining frozen relation rows: sf268, sf272, sf285, sf54, sht-sutta5, t1536.9. GF20 and SF289 prior direct source reviews reused; complete GF20 article/plates remain open. Verified Recognizing the True Dhamma and lay study already contain EĀ28.5, Kd6 and SF225 distinctions; no duplication. Resolve MN128 reader-branch register-copy and environment checks and integrate without overwriting concurrent research; then verify deployment. MN22 all frozen rows routed; Senior 5 CKM237 original Glass 2007 p.136 ll.18–19 remains unreviewed. Continue remaining unmapped groups (DN16 next large group after checking existing research). The Gilgit electronic edition and printed SHT VI1384 evidence are recovered; exact print apparatus or recurrent occurrence remains qualified. Pursue exact Catuṣpariṣatsūtra II.8, SF259 Wal10.8 printed edition, SHT33 nominated loci, SHT V pp.266f (VII1714 reference), MN86 exact Enomoto 1994, SHT I160c and VI1561; DN14, MN85 and MN66 edition gaps remain open. Verify deployment separately; a mapped relation is not a completion measure."
 }
