@@ -2,7 +2,7 @@
   "schema_version": 1,
   "study": "one-path-many-perspectives",
   "issue": 90,
-  "scope": "Endpoint disposition audit for 64 explicitly bounded families or related-target subfamilies, including contextual Arthavistara inventory; not all project families. Exact frozen keys, both directions, body and sectional relations included where indexed; newly identified owner leads explicitly labeled. Duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation. Dispositions are not a count of independent recensions. All currently inventoried AvDh edition leads have dispositions; unread separate editions, wider target discovery and independent specialist collation are not exhausted.",
+  "scope": "Endpoint disposition audit for 66 explicitly bounded families or related-target subfamilies, including contextual Arthavistara inventory; not all project families. Exact frozen keys, both directions, body and sectional relations included where indexed; newly identified owner leads explicitly labeled. Duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation. Dispositions are not a count of independent recensions. All currently inventoried AvDh edition leads have dispositions; unread separate editions, wider target discovery and independent specialist collation are not exhausted.",
   "parallel_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
   "primary_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
   "status_vocabulary": {
@@ -495,6 +495,13 @@
           "status": "bounded",
           "evidence": "IP-170; IP-05/#82 direct original review",
           "scope": "T I805c14–26 and 807b16–807c04: develop four establishments with other path groups for understanding and abandoning ignorance through ageing/death. Not an exact SN47.42 parallel, no one-to-one assignment of twelve links."
+        },
+        {
+          "id": "sn45.155",
+          "relationship": "context beyond exact index",
+          "status": "reviewed",
+          "evidence": "IP-57 direct primary",
+          "scope": "Full Pāli IP-57:1.3–6 eightfold way cultivation fulfils other six groups; winds simile, relinquishment orientation."
         }
       ]
     },
@@ -4910,6 +4917,20 @@
           "status": "excluded",
           "evidence": "IP-164",
           "scope": "Index mention row 6806 to MN28:26.1; later analytical text not independent EBT witness; no new reading claimed."
+        },
+        {
+          "id": "sn48.54",
+          "relationship": "contextual image only",
+          "status": "reviewed",
+          "evidence": "IP-32 direct primary",
+          "scope": "Full Pāli IP-32 1.1–10 elephant-footprint image ranks wisdom faculty; not common full discourse."
+        },
+        {
+          "id": "sn45.140",
+          "relationship": "contextual image only",
+          "status": "reviewed",
+          "evidence": "IP-32 direct primary",
+          "scope": "Full Pāli IP-32 1.1–7 elephant-footprint image diligence in eightfold way, not common full discourse."
         }
       ]
     },
@@ -6030,13 +6051,196 @@
           "scope": "Direct pinned Chinese blob6eaadddb7edc50ba9367317743bdf12d6dc18266 T II8a23–b12; self/Dhamma island, explicit attachment, aggregate impermanence/change, nonattachment, secure pleasant abiding named nirvāṇa, sixteen monks freed; corrections [四→因], [已→苦] marked in electronic edition; no exact four-field formula."
         }
       ]
+    },
+    {
+      "seeds": [
+        "an10.117",
+        "an10.118",
+        "an10.169",
+        "an10.170",
+        "sn45.34",
+        "sn46.17"
+      ],
+      "notes": "Frozen rows156/164/2042/4883–4885/4887–4888/4997/5023/5073/5248/5812. Grouped verse carriers and anchored loci, not independent recensions. No Gāndhārī item in these specific rows; no absence inferred. SĀ771 new direct read, other owner reuse.",
+      "endpoints": [
+        {
+          "id": "an10.170",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-171; Recognizing the True Dhamma owner review d325cf126782940b86907edc1d6db56679ac676a",
+          "scope": "Full received short Pāli original 6cdd63c2d5945a4832421f43e539981c3b5fc402; ten courses of action; five common stanzas, not full discourse equivalence."
+        },
+        {
+          "id": "an10.169",
+          "relationship": "shared verses / related prose",
+          "status": "reviewed",
+          "evidence": "IP-171; Recognizing the True Dhamma owner review d325cf126782940b86907edc1d6db56679ac676a",
+          "scope": "Full received short Pāli original 5b127cdb70f9dfdf56797d245664d5287e0a5315; ten courses of action; five common stanzas, not full discourse equivalence."
+        },
+        {
+          "id": "an10.117",
+          "relationship": "shared verses / related prose",
+          "status": "reviewed",
+          "evidence": "IP-171; Recognizing the True Dhamma owner review d325cf126782940b86907edc1d6db56679ac676a",
+          "scope": "Full received short Pāli original 5d87faab0632943f994b73c3d22baa2949ff1121; tenfold path; five common stanzas, not full discourse equivalence."
+        },
+        {
+          "id": "an10.118",
+          "relationship": "shared verses / related prose",
+          "status": "reviewed",
+          "evidence": "IP-171; Recognizing the True Dhamma owner review d325cf126782940b86907edc1d6db56679ac676a",
+          "scope": "Full received short Pāli original ae58284130735692bafb1d5df7a33ad494d91a28; tenfold path; five common stanzas, not full discourse equivalence."
+        },
+        {
+          "id": "sn45.34",
+          "relationship": "shared verses / related prose",
+          "status": "reviewed",
+          "evidence": "IP-171; Recognizing the True Dhamma owner review d325cf126782940b86907edc1d6db56679ac676a",
+          "scope": "Full received short Pāli original 6146049628095d98312aa27c1c27145f520703e7; eightfold path; five common stanzas, not full discourse equivalence."
+        },
+        {
+          "id": "sn46.17",
+          "relationship": "shared verses / related prose",
+          "status": "reviewed",
+          "evidence": "IP-171; Recognizing the True Dhamma owner review d325cf126782940b86907edc1d6db56679ac676a",
+          "scope": "Full received short Pāli original 8d1ad995cff67ba85bdd311096e2378b91c9acbb; seven awakening factors; five common stanzas, not full discourse equivalence."
+        },
+        {
+          "id": "sa1051",
+          "relationship": "full indexed relation to AN10.170",
+          "status": "reviewed",
+          "evidence": "IP-171; Recognizing the True Dhamma owner review d325cf126782940b86907edc1d6db56679ac676a",
+          "scope": "T II274c09–18, Chinese original 876931f59654afaecbfd322b406459980d79c247; abbreviated ethical contrast and only first two stanzas, 觀察法法相."
+        },
+        {
+          "id": "sa771",
+          "relationship": "full indexed relation to SN45.34; resembling AN10.117",
+          "status": "reviewed",
+          "evidence": "IP-171 direct original",
+          "scope": "Direct received Chinese T II201a26–b10, blob e317551854ecb51006f73655379740255ee6d8e1; Brahmin question, wrong/right eight factors, right view repeated, first two stanzas only; 於此正法律 能善隨順者."
+        },
+        {
+          "id": "dhp85-89",
+          "relationship": "verse",
+          "status": "bounded",
+          "evidence": "IP-171; Recognizing the True Dhamma owner review d325cf126782940b86907edc1d6db56679ac676a",
+          "scope": "Pāli Dhp85–89 within received Dhp76–89, blob 3dd59c77b32d09f61dcd2d060b22ee6b6131e7ae; five stanzas."
+        },
+        {
+          "id": "pdhp261-277#pdhp261–265",
+          "relationship": "verse",
+          "status": "bounded",
+          "evidence": "IP-171; Recognizing the True Dhamma owner review d325cf126782940b86907edc1d6db56679ac676a",
+          "scope": "Patna261–265, b240963b986987b453c0e6e3c9fa209029eb4343; dhammānuvattino; āttānapaṭinissagge, not normalized."
+        },
+        {
+          "id": "uv29",
+          "relationship": "verse / resembling",
+          "status": "bounded",
+          "evidence": "IP-171; Recognizing the True Dhamma owner review d325cf126782940b86907edc1d6db56679ac676a",
+          "scope": "Uv29.33–34; received edition e0078b0394f2f0cf21977a74bad2b7096409e649; selected verse locus only, not additional independent discourse."
+        },
+        {
+          "id": "uv-kg29",
+          "relationship": "verse / resembling",
+          "status": "bounded",
+          "evidence": "IP-171; Recognizing the True Dhamma owner review d325cf126782940b86907edc1d6db56679ac676a",
+          "scope": "Uv-KG695–696; received edition 4429539192f568c5d977f56d40ed00f890dcfc1b; selected verse locus only, not additional independent discourse."
+        },
+        {
+          "id": "uv16",
+          "relationship": "verse / resembling",
+          "status": "bounded",
+          "evidence": "IP-171; Recognizing the True Dhamma owner review d325cf126782940b86907edc1d6db56679ac676a",
+          "scope": "Uv16.14; received edition d8329786f7d2b6c94d420d105e65df4de7ba93a2; selected verse locus only, not additional independent discourse."
+        },
+        {
+          "id": "uv-kg16",
+          "relationship": "verse / resembling",
+          "status": "bounded",
+          "evidence": "IP-171; Recognizing the True Dhamma owner review d325cf126782940b86907edc1d6db56679ac676a",
+          "scope": "Uv-KG338; received edition db8eec4b60df0ef7f6eccde14d005739bbc5193f; selected verse locus only, not additional independent discourse."
+        },
+        {
+          "id": "uvs16",
+          "relationship": "verse / resembling",
+          "status": "bounded",
+          "evidence": "IP-171; Recognizing the True Dhamma owner review d325cf126782940b86907edc1d6db56679ac676a",
+          "scope": "Uvs16.13 Naka195 fol19r1–2 fragment, incomplete; received edition 5387f6454708abc053c37d71e581587e9441900f; selected verse locus only, not additional independent discourse."
+        },
+        {
+          "id": "uv31",
+          "relationship": "verse / resembling",
+          "status": "bounded",
+          "evidence": "IP-171; Recognizing the True Dhamma owner review d325cf126782940b86907edc1d6db56679ac676a",
+          "scope": "Uv31.39; received edition 2f54caff974d4a5733af7e3f981eca4e3e89145d; selected verse locus only, not additional independent discourse."
+        },
+        {
+          "id": "uv-kg31",
+          "relationship": "verse / resembling",
+          "status": "bounded",
+          "evidence": "IP-171; Recognizing the True Dhamma owner review d325cf126782940b86907edc1d6db56679ac676a",
+          "scope": "Uv-KG809; received edition d14ee6f0660745406ddb125d8bcc26bfb55bf6e7; selected verse locus only, not additional independent discourse."
+        },
+        {
+          "id": "uvs31",
+          "relationship": "verse / resembling",
+          "status": "bounded",
+          "evidence": "IP-171; Recognizing the True Dhamma owner review d325cf126782940b86907edc1d6db56679ac676a",
+          "scope": "Uvs31.35 Naka472 fol38v3 fragment, broken; received edition 58455aa54f228774dda9351d91345248cf1c21de; selected verse locus only, not additional independent discourse."
+        },
+        {
+          "id": "t210",
+          "relationship": "verse / resembling",
+          "status": "bounded",
+          "evidence": "IP-171; Recognizing the True Dhamma owner review d325cf126782940b86907edc1d6db56679ac676a",
+          "scope": "T IV564a19–26 and 562c27–29; indexed 14.13–17, 10.20; owner read printed loci not HTML vgns anchors."
+        },
+        {
+          "id": "t212",
+          "relationship": "verse / resembling",
+          "status": "bounded",
+          "evidence": "IP-171; Recognizing the True Dhamma owner review d325cf126782940b86907edc1d6db56679ac676a",
+          "scope": "T IV751a26–27,751b07–08,705a17–18,762b03–05; indexed 30.29–30,17.16,32.31; verse only, exclude explanations; HTML vgns anchors not verified."
+        },
+        {
+          "id": "t213",
+          "relationship": "verse / resembling",
+          "status": "bounded",
+          "evidence": "IP-171; Recognizing the True Dhamma owner review d325cf126782940b86907edc1d6db56679ac676a",
+          "scope": "T IV793b26–29,785b08–09,795c29–796a02; indexed 29.27–28,16.11,31.26; HTML vgns anchors not verified."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "an10.60",
+        "d38"
+      ],
+      "notes": "Frozen row203 AN10.60–D38, both directions in IP-64. Prior exact original reading reused, Q754 catalogue same translation, exact printed Q edition uncollated and not asserted a separately reviewed text.",
+      "endpoints": [
+        {
+          "id": "an10.60",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-64 direct primary",
+          "scope": "IP-64 full received Pāli 80 segments; §§4–13 aggregates, sense bases, bodily danger, active abandonment, dispassion, cessation, ninth anicchāsaññā, breathing."
+        },
+        {
+          "id": "d38",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-64 direct primary",
+          "scope": "IP-64 received electronic Dergé 34 276b1–279a2, opening mid-sentence in display, blob f5a246e7d5707c5d55b121ed34bd20de86907b85; ninth impermanence; calm and insight explicitly; apparent merged dispassion/cessation, no distinct ill-will clause securely identified."
+        }
+      ]
     }
   ],
   "counts": {
-    "families": 64,
+    "families": 66,
     "endpoint_dispositions_including_seed_groups_aliases_and_exclusions": {
-      "reviewed": 307,
-      "bounded": 359,
+      "reviewed": 320,
+      "bounded": 372,
       "unavailable": 42,
       "excluded": 59,
       "pending": 0
@@ -6079,6 +6283,7 @@
     "IP-167: AN5.57 related family frozen rows 310/490 and bounded fifth-reflection/Tocharian contextual controls dispositioned (owner original reviews reused, not fresh manuscript collation). DN14/DĀ1 and AvDh cross-referenced without duplicate counts. 52 families, 664 dispositions (222 reviewed,347 bounded,40 unavailable,55 excluded). SHT edition source pages remain inaccessible through current executor/browser/web; no source status promotion.",
     "IP-168: three aggregate families, frozen rows1072–1074/1727/1767–1768/1799/2383, 25 new dispositions (20 reviewed,3 bounded,2 unavailable). CO10 direct originals reused; D4094 Up9.001 electronic focal reread. SHT IV30a and Kha ii9a excerpts bounded, H150/69 and Zhang1996 original access gaps. Preserve Up9.001 not-self, temporal response variants, repeated form and no silent emendation. No independent manuscript collation. 55 families/689 dispositions; Tripāṭhī exact constituent review and live/visual QA remain open.",
     "IP-169: four new groups and one existing-family Gāndhārī witness; 19 added dispositions (15 reviewed,4 bounded), 59 families/708 entries. Frozen rows1572/1728/2105/5892/6329 and earlier SN22.101 rows553/1720/6787. Reader-link reconciliation detects remaining contextual source IDs; not all are missing reviews, reconcile by documented owner and exact relation scope. Tripāṭhī originals still await working executor; publication and visual QA open.",
-    "IP-170: five added groups and one existing-family contextual MA222; 59 dispositions, mainly exact prior owner/direct review reuse. SN43.1–44/SĀ890; SN46.54/57–76/SĀ741–747 (avoid duplicate SN46.68/SĀ742); SN47.46/SĀ637 and sectional/later relations; SN47.13–14/SĀ638–639/EĀ26.9; SN22.43/SĀ36 direct originals reread. 64 groups/767 entries. No new physical collation, four Tripāṭhī exact transcriptions and final render/live QA open."
+    "IP-170: five added groups and one existing-family contextual MA222; 59 dispositions, mainly exact prior owner/direct review reuse. SN43.1–44/SĀ890; SN46.54/57–76/SĀ741–747 (avoid duplicate SN46.68/SĀ742); SN47.46/SĀ637 and sectional/later relations; SN47.13–14/SĀ638–639/EĀ26.9; SN22.43/SĀ36 direct originals reread. 64 groups/767 entries. No new physical collation, four Tripāṭhī exact transcriptions and final render/live QA open.",
+    "IP-171: shared shore verses owner review + direct SĀ771; AN10.60/D38 exact received owner review, contextual SN45.155/SN48.54/SN45.140 reconciled. 66 families/793 dispositions. No new physical collation; Q754 printed edition uncollated. Remaining reader-link reconciliation (flexible perception and illness next), Tripāṭhī exact constituent transcriptions and final render/live QA open."
   ]
 }
