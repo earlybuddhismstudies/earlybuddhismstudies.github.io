@@ -3453,15 +3453,143 @@
           "evidence": "IP-120"
         }
       ]
+    },
+    {
+      "seeds": [
+        "sn22.33",
+        "sn22.34",
+        "sn22.33-34",
+        "sn35.101",
+        "sn35.102",
+        "sn35.138",
+        "sn35.139"
+      ],
+      "notes": "Frozen relationship index 7 parallel objects and duplicate mentions cnd19#49.1. Complete received six Pāli discourses and two Chinese originals inspected, grouped range alias not independent witness. Distinguish shared simile, formula-only versions and different object scopes. No later Niddesa doctrinal evidence.",
+      "endpoints": [
+        {
+          "id": "sn22.33",
+          "relationship": "seed / resembling",
+          "status": "reviewed",
+          "evidence": "IP-121",
+          "scope": "Whole original 1–2: five aggregates not yours, abandon for welfare/happiness; Jetavana grass/wood/branches/leaves simile, not self or self-owned."
+        },
+        {
+          "id": "sn22.34",
+          "relationship": "seed / resembling",
+          "status": "reviewed",
+          "evidence": "IP-121",
+          "scope": "Whole received 1.1–14, same aggregate instruction and abbreviated middle, no simile."
+        },
+        {
+          "id": "sn22.33-34 / sa269",
+          "relationship": "full range",
+          "status": "reviewed",
+          "evidence": "IP-121",
+          "scope": "T II70b02–c02 original; aggregate instruction/branches simile, questions impermanence/suffering/change, no self or self-owned, non-clinging/nirvāṇa. Range alias not additional Pāli witness."
+        },
+        {
+          "id": "sn35.101",
+          "relationship": "full with SĀ274 / resembling aggregate group",
+          "status": "reviewed",
+          "evidence": "IP-121",
+          "scope": "Whole 1–8: inner and outer fields, consciousness, contact, contact-conditioned pleasant/painful/neutral feelings; simile preserved; eye/tongue/mind as received, abbreviations not expanded."
+        },
+        {
+          "id": "sn35.102",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "evidence": "IP-121",
+          "scope": "Whole 1.1–21 same expanded sensory scope with ellipsis, no simile."
+        },
+        {
+          "id": "sn35.138",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "evidence": "IP-121",
+          "scope": "Whole 1.1–21 internal fields only in received text, grass/wood simile fully preserved."
+        },
+        {
+          "id": "sn35.139",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "evidence": "IP-121",
+          "scope": "Whole 1.1–15 external fields, grass/wood simile abbreviated, not silently restored."
+        },
+        {
+          "id": "sa274",
+          "relationship": "full SN35.101 / resembling grouped",
+          "status": "reviewed",
+          "evidence": "IP-121",
+          "scope": "T II73a03–22 whole received original; internal sense fields only, same simile, explicit impermanence/dukkha/non-self/non-appropriation/not clinging/nirvāṇa. Scope closer to SN35.138 than expanded SN35.101."
+        },
+        {
+          "id": "cnd19#49.1",
+          "relationship": "mentions (duplicate metadata)",
+          "status": "excluded",
+          "evidence": "IP-121",
+          "scope": "Later reception, no fresh original reading or independent early witness."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "mn109",
+        "sn22.82"
+      ],
+      "notes": "Frozen body object MN109/SĀ58/SN22.82/Up7.006; sectional MN109#10.1 to AN4.200#9.1/MN44#7.1/SN22.44#1.1/SN41.3#5.1 already examined IP-85. Old SC locator Up7.006 nyu54a1/thu95a3. Direct Tibetan excerpt D4094 nyu54a1–57a2; Q5595 edition not newly collated. Same Pāli tradition two received texts. Later mentions excluded.",
+      "endpoints": [
+        {
+          "id": "mn109",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-122",
+          "scope": "Whole Pāli 1–18: aggregates rooted in desire, clinging neither same nor separate and is desire/lust; conditional bases, future appropriation, self-views, gratification/danger/escape, wrong inference about kamma, discernment/dispassion/release; sixty liberated while instruction delivered."
+        },
+        {
+          "id": "sn22.82",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-122",
+          "scope": "Whole received Pāli 1–16 same ten-question teaching with abbreviations and concluding summary verse instead of explicit sixty liberated ending."
+        },
+        {
+          "id": "sa58",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-122",
+          "scope": "Whole T II14b12–15b04: desire root/origin/birth/contact, clinging relation variant, same causal basis, gratification/danger/escape before self-conceit (我慢), explicit right view (正見) through not-self/not-mine then disenchantment, dispassion, liberation. Many liberated, not specified sixty."
+        },
+        {
+          "id": "up7.006",
+          "relationship": "full quotation",
+          "status": "bounded",
+          "evidence": "IP-122",
+          "scope": "Direct D4094 nyu54a1–57a2 electronic (147 mngon pa nyu file lines 839–889 approx, exact folios), substantial quotation: evening setting, desire root and clinging, future form etc, four elements/contact/name-and-form, gratification/danger/escape, self-view, wrong kamma inference, impermanence and release from aggregates/suffering; many liberated. Peking Q5595 thu95a3 exact edition not collated."
+        },
+        {
+          "id": "an4.200#9.1 / mn44#7.1 / sn22.44#1.1 / sn41.3#5.1",
+          "relationship": "full section (grouped)",
+          "status": "bounded",
+          "evidence": "IP-85, IP-122",
+          "scope": "Previously checked original sections: four appropriation relations for each aggregate; former IP-85 not duplicated as independent source; SN22.44 calls arising of suffering, AN4.200 taking sides."
+        },
+        {
+          "id": "ne20#4.1 / ps1.2#65.1 / vb17#136.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-122",
+          "scope": "Later texts, metadata only, not independent early witnesses."
+        }
+      ]
     }
   ],
   "counts": {
-    "families": 34,
+    "families": 36,
     "endpoint_dispositions_including_seed_groups_aliases_and_exclusions": {
-      "reviewed": 161,
-      "bounded": 187,
+      "reviewed": 172,
+      "bounded": 189,
       "unavailable": 15,
-      "excluded": 43,
+      "excluded": 45,
       "pending": 35
     }
   },
@@ -3472,6 +3600,7 @@
     "Remaining path-group and gradual-training families, DN16 seven-group locus and recension-specific Sanskrit/Tibetan/Chinese inventory; SN45.8/SN45.21 body sets accounted IP-111; wider target discovery remains.",
     "SF134 secondary training spokes (not breathing witness); wider manuscript/edition identity gaps",
     "MN43/MĀ211, Up3.064/9.008 and contextual AN4.175/SĀ251/AN5.25 checked IP-116; Peking exact quotation edition not collated. SHT physical-page access remains open; 2016 catalogue confirmed and SBB ALTO URLs inaccessible in web-only mode, not a new text reading.",
-    "SN22.56/SĀ41, SN12.43–44/SN35.106–107 and SN46.3/68 direct comparison and owner reuse IP-118–120; remaining edition access and wider families still open."
+    "SN22.56/SĀ41, SN12.43–44/SN35.106–107 and SN46.3/68 direct comparison and owner reuse IP-118–120; remaining edition access and wider families still open.",
+    "SN22.33–34/SN35.101–102/138–139/SĀ269/274 and MN109/SN22.82/SĀ58/Up7.006 checked IP-121–122; Peking Q5595 thu95a3 edition uncollated. SF289 exact page fragment URLs and screenshot reattempt insufficient; no new plate findings."
   ]
 }
