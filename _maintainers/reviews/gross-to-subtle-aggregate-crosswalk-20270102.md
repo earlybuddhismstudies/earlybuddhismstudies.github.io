@@ -165,3 +165,24 @@ Exact source snapshot (focal loci above; full received text retrieval not comple
 - iti102: [source](https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/kn/iti/vagga11/iti102_root-pli-ms.json), blob 35bf2f10704c451a583fb099f4883569039b996d.
 
 65 families, 1304 family edges, 1287 unique directed catalogue triples, 66 manual records. Initial extraction provenance unchanged. Source audit and bilingual dependent pages updated. Public deployment not claimed.
+
+## Checkpoint 12 — name-and-form and edition handoff
+
+Directly checked focal original-text clauses and received context: SN 12.1–2 (Bilara f77b67d; §§2–3 and §11 respectively), SĀ 298 (T II 85a28–b02), EĀ 49.5 (T II 797b28–c01), T 124 (T I 547c08–12), D 211 (Derge 62, 124a.5–7), SF 165 (Tripāṭhī 16.7, same edited text as NidSa 16), SF 238 (§7, Vaidya 1961), and Arthaviniścaya §5.4 (Samtani 1971). The latter is a compilation; catalogue resembling relations and the combined SN 12.1–2 range are not new independent complete parallels. SF 256 is not in the pinned electronic file path; the separate EBS print review of pp. 374, 379 and 381 establishes scope, but not a verified focal name-and-form clause. Record that limit rather than absences. The EBS Peking dossier Q 5595 (owner blob f1090af7bc1dc3e2d1d74f06292b8282a863ed85) was reused: Up 3.064 tu 190b.7–191a.3; Up 9.008 thu 127a.3–127b.5; Up 3.059 tu 183b.7–186b.1. The source log identifies BDRC images and hashes; no new visual inspection or full diplomatic collation is claimed. Derge and Peking editions are not separate Indic witnesses.
+
+MN 64: the 24 December stage 3 audit reports reading SHT IX 2155 pp. 116–117 and identifies p. 116 n. 2, but the later Jhāna owner register (blob 00d9763081e664ed164dc3c5aae3ea1badd026e5) explicitly lists that edition as outstanding. This conflict is retained as a provenance uncertainty, not silently resolved. Direct confirmation of V 1279 is secure; IX 2155 requires renewed edition access. The Q 5595 thu 1a.1–4a.8 MN 64 quotation and the apparent missing negative in D ju 261a.2–3 could not be independently checked in the Peking print in this pass. Source access failed; no absence or reading is inferred.
+
+- sn12.1: Pinned bilara-data f77b67d root/pli/ms/sutta/sn/sn12/sn12.1_root-pli-ms.json blob 327350404d94ea1e1d66d1c61cc3144871647334.
+- sn12.2: Pinned bilara-data f77b67d root/pli/ms/sutta/sn/sn12/sn12.2_root-pli-ms.json blob 22fcfa11b9b556a038c35a3a5063023ed42921db.
+- sa298: Pinned sc-data 9bb38e6 html_text/lzh/sutta/sa/sa201-300/sa298.html blob f98410046e847d57b4660ecb613e04050e2692e5.
+- arv5: Pinned sc-data 9bb38e6 html_text/san/sutta/arv/arv5.html blob b0ade47a8e716b426ec2cbde4b21bbf3b1a41734.
+- d211: Pinned sc-data 9bb38e6 html_text/xct/sutta/d/d211.html blob a21d3561878c6fbf186469ba97686a91811a2266.
+- ea49.5: Pinned sc-data 9bb38e6 html_text/lzh/sutta/ea/ea49/ea49.5.html blob ccee3de49323b94ed0ab73f33a716c1113ca7cc7.
+- t124: Pinned sc-data 9bb38e6 html_text/lzh/sutta/sa-ot/t124.html blob 41d63aa7d336b9d2d9a863a4c30950ecf60e9ca7.
+- sf165: Pinned sc-data 9bb38e6 html_text/san/sutta/sf/sf165.html blob 0056cda6b6fe6c5101e9a29ff550c3551fca0ae3.
+- sf238: Pinned sc-data 9bb38e6 html_text/san/sutta/sf/sf238.html blob b4bf7dc16f6671340a573fdb0ce07e4d58f92855.
+
+- [Q 5595 prior original-print owner review](../contemplation-to-meditation-technique/q5595-sensory-wisdom-review-20270102.md), blob f1090af7bc1dc3e2d1d74f06292b8282a863ed85.
+- [SHT V owner record](../jhana/parallel-inventory-20261227/review-sht-v-1279-1332-1476-1333-1334-1352-20270102.md), blob 00d9763081e664ed164dc3c5aae3ea1badd026e5. Earlier audit claims IX direct, later record pending; unresolved.
+
+65 families, 1304 family edges, 1287 unique directed catalogue triples and 66 manual records unchanged. Bounded comparisons, no additional independent witness count. Public deployment not claimed.
