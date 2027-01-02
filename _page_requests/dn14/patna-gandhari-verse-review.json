@@ -1,0 +1,142 @@
+{
+  "date": "2027-01-02",
+  "scope": "Source research, not reader drafting or publication approval. Source retrieval via GitHub pinned originals and public web edition scans; executor offline. Frozen EBS catalogue 80 UIDs/223 directed links unchanged.",
+  "ebs_first": {
+    "inventory_blob": "5fb351385a4c319c873660df1eae894fcae9010d",
+    "previous_review": "_maintainers/jhana/parallel-inventory-20261227/review-dn14-20270102.md",
+    "gap": "Patna 357 unusual reading required precise printed apparatus. Cone p165 pointed to an unregistered Niya 510 verse witness; Salomon's 2023 original edition identified another mnemonic text.",
+    "originals": [
+      {
+        "id": "DN14:3.28.1–15",
+        "sha": "cedafa40199a91d827c61f553a83ce99d5da03cf",
+        "source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/dn/dn14_root-pli-ms.json"
+      },
+      {
+        "id": "PDhp239:1–2",
+        "sha": "7ee90e7632bc3b6fb1fd970cc0f0b3db96257739",
+        "source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pra/pts/sutta/pdhp/pdhp239-260_root-pra-pts.json"
+      },
+      {
+        "id": "PDhp357:1–2",
+        "sha": "58b00e61e504f59440d0b64af03056d52273b353",
+        "source": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pra/pts/sutta/pdhp/pdhp342-357_root-pra-pts.json"
+      }
+    ]
+  },
+  "print_reviews": [
+    {
+      "source": "https://palitextsociety.org/wp-content/uploads/2024/12/JPTS_XIII_5.pdf",
+      "citation": "Margaret Cone, Patna Dharmapada Part I: Text, JPTS XIII (1989), 101–217",
+      "review": "Visual scan p101 (basis), pp102–103 (method), p165 (239), p197–198 (357, apparatus). Page URLs PDF page 1,2,33,49,50 respectively.",
+      "findings": [
+        {
+          "id": "PDhp239",
+          "manuscript": "13 B ii",
+          "reference": "p165",
+          "scope": "Complete patience/non-harm verse; parallels DN14:3.28.2–5; Cone also lists Khar. Inscr. 510."
+        },
+        {
+          "id": "PDhp357",
+          "manuscript": "19 A ii",
+          "reference": "pp197–198",
+          "printed_lemma": "kuśalassa apasaṃpadā",
+          "apparatus": "Sh upasampadā; MS apasaṃpadā reported by Sh; Cone notes end of line unclear and possible kuśalassu reading. R358; Roth omits sa- in c according to Cone.",
+          "digital_transcription": "kuśalassa apasaṁpadā; sacittapariyodamanaṁ",
+          "print_comparison": "sacittapayirodamanaṃ in actual image; PTS indexed OCR erroneously displayed upasampadā and pariyodamanaṃ, not proof of alternate edition. GRETIL Cone-based text is consistent with image.",
+          "limits": "No direct manuscript photograph, no direct other-edition inspection. No certainty about underlying akṣaras; no emendation or doctrinal reversal."
+        }
+      ]
+    },
+    {
+      "source": "https://www.jstage.jst.go.jp/article/ibk1952/45/2/45_2_860/_pdf/-char/ja",
+      "citation": "Toshitaka Hasuike, 新疆ニヤ遺跡出土の仏教文献について（2）, 印度學佛教學研究 45(2), 1997, pp860–856 (descending)",
+      "review": "Full extracted article read; pp859,858 comparison tables visually checked. P856 discussed via indexed text; visual retrieval failed.",
+      "id": "CKD510",
+      "relation_rows": [
+        {
+          "group": 1,
+          "dn14": "3.28.2–5",
+          "content": "patience/forbearance, supreme nirvāṇa, non-harm of renunciant"
+        },
+        {
+          "group": 3,
+          "dn14": "3.28.10–15",
+          "content": "non-reviling/non-harm, pātimokṣa restraint, measured food, secluded accommodation, higher-mind effort; damaged readings"
+        },
+        {
+          "group": 6,
+          "dn14": "3.28.6–9",
+          "content": "avoid evil, damaged middle half-line, training/purification of own mind, teaching of Buddhas"
+        }
+      ],
+      "limits": "1997 printed comparative transcription, not 1927 first edition or tablet photograph. Earlier school-affiliation and sixth group interpretation argued, not proven."
+    },
+    {
+      "source": "https://iriab.soka.ac.jp/content/pdf/bppb/Vol.%20XV.%20Noriyuki%20Kudo%2C%20%C5%9A%C4%81ntamati%E1%B8%A5%E2%80%93Manuscripts%20for%20Life%20%282023%29%20ISBN%20978-4-904234-21-1.pdf#page=339",
+      "citation": "Richard Salomon, The Prātimokṣa Verses of the Seven Buddhas in a New Gandharan Manuscript, Śāntamatiḥ, BPPB XV (2023), pp303–318",
+      "review": "Indexed original edition excerpts pp303–309, table pp311–313 and discussion pp313–315; photograph screenshot inaccessible. Printed edition not glyph-check.",
+      "id": "frame 22 ll21–24",
+      "relation_rows": [
+        {
+          "line": "21a",
+          "dn14": "3.28.2–5",
+          "cue": "[kṣ](*a)ti",
+          "attribution": "Vipaśyin",
+          "limit": "first syllable damaged; cue only"
+        },
+        {
+          "line": "21b",
+          "dn14": "3.28.10–15",
+          "cue": "aṇovavadi",
+          "attribution": "Viśvabhū",
+          "limit": "cue only; do not infer entire rest of verse"
+        },
+        {
+          "line": "22e",
+          "dn14": "3.28.6–9",
+          "cue": "sarvaṇa pavani agarya",
+          "attribution": "Kāśyapa",
+          "limit": "avoid evil cue; no equivalent of kusalassa upasampadā or purification preserved in this cue"
+        },
+        {
+          "line": "22d",
+          "dn14": "related not identical",
+          "cue": "aśicedasa",
+          "attribution": "Koṇāgamuni",
+          "limit": "separate higher-mind verse; not numbered jhāna"
+        }
+      ],
+      "limits": "Four remaining cues include Śikhin, Krakucchanda (damaged name), Gotama (partly restored), plus homage to seven liberated Buddhas ll23–24; no new complete discourse, no proof single school; poem's relation to coda and precise date uncertain."
+    }
+  ],
+  "access": [
+    {
+      "source": "https://idp.bl.uk/references/NiyaDocuments_2014/?page=2",
+      "status": "identity via IDP reference list",
+      "id": "Or.8211/1388 = CKD510",
+      "details": "Exact collection URL https://idp.bl.uk/collection/2CD3DD0660E2462FB95AEB4A3F90D913/ inaccessible via web tool; legacy gandhari.org CKD0510 transcription link also inaccessible."
+    },
+    {
+      "source": "https://ci.nii.ac.jp/ncid/BA4857912X",
+      "status": "1927 first-edition metadata only",
+      "details": "Boyer/Rapson/Senart Pt2 pp184–185; no first edition retrieved."
+    },
+    {
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/dhppat_u.htm",
+      "status": "secondary digital transcription checked",
+      "details": "Header attributes source to Cone 1989, GRETIL 357 confirms print's critical words; not a new manuscript."
+    }
+  ],
+  "propagation": [
+    "DN14 draft: comparative-study and textual-analysis fragments, witness classification and source refs; no complete Gāndhārī counterpart.",
+    "Uddāna (texts/collections/uddana.html): frame22 physical distinction between cues and full verses, mnemonic role as interpretation.",
+    "Vinaya Ethical Purification and Pāli concept Sīla; Ethical Purification thematic study: stanza traditions and uncertain Patna reading, no unsupported rejection of wholesome undertaking.",
+    "From Ethical Purification to Jhāna and Jhāna: relevant existing verse comparisons; do not equate higher-mind cue with specific numbered attainment.",
+    "Recognizing the True Dhamma and lay/Going Forth only where actual existing evidence relates; source-context and Dīgha collection guide."
+  ],
+  "limits": [
+    "No source hash for external PDF because executor unavailable; exact edition/page URLs and visual/extracted distinctions recorded.",
+    "Need full CKD510 primary transcription and image; frame22 plate29 and relevant remaining notes/revised edition; earlier Patna editions and photograph if accessible. More Chinese Vinaya and EĀ seven-Buddha stanza loci led by Hasuike; related Khotan Dharmapada vv52,271,292 are not direct DN14 stanza counterparts according to Salomon n10; keep related, not full witnesses.",
+    "No memory-ledger append because #128 open and full validation unavailable; no public changes this pass. Prior #255 new content live not verified."
+  ]
+}
