@@ -158,3 +158,7 @@ Founder request, 28 December 2026. Extend **Early Buddhist Texts** with a chrono
 ## 2 January 2027 — First Mātṛkā expansion (cues 1–56)
 
 [uddana-uttaragrantha-matrka-first-expansion-20270102.json](uddana-uttaragrantha-matrka-first-expansion-20270102.json): sequential D/Q content comparison, 55 identifiable content relations, one unresolved independent cue and one extra Q cue with both explanations; 13 selected print surfaces. Q negative-question omission, ordination chronology as received claim, two training triples, poṣadha, speech, and context-specific restoration. Remaining 77 cues and later divisions open.
+
+## 2 January 2027 — First Mātṛkā division content review completed
+
+[uddana-uttaragrantha-matrka-first-complete-20270102.json](uddana-uttaragrantha-matrka-first-complete-20270102.json): remaining 77 cue relations, 25 selected physical print surfaces examined/re-examined; 132/133 identifiable content relations across both registers, cue 51 unresolved as separate question, one extra Q cue and one missing Q cue with corresponding explanations; contextual famine and regional exceptions; property distinctions, medical wording variant and apparent Q authentication conclusion variation (not fully resolved). Later divisions and cross-recension collation remain open.
