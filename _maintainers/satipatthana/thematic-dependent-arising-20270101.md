@@ -208,3 +208,7 @@ IP-149–150 reuse G20's documented EBT original review: Snp3.12 full Pāli 2–
 
 ### #90 cross-study checkpoint 53 — restored SF289 printed access
 IP-151 directly reads five previously unavailable BLSF I page entries; Or.15003/236 p137 has damaged truth and cessation wording (MPS 3.3–9), not an intact list or explicit satipaṭṭhāna equation. Other fragments preserve narrative/holy-life material. No new #82 doctrinal grade or exclusive definition; remaining SHT constituents reopen on exact image access.
+
+
+### #90 cross-study checkpoint 54 — SHT printed readings
+IP-152: SHT I 588/592 (pp261,263) bounded printed Mahāsudarśana evidence associates mortality/abandonment of attachment with goodwill and equanimity; not explicit jhāna or complete fourfold list. SHT790 distinguishes Vṛji non-decline from awakening groups; SHT789 tentative attribution and restorations prevent inference of three-round truths. No graph identity, new doctrinal grade or fixed sequence. Nine formerly unavailable entries reopened, two newly identified correction-volume constituents bounded. No explicit four-field/twelve-link equation. Missing portions unknown.

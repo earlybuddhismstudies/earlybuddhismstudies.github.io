@@ -9,8 +9,8 @@
     "out_of_scope": 959,
     "bounded_candidate_universe": 684,
     "flagged_before": 38,
-    "flagged_after": 32,
-    "additional_dispositions": 6
+    "flagged_after": 30,
+    "additional_dispositions": 8
   },
   "direct_originals": [
     {
@@ -54,6 +54,29 @@
       "path": "html_text/san/sutta/lal/lal17.html",
       "blob": "2d6acd75cf3c324c817c088c1611cfceb92ca69f",
       "locus": "SC16–23,44–47"
+    },
+    {
+      "source": "Q5595 tu 7b3–8a8, 8b1–5 context (Up1.005)",
+      "access": "Direct visual inspection of digitized Peking woodblock, original images downloaded; folio assignment checked against rKTs map. Contrast crop used for reading; original images hashed.",
+      "images": [
+        {
+          "folio": "7b",
+          "url": "https://iiif.bdrc.io/bdr:I1KG13326::I1KG133260018.jpg/full/max/0/default.jpg",
+          "sha256": "abc5d8806c28edd92967c9dd2e1c6f7e59edac53e629c6c0a18967614066a81b"
+        },
+        {
+          "folio": "8a",
+          "url": "https://iiif.bdrc.io/bdr:I1KG13326::I1KG133260019.jpg/full/max/0/default.jpg",
+          "sha256": "59e6f36ea51452cdad143e0c31bdca4ce3285b9a678495a9b19d4977ab4a6bf7"
+        },
+        {
+          "folio": "8b",
+          "url": "https://iiif.bdrc.io/bdr:I1KG13326::I1KG133260020.jpg/full/max/0/default.jpg",
+          "sha256": "5e3678a034ca8d4f472713825ad178808efaadaefbc6a6b5e6e111193d0419e4"
+        }
+      ],
+      "findings": "D4094 ju6b3–7b2 electronic Derge, and directly visually inspected printed Peking Q5595 tu7b3–8a8 (I1KG13326 scans 18–19, next page 8b scan 20 also checked): identity as five appropriated aggregates 7b4–5; origination/cessation 7b5–7; four self-relations 7b7–8a4; ordinary vs appropriated aggregates 8a5–8, with/without influxes and appropriation 8a7–8. Aligns MĀ210 T I788b17–23 rather than question in MN44 §6 clinging vs aggregates subject to clinging. Two printed editions of the same quotation, no separate early discourse; limited focal reading, not diplomatic collation.",
+      "limits": "Focal reading; not all graph forms transcribed, no full dialogue collation. Derge identity section is electronic, not newly checked in woodblock. Q MN64 and MN136 downloaded but not yet visually checked."
     }
   ],
   "supplemental_relations": {
@@ -80,6 +103,10 @@
     "sht-sutta28": [
       "series-reused-printed-edition-other-narrative",
       "Prior EBS chapter 17 original printed checks, SHT III931 pp186–187 (931a dry wood and return to sustenance; 931b stūpas) and 997 pp258–259 (A welfare/approach/confidence; B separate Bodharājakumāra opening). No surviving divine-eye / three-knowledge sequence established; plates not inspected. Reused, not a fresh reading."
+    ],
+    "up1.005": [
+      "chapter-16-direct-edition-comparison-bounded",
+      "D4094 ju6b3–7b2 electronic Derge, and directly visually inspected printed Peking Q5595 tu7b3–8a8 (I1KG13326 scans 18–19, next page 8b scan 20 also checked): identity as five appropriated aggregates 7b4–5; origination/cessation 7b5–7; four self-relations 7b7–8a4; ordinary vs appropriated aggregates 8a5–8, with/without influxes and appropriation 8a7–8. Aligns MĀ210 T I788b17–23 rather than question in MN44 §6 clinging vs aggregates subject to clinging. Two printed editions of the same quotation, no separate early discourse; limited focal reading, not diplomatic collation."
     ]
   },
   "bibliographic_checks": {
@@ -217,14 +244,6 @@
     {
       "relation": [
         "resembling",
-        "ma210",
-        "up1.005"
-      ],
-      "audit_status": "chapter-16-bounded-original-open-independent-edition"
-    },
-    {
-      "relation": [
-        "resembling",
         "mn12",
         "sf142"
       ],
@@ -263,14 +282,6 @@
         "up5.003"
       ],
       "audit_status": "chapter-07-bounded-original-open-independent-edition"
-    },
-    {
-      "relation": [
-        "resembling",
-        "mn44",
-        "up1.005"
-      ],
-      "audit_status": "chapter-16-bounded-original-open-independent-edition"
     },
     {
       "relation": [
