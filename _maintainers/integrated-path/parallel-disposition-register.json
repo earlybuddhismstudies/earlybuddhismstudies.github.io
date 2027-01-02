@@ -2,7 +2,7 @@
   "schema_version": 1,
   "study": "one-path-many-perspectives",
   "issue": 90,
-  "scope": "Endpoint disposition audit for 45 explicitly bounded families or related-target subfamilies, including contextual Arthavistara inventory; not all project families. Exact frozen keys, both directions, body and sectional relations included where indexed; newly identified owner leads explicitly labeled. Duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation. Dispositions are not a count of independent recensions. All inventoried AvDh leads have a bounded or access disposition; unread separate editions, wider target discovery and independent specialist collation are not exhausted.",
+  "scope": "Endpoint disposition audit for 46 explicitly bounded families or related-target subfamilies, including contextual Arthavistara inventory; not all project families. Exact frozen keys, both directions, body and sectional relations included where indexed; newly identified owner leads explicitly labeled. Duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation. Dispositions are not a count of independent recensions. Newly inventoried AvDh edition leads are pending direct reading; unread separate editions, wider target discovery and independent specialist collation are not exhausted.",
   "parallel_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
   "primary_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
   "status_vocabulary": {
@@ -3977,7 +3977,7 @@
       "seeds": [
         "Arthavistara-dharmaparyāya (D318/T97/T98)"
       ],
-      "notes": "Explicit contextual family, not a purported full parallel to one Pāli path list. IP-140–146 exact owner and bounded primary edition comparisons, catalogue/access dispositions. Shelfmark aliases not independently collated; counts not independent witnesses. Mongolian editions document later Tibetan-derived transmission, not independent early recensions.",
+      "notes": "Explicit contextual family, not a purported full parallel to one Pāli path list. IP-140–146 exact owner and bounded primary edition comparisons, catalogue/access dispositions. Shelfmark aliases not independently collated; counts not independent witnesses. Mongolian editions document later Tibetan-derived transmission, not independent early recensions. IP-159 rKTs K318 22 catalogue entries (including modern Pedurma apparatus); 18 additional entries, not independent early recensions. H/N/Q/S selected readings; 16 other edition leads pending.",
       "endpoints": [
         {
           "id": "d318",
@@ -4031,9 +4031,9 @@
         {
           "id": "Q984",
           "relationship": "Peking edition",
-          "status": "unavailable",
-          "evidence": "IP-140–141",
-          "scope": "Catalogue only in IP-140, exact print not obtained by owner"
+          "status": "bounded",
+          "evidence": "IP-140–141; IP-159",
+          "scope": "mdo sna tshogs 197b.6–203a.5; MW1PD96684/1PD106740; mdo sna tshogs 197b.6–203a.5; MW3CN1094/3CN1184. Direct Peking 1737 scan selected folios Q198a–b, 200b, 201a–b, 203a; Q198b defilement abandonment, collection, calming, aggregate impermanence and truths; Q201a–b twenty-two recurring monastic reflections, conduct, seclusion, aggregates, fruits, aging/sickness/death/separation and kamma ownership; Q203a joy, tranquility, ease, collection, ten non-trainee factors followed by short ending. No whole edition collation or reading of second copy. https://iiif.bdrc.io/bdr:I1PD106740::I1PD1067400404.jpg/full/full/0/default.jpg ; https://iiif.bdrc.io/bdr:I1PD106740::I1PD1067400405.jpg/full/full/0/default.jpg ; https://iiif.bdrc.io/bdr:I1PD106740::I1PD1067400408.jpg/full/full/0/default.jpg"
         },
         {
           "id": "Hartmann 1991 AvDh full edition",
@@ -4053,8 +4053,8 @@
           "id": "SHT 164d (K 452)",
           "relationship": "identified manuscript/edition lead",
           "status": "bounded",
-          "evidence": "IP-145; IP-158",
-          "scope": "SHT I p93, K452; https://content.staatsbibliothek-berlin.de/dc/1879627078-0179/full/full/0/default.jpg. Printed transcription OCR consulted; visual confirmation not secured. dB damaged skandha vyā and other syllables; later AvDh attribution Hartmann 1989 p42, earlier unidentified. No coherent surviving sentence or independent doctrinal inference."
+          "evidence": "IP-145; IP-158; IP-159",
+          "scope": "SHT I p93, K452; https://content.staatsbibliothek-berlin.de/dc/1879627078-0179/full/full/0/default.jpg. Printed transcription and visual printed edition now checked (IP-159). dB damaged skandha vyā and other syllables; later AvDh attribution Hartmann 1989 p42, earlier unidentified. No coherent surviving sentence or independent doctrinal inference. Visual printed p93 checked; damaged skandha vyā and syllables of nirabhimā, merit-fruit and sabrahmac; no coherent proposition; no manuscript plate collation."
         },
         {
           "id": "SHT 168 (K 484, 26)",
@@ -4074,8 +4074,8 @@
           "id": "SHT 186 (K 905, three)",
           "relationship": "identified manuscript/edition lead",
           "status": "bounded",
-          "evidence": "IP-145; IP-158",
-          "scope": "SHT I p105, K905; https://content.staatsbibliothek-berlin.de/dc/1879627078-0191/full/full/0/default.jpg. Printed transcription OCR consulted, not independently visually confirmed. b preserves prāmodyavastu, joy for faithful one when Buddha removes painful/unwholesome and brings pleasant/wholesome dharmas, editor compares MN I447. c damaged other practice traces; a Daśottara MSS15/16 not directly read. Hartmann 1989 p42 identifies b as AvDh contextual witness; incomplete grouped review, no independent full list or plate collation."
+          "evidence": "IP-145; IP-158; IP-159",
+          "scope": "SHT I p105, K905; https://content.staatsbibliothek-berlin.de/dc/1879627078-0191/full/full/0/default.jpg. Printed transcription and visual printed edition now checked (IP-159). b preserves prāmodyavastu, joy for faithful one when Buddha removes painful/unwholesome and brings pleasant/wholesome dharmas, editor compares MN I447. c damaged other practice traces; a Daśottara MSS15/16 not directly read. Hartmann 1989 p42 identifies b as AvDh contextual witness; incomplete grouped review, no independent full list or plate collation. Visual printed p105 checked, b V1–5/R1–5 joy bases and painful/unwholesome removal, pleasant/wholesome promotion; c A2 samyagyoniśa, A3 damaged twenty-dharma trace, B2 duṣkṛtakarmantatāḥ; a Daśottara reference not direct original reading. No coherent complete list."
         },
         {
           "id": "SHT 505/3 (S 473 group)",
@@ -4109,8 +4109,8 @@
           "id": "SHT 1136a (SG 788)",
           "relationship": "identified manuscript/edition lead",
           "status": "bounded",
-          "evidence": "IP-145; IP-158",
-          "scope": "SHT V pp130–131, Sg788; https://content.staatsbibliothek-berlin.de/dc/187961670X-0142/full/full/0/default.jpg ; https://content.staatsbibliothek-berlin.de/dc/187961670X-0143/full/full/0/default.jpg. Printed transcription OCR consulted; p131 detailed reading not independently visually confirmed. aA damaged maturation, perception, lost mindfulness, listening; aB damaged duḥkhasaṃjñā, rasatṛṣṇā, manasikāra, three beneficial dharmas and heedfulness. Hartmann 1989 p42 later AvDh attribution; earlier edition unidentified, b separate. No intact list or inference from OCR uncertain readings."
+          "evidence": "IP-145; IP-158; IP-159",
+          "scope": "SHT V pp130–131, Sg788; https://content.staatsbibliothek-berlin.de/dc/187961670X-0142/full/full/0/default.jpg ; https://content.staatsbibliothek-berlin.de/dc/187961670X-0143/full/full/0/default.jpg. Printed transcription and visual printed edition now checked (IP-159). aA damaged maturation, perception, lost mindfulness, listening; aB damaged duḥkhasaṃjñā, rasatṛṣṇā, manasikāra, three beneficial dharmas and heedfulness. Hartmann 1989 p42 later AvDh attribution; earlier edition unidentified, b separate. No intact list or inference from OCR uncertain readings. Visual printed p131 checked: aA1 maturation, A5 lost mindfulness, A6 damaged listening (n6 explicitly cannot restore dharma-śuśrūṣā); B1 duḥkhasaṃjñā, B2 rasatṛṣṇā, B3 [a]manasikāraḥ (initial a editorial, not positive attention), B5 trayo dharmā bahukarā (n9 Daśo III.1), B6 apramādaḥ. No intact formula; separate b Ānanda trace."
         },
         {
           "id": "T III M 162 (Mz645; AtüH I 6d; TT VIII G Blatt B)",
@@ -4213,9 +4213,9 @@
         {
           "id": "sTog manuscript Kanjur",
           "relationship": "related Tibetan edition",
-          "status": "unavailable",
-          "evidence": "IP-145",
-          "scope": "Hartmann1996 pp70–71 reports incomplete ending, Tibetan original not obtained by exact title/edition search."
+          "status": "bounded",
+          "evidence": "IP-145; IP-159",
+          "scope": "Hartmann1996 pp70–71 reports incomplete ending. rKTs S177 MW22083/3777 mdo sde 409a6–416a7. Direct Stog manuscript scans 413a, 414a and 416a visually checked; S414a lines5–7 recurring mortality/aging/illness, separation and kamma ownership; S416a lines5–7 right path/non-trainee factors followed by short ending. No whole sequence or diplomatic collation; S409b retrieved but not visually checked. https://iiif.bdrc.io/bdr:I3777::37770843.tif/full/full/0/default.jpg ; https://iiif.bdrc.io/bdr:I3777::37770847.tif/full/full/0/default.jpg"
         },
         {
           "id": "Toyo Bunko Tokyo manuscript Kanjur",
@@ -4335,6 +4335,132 @@
           "status": "bounded",
           "evidence": "IP-147",
           "scope": "Ethical purification owner read secondary quotation: ten non-trainee factors followed by partial obtaining/endowment and five/six/one/four formula; exact Gilgit identification not independently established, direct facsimile and full edition still unavailable. No claim independent recension or reading of entire primary edition."
+        },
+        {
+          "id": "A336 (Pedurma Kanjur)",
+          "relationship": "modern comparative edition/apparatus, not independent witness",
+          "status": "pending",
+          "evidence": "IP-159",
+          "scope": "1 535.1–547.25; MW1PD96682/1PD96855. https://www.rkts.org/data/catalogs/K/K318.xml. Catalogue identity and exact locus only; no original text or independent recension claim. Access and collation pending."
+        },
+        {
+          "id": "B325 (Berlin Kanjur)",
+          "relationship": "Tibetan canonical edition/manuscript, same translation family",
+          "status": "pending",
+          "evidence": "IP-159",
+          "scope": "mdo sde 256a.5–263b.1; MW1BL2/1BL1-80. https://www.rkts.org/data/catalogs/K/K318.xml. Catalogue identity and exact locus only; no original text or independent recension claim. Access and collation pending."
+        },
+        {
+          "id": "C957 (Cone Kanjur)",
+          "relationship": "Tibetan canonical edition/manuscript, same translation family",
+          "status": "pending",
+          "evidence": "IP-159",
+          "scope": "mdo 231b.3–237b.6; MW1PD96685/1PD105115; mdo 231b.3–237b.6; MWEAP1034-2-2/EAP1034-2-2-52. https://www.rkts.org/data/catalogs/K/K318.xml. Catalogue identity and exact locus only; no original text or independent recension claim. Access and collation pending."
+        },
+        {
+          "id": "Cz089-011 (Chizhing Kanjur)",
+          "relationship": "Tibetan canonical edition/manuscript, same translation family",
+          "status": "pending",
+          "evidence": "IP-159",
+          "scope": "mdo sde 443a.4–451a.7; MWEAP570-4-1/EAP570-4-1-89. https://www.rkts.org/data/catalogs/K/K318.xml. Catalogue identity and exact locus only; no original text or independent recension claim. Access and collation pending."
+        },
+        {
+          "id": "Dd054-018 (Dodedrak Kanjur)",
+          "relationship": "Tibetan canonical edition/manuscript, same translation family",
+          "status": "pending",
+          "evidence": "IP-159",
+          "scope": "mdo sde 238a.6–244a.6; MWEAP570-5-1/EAP570-5-1-54. https://www.rkts.org/data/catalogs/K/K318.xml. Catalogue identity and exact locus only; no original text or independent recension claim. Access and collation pending."
+        },
+        {
+          "id": "Dk041-011 (Dongkarla Kanjur)",
+          "relationship": "Tibetan canonical edition/manuscript, same translation family",
+          "status": "pending",
+          "evidence": "IP-159",
+          "scope": "mdo sde 468a.7–477a.7; MWEAP570-1-1/EAP570-1-1-41. https://www.rkts.org/data/catalogs/K/K318.xml. Catalogue identity and exact locus only; no original text or independent recension claim. Access and collation pending."
+        },
+        {
+          "id": "Dr986 (Peking Dragon Kanjur)",
+          "relationship": "Tibetan canonical edition/manuscript, same translation family",
+          "status": "pending",
+          "evidence": "IP-159",
+          "scope": "mdo 286b.1–294a.2; MWNPM1/NPM88. https://www.rkts.org/data/catalogs/K/K318.xml. Catalogue identity and exact locus only; no original text or independent recension claim. Access and collation pending."
+        },
+        {
+          "id": "H322 (Lhasa Kanjur)",
+          "relationship": "Tibetan canonical edition/manuscript, same translation family",
+          "status": "bounded",
+          "evidence": "IP-159",
+          "scope": "mdo sde 289a.1–297a.7; MW26071/4098. https://www.rkts.org/data/catalogs/K/K318.xml. Direct rKTs e-text https://www.rkts.org/data/etexts/1H/072.txt, delimited text and selected loci 290a3–291a5, 292a7–b6, 293b5–294b6, 295b4–297a7. Ethical reflection, listening, removal of defilements, collectedness, aggregates, four truths, distinct perceptions, twenty-two recurring monastic reflections, mortality/separation/kamma ownership, breath and mindfulness establishments separately named, gladness-to-collection sequence, ten non-trainee factors and short ending. Print H294b visually spot-checked, not diplomatic collation; transcription errors not established variants. "
+        },
+        {
+          "id": "J258 (Lithang Kanjur)",
+          "relationship": "Tibetan canonical edition/manuscript, same translation family",
+          "status": "pending",
+          "evidence": "IP-159",
+          "scope": "mdo sde 202b.2–208a.2; MW4CZ7445/1KG9934. https://www.rkts.org/data/catalogs/K/K318.xml. Catalogue identity and exact locus only; no original text or independent recension claim. Access and collation pending."
+        },
+        {
+          "id": "N303 (Narthang Kanjur)",
+          "relationship": "Tibetan canonical edition/manuscript, same translation family",
+          "status": "bounded",
+          "evidence": "IP-159",
+          "scope": "mdo sde 295b.1–303b.6; MW22703/5475; mdo sde 295b.1–303b.6; MW2KG5014/2KG212630. https://www.rkts.org/data/catalogs/K/K318.xml. Direct rKTs e-text https://www.rkts.org/data/etexts/1N/072.txt, delimited text and selected loci 296b3–297b5, 298b7–299a6, 300a5–301a5, 302a3–303b6. Ethical reflection, listening, removal of defilements, collectedness, aggregates, four truths, distinct perceptions, twenty-two recurring monastic reflections, mortality/separation/kamma ownership, breath and mindfulness establishments separately named, gladness-to-collection sequence, ten non-trainee factors and short ending. Print N301a (partly poor legibility) visually spot-checked, not diplomatic collation; transcription errors not established variants. Second copy not read."
+        },
+        {
+          "id": "Np019-011 (Neyphug Kanjur)",
+          "relationship": "Tibetan canonical edition/manuscript, same translation family",
+          "status": "pending",
+          "evidence": "IP-159",
+          "scope": "mdo sde 417a.5–425a.7; MWEAP310-2-1/EAP310-2-1-19. https://www.rkts.org/data/catalogs/K/K318.xml. Catalogue identity and exact locus only; no original text or independent recension claim. Access and collation pending."
+        },
+        {
+          "id": "Pj068-018 (Phajoding Ogmin Kanjur)",
+          "relationship": "Tibetan canonical edition/manuscript, same translation family",
+          "status": "pending",
+          "evidence": "IP-159",
+          "scope": "mdo sde 233a.7–240b.3; MWEAP570-6-1/EAP570-6-1-68. https://www.rkts.org/data/catalogs/K/K318.xml. Catalogue identity and exact locus only; no original text or independent recension claim. Access and collation pending."
+        },
+        {
+          "id": "Pz068-018 (Phajoding Khangsang Kanjur)",
+          "relationship": "Tibetan canonical edition/manuscript, same translation family",
+          "status": "pending",
+          "evidence": "IP-159",
+          "scope": "mdo sde 201b.2–207a.4; MWEAP570-7-1/EAP570-7-1-68. https://www.rkts.org/data/catalogs/K/K318.xml. Catalogue identity and exact locus only; no original text or independent recension claim. Access and collation pending."
+        },
+        {
+          "id": "R318 (Ragya Kanjur)",
+          "relationship": "Tibetan canonical edition/manuscript, same translation family",
+          "status": "pending",
+          "evidence": "IP-159",
+          "scope": "mdo sde 188a.7–193b.7; MW2PD17098/2PD17336. https://www.rkts.org/data/catalogs/K/K318.xml. Catalogue identity and exact locus only; no original text or independent recension claim. Access and collation pending."
+        },
+        {
+          "id": "Ty037-010 (Tashiyangtse Kanjur)",
+          "relationship": "Tibetan canonical edition/manuscript, same translation family",
+          "status": "pending",
+          "evidence": "IP-159",
+          "scope": "mdo sde 411a.3–419a.7; MW2KG209840/2KG209899. https://www.rkts.org/data/catalogs/K/K318.xml. Catalogue identity and exact locus only; no original text or independent recension claim. Access and collation pending."
+        },
+        {
+          "id": "U318 (Urga Kanjur)",
+          "relationship": "Tibetan canonical edition/manuscript, same translation family",
+          "status": "pending",
+          "evidence": "IP-159",
+          "scope": "mdo sde 188a.7–193b.7; MW1BL4/1BL292; mdo sde 188a.7–193b.7; MW29468/5366. https://www.rkts.org/data/catalogs/K/K318.xml. Catalogue identity and exact locus only; no original text or independent recension claim. Access and collation pending."
+        },
+        {
+          "id": "V226 (Ulaanbaatar Kanjur)",
+          "relationship": "Tibetan canonical edition/manuscript, same translation family",
+          "status": "pending",
+          "evidence": "IP-159",
+          "scope": "mdo sde 361a.7–368a.7; MW1KG14700/1KG86297. https://www.rkts.org/data/catalogs/K/K318.xml. Catalogue identity and exact locus only; no original text or independent recension claim. Access and collation pending."
+        },
+        {
+          "id": "Z208 (Shey Kanjur)",
+          "relationship": "Tibetan canonical edition/manuscript, same translation family",
+          "status": "pending",
+          "evidence": "IP-159",
+          "scope": "mdo sde 431b.5–439a.7; MW1PD127393/1PD127525. https://www.rkts.org/data/catalogs/K/K318.xml. Catalogue identity and exact locus only; no original text or independent recension claim. Access and collation pending."
         }
       ]
     },
@@ -4514,10 +4640,10 @@
     "families": 46,
     "endpoint_dispositions_including_seed_groups_aliases_and_exclusions": {
       "reviewed": 187,
-      "bounded": 297,
-      "unavailable": 42,
+      "bounded": 301,
+      "unavailable": 40,
       "excluded": 49,
-      "pending": 0
+      "pending": 16
     }
   },
   "next_scope": [
@@ -4545,6 +4671,7 @@
     "IP-153: five SHT I constituents reopened to bounded, one new SHT512 MPS grouped catalogue lead unavailable, SHT6 correction read but text still unavailable. SHT618 (p274–275 likely), 684 (p310), 685.119R–120 (p311 catalogue, original later edition), 694 locate exact printed transcriptions next. SHT582 dependent-arising catalogue lead requires EBS mapping before inclusion; not directly read as Sanskrit.",
     "IP-155: eight SHT III/VII/IX constituent texts bounded through direct printed transcriptions; two contextual fragments SHT1001 and 2509 separately bounded. SHT1002 probable MPS10.8–14, adjacency of motivational and contemplation language but full formulations editorial comparisons; SHT967b separate CPS, not MPS. Remaining main group 685.119R–120,412.62,1271,1508,1512,512. Exact Tripāṭhī and other constituent editions/access remain. No facsimile collation.",
     "IP-156: four SHT IV/VI/VIII constituent texts bounded after direct print-reading; SHT412.62 reidentification probable, SHT1512 chanda for life rather than right effort. Two MPS exact constituents remain unavailable (685.119R–120,512 grouped). SN12.68/SĀ351 added with directly reread received texts; SHT I680a NidSa30 catalogue lead unavailable, no original wording. 46 families, 575 entries. Further physical/facsimile/edition access gaps and cross-study final review remain.",
-    "IP-157: six formerly unavailable exact constituent printed readings bounded, including SHT680a third-language well simile (SHT II pp36–40) and SHT685.119R–120 (SHT II pp54–55, non-decline of Vṛjis not awakening factors). SHT866b–c/869/VII1654/IX2981 AvDh contextual fragments; exact lacunae and divergent lists retained. SHT512 remains unavailable, Tripāṭhī 1962 digitization located but access denied; no actual Nagarasūtra constituent text claim. 46 groups, 575 entries."
+    "IP-157: six formerly unavailable exact constituent printed readings bounded, including SHT680a third-language well simile (SHT II pp36–40) and SHT685.119R–120 (SHT II pp54–55, non-decline of Vṛjis not awakening factors). SHT866b–c/869/VII1654/IX2981 AvDh contextual fragments; exact lacunae and divergent lists retained. SHT512 remains unavailable, Tripāṭhī 1962 digitization located but access denied; no actual Nagarasūtra constituent text claim. 46 groups, 575 entries.",
+    "IP-158: six AvDh printed groups bounded, three OCR-only print readings subsequently visually checked IP-159. IP-159: rKTs K318 edition catalogue expanded by 18 entries; H322, N303, Q984 and S177 directly bounded; 16 newly inventoried edition/apparatus leads pending. Continue exact visual readings; no whole-corpus or final-publication claim."
   ]
 }
