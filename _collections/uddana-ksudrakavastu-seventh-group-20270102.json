@@ -1,0 +1,376 @@
+{
+  "date": "2027-01-02",
+  "status": "Seventh local Kṣudrakavastu group: whole Derge and Chinese received texts read; six-recension bounded comparison and related discourse controls; independent Peking and manuscript checks outstanding",
+  "prior": [
+    "uddana-ksudrakavastu-sixth-group-20270102.json"
+  ],
+  "scope": {
+    "D": "Toh 6 tha 49b1–55b3, source lines 768–866 including boundary",
+    "C": "T XXIV 224c21–227b8, juan 5 lines 64–283",
+    "formal_inventory": "No new formal candidate count; 948-entry variant inventory unchanged."
+  },
+  "sources": [
+    {
+      "edition": "Derge Toh 6",
+      "revision": "ac7a080e3910255247c6846a684bcab21698449e",
+      "path": "derge-kangyur-tags/010-tagged.txt",
+      "git_blob": "76dcdb302a5e205daa6f6958e4b67d0031710d33",
+      "url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/010-tagged.txt",
+      "ranges": [
+        "49b1–55b3, inclusive lines 768–866"
+      ]
+    },
+    {
+      "edition": "Mūlasarvāstivāda T1451 juan 5",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T24/T24n1451/005.txt",
+      "git_blob": "244d19ea17e75a9aa96d8527fa211c1cb4e7f025",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T24/T24n1451/005.txt",
+      "ranges": [
+        "224c21–227b8 source lines 64–283; next marker 227b9"
+      ]
+    },
+    {
+      "edition": "Sarvāstivāda T1435 juan 38",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T23/T23n1435/038.txt",
+      "git_blob": "0e84f7028786cc609ec86c01ab05cd105e5a5256",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T23/T23n1435/038.txt",
+      "ranges": [
+        "273a3–273b22 complete bounded water, common bowl, clothing and washing cases"
+      ]
+    },
+    {
+      "edition": "Dharmaguptaka T1428 juan 52",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T22/T22n1428/052.txt",
+      "git_blob": "c8e90a2fc6d935002e4278a7528e07b3138adb5e",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T22/T22n1428/052.txt",
+      "ranges": [
+        "954b10–22 water filter",
+        "954c3–10 shared bowl and successive portions"
+      ]
+    },
+    {
+      "edition": "Mahīśāsaka T1421 juan 26",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T22/T22n1421/026.txt",
+      "git_blob": "2caaf5de7d6540c8b5e410a8fe71590b28191900",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T22/T22n1421/026.txt",
+      "ranges": [
+        "173b21–173c5 water and conscience"
+      ]
+    },
+    {
+      "edition": "Mahāsāṃghika T1425 juan 18",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T22/T22n1425/018.txt",
+      "git_blob": "c5d071230aefd6e445b4695170a357af5fc5c853",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T22/T22n1425/018.txt",
+      "ranges": [
+        "372c18–373b24; preceding fifth-varga mnemonic ends 372c17"
+      ]
+    },
+    {
+      "edition": "Theravāda Pāli Kd15",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/vinaya/pli-tv-kd/pli-tv-kd15_root-pli-ms.json",
+      "git_blob": "bced814870ab8a0a29f7badc440dd11b0f7808e4",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/vinaya/pli-tv-kd/pli-tv-kd15_root-pli-ms.json",
+      "ranges": [
+        "13.1–3, 19.2; 37.1.69–76 and 115–119"
+      ]
+    },
+    {
+      "edition": "Pāli Pc62",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/vinaya/pli-tv-bu-vb/pli-tv-bu-vb-pc/pli-tv-bu-vb-pc62_root-pli-ms.json",
+      "git_blob": "77e2389a66213cd133d763108b39c197cfe782ed",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/vinaya/pli-tv-bu-vb/pli-tv-bu-vb-pc/pli-tv-bu-vb-pc62_root-pli-ms.json",
+      "ranges": [
+        "2.1.7; 2.3.2–4"
+      ]
+    },
+    {
+      "edition": "Pāli Pc20",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/vinaya/pli-tv-bu-vb/pli-tv-bu-vb-pc/pli-tv-bu-vb-pc20_root-pli-ms.json",
+      "git_blob": "45ae0385f05789ba485f557dcb57b8bb1ad9f7b2",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/vinaya/pli-tv-bu-vb/pli-tv-bu-vb-pc/pli-tv-bu-vb-pc20_root-pli-ms.json",
+      "ranges": [
+        "2.3.9–13, tassuddānaṁ and sappāṇakena cue"
+      ]
+    },
+    {
+      "edition": "Pāli SN22.87",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/sn/sn22/sn22.87_root-pli-ms.json",
+      "git_blob": "def5d942eaa8c2499c91f91bd3a7696ba4994081",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn22/sn22.87_root-pli-ms.json",
+      "ranges": [
+        "1–4, especially 3.1–5"
+      ]
+    },
+    {
+      "edition": "Chinese SĀ1265 T99 juan 47",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T02/T02n0099/047.txt",
+      "git_blob": "716d74a59d2c2d8d93978fe5c3109ef2dbc18f22",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T02/T02n0099/047.txt",
+      "ranges": [
+        "346b7–346c21 opening and aggregate teaching; full discourse 346b7–347b13 lexical check"
+      ]
+    },
+    {
+      "edition": "Chinese EĀ26.10 T125 juan 19",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T02/T02n0125/019.txt",
+      "git_blob": "4277056dc143153040000042d9fca435bc56711a",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T02/T02n0125/019.txt",
+      "ranges": [
+        "642b29–643a22, opening and conclusion checked; 643a12–21 four truths/aggregates; whole discourse lexical check"
+      ]
+    },
+    {
+      "edition": "Pāli Iti92",
+      "url": "https://www.wordsofthebuddha.org/iti92",
+      "ranges": [
+        "complete Pāli discourse and verses, visible web edition"
+      ],
+      "access": "Bilara candidate paths did not resolve; web edition consulted"
+    },
+    {
+      "edition": "Pāli MN28",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/mn/mn28_root-pli-ms.json",
+      "git_blob": "46ba0b68606a0347d6d672e1100c6dc35765c87f",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/mn/mn28_root-pli-ms.json",
+      "ranges": [
+        "28.5–6 and 38.7–8"
+      ]
+    },
+    {
+      "edition": "Chinese MĀ30 T26 juan 7",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T01/T01n0026/007.txt",
+      "git_blob": "e75e8356dedb83cea3d00151c19ac1ab12b1e87c",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T01/T01n0026/007.txt",
+      "ranges": [
+        "467a7–20, two occurrences"
+      ]
+    },
+    {
+      "edition": "Chinese Vinayamātṛkā T1463 juan 4",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T24/T24n1463/004.txt",
+      "git_blob": "320fd69b189f9bf73477751ed66b6684b2dda4d4",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T24/T24n1463/004.txt",
+      "ranges": [
+        "820b7–15"
+      ]
+    },
+    {
+      "edition": "Mahīśāsaka T1421 juan 2",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T22/T22n1421/002.txt",
+      "git_blob": "604df6a2466d31f7f9fef8b30d18dd5f59a706ec",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T22/T22n1421/002.txt",
+      "ranges": [
+        "9c24–28"
+      ]
+    },
+    {
+      "edition": "Chinese EĀ36.5 T125 juan 28",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T02/T02n0125/028.txt",
+      "git_blob": "63e6055bcccb2f2fb94632d03be03ec1bb4aa197",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T02/T02n0125/028.txt",
+      "ranges": [
+        "707c12–708a20"
+      ]
+    },
+    {
+      "edition": "T765 juan 1, lexical screen only",
+      "git_blob": "9a690c6e62ed38a241acfc7b25be737659e5370d",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T17/T17n0765/001.txt",
+      "ranges": [
+        "whole juan electronic keyword search only, not content collation"
+      ]
+    },
+    {
+      "edition": "T765 juan 2, lexical screen only",
+      "git_blob": "8fd136513dd2287638e34be6b4a670f7ef14400e",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T17/T17n0765/002.txt",
+      "ranges": [
+        "whole juan electronic keyword search only, not content collation"
+      ]
+    },
+    {
+      "edition": "T765 juan 3, lexical screen only",
+      "git_blob": "2e6aef21f995b5d1d86516623cd8821a3f4f0f11",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T17/T17n0765/003.txt",
+      "ranges": [
+        "whole juan electronic keyword search only, not content collation"
+      ]
+    },
+    {
+      "edition": "T765 juan 4, lexical screen only",
+      "git_blob": "f06798b31421da68951e5511d379838b1cfb5591",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T17/T17n0765/004.txt",
+      "ranges": [
+        "whole juan electronic keyword search only, not content collation"
+      ]
+    },
+    {
+      "edition": "T765 juan 5, lexical screen only",
+      "git_blob": "8873cbd1396f9836486b85895da60c99f43a4752",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T17/T17n0765/005.txt",
+      "ranges": [
+        "whole juan electronic keyword search only, not content collation"
+      ]
+    },
+    {
+      "edition": "T765 juan 6, lexical screen only",
+      "git_blob": "ead75eab4cc450eaa33b475bc18c33da91c626f3",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T17/T17n0765/006.txt",
+      "ranges": [
+        "whole juan electronic keyword search only, not content collation"
+      ]
+    },
+    {
+      "edition": "T765 juan 7, lexical screen only",
+      "git_blob": "0ee065d64236254749570425c4fffd66fd5c1431",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T17/T17n0765/007.txt",
+      "ranges": [
+        "whole juan electronic keyword search only, not content collation"
+      ]
+    }
+  ],
+  "mnemonics": {
+    "D": {
+      "range": "49b1–2",
+      "cues": [
+        "four water strainers",
+        "dishes",
+        "eat together",
+        "eat wearing one garment",
+        "bathe naked"
+      ]
+    },
+    "C": {
+      "range": "224c21–23",
+      "cues": [
+        "five water strainers",
+        "vessels/shared eating",
+        "eat in exposed form",
+        "bathing"
+      ]
+    },
+    "assessment": "D explicitly has five strainer types in 51a5–6; C five in both verse and prose. The C compressed phrase 露形 is specified in prose as one lower garment, not necessarily total nakedness; D cue expressly says one garment. No emendation. D bam po five break 51b1–2 is internal to the group, not another local group; no corresponding C physical break."
+  },
+  "content_comparison": [
+    {
+      "D": "49b2–51a4",
+      "C": "224c24–225c8",
+      "shared": "Two monks on pilgrimage without filters; contrasting conduct; one reaches the Buddha, one is reborn in heaven and receives teaching. Both explicitly connect four truths and stream-entry with overcoming the twenty types of identity view (D 50a4–5; C 225a20–22).",
+      "differences": "D Four Great Kings, C Thirty-three. D attributes heavenly rebirth to faith in Buddha, C merit/respect for teaching. C specifies refuge and five precepts (225a29–225b2) in the corresponding episode; D does not enumerate those there. D 51a1–4 contrasts physical body and seeing dharmatā, concluding seeing both physical and Dharma bodies by keeping training; C 225b24–225c8 gives Dharma body first, physical body second. Do not equate precise terminology, hierarchy or later body theory; not a recommendation to jeopardize health. Shared last verse Kāśyapa monk/Elā leaf and nāga is not independently dated."
+    },
+    {
+      "D": "51a4–6",
+      "C": "225c9–22",
+      "shared": "Five types of filters in explanatory prose.",
+      "differences": "D four in verse; D triangle filter, tongue-equipped vessel filter, bottom filter flask, hanging filter, clearing filter; C 方羅、法瓶、君持、酌水羅、衣角羅. Triangle versus square, no forced one-to-one equipment identifications. C commentary explicitly distinguishes locally absent/Western usage and a dedicated small silk filter from robe-corner cloth; its extended meat-consumption exhortation is explanatory translator-era material, not proof of an early universal vegetarian rule."
+    },
+    {
+      "D": "51a6–52a3",
+      "C": "225c23–226a17",
+      "shared": "Three cases of resentment, access and effective loan/transfer of filter; reconcile existing resentment and ensure actual access when a companion changes route.",
+      "differences": "D internal bam po break at 51b1–2."
+    },
+    {
+      "D": "52a3–52b6",
+      "C": "226a18–226b12",
+      "shared": "Upāli questions: travel alone or with others; inspection and filtering calibrated to circumstances, five allowed-water categories (community appointee, reliable individual, filter, spring, well); six-ox bamboo-cart analogy for avoiding excessively protracted inspection.",
+      "differences": "D uses rgyang grags for distance; C five li. D names three combinations, C four explicitly including filtered-but-unexamined as not allowed; well-water interval D sunset-to-sunrise vs C morning-to-next-dawn. These are historical ethical provisions, not modern water-sanitation advice."
+    },
+    {
+      "D": "52b6–54a2",
+      "C": "226b13–226c16",
+      "shared": "Donated communal vessels to be used, appointed distributor with four impartiality criteria and knowledge of distribution; washing responsibility.",
+      "differences": "C distinguishes merit of donation and use, names copper; D motion/announcement explicit (53b3–7), C gives motion and says procedure according to motion (226c11). Details of substitute washer differ."
+    },
+    {
+      "D": "54a3–54b6",
+      "C": "226c17–227a12",
+      "shared": "Six monks share bowl, break it; lay criticism; successive handing over permitted on journey, novice/attendant provisions, privately accepting relative's persistent invitation in limited circumstances.",
+      "differences": "This is a common-vessel rule with qualified accommodation, not a ban on eating in company."
+    },
+    {
+      "D": "54b6–55b3",
+      "C": "227a13–227b8",
+      "shared": "Eat with covering; exceptions illness/age and seclusion; bathing with modesty, checked water, leaves/privacy and minimal garment.",
+      "differences": "D rinsing before wringing; C lifting when leaving water. No harmful clothing requirement or modern sanitation prescription deduced."
+    }
+  ],
+  "cross_recension_controls": [
+    {
+      "witness": "T1435 273a3–273b22",
+      "finding": "Same two-monk plot with Thirty-three and pure Dhamma eye, lay refuge, distinct verses distinguishing physical body and Dharma body; no explicit four-truths/twenty identity-view sequence at this locus. Sequential bowl handover, eating without robe and naked rubbing abbreviated; shared adjacency is stronger than exact verbal identity."
+    },
+    {
+      "witness": "T1425 372c18–373b24",
+      "finding": "Same two-monk story and ethical near/far contrast, heedfulness, diligence and guarding faculties; does not narrate heavenly rebirth/stream-entry in bounded story. Robe-corner fallback, visible creatures and limits on inspecting (elephant or bamboo cart, not clairvoyance). Preceding fifth-varga mnemonic is not the Mūlasarvāstivāda seventh cue."
+    },
+    {
+      "witness": "T1421 173b21–173c5",
+      "finding": "Condensed two-monk account, praise of conscience and keeping rule, short-distance exception and robe corner fallback; no heavenly rebirth or explicit seeing-Buddha teaching in this bounded text."
+    },
+    {
+      "witness": "T1428 954b10–22; 954c3–10",
+      "finding": "Water law motivated by lay criticism and quarrel/non-lending, permitted robe-corner fallback; not the pilgrimage narrative at this locus. Shared-bowl prohibition with sequential portions under time pressure. Different placement and framing."
+    },
+    {
+      "witness": "Pāli Kd15.13.1–3, 19.2; 37.1.69–76,115–119; Pc62 2.1.7,2.3.2–4; Pc20 2.3.9–13",
+      "finding": "Loan denied through resentment and duty to lend/travel equipped; five types across 13.1/13.3, cloth fallback; retrospective list names cloth, water vessel, two monks and filtering separately from common-vessel/bed material. Kd15.19.2 prohibits common vessel/bed after lay criticism; no journey exception in bounded paragraph. Pc62 distinguishes knowledge that use kills creatures and knowing creatures will not die. Pc20 concerns water for grass/clay; explicit tassuddānaṁ with sappāṇakena cue is a separate rule-summary type, not the five-filter mnemonic."
+    }
+  ],
+  "related_discourse_controls": [
+    {
+      "witness": "SN22.87; SĀ1265; EĀ26.10",
+      "finding": "Pāli Vakkali exchange contains seeing-Dhamma/seeing-Buddha formula (3.1–5); both Chinese story parallels lack that explicit formula at this corresponding location. SĀ retains aggregate analysis, EĀ ends with four truths and contemplation of arising/cessation of aggregates. Do not conflate story correspondence with verbal/doctrinal formula correspondence; no endorsement of self-harm."
+    },
+    {
+      "witness": "Iti92",
+      "finding": "Ethical/mental nearness despite physical distance: absence of greed and ill will, mindfulness, clear knowledge, collectedness and guarded faculties. Particularly comparable to T1425 plot's ending; not the same narrative, mnemonic or text. T765 seven juan lexical screen (見我, robe-corner and distance expressions) had no diagnostic positive match; not a comprehensive negative result."
+    },
+    {
+      "witness": "MN28/ MĀ30",
+      "finding": "Both directly say seeing dependent arising is seeing Dhamma and vice versa, then concern conditionally arisen aggregates (MĀ30 twice at 467a9–10,18–19); not itself formula of seeing the Buddha."
+    },
+    {
+      "witness": "T1463 820b7–15; EĀ36.5 707c12–708a20",
+      "finding": "Vinayamātṛkā post-parinirvāṇa context explicitly links twelve conditional links, seeing Dhamma and seeing Buddha; received supplementary text not proof the line originally stood in DN16 or SN22.87. EĀ Subhūti reflects on impermanence, emptiness/nonself rather than physical audience; Buddha declares his precedence over a nun's earlier physical arrival; related received motif, not direct narrative parallel or independently dated."
+    },
+    {
+      "witness": "T1421 9c24–28",
+      "finding": "Checked citation from Anālayo, Saṃyukta-āgama Studies (2015) p.238 n.13 against received text. T1421 is Mahīśāsaka, not Mahāsāṃghika; passage is rule about falsely claiming superhuman knowledge (know/see Dhamma, Dhamma knows/sees speaker), not explicitly seeing Buddha; citation as printed is not a direct positive control. SĀ formula absence corroborated by that study."
+    }
+  ],
+  "historical_assessment": [
+    "A single numeral can differ from its own received prose, distinct from between-edition numerical variants; cue neither exhaustive catalogue nor guaranteed original taxonomy.",
+    "Shared narrative or ethical theme across six lineages, common adjacent topics in D/C and T1435, different Pāli/Dharmaguptaka origin and recitation groupings, favour comparison at case, local group and larger block levels, not a unique recoverable original sequence.",
+    "Four truths and stream-entry embedded in a local Vinaya narrative demonstrate cross-collection pedagogical content, not a four-truths Vinaya macrostructure, nor independent proof of an original SN/SĀ four-book arrangement.",
+    "Explicit local translation explanations and non-matching verse formulations caution against retrojecting every line to oldest shared layer; D/C relationship and differences not independently dated."
+  ],
+  "limits": [
+    "All 99 Tibetan source lines including boundary and 220 Chinese source lines read; other traditions only the named bounded passages, not whole recensions.",
+    "No independently collated Peking Kṣudrakavastu, original Derge image, Sanskrit or Gāndhārī witness for this group. No unexamined witness treated as absent; no categorical chronology or exact equipment reconstruction.",
+    "No complete T765 parallel inventory. Further controls of sixth-varga closure and Sanskrit/Tibetan verse traditions remain open.",
+    "No new formal count; public deployment and full generator/QC remain to be verified."
+  ],
+  "next": [
+    "Eighth local group begins D 6 tha 55b3 line 866 / T1451 227b9 line 284; read complete between next markers.",
+    "Carry forward Peking and image controls, D326 verse negation, T212 and Sanskrit/Gāndhārī leads; review Mahāsāṃghika sixth-varga summary."
+  ],
+  "summary_sv": "D 6 tha 49b1–55b3 och T1451 224c21–227b8: hela sjunde gruppen läst. D:s fyra filter i minnesvers mot fem i samma prosa; C fem i båda. Regler och berättelser varierar mellan sex bevarade linjer. Fyra sanningar och ströminträde uttryckligen i D/C i denna berättelse; det bevisar ingen ursprunglig samlingsordning. SN22.87:s se-Dhamma-formel saknas i motsvarande kinesiska berättelseparalleller, andra texter bevarar närbesläktade motiv. Ingen tyst emendation, ny träffräkning eller oberoende manuskriptgranskning."
+}
