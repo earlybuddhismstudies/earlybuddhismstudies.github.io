@@ -13,6 +13,52 @@ export async function auditConceptArtwork(options = {}) {
   const result = { width: innerWidth, errors: [], opening: null };
   const article = document.querySelector('#ana-main-article, .concept-magazine-article');
   if (!article) { result.errors.push('Concept reader article is missing'); return result; }
+
+  // Verify the visible reader, not the legacy source HTML or the intentionally
+  // separate archival view used by the definition-group testing path.
+  const archiveView=/^\/study\/(?:anapanasati|uposatha)\//.test(location.pathname) &&
+    new URLSearchParams(location.search).get('view')==='research';
+  if (!archiveView) {
+    const expected=['definition-catalogue','unique-formulations','occurrence-register','lexical-analysis','comparative-studies','research-coverage'];
+    const names=['Full definition catalogue','Original texts and aligned formulations','Occurrence register','Lexical analysis','Comparative studies','Research coverage and limits'];
+    const docs=[...article.querySelectorAll(':scope > section[id]')].find(section=>
+      section.querySelector(':scope > h2')?.textContent.trim()==='Research documentation');
+    const rail=document.querySelector('.wrap .evidence-rail');
+    const header=rail?.querySelector(':scope > .evidence-header');
+    const cta=header?.querySelector('.evidence-button');
+    const details=[...docs?.querySelectorAll(':scope > details')||[]];
+    const dest=(a,index)=>{
+      if(!a)return false;
+      const href=a.getAttribute('href');
+      const id=expected[index];
+      if(href==='sources.html#'+id)return true;
+      return (href==='#'+id || (id==='occurrence-register' && href==='#complete-occurrence-register')) &&
+        !!document.getElementById(href.slice(1));
+    };
+    result.documentation={chapter:docs?.id,railTitle:header?.querySelector('h2')?.textContent,
+      groups:details.length, desktopLinks:rail?.querySelectorAll(':scope > .rail-desktop a').length,
+      mobileLinks:rail?.querySelectorAll(':scope > .rail-mobile a').length};
+    if (!docs || docs!==[...article.querySelectorAll(':scope > section[id]')].at(-1))
+      result.errors.push('Research documentation must be the final reader chapter');
+    if (header?.querySelector('h2')?.textContent.trim()!=='Research documentation' ||
+        cta?.textContent.trim()!=='Explore the source data' || cta?.getAttribute('href')!=='#'+docs?.id ||
+        header?.querySelectorAll('a').length!==1)
+      result.errors.push('Primary research rail must use the approved documentation navigation');
+    for (const selector of [':scope > .rail-desktop',':scope > .rail-mobile']) {
+      const links=[...rail?.querySelector(selector)?.querySelectorAll('a')||[]];
+      if(links.length!==6 || links.some((a,i)=>a.textContent.trim()!==names[i] || !dest(a,i)))
+        result.errors.push('Research rail must link to the six source categories: '+selector);
+    }
+    if(details.length<6 || names.some((name,i)=>details[i]?.querySelector(':scope > summary')?.textContent.trim()!==name ||
+        !dest(details[i]?.querySelector(':scope > p > a'),i)))
+      result.errors.push('Documentation must provide the six corresponding source disclosures');
+    if(!location.hash && details.some(detail=>detail.open))
+      result.errors.push('Research disclosures must be closed initially');
+    if(docs?.dataset.ebsResearchDocumentation==='1' &&
+        document.querySelector('nav[aria-label="Article contents"] .toc > li > a[href="#original-study"]'))
+      result.errors.push('The original research archive must not compete with the main reader in its contents');
+  }
+
   const overview = article.querySelector(':scope > section');
   const marked = [...document.querySelectorAll('img[data-concept-opening-art]')];
   result.markedImages = marked.length;
