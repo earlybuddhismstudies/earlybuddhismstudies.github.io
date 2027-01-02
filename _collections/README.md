@@ -110,3 +110,7 @@ Founder request, 28 December 2026. Extend **Early Buddhist Texts** with a chrono
 ## 2 January 2027 — Uttaragrantha prose and recurrent-template audit
 
 [uddana-uttaragrantha-prose-20270102.json](uddana-uttaragrantha-prose-20270102.json) indexes all 192 overlapping spans and 2,496 explicit cir gyur markers with original offsets and text fingerprints. It tests eighteen direct primary-source controls including repeated case templates, question compression, nonmatching formulae, a one-to-many content correspondence and an observed silk-mat offence-wording difference with six-year control. Marker counts are not legal-case counts; semantic collation and edition/cross-language comparisons remain open. Replay: python3 scripts/check-uddana-uttaragrantha-prose.py --source-dir /path/to/13/volumes.
+
+## 2 January 2027 — Peking Uttaragrantha edition control
+
+[uddana-uttaragrantha-peking-20270102.json](uddana-uttaragrantha-peking-20270102.json) pins rKTs Q1036/Q1037 volumes 105–106, catalogue, OCR, image maps, 13 retrieved scans and 11 selected-clause image inspections. Four paired controls corroborate the short/long Derge differences and agreement; OCR errors and edition dependence explicitly distinguished. Replay: python3 scripts/check-uddana-uttaragrantha-peking.py --source-dir /path/to/sources --images (omit --images if scans unavailable). Full diplomatic and cross-language collation still open.
