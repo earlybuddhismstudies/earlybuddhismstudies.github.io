@@ -3,8 +3,8 @@
   "created": "2027-01-02",
   "status": "open",
   "series": "The Life of a Householder / En lekmans liv",
-  "checkpoint": "Twenty bilingual chapters previously published; bounded chapter 1–14 catalogue audits, explicit residual Sanskrit, Tibetan and print apparatus gaps; continue chapter 15 onward.",
-  "method": "Chapter evidence citations are inventory seeds, not proof of direct consultation. Reuse earlier EBS scoped reviews only with identifiable editions and loci. Distinguish full, partial, resembling and mention relations; compare actual connected passages. Record inaccessible or unlocated material without treating it as reviewed. Include relevant contrary readings; document changes and remaining limits. Parallel inventory is not yet exhaustive. DN33 chapter 11 scope restricted to the six recollections and related unsurpassed list; non-focal records retained.",
+  "checkpoint": "Twenty bilingual chapters previously published; bounded chapter 1–15 catalogue audits, explicit residual Sanskrit, Tibetan and print apparatus gaps; continue chapter 16 onward.",
+  "method": "Chapter evidence citations are inventory seeds, not proof of direct consultation. Reuse earlier EBS scoped reviews only with identifiable editions and loci. Distinguish full, partial, resembling and mention relations; compare actual connected passages. Record inaccessible or unlocated material without treating it as reviewed. Include relevant contrary readings; document changes and remaining limits. Parallel inventory is not yet exhaustive. DN33 chapter 11 scope restricted to the six recollections and related unsurpassed list; non-focal records retained. MN60 chapter 15 scope excludes anchored non-focal §§35–39 relations only globally when no other chapter seed applies; all retained.",
   "prior_relation_register": "_maintainers/reviews/lay-teachings-parallel-inventory-2026-12-29.json",
   "counts": {
     "chapters": 20,
@@ -12,9 +12,10 @@
     "inherited_relations_subset": 253,
     "seeds_without_inherited_relation_in_subset": 95,
     "direct_archive_relations": 1643,
-    "bounded_direct_archive_candidates": 801,
+    "bounded_direct_archive_candidates": 751,
     "excluded_other_quotation_loci": 696,
-    "excluded_other_dn33_list_loci": 146
+    "excluded_other_dn33_list_loci": 146,
+    "excluded_other_mn60_loci": 50
   },
   "chapters": [
     {
@@ -1896,9 +1897,24 @@
       "dependency_links": [
         "/texts/an3.65.html",
         "/texts/mn135.html",
-        "/texts/mn60.html"
+        "/texts/mn60.html",
+        "/study/ethical-purification-witness-review.html#mn95-schoyen-facsimiles-20261229"
       ],
-      "final_audit": "pending"
+      "final_audit": "bounded-58-of-62-focal-catalogue-relations-dispositioned-4-open-53-nonfocal",
+      "final_audit_reference": "_householder/reviews/15-source-audit-20270102.json",
+      "latest_scope_note": "The bounded chapter audit records 115 triggered catalogue pairs: 53 are anchored to the non-focal four-person and gradual-training passages of MN 60:35–39; of the 62 focal or whole-text pairs, 58 have bounded dispositions and four remain open for source or edition access. The latter concern Pelliot bleu 190 (SF 44), the uncertain Pelliot bleu 18.2 (SF 49), and two catalogue links to the same Tibetan MN 136 quotation (Peking edition and image collation outstanding). The EBS MN 60, AN 3.65, MN 135, Caṅgī and chapter 7/10 reviews supply identified original-edition records, not newly claimed collation. The full separate Kāmaṭhika edition and tentative Sanskrit remnants remain outstanding; the broader Śuka family edition limits are retained in the chapter 10 register. No verified Gāndhārī counterpart has been established by the focal inventory. The conversations, bereavement and neighbour are fictional. Neither confidence nor ethical restraint alone establishes a noble attainment; rebirth and liberation remain distinct.",
+      "additional_related_witnesses": [
+        {
+          "uid": "ma20",
+          "url": "https://suttacentral.net/ma20",
+          "scope": "SN42.13 direct full counterpart, focal T I447a23–448c5"
+        },
+        {
+          "uid": "an4.193",
+          "url": "https://suttacentral.net/an4.193",
+          "scope": "Shared AN3.65 discernment locus. Not a new frozen seed."
+        }
+      ]
     },
     {
       "chapter": 16,
