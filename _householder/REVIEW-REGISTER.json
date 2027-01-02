@@ -3,7 +3,7 @@
   "created": "2027-01-02",
   "status": "open",
   "series": "The Life of a Householder / En lekmans liv",
-  "checkpoint": "All twenty bilingual chapter scoped audits recorded; series-wide open witness and edition inventory, editorial QC and live deployment remain.",
+  "checkpoint": "All twenty chapter-scoped audits recorded; six T757 related awakening-narrative relations now bounded. 32 catalogue rows still flagged, plus independent edition and additional witness gaps. Editorial QC and live deployment remain.",
   "method": "Chapter evidence citations are inventory seeds, not proof of direct consultation. Reuse earlier EBS scoped reviews only with identifiable editions and loci. Distinguish full, partial, resembling and mention relations; compare actual connected passages. Record inaccessible or unlocated material without treating it as reviewed. Include relevant contrary readings; document changes and remaining limits. Parallel inventory is not yet exhaustive. DN33 chapter 11 scope restricted to the six recollections and related unsurpassed list; non-focal records retained. MN60 chapter 15 scope excludes anchored non-focal §§35–39 relations only globally when no other chapter seed applies; all retained. Kd16 chapter 18 scope is Sudatta's first encounter; 12 other loci remain listed but excluded from global bounded candidates where no other chapter seed applies.",
   "prior_relation_register": "_maintainers/reviews/lay-teachings-parallel-inventory-2026-12-29.json",
   "counts": {
@@ -17,7 +17,8 @@
     "excluded_other_dn33_list_loci": 147,
     "excluded_other_mn60_loci": 50,
     "excluded_other_dn3_loci": 49,
-    "excluded_other_kd16_loci": 12
+    "excluded_other_kd16_loci": 12,
+    "series_flagged_catalogue_pairs": 32
   },
   "chapters": [
     {
@@ -273,7 +274,7 @@
       ],
       "final_audit": "interim-153-pairs-printed-sht-and-pali-reaudit",
       "final_audit_reference": "_householder/reviews/02-source-audit-20270102.json",
-      "latest_scope_note": "Direct review of relevant Chinese EĀ 50.6, SHT IV 32 printed fragments 41–57 (pp.134–142; gati fr.43–54), updated Dhamma-eye formula comparison, reuse of Tibetan Toh333 and SHT1161 EBS reviews. No complete Sanskrit list recoverable, further MN56/MN12 leads open. Direct reading of SHT IV412 fr17–21 pp35–46 and D4094 ju246a.6–248b.2 checks opening/later debate, not the gradual discourse. Tibetan negative anomaly and remaining individual SHT/SF leads open. Direct printed SHT III804/872/1007, VI1291/1302/1522, VIII1802/1913, IX2047/2932 and SF72 now checked; III804 and IX2047 negative wording agrees with MĀ133. SĀ612, SN12.21–22, SN52.15–24, T13 and T780a checked at actual loci; T780a preface, T757 600a outside registered anchor. At that checkpoint X4193, SF leads and independent Tibetan edition remained open. All twelve Upāli SHT entries now directly read in print (X4193 earlier debate, same manuscript as VIII1913); MN12 SHT IV500 fr5, V1102 and related Daśabalasūtra I VI1543/1564, IX2018+2019/2066/2162 also directly read. All eleven inherited Pāli relation pairs directly reaudited. SF editions and independent Tibetan comparison remain open; do not infer whole SHT witness coverage."
+      "latest_scope_note": "Direct review of relevant Chinese EĀ 50.6, SHT IV 32 printed fragments 41–57 (pp.134–142; gati fr.43–54), updated Dhamma-eye formula comparison, reuse of Tibetan Toh333 and SHT1161 EBS reviews. No complete Sanskrit list recoverable, further MN56/MN12 leads open. Direct reading of SHT IV412 fr17–21 pp35–46 and D4094 ju246a.6–248b.2 checks opening/later debate, not the gradual discourse. Tibetan negative anomaly and remaining individual SHT/SF leads open. Direct printed SHT III804/872/1007, VI1291/1302/1522, VIII1802/1913, IX2047/2932 and SF72 now checked; III804 and IX2047 negative wording agrees with MĀ133. SĀ612, SN12.21–22, SN52.15–24, T13 and T780a checked at actual loci; T780a preface, T757 600a outside registered anchor. At that checkpoint X4193, SF leads and independent Tibetan edition remained open. All twelve Upāli SHT entries now directly read in print (X4193 earlier debate, same manuscript as VIII1913); MN12 SHT IV500 fr5, V1102 and related Daśabalasūtra I VI1543/1564, IX2018+2019/2066/2162 also directly read. All eleven inherited Pāli relation pairs directly reaudited. SF editions and independent Tibetan comparison remain open; do not infer whole SHT witness coverage. Six related T757 awakening narrative pairs now dispositioned (five direct comparisons, one prior printed SHT28 comparison). SF91 and SF96 are different leaves of Dunhuang MS3510 according to catalogue, not independent recensions; original editions still open."
     },
     {
       "chapter": 3,
@@ -5391,5 +5392,6 @@
     "main_text_keys": 2369,
     "live_verification": "42-public-files-http-200-byte-identical-at-pr119-checkpoint; new chapter-01 source edition pending",
     "note": "All 21 rendered English pages (including index) and all 21 Swedish locale JSON files returned HTTP 200 and matched the local verified snapshot byte for byte; this verification predates further chapter audit changes. The English source remains provisional and matching bytes do not establish scholarly peer review."
-  }
+  },
+  "series_supplement": "_householder/reviews/series-source-audit-20270102.json"
 }
