@@ -286,3 +286,7 @@ SF285 Wille2002 pp17–24 exact print access resolved by True Dhamma owner, boun
 
 ### Integrated-path #90 checkpoint 40 — four truths as practical orientation
 G17 original owner SN56.7/SĀ409–410, SN56.8/SĀ408, SN56.10/SĀ411, SN56.41/SĀ407 redirect thought and talk toward four truths; SN56.1/SĀ429 and SN56.2/SĀ428 collectedness/seclusion for truth knowledge. SN56.30 mutual entailment, SN56.32/SĀ397 and SĀ435 differing gradual penetration forms. Relations: practical orientation, cultivation support and diagnostic interdependence; no universal timing, sequence, exclusive object or erasure of distinct tasks. IP-137.
+
+
+### Integrated-path #90 checkpoint 44 — Tibetan impermanence and learning
+IP-139 D4060 shi22a5–23a3 partial quotation matches SĀ270 eight ordered similes/six abandoned items; SN22.102 different lists; quotation does not preserve closing aggregate contemplation instructions. IP-140 D318/T97/T98 learning toward confidence, joy, collectedness and removal of doubt; D4060 paired list excerpt omits sequel; later efforts/conduct/questions distinguish from passive acceptance. Contextual functional links, not identity or new universal sequence. Owner ethical-purification review; no graph-edge or grade promotion.
