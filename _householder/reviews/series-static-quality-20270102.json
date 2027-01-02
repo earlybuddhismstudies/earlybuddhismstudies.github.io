@@ -1876,6 +1876,33 @@
         }
       ],
       "limits": "Public 42-file check after PR444. Marker fc38d1eb5bf3d826de50457b0028162d176dcf6c, built 2027-01-02T12:56:17Z; no claim current. Latest source update not yet live."
+    },
+    "before_derge_upayika": {
+      "commit": "c571ef7dcc7a6370d1402d0ed639c7d627bc3c12",
+      "http200": 42,
+      "exact": 38,
+      "mismatches": [
+        {
+          "path": "assets/language/sv/householder-10.json",
+          "actual": "194aef59d71c27979109cb006aa1c210f34c1185",
+          "expected": "42d1de29a17b69df669a062d427a1adad669fb6a"
+        },
+        {
+          "path": "assets/language/sv/householder-18.json",
+          "actual": "df0e1a18e0f7c03cd2c29bcd215516a45c052734",
+          "expected": "ebea24bdf3b89de8d43b13d58e388c0e64ec2e37"
+        },
+        {
+          "path": "householder/five-things-to-remember.html",
+          "actual": "f3681b4db13b5ad83947f35904af5b410ce9e8b7",
+          "expected": "6c255036a5293ce039e181322825801b716a7d52"
+        },
+        {
+          "path": "householder/the-opening-of-the-dhamma-eye.html",
+          "actual": "7950a58aac7adcc3180bf2c1facf9e4f1c17ae93",
+          "expected": "b09c45bd29cd8e837c8f7c60cc4fd66c45908fa5"
+        }
+      ]
     }
   },
   "actual_cli_and_editorial_readthrough_20270102": {
@@ -2218,5 +2245,73 @@
       4
     ],
     "missing": 0
+  },
+  "derge_upayika_scoped_qa": {
+    "chapters": [
+      10,
+      15,
+      16,
+      17,
+      18,
+      2,
+      3,
+      7
+    ],
+    "pure_render": {
+      "outputs": 22,
+      "exact": 22,
+      "method": "Actual pure render() function extracted from current pinned scripts/build-going-forth.mjs, supplied current manifest and all source fragments; every output matches candidate bytes."
+    },
+    "locale_changed_keys": [
+      {
+        "n": "10",
+        "changed": 1,
+        "missing": 0,
+        "unchanged_count": true
+      },
+      {
+        "n": "15",
+        "changed": 1,
+        "missing": 0,
+        "unchanged_count": true
+      },
+      {
+        "n": "16",
+        "changed": 3,
+        "missing": 0,
+        "unchanged_count": true
+      },
+      {
+        "n": "17",
+        "changed": 1,
+        "missing": 0,
+        "unchanged_count": true
+      },
+      {
+        "n": "18",
+        "changed": 1,
+        "missing": 0,
+        "unchanged_count": true
+      },
+      {
+        "n": "02",
+        "changed": 1,
+        "missing": 0,
+        "unchanged_count": true
+      },
+      {
+        "n": "03",
+        "changed": 1,
+        "missing": 0,
+        "unchanged_count": true
+      },
+      {
+        "n": "07",
+        "changed": 2,
+        "missing": 0,
+        "unchanged_count": true
+      }
+    ],
+    "limitations": "Executor disconnected after source retrieval; no new CLI run, complete locale DOM parse, browser runtime, or full repository QC claimed. Prior actual CLI and scope checks retained."
   }
 }
