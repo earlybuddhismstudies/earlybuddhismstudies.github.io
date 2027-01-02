@@ -167,3 +167,23 @@ IP-128: the 30 SHT-sutta5 catalogue constituents and five SF289 printed pages st
 
 ### #90 cross-study checkpoint 38 — consolidated assessment
 Conditional contemplation is a major function of the four establishments, not an exclusive definition as twelve-link contemplation. The aggregate and sensory domains provide directly overlapping objects/functions in selected texts; MN149/SĀ305 differs in full understanding object; SN22.89/SĀ103 differentiates remaining conceit and attainment. MN118/SĀ810 and SN47.42/SĀ609 preserve distinct objects and conditions. Parent summary and Research Findings CP-06/CO-01 now reflect qualified adjudication; #82 retains its source ownership and unresolved access gaps. IP-130–132.
+
+
+### #90 cross-study checkpoint 39
+T6 T I178c27–179a21 owner G18 directly connects four efforts, four internal/external contemplations and distinguishing what should/should not be done with a concrete sensory encounter, monastic anti-lust setting; T6 also positively names seated collectedness. SN35.245/SĀ1175/Up6078 G19 shows contrasting city-simile assignments and seated reflection or inner equipoise; SĀ received 正觀 separate from editorial 止觀; related Gāndhārī RS20.1 lacks explicit establishment or messenger mapping. Do not equate all sense contemplation with an exclusive twelve-link or passive/technical definition. IP-134–135.
+
+
+### #90 cross-study checkpoint 40
+G17 direct owner SN56.7/SĀ409–410 and SN56.10/SĀ411 show redirection of thought and speech toward four truths; SN56.1/SĀ429 and SN56.2/SĀ428 collectedness and seclusion expressly cultivated toward truth knowledge. Distinct from universal satipaṭṭhāna definition. SN56.30 truth entailment and SN56.32/SĀ397/SĀ435 differ in gradual penetration wording; do not identify entailment with timed simultaneity. IP-137.
+
+
+### #90 cross-study checkpoint 44
+IP-139: D4060 shi22a5–23a3 partial Tibetan quotation correlates strongly with SĀ270 six abandoned items and eight similes in order; SN22.102 has different lists. Full Pāli/Chinese concluding practice aggregate arising/disappearance or impermanence IP-31 not preserved in Tibetan quotation. Supports conditional contemplation and relinquishment; no unique twelve-link or satipaṭṭhāna identity. IP-140 Arthavistara listening toward confidence, joy, collectedness and ending doubt in D318/T97/T98, not D4060 excerpt sequel; other training context not labelled satipaṭṭhāna. Source owner retains exact edition gaps.
+
+
+### #90 cross-study checkpoint 47
+IP-141 owner D318 sa192b1–193a6/T97 921b13–c14/T98 924b1–27 and bounded Sanskrit Or.15007/71 pp32–33. T97 explicitly groups breathing, unattractiveness, four satipaṭṭhāna and four truths; D318 and T98 lists differ. Partly restored Sanskrit establishment expression is not full list. Supports deliberate cultivation in ethical/reflective context, counterevidence to exclusive identity and rejection of mental regulation. Owner retains other fragments and edition leads; no new exclusive definition.
+
+
+### #90 cross-study checkpoint 48
+IP-142 four further BLSF III.1 fragments bounded via indexed edition transcription; no additional complete satipaṭṭhāna list or definition, no new grade. Adjacent Daśottara/Saṅgītisūtra portions not AvDh; further exact edition access open.

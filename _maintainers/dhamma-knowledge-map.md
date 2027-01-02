@@ -278,3 +278,23 @@ IP-128 confirms individually failed original-text routes for 30 SHT entries and 
 
 ### Integrated-path #90 checkpoint 38 — consolidated adjudication
 Strong coordinated-training thesis, qualified functional diagnostic/conditional/contemplative/developmental synthesis, no exclusive twelve-link definition of satipaṭṭhāna. SN22.56/SĀ41, SN22.89/SĀ103, SN45.155/SN47.40 and MN149/SĀ305 maintain distinct scope, stages and explicit fulfilment. Research Findings RV-02, CP-06, CO-01, CO-02, CO-10 and Early Buddhist Path guide now carry bounded source-linked updates. Public map already distinguishes conditionality, designation, appropriation and remaining I-am; no graph-edge or grade promotion. IP-130–132.
+
+
+### Integrated-path #90 checkpoint 39 — owner reconciliation
+SF285 Wille2002 pp17–24 exact print access resolved by True Dhamma owner, bounded five groups/four manuscripts; SF268 aliases MPS §25 digital original, print open. T6 Ambapālī instruction explicitly four efforts/four contemplations/ethical discernment, also seated collectedness; DN16 different placement. SN35.245/SĀ1175/Up6078 city mapping varies, received Chinese 正觀 vs editorial 止觀; related RS20.1 six sensory gates/conditioned feelings/guard inference, not full counterpart. Relations: functional integration, context, differentiated metaphor; no identity or universal order. IP-133–135.
+
+
+### Integrated-path #90 checkpoint 40 — four truths as practical orientation
+G17 original owner SN56.7/SĀ409–410, SN56.8/SĀ408, SN56.10/SĀ411, SN56.41/SĀ407 redirect thought and talk toward four truths; SN56.1/SĀ429 and SN56.2/SĀ428 collectedness/seclusion for truth knowledge. SN56.30 mutual entailment, SN56.32/SĀ397 and SĀ435 differing gradual penetration forms. Relations: practical orientation, cultivation support and diagnostic interdependence; no universal timing, sequence, exclusive object or erasure of distinct tasks. IP-137.
+
+
+### Integrated-path #90 checkpoint 44 — Tibetan impermanence and learning
+IP-139 D4060 shi22a5–23a3 partial quotation matches SĀ270 eight ordered similes/six abandoned items; SN22.102 different lists; quotation does not preserve closing aggregate contemplation instructions. IP-140 D318/T97/T98 learning toward confidence, joy, collectedness and removal of doubt; D4060 paired list excerpt omits sequel; later efforts/conduct/questions distinguish from passive acceptance. Contextual functional links, not identity or new universal sequence. Owner ethical-purification review; no graph-edge or grade promotion.
+
+
+### Integrated-path #90 checkpoint 47 — Arthavistara differentiated cultivation
+IP-141 owner D318/T97/T98 and bounded Or.15003/323, Or.15007/71, Hoernle 172/172a. T97 lists breathing, unattractiveness, four establishments and four truths together; other versions differ. Ethical recollection/gladness/collectedness and ten non-trainee factors connected, not AN10.2 fixed timetable. Or.15007/71 partial, no full sequence. Relations functional support/differentiation, neither identity nor avoidance of deliberate cultivation. Exact remaining edition inventory pending owner; no graph-edge or grade promotion.
+
+
+### Integrated-path #90 checkpoint 48 — further bounded Arthavistara Sanskrit evidence
+IP-142 four indexed printed-transcription readings Or.15007/211,334,540,570 (BLSF III.1 pp63,98,141,149–150), no PDF/facsimile access. Partial learning, cultivation, happiness, thorn, mortality and renewed existence; adjacent Daśottara/Saṅgītisūtra portions not AvDh. No complete reconstructed sequence, new graph edge, or grade. Remaining 21 owner leads open.

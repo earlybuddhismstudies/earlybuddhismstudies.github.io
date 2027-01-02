@@ -2,7 +2,7 @@
   "schema_version": 1,
   "study": "one-path-many-perspectives",
   "issue": 90,
-  "scope": "Endpoint disposition audit for 39 explicitly bounded families or related-target subfamilies; not all project families. Exact frozen keys, both directions, body and sectional relations included; duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation. Zero pending does not imply unread separate editions or future discovery are exhausted.",
+  "scope": "Endpoint disposition audit for 44 explicitly bounded families or related-target subfamilies, including contextual Arthavistara inventory; not all project families. Exact frozen keys, both directions, body and sectional relations included where indexed; newly identified owner leads explicitly labeled. Duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation. Dispositions are not a count of independent recensions. Pending AvDh leads require owner review; unread separate editions or future discovery are not exhausted.",
   "parallel_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
   "primary_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
   "status_vocabulary": {
@@ -2094,8 +2094,8 @@
           "id": "t6",
           "relationship": "resembling section aliases",
           "status": "bounded",
-          "evidence": "IP-102",
-          "scope": "T I 181a25–c05 eight groups, efforts/mindfulness/collection/wisdom correspond to efforts/establishments/dhyānas/truths; faith 四喜"
+          "evidence": "IP-102, IP-134",
+          "scope": "T I 181a25–c05 eight groups, efforts/mindfulness/collection/wisdom correspond to efforts/establishments/dhyānas/truths; faith 四喜; owner G18 direct T I178c27–179a21 Ambapālī encounter: four efforts, four inner/outer contemplations and discernment of what should/should not be done explicitly applied to concrete encounter. Different placement in DN16:2.12–13; monastic anti-lust setting, no universal exclusive sense-contact definition. T I176b29–c01 seated collectedness positive evidence."
         },
         {
           "id": "t7",
@@ -2170,9 +2170,9 @@
         {
           "id": "sf268",
           "relationship": "resembling",
-          "status": "unavailable",
-          "evidence": "IP-103",
-          "scope": "Waldschmidt1961a Reliquien pp375–385/reprint417–427. SLUB catalogue https://katalog.slub-dresden.de/id/0-1070065110 copy access/login; exact edition not obtained. Melzer composite shrine context not substitute"
+          "status": "bounded",
+          "evidence": "IP-103, IP-133",
+          "scope": "Owner DN16 final routing explicitly identifies SF268 as MPS Sondertext I / SF245 Wal25; §§25.1–24 GRETIL and pinned original examined directly by owner. Relic/caitya and confidence merits, not independent additional manuscript or proof that devotion alone suffices. Exact Waldschmidt 1961a printed article and apparatus remain inaccessible."
         },
         {
           "id": "sf272",
@@ -2185,8 +2185,8 @@
           "id": "sf285",
           "relationship": "resembling",
           "status": "bounded",
-          "evidence": "IP-103",
-          "scope": "New official exhibition catalogue https://hermesorder.no/docs/TracesGandharanBuddhism.pdf pp7–9, p9 original folio2 recto r1–3 life formation, Ānanda, drums/eight causes. Exact Wille2002 BMSC II pp17–24 not obtained; no list in extant printed three lines"
+          "evidence": "IP-103, IP-133",
+          "scope": "Prior exhibition excerpt plus EBS True Dhamma owner direct digital transcription and full printed Wille 2002 BMSC II pp17–24 (PDF pp32–39), five groups across four manuscripts, notes/apparatus. MS2379/uf4/5c non-decline fragments; MS2380/2,12 earthquake; MS2380/54b Putkasa partial conduct, heaven, merit and path-to-cessation terms; MS2382/uf37/3d and /67 Mahāsudarśana context and damaged collectedness/joy/pleasure language. Exact print access gap resolved, no full gradual formula or independent diplomatic collation."
         },
         {
           "id": "sf289",
@@ -3657,16 +3657,472 @@
           "scope": "Later reception, not independent early witnesses."
         }
       ]
+    },
+    {
+      "seeds": [
+        "sn35.245",
+        "sa1175"
+      ],
+      "notes": "G19 owner direct full received SN35.245 and SĀ1175 (legacy row 1925), Up6078 D4094 nyu41b.4–43b.7 direct full discourse quotation missing from that row. Gāndhārī RS20.1 distinct related city-contact simile; other context families routed in G19, not duplicate full parallels. Peking exact locators published but original edition not inspected.",
+      "endpoints": [
+        {
+          "id": "sn35.245",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-135",
+          "scope": "Owner G19 direct Pāli full received: city/body, six internal fields/gates, sati/guard, four elements/crossroads, consciousness/owner, nibbāna/message, paired samatha-vipassanā messengers and eightfold path."
+        },
+        {
+          "id": "sa1175",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-135",
+          "scope": "Owner G19 T II315b08–316a08 full: seated secluded reflection, four mindfulness guards, four consciousness stations/gates, inner fields/crossroads, right view/wall, four truths/message; 316a04 received 正觀 versus editorial 止觀, do not silently emend. Reports arahantship after diligent reflection."
+        },
+        {
+          "id": "up6.078 (D4094 nyu41b.4–43b.7)",
+          "relationship": "full quotation (manual)",
+          "status": "bounded",
+          "evidence": "IP-135",
+          "scope": "Owner G19 direct full quotation in later carrier: inner equipoise, four consciousness stations/gates, right view/wall, internal/external fields/streets, body-directed mindfulness guard, four truths/message, calm and insight pair/messengers. Q5595 thu80b6/82b1–2/83a2–4 published locators only, candidate scan inaccessible. Not another independent manuscript merely by edition."
+        },
+        {
+          "id": "RS20.1 (Suhadukha-sūtra)",
+          "relationship": "related simile (manual, not full parallel)",
+          "status": "bounded",
+          "evidence": "IP-135",
+          "scope": "Owner G19 Marino edited Gāndhārī transcription pp265–269 I.2–3 read: pleasure/pain conditioned at six bases, six-gate city, guard inference, lay refuge at lines10–11. No named satipaṭṭhāna, paired messengers or truth mapping. Not direct parallel to SN35.245; no fresh manuscript collation."
+        },
+        {
+          "id": "Q5595 thu80b6/82b1–2/83a2–4",
+          "relationship": "separate edition of Up6.078",
+          "status": "unavailable",
+          "evidence": "IP-135",
+          "scope": "Published exact folio locators (Anālayo 2019 pp38–40 nn67–75) only; G19 direct IIIF candidate image168 inaccessible, shell 502; no original edition read."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "sn56.7",
+        "sn56.8",
+        "sn56.9",
+        "sn56.10",
+        "sn56.41"
+      ],
+      "notes": "Reused G17 original owner checks, frozen five exact body/range objects then shared chatter section and later mentions; relation row 2215–2265 as specified in owner, no duplicate independent count.",
+      "endpoints": [
+        {
+          "id": "sn56.7 / sa409-410",
+          "relationship": "full range",
+          "status": "bounded",
+          "evidence": "IP-137",
+          "scope": "Actual Pāli :1–2 and SĀ409 T II109b19–c03 redirect desire/ill-will/harming thoughts toward four truths; SĀ410 109c04–06 related abbreviated text uses kin/populace/not-dying thoughts. Range alias not additional witness."
+        },
+        {
+          "id": "sn56.8 / sa408",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-137",
+          "scope": "Owner direct Pāli and T II109a27–b18 redirect metaphysical speculation toward four truths, Chinese actual conversation/expanded topics."
+        },
+        {
+          "id": "sn56.9 / sa412",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-137",
+          "scope": "Owner direct Pāli and T II109c22–110a03 competitive Dhamma/Vinaya disputes; Chinese abbreviated, full positive replacement not preserved."
+        },
+        {
+          "id": "sn56.10 / sa411",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-137",
+          "scope": "Owner direct Pāli and T II109c07–22 ordinary monastic chatter redirected to truths; Chinese Buddha hears talk in collectedness. Not general prohibition of lay practical speech."
+        },
+        {
+          "id": "sn56.41 / sa407",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-137",
+          "scope": "Owner direct Pāli :1–6 and T II108c28–109a27 devā/asura story and rejection of world-speculation not conducive to awakening; positive thought toward truths, not ban on all recollection of other realms."
+        },
+        {
+          "id": "an10.69#1.1 / dn1#1.17.1 / dn2#52.1 / mn76#4.1 / pli-tv-bu-vb-pc85#1.1 / pli-tv-kd5#6.3.1",
+          "relationship": "shared formula",
+          "status": "bounded",
+          "evidence": "IP-137",
+          "scope": "G17 row5860 direct selected chatter list, distinct audiences/context and rule origin. AN10.69:4 ten constructive topics, not full parallel."
+        },
+        {
+          "id": "cnd23#161.1 / mnd14#128.1 / mil7.3.8#4.1 / mil7.3.5#4.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-137",
+          "scope": "Later mentions, Milinda selected excerpts owner read; no EBT independent witness or doctrinal authority."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "sn56.1",
+        "sn56.2",
+        "sn56.30",
+        "sn56.31",
+        "sn56.32"
+      ],
+      "notes": "Exact frozen objects checked including reverse SĀ435. G17 direct selected source checks; IP-24 and IP-28 earlier full Pāli SN56.1 and SN56.30. No chronology imposed.",
+      "endpoints": [
+        {
+          "id": "sn56.1 / sa429",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-137",
+          "scope": "IP-24 full Pāli and direct Chinese T II112a25–b03 reused; collectedness for knowing truths, Chinese adds immeasurable samādhi/focus/right mindfulness; proper purpose not exclusive technique."
+        },
+        {
+          "id": "sn56.2 / sa428",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-137",
+          "scope": "G17 Pāli and T II112a18–25 seclusion to know as it is, Chinese diligent dhyāna/contemplation, right effort, inward stillness."
+        },
+        {
+          "id": "sn56.30",
+          "relationship": "seed; later mention only",
+          "status": "reviewed",
+          "evidence": "IP-137",
+          "scope": "IP-28 full Pāli already read, mutual entailment of seeing truths, no precise time scale or identity of tasks."
+        },
+        {
+          "id": "sn56.31 / sa404",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-137",
+          "scope": "G17 handful of leaves, T II108a24–b13 selected liberating teaching, four truths in Chinese conclusion."
+        },
+        {
+          "id": "sn56.32 / sa397",
+          "relationship": "full",
+          "status": "bounded",
+          "evidence": "IP-137",
+          "scope": "G17 SN56.32 penetration of all four to end suffering, receptacle of leaves; SĀ397 T II107a03–28 first three before fourth."
+        },
+        {
+          "id": "sa435",
+          "relationship": "resembling",
+          "status": "bounded",
+          "evidence": "IP-137",
+          "scope": "G17 T II112c21–113a12 asks gradual/sudden, explicitly gradual/not sudden, first truth required for other three. Preserve order divergence with SĀ397, no micro-temporal mechanism."
+        },
+        {
+          "id": "an11.2#7.1 / sn22.5#1.1 / sn35.99#1.1",
+          "relationship": "shared formula",
+          "status": "bounded",
+          "evidence": "IP-137",
+          "scope": "Owner G17 row5905 and IP-24: collectedness leading to knowing conditional aggregates, sensory experience, truths in differing contexts; AN11.2 does not require intending knowledge when collected."
+        },
+        {
+          "id": "mil3.1.14#3.1 / ne14#8.1 / pe5#51.1 / mil7.6.5#1.1 / kv2.9#26.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-137",
+          "scope": "Later reception, selected excerpts read by G17, not independent early witnesses."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "sn22.102",
+        "sa270"
+      ],
+      "notes": "IP-31 whole Pāli and Chinese bodies reviewed previously; IP-139 newly identified D4060 quotation from ethical-purification owner, not unique full discourse or later commentary authority. Q5561 exact edition not collated.",
+      "endpoints": [
+        {
+          "id": "sn22.102",
+          "relationship": "seed / full",
+          "status": "reviewed",
+          "evidence": "IP-31",
+          "scope": "Whole received Pāli :1.2–12.7; aggregate development and distinctive list/similes"
+        },
+        {
+          "id": "sa270",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-31",
+          "scope": "T II 70c02–71a03 whole original; distinct practice instruction and list"
+        },
+        {
+          "id": "d4060#shi22a5-23a3",
+          "relationship": "newly identified partial quotation (owner)",
+          "status": "bounded",
+          "evidence": "IP-139",
+          "scope": "Derge electronic text owner direct review lines331–345; six abandoned items and eight similes; not concluding aggregate instructions"
+        },
+        {
+          "id": "q5561#corresponding-quotation",
+          "relationship": "edition counterpart (not independent discourse)",
+          "status": "unavailable",
+          "evidence": "IP-139",
+          "scope": "Exact Peking printed corresponding locus not collated in owner review; no independent variant claim"
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "Arthavistara-dharmaparyāya (D318/T97/T98)"
+      ],
+      "notes": "Explicit contextual family, not a purported full parallel to one Pāli path list. IP-140/141 owner comparisons and newly inventoried fragments. Pending exact leads transparently tracked; owner continuing, do not duplicate or assume access. Shelfmark aliases not reconciled; counts not independent witnesses.",
+      "endpoints": [
+        {
+          "id": "d318",
+          "relationship": "full received witness, contextual family",
+          "status": "bounded",
+          "evidence": "IP-140–141",
+          "scope": "Derge sa188b6–189a6,190a3–191a1,192b1–193b7 owner original comparison; not whole discourse here"
+        },
+        {
+          "id": "t97",
+          "relationship": "full received witness, contextual family",
+          "status": "bounded",
+          "evidence": "IP-140–141",
+          "scope": "T I919c9–920a17;920a29–c1;921b13–922a23 owner original comparison"
+        },
+        {
+          "id": "t98",
+          "relationship": "full received witness, contextual family",
+          "status": "bounded",
+          "evidence": "IP-140–141",
+          "scope": "T I922b20–923a13;923a26–b26;924b1–c28 owner original comparison"
+        },
+        {
+          "id": "d4060#shi23a3–23b2",
+          "relationship": "partial quotation in later carrier",
+          "status": "bounded",
+          "evidence": "IP-140–141",
+          "scope": "IP-140 owner direct paired list locus; no sequel"
+        },
+        {
+          "id": "Or.15003/323",
+          "relationship": "fragment",
+          "status": "bounded",
+          "evidence": "IP-140–141",
+          "scope": "BLSF III.1 p7 r a–e/v a–e AvDh §§11–27(?) owner read; damaged, no restored lists"
+        },
+        {
+          "id": "Or.15007/71",
+          "relationship": "fragment",
+          "status": "bounded",
+          "evidence": "IP-140–141",
+          "scope": "BLSF III.1 pp32–33 r t–z/v1–7 §§37.15–41.1 owner read, partial smṛtyupasthāna expression and prāmodyam; not complete lists"
+        },
+        {
+          "id": "Hoernle unnumbered 172/172a top middle",
+          "relationship": "fragment",
+          "status": "bounded",
+          "evidence": "IP-140–141",
+          "scope": "Hartmann pp44–45 V1–4 directly read by owner; following lines Saṅgītisūtra, not AvDh"
+        },
+        {
+          "id": "Q984",
+          "relationship": "Peking edition",
+          "status": "unavailable",
+          "evidence": "IP-140–141",
+          "scope": "Catalogue only in IP-140, exact print not obtained by owner"
+        },
+        {
+          "id": "Hartmann 1991 AvDh full edition",
+          "relationship": "edition apparatus",
+          "status": "unavailable",
+          "evidence": "IP-140–141",
+          "scope": "Full edition not consulted; §5 reconstructed secondary quotation only"
+        },
+        {
+          "id": "SHT 6 (TM 582, two pieces)",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "SHT 164d (K 452)",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "SHT 168 (K 484, 26)",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "SHT 177 (K 528, six)",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "SHT 186 (K 905, three)",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "SHT 505 (S 473)",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "SHT 652 (X 420)",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "SHT 866b–c (K 445, two)",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "SHT 869 (K 453)",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "SHT 1136a (SG 788)",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "T III M 162–3 (TTT VIII pp51–52)",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "Gilgit facsimile 10 nos3239–3240 (one leaf)",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "Hoernle 149/201",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "Hoernle 149/259",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "Hoernle frame174 top second right",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "Hoernle frame178 second row second left",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "Hoernle frame178 bottom right",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "Hoernle 149/Add.20",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "Hoernle 149/Add.30",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "Or.15007/211ra–va",
+          "relationship": "identified manuscript/edition lead",
+          "status": "bounded",
+          "evidence": "IP-142",
+          "scope": "BLSF III.1 p63 (PDF70), indexed edition transcription ra–va; fragments of wholesome qualities, cultivation, happiness, thorn and Śāriputra; following vb–ve Saṅgītisūtra; editorial supplements not preserved. No facsimile or complete reconstruction."
+        },
+        {
+          "id": "Or.15007/334v",
+          "relationship": "identified manuscript/edition lead",
+          "status": "bounded",
+          "evidence": "IP-142",
+          "scope": "BLSF III.1 p98 (PDF105), indexed edition transcription vb–ve, AvDh opening and attention/listening, limited prosperity expression; recto Daśottara not AvDh (transition rd). No full list/facsimile."
+        },
+        {
+          "id": "Or.15007/540",
+          "relationship": "identified manuscript/edition lead",
+          "status": "bounded",
+          "evidence": "IP-142",
+          "scope": "BLSF III.1 p141 (PDF148), indexed transcription ra–f/va–f, AvDh 5.1–9.3 identification, listening and nirvāṇa orientation, limited later dāna/anitya traces; additional apparatus p142 not obtained. No full sixteen-item or gladness sequence."
+        },
+        {
+          "id": "Or.15007/570",
+          "relationship": "identified manuscript/edition lead",
+          "status": "bounded",
+          "evidence": "IP-142",
+          "scope": "BLSF III.1 pp149–150 (PDF156–157), indexed edition transcription rw–z/v1–4, damaged sensory delight, death and renewed existence terms; editor supplies contextual comparison §§36–37.8 and Tibetan. No complete recollection formula/facsimile."
+        },
+        {
+          "id": "Phug brag no137 vol65 na330b3–338b6",
+          "relationship": "identified manuscript/edition lead",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Owner inventory, not yet directly read/collated; access not adjudicated, no independent recension count or alias concordance claim"
+        },
+        {
+          "id": "sTog / Tokyo / Mongolian Kanjur reported versions",
+          "relationship": "related edition/transmission leads",
+          "status": "pending",
+          "evidence": "IP-140–141",
+          "scope": "Secondary reports only; exact loci/edition identity and direct comparison open; no independent EBT count"
+        }
+      ]
     }
   ],
   "counts": {
-    "families": 39,
+    "families": 44,
     "endpoint_dispositions_including_seed_groups_aliases_and_exclusions": {
-      "reviewed": 178,
-      "bounded": 189,
-      "unavailable": 50,
-      "excluded": 46,
-      "pending": 0
+      "reviewed": 184,
+      "bounded": 215,
+      "unavailable": 53,
+      "excluded": 48,
+      "pending": 21
     }
   },
   "next_scope": [
@@ -3678,6 +4134,11 @@
     "MN43/MĀ211, Up3.064/9.008 and contextual AN4.175/SĀ251/AN5.25 checked IP-116; Peking exact quotation edition not collated. SHT physical-page access remains open; 2016 catalogue confirmed and SBB ALTO URLs inaccessible in web-only mode, not a new text reading.",
     "SN22.56/SĀ41, SN12.43–44/SN35.106–107 and SN46.3/68 direct comparison and owner reuse IP-118–120; remaining edition access and wider families still open.",
     "SN22.33–34/SN35.101–102/138–139/SĀ269/274 and MN109/SN22.82/SĀ58/Up7.006 checked IP-121–122; Peking Q5595 thu95a3 edition uncollated. SF289 exact page fragment URLs and screenshot reattempt insufficient; no new plate findings.",
-    "IP-128: 35 previously pending SHT/SF289 constituent entries now individually documented unavailable in current access environment (30 SHT, five exact BLSF printed pages), not reviewed; reopen only with restored image/PDF access or original edition supplied. Zero pending dispositions in scoped register does not exhaust later discovery, exact edition gaps or independent specialist collation."
+    "IP-128: 35 previously pending SHT/SF289 constituent entries now individually documented unavailable in current access environment (30 SHT, five exact BLSF printed pages), not reviewed; reopen only with restored image/PDF access or original edition supplied. Zero pending dispositions in scoped register does not exhaust later discovery, exact edition gaps or independent specialist collation.",
+    "IP-133–135: SF285 exact print gap closed by owner; SF268 alias digital §25 bounded, print still inaccessible; T6 context and city/RS20.1 owner G19 reused, Q5595 edition access open.",
+    "IP-137: G17 owner truth-oriented thought, speech, collectedness and gradual/non-gradual penetration; grouped exact body/formula and later mention dispositions. No new physical edition access.",
+    "IP-139: SN22.102/SĀ270 bounded D4060 quotation identified by ethical-purification owner; Q5561 printed edition open. IP-140 Arthavistara contextual learning support, owner full AvDh edition/fragment work continuing; not an asserted path-list parallel.",
+    "IP-141 AvDh owner inventory and three bounded primary edition readings; pending shelfmarks and exact edition leads now registered, pending owner review. Not a full Pāli path-list parallel.",
+    "IP-142 Four BLSF III.1 fragments now bounded via indexed actual edition transcription (not direct PDF/facsimile); 21 pending contextual AvDh leads remain; extra p142 apparatus for Or.15007/540 not yet retrieved, no full reconstruction."
   ]
 }

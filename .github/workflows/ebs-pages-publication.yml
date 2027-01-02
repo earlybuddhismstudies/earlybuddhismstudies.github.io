@@ -1,8 +1,8 @@
 name: EBS Pages publication
 
 
-# One active publisher. Pending requests may be coalesced, but an active
-# deployment must never be cancelled merely because another study is committed.
+# One active publisher; keep pending requests queued instead of replacing them.
+# Each run selects current main and skips deployment if that revision is live.
 on:
   push:
     branches: [main]
@@ -20,6 +20,7 @@ permissions:
 concurrency:
   group: ebs-pages-publisher
   cancel-in-progress: false
+  queue: max
 
 
 jobs:
