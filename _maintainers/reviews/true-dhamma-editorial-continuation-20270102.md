@@ -31,3 +31,6 @@ Canonical image `assets/lotus/themes/recognizing-the-true-dhamma.webp`, 540 × 3
 
 ## Supplement before draft visual review
 MĀ 195 T I 750b24–c27 and MN 70:7–11 rechecked directly at EBS pinned sc-data / Bilara MS revisions; the earlier From Contemplation to Meditation Technique manuscript's one-sided reception case was reused and confirmed. The Chinese explicit rebuke 我不一向說，汝等一向受持 is not present at the corresponding Pāli locus. Both preserve appraisal by consequences for skillful/unskillful qualities; Pāli includes neutral feeling. Added a concise paired paragraph and two primary locators to the reader; now 46 pairs/94 primary links. Prior reader digest and plan are superseded, recheck latest before approval. Added comparative-study paragraph and the previously missing Swedish overlay for the kammapatha finding in the contemplative-practice draft. No identification of a later tradition as counterfeit follows. 
+
+## Supplementary lexical contextual closure
+All 64 remaining core lexical-only hits screened, new MN 9/SĀ 344/MĀ 29/SF 172 evidence, AN 5.88/6.88 and Thag 16.10 integrated into the bilingual staged reader. Exact citations, grades, comparison controls and remaining relevant checks in [lexical closure checkpoint](true-dhamma-lexical-closure-20270102.md). No public page or new visual receipt verified yet.
