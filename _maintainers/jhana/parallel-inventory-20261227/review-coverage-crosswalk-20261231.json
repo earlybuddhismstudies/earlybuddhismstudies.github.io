@@ -80,8 +80,8 @@
     "base_groups_unmapped_entirely": 0,
     "routing_classes": {
       "review-record": 755,
-      "related-or-bounded-record": 369,
-      "unresolved-or-locator-only": 60,
+      "related-or-bounded-record": 370,
+      "unresolved-or-locator-only": 59,
       "mixed-review-and-gap-records": 35
     },
     "unmatched_source_records": 25
@@ -522,9 +522,9 @@
       "scope": "Seven previously unreviewed exact Jain resembling directions; GRETIL original-language passages, two edition presentations at nominated Uttarajjhayaṇa verses, corrected Thag15.2 lotus locator; not Buddhist witness count."
     },
     "review-householder-fragment-reconciliation-20270102.md": {
-      "blob": "f53321f375bfb581632c82876160e1c049ce3cef",
-      "base_revision": "baef2ba5a56322bbd25d6c052f6b68686d606b0e",
-      "scope": "Verified cross-project reuse of exact direct printed Sanskrit fragment readings; direct Pāli/Chinese base loci; six frozen routes reconciled, four bounded and two mixed print gaps."
+      "blob": "dd9b7a5eb533c5a6ce64fdc1e2cdf5ac3ba87181",
+      "base_revision": "9c51ae8f7c69de89dd2b8a174bc196cebdb61da8",
+      "scope": "Verified cross-project reuse of exact direct printed Sanskrit fragment readings from Householder and Ethical Purification; direct Pāli/Chinese base loci; seven frozen routes reconciled, five bounded and two mixed print gaps."
     }
   },
   "review_references": [
@@ -7517,6 +7517,13 @@
       "status": "reused-composite-edition-gap",
       "kind": "mixed-review-and-gap-records",
       "notes": "GRETIL composite family reused from documented EBS audit; independent Waldschmidt 1958 pp383–405 print remains uncollated."
+    },
+    {
+      "source": "review-householder-fragment-reconciliation-20270102.md",
+      "locator": "L18",
+      "status": "reused-verified-direct-printed-edition-bounded",
+      "kind": "related-or-bounded-record",
+      "notes": "Ethical Purification visually checked SHT VI1210 pp5–6; non-giving/taking and encouraging, inquiry and attending to wise people, related MN135/MĀ170 karma classification not MN99 jhāna. Correct volume VI, no manuscript photo."
     }
   ],
   "pairs": [
@@ -20316,9 +20323,10 @@
         "parallel-09.json",
         45
       ],
-      "routing_class": "unresolved-or-locator-only",
+      "routing_class": "related-or-bounded-record",
       "refs": [
-        835
+        835,
+        1034
       ]
     },
     {
@@ -23349,8 +23357,8 @@
       "base": "mn99",
       "total": 9,
       "matched": 9,
-      "review": 8,
-      "gap": 1
+      "review": 9,
+      "gap": 0
     },
     {
       "base": "sn1.35",
