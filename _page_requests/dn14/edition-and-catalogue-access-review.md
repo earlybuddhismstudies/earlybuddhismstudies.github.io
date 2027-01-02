@@ -52,3 +52,7 @@ Verified prior #177/#192 changes by fetching the actual eight unique live Englis
 ## Follow-up: six-discourse labels and precise Peking locator
 
 See [the direct electronic Dergé and printed-source review](upayika-six-discourse-locators.md). Honjō 1985 p. 781 identifies Q5595 thu102a8 onward; Peking original remains open. No new independent DN14 witness counted.
+
+## SF 296 original printed edition recovered
+
+Wille 2006, BLSF I, pp.94, 98, 144, three fragment objects, 21 printed line entries, directly inspected. See [detailed text and related-anchor review](sf296-and-related-anchor-review.md). Or.15003/89 gives local Mahāvadāna–Mahāparinirvāṇa adjacency; photographs remain unchecked. No additional catalogue target counted.
