@@ -305,6 +305,17 @@ def events(raw,blobs):
                 'study/bojjhanga/index.html': '5515d3f2d5da328f29abaf1550e2356cc2f28ea8',
                 'ethical-purification-to-jhana-research.html': '560e9a5b46fb915f57070b372df9b19581b8daa0'
             }))
+        # Exact immutable MN 125 checkpoint omitted the Jhāna page fingerprint.
+        # The page and event anchor were verified at the declared revision.
+        # Restore only that historical blob in the derived view, retaining
+        # all ledger bytes and the normal source recheck.
+        if (key == 'mn125-derge-tether-20270101'
+                and r['revision'] == 'b4e5edc5cc206b469d72b6f988a9ff60c95c367f'
+                and sha256(encode(r).encode()).hexdigest()
+                    == 'a5f09ca51ace00f679904b2dfd5632f34b921e9f5bd93f78d4e0afe5fd5fe753'):
+            r = dict(r, blobs=dict(r['blobs'], **{
+                'study/jhana/index.html': 'bed0d1d4b99fe81ef0fc878746a0e4e87ff66764'
+            }))
         # Supplementary maintainer review records may be fingerprinted as
         # audit dependencies without treating them as original-text sources.
         fingerprints = set(r['blobs'])

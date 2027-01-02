@@ -20,3 +20,7 @@
 ## Svensk sammanfattning
 
 De tre fullständiga traderade versionerna är MN 15, MĀ 89 och T 50. De förenar mottaglighet för tillrättavisning, en slutledning från andra människors handlande och en ärlig självrannsakan. MN 15 föreskriver glädje och fortsatt träning redan vid frånvaron av en enskild brist. De kinesiska avslutningarna för utvecklingen vidare genom samling till befrielse; T 50 har osäker lydelse i mellanleden. D 4094 ju 236b2–238b5 är en verifierad felkoppling, inte en ytterligare parallell.
+
+## Propagation checkpoint
+
+Receptiveness and added positive inference: Speech in Early Buddhism. Explicit Chinese continuations and their limits: Pāmojja, Ethical Purification in Early Buddhism, From Ethical Purification to Jhāna, Research Findings JH-12 (qualified status unchanged). The prior Pīti, Recognition and Joy and Going Forth passages remain valid and were not duplicated. Each new passage has Swedish reader wording and direct source locators. The mirror register and public simile carry the Tibetan identity correction.

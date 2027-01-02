@@ -1,8 +1,6 @@
-"""Request a build of EBS's existing branch-based Pages site after a bot commit.
-
-This never creates a site, changes Pages settings or publishes an artifact. The
-normal Pages build remains responsible for deployment. GITHUB_TOKEN pushes do
-not start that build, so the template workflow requests it explicitly.
+"""Request publication after a bot commit. Legacy requests keep their receipt;
+custom Pages mode dispatches the single serialized publisher. Neither acknowledges
+a live deployment until the publisher checks its public commit marker.
 """
 import argparse
 import json
@@ -16,17 +14,20 @@ from urllib.parse import quote
 API_VERSION = "2022-11-28"
 
 
-def api(repository, suffix="", method="GET"):
+def api(repository, suffix="", method="GET", fields=None):
     endpoint = "repos/" + repository + suffix
+    command = ["gh", "api", "--method", method,
+               "-H", "Accept: application/vnd.github+json",
+               "-H", "X-GitHub-Api-Version: " + API_VERSION]
+    for key, value in (fields or {}).items():
+        command.extend(["-f", f"{key}={value}"])
     result = subprocess.run(
-        ["gh", "api", "--method", method,
-         "-H", "Accept: application/vnd.github+json",
-         "-H", "X-GitHub-Api-Version: " + API_VERSION, endpoint],
+        command + [endpoint],
         capture_output=True, text=True, check=False,
     )
     if result.returncode:
         raise RuntimeError(f"GitHub API request failed: {method} {endpoint}")
-    return json.loads(result.stdout)
+    return json.loads(result.stdout) if result.stdout.strip() else {}
 
 
 def validate_site(repository_data, site, branch="main"):
@@ -35,8 +36,10 @@ def validate_site(repository_data, site, branch="main"):
         raise ValueError("GitHub returned an invalid Pages configuration")
     if repository_data.get("default_branch") != branch:
         raise ValueError("The template branch must still be the default branch")
+    if site.get("build_type") == "workflow":
+        return
     if site.get("build_type") != "legacy":
-        raise ValueError("Pages must use the existing legacy branch build; settings were not changed")
+        raise ValueError("Unsupported Pages publishing source; settings were not changed")
     source = site.get("source") or {}
     if not isinstance(source, dict) or source.get("branch") != branch or source.get("path") != "/":
         raise ValueError("Pages must publish the repository root on the template branch")
@@ -91,7 +94,18 @@ def main():
                 "build_type": site.get("build_type"), "source": site.get("source"),
             }
         validate_site(repository_data, site, args.branch)
-        record["publishing_source"] = {"build_type": "legacy", "branch": args.branch, "path": "/"}
+        build_type = site["build_type"]
+        record["publishing_source"] = {"build_type": build_type, "branch": args.branch, "path": "/"}
+        if build_type == "workflow" and args.mode == "request":
+            record.update(status="requesting", request_attempted=True)
+            save_record(args.output, record)
+            # The publisher checks out latest main, so newer commits do not invalidate this request.
+            response = api(args.repository, "/actions/workflows/ebs-pages-publication.yml/dispatches",
+                           method="POST", fields={"ref": args.branch})
+            record.update(status="accepted", request_http_success=True, request_accepted=True,
+                          build_status="dispatched", build_receipt=response)
+            print("Serialized Pages publisher dispatched; live verification is performed by that workflow.")
+            return
         if args.mode == "request":
             head = api(args.repository, "/git/ref/heads/" + quote(args.branch, safe=""))
             if (head.get("object") or {}).get("sha") != args.commit:

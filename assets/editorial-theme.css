@@ -282,6 +282,9 @@ html{-webkit-hyphens:none;hyphens:none;word-break:normal}
       .study-card *, .ts-card *, .home-card *, .theme-entry *, .tile *, .vocab-panel *, .flashcard *, #workspace *,#owner-workspace *,
       [class*="status"],[class*="badge"],[role=button])) {
     color: var(--ebs-type-link) !important;
+    /* Reading links change with the paper palette immediately. Do not animate
+       between day and night inks; the hover colour and decoration remain. */
+    transition: none !important;
   }
   :where(body:not(.discovery-home)) :where(main,.guide-shell,.text-shell,.world-shell,.history-shell,.article-flow)
     :is(.ana-inline-evidence,.ana-definition-excerpts,.ana-definition-more,.research-disclosure,.ebs-research-detail) > summary {

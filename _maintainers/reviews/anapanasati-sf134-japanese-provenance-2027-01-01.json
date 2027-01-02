@@ -1,0 +1,119 @@
+{
+  "id": "anapanasati-sf134-japanese-provenance-20270101",
+  "date": "2027-01-01",
+  "status": "open",
+  "type": "bounded-bibliographic-and-catalogue-provenance-review",
+  "base_revision": "b3d38801b208c0eb182535d2c8569487b283a331",
+  "scope": "Trace the older Japanese attribution of Pischel Blockdruck IV / SHT I 614 to SĀ 813 and distinguish legacy catalogue display from the pinned relationship data. This is not a new primary-text or complete parallel review.",
+  "reuse": {
+    "records": [
+      "study/anapanasati/sf134-hosoda-catalogue-review-2027-01-01.json",
+      "study/anapanasati/sht614-sf134-edition-review-2027-01-01.json",
+      "study/anapanasati/index.html#ANA-SF134-provenance"
+    ],
+    "research_packet": "Latest decision/dossier/orchestrator artifacts inspected; selected other studies, so use the current concept's explicit follow-up rather than their unrelated task.",
+    "missing": "The existing EBS review has already examined the Pischel and SHT I editions and documents the unresolved SF134 identity and historical comparison. It did not enumerate the specific Japanese references from Hosoda's notes or recover their full texts. EBS has no identified primary Sanskrit locus for a breathing formula in SF134.",
+    "external_reason": "Examination of the previously cited scholarly article's page images and targeted bibliographic discovery was needed to locate the historical claims, not to repeat the primary-text review."
+  },
+  "reviewed": [
+    {
+      "source": "Noriaki Hosoda, Indogaku Bukkyōgaku Kenkyū 37.2 (1989), 540–546, DOI 10.4259/ibk.37.540",
+      "url": "https://www.jstage.jst.go.jp/article/ibk1952/37/2/37_2_540/_pdf/-char/ja",
+      "method": "Read original Japanese printed page images 540, 543–546. Search extraction had missing Japanese characters; page images used for the bibliographic observations.",
+      "findings": [
+        "The introductory discussion on p. 540 cites five Japanese authors in sequence with notes 4–8, and says a number of earlier identifications with Chinese and Pāli sources left problems unresolved. The fragment IV discussion on pp. 543–544 refers collectively to earlier Japanese comparisons with SĀ 813 and other texts; it does not explicitly identify which of those five authors proposed that particular identification.",
+        "The p. 545 notes 4–8 provide the following source leads. These are cited earlier works, not independently verified authors of the SĀ 813 claim."
+      ]
+    },
+    {
+      "source": "SuttaCentral legacy sc2016 mirrored catalogue",
+      "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/sf134.html",
+      "method": "Read displayed table and compare with already captured 2017 and pinned catalogue record.",
+      "findings": [
+        "The archived SF134 table points to the article as a whole (Pischel 1904b, pp. 1138–1145) without a specific passage page; it displays SĀ 813, SĀ 829, SĀ 830–831, SĀ 966, SĀ2 200 and SN 54.10, AN 3.91, AN 3.84, AN 10.83. The extra SĀ2 200 display is not a direct entry in the already recorded SF134 pinned relation object.",
+        "The reciprocal SN 54.10 page displays SĀ 813, the three AN references and SF134; it does not itself resolve a Sanskrit passage.",
+        "The separately labelled SF135 page gives Pischel 1904b:1141, SĀ 816/817/832, AN 3.89/3.90. That is a training cluster, not a breathing attestation. Do not equate catalogue IDs with physical leaves without evidence."
+      ]
+    },
+    {
+      "source": "Legacy SN54.10",
+      "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/sn54.10.html"
+    },
+    {
+      "source": "Legacy SF135",
+      "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/sf135.html"
+    },
+    {
+      "source": "Legacy SuttaCentral methodology",
+      "url": "https://dhammatalks.net/suttacentral/sc2016/sc/methodology.html",
+      "findings": [
+        "The methodology distinguishes fragmentary witnesses from partial parallels and explicitly explains that fragments were not marked by the partial-parallel asterisk. It also warns that the SN/AN data had not been checked as thoroughly as DN/MN. Thus the absence of an asterisk beside an archived SF134 row is not evidence that the whole discourse survives or that all the listed texts correspond directly. A mirrored sc2016 display is evidence of a legacy catalogue presentation, not a dated scholarly argument or a substitute for the underlying database."
+      ]
+    },
+    {
+      "source": "Legacy SuttaCentral People / About",
+      "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/contacts.html",
+      "findings": [
+        "The project identifies Rod Bucknell and Anālayo's correspondence tables as the general foundation. This does not independently attribute a particular SF134 record to either scholar or to any specific earlier source."
+      ]
+    },
+    {
+      "source": "Akanuma/Anesaki/Bingenheimer, Digital Comparative Catalog of Āgama Literature v3 (2006)",
+      "url": "https://mbingenheimer.net/tools/comcat/indexComcat.html",
+      "findings": [
+        "The documentation explains that the digital catalogue reworks Anesaki and Akanuma and uses clusters, omitting certain interpretive relation signals. This is background to a general methodological risk; it neither proves that SuttaCentral imported SF134 from this digital catalogue nor supplies the original 1929 pages."
+      ]
+    }
+  ],
+  "japanese_leads": [
+    {
+      "author": "渡辺海旭 (Watanabe Kaigyoku)",
+      "reference": "Hosoda p.545 n.4: 新発見の阿含経の梵文, 壺月全集 上, 1933, p.564; first published 新仏教 10.2 (1909).",
+      "access": "The 1933 collected upper volume is catalogued; a 1977 revised upper volume is digitized but NDL describes access as restricted and unavailable to individuals residing outside Japan. No full article reviewed.",
+      "locators": [
+        "https://ci.nii.ac.jp/ncid/BN11805289",
+        "https://ndlsearch.ndl.go.jp/books/R100000039-I12264426",
+        "https://ndlsearch.ndl.go.jp/books/R100000002-I000011261095"
+      ],
+      "note": "Seek first edition or the 1909 issue, not the later revision without checking pagination."
+    },
+    {
+      "author": "岡教邃 (Oka Kyōtsui)",
+      "reference": "Hosoda p.545 n.5: 梵語の阿含経と漢訳原本の考察, 哲学雑誌 482 (1927), cited pp.345–354.",
+      "access": "A modern bibliography independently records author, year, title and issue but gives a different page range (30–60). No article images obtained. Retain the discrepancy until the issue is inspected.",
+      "locators": [
+        "https://so01.tci-thaijo.org/index.php/dhammadhara/article/download/160726/115886/#page=32"
+      ]
+    },
+    {
+      "author": "椎尾辨匡",
+      "reference": "Hosoda p.545 n.6: 雑阿含に就て, 大正大学々報 6–7 (1930), pp.300–322; Hosoda also cites the 1972 reprint.",
+      "access": "No full text obtained."
+    },
+    {
+      "author": "赤沼智善 (Akanuma Chizen)",
+      "reference": "Hosoda p.545 n.7: 漢巴四部四阿含互照録, 1929, pp.352–354.",
+      "access": "Bibliographic records and the digital reworking were located; the exact printed pages were not obtained.",
+      "locators": [
+        "https://ci.nii.ac.jp/ncid/BN04376411",
+        "https://ci.nii.ac.jp/ncid/BA13070942?l=en",
+        "https://mbingenheimer.net/tools/comcat/indexComcat.html"
+      ]
+    },
+    {
+      "author": "山田龍城 (Yamada Ryūjō)",
+      "reference": "Hosoda p.545 n.8: 梵語仏典の諸文献, 1959, pp.33–35, 186.",
+      "access": "Bibliographic records and a bibliographic precursor were located, but not the cited pages.",
+      "locators": [
+        "https://ci.nii.ac.jp/author/DA03484118"
+      ]
+    }
+  ],
+  "assessment": {
+    "established": "Hosoda's introductory notes give a bounded set of earlier Japanese works to check. The legacy catalogue pages show an article-level entry and broader displayed associations, with a different separately paginated training entry. The legacy project's treatment of fragment labels limits what can be inferred from its display.",
+    "not_established": "Which earlier author(s) specifically identified IV with SĀ 813, the precise text argument used, or which earlier reference gave rise to the SF134 catalogue entry. Exact SF134 material scope and the surviving Sanskrit locus of a breathing clause remain unresolved.",
+    "primary_text_effect": "None. Preserve the separately reviewed SN 54.10 / SĀ 813 comparison; do not treat the Sanskrit fragment as a new independent breathing witness. No change to 17 definition families or 106 records. No new doctrinal conclusion or propagation closure.",
+    "next": "Obtain the actual 1909 Watanabe issue or 1933 collection p.564 and the exact printed Akanuma 1929 pp.352–354; then independently inspect Oka, Shiiō and Yamada where relevant. Check specific text loci and distinguish catalogue linkage from physical manuscript evidence. If access remains limited, move to other open primary witnesses and keep this gap explicit."
+  },
+  "editorial": "Research checkpoint only. No public reader or generated output changed; no claim of final review or deployment. Existing primary-text analysis and open status remain unchanged."
+}

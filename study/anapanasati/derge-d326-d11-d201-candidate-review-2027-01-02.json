@@ -1,0 +1,319 @@
+{
+  "schema_version": "1.0",
+  "study": "anapanasati",
+  "date": "2027-01-02",
+  "pass": "research-only",
+  "status": "open",
+  "base_commit": "55ee91deeff9896579301d56110610969f82afc2",
+  "predecessors": [
+    "study/anapanasati/derge-d287-t721-counting-context-review-2027-01-01.json",
+    "study/anapanasati/derge-d287-t721-two-correspondences-review-2027-01-01.json"
+  ],
+  "scope": "Direct Dergé contextual screening of 28 candidate rows (24 newly classified; four already assessed) from volumes 031, 062 and 072. No complete reading of all three volumes or independent manuscript/edition collation.",
+  "retrieval": {
+    "ebs_checked": [
+      "study/anapanasati/index.html",
+      "study/anapanasati/kangyur-candidates-20261224.csv",
+      "study/anapanasati/derge-d287-t721-two-correspondences-review-2027-01-01.json"
+    ],
+    "missing": "Exact local context of selected Tibetan lexical candidate rows; D326 existing verse via SC transcription, no direct Dergé source in its current entry.",
+    "method": "Read original Tibetan windows in the same pinned Esukhia source already used by EBS, identify text boundaries, compare existing EBS records; no broad web search.",
+    "pin": "a582cf471b7c85a101035071078032f106a8e536",
+    "blobs": [
+      {
+        "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/031_%E0%BD%81%E0%BE%B2%E0%BD%B2%E0%BC%8B%E0%BD%96%E0%BD%A2%E0%BE%92%E0%BE%B1%E0%BD%91%E0%BC%8D_%E0%BD%82.txt",
+        "sha": "5a9dcbba5e0399ec3e7bdf7af00f11c8aed463b8"
+      },
+      {
+        "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/062_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%9A.txt",
+        "sha": "74010c2e09919e1b63a34aad91ef56ec66ecc8d8"
+      },
+      {
+        "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt",
+        "sha": "d9abab24ddfc32ccd5dc65973cfbbef1dd6bd959"
+      }
+    ]
+  },
+  "findings": [
+    {
+      "id": "D326-UV15.1-direct-derge",
+      "locus": "D326, mdo sde sa 221b.7–222a.1",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt#L3527-L3529",
+      "classification": "direct confirmation of already catalogued early verse witness; same received Tibetan translation, not new independent witness",
+      "original": "སངས་རྒྱས་ཀྱིས་ནི་བསྟན་པ་བཞིན། །གང་གི་དབུགས་དབྱུང་རྔུབ་དྲན་པ། །ཡོངས་སུ་རྫོགས་པར་ལེགས་བསྒོམས་པས། །རིམ་གྱིས་ཡོངས་སུ་བྱང་གྱུར་ཏེ། །སྤྲིན་བྲལ་ཉི་མ་ཟླ་བ་ལྟར། །འཇིག་རྟེན་འདི་ན་ཀུན་ནས་གསལ།",
+      "assessment": "Confirms EBS Uv 15.1 transcription (ANA-F042) and narrative order: taught by the Buddha, in the text out then in, complete and well cultivated, gradually trained/purified, illuminates world like cloudless sun and moon. No evidence that physical out-breath must begin a session. Correct precise Dergé verse endpoint 222a.1, not 222a.7.",
+      "adjacent": "Following stanzas on standing/sitting/lying and restraint of six contact fields are distinct verses; not part of breathing verse.",
+      "candidate": {
+        "volume": "072",
+        "folio": "222a.1",
+        "line": 3529
+      }
+    },
+    {
+      "id": "D317-index",
+      "locus": "D317 Arthaviniścaya, sa 171a.2–6",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/072_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%A6.txt#L2714-L2718",
+      "candidate": {
+        "volume": "072",
+        "folio": "171a.4",
+        "line": 2716
+      },
+      "classification": "same later systematizing compendium as EBS's existing sa 181b–183a formula",
+      "assessment": "The index names sixteenfold breathing mindfulness after eightfold path and before four factors of stream-entry; it previews topics elaborated later, not instructions or mandatory practice order. No new independent source. Compare previous D317 note, not historical authority."
+    },
+    {
+      "id": "D11-body-breath",
+      "locus": "D11 Daśasāhasrikā Prajñāpāramitā, volume 031 (khri brgyad ga file), D11 second text sequence 79b.5–80a.4",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/031_%E0%BD%81%E0%BE%B2%E0%BD%B2%E0%BC%8B%E0%BD%96%E0%BD%A2%E0%BE%92%E0%BE%B1%E0%BD%91%E0%BC%8D_%E0%BD%82.txt#L4535-L4542",
+      "classification": "later comparative text only",
+      "candidate_rows": [
+        {
+          "volume": "031",
+          "folio": "79b.6",
+          "line": 4536
+        },
+        {
+          "volume": "031",
+          "folio": "80a.1",
+          "line": 4539
+        }
+      ],
+      "observations": [
+        "Addresses Śāriputra and uses bodhisattva-mahāsattva as practitioner in Prajñāpāramitā context. Before the passage it treats everyday activities with clear comprehension and internal body contemplation.",
+        "Explicitly recognizes long and short inhalation/exhalation, repeats these clauses after potter or skilled potter's pupil turning a wheel (rdza mkhan, 'phang lo). Local wording does not proceed to experiencing the whole body or calming bodily activity; instead leads to body contemplation without objectification (mi dmigs pa'i tshul gyis), with covetousness and distress removed, then contemplation of four elements.",
+        "The Pāli short formula and turner simile are already documented in the EBS archive for MN10 and DN22. Compare differences without inferring which wording is earlier from the comparison itself."
+      ],
+      "limit": "Do not treat Prajñāpāramitā redaction as early primary authority or count the repeated clauses as different practices. No other D11 editions or Chinese counterparts reviewed in this pass."
+    }
+  ],
+  "candidate_dispositions_d201": [
+    {
+      "volume": "062",
+      "folio": "12b.2",
+      "line": 178,
+      "classification": "false positive — relief/reassurance, not mindfulness of breathing or counting breaths",
+      "previously_reviewed": false,
+      "context": "D201 repeated dbugs 'byin pa rnyed pa (obtain relief/reassurance), alongside recollections, four fields, faculties, powers and path factors; no breath instructions",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/062_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%9A.txt#L177-L179"
+    },
+    {
+      "volume": "062",
+      "folio": "12b.3",
+      "line": 179,
+      "classification": "false positive — relief/reassurance, not mindfulness of breathing or counting breaths",
+      "previously_reviewed": false,
+      "context": "D201 repeated dbugs 'byin pa rnyed pa (obtain relief/reassurance), alongside recollections, four fields, faculties, powers and path factors; no breath instructions",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/062_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%9A.txt#L178-L180"
+    },
+    {
+      "volume": "062",
+      "folio": "12b.4",
+      "line": 180,
+      "classification": "false positive — relief/reassurance, not mindfulness of breathing or counting breaths",
+      "previously_reviewed": false,
+      "context": "D201 repeated dbugs 'byin pa rnyed pa (obtain relief/reassurance), alongside recollections, four fields, faculties, powers and path factors; no breath instructions",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/062_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%9A.txt#L179-L181"
+    },
+    {
+      "volume": "062",
+      "folio": "12b.5",
+      "line": 181,
+      "classification": "false positive — relief/reassurance, not mindfulness of breathing or counting breaths",
+      "previously_reviewed": false,
+      "context": "D201 repeated dbugs 'byin pa rnyed pa (obtain relief/reassurance), alongside recollections, four fields, faculties, powers and path factors; no breath instructions",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/062_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%9A.txt#L180-L182"
+    },
+    {
+      "volume": "062",
+      "folio": "16b.1",
+      "line": 241,
+      "classification": "false positive — relief/reassurance, not mindfulness of breathing or counting breaths",
+      "previously_reviewed": false,
+      "context": "D201 repeated dbugs 'byin pa rnyed pa (obtain relief/reassurance), alongside recollections, four fields, faculties, powers and path factors; no breath instructions",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/062_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%9A.txt#L240-L242"
+    },
+    {
+      "volume": "062",
+      "folio": "16b.2",
+      "line": 242,
+      "classification": "false positive — relief/reassurance, not mindfulness of breathing or counting breaths",
+      "previously_reviewed": false,
+      "context": "D201 repeated dbugs 'byin pa rnyed pa (obtain relief/reassurance), alongside recollections, four fields, faculties, powers and path factors; no breath instructions",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/062_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%9A.txt#L241-L243"
+    },
+    {
+      "volume": "062",
+      "folio": "16b.3",
+      "line": 243,
+      "classification": "false positive — relief/reassurance, not mindfulness of breathing or counting breaths",
+      "previously_reviewed": false,
+      "context": "D201 repeated dbugs 'byin pa rnyed pa (obtain relief/reassurance), alongside recollections, four fields, faculties, powers and path factors; no breath instructions",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/062_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%9A.txt#L242-L244"
+    },
+    {
+      "volume": "062",
+      "folio": "16b.5",
+      "line": 245,
+      "classification": "false positive — relief/reassurance, not mindfulness of breathing or counting breaths",
+      "previously_reviewed": false,
+      "context": "D201 repeated dbugs 'byin pa rnyed pa (obtain relief/reassurance), alongside recollections, four fields, faculties, powers and path factors; no breath instructions",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/062_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%9A.txt#L244-L246"
+    },
+    {
+      "volume": "062",
+      "folio": "16b.7",
+      "line": 247,
+      "classification": "false positive — relief/reassurance, not mindfulness of breathing or counting breaths",
+      "previously_reviewed": false,
+      "context": "D201 repeated dbugs 'byin pa rnyed pa (obtain relief/reassurance), alongside recollections, four fields, faculties, powers and path factors; no breath instructions",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/062_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%9A.txt#L246-L248"
+    },
+    {
+      "volume": "062",
+      "folio": "17a.1",
+      "line": 249,
+      "classification": "false positive — relief/reassurance, not mindfulness of breathing or counting breaths",
+      "previously_reviewed": false,
+      "context": "D201 repeated dbugs 'byin pa rnyed pa (obtain relief/reassurance), alongside recollections, four fields, faculties, powers and path factors; no breath instructions",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/062_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%9A.txt#L248-L250"
+    },
+    {
+      "volume": "062",
+      "folio": "17a.6",
+      "line": 254,
+      "classification": "false positive — relief/reassurance, not mindfulness of breathing or counting breaths",
+      "previously_reviewed": false,
+      "context": "D201 repeated dbugs 'byin pa rnyed pa (obtain relief/reassurance), alongside recollections, four fields, faculties, powers and path factors; no breath instructions",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/062_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%9A.txt#L253-L255"
+    },
+    {
+      "volume": "062",
+      "folio": "17a.7",
+      "line": 255,
+      "classification": "false positive — relief/reassurance, not mindfulness of breathing or counting breaths",
+      "previously_reviewed": false,
+      "context": "D201 repeated dbugs 'byin pa rnyed pa (obtain relief/reassurance), alongside recollections, four fields, faculties, powers and path factors; no breath instructions",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/062_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%9A.txt#L254-L256"
+    },
+    {
+      "volume": "062",
+      "folio": "17b.3",
+      "line": 259,
+      "classification": "false positive — relief/reassurance, not mindfulness of breathing or counting breaths",
+      "previously_reviewed": false,
+      "context": "D201 repeated dbugs 'byin pa rnyed pa (obtain relief/reassurance), alongside recollections, four fields, faculties, powers and path factors; no breath instructions",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/062_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%9A.txt#L258-L260"
+    },
+    {
+      "volume": "062",
+      "folio": "18b.6",
+      "line": 278,
+      "classification": "false positive — relief/reassurance, not mindfulness of breathing or counting breaths",
+      "previously_reviewed": false,
+      "context": "D201 repeated dbugs 'byin pa rnyed pa (obtain relief/reassurance), alongside recollections, four fields, faculties, powers and path factors; no breath instructions",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/062_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%9A.txt#L277-L279"
+    },
+    {
+      "volume": "062",
+      "folio": "20b.5",
+      "line": 309,
+      "classification": "false positive — relief/reassurance, not mindfulness of breathing or counting breaths",
+      "previously_reviewed": false,
+      "context": "D201 repeated dbugs 'byin pa rnyed pa (obtain relief/reassurance), alongside recollections, four fields, faculties, powers and path factors; no breath instructions",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/062_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%9A.txt#L308-L310"
+    },
+    {
+      "volume": "062",
+      "folio": "32b.5",
+      "line": 501,
+      "classification": "false positive — relief/reassurance, not mindfulness of breathing or counting breaths",
+      "previously_reviewed": false,
+      "context": "D201 repeated dbugs 'byin pa rnyed pa (obtain relief/reassurance), alongside recollections, four fields, faculties, powers and path factors; no breath instructions",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/062_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%9A.txt#L500-L502"
+    },
+    {
+      "volume": "062",
+      "folio": "41a.4",
+      "line": 636,
+      "classification": "false positive — relief/reassurance, not mindfulness of breathing or counting breaths",
+      "previously_reviewed": true,
+      "context": "D201 ornate list of immeasurable oceans of relief (or shortened phrasing) alongside other dharmas; grangs med describes countless oceans, not numbered breaths",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/062_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%9A.txt#L635-L637"
+    },
+    {
+      "volume": "062",
+      "folio": "41a.5",
+      "line": 637,
+      "classification": "false positive — relief/reassurance, not mindfulness of breathing or counting breaths",
+      "previously_reviewed": true,
+      "context": "D201 ornate list of immeasurable oceans of relief (or shortened phrasing) alongside other dharmas; grangs med describes countless oceans, not numbered breaths",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/062_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%9A.txt#L636-L638"
+    },
+    {
+      "volume": "062",
+      "folio": "42b.6",
+      "line": 662,
+      "classification": "false positive — relief/reassurance, not mindfulness of breathing or counting breaths",
+      "previously_reviewed": false,
+      "context": "D201 ornate list of immeasurable oceans of relief (or shortened phrasing) alongside other dharmas; grangs med describes countless oceans, not numbered breaths",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/062_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%9A.txt#L661-L663"
+    },
+    {
+      "volume": "062",
+      "folio": "45a.4",
+      "line": 700,
+      "classification": "false positive — relief/reassurance, not mindfulness of breathing or counting breaths",
+      "previously_reviewed": true,
+      "context": "D201 ornate list of immeasurable oceans of relief (or shortened phrasing) alongside other dharmas; grangs med describes countless oceans, not numbered breaths",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/062_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%9A.txt#L699-L701"
+    },
+    {
+      "volume": "062",
+      "folio": "53a.2",
+      "line": 826,
+      "classification": "false positive — relief/reassurance, not mindfulness of breathing or counting breaths",
+      "previously_reviewed": true,
+      "context": "D201 ornate list of immeasurable oceans of relief (or shortened phrasing) alongside other dharmas; grangs med describes countless oceans, not numbered breaths",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/062_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%9A.txt#L825-L827"
+    },
+    {
+      "volume": "062",
+      "folio": "55a.4",
+      "line": 860,
+      "classification": "false positive — relief/reassurance, not mindfulness of breathing or counting breaths",
+      "previously_reviewed": false,
+      "context": "D201 ornate list of immeasurable oceans of relief (or shortened phrasing) alongside other dharmas; grangs med describes countless oceans, not numbered breaths",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/062_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%9A.txt#L859-L861"
+    },
+    {
+      "volume": "062",
+      "folio": "56b.4",
+      "line": 884,
+      "classification": "false positive — relief/reassurance, not mindfulness of breathing or counting breaths",
+      "previously_reviewed": false,
+      "context": "D201 ornate list of immeasurable oceans of relief (or shortened phrasing) alongside other dharmas; grangs med describes countless oceans, not numbered breaths",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/062_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%9A.txt#L883-L885"
+    },
+    {
+      "volume": "062",
+      "folio": "57b.2",
+      "line": 898,
+      "classification": "false positive — relief/reassurance, not mindfulness of breathing or counting breaths",
+      "previously_reviewed": false,
+      "context": "D201 ornate list of immeasurable oceans of relief (or shortened phrasing) alongside other dharmas; grangs med describes countless oceans, not numbered breaths",
+      "url": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/062_%E0%BD%98%E0%BD%91%E0%BD%BC%E0%BC%8B%E0%BD%A6%E0%BE%A1%E0%BD%BA%E0%BC%8D_%E0%BD%9A.txt#L897-L899"
+    }
+  ],
+  "counts": {
+    "rows_reviewed": 28,
+    "previously_reviewed": 4,
+    "newly_classified": 24,
+    "early_definition_families_unchanged": 17,
+    "early_source_context_records_unchanged": 106
+  },
+  "next": [
+    "Bilingual draft later context note for D287/T721 and D11; add precise D326 provenance to existing verse record in editorial pass; keep D317 index as contextual pointer.",
+    "Continue Kangyur explicit breath candidates, other Tibetan editions and Tengyur excerpts; SF134 unresolved."
+  ],
+  "public_content_changed": false
+}

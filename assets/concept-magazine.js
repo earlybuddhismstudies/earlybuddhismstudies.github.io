@@ -230,7 +230,9 @@ function contents(article, sections) {
   // A remodeled reader adds real direct subject sections without rewriting
   // the original source navigation. Index those sections on both navigation
   // surfaces, preserving the original research rows and their nested links.
-  const subjects = [...article.querySelectorAll(':scope > section[data-concept-remodel-chapter][id]')];
+  const practiceFirst = !!article.querySelector(':scope > section:is(#reader-purpose,#anatta-functions)');
+  const subjects = practiceFirst ? sections.filter(section => section.id) :
+    [...article.querySelectorAll(':scope > section[data-concept-remodel-chapter][id]')];
   if (subjects.length) {
     const research = article.querySelector(':scope > section#reader-research');
     const additions = research ? [...subjects, research] : subjects;
@@ -289,6 +291,10 @@ function contents(article, sections) {
     for (const nav of navs) {
       const link = [...nav.querySelectorAll('.toc > li > a')].find(a => targetOf(a) === section);
       if (!link) continue;
+      if (practiceFirst && section.parentElement === article && !link.children.length) {
+        const heading = section.querySelector(':scope > h2');
+        if (heading?.textContent.trim()) link.textContent = heading.textContent.trim();
+      }
       const row = link.parentElement;
       row.classList.add('concept-magazine-nav-item');
       let list = row.querySelector(':scope > .concept-magazine-subtoc');

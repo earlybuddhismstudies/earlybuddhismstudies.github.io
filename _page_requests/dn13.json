@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "family": "textual",
+  "id": "dn13",
+  "title": "Tevijjasutta",
+  "subtitle": "The path to companionship with Brahmā",
+  "summary": "Two brahmin students ask which path leads to Brahmā. The Buddha contrasts unsupported claims and invocation with abandoning the hindrances and cultivating a mind without measure.",
+  "publication": "ready",
+  "illustration": {
+    "alt": "Symbolic fine-line drawing of a conch trumpet, illustrating the simile of the sound reaching the four directions.",
+    "style_review": {
+      "standard": "white-lotus-linework-v1",
+      "reference": "assets/lotus/lotus.webp",
+      "method": "imagegen-reference",
+      "sha256": "cfefac7fcfa45c93eed13fee97f60471167b9ec8ac4ef3270cf896cddc4f254f",
+      "checks": [
+        "reference-compared",
+        "fine-sepia-linework",
+        "open-white-space",
+        "no-color-wash-or-heavy-scenery",
+        "source-appropriate-no-buddha",
+        "day-and-night-preview"
+      ]
+    }
+  },
+  "research": {
+    "status": "partial",
+    "scope": "Complete received DN 13 (280 Pāli segments), DĀ 26 (89 Chinese paragraphs and 40 apparatus entries), DĀG 45 Vāsiṣṭhasūtra (received critical edition §§45.1–14), printed Pelliot Skt. Petits fragments 23, bleu 89 and 226, SHT VI 1514, and Saindhavī ZX0165-YB15 lines 6–8; 51 connected catalogue entries assessed or reused at matching pins.",
+    "limitations": "The Sanskrit witness is physically lacunose; independent manuscript-image collation and full Dimitrov 2020 edition remain open. No additional Tibetan or Gāndhārī direct counterpart positively identified; no exhaustive catalogue or specialist review claimed. Shared formula anchors and later mentions are not direct parallels.",
+    "primary_sources": [
+      "https://edoc.ub.uni-muenchen.de/30799/1/Olalde_Rico_Liudmila.pdf",
+      "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0001.xml",
+      "https://suttacentral.net/da26/lzh/sct",
+      "https://suttacentral.net/dn13/pli/ms#1.2",
+      "https://suttacentral.net/dn13/pli/ms#12.1",
+      "https://suttacentral.net/dn13/pli/ms#24.3",
+      "https://suttacentral.net/dn13/pli/ms#25.3",
+      "https://suttacentral.net/dn13/pli/ms#30.3",
+      "https://suttacentral.net/dn13/pli/ms#31.1",
+      "https://suttacentral.net/dn13/pli/ms#40-75.1",
+      "https://suttacentral.net/dn13/pli/ms#40-75.4",
+      "https://suttacentral.net/dn13/pli/ms#76.1",
+      "https://suttacentral.net/dn13/pli/ms#77.1",
+      "https://suttacentral.net/dn13/pli/ms#80.1",
+      "https://suttacentral.net/dn13/pli/ms#80.2",
+      "https://suttacentral.net/dn13/pli/ms#81.4",
+      "https://suttacentral.net/dn13/pli/ms#82.1",
+      "https://suttacentral.net/mn95/pli/ms#13.9"
+    ]
+  },
+  "directory": {
+    "label": "DN 13 · Chinese · Sanskrit · Saindhavī fragment",
+    "card_title": "The path to companionship with Brahmā",
+    "sutta_title": "Tevijjasutta",
+    "theme": "cultivation",
+    "aliases": [
+      "Tevijja",
+      "Vāsiṣṭhasūtra",
+      "Vāseṭṭha",
+      "Bhāradvāja",
+      "DĀ 26",
+      "DĀG 45",
+      "Brahmā",
+      "brahmavihāra",
+      "four immeasurables",
+      "conch",
+      "SHT VI 1514",
+      "ZX0165-YB15"
+    ]
+  },
+  "sections": [
+    {
+      "id": "study-context",
+      "source": "_page_requests/dn13/context.fragment"
+    },
+    {
+      "id": "study-core-teaching",
+      "source": "_page_requests/dn13/core-teaching.fragment"
+    },
+    {
+      "id": "study-textual-analysis",
+      "source": "_page_requests/dn13/textual-analysis.fragment"
+    },
+    {
+      "id": "study-comparative-study",
+      "source": "_page_requests/dn13/comparative-study.fragment"
+    },
+    {
+      "id": "study-interpretations",
+      "source": "_page_requests/dn13/interpretations.fragment"
+    },
+    {
+      "id": "study-practice-implications",
+      "source": "_page_requests/dn13/practice-implications.fragment"
+    },
+    {
+      "id": "study-connections",
+      "source": "_page_requests/dn13/connections.fragment"
+    }
+  ],
+  "approval": {
+    "input_sha256": "81868872789a3134d587f9940612704be7057258b2f5e6a05c5b5b12ba57e704",
+    "reviewed": "2027-01-02",
+    "reference": "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/blob/main/_maintainers/reviews/dn13-publication-20270102.md",
+    "checks": [
+      "sources",
+      "full-context",
+      "parallel-status",
+      "citations",
+      "illustration",
+      "desktop-mobile"
+    ]
+  }
+}

@@ -264,6 +264,7 @@ function homeQuote(){
 }
 // Individual Textual Studies. Other text pages retain the grove.
 const themeArt = new Map([
+ ["/one-path-many-perspectives.html","Symbolic drawing of a mound of earth approached by four paths at a crossroads."],
  ["/speech-in-early-buddhism.html","Symbolic illustration of two cross-legged monastics in a grove, one speaking gently with an open hand and the other listening quietly."],
  ["/rethinking-the-threefold-training.html","A renunciant seated cross-legged beneath a mature tree beside a quiet path, in fine sepia ink and wash."],
  ["/ethical-purification-in-early-buddhism.html","Symbolic drawing of a seated man offering a bowl of water to a weary traveller beneath a broad, mature tree, while a deer drinks nearby."],
@@ -278,6 +279,17 @@ const themeArt = new Map([
  ['/buddhas-world.html', 'A ferry, a village and a bodhi tree evoke the landscape of the discourses']
 ]);
 const suttaArt = new Map([
+ ["mn25","Fine sepia linework of deer leaving a patch of grass in a quiet clearing."],
+ ["dn13","Symbolic fine-line drawing of a conch trumpet, illustrating the simile of the sound reaching the four directions."],
+ ["mn24","Fine sepia linework of an empty wooden relay chariot by a quiet path."],
+ ["mn23","Fine sepia linework of a natural termite mound with sparse grass and open ground."],
+ ["mn22","Fine sepia illustration of a simple raft of tied branches and grass left beside the river after crossing."],
+ ["mn21","Fine sepia illustration of a tended sala grove: straight saplings, an earthenware watering vessel and a pruned branch."],
+ ["mn18","Fine sepia drawing of a honeyed sweet and a broken piece on a shallow earthenware dish, evoking the honey-ball simile."],
+ ["dn12","Symbolic fine-line drawing of two fields, one cultivated and one neglected, with a hoe."],
+ ["dn11","Symbolic drawing of a shore-seeking bird returning to a sailing vessel."],
+ ["mn17","Fine sepia drawing of a thatched woodland shelter with a bowl, folded cloth and a path, evoking the choice of a suitable residence."],
+ ["mn16","Fine sepia drawing of a hen tending eggs and a chick emerging from its shell, illustrating the cultivation of conditions in MN 16."],
  ["mn15","Fine sepia drawing of a polished mirror and a bowl of clear water, evoking the simile of ethical self-examination."],
  ["mn13","Fine sepia drawing of the setting sun beside a rocky ridge with a long shadow, evoking the simile of remorse in MĀ 99 and T 53."],
  ["dn10","Symbolic drawing of a bird in flight carrying only its wings, representing contentment in the gradual training."],

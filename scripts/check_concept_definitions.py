@@ -72,7 +72,7 @@ def validate(html, spec, slug):
     need(bool(spec.get('reviewed') and spec.get('scope')), 'Missing date or scope')
     need(m.ids['definitions'] == m.ids['definition-catalogue'] == m.ids['definition-coverage'] == 1,
          'Missing/duplicate reader synthesis, catalogue or coverage')
-    need(bool(re.search(r'<section\b[^>]*id="definitions"[^>]*>\s*<h2>Definitions in the Early Buddhist Texts</h2>', html)),
+    need(bool(re.search(r'<section\b[^>]*id="definitions"[^>]*>\s*<h2>Definitions in the (?:Early Buddhist Texts|early Buddhist texts)</h2>', html)),
          'Missing standard definition heading')
     need(bool(re.search(r'<section\b[^>]*id="definition-catalogue"[^>]*>\s*<h2>Full Definition Catalogue</h2>', html)),
          'Missing catalogue heading')

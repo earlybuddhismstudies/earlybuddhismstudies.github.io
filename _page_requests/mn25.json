@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "family": "textual",
+  "id": "mn25",
+  "title": "Nivāpasutta",
+  "subtitle": "The deer and the bait: finding a refuge beyond Māra",
+  "summary": "The four groups reveal the limits of indulgence, deprivation and attachment to views. The two complete versions distinguish cultivated freedom from the ending of the influxes; the Chinese version also includes the four immeasurables.",
+  "publication": "ready",
+  "sections": [
+    {
+      "id": "study-context",
+      "source": "_page_requests/mn25/context.fragment"
+    },
+    {
+      "id": "study-core-teaching",
+      "source": "_page_requests/mn25/core-teaching.fragment"
+    },
+    {
+      "id": "study-textual-analysis",
+      "source": "_page_requests/mn25/textual-analysis.fragment"
+    },
+    {
+      "id": "study-comparative-study",
+      "source": "_page_requests/mn25/comparative-study.fragment"
+    },
+    {
+      "id": "study-interpretations",
+      "source": "_page_requests/mn25/interpretations.fragment"
+    },
+    {
+      "id": "study-practice-implications",
+      "source": "_page_requests/mn25/practice-implications.fragment"
+    },
+    {
+      "id": "study-connections",
+      "source": "_page_requests/mn25/connections.fragment"
+    }
+  ],
+  "illustration": {
+    "alt": "Fine sepia linework of deer leaving a patch of grass in a quiet clearing.",
+    "style_review": {
+      "standard": "white-lotus-linework-v1",
+      "reference": "assets/lotus/lotus.webp",
+      "method": "imagegen-reference",
+      "sha256": "6cab441d8c6bec8f80da0875b0b614702e1329f64f4ff7734dacd5539a1fb0c5",
+      "checks": [
+        "reference-compared",
+        "fine-sepia-linework",
+        "open-white-space",
+        "no-color-wash-or-heavy-scenery",
+        "source-appropriate-no-buddha",
+        "day-and-night-preview"
+      ]
+    }
+  },
+  "research": {
+    "status": "partial",
+    "scope": "Entire MN 25:1–20; MĀ 178 T I 718b23–720a27 including 35 CBETA apparatus entries; indexed Cnd 19:60–66 and 23:70–78 mentions; related MN 26:34–42, AN 9.39:5–8, MN 122:4, MN 29:7.2 and MN 70:16; Anālayo 2011 pp. 167–169.",
+    "limitations": "Both identified full direct witnesses reviewed in their received languages, plus indexed mentions and the Chinese edition apparatus. No further direct Sanskrit, Tibetan or Gāndhārī witness established. Wider manuscript/edition collation and independent specialist review remain open.",
+    "primary_sources": [
+      "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T01/T01n0026.xml#L28047-L28201",
+      "https://suttacentral.net/an9.39/pli/ms#5.1",
+      "https://suttacentral.net/cnd19/pli/ms#60.1",
+      "https://suttacentral.net/cnd23/pli/ms#70.1",
+      "https://suttacentral.net/ma178/lzh/taisho#t0718b24",
+      "https://suttacentral.net/ma178/lzh/taisho#t0718c14",
+      "https://suttacentral.net/ma178/lzh/taisho#t0719a16",
+      "https://suttacentral.net/ma178/lzh/taisho#t0719b01",
+      "https://suttacentral.net/ma178/lzh/taisho#t0719b02",
+      "https://suttacentral.net/ma178/lzh/taisho#t0719b23",
+      "https://suttacentral.net/ma178/lzh/taisho#t0719c13",
+      "https://suttacentral.net/ma178/lzh/taisho#t0720a09",
+      "https://suttacentral.net/ma178/lzh/taisho#t0720a19",
+      "https://suttacentral.net/mn122/pli/ms#4.1",
+      "https://suttacentral.net/mn25/pli/ms#1.2",
+      "https://suttacentral.net/mn25/pli/ms#10.18",
+      "https://suttacentral.net/mn25/pli/ms#10.20",
+      "https://suttacentral.net/mn25/pli/ms#11.27",
+      "https://suttacentral.net/mn25/pli/ms#12.1",
+      "https://suttacentral.net/mn25/pli/ms#12.2",
+      "https://suttacentral.net/mn25/pli/ms#20.1",
+      "https://suttacentral.net/mn25/pli/ms#3.1",
+      "https://suttacentral.net/mn25/pli/ms#5.15",
+      "https://suttacentral.net/mn25/pli/ms#8.1",
+      "https://suttacentral.net/mn25/pli/ms#9.11",
+      "https://suttacentral.net/mn25/pli/ms#9.9",
+      "https://suttacentral.net/mn26/pli/ms#34.1",
+      "https://suttacentral.net/mn29/pli/ms#7.2",
+      "https://suttacentral.net/mn70/pli/ms#16.2"
+    ]
+  },
+  "directory": {
+    "label": "MN 25 · MĀ 178",
+    "card_title": "The deer and the bait",
+    "sutta_title": "Nivāpasutta",
+    "theme": "cultivation",
+    "aliases": [
+      "deer",
+      "bait",
+      "Māra",
+      "four herds",
+      "Nivāpa",
+      "MĀ 178",
+      "brahmavihāra",
+      "jhāna",
+      "cetovimutti",
+      "renunciation",
+      "views"
+    ]
+  },
+  "approval": {
+    "input_sha256": "e5912e54612aa9caccafb8e120866915f0877cf3ebbe371192786246b9278c7c",
+    "reviewed": "2027-01-02",
+    "reference": "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/actions/runs/53264474576/job/164950742423",
+    "checks": [
+      "sources",
+      "full-context",
+      "parallel-status",
+      "citations",
+      "illustration",
+      "desktop-mobile"
+    ]
+  }
+}

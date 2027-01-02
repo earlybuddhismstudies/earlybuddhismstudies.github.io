@@ -260,3 +260,35 @@ assert.ok(!index.routes.has('an388-fetters-profile-early'));
 assert.ok(index.routeEdges.get('an388-fetters-profile-full').has('profile-three-final'));
 assert.ok(index.routeEdges.get('sn2289-five-lower-residue').has('lower-eradicated-residue'));
 assert.ok(!index.routes.has('sa103-five-lower-residue'));
+
+// Underlying tendencies: membership, witness limits and distinct practice criteria.
+assert.equal(index.routeEdges.get('an711-anusaya-seven').size,7);
+assert.equal(index.routeEdges.get('sf253-anusaya-preserved').size,1);
+assert.ok(!index.routes.get('mn44-anusaya-pleasure').nodes.includes('second-jhana'));
+assert.ok(!index.routes.get('ma210-anusaya-pleasure').nodes.includes('third-jhana'));
+assert.ok(index.routes.get('up-mn44-anusaya-pleasure').nodes.includes('third-jhana'));
+assert.ok(!index.routes.get('sa1029-anusaya-practice').nodes.includes('contact-feeling-contemplation'));
+assert.ok(index.routes.get('sn368-anusaya-practice').nodes.includes('contact-feeling-contemplation'));
+assert.ok(!index.routes.get('sa470-anusaya-darts').nodes.includes('compensatory-sensual-delight'));
+assert.ok(index.routes.get('sn366-anusaya-darts').nodes.includes('compensatory-sensual-delight'));
+assert.ok(index.routes.get('an4170-anusaya-cultivation').nodes.includes('path-repeated-cultivation'));
+assert.equal(index.edges.get('hindrances-absence-vs-uprooted').type,'distinction');
+
+// Influxes: exact list variants, conditional direction, practical categories and repeated cultivation.
+assert.equal(index.routeEdges.get('mn9-asava-list').size,3);
+assert.equal(index.routeEdges.get('sf253-asava-preserved').size,1);
+assert.ok(!index.routes.has('sa344-asava-list'));
+assert.ok(!index.routes.has('t31-asava-list'));
+assert.ok(index.routeEdges.get('mn9-asava-diagnosis').has('influxes-origin-ignorance'));
+for(const s of ['ma29-asava','sf172-asava','an663-asava','ma111-asava']) assert.ok(!index.routeEdges.get(s+'-diagnosis').has('influxes-origin-ignorance'));
+assert.equal(index.routeEdges.get('mn2-asava-methods').size,7);
+assert.equal(index.routeEdges.get('an658-asava-methods').size,6);
+assert.ok(!index.routes.get('an658-asava-methods').nodes.includes('asava-seeing'));
+assert.ok(index.routeEdges.get('up2069-asava-aggregate-awakening').has('up-aggregate-awakening'));
+assert.ok(!index.routes.get('t12-samadhi-asava-ending').nodes.includes('aggregate-rise-fall-knowledge'));
+assert.ok(index.routes.get('an441-asava-ending').nodes.includes('aggregate-rise-fall-knowledge'));
+assert.ok(index.routes.get('senior5-asava-cultivation').nodes.includes('jhana'));
+for(const s of ['sn22101-asava','sa263-asava','t1448-asava']) assert.ok(!index.routes.get(s+'-cultivation').nodes.includes('jhana'));
+assert.ok(index.routeEdges.get('sa263-asava-erosion').has('cultivation-groups-tendencies'));
+assert.ok(!index.routeEdges.get('sn22101-asava-erosion').has('cultivation-groups-tendencies'));
+assert.equal(index.edges.get('influx-prevention-not-final-ending').type,'distinction');

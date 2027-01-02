@@ -123,7 +123,7 @@ class TemplatePagesBuild(unittest.TestCase):
     def test_invalid_sources_never_request_a_build(self):
         sources = [
             ({"default_branch": "other"}, SITE),
-            (REPO_DATA, {"build_type": "workflow", "source": SITE["source"]}),
+            (REPO_DATA, {"build_type": "unknown", "source": SITE["source"]}),
             (REPO_DATA, {"build_type": "legacy", "source": {"branch": "other", "path": "/"}}),
             (REPO_DATA, {"build_type": "legacy", "source": {"branch": "main", "path": "/docs"}}),
         ]
@@ -133,6 +133,21 @@ class TemplatePagesBuild(unittest.TestCase):
                 self.assertIsNotNone(error)
                 self.assertFalse(record["request_attempted"])
                 self.assertEqual(mocked.call_count, 2)
+
+    def test_workflow_dispatch_does_not_require_exact_head(self):
+        record, mocked, _, error = self.invoke([REPO_DATA, {"build_type": "workflow"}, {}])
+        self.assertIsNone(error)
+        self.assertTrue(record["request_accepted"])
+        self.assertFalse(record["deployment_verified"])
+        self.assertEqual(record["build_status"], "dispatched")
+        mocked.assert_called_with(REPOSITORY, "/actions/workflows/ebs-pages-publication.yml/dispatches",
+                                  method="POST", fields={"ref": "main"})
+
+    def test_workflow_preflight_has_no_post(self):
+        record, mocked, _, error = self.invoke([REPO_DATA, {"build_type": "workflow"}], mode="check")
+        self.assertIsNone(error)
+        self.assertEqual(record["status"], "source-checked")
+        self.assertEqual(mocked.call_count, 2)
 
     def test_advanced_head_never_requests_a_build(self):
         record, mocked, _, error = self.invoke([REPO_DATA, SITE, {"object": {"sha": "b" * 40}}])

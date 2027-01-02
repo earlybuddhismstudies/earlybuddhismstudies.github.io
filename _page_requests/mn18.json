@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "family": "textual",
+  "id": "mn18",
+  "title": "Madhupiṇḍikasutta",
+  "subtitle": "The honey-ball discourse: experience, elaboration and the ending of conflict",
+  "summary": "Comparative study of MN 18, MĀ 115 and EĀ 40.10 with related sense-door passages and explicit limits of source coverage.",
+  "publication": "ready",
+  "sections": [
+    {
+      "id": "study-context",
+      "source": "_page_requests/mn18/context.fragment"
+    },
+    {
+      "id": "study-core-teaching",
+      "source": "_page_requests/mn18/core-teaching.fragment"
+    },
+    {
+      "id": "study-textual-analysis",
+      "source": "_page_requests/mn18/textual-analysis.fragment"
+    },
+    {
+      "id": "study-comparative-study",
+      "source": "_page_requests/mn18/comparative-study.fragment"
+    },
+    {
+      "id": "study-interpretations",
+      "source": "_page_requests/mn18/interpretations.fragment"
+    },
+    {
+      "id": "study-practice-implications",
+      "source": "_page_requests/mn18/practice-implications.fragment"
+    },
+    {
+      "id": "study-connections",
+      "source": "_page_requests/mn18/connections.fragment"
+    }
+  ],
+  "illustration": {
+    "alt": "Fine sepia drawing of a honeyed sweet and a broken piece on a shallow earthenware dish, evoking the honey-ball simile.",
+    "style_review": {
+      "standard": "white-lotus-linework-v1",
+      "reference": "assets/lotus/lotus.webp",
+      "method": "imagegen-reference",
+      "sha256": "f34ed929abda23db58d49498e419328f8f590ec7964adae30b6755c9c7f27ae2",
+      "checks": [
+        "reference-compared",
+        "fine-sepia-linework",
+        "open-white-space",
+        "no-color-wash-or-heavy-scenery",
+        "source-appropriate-no-buddha",
+        "day-and-night-preview"
+      ]
+    }
+  },
+  "research": {
+    "status": "partial",
+    "scope": "Full received MN 18, MĀ 115, EĀ 40.10, related MN 148, SĀ 304, SN 35.60, Tibetan Up 3.059 and indirectly related Sanskrit SF 18; SHT-sutta 71 bibliographic identity only; Anālayo 2011 pp. 134–138.",
+    "limitations": "SHT 1226.24R–25 original edition not directly accessed; received Chinese and Tibetan versions checked but independent edition and manuscript variants not collated; no independent specialist review.",
+    "primary_sources": [
+      "https://github.com/Esukhia/derge-tengyur/blob/174653137d62af481f53c6ae3dc842bf8629323e/text/146_%E0%BD%98%E0%BD%84%E0%BD%BC%E0%BD%93%E0%BC%8B%E0%BD%94%E0%BC%8D_%E0%BD%87%E0%BD%B4.txt#L2522-L2556",
+      "https://suttacentral.net/ea40.10/lzh/taisho",
+      "https://suttacentral.net/ea40.10/lzh/taisho#t0743a04",
+      "https://suttacentral.net/ea40.10/lzh/taisho#t0743b11",
+      "https://suttacentral.net/ea40.10/lzh/taisho#t0743b18",
+      "https://suttacentral.net/ma115/lzh/taisho",
+      "https://suttacentral.net/ma115/lzh/taisho#t0603b11",
+      "https://suttacentral.net/ma115/lzh/taisho#t0603c12",
+      "https://suttacentral.net/ma115/lzh/taisho#t0604b02",
+      "https://suttacentral.net/ma115/lzh/taisho#t0604c22",
+      "https://suttacentral.net/mn148/pli/ms#34.2",
+      "https://suttacentral.net/mn18/pli/ms",
+      "https://suttacentral.net/mn18/pli/ms#16.1",
+      "https://suttacentral.net/mn18/pli/ms#22.1",
+      "https://suttacentral.net/mn18/pli/ms#4.1",
+      "https://suttacentral.net/mn18/pli/ms#8.2",
+      "https://suttacentral.net/sa304/lzh/taisho",
+      "https://suttacentral.net/sn35.60/pli/ms",
+      "https://www.dhammatalks.net/suttacentral/sc2016/sc/mn148.html"
+    ]
+  },
+  "directory": {
+    "label": "MN 18 · MĀ 115 · EĀ 40.10",
+    "card_title": "Experience and the ending of conflict",
+    "sutta_title": "Madhupiṇḍikasutta",
+    "theme": "cultivation",
+    "aliases": [
+      "honey ball",
+      "madhupindika",
+      "papañca",
+      "proliferation",
+      "contact",
+      "feeling",
+      "MĀ 115",
+      "EĀ 40.10"
+    ]
+  },
+  "approval": {
+    "input_sha256": "96a917ae7c50c762a0f0f3323018d797179994ad0b638fc5ba4c43ba0e979cc7",
+    "reviewed": "2027-01-01",
+    "reference": "https://github.com/earlybuddhismstudies/earlybuddhismstudies.github.io/blob/main/_maintainers/reviews/mn18-publication-20270101.md",
+    "checks": [
+      "sources",
+      "full-context",
+      "parallel-status",
+      "citations",
+      "illustration",
+      "desktop-mobile"
+    ]
+  }
+}

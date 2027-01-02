@@ -17,6 +17,7 @@ on:
 permissions:
   contents: write
   pages: write
+  actions: write
 concurrency:
   group: ebs-account-access
   cancel-in-progress: false
@@ -70,4 +71,5 @@ jobs:
         if: steps.refresh.outputs.published == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+        run: |
+          python3 scripts/request_template_pages_build.py request --repository "$GITHUB_REPOSITORY" --branch main --commit "$(git rev-parse HEAD)" --output "$RUNNER_TEMP/account-access-pages.json"

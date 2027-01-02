@@ -1,28 +1,28 @@
 {
   "concept": "anusaya",
   "status": "partial",
-  "reviewed": "2026-12-27",
-  "scope": "Editorial synthesis of the existing EBS reader and textual records. No new full-discourse or independent parallel review; not a corpus-wide definition census. Updated 27 December with the relevant original-language Jhāna comparative findings; full corpus survey remains open.",
+  "reviewed": "2027-01-01",
+  "scope": "Editorial synthesis of EBS research with bounded primary-source checks recorded in the Anusaya map review. Not a corpus-wide definition census.",
   "coverage": [
     {
       "tradition": "Pāli Nikāyas and early Khuddaka",
       "status": "partial",
-      "edition": "Existing selective Pāli research",
+      "edition": "Selective original-language review including AN 7.11–12, SN 45.175, DN 33, SN 36.6–8, AN 4.170 and SN 54.12.",
       "gaps": "Full lexical and semantic concordance remains open.",
       "evidence": "#anusaya-cov-0"
     },
     {
       "tradition": "Chinese Āgamas",
       "status": "partial",
-      "edition": "MĀ 210 original feeling exception checked.",
+      "edition": "MĀ 210, SĀ 470, SĀ 1028–29, SĀ 808, DĀ 9 and T 12 directly checked for this bounded review.",
       "gaps": "Full independent witness and edition review remains open.",
       "evidence": "#anusaya-cov-1"
     },
     {
       "tradition": "Sanskrit",
-      "status": "not-surveyed",
-      "edition": "No independent collation recorded",
-      "gaps": "Further witness assessment remains open; no new manuscript collation.",
+      "status": "partial",
+      "edition": "SF 253 Wal 7.11 (SC 271), electronic edition: heading and first complete item directly checked",
+      "gaps": "Intervening terms are editorially supplied; independent manuscript and critical apparatus review remains open.",
       "evidence": "#anusaya-cov-2"
     },
     {
@@ -68,12 +68,21 @@
       "summary": "AN 7.11 enumerates seven tendencies.",
       "limits": "The feeling-based threefold treatment is not an exhaustive taxonomy.",
       "records": [
-        "research-findings"
+        "research-findings",
+        "anusaya-map-review"
       ],
       "sources": [
         {
           "label": "AN 7.11",
           "url": "https://suttacentral.net/an7.11"
+        },
+        {
+          "label": "DN 33:2.3.45–46",
+          "url": "https://suttacentral.net/dn33/pli/ms#2.3.45"
+        },
+        {
+          "label": "SF 253 Wal 7.11 (partially supplied)",
+          "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/sutta/sf/sf253.html"
         }
       ]
     },
@@ -84,7 +93,8 @@
       "summary": "SN 36.7–8 connects pleasant, painful and neutral feeling with lust, resistance and ignorance respectively.",
       "limits": "MN 44 explicitly qualifies the association; not every feeling carries its corresponding tendency.",
       "records": [
-        "research-findings"
+        "research-findings",
+        "anusaya-map-review"
       ],
       "sources": [
         {
@@ -133,7 +143,8 @@
       "summary": "SN 54.12 and SĀ 808 distinguish absence of hindrances in trainees from their roots being cut in the arahant or Tathāgata.",
       "limits": "Concerns potential recurrence, not a duration-based test.",
       "records": [
-        "research-findings"
+        "research-findings",
+        "anusaya-map-review"
       ],
       "sources": [
         {
