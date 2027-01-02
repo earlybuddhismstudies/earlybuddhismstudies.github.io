@@ -73,14 +73,14 @@
   ],
   "summary": {
     "frozen_pairs": 1219,
-    "indexed_pairs": 1160,
-    "unmapped_pairs": 59,
-    "base_groups_with_index_records": 196,
-    "base_groups_all_pairs_mapped": 189,
-    "base_groups_unmapped_entirely": 25,
+    "indexed_pairs": 1172,
+    "unmapped_pairs": 47,
+    "base_groups_with_index_records": 207,
+    "base_groups_all_pairs_mapped": 200,
+    "base_groups_unmapped_entirely": 14,
     "routing_classes": {
-      "review-record": 731,
-      "related-or-bounded-record": 321,
+      "review-record": 741,
+      "related-or-bounded-record": 323,
       "unresolved-or-locator-only": 75,
       "mixed-review-and-gap-records": 28,
       "screen-only": 5
@@ -441,6 +441,11 @@
       "blob": "8c81cf9b2f4a8c8de77373a7c2955089b0c62c28",
       "base_revision": "5d6e016ee65eea04169c3bd63592e2ac6d95975e",
       "scope": "9 frozen relations; prior full EBS sources reused; 8 focal Chinese originals directly reread; full Derge electronic reading reused with edition limits."
+    },
+    "review-mn25-mn27-mn30-mn101-mn106-mn107-mn108-mn112-mn45-mn79-sn424-20270102.md": {
+      "blob": "8a790bfb5d05816dbd15116de5d2784a35d437f0",
+      "base_revision": "fd33e355be25bf2f4227a10cdd3d596417c85141",
+      "scope": "12 frozen relations: 10 full received focal comparisons, 2 bounded; direct Pāli and Chinese readings using pinned EBS sources with prior EBS evidence reused."
     }
   },
   "review_references": [
@@ -6817,6 +6822,90 @@
       "status": "Reused prior complete preserved Derge Upāyikā discourse quotation D4094 ju34b6–43a3, pinned electronic folio lines532–665 (texts/mn140.html and from-the-gross-to-the-subtle.html). Five feelings then four-reference variant, 40a2–5 non-delight/dispassion regarding immaterial realms, 40a6 difficult wording not literal MN140:22.10–11; 41a3–b3 conceiving/proliferation/craving, 42a1–43a3 arahant parinirvāṇa versus Pāli non-return. Selected Peking Q5595 tu38a2–46b5 image comparison documented, not full collation; further quotation apparatus pending. Later carrier, not added authority.",
       "kind": "review-record",
       "notes": "Direct focal original comparison and reused EBS full reading, with edition/counterevidence scope."
+    },
+    {
+      "source": "review-mn25-mn27-mn30-mn101-mn106-mn107-mn108-mn112-mn45-mn79-sn424-20270102.md",
+      "locator": "L7",
+      "status": "SN4.24:2.1,3.2,3.4 uses jhāyasi/jhāyāmi of meditation, including Buddha's influx-free meditation. SĀ246 T II59a04–b07 instead has herdsman narrative and six contact fields (59a12–16), dialogue about self, teaching, crow/stone verses (59a18–b07). Opening meditation exchange absent; herdsman corresponds to SN4.19. Catalogue full relation but bounded verse/doctrinal correspondence; direct reread, reuse Jhāna lexical chapter. No numbered state.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct focal original comparison (or bounded relation) and verified prior EBS comparison where applicable."
+    },
+    {
+      "source": "review-mn25-mn27-mn30-mn101-mn106-mn107-mn108-mn112-mn45-mn79-sn424-20270102.md",
+      "locator": "L10",
+      "status": "MN25:12–20 refuge outside Māra's reach, numbered attainments and cessation/influx destruction; MĀ178 T I720a07–26 directly checked, abbreviated four dhyānas a09–11, additionally four immeasurables a12–18, immaterial fields a19–21 and cessation with wisdom a22–24. Prior reader jh-mn25-refuge-20270102 verified; support functional overlap/refuge, not identical definition or irreversible liberation for each state.",
+      "kind": "review-record",
+      "notes": "Direct focal original comparison (or bounded relation) and verified prior EBS comparison where applicable."
+    },
+    {
+      "source": "review-mn25-mn27-mn30-mn101-mn106-mn107-mn108-mn112-mn45-mn79-sn424-20270102.md",
+      "locator": "L13",
+      "status": "MN27:19–26: first four jhānas, prior-life and death/rebirth knowledges are footprints, not conclusive; :25–26 knowing truths/influxes and release. MĀ146 T I657c20–658a20 directly read: five hindrances, all four separately, third formula includes 空, each followed by refusal to regard as sufficient; then directly ending influxes (not the two intervening knowledges). Same confidence/release contrast, no inference lower attainment not valuable.",
+      "kind": "review-record",
+      "notes": "Direct focal original comparison (or bounded relation) and verified prior EBS comparison where applicable."
+    },
+    {
+      "source": "review-mn25-mn27-mn30-mn101-mn106-mn107-mn108-mn112-mn45-mn79-sn424-20270102.md",
+      "locator": "L16",
+      "status": "MN30:10–12 warns against pride and stopping at collectedness/knowledge; :13–23 further list and unshakeable mind-release. EĀ43.4 T II759b18–c25 directly checked, full MN29 parallel but only resembling MN30. Distinct tree imagery and Devadatta, 759c08–14 worldly accomplishment in samādhi/powers, powers from meditation not ultimate, highest wisdom ends birth/death. Not full MN30 attestation of attainment ordering.",
+      "kind": "related-or-bounded-record",
+      "notes": "Direct focal original comparison (or bounded relation) and verified prior EBS comparison where applicable."
+    },
+    {
+      "source": "review-mn25-mn27-mn30-mn101-mn106-mn107-mn108-mn112-mn45-mn79-sn424-20270102.md",
+      "locator": "L19",
+      "status": "MN101:23.2–10 non-masochistic criterion: do not impose suffering needlessly, do not relinquish lawful pleasure or become engrossed in it, employ effort or equanimity according to dispassion; :27–29 difficult effort ends when purpose achieved; :38–45 four individually numbered, each 'fruitful striving', three knowledges. MĀ19 T I444a13–b26 direct: abandon unwholesome bodily/verbal/mental action, cultivate wholesome, legitimate pleasure not abandoned, condition-specific exertion and relinquishment; arrow simile a25–27 and effort ceases at result, attachment parable b03–19; 444b24–c14 seclusion, hindrance removal, abbreviated four, directly ending influxes. Pāli's tenfold critique differs from Chinese five causal theories/commendations; no universal suffering requirement, mechanical method, or passivity.",
+      "kind": "review-record",
+      "notes": "Direct focal original comparison (or bounded relation) and verified prior EBS comparison where applicable."
+    },
+    {
+      "source": "review-mn25-mn27-mn30-mn101-mn106-mn107-mn108-mn112-mn45-mn79-sn424-20270102.md",
+      "locator": "L22",
+      "status": "Reused full EBS texts/mn106.html (checksum sc-data plus CBETA) and direct T I543a19–b20: delight/attach/abide in equanimity prevents parinirvāṇa; non-delight, nonattachment, nonabiding enables it. Highest grasping neither-perception-nor-non-perception; noble liberation with seeing all perceptions conditioned by appropriation and cessation; MN106:10–14. Prior Derge/Peking anomaly documented separately; not equate equanimity with numbered stage.",
+      "kind": "review-record",
+      "notes": "Direct focal original comparison (or bounded relation) and verified prior EBS comparison where applicable."
+    },
+    {
+      "source": "review-mn25-mn27-mn30-mn101-mn106-mn107-mn108-mn112-mn45-mn79-sn424-20270102.md",
+      "locator": "L25",
+      "status": "MN107:3–10 graduated training discipline, restraint, moderation, wakefulness, clear comprehension, seclusion, hindrance abandonment and four numbered attainments; :11 same qualities support comfortable here-and-now dwelling and awareness for arahants, :12–14 not all taught reach final Nibbāna. MĀ144 T I652b29–653b11 directly checked, 652c05–13 fifth hindrance abandonment, abbreviated four; 652c14–16 instruction for young novices contrasted with instruction old practitioners for ultimate ending influxes rather than the Pāli present-life dwelling wording; guide/path analogy 652c17–653b11. Genuine distinct senior instruction; neither compulsory identical technique nor identical sequence for every individual.",
+      "kind": "review-record",
+      "notes": "Direct focal original comparison (or bounded relation) and verified prior EBS comparison where applicable."
+    },
+    {
+      "source": "review-mn25-mn27-mn30-mn101-mn106-mn107-mn108-mn112-mn45-mn79-sn424-20270102.md",
+      "locator": "L28",
+      "status": "T70 T I875b28–876b19 direct: seclusion and hindrances, abbreviated liberation from sensuality through four 875c01–08; senior advanced holy-life training ending influxes 875c09–12, road analogy and divergent outcomes 875c13–876a20. Similar senior contrast to MĀ144; not Pāli arahant dwelling statement. Sal-tree gardener later in both Chinese witnesses; ethical condition. Pāli MN107:3–14.",
+      "kind": "review-record",
+      "notes": "Direct focal original comparison (or bounded relation) and verified prior EBS comparison where applicable."
+    },
+    {
+      "source": "review-mn25-mn27-mn30-mn101-mn106-mn107-mn108-mn112-mn45-mn79-sn424-20270102.md",
+      "locator": "L31",
+      "status": "MN108:25–27 distinguishes unpraised hindrance-dominated jhāyati/pajjhāyati/nijjhāyati/apajjhāyati from four praised stages. MĀ145 T I655b19–c18 directly checked: four explicitly named hindering conditions (sensual desire, ill-will, sleep, doubt), repeated 伺、增伺而重伺; four praised dhyānas abbreviated. Pāli five, Tibetan prior quotation five; one Chinese omission not evidence a hindrance irrelevant. Reuse earlier JH01/MN108 comparison; neither technical universal nor denial of attention object.",
+      "kind": "review-record",
+      "notes": "Direct focal original comparison (or bounded relation) and verified prior EBS comparison where applicable."
+    },
+    {
+      "source": "review-mn25-mn27-mn30-mn101-mn106-mn107-mn108-mn112-mn45-mn79-sn424-20270102.md",
+      "locator": "L34",
+      "status": "MN112:3–10 verification of release through four expressions, five grasping aggregates, six elements, six internal/external fields; :11–20 gradual conduct, sense-restraint, clear comprehension, hindrances, four jhānas and directly destruction of influxes/eradication of I-making and underlying conceit. MĀ187 T I732a24–734a24 directly checked: order differs, includes four nutriments (732b18–26), four statements, six bases/elements; 733c14–734a19 ethical satisfaction, sensory guarding, secluded sitting, abbreviated four then knowledge of ending influxes, uprooted I/mine and conceit. Integrates lived practice and insight rather than standalone technique; not claim every instruction is inside jhāna.",
+      "kind": "review-record",
+      "notes": "Direct focal original comparison (or bounded relation) and verified prior EBS comparison where applicable."
+    },
+    {
+      "source": "review-mn25-mn27-mn30-mn101-mn106-mn107-mn108-mn112-mn45-mn79-sn424-20270102.md",
+      "locator": "L37",
+      "status": "MN45:6–7 contrasts intrinsically strong greed/hatred/delusion and painful holy life with lighter roots and four numbered jhānas in pleasant holy life (7.5–8). MĀ174 T I711b19–712c02 entire received Chinese read: 712a19–25 strong roots, difficult tearful cultivation and heavenly outcome; 712b22–29 lighter roots, lifelong joyful cultivation, five lower fetters ended and nonreturn, no fourfold numbered formula. Pāli :7.9 heavenly rebirth, not explicitly nonreturn. Strong control against treating numbered formula as identical in all traditions; do not conclude absence/dispensability of realization or a certain textual chronology.",
+      "kind": "review-record",
+      "notes": "Direct focal original comparison (or bounded relation) and verified prior EBS comparison where applicable."
+    },
+    {
+      "source": "review-mn25-mn27-mn30-mn101-mn106-mn107-mn108-mn112-mn45-mn79-sn424-20270102.md",
+      "locator": "L40",
+      "status": "MN79:24–28 first through third path to happy world, fourth plus conversation with devas as realization; :37–44 repeats four plus three knowledges superior to that world. MĀ208 T I785c21–786b10 directly checked: first three without equality in conduct/mind/view with devas constitute happy world, same with equality path to realization, then fourth explicitly highest/superior purpose of holy life 786b01–03; no Pāli subsequent knowledge series. Prior EBS comparative reader exact variation preserved; cannot flatten account into categorical 'every fourth is final release' or date variant.",
+      "kind": "review-record",
+      "notes": "Direct focal original comparison (or bounded relation) and verified prior EBS comparison where applicable."
     }
   ],
   "pairs": [
@@ -20890,6 +20979,150 @@
       "refs": [
         945
       ]
+    },
+    {
+      "base": "sn4.24",
+      "witness": "sa246",
+      "inventory": [
+        "parallel-10.json",
+        56
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        946
+      ]
+    },
+    {
+      "base": "mn25",
+      "witness": "ma178",
+      "inventory": [
+        "parallel-07.json",
+        15
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        947
+      ]
+    },
+    {
+      "base": "mn27",
+      "witness": "ma146",
+      "inventory": [
+        "parallel-07.json",
+        45
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        948
+      ]
+    },
+    {
+      "base": "mn30",
+      "witness": "ea43.4",
+      "inventory": [
+        "parallel-07.json",
+        46
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        949
+      ]
+    },
+    {
+      "base": "mn101",
+      "witness": "ma19",
+      "inventory": [
+        "parallel-06.json",
+        8
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        950
+      ]
+    },
+    {
+      "base": "mn106",
+      "witness": "ma75",
+      "inventory": [
+        "parallel-06.json",
+        12
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        951
+      ]
+    },
+    {
+      "base": "mn107",
+      "witness": "ma144",
+      "inventory": [
+        "parallel-06.json",
+        13
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        952
+      ]
+    },
+    {
+      "base": "mn107",
+      "witness": "t70",
+      "inventory": [
+        "parallel-06.json",
+        14
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        953
+      ]
+    },
+    {
+      "base": "mn108",
+      "witness": "ma145",
+      "inventory": [
+        "parallel-06.json",
+        15
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        954
+      ]
+    },
+    {
+      "base": "mn112",
+      "witness": "ma187",
+      "inventory": [
+        "parallel-06.json",
+        16
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        955
+      ]
+    },
+    {
+      "base": "mn45",
+      "witness": "ma174",
+      "inventory": [
+        "parallel-08.json",
+        2
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        956
+      ]
+    },
+    {
+      "base": "mn79",
+      "witness": "ma208",
+      "inventory": [
+        "parallel-08.json",
+        45
+      ],
+      "routing_class": "review-record",
+      "refs": [
+        957
+      ]
     }
   ],
   "base_routing": [
@@ -21505,8 +21738,8 @@
     {
       "base": "mn101",
       "total": 1,
-      "matched": 0,
-      "review": 0,
+      "matched": 1,
+      "review": 1,
       "gap": 0
     },
     {
@@ -21519,29 +21752,29 @@
     {
       "base": "mn106",
       "total": 1,
-      "matched": 0,
-      "review": 0,
+      "matched": 1,
+      "review": 1,
       "gap": 0
     },
     {
       "base": "mn107",
       "total": 2,
-      "matched": 0,
-      "review": 0,
+      "matched": 2,
+      "review": 2,
       "gap": 0
     },
     {
       "base": "mn108",
       "total": 1,
-      "matched": 0,
-      "review": 0,
+      "matched": 1,
+      "review": 1,
       "gap": 0
     },
     {
       "base": "mn112",
       "total": 1,
-      "matched": 0,
-      "review": 0,
+      "matched": 1,
+      "review": 1,
       "gap": 0
     },
     {
@@ -21659,8 +21892,8 @@
     {
       "base": "mn25",
       "total": 1,
-      "matched": 0,
-      "review": 0,
+      "matched": 1,
+      "review": 1,
       "gap": 0
     },
     {
@@ -21673,15 +21906,15 @@
     {
       "base": "mn27",
       "total": 1,
-      "matched": 0,
-      "review": 0,
+      "matched": 1,
+      "review": 1,
       "gap": 0
     },
     {
       "base": "mn30",
       "total": 1,
-      "matched": 0,
-      "review": 0,
+      "matched": 1,
+      "review": 1,
       "gap": 0
     },
     {
@@ -21750,8 +21983,8 @@
     {
       "base": "mn45",
       "total": 1,
-      "matched": 0,
-      "review": 0,
+      "matched": 1,
+      "review": 1,
       "gap": 0
     },
     {
@@ -21855,8 +22088,8 @@
     {
       "base": "mn79",
       "total": 1,
-      "matched": 0,
-      "review": 0,
+      "matched": 1,
+      "review": 1,
       "gap": 0
     },
     {
@@ -22121,8 +22354,8 @@
     {
       "base": "sn4.24",
       "total": 1,
-      "matched": 0,
-      "review": 0,
+      "matched": 1,
+      "review": 1,
       "gap": 0
     },
     {

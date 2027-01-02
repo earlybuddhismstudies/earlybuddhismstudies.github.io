@@ -71,8 +71,8 @@
   ],
   "remaining": [
     "Senior 5 (Glass 2007 p.136 ll.18–19); S510 R1 (Stache-Rosen p.24); SHT I11/TM639 individual wording; S474 independent diplomatic collation not claimed.",
-    "Actual desktop/mobile browser review and publication. Local full page-factory plan clean after merged #178 and #180; translation-policy gate fixed by #182, zero new fingerprints/allowances. Runner audit jobs 164983743477 and 164987489976 queued, no artefacts available at checkpoint.",
-    "Research register and source-context audit #149 merged (ab6fa8446c44557b18257b75d69038780c094e17); main anchors verified. Anattā/DN1 #162, Bhava #164 and source/draft #159 merged. Actual live updates remain unverified."
+    "Actual desktop/mobile browser review and publication; local draft validation passed, central translation gate fixed, no browser/CI artifact yet.",
+    "Previous #149, #162, #164 and other targeted live propagation exact anchors verified at next_checkpoint. Main thematic reader not public; supplemental MN138 draft and central memory integrated."
   ],
   "status": "bounded editorial synthesis reviewed; public final verification and access limitations open",
   "edition_access_followup": {
@@ -119,5 +119,55 @@
       "status": "queued; zero artifacts; main push page-factory and publication runs cancelled",
       "limitations": "Local browser executable missing; do not mark desktop/mobile check performed."
     }
+  },
+  "next_checkpoint": {
+    "date": "2027-01-02",
+    "main_reference": "6b6c4cc28a88cccecbd05b63af4cc9b8331474c4",
+    "research_memory": {
+      "commit": "dc952d61260c9aeaf29a72fd20a11a462c63bd8e",
+      "validated": "260 records at exact aeb6e8de input; 3 new records passed without then-current recheck flags; subsequent Jhāna page addition preserved exact Pema paragraph.",
+      "ids": [
+        "selfmaking-citta-identity-view-20270102",
+        "selfmaking-pema-reactive-patterns-20270102",
+        "selfmaking-sf256-edition-scope-20270102"
+      ]
+    },
+    "new_comparator": {
+      "pr": 204,
+      "dossier": "_maintainers/jhana/parallel-inventory-20261227/review-mn119-mn138-mn32-sn2295-sn615-20270102.md",
+      "scope": "Supplemental MN138/MĀ164; direct complete received Pāli recheck and prior direct Chinese/printed Sanskrit evidence reused. SĀ43/66 related; SHT V1141 identity unconfirmed, SHT V1347 separate aggregate discourse. Preserve variant polarity, received negations, and open philological wording. Frozen 39 families/314 directed relations unchanged.",
+      "cross_concurrent": "AN5.157/AN6.10 draft evidence preserved in rebase",
+      "draft_validation": "57 unique IDs, 448 locale keys, missing fragments none, illustration structural checks []; focused input digest 4ffe0fc4cbc840bd70d3f1ebb449c48524356d7741f0081f6c0857df31e257e1"
+    },
+    "public_verified": {
+      "/research.html": [
+        "selfmaking-edition-scope-20270102"
+      ],
+      "/study/source-context-audit.html": [
+        "selfmaking-edition-scope-20270102"
+      ],
+      "/study/anatta/index.html": [
+        "sutavanta-range-20270102",
+        "peking-vinaya-20270102",
+        "citta-identity-20270102"
+      ],
+      "/study/sotapatti/index.html": [
+        "peking-vinaya-20270102"
+      ],
+      "/texts/dn1.html": [
+        "citta-identity-20270102"
+      ],
+      "/study/bhava/index.html": [
+        "sf256-edition-scope-20270102"
+      ],
+      "/study/jhana/index.html": [
+        "jh-mn138-attachment-20270102"
+      ],
+      "/study/upadana/index.html": [
+        "upa-mn138-sht1347-20270102"
+      ]
+    },
+    "public_verification_method": "Actual HTTP 200 response body with each exact named id present at live earlybuddhismstudies.github.io on 2027-01-02, not merely main branch or CI status.",
+    "remaining": "Main self-making-and-the-path-to-liberation.html returned HTTP 404. Page request remains draft. Browser unavailable and prior CI audit jobs queued without artifacts. Do not mark visual approval or final publication complete. Original Senior5, S510 R1, TM639 wording remain access gaps; new SHT V1141 identification/plate and SHT V1347 manuscript photograph uncollated."
   }
 }
