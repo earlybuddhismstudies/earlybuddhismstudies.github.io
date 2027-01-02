@@ -78,3 +78,8 @@ All ten raw pinned MS originals and four nonblank variant strings checksum match
 ## Remaining work
 
 41 received units and 10 indexed relation groups remain; wider independent discovery and edition collation, exact D1-1 locus, any exact Sanskrit/Gāndhārī witnesses, and possible Chinese corresponding context to D6 da remain open. No absence inferred. Full local QA unavailable; verify actual Pages deployment separately. Next: AN5.231–240.
+
+
+## Follow-up correction and additional witness (AN 5.231–240)
+
+The bounded DĀ9/10 lexical search above did not identify an exact list, but the prior verified AN5.111–120 review did: DĀ9 T I 51b23–24 explicitly retains all five (lodging, donors, gain, appearance, Dhamma). The original Chinese was reread and confirms the earlier record. Do not retain the bounded negative search as an absence claim. D7 pa 55b7–56a3 directly read: the prolonged residence list differs from but overlaps AN5.223, EĀ33.8–9 and AN5.237; adjacent travel list overlaps AN5.221/EĀ33.7 without explicit samādhi wording. See [AN5.231–240 source review](an5-resident-monks-compassion-and-discernment-20270102.md).
