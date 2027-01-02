@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkpoint": "Chapters 1–10 and 12 bounded connected-locus catalogue audit; residual Sanskrit and Tibetan variants and wider edition scope explicitly open; continue chapters 11 and 13–18.",
+  "checkpoint": "Chapters 1–13 bounded connected-locus catalogue audit. Chapter 11 other-list DN33 relation scope separated; residual Sanskrit/Tibetan and print apparatus gaps explicitly open. Continue chapters 14–18.",
   "status": "open",
-  "method": "Direct one-hop registered relations whose endpoint parent UID matches a chapter seed. Directed duplicates collapsed by sorted exact endpoints and relation type. Anchored relations are not necessarily full discourse parallels; mentions may be quotation carriers. A prior inherited record is not a new inspection. A candidate absent from the archive is not necessarily lost or nonexistent. Additional independently identified witnesses remain in scope. Ne 37 is an excerpt reference restricted to 211–214; other anchored loci triggered only by the carrier are retained for transparency but excluded from the bounded candidates.",
+  "method": "Direct one-hop registered relations whose endpoint parent UID matches a chapter seed. Directed duplicates collapsed by sorted exact endpoints and relation type. Anchored relations are not necessarily full discourse parallels; mentions may be quotation carriers. A prior inherited record is not a new inspection. A candidate absent from the archive is not necessarily lost or nonexistent. Additional independently identified witnesses remain in scope. Ne 37 is an excerpt reference restricted to 211–214; other anchored loci triggered only by the carrier are retained for transparency but excluded from the bounded candidates. DN33 is seeded specifically for its six recollections and related unsurpassed list, 2.2.112–115; other anchored lists are excluded for chapter 11 and only excluded globally if no other chapter seed applies. All such rows retained.",
   "summary": {
     "archive_commit": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
     "seeds": 202,
@@ -15,15 +15,19 @@
     "already_inherited": 253,
     "new_unresolved_relations": 1390,
     "audit_status_counts": {
-      "candidate-pending-connected-locus-review": 455,
+      "out-of-scope-other-list-of-DN33": 146,
       "chapter-06-direct-connected-passages-reviewed": 9,
       "chapter-02-direct-connected-passages-reviewed": 66,
       "chapter-12-direct-connected-passages-reviewed": 14,
       "chapter-02-reused-documented-ebs-review": 44,
       "chapter-09-direct-connected-passages-reviewed": 4,
+      "candidate-pending-connected-locus-review": 288,
       "chapter-08-direct-connected-passages-reviewed": 21,
       "chapter-04-direct-connected-passages-reviewed": 13,
-      "inherited-record-not-independently-reaudited": 125,
+      "inherited-record-not-independently-reaudited": 112,
+      "chapter-11-direct-connected-passages-reviewed": 14,
+      "chapter-13-direct-connected-passages-reviewed": 10,
+      "chapter-13-later-carrier-not-primary-evidence": 1,
       "chapter-10-direct-connected-passages-reviewed": 9,
       "chapter-01-reused-documented-ebs-review": 24,
       "chapter-20-connected-passages-reviewed": 21,
@@ -35,6 +39,7 @@
       "chapter-05-direct-connected-passages-reviewed": 6,
       "chapter-10-bounded-original-and-inherited-edition-comparison": 8,
       "chapter-01-bounded-original-and-inherited-edition-comparison": 8,
+      "chapter-11-open-uncertain-fragment-assignment": 2,
       "chapter-02-bounded-original-and-inherited-edition-comparison": 4,
       "chapter-10-reused-documented-ebs-review": 6,
       "chapter-06-reused-documented-ebs-review": 6,
@@ -42,20 +47,26 @@
       "chapter-19-connected-passages-reviewed": 4,
       "chapter-20-reused-printed-edition-review": 2,
       "chapter-12-later-carrier-not-primary-evidence": 6,
+      "chapter-11-later-carrier-not-primary-evidence": 1,
       "chapter-02-later-carrier-not-primary-evidence": 10,
       "chapter-07-later-carrier-not-primary-evidence": 7,
       "chapter-10-later-carrier-not-primary-evidence": 3,
       "chapter-08-open-original-not-retrieved": 1,
       "chapter-01-open-original-not-retrieved": 1,
       "chapter-02-other-locus-not-directly-reviewed": 6,
+      "chapter-11-bounded-original-open-print-apparatus": 2,
+      "chapter-11-scope-checked-metadata-only": 1,
+      "chapter-11-reused-documented-ebs-review": 2,
+      "chapter-11-open-original-not-retrieved": 1,
       "chapter-02-open-other-locus-bibliographically-located": 14,
       "chapter-07-bounded-original-open-independent-edition": 2,
       "chapter-07-reused-documented-ebs-review": 2,
       "chapter-06-later-carrier-not-primary-evidence": 2,
       "chapter-02-other-locus-directly-reviewed": 1
     },
-    "bounded_candidates": 947,
-    "excluded_other_quotation_loci": 696
+    "bounded_candidates": 801,
+    "excluded_other_quotation_loci": 696,
+    "excluded_other_dn33_list_loci": 146
   },
   "relations": [
     {
@@ -65,7 +76,9 @@
         "dn33#2.1.76"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.76 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -74,7 +87,9 @@
         "dn33#2.1.84"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.84 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -83,7 +98,9 @@
         "dn33#3.3.4"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.3.4 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -158,7 +175,9 @@
         "dn33#3.3.50"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.3.50 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -190,7 +209,9 @@
         "dn33#3.3.35"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.3.35 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -199,7 +220,9 @@
         "dn33#3.3.35"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.3.35 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -208,7 +231,9 @@
         "dn33#3.1.142"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.1.142 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -237,7 +262,9 @@
         "dn33#3.3.4"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.3.4 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -255,7 +282,9 @@
         "dn33#3.2.4"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.2.4 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -264,7 +293,9 @@
         "dn33#3.2.4"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.2.4 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -377,7 +408,9 @@
         "sa-2.157"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-11-direct-connected-passages-reviewed",
+      "chapter_11_status": "chapter-11-direct-connected-passages-reviewed",
+      "chapter_11_note": "AN11.11 §§2–8, SĀ932 T II238b10–c08 and SĀ²157 T II433b10–c01 original received. Pāli confidence, energy, mindfulness, collectedness, wisdom; Chinese confidence, conduct, learning, generosity, wisdom. SĀ932 six recollections and hen incubation, near deathless; SĀ²157 teacher/monastics as if present through seeing the Dhamma. Not identical prerequisites or guarantee."
     },
     {
       "relation": [
@@ -386,7 +419,9 @@
         "sa932"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-11-direct-connected-passages-reviewed",
+      "chapter_11_status": "chapter-11-direct-connected-passages-reviewed",
+      "chapter_11_note": "AN11.11 §§2–8, SĀ932 T II238b10–c08 and SĀ²157 T II433b10–c01 original received. Pāli confidence, energy, mindfulness, collectedness, wisdom; Chinese confidence, conduct, learning, generosity, wisdom. SĀ932 six recollections and hen incubation, near deathless; SĀ²157 teacher/monastics as if present through seeing the Dhamma. Not identical prerequisites or guarantee."
     },
     {
       "relation": [
@@ -406,7 +441,9 @@
         "sa933"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-11-direct-connected-passages-reviewed",
+      "chapter_11_status": "chapter-11-direct-connected-passages-reviewed",
+      "chapter_11_note": "AN11.12 §§1–5 direct Pāli; SĀ933 T II238c09–28 direct Chinese. Pāli five supports and six recollections, everyday activities; Chinese six foundations including emptiness and six recollections, diminishing unwholesome qualities, relinquishment/nonclinging/liberation. No corresponding everyday formula or specific samādhi sequence in Chinese."
     },
     {
       "relation": [
@@ -415,7 +452,9 @@
         "an6.8#1.1"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-11-direct-connected-passages-reviewed",
+      "chapter_11_status": "chapter-11-direct-connected-passages-reviewed",
+      "chapter_11_note": "Direct AN11.12 §4.1–7 Buddha recollection; AN6.8 §1.1–4 and DN33 2.2.112–113 six unsurpassed things, including recollection; actual six-recollection list DN33 2.2.114–115, not 112. The AN11.12 anchor is not itself anuttariya list; relation is thematic at this locus. AN6.8 and DN33 112–113 have matching list."
     },
     {
       "relation": [
@@ -424,7 +463,9 @@
         "dn33#2.2.112"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-11-direct-connected-passages-reviewed",
+      "chapter_11_status": "chapter-11-direct-connected-passages-reviewed",
+      "chapter_11_note": "Direct AN11.12 §4.1–7 Buddha recollection; AN6.8 §1.1–4 and DN33 2.2.112–113 six unsurpassed things, including recollection; actual six-recollection list DN33 2.2.114–115, not 112. The AN11.12 anchor is not itself anuttariya list; relation is thematic at this locus. AN6.8 and DN33 112–113 have matching list."
     },
     {
       "relation": [
@@ -513,7 +554,9 @@
         "sa-3.16"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-13-direct-connected-passages-reviewed",
+      "chapter_13_status": "chapter-13-direct-connected-passages-reviewed",
+      "chapter_13_note": "AN2.11 §§1–2; SĀ661 T II184b02–12; SĀ³16 T II497a14–25 direct received originals. All reflect harmful conduct now/hereafter and abandon it, cultivate counterpart. SĀ661 explicitly in seclusion, links reflection power to attainment of cultivating power; AN2.11 latter is trainee abandoning roots; SĀ³16 compressed 曉制/意護/行念 terminology and different second-power wording. No common universal threshold asserted."
     },
     {
       "relation": [
@@ -522,7 +565,9 @@
         "sa661"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-13-direct-connected-passages-reviewed",
+      "chapter_13_status": "chapter-13-direct-connected-passages-reviewed",
+      "chapter_13_note": "AN2.11 §§1–2; SĀ661 T II184b02–12; SĀ³16 T II497a14–25 direct received originals. All reflect harmful conduct now/hereafter and abandon it, cultivate counterpart. SĀ661 explicitly in seclusion, links reflection power to attainment of cultivating power; AN2.11 latter is trainee abandoning roots; SĀ³16 compressed 曉制/意護/行念 terminology and different second-power wording. No common universal threshold asserted."
     },
     {
       "relation": [
@@ -531,7 +576,9 @@
         "t1536.3#t0372a25-#t0372b14"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-13-later-carrier-not-primary-evidence",
+      "chapter_13_status": "chapter-13-later-carrier-not-primary-evidence",
+      "chapter_13_note": "Direct CBETA T1536 T XXVI372a25–b14 (7a838f655fbcc8232caccf9c155857e658452779): reflection on conduct and social/afterlife consequences (a26–b07), cultivation of seven awakening factors grounded in dispassion/cessation/relinquishment (b07–12); later analytical carrier explicitly calling both powers, not independent early authority."
     },
     {
       "relation": [
@@ -649,7 +696,9 @@
         "dn33#1.10.134"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.10.134 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -714,7 +763,9 @@
         "dn33#3.3.4"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.3.4 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -777,7 +828,9 @@
         "dn33#1.11.127"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.11.127 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -885,7 +938,9 @@
         "dn33#1.11.153"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.11.153 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -894,7 +949,9 @@
         "dn33#1.11.196"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.11.196 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -903,7 +960,9 @@
         "dn33#1.11.190"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.11.190 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -912,7 +971,9 @@
         "dn33#1.11.63-#1.11.68"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.11.63- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -921,7 +982,9 @@
         "dn33#1.11.190"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.11.190 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -1032,7 +1095,9 @@
         "dn33#2.1.28-#2.1.32"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.28- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -1079,7 +1144,9 @@
         "sa482"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-13-direct-connected-passages-reviewed",
+      "chapter_13_status": "chapter-13-direct-connected-passages-reviewed",
+      "chapter_13_note": "Direct AN5.176 §§1–4 and SĀ482 T II122c24–123a22. Explicit lay seclusion joy; SĀ482 three months support, realization personally, five fulfilled qualities 123a19–21; Chinese lists sensual-neutrality instead of Pāli wholesome-related distress. Neither numbered jhāna nor compulsory renunciation."
     },
     {
       "relation": [
@@ -1115,7 +1182,9 @@
         "dn33#2.1.76"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.76 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -1124,7 +1193,9 @@
         "dn33#2.1.84"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.84 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -1133,7 +1204,9 @@
         "dn33#2.1.36-#2.1.47"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.36- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -1178,7 +1251,9 @@
         "dn33#2.2.24"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.2.24 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -1242,7 +1317,9 @@
         "dn33#2.2.37-#2.2.48"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.2.37- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -1251,7 +1328,9 @@
         "dn33#2.2.37-#2.2.48"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.2.37- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -1304,7 +1383,9 @@
         "sa550"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-11-direct-connected-passages-reviewed",
+      "chapter_11_status": "chapter-11-direct-connected-passages-reviewed",
+      "chapter_11_note": "AN6.26 §§1–8 and SĀ550 T II143b18–144a27: six recollections, five cords release/purification; Pāli space-like vast non-hostile mind, Chinese relinquishes sensual, ill-will, harming thoughts and right mindfulness/clear comprehension (143c05–10, 144a09–14). No numbered jhāna or formless attainment established."
     },
     {
       "relation": [
@@ -1313,7 +1394,9 @@
         "dn33#2.2.50-#2.2.57"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.2.50- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -1333,7 +1416,9 @@
         "ma125"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-13-direct-connected-passages-reviewed",
+      "chapter_13_status": "chapter-13-direct-connected-passages-reviewed",
+      "chapter_13_note": "AN6.45 §§1–12,15–28; MĀ125 T I614a–c, esp 614b22–24 and 614c11–13. Debt analogy links misconduct, concealment, mental distress in forest and elsewhere; Chinese names sensuality/ill will/harming, Pāli regret-related thoughts. Positive cultivation beyond this; place alone inadequate."
     },
     {
       "relation": [
@@ -1394,7 +1479,9 @@
         "dn33#2.2.112"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-11-direct-connected-passages-reviewed",
+      "chapter_11_status": "chapter-11-direct-connected-passages-reviewed",
+      "chapter_11_note": "Direct AN11.12 §4.1–7 Buddha recollection; AN6.8 §1.1–4 and DN33 2.2.112–113 six unsurpassed things, including recollection; actual six-recollection list DN33 2.2.114–115, not 112. The AN11.12 anchor is not itself anuttariya list; relation is thematic at this locus. AN6.8 and DN33 112–113 have matching list."
     },
     {
       "relation": [
@@ -1403,7 +1490,9 @@
         "dn33#2.3.16"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.3.16 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -1412,7 +1501,9 @@
         "dn33#2.3.16"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.3.16 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -1421,7 +1512,9 @@
         "dn33#2.3.28-#2.3.41"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.3.28- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -1430,7 +1523,9 @@
         "dn33#1.10.62"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.10.62 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -1492,7 +1587,9 @@
         "dn33#1.11.190"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.11.190 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -1523,7 +1620,9 @@
         "dn33#3.1.94"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.1.94 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -1532,7 +1631,9 @@
         "dn33#3.1.97-#3.1.128"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.1.97- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -1623,7 +1724,9 @@
         "dn33#3.1.140"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.1.140 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -1662,7 +1765,9 @@
         "dn33#3.1.142"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.1.142 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -1671,7 +1776,9 @@
         "dn33#3.1.168-#3.1.183"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.1.168- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -1680,7 +1787,9 @@
         "dn33#3.1.52-#3.1.89"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.1.52- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -1711,7 +1820,9 @@
         "dn33#3.2.24-#3.2.41"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.2.24- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -1773,7 +1884,9 @@
         "dn33#3.2.4"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.2.4 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -1782,7 +1895,9 @@
         "dn33#3.2.4"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.2.4 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -1791,7 +1906,9 @@
         "dn33#3.2.82"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.2.82 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -1809,7 +1926,9 @@
         "dn33#2.1.76"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.76 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -1818,7 +1937,9 @@
         "dn33#2.1.84"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.84 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -1827,7 +1948,9 @@
         "dn33#2.1.84"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.84 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -1836,7 +1959,9 @@
         "dn33#2.1.84"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.84 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -1845,7 +1970,9 @@
         "dn33#2.1.4"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.4 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -1854,7 +1981,9 @@
         "dn33#1.11.51"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.11.51 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -1863,7 +1992,9 @@
         "dn33#1.11.9"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.11.9 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -1872,7 +2003,9 @@
         "dn33#1.11.14"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.11.14 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -1881,7 +2014,9 @@
         "dn33#2.1.6"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.6 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -1910,7 +2045,9 @@
         "dn33#1.11.19"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.11.19 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2044,7 +2181,9 @@
         "dn33#2.1.76"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.76 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2130,7 +2269,9 @@
         "dn33"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-11-direct-connected-passages-reviewed",
+      "chapter_11_status": "chapter-11-direct-connected-passages-reviewed",
+      "chapter_11_note": "DN33 2.2.112–115; DĀ9 T I52a16–19 directly checked original: six unsurpassed things followed by 六思念 Buddha, Dhamma, Saṅgha, conduct, giving, devas. List confirmed, not whole discourse collation."
     },
     {
       "relation": [
@@ -2247,7 +2388,9 @@
         "dn33#3.1.168-#3.1.183"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.1.168- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2256,7 +2399,9 @@
         "dn33#3.1.168-#3.1.183"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.1.168- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2636,7 +2781,9 @@
         "sht-sutta10"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-11-open-uncertain-fragment-assignment",
+      "chapter_11_status": "chapter-11-open-uncertain-fragment-assignment",
+      "chapter_11_note": "Reused EBS Dhammavicaya remaining-sht-scope.json and Jhāna routing: all 15 named SHT entries have official edition-locus/access decisions. 599,778,895,991,412.33,1154,1559 (VI.17a–b not VI.21),1597,1654,1922,2214,2273,2362,2787 identify other loci; 1414 assignment uncertain (SHT VI127–128, compares MPS). No confirmed six-recollection locus; unresolved assignment and unavailable critical apparatus retained. No diplomatic reading of each manuscript claimed."
     },
     {
       "relation": [
@@ -2645,7 +2792,9 @@
         "t12"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-11-direct-connected-passages-reviewed",
+      "chapter_11_status": "chapter-11-direct-connected-passages-reviewed",
+      "chapter_11_note": "DN33 2.2.114–115; T12 T I231c19–20 directly read six recollections, same six; not full Saṅgīti collation."
     },
     {
       "relation": [
@@ -2654,7 +2803,9 @@
         "pli-tv-bu-vb-pj1#8.1.17"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.10.114 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2663,7 +2814,9 @@
         "mn57#7.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.11.153 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2672,7 +2825,9 @@
         "mn51#5.1"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.11.204 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2681,7 +2836,9 @@
         "mn60#35.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.11.204 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2690,7 +2847,9 @@
         "pli-tv-kd6#28.4.2-#28.5.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.36- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2699,7 +2858,9 @@
         "ud8.6#4.1-#13.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.36- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2708,7 +2869,9 @@
         "dn34#1.6.23"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.76 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2717,7 +2880,9 @@
         "ea51.4#t0817a17-#t0817b04"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.76 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2726,7 +2891,9 @@
         "ma206#t0780b19-#t0780b26"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.76 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2735,7 +2902,9 @@
         "mn16#3.1-#7.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.76 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2744,7 +2913,9 @@
         "t1536.6#t0416b29"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.76 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2753,7 +2924,9 @@
         "vb17#240.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.76 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2762,7 +2935,9 @@
         "ea51.4#t0817b05-#t0817b13"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.84 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2771,7 +2946,9 @@
         "ma206#t0780b27-#t0780c25"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.84 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2780,7 +2957,9 @@
         "mn16#8.1-#12.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.84 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2789,7 +2968,9 @@
         "t1536.6#t0418a13"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.84 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2798,7 +2979,9 @@
         "vb17#241.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.84 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2807,7 +2990,9 @@
         "mn140#10.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.2.24 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2816,7 +3001,9 @@
         "ea37.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.2.37- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2825,7 +3012,9 @@
         "t1536.7#t0431b26-#t0432b16"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.2.37- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2834,7 +3023,9 @@
         "mn104#6.1-#7-11.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.2.50- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2843,7 +3034,9 @@
         "pli-tv-kd14#14.3.1-#14.3.15"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.2.50- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2852,7 +3045,9 @@
         "t1536.7#t0431a16-#t0431b25"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.2.50- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2861,7 +3056,9 @@
         "dn34#1.8.1-#1.8.24"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.3.28- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2870,7 +3067,9 @@
         "ea39.5"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.3.28- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2879,7 +3078,9 @@
         "dn34#2.1.159"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.1.142 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2888,7 +3089,9 @@
         "dn34#2.1.190-#2.1.206"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.1.168- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2897,7 +3100,9 @@
         "mn77#22.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.1.168- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2906,7 +3111,9 @@
         "t1536.9#t0443a26-#t0445b13"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.1.168- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2915,7 +3122,9 @@
         "dn34#2.1.84-#2.1.115"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.1.52- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2924,7 +3133,9 @@
         "t1536.9#t0441c08-#t0442c05"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.1.52- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2933,7 +3144,9 @@
         "t1536.9#t0441a18-#t0441c07"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.1.94 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2942,7 +3155,9 @@
         "t1536.9#t0442c06-#t0442c22"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.1.97- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2951,7 +3166,9 @@
         "ea44.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.2.24- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2960,7 +3177,9 @@
         "dn34#2.2.34"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.2.4 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2969,7 +3188,9 @@
         "mn108#13.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.3.1 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2978,7 +3199,9 @@
         "dn34#2.3.35"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.3.35 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2987,7 +3210,9 @@
         "dn34#2.3.2"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.3.4 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -2996,7 +3221,9 @@
         "iti111#2.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.3.4 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -3005,7 +3232,9 @@
         "dn34#2.3.67"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.3.50 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -4646,7 +4875,9 @@
         "sa932"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-11-direct-connected-passages-reviewed",
+      "chapter_11_status": "chapter-11-direct-connected-passages-reviewed",
+      "chapter_11_note": "AN11.11 §§2–8, SĀ932 T II238b10–c08 and SĀ²157 T II433b10–c01 original received. Pāli confidence, energy, mindfulness, collectedness, wisdom; Chinese confidence, conduct, learning, generosity, wisdom. SĀ932 six recollections and hen incubation, near deathless; SĀ²157 teacher/monastics as if present through seeing the Dhamma. Not identical prerequisites or guarantee."
     },
     {
       "relation": [
@@ -4721,7 +4952,9 @@
         "sa661"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-13-direct-connected-passages-reviewed",
+      "chapter_13_status": "chapter-13-direct-connected-passages-reviewed",
+      "chapter_13_note": "AN2.11 §§1–2; SĀ661 T II184b02–12; SĀ³16 T II497a14–25 direct received originals. All reflect harmful conduct now/hereafter and abandon it, cultivate counterpart. SĀ661 explicitly in seclusion, links reflection power to attainment of cultivating power; AN2.11 latter is trainee abandoning roots; SĀ³16 compressed 曉制/意護/行念 terminology and different second-power wording. No common universal threshold asserted."
     },
     {
       "relation": [
@@ -4800,7 +5033,9 @@
         "sn46.6"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-13-direct-connected-passages-reviewed",
+      "chapter_13_status": "chapter-13-direct-connected-passages-reviewed",
+      "chapter_13_note": "SN46.6 §§2–8; SĀ281 T II77a29–78a21, exact seclusion reflection 77c11–19, common sense restraint→good conduct→satipaṭṭhāna→awakening factors→knowledge/liberation. Chinese explicit ethical reflection and development, absent specified procedure in Pāli."
     },
     {
       "relation": [
@@ -5311,7 +5546,9 @@
         "ne13#8.1"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "chapter-11-later-carrier-not-primary-evidence",
+      "chapter_11_status": "chapter-11-later-carrier-not-primary-evidence",
+      "chapter_11_note": "Ne13 §8.1–2 quotes the Dhamma recollection formula. Actual matching AN11.11 4.1–2, not catalogued 3.1 which introduces Buddha recollection. Later explanatory carrier."
     },
     {
       "relation": [
@@ -5768,7 +6005,9 @@
         "dn33#2.3.28-#2.3.41"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.3.28- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -5906,7 +6145,9 @@
         "dn33#1.11.51"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.11.51 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -5945,7 +6186,9 @@
         "dn33#3.2.4"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.2.4 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -5954,7 +6197,9 @@
         "dn33#2.2.24"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.2.24 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -6409,7 +6654,9 @@
         "kv15.3#7.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.10.134 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -6418,7 +6665,9 @@
         "kv21.7#2.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.10.58 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -6427,7 +6676,9 @@
         "kv21.8#2.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.10.58 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -6436,7 +6687,9 @@
         "ne21#27.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.10.58 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -6445,7 +6698,9 @@
         "pe2#37.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.10.58 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -6454,7 +6709,9 @@
         "mil5.3.4#1.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.10.62 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -6463,7 +6720,9 @@
         "pli-tv-pvr7#52.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.11.127 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -6472,7 +6731,9 @@
         "vb17#223.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.11.127 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -6481,7 +6742,9 @@
         "ne37#305.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.11.153 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -6490,7 +6753,9 @@
         "pp1.1#7.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.11.19 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -6499,7 +6764,9 @@
         "vb18#7.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.11.19 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -6508,7 +6775,9 @@
         "vb5#1.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.11.19 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -6517,7 +6786,9 @@
         "pli-tv-pvr7#47.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.11.196 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -6526,7 +6797,9 @@
         "vb17#225.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.11.196 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -6535,7 +6808,9 @@
         "mnd16#222.1-#224.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.11.63- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -6544,7 +6819,9 @@
         "pli-tv-pvr17#142.1-#143.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.28- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -6553,7 +6830,9 @@
         "pli-tv-pvr7#63.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.28- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -6562,7 +6841,9 @@
         "pli-tv-pvr7#81.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.2.20- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -6571,7 +6852,9 @@
         "mnd13#126.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.2.24 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -6580,7 +6863,9 @@
         "ps3.2#24.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.2.24 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -6589,7 +6874,9 @@
         "pli-tv-pvr4#18.1-#23.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.2.37- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -6598,7 +6885,9 @@
         "pli-tv-pvr4#14.1-#15.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.2.50- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -6607,7 +6896,9 @@
         "pli-tv-pvr7#105.1-#106.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.3.10- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -6616,7 +6907,9 @@
         "ne37#326.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "candidate-pending-connected-locus-review",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.1.140 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -6625,7 +6918,9 @@
         "ds2.3.2#87.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.2.4 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -6634,7 +6929,9 @@
         "mnd10#17.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.2.4 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -6643,7 +6940,9 @@
         "vb17#308.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.2.4 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -6652,7 +6951,9 @@
         "vb17#316.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.2.4 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -6661,7 +6962,9 @@
         "kv2.5#44.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.2.82 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -6670,7 +6973,9 @@
         "mnd1#81.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.3.50 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -13183,7 +13488,9 @@
         "dn33#3.1.142"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.1.142 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -13192,7 +13499,9 @@
         "dn33#3.1.168-#3.1.183"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.1.168- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -13399,7 +13708,9 @@
         "an6.45#27.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-13-direct-connected-passages-reviewed",
+      "chapter_13_status": "chapter-13-direct-connected-passages-reviewed",
+      "chapter_13_note": "AN3.85 §4.1–4 and AN6.45 §27.1–4 nearly same final verse on unshakeable release and ending fetters of becoming; AN3.85 describes trainee in three trainings, not debt discourse. Shared verse only."
     },
     {
       "relation": [
@@ -13487,7 +13798,9 @@
         "iti30#3.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-13-direct-connected-passages-reviewed",
+      "chapter_13_status": "chapter-13-direct-connected-passages-reviewed",
+      "chapter_13_note": "AN6.45 §16.1–4 and Iti30/64 §3.1–4 share first three lines bodily/verbal/mental misconduct; AN6.45 wishes not discovered, Iti adds other hate-connected act, subsequent bad rebirth. Partial parallel verse, not entire analogy."
     },
     {
       "relation": [
@@ -13496,7 +13809,9 @@
         "iti64#3.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-13-direct-connected-passages-reviewed",
+      "chapter_13_status": "chapter-13-direct-connected-passages-reviewed",
+      "chapter_13_note": "AN6.45 §16.1–4 and Iti30/64 §3.1–4 share first three lines bodily/verbal/mental misconduct; AN6.45 wishes not discovered, Iti adds other hate-connected act, subsequent bad rebirth. Partial parallel verse, not entire analogy."
     },
     {
       "relation": [
@@ -13505,7 +13820,9 @@
         "t765.65#5.0"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-13-direct-connected-passages-reviewed",
+      "chapter_13_status": "chapter-13-direct-connected-passages-reviewed",
+      "chapter_13_note": "T765.65 received Chinese Bilara pinned f77b67d6433076bbde3649d0a7c733ca8ed5b49c, checksum 521c5bfc35595e650822e6933213fdbde6ef1b7e624a26691f04f5b7a2ac0286. §5.0–7.3 contrasts evil actions and not cultivating merit, painful illness/regret and feared destination. Related Iti30 topic; AN6.45 §16 concealment of bodily/speech/mental misconduct not matching wording. Resemblance, not full parallel."
     },
     {
       "relation": [
@@ -13514,7 +13831,9 @@
         "dn33#2.2.120"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.2.120 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -13556,7 +13875,9 @@
         "dn33#3.1.142"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.1.142 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -13565,7 +13886,9 @@
         "dn33#3.1.168-#3.1.183"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.1.168- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -13730,7 +14053,9 @@
         "dn33#3.2.82"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.2.82 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -13763,7 +14088,9 @@
         "dn33"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-11-direct-connected-passages-reviewed",
+      "chapter_11_status": "chapter-11-direct-connected-passages-reviewed",
+      "chapter_11_note": "Complete received ARV26 original read, thirty-two marks and related moral causes, not six recollections; no target-locus comparison. Existing EBS Jhāna routing recorded same distinction. Scope decision, no independent early parallel."
     },
     {
       "relation": [
@@ -13772,7 +14099,9 @@
         "dn33#2.2.4-#2.2.6"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.2.4- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -13835,7 +14164,9 @@
         "dn33"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-11-direct-connected-passages-reviewed",
+      "chapter_11_status": "chapter-11-direct-connected-passages-reviewed",
+      "chapter_11_note": "DĀ10 T I54a19–21 six dharmas to cultivate (six recollections) matches DN33 2.2.114–115 theme; also DN34 1.7.13–16. Related Daśottara list, not same recitation structure."
     },
     {
       "relation": [
@@ -13928,7 +14259,9 @@
         "dn33#2.1.36-#2.1.47"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.36- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -13937,7 +14270,9 @@
         "dn33#3.1.142"
       ],
       "prior_review_inherited": true,
-      "audit_status": "inherited-record-not-independently-reaudited"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.1.142 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -14013,7 +14348,9 @@
         "dn34"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-11-direct-connected-passages-reviewed",
+      "chapter_11_status": "chapter-11-direct-connected-passages-reviewed",
+      "chapter_11_note": "DN33 2.2.114–115, DN34 1.7.13–16 share six objects; latter explicitly identifies them as six things to cultivate. Pāli related lists, not independent linguistic witness."
     },
     {
       "relation": [
@@ -14022,7 +14359,9 @@
         "sf149"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-11-bounded-original-open-print-apparatus",
+      "chapter_11_status": "chapter-11-bounded-original-open-print-apparatus",
+      "chapter_11_note": "SF149 Stache-Rosen1968 and SF253 Wal 6.21/SC254 digital composite at 9bb38e61575182ffecc36158a3a49655cdc4a6c5 directly reviewed original markup; partial preservation, restored letters including much of tyāga/devatā; dharmānusmṛtiḥ saṁghānusmṛtiḥ displayed without supplied tags, śīlānu[s]mṛt[iḥ], not entire list physically verified. Earlier EBS Jhāna routing identifies same composite, no independent second manuscript. SF253 metadata Waldschmidt1955b introduction not equivalent to printed apparatus for Wal6.21. Separate print apparatus unavailable."
     },
     {
       "relation": [
@@ -14031,7 +14370,9 @@
         "sf176"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-11-scope-checked-metadata-only",
+      "chapter_11_status": "chapter-11-scope-checked-metadata-only",
+      "chapter_11_note": "Tripāṭhī1985 pp191–199 title identifies Nipāta II, twofold class; not sixfold target. Earlier EBS access review could not retrieve print edition. Bibliographic scope decision only, no original text claimed."
     },
     {
       "relation": [
@@ -14040,7 +14381,9 @@
         "sf253"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-11-bounded-original-open-print-apparatus",
+      "chapter_11_status": "chapter-11-bounded-original-open-print-apparatus",
+      "chapter_11_note": "SF149 Stache-Rosen1968 and SF253 Wal 6.21/SC254 digital composite at 9bb38e61575182ffecc36158a3a49655cdc4a6c5 directly reviewed original markup; partial preservation, restored letters including much of tyāga/devatā; dharmānusmṛtiḥ saṁghānusmṛtiḥ displayed without supplied tags, śīlānu[s]mṛt[iḥ], not entire list physically verified. Earlier EBS Jhāna routing identifies same composite, no independent second manuscript. SF253 metadata Waldschmidt1955b introduction not equivalent to printed apparatus for Wal6.21. Separate print apparatus unavailable."
     },
     {
       "relation": [
@@ -14049,7 +14392,9 @@
         "sf291"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-11-reused-documented-ebs-review",
+      "chapter_11_status": "chapter-11-reused-documented-ebs-review",
+      "chapter_11_note": "Reuse EBS Dhammavicaya DVC-S014: prior direct printed transliterations Wille2006 BLSF I pp76,106–108,120,125–126,138,143–144, Or.15003/34,/131,/135,/182,/198,/242,/260. The sixfold locus VI.14–17 precedes VI.21; other fragments four/five/seven groups. No recollection-list original verified in these seven, no missing text reconstructed."
     },
     {
       "relation": [
@@ -14058,7 +14403,9 @@
         "sf62"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-11-open-original-not-retrieved",
+      "chapter_11_status": "chapter-11-open-original-not-retrieved",
+      "chapter_11_note": "Hartmann1991/1992 dissertation pp246–258; earlier EBS recorded repository access attempt (https://epub.ub.uni-muenchen.de/25126/) unavailable. No original text or exact focal locus established; open."
     },
     {
       "relation": [
@@ -14067,7 +14414,9 @@
         "sf70"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-11-reused-documented-ebs-review",
+      "chapter_11_status": "chapter-11-reused-documented-ebs-review",
+      "chapter_11_note": "Hoernle1916 pp16–24 plate III nos.1–2; EBS prior scope check direct edition/OCR identifies two pieces as threefold and fourfold classes, not six recollections. No new line-by-line collation."
     },
     {
       "relation": [
@@ -14076,7 +14425,9 @@
         "sht-sutta22"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-11-open-uncertain-fragment-assignment",
+      "chapter_11_status": "chapter-11-open-uncertain-fragment-assignment",
+      "chapter_11_note": "EBS earlier ten named Daśottara witnesses in Dhammavicaya register. SHT IX2538 pp230–231 (official scans 246–247 directly inspected now) V.a–b fragmentary V.9(5c), R.a dṛṣṭvā and R.b manasā relate to sense-field formulas, not preserved six recollections; other entries different loci, 1682 VI.7(3)b–VI.9. 1646A assignment remains uncertain from five-hindrance fragment. Not extra independent Saṅgīti recension; no full print collation."
     },
     {
       "relation": [
@@ -14085,7 +14436,9 @@
         "t13"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "chapter-11-direct-connected-passages-reviewed",
+      "chapter_11_status": "chapter-11-direct-connected-passages-reviewed",
+      "chapter_11_note": "T13 T I236a27–29 direct Chinese distinct Daśottara arrangement: six recollections, 念同學者 fellow learners rather than literal Saṅgha term; giving 念與. Related list, not identical wording or discourse."
     },
     {
       "relation": [
@@ -14094,7 +14447,9 @@
         "dn34#1.4.5"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 1.10.12 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -14103,7 +14458,9 @@
         "pli-tv-kd6#28.1.1-#29.2.6"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.36- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -14112,7 +14469,9 @@
         "ea51.4"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.76 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -14121,7 +14480,9 @@
         "ma206"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.76 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -14130,7 +14491,9 @@
         "mn16"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.76 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -14139,7 +14502,9 @@
         "ea51.4"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.84 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -14148,7 +14513,9 @@
         "ma206"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.84 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -14157,7 +14524,9 @@
         "mn16"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.1.84 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -14166,7 +14535,9 @@
         "t1536.7#t0434a17-#t0435a03"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 2.2.120 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -14175,7 +14546,9 @@
         "mn77#23.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.1.142 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -14184,7 +14557,9 @@
         "mn137#25.1"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.1.168- is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [
@@ -14193,7 +14568,9 @@
         "dn34#2.2.1-#2.2.5"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review"
+      "audit_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_status": "out-of-scope-other-list-of-DN33",
+      "chapter_11_note": "DN33 3.2.82 is a list outside the six-recollection and six-unsurpassed loci (2.2.112–115); chapter-specific exclusion, not source consultation. Other chapter relevance retained where another seed matches."
     },
     {
       "relation": [

@@ -3,8 +3,8 @@
   "created": "2027-01-02",
   "status": "open",
   "series": "The Life of a Householder / En lekmans liv",
-  "checkpoint": "Twenty bilingual chapters previously published; bounded chapter 1–10 and 12 catalogue audits; residual Sanskrit and Tibetan variants explicitly open; continue chapter 11 and 13 onward.",
-  "method": "Chapter evidence citations are inventory seeds, not proof of direct consultation. Reuse earlier EBS scoped reviews only with identifiable editions and loci. Distinguish full, partial, resembling and mention relations; compare actual connected passages. Record inaccessible or unlocated material without treating it as reviewed. Include relevant contrary readings; document changes and remaining limits. Parallel inventory is not yet exhaustive.",
+  "checkpoint": "Twenty bilingual chapters previously published; bounded chapter 1–13 catalogue audits, explicit DN33 focal scope and residual Sanskrit, Tibetan and print apparatus gaps; continue chapter 14 onward.",
+  "method": "Chapter evidence citations are inventory seeds, not proof of direct consultation. Reuse earlier EBS scoped reviews only with identifiable editions and loci. Distinguish full, partial, resembling and mention relations; compare actual connected passages. Record inaccessible or unlocated material without treating it as reviewed. Include relevant contrary readings; document changes and remaining limits. Parallel inventory is not yet exhaustive. DN33 chapter 11 scope restricted to the six recollections and related unsurpassed list; non-focal records retained.",
   "prior_relation_register": "_maintainers/reviews/lay-teachings-parallel-inventory-2026-12-29.json",
   "counts": {
     "chapters": 20,
@@ -12,8 +12,9 @@
     "inherited_relations_subset": 253,
     "seeds_without_inherited_relation_in_subset": 95,
     "direct_archive_relations": 1643,
-    "bounded_direct_archive_candidates": 947,
-    "excluded_other_quotation_loci": 696
+    "bounded_direct_archive_candidates": 801,
+    "excluded_other_quotation_loci": 696,
+    "excluded_other_dn33_list_loci": 146
   },
   "chapters": [
     {
@@ -1552,7 +1553,10 @@
         "/householder/a-day-of-uposatha.html",
         "/study/anussati/index.html"
       ],
-      "final_audit": "pending"
+      "final_audit": "bounded-57-of-62-focal-catalogue-relations-dispositioned-5-open-149-nonfocal",
+      "final_audit_reference": "_householder/reviews/11-source-audit-20270102.json",
+      "latest_scope_note": "Bounded chapter audit: of 211 direct catalogue relation pairs triggered by the chapter seeds, 149 point to other lists in DN 33 rather than the six recollections and are separately recorded, not silently counted as reviewed. Of the 62 focal or whole-text candidate pairs, 57 have documented dispositions; five remain open, concerning the SF 149/SF 253 shared composite's separate print apparatus, SF 62 and uncertain fragment assignments in SHT Sutta 10 and 22. Prior edition-locus checks for the 15 and 10 SHT entries were reused; SHT IX 2538 printed pp. 230–231 was rechecked directly and preserves sense-field fragments, not the six-recollection list. Pāli and received Chinese readings are checksum-matched; the previously reviewed later carriers remain separate. No full manuscript collation or exhaustive survey is claimed. The Teacher's departure is an illustrative situation inspired by the Mahānāma accounts, not a historical assertion about these fictional characters or an invented canonical quotation.",
+      "scope_excluded_other_list_relations": 149
     },
     {
       "chapter": 12,
@@ -1748,7 +1752,9 @@
         "/texts/an5.176.html",
         "/texts/sn46.6.html"
       ],
-      "final_audit": "pending"
+      "final_audit": "bounded-11-of-11-focal-catalogue-relations-dispositioned-0-open-0-nonfocal",
+      "final_audit_reference": "_householder/reviews/13-source-audit-20270102.json",
+      "latest_scope_note": "Bounded chapter audit: all 11 direct catalogue relation pairs have documented dispositions, including the original Pāli and Chinese connected loci, shared verses and the later T 1536 analytical carrier. T 765.65:5–7 was read in the EBS-registered Chinese Bilara edition and checksum-verified. Earlier EBS studies of AN 5.176/SĀ 482, SN 46.6/SĀ 281, Viveka and the two powers were reused. The adjoining SĀ 660 and 664 concern five faculties and three powers respectively, not extensions of the two-power formula. No Sanskrit or Tibetan counterpart of the focal reflection passage is established by this bounded catalogue inventory; this is not proof of absence. Lay advice in AN 5.176/SĀ 482 is explicit; combining it with monastic and noble-disciple examples is an editorial application in fiction, not a historical reconstruction or an exclusive method claim."
     },
     {
       "chapter": 14,
