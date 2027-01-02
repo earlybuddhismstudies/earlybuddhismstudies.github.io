@@ -3,7 +3,7 @@
   "collection": "an5",
   "date": "2026-12-31",
   "status": "open",
-  "research_base": "9ab555ae36ae26a7812711d4bd0f39ab67f528c0",
+  "research_base": "3bcda341683a8115dd8d754ea2643fbddf9977c9",
   "source": {
     "primary_archive": "primary-corpus-v1-fbeb9dd2b41e8c5fa748",
     "bilara_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
@@ -29,9 +29,9 @@
       "mentions": 58
     },
     "relation_status": {
-      "reviewed_this_pass": 332,
+      "reviewed_this_pass": 333,
       "reviewed_reused": 17,
-      "open": 8,
+      "open": 7,
       "later_carrier_section_reviewed": 7,
       "mention_only": 29
     },
@@ -39,9 +39,9 @@
     "variant_ref_count": 431,
     "prior_citation_paths": 189,
     "context_status": {
-      "reviewed_this_pass": 236,
-      "reviewed_reused": 14,
-      "indexed_not_context_reviewed": 21
+      "reviewed_this_pass": 239,
+      "reviewed_reused": 20,
+      "indexed_not_context_reviewed": 12
     }
   },
   "families": [
@@ -842,6 +842,33 @@
       "label": "Person-dependent confidence and hearing Dhamma",
       "seeds": [
         "an5.250"
+      ]
+    },
+    {
+      "id": "AN5-F93",
+      "label": "Teacher qualifications and the five beyond-training aggregates",
+      "seeds": [
+        "an5.251",
+        "an5.252",
+        "an5.253"
+      ]
+    },
+    {
+      "id": "AN5-F94",
+      "label": "Five kinds of stinginess and capacity for attainments",
+      "seeds": [
+        "an5.254",
+        "an5.255",
+        "an5.256",
+        "an5.257-263"
+      ]
+    },
+    {
+      "id": "AN5-F95",
+      "label": "Four kinds of stinginess plus ingratitude",
+      "seeds": [
+        "an5.264",
+        "an5.265-271"
       ]
     }
   ],
@@ -4355,9 +4382,9 @@
       "nonheading_segments": 9,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.251_root-pli-ms.json",
       "source_sha256": "16bfaf61a8fcf44a920172d819c4f691682f9c03e6911d1b4734fb2a07614f9c",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_reused",
+      "family": "AN5-F93",
+      "review_source": "_maintainers/anguttara/an5-ordination-stinginess-and-gratitude-20270102.md",
       "source": "https://suttacentral.net/an5.251/pli/ms"
     },
     {
@@ -4369,9 +4396,9 @@
       "nonheading_segments": 5,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.252_root-pli-ms.json",
       "source_sha256": "c8c529762d20ef501cd6e5648d02abef4ed44b8f12d07ba51b2b4a546e29794d",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_reused",
+      "family": "AN5-F93",
+      "review_source": "_maintainers/anguttara/an5-ordination-stinginess-and-gratitude-20270102.md",
       "source": "https://suttacentral.net/an5.252/pli/ms"
     },
     {
@@ -4383,9 +4410,9 @@
       "nonheading_segments": 5,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.253_root-pli-ms.json",
       "source_sha256": "0eb109b86121bb7549edb0cc6f298224ae43302503c32934c0582f7991366f47",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_reused",
+      "family": "AN5-F93",
+      "review_source": "_maintainers/anguttara/an5-ordination-stinginess-and-gratitude-20270102.md",
       "source": "https://suttacentral.net/an5.253/pli/ms"
     },
     {
@@ -4397,9 +4424,9 @@
       "nonheading_segments": 6,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.254_root-pli-ms.json",
       "source_sha256": "9ce472500393d49114929e3c23c0df2d12d827e8ddc1b67c5e91730ca0900772",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_reused",
+      "family": "AN5-F94",
+      "review_source": "_maintainers/anguttara/an5-ordination-stinginess-and-gratitude-20270102.md",
       "source": "https://suttacentral.net/an5.254/pli/ms"
     },
     {
@@ -4411,9 +4438,9 @@
       "nonheading_segments": 6,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.255_root-pli-ms.json",
       "source_sha256": "39500a107f12eca3925c6a49e16738cdc395fca4a7925a163333e0db9ba7ba5e",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_reused",
+      "family": "AN5-F94",
+      "review_source": "_maintainers/anguttara/an5-ordination-stinginess-and-gratitude-20270102.md",
       "source": "https://suttacentral.net/an5.255/pli/ms"
     },
     {
@@ -4425,9 +4452,9 @@
       "nonheading_segments": 9,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.256_root-pli-ms.json",
       "source_sha256": "d60bcb3ea650c5b2a95dcb6151d61598ebb288514364c0ed1a5d4df44b372fd6",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_reused",
+      "family": "AN5-F94",
+      "review_source": "_maintainers/anguttara/an5-ordination-stinginess-and-gratitude-20270102.md",
       "source": "https://suttacentral.net/an5.256/pli/ms"
     },
     {
@@ -4439,9 +4466,9 @@
       "nonheading_segments": 9,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.257-263_root-pli-ms.json",
       "source_sha256": "7f3c2a5af99564a8d8caa95e25e348c2c33ad7443bb036eb89db431dd2743292",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F94",
+      "review_source": "_maintainers/anguttara/an5-ordination-stinginess-and-gratitude-20270102.md",
       "source": "https://suttacentral.net/an5.257-263/pli/ms"
     },
     {
@@ -4453,9 +4480,9 @@
       "nonheading_segments": 9,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.264_root-pli-ms.json",
       "source_sha256": "e25bb2c983229e7385d6d08d8ebdcf05a838ee7be0af1398c5052ac2873dd49a",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F95",
+      "review_source": "_maintainers/anguttara/an5-ordination-stinginess-and-gratitude-20270102.md",
       "source": "https://suttacentral.net/an5.264/pli/ms"
     },
     {
@@ -4467,9 +4494,9 @@
       "nonheading_segments": 10,
       "edition_path": "root/pli/ms/sutta/an/an5/an5.265-271_root-pli-ms.json",
       "source_sha256": "c19bcfcd6c258d6ef0cb15f6f208798bb2f71d0a5813febf8b7e63c89b07070d",
-      "context_status": "indexed_not_context_reviewed",
-      "family": null,
-      "review_source": null,
+      "context_status": "reviewed_this_pass",
+      "family": "AN5-F95",
+      "review_source": "_maintainers/anguttara/an5-ordination-stinginess-and-gratitude-20270102.md",
       "source": "https://suttacentral.net/an5.265-271/pli/ms"
     },
     {
@@ -13710,7 +13737,10 @@
           "an5.251-253"
         ]
       ],
-      "status": "open"
+      "status": "reviewed_this_pass",
+      "review_source": "_maintainers/anguttara/an5-ordination-stinginess-and-gratitude-20270102.md",
+      "note": "Exact positive shared five beyond-training aggregates in Kd1:36.3.1–3, negative counterpart 36.2 and beginning expanded list 36.4.1. Full targeted context beyond indexed endpoint 36.4–17 and Kd1:35.2, 37.1–14 distinguishes other qualifications, ten rains and instruction. Compound AN5.251–253 separately applies all three roles.",
+      "assessed_scope": "sectional_context_compared"
     },
     {
       "endpoints": [
@@ -29340,6 +29370,78 @@
       "status": "section_reviewed",
       "note": "Contextual counterevidence: respectful hearing and assessment/correction of teaching; not a direct parallel.",
       "method": "_maintainers/anguttara/an5-ethical-conduct-and-personal-confidence-20270102.md"
+    },
+    {
+      "seed": "an5.251",
+      "witness": "t1428-806b01-c09",
+      "source": "https://suttacentral.net/lzh-dg-kd1/lzh/taisho#t0806b01",
+      "status": "section_reviewed",
+      "note": "Five domains without explicit asekha, capacity to instruct and additional qualifications; all three roles by abbreviation. Pinned original reviewed.",
+      "method": "_maintainers/anguttara/an5-ordination-stinginess-and-gratitude-20270102.md"
+    },
+    {
+      "seed": "an5.251",
+      "witness": "t1421-114c21-29",
+      "source": "https://suttacentral.net/lzh-mi-kd1/lzh/taisho#t0114c21",
+      "status": "section_reviewed",
+      "note": "Explicit five of one beyond training, plain five and teaching others, plus practical lists and other roles. Pinned original reread.",
+      "method": "_maintainers/anguttara/an5-ordination-stinginess-and-gratitude-20270102.md"
+    },
+    {
+      "seed": "an5.251",
+      "witness": "t1435-149b15-22",
+      "source": "https://suttacentral.net/lzh-sarv-kd1/lzh/taisho#t0149b15",
+      "status": "section_reviewed",
+      "note": "Ten rains and five of one beyond training, instruct pupils in these, alongside practical qualifications. Pinned original reread.",
+      "method": "_maintainers/anguttara/an5-ordination-stinginess-and-gratitude-20270102.md"
+    },
+    {
+      "seed": "an5.251",
+      "witness": "t1444-1031b28-c10",
+      "source": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T23/T23n1444.xml#L1139-L1151",
+      "status": "section_reviewed",
+      "note": "Explicit lists of five trainee aggregates and five beyond-training aggregates; eligibility context and ten rains. Chinese original reread.",
+      "method": "_maintainers/anguttara/an5-ordination-stinginess-and-gratitude-20270102.md"
+    },
+    {
+      "seed": "an5.251",
+      "witness": "d1-ka-69a3-b1",
+      "source": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/001_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BD%96%E0%BC%8D_%E0%BD%80.txt#L1028-L1103",
+      "status": "section_reviewed",
+      "note": "Tibetan explicit paired trainee and beyond-training lists for all five roles including ordination, dependence and novice; ten rains. Same Mūlasarvāstivāda recension family, not independent traditions.",
+      "method": "_maintainers/anguttara/an5-ordination-stinginess-and-gratitude-20270102.md"
+    },
+    {
+      "seed": "an5.251",
+      "witness": "t1425-457c18-24-458a08-10",
+      "source": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T22/T22n1425.xml#L22188-L22210",
+      "status": "section_reviewed",
+      "note": "Mahāsāṃghika distinct ten practical qualifications, and ten rains plus understanding both rule collections permitted; no beyond-training list at these loci. Chinese original newly read.",
+      "method": "_maintainers/anguttara/an5-ordination-stinginess-and-gratitude-20270102.md"
+    },
+    {
+      "seed": "an5.257-263",
+      "witness": "an9.69",
+      "source": "https://suttacentral.net/an9.69",
+      "status": "section_reviewed",
+      "note": "Same stinginess list, states four satipaṭṭhānas for abandonment, no eight-attainment capacity sequence.",
+      "method": "_maintainers/anguttara/an5-ordination-stinginess-and-gratitude-20270102.md"
+    },
+    {
+      "seed": "an5.264",
+      "witness": "an4.213",
+      "source": "https://suttacentral.net/an4.213",
+      "status": "section_reviewed",
+      "note": "Ingratitude/recognition paired as fourth item beside three kinds of conduct; no jhāna formula.",
+      "method": "_maintainers/anguttara/an5-ordination-stinginess-and-gratitude-20270102.md"
+    },
+    {
+      "seed": "an5.264",
+      "witness": "an2.32",
+      "source": "https://suttacentral.net/an2.32",
+      "status": "section_reviewed",
+      "note": "Whole received passage in compound AN2.32–41 compares gratitude and ingratitude, not the four stinginess domains.",
+      "method": "_maintainers/anguttara/an5-ordination-stinginess-and-gratitude-20270102.md"
     }
   ],
   "prior_citation_leads": {
@@ -30699,7 +30801,8 @@
     "AN 5.211–220: seven newly contextualized plus three earlier complete Pāli reviews reread, ten roots and four variant strings checksum matched; seven previously open indexed groups adjudicated (five new comparisons and two prior comparisons reread), five legacy mirrors. DĀ2 and SF245 Wal4.6–17 read at exact loci, Sanskrit heading differs and editorial supplies retained. T1428 fasc59 exact sectional witnesses for 211, 213, 216, 217, 219; T5/T6 gate context and T7 Ambapālī ethical passage compared. Exact T5–7 Taishō line crosswalk and Tibetan corresponding locus remain open; independent manuscripts and wider multilingual discovery remain open. No full local QA claim.",
     "AN 5.221–230: ten roots and four variant checksum matches; two open indexed groups adjudicated, two legacy mirrors. EĀ33.7, 33.8 and 33.9 originals read (compound 404). T1428 1005c04–10, EĀ18.2 and Vinaya/Pāli contextual witnesses compared. Additional T1444 XXIII 1028c26–1029a02, T1451 XXIV 235c19–24 and Tibetan D6 tha 78b4–5, da 134b3–4 compared; two D6 loci explicitly qualify as some women. Exact D1-1 Tibetan corresponding locus, Chinese second D6 context, wider Sanskrit/Gāndhārī discovery and independent collation open; no exact counterpart of 228/229 established. Full local QA unavailable.",
     "AN 5.231–240: two new contextualizations, eight complete prior contexts reused and all ten roots and eight variant strings checksum matched. No direct/reverse or legacy indexed groups touch these seeds. Newly compared D7 pa 55b7–56a3, 240a1–3, T1428 fasc44 and Pāli Kd9; exact Chinese Taishō line crosswalk for T1428 and corresponding Sanskrit/Tibetan Campā narrative remain open. DĀ9 T I 51b23–24 exact list restores prior substantiated finding. SHT-sutta10 remains unlocated; no newly established direct Sanskrit or Gāndhārī counterpart. Wider lexical discovery and independent apparatus collation remain open; no full local QA claim.",
-    "AN 5.241–250: ten new contexts, ten pinned MS file and three variant-string SHA-256 matches; two open indexed groups adjudicated including compound AN5.241–244/EĀ²22 (three legacy mirrors). Separately identified SĀ 837 and T1428 fasc59 corpse simile, Tibetan D7 pa 91a6–b1 and 294a5–295a4. EĀ²23 fifth expression unresolved; T1428 precise line crosswalk, new Sanskrit/Gāndhārī counterpart discovery and full edition/manuscript collation remain open. No full local QA claim."
+    "AN 5.241–250: ten new contexts, ten pinned MS file and three variant-string SHA-256 matches; two open indexed groups adjudicated including compound AN5.241–244/EĀ²22 (three legacy mirrors). Separately identified SĀ 837 and T1428 fasc59 corpse simile, Tibetan D7 pa 91a6–b1 and 294a5–295a4. EĀ²23 fifth expression unresolved; T1428 precise line crosswalk, new Sanskrit/Gāndhārī counterpart discovery and full edition/manuscript collation remain open. No full local QA claim.",
+    "AN5.251–271: nine received units (six complete previous contexts reused, three new; two abbreviated ranges retained), nine root and three variant SHA-256 matches. One open sectional indexed group adjudicated, one legacy mirror. Exact Pāli Kd1:36.2–5 and wider 35–37, Chinese T1428/1421/1435/1444 and Tibetan D1 ka, newly read Mahāsāṃghika T1425 457c18–24; 458a08–10. Mūlasarvāstivāda trainee and non-trainee lists are explicit. Sanskrit Pravrajyāvastu pinned fragment transcription screened, no exact teacher qualification locus established; not full review or evidence of absence. DĀ9/T12/SF253 bounded earlier evidence reused; SHT-sutta10 remains unlocated. No direct independent non-Pāli counterpart for eight attainments stinginess/gratitude ranges established; wider multilingual discovery and independent apparatus collation open. No full local QA claim."
   ],
   "pilot_review": "_maintainers/anguttara/an5-pilot-20261230.md",
   "batch_reviews": [
@@ -30726,6 +30829,7 @@
     "_maintainers/anguttara/an5-ethical-conduct-patience-and-confidence-20270102.md",
     "_maintainers/anguttara/an5-travel-residence-and-household-relations-20270102.md",
     "_maintainers/anguttara/an5-resident-monks-compassion-and-discernment-20270102.md",
-    "_maintainers/anguttara/an5-ethical-conduct-and-personal-confidence-20270102.md"
+    "_maintainers/anguttara/an5-ethical-conduct-and-personal-confidence-20270102.md",
+    "_maintainers/anguttara/an5-ordination-stinginess-and-gratitude-20270102.md"
   ]
 }
