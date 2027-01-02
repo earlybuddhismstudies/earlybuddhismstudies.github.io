@@ -147,6 +147,49 @@ class Memory(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     events(json.dumps(dict(historical, **change)), {})
 
+    def test_exact_january2_checkpoint_compatibility(self):
+        path = Path(__file__).resolve().parents[1] / '_research-memory/events.jsonl'
+        expected = {
+            'mn140-adhitthana-reception-20270102',
+            'mn140-title-formula-reception-20270102',
+            'an361-ma13-ethical-agency-20270102',
+            'mn140-bendall-original-20270102',
+            'dn5-hoernle580-edition-20270102',
+            'dn5-sht3789-toch784-20270102',
+            'dn5-sht3789-uddana-propagation-20270102',
+            'jh-dn27-mn99-witness-families-20270102',
+            'sn321-light-dark-20270102',
+            'jh-dn22-mn56-derge-sf286-20270102',
+            'sn321-sangiti-countercheck-20270102',
+        }
+        historic = [r for line in path.read_text().splitlines()
+                    if (r := json.loads(line))['id'] in expected]
+        self.assertEqual({r['id'] for r in historic}, expected)
+        for row in historic:
+            with self.subTest(id=row['id']):
+                raw = json.dumps(row)
+                result = events(raw, row['blobs'])[0]
+                self.assertEqual(result['status'], 'open')
+                self.assertEqual(result['original_status'], row['status'])
+                self.assertEqual(result['note'], row['finding'])
+                self.assertTrue(result['limits'])
+                self.assertEqual(result['legacy_source_labels'], row['sources'])
+                self.assertEqual(result['legacy_page_labels'], row['pages'])
+                self.assertEqual(result['revision'], row['revision'])
+                self.assertEqual(result['blobs'], row['blobs'])
+                self.assertEqual(result['recheck'], [])
+                self.assertEqual(set(result['pages']),
+                                 {p for p in row['pages'] if p.split('#')[0].endswith('.html')})
+                self.assertEqual(json.dumps(row), raw)
+                first = next(iter(row['blobs']))
+                changed = dict(row['blobs'], **{first: 'c'*40})
+                self.assertEqual(events(raw, changed)[0]['recheck'], [first])
+                for modification in (dict(finding=row['finding']+' Altered.'),
+                                     dict(revision='a'*40), dict(id='unrelated-event'),
+                                     dict(blobs=changed), dict(unknown_field=True)):
+                    with self.assertRaises(ValueError):
+                        events(json.dumps(dict(row, **modification)), row['blobs'])
+
     def test_exact_mn122_scope_repair(self):
         path = Path(__file__).resolve().parents[1] / '_research-memory/events.jsonl'
         rows = [json.loads(line) for line in path.read_text().splitlines()]
