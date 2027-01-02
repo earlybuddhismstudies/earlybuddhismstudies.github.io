@@ -2,7 +2,7 @@
   "schema_version": 1,
   "study": "one-path-many-perspectives",
   "issue": 90,
-  "scope": "Incremental endpoint disposition audit for thirteen explicitly bounded families or related-target subfamilies; not all project families. Exact frozen keys, both directions, body and sectional relations included; duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation.",
+  "scope": "Incremental endpoint disposition audit for sixteen explicitly bounded families or related-target subfamilies; not all project families. Exact frozen keys, both directions, body and sectional relations included; duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation.",
   "parallel_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
   "primary_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
   "status_vocabulary": {
@@ -1559,20 +1559,223 @@
           "evidence": "IP-95; DN14 owner inventory and Jhāna dossier"
         }
       ]
+    },
+    {
+      "seeds": [
+        "sn46.2",
+        "sn46.6",
+        "sn46.51",
+        "sn46.52",
+        "sn46.53"
+      ],
+      "notes": "14 directed exact discourse relations as recorded by EBS SN46 owner register. Reuse complete original owner readings; recheck Pāli relevant sections. Later mention not independent early witness.",
+      "endpoints": [
+        {
+          "id": "sn46.2 / sn46.51",
+          "relationship": "seed / full",
+          "status": "reviewed",
+          "evidence": "IP-96; SN46 owner fourth pass",
+          "scope": "Received nourishment and non-nourishment; SN46.2 positive only"
+        },
+        {
+          "id": "sn46.6",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-96; SN46 owner",
+          "scope": "Nourishment chain"
+        },
+        {
+          "id": "sn46.52",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-96; SN46 owner",
+          "scope": "Ten and fourteen factors; varied pairs"
+        },
+        {
+          "id": "sn46.53",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-96; SN46 owner",
+          "scope": "Adaptive cultivation"
+        },
+        {
+          "id": "sa715",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-96; SN46 owner",
+          "scope": "T II 192a26–193a08, includes four establishments, four efforts and four dhyānas"
+        },
+        {
+          "id": "sa713",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-96; SN46 owner",
+          "scope": "T II 191a18–c15, differing pairings and account of other wanderers"
+        },
+        {
+          "id": "sa714",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-96; SN46 owner",
+          "scope": "T II 191c16–192a25, balancing factors"
+        },
+        {
+          "id": "sa281",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-96; SN46 owner",
+          "scope": "T II 77b01–78a22, ethical reflection and differing conclusion"
+        },
+        {
+          "id": "t1670b2.12",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "SN46 owner citation_only_not_early_parallel",
+          "scope": "Later citation, no independent early witness"
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "sn48.8",
+        "sn48.9",
+        "sn48.10",
+        "sn48.43",
+        "an5.14",
+        "an5.15",
+        "an5.14-15",
+        "an5.1",
+        "an5.2"
+      ],
+      "notes": "Exact frozen keys both directions, including range and confidence section aliases. Later comparative texts not independent early discourse witnesses; no additional relations for SN48.9 and 48.43 in this snapshot.",
+      "endpoints": [
+        {
+          "id": "sn48.8 / sn48.9 / sn48.10 / sn48.43",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-18, IP-41, IP-97",
+          "scope": "Fourfold lists, short forms, and river analogy; distinction of variants"
+        },
+        {
+          "id": "an5.14 / an5.15 / an5.14-15 / an5.1 / an5.2",
+          "relationship": "seed / full section / resembling",
+          "status": "reviewed",
+          "evidence": "IP-41, IP-97",
+          "scope": "Range alias and AN5.14#2.1 / AN5.2#2.1 confidence anchor only; trainee-power variant"
+        },
+        {
+          "id": "sa646",
+          "relationship": "full / resembling",
+          "status": "reviewed",
+          "evidence": "IP-18, IP-41",
+          "scope": "T II 182b16–22; faith as four unshakeable confidences"
+        },
+        {
+          "id": "sa675",
+          "relationship": "full (range) / resembling",
+          "status": "reviewed",
+          "evidence": "IP-41",
+          "scope": "T II 185c09–14; abbreviated powers"
+        },
+        {
+          "id": "sa655",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "evidence": "IP-41",
+          "scope": "T II 183b25–c03; wisdom leads"
+        },
+        {
+          "id": "sa658",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "evidence": "IP-41",
+          "scope": "T II 183c27–184a07; wisdom roof ridge"
+        },
+        {
+          "id": "sa677-678",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-41",
+          "scope": "T II 185c20–186a01; both Chinese originals, trainee powers"
+        },
+        {
+          "id": "ea32.1",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-41",
+          "scope": "T II 673c20–674a10; Chinese five faculties/fruits/vehicles, not identical trainee powers"
+        },
+        {
+          "id": "pe6#39.1-#43.1",
+          "relationship": "resembling",
+          "status": "excluded",
+          "evidence": "IP-97 frozen metadata",
+          "scope": "Petakopadesa comparison; no independent early discourse witness claimed, passage not read"
+        },
+        {
+          "id": "ps1.4",
+          "relationship": "resembling",
+          "status": "excluded",
+          "evidence": "IP-97 frozen metadata",
+          "scope": "Paṭisambhidāmagga comparison; no independent early discourse witness claimed, passage not read"
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "sn51.1",
+        "sn51.2",
+        "sn51.13",
+        "sn51.15",
+        "sn51.19",
+        "sn51.20",
+        "sn51.26"
+      ],
+      "notes": "Exact keys both directions; SN51.2/13/19/20/26 have no catalogue body relation; absence is not proof of no manuscript. Nettippakaraṇa mention separated.",
+      "endpoints": [
+        {
+          "id": "sn51.1 / sn51.2 / sn51.13 / sn51.15 / sn51.19 / sn51.20 / sn51.26",
+          "relationship": "seed",
+          "status": "reviewed",
+          "evidence": "IP-20, IP-39, IP-98",
+          "scope": "Received Pāli originals; separate chanda, effort tasks, samādhi, means, outcomes"
+        },
+        {
+          "id": "ea29.7",
+          "relationship": "resembling",
+          "status": "reviewed",
+          "evidence": "IP-40",
+          "scope": "T II 658a05–26; variant grouping and mental-state knowledge"
+        },
+        {
+          "id": "sa561",
+          "relationship": "full",
+          "status": "reviewed",
+          "evidence": "IP-20",
+          "scope": "Chanda and craving distinction; desire subsides, relinquishment"
+        },
+        {
+          "id": "ne37#355.1",
+          "relationship": "mentions",
+          "status": "excluded",
+          "evidence": "IP-98 frozen metadata",
+          "scope": "Nettippakaraṇa later mention, not independent early discourse witness; passage not read"
+        }
+      ]
     }
   ],
   "counts": {
-    "families": 13,
+    "families": 16,
     "endpoint_dispositions_including_seed_groups_aliases_and_exclusions": {
-      "reviewed": 81,
+      "reviewed": 100,
       "bounded": 84,
       "unavailable": 14,
-      "excluded": 26
+      "excluded": 30
     }
   },
   "next_scope": [
     "SHT690b exact Tripāṭhī pp75,96–97 and other accessible physical plates/edition apparatus (bounded group disposition is not full collation); Eimer critical Tibetan edition exact pp260–301 not yet obtained",
-    "remaining path-group and gradual-training families; reconcile project owner registers",
+    "Remaining path-group and gradual-training families (MN77/MĀ207 and sectional spokes; MN103; SN45.8; SN22.81/101; AN4.170; MN149) and owner register reconciliation.",
     "SF134 secondary training spokes (not breathing witness); wider manuscript/edition identity gaps"
   ]
 }
