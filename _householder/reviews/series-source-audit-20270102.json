@@ -580,18 +580,18 @@
     }
   ],
   "remaining_gates": [
-    "Consolidate chapter-specific additional witnesses and independent editions outside these rows.",
-    "Final editorial review of all chapters and bilingual consistency; dependent checks.",
-    "Static pure shared-renderer/locale/path checks passed after reconciliation (see static quality report). Actual CLI and repository quality gates, visual and live bilingual verification remain open."
+    "Consolidate chapter-specific additional witnesses and independent editions outside these rows; 25 flagged catalogue relation-pairs remain.",
+    "Continuous bilingual narrative read-through complete, historical/source limits remain chapter-specific; complete remaining source gates and dependent checks.",
+    "Actual householder-only CLI, 21 scoped Swedish packs, 847 same-origin link occurrences, 190 anchors and 21 image references validated. Runtime browser (Chromium binary absent), full repository quality checks and live current bilingual verification remain open."
   ],
   "static_quality": "_householder/reviews/series-static-quality-20270102.json",
   "publication_checkpoint": {
-    "tested_merge": "47b6a82bb077af7349f2b98c2bb429edc27a3d16",
+    "tested_merge": "5323b2928b88732bddc9e067f684cff1169ce9e6",
     "all_http200": 42,
     "exact": 22,
     "not_current": 20,
     "previous_all_exact": "370301e8c17e7408920ec40263d28a301e9dd21e",
     "report": "_householder/reviews/series-static-quality-20270102.json",
-    "limits": "Public check after PR419, before SHT60 reconciliation. HTTP200 alone does not establish current deployment."
+    "limits": "Direct public check following PR437, before narrative edits; HTTP200 alone does not establish current deployment."
   }
 }

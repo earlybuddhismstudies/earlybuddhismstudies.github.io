@@ -3,7 +3,7 @@
   "created": "2027-01-02",
   "status": "open",
   "series": "The Life of a Householder / En lekmans liv",
-  "checkpoint": "Twenty chapter scopes classified; 25 restricted catalogue rows still flagged. Static shared-renderer and localization reconciliation completed for all 22 outputs and 21 Swedish locale files; source propagation gaps in chapters 4 and 6 repaired. Final narrative/editorial and live checks pending. Up4.096 focal Peking print check completed (two already bounded relations; no count change). SHT60 printed-locus handoff recorded; I769 independent edition access remains separate. Q747 Peking print focal check of D31 comparison recorded; catalogue count unchanged. Q1003 printed focal check of D337, SĀ379 original Chinese reread, and D31/Q747 relation-note reconciliation recorded; catalogue count unchanged. Q1030 ga Sudatta narrative focal print comparison recorded; count unchanged.",
+  "checkpoint": "Twenty chapter scopes classified; 25 restricted catalogue rows still flagged. Static shared-renderer and localization reconciliation completed for all 22 outputs and 21 Swedish locale files; source propagation gaps in chapters 4 and 6 repaired. Final narrative/editorial and live checks pending. Up4.096 focal Peking print check completed (two already bounded relations; no count change). SHT60 printed-locus handoff recorded; I769 independent edition access remains separate. Q747 Peking print focal check of D31 comparison recorded; catalogue count unchanged. Q1003 printed focal check of D337, SĀ379 original Chinese reread, and D31/Q747 relation-note reconciliation recorded; catalogue count unchanged. Q1030 ga Sudatta narrative focal print comparison recorded; count unchanged. Both narrative editions (all 20 chapters) read through; actual householder-only CLI passes after chapter 5 source reconciliation; complete main locale and same-origin links checked, 20 distinct artworks visually inspected. Browser runtime attempted but Chromium binary unavailable.",
   "method": "Chapter evidence citations are inventory seeds, not proof of direct consultation. Reuse earlier EBS scoped reviews only with identifiable editions and loci. Distinguish full, partial, resembling and mention relations; compare actual connected passages. Record inaccessible or unlocated material without treating it as reviewed. Include relevant contrary readings; document changes and remaining limits. Parallel inventory is not yet exhaustive. DN33 chapter 11 scope restricted to the six recollections and related unsurpassed list; non-focal records retained. MN60 chapter 15 scope excludes anchored non-focal §§35–39 relations only globally when no other chapter seed applies; all retained. Kd16 chapter 18 scope is Sudatta's first encounter; 12 other loci remain listed but excluded from global bounded candidates where no other chapter seed applies.",
   "prior_relation_register": "_maintainers/reviews/lay-teachings-parallel-inventory-2026-12-29.json",
   "counts": {
@@ -5368,8 +5368,8 @@
   "remaining_gates": [
     "Consolidate all existing chapter-specific open original/edition and uncertain assignments; inspect available sources, record exact unavailability and attempts, avoid conflating witnesses and relation-pairs.",
     "Audit independently identified relevant parallels beyond direct pinned catalogue edges; inspect seeds without archive relation and previously documented sources, using EBS resources first.",
-    "Final historical and doctrinal narrative continuity and source-vs-fiction checks; bilingual terminology, image standards and consistency.",
-    "Run builder, repository quality and dependent-page checks; verify current English and Swedish public bytes/versions for all 42 files."
+    "Complete source-panel and remaining parallel/edition assessment, then final review of any later narrative changes. Bilingual continuous narrative read-through and static art/terminology pass recorded; actual responsive and night-mode rendering remain unverified.",
+    "Householder-only CLI now passes. Full repository quality/dependent checks, browser runtime and current public bytes for all 42 files remain open."
   ],
   "candidate_register": "_householder/PARALLEL-CANDIDATES-20270102.json",
   "seeds_without_direct_archive_relation": [
@@ -5397,12 +5397,18 @@
   "localization": {
     "status": "complete-static-main-text-and-attributes-checked",
     "files": 21,
-    "main_text_keys": 2473,
-    "live_verification": "42 HTTP200 and 40 exact against main 59eee952 before MN64 update; chapter16 English and Swedish PR389 bytes not yet deployed. Earlier main 370301e all 42 exact.",
-    "note": "All 21 rendered English pages (including index) and all 21 Swedish locale JSON files returned HTTP 200 and matched the local verified snapshot byte for byte; this verification predates further chapter audit changes. The English source remains provisional and matching bytes do not establish scholarly peer review. At 65ec6219148f7bdaba46b1de2054a4794a42acca all 21 locales checked and corrected against the reconciled pure-generated pages (2472 scoped unique text keys, 84 scoped attributes), not a live check. Direct HTTPS recheck following PR372 recorded in series-static-quality-20270102.json. 15/42 matched current expected hashes, 27 did not. No live current revision claim. Subsequent chapter 11 print-source paragraph has matching Swedish key; static prior count +1. Recent public verification is against PR372, not the subsequent chapter 11 change.",
+    "main_text_keys": 2483,
+    "live_verification": "42 HTTP200, 22 exact, 20 older against PR437 5323b2928b88732bddc9e067f684cff1169ce9e6; no current-public claim.",
+    "note": "All 21 rendered English pages (including index) and all 21 Swedish locale JSON files returned HTTP 200 and matched the local verified snapshot byte for byte; this verification predates further chapter audit changes. The English source remains provisional and matching bytes do not establish scholarly peer review. At 65ec6219148f7bdaba46b1de2054a4794a42acca all 21 locales checked and corrected against the reconciled pure-generated pages (2472 scoped unique text keys, 84 scoped attributes), not a live check. Direct HTTPS recheck following PR372 recorded in series-static-quality-20270102.json. 15/42 matched current expected hashes, 27 did not. No live current revision claim. Subsequent chapter 11 print-source paragraph has matching Swedish key; static prior count +1. Recent public verification is against PR372, not the subsequent chapter 11 change. Latest full static coverage 2483/84 and zero missing after narrative edits and chapter 5 source reconciliation; browser binary absent.",
     "main_attribute_keys": 84
   },
   "series_supplement": "_householder/reviews/series-source-audit-20270102.json",
   "series_additional_witness_register": "_householder/reviews/series-additional-witnesses-20270102.json",
-  "static_quality": "_householder/reviews/series-static-quality-20270102.json"
+  "static_quality": "_householder/reviews/series-static-quality-20270102.json",
+  "editorial_readthrough": {
+    "status": "completed-narrative-20-chapters-both-languages-static-and-cli",
+    "detail": "_householder/reviews/series-static-quality-20270102.json",
+    "source_status": "provisional; 25 flagged catalogue relations and additional witness gaps",
+    "visual": "20 artwork files inspected; actual browser launch failed, runtime not verified"
+  }
 }
