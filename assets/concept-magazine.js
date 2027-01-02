@@ -235,8 +235,10 @@ function alignResearchDocumentation(article) {
   // The two split articles already have this structure in their generated HTML.
   if (document.querySelector('meta[name="ebs-derived-concept-view"]') ||
       (/^\/study\/(?:anapanasati|uposatha)\//.test(location.pathname) && new URLSearchParams(location.search).get('view')==='research')) return;
-  const docs = [...article.querySelectorAll(':scope > section[id]')].find(section =>
-    ['reader-research','reader-further-study','reader-documentation','ss-explore','explore-research'].includes(section.id));
+  const sections=[...article.querySelectorAll(':scope > section[id]')];
+  const docs = sections.find(section =>
+    /^(Research documentation|Forskningsdokumentation)$/.test(section.querySelector(':scope > h2')?.textContent.trim() || '')) ||
+    sections.findLast(section => ['reader-research','reader-further-study','reader-documentation','ss-explore','explore-research'].includes(section.id));
   const rail = document.querySelector('.wrap .evidence-rail');
   if (!docs || !rail || docs.dataset.ebsResearchDocumentation) return;
   const make = (tag, cls, text) => {
@@ -264,6 +266,18 @@ function alignResearchDocumentation(article) {
   // Missing source sections are not silently represented as complete registers.
   // Leave the previous documentation intact if this is a non-conforming study.
   if (rows.some(row => !row.href)) return;
+  // Some older reader layouts append linked research extensions at runtime.
+  // Place practice-related extensions before the technical chapters and make
+  // the documentation the final reader section, without regenerating content.
+  const terminology=sections.find(section => ['lexical-analysis','article-meaning','reader-meaning'].includes(section.id) ||
+    section.querySelector(':scope > h2')?.textContent.trim()==='Meaning and terminology');
+  if (terminology) for (const section of sections) {
+    if (['attention-nourishment','nourishment-satipatthana','four-contemplations-functions'].includes(section.id) &&
+        (terminology.compareDocumentPosition(section) & Node.DOCUMENT_POSITION_FOLLOWING))
+      terminology.before(section);
+  }
+  const last=[...article.querySelectorAll(':scope > section[id]')].at(-1);
+  if(last!==docs) last.after(docs);
   const oldNodes=[...docs.childNodes].filter(node=>node!==heading);
   const originalArchive=document.getElementById('original-study');
   const controls=[...rail.querySelectorAll(':scope > .evidence-header, :scope > .rail-desktop, :scope > .rail-mobile')];
