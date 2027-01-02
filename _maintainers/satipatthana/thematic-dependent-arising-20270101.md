@@ -212,3 +212,7 @@ IP-151 directly reads five previously unavailable BLSF I page entries; Or.15003/
 
 ### #90 cross-study checkpoint 54 — SHT printed readings
 IP-152: SHT I 588/592 (pp261,263) bounded printed Mahāsudarśana evidence associates mortality/abandonment of attachment with goodwill and equanimity; not explicit jhāna or complete fourfold list. SHT790 distinguishes Vṛji non-decline from awakening groups; SHT789 tentative attribution and restorations prevent inference of three-round truths. No graph identity, new doctrinal grade or fixed sequence. Nine formerly unavailable entries reopened, two newly identified correction-volume constituents bounded. No explicit four-field/twelve-link equation. Missing portions unknown.
+
+
+### #90 cross-study checkpoint 55 — further Sanskrit fragments
+IP-153: SHT I427 is monastic non-decline, not bojjhaṅga; SHT431 overlaps embedded Mahāsudarśana mortality/attachment/pervasion with SHT588/592 but exact repeated locus and missing name unknown; SHT585 eight earthquake causes, not eightfold path. SHT425 giving/heaven and SHT513 crossing context, no complete path list. No doctrinal grade or new graph identity. No new four-field/twelve-link equation. SHT582 catalogue lead (SĀ369–371) awaits EBS mapping and original Sanskrit reading; not an independent proof.
