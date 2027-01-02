@@ -64,3 +64,10 @@ Direct reading of published Sanskrit transcriptions and apparatus, not manuscrip
 - [SHT IX2162, p119 scan135](https://content.staatsbibliothek-berlin.de/dc/187963595X-0135/full/full/0/default.jpg): Daśabalasūtra I powers 1–2: Vz thamaṃ tathāgata, R partial turning in assembly; no content of second power recoverable independently from n3 completion.
 
 SF244/262: reuse EBS ten-powers GRETIL composite study, not independent printed-edition collation. SF142, SF60, SF91, SF96 bibliographic locators only. Other unnumbered fragments remain open. See `_householder/reviews/02-source-audit-20270102.json`.
+
+
+## SF91: direct inspection of the original 1911 print (2027-01-02)
+
+Direct visual reading of La Vallée Poussin 1911, printed pp1063–1064 (Wikimedia/HathiTrust scan images 1152–1153). Ch.VII 001 D, paper folio; opening already broken. P1063 end power1 possibility, power2 kamma past/future/present with conditions and result. P1064 power3 dhyāna/vimokṣa/samādhi/samāpatti with saṃkleśa/vyavadāna/vyavasthāna/viśuddhi, 4 faculties, 5 dispositions, 6 elements, 7 begins sarvatragāminīṃ pratipadam, ends prajānā[ti. Distinct from MN12 §§10–16 order (1,2,7,6,5,4,3 when mapped to Pāli order) and T757 T XVII592c02–593a14. Neither a full powers list, destination enumeration, nor meditation instruction. Editor uses abbreviation pūrvavat and yāvad; damaged text/restoration not new evidence. Adjacent plate captions other manuscripts, not Ch.VII001D. SF96 other leaf same codex, still open. See _householder/reviews/sf91-poussin-1911-print-20270102.json.
+
+The full original source page scans, original Pāli and Chinese blob hashes and separate extent of plate evidence are recorded in `_householder/reviews/sf91-poussin-1911-print-20270102.json`. [Journal volume scan](https://commons.wikimedia.org/wiki/File:Journal_of_the_Royal_Asiatic_Society_of_Great_Britain_and_Ireland_1911.djvu). This supersedes SF91 locator-only status, not SF96 or other independent edition obligations.

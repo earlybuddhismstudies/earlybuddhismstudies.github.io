@@ -21,3 +21,10 @@ The current EBS MN12 owner packet `_page_requests/mn12/research-review.md` (blob
 ## Disposition
 
 No frozen route promotion solely from a bibliographic identity or a new adjacent ritual text. New supplemental source genre/provenance findings should qualify Jhāna and MN12, and the samādhi/Recognizing the True Dhamma source reasoning; no doctrinal evidence-grade promotion. Frozen route total remains 1219, 755 review-record, 384 related-or-bounded, 46 locator-only, 34 mixed (80 gap-bearing). No claim of completion or current deployed website based on a repository write.
+
+
+## SF91: direct inspection of the original 1911 print (2027-01-02)
+
+Direct visual reading of La Vallée Poussin 1911, printed pp1063–1064 (Wikimedia/HathiTrust scan images 1152–1153). Ch.VII 001 D, paper folio; opening already broken. P1063 end power1 possibility, power2 kamma past/future/present with conditions and result. P1064 power3 dhyāna/vimokṣa/samādhi/samāpatti with saṃkleśa/vyavadāna/vyavasthāna/viśuddhi, 4 faculties, 5 dispositions, 6 elements, 7 begins sarvatragāminīṃ pratipadam, ends prajānā[ti. Distinct from MN12 §§10–16 order (1,2,7,6,5,4,3 when mapped to Pāli order) and T757 T XVII592c02–593a14. Neither a full powers list, destination enumeration, nor meditation instruction. Editor uses abbreviation pūrvavat and yāvad; damaged text/restoration not new evidence. Adjacent plate captions other manuscripts, not Ch.VII001D. SF96 other leaf same codex, still open. See _householder/reviews/sf91-poussin-1911-print-20270102.json.
+
+The full original source page scans, original Pāli and Chinese blob hashes and separate extent of plate evidence are recorded in `_householder/reviews/sf91-poussin-1911-print-20270102.json`. [Journal volume scan](https://commons.wikimedia.org/wiki/File:Journal_of_the_Royal_Asiatic_Society_of_Great_Britain_and_Ireland_1911.djvu). This supersedes SF91 locator-only status, not SF96 or other independent edition obligations.
