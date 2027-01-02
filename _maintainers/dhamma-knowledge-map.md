@@ -176,3 +176,8 @@ The roadmap proposed an interactive network of concepts, definitions, textual ev
 ### Integrated path cross-reference — Tibetan Vinaya and organization of discourses (2027-01-02)
 
 - See [One Path, Many Perspectives round 12](integrated-path/thematic-one-path-many-perspectives-20270102.md#round-12--tibetan-vinaya-refuge-and-collection-organization-2027-01-02): D6 da246b–247b/T1451 387b seven groups already taught openly and four establishments as refuge, DN16 lacks illness-episode list, SF245 partly preserved refuge and wholly supplied illness list. Da251a–b/T1451 388c seven groups taught with conditional impermanence, release, welfare and transmission. D6 da314a3–6/T1451 407b19–27 council narrative groups discourses by aggregates, sense areas, dependent arising/truths and all seven groups under path category; taxonomy, not identical practices or proof of historical council. Route to Satipaṭṭhāna, Paṭiccasamuppāda, Khandha, Āyatana, DN16, Recognizing True Dhamma and Vinaya/collection history. No automatic graph-edge change.
+
+
+### Map round 9 — Four efforts, bases of accomplishment, faculties and powers (2027-01-02)
+
+- 396 nodes, 1042 edges, 342 sources, 969 routes; expanded the four previously only named group nodes. The four tasks are common to AN 4.13, SN 45.8 and SN 51.13; SN 48.43 explicitly identifies the corresponding faculties and powers in a scoped exposition. SĀ 879, 561, 646/675 preserve differences. SF 253 corresponding passages remain substantially supplied; no full-list route. See [bounded review and ongoing queue](reviews/path-groups-map-review-2027-01-02.md). Not final; actual publication and remaining witness review must be verified.

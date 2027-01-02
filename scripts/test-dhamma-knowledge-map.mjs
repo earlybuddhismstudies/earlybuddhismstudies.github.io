@@ -292,3 +292,19 @@ for(const s of ['sn22101-asava','sa263-asava','t1448-asava']) assert.ok(!index.r
 assert.ok(index.routeEdges.get('sa263-asava-erosion').has('cultivation-groups-tendencies'));
 assert.ok(!index.routeEdges.get('sn22101-asava-erosion').has('cultivation-groups-tendencies'));
 assert.equal(index.edges.get('influx-prevention-not-final-ending').type,'distinction');
+
+// Path groups: common practices, variant labels, explicit equivalence only in context.
+assert.equal(index.routeEdges.get('an413-four-effort-tasks').size,4);
+assert.ok(index.routeEdges.get('sa879-labelled-efforts').has('sa879-abandonment-all-tasks'));
+assert.ok(!index.routeEdges.get('sa879-labelled-efforts').has('striving-correspond-abandonment-striving'));
+assert.ok(index.routeEdges.get('sn5113-bases-striving').has('striving-four-tasks'));
+assert.ok(index.routeEdges.get('sa561-goal-striving').has('iddhipada-aspiration-craving'));
+assert.ok(!index.routeEdges.get('sn5115-goal-striving').has('iddhipada-aspiration-craving'));
+assert.ok(index.routeEdges.get('sn5120-outcomes').has('bases-influx-ending'));
+assert.ok(index.routeEdges.get('sn5120-outcomes').has('bases-supernormal-iddhi'));
+assert.ok(index.routeEdges.get('sn4843-faculties-powers').has('faculty-power-same-five'));
+assert.equal(index.routeEdges.get('sn4843-faculties-powers').size,17);
+assert.ok(index.routes.get('sa646-faculties-fields').nodes.includes('unshakable-confidence-four'));
+assert.ok(!index.routes.get('sn488-faculties-fields').nodes.includes('unshakable-confidence-four'));
+assert.ok(!index.routes.get('sa675-powers-fields').nodes.includes('entry-factors-four'));
+assert.ok(!index.routes.has('sf253-path-groups-full'));
