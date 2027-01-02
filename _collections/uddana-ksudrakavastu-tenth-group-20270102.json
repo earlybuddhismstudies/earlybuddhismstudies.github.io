@@ -1,0 +1,389 @@
+{
+  "date": "2027-01-02",
+  "status": "Complete bounded tenth Kṣudrakavastu child-group reading in Derge and Yijing's Chinese, with first-door ten-cue alignment and six-lineage targeted substantive comparison. Open for Peking, manuscript and other witness collation; no new formal count.",
+  "prior": "uddana-ksudrakavastu-ninth-group-20270102.json",
+  "scope": {
+    "D": "D 6 tha 61b3–65b2, source lines 962–1025 inclusive (64 source lines including folio/boundary labels; begins and ends inside lines), physical bam po six begins 63a2, first door ends 65b2 followed by condensed second-door cue.",
+    "C": "T1451 T XXIV 229b17–230b23, juan 6 source lines 55–148 (94 including marker and closing note); second-door main cue begins 230b24.",
+    "first_door": "All ten local groups directly read over previous rounds and this round; compare introductory parent summary D 1b3 and C 207a15–17 with all ten received child boundaries. Parent cue lexical identifications are local, not an original prototype reconstruction.",
+    "method": "EBS opening and previous local registers consulted, pinned primary e-text windows retrieved or re-used from prior retrieved source files. No external web search necessary for these bounded comparisons."
+  },
+  "sources": [
+    {
+      "edition": "Derge Toh 6 Kṣudrakavastu",
+      "revision": "ac7a080e3910255247c6846a684bcab21698449e",
+      "path": "derge-kangyur-tags/010-tagged.txt",
+      "git_blob": "76dcdb302a5e205daa6f6958e4b67d0031710d33",
+      "url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/010-tagged.txt",
+      "ranges": [
+        "61b3–65b2 lines 962–1025; second-door cue 65b2–3"
+      ]
+    },
+    {
+      "edition": "Derge Toh 6 opening",
+      "revision": "ac7a080e3910255247c6846a684bcab21698449e",
+      "path": "derge-kangyur-tags/010-tagged.txt",
+      "git_blob": "76dcdb302a5e205daa6f6958e4b67d0031710d33",
+      "url": "https://github.com/tadhondup/derge-kangyur/blob/ac7a080e3910255247c6846a684bcab21698449e/derge-kangyur-tags/010-tagged.txt",
+      "ranges": [
+        "1b1–5, source lines 3–7, especially condensed mnemonic 1b3"
+      ]
+    },
+    {
+      "edition": "Mūlasarvāstivāda T1451 juan 6",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T24/T24n1451/006.txt",
+      "git_blob": "67aa047073e1f0803582a861559ba9097e25999c",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T24/T24n1451/006.txt",
+      "ranges": [
+        "229b17–230b23; next summary 230b24–26"
+      ]
+    },
+    {
+      "edition": "Mūlasarvāstivāda T1451 juan 1",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T24/T24n1451/001.txt",
+      "git_blob": "03e951dc4a66947fdebe594817342aae596ca2d1",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T24/T24n1451/001.txt",
+      "ranges": [
+        "207a7–20, introduction, main, first door and first child headings"
+      ]
+    },
+    {
+      "edition": "Pāli Kd15",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/vinaya/pli-tv-kd/pli-tv-kd15_root-pli-ms.json",
+      "git_blob": "bced814870ab8a0a29f7badc440dd11b0f7808e4",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/vinaya/pli-tv-kd/pli-tv-kd15_root-pli-ms.json",
+      "ranges": [
+        "24.1–24.3 complete (staff, sling and combined permissions); 29.5; 30.1; 34.1–2; summary 37.1.125–126,154–156,161–164"
+      ]
+    },
+    {
+      "edition": "Sarvāstivāda T1435 juan 38",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T23/T23n1435/038.txt",
+      "git_blob": "0e84f7028786cc609ec86c01ab05cd105e5a5256",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T23/T23n1435/038.txt",
+      "ranges": [
+        "275a12–275c7 entire bounded folded robe, burden, staff/sling and garlic cluster"
+      ]
+    },
+    {
+      "edition": "Dharmaguptaka T1428 juan 52",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T22/T22n1428/052.txt",
+      "git_blob": "c8e90a2fc6d935002e4278a7528e07b3138adb5e",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T22/T22n1428/052.txt",
+      "ranges": [
+        "955c22–956a8 staff; 956b14–956c1 garlic and loads"
+      ]
+    },
+    {
+      "edition": "Mahīśāsaka T1421 juan 26",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T22/T22n1421/026.txt",
+      "git_blob": "2caaf5de7d6540c8b5e410a8fe71590b28191900",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T22/T22n1421/026.txt",
+      "ranges": [
+        "175b2–26 staff/net; 176a11–26 garlic"
+      ]
+    },
+    {
+      "edition": "Mahāsāṃghika T1425 juan 31",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T22/T22n1425/031.txt",
+      "git_blob": "203739bfbaee14776859aaa4f388f96df289e99b",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T22/T22n1425/031.txt",
+      "ranges": [
+        "483a3–483b4 staff/net and seventh-varga closing; 483b5–483c9 entire garlic-case unit"
+      ]
+    },
+    {
+      "edition": "Mahāsāṃghika T1425 juan 32",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T22/T22n1425/032.txt",
+      "git_blob": "b6153304a959020d2987f92019977bfd3dba1a97",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T22/T22n1425/032.txt",
+      "ranges": [
+        "485c18–20 eighth-varga closing; 487a25–28 separate meat/garlic material"
+      ]
+    },
+    {
+      "edition": "Sanskrit Lokottaravāda summary pn7",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "path": "html_text/san/vinaya/san-lo-bu-pn/san-lo-bu-pn7.html",
+      "git_blob": "3c03ffffd25dbb53eee8e11565d78d54f5b164af",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/vinaya/san-lo-bu-pn/san-lo-bu-pn7.html",
+      "ranges": [
+        "SC 1 complete seventh-varga list and ending"
+      ],
+      "access": "Roth edition digitized and structured by DSBC/SuttaCentral, summary not Sanskrit prose or manuscript collation."
+    },
+    {
+      "edition": "Sanskrit Lokottaravāda summary pn8",
+      "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+      "path": "html_text/san/vinaya/san-lo-bu-pn/san-lo-bu-pn8.html",
+      "git_blob": "0fe1160bba843743dc0240f045f4f9623beefcf5",
+      "url": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/vinaya/san-lo-bu-pn/san-lo-bu-pn8.html",
+      "ranges": [
+        "SC 1 complete eighth-varga list and ending"
+      ],
+      "access": "Same electronic edition and limits."
+    },
+    {
+      "edition": "Pāli Bhikkhunī Pācittiya 1",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/vinaya/pli-tv-bi-vb/pli-tv-bi-vb-pc/pli-tv-bi-vb-pc1_root-pli-ms.json",
+      "git_blob": "88f05c299f4cc85ea20e3c8d69d9df2616c3d200",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/vinaya/pli-tv-bi-vb/pli-tv-bi-vb-pc/pli-tv-bi-vb-pc1_root-pli-ms.json",
+      "ranges": [
+        "1.1–2.3.13 entire received rule, story, definitions, applications and exemptions"
+      ]
+    },
+    {
+      "edition": "Pāli SN55.5",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/sn/sn55/sn55.5_root-pli-ms.json",
+      "git_blob": "7ce48fee3a1e6543ad55ac4f681da2ec4b1dfe59",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn55/sn55.5_root-pli-ms.json",
+      "ranges": [
+        "1–3 complete"
+      ]
+    },
+    {
+      "edition": "Chinese SĀ843",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T02/T02n0099/030.txt",
+      "git_blob": "d3502419f639b81a8eba55dd884c0a8a0fd15180",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T02/T02n0099/030.txt",
+      "ranges": [
+        "215b15–215c1 entire received discourse; adjacent SĀ844 215c2–23 context"
+      ]
+    },
+    {
+      "edition": "Pāli AN5.151",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/an/an5/an5.151_root-pli-ms.json",
+      "git_blob": "cc11b206abba5d1ea35bef0d20bd43d8efe8c110",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/an/an5/an5.151_root-pli-ms.json",
+      "ranges": [
+        "1–2 complete"
+      ]
+    },
+    {
+      "edition": "Pāli MN44",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/mn/mn44_root-pli-ms.json",
+      "git_blob": "dea57b5a0b0c7ec84037b692046bbfa12b22e480",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/mn/mn44_root-pli-ms.json",
+      "ranges": [
+        "7–8 identity view and its absence"
+      ]
+    },
+    {
+      "edition": "Chinese MĀ210",
+      "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "path": "T/T01/T01n0026/058.txt",
+      "git_blob": "6e42867c96f56fc8e3fe6aa3fbdfaaa37622c88b",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T01/T01n0026/058.txt",
+      "ranges": [
+        "788a14–788b10 opening and self-view dialogue"
+      ]
+    },
+    {
+      "edition": "Pāli SN22.47",
+      "revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
+      "path": "root/pli/ms/sutta/sn/sn22/sn22.47_root-pli-ms.json",
+      "git_blob": "14039d916ac77ca19a3e6217b77da8e329deb00a",
+      "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/sn/sn22/sn22.47_root-pli-ms.json",
+      "ranges": [
+        "1–3 complete"
+      ]
+    }
+  ],
+  "local_comparison": [
+    {
+      "topic": "Lower garment while climbing",
+      "D": "61b3–62a1: gos mdud pa (tying/folding garment cue); worker sees exposure on ladder; rule permitting adjusted garment during building, then restricted to ladder after wrestling comparison.",
+      "C": "229b17–29: 結下裙不高; same ladder incident and clarification; parenthetical definition of tied lower garment at 229b29 explicitly explanatory, not additional narrated rule.",
+      "assessment": "Both contextual allowance, no general advice about modern climbing safety."
+    },
+    {
+      "topic": "Carrying loads",
+      "D": "62a1–4: lus cue and carriage by body; six monks answer criticism with duties for teacher, community meal and sick; nonetheless prohibited with minor offense.",
+      "C": "229c1–7: 不持於重擔, same three duties and prohibition/越法罪.",
+      "assessment": "Chinese cue more explicit qualification heavy; precise modes and contexts are not harmonized."
+    },
+    {
+      "topic": "Staff and net sling",
+      "D": "62a4–64a1: khar ba dra ba 'chang ba; falls on Gṛdhrakūṭa, ornamented staffs criticized, frailty/illness; threefold request and full motion/announcement with silence/objection in 62b2–63a2. Physical sixth bam po begins within local group at 63a2. Separate net for vessels, colored net criticized, one-color instruction, full second procedure 63a3–63b7; joint permission allowed 64a1.",
+      "C": "229c8–230a5: 若病許杖絡; older monk falls; decorated staffs criticized, old and sick allowed; feigned old age/illness expressly named, full three requests and motion but announcement referred to by parenthesis 229c27. Sling for vessels; five-colored thread criticised, permission procedure abridged to staff account; joint permission.",
+      "assessment": "D full parallel procedures where C abbreviates; C expressly describes pretence, D those in categories adopting equipment. Community act and bodily needs both salient; no advice to delay actual needed mobility aids."
+    },
+    {
+      "topic": "Garlic prohibition and interrupted listening",
+      "D": "64a1–64b6: sgog skya bkag pa; monk turns away repeatedly during teaching out of concern for odor, Buddha asks Ānanda; counterfactual stream-entry through destroying twenty-peaked mountain of identity view with vajra of knowledge. Also restricts kun dong and ki'u (related alliums; identifications provisional). Śāriputra's fourth dhyāna vision cannot see future attainment; verse speaks of supreme opportunity lost and possibility of never seeing truths here; Buddha sets limit of disciple cognition and predicts future arahantship under thams cad zil gyis gnon pa (received title not normalized).",
+      "C": "230a6–230b3: garlic and kin onion/chive; same dialogue and explicit twenty 身見, stream-entry, fourth dhyāna and failed prediction. Verse emphasizes momentary distraction/non-concentration and future failure to see truths. Buddha corrects Śāriputra's extension into Buddha-domain and predicts future arahant under 一切尊; no exact title equivalence asserted.",
+      "assessment": "Texts tie story to interruption of listening; stronger doctrinal/narrative framing than some other recensions. No universal causal claim that eating garlic prevents awakening or that fourth dhyāna confers omniscience. Actual truth terminology is plural/見諦, not explicit four-truth macrostructure at this locus."
+    },
+    {
+      "topic": "Illness exception and communal restrictions",
+      "D": "64b7–65b2: nad pa la gnang ba; physician says no alternative remedy; allowance without scruple. Odor complaints lead to restricted public/communal use, secluded consumption, 7/3/1 days for three alliums, washing/cleaning and return, offense for noncompliance.",
+      "C": "230b3–23: 服蒜等隨聽; parallel physician condition, different details of places and conduct, 7/3/1 day intervals, washing/perfuming and return, offense; first-door closing rubric.",
+      "assessment": "Historical transmitted rule with illness exception. No modern dietary or treatment instruction or claim efficacy. D prohibition/permission separate explicit cues; C condenses garlic allowance; scope preserved without harmonizing."
+    }
+  ],
+  "first_door_alignment": [
+    {
+      "group": 1,
+      "D_parent_cue": "so phag",
+      "C_parent_cue": "甎揩",
+      "topic": "brick/rubbing",
+      "Dchild": "D 1b3–4",
+      "Cchild": "C 207a18",
+      "record": "uddana-ksudrakavastu-opening-20270102.json"
+    },
+    {
+      "group": 2,
+      "D_parent_cue": "sen mo bcos pa",
+      "C_parent_cue": "剪爪",
+      "topic": "nail clipping/polishing",
+      "Dchild": "D 8a7",
+      "Cchild": "C 209b4",
+      "record": "uddana-ksudrakavastu-second-group-20270102.json"
+    },
+    {
+      "group": 3,
+      "D_parent_cue": "lhung bzed yan lag",
+      "C_parent_cue": "鉢",
+      "topic": "bowl equipment/repair; D cue segmentation provisional",
+      "Dchild": "D 31a4",
+      "Cchild": "C 217b20",
+      "record": "uddana-ksudrakavastu-third-group-20270102.json"
+    },
+    {
+      "group": 4,
+      "D_parent_cue": "me long",
+      "C_parent_cue": "鏡",
+      "topic": "mirror/water/grooming",
+      "Dchild": "D 33a2",
+      "Cchild": "C 218a21",
+      "record": "uddana-ksudrakavastu-fourth-group-20270102.json"
+    },
+    {
+      "group": 5,
+      "D_parent_cue": "skyes",
+      "C_parent_cue": "生支",
+      "topic": "body-related first case (semantic link suggested by child wording/context); precise parent gloss uncertain",
+      "Dchild": "D 39a6",
+      "Cchild": "C 220c18",
+      "record": "uddana-ksudrakavastu-fifth-group-20270102.json"
+    },
+    {
+      "group": 6,
+      "D_parent_cue": "lam phran",
+      "C_parent_cue": "蹈衣",
+      "topic": "path/stepping on cloth",
+      "Dchild": "D 46b7",
+      "Cchild": "C 223c6",
+      "record": "uddana-ksudrakavastu-sixth-group-20270102.json"
+    },
+    {
+      "group": 7,
+      "D_parent_cue": "chu tshags",
+      "C_parent_cue": "水羅",
+      "topic": "water filter",
+      "Dchild": "D 49b1",
+      "Cchild": "C 224c21",
+      "record": "uddana-ksudrakavastu-seventh-group-20270102.json"
+    },
+    {
+      "group": 8,
+      "D_parent_cue": "mon sran sde'u",
+      "C_parent_cue": "生豆珠",
+      "topic": "beans/pellets; Chinese compound remains edition wording, not separate guaranteed bead case",
+      "Dchild": "D 55b3",
+      "Cchild": "C 227b9",
+      "record": "uddana-ksudrakavastu-eighth-group-20270102.json"
+    },
+    {
+      "group": 9,
+      "D_parent_cue": "rkang pa bkru",
+      "C_parent_cue": "洗足",
+      "topic": "footwashing",
+      "Dchild": "D 60a3",
+      "Cchild": "C 228c27",
+      "record": "uddana-ksudrakavastu-ninth-group-20270102.json"
+    },
+    {
+      "group": 10,
+      "D_parent_cue": "gos mdud",
+      "C_parent_cue": "裙應結",
+      "topic": "tying lower garment",
+      "Dchild": "D 61b3",
+      "Cchild": "C 229b17",
+      "record": "this record"
+    }
+  ],
+  "cross_recension": [
+    {
+      "lineage": "Theravāda Pāli",
+      "finding": "Kd15.24.1 origin mistaken for robber, staff and net-sling prohibited; .24.2–3 separate and joint permission by formal Saṅgha motion and announcement, three requests, illness not age expressly in text. Retrospective cue 37.1.126 (three permissions). Kd15.29.5/30.1 contiguous folded-robe/load cases and cue 37.1.155; no ladder exception in bounded robe rule, and specific carrying modes allowed after prohibition of double carrying pole. Kd15.34.1–2 garlic-eater sat apart to avoid bothering monks; question whether eating worth exclusion from dhamma talk; dukkaṭa, Sāriputta wind complaint / Mahāmoggallāna / allowance for illness. No 20-view mountain, future Buddha prediction or multiple waiting-period prescription in bounded Kd15.34; distributed local clusters rather than one consecutive sequence."
+    },
+    {
+      "lineage": "Sarvāstivāda",
+      "finding": "T1435 275a12–275c7 exceptionally close four-topic consecutive order: folded robe (ladder/roof/plaster exceptions), load (comparison to animal burden), staff/net (mistaken for robber, like Pāli; formal combined old/sick permission with verified need), garlic-eater remains away from listeners including king, explicitly misses right view had he listened. Sāriputta's illness, doctor, permission with further secluded conduct and cleaning, no fixed duration stated in bounded text. No expanded 20-view/future Buddha story."
+    },
+    {
+      "lineage": "Dharmaguptaka",
+      "finding": "T1428 955c22–956a8 Upananda carries bowl attached to staff, people fear official; old/sick allowance, materials and restrictions, no Saṅgha act spelled out at this locus. 956b14–19 garlic and missed teaching, medical exception Sāriputta; 956b20–956c1 load prohibition and allowance for specific supplies away from laypeople and inside monastery. Different order and scope."
+    },
+    {
+      "lineage": "Mahīśāsaka",
+      "finding": "T1421 175b2–26 staff/net, Upananda mistaken for other ascetic, formal grant for old/sick with threefold request and verification, distinction possession for eligible person. 176a11–26 garlic-room odor, initial allowance with cause, monk misses teaching, stronger prohibition even for trivial cause, seven-day communal restrictions and cleaning. Distinct from D/C three intervals and prediction."
+    },
+    {
+      "lineage": "Mahāsāṃghika",
+      "finding": "T1425 483a3–483b4 staff/net criticized as royal or low status, sick hand breaks bowl; formal combined permission, carrying restrictions, seventh-varga closing ends with staff/net. 483b5–483c9 opens eighth with donor-field abuse plus separate missed deathless Dhamma episode due to garlic odor, medical exception with seven-day communal restrictions and washing on eighth, topical/external application distinct; 485c18 eighth-varga closing starts garlic. Different division boundary despite adjacency. 487a25–28 repeated meat/garlic material qualified topical allowance; not new independent vote."
+    },
+    {
+      "lineage": "Lokottaravāda (within Mahāsāṃghika family)",
+      "finding": "Sanskrit pn7 ends daṇḍa-śikya-pratisaṁyuktaṁ (electronic #73) and pn8 opens laśuna-pratisaṁyuktaṁ (#74). Chinese T1425 seventh closing and eighth opening/closing corroborate exact boundary transition, while Mūlasarvāstivāda tenth child includes staff/net and garlic together. Electronic summaries only; not Sanskrit legal prose or independent vote."
+    },
+    {
+      "lineage": "Theravāda bhikkhunī rule cross-control",
+      "finding": "Bhikkhunī Pc1 complete: donor field, Thullanandā taking excessive amount; origin narrative and goose verse about greed, pācittiya (not bhikkhu dukkaṭa), definition and explicit varieties and food-preparation exceptions. Similar donor misuse motif to T1425 bhikkhu garlic case, different recipient and rule. Do not equate origin stories or use as general dietary rule."
+    }
+  ],
+  "doctrinal_controls": [
+    {
+      "refs": "SN55.5:1–3; SĀ843 T II 215b15–215c1",
+      "finding": "Both identify stream as eightfold path and four stream-entry factors: association with good people, hearing true Dhamma, appropriate reflection, practice in accordance with Dhamma. Definitions/order differ: Pāli factors first, stream-entry person characterized by path; C stream first, person characterized by confidence in Buddha/Dhamma/Saṅgha and noble ethics. Hearing Dhamma matters, not solitary food prohibition. SĀ844 adjacent affirms four qualities and destiny. Not proofs of original Kṣudrakavastu narrative."
+    },
+    {
+      "refs": "AN5.151:1.3,2.3",
+      "finding": "Listening conditions explicitly distinguish distracted/uncollected/unwise attention vs opposites, alongside attitudes toward talk, speaker and self; no isolated food rule or guarantee of stream-entry in wording (entry into fixed course/rightfulness among wholesome qualities). Thematic control, not parallel."
+    },
+    {
+      "refs": "MN44:7–8; MĀ210 T I 788a26–788b10; SN22.47:1–3",
+      "finding": "Both MN/MĀ give four possible self-relations with five aggregates (twenty-fold pattern, abbreviated intermediate aggregates), neither describes the mountain metaphor or garlic story in these passages. SN22.47 also relates self-view to clinging aggregates and ignorance and its end. The metaphor is compatible with a broadly transmitted analysis without certifying historical age of this narrative or automatic consequence."
+    }
+  ],
+  "historical_assessment": [
+    "First-door parent-child hierarchy now checked against all ten actual local groups in both received D and C: both preserve ten aligned topics in relative order, including last garment cue, though exact cue segmentation and content differ. Chinese beginning explicitly announces eight doors and 89 main summaries (207a7–14). One door tested; arithmetic 1+8+80 fits description but not independent confirmation of every remaining door. D outer verse differently worded; D first-door closing and start of next condensed summary 65b2–3 confirms unit boundary; physical bam po break 63a2 is not a local/parent cue change. C first-door end at 230b23 likewise independent of juan boundaries.",
+    "Additional evidence of portable adjacent small clusters (Sarvāstivāda four topics; Pāli staff, garment/load and garlic distributed; Mahāsāṃghika/Lokottaravāda staff→garlic split across adjacent chapter boundary). Same high-level topics not identical prose, cue wording, legal sanctions or historical ordering. A thematic organization arising from practical tasks, mnemonic constraints or later regrouping remains possible alongside inherited local structures.",
+    "Garlic case illustrates how an ordinary disciplinary explanation survives with a stronger doctrinal narrative in two carriers of one school. Sarvāstivāda right-view counterfactual and Mahāsāṃghika lost deathless teaching complicate any binary 'simple versus late' account. Shared pattern does not date divergence or prove narrative elaboration direction. Original teaching content is not inferred solely from later lineages or one long narrative.",
+    "No four-noble-truths original macrostructure, exact original memory list, absolute rule for laypeople, nutrition advice or supernatural knowledge claim established by this study."
+  ],
+  "limits": [
+    "Primary Peking P1035/Q exact section and manuscript surfaces not retrieved; prior fruit polarity, Uv 12.8 and D326 unresolved. Sanskrit pn7/pn8 exact electronic lists and Chinese counterpart read; full Sanskrit prose and original Roth edition/apparatus or Gāndhārī witness not checked.",
+    "Only bounded substantive sections and identified comparators reviewed; not every occurrence in six Vinayas or complete unrelated discourse parallels. 948 formal count unchanged.",
+    "Local executor and full quality scripts unavailable; GitHub Pages failures from previous rounds. No live publication, full generator, independently peer-reviewed or print-diplomatic claim."
+  ],
+  "next": [
+    "Second door begins D 6 tha 65b2–3 after first closing; first child list 65b3, source line 1026; T1451 230b24–29 (second general and first child summaries), prose 230c1 onward. Compare altered macro cues and first child (hair, grooming, shared bed etc.).",
+    "Continue original Peking and manuscript checks, and systematically map remaining higher-level and local groups; preserve earlier open source gaps."
+  ],
+  "summary_sv": "D 6 tha 61b3–65b2 / T1451 229b17–230b23 är lästa i sin helhet. Alla tio överordnade minnesord i första huvudavdelningen har nu kopplats till motsvarande undergrupp i båda textversionerna, med osäkerhet om vissa ord och skillnader i innehåll. Fysisk bam po-gräns inne i tionde gruppen. T1435 bevarar samma fyra huvudsakliga ämnen i följd; pāli och andra traditioner fördelar dem annorlunda. Lokottaravāda-sanskritens stav/net-cue avslutar sjunde gruppen, vitlök inleder åttonde, liksom T1425; båda ämnen ligger i samma tionde undergrupp i D/C. Vitlöksberättelserna skiljer sig i motiv, följder och medicinska undantag; D/C:s tjugofaldiga identitetsuppfattning och framtida uppvaknande jämförs med SN55.5/SĀ843, AN5.151 och MN44/MĀ210/SN22.47 utan att göra kosten till ett uppvaknandekriterium. Peking och manuskriptkontroller kvarstår."
+}
