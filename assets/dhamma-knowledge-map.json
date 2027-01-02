@@ -4914,6 +4914,32 @@
       "href": "/texts/anguttara-studies.html#an5-227-228",
       "definitions": "/texts/anguttara-studies.html#an5-227-228",
       "studyKind": "context"
+    },
+    {
+      "id": "vivadamula",
+      "term": "Vivādamūla",
+      "label": "Root of dispute",
+      "labelSv": "Roten till en tvist",
+      "definition": "The roots of disputes are qualities to recognize, abandon and prevent from recurring. Pāli Kd14 and the related Sanskrit/Tibetan Adhikaraṇavastu preserve variant lists and the latter explicitly connects the abandonment with effort, mindfulness and clear comprehension.",
+      "definitionSv": "Tvisters rötter är egenskaper som ska kännas igen, överges och hindras från att återkomma. Pāli Kd14 och besläktade sanskritiska/tibetanska Adhikaraṇavastu bevarar olika listor; de senare förbinder uttryckligen övergivandet med ansträngning, hågkomst och klar förståelse.",
+      "definitionRefs": "Kd14:14.4; Adhikaraṇavastu SC29–31; D1 ga231a–232a",
+      "href": "/study/source-context-audit.html#true-dhamma-vinaya-meaning-20270102",
+      "definitions": "/study/source-context-audit.html#true-dhamma-vinaya-meaning-20270102",
+      "studyKind": "context",
+      "definitionSource": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/vinaya/san-mu-kd/san-mu-kd16.html"
+    },
+    {
+      "id": "dhamma-passati",
+      "term": "Dhammaṁ passati",
+      "label": "Seeing Dhamma",
+      "labelSv": "Att se Dhamma",
+      "definition": "Iti 92 describes seeing Dhamma and seeing the Buddha in terms of ethical and mental qualities rather than physical proximity. This node refers to that precise context.",
+      "definitionSv": "Iti 92 beskriver att se Dhamma och se Buddhan utifrån etiska och mentala egenskaper snarare än fysisk närhet. Denna nod gäller just det sammanhanget.",
+      "definitionRefs": "Iti 92:2.1–3.6",
+      "href": "/study/source-context-audit.html#true-dhamma-nearness-iti92-20270102",
+      "definitions": "/study/source-context-audit.html#true-dhamma-nearness-iti92-20270102",
+      "studyKind": "context",
+      "definitionSource": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/kn/iti/vagga10/iti92_root-pli-ms.json"
     }
   ],
   "edges": [
@@ -39862,6 +39888,101 @@
           "href": "https://suttacentral.net/an5.41/pli/ms"
         }
       }
+    },
+    {
+      "id": "adhik-effort-vivadamula",
+      "from": "viriya",
+      "to": "vivadamula",
+      "type": "practice",
+      "statement": "Apply vigorous, harmonious effort to abandon roots of conflict and prevent their recurrence.",
+      "statementSv": "Tillämpa energisk, samstämmig ansträngning för att överge tvistens rötter och förebygga att de återkommer.",
+      "limit": "The quality is applied to abandon or prevent the roots; no causal claim that cultivation produces conflict. The lists vary.",
+      "limitSv": "Egenskapen tillämpas för att överge eller förebygga rötterna; inget orsakspåstående om att utövning framkallar tvist. Listorna varierar.",
+      "sources": [
+        "adhik-vivada-roots"
+      ],
+      "references": {
+        "adhik-vivada-roots": {
+          "label": "Adhikaraṇavastu SC29–31",
+          "href": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/vinaya/san-mu-kd/san-mu-kd16.html"
+        }
+      }
+    },
+    {
+      "id": "adhik-satisampajanna-vivadamula",
+      "from": "satisampajanna",
+      "to": "vivadamula",
+      "type": "practice",
+      "statement": "Mindfulness and clear comprehension accompany the effort to abandon and prevent the roots.",
+      "statementSv": "Hågkomst och klar förståelse åtföljer ansträngningen att överge och förebygga rötterna.",
+      "limit": "The quality is applied to abandon or prevent the roots; no causal claim that cultivation produces conflict. The lists vary.",
+      "limitSv": "Egenskapen tillämpas för att överge eller förebygga rötterna; inget orsakspåstående om att utövning framkallar tvist. Listorna varierar.",
+      "sources": [
+        "adhik-vivada-roots"
+      ],
+      "references": {
+        "adhik-vivada-roots": {
+          "label": "D1 ga231a–232a; SC29–31",
+          "href": "https://github.com/Esukhia/derge-kangyur/blob/a582cf471b7c85a101035071078032f106a8e536/text/003_%E0%BD%A0%E0%BD%91%E0%BD%B4%E0%BD%A3%E0%BC%8B%E0%BD%96%E0%BD%8D_%E0%BD%82.txt#L3673-L3692"
+        }
+      }
+    },
+    {
+      "id": "iti92-satisampajanna-dhamma",
+      "from": "satisampajanna",
+      "to": "dhamma-passati",
+      "type": "practice",
+      "statement": "Established mindfulness and clear comprehension characterize the monk who is near the Buddha by seeing Dhamma.",
+      "statementSv": "Etablerad hågkomst och klar förståelse kännetecknar munken som är nära Buddhan genom att se Dhamma.",
+      "limit": "These are co-present characteristics of the person described, not a sufficient stand-alone causal sequence or a historical claim that every seeing-Dhamma formula is identical.",
+      "limitSv": "Dessa egenskaper förekommer tillsammans hos den person som beskrivs, inte en tillräcklig fristående orsakskedja eller ett historiskt påstående om att alla formuleringar om att se Dhamma är identiska.",
+      "sources": [
+        "iti92-nearness"
+      ],
+      "references": {
+        "iti92-nearness": {
+          "label": "Iti 92:3.2–3.6",
+          "href": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/kn/iti/vagga10/iti92_root-pli-ms.json"
+        }
+      }
+    },
+    {
+      "id": "iti92-samadhi-dhamma",
+      "from": "samadhi",
+      "to": "dhamma-passati",
+      "type": "practice",
+      "statement": "Collectedness and unification of mind characterize the monk who sees Dhamma.",
+      "statementSv": "Samling och hågens enhet kännetecknar munken som ser Dhamma.",
+      "limit": "These are co-present characteristics of the person described, not a sufficient stand-alone causal sequence or a historical claim that every seeing-Dhamma formula is identical.",
+      "limitSv": "Dessa egenskaper förekommer tillsammans hos den person som beskrivs, inte en tillräcklig fristående orsakskedja eller ett historiskt påstående om att alla formuleringar om att se Dhamma är identiska.",
+      "sources": [
+        "iti92-nearness"
+      ],
+      "references": {
+        "iti92-nearness": {
+          "label": "Iti 92:3.2–3.6",
+          "href": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/kn/iti/vagga10/iti92_root-pli-ms.json"
+        }
+      }
+    },
+    {
+      "id": "iti92-indriyasamvara-dhamma",
+      "from": "indriyasamvara",
+      "to": "dhamma-passati",
+      "type": "practice",
+      "statement": "Guarded faculties characterize the monk who sees Dhamma.",
+      "statementSv": "Återhållna sinnen kännetecknar munken som ser Dhamma.",
+      "limit": "These are co-present characteristics of the person described, not a sufficient stand-alone causal sequence or a historical claim that every seeing-Dhamma formula is identical.",
+      "limitSv": "Dessa egenskaper förekommer tillsammans hos den person som beskrivs, inte en tillräcklig fristående orsakskedja eller ett historiskt påstående om att alla formuleringar om att se Dhamma är identiska.",
+      "sources": [
+        "iti92-nearness"
+      ],
+      "references": {
+        "iti92-nearness": {
+          "label": "Iti 92:3.2–3.6",
+          "href": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/kn/iti/vagga10/iti92_root-pli-ms.json"
+        }
+      }
     }
   ],
   "sources": [
@@ -43517,6 +43638,26 @@
       "noteSv": "Den besläktade texten knyter uttryckligen lämplig användning av tillgångar till frånvaro av ånger oavsett ökning eller minskning.",
       "study": "/texts/anguttara-studies.html#an5-227-228",
       "comparison": "/texts/anguttara-studies.html#an5-227-228"
+    },
+    {
+      "id": "adhik-vivada-roots",
+      "label": "Adhikaraṇavastu · Abandoning roots of conflict",
+      "ref": "SC29–31 (Gilgit 336b–337a); D1 ga231a–232a",
+      "original": "https://github.com/suttacentral/sc-data/blob/9bb38e61575182ffecc36158a3a49655cdc4a6c5/html_text/san/vinaya/san-mu-kd/san-mu-kd16.html",
+      "note": "The received Sanskrit and Tibetan witnesses share the practical instruction despite different enumerations; related witnesses of the same recension, not independent traditions. Pāli Kd14:14.4 also names roots and abandoning them.",
+      "noteSv": "De traderade sanskritiska och tibetanska vittnena delar den praktiska instruktionen trots olika uppräkningar; besläktade vittnen i samma recension, inte oberoende traditioner. Pāli Kd14:14.4 anger också rötterna och att de ska överges.",
+      "study": "/study/source-context-audit.html#true-dhamma-vinaya-meaning-20270102",
+      "comparison": "/study/source-context-audit.html#true-dhamma-vinaya-meaning-20270102"
+    },
+    {
+      "id": "iti92-nearness",
+      "label": "Iti 92 · Nearness through seeing Dhamma",
+      "ref": "Iti 92:2.1–3.6",
+      "original": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/kn/iti/vagga10/iti92_root-pli-ms.json",
+      "note": "Contrasts physical proximity and distance with ethical/mental nearness, explicitly naming absence of intense sensual passion and ill will, established mindfulness, clear comprehension, collectedness and guarded faculties.",
+      "noteSv": "Kontrasterar fysisk närhet och avstånd mot etisk och mental närhet och anger uttryckligen frånvaro av starkt sinnligt begär och illvilja, etablerad hågkomst, klar förståelse, samling och återhållna sinnen.",
+      "study": "/study/source-context-audit.html#true-dhamma-nearness-iti92-20270102",
+      "comparison": "/study/source-context-audit.html#true-dhamma-nearness-iti92-20270102"
     }
   ],
   "routes": [
@@ -63383,6 +63524,292 @@
         "nissarana",
         "an5-200-escape-pairs",
         "an5-200-release-coda"
+      ]
+    },
+    {
+      "id": "adhik-vivada-practice",
+      "label": "Abandoning roots of conflict",
+      "labelSv": "Att överge tvistens rötter",
+      "source": "adhik-vivada-roots",
+      "nodes": [
+        "viriya",
+        "satisampajanna",
+        "vivadamula"
+      ],
+      "kind": "network",
+      "edges": [
+        "adhik-effort-vivadamula",
+        "adhik-satisampajanna-vivadamula"
+      ]
+    },
+    {
+      "id": "iti92-near-through-dhamma",
+      "label": "Nearness through seeing Dhamma",
+      "labelSv": "Närhet genom att se Dhamma",
+      "source": "iti92-nearness",
+      "nodes": [
+        "satisampajanna",
+        "samadhi",
+        "indriyasamvara",
+        "dhamma-passati"
+      ],
+      "kind": "network",
+      "edges": [
+        "iti92-satisampajanna-dhamma",
+        "iti92-samadhi-dhamma",
+        "iti92-indriyasamvara-dhamma"
+      ]
+    },
+    {
+      "id": "route-an5-193-hindrances-discernment",
+      "label": "AN 5.193 · Hindrances and discernment — Wisdom / discernment",
+      "labelSv": "AN 5.193; SN 46.55 — Paññā",
+      "source": "an5-193-water",
+      "nodes": [
+        "nivarana",
+        "panna"
+      ],
+      "kind": "network",
+      "edges": [
+        "an5-193-hindrances-discernment"
+      ]
+    },
+    {
+      "id": "route-an5-194-hearing-gladness",
+      "label": "AN 5.194 · Hearing and gladness — Gladness",
+      "labelSv": "AN 5.194 — Pāmojja",
+      "source": "an5-194-hearing",
+      "nodes": [
+        "saddhammassavana",
+        "pamojja"
+      ],
+      "kind": "network",
+      "edges": [
+        "an5-194-hearing-gladness"
+      ]
+    },
+    {
+      "id": "route-an5-205-stumps-effort",
+      "label": "AN 5.205 · Five mental stumps — Energy / exertion",
+      "labelSv": "AN 5.205; MN 16:3–7 — Vīriya",
+      "source": "an5-205-stumps",
+      "nodes": [
+        "an5-205-mental-stumps",
+        "viriya"
+      ],
+      "kind": "network",
+      "edges": [
+        "an5-205-stumps-effort"
+      ]
+    },
+    {
+      "id": "route-an5-206-bonds-effort",
+      "label": "AN 5.206 · Five mental bonds — Energy / exertion",
+      "labelSv": "AN 5.206; MN 16:8–12 — Vīriya",
+      "source": "an5-206-bonds",
+      "nodes": [
+        "an5-206-mental-bonds",
+        "viriya"
+      ],
+      "kind": "network",
+      "edges": [
+        "an5-206-bonds-effort"
+      ]
+    },
+    {
+      "id": "route-an9-71-stumps-satipatthana",
+      "label": "AN 9.71–72 · Four establishments for abandonment — Five mental stumps",
+      "labelSv": "AN 9.71:3.1; 9.72:3.1–7 — Fem förhårdnader",
+      "source": "an9-71-72-abandon",
+      "nodes": [
+        "satipatthana",
+        "an5-205-mental-stumps"
+      ],
+      "kind": "network",
+      "edges": [
+        "an9-71-stumps-satipatthana"
+      ]
+    },
+    {
+      "id": "route-an9-72-bonds-satipatthana",
+      "label": "AN 9.71–72 · Four establishments for abandonment — Five mental bonds",
+      "labelSv": "AN 9.71:3.1; 9.72:3.1–7 — Fem bindningar",
+      "source": "an9-71-72-abandon",
+      "nodes": [
+        "satipatthana",
+        "an5-206-mental-bonds"
+      ],
+      "kind": "network",
+      "edges": [
+        "an9-72-bonds-satipatthana"
+      ]
+    },
+    {
+      "id": "route-an9-82-bonds-right-efforts",
+      "label": "AN 9.82 · Right efforts for abandoning bonds — Five mental bonds",
+      "labelSv": "AN 9.82:2.1–7 — Fem bindningar",
+      "source": "an9-82-bonds",
+      "nodes": [
+        "four-right-efforts",
+        "an5-206-mental-bonds"
+      ],
+      "kind": "network",
+      "edges": [
+        "an9-82-bonds-right-efforts"
+      ]
+    },
+    {
+      "id": "route-an9-92-bonds-bases",
+      "label": "AN 9.92 · Bases for abandoning bonds — Five mental bonds",
+      "labelSv": "AN 9.92:2.1–7 — Fem bindningar",
+      "source": "an9-92-bonds",
+      "nodes": [
+        "four-bases-accomplishment",
+        "an5-206-mental-bonds"
+      ],
+      "kind": "network",
+      "edges": [
+        "an9-92-bonds-bases"
+      ]
+    },
+    {
+      "id": "route-an5-202-hearing-confidence",
+      "label": "AN 5.202 · Benefits of hearing — Confidence / faith",
+      "labelSv": "AN 5.202:1.3; EĀ 36.1 — Saddhā",
+      "source": "an5-202-hearing",
+      "nodes": [
+        "saddhammassavana",
+        "saddha"
+      ],
+      "kind": "network",
+      "edges": [
+        "an5-202-hearing-confidence"
+      ]
+    },
+    {
+      "id": "route-an5-210-sati-sleep",
+      "label": "AN 5.210 · Mindful falling asleep — Mindful falling asleep",
+      "labelSv": "AN 5.210:1–2; Kd 8:16.3; T1428 XXII 1005c11–13 — Medvetet insomnande",
+      "source": "an5-210-sleep",
+      "nodes": [
+        "satisampajanna",
+        "an5-210-mindful-sleep"
+      ],
+      "kind": "network",
+      "edges": [
+        "an5-210-sati-sleep"
+      ]
+    },
+    {
+      "id": "route-an5-213-virtue-heedfulness",
+      "label": "AN 5.213 · Ethical conduct and heedfulness — Heedfulness and ethical effects",
+      "labelSv": "AN 5.213:1.3, 6.3; DN16:1.23–24; DĀ2 T I 12b16–24 — Vaksamhet och etiska följder",
+      "source": "an5-213-sila-appamada",
+      "nodes": [
+        "sila",
+        "an5-213-heedfulness"
+      ],
+      "kind": "network",
+      "edges": [
+        "an5-213-virtue-heedfulness"
+      ]
+    },
+    {
+      "id": "route-sf245-heedfulness-regret",
+      "label": "SF 245 · Heedfulness and regret — Freedom from regret",
+      "labelSv": "SF 245 Wal 4.6–17 — Avippaṭisāra",
+      "source": "sf245-heedfulness",
+      "nodes": [
+        "an5-213-heedfulness",
+        "avippatisara"
+      ],
+      "kind": "network",
+      "edges": [
+        "sf245-heedfulness-regret"
+      ]
+    },
+    {
+      "id": "route-an5-216-khanti-avippatisara",
+      "label": "AN 5.216 · Patience and non-regret — Freedom from regret",
+      "labelSv": "AN 5.216:1.3, 2.3; EĀ(-2)25 T II 879b26–30; T1428 XXII 1005b28–c02 — Avippaṭisāra",
+      "source": "an5-216-patience-regret",
+      "nodes": [
+        "an5-216-patience",
+        "avippatisara"
+      ],
+      "kind": "network",
+      "edges": [
+        "an5-216-khanti-avippatisara"
+      ]
+    },
+    {
+      "id": "route-an5-218-conduct-confidence",
+      "label": "AN 5.218 · Inspiring conduct and example — Confidence / faith",
+      "labelSv": "AN 5.218:1.3, 2.3 — Saddhā",
+      "source": "an5-218-conduct-example",
+      "nodes": [
+        "an5-218-inspiring-conduct",
+        "saddha"
+      ],
+      "kind": "network",
+      "edges": [
+        "an5-218-conduct-confidence"
+      ]
+    },
+    {
+      "id": "route-an5-221-measured-travel-samadhi",
+      "label": "EĀ 33.7 · Learning and retention — Collectedness",
+      "labelSv": "EĀ 33.7 T II 688c05–15; AN 5.221–222 — Samādhi",
+      "source": "ea33-7-measured-wandering",
+      "nodes": [
+        "an5-221-measured-travel",
+        "samadhi"
+      ],
+      "kind": "network",
+      "edges": [
+        "an5-221-measured-travel-samadhi"
+      ]
+    },
+    {
+      "id": "route-an5-224-stinginess-first-jhana",
+      "label": "AN 5.256 · Abandonment of stinginess — First jhāna",
+      "labelSv": "AN 5.256 · AN 5.224 · AN 5.115 — Paṭhama jhāna",
+      "source": "an5-256-stinginess-jhana",
+      "nodes": [
+        "an5-224-stinginess",
+        "first-jhana"
+      ],
+      "kind": "network",
+      "edges": [
+        "an5-224-stinginess-first-jhana"
+      ]
+    },
+    {
+      "id": "route-an5-227-wealth-sukha",
+      "label": "AN 5.227 · Uses of wealth — Pleasure / ease",
+      "labelSv": "AN 5.227:2.3 — Sukha",
+      "source": "an5-227-wealth-use",
+      "nodes": [
+        "an5-227-use-of-wealth",
+        "sukha"
+      ],
+      "kind": "network",
+      "edges": [
+        "an5-227-wealth-sukha"
+      ]
+    },
+    {
+      "id": "route-an5-227-wealth-nonremorse",
+      "label": "AN 5.41 · Appropriate uses and non-remorse — Freedom from regret",
+      "labelSv": "AN 5.41:6.1–6.6 — Avippaṭisāra",
+      "source": "an5-41-wealth-nonremorse",
+      "nodes": [
+        "an5-227-use-of-wealth",
+        "avippatisara"
+      ],
+      "kind": "network",
+      "edges": [
+        "an5-227-wealth-nonremorse"
       ]
     }
   ],
