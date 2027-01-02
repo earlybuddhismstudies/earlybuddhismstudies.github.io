@@ -4881,9 +4881,9 @@
       "term": "Samavatthacāra",
       "label": "Measured wandering",
       "labelSv": "Avvägt kringvandrande",
-      "definition": "Measured wandering can preserve learning and attainment; EĀ 33.7 explicitly names samādhi retention.",
-      "definitionSv": "Avvägt kringvandrande kan bevara lärande och uppnåenden; EĀ 33.7 nämner uttryckligen bevarad samādhi.",
-      "definitionRefs": "AN 5.221–222 · EĀ 33.7 T II 688c05–15",
+      "definition": "Measured wandering can preserve learning and attainment; EĀ 33.7 explicitly names samādhi retention. D7 pa 56a2–3 preserves a related list without explicit samādhi.",
+      "definitionSv": "Avvägt kringvandrande kan bevara lärande och uppnåenden; EĀ 33.7 nämner uttryckligen bevarad samādhi. D7 pa 56a2–3 bevarar en närbesläktad lista utan uttryckligt samādhi.",
+      "definitionRefs": "AN 5.221–222 · EĀ 33.7 T II 688c05–15 · D 7 pa 56a2–3",
       "definitionSource": "https://suttacentral.net/ea33.7",
       "href": "/texts/anguttara-studies.html#an5-221-222",
       "definitions": "/texts/anguttara-studies.html#an5-221-222",
@@ -4896,7 +4896,7 @@
       "labelSv": "Fem områden för snålhet",
       "definition": "Stinginess concerning dwelling, families, gain, vaṇṇa and Dhamma. AN 5.256 requires abandonment of these five for first jhāna.",
       "definitionSv": "Snålhet avseende bostad, familjer, materiella förmåner, vaṇṇa och Dhamma. AN 5.256 kräver att dessa fem överges för första jhāna.",
-      "definitionRefs": "AN 5.224 · AN 5.115 · DN 33:2.1.16–17 · AN 5.256",
+      "definitionRefs": "AN 5.224 · AN 5.115 · DN 33:2.1.16–17 · AN 5.256 · AN 5.240 · DĀ 9 T I 51b23–24 · AN 9.69",
       "definitionSource": "https://suttacentral.net/an5.224/pli/ms",
       "href": "/texts/anguttara-studies.html#an5-223-224",
       "definitions": "/texts/anguttara-studies.html#an5-223-224",
@@ -4940,6 +4940,32 @@
       "definitions": "/study/source-context-audit.html#true-dhamma-nearness-iti92-20270102",
       "studyKind": "context",
       "definitionSource": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/kn/iti/vagga10/iti92_root-pli-ms.json"
+    },
+    {
+      "id": "an5-235-compassion",
+      "term": "Anukampā",
+      "label": "Compassion for householders",
+      "labelSv": "Medkänsla med lekmän",
+      "definition": "Compassion expressed through concrete guidance, visits to the sick, opportunities for merit and care of gifts.",
+      "definitionSv": "Medkänsla uttryckt genom konkret vägledning, besök hos sjuka, möjligheter till förtjänstfulla handlingar och omsorg om gåvor.",
+      "definitionRefs": "AN 5.235:1.3–9",
+      "definitionSource": "https://suttacentral.net/an5.235/pli/ms",
+      "href": "/texts/anguttara-studies.html#an5-235",
+      "definitions": "/texts/anguttara-studies.html#an5-235",
+      "studyKind": "context"
+    },
+    {
+      "id": "an5-232-resident-qualities",
+      "term": "Āvāsika",
+      "label": "Resident accomplishments",
+      "labelSv": "Bofasta munkars fullkomningar",
+      "definition": "Ethics, learning, speech, the four jhānas, and separately influx-free release in AN 5.232; 233–234 name other communal duties.",
+      "definitionSv": "Etik, lärande, tal, de fyra jhāna och särskilt befrielse utan inflöden i AN 5.232; 233–234 anger andra gemensamma uppgifter.",
+      "definitionRefs": "AN 5.232–234",
+      "definitionSource": "https://suttacentral.net/an5.232/pli/ms",
+      "href": "/texts/anguttara-studies.html#an5-231-232",
+      "definitions": "/texts/anguttara-studies.html#an5-231-232",
+      "studyKind": "context"
     }
   ],
   "edges": [
@@ -39983,6 +40009,111 @@
           "href": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/kn/iti/vagga10/iti92_root-pli-ms.json"
         }
       }
+    },
+    {
+      "id": "an9-69-satipatthana-stinginess",
+      "from": "satipatthana",
+      "to": "an5-224-stinginess",
+      "type": "practice",
+      "statement": "Four establishments of mindfulness are to be developed for abandoning five forms of stinginess.",
+      "statementSv": "Fyra grunder för medveten närvaro ska utvecklas för att överge fem former av snålhet.",
+      "limit": "The direction concerns abandoning, not cultivating stinginess; no single technique or sufficient condition for jhāna is specified.",
+      "limitSv": "Riktningen gäller att överge, inte odla snålhet; ingen enskild teknik eller tillräckligt villkor för jhāna anges.",
+      "sources": [
+        "an9-69-stinginess",
+        "da9-five-stinginess"
+      ],
+      "references": {
+        "an9-69-stinginess": {
+          "label": "AN 9.69",
+          "href": "https://suttacentral.net/an9.69/pli/ms"
+        },
+        "da9-five-stinginess": {
+          "label": "T I 51b23–24",
+          "href": "https://suttacentral.net/da9"
+        }
+      }
+    },
+    {
+      "id": "an5-235-compassion-sila",
+      "from": "an5-235-compassion",
+      "to": "sila",
+      "type": "practice",
+      "statement": "Compassion includes encouraging higher ethical conduct among householders.",
+      "statementSv": "Medkänsla innefattar uppmuntran till högre etiskt handlande bland lekmän.",
+      "limit": "Specific renunciant–householder context; EĀ 10.3 gives related but different reciprocal duties.",
+      "limitSv": "Särskilt sammanhang för försakare och lekmän; EĀ 10.3 ger besläktade men annorlunda ömsesidiga uppgifter.",
+      "sources": [
+        "an5-235-compassion",
+        "ea10-3-reciprocity"
+      ],
+      "references": {
+        "an5-235-compassion": {
+          "label": "AN 5.235:1.3–9",
+          "href": "https://suttacentral.net/an5.235/pli/ms"
+        },
+        "ea10-3-reciprocity": {
+          "label": "T II 564a18–b18",
+          "href": "https://suttacentral.net/ea10.3"
+        }
+      }
+    },
+    {
+      "id": "an5-235-compassion-sati",
+      "from": "an5-235-compassion",
+      "to": "sati",
+      "type": "practice",
+      "statement": "The compassionate resident raises mindfulness when visiting the sick.",
+      "statementSv": "Den medkännande bofaste munken väcker medveten närvaro vid besök hos sjuka.",
+      "limit": "The phrase does not establish a particular technique, attainment, or medical effect.",
+      "limitSv": "Formuleringen fastställer inte en särskild teknik, uppnådd insikt eller medicinsk effekt.",
+      "sources": [
+        "an5-235-compassion"
+      ],
+      "references": {
+        "an5-235-compassion": {
+          "label": "AN 5.235:1.3–9",
+          "href": "https://suttacentral.net/an5.235/pli/ms"
+        }
+      }
+    },
+    {
+      "id": "an5-232-resident-jhana",
+      "from": "an5-232-resident-qualities",
+      "to": "jhana",
+      "type": "membership",
+      "statement": "The four jhānas as pleasant present dwellings are one shared accomplishment of AN 5.232–234.",
+      "statementSv": "De fyra jhāna som behagliga vistelser här och nu är en gemensam fullkomning i AN 5.232–234.",
+      "limit": "Co-listing does not establish causality from practical duties or that all residents possess jhāna.",
+      "limitSv": "Gemensam uppräkning fastställer inte orsakssamband från praktiska uppgifter eller att alla bofasta har jhāna.",
+      "sources": [
+        "an5-232-jhana-release"
+      ],
+      "references": {
+        "an5-232-jhana-release": {
+          "label": "AN 5.232:1.3–7; 233:1.3–7; 234:1.3–8",
+          "href": "https://suttacentral.net/an5.232/pli/ms"
+        }
+      }
+    },
+    {
+      "id": "an5-232-resident-vimutti",
+      "from": "an5-232-resident-qualities",
+      "to": "vimutti",
+      "type": "membership",
+      "statement": "Destruction of the influxes and mind-and-wisdom liberation are separately named in AN 5.232.",
+      "statementSv": "Förintandet av inflödena och sinnets och visdomens befrielse nämns särskilt i AN 5.232.",
+      "limit": "AN 5.233–234 do not name this accomplishment; jhāna is not identical to final release.",
+      "limitSv": "AN 5.233–234 nämner inte denna fullkomning; jhāna är inte identisk med slutlig befrielse.",
+      "sources": [
+        "an5-232-jhana-release"
+      ],
+      "references": {
+        "an5-232-jhana-release": {
+          "label": "AN 5.232:1.3–7; 233:1.3–7; 234:1.3–8",
+          "href": "https://suttacentral.net/an5.232/pli/ms"
+        }
+      }
     }
   ],
   "sources": [
@@ -43658,6 +43789,66 @@
       "noteSv": "Kontrasterar fysisk närhet och avstånd mot etisk och mental närhet och anger uttryckligen frånvaro av starkt sinnligt begär och illvilja, etablerad hågkomst, klar förståelse, samling och återhållna sinnen.",
       "study": "/study/source-context-audit.html#true-dhamma-nearness-iti92-20270102",
       "comparison": "/study/source-context-audit.html#true-dhamma-nearness-iti92-20270102"
+    },
+    {
+      "id": "an9-69-stinginess",
+      "label": "AN 9.69 · Four establishments for abandoning stinginess",
+      "ref": "AN 9.69",
+      "original": "https://suttacentral.net/an9.69/pli/ms",
+      "note": "Names the four establishments of mindfulness for abandoning five forms of stinginess.",
+      "noteSv": "Anger fyra grunder för medveten närvaro för övergivandet av fem former av snålhet.",
+      "study": "/texts/anguttara-studies.html#an5-239-240",
+      "comparison": "/texts/anguttara-studies.html#an5-239-240"
+    },
+    {
+      "id": "an5-235-compassion",
+      "label": "AN 5.235 · Compassion for householders",
+      "ref": "AN 5.235:1.3–9",
+      "original": "https://suttacentral.net/an5.235/pli/ms",
+      "note": "Ethics, seeing Dhamma, mindfulness when visiting the sick, opportunities for merit and respect for gifts.",
+      "noteSv": "Etik, seende av Dhamma, medveten närvaro vid sjukbesök, möjligheter till förtjänstfulla handlingar och respekt för gåvor.",
+      "study": "/texts/anguttara-studies.html#an5-235",
+      "comparison": "/texts/anguttara-studies.html#an5-235"
+    },
+    {
+      "id": "ea10-3-reciprocity",
+      "label": "EĀ 10.3 · Reciprocal beneficence",
+      "ref": "T II 564a18–b18",
+      "original": "https://suttacentral.net/ea10.3",
+      "note": "Reciprocal giving, gratitude, kindly conduct and teaching. Different list.",
+      "noteSv": "Ömsesidigt givande, tacksamhet, vänligt handlande och undervisning. Annorlunda lista.",
+      "study": "/texts/anguttara-studies.html#an5-235",
+      "comparison": "/texts/anguttara-studies.html#an5-235"
+    },
+    {
+      "id": "an5-232-jhana-release",
+      "label": "AN 5.232–234 · Jhāna and resident accomplishments",
+      "ref": "AN 5.232:1.3–7; 233:1.3–7; 234:1.3–8",
+      "original": "https://suttacentral.net/an5.232/pli/ms",
+      "note": "Readily attainable four jhānas among resident qualities; 232 separately names influx-free release.",
+      "noteSv": "Lättillgängliga fyra jhāna bland bofastas egenskaper; 232 nämner särskilt befrielse utan inflöden.",
+      "study": "/texts/anguttara-studies.html#an5-231-232",
+      "comparison": "/texts/anguttara-studies.html#an5-231-232"
+    },
+    {
+      "id": "da9-five-stinginess",
+      "label": "DĀ 9 · Five stinginess domains",
+      "ref": "T I 51b23–24",
+      "original": "https://suttacentral.net/da9",
+      "note": "All five domains attested in Chinese (not AN 5.239's four-plus-waste list).",
+      "noteSv": "Alla fem områden belagda på kinesiska (inte AN 5.239:s fyra plus förslösande).",
+      "study": "/texts/anguttara-studies.html#an5-239-240",
+      "comparison": "/texts/anguttara-studies.html#an5-239-240"
+    },
+    {
+      "id": "d7-residence-travel",
+      "label": "D 7 pa · Residence and travel",
+      "ref": "D 7 pa 55b7–56a3",
+      "original": "https://github.com/Esukhia/derge-kangyur/blob/master/text/013_འདུལ་བ།_པ.txt",
+      "note": "Related Vinaya lists for long residence and incessant travelling; no explicit samādhi in the travel list.",
+      "noteSv": "Besläktade Vinayalistor om långvarigt bofast liv och ständigt kringvandrande; inget uttryckligt samādhi i kringvandringslistan.",
+      "study": "/texts/anguttara-studies.html#an5-d7-residence-followup",
+      "comparison": "/texts/anguttara-studies.html#an5-d7-residence-followup"
     }
   ],
   "routes": [
