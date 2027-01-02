@@ -5018,6 +5018,32 @@
       "href": "/texts/anguttara-studies.html#an5-264-271",
       "definitions": "/texts/anguttara-studies.html#an5-264-271",
       "studyKind": "context"
+    },
+    {
+      "id": "an5-272-impartial-competence",
+      "term": "Agati and task knowledge",
+      "label": "Impartiality and competence",
+      "labelSv": "Opartiskhet och kompetens",
+      "definition": "Four grounds of bias are avoided and the specific task is understood.",
+      "definitionSv": "Fyra grunder för partiskhet undviks och den särskilda uppgiften förstås.",
+      "definitionRefs": "AN 5.272–285 · Kd 16:21",
+      "definitionSource": "https://suttacentral.net/an5.272/pli/ms",
+      "href": "/texts/anguttara-studies.html#an5-272-285",
+      "definitions": "/texts/anguttara-studies.html#an5-272-285",
+      "studyKind": "context"
+    },
+    {
+      "id": "an5-303-common-purpose",
+      "term": "Rāgābhiññā",
+      "label": "Direct understanding of passion",
+      "labelSv": "Direkt förståelse av begär",
+      "definition": "Three sets of perceptions and the five faculties and powers have this stated purpose.",
+      "definitionSv": "Tre perceptionsgrupper samt de fem förmågorna och krafterna har detta uttryckta syfte.",
+      "definitionRefs": "AN 5.303–307",
+      "definitionSource": "https://suttacentral.net/an5.303/pli/ms",
+      "href": "/texts/anguttara-studies.html#an5-303-1152",
+      "definitions": "/texts/anguttara-studies.html#an5-303-1152",
+      "studyKind": "context"
     }
   ],
   "edges": [
@@ -40463,6 +40489,130 @@
           "href": "https://suttacentral.net/an5.264/pli/ms"
         }
       }
+    },
+    {
+      "id": "an5-272-integrity",
+      "from": "sila",
+      "to": "an5-272-impartial-competence",
+      "type": "support",
+      "statement": "Ethical impartiality is paired with role-specific practical knowledge.",
+      "statementSv": "Etisk opartiskhet förenas med rollspecifik praktisk kunskap.",
+      "limit": "Neither formal appointment nor expertise alone establishes ethical integrity; recensions differ.",
+      "limitSv": "Varken formellt förordnande eller sakkunskap ensamt fastställer etisk integritet; recensionerna skiljer sig.",
+      "sources": [
+        "an5-272-285-appointments",
+        "kd16-21-appointments"
+      ],
+      "references": {
+        "an5-272-285-appointments": {
+          "label": "AN 5.272–285",
+          "href": "https://suttacentral.net/an5.272/pli/ms"
+        },
+        "kd16-21-appointments": {
+          "label": "Kd 16:21",
+          "href": "https://suttacentral.net/pli-tv-kd16/pli/ms#21.1.9"
+        }
+      }
+    },
+    {
+      "id": "an5-303-purpose-sanna",
+      "from": "sanna",
+      "to": "an5-303-common-purpose",
+      "type": "practice",
+      "statement": "Three perception lists are directed to directly understanding passion.",
+      "statementSv": "Tre perceptionsgrupper inriktas mot direkt förståelse av begär.",
+      "limit": "A shared aim does not imply identical methods or a mandatory sequence.",
+      "limitSv": "Ett gemensamt syfte innebär inte identiska metoder eller obligatorisk ordningsföljd.",
+      "sources": [
+        "an5-303-307-common-purpose"
+      ],
+      "references": {
+        "an5-303-307-common-purpose": {
+          "label": "AN 5.303–307",
+          "href": "https://suttacentral.net/an5.303/pli/ms"
+        }
+      }
+    },
+    {
+      "id": "an5-303-purpose-five-faculties",
+      "from": "five-faculties",
+      "to": "an5-303-common-purpose",
+      "type": "practice",
+      "statement": "Five faculties are directed to directly understanding passion.",
+      "statementSv": "De fem förmågorna inriktas mot direkt förståelse av begär.",
+      "limit": "A shared aim does not imply identical methods or a mandatory sequence.",
+      "limitSv": "Ett gemensamt syfte innebär inte identiska metoder eller obligatorisk ordningsföljd.",
+      "sources": [
+        "an5-303-307-common-purpose"
+      ],
+      "references": {
+        "an5-303-307-common-purpose": {
+          "label": "AN 5.303–307",
+          "href": "https://suttacentral.net/an5.303/pli/ms"
+        }
+      }
+    },
+    {
+      "id": "an5-303-purpose-five-powers",
+      "from": "five-powers",
+      "to": "an5-303-common-purpose",
+      "type": "practice",
+      "statement": "Five powers are directed to directly understanding passion.",
+      "statementSv": "De fem krafterna inriktas mot direkt förståelse av begär.",
+      "limit": "A shared aim does not imply identical methods or a mandatory sequence.",
+      "limitSv": "Ett gemensamt syfte innebär inte identiska metoder eller obligatorisk ordningsföljd.",
+      "sources": [
+        "an5-303-307-common-purpose"
+      ],
+      "references": {
+        "an5-303-307-common-purpose": {
+          "label": "AN 5.303–307",
+          "href": "https://suttacentral.net/an5.303/pli/ms"
+        }
+      }
+    },
+    {
+      "id": "an5-308-relinquishment",
+      "from": "five-powers",
+      "to": "caga",
+      "type": "practice",
+      "statement": "Relinquishment is among the purposes in the repetition matrix; SN 50 explicitly names maturation in relinquishment.",
+      "statementSv": "Släppande hör till upprepningsmatrisens syften; SN 50 anger uttryckligen mognad i släppande.",
+      "limit": "The abbreviated matrix is not a set of independently surviving discourses.",
+      "limitSv": "Den förkortade matrisen består inte av självständigt bevarade tal.",
+      "sources": [
+        "an5-308-1152-repetition",
+        "sn50-1-12-powers-relinquishment"
+      ],
+      "references": {
+        "an5-308-1152-repetition": {
+          "label": "AN 5.308–1152",
+          "href": "https://suttacentral.net/an5.308-1152/pli/ms"
+        },
+        "sn50-1-12-powers-relinquishment": {
+          "label": "SN 50.1–12",
+          "href": "https://suttacentral.net/sn50.1-12/pli/ms"
+        }
+      }
+    },
+    {
+      "id": "an5-308-viraga",
+      "from": "five-faculties",
+      "to": "viraga",
+      "type": "practice",
+      "statement": "Dispassion is one purpose of the repetition series, which includes the five faculties.",
+      "statementSv": "Lidelsefrihet är ett syfte i upprepningsserien där de fem förmågorna ingår.",
+      "limit": "Do not infer a fixed order of the ten stated purposes.",
+      "limitSv": "Härled inte en fast ordningsföljd för de tio uttryckta syftena.",
+      "sources": [
+        "an5-308-1152-repetition"
+      ],
+      "references": {
+        "an5-308-1152-repetition": {
+          "label": "AN 5.308–1152",
+          "href": "https://suttacentral.net/an5.308-1152/pli/ms"
+        }
+      }
     }
   ],
   "sources": [
@@ -44308,6 +44458,56 @@
       "noteSv": "Besläktade etiska listor, inte oberoende fullständiga motsvarigheter till serien om förverkliganden.",
       "study": "/texts/anguttara-studies.html#an5-264-271",
       "comparison": "/texts/anguttara-studies.html#an5-264-271"
+    },
+    {
+      "id": "an5-272-285-appointments",
+      "label": "AN 5.272–285 · Communal appointments",
+      "ref": "AN 5.272–285",
+      "original": "https://suttacentral.net/an5.272/pli/ms",
+      "note": "Four biases and role-specific knowledge; abbreviation retained.",
+      "noteSv": "Fyra grunder för partiskhet och uppgiftsspecifik kunskap; förkortningarna bevaras.",
+      "study": "/texts/anguttara-studies.html#an5-272-285",
+      "comparison": "/texts/anguttara-studies.html#an5-272-285"
+    },
+    {
+      "id": "kd16-21-appointments",
+      "label": "Kd 16.21 · Allocation and practical competence",
+      "ref": "Kd 16:21",
+      "original": "https://suttacentral.net/pli-tv-kd16/pli/ms#21.1.9",
+      "note": "Formal appointment and actual distribution following preferential meal abuse.",
+      "noteSv": "Formellt förordnande och faktisk fördelning efter missbruk av företräde till måltider.",
+      "study": "/texts/anguttara-studies.html#an5-272-285",
+      "comparison": "/texts/anguttara-studies.html#an5-272-285"
+    },
+    {
+      "id": "an5-303-307-common-purpose",
+      "label": "AN 5.303–307 · Five groups for direct understanding",
+      "ref": "AN 5.303–307",
+      "original": "https://suttacentral.net/an5.303/pli/ms",
+      "note": "Three perception lists, faculties and powers for directly understanding passion.",
+      "noteSv": "Tre perceptionslistor, förmågorna och krafterna för direkt förståelse av begär.",
+      "study": "/texts/anguttara-studies.html#an5-303-1152",
+      "comparison": "/texts/anguttara-studies.html#an5-303-1152"
+    },
+    {
+      "id": "an5-308-1152-repetition",
+      "label": "AN 5.308–1152 · Repetition series",
+      "ref": "AN 5.308–1152",
+      "original": "https://suttacentral.net/an5.308-1152/pli/ms",
+      "note": "Received abbreviated matrix, ten purposes including relinquishment.",
+      "noteSv": "Mottagen förkortad matris, tio syften däribland släppande.",
+      "study": "/texts/anguttara-studies.html#an5-303-1152",
+      "comparison": "/texts/anguttara-studies.html#an5-303-1152"
+    },
+    {
+      "id": "sn50-1-12-powers-relinquishment",
+      "label": "SN 50.1–12 · Five powers and relinquishment",
+      "ref": "SN 50.1–12",
+      "original": "https://suttacentral.net/sn50.1-12/pli/ms",
+      "note": "Powers developed based on seclusion, dispassion and cessation, maturing in relinquishment.",
+      "noteSv": "Krafterna utvecklas grundade på avskildhet, lidelsefrihet och upphörande, med släppande som mognad.",
+      "study": "/texts/anguttara-studies.html#an5-303-1152",
+      "comparison": "/texts/anguttara-studies.html#an5-303-1152"
     }
   ],
   "routes": [
