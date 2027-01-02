@@ -1727,3 +1727,8 @@ The 51 frozen-pair source routing from the previous checkpoint has been propagat
 ## DN 16 — verified prior fragment reviews reused, 2027-01-02
 
 [Reuse and dependencies](review-dn16-reused-fragments-20270102.md): GF20 CKM66 (25 displayed lines reviewed previously) and SF289 (six printed entries reviewed previously); no new original inspection or new witness count. GF20 full article and plates remain open. Existing Recognizing the True Dhamma and lay-teaching notes already cover authentication, Kd6 and SF225 findings; no duplicate reader passages. DN16 36/42 routed; overall 1033/1219, 186 unmapped. Six frozen DN16 rows remain, plus existing edition limitations. Verify live deployment separately.
+
+
+## DN 16 — final six frozen catalogue routes, 2027-01-02
+
+[Original-source and gap checkpoint](review-dn16-final-routing-20270102.md). SF268 is Waldschmidt Sondertext I, directly read in GRETIL and pinned SF245 Wal25.1–24; not a new independent witness. SF285 partial Sanskrit lines in exhibition catalogue p.9 confirm relinquishment/egg-shell verse and immediate earthquake sequence, not a fully preserved samāhita phrase; Wille full edition remains open. T1536.9 reused from prior direct lay-study review solely as later comparison; SHT5 partial, SF272 and SF54 locator only. DN16 42/42 routed (37 reviewed/bounded, five gap/mixed), overall 1039/1219 with 180 unmapped. No claim 42/42 fully collated. Update bilingual Jhāna reader and lay study coverage, preserve earlier open source gaps.

@@ -73,16 +73,16 @@
   ],
   "summary": {
     "frozen_pairs": 1219,
-    "indexed_pairs": 1033,
-    "unmapped_pairs": 186,
+    "indexed_pairs": 1039,
+    "unmapped_pairs": 180,
     "base_groups_with_index_records": 176,
-    "base_groups_all_pairs_mapped": 166,
+    "base_groups_all_pairs_mapped": 167,
     "base_groups_unmapped_entirely": 45,
     "routing_classes": {
       "review-record": 686,
-      "related-or-bounded-record": 263,
-      "unresolved-or-locator-only": 62,
-      "mixed-review-and-gap-records": 17,
+      "related-or-bounded-record": 265,
+      "unresolved-or-locator-only": 64,
+      "mixed-review-and-gap-records": 19,
       "screen-only": 5
     },
     "unmatched_source_records": 25
@@ -396,6 +396,11 @@
       "blob": "df43ba1dd7151cf23ea6f25f7458e08899c81f47",
       "base_revision": "0586f519f25ae7fc734f0ee2d0132d6c618ed42e",
       "scope": "Two reused original-source bounded records from other EBS projects, not fresh inspections; exact records and bibliography, limits and dependent project verification."
+    },
+    "review-dn16-final-routing-20270102.md": {
+      "blob": "856e44232549d5b718aaf2117fd541457b677f4c",
+      "base_revision": "a1af6925ecc3cdf942a3e8228aea072a492bbf54",
+      "scope": "Six final frozen DN16 rows; two bounded original/reused records, two partial/gap records, two unresolved locator records. Exact SF268 alias and SF285 primary excerpt found, no duplicate witness. Four source-level gaps plus earlier limitations remain."
     }
   },
   "review_references": [
@@ -5869,6 +5874,48 @@
       "status": "SF289 six Wille 2006 printed fragment entries previously directly reviewed, damaged and bounded Vajjian, householder, four truths, journey, Subhadra. No photo collation or full discourse; /89 reverse separate from SF296 recto.",
       "kind": "related-or-bounded-record",
       "notes": "Reused previous direct original source review at pinned EBS revision; not a new inspection."
+    },
+    {
+      "source": "review-dn16-final-routing-20270102.md",
+      "locator": "L8",
+      "status": "Exact alias Waldschmidt 1961 Sondertext I = SF245 Wal25.1–24, directly read GRETIL and registered Sanskrit digital text with supplies. Relic honours/confidence narrative not numbered attainment or independent witness. Printed apparatus not newly inspected.",
+      "kind": "related-or-bounded-record",
+      "notes": "Bounded edition/source reading or explicitly reused earlier reading; no independent witness count."
+    },
+    {
+      "source": "review-dn16-final-routing-20270102.md",
+      "locator": "L9",
+      "status": "Waldschmidt 1968a pp3–16, repr. 1989 pp232–245. M377 (T III M42), Murtuq, identified by Zin; Hartmann reports probable Dharmaguptaka relation. Original edition/folio not obtained.",
+      "kind": "unresolved-or-locator-only",
+      "notes": "Partial original or location-only record; unresolved source portions not reviewed."
+    },
+    {
+      "source": "review-dn16-final-routing-20270102.md",
+      "locator": "L10",
+      "status": "Direct Sanskrit excerpt Traces of Gandhāran Buddhism p9 fol2 recto lines1–3, corresponding to release of becoming formations and damaged egg-shell image DN16:3.10, SF245 Wal16.14–17.4. No preserved samāhita phrase in this excerpt; full Wille BMSC II pp17–24 and other fragment sides open.",
+      "kind": "mixed-review-and-gap-records",
+      "notes": "Partial original or location-only record; unresolved source portions not reviewed."
+    },
+    {
+      "source": "review-dn16-final-routing-20270102.md",
+      "locator": "L11",
+      "status": "Hartmann 1991 unpublished habilitation pp166–194, catalogue and bibliography. Exact edition not obtained.",
+      "kind": "unresolved-or-locator-only",
+      "notes": "Partial original or location-only record; unresolved source portions not reviewed."
+    },
+    {
+      "source": "review-dn16-final-routing-20270102.md",
+      "locator": "L12",
+      "status": "Reused prior EBS lay SHT IX p394 399.5/399.6, MPS34.29–37 and47.12–17; 399.3 p393 is MAV not MPS. Further components/collation remain open.",
+      "kind": "mixed-review-and-gap-records",
+      "notes": "Partial original or location-only record; unresolved source portions not reviewed."
+    },
+    {
+      "source": "review-dn16-final-routing-20270102.md",
+      "locator": "L13",
+      "status": "Prior EBS directly reviewed T26 443a26–445b13 eight liberations and445b22–446a18 eight mastery spheres. Later scholastic carrier, not early source for specific technical methods.",
+      "kind": "related-or-bounded-record",
+      "notes": "Bounded edition/source reading or explicitly reused earlier reading; no independent witness count."
     }
   ],
   "pairs": [
@@ -18416,6 +18463,78 @@
       "refs": [
         816
       ]
+    },
+    {
+      "base": "dn16",
+      "witness": "sf268",
+      "inventory": [
+        "parallel-03.json",
+        99
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        817
+      ]
+    },
+    {
+      "base": "dn16",
+      "witness": "sf272",
+      "inventory": [
+        "parallel-04.json",
+        0
+      ],
+      "routing_class": "unresolved-or-locator-only",
+      "refs": [
+        818
+      ]
+    },
+    {
+      "base": "dn16",
+      "witness": "sf285",
+      "inventory": [
+        "parallel-04.json",
+        1
+      ],
+      "routing_class": "mixed-review-and-gap-records",
+      "refs": [
+        819
+      ]
+    },
+    {
+      "base": "dn16",
+      "witness": "sf54",
+      "inventory": [
+        "parallel-04.json",
+        3
+      ],
+      "routing_class": "unresolved-or-locator-only",
+      "refs": [
+        820
+      ]
+    },
+    {
+      "base": "dn16",
+      "witness": "sht-sutta5",
+      "inventory": [
+        "parallel-04.json",
+        4
+      ],
+      "routing_class": "mixed-review-and-gap-records",
+      "refs": [
+        821
+      ]
+    },
+    {
+      "base": "dn16",
+      "witness": "t1536.9",
+      "inventory": [
+        "parallel-04.json",
+        7
+      ],
+      "routing_class": "related-or-bounded-record",
+      "refs": [
+        822
+      ]
     }
   ],
   "base_routing": [
@@ -18849,9 +18968,9 @@
     {
       "base": "dn16",
       "total": 42,
-      "matched": 36,
-      "review": 35,
-      "gap": 1
+      "matched": 42,
+      "review": 37,
+      "gap": 5
     },
     {
       "base": "dn17",
@@ -20155,5 +20274,5 @@
       "sf63": "Hartmann 1991: 258–260"
     }
   },
-  "next": "Continue DN16's six remaining frozen relation rows: sf268, sf272, sf285, sf54, sht-sutta5, t1536.9. GF20 and SF289 prior direct source reviews reused; complete GF20 article/plates remain open. Verified Recognizing the True Dhamma and lay study already contain EĀ28.5, Kd6 and SF225 distinctions; no duplication. Resolve MN128 reader-branch register-copy and environment checks and integrate without overwriting concurrent research; then verify deployment. MN22 all frozen rows routed; Senior 5 CKM237 original Glass 2007 p.136 ll.18–19 remains unreviewed. Continue remaining unmapped groups (DN16 next large group after checking existing research). The Gilgit electronic edition and printed SHT VI1384 evidence are recovered; exact print apparatus or recurrent occurrence remains qualified. Pursue exact Catuṣpariṣatsūtra II.8, SF259 Wal10.8 printed edition, SHT33 nominated loci, SHT V pp.266f (VII1714 reference), MN86 exact Enomoto 1994, SHT I160c and VI1561; DN14, MN85 and MN66 edition gaps remain open. Verify deployment separately; a mapped relation is not a completion measure."
+  "next": "DN16 all 42 frozen rows routed; do not close research until SF272 M377 edition, SF54 Hartmann pp166–194, SF285 complete Wille edition, SHT Sūtra 5 remaining components, GF20 article/plates and other earlier source limits resolved where possible. Continue remaining 180 unmapped rows, prioritize largest uncovered base families, and reuse existing EBS work. Exact SF268 alias and SF285 partial original found; related lay record synchronized. Resolve MN128 reader-branch register-copy and environment checks and integrate without overwriting concurrent research; then verify deployment. MN22 all frozen rows routed; Senior 5 CKM237 original Glass 2007 p.136 ll.18–19 remains unreviewed. Continue remaining unmapped groups (DN16 next large group after checking existing research). The Gilgit electronic edition and printed SHT VI1384 evidence are recovered; exact print apparatus or recurrent occurrence remains qualified. Pursue exact Catuṣpariṣatsūtra II.8, SF259 Wal10.8 printed edition, SHT33 nominated loci, SHT V pp.266f (VII1714 reference), MN86 exact Enomoto 1994, SHT I160c and VI1561; DN14, MN85 and MN66 edition gaps remain open. Verify deployment separately; a mapped relation is not a completion measure."
 }
