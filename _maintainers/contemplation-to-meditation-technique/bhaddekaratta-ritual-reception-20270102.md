@@ -41,3 +41,6 @@ Legacy verse anchors omit final lines of the four stanzas in current Bilara segm
 
 ## 5. Residual queue
 Holz pp.125–126 Tibetan catalogues identify Q599 96b3–98b8 and Q979 171a7–173b5, Berlin B320/973, Cone C604/952, Lithang J253, Urga, Ragya, Stok and other editions. Obtain Q focal folios and compare wording; extent of other edition access to be recorded separately. Check original photographs SHT III816 and SI2044 and any accessible quotation in Bhāvanākramasūtrasamuccaya and Akṣayamatinirdeśaṭīkā (identification uncertain). Direct Pāli print collation, edition apparatus, additional verse carriers remain distinct from the present online readings. No historical chain demonstrating formation of mandatory exclusive technical meditation established. Propagate via coordinated #130, #82, #90 and Comparative Studies; do not overwrite concurrently owned pages.
+
+## G09b superseding edition update
+[Q599/Q979 and SHT III816 review](bhaddekaratta-peking-edition-review-20270102.md): all 11 Peking folio images inspected at focal loci and original SHT III pp.31–33 and plate 11 directly checked. Q599/D617/D974 vs Q979/D313 wording distinction confirmed; SI2044 photo, other editions, quotations and Pāli print collation remain open. No new independent early discourse is counted.
