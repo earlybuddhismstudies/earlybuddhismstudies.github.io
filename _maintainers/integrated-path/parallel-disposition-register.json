@@ -2,7 +2,7 @@
   "schema_version": 1,
   "study": "one-path-many-perspectives",
   "issue": 90,
-  "scope": "Endpoint disposition audit for 46 explicitly bounded families or related-target subfamilies, including contextual Arthavistara inventory; not all project families. Exact frozen keys, both directions, body and sectional relations included where indexed; newly identified owner leads explicitly labeled. Duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation. Dispositions are not a count of independent recensions. All currently inventoried AvDh edition leads have dispositions; unread separate editions, wider target discovery and independent specialist collation are not exhausted.",
+  "scope": "Endpoint disposition audit for 51 explicitly bounded families or related-target subfamilies, including contextual Arthavistara inventory; not all project families. Exact frozen keys, both directions, body and sectional relations included where indexed; newly identified owner leads explicitly labeled. Duplicate directional or anchor aliases consolidated only where noted. Does not claim manuscript or apparatus review merely from electronic text. Evidence status is distinct from catalogue relation. Dispositions are not a count of independent recensions. All currently inventoried AvDh edition leads have dispositions; unread separate editions, wider target discovery and independent specialist collation are not exhausted.",
   "parallel_revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
   "primary_revision": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
   "status_vocabulary": {
@@ -4634,15 +4634,499 @@
           "scope": "Direct SHT II pp36–40 (1968), X502 fol95, https://content.staatsbibliothek-berlin.de/dc/187941239X-0050/full/full/0/default.jpg through https://content.staatsbibliothek-berlin.de/dc/187941239X-0054/full/full/0/default.jpg. V1 belongs to NidSa11, V2 uddāna tail and new discourse. V2–10 names Mūṣila, Nārada, Śreṣṭha, Ānanda, damaged Pāṭaliputra, repeated personal knowledge (saṃmyakpratyātmajñāna), positive causal links birth/aging-death, upādāna/bhava, feeling/craving and six bases/contact; middle links partly preserved, full twelve inferred by editor not intact. R1–4 cessation links, written satyām in R1 requires editorial correction to asatyām; phrase bhavanirodhād ... śāṃtaṃ nirvvāṇaṃ. R5–8 interlocutor Śreṣṭha, contrast with arhān kṣīṇāśrava and challenge of consistency; explicit negative response in lacuna, editor supplies from Chinese/Pāli; R9–10 well on wilderness road, knows water exists and cannot touch with body (final verb damaged). Ending lost; p38 note1 explicitly says rest of synopsis from Chinese. Neither a full Sanskrit received text nor named attainment/fruit. SHT II pl140–141 not independently collated."
         }
       ]
+    },
+    {
+      "seeds": [
+        "an5.205",
+        "an5.206",
+        "an9.63–92 (16 received units; 30 numbered locators)"
+      ],
+      "notes": "Pinned sc-data relationship/parallels.json 9bb38e61575182ffecc36158a3a49655cdc4a6c5, verified Git blob 9c9c617472d192aa068e6305de091888e1d240d4; exact regex for an5.205/206 and an9.63–92, three zero-based rows 465/466/875; all distinct endpoints assigned, directional/aggregate aliases consolidated explicitly. AN9 range members included by actual carriers; no direct parallel indexed for other AN9.63–92 entries in this frozen index; this is not global absence. Owner AN5.205–206 dossiers reused; 16 received AN9 roots directly reread. Later analytical carriers excluded from independent EBT count despite source-owner reading. SF107 exact partial text contextual lead, no missing passages reconstructed.",
+      "endpoints": [
+        {
+          "id": "an9.63",
+          "relationship": "received Pāli chapter witness / contextual repetition",
+          "status": "reviewed",
+          "evidence": "IP-163",
+          "scope": "Direct pinned received root (blob 840bdf29ecc4ff8101ecb17a7351db4604cd7b99); weaknesses in ethical training (five precept breaches), four establishments for abandonment, received repetitions retained. "
+        },
+        {
+          "id": "an9.64",
+          "relationship": "received Pāli chapter witness / contextual repetition",
+          "status": "reviewed",
+          "evidence": "IP-163",
+          "scope": "Direct pinned received root (blob 0e4b8addbd69c4874a3c97a85ef0202044e3af15); five hindrances, four establishments for abandonment, received repetitions retained. "
+        },
+        {
+          "id": "an9.65",
+          "relationship": "received Pāli chapter witness / contextual repetition",
+          "status": "reviewed",
+          "evidence": "IP-163",
+          "scope": "Direct pinned received root (blob 77f79c5492612f389becd3f94d35d0d59c8296f6); five sensual strands, four establishments for abandonment, received repetitions retained. "
+        },
+        {
+          "id": "an9.66",
+          "relationship": "received Pāli chapter witness / contextual repetition",
+          "status": "reviewed",
+          "evidence": "IP-163",
+          "scope": "Direct pinned received root (blob a7d5a4dece67fd33531cb48a3433cf1e0d9ec8f4); five aggregates subject to grasping, four establishments for abandonment, received repetitions retained. 1.3 five named upādānakkhandhā, 2.1 explicit pahānāya; compare SN22.48/SĀ55 and MN28/MĀ30, do not conflate khandha and upādānakkhandha. "
+        },
+        {
+          "id": "an9.67",
+          "relationship": "received Pāli chapter witness / contextual repetition",
+          "status": "reviewed",
+          "evidence": "IP-163",
+          "scope": "Direct pinned received root (blob 84b2d6867deb148bea0c8a30be2500e901786748); five lower fetters, four establishments for abandonment, received repetitions retained. "
+        },
+        {
+          "id": "an9.68",
+          "relationship": "received Pāli chapter witness / contextual repetition",
+          "status": "reviewed",
+          "evidence": "IP-163",
+          "scope": "Direct pinned received root (blob e3427d402b9c759dfe93823d9d250933990b2648); five destinations, four establishments for abandonment, received repetitions retained. "
+        },
+        {
+          "id": "an9.69",
+          "relationship": "received Pāli chapter witness / contextual repetition",
+          "status": "reviewed",
+          "evidence": "IP-163",
+          "scope": "Direct pinned received root (blob f14eb87ebccad9c9ba8c295d2b817d760b5d2b18); five stinginesses, four establishments for abandonment, received repetitions retained. "
+        },
+        {
+          "id": "an9.70",
+          "relationship": "received Pāli chapter witness / contextual repetition",
+          "status": "reviewed",
+          "evidence": "IP-163",
+          "scope": "Direct pinned received root (blob 808fb70ec95686530bbe3b8c5038477a12214c99); five higher fetters, four establishments for abandonment, received repetitions retained. "
+        },
+        {
+          "id": "an9.71",
+          "relationship": "received Pāli chapter witness / contextual repetition",
+          "status": "reviewed",
+          "evidence": "IP-163",
+          "scope": "Direct pinned received root (blob 6780f2589ed7286e6c63277fc7a7d605300efede); five mental stumps, four establishments for abandonment, received repetitions retained. "
+        },
+        {
+          "id": "an9.72",
+          "relationship": "received Pāli chapter witness / contextual repetition",
+          "status": "reviewed",
+          "evidence": "IP-163",
+          "scope": "Direct pinned received root (blob 62bddab65c83e51b20dfbccf1f84ee58ed39cba8); five mental bonds, four establishments for abandonment, received repetitions retained. 4.1–4 ten-object mnemonic."
+        },
+        {
+          "id": "an9.73",
+          "relationship": "received Pāli chapter witness / contextual repetition",
+          "status": "reviewed",
+          "evidence": "IP-163",
+          "scope": "Direct pinned root blob 2d521b636f4f88d23b7183cb69b90bc71fcc448e; first (weaknesses of training) anchor; four right efforts, including generating and maintaining kusala; abbreviated objects retained. "
+        },
+        {
+          "id": "an9.74-81",
+          "relationship": "received Pāli chapter witness / contextual repetition",
+          "status": "bounded",
+          "evidence": "IP-163",
+          "scope": "Direct pinned root blob 056681332bdb71eb28accd7710ccc4cfa04676bc; sole body 1.1 directs expansion as satipaṭṭhānavagga using four right efforts. Eight numbered locators, not eight separately surviving full texts. AN9.76 aggregates and 9.81 stumps are ordinal scope, no invented expanded wording."
+        },
+        {
+          "id": "an9.82",
+          "relationship": "received Pāli chapter witness / contextual repetition",
+          "status": "reviewed",
+          "evidence": "IP-163",
+          "scope": "Direct pinned root blob 5eac28906c4542858ffd75ac2597d416ea4d1656; last (mental bonds) anchor; four right efforts, including generating and maintaining kusala; abbreviated objects retained. "
+        },
+        {
+          "id": "an9.83",
+          "relationship": "received Pāli chapter witness / contextual repetition",
+          "status": "reviewed",
+          "evidence": "IP-163",
+          "scope": "Direct pinned root blob 98a8c42ed69011f8b6bdae925b06ab338d03f840; first (weaknesses of training) anchor; four bases of spiritual power, named collectedness and striving; abbreviated objects retained. "
+        },
+        {
+          "id": "an9.84-91",
+          "relationship": "received Pāli chapter witness / contextual repetition",
+          "status": "bounded",
+          "evidence": "IP-163",
+          "scope": "Direct pinned root blob c2a948fcf383ae9efa0ff154d680541fac5fe825; sole body 1.1 directs expansion as satipaṭṭhānavagga using four bases of spiritual power. Eight numbered locators, not eight separately surviving full texts. AN9.86 aggregates and 9.91 stumps are ordinal scope, no invented expanded wording."
+        },
+        {
+          "id": "an9.92",
+          "relationship": "received Pāli chapter witness / contextual repetition",
+          "status": "reviewed",
+          "evidence": "IP-163",
+          "scope": "Direct pinned root blob 5a5cf6b18213946d4f2c9a6b86ae9647fff27039; last (mental bonds) anchor; four bases of spiritual power, named collectedness and striving; abbreviated objects retained. 3.1–4 explicit corresponding application of all three groups."
+        },
+        {
+          "id": "an5.205",
+          "relationship": "seed / whole received",
+          "status": "reviewed",
+          "evidence": "IP-163",
+          "scope": "Source-owner direct reading reused from _maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md; five stumps, noninclination formula; exact AN9.71 comparison."
+        },
+        {
+          "id": "an5.206",
+          "relationship": "seed / whole received",
+          "status": "reviewed",
+          "evidence": "IP-163",
+          "scope": "Source-owner direct reading reused from _maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md; five bonds, noninclination formula; AN9.72/82/92 comparison."
+        },
+        {
+          "id": "mn16 / mn16#3.1-#7.1 / mn16#8.1-#12.1",
+          "relationship": "whole / sectional / reverse resemblance",
+          "status": "reviewed",
+          "evidence": "IP-163",
+          "scope": "Source-owner direct reading reused from _maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md; whole MN16, two lists and positive reversal 15–24.4; 26 develops bases and effort; no identity or final attainment from non-obstruction. aliases consolidated."
+        },
+        {
+          "id": "ma206 / ma206#t0780b19-#t0780b26 / ma206#t0780b27-#t0780c25",
+          "relationship": "whole / sectional / reverse resemblance",
+          "status": "reviewed",
+          "evidence": "IP-163",
+          "scope": "Source-owner direct reading reused from _maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md; full T I780b16–781b19, two fivefold sets vary (precepts/instruction, nonreceptiveness, distraction, small attainment), positive reversal and fifteen factors. aliases consolidated."
+        },
+        {
+          "id": "ea51.4 / ea51.4#t0817a17-#t0817b04 / ea51.4#t0817b05-#t0817b13",
+          "relationship": "whole / sectional / reverse resemblance",
+          "status": "reviewed",
+          "evidence": "IP-163",
+          "scope": "Source-owner direct reading reused from _maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md; full T II817a16–c18, lists differ (unrepented breach and heaven-directed practice; laziness, sleep, unsettled mind, unguarded faculties, preference for marketplace), hen simile and human/heavenly rebirth. aliases consolidated."
+        },
+        {
+          "id": "dn33#2.1.76",
+          "relationship": "sectional / reverse resemblance",
+          "status": "bounded",
+          "evidence": "IP-163",
+          "scope": "Source-owner direct reading reused from _maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md; DN33:2.1.76–83 five stumps and formula"
+        },
+        {
+          "id": "dn33#2.1.84",
+          "relationship": "sectional / reverse resemblance",
+          "status": "bounded",
+          "evidence": "IP-163",
+          "scope": "Source-owner direct reading reused from _maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md; DN33:2.1.84–94 five bonds"
+        },
+        {
+          "id": "dn34#1.6.23",
+          "relationship": "sectional / reverse resemblance",
+          "status": "bounded",
+          "evidence": "IP-163",
+          "scope": "Source-owner direct reading reused from _maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md; DN34:1.6.23–35 stumps classified decline factors"
+        },
+        {
+          "id": "da10#t0053c07-#t0053c13",
+          "relationship": "sectional / reverse resemblance",
+          "status": "bounded",
+          "evidence": "IP-163",
+          "scope": "Source-owner direct reading reused from _maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md; T I53c07–13 five decline factors, different list"
+        },
+        {
+          "id": "an10.14#2.1-#3.1",
+          "relationship": "sectional / reverse resemblance",
+          "status": "bounded",
+          "evidence": "IP-163",
+          "scope": "Source-owner direct reading reused from _maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md; 2.1–3.7 five stumps and noninclination, wider growth/decline and moon simile"
+        },
+        {
+          "id": "an10.14#4.1-#5.1",
+          "relationship": "sectional / reverse resemblance",
+          "status": "bounded",
+          "evidence": "IP-163",
+          "scope": "Source-owner direct reading reused from _maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md; 4.1–5.7 five bonds and noninclination, wider growth/decline"
+        },
+        {
+          "id": "t1536.6#t0416b29 / t1536.6#t0418a13",
+          "relationship": "later analytical carrier / sectional",
+          "status": "excluded",
+          "evidence": "IP-163",
+          "scope": "Source-owner direct reading reused from _maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md; T XXVI416b29–c21, 418a13–b18; lists compare with MĀ, not independent early sutta authority. Both loci retained."
+        },
+        {
+          "id": "vb17#240.1 / vb17#241.1",
+          "relationship": "later analytical carrier / sectional",
+          "status": "excluded",
+          "evidence": "IP-163",
+          "scope": "Source-owner direct reading reused from _maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md; both loci directly reviewed as later analytical carrier; list without noninclination refrain, not independent early authority."
+        },
+        {
+          "id": "sf107#mit5.5",
+          "relationship": "unindexed contextual Sanskrit fragment",
+          "status": "bounded",
+          "evidence": "IP-163",
+          "scope": "Source-owner direct reading reused from _maintainers/anguttara/an5-respect-obstructions-and-daily-practice-20270102.md; direct surviving vicikitsati, nādhimucyate na saṁ-, fellow-practitioner reproach traces; heading and much wording supplied, no fivefold complete list."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "mn28",
+        "ma30"
+      ],
+      "notes": "Pinned relation rows 895, 6795, 6806; whole pair, saw-simile section and later mention differentiated. Earlier IP-12/27/30/33–35 source-owner results reused; relevant loci rechecked.",
+      "endpoints": [
+        {
+          "id": "mn28",
+          "relationship": "whole",
+          "status": "reviewed",
+          "evidence": "IP-164",
+          "scope": "Pinned primary blob 46ba0b68606a0347d6d672e1100c6dc35765c87f; 2.1–4 all kusala encompassed by four truths; 9 and 24 non-hostility, effort, sati, tranquillity and collectedness; 26 house convention; 28 and 38 aggregates conditionally arisen, attachment as origin and abandoning desire as cessation. Earlier full reading reused."
+        },
+        {
+          "id": "ma30",
+          "relationship": "whole",
+          "status": "reviewed",
+          "evidence": "IP-164",
+          "scope": "Pinned primary blob 3be441ca15d281fd848f51aede8a19d9a1998621; T I464b19–467a28; four truths and elements, conditional painful/pleasant contact, impermanence, compassion and mettā after saw quotation; 467a09–24 shared dependent-arising/aggregate link; ends disenchantment, dispassion, liberation and knowledge rather than MN28's concluding formulation. Earlier full reading reused."
+        },
+        {
+          "id": "mn21#20.1",
+          "relationship": "sectional",
+          "status": "bounded",
+          "evidence": "IP-164",
+          "scope": "Pinned primary blob 8388da261c4b895776318e7c9caf64c2ec63f7f5; 20.1–5 saw quotation, non-hostile mind, no evil speech, compassion and limitless mettā, not entire-discourse equivalence."
+        },
+        {
+          "id": "mn28#24.1 / mn28#9.1",
+          "relationship": "sectional aliases",
+          "status": "bounded",
+          "evidence": "IP-164",
+          "scope": "Pinned primary blob 46ba0b68606a0347d6d672e1100c6dc35765c87f; Direct both saw loci, Pāli quotation shorter than MĀ30; not two additional full witnesses."
+        },
+        {
+          "id": "kv22.8#2.1-#3.1",
+          "relationship": "later mention",
+          "status": "excluded",
+          "evidence": "IP-164",
+          "scope": "Index mention row 6806 to MN28:26.1; later analytical text not independent EBT witness; no new reading claimed."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "sn22.48",
+        "sa55"
+      ],
+      "notes": "Rows 1762 and 7187: distinguish aggregate from grasping aggregate, later mention excluded.",
+      "endpoints": [
+        {
+          "id": "sn22.48",
+          "relationship": "whole",
+          "status": "reviewed",
+          "evidence": "IP-164",
+          "scope": "Pinned primary blob 67e29ae30cab698ce75daf817087c3c6edb5723e; 1.2–2.7 distinguishes khandha from sāsava upādāniya aggregates; no claim that all experience is to cease."
+        },
+        {
+          "id": "sa55",
+          "relationship": "whole",
+          "status": "reviewed",
+          "evidence": "IP-164",
+          "scope": "Pinned primary blob 1ffdc0c732bdf203754e7fc830a0523954cad813; T II13b14–24 distinction 陰 / 受陰, 有漏、是取, explicitly adds arising lust, hate, delusion and other defilements; not identical lexical definition."
+        },
+        {
+          "id": "kv1.6#90.1",
+          "relationship": "later mention",
+          "status": "excluded",
+          "evidence": "IP-164",
+          "scope": "Index mention row 7187; not independent early discourse authority; no new reading claimed."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "sn56.13",
+        "sn56.14",
+        "sn22.105",
+        "sa71"
+      ],
+      "notes": "Rows 175/1723 whole and related ariyāvāsa parallels; no frozen direct row for either SN56.13 or SN56.14; SĀ233 already dispositioned IP-119 in SN35.107/SN12.44 family (row 1876), not double-counted. Structural analogy is not body identity.",
+      "endpoints": [
+        {
+          "id": "sn56.13",
+          "relationship": "received Pāli / structural comparison",
+          "status": "reviewed",
+          "evidence": "IP-164",
+          "scope": "Pinned primary blob 5198efe10a2d6bd7da28fd3d96d75d81199f8921; 2–6 five grasping aggregates as dukkha, renewed-existence craving, cessation and eightfold path; task to apply oneself to four truths."
+        },
+        {
+          "id": "sn56.14",
+          "relationship": "received Pāli / structural comparison",
+          "status": "reviewed",
+          "evidence": "IP-164",
+          "scope": "Pinned primary blob 5eb983c404f1be3c188cc4a3e6103df349b28424; 2–6 six internal sense fields as dukkha, otherwise same truth definitions and application."
+        },
+        {
+          "id": "sn22.105",
+          "relationship": "whole",
+          "status": "reviewed",
+          "evidence": "IP-164",
+          "scope": "Pinned primary blob c18970a8d660a4cb47cbdcc32b5e250cbf13c355; 1.2–18 sakkāya as five grasping aggregates; origin renewed-existence craving, cessation its cessation, eightfold path."
+        },
+        {
+          "id": "sa71",
+          "relationship": "whole",
+          "status": "reviewed",
+          "evidence": "IP-164",
+          "scope": "Pinned primary blob 6be555acae8144b762e37fce14b54931285084b1; T II18b29–19a04 有身 as five grasping aggregates, same fourfold treatment; variants specify four tasks and arahant outcomes; last ten-member summary contextualizes related ariyāvāsa pair."
+        },
+        {
+          "id": "an10.20",
+          "relationship": "related full discourse / formula",
+          "status": "reviewed",
+          "evidence": "IP-164",
+          "scope": "Pinned primary blob 1d444b1ac95ab2f127c381fd20b54d7397da2d48; 2–13 ten noble dwellings; senses equanimity with sati and comprehension, five hindrances, fourth jhāna, release from greed hate delusion; parallels SĀ71 final list, not its fourfold body."
+        },
+        {
+          "id": "ea46.2",
+          "relationship": "related full discourse / formula",
+          "status": "reviewed",
+          "evidence": "IP-164",
+          "scope": "Pinned primary blob b5103341c4235072cdce06ef9d92511b5d8eee78; T II775c20–776a18 ten noble dwellings; five fetters, six weighty principles, four bases of spiritual power and wisdom-release defined as knowing four truths; divergent details from AN10.20."
+        }
+      ]
+    },
+    {
+      "seeds": [
+        "mn38",
+        "ma201",
+        "ea21.3",
+        "sht-sutta48"
+      ],
+      "notes": "Frozen relationship rows 722/906 (body), 863/905 (MN148 family already IP-14/48/49/#82), 5817/5893/5894/5897/6032/6732 (additional formula endpoints below), 6079/6094 (sense-restraint and later mentions already in MN107 family IP-106/107; mn107#4.1 is seed anchor directly rechecked), 6735 later mention. All relevant endpoints accounted across these families, no double-count of previously reviewed aliases. Earlier direct printed and facsimile work IP-49/53 reused; do not revive resolved access gap. Nonindexed peripheral quotation leads excluded as independent EBT parallels, not claim read.",
+      "endpoints": [
+        {
+          "id": "mn38",
+          "relationship": "whole",
+          "status": "reviewed",
+          "evidence": "IP-165",
+          "scope": "Pinned received root 6e35868d579d45c23e5e95e76aa345f81f69c687; Reuse IP-33/34 complete original, direct reread 28–40; conditioned consciousness, nonappropriation of view, nutriments, gradual training, changing response to feeling; three feeling tones remain, delight ceases."
+        },
+        {
+          "id": "ma201",
+          "relationship": "whole",
+          "status": "reviewed",
+          "evidence": "IP-165",
+          "scope": "Reuse IP-33/34 direct whole CBETA T I766b28–770a06 (SHA256 898e6c22a994cd098c73d62f01dc84ae87c2eb78c69ebeec35adda7c7dfb43f0). Shared conditional consciousness and nonappropriation; no intervening detailed gradual-training sequence, no general formula at precisely MN38:19/22."
+        },
+        {
+          "id": "ea21.3",
+          "relationship": "resembling / conception",
+          "status": "reviewed",
+          "evidence": "IP-165",
+          "scope": "Reuse IP-35 entire original CBETA T II602c16–603a14 (SHA256 844d1acba6bc73cd04ddbf09283f98d16c0ca18d8497821dc562b2013d087487); conception only, not shared Sāti dispute or mindfulness/path."
+        },
+        {
+          "id": "sht-sutta48 / SHT V 1114 / SHT V 1166",
+          "relationship": "fragmentary whole-family / constituent aliases",
+          "status": "bounded",
+          "evidence": "IP-165",
+          "scope": "IP-49 direct printed pp108–109 (scans120–121) and 162–163 (174–175); Svāti and conditional consciousness/replies, damaged and editorially supplemented. Same script type, no independent recension count; IP-53 supplements and plates separately bounded."
+        },
+        {
+          "id": "SHT VII p284 / SHT VIII p197",
+          "relationship": "supplemental apparatus",
+          "status": "bounded",
+          "evidence": "IP-165",
+          "scope": "IP-53 direct scans298/211 respectively; B4 (abhyā)ca[kṣasv]a supplement, B1/B3 =a[n](a)[n]yat* / (ana)nyat* suggestions. Not independent witnesses."
+        },
+        {
+          "id": "SHT V plates 46 / 68",
+          "relationship": "facsimile scope",
+          "status": "bounded",
+          "evidence": "IP-165",
+          "scope": "IP-53 direct scans434/456; visually checked only labelled A/B object identity and damaged surfaces, not new palaeographic transcription."
+        },
+        {
+          "id": "an10.176#25.1 / mn38#33.1",
+          "relationship": "sectional formula",
+          "status": "bounded",
+          "evidence": "IP-165",
+          "scope": "Pinned received root 5b8f6c3f7dd01952890e2ffcb163eb1dff4ab6bc; AN10.176:25.1–2 and MN38:33.1 non-killing, compassion for living beings; AN sets bodily purity in lay/ethical discourse, MN monastic gradual training. No whole-body equivalence."
+        },
+        {
+          "id": "mn38#31.1-#33.8 / mn38#34.1-#39.1 / mn38#37.1-#39.1 / mn38#wp28-#wp29",
+          "relationship": "sectional anchors consolidated",
+          "status": "bounded",
+          "evidence": "IP-165",
+          "scope": "Pinned received root 6e35868d579d45c23e5e95e76aa345f81f69c687; Direct 28–39: child play, five strands; emergence of Tathāgata, going forth, ethics, contentment, restraint, clear comprehension, seclusion, hindrance abandonment and four jhānas. Preserve abbreviated third and fourth attainment formula; 40 changes response to feeling. wp28–29 mapped to 28–29 by actual material."
+        },
+        {
+          "id": "dn2#39.5-#45.1 / dn2#63.1-#81.1",
+          "relationship": "sectional anchors",
+          "status": "bounded",
+          "evidence": "IP-165",
+          "scope": "Pinned received root eb373b3ecc8109896b27a424e3c00e623ad349c7; 39.5–45 virtue and ordination; 63–81 ethics, sense restraint, comprehension BEFORE contentment, seclusion, hindrance similes and four jhānas. DN differs in order and elaboration."
+        },
+        {
+          "id": "mn27#11.1-#13.8 / mn27#14.1-#22.1 / mn27#17.1-#25.1",
+          "relationship": "sectional anchors",
+          "status": "bounded",
+          "evidence": "IP-165",
+          "scope": "Pinned received root 52d897cd9d393372ea6a0117db645595ac696232; 11–25 going forth, restraint, four jhānas plus three knowledges; training is elephant-footprint evidence rather than MN38 response transition."
+        },
+        {
+          "id": "mn76#35-42.1-#46.1",
+          "relationship": "sectional anchor",
+          "status": "bounded",
+          "evidence": "IP-165",
+          "scope": "Pinned received root c50291ba5fb1c0181beb28eced14202e6597ac5d; 35–42 compressed with ellipsis between Tathāgata and hindrance abandonment; 43–46 jhānas plus teacher-worthiness refrain, not reconstructed full middle. Earlier 35–42.1 itself already IP-107."
+        },
+        {
+          "id": "mn94#13.1-#16.7 / mn94#17.1-#22.1 / mn94#20.1-#28.1",
+          "relationship": "sectional anchors",
+          "status": "bounded",
+          "evidence": "IP-165",
+          "scope": "Pinned received root 0491d9fcbc4388af248a5ae6b05a0eeaf04e7cf7; 13–28 non-torment of self and others, going forth, restraint, hindrances, jhānas, three knowledges, distinct framing."
+        },
+        {
+          "id": "mn101#30.1-#32.1 / mn101#34.1-#41.1 / mn101#36.1-#44.1",
+          "relationship": "sectional anchors",
+          "status": "bounded",
+          "evidence": "IP-165",
+          "scope": "Pinned received root 28b3c405c7996d072b838dbd3e4d3aa94b1bd78f; 30–44 gradual practice through three knowledges; context of critique of ascetic suffering, no equivalence between jhāna and immediate destruction of influxes."
+        },
+        {
+          "id": "an10.99#8.1-#18.1 / an10.99#19.1-#30.1 / an10.99#6.1-#7.1",
+          "relationship": "sectional anchors",
+          "status": "bounded",
+          "evidence": "IP-165",
+          "scope": "Pinned received root 03ca7929a93e98ad6052a229fc34dbdf44ee4b4e; 6–7 child play and five strands; 8–30 ordination, expanded ethics, seclusion and jhānas. 25/27/29 explicitly not yet attained own goal; 31 proceeds to formless attainment. Shared gradual language not identical endpoint."
+        },
+        {
+          "id": "an4.198#13.1-#14.1",
+          "relationship": "sectional anchor",
+          "status": "bounded",
+          "evidence": "IP-165",
+          "scope": "Pinned received root baa89ea741b6860a2e0706c72fbe6c4785cfe3c4; 13–14 ethical restraint, contentment, comprehension, five hindrances, abbreviated four jhānas, then three knowledges and four truths/influxes. Not four jhānas alone equal liberation."
+        },
+        {
+          "id": "mn51#18.1-#26.1",
+          "relationship": "sectional anchor",
+          "status": "bounded",
+          "evidence": "IP-165",
+          "scope": "Pinned received root a59e8f4a7847255dca3504e15b085e08657d8721; 18–26 seclusion through four jhānas and three knowledges; not the explicit MN38 feeling-to-grasping sequence."
+        },
+        {
+          "id": "pp2.4#127.1-#131.1",
+          "relationship": "later mention",
+          "status": "excluded",
+          "evidence": "IP-165",
+          "scope": "Row 6735 later analytical Puggalapaññatti mention, not independent early discourse authority, no original reread claimed."
+        },
+        {
+          "id": "T1537 T XXVI507c8 / ms4737 5v10, 6r1 / T1558–1559 / D4094 ju110a3 / Q5595 tu126a1 / T1435 / T212 T IV734c16",
+          "relationship": "non-indexed later quotation/comparative leads",
+          "status": "excluded",
+          "evidence": "IP-165",
+          "scope": "IP-35 secondary references Anālayo notes227/242: later analytical/other quotation context, not independently established full EBT witness; no direct original reading claimed or doctrinal weight assigned. Reopen individually only if source-owner establishes a discrete early quotation or textual witness."
+        }
+      ]
     }
   ],
   "counts": {
-    "families": 46,
+    "families": 51,
     "endpoint_dispositions_including_seed_groups_aliases_and_exclusions": {
-      "reviewed": 187,
-      "bounded": 317,
+      "reviewed": 219,
+      "bounded": 341,
       "unavailable": 40,
-      "excluded": 49,
+      "excluded": 55,
       "pending": 0
     }
   },
@@ -4675,6 +5159,9 @@
     "IP-158: six AvDh printed groups bounded, three OCR-only print readings subsequently visually checked IP-159. IP-159: rKTs K318 edition catalogue expanded by 18 entries; H322, N303, Q984 and S177 directly bounded; 16 newly inventoried edition/apparatus leads pending. Continue exact visual readings; no whole-corpus or final-publication claim.",
     "IP-160: Cone, Lithang, Ragya, Tashiyangtse, Urga, Ulaanbaatar, Shey selected images and Chizhing e-text bounded. 8 pending access targets A/B/Dr/Dd/Dk/Np/Pj/Pz. EAP archive server 202 empty, no original claim; alternate public routing and Pedurma apparatus, Berlin/NPM access next. Chizhing stops mid-list electronically, original ending unverified.",
     "IP-161: Pedurma selected text/apparatus, Dodedrak, Dongkarla, Neyphug, Phajoding Ogmin and Khangsang selected original images now bounded; Chizhing original end resolves electronic truncation. Berlin and Dragon exact original access unavailable. Dongkarla final catalogue folio unmapped; no absence inferred. Zero pending in 46 inventoried groups, not exhaustive source discovery or collation. Exact missing pages and live publication remain open.",
-    "IP-162: Peking Q5595 thu80b–83a including adjacent separate 83b discourse; Q5561 sha24a–25a exact excerpt now bounded by direct electronic text and selected images. Retain four/five contact inquiry differences, differentiated city mapping, six/eight impermanence list differences, not independent recensions. 40 unavailable entries remain; no pending scoped dispositions. Continue source access and cross-study final review."
+    "IP-162: Peking Q5595 thu80b–83a including adjacent separate 83b discourse; Q5561 sha24a–25a exact excerpt now bounded by direct electronic text and selected images. Retain four/five contact inquiry differences, differentiated city mapping, six/eight impermanence list differences, not independent recensions. 40 unavailable entries remain; no pending scoped dispositions. Continue source access and cross-study final review.",
+    "IP-163: AN5.205–206, AN9.63–92 newly inventoried cross-study family, 16 received Pāli units directly reread, three frozen relation groups (465/466/875), source-owner Chinese and Sanskrit comparisons reused. 47 families, 623 entries, no pending. Exact Nagarasūtra SHT616/617/692/693 plate reattempt failed SBB 429/timeouts; Heidelberg digitization returns bot challenge, no new original read, stop retries. Continue remaining edition access and final cross-study QA/live verification.",
+    "IP-164: MN28/MĀ30, SN22.48/SĀ55 and SN56.13–14/SN22.105/SĀ71 contextual group added; exact frozen relation rows 175/895/1723/1762/6795/6806/7187 and cross-reference 1876. 50 groups, 637 dispositions; no pending scoped entries, no new manuscript access. Distinguish grasping aggregates, structural truth analogy and formula parallels. MN38 related family and remaining exact edition/cross-study closure still open.",
+    "IP-165: MN38/MĀ201/EĀ21.3/SHT-sutta48 whole/resembling family and exact 13 frozen body/formula/mention rows reconciled; IP-49/53 print, supplement and limited facsimile access already resolved, not new rereads. Eleven pinned Pāli roots consulted at selected sections; MN148/MN107 family crossreferences. 51 groups, 655 dispositions. No pending within inventory; later quotation leads not independent early parallels. Further exact edition access and final cross-study QA/live publication remain open."
   ]
 }

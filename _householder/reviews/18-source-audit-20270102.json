@@ -3,16 +3,16 @@
   "chapter": 18,
   "date": "2027-01-02",
   "status": "bounded-catalogue-audit-open-editions",
-  "scope": "All 148 one-hop catalogue relation-pairs dispositioned; 127 bounded (48 inherited, 66 direct, 13 later carriers), 12 nonfocal, 9 open (six Upāli other-locus links, two SF260 printed-apparatus links, one Chinese catalogue UID with no identified received edition). No pending unclassified pair. Not independent recension counts or exhaustive inventory. Connected passages only, with original-language pinned digital readings; previous EBS print reviews reused explicitly. At original audit the local executor was unavailable, so Git blob identifiers were recorded rather than independent SHA256; image checks and full edition collation remain open.",
+  "scope": "All 148 one-hop catalogue relation-pairs dispositioned; 127 bounded (48 inherited, 66 direct, 13 later carriers), 12 nonfocal, 8 open (six Upāli other-locus links, two SF260 printed-apparatus links), 1 documented unavailable catalogue entry (no separately identified received Chinese edition; related T1441 not a focal narrative witness). No pending unclassified pair. Not independent recension counts or exhaustive inventory. Connected passages only, with original-language pinned digital readings; previous EBS print reviews reused explicitly. At original audit the local executor was unavailable, so Git blob identifiers were recorded rather than independent SHA256; image checks and full edition collation remain open.",
   "total_triggered_pairs": 148,
   "counts": {
     "chapter-18-reused-documented-ebs-review": 48,
     "chapter-18-direct-connected-passages-reviewed": 66,
     "chapter-18-later-carrier-not-primary-evidence": 13,
     "chapter-18-nonfocal-other-locus-of-Kd16": 12,
-    "chapter-18-open-catalogue-no-identified-chinese-edition": 1,
     "chapter-18-open-other-locus-bibliographically-located": 6,
-    "chapter-18-bounded-digital-open-print-apparatus": 2
+    "chapter-18-bounded-digital-open-print-apparatus": 2,
+    "chapter-18-documented-unavailable-no-separately-received-edition-identified": 1
   },
   "relations": [
     {
@@ -295,9 +295,9 @@
         "pli-tv-kd16"
       ],
       "prior_review_inherited": false,
-      "audit_status": "candidate-pending-connected-locus-review",
-      "chapter_18_status": "chapter-18-open-catalogue-no-identified-chinese-edition",
-      "chapter_18_note": "SC catalogue UID lzh-mu-kd15; no text in pinned SC-data Chinese Vinaya directory and no EBS code-search result (search incomplete). Frauwallner 1956, appendix 'The Vinaya of the Mūlasarvāstivādin', numbered 15 lists Śayanāsanavastu without a Chinese Taishō translation, unlike seven named translated vastus; Schopen, 'Hierarchy and Housing', introduction pp92–93, confirms incomplete Chinese transmission. No separate received Chinese edition identified; do not infer nonexistence of every quotation or parallel narrative. Sanskrit and Tibetan separately reviewed.",
+      "audit_status": "chapter-18-documented-unavailable-no-separately-received-edition-identified",
+      "chapter_18_status": "chapter-18-documented-unavailable-no-separately-received-edition-identified",
+      "chapter_18_note": "Catalogue UID lzh-mu-kd15 has no separately identified received Chinese Śayanāsanavastu edition. Earlier pinned SC-data directory and EBS checks, Frauwallner 1956 appendix no.15 and Schopen's discussion of incomplete Chinese transmission are supplemented by direct reading of T 1441 (T XXIII 578a02–04, 582a08–15), a Sarvāstivāda Vinaya Mātṛkā attributed to Saṅghavarman, not a received translation of this entire vastu. Its bounded bedding inquiry gives seniority in bedding use, sharing a ground mat with a not fully ordained person, and reverence exceptions for visiting monks; the heading and explicit ending delimit the unit. It contains neither Sudatta's conversion nor gradual instruction, four truths or Dhamma eye. Sanskrit Śayanāsanavastu SC40–42 (folio 319a–b, MSV 3.3 pp142–143) directly reread; entirely different focal narrative. The related Chinese rules are not an independent witness to that narrative or proof of lineage. Documented unavailable catalogue entry; no claim that the missing edition was read or that no embedded parallels exist.",
       "audit_reference": "_householder/reviews/18-source-audit-20270102.json"
     },
     {
@@ -2149,6 +2149,13 @@
       "ref": "f77b67d6433076bbde3649d0a7c733ca8ed5b49c",
       "git_blob_sha": "0c4f8171f07a906bdc1ecd48293747b9340b347f",
       "url": "https://github.com/suttacentral/bilara-data/blob/f77b67d6433076bbde3649d0a7c733ca8ed5b49c/root/pli/ms/sutta/kn/ps/ps2.7_root-pli-ms.json"
+    },
+    {
+      "path": "T/T23/T23n1441/003.txt",
+      "ref": "23e55a0d533453f924f0566095388d08d72ed6d0",
+      "git_blob_sha": "2ffd5df6ff2df93e3e970c59601a505cc61f1a12",
+      "url": "https://github.com/DILA-edu/cbeta-normal-text/blob/23e55a0d533453f924f0566095388d08d72ed6d0/T/T23/T23n1441/003.txt",
+      "locus": "T XXIII 578a02–04, 582a08–15 (adjacent distinct dispute inquiry 582a16–24)"
     }
   ],
   "external_source_checks": [
@@ -2181,6 +2188,9 @@
         "https://www.shin-ibs.edu/documents/BL2/02Schopen.pdf"
       ],
       "note": "Frauwallner appendix lists Śayanāsanavastu 15 without Chinese designation; Schopen introduction pp92–93 incomplete Chinese translation. Not evidence of absolute absence of all embedded Chinese parallels."
+    },
+    {
+      "scope": "Waldschmidt 1957 CPS II publisher table/public frontmatter of the reprint accessed, confirming original publication; actual critical pp144–158 not retrieved. https://www.degruyterbrill.com/document/doi/10.1515/9783112734933/html . No new primary reading claimed."
     }
   ],
   "counterevidence": [
@@ -2193,12 +2203,13 @@
     "Shared sleep verses AN3.35 §§8–9, Kd16:4.4.11–18, Uv30.28–29, Uvs30.29–30 (partly restored), Tibetan uv-kg30 vuv745–746, T212.31 and T213.30 do not independently establish a first-encounter Dhamma-eye. T212 adds a Sudatta narrative but not the subsequent breakthrough at the linked locus.",
     "MĀ28 tells an illness followed by recovery and a retrospect of first insight; EĀ51.8 and SĀ²187 describe different dying narratives, SĀ1032 an illness teaching without narrated death, SĀ593 and SN2.20 postmortem praise. Do not combine these into a single sequence or infer that the first insight occurred at the deathbed.",
     "Reuse chapter 2 Q5595 focal print comparison; same quotation ends at confidence; no new evidence of refuge or Dhamma eye.",
-    "Printed D31 confirms abbreviated individual completion clauses and affirmative first purity/awakening claim, printed D337 preserves grouped four truths after individual suffering statement, then individual tasks and completions, negative/affirmative claim; different eye wording. Printed D1 preserves same-seat four-truth breakthrough without separately named jhāna. No universal chronology or harmonization."
+    "Printed D31 confirms abbreviated individual completion clauses and affirmative first purity/awakening claim, printed D337 preserves grouped four truths after individual suffering statement, then individual tasks and completions, negative/affirmative claim; different eye wording. Printed D1 preserves same-seat four-truth breakthrough without separately named jhāna. No universal chronology or harmonization.",
+    "T1441 bedding inquiry is an actual related Chinese legal text, not the Sudatta encounter. A catalogue label cannot establish the survival of a full Chinese translation or the independence of a parallel."
   ],
   "remaining": [
     "Six Upāli other-locus links (three manuscripts/editions), SF260 printed critical apparatus pp144–158 (two links).",
     "SHT60 nominated print loci now bounded by earlier EBS direct readings. Separate SHT I769 (joined X3920) Waldschmidt 1952 p48 transcription and apparatus, plate CLXV c–d and manuscript images remain open; see _maintainers/jhana/parallel-inventory-20261227/review-sht60-history-handoff-and-sf3-20270102.md.",
-    "lzh-mu-kd15 catalogue UID no received Chinese edition identified (bibliographic control above); not claimed read.",
+    "lzh-mu-kd15 documented unavailable: no separately identified received edition. T1441 bedding inquiry read, does not contain focal narrative. Reopen if an identifiable source emerges; no claim of reading missing source.",
     "D31/Q747 and D337/Q1003 focused visual checks of both editions are complete. D1 ga196a–198a and Q1030 ga187b–189b focal Sudatta images also checked; distinct from Q1030 ce42a.6–43a.5 first-sermon sequel. Q collective colophon, full diplomatic apparatus and other related Vinaya loci remain open. These are edition comparisons, not independent early Indic recensions.",
     "No verified Gāndhārī counterpart established for the focal insight passage; G3dhp21 related Upaga verse checked previously in EBS speech witness audit, not a first-insight witness. Independent printed apparatus still open.",
     "Series-wide inventory, further parallel identifications and public verification remain open."
@@ -2563,5 +2574,39 @@
       "blob": "41a508033f9eefed6706b78c4e31d941f6ac813e",
       "scope": "Direct reread SC41 chitveha sarvam āśaktin and SC42 gradual teaching, vinivaraṇacitta; same-seat and four truths, cloth and crossing doubt."
     }
+  },
+  "derge_upayika_print_checkpoint": {
+    "reference": "_householder/reviews/derge-upayika-print-20270102.json",
+    "groups": [
+      "Up4.096"
+    ],
+    "status": "focal print checked; wider diplomatic and other specified gaps remain"
+  },
+  "chinese_vinaya_catalogue_checkpoint": {
+    "status": "chapter-18-documented-unavailable-no-separately-received-edition-identified",
+    "scope": "Catalogue UID lzh-mu-kd15 has no separately identified received Chinese Śayanāsanavastu edition. Earlier pinned SC-data directory and EBS checks, Frauwallner 1956 appendix no.15 and Schopen's discussion of incomplete Chinese transmission are supplemented by direct reading of T 1441 (T XXIII 578a02–04, 582a08–15), a Sarvāstivāda Vinaya Mātṛkā attributed to Saṅghavarman, not a received translation of this entire vastu. Its bounded bedding inquiry gives seniority in bedding use, sharing a ground mat with a not fully ordained person, and reverence exceptions for visiting monks; the heading and explicit ending delimit the unit. It contains neither Sudatta's conversion nor gradual instruction, four truths or Dhamma eye. Sanskrit Śayanāsanavastu SC40–42 (folio 319a–b, MSV 3.3 pp142–143) directly reread; entirely different focal narrative. The related Chinese rules are not an independent witness to that narrative or proof of lineage. Documented unavailable catalogue entry; no claim that the missing edition was read or that no embedded parallels exist.",
+    "direct_originals": [
+      {
+        "repository": "DILA-edu/cbeta-normal-text",
+        "revision": "23e55a0d533453f924f0566095388d08d72ed6d0",
+        "path": "T/T23/T23n1441/003.txt",
+        "blob": "2ffd5df6ff2df93e3e970c59601a505cc61f1a12",
+        "locus": "T XXIII 578a02–04, 582a08–15 (adjacent distinct dispute inquiry 582a16–24)"
+      },
+      {
+        "repository": "suttacentral/sc-data",
+        "revision": "9bb38e61575182ffecc36158a3a49655cdc4a6c5",
+        "path": "html_text/san/vinaya/san-mu-kd/san-mu-kd15.html",
+        "blob": "41a508033f9eefed6706b78c4e31d941f6ac813e",
+        "locus": "SC40–42, folio 319a–b, MSV 3.3 pp142–143"
+      }
+    ],
+    "secondary_bibliographic_controls": [
+      "Frauwallner 1956 appendix no.15",
+      "Schopen, Hierarchy and Housing, pp92–93",
+      "Nakamura 2000, Gotama Buddha, printed p390 (reference to T23:582); no full Chinese text asserted",
+      "Taiwanese Buddhist library catalogue https://gaya.tw/journal/m23/23-book2.htm"
+    ],
+    "unavailable_entry_not_counted_as_read": true
   }
 }
