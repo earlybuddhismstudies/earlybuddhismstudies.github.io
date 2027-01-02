@@ -319,3 +319,7 @@ IP-149/150 G20 owner original EBT comparison: Snp3.12 explicitly integrates four
 
 ### Integrated-path #90 checkpoint 53 — SF289 edition access
 IP-151 direct printed transcription and apparatus: Or.15003/236 BLSF I p137 preserves damaged truth/cessation/renewed-existence wording; other SF289 page loci narrative or preservation context. No new graph identity, grade or seven-group enumeration. Five formerly unavailable page entries bounded; retain editorial restorations and unknown gaps.
+
+
+### Integrated-path #90 checkpoint 54 — Sanskrit printed evidence
+IP-152: SHT I 588/592 (pp261,263) bounded printed Mahāsudarśana evidence associates mortality/abandonment of attachment with goodwill and equanimity; not explicit jhāna or complete fourfold list. SHT790 distinguishes Vṛji non-decline from awakening groups; SHT789 tentative attribution and restorations prevent inference of three-round truths. No graph identity, new doctrinal grade or fixed sequence. Nine formerly unavailable entries reopened, two newly identified correction-volume constituents bounded.
