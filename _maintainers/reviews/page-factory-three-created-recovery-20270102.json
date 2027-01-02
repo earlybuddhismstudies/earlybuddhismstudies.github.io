@@ -1,0 +1,28 @@
+{
+  "purpose": "Restore immutable creation inputs for two already-created thematic pages; retain all subsequent substantive content in canonical pages and active Swedish locale maps.",
+  "verified_base": "525715ad7c52b8d7c854d50d8cc552061f2f5b7c",
+  "original_input_reference": "8996479c",
+  "failed_workflow_run": 53278955878,
+  "restored_inputs": [
+    {
+      "path": "_page_requests/ethical-purification-in-early-buddhism/mind-practice.fragment",
+      "sha": "1e4ee3814ecd98a9b36c4dae1db3455345f663ad"
+    },
+    {
+      "path": "_page_requests/ethical-purification-in-early-buddhism/review.fragment",
+      "sha": "8cff37ac36616abbc343318ba9ae3d0bc31c72ac"
+    },
+    {
+      "path": "_page_requests/one-path-many-perspectives/sense-process.fragment",
+      "sha": "e4cabbc38c05e1b5990b24c963d22feb234f6e90"
+    }
+  ],
+  "verification": {
+    "method": "Compared each added fragment paragraph by normalized text and ordered hrefs against current canonical English HTML; all additions matched, no original paragraph deletions. Corresponding substantive Swedish paragraphs verified in active locale maps. Canonical and locale files unchanged across the inspected snapshots. Recomputed request_inputs using factory code with exactly restored fragment blobs: both match existing creation receipts, no missing inputs.",
+    "digests": {
+      "ethical-purification-in-early-buddhism": "e068d8c182dda55b5fac07a130c005a3680cfcd599ff050077c794dc0e1e7fa7",
+      "one-path-many-perspectives": "392797dc19b099b9bf0b7b4b32ca512c34fe1d42213d2dfb2a7b6c4732fd4b98"
+    }
+  },
+  "scope": "No canonical HTML, locale file, receipt, approval, validation script or workflow modified. This repair does not assert preview approval or successful deployment."
+}
